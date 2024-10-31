@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/643"
 title: "Ordinance of 20 September 2013 on Clinical Trials in Human Research (Clinical Trials Ordinance, ClinO)"
 short: "ClinO"
 lang: "en"
-version: "2022-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20220526/en/xml/fedlex-data-admin-ch-eli-cc-2013-643-20220526-en-xml-3.xml"
+version: "2024-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20241101/en/xml/fedlex-data-admin-ch-eli-cc-2013-643-20241101-en-xml-7.xml"
 format: "akn"
 ---
 
@@ -14,11 +14,11 @@ format: "akn"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-Ordinance<br>on Clinical Trials <br>with the exception of <br>Clinical Trials of Medical Devices**[^1]**
+Ordinance<br>on Clinical Trials <br>with the exception of <br>Clinical Trials of Medical Devices[^1]
 
 (Clinical Trials Ordinance, ClinO)
 
-of 20 September 2013 (Status as of 26 May 2022)
+of 20 September 2013 (Status as of 1 November 2024)
 
 The Swiss Federal Council,
 
@@ -38,40 +38,43 @@ This Ordinance regulates:
 
 - a.[^5]
   the requirements for the conduct of:
-  - 1.[^6] clinical trials with medicinal products, including combinations under Article 2 paragraph 1 letters f and g of the Medical Devices Ordinance of 1 July 2020 (MedDO)[^7], or transplant products,
-  - 2. clinical trials with …[^8] products under Article 2*a* paragraph 2 TPA[^9],
+  - 1.[^6] clinical trials medicinal products, including combinations under Article 2 paragraph 1 letters f and g of the Medical Devices Ordinance of 1 July 2020 (MedDO)[^7], or transplant products,
+  - 2. clinical trials of…[^8] products under Article 2*a* paragraph 2 TPA[^9],
   - 3. clinical trials of transplantation,
   - 4. clinical trials that are not clinical trials under numbers 1 to 3;
-- b. the authorisation and notification procedures for clinical trials;
-- c. the duties and responsibilities of research ethics committees (ethics committees), the Swiss Agency for Therapeutic Products (the Agency) and the Federal Office of Public Health (the FOPH) in connection with the authorisation and notification procedures;
-- d. the registration of clinical trials and public access to the registry.
+- b. the approval and notification procedures for clinical trials;
+- c.<sup>[^10]</sup> the duties and responsibilities of research ethics committees (ethics committees), the Swiss Agency for Therapeutic Products (Swissmedic) and the Federal Office of Public Health (the FOPH) in connection with the approval and notification procedures;
+- d. the registration of clinical trials and public access to the register.
 
 <sup>2</sup>
 
-The following apply:
+The conduct of the following clinical trials is not covered by this Ordinance:
 
-- a.[^10] for clinical trials with medical devices under Article 1 MedDO und Article 1 of the Ordinance of 4 May 2022[^11] on In Vitro Diagnostic Medical Devices: the Ordinance of 1 July 2020[^12] on Clinical Trials with Medical Devices;
-- b. for clinical trials of xenotransplantation: the Xenotransplantation Ordinance of 16 March 2007[^13] applies.[^14]
+- a. clinical trials of medical devices under Article 1 MedDO and Article 1 of the Ordinance of 4 May 2022[^11] on In Vitro Diagnostic Medical Devices: for such trials, the Ordinance of 1 July 2020[^12] on Clinical Trials of Medical Devices (ClinO-MD) applies;
+- b. clinical trials of xenotransplantation: for such trials, the Xenotransplantation Ordinance of 16 March 2007[^13] applies.[^14]
 
 ###### Art. 2[^15] Definitions
 
 In this Ordinance:
 
-- a. *clinical trial* means a research project involving individuals that prospectively assigns them to undergo a health-related intervention in order to study its effects on health or on the structure and function of the human body;
-- b. *health-related intervention* means a preventive, diagnostic, therapeutic, palliative or rehabilitative measure investigated in a clinical trial;
+- a.<sup>[^16]</sup> *clinical trial* means a research project involving individuals that prospectively assigns them to undergo one or more interventions in order to study the effects thereof on health or on the structure and function of the human body;
+- b.<sup>[^17]</sup> *intervention* means any measure to which the participant is subjected and whose effects on this person are to be investigated;
 - c.
-  *minimal risks and burdens* means risks and burdens, which, in terms of intensity and quality, and taking into account the vulnerability of the participants and the specific circumstances, will have only a slight and temporary impact on the participants’ health; in particular, minimal risks and burdens may be associated with:
+  *minimal risks and burdens* mean risks and burdens, which, in terms of intensity and quality, and taking into account the vulnerability of the participants and the specific circumstances, will have only a slight and temporary impact on the participants’ health; in particular, minimal risks and burdens may be associated with:
   - 1. surveys and observations,
   - 2. peripheral venous or capillary blood sampling and skin punch biopsies of limited extent,
   - 3. removing or collecting bodily substances without invasive interventions, in particular, saliva, urine and stool samples,
   - 4. taking swabs,
   - 5. magnetic resonance imaging scans without a contrast medium, ultrasound examinations or electrograms,
-  - 6.[^16]
-    examinations using ionising radiation, provided that the effective dose is below 5 mSv per research project and per person concerned and:
-    - – the medicinal product used is authorised or exempt from authorisation, or
-    - – the devices under Article 1 MedDO<sup>[^17]</sup> bear conformity markings and no contrast medium is used;
+  - 6.<sup>[^18]</sup>
+    accompanying examinations involving ionising radiation, provided that the effective dose is below 5 mSv per research project and per participant, no contrast medium is used, and:
+    - – the radiopharmaceuticals employed are used in accordance with the authorisation or are exempt from authorisation, or
+    - – the devices under Article 1 MedDO<sup>[^19]</sup> bear conformity markings as specified in Article 13 MedDO and are used in accordance with the instructions for use;
 - d. *sponsor* means a person or institution headquartered or represented in Switzerland that takes responsibility for organising a clinical trial, and in particular for the initiation, management and financing of the trial in Switzerland;
-- e. *investigator*means a person responsible in Switzerland for the conduct of a clinical trial and for the protection of the participants at the trial site; an investigator who takes responsibility for organising a clinical trial in Switzerland is also a sponsor.
+- e. *investigator*means a person responsible in Switzerland for the conduct of a clinical trial and for the protection of the participants at the trial site; an investigator who takes responsibility for organising a clinical trial in Switzerland is also a sponsor;
+- f.<sup>[^20]</sup> *surplus information* means results relating to a specific person, in particular incidental findings, which arise in the course of a clinical trial and which are not required either for the conduct thereof or to answer the scientific question;
+- g.<sup>[^21]</sup> *investigational medicinal product* means a product which is being tested or used as a reference, including as a placebo, in a clinical trial of medicinal products;
+- h.<sup>[^22]</sup> *placebo* means a product that does not contain an active substance.
 
 ## Section 2 Principles
 
@@ -82,11 +85,11 @@ In this Ordinance:
 The sponsor and the investigator, and the other persons involved in the clinical trial, shall maintain scientific integrity. In particular, it is prohibited:
 
 - a. to falsify, fabricate or suppress research results;
-- b. to fail to disclose conflicts of interest at the planning stage, in the authorisation procedure, or when conducting or publishing research;
+- b. to fail to disclose conflicts of interest at the planning stage, in the approval procedure, or when conducting or publishing research;
 - c. to impede or prevent research activities without good reason;
 - d. to prevent or sanction the exposure of scientific misconduct.
 
-<sup>2</sup> The applicable guidelines are the Principles and Procedures for Integrity in Scientific Research issued by the Swiss Academies of Arts and Sciences, as specified in Annex 1 number 1. In justified cases, other recognised scientific integrity guidelines of equivalent standing may be used.
+<sup>2</sup> The code of conduct for scientific integrity, issued by the Swiss Academies of Arts and Sciences, as specified in Annex 1 number 1, is applicable. In justified cases, other recognised scientific integrity guidelines of equivalent standing may be used.<sup>[^23]</sup>
 
 ###### Art. 4 Scientific quality
 
@@ -95,6 +98,12 @@ The sponsor and the investigator of a clinical trial shall ensure scientific qua
 - a. they shall define a research question based on the current state of scientific knowledge;
 - b. they shall use an appropriate scientific methodology; and
 - c. they shall ensure the availability of the resources required for the clinical trial and provide the necessary infrastructure.
+
+###### Art. 4a<sup>[^24]</sup> Inclusion of relevant groups of persons
+
+<sup>1</sup> The sponsor and the investigator must ensure that the criteria for the selection of participants and the trial design permit appropriate representation of the groups of persons that are relevant for answering the scientific question; in particular, they shall take into account the sex ratio and age groups.
+
+<sup>2</sup> The exclusion or deliberate underrepresentation of relevant groups of persons must be declared and justified in the application documents.
 
 ###### Art. 5 Rules of Good Clinical Practice
 
@@ -110,16 +119,17 @@ The sponsor and the investigator of a clinical trial shall ensure scientific qua
 
 The clinical trial investigator must:
 
-- a. be adequately trained in Good Clinical Practice and have the professional knowledge and experience required for the clinical trial; and
-- b. be conversant with the legal requirements for clinical trials or be able to ensure compliance by calling in appropriate expertise.
+- a. be adequately trained in Good Clinical Practice and have the professional knowledge and experience required for the clinical trial;
+- b. be conversant with the legal requirements for clinical trials or be able to ensure compliance by calling in appropriate expertise; and
+- c.<sup>[^25]</sup> have appropriate knowledge and skills in the areas of data security and data protection or be able to ensure compliance by calling in appropriate expertise.
 
-<sup>2</sup> In addition, the investigator in a clinical trial of medicinal products, products under Article 2*a* paragraph 2 TPA or transplantation must be entitled to practise the medical profession independently.[^18]
+<sup>2</sup> In addition, the investigator in a clinical trial of medicinal products, products under Article 2*a* paragraph 2 TPA or transplantation must be entitled to practise as a physician under his or her own professional responsibility.[^26]
 
-<sup>3</sup> For clinical trials covered by Chapter 4, a person without medical qualifications may also serve as an investigator, provided that this person is entitled to practise independently the profession specifically qualifying him or her to conduct the clinical trial.[^19]
+<sup>3</sup> For clinical trials covered by Chapter 4, a person without medical qualifications may also serve as an investigator, provided that this person is entitled to practise the profession specifically qualifying him or her to conduct the clinical trial under his or her own responsibility.[^27]
 
 <sup>4</sup> The other persons conducting the clinical trial must have the professional knowledge and experience appropriate to the activities in question.
 
-## Section 3 Information, Consent and Revocation
+## Section 3 <br>Information, Consent, Communication of Results and Revocation<sup>[^28]</sup>
 
 ###### Art. 7 Information
 
@@ -132,16 +142,61 @@ In addition to the points specified in Article 16 paragraph 2 HRA, the persons c
 - c. their right to withhold or to revoke their consent without giving reasons and without suffering any disadvantages in relation to their medical treatment;
 - d. the consequences of revocation of consent for their subsequent medical treatment, and for further use of the personal data and biological material collected up to this point;
 - e. their right to receive information at any time in response to further questions relating to the clinical trial;
+- e<sup>bis</sup>.<sup>[^29]</sup> the possibility of surplus information arising, and the significance of the discovery of surplus information and the significance of exercising one’s right to know or not to know;
 - f. their right to be informed of results concerning their health, and their right to forgo such information or to designate a person who is to take this decision for them;
 - g. the measures envisaged to cover any damage arising from the clinical trial, including the procedure in the event of a claim;
 - h. the sponsor and the main sources of financing for the clinical trial;
 - i. other points relevant to their decision on participation.
 
-<sup>2</sup> If the intention exists to make further use for research of biological material sampled or health-related personal data collected in the clinical trial, the persons concerned must also receive information on the points specified in Articles 28–32 of the Human Research Ordinance of 20 September 2013[^20].
+<sup>2</sup> If the intention exists to make further use for research of biological material sampled or health-related personal data collected in the clinical trial, the persons concerned must also receive information on the points specified in Articles 28–32 of the Human Research Ordinance of 20 September 2013[^30].
 
 <sup>3</sup> The information may be provided in stages. It may be additionally presented in a non-textual form.
 
-<sup>4</sup> Appropriate measures must be taken to ensure that the persons concerned have understood the essential elements of the information provided.
+<sup>4</sup>
+
+Appropriate measures must be taken to ensure that the persons concerned have understood the essential elements of the information provided; in particular:
+
+- a. the persons concerned must be informed about the purpose of and procedure for the provision of information;
+- b. the elements of information must be communicated in an appropriate, structured and clear manner.<sup>[^31]</sup>
+
+###### Art. 7a<sup>[^32]</sup> Information in cases of genetic testing
+
+<sup>1</sup>
+
+If, when presymptomatic genetic testing, prenatal genetic testing, or testing for family planning purposes (Art. 3 let. e, g and i of the Federal Act of 15 June 2018<sup>[^33]</sup> on Human Genetic Testing, HGTA) is conducted, results arise which concern the health of the person concerned, he or she must additionally receive information on the following:
+
+- a. the purpose, nature and significance of the test;
+- b. the frequency and nature of the disorder to be screened for;
+- c. medical, psychological and social implications of the test;
+- d. the possible significance of the results for the person concerned and for family members, and their right not to know.
+
+<sup>2</sup> When presymptomatic testing is conducted (Art. 3 let. e HGTA), the person concerned must additionally be informed about the conditions under which insurance providers may request the disclosure of data from genetic tests performed (Art. 43 and Art. 44 HGTA).
+
+###### Art. 7b<sup>[^34]</sup> Information in cases of prenatal risk assessment
+
+When a prenatal risk assessment is conducted (Art. 3 let. h HGTA<sup>[^35]</sup>) the pregnant woman must additionally be informed about the matters specified in Article 23 HGTA.
+
+###### Art. 7c<sup>[^36]</sup> Form of consent
+
+<sup>1</sup> Consent must be signed by hand or given in electronic form.
+
+<sup>2</sup>
+
+The declaration of consent must:
+
+- a. be dated; and
+- b. be readable during the entire required retention period.
+
+<sup>3</sup>
+
+Consent given in electronic form is permissible provided that:
+
+- a. it has been granted using a method which unequivocally identifies the person concerned;
+- b. the chosen method prevents an overhasty decision;
+- c. it is protected against modification in accordance with the state of the art;
+- d. it is described in the application documents how the requirements specified in letters a–c are met.
+
+<sup>4</sup> The person concerned can choose to receive a copy of the information documents and the declaration of consent either on paper or in electronic form.
 
 ###### Art. 8 Exceptions to written form
 
@@ -158,6 +213,18 @@ In individual cases, the requirement to provide information in written form may 
 
 - a. this could only be implemented with disproportionate effort, given the language skills of the person concerned; and
 - b. an independent qualified translator is called in to provide oral information and gives written confirmation thereof.
+
+###### Art. 8a<sup>[^37]</sup> Communication of results
+
+<sup>1</sup> The right of the persons concerned to receive information as specified in Article 8 paragraph 1 HRA applies to results concerning their health obtained by means of tests meeting current standards of analytical and clinical validity.
+
+<sup>2</sup>
+
+Results must be communicated to the persons concerned or, where applicable, to their legal representative, designated trusted person or the next of kin (Art. 22–24 HRA) in cases where:
+
+- a. the results are subject to a legal notification requirement which stipulates or involves informing the person concerned about the result;
+- b. the results may entail a public health measure which stipulates or involves informing the person concerned about the result;
+- c. the results must be noted by the person who is to be informed, in order to protect the life and health of third parties or of the person lacking capacity concerned by the test.
 
 ###### Art. 9 Consequences of revocation of consent
 
@@ -182,22 +249,17 @@ Exempt from liability in relation to clinical trials under Article 19 paragraph 
 
 - a. the administration of an authorised medicinal product used in accordance with the prescribing information;
 - b. the administration of an authorised medicinal product, if this is recognised as standard in guidelines prepared in accordance with internationally accepted quality criteria;
-- c.[^21] the use of a product under Article 2*a* paragraph 2 TPA that has been reported pursuant to Article 6 paragraph 3 MedDO[^22] in its version of 1 January 2002[^23] in application of Article 108 paragraph 1 letter b MedDO and used in accordance with the instructions;
-- d. the use of some other health-related intervention which is recognised as standard in guidelines prepared in accordance with internationally accepted quality criteria.
+- c.[^38] the use of a product under Article 2*a* paragraph 2 TPA that has been notified under Article 6 paragraph 3 MedDO[^39] in its version of 1 January 2002[^40] in application of Article 108 paragraph 1 letter b MedDO and used in accordance with the instructions for use;
+- d.<sup>[^41]</sup> the use of some other intervention which is recognised as standard in guidelines prepared in accordance with internationally accepted quality criteria.
 
-<sup>2</sup>
-
-Also exempt from liability under Article 19 paragraph 1 HRA shall be any person who proves that the extent of the damage is no greater than would be expected in the current state of scientific knowledge and:
-
-- a. comparable damage could also have occurred if the injured party had undergone standard therapy for the disease; or
-- b. in the case of acutely life-threatening diseases for which no standard therapy exists.
+<sup>2</sup> Also exempt from liability under Article 19 paragraph 1 HRA shall be any person who proves that comparable damage could also have occurred if the injured party had undergone standard therapy for their disease.<sup>[^42]</sup>
 
 ###### Art. 11 Extension of the limitation period
 
 The limitation period for compensation claims in respect of damage:
 
-- a. attributable to the use of ionising radiation is governed by Article 40 of the Radiological Protection Act of 22 March 1991[^24];
-- b. attributable to the use of genetically modified organisms is governed by Article 32 of the Gene Technology Act of 21 March 2003[^25].
+- a. attributable to the use of ionising radiation<sup>[^43]</sup> is governed by Article 40 of the Radiological Protection Act of 22 March 1991[^44];
+- b. attributable to the use of genetically modified organisms is governed by Article 32 of the Gene Technology Act of 21 March 2003[^45].
 
 ###### Art. 12 Exemptions from liability coverage requirements
 
@@ -217,13 +279,13 @@ The liability coverage requirements can be fulfilled:
 
 <sup>2</sup> The policy value shall be set in accordance with Annex 2.
 
-<sup>3</sup> The liability coverage must cover damage occurring up to ten years after the completion of the clinical trial.
+<sup>3</sup> The liability coverage must cover damage occurring up to 20 years after the completion of the clinical trial.<sup>[^46]</sup>
 
 ###### Art. 14 Protection of the injured party
 
 <sup>1</sup> Cancellation of the insurance policy by the insurance company is not permissible after the occurrence of the insured event.
 
-<sup>2</sup> Within the framework of the insurance coverage, the injured party or legal successor has a direct claim against the insurance company. Objections cannot be raised on the basis of the insurance policy or the Insurance Policies Act of 2 April 1908[^26].
+<sup>2</sup> Within the framework of the insurance coverage, the injured party or legal successor has a direct claim against the insurance company. Objections cannot be raised on the basis of the insurance policy or the Insurance Policies Act of 2 April 1908[^47].
 
 <sup>3</sup> If the insurance company is subject to action under paragraph 2, it shall have a right of recourse against the insured party.
 
@@ -262,7 +324,7 @@ In exceptional cases, the biological material and the health-related personal da
 
 <sup>3</sup> If consent to participate in a clinical trial in an emergency situation is withheld post hoc, the biological material and the health-related personal data must be destroyed.
 
-<sup>4</sup> If the validity of the clinical trial or its results is compromised in essential respects by the destruction of the biological material and the health-related personal data, the use thereof in the clinical trial is permissible in spite of refusal of consent. The biological material and the health-related personal data must be anonymised without delay. The right to dissent of the person concerned is reserved.
+<sup>4</sup> If the validity of the clinical trial or its results is compromised in essential respects by the destruction of the biological material and the health-related personal data, the use thereof in the clinical trial is permissible in spite of refusal of consent. The biological material and the health-related personal data must be anonymised without delay. The right to object of the person concerned is reserved.
 
 <sup>5</sup> If it is foreseeable that material or data may be evaluated before consent has been obtained, in accordance with paragraph 2, or used in spite of refusal of consent, in accordance with paragraph 4, this must be stated in the protocol.
 
@@ -283,52 +345,71 @@ Any person who stores health-related personal data in connection with a clinical
 Any person who stores biological material in connection with a clinical trial must, in particular:
 
 - a. comply with the principles set out in paragraph 1 *mutatis mutandis*;
-- b. ensure that the technical requirements are met for appropriate storage of the biological material;
-- c. make available the resources required for storage.
+- b.<sup>[^48]</sup> ensure that the technical requirements are met for appropriate storage of the biological material; here, nationally and internationally recognised guidelines must be consulted;
+- c. make resources required for storage available.
 
-# Chapter 2 Authorisation and Notification Procedures for Clinical Trials of Medicinal Products, Products under Article 2a paragraph 2 TPA and Transplant Products
+## Section 7<sup>[^49]</sup> Handling of Genetic Data in connection with Insurance
+
+###### Art. 18a
+
+In connection with insurance, Articles 42–44 HGTA<sup>[^50]</sup> apply to the handling of genetic data from clinical trials.
+
+# Chapter 2 Approval and Notification Procedures for Clinical Trials of Medicinal Products, Products under Article 2a paragraph 2 TPA and Transplant Products
 
 ## Section 1 General Provisions
 
-###### Art. 19 Categorisation of clinical trials of medicinal products
+###### Art. 19<sup>[^51]</sup> Categorisation of clinical trials of medicinal products
 
 <sup>1</sup>
 
-Clinical trials of medicinal products come under Category A if the medicinal product is authorised in Switzerland and its use:
+Clinical trials of medicinal products come under Category A if:
 
-- a. is in accordance with the prescribing information;
-- b.
-  is in an indication or dosage different from that specified in the prescribing information, but in accordance with the following criteria:
-  - 1. the indication is within the same disease group of the International Classification of Diseases (ICD), as specified in Annex 1 number 3,
-  - 2. the disease in question is self-limiting and the dosage of the medicinal product is lower than that specified in the prescribing information; or
-- c. is recognised as standard in guidelines prepared in accordance with internationally accepted quality criteria.
+- a. the investigational medicinal product is a medicinal product authorised in Switzerland;
+- b. the investigational medicinal product has not been modified; and
+- c.
+  the use of the investigational medicinal product:
+  - 1. is in accordance with the prescribing information,
+  - 2.
+    is in an indication or dosage different from that specified in the prescribing information, but in accordance with the following criteria:
+    - – the indication is within the same disease group of the International Classification of Diseases (ICD), as specified in Annex 1 number 3,
+    - – the disease in question is self-limiting and the dosage of the medicinal product is lower than that specified in the prescribing information; or
+  - 3. is recognised as standard in guidelines prepared in accordance with internationally accepted quality criteria.
 
 <sup>2</sup>
 
-Clinical trials of medicinal products come under Category B if the medicinal product:
+They come under Category B if the investigational medicinal product:
 
-- a. is authorised in Switzerland; and
-- b. is not used as specified in paragraph 1.
+- a.
+  is a medicinal product authorised in Switzerland, which:
+  - 1. is not used as specified in paragraph 1 letter c, or
+  - 2. has undergone a low-risk modification, as specified in Annex 2<sup>bis</sup>;
+- b. is a medicinal product authorised in a country that has equivalent medicinal product control in accordance with Article 13 TPA and has either not been modified or has undergone a low-risk modification, as specified in Annex 2<sup>bis</sup>; or
+- c. is a placebo specifically manufactured for clinical trials.
 
-<sup>3</sup> They come under Category C if the medicinal product is not authorised in Switzerland.
+<sup>3</sup>
 
-<sup>4</sup> In justified cases, a clinical trial of a medicinal product authorised in Switzerland may be assigned to a different category if this is possible or necessary with regard to medicinal product safety or protection of the participants’ safety and health.
+They come under Category C if the investigational medicinal product contains an active substance and:
 
-###### Art. 20[^27] Categorisation of clinical trials of products under Article 2a paragraph 2 TPA
+- a. is a medicinal product authorised in Switzerland or in a country that has equivalent medicinal product control in accordance with Article 13 TPA and has undergone more than a low-risk modification, as specified in Annex 2<sup>bis</sup>; or
+- b. is a medicinal product authorised neither in Switzerland nor in a country that has equivalent medicinal product control in accordance with Article 13 TPA.
+
+<sup>4</sup> If a clinical trial comes under more than one category, it is assigned to the highest of these categories; the categories are arranged in ascending order from A to C.
+
+###### Art. 20[^52] Categorisation of clinical trials of products under Article 2a paragraph 2 TPA
 
 <sup>1</sup>
 
 Clinical trials of products under Article 2a paragraph 2 TPA come under Category A if:
 
-- a. the product that is under investigation has been reported pursuant to Article 6 paragraph 3 MedDO[^28] in its version of 1 January 2002[^29] in application of Article 108 paragraph 1 letter b MedDO; and
-- b. it is used in accordance with the instructions.
+- a. the product that is under investigation has been notified under Article 6 paragraph 3 MedDO[^53] in its version of 1 January 2002[^54] in application of Article 108 paragraph 1 letter b MedDO; and
+- b. it is used in accordance with the instructions for use.
 
 <sup>2</sup>
 
 They come under Category C if:
 
-- a. das product that is under investigation has not been reported pursuant to Article 6 paragraph 3 MedDO in its version of 1 January 2002 in application of Article 108 paragraph 1 letter b MedDO;
-- b. the product that is under investigation is not used in accordance with the intended purposes specified in the instructions; or
+- a. the product that is under investigation has not been notified under Article 6 paragraph 3 MedDO in its version of 1 January 2002 in application of Article 108 paragraph 1 letter b MedDO;
+- b. the product that is under investigation is not used in accordance with the intended purposes specified in the instructions for use; or
 - c. use of the product that is under investigation is prohibited in Switzerland.
 
 ###### Art. 21 Clinical trials of transplant products
@@ -339,19 +420,35 @@ For clinical trials of transplant products, the provisions of this Ordinance con
 
 <sup>1</sup> For the purposes of this Ordinance, clinical trials of gene therapy are trials in which genetic information is introduced into somatic cells (somatic gene therapy).
 
-<sup>2</sup> For the purposes of this Ordinance, clinical trials of genetically modified organisms are trials of medicinal products containing genetically modified organisms as defined in the Release Ordinance of 10 September 2008[^30], and in particular replication-competent viruses.
+<sup>2</sup> For the purposes of this Ordinance, clinical trials of genetically modified organisms are trials of medicinal products containing genetically modified organisms as defined in the Release Ordinance of 10 September 2008[^55], and in particular replication-competent viruses.
 
 <sup>3</sup> For the purposes of this Ordinance, clinical trials of pathogenic organisms are trials of medicinal products containing pathogenic organisms as defined in the Release Ordinance.
 
 <sup>4</sup> For clinical trials of gene therapy and for clinical trials of genetically modified or pathogenic organisms, the provisions of this Ordinance concerning clinical trials of medicinal products apply *mutatis mutandis*.
 
-###### Art. 23 Coordination and information in authorisation procedures
+###### Art. 23 Coordination and information in approval procedures and deadline for submission of the application to the second authority responsible for approval<sup>[^56]</sup>
 
-<sup>1</sup> The investigator and the sponsor may simultaneously submit applications to the responsible ethics committee and to the Agency.
+<sup>1</sup> The investigator and the sponsor may simultaneously submit applications to the responsible ethics committee and to Swissmedic[^57].
 
-<sup>2</sup> The responsible ethics committee and the Agency shall inform each other about matters relating to the review areas specified in Article 25 and in Article 32, and shall coordinate their assessments.
+<sup>1bis</sup> For Category B and C clinical trials, the application must be submitted to the second authority within two years after approval has been granted by the first authority.<sup>[^58]</sup>
 
-## Section 2 Procedure for the Responsible Ethics Committee
+<sup>1ter</sup> At the request of the approval holder, the first authority may extend the deadline specified in paragraph 1<sup>bis</sup>. Such a request constitutes a substantial modification to the clinical trial.<sup>[^59]</sup>
+
+<sup>1quater</sup> If the deadline specified in paragraph 1<sup>bis</sup> or the deadline extended in accordance with paragraph 1<sup>ter</sup> is exceeded, or if a request for a deadline extension in accordance with paragraph 1<sup>ter</sup> is rejected, then the approval granted shall lapse.<sup>[^60]</sup>
+
+<sup>2</sup> The responsible ethics committee and Swissmedic shall inform each other about matters relating to the review areas specified in Article 25 and in Article 32, and shall coordinate their assessments.
+
+###### Art. 23a<sup>[^61]</sup> Deadline for enrolment of the first participant
+
+<sup>1</sup> The first participant must be enrolled in the clinical trial within two years after the last approval required has been granted.
+
+<sup>2</sup> In the case of clinical trials on rare diseases, the authorities may, in the course of the approval procedure, set a longer deadline at the request of the applicant.
+
+<sup>3</sup> The deadline in accordance with paragraph 1 or 2 may be extended at the request of the approval holder. The request must be made to all the authorities involved in the approval procedure and constitutes a substantial modification to the clinical trial. If the modification is not approved, then approvals already granted shall lapse.
+
+<sup>4</sup> If the first participant is not enrolled in the clinical trial within the deadline in accordance with paragraphs 1–3, then the clinical trial is considered to be interrupted as specified in Article 38 paragraph 2 third sentence. The clinical trial may only be commenced if a request for a deadline extension in accordance with paragraph 3 has been approved.
+
+## Section 2 Procedure before the Responsible Ethics Committee
 
 ###### Art. 24 Application
 
@@ -359,7 +456,7 @@ For clinical trials of transplant products, the provisions of this Ordinance con
 
 <sup>2</sup> The ethics committee may request additional information.
 
-<sup>3</sup> The sponsor may submit the application instead of the investigator. In this case, the sponsor assumes the obligations of the investigator as specified in Articles 28 and 29 and also the notification and reporting obligations vis-à-vis the responsible ethics committee. The application documents must be co-signed by the investigator.
+<sup>3</sup> The sponsor may submit the application instead of the investigator. In this case, the sponsor assumes the obligations of the investigator as specified in Articles 29 and 36*a* and also the notification and reporting obligations vis-à-vis the responsible ethics committee.<sup>[^62]</sup>
 
 ###### Art. 25 Review areas
 
@@ -378,13 +475,15 @@ The responsible ethics committee shall review:
   - 6. the proposed procedure for providing information and obtaining consent, including the appropriateness of the period for reflection,
   - 7. the appropriateness of the remuneration for participants,
   - 8. compliance with scientific integrity requirements;
+- d<sup>bis</sup>.<sup>[^63]</sup> if applicable, compliance with the requirements for consent in electronic form (Art. 7*c* para. 3 let. a–c);
 - e. the completeness of the documentation for recruitment, information and consent, and its comprehensibility, especially with regard to the possible involvement of particularly vulnerable persons;
+- e<sup>bis</sup>.<sup>[^64]</sup> the consideration given to the right of the persons concerned to receive information (Art. 8 para. 1 HRA);
 - f. the guaranteeing of the right to compensation in the event of damage (Art. 20 HRA);
 - g. the adequacy of the knowledge and experience of the investigator and of the other persons conducting the clinical trial, in relation to the discipline concerned and the conduct of a clinical trial;
 - h. the suitability of the infrastructure at the trial site;
 - i. the financing of the clinical trial and the agreements between the sponsor, third parties and the investigator concerning the allocation of tasks, remuneration and publication;
-- j. for Category A clinical trials of medicinal products or products under Article 2*a* paragraph 2 TPA capable of emitting ionising radiation: additionally, compliance with radiological protection legislation and the dose estimation;
-- k. for investigations involving radiation sources[^31]: additionally, compliance with radiological protection legislation and the dose estimation, in cases where an opinion does not have to be sought from the FOPH in accordance with Article 28;
+- j.<sup>[^65]</sup> for Category A clinical trials of medicinal products capable of emitting ionising radiation: additionally, compliance with radiological protection legislation and the dose estimation;
+- k.<sup>[^66]</sup> for accompanying examinations involving ionising radiation: additionally, compliance with radiological protection legislation and the dose estimation, in cases unless an opinion from the FOPH has to be sought in accordance with Article 36*a* paragraph 4;
 - l. other areas, where this is necessary to assess the protection of participants.
 
 ###### Art. 26 Procedure and deadlines
@@ -395,7 +494,7 @@ The responsible ethics committee shall review:
 
 <sup>3</sup> If the ethics committee requests additional information in accordance with Article 24 paragraph 2, the clock shall be stopped until this information has been received.
 
-<sup>4</sup> It shall inform the Agency of its decision in the case of Category B and C clinical trials.
+<sup>4</sup> It shall inform Swissmedic of its decision in the case of Category B and C clinical trials.
 
 ###### Art. 27 Multicentre clinical trials
 
@@ -407,69 +506,51 @@ The responsible ethics committee shall review:
 
 <sup>4</sup> At the request of the lead committee, the coordinating investigator shall submit the required number of copies of the application documents specified in Annex 3 to the ethics committees responsible at the other trial sites (ethics committees concerned). These shall review the local conditions and inform the lead committee of their assessment within 15 days.
 
-<sup>5</sup> The lead committee shall reach a decision within 45 days of acknowledgement of receipt of the formally correct application. It shall inform the ethics committees concerned of its decision and the Agency in the case of Category B and C clinical trials.
+<sup>5</sup> The lead committee shall reach a decision within 45 days of acknowledgement of receipt of the formally correct application. It shall inform the ethics committees concerned of its decision and Swissmedic in the case of Category B and C clinical trials.
 
-###### Art. 28 Procedure for investigations involving radiation sources
+###### Art. 28<sup>[^67]</sup>
 
-<sup>1</sup> In the case of investigations involving radiation sources, the investigator shall additionally submit to the responsible ethics committee the documents specified in Annex 3 number 5. Subject to the provisions of the following paragraphs, the authorisation procedure is governed by Articles 24–27 and 29.
+###### Art. 29 Modifications
 
-<sup>2</sup>
+<sup>1</sup> Substantial modifications to an approved clinical trial must be approved by the ethics committee before being implemented. Exempt from this requirement are measures which have to be taken immediately in order to protect the participants.
 
-The investigator shall additionally submit to the FOPH the application documents specified in Annex 3 number 6, informing the ethics committee at the same time, if the effective dose per person, taking the uncertainty factor into account, is more than 5 mSv per year and:
-
-- a. a radiopharmaceutical is used which is not authorised in Switzerland;
-- b. a radiopharmaceutical is used which is authorised in Switzerland, and the intervention in question is not a routine nuclear medicine examination; or
-- c. some other radioactive source[^32] is used.
-
-<sup>3</sup> The FOPH shall deliver an opinion for the ethics committee on compliance with radiological protection legislation and on the dose estimation.
-
-<sup>4</sup>
-
-The ethics committee shall grant authorisation if:
-
-- a. the requirements covered by Article 25 are met; and
-- b. the FOPH has raised no objections to the clinical trial.
-
-<sup>5</sup> It shall reach a decision within 45 days of acknowledgement of receipt of the formally correct application documents. It shall inform the FOPH of its decision.
-
-###### Art. 29 Changes
-
-<sup>1</sup> Significant changes to an authorised clinical trial must be authorised by the ethics committee before being implemented. Exempt from this requirement are measures which have to be taken immediately in order to protect the participants.
-
-<sup>2</sup> The investigator shall submit to the ethics committee any application documents specified in Annex 3 which are affected by the change. At the same time, the investigator shall provide information on the reasons for the change.
+<sup>2</sup> The investigator shall submit to the ethics committee any application documents specified in Annex 3 which are affected by the modification. At the same time, the investigator shall provide information on the reasons for the modification.
 
 <sup>3</sup>
 
-The following are considered to be significant changes:
+The following are considered to be substantial modifications:
 
-- a. changes affecting the participants’ safety and health, or their rights and obligations;
-- b. changes to the protocol, and in particular changes based on new scientific knowledge which concern the trial design, the method of investigation, the endpoints or the form of statistical analysis;
-- c. a change of trial site, or conducting the clinical trial at an additional site; or
-- d. a change of sponsor, coordinating investigator or investigator responsible at a trial site.
+- a. modifications affecting the participants’ safety and health, or their rights and obligations;
+- b. modifications to the protocol, and in particular modifications based on new scientific knowledge which concern the trial design, the method of investigation, the endpoints or the form of statistical analysis;
+- c. a change of trial site, or conducting the clinical trial at an additional site;
+- d. a change of sponsor, coordinating investigator or investigator responsible at a trial site; or
+- e.<sup>[^68]</sup> the extension of a deadline in accordance with Articles 23, 23*a* and 50; in the application to the ethics committee, the investigator shall indicate whether the application documents are still up-to-date, particularly with regard to the scientific relevance of the question; if this is not the case, the investigator shall submit updated application documents.
 
-<sup>4</sup> The ethics committee shall reach a decision on significant changes within 30 days. Article 26 applies *mutatis mutandis*.
+<sup>4</sup> The ethics committee shall reach a decision on substantial modifications within 30 days. Article 26 applies *mutatis mutandis*.
 
-<sup>5</sup> If a site at which a clinical trial is to be additionally conducted does not lie within the responsibility of the ethics committee which granted authorisation, the procedure is governed by Article 27*mutatis mutandis*.
+<sup>5</sup> If a site at which a clinical trial is to be additionally conducted does not lie within the responsibility of the ethics committee which granted approval, the procedure is governed by Article 27*mutatis mutandis*.
 
-<sup>6</sup> Other changes must be notified to the ethics committee in the annual safety report specified in Article 43.
+<sup>6</sup> Other modifications must be notified to the ethics committee in the annual safety report specified in Article 43.
 
-## Section 3 Procedure for the Swiss Agency for Medicinal Products, In Vitro Diagnostic Medical Devices or Combinations under Article 2 letters f–h MedDO
+## Section 3: Procedure before Swissmedic
 
-###### Art. 30[^33] Exemption from mandatory authorisation
+###### Art. 30[^69] Exemption from mandatory approval
 
-Category A clinical trials are exempted from the requirement for authorisation from the Agency as specified in Article 54 paragraph 1 TPA.
+Category A clinical trials are exempted from the requirement for approval by Swissmedic as specified in Article 54 paragraph 1 TPA.
 
 ###### Art. 31 Application
 
-<sup>1</sup> The sponsor shall submit to the Agency the application documents specified in Annex 4 for review.
+<sup>1</sup> The sponsor shall submit to Swissmedic the application documents specified in Annex 4 for review.
 
-<sup>2</sup> The Agency may request additional information.
+<sup>1bis</sup> Swissmedic may prepare a list of specific documents in accordance with the content of Annex 4 that are required for submission of the application.<sup>[^70]</sup>
+
+<sup>2</sup> Swissmedic may request additional information.
 
 ###### Art. 32 Review areas
 
 <sup>1</sup>
 
-For clinical trials of medicinal products, the Agency shall review:
+For clinical trials of medicinal products, Swissmedic shall review:
 
 - a. the completeness of the application;
 - b. the safety of the medicinal product, and in particular the preclinical and clinical pharmacology, toxicology, formulation and pharmacokinetics, and the proposed dosage and indication;
@@ -488,213 +569,259 @@ For clinical trials of products under Article 2*a* paragraph 2 TPA, it shall rev
 
 ###### Art. 33 Procedure and deadlines
 
-<sup>1</sup> The Agency shall acknowledge receipt of the application within 7 days and notify the sponsor of any formal deficiencies in the application documents.
+<sup>1</sup> Swissmedic shall acknowledge receipt of the application within 7 days and notify the sponsor of any formal deficiencies in the application documents.
 
-<sup>2</sup> It shall reach a decision within 30 days of acknowledgement of receipt of the formally correct application documents.
+<sup>2</sup> Swissmedic shall reach a decision within 30 days of acknowledgement of receipt of the formally correct application documents.
 
-<sup>3</sup> If a medicinal product or product under Article 2*a* paragraph 2 TPA is to be used in persons for the first time or manufactured in a new process, this deadline may be extended by a maximum of 30 days. The Agency shall inform the sponsor of the extended deadline.
+<sup>3</sup> If a medicinal product or product under Article 2*a* paragraph 2 TPA is to be used in persons for the first time or manufactured in a new process, this deadline may be extended by a maximum of 30 days. Swissmedic shall inform the sponsor of the extended deadline.
 
-<sup>4</sup> If the Agency requests additional information in accordance with Article 31 paragraph 2, the clock shall be stopped until this information has been received.
+<sup>4</sup> If Swissmedic requests additional information in accordance with Article 31 paragraph 2, the clock shall be stopped until this information has been received.
 
-<sup>5</sup> The Agency shall inform the responsible ethics committee and other competent cantonal authorities of its decision.
+<sup>5</sup> Swissmedic shall inform the responsible ethics committee and other competent cantonal authorities of its decision.
 
-###### Art. 34 Changes
+###### Art. 34 Modifications
 
-<sup>1</sup> Significant changes to an authorised clinical trial must be authorised by the Agency before being implemented. Exempt from this requirement are measures which have to be taken immediately in order to protect the participants.
+<sup>1</sup> Substantial modifications to an approved clinical trial must be approved by Swissmedic before being implemented. Exempt from this requirement are measures which have to be taken immediately in order to protect the participants.
 
-<sup>2</sup> The sponsor must submit to the Agency any application documents specified in Annex 4 which are affected by the change. At the same time, the sponsor shall provide information on the reasons for the change.
+<sup>2</sup> The sponsor must submit to Swissmedic any application documents specified in Annex 4 which are affected by the modification. At the same time, the sponsor shall provide information on the reasons for the modification.
 
 <sup>3</sup>
 
-The following are considered to be significant changes:
+The following are considered to be substantial modifications:
 
-- a. changes to the medicinal product or product under Article 2*a* paragraph 2 TPA, or to its administration or use;
-- b. changes based on new preclinical or clinical data which may affect product safety; or
-- c. changes concerning the production of the medicinal product or product under Article 2*a* paragraph 2 TPA which may affect product safety.
+- a. modifications to the medicinal product or product under Article 2*a* paragraph 2 TPA, or to its administration or use;
+- b. modifications based on new preclinical or clinical data which may affect product safety;
+- c. modifications concerning the production of the medicinal product or product under Article 2*a* paragraph 2 TPA which may affect product safety; or
+- d.<sup>[^71]</sup> the extension of a deadline in accordance with Articles 23 and 23*a*; in the application to Swissmedic, the sponsor shall indicate whether the application documents are still up-to-date, particularly with regard to medicinal product safety and quality; if this is not the case, the sponsor shall submit updated application documents.
 
-<sup>4</sup> The Agency shall reach a decision within 30 days after receipt of the complete application documents affected by the change. Article 33 applies *mutatis mutandis*.
+<sup>4</sup> Swissmedic shall reach a decision within 30 days after receipt of the complete application documents affected by the modification. Article 33 applies *mutatis mutandis*.
 
-<sup>5</sup> Other changes which affect the documents submitted to the Agency must be notified to the Agency as quickly as possible.
+<sup>5</sup> Other modifications which affect the documents submitted to Swissmedic must be notified to Swissmedic as quickly as possible.
 
-## Section 4 Special Provisions for Clinical Trials of Gene Therapy, for Clinical Trials of Genetically Modified or Pathogenic Organisms, and for Clinical Trials involving Ionising Radiation
+## Section 4 Special Provisions for Clinical Trials of Gene Therapy, for Clinical Trials of Genetically Modified or Pathogenic Organisms, and for Clinical Trials in which Ionising Radiation is used<sup>[^72]</sup>
 
 ###### Art. 35 Clinical trials of gene therapy and clinical trials of genetically modified or pathogenic organisms
 
-<sup>1</sup> For Category B and C clinical trials of gene therapy and for clinical trials of genetically modified or pathogenic organisms as defined in Article 22, the documents specified in Annex 4 number 4 must be submitted to the Agency.
+<sup>1</sup> For Category B and C clinical trials of gene therapy and for clinical trials of genetically modified or pathogenic organisms as defined in Article 22, the documents specified in Annex 4 number 1 must be submitted to Swissmedic.<sup>[^73]</sup>
 
-<sup>2</sup> Before granting authorisation, the Agency shall seek opinions from the Swiss Expert Committee for Biosafety (SECB), the Federal Office for the Environment (FOEN) and the FOPH.
+<sup>2</sup> Before granting approval, Swissmedic shall seek opinions from the Swiss Expert Committee for Biosafety (SECB), the Federal Office for the Environment (FOEN) and the FOPH.
 
-<sup>3</sup> In addition to the areas specified in Article 32, it shall review whether the quality and biological safety of the product are guaranteed with regard to the participants and to human health and the environment.
+<sup>3</sup> In addition to the areas specified in Article 32, Swissmedic shall review whether the quality and biological safety of the product are guaranteed with regard to the participants and to human beings and the environment.
 
 <sup>4</sup>
 
-It shall grant authorisation if:
+It shall grant approval if:
 
-- a. the SECB has confirmed the quality and biological safety of the product with regard to the participants and to human health and the environment; and
+- a. the SECB has confirmed the quality and biological safety of the product with regard to the participants and to human beings and the environment; and
 - b. no objections to the clinical trial have been raised by the FOPH or by the FOEN, based on the assessment of the environmental data.
 
-<sup>5</sup> The Agency shall grant authorisation within 60 days of acknowledgement of receipt of the formally correct application documents. The Agency shall inform the competent federal and cantonal authorities of its decision.
+<sup>5</sup> Swissmedic shall make a decision within 60 days of acknowledgement of receipt of the formally correct application documents. It shall inform the competent federal and cantonal authorities of its decision.<sup>[^74]</sup>
 
-<sup>6</sup> Authorisations shall remain valid for the duration of the clinical trial, but for no longer than five years after they are granted.
+<sup>6</sup> …<sup>[^75]</sup>
 
-<sup>7</sup> The Agency, the FOPH and the FOEN shall jointly issue guidelines on assessment of risks to human health and the environment.
+<sup>7</sup> Swissmedic, the FOPH and the FOEN shall jointly issue guidelines on assessment of risks to human beings and the environment.
 
-###### Art. 36 Clinical trials of medicinal products or products under Article 2a paragraph 2 TPA capable of emitting ionising radiation
+###### Art. 36 Clinical trials of medicinal products capable of emitting ionising radiation<sup>[^76]</sup>
 
-<sup>1</sup> For Category B and C clinical trials of medicinal products or products under Article 2*a* paragraph 2 TPA capable of emitting ionising radiation, the documents specified in Annex 4 number 5 must additionally be submitted to the Agency.
+<sup>1</sup> For Category B and C clinical trials of medicinal products capable of emitting ionising radiation, the documents specified in Annex 4 number 5 must additionally be submitted to Swissmedic.<sup>[^77]</sup>
 
-<sup>2</sup> In the case of Category C clinical trials, the Agency shall seek an opinion from the FOPH before granting authorisation. The FOPH shall review compliance with radiological protection legislation and the dose estimation.
+<sup>2</sup> In the case of Category C clinical trials, Swissmedic shall seek an opinion from the FOPH before granting approval. The FOPH shall review compliance with radiological protection legislation and the dose estimation.<sup>[^78]</sup>
 
 <sup>3</sup>
 
-The Agency shall grant authorisation if:
+Swissmedic shall grant approval if:
 
 - a. the requirements covered by Article 32 are met; and
 - b. the FOPH has raised no objections to the clinical trial.
 
-<sup>4</sup> The Agency shall reach a decision on Category C clinical trials within 60 days of acknowledgement of receipt of the formally correct application documents. It shall inform the FOPH of its decision.
+<sup>4</sup> Swissmedic shall reach a decision on Category C clinical trials within 60 days of acknowledgement of receipt of the formally correct application documents. Swissmedic shall inform the FOPH of its decision.
+
+<sup>5</sup> …<sup>[^79]</sup>
+
+###### Art. 36a<sup>[^80]</sup> Procedure for accompanying examinations involving ionising radiation
+
+<sup>1</sup> In the case of accompanying examinations involving ionising radiation, the investigator shall submit to the responsible ethics committee the additional application documents specified in Annex 3 number 5. Subject to the provisions of paragraphs 2–6, the approval procedure is governed by Articles 24–27 and 29.
+
+<sup>2</sup>
+
+The investigator shall additionally submit to the FOPH the application documents specified in Annex 3 number 6 if:
+
+- a. a radiopharmaceutical employed is not used in accordance with the authorisation or is not authorised in Switzerland;
+- b.
+  a medical device employed which is capable of emitting ionising radiation:
+  - 1. is not used in accordance with the instructions for use, or
+  - 2. does not bear a conformity marking in accordance with Article 13 MedDO<sup>[^81]</sup>; or
+- c. some other radioactive source is used.
+
+<sup>3</sup> If additional documentation has to be submitted in accordance with paragraph 2, the investigator shall inform the ethics committee accordingly.
+
+<sup>4</sup> The FOPH shall, within a reasonable period, deliver an opinion for the ethics committee on compliance with radiological protection legislation and on the dose estimation.
 
 <sup>5</sup>
 
-In the case of Category C clinical trials, it shall transmit to the FOPH directly after receipt:
+The ethics committee shall grant approval if:
 
-- a. the final report specified in Article 38 paragraph 3 including all information of relevance for radiological protection, and in particular a retrospective participant dose estimation, unless stipulations to the contrary have been made by the FOPH;
-- b. the reports specified in Article 41 paragraph 2 and Article 42 paragraph 1.
+- a. the requirements covered by Article 25 are met; and
+- b. after discussion of the opinion specified in paragraph 4, there are no remaining objections to the clinical trial.
 
-## Section 5 Notifications and Reporting
+<sup>6</sup> It shall reach a decision within 45 days after acknowledgement of receipt of the formally correct application documents. It shall inform the FOPH of its decision.
 
-###### Art. 37 Notification of safety and protective measures
+## Section 5 Documentation, Notifications and Reporting<sup>[^82]</sup>
+
+###### Art. 37 For safety and protective measures<sup>[^83]</sup>
 
 <sup>1</sup> If immediate safety and protective measures have to be taken during the conduct of a clinical trial, the investigator shall notify the ethics committee of these measures, and of the circumstances necessitating them, within 7 days.
 
 <sup>2</sup> In the case of clinical trials of products under Article 2*a* paragraph 2 TPA, this notification shall be made within 2 days.
 
-<sup>3</sup> For Category B and C clinical trials, the notifications specified in paragraphs 1 and 2 shall be made to the Agency. This obligation rests on the sponsor.
+<sup>3</sup> For Category B and C clinical trials, the notifications specified in paragraphs 1 and 2 shall additionally be made to Swissmedic. This obligation rests on the sponsor.<sup>[^84]</sup>
 
-###### Art. 38 Notification and reporting upon completion, discontinuation or interruption of a clinical trial
+###### Art. 38<sup>[^85]</sup> For the first visit and for completion, premature termination, interruption and resumption of a clinical trial
 
-<sup>1</sup> The investigator shall notify the ethics committee of the completion of the clinical trial in Switzerland within 90 days. Completion of a clinical trial is marked by the last participant’s final follow-up visit, in the absence of provisions to the contrary in the protocol.
+<sup>1</sup>
 
-<sup>2</sup> The investigator shall notify the ethics committee of the discontinuation or interruption of the clinical trial within 15 days. In the notification, the reasons for the discontinuation or interruption shall be stated.
+The investigator shall notify the ethics committee, within 30 days, of:
 
-<sup>3</sup> The investigator shall submit a final report to the ethics committee within a year after completion or discontinuation of the clinical trial, unless a longer period is specified in the protocol.
+- a. the first visit of the first participant in the clinical trial in Switzerland; and
+- b. the completion of the clinical trial in Switzerland.
 
-<sup>4</sup> If a multicentre clinical trial is discontinued or interrupted at one of the trial sites, the coordinating investigator shall also notify the responsible ethics committee concerned in accordance with paragraph 2.
+<sup>1bis</sup> The investigator shall notify the ethics committee, within 90 days, of the global completion of a multinational clinical trial.
 
-<sup>5</sup> For Category B and C clinical trials, the notifications and reports specified in paragraphs 1–3 shall be made to the Agency. These obligations rest on the sponsor.
+<sup>1ter</sup> Completion of a clinical trial is marked by the last participant’s final follow-up visit, in the absence of provisions to the contrary in the protocol.
 
-###### Art. 39 Documentation of adverse events (AE) in clinical trials of medicinal products
+<sup>2</sup> The investigator shall notify the ethics committee of the premature termination, interruption or resumption of the clinical trial within 15 days. In the notification, the reasons for the premature termination, interruption or resumption must be stated. An interruption lasting for more than two years is considered to be a premature termination.
 
-<sup>1</sup> If, in the course of a Category C clinical trial of medicinal products, adverse events which are not to be classified as serious occur in participants, they must be documented by the investigator in a standardised manner.
+<sup>3</sup> The investigator shall submit a summary final report to the ethics committee within a year of the completion or premature termination of the clinical trial, unless a longer period is specified in the protocol.
 
-<sup>2</sup> Adverse events occurring in the course of a Category B clinical trial must be documented in a standardised manner, if this is envisaged in the protocol or was requested by the authorities responsible for authorisation.
+<sup>4</sup> If a multicentre clinical trial is terminated prematurely, interrupted or resumed at one of the trial sites, the coordinating investigator shall also notify the ethics committee concerned in accordance with paragraph 2.
+
+<sup>5</sup> For Category B and C clinical trials, the notifications and reports specified in paragraphs 1–3 shall additionally be made to Swissmedic. These obligations rest on the sponsor.
+
+###### Art. 39 For adverse events (AE) in clinical trials of medicinal products<sup>[^86]</sup>
+
+<sup>1</sup> If adverse events occur in the course of a Category C clinical trial, they must be documented by the investigator in a standardised manner.<sup>[^87]</sup>
+
+<sup>1bis</sup> In the protocol for Category C clinical trials, the sponsor may, in justified exceptional cases, waive the documentation requirements for adverse events identified as not critical to the safety evaluation.<sup>[^88]</sup>
+
+<sup>2</sup>
+
+If adverse events occur in the course of a Category B clinical trial, they must be documented by the investigator in a standardised manner if:
+
+- a. the adverse events are identified in the protocol as critical to the safety evaluation; or
+- b. this was requested by the authorities responsible for approval.<sup>[^89]</sup>
 
 <sup>3</sup> For Category A clinical trials, there is no obligation to document adverse events.
 
 <sup>4</sup> The definition of adverse events is governed by the rules of Good Clinical Practice as specified in Annex 1 number 2.
 
-###### Art. 40 Serious adverse events (SAE) in clinical trials of medicinal products
+###### Art. 40 For serious adverse events (SAE) in clinical trials of medicinal products[^90]
 
-<sup>1</sup> If, in the course of a clinical trial, serious adverse events occur in participants, the investigator must document these in a standardised manner and notify the sponsor within 24 hours after they become known. Events which are not to be reported according to the protocol are exempted.
+<sup>1</sup> If, in the course of a clinical trial, serious adverse events occur in participants, the investigator must document these in a standardised manner and report them to the sponsor within 24 hours after they become known. Events which are not to be reported according to the protocol are exempted.
 
-<sup>2</sup> In the absence of provisions to the contrary in the protocol, the investigator shall notify the responsible ethics committee of a fatal serious adverse event occurring at a trial site in Switzerland within 7 days.
-
-<sup>3</sup> In the case of a multicentre clinical trial, the coordinating investigator shall also report events as specified in paragraph 2 to the responsible ethics committee concerned within the same period.
+<sup>2</sup> and<sup>3</sup> …<sup>[^91]</sup>
 
 <sup>4</sup> The definition of serious adverse events is governed by the rules of Good Clinical Practice as specified in Annex 1 number 2.
 
-###### Art. 41 Suspected unexpected serious adverse reactions (SUSAR) in clinical trials of medicinal products
+###### Art. 41 For suspected unexpected serious adverse reactions (SUSAR) in clinical trials of medicinal products<sup>[^92]</sup>
 
-<sup>1</sup> If, in the course of a clinical trial, a suspected unexpected serious adverse reaction occurs in participants, the investigator must document this in a standardised manner and notify the sponsor within 24 hours after it becomes known.
+<sup>1</sup> If, in the course of a clinical trial, a suspected unexpected serious adverse reaction occurs in a participant, the investigator must document this in a standardised manner and report it to the sponsor within 24 hours after it becomes known.<sup>[^93]</sup>
 
-<sup>2</sup> The investigator shall notify the responsible ethics committee of a fatal suspected unexpected serious adverse reaction occurring in Switzerland within 7 days, and of any other suspected unexpected serious adverse reaction within 15 days.
+<sup>2</sup> The investigator shall report a suspected unexpected adverse reaction with life-threatening or fatal consequences occurring in Switzerland to the responsible ethics committee within 7 days, and any other suspected unexpected serious adverse reaction within 15 days.<sup>[^94]</sup>
 
-<sup>3</sup> If, in the case of a multicentre clinical trial, a suspected unexpected serious adverse reaction occurs at one of the trial sites, the coordinating investigator shall also notify the responsible ethics committee concerned in accordance with paragraph 2, within the same period.
+<sup>3</sup> If, in the case of a multicentre clinical trial, a suspected unexpected serious adverse reaction occurs at one of the trial sites in Switzerland, the coordinating investigator shall also report it to the ethics committee concerned in accordance with paragraph 2, within the same period.<sup>[^95]</sup>
 
-<sup>4</sup> For Category B and C clinical trials, the notifications specified in paragraph 2 shall also be made to the Agency. This obligation rests on the sponsor. For Category A clinical trials, the sponsor is subject to the notification requirements specified in Article 59 paragraphs 1 and 2 TPA.
+<sup>4</sup> For Category B and C clinical trials, the reports specified in paragraph 2 shall also be made to Swissmedic. This obligation rests on the sponsor. For Category A clinical trials, the sponsor is subject to the notification requirements specified in Article 59 paragraphs 1 and 2 TPA.
 
-<sup>5</sup> The definition of a suspected unexpected serious adverse reaction is governed by the rules of Good Clinical Practice as specified in Annex 1 number 2.
+<sup>4bis</sup> The requirements specified in paragraphs 1*–*4 also apply if the investigator or the sponsor becomes aware of a suspected unexpected serious adverse reaction which has occurred after completion of the clinical trial in Switzerland, or if the investigator or the sponsor only becomes aware of a suspected reaction of this kind after completion of the clinical trial.<sup>[^96]</sup>
 
-###### Art. 42[^34] Serious adverse events (SAE) and deficiencies in products under Article 2a paragraph 2 TPA in clinical trials of such products
+<sup>5</sup> The definition of a suspected unexpected serious adverse reaction is governed by the rules of Good Clinical Practice as specified in Annex 1 number 2.<sup>[^97]</sup>
+
+###### Art. 42[^98] For serious adverse events (SAE) and deficiencies in clinical trials of products under Article 2a paragraph 2 TPA<sup>[^99]</sup>
 
 <sup>1</sup>
 
-The investigator shall, within 7 days, notify the responsible ethics committee of the following:
+The investigator shall, within 7 days, report to the responsible ethics committee:
 
 - a.
   serious adverse events which occur in participants in Switzerland in the course of a Category C clinical trial of products under Article 2*a* paragraph 2 TPA and where it cannot be excluded that the events are attributable:
   - 1. to the product under investigation, or
   - 2. to an intervention undertaken in the clinical trial;
-- b. deficiencies in the product under Article 2*a* paragraph 2 TPA under investigation that could have led to serious adverse events if suitable action had not been taken, intervention had not been made, or circumstances had been less fortunate.
+- b. deficiencies in the product under Article 2*a* paragraph 2 TPA under investigation that might have led to serious adverse events if appropriate action had not been taken, intervention had not occurred, or circumstances had been less fortunate.
 
-<sup>2</sup> If, in the case of a multicentre clinical trial at one of the trial sites, serious adverse events or deficiencies occur deficiencies in the product under Article 2*a* paragraph 2 TPA under investigation, the coordinating investigator shall also notify the responsible ethics committee concerned.
+<sup>2</sup> If in the case of a multicentre clinical trial, at one of the trial sites, serious adverse events or deficiencies in the product under Article 2*a* paragraph 2 TPA under investigation occur, the coordinating investigator shall also report them to the ethics committee concerned.<sup>[^100]</sup>
 
-<sup>3</sup> For a Category C clinical trial, the notifications specified in paragraph 1 shall also be made to the Agency. This obligation rests on the sponsor. In addition, the sponsor shall notify the Agency of any events occurring or deficiencies in the product under Article 2*a* paragraph 2 TPA under investigation observed abroad. In the case of a Category A clinical trial, the sponsor is subject to the reporting requirements specified in Article 15 paragraph 1 MedDO[^35] in its version of 1 January 2002[^36] in application of Article 103 paragraph 2 MedDO.
+<sup>3</sup> For a Category C clinical trial, the reports specified in paragraph 1 shall also be made to Swissmedic. This obligation rests on the sponsor. In addition, the sponsor shall report to Swissmedic any events occurring or deficiencies in the product under Article 2*a* paragraph 2 TPA under investigation observed abroad. In the case of a Category A clinical trial, the sponsor is subject to the reporting requirements specified in Article 15 paragraph 1 MedDO[^101] in its version of 1 January 2002[^102] in application of Article 103 paragraph 2 MedDO.
 
-<sup>4</sup> The definition of serious adverse events and deficiencies in products under Article 2*a* paragraph 2 TPA is governed by the rules of Good Clinical Practice as specified in Annex 1.
+<sup>4</sup> The definition of serious adverse events and deficiencies in products under Article 2*a* paragraph 2 TPA is governed by the rules of Good Clinical Practice as specified in Annex 1 number 2.
 
 ###### Art. 43 Reporting on the safety of participants
 
-<sup>1</sup> Once a year, the investigator shall present to the responsible ethics committee a list of events and deficiencies in the product under Article 2*a* paragraph 2 TPA under investigation and adverse reactions as specified in Articles 40–42 and, on this basis, shall submit a report on their severity and causal relationship to the intervention, and on the safety of participants (annual safety report, ASR).[^37]
+<sup>1</sup> Once a year, the investigator shall present to the responsible ethics committee a list of events and deficiencies in the product under Article 2*a* paragraph 2 TPA under investigation and adverse reactions as specified in Articles 40–42. On this basis, the investigator shall submit a report on their severity and causal relationship to the intervention, and on the safety of participants, and shall inform the ethics committee about the general progress of the clinical trial.<sup>[^103]</sup>
 
-<sup>2</sup> In the case of clinical trials also conducted abroad according to the same protocol, the events and deficiencies in the product under Article 2*a* paragraph 2 TPA under investigation and adverse reactions occurring abroad must also be included in the list and the report.[^38]
+<sup>2</sup> In the case of clinical trials also conducted abroad according to the same protocol, the events and deficiencies in the product under Article 2*a* paragraph 2 TPA under investigation and adverse reactions occurring abroad must also be included in the list and the report.[^104]
 
-<sup>3</sup> For Category B and C clinical trials, reports as specified in paragraphs 1 and 2 must also be submitted to the Agency. This obligation rests on the sponsor.
+<sup>3</sup> For Category B and C clinical trials, reports as specified in paragraphs 1 and 2 must also be submitted to Swissmedic. This obligation rests on the sponsor.
 
-###### Art. 44[^39] Assessment, notification and reporting on the use of radiation sources
+###### Art. 44[^105] For the use of ionising radiation<sup>[^106]</sup>
 
-<sup>1</sup> In clinical trials involving medicinal products or products under Article 2*a* paragraph 2 TPA capable of emitting ionising radiation, and in investigations using radiation sources, the investigator shall assess compliance with the dose guidance value in accordance with Article 45 of the Radiological Protection Ordinance of 26 April 2017[^40].
+<sup>1</sup> In clinical trials involving any use of ionising radiation, the investigator shall assess compliance with the dose constraint specified in Article 45 of the Radiological Protection Ordinance of 26 April 2017[^107].<sup>[^108]</sup>
 
-<sup>2</sup> If the permitted dose guidance value is exceeded at any time, the investigator shall notify the responsible ethics committee within seven working days of it becoming known.
+<sup>2</sup> If the permitted dose constraint is exceeded at any time, the investigator shall notify the responsible ethics committee within seven working days of it becoming known.
 
-<sup>3</sup> In the case of Category B and C clinical trials with medicinal products or products under Article 2*a* paragraph 2 TPA that emit ionising radiation, notification in accordance with paragraph 2 must also be given to the Agency. This obligation rests on the sponsor.
+<sup>3</sup> In the case of Category B and C clinical trials of medicinal products capable of emitting ionising radiation, notification in accordance with paragraph 2 must also be made to Swissmedic. This obligation rests on the sponsor.<sup>[^109]</sup>
 
-<sup>4</sup> The responsible ethics committee and the Agency may obtain specialist advice from the FOPH in order to assess the dose calculation or the dose estimation and to decide what further measures are required.
+<sup>4</sup> The responsible ethics committee and Swissmedic may obtain expert advice from the FOPH in order to assess the dose calculation or the dose estimation and to decide what further measures are required.
 
-<sup>5</sup> Within a year of the completion or discontinuation of a clinical trial which included investigations involving radioactive sources, the investigator shall submit to the FOPH a final report including all information of relevance for radiological protection, and in particular a retrospective participant dose estimation.
+<sup>5</sup> If any use is made of ionising radiation, the investigator shall document in the summary final report in accordance with Article 38, all information of relevance for radiological protection, and in particular the retrospective dose estimation for the participants.<sup>[^110]</sup>
 
-<sup>6</sup> The reporting requirements in accordance with paragraph 5 do not apply in the case of routine nuclear medicine examinations involving authorised radiopharmaceuticals.
+<sup>6</sup> The reporting requirements specified in paragraph 5 do not apply in the case of radiopharmaceuticals used in accordance with the authorisation and medical devices used in accordance with the instructions for use and bearing conformity markings as specified in Article 13 MedDO<sup>[^111]</sup>.<sup>[^112]</sup>
 
-<sup>7</sup> Within the framework of the opinion delivered in accordance with Article 28, or on request, the FOPH may specify further exemptions from the reporting requirements in accordance with paragraph 5.
+<sup>7</sup> Within the framework of the opinion delivered in accordance with Article 36*a*, or on request, the FOPH may specify further exemptions from the reporting requirements specified in paragraph 5.<sup>[^113]</sup>
+
+<sup>8</sup> The investigator shall forward the summary final report to the FOPH if the FOPH has delivered an opinion in accordance with Article 36 or 36*a*.<sup>[^114]</sup>
+
+###### Art. 44a<sup>[^115]</sup> Assumption of the investigator’s notification and reporting obligations by the sponsor
+
+Instead of the investigator, the sponsor may assume the notification and reporting obligations listed in this Section vis-à-vis the ethics committee or ethics committees, if this is provided for in the application documents.
 
 ###### Art. 45 Data retention requirements
 
-<sup>1</sup> The sponsor must retain all data relating to the clinical trial until the expiry date of the last batch supplied of the medicinal product under investigation or of the last product under Article 2*a* paragraph 2 TPA manufactured, but at least for ten years after the completion or discontinuation of the clinical trial. In the case of products under Article 2*a* paragraph 2 TPA that can be implanted, the retention period amounts to a minimum of 15 years.[^41]
+<sup>1</sup> The sponsor must retain all data relating to the clinical trial until the expiry date of the last batch supplied of the medicinal product under investigation or of the last product under Article 2*a* paragraph 2 TPA manufactured, but at least for twenty years after the completion or premature termination of the clinical trial.<sup>[^116]</sup>
 
-<sup>2</sup> The investigator must retain all documents required for the identification and follow-up of participants, and all other original data, for at least ten years after the completion or discontinuation of the clinical trial. In the case of products under Article 2*a* paragraph 2 TPA that can be implanted, the retention period amounts to a minimum of 15 years.[^42]
+<sup>2</sup> The investigator must retain all documents required for the identification and follow-up of participants, and all other original data, for at least twenty years after the completion or premature termination of the clinical trial.<sup>[^117]</sup>
 
 <sup>3</sup> For clinical trials of transplant products and for clinical trials of blood and blood products, the retention requirements are governed by Article 40 paragraph 1 TPA.
 
 ## Section 6 Inspections and Official Measures
 
-###### Art. 46 Agency inspections
+###### Art. 46 Swissmedic inspections
 
-<sup>1</sup> The Agency is entitled to inspect all clinical trials of medicinal products, products under Article 2*a* paragraph 2 TPA or transplant products.
+<sup>1</sup> Swissmedic is entitled to inspect all clinical trials of medicinal products, products under Article 2*a* paragraph 2 TPA or transplant products.
 
-<sup>2</sup> If the Agency carries out inspections, it shall inform in advance the responsible ethics committee and other competent cantonal and federal authorities. They may participate in the inspection.
+<sup>2</sup> If Swissmedic carries out inspections, it shall inform in advance the responsible ethics committee and other competent cantonal and federal authorities. They may participate in the inspection.
 
-<sup>3</sup> The Agency’s powers are governed by Article 62 of the Medicinal Products Authorisation Ordinance of 14 November 2018[^43].
+<sup>3</sup> Swissmedic’s powers are governed by Article 62 of the Medicinal Products Authorisation Ordinance of 14 November 2018[^118].
 
-<sup>4</sup> The Agency may additionally carry out inspections abroad at the sponsor’s expense, if this is necessary to assess the clinical trial conducted in Switzerland. The sponsor must be informed in advance.
+<sup>4</sup> Swissmedic may additionally carry out inspections abroad at the sponsor’s expense, if this is necessary to assess the clinical trial conducted in Switzerland. The sponsor must be informed in advance.
 
-<sup>5</sup> The Agency shall inform the responsible ethics committee and other competent cantonal and federal authorities of the results of the inspection.
+<sup>5</sup> Swissmedic shall inform the responsible ethics committee and other competent cantonal and federal authorities of the results of the inspection.
 
-###### Art. 47 Official measures of the Agency
+###### Art. 47 Official measures of Swissmedic
 
-The Agency may revoke or suspend the authorisation granted or make the continuation of the clinical trial subject to additional conditions, in particular if:
+Swissmedic may revoke or suspend the approval granted or make the continuation of the clinical trial subject to additional conditions, in particular if:
 
 - a. the safety or health of participants is at risk, particularly as a result of inadequate product safety or manufacturing defects;
 - b. the quality of the data collected is poor;
-- c. the clinical trial is not conducted in accordance with the application documents approved by the Agency or by the ethics committee;
-- d. the authorisation and notification requirements have not been complied with.
+- c. the clinical trial is not conducted in accordance with the application documents approved by Swissmedic or by the ethics committee;
+- d. the approval and reporting requirements have not been complied with.
 
 ###### Art. 48 Coordination and information
 
-<sup>1</sup> The responsible ethics committee, the Agency and the other competent cantonal authorities shall coordinate in advance the official measures to be taken.
+<sup>1</sup> The responsible ethics committee, Swissmedic and the other competent cantonal authorities shall coordinate in advance the official measures to be taken.
 
 <sup>2</sup> The right is reserved to take measures which have to be ordered without delay in order to protect the safety or health of the persons concerned. The ethics committees and the other competent federal and cantonal authorities shall immediately inform each other about such measures.
 
-# Chapter 3 Authorisation and Notification Procedures for Clinical Trials of the Transplantation of Human Organs, Tissues and Cells
+# Chapter 3 Approval and Notification Procedures for Clinical Trials on the Transplantation of Human Organs, Tissues and Cells
 
 ## Section 1 General Provisions
 
@@ -706,23 +833,29 @@ The Agency may revoke or suspend the authorisation granted or make the continuat
 
 <sup>3</sup> Clinical trials of the transplantation of embryonic and foetal tissues and cells come under Category C.
 
-###### Art. 50 Information and coordination in authorisation procedures
+###### Art. 50 Information and coordination in approval procedures and deadline for submission to the second authority responsible for approval<sup>[^119]</sup>
 
 <sup>1</sup> The investigator and the sponsor may simultaneously submit applications to the responsible ethics committee and to the FOPH.
 
+<sup>1bis</sup> For Category C clinical trials, the application must be submitted to the second authority within two years after approval has been granted by the first authority.<sup>[^120]</sup>
+
+<sup>1ter</sup> At the request of the approval holder, the first authority may extend the deadline specified in paragraph 1<sup>bis</sup>. Such a request constitutes a substantial modification to the clinical trial.<sup>[^121]</sup>
+
+<sup>1quater</sup> If the deadline specified in paragraph 1<sup>bis</sup> or the deadline extended in accordance with paragraph 1<sup>ter</sup> is exceeded, or if a request for a deadline extension in accordance with paragraph 1<sup>ter</sup> is rejected, then the approval granted shall lapse.<sup>[^122]</sup>
+
 <sup>2</sup> The responsible ethics committee and the FOPH shall inform each other about matters relating to the review areas specified both in Article 25 and in Article 53, and shall coordinate their assessments.
 
-## Section 2 Procedure for the Responsible Ethics Committee
+## Section 2 Procedure before the Responsible Ethics Committee
 
-###### Art. 51
+###### Art. 51<sup>[^123]</sup>
 
-For the procedure for the authorisation of clinical trials of transplantation by the responsible ethics committee, Articles 24–29 apply *mutatis mutandis*.
+For the procedure for the approval of clinical trials of transplantation by the responsible ethics committee, Articles 23*a*–27, 29 and 36*a* apply *mutatis mutandis*.
 
-## Section 3 Procedure for the FOPH
+## Section 3 Procedure before the FOPH
 
-###### Art. 52 Exemption from mandatory authorisation
+###### Art. 52 Exemption from mandatory approval
 
-Category A clinical trials are exempted from the requirement for authorisation from the FOPH specified in Article 36 paragraph 1 of the Transplantation Act.
+Category A clinical trials are exempted from the requirement for approval from the FOPH specified in Article 36 paragraph 1 of the Transplantation Act.
 
 ###### Art. 53 Review areas
 
@@ -734,7 +867,7 @@ For clinical trials of transplantation, the FOPH shall review:
 - d. the availability of the authorisations required in accordance with the Transplantation Act;
 - e. other areas, where this is necessary to assess the safety and quality of the organs, tissues or cells used.
 
-###### Art. 54 Authorisation procedure
+###### Art. 54 Approval procedure
 
 <sup>1</sup> The sponsor shall submit to the FOPH the application documents specified in Annex 4 for review.
 
@@ -742,42 +875,66 @@ For clinical trials of transplantation, the FOPH shall review:
 
 <sup>3</sup> For the procedure and deadlines, Article 33 applies *mutatis mutandis*.
 
-###### Art. 55 Changes
+###### Art. 55 Modifications
 
-<sup>1</sup> Significant changes to an authorised clinical trial must be authorised by the FOPH before being implemented. Exempt from this requirement are measures which have to be taken immediately in order to protect the participants.
+<sup>1</sup> Substantial modifications to an approved clinical trial must be approved by the FOPH before being implemented. Exempt from this requirement are measures which have to be taken immediately in order to protect the participants.
 
-<sup>2</sup> The sponsor must submit to the FOPH any application documents specified in Annex 4 which are affected by the change. At the same time, the sponsor shall provide information on the reasons for the change.
+<sup>2</sup> The sponsor must submit to the FOPH any application documents specified in Annex 4 which are affected by the modification. At the same time, the sponsor shall provide information on the reasons for the modification.
 
 <sup>3</sup>
 
-The following are considered to be significant changes:
+The following are considered to be substantial modifications:
 
-- a. new scientific knowledge, based in particular on new preclinical or clinical data, which affects the assessment of the safety of the organs, tissues or cells used; or
-- b. changes relating to the origin, the tests to be performed or the storage of the organs, tissues or cells used.
+- a. modifications due to new scientific knowledge, based in particular on new preclinical or clinical data, which affects the assessment of the safety of the organs, tissues or cells used;
+- b. modifications relating to the origin, the tests to be performed or the storage of the organs, tissues or cells used;
+- c.<sup>[^124]</sup> in the case of clinical trials of the transplantation of embryonic or foetal tissues and cells: modifications which may affect the safety of the participants; or
+- d.<sup>[^125]</sup> the extension of a deadline in accordance with Articles 23*a* and 50; in the application to the FOPH, the sponsor shall indicate whether the application documents are still up-to-date, particularly with regard to questions of the origin, safety and quality of the organs, tissues or cells used; if this is not the case, the sponsor shall submit updated application documents.
 
-<sup>4</sup> Also considered significant in the case of clinical trials of the transplantation of embryonic or foetal tissues and cells are changes which may affect the safety of the participants.
+<sup>4</sup> …<sup>[^126]</sup>
 
-<sup>5</sup> The FOPH shall reach a decision within 30 days of receipt of the complete set of application documents affected by the change. Article 33 applies *mutatis mutandis*.
+<sup>5</sup> The FOPH shall reach a decision within 30 days of receipt of the complete set of application documents affected by the modification. Article 33 applies *mutatis mutandis*.
 
-<sup>6</sup> Other changes which affect documents submitted to the FOPH must be notified to the FOPH as quickly as possible.
+<sup>6</sup> Other modifications which affect documents submitted to the FOPH must be notified to the FOPH as quickly as possible.
 
 ###### Art. 56 Special provisions for clinical trials of the transplantation of embryonic or foetal tissues and cells
 
-<sup>1</sup> The FOPH shall grant authorisation if, in addition to Article 53, the requirements specified in Article 34 of the Transplantation Ordinance of 16 March 2007[^44] are met.
+<sup>1</sup> The FOPH shall grant approval if, in addition to Article 53, the requirements specified in Article 34 of the Transplantation Ordinance of 16 March 2007[^127] are met.
 
-<sup>2</sup> It shall grant authorisation within 60 days or, in the case of significant changes, within 30 days after receipt of the complete application documents.
+<sup>2</sup> It shall grant approval within 60 days or, in the case of substantial modifications, within 30 days after receipt of the complete application documents.
 
 <sup>3</sup> For clinical trials of the transplantation of embryonic or foetal tissues and cells, Articles 35, 36 and 38 of the Transplantation Ordinance additionally apply.
 
-## Section 4 Notifications and Reporting
+## Section 4 Notifications and Reporting<sup>[^128]</sup>
 
-###### Art. 57
+###### Art. 57 Applicable provisions<sup>[^129]</sup>
 
-<sup>1</sup> For notifications and reporting in the case of clinical trials of transplantation, Articles 37–41, 43 and 44 apply *mutatis mutandis*.[^45]
+<sup>1</sup> For documentation, notifications and reporting in the case of clinical trials of transplantation, Articles 37–39, 44 and 44*a* apply *mutatis mutandis*.<sup>[^130]</sup>
 
-<sup>2</sup> The obligations which must be fulfilled under these provisions vis-à-vis the Agency are to be fulfilled, for clinical trials of transplantation, vis-à-vis the FOPH.
+<sup>2</sup> The obligations which must be fulfilled under these provisions vis-à-vis Swissmedic are to be fulfilled, for clinical trials of transplantation, vis-à-vis the FOPH.
 
 <sup>3</sup> For clinical trials of transplantation, the duties of the sponsor and the investigator concerning documentation, traceability and retention of records are governed by Articles 34 and 35 of the Transplantation Act.
+
+###### Art. 57a<sup>[^131]</sup> Reporting of serious adverse events
+
+<sup>1</sup> If, in the course of a clinical trial, serious adverse events occur in participants, the investigator must document these in a standardised manner and report them to the sponsor within 24 hours after they become known. Events which are not to be reported according to the protocol are exempted.
+
+<sup>2</sup> The investigator shall report a serious adverse event with life-threatening or fatal consequences occurring in Switzerland to the responsible ethics committee within 7 days, and any other serious adverse event within 15 days.
+
+<sup>3</sup> If, in the case of a multicentre clinical trial, a serious adverse event occurs at one of the trial sites in Switzerland, the coordinating investigator shall also report it to the ethics committee concerned in accordance with paragraph 2, within the same period.
+
+<sup>4</sup> For Category C clinical trials, the reports specified in paragraph 2 shall also be made to the FOPH. This obligation rests on the sponsor.
+
+<sup>5</sup> The requirements specified in paragraphs 1*–*4 are also applicable if the investigator or the sponsor become aware of a serious adverse event which has occurred after completion of the clinical trial in Switzerland, or if the investigator or the sponsor only become aware of such an event after completion of the clinical trial.
+
+<sup>6</sup> The definition of serious adverse events is governed by the rules of Good Clinical Practice as specified in Annex 1 number 2.
+
+###### Art. 57b<sup>[^132]</sup> Reporting on the safety of participants
+
+<sup>1</sup> Once a year, the investigator shall present to the responsible ethics committee a list of events as specified in Article 57*a.*On this basis, the investigator shall submit a report on their severity and causal relationship to the intervention, and on the safety of participants, and shall inform the ethics committee about the general progress of the clinical trial.
+
+<sup>2</sup> In the case of clinical trials also conducted abroad according to the same protocol, the events occurring abroad must also be included in the list and the report.
+
+<sup>3</sup> For Category C clinical trials, reports as specified in paragraphs 1 and 2 must also be submitted to the FOPH. This obligation rests on the sponsor.
 
 ## Section 5 Inspections and Official Measures
 
@@ -791,9 +948,9 @@ The following are considered to be significant changes:
 
 <sup>1</sup>
 
-The FOPH may revoke or suspend the authorisation granted or make the continuation of the clinical trial subject to additional conditions, particularly if:
+The FOPH may revoke or suspend the approval granted or make the continuation of the clinical trial subject to additional conditions, particularly if:
 
-- a. it has reason to assume that the requirements are no longer met, the documents specified in Article 54 have been changed without due notification having been made, or the trial is not being conducted in accordance with these documents;
+- a. it has reason to assume that the requirements are no longer met, the documents specified in Article 54 have been modified without due notification having been made, or the trial is not being conducted in accordance with these documents;
 - b. such measures are necessitated by new information concerning safety or the scientific basis.
 
 <sup>2</sup> For the coordination of measures and the exchange of information between the FOPH, the responsible ethics committee and other competent cantonal authorities, Article 48 applies *mutatis mutandis*.
@@ -810,31 +967,33 @@ This Chapter applies to clinical trials which are neither trials of medicinal pr
 
 <sup>1</sup>
 
-A clinical trial comes under Category A if the health-related intervention investigated:
+A clinical trial comes under Category A if the intervention investigated:<sup>[^133]</sup>
 
 - a. entails only minimal risks and burdens; or
 - b. is recognised as standard in guidelines prepared in accordance with internationally accepted quality criteria.
 
 <sup>2</sup>
 
-A clinical trial comes under Category B if the health-related intervention investigated:
+A clinical trial comes under Category B if the intervention investigated:<sup>[^134]</sup>
 
 - a. entails more than minimal risks and burdens; and
 - b. is not recognised as standard as specified in paragraph 1 letter b.
 
-## Section 2 Authorisation and Notification Procedures for the Responsible Ethics Committee
+## Section 2 Approval and Notification Procedures for the Responsible Ethics Committee
 
 ###### Art. 62 Applicable provisions
 
 The provisions which apply *mutatis mutandis* are:
 
-- a. for the authorisation procedure for clinical trials, Articles 24–29;
+- a.<sup>[^135]</sup> for the approval procedure for clinical trials, Articles 24–27, 29 and 36*a*;
+- a<sup>bis</sup>.<sup>[^136]</sup> for the setting of a time limit for the approval, Article 23*a*;
 - b. for the notification of safety and protective measures, Article 37 paragraph 1;
-- c. for notification and reporting upon completion, discontinuation or interruption of a clinical trial, Article 38 paragraphs 1–4;
+- c.<sup>[^137]</sup> for the notification of the first visit of the first participant and for notification and reporting upon completion, premature termination, interruption or resumption of a clinical trial, Article 38 paragraphs 1–4;
 - d. for reporting on the safety of participants, Article 43 paragraphs 1 and 2;
+- d<sup>bis</sup>.<sup>[^138]</sup> for notification and reporting in the case of accompanying examinations involving ionising radiation, Article 44;
 - e. for data retention requirements, Article 45 paragraph 2.
 
-###### Art. 63 Documentation and notification of serious adverse events
+###### Art. 63 Documentation and reporting of serious adverse events
 
 <sup>1</sup>
 
@@ -852,24 +1011,24 @@ A serious adverse event is defined as any event which:
 - c. is life-threatening or results in death; or
 - d. causes a congenital anomaly or birth defect.
 
-<sup>3</sup> If necessary in order to guarantee participants’ safety and health, further adverse events which must be documented or reported are to be designated in the protocol or at the request of the responsible ethics committee.
+<sup>3</sup> If necessary, in order to guarantee participants’ safety and health, further adverse events which must be documented or reported are to be designated in the protocol or at the request of the responsible ethics committee.
 
-<sup>4</sup> If, in the case of a multicentre clinical trial, serious adverse events occur at one of the trial sites, the coordinating investigator shall also report the events as specified in paragraphs 1 and 3 to the responsible ethics committee concerned, within the same period.[^46]
+<sup>4</sup> If, in the case of a multicentre clinical trial, serious adverse events occur at one of the trial sites, the coordinating investigator shall also report the events as specified in paragraphs 1 and 3 to the ethics committee concerned, within the same period.<sup>[^139]</sup>
 
 # Chapter 5 Registration
 
-###### Art. 64 Approvedregistries and data to be entered
+###### Art. 64 Approvedregisters and data to be entered
 
 <sup>1</sup>
 
-For an authorised clinical trial, the sponsor must register the data specified in Annex 5 number 1:
+For an approved clinical trial, the sponsor must register the data specified in Annex 5 number 1:
 
-- a. in a primary registry[^47] recognised by the World Health Organization (WHO); or
-- b. in the registry of the U.S. National Library of Medicine[^48].
+- a. in a primary registry[^140] recognised by the World Health Organization (WHO); or
+- b. in the registry of the U.S. National Library of Medicine[^141].
 
 <sup>2</sup> The sponsor shall additionally enter the data specified in Annex 5 number 2 in the supplementary federal database, using a Swiss national language.
 
-<sup>3</sup> The data must be entered in the form authorised by the responsible ethics committee.
+<sup>3</sup> The data must be entered in the form approved by the responsible ethics committee.
 
 ###### Art. 65 Time of registration
 
@@ -891,10 +1050,10 @@ The sponsor is responsible for the accuracy and completeness of the data entered
 
 The portal shall enable in particular:
 
-- a. linking of data in the supplementary federal database to data in the approved registry, as specified in Article 64 paragraph 1;
+- a. linking of data in the supplementary federal database to data in the approved register, as specified in Article 64 paragraph 1;
 - b. searching for clinical trials by keywords.
 
-<sup>3</sup> The operation of the portal and of the supplementary federal database shall be guaranteed by the coordination office specified in Article 10 of the HRA Organisation Ordinance of 20 September 2013[^49].
+<sup>3</sup> The operation of the portal and of the supplementary federal database shall be guaranteed by the coordination office specified in Article 10 of the HRA Organisation Ordinance of 20 September 2013[^142].
 
 # Chapter 6 Final Provisions
 
@@ -906,37 +1065,41 @@ The Federal Department of Home Affairs may update Annexes 1–5 in accordance wi
 
 The following Ordinances shall be repealed:
 
-- 1. Ordinance of 14 June 1993[^50] on the Waiver of Professional Confidentiality in Medical Research;
-- 2. Ordinance of 17 October 2001[^51] on Clinical Trials of medicinal products, in vitro diagnostic medical devices or combinations under Article 2 letters f–h MedDO;
-- 3. HIV Studies Ordinance of 30 June 1993[^52].
+- 1. Ordinance of 14 June 1993[^143] on the Waiver of Professional Confidentiality in Medical Research;
+- 2. Ordinance of 17 October 2001[^144] on Clinical Trials of medicinal products, in vitro diagnostic medical devices or combinations under Article 2 letters f–h MedDO;
+- 3. HIV Studies Ordinance of 30 June 1993[^145].
 
 ###### Art. 70 Amendment of other legislation
 
 The amendment of other legislation is regulated in Annex 6.
 
-###### Art. 71 Transitional provisions for clinical trials authorised under existing law
+###### Art. 71 Transitional provisions for clinical trials approved under existing law
 
-<sup>1</sup> Clinical trials of therapeutic products and transplant products and trials of transplantation which were authorised before 1 January 2014 are considered to be Category C clinical trials.
+<sup>1</sup> Clinical trials of therapeutic products and transplant products and trials of transplantation which were approved before 1 January 2014 are considered to be Category C clinical trials.
 
-<sup>2</sup> Other authorised clinical trials are considered to be Category B clinical trials.
+<sup>2</sup> Other approved clinical trials are considered to be Category B clinical trials.
 
-<sup>3</sup> On request, the authority which authorised the clinical trial before 1 January 2014 may assign the clinical trial to a different category. In this case, the liability, coverage, notification, reporting and documentation requirements are governed by the new law.
+<sup>3</sup> On request, the authority which approved the clinical trial before 1 January 2014 may assign the clinical trial to a different category. In this case, the liability, coverage, notification, reporting and documentation requirements are governed by the new law.
 
-<sup>4</sup> The responsible ethics committee shall make the decision specified in paragraph 3 according to the simplified procedure specified in Article 6 of the HRA Organisation Ordinance of 20 September 2013[^53].
+<sup>4</sup> The responsible ethics committee shall make the decision specified in paragraph 3 according to the simplified procedure specified in Article 6 of the HRA Organisation Ordinance of 20 September 2013[^146].
 
-<sup>5</sup> The assessment of significant changes is governed by the new law.
+<sup>5</sup> The assessment of substantial modifications is governed by the new law.
 
-###### Art. 72 Transitional provision for clinical trials not subject to authorisation under existing law
+###### Art. 72<sup>[^147]</sup> Transitional provisions to the Amendment of 7 June 2024
 
-The responsible ethics committee shall make a decision on applications concerning clinical trials not subject to authorisation under existing law, submitted in accordance with Article 67 paragraph 2 HRA, within six months after acknowledgement of receipt of the formally correct application documents.
+<sup>1</sup> The time limits specified in Article 23*a* paragraph 1, Article 38 paragraph 2 third sentence, and Article 65*a* paragraph 1 second sentence[^148] begin, for ongoing clinical trials approved before the Amendment of 7 June 2024 comes into force, when this Amendment comes into force; for clinical trials that have only one of two required approvals prior to this Amendment coming into force, the time limit specified in Article 23 paragraph 1<sup>bis</sup> and Article 50 paragraph 1<sup>bis</sup> begins when this Amendment comes into force.
 
-###### Art. 73 Transitional provision concerning mandatory registration
+<sup>2</sup> For ongoing clinical trials approved before the Amendment of 7 June 2024 comes into force, all the notification, reporting and documentation requirements specified in Chapter 2 Section 5, Chapter 3 Section 4 and Chapter 4 Section 2 can be fulfilled under existing law up to a year after this Amendment comes into force.
 
-The sponsor of an authorised clinical trial which is not completed within a year after the commencement of the HRA must, within six months, enter the data specified in Annex 5 number 1 in a registry, as specified in Article 64 paragraph 1.
+<sup>3</sup> For clinical trials approved before the Amendment of 7 June 2024 comes into force, the liability, liability coverage and retention requirements are governed by existing law. If approval for the clinical trial was granted for a limited period, these requirements are governed by the amended law when the approval is renewed.
 
-###### Art. 74 Entry into force
+<sup>4</sup> If, after the Amendment of 7 June 2024 comes into force, an approved clinical trial of medicinal products, under the amended law, comes under a different category in accordance with Article 19, then, for up to a year after the Amendment of 7 June 2024 comes into force, the sponsor may apply for an adjustment of the category in the form of a substantial modification. This application must be submitted first to Swissmedic and then, after being approved, to the responsible ethics committee.
 
-This Ordinance enters into force on 1 January 2014.
+###### Art. 73<sup>[^149]</sup>
+
+###### Art. 74 Commencement
+
+This Ordinance comes into force on 1 January 2014.
 
 Annex 1
 
@@ -946,19 +1109,19 @@ Annex 1
 
 ## 1 Guidelines on scientific integrity
 
-The applicable guidelines are the Principles and Procedures for Integrity in Scientific Research issued by the Swiss Academies of Arts and Sciences, in the version dated 28 February 2008[^54].
+The applicable guidelines are the code of conduct for scientific integrity, issued by the Swiss Academies of Arts and Sciences, in the version dated May 2021<sup>[^150]</sup>.
 
 ## 2 Rules of Good Clinical Practice
 
 The applicable rules of Good Clinical Practice are:
 
-- 1. for clinical trials of medicinal products and transplant products: the Guideline for Good Clinical Practice issued by the International Conference on Harmonisation, in the version dated 9 November 2016[^55] (ICH Guideline);
-- 2. for clinical trials of products under Article 2*a* paragraph 2 TPA: Annexes VIII and X to Directive 93/42/EEC[^56] and Annexes 6 and 7 to Directive 90/385/EEC[^57] and the requirements specified in EN ISO 14155:2011[^58]. The definition of serious adverse events in accordance with Article 42 is based on the Guidelines on in vitro diagnostic medical devices and products under Article 2a paragraph 2 TPA (MEDDEV 2.7/3) of May 2015[^59];
-- 3. for clinical trials as specified in Chapters 3 and 4 of this Ordinance: the ICH Guideline *mutatis mutandis*.
+- 1. for clinical trials of medicinal products and transplant products: the Guideline for Good Clinical Practice issued by the International Conference on Harmonisation, in the version dated 9 November 2016[^151] (ICH Guideline);
+- 2. for clinical trials of products under Article 2*a* paragraph 2 TPA: Annexes VIII and X to Directive 93/42/EEC[^152] and Annexes 6 and 7 to Directive 90/385/EEC[^153] and the requirements specified in EN ISO 14155:2011[^154]. The definition of serious adverse events in accordance with Article 42 is based on the Guidelines on Medical Devices (MEDDEV 2.7/3) of May 2015[^155];
+- 3. for clinical trials as specified in Chapters 3 and 4: the ICH Guideline *mutatis mutandis*.
 
 ## 3 International Classification of Diseases
 
-The applicable classification is the 2010 version of the International Classification of Diseases issued by the World Health Organization (WHO) (ICD-10)[^60]; the relevant disease groups are those identified by three-character codes.
+The applicable classification is the 2010 version of the International Classification of Diseases issued by the World Health Organization (WHO) (ICD-10)[^156]; the relevant disease groups are those identified by three-character codes.
 
 Annex 2
 
@@ -972,27 +1135,41 @@ Annex 2
   - b for damage to property: 20 000 Swiss francs;
   - c. for the entire clinical trial: 3 million Swiss francs.
 - 2.
-  For other clinical trials, the policy value shall be at least:
+  For all clinical trials not coming under Number 1, the policy value shall be at least:
   - a. per person: 1 million Swiss francs;
   - b. for damage to property: 50 000 Swiss francs;
   - c. for the entire clinical trial: 10 million Swiss francs.
 
+Annex 2
+
+bis
+
+(Art. 19)
+
+# Low-risk modifications to an investigational medicinal product
+
+The following are considered to be low-risk modifications:
+
+- 1. modification to the secondary packaging, provided that its protective function is not impaired;
+- 2. modification to the primary packaging, provided that the product in question is not a sterile medicinal product or an immunological product, and it has been demonstrated that shelf life will not be impaired if the product is stored as specified in the product information;
+- 3. modification by over-encapsulation of an otherwise unchanged solid medicinal product, which does not affect absorption and where it has been demonstrated that shelf life will not be impaired if the product is stored as specified in the product information.
+
 Annex 3
 
-(Art. 24, 27–29)
+(Art. 24, 27, 29 and 36*a*)
 
 # Application documents to be submitted to the responsible ethics committee for the procedure for clinical trials
 
 ## 1 Application documents for Category A clinical trials of medicinal products, products under Article 2a paragraph 2 TPA and transplant products
 
-- 1.1 Basic form, including a summary of the protocol in the national language of the trial site and reasons for the requested categorisation;
+- 1.1 Administrative information, including a summary of the protocol and reasons for the requested categorisation;
 - 1.2 protocol;
 - 1.3 case report form (CRF);
-- 1.4 information sheet and informed consent form, and recruitment documents, in particular the wording of announcements or advertisements;
+- 1.4 informed consent documents and recruitment documents, in particular the wording of announcements or advertisements;
 - 1.5 other documents issued to participants;
 - 1.6 information on the type and amount of remuneration for participants;
 - 1.7 for clinical trials of medicinal products: the prescribing information;
-- 1.8 for clinical trials of products under Article 2*a* paragraph 2 TPA that have been reported pursuant to Article 6 paragraph 3 MedDO[^61] in its version of 1 January 2002[^62] in application of Article 108 paragraph 1 letter b MedDO: the information provided in the report on conformity, the intended use and instructions;
+- 1.8 for clinical trials of products under Article 2*a* paragraph 2 TPA that have been notified under Article 6 paragraph 3 MedDO[^157] in its version of 1 January 2002[^158] in application of Article 108 paragraph 1 letter b MedDO: the information provided in the report on conformity, the intended use and instructions for use;
 - 1.9 for clinical trials not using proprietary products: proof of compliance with Good Manufacturing Practice and correct labelling of the medicinal products, products under Article 2*a* paragraph 2 TPA;
 - 1.10 the investigator’s CV, including evidence of his or her knowledge and experience, and a list of the other persons conducting the clinical trial, indicating their responsibilities and relevant professional knowledge;
 - 1.11 information on the suitability and availability of infrastructure at the trial site;
@@ -1003,30 +1180,30 @@ Annex 3
 
 ## 2 Application documents for Category B and C clinical trials of medicinal products, products under Article 2a paragraph 2 TPA or transplant products
 
-- 2.1 Basic form, including a summary of the protocol in the national language of the trial site and reasons for the requested categorisation;
+- 2.1 Administrative information, including a summary of the protocol and reasons for the requested categorisation;
 - 2.2 protocol;
 - 2.3 case report form (CRF);
-- 2.4 information sheet and informed consent form, and recruitment documents, in particular the wording of announcements or advertisements;
+- 2.4 informed consent documents and recruitment documents, in particular the wording of announcements or advertisements;
 - 2.5 other documents issued to participants;
 - 2.6 information on the type and amount of remuneration for participants;
-- 2.7[^63] for Category B clinical trials of medicinal products: the prescribing information and the Investigator’s Brochure (IB), giving details of how the use of the product differs from the dosage/indication specified in the prescribing information;
+- 2.7 for Category B clinical trials of medicinal products: the prescribing information and the Investigator’s Brochure (IB), giving details of how the use of the product differs from the dosage/indication specified in the prescribing information;
 - 2.8 for Category C clinical trials of medicinal products: the Investigator’s Brochure (IB);
 - 2.9 for Category C clinical trials of medical devices with no assessment of conformity: the documents specified in Annex 4 number 3.4 letter a;
-- 2.10 for Category C clinical trials of products under Article 2*a* paragraph 2 TPA that have been reported pursuant to Article 6 paragraph 3 MedDO in its version of 1 January 2002 in application of Article 108 paragraph 1 letter b MedDO and which are not used in accordance with the intended purpose or the instructions: the documents specified in Annex 4 number 3.5 letters a–d;
+- 2.10 for Category C clinical trials of products under Article 2*a* paragraph 2 TPA that have been notified under Article 6 paragraph 3 MedDO in its version of 1 January 2002 in application of Article 108 paragraph 1 letter b MedDO and which are not used in accordance with the intended purpose or the instructions for use: the documents specified in Annex 4 number 3.5 letters a–d;
 - 2.11 the investigator’s CV, including evidence of his or her knowledge and experience, and a list of the other persons conducting the clinical trial, indicating their responsibilities and relevant professional knowledge;
 - 2.12 information on the suitability and availability of infrastructure at the trial site;
 - 2.13 information on the secure handling of personal data;
 - 2.14 agreements between the sponsor, or third parties acting on the sponsor’s behalf, and the investigator, in particular with regard to the financing of the clinical trial, remuneration of the investigator and publication;
 - 2.15 certificate of insurance or other proof of coverage for possible damage, including agreements on this matter between the sponsor, or a third party acting on the sponsor’s behalf, and the investigator;
-- 2.16 for clinical trials of gene therapy: the information specified in Annex 4 number 4;
+- 2.16 for clinical trials of gene therapy: the information specified in Annex 4 number 1;
 - 2.17 any decisions or opinions of ethics committees abroad concerning the clinical trial, including any conditions imposed and the reasons given.
 
 ## 3 Application documents for clinical trials of transplantation and for clinical trials not involving medicinal products or products under Article 2a paragraph 2 TPA
 
-- 3.1 Basic form, including a summary of the protocol in the national language of the trial site and reasons for the requested categorisation;
+- 3.1 Administrative information, including a summary of the protocol and reasons for the requested categorisation;
 - 3.2 protocol;
 - 3.3 case report form (CRF);
-- 3.4 information sheet and informed consent form, and recruitment documents, in particular the wording of announcements or advertisements;
+- 3.4 informed consent documents and recruitment documents, in particular the wording of announcements or advertisements;
 - 3.5 other documents issued to participants;
 - 3.6 information on the type and amount of remuneration for participants;
 - 3.7 for clinical trials of transplantation of human organs, tissues and cells: information on donor information and consent;
@@ -1045,103 +1222,90 @@ Annex 3
 
 ## 4 Application documents for the ethics committees concerned in multicentre clinical trials
 
-- 4.1 Basic form, including a summary of the protocol in the national language of the trial site and reasons for the requested categorisation;
+- 4.1 Administrative information, including a summary of the protocol and reasons for the requested categorisation;
 - 4.2 protocol;
-- 4.3 information sheet and informed consent form, and recruitment documents, in particular the wording of announcements or advertisements, used at the site in question;
+- 4.3 informed consent documents and recruitment documents, in particular the wording of announcements or advertisements, used at the site in question;
 - 4.4 the CV of the investigator responsible at the site in question, including evidence of his or her knowledge and experience, and a list of the other persons conducting the clinical trial at the site in question, indicating their responsibilities and relevant professional knowledge;
 - 4.5 information on the suitability and availability of infrastructure at the trial site in question;
 - 4.6 agreements between the sponsor, or third parties acting on the sponsor’s behalf, and the coordinating investigator and other investigators at the other sites, in particular with regard to the remuneration of the investigator at the site in question;
 - 4.7 certificate of insurance or other proof of coverage for possible damage occurring at the trial site in question, including agreements on this matter between the sponsor, or a third party acting on the sponsor’s behalf, and the investigator.
 
-## 5 Additional application documents for Category A clinical trials of medicinal products or products under Article 2a paragraph 2 TPA capable of emitting ionising radiation, and for investigations involving radiation sources
+## 5 Additional application documents for Category A clinical trials of medicinal products capable of emitting ionising radiation, and for accompanying examinations involving ionising radiation
 
 - 5.1 Details of all relevant radiological protection aspects, and in particular a calculation or estimate of the effective dose, organ doses and any tumour doses;
-- 5.2 the licences required under Article 28 of the Radiological Protection Act of 22 March 1991[^64].
+- 5.2 the licences required under Article 28 of the Radiological Protection Act of 22 March 1991[^159].
 
-## 6 Additional application documents for clinical trials which include investigations involving radiation sources and require an opinion from the FOPH in accordance with Article 28 paragraph 2
+## 6 Additional application documents for clinical trials which include accompanying examinations involving ionising radiation and require an opinion from the FOPH in accordance with Article 36a paragraph 4
 
-- 6.1 Information on the properties of the radiopharmaceutical, and in particular on pharmacokinetics, quality, stability, radiochemical purity and radionuclide purity;
-- 6.2 for authorised radiopharmaceuticals: the prescribing information;
-- 6.3 for non-authorised radiopharmaceuticals: information on the manufacturing and quality control processes for the radiopharmaceutical, the names of the persons responsible for these processes and details of their professional qualifications;
-- 6.4 the names of the persons responsible for the use of the radiopharmaceutical in humans and details of their professional qualifications;
-- 6.5 information specified in the FOPH form for clinical trials of radiopharmaceuticals or radiolabelled compounds[^65].
+- 6.1
+  Information specified in the FOPH form for clinical trials involving radiopharmaceuticals or radiolabelled compounds<sup>[^160]</sup>. This comprises:
+  - a. information on the properties, and in particular on pharmacokinetics, quality, stability, radiochemical purity and radionuclide purity;
+  - b. information on the effective dose and on organ doses;
+  - c. for authorised radiopharmaceuticals: the prescribing information;
+  - d. for non-authorised radiopharmaceuticals or radiolabelled compounds: information on production and on the professional qualifications of the persons responsible;
+  - e. the persons responsible for the use of the radiopharmaceutical in humans and their professional qualifications.
+- 6.2 Information on the properties of the medical device, and in particular the type and intensity of ionising radiation, and on the nature of the deviation from the instructions for use.
 
 Annex 4
 
 (Art. 31, 34–36, 54, 55)
 
-# Application documents to be submitted to the Swiss Agency for Therapeutic Products or to the FOPH for the procedure for clinical trials of medicinal products, products under Article 2a paragraph 2 TPA or transplant products, clinical trials of gene therapy and of genetically modified or pathogenic organisms, and clinical trials of transplantation
+# Application documents to be submitted to Swissmedic or to the FOPH for the procedure for clinical trials of medicinal products, products under Article 2a paragraph 2 TPA or transplant products, for clinical trials of gene therapy and of genetically modified or pathogenic organisms, and for clinical trials of transplantation
 
-## 1 Application documents for Category B clinical trials of medicinal products and transplant products
+## 1 Application documents for Category B or C clinical trials of medicinal products, transplant products, gene therapy and genetically modified or pathogenic organisms
 
-- 1.1 Basic form;
+- 1.1 Administrative information;
 - 1.2 protocol;
-- 1.3 prescribing information for the medicinal product or transplant product;
-- 1.4 documents on the quality of the medicinal product, only concerning any changes in the composition and manufacturing thereof;
-- 1.5 Investigator’s Brochure (IB), only concerning changes in the administration of the medicinal product;
-- 1.6 proof of compliance with Good Manufacturing Practice (GMP);
-- 1.7 proof of compliance with correct labelling;
-- 1.8 any decisions of foreign drug regulatory authorities concerning the clinical trial, including any conditions imposed and the reasons given;
-- 1.9 information on any applications currently being reviewed by an ethics committee in Switzerland, and on any decisions of ethics committees in Switzerland.
+- 1.3 documents on the method of administration, on the safety and the risk-benefit assessment of the products under investigation, based on clinical and non-clinical data;
+- 1.4 documents on the quality and on the production of the products under investigation, including proof of compliance with Good Manufacturing Practices (GMP);
+- 1.5 proof of compliance with correct labelling;
+- 1.6 information on any ongoing or completed approval procedures involving drug regulatory authorities in other countries;
+- 1.7 information on any ongoing or completed approval procedures involving an ethics committee in Switzerland
 
-## 2 Application documents for Category C clinical trials of medicinal products and transplant products
-
-- 2.1 Basic form;
-- 2.2 protocol;
-- 2.3 documents on the quality of the medicinal product or transplant product;
-- 2.4 Investigator’s Brochure (IB), including information on risk assessment; if the medicinal product under investigation is authorised for the proposed use in a country with a comparable drug regulation system, the relevant prescribing information may be submitted; for clinical trials in which the medicinal product or transplant product under investigation is being used in persons for the first time: in addition, the study reports cited in the IB;
-- 2.5 for trials of transplant products or gene therapy: documents on preclinical and toxicology studies;
-- 2.6 proof of compliance with Good Manufacturing Practice (GMP);
-- 2.7 proof of compliance with correct labelling;
-- 2.8 any decisions of foreign drug regulatory authorities concerning the clinical trial, including any conditions imposed and the reasons given;
-- 2.9 information on any applications currently being reviewed by an ethics committee in Switzerland, and on any decisions of ethics committees in Switzerland.
+## 2 …
 
 ## 3 Application documents for Category C clinical trials of products under Article 2a paragraph 2 TPA
 
-- 3.1 Basic form;
+- 3.1 Administrative information;
 - 3.2 protocol;
 - 3.3 case report form (CRF);
 - 3.4
-  for clinical trials of a product under Article 2*a* paragraph 2 TPA that has not been reported pursuant to Article 6 paragraph 3 MedDO[^66] in its version of 1 January 2002[^67] in application of Article 108 paragraph 1 letter b MedDO: the relevant documentation, comprising:
+  for clinical trials of a product under Article 2*a* paragraph 2 TPA that has not been notified under Article 6 paragraph 3 MedDO[^161] in its version of 1 January 2002[^162] in application of Article 108 paragraph 1 letter b MedDO: the relevant documentation, comprising:
   - a. Investigator’s Brochure (IB), with a compilation of current clinical and non-clinical information on the product under investigation and its components,
   - b. list of the applicable standards for products under Article 2*a* paragraph 2 TPA and description of all deviations,
   - c. documentation of and reasons for any deviations from the standard ISO 14155,
-  - d. manufacturer’s statement or release in accordance with Annex VIII to Directive 93/42/EEC[^68] or Annex 6 to Directive 90/385/EEC[^69],
+  - d. manufacturer’s statement or release in accordance with Annex VIII to Directive 93/42/EEC[^163] or Annex 6 to Directive 90/385/EEC[^164],
   - e. confirmation that documentation is being kept available as specified in Annex VIII to Directive 93/42/EEC or Annex 6 to Directive 90/385/EEC,
   - f. if the sponsor of the clinical trial and the manufacturer of the product are not identical: agreement on risk management between the sponsor and manufacturer;
 - 3.5
-  for clinical trials of a product under Article 2*a* paragraph 2 TPA that has been reported pursuant to Article 6 paragraph 3 MedDO in its version of 1 January 2002 in application of Article 108 paragraph 1 letter b MedDO which is not used in accordance with the intended purpose or the instructions: the relevant documentation, comprising:
+  for clinical trials of a product under Article 2*a* paragraph 2 TPA that has been notified under Article 6 paragraph 3 MedDO in its version of 1 January 2002 in application of Article 108 paragraph 1 letter b MedDO which is not used in accordance with the intended purpose or the instructions for use: the relevant documentation, comprising:
   - a. information on the conformity of the product under Article 2*a* paragraph 2 TPA,
   - b. product information on the product under Article 2*a* paragraph 2 TPA,
   - c. risk analysis for the new use and safety measures derived therefrom,
   - d. other elements of the IB concerning the new use,
   - e. list of the applicable standards for products under Article 2*a* paragraph 2 TPA, description of deviations from these standards associated with the new use,
   - f. documentation of and reasons for any deviations from the standard ISO 14155;
-- 3.6 information sheet and informed consent form;
+- 3.6 informed consent documents;
 - 3.7 any decisions of foreign medical device regulatory authorities concerning the clinical trial, including any conditions imposed and the reasons given;
 - 3.8 information on any applications currently being reviewed by an ethics committee in Switzerland, and on any decisions of ethics committees in Switzerland.
 
-## 4 Additional application documents for Category B and C clinical trials of gene therapy and of genetically modified or pathogenic organisms
+## 4 …
 
-- 4.1 Information on the risks of the investigational product containing genetically modified or pathogenic organisms;
-- 4.2 risk assessment of the conduct of the clinical trial with regard to the protection of human health and the environment;
-- 4.3 a description of the safety measures required for the protection of human and animal health and the environment, and in particular to prevent the release of microorganisms into the environment during and after transplantation, and during transport, storage and disposal.
-
-## 5 Additional application documents for clinical trials of medicinal products or products under Article 2a paragraph 2 TPA capable of emitting ionising radiation
+## 5 Additional application documents for clinical trials of medicinal products capable of emitting ionising radiation
 
 - 5.1 Details of all relevant radiological protection aspects, and in particular a calculation or estimate of the effective dose, organ doses and any tumour doses;
-- 5.2 the licences required under Article 28 of the Radiological Protection Act of 22 March 1991[^70];
+- 5.2 the licences required under Article 28 of the Radiological Protection Act of 22 March 1991[^165];
 - 5.3
-  for medicinal products or products under Article 2*a* paragraph 2 TPA containing radioactive sources[^71]:
-  - a. information on the properties of the radiopharmaceutical, and in particular on pharmacokinetics, quality, stability, radiochemical purity and radionuclide purity,
-  - b. for authorised radiopharmaceuticals: the prescribing information,
-  - c. for non-authorised radiopharmaceuticals: information on the manufacturing and quality control processes for the radiopharmaceutical, the names of the persons responsible for these processes and details of their professional qualifications,
-  - d. the names of the persons responsible for the use of the radiopharmaceutical in humans and details of their professional qualifications,
-  - e. information specified in the FOPH form for clinical trials of radiopharmaceuticals or radiolabelled compounds[^72].
+  for medicinal products capable of emitting ionising radiation: information specified in the FOPH form for clinical trials involving radio-pharmaceuticals or radiolabelled compounds<sup>[^166]</sup>. This comprises:
+  - a. information on the properties, and in particular on pharmacokinetics, quality, stability, radiochemical purity and radionuclide purity,
+  - b. information on the effective dose and on organ doses,
+  - c. for authorised radiopharmaceuticals: the prescribing information,
+  - d. for non-authorised radiopharmaceuticals or radiolabelled compounds: information on production and on the professional qualifications of the persons responsible,
+  - e. the persons responsible for the use of the radiopharmaceutical in humans and their professional qualifications.
 
 ## 6 Application documents for Category C clinical trials of transplantation of human organs, tissues and cells
 
-- 6.1 Basic form;
+- 6.1 Administrative information;
 - 6.2 protocol;
 - 6.3 proof of the origin of the organs, tissues or cells used;
 - 6.4 documents on the quality of the organs, tissues or cells used, and in particular on the tests performed;
@@ -1157,19 +1321,19 @@ Annex 5
 
 # Content of registration
 
-## 1 Data to be entered in a registry
+## 1 Data to be entered in a register
 
-The data specified in Version 1.2.1 of the WHO Trial Registration Data Set[^73] must be entered in a registry as specified in Article 64 paragraph 1.
+The data specified in Version 1.2.1 of the WHO Trial Registration Data Set[^167] must be entered in a register as specified in Article 64 paragraph 1.
 
 ## 2 Data to be entered in the supplementary database
 
 In the supplementary database specified in Article 64 paragraph 2, the following data must be entered in a Swiss national language:
 
-- a. the name of the registry specified in Article 64 paragraph 1 in which the data was entered, together with the time of registration and the identification number issued by the registry;
+- a. the name of the register specified in Article 64 paragraph 1 in which the data was entered, together with the time of registration and the identification number issued by the registry;
 - b. the title of the clinical trial and a summary of the study protocol in lay‑friendly language;
 - c. the health-related intervention being studied;
 - d. the disease or condition being studied;
-- e. eligibility and exclusion criteria;
+- e. inclusion and exclusion criteria;
 - f. trial sites.
 
 Annex 6
@@ -1180,79 +1344,173 @@ Annex 6
 
 The following ordinances are amended as follows:
 
-…[^74]
+…[^168]
 
-[^1]: Amended by Annex 2 No 2 of the O of 1 July 2020 on Clinical Trials with Medical Devices, in force since 26 May 2021 (AS 2020 3033).
+[^1]: Amended by Annex 2 No 2 of the O of 1 July 2020 on Clinical Trials of Medical Devices, in force since 26 May 2021 (AS 2020 3033).
 [^2]: SR 810.30
 [^3]: SR 810.21
 [^4]: SR 812.21
-[^5]: Amended by Annex 2 No 2 of the O of 1 July 2020 on Clinical Trials with Medical Devices, in force since 26 May 2021 (AS 2020 3033).
+[^5]: Amended by Annex 2 No 2 of the O of 1 July 2020 on Clinical Trials of Medical Devices, in force since 26 May 2021 (AS 2020 3033).
 [^6]: Amended by Annex No 2 of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
 [^7]: SR 812.213
 [^8]: Term removed by Annex 2 No 2 of the O of 4 May 2022, with effect from 26 May 2022 (AS 2022 294). This change has been made throughout the text.
 [^9]: Term in accordance with Annex No 2 of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281). This change has been made throughout the text.
-[^10]: Amended by Annex 2 No 2 of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^10]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
 [^11]: SR 812.219
 [^12]: SR 810.306
 [^13]: SR 810.213
-[^14]: Amended by Annex 2 No 2 of the O of 1 July 2020 on Clinical Trials with Medical Devices, in force since 26 May 2021 (AS 2020 3033).
-[^15]: Amended by Annex 2 No 2 of the O of 1 July 2020 on Clinical Trials with Medical Devices, in force since 26 May 2021 (AS 2020 3033).
-[^16]: Amended by Annex 2 No 2 of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^17]: SR 812.213
-[^18]: Amended by Annex 2 No 2 of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^19]: Amended by Annex 2 No 2 of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^20]: SR 810.301
-[^21]: Amended by Annex 2 No 2 of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^22]: SR 812.213
-[^23]: AS 2001 3487
-[^24]: SR 814.50
-[^25]: SR 814.91
-[^26]: SR 221.229.1
+[^14]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^15]: Amended by Annex 2 No 2 of the O of 1 July 2020 on Clinical Trials on Medical Devices, in force since 26 May 2021 (AS 2020 3033).
+[^16]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^17]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^18]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^19]: SR 812.213
+[^20]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^21]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^22]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^23]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^24]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^25]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^26]: Amended by Annex 2 No 2 of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
 [^27]: Amended by Annex 2 No 2 of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^28]: SR 812.213
-[^29]: AS 2001 3487
-[^30]: SR 814.911
-[^31]: German text amended by Annex 11 No 6 of the Radiological Protection Ordinance of 26 Apr. 2017, in force since 1 Jan. 2018 (AS 2017 4261). This amendment is not relevant to the English text.
-[^32]: Term in accordance with Annex 11 No 6 of the Radiological Protection Ordinance of 26 April 2017, in force since 1 Jan. 2018 (AS 2017 4261).
-[^33]: Amended by Annex No 2 of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
-[^34]: Amended by Annex 2 No 2 of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^35]: SR 812.213
-[^36]: AS 2001 3487
-[^37]: Amended by Annex 2 No 2 of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^28]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^29]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^30]: SR 810.301
+[^31]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^32]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^33]: SR 810.12
+[^34]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^35]: SR 810.12
+[^36]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^37]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
 [^38]: Amended by Annex 2 No 2 of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^39]: Amended by Annex 11 No 6 of the Radiological Protection Ordinance of 26 Apr. 2017, in force since 1 Jan. 2018 (AS 2017 4261).
-[^40]: SR 814.501
-[^41]: Amended by Annex 2 No 2 of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^42]: Amended by Annex 2 No 2 of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^43]: SR 812.212.1. The reference has been amended on 1 Jan. 2019 pursuant to Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512).
-[^44]: SR 810.211
-[^45]: Correction of 27 Dec. 2013 (AS 2013 5579).
-[^46]: Correction of 27 Dec. 2013 (AS 2013 5579).
-[^47]: The registries can be consulted at: www.who.int > Programmes and projects > Clinical Trials – International Registry Platform.
-[^48]: The registry can be consulted at: www.clinicaltrials.gov
-[^49]: SR 810.308
-[^50]: [AS 1993 1983]
-[^51]: [AS 2001 3511, 2004 4037 No I 6, 2007 5651 No II 3, 2010 1215 Annex 7 4043, 2012 2777 Annex 5 No 4]
-[^52]: [AS 1993 2294]
-[^53]: SR 810.308
-[^54]: These guidelines can be obtained against payment or consulted free of charge at the Federal Office of Public Health, CH-3003 Bern; they can also be accessed online at: www.akademien-schweiz.ch > Publications > Guidelines and Recommendations.
-[^55]: This Guideline can be obtained against payment or consulted free of charge at the Federal Office of Public Health, CH-3003 Bern; it can also be accessed online at: www.ich.org > work products > Efficacy Guidelines.
-[^56]: Council Directive 93/42/EEC of 14 June 1993 concerning medical devices, OJ L 169, 12.7.1993, p. 1; last amended by Directive 2007/47/EC, OJ L 247, 21.9.2007, p. 21.
-[^57]: Council Directive 90/385/EEC of 20 June 1990 on the approximation of the laws of the Member States relating to active implantable medical devices, OJ L 189, 20.7.1990, p. 17; last amended by Directive 2007/47/EC, OJ L 247, 21.9.2007, p. 21.
-[^58]: This standard can be consulted free of charge at the Federal Office of Public Health, CH‑3003 Bern and at the Swiss Agency for Therapeutic Products, CH-3003 Bern. It can also be purchased from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^59]: These guidelines can be consulted free of charge at the Federal Office of Public Health, CH-3003 Bern, or accessed online at: www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance.
-[^60]: The classification can be obtained against payment or consulted free of charge at the Federal Office of Public Health, CH-3003 Bern; it can also be accessed online at: www.who.int > Health topics > Classifications of disease.
-[^61]: SR 812.213
-[^62]: AS 2001 3487
-[^63]: Correction of 27 Dec. 2013 (AS 2013 5579).
-[^64]: SR 814.50
-[^65]: This form can be obtained [in French/German] from the Federal Office of Public Health, Radiological Protection Division, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Themen > Strahlung, Radioaktivität und Schall.
-[^66]: SR 812.213
-[^67]: AS 2001 3487
-[^68]: Council Directive 93/42/EEC of 14 June 1993 concerning medical devices, OJ L 169, 12.7.1993, p. 1; last amended by Directive 2007/47/EC, OJ L 247, 21.9.2007, p. 21.
-[^69]: Council Directive 90/385/EEC of 20 June 1990 on the approximation of the laws of the Member States relating to active implantable medical devices, OJ L 189, 20.7.1990, p. 17; last amended by Directive 2007/47/EC, OJ L 247, 21.9.2007, p. 21.
-[^70]: SR 814.50
-[^71]: German text amended by Annex 11 No 6 of the Radiological Protection Ordinance of 26 Apr. 2017, in force since 1 Jan. 2018 (AS 2017 4261).
-[^72]: This form can be obtained [in French/German] from the Federal Office of Public Health, Radiological Protection Division, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Themen > Strahlung, Radioaktivität und Schall.
-[^73]: The Trial Registration Data Set can be consulted free of charge at the Federal Office of Public Health, CH-3003 Bern: www.bag.admin.ch. It can also be accessed online at: www.who.int > Programmes and projects > Clinical Trials – International Registry Platform > Registry Network.
-[^74]: The amendments may be consulted under AS 2013 3407.
+[^39]: SR 812.213
+[^40]: AS 2001 3487
+[^41]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^42]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^43]: German term amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322). This amendment (not relevant to the English text) has been made throughout the Ordinance.
+[^44]: SR 814.50
+[^45]: SR 814.91
+[^46]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^47]: SR 221.229.1
+[^48]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^49]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^50]: SR 810.12
+[^51]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^52]: Amended by Annex 2 No 2 of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^53]: SR 812.213
+[^54]: AS 2001 3487
+[^55]: SR 814.911
+[^56]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^57]: Term amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322). This amendment has been made throughout the Ordinance.
+[^58]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^59]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^60]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^61]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^62]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^63]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^64]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^65]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^66]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^67]: Repealed by No I of the O of 7 June 2024, with effect from 1 Nov. 2024 (AS 2024 322).
+[^68]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^69]: Amended by Annex No 2 of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
+[^70]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^71]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^72]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^73]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^74]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^75]: Repealed by No I of the O of 7 June 2024, with effect from 1 Nov. 2024 (AS 2024 322).
+[^76]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^77]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^78]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^79]: Repealed by No I of the O of 7 June 2024, with effect from 1 Nov. 2024 (AS 2024 322).
+[^80]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322, 582).
+[^81]: SR 812.213
+[^82]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^83]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^84]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^85]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^86]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^87]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^88]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^89]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^90]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^91]: Repealed by No I of the O of 7 June 2024, with effect from 1 Nov. 2024 (AS 2024 322).
+[^92]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^93]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^94]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^95]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^96]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^97]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^98]: Amended by Annex 2 No 2 of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^99]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^100]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^101]: SR 812.213
+[^102]: AS 2001 3487
+[^103]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^104]: Amended by Annex 2 No 2 of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^105]: Amended by Annex 11 No 6 of the Radiological Protection Ordinance of 26 Apr. 2017, in force since 1 Jan. 2018 (AS 2017 4261).
+[^106]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^107]: SR 814.501
+[^108]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^109]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^110]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^111]: SR 812.213
+[^112]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^113]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^114]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^115]: Inserted by No I of the O of 7 June 2024, in force since 11 Nov. 2024 (AS 2024 322).
+[^116]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^117]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^118]: SR 812.212.1. The reference has been amended on 1 Jan. 2019 pursuant to Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512).
+[^119]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^120]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^121]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^122]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^123]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^124]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^125]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^126]: Repealed by No I of the O of 7 June 2024, with effect from 1 Nov. 2024 (AS 2024 322).
+[^127]: SR 810.211
+[^128]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^129]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^130]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^131]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^132]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^133]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^134]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^135]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^136]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^137]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^138]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^139]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^140]: The register can be consulted at: www.who.int/ > Programmes and projects > Clinical Trials – International Registry Platform.
+[^141]: The register can be consulted at: www.clinicaltrials.gov.
+[^142]: SR 810.308
+[^143]: [AS 1993 1983]
+[^144]: [AS 2001 3511; 2004 4037 No I 6; 2007 5651 No II 3; 2010 1215 Annex 7, 4043; 2012 2777 Annex 5 No 4]
+[^145]: [AS 1993 2294]
+[^146]: SR 810.308
+[^147]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^148]: Comes into force in 1 March 2025 (AS 2024 322).
+[^149]: Repealed by No I of the O of 7 June 2024, with effect from 1 Nov. 2024 (AS 2024 322).
+[^150]: www.akademien-schweiz.ch > Publikationen > Weitere Publikationen
+[^151]: This Guideline can be consulted free of charge at the Federal Office of Public Health, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen or at: www.clinicaltrials.gov > Work products > ICH Guidelines > Efficacy Guidelines.
+[^152]: Council Directive 93/42/EEC of 14 June 1993 concerning medical devices, OJ L 169, 12.7.1993, p. 1; last amended by Directive 2007/47/EC, OJ L 247, 21.9.2007, p. 21.
+[^153]: Council Directive 90/385/EEC of 20 June 1990 on the approximation of the laws of the Member States relating to active implantable medical devices, OJ L 189, 20.7.1990, p. 17; last amended by Directive 2007/47/EC, OJ L 247, 21.9.2007, p. 21.
+[^154]: This standard can be consulted free of charge at the Federal Office of Public Health, CH‑3003 Bern and at the Swiss Agency for Therapeutic Products, CH-3003 Bern. It can also be purchased from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^155]: These guidelines can be consulted free of charge at the Federal Office of Public Health, CH-3003 Bern, or accessed online at: www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance.
+[^156]: The classification can be obtained against payment or consulted free of charge at the Federal Office of Public Health, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen, or at www.who.int/ > Data > Classifications.
+[^157]: SR 812.213
+[^158]: AS 2001 3487
+[^159]: SR 814.50
+[^160]: This form can be obtained [in French/German] from the Federal Office of Public Health, Radiological Protection Division, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Gesetze & Bewilligungen > Gesuche & Bewilligungen > Strahlenschutz: Bewilligungen, Voraussetzungen und Aufsicht.
+[^161]: SR 812.213
+[^162]: AS 2001 3487
+[^163]: Council Directive 93/42/EEC of 14 June 1993 concerning medical devices, OJ L 169, 12.7.1993, p. 1; last amended by Directive 2007/47/EC, OJ L 247, 21.9.2007, p. 21.
+[^164]: Council Directive 90/385/EEC of 20 June 1990 on the approximation of the laws of the Member States relating to active implantable medical devices, OJ L 189, 20.7.1990, p. 17; last amended by Directive 2007/47/EC, OJ L 247, 21.9.2007, p. 21.
+[^165]: SR 814.50
+[^166]: This form can be obtained [in French/German] from the Federal Office of Public Health, Radiological Protection Division, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Gesetze & Bewilligungen > Gesuche & Bewilligungen > Strahlenschutz: Bewilligungen, Voraussetzungen und Aufsicht.
+[^167]: The Trial Registration Data Set can be consulted free of charge at the Federal Office of Public Health, CH-3003 Bern: www.bag.admin.ch. It can also be accessed online at: www.who.int > Programmes and projects > Clinical Trials – International Registry Platform > Registry Network.
+[^168]: The amendments may be consulted under AS 2013 3407.
