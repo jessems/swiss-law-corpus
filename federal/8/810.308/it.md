@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/644"
 title: "Ordinanza sull'organizzazione del 20 settembre 2013 relativa alla legge sulla ricerca umana (Ordinanza sull'organizzazione relativa alla LRUm, Org-LRUm)"
 short: "Org-LRUm"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/644/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2013-644-20230901-it-xml-4.xml"
+version: "2024-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/644/20241101/it/xml/fedlex-data-admin-ch-eli-cc-2013-644-20241101-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza sull’organizzazione <br>relativa alla legge sulla ricerca umana
 
 (Ordinanza sull’organizzazione relativa alla LRUm, Org-LRUm)
 
-del 20 settembre 2013 (Stato 1° settembre 2023) (Stato 1° settembre 2023)
+del 20 settembre 2013 (Stato 1° novembre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -30,16 +30,20 @@ ordina:
 
 <sup>1</sup>
 
-La commissione d’etica per la ricerca (commissione d’etica) è composta per lo meno di persone che possiedono comprovate conoscenze specialistiche nei seguenti settori:
+La commissione d’etica per la ricerca (commissione d’etica) è composta per lo meno di:
 
-- a. medicina;
-- b. psicologia;
-- c. cure;
-- d. farmacia o medicina farmacologica;
-- e. biologia;
-- f. biostatistica;
-- g. etica; e
-- h. diritto, compresa la protezione dei dati.
+- a.
+  persone che possiedono comprovate conoscenze specialistiche nei seguenti settori:
+  - 1. medicina,
+  - 2. psicologia,
+  - 3. cure,
+  - 4. farmacia o medicina farmacologica,
+  - 5. biologia,
+  - 6. biostatistica,
+  - 7. etica,
+  - 8. diritto, compresa la protezione dei dati,
+  - 9. tecnologia dell’informazione in ambito sanitario; e
+- b. una o più persone che rappresentano i pazienti.[^2]
 
 <sup>2</sup> I due sessi e i gruppi professionali sono equamente rappresentati.
 
@@ -51,7 +55,7 @@ La commissione d’etica per la ricerca (commissione d’etica) è composta per 
 
 <sup>1</sup> I membri della commissione d’etica, all’inizio della loro attività, seguono una formazione concernente i compiti della commissione e i principi in materia di valutazione di progetti di ricerca e svolgono periodicamente una formazione continua in questi ambiti;
 
-<sup>2</sup> I membri di cui all’articolo 1 capoverso 1 lettere a–c devono disporre di esperienza nello svolgimento di progetti di ricerca.
+<sup>2</sup> I membri di cui all’articolo 1 capoverso 1 lettera a numeri 1–3 devono disporre di esperienza nello svolgimento di progetti di ricerca.[^3]
 
 ###### Art. 3 Segreteria scientifica
 
@@ -59,7 +63,7 @@ La commissione d’etica per la ricerca (commissione d’etica) è composta per 
 
 Le persone attive nella segreteria scientifica devono disporre di:
 
-- a. un titolo di studi universitari in medicina, farmacia, scienze naturali, psicologia o diritto;
+- a.[^4] un titolo di studi universitari;
 - b. una formazione sufficiente nella Buona prassi clinica;
 - c. conoscenze della metodologia scientifica dei progetti di ricerca sull’essere umano; e
 - d. conoscenze requisiti delle condizioni legali della ricerca sull’essere umano.
@@ -99,14 +103,15 @@ I membri della commissione d’etica si ricusano se:
 
 La commissione d’etica decide nella composizione di tre membri su:
 
-- a.[^2] sperimentazioni cliniche della categoria A secondo gli articoli 19 capoverso 1, 20 capoverso 1, 49 capoverso 1 e 61 capoverso 1 dell’ordinanza del 20 settembre 2013<sup>[^3]</sup> sulle sperimentazioni cliniche (OSRUm), se la sperimentazione non solleva questioni particolari di natura etica, scientifica o giuridica;
-- a<sup>bis</sup>.[^4] sperimentazioni cliniche della sottocategoria A1 secondo gli articoli 6 capoverso 2 lettera a e 6*a* capoverso 1 lettera a dell’ordinanza del 1° luglio 2020[^5] sulle sperimentazioni cliniche con dispositivi medici, se la sperimentazione non solleva questioni particolari di natura etica, scientifica o giuridica;
-- b. progetti di ricerca con persone della categoria A secondo l’articolo 7 capoverso 1 dell’ordinanza del 20 settembre 2013[^6] sulla ricerca umana;
+- a.[^5] sperimentazioni cliniche della categoria A secondo gli articoli 19 capoverso 1, 20 capoverso 1, 49 capoverso 1 e 61 capoverso 1 dell’ordinanza del 20 settembre 2013<sup>[^6]</sup> sulle sperimentazioni cliniche (OSRUm), se la sperimentazione non solleva questioni particolari di natura etica, scientifica o giuridica;
+- a<sup>bis</sup>.[^7] sperimentazioni cliniche della sottocategoria A1 secondo gli articoli 6 capoverso 2 lettera a e 6*a* capoverso 1 lettera a dell’ordinanza del 1° luglio 2020[^8] sulle sperimentazioni cliniche con dispositivi medici, se la sperimentazione non solleva questioni particolari di natura etica, scientifica o giuridica;
+- b. progetti di ricerca con persone della categoria A secondo l’articolo 7 capoverso 1 dell’ordinanza del 20 settembre 2013[^9] sulla ricerca umana;
+- b<sup>bis</sup>.[^10] progetti di ricerca che utilizzano materiale biologico e dati sanitari personali già disponibili secondo gli articoli 32 e 33 LRUm, se sollevano questioni particolari di natura etica, scientifica o giuridica;
 - c. la riutilizzazione di materiale biologico e di dati sanitari personali per la ricerca in caso di assenza di consenso o informazione secondo l’articolo 34 LRUm, se non solleva questioni particolari di natura etica, scientifica o giuridica;
 - d. progetti di ricerca su persone decedute, ad eccezione dei progetti di ricerca su persone decedute sottoposte a respirazione artificiale secondo l’articolo 37 capoverso 2 LRUm;
-- e. modifiche essenziali apportate a progetti di ricerca autorizzati, se sollevano questioni particolari di natura etica, scientifica o giuridica.
+- e.[^11] modifiche essenziali apportate a un progetto di ricerca autorizzato, se sollevano questioni particolari di natura etica, scientifica o giuridica.
 
-<sup>2</sup> La composizione a tre include membri di diversi settori secondo l’articolo 1.[^7]
+<sup>2</sup> La composizione a tre deve essere scelta in maniera da garantire una valutazione competente e interdisciplinare della domanda.[^12]
 
 <sup>3</sup> Una procedura scritta è ammessa se nessun membro esige una deliberazione orale.
 
@@ -123,8 +128,8 @@ La procedura ordinaria è svolta se:
 
 Il presidente o il vicepresidente della commissione d’etica decide:
 
-- a. sui progetti di ricerca che utilizzano materiale biologico e dati sanitari personali già disponibili, ad eccezione della riutilizzazione ai sensi dell’articolo 34 LRUm;
-- b. sulle modifiche essenziali apportate a progetti di ricerca autorizzati, se non sollevano questioni particolari di natura etica, scientifica o giuridica;
+- a.[^13] sui progetti di ricerca che utilizzano materiale biologico e dati sanitari personali già disponibili secondo gli articoli 32 e 33 LRUm, se non sollevano questioni particolari di natura etica, scientifica o giuridica;
+- b.[^14] sulle modifiche essenziali apportate a un progetto di ricerca autorizzato, se non sollevano questioni particolari di natura etica, scientifica o giuridica;
 - c. sull’adempimento delle esigenze riguardanti le particolarità locali per i progetti di ricerca multicentrici;
 - d. sulla non entrata nel merito di domande incomplete;
 - e. sullo stralcio di domande in quanto prive di oggetto o ritirate;
@@ -143,25 +148,28 @@ Il presidente o il vicepresidente della commissione d’etica decide:
 
 L’autorità cantonale di vigilanza notifica la commissione d’etica competente all’organo di coordinamento di cui all’articolo 10.
 
-# Capitolo 2: Organo di coordinamento
+# Capitolo 2:[^15] Coordinamento e informazione
 
-###### Art. 10
+###### Art. 10 Compiti dell’Ufficio federale della sanità pubblica e dell’organo di coordinamento
 
-<sup>1</sup> L’Ufficio federale della sanità pubblica (UFSP) dirige l’organo di coordinamento conformemente all’articolo 55 LRUm.
+<sup>1</sup>
 
-<sup>2</sup>
+L’Ufficio federale della sanità pubblica (UFSP) ha in particolare i seguenti compiti:
 
-L’organo di coordinamento ha in particolare i seguenti compiti:
+- a. dirige un organo che assicura il coordinamento tra le commissioni d’etica e le altre autorità d’esame conformemente all’articolo 55 capoverso 1 LRUm;
+- b. vigila sui compiti di coordinamento affidati a terzi conformemente all’articolo 10*a*;
+- c. emana direttive sul contenuto dei rapporti delle commissioni d’etica conformemente all’articolo 55 capoverso 2 LRUm;
+- d. informa il pubblico, segnatamente redigendo una sintesi dei rapporti annuali delle commissioni d’etica e un compendio statistico dei progetti di ricerca autorizzati.
 
-- a. garantisce uno scambio periodico fra le autorità d’esame coinvolte;
-- b. garantisce uno scambio regolare con le rappresentanze e le istituzioni del settore della ricerca;
-- c. mette a disposizione raccomandazioni sulle procedure di autorizzazione e di notifica concernenti singoli aspetti della prassi decisionale, in collaborazione con le commissioni d’etica ed eventuali altre autorità d’esame interessate;
-- d. partecipa alla concezione e all’esecuzione di programmi di formazione e di formazione continua destinati ai membri delle commissioni d’etica;
-- e. informa il pubblico, segnatamente redigendo una sintesi dei rapporti annuali delle commissioni d’etica e un compendio statistico dei progetti di ricerca autorizzati.
+<sup>2</sup> L’organo di coordinamento garantisce in particolare uno scambio periodico fra le autorità d’esame coinvolte.
 
-<sup>3</sup> Nell’ambito della gestione del portale e della banca dati complementare della Confederazione di cui all’articolo 67 OSRUm[^8], può consentire lo scambio elettronico di documenti delle procedure di autorizzazione e di notifica tra i richiedenti e le autorità preposte al rilascio dell’autorizzazione.
+<sup>3</sup> Può mettere a disposizione raccomandazioni sulle procedure di autorizzazione e di notifica concernenti singoli aspetti della prassi decisionale, in collaborazione con le commissioni d’etica ed eventuali altre autorità d’esame interessate.
 
-<sup>4</sup> Esso emana direttive sul contenuto dei rapporti delle commissioni d’etica conformemente all’articolo 55 capoverso 2 LRUm.
+###### Art. 10a Delega di compiti di coordinamento all’Associazione svizzera delle commissioni etiche della ricerca
+
+<sup>1</sup> Il coordinamento fra le commissioni d’etica è delegato all’Associazione svizzera delle commissioni etiche della ricerca (swissethics). La Confederazione corrisponde un compenso a swissethics per le spese dimostrabili sostenute in questo contesto.
+
+<sup>2</sup> I dettagli concernenti la delega dei compiti e il compenso sono disciplinati in un contratto di diritto pubblico tra l’UFSP e swissethics.
 
 # Capitolo 3: Protezione dei dati
 
@@ -179,14 +187,22 @@ Prima di comunicare dati personali ai servizi competenti di cui all’articolo 5
 
 Gli obblighi secondo il capoverso 1 vengono meno se:
 
-- a.[^9] la persona interessata dispone già delle informazioni in questione;
-- b.[^10] ...
+- a.[^16] la persona interessata dispone già delle informazioni in questione;
+- b.[^17] ...
 - c. esiste un pericolo imminente che diritti o importanti interessi di terzi siano pregiudicati oppure che l’adempimento di compiti legali sia vanificato; o
 - d. la persona interessata è irreperibile.
 
 <sup>3</sup> Se i dati devono essere pubblicati in applicazione dell’articolo 59 capoverso 3 LRUm, tutte le indicazioni che, combinate, permettono di ristabilire senza un onere eccessivo l’identità della persona interessata devono essere rese irriconoscibili o cancellate. Si tratta in particolare del nome, dell’indirizzo, della data di nascita e dei numeri d’identificazione univoci.
 
-###### Art. 12[^11] Scambio di dati con autorità e istituzioni estere
+###### Art. 11a[^18] Trasmissione di dati da parte dei Cantoni
+
+I Cantoni trasmettono all’UFSP i dati presenti nel sistema d’informazione dei Cantoni necessari per:
+
+- a. l’informazione del pubblico;
+- b. la valutazione della legislazione in materia di ricerca sull’essere umano;
+- c. la gestione del portale secondo l’articolo 67 OSRUm[^19].
+
+###### Art. 12[^20] Scambio di dati con autorità e istituzioni estere
 
 <sup>1</sup>
 
@@ -197,7 +213,7 @@ Sono autorizzati allo scambio di dati confidenziali con autorità e istituzioni 
 - c. l’Istituto svizzero per gli agenti terapeutici; e
 - d. l’UFSP.
 
-<sup>2</sup> I dati personali possono essere comunicati all’estero se il Consiglio federale ha constatato che la legislazione dello Stato o dell’organo internazionale interessato garantisce una protezione adeguata secondo l’articolo 16 capoverso 1 della legge federale del 25 settembre 2020[^12] sulla protezione dei dati (LPD). In assenza di una valutazione del Consiglio federale, i dati personali possono essere comunicati all’estero se sussistono garanzie sufficienti, in particolare contrattuali, che garantiscono una protezione adeguata all’estero.
+<sup>2</sup> I dati personali possono essere comunicati all’estero se il Consiglio federale ha constatato che la legislazione dello Stato o dell’organo internazionale interessato garantisce una protezione adeguata secondo l’articolo 16 capoverso 1 della legge federale del 25 settembre 2020[^21] sulla protezione dei dati (LPD). In assenza di una valutazione del Consiglio federale, i dati personali possono essere comunicati all’estero se sussistono garanzie sufficienti, in particolare contrattuali, che garantiscono una protezione adeguata all’estero.
 
 <sup>3</sup>
 
@@ -216,14 +232,23 @@ In deroga all’articolo 16 capoversi 1 e 2 LPD, i dati personali possono essere
 La presente ordinanza entra in vigore il 1° gennaio 2014.
 
 [^1]: RS 810.30
-[^2]: Nuovo testo giusta l’all. n. 3 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^3]: RS 810.305
-[^4]: Introdotta dall’all. 2 n. 3 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici (RU 2020 3033). Nuovo testo giusta l’all. 2 n. 3 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^5]: RS 810.306
-[^6]: RS 810.301
-[^7]: Nuovo testo giusta l’all. 2 n. 3 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici, in vigore dal 26 mag. 2021 (RU 2020 3033).
-[^8]: RS 810.305
-[^9]: Nuovo testo giusta l’all. 2 n. II 96 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^10]: Abrogata dall’all. 2 n. II 96 dell’O del 31 ago. 2022 sulla protezione dei dati, con effetto dal 1° set. 2023 (RU 2022 568).
-[^11]: Nuovo testo giusta l’all. 2 n. II 96 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^12]: RS 235.1
+[^2]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 324).
+[^3]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 324).
+[^4]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 324).
+[^5]: Nuovo testo giusta l’all. n. 3 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^6]: RS 810.305
+[^7]: Introdotta dall’all. 2 n. 3 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici (RU 2020 3033). Nuovo testo giusta l’all. 2 n. 3 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^8]: RS 810.306
+[^9]: RS 810.301
+[^10]: Introdotta dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 324).
+[^11]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 324).
+[^12]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 324).
+[^13]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 324).
+[^14]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 324).
+[^15]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 324).
+[^16]: Nuovo testo giusta l’all. 2 cifra II n. 96 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^17]: Abrogata dall’all. 2 cifra II n. 96 dell’O del 31 ago. 2022 sulla protezione dei dati, con effetto dal 1° set. 2023 (RU 2022 568).
+[^18]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 324).
+[^19]: RS 810.305
+[^20]: Nuovo testo giusta l’all. 2 cifra II n. 96 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^21]: RS 235.1
