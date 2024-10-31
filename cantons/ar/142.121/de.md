@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2024-10-01"
-source: "https://www.lexfind.ch/tolv/245878/de"
+version: "2024-11-01"
+source: "https://www.lexfind.ch/tolv/247332/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Regierungs- und
 Verwaltungsorganisationsgesetz
 (Organisationsverordnung, OrV)
-vom 31. Mai 2005 (Stand 1. Oktober 2024)
+vom 31. Mai 2005 (Stand 1. November 2024)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom
@@ -1993,6 +1993,7 @@ Beschluss
 02.05.2023
 20.06.2023
 09.01.2024
+04.06.2024
 13.08.2024
 
 Inkrafttreten
@@ -2022,6 +2023,7 @@ Inkrafttreten
 01.05.2023
 01.07.2023
 01.02.2024
+01.11.2024
 01.10.2024
 
 Element
@@ -2040,6 +2042,7 @@ Art. 38 Abs. 2
 Art. 38 Abs. 3
 Art. 42a Abs. 1
 Art. 43b
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -2081,6 +2084,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 142.121
 Lf. Nr. / Abl.
@@ -2110,6 +2114,7 @@ Lf. Nr. / Abl.
 1481 / 05.05.2023
 1486 / 22.06.2023
 1499 / 12.01.2024
+1507 / 07.06.2024
 1510 / 23.08.2024
 
 23
@@ -2973,6 +2978,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Beschluss
 15.12.2015
@@ -3001,6 +3007,7 @@ Beschluss
 02.05.2023
 20.06.2023
 09.01.2024
+04.06.2024
 13.08.2024
 
 Inkrafttreten
@@ -3030,6 +3037,7 @@ Inkrafttreten
 01.05.2023
 01.07.2023
 01.02.2024
+01.11.2024
 01.10.2024
 
 Änderung
@@ -3048,6 +3056,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3089,6 +3098,7 @@ Lf. Nr. / Abl.
 1481 / 05.05.2023
 1486 / 22.06.2023
 1499 / 12.01.2024
+1507 / 07.06.2024
 1510 / 23.08.2024
 
 27
@@ -3379,7 +3389,7 @@ Natur- und Landschaftsschutz; Artenschutz und Biodiversität; Jagd
 
 5301 Abteilung Wasser und Stoffe
 
-Gewässerschutz; Gewässernutzung; Fischerei; Nutzung des Untergrundes; Chemikalien; Störfallwesen; Abfälle und Altlasten; Lageranlagen; Deponien; Neobiota; Koordinationsstelle Wasser; Strahlenschutz
+Gewässerschutz; Gewässernutzung; Fischerei; Nutzung des Untergrundes; Chemikalien; Störfallwesen; Lageranlagen; Neobiota; Koordinationsstelle Wasser; Strahlenschutz
 
 5302 Abteilung Energie
 
@@ -3388,8 +3398,7 @@ Klimaschutz; Stromversorgung
 
 5303 Abteilung Luft und Boden
 
-Luftreinhaltung; Bodenschutz; nichtionisierende Strahlung (Mobilfunk,
-Lichtverschmutzung); Rohrleitungsanlagen; Lärmschutz
+Luftreinhaltung; Bodenschutz; Abfälle, Deponien und Altlasten; nichtionisierende Strahlung (Mobilfunk, Lichtverschmutzung); Rohrleitungsanlagen; Lärmschutz
 
 5400 Amt für Wirtschaft und Arbeit (AWA)
 
