@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.111"
 title: "Ordonnance sur le personnel de l'Etat"
 lang: "fr"
-version: "2024-10-01"
-source: "https://www.lexfind.ch/tolv/246907/fr"
+version: "2024-11-01"
+source: "https://www.lexfind.ch/tolv/247432/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9388"
 format: "pdf"
 ---
@@ -2758,7 +2758,23 @@ plus tard le 1er février 2024 sont traitées conformément aux dispositions en
 vigueur jusqu'au 31 juillet 2023.
 2 Les conventions conclues ne peuvent pas être modifiées.
 
-Art. 177b à 177d35)
+Congé payé
+supplémentaire
+pour l'année
+2025
+
+Art. 177b43) 1 Un congé payé supplémentaire, équivalent à un jour de travail
+au prorata du taux d'activité, est accordé au personnel de l'Etat le 20 juin
+2025.
+2 En principe, les écoles et l'administration cantonale sont fermées au public à
+
+cette date. Les unités administratives tenues à des obligations de service
+assurent un service minimum.
+3 Le personnel en service le 20 juin 2025 récupère ce jour de congé payé,
+
+d'entente avec le chef de service, jusqu'au 31 décembre 2025. Le congé payé
+non pris à cette date est réputé perdu pour l'intéressé.
+Art. 177c et 177d35)
 Formations en
 emploi
 obligatoires des
@@ -2789,6 +2805,10 @@ scolaire
 Art. 178 L'ordonnance du 29 juin 1993 portant exécution de la loi scolaire 9)
 est modifiée comme il suit :
 Articles 179 à 195
+
+49
+
+173.111
 Abrogés
 Article 196
 …11)
@@ -2796,11 +2816,6 @@ Article 199
 Abrogé
 Article 204
 Abrogé
-
-49
-
-173.111
-
 Article 206
 Abrogé
 Articles 210 à 212
@@ -2832,17 +2847,16 @@ SECTION 3 (art. 11 à 12)
 Abrogés
 SECTION 4 (art. 13 à 18)
 Abrogés
+50
+
+173.111
+
 SECTION 5 (art. 19 à 22)
 Abrogés
 Articles 23 à 25
 Abrogés
 Article 26
 …11)
-
-50
-
-173.111
-
 Article 28
 …11)
 Article 29
@@ -2867,31 +2881,25 @@ abrogatoire
 Art. 180 Sont abrogés :
 1.
 2.
-3.
-4.
-
-5.
-
-6.
 
 l’ordonnance du 5 juillet 2011 relative à l’autorité de conciliation en
 matière de personnel de l’Etat;
 l’arrêté du 25 octobre 2011 concernant le congé de paternité en cas de
 naissance ou d'adoption d'un enfant;
-l'ordonnance du 18 août 1981 concernant les traitements, les vacances et
-les fonctions accessoires autorisées du personnel de l'Etat;
-la directive du 9 février 1999 relative aux congés payés octroyés aux
-magistrats, fonctionnaires et employés assumant une charge publique
-autre que celle de parlementaire fédéral ou cantonal;
-l'ordonnance du 10 juin 1980 concernant le travail supplémentaire, le
-travail de nuit et le travail accompli hors des jours ouvrables par le
-personnel de l’Etat;
-l'ordonnance du 1er février 1994 sur les mutations d’agents de
-l’administration jurassienne;
 
 51
 
 173.111
+3. l'ordonnance du 18 août 1981 concernant les traitements, les vacances et
+les fonctions accessoires autorisées du personnel de l'Etat;
+4. la directive du 9 février 1999 relative aux congés payés octroyés aux
+magistrats, fonctionnaires et employés assumant une charge publique
+autre que celle de parlementaire fédéral ou cantonal;
+5. l'ordonnance du 10 juin 1980 concernant le travail supplémentaire, le
+travail de nuit et le travail accompli hors des jours ouvrables par le
+personnel de l’Etat;
+6. l'ordonnance du 1er février 1994 sur les mutations d’agents de
+l’administration jurassienne;
 7. les directives du 26 août 2008 concernant l'octroi de congés
 extraordinaires pour l'exercice d'une activité sportive ou pour un congé
 jeunesse;
@@ -2923,34 +2931,23 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Philippe Receveur
 Le chancelier : Sigismond Jacquod
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-
-RSJU 173.11
-RSJU 172.111
-RSJU 173.51
-RSJU 410.252.5
-RSJU 555.1
-RSJU 173.461.111
-RSJU 186.1
-RSJU 175.1
-RSJU 410.111
-
 52
 
 173.111
 
-10)
+1)
 
-RSJU 413.254
-Texte inséré dans ladite ordonnance
+RSJU 173.11
+RSJU 172.111
+3) RSJU 173.51
+4) RSJU 410.252.5
+5) RSJU 555.1
+6) RSJU 173.461.111
+7) RSJU 186.1
+8) RSJU 175.1
+9) RSJU 410.111
+10) RSJU 413.254
+11) Texte inséré dans ladite ordonnance
 12) Nouvelle teneur selon le ch. I de l'ordonnance du 27 novembre 2012, en vigueur depuis le
 1er janvier 2013. Nouvelle teneur selon le ch. I de l'ordonnance du 3 décembre 2013, en
 vigueur depuis le 1er janvier 2014. Nouvelle teneur selon le ch. I de l'ordonnance du
@@ -2961,7 +2958,7 @@ personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
 du personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
 15) Abrogé par l'article 14 de l'ordonnance du 2 décembre 2014 sur les traitements du
 personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
-16) Nouvelle teneur selon le ch. I de l'ordonnance du 1er décembre 2015, en vigueur depuis le
+16) Nouvelle teneur selon le ch. I de l'ordonnance du 1 er décembre 2015, en vigueur depuis le
 1er janvier 2016
 17) Nouvelle teneur selon le ch. I de l'ordonnance du 21 juin 2016, en vigueur depuis le
 1er août 2016
@@ -2995,20 +2992,24 @@ le 15 juillet 2019
 2024
 36) Nouvelle teneur le ch. I de l'ordonnance du 13 février 2024, en vigueur depuis le 1er avril
 2024
-37) Nouvelle teneur le ch. I de l'ordonnance du 26 mars 2024, en vigueur depuis le 1 er janvier
+2)
+
+53
+
+173.111
+37)
+
+Nouvelle teneur le ch. I de l'ordonnance du 26 mars 2024, en vigueur depuis le 1er janvier
 2024
 38) Introduit par le ch. I de l'ordonnance du 26 mars 2024, en vigueur depuis le 1 er janvier
 2024
-39) Introduit par le ch. I de l'ordonnance du 12 mars 2024, en vigueur depuis le 1 er juin 2024
+39) Introduit par le ch. I de l'ordonnance du 12 mars 2024, en vigueur depuis le 1er juin 2024
 40) Nouvelle teneur selon le ch. I de l'ordonnance du 12 mars 2024, en vigueur depuis le
 1er juin 2024
 41) RSJU 170.41
 42) Nouvelle teneur selon le ch. I de l'ordonnance du 27 août 2024, en vigueur depuis le
 1er octobre 2024
-11)
-
-53
-
-173.111
+43) Introduit par le ch. I de l'ordonnance du 1 er octobre 2024, en vigueur depuis le
+1er novembre 2024
 
 54
