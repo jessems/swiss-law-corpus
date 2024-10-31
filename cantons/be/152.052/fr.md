@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.052"
 title: "Verordnung über die Zentrale Personenverwaltung"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/246775/fr"
+version: "2024-11-01"
+source: "https://www.lexfind.ch/tolv/253869/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33371"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le système de gestion centrale des personnes (O GCP)
-du 20.01.2021 (état au 01.03.2021)
+du 20.01.2021 (état au 01.11.2024)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 215 de la loi du 21 mai 2000 sur les impôts (LI) 1) et les articles 7 et
@@ -24,19 +24,16 @@ sur proposition de la Direction des finances,
 arrête:
 
 1 Dispositions générales
-Art. 1
-Objet
+Art. 1 Objet
 1
 La présente ordonnance règle le système appelé Gestion centrale des personnes (GCP) et son exploitation.
-Art. 2
-Champ d'application
+Art. 2 Champ d'application
 1
 La présente ordonnance s'applique aux autorités au sens de l'article 2, alinéa 6 de la loi du 19 février 1986 sur la protection des données (LCPD)3).
 2
 
 Ces autorités sont soit transmetteuses, soit interrogatrices de données personnelles figurant dans la GCP.
-Art. 3
-Définitions
+Art. 3 Définitions
 1
 Dans la présente ordonnance,
 a
@@ -63,8 +60,7 @@ RSB 152.04
 
 2
 
-Art. 4
-But
+Art. 4 But
 1
 La GCP est un fichier centralisé de données personnelles au sens de l'article 4, alinéa 1, lettre b LFDP.
 2
@@ -76,15 +72,13 @@ en procédure d'appel ou en procédure d'annonce.
 
 Le traitement et la communication de données personnelles sont également
 autorisés à des fins de recherche, d'élaboration de la jurisprudence, d'établissement de statistiques ou de planification au sens de l'article 15 LCPD.
-Art. 5
-Exploitation et responsabilité
+Art. 5 Exploitation et responsabilité
 1
 L'Intendance des impôts est chargée de l'exploitation de la GCP et en est, à
 ce titre, responsable au sens des articles 13 et suivants LFDP.
 
 2 Contenu
-Art. 6
-Personnes enregistrées
+Art. 6 Personnes enregistrées
 1
 La GCP héberge des données relatives aux personnes physiques et aux personnes morales ainsi qu'à leurs représentants ou représentantes enregistrés
 a
@@ -99,8 +93,7 @@ prévoie pas d'exceptions;
 du fait d'une relation fiscale avec le canton;
 du fait d'une inscription au registre foncier dans le canton.
 
-Art. 7
-Numéro GCP
+Art. 7 Numéro GCP
 1
 Pour identifier les personnes enregistrées, un numéro GCP individuel (identificateur) leur est attribué.
 2
@@ -116,8 +109,7 @@ renseignements personnels sur la personne à laquelle il est attribué.
 
 152.052
 
-Art. 8
-Communautés de personnes et entreprises individuelles
+Art. 8 Communautés de personnes et entreprises individuelles
 1
 Un numéro GCP individuel est attribué
 a
@@ -128,8 +120,7 @@ collectif ou en commandite et aux sociétés simples (toutes appelées des
 sujets fiscaux virtuels);
 aux entreprises individuelles.
 
-Art. 9
-Données personnelles et profils
+Art. 9 Données personnelles et profils
 1
 L'annexe 1 définit les caractères personnels gérés dans la GCP et les regroupe dans différents profils (profil de base, profils standard).
 2
@@ -142,16 +133,14 @@ Les profils standard (profils n° 1 à n° 9) peuvent contenir des données pers
 4
 
 Le numéro d'assuré au sens de la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)4) figure dans la GCP.
-Art. 10
-Autorités disposant d'un droit d'accès
+Art. 10 Autorités disposant d'un droit d'accès
 1
 L'annexe 2 définit les autorités et systèmes qui ont accès à la GCP et les profils dont ils peuvent disposer.
 2
 
 Le profil de base (profil n° 0) est accessible à toutes les autorités énoncées à
 l'annexe 2; les autres profils (profils standard) leur sont accessibles uniquement si elles en ont besoin pour accomplir leurs tâches.
-Art. 11
-Droits d'accès et modifications
+Art. 11 Droits d'accès et modifications
 1
 Les Directions et la Chancellerie d'Etat d'une part et les autorités judiciaires
 d'autre part définissent respectivement par voie d'ordonnance de Direction et
@@ -180,16 +169,14 @@ réglementation.
 3
 
 L’autorité fiscale communale déposent les demandes de création, de modification ou de suppression de comptes d’utilisateur par l'intermédiaire des responsables de l’autorité fiscale communale, de l’administrateur ou de l’administratrice des finances de la commune ou du ou de la secrétaire communale, sachant que les droits d’accès peuvent être attribués au ou à la responsable, ainsi qu'aux collaborateurs et collaboratrices de l’autorité fiscale.
-Art. 12
-Etendue territoriale et durée de conservation des données
+Art. 12 Etendue territoriale et durée de conservation des données
 1
 La GCP permet d'interroger ou d'annoncer des données relatives à des personnes d'une commune municipale ou d'une paroisse, d'un ensemble de communes municipales ou de paroisses ou de tout le territoire cantonal.
 2
 
 Elle historise les données personnelles.
 
-Art. 13
-Données personnelles particulièrement dignes de protection
+Art. 13 Données personnelles particulièrement dignes de protection
 1
 La GCP héberge les données personnelles particulièrement dignes de protection suivantes (art. 3 LCPD):
 a
@@ -203,8 +190,7 @@ sous tutelle (art. 327a à 327c du Code civil suisse du 10 décembre 1907
 [CC]5)),
 l'identificateur de la personne exerçant la curatelle des personnes majeures sous curatelle de portée générale (art. 398 CC).
 
-Art. 14
-Fonctionnalités
+Art. 14 Fonctionnalités
 1
 La GCP dispose de fonctionnalités permettant un profilage ou l'édition, sous
 une autre forme, de données personnelles particulièrement dignes de protection. Ces fonctionnalités sont les suivantes:
@@ -224,17 +210,13 @@ RS 210
 
 152.052
 
-Art. 15
-
-Traitement de données personnelles particulièrement dignes de
-protection et utilisation des fonctionnalités
+Art. 15 Traitement de données personnelles particulièrement dignes de protection et utilisation des fonctionnalités
 1
 Le traitement de données personnelles particulièrement dignes de protection
 et l'utilisation des fonctionnalités sont autorisés à la condition qu'ils soient impérativement nécessaires à l'accomplissement des tâches légales.
 
 3 Organisation
-Art. 16
-Sécurité de l'information et protection des données
+Art. 16 Sécurité de l'information et protection des données
 1
 L'Intendance des impôts
 a
@@ -249,8 +231,7 @@ d
 est responsable de la destruction des données.
 2
 Elle peut déléguer l'exploitation technique de la GCP à des tiers.
-Art. 17
-Mesures techniques et organisationnelles
+Art. 17 Mesures techniques et organisationnelles
 1
 L’Intendance des impôts prend les mesures techniques et organisationnelles
 assurant que seuls les services et les personnes habilités obtiennent un droit
@@ -277,8 +258,7 @@ A la demande écrite des personnes concernées, l'Intendance des impôts insère
 
 Le numéro GCP ne peut être géré que par les registres disposant d'un droit
 d'accès à la GCP.
-Art. 18
-Gestion des droits d'accès
+Art. 18 Gestion des droits d'accès
 1
 L'Intendance des impôts paramètre des comptes d'utilisateur conférant des
 droits individuels.
@@ -292,8 +272,7 @@ Des comptes d'utilisateur non nominatifs peuvent être créés pour les système
 
 Les comptes d'utilisateur sont paramétrés en fonction des droits d'accès des
 différentes autorités, regroupés sous forme de profils détaillés.
-Art. 19
-Communication de données selon la LCPD
+Art. 19 Communication de données selon la LCPD
 1
 Au cas par cas, l'Intendance des impôts peut communiquer des données personnelles extraites de la GCP dans le cadre de l'assistance administrative prévue à l'article 10 et à des fins de recherche, de formation de la jurisprudence,
 d'établissement de statistiques ou de planification selon l'article 15 LCPD.
@@ -302,8 +281,7 @@ d'établissement de statistiques ou de planification selon l'article 15 LCPD.
 La communication de données au sens de l'article 15 LCPD n'est autorisée
 que si le ou la destinataire est soumise, par voie de décision, à une obligation
 suffisante de garantir la sécurité de l'information et la protection des données.
-Art. 20
-Fourniture de données
+Art. 20 Fourniture de données
 1
 La CGP est utilisée sur le WAN via l'un des moyens techniques ci-après:
 a
@@ -314,8 +292,7 @@ accès interactif par le biais d'un logiciel fourni par l'Intendance des impôts
 2
 L'utilisation de la GCP est gratuite, sachant que l'Intendance des impôts peut
 facturer les charges occasionnées par des prestations de services particulières.
-Art. 21
-Synchronisation des données avec GERES
+Art. 21 Synchronisation des données avec GERES
 1
 L'Intendance des impôts synchronise les données de la GCP avec celles qui
 sont enregistrées sur la plate-forme GERES.
@@ -332,8 +309,7 @@ qui sont enregistrées sur la plate-forme GERES, elle en informe les communes.
 
 La transmission des données se fait via Sedex.
 
-Art. 22
-Destruction des données
+Art. 22 Destruction des données
 1
 L'Intendance des impôts vérifie au moins tous les cinq ans s'il subsiste l'une
 des raisons énoncées à l'article 6, alinéa 1 lettre b, c ou d de continuer à gérer
@@ -350,14 +326,12 @@ selon l'alinéa 1;
 sur demande si les données selon l'alinéa 1 ne sont plus nécessaires depuis dix ans.
 
 4 Dispositions transitoires et dispositions finales
-Art. 23
-Ordonnances de Direction et règlements
+Art. 23 Ordonnances de Direction et règlements
 1
 Les ordonnances de Direction et les règlements selon l'article 11, alinéa 1
 doivent être édictés dans un délai d'un an à compter de l'entrée en vigueur de
 la présente ordonnance.
-Art. 24
-Entrée en vigueur
+Art. 24 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er mars 2021.
 
@@ -374,9 +348,11 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 20.01.2021
+18.09.2024
 
 Entrée en vigueur
 01.03.2021
+01.11.2024
 
 Elément
 
@@ -385,10 +361,14 @@ Modification
 Référence ROB
 
 Texte législatif
+Annexe 2
 
 première version
+Titre et contenu
+modifiés
 
 21-007
+24-045
 
 9
 
@@ -400,19 +380,25 @@ Elément
 Décision
 
 Texte législatif
+Annexe 2
 
 20.01.2021
+18.09.2024
 
 Entrée en vigueur
 01.03.2021
+01.11.2024
 
 Modification
 
 Référence ROB
 
 première version
+Titre et contenu
+modifiés
 
 21-007
+24-045
 
 1
 
@@ -1938,7 +1924,7 @@ Modification des données de tutelle et de curatelle de portée générale
 152.052-A2
 
 Annexe 2 à l’article 10
-(état au 01.03.2021)
+(état au 01.11.2024)
 
 Autorités disposant d’un droit d’accès
 
@@ -1986,21 +1972,17 @@ L
 
 1.3
 
-2
-2.1
-
 ception des impôts de l’Intendance
 cantonale des impôts
 Système d’informations financières de
 l’administration cantonale et des établissements cantonaux de droit public
 Système d’information sur le personnel
 
-Direction des travaux publics et des
-transports
-Systèmes de données sur les immeubles de l’administration cantonale,
-notamment les applications de la mensuration officielle*
+2
 
-3.4
+…
+
+3
 
 Direction de l’intérieur et de la
 justice
@@ -2011,26 +1993,29 @@ sociales pour l’exécution de la loi fédérale du 18 mars 1994 sur l’assura
 de la réduction des primes*
 Applications des offices des poursuites
 et faillites*
-Registre foncier électronique*
+Bureaux du registre foncier du canton
+de Berne*
+Système d’information sur les données
+relatives aux immeubles*
 
-4
-
-Direction de la sécurité
-
-3
 3.1
 3.2
 
 3.3
+3.4
+3.5
 
-4.1 Office de la circulation routière et de la
-navigation*
+3.6 Personnes inscrites au registre des notaires du canton de Berne***
+
+4
 
 1
 
 Profil
 0
 1
+
+Direction de la sécurité
 
 RS 832.10
 
@@ -2047,10 +2032,8 @@ L
 L
 
 L
-
 L
 
-L
 L
 
 L
@@ -2060,6 +2043,7 @@ L
 8
 
 M
+L
 
 L
 
@@ -2072,6 +2056,8 @@ N°
 
 Caractères
 
+4.1 Office de la circulation routière et de la
+
 Profil
 0
 1
@@ -2081,6 +2067,33 @@ Profil
 3
 
 4
+
+L
+
+L
+
+5.1 Commission des recours en matière
+
+L
+
+L
+
+5.2
+
+L
+
+L
+
+L
+
+L
+
+navigation*
+
+5
+
+5.3
+6
 
 5
 
@@ -2102,26 +2115,7 @@ M
 
 M
 
-5.0 Autorités judiciaires
-5.1 Commission des recours en matière
-
-L
-
-L
-
-5.2
-
-L
-
-L
-
-L
-
-L
-
-5.3
-6
-
+Autorités judiciaires
 fiscale du canton de Berne**
 Tribunal administratif du canton de
 Berne**
@@ -2152,6 +2146,11 @@ Les profils attribués ne contiennent aucune indication relative à la religion 
 ni aucune donnée de contact en cas de tutelle ou de curatelle (annexe 1, ch. 4.2 et 4.3).
 ** Les profils attribués ne contiennent aucune donnée de contact en cas de tutelle ou de curatelle
 (annexe 1, ch. 4.2 et 4.3)
+*** Les profils attribués ne contiennent aucune indication relative à la religion (annexe 1, ch. 1.2.14),
+aucune information sur les données de compte pour les personnes physiques et morales, les
+collectivités et les communautés de personnes (annexe 1, ch. 3), ni aucune donnée de contact
+en cas de tutelle ou de curatelle (annexe 1, ch. 4.2 et 4.3).
+
 Légende
 
 Profils
