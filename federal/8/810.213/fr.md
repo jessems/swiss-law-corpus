@@ -4,8 +4,8 @@ sr: "810.213"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/283"
 title: "Ordonnance du 16 mars 2007 sur la transplantation d'organes, de tissus et de cellules d'origine animale (Ordonnance sur la xénotransplantation)"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/283/20140101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-283-20140101-fr-xml-2.xml"
+version: "2024-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/283/20241101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-283-20241101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur la transplantation d’organes, de tissus et de cellules d’o
 
 (Ordonnance sur la xénotransplantation)
 
-du 16 mars 2007 (Etat le 1<sup>er</sup> janvier 2014)
+du 16 mars 2007 (État le 1<sup>er</sup> novembre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -45,11 +45,9 @@ Au sens de la présente ordonnance, on entend par:
   - 2. d’organes, de tissus, de cellules ou de liquides biologiques humains qui ont été en contact, hors du corps humain, avec des organes, des tissus ou des cellules d’origine animale, ou
   - 3. de transplants standardisés issus des organes, tissus ou cellules mentionnés aux ch. 1 et 2;
 - b. *personnes de contact:* personnes susceptibles d’entrer en contact direct ou indirect avec des liquides biologiques du receveur, notamment par voie percutanée ou par toute autre forme d’exposition directe, ou encore par contact avec les muqueuses, notamment le partenaire intime, le personnel médical et le personnel de laboratoire;
-- c.[^2] *intervention liée à la santé:* tout acte préventif, diagnostique, thérapeutique, palliatif ou de réhabilitation étudié dans le cadre d’un essai clinique;
-- d.[^3] *promoteur:* toute personne ou institution dont le siège ou une représentation se trouvent en Suisse, qui assume la responsabilité de l’initiative d’un essai clinique en Suisse, notamment du lancement, de la gestion et du financement;
-- e.[^4] *investigateur:* toute personne responsable de la réalisation pratique de l’essai clinique en Suisse et de la protection des personnes participant au projet de recherche au lieu de réalisation; lorsqu’un investigateur assume la responsabilité de l’initiative d’un essai clinique en Suisse, il est également promoteur.
+- c. à e. …[^2]
 
-<sup>2</sup> Au surplus, les définitions données à l’art. 2, al. 1, de l’ordonnance du 16 mars 2007 sur la transplantation[^5] et à l’art. 2 de l’ordonnance du 20 septembre 2013 sur les essais cliniques (OClin)[^6] sont applicables.[^7]
+<sup>2</sup> Au surplus, les définitions données à l’art. 2, al. 1, de l’ordonnance du 16 mars 2007 sur la transplantation[^3] et à l’art. 2 de l’ordonnance du 20 septembre 2013 sur les essais cliniques (OClin)[^4] sont applicables.[^5]
 
 # Section 2 Essais cliniques
 
@@ -81,7 +79,7 @@ L’autorisation de procéder à un essai clinique impliquant l’emploi d’org
 
 Un essai clinique de xénotransplantation peut être effectué sur une personne incapable de discernement:
 
-- [tab] a. et b.[^8] …
+- [tab] a. et b.[^6] …
 - c. s’il est garanti que les règles de comportement et les mesures qu’impose la xénotransplantation, en particulier l’obligation de se soumettre à un suivi à vie, seront observées;
 - d. si aucune thérapie alternative dont l’efficacité est comparable n’existe, et
 - e.
@@ -105,7 +103,7 @@ L’information doit porter notamment sur:
 - e. la nécessité de pratiquer une autopsie sur le receveur après son décès;
 - f. les règles de comportement que le receveur doit observer afin d’éviter toute transmission d’une infection.
 
-<sup>3</sup> …[^9]
+<sup>3</sup> …[^7]
 
 ###### Art. 6 Information des personnes de contact
 
@@ -150,11 +148,11 @@ Lorsque le receveur décède, le détenteur de l’autorisation:
 - b. effectue des examens microbiologiques, pathologiques et histopathologiques sur le corps du receveur afin de déceler une éventuelle infection;
 - c. transmet immédiatement à l’OFSP les résultats de ces examens.
 
-###### Art. 10[^10] Application de la législation relative à la recherche sur l’être humain
+###### Art. 10[^8] Application de la législation relative à la recherche sur l’être humain
 
-<sup>1</sup> Les art. 3 à 5, 6, al. 1, 2 et 4, et les art. 7 à 9, 24 à 29, 37 à 41, 43 et 44 OClin[^11] ainsi que l’ordonnance d’organisation concernant la LRH du 20 septembre 2013[^12] sont applicables.
+<sup>1</sup> Les art. 3 à 5, l’art. 6, al. 1, 2 et 4, et les art. 7, 7*a*, 7*c* à 9, 23*a* à 27, 29, 36*a*, 37 à 41 et 43 à 44*a* OClin[^9] ainsi que l’ordonnance d’organisation du 20 septembre 2013 concernant la LRH[^10] sont applicables.[^11]
 
-<sup>2</sup> Les obligations à l’égard de l’Institut suisse des produits thérapeutiques énoncées aux art. 37 à 41 et 43 OClin, sont applicables à l’égard de l’OFSP pour les essais cliniques de xénotransplantation.
+<sup>2</sup> Les obligations à l’égard de Swissmedic[^12] énoncées aux art. 37 à 41 et 43 OClin, sont applicables à l’égard de l’OFSP pour les essais cliniques de xénotransplantation.
 
 ###### Art. 11[^13]
 
@@ -253,11 +251,11 @@ Ces analyses visent notamment à détecter la présence:
 
 La xénotransplantation est interdite s’il y a un indice suggérant la présence d’une infection pathogène pour l’être humain connue ou potentielle.
 
-###### Art. 21 Etiquetage des organes, tissus ou cellules d’origine animale génétiquement modifiés
+###### Art. 21 Étiquetage des organes, tissus ou cellules d’origine animale génétiquement modifiés
 
 Les organes, tissus ou cellules qui sont issus d’animaux génétiquement modifiés ou qui ont subi une modification génétique après leur prélèvement, les transplants standardisés qui en sont issus et les animaux ressources génétiquement modifiés sont étiquetés avec la mention «génétiquement modifié».
 
-###### Art. 22 Echantillons biologiques
+###### Art. 22 Échantillons biologiques
 
 <sup>1</sup> Le détenteur de l’autorisation prélève une quantité suffisante d’échantillons biologiques en vue des examens visés aux art. 7 à 9, et 15 à 19.
 
@@ -356,9 +354,9 @@ Si des organes, des tissus ou des cellules d’origine animale génétiquement m
 
 <sup>1</sup> L’OFSP statue sur les demandes d’autorisation de xénotransplantation impliquant l’emploi d’organes, de tissus ou de cellules d’origine animale génétiquement modifiés, ou de transplants standardisés qui en sont issus, après avoir pris l’avis de l’OFEV, de la Commission fédérale d’experts pour la sécurité biologique (CFSB) et de la Commission fédérale d’éthique pour la biotechnologie dans le domaine non humain (CENH).
 
-<sup>2</sup> Si la demande concerne une xénotransplantation au sens de l’art. 2, al. 1, let. a, ch. 3, l’OFSP demande en outre l’avis de l’Institut suisse des produits thérapeutiques.
+<sup>2</sup> Si la demande concerne une xénotransplantation au sens de l’art. 2, al. 1, let. a, ch. 3, l’OFSP demande en outre l’avis de Swissmedic.
 
-<sup>3</sup> Il transmet sa décision à l’OFEV, à la CFSB et à la CENH; lorsque la décision concerne une demande d’autorisation d’essai clinique, il la transmet également à la commission d’éthique compétente et, lorsqu’elle concerne une demande visée à l’al. 2, également à l’Institut suisse des produits thérapeutiques.
+<sup>3</sup> Il transmet sa décision à l’OFEV, à la CFSB et à la CENH; lorsque la décision concerne une demande d’autorisation d’essai clinique, il la transmet également à la commission d’éthique compétente et, lorsqu’elle concerne une demande visée à l’al. 2, également à Swissmedic.
 
 ###### Art. 30 Inspection
 
@@ -454,17 +452,17 @@ Annexe 2
 - 4.2 sur demande: les enregistrements sur la santé du troupeau et les résultats des tests pratiqués sur ce dernier.
 
 [^1]: RS 810.21
-[^2]: Introduite par le ch. 2 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
-[^3]: Introduite par le ch. 2 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
-[^4]: Introduite par le ch. 2 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
-[^5]: RS 810.211
-[^6]: RS 810.305
-[^7]: Nouvelle teneur selon le ch. 2 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
-[^8]: Abrogées par le ch. 2 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
-[^9]: Abrogé par le ch. 2 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
-[^10]: Nouvelle teneur selon le ch. 2 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
-[^11]: RS 810.305
-[^12]: RS 810.308
+[^2]: Introduites par le ch. 2 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques (RO 2013 3407). Abrogées par le ch. III 1 de l’O du 7 juin 2024, avec effet au 1er nov. 2024 (RO 2024 322).
+[^3]: RS 810.211
+[^4]: RS 810.305
+[^5]: Nouvelle teneur selon le ch. 2 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
+[^6]: Abrogées par le ch. 2 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
+[^7]: Abrogé par le ch. 2 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
+[^8]: Nouvelle teneur selon le ch. 2 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
+[^9]: RS 810.305
+[^10]: RS 810.308
+[^11]: Nouvelle teneur selon le ch. III 1 de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 322).
+[^12]: Nouvelle expression selon le ch. III 1 de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 322). Il a été tenu compte de cette mod. dans tout le texte.
 [^13]: Abrogé par le ch. 2 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
 [^14]: Nouvelle teneur selon le ch. 2 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
 [^15]: [RO 2004 3079, 2005 4199 annexe 3 ch. II 9, 2006 5217 annexe ch. 6, 2007 2711 ch. II 2, 2008 1189. RO 2011 2699 annexe 8 ch. I]. Voir actuellement l’O du 25 mai 2011 (RS 916.441.22).
