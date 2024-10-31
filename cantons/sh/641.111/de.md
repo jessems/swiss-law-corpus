@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "641.111"
 title: "Verordnung über die direkten Steuern"
 lang: "de"
-version: "2024-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/641.111/versions/1964/show_as_json"
+version: "2024-11-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/641.111/versions/1965/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14267"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die direkten Steuern
 
-Vom 26.01.2001 (Stand 01.01.2024)
+Vom 26.01.2001 (Stand 01.11.2024)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -496,7 +496,7 @@ beschliesst:
 
 <sup>4</sup> Die kantonale Steuerverwaltung stellt für elektronische Gesuche um Verlängerung der Einreichungsfrist für die Steuererklärung ein Webportal zur Verfügung, auf dem sich die steuerpflichtigen Personen durch Angabe ihrer PID und bei natürlichen Personen zudem ihres Geburtsdatums ausweisen.
 
-<sup>5</sup> Die kantonale Steuerverwaltung stellt ein elektronisches Steuerkonto auf einem Webportal zur Verfügung, auf dem sich die steuerpflichtigen Personen durch elektronischen Identitätsnachweis (eID+) oder mit Benutzernamen und Kennwort ausweisen.
+<sup>5</sup> Die kantonale Steuerverwaltung stellt ein elektronisches Steuerkonto auf einem Webportal zur Verfügung, auf dem sich die steuerpflichtigen Personen mittels eines von Kanton oder Bund bereitgestellten Behörden-Logins anmelden können. \*
 
 ###### § 81c \* Art. 139a Abs. 3 StG
 
@@ -844,6 +844,7 @@ Abl. 2001, S. 211
 | 12.03.2024 | 01.01.2024 | § 81a | eingefügt | Abl. 15.03.2024, S. 11 |
 | 12.03.2024 | 01.01.2024 | § 81b | eingefügt | Abl. 15.03.2024, S. 11 |
 | 12.03.2024 | 01.01.2024 | § 81c | eingefügt | Abl. 15.03.2024, S. 11 |
+| 29.10.2024 | 01.11.2024 | § 81b Abs. 5 | geändert | 2024-03 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -907,6 +908,7 @@ Abl. 2001, S. 211
 | § 80b | 13.12.2016 | 01.01.2017 | eingefügt | Abl. 2016, S. 2025 |
 | § 81a | 12.03.2024 | 01.01.2024 | eingefügt | Abl. 15.03.2024, S. 11 |
 | § 81b | 12.03.2024 | 01.01.2024 | eingefügt | Abl. 15.03.2024, S. 11 |
+| § 81b Abs. 5 | 29.10.2024 | 01.11.2024 | geändert | 2024-03 |
 | § 81c | 12.03.2024 | 01.01.2024 | eingefügt | Abl. 15.03.2024, S. 11 |
 | § 83 Abs. 1 | 16.12.2003 | 01.01.2004 | geändert | Abl. 2003, S. 1831 |
 | § 87 | 17.02.2009 | 01.01.2009 | totalrevidiert | Abl. 2009, S. 288 |
