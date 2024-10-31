@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/646"
 title: "Ordinanza del 29 settembre 2017 sullo scambio automatico internazionale delle rendicontazioni Paese per Paese di gruppi di imprese multinazionali (OSRPP)"
 short: "OSRPP"
 lang: "it"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/646/20230801/it/xml/fedlex-data-admin-ch-eli-cc-2017-646-20230801-it-xml-3.xml"
+version: "2024-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/646/20241101/it/xml/fedlex-data-admin-ch-eli-cc-2017-646-20241101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sullo scambio automatico internazionale <br>delle rendicontazioni P
 
 (OSRPP)
 
-del 29 settembre 2017 (Stato 1° agosto 2023)
+del 29 settembre 2017 (Stato 1° novembre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -28,17 +28,18 @@ ordina:
 
 Una rendicontazione Paese per Paese contiene, distinti per Stato e territorio (Giurisdizioni fiscali):
 
-- a. un elenco della somma dei seguenti dati per gli enti costitutivi del gruppo di imprese multinazionale nella Giurisdizione fiscale (tabella 1 dell’allegato):
-- 1. cifre d’affari conseguite tramite transazioni con imprese indipendenti,
-- 2. cifre d’affari conseguite tramite transazioni con imprese associate,
-- 3. cifra d’affari complessiva,
-- 4. utili o perdite al lordo delle imposte,
-- 5. imposte sugli utili pagate (principio di cassa),
-- 6. imposte sugli utili dovute (anno corrente),
-- 7. capitale dichiarato,
-- 8. utili non distribuiti (prima del loro impiego),
-- 9. numero di impiegati,
-- 10. valori patrimoniali materiali (senza liquidità);
+- a.
+  un elenco della somma dei seguenti dati per gli enti costitutivi del gruppo di imprese multinazionale nella Giurisdizione fiscale (tabella 1 dell’allegato):
+  - 1. cifre d’affari conseguite tramite transazioni con imprese indipendenti,
+  - 2. cifre d’affari conseguite tramite transazioni con imprese associate,
+  - 3. cifra d’affari complessiva,
+  - 4. utili o perdite al lordo delle imposte,
+  - 5. imposte sugli utili pagate (principio di cassa),
+  - 6. imposte sugli utili dovute (anno corrente),
+  - 7. capitale dichiarato,
+  - 8. utili non distribuiti (prima del loro impiego),
+  - 9. numero di impiegati,
+  - 10. valori patrimoniali materiali (senza liquidità);
 - b.
   un elenco di tutti gli enti costitutivi del gruppo di imprese multinazionale con i seguenti dati sulle principali attività economiche da esso esercitate nelle Giurisdizioni fiscali, in cui sono residenti, in cui sono stati istituiti o nel cui registro di commercio sono stati iscritti (tabella 2 dell’allegato):
   - 1. ricerca e sviluppo,
@@ -58,7 +59,7 @@ Una rendicontazione Paese per Paese contiene, distinti per Stato e territorio (G
 
 ###### Art. 2[^2] Opzioni (art. 3 cpv. 2 LSRPP)
 
-Laddove le Linee Guida dell’OCSE del 7 ottobre 2022[^3] consentono a uno Stato o a un territorio di scegliere tra più opzioni per la rendicontazione Paese per Paese, ogni ente notificante ha diritto di disporre delle medesime opzioni.
+Laddove le Linee Guida dell’OCSE del 24 maggio 2024[^3] consentono di scegliere tra più opzioni per la rendicontazione Paese per Paese, ogni ente notificante ha diritto di disporre di tali opzioni.
 
 ###### Art. 3 Soglia per l’obbligo di presentare una rendicontazione Paese per Paese (art. 6 LSRPP)
 
@@ -135,6 +136,6 @@ Tabella 3
 | Si prega di fornire ogni ulteriore informazione o spiegazione che si ritenga necessaria o che possa agevolare la comprensione delle informazioni obbligatorie fornite nella rendicontazione Paese per Paese. *[**Please include any further brief information or explanation you consider necessary or that would facilitate the understanding of the compulsory information provided in the Country-by-Country Report.]* |
 
 [^1]: RS 654.1
-[^2]: Nuovo testo giusta il n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 350).
-[^3]: Le Linee Guida dell’OCSE possono essere scaricate gratuitamente dal sito Internet dell’AFC all’indirizzo www.estv.admin.ch > Diritto fiscale internazionale > Country‑by‑Country-Reporting CbCR > Pubblicazioni CbCR > Documenti dell’OCSE > Guidance on the Implementation of Country-by-Country Reporting (testo originale in francese e inglese).
+[^2]: Nuovo testo giusta la cifra I dell’O del 27 set. 2024, in vigore dal 1° nov. 2024 (RU 2024 533).
+[^3]: Le Linee Guida dell’OCSE possono essere scaricate gratuitamente dal sito Internet dell’AFC all’indirizzo www.estv.admin.ch > Diritto fiscale internazionale > Country-by-Country-Reporting CbCR > Pubblicazioni CbCR > Documenti dell’OCSE > Guidance on the Implementation of Country-by-Country Reporting (testo originale in francese e inglese).
 [^4]: Indicare il genere delle altre attività esercitate dall’ente costitutivo del gruppo di imprese multinazionale come informazione aggiuntiva nella tabella 3.
