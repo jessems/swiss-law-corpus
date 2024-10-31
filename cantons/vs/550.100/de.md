@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.100"
 title: "Verordnung zum Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.100/versions/2828/show_as_json"
+version: "2024-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.100/versions/3590/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32187"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Kantonspolizei
 
 (PolV)
 
-vom 20.12.2017 (Stand 01.01.2020)
+vom 20.12.2017 (Stand 01.11.2024)
 
 Der Staatsrat des Kantons Wallis
 
@@ -51,7 +51,9 @@ verordnet:[^1]
 
 <sup>3</sup> Der Kommandant und die Stabsoffiziere bilden das Kommando.
 
-<sup>4</sup> Die Einheiten arbeiten zusammen und unterstützen sich gegenseitig.
+<sup>4</sup> Die Kantonspolizei verfügt über zusätzliche operative Strukturen, für die ein Offizier verantwortlich ist. Sie sind in einer Dienstanweisung festgelegt. \*
+
+<sup>5</sup> Die Einheiten arbeiten zusammen und unterstützen sich gegenseitig. \*
 
 ###### Art. 3 Allgemeine Aufträge
 
@@ -65,14 +67,27 @@ verordnet:[^1]
 
 ###### Art. 4 Gendarmerie a) Organisation
 
-<sup>1</sup> Die Gendarmerie umfasst:
+<sup>1</sup> Die Gendarmerie ist gebietsmässig organisiert und umfasst: \*
 
 - a) drei regionale Kreise, und zwar das Oberwallis, das Mittelwallis und das Unterwallis;
 - b) spezialisierte Abteilungen, und zwar:
   -  die Abteilung Spezialeinheiten,
-  -  die Abteilung Verkehr.
+  -  die Abteilung Verkehr,
+  -  die Abteilung Schnelleinsatz.
 
-###### Art. 5 b) Regionale Kreise
+<sup>2</sup> Jeder Kreis ist in territoriale Basen und Posten unterteilt, deren Anzahl, Grösse und Standhort nach den Dienstbedürfnissen festgelegt werden. \*
+
+###### Art. 4a \* b) Aufgaben
+
+<sup>1</sup> Die Gendarmerie ist beauftragt, die Ordnung und die öffentliche Sicherheit aufrechtzuerhalten. Sie erfüllt namentlich die Aufgaben der Sicherheitspolizei, der bürgernahen Polizei und der Verkehrspolizei.
+
+<sup>2</sup> Sie erfüllt die Ermittlungsaufgaben, die nicht das Einschreiten der Kriminalpolizei erfordern.
+
+<sup>3</sup> Sie erfüllt die verwaltungspolizeilichen Aufgaben, welche ihr durch die Spezialgesetzgebung der Kantonspolizei übertragen werden.
+
+<sup>4</sup> Die Gendarmerie erbringt den Bereitschaftsdienst rund um die Uhr.
+
+###### Art. 5 c) Regionale Kreise \*
 
 <sup>1</sup> Jeder regionale Kreis umfasst:
 
@@ -80,30 +95,35 @@ verordnet:[^1]
 - b) die territorialen Basen A, die territorialen Basen B und die Posten, die hauptsächlich die Aufgaben der bürgernahen Polizei und der Verwaltungspolizei übernehmen und die Tatbestände aufnehmen und die Ermittlungen durchführen, die in ihre Zuständigkeit fallen. Die territorialen Basen A bieten einen regelmässigen Schalterdienst. Die territorialen Basen B und die Posten bieten einen eingeschränkten Schalterdienst;
 - c) ein Führungsbüro des Kreises, das die Planung, die operative Koordination sowie die Verwaltungsaufsicht des Kreises gewährleistet.
 
-###### Art. 6 c) Abteilung Spezialeinheiten
+###### Art. 6 d) Abteilung Spezialeinheiten \*
 
 <sup>1</sup> Die Abteilung Spezialeinheiten umfasst:
 
 - a) eine Interventionsgruppe;
 - b) eine Hundegruppe;
-- c) eine Gruppe Rückschaffungen;
+- c) \* eine Gruppe Flughafen und Migration;
+- d) \* eine Gebirgsgruppe.
 
-<sup>2</sup> Die Abteilung Spezialeinheiten unterstützt die operativen Einheiten bei gefährlichen Einsätzen. Sie koordiniert ausserdem die Rückschaffungen von Migranten.
+<sup>2</sup> Die Abteilung Spezialeinheiten unterstützt die operativen Einheiten bei riskanten Einsätzen. Sie stellt die Flughafenpolizei sicher und koordiniert Rückführungen im Bereich der Migration. \*
 
-###### Art. 7 d) Abteilung Verkehr
+###### Art. 7 e) Abteilung Verkehr \*
 
 <sup>1</sup> Die Abteilung Verkehr umfasst:
 
 - a) technische Gruppen;
-- b) eine Gruppe, die für das Kompetenzzentrum für Schwerverkehr zuständig ist;
+- b) \* Gruppen, die sich mit den Kompetenzzentren für den Schwerverkehr befassen;
 - c) eine Gruppe für Verkehrsprävention;
 - d) eine Gruppe, die für das Verkehrsbüro zuständig ist.
 
 <sup>2</sup> Die Abteilung Verkehr unterstützt die Gendarmeriekreise bei speziellen und technischen Kontrollen im Strassenverkehr. Sie koordiniert ausserdem die Tätigkeiten rund um die Verkehrserziehung und -prävention und leitet die Verwaltungsaufgaben insbesondere in Zusammenhang mit der Aufnahme von Unfällen und Verkehrsübertretungen.
 
+###### Art. 7a \* f) Abteilung Schnelleinsatz
+
+<sup>1</sup> Die Abteilung Schnelleinsatz umfasst Gruppen, die sich mit der Bekämpfung der Strassenkriminalität und serieller Phänomene, der Stärkung der Präsenz vor Ort und der Bekämpfung der grenzüberschreitenden Kriminalität befassen. Die Abteilung stellt ausserdem sicher, dass sie schnell auf Ereignisse reagieren kann, die den öffentlichen Raum beeinträchtigen.
+
 ###### Art. 8 Kriminalpolizei a) Organisation
 
-<sup>1</sup> Die Kriminalpolizei umfasst:
+<sup>1</sup> Die Kriminalpolizei ist territorial organisiert und umfasst: \*
 
 - a) drei regionale Kreise, und zwar das Oberwallis, das Mittelwallis und das Unterwallis;
 - b) Spezialabteilungen, und zwar:
@@ -112,31 +132,50 @@ verordnet:[^1]
   -  die Abteilung Betäubungsmittel,
   -  die Abteilung für operative Unterstützung,
   -  die Abteilung für Jugend und Sitte,
-  -  die Abteilung für Auskünfte, Analyse und Dokumentation.
+  -  die Abteilung für Auskünfte, Analyse und Dokumentation,
+  -  die Abteilung Cyberkriminalität.
 
-###### Art. 9 b) Regionale Kreise
+<sup>2</sup> Die Kriminalpolizei ist die zuständige Einheit, um mit dem Bundesamt für Polizei bei der Umsetzung des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) zusammenzuarbeiten, Massnahmen zur Verhinderung von terroristischen Aktivitäten zu beantragen und diese Massnahmen umzusetzen und zu kontrollieren. \*
+
+###### Art. 8a \* b) Aufgaben
+
+<sup>1</sup> Die Kriminalpolizei:
+
+- a) führt die Ermittlungen in den Angelegenheiten, deren Wichtigkeit, Komplexität und besondere Art ihren Einsatz verlangen;
+- b) koordiniert die polizeiliche Tätigkeit in gerichtspolizeilichen Belangen.
+
+<sup>2</sup> Die Aufteilung der Aufgaben zwischen Gendarmerie und Kriminalpolizei bildet Gegenstand einer dienstinternen Weisung der Kantonspolizei.
+
+<sup>3</sup> Die Kriminalpolizei stellt einen Pikettdienst rund um die Uhr sicher.
+
+###### Art. 9 c) Regionale Kreise \*
 
 <sup>1</sup> Jeder regionale Kreis beugt Straftaten vor, ermittelt diese und führt Ermittlungen durch. Er sammelt Indizien und Beweise, sucht die Täter, ermittelt deren Identität und stellt diese Informationen der Justiz zur Verfügung.
 
 <sup>2</sup> Im Rahmen seiner Zuständigkeiten koordiniert der Kreis die Ermittlungen, die in seinem Gebiet durchgeführt werden.
 
-###### Art. 10 c) Kriminaltechnische Abteilung
+<sup>3</sup> Er ist auch zuständig: \*
+
+- a) für die zugeteilten Aufgaben an die Kantonspolizei gemäss der Gesetzgebung über die Prostitution;
+- b) das Bedrohungsmanagement zu leiten und zu koordinieren.
+
+###### Art. 10 d) Kriminaltechnische Abteilung \*
 
 <sup>1</sup> Die kriminaltechnische Abteilung ermittelt Spuren und Indizien an den Tatorten und wertet diese aus. Sie identifiziert lebende und tote Personen.
 
-###### Art. 11 d) Abteilung Wirtschaftsdelikte
+###### Art. 11 e) Abteilung Wirtschaftsdelikte \*
 
 <sup>1</sup> Die Abteilung Wirtschaftsdelikte führt wichtige umfassende Ermittlungen im Bereich Wirtschaftskriminalität durch.
 
-<sup>2</sup> Bei Geldwäsche und organisierter Kriminalität ergreift und koordiniert sie Massnahmen in den einzelnen Regionen des Kantons.
+<sup>2</sup> Bei Geldwäschereifällen leitet und koordiniert sie die Arbeit in den verschiedenen Regionen des Kantons. \*
 
-###### Art. 12 e) Abteilung Betäubungsmittel
+###### Art. 12 f) Abteilung Betäubungsmittel \*
 
 <sup>1</sup> Die Abteilung Betäubungsmittel führt in erster Linie Ermittlungen bezüglich Betäubungsmittel-handel durch.
 
 <sup>2</sup> Sie kontrolliert regelmässig die von Betäubungsmittelkonsumenten aufgesuchten Orte und betreibt insbesondere zusammen mit den Suchthilfeeinrichtungen Prävention.
 
-###### Art. 13 f) Abteilung für operative Unterstützung
+###### Art. 13 g) Abteilung für operative Unterstützung \*
 
 <sup>1</sup> Die Abteilung für operative Unterstützung umfasst:
 
@@ -145,23 +184,29 @@ verordnet:[^1]
 
 <sup>2</sup> Sie unterstützt die Einheiten bei der Suche nach Informationen und bei der gezielten Suche nach Personen sowie beim Einsatz von technischen Mitteln.
 
-###### Art. 14 g) Abteilung für Jugend und Sitte
+###### Art. 14 h) Abteilung Jugend und Sitte \*
 
 <sup>1</sup> Die Abteilung für Jugend und Sitte behandelt Angelegenheiten bezüglich Jugendstraftaten und stellt die Koordination der Prävention sicher.
 
 <sup>2</sup> Sie übernimmt Sittlichkeitsdelikte und führt Einvernahmen unter Anwendung besonderer Massnahmen gemäss der schweizerischen Strafprozessordnung zum Schutz von Opfern und Kindern durch.
 
-<sup>3</sup> Sie koordiniert die Aufgaben der Kantonspolizei gemäss der Gesetzgebung über Prostitution und die Ermittlungen bei Menschenhandel.
+<sup>3</sup> … \*
 
-###### Art. 15 h) Abteilung für Auskünfte, Analyse und Dokumentation
+###### Art. 15 i) Abteilung Auskünfte, Analyse und Dokumentation \*
 
 <sup>1</sup> Die Abteilung für Auskünfte, Analyse und Dokumentation umfasst:
 
-- a) eine Gruppe Spezialermittlungen und Gewaltbekämpfung bei Sportveranstaltungen;
+- a) \* eine Gruppe für besondere Ermittlungen und zur Bekämpfung von Gewalt anlässlich von Sportveranstaltungen, die das kantonale Vollzugsorgan im Sinne des Bundesgesetzes über den Nachrichtendienst darstellt;
 - b) eine Gruppe Koordination und Dokumentation;
-- c) eine Gruppe Digitale Ermittlungen.
+- c) \* Gruppe Waffen, Sprengstoffe und Sicherheitsunternehmen.
 
-<sup>2</sup> Sie sammelt, verarbeitet und wertet ständig Auskünfte und Statistiken für die operativen Einheiten und das Kommando aus.
+<sup>2</sup> Sie sammelt, verarbeitet und wertet laufend Informationen und Statistiken für die operativen Einheiten und das Kommando laufend aus. Sie ist die kantonale Anlauf- und Koordinationsstelle für das organisierte Verbrechen und die Bekämpfung krimineller Organisationen. \*
+
+###### Art. 15a \* j) Abteilung Cyberkriminalität
+
+<sup>1</sup> Die Abteilung Cyberkriminalität führt wichtige und komplexe Ermittlungen im Bereich der Informatikkriminalität durch.
+
+<sup>2</sup> Sie unterstützt die operativen Einheiten bei der Erfassung und Auswertung von digitalen Daten und Spuren.
 
 ###### Art. 16 Führungsbüro
 
@@ -169,9 +214,7 @@ verordnet:[^1]
 
 <sup>2</sup> Das Führungsbüro wird vom Vertreter des Chefs der Einheit geführt.
 
-###### Art. 17 Zusätzliche operative Strukturen
-
-<sup>1</sup> Die Kantonspolizei verfügt über zusätzliche operative Strukturen, die im Bedarfsfall vom Kommandanten mobilisiert werden und für die ein Offizier die Verantwortung trägt.
+###### Art. 17 \* …
 
 ###### Art. 18 Pikettdienst
 
@@ -181,7 +224,7 @@ verordnet:[^1]
 
 ###### Art. 19 Leitung und Controlling
 
-<sup>1</sup> Die Einheit Leitung und Controlling unterstützt direkt den Kommandanten insbesondere in den Bereichen Personalwesen, Behandlung von strategischen Dossiers des Polizeikorps und des Controllings der Dienststelle.
+<sup>1</sup> Die Einheit Leitung und Controlling unterstützt den Kommandanten direkt, insbesondere in den Bereichen Personalwesen, Behandlung von strategischen Dossiers des Polizeikorps, Sekretariat des Kommandanten und Controlling der Dienststelle. \*
 
 <sup>2</sup> Der Chef der Einheit fungiert als stellvertretender Kommandant.
 
@@ -189,19 +232,91 @@ verordnet:[^1]
 
 <sup>1</sup> Die Einheit Kommunikation und Prävention ist für die interne und externe Kommunikation des Polizeikorps sowie für die Verbrechensprävention zuständig. Sie informiert die Bevölkerung über die Medien und das Internet.
 
-###### Art. 21 Planung
+###### Art. 21 Planung a) Organisation \*
 
-<sup>1</sup> Die Einheit Planung verwaltet die Einsatzzentrale der Kantonspolizei, die ausserdem als kantonale Warnungs- und Alarmzentrale fungiert, und die dazugehörigen Redundanzen. Sie ist zudem für die Grundausbildung und die Weiterbildung und die Planung einer Krisenverwaltung zuständig.
+<sup>1</sup> Die Einheit Planung besteht aus einem Führungsbüro und drei Abteilungen: \*
+
+- a) \* die Einsatzzentrale;
+- b) \* die Abteilung Grundausbildung;
+- c) \* die Abteilung Weiterbildung.
 
 <sup>2</sup> Der Leiter der Einheit fungiert im Bedarfsfall als Krisenstabschef der Kantonspolizei.
 
-###### Art. 22 Verwaltung und Rechtsangelegenheiten
+###### Art. 21a \* b) Einsatzzentrale
 
-<sup>1</sup> Die Einheit Verwaltung und Rechtsangelegenheiten ist für die Gerichts- und Gesetzesunterlagen, für die Finanzverwaltung, Beschlagnahmungen und die Kanzlei zuständig. Sie verwaltet ausserdem das kantonale Waffenbüro und achtet auf die Anwendung der Gesetzgebung über Sicherheitsunternehmen.
+<sup>1</sup> Sie gewährleistet:
 
-###### Art. 23 Logistik
+- a) den Bereitschaftsdienst für alle Telefon-, Not- und Dringlichkeitsanrufe sowie für das Abhören des Funkverkehrs;
+- b) die Steuerung und Überwachung des Strassenverkehrs auf kantonaler Ebene;
+- c) die Auslösung von Warnungen und Alarmen im Sinne der Verordnung über den Bevölkerungsschutz und die Bewältigung besonderer und ausserordentlicher Lagen.
 
-<sup>1</sup> Die Einheit Logistik ist für die materielle, informationstechnologische und technische Unterstützung (Telekommunikation) des Korps, für die Verwaltung der Räumlichkeiten, für die Intendanz, für die Garage und die Wartung der Fahrzeuge zuständig.
+Sie verfügt über eine Redundanz.
+
+<sup>2</sup> Sie löst in Koordination mit den Partnern im Sicherheits- und Gesundheitsbereich sofort alle geeigneten Mittel aus.
+
+###### Art. 21b \* c) Abteilung Grundausbildung
+
+<sup>1</sup> Diese Abteilung ist für die Grundausbildung der Polizeiaspiranten im ersten Ausbildungsjahr zuständig.
+
+###### Art. 21c \* d) Abteilung Weiterbildung
+
+<sup>1</sup> Diese Abteilung ist für die Weiterbildung des gesamten Polizeikorps und die Betreuung der Aspiranten im zweiten Ausbildungsjahr zuständig.
+
+<sup>2</sup> Sie besteht aus der Gruppe Schiessen und persönliche Sicherheit.
+
+<sup>3</sup> Sie organisiert und führt die kantonale Session der eidgenössischen Berufsprüfung für Polizistinnen und Polizisten (eidgenössischer Fachausweis) durch.
+
+###### Art. 22 Verwaltung und Rechtsangelegenheiten a) Organisation \*
+
+<sup>1</sup> Die Einheit Verwaltung und Rechtsangelegenheiten besteht aus einem Führungsbüro und zwei Abteilungen: \*
+
+- a) \* die Abteilung Buchhaltung und Kanzlei;
+- b) \* die Abteilung Rechtsangelegenheiten.
+
+###### Art. 22a \* b) Abteilung Buchhaltung und Kanzlei
+
+<sup>1</sup> Die Abteilung Buchhaltung und Kanzlei umfasst:
+
+- a) eine Gruppe Buchhaltung;
+- b) eine Gruppe Kanzlei.
+
+<sup>2</sup> Sie ist zuständig für die Finanzverwaltung der Kantonspolizei, den Empfang im Polizeihauptgebäude sowie die Bearbeitung der Post und der administrativen Anfragen.
+
+###### Art. 22b \* c) Abteilung Rechtsangelegenheiten
+
+<sup>1</sup> Die Abteilung Rechtsangelegenheiten umfasst:
+
+- a) eine Gruppe juristische Angelegenheiten;
+- b) eine Gruppe Beschlagnahmungen.
+
+<sup>2</sup> Sie ist für die rechtlichen und gesetzgeberischen Aspekte zuständig, die in den Zuständigkeitsbereich der Kantonspolizei fallen. Sie sorgt auch für die Anwendung der Gesetzgebung in Bezug auf Waffen, Sicherheitsunternehmen und Beschlagnahmungen.
+
+###### Art. 23 Logistik a) Organisation \*
+
+<sup>1</sup> Die Einheit Logistik ist für die allgemeine Unterstützung des Korps zuständig. Sie besteht aus einem Führungsbüro und drei Abteilungen: \*
+
+- a) \* die Abteilung Material, Garage und Unterstützung;
+- b) \* die Abteilung Informatik;
+- c) \* die Abteilung Technik und Telekommunikation.
+
+<sup>2</sup> In Zusammenarbeit mit der Dienststelle für Immobilien und Bauliches Erbe ist sie für die Immobilienverwaltung der Kantonspolizei zuständig. \*
+
+###### Art. 23a \* b) Abteilung Material, Garage und Unterstützung
+
+<sup>1</sup> Die Abteilung Material, Garage und Unterstützung umfasst:
+
+- a) eine Gruppe Material;
+- b) eine Gruppe Garage.
+
+<sup>2</sup> Sie ist zuständig für die Beschaffung und Verwaltung der Ausrüstung des Korps, insbesondere der Uniformen, der Bewaffnung und des Fahrzeugparks der Kantonspolizei, sowie für die Verwaltung der Cafeteria des Polizeihauptgebäudes und die Unterstützung bei operativen Einsätzen.
+
+###### Art. 23b \* c) Abteilung Informatik
+
+<sup>1</sup> Die Abteilung Informatik ist für die Einrichtung und Verwaltung der Informatikinfrastruktur und der Software sowie für die Informatiksicherheit der Kantonspolizei zuständig. Sie ist auch für die Anschaffung und Verwaltung des Informatikparks der Kantonspolizei zuständig. Sie arbeitet eng mit der kantonalen Dienststelle für Informatik zusammen.
+
+###### Art. 23c \* d) Abteilung Technik und Telekommunikation
+
+<sup>1</sup> Die Abteilung Technik und Telekommunikation übernimmt die Funktion des kantonalen Betreibers des nationalen Telekommunikationsnetzes. Sie ist auch für die Beschaffung und die allgemeine Verwaltung aller technischen und elektronischen Ausrüstungen der Kantonspolizei zuständig.
 
 ###### Art. 24 Organisation
 
@@ -363,7 +478,7 @@ verordnet:[^1]
 
 ###### Art. 41 Entschädigungsleistung bei Beendigung des Dienstverhältnisses
 
-<sup>1</sup> Jeder Polizist, der vor dem erfüllten fünften Dienstjahr kündigt oder aus eigener Schuld entlassen wird, hat dem Staat als Entgelt für die Beteiligung an den vom Kanton übernommenen Ausbildungskosten in der Regel eine Entschädigung in Höhe von 50'000 Franken zu entrichten. Dieser Betrag wird proportional zu den geleisteten Dienstjahren reduziert.
+<sup>1</sup> Jeder Polizist, der vor dem erfüllten dritten Dienstjahr kündigt oder aus eigener Schuld entlassen wird, hat dem Staat als Entgelt für die Beteiligung an den vom Kanton übernommenen Ausbildungskosten in der Regel eine Entschädigung in Höhe von 50'000 Franken zu entrichten. Dieser Betrag wird proportional zu den geleisteten Dienstjahren reduziert. \*
 
 ###### Art. 42 Urlaub, Ferien und Überstunden
 
@@ -388,7 +503,7 @@ verordnet:[^1]
 - a) die zivilen Mitarbeiter;
 - b) die öffentlichen Sicherheitsassistenten.
 
-<sup>2</sup> Sie können aufgefordert werden, einen Eid abzulegen.
+<sup>2</sup> Die Assistenten für öffentliche Sicherheit werden vereidigt. Der Kommandant bezeichnet die zu vereidigenden zivilen Mitarbeiter. \*
 
 ###### Art. 46 Anstellungsbedingungen
 
@@ -400,11 +515,7 @@ verordnet:[^1]
 
 <sup>2</sup> Die erforderliche berufliche Ausbildung hängt von dem vom Korps zugewiesenen Auftrag ab.
 
-###### Art. 47 Zivile Mitarbeiter
-
-<sup>1</sup> Bei vereidigten zivilen Mitarbeitern handelt es sich namentlich um Finanzanalytiker, strafrechtliche Ermittlungsspezialisten, technische Mitarbeiter des Kompetenzzentrums für Schwerverkehr und Mediensprecher.
-
-<sup>2</sup> Die zivilen Mitarbeiter, die das Polizeikorps unterstützen, insbesondere das Verwaltungspersonal, die Angestellten der Polizeigarage und der Intendanz sowie das Abwartspersonal sind nicht vereidigt.
+###### Art. 47 \* …
 
 ###### Art. 48 Öffentliche Sicherheitsassistent a) Anstellungsbedingungen
 
@@ -463,7 +574,7 @@ verordnet:[^1]
 
 ###### Art. 54 Prüfung und Auswahl
 
-<sup>1</sup> Bewerber, welche die Anstellungsbedingungen erfüllen, werden zu einer Prüfung eingeladen. Diese umfasst namentlich Sprach-, Sport-, Psychologie- und Psychometrietests sowie Bewerbungsgespräche.
+<sup>1</sup> Bewerber, welche die Anstellungsbedingungen erfüllen, nehmen am Auswahlverfahren teil, das unter anderem Sprach-, Sport- und psychometrische Tests, Gespräche, ein psychologisches Gutachten und eine medizinische Untersuchung umfasst. \*
 
 <sup>2</sup> Die Auswahl erfolgt in Ausscheidungsphasen.
 
@@ -473,21 +584,35 @@ verordnet:[^1]
 
 <sup>2</sup> Die Vorschriften des Ausbildungszentrums sind vorbehalten.
 
+<sup>3</sup> Die Organisation der praktischen Ausbildungsphase liegt in der Verantwortung der Kantonspolizei in Anwendung und unter Beachtung der diesbezüglichen eidgenössischen Richtlinien. \*
+
+<sup>4</sup> Die Aspiranten verfügen über die Befugnisse der Kantonspolizei unter Vorbehalt der vom Kommandanten festgelegten Ausführungsbestimmungen. \*
+
 ###### Art. 56 Überstunden und Entschädigungen
 
-<sup>1</sup> Während der Ausbildung müssen die Aspiranten ihre gesamte Zeit der Ausbildung widmen. Überstunden werden nicht vergütet; Nachtarbeit und Tätigkeiten, die nicht im Lehrplan enthalten sind, sind integrierender Bestandteil der Ausbildung.
+<sup>1</sup> Während der Ausbildungszeit in der Schule müssen die Aspiranten ihre gesamte Zeit der Ausbildung widmen. Überstunden werden nicht vergütet; Nachtarbeit und Tätigkeiten, die nicht im Lehrplan enthalten sind, sind integrierender Bestandteil der Ausbildung. \*
+
+<sup>1<sup>bis</sup></sup> Während der praktischen Ausbildungszeit im Korps gelten für die Aspiranten dieselben Regeln für die Arbeitszeiterfassung wie für Polizisten. \*
 
 <sup>2</sup> Sofern der Kommandant keine besonderen Richtlinien festlegt, haben die Aspiranten keinen Anspruch auf Entschädigungen im Sinne der Verordnung über Besoldung, Spesen und Zulagen.
 
-###### Art. 57 Arbeitsverhältnis
+###### Art. 57 Dienstverhältnis \*
 
-<sup>1</sup> Die Anstellung der Aspiranten ist zeitlich begrenzt.
+<sup>1</sup> Die Anstellung der Aspiranten dauert maximal bis zur Erlangung des eidgenössischen Fachausweises als Polizist. \*
 
-<sup>2</sup> Sofern nichts anderes vereinbart wird, kann die Anstellung während der ersten drei Monate von jeder Partei unter Einhaltung einer Kündigungsfrist von sieben Tagen beendet werden. Danach und bis zum Ende der Ausbildung gilt eine Kündigungsfrist von einem Monat.
+<sup>2</sup> Die Probezeit beträgt sechs Monate. Nach dieser Zeit beträgt die Kündigungsfrist einen Monat bis zum Ende der Ausbildung. \*
 
-<sup>3</sup> Jeder Aspirant, der während seiner Ausbildung kündigt oder aus eigener Schuld entlassen wird, hat dem Staat als Entgelt eine Entschädigung in Höhe von maximal 50'000 Franken zu entrichten, die proportional anhand der Dauer der absolvierten Ausbildung ermittelt wird.
+<sup>3</sup> Die Aspiranten, die aus eigenem Verschulden während der Ausbildung kündigen oder entlassen werden, bezahlen eine Entschädigung von höchstens 50'000 Franken, die einem Beitrag an die vom Kanton getragenen Kosten der Grundausbildung entspricht und proportional zur Dauer der absolvierten Ausbildung festgelegt wird. \*
 
-<sup>4</sup> Der erfolgreiche Abschluss der Ausbildung begründet keinen Anspruch auf eine anschliessende Anstellung.
+<sup>4</sup> Der erfolgreiche Abschluss der Ausbildungszeit beziehungsweise das Erlangen des eidgenössischen Fachausweises gibt keinen Anspruch auf eine Anstellung. \*
+
+## 4.4 Aspiranten der Gemeindepolizeien, der Kantonspolizeien und der Bundespolizei \*
+
+###### Art. 57a \*
+
+<sup>1</sup> Die Kantonspolizei kann Aspiranten aus anderen Polizeikorps für Ausbildungen oder Praktika im Rahmen der Grundausbildung aufnehmen.
+
+<sup>2</sup> Wenn Aspiranten anderer Polizeikorps Praktika bei der Kantonspolizei absolvieren, sind sie in Bezug auf die Arbeitsorganisation und die polizeilichen Befugnisse den Aspiranten der Kantonspolizei gleichgestellt. In personal- und versicherungsrechtlichen Belangen sind sie ihrem Korps unterstellt.
 
 # 5 Pauschalgebühren
 
@@ -500,6 +625,8 @@ verordnet:[^1]
 - c) Einsatz der Kantonspolizei, der in erster Linie durch das Verhalten eines Einzelnen oder durch von Veranstaltungsteilnehmern begangene Gewalttätigkeiten notwendig geworden ist.
 
 <sup>2</sup> Im Falle eines präventiven Einsatzes der Kantonspolizei bei Veranstaltungen mit wirtschaftlichen, sportlichen, kulturellen oder anderen Zwecken wird eine Tagespauschale von 200 Franken pro Agent erhoben. \*
+
+<sup>3</sup> Alle von der Kantonspolizei in Rechnung gestellten Leistungen sind in einem vom Staatsrat genehmigten Reglement festgelegt. \*
 
 # T1 Übergangs- und Schlussbestimmungen
 
@@ -518,15 +645,165 @@ CSW BO/Abl. 52/2017
 | 03.04.2019 | 01.01.2019 | Art. 58 Abs. 2 | eingefügt | RO/AGS 2019-040 |
 | 18.12.2019 | 01.01.2020 | Art. 44 | Titel geändert | RO/AGS 2020-011 |
 | 18.12.2019 | 01.01.2020 | Art. 44 Abs. 1 | geändert | RO/AGS 2020-011 |
+| 30.10.2024 | 01.11.2024 | Art. 2 Abs. 4 | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 2 Abs. 5 | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 4 Abs. 1 | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 4 Abs. 1, b), 2. | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 4 Abs. 1, b), 3. | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 4 Abs. 2 | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 4a | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 5 | Titel geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 6 | Titel geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 6 Abs. 1, c) | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 6 Abs. 1, d) | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 6 Abs. 2 | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 7 | Titel geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 7 Abs. 1, b) | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 7a | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 8 Abs. 1 | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 8 Abs. 1, b), 6. | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 8 Abs. 1, b), 7. | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 8 Abs. 2 | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 8a | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 9 | Titel geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 9 Abs. 3 | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 10 | Titel geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 11 | Titel geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 11 Abs. 2 | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 12 | Titel geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 13 | Titel geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 14 | Titel geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 14 Abs. 3 | aufgehoben | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 15 | Titel geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 15 Abs. 1, a) | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 15 Abs. 1, c) | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 15 Abs. 2 | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 15a | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 17 | aufgehoben | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 19 Abs. 1 | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 21 | Titel geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 21 Abs. 1 | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 21 Abs. 1, a) | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 21 Abs. 1, b) | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 21 Abs. 1, c) | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 21a | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 21b | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 21c | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 22 | Titel geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 22 Abs. 1 | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 22 Abs. 1, a) | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 22 Abs. 1, b) | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 22a | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 22b | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 23 | Titel geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 23 Abs. 1 | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 23 Abs. 1, a) | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 23 Abs. 1, b) | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 23 Abs. 1, c) | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 23 Abs. 2 | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 23a | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 23b | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 23c | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 41 Abs. 1 | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 45 Abs. 2 | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 47 | aufgehoben | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 54 Abs. 1 | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 55 Abs. 3 | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 55 Abs. 4 | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 56 Abs. 1 | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 56 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 57 | Titel geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 57 Abs. 1 | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 57 Abs. 2 | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 57 Abs. 3 | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 57 Abs. 4 | geändert | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Titel 4.4 | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 57a | eingefügt | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 58 Abs. 3 | eingefügt | RO/AGS 2024-118 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 20.12.2017 | 01.01.2018 | Erstfassung | BO/Abl. 52/2017 |
+| Art. 2 Abs. 4 | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Art. 2 Abs. 5 | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 4 Abs. 1 | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Art. 4 Abs. 1, b), 2. | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Art. 4 Abs. 1, b), 3. | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 4 Abs. 2 | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 4a | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 5 | 30.10.2024 | 01.11.2024 | Titel geändert | RO/AGS 2024-118 |
+| Art. 6 | 30.10.2024 | 01.11.2024 | Titel geändert | RO/AGS 2024-118 |
+| Art. 6 Abs. 1, c) | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Art. 6 Abs. 1, d) | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 6 Abs. 2 | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Art. 7 | 30.10.2024 | 01.11.2024 | Titel geändert | RO/AGS 2024-118 |
+| Art. 7 Abs. 1, b) | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Art. 7a | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 8 Abs. 1 | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Art. 8 Abs. 1, b), 6. | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Art. 8 Abs. 1, b), 7. | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 8 Abs. 2 | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 8a | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 9 | 30.10.2024 | 01.11.2024 | Titel geändert | RO/AGS 2024-118 |
+| Art. 9 Abs. 3 | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 10 | 30.10.2024 | 01.11.2024 | Titel geändert | RO/AGS 2024-118 |
+| Art. 11 | 30.10.2024 | 01.11.2024 | Titel geändert | RO/AGS 2024-118 |
+| Art. 11 Abs. 2 | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Art. 12 | 30.10.2024 | 01.11.2024 | Titel geändert | RO/AGS 2024-118 |
+| Art. 13 | 30.10.2024 | 01.11.2024 | Titel geändert | RO/AGS 2024-118 |
+| Art. 14 | 30.10.2024 | 01.11.2024 | Titel geändert | RO/AGS 2024-118 |
+| Art. 14 Abs. 3 | 30.10.2024 | 01.11.2024 | aufgehoben | RO/AGS 2024-118 |
+| Art. 15 | 30.10.2024 | 01.11.2024 | Titel geändert | RO/AGS 2024-118 |
+| Art. 15 Abs. 1, a) | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Art. 15 Abs. 1, c) | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Art. 15 Abs. 2 | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Art. 15a | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 17 | 30.10.2024 | 01.11.2024 | aufgehoben | RO/AGS 2024-118 |
+| Art. 19 Abs. 1 | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Art. 21 | 30.10.2024 | 01.11.2024 | Titel geändert | RO/AGS 2024-118 |
+| Art. 21 Abs. 1 | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Art. 21 Abs. 1, a) | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 21 Abs. 1, b) | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 21 Abs. 1, c) | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 21a | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 21b | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 21c | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 22 | 30.10.2024 | 01.11.2024 | Titel geändert | RO/AGS 2024-118 |
+| Art. 22 Abs. 1 | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Art. 22 Abs. 1, a) | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 22 Abs. 1, b) | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 22a | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 22b | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 23 | 30.10.2024 | 01.11.2024 | Titel geändert | RO/AGS 2024-118 |
+| Art. 23 Abs. 1 | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Art. 23 Abs. 1, a) | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 23 Abs. 1, b) | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 23 Abs. 1, c) | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 23 Abs. 2 | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 23a | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 23b | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 23c | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 41 Abs. 1 | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
 | Art. 44 | 18.12.2019 | 01.01.2020 | Titel geändert | RO/AGS 2020-011 |
 | Art. 44 Abs. 1 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
+| Art. 45 Abs. 2 | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Art. 47 | 30.10.2024 | 01.11.2024 | aufgehoben | RO/AGS 2024-118 |
+| Art. 54 Abs. 1 | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Art. 55 Abs. 3 | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 55 Abs. 4 | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 56 Abs. 1 | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Art. 56 Abs. 1<sup>bis</sup> | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 57 | 30.10.2024 | 01.11.2024 | Titel geändert | RO/AGS 2024-118 |
+| Art. 57 Abs. 1 | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Art. 57 Abs. 2 | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Art. 57 Abs. 3 | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Art. 57 Abs. 4 | 30.10.2024 | 01.11.2024 | geändert | RO/AGS 2024-118 |
+| Titel 4.4 | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
+| Art. 57a | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
 | Art. 58 Abs. 1, b) | 03.04.2019 | 01.01.2019 | aufgehoben | RO/AGS 2019-040 |
 | Art. 58 Abs. 2 | 03.04.2019 | 01.01.2019 | eingefügt | RO/AGS 2019-040 |
+| Art. 58 Abs. 3 | 30.10.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-118 |
 
 [^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
