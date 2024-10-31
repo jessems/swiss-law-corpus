@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "641.111"
 title: "Verordnung über die direkten Steuern"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/246272/de"
+version: "2024-11-01"
+source: "https://www.lexfind.ch/tolv/247338/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14267"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kanton Schaffhausen
 641.111
 
 Verordnung über die direkten Steuern
-Vom 26. Januar 2001 (Stand 1. Januar 2024)
+Vom 26. Januar 2001 (Stand 1. November 2024)
 Der Regierungsrat des Kantons Schaffhausen,
 gestützt auf Art. 215 des Gesetzes über die direkten Steuern vom 20. März
 2000,
@@ -1030,8 +1030,8 @@ PID und bei natürlichen Personen zudem ihres Geburtsdatums ausweisen.
 4
 
 Die kantonale Steuerverwaltung stellt ein elektronisches Steuerkonto auf
-einem Webportal zur Verfügung, auf dem sich die steuerpflichtigen Personen durch elektronischen Identitätsnachweis (eID+) oder mit Benutzernamen
-und Kennwort ausweisen.
+einem Webportal zur Verfügung, auf dem sich die steuerpflichtigen Personen mittels eines von Kanton oder Bund bereitgestellten Behörden-Logins
+anmelden können. *
 5
 
 § 81c *
@@ -2508,6 +2508,16 @@ eingefügt
 
 Abl. 15.03.2024, S. 11
 
+29.10.2024
+
+01.11.2024
+
+§ 81b Abs. 5
+
+geändert
+
+2024-03
+
 31
 
 641.111
@@ -3120,6 +3130,16 @@ eingefügt
 
 Abl. 15.03.2024, S. 11
 
+§ 81b Abs. 5
+
+29.10.2024
+
+01.11.2024
+
+geändert
+
+2024-03
+
 § 81c
 
 12.03.2024
@@ -3200,16 +3220,6 @@ geändert
 
 Abl. 2019, S. 1991
 
-§ 100 Abs. 1
-
-03.04.2012
-
-01.04.2012
-
-geändert
-
-Abl. 2012, S. 501
-
 33
 
 641.111
@@ -3225,6 +3235,16 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+§ 100 Abs. 1
+
+03.04.2012
+
+01.04.2012
+
+geändert
+
+Abl. 2012, S. 501
 
 § 100 Abs. 2
 
