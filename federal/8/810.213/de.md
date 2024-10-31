@@ -4,8 +4,8 @@ sr: "810.213"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/283"
 title: "Verordnung vom 16. März 2007 über die Transplantation von tierischen Organen, Geweben und Zellen (Xenotransplantationsverordnung)"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/283/20140101/de/xml/fedlex-data-admin-ch-eli-cc-2007-283-20140101-de-xml-2.xml"
+version: "2024-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/283/20241101/de/xml/fedlex-data-admin-ch-eli-cc-2007-283-20241101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Transplantation von <br>tierischen Organen, Geweben und 
 
 (Xenotransplantationsverordnung)
 
-vom 16. März 2007 (Stand am 1. Januar 2014)
+vom 16. März 2007 (Stand am 1. November 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -45,11 +45,9 @@ In dieser Verordnung bedeuten:
   - 2. menschlichen Organen, Geweben, Zellen oder Körperflüssigkeiten, die ausserhalb des menschlichen Körpers mit Organen, Geweben oder Zellen tierischer Herkunft in Kontakt standen, oder
   - 3. Transplantatprodukten, die aus den in Ziffer 1 oder 2 aufgeführten Organen, Geweben oder Zellen hergestellt wurden;
 - b. *Kontaktpersonen:* Personen, die direkt oder indirekt in Kontakt kommen können mit Körperflüssigkeiten von Empfängerinnen oder Empfängern, namentlich durch perkutane oder andere direkte Exposition sowie durch Schleimhautkontakt, insbesondere Intimpartnerinnen und Intimpartner, medizinisches Personal und Laborpersonal.
-- c.[^2] *gesundheitsbezogene Intervention:* präventive, diagnostische, therapeutische, palliative oder rehabilitative Handlung, die im Rahmen eines klinischen Versuchs untersucht wird;
-- d.[^3] *Sponsor:* Person oder Institution mit Sitz oder Vertretung in der Schweiz, die für die Veranlassung eines klinischen Versuchs, namentlich für dessen Einleitung, Management und Finanzierung in der Schweiz die Verantwortung übernimmt;
-- e.[^4] *Prüfperson:* Person, die in der Schweiz für die praktische Durchführung des klinischen Versuchs sowie für den Schutz der teilnehmenden Personen vor Ort verantwortlich ist; wenn eine Prüfperson für die Veranlassung eines klinischen Versuchs in der Schweiz die Verantwortung übernimmt, ist sie zugleich Sponsor.
+- [tab] c.–e. ...[^2]
 
-<sup>2</sup> Im Übrigen gelten die Begriffsbestimmungen nach Artikel 2 Absatz 1 der Transplantationsverordnung vom 16. März 2007[^5] sowie nach Artikel 2 der Verordnung vom 20. September 2013[^6] über klinische Versuche (KlinV).[^7]
+<sup>2</sup> Im Übrigen gelten die Begriffsbestimmungen nach Artikel 2 Absatz 1 der Transplantationsverordnung vom 16. März 2007[^3] sowie nach Artikel 2 der Verordnung vom 20. September 2013[^4] über klinische Versuche (KlinV).[^5]
 
 # 2. Abschnitt: Klinische Versuche
 
@@ -81,7 +79,7 @@ Die Bewilligung für einen klinischen Versuch mit gentechnisch veränderten tier
 
 Klinische Versuche der Xenotransplantation dürfen an urteilsunfähigen Personen durchgeführt werden, wenn:
 
-- [tab] a. und b. …[^8]
+- [tab] a. und b. …[^6]
 - c. die Einhaltung der mit einer Xenotransplantation verbundenen Verhaltensregeln und Massnahmen, namentlich die lebenslange Nachsorge, gewährleistet ist;
 - d. keine alternative Therapie mit vergleichbarer Wirksamkeit zur Verfügung steht; und
 - e.
@@ -105,7 +103,7 @@ Die Information muss namentlich beinhalten:
 - e. die Notwendigkeit der Obduktion im Todesfall;
 - f. die Verhaltensregeln zur Vermeidung einer Infektionsübertragung.
 
-<sup>3</sup> …[^9]
+<sup>3</sup> …[^7]
 
 ###### Art. 6 Information der Kontaktpersonen
 
@@ -150,11 +148,11 @@ Stirbt die Empfängerin oder der Empfänger, so muss die Inhaberin oder der Inha
 - b. den Leichnam mikrobiologisch, pathologisch und histopathologisch untersuchen, um allfällige Infektionen festzustellen;
 - c. dem BAG das Untersuchungsergebnis unverzüglich mitteilen.
 
-###### Art. 10[^10] Anwendbarkeit der Humanforschungsgesetzgebung
+###### Art. 10[^8] Anwendbarkeit der Humanforschungsgesetzgebung
 
-<sup>1</sup> Die Artikel 3–5, 6 Absätze 1, 2 und 4, Art. 7–9, 24–29, 37–41, 43 und 44 KlinV[^11] sowie die Organisationsverordnung HFG vom 20. September 2013[^12] sind anwendbar.
+<sup>1</sup> Die Artikel 3–5, 6 Absätze 1, 2 und 4, Artikel 7, 7*a*, 7*c*–9, 23*a*–27, 29, 36*a*, 37–41 und 43–44*a* KlinV[^9] sowie die Organisationsverordnung HFG vom 20. September 2013[^10] sind anwendbar.[^11]
 
-<sup>2</sup> Die in den Artikeln 37–41 und 43 KlinV aufgeführten Pflichten gegenüber dem Schweizerischen Heilmittelinstitut gelten für klinische Versuche der Xenotransplantation gegenüber dem BAG.
+<sup>2</sup> Die in den Artikeln 37–41 und 43 KlinV aufgeführten Pflichten gegenüber Swissmedic[^12] gelten für klinische Versuche der Xenotransplantation gegenüber dem BAG.
 
 ###### Art. 11[^13]
 
@@ -356,9 +354,9 @@ Werden für die Xenotransplantation gentechnisch veränderte tierische Organe, G
 
 <sup>1</sup> Das BAG entscheidet über Gesuche für eine Xenotransplantation mit gentechnisch veränderten tierischen Organen, Geweben oder Zellen oder daraus hergestellten Transplantatprodukten, nachdem es die Stellungnahme des BAFU, der Eidgenössischen Fachkommission für biologische Sicherheit (EFBS) und der Eidgenössischen Ethikkommission für die Biotechnologie im Ausserhumanbereich (EKAH) eingeholt hat.
 
-<sup>2</sup> Betrifft das Gesuch eine Xenotransplantation nach Artikel 2 Absatz 1 Buchstabe a Ziffer 3, so holt das BAG zusätzlich die Stellungnahme des Schweizerischen Heilmittelinstituts ein.
+<sup>2</sup> Betrifft das Gesuch eine Xenotransplantation nach Artikel 2 Absatz 1 Buchstabe a Ziffer 3, so holt das BAG zusätzlich die Stellungnahme von Swissmedic ein.
 
-<sup>3</sup> Es stellt seinen Entscheid dem BAFU, der EFBS, der EKAH, bei klinischen Versuchen zudem der zuständigen Ethikkommission und bei Gesuchen nach Absatz 2 zudem dem Schweizerischen Heilmittelinstitut zu.
+<sup>3</sup> Es stellt seinen Entscheid dem BAFU, der EFBS, der EKAH, bei klinischen Versuchen zudem der zuständigen Ethikkommission und bei Gesuchen nach Absatz 2 zudem Swissmedic zu.
 
 ###### Art. 30 Inspektion
 
@@ -457,17 +455,17 @@ Das Gesundheitsjournal muss folgende Einträge enthalten:
 - 4.2 auf Verlangen: Gesundheitsaufzeichnungen und Testresultate zur Herde.
 
 [^1]: SR 810.21
-[^2]: Eingefügt durch Anhang 6 Ziff. 2 der V vom 20. Sept. 2013 über klinische Versuche, in Kraft seit 1. Jan. 2014 (AS 2013 3407).
-[^3]: Eingefügt durch Anhang 6 Ziff. 2 der V vom 20. Sept. 2013 über klinische Versuche, in Kraft seit 1. Jan. 2014 (AS 2013 3407).
-[^4]: Eingefügt durch Anhang 6 Ziff. 2 der V vom 20. Sept. 2013 über klinische Versuche, in Kraft seit 1. Jan. 2014 (AS 2013 3407).
-[^5]: SR 810.211
-[^6]: SR 810.305
-[^7]: Fassung gemäss Anhang 6 Ziff. 2 der V vom 20. Sept. 2013 über klinische Versuche, in Kraft seit 1. Jan. 2014 (AS 2013 3407).
-[^8]: Aufgehoben durch Anhang 6 Ziff. 2 der V vom 20. Sept. 2013 über klinische Versuche, mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
-[^9]: Aufgehoben durch Anhang 6 Ziff. 2 der V vom 20. Sept. 2013 über klinische Versuche, mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
-[^10]: Fassung gemäss Anhang 6 Ziff. 2 der V vom 20. Sept. 2013 über klinische Versuche, in Kraft seit 1. Jan. 2014 (AS 2013 3407).
-[^11]: SR 810.305
-[^12]: SR 810.308
+[^2]: Eingefügt durch Anhang 6 Ziff. 2 der V vom 20. Sept. 2013 über klinische Versuche (AS 2013 3407). Aufgehoben durch Ziff. III 1 der V vom 7. Juni 2024, mit Wirkung seit 1. Nov. 2024 (AS 2024 322).
+[^3]: SR 810.211
+[^4]: SR 810.305
+[^5]: Fassung gemäss Anhang 6 Ziff. 2 der V vom 20. Sept. 2013 über klinische Versuche, in Kraft seit 1. Jan. 2014 (AS 2013 3407).
+[^6]: Aufgehoben durch Anhang 6 Ziff. 2 der V vom 20. Sept. 2013 über klinische Versuche, mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
+[^7]: Aufgehoben durch Anhang 6 Ziff. 2 der V vom 20. Sept. 2013 über klinische Versuche, mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
+[^8]: Fassung gemäss Anhang 6 Ziff. 2 der V vom 20. Sept. 2013 über klinische Versuche, in Kraft seit 1. Jan. 2014 (AS 2013 3407).
+[^9]: SR 810.305
+[^10]: SR 810.308
+[^11]: Fassung gemäss Ziff. III 1 der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^12]: Ausdruck gemäss Ziff. III 1 der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^13]: Aufgehoben durch Anhang 6 Ziff. 2 der V vom 20. Sept. 2013 über klinische Versuche, mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
 [^14]: Fassung gemäss Anhang 6 Ziff. 2 der V vom 20. Sept. 2013 über klinische Versuche, in Kraft seit 1. Jan. 2014 (AS 2013 3407).
 [^15]: [AS 2004 3079, 2005 4199 Anhang 3 Ziff. II 9, 2006 5217 Anhang Ziff. 6, 2007 2711 Ziff. II 2, 2008 1189. AS 2011 2699 Anhang 8 Ziff. I]. Siehe heute: die V vom 25. Mai 2011 (SR 916.441.22).

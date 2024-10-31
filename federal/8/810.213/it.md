@@ -4,8 +4,8 @@ sr: "810.213"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/283"
 title: "Ordinanza del 16 marzo 2007 concernente il trapianto di organi, tessuti e cellule animali (Ordinanza sugli xenotrapianti)"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/283/20140101/it/xml/fedlex-data-admin-ch-eli-cc-2007-283-20140101-it-xml-2.xml"
+version: "2024-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/283/20241101/it/xml/fedlex-data-admin-ch-eli-cc-2007-283-20241101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>concernente il trapianto di organi, tessuti e <br>cellule animali
 
 (Ordinanza sugli xenotrapianti)
 
-del 16 marzo 2007 (Stato 1° gennaio 2014)
+del 16 marzo 2007 (Stato 1° novembre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -45,11 +45,9 @@ Nella presente ordinanza s’intende per:
   - 2. organi, tessuti, cellule o liquidi corporei umani che sono stati in contatto, al di fuori del corpo umano, con organi, tessuti o cellule di origine animale, o
   - 3. espianti standardizzati fabbricati con gli organi, i tessuti o le cellule di cui ai numeri 1 o 2;
 - b. *persone a contatto con il ricevente*: persone le quali, direttamente o indirettamente, possono entrare in contatto con liquidi corporei di riceventi, segnatamente mediante esposizione percutanea o altra esposizione diretta nonché mediante contatto della mucosa, segnatamente i partner intimi, il personale medico e il personale di laboratorio;
-- c.[^2] *intervento relativo alla salute*: azione preventiva, diagnostica, terapeutica, palliativa o riabilitativa esaminata nel quadro di una sperimentazione clinica;
-- d.[^3] *promotore*: persona o istituzione con sede o rappresentanza in Svizzera che assume la responsabilità dell’organizzazione di una sperimentazione clinica, segnatamente dell’avvio, della gestione e del finanziamento della stessa in Svizzera;
-- e.[^4] *sperimentatore*: persona responsabile sul posto dello svolgimento pratico di una sperimentazione clinica in Svizzera, nonché della protezione delle persone partecipanti; lo sperimentatore che assume la responsabilità di organizzare in Svizzera una sperimentazione clinica ne è allo stesso tempo il promotore.
+- c. a e. ...<sup></sup>[^2]
 
-<sup>2</sup> Per il rimanente si applicano le definizioni di cui all’articolo 2 capoverso 1 dell’ordinanza del 16 marzo 2007[^5] sui trapianti e all’articolo 2 dell’ordinanza del 20 settembre 2013[^6] sulle sperimentazioni cliniche nella ricerca umana <br>(OSRUm).[^7]
+<sup>2</sup> Per il rimanente si applicano le definizioni di cui all’articolo 2 capoverso 1 dell’ordinanza del 16 marzo 2007[^3] sui trapianti e all’articolo 2 dell’ordinanza del 20 settembre 2013[^4] sulle sperimentazioni cliniche nella ricerca umana (OSRUm).[^5]
 
 # Sezione 2: Sperimentazioni cliniche
 
@@ -81,7 +79,7 @@ L’autorizzazione per una sperimentazione clinica con organi, tessuti o cellule
 
 Le sperimentazioni cliniche di xenotrapianti possono essere eseguite su persone incapaci di discernimento se:
 
-- [tab] a. e b.[^8] ...
+- [tab] a. e b.[^6] ...
 - c. è garantito il rispetto delle regole di comportamento e delle misure connesse con uno xenotrapianto, segnatamente delle cure necessarie sull’intero arco della vita;
 - d. non sia disponibile alcuna terapia alternativa con un’efficacia comparabile; e
 - e.
@@ -105,7 +103,7 @@ L’informazione include segnatamente:
 - e. la necessità di eseguire un’autopsia al decesso;
 - f. le regole di comportamento da seguire per evitare la trasmissione di un’infezione.
 
-<sup>3</sup> ...[^9]
+<sup>3</sup> ...[^7]
 
 ###### Art. 6 Informazione delle persone a contatto con il ricevente
 
@@ -150,11 +148,11 @@ Se il ricevente decede, il titolare dell’autorizzazione:
 - b. esegue esami microbiologici, patologici e istopatologici del corpo del ricevente, onde determinare la presenza eventuale di un’infezione;
 - c. comunica immediatamente all’UFSP i risultati di questi esami.
 
-###### Art. 10[^10] Applicabilità della legislazione sulla ricerca umana
+###### Art. 10[^8] Applicabilità della legislazione sulla ricerca umana
 
-<sup>1</sup> Sono applicabili gli articoli 3–5, 6 capoversi 1, 2 e 4, e gli articoli 7–9, 24–29, <br>37–41, 43 e 44 OSRUm[^11], come pure l’ordinanza del 20 settembre 2013[^12] sull’organizzazione relativa alla LRUm.
+<sup>1</sup> Sono applicabili gli articoli 3–5, 6 capoversi 1, 2 e 4, e gli articoli 7, 7*a*, 7*c*–9, 23*a*–27, 29, 36*a*, 37–41 e 43–44*a* OSRUm[^9], nonché l’ordinanza del 20 settembre 2013[^10] sull’organizzazione relativa alla LRUm.[^11]
 
-<sup>2</sup> Gli obblighi di cui agli articoli 37–41 e 43 OSRUm nei confronti dell’Istituto svizzero per gli agenti terapeutici valgono nei confronti dell’UFSP per le sperimentazioni cliniche di xenotrapianti.
+<sup>2</sup> Gli obblighi di cui agli articoli 37–41 e 43 OSRUm nei confronti di Swissmedic[^12] valgono nei confronti dell’UFSP per le sperimentazioni cliniche di xenotrapianti.
 
 ###### Art. 11[^13]
 
@@ -356,9 +354,9 @@ Per lo xenotrapianto nell’ambito del quale sono utilizzati organi, tessuti o c
 
 <sup>1</sup> L’UFSP decide in merito a domande concernenti uno xenotrapianto con organi, tessuti o cellule animali geneticamente modificati o con espianti standardizzati fabbricati con essi, ottenuti i pareri dell’UFAM, della Commissione federale per la sicurezza biologica (CFSB) e della Commissione federale d’etica per l’ingegneria genetica nel settore non umano (CENU).
 
-<sup>2</sup> Se la domanda concerne uno xenotrapianto secondo l’articolo 2 capoverso 1 lettera a numero 3, l’UFSP chiede inoltre il parere dell’Istituto svizzero per gli agenti terapeutici.
+<sup>2</sup> Se la domanda concerne uno xenotrapianto secondo l’articolo 2 capoverso 1 lettera a numero 3, l’UFSP chiede inoltre il parere di Swissmedic.
 
-<sup>3</sup> L’UFSP presenta la sua decisione all’UFAM, alla CFSB, alla CENU e, nel caso di sperimentazioni cliniche, anche alla competente Commissione d’etica; nel caso di domande di cui al capoverso 2, anche all’Istituto svizzero per gli agenti terapeutici.
+<sup>3</sup> L’UFSP presenta la sua decisione all’UFAM, alla CFSB, alla CENU e, nel caso di sperimentazioni cliniche, anche alla competente Commissione d’etica; nel caso di domande di cui al capoverso 2, anche a Swissmedic.
 
 ###### Art. 30 Ispezione
 
@@ -454,19 +452,19 @@ Allegato 2
 - 4.2 Su domanda: registrazioni in merito alla salute dell’effettivo d’allevamento e risultati dei test eseguiti su di esso.
 
 [^1]: RS 810.21
-[^2]: Introdotta dal n. 2 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
-[^3]: Introdotta dal n. 2 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
-[^4]: Introdotta dal n. 2 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
-[^5]: RS 810.211
-[^6]: RS 810.305
-[^7]: Nuovo testo giusta il n. 2 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
-[^8]: Abrogate dal n. 2 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
-[^9]: Abrogato dal n. 2 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
-[^10]: Nuovo testo giusta il n. 2 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
-[^11]: RS 810.305
-[^12]: RS 810.308
-[^13]: Abrogato dal n. 2 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
-[^14]: Nuovo testo giusta il n. 2 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
+[^2]: Introdotte dall’all. 6 n. 2 dell’O del 20 set. 2013 sulle sperimentazioni cliniche (RU 2013 3407). Abrogate dal n. III 1 dell’O del 7 giu. 2024, con effetto dal 1° nov. 2024 (RU 2024 322).
+[^3]: RS 810.211
+[^4]: RS 810.305
+[^5]: Nuovo testo giusta l’all. 6 n. 2 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
+[^6]: Abrogate dell’all. 6 n. 2 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
+[^7]: Abrogato dell’all. 6 n. 2 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
+[^8]: Nuovo testo giusta l’all. 6 n. 2 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
+[^9]: RS 810.305
+[^10]: RS 810.308
+[^11]: Nuovo testo giusta il n. III 1 dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^12]: Nuova espressione. giusta il n. III 1 dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322). Di detta mod. é tenuto conto in tutto il presente testo.
+[^13]: Abrogato dell’all. 6 n. 2 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
+[^14]: Nuovo testo giusta l’all. 6 n. 2 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
 [^15]: [RU 2004 3079, 2005 4199 all. 3 n. II 9, 2006 5217 all. n. 6, 2007 2711 n. II 2, 2008 1189 n. II. RU 2011 2699 all. 8 n. I]. Vedi ora l’O del 25 mag. 2011 (RS 916.441.22).
 [^16]: RS 810.211
 [^17]: RS 810.211
