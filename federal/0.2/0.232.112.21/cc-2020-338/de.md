@@ -4,8 +4,8 @@ sr: "0.232.112.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/338"
 title: "Ausführungsordnung von 2. Oktober 2018 betreffend das Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken"
 lang: "de"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/338/20231101/de/xml/fedlex-data-admin-ch-eli-cc-2020-338-20231101-de-xml-3.xml"
+version: "2024-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/338/20241101/de/xml/fedlex-data-admin-ch-eli-cc-2020-338-20241101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Ausführungsordnung <br>betreffend das Protokoll zum Madrider Abkommen über die
 
 Angenommen von der Versammlung des Madrider Verbands am 2. Oktober 2018 <br>In Kraft getreten am 1. Februar 2020
 
-(Stand am 1. November 2023)
+(Stand am 1. November 2024)
 
 # Verzeichnis der Regeln
 
@@ -39,7 +39,7 @@ Angenommen von der Versammlung des Madrider Verbands am 2. Oktober 2018 <br>In K
 | Regel 9 | Erfordernisse bezüglich des internationalen Gesuchs |
 | Regel 10 | Gebühren für das internationale Gesuch |
 | Regel 11 | Andere als die Klassifikation der Waren und Dienstleistungen betreffende Mängel |
-| Regel 12 | Mängel in Bezug auf die Klassifikation der Waren und D (Stand am 1. November 2023)ienstleistungen |
+| Regel 12 | Mängel in Bezug auf die Klassifikation der Waren und Dienstleistungen |
 | Regel 13 | Mängel in bezog auf die Angabe der Waren und Dienstleistungen |
 | Kapitel 3: | Internationale Registrierungen |
 | Regel 14 | Eintragung der Marke im internationalen Register |
@@ -86,7 +86,7 @@ Angenommen von der Versammlung des Madrider Verbands am 2. Oktober 2018 <br>In K
 
 # Kapitel 1 Allgemeine Bestimmungen
 
-## Regel 1Abkürzungen
+###### Regel 1 Abkürzungen
 
 Im Sinne dieser Ausführungsordnung bedeutet:
 
@@ -126,13 +126,13 @@ Im Sinne dieser Ausführungsordnung bedeutet:
 - xxx) «Internationales Büro» das Internationale Büro der Weltorganisation für geistiges Eigentum;
 - xxxi «Verwaltungsvorschriften» die in Regel 41 genannten Verwaltungsvorschriften.
 
-## Regel 1<sup>bis</sup>…
+###### Regel 1<sup>bis</sup> …
 
-## Regel 2Mitteilungen an das Internationale Büro
+###### Regel 2 Mitteilungen an das Internationale Büro
 
 An das Internationale Büro gerichtete Mitteilungen sind so vorzunehmen, wie in den Verwaltungsvorschriften beschrieben.
 
-## Regel 3Vertretung vor dem Internationalen Büro
+###### Regel 3 Vertretung vor dem Internationalen Büro
 
 1) [Vertreter; Anzahl der Vertreter]
 
@@ -180,7 +180,7 @@ An das Internationale Büro gerichtete Mitteilungen sind so vorzunehmen, wie in 
 - e) Sobald der Zeitpunkt des Wirksamwerdens der Löschung bekannt ist, unterrichtet das Internationale Büro den Vertreter, dessen Eintragung gelöscht worden ist, den Hinterleger oder den Inhaber, und, wenn die Bestellung des Vertreters über eine Behörde eingereicht worden ist, diese Behörde über die Löschung und das Datum des Wirksamwerdens.
 - f) Über Löschungen auf Antrag des Inhabers oder des Vertreters des Inhabers sind auch die Ämter der benannten Vertragsparteien zu unterrichten.
 
-## Regel 4Berechnung der Fristen
+###### Regel 4 Berechnung der Fristen
 
 1) [Nach Jahren bemessene Fristen]
 
@@ -202,7 +202,7 @@ Endet eine Frist an einem Tag, an dem das Internationale Büro oder die betreffe
 
 Das Internationale Büro gibt in allen Fällen, in denen es eine Frist setzt, das Datum des Ablaufs der entsprechenden Frist nach den Absätzen 1 bis 3 an.
 
-## Regel 5Entschuldigung der Fristversäumnis[^11]
+###### Regel 5 Entschuldigung der Fristversäumnis[^11]
 
 1) [Entschuldigung der Fristversäumnis aufgrund von höherer Gewalt]
 
@@ -214,11 +214,11 @@ Versäumt ein Beteiligter eine in der Ausführungsordnung vorgesehene Frist für
 
 Ein Fristversäumnis wird aufgrund dieser Regel nur entschuldigt, wenn der Nachweis oder die Handlung nach Absatz 1 sobald als vernunftgemäss möglich und spätestens sechs Monate nach Ablauf der anwendbaren Frist beim Internationalen Büro eingeht beziehungsweise vorgenommen wird.[^14]
 
-(5) [Internationales Gesuch und nachträgliche Benennung]
+<sup>(5)</sup> [Internationales Gesuch und nachträgliche Benennung]
 
 Erhält das Internationale Büro ein internationales Gesuch oder eine nachträgliche Benennung nach Ablauf der in Artikel 3 Absatz 4 des Protokolls und in Regel 24 Absatz 6 Buchstabe b vorgesehenen Frist von zwei Monaten und gibt die beteiligte Behörde an, dass der verspätete Eingang auf die in Absatz 1 genannten Umstände zurückzuführen ist, so finden Absätze 1und 4 Anwendung.[^15]
 
-## Regel 5<sup>bis</sup>Weiterbehandlung
+###### Regel 5<sup>bis</sup> Weiterbehandlung
 
 1) [Antrag]
 
@@ -232,7 +232,7 @@ Erhält das Internationale Büro ein internationales Gesuch oder eine nachträgl
 
 Das Internationale Büro trägt jede Weiterbehandlung in das internationale Register ein und teilt dies dem Hinterleger oder Inhaber mit.
 
-## Regel 6Sprachen
+###### Regel 6 Sprachen
 
 1) [Internationales Gesuch]
 
@@ -257,7 +257,7 @@ Mitteilungen über ein internationales Gesuch oder eine internationale Registrie
 - a) Die für die Mitteilungen nach Absatz 2 Ziffern iii) und iv) und die Eintragungen und Veröffentlichungen nach Absatz 3 erforderlichen Übersetzungen werden vom Internationalen Büro gefertigt. Der Hinterleger beziehungsweise der Inhaber kann dem internationalen Gesuch oder einem Antrag auf Eintragung einer nachträglichen Benennung oder einer Änderung einen Übersetzungsvorschlag für jeden im internationalen Gesuch oder im Antrag enthaltenen Text beifügen. Wird der Übersetzungsvorschlag vom Internationalen Büro nicht für richtig befunden, so wird er vom Internationalen Büro berichtigt, nachdem der Hinterleger oder der Inhaber aufgefordert worden ist, innerhalb eines Monats nach der Aufforderung zu den vorgeschlagenen Berichtigungen Stellung zu nehmen.
 - b) Ungeachtet des Buchstabens a übersetzt das Internationale Büro die Marke nicht. Gibt der Hinterleger oder der Inhaber in Übereinstimmung mit Regel 9 Absatz 4 Buchstabe b Ziffer iii oder Regel 24 Absatz 3 Buchstabe c eine oder mehrere Übersetzungen der Marke an, so wird die Richtigkeit dieser Übersetzungen vom Internationalen Büro nicht geprüft.
 
-## Regel 7Notifikation bestimmter besonderer Erfordernisse
+###### Regel 7 Notifikation bestimmter besonderer Erfordernisse
 
 1) …
 
@@ -272,7 +272,7 @@ Verlangt eine Vertragspartei als eine benannte Vertragspartei eine Erklärung ü
 
 # Kapitel 2 Internationale Gesuche
 
-## Regel 8Mehrere Hinterleger
+###### Regel 8 Mehrere Hinterleger
 
 1) …
 
@@ -280,7 +280,7 @@ Verlangt eine Vertragspartei als eine benannte Vertragspartei eine Erklärung ü
 
 Zwei oder mehr Hinterleger können ein internationales Gesuch gemeinsam einreichen, wenn das Basisgesuch von ihnen gemeinsam eingereicht worden ist oder, wenn sie gemeinsam Inhaber der Basiseintragung sind und jeder von ihnen berechtigt ist, im Hinblick auf die Vertragspartei, deren Behörde die Ursprungsbehörde ist, ein internationales Gesuch nach Artikel 2 Absatz 1 des Protokolls einzureichen.
 
-## Regel 9Erfordernisse bezüglich des internationalen Gesuchs
+###### Regel 9 Erfordernisse bezüglich des internationalen Gesuchs
 
 1) [Einreichung]
 
@@ -353,7 +353,7 @@ Die für das internationale Gesuch geltenden vorgeschriebenen Gebühren sind nac
 
 6)–7) …
 
-## Regel 10Gebühren für das internationale Gesuch
+###### Regel 10 Gebühren für das internationale Gesuch
 
 1) …
 
@@ -363,7 +363,7 @@ Für das internationale Gesuch ist die Zahlung der unter Nummer 2 des Gebührenv
 
 3) …
 
-## Regel 11Andere als die Klassifikation der Waren und Dienstleistungen betreffende Mängel
+###### Regel 11 Andere als die Klassifikation der Waren und Dienstleistungen betreffende Mängel
 
 1) …
 
@@ -405,7 +405,7 @@ Gilt das internationale Gesuch nach Absatz 2 Buchstabe b, Absatz 3 oder Absatz 4
 
 Wird das internationale Gesuch vom Hinterleger unmittelbar beim Internationalen Büro eingereicht oder entspricht es nicht dem Erfordernis der Regel 6 Absatz 1, so wird das internationale Gesuch nicht als solches betrachtet und wird an den Absender zurückgesandt.
 
-## Regel 12Mängel in Bezug auf die Klassifikation der Waren und Dienstleistungen
+###### Regel 12 Mängel in Bezug auf die Klassifikation der Waren und Dienstleistungen
 
 1) [Klassifikationsvorschlag]
 
@@ -450,7 +450,7 @@ Das Internationale Büro prüft die in einem internationalen Gesuch enthaltenen 
 
 Vorbehaltlich der Übereinstimmung des internationalen Gesuchs mit den sonstigen massgeblichen Erfordernissen wird die Marke mit der Klassifikation und Gruppierung eingetragen, die das Internationale Büro für richtig erachtet.
 
-## Regel 13Mängel in Bezug auf die Angabe der Waren und Dienstleistungen
+###### Regel 13 Mängel in Bezug auf die Angabe der Waren und Dienstleistungen
 
 1) [Mitteilung von Mängeln durch das Internationale Büro an die Ursprungsbehörde]
 
@@ -463,7 +463,7 @@ Ist das Internationale Büro der Auffassung, dass Waren oder Dienstleistungen im
 
 # Kapitel 3 Internationale Registrierungen
 
-## Regel 14Eintragung der Marke im internationalen Register
+###### Regel 14 Eintragung der Marke im internationalen Register
 
 1) [Eintragung der Marke im internationalen Register]
 
@@ -480,7 +480,7 @@ Die internationale Registrierung enthält folgendes:
 - v) …
 - vi) dem internationalen Gesuch gemäss Regel 9 Absatz 5) Buchstabe g) Ziffer i) beigefügte Angaben betreffend den Mitgliedstaat oder die Mitgliedstaaten, in denen oder für die eine ältere Marke, deren Zeitrang beansprucht wird, eingetragen ist, das Datum des Wirksamwerdens der Eintragung dieser älteren Marke und die Nummer der entsprechenden Registrierung.
 
-## Regel 15Datum der internationalen Registrierung
+###### Regel 15 Datum der internationalen Registrierung
 
 1) [Mängel, die das Datum der internationalen Registrierung berühren]
 
@@ -499,7 +499,7 @@ In allen sonstigen Fällen trägt die internationale Registrierung das nach Arti
 
 # Kapitel 4 Sachverhalte bei den Vertragsparteien, die internationale Registrierungen berühren
 
-## Regel 16Möglichkeit der Mitteilung über eine vorläufige Schutzverweigerung, die auf einen Widerspruch nach Artikel 5 Absatz 2 Buchstabe c des Protokolls gestützt ist
+###### Regel 16 Möglichkeit der Mitteilung über eine vorläufige Schutzverweigerung, die auf einen Widerspruch nach Artikel 5 Absatz 2 Buchstabe c des Protokolls gestützt ist
 
 1) [Mitteilung bezüglich möglicher Widersprüche und Frist für die Mitteilung über eine vorläufige Schutzverweigerung, die auf einen Widerspruch gestützt ist]
 
@@ -511,7 +511,7 @@ In allen sonstigen Fällen trägt die internationale Registrierung das nach Arti
 
 Das Internationale Büro trägt die nach Absatz 1 eingegangene Mitteilung im internationalen Register ein und übermittelt sie an den Inhaber.
 
-## Regel 17Vorläufige Schutzverweigerung
+###### Regel 17 Vorläufige Schutzverweigerung
 
 1) [Mitteilung der vorläufigen Schutzverweigerung]
 
@@ -557,7 +557,7 @@ Das internationale Büro trägt die vorläufige Schutzverweigerung im internatio
 
 Die Vertragsparteien teilen dem Internationalen Büro die in Absatz 2 Ziffer vii vorgesehene Frist mit, sowie die Art und Weise, wie diese Frist berechnet wird.[^31]
 
-## Regel 18Nicht vorschriftsmässige Mitteilungen über die vorläufige Schutzverweigerung
+###### Regel 18 Nicht vorschriftsmässige Mitteilungen über die vorläufige Schutzverweigerung
 
 1) [Allgemeines]
 
@@ -585,7 +585,7 @@ Die Vertragsparteien teilen dem Internationalen Büro die in Absatz 2 Ziffer vii
 - b) Absatz 1 Buchstabe a wird angewendet, um festzustellen, ob die Frist eingehalten wurde, bis zu deren Ablauf die Behörde der beteiligten Vertragspartei dem Internationalen Büro die in Artikel 5 Absatz 2 Buchstabe c Ziffer i des Protokolls genannte Information erteilen muss. Wird die Information nach Ablauf dieser Frist erteilt, so wird sie als nicht erteilt betrachtet, und das Internationale Büro unterrichtet die beteiligte Behörde entsprechend.
 - c) Erfolgt die Mitteilung über die vorläufige Schutzverweigerung nach Artikel 5 Absatz 2 Buchstabe c Ziffer ii des Protokolls, ohne dass die Erfordernisse des Artikels 5 Absatz 2 Buchstabe c Ziffer i des Protokolls erfüllt sind, so wird sie nicht als Mitteilung über die vorläufige Schutzverweigerung betrachtet. In diesem Fall übermittelt das Internationale Büro dem Inhaber dennoch eine Kopie der Mitteilung, teilt dem Inhaber und der Behörde, welche die Mitteilung übersandt hat, gleichzeitig mit, dass die Mitteilung über die vorläufige Schutzverweigerung vom Internationalen Büro nicht als solche betrachtet wird, und gibt die Gründe hierfür an.
 
-## Regel 18<sup>bis</sup>Interimstatus einer Marke in einer benannten Vertragspartei
+###### Regel 18<sup>bis</sup> Interimstatus einer Marke in einer benannten Vertragspartei
 
 1) [Prüfung von Amts wegen abgeschlossen, Widerspruch oder Stellungnahmen durch Dritte noch möglich]
 
@@ -596,7 +596,7 @@ Die Vertragsparteien teilen dem Internationalen Büro die in Absatz 2 Ziffer vii
 
 Das Internationale Büro trägt die nach dieser Regel eingegangenen Erklärungen im internationalen Register ein, benachrichtigt davon den Inhaber und übersendet, sofern die Erklärung in Form eines bestimmten Dokuments übermittelt wurde oder wiedergegeben werden kann, dem Inhaber eine Kopie dieses Dokuments.
 
-## Regel 18<sup>ter</sup>Endgültige Entscheidung über den Status einer Marke in einer benannten Vertragspartei
+###### Regel 18<sup>ter</sup> Endgültige Entscheidung über den Status einer Marke in einer benannten Vertragspartei
 
 1) [Erklärung über die Schutzgewährung, wenn keine Mitteilung über die vorläufige Schutzverweigerung übermittelt wurde][^38]
 
@@ -623,7 +623,7 @@ Sofern eine Mitteilung über eine vorläufige Schutzverweigerung nicht innerhalb
 
 Das Internationale Büro trägt die nach dieser Regel eingegangenen Erklärungen im internationalen Register ein, benachrichtigt davon den Inhaber und übersendet, sofern die Erklärung in Form eines bestimmten Dokuments übermittelt wurde oder wiedergegeben werden kann, dem Inhaber eine Kopie dieses Dokuments.
 
-## Regel 19Ungültigerklärungen in benannten Vertragsparteien
+###### Regel 19 Ungültigerklärungen in benannten Vertragsparteien
 
 1) [Inhalt der Mitteilung der Ungültigerklärung]
 
@@ -641,7 +641,7 @@ Werden die Wirkungen einer internationalen Registrierung in einer benannten Vert
 - a) Das Internationale Büro trägt die Ungültigerklärung zusammen mit den in der Mitteilung der Ungültigerklärung enthaltenen Angaben im internationalen Register ein und unterrichtet den Inhaber entsprechend. Das Internationale Büro benachrichtigt auch die Behörde, die die Mitteilung der Ungültigerklärung übermittelt hat, über das Datum, an dem die Ungültigerklärung im internationalen Register eingetragen wurde, falls diese Behörde den Wunsch geäussert hat, diese Benachrichtigung zu erhalten.
 - b) Die Ungültigerklärung wird mit dem Datum des Tages eingetragen, an dem eine den geltenden Erfordernissen entsprechende Mitteilung beim Internationalen Büro eingeht.
 
-## Regel 20Einschränkung des Verfügungsrechts des Inhabers
+###### Regel 20 Einschränkung des Verfügungsrechts des Inhabers
 
 1) [Übermittlung von Informationen]
 
@@ -660,7 +660,7 @@ Wurde dem Internationalen Büro eine Einschränkung des Verfügungsrechts des In
 
 4) …
 
-## Regel 20<sup>bis</sup>Lizenzen
+###### Regel 20<sup>bis</sup> Lizenzen
 
 1) [Antrag auf Eintragung einer Lizenz]
 
@@ -715,7 +715,7 @@ Die Absätze 1–3 gelten sinngemäss für einen Antrag auf Änderung oder Lösc
 - a) Die Behörde einer Vertragspartei, nach deren Recht die Eintragung von Lizenzen für Marken nicht vorgesehen ist, kann dem Generaldirektor mitteilen, dass die Eintragung von Lizenzen in das internationale Register in dieser Vertragspartei unwirksam ist.
 - b) Die Behörde einer Vertragspartei, nach deren Recht die Eintragung von Lizenzen für Marken vorgesehen ist, kann vor dem Datum, an dem die vorliegende Regel in Kraft tritt, oder dem Datum, an dem diese Vertragspartei durch das Protokoll gebunden wird, dem Generaldirektor mitteilen, dass die Eintragung von Lizenzen in das internationale Register in dieser Vertragspartei unwirksam ist. Diese Mitteilung kann jederzeit zurückgenommen werden.
 
-## Regel 21[^42]Ersetzung einer nationalen oder regionalen Eintragung durch eine internationale Registrierung
+###### Regel 21[^42] Ersetzung einer nationalen oder regionalen Eintragung durch eine internationale Registrierung
 
 1) [Antrag und Mitteilung]
 
@@ -735,12 +735,12 @@ Die Mitteilung kann auch Angaben über andere, aufgrund dieser nationalen oder r
 3) [Weitere Einzelheiten betreffend die Ersetzung]
 
 - a) Der Schutz der Marke, die Gegenstand einer internationalen Registrierung ist, darf weder ganz noch teilweise aufgrund einer nationalen oder regionalen Eintragung, die als durch diese internationale Registrierung ersetzt gilt, verweigert werden.
-- b) Eine nationale oder regionale Eintragung muss neben der internationalen Registrierung, die diese ersetzt hat, bestehen können. Vom Inhaber darf nicht verlangt werden, dass er auf eine nationale oder regionale Eintragung, die als durch eine internationale Registrierung ersetzt gilt, verzichtet oder deren Löschung beantragt und ihm soll gestattet werden, sofern er dies wünscht, diese Eintragung nach dem anwendbaren nationalen oder regionalen Recht zu erneuern.
+- b)[^43] Eine nationale oder regionale Eintragung muss neben der internationalen Registrierung, die diese ersetzt hat, bestehen können. Vom Inhaber darf nicht verlangt werden, dass er auf eine nationale oder regionale Eintragung, die als durch eine internationale Registrierung ersetzt gilt, verzichtet oder deren Löschung beantragt und ihm muss gestattet werden, sofern er dies wünscht, diese Eintragung nach dem anwendbaren nationalen oder regionalen Recht zu erneuern.
 - c) Bevor die Behörde einer benannten Vertragspartei einen Vermerk in ihrem Register vornimmt, prüft sie den in Absatz 1 genannten Antrag, um festzustellen, ob die in Artikel 4<sup>bis</sup> Absatz 1 des Protokolls genannten Voraussetzungen erfüllt worden sind.
 - d) Die die Ersetzung betreffenden, in der nationalen oder regionalen Eintragung angegebenen Waren und Dienstleistungen sind durch die in der internationalen Registrierung angegebenen Waren und Dienstleistungen erfasst. Die Ersetzung kann lediglich einige der in der nationalen oder regionalen Eintragung angegebenen Waren und Dienstleistungen betreffen.
 - e) Eine nationale oder regionale Eintragung gilt ab dem Datum als durch eine internationale Registrierung ersetzt, an dem diese internationale Registrierung in der betreffenden benannten Vertragspartei nach Artikel 4 Absatz 1 Buchstabe a des Protokolls wirksam wird.
 
-## Regel 21<sup>bis</sup>Andere Sachverhalte hinsichtlich der Inanspruchnahme des Zeitrangs
+###### Regel 21<sup>bis</sup> Andere Sachverhalte hinsichtlich der Inanspruchnahme des Zeitrangs
 
 1) [Rechtskräftige Zurückweisung der Inanspruchnahme des Zeitrangs]
 
@@ -761,7 +761,7 @@ Die Behörde einer Vertragsorganisation unterrichtet das Internationale Büro ü
 
 Das Internationale Büro trägt die nach den Absätzen 1 bis 3 mitgeteilten Angaben in das internationale Register ein.
 
-## Regel 22Erlöschen der Wirkung des Basisgesuchs, der sich aus ihm ergebenden Eintragung oder der Basiseintragung
+###### Regel 22 Erlöschen der Wirkung des Basisgesuchs, der sich aus ihm ergebenden Eintragung oder der Basiseintragung
 
 1) [Mitteilung über das Erlöschen der Wirkung des Basisgesuchs, der sich aus ihm ergebenden Eintragung oder der Basiseintragung]
 
@@ -772,7 +772,7 @@ Das Internationale Büro trägt die nach den Absätzen 1 bis 3 mitgeteilten Anga
   - iii) die die Basiseintragung berührenden Tatsachen und Entscheidungen oder, falls die betreffende internationale Registrierung auf einem Basisgesuch beruht, das nicht zu einer Eintragung geführt hat, die das Basisgesuch berührenden Tatsachen und Entscheidungen, oder, falls die internationale Registrierung auf einem Basisgesuch beruht, das zu einer Eintragung geführt hat, die diese Eintragung berührenden Tatsachen und Entscheidungen sowie das Datum des Wirksamwerdens dieser Tatsachen und Entscheidungen; und
   - iv) falls die genannten Tatsachen und Entscheidungen die internationale Registrierung nur in Bezug auf einige der Waren und Dienstleistungen berühren, diejenigen Waren und Dienstleistungen, die von den Tatsachen und Entscheidungen berührt beziehungsweise nicht berührt werden.
 - b) Hat ein in Artikel 6 Absatz 3 Ziffer i, ii oder iii des Protokolls genanntes Verfahren vor Ablauf der Frist von fünf Jahren begonnen, hat es aber vor Ablauf dieser Frist nicht zu der in Artikel 6 Absatz 3 Satz 2 des Protokolls genannten rechtskräftigen Entscheidung oder zu der Rücknahme oder dem Verzicht nach Artikel 6 Absatz 3 Satz 3 des Protokolls geführt, so teilt die Ursprungsbehörde, wenn sie davon Kenntnis hat und so bald wie möglich nach Ablauf der genannten Frist, dies dem Internationalen Büro mit.
-- c)[^43] Sobald das unter Buchstabe b genannte Verfahren zu der in Artikel 6 Absatz 3 Satz 2 des Protokolls genannten rechtskräftigen Entscheidung oder zu der Rücknahme oder dem Verzicht nach Artikel 6 Absatz 3 Satz 3 des Protokolls geführt hat, teilt die Ursprungsbehörde, wenn sie davon Kenntnis hat, dies umgehend dem Internationalen Büro mit und macht die unter Buchstabe a Ziffern i bis iv genannten Angaben. Sofern das unter Buchstabe b genannte Verfahren abgeschlossen worden ist, aber nicht zu einem rechtskräftigen Urteil, einer rechtskräftigen Entscheidung, einer Rücknahme oder einem Verzicht, wie oben genannt, geführt hat, teilt die Ursprungsbehörde, wenn sie davon Kenntnis hat oder auf Antrag des Inhabers, dies umgehend dem Internationalen Büro mit.
+- c)[^44] Sobald das unter Buchstabe b genannte Verfahren zu der in Artikel 6 Absatz 3 Satz 2 des Protokolls genannten rechtskräftigen Entscheidung oder zu der Rücknahme oder dem Verzicht nach Artikel 6 Absatz 3 Satz 3 des Protokolls geführt hat, teilt die Ursprungsbehörde, wenn sie davon Kenntnis hat, dies umgehend dem Internationalen Büro mit und macht die unter Buchstabe a Ziffern i bis iv genannten Angaben. Sofern das unter Buchstabe b genannte Verfahren abgeschlossen worden ist, aber nicht zu einem rechtskräftigen Urteil, einer rechtskräftigen Entscheidung, einer Rücknahme oder einem Verzicht, wie oben genannt, geführt hat, teilt die Ursprungsbehörde, wenn sie davon Kenntnis hat oder auf Antrag des Inhabers, dies umgehend dem Internationalen Büro mit.
 
 2) [Eintragung und Übermittlung der Mitteilung; Löschung der internationalen Registrierung]
 
@@ -784,7 +784,7 @@ Das Internationale Büro trägt die nach den Absätzen 1 bis 3 mitgeteilten Anga
   - ii) wenn die Löschung alle Waren und Dienstleistungen betrifft, diese Tatsache;
   - iii) wenn die Löschung nur einige der Waren und Dienstleistungen betrifft, die nach Absatz 1 Buchstabe a Ziffer iv angegebenen Waren und Dienstleistungen.
 
-## Regel 23Teilung oder Zusammenführung von Basisgesuchen, von sich aus ihnen ergebenden Eintragungen oder von Basiseintragungen
+###### Regel 23 Teilung oder Zusammenführung von Basisgesuchen, von sich aus ihnen ergebenden Eintragungen oder von Basiseintragungen
 
 1) [Mitteilung der Teilung des Basisgesuchs oder der Zusammenführung von Basisgesuchen]
 
@@ -802,11 +802,11 @@ Das Internationale Büro trägt die in Absatz 1 genannte Mitteilung im internati
 
 Die Absätze 1 und 2 gelten sinngemäss für die Teilung oder Zusammenführung von Eintragungen, die sich aus dem Basisgesuch oder den Basisgesuchen während der Fünfjahresfrist nach Artikel 6 Absatz 3 des Protokolls ergeben haben, und für die Teilung der Basiseintragung oder Zusammenführung von Basiseintragungen während der Fünfjahresfrist nach Artikel 6 Absatz 3 des Protokolls.
 
-## Regel 23<sup>bis</sup>Durch das Internationale Büro übersandte Mitteilungen der Behörden der benannten Vertragsparteien
+###### Regel 23<sup>bis</sup> Durch das Internationale Büro übersandte Mitteilungen der Behörden der benannten Vertragsparteien
 
 1) [Nicht von dieser Ausführungsordnung erfasste Mitteilungen]
 
-Ist es nach dem Recht einer benannten Vertragspartei nicht zulässig, dass die Behörde eine Mitteilung, die eine internationale Registrierung betrifft, unmittelbar dem Inhaber übermittelt, so kann diese Behörde das Internationale Büro ersuchen, diese Mitteilung in ihrem Namen an den Inhaber zu übermitteln.
+Die Behörde einer bestimmten Vertragspartei kann das Internationale Büro ersuchen, Mitteilungen bezüglich einer internationalen Registrierung in ihrem Namen an den Inhaber zu übermitteln.[^45]
 
 2) [Format der Mitteilung]
 
@@ -818,7 +818,7 @@ Das Internationale Büro übermittelt die in Absatz 1 genannte Mitteilung in dem
 
 # Kapitel 5 Nachträgliche Benennungen; Änderungen
 
-## Regel 24Benennung im Anschluss an die internationale Registrierung
+###### Regel 24 Benennung im Anschluss an die internationale Registrierung
 
 1) [Berechtigung]
 
@@ -840,7 +840,7 @@ Das Internationale Büro übermittelt die in Absatz 1 genannte Mitteilung in dem
 - a)
   Vorbehaltlich des Absatzes 7) Buchstabe b) hat die nachträgliche Benennung Folgendes zu enthalten oder anzugeben:
   - i) die Nummer der betreffenden internationalen Registrierung;
-  - ii)[^44] den Namen des Inhabers;
+  - ii)[^46] den Namen des Inhabers;
   - iii) die Vertragspartei, die benannt worden ist;
   - iv) falls die nachträgliche Benennung für alle in der betreffenden internationalen Registrierung angegebenen Waren und Dienstleistungen gilt, diese Tatsache, oder, wenn die nachträgliche Benennung lediglich für einen Teil der in der betreffenden internationalen Registrierung angegebenen Waren und Dienstleistungen gilt, diese Waren und Dienstleistungen;
   - v) die Höhe der zu zahlenden Gebühren und die gewählte Zahlungsweise oder den Auftrag zur Abbuchung des erforderlichen Gebührenbetrags von einem beim Internationalen Büro eröffneten Konto sowie die Bezeichnung des Einzahlers oder Auftraggebers; und
@@ -897,7 +897,7 @@ Die Regeln 16 bis 18<sup>ter</sup> gelten sinngemäss.
 
 Werden die Erfordernisse des Absatzes 2 Buchstabe a) nicht erfüllt, so wird die nachträgliche Benennung nicht als solche betrachtet und das Internationale Büro teilt dies dem Einsender mit.
 
-## Regel 25Antrag auf Eintragung
+###### Regel 25 Antrag auf Eintragung
 
 1) [Einreichung des Antrags]
 
@@ -916,10 +916,10 @@ Werden die Erfordernisse des Absatzes 2 Buchstabe a) nicht erfüllt, so wird die
 2) [Inhalt des Antrags]
 
 - a)
-  Ein Antrag nach Absatz 1 Buchstabe a hat neben der beantragten Eintragung Folgendes zu enthalten oder anzugeben:[^45]
+  Ein Antrag nach Absatz 1 Buchstabe a hat neben der beantragten Eintragung Folgendes zu enthalten oder anzugeben:[^47]
   - i) die Nummer der betreffenden internationalen Registrierung;
   - ii) den Namen des Inhabers oder den Namen des Vertreters, wenn die Änderung den Namen oder die Anschrift des Vertreters betrifft;
-  - iii)[^46] im Fall einer Änderung des Inhabers der internationalen Registrierung den nach den Verwaltungsvorschriften angegebenen Namen und die Anschrift sowie die E-Mail-Adresse der natürlichen oder juristischen Person, die im Antrag als neuer Inhaber der internationalen Registrierung genannt wird (im Folgenden als «Erwerber» bezeichnet);
+  - iii)[^48] im Fall einer Änderung des Inhabers der internationalen Registrierung den nach den Verwaltungsvorschriften angegebenen Namen und die Anschrift sowie die E-Mail-Adresse der natürlichen oder juristischen Person, die im Antrag als neuer Inhaber der internationalen Registrierung genannt wird (im Folgenden als «Erwerber» bezeichnet);
   - iv) im Fall einer Änderung des Inhabers der internationalen Registrierung die Vertragspartei oder die Vertragsparteien, für die der Erwerber die Voraussetzungen nach Artikel 2 des Protokolls für die Inhaberschaft einer internationalen Registrierung erfüllt;
   - v) im Fall einer Änderung des Inhabers der internationalen Registrierung, wenn die nach Ziffer iii angegebene Anschrift des Erwerbers nicht im Gebiet der nach Ziffer iv angegebenen Vertragspartei oder einer der Vertragsparteien liegt und sofern der Erwerber nicht angegeben hat, Angehöriger eines Vertragsstaats oder eines Staates zu sein, der Mitglied einer Vertragsorganisation ist, die Anschrift der Niederlassung oder des Wohnsitzes des Erwerbers in der Vertragspartei oder in einer der Vertragsparteien, für die der Erwerber die Voraussetzungen für die Inhaberschaft einer internationalen Registrierung erfüllt;
   - vi) im Fall einer Änderung des Inhabers der internationalen Registrierung, die nicht alle Waren und Dienstleistungen und nicht alte benannten Vertragsparteien betrifft, die Waren und Dienstleistungen und die benannten Vertragsparteien, auf die sich die Änderung des Inhabers bezieht; und
@@ -937,7 +937,7 @@ Werden die Erfordernisse des Absatzes 2 Buchstabe a) nicht erfüllt, so wird die
 
 Sind in dem Antrag auf Eintragung einer Änderung des Inhabers der internationalen Registrierung mehrere Erwerber genannt, so muss jeder Erwerber die Voraussetzungen nach Artikel 2 des Madrider Protokolls für die Inhaberschaft der internationalen Registrierung erfüllen.
 
-## Regel 26Mängel in den Anträgen auf Eintragung nach Regel 25
+###### Regel 26 Mängel in den Anträgen auf Eintragung nach Regel 25
 
 1) [Nicht vorschriftsmässiger Antrag]
 
@@ -951,7 +951,7 @@ Der Mangel kann innerhalb von drei Monaten nach dem Datum behoben werden, an dem
 
 Sind die Erfordernisse der Regel 25 Absatz 1 Buchstabe b nicht erfüllt, so wird der Antrag nicht als solcher betrachtet, und das Internationale Büro teilt dies dem Einsender mit.
 
-## Regel 27Eintragung und Mitteilung einer Änderung oder einer Löschung; Erklärung über die Unwirksamkeit einer Änderung des Inhabers oder einer Einschränkung
+###### Regel 27 Eintragung und Mitteilung einer Änderung oder einer Löschung; Erklärung über die Unwirksamkeit einer Änderung des Inhabers oder einer Einschränkung
 
 1) [Eintragung und Mitteilung]
 
@@ -991,7 +991,7 @@ Sind die Erfordernisse der Regel 25 Absatz 1 Buchstabe b nicht erfüllt, so wird
 - d) Das Internationale Büro trägt jede Erklärung nach Buchstabe c in das internationale Register ein und unterrichtet die Partei (Inhaber oder Behörde), die den Antrag auf Eintragung der Einschränkung eingereicht hat, entsprechend.
 - e) Das Internationale Büro wird über jede rechtswirksame Entscheidung in Bezug auf eine Erklärung nach Buchstabe c unterrichtet; es trägt die Entscheidung in das Internationale Register ein und unterrichtet die Partei (Inhaber oder Behörde), die den Antrag auf Eintragung der Einschränkung eingereicht hat, entsprechend.
 
-## Regel 27<sup>bis</sup>Teilung einer internationalen Registrierung
+###### Regel 27<sup>bis</sup> Teilung einer internationalen Registrierung
 
 1) [Antrag auf Teilung einer internationalen Registrierung]
 
@@ -1030,7 +1030,7 @@ Ein Antrag auf Teilung einer internationalen Registrierung in Bezug auf eine ben
 
 Eine Vertragspartei, deren Recht die Teilung von Gesuchen um Eintragung einer Marke oder die Teilung von Eintragungen einer Marke nicht vorsieht, kann vor dem Datum, an dem diese Regel in Kraft tritt, oder dem Datum, von dem an diese Vertragspartei durch das Protokoll gebunden ist, dem Generaldirektor mitteilen, dass sie den in Absatz 1 genannten Antrag nicht beim Internationalen Büro einreichen wird. Diese Erklärung kann jederzeit zurückgenommen werden.
 
-## Regel 27<sup>ter</sup>Zusammenführung internationaler Registrierungen
+###### Regel 27<sup>ter</sup> Zusammenführung internationaler Registrierungen
 
 1) [Zusammenführung von sich aus der Eintragung einer teilweisen Änderung des Inhabers ergebenden internationalen Registrierungen]
 
@@ -1041,7 +1041,7 @@ Ist dieselbe natürliche oder juristische Person aufgrund einer teilweisen Ände
 - a) Auf Antrag des Inhabers, der über die Behörde eingereicht wird, die den in Regel 27<sup>bis</sup> Absatz 1 genannten Antrag eingereicht hat, wird eine sich aus einer Teilung ergebende internationale Registrierung mit der internationalen Registrierung zusammengeführt, von der sie abgetrennt wurde, sofern dieselbe natürliche oder juristische Person der eingetragene Inhaber beider oben genannter internationaler Registrierungen ist und die betroffene Behörde überzeugt ist, dass der Antrag die Erfordernisse des für sie anwendbaren Rechts einschliesslich der Erfordernisse bezüglich Gebühren erfüllt. Der Antrag ist auf dem entsprechenden amtlichen Formblatt beim Internationalen Büro einzureichen. Das Internationale Büro trägt die Zusammenführung ein, teilt dies der Behörde, die den Antrag eingereicht hat, mit und unterrichtet gleichzeitig den Inhaber.
 - b) Die Behörde einer Vertragspartei, deren Recht die Zusammenführung von Registrierungen einer Marke nicht vorsieht, kann vor dem Datum, an dem diese Regel in Kraft tritt, oder dem Datum, von dem an diese Vertragspartei durch das Protokoll gebunden ist, dem Generaldirektor mitteilen, dass sie den unter Buchstabe a genannten Antrag nicht beim Internationalen Büro einreichen wird. Diese Erklärung kann jederzeit zurückgenommen werden.
 
-## Regel 28Berichtigungen im internationalen Register
+###### Regel 28 Berichtigungen im internationalen Register
 
 1) [Berichtigung]
 
@@ -1061,11 +1061,11 @@ Ungeachtet des Absatzes 1 kann ein Fehler, der einer Behörde zuzuschreiben ist 
 
 # Kapitel 6 Erneuerungen
 
-## Regel 29Offiziöse Mitteilung über den Schutzablauf
+###### Regel 29 Offiziöse Mitteilung über den Schutzablauf
 
 Die Tatsache, dass die in Artikel 7 Absatz 3 des Protokolls genannte offiziöse Mitteilung nicht eingegangen ist, stellt keine Entschuldigung für die Nichteinhaltung einer Frist nach Regel 30 dar.
 
-## Regel 30Einzelheiten betreffend die Erneuerung
+###### Regel 30 Einzelheiten betreffend die Erneuerung
 
 1) [Gebühren]
 
@@ -1074,7 +1074,7 @@ Die Tatsache, dass die in Artikel 7 Absatz 3 des Protokolls genannte offiziöse 
   - i) der Grundgebühr;
   - ii) gegebenenfalls der Zusatzgebühr; und
   - iii) der Ergänzungsgebühr beziehungsweise der individuellen Gebühr für jede benannte Vertragspartei, für die keine Erklärung über die Schutzverweigerung nach Regel 18<sup>ter</sup> oder Ungültigerklärung in Bezug auf alle betroffenen Waren und Dienstleistungen im internationalen Register eingetragen ist, wie unter Nummer 6 des Gebührenverzeichnisses angegeben oder genannt. Die Zahlung kann jedoch innerhalb von sechs Monaten nach dem Datum erfolgen, an dem die Erneuerung der internationalen Registrierung vorzunehmen ist, sofern gleichzeitig die unter Nummer 6.5 des Gebührenverzeichnisses angegebene Zuschlagsgebühr entrichtet wird.
-- b)[^47] Gehen Zahlungen zum Zweck der Erneuerung beim Internationalen Büro mehr als sechs Monate vor dem Datum ein, an dem die Erneuerung der internationalen Registrierung fällig ist, so gelten sie als sechs Monate vor dem Fälligkeitsdatum der Erneuerung eingegangen.
+- b)[^49] Gehen Zahlungen zum Zweck der Erneuerung beim Internationalen Büro mehr als sechs Monate vor dem Datum ein, an dem die Erneuerung der internationalen Registrierung fällig ist, so gelten sie als sechs Monate vor dem Fälligkeitsdatum der Erneuerung eingegangen.
 - c) Ist unbeschadet des Absatzes 2 eine Erklärung gemäss Regel 18<sup>ter</sup> Absatz 2 oder 4 im internationalen Register für eine Vertragspartei eingetragen worden, für welche die Zahlung einer individuellen Gebühr nach Buchstabe a Ziffer iii geschuldet ist, so wird der Betrag dieser individuellen Gebühr nur unter Berücksichtigung der in der genannten Erklärung angegebenen Waren und Dienstleistungen ermittelt.
 
 2) [Weitere Einzelheiten]
@@ -1095,7 +1095,7 @@ Die Tatsache, dass die in Artikel 7 Absatz 3 des Protokolls genannte offiziöse 
 
 Die für jede Erneuerung erforderlichen Gebühren werden für einen Zeitraum von zehn Jahren entrichtet.
 
-## Regel 31Eintragung der Erneuerung; Mitteilung und Bescheinigung
+###### Regel 31 Eintragung der Erneuerung; Mitteilung und Bescheinigung
 
 1) [Eintragung und Erneuerungsdatum]
 
@@ -1116,7 +1116,7 @@ Das Internationale Büro teilt die Erneuerung den Behörden der beteiligten bena
 
 # Kapitel 7 Blatt und Datenbank
 
-## Regel 32Blatt
+###### Regel 32 Blatt
 
 1) [Information über internationale Registrierungen]
 
@@ -1133,17 +1133,17 @@ Das Internationale Büro teilt die Erneuerung den Behörden der beteiligten bena
   - [tab] viii<sup>bis</sup>) die nach Regel 27<sup>bis</sup> Absatz 4 eingetragene Teilung und die nach Regel 27<sup>ter</sup> eingetragene Zusammenführung;
   - ix) die nach Regel 28 vorgenommenen Berichtigungen;
   - x) die nach Regel 19 Absatz 2 eingetragenen Ungültigerklärungen;
-  - xi) die nach den Regeln 20, 20<sup>bis</sup>, 21, 21<sup>bis</sup>, 22 Absatz 2 Buchstabe a, 23 und 27 Absatz 4 eingetragenen Informationen;
+  - xi)[^50] die nach den Regeln 20, 20<sup>bis</sup>, 21, 21<sup>bis</sup>, 22 Absatz 2 Buchstabe a, 23 und 27 Absatz 4 und 5 eingetragenen Informationen;
   - xii) die nicht erneuerten internationalen Registrierungen;
   - xiii) Eintragungen der nach Regel 3 Absatz 2 Buchstabe b mitgeteilten Bestellung des Vertreters des Inhabers und Löschungen auf Antrag des Inhabers oder des Vertreters des Inhabers nach Regel 3 Absatz 6 Buchstabe a.
-- b)[^48] Die Abbildung der Marke wird in der im internationalen Gesuch eingereichten Form veröffentlicht. Hat der Hinterleger die in Regel 9 Absatz 4 Buchstabe a Ziffer vi genannte Erklärung abgegeben, so wird in der Veröffentlichung darauf hingewiesen.
-- c)[^49] …
+- b)[^51] Die Abbildung der Marke wird in der im internationalen Gesuch eingereichten Form veröffentlicht. Hat der Hinterleger die in Regel 9 Absatz 4 Buchstabe a Ziffer vi genannte Erklärung abgegeben, so wird in der Veröffentlichung darauf hingewiesen.
+- c)[^52] …
 
 2) [Informationen über besondere Erfordernisse und bestimmte Erklärungen von Vertragsparteien sowie andere allgemeine Informationen]
 
 Das Internationale Büro veröffentlicht im Blatt:
 
-- i)[^50] jede Mitteilung nach Regel 7, 17 Absatz 7, 20<sup>bis</sup> Absatz 6, 27<sup>bis</sup> Absatz 6, 27<sup>ter</sup> Absatz 2 Buchstabe b oder 40 Absatz 6 und 7 und jede Erklärung nach Regel 17 Absatz 5 Buchstabe d oder e;
+- i)[^53] jede Mitteilung nach Regel 7, 17 Absatz 7, 20<sup>bis</sup> Absatz 6, 27<sup>bis</sup> Absatz 6, 27<sup>ter</sup> Absatz 2 Buchstabe b oder 40 Absatz 6 und 7 und jede Erklärung nach Regel 17 Absatz 5 Buchstabe d oder e;
 - ii) Erklärungen nach Artikel 5 Absatz 2 Buchstabe b oder Artikel 5 Absatz 2 Buchstabe b und Buchstabe c Satz 1 des Protokolls;
 - iii) Erklärungen nach Artikel 8 Absatz 7 des Protokolls;
 - iv) jede Mitteilung nach Regel 34 Absatz 2 Buchstabe b oder Absatz 3 Buchstabe a;
@@ -1155,7 +1155,7 @@ Das Internationale Büro nimmt die Veröffentlichungen nach den Absätzen 1 und 
 
 4) …
 
-## Regel 33Elektronische Datenbank
+###### Regel 33 Elektronische Datenbank
 
 1) [Inhalt der Datenbank]
 
@@ -1171,7 +1171,7 @@ Die elektronische Datenbank wird den Behörden der Vertragsparteien und gegebene
 
 # Kapitel 8 Gebühren
 
-## Regel 34Gebührenbetrag und Zahlung der Gebühren
+###### Regel 34 Gebührenbetrag und Zahlung der Gebühren
 
 1) [Gebührenbetrag]
 
@@ -1218,7 +1218,7 @@ Bei jeder Gebührenzahlung an das Internationale Büro ist folgendes anzugeben:
 - d) Tritt zwischen dem Datum der Zahlung und dem Fälligkeitsdatum der Erneuerung hinsichtlich des für die Erneuerung einer internationalen Registrierung zu entrichtenden Gebührenbetrags eine Änderung ein, so findet die Gebühr Anwendung, die am Datum der Zahlung oder an dem Tag gilt, der nach Regel 30 Absatz 1 Buchstabe b als Datum der Zahlung betrachtet wird. Erfolgt die Zahlung nach dem Fälligkeitsdatum, so findet die am Fälligkeitsdatum geltende Gebühr Anwendung.
 - e) Ändert sich der Betrag einer anderen als der unter den Buchstaben a, b, c und d genannten Gebühren, so findet der am Datum des Eingangs der Gebühr beim Internationalen Büro geltende Betrag Anwendung.
 
-## Regel 35Währung, in der die Zahlungen zu entrichten sind
+###### Regel 35 Währung, in der die Zahlungen zu entrichten sind
 
 1) [Verpflichtung zur Zahlung in Schweizer Währung]
 
@@ -1231,12 +1231,12 @@ Alle aufgrund dieser Ausführungsordnung fälligen Zahlungen sind in Schweizer W
 - c) Liegt der amtliche Wechselkurs der Vereinten Nationen für die Schweizer Währung und die andere Währung, in der eine Vertragspartei den Betrag der individuellen Gebühr angegeben hat, während eines Zeitraums von mehr als drei aufeinander folgenden Monaten mindestens 5 v. H. über oder unter dem letzten Wechselkurs, der bei der Festsetzung des Betrags der individuellen Gebühr in Schweizer Währung zu Grunde gelegt wurde, so kann die Behörde dieser Vertragspartei den Generaldirektor ersuchen, den Betrag der individuellen Gebühr in Schweizer Währung auf der Grundlage des am Tag vor der Einreichung des Antrags geltenden amtlichen Wechselkurses der Vereinten Nationen erneut festzulegen. Der Generaldirektor handelt entsprechend. Der neue Betrag gilt von einem vom Generaldirektor festgelegten Datum an, das jedoch zwischen einem Monat und zwei Monaten nach dem Datum der Veröffentlichung dieses Betrags im Blatt liegen muss.
 - d) Liegt der amtliche Wechselkurs der Vereinten Nationen für die Schweizer Währung und die andere Währung, in der eine Vertragspartei den Betrag der individuellen Gebühr angegeben hat, während eines Zeitraums von mehr als drei aufeinanderfolgenden Monaten mindestens 10 v. H. unter dem letzten Wechselkurs, der bei der Festsetzung des Betrags der individuellen Gebühr in Schweizer Währung zu Grunde gelegt wurde, so legt der Generaldirektor einen neuen Betrag der individuellen Gebühr in Schweizer Währung nach dem gegenwärtigen amtlichen Wechselkurs der Vereinten Nationen fest. Der neue Betrag gilt von einem vom Generaldirektor festgelegten Datum an, das jedoch zwischen einem Monat und zwei Monaten nach dem Datum der Veröffentlichung dieses Betrags im Blatt liegen muss.
 
-## Regel 36Gebührenfreiheit
+###### Regel 36 Gebührenfreiheit
 
 Die nachstehenden Eintragungen sind gebührenfrei:
 
 - i) die Bestellung eines Vertreters, jede Änderung betreffend einen Vertreter und die Löschung der Eintragung eines Vertreters;
-- ii)[^51] jede Änderung betreffend die Telefonnummer, Zustellanschrift, E-Mail-Adresse und jedes andere Mittel der Kommunikation mit dem Hinterleger, Inhaber oder Vertreter, wie in den Verwaltungsvorschriften angegeben;
+- ii)[^54] jede Änderung betreffend die Telefonnummer, Zustellanschrift, E-Mail-Adresse und jedes andere Mittel der Kommunikation mit dem Hinterleger, Inhaber oder Vertreter, wie in den Verwaltungsvorschriften angegeben;
 - iii) die Löschung der internationalen Registrierung;
 - iv) jeder Verzicht nach Regel 25 Absatz 1 Buchstabe a Ziffer iii;
 - v) jede Einschränkung im internationalen Gesuch selbst nach Regel 9 Absatz 4 Buchstabe a Ziffer xiii oder in einer nachträglichen Benennung nach Regel 24 Absatz 3 Buchstabe a Ziffer iv;
@@ -1248,7 +1248,7 @@ Die nachstehenden Eintragungen sind gebührenfrei:
 - xi) jede Mitteilung nach Regel 21 oder 23;
 - xii) jede Berichtigung im internationalen Register.
 
-## Regel 37Verteilung der Zusatz- und Ergänzungsgebühren
+###### Regel 37 Verteilung der Zusatz- und Ergänzungsgebühren
 
 1) Der in Artikel 8 Absätze 5 und 6 des Protokolls genannte Koeffizient ist folgender:
 
@@ -1260,18 +1260,18 @@ Die nachstehenden Eintragungen sind gebührenfrei:
 
 2) Der Koeffizient vier wird auch auf Vertragsparteien angewendet, die von Amts wegen Recherchen nach älteren Rechten unter Angabe der besonders in Betracht kommenden älteren Rechte vornehmen.
 
-## Regel 38Gutschrift individueller Gebühren auf den Konten der betroffenen Vertragsparteien
+###### Regel 38 Gutschrift individueller Gebühren auf den Konten der betroffenen Vertragsparteien
 
 Jede in Bezug auf eine Vertragspartei, die eine Erklärung nach Artikel 8 Absatz 7 Buchstabe a des Protokolls abgegeben hat, an das Internationale Büro entrichtete individuelle Gebühr wird dem Konto dieser Vertragspartei beim Internationalen Büro in dem Monat gutgeschrieben, der auf den Monat folgt, in dessen Verlauf die Eintragung der internationalen Registrierung, der nachträglichen Benennung oder der Erneuerung erfolgt ist, für die diese Gebühr entrichtet wurde oder die Zahlung des zweiten Teilbetrags der individuellen Gebühr eingetragen wurde.
 
 # Kapitel 9 Verschiedenes
 
-## Regel 39Fortdauer der Wirkungen internationaler Registrierungen in bestimmten Nachfolgestaaten
+###### Regel 39 Fortdauer der Wirkungen internationaler Registrierungen in bestimmten Nachfolgestaaten
 
 1) Hat ein Staat («Nachfolgestaat»), dessen Hoheitsgebiet vor der Unabhängigkeit des Staates Teil des Hoheitsgebiets einer Vertragspartei («Vorgängervertragspartei») war, beim Generaldirektor eine Weitergeltungserklärung hinterlegt, welche die Anwendung des Protokolls durch den Nachfolgestaat bewirkt, so wirkt sich eine internationale Registrierung mit einer in der Vorgängervertragspartei vor dem in Absatz 2 festgesetzten Datum wirksamen Ausdehnung des Schutzes im Nachfolgestaat erst aus, wenn folgende Voraussetzungen erfüllt sind:
 
 - i) Hinterlegung eines Gesuchs beim Internationalen Büro um Fortdauer der Wirkungen der betreffenden internationalen Registrierung im Nachfolgestaat innerhalb von sechs Monaten nach dem Datum einer vom Internationalen Büro zu diesem Zweck an den Inhaber der internationalen Registrierung übersandten Mitteilung; und
-- ii)[^52] Zahlung an das Internationale Büro innerhalb derselben Frist der unter der Nr. 10.1 des Gebührenverzeichnisses dem Internationalen Büro zustehenden Gebühr und der unter der Nr. 10.2 dieses Gebührenverzeichnisses angegebenen Gebühr, die dieses an den Nachfolgestaat überweist.
+- ii)[^55] Zahlung an das Internationale Büro innerhalb derselben Frist der unter der Nr. 10.1 des Gebührenverzeichnisses dem Internationalen Büro zustehenden Gebühr und der unter der Nr. 10.2 dieses Gebührenverzeichnisses angegebenen Gebühr, die dieses an den Nachfolgestaat überweist.
 
 2) Das in Absatz 1 genannte Datum ist das vom Nachfolgestaat dem Internationalen Büro für die Zwecke dieser Regel notifizierte Datum; allerdings darf dieses Datum nicht vor dem Datum der Unabhängigkeit des Nachfolgestaats liegen.
 
@@ -1281,7 +1281,7 @@ Jede in Bezug auf eine Vertragspartei, die eine Erklärung nach Artikel 8 Absatz
 
 5) Diese Regel findet weder auf die Russische Föderation noch auf einen Staat, der beim Generaldirektor eine Erklärung abgegeben hat, er sei Rechtsnachfolger einer Vertragspartei, Anwendung.
 
-## Regel 40Inkrafttreten; Übergangsbestimmungen
+###### Regel 40 Inkrafttreten; Übergangsbestimmungen
 
 1) [Inkrafttreten]
 
@@ -1319,13 +1319,13 @@ Ist an dem Datum, an dem die vorliegende Regel in Kraft tritt, oder dem Datum, v
 
 7) [Übergangsbestimmung hinsichtlich der Teilersetzung]
 
-Kein Amt ist verpflichtet, Regel 21 Absatz 3 Buchstabe d Satz 2 vor dem 1. Februar 2025 anzuwenden.[^53]
+Kein Amt ist verpflichtet, Regel 21 Absatz 3 Buchstabe d Satz 2 vor dem 1. Februar 2025 anzuwenden.[^56]
 
 8) [Übergangsbestimmung zu den Regeln 17 Absatz 2 Ziffer v und vii und Absatz 3 sowie 18 Absatz 1 Buchstabe e)]
 
-Die Vertragsparteien können weiterhin die Regeln 17 Absatz 2 Ziffer v und vii und Absatz 3 sowie 18 Absatz 1 Buchstabe e, wie sie seit dem 1. November 2021 in Kraft sind, bis am 1. Februar 2025 oder bis zu einem späteren Datum anwenden, sofern die betreffende Vertragspartei dem Internationalen Büro vor dem 1. Februar 2025 oder vor dem Datum, an welches diese Vertragspartei durch das Protokoll gebunden ist, eine Mitteilung sendet. Das spätere Datum wird berücksichtigt. Die Vertragspartei kann diese Mitteilung nachfolgend jederzeit zurückziehen.[^54] [^55]
+Die Vertragsparteien können weiterhin die Regeln 17 Absatz 2 Ziffer v und vii und Absatz 3 sowie 18 Absatz 1 Buchstabe e, wie sie seit dem 1. November 2021 in Kraft sind, bis am 1. Februar 2025 oder bis zu einem späteren Datum anwenden, sofern die betreffende Vertragspartei dem Internationalen Büro vor dem 1. Februar 2025 oder vor dem Datum, an welches diese Vertragspartei durch das Protokoll gebunden ist, eine Mitteilung sendet. Das spätere Datum wird berücksichtigt. Die Vertragspartei kann diese Mitteilung nachfolgend jederzeit zurückziehen.[^57] [^58]
 
-## Regel 41Verwaltungsvorschriften
+###### Regel 41 Verwaltungsvorschriften
 
 1) [Erlass von Verwaltungsvorschriften; in den Verwaltungsvorschriften geregelte Angelegenheiten]
 
@@ -1345,7 +1345,7 @@ Die Versammlung kann den Generaldirektor auffordern, Bestimmungen der Verwaltung
 
 Im Falle eines Widerspruchs zwischen einer Bestimmung der Verwaltungsvorschriften einerseits und einer Bestimmung des Protokolls oder dieser Ausführungsordnung andererseits hat letztere Vorrang.
 
-# Gebührenverzeichnis[^56]
+# Gebührenverzeichnis[^59]
 
 (am 1. Februar 2023 geltender Text)
 
@@ -1354,7 +1354,7 @@ Im Falle eines Widerspruchs zwischen einer Bestimmung der Verwaltungsvorschrifte
 | 1. … |  |
 | 2. Internationales Gesuch |  |
 | Folgende Gebühren sind zu zahlen; sie umfassen einen Zeitraum von 10 Jahren: |  |
-| 2.1 Grundgebühr (Artikel 8 Absatz 2 Ziffer i des Protokolls)[^57]* |  |
+| 2.1 Grundgebühr (Artikel 8 Absatz 2 Ziffer i des Protokolls)[^60]* |  |
 | 2.1.1 wenn keine der Abbildungen der Marke in Farbe ist | 653 |
 | 2.1.2 wenn eine der Abbildungen der Marke in Farbe ist | 903 |
 | 2.2 Zusatzgebühr für jede die dritte Klasse übersteigende Klasse der Waren oder Dienstleistungen, sofern nicht ausschliesslich Vertragsparteien benannt werden, für die individuelle Gebühren (siehe Nr. 2.4) zu zahlen sind (Art. 8 Abs. 2 Ziff. ii und 7 Bst. a Ziff. i des Prot.) | 100 |
@@ -1403,7 +1403,7 @@ Im Falle eines Widerspruchs zwischen einer Bestimmung der Verwaltungsvorschrifte
 | 10.1 Dem internationalen Büro zustehende Gebühr | 23 |
 | 10.2 Vom Internationalen Büro an den Nachfolgestaat zu überweisende Gebühr | 41 |
 
-# Verwaltungsvorschriften für die Anwendung des Protokolls zum Madrider Abkommen über die internationale Registrierung von Marken[^58]
+# Verwaltungsvorschriften für die Anwendung des Protokolls zum Madrider Abkommen über die internationale Registrierung von Marken[^61]
 
 (Am 1. Februar 2021 geltender Text)
 
@@ -1579,19 +1579,22 @@ Die Zahlung der Gebühren an das Internationale Büro erfolgt:
 [^40]: Von der Versammlung des Madrider Verbands gebilligte Auslegungserklärung: «Die Bezugnahme in Regel 18ter Absatz 4 auf eine weitere Entscheidung, die den Schutz der Marke berührt, gilt auch für den Fall, dass das Amt diese weitere Entscheidung trifft, zum Beispiel für den Fall einer Wiedereinsetzung in den vorigen Stand, selbst wenn das Amt bereits erklärt hat, dass die Verfahren vor dem Amt abgeschlossen sind.»
 [^41]: Von der Versammlung des Madrider Verbands gebilligte Auslegungserklärung: «Wenn der Antrag auf Eintragung einer Lizenz keine Angaben gemäss Regel 20bis.1)c), zu der Tatsache enthält, dass die Lizenz eine ausschliessliche Lizenz oder eine alleinige Lizenz ist, wird angenommen, dass es sich um eine nicht exklusive Lizenz handelt.»
 [^42]: Fassung gemäss der am 1. Nov. 2021 in Kraft getretenen Änd. (AS 2023 66).
-[^43]: Fassung gemäss der am 1. Nov. 2021 in Kraft getretenen Änd. (AS 2021 624).
+[^43]: Fassung gemäss der am 1. Nov. 2024 in Kraft getretenen Änd. (AS 2023 806).
 [^44]: Fassung gemäss der am 1. Nov. 2021 in Kraft getretenen Änd. (AS 2021 624).
-[^45]: Fassung gemäss der am 1. Febr. 2021 in Kraft getretenen Änd. (AS 2021 92).
-[^46]: Fassung gemäss der am 1. Febr. 2021 in Kraft getretenen Änd. (AS 2021 92).
-[^47]: Fassung gemäss der am 1. Nov. 2022 in Kraft getretenen Änd. (AS 2023 67).
-[^48]: Fassung gemäss der am 1. Febr. 2023 in Kraft getretenen Änd. (AS 2023 68).
-[^49]: Aufgehoben durch die am 1. Febr. 2023 in Kraft getretene Änd. (AS 2023 68).
-[^50]: Fassung gemäss der am 1. Nov. 2023 in Kraft getretenen Änd. (AS 2023 806).
-[^51]: Fassung gemäss der am 1. Febr. 2021 in Kraft getretenen Änd. (AS 2021 92).
-[^52]: Fassung gemäss der am 1. Nov. 2021 in Kraft getretenen Änd. (AS 2021 624).
-[^53]: Eingefügt gemäss der am 1. Nov. 2021 in Kraft getretenen Änd. (AS 2023 66).
-[^54]: Die Annahme dieser Bestimmung durch die Versammlung des Madrider Verbands erfolgte in dem Verständnis, dass die Vertragsparteien nicht verpflichtet sind, in der Mitteilung das Datum anzugeben, an dem sie die Regeln 17 Absatz 2 Ziffer v und vii sowie 18 Absatz 1 Buchstabe e, wie sie am 1. November 2023 in Kraft getreten sind, anwenden werden.
-[^55]: Eingefügt durch die am 1. Nov. 2023 in Kraft getretenen Änd. (AS 2023 806).
-[^56]: Bereinigt gemäss der am 1. Nov. 2021 in Kraft getretenen Änd. (AS 2021 624) und der am 1. Febr. 2023 in Kraft getretenen Änd. (AS 2023 68).
-[^57]: * Für internationale Gesuche, die von Hinterlegern eingereicht werden, deren Ursprungsland zu denen am wenigsten entwickelten Ländern gemäss Liste der Vereinten Nationen gehört, ist nur 10 Prozent der vorgeschriebenen Grundgebühr zu zahlen (gerundet auf die nächste ganze Zahl). Somit beträgt die Grundgebühr 65 Schweizer Franken, wenn keine der Abbildungen der Marke in Farbe ist, bzw. auf 90 Schweizer Franken, wenn eine der Abbildungen der Marke in Farbe ist.
-[^58]: Bereinigt gemäss der am 1. Febr. 2021 in Kraft getretenen Änd. (AS 2021 172).
+[^45]: Fassung gemäss der am 1. Nov. 2024 in Kraft getretenen Änd. (AS 2023 806).
+[^46]: Fassung gemäss der am 1. Nov. 2021 in Kraft getretenen Änd. (AS 2021 624).
+[^47]: Fassung gemäss der am 1. Febr. 2021 in Kraft getretenen Änd. (AS 2021 92).
+[^48]: Fassung gemäss der am 1. Febr. 2021 in Kraft getretenen Änd. (AS 2021 92).
+[^49]: Fassung gemäss der am 1. Nov. 2022 in Kraft getretenen Änd. (AS 2023 67).
+[^50]: Fassung gemäss der am 1. Nov. 2024 in Kraft getretenen Änd. (AS 2023 806).
+[^51]: Fassung gemäss der am 1. Febr. 2023 in Kraft getretenen Änd. (AS 2023 68).
+[^52]: Aufgehoben durch die am 1. Febr. 2023 in Kraft getretene Änd. (AS 2023 68).
+[^53]: Fassung gemäss der am 1. Nov. 2023 in Kraft getretenen Änd. (AS 2023 806).
+[^54]: Fassung gemäss der am 1. Febr. 2021 in Kraft getretenen Änd. (AS 2021 92).
+[^55]: Fassung gemäss der am 1. Nov. 2021 in Kraft getretenen Änd. (AS 2021 624).
+[^56]: Eingefügt gemäss der am 1. Nov. 2021 in Kraft getretenen Änd. (AS 2023 66).
+[^57]: Die Annahme dieser Bestimmung durch die Versammlung des Madrider Verbands erfolgte in dem Verständnis, dass die Vertragsparteien nicht verpflichtet sind, in der Mitteilung das Datum anzugeben, an dem sie die Regeln 17 Absatz 2 Ziffer v und vii sowie 18 Absatz 1 Buchstabe e, wie sie am 1. November 2023 in Kraft getreten sind, anwenden werden.
+[^58]: Eingefügt durch die am 1. Nov. 2023 in Kraft getretenen Änd. (AS 2023 806).
+[^59]: Bereinigt gemäss der am 1. Nov. 2021 in Kraft getretenen Änd. (AS 2021 624) und der am 1. Febr. 2023 in Kraft getretenen Änd. (AS 2023 68).
+[^60]: * Für internationale Gesuche, die von Hinterlegern eingereicht werden, deren Ursprungsland zu denen am wenigsten entwickelten Ländern gemäss Liste der Vereinten Nationen gehört, ist nur 10 Prozent der vorgeschriebenen Grundgebühr zu zahlen (gerundet auf die nächste ganze Zahl). Somit beträgt die Grundgebühr 65 Schweizer Franken, wenn keine der Abbildungen der Marke in Farbe ist, bzw. auf 90 Schweizer Franken, wenn eine der Abbildungen der Marke in Farbe ist.
+[^61]: Bereinigt gemäss der am 1. Febr. 2021 in Kraft getretenen Änd. (AS 2021 172).
