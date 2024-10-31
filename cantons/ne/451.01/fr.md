@@ -1,222 +1,247 @@
 ---
 jurisdiction: "NE"
 number: "451.01"
-title: "Loi sur l'encouragement des activités culturelles"
+title: "Loi sur l’encouragement des activités culturelles et artistiques"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/225951/fr"
+version: "2024-11-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/451.01.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10214"
-format: "pdf"
+format: "portal-html"
 ---
 
-451.01
-25
-juin
-1991
+3 septembre 2024
 
-Loi
-sur l'encouragement des activités culturelles
+Loi<br>sur l’encouragement des activités culturelles et artistiques (LEAC)
 
-Etat au
-1er janvier 2017
+[^1]
+
+État au<br>1<sup>er</sup> novembre 2024
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-sur la proposition du Conseil d'Etat, du 11 décembre 1989, et d'une
-commission spéciale,
-décrète:
 
-Principe
+vu l’article 5, alinéa 1, lettre *n*, de la Constitution de la République et Canton de Neuchâtel (Cst. NE), du 24 septembre 2000[^2] ;
 
-Article premier 1L'Etat de Neuchâtel encourage les activités culturelles et
-artistiques et en favorise le développement dans le canton.
-2
+vu le rapport du Conseil d’État, du 19 février 2024 ;
 
-Il veille à ce que ces activités renforcent le pouvoir d'attraction du canton.
+décrète :
 
-3
+# CHAPITRE premier Dispositions générales
 
-L'Etat favorise la promotion des activités culturelles neuchâteloises à
-l'extérieur du canton.
-4
+## Section°1 : Buts et champ d’application de la loi
 
-Il soutient à cet effet les efforts des communes, des personnes et des
-institutions privées ou semi-publiques.
-Liberté de création Art. 2 Dans l'accomplissement des tâches qui lui incombent, l'Etat respecte la
-et d'expression
-liberté et l'indépendance de la création et de l'expression.
-Champ
-d'application
+###### Article premier Buts
 
-Art. 3 L'encouragement des activités culturelles et artistiques par l'Etat
-s'étend notamment aux domaines suivants:
-a) la sauvegarde et la protection des biens culturels traditionnels (découvertes
-archéologiques, monuments artistiques et historiques, collections des
-musées, bibliothèques et archives);
-b) la création et la recherche dans les différents secteurs de l'activité culturelle
-et artistique (littérature, beaux-arts, musique, danse, théâtre, centre
-culturels, cinéma, photographie, arts populaires);
-c) les échanges, la diffusion et la communication des valeurs culturelles;
-d) l'information faite auprès des écoles en faveur des diverses institutions et
-manifestations culturelles du canton.
+<sup>1</sup> La présente loi a pour but d’encourager et de soutenir la vie culturelle et la création artistique.
 
-Prestations
-financières
+<sup>2</sup> Elle a pour but de favoriser l’accès et le développement de la vie culturelle et de la création artistique en tenant compte de leur diversité.
 
-Art. 4 1L'Etat contribue financièrement à l'encouragement des activités
-culturelles et artistiques dans le canton:
-a) par l'octroi de subventions, uniques ou renouvelables;
-b) par des garanties de déficit.
-2
+<sup>3</sup> Elle a également pour but de favoriser l’accès aux œuvres artistiques et la participation à la culture.
 
-Ces mesures sont en principe subordonnées à des prestations appropriées
-des communes, des personnes et des institutions privées. Il est tenu compte
-de l'importance de l'activité culturelle considérée.
+###### Art. 2 Champ d’application
 
-RLN XVI 175
+<sup>1</sup> La présente loi s’étend notamment aux domaines suivants : accès aux savoirs, arts de la scène et du spectacle vivant, arts numériques, arts visuels, cinéma, littérature, musique, ainsi qu’à la création interdisciplinaire.
 
-1
+<sup>2</sup> La sauvegarde du patrimoine culturel est réglée par la loi sur la sauvegarde du patrimoine culturel (LSPC), du 4 septembre 2018[^3].
 
-451.01
-3
+*Section°2 : Principes généraux*
 
-L'Etat soutient, par l'octroi de prêts à intérêt réduit, la construction et la
-rénovation majeure d'équipements culturels d'importance régionale, dont il a
-admis le principe.
-Encouragement du Art. 5 L'Etat s'appuie sur la législation fiscale en vigueur pour encourager le
-mécénat privé
-mécénat privé.
+| Principes |
+|---|
 
-Art. 6 à 6b1)
-Autres tâches de
-l'Etat
+###### Art. 3
 
-Art. 7 Dans la mesure où l'intérêt public le justifie, l'Etat peut en outre:
-a) créer des institutions publiques pour développer la vie culturelle dans le
-canton;
-b) prendre des tâches culturelles à sa charge.
+<sup>1</sup> L’initiative en matière culturelle appartient en priorité aux individus et aux organismes privés ou publics.
 
-Coordination
+<sup>2</sup> Les collectivités publiques respectent la liberté et l’indépendance de la création artistique.
 
-Art. 8 1L'Etat veille à une coordination judicieuse des efforts culturels et des
-moyens mis en oeuvre, en tenant compte de la diversité des régions, des
-vocations particulières et de la variété des formes d'expression artistique.
-2
+<sup>3</sup> Elles veillent à encourager les principes d’une durabilité environnementale, sociale et économique.
 
-Afin de stimuler l'expression culturelle, l'Etat incite au besoin les communes à
-grouper leurs efforts sur un plan régional.
-Décoration
-artistique des
-bâtiments
+<sup>4</sup> La présente loi ne donne aucun droit à l’obtention de subventions.
 
-Art. 9 Des moyens appropriés sont mis à disposition pour la décoration
-artistique des bâtiments et des équipements nouveaux ou rénovés de l'Etat.
+###### Art. 4 Objectifs poursuivis
 
-Organes
+L’encouragement de la culture par les collectivités publiques a en particulier pour objectifs de :
 
-Art. 10 Le Conseil d'Etat assure l'exécution de la présente loi. Il agit en
-collaboration avec les services et institutions de l'Etat chargés d'activités
-culturelles et artistiques.
+- a) inscrire les activités culturelles dans les principes de durabilité relevés à l’article 3, alinéa 3 ;
+- b) soutenir la diversité des champs artistiques et des expressions culturelles sur l’ensemble du territoire cantonal ;
+- c) promouvoir des conditions de travail appropriées pour les actrices et acteurs culturels ;
+- d) assurer un accès à la culture en tenant compte de la diversité des individus ;
+- e) de permettre l’émergence et le développement de nouvelles formes d’activités culturelles.
 
-Commissions de la Art. 11 1Une commission cantonale consultative de la culture est nommée au
-culture
-début de chaque période administrative par le Conseil d'Etat qui en détermine
+# CHAPITRE 2 Concertation et coordination
 
-la composition et l'organisation.
-2
+###### Art. 5 Concertation et coordination entre l’État et les communes
 
-Cette commission assiste les organes de l'Etat dans tout ce qui se rapporte à
-la culture et à l'encouragement des activités culturelles et artistiques. Elle est
-consultée en matière de politique culturelle et donne son préavis sur les projets
-de lois et de règlements. Elle propose les mesures qui lui paraissent
-nécessaires.
-3
+<sup>1</sup> L’encouragement des activités culturelles et de la création artistique relève conjointement de l’État et des communes.
 
-La commission peut faire des propositions de répartition budgétaire dans le
-domaine de l'encouragement à la création.
-4
+<sup>2</sup> L’État et les communes se concertent régulièrement dans la conception et dans la mise en œuvre de leurs soutiens, en tenant compte de la diversité des régions, de la variété des formes et des parcours artistiques.
 
-Selon les besoins, le Conseil d'Etat peut créer des sous-commissions.
+<sup>3</sup> L’État peut encourager les activités culturelles soutenues par les communes et, le cas échéant, inciter les communes à grouper leurs efforts sur le plan régional afin de stimuler l’activité culturelle et la production artistique.
 
-Droit aux
-prestations de
-l'Etat
+###### Art. 6 Coordination intercommunale
 
-Art. 12 La présente loi ne crée aucun droit aux prestations financières de
-l'Etat.
+Lors de la réalisation de projets d’importance régionale, les communes recherchent entre elles une étroite coopération.
 
-Demande
+###### Art. 7 Coordination intercantonale
 
-Art. 13 1La demande de subvention ou de garantie de déficit est adressée par
-écrit à l'autorité désignée par le Conseil d'Etat, accompagnée d'un budget et
-d'un plan de financement.
+<sup>1</sup> Lorsque cela est approprié, l’État collabore avec d’autres cantons.
 
-1)
+<sup>2</sup> Il participe à la mise en œuvre de dispositifs de soutien communs et harmonisés.
 
-2
+# CHAPITRE 3 Missions des communes
 
-Abrogés par L du 15 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
+###### Art. 8
 
-451.01
-2
+<sup>1</sup> En concertation avec l’État, les communes encouragent la création artistique et la vie culturelle, dans un esprit de proximité avec la population.
 
-Le requérant est tenu de fournir, sur demande, tous autres renseignements et
-pièces justificatives nécessaires.
-Conditions d'octroi
+<sup>2</sup> Elles peuvent favoriser la réalisation de projets culturels ponctuels ou inscrits dans la durée, d'importance régionale et suprarégionale.
 
-Art. 14 L'Etat peut subordonner l'octroi de ses prestations à des conditions ou
-à des obligations particulières.
+<sup>3</sup> Elles agissent de manière autonome et prennent les mesures d’organisation nécessaires.
 
-Financement
+# Chapitre 4 Missions de l’État
 
-Art. 15 Les subventions destinées à l'encouragement des activités culturelles
-et artistiques sont inscrites au budget annuel de l'Etat.
+## Section°1 : Principes
 
-Abrogation du droit Art. 16
-antérieur
+###### Art. 9 Missions
 
-Sont abrogés dès l'entrée en vigueur de la présente loi:
+<sup>1</sup> L’État se dote d’une politique culturelle. Dans ce cadre, il accomplit notamment les missions suivantes :
 
-a) le décret concernant l'alimentation du fonds pour l'encouragement des arts
-et des lettres, du 19 novembre 19452);
-b) le décret concernant l'octroi de subventions en faveur du développement de
-la culture théâtrale, du 11 décembre 19733);
-c) le décret concernant l'octroi de subventions pour favoriser le
-développement de la culture musicale et soutenir les conservatoires, du 9
-mars 19704);
-d) le décret concernant l'octroi de subventions à l'Université populaire
-neuchâteloise, du 23 novembre 19555);
-e) l'article 52 de la loi sur le cinéma, du 7 juin 19666).
-Référendum
+- a) soutenir la recherche et la création artistiques ;
+- b) favoriser la diffusion et la circulation des œuvres, notamment à l’extérieur du canton ;
+- c) favoriser l’accès à la culture en soutenant notamment la médiation culturelle et la participation culturelle ;
+- d) soutenir l’organisation de manifestations culturelles ;
+- e) soutenir les structures culturelles d’importance régionale ou suprarégionale en contribuant notamment à leur fonctionnement ;
+- f) contribuer à l’emploi des actrices et acteurs culturels ;
+- g) développer la coopération, la coordination et les échanges culturels, notamment supracantonaux et intercantonaux.
 
-Art. 17 La présente loi est soumise au vote du peuple.
+<sup>2</sup> L’État organise, une fois par législature, les Assises de la culture avec l’ensemble des actrices et acteurs culturels du canton.
 
-Promulgation
+###### Art. 10 Subventions
 
-Art. 18 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
-l'exécution de la présente loi.
-2
+<sup>1</sup> Pour accomplir ses missions, l’État accorde des subventions sous la forme d’aides financières au sens de la loi sur les subventions (LSub), du 1<sup>er</sup> février 1999[^4].
 
-Il édicte, au besoin, les règlements nécessaires.
+<sup>2</sup> L’État alloue des subventions ponctuelles par le biais de soutiens à des projets, de bourses, de prix, d’achats, de commandes, et par la mise à disposition d’ateliers d’artistes en Suisse et à l’étranger.
 
-3
+<sup>3</sup> Il alloue des subventions renouvelables en principe par le biais de contrats de prestations, reconductibles moyennant évaluation.
 
-Il fixe la date de son entrée en vigueur.
+<sup>4</sup> Les subventions peuvent être assorties de charges et de conditions qui tiennent notamment compte des pratiques et des recommandations dans le domaine concerné.
 
-Loi acceptée en votation populaire les 7 et 8 décembre 1991 par 7117 oui
-contre 5550 non.
-Loi promulguée par le Conseil d'Etat le 23 décembre 1991. L'entrée en vigueur
-est fixée avec effet au 1er janvier 1992.
+###### Art. 11 Principes d’octroi
 
-2)
-3)
-4)
-5)
-6)
+Dans le cadre de ses contributions, l’État :
 
-Non publié
-RLN V 509
-RLN XI 357
-RLN II 594
-RLN III 734; actuellement L du 28 janvier 2003 (RSN 933.40)
+- a) soutient en priorité les structures, actrices et acteurs culturels professionnels ;
+- b) tient compte de la pertinence et de l’intérêt, au niveau cantonal notamment, de l’activité culturelle ou de la création artistique considérée ;
+- c) veille à soutenir en priorité les structures, actrices et acteurs culturels ayant un lien de connexité particulier avec le Canton de Neuchâtel ;
+- d) veille à la représentation et à l’intégration des catégories de population sous-représentées dans la vie culturelle du canton ;
+- e) encourage l’égalité ainsi qu’une représentation équitable des genres ;
+- f) veille à encourager des projets artistiques et culturels auxquels la population a accès ;
+- g) contribue à promouvoir une offre culturelle dans toutes les régions du canton.
 
-3
+###### Art. 12 Intervention artistique
+
+<sup>1</sup> Les budgets des constructions et des rénovations des bâtiments de l’État comprennent un montant réservé pour une intervention artistique.
+
+<sup>2</sup> Le Conseil d’État fixe dans le règlement d’exécution le pourcentage du coût total à affecter à ce but. Celui-ci ne peut être inférieur à 0,5%.
+
+<sup>3</sup> Le montant maximum consacré à une intervention artistique s’élève à 400'000 francs, frais de concours et de jury inclus.
+
+###### Art. 13 Autres mesures
+
+L’État assure conseils et soutien aux actrices et acteurs culturels. À cet effet, il peut déléguer une partie de ces tâches à d’autres organisations publiques ou privées et favoriser la collaboration transversale des services de l’État dans le domaine culturel.
+
+## Section°2 : Procédure
+
+###### Art. 14 Demande
+
+<sup>1</sup> La demande de soutien financier doit être accompagnée des pièces justificatives et des renseignements nécessaires à son évaluation et à son traitement.
+
+<sup>2</sup> Elle comporte un budget ainsi qu’un plan de financement.
+
+###### Art. 15 Délai
+
+La demande de soutien financier doit parvenir au service en charge de la culture (ci-après : le service) dans les délais fixés par les dispositions d’application.
+
+# Chapitre 5 Organisation
+
+###### Art. 16 Conseil d’État
+
+Le Conseil d’État a les compétences suivantes :
+
+- a) il définit les grands axes de la politique culturelle ;
+- b) il conclut les contrats de prestations dont le montant revêt une importance significative ;
+- c) il conclut des conventions intercantonales ;
+- d) il nomme les membres de la commission consultative de la culture ;
+- e) il arrête les dispositions d’exécution nécessaires ;
+- f) il présente une fois par législature un rapport d’information au Grand Conseil présentant les axes de la politique culturelle, le cadre budgétaire, ainsi que des indicateurs permettant notamment d’évaluer l’évolution de l’accessibilité à la culture.
+
+###### Art. 17 Département
+
+<sup>1</sup> Le département en charge de la culture (ci-après : le département) met en œuvre la politique culturelle et exécute toutes les tâches non dévolues au Conseil d’État.
+
+<sup>2</sup> Il est notamment chargé de :
+
+- a) octroyer, renouveler et révoquer les subventions sous réserve de celles visées par l’article 16, lettre *b* ;
+- b) nommer les membres des commissions thématiques.
+
+<sup>3</sup> Il peut déléguer tout ou partie de ses compétences au service.
+
+###### Art. 18 Service
+
+<sup>1</sup> Le service est l’organe d’exécution du département.
+
+<sup>2</sup> Il est notamment chargé de :
+
+- a) mettre en œuvre la politique culturelle du Conseil d’État ;
+- b) traiter au sein de l’État, en collaboration avec les autres services concernés et les représentant-e-s des communes, l’ensemble des questions qui relèvent de l’encouragement des activités culturelles et artistiques, ainsi que de l’accès à la culture ;
+- c) organiser le travail des commissions et jurys.
+
+<sup>3</sup> Pour l’exécution de ses tâches, le service peut s’appuyer sur l’expertise des commissions thématiques.
+
+###### Art. 19 Commission consultative de la culture
+
+<sup>1</sup> Une commission consultative de la culture est nommée au début de chaque législature par le Conseil d’État, qui en détermine la composition et l’organisation.
+
+<sup>2</sup> Les membres de la commission consultative de la culture sont nommés pour la durée d’une législature, leur mandat est en principe renouvelable une fois.
+
+<sup>3</sup> Elle assiste notamment les organes de l’État dans tout ce qui se rapporte à l’encouragement des activités culturelles et à la création artistique.
+
+<sup>4</sup> Elle est consultée en matière de politique culturelle et donne son préavis sur les projets de lois et de règlements relatifs à la culture.
+
+<sup>5</sup> Elle participe au suivi et à l’évaluation des contrats de prestations.
+
+<sup>6</sup> Elle préavise notamment l’attribution des résidences artistiques.
+
+###### Art. 20 Commissions thématiques
+
+<sup>1</sup> Le département instaure au besoin des commissions thématiques et, sur proposition du service, en désigne les membres.
+
+<sup>2</sup> Il précise par voie de règlement la composition, l’organisation, les règles de récusation et les procédures suivies par les commissions thématiques.
+
+<sup>3</sup> Les commissions thématiques peuvent proposer des soutiens financiers dans les domaines qui relèvent de leur compétence.
+
+# CHAPITRE 6 Dispositions finales
+
+###### Art. 21 Abrogation du droit en vigueur
+
+La loi sur l’encouragement des activités culturelles, du 25 juin 1991[^5], est abrogée.
+
+###### Art. 22 Référendum
+
+La présente loi est soumise au référendum facultatif.
+
+###### Art. 23 Entrée en vigueur
+
+<sup>1</sup> Le Conseil d’État fixe la date de l’entrée en vigueur de la présente loi.
+
+<sup>2</sup> Il pourvoit, s’il y a lieu, à sa promulgation et à son exécution.
+
+Loi promulguée par le Conseil d’État le 23 octobre 2024.
+
+L’entrée en vigueur est fixée au 1<sup>er</sup> novembre 2024.
+
+[^1]: FO 2024 No 37
+[^2]: RSN 101
+[^3]: RSN 461.30
+[^4]: RSN 601.8
+[^5]: RLN XVI 175
