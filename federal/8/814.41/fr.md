@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Ordonnance du 15 décembre 1986 sur la protection contre le bruit (OPB)"
 short: "OPB"
 lang: "fr"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20231101/fr/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20231101-fr-xml-4.xml"
+version: "2024-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20241101/fr/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20241101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la protection contre le bruit
 
 (OPB)
 
-du 15 décembre 1986 (État le 1<sup>er</sup> novembre 2023)
+du 15 décembre 1986 (État le 1<sup>er</sup> novembre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -1089,6 +1089,12 @@ ti = Ti/B
 - b. pour une audibilité faible des composantes impulsives 2;
 - c. pour une audibilité nette des composantes impulsives 4;
 - d. pour une audibilité forte des composantes impulsives 6.
+
+### 34 Pompes à chaleur air-eau
+
+<sup>1</sup> S’agissant des pompes à chaleur air-eau destinées majoritairement au chauffage de locaux ou d’eau potable, le niveau d’évaluation est déterminé par le niveau de puissance acoustique pour une température extérieure de 2 °C.
+
+<sup>2</sup> L’OFEV recommande des méthodes de mesure et de calcul appropriées et adaptées à l’état de la technique.
 
 Annexe 7
 

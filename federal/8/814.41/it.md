@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Ordinanza del 15 dicembre 1986 contro l'inquinamento fonico (OIF)"
 short: "OIF"
 lang: "it"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20231101/it/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20231101-it-xml-4.xml"
+version: "2024-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20241101/it/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20241101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>contro l’inquinamento fonico
 
 (OIF)
 
-del 15 dicembre 1986 (Stato 1° novembre 2023)
+del 15 dicembre 1986 (Stato 1° novembre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -48,7 +48,7 @@ Essa non regola:
 - a. la protezione contro il rumore prodotto sull’area di un’azienda nella misura in cui colpisce l’edificio aziendale e le abitazioni annesse all’interno di detta area;
 - b. la protezione contro gli infrasuoni e gli ultrasuoni.
 
-<sup>4</sup> ...[^2]
+<sup>4</sup> …[^2]
 
 ###### Art. 2 Definizioni
 
@@ -1093,6 +1093,12 @@ ti = Ti/B
 - b. 2, se la componente impulsiva è debolmente udibile;
 - c. 4, se la componente impulsiva è distintamente udibile;
 - d. 6, se la componente impulsiva è fortemente udibile.
+
+### 34 Pompe di calore aria-acqua
+
+<sup>1</sup> Per stabilire il livello di valutazione delle pompe di calore aria-acqua utilizzate prevalentemente per il riscaldamento di locali o di acqua potabile è determinante il livello di potenza sonora a una temperatura esterna di 2 °C.
+
+<sup>2</sup> Per le pompe di calore aria-acqua, l’UFAM raccomanda metodi di misurazione e di calcolo adeguati in base allo stato della tecnica.
 
 Allegato 7
 
