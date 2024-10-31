@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.052"
 title: "Verordnung über die Zentrale Personenverwaltung"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/246775/de"
+version: "2024-11-01"
+source: "https://www.lexfind.ch/tolv/253869/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33371"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Zentrale Personenverwaltung (ZPV V)
-vom 20.01.2021 (Stand 01.03.2021)
+vom 20.01.2021 (Stand 01.11.2024)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 215 des Steuergesetzes vom 21. Mai 2000 (StG)1) und die
@@ -24,19 +24,16 @@ auf Antrag der Finanzdirektion,
 beschliesst:
 
 1 Allgemeine Bestimmungen
-Art. 1
-Gegenstand
+Art. 1 Gegenstand
 1
 Diese Verordnung regelt den Bestand und Betrieb der Zentralen Personenverwaltung (ZPV).
-Art. 2
-Geltungsbereich
+Art. 2 Geltungsbereich
 1
 Diese Verordnung gilt für die Behörden nach Artikel 2 Absatz 6 des Datenschutzgesetzes vom 19. Februar 1986 (KDSG)3).
 2
 
 Diese Behörden sind entweder Lieferantinnen und Lieferanten oder Bezügerinnen und Bezüger von Personendaten der ZPV.
-Art. 3
-Begriffe
+Art. 3 Begriffe
 1
 In dieser Verordnung bedeuten
 a
@@ -61,8 +58,7 @@ BSG 152.04
 
 2
 
-Art. 4
-Zweck
+Art. 4 Zweck
 1
 Die ZPV ist eine zentrale Personendatensammlung im Sinne von Artikel 4 Absatz 1 Buchstabe b PDSG.
 2
@@ -73,15 +69,13 @@ kantonalen und kommunalen Behörden nach Anhang 2 im Abruf- oder Meldeverfahren.
 
 Zulässig ist auch eine Bearbeitung und Bekanntgabe von Personendaten für
 Forschung, Praxisbildung, Statistik oder Planung nach Artikel 15 KDSG.
-Art. 5
-Betrieb und Verantwortung
+Art. 5 Betrieb und Verantwortung
 1
 Die Steuerverwaltung betreibt die ZPV und trägt damit die Verantwortung
 nach den Artikeln 13 ff. PDSG.
 
 2 Inhalte
-Art. 6
-Erfasste Personen
+Art. 6 Erfasste Personen
 1
 Die ZPV beinhaltet Daten der natürlichen und juristischen Personen sowie ihrer Vertretungen, die
 a
@@ -95,8 +89,7 @@ kantonalen Behörden erfasst worden sind, sofern die besondere Gesetzgebung kein
 infolge einer Steuerbeziehung zum Kanton erfasst worden sind,
 infolge eines Grundbucheintrags im Kanton erfasst worden sind.
 
-Art. 7
-ZPV-Nummer
+Art. 7 ZPV-Nummer
 1
 Jeder erfassten Person wird eine ZPV-Nummer zugeordnet, um sie zu identifizieren (Personenidentifikator).
 2
@@ -106,8 +99,7 @@ Eine frei gewordene ZPV-Nummer darf nicht einer anderen Person zugeordnet werden
 
 Der Aufbau der ZPV-Nummer erlaubt keine Rückschlüsse auf Personen.
 
-Art. 8
-Personengemeinschaften und Einzelunternehmungen
+Art. 8 Personengemeinschaften und Einzelunternehmungen
 1
 Mit einer eigenen ZPV-Nummer werden identifiziert:
 a
@@ -121,8 +113,7 @@ Einzelunternehmungen.
 
 152.052
 
-Art. 9
-Personendaten und Profile
+Art. 9 Personendaten und Profile
 1
 Anhang 1 bezeichnet die in der ZPV geführten Personenmerkmale und weist
 diese bestimmten Profilen (Basisprofil, Standardprofile) zu.
@@ -138,15 +129,13 @@ enthalten.
 
 In der ZPV wird die Versichertennummer nach dem Bundesgesetz vom 20.
 Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG) 4) geführt.
-Art. 10
-Berechtigte Behörden
+Art. 10 Berechtigte Behörden
 1
 Anhang 2 bestimmt, welche Behörden und Systeme Zugriff auf die ZPV haben und welche Profile ihnen offenstehen.
 2
 
 Das Basisprofil (Profil Nr. 0) steht allen Behörden nach Anhang 2 zur Verfügung, die weiteren Profile (Standardprofile) nur, soweit dies für die Erfüllung ihrer Aufgaben notwendig ist.
-Art. 11
-Berechtigungen und Mutationen
+Art. 11 Berechtigungen und Mutationen
 1
 Die Direktionen, die Staatskanzlei und die Justiz legen in einer Direktionsverordnung bzw. einem Reglement fest,
 a
@@ -172,8 +161,7 @@ SR 831.10
 Die Steuerbehörden der Gemeinden stellen Anträge zur Eröffnung, Änderung
 oder Aufhebung von Benutzerkonten durch die Leiterinnen und Leiter der Steuerbehörde, die Finanzverwalterin oder den Finanzverwalter oder die Gemeindeschreiberin oder den Gemeindeschreiber, wobei die Berechtigungen den
 Leiterinnen und Leitern sowie den Mitarbeiterinnen und Mitarbeitern der Steuerbehörde zustehen.
-Art. 12
-Örtlicher und zeitlicher Datenumfang
+Art. 12 Örtlicher und zeitlicher Datenumfang
 1
 Mit der ZPV können die Personendaten pro Einwohner- oder Kirchgemeinde,
 als Kombination verschiedener Einwohner- oder Kirchgemeinden oder über
@@ -182,8 +170,7 @@ das ganze Kantonsgebiet bereitgestellt werden.
 
 Die ZPV historisiert die Personendaten.
 
-Art. 13
-Besonders schützenswerte Personendaten
+Art. 13 Besonders schützenswerte Personendaten
 1
 In der ZPV werden die folgenden besonders schützenswerten Personendaten
 (Art. 3 KDSG) geführt:
@@ -196,8 +183,7 @@ der Personenidentifikator einer Vormundin oder eines Vormundes bei
 Minderjährigen unter Vormundschaft (Art. 327a bis 327c des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, ZGB)5),
 der Personenidentifikator einer Beiständin oder eines Beistandes bei Volljährigen mit umfassender Beistandschaft (Artikel 398 ZGB).
 
-Art. 14
-Funktionalitäten
+Art. 14 Funktionalitäten
 1
 Die ZPV umfasst folgende Funktionalitäten, die ein Profiling ermöglichen oder
 die in anderer Form besonders schützenswerte Personendaten erzeugen können:
@@ -219,17 +205,14 @@ SR 210
 
 152.052
 
-Art. 15
-
-Bearbeitung von besonders schützenswerten Personendaten und
+Art. 15 Bearbeitung von besonders schützenswerten Personendaten und
 Einsatz von Funktionalitäten
 1
 Die Bearbeitung von besonders schützenswerten Personendaten und der
 Einsatz der Funktionalitäten sind zulässig, soweit es die Erfüllung der gesetzlichen Aufgaben zwingend erfordert.
 
 3 Organisation
-Art. 16
-Informationssicherheit und Datenschutz
+Art. 16 Informationssicherheit und Datenschutz
 1
 Die Steuerverwaltung
 a
@@ -243,8 +226,7 @@ legt die Anforderungen für die Bearbeitung von Daten fest,
 ist verantwortlich für die Datenvernichtung.
 2
 Sie kann den technischen Betrieb der ZPV Dritten übertragen.
-Art. 17
-Technische und organisatorische Massnahmen
+Art. 17 Technische und organisatorische Massnahmen
 1
 Die Steuerverwaltung stellt durch technische und organisatorische Massnahmen sicher, dass nur berechtigte Stellen und Personen Zugriff erhalten und
 kann hierzu fachtechnische verwaltungsinterne Weisungen erlassen, in denen
@@ -272,8 +254,7 @@ ZPV zugreifen können.
 
 6
 
-Art. 18
-Berechtigungsverwaltung
+Art. 18 Berechtigungsverwaltung
 1
 Die Steuerverwaltung richtet Benutzerkonten mit individuellen Berechtigungen
 ein.
@@ -286,8 +267,7 @@ Für Systeme, die Personendaten mit der ZPV austauschen, können unpersönliche 
 4
 
 Die Benutzerkonten sind im Rahmen der Berechtigungen der jeweiligen Behörde mit Zugriffsmöglichkeiten in der Form von Detailprofilen verbunden.
-Art. 19
-Datenbekanntgabe nach KDSG
+Art. 19 Datenbekanntgabe nach KDSG
 1
 Die Steuerverwaltung kann einzelfallweise im Rahmen der Amtshilfe nach Artikel 10 und für Forschung, Praxisbildung, Statistik oder Planung nach Artikel
 15 KDSG Personendaten aus der ZPV bekannt geben.
@@ -295,8 +275,7 @@ Die Steuerverwaltung kann einzelfallweise im Rahmen der Amtshilfe nach Artikel 1
 
 Die Datenbekanntgabe nach Artikel 15 KDSG ist nur gestattet, wenn die Datenempfängerinnen und Datenempfänger in einer Verfügung ausreichend zur
 Informationssicherheit und zum Datenschutz verpflichtet werden.
-Art. 20
-Datenlieferung
+Art. 20 Datenlieferung
 1
 Die Nutzung der ZPV erfolgt
 a
@@ -306,8 +285,7 @@ b
 interaktiv über das WAN mit einer von der Steuerverwaltung zur Verfügung gestellten Software.
 2
 Die Nutzung der ZPV ist grundsätzlich kostenlos, wobei die Steuerverwaltung den Aufwand für besondere Dienstleistungen in Rechnung stellen kann.
-Art. 21
-Datenabgleich mit GERES
+Art. 21 Datenabgleich mit GERES
 1
 Die Steuerverwaltung gleicht die Daten der ZPV mit den auf der GERESPlattform gespeicherten Daten ab.
 2
@@ -322,8 +300,7 @@ Die Datenübermittlung erfolgt über Sedex.
 
 152.052
 
-Art. 22
-Datenvernichtung
+Art. 22 Datenvernichtung
 1
 Die Steuerverwaltung prüft mindestens alle fünf Jahre, ob für eine Person, deren Daten in der ZPV, nicht aber aktiv auf der GERES-Plattform geführt werden, weiterhin Gründe für eine Datenführung nach Artikel 6 Absatz 1 Buchstabe b, c oder d bestehen.
 2
@@ -337,13 +314,11 @@ auf Gesuch hin zu vernichten, wenn Daten nach Absatz 1 seit zehn
 Jahren nicht mehr benötigt werden.
 
 4 Übergangs- und Schlussbestimmungen
-Art. 23
-Direktionsverordnungen und Reglemente
+Art. 23 Direktionsverordnungen und Reglemente
 1
 Die Direktionsverordnungen und Reglemente nach Artikel 11 Absatz 1 sind
 innert einem Jahr nach Inkrafttreten dieser Verordnung zu erlassen.
-Art. 24
-Inkrafttreten
+Art. 24 Inkrafttreten
 1
 Diese Verordnung tritt am 1. März 2021 in Kraft.
 
@@ -360,18 +335,24 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 20.01.2021
+18.09.2024
 
 Inkrafttreten
 01.03.2021
+01.11.2024
 
 Element
 Erlass
+Anhang 2
 
 Änderung
 Erstfassung
+Name und Inhalt
+geändert
 
 BAG-Fundstelle
 21-007
+24-045
 
 9
 
@@ -380,18 +361,24 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Anhang 2
 
 Beschluss
 20.01.2021
+18.09.2024
 
 Inkrafttreten
 01.03.2021
+01.11.2024
 
 Änderung
 Erstfassung
+Name und Inhalt
+geändert
 
 BAG-Fundstelle
 21-007
+24-045
 
 1
 
@@ -1832,7 +1819,7 @@ Mutation von Daten zu Vormundschaften und umfassenden Beistandschaften
 152.052-A2
 
 Anhang 2 zu Artikel 10
-(Stand 01.03.2021)
+(Stand 01.11.2024)
 
 Berechtigte Behörden
 
@@ -1858,14 +1845,7 @@ Personalinformationssystem
 
 2
 
-Bau- und Verkehrsdirektion:
-
-2.1
-
-Grundstücksdatensysteme der
-Kantonsverwaltung, namentlich
-die Anwendungen der amtlichen
-Vermessung*
+…
 
 3
 
@@ -1876,6 +1856,9 @@ System des Amtes für Sozialversicherungen zum Vollzug des
 Bundesgesetzes vom 18. März
 1994 über die Krankenversicherung (KVG)1 und für den Vollzug
 der Prämienverbilligung*
+Die Anwendungen der Betreibungs- und Konkursämter*
+Grundbuchämter des Kantons
+Bern*
 
 Profil
 0
@@ -1884,6 +1867,9 @@ Profil
 
 3.1
 3.2
+
+3.3
+3.4
 
 1
 
@@ -1934,21 +1920,23 @@ L
 L
 
 L
+L
 
 7
 
 8
 
+M
+
 9
 
 2
+3.5
+3.6
 
 152.052-A2
-
-3.4
-
-die Anwendungen der Betreibungs- und Konkursämter*
-das elektronische Grundbuch*
+GrundstückdatenInformationssysteme*
+Personen mit Eintrag im Notariatsregister des Kantons Bern***
 
 4
 
@@ -1958,7 +1946,7 @@ Sicherheitsdirektion:
 
 Strassenverkehrs- und Schifffahrtsamt*
 
-5.0
+5
 
 Justiz:
 
@@ -1969,8 +1957,6 @@ Kantons Bern**
 Verwaltungsgericht des Kantons
 Bern**
 Busseninkasso der Justizbehörden*
-
-3.3
 
 5.2
 5.3
@@ -1990,7 +1976,7 @@ L
 L
 L
 
-M
+L
 
 L
 
@@ -2029,8 +2015,11 @@ M
 *
 
 Die zustehenden Profile enthalten keine Angaben zur Konfession (Anhang 1, Ziff. 1.2.14) und
-keine Kontaktangaben bei Beistandschaft oder Vormundschaft (Anhang 1, Ziff. 4.2 und 4.3).
-** Die zustehenden Profile enthalten keine Kontaktangaben bei Beistandschaft oder Vormundschaft (Anhang 1, Ziff. 4.2 und 4.3).
+keine Kontaktangaben bei Vormundschaft oder Beistandschaft (Anhang 1, Ziff. 4.2 und 4.3).
+** Die zustehenden Profile enthalten keine Kontaktangaben bei Vormundschaft oder Beistandschaft (Anhang 1, Ziff. 4.2 und 4.3).
+*** Die zustehenden Profile enthalten keine Angaben zur Konfession (Anhang 1, Ziff. 1.2.14), keine
+Angaben zu den Kontodaten für natürliche und juristische Personen, Körperschaften und Personengemeinschaften (Anhang 1, Ziff. 3) und keine Kontaktangaben bei Vormundschaft oder
+Beistandschaft (Anhang 1, Ziff. 4.2 und 4.3).
 Legende: M: Zuordnung des entsprechenden Profils gemäss Anhang 1, das Lese- und Schreibberechtigungen enthält.
 L: Zuordnung des entsprechenden Profils gemäss Anhang 1, das nur Leseberechtigungen enthält.
 Profile:
