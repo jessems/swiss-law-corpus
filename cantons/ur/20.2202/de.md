@@ -1,477 +1,316 @@
 ---
 jurisdiction: "UR"
 number: "20.2202"
-title: "VERORDNUNG zum Bundesgesetz über die Krankenversicherung"
+title: "Verordnung zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/247523/de"
+version: "2024-11-01"
+source: "https://www.lexfind.ch/tolv/256707/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17894"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-20.2202
-VERORDNUNG
-zum Bundesgesetz über die Krankenversicherung
-(vom 15. November 19951; Stand am 1. Juli 2023)
+Verordnung zum Bundesgesetz über die Krankenversicherung
+
+Vom 15. November 1995 (Stand 1. November 2024)
 
 Der Landrat des Kantons Uri,
-gestützt auf das Bundesgesetz über die Krankenversicherung (KVG) 2 und
-auf Artikel 90 Absatz 2 der Kantonsverfassung3,
+
+gestützt auf das Bundesgesetz über die Krankenversicherung (KVG, SR 832.10) und auf Artikel 90 Absatz 2 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-1. Abschnitt:
-
-Zuständigkeit
-
-Artikel 1
-
-Vollzugsorgane
-
-Vollzugsorgane sind:
-a) der Regierungsrat;
-b) die zuständige Direktion4;
-c) die Einwohnergemeinden.
-Artikel 2
-
-Regierungsrat
-
-1 Der Regierungsrat hat:
-
-a) über die Mitwirkung des Kantons bei der Institution der Versicherer zur
-Förderung der Gesundheit und zur Verhütung von Krankheiten zu
-entscheiden (Art. 19 Abs. 2 KVG);
-b) eine bedarfsgerechte Spitalversorgung zu planen (Art. 39 Abs. 1 Bst. d
-KVG);
-c) die nach Leistungsaufträgen in Kategorien gegliederte Spitalliste des
-Kantons zu erstellen und nachzuführen (Art. 39 Abs. 1 Bst. e KVG);
-d) Vollzugsbestimmungen zur Prämienverbilligung zu erlassen (Art. 65
-KVG);
-e) Vollzugsbestimmungen über die Zulassung von Leistungserbringern zu
-erlassen, soweit das Bundesrecht auf das kantonale Recht verweist und
-AB vom 24. November 1995
-SR 832.10; AS 1995, Seite 1328
-RB 1.1101
-4
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-1
-2
-3
 
-1
+1 Zuständigkeit
 
-20.2202
-das Gesetz über das Gesundheitswesen keine entsprechenden Bestimmungen enthält (Art. 36 ff. KVG; Art. 38 ff. KVV);5
-ebis) die Höchstzahl für die Beschränkung der Ärztinnen und Ärzte festzulegen (Art. 55a KVG);6
-f) eine bedarfsgerechte Pflegeversorgung zu planen und die Pflegeheimliste des Kantons zu erstellen und nachzuführen (Art. 39 Abs. 1 Bst. e
-KVG);7
-g) jeweils für das Kalenderjahr den kantonalen Anteil am Spitaltarif im
-Rahmen des Bundesrechts festzusetzen; 8
-h) alle Aufgaben zu erfüllen, die die Bundesgesetzgebung über die
-Krankenversicherung der Kantonsregierung überträgt.9
-2 Der Regierungsrat übt die Aufsicht über den Vollzug der Prämienverbilli-
+###### Artikel 1 Vollzugsorgane
 
-gung und über die Vorschriften zur Nichtbezahlung von Prämien und
-Kostenbeteiligungen für die Krankenpflege-Grundversicherung aus. 10
-Artikel 3
+<sup>1</sup> Vollzugsorgane sind:
 
-Zuständige Direktion11
+- a) der Regierungsrat
+- b) die zuständige Direktion[^1]
+- c) die Einwohnergemeinden
+- d) \* die Sozialversicherungsstelle Uri
+- e) \* die Fachkommission der Sozialversicherungsstelle Uri
 
-1 Die zuständige Direktion12 vollzieht die Bundesgesetzgebung über die
+###### Artikel 2 Regierungsrat
 
-Krankenversicherung und diese Verordnung, soweit die Gesetzgebung
-nichts anderes bestimmt.
+<sup>1</sup> Der Regierungsrat hat:
 
-2 Sie informiert die Bevölkerung regelmässig über die Versicherungspflicht
+- a) über die Mitwirkung des Kantons bei der Institution der Versicherer zur Förderung der Gesundheit und zur Verhütung von Krankheiten zu entscheiden (Art. 19 Abs. 2 KVG)
+- b) eine bedarfsgerechte Spitalversorgung zu planen (Art. 39 Abs. 1 Bst. d KVG)
+- c) die nach Leistungsaufträgen in Kategorien gegliederte Spitalliste des Kantons zu erstellen und nachzuführen (Art. 39 Abs. 1 Bst. e KVG)
+- d) Vollzugsbestimmungen zur Prämienverbilligung zu erlassen (Art. 65 KVG)
+- e) \* Vollzugsbestimmungen über die Zulassung von Leistungserbringern zu erlassen, soweit das Bundesrecht auf das kantonale Recht verweist und das Gesetz über das Gesundheitswesen keine entsprechenden Bestimmungen enthält (Art. 36 ff. KVG; Art. 38 ff. KVV)
 
-und über die Prämienverbilligung (Art. 10 KVV).
-Artikel 4
+e<sup>bis</sup>) \* die Höchstzahl für die Beschränkung der Ärztinnen und Ärzte festzulegen (Art. 55a KVG)
 
-Einwohnergemeinden
+- f) eine bedarfsgerechte Pflegeversorgung zu planen und die Pflegeheimliste des Kantons zu erstellen und nachzuführen (Art. 39 Abs. 1 Bst. e KVG)
+- g) \* jeweils für das Kalenderjahr den kantonalen Anteil am Spitaltarif im Rahmen des Bundesrechts festzusetzen
+- h) \* alle Aufgaben zu erfüllen, die die Bundesgesetzgebung über die Krankenversicherung der Kantonsregierung überträgt
 
-1 Die Einwohnergemeinden vollziehen die Vorschriften über die Versiche-
+<sup>2</sup> Der Regierungsrat übt die Oberaufsicht über den Vollzug der Prämienverbilligung und über die Vorschriften zur Nichtbezahlung von Prämien und Kostenbeteiligungen für die Krankenpflege-Grundversicherung aus. \*
 
-rungspflicht (Art. 6 KVG).
+###### Artikel 3 Zuständige Direktion[^2]
 
-Fassung gemäss LRB vom 21. Juni 2023, in Kraft gesetzt auf den 1. Juli 2023 (AB vom
-30. Juni 2023).
-6
-Eingefügt durch LRB vom 21. Juni 2023, in Kraft gesetzt auf den 1. Juli 2023 (AB vom
-30. Juni 2023).
-7
-Fassung gemäss LRB vom 16. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011 (AB
-vom 2. Juli 2010).
-8
-Eingefügt durch LRB vom 16. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011 (AB
-vom 2. Juli 2010).
-9
-Eingefügt durch LRB vom 16. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011 (AB
-vom 2. Juli 2010).
-10
-Eingefügt durch LRB vom 4. Oktober 2017, in Kraft gesetzt auf den 1. Januar 2018 (AB
-vom 13. Oktober 2017).
-11
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-12
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-5
+<sup>1</sup> Die zuständige Direktion[^3] vollzieht die Bundesgesetzgebung über die Krankenversicherung und diese Verordnung, soweit die Gesetzgebung nichts anderes bestimmt.
 
-2
+<sup>2</sup> … \*
 
-20.2202
-2 Die Einwohnergemeinden vollziehen die Vorschriften über die Nichtbezah-
+###### Artikel 4 Einwohnergemeinden
 
-lung der Prämien und Kostenbeteiligungen unter Mitwirkung der kantonalen
-Stelle nach den Vorgaben des Bundesrechts.13
-3 Sie wirken beim Vollzug der Bestimmungen über die Prämienverbilligung
+<sup>1</sup> Die Einwohnergemeinden vollziehen die Vorschriften über die Versicherungspflicht (Art. 6 KVG).
 
-mit (Art. 65 KVG).14
-2. Abschnitt:
+<sup>2</sup> Die Einwohnergemeinden vollziehen die Vorschriften über die Nichtbezahlung der Prämien und Kostenbeteiligungen unter Mitwirkung der Durchführungsstelle nach Artikel 9b dieser Verordnung nach den Vorgaben des Bundesrechts. \*
 
-Obligatorische Krankenpflegeversicherung
-(Art. 3 ff. KVG)
+<sup>3</sup> Sie wirken beim Vollzug der Bestimmungen über die Prämienverbilligung mit (Art. 65 KVG). \*
 
-Artikel 5
+###### Artikel 4a \* Sozialversicherungsstelle Uri
 
-Kontrollstelle
+<sup>1</sup> Die Sozialversicherungsstelle Uri vollzieht die Vorschriften über die Prämienverbilligung für die Krankenpflege-Grundversicherung, soweit der Kanton dafür zuständig ist.
 
-1 Der Einwohnergemeinderat bezeichnet die Kontrollstelle für Krankenver-
+<sup>2</sup> Sie informiert die Bevölkerung regelmässig über die Versicherungspflicht und über die Prämienverbilligung (Art. 10 KVV).
 
-sicherung.
+<sup>3</sup> Sie ist zudem Durchführungsstelle nach Artikel 9b dieser Verordnung.
 
-2 Die Kontrollstelle sorgt dafür, dass die Versicherungspflicht eingehalten
+###### Artikel 4b \* Fachkommission der Sozialversicherungsstelle Uri
 
-wird.
+<sup>1</sup> Die Fachkommission der Sozialversicherungsstelle Uri überwacht den Vollzug der Versicherungspflicht und der Prämienverbilligung.
 
-Artikel 6
+###### Artikel 4c \* Verwaltungskosten
 
-Versicherungspflichtige Person
+<sup>1</sup> Der Kanton vergütet der Sozialversicherungsstelle Uri den sachlichen und personellen Aufwand für den Vollzug der Prämienverbilligung und für die Aufgaben der Durchführungsstelle nach Artikel 9b dieser Verordnung.
 
-1 Versicherungspflichtige Personen oder ihre gesetzlichen Vertreter haben
+<sup>2</sup> Der Regierungsrat schliesst mit der Sozialversicherungsstelle Uri eine Programmvereinbarung über den Vollzug der Prämienverbilligung ab. Darin werden deren Aufgaben und die Vergütung festgehalten. Die Entschädigung kann in Form von leistungsabhängigen Pauschalen erfolgen.
 
-der Kontrollstelle ihres Wohnortes jederzeit Auskunft zu geben, bei welchem
-Versicherer sie versichert sind. Im Zweifelsfall kann die Kontrollstelle den
-Versicherungsausweis verlangen.
-2 Jede Person, die neu in der Schweiz Wohnsitz nimmt, hat innert drei
+2 Obligatorische Krankenpflegeversicherung (Art. 3 ff. KVG)
 
-Monaten seit der Wohnsitznahme der Kontrollstelle eine Bestätigung ihres
-Versicherers einzureichen, dass sie für Krankenpflege versichert ist.
-Artikel 7
+###### Artikel 5 Kontrollstelle
 
-Versicherer
+<sup>1</sup> Der Einwohnergemeinderat bezeichnet die Kontrollstelle für Krankenversicherung.
 
-1 Die Versicherer erteilen der zuständigen Kontrollstelle jederzeit Auskunft,
+<sup>2</sup> Die Kontrollstelle sorgt dafür, dass die Versicherungspflicht eingehalten wird.
 
-welche Personen bei ihnen versichert sind.
+###### Artikel 6 Versicherungspflichtige Person
 
-2 Sie melden der zuständigen Kontrollstelle die Neugeborenen, die erstmals
+<sup>1</sup> Versicherungspflichtige Personen oder ihre gesetzlichen Vertreter haben der Kontrollstelle ihres Wohnortes jederzeit Auskunft zu geben, bei welchem Versicherer sie versichert sind. Im Zweifelsfall kann die Kontrollstelle den Versicherungsausweis verlangen.
 
-für Krankenpflege versichert werden.
+<sup>2</sup> Jede Person, die neu in der Schweiz Wohnsitz nimmt, hat innert drei Monaten seit der Wohnsitznahme der Kontrollstelle eine Bestätigung ihres Versicherers einzureichen, dass sie für Krankenpflege versichert ist.
 
-Fassung gemäss LRB vom 29. Februar 2012, in Kraft gesetzt auf den 1. Januar 2012
-(AB vom 9. März 2012).
-14
-Eingefügt durch LRB vom 29. Februar 2012, in Kraft gesetzt auf den 1. Januar 2012 (AB
-vom 9. März 2012).
-13
+###### Artikel 7 Versicherer
 
-3
+<sup>1</sup> Die Versicherer erteilen der zuständigen Kontrollstelle jederzeit Auskunft, welche Personen bei ihnen versichert sind.
 
-20.2202
-Artikel 8
+<sup>2</sup> Sie melden der zuständigen Kontrollstelle die Neugeborenen, die erstmals für Krankenpflege versichert werden.
 
-Zuweisung einer versicherungspflichtigen Person
+###### Artikel 8 Zuweisung einer versicherungspflichtigen Person
 
-1 Die Kontrollstelle für Krankenversicherung fordert eine versicherungs-
+<sup>1</sup> Die Kontrollstelle für Krankenversicherung fordert eine versicherungspflichtige Person, die keine Auskunft über ihre Versicherung erteilt oder nicht versichert ist, auf, sich unverzüglich versichern zu lassen.
 
-pflichtige Person, die keine Auskunft über ihre Versicherung erteilt oder
-nicht versichert ist, auf, sich unverzüglich versichern zu lassen.
+<sup>2</sup> Sie weist eine versicherungspflichtige Person, die nicht innert 14 Tagen dieser Aufforderung nachgekommen ist, einem Versicherer zur Aufnahme zu.
 
-2 Sie weist eine versicherungspflichtige Person, die nicht innert 14 Tagen
+###### Artikel 9 Rechtsmittel
 
-dieser Aufforderung nachgekommen ist, einem Versicherer zur Aufnahme
-zu.
-Artikel 9
+<sup>1</sup> Verfügungen der Kontrollstelle für Krankenversicherung können mit Verwaltungsbeschwerde bei der zuständigen Direktion[^4] angefochten werden. Deren Entscheid unterliegt direkt der Verwaltungsgerichtsbeschwerde an das Obergericht.
 
-Rechtsmittel
+2a Nichtbezahlung von Prämien und Kostenbeteiligungen(Art. 64a KVG) \*
 
-Verfügungen der Kontrollstelle für Krankenversicherung können mit Verwaltungsbeschwerde bei der zuständigen Direktion 15 angefochten werden.
-Deren Entscheid unterliegt direkt der Verwaltungsgerichtsbeschwerde an
-das Obergericht.
-2a. Abschnitt:16 Nichtbezahlung von Prämien und Kostenbeteiligungen(Art. 64a KVG)
-Artikel 9a
+###### Artikel 9a \* Revisionsstelle
 
-Revisionsstelle
+<sup>1</sup> Der Regierungsrat bezeichnet die Revisionsstelle nach Artikel 64a Absatz 3 KVG.
 
-Der Regierungsrat bezeichnet die Revisionsstelle nach Artikel 64a Absatz 3
-KVG.
-Artikel 9b
+###### Artikel 9b \* Durchführungsstelle
 
-Durchführungsstelle
+<sup>1</sup> Die Sozialversicherungsstelle Uri ist für die administrative Abwicklung und den Informationsfluss im Zusammenhang mit der Nichtbezahlung von Krankenversicherungsprämien zuständig (Durchführungsstelle).
 
-Der Regierungsrat bezeichnet im Einvernehmen mit den Gemeinden die
-kantonale Behörde, die für die administrative Abwicklung und den Informationsfluss im Zusammenhang mit der Nichtbezahlung von Krankenversicherungsprämien zuständig ist (Durchführungsstelle).
-Artikel 9c17
+###### Artikel 9c \* Meldeverfahren
 
-Meldeverfahren
+<sup>1</sup> Die Versicherer melden der kantonalen Durchführungsstelle die Schuldnerinnen und Schuldner, die sie wegen ausstehender Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung betreiben. Die kantonale Durchführungsstelle informiert die Wohnsitzgemeinde der Schuldnerin oder des Schuldners über die Meldung.
 
-1 Die Versicherer melden der kantonalen Durchführungsstelle die Schuldne-
+<sup>2</sup> Die Wohnsitzgemeinde hat nach Anhebung der Betreibung 60 Tage Zeit, zu entscheiden, welche Forderungen aus der obligatorischen Krankenpflegeversicherung sie übernimmt. Die Versicherer setzen die Betreibung während dieser Zeit nicht fort.
 
-rinnen und Schuldner, die sie wegen ausstehender Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung betreiben. Die
-kantonale Durchführungsstelle informiert die Wohnsitzgemeinde der Schuldnerin oder des Schuldners über die Meldung.
+<sup>3</sup> Die kantonale Durchführungsstelle informiert umgehend die Versicherer über die Rückmeldung der Wohnsitzgemeinde nach Absatz 2. Die Versicherer stoppen die Betreibung für die Forderungen, welche die Wohnsitzgemeinde übernimmt.
 
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-Eingefügt durch LRB vom 29. Februar 2012, in Kraft gesetzt auf den 1. Januar 2012 (AB
-vom 9. März 2012).
-17
-Fassung gemäss LRB vom 4. Oktober 2017, in Kraft gesetzt auf den 1. Januar 2018 (AB
-vom 13. Oktober 2017).
-15
-16
+<sup>4</sup> Der Datenaustausch zwischen der kantonalen Durchführungsstelle und den Versicherern sowie zwischen der kantonalen Durchführungsstelle und den Einwohnergemeinden erfolgt elektronisch und nach einem einheitlichen Standard.
 
-4
+###### Artikel 9d \* Kostentragung
 
-20.2202
-2 Die Wohnsitzgemeinde hat nach Anhebung der Betreibung 60 Tage Zeit,
+<sup>1</sup> Die Wohnsitzgemeinde der Schuldnerin oder des Schuldners übernimmt die Forderungen aus gestoppten Betreibungen (inklusive Betreibungskosten und Verzugszinsen) und die Forderungen nach Artikel 64a Absatz 4 KVG unter Verrechnung der Rückerstattungen nach Artikel 64a Absatz 5 KVG.
 
-zu entscheiden, welche Forderungen aus der obligatorischen Krankenpflegeversicherung sie übernimmt. Die Versicherer setzen die Betreibung
-während dieser Zeit nicht fort.
-3 Die kantonale Durchführungsstelle informiert umgehend die Versicherer
+<sup>2</sup> Die Versicherer stellen den betroffenen Wohnsitzgemeinden Rechnung für Forderungen aus gestoppten Betreibungen (inklusive Betreibungskosten und Verzugszinsen) nach Artikel 9c Absatz 3.
 
-über die Rückmeldung der Wohnsitzgemeinde nach Absatz 2. Die
-Versicherer stoppen die Betreibung für die Forderungen, welche die Wohnsitzgemeinde übernimmt.
-4 Der Datenaustausch zwischen der kantonalen Durchführungsstelle und
+<sup>3</sup> Die kantonale Durchführungsstelle vergütet den Versicherern jährlich die Forderungen der im Vorjahr ausgestellten Verlustscheine, die diese nach Abzug der Rückerstattungen und nach Massgabe des Bundesrechts vorlegen.
 
-den Versicherern sowie zwischen der kantonalen Durchführungsstelle und
-den Einwohnergemeinden erfolgt elektronisch und nach einem einheitlichen
-Standard.
-Artikel 9d18
+<sup>4</sup> Die kantonale Durchführungsstelle erstellt zuhanden jeder Wohnsitzgemeinde eine detaillierte Übersicht über die Forderungen und Rückerstattungen und stellt jährlich Rechnung zu den im Vorjahr ausgestellten Verlustscheinen.
 
-Kostentragung
+###### Artikel 9e \* Vollzugsbestimmungen
 
-1 Die Wohnsitzgemeinde der Schuldnerin oder des Schuldners übernimmt
+<sup>1</sup> Der Regierungsrat erlässt ein Reglement über die Nichtbezahlung von Prämien und Kostenbeteiligungen. Es enthält namentlich Bestimmungen über die technischen und organisatorischen Vorgaben für den Vollzug.
 
-die Forderungen aus gestoppten Betreibungen (inklusive Betreibungskosten
-und Verzugszinsen) und die Forderungen nach Artikel 64a Absatz 4 KVG
-unter Verrechnung der Rückerstattungen nach Artikel 64a Absatz 5 KVG.
-2 Die Versicherer stellen den betroffenen Wohnsitzgemeinden Rechnung für
+3 Prämienverbilligung (Art. 65 f. KVG)
 
-Forderungen aus gestoppten Betreibungen (inklusive Betreibungskosten
-und Verzugszinsen) nach Artikel 9c Absatz 3.
+###### Artikel 10 \*
 
-3 Die kantonale Durchführungsstelle vergütet den Versicherern jährlich die
+<sup>1</sup> Der Kanton gewährt den Versicherten in bescheidenen wirtschaftlichen Verhältnissen nach Massgabe der vom Landrat bewilligten Kredite Prämienverbilligungen.
 
-Forderungen der im Vorjahr ausgestellten Verlustscheine, die diese nach
-Abzug der Rückerstattungen und nach Massgabe des Bundesrechts
-vorlegen.
-4 Die kantonale Durchführungsstelle erstellt zuhanden jeder Wohnsitzge-
+###### Artikel 10a \* Abrufverfahren
 
-meinde eine detaillierte Übersicht über die Forderungen und Rückerstattungen und stellt jährlich Rechnung zu den im Vorjahr ausgestellten Verlustscheinen.
-Artikel 9e19
+<sup>1</sup> Das zuständige Amt[^5] hat den mit dem Vollzug der Prämienverbilligung betrauten Personen das Steuerregister durch ein Abrufverfahren zugänglich zu machen.
 
-Vollzugsbestimmungen
+<sup>2</sup> Die mit dem Vollzug der Prämienverbilligung betrauten Personen können in einem Abrufverfahren auf Steuerdaten greifen, soweit dies für den Vollzug der Prämienverbilligung nötig ist. Die Abfragen sind zu erfassen.
 
-Der Regierungsrat erlässt ein Reglement über die Nichtbezahlung von
-Prämien und Kostenbeteiligungen. Es enthält namentlich Bestimmungen
-über die technischen und organisatorischen Vorgaben für den Vollzug.
+<sup>3</sup> Personen, die mit der Prämienverbilligung betraut sind, unterstehen dem Steuergeheimnis.
 
-Fassung gemäss LRB vom 4. Oktober 2017, in Kraft gesetzt auf den 1. Januar 2018 (AB
-vom 13. Oktober 2017).
-19
-Eingefügt durch LRB vom 4. Oktober 2017, in Kraft gesetzt auf den 1. Januar 2018 (AB
-vom 13. Oktober 2017).
-18
+###### Artikel 11 Vollzugsbestimmungen
 
-5
+<sup>1</sup> Der Regierungsrat erlässt ein Reglement über die Prämienverbilligung (RB 20.2213). Dieses Reglement enthält namentlich Bestimmungen über die Anspruchsvoraussetzungen, die Bemessungsgrundlagen und das Verfahren.
 
-20.2202
-3. Abschnitt:
+###### Artikel 11a \*
 
-Prämienverbilligung (Art. 65 f. KVG)
+<sup>1</sup> Für Personen, die vom Versicherer betrieben werden, kann die zuständige Einwohnergemeinde das Gesuch um Prämienverbilligung stellvertretend einreichen.
 
-Artikel 1020
-Der Kanton gewährt den Versicherten in bescheidenen wirtschaftlichen
-Verhältnissen nach Massgabe der vom Landrat bewilligten Kredite Prämienverbilligungen.
-Artikel 10a21 Abrufverfahren
-1 Das zuständige Amt22 hat den mit dem Vollzug der Prämienverbilligung
+###### Artikel 11b \* Prämienverbilligungsfonds
 
-betrauten Personen das Steuerregister durch ein Abrufverfahren zugänglich
-zu machen.
-2 Die mit dem Vollzug der Prämienverbilligung betrauten Personen können
+<sup>1</sup> Die Prämienverbilligung wird finanziert durch die zweckgebundenen Mittel des Bunds und durch allgemeine Staatsmittel des Kantons nach Massgabe der vom Landrat bewilligten Kredite.
 
-in einem Abrufverfahren auf Steuerdaten greifen, soweit dies für den
-Vollzug der Prämienverbilligung nötig ist. Die Abfragen sind zu erfassen.
+<sup>2</sup> Der Kanton kann aus diesen Mitteln einen Prämienverbilligungsfonds äufnen, über den der Regierungsrat bestimmt.
 
-3 Personen, die mit der Prämienverbilligung betraut sind, unterstehen dem
+4 Verfahren und Rechtspflege
 
-Steuergeheimnis.
-Artikel 11
+###### Artikel 12 Schweigepflicht
 
-Vollzugsbestimmungen
+<sup>1</sup> Personen, die an der Durchführung, der Kontrolle oder der Beaufsichtigung der sozialen Krankenversicherung beteiligt sind, haben über ihre Wahrnehmungen gegenüber Dritten Schweigen zu bewahren.
 
-Der Regierungsrat erlässt ein Reglement über die Prämienverbilligung 23.
-Dieses Reglement enthält namentlich Bestimmungen über die Anspruchsvoraussetzungen, die Bemessungsgrundlagen und das Verfahren.
-Artikel 11a24
-Für Personen, die vom Versicherer betrieben werden, kann die zuständige
-Einwohnergemeinde das Gesuch um Prämienverbilligung stellvertretend
-einreichen.
+###### Artikel 12a \* Rechtspflege
 
-Fassung gemäss LRB vom 16. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011 (AB
-vom 2. Juli 2010).
-21
-Eingefügt durch LRB vom 18. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
-(AB vom 10. Januar
-22
-Amt für Steuern, siehe Organisationsreglement (RB 2.3322)
-23
-RB 20.2213
-24
-Eingefügt durch LRB vom 29. Februar 2012, in Kraft gesetzt auf den 1. Januar 2012 (AB
-vom 9. März 2012).
-20
+<sup>1</sup> Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345), soweit das Bundesrecht oder das kantonale Recht nichts anderes bestimmen.
 
-6
+<sup>2</sup> Gegen Verfügungen der Sozialversicherungsstelle Uri in Prämienverbilligungsangelegenheiten kann innert 30 Tagen seit Zustellung bei der Sozialversicherungsstelle Uri schriftlich und begründet Einsprache erhoben werden. Das Einspracheverfahren ist kostenlos. \*
 
-20.2202
-Artikel 11b25 Prämienverbilligungsfonds
-1 Die Prämienverbilligung wird finanziert durch die zweckgebundenen Mittel
+<sup>3</sup> Gegen Einspracheentscheide der Sozialversicherungsstelle Uri in Prämienverbilligungsangelegenheiten kann innert 30 Tagen seit Zustellung beim Obergericht Verwaltungsgerichtsbeschwerde erhoben werden. \*
 
-des Bunds und durch allgemeine Staatsmittel des Kantons nach Massgabe
-der vom Landrat bewilligten Kredite.
-1 Der Kanton kann aus diesen Mitteln einen Prämienverbilligungsfonds
+###### Artikel 13 Versicherungsgericht (Art. 86 KVG)
 
-äufnen, über den der Regierungsrat bestimmt.
-4. Abschnitt:
+<sup>1</sup> Das Obergericht ist das kantonale Versicherungsgericht nach dem Bundesgesetz über die Krankenversicherung (SR 832.10.
 
-Verfahren und Rechtspflege
+<sup>2</sup> Es entscheidet Streitigkeiten, die das Bundesgesetz über Krankenversicherung (SR 832.10) dem kantonalen Versicherungsgericht zuweist, und solche aus Zusatzversicherungen zur obligatorischen Krankenversicherung (Art. 47 Abs. 2 VAG, SR 961.01).
 
-Artikel 12
+###### Artikel 14 Schiedsgericht (Art. 89 KVG)
 
-Schweigepflicht
+<sup>1</sup> Das Versicherungsgericht erfüllt die Aufgaben, welche das Bundesgesetz über die Krankenversicherung (SR 832.10) dem Schiedsgericht überträgt (Art. 57 Abs. 3, 59 und 89 KVG).
 
-Personen, die an der Durchführung, der Kontrolle oder der Beaufsichtigung
-der sozialen Krankenversicherung beteiligt sind, haben über ihre Wahrnehmungen gegenüber Dritten Schweigen zu bewahren.
-Artikel 12a26 Rechtspflege
-Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege27, soweit das Bundesrecht oder das kantonale Recht nichts
-anderes bestimmen.
-Artikel 13
+<sup>2</sup> Amtet das Versicherungsgericht als Schiedsgericht, wird es durch je einen Vertreter oder eine Vertreterin der Beteiligten ergänzt. Die Beteiligten bezeichnen ihren Vertreter oder ihre Vertreterin.
 
-Versicherungsgericht (Art. 86 KVG)
+###### Artikel 15 Verfahren (Art. 87 und 89 Abs. 5 KVG)
 
-1 Das Obergericht ist das kantonale Versicherungsgericht nach dem
+<sup>1</sup> Das Verfahren vor dem Versicherungsgericht und vor dem Schiedsgericht richtet sich nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345), soweit die Bundesgesetzgebung über die Krankenversicherung und die Zivilprozessordnung (SR 272) nichts anderes bestimmen. \*
 
-Bundesgesetz über die Krankenversicherung28.
+<sup>2</sup> Das Verfahren ist für die Parteien kostenlos. Einer Partei, die sich mutwillig oder leichtsinnig verhält, können jedoch eine Spruchgebühr und die Verfahrenskosten auferlegt werden. Zudem:
 
-2 Es entscheidet Streitigkeiten, die das Bundesgesetz über Krankenver-
+- a) sind Fristen und Verhandlungstermine so festzusetzen, dass eine rasche Erledigung des Prozesses gewährleistet ist
+- b) kann der Präsident des Versicherungsgerichtes die Bestimmungen über die Gerichtsferien als nicht anwendbar erklären
 
-sicherung29 dem kantonalen Versicherungsgericht zuweist, und solche aus
-Zusatzversicherungen zur obligatorischen Krankenversicherung (Art. 47
-Abs. 2 VAG 30).
-Artikel 14
+###### Artikel 15a \* Kostengutsprache
 
-Schiedsgericht (Art. 89 KVG)
+<sup>1</sup> Das Verfahren für Kostengutsprachen (Art. 41 Abs. 3 KVG) sowie das Erlöschen des Anspruchs und die Rückerstattung richten sich nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG)[^6].
 
-Eingefügt durch LRB vom 11. November 2020, in Kraft gesetzt auf den 1. Januar 2021
-(AB vom 20. November 2020).
-26
-Eingefügt durch LRB vom 4. Oktober 2017, in Kraft gesetzt auf den 1. Januar 2018 (AB
-vom 13. Oktober 2017).
-27
-RB 2.2345
-28
-SR 832.10
-29
-SR 832.10
-30
-SR 961.01
-25
+5 Übergangs- und Schlussbestimmungen
 
-7
+###### Artikel 16 Übergangsbestimmung Staatsbeiträge
 
-20.2202
-1 Das Versicherungsgericht erfüllt die Aufgaben, welche das Bundesgesetz
+<sup>1</sup> Bis die neue Rechtsgrundlage für die Unterstützung der Hilfe und Pflege zu Hause (Spitex) und für die Sozialhilfe rechtskräftig ist, leistet der Kanton Beiträge:
 
-über die Krankenversicherung31 dem Schiedsgericht überträgt (Art. 57
-Abs. 3, 59 und 89 KVG).
+- a) an die Einwohnergemeinden zur Förderung der Krankenpflege durch Subventionierung von Personal- und Sachaufwand örtlicher und regionaler Krankenpflegeeinrichtungen
+- b) an die Fürsorgebehörden der Einwohnergemeinden an die Kosten der Unterbringung von Gemütskranken in geeigneten Heil- und Pflegeeinrichtungen
 
-2 Amtet das Versicherungsgericht als Schiedsgericht, wird es durch je einen
+###### Artikel 16a \* Übergangsbestimmung zur Änderung des Prämienverbilligungssystems
 
-Vertreter oder eine Vertreterin der Beteiligten ergänzt. Die Beteiligten
-bezeichnen ihren Vertreter oder ihre Vertreterin.
-Artikel 15
+<sup>1</sup> Bis zum Inkrafttreten der Änderung des Systems der Prämienverbilligung gemäss der Änderung des KVG vom 19. März 2010 trägt der Kanton die zusätzlichen 2 Prozent der Forderungen nach Artikel 64a Absatz 4 KVG bzw. nach den Übergangsbestimmungen zur Änderung vom 19. März 2010, Absatz 3.
 
-Verfahren (Art. 87 und 89 Abs. 5 KVG)
+###### Artikel 17 Inkrafttreten
 
-1 Das Verfahren vor dem Versicherungsgericht und vor dem Schiedsgericht
+<sup>1</sup> Diese Verordnung unterliegt dem fakultativen Referendum.
 
-richtet sich nach der Verordnung über die Verwaltungsrechtspflege 32, soweit
-die Bundesgesetzgebung über die Krankenversicherung und die Zivilprozessordnung33 nichts anderes bestimmen.34
-2 Das Verfahren ist für die Parteien kostenlos. Einer Partei, die sich
+<sup>2</sup> Der Regierungsrat bestimmt, wann sie in Kraft tritt. Er kann sie rückwirkend auf den 1. Januar 1996 in Kraft setzen[^7].
 
-mutwillig oder leichtsinnig verhält, können jedoch eine Spruchgebühr und
-die Verfahrenskosten auferlegt werden. Zudem:
-a) sind Fristen und Verhandlungstermine so festzusetzen, dass eine rasche
-Erledigung des Prozesses gewährleistet ist;
-b) kann der Präsident des Versicherungsgerichtes die Bestimmungen über
-die Gerichtsferien als nicht anwendbar erklären.
-Artikel 15a35 Kostengutsprache
-Das Verfahren für Kostengutsprachen (Art. 41 Abs. 3 KVG) sowie das Erlöschen des Anspruchs und die Rückerstattung richten sich nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG)36.
+Änderungstabelle - Nach Beschluss
 
-SR 832.10
-RB 2.2345
-SR 272
-34
-Fassung gemäss LRB vom 4. Oktober 2017, in Kraft gesetzt auf den 1. Januar 2017 (AB
-vom 13. Oktober 2017).
-35
-Eingefügt durch LRB vom 16. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011 (AB
-vom 2. Juli 2010).
-36
-SR 830.1, insbesondere Artikel 24 ff. sowie Artikel 49 ff.
-31
-32
-33
+| Beschluss |  | Inkrafttreten |  | Element |  | Änderung |  | CRS Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 15.11.1995 |  | 01.01.1996 |  | Erlass |  | Erstfassung |  | AB 24.11.1995 |  |
+| 25.11.2007 |  | 01.01.2008 |  | Artikel 16a |  | eingefügt |  | AB 19.10.2007 |  |
+| 16.06.2010 |  | 01.01.2011 |  | Artikel 2 Abs. 1, g) |  | eingefügt |  | AB 02.07.2010 |  |
+| 16.06.2010 |  | 01.01.2011 |  | Artikel 2 Abs. 1, h) |  | eingefügt |  | AB 02.07.2010 |  |
+| 16.06.2010 |  | 01.01.2011 |  | Artikel 10 |  | totalrevidiert |  | AB 02.07.2010 |  |
+| 16.06.2010 |  | 01.01.2011 |  | Artikel 15a |  | eingefügt |  | AB 02.07.2010 |  |
+| 29.02.2012 |  | 01.01.2012 |  | Artikel 4 Abs. 3 |  | eingefügt |  | AB 09.03.2012 |  |
+| 29.02.2012 |  | 01.01.2012 |  | Titel 2a |  | eingefügt |  | AB 09.03.2012 |  |
+| 29.02.2012 |  | 01.01.2012 |  | Artikel 9a |  | eingefügt |  | AB 09.03.2012 |  |
+| 29.02.2012 |  | 01.01.2012 |  | Artikel 9b |  | eingefügt |  | AB 09.03.2012 |  |
+| 29.02.2012 |  | 01.01.2012 |  | Artikel 9c |  | eingefügt |  | AB 09.03.2012 |  |
+| 29.02.2012 |  | 01.01.2012 |  | Artikel 9d |  | eingefügt |  | AB 09.03.2012 |  |
+| 29.02.2012 |  | 01.01.2012 |  | Artikel 11a |  | eingefügt |  | AB 09.03.2012 |  |
+| 18.12.2013 |  | 01.01.2014 |  | Artikel 10a |  | eingefügt |  | AB 10.01.2014 |  |
+| 04.10.2017 |  | 01.01.2018 |  | Artikel 9c |  | totalrevidiert |  | AB 13.10.2017 |  |
+| 04.10.2017 |  | 01.01.2018 |  | Artikel 9d |  | totalrevidiert |  | AB 13.10.2017 |  |
+| 04.10.2017 |  | 01.01.2018 |  | Artikel 9e |  | eingefügt |  | AB 13.10.2017 |  |
+| 04.10.2017 |  | 01.01.2018 |  | Artikel 12a |  | eingefügt |  | AB 13.10.2017 |  |
+| 04.10.2017 |  | 01.01.2018 |  | Artikel 15 Abs. 1 |  | geändert |  | AB 13.10.2017 |  |
+| 11.11.2020 |  | 01.01.2021 |  | Artikel 11b |  | eingefügt |  | AB 20.11.2020 |  |
+| 21.06.2023 |  | 01.11.2024 |  | Artikel 1 Abs. 1, d) |  | eingefügt |  | AB 30.06.2023 |  |
+| 21.06.2023 |  | 01.11.2024 |  | Artikel 1 Abs. 1, e) |  | eingefügt |  | AB 30.06.2023 |  |
+| 21.06.2023 |  | 01.07.2023 |  | Artikel 2 Abs. 1, e) |  | geändert |  | AB 30.06.2023 |  |
+| 21.06.2023 |  | 01.07.2023 |  | Artikel 2 Abs. 1, e<sup>bis</sup>) |  | eingefügt |  | AB 30.06.2023 |  |
+| 21.06.2023 |  | 01.11.2024 |  | Artikel 2 Abs. 2 |  | geändert |  | AB 30.06.2023 |  |
+| 21.06.2023 |  | 01.11.2024 |  | Artikel 3 Abs. 2 |  | aufgehoben |  | AB 30.06.2023 |  |
+| 21.06.2023 |  | 01.11.2024 |  | Artikel 4 Abs. 2 |  | geändert |  | AB 30.06.2023 |  |
+| 21.06.2023 |  | 01.11.2024 |  | Artikel 4a |  | eingefügt |  | AB 30.06.2023 |  |
+| 21.06.2023 |  | 01.11.2024 |  | Artikel 4b |  | eingefügt |  | AB 30.06.2023 |  |
+| 21.06.2023 |  | 01.11.2024 |  | Artikel 4c |  | eingefügt |  | AB 30.06.2023 |  |
+| 21.06.2023 |  | 01.11.2024 |  | Artikel 9b |  | totalrevidiert |  | AB 30.06.2023 |  |
+| 21.06.2023 |  | 01.11.2024 |  | Artikel 12a Abs. 2 |  | eingefügt |  | AB 30.06.2023 |  |
+| 21.06.2023 |  | 01.11.2024 |  | Artikel 12a Abs. 3 |  | eingefügt |  | AB 30.06.2023 |  |
 
-8
+Änderungstabelle - Nach Artikel
 
-20.2202
-5. Abschnitt:
+| Element |  | Beschluss |  | Inkrafttreten |  | Änderung |  | CRS Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Erlass |  | 15.11.1995 |  | 01.01.1996 |  | Erstfassung |  | AB 24.11.1995 |  |
+| Artikel 1 Abs. 1, d) |  | 21.06.2023 |  | 01.11.2024 |  | eingefügt |  | AB 30.06.2023 |  |
+| Artikel 1 Abs. 1, e) |  | 21.06.2023 |  | 01.11.2024 |  | eingefügt |  | AB 30.06.2023 |  |
+| Artikel 2 Abs. 1, e) |  | 21.06.2023 |  | 01.07.2023 |  | geändert |  | AB 30.06.2023 |  |
+| Artikel 2 Abs. 1, e<sup>bis</sup>) |  | 21.06.2023 |  | 01.07.2023 |  | eingefügt |  | AB 30.06.2023 |  |
+| Artikel 2 Abs. 1, g) |  | 16.06.2010 |  | 01.01.2011 |  | eingefügt |  | AB 02.07.2010 |  |
+| Artikel 2 Abs. 1, h) |  | 16.06.2010 |  | 01.01.2011 |  | eingefügt |  | AB 02.07.2010 |  |
+| Artikel 2 Abs. 2 |  | 21.06.2023 |  | 01.11.2024 |  | geändert |  | AB 30.06.2023 |  |
+| Artikel 3 Abs. 2 |  | 21.06.2023 |  | 01.11.2024 |  | aufgehoben |  | AB 30.06.2023 |  |
+| Artikel 4 Abs. 2 |  | 21.06.2023 |  | 01.11.2024 |  | geändert |  | AB 30.06.2023 |  |
+| Artikel 4 Abs. 3 |  | 29.02.2012 |  | 01.01.2012 |  | eingefügt |  | AB 09.03.2012 |  |
+| Artikel 4a |  | 21.06.2023 |  | 01.11.2024 |  | eingefügt |  | AB 30.06.2023 |  |
+| Artikel 4b |  | 21.06.2023 |  | 01.11.2024 |  | eingefügt |  | AB 30.06.2023 |  |
+| Artikel 4c |  | 21.06.2023 |  | 01.11.2024 |  | eingefügt |  | AB 30.06.2023 |  |
+| Titel 2a |  | 29.02.2012 |  | 01.01.2012 |  | eingefügt |  | AB 09.03.2012 |  |
+| Artikel 9a |  | 29.02.2012 |  | 01.01.2012 |  | eingefügt |  | AB 09.03.2012 |  |
+| Artikel 9b |  | 29.02.2012 |  | 01.01.2012 |  | eingefügt |  | AB 09.03.2012 |  |
+| Artikel 9b |  | 21.06.2023 |  | 01.11.2024 |  | totalrevidiert |  | AB 30.06.2023 |  |
+| Artikel 9c |  | 29.02.2012 |  | 01.01.2012 |  | eingefügt |  | AB 09.03.2012 |  |
+| Artikel 9c |  | 04.10.2017 |  | 01.01.2018 |  | totalrevidiert |  | AB 13.10.2017 |  |
+| Artikel 9d |  | 29.02.2012 |  | 01.01.2012 |  | eingefügt |  | AB 09.03.2012 |  |
+| Artikel 9d |  | 04.10.2017 |  | 01.01.2018 |  | totalrevidiert |  | AB 13.10.2017 |  |
+| Artikel 9e |  | 04.10.2017 |  | 01.01.2018 |  | eingefügt |  | AB 13.10.2017 |  |
+| Artikel 10 |  | 16.06.2010 |  | 01.01.2011 |  | totalrevidiert |  | AB 02.07.2010 |  |
+| Artikel 10a |  | 18.12.2013 |  | 01.01.2014 |  | eingefügt |  | AB 10.01.2014 |  |
+| Artikel 11a |  | 29.02.2012 |  | 01.01.2012 |  | eingefügt |  | AB 09.03.2012 |  |
+| Artikel 11b |  | 11.11.2020 |  | 01.01.2021 |  | eingefügt |  | AB 20.11.2020 |  |
+| Artikel 12a |  | 04.10.2017 |  | 01.01.2018 |  | eingefügt |  | AB 13.10.2017 |  |
+| Artikel 12a Abs. 2 |  | 21.06.2023 |  | 01.11.2024 |  | eingefügt |  | AB 30.06.2023 |  |
+| Artikel 12a Abs. 3 |  | 21.06.2023 |  | 01.11.2024 |  | eingefügt |  | AB 30.06.2023 |  |
+| Artikel 15 Abs. 1 |  | 04.10.2017 |  | 01.01.2018 |  | geändert |  | AB 13.10.2017 |  |
+| Artikel 15a |  | 16.06.2010 |  | 01.01.2011 |  | eingefügt |  | AB 02.07.2010 |  |
+| Artikel 16a |  | 25.11.2007 |  | 01.01.2008 |  | eingefügt |  | AB 19.10.2007 |  |
 
-Übergangs- und Schlussbestimmungen
-
-Artikel 16
-
-Übergangsbestimmung Staatsbeiträge
-
-Bis die neue Rechtsgrundlage für die Unterstützung der Hilfe und Pflege zu
-Hause (Spitex) und für die Sozialhilfe rechtskräftig ist, leistet der Kanton
-Beiträge:
-a) an die Einwohnergemeinden zur Förderung der Krankenpflege durch
-Subventionierung von Personal- und Sachaufwand örtlicher und regionaler Krankenpflegeeinrichtungen;
-b) an die Fürsorgebehörden der Einwohnergemeinden an die Kosten der
-Unterbringung von Gemütskranken in geeigneten Heil- und Pflegeeinrichtungen.
-Artikel 16a37 Übergangsbestimmung zur Änderung
-des Prämienverbilligungssystems
-Bis zum Inkrafttreten der Änderung des Systems der Prämienverbilligung
-gemäss der Änderung des KVG vom 19. März 2010 trägt der Kanton die
-zusätzlichen 2 Prozent der Forderungen nach Artikel 64a Absatz 4 KVG
-bzw. nach den Übergangsbestimmungen zur Änderung vom 19. März 2010,
-Absatz 3.
-Artikel 17
-
-Inkrafttreten
-
-1 Diese Verordnung unterliegt dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt, wann sie in Kraft tritt. Er kann sie rückwir-
-
-kend auf den 1. Januar 1996 in Kraft setzen.38
-
-Im Namen des Landrates
-Der Präsident: Rinaldo Deplazes
-Der Kanzleidirektor: Dr. Peter Huber
-
-Eingefügt durch RRB vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-38
-Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 1996.
-37
-
-9
+[^1]: Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+[^3]: Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+[^4]: Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+[^5]: Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+[^6]: SR 830.1, insbesondere Artikel 24 ff. sowie Artikel 49 ff.
+[^7]: Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 1996.
