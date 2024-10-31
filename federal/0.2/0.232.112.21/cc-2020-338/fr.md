@@ -4,8 +4,8 @@ sr: "0.232.112.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/338"
 title: "Règlement d'exécution du 2 octobre 2018 du Protocole relatif à l'Arrangement de Madrid concernant l'enregistrement international des marques"
 lang: "fr"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/338/20231101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-338-20231101-fr-xml-3.xml"
+version: "2024-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/338/20241101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-338-20241101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Adopté par l’Assemblée de l’Union de Madrid le 2 octobre 2018
 
 Entré en vigueur le 1<sup>er</sup> février 2020
 
-(État le 1<sup>er</sup> novembre 2023)
+(État le 1<sup>er</sup> novembre 2024)
 
 # Liste des règles
 
@@ -314,7 +314,7 @@ Les émoluments et taxes prescrits qui sont applicables à la demande internatio
   - x) lorsque la demande de base ou l’enregistrement de base concerne une marque collective ou une marque de certification ou une marque de garantie, une indication de ce fait;
   - xi) lorsque la demande de base ou l’enregistrement de base contient une description de la marque exprimée par des mots et que l’Office d’origine exige l’inclusion de la description, cette même description; lorsque ladite description est dans une langue autre que la langue de la demande internationale, la description doit être donnée dans la langue de la demande internationale;
   - xii) lorsque la marque se compose, en tout ou en partie, de caractères autres que latins ou de chiffres autres qu’arabes ou romains, une translittération de ces caractères en caractères latins ou de ces chiffres en chiffres arabes; la translittération en caractères latins doit suivre la phonétique de la langue de la demande internationale;
-  - xiii) les noms des produits et services pour lesquels l’enregistrement international de la marque est demandé, groupés selon les classes appropriées de la classification internationale des produits et des services, chaque groupe étant précédé du numéro de la classe et présenté dans l’ordre des classes de cette classification ; les produits et services doivent être indiqués en termes précis, de préférence au moyen des termes qui figurent dans la liste alphabétique de ladite classification; la demande internationale peut contenir une limitation de la liste des produits et services à l’égard de l’une ou de plusieurs ou de l’ensemble des parties contractantes désignées; la limitation peut être différente pour chaque partie contractante;
+  - xiii) les noms des produits et services pour lesquels l’enregistrement international de la marque est demandé, groupés selon les classes appropriées de la classification internationale des produits et des services, chaque groupe étant précédé du numéro de la classe et présenté dans l’ordre des classes de cette classification; les produits et services doivent être indiqués en termes précis, de préférence au moyen des termes qui figurent dans la liste alphabétique de ladite classification; la demande internationale peut contenir une limitation de la liste des produits et services à l’égard de l’une ou de plusieurs ou de l’ensemble des parties contractantes désignées; la limitation peut être différente pour chaque partie contractante;
   - xiv) le montant des émoluments et taxes payés et le mode de paiement, ou des instructions à l’effet de prélever le montant requis des émoluments et taxes sur un compte ouvert auprès du Bureau international, et l’identité de l’auteur du paiement ou des instructions, et
   - xv) les parties contractantes désignées.
 - b)
@@ -737,7 +737,7 @@ La notification peut aussi inclure des informations sur tout autre droit acquis 
 3) [Précisions supplémentaires concernant le remplacement]
 
 - a) La protection de la marque qui fait l’objet d’un enregistrement international ne peut être refusée, même partiellement, sur la base d’un enregistrement national ou régional qui est réputé avoir été remplacé par cet enregistrement international.
-- b) Un enregistrement national ou régional et l’enregistrement international qui l’a remplacé peuvent coexister. Le titulaire ne peut être tenu de renoncer à un enregistrement national ou régional qui est réputé avoir été remplacé par un enregistrement international ou d’en demander la radiation et il devrait être autorisé à renouveler cet enregistrement, s’il le souhaite, conformément à la législation nationale ou régionale applicable.
+- b)[^42] Un enregistrement national ou régional et l’enregistrement international qui l’a remplacé peuvent coexister. Le titulaire ne peut être tenu de renoncer à un enregistrement national ou régional qui est réputé avoir été remplacé par un enregistrement international ou d’en demander la radiation et il doit être autorisé à renouveler cet enregistrement, s’il le souhaite, conformément à la législation nationale ou régionale applicable.
 - c) Avant de prendre note de l’enregistrement international dans son registre, l’Office d’une partie contractante désignée examine la demande visée à l’al. 1) afin de déterminer si les conditions énoncées à l’art. 4<sup>bis</sup>.1) du Protocole sont remplies.
 - d) Les produits et services concernés par le remplacement, énumérés dans l’enregistrement national ou régional, doivent être couverts par ceux qui sont énumérés dans l’enregistrement international. Le remplacement peut ne concerner que certains des produits et services énumérés dans l’enregistrement national ou régional.
 - e) Un enregistrement national ou régional est réputé avoir été remplacé par un enregistrement international à compter de la date à laquelle cet enregistrement international prend effet dans la partie contractante désignée concernée, conformément à l’art. 4.1)a) du Protocole.
@@ -774,7 +774,7 @@ Le Bureau international inscrit au registre international les informations notif
   - iii) les faits et décisions qui ont une incidence sur l’enregistrement de base, ou, lorsque l’enregistrement international concerné est fondé sur une demande de base qui n’a pas donné lieu à un enregistrement, les faits et décisions qui ont une incidence sur la demande de base, ou, lorsque l’enregistrement international est fondé sur une demande de base qui a donné lieu à un enregistrement, les faits et décisions qui ont une incidence sur cet enregistrement, ainsi que la date à partir de laquelle ces faits et décisions produisent leurs effets, et
   - iv) lorsque lesdits faits et décisions n’ont d’incidence sur l’enregistrement international qu’à l’égard de certains des produits et services, les produits et services sur lesquels ces faits et décisions ont une incidence ou ceux sur lesquels ces faits et décisions n’ont pas d’incidence.
 - b) Lorsqu’une procédure visée au point i), ii) ou iii) de l’art. 6.3) du Protocole, a commencé avant l’expiration de la période de cinq ans mais n’a pas, avant l’expiration de cette période, abouti à la décision finale visée à la deuxième phrase de l’art. 6.3) du Protocole ou au retrait ou à la renonciation visés à la troisième phrase de l’art. 6.3) du Protocole, l’Office d’origine, lorsqu’il en a connaissance, notifie ce fait au Bureau international dès que possible après l’expiration de ladite période.
-- c)[^42] À bref délai après que la procédure visée au sous-alinéa b) a abouti à la décision finale visée à la deuxième phrase de l’art. 6.3) du Protocole ou au retrait ou à la renonciation visés à la troisième phrase de l’art. 6.3) du Protocole, l’Office d’origine, lorsqu’il en a connaissance, notifie ce fait au Bureau international et donne les indications visées au sous-alinéa a)i) à iv). Lorsque la procédure visée au sous-alinéa b) est achevée et n’a pas abouti à la décision finale, au retrait ou à la renonciation susmentionné, l’Office d’origine, lorsqu’il en a connaissance, ou à la demande du titulaire, notifie ce fait au Bureau international.
+- c)[^43] À bref délai après que la procédure visée au sous-alinéa b) a abouti à la décision finale visée à la deuxième phrase de l’art. 6.3) du Protocole ou au retrait ou à la renonciation visés à la troisième phrase de l’art. 6.3) du Protocole, l’Office d’origine, lorsqu’il en a connaissance, notifie ce fait au Bureau international et donne les indications visées au sous-alinéa a)i) à iv). Lorsque la procédure visée au sous-alinéa b) est achevée et n’a pas abouti à la décision finale, au retrait ou à la renonciation susmentionné, l’Office d’origine, lorsqu’il en a connaissance, ou à la demande du titulaire, notifie ce fait au Bureau international.
 
 2) [Inscription et transmission de la notification; radiation de l’enregistrement international]
 
@@ -808,7 +808,7 @@ Les al. 1) et 2) s’appliquent, mutatis mutandis, à la division de tout enregi
 
 1) [Communications qui ne sont pas couvertes par le présent règlement d’exécution]
 
-Lorsque la législation d’une partie contractante désignée n’autorise pas l’Office à transmettre une communication concernant un enregistrement international directement au titulaire, cet Office peut demander au Bureau international de transmettre cette communication en son nom au titulaire.
+L’Office d’une partie contractante désignée peut demander au Bureau international de transmettre au titulaire, en son nom, des communications relatives à un enregistrement international.[^44]
 
 2) [Format de la communication]
 
@@ -842,7 +842,7 @@ Le Bureau international transmet au titulaire la communication visée à l’al.
 - a)
   Sous réserve de l’al. 7)b), la désignation postérieure doit contenir ou indiquer:
   - i) le numéro de l’enregistrement international concerné;
-  - ii)[^43] le nom du titulaire;
+  - ii)[^45] le nom du titulaire;
   - iii) la partie contractante qui est désignée;
   - iv) si la désignation postérieure se rapporte à tous les produits et services énumérés dans l’enregistrement international concerné, ce fait, ou, si la désignation postérieure ne se rapporte qu’à une partie des produits et services énumérés dans l’enregistrement international concerné, ces produits et services;
   - v) le montant des émoluments et taxes payés et le mode de paiement, ou des instructions à l’effet de prélever le montant requis des émoluments et taxes sur un compte ouvert auprès du Bureau international, et l’identité de l’auteur du paiement ou des instructions, et
@@ -904,7 +904,7 @@ Si les conditions de l’al. 2)a) ne sont pas remplies, la désignation postéri
 1) [Présentation de la demande]
 
 - a)
-  Une demande d’inscription doit être présentée au Bureau international sur le formulaire officiel correspondant lorsque cette demande se rapporte à :
+  Une demande d’inscription doit être présentée au Bureau international sur le formulaire officiel correspondant lorsque cette demande se rapporte à:
   - i) un changement de titulaire de l’enregistrement international pour tout ou partie des produits et services et à l’égard de l’ensemble ou de certaines des parties contractantes désignées;
   - ii) une limitation de la liste des produits et services à l’égard de l’ensemble ou de certaines des parties contractantes désignées;
   - iii) une renonciation à l’égard de certaines des parties contractantes désignées pour tous les produits et services;
@@ -921,7 +921,7 @@ Si les conditions de l’al. 2)a) ne sont pas remplies, la désignation postéri
   Une demande en vertu de l’al. 1)a) doit contenir ou indiquer, en sus de l’inscription demandée:
   - i) le numéro de l’enregistrement international concerné;
   - ii) le nom du titulaire ou le nom du mandataire lorsque la modification se rapporte au nom ou à l’adresse du mandataire;
-  - iii)[^44] dans le cas d’un changement de titulaire de l’enregistrement international, le nom et l’adresse, indiqués conformément aux instructions administratives, ainsi que l’adresse électronique, de la personne physique ou morale mentionnée dans la demande comme étant le nouveau titulaire de l’enregistrement international (ci-après dénommé le «nouveau titulaire»);
+  - iii)[^46] dans le cas d’un changement de titulaire de l’enregistrement international, le nom et l’adresse, indiqués conformément aux instructions administratives, ainsi que l’adresse électronique, de la personne physique ou morale mentionnée dans la demande comme étant le nouveau titulaire de l’enregistrement international (ci-après dénommé le «nouveau titulaire»);
   - iv) dans le cas d’un changement de titulaire de l’enregistrement international, la partie contractante ou les parties contractantes à l’égard de laquelle ou desquelles le nouveau titulaire remplit les conditions prévues à l’art. 2 du Protocole pour être le titulaire d’un enregistrement international;
   - v) dans le cas d’un changement de titulaire de l’enregistrement international, lorsque l’adresse du nouveau titulaire indiquée conformément au point iii) n’est pas sur le territoire de la partie contractante ou de l’une des parties contractantes, indiquée conformément au point iv), et sauf si le nouveau titulaire a indiqué être ressortissant d’un État contractant ou d’un État membre d’une organisation contractante, l’adresse de l’établissement, ou le domicile, du nouveau titulaire dans la partie contractante ou dans l’une des parties contractantes à l’égard desquelles celui-ci remplit les conditions requises pour être le titulaire d’un enregistrement international;
   - vi) dans le cas d’un changement de titulaire de l’enregistrement international qui ne concerne pas tous les produits et services ni toutes les parties contractantes désignées, les produits et services et les parties contractantes désignées que le changement de titulaire concerne, et
@@ -1076,7 +1076,7 @@ Le fait que l’avis officieux d’échéance visé à l’art. 7.3) du Protocol
   - i) de l’émolument de base;
   - ii) le cas échéant, de l’émolument supplémentaire, et
   - iii) du complément d’émolument ou de la taxe individuelle, selon le cas, pour chaque partie contractante désignée pour laquelle aucune déclaration de refus en vertu de la règle 18<sup>ter</sup> ni aucune invalidation pour l’ensemble des produits et services concernés ne sont inscrites au registre international, tels que spécifiés ou visés au point 6 du barème des émoluments et taxes. Toutefois, ce paiement peut être fait dans un délai de six mois à compter de la date à laquelle le renouvellement de l’enregistrement international doit être effectué, à condition que la surtaxe spécifiée au point 6.5 du barème des émoluments et taxes soit payée en même temps.
-- b)[^45] Tout paiement aux fins du renouvellement qui est reçu par le Bureau international plus de six mois avant la date à laquelle le renouvellement de l’enregistrement international doit être effectué est considéré comme ayant été reçu six mois avant cette date.
+- b)[^47] Tout paiement aux fins du renouvellement qui est reçu par le Bureau international plus de six mois avant la date à laquelle le renouvellement de l’enregistrement international doit être effectué est considéré comme ayant été reçu six mois avant cette date.
 - c) Sans préjudice de l’al. 2), lorsqu’une déclaration en vertu de la règle 18<sup>ter</sup>.2) ou 4) a été inscrite au registre international pour une partie contractante à l’égard de laquelle le paiement d’une taxe individuelle est dû en vertu du sous-alinéa a)iii), le montant de cette taxe individuelle est déterminé compte tenu uniquement des produits et services indiqués dans ladite déclaration.
 
 2) [Précisions supplémentaires]
@@ -1135,17 +1135,17 @@ Le Bureau international notifie le renouvellement aux Offices des parties contra
   - viii<sup>bis</sup>) aux divisions inscrites en vertu de la règle 27<sup>bis</sup>*.*4) et aux fusions inscrites en vertu de la règle 27<sup>ter</sup>;
   - ix) aux rectifications effectuées en vertu de la règle 28;
   - x) aux invalidations inscrites en vertu de la règle 19.2);
-  - xi) aux informations inscrites en vertu des règles 20, 20<sup>bis</sup>, 21, 21<sup>bis</sup>, 22.2)a), 23 et 27.4);
+  - xi)[^48] aux informations inscrites en vertu des règles 20, 20<sup>bis</sup>, 21, 21<sup>bis</sup>, 22.2)a), 23, 27.4) et 5);
   - xii) aux enregistrements internationaux qui n’ont pas été renouvelés;
   - xiii) aux inscriptions de la constitution du mandataire du titulaire communiquée en vertu de la règle 3.2)b) et aux radiations à la demande du titulaire ou du mandataire du titulaire en vertu de la règle 3.6)a).
-- b)[^46] La représentation de la marque est publiée telle qu’elle est fournie dans la demande internationale. Lorsque le déposant a fait la déclaration visée à la règle 9.4)a)vi), la publication indique ce fait.
-- c)[^47] …
+- b)[^49] La représentation de la marque est publiée telle qu’elle est fournie dans la demande internationale. Lorsque le déposant a fait la déclaration visée à la règle 9.4)a)vi), la publication indique ce fait.
+- c)[^50] …
 
-2) [Informations concernant des exigences particulières et certaines déclarations de parties contractantes, ainsi que d’autres informations générales][^48]
+2) [Informations concernant des exigences particulières et certaines déclarations de parties contractantes, ainsi que d’autres informations générales][^51]
 
 Le Bureau international publie dans la gazette:
 
-- i)[^49] toute notification faite en vertu des règles 7, 17.7), 20<sup>bis</sup>.6), 27<sup>bis</sup>.6), 27<sup>ter</sup>.2)b) ou 40.6) et 7) et toute déclaration faite en vertu de la règle 17.5)d) ou e);
+- i)[^52] toute notification faite en vertu des règles 7, 17.7), 20<sup>bis</sup>.6), 27<sup>bis</sup>.6), 27<sup>ter</sup>.2)b) ou 40.6) et 7) et toute déclaration faite en vertu de la règle 17.5)d) ou e);
 - ii) toute déclaration faite en vertu de l’art. 5.2)b) ou de l’art. 5.2)b) et c), première phrase, du Protocole;
 - iii) toute déclaration faite en vertu de l’art. 8.7) du Protocole;
 - iv) toute notification faite en vertu de la règle 34.2)b) ou 3)a);
@@ -1238,7 +1238,7 @@ Tous les paiements dus aux termes du présent règlement d’exécution doivent 
 Les inscriptions relatives aux données suivantes sont exemptes de taxes:
 
 - i) la constitution d’un mandataire, toute modification concernant un mandataire et la radiation de l’inscription d’un mandataire;
-- ii)[^50] toute modification concernant le numéro de téléphone, l’adresse pour la correspondance, l’adresse électronique et tout autre moyen de communication avec le déposant, le titulaire ou le mandataire selon les modalités spécifiées dans les instructions administratives;
+- ii)[^53] toute modification concernant le numéro de téléphone, l’adresse pour la correspondance, l’adresse électronique et tout autre moyen de communication avec le déposant, le titulaire ou le mandataire selon les modalités spécifiées dans les instructions administratives;
 - iii) la radiation de l’enregistrement international;
 - iv) toute renonciation en vertu de la règle 25.1)a)iii);
 - v) toute limitation effectuée dans la demande internationale elle‑même en vertu de la règle 9.4)a)xiii) ou dans une désignation postérieure selon la règle 24.3)a)iv);
@@ -1273,7 +1273,7 @@ Toute taxe individuelle payée au Bureau international à l’égard d’une par
 1) Lorsqu’un État («État successeur») dont le territoire faisait partie, avant l’indépendance de cet État, du territoire d’une partie contractante («partie contractante prédécesseur») a déposé auprès du Directeur général une déclaration de continuation qui a pour effet l’application du Protocole par l’État successeur, tout enregistrement international qui était en vigueur dans la partie contractante prédécesseur à la date fixée selon l’al. 2) produit ses effets dans l’État successeur si les conditions ci-après sont remplies:
 
 - i) dépôt auprès du Bureau international, dans les six mois qui suivent un avis adressé à cet effet par le Bureau international au titulaire de l’enregistrement international en cause, d’une demande visant à ce que cet enregistrement international continue de produire ses effets dans l’État successeur, et
-- ii)[^51] paiement au Bureau international, dans le même délai, de la taxe indiquée au point 10.1 du barème des émoluments et taxes revenant au Bureau international, et de la taxe indiquée au point 10.2 dudit barème qui sera transférée par le Bureau international à l’État successeur.
+- ii)[^54] paiement au Bureau international, dans le même délai, de la taxe indiquée au point 10.1 du barème des émoluments et taxes revenant au Bureau international, et de la taxe indiquée au point 10.2 dudit barème qui sera transférée par le Bureau international à l’État successeur.
 
 2) La date visée à l’al. 1) est la date notifiée par l’État successeur au Bureau international aux fins de la présente règle, sous réserve que cette date ne soit pas antérieure à la date de l’indépendance de l’État successeur.
 
@@ -1321,11 +1321,11 @@ Si, à la date à laquelle la présente règle entre en vigueur ou à la date à
 
 7) [Disposition transitoire relative au remplacement partiel]
 
-Aucun Office n’est tenu d’appliquer la seconde phrase de la règle 21.3)d) avant le 1<sup>er</sup> février 2025.[^52]
+Aucun Office n’est tenu d’appliquer la seconde phrase de la règle 21.3)d) avant le 1<sup>er</sup> février 2025.[^55]
 
 8) [Disposition transitoire relative aux règles 17.2)v) et vii) et 3) et 18.1)e)]
 
-Les parties contractantes peuvent continuer à appliquer les règles 17.2)v) et vii) et 3) et 18.1)e), telles qu’elles sont en vigueur au 1<sup>er</sup> novembre 2021, jusqu’au 1<sup>er</sup> février 2025 ou jusqu’à une date ultérieure, à condition que la partie contractante concernée envoie une notification au Bureau international avant le 1<sup>er</sup> février 2025 ou avant la date à laquelle cette partie contractante devient liée par le Protocole, la date la plus tardive étant retenue. La partie contractante peut retirer ladite notification à tout moment par la suite[^53].[^54]
+Les parties contractantes peuvent continuer à appliquer les règles 17.2)v) et vii) et 3) et 18.1)e), telles qu’elles sont en vigueur au 1<sup>er</sup> novembre 2021, jusqu’au 1<sup>er</sup> février 2025 ou jusqu’à une date ultérieure, à condition que la partie contractante concernée envoie une notification au Bureau international avant le 1<sup>er</sup> février 2025 ou avant la date à laquelle cette partie contractante devient liée par le Protocole, la date la plus tardive étant retenue. La partie contractante peut retirer ladite notification à tout moment par la suite[^56].[^57]
 
 ###### Règle 41 Instructions administratives
 
@@ -1347,7 +1347,7 @@ L’Assemblée peut inviter le Directeur général à modifier toute disposition
 
 En cas de divergence entre une disposition des instructions administratives, d’une part, et une disposition du Protocole ou du présent règlement d’exécution, d’autre part, c’est cette dernière qui prime.
 
-# Barème des émoluments et taxes[^55]
+# Barème des émoluments et taxes[^58]
 
 (État le 1<sup>er</sup> février 2023)
 
@@ -1356,7 +1356,7 @@ En cas de divergence entre une disposition des instructions administratives, d�
 | 1. … |  |
 | 2. Demandes internationales |  |
 | Les émoluments et taxes suivants doivent être payés et couvrent 10 ans: |  |
-| 2.1 Émolument de base (art. 8.2)i) du Protocole)[^56]* |  |
+| 2.1 Émolument de base (art. 8.2)i) du Protocole)[^59]* |  |
 | 2.1.1 lorsqu’aucune représentation de la marque n’est en couleur | 653 |
 | 2.1.2 lorsqu’une représentation de la marque est en couleur | 903 |
 | 2.2 Émolument supplémentaire pour chaque classe de produits et services en sus de la troisième, sauf lorsque seules sont désignées des parties contractantes pour lesquelles des taxes individuelles (voir le point 2.4 ci-dessous) doivent être payées (art. 8.2)ii) et 7)a)i) du Protocole) | 100 |
@@ -1402,7 +1402,7 @@ En cas de divergence entre une disposition des instructions administratives, d�
 | 10.1 Taxe revenant au Bureau international | 23 |
 | 10.2 Taxe devant être transférée par le Bureau international à l’État successeur | 41 |
 
-# Instructions administratives pour l’application du Protocole relatif à l’Arrangement de Madrid concernant l’enregistrement international des marques[^57]
+# Instructions administratives pour l’application du Protocole relatif à l’Arrangement de Madrid concernant l’enregistrement international des marques[^60]
 
 (État le 1<sup>er</sup> février 2021)
 
@@ -1577,19 +1577,22 @@ Les émoluments et taxes sont payés au Bureau international:
 [^39]: Lorsqu’elle a adopté les al. 1) et 2) de cette règle, l’Assemblée de l’Union de Madrid a considéré que lorsque la règle 34.3) sera applicable, l’octroi de la protection sera subordonné au paiement de la deuxième partie de la taxe.
 [^40]: Déclaration interprétative approuvée par l’Assemblée de l’Union de Madrid: «Dans la règle 18ter.4), la référence à une nouvelle décision ayant une incidence sur la protection de la marque couvre également le cas d’une nouvelle décision prise par l’Office, par exemple en cas de restitutio in integrum, même si cet Office a déjà déclaré que les procédures devant l’Office sont achevées.»
 [^41]: Nouvelle teneur selon la D entrée en vigueur le 1er nov. 2021 (RO 2023 66).
-[^42]: Nouvelle teneur selon la D entrée en vigueur le 1er nov. 2021 (RO 2021 624).
+[^42]: Nouvelle teneur selon la D entrée en vigueur le 1er nov. 2024 (RO 2023 806).
 [^43]: Nouvelle teneur selon la D entrée en vigueur le 1er nov. 2021 (RO 2021 624).
-[^44]: Nouvelle teneur selon la D entrée en vigueur le 1er fév. 2021 (RO 2021 92).
-[^45]: Nouvelle teneur selon la D entrée en vigueur le 1er nov. 2022 (RO 2023 67).
-[^46]: Nouvelle teneur selon la D entrée en vigueur le 1er fév. 2023 (RO 2023 68).
-[^47]: Abrogée par la D entrée en vigueur le 1er fév. 2023 (RO 2023 68).
-[^48]: Nouvelle teneur selon la D entrée en vigueur le 1er nov. 2023 (RO 2023 806).
-[^49]: Nouvelle teneur selon la D entrée en vigueur le 1er nov. 2023 (RO 2023 806).
-[^50]: Nouvelle teneur selon la D entrée en vigueur le 1er fév. 2021 (RO 2021 92).
-[^51]: Nouvelle teneur selon la D entrée en vigueur le 1er nov. 2021 (RO 2021 624).
-[^52]: Introduit par la D entrée en vigueur le 1er nov. 2021 (RO 2023 66).
-[^53]: En adoptant cette disposition, l’Assemblée de l’Union de Madrid a considéré que les parties contractantes ne sont pas tenues de préciser dans la notification la date à laquelle elles appliqueront les règles 17.2)v) et vii) et 18.1)e), telles qu’elles sont entrées en vigueur le 1er novembre 2023.
-[^54]: Introduit par la D entrée en vigueur le 1er nov. 2023 (RO 2023 806).
-[^55]: Mis à jour par les D entrées en vigueur le 1er nov. 2021 (RO 2021 624) et le 1er fév. 2023 (RO 2023 68).
-[^56]: * Pour les demandes internationales déposées par des déposants dont le pays d’origine est un pays figurant parmi les pays les moins avancés, conformément à la liste établie par l’Organisation des Nations Unies, l’émolument de base est réduit à 10 % du montant prescrit (arrondi au nombre entier le plus proche). Ainsi, l’émolument de base s’élèvera à 65 francs suisses (lorsque aucune représentation de la marque n’est en couleur) et à 90 francs suisses (lorsqu’une représentation de la marque est en couleur).
-[^57]: Mise à jour par la mod. en vigueur depuis le 1er fév. 2021 (RO 2021 172).
+[^44]: Nouvelle teneur selon la D entrée en vigueur le 1er nov. 2024 (RO 2023 806).
+[^45]: Nouvelle teneur selon la D entrée en vigueur le 1er nov. 2021 (RO 2021 624).
+[^46]: Nouvelle teneur selon la D entrée en vigueur le 1er fév. 2021 (RO 2021 92).
+[^47]: Nouvelle teneur selon la D entrée en vigueur le 1er nov. 2022 (RO 2023 67).
+[^48]: Nouvelle teneur selon la D entrée en vigueur le 1er nov. 2024 (RO 2023 806).
+[^49]: Nouvelle teneur selon la D entrée en vigueur le 1er fév. 2023 (RO 2023 68).
+[^50]: Abrogée par la D entrée en vigueur le 1er fév. 2023 (RO 2023 68).
+[^51]: Nouvelle teneur selon la D entrée en vigueur le 1er nov. 2023 (RO 2023 806).
+[^52]: Nouvelle teneur selon la D entrée en vigueur le 1er nov. 2023 (RO 2023 806).
+[^53]: Nouvelle teneur selon la D entrée en vigueur le 1er fév. 2021 (RO 2021 92).
+[^54]: Nouvelle teneur selon la D entrée en vigueur le 1er nov. 2021 (RO 2021 624).
+[^55]: Introduit par la D entrée en vigueur le 1er nov. 2021 (RO 2023 66).
+[^56]: En adoptant cette disposition, l’Assemblée de l’Union de Madrid a considéré que les parties contractantes ne sont pas tenues de préciser dans la notification la date à laquelle elles appliqueront les règles 17.2)v) et vii) et 18.1)e), telles qu’elles sont entrées en vigueur le 1er novembre 2023.
+[^57]: Introduit par la D entrée en vigueur le 1er nov. 2023 (RO 2023 806).
+[^58]: Mis à jour par les D entrées en vigueur le 1er nov. 2021 (RO 2021 624) et le 1er fév. 2023 (RO 2023 68).
+[^59]: * Pour les demandes internationales déposées par des déposants dont le pays d’origine est un pays figurant parmi les pays les moins avancés, conformément à la liste établie par l’Organisation des Nations Unies, l’émolument de base est réduit à 10 % du montant prescrit (arrondi au nombre entier le plus proche). Ainsi, l’émolument de base s’élèvera à 65 francs suisses (lorsque aucune représentation de la marque n’est en couleur) et à 90 francs suisses (lorsqu’une représentation de la marque est en couleur).
+[^60]: Mise à jour par la mod. en vigueur depuis le 1er fév. 2021 (RO 2021 172).
