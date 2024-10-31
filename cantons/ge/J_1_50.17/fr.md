@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.17"
 title: "Contrat-type de travail avec salaires minimaux impératifs pour le secteur du commerce de détail"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234555/fr"
+version: "2024-11-01"
+source: "https://www.lexfind.ch/tolv/247365/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31920"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 50.17: Contrat-type de travail avec salaires minimaux impératifs pour 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 1er novembre 2024
 
 Contrat-type de travail avec
 salaires minimaux impératifs
@@ -50,13 +50,13 @@ Genève, à l'exclusion des commerces suivants :
 – la réparation de téléphones portables,
 – l'accordage de pianos,
 – les services « minute », y compris d'impression sur des articles en textile,
-– l'entretien et la réparation d'appareils ménagers non électriques.(1)
+– l'entretien et la réparation d'appareils ménagers non électriques. (1)
 Employés
 2 Le présent contrat-type de travail s'applique :
 – au personnel de vente fixe à plein temps;
 – au personnel de vente fixe à temps partiel;
 – au personnel de vente au bénéfice d'un contrat de durée déterminée;
-– au personnel de vente dont les services ont été loués;(2)
+– au personnel de vente dont les services ont été loués; (2)
 – aux apprentis.
 On entend par personnel de vente les employés qui exercent leur activité principale de vente ou de préparation
 sur la surface de vente, y compris les zones de stock.
@@ -146,6 +146,12 @@ Apprenti 3e année CFC
 comprennent les gratifications, primes et commissions prévues contractuellement. (4)
 3 Les salaires minimaux bruts ont un caractère impératif au sens de l'article 360a du code des obligations pour
 une durée prorogée de 3 ans, soit jusqu'au 31 décembre 2026.(5)
+Art. 2A(6) Travail dominical exceptionnel
+En cas de dérogation accordée par l'autorité compétente pour une ouverture dominicale exceptionnelle en
+application de la loi sur les heures d'ouverture des magasins, du 15 novembre 1968, l'employeur qui occupe du
+personnel de manière exceptionnelle le dimanche doit accorder au travailleur soit son salaire majoré de 100%,
+soit un congé compensatoire majoré de 100% des heures travaillées. Il doit, au préalable, obtenir le
+consentement du travailleur.
 Art. 3(1)
 Durée du travail
 La durée hebdomadaire de travail est répartie sur 5 jours au maximum. Sont réservées les exceptions prévues
@@ -170,6 +176,9 @@ Art. 5
 Juridiction
 Le Tribunal des prud'hommes est compétent pour statuer sur les différends individuels se rapportant au présent
 contrat-type de travail.
+Source SILGENEVE PUBLIC, 2
+
+rsGE J 1 50.17: Contrat-type de travail avec salaires minimaux impératifs pour le secteur du ...
 
 Chapitre IV
 
@@ -179,9 +188,6 @@ Art. 6
 Entrée en vigueur
 Le présent contrat-type de travail entre en vigueur le 1er juillet 2017.
 Certifié conforme
-Source SILGENEVE PUBLIC, 2
-
-rsGE J 1 50.17: Contrat-type de travail avec salaires minimaux impératifs pour le secteur du ...
 Le président de la Chambre :
 Laurent MOUTINOT
 
@@ -203,6 +209,7 @@ salaires, entrée en vigueur le 1er janvier
 3. n.t. : 2/1, 2/2
 4. n.t. : 2/1, 2/2
 5. n.t. : 2/1, 2/3
+6. n. : 2A
 
 Date
 d'adoption
@@ -224,10 +231,12 @@ vigueur
 17.12.2021
 15.12.2022
 14.11.2023
+11.10.2024
 
 01.01.2021
 01.01.2022
 01.01.2023
 01.01.2024
+01.11.2024
 
 Source SILGENEVE PUBLIC, 3
