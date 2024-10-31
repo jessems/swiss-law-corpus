@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "741.012"
 title: "Standeskommissionsbeschluss über das gebührenpflichtige Parkieren"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219540/de"
+version: "2024-11-01"
+source: "https://www.lexfind.ch/tolv/251781/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1656"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über das
 gebührenpflichtige Parkieren
 (StKB Parkgebühren)
-vom 2. Juli 2019 (Stand 1. Juli 2022)
+vom 2. Juli 2019 (Stand 1. November 2024)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 6 Abs. 1 des Einführungsgesetzes zum Strassenverkehrsgesetz vom 26. April 1992 (EG SVG),
 beschliesst:
@@ -210,9 +210,29 @@ Es darf höchstens sieben Tage durchgehend parkiert werden.
 3
 
 741.012
-Art. 10
+Art. 9b *
+1
 
 Kanton Appenzell Innerrhoden
+Gebühren Parkplätze D
+
+Die Gebührenpflicht gilt täglich rund um die Uhr.
+
+Es werden folgende, proportional zur Parkierzeit ansteigende Gebühren erhoben:
+2
+
+1.
+2.
+3.
+
+bis 90 Minuten
+bis 4 Stunden
+bis 24 Stunden
+
+Art. 10
+
+fix Fr. 3.-Fr. 3.-- bis Fr. 6.-Fr. 6.-- bis Fr. 9.--
+
 Aufhebung bestehenden Rechts
 
 Der Standeskommissionsbeschluss über das gebührenpflichtige Parkieren
@@ -323,6 +343,36 @@ Inhalt geändert
 
 2022-23
 
+01.10.2024
+
+01.11.2024
+
+Art. 9b
+
+eingefügt
+
+2024-22
+
+01.10.2024
+
+01.11.2024
+
+Anhang 1
+
+eingefügt
+
+2024-22
+
+01.10.2024
+
+01.11.2024
+
+Anhang 741.012A1
+
+aufgehoben
+
+2024-22
+
 5
 
 741.012
@@ -390,6 +440,26 @@ eingefügt
 
 2022-23
 
+Art. 9b
+
+01.10.2024
+
+01.11.2024
+
+eingefügt
+
+2024-22
+
+Anhang 1
+
+01.10.2024
+
+01.11.2024
+
+eingefügt
+
+2024-22
+
 Anhang 741.012A1
 
 31.03.2020
@@ -420,6 +490,16 @@ Inhalt geändert
 
 2022-23
 
+Anhang 741.012A1
+
+01.10.2024
+
+01.11.2024
+
+aufgehoben
+
+2024-22
+
 6
 
 Kanton Appenzell Innerrhoden
@@ -427,27 +507,28 @@ Kanton Appenzell Innerrhoden
 741.012-A1
 
 Anhang
-(Stand 1. Juli 2022)
+(Stand 1. Oktober 2024)
 
 Parkplätze A
-Zielparkplatz, Parzelle Nr. 221, Bezirk Appenzell
-Brauereiparkplatz, Parzellen Nr. 203, Bezirk Appenzell, und Nr. 25, Bezirk
-Rüte
-Hallenbadparkplatz, Parzellen Nr. 1489, Bezirk Appenzell, und Nr. 1982, Bezirk Rüte
+Zielparkplatz, Parzelle Nr. 221, Grundbuchkreis Appenzell
+Brauereiparkplatz, Parzellen Nr. 203, Grundbuchkreis Appenzell, und Nr. 25,
+Grundbuchkreis Rüte
+Hallenbadparkplatz, Parzellen Nr. 1489, Grundbuchkreis Appenzell, und
+Nr. 1982, Grundbuchkreis Rüte
 Parkplätze zwischen Wühre- und Jakob Signer-Strasse auf der Parzelle
-Nr. 1859, Bezirk Appenzell
-Spitalparkplätze auf der Parzelle Nr. 1144, Bezirk Appenzell
+Nr. 1859, Grundbuchkreis Appenzell
+Spitalparkplätze auf der Parzelle Nr. 1144, Grundbuchkreis Appenzell
 Parkplätze B
-Parkplatz auf der Parzelle Nr. 377, Bezirk Schwende
-Parkplatz auf der Parzelle Nr. 488, Bezirk Schwende
-Parkplatz auf der Parzelle Nr. 1296, Bezirk Schwende
-Parkplatz auf der Parzelle Nr. 1297, Bezirk Schwende
-Parkplatz auf der Parzelle Nr. 232, Bezirk Gonten
-Parkplatz auf der Parzelle Nr. 1256, Bezirk Gonten
-Parkplatz auf der Parzelle Nr. 1012, Bezirk Gonten
-Parkplatz auf der Parzelle Nr. 576, Bezirk Schwende
-Parkplatz auf der Parzelle Nr. 577, Bezirk Schwende
-Parkplatz auf der Parzelle Nr. 327, Bezirk Schwende
+Parkplatz auf der Parzelle Nr. 377, Grundbuchkreis Schwende
+Parkplatz auf der Parzelle Nr. 488, Grundbuchkreis Schwende
+Parkplatz auf der Parzelle Nr. 1296, Grundbuchkreis Schwende
+Parkplatz auf der Parzelle Nr. 1297, Grundbuchkreis Schwende
+Parkplatz auf der Parzelle Nr. 232, Grundbuchkreis Gonten
+Parkplatz auf der Parzelle Nr. 1256, Grundbuchkreis Gonten
+Parkplatz auf der Parzelle Nr. 1012, Grundbuchkreis Gonten
+Parkplatz auf der Parzelle Nr. 576, Grundbuchkreis Schwende
+Parkplatz auf der Parzelle Nr. 577, Grundbuchkreis Schwende
+Parkplatz auf der Parzelle Nr. 327, Grundbuchkreis Schwende
 
 1
 
@@ -463,5 +544,15 @@ Parkplatz auf der Parzelle Nr. 1802, Grundbuchkreis Rüte
 Parkplatz auf der Parzelle Nr. 1803, Grundbuchkreis Rüte
 Parkplatz auf der Parzelle Nr. 2388, Grundbuchkreis Rüte
 Parkplatz auf der Parzelle Nr. 2387, Grundbuchkreis Rüte
+
+Parkplätze D
+Parkplatz auf der Parzelle Nr. 125, Grundbuchkreis Schwende
+Parkplatz auf der Parzelle Nr. 685, Grundbuchkreis Schwende
+Parkplatz auf der Parzelle Nr. 692, Grundbuchkreis Schwende
+Parkplatz auf der Parzelle Nr. 705, Grundbuchkreis Schwende
+Parkplatz auf der Parzelle Nr. 755, Grundbuchkreis Schwende
+Parkplatz auf der Parzelle Nr. 811, Grundbuchkreis Schwende
+Parkplatz auf der Parzelle Nr. 1066, Grundbuchkreis Schwende
+Parkplatz auf der Parzelle Nr. 1252 Grundbuchkreis Schwende
 
 2
