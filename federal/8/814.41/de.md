@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Lärmschutz-Verordnung vom 15. Dezember 1986 (LSV)"
 short: "LSV"
 lang: "de"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20231101/de/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20231101-de-xml-4.xml"
+version: "2024-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20241101/de/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20241101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Lärmschutz-Verordnung
 
 (LSV)
 
-vom 15. Dezember 1986 (Stand am 1. November 2023)
+vom 15. Dezember 1986 (Stand am 1. November 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -1095,6 +1095,12 @@ ti = Ti/B
 - b. bei schwach hörbarem Impulsgehalt 2;
 - c. bei deutlich hörbarem Impulsgehalt 4;
 - d. bei stark hörbarem Impulsgehalt 6.
+
+### 34 Luft/Wasser-Wärmepumpen
+
+<sup>1</sup> Für die Ermittlung des Beurteilungspegels bei Luft/Wasser-Wärmepumpen, die überwiegend der Raumheizung oder der Erwärmung von Trinkwasser dienen, ist der Schallleistungspegel bei 2°C Aussentemperatur massgebend.
+
+<sup>2</sup> Das BAFU empfiehlt entsprechend dem Stand der Technik geeignete Mess- und Berechnungsverfahren für Luft/Wasser-Wärmepumpen.
 
 Anhang 7
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Noise Abatement Ordinance of 15 December 1986 (NAO)"
 short: "NAO"
 lang: "en"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20231101/en/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20231101-en-xml-2.xml"
+version: "2024-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20241101/en/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20241101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Noise Abatement Ordinance
 
 (NAO)
 
-of 15 December 1986 (Status as of 1 November 2023)
+of 15 December 1986 (Status as of 1 November 2024)
 
 The Swiss Federal Council,
 
@@ -50,7 +50,7 @@ It does not regulate:
 - a. protection against noise originating from an industrial site as long as this only affects industrial buildings and dwellings within the site;
 - b. protection against infra- and ultrasound.
 
-<sup>4</sup> ...[^2]
+<sup>4</sup> …[^2]
 
 ###### Art. 2 Definitions
 
@@ -1096,6 +1096,12 @@ ti = Ti/B
 - b. for weakly audible pulse content 2
 - c. for clearly audible pulse content 4
 - d. for strongly audible pulse content 6.
+
+### 34 Air-to-Water Heat Pumps
+
+<sup>1</sup> In order to determine the rating sound level in the case of air-to-water heat pumps that are primarily used for space heating or for heating drinking water the sound power level at an outdoor temperature of 2°C is decisive.
+
+<sup>2</sup> The FOEN shall recommend suitable measurement and calculation procedures for air-to-water heat pumps in accordance with the state of the art.
 
 Annex 7
 
