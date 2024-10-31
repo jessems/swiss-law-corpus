@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "931.110"
 title: "Dekret zum Waldgesetz des Kantons Aargau"
 lang: "de"
-version: "2019-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/931.110/versions/2681/show_as_json"
+version: "2024-11-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/931.110/versions/3652/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/972"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Dekret<br>zum Waldgesetz des Kantons Aargau
 
 (Walddekret, AWaD)
 
-Vom 03.11.1998 (Stand 01.01.2019)
+Vom 03.11.1998 (Stand 01.11.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
-gestützt auf die §§ 8 und 25 des Waldgesetzes des Kantons Aargau (AWaG) vom 1. Juli 1997[^1], \*
+gestützt auf die §§ 8, 25 und 26 des Waldgesetzes des Kantons Aargau (AWaG) vom 1. Juli 1997[^1], \*
 
 beschliesst:
 
@@ -60,7 +60,7 @@ beschliesst:
 
 <sup>1</sup> Die Beiträge an die Aufwendungen für Aufsichts-, Vollzugs- und Kontrollaufgaben der Revierförsterinnen und Revierförster werden jährlich ausgerichtet und berechnen sich wie folgt: \*
 
-- a) \* für Aufsichts- und Vollzugsaufgaben gemäss den §§ 4–7, 10–15 und 22 AWaG Fr. 20.– pro Hektare für Waldungen, die gemäss § 27 AWaG zwingend zu einem von einer Revierförsterin oder einem Revierförster geleiteten Betrieb gehören, Fr. 25.– pro Hektare für die übrigen Waldungen,
+- a) \* für Aufsichts- und Vollzugsaufgaben gemäss den §§ 4–7, 10–14 und 22 AWaG Fr. 20.– pro Hektare für Waldungen, die gemäss § 27 AWaG zwingend zu einem von einer Revierförsterin oder einem Revierförster geleiteten Betrieb gehören, Fr. 25.– pro Hektare für die übrigen Waldungen,
 - b) \* für die Überwachung der Holznutzung gemäss den §§ 17–19 AWaG Fr. 1.50 pro Festmeter Hiebsatz gemäss rechtsgültigem Betriebsplan für die Waldflächen, die gemäss § 27 AWaG zwingend zu einem von einer Revierförsterin oder einem Revierförster geleiteten Betrieb gehören,
 - c) \* für die Privatwaldbetreuung gemäss den §§ 17 und 23 AWaG Fr. 22.– pro Waldeigentümerin oder -eigentümer im kleinflächigen Waldeigentum,
 - d) \* für die Öffentlichkeitsarbeit gemäss § 23 AWaG Fr. 2.– pro Einwohnerin und Einwohner in Gemeinden, in denen die Revierförsterin oder der Revierförster für die Betreuung des kleinflächigen Waldeigentums gewählt ist, maximal Fr. 10'000.– pro Forstrevier.
@@ -69,13 +69,19 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat kann die Beiträge der Teuerung anpassen.
 
-###### § 5 Beiträge an die Waldpflege
+###### § 5 Beiträge an die Wald- und Schutzwaldpflege \*
 
-<sup>1</sup> Die Beiträge an die im Interesse der nachhaltigen Waldentwicklung notwendige Pflege im Jungwald und in Waldungen mit speziellen Schutzfunktionen decken unter Einschluss allfälliger Bundesbeiträge und nach Abzug allfälliger Erlöse maximal 70 % der Kosten.
+<sup>1</sup> Die Beiträge an die im Interesse der nachhaltigen Waldentwicklung notwendige Pflege im Jungwald decken unter Einschluss allfälliger Bundesbeiträge und nach Abzug allfälliger Erlöse maximal 70 % der Kosten. \*
+
+<sup>1<sup>bis</sup></sup> Die Beiträge an Pflegemassnahmen zu Gunsten des Schutzwalds decken unter Einschluss allfälliger Bundes- und Nutzniessendenbeiträge und nach Abzug allfälliger Erlöse maximal 100 % der Kosten. \*
 
 <sup>2</sup> Der Regierungsrat kann für die Anrechnung der Kosten Pauschalansätze festlegen.
 
 ###### § 6 \* …
+
+###### § 6a \* Beiträge der Gemeinden
+
+<sup>1</sup> Die Einwohnergemeinden beteiligen sich an den Beiträgen für Pflegemassnahmen zu Gunsten des Schutzwalds mit maximal 20 % der Kosten.
 
 ###### § 7 Publikation, Inkrafttreten, Aufhebung bisherigen Rechts
 
@@ -113,6 +119,12 @@ i.V. Meier
 | 20.11.2018 | 01.01.2019 | § 4 Abs. 1, lit. c) | eingefügt | 2018/7-21 |
 | 20.11.2018 | 01.01.2019 | § 4 Abs. 1, lit. d) | eingefügt | 2018/7-21 |
 | 20.11.2018 | 01.01.2019 | § 4 Abs. 1<sup>bis</sup> | eingefügt | 2018/7-21 |
+| 07.11.2023 | 01.11.2024 | Ingress | geändert | 2024/08-02 |
+| 07.11.2023 | 01.11.2024 | § 4 Abs. 1, lit. a) | geändert | 2024/08-02 |
+| 07.11.2023 | 01.11.2024 | § 5 | Titel geändert | 2024/08-02 |
+| 07.11.2023 | 01.11.2024 | § 5 Abs. 1 | geändert | 2024/08-02 |
+| 07.11.2023 | 01.11.2024 | § 5 Abs. 1<sup>bis</sup> | eingefügt | 2024/08-02 |
+| 07.11.2023 | 01.11.2024 | § 6a | eingefügt | 2024/08-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -120,14 +132,20 @@ i.V. Meier
 |---|---|---|---|---|
 | Erlass | 03.11.1998 | 01.03.1999 | Erstfassung | 1999 S. 16 |
 | Ingress | 02.07.2002 | 01.01.2003 | geändert | 2002 S. 398 |
+| Ingress | 07.11.2023 | 01.11.2024 | geändert | 2024/08-02 |
 | § 2 Abs. 3 | 20.11.2018 | 01.01.2019 | geändert | 2018/7-21 |
 | § 4 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | 2018/7-21 |
 | § 4 Abs. 1, lit. a) | 20.11.2018 | 01.01.2019 | geändert | 2018/7-21 |
+| § 4 Abs. 1, lit. a) | 07.11.2023 | 01.11.2024 | geändert | 2024/08-02 |
 | § 4 Abs. 1, lit. b) | 20.11.2018 | 01.01.2019 | geändert | 2018/7-21 |
 | § 4 Abs. 1, lit. c) | 20.11.2018 | 01.01.2019 | eingefügt | 2018/7-21 |
 | § 4 Abs. 1, lit. d) | 20.11.2018 | 01.01.2019 | eingefügt | 2018/7-21 |
 | § 4 Abs. 1<sup>bis</sup> | 20.11.2018 | 01.01.2019 | eingefügt | 2018/7-21 |
+| § 5 | 07.11.2023 | 01.11.2024 | Titel geändert | 2024/08-02 |
+| § 5 Abs. 1 | 07.11.2023 | 01.11.2024 | geändert | 2024/08-02 |
+| § 5 Abs. 1<sup>bis</sup> | 07.11.2023 | 01.11.2024 | eingefügt | 2024/08-02 |
 | § 6 | 02.07.2002 | 01.01.2003 | aufgehoben | 2002 S. 398 |
+| § 6a | 07.11.2023 | 01.11.2024 | eingefügt | 2024/08-02 |
 
 [^1]: SAR 931.100
 [^2]: AGS Bd. 11 S. 457; Bd. 12 S. 643; Bd. 13 S. 268; Bd. 14 S. 698; 1996 S. 62 (SAR 785.110)
