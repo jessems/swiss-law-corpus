@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/646"
 title: "Verordnung vom 29. September 2017 über den internationalen automatischen Austausch länderbezogener Berichte multinationaler Konzerne (ALBAV)"
 short: "ALBAV"
 lang: "de"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/646/20230801/de/xml/fedlex-data-admin-ch-eli-cc-2017-646-20230801-de-xml-3.xml"
+version: "2024-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/646/20241101/de/xml/fedlex-data-admin-ch-eli-cc-2017-646-20241101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den internationalen automatischen Austausch länderbezogener
 
 (ALBAV)
 
-vom 29. September 2017 (Stand am 1. August 2023)
+vom 29. September 2017 (Stand am 1. November 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -59,7 +59,7 @@ Der länderbezogene Bericht enthält, gegliedert nach Staaten und Hoheitsgebiete
 
 ###### Art. 2[^2] Wahlmöglichkeiten (Art. 3 Abs. 2 ALBAG)
 
-Sehen die OECD-Leitlinien vom 7. Oktober 2022[^3] für den länderbezogenen Bericht Wahlmöglichkeiten vor, so können diese von jedem berichtenden Rechtsträger in Anspruch genommen werden.
+Sehen die OECD-Leitlinien vom 24. Mai 2024[^3] für den länderbezogenen Bericht Wahlmöglichkeiten vor, so können diese von jedem berichtenden Rechtsträger in Anspruch genommen werden.
 
 ###### Art. 3 Schwellenwert für die Pflicht zur Erstellung eines länderbezogenen Berichts (Art. 6 ALBAG)
 
@@ -136,6 +136,6 @@ Tabelle 3
 | Bitte geben Sie hier kurz alle weiteren Informationen oder Erläuterungen an, die Sie für notwendig erachten oder die das Verständnis der vorgeschriebenen Informationen im länderbezogenen Bericht erleichtern können. *[**Please include any further brief information or explanation you consider necessary or that would facilitate the understanding of the compulsory information provided in the Country-by-Country Report.]* |
 
 [^1]: SR 654.1
-[^2]: Fassung gemäss Ziff. I der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 350).
-[^3]: Die OECD-Leitlinien können bei der ESTV kostenlos abgerufen werden unter www.estv.admin.ch > Internationales Steuerrecht > Country-by-Country-Reporting CbCR > CbCR-Publikationen > OECD > OECD-Leitlinien zur Umsetzung der länderbezogenen Berichterstattung (Originaltext in Französisch und Englisch).
+[^2]: Fassung gemäss Ziff. I der V vom 27. Sept. 2024, in Kraft seit 1. Nov. 2024 (AS 2024 533).
+[^3]: Die OECD-Leitlinien können bei der ESTV kostenlos abgerufen werden unter: www.estv.admin.ch > Internationales Steuerrecht > Country-by-Country-Reporting CbCR > CbCR-Publikationen > OECD > OECD-Leitlinien zur Umsetzung der länderbezogenen Berichterstattung (Originaltext in Französisch und Englisch).
 [^4]: Die Art der sonstigen Tätigkeiten des konstitutiven Rechtsträgers des multinationalen Konzerns ist als zusätzliche Information in Tabelle 3 anzugeben.
