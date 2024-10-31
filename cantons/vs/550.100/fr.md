@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.100"
 title: "Verordnung zum Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.100/versions/2828/show_as_json"
+version: "2024-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.100/versions/3590/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32187"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>de la loi sur la police cantonale
 
 (OPol)
 
-du 20.12.2017 (état 01.01.2020)
+du 20.12.2017 (état 01.11.2024)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -51,7 +51,9 @@ ordonne:[^1]
 
 <sup>3</sup> Le commandant et les officiers d'état-major forment le commandement.
 
-<sup>4</sup> Les unités collaborent et s'appuient réciproquement.
+<sup>4</sup> La police cantonale dispose de structures opérationnelles additionnelles dont la responsabilité incombe à un officier. Elles sont définies dans une instruction de service. \*
+
+<sup>5</sup> Les unités collaborent et s'appuient réciproquement. \*
 
 ###### Art. 3 Missions générales
 
@@ -65,14 +67,27 @@ ordonne:[^1]
 
 ###### Art. 4 Gendarmerie a) Organisation
 
-<sup>1</sup> La gendarmerie comprend:
+<sup>1</sup> La gendarmerie est organisée territorialement et comprend: \*
 
 - a) trois arrondissements régionaux, soit l'arrondissement du Haut-Valais, du Valais central et du Bas-Valais;
 - b) des sections spécialisées, soit:
   -  la section unités spéciales,
-  -  la section circulation.
+  -  la section circulation,
+  -  la section d'action rapide.
 
-###### Art. 5 b) Arrondissements régionaux
+<sup>2</sup> Chaque arrondissement se subdivise en bases territoriales et postes dont le nombre, l'importance et l'emplacement sont fixés selon les besoins du service. \*
+
+###### Art. 4a \* b) Tâches
+
+<sup>1</sup> La gendarmerie est chargée d'assurer le maintien de l'ordre et la sécurité publique. Elle exécute notamment les tâches de la police de sécurité, de proximité ainsi que de circulation.
+
+<sup>2</sup> Elle exerce les tâches d'enquête qui n'exigent pas l'intervention de la police judiciaire.
+
+<sup>3</sup> Elle exerce les tâches de police administrative qui sont attribuées à la police cantonale par la législation spéciale.
+
+<sup>4</sup> Elle assure la permanence d’intervention 24h/24.
+
+###### Art. 5 c) Arrondissements régionaux \*
 
 <sup>1</sup> Chaque arrondissement régional comprend:
 
@@ -80,30 +95,35 @@ ordonne:[^1]
 - b) des bases territoriales A, des bases territoriales B et des postes, qui assurent principalement les tâches de la police de proximité, de la police administrative et effectuent les constats et enquêtes judiciaires de leur compétence. Les bases territoriales A offrent un service de guichet régulier. Les bases territoriales B et les postes offrent un service de guichet restreint;
 - c) un bureau de conduite d'arrondissement qui assure la planification, la coordination opérationnelle ainsi que la supervision administrative de l'arrondissement.
 
-###### Art. 6 c) Section unités spéciales
+###### Art. 6 d) Section unités spéciales \*
 
 <sup>1</sup> La section unités spéciales comprend:
 
 - a) un groupe d'intervention;
 - b) un groupe canin;
-- c) un groupe renvois;
+- c) \* un groupe aéroport et migration;
+- d) \* un groupe montagne.
 
-<sup>2</sup> La section unités spéciales appuie les unités opérationnelles lors d'interventions à risques. Elle coordonne également les renvois en matière de migrations.
+<sup>2</sup> La section unités spéciales appuie les unités opérationnelles lors d'interventions à risques. Elle assure la police aéroportuaire et coordonne les renvois en matière de migrations. \*
 
-###### Art. 7 d) Section circulation
+###### Art. 7 e) Section circulation \*
 
 <sup>1</sup> La section circulation comprend:
 
 - a) des groupes techniques;
-- b) un groupe chargé du centre de compétences du trafic lourd;
+- b) \* des groupes chargés des centres de compétences du trafic lourd;
 - c) un groupe de prévention routière;
 - d) un groupe chargé du bureau de la circulation.
 
 <sup>2</sup> La section circulation appuie les arrondissements de gendarmerie lors de contrôles spécifiques et techniques liés à la circulation routière. Elle coordonne également les activités d'éducation et de prévention routière et gère les tâches administratives liées notamment aux constats d'accident et d'infractions.
 
+###### Art. 7a \* f) Section d'action rapide
+
+<sup>1</sup> La section d’action rapide comprend des groupes chargés de combattre la criminalité de rue et les phénomènes sériels, de renforcer la présence dissuasive sur le terrain ainsi que de lutter contre la criminalité transfrontalière. Elle garantit en outre une capacité d'intervention rapide face à tout événement entravant l’espace public.
+
 ###### Art. 8 Police judiciaire a) Organisation
 
-<sup>1</sup> La police judiciaire comprend:
+<sup>1</sup> La police judiciaire est organisée territorialement elle comprend: \*
 
 - a) trois arrondissements régionaux, soit l'arrondissement du Haut-Valais, du Valais central et du Bas-Valais;
 - b) des sections spécialisées, soit:
@@ -112,31 +132,50 @@ ordonne:[^1]
   -  la section stupéfiants,
   -  la section d'appui opérationnel,
   -  la section mineurs et moeurs,
-  -  la section renseignement, analyse et documentation.
+  -  la section renseignement, analyse et documentation,
+  -  la section cybercriminalité.
 
-###### Art. 9 b) Arrondissements régionaux
+<sup>2</sup> La police judiciaire est l'unité compétente pour collaborer avec l'Office fédéral de la police pour l'exécution de la loi fédérale instituant des mesures visant au maintien de la sûreté intérieure (LMSI), demander de prononcer des mesures visant à empêcher les activités terroristes et procéder à l'exécution et aux contrôles de ces mesures. \*
+
+###### Art. 8a \* b) Tâches
+
+<sup>1</sup> La police judiciaire:
+
+- a) exerce les tâches d'enquête dans les affaires dont l'importance, la complexité ou la nature particulière exigent son intervention;
+- b) coordonne l'activité dans le domaine judiciaire.
+
+<sup>2</sup> La répartition des tâches entre gendarmerie et police judiciaire fait l'objet d'une instruction de service interne à la police cantonale.
+
+<sup>3</sup> La police judiciaire assure un service de piquet 24h/24.
+
+###### Art. 9 c) Arrondissements régionaux \*
 
 <sup>1</sup> Chaque arrondissement régional prévient les infractions, les recherche, les constate et enquête. Il recueille les indices et les preuves, recherche les auteurs, établit leur identité et les met à disposition de la justice.
 
 <sup>2</sup> Dans les limites de ses compétences, il coordonne les enquêtes menées sur son territoire.
 
-###### Art. 10 c) Section d'identité judiciaire
+<sup>3</sup> Il est également responsable: \*
+
+- a) des tâches dévolues à la police cantonale selon la législation sur la prostitution;
+- b) de conduire et coordonner la gestion de la menace.
+
+###### Art. 10 d) Section d'identité judiciaire \*
 
 <sup>1</sup> La section d'identité judiciaire recherche les traces et indices sur les lieux des infractions et les exploite. Elle identifie les personnes vivantes et mortes.
 
-###### Art. 11 d) Section financière
+###### Art. 11 e) Section financière \*
 
 <sup>1</sup> La section financière effectue les enquêtes importantes et complexes dans le domaine de la criminalité économique.
 
-<sup>2</sup> Dans les affaires de blanchiment d'argent et de crime organisé, elle conduit et coordonne l'action dans les différentes régions du canton.
+<sup>2</sup> Dans les affaires de blanchiment d'argent elle conduit et coordonne l'action dans les différentes régions du canton. \*
 
-###### Art. 12 e) Section stupéfiants
+###### Art. 12 f) Section stupéfiants \*
 
 <sup>1</sup> La section stupéfiants mène les enquêtes prioritairement inhérentes au trafic des stupéfiants.
 
 <sup>2</sup> Elle contrôle régulièrement les lieux fréquentés par les toxicomanes et collabore à la prévention, notamment avec les institutions spécialisées dans la lutte contre les addictions.
 
-###### Art. 13 f) Section d'appui opérationnel
+###### Art. 13 g) Section d'appui opérationnel \*
 
 <sup>1</sup> La section d'appui opérationnel comprend:
 
@@ -145,23 +184,29 @@ ordonne:[^1]
 
 <sup>2</sup> Elle seconde les unités dans la recherche du renseignement et dans la recherche ciblée de personnes ainsi que dans la mise en oeuvre de moyens techniques.
 
-###### Art. 14 g) Section mineurs et moeurs
+###### Art. 14 h) Section mineurs et moeurs \*
 
 <sup>1</sup> La section mineurs et moeurs traite les affaires concernant la délinquance juvénile et assure la coordination de la prévention.
 
 <sup>2</sup> Elle prend en charge les affaires de moeurs et procède aux auditions en application des mesures spéciales du code de procédure pénale suisse visant à protéger les victimes et les enfants.
 
-<sup>3</sup> Elle coordonne les tâches confiées à la police cantonale selon la législation sur la prostitution et les enquêtes en matière de traite des êtres humains.
+<sup>3</sup> … \*
 
-###### Art. 15 h) Section renseignement, analyse et documentation
+###### Art. 15 i) Section renseignement, analyse et documentation \*
 
 <sup>1</sup> La section renseignement, analyse et documentation comprend:
 
-- a) un groupe d'investigations spéciales et de lutte contre la violence lors de manifestations sportives;
+- a) \* un groupe d'investigations spéciales et de lutte contre la violence lors de manifestations sportives qui constitue l’organe d’exécution cantonale au sens de la loi fédérale sur le renseignement;
 - b) un groupe de coordination et de documentation;
-- c) un groupe investigation numérique.
+- c) \* un groupe armes, explosifs et entreprises de sécurité.
 
-<sup>2</sup> Elle collecte, traite et exploite de manière permanente le renseignement et les statistiques au profit des unités opérationnelles et du commandement.
+<sup>2</sup> Elle collecte, traite et exploite de manière permanente le renseignement et les statistiques au profit des unités opérationnelles et du commandement. Elle assure, sur le plan cantonal, le point d’entrée et la coordination en matière de crime organisé et de lutte contre les organisations criminelles. \*
+
+###### Art. 15a \* j) Section cybercriminalité
+
+<sup>1</sup> La section cybercriminalité effectue les enquêtes importantes et complexes dans le domaine de la criminalité informatique.
+
+<sup>2</sup> Elle appuie les unités opérationnelles dans la saisie et l’exploitation des données et des traces numériques.
 
 ###### Art. 16 Bureau de conduite
 
@@ -169,9 +214,7 @@ ordonne:[^1]
 
 <sup>2</sup> Le bureau de conduite est dirigé par le remplaçant du chef de l'unité.
 
-###### Art. 17 Structures opérationnelles additionnelles
-
-<sup>1</sup> La police cantonale dispose de structures opérationnelles additionnelles, mobilisées par le commandant en cas de nécessité et dont la responsabilité incombe à un officier.
+###### Art. 17 \* …
 
 ###### Art. 18 Service de piquet
 
@@ -181,7 +224,7 @@ ordonne:[^1]
 
 ###### Art. 19 Direction et controlling
 
-<sup>1</sup> L'unité direction et controlling fournit un appui direct au commandant, notamment dans les domaines de la gestion des ressources humaines, du suivi des dossiers stratégiques du corps de police et du controlling du service.
+<sup>1</sup> L'unité direction et controlling fournit un appui direct au commandant, notamment dans les domaines de la gestion des ressources humaines, du suivi des dossiers stratégiques du corps de police, du secrétariat du commandant et du controlling du service. \*
 
 <sup>2</sup> Le chef de l'unité fonctionne en qualité d'adjoint du commandant.
 
@@ -189,19 +232,91 @@ ordonne:[^1]
 
 <sup>1</sup> L'unité communication et prévention est chargée de la communication interne et externe au corps de police ainsi que de la prévention de la criminalité. Elle informe la population par l'intermédiaire des médias et de l'Internet.
 
-###### Art. 21 Planification
+###### Art. 21 Planification a) Organisation \*
 
-<sup>1</sup> L'unité planification gère la centrale d'engagement de la police cantonale, qui fonctionne également comme centrale cantonale d'alerte et d'alarme, et sa redondance. Elle est également chargée de la formation de base et continue, ainsi que de la planification de la gestion de crises.
+<sup>1</sup> L’unité planification comprend un bureau de conduite et trois sections, à savoir: \*
+
+- a) \* la centrale d'engagement;
+- b) \* la section formation de base;
+- c) \* la section formation continue.
 
 <sup>2</sup> Le chef de l'unité fonctionne comme chef d'état-major de crise de la police cantonale en cas de nécessité.
 
-###### Art. 22 Administration et affaires juridiques
+###### Art. 21a \* b) Centrale d'engagement
 
-<sup>1</sup> L'unité administration et affaires juridiques est chargée des dossiers juridiques et législatifs, de la gestion financière, des séquestres et de la chancellerie. Elle gère également le bureau cantonal des armes et veille à l'application de la législation sur les entreprises de sécurité.
+<sup>1</sup> Elle assure:
 
-###### Art. 23 Logistique
+- a) la permanence des tous les appels téléphoniques, de détresse, d'urgence et de l'écoute radiophonique;
+- b) la gestion et surveillance du trafic routier sur le plan cantonal;
+- c) le déclenchement des alertes et alarmes au sens de l'ordonnance sur la protection de la population et la gestion des situations particulières et extraordinaires.
 
-<sup>1</sup> L'unité logistique est chargée du soutien matériel, informatique et technique (télécommunications) du corps, de la gestion des locaux, de l'intendance, du garage et de l'entretien des véhicules.
+Elle dispose d’une redondance.
+
+<sup>2</sup> Elle déclenche immédiatement tous les moyens appropriés en coordination avec les partenaires de la sécurité et du domaine sanitaire.
+
+###### Art. 21b \* c) Section formation de base
+
+<sup>1</sup> La section est chargée de la formation de base des aspirants de police durant leur première année de formation.
+
+###### Art. 21c \* d) Section formation continue
+
+<sup>1</sup> La section est chargée de la formation continue de l'ensemble du corps de police et du suivi des aspirants durant leur deuxième année de formation.
+
+<sup>2</sup> Elle est composée du groupe tir et sécurité personnelle.
+
+<sup>3</sup> Elle organise et conduit la session cantonale de l’examen professionnel fédérale de policier (Brevet fédéral).
+
+###### Art. 22 Administration et affaires juridiques a) Organisation \*
+
+<sup>1</sup> L'unité administration et affaires juridiques comprend un bureau de conduite et deux sections, à savoir: \*
+
+- a) \* la section comptabilité et chancellerie;
+- b) \* la section affaires juridiques.
+
+###### Art. 22a \* b) Section comptabilité et chancellerie
+
+<sup>1</sup> La section comptabilité et chancellerie comprend:
+
+- a) un groupe comptabilité;
+- b) un groupe chancellerie.
+
+<sup>2</sup> Elle est en charge de la gestion financière de la police cantonale, de la réception de l’hôtel de police ainsi que du traitement du courrier et des réquisitions administratives.
+
+###### Art. 22b \* c) Section affaires juridiques
+
+<sup>1</sup> La section affaires juridiques comprend:
+
+- a) un groupe juridique;
+- b) un groupe séquestres.
+
+<sup>2</sup> Elle est en charge des aspects juridiques et législatifs relevant de la compétence de la police cantonale. Elle veille également à l'application de la législation en matière d'armes, d'entreprises de sécurité et de séquestres.
+
+###### Art. 23 Logistique a) Organisation \*
+
+<sup>1</sup> L'unité logistique est chargée du support général au corps. Elle est composée d'un bureau de conduite et de trois sections, à savoir: \*
+
+- a) \* la section matériel, garage et soutien;
+- b) \* la section informatique;
+- c) \* la section technique et télécommunication.
+
+<sup>2</sup> En collaboration avec le Service immobilier et patrimoine, elle est en charge de la gestion immobilière de la police cantonale. \*
+
+###### Art. 23a \* b) Section matériel, garage et soutien
+
+<sup>1</sup> La section matériel, garage et soutien comprend:
+
+- a) un groupe matériel;
+- b) un groupe garage.
+
+<sup>2</sup> Elle est en charge des acquisitions et de la gestion des équipements du corps, notamment des uniformes, de l’armement, du parc automobile de la police cantonale, ainsi que de la gestion de la cafétéria de l'Hôtel de police et du soutien lors des engagements opérationnels.
+
+###### Art. 23b \* c) Section informatique
+
+<sup>1</sup> La section informatique est en charge de la mise en place et de la gestion des infrastructures informatiques et des logiciels ainsi que de la sécurité informatique de la police cantonale. Elle est également en charge des acquisitions et de la gestion du parc informatique de la police cantonale. Elle collabore étroitement avec le Service cantonal de l’informatique.
+
+###### Art. 23c \* d) Section technique et télécommunication
+
+<sup>1</sup> La section technique et télécommunication assume la fonction d’opérateur cantonal du réseau national de télécommunication. Elle est également en charge des acquisitions et de la gestion générale de tous les équipements techniques et électroniques de la police cantonale.
 
 ###### Art. 24 Organisation
 
@@ -363,7 +478,7 @@ ordonne:[^1]
 
 ###### Art. 41 Indemnité lors de la cessation des rapports de service
 
-<sup>1</sup> Les policiers qui démissionnent ou sont licenciés par leur faute avant d'avoir accompli cinq années de service sont en principe redevables d'un montant de 50'000 francs, correspondant à une participation aux frais de formation professionnelle assumés par le canton. Ce montant est réduit proportionnellement aux années effectives de service.
+<sup>1</sup> Les policiers qui démissionnent ou sont licenciés par leur faute avant d'avoir accompli trois années de service sont en principe redevables d'un montant de 50'000 francs, correspondant à une participation aux frais de formation de base assumés par le canton. Ce montant est réduit proportionnellement aux années effectives de service. \*
 
 ###### Art. 42 Congés, vacances et heures supplémentaires
 
@@ -388,7 +503,7 @@ ordonne:[^1]
 - a) les collaborateurs civils;
 - b) les assistants de sécurité publique.
 
-<sup>2</sup> Ils peuvent être appelés à prêter serment.
+<sup>2</sup> Les assistants de sécurité publique sont assermentés. Le commandant désigne les collaborateurs civils à assermenter. \*
 
 ###### Art. 46 Conditions d'admission
 
@@ -400,11 +515,7 @@ ordonne:[^1]
 
 <sup>2</sup> La mission attribuée au sein du corps définit la formation professionnelle souhaitée.
 
-###### Art. 47 Collaborateurs civils
-
-<sup>1</sup> Les collaborateurs civils assermentés sont notamment les analystes financiers, les spécialistes en investigations criminelles, les collaborateurs techniques du centre de compétences du trafic lourd, les porte-paroles.
-
-<sup>2</sup> Les collaborateurs civils qui fournissent un soutien au corps de police, notamment le personnel administratif, les employés du garage de la police, les intendants et le personnel de conciergerie, ne sont pas assermentés.
+###### Art. 47 \* …
 
 ###### Art. 48 Assistant de sécurité publique a) Conditions d'admission
 
@@ -463,7 +574,7 @@ ordonne:[^1]
 
 ###### Art. 54 Examen et sélection
 
-<sup>1</sup> Les candidats qui satisfont aux conditions d'admission sont convoqués à un examen. Celui-ci comprend notamment des tests de langues, de sport, des tests psychologiques et psychométriques ainsi que des entretiens d'embauche.
+<sup>1</sup> Les candidats qui satisfont aux conditions d'admission intègrent le processus de sélection qui comprend notamment des tests de langues, de sport et psychométriques, des entretiens, une évaluation psychologique et un examen médical. \*
 
 <sup>2</sup> La sélection se déroule par phases éliminatoires.
 
@@ -473,21 +584,35 @@ ordonne:[^1]
 
 <sup>2</sup> Sont réservées les règles relatives au centre de formation.
 
+<sup>3</sup> L'organisation de la phase de formation pratique est placée sous la responsabilité de la police cantonale en application et dans le respect des directives fédérales en la matière. \*
+
+<sup>4</sup> Les aspirants disposent des compétences de la police cantonale sous réserve des dispositions d’application définies par le commandant. \*
+
 ###### Art. 56 Heures supplémentaires et indemnités
 
-<sup>1</sup> Durant la période de formation, les aspirants doivent tout leur temps à leur formation. Les heures supplémentaires ne sont pas compensées; les heures de nuit et les activités hors du plan de formation font partie intégrante de la formation.
+<sup>1</sup> Durant la période de formation en école, les aspirants doivent tout leur temps à leur formation. Les heures supplémentaires ne sont pas compensées; les heures de nuit et les activités hors du plan de formation font partie intégrante de la formation. \*
+
+<sup>1<sup>bis</sup></sup> Durant la période de formation pratique au sein du corps, les aspirants sont soumis aux mêmes règles que les policiers en ce qui concerne la comptabilisation du temps de travail. \*
 
 <sup>2</sup> Sauf directives particulières du commandant, les aspirants n'ont droit à aucune indemnité au sens de l'ordonnance sur le traitement et les indemnités.
 
-###### Art. 57 Rapports de travail
+###### Art. 57 Rapports de service \*
 
-<sup>1</sup> L'engagement des aspirants est de durée déterminée.
+<sup>1</sup> L'engagement des aspirants dure au maximum jusqu'à l'obtention du brevet fédéral de policier. \*
 
-<sup>2</sup> Sauf convention contraire, l'engagement peut être résilié par chaque partie moyennant un délai de congé de sept jours durant les trois premiers mois. Après ce terme, le délai de résiliation est d'un mois jusqu'à la fin de la formation.
+<sup>2</sup> Le temps d'essai est de six mois. Après ce terme, le délai de résiliation est d'un mois jusqu'à la fin de la formation. \*
 
-<sup>3</sup> Les aspirants qui démissionnent ou qui sont licenciés pendant leur formation par leur faute sont redevables d'une indemnité maximale de 50'000 francs, fixée proportionnellement à la durée de la formation suivie.
+<sup>3</sup> Les aspirants qui démissionnent ou qui sont licenciés pendant leur formation par leur faute sont redevables d'une indemnité maximale de 50'000 francs, correspondant à une participation aux frais de formation de base assumés par le canton, fixée proportionnellement à la durée de la formation suivie. \*
 
-<sup>4</sup> La réussite de la période de formation ne donne pas droit à un engagement d'office.
+<sup>4</sup> La réussite de la période de formation, respectivement l'obtention du brevet fédéral, ne donne pas droit à un engagement d'office. \*
+
+## 4.4 Aspirants des polices municipales, des polices cantonales et de la police fédérale \*
+
+###### Art. 57a \*
+
+<sup>1</sup> La police cantonale peut accueillir les aspirants d'autres corps de police pour des formations ou des stages pratiques dans le cadre de la formation de base.
+
+<sup>2</sup> Lorsque des aspirants d’autres corps de police effectuent des stages pratiques au sein de la police cantonale, ils sont assimilés aux aspirants de la police cantonale en ce qui concerne l’organisation du travail et les compétences policières. Ils dépendent de leur corps d’appartenance pour les domaines relevant du droit du personnel et des assurances.
 
 # 5 Emoluments forfaitaires
 
@@ -500,6 +625,8 @@ ordonne:[^1]
 - c) d'intervention de la police cantonale, rendue nécessaire principalement par le comportement d'un particulier, ou par les actes de violence commis par des participants à une manifestation.
 
 <sup>2</sup> Un émolument forfaitaire journalier de 200 francs par agent est prélevé en cas d'engagement à titre préventif de la police cantonale lors d'un événement organisé dans un but économique, sportif, culturel ou autre. \*
+
+<sup>3</sup> L'ensemble des prestations facturées par la police cantonale sont définies dans un règlement validé par le Conseil d’Etat. \*
 
 # T1 Disposition transitoire
 
@@ -518,15 +645,165 @@ RCV BO/Abl. 52/2017
 | 03.04.2019 | 01.01.2019 | Art. 58 al. 2 | introduit | RO/AGS 2019-040 |
 | 18.12.2019 | 01.01.2020 | Art. 44 | titre modifié | RO/AGS 2020-011 |
 | 18.12.2019 | 01.01.2020 | Art. 44 al. 1 | modifié | RO/AGS 2020-011 |
+| 30.10.2024 | 01.11.2024 | Art. 2 al. 4 | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 2 al. 5 | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 4 al. 1 | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 4 al. 1, b), 2. | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 4 al. 1, b), 3. | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 4 al. 2 | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 4a | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 5 | titre modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 6 | titre modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 6 al. 1, c) | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 6 al. 1, d) | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 6 al. 2 | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 7 | titre modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 7 al. 1, b) | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 7a | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 8 al. 1 | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 8 al. 1, b), 6. | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 8 al. 1, b), 7. | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 8 al. 2 | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 8a | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 9 | titre modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 9 al. 3 | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 10 | titre modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 11 | titre modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 11 al. 2 | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 12 | titre modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 13 | titre modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 14 | titre modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 14 al. 3 | abrogé | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 15 | titre modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 15 al. 1, a) | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 15 al. 1, c) | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 15 al. 2 | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 15a | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 17 | abrogé | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 19 al. 1 | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 21 | titre modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 21 al. 1 | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 21 al. 1, a) | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 21 al. 1, b) | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 21 al. 1, c) | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 21a | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 21b | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 21c | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 22 | titre modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 22 al. 1 | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 22 al. 1, a) | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 22 al. 1, b) | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 22a | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 22b | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 23 | titre modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 23 al. 1 | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 23 al. 1, a) | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 23 al. 1, b) | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 23 al. 1, c) | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 23 al. 2 | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 23a | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 23b | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 23c | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 41 al. 1 | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 45 al. 2 | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 47 | abrogé | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 54 al. 1 | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 55 al. 3 | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 55 al. 4 | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 56 al. 1 | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 56 al. 1<sup>bis</sup> | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 57 | titre modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 57 al. 1 | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 57 al. 2 | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 57 al. 3 | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 57 al. 4 | modifié | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Titre 4.4 | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 57a | introduit | RO/AGS 2024-118 |
+| 30.10.2024 | 01.11.2024 | Art. 58 al. 3 | introduit | RO/AGS 2024-118 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 20.12.2017 | 01.01.2018 | première version | BO/Abl. 52/2017 |
+| Art. 2 al. 4 | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Art. 2 al. 5 | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 4 al. 1 | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Art. 4 al. 1, b), 2. | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Art. 4 al. 1, b), 3. | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 4 al. 2 | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 4a | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 5 | 30.10.2024 | 01.11.2024 | titre modifié | RO/AGS 2024-118 |
+| Art. 6 | 30.10.2024 | 01.11.2024 | titre modifié | RO/AGS 2024-118 |
+| Art. 6 al. 1, c) | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Art. 6 al. 1, d) | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 6 al. 2 | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Art. 7 | 30.10.2024 | 01.11.2024 | titre modifié | RO/AGS 2024-118 |
+| Art. 7 al. 1, b) | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Art. 7a | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 8 al. 1 | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Art. 8 al. 1, b), 6. | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Art. 8 al. 1, b), 7. | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 8 al. 2 | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 8a | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 9 | 30.10.2024 | 01.11.2024 | titre modifié | RO/AGS 2024-118 |
+| Art. 9 al. 3 | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 10 | 30.10.2024 | 01.11.2024 | titre modifié | RO/AGS 2024-118 |
+| Art. 11 | 30.10.2024 | 01.11.2024 | titre modifié | RO/AGS 2024-118 |
+| Art. 11 al. 2 | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Art. 12 | 30.10.2024 | 01.11.2024 | titre modifié | RO/AGS 2024-118 |
+| Art. 13 | 30.10.2024 | 01.11.2024 | titre modifié | RO/AGS 2024-118 |
+| Art. 14 | 30.10.2024 | 01.11.2024 | titre modifié | RO/AGS 2024-118 |
+| Art. 14 al. 3 | 30.10.2024 | 01.11.2024 | abrogé | RO/AGS 2024-118 |
+| Art. 15 | 30.10.2024 | 01.11.2024 | titre modifié | RO/AGS 2024-118 |
+| Art. 15 al. 1, a) | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Art. 15 al. 1, c) | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Art. 15 al. 2 | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Art. 15a | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 17 | 30.10.2024 | 01.11.2024 | abrogé | RO/AGS 2024-118 |
+| Art. 19 al. 1 | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Art. 21 | 30.10.2024 | 01.11.2024 | titre modifié | RO/AGS 2024-118 |
+| Art. 21 al. 1 | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Art. 21 al. 1, a) | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 21 al. 1, b) | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 21 al. 1, c) | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 21a | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 21b | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 21c | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 22 | 30.10.2024 | 01.11.2024 | titre modifié | RO/AGS 2024-118 |
+| Art. 22 al. 1 | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Art. 22 al. 1, a) | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 22 al. 1, b) | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 22a | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 22b | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 23 | 30.10.2024 | 01.11.2024 | titre modifié | RO/AGS 2024-118 |
+| Art. 23 al. 1 | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Art. 23 al. 1, a) | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 23 al. 1, b) | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 23 al. 1, c) | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 23 al. 2 | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 23a | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 23b | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 23c | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 41 al. 1 | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
 | Art. 44 | 18.12.2019 | 01.01.2020 | titre modifié | RO/AGS 2020-011 |
 | Art. 44 al. 1 | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-011 |
+| Art. 45 al. 2 | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Art. 47 | 30.10.2024 | 01.11.2024 | abrogé | RO/AGS 2024-118 |
+| Art. 54 al. 1 | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Art. 55 al. 3 | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 55 al. 4 | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 56 al. 1 | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Art. 56 al. 1<sup>bis</sup> | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 57 | 30.10.2024 | 01.11.2024 | titre modifié | RO/AGS 2024-118 |
+| Art. 57 al. 1 | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Art. 57 al. 2 | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Art. 57 al. 3 | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Art. 57 al. 4 | 30.10.2024 | 01.11.2024 | modifié | RO/AGS 2024-118 |
+| Titre 4.4 | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
+| Art. 57a | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
 | Art. 58 al. 1, b) | 03.04.2019 | 01.01.2019 | abrogé | RO/AGS 2019-040 |
 | Art. 58 al. 2 | 03.04.2019 | 01.01.2019 | introduit | RO/AGS 2019-040 |
+| Art. 58 al. 3 | 30.10.2024 | 01.11.2024 | introduit | RO/AGS 2024-118 |
 
 [^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
