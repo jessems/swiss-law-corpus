@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "962.11"
 title: "Strafprozessverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/241763/de"
+version: "2024-11-01"
+source: "https://www.lexfind.ch/tolv/247337/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32128"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 962.11
 
 Strafprozessverordnung
-vom 23. November 2010 (Stand 1. Januar 2024)
+vom 23. November 2010 (Stand 1. November 2024)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -1628,6 +1628,9 @@ geändert
 Inhalt geändert
 Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
+
+Anhang 1
 
 nGS-Fundstelle
 2018-029
@@ -1665,52 +1668,11 @@ keine Angabe
 01.11.2013
 01.01.2020
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-Inhalt geändert
-Inhalt geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-aufgehoben
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-Artikeltitel geändert
+2024-037
 
-nGS-Fundstelle
-46–46
-46–60
-48–47
-2013-010
-2013-016
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
+15.10.2024
+
+01.11.2024
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1778,9 +1740,7 @@ Art. 21
 06.02.2018
 06.02.2018
 06.02.2018
-06.02.2018
 
-01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1798,8 +1758,51 @@ Art. 21, Abs. 2
 Art. 21, Abs. 3
 Art. 21a
 Art. 21b
-Art. 22
 
+Änderungstyp
+Grunderlass
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+46–46
+46–60
+48–47
+2013-010
+2013-016
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
 2018-029
 2018-029
 2018-029
@@ -1813,7 +1816,10 @@ Art. 22
 25
 
 962.11
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
+06.02.2018
+01.01.2018
+Art. 22
 06.02.2018
 06.02.2018
 06.02.2018
@@ -1824,7 +1830,6 @@ Erlassdatum
 06.02.2018
 06.02.2018
 
-Vollzugsbeginn
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1835,7 +1840,6 @@ Vollzugsbeginn
 01.01.2018
 01.01.2018
 
-Bestimmung
 Art. 22, Abs. 1
 Art. 22, Abs. 2
 Art. 22, Abs. 3
@@ -1919,8 +1923,6 @@ Art. 29
 06.02.2018
 18.06.2019
 18.06.2019
-18.06.2019
-18.06.2019
 
 01.01.2018
 01.01.2018
@@ -1933,8 +1935,6 @@ Art. 29
 01.01.2018
 01.01.2018
 01.01.2018
-01.08.2019
-01.08.2019
 01.08.2019
 01.08.2019
 
@@ -1951,12 +1951,11 @@ Art. 29a
 Art. 38, Abs. 1
 Art. 8, Abs. 1, a), 3.
 Art. 8, Abs. 1, b), 2.
-Art. 8, Abs. 1, b), 3.
-Art. 8, Abs. 1, b), 4.
 
 26
 
 Änderungstyp
+Artikeltitel geändert
 geändert
 geändert
 aufgehoben
@@ -1995,8 +1994,6 @@ eingefügt
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 
 nGS-Fundstelle
 2018-029
@@ -2035,13 +2032,14 @@ nGS-Fundstelle
 2018-029
 2018-029
 2018-029
-2019-048
-2019-048
+2018-029
 2019-048
 2019-048
 
 962.11
 Erlassdatum
+18.06.2019
+18.06.2019
 10.12.2019
 10.12.2019
 10.12.2019
@@ -2054,6 +2052,8 @@ Erlassdatum
 10.12.2019
 
 Vollzugsbeginn
+01.08.2019
+01.08.2019
 01.01.2020
 01.01.2020
 01.01.2020
@@ -2066,6 +2066,8 @@ Vollzugsbeginn
 01.01.2020
 
 Bestimmung
+Art. 8, Abs. 1, b), 3.
+Art. 8, Abs. 1, b), 4.
 Gliederungstitel 5.
 Art. 9, Abs. 1
 Art. 9, Abs. 2
@@ -2089,6 +2091,7 @@ Anhang 1
 06.12.2022
 10.10.2023
 10.10.2023
+15.10.2024
 
 01.11.2020
 01.10.2021
@@ -2102,6 +2105,7 @@ Anhang 1
 01.01.2023
 01.01.2024
 01.01.2024
+01.11.2024
 
 Art. 8, Abs. 1, a), 11.
 Art. 8, Abs. 1, e)
@@ -2115,8 +2119,11 @@ Art. 30, Abs. 1
 Art. 30, Abs. 2
 Art. 8, Abs. 1, i), 2.
 Art. 8, Abs. 1, j)
+Anhang 1
 
 Änderungstyp
+eingefügt
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -2139,8 +2146,11 @@ geändert
 geändert
 geändert
 eingefügt
+Inhalt geändert
 
 nGS-Fundstelle
+2019-048
+2019-048
 2019-101
 2019-101
 2019-101
@@ -2163,6 +2173,7 @@ nGS-Fundstelle
 2022-061
 2023-060
 2023-060
+2024-037
 
 27
 
@@ -2501,13 +2512,12 @@ Kompressoren  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 21.651	Unberechtigtes Campieren auf öffentlichem Grund  . . . . . .
 21.752
 Unzulässige Ausübung der Prostitution (Art. 199 StGB)  . . .
-21.8
-Betteln  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-21.953	Entsorgung von Hauskehricht und Gewerbeabfall ohne Gebührenmarken  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-21.1054	Entsorgung von Hauskehricht in öffentlichen Abfallbehältern, Mulden und Spezialsammelstellen  . . . . . . . . . . . . . . . .
-21.1155
-Unerlaubtes Aufstellen eines Taxis auf öffentlichem
-Grund  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+53
+…
+21.8.154
+Betteln in aufdringlicher oder aggressiver Weise  . . . . . . . . .
+21.8.255 	Betteln unter anderweitiger Störung der öffentlichen Sicherheit, Ruhe und Ordnung, namentlich an spezifischen neuralgischen Örtlichkeiten  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
 42
 43
 44
@@ -2534,9 +2544,9 @@ Geändert durch IV. Nachtrag vom 10. Dezember 2019, nGS 2019-101.
 Geändert durch IV. Nachtrag vom 10. Dezember 2019, nGS 2019-101.
 Geändert durch IV. Nachtrag vom 10. Dezember 2019, nGS 2019-101.
 Geändert durch IV. Nachtrag vom 10. Dezember 2019, nGS 2019-101.
-Geändert durch IV. Nachtrag vom 10. Dezember 2019, nGS 2019-101.
-Geändert durch IV. Nachtrag vom 10. Dezember 2019, nGS 2019-101.
-Eingefügt durch IV. Nachtrag vom 10. Dezember 2019, nGS 2019-101.
+Nr. 21.8 aufgehoben durch VII. Nachtrag vom 15. Oktober 2024, nGS 2024-037.
+Eingefügt durch VII. Nachtrag vom 15. Oktober 2024, nGS 2024-037.
+Eingefügt durch VII. Nachtrag vom 15. Oktober 2024, nGS 2024-037.
 
 100.–
 
@@ -2548,44 +2558,55 @@ Eingefügt durch IV. Nachtrag vom 10. Dezember 2019, nGS 2019-101.
 80.–
 80.–
 80.–
+60.–
 40.–
-80.–
-80.–
-
-120.–
 
 962.11
 Nr.
 
 Fr.
 
-21.1256
+21.956	Entsorgung von Hauskehricht und Gewerbeabfall ohne Ge-
 
-20.–
-60.–
+bührenmarken  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
+21.1057	Entsorgung von Hauskehricht in öffentlichen Abfallbehäl-
+
+tern, Mulden und Spezialsammelstellen  . . . . . . . . . . . . . . . .
+Unerlaubtes Aufstellen eines Taxis auf öffentlichem
+Grund  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+21.1259
 Nichtmitführen der Taxi-Fahrbewilligung . . . . . . . . . . . . . .
-21.1357
+21.1360
 Nichtmitführen der Taxi-Fahrtenkontrolle . . . . . . . . . . . . . .
-2258
-Jagdgesetz vom 17. November 199459
-22.160	Missachtung geltendes Verbot oder Gebot in einer Wildruhezone in leichten Fällen (Art. 39 Abs. 1 Bst. d und 65
+61
+21.14 	Missachtung der Bewilligungspflicht für das Parkieren auf
+öffentlichem Grund  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+62
+22
+Jagdgesetz vom 17. November 199463
+64
+22.1 	Missachtung geltendes Verbot oder Gebot in einer Wildruhezone in leichten Fällen (Art. 39 Abs. 1 Bst. d und 65
 Abs. 1 Bst. a)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2361
-Verordnung über die Jagdvorschriften vom 31. März 201662
-23.163	Missachten der Bewilligungspflicht für den Abschuss markierter Tiere (Art. 3 Abs. 1 und 27 Bst. a)  . . . . . . . . . . . . . . .
-23.264	Missachten der Meldepflichten von Abschüssen und Funden
+2365
+Verordnung über die Jagdvorschriften vom 31. März 201666
+23.167	Missachten der Bewilligungspflicht für den Abschuss markierter Tiere (Art. 3 Abs. 1 und 27 Bst. a)  . . . . . . . . . . . . . . .
+23.268	Missachten der Meldepflichten von Abschüssen und Funden
 	
 markierter Tiere innert 24 Stunden an die Wildhut und
 der Bereithaltung für die Begutachtung (Art. 3 Abs. 2 und
 27 Bst. b)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-23.365	Missachten der Meldepflichten erlegter Wildschweine in	
+69
+23.3 	Missachten der Meldepflichten erlegter Wildschweine in	
 nert 24 Stunden an die Wildhut und der Bereithaltung für
 die Begutachtung (Art. 5 und 27 Bst. b)  . . . . . . . . . . . . . . . .
-­23.466	Missachten der Vorschriften über das Vorlegen von Geweih
+70
+­23.4 	Missachten der Vorschriften über das Vorlegen von Geweih
 	
 und Unterkiefer an der Hegeschau (Art. 26 Abs. 2 und 3
 sowie 27 Bst. d) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+21.1158
 
 56
 57
@@ -2598,9 +2619,17 @@ sowie 27 Bst. d) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 64
 65
 66
+67
+68
+69
+70
 
+Geändert durch IV. Nachtrag vom 10. Dezember 2019, nGS 2019-101.
+Geändert durch IV. Nachtrag vom 10. Dezember 2019, nGS 2019-101.
 Eingefügt durch IV. Nachtrag vom 10. Dezember 2019, nGS 2019-101.
 Eingefügt durch IV. Nachtrag vom 10. Dezember 2019, nGS 2019-101.
+Eingefügt durch IV. Nachtrag vom 10. Dezember 2019, nGS 2019-101.
+Eingefügt durch VII. Nachtrag vom 15. Oktober 2024, nGS 2024-037.
 Eingefügt durch IV. Nachtrag vom 10. Dezember 2019, nGS 2019-101.
 sGS 853.1.
 Eingefügt durch IV. Nachtrag vom 10. Dezember 2019, nGS 2019-101.
@@ -2610,6 +2639,14 @@ Eingefügt durch IV. Nachtrag vom 10. Dezember 2019, nGS 2019-101.
 Eingefügt durch IV. Nachtrag vom 10. Dezember 2019, nGS 2019-101.
 Eingefügt durch IV. Nachtrag vom 10. Dezember 2019, nGS 2019-101.
 Eingefügt durch IV. Nachtrag vom 10. Dezember 2019, nGS 2019-101.
+
+80.–
+80.–
+
+120.–
+20.–
+60.–
+100.–
 
 100.–
 
