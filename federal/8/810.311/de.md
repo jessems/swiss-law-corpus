@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/105"
 title: "Verordnung vom 2. Februar 2005 über die Forschung an embryonalen Stammzellen (Stammzellenforschungsverordnung, VStFG)"
 short: "VStFG"
 lang: "de"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/105/20120401/de/xml/fedlex-data-admin-ch-eli-cc-2005-105-20120401-de-xml-2.xml"
+version: "2024-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/105/20241101/de/xml/fedlex-data-admin-ch-eli-cc-2005-105-20241101-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über die Forschung an embryonalen Stammzellen
 
 (Stammzellenforschungsverordnung, VStFG)
 
-vom 2. Februar 2005 (Stand am 1. April 2012)
+vom 2. Februar 2005 (Stand am 1. November 2024)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 17 des Stammzellenforschungsgesetzes vom <br>19. Dezember 2003[^1] (Gesetz),
+gestützt auf Artikel 17 des Stammzellenforschungsgesetzes vom 19. Dezember 2003[^1] (StFG),[^2]
 
 verordnet:
 
@@ -32,7 +32,7 @@ Kann ein Embryo nicht zur Herbeiführung einer Schwangerschaft verwendet werden,
 
 - a. dass der Embryo überzählig ist;
 - b. aus welchen Gründen der Embryo überzählig geworden ist; und
-- c. dass der überzählige Embryo vernichtet wird, wenn er nicht unter den im Gesetz enthaltenen Voraussetzungen zur Stammzellengewinnung im Hinblick auf die Durchführung eines Forschungsprojekts (Stammzellengewinnung) oder für ein Forschungsprojekt zur Verbesserung der Gewinnungsverfahren verwendet wird.
+- c. dass der überzählige Embryo vernichtet wird, wenn er nicht unter den im StFG[^3] enthaltenen Voraussetzungen zur Stammzellengewinnung im Hinblick auf die Durchführung eines Forschungsprojekts (Stammzellengewinnung) oder für ein Forschungsprojekt zur Verbesserung der Gewinnungsverfahren verwendet wird.
 
 ###### Art. 2 Aufklärung des betroffenen Paares vor der Einwilligung
 
@@ -40,67 +40,71 @@ Kann ein Embryo nicht zur Herbeiführung einer Schwangerschaft verwendet werden,
 
 Sofern die Bewilligung für die Stammzellengewinnung oder für ein Forschungsprojekt zur Verbesserung der Gewinnungsverfahren vorliegt, klärt die Ärztin oder der Arzt das betroffene Paar mündlich in verständlicher Form auf:
 
-- a. über Art, Zweck und voraussichtlichen Beginn des vorgesehenen Forschungsprojekts;
-- b. über die Rechte des Paares nach Artikel 5 Absatz 3 des Gesetzes sowie nach den Absätzen 3 und 4 dieses Artikels;
-- c. über die Unentgeltlichkeit nach Artikel 4 des Gesetzes;
+- a.[^4] über Art, Zweck und den voraussichtlichen Beginn des betreffenden Forschungsprojekts;
+- b.[^5] über die Rechte des Paares nach Artikel 5 Absatz 3 StFG sowie nach Absatz 3 dieses Artikels und nach Artikel 3 Absatz 2;
+- c. über die Unentgeltlichkeit nach Artikel 4 StFG;
 - d. über die in Artikel 27 vorgesehenen Massnahmen zum Schutz der persönlichen Daten des Paares;
-- e. dass Dritte an Stammzellen oder daraus gewonnenen Produkten Rechte erwerben können, beispielsweise nach Massgabe des Patentgesetzes vom 25. Juni 1954[^2], ohne dass dem Paar daraus Ansprüche entstehen;
+- e.[^6] dass Dritte an Stammzellen oder daraus gewonnenen Produkten Rechte erwerben können, ohne dass dem Paar daraus Ansprüche entstehen;
 - f. dass die Möglichkeit besteht, die Stammzellen oder daraus gewonnene Produkte in der klinischen Forschung und Praxis zu verwenden, ohne dass dem Paar daraus Ansprüche entstehen;
-- g. dass die gewonnenen Stammzellen nach Artikel 9 Absatz 1 Buchstabe c des Gesetzes für andere Forschungsprojekte weitergegeben werden können; und
-- h. über den Inhalt der schriftlichen Einwilligung nach Artikel 3.
+- g. dass die gewonnenen Stammzellen nach Artikel 9 Absatz 1 Buchstabe c StFG für andere Forschungsprojekte weitergegeben werden können; und
+- h.[^7] über den Inhalt der Einwilligungserklärung nach Artikel 3 Absatz 1.
 
 <sup>2</sup> Die Ärztin oder der Arzt übergibt dem Paar einen Aufklärungsbogen und ein Formular für die Einwilligungserklärung, die von der für das Forschungsprojekt verantwortlichen Person (Projektleitung) zur Verfügung gestellt werden.
 
 <sup>3</sup> Das Paar hat das Recht, der Projektleitung Fragen zu stellen oder stellen zu lassen.
 
-<sup>4</sup> Dem Paar muss für den Entscheid über die Einwilligung eine angemessene Bedenkfrist eingeräumt werden.
+<sup>4</sup> …[^8]
 
-###### Art. 3 Inhalt der Einwilligungserklärung
+###### Art. 3[^9] Einwilligung
 
-Mit der Unterzeichnung der Einwilligungserklärung bestätigt das betroffene Paar, dass es nach Artikel 2 aufgeklärt worden ist, und willigt darin ein, dass der überzählige Embryo zur Stammzellengewinnung oder für ein Forschungsprojekt zur Verbesserung der Gewinnungsverfahren verwendet wird.
+<sup>1</sup> Mit der Unterzeichnung der Einwilligungserklärung bestätigt das betroffene Paar, dass es nach Artikel 2 aufgeklärt worden ist, und willigt darin ein, dass der überzählige Embryo zur Stammzellengewinnung oder für ein Forschungsprojekt zur Verbesserung der Gewinnungsverfahren verwendet wird.
 
-###### Art. 4 Folgen der Verweigerung oder des Widerrufs der Einwilligung
+<sup>2</sup> Dem Paar muss für den Entscheid über die Einwilligung eine angemessene Bedenkfrist eingeräumt werden.
 
-Verweigert oder widerruft das betroffene Paar beziehungsweise die Frau oder der Mann die Einwilligung, so darf das Paar bei der Weiterbehandlung im Fortpflanzungsverfahren nicht benachteiligt werden.
+###### Art. 4[^10] Folgen der Verweigerung oder des Widerrufs der Einwilligung
 
-# 2. Abschnitt: Bewilligung für die Gewinnung embryonaler Stammzellen
+Verweigert oder widerruft das betroffene Paar beziehungsweise ein Teil des Paares die Einwilligung, so darf das Paar bei der Weiterbehandlung im Fortpflanzungsverfahren nicht benachteiligt werden.
+
+# 2. Abschnitt: Bewilligungsverfahren für die Gewinnung embryonaler Stammzellen[^11]
 
 ###### Art. 5 Gesuch
 
-Für die Bewilligung zur Stammzellengewinnung im Hinblick auf die Durchführung eines Forschungsprojekts (Art. 7 des Gesetzes) sind dem Bundesamt für Gesundheit (Bundesamt) folgende Unterlagen zur Prüfung einzureichen:
+Für die Bewilligung zur Stammzellengewinnung im Hinblick auf die Durchführung eines Forschungsprojekts (Art. 7 StFG) sind dem Bundesamt für Gesundheit (BAG[^12]) folgende Unterlagen zur Prüfung einzureichen:
 
-- a. die vollständige Dokumentation des Projekts zur Stammzellengewinnung, einschliesslich eines Nachweises über die Eignung der Laboreinrichtungen;
-- b. die vollständige Dokumentation des Forschungsprojekts mit embryonalen Stammzellen, wie sie nach Artikel 17 bei der zuständigen Ethikkommission eingereicht wurde;
-- c. die befürwortende Stellungnahme der zuständigen Ethikkommission zum Forschungsprojekt;
-- d. eine auf einen Auszug aus dem Register nach Artikel 18 des Gesetzes gestützte Begründung, warum im Inland verfügbare embryonale Stammzellen für das Forschungsprojekt ungeeignet sind;
+- a.[^13] die vollständige Dokumentation des Prozesses zur Stammzellengewinnung, einschliesslich eines Nachweises über die Eignung der Laboreinrichtungen;
+- b.[^14] die vollständige Dokumentation des Forschungsprojekts mit embryonalen Stammzellen, wie sie nach Artikel 17 oder nach dem Humanforschungsgesetz vom 30. September 2011[^15] (HFG) bei der zuständigen Ethikkommission eingereicht wurde;
+- c.[^16] die Verfügung der zuständigen Ethikkommission zur Bewilligung des Forschungsprojekts;
+- d. eine auf einen Auszug aus dem Register nach Artikel 18 StFG gestützte Begründung, warum im Inland verfügbare embryonale Stammzellen für das Forschungsprojekt ungeeignet sind;
 - e. Angaben zur voraussichtlich benötigten Anzahl überzähliger Embryonen.
 
 ###### Art. 6 Prüfung des Gesuchs
 
 <sup>1</sup>
 
-Das Bundesamt prüft, ob:
+Das BAG prüft, ob:
 
 - a. die Unterlagen vollständig sind;
-- b. die Bewilligungsvoraussetzungen nach dem Gesetz erfüllt sind.
+- b. die Bewilligungsvoraussetzungen nach dem StFG erfüllt sind.
 
 <sup>2</sup> Es kann von der Projektleitung zusätzliche Unterlagen verlangen.
 
 ###### Art. 7 Frist
 
-<sup>1</sup> Das Bundesamt entscheidet innerhalb von 60 Tagen.
+<sup>1</sup> Das BAG entscheidet innerhalb von 60 Tagen.
 
-<sup>2</sup> Verlangt das Bundesamt von der Projektleitung zusätzliche Unterlagen, so läuft die Frist, sobald die Unterlagen eingetroffen sind; es informiert die Projektleitung über den Beginn der Frist.
+<sup>2</sup> Verlangt das BAG von der Projektleitung zusätzliche Unterlagen, so beginnt die Frist zu laufen, sobald die Unterlagen eingetroffen sind.[^17]
 
-# 3. Abschnitt: Bewilligung für Forschungsprojekte zur Verbesserung <br>der Gewinnungsverfahren
+<sup>3</sup> Das BAG informiert die Projektleitung über den Beginn der Frist.[^18]
+
+# 3. Abschnitt: Bewilligungsverfahren für Forschungsprojekte zur Verbesserung der Gewinnungsverfahren[^19]
 
 ###### Art. 8 Gesuch
 
-Für die Bewilligung für ein Forschungsprojekt zur Verbesserung der Gewinnungsverfahren (Art. 8 des Gesetzes) sind dem Bundesamt folgende Unterlagen zur Prüfung einzureichen:
+Für die Bewilligung für ein Forschungsprojekt zur Verbesserung der Gewinnungsverfahren (Art. 8 StFG) sind dem BAG folgende Unterlagen zur Prüfung einzureichen:
 
 - a. die vollständige Dokumentation des Forschungsprojekts, einschliesslich eines Nachweises über die Eignung der Laboreinrichtungen;
 - b. eine Darlegung, inwiefern vom Forschungsprojekt wesentliche Erkenntnisse zur Verbesserung der Gewinnungsverfahren erwartet werden;
-- c. eine Begründung, warum gleichwertige Erkenntnisse nicht auch auf anderem Weg, insbesondere durch Versuche mit tierischen Embryonen, erlangt werden können;
+- c.[^20] eine Begründung, warum gleichwertige Erkenntnisse nicht auch auf anderem Weg, insbesondere durch Forschungsprojekte mit induzierten pluripotenten Stammzellen (iPSC), erlangt werden können;
 - d. Angaben zur voraussichtlich benötigten Anzahl überzähliger Embryonen;
 - e. der Aufklärungsbogen und das Formular für die Einwilligungserklärung.
 
@@ -108,89 +112,91 @@ Für die Bewilligung für ein Forschungsprojekt zur Verbesserung der Gewinnungsv
 
 <sup>1</sup>
 
-Das Bundesamt prüft, ob:
+Das BAG prüft, ob:
 
 - a. die Unterlagen vollständig sind;
 - b. der Aufklärungsbogen und das Formular für die Einwilligungserklärung vollständig und verständlich sind;
-- c. die Bewilligungsvoraussetzungen nach dem Gesetz erfüllt sind.
+- c. die Bewilligungsvoraussetzungen nach dem StFG erfüllt sind.
 
 <sup>2</sup> Es kann von der Projektleitung zusätzliche Unterlagen verlangen.
 
 ###### Art. 10 Frist
 
-<sup>1</sup> Das Bundesamt entscheidet innerhalb von 60 Tagen.
+<sup>1</sup> Das BAG entscheidet innerhalb von 60 Tagen.
 
-<sup>2</sup> Verlangt das Bundesamt von der Projektleitung zusätzliche Unterlagen, so läuft die Frist, sobald die Unterlagen eingetroffen sind; es informiert die Projektleitung über den Beginn der Frist.
+<sup>2</sup> Verlangt das BAG von der Projektleitung zusätzliche Unterlagen, so beginnt die Frist zu laufen, sobald die Unterlagen eingetroffen sind.[^21]
 
-# 4. Abschnitt: Bewilligung für die Aufbewahrung überzähliger Embryonen
+<sup>3</sup> Das BAG informiert die Projektleitung über den Beginn der Frist.[^22]
+
+# 4. Abschnitt: Bewilligungsverfahren für die Aufbewahrung überzähliger Embryonen[^23]
 
 ###### Art. 11 Gesuch
 
-Für die Bewilligung zur Aufbewahrung überzähliger Embryonen (Art. 10 des Gesetzes) sind dem Bundesamt folgende Unterlagen zur Prüfung einzureichen:
+Für die Bewilligung zur Aufbewahrung überzähliger Embryonen (Art. 10 StFG) sind dem BAG folgende Unterlagen zur Prüfung einzureichen:
 
-- a. die nach Artikel 7 oder 8 des Gesetzes erteilte Bewilligung;
+- a. die nach Artikel 7 oder 8 StFG erteilte Bewilligung;
 - b. eine Begründung, warum die Aufbewahrung der überzähligen Embryonen unbedingt erforderlich ist;
 - c. ein Nachweis über die Qualifikation des Personals;
 - d. ein Nachweis über die Eignung der Laboreinrichtungen.
 
 ###### Art. 12 Prüfung des Gesuchs
 
-Das Bundesamt prüft, ob:
+Das BAG prüft, ob:
 
 - a. die Unterlagen vollständig sind;
-- b. die Bewilligungsvoraussetzungen nach dem Gesetz erfüllt sind.
+- b. die Bewilligungsvoraussetzungen nach dem StFG erfüllt sind.
 
-# 5. Abschnitt: Bewilligung für die Einfuhr embryonaler Stammzellen
+# 5. Abschnitt: Bewilligungsverfahren für die Einfuhr embryonaler Stammzellen[^24]
 
 ###### Art. 13 Gesuch
 
-Für die Bewilligung zur Einfuhr embryonaler Stammzellen (Art. 15 des Gesetzes) sind dem Bundesamt folgende Unterlagen zur Prüfung einzureichen:
+Für die Bewilligung zur Einfuhr embryonaler Stammzellen (Art. 15 StFG) sind dem BAG folgende Unterlagen zur Prüfung einzureichen:
 
-- a. die vollständige Dokumentation des Forschungsprojekts mit embryonalen Stammzellen, wie sie nach Artikel 17 bei der zuständigen Ethikkommission eingereicht wurde;
-- b. die befürwortende Stellungnahme der zuständigen Ethikkommission zum Forschungsprojekt;
+- a.[^25] die vollständige Dokumentation des Forschungsprojekts mit embryonalen Stammzellen, wie sie nach Artikel 17 oder nach dem HFG[^26] bei der zuständigen Ethikkommission eingereicht wurde;
+- b.[^27] die Verfügung der zuständigen Ethikkommission zur Bewilligung des Forschungsprojekts;
 - c. die Anzahl benötigter embryonaler Stammzellen bzw. Stammzelllinien und deren Charakterisierung nach Artikel 29 Absatz 1 Buchstabe b;
 - d.
-  der Nachweis der nach dem Landesrecht des betreffenden Staates zuständigen oder von diesem anerkannten Stelle, dass:
+  der Nachweis, dass:[^28]
   - 1. die Stammzellen aus überzähligen Embryonen gewonnen worden sind,
   - 2. das betroffene Paar nach Aufklärung frei in die Verwendung des Embryos zu Forschungszwecken eingewilligt hat, und
   - 3. das betroffene Paar dafür kein Entgelt erhält.
 
 ###### Art. 14 Prüfung des Gesuchs
 
-Das Bundesamt prüft, ob:
+Das BAG prüft, ob:
 
 - a. die Unterlagen vollständig sind;
-- b. die Bewilligungsvoraussetzungen nach dem Gesetz erfüllt sind.
+- b. die Bewilligungsvoraussetzungen nach dem StFG erfüllt sind.
 
-# 6. Abschnitt: Bewilligung für die Ausfuhr embryonaler Stammzellen
+# 6. Abschnitt: Bewilligungsverfahren für die Ausfuhr embryonaler Stammzellen[^29]
 
 ###### Art. 15 Gesuch
 
-Für die Bewilligung zur Ausfuhr embryonaler Stammzellen (Art. 15 des Gesetzes) sind dem Bundesamt folgende Unterlagen zur Prüfung einzureichen:
+Für die Bewilligung zur Ausfuhr embryonaler Stammzellen (Art. 15 StFG) sind dem BAG folgende Unterlagen zur Prüfung einzureichen:
 
 - a. Bezeichnung, Ziel und Durchführungsort des Forschungsprojekts mit embryonalen Stammzellen;
 - b. Name und Adresse der Projektleitung;
 - c. die Anzahl auszuführender embryonaler Stammzellen bzw. Stammzelllinien und deren Charakterisierung nach Artikel 29 Absatz 1 Buchstabe b;
 - d.
-  der Nachweis der nach dem Landesrecht des betreffenden Staates zuständigen oder von diesem anerkannten Stelle, dass:
+  der Nachweis, dass:[^30]
   - 1. mit dem Projekt wesentliche Erkenntnisse im Hinblick auf die Feststellung, Behandlung oder Verhinderung schwerer Krankheiten oder über die Entwicklungsbiologie des Menschen erlangt werden sollen, und
   - 2. eine von der Projektleitung unabhängige Stelle das Projekt in ethischer Hinsicht befürwortet hat.
 
 ###### Art. 16 Prüfung des Gesuchs
 
-Das Bundesamt prüft, ob:
+Das BAG prüft, ob:
 
 - a. die Unterlagen vollständig sind;
-- b. die Bewilligungsvoraussetzungen nach dem Gesetz erfüllt sind.
+- b. die Bewilligungsvoraussetzungen nach dem StFG erfüllt sind.
 
-# 7. Abschnitt: Stellungnahme der zuständigen Ethikkommission und Freigabe <br>des Forschungsprojekts
+# 7. Abschnitt: Bewilligungsverfahren bei der zuständigen Ethikkommission und Bewilligungsverfahren zur Lancierung des Forschungsprojekts[^31]
 
 ###### Art. 17 Gesuch
 
-Für die Stellungnahme zu einem Forschungsprojekt mit embryonalen Stammzellen (Art. 11 des Gesetzes) sind der zuständigen Ethikkommission folgende Unterlagen zur Prüfung einzureichen:
+Für die Bewilligung zur Durchführung eines Forschungsprojekts mit embryonalen Stammzellen (Art. 11 StFG) sind der zuständigen Ethikkommission folgende Unterlagen zur Prüfung einzureichen:[^32]
 
 - a. die vollständige Dokumentation des Forschungsprojekts;
-- b. eine Begründung, warum gleichwertige Erkenntnisse nicht auch auf anderem Weg erlangt werden können;
+- b.[^33] eine Begründung, warum gleichwertige Erkenntnisse nicht auch auf anderem Weg, insbesondere durch die Verwendung von iPSC, erlangt werden können;
 - c. der Aufklärungsbogen und das Formular für die Einwilligungserklärung, sofern für das Forschungsprojekt embryonale Stammzellen gewonnen werden müssen.
 
 ###### Art. 18 Prüfung des Gesuchs
@@ -200,72 +206,74 @@ Für die Stellungnahme zu einem Forschungsprojekt mit embryonalen Stammzellen (A
 Die Ethikkommission prüft, ob:
 
 - a. die Unterlagen vollständig sind;
-- b. die Voraussetzungen für die Durchführung eines Forschungsprojekts mit embryonalen Stammzellen nach dem Gesetz erfüllt sind.
+- b. die Voraussetzungen für die Durchführung eines Forschungsprojekts mit embryonalen Stammzellen nach dem StFG erfüllt sind.
 
-<sup>2</sup> Wird das Forschungsprojekt an mehreren Orten durchgeführt, so genügt es, wenn die am ersten Ort zuständige Ethikkommission ihre Stellungnahme im ordentlichen Verfahren abgibt; die übrigen betroffenen Ethikkommissionen können in einem vereinfachten Verfahren entscheiden. Die Projektleitung muss die befürwortende Stellungnahme der am ersten Ort zuständigen Ethikkommission vorlegen.
+<sup>2</sup> Wird das Forschungsprojekt an mehreren Orten durchgeführt, so genügt es, wenn die am ersten Ort zuständige Ethikkommission ihre Bewilligung im ordentlichen Verfahren erteilt; die übrigen betroffenen Ethikkommissionen können in einem vereinfachten Verfahren entscheiden. Die Projektleitung muss die Bewilligung der am ersten Ort zuständigen Ethikkommission vorlegen.[^34]
 
 <sup>3</sup> Die Ethikkommission kann für die Beurteilung des Forschungsprojekts Fachleute beiziehen und von der Projektleitung zusätzliche Unterlagen verlangen.
 
-###### Art. 19 Frist
+###### Art. 19[^35] Frist
 
-<sup>1</sup> Die Ethikkommission nimmt innerhalb von 30 Tagen Stellung.
+<sup>1</sup> Die Ethikkommission erlässt ihre Verfügung innerhalb von 30 Tagen.
 
-<sup>2</sup> Zieht die Ethikkommission Fachleute bei oder verlangt sie von der Projektleitung zusätzliche Unterlagen, so läuft die Frist, sobald die Stellungnahme der Fachleute oder die Unterlagen eingetroffen sind; die Ethikkommission informiert die Projektleitung über den Beginn der Frist.
+<sup>2</sup> Zieht die Ethikkommission Fachleute bei oder verlangt sie von der Projektleitung zusätzliche Unterlagen, so läuft die Frist, sobald die Stellungnahme der Fachleute oder die Unterlagen eingetroffen sind.
+
+<sup>3</sup> Die Ethikkommission informiert die Projektleitung über den Beginn der Frist.
 
 ###### Art. 20 Freigabe des Forschungsprojekts
 
 <sup>1</sup>
 
-Vor Beginn des Forschungsprojekts meldet die Projektleitung dieses dem Bundesamt und übermittelt ihm:
+Vor Beginn des Forschungsprojekts meldet die Projektleitung dieses dem BAG und übermittelt ihm:
 
-- a. den Titel des Forschungsprojekts, sofern das Bundesamt im Rahmen des Bewilligungsverfahrens nach Artikel 5 oder 13 über die Unterlagen zum Projekt verfügt;
-- b. die vollständige Dokumentation des Forschungsprojekts, wie sie nach Artikel 17 bei der zuständigen Ethikkommission eingereicht wurde, sowie deren befürwortende Stellungnahme, sofern für das Projekt im Inland verfügbare embryonale Stammzellen verwendet werden.
+- a. den Titel des Forschungsprojekts, sofern das BAG im Rahmen des Bewilligungsverfahrens nach Artikel 5 oder 13 über die Unterlagen zum Projekt verfügt;
+- b.[^36] die vollständige Dokumentation des Forschungsprojekts, wie sie nach Artikel 17 bei der zuständigen Ethikkommission eingereicht wurde, sowie deren Bewilligung, sofern für das Projekt im Inland verfügbare embryonale Stammzellen verwendet werden.
 
-<sup>2</sup> Das Bundesamt kann von der Projektleitung zusätzliche Unterlagen verlangen.
+<sup>2</sup> Das BAG kann von der Projektleitung zusätzliche Unterlagen verlangen.
 
-<sup>3</sup> Innerhalb von 15 Tagen nach Eingang der Meldung oder der erforderlichen Unterlagen teilt das Bundesamt dem Forschungsprojekt eine Referenznummer zu, sofern es keine Einwände hat. Es gibt die Nummer der Projektleitung bekannt.
+<sup>3</sup> Innerhalb von 15 Tagen nach Eingang der Meldung oder der erforderlichen Unterlagen teilt das BAG dem Forschungsprojekt eine Referenznummer zu, sofern es keine Einwände hat. Es gibt die Nummer der Projektleitung bekannt.
 
 <sup>4</sup> Nach Bekanntgabe der Referenznummer kann mit dem Forschungsprojekt begonnen werden.
 
-###### Art. 21 Neubeurteilung und Rückzug der befürwortenden Stellungnahme
+###### Art. 21 Neubeurteilung und Rückzug der Bewilligung[^37]
 
-<sup>1</sup> Die Ethikkommission kann ein Forschungsprojekt neu beurteilen und gegebenenfalls ihre befürwortende Stellungnahme zurückziehen, wenn neue wissenschaftliche Erkenntnisse und eine daraus resultierende Änderung der ethischen Beurteilung dies erfordern.
+<sup>1</sup> Die Ethikkommission kann ein Forschungsprojekt neu beurteilen und gegebenenfalls ihre Bewilligung zurückziehen, wenn neue wissenschaftliche Erkenntnisse und eine daraus resultierende Änderung der ethischen Beurteilung dies erfordern.[^38]
 
-<sup>2</sup> Sie teilt den Rückzug ihrer befürwortenden Stellungnahme der Projektleitung und dem Bundesamt unverzüglich mit.
+<sup>2</sup> Sie teilt den Rückzug ihrer Bewilligung der Projektleitung und dem BAG unverzüglich mit.[^39]
 
-<sup>3</sup> Sie informiert das Bundesamt unverzüglich über allfällige Unregelmässigkeiten bei der Durchführung des Forschungsprojekts.
+<sup>3</sup> Sie informiert das BAG unverzüglich über allfällige Unregelmässigkeiten bei der Durchführung des Forschungsprojekts.
 
 # 8. Abschnitt: Projektänderungen
 
 ###### Art. 22
 
-<sup>1</sup> Wer embryonale Stammzellen gewinnt, ein Forschungsprojekt zur Verbesserung der Gewinnungsverfahren durchführt, überzählige Embryonen aufbewahrt oder embryonale Stammzellen ein- oder ausführt, muss geplante wesentliche Änderungen am betreffenden Projekt dem Bundesamt melden.
+<sup>1</sup> Wer embryonale Stammzellen gewinnt, ein Forschungsprojekt zur Verbesserung der Gewinnungsverfahren durchführt, überzählige Embryonen aufbewahrt oder embryonale Stammzellen ein- oder ausführt, muss geplante wesentliche Änderungen am betreffenden Projekt dem BAG melden.
 
-<sup>2</sup> Wer ein Forschungsprojekt mit embryonalen Stammzellen durchführt, muss geplante wesentliche Änderungen am Forschungsplan der Ethikkommission und dem Bundesamt melden.
+<sup>2</sup> Wer ein Forschungsprojekt mit embryonalen Stammzellen durchführt, muss geplante wesentliche Änderungen am Forschungsplan der Ethikkommission und dem BAG melden.
 
-<sup>3</sup> Das Bundesamt beziehungsweise die Ethikkommission und das Bundesamt nehmen innerhalb von 30 Tagen nach Eingang der Meldung Stellung.
+<sup>3</sup> Das BAG beziehungsweise die Ethikkommission und das BAG nehmen innerhalb von 30 Tagen nach Eingang der Meldung Stellung.
 
-<sup>4</sup> Ein Projekt nach Absatz 1 darf mit den vorgesehenen Änderungen nur fortgesetzt werden, wenn das Bundesamt eine erneute Bewilligung erteilt.
+<sup>4</sup> Ein Projekt nach Absatz 1 darf mit den vorgesehenen Änderungen nur fortgesetzt werden, wenn das BAG eine erneute Bewilligung erteilt.
 
-<sup>5</sup> Ein Forschungsprojekt nach Absatz 2 darf gemäss dem geänderten Forschungsplan nur fortgesetzt werden, wenn die Ethikkommission eine erneute befürwortende Stellungnahme abgibt und das Bundesamt das Projekt erneut freigibt.
+<sup>5</sup> Ein Forschungsprojekt nach Absatz 2 darf gemäss dem geänderten Forschungsplan nur fortgesetzt werden, wenn die Ethikkommission eine erneute Bewilligung erteilt und das BAG das Projekt erneut freigibt.[^40]
 
 # 9. Abschnitt: Melde- und Berichterstattungspflichten
 
-###### Art. 23 Meldung nach Abbruch oder Abschluss des Projekts
+###### Art. 23 Meldung nach Abbruch oder Abschluss des Projekts oder der Gewinnung embryonaler Stammzellen[^41]
 
-<sup>1</sup> Wer embryonale Stammzellen gewinnt oder ein Forschungsprojekt zur Verbesserung der Gewinnungsverfahren durchführt, muss den Abbruch oder Abschluss der Stammzellengewinnung oder des Forschungsprojekts innerhalb von 15 Tagen dem Bundesamt melden.
+<sup>1</sup> Wer embryonale Stammzellen gewinnt oder ein Forschungsprojekt zur Verbesserung der Gewinnungsverfahren durchführt, muss den Abbruch oder Abschluss der Stammzellengewinnung oder des Forschungsprojekts innerhalb von 15 Tagen dem BAG melden.
 
-<sup>2</sup> Wer ein Forschungsprojekt mit embryonalen Stammzellen durchführt, muss den Abbruch oder Abschluss des Projekts innerhalb von 15 Tagen dem Bundesamt und der Ethikkommission melden.
+<sup>2</sup> Wer ein Forschungsprojekt mit embryonalen Stammzellen durchführt, muss den Abbruch oder Abschluss des Projekts innerhalb von 15 Tagen dem BAG und der Ethikkommission melden.
 
 <sup>3</sup> Wird ein Projekt abgebrochen, so sind in der Meldung die Gründe dafür anzugeben.
 
 ###### Art. 24 Schlussbericht
 
-<sup>1</sup> Wer embryonale Stammzellen gewinnt oder ein Forschungsprojekt zur Verbesserung der Gewinnungsverfahren durchführt, muss innerhalb von sechs Monaten nach Abbruch oder Abschluss der Stammzellengewinnung oder des Forschungsprojekts dem Bundesamt Bericht erstatten.
+<sup>1</sup> Wer embryonale Stammzellen gewinnt oder ein Forschungsprojekt zur Verbesserung der Gewinnungsverfahren durchführt, muss innerhalb von sechs Monaten nach Abbruch oder Abschluss der Stammzellengewinnung oder des Forschungsprojekts dem BAG Bericht erstatten.
 
-<sup>2</sup> Wer ein Forschungsprojekt mit embryonalen Stammzellen durchführt, muss innerhalb von sechs Monaten nach Abbruch oder Abschluss des Forschungsprojekts dem Bundesamt und der Ethikkommission Bericht erstatten.
+<sup>2</sup> Wer ein Forschungsprojekt mit embryonalen Stammzellen durchführt, muss innerhalb von sechs Monaten nach Abbruch oder Abschluss des Forschungsprojekts dem BAG und der Ethikkommission Bericht erstatten.
 
-<sup>3</sup> Das Bundesamt kann die Frist aus wichtigen Gründen verkürzen; auf begründetes Ersuchen der Projektleitung kann es die Frist ausnahmsweise verlängern.
+<sup>3</sup> Das BAG kann die Frist aus wichtigen Gründen verkürzen; auf begründetes Ersuchen der Projektleitung kann es die Frist ausnahmsweise verlängern.
 
 ###### Art. 25 Inhalt des Schlussberichts
 
@@ -284,13 +292,13 @@ Der Schlussbericht über ein Forschungsprojekt zur Verbesserung der Gewinnungsve
 
 - a. die Anzahl verbrauchter Embryonen;
 - b. die Anzahl gewonnener embryonaler Stammzellen bzw. die Anzahl von Stammzelllinien und ihre Charakterisierung nach Artikel 29 Absatz 1 Buchstabe b, sofern im Zusammenhang mit dem Projekt Stammzellen gewonnen werden;
-- c. eine Zusammenfassung der positiven und der negativen Ergebnisse.
+- c.[^42] eine Zusammenfassung der erzielten Ergebnisse.
 
-<sup>4</sup> Der Schlussbericht über ein Forschungsprojekt mit embryonalen Stammzellen muss zusätzlich eine Zusammenfassung der positiven und der negativen Ergebnisse enthalten.
+<sup>4</sup> Der Schlussbericht über ein Forschungsprojekt mit embryonalen Stammzellen muss zusätzlich eine Zusammenfassung der erzielten Ergebnisse enthalten.[^43]
 
 ###### Art. 26 Aufbewahrung embryonaler Stammzellen
 
-Wer embryonale Stammzellen aufbewahrt, muss die Anzahl aller Ein- und Ausgänge sowie die Anzahl der gelagerten Stammzelllinien und deren Charakterisierung nach Artikel 29 Absatz 1 Buchstabe b dem Bundesamt jährlich per 1. Juli melden.
+Wer embryonale Stammzellen aufbewahrt, muss die Anzahl aller Ein- und Ausgänge sowie die Anzahl der gelagerten Stammzelllinien und deren Charakterisierung nach Artikel 29 Absatz 1 Buchstabe b dem BAG jährlich per 1. Juli melden.
 
 # 10. Abschnitt: Datenschutz
 
@@ -298,7 +306,7 @@ Wer embryonale Stammzellen aufbewahrt, muss die Anzahl aller Ein- und Ausgänge 
 
 <sup>1</sup> Den an der Stammzellengewinnung und an Forschungsprojekten beteiligten Personen dürfen keine Daten, die eine Identifikation des betroffenen Paares ermöglichen, übermittelt werden.
 
-<sup>2</sup> Die Klinik, welche die In-vitro-Fertilisation durchgeführt hat, anonymisiert die Daten über den überzähligen Embryo durch Zuordnung eines Codes, bevor sie den Embryo für die Stammzellengewinnung oder für ein Forschungsprojekt zur Verbesserung der Gewinnungsverfahren weitergibt.
+<sup>2</sup> Die Klinik, welche die In-vitro-Fertilisation durchgeführt hat, pseudonymisiert die Daten über den überzähligen Embryo durch Zuordnung eines Codes, bevor sie den Embryo für die Stammzellengewinnung oder für ein Forschungsprojekt zur Verbesserung der Gewinnungsverfahren weitergibt.[^44]
 
 <sup>3</sup> Sie bewahrt die Daten des betroffenen Paares, den Aufklärungsbogen, das Original der unterzeichneten Einwilligungserklärung sowie den Codierungsschlüssel während 10 Jahren auf. Die Datensicherheitsmassnahmen müssen dem jeweiligen Stand der Technik entsprechen.
 
@@ -306,9 +314,9 @@ Wer embryonale Stammzellen aufbewahrt, muss die Anzahl aller Ein- und Ausgänge 
 
 ###### Art. 28 Zweck des Registers
 
-Das Register nach Artikel 18 des Gesetzes soll insbesondere:
+Das Register nach Artikel 18 StFG soll insbesondere:
 
-- a. der Weitergabe embryonaler Stammzellen für im Inland durchgeführte Forschungsprojekte nach Artikel 9 Absatz 1 Buchstabe c des Gesetzes dienen;
+- a. der Weitergabe embryonaler Stammzellen für im Inland durchgeführte Forschungsprojekte nach Artikel 9 Absatz 1 Buchstabe c StFG dienen;
 - b. der Beurteilung dienen, ob für ein Forschungsprojekt geeignete embryonale Stammzellen im Inland verfügbar sind;
 - c. eine Übersicht über die im Inland laufenden und abgeschlossenen Forschungsprojekte bieten.
 
@@ -316,17 +324,17 @@ Das Register nach Artikel 18 des Gesetzes soll insbesondere:
 
 <sup>1</sup>
 
-Wer embryonale Stammzellen gewinnt, ein Forschungsprojekt zur Verbesserung der Gewinnungsverfahren oder mit embryonalen Stammzellen durchführt oder embryonale Stammzellen einführt, muss dem Bundesamt folgende Angaben einreichen:
+Wer embryonale Stammzellen gewinnt, ein Forschungsprojekt zur Verbesserung der Gewinnungsverfahren oder mit embryonalen Stammzellen durchführt oder embryonale Stammzellen einführt, muss dem BAG folgende Angaben einreichen:
 
 - a.
   die Beschreibung des Projekts, in dessen Rahmen die Stammzellen gewonnen oder verwendet werden, mit folgenden Angaben:
   - 1. Titel des Projekts,
   - 2. Ziel des Projekts,
-  - 3. Name und Adresse der Projektleitung,
+  - 3.[^45] Name und Adresse des Inhabers oder der Inhaberin der Bewilligung,
   - 4. Beginn sowie voraussichtliche Dauer des Projekts;
 - b. die Charakterisierung der im Rahmen des Projekts gewonnenen oder verwendeten embryonalen Stammzellen sowie der verwendeten Stammzelllinien; Stammzelllinien sind aus Zellen eines frühen Embryos abgeleitete pluripotente Zellen, die über Generationen in vitro kultiviert und vermehrt werden können und einen stabilen Geno- und Phänotyp aufweisen.
 
-<sup>2</sup> Das Bundesamt nimmt die nach Absatz 1 Buchstabe a verlangten Angaben bei der Bewilligungserteilung nach Artikel 5, 8 oder 13 oder bei der Meldung nach Artikel 20 ins Register auf.
+<sup>2</sup> Das BAG nimmt die nach Absatz 1 Buchstabe a verlangten Angaben bei der Bewilligungserteilung nach Artikel 5, 8 oder 13 oder bei der Meldung nach Artikel 20 ins Register auf.
 
 <sup>3</sup> Es veröffentlicht die Zusammenfassungen nach Artikel 25 Absätze 3 Buchstabe c und 4 im Register.
 
@@ -342,20 +350,20 @@ Wer embryonale Stammzellen gewinnt, ein Forschungsprojekt zur Verbesserung der G
 
 ###### Art. 31 Gebührenansätze
 
-Das Bundesamt erhebt insbesondere folgende Gebühren:
+Das BAG erhebt insbesondere folgende Gebühren:
 
-|  |  |  | Franken |
-|---|---|---|---|
-|  | a.[^3] | Bewilligung für die Gewinnung embryonaler Stammzellen aus überzähligen Embryonen: Erteilung, Erneuerung, <br>Sistierung, Entzug | <br><br>500–10 000 |
-|  | b.[^4] | Bewilligung für ein Forschungsprojekt zur Verbesserung der Gewinnungsverfahren: Erteilung, Erneuerung, Sistierung, Entzug | <br><br>500–10 000 |
-|  | c.[^5] | Bewilligung für die Aufbewahrung überzähliger<br>Embryonen: Erteilung, Erneuerung, Sistierung, Entzug | <br>250– 5 000 |
-|  | d.[^6] | Bewilligung für die Ein- oder Ausfuhr embryonaler<br>Stammzellen: Erteilung, Erneuerung, Sistierung, Entzug | <br>500–10 000 |
-|  | e. | Inspektion (ohne Vorbereitung und Bericht) pro Tag | 1 000–20 000 |
-|  | f. | Bestätigungen, Berichte | 200– 2 000 |
+|  |  | Franken |
+|---|---|---|
+| a.[^46] | Bewilligung für die Gewinnung embryonaler Stammzellen aus überzähligen Embryonen: Erteilung, Erneuerung, <br>Sistierung, Entzug | <br><br>500–10 000 |
+| b.[^47] | Bewilligung für ein Forschungsprojekt zur Verbesserung der Gewinnungsverfahren: Erteilung, Erneuerung, Sistierung, Entzug | <br><br>500–10 000 |
+| c.[^48] | Bewilligung für die Aufbewahrung überzähliger<br>Embryonen: Erteilung, Erneuerung, Sistierung, Entzug | <br>250– 5 000 |
+| d.[^49] | Bewilligung für die Ein- oder Ausfuhr embryonaler<br>Stammzellen: Erteilung, Erneuerung, Sistierung, Entzug | <br>500–10 000 |
+| e. | Inspektion (ohne Vorbereitung und Bericht) pro Tag | 1 000–20 000 |
+| f. | Bestätigungen, Berichte | 200– 2 000 |
 
 ###### Art. 32 Gebührenzuschlag
 
-Das Bundesamt kann einen Zuschlag von bis zu 50 Prozent der Gebühr erheben, wenn die Dienstleistung:
+Das BAG kann einen Zuschlag von bis zu 50 Prozent der Gebühr erheben, wenn die Dienstleistung:
 
 - a. auf Ersuchen hin dringlich oder ausserhalb der normalen Arbeitszeit ausgeführt wird;
 - b. von aussergewöhnlichem Umfang ist oder besondere Schwierigkeiten bereitet.
@@ -368,13 +376,13 @@ Zusätzlich zu den Gebühren werden die Auslagen für die einzelne Dienstleistun
 - b. Kosten, die durch Beweiserhebungen, wissenschaftliche Untersuchungen, besondere Prüfungen oder durch die Beschaffung von Unterlagen verursacht werden;
 - c. Reise- und Transportkosten;
 - d. Kosten für Untersuchungen in eigenen oder fremden Laboratorien;
-- e. Kosten für Arbeiten, die das Bundesamt durch Dritte ausführen lässt.
+- e. Kosten für Arbeiten, die das BAG durch Dritte ausführen lässt.
 
 # 13. Abschnitt: Formulare
 
 ###### Art. 34
 
-Das Bundesamt kann Formulare vorschreiben:
+Das BAG kann Formulare vorschreiben:
 
 - a. für die Bewilligungsverfahren nach den Artikeln 5, 8, 11, 13 und 15;
 - b. zur Erfüllung der Melde- und Berichterstattungspflichten nach den Artikeln 20, 23 und 24;
@@ -387,8 +395,51 @@ Das Bundesamt kann Formulare vorschreiben:
 Diese Verordnung tritt am 1. März 2005 in Kraft.
 
 [^1]: SR 810.31
-[^2]: SR 232.14
-[^3]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. April 2012 (AS 2012 1201).
-[^4]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. April 2012 (AS 2012 1201).
-[^5]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. April 2012 (AS 2012 1201).
-[^6]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. April 2012 (AS 2012 1201).
+[^2]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^3]: Ausdruck gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^4]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^5]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^6]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^7]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^8]: Aufgehoben durch Ziff. I der V vom 7. Juni 2024, mit Wirkung seit 1. Nov. 2024 (AS 2024 325).
+[^9]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^10]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^11]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^12]: Ausdruck gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^13]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^14]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^15]: SR 810.30
+[^16]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^17]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^18]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^19]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^20]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^21]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^22]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^23]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^24]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^25]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^26]: SR 810.30
+[^27]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^28]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^29]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^30]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^31]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^32]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^33]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^34]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^35]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^36]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^37]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^38]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^39]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^40]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^41]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^42]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^43]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^44]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^45]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 325).
+[^46]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. April 2012 (AS 2012 1201).
+[^47]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. April 2012 (AS 2012 1201).
+[^48]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. April 2012 (AS 2012 1201).
+[^49]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. April 2012 (AS 2012 1201).
