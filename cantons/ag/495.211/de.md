@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "495.211"
 title: "Verordnung zum Kulturgesetz"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/209854/de"
+version: "2024-11-01"
+source: "https://www.lexfind.ch/tolv/247328/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1441"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zum Kulturgesetz (VKG)
-Vom 4. November 2009 (Stand 1. September 2021)
+Vom 4. November 2009 (Stand 1. November 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 10 Abs. 2, 16 Abs. 2, 27 Abs. 3, 43 Abs. 3, 47 Abs. 4 und 55 des
@@ -47,7 +47,6 @@ SAR 153.100
 SAR 165.170
 
 * Änderungstabellen am Schluss des Erlasses
-2009 S. 362
 
 1
 
@@ -120,19 +119,9 @@ Mitglied hat eine Stimme. Die Mehrheit der Stimmen entscheidet. Bei Stimmengleic
 495.211
 § 6
 b) Entschädigung
-1 Die Entschädigung der Mitglieder des Aargauer Kuratoriums richtet sich nach den
-Bestimmungen des Dekrets über Spesen, Sitzungsgelder und übrige Entschädigungen.
-2 Statt der Verdoppelung der Sitzungsgelder für das Präsidium und die Vorsitzenden
-der Fachgruppen werden folgende Jahresentschädigungen ausgerichtet:
-a)
-Präsidentin oder Präsident
-Fr. 10'000.–,
-b)
-Vizepräsidentin oder Vizepräsident
-Fr. 5'000.–,
-c)
-Vorsitzende der Fachgruppen
-Fr. 3'000.–.
+1 Den Mitgliedern des Aargauer Kuratoriums werden Jahresentschädigungen gemäss
+Anhang 2 und Spesenersatz gemäss den Bestimmungen des Dekrets über Spesen, Sitzungsgelder und übrige Entschädigungen ausgerichtet. *
+2…*
 § 7
 c) Geschäftsstelle
 1 Zur administrativen Geschäftsführung steht dem Aargauer Kuratorium eine Geschäftsstelle zur Verfügung. Die Geschäftsstelle ist fachlich dem Kuratorium unterstellt und organisatorisch dem Departement BKS angegliedert. Sie wird von einer Geschäftsführerin oder einem Geschäftsführer geleitet.
@@ -152,25 +141,28 @@ lit. e–g KG,
 b)
 Fördermassnahmen gemäss den §§ 8 Abs. 4 und 11 KG.
 
-3
-
-495.211
 3. Kantonale Kultureinrichtungen und Sammlungen
 3.1. Gemeinsame Bestimmung
 § 10
 Direktion
 1 Das Aargauer Kunsthaus, das Museum Aargau und die Aargauer Kantonsbibliothek
 werden je von einer Direktorin oder einem Direktor geleitet.
+
+3
+
+495.211
 2 Die Direktorin oder der Direktor ist insbesondere verantwortlich für
+
 a)
-die Umsetzung des Auftrags und eine zweckmässige Organisation,
 b)
-die fachliche, personelle, finanzielle und administrative Betriebsführung,
 c)
-die Erstellung und periodische Überprüfung der konzeptionellen und betrieblichen Grundlagen,
 d)
-den Erlass eines Benutzungs- und Gebührenreglements,
 e)
+
+die Umsetzung des Auftrags und eine zweckmässige Organisation,
+die fachliche, personelle, finanzielle und administrative Betriebsführung,
+die Erstellung und periodische Überprüfung der konzeptionellen und betrieblichen Grundlagen,
+den Erlass eines Benutzungs- und Gebührenreglements,
 die Berichterstattung an das Departement BKS.
 
 3.2. Aargauer Kunsthaus
@@ -202,13 +194,12 @@ d)
 ein Mitglied des Berufsverbands Visuelle Kunst (Visarte) Sektion Aargau,
 e)
 eine Vertreterin oder ein Vertreter der Stadt Aarau.
+3 Die Kommission prüft die Bewerbungen und gibt eine Anstellungsempfehlung ab.
+Sie kann dazu unabhängige Fachleute beiziehen.
+
 4
 
 495.211
-3 Die Kommission prüft die Bewerbungen und gibt eine Anstellungsempfehlung ab.
-
-Sie kann dazu unabhängige Fachleute beiziehen.
-
 3.3. Museum Aargau
 § 14
 Baudenkmäler und Gebäude
@@ -245,13 +236,14 @@ Ankäufen, die den Betrag von Fr. 10'000.– übersteigen, anzuhören.
 Koordination der kantonalen Bibliotheken
 1 Die Kantonsbibliothek koordiniert die Bibliotheken der kantonalen Verwaltung, Justiz und Schulen und übt die Fachaufsicht aus.
 2 Sie betreibt ein Bibliotheksverbundsystem, erstellt Richtlinien für die Zusammenarbeit und führt Schulungen durch. Der Verbund arbeitet nach internationalen Standards.
+3 Dem Verbund können sich mittels Leistungsvereinbarungen auch nichtkantonale
+Bibliotheken anschliessen.
 
 5
 
 495.211
-3 Dem Verbund können sich mittels Leistungsvereinbarungen auch nichtkantonale
-
-Bibliotheken anschliessen.
+§ 17a * Sprach- und Leseförderung
+1 Die Kantonsbibliothek kann Massnahmen zur Sprach- und Leseförderung beschliessen und die öffentlichen Gemeindebibliotheken bei der freiwilligen Umsetzung solcher Massnahmen insbesondere fachlich, organisatorisch und finanziell unterstützen.
 § 18
 Zusammenarbeit bei Archivierung
 1 Die langfristige Archivierung von gedruckten und elektronischen Publikationen
@@ -383,16 +375,16 @@ der Denkmalpflege widmen.
 2 Das Departement holt vor jeder Unterschutzstellung bei der Kommission für Denkmalpflege und Archäologie eine Stellungnahme zur Schutzwürdigkeit und zur kantonalen Bedeutung des Baudenkmals ein. Die Kommission kann sich auch zum Schutzumfang sowie zu allfälligen Schutzvorkehrungen und Nutzungsbeschränkungen äussern.
 3 Die Stellungnahme der Kommission geht zur Vernehmlassung an die Parteien.
 4 Im Übrigen gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege
-(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1).
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 4).
 § 28
 Änderung und Aufhebung des Schutzes
 1 Änderungen des Schutzes und Aufhebungen der Unterschutzstellung sind im gleichen Verfahren anzuordnen wie Unterschutzstellungen.
 2 Die Gesuchsberechtigten können jederzeit ein entsprechendes Gesuch stellen.
 § 29
 Umgebungsschutz
-1
-Ziel des Umgebungsschutzes ist es, die Wirkung der kantonal geschützten Baudenkmäler zu erhalten.
-2 Der Umgebungsschutz umfasst sowohl einen Nahschutz als auch einen Fernschutz.
+1 Ziel des Umgebungsschutzes ist es, die Wirkung der kantonal geschützten Baudenkmäler zu erhalten.
+2
+Der Umgebungsschutz umfasst sowohl einen Nahschutz als auch einen Fernschutz.
 3 Der vom Umgebungsschutz betroffene Bereich ist abhängig vom Schutzobjekt, dessen Lage und der vorgesehenen Baute oder Anlage.
 
 4.2.2. Archäologische Hinterlassenschaften
@@ -409,7 +401,7 @@ beweglichen archäologischen Objekte im Eigentum des Kantons.
 2 Bei den geschützten archäologischen Stätten enthält das Inventar eine Beschreibung
 der Stätten. Zusätzlich können Angaben zum Schutzumfang, zu den getroffenen
 Schutzvorkehrungen und Nutzungsbeschränkungen sowie zum Umgebungsschutz gemacht werden.
-1)
+4)
 
 SAR 271.200
 
@@ -434,8 +426,7 @@ Wahrnehmung der Meldepflicht gemäss § 41 KG.
 Archäologische Untersuchungen
 1 Archäologische Untersuchungen sind wissenschaftliche Ausgrabungen und Untersuchungen an archäologischen Hinterlassenschaften. Als archäologische Untersuchung gilt auch das systematische Suchen nach beweglichen archäologischen Objekten.
 2 Archäologische Untersuchungen haben zum Ziel, Stätten zu erkennen und Bodenfunde zu bergen, diese zu dokumentieren sowie historische und wissenschaftliche Erkenntnisse zu gewinnen.
-3
-Archäologische Untersuchungen durch Dritte dürfen vom Departement BKS nur bewilligt werden, wenn Gewähr für fachkundiges und gesetzmässiges Vorgehen besteht.
+3 Archäologische Untersuchungen durch Dritte dürfen vom Departement BKS nur bewilligt werden, wenn Gewähr für fachkundiges und gesetzmässiges Vorgehen besteht.
 4 Bei archäologischen Untersuchungen durch Dritte sind Eigentum und Urheberrechte
 an den Untersuchungsergebnissen und Dokumentationen vertraglich zu regeln.
 § 32
@@ -466,18 +457,19 @@ Dokumentation der Arbeiten gemäss Vereinbarung mit der Fachstelle.
 § 35
 b) Bemessung bei Baudenkmälern
 1 Der Beitrag des Kantons an die Restaurierung und Pflege von kantonal geschützten
-Baudenkmälern berechnet sich nach der Formel: Punktzahl der Bedeutung des Objekts × 4 = Beitrag in Prozent der denkmalpflegerischen Mehrkosten. Vorbehalten
-sind die Absätze 5–7. *
-2 Die kantonale Denkmalpflege stuft die Bedeutung der Objekte ein. Maximal können
-12 Punkte vergeben werden. Kriterien sind dabei die künstlerische, historische, volkskundliche, typologische und ortsbildliche Bedeutung.
-3 Als denkmalpflegerische Mehrkosten gelten der denkmalpflegerisch bedingte Aufwand für Substanz erhaltende Massnahmen. Im Anhang sind die prozentualen Anteile
-an den ausgewiesenen Kosten für die verschiedenen Arbeitsgattungen festgelegt.
-4 Eigenleistungen der Bauherrschaft werden mitberücksichtigt, soweit diese auf Tagesrapporten mit Angabe der entsprechenden Arbeiten nachgewiesen werden.
-5 Bei Objekten mit hohem Nutzwert kann der Beitrag herabgesetzt werden. Bei Objekten ohne Nutzwert bemessen sich die Beiträge nach den Ansätzen auf den ausgewiesenen Kosten gemäss Anhang.
-6 Bei Planungen, Erforschung und Dokumentation sowie beim Erwerb von Baudenkmälern beträgt der Beitrag des Kantons maximal 40 % der ausgewiesenen Kosten,
-wobei die finanziellen Möglichkeiten der Eigentümerschaft berücksichtigt werden. *
-7 Bei Unterhaltsarbeiten einfacher Art können Beiträge bis zu einem Betrag von
-Fr. 3'000.– pauschalisiert werden.
+Baudenkmälern berechnet sich je nach Komplexität des Projekts mit einem entsprechenden Prozentsatz gemäss Anhang 3 an die beitragsberechtigten Kosten gemäss
+Absatz 3. Vorbehalten sind die Absätze 5–7. *
+2…*
+3 Als beitragsberechtigte Kosten gelten der denkmalpflegerisch bedingte Anteil der
+Gesamtkosten im Zusammenhang mit der Konservierung, der Restaurierung und dem
+Unterhalt der historischen Substanz der Baudenkmäler. *
+4 Eigenleistungen der Bauherrschaft werden mitberücksichtigt, soweit diese auf Tagesrapporten mit Angabe der geleisteten Stunden und entsprechenden Arbeiten mit
+dazugehörigem Materialaufwand dokumentiert werden. *
+5 Bei Objekten ohne Nutzwert bemessen sich die Beiträge nach den Ansätzen auf den
+ausgewiesenen Gesamtkosten gemäss Anhang 3. *
+6 Bei Planungen, Erforschung und Dokumentation sowie beim Erwerb von Baudenkmälern beträgt der Beitrag des Kantons maximal 40 % der ausgewiesenen Gesamtkosten. *
+7 Bei Projekten einfacher Art können Beiträge bis zu einem Betrag von Fr. 5'000.–
+pauschalisiert werden. *
 § 36
 c) Bemessung bei archäologischen Hinterlassenschaften
 1 Der Beitrag des Kantons an die fachgerecht dokumentierte Restaurierung von archäologischen Hinterlassenschaften, die am Fundort belassen werden, beträgt 50 % der
@@ -534,6 +526,7 @@ DR. GRÜNENFELDER
 495.211
 Änderungstabelle - Nach Beschluss
 Beschluss
+04.11.2009
 05.12.2012
 09.12.2015
 09.12.2015
@@ -548,10 +541,24 @@ Beschluss
 30.06.2021
 30.06.2021
 30.06.2021
+25.09.2024
+25.09.2024
+25.09.2024
+25.09.2024
+25.09.2024
+25.09.2024
+25.09.2024
+25.09.2024
+25.09.2024
+25.09.2024
+25.09.2024
+25.09.2024
+25.09.2024
 
 14
 
 Inkrafttreten
+01.01.2010
 01.08.2013
 01.08.2016
 01.08.2016
@@ -566,8 +573,22 @@ Inkrafttreten
 01.09.2021
 01.09.2021
 01.09.2021
+01.11.2024
+01.11.2024
+01.11.2024
+01.11.2024
+01.11.2024
+01.11.2024
+01.11.2024
+01.11.2024
+01.11.2024
+01.11.2024
+01.11.2024
+01.11.2024
+01.11.2024
 
 Element
+Erlass
 § 39 Abs. 1
 § 14 Abs. 1, lit. e)
 § 14 Abs. 1, lit. f)
@@ -582,8 +603,22 @@ Anhang 1
 § 15 Abs. 3
 § 15 Abs. 4
 § 16 Abs. 2
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 17a
+§ 35 Abs. 1
+§ 35 Abs. 2
+§ 35 Abs. 3
+§ 35 Abs. 4
+§ 35 Abs. 5
+§ 35 Abs. 6
+§ 35 Abs. 7
+Anhang 1
+Anhang 2
+Anhang 3
 
 Änderung
+Erstfassung
 geändert
 geändert
 eingefügt
@@ -598,8 +633,22 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
 
 AGS Fundstelle
+2009 S. 362
 2013/1-17
 2016/3-13
 2016/3-13
@@ -614,10 +663,26 @@ AGS Fundstelle
 2021/12-20
 2021/12-20
 2021/12-20
+2024/08-11
+2024/08-11
+2024/08-11
+2024/08-11
+2024/08-11
+2024/08-11
+2024/08-11
+2024/08-11
+2024/08-11
+2024/08-11
+2024/08-11
+2024/08-11
+2024/08-11
 
 495.211
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+§ 6 Abs. 1
+§ 6 Abs. 2
 § 14 Abs. 1, lit. e)
 § 14 Abs. 1, lit. f)
 § 14 Abs. 1, lit. f)
@@ -626,14 +691,28 @@ Element
 § 15 Abs. 3
 § 15 Abs. 4
 § 16 Abs. 2
+§ 17a
 § 30a
 § 35 Abs. 1
+§ 35 Abs. 1
+§ 35 Abs. 2
+§ 35 Abs. 3
+§ 35 Abs. 4
+§ 35 Abs. 5
 § 35 Abs. 6
+§ 35 Abs. 6
+§ 35 Abs. 7
 § 39 Abs. 1
 § 40 Abs. 1
 Anhang 1
+Anhang 1
+Anhang 2
+Anhang 3
 
 Beschluss
+04.11.2009
+25.09.2024
+25.09.2024
 09.12.2015
 09.12.2015
 09.11.2016
@@ -642,14 +721,28 @@ Beschluss
 30.06.2021
 30.06.2021
 30.06.2021
+25.09.2024
 17.05.2017
 09.11.2016
+25.09.2024
+25.09.2024
+25.09.2024
+25.09.2024
+25.09.2024
 09.11.2016
+25.09.2024
+25.09.2024
 05.12.2012
 17.05.2017
 09.11.2016
+25.09.2024
+25.09.2024
+25.09.2024
 
 Inkrafttreten
+01.01.2010
+01.11.2024
+01.11.2024
 01.08.2016
 01.08.2016
 01.01.2017
@@ -658,14 +751,28 @@ Inkrafttreten
 01.09.2021
 01.09.2021
 01.09.2021
+01.11.2024
 01.07.2017
 01.01.2017
+01.11.2024
+01.11.2024
+01.11.2024
+01.11.2024
+01.11.2024
 01.01.2017
+01.11.2024
+01.11.2024
 01.08.2013
 01.07.2017
 01.01.2017
+01.11.2024
+01.11.2024
+01.11.2024
 
 Änderung
+Erstfassung
+geändert
+aufgehoben
 geändert
 eingefügt
 geändert
@@ -675,13 +782,27 @@ aufgehoben
 geändert
 aufgehoben
 eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 geändert
 Inhalt geändert
+aufgehoben
+eingefügt
+eingefügt
 
 AGS Fundstelle
+2009 S. 362
+2024/08-11
+2024/08-11
 2016/3-13
 2016/3-13
 2016/7-46
@@ -690,125 +811,157 @@ AGS Fundstelle
 2021/12-20
 2021/12-20
 2021/12-20
+2024/08-11
 2017/5-30
 2016/7-46
+2024/08-11
+2024/08-11
+2024/08-11
+2024/08-11
+2024/08-11
 2016/7-46
+2024/08-11
+2024/08-11
 2013/1-17
 2017/5-30
 2016/7-46
+2024/08-11
+2024/08-11
+2024/08-11
 
 15
 
 495.211
+Anhang 2 1 (Stand 1. November 2024)
 
-Anhang 1 (Stand 1. Januar 2017)
+Aargauer Kuratorium; Entschädigung der Mitglieder (§ 6 Abs. 1)
+Kategorie
 
-1. Denkmalpflegerische Mehrkosten in prozentualen Anteilen der
-ausgewiesenen Gesamtkosten (§ 35 Abs. 3)
+Jahresentschädigung Erläuterung
+
+Präsidium
+
+Fr.
+
+18'400.00
+
+Gesamtentschädigung (keine
+zusätzlichen Entschädigungen für
+Vorsitz oder Einsitz in
+Fachausschüssen)
+
+Vizepräsidium
+
+Fr.
+
+5'500.00
+
+Basisentschädigung
+
+Übrige Mitglieder
+
+Fr.
+
+3'000.00
+
+Basisentschädigung
+
+Fachausschuss mit
+hohem Anteil an
+Kleingesuchen *
+
+Fr.
+
+4'800.00
+
+Vorsitz
+
+Fr.
+
+2'800.00
+
+Einsitz
+
+Fachausschuss mit
+tiefem Anteil an
+Kleingesuchen *
+
+Fr.
+
+4'200.00
+
+Vorsitz
+
+Fr.
+
+3'200.00
+
+Einsitz
+
+*
+
+Bei Einsitz in mehreren Fachausschüssen werden die Entschädigungen kumuliert.
 
 1
 
-Satz
-100 %
-
-Arbeitsgattung
-Restaurierungsarbeiten mit
-hohen Anforderungen
-
-75 %
-
-Arbeiten, die eine besondere
-handwerkliche oder künstlerische Fertigkeit verlangen
-
-50 %
-
-Arbeiten, die eine sonst nicht
-mehr übliche Technik verlangen
-
-35 %
-
-Arbeiten, die in Anpassung an
-die alte Konstruktion und
-Arbeitstechnik auszuführen sind
-
-25 %
-
-Ergänzungs- und
-Ausbesserungsarbeiten sowie
-Schutzmassnahmen zur
-Erhaltung von historischer
-Substanz
-
-20 %
-
-Unterhalts-, Ergänzungs- und
-Ausbesserungsarbeiten in
-anspruchsvoller Ausführung
-
-Beispiele
-- Farbuntersuchungen
-- Wand- und Tafelbilder
-- Historische Ausstattungen
-- Glasmalereien
-- Tapetenrestaurierungen
-- Schnitzereien
-- Goldschmiedearbeiten
-- Steinmetzarbeiten
-- historische Dacheindeckungen
-- Stuckmarmor
-- Farbfassungen
-- Vergoldungen
-- Stuckaturarbeiten
-- Schindelverkleidungen
-- Natursteinböden
-- Biberschwanzziegeldach
-- Lehmausfachungen
-- historische Holzböden
-- historische Verputze
-- Mauerentfeuchtungen
-- Blitzschutzeinrichtungen
-- Gerüstungen
-- Mauerarbeiten
-- Zimmerarbeiten
-- Dachdecker- und Spenglerarbeiten
-- Schreiner- und Schlosserarbeiten
-- Glaserarbeiten
-- Maler- und Gipserarbeiten
-
-Anhang zur Verordnung zum Kulturgesetz (VKG) vom 4. November 2009 (SAR 495.211)
+Anhang 2 zur Verordnung zum Kulturgesetz (VKG) vom 4. November 2009 (SAR 495.211)
 
 1
 
 495.211
+
+Anhang 3 1 (Stand 1. November 2024)
+
+1. Prozentsätze an die beitragsberechtigten Kosten (§ 35 Abs. 1)
+Projektkomplexität
+
+Prozentsätze
+
+Hoch
+(aufwendige Restaurierung von Architekturoberflächen,
+Ausstattungsteilen, Kunstwerken etc.;
+Gebäudeaufnahmen etc.)
+
+30 %
+
+Mittel
+(Restaurierung von Architekturoberflächen, Ertüchtigung 20 %
+von Ausstattungsteilen etc.)
+Mittel bis Tief
+(Restaurierung von einfachen Bauteilen, Ersatz von
+Ausstattungsteilen etc.)
+Tief
+(Unterhaltsarbeiten etc.)
+
+15 %
+
 10 %
 
-Unterhalts- und
-Ergänzungsarbeiten in einfacher
-Ausführung sowie Grundlagenbeschaffung und
-Überwachungstätigkeiten seitens
-der Planenden
+2. Beitragssätze für Objekte ohne Nutzwert (§ 35 Abs. 5)
 
-- Rückbau nach Denkmalpflege
-- Baustelleneinrichtungen
-- Honorare
+1
 
-Kosten der Mitsprache
+Objekte
 
-- sakrale Kultgegenstände
-- Umgebungsarbeiten
+Beitragssätze
 
-2. Beitragsansätze für Objekte ohne Nutzwert (§ 35 Abs. 5)
-Bezeichnung
-Wegkreuze, Grenzsteine,
-Gedenktafeln, Statuen
-Kleine Wegkapellen, Bildstöcke
-Holzspeicher, Waschhäuschen etc.
+Wegkreuze, Grenzsteine, Gedenktafeln,
+Wirtshausschilder, Statuen etc.
+
+50 %
+
+Kleine Wegkapellen, Bildstöcke etc.
+
+30 %
+
+Schmieden, Holzspeicher, Waschhäuschen etc.
+
+30 %
+
 Strohdächer
 
-2
-
-Beitragsansätze auf den ausgewiesenen Kosten der Restaurierung
-50 %
-30 %
-30 %
 80 %
+
+Anhang 3 zur Verordnung zum Kulturgesetz (VKG) vom 4. November 2009 (SAR 495.211)
+
+1
