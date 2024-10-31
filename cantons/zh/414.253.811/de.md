@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.811"
 title: "Studienordnung für die Bachelorstudiengänge Angewandtes Recht, Betriebsökonomie, International Management, Wirtschaftsinformatik und Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/242060/de"
+version: "2024-11-01"
+source: "https://www.lexfind.ch/tolv/247403/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23638"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ c. Financial Management,
 d. General Management,
 e. Human Centered Organization,
 
-1. 7. 24 - 125
+1. 1. 25 - 127
 
 1
 
@@ -50,13 +50,9 @@ e. Human Centered Organization,
 
 Bachelorstudiengänge an der ZHAW
 
-f.
-g.
-h.
-
-Marketing,
-Politics and Management,
-Risk and Insurance.
+f.23 Insurance Management,
+g. Marketing,
+h. Politics and Management.
 3 Der Studiengang Wirtschaftsinformatik kann in den folgenden
 Vertiefungen durchgeführt werden:
 a. Business Information Systems,
@@ -136,7 +132,7 @@ nach ECTS-Credits gewichtet.
 2 Die Studiengänge können in den Anhängen einzelne Module bestimmen, die nicht zur Modulgruppe gehören und deshalb zwingend
 bestanden sein müssen.
 
-1. 7. 24 - 125
+1. 1. 25 - 127
 
 3
 
@@ -225,7 +221,7 @@ den Fachhochschulrat am 1. Juni 2009 in Kraft.
 Inkrafttreten
 2 Sie ersetzt die Studien- und Prüfungsordnung der Zürcher Hochschule Winterthur vom 8. Juni 2006.
 
-1. 7. 24 - 125
+1. 1. 25 - 127
 
 5
 
@@ -308,18 +304,20 @@ ment nach der Regelung gemäss der Änderung vom 20. August 2020.
 das Assessment nicht bestanden haben, wiederholen das Assessment
 in einer Vertiefung des Studiengangs Wirtschaftsinformatik.
 3 Der Anhang legt fest, welche bereits erbrachten Leistungen angerechnet werden und welche neu zu erbringen sind.
-§ 36.19 1 Studierende, die ab dem Frühlingssemester 2022 mit dem Studierende im
-Hauptstudium beginnen, wählen eine der Vertiefungsrichtungen. Sie Hauptstudium
-schliessen mit dem Titel «Bachelor of Science ZHAW in Wirtschaftsinformatik mit Vertiefung in [Vertiefungsrichtung]» ab.
 
-1. 7. 24 - 125
+1. 1. 25 - 127
 
 7
 
 414.253.811
+Studierende im
+Hauptstudium
 
 Bachelorstudiengänge an der ZHAW
 
+§ 36.19 1 Studierende, die ab dem Frühlingssemester 2022 mit dem
+Hauptstudium beginnen, wählen eine der Vertiefungsrichtungen. Sie
+schliessen mit dem Titel «Bachelor of Science ZHAW in Wirtschaftsinformatik mit Vertiefung in [Vertiefungsrichtung]» ab.
 2 Die Studierenden, die das Hauptstudium noch ohne Vertiefung
 begonnen haben, schliessen bis Ende des Frühlingssemesters 2024 mit
 dem Titel «Bachelor of Science ZHAW in Wirtschaftsinformatik» ab.
@@ -360,22 +358,29 @@ Science ZHAW in Betriebsökonomie mit Vertiefung in Politics and
 Management» ab.
 3 Der Anhang legt fest, welche bereits erbrachten Leistungen angerechnet werden und welche neu zu erbringen sind.
 
-1
-
-OS 64, 168. Vom Fachhochschulrat genehmigt am 24. März 2009.
-LS 413.326.
-3 LS 414.252.3.
-2
-
 8
 
 Bachelorstudiengänge an der ZHAW
 
 414.253.811
 
-4
+N. Übergangsbestimmungen zur Änderung vom 19. August 202423
+§ 39.23 1 Studierende im Studiengang Betriebsökonomie, Vertie- Studierende
+fung Risk and Insurance, die vor dem Herbstsemester 2025/2026 mit im Studiengang
+dem Studium begonnen und das Studium bis Ende des Frühlingssemes- Betriebsökonomie,
+ters 2028 erfolgreich beendet haben, schliessen mit dem Titel «Bachelor Vertiefung Risk
+of Science ZHAW in Betriebsökonomie mit Vertiefung in Risk and and Insurance
+Insurance» ab.
+2 Alle anderen Studierenden schliessen mit dem Titel «Bachelor of
+Science ZHAW in Betriebsökonomie mit Vertiefung in Insurance Management» ab.
+3 Der Anhang legt fest, welche bereits erbrachten Leistungen angerechnet werden und welche neu zu erbringen sind.
 
-Eingefügt durch B vom 12. Juli 2011 (OS 66, 803; ABl 2011, 2386). In Kraft seit
+1
+
+OS 64, 168. Vom Fachhochschulrat genehmigt am 24. März 2009.
+LS 413.326.
+3 LS 414.252.3.
+4 Eingefügt durch B vom 12. Juli 2011 (OS 66, 803; ABl 2011, 2386). In Kraft seit
 19. September 2011.
 5 Fassung gemäss B vom 12. Juli 2011 (OS 66, 803; ABl 2011, 2386). In Kraft seit
 19. September 2011.
@@ -397,7 +402,19 @@ seit 1. Januar 2021.
 seit 1. Januar 2021.
 14 Aufgehoben durch B vom 20. August 2020 (OS 75, 577; ABl 2020-10-23). In
 Kraft seit 1. Januar 2021.
-15 Eingefügt durch B vom 20. August 2020 (OS 76, 384; ABl 2021-07-23). In Kraft
+2
+
+1. 1. 25 - 127
+
+9
+
+414.253.811
+
+15
+
+Bachelorstudiengänge an der ZHAW
+
+Eingefügt durch B vom 20. August 2020 (OS 76, 384; ABl 2021-07-23). In Kraft
 seit 1. November 2021.
 16 Fassung gemäss B vom 20. August 2020 (OS 76, 384; ABl 2021-07-23). In Kraft
 seit 1. November 2021.
@@ -413,15 +430,18 @@ seit 1. November 2021.
 seit 1. August 2024.
 22 Fassung gemäss B vom 1. Juni 2023 (OS 78, 314; ABl 2023-07-21). In Kraft
 seit 1. August 2024.
-1. 7. 24 - 125
+23 Eingefügt durch B vom 19. August 2024 (OS 79, 392; ABl 2024-08-23). In Kraft
+seit 1. November 2024.
+24 Fassung gemäss vom 19. August 2024 (OS 79, 392; ABl 2024-08-23). In Kraft
+seit 1. November 2024.
 
-9
-
-414.253.811
+10
 
 Bachelorstudiengänge an der ZHAW
 
-Anhang22
+414.253.811
+
+Anhang24
 zur Studienordnung für die Bachelorstudiengänge
 Angewandtes Recht, Betriebsökonomie, International
 Management, Wirtschaftsinformatik und Wirtschaftsrecht
@@ -437,4 +457,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-10
+1. 1. 25 - 127
+
+11
