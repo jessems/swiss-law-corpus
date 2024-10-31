@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "935.53.2"
 title: "RÈGLEMENT sur la répartition du bénéfice net résiduel des loteries et paris sportifs de grande envergure"
 lang: "fr"
-version: "2022-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/40f5f080-3aba-4e2c-8940-7a2a505eded1/html"
+version: "2024-11-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/935.53.2?id=e927585b-c97e-495e-87ef-7989046bfadb"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24232"
 format: "portal-html"
 ---
@@ -225,11 +225,11 @@ arrête
 - b. de la jeunesse, de l'éducation, de la formation et de la recherche ;
 - c. de l'aide humanitaire et de la promotion des droits humains, prioritairement pour les activités déployées en Suisse.
 
-###### Art. 26 Fonds pour la protection de la jeunesse[^11]
+###### Art. 26 ...[^11]
 
-<sup>1</sup> Le Fonds accorde une contribution annuelle au Fonds pour la protection de la jeunesse et en faveur de l'enfance malheureuse et abandonnée institué par l'article 60 de la loi sur la protection des mineurs (LProMin)[^12].
+<sup>1</sup> ...
 
-<sup>2</sup> Ce montant est prélevé pour moitié sur la part du Fonds affectée au domaine de l'action sociale, en application de l'article 17, alinéa 4, lettre a de la loi[^6] et pour moitié sur le solde disponible du Fonds après répartition conformément à l'article 17, alinéa 4 de la loi[^6].
+<sup>2</sup> ...
 
 ###### Art. 27 Fondation Fonds du sport vaudois
 
@@ -245,7 +245,7 @@ arrête
 
 <sup>2</sup> Le Fonds peut être alimenté par tout autre subvention, don ou legs.
 
-###### Art. 29 Gestion du Fonds[^13]
+###### Art. 29 Gestion du Fonds[^12]
 
 <sup>1</sup> Dans les comptes de l'Etat, le Fonds est géré séparément et possède sa propre fortune qui figure au bilan. L'article 17, alinéa 5 de la loi[^6] est réservé.
 
@@ -257,13 +257,13 @@ arrête
 
 #### Sous-Section I Acteurs
 
-###### Art. 30 Bénéficiaires du Fonds[^14]
+###### Art. 30 Bénéficiaires du Fonds[^13]
 
-<sup>1</sup> Peuvent bénéficier d'une contribution du Fonds, toute personne morale dont le projet remplit les conditions prévues dans le présent règlement ainsi qu'aux articles 17 et suivants de la CORJA[^5], d'une part, de même que les fonds culturels institués par la loi sur la vie culturelle et la création artistique (LVCA)[^15], d'autre part.
+<sup>1</sup> Peuvent bénéficier d'une contribution du Fonds, toute personne morale dont le projet remplit les conditions prévues dans le présent règlement ainsi qu'aux articles 17 et suivants de la CORJA[^5], d'une part, de même que les fonds culturels institués par la loi sur la vie culturelle et la création artistique (LVCA)[^14], d'autre part.
 
 <sup>2</sup> A titre exceptionnel, des contributions peuvent également être versées à des personnes physiques, notamment dans le domaine sportif, y compris le sport-handicap. De même, des contributions peuvent exceptionnellement être attribuées à des sociétés ou organisations à but lucratif ou à des entités étatiques dotées d'une indépendance organisationnelle pour des projets spécifiques qui ne poursuivent pas de but lucratif. L'octroi de la contribution peut être assorti de charges et de conditions.
 
-###### Art. 31 Services métier[^16]
+###### Art. 31 Services métier[^15]
 
 <sup>1</sup> Les services de l'administration cantonale vaudoise (ci-après : services métier) sélectionnent, dans leur domaine de compétence respectif les projets éligibles pour une contribution du Fonds.
 
@@ -273,7 +273,7 @@ arrête
 - b. ...
 - c. ...
 
-###### Art. 32 Secrétariat du Fonds[^17]
+###### Art. 32 Secrétariat du Fonds[^16]
 
 <sup>1</sup> Le Département en charge de la Police cantonale du commerce désigne le Secrétariat du Fonds.
 
@@ -312,7 +312,7 @@ arrête
 
 <sup>2</sup> Le Conseil d'Etat peut obtenir des informations de la part des autres organes de répartition sur les projets qu'ils ont soutenus.
 
-###### Art. 35a Restrictions aux contributions[^18]
+###### Art. 35a Restrictions aux contributions[^17]
 
 <sup>1</sup> Les contributions ne revêtent généralement pas un caractère pérenne, mais peuvent cependant, lorsque les circonstances du projet le justifient, être attribuées pour une durée de trois ans au maximum.
 
@@ -324,7 +324,7 @@ arrête
 
 #### Sous-Section III Procédure
 
-###### Art. 36 Procédure[^19]
+###### Art. 36 Procédure[^18]
 
 <sup>1</sup> Le Conseil d'Etat précise la procédure applicable aux demandes de contribution du Fonds dans une directive.
 
@@ -341,7 +341,7 @@ arrête
 
 <sup>6</sup> ...
 
-###### Art. 37 ...[^20]
+###### Art. 37 ...[^19]
 
 <sup>1</sup> ...
 
@@ -388,7 +388,7 @@ arrête
 
 ###### Art. 41 Abrogation
 
-<sup>1</sup> Le règlement du 18 novembre 2009 sur la répartition des bénéfices d'exploitation des grandes loteries (R. RepLo) est abrogé[^21].
+<sup>1</sup> Le règlement du 18 novembre 2009 sur la répartition des bénéfices d'exploitation des grandes loteries (R. RepLo) est abrogé[^20].
 
 ###### Art. 42 Entrée en vigueur
 
@@ -405,13 +405,13 @@ arrête
 [^9]: Code des obligations du 30 mars 1911, RS 220
 [^10]: Code pénal suisse du 21 décembre 1937, RS 311.0
 [^11]: Historique: Modif. 2 du 11.12.2024 (Abrogation tArt; entrée en vigueur au 01.11.2024; Abrogation Al. 1-2; entrée en vigueur au 01.11.2024)
-[^12]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
-[^13]: Historique: Modif. 1 du 08.06.2022 (Introduction Al. 3; entrée en vigueur au 01.01.2022)
-[^14]: Historique: Modif. 1 du 08.06.2022 (Modification Al. 2; entrée en vigueur au 01.01.2022)
-[^15]: Loi du 08.04.2014 sur la vie culturelle et la création artistique (BLV 446.11)
-[^16]: Historique: Modif. 1 du 08.06.2022 (Abrogation Al. 2; entrée en vigueur au 01.01.2022)
-[^17]: Historique: Modif. 1 du 08.06.2022 (Modification Al. 2, b; entrée en vigueur au 01.01.2022; Abrogation Al. 2, c; entrée en vigueur au 01.01.2022)
-[^18]: Historique: Modif. 1 du 08.06.2022 (Introduction Art. 35a; entrée en vigueur au 01.01.2022)
-[^19]: Historique: Modif. 1 du 08.06.2022 (Modification Al. 1; entrée en vigueur au 01.01.2022; Abrogation Al. 2-6; entrée en vigueur au 01.01.2022)
-[^20]: Historique: Modif. 1 du 08.06.2022 (Abrogation tArt; entrée en vigueur au 01.01.2022; Abrogation Al. 1-2; entrée en vigueur au 01.01.2022)
-[^21]: Règlement du 18.11.2009 sur la répartition des bénéfices d'exploitation des grandes loteries (BLV 935.53.2)
+[^12]: Historique: Modif. 1 du 08.06.2022 (Introduction Al. 3; entrée en vigueur au 01.01.2022)
+[^13]: Historique: Modif. 1 du 08.06.2022 (Modification Al. 2; entrée en vigueur au 01.01.2022)
+[^14]: Loi du 08.04.2014 sur la vie culturelle et la création artistique (BLV 446.11)
+[^15]: Historique: Modif. 1 du 08.06.2022 (Abrogation Al. 2; entrée en vigueur au 01.01.2022)
+[^16]: Historique: Modif. 1 du 08.06.2022 (Modification Al. 2, b; entrée en vigueur au 01.01.2022; Abrogation Al. 2, c; entrée en vigueur au 01.01.2022)
+[^17]: Historique: Modif. 1 du 08.06.2022 (Introduction Art. 35a; entrée en vigueur au 01.01.2022)
+[^18]: Historique: Modif. 1 du 08.06.2022 (Modification Al. 1; entrée en vigueur au 01.01.2022; Abrogation Al. 2-6; entrée en vigueur au 01.01.2022)
+[^19]: Historique: Modif. 1 du 08.06.2022 (Abrogation tArt; entrée en vigueur au 01.01.2022; Abrogation Al. 1-2; entrée en vigueur au 01.01.2022)
+[^20]: Règlement du 18.11.2009 sur la répartition des bénéfices d'exploitation des grandes loteries (BLV 935.53.2)
+[^21]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
