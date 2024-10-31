@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/644"
 title: "Ordonnance d'organisation du 20 septembre 2013 concernant la loi relative à la recherche sur l'être humain (Ordonnance d'organisation concernant la LRH, Org LRH)"
 short: "Org LRH"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/644/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2013-644-20230901-fr-xml-4.xml"
+version: "2024-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/644/20241101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-644-20241101-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance d’organisation<br>concernant la loi relative à la recherche sur l�
 
 (Ordonnance d’organisation concernant la LRH, Org LRH)
 
-du 20 septembre 2013 (État le 1<sup>er</sup> septembre 2023)
+du 20 septembre 2013 (État le 1<sup>er</sup> novembre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -30,16 +30,20 @@ arrête:
 
 <sup>1</sup>
 
-La commission d’éthique de la recherche (commission d’éthique) est constituée au moins de personnes disposant de connaissances spécifiques attestées dans les domaines suivants:
+La commission d’éthique de la recherche (commission d’éthique) est constituée au moins:
 
-- a. médecine;
-- b. psychologie;
-- c. soins;
-- d. pharmacie ou médecine pharmaceutique;
-- e. biologie;
-- f. biostatistique;
-- g. éthique, et
-- h. droit, protection des données incluse.
+- a.
+  de personnes disposant de connaissances spécifiques attestées dans les domaines suivants:
+  - 1. médecine,
+  - 2. psychologie,
+  - 3. soins,
+  - 4. pharmacie ou médecine pharmaceutique,
+  - 5. biologie,
+  - 6. biostatistique,
+  - 7. éthique,
+  - 8. droit, protection des données incluse,
+  - 9. technologies de l’information dans le domaine de la santé, et
+- b. d’une ou de plusieurs personnes représentant les patients.[^2]
 
 <sup>2</sup> Les deux sexes et les groupes professionnels doivent être représentés équitablement au sein de la commission d’éthique.
 
@@ -51,7 +55,7 @@ La commission d’éthique de la recherche (commission d’éthique) est constit
 
 <sup>1</sup> Les membres de la commission d’éthique doivent, au début de leur activité, suivre une formation concernant les tâches de la commission d’éthique et les principes en matière d’évaluation de projets de recherche; ils veillent à se perfectionner régulièrement dans ces domaines.
 
-<sup>2</sup> Les membres visés à l’art. 1, al. 1, let. a à c, doivent avoir de l’expérience dans la réalisation de projets de recherche.
+<sup>2</sup> Les membres visés à l’art. 1, al. 1, let. a, ch. 1 à 3, doivent avoir de l’expérience dans la réalisation de projets de recherche.[^3]
 
 ###### Art. 3 Secrétariat scientifique
 
@@ -59,7 +63,7 @@ La commission d’éthique de la recherche (commission d’éthique) est constit
 
 Les personnes qui travaillent au secrétariat scientifique doivent avoir:
 
-- a. accompli des études universitaires complètes en médecine, pharmacie, sciences naturelles, psychologie ou droit;
+- a.[^4] accompli des hautes études;
 - b. une formation suffisante en matière de bonnes pratiques cliniques;
 - c. des connaissances sur les méthodes scientifiques des projets de recherche sur l’être humain, et
 - d. des connaissances sur les conditions légales s’appliquant à la recherche sur l’être humain.
@@ -99,14 +103,15 @@ Les membres de la commission d’éthique se récusent, quand:
 
 La commission d’éthique statue dans une composition à trois membres sur:
 
-- a.[^2] les essais cliniques de la catégorie A au sens des art. 19, al. 1, 20, al. 1, 49, al. 1, et 61, al. 1, de l’ordonnance du 20 septembre 2013 sur les essais cliniques (OClin)<sup>[^3]</sup> si l’essai ne soulève pas de questions spécifiques d’ordre éthique, scientifique ou juridique;
-- a<sup>bis</sup>.[^4] les essais cliniques de sous-catégorie A1 au sens de l’art. 6, al. 2, let. a, et de l’art. 6*a*, al. 1, let. a, de l’ordonnance du 1<sup>er</sup> juillet 2020 sur les essais cliniques de dispositifs médicaux[^5], si l’essai ne soulève pas de questions spécifiques d’ordre éthique, scientifique ou juridique;
-- b. les projets de recherche sur des personnes de la catégorie A selon l’art. 7, al. 1, de l’ordonnance du 20 septembre 2013 relative à la recherche sur l’être humain[^6];
+- a.[^5] les essais cliniques de la catégorie A au sens des art. 19, al. 1, 20, al. 1, 49, al. 1, et 61, al. 1, de l’ordonnance du 20 septembre 2013 sur les essais cliniques (OClin)<sup>[^6]</sup> si l’essai ne soulève pas de questions spécifiques d’ordre éthique, scientifique ou juridique;
+- a<sup>bis</sup>.[^7] les essais cliniques de sous-catégorie A1 au sens de l’art. 6, al. 2, let. a, et de l’art. 6*a*, al. 1, let. a, de l’ordonnance du 1<sup>er</sup> juillet 2020 sur les essais cliniques de dispositifs médicaux[^8], si l’essai ne soulève pas de questions spécifiques d’ordre éthique, scientifique ou juridique;
+- b. les projets de recherche sur des personnes de la catégorie A selon l’art. 7, al. 1, de l’ordonnance du 20 septembre 2013 relative à la recherche sur l’être humain[^9];
+- b<sup>bis</sup>.[^10] les projets de recherche avec du matériel biologique et des données personnelles liées à la santé déjà disponibles visés aux art. 32 et 33 LRH, si le projet soulève des questions spécifiques d’ordre éthique, scientifique ou juridique;
 - c. la réutilisation de matériel biologique et de données personnelles liées à la santé à des fins de recherche en cas de défaut de consentement ou d’information selon l’art. 34 LRH, si le projet de recherche ne soulève pas de questions spécifiques d’ordre éthique, scientifique ou juridique;
 - d. les projets de recherche sur des personnes décédées, exception faite des projets de recherche sur des personnes décédées placées sous respiration artificielle selon l’art. 37, al. 2, LRH;
-- e. les modifications essentielles apportées aux projets de recherche autorisés soulevant des questions spécifiques d’ordre éthique, scientifique ou juridique.
+- e.[^11] les modifications essentielles apportées à un projet de recherche autorisé soulevant des questions spécifiques d’ordre éthique, scientifique ou juridique.
 
-<sup>2</sup> La composition à trois doit comprendre des membres appartenant à différents domaines visés à l’art. 1.[^7]
+<sup>2</sup> La composition à trois doit être choisie de manière à garantir une évaluation compétente et interdisciplinaire de la demande.[^12]
 
 <sup>3</sup> Une procédure écrite est autorisée si aucun membre n’exige des délibérations orales.
 
@@ -123,8 +128,8 @@ La procédure ordinaire est appliquée quand:
 
 Le président ou le vice-président de la commission d’éthique statue:
 
-- a. sur les projets de recherche avec du matériel biologique et des données personnelles liées à la santé déjà disponibles, exception faite de la réutilisation selon l’art. 34 LRH;
-- b. sur les modifications essentielles apportées aux projets de recherche autorisés s’ils ne soulèvent pas de questions spécifiques d’ordre éthique, scientifique ou juridique;
+- a.[^13] sur les projets de recherche avec du matériel biologique et des données personnelles liées à la santé déjà disponibles visés aux art. 32 et 33 LRH, si le projet ne soulève pas de questions spécifiques d’ordre éthique, scientifique ou juridique;
+- b.[^14] sur les modifications essentielles apportées à un projet de recherche autorisé ne soulevant pas de questions spécifiques d’ordre éthique, scientifique ou juridique;
 - c. si les exigences requises pour les spécificités locales pour les essais cliniques multicentriques sont remplies;
 - d. sur la non-entrée en matière concernant des demandes incomplètes;
 - e. sur le classement de demandes devenues sans objet ou suite à un retrait;
@@ -139,29 +144,32 @@ Le président ou le vice-président de la commission d’éthique statue:
 
 <sup>2</sup> L’autorité cantonale de surveillance a le droit de consulter ces documents.
 
-###### Art. 9 Obligation d’annoncer
+###### Art. 9[^15] Obligation de déclarer
 
-L’autorité cantonale de surveillance annonce à l’organe de coordination visé à l’art. 10 quelle est la commission d’éthique compétente.
+L’autorité cantonale de surveillance déclare à l’organe de coordination visé à l’art. 10 quelle est la commission d’éthique compétente.
 
-# Chapitre 2 Organe de coordination
+# Chapitre 2[^16] Coordination et information
 
-###### Art. 10
+###### Art. 10 Tâches de l’Office fédéral de la santé publique et de l’organe de coordination
 
-<sup>1</sup> L’Office fédéral de la santé publique (OFSP) gère l’organe de coordination conformément à l’art. 55 LRH.
+<sup>1</sup>
 
-<sup>2</sup>
+L’Office fédéral de la santé publique (OFSP) assume notamment les tâches suivantes:
 
-L’organe de coordination assume notamment les tâches suivantes:
+- a. il gère un organe de coordination entre les commissions d’éthique et les autres autorités de contrôle en application de l’art. 55, al. 1, LRH;
+- b. il assume la surveillance des tâches de coordination confiées à des tiers conformément à l’art. 10*a*;
+- c. il émet des directives sur le contenu des rapports des commissions d’éthique prévus à l’art. 55, al. 2, LRH;
+- d. il informe le public, notamment en résumant les rapports annuels des commissions d’éthique et en dressant un aperçu statistique des projets de recherche autorisés.
 
-- a. il garantit l’échange régulier entre les autorités de contrôle impliquées;
-- b. il garantit l’échange régulier avec les représentations et les institutions appartenant au domaine de la recherche;
-- c. il met à disposition, en collaboration avec les commissions d’éthique et les autres autorités de contrôle concernées, des recommandations relatives aux procédures en matière d’autorisations et d’annonces et à certains aspects de la pratique décisionnelle;
-- d. il participe à la conception et à la réalisation de programmes de formation et de formation continue destinés aux membres des commissions d’éthique;
-- e. il informe le public, notamment en résumant les rapports annuels des commissions d’éthique et en dressant un aperçu statistique des projets de recherche autorisés.
+<sup>2</sup> L’organe de coordination garantit notamment l’échange régulier entre les autorités de contrôle impliquées.
 
-<sup>3</sup> Dans le cadre de l’exploitation du portail et de la banque de données complémentaire de la Confédération visée à l’art. 67 OClin[^8], il peut permettre l’échange électronique de documents de la procédure d’autorisation et d’annonce entre le requérant et les autorités chargées d’octroyer l’autorisation.
+<sup>3</sup> Il peut mettre à disposition, en collaboration avec les commissions d’éthique et les autres autorités de contrôle concernées, des recommandations relatives aux procédures en matière d’autorisations et de déclarations et à certains aspects de la pratique décisionnelle.
 
-<sup>4</sup> Il émet des directives sur le contenu des rapports des commissions d’éthique selon l’art. 55, al. 2, LRH.
+###### Art. 10a Délégation de tâches de coordination à l’Association suisse des commissions d’éthique de la recherche
+
+<sup>1</sup> La coordination entre les commissions d’éthique est déléguée à l’Association suisse des commissions d’éthique de la recherche (Swissethics). Les charges démontrables encourues par Swissethics dans l’accomplissement de cette tâche sont indemnisées par la Confédération.
+
+<sup>2</sup> Les modalités de la délégation des tâches et de l’indemnisation sont réglées dans un contrat de droit public entre l’OFSP et Swissethics.
 
 # Chapitre 3 Protection des données
 
@@ -179,14 +187,22 @@ Avant que l’autorité d’exécution ne communique des données personnelles a
 
 Les obligations visées à l’al. 1 ne s’appliquent pas quand:
 
-- a.[^9] la personne concernée dispose déjà des informations correspondantes;
-- b.[^10] …
+- a.[^17] la personne concernée dispose déjà des informations correspondantes;
+- b.[^18] …
 - c. il existe un risque imminent que des droits ou d’autres intérêts importants de tiers soient menacés ou que l’exécution de tâches légales soit entravée, ou quand
 - d. la personne concernée est introuvable.
 
 <sup>3</sup> Si les données doivent être publiées en application de l’art. 59, al. 3, LRH, toutes les indications qui, combinées, permettent de rétablir l’identité de la personne sans efforts disproportionnés doivent être rendues méconnaissables ou être détruites. Il s’agit notamment du nom, de l’adresse, de la date de naissance et des numéros d’identification caractéristiques.
 
-###### Art. 12[^11] Échange de données avec des autorités et des institutions étrangères
+###### Art. 11a[^19] Transmission de données par les cantons
+
+Les cantons transmettent à l’OFSP les données issues du système d’information des cantons dont ce dernier a besoin pour:
+
+- a. l’information du public;
+- b. l’évaluation de la législation relative à la recherche sur l’être humain;
+- c. l’exploitation du portail visé à l’art. 67 OClin[^20].
+
+###### Art. 12[^21] Échange de données avec des autorités et des institutions étrangères
 
 <sup>1</sup>
 
@@ -197,7 +213,7 @@ Sont autorisés à échanger des données confidentielles avec des autorités et
 - c. l’Institut suisse des produits thérapeutiques, et
 - d. l’OFSP.
 
-<sup>2</sup> Des données personnelles peuvent être communiquées à l’étranger, si le Conseil fédéral a constaté, conformément à l’art. 16, al. 1, de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^12], que l’État concerné ou que l’organisme international dispose d’une législation assurant un niveau de protection adéquat. En l’absence d’une évaluation du Conseil fédéral, des données personnelles peuvent être communiquées à l’étranger moyennant des garanties suffisantes, notamment contractuelles, permettant d’assurer un niveau de protection approprié.
+<sup>2</sup> Des données personnelles peuvent être communiquées à l’étranger, si le Conseil fédéral a constaté, conformément à l’art. 16, al. 1, de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^22], que l’État concerné ou que l’organisme international dispose d’une législation assurant un niveau de protection adéquat. En l’absence d’une évaluation du Conseil fédéral, des données personnelles peuvent être communiquées à l’étranger moyennant des garanties suffisantes, notamment contractuelles, permettant d’assurer un niveau de protection approprié.
 
 <sup>3</sup>
 
@@ -216,14 +232,24 @@ En dérogation à l’art. 16, al. 1 et 2, LPD, les données personnelles peuven
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2014.
 
 [^1]: RS 810.30
-[^2]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 19 mai 2021, en vigueur depuis le 26 mai 2021 (RO 2021 281).
-[^3]: RS 810.305
-[^4]: Introduite par l’annexe 2 ch. 2 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux (RO 2020 3033). Nouvelle teneur selon l’annexe 2 ch. 3 de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
-[^5]: RS 810.306
-[^6]: RS 810.301
-[^7]: Nouvelle teneur selon l’annexe 2 ch. 3 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux, en vigueur depuis le 26 mai 2021 (RO 2020 3033).
-[^8]: RS 810.305
-[^9]: Nouvelle teneur selon l’annexe 2 ch. II 96 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^10]: Abrogée par l’annexe 2 ch. II 94 de l’O du 31 août 2022 sur la protection des données, avec effet au 1er sept. 2023 (RO 2022 568).
-[^11]: Nouvelle teneur selon l’annexe 2 ch. II 96 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^12]: RS 235.1
+[^2]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 324).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 324).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 324, 583).
+[^5]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 19 mai 2021, en vigueur depuis le 26 mai 2021 (RO 2021 281).
+[^6]: RS 810.305
+[^7]: Introduite par l’annexe 2 ch. 2 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux (RO 2020 3033). Nouvelle teneur selon l’annexe 2 ch. 3 de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^8]: RS 810.306
+[^9]: RS 810.301
+[^10]: Introduite par le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 324).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 324).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 324).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 324).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 324).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 324).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 324).
+[^17]: Nouvelle teneur selon l’annexe 2 ch. II 96 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^18]: Abrogée par l’annexe 2 ch. II 94 de l’O du 31 août 2022 sur la protection des données, avec effet au 1er sept. 2023 (RO 2022 568).
+[^19]: Introduit par le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 324).
+[^20]: RS 810.305
+[^21]: Nouvelle teneur selon l’annexe 2 ch. II 96 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^22]: RS 235.1

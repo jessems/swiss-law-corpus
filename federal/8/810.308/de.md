@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/644"
 title: "Organisationsverordnung vom 20. September 2013 zum Humanforschungsgesetz (Organisationsverordnung HFG, OV-HFG)"
 short: "OV-HFG"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/644/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2013-644-20230901-de-xml-4.xml"
+version: "2024-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/644/20241101/de/xml/fedlex-data-admin-ch-eli-cc-2013-644-20241101-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Organisationsverordnung<br>zum Humanforschungsgesetz
 
 (Organisationsverordnung HFG, OV-HFG)
 
-vom 20. September 2013 (Stand am 1. September 2023)
+vom 20. September 2013 (Stand am 1. November 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -30,16 +30,20 @@ verordnet:
 
 <sup>1</sup>
 
-Die Ethikkommission für die Forschung (Ethikkommission) setzt sich mindestens zusammen aus Personen, die über ausgewiesene Fachkenntnisse in folgenden Bereichen verfügen:
+Die Ethikkommission für die Forschung (Ethikkommission) setzt sich mindestens zusammen aus:
 
-- a. Medizin;
-- b. Psychologie;
-- c. Pflege;
-- d. Pharmazie oder Pharmazeutische Medizin;
-- e. Biologie;
-- f. Biostatistik;
-- g. Ethik; und
-- h. Recht, einschliesslich Datenschutz.
+- a.
+  Personen, die über ausgewiesene Fachkenntnisse in folgenden Bereichen verfügen:
+  - 1. Medizin,
+  - 2. Psychologie,
+  - 3. Pflege,
+  - 4. Pharmazie oder Pharmazeutische Medizin,
+  - 5. Biologie,
+  - 6. Biostatistik,
+  - 7. Ethik,
+  - 8. Recht, einschliesslich Datenschutz,
+  - 9. Informationstechnologie im Gesundheitsbereich; und
+- b. einer oder mehrerer Personen, welche die Patientinnen und Patienten vertritt.[^2]
 
 <sup>2</sup> Sie ist nach Geschlecht und Berufsgruppen ausgewogen zusammenzusetzen.
 
@@ -51,7 +55,7 @@ Die Ethikkommission für die Forschung (Ethikkommission) setzt sich mindestens z
 
 <sup>1</sup> Die Mitglieder der Ethikkommission müssen zu Beginn ihrer Tätigkeit eine Ausbildung betreffend die Aufgaben der Ethikkommission und die Grundlagen der Beurteilung von Forschungsprojekten besuchen und sich diesbezüglich regelmässig weiterbilden.
 
-<sup>2</sup> Die Mitglieder nach Artikel 1 Absatz 1 Buchstaben a–c müssen über Erfahrung in der Durchführung von Forschungsprojekten verfügen.
+<sup>2</sup> Die Mitglieder nach Artikel 1 Absatz 1 Buchstabe a Ziffern 1–3 müssen über Erfahrung in der Durchführung von Forschungsprojekten verfügen.[^3]
 
 ###### Art. 3 Wissenschaftliches Sekretariat
 
@@ -59,7 +63,7 @@ Die Ethikkommission für die Forschung (Ethikkommission) setzt sich mindestens z
 
 Personen, die im wissenschaftlichen Sekretariat tätig sind, müssen verfügen über:
 
-- a. ein abgeschlossenes Hochschulstudium in Medizin, Pharmazie, Naturwissenschaften, Psychologie oder Recht;
+- a.[^4] ein abgeschlossenes Hochschulstudium;
 - b. eine hinreichende Ausbildung in der Guten Klinischen Praxis;
 - c. Kenntnisse über die wissenschaftliche Methodik von Forschungsprojekten am Menschen; und
 - d. Kenntnisse der gesetzlichen Voraussetzungen der Forschung am Menschen.
@@ -99,14 +103,15 @@ Die Mitglieder der Ethikkommission treten in den Ausstand, wenn:
 
 Die Ethikkommission entscheidet in einer Besetzung von drei Mitgliedern über:
 
-- a.[^2] klinische Versuche der Kategorie A nach den Artikeln 19 Absatz 1, 20 Absatz 1, 49 Absatz 1 und 61 Absatz 1 der Verordnung vom 20. September 2013<sup>[^3]</sup> über klinische Versuche (KlinV), wenn der Versuch nicht mit besonderen Fragen in ethischer, wissenschaftlicher oder rechtlicher Hinsicht verbunden ist;
-- a<sup>bis</sup>.[^4] klinische Versuche der Unterkategorie A1 nach Artikel 6 Absatz 2 Buchstabe a und Artikel 6*a* Absatz 1 Buchstabe a der Verordnung vom 1. Juli 2020[^5] über klinische Versuche mit Medizinprodukten, wenn der Versuch nicht mit besonderen Fragen in ethischer, wissenschaftlicher oder rechtlicher Hinsicht verbunden ist;
-- b. Forschungsprojekte mit Personen der Kategorie A nach Artikel 7 Absatz 1 der Humanforschungsverordnung vom 20. September 2013[^6];
+- a.[^5] klinische Versuche der Kategorie A nach den Artikeln 19 Absatz 1, 20 Absatz 1, 49 Absatz 1 und 61 Absatz 1 der Verordnung vom 20. September 2013<sup>[^6]</sup> über klinische Versuche (KlinV), wenn der Versuch nicht mit besonderen Fragen in ethischer, wissenschaftlicher oder rechtlicher Hinsicht verbunden ist;
+- a<sup>bis</sup>.[^7] klinische Versuche der Unterkategorie A1 nach Artikel 6 Absatz 2 Buchstabe a und Artikel 6*a* Absatz 1 Buchstabe a der Verordnung vom 1. Juli 2020[^8] über klinische Versuche mit Medizinprodukten, wenn der Versuch nicht mit besonderen Fragen in ethischer, wissenschaftlicher oder rechtlicher Hinsicht verbunden ist;
+- b. Forschungsprojekte mit Personen der Kategorie A nach Artikel 7 Absatz 1 der Humanforschungsverordnung vom 20. September 2013[^9];
+- b<sup>bis</sup>.[^10] Forschungsprojekte mit bereits vorhandenem biologischem Material und bereits vorhandenen gesundheitsbezogenen Personendaten nach den Artikeln 32 und 33 HFG, welche mit besonderen Fragen in ethischer, wissenschaftlicher oder rechtlicher Hinsicht verbunden sind;
 - c. die Weiterverwendung von biologischem Material und gesundheitsbezogenen Personendaten für die Forschung bei fehlender Einwilligung oder Information nach Artikel 34 HFG, die nicht mit besonderen Fragen in ethischer, wissenschaftlicher oder rechtlicher Hinsicht verbunden ist;
 - d. Forschungsprojekte an verstorbenen Personen, mit Ausnahme der Forschungsprojekte an künstlich beatmeten verstorbenen Personen nach Artikel 37 Absatz 2 HFG;
-- e. wesentliche Änderungen an bewilligten Forschungsprojekten, die mit besonderen Fragen in ethischer, wissenschaftlicher oder rechtlicher Hinsicht verbunden sind.
+- e.[^11] wesentliche Änderungen an einem bewilligten Forschungsprojekt, welche mit besonderen Fragen in ethischer, wissenschaftlicher oder rechtlicher Hinsicht verbunden sind.
 
-<sup>2</sup> Der Dreierbesetzung müssen Mitglieder verschiedener Bereiche nach Artikel 1 angehören.[^7]
+<sup>2</sup> Die Dreierbesetzung ist so zu wählen, dass eine kompetente und interdisziplinäre Beurteilung des Gesuchs gewährleistet ist.[^12]
 
 <sup>3</sup> Ein schriftliches Verfahren ist zulässig, wenn kein Mitglied eine mündliche Beratung verlangt.
 
@@ -123,8 +128,8 @@ Das ordentliche Verfahren wird durchgeführt, wenn:
 
 Die Präsidentin oder der Präsident beziehungsweise die Vizepräsidentin oder der Vizepräsident der Ethikkommission entscheidet:
 
-- a. über Forschungsprojekte mit bereits vorhandenem biologischem Material und bereits vorhandenen gesundheitsbezogenen Personendaten, mit Ausnahme der Weiterverwendung nach Artikel 34 HFG;
-- b. über wesentliche Änderungen an bewilligten Forschungsprojekten, die nicht mit besonderen Fragen in ethischer, wissenschaftlicher oder rechtlicher Hinsicht verbunden sind;
+- a.[^13] über Forschungsprojekte mit bereits vorhandenem biologischem Material und bereits vorhandenen gesundheitsbezogenen Personendaten nach den Artikeln 32 und 33 HFG, welche nicht mit besonderen Fragen in ethischer, wissenschaftlicher oder rechtlicher Hinsicht verbunden sind;
+- b.[^14] über wesentliche Änderungen an einem bewilligten Forschungsprojekt, welche nicht mit besonderen Fragen in ethischer, wissenschaftlicher oder rechtlicher Hinsicht verbunden sind;
 - c. ob die Anforderungen an die lokalen Gegebenheiten bei multizentrischen Forschungsprojekten erfüllt sind;
 - d. über Nichteintreten auf unvollständige Gesuche;
 - e. über Abschreiben von Gesuchen infolge Gegenstandslosigkeit oder Rückzug;
@@ -143,25 +148,28 @@ Die Präsidentin oder der Präsident beziehungsweise die Vizepräsidentin oder d
 
 Die kantonale Aufsichtsbehörde meldet der Koordinationsstelle nach Artikel 10 die zuständige Ethikkommission.
 
-# 2. Kapitel: Koordinationsstelle
+# 2. Kapitel:<sup>[^15]</sup> Koordination und Information
 
-###### Art. 10
+###### Art. 10 Aufgaben des Bundesamtes für Gesundheit und der Koordinationsstelle
 
-<sup>1</sup> Das Bundesamt für Gesundheit (BAG) führt die Koordinationsstelle nach Artikel 55 HFG.
+<sup>1</sup>
 
-<sup>2</sup>
+Das Bundesamt für Gesundheit (BAG) hat insbesondere folgende Aufgaben:
 
-Die Koordinationsstelle hat insbesondere folgende Aufgaben:
+- a. es führt eine Koordinationsstelle zur Koordination zwischen den Ethikkommissionen sowie weiteren Prüfbehörden nach Artikel 55 Absatz 1 HFG;
+- b. es beaufsichtigt die nach Artikel 10*a* an Dritte ausgelagerten Koordinationsaufgaben;
+- c. es erlässt Richtlinien über den Inhalt der Berichterstattung der Ethikkommissionen nach Artikel 55 Absatz 2 HFG;
+- d. es informiert die Öffentlichkeit, namentlich erstellt es eine Zusammenfassung der Jahresberichte der Ethikkommissionen und eine statistische Übersicht über die bewilligten Forschungsprojekte.
 
-- a. Sie stellt einen regelmässigen Austausch zwischen den beteiligten Prüfbehörden sicher.
-- b. Sie stellt einen regelmässigen Austausch mit Vertretungen und Institutionen der Forschung sicher.
-- c. Sie stellt in Zusammenarbeit mit den Ethikkommissionen und allenfalls weiteren betroffenen Prüfbehörden Empfehlungen zum Bewilligungs- und zum Meldeverfahren und zu einzelnen Aspekten der Entscheidpraxis bereit.
-- d. Sie wirkt bei der Konzeption und Durchführung von Aus- und Weiterbildungsinhalten für Mitglieder der Ethikkommissionen mit.
-- e. Sie informiert die Öffentlichkeit, namentlich erstellt sie eine Zusammenfassung der Jahresberichte der Ethikkommissionen und eine statistische Übersicht über die bewilligten Forschungsprojekte.
+<sup>2</sup> Die Koordinationsstelle stellt insbesondere einen regelmässigen Austausch zwischen den beteiligten Prüfbehörden sicher.
 
-<sup>3</sup> Sie kann im Rahmen des Betriebs des Portals und der ergänzenden Datenbank des Bundes nach Artikel 67 KlinV[^8] den elektronischen Austausch von Dokumenten des Bewilligungs- und Meldeverfahrens zwischen Gesuchsteller und Bewilligungsbehörden ermöglichen.
+<sup>3</sup> Sie kann in Zusammenarbeit mit den Ethikkommissionen und allenfalls weiteren betroffenen Prüfbehörden Empfehlungen zum Bewilligungs- und zum Meldeverfahren und zu einzelnen Aspekten der Entscheidpraxis bereitstellen.
 
-<sup>4</sup> Sie erlässt Richtlinien über den Inhalt der Berichterstattung der Ethikkommissionen nach Artikel 55 Absatz 2 HFG.
+###### Art. 10a Übertragung von Koordinationsaufgaben auf die Schweizerische Vereinigung der Forschungsethikkommissionen
+
+<sup>1</sup> Die Koordination zwischen den Ethikkommissionen wird der Schweizerischen Vereinigung der Forschungsethikkommissionen (Swissethics) übertragen. Für den nachweisbaren Aufwand in diesem Zusammenhang erhält Swissethics eine Abgeltung des Bundes.
+
+<sup>2</sup> Einzelheiten betreffend die Aufgabenübertragung und die Abgeltung werden in einem öffentlich-rechtlichen Vertrag zwischen dem BAG und Swissethics geregelt.
 
 # 3. Kapitel: Datenschutz
 
@@ -179,14 +187,22 @@ Bevor die Vollzugsbehörde Personendaten an die zuständigen Stellen nach Artike
 
 Die Pflichten gemäss Absatz 1 entfallen, wenn:
 
-- a.[^9] die betroffene Person bereits über die entsprechenden Informationen verfügt;
-- b.[^10] ...
+- a.[^16] die betroffene Person bereits über die entsprechenden Informationen verfügt;
+- b.[^17] …
 - c. die unmittelbare Gefahr besteht, dass Rechtsansprüche oder wichtige Interessen Dritter beeinträchtigt oder die Erfüllung gesetzlicher Aufgaben vereitelt werden; oder
 - d. die betroffene Person unauffindbar ist.
 
 <sup>3</sup> Sollen Daten in Anwendung von Artikel 59 Absatz 3 HFG veröffentlicht werden, so müssen alle Angaben, die in ihrer Kombination die Wiederherstellung des Bezugs zur betroffenen Person ohne unverhältnismässigen Aufwand erlauben, unkenntlich gemacht oder gelöscht werden. Hierzu gehören insbesondere der Name, die Adresse, das Geburtsdatum und eindeutig kennzeichnende Identifikationsnummern.
 
-###### Art. 12[^11] Austausch von Daten mit ausländischen Behörden und Institutionen
+###### Art. 11a[^18] Datenübermittlung durch die Kantone
+
+Die Kantone übermitteln dem BAG die Daten aus dem Informationssystem der Kantone, welche es benötigt für:
+
+- a. die Information der Öffentlichkeit;
+- b. die Evaluation der Humanforschungsgesetzgebung;
+- c. das Betreiben des Portals nach Artikel 67 KlinV[^19].
+
+###### Art. 12[^20] Austausch von Daten mit ausländischen Behörden und Institutionen
 
 <sup>1</sup>
 
@@ -197,7 +213,7 @@ Zum Austausch vertraulicher Daten mit ausländischen Behörden und Institutionen
 - c. das Schweizerische Heilmittelinstitut; und
 - d. das BAG.
 
-<sup>2</sup> Personendaten dürfen ins Ausland bekanntgegeben werden, wenn der Bundesrat festgestellt hat, dass die Gesetzgebung des betreffenden Staates oder das internationale Organ einen angemessenen Schutz nach Artikel 16 Absatz 1 des Datenschutzgesetzes vom 25. September 2020[^12] (DSG) gewährleistet. Liegt keine Beurteilung des Bundesrates vor, so dürfen Personendaten ins Ausland bekanntgegeben werden, wenn hinreichende Garantien, insbesondere durch Vertrag, einen geeigneten Schutz im Ausland gewährleisten.
+<sup>2</sup> Personendaten dürfen ins Ausland bekanntgegeben werden, wenn der Bundesrat festgestellt hat, dass die Gesetzgebung des betreffenden Staates oder das internationale Organ einen angemessenen Schutz nach Artikel 16 Absatz 1 des Datenschutzgesetzes vom 25. September 2020[^21] (DSG) gewährleistet. Liegt keine Beurteilung des Bundesrates vor, so dürfen Personendaten ins Ausland bekanntgegeben werden, wenn hinreichende Garantien, insbesondere durch Vertrag, einen geeigneten Schutz im Ausland gewährleisten.
 
 <sup>3</sup>
 
@@ -216,14 +232,23 @@ Abweichend von Artikel 16 Absätze 1 und 2 DSG dürfen in den folgenden Fällen 
 Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
 [^1]: SR 810.30
-[^2]: Fassung gemäss Anhang Ziff. 3 der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
-[^3]: SR 810.305
-[^4]: Eingefügt durch Anhang 2 Ziff. 3 der V vom 1. Juli 2020 über klinische Versuche mit Medizinprodukten (AS 2020 3033). Fassung gemäss Anhang 2 Ziff. 3 der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
-[^5]: SR 810.306
-[^6]: SR 810.301
-[^7]: Fassung gemäss Anhang 2 Ziff. 3 der V vom 1. Juli 2020 über klinische Versuche mit Medizinprodukten, in Kraft seit 26. Mai 2021 (AS 2020 3033).
-[^8]: SR 810.305
-[^9]: Fassung gemäss Anhang 2 Ziff. II 96 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^10]: Aufgehoben durch Anhang 2 Ziff. II 96 der Datenschutzverordnung vom 31. Aug. 2022, mit Wirkung seit 1. Sept. 2023 (AS 2022 568).
-[^11]: Fassung gemäss Anhang 2 Ziff. II 96 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^12]: SR 235.1
+[^2]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 324).
+[^3]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 324).
+[^4]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 324).
+[^5]: Fassung gemäss Anhang Ziff. 3 der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
+[^6]: SR 810.305
+[^7]: Eingefügt durch Anhang 2 Ziff. 3 der V vom 1. Juli 2020 über klinische Versuche mit Medizinprodukten (AS 2020 3033). Fassung gemäss Anhang 2 Ziff. 3 der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
+[^8]: SR 810.306
+[^9]: SR 810.301
+[^10]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 324).
+[^11]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 324).
+[^12]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 324).
+[^13]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 324).
+[^14]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 324).
+[^15]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 324).
+[^16]: Fassung gemäss Anhang 2 Ziff. II 96 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^17]: Aufgehoben durch Anhang 2 Ziff. II 96 der Datenschutzverordnung vom 31. Aug. 2022, mit Wirkung seit 1. Sept. 2023 (AS 2022 568).
+[^18]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 324).
+[^19]: SR 810.305
+[^20]: Fassung gemäss Anhang 2 Ziff. II 96 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^21]: SR 235.1
