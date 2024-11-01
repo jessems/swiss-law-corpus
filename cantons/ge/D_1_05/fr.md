@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l’Etat"
 lang: "fr"
-version: "2023-11-04"
-source: "https://www.lexfind.ch/tolv/232746/fr"
+version: "2024-11-02"
+source: "https://www.lexfind.ch/tolv/247417/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31707"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 1 05: Loi sur la gestion administrative et financière de l’Etat (LGAF)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 4 novembre 2023
+Dernières modifications au 2 novembre 2024
 
 Loi sur la gestion administrative
 et financière de l’Etat
@@ -600,10 +600,10 @@ publiques de prévoyance ou d'assurance pour la vieillesse et la caisse publique
 2 Les institutions bénéficiaires de la garantie de l'Etat rémunèrent ce dernier pour l'octroi de sa garantie.
 Art. 48
 Prêts
-1 Lorsqu'une loi au sens formel le prévoit, le Conseil d'Etat peut consentir des prêts à des tiers en leur qualité
-de délégataires d'une tâche publique ou en vue de promouvoir une politique publique. Les conventions de
-trésorerie conclues par la trésorerie générale de l'Etat de Genève dans le cadre de la gestion centralisée des
-liquidités sont réservées.
+1 Lorsqu’une loi au sens formel le prévoit, le Conseil d’Etat peut consentir des prêts à des tiers, ainsi que leur
+éventuelle postposition, en leur qualité de délégataires d’une tâche publique ou en vue de promouvoir une
+politique publique. Les conventions de trésorerie conclues par la trésorerie générale de l’Etat de Genève dans
+le cadre de la gestion centralisée des liquidités sont réservées.(9)
 2 Les prêts portent intérêts.
 Art. 49
 Dotations et participations permanentes
@@ -837,6 +837,7 @@ Modifications :
 6. n. : 68/abis; n.t. : 68/a, 68/c
 7. n. : 69; n.t. : 12/2a
 8. n. : 42/5; n.t. : 42/1
+9. n.t. : 48/1
 
 Date
 d'adoption
@@ -863,9 +864,10 @@ vigueur
 29.08.2019
 04.06.2020
 01.09.2023
+30.08.2024
 
 02.11.2019
 27.08.2020
 04.11.2023
-
+02.11.2024
 Source SILGENEVE PUBLIC, 12
