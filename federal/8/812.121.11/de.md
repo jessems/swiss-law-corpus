@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Verordnung des EDI vom 30. Mai 2011 über die Verzeichnisse der Betäubungsmittel, psychotropen Stoffe, Vorläuferstoffe und Hilfschemikalien (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)"
 short: "BetmVV-EDI"
 lang: "de"
-version: "2023-10-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20231009/de/xml/fedlex-data-admin-ch-eli-cc-2011-363-20231009-de-xml-2.xml"
+version: "2024-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20241105/de/xml/fedlex-data-admin-ch-eli-cc-2011-363-20241105-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über die Verzeichnisse der Betäubungsmittel, <br>psycho
 
 (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)
 
-vom 30. Mai 2011 (Stand am 9. Oktober 2023)
+vom 30. Mai 2011 (Stand am 5. November 2024)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -26,7 +26,7 @@ verordnet:
 
 ###### Art. 1 Kontrollierte Substanzen
 
-<sup>1</sup> Kontrollierte Substanzen sind Betäubungsmittel, psychotrope Stoffe, Rohmaterialien und Erzeugnisse mit vermuteter betäubungsmittelähnlicher Wirkung, Vorläuferstoffe und Hilfschemikalien nach Artikel 2*a*und Artikel 7 des Betäubumgsmittelgesetzes vom 3. Oktober 1951[^2] (BetmG).
+<sup>1</sup> Kontrollierte Substanzen sind Betäubungsmittel, psychotrope Stoffe, Rohmaterialien und Erzeugnisse mit vermuteter betäubungsmittelähnlicher Wirkung, Vorläuferstoffe und Hilfschemikalien nach Artikel 2*a*und Artikel 7 des Betäubungsmittelgesetzes vom 3. Oktober 1951[^2] (BetmG).
 
 <sup>2</sup>
 
@@ -1564,7 +1564,7 @@ Anhang 6
 | 300 | Etonitazepipne 2-[(4-Ethoxyphenyl)methyl]-5-nitro-1-(2-piperidin-1-ylethyl)-1H-benzimidazol |
 | 301 | Hexahydrocannabinol 6a,7,8,9,10,10a-Hexahydro-6,6,9-trimethyl-3-pentyl-6H-dibenzo[b,d]pyran‑1-ol HHC |
 | 302 | Hydroxetamin 2-(Ethylamino)-2-(3-hydroxyphenyl)cyclohexan-1-on [tab]HXE |
-| 303 | Synthetische Cannabinoide 2 Jede Substanz (ausgenommen kontrollierte Substanzen der Verzeichnisse a, b, d und f), deren Struktur abgeleitet wird von 6H-Benzo(c)chromen-1-ol (6H-Dibenzo(b,d)pyran-1-ol), unabhängig vom Hydrierungsgrad des nicht phenolischen Benzorings, durch Substitution: [Bild] – an den Positionen 3, 6 und 9 durch beliebige Alkylgruppen. Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
+| 303 | Synthetische Cannabinoide 2 Jede Substanz (ausgenommen kontrollierte Substanzen der Verzeichnisse a, b, d und f), deren Struktur abgeleitet wird von 6H-Benzo(c)chromen-1-ol (6H-Dibenzo(b,d)pyran-1-ol), unabhängig vom Hydrierungsgrad des nicht phenolischen Benzorings, durch Substitution: [Bild] – an den Positionen 3, 6 und 9 durch beliebige Alkylgruppen. Diese Strukturen können zusätzlich auf eine oder mehrere der folgenden Arten substituiert sein:– an beliebigen Positionen in beliebigem Ausmass mit Alkyl-, Alkoxy-, Halogen- und Hydroxygruppen. Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
 | 304 | Gidazepam 2-(7-Brom-2-oxo-5-phenyl-2,3-dihydro-1H-1,4-benzodiazepin-1-yl)acetohydrazid Hydazepam Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
 | 305 | Desalkylgidazepam 7-Brom-5-phenyl-1,3-dihydro-2H-1,4-benzodiazepin-2-on Bromnordiazepam Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
 | 306 | 1D-LSD 1-(1,2-Dimethylcyclobutan-1-carbonyl)-N,N-diethyl-6-methyl-9,10-didehydroergolin-8-carboxamid 1-(1,2-Dimethylcyclobutan-1-carbonyl)-lysergsäurediethylamid |
@@ -1575,6 +1575,7 @@ Anhang 6
 | 311 | A-FUBIATA N-(Adamantan-1-yl)-2-(1-(4-fluorbenzyl)-1H-indol-3-yl)acetamid |
 | 312 | N,N-Dimethylpentylon 1-(1,3-Benzodioxol-5-yl)-2-(dimethylamino)pentan-1-on Dipentylon |
 | 313 | H4CBD 2-(2-Isopropyl-5-methylcyclohexyl)-5-pentylbenzo-1,3-diol Tetrahydrocannabidiol Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
+| 314 | Nitromethaqualon 2-Methyl-3-(2-methoxy-4-nitrophenyl)-4(3H)-chinazolinon Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
 
 Anhang 7
 
