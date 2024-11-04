@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordonnance du DFI du 30 mai 2011 sur les tableaux des stupéfiants, des substances psychotropes, des précurseurs et des adjuvants chimiques (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)"
 short: "OTStup-DFI"
 lang: "fr"
-version: "2023-10-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20231009/fr/xml/fedlex-data-admin-ch-eli-cc-2011-363-20231009-fr-xml-2.xml"
+version: "2024-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20241105/fr/xml/fedlex-data-admin-ch-eli-cc-2011-363-20241105-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les tableaux des stupéfiants, des substances psychotro
 
 (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)
 
-du 30 mai 2011 (État le 9 octobre 2023)
+du 30 mai 2011 (État le 5 novembre 2024)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -1435,7 +1435,7 @@ Annexe 6
 | 300 | Etonitazépipne 2-[(4-éthoxyphényl)méthyl]-5-nitro-1-(2-pipéridine-1-yléthyl)-1H-benzimidazole |
 | 301 | Hexahydrocannabinol 6a,7,8,9,10,10a-hexahydro-6,6,9-triméthyl-3-pentyl-6H-dibenzo[b,d]pyrane‑1-ole HHC |
 | 302 | Hydroxétamine 2-(éthylamino)-2-(3-hydroxyphényl)cyclohexane-1-on HXE |
-| 303 | Cannabinoïdes de synthèse 2 Toutes les substances (à l’exception des substances soumises à contrôle des tableaux a, b, d et f) dont la structure est dérivée du 6H-benzo(c)chromène-1-ol (6H-dibenzo(b,d)pyrane-1-ol), quel que soit le taux d’hydrogénation de l’anneau de benzène non phénolique, suite à une substitution: [Bild] – au niveau des positions 3, 6 et 9 par n’importe quel groupe alkyle. L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
+| 303 | Cannabinoïdes de synthèse 2 Toute substance (à l’exception des substances soumises à contrôle figurant dans les tableaux a, b, d et f) dont la structure est dérivée du 6H‑benzo(c)chromène-1-ol (6H-dibenzo(b,d)pyrane-1-ol), quel que soit le taux d’hydrogénation de l’anneau de benzène non phénolique, suite à une substitution: [Bild] – au niveau des positions 3, 6 et 9 par n’importe quel groupe alkyle. Ces structures peuvent également être substituées de l**’**une ou de plusieurs des manières suivantes:– au niveau de n’importe quelle position et dans n’importe quelle mesure par des groupes alkyle, alcoxyle, halogène et hydroxyle. L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
 | 304 | Gidazépam 2-(7-bromo-2-oxo-5-phényl-2,3-dihydro-1H-1,4-benzodiazépine-1-yl)acétate hydrique hydazépam L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
 | 305 | Désalkylgidazépam 7-bromo-5-phényl-1,3-dihydro-2H-1,4-benzodiazépine-2-one bromonordiazépam L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
 | 306 | 1D-LSD 1-(1,2-diméthylcyclobutane-1-carbonyl)-N,N-diéthyl-6-méthyl-9,10-didéhydroergoline-8-carboxamide 1-(1,2-diméthylcyclobutane-1-carbonyl)-acide lysergique diéthylamide |
@@ -1446,6 +1446,7 @@ Annexe 6
 | 311 | A-FUBIATA N-(adamantane-1-yl)-2-(1-(4-fluorobenzyl)-1H-indol-3-yl)acétamide |
 | 312 | N,N-diméthylpentylone 1-(1,3-benzodioxol-5-yl)-2-(diméthylamino)pentane-1-one dipentylone |
 | 313 | H4CBD 2-(2-isopropyl-5-méthylcyclohexyl)-5-pentylbenzo-1,3-diol tetrahydrocannabidiol L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
+| 314 | Nitrométhaqualone 2-méthyl-3-(2-méthoxy-4-nitrophényl)-4(3H)-quinazolinone L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
 
 Annexe 7
 
