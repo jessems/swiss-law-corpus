@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.08"
 title: "Règlement relatif à la valeur locative"
 lang: "fr"
-version: "2023-09-06"
-source: "https://www.lexfind.ch/tolv/232239/fr"
+version: "2024-11-06"
+source: "https://www.lexfind.ch/tolv/247470/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32059"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 08.08: Règlement relatif à la valeur locative (RVL)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 6 septembre 2023
+Dernières modifications au 6 novembre 2024
 
 Règlement relatif à la valeur
 locative
@@ -30,32 +30,42 @@ vu l'article 24, alinéa 2, de la loi sur l'imposition des personnes physiques, 
 arrête :
 Art. 1
 Détermination de la valeur locative
-1 En application de l'article 21, alinéa 2, de la loi fédérale sur l'impôt fédéral direct, du 14 décembre 1990, et de
+1
+En application de l'article 21, alinéa 2, de la loi fédérale sur l'impôt fédéral direct, du 14 décembre 1990, et de
 l'article 24, alinéa 2, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, la valeur locative
 est déterminée au moyen d'un questionnaire rempli par le contribuable.
-2 Ce questionnaire a été introduit par l'information N° 5/2007, Nouvelle détermination de la valeur locative, du
+2
+Ce questionnaire a été introduit par l'information N° 5/2007, Nouvelle détermination de la valeur locative, du
 28 juin 2007, adressé par l'administration fiscale cantonale aux associations professionnelles (ci-après :
 l'information).
-3 Ce questionnaire est applicable dès la période fiscale 2007.
+3
+Ce questionnaire est applicable dès la période fiscale 2007.
 Art. 2
 Indexation
-1 Jusqu'à la période fiscale 2013, la valeur locative visée à l'article 1, alinéa 1, est indexée tous les 4 ans, la
+1
+Jusqu'à la période fiscale 2013, la valeur locative visée à l'article 1, alinéa 1, est indexée tous les 4 ans, la
 première fois pour la période fiscale 2009.
-2 A compter de la période fiscale 2018, la valeur locative visée à l'article 1, alinéa 1, est indexée annuellement.
-3 La valeur locative indexée est arrondie au franc le plus proche.
+2
+A compter de la période fiscale 2018, la valeur locative visée à l'article 1, alinéa 1, est indexée annuellement.
+3
+La valeur locative indexée est arrondie au franc le plus proche.
 Art. 3
 Indices utilisés
-1 Jusqu'à la période fiscale 2013, l'indice utilisé pour le calcul de l'indexation est celui auquel il est fait référence
+1
+Jusqu'à la période fiscale 2013, l'indice utilisé pour le calcul de l'indexation est celui auquel il est fait référence
 dans l'information.
-2 A compter de la période fiscale 2018, l'indice utilisé pour le calcul de l'indexation figure dans le tableau publié
+2
+A compter de la période fiscale 2018, l'indice utilisé pour le calcul de l'indexation figure dans le tableau publié
 par l'office cantonal de la statistique T 05.04.1.01 intitulé « Evolution des loyers des logements non neufs, selon
 la nature du logement, depuis 1995 », situation en mai (base mai 1993 = 100). L'indice pris en considération
 est celui des logements à loyer libre.(2)
-3 A compter de la période fiscale 2021, l'indice utilisé pour le calcul de l'indexation figure dans le tableau publié
+3
+A compter de la période fiscale 2021, l'indice utilisé pour le calcul de l'indexation figure dans le tableau publié
 par l'office cantonal de la statistique T 05.04.1.01 intitulé « Evolution des loyers des logements non neufs, selon
 la nature du logement, depuis 1995 », situation en mai (base mai 2019 = 100). L'indice pris en considération
 est celui des logements à loyer libre, Ensemble.(3)
-4 Pour les alinéas 2 et 3, l'indice pour le raccordement est celui de l'année 2013. (3)
+4
+Pour les alinéas 2 et 3, l'indice pour le raccordement est celui de l'année 2013.(3)
 Art. 4
 Publication de la formule de calcul et des indices
 Le Conseil d'Etat publie en annexe la formule de calcul pour l'indexation de la valeur locative ainsi qu'un tableau
@@ -72,12 +82,15 @@ Source SILGENEVE PUBLIC, 1
 rsGE D 3 08.08: Règlement relatif à la valeur locative (RVL)
 
 ANNEXE (art. 4)
-1 La formule de calcul pour l'indexation de la valeur locative est la suivante :
+1
 
+La formule de calcul pour l'indexation de la valeur locative est la suivante :
 VLt = VL x ICt / 100
 où ICt = (IA2013 / IA2007) × (IBt-1 / IB2013) x 100
-2 Les lettres et symboles dans la formule de calcul ont la signification suivante :
 
+2
+
+Les lettres et symboles dans la formule de calcul ont la signification suivante :
 VLt
 VL
 ICt
@@ -98,13 +111,16 @@ tableau T 05.04.1.01 pour l'année t-1, pris en compte pour la période fiscale 
 la valeur de l'indice des logements à loyer libre publié par l'office cantonal de la statistique dans le
 tableau T 05.04.1.01 pour l'année 2013, soit 137,1.
 
-3 A titre illustratif, le tableau ci-dessous mentionne :
+3
 
+A titre illustratif, le tableau ci-dessous mentionne :
 a) les valeurs de l'indice conformément à l'information (indice IA);
 b) les valeurs de l'indice des logements à loyer libre du tableau T 05.04.1.01 (indice IB);
 c) l'indice à appliquer à la valeur locative (indice IC).
-4 A titre indicatif, ce tableau mentionne également la variation en pourcent de l'indice IC.
 
+4
+
+A titre indicatif, ce tableau mentionne également la variation en pour cent de l'indice IC.
 Période
 fiscale
 
@@ -120,10 +136,12 @@ IA
 2021
 2022
 2023
+2024
 
 100,0
 103,8
 111,1
+–
 –
 –
 –
@@ -152,6 +170,7 @@ Indice IB
 –
 –
 –
+–
 
 –
 –
@@ -162,6 +181,7 @@ Indice IB
 100,9
 101,7
 102,7
+104,1
 
 Intitulé
 
@@ -173,6 +193,7 @@ Modifications :
 n.t. : 3/4, annexe (tableau)
 4. n.t. : annexe (tableau)
 5. n.t. : annexe (tableau)
+6. n.t. : annexe (4)
 
 Indice IC
 
@@ -188,6 +209,7 @@ en %
 119,4
 120,3
 121,6
+123,2
 
 –
 +3,8
@@ -197,7 +219,8 @@ en %
 +0,8
 +0,9
 +0,8
-+1,1(5)
++1,1
++1,3(6)
 
 Date
 d'adoption
@@ -219,8 +242,10 @@ vigueur
 
 16.11.2022
 30.08.2023
+30.10.2024
 
 23.11.2022
 06.09.2023
+06.11.2024
 
 Source SILGENEVE PUBLIC, 2
