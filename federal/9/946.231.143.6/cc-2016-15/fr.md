@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordonnance du 11 novembre 2015 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2024-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20240816/fr/xml/fedlex-data-admin-ch-eli-cc-2016-15-20240816-fr-xml-2.xml"
+version: "2024-11-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20241107/fr/xml/fedlex-data-admin-ch-eli-cc-2016-15-20241107-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la République islamique d’Iran
 
-du 11 novembre 2015 (État le 16 août 2024)
+du 11 novembre 2015 (État le 7 novembre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -282,58 +282,72 @@ Annexe 1a
 
 (art. 2*a*, al. 1 à 4)
 
-# Biens et technologie visés par les interdictions prévues à l’art 2a
+# Biens et technologies visés par les interdictions prévues à l’art. 2a
 
-## A. Catégorie 1 – Véhicules aériens sans pilote
+## A. Définitions
 
-| Code SH | Description |
-|---|---|
-| 8806.91 | Véhicules aériens sans pilote, autres que ceux conçus pour le transport de passagers, autres que ceux conçus uniquement pour être téléguidés, d’un poids maximal au décollage n’excédant pas 250 g |
-| 8806.92 | Véhicules aériens sans pilote, autres que ceux conçus pour le transport de passagers, autres que ceux conçus uniquement pour être téléguidés, d’un poids maximal au décollage excédant 250 g mais n’excédant pas 7 kg |
-| 8806.93 | Véhicules aériens sans pilote, autres que ceux conçus pour le transport de passagers, autres que ceux conçus uniquement pour être téléguidés, d’un poids maximal au décollage excédant 7 kg mais n’excédant pas 25 kg |
-| 8806.94 | Véhicules aériens sans pilote, autres que ceux conçus pour le transport de passagers, autres que ceux conçus uniquement pour être téléguidés, d’un poids maximal au décollage excédant 25 kg mais n’excédant pas 150 kg |
-| 8806.99 | Véhicules aériens sans pilote, autres que ceux conçus pour le transport de passagers, autres que ceux conçus uniquement pour être téléguidés, d’un poids maximal au décollage excédant 150 kg |
+On entend par:
 
-## B. Catégorie 2 – Éléments de propulsion et de navigation
+- a. *aéronef:* un véhicule aérien à voilure fixe, à voilure pivotante, à voilure rotative, à rotor basculant ou à voilure basculante;
+- b. *circuit**intégré monolithique hyperfréquences**(**MMIC**):* un circuit intégré monolithique fonctionnant sur des hyperfréquences ou des fréquences d’ondes millimétriques;
+- c. *pile**primaire**:* une pile qui n’est pas conçue pour être chargée par une autre source;
+- d. *système**de navigation par satellite**:* tout système qui permet de calculer les positions du récepteur sur la base des signaux reçus des satellites, y compris les systèmes mondiaux de radionavigation par satellite (GNSS) et les systèmes régionaux de radionavigation par satellite (RNSS);
+- e. *véhicule**aérien sans pilote (UAV):* tout aéronef capable de décoller et d’effectuer des vols et des navigations contrôlés sans présence humaine à bord.
 
-| Code SH | Description |
-|---|---|
-| ex 8411.11 | Turboréacteurs destinés aux aéronefs, d’une poussée n’excédant pas 25 kN |
-| ex 8411.12 | Turboréacteurs destinés aux aéronefs, d’une poussée excédant 25 kN |
-| ex 8411.21 | Turbopropulseurs destinés aux aéronefs, d’une puissance n’excédant pas 1100 kW |
-| ex 8411.22 | Turbopropulseurs destinés aux aéronefs, d’une puissance excédant 1100 kW |
-| ex 8411.91 | Parties spécialement conçues pour turboréacteurs ou turbopropulseurs destinés aux aéronefs |
-| 8407.10 | Moteurs à piston alternatif ou rotatif, à allumage par étincelles (moteurs à explosion) pour l’aviation |
-| 8409.10 | Parties reconnaissables comme étant exclusivement ou principalement destinées aux moteurs à piston pour l’aviation |
-| ex 8408.90 | Moteurs à piston, à allumage par compression pour aéronefs |
-| ex 9014.20 | Systèmes de navigation à inertie, unités de mesure inertielles (IMU), accéléromètres ou gyroscopes |
-| ex 8526.10 | Radars pour véhicules aériens sans pilote et leurs composants spécialement conçus |
-| ex 8529.90 | Radars pour véhicules aériens sans pilote et leurs composants spécialement conçus |
-| ex 8526.91 | Appareils de radionavigation pour aéronefs et leurs composants spécialement conçus |
-| ex 8529.90 | Appareils de radionavigation pour aéronefs et leurs composants spécialement conçus |
-| ex 8807.30 | Contrôle de vol pour véhicule aérien sans pilote (UAV) |
-| ex 8807.30 | Télécommande pour les véhicules aériens sans pilote (UAV) |
-
-## C. Catégorie 3 – Composants et dispositifs électroniques
+## B. Catégorie 3 – Électronique
 
 | Code SH | Description |
 |---|---|
-| ex 8542.31 | Circuits intégrés, comme suit: Réseau programmable de portes (FPGA), microcontrôleur, microprocesseur, dispositif de traitement des signaux, analyseur de signaux |
-| ex 8542.39 | Circuits intégrés, comme suit: Réseau programmable de portes (FPGA), microcontrôleur, microprocesseur, dispositif de traitement des signaux, analyseur de signaux |
-| ex 8542.33 | Amplificateur «MMIC» |
-| ex 8548.00 | Filtre «RF» ou filtre à interférence électromagnétique (EMI) adapté aux aéronefs |
-| 8525.83 | Appareils à vision nocturne |
-| ex 8525.89 | Caméras (visibles ou thermiques) spécialement conçues pour les véhicules aériens sans pilote |
-| ex 9006.30 | Caméras pour photographie aérienne |
-| ex 9025.80 | Capteurs thermiques pour caméras équipant des UAV |
-| ex 9027.50 | Capteurs thermiques pour caméras équipant des UAV |
+| 8532 21 | Condensateurs au tantale |
+| 8532 22 | Condensateurs électrolytiques à l’aluminium |
+| 8532 24 | Condensateurs à diélectrique en céramique, multicouches |
+| 8541 60 | Cristaux piézo-électriques montés |
+| ex 8542 31<br>ex 8542 39 | Circuits intégrés, comme suit: réseau programmable de portes (FPGA), microcontrôleurs, microprocesseurs, dispositifs de traitement des signaux, analyseurs de signaux, convertisseurs analogique-numérique, régulateurs de tension, encodeurs vidéo et convertisseurs CC‑CC |
+| ex 8542 32 | Circuits intégrés mémoires, comme suit:a. mémoires mortes effaçables et programmables électriquement (EEPROM) dont la capacité de mémorisation:1. dépasse 16 Mbits par paquet pour les mémoires de type flash, ou2. dépasse l’une des limites suivantes pour tous les autres types d’EEPROM:– dépasse 1 Mbit par paquet, ou– dépasse 256 kbit par paquet et a un temps d’accès maximal inférieur à 80 ns;b. mémoires vives statiques (SRAM) dont la capacité de mémorisation:1. dépasse 1 Mbit par paquet, ou2. dépasse 256 kbit par paquet et a un temps d’accès maximal inférieur à 25 ns |
+| ex 8542 33<br>ex 8543 70 | Amplificateurs et dispositifs à circuits intégrés monolithiques hyperfréquences (MMIC) |
+| ex 8548 00 | Filtres RF ou filtres à interférence électromagnétique (EMI) adaptés aux aéronefs |
 
-## D. Catégorie 4 – Autres biens
+## C. Catégorie 6 – Capteurs et lasers
 
-- 1. Équipements de «système de navigation par satellite», y compris les antennes adaptées à la réception des signaux GNSS
-- 2. Laser pour la mesure des distances aéroporté
-- 3. Systèmes LIDAR
-- 4. Technologies, conçues ou spécifiquement adaptées au test, au développement ou à la production des équipements énumérés ci-dessus
+| Code SH | Description |
+|---|---|
+| ex 8506 | Piles primaires ou batteries ayant une densité d’énergie de 150 Wh/kg ou plus à 293 K (20 °C) |
+| 8525 83 | Caméras à vision nocturne |
+| ex 8525 89<br>ex 9006 30 | Appareils de prise de vue qui remplissent les critères de l’annexe 2, partie 2, ch. 6A003, let. b, ch. 4, de l’ordonnance du 3 juin 2016 sur le contrôle des biens[^45] |
+| ex 8529 90<br>ex 8542 39<br>ex 9006 91<br>ex 9013 80<br>ex 9025 80<br>ex 9025 90<br>ex 9026 80<br>ex 9026 90<br>ex 9027 50<br>ex 9032 10 | Capteurs thermiques pour appareils de prise de vue |
+| ex 9006 30 | Appareils de prise de vue aérienne |
+| ex 9013 20<br>ex 9013 80<br>ex 9013 90<br>ex 9015 10<br>ex 9015 80<br>ex 9015 90<br>ex 9031 80<br>ex 9031 90<br>ex 9033 | Télémètres laser aéroportés |
+
+## D. Catégorie 7 – Navigation et aéro-électronique
+
+| Code SH | Description |
+|---|---|
+| ex 8517 61<br>ex 8526 92<br>ex 8537 10<br>ex 8543 70<br>ex 8543 70 90<br>ex 8807 30 | Télécommandes pour véhicules aériens sans pilote (UAV) |
+| ex 8517 62<br>ex 8517 69 | Appareils, dispositifs et machines de télécommunication pour aéronefs |
+| ex 8517 71<br>ex 8529 10 | Antennes et réflecteurs d’antennes pour aéronefs |
+| ex 8517 71<br>ex 8526 10<br>ex 8526 91<br>ex 8526 92<br>ex 8529 10<br>ex 8529 90 | Équipements de système de navigation par satellite, y compris les antennes adaptées à la réception des signaux GNSS |
+| ex 8526 10<br>ex 8529 90 | Radars pour véhicules aériens sans pilote (UAV) et leurs composants spécialement conçus, notamment les radars suivants: radars de télédétection et télémétrie par onde lumineuse (LIDAR), radars d’interception aéroportés, radars de poursuite de cibles (TT), artillerie antiaérienne, acquisition d’objectif, alerte lointaine par moyens aéroportés |
+| ex 8526 91<br>ex 8529 90 | Appareils de radionavigation pour aéronefs et leurs composants spécialement conçus |
+| ex 8537 10<br>ex 8807 30 | Modules de commande de vol (FCU) pour véhicules aériens sans pilote (UAV) |
+| ex 8543 70 | Enregistreurs numériques de données de vol |
+| ex 9014 20 | Systèmes de navigation à inertie, unités de mesure inertielles (IMU), accéléromètres ou gyroscopes |
+
+## E. Catégorie 9 – Aérospatiale et propulsion
+
+| Code SH | Description |
+|---|---|
+| 8407 10 | Moteurs à pistons alternatifs ou rotatifs, à combustion interne et à allumage par étincelles pour aéronefs |
+| ex 8408 90<br>ex 8501 | Moteurs à pistons à combustion interne et à allumage par compression pour aéronefs |
+| 8409 10 | Pièces exclusivement ou principalement utilisables pour des moteurs à pistons à combustion interne pour aéronefs |
+| ex 8411 11<br>ex 8411 12<br>ex 8411 21<br>ex 8411 22<br>ex 8411 91 | Moteurs à turbine à gaz aéronautiques (turbopropulseur, turboréacteur et turbomoteur) pour aéronefs et leurs composants spécialement conçus |
+| ex 8501<br>ex 8807 30 | Servomoteurs pour véhicules aériens sans pilote (UAV) |
+| ex 8805 10<br>ex 8807 30 | Systèmes de lancement pour véhicules aériens sans pilote (UAV) |
+| 8806 91<br>8806 92<br>8806 93<br>8806 94<br>8806 99 | Véhicules aériens sans pilote (UAV), autres que ceux conçus pour le transport de passagers |
+| ex 8807 30 | Matériel d’appui au sol pour véhicules aériens sans pilote (UAV) |
+
+## F. Catégorie 10 – Technologie
+
+Technologies conçues ou spécifiquement adaptées au test, au développement ou à la production des équipements énumérés ci-dessus.
 
 Annexe 2
 
@@ -343,8 +357,8 @@ Annexe 2
 
 ## A. Biens, technologies et logiciels
 
-- 1. Matières nucléaires visées à l’art. 1 de l’ordonnance du 10 décembre 2004 sur l’énergie nucléaire[^45].
-- 2. Biens, technologies et logiciels visés à l’annexe 2, partie 1, OCB[^46].
+- 1. Matières nucléaires visées à l’art. 1 de l’ordonnance du 10 décembre 2004 sur l’énergie nucléaire[^46].
+- 2. Biens, technologies et logiciels visés à l’annexe 2, partie 1, OCB[^47].
 - 3. Biens, technologies et logiciels visés à l’annexe 2 OCB avec numéros de liste portant les codes du régime de contrôle 201 à 299.
 
 ## B. Autres biens
@@ -464,7 +478,7 @@ Annexe 3
 
 # Biens susceptibles d’être utilisés à des fins de répression interne
 
-- 1 Bombes et grenades autres que celles citées dans l’annexe 1 OMG[^47] et dans l’annexe 3 OCB[^48].
+- 1 Bombes et grenades autres que celles citées dans l’annexe 1 OMG[^48] et dans l’annexe 3 OCB[^49].
 - 2
   Véhicules autres que ceux spécialement conçus pour la lutte contre l’incendie, comme suit:
   - 2.1 véhicules équipés d’un canon à eau, spécialement conçus ou modifiés à des fins anti-émeutes;
@@ -567,11 +581,11 @@ Annexe 5
 
 (art. 7, al. 1, 10, al. 1 et 2, 11, let. b, 14 et 14*a*)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^49]
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^50]
 
 **Remarque**
 
-1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies[^50].
+1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies[^51].
 
 2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies.
 
@@ -579,19 +593,19 @@ Annexe 6
 
 (art. 7, al. 1, 10, al. 1 et 3, et 11, let. b)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^51]
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^52]
 
 Annexe 6a
 
 (art. 7, al. 1, 10, al. 1 et 3, et 11, let. b)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^52]
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^53]
 
 Annexe 7
 
 (art. 7, al. 1, et 11, let. b)
 
-# Personnes physiques visées par les sanctions financières[^53]
+# Personnes physiques visées par les sanctions financières[^54]
 
 [^1]: RS 946.231
 [^2]: Erratum du 25 août 2020 (RO 2020 3607).
@@ -637,12 +651,13 @@ Annexe 7
 [^42]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 29 sept. 2023 à 18 heures (RO 2023 555).
 [^43]: RS 946.202.1
 [^44]: RS 514.511
-[^45]: RS 732.11
-[^46]: RS 946.202.1
-[^47]: RS 514.511
-[^48]: RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
-[^49]: Cette annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/435 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^50]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/securitycouncil/fr > 2231 (2015) > Liste établie en application de la résolution 2231 (2015).
-[^51]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/422 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^52]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/817 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^53]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/177 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^45]: RS 946.202.1
+[^46]: RS 732.11
+[^47]: RS 946.202.1
+[^48]: RS 514.511
+[^49]: RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
+[^50]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/435 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^51]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/securitycouncil/fr > 2231 (2015) > Liste établie en application de la résolution 2231 (2015).
+[^52]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/422 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^53]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/616 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^54]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/177 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
