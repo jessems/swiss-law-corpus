@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/64"
 title: "Ordonnance du 7 décembre 2007 sur le fonds de désaffectation et sur le fonds de gestion des déchets radioactifs pour les installations nucléaires (Ordonnance sur le fonds de désaffectation et sur le fonds de gestion, OFDG)"
 short: "OFDG"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/64/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-64-20220101-fr-xml-4.xml"
+version: "2024-11-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/64/20241107/fr/xml/fedlex-data-admin-ch-eli-cc-2008-64-20241107-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le fonds de désaffectation et sur le fonds de gestion des dé
 
 (Ordonnance sur le fonds de désaffectation et sur le fonds de gestion, OFDG)
 
-du 7 décembre 2007 (Etat le 1<sup>er</sup> janvier 2022)
+du 7 décembre 2007 (État le 7 novembre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -122,15 +122,20 @@ Le propriétaire d’une installation nucléaire est tenu de verser des contribu
 
 <sup>2</sup> Le propriétaire d’une centrale nucléaire est tenu de verser des contributions au fonds de gestion.
 
-<sup>3</sup> Les institutions du domaine des Écoles polytechniques fédérales et les universités cantonales ne sont pas soumises à l’obligation de verser des contributions pour leurs installations nucléaires.
+<sup>3</sup>
 
-###### Art. 7[^13] Durée de l’obligation de verser des contributions
+Ne sont pas soumises à l’obligation de verser des contributions pour leurs installations nucléaires:
+
+- a. les institutions du domaine des Écoles polytechniques fédérales;
+- b. les universités cantonales.[^13]
+
+###### Art. 7[^14] Durée de l’obligation de verser des contributions
 
 <sup>1</sup> Les contributions au fonds de désaffectation et au fonds de gestion sont dues à compter de la mise en service de l’installation nucléaire.
 
 <sup>2</sup> L’obligation de verser des contributions prend fin une fois la désaffectation de l’installation nucléaire accomplie (art. 29, al. 1, LENu).
 
-###### Art. 8[^14] Période déterminante pour le versement des contributions
+###### Art. 8[^15] Période déterminante pour le versement des contributions
 
 <sup>1</sup> Les contributions doivent être versées pendant la durée d’exploitation jusqu’à la mise hors service définitive d’une centrale nucléaire ou d’une autre installation nucléaire. L’obligation de verser des contributions après la mise hors service définitive est réservée.
 
@@ -141,11 +146,11 @@ On entend par mise hors service définitive:
 - a. pour une centrale nucléaire: l’arrêt définitif du fonctionnement de puissance;
 - b. pour une autre installation nucléaire: l’arrêt définitif de l’exploitation.
 
-<sup>3</sup> Les calculs se fondent sur une durée d’exploitation présumée des centrales nucléaires de 50 ans. La commission peut adapter la base de calcul en s’appuyant sur l’avis de l’IFSN concernant le justificatif de sécurité pour l’exploitation à long terme au sens des art. 34, al. 4, et 34*a* de l’ordonnance du 10 décembre 2004 sur l’énergie nucléaire[^15].[^16]
+<sup>3</sup> Les calculs se fondent sur une durée d’exploitation présumée des centrales nucléaires de 50 ans. La commission peut adapter la base de calcul en s’appuyant sur l’avis de l’IFSN concernant le justificatif de sécurité pour l’exploitation à long terme au sens des art. 34, al. 4, et 34*a* de l’ordonnance du 10 décembre 2004 sur l’énergie nucléaire[^16].[^17]
 
 <sup>4</sup> La durée d’exploitation présumée des installations de gestion des déchets radioactifs doit être fixée dans le programme de gestion des déchets.
 
-###### Art. 8a[^17] Calcul et fixation des contributions
+###### Art. 8a[^18] Calcul et fixation des contributions
 
 <sup>1</sup> Les contributions sont calculées de sorte que le capital du fonds considéré, compte tenu du rendement du capital et du taux de renchérissement, puisse couvrir les coûts prévisibles de désaffectation et de gestion des déchets au moment de la mise hors service définitive.
 
@@ -162,7 +167,7 @@ Le montant des contributions est déterminé sur la base:
 
 <sup>4</sup> Le rendement du capital et le taux de renchérissement sont fixés dans l’annexe 1. En cas de modifications substantielles des conditions-cadres, le DETEC modifie l’annexe 1 en accord avec le Département fédéral des finances et le Département fédéral de l’économie, de la formation et de la recherche.
 
-###### Art. 9 Taxation et taxation intermédiaire jusqu’à la mise hors service définitive[^18]
+###### Art. 9 Taxation et taxation intermédiaire jusqu’à la mise hors service définitive[^19]
 
 <sup>1</sup> La commission fixe le montant des contributions annuelles au début d’une période de taxation de cinq ans en s’appuyant sur les coûts calculés de désaffectation et de gestion des déchets.
 
@@ -170,13 +175,13 @@ Le montant des contributions est déterminé sur la base:
 
 Elle procède à une taxation intermédiaire:
 
-- a.[^19] lorsque le réexamen des coûts de désaffectation et de gestion des déchets révèle un écart de plus de 10 % par rapport à la dernière étude de coûts;
+- a.[^20] lorsque le réexamen des coûts de désaffectation et de gestion des déchets révèle un écart de plus de 10 % par rapport à la dernière étude de coûts;
 - b. lorsqu’en raison de l’évolution des marchés financiers, la valeur réelle du capital du fonds à la date de clôture du bilan se situe deux fois de suite à plus de 10 % en dessous de la valeur de consigne du capital du fonds;
-- c. lorsque les bases de calcul visées à l’art. 8*a*, al. 2, sont adaptées.[^20]
+- c. lorsque les bases de calcul visées à l’art. 8*a*, al. 2, sont adaptées.[^21]
 
-<sup>2bis</sup> La valeur réelle et la valeur de consigne du capital du fonds sont calculées selon l’annexe 2.[^21]
+<sup>2bis</sup> La valeur réelle et la valeur de consigne du capital du fonds sont calculées selon l’annexe 2.[^22]
 
-<sup>3</sup> En cas de taxation intermédiaire, la commission peut fixer à nouveau les contributions annuelles pour le reste de la période de taxation.[^22]
+<sup>3</sup> En cas de taxation intermédiaire, la commission peut fixer à nouveau les contributions annuelles pour le reste de la période de taxation.[^23]
 
 <sup>4</sup> Les contributions sont perçues annuellement. La commission fixe l’échéance du paiement.
 
@@ -184,27 +189,27 @@ Elle procède à une taxation intermédiaire:
 
 <sup>6</sup> Les propriétaires tenus de verser des contributions peuvent effectuer des versements anticipés.
 
-###### Art. 9a[^23] Taxation programmée ou taxation intermédiaire après la mise hors service définitive
+###### Art. 9a[^24] Taxation programmée ou taxation intermédiaire après la mise hors service définitive
 
 <sup>1</sup> Si la mise hors service définitive intervient pendant une période de taxation, la commission procède à une taxation intermédiaire pour le reste de la période de taxation.
 
-<sup>2</sup> ...[^24]
+<sup>2</sup> …[^25]
 
-<sup>3</sup> Si des contributions doivent être prélevées après la mise hors service définitive en raison de la taxation ou de la taxation intermédiaire, la commission peut accorder des délais de paiement de cinq ans au maximum.[^25]
+<sup>3</sup> Si des contributions doivent être prélevées après la mise hors service définitive en raison de la taxation ou de la taxation intermédiaire, la commission peut accorder des délais de paiement de cinq ans au maximum.[^26]
 
 <sup>4</sup> La durée de la période de taxation reste inchangée, même si une installation est définitivement mise hors service pendant cette période.
 
 <sup>5</sup> Au surplus, l’art. 9 est applicable par analogie.
 
-###### Art. 9b[^26] Décompte à la fin de la période de contribution obligatoire
+###### Art. 9b[^27] Décompte à la fin de la période de contribution obligatoire
 
 <sup>1</sup> À la fin de la période de contribution obligatoire, le propriétaire tenu de verser des contributions reçoit un décompte.
 
 <sup>2</sup> Les contributions encore dues à la fin de la période de contribution obligatoire doivent être versées dans les cinq ans.
 
-###### Art. 9c[^27] Mise hors service définitive anticipée
+###### Art. 9c[^28] Mise hors service définitive anticipée
 
-<sup>1</sup> Si une centrale nucléaire est définitivement mise hors service après une durée d’exploitation inférieure à 50 ans, la date à laquelle une durée d’exploitation de 50 ans aurait été atteinte est réputée date de mise hors service définitive pour les art. 8, 8*a*, 9 et 9*a*.[^28]
+<sup>1</sup> Si une centrale nucléaire est définitivement mise hors service après une durée d’exploitation inférieure à 50 ans, la date à laquelle une durée d’exploitation de 50 ans aurait été atteinte est réputée date de mise hors service définitive pour les art. 8, 8*a*, 9 et 9*a*.[^29]
 
 <sup>2</sup> Si une centrale nucléaire est la propriété d’une société anonyme dont les actifs ne suffisent pas à couvrir les contributions dues, l’al. 1 s’applique uniquement si la société anonyme fournit une garantie correspondante de ses actionnaires.
 
@@ -224,7 +229,7 @@ Les contrats d’assurance et les garanties ne peuvent être reconnus au titre d
 - a. si les fonds ont le droit irrévocable et inconditionnel d’en disposer;
 - b. si le droit des fonds vis-à-vis de l’assureur ou du garant ne s’éteint pas dans le cas où le propriétaire tenu de verser des contributions ne remplit pas ses obligations à leur égard;
 - c. si l’assureur ou le garant garantissent leur solvabilité à long terme;
-- d. si l’assureur renonce irrévocablement au droit de résiliation que lui confère l’art. 6 de la loi fédérale du 2 avril 1908 sur le contrat d’assurance[^29].
+- d. si l’assureur renonce irrévocablement au droit de résiliation que lui confère l’art. 6 de la loi fédérale du 2 avril 1908 sur le contrat d’assurance[^30].
 
 <sup>2</sup>
 
@@ -263,30 +268,30 @@ Sont déduits du capital cumulé:
 
 <sup>3</sup> La participation aux résultats comprend les intérêts, les dividendes et autres produits, ainsi que les bénéfices et les pertes réalisés sur la fortune des fonds. Elle est calculée pour chaque propriétaire au 31 décembre de l’exercice et est créditée ou débitée à son compte.
 
-<sup>4</sup> …[^30]
+<sup>4</sup> …[^31]
 
-###### Art. 13a[^31] Restitution
+###### Art. 13a[^32] Restitution
 
 Le capital excédentaire est restitué aux cotisants après le décompte final conformément à l’art. 78, al. 2, LENu.
 
-###### Art. 14[^32] Crédit-cadre
+###### Art. 14[^33] Crédit-cadre
 
 <sup>1</sup>
 
 La commission fixe le crédit-cadre destiné au versement de ressources provenant des fonds pour la prochaine période de taxation de cinq ans visée à l’art. 9, al. 1. Pour ce faire, elle se fonde sur:
 
-- a.[^33] le montant prévisible des coûts de désaffectation et de gestion des déchets qu’elle a fixé;
+- a.[^34] le montant prévisible des coûts de désaffectation et de gestion des déchets qu’elle a fixé;
 - b. l’étude de coûts.
 
 <sup>2</sup> Elle peut, dans des cas exceptionnels, adapter le crédit-cadre précédemment fixé.
 
-###### Art. 14a[^34] Demande de versement de ressources provenant des fonds
+###### Art. 14a[^35] Demande de versement de ressources provenant des fonds
 
 <sup>1</sup> Les propriétaires demandent le versement de ressources provenant des fonds à partir du moment où ils encourent des coûts de désaffectation ou de gestion des déchets en soumettant un plan annuel des coûts à la commission.
 
 <sup>2</sup> La commission approuve le plan des coûts et verse 80 % des ressources qu’elle a accordés, hors TVA, par acomptes aux propriétaires.
 
-###### Art. 14b[^35] Procédure de versement de ressources provenant des fonds
+###### Art. 14b[^36] Procédure de versement de ressources provenant des fonds
 
 <sup>1</sup> Les propriétaires établissent à l’attention de la commission un décompte final annuel des coûts de désaffectation et de gestion des déchets qu’ils ont payés.
 
@@ -304,7 +309,7 @@ La commission fixe le crédit-cadre destiné au versement de ressources provenan
 
 <sup>1</sup> Les actifs des fonds sont placés de façon à ce que leur sécurité soit garantie, à ce qu’ils produisent un rendement approprié et à ce qu’un volume de liquidités suffisant soit assuré pour chaque installation nucléaire.
 
-<sup>1bis</sup> Les deux fonds peuvent être administrés en commun.[^36]
+<sup>1bis</sup> Les deux fonds peuvent être administrés en commun.[^37]
 
 <sup>2</sup> Une comptabilité distincte est établie pour chaque fonds.
 
@@ -330,25 +335,25 @@ Les coûts, les contributions et les créances sont calculés en francs suisses.
 
 <sup>1</sup> L’année comptable correspond à l’année civile.
 
-<sup>2</sup> Les comptes des fonds sont tenus conformément aux dispositions du code des obligations (CO)[^37] relatives à la comptabilité commerciale et à la présentation des comptes (art. 957 à 962*a* CO). Les art. 961 à 961*d* CO ne s’appliquent pas.[^38] Les comptes doivent présenter l’état de la fortune et le résultat d’exploitation annuel de chacun des fonds de manière à ce que des tiers puissent se faire une opinion fiable. Elle doit renseigner sur le résultat d’exploitation annuel des fonds.[^39]
+<sup>2</sup> Les comptes des fonds sont tenus conformément aux dispositions du code des obligations (CO)[^38] relatives à la comptabilité commerciale et à la présentation des comptes (art. 957 à 962*a* CO). Les art. 961 à 961*d* CO ne s’appliquent pas.[^39] Les comptes doivent présenter l’état de la fortune et le résultat d’exploitation annuel de chacun des fonds de manière à ce que des tiers puissent se faire une opinion fiable. Elle doit renseigner sur le résultat d’exploitation annuel des fonds.[^40]
 
 <sup>3</sup> Les papiers-valeurs sont portés au bilan au cours défini par les banques lors de l’évaluation des dépôts.
 
-<sup>4</sup> …[^40]
+<sup>4</sup> …[^41]
 
-# Section 7[^41] Provisions pour des coûts de gestion des déchets antérieurs à la mise hors service définitive des centrales nucléaires
+# Section 7[^42] Provisions pour des coûts de gestion des déchets antérieurs à la mise hors service définitive des centrales nucléaires
 
 ###### Art. 19
 
 <sup>1</sup> Les propriétaires soumettent à l’approbation de la commission le plan de constitution des provisions pour les coûts de gestion des déchets précédant la mise hors service définitive des centrales nucléaires.
 
-<sup>1bis</sup> Ils calculent le plan de constitution des provisions par analogie avec le modèle actuariel destiné au calcul des contributions et en tenant compte des paramètres énoncés à l’annexe 1.[^42]
+<sup>1bis</sup> Ils calculent le plan de constitution des provisions par analogie avec le modèle actuariel destiné au calcul des contributions et en tenant compte des paramètres énoncés à l’annexe 1.[^43]
 
 <sup>2</sup> Ils soumettent également à la commission le rapport de l’organe de révision attestant que le plan de constitution des provisions a été respecté et que ces provisions ont été utilisées conformément à leur destination.
 
 # Section 8 Organisation
 
-###### Art. 20[^43] Organes
+###### Art. 20[^44] Organes
 
 Les organes des fonds sont:
 
@@ -359,7 +364,7 @@ Les organes des fonds sont:
 - e. le bureau;
 - f. l’organe de révision.
 
-###### Art. 20a[^44] Nomination et durée du mandat
+###### Art. 20a[^45] Nomination et durée du mandat
 
 <sup>1</sup> Les membres de la commission et l’organe de révision sont nommés par le Conseil fédéral.
 
@@ -369,17 +374,17 @@ Les organes des fonds sont:
 
 <sup>4</sup> Le mandat des membres de la commission, des comités, du bureau et de l’organe de révision qui sont nommés en cours de législature se termine à la fin de celle-ci.
 
-<sup>5</sup> La limitation des mandats en vertu de l’art. 8*i* de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration (OLOGA)[^45] s’applique par analogie aux membres de la commission et des comités.
+<sup>5</sup> La limitation des mandats en vertu de l’art. 8*i* de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration (OLOGA)[^46] s’applique par analogie aux membres de la commission et des comités.
 
-###### Art. 20b[^46] Représentants au sein de la commission et des comités
+###### Art. 20b[^47] Représentants au sein de la commission et des comités
 
 <sup>1</sup> Les propriétaires ont droit à une représentation équitable, mais au plus à un tiers des sièges de la commission et de chacun des comités.
 
 <sup>2</sup> Les collaborateurs du DETEC, de l’IFSN et des entreprises qui ont participé à la vérification des études de coûts sur mandat du fonds de désaffectation et du fonds de gestion ne peuvent pas être nommés membres de la commission ou des comités.
 
-<sup>3</sup> Les art. 8*c*, al. 1, et 8*c*<sup>bis</sup>, al. 1, OLOGA[^47] concernant la représentation des sexes et des communautés linguistiques s’appliquent par analogie à la commission et aux comités. À titre exceptionnel, il peut être dérogé à ces exigences pour des raisons de qualification.
+<sup>3</sup> Les art. 8*c*, al. 1, et 8*c*<sup>bis</sup>, al. 1, OLOGA[^48] concernant la représentation des sexes et des communautés linguistiques s’appliquent par analogie à la commission et aux comités. À titre exceptionnel, il peut être dérogé à ces exigences pour des raisons de qualification.
 
-###### Art. 21[^48] Taille et composition de la commission, du comité de la commission et des comités
+###### Art. 21[^49] Taille et composition de la commission, du comité de la commission et des comités
 
 <sup>1</sup> La commission compte au maximum dix membres.
 
@@ -395,31 +400,31 @@ Le comité de la commission comprend quatre membres, à savoir:
 
 <sup>4</sup> La présidence et la vice-présidence de la commission ainsi que la présidence du comité de la commission et des comités sont chacune assurées par un membre indépendant de la commission (art. 21*a*, al. 1).
 
-###### Art. 21a[^49] Indépendance
+###### Art. 21a[^50] Indépendance
 
-<sup>1</sup> Les membres de la commission, du comité de la commission et des comités autres que les représentants des propriétaires (membres indépendants) ne doivent entretenir avec ces derniers aucune relation susceptible de mettre en doute leur impartialité.[^50]
+<sup>1</sup> Les membres de la commission, du comité de la commission et des comités autres que les représentants des propriétaires (membres indépendants) ne doivent entretenir avec ces derniers aucune relation susceptible de mettre en doute leur impartialité.[^51]
 
 <sup>2</sup> Si un membre précité veut néanmoins exercer une activité qui pourrait être incompatible avec son indépendance, il sollicite au préalable une recommandation de la commission. En cas de doute, celle-ci demande au DETEC de procéder à une évaluation.
 
-###### Art. 21b[^51] Confidentialité
+###### Art. 21b[^52] Confidentialité
 
 <sup>1</sup> Les délibérations de la commission, du comité de la commission, des comités, des groupes d’experts et des groupes de travail ont lieu à huis clos.
 
 <sup>2</sup> Les membres de la commission, du comité de la commission et des comités ainsi que les autres personnes présentes aux séances sont soumis aux prescriptions concernant la discrétion professionnelle et à l’obligation de témoigner applicables aux collaborateurs de la Confédération.
 
-<sup>3</sup> L’autorité supérieure au sens de l’art. 320, ch. 2, du code pénal[^52] est le DETEC.
+<sup>3</sup> L’autorité supérieure au sens de l’art. 320, ch. 2, du code pénal[^53] est le DETEC.
 
 <sup>4</sup> Le devoir de réserve s’applique également aux membres démissionnaires.
 
-###### Art. 21c[^53] Indemnité
+###### Art. 21c[^54] Indemnité
 
-<sup>1</sup> Sauf disposition contraire de la présente ordonnance, l’indemnité des membres de la commission, du comité de la commission et des comités est régie par analogie par les art. 8*l* à 8*t* OLOGA[^54] portant sur les commissions de suivi du marché de type M2/A. Pour les postes à temps partiel, le taux d’occupation est fixé par le DETEC.
+<sup>1</sup> Sauf disposition contraire de la présente ordonnance, l’indemnité des membres de la commission, du comité de la commission et des comités est régie par analogie par les art. 8*l* à 8*t* OLOGA[^55] portant sur les commissions de suivi du marché de type M2/A. Pour les postes à temps partiel, le taux d’occupation est fixé par le DETEC.
 
 <sup>2</sup> S’agissant des présidents du comité de la commission et des comités, le montant de l’indemnité valable pour un président s’applique.
 
 <sup>3</sup> Le DETEC peut augmenter le montant de l’indemnité de 50 % au maximum pour les membres indépendants.
 
-###### Art. 21d[^55] Motifs de récusation
+###### Art. 21d[^56] Motifs de récusation
 
 <sup>1</sup> Les membres indépendants de la commission, du comité de la commission et des comités se récusent en cas de conflits d’intérêts en relation avec leur personne, leurs employeurs ou leurs mandants.
 
@@ -430,7 +435,7 @@ Les membres de la commission, du comité de la commission et des comités qui re
 - a. lors de litiges impliquant les propriétaires représentés et le fonds de désaffectation ou le fonds de gestion, ou
 - b. en relation avec leur personne.
 
-###### Art. 22[^56] Groupes d’experts et groupes de travail
+###### Art. 22[^57] Groupes d’experts et groupes de travail
 
 <sup>1</sup> La commission peut créer des groupes d’experts et des groupes de travail constitués de ses propres membres, de membres des comités et d’experts externes.
 
@@ -440,40 +445,40 @@ Les membres de la commission, du comité de la commission et des comités qui re
 
 <sup>4</sup> Les groupes d’experts et les groupes de travail élaborent des bases de décision pour la commission.
 
-###### Art. 22a[^57] Mandat commun
+###### Art. 22a[^58] Mandat commun
 
 Dans l’exercice de leurs activités, les membres de la commission, du comité de la commission et des comités visent un financement suffisant du fonds de désaffectation et du fonds de gestion.
 
-###### Art. 23 Tâches de la commission[^58]
+###### Art. 23 Tâches de la commission[^59]
 
 La commission assume en particulier les tâches suivantes:
 
-- a.[^59] elle fixe dans chaque cas particulier les règles pour la réalisation de l’étude de coûts;
-- a<sup>bis</sup>.[^60] elle dirige et coordonne l’examen de l’étude de coûts;
-- a<sup>ter</sup>.[^61] elle fixe dans chaque cas particulier le montant prévisible des coûts de désaffectation et de gestion des déchets;
+- a.[^60] elle fixe dans chaque cas particulier les règles pour la réalisation de l’étude de coûts;
+- a<sup>bis</sup>.[^61] elle dirige et coordonne l’examen de l’étude de coûts;
+- a<sup>ter</sup>.[^62] elle fixe dans chaque cas particulier le montant prévisible des coûts de désaffectation et de gestion des déchets;
 - b. elle fixe le modèle actuariel destiné au calcul des contributions, le plan financier et le budget des coûts de désaffectation et de gestion des déchets;
 - c. elle fixe le montant des contributions dues à chacun des fonds par les propriétaires;
 - d. elle décide de l’acceptation des papiers-valeurs, des contrats d’assurance et des garanties;
-- e.[^62] elle décide du montant et de l’échéance des sommes à réclamer aux propriétaires;
+- e.[^63] elle décide du montant et de l’échéance des sommes à réclamer aux propriétaires;
 - f. elle pourvoit à l’octroi d’avances entre les fonds;
-- g. elle soumet au DETEC[^63], à l’intention du Conseil fédéral, les propositions d’avance de la Confédération;
+- g. elle soumet au DETEC[^64], à l’intention du Conseil fédéral, les propositions d’avance de la Confédération;
 - h. elle constate que le propriétaire s’est acquitté intégralement de ses obligations;
-- i.[^64] elle approuve le plan de constitution des provisions pour les coûts de gestion des déchets précédant la mise hors service définitive des centrales nucléaires;
+- i.[^65] elle approuve le plan de constitution des provisions pour les coûts de gestion des déchets précédant la mise hors service définitive des centrales nucléaires;
 - j. elle vérifie les coûts de désaffectation, de gestion des déchets et d’administration, et les impute aux fonds;
 - k. elle autorise le paiement des coûts de gestion des déchets qui n’ont pas encore été intégrés dans l’évaluation des coûts;
 - l. elle décide du montant et de l’échéance des sommes à restituer en vertu de l’art. 78, al. 2, de la loi du 21 mars 2003 sur l’énergie nucléaire;
 - m. elle place les avoirs des fonds;
-- n.[^65] elle édicte les directives de placement;
+- n.[^66] elle édicte les directives de placement;
 - o. elle désigne le bureau;
 - p. elle choisit les offices de dépôt et désigne les gestionnaires de fortune;
-- q.[^66] elle nomme les membres du comité de placements et du comité en charge des coûts;
-- q<sup>bis</sup>.[^67] elle nomme le membre du comité de la commission proposé par les propriétaires (art. 21, al. 2, let. b);
-- q<sup>ter</sup>.[^68] elle fait appel à des experts en cas de besoin;
-- r.[^69] elle surveille les activités du bureau, du comité de la commission ainsi que celles des comités et des groupes d’experts ou de travail auxquels elle a fait appel;
-- s.[^70] elle donne à l’Office fédéral de l’énergie (OFEN) tous les renseignements nécessaires à l’exécution de la surveillance;
-- t.[^71] elle rédige les rapports et les comptes annuels et soumet les rapports annuels au Conseil fédéral pour approbation.
+- q.[^67] elle nomme les membres du comité de placements et du comité en charge des coûts;
+- q<sup>bis</sup>.[^68] elle nomme le membre du comité de la commission proposé par les propriétaires (art. 21, al. 2, let. b);
+- q<sup>ter</sup>.[^69] elle fait appel à des experts en cas de besoin;
+- r.[^70] elle surveille les activités du bureau, du comité de la commission ainsi que celles des comités et des groupes d’experts ou de travail auxquels elle a fait appel;
+- s.[^71] elle donne à l’Office fédéral de l’énergie (OFEN) tous les renseignements nécessaires à l’exécution de la surveillance;
+- t.[^72] elle rédige les rapports et les comptes annuels et soumet les rapports annuels au Conseil fédéral pour approbation.
 
-###### Art. 23a[^72] Tâches du comité de la commission et des comités
+###### Art. 23a[^73] Tâches du comité de la commission et des comités
 
 <sup>1</sup> Le comité de la commission et les comités élaborent des bases de décision pour la commission.
 
@@ -511,7 +516,7 @@ Le bureau assume en particulier les tâches suivantes:
 
 <sup>2</sup> La commission peut confier d’autres tâches au bureau.
 
-###### Art. 27[^73] Organe de révision
+###### Art. 27[^74] Organe de révision
 
 <sup>1</sup> Les dispositions du droit de la société anonyme régissant la révision ordinaire s’appliquent par analogie à l’organe de révision et à la révision.
 
@@ -525,11 +530,11 @@ Les indemnités journalières et les indemnités de déplacement des membres de 
 
 # Section 9 Surveillance et voies de recours
 
-###### Art. 29[^74] Surveillance
+###### Art. 29[^75] Surveillance
 
 Les fonds sont soumis à la surveillance du Conseil fédéral.
 
-###### Art. 29a[^75] Compétences
+###### Art. 29a[^76] Compétences
 
 <sup>1</sup>
 
@@ -546,8 +551,8 @@ Le Conseil fédéral a les compétences suivantes:
 Le DETEC a les compétences suivantes:
 
 - a. il édicte un règlement sur l’organisation des fonds, les principes et les buts du placement des avoirs ainsi que le cadre de ces placements;
-- b. et c.[^76] …
-- d.[^77] il fixe, sur proposition de la commission, le profil de compétences des membres de la commission, des présidents du comité de placements et du comité en charge des coûts, des membres desdits comités et du membre visé à l’art. 23, let. q<sup>bis</sup>.
+- b. et c.[^77] …
+- d.[^78] il fixe, sur proposition de la commission, le profil de compétences des membres de la commission, des présidents du comité de placements et du comité en charge des coûts, des membres desdits comités et du membre visé à l’art. 23, let. q<sup>bis</sup>.
 
 <sup>3</sup> L’OFEN est compétent pour la préparation et le suivi des décisions du Conseil fédéral et du DETEC.
 
@@ -561,24 +566,24 @@ La procédure d’adoption et de contestation des décisions des fonds est régi
 
 # Section 10 Dispositions finales
 
-###### Art. 32[^78]
+###### Art. 32[^79]
 
 ###### Art. 33 Abrogation du droit en vigueur
 
 Sont abrogés:
 
-- 1. l’ordonnance du 5 décembre 1983 concernant le fonds pour la désaffectation d’installations nucléaires[^79];
-- 2. l’ordonnance du 6 mars 2000 sur le fonds pour la gestion des déchets radioactifs provenant des centrales nucléaires[^80];
-- 3. le règlement du DETEC du 21 février 1985 sur le fonds pour la désaffectation d’installations nucléaires[^81];
-- 4. le règlement du DETEC du 15 octobre 2001 sur le fonds de gestion des déchets radioactifs provenant des centrales nucléaires[^82].
+- 1. l’ordonnance du 5 décembre 1983 concernant le fonds pour la désaffectation d’installations nucléaires[^80];
+- 2. l’ordonnance du 6 mars 2000 sur le fonds pour la gestion des déchets radioactifs provenant des centrales nucléaires[^81];
+- 3. le règlement du DETEC du 21 février 1985 sur le fonds pour la désaffectation d’installations nucléaires[^82];
+- 4. le règlement du DETEC du 15 octobre 2001 sur le fonds de gestion des déchets radioactifs provenant des centrales nucléaires[^83].
 
-###### Art. 33a[^83] Disposition transitoire de la modification du 25 juin 2014
+###### Art. 33a[^84] Disposition transitoire de la modification du 25 juin 2014
 
 La période de taxation de cinq ans visée à l’art. 9, al. 1, est maintenue après l’entrée en vigueur de la modification du 25 juin 2014 de la présente ordonnance.
 
-###### Art. 33b[^84] Modification d’autres actes
+###### Art. 33b[^85] Modification d’autres actes
 
-…[^85]
+…[^86]
 
 ###### Art. 34 Entrée en vigueur
 
@@ -615,7 +620,7 @@ Dans la présente ordonnance, on entend par:
 
 - 1.2 La valeur actuelle des coûts futurs s’obtient en appliquant la formule indiquée au ch. 1.1 à chaque élément de coûts futur (montant C<sub>t</sub>) et en additionnant les résultats pour avoir une valeur actuelle totale.
 - 2 *Valeur réelle:* valeur de la part de chaque fonds obtenue pour chaque installation nucléaire à la date de clôture du bilan.
-- 3 *...*
+- 3 *…*
 - 4
   *Valeur de consigne:*
   - 4.1 avant la mise hors service définitive: valeur à la date de clôture du bilan permettant d’obtenir la valeur cible au moment de la mise hors service, en se basant sur la valeur de consigne au terme de la période de taxation qui précède, au moyen de contributions annuelles constantes durant le solde présumé de la durée de fonctionnement d’une installation nucléaire et du rendement du capital;
@@ -634,76 +639,77 @@ Dans la présente ordonnance, on entend par:
 [^10]: Introduit par le ch. I de l’O du 7 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4043).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2231).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2231).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4213).
-[^15]: RS 732.11
-[^16]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
-[^17]: Introduit par le ch. I de l’O du 25 juin 2014 (RO 2014 2231). Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4213).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2231).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4213).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 7 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4043).
-[^21]: Introduit par le ch. I de l’O du 25 juin 2014 (RO 2014 2231). Nouvelle teneur selon le ch. I de l’O du 7 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4043).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2231).
-[^23]: Introduit par le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2231).
-[^24]: Abrogé par le ch. I de l’O du 6 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 4213).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4213).
-[^26]: Introduit par le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2231).
+[^13]: Erratum du 7 nov. 2024 (RO 2024 617).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2231).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4213).
+[^16]: RS 732.11
+[^17]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
+[^18]: Introduit par le ch. I de l’O du 25 juin 2014 (RO 2014 2231). Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4213).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2231).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4213).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 7 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4043).
+[^22]: Introduit par le ch. I de l’O du 25 juin 2014 (RO 2014 2231). Nouvelle teneur selon le ch. I de l’O du 7 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4043).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2231).
+[^24]: Introduit par le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2231).
+[^25]: Abrogé par le ch. I de l’O du 6 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 4213).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4213).
 [^27]: Introduit par le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2231).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4213).
-[^29]: RS 221.229.1
-[^30]: Abrogé par le ch. I de l’O du 25 juin 2014, avec effet au 1er janv. 2015 (RO 2014 2231).
-[^31]: Introduit par le ch. I de l’O du 25 juin 2014 (RO 2014 2231). Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4213).
-[^32]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4213).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
-[^34]: Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4213).
+[^28]: Introduit par le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2231).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4213).
+[^30]: RS 221.229.1
+[^31]: Abrogé par le ch. I de l’O du 25 juin 2014, avec effet au 1er janv. 2015 (RO 2014 2231).
+[^32]: Introduit par le ch. I de l’O du 25 juin 2014 (RO 2014 2231). Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4213).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4213).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
 [^35]: Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4213).
 [^36]: Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4213).
-[^37]: RS 220
-[^38]: Erratum du 12 août 2014 (RO 2014 2487).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2231).
-[^40]: Abrogé par le ch. I de l’O du 25 juin 2014, avec effet au 1er janv. 2015 (RO 2014 2231).
-[^41]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2231).
-[^42]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
-[^44]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
-[^45]: RS 172.010.1
-[^46]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
-[^47]: RS 172.010.1
-[^48]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
-[^49]: Introduit par le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2231).
-[^50]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
-[^51]: Introduit par le ch. I de l’O du 7 oct. 2015 (RO 2015 4043). Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
-[^52]: RS 311.0
-[^53]: Introduit par le ch. I de l’O du 7 oct. 2015 (RO 2015 4043). Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
-[^54]: RS 172.010.1
-[^55]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
-[^56]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
-[^57]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
-[^58]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
+[^37]: Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4213).
+[^38]: RS 220
+[^39]: Erratum du 12 août 2014 (RO 2014 2487).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2231).
+[^41]: Abrogé par le ch. I de l’O du 25 juin 2014, avec effet au 1er janv. 2015 (RO 2014 2231).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2231).
+[^43]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
+[^45]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
+[^46]: RS 172.010.1
+[^47]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
+[^48]: RS 172.010.1
+[^49]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
+[^50]: Introduit par le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2231).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
+[^52]: Introduit par le ch. I de l’O du 7 oct. 2015 (RO 2015 4043). Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
+[^53]: RS 311.0
+[^54]: Introduit par le ch. I de l’O du 7 oct. 2015 (RO 2015 4043). Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
+[^55]: RS 172.010.1
+[^56]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
+[^58]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
 [^59]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
-[^60]: Introduite par le ch. I de l’O du 7 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4043).
-[^61]: Introduite par le ch. I de l’O du 7 oct. 2015 (RO 2015 4043). Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
-[^62]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
-[^63]: Nouvelle expression selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2231). Il a été tenu compte de cette mod. dans tout le texte.
-[^64]: Nouvelle teneur selon le ch. I de l’O du 7 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4043).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
+[^61]: Introduite par le ch. I de l’O du 7 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4043).
+[^62]: Introduite par le ch. I de l’O du 7 oct. 2015 (RO 2015 4043). Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
+[^64]: Nouvelle expression selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2231). Il a été tenu compte de cette mod. dans tout le texte.
 [^65]: Nouvelle teneur selon le ch. I de l’O du 7 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4043).
-[^66]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
-[^67]: Introduite par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
+[^66]: Nouvelle teneur selon le ch. I de l’O du 7 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4043).
+[^67]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
 [^68]: Introduite par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
-[^69]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
-[^70]: Nouvelle teneur selon le ch. I de l’O du 7 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4043).
-[^71]: Introduite par le ch. I de l’O du 7 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4043).
-[^72]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
-[^73]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4213).
-[^74]: Nouvelle teneur selon le ch. I de l’O du 7 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4043).
-[^75]: Introduit par le ch. I de l’O du 7 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4043).
-[^76]: Abrogées par le ch. I de l’O du 24 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 821).
-[^77]: Introduite par le ch. I de l’O du 6 nov. 2019 (RO 2019 4213). Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
-[^78]: Abrogé par le ch. I de l’O du 25 juin 2014, avec effet au 1er janv. 2015 (RO 2014 2231).
-[^79]: [RO 1983 1871, 1996 2782, 2001 78, 2006 4705 ch. II 59]
-[^80]: [RO 2000 1027, 2006 4705 ch. II 60]
-[^81]: [RO 1985 327 586, 1994 1757, 1996 3433, 2004 643]
-[^82]: [RO 2002 66, 2004 645]
-[^83]: Introduit par le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2231).
-[^84]: Introduit par le ch. I de l’O du 7 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4043).
-[^85]: La mod. peut être consultée au RO 2015 4043.
+[^69]: Introduite par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
+[^70]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
+[^71]: Nouvelle teneur selon le ch. I de l’O du 7 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4043).
+[^72]: Introduite par le ch. I de l’O du 7 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4043).
+[^73]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
+[^74]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4213).
+[^75]: Nouvelle teneur selon le ch. I de l’O du 7 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4043).
+[^76]: Introduit par le ch. I de l’O du 7 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4043).
+[^77]: Abrogées par le ch. I de l’O du 24 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 821).
+[^78]: Introduite par le ch. I de l’O du 6 nov. 2019 (RO 2019 4213). Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 821).
+[^79]: Abrogé par le ch. I de l’O du 25 juin 2014, avec effet au 1er janv. 2015 (RO 2014 2231).
+[^80]: [RO 1983 1871, 1996 2782, 2001 78, 2006 4705 ch. II 59]
+[^81]: [RO 2000 1027, 2006 4705 ch. II 60]
+[^82]: [RO 1985 327 586, 1994 1757, 1996 3433, 2004 643]
+[^83]: [RO 2002 66, 2004 645]
+[^84]: Introduit par le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2231).
+[^85]: Introduit par le ch. I de l’O du 7 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4043).
+[^86]: La mod. peut être consultée au RO 2015 4043.
