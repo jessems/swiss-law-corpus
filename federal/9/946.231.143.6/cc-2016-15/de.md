@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Verordnung vom 11. November 2015 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2024-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20240816/de/xml/fedlex-data-admin-ch-eli-cc-2016-15-20240816-de-xml-2.xml"
+version: "2024-11-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20241107/de/xml/fedlex-data-admin-ch-eli-cc-2016-15-20241107-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber der <br>Islamischen Republik Iran
 
-vom 11. November 2015 (Stand am 16. August 2024)
+vom 11. November 2015 (Stand am 7. November 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -75,7 +75,7 @@ Bewilligungspflichtig sind:
 - b. Dienstleistungen jeder Art, einschliesslich Finanzdienstleistungen, Vermittlungsdiensten und technischer Beratung, der Gewährung von Finanzmitteln sowie Investitionen, Beteiligungen und Joint Ventures, im Zusammenhang mit dem Verkauf, der Lieferung, der Ausfuhr, der Durchfuhr, der Bereitstellung, der Instandhaltung, der Herstellung oder der Verwendung von Gütern, Technologie und Software nach Anhang 2;
 - c. die Beschaffung, die Einfuhr, die Durchfuhr, die Beförderung und die Vermittlung von Nukleargütern, doppelt verwendbaren Gütern, Technologie und Software nach Anhang 2 aus dem Iran.
 
-<sup>2</sup> Absatz 1 gilt auch für andere Güter, die ganz oder teilweise für die Aktivitäten des Iran im Bereich der Anreicherung von Uran, der Wiederaufarbeitung von Kernbrennstoffen und des Schweren Wassers bestimmt sein könnten, die nicht mit dem Gemeinsamen umfassenden Aktionsplan vom 14. Juli 2015[^4] zur iranischen Atomfrage und zur Aufhebung der internationalen Sanktionen gegenüber dem Iran (Joint Comprehensive Plan of Action, JCPOA) vereinbar sind.[^5]
+<sup>2</sup> Absatz 1 gilt auch für andere Güter, die ganz oder teilweise für die Aktivitäten des Iran im Bereich der Anreicherung von Uran, der Wiederaufarbeitung von Kernbrennstoffen und des Schweren Wassers bestimmt sein könnten, die nicht mit dem Gemeinsamen umfassenden Aktionsplan vom 14. Juli 2015[^4] zur iranischen Atomfrage und <br><br><br><br>zur Aufhebung der internationalen Sanktionen gegenüber dem Iran (Joint Comprehensive Plan of Action, JCPOA) vereinbar sind.[^5]
 
 <sup>3</sup>
 
@@ -284,56 +284,70 @@ Anhang 1a
 
 # Güter und Technologie, die unter die Verbote nach Artikel 2a fallen
 
-## A. Kategorie 1 – Unbemannte Luftfahrzeuge
+## A. Begriffe
+
+In diesem Anhang bedeuten:
+
+- a. *Luftfahrzeug*: Fluggerät mit feststehenden, schwenkbaren oder rotierenden Tragflächen, mit Kipprotoren oder Kippflügeln;
+- b. *monolithisch integrierte Mikrowellenschaltung (MMIC)*: monolithisch integrierte Schaltung, die bei Frequenzen im Mikrowellen- oder Millimeterbereich arbeitet;
+- c. *Primärzelle*: Zelle, die nicht durch irgendeine andere Quelle aufgeladen werden kann;
+- d. *Satellitennavigationssystem*: System zur Berechnung der Standorte von Empfangsgeräten auf der Grundlage der von den Satelliten empfangenen Signale, einschliesslich globale Satellitennavigationssysteme (GNSS) und regionale Satellitennavigationssysteme (RNSS);
+- e. *unbemanntes Luftfahrzeug (UAV)*: Luftfahrzeug, das in der Lage ist, ohne Anwesenheit einer Person an Bord einen Flug zu beginnen, einen kontrollierten Flug beizubehalten und die Navigation durchzuführen.
+
+## B. Kategorie 3 – Allgemeine Elektronik
 
 | HS-Code | Beschreibung |
 |---|---|
-| 8806.91 | Luftfahrzeuge ohne Besatzung, nicht zum Befördern von Passagieren hergerichtet, nicht ausschliesslich zum ferngesteuerten Betrieb hergerichtet, mit einem höchstzulässigen Abfluggewicht von nicht mehr als 250 g |
-| 8806.92 | Luftfahrzeuge ohne Besatzung, nicht zum Befördern von Passagieren hergerichtet, nicht ausschliesslich zum ferngesteuerten Betrieb hergerichtet, mit einem höchstzulässigen Abfluggewicht von mehr als 250 g, jedoch nicht mehr als 7 kg |
-| 8806.93 | Luftfahrzeuge ohne Besatzung, nicht zum Befördern von Passagieren hergerichtet, nicht ausschliesslich zum ferngesteuerten Betrieb hergerichtet, mit einem höchstzulässigen Abfluggewicht von mehr als 7 kg, jedoch nicht mehr als 25 kg |
-| 8806.94 | Luftfahrzeuge ohne Besatzung, nicht zum Befördern von Passagieren hergerichtet, nicht ausschliesslich zum ferngesteuerten Betrieb hergerichtet, mit einem höchstzulässigen Abfluggewicht von mehr als 25 kg, jedoch nicht mehr als 150 kg |
-| 8806.99 | Luftfahrzeuge ohne Besatzung, nicht zum Befördern von Passagieren hergerichtet, nicht ausschliesslich zum ferngesteuerten Betrieb hergerichtet, mit einem höchstzulässigen Abfluggewicht von mehr als 150 kg |
+| 8532 21 | Tantalkondensatoren |
+| 8532 22 | Aluminium-Elektrolytkondensatoren |
+| 8532 24 | Mehrschichtige Keramikkondensatoren |
+| 8541 60 | Gefasste oder montierte piezoelektrische Kristalle |
+| ex 8542 31<br>ex 8542 39 | Integrierte Schaltungen wie folgt: anwenderprogrammierbares Logikgatter (Field Programmable Gate Array, FPGA), Mikrocontroller, Mikroprozessoren, Signalprozessoren, Signalanalysatoren, Analog-Digital-Wandler (ADC), Spannungsregler, Video-Encoder und Gleichstrom-Gleichstrom-Wandler |
+| ex 8542 32 | Speicherschaltungen wie folgt:a. elektrisch programmierbare und löschbare Festwertspeicher (EEPROM) mit Speicherkapazität von:1. mehr als 16 Mbit/s pro Paket für Flash-Speicher-Typen; oder2. mehr als einem der folgenden Grenzwerte für alle anderen EEPROM-Typen:– mehr als 1 Mbit pro Paket, oder– mehr als 256 kbit pro Paket und maximale Zugriffszeit kleiner als 80 ns;b. statische Schreib-Lese-Speicher (SRAM) mit einer Speicherkapazität von:1. mehr als 1 Mbit pro Paket, oder2. mehr als 256 kbit pro Paket und maximale Zugriffszeit kleiner als 25 ns. |
+| ex 8542 33<br>ex 8543 70 | MMIC-Verstärker und -Geräte |
+| ex 8548 00 | HF- oder EMI-Abschirmung gegen elektromagnetische Interferenzen, geeignet für Luftfahrzeuge |
 
-## B. Kategorie 2 – Antriebs- und Navigationselemente
-
-| HS-Code | Beschreibung |
-|---|---|
-| ex 8411.11 | Turbostrahltriebwerke für Luftfahrzeuge mit einer Schubkraft von nicht mehr als 25 kN |
-| ex 8411.12 | Turbostrahltriebwerke für Luftfahrzeuge mit einer Schubkraft von mehr als 25 kN |
-| ex 8411.21 | Turbopropellertriebwerke für Luftfahrzeuge mit einer Leistung von nicht mehr als 1100 kW |
-| ex 8411.22 | Turbopropellertriebwerke für Luftfahrzeuge mit einer Leistung von mehr als 1100 kW |
-| ex 8411.91 | Speziell konzipierte Teile für Turbostrahltriebwerke oder Turbopropellertriebwerke für Luftfahrzeuge |
-| 8407.10 | Hubkolben- oder Kreiskolbenmotoren mit Funkenzündung (Verbrennungsmotoren) für Luftfahrzeuge |
-| 8409.10 | Teile, erkennbar als ausschliesslich oder hauptsächlich für Kolbenmotoren für Luftfahrzeuge bestimmt |
-| ex 8408.90 | Kolbenmotoren mit Kompressionszündung für Luftfahrzeuge |
-| ex 9014.20 | Trägheitsnavigationssysteme, Trägheitsplattformen (Intertial measurement Unit IMU), Beschleunigungsmesser oder Kreisel |
-| ex 8526.10 | Radar für Luftfahrzeuge ohne Besatzung und speziell konzipierte Bestandteile hierfür |
-| ex 8529.90 | Radar für Luftfahrzeuge ohne Besatzung und speziell konzipierte Bestandteile hierfür |
-| ex 8526.91 | Geräte für Funknavigation für Luftfahrzeuge und speziell konzipierte Bestandteile hierfür |
-| ex 8529.90 | Geräte für Funknavigation für Luftfahrzeuge und speziell konzipierte Bestandteile hierfür |
-| ex 8807.30 | Flugsteuerorgane (FCU) für Luftfahrzeuge ohne Besatzung (UAV) |
-| ex 8807.30 | Fernsteuerungsgeräte für Luftfahrzeuge ohne Besatzung (UAV) |
-
-## C. Kategorie 3 – Elektronische Bauelemente und Systeme
+## C. Kategorie 6 – Sensoren und Laser
 
 | HS-Code | Beschreibung |
 |---|---|
-| ex 8542.31 | Integrierte Schaltungen wie folgt: FPGA (Field Programmable Gate Array, anwenderprogrammierbares Logikgatter), Mikrocontroller, Mikroprozessor, Signalprozessor, Signalanalysator |
-| ex 8542.39 | Integrierte Schaltungen wie folgt: FPGA (Field Programmable Gate Array, anwenderprogrammierbares Logikgatter), Mikrocontroller, Mikroprozessor, Signalprozessor, Signalanalysator |
-| ex 8542.33 | MMIC (monolithisch integrierte Mikrowellenschaltkreise) |
-| ex 8548.00 | HF- oder EMI-Abschirmungen gegen elektromagnetische Interferenzen, geeignet für Luftfahrzeuge |
-| 8525.83 | Nachtsichtgeräte |
-| ex 8525.89 | (Sichtlicht- oder Wärmebild-) Kameras, besonders konzipiert für die Verwendung in Luftfahrzeugen ohne Besatzung |
-| ex 9006.30 | Luftbild-Überwachungskamera |
-| ex 9025.80 | Wärmesensoren für UAV-Kameras |
-| ex 9027.50 | Wärmesensoren für UAV-Kameras |
+| ex 8506 | Primärzellen oder Batterien mit einer Energiedichte, die grösser oder gleich 150 Wh/kg bei 293 K (20 °C) ist |
+| 8525 83 | Nachtsichtkameras |
+| ex 8525 89<br>ex 9006 30 | Kameras, die die Kriterien von Anhang 2 Teil 2 Ziffer 6A003 Buchstabe b Ziffer 4 der Güterkontrollverordnung vom 3. Juni 2016[^43] erfüllen |
+| ex 8529 90<br>ex 8542 39<br>ex 9006 91<br>ex 9013 80<br>ex 9025 80<br>ex 9025 90<br>ex 9026 80<br>ex 9026 90<br>ex 9027 50<br>ex 9032 10 | Wärmesensoren für Kameras |
+| ex 9006 30 | Luftbild-Überwachungskameras |
+| ex 9013 20 <br>ex 9013 80 <br>ex 9013 90 <br>ex 9015 10 <br>ex 9015 80 <br>ex 9015 90 <br>ex 9031 80 <br>ex 9031 90 <br>ex 9033 | Luftgestützte Laser-Entfernungsmesser |
 
-## D. Kategorie 4 – Sonstige Güter
+## D. Kategorie 7 – Luftfahrtelektronik und Navigation
 
-- 1. Ausrüstung für Satellitennavigationssysteme, einschliesslich für den Empfang von GNSS-Signalen geeigneter Antennen
-- 2. luftgestützte Laser-Entfernungsmesser
-- 3. LIDAR (Light Detection and Ranging)-Systeme
-- 4. Technologie, die für die Erprobung, Entwicklung oder Herstellung der vorstehend in der Liste aufgeführten Ausrüstung konzipiert oder speziell angepasst wurde
+| HS-Code | Beschreibung |
+|---|---|
+| ex 8517 61<br>ex 8526 92<br>ex 8537 10<br>ex 8543 70 90<br>ex 8807 30 | Fernsteuerungsgeräte für unbemannte Luftfahrzeuge (UAV) |
+| ex 8517 62<br>ex 8517 69 | Telekommunikationsapparate, -geräte oder -anlagen für Luftfahrzeuge |
+| ex 8517 71<br>ex 8529 10 | Antennen und Antennenreflektoren für Luftfahrzeuge |
+| ex 8517 71<br>ex 8526 10<br>ex 8526 91<br>ex 8526 92<br>ex 8529 10<br>ex 8529 90 | Ausrüstung für Satellitennavigationssysteme, einschliesslich für den Empfang von GNSS-Signalen geeigneter Antennen |
+| ex 8526 10<br>ex 8529 90 | Radargeräte für unbemannte Luftfahrzeuge (UAV) und speziell konzipierte Komponenten hierfür, namentlich folgende Radargeräte: Lichtradar (LIDAR), Funkmessvisier (Airborne Intercept, AI), Zielverfolgungsradar (Target Tracking, TT), Flugabwehrartillerie (Anti-aircraft Artillery, AAA), Zielerfassungsradar (Target Acquisition, TA), luftgestützte Frühwarnung (Airborne Early Warning, AEW) |
+| ex 8526 91<br>ex 8529 90 | Funknavigationsgeräte für Luftfahrzeuge und speziell konzipierte Komponenten hierfür |
+| ex 8537 10<br>ex 8807 30 | Flugsteuerorgane (FCU) für unbemannte Luftfahrzeuge (UAV) |
+| 8543 70 04 | Digitale Flugdatenschreiber |
+| ex 9014 20 | Trägheitsnavigationssysteme, Trägheitsplattformen (IMU), Beschleunigungsmesser oder Kreisel |
+
+## E. Kategorie 9 – Luftfahrt, Raumfahrt und Antriebe
+
+| HS-Code | Beschreibung |
+|---|---|
+| 8407 10 | Hub- und Rotationskolbenverbrennungsmotoren mit Fremdzündung für Luftfahrzeuge |
+| ex 8408 90 | Kolbenverbrennungsmotoren mit Selbstzündung für Luftfahrzeuge |
+| 8409 10 | Teile, erkennbar ausschliesslich oder hauptsächlich für Kolbenverbrennungsmotoren für Luftfahrzeuge bestimmt |
+| ex 8411 11<br>ex 8411 12<br>ex 8411 21<br>ex 8411 22<br>ex 8411 91 | Gasturbinenflugtriebwerke (Turboproptriebwerk, Turbostrahltriebwerk und Mantelstromtriebwerk) für Luftfahrzeuge und speziell konzipierte Komponenten hierfür |
+| ex 8807 30<br>ex 8501 | Servomotoren für unbemannte Luftfahrzeuge (UAV) |
+| ex 8805 10<br>ex 8807 30 | Startsysteme für unbemannte Luftfahrzeuge (UAV) |
+| 8806 91<br>8806 92<br>8806 93<br>8806 94<br>8806 99 | Unbemannte Luftfahrzeuge (UAV), ausgenommen solche für die Beförderung von Fluggästen |
+| ex 8807 30 | Bodendienstgeräte für unbemannte Luftfahrzeuge (UAV) |
+
+## F. Kategorie 10 – Technologie
+
+Technologie, die für die Erprobung, Entwicklung oder Herstellung der vorstehend aufgeführten Ausrüstung konzipiert oder speziell angepasst wurde.
 
 Anhang 2
 
@@ -343,8 +357,8 @@ Anhang 2
 
 ## A. Güter, Technologie und Software
 
-- 1. Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 2004[^43].
-- 2. Güter, Technologie und Software nach Anhang 2 Teil 1 GKV[^44].
+- 1. Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 2004[^44].
+- 2. Güter, Technologie und Software nach Anhang 2 Teil 1 GKV[^45].
 - 3. Güter, Technologie und Software nach Anhang 2 GKV mit den Kontrollregime-Codes Nummern 201‑299.
 
 ## B. Sonstige Güter
@@ -463,7 +477,7 @@ Anhang 3
 
 # Güter, die zur internen Repression verwendet werden können
 
-- 1 Bomben und Granaten, die nicht von Anhang 1 KMV[^45] und nicht von Anhang 3 GKV[^46] erfasst werden.
+- 1 Bomben und Granaten, die nicht von Anhang 1 KMV[^46] und nicht von Anhang 3 GKV[^47] erfasst werden.
 - 2
   Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte Fahrzeuge, wie folgt:
   - 2.1 mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders konstruiert oder geändert für die Bekämpfung von Ausschreitungen und Unruhen;
@@ -566,11 +580,11 @@ Anhang 5
 
 (Art. 7 Abs. 1, 10 Abs. 1 und 2, 11 Bst. b sowie Art. 14 und 14*a*)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^47]
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^48]
 
 **Anmerkung**
 
-1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.[^48]
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.[^49]
 
 2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.
 
@@ -578,19 +592,19 @@ Anhang 6
 
 (Art. 7 Abs. 1, 10 Abs. 1 und 3 sowie 11 Bst. b)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^49]
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^50]
 
 Anhang 6a
 
 (Art. 7 Abs. 1, 10 Abs. 1 und 3 und 11 Bst. b)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^50]
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^51]
 
 Anhang 7
 
 (Art. 7 Abs. 1 und 11 Bst. b)
 
-# Natürliche Personen, gegen die sich <br>die Finanzsanktionen richten[^51]
+# Natürliche Personen, gegen die sich <br>die Finanzsanktionen richten[^52]
 
 [^1]: SR 946.231
 [^2]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
@@ -634,12 +648,13 @@ Anhang 7
 [^40]: Eingefügt durch Ziff. I der V vom 29. Sept. 2023, in Kraft seit 29. Sept. 2023 um 18.00 Uhr (AS 2023 555).
 [^41]: SR 946.202.1
 [^42]: SR 514.511
-[^43]: SR 732.11
-[^44]: SR 946.202.1
-[^45]: SR 514.511
-[^46]: SR 946.202.1. Anhang 3 GKV ist auf folgender Internetseite zu finden: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
-[^47]: Dieser Anhang wird weder in der AS noch in der SR veröffentlicht. Sein Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/435 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^48]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/securitycouncil/fr > 2231 (2015) > 2231 list.
-[^49]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/422 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^50]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/817 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^51]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/177 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^43]: SR 946.202.1
+[^44]: SR 732.11
+[^45]: SR 946.202.1
+[^46]: SR 514.511
+[^47]: SR 946.202.1. Anhang 3 GKV ist auf folgender Internetseite zu finden: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
+[^48]: Dieser Anhang wird weder in der AS noch in der SR veröffentlicht. Sein Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/435 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^49]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/securitycouncil/fr > 2231 (2015) > 2231 list.
+[^50]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/422 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^51]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/616 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^52]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/177 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.

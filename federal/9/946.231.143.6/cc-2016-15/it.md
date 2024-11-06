@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordinanza dell' 11 novembre 2015 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2024-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20240816/it/xml/fedlex-data-admin-ch-eli-cc-2016-15-20240816-it-xml-2.xml"
+version: "2024-11-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20241107/it/xml/fedlex-data-admin-ch-eli-cc-2016-15-20241107-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della<br>Repubblica Islamica dell’Iran
 
-dell’11 novembre 2015 (Stato 16 agosto 2024)
+dell’11 novembre 2015 (Stato 7 novembre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -284,56 +284,70 @@ Allegato 1a
 
 # Beni e tecnologie che rientrano nell’ambito d’applicazione dei divieti di cui all’articolo 2a
 
-## A. Categoria 1 – Veicoli aerei senza equipaggio
+## A. Definizioni
+
+Nel presente allegato s’intende per:
+
+- a. *aeromobile*: veicolo aereo ad ala fissa, ala a geometria variabile, ala rotante, rotore basculante o ala basculante;
+- b. *circuito integrato monolitico a microonde* (MMIC): circuito integrato monolitico che funziona a frequenze d’onda millimetriche o microonde;
+- c. *cella primaria*: cella che non è progettata per essere caricata da un’altra sorgente;
+- d. *sistema di navigazione via satellite*: sistema per calcolare la posizione dei ricevitori sulla base dei segnali ricevuti dai satelliti, compresi i sistemi globali di navigazione via satellite (GNSS) e i sistemi regionali di navigazione via satellite (RNSS);
+- e. *veicolo aereo senza equipaggio* (UAV): aeromobile capace di alzarsi in volo e di eseguire il volo controllato e la navigazione senza presenza umana a bordo.
+
+## B. Categoria 3 — Materiali elettronici
 
 | Codice SA | Designazione |
 |---|---|
-| 8806.91 | Veicoli aerei senza equipaggio, non concepiti per il trasporto di passeggeri, non concepiti unicamente per essere teleguidati, di peso a pieno carico al decollo non eccedente 250 g |
-| 8806.92 | Veicoli aerei senza equipaggio, non concepiti per il trasporto di passeggeri, non concepiti unicamente per essere teleguidati, di peso a pieno carico al decollo eccedente 250 g ma non eccedente 7 kg |
-| 8806.93 | Veicoli aerei senza equipaggio, non concepiti per il trasporto di passeggeri, non concepiti unicamente per essere teleguidati, di peso a pieno carico al decollo eccedente 7 kg ma non eccedente 25 kg |
-| 8806.94 | Veicoli aerei senza equipaggio, non concepiti per il trasporto di passeggeri, non concepiti unicamente per essere teleguidati, di peso a pieno carico al decollo eccedente 25 kg ma non eccedente 150 kg |
-| 8806.99 | Veicoli aerei senza equipaggio, non concepiti per il trasporto di passeggeri, non concepiti unicamente per essere teleguidati, di peso a pieno carico al decollo eccedente 150 kg |
+| 8532 21 | Condensatori al tantalio |
+| 8532 22 | Condensatori elettrolitici all’alluminio |
+| 8532 24 | Condensatori a dielettrico di ceramica, a più strati |
+| 8541 60 | Cristalli piezoelettrici montati |
+| ex 8542 31<br>ex 8542 39 | Circuiti integrati, come segue: rete di porte programmabili dall’utilizzatore (FPGA), microcontrollori, microprocessori, processori di segnale, analizzatori di segnale, convertitori analogico-digitale (ADC), regolatori di tensione, codificatori video e convertitori CC/CC |
+| ex 8542 32 | Memorie a circuiti integrati, come segue:a. memorie di sola lettura cancellabili e programmabili elettricamente (EEPROM) con capacità di memoria:1. superiore a 16 Mbit per package per tipi a memoria flash; o2. superiore a uno dei seguenti limiti per tutti gli altri tipi di EEPROM:– superiore a 1 Mbit per package, o– superiore a 256 kbit per package e con un tempo massimo di accesso inferiore a 80 ns;b. memorie statiche ad accesso casuale (SRAM) con capacità di memoria:1. superiore a 1 Mbit per package; o 2. superiore a 256 kbit per package e con un tempo massimo di accesso inferiore a 25 ns. |
+| ex 8542 33<br>8543 70 02 | Amplificatori e dispositivi MMIC |
+| ex 8548 00 | Filtri RF o filtri per interferenza elettromagnetica (EMI) adatti per aeromobili |
 
-## B. Categoria 2 – Prodotti per la propulsione e la navigazione
-
-| Codice SA | Designazione |
-|---|---|
-| ex 8411.11 | Turboreattori per aeromobili, di spinta non eccedente 25 kN |
-| ex 8411.12 | Turboreattori per aeromobili, di spinta eccedente 25 kN |
-| ex 8411.21 | Turbopropulsori per aeromobili, di potenza non eccedente 1100 kW |
-| ex 8411.22 | Turbopropulsori per aeromobili, di potenza eccedente 1100 kW |
-| ex 8411.91 | Componenti appositamente concepiti per turboreattori o turbopropulsori per aeromobili |
-| 8407.10 | Motori a pistone alternativo o rotativo, con accensione a scintilla (motoria scoppio) per l’aviazione |
-| 8409.10 | Parti riconoscibili come destinate, esclusivamente o principalmente, ai motori a pistone per l’aviazione |
-| ex 8408.90 | Motori a pistone, con accensione per compressione per l’aviazione |
-| ex 9014.20 | Sistemi di navigazione inerziale, unità di misura inerziali (IMU), accelerometri o giroscopi |
-| ex 8526.10 | Radar per veicoli aerei senza equipaggio e loro componenti appositamente concepiti |
-| ex 8529.90 | Radar per veicoli aerei senza equipaggio e loro componenti appositamente concepiti |
-| ex 8526.91 | Apparecchi di radionavigazione per aeromobili e loro componenti appositamente concepiti |
-| ex 8529.90 | Apparecchi di radionavigazione per aeromobili e loro componenti appositamente concepiti |
-| ex 8807.30 | Unità di controllo di volo per veicoli aerei senza equipaggio (UAV) |
-| ex 8807.30 | Unità di controllo a distanza per veicoli aerei senza equipaggio (UAV) |
-
-## C. Categoria 3 – Componenti e dispositivi elettronici
+## C. Categoria 6 — Sensori e laser
 
 | Codice SA | Designazione |
 |---|---|
-| ex 8542.31 | Circuiti integrati, come segue: rete di porte programmabili dall’utilizzatore (FPGA), microcontrollore, microprocessori, processore di segnale, analizzatore di segnale |
-| ex 8542.39 | Circuiti integrati, come segue: rete di porte programmabili dall’utilizzatore (FPGA), microcontrollore, microprocessori, processore di segnale, analizzatore di segnale |
-| ex 8542.33 | Amplificatori MMIC (Microwave Monolithic Integrated Circuit) |
-| ex 8548.00 | Filtri RF o filtri per interferenza elettromagnetica (EMI) adatti per aeromobili |
-| 8525.83 | Apparecchi per visione notturna |
-| ex 8525.89 | Apparecchi da ripresa (visibile o termico) appositamente progettati per veicoli aerei senza equipaggio |
-| ex 9006.30 | Apparecchi da ripresa per rilevazione aerea |
-| ex 9025.80 | Sensori termici per apparecchi da ripresa in veicoli aerei senza equipaggio (UAV) |
-| ex 9027.50 | Sensori termici per apparecchi da ripresa in veicoli aerei senza equipaggio (UAV) |
+| ex 8506 | Celle primarie o batterie aventi una densità di energia di 150 Wh/kg o più alla temperatura di 293 K (20°C) |
+| 8525 83 | Apparecchi da ripresa per la visione notturna |
+| ex 8525 89<br>ex 9006 30 | Apparecchi da ripresa che soddisfano i criteri dell’allegato 2 parte 2 numero 6A003 lettera b numero 4 dell’ordinanza del 3 giugno 2016[^45] sul controllo dei beni a duplice impiego |
+| ex 8529 90<br>ex 8542 39<br>ex 9006 91<br>ex 9013 80<br>ex 9025 80<br>ex 9025 90<br>ex 9026 80<br>ex 9026 90<br>ex 9027 50<br>ex 9032 10 | Sensori termici per apparecchi da ripresa |
+| ex 9006 30 | Apparecchi da ripresa per rilevazione aerea |
+| ex 9013 20 <br>ex 9013 80 <br>ex 9013 90 <br>ex 9015 10<br>ex 9015 80<br>ex 9015 90<br>ex 9031 80 <br>ex 9031 90 <br>ex 9033 | Telemetri laser avionici |
 
-## D. Categoria 4 – Altri prodotti
+## D. Categoria 7 – Materiale avionico e di navigazione
 
-- 1. Attrezzature per sistemi di navigazione satellitare, comprese le antenne adatte alla ricezione di segnali GNSS
-- 2. Telemetro laser avionico
-- 3. Sistemi LIDAR (Light Detection and Ranging)
-- 4. Tecnologie concepite o specificamente adattate per testare, sviluppare o produrre le attrezzature di cui sopra
+| Codice SA | Designazione |
+|---|---|
+| ex 8517 61<br>ex 8526 92<br>ex 8537 10<br>ex 8543 70 90<br>ex 8807 30 | Unità di controllo a distanza per veicoli aerei senza equipaggio (UAV) |
+| ex 8517 62<br>ex 8517 69 | Apparecchiature, dispositivi o macchinari di telecomunicazione per aeromobili |
+| ex 8517 71<br>ex 8529 10 | Antenne e riflettori di antenne per aeromobili |
+| ex 8517 71<br>ex 8526 10<br>ex 8526 91<br>ex 8526 92<br>ex 8529 10<br>ex 8529 90 | Attrezzature del sistema di navigazione via satellite, comprese le antenne adatte alla ricezione di segnali GNSS |
+| ex 8526 10<br>ex 8529 90 | Radar per veicoli aerei senza equipaggio (UAV) e loro componenti appositamente concepiti, fra gli altri i sistemi radar seguenti: a rivelazione e misura della distanza a mezzo della luce (LIDAR), avioportato da intercettazione (AI), di inseguimento del bersaglio (TT), di artiglieria contraerea (AAA), di acquisizione del bersaglio (TA), avioportato di allarme tempestivo (AEW) |
+| ex 8526 91<br>ex 8529 90 | Apparecchi di radionavigazione per aeromobili e loro componenti appositamente concepiti |
+| ex 8537 10<br>ex 8807 30 | Unità di controllo di volo (FCU) per veicoli aerei senza equipaggio (UAV) |
+| 8543 70 04 | Registratori digitali di dati di volo |
+| ex 9014 20 | Sistemi di navigazione inerziale, unità di misura inerziali (IMU), accelerometri o giroscopi |
+
+## E. Categoria 9 – Materiale aerospaziale e propulsione
+
+| Codice SA | Designazione |
+|---|---|
+| 8407 10 | Motori a pistone alternativo o rotativo, con accensione a scintilla (motori a scoppio) per aeromobili |
+| ex 8408 90 | Motori a pistone, con accensione per compressione per aeromobili |
+| 8409 10 | Parti riconoscibili come destinate, esclusivamente o principalmente, ai motori a pistone a combustione interna per aeromobili |
+| ex 8411 11<br>ex 8411 12<br>ex 8411 21<br>ex 8411 22<br>ex 8411 91 | Motori aeronautici a turbina a gas (turboelica, turbogetto e turboventola) per aeromobili, e loro componenti appositamente concepiti |
+| ex 8807 30<br>ex 8501 | Servomotori per veicoli aerei senza equipaggio (UAV) |
+| ex 8805 10<br>ex 8807 30 | Sistemi di lancio per veicoli aerei senza equipaggio (UAV) |
+| 8806 91<br>8806 92<br>8806 93<br>8806 94<br>8806 99 | Veicoli aerei senza equipaggio (UAV) diversi da quelli destinati al trasporto di passeggeri |
+| ex 8807 30 | Apparecchiature e assiemi di supporto a terra per veicoli aerei senza equipaggio (UAV) |
+
+## F. Categoria 10 – Tecnologie
+
+Tecnologie concepite o specificamente adattate per testare, sviluppare o produrre le attrezzature di cui sopra
 
 Allegato 2
 
@@ -343,8 +357,8 @@ Allegato 2
 
 ## A. Beni, tecnologie e software
 
-- 1. Materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 2004[^45] sull’energia nucleare.
-- 2. Beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI<sup>[^46]</sup>.
+- 1. Materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 2004[^46] sull’energia nucleare.
+- 2. Beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI<sup>[^47]</sup>.
 - 3. Beni, tecnologie e software di cui all’allegato 2 OBDI dal numero di controllo delle esportazioni codice 201-299.
 
 ## B. Altri beni
@@ -464,7 +478,7 @@ Allegato 3
 
 # Beni che possono essere utilizzati per la repressione interna
 
-- 1 Bombe e bombe a mano non menzionate nell’allegato 1 OMB[^47] e nell’allegato 3 OBDI[^48].
+- 1 Bombe e bombe a mano non menzionate nell’allegato 1 OMB[^48] e nell’allegato 3 OBDI[^49].
 - 2
   I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la lotta antincendio:
   - 2.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati a fini antisommossa;
@@ -567,11 +581,11 @@ Allegato 5
 
 (art. 7 cpv. 1, 10 cpv. 1 e 2, 11 lett. b, 14 e 14*a*)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie[^49]
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie[^50]
 
 **Nota bene**
 
-1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite[^50].
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite[^51].
 
 2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite.
 
@@ -579,70 +593,71 @@ Allegato 6
 
 (art. 7 cpv. 1, 10 cpv. 1 e 3, 11 lett. b)
 
-# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di ingresso e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^51]
+# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di ingresso e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^52]
 
 Allegato 6a
 
 (art. 7 cpv. 1, 10 cpv. 1 e 3 nonché 11 lett. b)
 
-# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di ingresso e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^52]
+# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di ingresso e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^53]
 
 Allegato 7
 
 (art. 7 cpv. 1 e 11 lett. b)
 
-# Persone fisiche interessate dalle sanzioni finanziarie[^53]
+# Persone fisiche interessate dalle sanzioni finanziarie[^54]
 
 [^1]: RS 946.231
 [^2]: Correzione del 25 ago. 2020 (RU 2020 3607).
-[^3]: Introdotto dal n. I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
+[^3]: Introdotto dalla cifra I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
 [^4]: Il testo del piano d’azione congiunto globale è contenuto nell’allegato A della risoluzione 2231 (2015) del Consiglio di sicurezza delle Nazioni Unite. La risoluzione è consultabile in francese e inglese all’indirizzo www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
-[^5]: Nuovo testo giusta il n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^5]: Nuovo testo giusta la cifra I n. 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
 [^6]: RS 946.202.1
 [^7]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
 [^8]: Le direttive del Gruppo dei fornitori nucleari sono consultabili in francese e in inglese al seguente indirizzo Internet: www.nuclearsuppliersgroup.org > Directives.
-[^9]: Nuovo testo giusta il n. I dell’O del 18 mag. 2016, in vigore dal 18 mag. 2016 (RU 2016 1479).
-[^10]: Introdotto dal n. I dell’O del 18 mag. 2016, in vigore dal 18 mag. 2016 (RU 2016 1479).
-[^11]: Introdotto dal n. I dell’O del 18 mag. 2016, in vigore dal 18 mag. 2016 (RU 2016 1479).
+[^9]: Nuovo testo giusta la cifra I dell’O del 18 mag. 2016, in vigore dal 18 mag. 2016 (RU 2016 1479).
+[^10]: Introdotto dalla cifra I dell’O del 18 mag. 2016, in vigore dal 18 mag. 2016 (RU 2016 1479).
+[^11]: Introdotto dalla cifra I dell’O del 18 mag. 2016, in vigore dal 18 mag. 2016 (RU 2016 1479).
 [^12]: La risoluzione è consultabile in francese e inglese all’indirizzo www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
-[^13]: Nuovo testo giusta il n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
-[^14]: Nuovo testo giusta il n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^13]: Nuovo testo giusta la cifra I n. 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^14]: Nuovo testo giusta la cifra I n. 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
 [^15]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
 [^16]: RS 946.202.1
 [^17]: RS 732.11
 [^18]: RS 946.202.1. Il contenuto dell’all. 2 OBDI è disponibile al seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
 [^19]: Il testo del piano d’azione congiunto globale è contenuto nell’allegato A della risoluzione 2231 (2015) del Consiglio di sicurezza delle Nazioni Unite. La risoluzione è consultabile in francese e inglese all’indirizzo www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
-[^20]: Nuovo testo giusta il n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^20]: Nuovo testo giusta la cifra I n. 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
 [^21]: La risoluzione è consultabile in francese e inglese all’indirizzo www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
-[^22]: Nuovo testo giusta il n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
-[^23]: Nuovo testo giusta il n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
-[^24]: Nuovo testo giusta il n. I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
-[^25]: Nuovo testo giusta il n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
-[^26]: Introdotto dal n. I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
+[^22]: Nuovo testo giusta la cifra I n. 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^23]: Nuovo testo giusta la cifra I n. 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^24]: Nuovo testo giusta la cifra I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
+[^25]: Nuovo testo giusta la cifra I n. 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^26]: Introdotto dalla cifra I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
 [^27]: Il testo del piano d’azione congiunto globale è contenuto nell’allegato A della risoluzione 2231 (2015) del Consiglio di sicurezza delle Nazioni Unite. La risoluzione è consultabile in francese e inglese all’indirizzo www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
-[^28]: Nuovo testo giusta il n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
-[^29]: Introdotto dal n. I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
-[^30]: Introdotto dal n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^28]: Nuovo testo giusta la cifra I n. 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^29]: Introdotto dalla cifra I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
+[^30]: Introdotto dalla cifra I n. 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
 [^31]: N. 8 della correzione del 15 mar. 2024 (RU 2024 107).
-[^32]: Nuovo testo giusta il n. I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
-[^33]: Nuovo testo giusta il n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
-[^34]: Nuovo testo giusta il n. I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
+[^32]: Nuovo testo giusta la cifra I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
+[^33]: Nuovo testo giusta la cifra I n. 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^34]: Nuovo testo giusta la cifra I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
 [^35]: [RU 2011 383; 2012 3869; 2013 255 n. I 1, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
 [^36]: [RU 2007 403; 2008 1821, 4101; 2010 2879, 3569]
 [^37]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^38]: Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^39]: Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^40]: Introdotto dal n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite (RU 2016 671). Nuovo testo giusta il n. I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
-[^41]: [RU 2011 383; 2012 3869; 2013 255 n. I 1, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
-[^42]: Introdotto dal n. I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
+[^38]: Nuovo testo giusta la cifra I n. 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^39]: Nuovo testo giusta la cifra I n. 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^40]: Introdotto dalla cifra I n. 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite (RU 2016 671). Nuovo testo giusta la cifra I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
+[^41]: [RU 2011 383; 2012 3869; 2013 255 cifra I n. 1, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
+[^42]: Introdotto dalla cifra I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
 [^43]: RS 946.202.1
 [^44]: RS 514.511
-[^45]: RS 732.11
-[^46]: RS 946.202.1
-[^47]: RS 514.511
-[^48]: RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
-[^49]: Non pubblicato nella RU. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/435 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^50]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > 2231 (2015) > 2231 list.
-[^51]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/422 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^52]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/817 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando
-[^53]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/177 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^45]: RS 946.202.1
+[^46]: RS 732.11
+[^47]: RS 946.202.1
+[^48]: RS 514.511
+[^49]: RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^50]: Non pubblicato nella RU. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/435 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^51]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > 2231 (2015) > 2231 list.
+[^52]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/422 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^53]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/616 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^54]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/177 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
