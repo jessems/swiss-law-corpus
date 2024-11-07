@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/335"
 title: "Ordinanza del 28 giugno 2023 che istituisce provvedimenti concernenti la Moldova"
 lang: "it"
-version: "2024-05-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/335/20240522/it/xml/fedlex-data-admin-ch-eli-cc-2023-335-20240522-it-xml-2.xml"
+version: "2024-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/335/20241108/it/xml/fedlex-data-admin-ch-eli-cc-2023-335-20241108-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti concernenti la Moldova
 
-del 28 giugno 2023 (Stato 22 maggio 2024)
+del 28 giugno 2023 (Stato 8 novembre 2024)
 
 Il Consiglio federale,
 
@@ -123,4 +123,4 @@ Allegato
 # Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito e imprese e organizzazioni soggette alle sanzioni finanziarie[^2]
 
 [^1]: RS 946.231
-[^2]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/226 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^2]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/619 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.

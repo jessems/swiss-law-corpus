@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/335"
 title: "Ordonnance du 28 juin 2023 instituant des mesures concernant la Moldova"
 lang: "fr"
-version: "2024-05-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/335/20240522/fr/xml/fedlex-data-admin-ch-eli-cc-2023-335-20240522-fr-xml-2.xml"
+version: "2024-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/335/20241108/fr/xml/fedlex-data-admin-ch-eli-cc-2023-335-20241108-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures concernant la Moldova
 
-du 28 juin 2023 (État le 22 mai 2024)
+du 28 juin 2023 (État le 8 novembre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -123,4 +123,4 @@ Annexe
 # Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^2]
 
 [^1]: RS 946.231
-[^2]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/226 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^2]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/619 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.

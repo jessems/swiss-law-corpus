@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/335"
 title: "Verordnung vom 28. Juni 2023 über Massnahmen betreffend Moldau"
 lang: "de"
-version: "2024-05-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/335/20240522/de/xml/fedlex-data-admin-ch-eli-cc-2023-335-20240522-de-xml-2.xml"
+version: "2024-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/335/20241108/de/xml/fedlex-data-admin-ch-eli-cc-2023-335-20241108-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen betreffend Moldau
 
-vom 28. Juni 2023 (Stand am 22. Mai 2024)
+vom 28. Juni 2023 (Stand am 8. November 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -122,7 +122,5 @@ Anhang
 
 # Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^2]
 
-_
-
 [^1]: SR 946.231
-[^2]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/226 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^2]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/619> Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
