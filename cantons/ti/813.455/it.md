@@ -1,431 +1,340 @@
 ---
 jurisdiction: "TI"
 number: "813.455"
-title: "Statuto dell’Ordine dei farmacisti"
+title: "Statuto dell’Ordine dei farmacisti del Cantone Ticino"
 lang: "it"
-version: "2002-03-15"
-source: "https://www.lexfind.ch/tolv/112605/it"
+version: "2024-11-08"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/842"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20858"
-format: "pdf"
+format: "portal-html"
 ---
 
-813.455
 Statuto
-dell’Ordine dei farmacisti
-(del 29 aprile 1974)
 
-1L’Ordine dei farmacisti del Canton Ticino è un’associazione istituita a norma dell’art.
-Art. 11
-12 della Legge sanitaria 18 novembre 1954 (LS).2
-2L’Ordine ha la sua sede al domicilio del presidente.
-3Sono membri dell’Ordine tutti i farmacisti ammessi al libero esercizio della professione nel
-Cantone in base agli art. 17 e 18 LS ed all’art. 4 del Regolamento concernente l’esercizio delle arti
-sanitarie maggiori 31 ottobre 1958 (Regolamento).
-4I farmacisti in possesso di diploma federale ammessi al libero esercizio della professione nel
-Cantone si suddividono nelle seguenti categorie:
-farmacisti titolari proprietari;
-farmacisti titolari dipendenti;
-farmacisti responsabili per tempo limitato (supplenti);
-farmacisti collaboratori;
-farmacisti impiegati in ospedale, nell’industria, nell’amministrazione e nell’insegnamento;
-farmacisti non attivi.
+dell’Ordine dei farmacisti del Cantone Ticino
 
-Art. 23
-Le iscrizioni d’ufficio e le radiazioni, temporanee o definitive, sono effettuate su
-apposito albo a cura del Dipartimento della sanità e della socialità, che provvede anche alla
-relativa pubblicazione nel Foglio ufficiale cantonale.
-1L’autorizzazione all’esercizio della professione nel Cantone sia quale libero esercizio,
-Art. 3
-sia a titolo temporaneo, è rilasciata dall’autorità cantonale secondo la LS e il Regolamento
-concernente l’esercizio delle arti sanitarie maggiori.
-2L’attività nel Cantone dei farmacisti in possesso di autorizzazione all’esercizio temporaneo della
-professione dev’essere conforme allo Statuto ed alle Norme deontologiche dell’Ordine dei
-farmacisti. In caso di mancata osservanza sono applicabili le sanzioni previste all’art. 22.
+del 16 aprile 2024 (stato 8 novembre 2024)
 
-Art. 3a4 1I farmacisti titolari dipendenti sono tenuti a sottoscrivere il contratto di lavoro tipo
-previsto dall’Ordine dei farmacisti del Canton Ticino, allegato ai presenti statuti dei quali costituisce
-parte integrante.
-2I contratti di lavoro attualmente in vigore tra i farmacisti titolari dipendenti e i proprietari di
-farmacia (persone fisiche e persone giuridiche) dovranno essere sostituiti al più presto con il
-contratto di lavoro tipo.
-3Il contratto, sottoscritto da ambo le parti, sarà sottoposto per visione dal farmacista titolare
-dipendente alle autorità di vigilanza e all’Ordine dei farmacisti del Canton Ticino prima dell’inizio
-dell’attività. In caso di nuova apertura, in occasione della visita preliminare.
-4In caso di mancata osservanza degli obblighi di cui ai capoversi 1, 2 e 3 sono applicabili le
-sanzioni previste all’art. 21.
-Art. 4
-Gli organi dell’Ordine dei farmacisti sono:
-a) l’Assemblea generale;
-b) il Consiglio direttivo;
-c) i Revisori;
-d) le Commissioni.
-Assemblea generale (Assemblea)
-Art. 5
+# TITOLO I Generalità
 
-Le assemblee generali sono ordinarie o straordinarie.
+###### Art. 1 Base legale
 
-Art. 6
-L’assemblea ordinaria ha luogo ogni anno nel corso del secondo trimestre. È di sua
-competenza procedere:
-Art. modificato dall’Assemblea generale ordinaria del 22.5.1987 e approvato dal CdS con ris. gov. n.
-5411 del 15.9.1987 - BU 1987, 264.
-2 Ora L sulla promozione della salute del 18.4.1989.
-3 Art. modificato dal DE 12.3.2002; in vigore dal 15.3.2002 - BU 2002, 76.
-4 Art. introdotto dall’Assemblea generale ordinaria del 22.5.1987 e approvato dal CdS con ris. gov. n.
-5411 del 15.9.1987 - BU 1987, 264.
-1
+L’Ordine dei farmacisti del Cantone Ticino (OFCT) è una corporazione di diritto pubblico istituita a norma dell’articolo 30 capoverso 2 lettera c della legge sulla promozione della salute e del coordinamento sanitario del 18 aprile 1989 (LSan) e dell’articolo 59 del Codice civile svizzero.
 
-1
+###### Art. 2 Durata e sede dell’OFCT
 
-813.455
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
+<sup>1</sup> L’OFCT è costituito per durata indeterminata.
 
-all’esame ed all’approvazione del rapporto del Consiglio direttivo, del resoconto finanziario
-chiuso il 31 dicembre precedente e del rapporto dei revisori;
-alla nomina del Consiglio direttivo e del presidente;
-alla nomina dei revisori;
-a stabilire l’ammontare della tassa annua di cui all’art. 18;
-alle decisioni relative ai contributi straordinari;
-alla ratifica delle retribuzioni ed onorari di cui all’art. 19;
-alla revisione dello Statuto e/o delle Norme deontologiche;
-alla decisione in merito ad ogni altra questione figurante all’ordine del giorno;
-all’adesione come membro alla SSF.
+<sup>2</sup> L’OFCT ha la propria sede a Lugano.
 
-1La convocazione dell’assemblea ordinaria verrà fatta mediante raccomandata a tutti gli
-Art. 7
-iscritti all’Ordine e con avviso pubblicato nel Giornale Svizzero di Farmacia, almeno due settimane
-prima della data dell’assemblea, con l’indicazione dell’elenco delle trattande, del giorno, dell’ora e
-del luogo della riunione.
-2Eventuali proposte circa l’ordine del giorno vanno indirizzate al Consiglio direttivo entro il 28
-febbraio.
-3Le assemblee straordinarie saranno convocate dal Consiglio direttivo ogni qualvolta lo crederà
-opportuno o a richiesta di almeno 1/5 dei membri dell’Ordine, inviata al presidente con indicazione
-delle trattande che dovranno essere esaminate. Le assemblee straordinarie saranno convocate
-con almeno 10 giorni d’anticipo con le modalità indicate al capoverso 1.
-4La convocazione alle assemblee, sia ordinarie, sia straordinarie, è diramata anche ai farmacisti in
-possesso di autorizzazione all’esercizio temporaneo della professione, agli assistenti (studenti di
-farmacia che hanno superato l’esame di assistente). Essi possono partecipare senza diritto di
-voto.
-5Gli studenti di farmacia possono assistere ai lavori assembleari in qualità di osservatori.
-1Nelle assemblee, sia ordinarie, sia straordinarie, non potranno essere prese decisioni
-Art. 8
-che sulle trattande iscritte all’ordine del giorno. Eventuali altre proposte formeranno oggetto di
-studio per il Consiglio direttivo. Discussione e decisione in merito avverranno in un’assemblea
-successiva, la cui data di convocazione sarà fissata dal Consiglio direttivo.
-2Il diritto di intervento di un membro su un determinato oggetto è limitato a due volte.
-3Per revocare una decisione già presa dall’assemblea occorre la maggioranza dei 2/3 dei votanti.
-1Le assemblee sono aperte e dirette dal presidente, dal vicepresidente o, in loro
-Art. 9
-assenza, da un altro membro del Consiglio direttivo.
-2L’ufficio di presidenza viene completato da due scrutatori ed un segretario del giorno, che
-provvederà a redigere il verbale dei lavori assembleari. Essi saranno designati dal presidente.
-3Per la validità delle assemblee occorre che siano rappresentati almeno 1/5 degli inscritti all’albo.
-4Con delega scritta, un membro dell’Ordine può incaricare un altro membro di rappresentarlo
-all’assemblea. Le deleghe vanno esibite al Consiglio direttivo prima dell’inizio dei lavori
-assembleari. È ammessa una sola delega per portatore.
-5Se il quorum non venisse raggiunto, trenta minuti dopo l’ora fissata nella convocazione
-l’assemblea avrà luogo qualunque sia il numero dei presenti.
-1L’assemblea delibera a maggioranza dei voti, per alzata di mano. A parità di voti
-Art. 10
-decide il presidente o chi ne fa le veci.
-2Per le nomine, al primo scrutinio è richiesta la maggioranza assoluta, al secondo scrutinio è
-sufficiente quella relativa.
-3Per le modifiche da apportare allo Statuto e per la revoca del mandato di uno o più membri del
-Consiglio direttivo occorre la maggioranza dei 2/3 dei votanti.
-4In ogni caso si procederà al voto segreto, qualora almeno uno degli aventi diritto ne faccia
-esplicita richiesta.
+# TITOLO II Scopi e compiti
 
-Art. 11
-I verbali delle assemblee, firmati dal presidente e dal Segretario, saranno conservati in
-archivio unitamente all’elenco dei presenti.
-1Il Consiglio direttivo è composto di un presidente, un vice presidente, un segretario e
-Art. 12
-due membri. La ripartizione delle cariche di vice-presidente e segretario è di competenza del
-Consiglio direttivo stesso.
-2Il Consiglio direttivo sta in carica tre anni ed i suoi membri sono rieleggibili.
-3Il Consiglio direttivo è convocato dal presidente, o da chi ne fa le veci ogni qualvolta lo ritiene
-opportuno, oppure su istanza di almeno tre dei suoi membri.
+###### Art. 3 Scopi
 
-Art. 13
-2
+<sup>1</sup> L’OFCT collabora in particolare con lo Stato, alla promozione ed alla salvaguardia della salute della popolazione come all’esecuzione dei compiti assegnatigli dalla legislazione sanitaria o che gli vengono delegati.
 
-1Il Consiglio direttivo:
+<sup>2</sup> L’OFCT tutela e rappresenta gli interessi professionali, morali, economici e sociali dei suoi membri nell’esercizio della professione nel Cantone Ticino, promuovendo l’adozione di condizioni quadro adeguate all’esercizio della professione.
 
-813.455
--
+<sup>3</sup> L’OFCT può aderire ad altre organizzazioni attive nel settore in cui opera, e meglio con organizzazioni della Confederazione, dei Cantoni come pure con istituti internazionali che gli sono professionalmente e culturalmente contigui*.*
 
-prende le iniziative ed i provvedimenti che riterrà opportuni nell’interesse di un’efficace
-promozione e difesa della professione;
-rappresenta l’Ordine nelle competenze espressamente affidategli dalla vigente legislazione
-sanitaria e collabora con le Autorità per tutte le questioni attinenti la vigilanza e l’esercizio
-della professione;
-rappresenta l’Ordine nei confronti delle organizzazioni professionali a livello nazionale, in
-particolare della Società Svizzera di Farmacia;
-rappresenta l’Ordine nei confronti delle Casse Malati ed altri enti assicurativi, con speciale
-riguardo ai compiti di contenzioso, riservate le competenze dei poteri pubblici e del Consiglio
-di disciplina;
-esamina preliminarmente le questioni che possono sorgere per ragioni professionali tra uno o
-più farmacisti e altri farmacisti, medici, clienti ed ogni altra persona fisica o giuridica, riservate
-le competenze degli organi citati al capoverso precedente;
-sorveglia l’applicazione dello Statuto dell’Ordine delle Norme deontologiche;
-preavvisa in merito alle convenzioni stipulate tra farmacisti e ospedali, cliniche o altri enti
-consimili relative alla fornitura di medicamenti ed alle prestazioni ad essa connesse, esclusi i
-contratti inerenti l’attività dei farmacisti dipendenti da ospedali di interesse pubblico o dallo
-Stato;
-amministra il patrimonio dell’Ordine e provvede ad una confacente utilizzazione dei contributi
-straordinari;
-elabora le proposte di revisione dello Statuto o delle Norme deontologiche;
-propone le retribuzioni e gli onorari di cui all’art. 19;
-prepara il rapporto annuale ed il resoconto finanziario, elabora proprie proposte per
-l’assemblea e preavvisa in merito a quelle sottopostegli;
-designa fra i suoi membri il secondo rappresentante dell’Ordine in seno al Consiglio di
-disciplina, e ev. supplente.
-2Le sedute del Consiglio direttivo non sono valide se non vi interviene la maggioranza dei suoi
-membri. Di tali sedute sarà tenuto protocollo firmato dal presidente e dal segretario e da
-conservarsi in archivio.
-3I membri del Consiglio direttivo che, senza valida giustificazione, mancano tre volte
-consecutivamente alle sedute, saranno considerati dimissionari.
-Art. 14
-Ai membri del Consiglio direttivo deve essere data e garantita la possibilità di svolgere
-regolarmente la propria attività. È fatto obbligo ad ogni membro dell’Ordine di appoggiare gli organi
-direttivi nell’esercizio delle loro funzioni.
-1Il segretario è responsabile del disbrigo delle incombenze amministrative dell’Ordine.
-Art. 15
-In tale mansione e limitatamente ai compiti meramente burocratici può essere coadiuvato da un
-segretariato adeguatamente retribuito.
-2Il segretario è responsabile della cassa e dei beni dell’Ordine. L’incasso della tassa annua e dei
-contributi straordinari, i pagamenti per conto dell’Ordine e la tenuta della relativa contabilità
-possono essere affidati a terzi.
-3Soltanto il presidente e il segretario sono abilitati ad emettere mandati di pagamento per conto
-dell’Ordine.
-4Il segretario detiene l’archivio dell’Ordine e ne è responsabile.
-5Il segretario è a disposizione di ogni membro, come pure di ogni altro farmacista, assistente o
-studente di farmacia, per informazioni e consulenza su questioni professionali.
+###### Art. 4 Compiti specifici
 
-Revisori
-1I due revisori stanno in carica un anno e sono rieleggibili.
-Art. 16
-2Essi devono controllare la gestione del patrimonio dell’Ordine e redigere un rapporto in merito da
-presentarsi all’assemblea generale ordinaria. Ai revisori dev’essere garantito il libero accesso a
-tutti gli elementi contabili utili all’esercizio del loro mandato.
-3I revisori preavvisano in merito alle proposte del Consiglio direttivo relative alle retribuzioni ed agli
-onorari di cui all’art. 19.
+L’OFCT in particolare:
 
-Commissioni
-1Il Consiglio direttivo, di propria iniziativa o su proposta dell’assemblea, può istituire
-Art. 17
-Commissioni incaricate dello studio di problemi particolari.
-2I componenti delle Commissioni saranno scelti fra i farmacisti specialmente competenti in
-materia. Ogni Commissione dovrà includere almeno un membro del Consiglio direttivo.
-3Le commissioni rappresentano l’Ordine nei confronti di terzi limitatamente alla materia di loro
-spettanza. Sono riservate le competenze del Consiglio direttivo.
+- a) favorisce rapporti di collegialità fra i suoi membri;
+- b) promuove il mantenimento del rapporto di fiducia fra i suoi membri e la loro utenza e clientela, informandole nell’ambito delle sue competenze professionali;
+- c) si propone quale interlocutore nei rapporti con le autorità, le istituzioni pubbliche e private del settore sanitario come nei riguardi della popolazione;
+- d) esprime all’indirizzo del Legislatore il proprio avviso prima dell’adozione di modifiche di norme di legge o di esecuzione riguardanti il settore sanitario come di importanti provvedimenti di portata generale;
+- e) vigila sul rispetto delle norme deontologiche approvate dal Consiglio direttivo;
+- f) promuove e/o sviluppa ogni altra utile iniziativa, in osservanza alle leggi come ai suoi statuti, a tutela dei propri interessi come di quelli della popolazione, della prevenzione come della promozione della salute.
 
-3
+# TITOLO III Membri
 
-813.455
-Contributi e retribuzioni
-1I membri dell’Ordine che esercitano regolarmente la professione (in officina, in
-Art. 18
-ospedale, nell’amministrazione e nell’industria) sono tenuti al pagamento di una tassa annua.
-L’ammontare della stessa verrà stabilito anno per anno dall’assemblea generale ordinaria.
-2I membri dell’Ordine che non esercitano regolarmente pagheranno metà tassa se la loro attività si
-sarà svolta per meno di 6 mesi. Chi avesse esercitato meno di 2 mesi sarà esentato dal
-pagamento della tassa.
-3L’Assemblea può imporre dei contributi straordinari scaglionati su diversi anni. Essa ne fisserà il
-periodo, modalità di riscossione e l’importo. Il tasso del contributo straordinario non potrà essere
-superiore a quello fissato dalla Società Svizzera di Farmacia. È data facoltà al Consiglio direttivo di
-adattarlo alle necessità finanziarie anche durante l’anno sociale.
-4La tassa annua dev’essere pagata entro la fine del mese successivo a quello dell’emissione, i
-contributi straordinari secondo le modalità stabilite con decisione assembleare.
-5In caso di mancato pagamento della tassa annua e/o dei contributi straordinari entro i termini
-fissati sarà inviata una sollecitatoria. L’ulteriore inadempienza comporta la procedura esecutiva.
-Restano riservate le sanzioni previste all’art. 21.
-1I membri del Consiglio direttivo, i revisori ed i componenti delle commissioni hanno
-Art. 19
-diritto al rimborso delle spese effettive sopportate nell’esercizio delle loro funzioni.
-2Per il disbrigo di pratiche di ordinaria amministrazione è riconosciuta una retribuzione
-proporzionata al lavoro svolto.
-3Per prestazioni particolarmente impegnative quali ricerche, studi, redazione di rapporti e relazioni
-eseguite per incarico del Consiglio direttivo viene corrisposto un onorario adeguato.
-4Retribuzioni ed onorari vengono stabiliti dal Consiglio direttivo e sottoposti alla ratifica
-dell’assemblea ordinaria col preavviso dei revisori.
+###### Art. 5 Adesioni
 
-Circoli locali e regionali
-1I farmacisti di una determinata località (o regione) possono decidere di costituire un
-Art. 20
-Circolo dei farmacisti a carattere locale (rispettivamente regionale). Se la decisione è presa da
-almeno i 2/3 degli interessati, l’adesione a tale circolo diventa obbligatoria per tutti i farmacisti del
-comprensorio.
-2Ogni Circolo dev’essere dotato di uno statuto e di organi propri. Lo statuto va sottoposto
-all’approvazione del Consiglio direttivo dell’Ordine.
-3I Circoli devono assicurare il collegamento tra il Consiglio direttivo dell’Ordine ed i farmacisti della
-zona interessata. Essi sono competenti per quanto riguarda le norme relative all’esercizio della
-professione aventi carattere prettamente locale, quali le disposizioni inerenti al servizio notturno e
-festivo, all’obbligo di chiusura infrasettimanale, ai turni annuali di chiusura per vacanze e simili.
+<sup>1</sup> Sono membri dell’OFCT tutti i farmacisti in possesso di diploma federale o di diploma equipollente riconosciuto dall’Ufficio federale della sanità pubblica.
 
-Sanzioni
-1Quando un farmacista non si conforma allo Statuto dell’Ordine e/o alle norme
-Art. 21
-deontologiche e alle decisioni e direttive emanate dagli organi dello stesso è competenza del
-Consiglio direttivo comminare l’ammonimento.
-2In caso grave o di recidiva, ai membri dell’Ordine potrà essere comminata la multa fino a fr. 500.-; eventualmente sarà deciso il loro deferimento al Consiglio di disciplina. Per i farmacisti in
-possesso di autorizzazione all’esercizio temporaneo della professione sarà invece chiesta la
-revoca dell’autorizzazione.
-3Sono riservate le norme legali in vigore concernenti il Consiglio di disciplina.
+<sup>2</sup> I membri dell’OFCT si suddividono nelle categorie seguenti:
 
-Disposizioni finali
-Art. 22
-Per quanto non previsto dal presente Statuto fanno stato le disposizioni del Codice
-Civile (CCS), del Codice delle Obbligazioni (CO), della LS e del Regolamento concernente
-l’esercizio delle arti sanitarie maggiori.
-Art. 23
-Il presente Statuto è stato approvato dall’assemblea generale straordinaria del 29 aprile
-1974 ed entra in vigore5 immediatamente riservata l’approvazione del Consiglio di Stato6 . Esso
-abroga lo Statuto del 16 giugno 1957 e le relative modifiche intervenute successivamente. Il
-presente Statuto è stato modificato dall’assemblea generale straordinaria del 27 novembre 1981 e
-5
-6
+- a) farmacisti autorizzati all’esercizio dell’attività sotto la propria responsabilità professionale, e meglio:
+- responsabili sanitari, e
+- collaboratori con libero esercizio;
+- b) farmacisti autorizzati all’esercizio dell’attività sotto la responsabilità professionale di terzi, e meglio:
+- in formazione (pratica per il conseguimento per il titolo di specialità);
+- collaboratori senza libero esercizio;
+- c) farmacisti impiegati negli ospedali, in cliniche, nell’industria, nell’amministrazione od altro, e
+- d) farmacisti non attivi.
 
-4
+###### Art. 6 Iscrizioni all’Albo
 
-Entrata in vigore: 9.7.1985 - BU 1985, 288.
-Approvazione del CdS con ris. gov. n. 3639 del 2.7.1985.
+L’esercizio delle attività dei membri dell’OFCT, nell’ambito dell’esercizio della LSan, soggiace a regime autorizzativo da parte del Consiglio di Stato del Cantone Ticino (Ufficio di sanità), e meglio alle condizioni poste dal diritto cogente.
 
-813.455
-dall’assemblea generale ordinaria del 4 giugno 1982, con approvazione del Consiglio di Stato del
-2 luglio 19857 .
-Contratto di lavoro tipo per farmacista titolare dipendente,
-costituente parte integrante dello Statuto dell’Ordine dei farmacisti8
-ai sensi dell’art. 13 delle norme deontologiche della Società Svizzera di Farmacia.
-Preambolo
-Il presente contratto viene concluso tra
-il signor X (generalità, ecc.), rispettivamente la Z S.A., società anonima con sede a ............., quale
-proprietario, rispettivamente proprietaria, della farmacia .............. sita a .............., in via............
-da una parte
-e il signor Y (generalità, ecc.), quale farmacista titolare dipendente (gerente)
-dall’altra parte
-Art. 1
-Il signor X, rispettivamente la Z S.A., assume il signor Y - che accetta l’incarico - quale farmacista
-titolare della propria farmacia, sita a .........
-Con la firma del presente contratto le parti dichiarano espressamente di aver preso conoscenza
-delle condizioni e degli obblighi qui di seguito previsti e di accettarli integralmente.
-Art. 2
-Diritti e obblighi delle parti
-2.1 Il signor Y assume totalmente la direzione tecnica, scientifica ed effettiva della farmacia con
-piena responsabilità sul piano professionale.
-2.2 Dal canto suo il signor X, rispettivamente la Z S.A., accorderà al signor Y tutta la libertà
-decisionale e di azione necessaria ad espletare le sue mansioni, nel rispetto delle norme
-deontologiche dell’Ordine dei farmacisti del Canton Ticino e della Società Svizzera di
-Farmacia ed in conformità con la vigente Legge sanitaria, con il vigente Regolamento
-concernente l’esercizio delle arti sanitarie maggiori e con le norme cantonali, intercantonali e
-federali in materia.
-2.3 In particolare il signor X, rispettivamente la Z S.A., si asterrà sempre dall’imporre al signor Y
-un comportamento suscettibile di danneggiare la salute pubblica e contrario ai principi
-contenuti nelle norme deontologiche dell’Ordine dei farmacisti del Canton Ticino e della
-Società Svizzera di Farmacia.
-2.4 Il signor X, rispettivamente la Z S.A., si impegna a consultare il signor Y ogni volta che si
-presenteranno problemi di carattere finanziario o commerciale attinenti al campo riservato a
-quest’ultimo, quali ad esempio l’assunzione nonché la gestione del personale e la pubblicità.
-2.5 Conformemente all’art. 39 cpv. 1 della Legge sanitaria, il signor Y si impegna a gestire
-personalmente e regolarmente la farmacia di cui è titolare.
-2.6 Il signor X, rispettivamente la Z S.A., ed il signor Y dichiarano espressamente di aver preso
-congiuntamente atto dell’art. 47 cpv. 2 del Regolamento concernente l’esercizio delle arti
-sanitarie maggiori secondo cui durante le ore di servizio deve essere presente continuamente
-un farmacista con libero esercizio o almeno un assistente farmacista in possesso del libero
-esercizio.
-2.7 Parimenti, il signor X, rispettivamente la Z S.A., ed il signor Y dichiarano espressamente di
-aver preso atto dell’art. 50 cpv. 1 e cpv. 2 del Regolamento concernente l’esercizio delle arti
-sanitarie maggiori, a tenore del quale per la supplenza del titolare di una farmacia - in
-concreto quindi per la supplenza di Y - da parte di un assistente farmacista in caso di malattia,
-di servizio militare, di aggiornamento o di breve assenza, deve essere chiesta
-preventivamente l’autorizzazione al dipartimento delle Opere sociali9 . Se la supplenza
-avviene ad opera di un farmacista in possesso del libero esercizio, la stessa deve essere
-notificata al dipartimento delle Opere sociali10 entro tre giorni.
+###### Art. 7 Obblighi dei farmacisti responsabili sanitari
 
-Cpv. modificato dall’ Assemblea generale ordinaria del 22.5.1987 e approvato dal CdS con ris. gov. n.
-5411 del 15.9.1987 - BU 1987, 264.
-8 Approvato dal CdS con ris. gov. n. 5411 del 15.9.1987.
-9 Denominazione modificata in “Dipartimento della sanità e della socialità” DE del 12.3.2002 in vigore dal
-15.3.2002 - BU 2002, 76.
-10 Denominazione modificata in “Dipartimento della sanità e della socialità” DE del 12.3.2002 in vigore
-dal 15.3.2002 - BU 2002, 76.
-7
+<sup>1</sup> I farmacisti responsabili sanitari sono tenuti a sottoscrivere il contratto di lavoro tipo previsto dall’OFCT, annesso allo Statuto e che ne costituisce parte integrante.
 
-5
+<sup>2</sup> Ogni contratto di lavoro tipo – dopo essere stato perfezionato dai contraenti – viene sottoposto dal farmacista responsabile sanitario alle Autorità cantonali di vigilanza come all’OFCT. Nel caso di nuova apertura di farmacia tale verifica viene esperita in occasione della visita preliminare.
 
-813.455
-2.8 Il signor X, rispettivamente la Z S.A., ed il signor Y dichiarano da ultimo espressamente di
-aver preso atto dell’art. 5 delle norme deontologiche della Società Svizzera di Farmacia, a
-tenore del quale il farmacista deve astenersi dal compiere qualsiasi atto suscettibile di favorire
-persone o organizzazioni che perseguono fini contrari agli interessi morali o economici della
-professione.
-Art. 3
-Lavoro
-In considerazione del suo dovere di sorveglianza continua della farmacia, il signor Y si obbliga nei
-confronti del signor X, rispettivamente nei confronti della Z S.A., a svolgere un’attività con
-presenza a tempo pieno.
-Art. 4
-Salario
-Le parti contraenti pattuiscono che il signor X, rispettivamente la Z S.A., verserà al signor Y uno
-stipendio mensile di fr. ........., ritenuto che detto stipendio non potrà essere, in nessun caso,
-inferiore a fr. 5000.- al mese. È prevista inoltre la corresponsione della tredicesima mensilità.
-Lo stipendio verrà versato dal signor X, rispettivamente dalla Z S.A., prima della fine del mese per
-il quale lo stesso è dovuto.
-L’importo minimo di cui sopra è stato fissato - in misura leggermente inferiore - in base allo
-stipendio medio del farmacista svizzero così come risulta dall’indagine svolta dall’Ufficio federale
-dell’industria, delle arti e mestieri e del lavoro (UFIAML) nel 1985.
-Il salario verrà adeguato annualmente all’indice del costo della vita.
-Il Consiglio direttivo ha la facoltà, alla fine di ogni anno, di adeguare lo stipendio minimo di cui
-sopra all’indice del costo della vita e alle condizioni di mercato.
-Art. 5
-Il signor Y è membro dell’Ordine dei farmacisti del Canton Ticino e si conforma alle disposizioni e
-alle raccomandazioni della Società Svizzera di Farmacia.
-La farmacia deve inoltre sottostare alle disposizioni e decisioni emanate dal Circolo al quale essa
-appartiene.
-Art. 6
-Per tutto quanto non contemplato nel presente contratto fanno stato gli art. 319 e segg. del Codice
-delle obbligazioni.
-Art. 7
-Disposizioni particolari volute dalle parti
-...............................................................................................................................
-...............................................................................................................................
-Art. 8
-Il presente contratto, sottoscritto dalle parti, sarà sottoposto per visione dal farmacista titolare
-dipendente alle autorità di vigilanza e all’Ordine dei farmacisti del Canton Ticino prima dell’inizio
-dell’attività.
-In caso di nuova apertura, in occasione della visita preliminare.
-Luogo e data:
-......................................................
-Il datore di lavoro,
-proprietario della farmacia
-............................................
-(signor X)
+<sup>3</sup> L’eventuale violazione degli obblighi che precedono è sanzionabile a norma di quanto disciplinato dagli articoli 28 e seguenti.
 
-Il farmacista titolare
-dipendente (gerente)
-...............................................
-(signor Y)
+###### Art. 8 Membri ordinari
 
-rispettivamente:
-La datrice di lavoro,
-proprietaria della farmacia Z S.A.
-............................................
-(signor AB, ossia la persona in grado di
-vincolare la società con la sua firma)
+<sup>1</sup> Sono membri ordinari dell’OFCT i farmacisti titolati a norma dell’articolo 6 che svolgono od hanno svolto la professione nel Cantone Ticino.
 
-Pubblicato nel BU 1985, 288.
+<sup>2</sup> I membri ordinari hanno tutti i diritti e gli obblighi che spettano ed incombono loro secondo lo Statuto.
 
-6
+###### Art. 9 Membri straordinari
 
-Il farmacista titolare
-dipendente (gerente)
-...............................................
-(signor Y)
+<sup>1</sup> Possono essere membri straordinari dell’OFCT, a loro richiesta, i farmacisti, già membri ordinari, che hanno rinunciato definitivamente all’esercizio della professione nel Cantone Ticino per anzianità o per altri motivi.
+
+<sup>2</sup> I membri straordinari sono destinatari di tutte le comunicazioni sociali. Essi partecipano alle assemblee senza diritto di voto, senza essere eleggibili quali organi e non sono tenuti al pagamento della quota sociale.
+
+###### Art. 10 Membri onorari
+
+<sup>1</sup> L’Assemblea generale può nominare quali membri onorari professionisti che si sono distinti nel campo della farmacia e della salute pubblica o che hanno acquisito particolari meriti.
+
+<sup>2</sup> I membri onorari sono destinatari di tutte le comunicazioni sociali. Essi possono partecipare alle assemblee con diritto di voto, sono eleggibili e non sono tenuti al pagamento della quota sociale.
+
+# TITOLO IV Organizzazione
+
+###### Art. 11 Organi
+
+Gli organi dell’OFCT sono:
+
+- a) l’Assemblea generale (AG);
+- b) il Consiglio direttivo (CD);
+- c) l’Ufficio di revisione (UR), e
+- d) le Commissioni.
+
+## A. L’Assemblea generale
+
+###### Art. 12 Principi
+
+<sup>1</sup> L’Assemblea generale è l’organo supremo dell’OFCT.
+
+<sup>2</sup> L’Assemblea ordinaria ha luogo ogni anno nel corso del secondo trimestre.
+
+<sup>3</sup> L’ Assemblea è un’occasione di incontro, di discussione, di confronto e di informazione alla quale hanno diritto di partecipare tutti i membri dell’OFCT.
+
+<sup>4</sup> L’Assemblea detiene ed esercita tutte le competenze che la legge e lo Statuto le conferiscono.
+
+In ispecie l’Assemblea è competente per:
+
+- a) l’adozione come per la modifica dello Statuto;
+- b) la nomina del Consiglio direttivo, del suo Presidente, come dell’Ufficio di revisione;
+- c) l’esame e l’approvazione del rapporto del Consiglio direttivo, del resoconto finanziario rassegnato al 31 dicembre dell’esercizio precedente, così come del rapporto dei Revisori;
+- d) l’adesione quale membro collettivo dell’OFCT a pharmaSuisse – Società svizzera dei farmacisti e per la nomina dei delegati e supplenti di sua competenza presso di questa;
+- e) la fissazione dell’ammontare della tassa annua (art. 23 segg.) dei membri;
+- f) le decisioni afferenti agli eventuali contributi straordinari dovuti, rispettivamente alle retribuzioni, agli onorari ed alle indennità di spettanza dei componenti del Consiglio direttivo come dei componenti delle Commissioni;
+- g) la nomina di membri onorari;
+- h) ogni altra questione all’ordine del giorno.
+
+###### Art. 13 Convocazione
+
+<sup>1</sup> L’Assemblea ordinaria è convocata per iscritto o per posta elettronica previa osservanza del termine di almeno due settimane precedenti alla sua tenuta.
+
+<sup>2</sup> La convocazione include l’ordine del giorno, e meglio l’indicazione dei temi trattandi.
+
+<sup>3</sup> L’Assemblea straordinaria viene convocata dal Consiglio direttivo su sua stessa iniziativa oppure a richiesta di almeno 1/5 dei membri dell’OFCT con la preventiva indicazione da parte dei richiedenti delle richieste trattande.
+
+La convocazione di Assemblea straordinaria deve pervenire ai membri previa osservanza di un termine di dieci giorni almeno.
+
+###### Art. 14 Funzionamento dell’Assemblea generale
+
+<sup>1</sup> L’ Assemblea (ordinaria e straordinaria) convocata in osservanza dello Statuto è valida a condizione che sia presente almeno 1/5 dei membri OFCT. Se tale quorum, all’inizio dell’Assemblea, non fosse raggiunto, decorsi almeno quindici minuti dall’ora della sua convocazione, si potrà validamente procedere, senza alcun riguardo per il numero dei membri presenti.
+
+<sup>2</sup> L’Assemblea si tiene sotto la direzione del Presidente o, in assenza di questi, dal vice-presi­dente o, in assenza dell’uno come dell’altro, di altro membro del Consiglio direttivo.
+
+<sup>3</sup> L’Ufficio di presidenza, in sede assembleare, è completato su designazione del direttore dell’Assemblea, da due scrutatori come da un segretario del giorno, tenuto questi nel protocollarne i lavori.
+
+<sup>4</sup> Ogni membro ha diritto di intervenire su ogni argomento all’ordine del giorno. Tale diritto è limitato a due interventi per tema.
+
+<sup>5</sup> L’Assemblea delibera a maggioranza dei voti, per alzata di mano. A parità di voti espressi, il voto del Presidente o di chi ne fa le veci è dirimente. Lo scrutinio segreto è ammissibile a richiesta di almeno 1/10 dei presenti.
+
+<sup>6</sup> La revoca di decisione già emanata dall’Assemblea esige la maggioranza dei 2/3 dei votanti, al pari di ogni delibera afferente alla modifica come all’approvazione dello Statuto OFCT e la revoca del mandato di uno o più membri del CD.
+
+<sup>7</sup> Per le nomine degli organi, al primo scrutinio, è richiesta la maggioranza assoluta, mentre che al secondo scrutinio è bastante la maggioranza relativa.
+
+<sup>8</sup> Ogni membro può delegarne altro che lo rappresenti in sede assembleare. Sono ammesse al massimo due deleghe per portatore. Le deleghe vanno esibite al Consiglio direttivo prima dell’inizio dell’Assemblea.
+
+<sup>9</sup> L’Assemblea ordinaria e straordinaria può validamente deliberare solo sulle trattande indicate nell’ordine del giorno. Eventuali oggetti e temi non indicati nella convocazione costituiranno oggetto di attenzione da parte del Consiglio direttivo che ne porrà la trattazione assembleare in occasione di successiva adunanza.
+
+<sup>10</sup> Il Consiglio direttivo provvede alla tenuta di verbale, firmato dal Presidente dell’assemblea e dal segretario del giorno.
+
+<sup>11</sup> La partecipazione all’Assemblea è riservata ai membri dell’OFCT. Il Consiglio direttivo può autorizzare terzi ad assistervi.
+
+## B. Il Consiglio direttivo (CD)
+
+###### Art. 15 Composizione
+
+Il Consiglio direttivo è composto:
+
+- a) dal presidente,
+- b) dal vice-presidente,
+- c) dal segretario, e
+- d) da due altri membri.
+
+La ripartizione delle cariche di vice-presidente e segretario è di competenza del CD.
+
+###### Art. 16 Durata della carica
+
+La durata della carica è di tre anni ed i suoi membri sono rieleggibili.
+
+###### Art. 17 Competenze
+
+<sup>1</sup> Il CD è l’organo esecutivo dell’OFCT.
+
+<sup>2</sup> Sono di competenza del CD tutti gli oggetti che la legge e lo Statuto non attribuiscono o delegano ad altri organi.
+
+<sup>3</sup> Il CD detiene segnatamente le seguenti competenze:
+
+- a) cura gli interessi dell’OFCT come dei suoi membri;
+- b) promuove le iniziative come i provvedimenti imposti dalle circostanze o ritenuti idonei per un’efficace promozione, immagine e difesa della professione come dell’OFCT;
+- c) esegue ed implementa le decisioni dell’Assemblea generale;
+- d) rappresenta l’OFCT negli ambiti attribuitigli dalla legislazione sanitaria e collabora con le autorità in tutte le incombenze attinenti alla vigilanza come all’esercizio della professione;
+- e) rappresenta l’OFCT nei confronti delle organizzazioni professionali a livello nazionale, in particolare anche se non solo con pharmaSuisse – Società svizzera dei farmacisti;
+- f) rappresenta l’OFCT nei confronti delle istituzioni pubbliche, delle casse malati ed altri enti assicurativi, nessun altro escluso;
+- g) esamina in via preliminare le questioni professionali che dovessero insorgere tra uno o più farmacisti con medici, clienti come con ogni altro terzo;
+- h) sorveglia l’osservanza dello Statuto come delle Norme deontologiche;
+- i) amministra il patrimonio dell’OFCT, facendo oculato impiego dei contributi dei membri;
+- j) elabora le proposte di revisione dello Statuto come delle Norme deontologiche;
+- k) propone le retribuzioni e gli onorari disciplinati dagli articoli 23 e seguenti;
+- l) allestisce il rapporto annuale ed il resoconto finanziario, elabora proprie proposte all’indirizzo dell’Assemblea e preavvisa a quelle sottopostegli;
+- m) designa fra i suoi membri il rappresentante ed il sostituto dell’OFCT presso la Commissione di vigilanza sanitaria (ex art. 24 LSan);
+- n) nomina i suoi consulenti.
+
+###### Art. 18 Funzionamento e competenze
+
+<sup>1</sup> Il CD è convocato dal presidente ogni qualvolta che la conduzione dell’OFCT lo richieda, rispettivamente a richiesta congiunta della maggioranza dei suoi membri.
+
+<sup>2</sup> L’avviso di convocazione, unitamente all’elenco delle trattande, deve pervenire ai membri del CD almeno cinque giorni prima della sua seduta.
+
+<sup>3</sup> Le sedute del CD sono valide solo se almeno la maggioranza dei suoi membri è presente.
+
+<sup>4</sup> Le decisioni vengono prese a maggioranza semplice dei presenti. In caso di parità il voto del presidente è dirimente.
+
+<sup>5</sup> I membri del CD che, senza valida giustificazione, mancano tre volte consecutivamente alle sedute, sono presunti essere dimissionari.
+
+<sup>6</sup> Ogni seduta del CD è protocollata con firma del Presidente e del verbalista.
+
+<sup>7</sup> Il segretario del CD – a disposizione dei membri del CD - è per altro responsabile:
+
+- a) del disbrigo delle incombenze amministrative dell’OFCT, senza escludere che questi possa essere coadiuvato da un/una segretario/a congruamente retribuito/a;
+- b) della cassa e dei beni dell’OFCT, senza escludere che l’incasso della tassa annua, dei contributi straordinari, dei pagamenti per conto dell’OFCT come la tenuta della contabilità possano essere affidati a terzi;
+- c) della tenuta dell’archivio dell’OFCT.
+
+## C. L’Ufficio di revisione
+
+###### Art. 19 Composizione
+
+<sup>1</sup> L’Ufficio di revisione è composto da due persone, non necessariamente membri dell’OFCT.
+
+<sup>2</sup> L’Ufficio di revisione può essere costituito anche da persone giuridiche.
+
+###### Art. 20 Nomina e durata della carica
+
+<sup>1</sup> L’Ufficio di revisione è nominato dall’Assemblea.
+
+<sup>2</sup> L’Ufficio di revisione resta in carica un anno ed i suoi membri sono rieleggibili.
+
+###### Art. 21 Competenze e poteri
+
+<sup>1</sup> L’Ufficio controlla la gestione del patrimonio dell’OFCT e redige annualmente un rapporto da presentarsi in Assemblea ordinaria in osservanza ai principi contabili e commerciali generalmente riconosciuti.
+
+<sup>2</sup> All’Ufficio è garantito l’accesso a tutti i libri contabili, nulla escluso, necessari all’esercizio delle proprie incombenze statutarie.
+
+<sup>3</sup> L’Ufficio preavvisa le proposte del CD in ordine alla retribuzione, agli onorari come alle indennità di cui agli articoli 25 e seguenti.
+
+## D. Commissioni
+
+###### Art. 22 Nomina, composizione e rappresentanza
+
+<sup>1</sup> Il CD, di propria iniziativa come su proposta dell’Assemblea, può istituire Commissioni.
+
+<sup>2</sup> I componenti delle Commissioni sono designati fra i membri specialmente competenti in materia.
+
+<sup>3</sup> Ogni Commissione deve far capo ad un membro del CD.
+
+<sup>4</sup> Le Commissioni rappresentano l’OFCT nei confronti di terzi limitatamente alla materia di loro attribuzione, fatte salve le competenze del CD.
+
+# TITOLO V Quote sociali, contributi straordinari e retribuzioni
+
+###### Art. 23 Quota sociale
+
+<sup>1</sup> I membri dell’OFCT che esercitano regolarmente la professione sono tenuti al pagamento della quota sociale. L’ ammontare di tale tassa è stabilito annualmente dall’Assem­blea generale ordinaria.
+
+<sup>2</sup> I membri dell’OFCT che non esercitano regolarmente la professione possono richiedere di pagare metà della tassa annuale se la loro attività è inferiore al 50%.
+
+<sup>3</sup> I membri straordinari e i membri onorari non sono tenuti al pagamento della quota sociale.
+
+<sup>4</sup> La tassa annuale deve essere onorata entro la fine del mese successivo a quello della sua richiesta di pagamento.
+
+<sup>5</sup> Il mancato pagamento della tassa annuale entro i termini statutari giustificherà sollecitatoria all’indirizzo del membro inadempiente da parte del CD; eventuale persistita inadempienza legittimerà l’OFCT all’avvio di procedura esecutiva.
+
+###### Art. 24 Contributi straordinari
+
+<sup>1</sup> L’ Assemblea generale può imporre dei contributi straordinari, fatta salva la facoltà del CD di definirli durante l’anno sociale in funzione delle necessità finanziarie, facoltà quest’ultima che, se esercitata, deve essere oggetto di successiva ratifica assembleare.
+
+<sup>2</sup> Il contributo straordinario deve essere onorato dai membri secondo le modalità stabilite dall’Assemblea generale; in caso di inadempienza vale quanto disciplinato dall’articolo 23 capoverso 5.
+
+###### Art. 25 Retribuzioni e rimborsi
+
+<sup>1</sup> I membri del CD, dell’Ufficio di revisione come i componenti delle Commissioni, per l’adempimento delle loro funzioni, hanno diritto al rimborso delle spese effettive.
+
+<sup>2</sup> Per il disbrigo delle pratiche di amministrazione ordinaria, ai membri costituenti gli organi è riconosciuta una retribuzione proporzionata al lavoro da loro svolto.
+
+<sup>3</sup> Per prestazioni particolarmente impegnative quali l’esperimento di ricerche, la redazione di rapporti e relazioni eseguite su incarico del CD, essi hanno diritto alla corresponsione di adeguato onorario.
+
+<sup>4</sup> L’ammontare delle retribuzioni e degli onorari è stabilito dal CD con successiva ratifica dell’Assemblea generale e previo avviso dell’Ufficio di revisione.
+
+# TITOLO VI Circoli regionali e loro competenze
+
+###### Art. 26 Composizione
+
+<sup>1</sup> I membri attivi in una determinata regione del Cantone costituiscono un Circolo dei farmacisti a carattere regionale.
+
+<sup>2</sup> Ogni Circolo si dota di uno Statuto e di organi propri, col rilievo che lo Statuto del Circolo, prima della sua entrata in vigore e ad ogni modifica, deve essere approvato dall’OFCT.
+
+<sup>3</sup> I Circoli sono tenuti ad assicurare il collegamento fra i membri della regione interessata con il CD dell’OFCT.
+
+###### Art. 27 Competenze
+
+I Circoli detengono ogni competenza relativa all’esercizio dell’attività professionale avente carattere prettamente locale quali, ad esempio, le disposizioni inerenti al servizio notturno e festivo (picchetto).
+
+# TITOLO VII Osservanza dello Statuto, delle norme deontologiche e diritto disciplinare
+
+###### Art. 28 Principio
+
+I membri dell’OFCT sono tenuti all’osservanza dello Statuto, delle decisioni e direttive emanate dagli organi come delle cogenti norme deontologiche.
+
+###### Art. 29 Violazione del principio e sanzionabilità disciplinare, recidiva
+
+<sup>1</sup> Fatte salve le norme e le disposizioni di legge, l’eventuale violazione delle consegne di cui all’articolo 28, legittima il CD alla pronuncia di ammonimento.
+
+<sup>2</sup> In casi gravi o di recidiva, ai membri inadempienti può essere comminata la multa fino a 500 franchi senza escludere, se del caso, il loro deferimento alla Commissione di vigilanza sanitaria.
+
+# TITOLO VIII Disposizioni finali
+
+###### Art. 30
+
+Per quanto non previsto dal presente Statuto fanno stato le disposizioni del Codice civile svizzero, del Codice delle obbligazioni, della LSan e del regolamento concernente l’esercizio delle professioni sanitarie con formazione accademica, null’altro escluso.
+
+###### Art. 31
+
+Il presente Statuto è stato approvato dall’Assemblea straordinaria del 16 aprile 2024 ed entra in vigore immediatamente, riservata la sua preliminare approvazione da parte del Consiglio di Stato[^1] ai sensi dell’articolo 22 capoverso 1 lettera e LSan. Esso abroga e sostituisce lo Statuto previgente del 29 aprile 1974 come le relative modifiche che fossero successivamente intervenute.
+
+Per l’Ordine dei Farmacisti del Cantone Ticino (OFCT)
+
+Il Presidente: Peter Burkard
+
+Il Segretario: Saverio Della Torre
+
+Pubblicato nel BU **2024**, 278.
+
+Allegato
+
+**Contratto di gerenza**
+
+(vedi BU **2024**, 286)
+
+[^1]: Statuto approvato dal Consiglio di Stato con risoluzione governativa n. 4205 del 28 agosto 2024.
