@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 15 octobre 2016"
 lang: "fr"
-version: "2024-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20240320/fr/xml/fedlex-data-admin-ch-eli-cc-2018-820-20240320-fr-xml-3.xml"
+version: "2024-11-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20241111/fr/xml/fedlex-data-admin-ch-eli-cc-2018-820-20241111-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Instrument de ratification déposé par la Suisse le 7 novembre 2018
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> janvier 2019
 
-(État le 20 mars 2024)
+(État le 11 novembre 2024)
 
 Texte original
 
@@ -319,7 +319,7 @@ Toute Partie peut, à tout moment avant l’entrée en vigueur du présent Amend
 
 (Suivent les signatures)
 
-Champ d’application le 20 mars 2024
+Champ d’application le 11 novembre 2024
 
 | États parties | Ratification <br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -333,6 +333,7 @@ Champ d’application le 20 mars 2024
 | Australie | 27 octobre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Autriche | 27 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Bahamas | 30 mai | 2023 | 28 août | 2023 |
+| Bahreïn | 1<sup>er</sup> juillet | 2024 | 29 septembre | 2024 |
 | Bangladesh | 8 juin | 2020 | 6 septembre | 2020 |
 | Barbade | 19 avril | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Bélarus | 3 novembre | 2022 | 1<sup>er</sup> février | 2023 |
@@ -368,6 +369,7 @@ Champ d’application le 20 mars 2024
 | Djibouti | 8 mars | 2024 | 6 juin | 2024 |
 | Égypte | 22 août | 2023 | 20 novembre | 2023 |
 | El Salvador | 13 septembre | 2021 | 12 décembre | 2021 |
+| Émirats arabes unis | 19 avril | 2024 | 18 juillet | 2024 |
 | équateur | 22 janvier | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Érythrée | 7 février | 2023 | 8 mai | 2023 |
 | Espagne | 9 juin | 2023 | 7 septembre | 2023 |
@@ -401,6 +403,7 @@ Champ d’application le 20 mars 2024
 | Kenya | 22 septembre | 2023 | 21 décembre | 2023 |
 | Kirghizistan | 8 septembre | 2020 | 7 décembre | 2020 |
 | Kiribati | 26 octobre | 2018 | 1<sup>er</sup> janvier | 2019 |
+| Koweït | 4 novembre | 2024 | 2 février | 2025 |
 | Laos | 16 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Lesotho | 7 octobre | 2019 | 5 janvier | 2020 |
 | Lettonie | 17 août | 2018 | 1<sup>er</sup> janvier | 2019 |
@@ -431,6 +434,7 @@ Champ d’application le 20 mars 2024
 | Nouvelle-Zélande <sup>b</sup> | 3 octobre | 2019 | 1<sup>er</sup> janvier | 2020 |
 | Îles Cook | 22 août | 2019 | 20 novembre | 2019 |
 | Nioué | 24 avril | 2018 | 1<sup>er</sup> janvier | 2019 |
+| Oman | 8 novembre | 2024 | 6 février | 2025 |
 | Ouganda | 21 juin | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Palaos | 29 août | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Panama | 28 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
@@ -469,6 +473,7 @@ Champ d’application le 20 mars 2024
 | Tadjikistan | 29 juin | 2022 | 27 septembre | 2022 |
 | Tanzanie | 25 mars | 2022 | 23 juin | 2022 |
 | Tchad | 26 mars | 2019 | 24 juin | 2019 |
+| Thaïlande | 3 avril | 2024 | 2 juillet | 2024 |
 | Togo | 8 mars | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Tonga | 17 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Trinité-et-Tobago | 17 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
