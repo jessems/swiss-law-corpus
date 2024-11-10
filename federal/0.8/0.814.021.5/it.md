@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 15 ottobre 2016"
 lang: "it"
-version: "2024-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20240320/it/xml/fedlex-data-admin-ch-eli-cc-2018-820-20240320-it-xml-3.xml"
+version: "2024-11-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20241111/it/xml/fedlex-data-admin-ch-eli-cc-2018-820-20241111-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Emendamento al Protocollo di Montreal<br>sulle sostanze che impoveriscono lo str
 
 Adottato dalla 28<sup>a</sup> riunione delle Parti a Kigali il 15 ottobre 2016<br>Ratificato con strumento depositato dalla Svizzera il 7 novembre 2018<br>Entrato in vigore per la Svizzera il 1° gennaio 2019
 
-(Stato 20 marzo 2024)
+(Stato 11 novembre 2024)
 
 Traduzione
 
@@ -316,7 +316,7 @@ Ogni Parte può, in qualsiasi momento prima che il presente emendamento entri in
 
 (Seguono le firme)
 
-Campo d’applicazione il 20 marzo 2024
+Campo d’applicazione il 11 novembre 2024
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -330,6 +330,7 @@ Campo d’applicazione il 20 marzo 2024
 | Bangladesh | 8 giugno | 2020 | 6 settembre | 2020 |
 | Barbados | 19 aprile | 2018 | 1° gennaio | 2019 |
 | Bahamas | 30 maggio | 2023 | 28 agosto | 2023 |
+| Bahrein | 1° luglio | 2024 | 29 settembre | 2024 |
 | Belgio | 4 giugno | 2018 | 1° gennaio | 2019 |
 | Belize | 3 ottobre | 2023 | 1° gennaio | 2024 |
 | Benin | 19 marzo | 2018 | 1° gennaio | 2019 |
@@ -365,6 +366,7 @@ Campo d’applicazione il 20 marzo 2024
 | Ecuador | 22 gennaio | 2018 | 1° gennaio | 2019 |
 | Egitto | 22 agosto | 2023 | 20 novembre | 2023 |
 | El Salvador | 13 settembre | 2021 | 12 dicembre | 2021 |
+| Emirati Arabi Uniti | 19 aprile | 2024 | 18 luglio | 2024 |
 | Eritrea | 7 febbraio | 2023 | 8 maggio | 2023 |
 | Estonia | 27 settembre | 2018 | 1° gennaio | 2019 |
 | Eswatini | 24 novembre | 2020 | 22 febbraio | 2021 |
@@ -397,6 +399,7 @@ Campo d’applicazione il 20 marzo 2024
 | Kenya | 22 settembre | 2023 | 21 dicembre | 2023 |
 | Kirghizistan | 8 settembre | 2020 | 7 dicembre | 2020 |
 | Kiribati | 26 ottobre | 2018 | 1° gennaio | 2019 |
+| Kuwait | 4 novembre | 2024 | 2 febbraio | 2025 |
 | Laos | 16 novembre | 2017 | 1° gennaio | 2019 |
 | Lesotho | 7 ottobre | 2019 | 5 gennaio | 2020 |
 | Lettonia | 17 agosto | 2018 | 1° gennaio | 2019 |
@@ -427,6 +430,7 @@ Campo d’applicazione il 20 marzo 2024
 | Nuova Zelanda <sup>b</sup> | 3 ottobre | 2019 | 1° gennaio | 2020 |
 | Cook, Isole | 22 agosto | 2019 | 20 novembre | 2019 |
 | Niue | 24 aprile | 2018 | 1° gennaio | 2019 |
+| Oman | 8 novembre | 2024 | 6 febbraio | 2025 |
 | Paesi Bassi | 8 febbraio | 2018 | 1° gennaio | 2019 |
 | Palau | 29 agosto | 2017 | 1° gennaio | 2019 |
 | Panama | 28 settembre | 2018 | 1° gennaio | 2019 |
@@ -463,6 +467,7 @@ Campo d’applicazione il 20 marzo 2024
 | Svezia | 17 novembre | 2017 | 1° gennaio | 2019 |
 | Svizzera | 7 novembre | 2018 | 1° gennaio | 2019 |
 | Tagikistan | 29 giugno | 2022 | 27 settembre | 2022 |
+| Thailandia | 3 aprile | 2024 | 2 luglio | 2024 |
 | Tanzania | 25 marzo | 2022 | 23 giugno | 2022 |
 | Togo | 8 marzo | 2018 | 1° gennaio | 2019 |
 | Tonga | 17 settembre | 2018 | 1° gennaio | 2019 |

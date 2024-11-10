@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 15. Oktober 2016"
 lang: "de"
-version: "2024-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20240320/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20240320-de-xml-3.xml"
+version: "2024-11-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20241111/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20241111-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 7. November 2018
 
 In Kraft getreten für die Schweiz am 1. Januar 2019
 
-(Stand am 20. März 2024)
+(Stand am 11. November 2024)
 
 Übersetzung
 
@@ -158,7 +158,7 @@ Die Änderung in Artikel 5 Absatz 5 betrifft nicht die deutsche Übersetzung. Na
   - ii) 2032 bis 2036: 90 Prozent,
   - iii) 2037 bis 2041: 80 Prozent,
   - iv) 2042 bis 2046: 70 Prozent,
-  - iv) 2047 und danach: 15 Prozent;
+  - v) 2047 und danach: 15 Prozent;
 - c) Zur Berechnung ihres Basisverbrauchs nach Artikel 2J ist jede in Absatz 1 bezeichnete Vertragspartei berechtigt, den Durchschnittswert des berechneten Umfangs ihres Verbrauchs der geregelten Stoffe der Anlage F für die Jahre 2020, 2021 und 2022 zuzüglich 65 Prozent ihres Basisverbrauchs der geregelten Stoffe der Gruppe I der Anlage C gemäss Absatz 8<sup>ter</sup> zu verwenden;
 - d) Ungeachtet des Buchstabens c können die Vertragsparteien beschliessen, dass eine in Absatz 1 bezeichnete Vertragspartei zur Berechnung ihres Basisverbrauchs nach Artikel 2J berechtigt ist, den Durchschnittswert des berechneten Umfangs ihres Verbrauchs der geregelten Stoffe der Anlage F für die Jahre 2024, 2025 und 2026 zuzüglich 65 Prozent ihres Basisverbrauchs der geregelten Stoffe der Gruppe I der Anlage C gemäss Absatz 8<sup>ter</sup> zu verwenden;
 - e) Zur Berechnung ihrer Basisproduktion nach Artikel 2J ist jede in Absatz 1 bezeichnete Vertragspartei, welche die geregelten Stoffe in Anlage F herstellt, berechtigt, den Durchschnittswert des berechneten Umfangs ihrer Produktion der geregelten Stoffe der Anlage F für die Jahre 2020, 2021 und 2022 zuzüglich 65 Prozent ihrer Basisproduktion der geregelten Stoffe der Gruppe I der Anlage C gemäss Absatz 8<sup>ter</sup> zu verwenden;
@@ -318,7 +318,7 @@ Jede Vertragspartei kann jederzeit vor Inkrafttreten dieser Änderung für sie e
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 20. März 2024
+Geltungsbereich am 11. November 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten <br> |  |
 |---|---|---|---|---|
@@ -331,6 +331,7 @@ Geltungsbereich am 20. März 2024
 | Äthiopien | 5. Juli | 2019 | 3. Oktober | 2019 |
 | Australien | 27. Oktober | 2017 | 1. Januar | 2019 |
 | Bahamas | 30. Mai | 2023 | 28. August | 2023 |
+| Bahrain | 1. Juli | 2024 | 29. September | 2024 |
 | Bangladesch | 8. Juni | 2020 | 6. September | 2020 |
 | Barbados | 19. April | 2018 | 1. Januar | 2019 |
 | Belarus | 3. November | 2022 | 1. Februar | 2023 |
@@ -395,6 +396,7 @@ Geltungsbereich am 20. März 2024
 | Korea (Süd-) | 19. Januar | 2023 | 19. April | 2023 |
 | Kroatien | 6. Dezember | 2018 | 1. Januar | 2019 |
 | Kuba | 20. Juni | 2019 | 18. September | 2019 |
+| Kuwait | 4. November | 2024 | 2. Februar | 2025 |
 | Laos | 16. November | 2017 | 1. Januar | 2019 |
 | Lesotho | 7. Oktober | 2019 | 5. Januar | 2020 |
 | Lettland | 17. August | 2018 | 1. Januar | 2019 |
@@ -427,6 +429,7 @@ Geltungsbereich am 20. März 2024
 | Nigeria | 20. Dezember | 2018 | 1. Januar | 2019 |
 | Nordmazedonien | 12. März | 2020 | 10. Juni | 2020 |
 | Norwegen | 6. September | 2017 | 1. Januar | 2019 |
+| Oman | 8. November | 2024 | 6. Februar | 2025 |
 | Österreich | 27. September | 2018 | 1. Januar | 2019 |
 | Palau | 29. August | 2017 | 1. Januar | 2019 |
 | Panama | 28. September | 2018 | 1. Januar | 2019 |
@@ -462,6 +465,7 @@ Geltungsbereich am 20. März 2024
 | Syrien | 5. April | 2021 | 4. Juli | 2021 |
 | Tadschikistan | 29. Juni | 2022 | 27. September | 2022 |
 | Tansania | 25. März | 2022 | 23. Juni | 2022 |
+| Thailand | 3. April | 2024 | 2. Juli | 2024 |
 | Togo | 8. März | 2018 | 1. Januar | 2019 |
 | Tonga | 17. September | 2018 | 1. Januar | 2019 |
 | Trinidad und Tobago | 17. November | 2017 | 1. Januar | 2019 |
@@ -476,6 +480,7 @@ Geltungsbereich am 20. März 2024
 | Uruguay | 12. September | 2018 | 1. Januar | 2019 |
 | Vanuatu | 20. April | 2018 | 1. Januar | 2019 |
 | Venezuela | 5. Dezember | 2022 | 5. März | 2023 |
+| Vereinigte Arabische Emirate | 19. April | 2024 | 18. Juli | 2024 |
 | Vereinigtes Königreich | 14. November | 2017 | 1. Januar | 2019 |
 | Gibraltar | 18. Oktober | 2019 | 18. Oktober | 2019 |
 | Insel Man | 25. Februar | 2021 | 25. Februar | 2021 |
