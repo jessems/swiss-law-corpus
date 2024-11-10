@@ -4,8 +4,8 @@ sr: "143.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/96"
 title: "Ordonnance du DFJP du 16 février 2010 sur les documents d'identité des ressortissants suisses"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-96-20230701-fr-xml-4.xml"
+version: "2024-11-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20241111/fr/xml/fedlex-data-admin-ch-eli-cc-2010-96-20241111-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DFJP<br>sur les documents d’identité des ressortissants suisses
 
-du 16 février 2010 (État le 1<sup>er</sup> juillet 2023)
+du 16 février 2010 (État le 11 novembre 2024)
 
 Le Département fédéral de justice et police (DFJP),
 
@@ -98,7 +98,7 @@ L’orthographe du lieu d’origine est conforme à la liste officielle des comm
 
 <sup>1</sup> La rubrique compléments officiels n’existe que dans le passeport et comprend 380 caractères au plus, espaces inclus.
 
-<sup>2</sup> Sur demande du requérant, des compléments officiels peuvent être inscrits dans l’une des langues nationales ou dans une autre langue, si cela peut faciliter les déplacements du requérant. Seuls les caractères prévus dans le tableau des caractères figurant en annexe sont autorisés.
+<sup>2</sup> Sur demande du requérant, des compléments officiels peuvent être inscrits dans l’une des langues nationales ou dans une autre langue, si cela peut faciliter les déplacements du requérant.[^13]
 
 <sup>3</sup> Les restrictions au champ d’application du passeport doivent figurer comme compléments officiels.
 
@@ -114,9 +114,9 @@ L’orthographe du lieu d’origine est conforme à la liste officielle des comm
 
 ###### Art. 12 Photographie
 
-<sup>1</sup> L’autorité d’établissement peut accepter que le requérant apporte une photographie numérique. Si le requérant souhaite recourir à cette possibilité, il doit le faire savoir lorsqu’il demande l’établissement d’un document d’identité. Dans ce cas, l’autorité d’établissement lui envoie par courriel un lien via lequel la photographie numérique peut être téléchargée dans le système de documents d’identité.[^13]
+<sup>1</sup> L’autorité d’établissement peut accepter que le requérant apporte une photographie numérique. Si le requérant souhaite recourir à cette possibilité, il doit le faire savoir lorsqu’il demande l’établissement d’un document d’identité. Dans ce cas, l’autorité d’établissement lui envoie par courriel un lien via lequel la photographie numérique peut être téléchargée dans le système de documents d’identité.[^14]
 
-<sup>2</sup> La photographie doit comporter les caractéristiques suivantes: image couleur (8 bits par pixel) en format JPEG, avec une compression de haute qualité (taille du fichier: env. 700 kB) de format baseline (standard). Elle ne peut pas être retouchée.[^14]
+<sup>2</sup> La photographie doit comporter les caractéristiques suivantes: image couleur (8 bits par pixel) en format JPEG, avec une compression de haute qualité (taille du fichier: env. 700 kB) de format baseline (standard). Elle ne peut pas être retouchée.[^15]
 
 <sup>3</sup> À l’exception des exigences relatives au format, les prescriptions prévues par le tableau des photos-types selon l’art. 13 doivent être respectées.
 
@@ -126,7 +126,7 @@ Le format doit répondre aux exigences suivantes:
 
 - a. les dimensions de la photographie doivent être les suivantes: 1980 × 1440 pixels (hauteur × largeur);
 - b. l’espace entre les yeux (entre les deux pupilles) doit représenter entre 15 et 20 % de la largeur de la photographie;
-- c.[^15] Les yeux doivent figurer dans une zone se situant entre 50 et 60 % de la hauteur de la photographie à compter du bord inférieur de celle-ci.
+- c.[^16] Les yeux doivent figurer dans une zone se situant entre 50 et 60 % de la hauteur de la photographie à compter du bord inférieur de celle-ci.
 
 <sup>5</sup> La photographie apportée par le requérant est vérifiée à l’aide d’une photographie prise sur place et est adaptée dans le système. Il n’existe aucun droit à l’utilisation de cette photographie si elle ne répond pas à toutes les exigences requises.
 
@@ -134,7 +134,7 @@ Le format doit répondre aux exigences suivantes:
 
 ###### Art. 13 Tableau des photos-types
 
-Conformément à l’art. 5 de la loi du 18 juin 2004 sur les publications officielles[^16], le tableau des photos-types n’est pas publié dans le Recueil officiel du droit fédéral. Il est accessible sous forme électronique[^17] et peut être consulté gratuitement auprès des autorités d’établissement.
+Conformément à l’art. 5 de la loi du 18 juin 2004 sur les publications officielles[^17], le tableau des photos-types n’est pas publié dans le Recueil officiel du droit fédéral. Il est accessible sous forme électronique[^18] et peut être consulté gratuitement auprès des autorités d’établissement.
 
 ###### Art. 14 Empreintes digitales
 
@@ -146,7 +146,7 @@ Lorsqu’il est impossible de prendre les empreintes digitales d’une main, il 
 
 <sup>2</sup> L’âge du requérant au moment où il se présente en personne pour déposer sa demande est déterminante pour le calcul de la durée de validité. La limitation de la durée de validité au sens des art. 5, al. 3, et 13, al. 4, OLDI est réservée.
 
-###### Art. 16[^18] Numéro du document d’identité
+###### Art. 16[^19] Numéro du document d’identité
 
 Le centre chargé de produire les documents d’identité attribue un numéro différent à chaque document d’identité. Le numéro des passeports est, de surcroît, généré au hasard.
 
@@ -166,7 +166,7 @@ Le centre chargé de produire les documents d’identité attribue un numéro di
 
 <sup>2</sup> Si la mère ou le père n’a pas de nom ou de prénom, s’il y a des incertitudes quant à leur nom ou prénom ou si soit le nom, soit le prénom, soit les deux, sont inconnus, trois astérisques (***) sont inscrits dans le champ correspondant.
 
-###### Art. 19[^19] Tutelle ou curatelle de portée générale
+###### Art. 19[^20] Tutelle ou curatelle de portée générale
 
 Si le requérant est sous tutelle ou sous curatelle de portée générale, les données suivantes sont également saisies:
 
@@ -184,7 +184,7 @@ Les documents suivants notamment peuvent être requis lors de la demande et sais
 - – un document de l’office d’état civil
 - – une preuve du représentant légal;
 - – la décision concernant l’octroi de l’autorité parentale;
-- – les motifs des compléments officiels conformément aux art. 2, al. 4, de la loi du 22 juin 2001 sur les documents d’identité (LDI)[^20] et 14, al. 5, OLDI;
+- – les motifs des compléments officiels conformément aux art. 2, al. 4, de la loi du 22 juin 2001 sur les documents d’identité (LDI)[^21] et 14, al. 5, OLDI;
 - – les documents d’identité échus ou valables qui doivent être mis hors d’usage;
 - – les motifs à l’origine de la remise d’un passeport en échange, conformément à l’art. 20 OLDI;
 - – les documents établis en relation avec la perte des documents d’identité selon l’art. 25.
@@ -193,15 +193,15 @@ Les documents suivants notamment peuvent être requis lors de la demande et sais
 
 ###### Art. 21 Inscriptions dans ISA des personnes pour lesquelles aucun document d’identité n’a encore été établi conformément à la LDI
 
-Lorsqu’il y a traitement de données conformément aux art. 13 LDI[^21] et 29 OLDI, les noms, prénoms, date de naissance, lieu de naissance, lieu d’origine et sexe sont saisis dans ISA, ainsi que les noms des parents.
+Lorsqu’il y a traitement de données conformément aux art. 13 LDI[^22] et 29 OLDI, les noms, prénoms, date de naissance, lieu de naissance, lieu d’origine et sexe sont saisis dans ISA, ainsi que les noms des parents.
 
 # Chapitre 3 Demande, établissement et perte
 
 ## Section 1 Procédure de demande et d’établissement
 
-###### Art. 22 Tableau des caractères
+###### Art. 22[^23] Caractères
 
-Pour la saisie des données de la demande, seuls les caractères prévus dans le tableau des caractères figurant en annexe sont admis.
+Les données sont saisies selon le jeu de caractères ISO 8859-1 + Latin Extended-A[^24].
 
 ###### Art. 23 Autorisation du représentant légal
 
@@ -285,15 +285,15 @@ Si une personne dépose à plusieurs reprises des demandes de passeport provisoi
 
 <sup>2</sup> Le champ d’application se limite au retour direct en Suisse. Le laissez-passer doit être rédigé dans au moins une des langues nationales suisses et dans une langue comprise dans l’État où se trouve l’autorité d’établissement.
 
-# Chapitre 6 Demande de carte d’identité auprès de la commune de domicile[^22]
+# Chapitre 6 Demande de carte d’identité auprès de la commune de domicile[^25]
 
 ###### Art. 34 Applicabilité par analogie
 
 Sous réserve des dispositions du présent chapitre, les dispositions des chapitres précédents sont applicables par analogie.
 
-###### Art. 35[^23]
+###### Art. 35[^26]
 
-###### Art. 35a[^24] Exigences concernant le matériel informatique et le logiciel
+###### Art. 35a[^27] Exigences concernant le matériel informatique et le logiciel
 
 <sup>1</sup>
 
@@ -310,20 +310,20 @@ Le logiciel utilisé par la commune de domicile doit répondre aux exigences min
 - a. système d’exploitation: Windows 7 ou versions suivantes;
 - b. terminal server: Citrix Xenapp 6.5 avec Windows 2008 R2 ou versions suivantes;
 - c. antivirus à jour;
-- d.[^25] …
+- d.[^28] …
 - e. architecture entière de 32 bits ou de 64 bits.
 
 ###### Art. 36 Date de dépôt de la demande
 
-<sup>1</sup> La date à laquelle le requérant s’est présenté en personne auprès de l’autorité est considérée comme étant la date de la demande et sert de base pour le calcul de la durée de validité au sens de l’art. 5, al. 1, OLDI.[^26]
+<sup>1</sup> La date à laquelle le requérant s’est présenté en personne auprès de l’autorité est considérée comme étant la date de la demande et sert de base pour le calcul de la durée de validité au sens de l’art. 5, al. 1, OLDI.[^29]
 
-<sup>2</sup> …[^27]
+<sup>2</sup> …[^30]
 
 ###### Art. 37 Photographie
 
 Le tableau des photos-types (art. 13) détermine les exigences auxquelles la photographie doit satisfaire.
 
-###### Art. 38 et 39[^28]
+###### Art. 38 et 39[^31]
 
 # Chapitre 7 Entrée en vigueur
 
@@ -332,56 +332,6 @@ Le tableau des photos-types (art. 13) détermine les exigences auxquelles la pho
 La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2010.
 
 Annexe
-
-(art. 10, al. 2, et art. 22)
-
-# Tableau des caractères ECMA-94 Latin 1 – ISO 8859/1 (police True Type Arial)
-
-| 0 |  | 32 | Space | 64 | @ | 96 | ` | 128 | € | 160 |  | 192 | À | 224 | à |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 |  | 33 | ! | 65 | A | 97 | a | 129 |  | 161 | ¡ | 193 | Á | 225 | á |
-| 2 |  | 34 | " | 66 | B | 98 | b | 130 | ‚ | 162 | ¢ | 194 | Â | 226 | â |
-| 3 |  | 35 | # | 67 | C | 99 | c | 131 | ƒ | 163 | £ | 195 | Ã | 227 | ã |
-| 4 |  | 36 | $ | 68 | D | 100 | d | 132 | „ | 164 | ¤ | 196 | Ä | 228 | ä |
-| 5 |  | 37 | % | 69 | E | 101 | e | 133 | … | 165 | ¥ | 197 | Å | 229 | å |
-| 6 |  | 38 | & | 70 | F | 102 | f | 134 | † | 166 | ¦ | 198 | Æ | 230 | æ |
-| 7 |  | 39 | ’ | 71 | G | 103 | g | 135 | ‡ | 167 | § | 199 | Ç | 231 | ç |
-| 8 |  | 40 | ( | 72 | H | 104 | h | 136 | ˆ | 168 | ¨ | 200 | È | 232 | è |
-| 9 |  | 41 | ) | 73 | I | 105 | i | 137 | ‰ | 169 | © | 201 | É | 233 | é |
-| 10 |  | 42 | * | 74 | J | 106 | j | 138 | Š | 170 | ª | 202 | Ê | 234 | ê |
-| 11 |  | 43 | + | 75 | K | 107 | k | 139 | ‹ | 171 | « | 203 | Ë | 235 | ë |
-| 12 |  | 44 | , | 76 | L | 108 | l | 140 | Œ | 172 | ¬ | 204 | Ì | 236 | ì |
-| 13 |  | 45 | - | 77 | M | 109 | m | 141 |  | 173 | ­ | 205 | Í | 237 | í |
-| 14 |  | 46 | . | 78 | N | 110 | n | 142 | Ž | 174 | ® | 206 | Î | 238 | î |
-| 15 |  | 47 | / | 79 | O | 111 | o | 143 |  | 175 | ¯ | 207 | Ï | 239 | ï |
-| 16 |  | 48 | 0 | 80 | P | 112 | p | 144 |  | 176 | ° | 208 | Ð | 240 | ð |
-| 17 |  | 49 | 1 | 81 | Q | 113 | q | 145 | ’ | 177 | ± | 209 | Ñ | 241 | ñ |
-| 18 |  | 50 | 2 | 82 | R | 114 | r | 146 | ’ | 178 | ² | 210 | Ò | 242 | ò |
-| 19 |  | 51 | 3 | 83 | S | 115 | s | 147 | “ | 179 | ³ | 211 | Ó | 243 | ó |
-| 20 |  | 52 | 4 | 84 | T | 116 | t | 148 | ” | 180 | ´ | 212 | Ô | 244 | ô |
-| 21 |  | 53 | 5 | 85 | U | 117 | u | 149 | • | 181 | µ | 213 | Õ | 245 | õ |
-| 22 |  | 54 | 6 | 86 | V | 118 | v | 150 | – | 182 | ¶ | 214 | Ö | 246 | ö |
-| 23 |  | 55 | 7 | 87 | W | 119 | w | 151 | — | 183 | · | 215 | × | 247 | ÷ |
-| 24 |  | 56 | 8 | 88 | X | 120 | x | 152 | ˜ | 184 | ¸ | 216 | Ø | 248 | ø |
-| 25 |  | 57 | 9 | 89 | Y | 121 | y | 153 | ™ | 185 | ¹ | 217 | Ù | 249 | ù |
-| 26 |  | 58 | : | 90 | Z | 122 | z | 154 | š | 186 | º | 218 | Ú | 250 | ú |
-| 27 |  | 59 | ; | 91 | [ | 123 | { | 155 | › | 187 | » | 219 | Û | 251 | û |
-| 28 |  | 60 | < | 92 | \ | 124 | \| | 156 | œ | 188 | ¼ | 220 | Ü | 252 | ü |
-| 29 |  | 61 | = | 93 | ] | 125 | } | 157 |  | 189 | ½ | 221 | Ý | 253 | ý |
-| 30 | ‑ | 62 | > | 94 | ^ | 126 | ~ | 158 | ž | 190 | ¾ | 222 | Þ | 254 | þ |
-| 31 |  | 63 | ? | 95 | _ | 127 |  | 159 | Ÿ | 191 | ¿ | 223 | ß | 255 | ÿ |
-
-## Application (pour les tableaux de phonétique uniquement)
-
-| 138: S | 156: oe | 208: D | 230: ae |
-|---|---|---|---|
-| 140: Oe | 158: z | 216: OE | 240: d |
-| 142: Z | 159: Y | 222: TH | 248: oe |
-| 154: s | 198: Ae | 223: ss | 254: th |
-
-## Remarque
-
-Seuls les caractères surlignés en gris clair peuvent être utilisés pour les noms et les prénoms. Les caractères surlignés en gris foncé sont en plus autorisés pour la rubrique des compléments officiels.
 
 [^1]: RS 143.11
 [^2]: RS 143.116
@@ -395,19 +345,22 @@ Seuls les caractères surlignés en gris clair peuvent être utilisés pour les 
 [^10]: Introduit par le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 459).
 [^11]: Nouvelle teneur selon le ch. I de l’O du DFJP du 13 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 267).
 [^12]: Nouvelle teneur selon le ch. I de l’O du DFJP du 20 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4711).
-[^13]: Nouvelle teneur selon le ch. I de l’O du DFJP du 13 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 267).
+[^13]: Nouvelle teneur selon le ch. I de l’O du DFJP du 13 avr. 2025, en vigueur depuis le 11 nov. 2024 (RO 2025 265).
 [^14]: Nouvelle teneur selon le ch. I de l’O du DFJP du 13 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 267).
-[^15]: Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 459).
-[^16]: RS 170.512
-[^17]: www.passeportsuisse.ch
-[^18]: Nouvelle teneur selon le ch. I de l’O du DFJP du 13 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 267).
-[^19]: Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 459).
-[^20]: RS 143.1
+[^15]: Nouvelle teneur selon le ch. I de l’O du DFJP du 13 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 267).
+[^16]: Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 459).
+[^17]: RS 170.512
+[^18]: www.passeportsuisse.ch
+[^19]: Nouvelle teneur selon le ch. I de l’O du DFJP du 13 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 267).
+[^20]: Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 459).
 [^21]: RS 143.1
-[^22]: Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 459).
-[^23]: Abrogé par le ch. I de l’O du DFJP du 29 janv. 2014, avec effet au 31 déc. 2014 (RO 2014 459).
-[^24]: Introduit par le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 459).
-[^25]: Abrogée par le ch. I de l’O du DFJP du 13 mai 2023, avec effet au 1er juil. 2023 (RO 2023 267).
-[^26]: Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 459).
-[^27]: Abrogé par le ch. I de l’O du DFJP du 29 janv. 2014, avec effet au 31 déc. 2014 (RO 2014 459).
-[^28]: Abrogés par le ch. I de l’O du DFJP du 29 janv. 2014, avec effet au 31 déc. 2014 (RO 2014 459).
+[^22]: RS 143.1
+[^23]: Nouvelle teneur selon le ch. I de l’O du DFJP du 13 avr. 2025, en vigueur depuis le 11 nov. 2024 (RO 2025 265).
+[^24]: La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation, Sulzerallee 70, 8404 Winterthour, www.snv.ch , ou consultée gratuitement sur le site de l’Organisation internationale de normalisation à l’adresse www.iso.org .
+[^25]: Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 459).
+[^26]: Abrogé par le ch. I de l’O du DFJP du 29 janv. 2014, avec effet au 31 déc. 2014 (RO 2014 459).
+[^27]: Introduit par le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 459).
+[^28]: Abrogée par le ch. I de l’O du DFJP du 13 mai 2023, avec effet au 1er juil. 2023 (RO 2023 267).
+[^29]: Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 459).
+[^30]: Abrogé par le ch. I de l’O du DFJP du 29 janv. 2014, avec effet au 31 déc. 2014 (RO 2014 459).
+[^31]: Abrogés par le ch. I de l’O du DFJP du 29 janv. 2014, avec effet au 31 déc. 2014 (RO 2014 459).

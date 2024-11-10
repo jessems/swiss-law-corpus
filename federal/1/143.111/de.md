@@ -4,8 +4,8 @@ sr: "143.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/96"
 title: "Verordnung des EJPD vom 16. Februar 2010 über die Ausweise für Schweizer Staatsangehörige"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2010-96-20230701-de-xml-4.xml"
+version: "2024-11-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20241111/de/xml/fedlex-data-admin-ch-eli-cc-2010-96-20241111-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des EJPD <br>über die Ausweise für Schweizer Staatsangehörige
 
-vom 16. Februar 2010 (Stand am 1. Juli 2023)
+vom 16. Februar 2010 (Stand am 11. November 2024)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 
@@ -98,7 +98,7 @@ Die Schreibweise des Heimatortes richtet sich nach dem amtlichen Gemeindeverzeic
 
 <sup>1</sup> Die Rubrik amtliche Ergänzungen steht nur im Pass zur Verfügung und umfasst maximal 380 Zeichen inklusive Leerzeichen.
 
-<sup>2</sup> Auf Gesuch der antragstellenden Person können amtliche Ergänzungen in einer schweizerischen Landessprache oder in einer anderen Sprache aufgeführt werden, wenn damit das Reisen für die antragstellende Person erleichtert wird. Es sind nur Zeichen gemäss Zeichensatztabelle im Anhang erlaubt.
+<sup>2</sup> Auf Gesuch der antragstellenden Person können amtliche Ergänzungen in einer schweizerischen Landessprache oder in einer anderen Sprache aufgeführt werden, wenn damit das Reisen für die antragstellende Person erleichtert wird.[^13]
 
 <sup>3</sup> Einschränkungen des Geltungsbereiches des Passes sind als amtliche Ergänzungen einzutragen.
 
@@ -114,9 +114,9 @@ Die Schreibweise des Heimatortes richtet sich nach dem amtlichen Gemeindeverzeic
 
 ###### Art. 12 Fotografie
 
-<sup>1</sup> Die ausstellende Behörde kann das Mitbringen einer digitalen Fotografie zulassen. Will die antragstellende Person diese Möglichkeit nutzen, so muss sie dies beim Antrag auf Ausstellung eines Ausweises mitteilen. Die ausstellende Behörde versendet diesfalls einen Link per E-Mail, über den die digitale Fotografie in das Ausweissystem hochgeladen werden kann.[^13]
+<sup>1</sup> Die ausstellende Behörde kann das Mitbringen einer digitalen Fotografie zulassen. Will die antragstellende Person diese Möglichkeit nutzen, so muss sie dies beim Antrag auf Ausstellung eines Ausweises mitteilen. Die ausstellende Behörde versendet diesfalls einen Link per E-Mail, über den die digitale Fotografie in das Ausweissystem hochgeladen werden kann.[^14]
 
-<sup>2</sup> Die Fotografie muss als Farbbild (8 Bit/Pixel) im Format JPEG mit Kompression mit hoher Qualität (Dateigrösse ca. 700 kB) und Baseline (Standard)-Format beigebracht werden. Sie darf nicht retouchiert sein.[^14]
+<sup>2</sup> Die Fotografie muss als Farbbild (8 Bit/Pixel) im Format JPEG mit Kompression mit hoher Qualität (Dateigrösse ca. 700 kB) und Baseline (Standard)-Format beigebracht werden. Sie darf nicht retouchiert sein.[^15]
 
 <sup>3</sup> Mit Ausnahme der Anforderungen betreffend Format müssen die Vorgaben der Fotomustertafel nach Artikel 13 eingehalten werden.
 
@@ -126,7 +126,7 @@ Es gelten folgende Anforderungen bezüglich Format:
 
 - a. Die Grösse des Bildes muss 1980 × 1440 Pixel (Höhe × Breite) betragen;
 - b. Der Augenabstand (Pupille zu Pupille) muss zwischen 15 und 20 Prozent der Bildbreite betragen;
-- c.[^15] Die Augen müssen im Bereich von 50–60 Prozent der Bildhöhe, gemessen vom unteren Bildrand, liegen.
+- c.[^16] Die Augen müssen im Bereich von 50–60 Prozent der Bildhöhe, gemessen vom unteren Bildrand, liegen.
 
 <sup>5</sup> Die mitgebrachte Fotografie wird mit einem vor Ort erfassten Bild verifiziert und im System nachbearbeitet. Es besteht kein Anspruch auf Verwendung der Fotografie, wenn diese nicht alle Anforderungen erfüllt.
 
@@ -134,7 +134,7 @@ Es gelten folgende Anforderungen bezüglich Format:
 
 ###### Art. 13 Fotomustertafel
 
-Die Fotomustertafel wird nach Artikel 5 des Publikationsgesetzes vom 18. Juni 2004[^16] nicht in der Amtlichen Sammlung des Bundesrechts veröffentlicht. Sie ist in elektronischer Form[^17] zugänglich und kann unentgeltlich bei den ausstellenden Behörden eingesehen werden.
+Die Fotomustertafel wird nach Artikel 5 des Publikationsgesetzes vom 18. Juni 2004[^17] nicht in der Amtlichen Sammlung des Bundesrechts veröffentlicht. Sie ist in elektronischer Form[^18] zugänglich und kann unentgeltlich bei den ausstellenden Behörden eingesehen werden.
 
 ###### Art. 14 Fingerabdrücke
 
@@ -146,7 +146,7 @@ Können von einer Hand keine Fingerabdrücke genommen werden, müssen zwei Finge
 
 <sup>2</sup> Massgebend für die Berechnung der Gültigkeitsdauer ist das Alter der antragstellenden Person im Zeitpunkt der persönlichen Vorsprache. Die Verkürzung der Gültigkeitsdauer nach Artikel 5 Absatz 3 und Artikel 13 Absatz 4 VAwG bleibt vorbehalten.
 
-###### Art. 16[^18] Ausweisnummer
+###### Art. 16[^19] Ausweisnummer
 
 Jedem Ausweis wird durch die Ausfertigungsstelle eine einmalige Ausweisnummer zugewiesen, die zufällig generiert wird.
 
@@ -166,7 +166,7 @@ Jedem Ausweis wird durch die Ausfertigungsstelle eine einmalige Ausweisnummer zu
 
 <sup>2</sup> Hat die Mutter oder der Vater keinen Namen oder Vornamen, bestehen Unsicherheiten über Namen oder Vornamen oder sind entweder der Name oder der Vorname oder beide unbekannt, so werden drei Sterne (***) eingetragen.
 
-###### Art. 19[^19] Vormundschaft oder umfassende Beistandschaft
+###### Art. 19[^20] Vormundschaft oder umfassende Beistandschaft
 
 Besteht für die antragstellende Person eine Vormundschaft oder umfassende Beistandschaft, so werden zusätzlich folgende Daten erfasst:
 
@@ -184,7 +184,7 @@ Bei der Antragstellung können namentlich folgende Dokumente von der antragstell
 - – Zivilstandsamtliches Dokument;
 - – Nachweis der gesetzlichen Vertretung;
 - – Entscheid über die Zusprechung der elterlichen Sorge;
-- – Begründungen für amtliche Ergänzungen nach Artikel 2 Absatz 4 des Ausweisgesetzes vom 22. Juni 2001[^20] (AwG) und Artikel 14 Absatz 5 VAwG;
+- – Begründungen für amtliche Ergänzungen nach Artikel 2 Absatz 4 des Ausweisgesetzes vom 22. Juni 2001[^21] (AwG) und Artikel 14 Absatz 5 VAwG;
 - – Abgelaufene oder gültige Ausweise, die entwertet werden müssen;
 - – Begründung für Austauschpass nach Artikel 20 VAwG;
 - – Dokumente im Zusammenhang mit Ausweisverlusten nach Artikel 25.
@@ -193,15 +193,15 @@ Bei der Antragstellung können namentlich folgende Dokumente von der antragstell
 
 ###### Art. 21 Eintragungen im ISA für Personen, für die noch kein Ausweis nach AwG ausgestellt wurde
 
-In Zusammenhang mit der Datenbearbeitung nach Artikel 13 AwG[^21] und Artikel 29 VAwG werden im ISA Name(n), Vorname(n), Geburtsdatum und -ort, Heimatort sowie Geschlecht und Elternnamen erfasst.
+In Zusammenhang mit der Datenbearbeitung nach Artikel 13 AwG[^22] und Artikel 29 VAwG werden im ISA Name(n), Vorname(n), Geburtsdatum und -ort, Heimatort sowie Geschlecht und Elternnamen erfasst.
 
 # 3. Kapitel: Antrag, Ausstellung und Verlust
 
 ## 1. Abschnitt: Antrags- und Ausstellungsverfahren
 
-###### Art. 22 Zeichensatztabelle
+###### Art. 22[^23] Zeichensatz
 
-Zur Erfassung der Antragsdaten sind nur Zeichen gemäss Zeichensatztabelle im Anhang zulässig.
+Die Daten werden nach dem hinterlegten Standardzeichensatz erfasst (ISO-Norm 8859-1 + Latin Extended-A[^24]).
 
 ###### Art. 23 Zustimmung der gesetzlichen Vertretung
 
@@ -285,15 +285,15 @@ Beantragt eine Person wiederholt provisorische Pässe und liegen Verdachtsgründ
 
 <sup>2</sup> Der Geltungsbereich wird auf die direkte Rückreise in die Schweiz beschränkt. Der Text des Laissez-passer ist neben mindestens einer schweizerischen Landessprache auch in der Sprache aufzuführen, die im Staat, in dem die ausstellende Behörde tätig ist, verstanden wird.
 
-# 6. Kapitel: IDK-Antrag bei den Wohnsitzgemeinden[^22]
+# 6. Kapitel: IDK-Antrag bei den Wohnsitzgemeinden[^25]
 
 ###### Art. 34 Analoge Anwendbarkeit
 
 Wo dieses Kapitel nicht etwas anderes bestimmt, sind die Bestimmungen der vorangehenden Kapitel analog anwendbar.
 
-###### Art. 35[^23]
+###### Art. 35[^26]
 
-###### Art. 35a[^24] Anforderungen an Hard- und Software
+###### Art. 35a[^27] Anforderungen an Hard- und Software
 
 <sup>1</sup>
 
@@ -310,20 +310,20 @@ Die von der Wohnsitzgemeinde eingesetzte Software muss folgende Mindestanforderu
 - a. Betriebssystem: Windows 7 oder höher;
 - b. Terminalserver: Citrix Xenapp 6.5 mit Windows 2008 R2 oder höher;
 - c. aktueller Virenscanner;
-- d.[^25] …
+- d.[^28] …
 - e. durchgängige 32-Bit oder 64-Bit Architektur.
 
 ###### Art. 36 Datum der Antragstellung
 
-<sup>1</sup> Das Datum der persönlichen Vorsprache der antragstellenden Person gilt als Antragsdatum und dient als Grundlage für die Berechnung der Gültigkeitsdauer nach Artikel 5 Absatz 1 VAwG.[^26]
+<sup>1</sup> Das Datum der persönlichen Vorsprache der antragstellenden Person gilt als Antragsdatum und dient als Grundlage für die Berechnung der Gültigkeitsdauer nach Artikel 5 Absatz 1 VAwG.[^29]
 
-<sup>2</sup> …[^27]
+<sup>2</sup> …[^30]
 
 ###### Art. 37 Fotografie
 
 Die Anforderungen an die mitzubringende Fotografie richten sich nach der Fotomustertafel (Art. 13).
 
-###### Art. 38 und 39[^28]
+###### Art. 38 und 39[^31]
 
 # 7. Kapitel: Inkrafttreten
 
@@ -333,81 +333,34 @@ Diese Verordnung tritt am 1. März 2010 in Kraft.
 
 Anhang
 
-(Art. 10 Abs. 2 und Art. 22)
-
-# Zeichensatztabelle<br>ECMA-94 Latin 1 – ISO 8859/1 (True Type Schrift Arial)
-
-| 0 |  | 32 | Space | 64 | @ | 96 | ` | 128 | € | 160 |  | 192 | À | 224 | à |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 |  | 33 | ! | 65 | A | 97 | a | 129 |  | 161 | ¡ | 193 | Á | 225 | á |
-| 2 |  | 34 | " | 66 | B | 98 | b | 130 | ‚ | 162 | ¢ | 194 | Â | 226 | â |
-| 3 |  | 35 | # | 67 | C | 99 | c | 131 | ƒ | 163 | £ | 195 | Ã | 227 | ã |
-| 4 |  | 36 | $ | 68 | D | 100 | d | 132 | „ | 164 | ¤ | 196 | Ä | 228 | ä |
-| 5 |  | 37 | % | 69 | E | 101 | e | 133 | … | 165 | ¥ | 197 | Å | 229 | å |
-| 6 |  | 38 | & | 70 | F | 102 | f | 134 | † | 166 | ¦ | 198 | Æ | 230 | æ |
-| 7 |  | 39 | ' | 71 | G | 103 | g | 135 | ‡ | 167 | § | 199 | Ç | 231 | ç |
-| 8 |  | 40 | ( | 72 | H | 104 | h | 136 | ˆ | 168 | ¨ | 200 | È | 232 | è |
-| 9 |  | 41 | ) | 73 | I | 105 | i | 137 | ‰ | 169 | © | 201 | É | 233 | é |
-| 10 |  | 42 | * | 74 | J | 106 | j | 138 | Š | 170 | ª | 202 | Ê | 234 | ê |
-| 11 |  | 43 | + | 75 | K | 107 | k | 139 | ‹ | 171 | « | 203 | Ë | 235 | ë |
-| 12 |  | 44 | , | 76 | L | 108 | l | 140 | Œ | 172 | ¬ | 204 | Ì | 236 | ì |
-| 13 |  | 45 | - | 77 | M | 109 | m | 141 |  | 173 | ­ | 205 | Í | 237 | í |
-| 14 |  | 46 | . | 78 | N | 110 | n | 142 | Ž | 174 | ® | 206 | Î | 238 | î |
-| 15 |  | 47 | / | 79 | O | 111 | o | 143 |  | 175 | ¯ | 207 | Ï | 239 | ï |
-| 16 |  | 48 | 0 | 80 | P | 112 | p | 144 |  | 176 | ° | 208 | Ð | 240 | ð |
-| 17 |  | 49 | 1 | 81 | Q | 113 | q | 145 | ‘ | 177 | ± | 209 | Ñ | 241 | ñ |
-| 18 |  | 50 | 2 | 82 | R | 114 | r | 146 | ’ | 178 | ² | 210 | Ò | 242 | ò |
-| 19 |  | 51 | 3 | 83 | S | 115 | s | 147 | “ | 179 | ³ | 211 | Ó | 243 | ó |
-| 20 |  | 52 | 4 | 84 | T | 116 | t | 148 | ” | 180 | ´ | 212 | Ô | 244 | ô |
-| 21 |  | 53 | 5 | 85 | U | 117 | u | 149 | • | 181 | µ | 213 | Õ | 245 | õ |
-| 22 |  | 54 | 6 | 86 | V | 118 | v | 150 | – | 182 | ¶ | 214 | Ö | 246 | ö |
-| 23 |  | 55 | 7 | 87 | W | 119 | w | 151 | — | 183 | · | 215 | × | 247 | ÷ |
-| 24 |  | 56 | 8 | 88 | X | 120 | x | 152 | ˜ | 184 | ¸ | 216 | Ø | 248 | ø |
-| 25 |  | 57 | 9 | 89 | Y | 121 | y | 153 | ™ | 185 | ¹ | 217 | Ù | 249 | ù |
-| 26 |  | 58 | : | 90 | Z | 122 | z | 154 | š | 186 | º | 218 | Ú | 250 | ú |
-| 27 |  | 59 | ; | 91 | [ | 123 | { | 155 | › | 187 | » | 219 | Û | 251 | û |
-| 28 |  | 60 | < | 92 | \ | 124 | \| | 156 | œ | 188 | ¼ | 220 | Ü | 252 | ü |
-| 29 |  | 61 | = | 93 | ] | 125 | } | 157 |  | 189 | ½ | 221 | Ý | 253 | ý |
-| 30 | ‑ | 62 | > | 94 | ^ | 126 | ~ | 158 | ž | 190 | ¾ | 222 | Þ | 254 | þ |
-| 31 |  | 63 | ? | 95 | _ | 127 |  | 159 | Ÿ | 191 | ¿ | 223 | ß | 255 | ÿ |
-
-## Umsetzung (nur für die Phonetik-Tabellen)
-
-| 138: S | 156: oe | 208: D | 230: ae |
-|---|---|---|---|
-| 140: Oe | 158: z | 216: OE | 240: d |
-| 142: Z | 159: Y | 222: TH | 248: oe |
-| 154: s | 198: Ae | 223: ss | 254: th |
-
-## Bemerkung
-
-Im Namen und Vornamen dürfen nur die grau hinterlegten Zeichen gebraucht werden. Die dunkelgrauen Zeichen sind zusätzlich bei den amtlichen Ergänzungen zugelassen.
-
 [^1]: SR 143.11
 [^2]: SR 143.116
 [^3]: Aufgehoben durch Ziff. I der V des EJPD vom 20. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4711).
-[^4]: ISO/IEC 7810; ID-3-Format; ICAO 9303; die Norm kann im Internet unter www.iso.org/store.html > Standards catalogue > 35 > 35.240 > 35.240.15 gegen Bezahlung abgerufen oder kostenlos eingesehen werden bei der Schweizerischen Normen-Vereinigung, Sulzerallee 70, 8404 Winterthur.
+[^4]: ISO/IEC 7810; ID-3-Format; ICAO 9303; die Norm kann im Internet unter www.iso.org /store.html > Standards catalogue > 35 > 35.240 > 35.240.15 gegen Bezahlung abgerufen oder kostenlos eingesehen werden bei der Schweizerischen Normen-Vereinigung, Sulzerallee 70, 8404 Winterthur.
 [^5]: Fassung gemäss Ziff. I der V des EJPD vom 13. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 267).
-[^6]: ISO/IEC 7810; ID-1-Format; ICAO 9303; die Norm kann im Internet unter www.iso.org/store.html > Standards catalogue > 35 > 35.240 > 35.240.15 gegen Bezahlung abgerufen oder kostenlos eingesehen werden bei der Schweizerischen Normen-Vereinigung, Sulzerallee 70, 8404 Winterthur.
+[^6]: ISO/IEC 7810; ID-1-Format; ICAO 9303; die Norm kann im Internet unter www.iso.org /store.html > Standards catalogue > 35 > 35.240 > 35.240.15 gegen Bezahlung abgerufen oder kostenlos eingesehen werden bei der Schweizerischen Normen-Vereinigung, Sulzerallee 70, 8404 Winterthur.
 [^7]: Fassung gemäss Ziff. I der V des EJPD vom 13. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 267).
 [^8]: Fassung gemäss Ziff. I der V des EJPD vom 13. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 267).
 [^9]: Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit 1. März 2014 (AS 2014 459).
 [^10]: Eingefügt durch Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
 [^11]: Fassung gemäss Ziff. I der V des EJPD vom 13. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 267).
 [^12]: Fassung gemäss Ziff. I der V des EJPD vom 20. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4711).
-[^13]: Fassung gemäss Ziff. I der V des EJPD vom 13. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 267).
+[^13]: Fassung gemäss Ziff. I der V des EJPD vom 13. April 2025, in Kraft seit 11. Nov. 2024 (AS 2025 265).
 [^14]: Fassung gemäss Ziff. I der V des EJPD vom 13. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 267).
-[^15]: Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
-[^16]: SR 170.512
-[^17]: www.schweizerpass.ch
-[^18]: Fassung gemäss Ziff. I der V des EJPD vom 13. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 267).
-[^19]: Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
-[^20]: SR 143.1
+[^15]: Fassung gemäss Ziff. I der V des EJPD vom 13. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 267).
+[^16]: Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
+[^17]: SR 170.512
+[^18]: www.schweizerpass.ch
+[^19]: Fassung gemäss Ziff. I der V des EJPD vom 13. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 267).
+[^20]: Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
 [^21]: SR 143.1
-[^22]: Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
-[^23]: Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit 31. Dez. 2014 (AS 2014 459).
-[^24]: Eingefügt durch Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
-[^25]: Aufgehoben durch Ziff. I der V des EJPD vom 13. Mai 2023, mit Wirkung seit 1. Juli 2023 (AS 2023 267).
-[^26]: Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
-[^27]: Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit 31. Dez. 2014 (AS 2014 459).
-[^28]: Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit 31. Dez. 2014 (AS 2014 459).
+[^22]: SR 143.1
+[^23]: Fassung gemäss Ziff. I der V des EJPD vom 13. April 2025, in Kraft seit 11. Nov. 2024 (AS 2025 265).
+[^24]: Die Norm kann bei der Schweizerischen Normen-Vereinigung, Sulzerallee 70, 8404 Winterthur; www.snv.ch gegen Bezahlung bezogen oder im Internet auf der Homepage der Internationalen Organisation für Normung unter: www.iso.org kostenlos abgerufen werden.
+[^25]: Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
+[^26]: Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit 31. Dez. 2014 (AS 2014 459).
+[^27]: Eingefügt durch Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
+[^28]: Aufgehoben durch Ziff. I der V des EJPD vom 13. Mai 2023, mit Wirkung seit 1. Juli 2023 (AS 2023 267).
+[^29]: Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
+[^30]: Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit 31. Dez. 2014 (AS 2014 459).
+[^31]: Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit 31. Dez. 2014 (AS 2014 459).

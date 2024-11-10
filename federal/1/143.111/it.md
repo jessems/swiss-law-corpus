@@ -4,8 +4,8 @@ sr: "143.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/96"
 title: "Ordinanza del DFGP del 16 febbraio 2010 sui documenti d'identità dei cittadini svizzeri"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2010-96-20230701-it-xml-4.xml"
+version: "2024-11-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20241111/it/xml/fedlex-data-admin-ch-eli-cc-2010-96-20241111-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DFGP<br>sui documenti d’identità dei cittadini svizzeri
 
-del 16 febbraio 2010 (Stato 1° luglio 2023)
+del 16 febbraio 2010 (Stato 11 novembre 2024)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 
@@ -98,11 +98,11 @@ Il luogo d’origine in Svizzera è iscritto conformemente alla grafia dell’el
 
 <sup>1</sup> La rubrica delle integrazioni d’ufficio è disponibile unicamente nel passaporto e comprende al massimo 380 caratteri compresi gli spazi vuoti.
 
-<sup>2</sup> Su richiesta della persona richiedente è consentito inserire integrazioni d’ufficio in una lingua nazionale svizzera o in un’altra lingua, se ciò agevola i viaggi della persona richiedente. Sono consentiti unicamente i caratteri contenuti nella tabella dei caratteri allegata.
+<sup>2</sup> Su richiesta della persona richiedente è consentito inserire integrazioni d’ufficio in una lingua nazionale svizzera o in un’altra lingua, se ciò agevola i viaggi della persona richiedente.[^14]
 
 <sup>3</sup> Le limitazioni della validità del passaporto sono iscritte sotto forma di integrazioni d’ufficio.
 
-<sup>4</sup> La successiva iscrizione di un complemento ufficiale[^14] o la sua cancellazione dev’essere richiesta all’autorità di rilascio competente, che la documenta. La persona richiedente deve portare con sé il passaporto quando si presenta personalmente all’autorità.
+<sup>4</sup> La successiva iscrizione di un complemento ufficiale[^15] o la sua cancellazione dev’essere richiesta all’autorità di rilascio competente, che la documenta. La persona richiedente deve portare con sé il passaporto quando si presenta personalmente all’autorità.
 
 ###### Art. 11 Firma
 
@@ -114,9 +114,9 @@ Il luogo d’origine in Svizzera è iscritto conformemente alla grafia dell’el
 
 ###### Art. 12 Fotografia
 
-<sup>1</sup> L’autorità di rilascio può consentire di portare con sé una fotografia digitale. Se la persona richiedente intende avvalersi di questa possibilità, lo deve comunicare nel momento in cui richiede il rilascio di un documento d’identità. In questo caso, l’autorità di rilascio invia un link per posta elettronica, tramite il quale è possibile caricare la fotografia digitale nel sistema relativo ai documenti d’identità.[^15]
+<sup>1</sup> L’autorità di rilascio può consentire di portare con sé una fotografia digitale. Se la persona richiedente intende avvalersi di questa possibilità, lo deve comunicare nel momento in cui richiede il rilascio di un documento d’identità. In questo caso, l’autorità di rilascio invia un link per posta elettronica, tramite il quale è possibile caricare la fotografia digitale nel sistema relativo ai documenti d’identità.[^16]
 
-<sup>2</sup> La fotografia dev’essere consegnata come immagine a colori (8 bit/pixel) in formato JPEG compresso e di qualità elevata (dimensioni del file pari a circa 700 KB) nonché in formato Baseline (standard). È vietato ritoccarla.[^16]
+<sup>2</sup> La fotografia dev’essere consegnata come immagine a colori (8 bit/pixel) in formato JPEG compresso e di qualità elevata (dimensioni del file pari a circa 700 KB) nonché in formato Baseline (standard). È vietato ritoccarla.[^17]
 
 <sup>3</sup> Ad eccezione dei requisiti riguardanti il formato si devono rispettare le prescrizioni del campionario di fotografie di cui all’articolo 13.
 
@@ -126,7 +126,7 @@ Per il formato valgono i requisiti seguenti:
 
 - a. la dimensione dell’immagine deve essere di 1980 × 1440 pixel (altezza × larghezza);
 - b. la distanza fra gli occhi (da pupilla a pupilla) deve corrispondere al 15–20 per cento della larghezza dell’immagine;
-- c.[^17] gli occhi devono essere situati in una zona compresa tra il 50 e il 60 per cento dell’altezza dell’immagine misurata dal margine inferiore.
+- c.[^18] gli occhi devono essere situati in una zona compresa tra il 50 e il 60 per cento dell’altezza dell’immagine misurata dal margine inferiore.
 
 <sup>5</sup> La fotografia portata dalla persona richiedente è controllata con l’ausilio di un’immagine registrata sul posto e ulteriormente trattata nel sistema. Non esiste alcun diritto all’uso della fotografia se essa non soddisfa tutti i requisiti.
 
@@ -134,7 +134,7 @@ Per il formato valgono i requisiti seguenti:
 
 ###### Art. 13 Campionario di fotografie
 
-In virtù dell’articolo 5 della legge del 18 giugno 2004[^18] sulle pubblicazioni ufficiali il campionario di fotografie non è pubblicato nella Raccolta ufficiale delle leggi federali. Esso è accessibile in forma elettronica[^19] e può essere consultato gratuitamente presso le autorità di rilascio.
+In virtù dell’articolo 5 della legge del 18 giugno 2004[^19] sulle pubblicazioni ufficiali il campionario di fotografie non è pubblicato nella Raccolta ufficiale delle leggi federali. Esso è accessibile in forma elettronica[^20] e può essere consultato gratuitamente presso le autorità di rilascio.
 
 ###### Art. 14 Impronte digitali
 
@@ -146,7 +146,7 @@ Se non è possibile rilevare le impronte digitali di una mano, si registrano due
 
 <sup>2</sup> Determinante per il calcolo della validità è l’età della persona richiedente al momento in cui si presenta personalmente. È fatta salva la riduzione della validità di cui agli articoli 5 capoverso 3 e 13 capoverso 4 ODI.
 
-###### Art. 16[^20] Numero del documento d’identità
+###### Art. 16[^21] Numero del documento d’identità
 
 Il servizio preposto all’allestimento assegna un numero unico a ogni documento d’identità, creato secondo il principio di casualità.
 
@@ -166,7 +166,7 @@ Il servizio preposto all’allestimento assegna un numero unico a ogni documento
 
 <sup>2</sup> Se la madre o il padre non ha un cognome o un nome, se vi sono dubbi sui nomi o i cognomi oppure se il cognome, il nome o entrambi sono sconosciuti, si iscrivono tre asterischi (***).
 
-###### Art. 19[^21] Tutela o curatela generale
+###### Art. 19[^22] Tutela o curatela generale
 
 Se la persona richiedente è sotto tutela o curatela generale, si registrano anche i seguenti dati:
 
@@ -184,7 +184,7 @@ Al momento della presentazione della richiesta, è consentito in particolare esi
 - – un documento dell’ufficio di stato civile;
 - – il consenso del rappresentante legale;
 - – la decisione sull’assegnazione dell’autorità parentale;
-- – le motivazioni delle integrazioni d’ufficio effettuate secondo l’articolo 2 capoverso 4 della legge del 22 giugno 2001[^22] sui documenti d’identità (LDI) e l’articolo 14 capoverso 5 ODI;
+- – le motivazioni delle integrazioni d’ufficio effettuate secondo l’articolo 2 capoverso 4 della legge del 22 giugno 2001[^23] sui documenti d’identità (LDI) e l’articolo 14 capoverso 5 ODI;
 - – i documenti scaduti o validi che devono essere invalidati;
 - – la motivazione alla base del rilascio di un passaporto sostitutivo ai sensi dell’articolo 20 ODI;
 - – i documenti di cui all’articolo 25 relativi alla perdita di documenti d’identità.
@@ -193,15 +193,15 @@ Al momento della presentazione della richiesta, è consentito in particolare esi
 
 ###### Art. 21 Registrazioni in ISA per le persone cui non è ancora stato rilasciato alcun documento d’identità ai sensi della LDI
 
-In relazione al trattamento dei dati previsto all’articolo 13 LDI[^23] e all’articolo 29 ODI, sono registrati in ISA cognome/i, nome/i, data e luogo di nascita, luogo d’origine, sesso e cognome dei genitori.
+In relazione al trattamento dei dati previsto all’articolo 13 LDI[^24] e all’articolo 29 ODI, sono registrati in ISA cognome/i, nome/i, data e luogo di nascita, luogo d’origine, sesso e cognome dei genitori.
 
 # Capitolo 3: Richiesta, rilascio e perdita
 
 ## Sezione 1: Procedura di richiesta e di rilascio
 
-###### Art. 22 Tabella dei caratteri
+###### Art. 22[^25] Set di caratteri
 
-Per registrare i dati della richiesta è consentito utilizzare unicamente i caratteri contenuti nella tabella allegata.
+I dati sono registrati con il set di caratteri ISO-Norm 8859-1 + Latin Extended-A[^26].
 
 ###### Art. 23 Consenso del rappresentante legale
 
@@ -285,15 +285,15 @@ Se una persona richiede ripetutamente passaporti provvisori e vi è motivo di so
 
 <sup>2</sup> Il settore di validità è limitato al viaggio di rientro diretto in Svizzera. Il testo del lasciapassare deve essere redatto in almeno una delle lingue nazionali svizzere nonché nella lingua compresa nello Stato in cui opera l’autorità di rilascio.
 
-# Capitolo 6: Richiesta di una CID presso il Comune di domicilio[^24]
+# Capitolo 6: Richiesta di una CID presso il Comune di domicilio[^27]
 
 ###### Art. 34 Applicazione analoga
 
 Ovunque il presente capitolo non disponga diversamente, si applicano per analogia le disposizioni del capitolo precedente.
 
-###### Art. 35[^25]
+###### Art. 35[^28]
 
-###### Art. 35a[^26] Requisiti di hardware e software
+###### Art. 35a[^29] Requisiti di hardware e software
 
 <sup>1</sup>
 
@@ -310,20 +310,20 @@ Il software utilizzato dal Comune di domicilio deve soddisfare i seguenti requis
 - a. sistema operativo: Windows 7 o versioni successive;
 - b. terminal server: Citrix Xenapp 6.5 con Windows 2008 R2 o versioni successive;
 - c. software antivirus aggiornato;
-- d.[^27] ...
+- d.[^30] ...
 - e. architettura interamente a 32 o 64 bit.
 
 ###### Art. 36 Data della presentazione della richiesta
 
-<sup>1</sup> La data in cui la persona richiedente si presenta personalmente presso l’autorità è considerata come data della richiesta e costituisce la base per il calcolo della validità ai sensi dell’articolo 5 capoverso 1 ODI.[^28]
+<sup>1</sup> La data in cui la persona richiedente si presenta personalmente presso l’autorità è considerata come data della richiesta e costituisce la base per il calcolo della validità ai sensi dell’articolo 5 capoverso 1 ODI.[^31]
 
-<sup>2</sup> ...[^29]
+<sup>2</sup> ...[^32]
 
 ###### Art. 37 Fotografia
 
 I requisiti che la fotografia deve soddisfare si basano sul campionario di fotografie (art. 13).
 
-###### Art. 38 e 39[^30]
+###### Art. 38 e 39[^33]
 
 # Capitolo 7: Entrata in vigore
 
@@ -333,83 +333,36 @@ La presente ordinanza entra in vigore il 1° marzo 2010.
 
 Allegato
 
-(art. 10 cpv. 2 e art. 22)
-
-# Tabella dei caratteri<br>ECMA-94 Latin 1 – ISO 8859/1 (True Type carattere Arial)
-
-| 0 |  | 32 | Space | 64 | @ | 96 | ` | 128 | € | 160 |  | 192 | À | 224 | à |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 |  | 33 | ! | 65 | A | 97 | a | 129 |  | 161 | ¡ | 193 | Á | 225 | á |
-| 2 |  | 34 | " | 66 | B | 98 | b | 130 | ‚ | 162 | ¢ | 194 | Â | 226 | â |
-| 3 |  | 35 | # | 67 | C | 99 | c | 131 | ƒ | 163 | £ | 195 | Ã | 227 | ã |
-| 4 |  | 36 | $ | 68 | D | 100 | d | 132 | „ | 164 | ¤ | 196 | Ä | 228 | ä |
-| 5 |  | 37 | % | 69 | E | 101 | e | 133 | … | 165 | ¥ | 197 | Å | 229 | å |
-| 6 |  | 38 | & | 70 | F | 102 | f | 134 | † | 166 | ¦ | 198 | Æ | 230 | æ |
-| 7 |  | 39 | ' | 71 | G | 103 | g | 135 | ‡ | 167 | § | 199 | Ç | 231 | ç |
-| 8 |  | 40 | ( | 72 | H | 104 | h | 136 | ˆ | 168 | ¨ | 200 | È | 232 | è |
-| 9 |  | 41 | ) | 73 | I | 105 | i | 137 | ‰ | 169 | © | 201 | É | 233 | é |
-| 10 |  | 42 | * | 74 | J | 106 | j | 138 | Š | 170 | ª | 202 | Ê | 234 | ê |
-| 11 |  | 43 | + | 75 | K | 107 | k | 139 | ‹ | 171 | « | 203 | Ë | 235 | ë |
-| 12 |  | 44 | , | 76 | L | 108 | l | 140 | Œ | 172 | ¬ | 204 | Ì | 236 | ì |
-| 13 |  | 45 | - | 77 | M | 109 | m | 141 |  | 173 | ­ | 205 | Í | 237 | í |
-| 14 |  | 46 | . | 78 | N | 110 | n | 142 | Ž | 174 | ® | 206 | Î | 238 | î |
-| 15 |  | 47 | / | 79 | O | 111 | o | 143 |  | 175 | ¯ | 207 | Ï | 239 | ï |
-| 16 |  | 48 | 0 | 80 | P | 112 | p | 144 |  | 176 | ° | 208 | Ð | 240 | ð |
-| 17 |  | 49 | 1 | 81 | Q | 113 | q | 145 | ‘ | 177 | ± | 209 | Ñ | 241 | ñ |
-| 18 |  | 50 | 2 | 82 | R | 114 | r | 146 | ’ | 178 | ² | 210 | Ò | 242 | ò |
-| 19 |  | 51 | 3 | 83 | S | 115 | s | 147 | “ | 179 | ³ | 211 | Ó | 243 | ó |
-| 20 |  | 52 | 4 | 84 | T | 116 | t | 148 | ” | 180 | ´ | 212 | Ô | 244 | ô |
-| 21 |  | 53 | 5 | 85 | U | 117 | u | 149 | • | 181 | µ | 213 | Õ | 245 | õ |
-| 22 |  | 54 | 6 | 86 | V | 118 | v | 150 | – | 182 | ¶ | 214 | Ö | 246 | ö |
-| 23 |  | 55 | 7 | 87 | W | 119 | w | 151 | — | 183 | · | 215 | × | 247 | ÷ |
-| 24 |  | 56 | 8 | 88 | X | 120 | x | 152 | ˜ | 184 | ¸ | 216 | Ø | 248 | ø |
-| 25 |  | 57 | 9 | 89 | Y | 121 | y | 153 | ™ | 185 | ¹ | 217 | Ù | 249 | ù |
-| 26 |  | 58 | : | 90 | Z | 122 | z | 154 | š | 186 | º | 218 | Ú | 250 | ú |
-| 27 |  | 59 | ; | 91 | [ | 123 | { | 155 | › | 187 | » | 219 | Û | 251 | û |
-| 28 |  | 60 | < | 92 | \ | 124 | \| | 156 | œ | 188 | ¼ | 220 | Ü | 252 | ü |
-| 29 |  | 61 | = | 93 | ] | 125 | } | 157 |  | 189 | ½ | 221 | Ý | 253 | ý |
-| 30 | ‑ | 62 | > | 94 | ^ | 126 | ~ | 158 | ž | 190 | ¾ | 222 | Þ | 254 | þ |
-| 31 |  | 63 | ? | 95 | _ | 127 |  | 159 | Ÿ | 191 | ¿ | 223 | ß | 255 | ÿ |
-
-## Applicazione (solo per i fonemi)
-
-| 138: S | 156: oe | 208: D | 230: ae |
-|---|---|---|---|
-| 140: Oe | 158: z | 216: OE | 240: d |
-| 142: Z | 159: Y | 222: TH | 248: oe |
-| 154: s | 198: Ae | 223: ss | 254: th |
-
-## Osservazione
-
-Nei cognomi e nei nomi è consentito utilizzare esclusivamente i segni evidenziati in grigio chiaro. I segni evidenziati in grigio scuro sono anche consentiti nella rubrica delle integrazioni d’ufficio.
-
 [^1]: RS 143.11
 [^2]: RS 143.116
-[^3]: Abrogato dal n. I dell’O del DFGP del 20 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4711).
+[^3]: Abrogato dalla cifra I dell’O del DFGP del 20 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4711).
 [^4]: ISO/IEC 7810; formato ID-3; OACI 9303; la norma può essere ottenuta a pagamento all’indirizzo Internet www.iso.org/store.html > Standards catalogue > 35 > 35.240 > 35.240.15 oppure consultata gratuitamente presso l’Associazione svizzera di normalizzazione (SNV) Sulzerallee 70, 8404 Winterthur.
-[^5]: Nuovo testo giusta il n. I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
+[^5]: Nuovo testo giusta la cifra I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
 [^6]: ISO/IEC 7810; formato ID-1; OACI 9303; la norma può essere ottenuta a pagamento all’indirizzo Internet www.iso.org/store.html > Standards catalogue > 35 > 35.240 > 35.240.15 oppure consultata gratuitamente presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur.
-[^7]: Nuovo testo giusta il n. I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
-[^8]: Nuovo testo giusta il n. I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
-[^9]: Abrogato dal n. I dell’O del DFGP del 29 gen. 2014, con effetto dal 1° mar. 2014 (RU 2014 459).
-[^10]: Introdotto dal n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
-[^11]: Nuovo testo giusta il n. I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
-[^12]: Nuovo testo giusta il n. I dell’O del DFGP del 20 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4711).
-[^13]: Nuovo testo giusta il n. I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
-[^14]: Nuova espr. giusta il n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
-[^15]: Nuovo testo giusta il n. I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
-[^16]: Nuovo testo giusta il n. I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
-[^17]: Nuovo testo giusta il n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
-[^18]: RS 170.512
-[^19]: www.passaportosvizzero.ch
-[^20]: Nuovo testo giusta il n. I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
-[^21]: Nuovo testo giusta il n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
-[^22]: RS 143.1
+[^7]: Nuovo testo giusta la cifra I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
+[^8]: Nuovo testo giusta la cifra I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
+[^9]: Abrogato dalla cifra I dell’O del DFGP del 29 gen. 2014, con effetto dal 1° mar. 2014 (RU 2014 459).
+[^10]: Introdotto dalla cifra I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
+[^11]: Nuovo testo giusta la cifra I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
+[^12]: Nuovo testo giusta la cifra I dell’O del DFGP del 20 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4711).
+[^13]: Nuovo testo giusta la cifra I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
+[^14]: Nuovo testo giusta la cifra I dell’O del DFGP del 13 apr. 2025, in vigore dall’11 nov. 2024 (RU 2025 265).
+[^15]: Nuova espr. giusta la cifra I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
+[^16]: Nuovo testo giusta la cifra I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
+[^17]: Nuovo testo giusta la cifra I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
+[^18]: Nuovo testo giusta la cifra I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
+[^19]: RS 170.512
+[^20]: www.passaportosvizzero.ch
+[^21]: Nuovo testo giusta la cifra I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
+[^22]: Nuovo testo giusta la cifra I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
 [^23]: RS 143.1
-[^24]: Nuovo testo giusta il n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
-[^25]: Abrogato n. I dell’O del DFGP del 29 gen. 2014, con effetto dal 31 dic. 2014 (RU 2014 459).
-[^26]: Introdotto dal n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
-[^27]: Abrogata dal n. I dell’O del DFGP del 12 mag. 2023, con effetto dal 1° lug. 2023 (RU 2023 267).
-[^28]: Nuovo testo giusta il n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
-[^29]: Abrogato n. I dell’O del DFGP del 29 gen. 2014, con effetto dal 31 dic. 2014 (RU 2014 459).
-[^30]: Abrogati n. I dell’O del DFGP del 29 gen. 2014, con effetto dal 31 dic. 2014 (RU 2014 459).
+[^24]: RS 143.1
+[^25]: Nuovo testo giusta la cifra I dell’O del DFGP del 13 apr. 2025, in vigore dall’11 nov. 2024 (RU 2025 265).
+[^26]: La norma può essere ottenuta a pagamento presso l’Associazione svizzera di normalizzazione, Sulzerallee 70, 8404 Winterthur; www.snv.ch o consultata gratuitamente sul sito Internet dell’Organizzazione internazionale di normazione all’indirizzo www.iso.org .
+[^27]: Nuovo testo giusta la cifra I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
+[^28]: Abrogato dalla cifra I dell’O del DFGP del 29 gen. 2014, con effetto dal 31 dic. 2014 (RU 2014 459).
+[^29]: Introdotto dalla cifra I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
+[^30]: Abrogata dalla cifra I dell’O del DFGP del 12 mag. 2023, con effetto dal 1° lug. 2023 (RU 2023 267).
+[^31]: Nuovo testo giusta la cifra I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
+[^32]: Abrogato dalla cifra I dell’O del DFGP del 29 gen. 2014, con effetto dal 31 dic. 2014 (RU 2014 459).
+[^33]: Abrogati dalla cifra I dell’O del DFGP del 29 gen. 2014, con effetto dal 31 dic. 2014 (RU 2014 459).
