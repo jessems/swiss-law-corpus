@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Ordonnance du 27 octobre 1999 sur les émoluments en matière d'état civil (OEEC)"
 short: "OEEC"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-1999-490-20220701-fr-xml-5.xml"
+version: "2024-11-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20241111/fr/xml/fedlex-data-admin-ch-eli-cc-1999-490-20241111-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les émoluments en matière d’état civil
 
 (OEEC)
 
-du 27 octobre 1999 (État le 1<sup>er</sup> juillet 2022)
+du 27 octobre 1999 (État le 11 novembre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -155,9 +155,7 @@ Les émoluments et les débours peuvent être réduits ou remis pour de justes m
 
 <sup>3</sup> Les débours relatifs à la mise à jour du registre de l’état civil qui ne peuvent être mis à la charge d’aucune personne sont supportés par l’office de l’état civil compétent pour l’enregistrement.
 
-###### Art. 14 Exécution
-
-Les décisions d’émolument sont assimilées dans toute la Suisse à des jugements au sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^27].
+###### Art. 14[^27]
 
 ###### Art. 15 Prescription
 
@@ -273,6 +271,11 @@ Aucun émolument n’est perçu pour le transfert des données du registre des f
 | – Inscription de la constitution d’un mandat pour cause d’inaptitude et inscription du lieu de dépôt | 75 |
 | – Modification de l’inscription | 75 |
 | – Radiation de l’inscription | 75 |
+| 24. Adaptation de la graphie du nom au sens de l’art. 99*f* OEC demandée indépendamment d’un fait d’état civil à enregistrer dans le registre de l’état civil: |  |
+| – si la demande est déposée pour une personne seule | 75 |
+| – si la demande est déposée simultanément par deux conjoints ou partenaires enregistrés | 100 |
+| – si un parent ou les deux parents déposent la demande simultanément pour eux-mêmes et leurs enfants | 100 |
+| *L’émolument donne droit à une confirmation de l’office de l’état**civil**que l’adaptation de la graphie du nom a été enregistrée dans le registre de l’état civil.* |  |
 | VI. Prestations effectuées sur la base d’une délégation de compétence de l’autorité cantonale de surveillance de l’état civil |  |
 | *Les émoluments perçus pour des prestations effectuées sur la base d’une délégation de**compétence**de l’autorité cantonale de surveillance de l’état civil sont régis par l’annexe 2.* |  |
 
@@ -345,6 +348,7 @@ Annexe 3
 | 7. Expertise, renseignement juridique ou rapport fournis à la demande d’un office de l’état civil, d’une autorité cantonale de surveillance de l’état civil ou de l’Office fédéral de l’état civil, y compris l’obtention de documents, les investigations menées pour clarifier un fait et le traitement des dossiers confiés à un avocat de confiance ou à un autre expert (art. 5, al. 1, let. h, OEC), par demi-heure | 75 |
 | 8. Audition d’une personne ou d’un couple sur demande d’un office de l’état civil ou d’une autorité cantonale de surveillance de l’état civil pour clarifier les faits indiquant que la personne concernée ne veut manifestement pas fonder une communauté conjugale mais éluder les dispositions sur l’admission et le séjour des étrangers (art. 97*a* CC), y compris l’établissement du rapport si l’autorité compétente rejette la demande du couple en raison de l’abus de droit constaté, par demi-heure | 75 |
 | 9. Transmission de la demande de renseignements sur l’identité des parents biologiques (art. 268*c* CC) et collaboration lors des investigations nécessaires, par demi-heure | 75 |
+| 10. Transmission de la demande à l’office de l’état civil compétent en Suisse et encaissement des émoluments | 30 |
 
 Annexe 4
 
@@ -397,7 +401,7 @@ Annexe 4
 [^24]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3037).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3037).
 [^26]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3919 5109).
-[^27]: RS 281.1
+[^27]: Abrogé par le ch. I de l’O du 26 juin 2024, avec effet au 11 nov. 2024 (RO 2024 334).
 [^28]: Les mod. peuvent être consultées au RO 1999 3480.
 [^29]: RS 211.112.2
 [^30]: Loi du 18 juin 2004 sur le partenariat, RS 211.231

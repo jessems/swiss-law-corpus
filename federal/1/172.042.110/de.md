@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Verordnung vom 27. Oktober 1999 über die Gebühren im Zivilstandswesen (ZStGV)"
 short: "ZStGV"
 lang: "de"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20220701/de/xml/fedlex-data-admin-ch-eli-cc-1999-490-20220701-de-xml-5.xml"
+version: "2024-11-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20241111/de/xml/fedlex-data-admin-ch-eli-cc-1999-490-20241111-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Gebühren im Zivilstandswesen
 
 (ZStGV)
 
-vom 27. Oktober 1999 (Stand am 1. Juli 2022)
+vom 27. Oktober 1999 (Stand am 11. November 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -155,9 +155,7 @@ Gebühren und Auslagen können aus wichtigen Gründen ermässigt oder erlassen w
 
 <sup>3</sup> Können die Auslagen für die Nachführung des Personenstandsregisters niemandem angelastet werden, so trägt sie das für die Beurkundung zuständige Zivilstandsamt.
 
-###### Art. 14 Zwangsvollstreckung
-
-Gebührenverfügungen sind in der ganzen Schweiz den Gerichtsurteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889[^28] gleichgestellt.
+###### Art. 14[^28]
 
 ###### Art. 15 Verjährung
 
@@ -274,7 +272,12 @@ Die Übertragung der Personenstandsdaten aus dem Familienregister in das Persone
 | – Eintragung der Tatsache, dass eine Person einen Vorsorgeauftrag errichtet hat, und Eintragung des Hinterlegungsortes | <br>75 |
 | – Änderung des Eintrags | 75 |
 | – Löschung des Eintrags | 75 |
-| VI. Dienstleistungen aufgrund einer Kompetenzdelegation <br>der kantonalen Aufsichtsbehörde im Zivilstandswesen |  |
+| 24. Anpassung der Namensschreibweise nach Artikel 99*f* ZStV, wenn das entsprechende Gesuch unabhängig von einem im Personenstandsregister zu beurkundenden Zivilstandsereignis gestellt wird: |  |
+| – wenn das Gesuch für eine Einzelperson gestellt wird | 75 |
+| – wenn zwei Personen, die miteinander verheiratet sind oder in einer eingetragenen Partnerschaft leben, gleichzeitig ein Gesuch stellen | 100 |
+| – wenn ein Elternteil oder beide Eltern für sich und seine oder ihre Kinder gleichzeitig ein Gesuch stellt oder stellen | 100 |
+| *In der Gebühr inbegriffen ist eine Bestätigung des Zivilstandsamts, dass die Anpassung der Namensschreibweise im**Personenstands**register**beurkundet worden ist.* |  |
+| VI. Dienstleistungen aufgrund einer Kompetenzdelegation <br> der kantonalen Aufsichtsbehörde im Zivilstandswesen |  |
 | *Die Gebühren für Dienstleistungen, die gestützt auf eine Kompetenzdelegation von der kantonalen Aufsichtsbehörde im* *<br>**Zivilstandswesen erbracht werden, richten sich nach Anhang 2.* |  |
 
 Anhang 2
@@ -348,6 +351,7 @@ Anhang 3
 | 7. Gutachten, Rechtsauskunft oder Bericht auf Verlangen eines Zivilstandsamtes, einer kantonalen Aufsichtsbehörde im Zivilstandswesen oder des Eidgenössischen Amtes für das Zivilstandswesen, einschliesslich Beschaffung von Unterlagen, Ermittlungen zur Klärung eines Sachverhaltes und Behandlung von Dossiers, mit denen ein Vertrauensanwalt oder ein anderer Experte betraut worden ist (Art. 5 Abs. 1 Bst. h ZStV), pro halbe Stunde | <br><br><br><br><br><br>75 |
 | 8. Befragung einer Person oder eines Paares auf Verlangen eines Zivilstandsamtes oder einer kantonalen Aufsichtsbehörde im Zivilstandswesen zur Klärung von Tatsachen, die darauf hindeuten, dass die betroffene Person offensichtlich keine Lebensgemeinschaft begründen, sondern die Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und Ausländern umgehen will (Art. 97*a* ZGB), einschliesslich Erstellung des Berichtes, wenn die zuständige Behörde das Gesuch des betroffenen Paares wegen Rechtsmissbrauchs abweist, pro halbe Stunde | 75 |
 | 9. Weiterleitung des Gesuches um Auskunft über Angaben betreffend die leiblichen Eltern (Art. 268*c* ZGB) sowie Mitwirkung bei den nötigen Abklärungen, pro halbe Stunde | <br><br>75 |
+| 10. Weiterleitung von Gesuchen an das zuständige Zivilstandsamt in derSchweiz sowie Einkassieren der Gebühren | 30 |
 
 Anhang 4
 
@@ -402,7 +406,7 @@ Anhang 4
 [^25]: Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3037).
 [^26]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3037).
 [^27]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3919 5109).
-[^28]: SR 281.1
+[^28]: Aufgehoben durch Ziff. I der V vom 26. Juni 2024, mit Wirkung seit 11. Nov. 2024 (AS 2024 334).
 [^29]: Die Änderungen können unter AS 1999 3480 konsultiert werden.
 [^30]: SR 211.112.2
 [^31]: Partnerschaftsgesetz; SR 211.231

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Ordinanza del 27 ottobre 1999 sugli emolumenti in materia di stato civile (OESC)"
 short: "OESC"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20220701/it/xml/fedlex-data-admin-ch-eli-cc-1999-490-20220701-it-xml-5.xml"
+version: "2024-11-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20241111/it/xml/fedlex-data-admin-ch-eli-cc-1999-490-20241111-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Ordinanza<br>sugli emolumenti in materia di stato civile<br>(OESC)
 
-del 27 ottobre 1999 (Stato 1° luglio 2022)
+del 27 ottobre 1999 (Stato 11 novembre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -153,9 +153,7 @@ Gli emolumenti e i disborsi possono essere ridotti o condonati per motivi import
 
 <sup>3</sup> Se non possono essere addebitati a qualcuno, i disborsi connessi con l’aggiornamento del registro dello stato civile sono a carico dell’ufficio dello stato civile competente per la documentazione.
 
-###### Art. 14 Esecuzione forzata
-
-Le decisioni sugli emolumenti sono assimilate in tutta la Svizzera alle sentenze ai sensi dell’articolo 80 della legge federale dell’11 aprile 1889[^27] sull’esecuzione e sul fallimento.
+###### Art. 14[^27]
 
 ###### Art. 15 Prescrizione
 
@@ -272,6 +270,11 @@ Il trasferimento dei dati personali dal registro delle famiglie al registro dell
 | – Iscrizione della costituzione di un mandato precauzionale e del luogo in cui lo stesso è depositato | <br>75 |
 | – modifica dell’iscrizione | 75 |
 | – cancellazione dell’iscrizione | 75 |
+| 24. Adeguamento della grafia dei nomi secondo l’articolo 99*f* OSC, se la relativa domanda è presentata indipendentemente da un fatto di stato civile da documentare nel registro dello stato civile: |  |
+| – se la domanda è presentata per una persona | 75 |
+| – se la domanda è presentata contemporaneamente da due persone coniugate o che vivono in un’unione domestica registrata | 100 |
+| – se la domanda è presentata da un genitore o da entrambi i genitori per loro e per i loro figli | 100 |
+| *L’emolumento include una conferma dell’ufficio dello stato civile che**l’adeguamento**della grafia dei nomi è stato documentato nel registro dello stato civile**.* |  |
 | VI. Prestazioni fornite in base a una delega di competenza dell’autorità cantonale di vigilanza in materia di stato civile |  |
 | Gli emolumenti riscossi per le prestazioni fornite in base a una delega di competenza dell’autorità cantonale di vigilanza in materia di stato civile sono retti dall’allegato 2 |  |
 
@@ -346,6 +349,7 @@ Allegato 3
 | 7. Perizie, informazioni giuridiche o rapporti su richiesta di un ufficio dello stato civile, di un’autorità cantonale di vigilanza in materia di stato civile oppure dell’Ufficio federale dello stato civile comprese l’ottenimento di documenti, le indagini condotte per accertare un fatto e il trattamento dei dossier da parte di un avvocato di fiducia o di un altro esperto (art. 5 cpv. 1 lett. h OSC), per mezz’ora | 75 |
 | 8. Audizione di una persona o della coppia, su richiesta dell’ufficio dello stato civile o dell’autorità cantonale di vigilanza in materia di stato civile, al fine di accertare fatti che indicano che l’interessato manifestamente non intende costituire l’unione coniugale bensì eludere le disposizioni relative all’ammissione e al soggiorno degli stranieri (art. 97*a* CC), compreso l’allestimento del rapporto, se l’autorità competente respinge la domanda della coppia interessata per abuso di diritto, per mezz’ora | 75 |
 | 9. Trasmissione di una domanda di informazioni sulle generalità dei genitori biologici (art. 268*c* CC) nonché cooperazione negli accertamenti necessari, per mezz’ora | <br><br>75 |
+| 10. Trasmissione di domande all’ufficio dello stato civile competente in Svizzera e riscossione degli emolumenti | 30 |
 
 Allegato 4
 
@@ -398,11 +402,11 @@ Allegato 4
 [^24]: Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3037).
 [^25]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3037).
 [^26]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3919 5109).
-[^27]: RS 281.1
+[^27]: Abrogato dal n. I dell’O del 26 giu. 2024, con effetto dall’11 nov. 2024 (RU 2024 334).
 [^28]: Le mod. possono essere consultate alla RU 1999 3480.
 [^29]: RS 211.112.2
 [^30]: RS 211.112.2
-[^31]: Legge sull’unione domestica registrata; RS 211.231
+[^31]: L sull’unione domestica registrata; RS 211.231
 [^32]: RS 291
 [^33]: RS 211.112.2
 [^34]: RS 211.112.2
