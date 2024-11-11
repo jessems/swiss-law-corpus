@@ -4,8 +4,8 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Ordinanza del 17 ottobre 2018 che istituisce provvedimenti nei confronti del Myanmar"
 lang: "it"
-version: "2024-05-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20240514/it/xml/fedlex-data-admin-ch-eli-cc-2018-560-20240514-it-xml-2.xml"
+version: "2024-11-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20241112/it/xml/fedlex-data-admin-ch-eli-cc-2018-560-20241112-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti nei confronti del Myanmar
 
-del 17 ottobre 2018 (Stato 14 maggio 2024)
+del 17 ottobre 2018 (Stato 12 novembre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -265,8 +265,8 @@ Sono esclusi dalle disposizioni dei numeri 1–3:
 
 [^1]: RS 946.231
 [^2]: Correzione del 25 ago. 2020 (RU 2020 3607).
-[^3]: Nuovo testo giusta il n. I dell’O del 19 mag. 2021, in vigore dal 15 giu. 2021 (RU 2021 283).
-[^4]: Introdotto dal n. I dell’O del 19 mag. 2021, in vigore dal 15 giu. 2021 (RU 2021 283).
+[^3]: Nuovo testo giusta la cifra I dell’O del 19 mag. 2021, in vigore dal 15 giu. 2021 (RU 2021 283).
+[^4]: Introdotto dalla cifra I dell’O del 19 mag. 2021, in vigore dal 15 giu. 2021 (RU 2021 283).
 [^5]: RS 946.202
 [^6]: RS 514.51
 [^7]: RS 946.202.1
@@ -274,6 +274,6 @@ Sono esclusi dalle disposizioni dei numeri 1–3:
 [^9]: RU 2006 2759; 2008 4549; 2012 2885
 [^10]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
 [^11]: [RU 2006 2759; 2008 4549 n. II; 2012 2885]
-[^12]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/213 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^12]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/629 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^13]: RS 514.511
 [^14]: RS 946.202.1 L’all. 3 OBDI può essere consultato all’indirizzo: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli alle esportazioni e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
