@@ -4,8 +4,8 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Ordonnance du 17 octobre 2018 instituant des mesures à l'encontre du Myanmar"
 lang: "fr"
-version: "2024-05-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20240514/fr/xml/fedlex-data-admin-ch-eli-cc-2018-560-20240514-fr-xml-2.xml"
+version: "2024-11-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20241112/fr/xml/fedlex-data-admin-ch-eli-cc-2018-560-20241112-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures à l’encontre du Myanmar
 
-du 17 octobre 2018 (État le 14 mai 2024)
+du 17 octobre 2018 (État le 12 novembre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -194,8 +194,7 @@ Annexe 2
   - 3.6 composants des véhicules mentionnés aux ch. 3.1 à 3.5 spécialement conçus à des fins anti-émeutes.
 - 4
   Explosifs et dispositifs connexes, autres que ceux visés à l’annexe 1 OMG et aux annexes 3 et 5 OCB, comme suit:
-  - 4.1 appareils et dispositifs spécialement conçus pour déclencher des explosions par des moyens électriques ou non électriques, y compris les dispositifs de mise à feu, détonateurs, igniteurs, relais de détonation et cordeaux détonants, et leurs composants spécialement conçus;
-  - font exception les appareils et dispositifs qui sont utilisés dans les produits industriels, par exemple les gonfleurs de coussins d’air de voiture;
+  - 4.1 appareils et dispositifs spécialement conçus pour déclencher des explosions par des moyens électriques ou non électriques, y compris les dispositifs de mise à feu, détonateurs, igniteurs, relais de détonation et cordeaux détonants, et leurs composants spécialement conçus; font exception les appareils et dispositifs qui sont utilisés dans les produits industriels, par exemple les gonfleurs de coussins d’air de voiture;
   - 4.2 charges explosives à découpage linéaire;
   - 4.3
     autres explosifs et substances connexes, comme suit:
@@ -275,6 +274,6 @@ Les ch. 1 à 3 ne s’appliquent pas:
 [^9]: RO 2006 2759; 2008 4549; 2012 2885
 [^10]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
 [^11]: [RO 2006 2759; 2008 4549; 2012 2885]
-[^12]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/213 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^12]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/629 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^13]: RS 514.511
 [^14]: RS 946.202.1 L’annexe 3 de l’OCB peut être consultée sur www.seco.admin.ch > Économie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
