@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2024-09-24"
-source: "https://www.lexfind.ch/tolv/245847/de"
+version: "2024-11-12"
+source: "https://www.lexfind.ch/tolv/247589/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 24. September 2024)
+vom 4. Juli 2017 (Stand 12. November 2024)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 20131
@@ -116,6 +116,7 @@ Beromünster *
 Mauensee *
 Hohenrain *
 Ebikon *
+Altishofen *
 
 4. März 2018
 9. März 2018
@@ -154,6 +155,7 @@ Ebikon *
 20. Juni 2023
 5. Mai 2023
 18. Juni 2023
+23. Januar 2024
 
 3. Juli 2018
 19. März 2019
@@ -192,6 +194,7 @@ Ebikon *
 16. April 2024
 2. Juli 2024
 24. September 2024
+12. November 2024
 
 Nr. 736a
 
@@ -531,6 +534,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Hohenrain"
 Ziff. 1 Abs. 1, Tabelle,
 "Ebikon"
+Ziff. 1 Abs. 1, Tabelle,
+"Altishofen"
 
 Nr. 736a
 Beschlussdatum
@@ -600,6 +605,14 @@ G 2024-046
 eingefügt
 
 G 2024-059
+
+12.11.2024
+
+12.11.2024
+
+eingefügt
+
+G 2024-073
 
 Nr. 736a
 
@@ -959,6 +972,10 @@ Inkrafttreten
 
 24.09.2024
 
+12.11.2024
+
+12.11.2024
+
 Element
 Ziff. 1 Abs. 1, Tabelle,
 "Schwarzenberg"
@@ -976,6 +993,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Hohenrain"
 Ziff. 1 Abs. 1, Tabelle,
 "Ebikon"
+Ziff. 1 Abs. 1, Tabelle,
+"Altishofen"
 
 Änderung
 eingefügt
@@ -1010,3 +1029,7 @@ G 2024-046
 eingefügt
 
 G 2024-059
+
+eingefügt
+
+G 2024-073
