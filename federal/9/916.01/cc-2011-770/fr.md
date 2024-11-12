@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2024-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20241101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20241101-fr-xml-2.xml"
+version: "2024-11-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20241113/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20241113-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’importation de produits agricoles
 
 (Ordonnance sur les importations agricoles, OIAgr)
 
-du 26 octobre 2011 (État le 1<sup>er</sup> novembre 2024)
+du 26 octobre 2011 (État le 13 novembre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -2781,9 +2781,8 @@ Annexe 3
 | Numéro du contingent tarifaire | Désignation de la marchandise | Contingent tarifaire (en tonnes)<br>**[1]** |
 |---|---|---|
 | 26 | Froment (blé) dur, pour l’alimentation humaine | 110 000<br>**[2]** |
-| 27 | Céréales panifiables | 70 000<br>**[2]** |
-| 27.1 | Augmentation temporaire du contingent tarifaire pour 2022 | **40 000** |
-| 27.2 | Augmentation temporaire du contingent tarifaire pour 2022 | 20 000 |
+| 27 | Céréales panifiables | 70 000<br> |
+| 27.1 | Augmentation temporaire du contingent tarifaire pour 2024 | **20 000** |
 | 28 | Céréales secondaire destinées à l’alimentation humaine | 70 000<br>**[2]** |
 | **[1]****Les indications qui dérogent au tarif général sont imprimées en caractères gras. L’importation à partir de zones franches conformément au règlement du 22 décembre 1933 concernant les importations en Suisse des produits des zones franches (RS***0.631.256.934.953***) n’est pas imputée au contingent tarifaire à attribuer.** |  |  |
 | **[2]****Le contingent tarifaire peut être dépassé.** |  |  |
@@ -2811,6 +2810,7 @@ Annexe 4
 | 10 000 t brut | 7 mai – 31 décembre |
 | 15 000 t brut | 3 septembre – 31 décembre |
 | 15 000 t brut | 4 octobre – 31 décembre |
+| 20 000 t brut | 13 novembre – 31 décembre |
 
 Annexe 5
 
