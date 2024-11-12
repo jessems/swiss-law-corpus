@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2024-05-29"
-source: "https://www.lexfind.ch/tolv/239718/fr"
+version: "2024-11-13"
+source: "https://www.lexfind.ch/tolv/247603/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 mai 2024
+Dernières modifications au 13 novembre 2024
 
 Règlement sur les commissions
 officielles
@@ -126,14 +126,15 @@ bb) la commission de dégustation chargée de procéder à la contre-expertise;
 cc) la commission technique des arbres;
 dd) la commission consultative de la diversité biologique;
 ee) la commission consultative instituée par l’article 37 de la loi sur la faune;
-ff) la commission consultative instituée par le règlement sur la passation des marchés publics. (70)
+ff) la commission consultative instituée par le règlement sur la passation des marchés publics; (70)
+gg) la commission d’attribution de subventions en faveur du développement d'un plan hydrogène cantonal. (76)
 Art. 6(70) Département de la santé et des mobilités
 Dépendent du département de la santé et des mobilités :
 a) la commission consultative en matière de planification hospitalière;
-b) la commission consultative des transports sanitaires urgents et de l’aide sanitaire associée;
 Source SILGENEVE PUBLIC, 2
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+b) la commission consultative des transports sanitaires urgents et de l’aide sanitaire associée;
 c) la commission de coordination du réseau de soins;
 d) la commission consultative en matière d'addictions;
 e) la commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de
@@ -272,7 +273,10 @@ Suppléance
 1 En cas d’absence prévue d’un titulaire, lorsque la loi ou le règlement prévoit la désignation de membres
 suppléants, la présidence détermine quel membre suppléant doit être convoqué.
 2 Sous réserve de la séance constitutive de la commission, un membre suppléant ne peut siéger qu’en cas
-d’absence d’un membre titulaire. Cette limitation ne vaut pas pour les sous-commissions lors d’examens oraux.
+d’absence d’un membre titulaire.(75)
+3 La limitation fixée à l'alinéa 2 ne vaut pas pour :
+a) les sous-commissions lors d’examens oraux;
+b) la commission électorale centrale.(75)
 Art. 20
 Ordre du jour
 1 Un ordre du jour est établi par la présidence, qui le fait parvenir aux membres en même temps que la
@@ -323,13 +327,13 @@ par heure :
 a) instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions; (36)
 b) chambre des architectes et des ingénieurs;(36)
 c) commission de surveillance des professions de la santé et des droits des patients. (36)
-4 En dérogation à l’alinéa 2, les membres de l’instance d’indemnisation prévue par la loi fédérale sur l’aide aux
-victimes d’infractions sont rémunérés à raison de 125 francs par heure.(36)
 Source SILGENEVE PUBLIC, 5
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
-5 En dérogation à l'alinéa 2, les membres et les suppléants de la commission de surveillance des professions
+4 En dérogation à l’alinéa 2, les membres de l’instance d’indemnisation prévue par la loi fédérale sur l’aide aux
 
+victimes d’infractions sont rémunérés à raison de 125 francs par heure.(36)
+5 En dérogation à l'alinéa 2, les membres et les suppléants de la commission de surveillance des professions
 de la santé et des droits des patients sont rémunérés à raison de 85 francs par heure.(16)
 6 En dérogation à l’alinéa 1, le membre de la commission foncière agricole, exerçant la fonction de secrétairejuriste en application de l’article 2, alinéa 2, du règlement d’exécution de la loi d’application de la loi fédérale
 sur le droit foncier rural, du 26 janvier 1994, est rémunéré pour les travaux extraordinaires effectués, tels que
@@ -357,7 +361,7 @@ heure d'étude de dossiers et de séance.(67)
 département auquel la personne est rattachée par voie de convention pro rata temporis sur la base de son
 traitement.(72)
 14 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la
-commission au secrétariat général du département auquel la commission est rattachée. (72)
+commission au secrétariat général du département auquel la commission est rattachée.(72)
 Art. 25
 Tâches extraordinaires
 1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de
@@ -385,12 +389,11 @@ remboursement aux membres de la commission des frais extraordinaires liés à l�
 2 Les frais envisagés sont soumis à l’autorité compétente avant d’être engagés.
 3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à
 l’article 24, alinéa 14.(72)
-Art. 29
-
-Membres de la fonction publique
 Source SILGENEVE PUBLIC, 6
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+Art. 29
+Membres de la fonction publique
 Les dispositions relatives au personnel de l’administration cantonale concernant l’exercice d’une activité
 accessoire sont applicables.
 Art. 30
@@ -455,7 +458,6 @@ Modifications :
 a. : 6/k (d. : 6/l-w >> 6/k-v)
 4. n. : 3/y
 5. a. : 4/j, 4/k
-6. n. : 8/t; n.t. : 8/s
 
 Date
 d'adoption
@@ -477,14 +479,13 @@ vigueur
 
 12.01.2011
 06.04.2011
-15.06.2011
 
 20.01.2011
 14.04.2011
-23.06.2011
 Source SILGENEVE PUBLIC, 7
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+6. n. : 8/t; n.t. : 8/s
 7. a. : 4/v
 8. a. : 4/w
 9. n. : (d. : 24/6 >> 24/7) 24/6
@@ -539,14 +540,15 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 (25/4, 28/3)
 49. n.t. : 4, 7
 50. n. : 2/g
-51. n. : 4/rr
 
+15.06.2011
 21.09.2011
 22.02.2012
 28.03.2012
 09.05.2012
 29.06.2012
 
+23.06.2011
 29.09.2011
 29.02.2012
 04.04.2012
@@ -643,14 +645,13 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 
 08.05.2019
 21.08.2019
-15.01.2020
 
 11.05.2019
 28.08.2019
-18.01.2020
 Source SILGENEVE PUBLIC, 8
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+51. n. : 4/rr
 52. n. : 18A, 22A
 53. n. : 1/c, 2/h; a. : 1 (d. : 8A >> 1)
 54. n.t. : 2/g
@@ -681,7 +682,10 @@ a. : 8/d (d. : 8/e-k >> 8/d-j), 31/2
 n.t. : 25/4, 28/3
 73. a. : 2/a (d. : 2/b-i >> 2/a-h)
 74. n. : 8/k
+75. n. : 19/3; n.t. : 19/2
+76. n. : 5/gg
 
+15.01.2020
 30.09.2020
 14.10.2020
 25.11.2020
@@ -690,6 +694,7 @@ n.t. : 25/4, 28/3
 10.03.2021
 30.04.2021
 
+18.01.2020
 06.10.2020
 17.10.2020
 02.12.2020
@@ -734,8 +739,12 @@ n.t. : 25/4, 28/3
 
 20.12.2023
 22.05.2024
+06.11.2024
+06.11.2024
 
 01.01.2024
 29.05.2024
+13.11.2024
+13.11.2024
 
 Source SILGENEVE PUBLIC, 9
