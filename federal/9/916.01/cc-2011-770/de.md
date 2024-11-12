@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2024-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20241101/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20241101-de-xml-2.xml"
+version: "2024-11-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20241113/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20241113-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Einfuhr von landwirtschaftlichen Erzeugnissen
 
 (Agrareinfuhrverordnung, AEV)
 
-vom 26. Oktober 2011 (Stand am 1. November 2024)
+vom 26. Oktober 2011 (Stand am 13. November 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -2788,9 +2788,7 @@ Anhang 3
 | 26 | Hartweizen, zur menschlichen Ernährung | 110 000 |
 |  |  | **[2]** |
 | 27 | Brotgetreide | 70 000 |
-|  |  | **[2]** |
-| 27.1 | Vorübergehende Erhöhung des Zollkontingents für 2022 | 40 000 |
-| 27.2 | Vorübergehende Erhöhung des Zollkontingents für 2022 | 20 000 |
+| 27.1 | Vorübergehende Erhöhung des Zollkontingents für 2024 | 20 000 |
 | 28 | Grobgetreide zur menschlichen Ernährung | 70 000 |
 |  |  | **[2]** |
 | [tab]**[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen****<br>nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der Erzeugnisse der Freizonen in die Schweiz (SR***0.631.256.934.953***) werden nicht an die zu verteilende Kontingentsmenge angerechnet.**[tab]**[2] Die Überschreitung der Zollkontingentsmenge ist möglich** |  |  |
@@ -2819,6 +2817,7 @@ Anhang 4
 | 10 000 t brutto | 7. Mai – 31. Dezember |
 | 15 000 t brutto | 3. September – 31. Dezember |
 | 15 000 t brutto | 4. Oktober – 31. Dezember |
+| 20 000 t brutto | 13. November – 31. Dezember |
 
 Anhang 5
 
