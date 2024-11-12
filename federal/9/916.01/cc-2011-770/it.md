@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2024-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20241101/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20241101-it-xml-2.xml"
+version: "2024-11-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20241113/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20241113-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione di prodotti agricoli
 
 (Ordinanza sulle importazioni agricole, OIAgr)
 
-del 26 ottobre 2011 (Stato 1° novembre 2024)
+del 26 ottobre 2011 (Stato 13 novembre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -2800,8 +2800,7 @@ Allegato 3
 | 26 | Grano duro, per l’alimentazione umana | 110 000 |
 |  |  | **[2]** |
 | 27 | Cereali panificabili | 70 000 |
-| 27.1 | Aumento temporaneo<br>del contingente doganale per il 2022 | 40 000 |
-| 27.2 | Aumento temporaneo del contingente doganale <br>per il 2022 | 20 000 |
+| 27.1 | Aumento temporaneo del contingente doganale per il 2024 | **20 000** |
 | 28 | Cereali grezzi per l’alimentazione umana | 70 000 |
 |  |  | **[2]** |
 | **[1]****In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS***0.631.256.934.953***) non vengono computate sul contingente da ripartire.** |  |  |
@@ -2832,6 +2831,7 @@ Allegato 4
 | 10 000 t lorde | 7 maggio – 31 dicembre |
 | 15 000 t lorde | 3 settembre – 31 dicembre |
 | 15 000 t lorde | 4 ottobre – 31 dicembre |
+| 20 000 t lorde | 13 novembre – 31 dicembre |
 
 Allegato 5
 
