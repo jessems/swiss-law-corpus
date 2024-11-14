@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "431.0.16"
 title: "Verordnung über die Einschreibegebühr der Studierenden und der Hörerinnen und Hörer der Universität Freiburg"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.0.16/versions/5203/show_as_json"
+version: "2024-11-15"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.0.16/versions/8065/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6591"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Einschreibegebühr der Studierenden und der Hörerinnen und Hörer der Universität Freiburg
 
-vom 07.11.2017 (Fassung in Kraft getreten am 01.01.2018)
+vom 07.11.2017 (Fassung in Kraft getreten am 15.11.2024)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>1</sup> Für Studierende beträgt die Einschreibegebühr:
 
-- a) 720 Franken pro Semester für Studierende, die schweizerische oder liechtensteinische Staatsangehörige sind, für ausländische Studierende, deren Eltern ihren Wohnsitz in der Schweiz oder in Liechtenstein haben, und für ausländische Studierende mit einer Niederlassungsbewilligung;
+- a) 720 Franken pro Semester für Studierende schweizerischer oder liechtensteinischer Staatsangehörigkeit und für Studierende ausländischer Staatsangehörigkeit, die zum Zeitpunkt des Erwerbs ihres Zulassungsausweises ihren gesetzlichen Wohnsitz in der Schweiz oder in Liechtenstein hatten;
 - b) 870 Franken pro Semester für die übrigen Studierenden.
 
 ###### Art. 4
@@ -91,9 +91,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 07.11.2017 | Erlass | Grunderlass | 01.01.2018 | 2017_091 |
+| 29.10.2024 | Art. 3 Abs. 1, a) | geändert | 15.11.2024 | 2024_084 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 07.11.2017 | 01.01.2018 | 2017_091 |
+| Art. 3 Abs. 1, a) | geändert | 29.10.2024 | 15.11.2024 | 2024_084 |
