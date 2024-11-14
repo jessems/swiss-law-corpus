@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "431.0.16"
 title: "Verordnung über die Einschreibegebühr der Studierenden und der Hörerinnen und Hörer der Universität Freiburg"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.0.16/versions/5203/show_as_json"
+version: "2024-11-15"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.0.16/versions/8065/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6591"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la taxe d'inscription des étudiants et étudiantes et des auditeurs et auditrices de l'Université de Fribourg
 
-du 07.11.2017 (version entrée en vigueur le 01.01.2018)
+du 07.11.2017 (version entrée en vigueur le 15.11.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -49,7 +49,7 @@ Arrête:
 
 <sup>1</sup> Pour les étudiants et étudiantes, la taxe d'inscription se monte à:
 
-- a) 720 francs par semestre pour les étudiants et étudiantes de nationalité suisse ou liechtensteinoise, pour les étudiants et étudiantes étrangers dont les parents sont domiciliés en Suisse ou au Liechtenstein ainsi que pour les étudiants et étudiantes étrangers au bénéfice d'une autorisation d'établissement;
+- a) 720 francs par semestre pour les étudiants et étudiantes de nationalité suisse ou liechtensteinoise et pour les étudiants et étudiantes de nationalité étrangère qui avaient leur domicile légal en Suisse ou au Liechtenstein au moment de l'obtention de leur certificat d'accès aux études;
 - b) 870 francs par semestre pour les autres étudiants et étudiantes.
 
 ###### Art. 4
@@ -91,9 +91,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 07.11.2017 | Acte | acte de base | 01.01.2018 | 2017_091 |
+| 29.10.2024 | Art. 3 al. 1, a) | modifié | 15.11.2024 | 2024_084 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 07.11.2017 | 01.01.2018 | 2017_091 |
+| Art. 3 al. 1, a) | modifié | 29.10.2024 | 15.11.2024 | 2024_084 |
