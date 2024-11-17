@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Ordonnance du 28 avril 2004 sur l'état civil (OEC)"
 short: "OEC"
 lang: "fr"
-version: "2024-11-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20241111/fr/xml/fedlex-data-admin-ch-eli-cc-2004-362-20241111-fr-xml-3.xml"
+version: "2024-11-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20241118/fr/xml/fedlex-data-admin-ch-eli-cc-2004-362-20241118-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’état civil
 
 (OEC)
 
-du 28 avril 2004 (État le 11 novembre 2024)
+du 28 avril 2004 (État le 18 novembre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -351,15 +351,15 @@ Lorsqu’il est reconnu par le père et qu’il ne s’agit pas du premier enfan
 
 <sup>2</sup> Dans les cas visés à l’art. 30*b,* al. 4, CC, le consentement du représentant légal doit être donné par écrit. Les personnes qui donnent leur consentement doivent justifier leur pouvoir de représentation et les signatures doivent être légalisées.
 
-<sup>3</sup> Si la personne déclarante ou le représentant légal démontre que son déplacement à l’office de l’état civil ne peut manifestement pas être exigé, la déclaration ou le consentement peut être reçu dans un autre lieu, notamment dans un établissement hospitalier, médico-social ou d’exécution des peines.
+<sup>3</sup> Si la personne déclarante ou le représentant légal démontre que son déplacement à l’office de l’état civil ne peut manifestement pas être exigé, la déclaration ou le consentement peut être reçu dans un autre lieu, notamment dans un établissement hospitalier, médico-social ou d’exécution des peines.[^68]
 
 # Chapitre 3 Procédure d’enregistrement
 
 ## Section 1 Dispositions générales
 
-###### Art. 15[^68] Principes
+###### Art. 15[^69] Principes
 
-<sup>1</sup> Nul ne peut être saisi plus d’une fois dans le registre de l’état civil. L’art. 15*b* est réservé.[^69]
+<sup>1</sup> Nul ne peut être saisi plus d’une fois dans le registre de l’état civil. L’art. 15*b* est réservé.[^70]
 
 <sup>2</sup> Aucun fait d’état civil ne peut être enregistré dans le registre de l’état civil si la personne concernée n’y est pas saisie et que ses données ne sont pas à jour, sauf naissance d’un enfant trouvé (art. 10) ou décès d’une personne inconnue.
 
@@ -369,7 +369,7 @@ Lorsqu’il est reconnu par le père et qu’il ne s’agit pas du premier enfan
 
 <sup>5</sup> Les données de toutes les personnes concernées par un fait d’état civil sont mises à jour lors de l’enregistrement de ce fait.
 
-###### Art. 15a[^70] Saisie dans le registre de l’état civil
+###### Art. 15a[^71] Saisie dans le registre de l’état civil
 
 <sup>1</sup> Toute personne est saisie dans le registre de l’état civil à l’annonce de sa naissance.
 
@@ -379,39 +379,39 @@ Un ressortissant étranger dont les données ne sont pas disponibles est saisi l
 
 - a. est concerné par un fait ou une déclaration d’état civil qui doit être enregistré en Suisse;
 - b. dépose une demande d’acquisition de la nationalité suisse;
-- c. demande d’inscrire le fait qu’il a constitué un mandat pour cause d’inaptitude (art. 8, let. k, ch. 1).[^71]
+- c. demande d’inscrire le fait qu’il a constitué un mandat pour cause d’inaptitude (art. 8, let. k, ch. 1).[^72]
 
-<sup>2bis</sup> …[^72]
+<sup>2bis</sup> …[^73]
 
 <sup>3</sup> Si la présentation des documents nécessaires à la saisie d’un ressortissant étranger dans le registre de l’état civil s’avère impossible ou ne peut être raisonnablement exigée, l’officier de l’état civil examine la possibilité de recevoir une déclaration conformément à l’art. 41, al. 1, CC.
 
-<sup>4</sup> Si la saisie découle d’une naissance ou d’une reconnaissance et que les données sur les parents ne peuvent être établies en temps utile à satisfaction de droit, l’officier de l’état civil peut exceptionnellement renoncer, dans des cas fondés, à saisir certaines données de leur état civil.[^73]
+<sup>4</sup> Si la saisie découle d’une naissance ou d’une reconnaissance et que les données sur les parents ne peuvent être établies en temps utile à satisfaction de droit, l’officier de l’état civil peut exceptionnellement renoncer, dans des cas fondés, à saisir certaines données de leur état civil.[^74]
 
-<sup>4bis</sup> Aucune exception n’est admise pour les noms, prénoms, sexes et dates de naissance. Si ces données ne peuvent être établies en temps utile à satisfaction de droit, l’officier de l’état civil peut exceptionnellement, dans des cas fondés, saisir les noms, prénoms, sexes et dates de naissance des parents dans le registre de l’état civil avec la mention «données non vérifiées».[^74]
+<sup>4bis</sup> Aucune exception n’est admise pour les noms, prénoms, sexes et dates de naissance. Si ces données ne peuvent être établies en temps utile à satisfaction de droit, l’officier de l’état civil peut exceptionnellement, dans des cas fondés, saisir les noms, prénoms, sexes et dates de naissance des parents dans le registre de l’état civil avec la mention «données non vérifiées».[^75]
 
 <sup>5</sup> Si la saisie prévue à l’al. 2 découle de l’enregistrement d’un décès, l’officier de l’état civil peut exceptionnellement renoncer, dans des cas fondés, à saisir sans délai certaines données de l’état civil du défunt.
 
 <sup>6</sup> La séquence de données peut être complétée ultérieurement sur présentation des documents manquants.
 
-###### Art. 15b[^75] Saisie d’identités supplémentaires dans le registre de l’état civil
+###### Art. 15b[^76] Saisie d’identités supplémentaires dans le registre de l’état civil
 
 <sup>1</sup>
 
 Les personnes ci-après peuvent être saisies dans le registre de l’état civil sous une ou plusieurs identités supplémentaires:
 
-- a. les personnes à protéger, en application de l’art. 5, let. e, de la loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins (Ltém)[^76];
+- a. les personnes à protéger, en application de l’art. 5, let. e, de la loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins (Ltém)[^77];
 - b. les collaborateurs du Service de protection des témoins, en application de l’art. 19, al. 4, Ltém;
-- c. les personnes qui agissent comme agents infiltrés au sens de l’art. 285*a* du code de procédure pénale[^77], de l’art. 73 de la procédure pénale militaire du 23 mars 1979[^78] ou du droit cantonal;
-- d. les personnes dotées d’une identité d’emprunt en vertu de l’art. 14*c* de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^79];
-- e. les personnes qui recherchent et évaluent des informations sur l’étranger importantes en matière de politique de sécurité en vertu de l’art. 1, let. a, de la loi fédérale du 3 octobre 2008 sur le renseignement civil[^80] et qui recourent à cet effet à des papiers d’identité fictifs et des assertions trompeuses en vertu de l’art. 16, al. 1, de l’ordonnance du 4 décembre 2009 sur le Service de renseignement de la Confédération[^81].
+- c. les personnes qui agissent comme agents infiltrés au sens de l’art. 285*a* du code de procédure pénale[^78], de l’art. 73 de la procédure pénale militaire du 23 mars 1979[^79] ou du droit cantonal;
+- d. les personnes dotées d’une identité d’emprunt en vertu de l’art. 14*c* de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^80];
+- e. les personnes qui recherchent et évaluent des informations sur l’étranger importantes en matière de politique de sécurité en vertu de l’art. 1, let. a, de la loi fédérale du 3 octobre 2008 sur le renseignement civil[^81] et qui recourent à cet effet à des papiers d’identité fictifs et des assertions trompeuses en vertu de l’art. 16, al. 1, de l’ordonnance du 4 décembre 2009 sur le Service de renseignement de la Confédération[^82].
 
 <sup>2</sup> Les demandes de saisie d’une ou plusieurs identités supplémentaires dans le registre de l’état civil indiquent les données à saisir et les bases légales pertinentes. Elles sont déposées dans leur version originale, sous forme écrite et signées.
 
-<sup>3</sup> Les autorités fédérales déposent leurs demandes auprès de l’Unité Infostar (UIS) de l’Office fédéral de la justice (OFJ).[^82]
+<sup>3</sup> Les autorités fédérales déposent leurs demandes auprès de l’Unité Infostar (UIS) de l’Office fédéral de la justice (OFJ).[^83]
 
-<sup>4</sup> Les autorités cantonales déposent leurs demandes auprès de l’Office fédéral de la police. Celui-ci vérifie l’identité de l’autorité requérante et transmet la demande à l’UIS.[^83]
+<sup>4</sup> Les autorités cantonales déposent leurs demandes auprès de l’Office fédéral de la police. Celui-ci vérifie l’identité de l’autorité requérante et transmet la demande à l’UIS.[^84]
 
-<sup>5</sup> La saisie des données, les obligations d’annoncer, les communications officielles et la divulgation des données sont soumises aux instructions données au cas par cas par l’UIS.[^84]
+<sup>5</sup> La saisie des données, les obligations d’annoncer, les communications officielles et la divulgation des données sont soumises aux instructions données au cas par cas par l’UIS.[^85]
 
 ###### Art. 16 Examen
 
@@ -421,23 +421,23 @@ L’autorité de l’état civil:
 
 - a. examine si elle est compétente;
 - b. s’assure de l’identité et de la capacité civile des personnes concernées;
-- c.[^85] vérifie que les données disponibles …[^86] et les indications à enregistrer sont exactes, complètes et conformes à l’état actuel.
+- c.[^86] vérifie que les données disponibles …[^87] et les indications à enregistrer sont exactes, complètes et conformes à l’état actuel.
 
 <sup>2</sup> Les personnes concernées doivent produire les pièces requises. Celles-ci ne doivent pas dater de plus de six mois. Si l’obtention de tels documents s’avère impossible ou ne peut manifestement être exigée, des documents plus anciens sont admis dans des cas fondés.
 
-<sup>3</sup> …[^87]
+<sup>3</sup> …[^88]
 
-<sup>4</sup> Il n’est pas nécessaire de produire des documents pour prouver des faits d’état civil qui sont disponibles …[^88].[^89]
+<sup>4</sup> Il n’est pas nécessaire de produire des documents pour prouver des faits d’état civil qui sont disponibles …[^89].[^90]
 
 <sup>5</sup> L’autorité de l’état civil informe et conseille les personnes concernées, met en œuvre, au besoin, des recherches supplémentaires et peut exiger la collaboration des personnes concernées.
 
-<sup>6</sup> Les cantons peuvent prévoir que les documents soient soumis à l’autorité de surveillance pour vérification lorsque des ressortissants étrangers sont saisis dans le registre de l’état civil conformément à l’art. 15*a*, al. 2.[^90]
+<sup>6</sup> Les cantons peuvent prévoir que les documents soient soumis à l’autorité de surveillance pour vérification lorsque des ressortissants étrangers sont saisis dans le registre de l’état civil conformément à l’art. 15*a*, al. 2.[^91]
 
-<sup>7</sup> L’autorité de l’état civil dénonce aux autorités de poursuites cantonales compétentes les infractions pénales qu’elle constate dans l’exercice de ses fonctions (art. 43*a*, al. 3<sup>bis</sup>, CC); elle leur remet les documents pour lesquels il existe un doute fondé qu’ils sont falsifiés ou utilisés illégalement. Ces autorités prennent sans délai les mesures de protection nécessaires.[^91]
+<sup>7</sup> L’autorité de l’état civil dénonce aux autorités de poursuites cantonales compétentes les infractions pénales qu’elle constate dans l’exercice de ses fonctions (art. 43*a*, al. 3<sup>bis</sup>, CC); elle leur remet les documents pour lesquels il existe un doute fondé qu’ils sont falsifiés ou utilisés illégalement. Ces autorités prennent sans délai les mesures de protection nécessaires.[^92]
 
-<sup>8</sup> Lorsqu’elle a des raisons de croire qu’un mariage ou un partenariat enregistré est entaché d’un vice entraînant la nullité, l’autorité de l’état civil est tenue d’informer l’autorité compétente pour intenter l’action en annulation (art. 106, al. 1, 2<sup>e</sup> phrase, CC, et art. 9, al. 2, 2<sup>e</sup> phrase, LPart); elle en avise l’autorité de surveillance.[^92]
+<sup>8</sup> Lorsqu’elle a des raisons de croire qu’un mariage ou un partenariat enregistré est entaché d’un vice entraînant la nullité, l’autorité de l’état civil est tenue d’informer l’autorité compétente pour intenter l’action en annulation (art. 106, al. 1, 2<sup>e</sup> phrase, CC, et art. 9, al. 2, 2<sup>e</sup> phrase, LPart); elle en avise l’autorité de surveillance.[^93]
 
-###### Art. 16a[^93] Confirmation de l’exactitude
+###### Art. 16a[^94] Confirmation de l’exactitude
 
 <sup>1</sup>
 
@@ -446,7 +446,7 @@ L’officier de l’état civil peut demander aux personnes concernées une conf
 - a. lorsqu’il saisit un ressortissant étranger dans le registre de l’état civil;
 - b. lorsqu’il vérifie l’état des données disponibles.
 
-<sup>2</sup> Avant de recevoir la confirmation de l’exactitude des données, l’officier de l’état civil rend la personne attentive aux conséquences pénales de l’obtention frauduleuse d’une constatation fausse (art. 253 du code pénal[^94]). L’établissement de la confirmation et sa réception sont gratuits.
+<sup>2</sup> Avant de recevoir la confirmation de l’exactitude des données, l’officier de l’état civil rend la personne attentive aux conséquences pénales de l’obtention frauduleuse d’une constatation fausse (art. 253 du code pénal[^95]). L’établissement de la confirmation et sa réception sont gratuits.
 
 <sup>3</sup> La confirmation de l’exactitude des données est signée par la personne concernée ou par son représentant légal. Sauf cas exceptionnels particulièrement fondés, la signature est apposée en présence d’un officier de l’état civil.
 
@@ -463,9 +463,9 @@ L’autorité de surveillance peut admettre que, dans un cas d’espèce, la pre
 
 <sup>2</sup> L’officier de l’état civil invite expressément la personne qui procède à la déclaration à dire la vérité, la rend attentive aux conséquences pénales d’une fausse déclaration et légalise sa signature.
 
-<sup>3</sup> Lorsque l’autorité de surveillance se déclare incompétente, elle rend une décision formelle et invite la personne concernée à saisir les tribunaux compétents pour constater son état civil.[^95]
+<sup>3</sup> Lorsque l’autorité de surveillance se déclare incompétente, elle rend une décision formelle et invite la personne concernée à saisir les tribunaux compétents pour constater son état civil.[^96]
 
-###### Art. 18[^96] Signature
+###### Art. 18[^97] Signature
 
 <sup>1</sup>
 
@@ -473,26 +473,26 @@ Les actes suivants doivent être signés à la main et en présence de la person
 
 - a. le consentement à la reconnaissance (art. 11, al. 4);
 - b. la déclaration de reconnaissance d’un enfant (art. 11, al. 5 et 6);
-- b<sup>bis</sup>.[^97] la déclaration concernant l’autorité parentale conjointe (art. 11*b*, al. 1);
-- c.[^98] la déclaration concernant le nom avant le mariage ou suite à l’enregistrement du partenariat à l’étranger (art. 12, al. 3);
-- d.[^99] …
+- b<sup>bis</sup>.[^98] la déclaration concernant l’autorité parentale conjointe (art. 11*b*, al. 1);
+- c.[^99] la déclaration concernant le nom avant le mariage ou suite à l’enregistrement du partenariat à l’étranger (art. 12, al. 3);
+- d.[^100] …
 - e. la déclaration concernant le nom après la dissolution du mariage (art. 13, al. 2);
 - f. la déclaration concernant le nom après la dissolution du partenariat enregistré (art. 13*a*, al. 2);
 - g. la déclaration concernant le nom au sens de l’art. 8*a*, titre final, CC (art. 14*a*, al. 2);
-- h.[^100] la déclaration concernant le changement de sexe et, le cas échéant, de prénoms inscrits dans le registre de l’état civil (art. 14*b,* al. 1);
-- h<sup>bis</sup>.[^101] le consentement à la déclaration concernant le changement de sexe inscrit dans le registre de l’état civil (art. 14*b,* al. 2);
+- h.[^101] la déclaration concernant le changement de sexe et, le cas échéant, de prénoms inscrits dans le registre de l’état civil (art. 14*b,* al. 1);
+- h<sup>bis</sup>.[^102] le consentement à la déclaration concernant le changement de sexe inscrit dans le registre de l’état civil (art. 14*b,* al. 2);
 - i. la confirmation de l’exactitude des données (art. 16*a*);
 - j. la déclaration valant preuve de données non litigieuses (art. 17);
-- k.[^102] la déclaration du nom de l’enfant (art. 37, al. 5, et 37*a*, al. 6);
+- k.[^103] la déclaration du nom de l’enfant (art. 37, al. 5, et 37*a*, al. 6);
 - l. le consentement de l’enfant au changement de nom (art. 37*b*, al. 2);
-- m.[^103] la déclaration relative aux conditions du mariage (art. 65, al. 1 et 2);
+- m.[^104] la déclaration relative aux conditions du mariage (art. 65, al. 1 et 2);
 - n. la confirmation du mariage (art. 71, al. 4);
-- o.[^104] la déclaration de conversion du partenariat enregistré en mariage (art. 75*n*, al. 4, et 75*o*, al. 1, let. c);
-- p.[^105] …
+- o.[^105] la déclaration de conversion du partenariat enregistré en mariage (art. 75*n*, al. 4, et 75*o*, al. 1, let. c);
+- p.[^106] …
 
 <sup>2</sup> Si une personne disposée à signer n’est pas en état de le faire, le fonctionnaire compétent selon l’art. 4 ou 5 atteste cette disposition par écrit en indiquant le motif du défaut de signature.
 
-###### Art. 18a[^106] Légalisation
+###### Art. 18a[^107] Légalisation
 
 <sup>1</sup> Le fonctionnaire compétent selon l’art. 4 ou 5 légalise les signatures dans les cas prévus par la présente ordonnance. Il s’assure juste auparavant de l’identité du signataire.
 
@@ -500,11 +500,11 @@ Les actes suivants doivent être signés à la main et en présence de la person
 
 <sup>3</sup> S’il existe un doute sur l’authenticité de la signature ou s’il ne ressort pas clairement du document qu’il a été établi par l’autorité compétente, le fonctionnaire peut demander aux services compétents en Suisse ou à l’étranger de procéder à la légalisation du document.
 
-###### Art. 19[^107] Délai d’enregistrement des données de l’état civil
+###### Art. 19[^108] Délai d’enregistrement des données de l’état civil
 
 Les données de l’état civil dûment établies sont enregistrées sans délai.
 
-###### Art. 19a[^108] Inexactitudes
+###### Art. 19a[^109] Inexactitudes
 
 <sup>1</sup> Les autorités, notamment les offices de l’état civil, sont tenues de signaler les inexactitudes à l’autorité de surveillance.
 
@@ -514,7 +514,7 @@ Les données de l’état civil dûment établies sont enregistrées sans délai
 
 ## Section 2 Compétences
 
-###### Art. 20[^109] Naissances
+###### Art. 20[^110] Naissances
 
 <sup>1</sup> La naissance est enregistrée dans l’arrondissement de l’état civil où elle a eu lieu.
 
@@ -524,7 +524,7 @@ Les données de l’état civil dûment établies sont enregistrées sans délai
 
 <sup>4</sup> Si la filiation, le lieu ou l’heure de naissance de l’enfant sont établis ultérieurement, l’enregistrement effectué selon l’al. 3 est radié sur décision de l’autorité de surveillance et la naissance est enregistrée à nouveau.
 
-###### Art. 20a[^110] Décès
+###### Art. 20a[^111] Décès
 
 <sup>1</sup> Le décès est enregistré dans l’arrondissement de l’état civil où il a eu lieu.
 
@@ -538,19 +538,19 @@ Les données de l’état civil dûment établies sont enregistrées sans délai
 
 <sup>6</sup> Si l’identité du défunt est établie ultérieurement, l’office de l’état civil compétent l’indique en complément dans l’enregistrement effectué selon l’al. 5 sur décision de l’autorité de surveillance et enregistre à nouveau le décès.
 
-###### Art. 20b[^111] Cas particuliers de naissances et de décès
+###### Art. 20b[^112] Cas particuliers de naissances et de décès
 
-<sup>1</sup> La compétence d’enregistrer les naissances et les décès qui se produisent à bord d’aéronefs ou de navires est régie par les art. 18 et 19 de l’ordonnance du 22 janvier 1960 sur les droits et devoirs du commandant d’aéronef[^112] ou par l’art. 56 de la loi fédérale du 23 septembre 1953 sur la navigation maritime sous pavillon suisse[^113].
+<sup>1</sup> La compétence d’enregistrer les naissances et les décès qui se produisent à bord d’aéronefs ou de navires est régie par les art. 18 et 19 de l’ordonnance du 22 janvier 1960 sur les droits et devoirs du commandant d’aéronef[^113] ou par l’art. 56 de la loi fédérale du 23 septembre 1953 sur la navigation maritime sous pavillon suisse[^114].
 
 <sup>2</sup> Si la mort d’une personne dont le corps n’a pas été retrouvé est tenue pour certaine, l’office de l’état civil de l’arrondissement du lieu probable du décès enregistre le décès sur ordre du juge (art. 34 et 42 CC).
 
 <sup>3</sup> Les naissances et les décès survenus à l’étranger pour lesquels aucun acte d’état civil ne peut être présenté sont enregistrés sur ordre du juge par l’office de l’état civil du siège du tribunal compétent selon le droit cantonal (art. 40, al. 1, let. a).
 
-###### Art. 21[^114] Mariages et déclarations[^115]
+###### Art. 21[^115] Mariages et déclarations[^116]
 
-<sup>1</sup> La célébration du mariage et la réception de la déclaration de volonté de convertir un partenariat enregistré en mariage, de la déclaration de reconnaissance d’un enfant, de la déclaration concernant le nom et de la déclaration concernant le changement de sexe inscrit dans le registre de l’état civil sont enregistrées à l’office de l’état civil qui a procédé à l’acte.[^116]
+<sup>1</sup> La célébration du mariage et la réception de la déclaration de volonté de convertir un partenariat enregistré en mariage, de la déclaration de reconnaissance d’un enfant, de la déclaration concernant le nom et de la déclaration concernant le changement de sexe inscrit dans le registre de l’état civil sont enregistrées à l’office de l’état civil qui a procédé à l’acte.[^117]
 
-<sup>2</sup> L’art. 23 s’applique par analogie à la compétence d’enregistrer les déclarations reçues par une représentation de la Suisse à l’étranger.[^117]
+<sup>2</sup> L’art. 23 s’applique par analogie à la compétence d’enregistrer les déclarations reçues par une représentation de la Suisse à l’étranger.[^118]
 
 <sup>3</sup> La reconnaissance d’un enfant faite devant le juge ou par testament est enregistrée par l’office de l’état civil du siège du tribunal ou du lieu où le testament a été ouvert. Les offices spécialisés conservent la compétence prévue à l’art. 2, al. 2, let. b.
 
@@ -560,13 +560,13 @@ Les données de l’état civil dûment établies sont enregistrées sans délai
 
 <sup>1</sup> Les décisions judiciaires et administratives ainsi que les naturalisations prononcées en Suisse sont enregistrées dans le canton où elles ont été prononcées.
 
-<sup>2</sup> Les arrêts du Tribunal fédéral sont enregistrés dans le canton où l’autorité de première instance a son siège et les décisions de l’administration fédérale dans le canton d’origine de la personne concernée.[^118]
+<sup>2</sup> Les arrêts du Tribunal fédéral sont enregistrés dans le canton où l’autorité de première instance a son siège et les décisions de l’administration fédérale dans le canton d’origine de la personne concernée.[^119]
 
 <sup>3</sup> L’autorité de surveillance veille à ce que les données de l’état civil qui sont communiquées soient enregistrées et fassent l’objet d’une divulgation officielle (chap. 6, section 2).
 
 <sup>4</sup> Le partage des compétences dans les cantons est régi par le droit cantonal.
 
-###### Art. 23[^119] Décisions et actes d’état civil étrangers
+###### Art. 23[^120] Décisions et actes d’état civil étrangers
 
 <sup>1</sup> Les décisions et actes d’état civil étrangers sont enregistrés sur décision de l’autorité de surveillance du canton d’origine de la personne concernée. Si une personne est originaire de plusieurs cantons, la décision incombe à l’autorité de surveillance à laquelle le document étranger est présenté.
 
@@ -578,13 +578,13 @@ Les décisions et actes d’état civil étrangers se rapportant à des ressorti
 - b. à défaut, lorsque les données de la personne sont disponibles, l’office du canton de domicile ou du canton dans lequel une opération doit être effectuée;
 - c. à défaut, l’office du canton de naissance.
 
-<sup>3</sup> L’autorité de surveillance qui rend une décision de reconnaissance ou de refus de transcription en vertu de l’art. 32, al. 1, LDIP[^120] communique à l’autorité cantonale compétente en matière d’étrangers du lieu de séjour de la personne concernée les faits indiquant qu’un mariage a été célébré ou un partenariat conclu dans le but de contourner les dispositions sur l’admission et le séjour des étrangers (art. 82*a* OASA[^121]). Elle l’informe en outre du résultat des investigations qu’elle a menées.[^122]
+<sup>3</sup> L’autorité de surveillance qui rend une décision de reconnaissance ou de refus de transcription en vertu de l’art. 32, al. 1, LDIP[^121] communique à l’autorité cantonale compétente en matière d’étrangers du lieu de séjour de la personne concernée les faits indiquant qu’un mariage a été célébré ou un partenariat conclu dans le but de contourner les dispositions sur l’admission et le séjour des étrangers (art. 82*a* OASA[^122]). Elle l’informe en outre du résultat des investigations qu’elle a menées.[^123]
 
 <sup>4</sup> Le droit cantonal précise quel office est compétent pour procéder aux enregistrements prévus à l’art. 2, al. 2, let. a, ou al. 3.
 
-<sup>5</sup> La dénonciation des infractions pénales constatées et les mesures de protection sont régies par l’art. 16 al. 7. L’obligation d’informer l’autorité compétente pour intenter l’action en annulation des mariages et partenariats enregistrés entachés d’un vice entraînant leur nullité est régie par l’art. 16, al. 8.[^123]
+<sup>5</sup> La dénonciation des infractions pénales constatées et les mesures de protection sont régies par l’art. 16 al. 7. L’obligation d’informer l’autorité compétente pour intenter l’action en annulation des mariages et partenariats enregistrés entachés d’un vice entraînant leur nullité est régie par l’art. 16, al. 8.[^124]
 
-###### Art. 23a[^124] Mandat pour cause d’inaptitude
+###### Art. 23a[^125] Mandat pour cause d’inaptitude
 
 Chaque office de l’état civil est compétent pour, sur demande:
 
@@ -596,14 +596,14 @@ Chaque office de l’état civil est compétent pour, sur demande:
 
 ###### Art. 24 Noms
 
-<sup>1</sup> Les noms sont enregistrés tels qu’ils figurent dans les actes d’état civil ou, à défaut, dans les autres pièces probantes, dans la mesure où le jeu de caractères du système (art. 80) le permet.[^125]
+<sup>1</sup> Les noms sont enregistrés tels qu’ils figurent dans les actes d’état civil ou, à défaut, dans les autres pièces probantes, dans la mesure où le jeu de caractères du système (art. 80) le permet.[^126]
 
 <sup>2</sup>
 
 Est enregistré en tant que nom de célibataire d’une personne le nom:
 
 - a. porté immédiatement avant la conclusion du premier mariage ou avant l’enregistrement du premier partenariat, ou
-- b. acquis en tant que nouveau nom de célibataire sur la base d’une décision de changement de nom.[^126]
+- b. acquis en tant que nouveau nom de célibataire sur la base d’une décision de changement de nom.[^127]
 
 <sup>3</sup> Les noms officiels qui ne constituent ni des noms de famille ni des prénoms sont saisis sous la rubrique «autres noms officiels».
 
@@ -613,7 +613,7 @@ Est enregistré en tant que nom de célibataire d’une personne le nom:
 
 Les titres et les grades ne sont pas saisis.
 
-###### Art. 26[^127] Noms des localités
+###### Art. 26[^128] Noms des localités
 
 <sup>1</sup>
 
@@ -622,13 +622,13 @@ Est enregistré comme lieu:
 - a. le nom des communes suisses tel qu’il figure dans le répertoire officiel des communes de Suisse;
 - b. le nom des États étrangers ou des zones géographiques délimitées d’importance internationale; les villes, quartiers, localités et divisions territoriales sont saisis à titre complémentaire en respectant la graphie des pièces probantes, pour autant que le jeu de caractères mentionné à l’art. 80 le permette.
 
-<sup>2</sup> Le nom des États étrangers est enregistré sous sa forme courte telle qu’elle figure dans la liste des dénominations d’États pour l’usage officiel en Suisse tenue par la Chancellerie fédérale[^128].[^129]
+<sup>2</sup> Le nom des États étrangers est enregistré sous sa forme courte telle qu’elle figure dans la liste des dénominations d’États pour l’usage officiel en Suisse tenue par la Chancellerie fédérale[^129].[^130]
 
-<sup>3</sup> Si le lieu se trouve dans une région dont l’appartenance est contestée, le nom de l’État est enregistré comme lieu conformément à la liste de codes des États et des territoires utilisés dans les statistiques de la Confédération qui est publiée par l’Office fédéral de la statistique[^130].[^131]
+<sup>3</sup> Si le lieu se trouve dans une région dont l’appartenance est contestée, le nom de l’État est enregistré comme lieu conformément à la liste de codes des États et des territoires utilisés dans les statistiques de la Confédération qui est publiée par l’Office fédéral de la statistique[^131].[^132]
 
-###### Art. 27[^132]
+###### Art. 27[^133]
 
-## Section 4[^133] Enregistrement
+## Section 4[^134] Enregistrement
 
 ###### Art. 28
 
@@ -640,24 +640,24 @@ Est enregistré comme lieu:
 
 ###### Art. 29 Par les autorités de l’état civil
 
-<sup>1</sup> La modification administrative de données de l’état civil prévue à l’art. 43 CC intervient sur ordre de l’autorité de surveillance; les inexactitudes constatées avant l’enregistrement d’un nouveau fait d’état civil peuvent toutefois être rectifiées par l’office de l’état civil fautif sous sa seule responsabilité.[^134]
+<sup>1</sup> La modification administrative de données de l’état civil prévue à l’art. 43 CC intervient sur ordre de l’autorité de surveillance; les inexactitudes constatées avant l’enregistrement d’un nouveau fait d’état civil peuvent toutefois être rectifiées par l’office de l’état civil fautif sous sa seule responsabilité.[^135]
 
 <sup>2</sup>
 
 Lorsque plusieurs autorités de surveillance sont concernées, la modification incombe à celle d’entre elles qui est responsable:
 
 - a. du premier enregistrement des données de l’état civil à modifier, ou
-- b. des faits d’état civil qui se sont produits avant le dernier enregistrement et doivent être enregistrés après coup.[^135]
+- b. des faits d’état civil qui se sont produits avant le dernier enregistrement et doivent être enregistrés après coup.[^136]
 
-<sup>3</sup> Si les compétences sont incertaines, la modification doit intervenir conformément aux directives de l’OFEC.[^136]
+<sup>3</sup> Si les compétences sont incertaines, la modification doit intervenir conformément aux directives de l’OFEC.[^137]
 
-<sup>4</sup> …[^137]
+<sup>4</sup> …[^138]
 
-###### Art. 29a[^138] Par une autorité de l’état civil d’un autre canton
+###### Art. 29a[^139] Par une autorité de l’état civil d’un autre canton
 
 Si, en raison d’un manque de personnel temporaire, un canton n’est pas en mesure de procéder à la modification de données de l’état civil, celle-ci peut être effectuée pour une durée limitée par l’autorité de l’état civil d’un autre canton en accord avec l’OFEC.
 
-###### Art. 30[^139] Par les tribunaux
+###### Art. 30[^140] Par les tribunaux
 
 <sup>1</sup> Si la modification a été ordonnée par un juge, elle est effectuée par l’autorité de surveillance au siège du tribunal.
 
@@ -665,7 +665,7 @@ Si, en raison d’un manque de personnel temporaire, un canton n’est pas en me
 
 ## Section 6 Pièces justificatives
 
-###### Art. 31[^140] Conservation
+###### Art. 31[^141] Conservation
 
 <sup>1</sup> Les cantons sont responsables de la conservation sûre et appropriée des pièces justificatives qui ont servi à l’enregistrement de données de l’état civil (art. 7) et des documents relatifs à d’autres données traitées dans le registre (art. 8).
 
@@ -673,19 +673,19 @@ Si, en raison d’un manque de personnel temporaire, un canton n’est pas en me
 
 <sup>3</sup> L’office de l’état civil est tenu de conserver les pièces justificatives sous forme électronique lorsque plusieurs autorités de surveillance sont concernées par une modification de données de l’état civil et que la compétence est régie par l’art. 29, al. 2.
 
-<sup>4</sup> Les pièces justificatives qui ont servi à l’enregistrement de données de l’état civil et qui sont transmises au Secrétariat d’État aux migrations en application de l’art. 2*b* de l’ordonnance 1 du 11 août 1999 sur l’asile[^141] sont conservées par cette autorité. Elle les tient à la disposition des autorités de l’état civil.
+<sup>4</sup> Les pièces justificatives qui ont servi à l’enregistrement de données de l’état civil et qui sont transmises au Secrétariat d’État aux migrations en application de l’art. 2*b* de l’ordonnance 1 du 11 août 1999 sur l’asile[^142] sont conservées par cette autorité. Elle les tient à la disposition des autorités de l’état civil.
 
 ###### Art. 32 Durée de la conservation
 
 <sup>1</sup> Les pièces justificatives doivent être conservées pendant 50 ans.
 
-<sup>2</sup> Les pièces justificatives sur papier peuvent être détruites trois mois après leur numérisation et leur dépôt dans le système de conservation électronique des pièces justificatives (art. 31, al. 2), dès lors que la possibilité a été offerte à la personne concernée d’en reprendre possession et qu’elle y a expressément renoncé.[^142]
+<sup>2</sup> Les pièces justificatives sur papier peuvent être détruites trois mois après leur numérisation et leur dépôt dans le système de conservation électronique des pièces justificatives (art. 31, al. 2), dès lors que la possibilité a été offerte à la personne concernée d’en reprendre possession et qu’elle y a expressément renoncé.[^143]
 
-<sup>3</sup> L’al. 1 s’applique aux actes d’état civil étrangers et aux décisions judiciaires et administratives étrangères qui ne peuvent être restitués.[^143]
+<sup>3</sup> L’al. 1 s’applique aux actes d’état civil étrangers et aux décisions judiciaires et administratives étrangères qui ne peuvent être restitués.[^144]
 
 ###### Art. 33 Divulgation de données ressortant des pièces justificatives
 
-<sup>1</sup> La divulgation de données ressortant des pièces justificatives est régie par les dispositions du chap. 6.[^144]
+<sup>1</sup> La divulgation de données ressortant des pièces justificatives est régie par les dispositions du chap. 6.[^145]
 
 <sup>2</sup> Les offices de l’état civil peuvent décider de restituer aux ayants droit les pièces justificatives. Celles-ci doivent être remplacées par des copies certifiées conformes à l’original.
 
@@ -693,17 +693,17 @@ Si, en raison d’un manque de personnel temporaire, un canton n’est pas en me
 
 ## Section 1 Naissance et décès
 
-###### Art. 34[^145] Naissances
+###### Art. 34[^146] Naissances
 
 Sont tenus d’annoncer les naissances:
 
 - a. si l’enfant naît dans un hôpital, dans une maison de naissance ou dans une institution similaire, la direction de l’établissement; celle-ci peut déléguer cette tâche, sous sa propre responsabilité, à un collaborateur;
-- b.[^146] si les conditions de la let. a ne sont pas remplies, dans l’ordre suivant: le médecin, la sage-femme;
-- b<sup>bis</sup>.[^147] si les conditions des let. a et b ne sont pas remplies, dans l’ordre suivant: les auxiliaires du médecin ou de la sage-femme, toute autre personne présente, la mère;
+- b.[^147] si les conditions de la let. a ne sont pas remplies, dans l’ordre suivant: le médecin, la sage-femme;
+- b<sup>bis</sup>.[^148] si les conditions des let. a et b ne sont pas remplies, dans l’ordre suivant: les auxiliaires du médecin ou de la sage-femme, toute autre personne présente, la mère;
 - c. si l’enfant est trouvé, l’autorité compétente selon le droit cantonal (art. 38);
 - d. si la naissance n’a pas été annoncée, toute autorité qui en a eu connaissance.
 
-###### Art. 34a[^148] Décès
+###### Art. 34a[^149] Décès
 
 <sup>1</sup>
 
@@ -715,29 +715,29 @@ Sont tenus d’annoncer les décès:
 
 <sup>2</sup> Les personnes mentionnées à l’al. 1, let. b, peuvent charger par écrit une tierce personne d’annoncer le décès.
 
-<sup>3</sup> Toute personne qui a assisté au décès ou découvert le corps d’une personne inconnue est tenue d’en aviser immédiatement l’autorité de police. Celle-ci se charge de transmettre l’annonce à l’office de l’état civil.[^149]
+<sup>3</sup> Toute personne qui a assisté au décès ou découvert le corps d’une personne inconnue est tenue d’en aviser immédiatement l’autorité de police. Celle-ci se charge de transmettre l’annonce à l’office de l’état civil.[^150]
 
 ###### Art. 35 Autorité compétente, forme de l’annonce et délai
 
-<sup>1</sup> Les personnes astreintes à l’annonce la font par écrit, sur papier ou sous forme électronique, ou en se présentant personnellement à l’office de l’état civil dans les deux jours qui suivent le décès ou dans les trois jours qui suivent la naissance.[^150] L’annonce du décès ou de la découverte du corps d’une personne inconnue doit se faire dans un délai de dix jours.[^151]
+<sup>1</sup> Les personnes astreintes à l’annonce la font par écrit, sur papier ou sous forme électronique, ou en se présentant personnellement à l’office de l’état civil dans les deux jours qui suivent le décès ou dans les trois jours qui suivent la naissance.[^151] L’annonce du décès ou de la découverte du corps d’une personne inconnue doit se faire dans un délai de dix jours.[^152]
 
 <sup>2</sup> L’office de l’état civil reçoit également les annonces tardives. Si plus de trente jours se sont écoulés entre la naissance ou le décès d’une part et l’annonce d’autre part, il provoque une décision de l’autorité de surveillance.
 
 <sup>3</sup> L’office de l’état civil signale à l’autorité de surveillance les personnes qui n’ont pas annoncé une naissance ou un décès en temps utile (art. 91, al. 2).
 
-<sup>4</sup> Le droit cantonal peut autoriser les personnes mentionnées à l’art. 34*a*, al. 1, let. b, à annoncer les décès à un service administratif de la commune du dernier domicile du défunt.[^152] Le service transmet l’annonce du décès sans délai par écrit, sur papier ou sous forme électronique, à l’office de l’état civil compétent.[^153]
+<sup>4</sup> Le droit cantonal peut autoriser les personnes mentionnées à l’art. 34*a*, al. 1, let. b, à annoncer les décès à un service administratif de la commune du dernier domicile du défunt.[^153] Le service transmet l’annonce du décès sans délai par écrit, sur papier ou sous forme électronique, à l’office de l’état civil compétent.[^154]
 
 <sup>5</sup> Toute annonce de décès ou d’enfant mort-né doit être accompagnée d’un certificat médical.
 
-<sup>6</sup> L’office de l’état civil peut exiger un certificat médical attestant l’accouchement si la naissance est annoncée par une des personnes visées à l’art. 34, let. b<sup>bis</sup>.[^154]
+<sup>6</sup> L’office de l’état civil peut exiger un certificat médical attestant l’accouchement si la naissance est annoncée par une des personnes visées à l’art. 34, let. b<sup>bis</sup>.[^155]
 
-<sup>6bis</sup> Si la mère est mariée à une femme au moment de la naissance et si l’enfant a été conçu au moyen d’un don de sperme conformément aux dispositions de la loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée (LPMA)[^155], un certificat écrit du médecin traitant tenu d’annoncer la naissance conformément à l’art. 25 LPMA doit être fourni à l’office de l’état civil. Le certificat peut être déposé au moment de l’annonce de la naissance ou ultérieurement à l’office qui a enregistré cette dernière.[^156]
+<sup>6bis</sup> Si la mère est mariée à une femme au moment de la naissance et si l’enfant a été conçu au moyen d’un don de sperme conformément aux dispositions de la loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée (LPMA)[^156], un certificat écrit du médecin traitant tenu d’annoncer la naissance conformément à l’art. 25 LPMA doit être fourni à l’office de l’état civil. Le certificat peut être déposé au moment de l’annonce de la naissance ou ultérieurement à l’office qui a enregistré cette dernière.[^157]
 
-<sup>7</sup> Si l’annonce est faite sur papier, elle doit être signée par la personne astreinte à l’annonce.[^157]
+<sup>7</sup> Si l’annonce est faite sur papier, elle doit être signée par la personne astreinte à l’annonce.[^158]
 
-<sup>8</sup> La transmission d’annonces et de certificats médicaux sous forme électronique est régie par l’art. 89, al. 4.[^158]
+<sup>8</sup> La transmission d’annonces et de certificats médicaux sous forme électronique est régie par l’art. 89, al. 4.[^159]
 
-###### Art. 35a[^159] Naissance d’un enfant montrant une variation du développement sexuel
+###### Art. 35a[^160] Naissance d’un enfant montrant une variation du développement sexuel
 
 <sup>1</sup> Si le sexe du nouveau-né ne peut être identifié sans équivoque et qu’un certificat médical l’atteste, la naissance peut d’abord être annoncée et enregistrée sans indication du sexe.
 
@@ -753,7 +753,7 @@ Sont tenus d’annoncer les décès:
 
 <sup>3</sup> Si l’inhumation, l’incinération ou la délivrance du permis de transport a lieu avant l’annonce à l’état civil et sans l’autorisation de l’autorité compétente, il ne peut être procédé à l’enregistrement du décès qu’avec l’autorisation de l’autorité de surveillance.
 
-###### Art. 37[^160] Nom de l’enfant de parents mariés ensemble
+###### Art. 37[^161] Nom de l’enfant de parents mariés ensemble
 
 <sup>1</sup> Le nom de l’enfant de parents mariés ensemble est régi par l’art. 270 CC.
 
@@ -765,7 +765,7 @@ Sont tenus d’annoncer les décès:
 
 <sup>5</sup> Les signatures doivent être légalisées si la déclaration au sens de l’al. 3 est remise indépendamment de l’annonce de la naissance.
 
-###### Art. 37a[^161] Nom de l’enfant de parents non mariés ensemble
+###### Art. 37a[^162] Nom de l’enfant de parents non mariés ensemble
 
 <sup>1</sup> Le nom de l’enfant de parents non mariés ensemble est régi par l’art. 270*a* CC.
 
@@ -779,13 +779,13 @@ Sont tenus d’annoncer les décès:
 
 <sup>6</sup> Les signatures doivent être légalisées lorsque la déclaration n’est pas remise avec l’annonce de la naissance.
 
-###### Art. 37b[^162] Consentement de l’enfant
+###### Art. 37b[^163] Consentement de l’enfant
 
 <sup>1</sup> Si l’enfant a douze ans révolus, il n’est plus possible de changer son nom sans son consentement (art. 270*b* CC).
 
 <sup>2</sup> L’enfant doit donner personnellement son consentement. En Suisse, il peut le donner auprès de tout officier de l’état civil. À l’étranger, il peut le donner auprès de la représentation de la Suisse.
 
-###### Art. 37c[^163] Prénoms de l’enfant
+###### Art. 37c[^164] Prénoms de l’enfant
 
 <sup>1</sup> Si les parents sont mariés ensemble, ils choisissent les prénoms de l’enfant. S’ils ne sont pas mariés ensemble, il appartient à la mère de choisir les prénoms de l’enfant pour autant qu’ils n’exercent pas l’autorité parentale en commun.
 
@@ -818,16 +818,16 @@ L’autorité judiciaire communique:
 - a. le jugement constatant la naissance et le décès;
 - b. le jugement constatant le mariage;
 - c. le jugement déclaratif d’absence ou sa révocation;
-- d.[^164] le jugement prononçant le divorce (art. 111 ss CC) et le jugement d’annulation du mariage (art. 104 ss CC) avec l’indication, le cas échéant, que l’annulation est fondée sur l’art. 105, ch. 4, CC et que, partant, le lien de filiation avec les enfants nés durant le mariage est rompu (art. 109, al. 3, CC);
+- d.[^165] le jugement prononçant le divorce (art. 111 ss CC) et le jugement d’annulation du mariage (art. 104 ss CC) avec l’indication, le cas échéant, que l’annulation est fondée sur l’art. 105, ch. 4, CC et que, partant, le lien de filiation avec les enfants nés durant le mariage est rompu (art. 109, al. 3, CC);
 - e. le jugement en matière de nom (art. 29 et 30 CC);
 - f. le jugement déclaratif de paternité (art. 261 CC);
 - g. le jugement de désaveu (art. 256 CC);
 - h. le jugement d’annulation de reconnaissance (art. 259, al. 2, et 260*a* CC);
 - i. l’annulation de l’adoption (art. 269 ss CC);
-- j.[^165] le changement de sexe et la modification du prénom rendue nécessaire;
-- k.[^166] la constatation de l’état civil ainsi que la rectification et la radiation de données de l’état civil (art. 42 CC);
-- l.[^167] le jugement constatant le partenariat;
-- m.[^168] le jugement prononçant la dissolution (art. 29 ss. LPart) et le jugement d’annulation (art. 9 ss. LPart) d’un partenariat enregistré.
+- j.[^166] le changement de sexe et la modification du prénom rendue nécessaire;
+- k.[^167] la constatation de l’état civil ainsi que la rectification et la radiation de données de l’état civil (art. 42 CC);
+- l.[^168] le jugement constatant le partenariat;
+- m.[^169] le jugement prononçant la dissolution (art. 29 ss. LPart) et le jugement d’annulation (art. 9 ss. LPart) d’un partenariat enregistré.
 
 <sup>2</sup> L’obligation de procéder à une communication officielle comprend également la reconnaissance d’un enfant reçue par le juge (art. 260, al. 3, CC).
 
@@ -837,26 +837,26 @@ Les autorités administratives communiquent les décisions suivantes:
 
 - a. l’acquisition et la perte de droits de cité communaux et cantonaux;
 - b. l’acquisition et la perte de la nationalité suisse;
-- c.[^169] le changement de nom (art. 30, al. 1, CC);
-- d.[^170] le changement de nom qui entraîne une modification du droit de cité (art. 271, al. 2, CC).
-- e.[^171] la constatation de la nationalité (art. 43, al. 1, de la loi du 20 juin 2014 sur la nationalité suisse[^172]).
+- c.[^170] le changement de nom (art. 30, al. 1, CC);
+- d.[^171] le changement de nom qui entraîne une modification du droit de cité (art. 271, al. 2, CC).
+- e.[^172] la constatation de la nationalité (art. 43, al. 1, de la loi du 20 juin 2014 sur la nationalité suisse[^173]).
 
 ###### Art. 42 Autres cas
 
 <sup>1</sup>
 
-L’autorité judiciaire ou administrative compétente d’après la législation cantonale communique les jugements ou décisions concernant:[^173]
+L’autorité judiciaire ou administrative compétente d’après la législation cantonale communique les jugements ou décisions concernant:[^174]
 
 - a. l’adoption (art. 264 ss CC);
 - b. la reconnaissance testamentaire d’un enfant (art. 260, al. 3, CC);
-- c.[^174] la constitution d’une curatelle de portée générale ou la constatation de la validité d’un mandat pour cause d’inaptitude concernant une personne durablement incapable de discernement (art. 449*c* CC) et la mainlevée de la curatelle (art. 399, al. 2, CC).
-- d.[^175] l’opposition à la divulgation de données et sa levée (art. 46).
+- c.[^175] la constitution d’une curatelle de portée générale ou la constatation de la validité d’un mandat pour cause d’inaptitude concernant une personne durablement incapable de discernement (art. 449*c* CC) et la mainlevée de la curatelle (art. 399, al. 2, CC).
+- d.[^176] l’opposition à la divulgation de données et sa levée (art. 46).
 
 <sup>2</sup> La communication prévue à l’al. 1, let. b, est faite par l’autorité ayant la compétence d’ouvrir le testament (art. 557, al. 1, CC); elle a lieu sous la forme d’un extrait du testament.
 
 ###### Art. 43 Autorité compétente, forme de la communication et délai
 
-<sup>1</sup> La communication est adressée à l’autorité de surveillance, au siège de l’autorité judiciaire ou administrative. L’autorité de surveillance la transmet à l’office de l’état civil compétent pour enregistrement.[^176]
+<sup>1</sup> La communication est adressée à l’autorité de surveillance, au siège de l’autorité judiciaire ou administrative. L’autorité de surveillance la transmet à l’office de l’état civil compétent pour enregistrement.[^177]
 
 <sup>2</sup> Les arrêts du Tribunal fédéral doivent être communiqués à l’autorité de surveillance, au siège de la première instance; les décisions de l’administration fédérale doivent quant à elles être communiquées à l’autorité de surveillance du canton d’origine de la personne concernée.
 
@@ -867,13 +867,13 @@ L’autorité judiciaire ou administrative compétente d’après la législatio
 Les tribunaux doivent également communiquer les jugements et les reconnaissances faites devant eux aux autorités suivantes:
 
 - a. autorité de protection de l’enfant du lieu de domicile des enfants mineurs (art. 40, al. 1, let. c, s’il s’agit d’une personne mariée, et let. d, g, h et i);
-- b. autorité de protection de l’enfant du lieu de domicile de la mère à la naissance de l’enfant (art. 40, al. 1, let. f, et al. 2).[^177]
+- b. autorité de protection de l’enfant du lieu de domicile de la mère à la naissance de l’enfant (art. 40, al. 1, let. f, et al. 2).[^178]
 
-<sup>5</sup> La communication a lieu immédiatement après l’entrée en force de la décision. Elle se fait sous la forme d’un extrait qui doit indiquer l’état civil complet des intéressés, établi sur la base d’actes de l’état civil, ainsi que le dispositif et la date d’entrée en force du jugement ou de la décision.[^178]
+<sup>5</sup> La communication a lieu immédiatement après l’entrée en force de la décision. Elle se fait sous la forme d’un extrait qui doit indiquer l’état civil complet des intéressés, établi sur la base d’actes de l’état civil, ainsi que le dispositif et la date d’entrée en force du jugement ou de la décision.[^179]
 
-<sup>6</sup> Si l’autorité communique une copie d’un document, elle doit en certifier la conformité à l’original.[^179]
+<sup>6</sup> Si l’autorité communique une copie d’un document, elle doit en certifier la conformité à l’original.[^180]
 
-<sup>7</sup> Les communications sous forme électronique sont soumises à l’art. 89, al. 4.[^180]
+<sup>7</sup> Les communications sous forme électronique sont soumises à l’art. 89, al. 4.[^181]
 
 # Chapitre 6 Divulgation des données
 
@@ -885,7 +885,7 @@ Les tribunaux doivent également communiquer les jugements et les reconnaissance
 
 <sup>2</sup> La divulgation de données personnelles fondée sur des dispositions particulières est réservée.
 
-###### Art. 44a[^181] Compétence pour la divulgation des données
+###### Art. 44a[^182] Compétence pour la divulgation des données
 
 <sup>1</sup> L’office de l’état civil qui a procédé à l’enregistrement est compétent pour divulguer d’office les données.
 
@@ -898,40 +898,40 @@ L’établissement sur demande de documents d’état civil est réglé comme su
 - c. les certificats de famille et les certificats de partenariat peuvent en outre être délivrés, renouvelés ou remplacés par l’office de l’état civil qui a enregistré le dernier fait relatif à la personne concernée;
 - d. les extraits tirés des registres tenus sur papier sont délivrés par l’office de l’état civil qui les détient (art. 92*a*, al. 1).
 
-<sup>3</sup> Si le demandeur ne peut déterminer quel office de l’état civil est compétent pour la divulgation des données, l’OFEC, pour autant qu’il possède les informations requises, le dirige sur demande vers l’office compétent.[^182]
+<sup>3</sup> Si le demandeur ne peut déterminer quel office de l’état civil est compétent pour la divulgation des données, l’OFEC, pour autant qu’il possède les informations requises, le dirige sur demande vers l’office compétent.[^183]
 
-<sup>4</sup> Si plusieurs offices sont compétents et que le traitement de la demande par plusieurs offices entraînerait une surcharge de travail, l’OFEC peut décider lequel est compétent ou divulguer lui-même les données.[^183]
+<sup>4</sup> Si plusieurs offices sont compétents et que le traitement de la demande par plusieurs offices entraînerait une surcharge de travail, l’OFEC peut décider lequel est compétent ou divulguer lui-même les données.[^184]
 
 ###### Art. 45 Conditions de la divulgation
 
-<sup>1</sup> …[^184]
+<sup>1</sup> …[^185]
 
-<sup>2</sup> Les données personnelles qui ne sont pas conformes à l’état actuel (art. 16, al. 1, let. c) ou qui ne sont pas encore enregistrées valablement (art. 28), celles qui doivent faire l’objet d’une modification (art. 29 et 30) et les données bloquées (art. 46) ne peuvent être divulguées qu’avec l’autorisation de l’autorité de surveillance.[^185]
+<sup>2</sup> Les données personnelles qui ne sont pas conformes à l’état actuel (art. 16, al. 1, let. c) ou qui ne sont pas encore enregistrées valablement (art. 28), celles qui doivent faire l’objet d’une modification (art. 29 et 30) et les données bloquées (art. 46) ne peuvent être divulguées qu’avec l’autorisation de l’autorité de surveillance.[^186]
 
 ###### Art. 46 Opposition à la divulgation
 
 <sup>1</sup>
 
-L’autorité de surveillance fait bloquer la divulgation des données personnelles:[^186]
+L’autorité de surveillance fait bloquer la divulgation des données personnelles:[^187]
 
 - a. sur demande ou d’office, pour autant que la protection de la personne concernée l’exige ou que cela soit prévu par la loi;
-- b.[^187] sur la base d’une décision judiciaire;
-- c.[^188] à titre de mesure superprovisionnelle prise dans l’attente d’une décision judiciaire; le recours n’a pas d’effet suspensif;
-- d.[^189] lorsqu’elles ne sont pas à jour et qu’une actualisation dans un délai raisonnable est possible.
+- b.[^188] sur la base d’une décision judiciaire;
+- c.[^189] à titre de mesure superprovisionnelle prise dans l’attente d’une décision judiciaire; le recours n’a pas d’effet suspensif;
+- d.[^190] lorsqu’elles ne sont pas à jour et qu’une actualisation dans un délai raisonnable est possible.
 
-<sup>1bis</sup> À titre de mesure superprovisionnelle selon l’al. 1, let. c, l’autorité de surveillance fait notamment bloquer la divulgation lorsqu’une procédure d’annulation du mariage ou du partenariat est engagée.[^190]
+<sup>1bis</sup> À titre de mesure superprovisionnelle selon l’al. 1, let. c, l’autorité de surveillance fait notamment bloquer la divulgation lorsqu’une procédure d’annulation du mariage ou du partenariat est engagée.[^191]
 
 <sup>2</sup> Si les conditions de l’opposition ne sont plus données, elle fait procéder à sa levée.
 
 <sup>3</sup> Le droit de l’enfant adopté d’obtenir des données relatives à l’identité de ses parents biologiques est réservé (art. 268*c* CC).
 
-###### Art. 46a[^191] Blocage de l’utilisation
+###### Art. 46a[^192] Blocage de l’utilisation
 
 <sup>1</sup> L’autorité de surveillance bloque l’utilisation des données de l’état civil disponibles en ligne si elle juge qu’il existe un risque d’obtention frauduleuse d’une constatation fausse.
 
 <sup>2</sup> Elle lève le blocage dès qu’elle peut exclure une utilisation abusive des données.
 
-###### Art. 47[^192] Forme de la divulgation
+###### Art. 47[^193] Forme de la divulgation
 
 <sup>1</sup> Les faits d’état civil et les données de l’état civil sont divulgués au moyen de la formule prévue à cet effet (art. 6), sous la forme d’un acte authentique.
 
@@ -948,15 +948,15 @@ En l’absence de formule ou lorsque son utilisation n’est pas adéquate, les 
 
 <sup>3</sup> L’art. 43*a*, al. 4, CC régit l’accès en ligne aux données du registre de l’état civil par des autorités externes à l’état civil.
 
-###### Art. 47a[^193] Actes authentiques sur papier et légalisation de documents sur papier
+###### Art. 47a[^194] Actes authentiques sur papier et légalisation de documents sur papier
 
 <sup>1</sup> Les actes authentiques et les légalisations sur papier doivent être datés, certifiés conformes par la signature de l’officier de l’état civil et munis du sceau de l’office.
 
 <sup>2</sup> L’OFEC émet des directives sur la qualité du papier et les modes d’écriture des documents de l’état civil. Les faits d’état civil et les données de l’état civil sont divulgués sur le papier sécurisé défini par l’OFEC.
 
-<sup>3</sup> Pour la légalisation, au sens de l’art. 18*a*, al. 2, des documents source, l’ordonnance du 8 décembre 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique (OAAE)[^194] est applicable, notamment l’art. 17.
+<sup>3</sup> Pour la légalisation, au sens de l’art. 18*a*, al. 2, des documents source, l’ordonnance du 8 décembre 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique (OAAE)[^195] est applicable, notamment l’art. 17.
 
-###### Art. 47b[^195] Actes authentiques électroniques et légalisations électroniques
+###### Art. 47b[^196] Actes authentiques électroniques et légalisations électroniques
 
 <sup>1</sup> La personne nommée ou élue officier de l’état civil est autorisée à délivrer des documents d’état civil sous forme électronique, y compris des actes authentiques et des documents légalisés.
 
@@ -964,36 +964,36 @@ En l’absence de formule ou lorsque son utilisation n’est pas adéquate, les 
 
 <sup>3</sup> L’OFEC peut autoriser ses collaborateurs à délivrer électroniquement des documents d’état civil au sens de l’art. 92*b*, al. 1<sup>bis</sup>*,*y compris des actes authentiques et des documents légalisés.
 
-<sup>4</sup> L’OAAE[^196] est applicable.
+<sup>4</sup> L’OAAE[^197] est applicable.
 
-<sup>5</sup> La transmission de documents d’état civil sous forme électronique est soumise à l’art. 89, al. 4.[^197]
+<sup>5</sup> La transmission de documents d’état civil sous forme électronique est soumise à l’art. 89, al. 4.[^198]
 
 ###### Art. 48 Force probante
 
 Les documents mentionnés à l’art. 47 ont la même force probante que les supports de données (registres de l’état civil et pièces justificatives) originaux.
 
-## Section 2 Divulgation d’office[^198]
+## Section 2 Divulgation d’office[^199]
 
-###### Art. 48a[^199] Délai de la divulgation
+###### Art. 48a[^200] Délai de la divulgation
 
 Les données divulguées d’office le sont sans délai.
 
-###### Art. 49[^200] À l’administration communale du domicile ou du lieu de séjour
+###### Art. 49[^201] À l’administration communale du domicile ou du lieu de séjour
 
 <sup>1</sup>
 
 L’office de l’état civil compétent pour l’enregistrement communique notamment les données suivantes à l’administration communale du domicile ou du lieu de séjour actuel ou du dernier domicile ou lieu de séjour connu de la personne concernée, aux fins de tenir le registre du contrôle des habitants:
 
-- a.[^201] la naissance, le décès, la déclaration d’absence et la levée de cette déclaration;
-- b.[^202] toute modification du nom, de l’état civil, du droit de cité, de la filiation ou du sexe;
+- a.[^202] la naissance, le décès, la déclaration d’absence et la levée de cette déclaration;
+- b.[^203] toute modification du nom, de l’état civil, du droit de cité, de la filiation ou du sexe;
 - c. la rectification des données d’état civil, pour autant qu’elle produise des effets sur les données actuelles de la personne;
-- d.[^203] …
+- d.[^204] …
 
-<sup>2</sup> Il indique le numéro AVS[^204] de la personne concernée, pour autant qu’il ait été attribué par la CdC (art. 8*a*).
+<sup>2</sup> Il indique le numéro AVS[^205] de la personne concernée, pour autant qu’il ait été attribué par la CdC (art. 8*a*).
 
 <sup>3</sup> Les données sont livrées automatiquement et sous forme électronique.
 
-###### Art. 49a[^205] À l’office de l’état civil du lieu d’origine
+###### Art. 49a[^206] À l’office de l’état civil du lieu d’origine
 
 <sup>1</sup> L’office de l’état civil compétent pour enregistrer les données de l’état civil communique l’acquisition du droit de cité communal par naturalisation aux offices de l’état civil des éventuels autres lieux d’origine.
 
@@ -1005,50 +1005,50 @@ Lorsque la personne concernée possède un droit de bourgeoisie ou de corporatio
 - b. tout changement de nom, d’état civil ou de droit de cité;
 - c. toute modification des données personnelles.
 
-###### Art. 50 À l’autorité de protection de l’enfant[^206]
+###### Art. 50 À l’autorité de protection de l’enfant[^207]
 
 <sup>1</sup>
 
-L’office de l’état civil compétent pour l’enregistrement communique à l’autorité de protection de l’enfant du domicile de l’enfant:[^207]
+L’office de l’état civil compétent pour l’enregistrement communique à l’autorité de protection de l’enfant du domicile de l’enfant:[^208]
 
-- a.[^208] la naissance d’un enfant dont la filiation n’est établie qu’avec un seul de ses parents au moment de sa naissance;
+- a.[^209] la naissance d’un enfant dont la filiation n’est établie qu’avec un seul de ses parents au moment de sa naissance;
 - b. la naissance d’un enfant né dans les 300 jours qui suivent le décès ou la déclaration d’absence de l’époux de la mère;
 - c. la reconnaissance d’un enfant mineur;
-- c<sup>bis</sup>.[^209] la déclaration concernant l’autorité parentale conjointe déposée en même temps que la reconnaissance et la convention sur l’attribution des bonifications pour tâches éducatives;
-- c<sup>ter</sup>.[^210] l’annonce ultérieure d’une seconde mère dans le cas prévu par l’art. 35, al. 6<sup>bis</sup>;
+- c<sup>bis</sup>.[^210] la déclaration concernant l’autorité parentale conjointe déposée en même temps que la reconnaissance et la convention sur l’attribution des bonifications pour tâches éducatives;
+- c<sup>ter</sup>.[^211] l’annonce ultérieure d’une seconde mère dans le cas prévu par l’art. 35, al. 6<sup>bis</sup>;
 - d. le décès de l’un des parents exerçant l’autorité parentale;
-- d<sup>bis</sup>.[^211] le décès d’un enfant s’il survient pendant la première année qui suit la naissance et si la filiation avec son deuxième parent n’est pas établie;
+- d<sup>bis</sup>.[^212] le décès d’un enfant s’il survient pendant la première année qui suit la naissance et si la filiation avec son deuxième parent n’est pas établie;
 - e. la découverte d’un enfant;
-- f.[^212] l’adoption d’un enfant à l’étranger.
+- f.[^213] l’adoption d’un enfant à l’étranger.
 
-<sup>2</sup> …[^213]
+<sup>2</sup> …[^214]
 
-<sup>3</sup> L’autorité de surveillance saisie d’une demande de reconnaissance d’un mariage contracté à l’étranger par un mineur communique ce fait à l’autorité de protection de l’enfant à son lieu de domicile.[^214]
+<sup>3</sup> L’autorité de surveillance saisie d’une demande de reconnaissance d’un mariage contracté à l’étranger par un mineur communique ce fait à l’autorité de protection de l’enfant à son lieu de domicile.[^215]
 
-###### Art. 51[^215] Au Secrétariat d’État aux migrations[^216]
+###### Art. 51[^216] Au Secrétariat d’État aux migrations[^217]
 
 <sup>1</sup>
 
-L’office de l’état civil compétent pour enregistrer les données de l’état civil communique au Secrétariat d’État aux migrations les faits d’état civil et changements de données personnelles suivants se rapportant à des personnes à protéger, à des personnes qui demandent l’asile, dont la demande d’asile a été rejetée ou qui ont été admises provisoirement ou encore à des réfugiés admis provisoirement ou titulaires d’une autorisation de séjour ou d’établissement:[^217]
+L’office de l’état civil compétent pour enregistrer les données de l’état civil communique au Secrétariat d’État aux migrations les faits d’état civil et changements de données personnelles suivants se rapportant à des personnes à protéger, à des personnes qui demandent l’asile, dont la demande d’asile a été rejetée ou qui ont été admises provisoirement ou encore à des réfugiés admis provisoirement ou titulaires d’une autorisation de séjour ou d’établissement:[^218]
 
 - a. les naissances;
-- b.[^218] l’établissement et la rupture de liens de filiation;
-- c.[^219] les mariages, les partenariats enregistrés et leur conversion en mariage, ainsi que les dissolutions de mariages et de partenariats enregistrés;
+- b.[^219] l’établissement et la rupture de liens de filiation;
+- c.[^220] les mariages, les partenariats enregistrés et leur conversion en mariage, ainsi que les dissolutions de mariages et de partenariats enregistrés;
 - d. les décès.
 
-<sup>2</sup> L’office de l’état civil compétent pour la préparation du mariage procède en outre aux communications prévues aux art. 67, al. 5, et 74*a*, al. 6, let. b et c, et 7.[^220]
+<sup>2</sup> L’office de l’état civil compétent pour la préparation du mariage procède en outre aux communications prévues aux art. 67, al. 5, et 74*a*, al. 6, let. b et c, et 7.[^221]
 
 ###### Art. 52 À l’Office fédéral de la statistique
 
-<sup>1</sup> L’Office fédéral de la statistique reçoit les données statistiques conformément à l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^221].
+<sup>1</sup> L’Office fédéral de la statistique reçoit les données statistiques conformément à l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^222].
 
-<sup>2</sup> La livraison des données se fait automatiquement et sous forme électronique.[^222]
+<sup>2</sup> La livraison des données se fait automatiquement et sous forme électronique.[^223]
 
-###### Art. 52a[^223] À l’Office fédéral de la police
+###### Art. 52a[^224] À l’Office fédéral de la police
 
-Le registre de l’état civil transmet automatiquement un signalement électronique à la banque de données RIPOL visée à l’art. 15 de la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération[^224], en cas de modification d’une des données d’identité auxquelles l’Office fédéral de la police a accès selon le tableau figurant en annexe.
+Le registre de l’état civil transmet automatiquement un signalement électronique à la banque de données RIPOL visée à l’art. 15 de la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération[^225], en cas de modification d’une des données d’identité auxquelles l’Office fédéral de la police a accès selon le tableau figurant en annexe.
 
-###### Art. 53[^225] Aux organes de l’AVS
+###### Art. 53[^226] Aux organes de l’AVS
 
 <sup>1</sup>
 
@@ -1066,11 +1066,11 @@ L’office de l’état civil compétent pour enregistrer les données de l’é
 
 <sup>2</sup> À défaut de convention, les faits d’état civil ne peuvent en principe être annoncés que par les ayants droit (art. 59). Sont réservés des cas exceptionnels de transmission officielle d’extraits à la demande d’autorités étrangères (art. 61).
 
-<sup>3</sup> Les communications mentionnées à l’al. 1 sont transmises directement à l’UIS par l’office de l’état civil, à l’intention de la représentation étrangère, pour autant que la convention internationale n’en dispose pas autrement.[^226]
+<sup>3</sup> Les communications mentionnées à l’al. 1 sont transmises directement à l’UIS par l’office de l’état civil, à l’intention de la représentation étrangère, pour autant que la convention internationale n’en dispose pas autrement.[^227]
 
 ###### Art. 55 Avis de décès aux représentations étrangères
 
-<sup>1</sup> L’office de l’état civil du lieu de décès annonce tous les décès de ressortissants étrangers à la représentation de l’État d’origine dans la circonscription de laquelle le décès est intervenu (art. 37, let. a, de la conv. de Vienne du 24 avril 1963 sur les relations consulaires[^227]).
+<sup>1</sup> L’office de l’état civil du lieu de décès annonce tous les décès de ressortissants étrangers à la représentation de l’État d’origine dans la circonscription de laquelle le décès est intervenu (art. 37, let. a, de la conv. de Vienne du 24 avril 1963 sur les relations consulaires[^228]).
 
 <sup>2</sup>
 
@@ -1086,11 +1086,11 @@ L’avis est à notifier sans retard et contient, pour autant qu’elles soient 
 
 <sup>1</sup> Les autres obligations de communiquer et d’aviser que les offices de l’état civil peuvent avoir en vertu du droit fédéral ou cantonal sont réservées.
 
-<sup>2</sup> Les personnes titulaires d’un droit de bourgeoisie ou de corporation sont désignées comme telles dans le registre, sur la base des indications fournies par les entités cantonales compétentes.[^228]
+<sup>2</sup> Les personnes titulaires d’un droit de bourgeoisie ou de corporation sont désignées comme telles dans le registre, sur la base des indications fournies par les entités cantonales compétentes.[^229]
 
-<sup>3</sup> Les principes régissant l’observation du secret (art. 44) s’appliquent également aux autorités qui reçoivent les communications ou les avis.[^229]
+<sup>3</sup> Les principes régissant l’observation du secret (art. 44) s’appliquent également aux autorités qui reçoivent les communications ou les avis.[^230]
 
-###### Art. 57[^230]
+###### Art. 57[^231]
 
 ## Section 3 Divulgation sur demande
 
@@ -1098,13 +1098,13 @@ L’avis est à notifier sans retard et contient, pour autant qu’elles soient 
 
 <sup>1</sup> Les autorités de l’état civil sont tenues de divulguer des données personnelles aux tribunaux et aux autorités administratives suisses sur demande et dans la mesure où cela est indispensable à l’accomplissement de leurs tâches légales.
 
-<sup>2</sup> Les demandes de la Croix-Rouge suisse sont assimilées à celles des tribunaux et des autorités administratives suisses lorsqu’elles sont liées à l’accomplissement de ses tâches, notamment la recherche d’origines et de personnes disparues.[^231]
+<sup>2</sup> Les demandes de la Croix-Rouge suisse sont assimilées à celles des tribunaux et des autorités administratives suisses lorsqu’elles sont liées à l’accomplissement de ses tâches, notamment la recherche d’origines et de personnes disparues.[^232]
 
 ###### Art. 59 À des particuliers
 
 La divulgation de données personnelles à des particuliers s’effectue lorsqu’un intérêt direct et digne de protection est établi et que l’obtention des données auprès des personnes concernées est impossible ou ne peut manifestement pas être exigée.
 
-###### Art. 60[^232] À des chercheurs
+###### Art. 60[^233] À des chercheurs
 
 <sup>1</sup> Des données personnelles sont divulguées à des chercheurs lorsque leur obtention auprès des personnes concernées est impossible ou ne peut manifestement pas être exigée. La divulgation requiert l’autorisation de l’autorité de surveillance.
 
@@ -1133,7 +1133,7 @@ La représentation étrangère doit prouver:
 - c. qu’elle est, en matière de droit sur la protection des données, soumise à des prescriptions comparables à celles de la Suisse;
 - d. qu’elle respecte le principe de la réciprocité.
 
-<sup>4</sup> L’OFEC commande l’extrait directement auprès de l’office de l’état civil compétent lorsque les preuves requises ont été apportées, à moins qu’il ne s’agisse d’un acte de décès sollicité par une autorité de l’État d’origine du défunt et que cet État soit partie à la convention de Vienne du 24 avril 1963 sur les relations consulaires[^233]. L’office de l’état civil transmet directement le document à l’Office fédéral à l’intention de la représentation étrangère.
+<sup>4</sup> L’OFEC commande l’extrait directement auprès de l’office de l’état civil compétent lorsque les preuves requises ont été apportées, à moins qu’il ne s’agisse d’un acte de décès sollicité par une autorité de l’État d’origine du défunt et que cet État soit partie à la convention de Vienne du 24 avril 1963 sur les relations consulaires[^234]. L’office de l’état civil transmet directement le document à l’Office fédéral à l’intention de la représentation étrangère.
 
 <sup>5</sup> Il n’est pas perçu d’émolument.
 
@@ -1147,12 +1147,12 @@ La représentation étrangère doit prouver:
 
 Est compétent pour l’exécution de la procédure préparatoire:
 
-- a.[^234] l’office de l’état civil du lieu de domicile de l’un des fiancés;
+- a.[^235] l’office de l’état civil du lieu de domicile de l’un des fiancés;
 - b. l’office de l’état civil où il est prévu de célébrer le mariage, lorsque les deux fiancés ont leur domicile à l’étranger.
 
 <sup>2</sup> Un changement ultérieur de domicile ne modifie pas la compétence.
 
-<sup>3</sup> Lorsque l’un des fiancés est en danger de mort, l’officier de l’état civil du lieu de séjour de ce fiancé peut, sur présentation d’une attestation médicale, exécuter la procédure préparatoire et célébrer le mariage.[^235]
+<sup>3</sup> Lorsque l’un des fiancés est en danger de mort, l’officier de l’état civil du lieu de séjour de ce fiancé peut, sur présentation d’une attestation médicale, exécuter la procédure préparatoire et célébrer le mariage.[^236]
 
 ###### Art. 63 Dépôt de la demande
 
@@ -1160,14 +1160,14 @@ Est compétent pour l’exécution de la procédure préparatoire:
 
 <sup>2</sup> Les fiancés résidant à l’étranger peuvent présenter leur demande par l’entremise de la représentation compétente de la Suisse.
 
-###### Art. 64[^236] Documents
+###### Art. 64[^237] Documents
 
 <sup>1</sup>
 
 À l’appui de leur demande, les fiancés présentent les documents suivants:
 
 - a. un certificat relatif à leur domicile actuel;
-- b.[^237] des documents relatifs à la naissance, au sexe, au nom, à la filiation, à l’état civil (pour les personnes qui ont déjà été mariées ou qui ont déjà été liées par un partenariat enregistré avec une tierce personne: date de la dissolution du mariage ou du partenariat) ainsi qu’aux lieux d’origine et à la nationalité, lorsque les données relatives aux fiancés n’ont pas encore été enregistrées dans le système ou que les données disponibles ne sont pas exactes, complètes ou conformes à l’état actuel;
+- b.[^238] des documents relatifs à la naissance, au sexe, au nom, à la filiation, à l’état civil (pour les personnes qui ont déjà été mariées ou qui ont déjà été liées par un partenariat enregistré avec une tierce personne: date de la dissolution du mariage ou du partenariat) ainsi qu’aux lieux d’origine et à la nationalité, lorsque les données relatives aux fiancés n’ont pas encore été enregistrées dans le système ou que les données disponibles ne sont pas exactes, complètes ou conformes à l’état actuel;
 - c. des documents relatifs à la naissance, au sexe, au nom et à la filiation des enfants communs, lorsque le lien de filiation n’a pas encore été enregistré ou que les données disponibles ne sont pas exactes, complètes ou conformes à l’état actuel.
 
 <sup>2</sup> Les fiancés qui ne sont pas citoyens suisses joignent en outre une pièce établissant la légalité de leur séjour en Suisse jusqu’au jour probable de la célébration.
@@ -1179,25 +1179,25 @@ Est compétent pour l’exécution de la procédure préparatoire:
 Les fiancés déclarent devant l’officier de l’état civil:
 
 - a. que les données figurant dans la demande et les documents présentés sont à jour, complets et exacts;
-- [tab] b.[^238]…
-- c.[^239] qu’ils ne sont ni parents en ligne directe, ni frère et sœur ou frères ou sœurs germains, consanguins ou utérins, que la parenté repose sur la descendance ou l’adoption;
-- d.[^240] qu’ils n’ont pas contracté de partenariat enregistré avec une tierce personne ou un mariage antérieurs non dissous.
+- [tab] b.[^239]…
+- c.[^240] qu’ils ne sont ni parents en ligne directe, ni frère et sœur ou frères ou sœurs germains, consanguins ou utérins, que la parenté repose sur la descendance ou l’adoption;
+- d.[^241] qu’ils n’ont pas contracté de partenariat enregistré avec une tierce personne ou un mariage antérieurs non dissous.
 
-<sup>1bis</sup> L’officier de l’état civil rappelle aux fiancés qu’il ne peut célébrer le mariage s’il n’est pas l’expression de leur libre volonté.[^241]
+<sup>1bis</sup> L’officier de l’état civil rappelle aux fiancés qu’il ne peut célébrer le mariage s’il n’est pas l’expression de leur libre volonté.[^242]
 
 <sup>2</sup>
 
 L’officier de l’état civil invite expressément les fiancés à dire la vérité et les rend attentifs aux conséquences pénales en cas de:
 
-- a. mariage forcé (art. 181*a* du Code pénal[^242]; CP);
+- a. mariage forcé (art. 181*a* du Code pénal[^243]; CP);
 - b. d’infractions contre l’intégrité sexuelle (art. 187 à 200 CP);
 - c. de crimes ou délits contre la famille (art. 213 à 220 CP);
 - d. de faux dans les titres (art. 251 à 257 CP);
-- e. d’infraction aux art. 115 à 122 de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)[^243].[^244]
+- e. d’infraction aux art. 115 à 122 de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)[^244].[^245]
 
-<sup>2bis</sup> L’officier de l’état civil légalise les signatures.[^245]
+<sup>2bis</sup> L’officier de l’état civil légalise les signatures.[^246]
 
-<sup>3</sup> Dans des cas fondés, la déclaration prévue à l’al. 1 peut être reçue ailleurs que dans les locaux officiels.[^246]
+<sup>3</sup> Dans des cas fondés, la déclaration prévue à l’al. 1 peut être reçue ailleurs que dans les locaux officiels.[^247]
 
 ###### Art. 66 Examen de la demande
 
@@ -1209,32 +1209,32 @@ Il examine, en outre:
 
 - a. si la demande a été présentée en la forme requise;
 - b. si les documents et déclarations nécessaires sont joints;
-- c.[^247] si la capacité matrimoniale des deux fiancés est établie (art. 94 CC).
-- d.[^248] si aucun empêchement au mariage n’existe (art. 95 et 96 CC);
-- e.[^249] si les fiancés qui ne sont pas citoyens suisses ont établi la légalité de leur séjour en Suisse (art. 98, al. 4, CC);
-- f.[^250] s’il n’existe aucun élément permettant de conclure que la demande n’est manifestement pas l’expression de la libre volonté des fiancés (art. 99, al. 1, ch. 3, CC).
+- c.[^248] si la capacité matrimoniale des deux fiancés est établie (art. 94 CC).
+- d.[^249] si aucun empêchement au mariage n’existe (art. 95 et 96 CC);
+- e.[^250] si les fiancés qui ne sont pas citoyens suisses ont établi la légalité de leur séjour en Suisse (art. 98, al. 4, CC);
+- f.[^251] s’il n’existe aucun élément permettant de conclure que la demande n’est manifestement pas l’expression de la libre volonté des fiancés (art. 99, al. 1, ch. 3, CC).
 
-<sup>3</sup> L’office de l’état civil peut vérifier la légalité du séjour dans le système d’information central sur la migration. En cas de doute, il peut la faire vérifier par l’autorité cantonale compétente en matière d’étrangers du lieu de domicile ou de séjour de l’un des fiancés. Cette autorité est tenue de renseigner gratuitement l’office dans les meilleurs délais.[^251]
+<sup>3</sup> L’office de l’état civil peut vérifier la légalité du séjour dans le système d’information central sur la migration. En cas de doute, il peut la faire vérifier par l’autorité cantonale compétente en matière d’étrangers du lieu de domicile ou de séjour de l’un des fiancés. Cette autorité est tenue de renseigner gratuitement l’office dans les meilleurs délais.[^252]
 
-###### Art. 67[^252] Clôture de la procédure préparatoire
+###### Art. 67[^253] Clôture de la procédure préparatoire
 
 <sup>1</sup> L’officier de l’état civil constate le résultat de la procédure préparatoire.
 
-<sup>2</sup> Si les conditions selon l’art. 66, al. 2, sont remplies, l’office de l’état civil communique aux fiancés par écrit que le mariage peut être célébré. Il arrête avec eux les détails de la célébration ou les renvoie à cette fin devant l’office de l’état civil qu’ils ont choisi pour la célébration. Si celle-ci intervient immédiatement après la clôture de la procédure préparatoire, la communication s’effectue oralement.[^253]
+<sup>2</sup> Si les conditions selon l’art. 66, al. 2, sont remplies, l’office de l’état civil communique aux fiancés par écrit que le mariage peut être célébré. Il arrête avec eux les détails de la célébration ou les renvoie à cette fin devant l’office de l’état civil qu’ils ont choisi pour la célébration. Si celle-ci intervient immédiatement après la clôture de la procédure préparatoire, la communication s’effectue oralement.[^254]
 
-<sup>3</sup> Si les conditions ne sont pas remplies ou que des doutes importants subsistent, l’office de l’état civil refuse de célébrer le mariage.[^254]
+<sup>3</sup> Si les conditions ne sont pas remplies ou que des doutes importants subsistent, l’office de l’état civil refuse de célébrer le mariage.[^255]
 
 <sup>4</sup> L’officier de l’état civil communique par écrit aux fiancés son refus de célébrer le mariage, en indiquant les voies de recours.
 
 <sup>5</sup> L’office de l’état civil communique l’identité des fiancés qui n’ont pas établi la légalité de leur séjour à l’autorité cantonale compétente en matière d’étrangers du lieu de séjour de la personne concernée.
 
-<sup>6</sup> L’art. 16, al. 7, est applicable à la dénonciation des infractions constatées et aux mesures de protection.[^255]
+<sup>6</sup> L’art. 16, al. 7, est applicable à la dénonciation des infractions constatées et aux mesures de protection.[^256]
 
-###### Art. 68[^256] Délai
+###### Art. 68[^257] Délai
 
 Le mariage peut être célébré dans les trois mois suivant la communication de la décision relative au résultat positif de la procédure préparatoire.
 
-###### Art. 69[^257] Coopération d’autres autorités
+###### Art. 69[^258] Coopération d’autres autorités
 
 <sup>1</sup> Si la comparution personnelle à l’office de l’état civil compétent ne peut manifestement pas être exigée de l’un des fiancés, l’office de l’état civil du lieu de séjour peut être appelé à coopérer à l’exécution de la procédure préparatoire, en recevant notamment la déclaration prévue à l’art. 65, al. 1.
 
@@ -1248,7 +1248,7 @@ Le mariage peut être célébré dans les trois mois suivant la communication de
 
 <sup>2</sup> L’officier de l’état civil peut célébrer le mariage dans un autre lieu si les fiancés démontrent que leur déplacement à la salle des mariages ne peut manifestement pas être exigé.
 
-<sup>3</sup> Les fiancés présentent l’autorisation de célébrer le mariage lorsque la procédure préparatoire a été exécutée dans un autre arrondissement de l’état civil.[^258]
+<sup>3</sup> Les fiancés présentent l’autorisation de célébrer le mariage lorsque la procédure préparatoire a été exécutée dans un autre arrondissement de l’état civil.[^259]
 
 ###### Art. 71 Forme de la célébration
 
@@ -1258,7 +1258,7 @@ Le mariage peut être célébré dans les trois mois suivant la communication de
 
 «N. N., déclarez-vous vouloir prendre MM pour époux?»
 
-«M. M., déclarez-vous vouloir prendre NN pour épouse?»[^259]
+«M. M., déclarez-vous vouloir prendre NN pour épouse?»[^260]
 
 <sup>3</sup> Si l’un et l’autre ont répondu affirmativement, l’officier de l’état civil déclare:
 
@@ -1266,7 +1266,7 @@ Le mariage peut être célébré dans les trois mois suivant la communication de
 
 <sup>4</sup> Immédiatement après la célébration, la pièce justificative qui a été préparée à l’avance en vue de l’enregistrement du mariage est signée par les époux, par les témoins et par l’officier de l’état civil.
 
-<sup>5</sup> S’il existe des éléments permettant de conclure que la demande de mariage n’est manifestement pas l’expression de la libre volonté des fiancés, l’officier de l’état civil refuse la célébration et annule l’autorisation de mariage dans le cadre d’une décision écrite communiquée aux fiancés et à l’officier de l’état civil qui a mené la procédure préparatoire. Il dénonce les faits aux autorités de poursuites pénales (art. 16, al. 7).[^260]
+<sup>5</sup> S’il existe des éléments permettant de conclure que la demande de mariage n’est manifestement pas l’expression de la libre volonté des fiancés, l’officier de l’état civil refuse la célébration et annule l’autorisation de mariage dans le cadre d’une décision écrite communiquée aux fiancés et à l’officier de l’état civil qui a mené la procédure préparatoire. Il dénonce les faits aux autorités de poursuites pénales (art. 16, al. 7).[^261]
 
 ###### Art. 72 Dispositions organisationnelles particulières
 
@@ -1280,20 +1280,20 @@ Le mariage peut être célébré dans les trois mois suivant la communication de
 
 ###### Art. 73 Domicile à l’étranger
 
-<sup>1</sup> L’autorité de surveillance statue sur les demandes d’autorisation de mariage présentées par les fiancés étrangers dont aucun n’est domicilié en Suisse (art. 43, al. 2, LDIP[^261]).
+<sup>1</sup> L’autorité de surveillance statue sur les demandes d’autorisation de mariage présentées par les fiancés étrangers dont aucun n’est domicilié en Suisse (art. 43, al. 2, LDIP[^262]).
 
 <sup>2</sup>
 
 La demande doit être adressée à l’office de l’état civil où le mariage sera célébré, accompagnée:
 
 - a. de l’attestation de reconnaissance du mariage par l’État de domicile ou l’État national des deux fiancés (art. 43, al. 2, LDIP), et
-- b.[^262] des documents désignés à l’art. 64.
+- b.[^263] des documents désignés à l’art. 64.
 
-<sup>3</sup> L’autorité de surveillance statue sur cette demande en même temps que sur l’autorisation d’exécuter la procédure préparatoire en la forme écrite (art. 69).[^263]
+<sup>3</sup> L’autorité de surveillance statue sur cette demande en même temps que sur l’autorisation d’exécuter la procédure préparatoire en la forme écrite (art. 69).[^264]
 
-###### Art. 74[^264]
+###### Art. 74[^265]
 
-###### Art. 74a[^265] Abus lié à la législation sur les étrangers
+###### Art. 74a[^266] Abus lié à la législation sur les étrangers
 
 <sup>1</sup> L’officier de l’état civil appelé à exécuter la procédure préparatoire du mariage ou à le célébrer refuse son concours lorsque l’un des fiancés ne veut manifestement pas fonder une communauté conjugale mais éluder les dispositions sur l’admission et le séjour des étrangers (art. 97*a* CC).
 
@@ -1311,11 +1311,11 @@ L’officier de l’état civil communique par écrit son refus d’exécuter la
 
 - a. aux fiancés, en indiquant les voies de recours;
 - b. à l’autorité de surveillance du canton d’origine si un des fiancés est citoyen suisse;
-- c. à l’autorité de surveillance du ou des cantons de domicile des fiancés.[^266]
+- c. à l’autorité de surveillance du ou des cantons de domicile des fiancés.[^267]
 
-<sup>7</sup> L’office de l’état civil communique à l’autorité cantonale compétente en matière d’étrangers du lieu de séjour de la personne concernée les faits indiquant que le mariage est prévu ou a été conclu dans le but de contourner les dispositions sur l’admission et le séjour des étrangers (art. 82*a* OASA[^267]). Il communique en outre le résultat des investigations éventuellement menées, sa décision et, le cas échéant, le retrait de la demande.[^268]
+<sup>7</sup> L’office de l’état civil communique à l’autorité cantonale compétente en matière d’étrangers du lieu de séjour de la personne concernée les faits indiquant que le mariage est prévu ou a été conclu dans le but de contourner les dispositions sur l’admission et le séjour des étrangers (art. 82*a* OASA[^268]). Il communique en outre le résultat des investigations éventuellement menées, sa décision et, le cas échéant, le retrait de la demande.[^269]
 
-<sup>8</sup> L’art. 16, al. 7, est applicable à la dénonciation des infractions constatées et aux mesures de protection.[^269]
+<sup>8</sup> L’art. 16, al. 7, est applicable à la dénonciation des infractions constatées et aux mesures de protection.[^270]
 
 ## Section 4 Certificat de capacité matrimoniale
 
@@ -1323,9 +1323,9 @@ L’officier de l’état civil communique par écrit son refus d’exécuter la
 
 <sup>1</sup> À la demande des deux fiancés, il est délivré un certificat de capacité matrimoniale si ce document est nécessaire à la célébration du mariage d’un citoyen ou d’une citoyenne suisse à l’étranger.
 
-<sup>2</sup> Les dispositions relatives à la procédure préparatoire des mariages célébrés en Suisse (art. 62 à 67, 69 et 74*a*) s’appliquent par analogie à la compétence et à la procédure. À défaut de domicile en Suisse, l’office de l’état civil du lieu d’origine de l’un des fiancés est compétent.[^270]
+<sup>2</sup> Les dispositions relatives à la procédure préparatoire des mariages célébrés en Suisse (art. 62 à 67, 69 et 74*a*) s’appliquent par analogie à la compétence et à la procédure. À défaut de domicile en Suisse, l’office de l’état civil du lieu d’origine de l’un des fiancés est compétent.[^271]
 
-# Chapitre 7a[^271] Conversion du partenariat enregistré en mariage
+# Chapitre 7a[^272] Conversion du partenariat enregistré en mariage
 
 ###### Art. 75a à 75m
 
@@ -1353,9 +1353,9 @@ Si, à la demande commune des partenaires enregistrés, la déclaration de conve
 
 <sup>2</sup> Au surplus, les art. 72 et 75*n* sont applicables par analogie.
 
-# Chapitre 8 Système d’information central de personnes[^272]
+# Chapitre 8 Système d’information central de personnes[^273]
 
-###### Art. 76[^273] Organes responsables
+###### Art. 76[^274] Organes responsables
 
 <sup>1</sup> L’OFJ est responsable de la mise au point et du perfectionnement (développement) ainsi que de l’exploitation du système d’information central de personnes (système).
 
@@ -1363,7 +1363,7 @@ Si, à la demande commune des partenaires enregistrés, la déclaration de conve
 
 <sup>3</sup> Les services qui utilisent le système sont responsables de la protection et de la sécurité des données dans leur domaine de compétence.
 
-###### Art. 77[^274] Financement, prestations et émoluments
+###### Art. 77[^275] Financement, prestations et émoluments
 
 <sup>1</sup> La Confédération finance l’exploitation et le développement du système. Elle assure le fonctionnement de l’application et l’assistance technique aux cantons.
 
@@ -1371,13 +1371,13 @@ Si, à la demande commune des partenaires enregistrés, la déclaration de conve
 
 <sup>3</sup> Les cantons fournissent les prestations visées aux art. 78 à 78*b* sans être indemnisés par la Confédération.
 
-###### Art. 78[^275] Participation des cantons au développement
+###### Art. 78[^276] Participation des cantons au développement
 
 <sup>1</sup> Les cantons participent au développement du système dans le domaine de l’état civil.
 
 <sup>2</sup> Ils détachent des représentants au sein d’une commission technique et mettent des spécialistes à la disposition de la Confédération.
 
-###### Art. 78a[^276] Commission technique
+###### Art. 78a[^277] Commission technique
 
 <sup>1</sup> Une commission technique est instituée afin d’assurer la participation des cantons au développement du système.
 
@@ -1392,7 +1392,7 @@ La commission technique accomplit notamment les tâches suivantes:
 
 <sup>4</sup> L’OFJ peut fixer les modalités de l’organisation de la commission dans un règlement.
 
-###### Art. 78b[^277] Spécialistes
+###### Art. 78b[^278] Spécialistes
 
 <sup>1</sup> Les cantons mettent gratuitement des spécialistes à la disposition de l’OFJ pour le développement du système.
 
@@ -1407,21 +1407,21 @@ Les spécialistes collaborent notamment aux tâches suivantes:
 
 ###### Art. 79 Droits d’accès
 
-<sup>1</sup> Les droits d’accès dépendent des droits et des obligations des autorités impliquées tels que fixés dans la présente ordonnance.[^278]
+<sup>1</sup> Les droits d’accès dépendent des droits et des obligations des autorités impliquées tels que fixés dans la présente ordonnance.[^279]
 
 <sup>2</sup> Ils sont mentionnés en annexe.
 
-<sup>3</sup> L’accès est mis en place, modifié ou supprimé par l’UIS.[^279]
+<sup>3</sup> L’accès est mis en place, modifié ou supprimé par l’UIS.[^280]
 
-<sup>4</sup> Les demandes d’accès en ligne des autorités externes à l’état civil visées à l’art. 43*a*, al. 4, CC sont soumises à l’OFJ.[^280]
+<sup>4</sup> Les demandes d’accès en ligne des autorités externes à l’état civil visées à l’art. 43*a*, al. 4, CC sont soumises à l’OFJ.[^281]
 
-###### Art. 79a[^281] Sauvegarde des données
+###### Art. 79a[^282] Sauvegarde des données
 
 L’OFJ est responsable de la sauvegarde des données du système.
 
-###### Art. 80[^282] Caractères
+###### Art. 80[^283] Caractères
 
-Les données sont saisies selon le jeu de caractères ISO 8859-1 + Latin Extended-A[^283].
+Les données sont saisies selon le jeu de caractères ISO 8859-1 + Latin Extended-A[^284].
 
 # Chapitre 9 Protection et sécurité des données
 
@@ -1429,7 +1429,7 @@ Les données sont saisies selon le jeu de caractères ISO 8859-1 + Latin Extende
 
 <sup>1</sup> Toute personne peut demander des renseignements à l’office de l’état civil du lieu de survenance de l’événement ou de son lieu d’origine sur les données la concernant.
 
-<sup>2</sup> Les renseignements sont fournis conformément à l’art. 47. Les frais sont facturés conformément à l’ordonnance du 27 octobre 1999 sur les émoluments en matière d’état civil[^284].[^285]
+<sup>2</sup> Les renseignements sont fournis conformément à l’art. 47. Les frais sont facturés conformément à l’ordonnance du 27 octobre 1999 sur les émoluments en matière d’état civil[^285].[^286]
 
 ###### Art. 82 Sécurité des données
 
@@ -1443,17 +1443,17 @@ Les données sont saisies selon le jeu de caractères ISO 8859-1 + Latin Extende
 
 <sup>1</sup> Les autorités de surveillance et l’OFEC veillent au respect de la protection et de la sécurité des données, dans le cadre de leurs activités de surveillance et d’inspection (art. 84 et 85). Elles pourvoient à ce que les carences en matière de protection et de sécurité des données soient éliminées dans les meilleurs délais.
 
-<sup>2</sup> L’OFEC consulte le Préposé fédéral à la protection des données et à la transparence et l’Office fédéral de la cybersécurité.[^286]
+<sup>2</sup> L’OFEC consulte le Préposé fédéral à la protection des données et à la transparence et l’Office fédéral de la cybersécurité.[^287]
 
-<sup>3</sup> Il consulte le Centre national pour la cybersécurité.[^287]
+<sup>3</sup> Il consulte le Centre national pour la cybersécurité.[^288]
 
-<sup>4</sup> Dans le cadre de sa surveillance, le PFPDT assure la coordination avec l’OFEC et, en cas de besoin, avec les autorités cantonales de protection des données.[^288]
+<sup>4</sup> Dans le cadre de sa surveillance, le PFPDT assure la coordination avec l’OFEC et, en cas de besoin, avec les autorités cantonales de protection des données.[^289]
 
-# Chapitre 10 Surveillance et compétences des autorités fédérales[^289]
+# Chapitre 10 Surveillance et compétences des autorités fédérales[^290]
 
 ###### Art. 84 Autorités
 
-<sup>1</sup> L’OFEC exerce la haute surveillance sur l’état civil suisse et veille à l’application correcte et uniforme du droit fédéral.[^290]
+<sup>1</sup> L’OFEC exerce la haute surveillance sur l’état civil suisse et veille à l’application correcte et uniforme du droit fédéral.[^291]
 
 <sup>2</sup> Les autorités de surveillance veillent à l’exacte exécution des tâches de l’état civil dans leur canton. Plusieurs cantons peuvent prévoir une répartition des tâches entre eux ou unir leurs autorités de surveillance. Ils s’entendent alors avec l’OFEC avant de passer les conventions nécessaires.
 
@@ -1471,11 +1471,11 @@ L’OFEC exerce la haute surveillance à l’aide notamment des moyens suivants:
 - h. la formation des collaborateurs des consulats dans le domaine de l’état civil;
 - i. la vérification de la conformité des registres de l’état civil avec le droit fédéral;
 - j. la défense des intérêts de la Suisse au sein de la Commission internationale de l’état civil (CIEC);
-- k. l’examen des demandes de divulgation de données de l’état civil à des autorités étrangères (art. 61).[^291]
+- k. l’examen des demandes de divulgation de données de l’état civil à des autorités étrangères (art. 61).[^292]
 
 <sup>4</sup> Pour l’échange et l’obtention de documents d’état civil, il peut traiter directement avec les représentations de la Suisse à l’étranger ainsi qu’avec les autorités et services étrangers.
 
-<sup>5</sup> L’OFJ[^292] peut conclure des traités internationaux de portée mineure dans le domaine de l’échange et de l’obtention de données d’état civil.[^293]
+<sup>5</sup> L’OFJ[^293] peut conclure des traités internationaux de portée mineure dans le domaine de l’échange et de l’obtention de données d’état civil.[^294]
 
 <sup>6</sup>
 
@@ -1485,7 +1485,7 @@ L’UIS est responsable des aspects techniques de l’exploitation, du développ
 - b. la réalisation d’inspections techniques;
 - c. la gestion des répertoires des communes et des lieux d’origine;
 - d. l’échange et l’obtention de documents d’état civil;
-- e. l’harmonisation des registres en lien avec le numéro AVS.[^294]
+- e. l’harmonisation des registres en lien avec le numéro AVS.[^295]
 
 ###### Art. 85 Inspection et rapport
 
@@ -1493,22 +1493,22 @@ L’UIS est responsable des aspects techniques de l’exploitation, du développ
 
 <sup>2</sup>
 
-Une fois par année, les autorités de surveillance présentent à l’OFEC un rapport portant sur:[^295]
+Une fois par année, les autorités de surveillance présentent à l’OFEC un rapport portant sur:[^296]
 
 - a. l’accomplissement de leurs tâches (art. 45, al. 2, CC);
 - b. l’adoption et la modification de prescriptions et de directives cantonales;
 - c. la gestion des offices, en particulier sur les résultats des inspections et les mesures qui ont été prises;
 - d. la jurisprudence essentielle en matière d’état civil;
-- e. l’accomplissement de tâches pour lesquelles l’obligation d’établir un rapport est prévue spécialement, comme pour ce qui a trait au respect de la protection des données et à la garantie de la sécurité des données ainsi qu’aux mesures d’intégration des personnes handicapées (art. 18 de la LF du 13 déc. 2002 sur l’élimination des inégalités frappant les personnes handicapées[^296]);
+- e. l’accomplissement de tâches pour lesquelles l’obligation d’établir un rapport est prévue spécialement, comme pour ce qui a trait au respect de la protection des données et à la garantie de la sécurité des données ainsi qu’aux mesures d’intégration des personnes handicapées (art. 18 de la LF du 13 déc. 2002 sur l’élimination des inégalités frappant les personnes handicapées[^297]);
 - f. les résultats obtenus pour optimiser les tâches à effectuer.
 
-<sup>3</sup> …[^297]
+<sup>3</sup> …[^298]
 
 ###### Art. 86 Intervention d’office
 
 <sup>1</sup> Les autorités de surveillance interviennent d’office dans les cas de gestion irrégulière des services qui leur sont subordonnés; elles prennent les mesures exigées par les circonstances, le cas échéant aux frais des communes, des districts ou du canton.
 
-<sup>2</sup> Le même droit appartient à l’OFEC si l’autorité cantonale de surveillance, invitée à prendre des mesures, n’agit pas ou a pris des mesures insuffisantes.[^298]
+<sup>2</sup> Le même droit appartient à l’OFEC si l’autorité cantonale de surveillance, invitée à prendre des mesures, n’agit pas ou a pris des mesures insuffisantes.[^299]
 
 <sup>3</sup> La procédure et les voies de droit sont régies par les art. 89 et 90.
 
@@ -1518,7 +1518,7 @@ Une fois par année, les autorités de surveillance présentent à l’OFEC un r
 
 <sup>2</sup> La procédure et les voies de droit sont régies par les art. 89 et 90.
 
-###### Art. 88[^299] Adaptation technique d’une séquence de données
+###### Art. 88[^300] Adaptation technique d’une séquence de données
 
 L’OFEC peut, par décision écrite, ordonner à l’UIS d’adapter une séquence de données dans le registre de l’état civil, lorsqu’une modification purement technique de même nature s’impose.
 
@@ -1528,39 +1528,39 @@ L’OFEC peut, par décision écrite, ordonner à l’UIS d’adapter une séque
 
 <sup>1</sup> La procédure devant les offices de l’état civil et les autorités cantonales est régie par le droit cantonal, pour autant que la Confédération ne règle pas la matière exhaustivement.
 
-<sup>2</sup> La procédure devant les autorités fédérales est régie par les dispositions générales de la procédure fédérale.[^300]
+<sup>2</sup> La procédure devant les autorités fédérales est régie par les dispositions générales de la procédure fédérale.[^301]
 
 <sup>3</sup>
 
 Le personnel des offices de l’état civil et leurs auxiliaires, en particulier les interprètes qui interviennent lors d’opérations officielles, les traducteurs de documents (art. 3, al. 2 à 6) ou les médecins qui établissent des certificats de décès ou de naissance d’enfants mort-nés (art. 35, al. 5), doivent se récuser lorsque les opérations:
 
 - a. les concernent personnellement;
-- b.[^301] concernent leur conjoint, leur partenaire enregistré ou une personne avec laquelle ils mènent de fait une vie de couple;
+- b.[^302] concernent leur conjoint, leur partenaire enregistré ou une personne avec laquelle ils mènent de fait une vie de couple;
 - c. concernent un parent ou allié en ligne directe ou, jusqu’au troisième degré inclus, en ligne collatérale;
 - d. concernent une personne qu’ils ont représentée ou assistée dans le cadre d’un mandat légal ou privé;
-- e. lorsque de toute autre manière, ils ne peuvent donner toutes les garanties d’indépendance et d’impartialité, notamment en raison d’une amitié étroite ou d’une inimitié personnelle.[^302]
+- e. lorsque de toute autre manière, ils ne peuvent donner toutes les garanties d’indépendance et d’impartialité, notamment en raison d’une amitié étroite ou d’une inimitié personnelle.[^303]
 
 <sup>4</sup>
 
 Les procédures entre les particuliers et les autorités de l’état civil peuvent se dérouler par voie électronique aux conditions suivantes:
 
 - a. l’identité de l’expéditeur doit être clairement établie;
-- b. les signatures doivent remplir les exigences d’une signature électronique qualifiée au sens de la loi du 18 mars 2016 sur la signature électronique[^303];
-- c. l’intégrité et la confidentialité de la transmission doivent être garanties.[^304]
+- b. les signatures doivent remplir les exigences d’une signature électronique qualifiée au sens de la loi du 18 mars 2016 sur la signature électronique[^304];
+- c. l’intégrité et la confidentialité de la transmission doivent être garanties.[^305]
 
-<sup>5</sup> La notification de décisions peut être faite par voie électronique aux parties qui ont accepté cette forme de transmission.[^305]
+<sup>5</sup> La notification de décisions peut être faite par voie électronique aux parties qui ont accepté cette forme de transmission.[^306]
 
 ###### Art. 90 Voies de droit
 
-<sup>1</sup> Les décisions de l’officier de l’état civil peuvent faire l’objet d’un recours devant l’autorité de surveillance.[^306]
+<sup>1</sup> Les décisions de l’officier de l’état civil peuvent faire l’objet d’un recours devant l’autorité de surveillance.[^307]
 
-<sup>2</sup> Les décisions de l’autorité de surveillance peuvent être attaquées devant les autorités cantonales compétentes; il en va de même des décisions de l’autorité de surveillance rendues sur recours.[^307]
+<sup>2</sup> Les décisions de l’autorité de surveillance peuvent être attaquées devant les autorités cantonales compétentes; il en va de même des décisions de l’autorité de surveillance rendues sur recours.[^308]
 
 <sup>3</sup> Les décisions des autorités fédérales ou des autorités cantonales de dernière instance peuvent être attaquées conformément aux dispositions générales de l’organisation judiciaire fédérale; il en va de même des décisions sur recours rendues par ces autorités.
 
-<sup>4</sup> L’OFJ peut recourir contre les décisions prises dans le domaine de l’état civil devant les instances de recours cantonales et saisir le Tribunal fédéral d’un recours contre les décisions rendues en dernière instance cantonale.[^308]
+<sup>4</sup> L’OFJ peut recourir contre les décisions prises dans le domaine de l’état civil devant les instances de recours cantonales et saisir le Tribunal fédéral d’un recours contre les décisions rendues en dernière instance cantonale.[^309]
 
-<sup>5</sup> Les décisions cantonales rendues sur recours doivent être communiquées à l’OFEC à l’intention de l’OFJ. Les décisions rendues en première instance doivent également être communiquées à ces autorités si elles en font la demande.[^309]
+<sup>5</sup> Les décisions cantonales rendues sur recours doivent être communiquées à l’OFEC à l’intention de l’OFJ. Les décisions rendues en première instance doivent également être communiquées à ces autorités si elles en font la demande.[^310]
 
 # Chapitre 12 Disposition pénale
 
@@ -1574,32 +1574,32 @@ Les procédures entre les particuliers et les autorités de l’état civil peuv
 
 # Chapitre 13 Dispositions finales
 
-###### Art. 92[^310] Utilisation des anciens moyens informatiques
+###### Art. 92[^311] Utilisation des anciens moyens informatiques
 
 Après l’introduction du système d’enregistrement Infostar, plus aucun enregistrement n’est accompli par d’autres moyens informatiques. L’OFEC règle l’utilisation transitoire.
 
-###### Art. 92a[^311] Accès aux registres de l’état civil tenus sur papier
+###### Art. 92a[^312] Accès aux registres de l’état civil tenus sur papier
 
 <sup>1</sup>
 
 L’office de l’état civil compétent selon la législation cantonale a accès aux originaux des registres de l’état civil tenus dans son arrondissement pour les périodes suivantes:
 
-- a.[^312] 110 ans pour le registre des naissances;
-- b.[^313] 80 ans pour le registre des mariages;
-- c.[^314] 50 ans pour le registre des décès;
+- a.[^313] 110 ans pour le registre des naissances;
+- b.[^314] 80 ans pour le registre des mariages;
+- c.[^315] 50 ans pour le registre des décès;
 - d. registre des familles et registre des reconnaissances depuis leur introduction.
 
-<sup>1bis</sup> L’OFEC a accès aux originaux des registres de l’état civil des représentations de la Suisse à l’étranger qui se sont vu attribuer des fonctions d’état civil par le DFJP pour les périodes visées à l’al. 1.[^315]
+<sup>1bis</sup> L’OFEC a accès aux originaux des registres de l’état civil des représentations de la Suisse à l’étranger qui se sont vu attribuer des fonctions d’état civil par le DFJP pour les périodes visées à l’al. 1.[^316]
 
 <sup>2</sup> Les originaux peuvent être remplacés par des supports de données électroniques ou des copies lisibles sur microfilm.
 
 <sup>3</sup> Si les données peuvent être divulguées via l’accès à un support des données mentionné à l’al. 2, les renvois mentionnés à l’art. 93, al. 1, et les modifications mentionnées à l’art. 98 ne doivent être mis à jour que dans la version électronique des registres.
 
-###### Art. 92b[^316] Divulgation des données tirées des registres de l’état civil tenus sur papier
+###### Art. 92b[^317] Divulgation des données tirées des registres de l’état civil tenus sur papier
 
-<sup>1</sup> Les données tirées des registres de l’état civil tenus sur papier et des pièces justificatives sont divulguées sous la forme prévue aux art. 47 à 47*b*.[^317]
+<sup>1</sup> Les données tirées des registres de l’état civil tenus sur papier et des pièces justificatives sont divulguées sous la forme prévue aux art. 47 à 47*b*.[^318]
 
-<sup>1bis</sup> Les données tirées des registres selon l’art. 92*a*, al. 1<sup>bis</sup>, sont divulguées par l’OFEC sous la forme prévue aux art. 47 à 47*b*.[^318]
+<sup>1bis</sup> Les données tirées des registres selon l’art. 92*a*, al. 1<sup>bis</sup>, sont divulguées par l’OFEC sous la forme prévue aux art. 47 à 47*b*.[^319]
 
 <sup>2</sup> Avant de signer des documents d’état civil établis sur la base de données enregistrées sur un support électronique, l’officier de l’état civil doit s’assurer de leur conformité avec les inscriptions des registres tenus sur papier sous réserve des renvois et modifications mentionnés à l’art. 92*a*, al. 3.
 
@@ -1607,11 +1607,11 @@ L’office de l’état civil compétent selon la législation cantonale a accè
 
 <sup>4</sup> Les personnes intéressées peuvent consulter leurs propres données dans les registres tenus sur papier, ainsi que les pièces justificatives, si la divulgation ne peut manifestement pas être exigée sous une autre forme.
 
-###### Art. 92c[^319] Sécurité des registres tenus sur papier
+###### Art. 92c[^320] Sécurité des registres tenus sur papier
 
-<sup>1</sup> Les cantons veillent à ce que des copies lisibles sur microfilm soient établies au plus tard le 31 décembre 2020 pour garantir la sécurité définitive des données inscrites au registre des familles depuis le 1<sup>er</sup> janvier 1929.[^320]
+<sup>1</sup> Les cantons veillent à ce que des copies lisibles sur microfilm soient établies au plus tard le 31 décembre 2020 pour garantir la sécurité définitive des données inscrites au registre des familles depuis le 1<sup>er</sup> janvier 1929.[^321]
 
-<sup>1bis</sup> Ils peuvent remplacer les microfilms par des techniques de stockage numérique. Ils garantissent la lisibilité à long terme des données numérisées jusqu’au moment du transfert de ces données aux archives cantonales.[^321]
+<sup>1bis</sup> Ils peuvent remplacer les microfilms par des techniques de stockage numérique. Ils garantissent la lisibilité à long terme des données numérisées jusqu’au moment du transfert de ces données aux archives cantonales.[^322]
 
 <sup>2</sup> Ils s’assurent que les originaux qui ne sont plus détenus par les offices de l’état civil sont déposés en un lieu de conservation approprié et qu’ils sont protégés contre tout accès, modification ou destruction non autorisés ainsi que contre toute subtilisation.
 
@@ -1619,40 +1619,40 @@ L’office de l’état civil compétent selon la législation cantonale a accè
 
 ###### Art. 93 Ressaisie de données personnelles
 
-<sup>1</sup> Les données d’état civil figurant dans le registre des familles sont transférées dans la banque de données centrale Infostar.[^322]
+<sup>1</sup> Les données d’état civil figurant dans le registre des familles sont transférées dans la banque de données centrale Infostar.[^323]
 
 <sup>2</sup> L’OFEC édicte les directives nécessaires.
 
-###### Art. 94[^323]
+###### Art. 94[^324]
 
-###### Art. 95 Brevet fédéral[^324]
+###### Art. 95 Brevet fédéral[^325]
 
-<sup>1</sup> Les officiers de l’état civil qui ont été nommés ou élus avant l’entrée en vigueur de la présente ordonnance doivent acquérir le brevet fédéral de capacité (art. 4, al. 3, let. c) s’ils sont entrés en service après le 30 juin 2001.[^325]
+<sup>1</sup> Les officiers de l’état civil qui ont été nommés ou élus avant l’entrée en vigueur de la présente ordonnance doivent acquérir le brevet fédéral de capacité (art. 4, al. 3, let. c) s’ils sont entrés en service après le 30 juin 2001.[^326]
 
 <sup>2</sup> Ils doivent obtenir le certificat fédéral de capacité dans un délai de trois ans à partir de l’entrée en vigueur de la présente ordonnance.
 
-<sup>3</sup> L’autorité de surveillance peut exceptionnellement prolonger le délai mentionné à l’al. 2 dans des cas fondés si l’exacte exécution des tâches est garantie.[^326]
+<sup>3</sup> L’autorité de surveillance peut exceptionnellement prolonger le délai mentionné à l’al. 2 dans des cas fondés si l’exacte exécution des tâches est garantie.[^327]
 
-###### Art. 96 Célébration du mariage par un membre d’un exécutif communal [^327]
+###### Art. 96 Célébration du mariage par un membre d’un exécutif communal [^328]
 
 <sup>1</sup>
 
-Le droit cantonal peut prévoir que certains membres d’un exécutif communal soient nommés en tant qu’officiers de l’état civil extraordinaires avec l’autorisation exclusive de célébrer des mariages et de recevoir les déclarations de conversion de partenariats enregistrés en mariage:[^328]
+Le droit cantonal peut prévoir que certains membres d’un exécutif communal soient nommés en tant qu’officiers de l’état civil extraordinaires avec l’autorisation exclusive de célébrer des mariages et de recevoir les déclarations de conversion de partenariats enregistrés en mariage:[^329]
 
 - a. si la célébration des mariages par ces personnes provient d’une tradition et si elle est profondément ancrée dans la population;
 - b. si la formation et le perfectionnement de ces personnes sont garantis.
 
-<sup>1bis</sup> …[^329]
+<sup>1bis</sup> …[^330]
 
-<sup>2</sup> L’autorité de surveillance informe l’OFEC des personnes qu’elle a nommées dans son rapport (art. 85, al. 2).[^330]
+<sup>2</sup> L’autorité de surveillance informe l’OFEC des personnes qu’elle a nommées dans son rapport (art. 85, al. 2).[^331]
 
-###### Art. 97[^331]
+###### Art. 97[^332]
 
-###### Art. 98[^332] Mentions marginales et radiations
+###### Art. 98[^333] Mentions marginales et radiations
 
 <sup>1</sup>
 
-Sont inscrits d’office en marge du registre des naissances:[^333]
+Sont inscrits d’office en marge du registre des naissances:[^334]
 
 - a. toute reconnaissance et son annulation;
 - b. toute adoption et son annulation; lors d’une adoption, l’inscription initiale est remplacée par une feuille complémentaire; cette dernière doit être retirée en cas d’annulation de l’adoption;
@@ -1660,7 +1660,7 @@ Sont inscrits d’office en marge du registre des naissances:[^333]
 - d. tout mariage ultérieur des parents;
 - e. toute rupture du lien de filiation avec le mari de la mère;
 - f. tout changement de nom de famille;
-- [tab] f<sup>bis</sup>.[^334] toute demande d’adaptation de la graphie du nom en vertu de l’art. 99*f*;
+- f<sup>bis</sup>.[^335] toute demande d’adaptation de la graphie du nom en vertu de l’art. 99*f*;
 - g. tout changement de prénom;
 - h. tout changement de sexe.
 
@@ -1691,7 +1691,7 @@ Lors de l’enregistrement des faits d’état civil correspondants dans le regi
 
 <sup>6</sup> L’office de l’état civil compétent pour enregistrer les données de l’état civil communique à l’office de l’état civil en charge de la mise à jour des registres tenus sur papier les faits mentionnés aux al. 1 à 4.
 
-<sup>7</sup> Aucune mise à jour n’est effectuée dans les registres de l’état civil considérés comme des archives (art. 6*a*, al. 3).[^335]
+<sup>7</sup> Aucune mise à jour n’est effectuée dans les registres de l’état civil considérés comme des archives (art. 6*a*, al. 3).[^336]
 
 ###### Art. 99 Abrogation et modification du droit en vigueur
 
@@ -1699,32 +1699,32 @@ Lors de l’enregistrement des faits d’état civil correspondants dans le regi
 
 Sont abrogés:
 
-- 1. l’ordonnance du 22 décembre 1980 sur l’acte d’origine[^336];
-- 2. l’ordonnance du 1<sup>er</sup> juin 1953 sur l’état civil[^337] à l’exception des art. 130 à 132 (art. 100, al. 3). Les art. 130 à 132 de l’ordonnance du 1<sup>er</sup> juin 1953 sur l’état civil seront abrogés lors de l’entrée en vigueur des art. 22 et 43, al. 1 à 3, de la nouvelle ordonnance du 28 avril 2004 sur l’état civil, fixée par le DFJP (art. 100, al. 3).
+- 1. l’ordonnance du 22 décembre 1980 sur l’acte d’origine[^337];
+- 2. l’ordonnance du 1<sup>er</sup> juin 1953 sur l’état civil[^338] à l’exception des art. 130 à 132 (art. 100, al. 3). Les art. 130 à 132 de l’ordonnance du 1<sup>er</sup> juin 1953 sur l’état civil seront abrogés lors de l’entrée en vigueur des art. 22 et 43, al. 1 à 3, de la nouvelle ordonnance du 28 avril 2004 sur l’état civil, fixée par le DFJP (art. 100, al. 3).
 
-<sup>2</sup> …[^338]
+<sup>2</sup> …[^339]
 
-###### Art. 99a[^339] Dispositions transitoires relatives à la modification du 21 novembre 2007
+###### Art. 99a[^340] Dispositions transitoires relatives à la modification du 21 novembre 2007
 
 <sup>1</sup> Les personnes enregistrées dans le registre de l’état civil sont annoncées à la CdC à la date de la première attribution globale et de la communication du numéro AVS (art. 8*a*).
 
 <sup>2</sup> Une fois annoncée, toute personne ressaisie conformément à l’art. 93, al. 1 ou 2, est annoncée à la CdC.
 
-<sup>3</sup> La procédure relative à l’attribution, à la vérification et à la communication du numéro AVS est réglée par les art. 133<sup>bis</sup> et 134<sup>quater</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^340].
+<sup>3</sup> La procédure relative à l’attribution, à la vérification et à la communication du numéro AVS est réglée par les art. 133<sup>bis</sup> et 134<sup>quater</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^341].
 
-###### Art. 99b[^341] Dispositions transitoires relatives à la modification du 7 novembre 2012
+###### Art. 99b[^342] Dispositions transitoires relatives à la modification du 7 novembre 2012
 
 Si les conditions d’une livraison des données à l’administration communale du domicile ou du lieu de séjour de la personne concernée selon l’art. 49, al. 3, ne sont pas remplies, celles-ci sont communiquées sous forme papier encore jusqu’au 31 décembre 2014.
 
-###### Art. 99c[^342]
+###### Art. 99c[^343]
 
-###### Art. 99d[^343] Disposition transitoire de la modification du 31 octobre 2018
+###### Art. 99d[^344] Disposition transitoire de la modification du 31 octobre 2018
 
 La personne qui a mis au monde un enfant né sans vie ou qui déclare par écrit en être le géniteur peut annoncer à l’office de l’état civil, dans les cinq ans suivant l’entrée en vigueur de la modification, la venue au monde d’un enfant né sans vie qui a eu lieu avant l’entrée en vigueur de la modification pour se faire délivrer une confirmation.
 
-###### Art. 99e[^344]
+###### Art. 99e[^345]
 
-###### Art. 99f[^345] Dispositions transitoires relatives à la modification du 26 juin 2024
+###### Art. 99f[^346] Dispositions transitoires relatives à la modification du 26 juin 2024
 
 <sup>1</sup> Une personne dont les données ont été saisies dans le registre de l’état civil avant l’entrée en vigueur de la présente modification peut demander, en Suisse, à tout office de l’état civil et, à l’étranger, à la représentation compétente de la Suisse, que son nom soit saisi selon le jeu de caractères prévu à l’art. 80 dans la version de la présente modification.
 
@@ -1747,7 +1747,7 @@ Elle peut déposer la demande:
 
 <sup>2</sup> L’art. 9, al. 2, entre en vigueur le 1<sup>er</sup> janvier 2005.
 
-<sup>3</sup> Le DFJP fixe la date de l’entrée en vigueur des art. 22 et 43, al. 1 à 3.[^346]
+<sup>3</sup> Le DFJP fixe la date de l’entrée en vigueur des art. 22 et 43, al. 1 à 3.[^347]
 
 Annexe
 
@@ -1757,19 +1757,13 @@ Annexe
 
 Abréviations
 
-A Appeler
-
-E Enregistrer
-
-S Saisir
-
-ACS Autorité cantonale de surveillance de l’état civil
-
-CH EC Collaborateur de l’office de l’état civil, habilité à signer (officier de l’état civil)
-
-CS EC Collaborateur spécialiste de l’office de l’état civil
-
-OFEC + Aut. hab. OFEC et autorités habilitées désignées à l’art. 43*a*, al. 4, CC
+- A Appeler
+- E Enregistrer
+- S Saisir
+- ACS Autorité cantonale de surveillance de l’état civil
+- CH EC Collaborateur de l’office de l’état civil, habilité à signer (officier de l’état civil)
+- CS EC Collaborateur spécialiste de l’office de l’état civil
+- OFEC + Aut. hab. OFEC et autorités habilitées désignées à l’art. 43*a*, al. 4, CC
 
 Droits d’accès
 
@@ -1780,7 +1774,7 @@ Droits d’accès
 | 1.1 | Numéros d’ordre dans le système | A | A | A | A |
 | 1.2 | Type d’inscription | E | S | A | A |
 | 1.3 | Statut de l’inscription | E | S | A | A |
-| 1.4 | Listes (communes, arrondissements de l’état civil, États, adresses) | A[^347] | A[^348] | A[^349] | E |
+| 1.4 | Listes (communes, arrondissements de l’état civil, États, adresses) | A[^348] | A[^349] | A[^350] | E |
 | 2 | Numéro d’identification des personnes | A | A | A | A |
 | 3. | Noms |  |  |  |  |
 | 3.1 | Nom de famille | E | S | A | A |
@@ -1898,285 +1892,286 @@ Droits d’accès
 [^65]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
 [^66]: Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
 [^67]: Introduit par le ch. I de l’O du 7 nov. 2012 (RO 2012 6463). Nouvelle teneur selon le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
-[^68]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^69]: Phrase introduite par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
-[^70]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^71]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
-[^72]: Introduit par le ch. I de l’O du 7 nov. 2012 (RO 2012 6463). Abrogé par le ch. I de l’O du 27 oct. 2021, avec effet au 1er janv. 2022 (RO 2021 666).
-[^73]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^74]: Introduit par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^75]: Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
-[^76]: RS 312.2
-[^77]: RS 312.0
-[^78]: RS 322.1
-[^79]: RS 120
-[^80]: RS 121
-[^81]: RS 121.1
-[^82]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
+[^68]: Erratum du 18 nov. 2024, ne concerne que le texte italien (RO 2024 651).
+[^69]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^70]: Phrase introduite par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^71]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^72]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
+[^73]: Introduit par le ch. I de l’O du 7 nov. 2012 (RO 2012 6463). Abrogé par le ch. I de l’O du 27 oct. 2021, avec effet au 1er janv. 2022 (RO 2021 666).
+[^74]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^75]: Introduit par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^76]: Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^77]: RS 312.2
+[^78]: RS 312.0
+[^79]: RS 322.1
+[^80]: RS 120
+[^81]: RS 121
+[^82]: RS 121.1
 [^83]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
 [^84]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
-[^85]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
-[^86]: Expression supprimée selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
-[^87]: Abrogé par le ch. I de l’O du 28 juin 2006, avec effet au 1er janv. 2007 (RO 2006 2923).
-[^88]: Expression supprimée selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309). Il a été tenu compte de cette mod. uniquement dans les disp. mentionnées au RO.
-[^89]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
-[^90]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^91]: Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
-[^92]: Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
-[^93]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^94]: RS 311.0
-[^95]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
-[^96]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
-[^97]: Introduite par le ch. I de l’O du 14 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1327).
-[^98]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
-[^99]: Abrogée par le ch. I de l’O du 30 mars 2022, avec effet au 1er juil. 2022 (RO 2022 243).
-[^100]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
-[^101]: Introduite par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
-[^102]: Nouvelle teneur selon le ch. I de l’O du 14 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1327).
-[^103]: Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
-[^104]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
-[^105]: Abrogée par le ch. I de l’O du 30 mars 2022, avec effet au 1er juil. 2022 (RO 2022 243).
-[^106]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^107]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
-[^108]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^109]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^110]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^85]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
+[^86]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
+[^87]: Expression supprimée selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
+[^88]: Abrogé par le ch. I de l’O du 28 juin 2006, avec effet au 1er janv. 2007 (RO 2006 2923).
+[^89]: Expression supprimée selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309). Il a été tenu compte de cette mod. uniquement dans les disp. mentionnées au RO.
+[^90]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
+[^91]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^92]: Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
+[^93]: Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
+[^94]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^95]: RS 311.0
+[^96]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
+[^97]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
+[^98]: Introduite par le ch. I de l’O du 14 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1327).
+[^99]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
+[^100]: Abrogée par le ch. I de l’O du 30 mars 2022, avec effet au 1er juil. 2022 (RO 2022 243).
+[^101]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
+[^102]: Introduite par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
+[^103]: Nouvelle teneur selon le ch. I de l’O du 14 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1327).
+[^104]: Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
+[^105]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
+[^106]: Abrogée par le ch. I de l’O du 30 mars 2022, avec effet au 1er juil. 2022 (RO 2022 243).
+[^107]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^108]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
+[^109]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^110]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
 [^111]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^112]: RS 748.225.1
-[^113]: RS 747.30
-[^114]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^115]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
-[^116]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
+[^112]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^113]: RS 748.225.1
+[^114]: RS 747.30
+[^115]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^116]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
 [^117]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
-[^118]: Nouvelle teneur selon le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5679).
-[^119]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^120]: RS 291
-[^121]: RS 142.201
-[^122]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
-[^123]: Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
-[^124]: Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
-[^125]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^126]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
-[^127]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^128]: La liste des dénominations d’États peut être consultée gratuitement sous www.chf.admin.ch > Documentation > Langues > Aides à la rédaction et à la traduction >Dénominations des États pour l’usage officiel en Suisse.
-[^129]: Introduit par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^130]: La liste de codes des États et des territoires utilisés dans les statistiques de la Confédération peut être consultée gratuitement sous www.bfs.admin.ch > Bases statistiques et enquêtes > États et territoires.
-[^131]: Introduit par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^132]: Abrogé par le ch. I de l’O du 26 juin 2024, avec effet au 11 nov. 2024 (RO 2024 335).
-[^133]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^134]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
-[^135]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^118]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
+[^119]: Nouvelle teneur selon le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5679).
+[^120]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^121]: RS 291
+[^122]: RS 142.201
+[^123]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
+[^124]: Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
+[^125]: Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
+[^126]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^127]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
+[^128]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^129]: La liste des dénominations d’États peut être consultée gratuitement sous www.chf.admin.ch > Documentation > Langues > Aides à la rédaction et à la traduction >Dénominations des États pour l’usage officiel en Suisse.
+[^130]: Introduit par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^131]: La liste de codes des États et des territoires utilisés dans les statistiques de la Confédération peut être consultée gratuitement sous www.bfs.admin.ch > Bases statistiques et enquêtes > États et territoires.
+[^132]: Introduit par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^133]: Abrogé par le ch. I de l’O du 26 juin 2024, avec effet au 11 nov. 2024 (RO 2024 335).
+[^134]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^135]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
 [^136]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^137]: Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3061).
-[^138]: Introduit par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^139]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^137]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^138]: Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3061).
+[^139]: Introduit par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
 [^140]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^141]: RS 142.311
-[^142]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^143]: Introduit par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^144]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
-[^145]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^146]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
-[^147]: Introduite par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
-[^148]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^149]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
-[^150]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
-[^151]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
-[^152]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^153]: Nouvelle teneur de la phrase selon le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
-[^154]: Introduit par le ch. I de l’O du 26 oct. 2016 (RO 2016 3925). Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^155]: RS 810.11
-[^156]: Introduit par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^157]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
+[^141]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^142]: RS 142.311
+[^143]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^144]: Introduit par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^145]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
+[^146]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^147]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^148]: Introduite par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^149]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^150]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
+[^151]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
+[^152]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
+[^153]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^154]: Nouvelle teneur de la phrase selon le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
+[^155]: Introduit par le ch. I de l’O du 26 oct. 2016 (RO 2016 3925). Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^156]: RS 810.11
+[^157]: Introduit par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
 [^158]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
-[^159]: Introduit par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^160]: Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
-[^161]: Introduit par le ch. I de l’O du 7 nov. 2012 (RO 2012 6463). Nouvelle teneur selon le ch. I de l’O du 14 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1327).
-[^162]: Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
-[^163]: Anciennement art. 37.
-[^164]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5625).
-[^165]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
-[^166]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
-[^167]: Introduite par le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
+[^159]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
+[^160]: Introduit par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^161]: Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
+[^162]: Introduit par le ch. I de l’O du 7 nov. 2012 (RO 2012 6463). Nouvelle teneur selon le ch. I de l’O du 14 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1327).
+[^163]: Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
+[^164]: Anciennement art. 37.
+[^165]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5625).
+[^166]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
+[^167]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
 [^168]: Introduite par le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
-[^169]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
+[^169]: Introduite par le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
 [^170]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
-[^171]: Introduite par le ch. I de l’O du 4 juin 2010 (RO 2010 3061). Nouvelle teneur selon l’annexe ch. II 4 de l’O du 17 juin 2016 sur la nationalité, en vigueur depuis le 1er janv. 2018 (RO 2016 2577).
-[^172]: RS 141.0
-[^173]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
+[^171]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
+[^172]: Introduite par le ch. I de l’O du 4 juin 2010 (RO 2010 3061). Nouvelle teneur selon l’annexe ch. II 4 de l’O du 17 juin 2016 sur la nationalité, en vigueur depuis le 1er janv. 2018 (RO 2016 2577).
+[^173]: RS 141.0
 [^174]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
-[^175]: Introduite par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^176]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^177]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
-[^178]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
-[^179]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^180]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
-[^181]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^182]: Introduit par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^175]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
+[^176]: Introduite par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^177]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^178]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
+[^179]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
+[^180]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^181]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
+[^182]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
 [^183]: Introduit par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^184]: Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3061).
-[^185]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^186]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^184]: Introduit par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^185]: Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3061).
+[^186]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
 [^187]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^188]: Introduite par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^189]: Introduite par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^190]: Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
-[^191]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^192]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
-[^193]: Introduit par l’annexe ch. II 2 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
-[^194]: RS 211.435.1
-[^195]: Introduit par l’annexe ch. II 2 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
-[^196]: RS 211.435.1
-[^197]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
-[^198]: Anciennement avant l’art. 49.
-[^199]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^200]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
-[^201]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^188]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^189]: Introduite par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^190]: Introduite par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^191]: Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
+[^192]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^193]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
+[^194]: Introduit par l’annexe ch. II 2 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
+[^195]: RS 211.435.1
+[^196]: Introduit par l’annexe ch. II 2 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
+[^197]: RS 211.435.1
+[^198]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
+[^199]: Anciennement avant l’art. 49.
+[^200]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^201]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
 [^202]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
-[^203]: Abrogée par le ch. I de l’O du 26 juin 2024, avec effet au 11 nov. 2024 (RO 2024 335).
-[^204]: Nouvelle expression selon l’annexe ch. II 8 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800). Il a été tenu compte de cette mod. dans tout le texte.
-[^205]: Introduit par le ch. I de l’O du 9 déc. 2005 (RO 2005 5679). Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^206]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
-[^207]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
-[^208]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^209]: Introduite par le ch. I de l’O du 14 mai 2014, en vigueur depuis le 1er juil. 2014; 2e partie en vigueur depuis le 1er janv. 2015 (RO 2014 1327).
-[^210]: Introduite par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^203]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^204]: Abrogée par le ch. I de l’O du 26 juin 2024, avec effet au 11 nov. 2024 (RO 2024 335).
+[^205]: Nouvelle expression selon l’annexe ch. II 8 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800). Il a été tenu compte de cette mod. dans tout le texte.
+[^206]: Introduit par le ch. I de l’O du 9 déc. 2005 (RO 2005 5679). Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^207]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
+[^208]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
+[^209]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^210]: Introduite par le ch. I de l’O du 14 mai 2014, en vigueur depuis le 1er juil. 2014; 2e partie en vigueur depuis le 1er janv. 2015 (RO 2014 1327).
 [^211]: Introduite par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^212]: Introduite par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^213]: Abrogé par le ch. I de l’O du 27 oct. 2021, avec effet au 1er janv. 2022 (RO 2021 666).
-[^214]: Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
-[^215]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^216]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art.16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^217]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
+[^212]: Introduite par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^213]: Introduite par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^214]: Abrogé par le ch. I de l’O du 27 oct. 2021, avec effet au 1er janv. 2022 (RO 2021 666).
+[^215]: Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
+[^216]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^217]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art.16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^218]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
-[^219]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
+[^219]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
 [^220]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
-[^221]: RS 431.012.1
-[^222]: Introduit par l’annexe ch. 2 de l’O du 21 nov. 2007 sur l’harmonisation des registres, en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
-[^223]: Introduit par le ch. I de l’O du 26 oct. 2016 (RO 2016 3925). Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
-[^224]: RS 361
-[^225]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^226]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
-[^227]: RS 0.191.02
-[^228]: Nouvelle teneur selon le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5679).
-[^229]: Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5679).
-[^230]: Abrogé par le ch. I de l’O du 26 oct. 2016, avec effet au 1er juil. 2017 (RO 2016 3925).
-[^231]: Introduit par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^232]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^233]: RS 0.191.02
-[^234]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
-[^235]: Introduit par le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
-[^236]: Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
-[^237]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
-[^238]: Abrogée par le ch. I de l’O du 7 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6463).
-[^239]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
+[^221]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
+[^222]: RS 431.012.1
+[^223]: Introduit par l’annexe ch. 2 de l’O du 21 nov. 2007 sur l’harmonisation des registres, en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
+[^224]: Introduit par le ch. I de l’O du 26 oct. 2016 (RO 2016 3925). Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
+[^225]: RS 361
+[^226]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^227]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
+[^228]: RS 0.191.02
+[^229]: Nouvelle teneur selon le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5679).
+[^230]: Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5679).
+[^231]: Abrogé par le ch. I de l’O du 26 oct. 2016, avec effet au 1er juil. 2017 (RO 2016 3925).
+[^232]: Introduit par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^233]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^234]: RS 0.191.02
+[^235]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
+[^236]: Introduit par le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
+[^237]: Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
+[^238]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
+[^239]: Abrogée par le ch. I de l’O du 7 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6463).
 [^240]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
-[^241]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^242]: RS 311.0
-[^243]: RS 142.20. Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
-[^244]: Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
-[^245]: Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
-[^246]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^247]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
-[^248]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
-[^249]: Introduite par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^250]: Introduite par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
-[^251]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^252]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^253]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
-[^254]: Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
-[^255]: Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
-[^256]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3815).
-[^257]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^258]: Introduit par le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
-[^259]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
-[^260]: Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
-[^261]: RS 291
-[^262]: Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
+[^241]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
+[^242]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^243]: RS 311.0
+[^244]: RS 142.20. Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
+[^245]: Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
+[^246]: Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
+[^247]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^248]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
+[^249]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
+[^250]: Introduite par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^251]: Introduite par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
+[^252]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^253]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^254]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
+[^255]: Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
+[^256]: Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
+[^257]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3815).
+[^258]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^259]: Introduit par le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
+[^260]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
+[^261]: Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
+[^262]: RS 291
 [^263]: Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
-[^264]: Abrogé par le ch. I de l’O du 27 mars 2013, avec effet au 1er juil. 2013 (RO 2013 1045).
-[^265]: Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5625).
-[^266]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^267]: RS 142.201
-[^268]: Introduit par le ch. I de l’O du 4 juin 2010 (RO 2010 3061). Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
-[^269]: Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
-[^270]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
-[^271]: Introduit par le ch. I de l’O du 28 juin 2006 (RO 2006 2923). Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
-[^272]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
+[^264]: Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
+[^265]: Abrogé par le ch. I de l’O du 27 mars 2013, avec effet au 1er juil. 2013 (RO 2013 1045).
+[^266]: Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5625).
+[^267]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^268]: RS 142.201
+[^269]: Introduit par le ch. I de l’O du 4 juin 2010 (RO 2010 3061). Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
+[^270]: Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1045).
+[^271]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
+[^272]: Introduit par le ch. I de l’O du 28 juin 2006 (RO 2006 2923). Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
 [^273]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
 [^274]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
 [^275]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
-[^276]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
+[^276]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
 [^277]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
-[^278]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
+[^278]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
 [^279]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
-[^280]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
+[^280]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
 [^281]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
-[^282]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^283]: La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour (www.snv.ch) ou consultée gratuitement sur le site Internet de l’Organisation internationale de normalisation (www.iso.org).
-[^284]: RS 172.042.110
-[^285]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
-[^286]: Nouvelle teneur selon le ch. II 6 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
-[^287]: Introduit par l’annexe 2 ch. II 27 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^282]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
+[^283]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^284]: La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour (www.snv.ch) ou consultée gratuitement sur le site Internet de l’Organisation internationale de normalisation (www.iso.org).
+[^285]: RS 172.042.110
+[^286]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
+[^287]: Nouvelle teneur selon le ch. II 6 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
 [^288]: Introduit par l’annexe 2 ch. II 27 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^289]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
-[^290]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^289]: Introduit par l’annexe 2 ch. II 27 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^290]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
 [^291]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^292]: Nouvelle expression selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309). Il a été tenu compte de cette mod. dans tout le texte.
-[^293]: Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
-[^294]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
-[^295]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
-[^296]: RS 151.3
-[^297]: Abrogé par le ch. I de l’O du 26 oct. 2016, avec effet au 1er juil. 2017 (RO 2016 3925).
-[^298]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
-[^299]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^300]: Nouvelle teneur selon le ch. II 17 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^301]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
-[^302]: Nouvelle teneur selon le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5679).
-[^303]: RS 943.03
-[^304]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
+[^292]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^293]: Nouvelle expression selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309). Il a été tenu compte de cette mod. dans tout le texte.
+[^294]: Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^295]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
+[^296]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^297]: RS 151.3
+[^298]: Abrogé par le ch. I de l’O du 26 oct. 2016, avec effet au 1er juil. 2017 (RO 2016 3925).
+[^299]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^300]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^301]: Nouvelle teneur selon le ch. II 17 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^302]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2923).
+[^303]: Nouvelle teneur selon le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5679).
+[^304]: RS 943.03
 [^305]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
-[^306]: Cette mod. a été rejetée durant la consultation des offices (RO 2016 3925 5111).
-[^307]: Nouvelle teneur selon le ch. II 17 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705, 2016 3925 5111).
-[^308]: Nouvelle teneur selon le ch. II 17 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^306]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 666).
+[^307]: Cette mod. a été rejetée durant la consultation des offices (RO 2016 3925 5111).
+[^308]: Nouvelle teneur selon le ch. II 17 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705, 2016 3925 5111).
 [^309]: Nouvelle teneur selon le ch. II 17 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^310]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^311]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^312]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^310]: Nouvelle teneur selon le ch. II 17 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^311]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^312]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
 [^313]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
 [^314]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^315]: Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
-[^316]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^317]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
-[^318]: Introduit par le ch. I de l’O du 26 oct. 2016 (RO 2016 3925). Nouvelle teneur selon l’annexe ch. II 2 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
-[^319]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^320]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
-[^321]: Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
-[^322]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
-[^323]: Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3061).
-[^324]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^315]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^316]: Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^317]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^318]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
+[^319]: Introduit par le ch. I de l’O du 26 oct. 2016 (RO 2016 3925). Nouvelle teneur selon l’annexe ch. II 2 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
+[^320]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^321]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^322]: Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^323]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^324]: Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3061).
 [^325]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
 [^326]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^327]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
+[^327]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
 [^328]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
-[^329]: Introduit par selon le ch. I de l’O du 31 oct. 2018 (RO 2018 4309). Abrogé par le ch. I de l’O du 30 mars 2022, avec effet au 1er juil. 2022 (RO 2022 243).
-[^330]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
-[^331]: Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3061).
-[^332]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^333]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^334]: Introduite par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^335]: Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925 5111).
-[^336]: [RO 1981 34, 2000 2028]
-[^337]: [RO 1953 815, 1977 2065, 1987 285, 1988 2030, 1991 1594, 1994 1384, 1997 2006, 1999 3028 3480 art. 17 ch. 3, 2001 3068, 2004 2915 art. 99 al. 1 ch. 2. RO 2005 1823]
-[^338]: La mod. peut être consultée au RO 2004 2915.
-[^339]: Introduit par l’annexe ch. 2 de l’O du 21 nov. 2007 sur l’harmonisation des registres (RO 2007 6719). Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^340]: RS 831.101
-[^341]: Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
-[^342]: Introduit par l’annexe ch. II 2 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique (RO 2018 89). Abrogé par le ch. I de l’O du 27 oct. 2021, avec effet au 1er janv. 2022 (RO 2021 666).
-[^343]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309 5447).
-[^344]: Introduit par le ch. I de l’O du 27 oct. 2021 (RO 2021 666). Abrogé par le ch. I de l’O du 26 juin 2024, avec effet au 11 nov. 2024 (RO 2024 335).
-[^345]: Introduit par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
-[^346]: Les art. 22 et 43 al. 1 à 3 sont entrés en vigueur le 1er juil. 2005 (O du DFJP du 11 avr. 2005; RO 2005 1823).
-[^347]: E pour les adresses enregistrées par les EC
+[^329]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
+[^330]: Introduit par selon le ch. I de l’O du 31 oct. 2018 (RO 2018 4309). Abrogé par le ch. I de l’O du 30 mars 2022, avec effet au 1er juil. 2022 (RO 2022 243).
+[^331]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).
+[^332]: Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3061).
+[^333]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^334]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^335]: Introduite par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^336]: Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925 5111).
+[^337]: [RO 1981 34, 2000 2028]
+[^338]: [RO 1953 815, 1977 2065, 1987 285, 1988 2030, 1991 1594, 1994 1384, 1997 2006, 1999 3028 3480 art. 17 ch. 3, 2001 3068, 2004 2915 art. 99 al. 1 ch. 2. RO 2005 1823]
+[^339]: La mod. peut être consultée au RO 2004 2915.
+[^340]: Introduit par l’annexe ch. 2 de l’O du 21 nov. 2007 sur l’harmonisation des registres (RO 2007 6719). Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^341]: RS 831.101
+[^342]: Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
+[^343]: Introduit par l’annexe ch. II 2 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique (RO 2018 89). Abrogé par le ch. I de l’O du 27 oct. 2021, avec effet au 1er janv. 2022 (RO 2021 666).
+[^344]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309 5447).
+[^345]: Introduit par le ch. I de l’O du 27 oct. 2021 (RO 2021 666). Abrogé par le ch. I de l’O du 26 juin 2024, avec effet au 11 nov. 2024 (RO 2024 335).
+[^346]: Introduit par le ch. I de l’O du 26 juin 2024, en vigueur depuis le 11 nov. 2024 (RO 2024 335).
+[^347]: Les art. 22 et 43 al. 1 à 3 sont entrés en vigueur le 1er juil. 2005 (O du DFJP du 11 avr. 2005; RO 2005 1823).
 [^348]: E pour les adresses enregistrées par les EC
-[^349]: E pour les adresses enregistrées par les ACS
+[^349]: E pour les adresses enregistrées par les EC
+[^350]: E pour les adresses enregistrées par les ACS
