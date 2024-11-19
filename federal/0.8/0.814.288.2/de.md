@@ -4,8 +4,8 @@ sr: "0.814.288.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652"
 title: "Protokoll von 1978 zu den Internationalen Übereinkommen von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe, vom 17. Februar 1978 (mit Anlagen)"
 lang: "de"
-version: "2024-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20240501/de/xml/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20240501-de-xml-1.xml"
+version: "2024-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20241120/de/xml/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20241120-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protokoll von 1978 <br>zu dem Internationalen Übereinkommen von 1973 <br>zur Ve
 
 Abgeschlossen in London am 17. Februar 1978 <br>Von der Bundesversammlung genehmigt am 9. März 1987[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987 <br>In Kraft getreten für die Schweiz am 15. März 1988
 
-(Stand am 1. Mai 2024)
+(Stand am 20. November 2024)
 
 Die Vertragsparteien dieses Protokolls,
 
@@ -483,186 +483,186 @@ Jedes nach diesem Protokoll errichtete Schiedsgericht gibt sich eine Verfahrenso
 
 <sup>2.</sup> Jede Streitigkeit zwischen den Parteien über die Auslegung oder Vollstreckung des Schiedsspruchs kann von jeder Partei dem Gericht, das den Spruch gefällt hat, oder, wenn es nicht zur Verfügung steht, einem anderen auf dieselbe Weise wie das ursprüngliche Gericht für diesen Zweck errichteten Gericht zur Entscheidung vorgelegt werden.
 
-Geltungsbereich am 29. Juli 2020 des Protokolls von 1978 und des durch das Protokoll geänderten Übereinkommens
+Geltungsbereich am 20. November 2024
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
-| Ägypten <sup>a</sup> | 7. August | 1986 B | 7. November | 1986 |
-| Albanien <sup>a</sup> | 9. Januar | 2007 B | 9. April | 2007 |
-| Algerien* <sup>a</sup> | 31. Januar | 1989 B | 1. Mai | 1989 |
-| Angola <sup>a</sup> | 4. Oktober | 2001 B | 4. Januar | 2002 |
-| Antigua und Barbuda <sup>a</sup> | 29. Januar | 1988 B | 29. April | 1988 |
-| Äquatorialguinea <sup>a</sup> | 24. April | 1996 B | 24. Juli | 1996 |
-| Argentinien* <sup>a</sup> | 31. August | 1993 B | 1. Dezember | 1993 |
-| Aserbaidschan <sup>a</sup> | 16. Juli | 2000 B | 16. Oktober | 2004 |
-| Australien* <sup>a</sup> | 14. Oktober | 1987 | 14. Januar | 1988 |
-| Bahamas <sup>a</sup> <sup>b</sup> | 7. Juni | 1983 B | 2. Oktober | 1983 |
-| Bahrain <sup>c</sup> | 27. April | 2007 B | 27. Juli | 2007 |
-| Bangladesch <sup>a</sup> | 18. Dezember | 2002 B | 18. März | 2003 |
-| Barbados* <sup>a</sup> | 6. Mai | 1994 B | 6. August | 1994 |
-| Belarus <sup>a</sup> | 7. Januar | 1994 B | 7. April | 1994 |
-| Belgien* <sup>a</sup> | 6. März | 1984 B | 6. Juni | 1984 |
-| Belize <sup>a</sup> | 26. Mai | 1995 B | 26. August | 1995 |
-| Benin <sup>a</sup> | 11. Februar | 2000 B | 11. Mai | 2000 |
-| Bolivien <sup>a</sup> | 4. Juni | 1999 B | 4. September | 1999 |
-| Brasilien* <sup>a</sup> | 29. Januar | 1988 | 29. April | 1988 |
-| Brunei <sup>d</sup> | 23. Oktober | 1986 B | 23. Januar | 1987 |
-| Bulgarien* <sup>a</sup> | 12. Dezember | 1984 B | 12. März | 1985 |
-| Chile <sup>a</sup> <sup>e</sup> | 10. Oktober | 1994 B | 10. Januar | 1995 |
-| China <sup>a</sup> | 1. Juli | 1983 B | 2. Oktober | 1983 |
-| Hongkong <sup>f</sup> <sup>g</sup> | 20. Juni | 1997 | 1. Juli | 1997 |
-| Macau <sup>h</sup> <sup>i</sup> | 10. Dezember | 1999 | 20. Dezember | 1999 |
+| Ägypten | 7. August | 1986 B | 7. November | 1986 |
+| Albanien | 9. Januar | 2007 B | 9. April | 2007 |
+| Algerien* | 31. Januar | 1989 B | 1. Mai | 1989 |
+| Angola | 4. Oktober | 2001 B | 4. Januar | 2002 |
+| Antigua und Barbuda | 29. Januar | 1988 B | 29. April | 1988 |
+| Äquatorialguinea | 24. April | 1996 B | 24. Juli | 1996 |
+| Argentinien* | 31. August | 1993 B | 1. Dezember | 1993 |
+| Aserbaidschan | 16. Juli | 2004 B | 16. Oktober | 2004 |
+| Australien | 14. Oktober | 1987 | 14. Januar | 1988 |
+| Bahamas | 7. Juni | 1983 B | 2. Oktober | 1983 |
+| Bahrain | 27. April | 2007 B | 27. Juli | 2007 |
+| Bangladesch | 18. Dezember | 2002 B | 18. März | 2003 |
+| Barbados | 6. Mai | 1994 B | 6. August | 1994 |
+| Belarus | 7. Januar | 1994 B | 7. April | 1994 |
+| Belgien* | 6. März | 1984 B | 6. Juni | 1984 |
+| Belize | 26. Mai | 1995 B | 26. August | 1995 |
+| Benin | 11. Februar | 2000 B | 11. Mai | 2000 |
+| Bolivien | 4. Juni | 1999 B | 4. September | 1999 |
+| Brasilien* | 29. Januar | 1988 | 29. April | 1988 |
+| Brunei | 23. Oktober | 1986 B | 23. Januar | 1987 |
+| Bulgarien* | 12. Dezember | 1984 B | 12. März | 1985 |
+| Chile | 10. Oktober | 1994 B | 10. Januar | 1995 |
+| China | 1. Juli | 1983 B | 2. Oktober | 1983 |
+| Hongkong | 20. Juni | 1997 | 1. Juli | 1997 |
+| Macau | 10. Dezember | 1999 | 20. Dezember | 1999 |
 | Cook-Inseln | 12. März | 2007 B | 12. Juni | 2007 |
-| Côte d’Ivoire <sup>a</sup> | 5. Oktober | 1987 B | 5. Januar | 1988 |
-| Dänemark* <sup>a</sup> | 27. November | 1980 B | 2. Oktober | 1983 |
-| Färöer <sup>j</sup> | 22. April | 1985 | 22. April | 1985 |
-| Grönland <sup>k</sup> | 1. Januar | 1997 | 1. Januar | 1997 |
-| Deutschland** <sup>a</sup> | 21. Januar | 1982 | 2. Oktober | 1983 |
-| Dominica <sup>d</sup> | 21. Juni | 2000 B | 21. September | 2000 |
-| Dominikanische Republik <sup>a</sup> | 24. Juni | 1999 B | 24. September | 1999 |
-| Dschibuti <sup>a</sup> | 1. März | 1990 B | 1. Juni | 1990 |
-| Ecuador <sup>a</sup> | 18. Mai | 1990 B | 18. August | 1990 |
-| El Salvador <sup>a</sup> | 24. September | 2008 B | 24. Dezember | 2008 |
-| Estland <sup>a</sup> | 16. Dezember | 1991 B | 16. März | 1992 |
-| Fidschi <sup>l</sup> | 8. März | 2016 B | 8. Juni | 2016 |
-| Finnland <sup>a</sup> | 20. September | 1983 B | 2. Oktober | 1983 |
-| Frankreich* <sup>a</sup> | 25. September | 1981 | 2. Oktober | 1983 |
-| Gabun <sup>a</sup> | 26. April | 1983 B | 2. Oktober | 1983 |
-| Gambia <sup>a</sup> | 1. November | 1991 B | 1. Februar | 1992 |
-| Georgien <sup>a</sup> | 8. November | 1994 B | 8. Februar | 1995 |
-| Ghana <sup>a</sup> | 3. Juni | 1991 B | 3. September | 1991 |
-| Grenada <sup>m</sup> | 26. Juli | 2018 B | 26. Oktober | 2018 |
-| Griechenland <sup>a</sup> | 23. September | 1982 B | 2. Oktober | 1983 |
-| Guatemala <sup>a</sup> | 3. November | 1997 B | 3. Februar | 1998 |
-| Guinea <sup>a</sup> | 2. Oktober | 2002 B | 2. Januar | 2003 |
-| Guinea-Bissau <sup>a</sup> | 24. Oktober | 2016 B | 24. Januar | 2017 |
-| Guyana <sup>a</sup> | 10. Dezember | 1997 B | 10. März | 1998 |
-| Honduras <sup>c n o</sup> | 21. August | 2001 B | 21. November | 2001 |
-| Indien <sup>a</sup> | 24. September | 1986 B | 24. Dezember | 1986 |
-| Indonesien* <sup>a</sup> | 21. Oktober | 1986 B | 21. Januar | 1987 |
-| Irak <sup>a</sup> | 6. Februar | 2018 B | 6. Mai | 2018 |
-| Iran <sup>a</sup> | 25. Oktober | 2002 B | 25. Januar | 2003 |
-| Irland <sup>a</sup> | 6. Januar | 1995 B | 6. April | 1995 |
-| Island <sup>a</sup> <sup>p</sup> | 25. Juni | 1985 B | 25. September | 1985 |
-| Israel <sup>d q</sup> | 31. August | 1983 B | 2. Oktober | 1983 |
-| Italien** <sup>a</sup> | 1. Oktober | 1982 B | 2. Oktober | 1983 |
-| Jamaika <sup>a</sup> | 13. März | 1991 B | 13. Juni | 1991 |
-| Japan* <sup>a</sup> | 9. Juni | 1983 B | 2. Oktober | 1983 |
-| Jordanien <sup>d</sup> | 2. Juni | 2000 B | 2. September | 2006 |
-| Kambodscha <sup>a</sup> | 28. November | 1994 B | 28. Februar | 1995 |
-| Kamerun <sup>a</sup> | 18. September | 2009 B | 18. Dezember | 2009 |
-| Kanada* <sup>a</sup> | 16. November | 1992 B | 16. Februar | 1993 |
-| Kap Verde <sup>a</sup> | 4. Juli | 2003 B | 4. Oktober | 2003 |
-| Kasachstan <sup>a</sup> | 7. März | 1994 B | 7. Juni | 1994 |
-| Katar <sup>a</sup> | 8. März | 2006 B | 8. Juni | 2006 |
-| Kenia <sup>a</sup> | 15. Dezember | 1992 B | 15. März | 1993 |
-| Kiribati <sup>a</sup> | 5. Februar | 2007 B | 5. Mai | 2007 |
-| Kolumbien <sup>a</sup> | 27. Juli | 1981 B | 2. Oktober | 1983 |
-| Komoren <sup>a</sup> | 22. November | 2000 B | 22. Februar | 2001 |
-| Kongo (Kinshasa) <sup>a</sup> | 7. September | 2004 B | 7. Dezember | 2004 |
-| Korea (Nord-) <sup>a</sup> | 1. Mai | 1985 B | 1. August | 1985 |
-| Korea (Süd-) <sup>a</sup> | 23. Juli | 1984 B | 23. Oktober | 1984 |
-| Kroatien <sup>a</sup> | 27. Juli | 1992 N | 8. Oktober | 1991 |
-| Kuba <sup>n</sup> | 21. Dezember | 1992 B | 21. März | 1993 |
-| Kuwait <sup>a</sup> | 7. August | 2007 B | 7. November | 2007 |
-| Lettland <sup>a</sup> | 20. Mai | 1992 B | 20. August | 1992 |
-| Libanon <sup>a</sup> | 18. Juli | 1983 B | 2. Oktober | 1983 |
-| Liberia <sup>a</sup> | 28. Oktober | 1980 | 2. Oktober | 1983 |
-| Libyen <sup>a</sup> | 28. April | 2005 B | 28. Juli | 2005 |
-| Litauen <sup>a</sup> | 4. Dezember | 1991 B | 4. März | 1992 |
-| Luxemburg <sup>a</sup> | 14. Februar | 1991 B | 14. Mai | 1991 |
-| Madagaskar <sup>a</sup> | 30. August | 2005 | 30. November | 2005 |
-| Malawi <sup>a</sup> | 17. Dezember | 2001 B | 17. März | 2002 |
-| Malaysia <sup>a</sup> | 31. Januar | 1997 B | 1. Mai | 1997 |
-| Malediven <sup>c</sup> | 20. Mai | 2005 B | 20. August | 2005 |
-| Malta <sup>a</sup> | 21. Juni | 1991 B | 21. September | 1991 |
-| Marokko <sup>a</sup> | 12. Oktober | 1993 B | 12. Januar | 1994 |
-| Marshallinseln <sup>a</sup> | 26. April | 1988 B | 26. Juli | 1988 |
-| Mauretanien <sup>a</sup> | 24. November | 1997 B | 24. Februar | 1998 |
-| Mauritius <sup>a</sup> | 6. April | 1995 B | 6. Juli | 1995 |
-| Mexiko <sup>c n</sup> | 23. April | 1992 | 23. Juli | 1992 |
-| Moldau <sup>a</sup> | 11. Oktober | 2005 | 11. Januar | 2006 |
-| Monaco <sup>a</sup> | 20. August | 1992 B | 20. November | 1992 |
-| Mongolei <sup>a</sup> | 15. Oktober | 2003 B | 15. Januar | 2004 |
-| Montenegro <sup>a</sup> | 3. Juni | 2006 N | 3. Juni | 2006 |
-| Mosambik <sup>a</sup> | 9. November | 2005 | 9. Februar | 2006 |
-| Myanmar <sup>a</sup> | 4. Mai | 1988 B | 4. August | 1988 |
-| Namibia <sup>d</sup> <sup>q</sup> | 18. Dezember | 2002 B | 18. März | 2003 |
-| Neuseeland <sup>d</sup> <sup>r</sup> | 25. September | 1998 B | 25. Dezember | 1998 |
-| Nicaragua <sup>a</sup> | 1. Februar | 2001 B | 1. Mai | 2001 |
-| Niederlande* ** <sup>a</sup> | 30. Juni | 1983 | 2. Oktober | 1983 |
-| Aruba <sup>s</sup> <sup>t</sup> | 1. Januar | 1986 | 1. Januar | 1986 |
-| Curaçao <sup>s</sup> <sup>u</sup> | 30. Juni | 1983 | 2. Oktober | 1983 |
-| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) <sup>a</sup> | 30. Juni | 1983 | 2. Oktober | 1983 |
-| Sint Maarten <sup>s</sup> <sup>u</sup> | 30. Juni | 1983 | 2. Oktober | 1983 |
-| Nigeria <sup>a</sup> | 24. Mai | 2002 B | 24. August | 2002 |
-| Niue <sup>a</sup> | 27. Juni | 2012 B | 27. September | 2012 |
-| Norwegen** <sup>a</sup> <sup>q</sup> | 15. Juli | 1980 B | 2. Oktober | 1983 |
-| Oman* <sup>a</sup> | 13. März | 1984 B | 13. Juni | 1984 |
-| Österreich <sup>a</sup> | 27. Mai | 1988 B | 27. August | 1988 |
-| Pakistan <sup>a</sup> | 22. November | 1994 B | 22. Februar | 1995 |
-| Palau <sup>a</sup> | 29. September | 2011 B | 29. Dezember | 2011 |
-| Panama <sup>a</sup> | 20. Februar | 1985 B | 20. Mai | 1985 |
-| Papua-Neuguinea <sup>a</sup> | 25. Oktober | 1993 B | 25. Januar | 1994 |
-| Peru <sup>a</sup> | 25. April | 1980 B | 2. Oktober | 1983 |
-| Philippinen <sup>a</sup> | 15. Juni | 2001 B | 15. September | 2001 |
-| Polen <sup>a</sup> | 1. April | 1986 | 1. Juli | 1986 |
-| Portugal <sup>a</sup> | 22. Oktober | 1987 | 22. Januar | 1988 |
-| Rumänien <sup>l</sup> <sup>v</sup> | 15. April | 1993 B | 15. Juli | 1993 |
-| Russland <sup>a</sup> | 3. November | 1983 B | 3. Februar | 1984 |
-| Salomoninseln <sup>a</sup> | 30. Juni | 2004 B | 30. September | 2004 |
-| Samoa <sup>a</sup> | 7. Februar | 2002 B | 7. Mai | 2002 |
-| São Tomé und Príncipe <sup>a</sup> | 29. Oktober | 1998 B | 29. Januar | 1999 |
-| Saudi-Arabien <sup>a</sup> | 23. Mai | 2005 B | 23. Mai | 2005 |
-| Schweden <sup>a</sup> | 9. Juni | 1980 | 2. Oktober | 1983 |
-| Schweiz <sup>a</sup> <sup>w</sup> | 15. Dezember | 1987 B | 15. März | 1988 |
-| Senegal <sup>a</sup> | 16. Januar | 1997 B | 16. April | 1997 |
-| Serbien <sup>a</sup> <sup>x</sup> | 27. April | 1992 N | 2. Oktober | 1983 |
-| Seychellen <sup>y</sup> | 28. November | 1990 B | 28. Februar | 1991 |
-| Sierra Leone <sup>a</sup> | 26. Juli | 2001 B | 26. Oktober | 2001 |
-| Singapur <sup>a</sup> | 1. November | 1990 B | 1. Februar | 1991 |
-| Slowakei <sup>a</sup> | 30. Januar | 1995 N | 1. Januar | 1993 |
-| Slowenien <sup>a</sup> | 12. November | 1992 N | 25. Juni | 1991 |
-| Somalia <sup>m</sup> | 16. März | 2020 B | 16. Juni | 2020 |
-| Spanien <sup>a</sup> | 6. Juli | 1984 | 6. Oktober | 1984 |
-| Sri Lanka <sup>a</sup> | 24. Juni | 1997 B | 24. September | 1997 |
-| St. Kitts und Nevis* <sup>a</sup> | 24. Dezember | 1997 B | 24. März | 1998 |
-| St. Lucia <sup>a</sup> | 12. Juli | 2000 B | 12. Oktober | 2000 |
-| St. Vincent und die Grenadinen <sup>a</sup> | 28. Oktober | 1983 B | 28. Januar | 1984 |
-| Südafrika <sup>a</sup> | 28. November | 1984 B | 28. Februar | 1985 |
-| Sudan <sup>a</sup> | 21. Januar | 2015 B | 21. April | 2015 |
-| Suriname <sup>a</sup> | 4. November | 1988 B | 4. Februar | 1989 |
-| Syrien* <sup>a</sup> | 9. November | 1988 B | 9. Februar | 1989 |
-| Tansania <sup>a</sup> | 23. Juli | 2008 B | 23. Oktober | 2008 |
-| Thailand <sup>m</sup> | 2. November | 2007 B | 2. November | 2008 |
-| Togo <sup>a</sup> | 9. Februar | 1990 B | 9. Mai | 1990 |
-| Tonga <sup>a</sup> | 1. Februar | 1996 B | 1. Mai | 1996 |
-| Trinidad und Tobago <sup>a</sup> | 6. März | 2000 B | 6. Juni | 2000 |
-| Tschechische Republik <sup>a</sup> | 19. Oktober | 1993 N | 1. Januar | 1993 |
-| Tunesien <sup>a</sup> | 10. Oktober | 1980 B | 2. Oktober | 1983 |
-| Türkei <sup>a</sup> <sup>c</sup> | 10. Oktober | 1990 B | 10. Januar | 1991 |
-| Turkmenistan <sup>a</sup> | 4. Februar | 2009 B | 4. Mai | 2009 |
-| Tuvalu <sup>a</sup> | 22. August | 1985 B | 22. November | 1985 |
-| Uganda <sup>m</sup> | 3. April | 2019 B | 3. Juli | 2019 |
-| Ukraine <sup>a</sup> | 25. Oktober | 1993 B | 25. Januar | 1994 |
-| Ungarn <sup>d</sup> | 14. Januar | 1985 B | 14. April | 1985 |
-| Uruguay <sup>a</sup> | 30. April | 1979 U | 2. Oktober | 1983 |
-| Vanuatu <sup>a</sup> | 13. April | 1989 B | 13. Juli | 1989 |
-| Venezuela <sup>a</sup> | 29. Juli | 1994 B | 29. Oktober | 1994 |
-| Vereinigte Arabische Emirate <sup>a</sup> | 15. Januar | 2007 B | 15. April | 2007 |
-| Vereinigte Staaten* <sup>d</sup> <sup>q</sup> | 12. August | 1980 | 2. Oktober | 1983 |
-| Vereinigtes Königreich* <sup>a</sup> | 22. Mai | 1980 | 2. Oktober | 1983 |
-| Bermudas <sup>z</sup> | 8. Juni | 1988 | 23. Juni | 1988 |
-| Falklandinseln <sup>z</sup> | 14. November | 1995 | 14. November | 1995 |
-| Gibraltar <sup>z</sup> | 1. November | 1988 | 1. Dezember | 1988 |
-| Insel Man <sup>aa</sup> | 2. April | 1986 | 1. Juli | 1986 |
-| Jersey <sup>bb</sup> | 30. Dezember | 2012 | 30. Dezember | 2012 |
-| Kaimaninseln <sup>z</sup> | 9. Mai | 1988 | 23. Juni | 1988 |
-| Vietnam <sup>a</sup> | 29. Mai | 1991 B | 29. August | 1991 |
-| Zypern <sup>a</sup> | 22. Juni | 1989 B | 22. September | 1989 |
-| * Vorbehalte und Erklärungen.** Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Dieser Staat hat die Anlagen III, IV und V des Übereink. angenommen.<sup>b</sup> Dieser Staat hat die Anlage IV am 8. Juni 2017 angenommen mit Wirkung ab 8. September 2017.<sup>c</sup> Dieser Staat hat die Anlage V des Übereink. angenommen.<sup>d</sup> Dieser Staat hat die Anlagen III und V des Übereink. angenommen.<sup>e</sup> Dieser Staat hat die Anlagen III und IV des Übereink. angenommen.<sup>f</sup> Die Anlagen III, IV und V gelten für Hong Kong.<sup>g</sup> Vom 11. April 1985 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 20. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>h</sup> Die Anlagen III, IV und V gelten für Macau.<sup>i</sup> Vom 24. Aug. 1999 bis zum 19. Dez. 1999 war das Übereinkommen auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet <br>Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund <br>der chinesischen Erklärung vom 10. Dezember 1999 ist das Übereinkommen seit dem <br>20. Dez. 1999 auch in der SAR Macau anwendbar.<sup>j</sup> Die Anlagen III, IV und V gelten auch für die Färöer.<sup>k</sup> Die Anlagen III und V gelten auch für Grönland.<sup>l</sup> Dieser Staat hat die Anlagen IV und V des Übereink. angenommen.<sup>m</sup> Dieser Staat hat die Anlagen III, IV und V des Übereink. nicht angenommen.<sup>n</sup> Dieser Staat hat die Anlagen III und IV des Übereink. nicht angenommen.<sup>o</sup> Dieser Staat hat die Anlage III am 30. Nov. 2015 angenommen mit Wirkung ab 29. Febr. 2016.<sup>p</sup> Dieser Staat hat die Anlage IV am 16. Januar 2019 angenommen mit Wirkung ab 16. April 2019.<sup>q</sup> Dieser Staat hat die Anlage IV des Übereink. nicht angenommen.<sup>r</sup> Dieser Staat hat die Anlage IV nicht angenommen, davon ausgenommen ist die Antarktis.<sup>s</sup> Die Anlagen III und V gelten auch für Aruba, Curaçao und Sint Maarten.<sup>t</sup> Die Anlage IV gilt auch für Aruba mit Wirkung ab 20. April 2006.<sup>u</sup> Anlage IV zum Übereinkommen gilt auch für Curaçao und Sint Maarten mit Wirkung ab 14. Sept. 2009.<sup>v</sup> Dieser Staat hat die Anlage III des Übereink. nicht angenommen.<sup>w</sup> Die Anlage IV ist am 27. Sept. 2003 für die Schweiz in Kraft getreten <br>(AS **2003** 3229).<sup>x</sup> 31.10.1980: Beitritt Sozialistische Föderative Republik Jugoslawien. 04.02.2003: Die Bundesrepublik Jugoslawien wird zu Serbien und Montenegro.<sup>y</sup> Dieser Staat hat die Anlagen III, IV und V am 29. November 2019 angenommen mit Wirkung ab 29. Februar 2020.<sup>z</sup> Die Ratifikation gilt nur für die Anlagen I, II, III und V des Übereink.<sup>aa</sup> Die Anlagen I, II, III und V des Übereink. gelten auch für die Insel Man. <br>Die Anlage IV zum Übereinkommen gilt auch für die Insel Man mit Wirkung ab 13. Februar 2012.<sup>bb</sup> Die Anlagen I und II gelten für das Bailiwick Jersey. |  |  |  |  |
-
-- [tab]
+| Côte d’Ivoire | 5. Oktober | 1987 B | 5. Januar | 1988 |
+| Dänemark* | 27. November | 1980 B | 2. Oktober | 1983 |
+| Färöer | 22. April | 1985 | 22. April | 1985 |
+| Grönland | 1. Januar | 1997 | 1. Januar | 1997 |
+| Deutschland* | 21. Januar | 1982 | 2. Oktober | 1983 |
+| Dominica | 21. Juni | 2000 B | 21. September | 2000 |
+| Dominikanische Republik | 24. Juni | 1999 B | 24. September | 1999 |
+| Dschibuti | 1. März | 1990 B | 1. Juni | 1990 |
+| Ecuador | 18. Mai | 1990 B | 18. August | 1990 |
+| El Salvador | 24. September | 2008 B | 24. Dezember | 2008 |
+| Estland | 16. Dezember | 1991 B | 16. März | 1992 |
+| Fidschi | 8. März | 2016 B | 8. Juni | 2016 |
+| Finnland | 20. September | 1983 B | 2. Oktober | 1983 |
+| Frankreich* | 25. September | 1981 | 2. Oktober | 1983 |
+| Gabun | 26. April | 1983 B | 2. Oktober | 1983 |
+| Gambia | 1. November | 1991 B | 1. Februar | 1992 |
+| Georgien | 8. November | 1994 B | 8. Februar | 1995 |
+| Ghana | 3. Juni | 1991 B | 3. September | 1991 |
+| Grenada | 26. Juli | 2018 B | 26. Oktober | 2018 |
+| Griechenland | 23. September | 1982 B | 2. Oktober | 1983 |
+| Guatemala | 3. November | 1997 B | 3. Februar | 1998 |
+| Guinea | 2. Oktober | 2002 B | 2. Januar | 2003 |
+| Guinea-Bissau | 24. Oktober | 2016 B | 24. Januar | 2017 |
+| Guyana | 10. Dezember | 1997 B | 10. März | 1998 |
+| Honduras | 21. August | 2001 B | 21. November | 2001 |
+| Indien | 24. September | 1986 B | 24. Dezember | 1986 |
+| Indonesien* | 21. Oktober | 1986 B | 21. Januar | 1987 |
+| Irak | 6. Februar | 2018 B | 6. Mai | 2018 |
+| Iran | 25. Oktober | 2002 B | 25. Januar | 2003 |
+| Irland | 6. Januar | 1995 B | 6. April | 1995 |
+| Island | 25. Juni | 1985 B | 25. September | 1985 |
+| Israel | 31. August | 1983 B | 2. Oktober | 1983 |
+| Italien** | 1. Oktober | 1982 B | 2. Oktober | 1983 |
+| Jamaika | 13. März | 1991 B | 13. Juni | 1991 |
+| Japan* | 9. Juni | 1983 B | 2. Oktober | 1983 |
+| Jordanien | 2. Juni | 2006 B | 2. September | 2006 |
+| Kambodscha | 28. November | 1994 B | 28. Februar | 1995 |
+| Kamerun | 18. September | 2009 B | 18. Dezember | 2009 |
+| Kanada* | 16. November | 1992 B | 16. Februar | 1993 |
+| Kap Verde | 4. Juli | 2003 B | 4. Oktober | 2003 |
+| Kasachstan | 7. März | 1994 B | 7. Juni | 1994 |
+| Katar | 8. März | 2006 B | 8. Juni | 2006 |
+| Kenia | 15. Dezember | 1992 B | 15. März | 1993 |
+| Kiribati | 5. Februar | 2007 B | 5. Mai | 2007 |
+| Kolumbien | 27. Juli | 1981 B | 2. Oktober | 1983 |
+| Komoren | 22. November | 2000 B | 22. Februar | 2001 |
+| Kongo (Kinshasa) | 7. September | 2004 B | 7. Dezember | 2004 |
+| Korea (Nord-) | 1. Mai | 1985 B | 1. August | 1985 |
+| Korea (Süd-) | 23. Juli | 1984 B | 23. Oktober | 1984 |
+| Kroatien | 27. Juli | 1992 N | 8. Oktober | 1991 |
+| Kuba | 21. Dezember | 1992 B | 21. März | 1993 |
+| Kuwait | 7. August | 2007 B | 7. November | 2007 |
+| Lettland | 20. Mai | 1992 B | 20. August | 1992 |
+| Libanon | 18. Juli | 1983 B | 2. Oktober | 1983 |
+| Liberia | 28. Oktober | 1980 | 2. Oktober | 1983 |
+| Libyen | 28. April | 2005 B | 28. Juli | 2005 |
+| Litauen | 4. Dezember | 1991 B | 4. März | 1992 |
+| Luxemburg | 14. Februar | 1991 B | 14. Mai | 1991 |
+| Madagaskar | 30. August | 2005 | 30. November | 2005 |
+| Malawi | 17. Dezember | 2001 B | 17. März | 2002 |
+| Malaysia | 31. Januar | 1997 B | 1. Mai | 1997 |
+| Malediven | 20. Mai | 2005 B | 20. August | 2005 |
+| Malta | 21. Juni | 1991 B | 21. September | 1991 |
+| Marokko | 12. Oktober | 1993 B | 12. Januar | 1994 |
+| Marshallinseln | 26. April | 1988 B | 26. Juli | 1988 |
+| Mauretanien | 24. November | 1997 B | 24. Februar | 1998 |
+| Mauritius | 6. April | 1995 B | 6. Juli | 1995 |
+| Mexiko | 23. April | 1992 | 23. Juli | 1992 |
+| Moldau | 11. Oktober | 2005 | 11. Januar | 2006 |
+| Monaco | 20. August | 1992 B | 20. November | 1992 |
+| Mongolei | 15. Oktober | 2003 B | 15. Januar | 2004 |
+| Montenegro | 3. Juni | 2006 N | 3. Juni | 2006 |
+| Mosambik | 9. November | 2005 | 9. Februar | 2006 |
+| Myanmar | 4. Mai | 1988 B | 4. August | 1988 |
+| Namibia | 18. Dezember | 2002 B | 18. März | 2003 |
+| Neuseeland | 25. September | 1998 B | 25. Dezember | 1998 |
+| Nicaragua | 1. Februar | 2001 B | 1. Mai | 2001 |
+| Niederlande*** | 30. Juni | 1983 | 2. Oktober | 1983 |
+| Aruba | 30. Juni | 1983 | 2. Oktober | 1983 |
+| Curaçao | 30. Juni | 1983 | 2. Oktober | 1983 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 30. Juni | 1983 | 2. Oktober | 1983 |
+| Sint Maarten | 30. Juni | 1983 | 2. Oktober | 1983 |
+| Nigeria | 24. Mai | 2002 B | 24. August | 2002 |
+| Niue | 27. Juni | 2012 B | 27. September | 2012 |
+| Norwegen** | 15. Juli | 1980 B | 2. Oktober | 1983 |
+| Oman* | 13. März | 1984 B | 13. Juni | 1984 |
+| Österreich | 27. Mai | 1988 B | 27. August | 1988 |
+| Pakistan | 22. November | 1994 B | 22. Februar | 1995 |
+| Palau | 29. September | 2011 B | 29. Dezember | 2011 |
+| Panama | 20. Februar | 1985 B | 20. Mai | 1985 |
+| Papua-Neuguinea | 25. Oktober | 1993 B | 25. Januar | 1994 |
+| Peru | 25. April | 1980 B | 2. Oktober | 1983 |
+| Philippinen | 15. Juni | 2001 B | 15. September | 2001 |
+| Polen | 1. April | 1986 | 1. Juli | 1986 |
+| Portugal | 22. Oktober | 1987 | 22. Januar | 1988 |
+| Rumänien | 15. April | 1993 B | 15. Juli | 1993 |
+| Russland | 3. November | 1983 B | 3. Februar | 1984 |
+| Salomoninseln | 30. Juni | 2004 B | 30. September | 2004 |
+| Samoa | 7. Februar | 2002 B | 7. Mai | 2002 |
+| San Marino | 19. April | 2021 B | 19. Juli | 2021 |
+| São Tomé und Príncipe | 29. Oktober | 1998 B | 29. Januar | 1999 |
+| Saudi-Arabien | 23. Mai | 2005 B | 23. August | 2005 |
+| Schweden** | 9. Juni | 1980 | 2. Oktober | 1983 |
+| Schweiz | 15. Dezember | 1987 B | 15. März | 1988 |
+| Senegal | 16. Januar | 1997 B | 16. April | 1997 |
+| Serbien | 27. April | 1992 N | 2. Oktober | 1983 |
+| Seychellen | 28. November | 1990 B | 28. Februar | 1991 |
+| Sierra Leone | 26. Juli | 2001 B | 26. Oktober | 2001 |
+| Singapur | 1. November | 1990 B | 1. Februar | 1991 |
+| Slowakei | 30. Januar | 1995 N | 1. Januar | 1993 |
+| Slowenien | 12. November | 1992 N | 25. Juni | 1991 |
+| Somalia | 16. März | 2020 B | 16. Juni | 2020 |
+| Spanien | 6. Juli | 1984 | 6. Oktober | 1984 |
+| Sri Lanka | 24. Juni | 1997 B | 24. September | 1997 |
+| St. Kitts und Nevis* | 24. Dezember | 1997 B | 24. März | 1998 |
+| St. Lucia | 12. Juli | 2000 B | 12. Oktober | 2000 |
+| St. Vincent und die Grenadinen | 28. Oktober | 1983 B | 28. Januar | 1984 |
+| Südafrika | 28. November | 1984 B | 28. Februar | 1985 |
+| Sudan | 21. Januar | 2015 B | 21. April | 2015 |
+| Suriname | 4. November | 1988 B | 4. Februar | 1989 |
+| Syrien* | 9. November | 1988 B | 9. Februar | 1989 |
+| Tansania | 23. Juli | 2008 B | 23. Oktober | 2008 |
+| Thailand | 2. November | 2007 B | 2. Februar | 2008 |
+| Timor-Leste | 12. Oktober | 2022 B | 12. Januar | 2023 |
+| Togo | 9. Februar | 1990 B | 9. Mai | 1990 |
+| Tonga | 1. Februar | 1996 B | 1. Mai | 1996 |
+| Trinidad und Tobago | 6. März | 2000 B | 6. Juni | 2000 |
+| Tschechische Republik | 19. Oktober | 1993 N | 1. Januar | 1993 |
+| Tunesien | 10. Oktober | 1980 B | 2. Oktober | 1983 |
+| Turkmenistan | 4. Februar | 2009 B | 4. Mai | 2009 |
+| Türkei | 10. Oktober | 1990 B | 10. Januar | 1991 |
+| Tuvalu | 22. August | 1985 B | 22. November | 1985 |
+| Uganda | 3. April | 2019 B | 3. Juli | 2019 |
+| Ukraine | 25. Oktober | 1993 B | 25. Januar | 1994 |
+| Ungarn | 14. Januar | 1985 B | 14. April | 1985 |
+| Uruguay | 30. April | 1979 | 2. Oktober | 1983 |
+| Vanuatu | 13. April | 1989 B | 13. Juli | 1989 |
+| Venezuela | 29. Juli | 1994 B | 29. Oktober | 1994 |
+| Vereinigte Arabische Emirate | 15. Januar | 2007 B | 15. April | 2007 |
+| Vereinigte Staaten* | 12. August | 1980 | 2. Oktober | 1983 |
+| Vereinigtes Königreich* | 22. Mai | 1980 | 2. Oktober | 1983 |
+| Bermudas | 8. Juni | 1988 | 23. Juni | 1988 |
+| Falklandinseln | 14. November | 1995 | 14. November | 1995 |
+| Gibraltar | 1. November | 1988 | 1. Dezember | 1988 |
+| Insel Man | 2. April | 1986 | 1. Juli | 1986 |
+| Jersey | 30. Dezember | 2012 | 30. Dezember | 2012 |
+| Kaimaninseln | 9. Mai | 1988 | 23. Juni | 1988 |
+| Vietnam | 29. Mai | 1991 B | 29. August | 1991 |
+| Zypern | 22. Juni | 1989 B | 22. September | 1989 |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Diese Informationen sowie jene über die Annahme der fakultativen Anlagen I–VI durch die Vertragsstaaten können in englischer Sprache auf der Internetseite der Internationalen Seeschifffahrtsorganisation (IMO): www.imo.org/fr > Qui nous sommes > Conventions > État des conventions > Status Book eingesehen oder bei der Direktion für Völkerrecht, <br>Sektion Staatsverträge, 3003 Bern, bezogen werden.[tab] |  |  |  |  |
 
 [^1]: Art. 3 Bst. a des BB vom 17. Feb. 1978 (AS 1988 1240)
 [^2]: Diese Anlage und ihre Änderungen sind in der AS nicht veröffentlicht (AS 1989 636; 1993 2522; 2024 618). Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrts-Organisation (IMO): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx eingesehen werden. Die französischen Texte sowie eine konsolidierte englische Version können beim Schweizerischen Seeschifffahrtsamt, Elisabethenstrasse 31, 4010 Basel eingesehen werden.
