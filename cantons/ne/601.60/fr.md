@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.60"
 title: "Arrêté concernant les relocalisations et l'aménagement des locaux des unités de l'administration cantonale"
 lang: "fr"
-version: "2024-03-25"
-source: "https://www.lexfind.ch/tolv/241435/fr"
+version: "2024-11-20"
+source: "https://www.lexfind.ch/tolv/250216/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11173"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les relocalisations et l'aménagement
 des locaux des unités de l'administration cantonale
 
 Etat au
-25 mars 2024
+20 novembre 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -68,9 +68,9 @@ santé, des régions et des sports4).
 FO 2006 No 19
 1) RSN 151.10
 2) RSN 601
-3) Teneur selon A du 15 août 2012 (FO 2012 N° 33) avec effet rétroactif au 1 er août 2012, A du
-14 août 2013 (FO 2013 N° 31) avec effet immédiat et A du 25 mars 2024 (FO 2024 N° 13)
-avec effet immédiat
+3) Teneur selon A du 14 août 2013 (FO 2013 N° 31) avec effet immédiat, A du 25 mars 2024 (FO
+2024 N° 13) avec effet immédiat et A du 20 novembre 2024 (FO 2024 N° 47) avec effet
+immédiat
 4) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
 
@@ -83,20 +83,17 @@ Elle est composée:
 
 a) de la secrétaire générale ou du secrétaire général du Département de la
 santé, des régions et des sports;
-b) de la cheffe ou du chef du service des bâtiments de l'Etat;
-c) de la cheffe ou du chef du domaine immobilier du service des bâtiments de
-l'Etat;
-d) de la cheffe ou du chef de l'office d'organisation;
-e) de la responsable ou du responsable des télécommunications
-(administrateur système) du service informatique de l'Entité neuchâteloise;
-f) d'une des collaboratrices ou d'un des collaborateurs du service des achats,
-de la logistique et des imprimés;
-g) d'une des collaboratrices ou d'un des collaborateurs technique du service des
+b) de la cheffe ou du chef du service des bâtiments;
+c) de la cheffe ou du chef du service des ressources humaines;
+d) de la cheffe ou du chef du domaine immobilier du service des bâtiments de
+l’Etat;
+e) de la cheffe ou du chef de l’office d’organisation;
+f) de la cheffe ou du chef du service des achats, de la logistique et des
+imprimés;
+g) de la responsable ou du responsable des télécommunications
+(administrateur système) du service informatique de l’Entité neuchâteloise;
+h) d’une des collaboratrices ou d’un des collaborateurs technique du service des
 bâtiments.
-Le service des bâtiments de l’Etat assume le secrétariat de la commission ainsi
-que la préparation et le suivi des décisions prises par la commission.
-4
-
 Compétences
 
 Art. 4 1La commission assure la planification et la coordination d'ensemble des
@@ -145,7 +142,6 @@ avec effet au 1er mars 2024
 2
 
 601.60
-
 CHAPITRE 4
 Financement et travaux
 Inscription
@@ -211,6 +207,11 @@ l'application du présent arrêté.
 
 Le présent arrêté entre immédiatement en vigueur.
 
+3
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
 5)
 6)
 
@@ -230,11 +231,3 @@ Teneur selon A du 15 août 2012 (FO 2012 N° 33) avec effet rétroactif au 1er a
 14 août 2013 (FO 2013 N° 31) avec effet immédiat
 
 3
-
-601.60
-3
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-4
