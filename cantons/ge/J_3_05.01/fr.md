@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2024-02-27"
-source: "https://www.lexfind.ch/tolv/245422/fr"
+version: "2024-11-20"
+source: "https://www.lexfind.ch/tolv/247642/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31537"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 3 05.01: Règlement d’exécution de la loi d’application de la loi f�
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 février 2024
+Dernières modifications au 20 novembre 2024
 
 Règlement d’exécution de la loi
 d’application de la loi fédérale
@@ -83,7 +83,6 @@ présent règlement.
 Source SILGENEVE PUBLIC, 1
 
 rsGE J 3 05.01: Règlement d’exécution de la loi d’application de la loi fédérale sur ...
-
 Art. 7(8)
 Clé de répartition
 1
@@ -154,16 +153,39 @@ En application de l'article 21, alinéas 3 et 4, de la loi, les revenus détermi
 des partenaires enregistrés, ainsi que ceux des concubins faisant ménage commun avec un ou plusieurs
 enfants issus de leur union, sont cumulés.
 Art. 9A(31) Revenu déterminant dont le montant est négatif
+1
+Le revenu déterminant des personnes seules, dont le montant est négatif, est considéré comme équivalent à
+zéro.
 Source SILGENEVE PUBLIC, 2
 
 rsGE J 3 05.01: Règlement d’exécution de la loi d’application de la loi fédérale sur ...
-1
-
-Le revenu déterminant des personnes seules, dont le montant est négatif, est considéré comme équivalent à
-zéro.
 2
+
 Il en va de même pour les couples dont le revenu déterminant, calculé en application de l'article 9, aboutit à
 un résultat négatif.
+Art. 9B(47) Indexation des subsides
+1
+Les montants des subsides en vigueur en décembre 2024 qui figurent à l'article 22, alinéas 1, 2, lettre b, et 3,
+lettre b, de la loi sont indexés chaque année par le Conseil d'Etat par voie d'arrêté pour le 1er janvier de l'année
+suivante. L'indexation intervient sur la base de l'augmentation de la prime moyenne communiquée par l'Office
+fédéral de la santé publique pour l'année suivante par rapport à la prime moyenne 2024 calculée par celui-ci en
+septembre 2024. Les montants indexés sont arrondis au franc supérieur.
+2
+Si la prime moyenne communiquée par l'Office fédéral de la santé publique pour l'année suivante diminue par
+rapport à celle que celui-ci a calculée pour l'année en cours, les montants des subsides déterminés par le
+Conseil d'Etat pour l'année en cours sont maintenus pour l'année suivante.
+3
+Les montants des subsides en vigueur en décembre 2024 qui figurent à l'article 13, alinéas 1, 2, lettre b, et 3,
+lettre b, du présent règlement sont indexés chaque année par le Conseil d'Etat par voie d'arrêté pour le
+1er janvier de l'année suivante. L'indexation intervient sur la base de l'augmentation pour l'année suivante de la
+prime moyenne fixée chaque année par le Département fédéral de l'intérieur pour chaque Etat membre de
+l'Union européenne ainsi que pour l'Islande, la Norvège et le Royaume-Uni, par rapport à ladite prime moyenne
+fixée par le Département fédéral de l'intérieur pour 2024. Les montants indexés sont arrondis au franc supérieur.
+4
+Si la prime moyenne fixée chaque année par le Département fédéral de l'intérieur pour chaque Etat membre
+de l'Union européenne ainsi que pour l'Islande, la Norvège et le Royaume-Uni diminue pour l'année suivante,
+les montants des subsides déterminés par le Conseil d'Etat pour l'année en cours sont maintenus pour l'année
+suivante.
 Art. 10(16) Assurés présumés ne pas être de condition économique modeste
 Assurés disposant d'une fortune brute ou d'un revenu annuel brut importants
 1
@@ -209,6 +231,9 @@ a) lorsque l'assuré a un domicile commun avec ses parents :
 1 ou 2 du présent article, leur revenu déterminant se calcule en application de l'alinéa 3,
 3° les limites de revenu fixées à l'article 21 de la loi s'appliquent, l'assuré étant considéré comme une
 charge légale supplémentaire. L'alinéa 9 du présent article est réservé;(37)
+Source SILGENEVE PUBLIC, 3
+
+rsGE J 3 05.01: Règlement d’exécution de la loi d’application de la loi fédérale sur ...
 b) lorsque l'assuré n'a pas de domicile commun avec ses parents et que son revenu déterminant est inférieur
 à 15 000 francs, son droit aux subsides est calculé conformément à la lettre a;(31)
 c) lorsque les parents de l'assuré visé par la lettre b sont domiciliés à l'étranger et n'exercent pas d'activité
@@ -227,9 +252,6 @@ Des subsides ne peuvent être octroyés que pour les demandes adressées au serv
 l'année d'ouverture du droit aux subsides. Le service n'entre pas en matière sur des demandes présentées hors
 délai.
 [Art. 10B, 11](37)
-Source SILGENEVE PUBLIC, 3
-
-rsGE J 3 05.01: Règlement d’exécution de la loi d’application de la loi fédérale sur ...
 Art. 11A(43) Assurés bénéficiaires de prestations complémentaires à l'AVS/AI
 1
 En application des articles 22, alinéa 7, et 23A, alinéa 1, de la loi, le service des prestations complémentaires
@@ -280,6 +302,9 @@ prestations d’aide sociale.(41)
 6
 Lorsqu’un subside est octroyé en cours d’année à un bénéficiaire en vertu de l’alinéa 5, il peut
 exceptionnellement couvrir la prime effective facturée par l’assureur jusqu’au prochain terme de résiliation du
+Source SILGENEVE PUBLIC, 4
+
+rsGE J 3 05.01: Règlement d’exécution de la loi d’application de la loi fédérale sur ...
 contrat d’assurance. Passé ce délai, le subside est limité au montant correspondant à la prime moyenne
 cantonale pour le calcul des prestations complémentaires.(41)
 Art. 11D(32) Attribution des subsides
@@ -299,11 +324,7 @@ perçu par attestation. Le montant total de l'émolument ne peut dépasser 50 fr
 référence et par année.(34)
 Art. 12(15) Assurés imposés à la source domiciliés en Suisse : revenu déterminant et attribution des
 subsides(26)
-Source SILGENEVE PUBLIC, 4
-
-rsGE J 3 05.01: Règlement d’exécution de la loi d’application de la loi fédérale sur ...
 1
-
 La demande prévue par l'article 24, alinéa 1, de la loi doit être adressée au service avant le 30 novembre de
 l'année d'ouverture du droit aux subsides. Ce droit porte sur toute l'année, avec effet rétroactif au 1er janvier au
 plus tôt. Le service n'entre pas en matière sur les demandes présentées hors délai.(34)
@@ -353,7 +374,11 @@ b) Groupe 2F :
 c) Groupe 3F :
 1° assuré seul, sans charge légale : 37 500 francs,
 2° couple, sans charge légale : 65 000 francs.
+Source SILGENEVE PUBLIC, 5
+
+rsGE J 3 05.01: Règlement d’exécution de la loi d’application de la loi fédérale sur ...
 2
+
 Des subsides destinés à la réduction des primes des enfants mineurs à charge sont accordés aux assurés
 n'ayant pas droit aux subsides en application de l'alinéa 1 si le revenu déterminant ne dépasse pas les montants
 figurant à l'alinéa 4 ci-dessous.
@@ -376,10 +401,8 @@ a) Groupe 1F :
 140 francs par
 mois;
 b) Groupe 2F : 90 francs par mois;
-Source SILGENEVE PUBLIC, 5
-
-rsGE J 3 05.01: Règlement d’exécution de la loi d’application de la loi fédérale sur ...
 c) Groupe 3F : 50 francs par mois.
+2
 Pour la réduction des primes de chaque enfant mineur à charge, le montant des subsides est le suivant :
 a) Groupes 1F, 2F, 3F ou 4F : il couvre le 80% du montant de la prime moyenne fixée chaque année par le
 Département fédéral de l'intérieur pour chaque Etat membre de l'Union européenne ainsi que pour l’Islande
@@ -401,8 +424,6 @@ Le montant des subsides accordés ne peut dépasser le montant de la prime effec
 5
 Le versement des subsides cesse le jour où le bénéficiaire cesse d'être affilié à l'assurance obligatoire des
 soins en Suisse.
-2
-
 Art. 13A(26) Nouveaux assurés : revenu déterminant et droit aux subsides
 1
 Les personnes nouvellement assujetties à l'assurance obligatoire des soins dans le canton de Genève,
@@ -430,7 +451,11 @@ Communauté européenne, en Islande ou en Norvège, du 3 juillet 2001.(31)
 Les demandes doivent être adressées au service avant le 30 novembre de l'année d'ouverture du droit aux
 subsides.(34)
 Art. 13B(41) Aggravation de la situation
+Source SILGENEVE PUBLIC, 6
+
+rsGE J 3 05.01: Règlement d’exécution de la loi d’application de la loi fédérale sur ...
 1
+
 Les assurés dont la situation économique s’est durablement et notablement aggravée entre l’année de
 référence pour l’octroi des subsides et l’année d’ouverture du droit aux subsides peuvent solliciter l’octroi de
 ces derniers, adaptés à la nouvelle situation, par une demande écrite adressée au service.
@@ -453,10 +478,6 @@ notable de la situation économique de l'assuré entre l'année de référence p
 d'ouverture du droit aux subsides. Dans ce cas, le droit aux subsides est déterminé sur la base d'un revenu
 provisoire calculé en application, par analogie, de l’article 9, alinéa 2, de la loi sur le revenu déterminant unifié,
 du 19 mai 2005. Le droit aux subsides naît le 1er janvier de l’année d’ouverture du droit aux prestations.(42)
-Source SILGENEVE PUBLIC, 6
-
-rsGE J 3 05.01: Règlement d’exécution de la loi d’application de la loi fédérale sur ...
-
 Art. 13C(41) Enfant mineur supplémentaire à charge
 1
 Les assurés dont le groupe familial s'agrandit en cours d'année d'un ou de plusieurs enfants mineurs à charge
@@ -505,6 +526,9 @@ Assurés domiciliés à l'étranger
 Lorsqu’il s'avère que le revenu déterminant de l’année d'octroi des subsides, calculé en application de l'article
 12A du présent règlement, dépasse les limites de revenus fixées par l'article 12B du présent règlement et qu'il
 est supérieur d’au moins 10 000 francs au revenu calculé selon l'article 13B, alinéa 4, respectivement selon
+Source SILGENEVE PUBLIC, 7
+
+rsGE J 3 05.01: Règlement d’exécution de la loi d’application de la loi fédérale sur ...
 l'article 13D, alinéa 2, du présent règlement, les subsides sont considérés comme indûment touchés. Le service
 en demande la restitution conformément à l’article 33 de la loi.
 Art. 14(6) Versement des subsides aux assureurs
@@ -525,9 +549,6 @@ sont réalisées :
 a) le décompte annuel est conforme au « Concept Echange de données sur la réduction des primes »
 mentionné à l'article 6, alinéa 1, en lien avec l'article 5, alinéa 1, lettre d, de l'ordonnance du DFI sur
 l'échange de données relatif à la réduction des primes, du 13 novembre 2012;
-Source SILGENEVE PUBLIC, 7
-
-rsGE J 3 05.01: Règlement d’exécution de la loi d’application de la loi fédérale sur ...
 b) les subsides dont le versement est requis correspondent à ceux effectivement octroyés par le service.
 Dans le cas contraire, l'assureur restitue les subsides versés en trop.(34)
 Art. 14A(22) Données communiquées aux assureurs(24)
@@ -582,8 +603,14 @@ l'organe d'exécution consigne l'opposition dans un procès-verbal signé par l'
 Si l'opposition ne satisfait pas aux exigences de l'article 35, alinéa 2, de la loi, ou si elle n'est pas signée,
 l'organe d'exécution impartit un délai convenable pour réparer le vice, avec l'avertissement qu'à défaut,
 l'opposition ne sera pas recevable.
-Art. 16(7) Effet suspensif
+Art. 16(7)
+
+Effet suspensif
+Source SILGENEVE PUBLIC, 8
+
+rsGE J 3 05.01: Règlement d’exécution de la loi d’application de la loi fédérale sur ...
 1
+
 L'opposition a un effet suspensif, sauf dans les cas prévus par l'article 11, alinéa 1, de l'ordonnance fédérale
 sur la partie générale du droit des assurances sociales, du 11 septembre 2002.
 2
@@ -603,9 +630,6 @@ prescriptions fédérales en matière de contentieux dans l'AVS, l'AI, les APG e
 2
 Elle ne peut être octroyée que si les conditions cumulatives suivantes sont réunies :
 a) la démarche ne paraît pas vouée à l'échec;
-Source SILGENEVE PUBLIC, 8
-
-rsGE J 3 05.01: Règlement d’exécution de la loi d’application de la loi fédérale sur ...
 b) la complexité de l'affaire l'exige;
 c) l'intéressé est dans le besoin.
 3
@@ -659,6 +683,10 @@ dont le montant de la prestation annuelle est inférieur à la prime moyenne can
 fédéral de l’intérieur ont droit à un subside correspondant au montant de leur prime à concurrence de la prime
 moyenne cantonale.(43)
 
+Source SILGENEVE PUBLIC, 9
+
+rsGE J 3 05.01: Règlement d’exécution de la loi d’application de la loi fédérale sur ...
+
 RSG
 
 Intitulé
@@ -675,34 +703,6 @@ Modifications :
 6. n. : (d. : 10-10A >> 10A-10B) 10,
 (d. : 14-15 >> 15-16) 14;
 n.t. : 10A
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-15.12.1997
-
-01.01.1998
-
-10.10.2001
-23.10.2002
-26.03.2003
-19.11.2003
-07.04.2004
-26.05.2004
-
-01.01.2002
-01.01.2003
-03.04.2003
-01.01.2004
-15.04.2004
-01.07.2004
-
-Source SILGENEVE PUBLIC, 9
-
-rsGE J 3 05.01: Règlement d’exécution de la loi d’application de la loi fédérale sur ...
 7. n. : 11A, (d. : chap. IV >> chap. V)
 chap. IV, (d. : 15-16 >> 19-20) 15, 16, 17,
 18
@@ -745,20 +745,30 @@ n.t. : 10/7, 11C/1, 12 (note), 12/2, 13,
 27. n.t. : 10/6, 11C/1, 11C/2, 12/2, 13/2,
 13A/2, 13B/3, 13B/4, 13E/3
 28. n.t. : 10B/1, 11/1, 11/2, 13C/2a
-29. n.t. : 10B/1, 11/1, 11/2, 13C/2a
-30. n.t. : 1/2
-31. n. : 9, 9A, (d.: 13A/3-4 >> 13A/4-5)
-13A/3;
-n.t. : 10/7b, 13, 13A/2, 13B/4, 13E/1,
-13E/3
-32. n. : (d.: 11A-11C >> 11B-11D) 11A
-33. n.t. : 11C/5
-34. n.t. : 9, 10A, 11D/3, 12/1, 13/1, 13A/5,
-13B/5, 14/4, 14/5
-35. n.t. : 11/1
-36. n.t. : 11D/2, 12/2, 13/2, 13A/2
-37. n.t. : 9, 10/3, 10/6, 10/7a 3°, 11B/1,
-11C/1, 13/3, 13/4, 13A/3, 13B/1, 13B/4,
+
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+15.12.1997
+
+01.01.1998
+
+10.10.2001
+23.10.2002
+26.03.2003
+19.11.2003
+07.04.2004
+26.05.2004
+
+01.01.2002
+01.01.2003
+03.04.2003
+01.01.2004
+15.04.2004
+01.07.2004
 
 20.09.2004
 
@@ -825,11 +835,49 @@ n.t. : 10/7b, 13, 13A/2, 13B/4, 13E/1,
 06.09.2014
 
 24.09.2014
+
+01.01.2015
+Source SILGENEVE PUBLIC, 10
+
+rsGE J 3 05.01: Règlement d’exécution de la loi d’application de la loi fédérale sur ...
+29. n.t. : 10B/1, 11/1, 11/2, 13C/2a
+30. n.t. : 1/2
+31. n. : 9, 9A, (d.: 13A/3-4 >> 13A/4-5)
+13A/3;
+n.t. : 10/7b, 13, 13A/2, 13B/4, 13E/1,
+13E/3
+32. n. : (d.: 11A-11C >> 11B-11D) 11A
+33. n.t. : 11C/5
+34. n.t. : 9, 10A, 11D/3, 12/1, 13/1, 13A/5,
+13B/5, 14/4, 14/5
+35. n.t. : 11/1
+36. n.t. : 11D/2, 12/2, 13/2, 13A/2
+37. n.t. : 9, 10/3, 10/6, 10/7a 3°, 11B/1,
+11C/1, 13/3, 13/4, 13A/3, 13B/1, 13B/4,
+13C/2, 13E/3;
+a. : 10B, 11
+38. n.t. : rectification selon 7C/1, B 2 05 (1/1,
+1/2, 1/3)
+39. n.t. : 8/2
+40. n.t. : rectification selon 7C/1, B 2 05 (1/2,
+1/3)
+41. n. : 12A, 12B, 21/4, 21/5;
+n.t. : 10/2, 11A, 11B/1, 11C/1, 11C/5,
+11C/6, 13, 13A/3, 13B, 13C, 13E
+42. n. : 13B/6
+43. n. : 21/6; n.t. : 11A
+44. n.t. : rectification selon 7C/1, B 2 05 (1/2,
+1/3)
+45. n.t. : rectification selon 7C/1, B 2 05 (1/2,
+1/3)
+46. n.t. : rectification selon 7C/1, B 2 05 (1/2,
+1/3)
+47. n. : 9B
+
 04.02.2015
 29.04.2015
 20.05.2015
 
-01.01.2015
 01.01.2015
 06.05.2015
 27.05.2015
@@ -849,28 +897,6 @@ n.t. : 10/7b, 13, 13A/2, 13B/4, 13E/1,
 01.01.2018
 01.01.2018
 27.01.2018
-
-Source SILGENEVE PUBLIC, 10
-
-rsGE J 3 05.01: Règlement d’exécution de la loi d’application de la loi fédérale sur ...
-13C/2, 13E/3;
-a. : 10B, 11
-38. n.t. : rectification selon 7C/1, B 2 05 (1/1,
-1/2, 1/3)
-39. n.t. : 8/2
-40. n.t. : rectification selon 7C/1, B 2 05 (1/2,
-1/3)
-41. n. : 12A, 12B, 21/4, 21/5;
-n.t. : 10/2, 11A, 11B/1, 11C/1, 11C/5,
-11C/6, 13, 13A/3, 13B, 13C, 13E
-42. n. : 13B/6
-43. n. : 21/6; n.t. : 11A
-44. n.t. : rectification selon 7C/1, B 2 05 (1/2,
-1/3)
-45. n.t. : rectification selon 7C/1, B 2 05 (1/2,
-1/3)
-46. n.t. : rectification selon 7C/1, B 2 05 (1/2,
-1/3)
 
 04.09.2018
 
@@ -901,5 +927,9 @@ n.t. : 10/2, 11A, 11B/1, 11C/1, 11C/5,
 27.02.2024
 
 27.02.2024
+
+13.11.2024
+
+20.11.2024
 
 Source SILGENEVE PUBLIC, 11
