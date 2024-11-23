@@ -4,8 +4,8 @@ sr: "131.233"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/523_fga"
 title: "Constitution de la République et Canton de Neuchâtel, du 24 septembre 2000"
 lang: "fr"
-version: "2023-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/523_fga/20230920/fr/xml/fedlex-data-admin-ch-eli-cc-2001-523_fga-20230920-fr-xml-2.xml"
+version: "2024-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/523_fga/20241124/fr/xml/fedlex-data-admin-ch-eli-cc-2001-523_fga-20241124-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Constitution <br>de la République et Canton de Neuchâtel
 
-du 24 septembre 2000 (État le 20 septembre 2023)[^1]
+du 24 septembre 2000 (État le 24 novembre 2024)[^1]
 
 Le peuple du canton de Neuchâtel,
 
@@ -152,6 +152,16 @@ Dans les limites de leurs compétences et en complément de l’initiative et de
 <sup>1</sup> La liberté personnelle est garantie.
 
 <sup>2</sup> Sont en particulier garantis le droit à la vie, le droit à l’intégrité physique, mentale et psychique, ainsi que la liberté de mouvement.
+
+### Intégrité numérique
+
+###### Art. 10a[^7]
+
+<sup>1</sup> L’intégrité numérique est garantie.
+
+<sup>2</sup> Elle inclut notamment le droit d’être protégé contre le traitement abusif des données liées à sa vie numérique, le droit à la sécurité dans l’espace numérique, le droit à une vie hors ligne, ainsi que le droit à l’oubli.
+
+<sup>3</sup> L’État favorise l’inclusion numérique et sensibilise la population aux enjeux du numérique. Il s’engage en faveur du développement de la souveraineté numérique de la Suisse et collabore à sa mise en œuvre.
 
 ### Droit au respect de la vie privée et familiale, du domicile, de la correspondance et des télécommunications
 
@@ -358,7 +368,7 @@ Dans les limites de leurs compétences et en complément de l’initiative et de
 
 ### Salaire minimum
 
-###### Art. 34a[^7]
+###### Art. 34a[^8]
 
 L’État institue un salaire minimum cantonal dans tous les domaines d’activité économique, en tenant compte des secteurs économiques ainsi que des salaires fixés dans les conventions collectives, afin que toute personne exerçant une activité salariée puisse disposer d’un salaire lui garantissant des conditions de vie décentes.
 
@@ -402,17 +412,17 @@ Les électrices et les électeurs élisent les membres du Grand Conseil et les m
 
 <sup>1</sup> Les électrices et les électeurs élisent la députation du canton au Conseil des États suisse.
 
-<sup>2</sup> La circonscription électorale est le canton. L’élection se fait selon le système de la représentation proportionnelle. Sont éligibles les électrices et les électeurs de nationalité suisse.[^8]
+<sup>2</sup> La circonscription électorale est le canton. L’élection se fait selon le système de la représentation proportionnelle. Sont éligibles les électrices et les électeurs de nationalité suisse.[^9]
 
-<sup>3</sup> L’élection a lieu en même temps que celle de la députation au Conseil national suisse.[^9]
+<sup>3</sup> L’élection a lieu en même temps que celle de la députation au Conseil national suisse.[^10]
 
-<sup>4</sup> La loi règle la procédure électorale.[^10]
+<sup>4</sup> La loi règle la procédure électorale.[^11]
 
 ## Initiative populaire
 
 ###### Art. 40
 
-<sup>1</sup> L’initiative populaire appartient à 4500 électrices ou électeurs, dont les signatures doivent être réunies dans un délai de six mois.[^11]
+<sup>1</sup> L’initiative populaire appartient à 4500 électrices ou électeurs, dont les signatures doivent être réunies dans un délai de six mois.[^12]
 
 <sup>2</sup> L’initiative s’adresse au Grand Conseil. Elle peut avoir pour objet l’adoption, la modification ou l’abrogation d’un acte du Grand Conseil qui est lui-même exposé à un référendum populaire facultatif en vertu de l’art. 42, al. 3, let. a à c.
 
@@ -430,9 +440,9 @@ Cent électrices ou électeurs peuvent adresser une motion au Grand Conseil. Le 
 
 ###### Art. 42
 
-<sup>1</sup> La faculté de demander le vote populaire appartient à 4500 électrices ou électeurs, dont les signatures doivent être réunies dans un délai de nonante jours à compter de la publication de l’acte attaqué.[^12]
+<sup>1</sup> La faculté de demander le vote populaire appartient à 4500 électrices ou électeurs, dont les signatures doivent être réunies dans un délai de nonante jours à compter de la publication de l’acte attaqué.[^13]
 
-<sup>2</sup> La demande de vote populaire doit faire l’objet d’une annonce préalable dans les vingt jours à compter de la publication de l’acte attaqué; la loi règle la procédure d’annonce.[^13]
+<sup>2</sup> La demande de vote populaire doit faire l’objet d’une annonce préalable dans les vingt jours à compter de la publication de l’acte attaqué; la loi règle la procédure d’annonce.[^14]
 
 <sup>3</sup>
 
@@ -444,9 +454,9 @@ La demande de vote populaire peut avoir pour objet un acte du Grand Conseil parm
 - d. les avis que le Grand Conseil donne à l’autorité fédérale au sujet de l’implantation d’une installation atomique;
 - e. les décrets d’approbation des traités internationaux ou intercantonaux dont le contenu équivaut à l’un des actes mentionnés aux lettres a et b du présent alinéa;
 - f. les décrets d’approbation des concordats conclus avec les Églises et les autres communautés religieuses reconnues;
-- g.[^14] d’autres actes du Grand Conseil, si trente de ses membres en décident ainsi.[^15]
+- g.[^15] d’autres actes du Grand Conseil, si trente de ses membres en décident ainsi.[^16]
 
-<sup>4</sup> Sont toutefois exclus du référendum le budget, les comptes, les élections, l’amnistie, la grâce, les décisions de nature juridictionnelle et les décisions de procédure.[^16]
+<sup>4</sup> Sont toutefois exclus du référendum le budget, les comptes, les élections, l’amnistie, la grâce, les décisions de nature juridictionnelle et les décisions de procédure.[^17]
 
 ## Clause d’urgence
 
@@ -522,7 +532,7 @@ Sont éligibles comme membres des autorités cantonales les électrices et les �
 
 ### Destitution
 
-###### Art. 50a[^17]
+###### Art. 50a[^18]
 
 La loi peut prévoir la destitution des membres du Conseil d’État et des autorités judiciaires, de même que la dissolution du Conseil d’État. Elle en règle la procédure et les conditions.
 
@@ -540,9 +550,9 @@ Les autorités cantonales sont tenues de donner au public des informations suffi
 
 ###### Art. 52
 
-<sup>1</sup> Le pouvoir législatif est attribué à un Grand Conseil de cent membres.[^18]
+<sup>1</sup> Le pouvoir législatif est attribué à un Grand Conseil de cent membres.[^19]
 
-<sup>2</sup> Le Grand Conseil est élu par le peuple selon le système de la représentation proportionnelle. La circonscription électorale est le canton. La loi assure une représentation équitable des différentes régions du canton.[^19]
+<sup>2</sup> Le Grand Conseil est élu par le peuple selon le système de la représentation proportionnelle. La circonscription électorale est le canton. La loi assure une représentation équitable des différentes régions du canton.[^20]
 
 <sup>3</sup> La loi peut organiser une suppléance en vue du remplacement des membres empêchés.
 
@@ -582,11 +592,11 @@ Le Grand Conseil adopte les lois.
 
 <sup>2</sup> Il vote les dépenses et il autorise les acquisitions et les aliénations du domaine public, sauf les cas qui relèvent de la compétence exclusive du Conseil d’État.
 
-<sup>3</sup> Doivent être votés à la majorité des trois cinquièmes des membres du Grand Conseil les lois et décrets qui entraînent de nouvelles dépenses importantes pour le canton, une diminution ou une augmentation importante de ses recettes fiscales. La loi définit les notions de dépense nouvelle importante, de diminution et d’augmentation importantes des recettes fiscales.[^20]
+<sup>3</sup> Doivent être votés à la majorité des trois cinquièmes des membres du Grand Conseil les lois et décrets qui entraînent de nouvelles dépenses importantes pour le canton, une diminution ou une augmentation importante de ses recettes fiscales. La loi définit les notions de dépense nouvelle importante, de diminution et d’augmentation importantes des recettes fiscales.[^21]
 
-<sup>3bis</sup> Doivent de même être votés à la majorité de trois cinquièmes des membres du Grand Conseil les lois et décrets qui entraînent des économies importantes pour le canton, lorsqu’ils sont adoptés en vue de respecter les dispositions prévues par la loi en matière de limite à l’endettement. La loi définit la notion d’économies importantes.[^21]
+<sup>3bis</sup> Doivent de même être votés à la majorité de trois cinquièmes des membres du Grand Conseil les lois et décrets qui entraînent des économies importantes pour le canton, lorsqu’ils sont adoptés en vue de respecter les dispositions prévues par la loi en matière de limite à l’endettement. La loi définit la notion d’économies importantes.[^22]
 
-<sup>4</sup> La même majorité est requise pour l’adoption de tout budget annuel dérogeant aux dispositions prévues par la loi en matière de limite de l’endettement.[^22]
+<sup>4</sup> La même majorité est requise pour l’adoption de tout budget annuel dérogeant aux dispositions prévues par la loi en matière de limite de l’endettement.[^23]
 
 #### Planification
 
@@ -596,7 +606,7 @@ Le Grand Conseil exerce les compétences de planification que la loi lui attribu
 
 #### Haute surveillance
 
-###### Art. 59[^23]
+###### Art. 59[^24]
 
 <sup>1</sup> Le Grand Conseil exerce la haute surveillance sur l’activité du Conseil d’État et de l’administration.
 
@@ -635,7 +645,7 @@ Le Grand Conseil:
 
 <sup>1</sup> Le Grand Conseil se réunit de plein droit quatre fois par an. La loi peut prévoir d’autres sessions.
 
-<sup>2</sup> Le Grand Conseil se réunit également à la demande de trente de ses membres ou à l’invitation du Conseil d’État.[^24]
+<sup>2</sup> Le Grand Conseil se réunit également à la demande de trente de ses membres ou à l’invitation du Conseil d’État.[^25]
 
 #### Organes
 
@@ -645,7 +655,7 @@ Le Grand Conseil:
 
 <sup>2</sup> Les membres du Grand Conseil peuvent se constituer en groupes politiques.
 
-<sup>3</sup> Le Grand Conseil constitue parmi ses membres des commissions qui ont en particulier pour tâche de préparer ses délibérations; la loi en règle le cadre institutionnel.[^25]
+<sup>3</sup> Le Grand Conseil constitue parmi ses membres des commissions qui ont en particulier pour tâche de préparer ses délibérations; la loi en règle le cadre institutionnel.[^26]
 
 #### Initiative
 
@@ -799,11 +809,11 @@ La chancellerie d’État assiste le Conseil d’État dans l’exercice de ses 
 
 <sup>1</sup> Par la motion, le Grand Conseil peut enjoindre au Conseil d’État de lui adresser un rapport ou un projet.
 
-<sup>2</sup> Par la recommandation, le Grand Conseil peut inviter le Conseil d’État à prendre une mesure qui relève de la compétence législative de celui-ci. La proposition de recommandation doit être signée par dix-sept membres du Grand Conseil.[^26]
+<sup>2</sup> Par la recommandation, le Grand Conseil peut inviter le Conseil d’État à prendre une mesure qui relève de la compétence législative de celui-ci. La proposition de recommandation doit être signée par dix-sept membres du Grand Conseil.[^27]
 
 ### Participation du Conseil d’État aux séances du Grand Conseil et de ses organes
 
-###### Art. 82[^27]
+###### Art. 82[^28]
 
 <sup>1</sup> Les membres du Conseil d’État peuvent participer aux séances du Grand Conseil, y prendre la parole et y faire des propositions dans la mesure prévue par la loi.
 
@@ -819,7 +829,7 @@ La chancellerie d’État assiste le Conseil d’État dans l’exercice de ses 
 
 <sup>2</sup> Les litiges civils, pénaux et administratifs sont tranchés par des tribunaux.
 
-<sup>3</sup> La loi règle la surveillance sur les autorités judiciaires.[^28]
+<sup>3</sup> La loi règle la surveillance sur les autorités judiciaires.[^29]
 
 ### Magistrats de l’ordre judiciaire
 
@@ -841,9 +851,9 @@ Les audiences des tribunaux sont publiques. Les jugements doivent être motivés
 
 Les tribunaux appliquent le droit fédéral et le droit cantonal. Ils n’appliquent pas les dispositions législatives ou réglementaires qui sont contraires à un droit supérieur. Sont réservées les règles du droit fédéral relatives à l’application des lois fédérales.
 
-# Titre V Communes[^29]
+# Titre V Communes[^30]
 
-###### Art. 87 et 88[^30]
+###### Art. 87 et 88[^31]
 
 ## Tâches
 
@@ -909,9 +919,9 @@ L’autonomie des communes est garantie dans les limites de la législation cant
 
 <sup>4</sup> Pour le Conseil communal, la commune décide s’il est élu par le peuple ou par le Conseil général et fixe le système électoral.
 
-<sup>5</sup> La loi détermine le corps électoral communal et règle la procédure électorale, de même que ce qui a trait à l’initiative, au référendum et à la motion populaires.[^31]
+<sup>5</sup> La loi détermine le corps électoral communal et règle la procédure électorale, de même que ce qui a trait à l’initiative, au référendum et à la motion populaires.[^32]
 
-<sup>6</sup> La loi peut prévoir la destitution des membres du Conseil communal. Elle en règle la procédure et les conditions.[^32]
+<sup>6</sup> La loi peut prévoir la destitution des membres du Conseil communal. Elle en règle la procédure et les conditions.[^33]
 
 ## Surveillance de l’État
 
@@ -1032,17 +1042,17 @@ Sont abrogés:
 
 <sup>1</sup> La présente Constitution est soumise au vote du peuple.
 
-<sup>2</sup> Le Grand Conseil fixe la date de son entrée en vigueur.[^33]
+<sup>2</sup> Le Grand Conseil fixe la date de son entrée en vigueur.[^34]
 
-# Disposition transitoire concernant la modification du 26 septembre 2010[^34]
+# Disposition transitoire concernant la modification du 26 septembre 2010[^35]
 
 L’élection de la députation du canton au Conseil des États suisse selon le système de la représentation proportionnelle a lieu en même temps que la prochaine élection au Conseil national suisse.
 
-# Disposition transitoire à la modification du 27 mars 2017[^35]
+# Disposition transitoire à la modification du 27 mars 2017[^36]
 
 Les modifications du 27 mars 2017 s’appliquent pour la première fois à l’élection générale du Grand Conseil de 2021.
 
-# Dispositions transitoires à la modification du 3 décembre 2015[^36]
+# Dispositions transitoires à la modification du 3 décembre 2015[^37]
 
 <sup>1</sup> Afin d’entreprendre sans délai la réalisation d’une liaison ferroviaire directe entre Neuchâtel et La Chaux-de-Fonds dans le cadre global du projet de RER neuchâtelois, en cas de décision favorable de la Confédération sur la prise en charge financière de cette infrastructure, l’État de Neuchâtel ou une société de financement mandatée par ses soins est autorisé à contracter un emprunt et à en assumer la charge d’intérêts passifs.
 
@@ -1456,6 +1466,8 @@ Initiative
 
 **Installation atomique**42<sup>3</sup>, 61
 
+**Intégrité numérique**10*a*
+
 **Interdiction**
 
 - – torture 7
@@ -1753,41 +1765,41 @@ Vote
 - – corps électoral 37
 - – populaire 42, 43, 44, 45, 101, 102, 104
 - – du Grand Conseil 54, 57, 103
-- [tab]
 
-[^1]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
+[^1]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale.
 [^2]: Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 5 3849).
 [^3]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juil. 2014. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 3 al. 1; 2021 2904).
 [^4]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juil. 2014. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 3 al. 1; 2021 2904).
 [^5]: Accepté en votation populaire du 28 fév. 2016, en vigueur depuis le 1er mars 2016. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 3 al. 3; 2021 2904).
 [^6]: Accepté en votation populaire du 15 mai 2022, en vigueur depuis le 1er oct. 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 8, 1495).
-[^7]: Accepté en votation populaire du 27 nov. 2011, en vigueur depuis le 1er janv. 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 6, 2012 7877).
-[^8]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 20 avr. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 8 4149).
+[^7]: Accepté en votation populaire du 24 nov. 2024, en vigueur depuis le 24 nov. 2024. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 3, 771).
+[^8]: Accepté en votation populaire du 27 nov. 2011, en vigueur depuis le 1er janv. 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 6, 2012 7877).
 [^9]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 20 avr. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 8 4149).
 [^10]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 20 avr. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 8 4149).
-[^11]: Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 15 août 2007. de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4 1265).
+[^11]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 20 avr. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 8 4149).
 [^12]: Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 15 août 2007. de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4 1265).
 [^13]: Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 15 août 2007. de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4 1265).
-[^14]: Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 5 3849).
-[^15]: Anciennement al. 2.
-[^16]: Anciennement al. 3.
-[^17]: Accepté en votation populaire du 30 nov. 2014, en vigueur depuis le 30 nov. 2014. de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 3 al. 2; 2021 2904).
-[^18]: Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 5 3849).
-[^19]: 2e et 3e phrases acceptées en votation populaire du 24 sept. 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 5 3849).
-[^20]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er juil. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 6 2725).
-[^21]: Accepté en votation populaire du 17 juin 2012, en vigueur depuis le 1er sept. 2012. de l’Ass. féd. du 23 sept. 2013 (FF 2013 7048 art. 1 ch. 6 3447).
-[^22]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er juil. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 6 2725).
-[^23]: Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 1er janv. 2008. de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4 1265).
-[^24]: Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 5 3849).
-[^25]: Accepté en votation populaire du 3 mars 2013, en vigueur depuis le 25 mars 2013. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 5 al. 1, 1203).
-[^26]: Phrase acceptée en votation populaire du 24 sept. 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 5 3849).
-[^27]: Accepté en votation populaire du 3 mars 2013, en vigueur depuis le 25 mars 2013. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 5 al. 1, 1203).
-[^28]: Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4 1265).
-[^29]: Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 5 3849).
-[^30]: Abrogés en votation populaire du 24 sept. 2017, avec effet au 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 5 3849).
-[^31]: Accepté en votation populaire du 30 nov. 2014, en vigueur depuis le 30 nov. 2014. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 5 al. 2, 1203).
-[^32]: Accepté en votation populaire du 30 nov. 2014, en vigueur depuis le 30 nov. 2014. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 3 al. 2; 2021 2904).
-[^33]: Elle entre en vigueur le 1er janv. 2002 (Décret du Grand Conseil du 19 juin 2001).
-[^34]: Acceptée en votation populaire du 26 sept. 2010, en vigueur depuis le 20 avr. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 8 4149).
-[^35]: Acceptée en votation populaire du 24 sept. 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 5 3849).
-[^36]: Accepté en votation populaire du 28 fév. 2016, en vigueur depuis le 1er mars 2016. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 3 al. 3; 2021 2904).
+[^14]: Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 15 août 2007. de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4 1265).
+[^15]: Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 5 3849).
+[^16]: Anciennement al. 2.
+[^17]: Anciennement al. 3.
+[^18]: Accepté en votation populaire du 30 nov. 2014, en vigueur depuis le 30 nov. 2014. de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 3 al. 2; 2021 2904).
+[^19]: Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 5 3849).
+[^20]: 2e et 3e phrases acceptées en votation populaire du 24 sept. 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 5 3849).
+[^21]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er juil. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 6 2725).
+[^22]: Accepté en votation populaire du 17 juin 2012, en vigueur depuis le 1er sept. 2012. de l’Ass. féd. du 23 sept. 2013 (FF 2013 7048 art. 1 ch. 6 3447).
+[^23]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er juil. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 6 2725).
+[^24]: Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 1er janv. 2008. de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4 1265).
+[^25]: Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 5 3849).
+[^26]: Accepté en votation populaire du 3 mars 2013, en vigueur depuis le 25 mars 2013. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 5 al. 1, 1203).
+[^27]: Phrase acceptée en votation populaire du 24 sept. 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 5 3849).
+[^28]: Accepté en votation populaire du 3 mars 2013, en vigueur depuis le 25 mars 2013. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 5 al. 1, 1203).
+[^29]: Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4 1265).
+[^30]: Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 5 3849).
+[^31]: Abrogés en votation populaire du 24 sept. 2017, avec effet au 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 5 3849).
+[^32]: Accepté en votation populaire du 30 nov. 2014, en vigueur depuis le 30 nov. 2014. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 5 al. 2, 1203).
+[^33]: Accepté en votation populaire du 30 nov. 2014, en vigueur depuis le 30 nov. 2014. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 3 al. 2; 2021 2904).
+[^34]: Elle entre en vigueur le 1er janv. 2002 (Décret du Grand Conseil du 19 juin 2001).
+[^35]: Acceptée en votation populaire du 26 sept. 2010, en vigueur depuis le 20 avr. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 8 4149).
+[^36]: Acceptée en votation populaire du 24 sept. 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 5 3849).
+[^37]: Accepté en votation populaire du 28 fév. 2016, en vigueur depuis le 1er mars 2016. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 3 al. 3; 2021 2904).
