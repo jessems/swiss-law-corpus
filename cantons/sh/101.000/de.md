@@ -3,2445 +3,1073 @@ jurisdiction: "SH"
 number: "101.000"
 title: "Verfassung des Kantons Schaffhausen"
 lang: "de"
-version: "2020-02-09"
-source: "https://www.lexfind.ch/tolv/246490/de"
+version: "2024-11-24"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/101.000/versions/2058/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14100"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Schaffhausen
-
 101.000
 
-Verfassung
-des Kantons Schaffhausen
-Vom 17. Juni 2002 (Stand 9. Februar 2020)
-In Verantwortung vor Gott für Mensch und Natur gibt sich das Volk des
-Kantons Schaffhausen folgende Verfassung:
+Verfassung<br>des Kantons Schaffhausen
 
-1 Allgemeine Grundsätze
-Art. 1
+Vom 17.06.2002 (Stand 24.11.2024)
 
-Staatsform, Souveränität
+In Verantwortung vor Gott für Mensch und Natur gibt sich das Volk des Kantons Schaffhausen folgende Verfassung:
 
-Der Kanton Schaffhausen ist ein freiheitlicher, demokratischer und sozialer
-Rechtsstaat.
-1
+# 1 Allgemeine Grundsätze
 
-2
+###### Art. 1 Staatsform, Souveränität
 
-Er ist ein eigenständiges Glied der Schweizerischen Eidgenossenschaft.
+<sup>1</sup> Der Kanton Schaffhausen ist ein freiheitlicher, demokratischer und sozialer Rechtsstaat.
 
-Art. 2
+<sup>2</sup> Er ist ein eigenständiges Glied der Schweizerischen Eidgenossenschaft.
 
-Demokratische Grundordnung
+###### Art. 2 Demokratische Grundordnung
 
-Die Staatsgewalt beruht auf dem Volk. Sie wird durch die Stimmberechtigten und die Behörden ausgeübt.
-1
+<sup>1</sup> Die Staatsgewalt beruht auf dem Volk. Sie wird durch die Stimmberechtigten und die Behörden ausgeübt.
 
-Art. 3
-1
+###### Art. 3 Bund, andere Kantone, Ausland
 
-Bund, andere Kantone, Ausland
+<sup>1</sup> Der Kanton beteiligt sich aktiv an der Willensbildung im Bund.
 
-Der Kanton beteiligt sich aktiv an der Willensbildung im Bund.
+<sup>2</sup> Er erfüllt die ihm vom Bund übertragenen Aufgaben unter Wahrung seiner Interessen und derjenigen der Gemeinden.
 
-Er erfüllt die ihm vom Bund übertragenen Aufgaben unter Wahrung seiner
-Interessen und derjenigen der Gemeinden.
-2
+<sup>3</sup> Er arbeitet mit den anderen Kantonen und dem Ausland zusammen.
 
-3
+###### Art. 4 Kantonsgebiet, Gemeinden
 
-Er arbeitet mit den anderen Kantonen und dem Ausland zusammen.
+<sup>1</sup> Der Kanton Schaffhausen umfasst das Gebiet, das ihm durch die Schweizerische Eidgenossenschaft gewährleistet ist.
 
-Art. 4
+<sup>2</sup> Er gliedert sich in Gemeinden.
 
-Kantonsgebiet, Gemeinden
+###### Art. 5 Bürgerrecht
 
-Der Kanton Schaffhausen umfasst das Gebiet, das ihm durch die Schweizerische Eidgenossenschaft gewährleistet ist.
-1
+<sup>1</sup> Das Gesetz regelt Erwerb und Verlust des Kantons- und Gemeindebürgerrechts.
 
-2
+###### Art. 6 Verantwortung und Pflichten
 
-Er gliedert sich in Gemeinden.
+<sup>1</sup> Jede Person trägt Verantwortung für sich selbst.
 
-Art. 5
+<sup>2</sup> Sie trägt Mitverantwortung für die Gemeinschaft und die Umwelt.
 
-Bürgerrecht
+<sup>3</sup> Sie erfüllt die Pflichten, die ihr durch Verfassung und Gesetz übertragen werden.
 
-Das Gesetz regelt Erwerb und Verlust des Kantons- und Gemeindebürgerrechts.
-1
-1
+###### Art. 7 Rechtsstaatlichkeit, Treu und Glauben
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Staatliches Handeln muss auf einem Rechtssatz beruhen, im öffentlichen Interesse liegen und verhältnismässig sein.
 
-101.000
-Art. 6
+<sup>2</sup> Der Schutz vor staatlicher Willkür ist gewährleistet.
 
-Kanton Schaffhausen
-Verantwortung und Pflichten
+<sup>3</sup> Staatliche Organe und Private verhalten sich nach Treu und Glauben.
 
-1
+###### Art. 8 Gewaltenteilung
 
-Jede Person trägt Verantwortung für sich selbst.
+<sup>1</sup> Der Aufbau des Staates und die Ausübung staatlicher Macht richten sich nach dem Grundsatz der Gewaltenteilung.
 
-2
+###### Art. 9 Nachhaltigkeit
 
-Sie trägt Mitverantwortung für die Gemeinschaft und die Umwelt.
+<sup>1</sup> Staatliches Handeln hat sich auf eine ökologische, wirtschaftliche und soziale Entwicklung auszurichten, welche die Bedürfnisse heutiger wie auch zukünftiger Generationen berücksichtigt.
 
-Sie erfüllt die Pflichten, die ihr durch Verfassung und Gesetz übertragen
-werden.
-3
+# 2 Grundrechte, Sozialziele
 
-Art. 7
+## 2.1 Grundrechte
 
-Rechtsstaatlichkeit, Treu und Glauben
+###### Art. 10 Menschenwürde
 
-Staatliches Handeln muss auf einem Rechtssatz beruhen, im öffentlichen
-Interesse liegen und verhältnismässig sein.
-1
+<sup>1</sup> Die Würde des Menschen ist zu achten und zu schützen. Sie bildet die Grundlage der gesamten Rechtsordnung.
 
-2
+###### Art. 11 Rechtsgleichheit
 
-Der Schutz vor staatlicher Willkür ist gewährleistet.
+<sup>1</sup> Alle Menschen sind vor dem Gesetz gleich. Niemand darf diskriminiert werden.
 
-3
+<sup>2</sup> Kanton und Gemeinden fördern die Gleichstellung von Frau und Mann, namentlich in Familie, Ausbildung und Arbeit. Frau und Mann haben Anspruch auf gleichen Lohn für gleichwertige Arbeit.
 
-Staatliche Organe und Private verhalten sich nach Treu und Glauben.
+<sup>3</sup> Kanton und Gemeinden sehen Massnahmen vor zur Beseitigung von Benachteiligungen behinderter Menschen.
 
-Art. 8
+###### Art. 12 Freiheitsrechte
 
-Gewaltenteilung
+<sup>1</sup> Die Freiheitsrechte sind gewährleistet, insbesondere:
 
-Der Aufbau des Staates und die Ausübung staatlicher Macht richten sich
-nach dem Grundsatz der Gewaltenteilung.
-1
+- a) die persönliche Freiheit
+- b) der Schutz der Privatsphäre
+- c) das Recht auf Ehe und Familie oder auf eine andere Form des Zusammenlebens
+- d) die Glaubens- und Gewissensfreiheit
+- e) die Meinungs-, Informations- und Medienfreiheit
+- f) die Freiheit von Unterricht, Lehre und Forschung
+- g) die Freiheit des künstlerischen Ausdrucks
+- h) die Vereinigungs-, Versammlungs- und Koalitionsfreiheit
+- i) die Niederlassungsfreiheit
+- j) die Wirtschaftsfreiheit
 
-Art. 9
+<sup>2</sup> Das Eigentum ist gewährleistet.
 
-Nachhaltigkeit
+###### Art. 13 Recht auf Hilfe in Notlagen
 
-Staatliches Handeln hat sich auf eine ökologische, wirtschaftliche und
-soziale Entwicklung auszurichten, welche die Bedürfnisse heutiger wie auch
-zukünftiger Generationen berücksichtigt.
-1
+<sup>1</sup> Wer Notlagen nicht aus eigener Kraft bewältigen kann, hat Anspruch auf die für ein menschenwürdiges Dasein unerlässliche Hilfe.
 
-2 Grundrechte, Sozialziele
-2.1 Grundrechte
-Art. 10
+###### Art. 14 Schutz der Kinder und Jugendlichen
 
-Menschenwürde
+<sup>1</sup> Kinder und Jugendliche haben Anspruch auf Schutz und Fürsorge.
 
-Die Würde des Menschen ist zu achten und zu schützen. Sie bildet die
-Grundlage der gesamten Rechtsordnung.
-1
+###### Art. 15 Recht auf Schulbildung
 
-Art. 11
+<sup>1</sup> Kinder und Jugendliche haben Anspruch auf eine ihren Fähigkeiten entsprechende Schulbildung.
 
-Rechtsgleichheit
+<sup>2</sup> Während der obligatorischen Schulzeit ist der Unterricht an öffentlichen Schulen und an Schulen mit öffentlichem Auftrag unentgeltlich.
 
-Alle Menschen sind vor dem Gesetz gleich. Niemand darf diskriminiert werden.
-1
+###### Art. 16 Opferhilfe
 
-2
+<sup>1</sup> Personen, die infolge einer Straftat in ihrer körperlichen, psychischen oder sexuellen Unversehrtheit beeinträchtigt worden sind, haben Anspruch auf Hilfe und, sofern sie durch die Straftat in wirtschaftliche Schwierigkeiten geraten sind, auf angemessene Entschädigung.
 
-Kanton Schaffhausen
+###### Art. 17 Rechtsweggarantie
 
-101.000
+<sup>1</sup> Jede Person hat bei Rechtsstreitigkeiten Anspruch auf Beurteilung durch ein kantonales Gericht. Ausgenommen ist die Anfechtung von Verfassungsbestimmungen und Gesetzen sowie von Entscheiden des Kantonsrates, soweit das Bundesrecht nicht einen gerichtlichen Rechtsschutz auf kantonaler Ebene vorschreibt.
 
-Kanton und Gemeinden fördern die Gleichstellung von Frau und Mann, namentlich in Familie, Ausbildung und Arbeit. Frau und Mann haben Anspruch
-auf gleichen Lohn für gleichwertige Arbeit.
-2
+<sup>2</sup> … \*
 
-Kanton und Gemeinden sehen Massnahmen vor zur Beseitigung von Benachteiligungen behinderter Menschen.
-3
+###### Art. 18 Verfahrensgarantien
 
-Art. 12
-1
+<sup>1</sup> Jede Person hat in Verfahren vor Gerichts- und Verwaltungsinstanzen Anspruch auf gleiche und gerechte Behandlung und auf Beurteilung innert angemessener Frist.
 
-Die Freiheitsrechte sind gewährleistet, insbesondere:
+<sup>2</sup> Personen, die nicht über die erforderlichen Mittel verfügen, haben Anspruch auf unentgeltliche Rechtspflege, wenn ihr Rechtsbegehren nicht aussichtslos erscheint. Soweit es zur Wahrung ihrer Rechte notwendig ist, haben sie ausserdem Anspruch auf unentgeltlichen Rechtsbeistand.
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-2
+###### Art. 19 Petitionsrecht
 
-Freiheitsrechte
+<sup>1</sup> Jede Person kann Petitionen an Behörden richten, ohne dass ihr daraus Nachteile erwachsen.
 
-die persönliche Freiheit
-der Schutz der Privatsphäre
-das Recht auf Ehe und Familie oder auf eine andere Form des Zusammenlebens
-die Glaubens- und Gewissensfreiheit
-die Meinungs-, Informations- und Medienfreiheit
-die Freiheit von Unterricht, Lehre und Forschung
-die Freiheit des künstlerischen Ausdrucks
-die Vereinigungs-, Versammlungs- und Koalitionsfreiheit
-die Niederlassungsfreiheit
-die Wirtschaftsfreiheit
+<sup>2</sup> Die Behörden haben Petitionen in angemessener Frist zu beantworten.
 
-Das Eigentum ist gewährleistet.
+###### Art. 20 Geltung der Grundrechte
 
-Art. 13
+<sup>1</sup> Die Grundrechte müssen in der ganzen Rechtsordnung zur Geltung kommen.
 
-Recht auf Hilfe in Notlagen
+<sup>2</sup> Wer öffentliche Aufgaben wahrnimmt, ist an die Grundrechte gebunden und verpflichtet, zu ihrer Verwirklichung beizutragen.
 
-Wer Notlagen nicht aus eigener Kraft bewältigen kann, hat Anspruch auf
-die für ein menschenwürdiges Dasein unerlässliche Hilfe.
-1
+###### Art. 21 Schranken der Grundrechte
 
-Art. 14
-1
+<sup>1</sup> Einschränkungen von Grundrechten sind nur zulässig, wenn sie auf einer gesetzlichen Grundlage beruhen, durch ein überwiegendes öffentliches Interesse gerechtfertigt und verhältnismässig sind.
 
-Schutz der Kinder und Jugendlichen
+<sup>2</sup> Schwerwiegende Einschränkungen müssen im Gesetz selbst vorgesehen sein. Ausgenommen sind Fälle ernster, unmittelbarer und nicht anders abwendbarer Gefahr.
 
-Kinder und Jugendliche haben Anspruch auf Schutz und Fürsorge.
+## 2.2 Sozialziele
 
-Art. 15
+###### Art. 22 Sozialziele
 
-Recht auf Schulbildung
+<sup>1</sup> Kanton und Gemeinden setzen sich in Ergänzung zu persönlicher Verantwortung und privater Initiative dafür ein, dass:
 
-Kinder und Jugendliche haben Anspruch auf eine ihren Fähigkeiten entsprechende Schulbildung.
-1
+- a) jede Person an der sozialen Sicherheit teilhat
+- b) jede Person die für ihre Gesundheit notwendige Pflege erhält
+- c) Familien als Gemeinschaften von Erwachsenen und Kindern geschützt und gefördert werden
+- d) Erwerbsfähige ihren Lebensunterhalt durch Arbeit zu angemessenen Bedingungen bestreiten können
+- e) Wohnungssuchende für sich und ihre Familie eine angemessene Wohnung zu tragbaren Bedingungen finden können
+- f) Kinder und Jugendliche sowie Personen im erwerbsfähigen Alter sich nach ihren Fähigkeiten bilden, aus- und weiterbilden können
+- g) Kinder und Jugendliche in ihrer Entwicklung zu selbständigen und sozial verantwortlichen Personen gefördert und in ihrer sozialen, kulturellen und politischen Integration unterstützt werden
 
-Während der obligatorischen Schulzeit ist der Unterricht an öffentlichen
-Schulen und an Schulen mit öffentlichem Auftrag unentgeltlich.
-2
+<sup>2</sup> Kanton und Gemeinden setzen sich dafür ein, dass jede Person gegen die wirtschaftlichen Folgen von Alter, Invalidität, Krankheit, Unfall, Arbeitslosigkeit, Mutterschaft, Verwaisung und Verwitwung gesichert ist.
 
-3
+<sup>3</sup> Sie streben die Sozialziele im Rahmen ihrer verfassungsmässigen Zuständigkeiten und ihrer verfügbaren Mittel an.
 
-101.000
-Art. 16
+<sup>4</sup> Aus den Sozialzielen können keine unmittelbaren Ansprüche auf staatliche Leistungen abgeleitet werden.
 
-Kanton Schaffhausen
-Opferhilfe
+# 3 Volksrechte
 
-Personen, die infolge einer Straftat in ihrer körperlichen, psychischen oder
-sexuellen Unversehrtheit beeinträchtigt worden sind, haben Anspruch auf
-Hilfe und, sofern sie durch die Straftat in wirtschaftliche Schwierigkeiten geraten sind, auf angemessene Entschädigung.
-1
+## 3.1 Stimm- und Wahlrecht
 
-Art. 17
+###### Art. 23 Stimm- und Wahlrecht
 
-Rechtsweggarantie
+<sup>1</sup> Stimm- und wahlberechtigt in Kantons- und Gemeindeangelegenheiten sind alle im Kanton wohnhaften mündigen Schweizerinnen und Schweizer.
 
-Jede Person hat bei Rechtsstreitigkeiten Anspruch auf Beurteilung durch
-ein kantonales Gericht. Ausgenommen ist die Anfechtung von Verfassungsbestimmungen und Gesetzen sowie von Entscheiden des Kantonsrates, soweit das Bundesrecht nicht einen gerichtlichen Rechtsschutz auf kantonaler
-Ebene vorschreibt.
-1
+<sup>2</sup> Das Stimm- und Wahlrecht verpflichtet, an Abstimmungen und Wahlen teilzunehmen.
 
-2
+<sup>3</sup> Das Gesetz regelt den Ausschluss vom Stimm- und Wahlrecht. Es regelt die Ausnahmen von der Stimmpflicht.
 
-…*
+## 3.2 Wahlen
 
-Art. 18
+###### Art. 24 Volkswahlen
 
-Verfahrensgarantien
+<sup>1</sup> Die Stimmberechtigten wählen:
 
-Jede Person hat in Verfahren vor Gerichts- und Verwaltungsinstanzen Anspruch auf gleiche und gerechte Behandlung und auf Beurteilung innert
-angemessener Frist.
-1
+- a) den Kantonsrat
+- b) den Regierungsrat
+- c) die Schaffhauser Mitglieder des Ständerates und des Nationalrates
 
-Personen, die nicht über die erforderlichen Mittel verfügen, haben Anspruch auf unentgeltliche Rechtspflege, wenn ihr Rechtsbegehren nicht aussichtslos erscheint. Soweit es zur Wahrung ihrer Rechte notwendig ist, haben sie ausserdem Anspruch auf unentgeltlichen Rechtsbeistand.
-2
+###### Art. 25 Wahlverfahren
 
-Art. 19
+<sup>1</sup> Der Kantonsrat wird nach dem Verhältniswahlverfahren gewählt.
 
-Petitionsrecht
+<sup>2</sup> Die Zuteilung der Sitze an die politischen Gruppierungen erfolgt entsprechend deren Wählerstärke im Kanton. \*
 
-Jede Person kann Petitionen an Behörden richten, ohne dass ihr daraus
-Nachteile erwachsen.
-1
+<sup>3</sup> Die Einteilung der Wahlkreise wird durch den Kantonsrat vorgenommen. Die Sitze werden nach Massgabe der Wohnbevölkerung auf die Wahlkreise verteilt. Jedem Wahlkreis wird mindestens ein Sitz zugeteilt.
 
-2
+<sup>4</sup> Bei den anderen kantonalen Wahlen gilt das Mehrheitswahlverfahren.
 
-Die Behörden haben Petitionen in angemessener Frist zu beantworten.
+###### Art. 26 Abberufung
 
-Art. 20
+<sup>1</sup> 1'000 Stimmberechtigte können die Gesamterneuerung des Kantonsrates oder des Regierungsrates verlangen. Das Gesetz regelt das Verfahren.
 
-Geltung der Grundrechte
+<sup>2</sup> Spricht sich die Mehrheit der Stimmenden für die Abberufung aus, wird eine Erneuerungswahl durchgeführt.
 
-Die Grundrechte müssen in der ganzen Rechtsordnung zur Geltung kommen.
-1
+<sup>3</sup> Die neu gewählte Behörde beendet die Amtsdauer der abberufenen Behörde.
 
-Wer öffentliche Aufgaben wahrnimmt, ist an die Grundrechte gebunden
-und verpflichtet, zu ihrer Verwirklichung beizutragen.
-2
+## 3.3 Volksinitiative
 
-4
+###### Art. 27 Gegenstand, Form
 
-Kanton Schaffhausen
-Art. 21
+<sup>1</sup> Mit einer Volksinitiative können 1'000 Stimmberechtigte das Begehren stellen auf:
 
-101.000
+- a) Total- oder Teilrevision der Verfassung
+- b) Erlass, Änderung oder Aufhebung eines Gesetzes
+- c) Kündigung oder Aufnahme von Verhandlungen über Abschluss oder Änderung eines internationalen oder interkantonalen Vertrages, soweit er der Volksabstimmung untersteht
+- d) Einreichen einer Standesinitiative
 
-Schranken der Grundrechte
+<sup>2</sup> Das Begehren kann als allgemeine Anregung oder, sofern nicht die Totalrevision der Verfassung verlangt wird, als ausgearbeiteter Entwurf eingereicht werden.
 
-Einschränkungen von Grundrechten sind nur zulässig, wenn sie auf einer
-gesetzlichen Grundlage beruhen, durch ein überwiegendes öffentliches Interesse gerechtfertigt und verhältnismässig sind.
-1
+###### Art. 28 Verfahren
 
-Schwerwiegende Einschränkungen müssen im Gesetz selbst vorgesehen
-sein. Ausgenommen sind Fälle ernster, unmittelbarer und nicht anders abwendbarer Gefahr.
-2
+<sup>1</sup> Der Regierungsrat entscheidet über das Zustandekommen der Volksinitiative.
 
-2.2 Sozialziele
-Art. 22
+<sup>2</sup> Der Kantonsrat entscheidet über die Gültigkeit der Volksinitiative. Diese ist ganz oder teilweise ungültig zu erklären, wenn sie:
 
-Sozialziele
+- a) gegen übergeordnetes Recht verstösst
+- b) undurchführbar ist
+- c) die Einheit der Form oder der Materie verletzt
 
-Kanton und Gemeinden setzen sich in Ergänzung zu persönlicher Verantwortung und privater Initiative dafür ein, dass:
-1
+<sup>3</sup> Bei einer allgemeinen Anregung bestimmt der Kantonsrat abschliessend darüber, in welcher Erlassform sie ausgearbeitet wird.
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
+###### Art. 29 Behandlung
 
-jede Person an der sozialen Sicherheit teilhat
-jede Person die für ihre Gesundheit notwendige Pflege erhält
-Familien als Gemeinschaften von Erwachsenen und Kindern geschützt und gefördert werden
-Erwerbsfähige ihren Lebensunterhalt durch Arbeit zu angemessenen
-Bedingungen bestreiten können
-Wohnungssuchende für sich und ihre Familie eine angemessene
-Wohnung zu tragbaren Bedingungen finden können
-Kinder und Jugendliche sowie Personen im erwerbsfähigen Alter sich
-nach ihren Fähigkeiten bilden, aus- und weiterbilden können
-Kinder und Jugendliche in ihrer Entwicklung zu selbständigen und
-sozial verantwortlichen Personen gefördert und in ihrer sozialen, kulturellen und politischen Integration unterstützt werden
+<sup>1</sup> Der Kantonsrat unterbreitet die Volksinitiative mit dem Antrag auf Zustimmung oder Ablehnung der Volksabstimmung oder stellt ihr einen Gegenvorschlag gegenüber.
 
-Kanton und Gemeinden setzen sich dafür ein, dass jede Person gegen die
-wirtschaftlichen Folgen von Alter, Invalidität, Krankheit, Unfall, Arbeitslosigkeit, Mutterschaft, Verwaisung und Verwitwung gesichert ist.
-2
+<sup>2</sup> Ist der Kantonsrat mit einer Initiative in Form einer allgemeinen Anregung einverstanden, so arbeitet er eine Vorlage im Sinne der Initiative aus.
 
-Sie streben die Sozialziele im Rahmen ihrer verfassungsmässigen Zuständigkeiten und ihrer verfügbaren Mittel an.
-3
+###### Art. 30 Gegenvorschlag
 
-Aus den Sozialzielen können keine unmittelbaren Ansprüche auf staatliche
-Leistungen abgeleitet werden.
-4
+<sup>1</sup> Der Kantonsrat kann sowohl einem ausgearbeiteten Entwurf als auch einer Vorlage, die er aufgrund einer allgemeinen Anregung ausgearbeitet hat, einen Gegenvorschlag gegenüberstellen.
 
-5
+<sup>2</sup> Die Abstimmungen über die Volksinitiative und den Gegenvorschlag finden gleichzeitig statt.
 
-101.000
+<sup>3</sup> Die Stimmberechtigten können beiden Vorlagen zustimmen und darüber befinden, welcher sie den Vorzug geben, wenn beide angenommen werden.
 
-Kanton Schaffhausen
+## 3.4 Volksmotion
 
-3 Volksrechte
-3.1 Stimm- und Wahlrecht
-Art. 23
+###### Art. 31 Volksmotion
 
-Stimm- und Wahlrecht
+<sup>1</sup> 100 Stimmberechtigte haben das Recht, dem Kantonsrat eine schriftlich begründete Volksmotion einzureichen.
 
-Stimm- und wahlberechtigt in Kantons- und Gemeindeangelegenheiten
-sind alle im Kanton wohnhaften mündigen Schweizerinnen und Schweizer.
-1
+<sup>2</sup> Der Kantonsrat behandelt diese sinngemäss wie eine Motion eines seiner Mitglieder.
 
-Das Stimm- und Wahlrecht verpflichtet, an Abstimmungen und Wahlen teilzunehmen.
-2
+## 3.5 Volksabstimmungen
 
-Das Gesetz regelt den Ausschluss vom Stimm- und Wahlrecht. Es regelt
-die Ausnahmen von der Stimmpflicht.
-3
+###### Art. 32 Obligatorische Volksabstimmung
 
-3.2 Wahlen
-Art. 24
-1
+<sup>1</sup> Die Stimmberechtigten entscheiden obligatorisch über:
 
-Die Stimmberechtigten wählen:
+- a) Verfassungsänderungen
+- b) internationale und interkantonale Verträge, die unmittelbar anwendbar sind und nicht mit der Verfassung übereinstimmen
+- c) Gesetze, die nicht der fakultativen Volksabstimmung unterstellt sind
+- d) Volksinitiativen
+- e) Beschlüsse des Kantonsrates über neue einmalige Ausgaben von mehr als Fr. 3'000'000.00 und über neue jährlich wiederkehrende Ausgaben von mehr als Fr. 500'000.00
+- f) die Stellungnahme des Kantons Schaffhausen zuhanden des Bundes bezüglich des Baus von Kernkraftwerken, Aufbereitungsanlagen für Kernbrennstoffe oder Lagerstätten für radioaktive Rückstände auf dem Gebiet des Kantons Schaffhausen und der angrenzenden Kantone
+- g) die Stellungnahme des Kantons Schaffhausen zuhanden des Bundes über die Aufnahme von neuen Nationalstrassen ins Nationalstrassennetz
+- h) weitere Beschlüsse des Kantonsrates, wenn das Gesetz es vorschreibt
+- i) Beschlüsse, welche der Kantonsrat von sich aus zur Abstimmung bringen will
 
-a)
-b)
-c)
+###### Art. 33 Fakultative Volksabstimmung
 
-den Kantonsrat
-den Regierungsrat
-die Schaffhauser Mitglieder des Ständerates und des Nationalrates
+<sup>1</sup> Die Stimmberechtigten können verlangen, dass der Volksabstimmung unterstellt werden:
 
-Art. 25
-1
+- a) Gesetze, denen mindestens 4/5 der anwesenden Mitglieder des Kantonsrates zugestimmt haben
+- b) unmittelbar anwendbare internationale und interkantonale Verträge mit gesetzgebendem Charakter
+- c) der Voranschlag bei einer Änderung des Steuerfusses
+- d) Beschlüsse des Kantonsrates über neue einmalige Ausgaben von mehr als Fr. 1'000'000.00 und über neue jährlich wiederkehrende Ausgaben von mehr als Fr. 100'000.00
+- e) Grundsatzbeschlüsse des Kantonsrates
+- f) weitere Beschlüsse des Kantonsrates, wenn das Gesetz es vorschreibt
 
-Volkswahlen
+<sup>2</sup> Das Referendum ist zustande gekommen, wenn innert 90 Tagen seit der Veröffentlichung des Beschlusses 1'000 Stimmberechtigte die Volksabstimmung verlangen. Für Abs. 1 lit. c gilt eine Frist von 30 Tagen.
 
-Wahlverfahren
+###### Art. 34 Dringlichkeitsrecht
 
-Der Kantonsrat wird nach dem Verhältniswahlverfahren gewählt.
+<sup>1</sup> Gesetze, deren In-Kraft-Treten keinen Aufschub erträgt, können sofort in Kraft gesetzt werden, wenn zwei Drittel der anwesenden Mitglieder des Kantonsrates zustimmen.
 
-Die Zuteilung der Sitze an die politischen Gruppierungen erfolgt entsprechend deren Wählerstärke im Kanton. *
-2
+<sup>2</sup> Ist eine Volksabstimmung erforderlich oder wird eine solche verlangt, so tritt ein solches Gesetz ein Jahr nach Annahme durch den Kantonsrat wieder ausser Kraft, wenn es nicht innerhalb dieser Frist vom Volk angenommen wird.
 
-Die Einteilung der Wahlkreise wird durch den Kantonsrat vorgenommen.
-Die Sitze werden nach Massgabe der Wohnbevölkerung auf die Wahlkreise
-verteilt. Jedem Wahlkreis wird mindestens ein Sitz zugeteilt.
-3
+###### Art. 35 Teil- und Variantenabstimmung
 
-4
+<sup>1</sup> Der Kantonsrat kann beschliessen, dass anstelle oder neben einer Gesamtvorlage einzelne Teile oder Varianten der Volksabstimmung unterbreitet werden.
 
-Bei den anderen kantonalen Wahlen gilt das Mehrheitswahlverfahren.
+<sup>2</sup> Wird bei einer der fakultativen Abstimmung unterstehenden Vorlage das Referendum nicht ergriffen, so fallen die Varianten dahin.
 
-Art. 26
+## 3.6 Mitwirkungsrechte
 
-Abberufung
+###### Art. 36 Vernehmlassungen
 
-1'000 Stimmberechtigte können die Gesamterneuerung des Kantonsrates
-oder des Regierungsrates verlangen. Das Gesetz regelt das Verfahren.
-1
+<sup>1</sup> Jede Person hat das Recht, im Rahmen von Vernehmlassungen zu kantonalen Verfassungs- und Gesetzesentwürfen sowie zu weiteren kantonalen Vorhaben von allgemeiner Tragweite Stellung zu nehmen.
 
-6
+###### Art. 37 Politische Parteien
 
-Kanton Schaffhausen
+<sup>1</sup> Die politischen Parteien wirken bei der Meinungs- und Willensbildung der Stimmberechtigten mit.
 
-101.000
+###### Art. 37a \* Transparente Wahl-, Abstimmungs- und Parteienfinanzierung \*
 
-Spricht sich die Mehrheit der Stimmenden für die Abberufung aus, wird eine Erneuerungswahl durchgeführt.
-2
+<sup>1</sup> Natürliche und juristische Personen, wie alle Parteien und sonstigen politischen Gruppierungen, Kampagnenkomitees, Lobbyorganisationen und sonstige Organisationen, die sich an Abstimmungskämpfen sowie an Wahlen beteiligen, die in die Kompetenz von Kanton und Gemeinden fallen, müssen ihre Finanzen offenlegen. Unter die Offenlegungspflichten fallen insbesondere:
 
-Die neu gewählte Behörde beendet die Amtsdauer der abberufenen Behörde.
-3
+- a) Das Globalbudget für den betreffenden Wahl- oder Abstimmungskampf
+- b) Die Namen der juristischen Personen, die zur Finanzierung beigetragen haben, mit Angabe des jeweiligen Betrags
+- c) Die Namen der natürlichen Personen, die zur Finanzierung beigetragen haben, mit Angabe des jeweiligen Betrags. Ausgenommen sind Spenderinnen und Spender, deren Zuwendung insgesamt Fr. 3'000.00 pro Kalenderjahr nicht übersteigt
 
-3.3 Volksinitiative
-Art. 27
+<sup>1<sup>bis</sup></sup> Ausgenommen von den Offenlegungspflichten nach Abs. 1 sind: \*
 
-Gegenstand, Form
+- a) Kommunale Wahl- und Abstimmungskämpfe in Gemeinden mit weniger als 3000 Einwohnerinnen und Einwohnern;
+- b) Wahl- und Abstimmungskampagnen, für die gesamthaft weniger als CHF 3’000.– aufgewendet werden.
 
-Mit einer Volksinitiative können 1'000 Stimmberechtigte das Begehren stellen auf:
-1
+<sup>1<sup>ter</sup></sup> Die Annahme anonymer Zuwendungen ist verboten. \*
 
-a)
-b)
-c)
-d)
+<sup>2</sup> Alle Kandidierenden für alle öffentlichen Ämter auf kantonaler und für Exekutiven und Legislativen auf kommunaler Ebene legen ihre Interessenbindungen bei der Anmeldung ihrer Kandidatur offen.
 
-Total- oder Teilrevision der Verfassung
-Erlass, Änderung oder Aufhebung eines Gesetzes
-Kündigung oder Aufnahme von Verhandlungen über Abschluss oder
-Änderung eines internationalen oder interkantonalen Vertrages, soweit er der Volksabstimmung untersteht
-Einreichen einer Standesinitiative
+<sup>2<sup>bis</sup></sup> Ausgenommen von der Offenlegungspflicht nach Abs. 2 sind Kandidierende für kommunale Ämter in Gemeinden mit weniger als 3000 Einwohnerinnen und Einwohnern. \*
 
-Das Begehren kann als allgemeine Anregung oder, sofern nicht die Totalrevision der Verfassung verlangt wird, als ausgearbeiteter Entwurf eingereicht werden.
-2
+<sup>2<sup>ter</sup></sup> Der Geltungsbereich von Abs. 1 und Abs. 2 wird auf die Nationalratswahlen ausgedehnt. \*
 
-Art. 28
+<sup>3</sup> Zu Beginn eines Kalenderjahres legen alle gewählten Mandatsträgerinnen und Mandatsträger in öffentlichen Ämtern gemäss Abs. 2 ihre Interessenbindungen offen.
 
-Verfahren
+<sup>4</sup> Die kantonale Verwaltung oder eine unabhängige Stelle überprüfen die Richtigkeit der Angaben gemäss Abs. 1, 2 und 3 und erstellen ein öffentliches Register, einsehbar auf der Internetseite/Homepage des Kantons Schaffhausen.
 
-Der Regierungsrat entscheidet über das Zustandekommen der Volksinitiative.
-1
+<sup>5</sup> Widerhandlungen von Kandidierenden und gewählten Mandatsträgerinnen und Mandatsträgern sowie von natürlichen und juristischen Personen, von Parteien, politischen Gruppierungen, Abstimmungskomitees, Lobbyorganisationen und sonstigen Organisationen gegen die Verpflichtungen von Abs. 1–3 dieses Verfassungsartikels werden mit Busse sanktioniert.
 
-Der Kantonsrat entscheidet über die Gültigkeit der Volksinitiative. Diese ist
-ganz oder teilweise ungültig zu erklären, wenn sie:
-2
+<sup>5<sup>bis</sup></sup> Spenden an politische Parteien, die gegen die Offenlegungspflichten verstossen haben, sind steuerlich nicht abzugsfähig. \*
 
-a)
-b)
-c)
+<sup>6</sup> Das Gesetz regelt die Einzelheiten. Es trägt namentlich dem Schutz von Berufsgeheimnissen Rechnung.
 
-gegen übergeordnetes Recht verstösst
-undurchführbar ist
-die Einheit der Form oder der Materie verletzt
+# 4 Behörden
 
-Bei einer allgemeinen Anregung bestimmt der Kantonsrat abschliessend
-darüber, in welcher Erlassform sie ausgearbeitet wird.
-3
+## 4.1 Grundsätze
 
-Art. 29
+###### Art. 38 Gesetzmässigkeitsgrundsatz
 
-Behandlung
+<sup>1</sup> Wer öffentliche Aufgaben wahrnimmt, ist an die Verfassung, das übergeordnete Recht und die gestützt darauf erlassenen Vorschriften gebunden.
 
-Der Kantonsrat unterbreitet die Volksinitiative mit dem Antrag auf Zustimmung oder Ablehnung der Volksabstimmung oder stellt ihr einen Gegenvorschlag gegenüber.
-1
+<sup>2</sup> Kantonale Erlasse, die übergeordnetem Recht widersprechen, dürfen vom Kantonsrat, vom Regierungsrat und von den Rechtspflegebehörden nicht angewendet werden.
 
-7
+###### Art. 39 Tätigkeitsgrundsätze
 
-101.000
+<sup>1</sup> Die staatlichen Organe erfüllen ihre Aufgaben bürgerfreundlich, wirksam und kostengünstig.
 
-Kanton Schaffhausen
+<sup>2</sup> Sind in einer Sache mehrere Behörden gleichzeitig zuständig, koordinieren sie ihre Tätigkeit und arbeiten zusammen.
 
-Ist der Kantonsrat mit einer Initiative in Form einer allgemeinen Anregung
-einverstanden, so arbeitet er eine Vorlage im Sinne der Initiative aus.
-2
+###### Art. 40 Wählbarkeit
 
-Art. 30
+<sup>1</sup> In den Kantonsrat, den Regierungsrat und den Ständerat sind alle im Kanton stimmberechtigten Schweizerinnen und Schweizer wählbar. \*
 
-Gegenvorschlag
+<sup>1<sup>bis</sup></sup> In das Obergericht und das Kantonsgericht sind alle mündigen Schweizerinnen und Schweizer wählbar. Sie müssen ab Amtsantritt im Kanton Schaffhausen Wohnsitz haben. \*
 
-Der Kantonsrat kann sowohl einem ausgearbeiteten Entwurf als auch einer
-Vorlage, die er aufgrund einer allgemeinen Anregung ausgearbeitet hat,
-einen Gegenvorschlag gegenüberstellen.
-1
+<sup>2</sup> Das Gesetz regelt die Wählbarkeit der übrigen Behördenmitglieder sowie des Personals der kantonalen Verwaltung und der Rechtspflegebehörden. Es kann für Rechtspflegebehörden zusätzliche Anforderungen stellen.
 
-Die Abstimmungen über die Volksinitiative und den Gegenvorschlag finden
-gleichzeitig statt.
-2
+###### Art. 41 Amtsdauer
 
-Die Stimmberechtigten können beiden Vorlagen zustimmen und darüber
-befinden, welcher sie den Vorzug geben, wenn beide angenommen werden.
-3
+<sup>1</sup> Die Mitglieder des Kantonsrates, des Regierungsrates, der Rechtspflegebehörden und der Gemeindebehörden werden auf die Dauer von vier Jahren gewählt. Sie üben ihre Funktion bis zum Amtsantritt der neuen Organe weiter aus.
 
-3.4 Volksmotion
-Art. 31
+###### Art. 42 Unvereinbare Ämter
 
-Volksmotion
+<sup>1</sup> Niemand darf gleichzeitig angehören:
 
-100 Stimmberechtigte haben das Recht, dem Kantonsrat eine schriftlich
-begründete Volksmotion einzureichen.
-1
+- a) dem Kantonsrat, dem Regierungsrat und einer kantonalen Rechtspflegebehörde
+- b) dem Regierungsrat, dem Nationalrat und dem Ständerat
+- c) dem Regierungsrat und einer Gemeindebehörde
 
-Der Kantonsrat behandelt diese sinngemäss wie eine Motion eines seiner
-Mitglieder.
-2
+<sup>2</sup> Angehörige der kantonalen Verwaltung können nicht Mitglied einer Rechtspflegebehörde sein. Angehörige der kantonalen Verwaltung, die dem Regierungsrat oder einem seiner Mitglieder direkt unterstellt sind, können auch nicht im Kantonsrat Einsitz nehmen.
 
-3.5 Volksabstimmungen
-Art. 32
-1
+<sup>3</sup> Das Gesetz kann für einzelne Behörden weitere Unvereinbarkeiten festlegen.
 
-Die Stimmberechtigten entscheiden obligatorisch über:
+###### Art. 43 Persönliche Unvereinbarkeit
 
-a)
-b)
-c)
-d)
-e)
+<sup>1</sup> Der gleichen Behörde dürfen mit Ausnahme des Kantonsrates, der Gemeindeparlamente und des Verfassungsrates nicht gleichzeitig angehören: Ehepaare, Paare in eingetragener Partnerschaft, Konkubinatspaare, Eltern und Kinder, Geschwister. \*
 
-8
+###### Art. 44 Verpflichtung auf Verfassung und Gesetz
 
-Obligatorische Volksabstimmung
+<sup>1</sup> Behördenmitglieder werden vor Amtsantritt auf Verfassung und Gesetz verpflichtet.
 
-Verfassungsänderungen
-internationale und interkantonale Verträge, die unmittelbar anwendbar sind und nicht mit der Verfassung übereinstimmen
-Gesetze, die nicht der fakultativen Volksabstimmung unterstellt sind
-Volksinitiativen
-Beschlüsse des Kantonsrates über neue einmalige Ausgaben von
-mehr als Fr. 3'000'000.00 und über neue jährlich wiederkehrende
-Ausgaben von mehr als Fr. 500'000.00
+###### Art. 45 Ausstand
 
-Kanton Schaffhausen
-f)
+<sup>1</sup> Behördenmitglieder sowie Angehörige der Verwaltung und der Rechtspflegebehörden treten bei Geschäften, die sie unmittelbar betreffen, während der ganzen Dauer des Verfahrens in den Ausstand.
 
-g)
-h)
-i)
+<sup>2</sup> In Rekurs- und Beschwerdeverfahren vor Verwaltungsbehörden dürfen die Vorinstanzen nicht mit der Verfahrensleitung betraut werden.
 
-101.000
+<sup>3</sup> Das Gesetz kann weitere Ausstandsgründe vorsehen.
 
-die Stellungnahme des Kantons Schaffhausen zuhanden des Bundes
-bezüglich des Baus von Kernkraftwerken, Aufbereitungsanlagen für
-Kernbrennstoffe oder Lagerstätten für radioaktive Rückstände auf
-dem Gebiet des Kantons Schaffhausen und der angrenzenden
-Kantone
-die Stellungnahme des Kantons Schaffhausen zuhanden des Bundes
-über die Aufnahme von neuen Nationalstrassen ins Nationalstrassennetz
-weitere Beschlüsse des Kantonsrates, wenn das Gesetz es vorschreibt
-Beschlüsse, welche der Kantonsrat von sich aus zur Abstimmung
-bringen will
+###### Art. 46 Dienstverhältnis
 
-Art. 33
+<sup>1</sup> Das Gesetz regelt das Dienstverhältnis der Behördenmitglieder und der Arbeitnehmerinnen und Arbeitnehmer des Kantons.
 
-Fakultative Volksabstimmung
+<sup>2</sup> Mitglieder des Regierungsrates und der vom Kantonsrat gewählten Behörden können bei offenkundiger Amtsunfähigkeit von zwei Dritteln der anwesenden Mitglieder des Kantonsrates ihres Amtes enthoben werden.
 
-Die Stimmberechtigten können verlangen, dass der Volksabstimmung unterstellt werden:
-1
+###### Art. 47 Öffentlichkeit, Information
 
-a)
-b)
-c)
-d)
-e)
-f)
+<sup>1</sup> Rechtsetzungsakte sind zu veröffentlichen und in eine Rechtssammlung aufzunehmen.
 
-Gesetze, denen mindestens 4/5 der anwesenden Mitglieder des
-Kantonsrates zugestimmt haben
-unmittelbar anwendbare internationale und interkantonale Verträge
-mit gesetzgebendem Charakter
-der Voranschlag bei einer Änderung des Steuerfusses
-Beschlüsse des Kantonsrates über neue einmalige Ausgaben von
-mehr als Fr. 1'000'000.00 und über neue jährlich wiederkehrende
-Ausgaben von mehr als Fr. 100'000.00
-Grundsatzbeschlüsse des Kantonsrates
-weitere Beschlüsse des Kantonsrates, wenn das Gesetz es vorschreibt
+<sup>2</sup> Die Verhandlungen des Kantonsrates und der Gerichte sind öffentlich. Ausnahmen bestimmt das Gesetz.
 
-Das Referendum ist zustande gekommen, wenn innert 90 Tagen seit der
-Veröffentlichung des Beschlusses 1'000 Stimmberechtigte die Volksabstimmung verlangen. Für Abs. 1 lit. c gilt eine Frist von 30 Tagen.
-2
+<sup>3</sup> Die Behörden informieren die Öffentlichkeit über ihre Tätigkeit und gewähren auf Gesuch hin Einsicht in amtliche Akten, soweit keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
 
-Art. 34
+<sup>4</sup> Die Behörden stellen die Information künftiger Generationen sicher, indem sie ihre Tätigkeit angemessen dokumentieren und ihre Akten archivieren.
 
-Dringlichkeitsrecht
+###### Art. 48 Verantwortlichkeit
 
-Gesetze, deren In-Kraft-Treten keinen Aufschub erträgt, können sofort in
-Kraft gesetzt werden, wenn zwei Drittel der anwesenden Mitglieder des
-Kantonsrates zustimmen.
-1
+<sup>1</sup> Der Kanton, die Gemeinden und die öffentlich-rechtlichen Organisationen haften für Schäden, die ihre Organe in Ausübung amtlicher Tätigkeit widerrechtlich verursachen.
 
-9
+<sup>2</sup> Sie haften im Rahmen des Gesetzes auch für Schäden, die ihre Organe rechtmässig verursacht haben.
 
-101.000
+<sup>3</sup> Das Gesetz regelt die Haftung der Behördenmitglieder sowie der Arbeitnehmerinnen und Arbeitnehmer gegenüber dem Kanton und den anderen Trägern öffentlicher Aufgaben.
 
-Kanton Schaffhausen
+## 4.2 Aufgabenübertragung
 
-Ist eine Volksabstimmung erforderlich oder wird eine solche verlangt, so
-tritt ein solches Gesetz ein Jahr nach Annahme durch den Kantonsrat wieder ausser Kraft, wenn es nicht innerhalb dieser Frist vom Volk angenommen wird.
-2
+###### Art. 49 Aufgabenübertragung zwischen Behörden
 
-Art. 35
+<sup>1</sup> Rechtsetzungs- und Ausgabenbefugnisse des Volkes können dem Kantonsrat oder dem Regierungsrat übertragen werden, sofern sich die Übertragung auf ein bestimmtes Gebiet beschränkt und das Gesetz ihren Rahmen festlegt. Die direkte Übertragung von Befugnissen an andere Behörden ist ausgeschlossen.
 
-Teil- und Variantenabstimmung
+<sup>2</sup> Unter den gleichen Voraussetzungen können Befugnisse des Kantonsrats an den Regierungsrat übertragen werden.
 
-Der Kantonsrat kann beschliessen, dass anstelle oder neben einer Gesamtvorlage einzelne Teile oder Varianten der Volksabstimmung unterbreitet
-werden.
-1
+<sup>3</sup> Der Kantonsrat kann die verfassungsmässigen Ausgabenbefugnisse der Behörden der Veränderung des Geldwertes anpassen.
 
-Wird bei einer der fakultativen Abstimmung unterstehenden Vorlage das
-Referendum nicht ergriffen, so fallen die Varianten dahin.
-2
+<sup>4</sup> Rechtsprechungsbefugnisse können durch das Gesetz einer Verwaltungsbehörde übertragen werden.
 
-3.6 Mitwirkungsrechte
-Art. 36
+###### Art. 50 Vorbehalt des Gesetzes
 
-Vernehmlassungen
+<sup>1</sup> Alle wichtigen Rechtssätze sind in der Form des Gesetzes zu erlassen. Dazu gehören Bestimmungen, für welche die Verfassung das Gesetz ausdrücklich vorsieht, sowie die grundlegenden Bestimmungen über:
 
-Jede Person hat das Recht, im Rahmen von Vernehmlassungen zu kantonalen Verfassungs- und Gesetzesentwürfen sowie zu weiteren kantonalen
-Vorhaben von allgemeiner Tragweite Stellung zu nehmen.
-1
+- a) die Volksrechte
+- b) Einschränkungen verfassungsmässiger Rechte
+- c) die Rechte und Pflichten von Personen
+- d) den Gegenstand und die Bemessung von Abgaben sowie den Kreis der Abgabenpflichtigen
+- e) die Aufgaben und die Leistungen des Kantons
+- f) die Organisation und das Verfahren der Behörden
 
-Art. 37
+###### Art. 51 Beizug Privater
 
-Politische Parteien
+<sup>1</sup> Das Gesetz kann anstelle von staatlichen Regelungen private Vereinbarungen ermöglichen. Es bestimmt die notwendigen Zielvorgaben.
 
-Die politischen Parteien wirken bei der Meinungs- und Willensbildung der
-Stimmberechtigten mit.
-1
+<sup>2</sup> Kontroll- und Überwachungsmassnahmen können Privaten übertragen werden. Die Übertragung von Verfügungsbefugnissen und weiteren Vollzugsaufgaben bedarf einer Grundlage im Gesetz.
 
-Art. 37a *
-Natürliche und juristische Personen, wie alle Parteien und sonstigen politischen Gruppierungen, Kampagnenkomitees, Lobbyorganisationen und
-sonstige Organisationen, die sich an Abstimmungskämpfen sowie an
-Wahlen beteiligen, die in die Kompetenz von Kanton und Gemeinden fallen,
-müssen ihre Finanzen offenlegen. Unter die Offenlegungspflichten fallen insbesondere:
-1
+<sup>3</sup> Bei der Erfüllung öffentlicher Aufgaben durch Private gelten die Vorschriften über Aufsicht und Rechtsschutz sinngemäss. Für Schäden haftet die beauftragende Körperschaft oder Anstalt subsidiär.
 
-a)
-b)
+## 4.3 Kantonsrat
 
-10
+###### Art. 52 Stellung, Zusammensetzung
 
-Das Globalbudget für den betreffenden Wahl- oder Abstimmungskampf
-Die Namen der juristischen Personen, die zur Finanzierung beigetragen haben, mit Angabe des jeweiligen Betrags
+<sup>1</sup> Der aus 60 Mitgliedern bestehende Kantonsrat übt unter Vorbehalt der Volksrechte die oberste Gewalt aus. \*
 
-Kanton Schaffhausen
-c)
+<sup>2</sup> Er ist die gesetzgebende Behörde und übt die Oberaufsicht über die staatlichen Organe des Kantons aus.
 
-101.000
+<sup>3</sup> Durch Verfassung und Gesetz können ihm wichtige Verwaltungsentscheide übertragen werden.
 
-Die Namen der natürlichen Personen, die zur Finanzierung beigetragen haben, mit Angabe des jeweiligen Betrags. Ausgenommen sind
-Spenderinnen und Spender, deren Zuwendung insgesamt
-Fr. 3'000.00 pro Kalenderjahr nicht übersteigt
+###### Art. 53 Rechtsetzung
 
-Alle Kandidierenden für alle öffentlichen Ämter auf kantonaler und für Exekutiven und Legislativen auf kommunaler Ebene legen ihre Interessenbindungen bei der Anmeldung ihrer Kandidatur offen.
-2
+<sup>1</sup> Der Kantonsrat erlässt unter Vorbehalt der Rechte des Volkes die kantonalen Gesetze.
 
-Zu Beginn eines Kalenderjahres legen alle gewählten Mandatsträgerinnen
-und Mandatsträger in öffentlichen Ämtern gemäss Abs. 2 ihre Interessenbindungen offen.
-3
+<sup>2</sup> Für ausführende Bestimmungen kann er Dekrete erlassen, soweit die Verfassung oder das Gesetz ihn ausdrücklich dazu ermächtigt. Dekrete unterliegen nicht der Volksabstimmung.
 
-Die kantonale Verwaltung oder eine unabhängige Stelle überprüfen die
-Richtigkeit der Angaben gemäss Abs. 1, 2 und 3 und erstellen ein öffentliches Register, einsehbar auf der Internetseite/Homepage des Kantons
-Schaffhausen.
-4
+<sup>3</sup> Er bereitet die Vorlagen zuhanden der Volksabstimmung vor.
 
-Widerhandlungen von Kandidierenden und gewählten Mandatsträgerinnen
-und Mandatsträgern sowie von natürlichen und juristischen Personen, von
-Parteien, politischen Gruppierungen, Abstimmungskomitees, Lobbyorganisationen und sonstigen Organisationen gegen die Verpflichtungen von
-Abs. 1–3 dieses Verfassungsartikels werden mit Busse sanktioniert.
-5
+<sup>4</sup> Er genehmigt oder kündigt internationale und interkantonale Verträge, soweit sie nicht in die alleinige Kompetenz des Regierungsrates fallen.
 
-Das Gesetz regelt die Einzelheiten. Es trägt namentlich dem Schutz von
-Berufsgeheimnissen Rechnung.
-6
+###### Art. 54 Planung
 
-4 Behörden
-4.1 Grundsätze
-Art. 38
+<sup>1</sup> Der Kantonsrat behandelt das Regierungsprogramm, den Finanzplan, den Richtplan über die raumwirksamen Tätigkeiten sowie weitere grundlegende Pläne.
 
-Gesetzmässigkeitsgrundsatz
+<sup>2</sup> Sofern dem Kantonsrat durch das Gesetz kein Änderungs- oder Genehmigungsrecht zukommt, kann er zu Planungen in einer eigenen Erklärung Stellung nehmen.
 
-Wer öffentliche Aufgaben wahrnimmt, ist an die Verfassung, das übergeordnete Recht und die gestützt darauf erlassenen Vorschriften gebunden.
-1
+###### Art. 55 Aufsicht, Wirksamkeitsprüfung
 
-Kantonale Erlasse, die übergeordnetem Recht widersprechen, dürfen vom
-Kantonsrat, vom Regierungsrat und von den Rechtspflegebehörden nicht
-angewendet werden.
-2
+<sup>1</sup> Der Kantonsrat übt die Oberaufsicht über den Regierungsrat, die Verwaltung und die anderen Träger öffentlicher Aufgaben sowie über die Gerichtsbehörden aus. Das Gesetz bestimmt die zur Ausübung der Oberaufsicht notwendigen Auskunftsrechte und Untersuchungsbefugnisse.
 
-11
+<sup>2</sup> Der Kantonsrat prüft und genehmigt die Rechenschaftsberichte des Regierungsrates, des Obergerichts sowie der Rechtspflegekommission für die Justizverwaltung. \*
 
-101.000
-Art. 39
+<sup>3</sup> Er kann für eine unabhängige Überprüfung der Wirksamkeit kantonaler Massnahmen sorgen.
 
-Kanton Schaffhausen
-Tätigkeitsgrundsätze
+###### Art. 56 Finanzbefugnisse
 
-Die staatlichen Organe erfüllen ihre Aufgaben bürgerfreundlich, wirksam
-und kostengünstig.
-1
+<sup>1</sup> Der Kantonsrat beschliesst über:
 
-Sind in einer Sache mehrere Behörden gleichzeitig zuständig, koordinieren
-sie ihre Tätigkeit und arbeiten zusammen.
-2
+- a) den Voranschlag
+- b) die Genehmigung der Kantonsrechnung
+- c) die Festsetzung kantonaler Steuern und Abgaben im Rahmen der gesetzlichen Vorschriften
+- d) Ausgaben, soweit sie nicht in die Kompetenz des Regierungsrates fallen, unter Vorbehalt von Art. 32 und 33
 
-Art. 40
+###### Art. 57 Weitere Befugnisse und Aufgaben
 
-Wählbarkeit
+<sup>1</sup> Der Kantonsrat:
 
-In den Kantonsrat, den Regierungsrat und den Ständerat sind alle im
-Kanton stimmberechtigten Schweizerinnen und Schweizer wählbar. *
-1
+- a) beschliesst über die Gegenstände, die der Volksabstimmung unterliegen, ausser dem Begehren auf Abberufung des Kantonsrates
+- b) entscheidet über die Ergreifung des fakultativen Referendums zusammen mit anderen Kantonen und über die Einreichung einer Standesinitiative auf Bundesebene
+- c) nimmt die ihm durch Verfassung und Gesetz übertragenen Wahlen vor
+- d) beschliesst über Amnestie und Begnadigung
+- e) erteilt das Kantonsbürgerrecht, soweit dies nicht durch das Gesetz einer anderen Stelle übertragen wird
+- f) behandelt die an ihn gerichteten Petitionen und Beschwerden
+- g) entscheidet über Verleihung, Änderung, Erneuerung und Übertragung wichtiger Konzessionen
 
-In das Obergericht und das Kantonsgericht sind alle mündigen Schweizerinnen und Schweizer wählbar. Sie müssen ab Amtsantritt im Kanton Schaffhausen Wohnsitz haben. *
-1bis
+<sup>2</sup> Durch Gesetz können ihm weitere Aufgaben übertragen werden.
 
-Das Gesetz regelt die Wählbarkeit der übrigen Behördenmitglieder sowie
-des Personals der kantonalen Verwaltung und der Rechtspflegebehörden.
-Es kann für Rechtspflegebehörden zusätzliche Anforderungen stellen.
-2
+###### Art. 58 Aufträge an den Regierungsrat, Grundsatzbeschlüsse
 
-Art. 41
+<sup>1</sup> Der Kantonsrat kann dem Regierungsrat Aufträge erteilen. Soweit der Regierungsrat abschliessend zu entscheiden hat, kommt einem Auftrag der Charakter einer Richtlinie zu.
 
-Amtsdauer
+<sup>2</sup> Der Kantonsrat kann im Bereich seiner Zuständigkeiten Grundsatzbeschlüsse fassen.
 
-Die Mitglieder des Kantonsrates, des Regierungsrates, der Rechtspflegebehörden und der Gemeindebehörden werden auf die Dauer von vier Jahren
-gewählt. Sie üben ihre Funktion bis zum Amtsantritt der neuen Organe weiter aus.
-1
+###### Art. 59 Stellung der Ratsmitglieder
 
-Art. 42
-1
+<sup>1</sup> Die Mitglieder des Kantonsrates beraten und stimmen ohne Instruktion.
 
-Unvereinbare Ämter
+<sup>2</sup> Sie sind in ihren parlamentarischen Äusserungen frei und können dafür nur in den gesetzlich vorgesehenen Fällen zur Verantwortung gezogen werden. Der Aufhebung der parlamentarischen Immunität müssen zwei Drittel der anwesenden Ratsmitglieder zustimmen.
 
-Niemand darf gleichzeitig angehören:
+<sup>3</sup> Sie sind zu den gesetzlich vorgesehenen parlamentarischen Vorstössen berechtigt.
 
-a)
-b)
-c)
+<sup>4</sup> Sie verfügen gegenüber der Verwaltung und den Gerichten über die im Gesetz bezeichneten besonderen Auskunfts- und Einsichtsrechte.
 
-dem Kantonsrat, dem Regierungsrat und einer kantonalen Rechtspflegebehörde
-dem Regierungsrat, dem Nationalrat und dem Ständerat
-dem Regierungsrat und einer Gemeindebehörde
+<sup>5</sup> Sie können Fraktionen bilden. An diese können Beiträge ausgerichtet werden.
 
-Angehörige der kantonalen Verwaltung können nicht Mitglied einer Rechtspflegebehörde sein. Angehörige der kantonalen Verwaltung, die dem Regierungsrat oder einem seiner Mitglieder direkt unterstellt sind, können auch
-nicht im Kantonsrat Einsitz nehmen.
-2
+## 4.4 Regierungsrat
 
-Das Gesetz kann für einzelne Behörden weitere Unvereinbarkeiten festlegen.
-3
+###### Art. 60 Stellung, Zusammensetzung
 
-12
+<sup>1</sup> Der aus fünf Mitgliedern bestehende Regierungsrat ist unter Vorbehalt der Befugnisse des Kantonsrates die oberste leitende und vollziehende Behörde des Kantons.
 
-Kanton Schaffhausen
-Art. 43
+<sup>2</sup> Der Regierungsrat fasst seine Beschlüsse als Kollegialbehörde.
 
-101.000
+###### Art. 61 Unvereinbarkeit
 
-Persönliche Unvereinbarkeit
+<sup>1</sup> Die Mitglieder des Regierungsrates dürfen keine bezahlte private Tätigkeit ausüben. In Erwerbsunternehmen können sie nur in Vertretung des Kantons tätig sein.
 
-Der gleichen Behörde dürfen mit Ausnahme des Kantonsrates, der
-Gemeindeparlamente und des Verfassungsrates nicht gleichzeitig angehören: Ehepaare, Paare in eingetragener Partnerschaft, Konkubinatspaare, Eltern und Kinder, Geschwister. *
-1
+###### Art. 62 Stellung im Kantonsrat
 
-Art. 44
+<sup>1</sup> Der Regierungsrat hat das Recht, dem Kantonsrat Anträge zu stellen.
 
-Verpflichtung auf Verfassung und Gesetz
+<sup>2</sup> Seine Mitglieder nehmen in der Regel an den Sitzungen des Kantonsrates mit beratender Stimme teil. Dabei geniessen sie parlamentarische Immunität.
 
-Behördenmitglieder werden vor Amtsantritt auf Verfassung und Gesetz verpflichtet.
-1
+###### Art. 63 Planung, Koordination
 
-Art. 45
+<sup>1</sup> Der Regierungsrat bestimmt unter Vorbehalt der Zuständigkeit des Kantonsrates die Ziele staatlichen Handelns.
 
-Ausstand
+<sup>2</sup> Er erstellt zu Beginn jeder Amtsperiode ein Regierungsprogramm und einen Finanzplan. Am Ende der Amtsperiode legt er Rechenschaft ab.
 
-Behördenmitglieder sowie Angehörige der Verwaltung und der Rechtspflegebehörden treten bei Geschäften, die sie unmittelbar betreffen, während
-der ganzen Dauer des Verfahrens in den Ausstand.
-1
+<sup>3</sup> Er plant und koordiniert die Tätigkeiten des Kantons.
 
-In Rekurs- und Beschwerdeverfahren vor Verwaltungsbehörden dürfen die
-Vorinstanzen nicht mit der Verfahrensleitung betraut werden.
-2
+###### Art. 64 Leitung der Verwaltung
 
-3
+<sup>1</sup> Der Regierungsrat bestimmt im Rahmen von Verfassung und Gesetz die zweckmässige Organisation der kantonalen Verwaltung.
 
-Das Gesetz kann weitere Ausstandsgründe vorsehen.
+<sup>2</sup> Jedes Mitglied des Regierungsrates leitet ein Departement.
 
-Art. 46
+<sup>3</sup> Der Regierungsrat legt dem Kantonsrat Rechenschaft über die Verwaltungstätigkeit ab.
 
-Dienstverhältnis
+###### Art. 65 Rechtsetzung
 
-Das Gesetz regelt das Dienstverhältnis der Behördenmitglieder und der
-Arbeitnehmerinnen und Arbeitnehmer des Kantons.
-1
+<sup>1</sup> Der Regierungsrat leitet in der Regel das Vorverfahren der Gesetzgebung. Er legt dem Kantonsrat Entwürfe zu Verfassungsänderungen, Gesetzen und Dekreten vor.
 
-Mitglieder des Regierungsrates und der vom Kantonsrat gewählten Behörden können bei offenkundiger Amtsunfähigkeit von zwei Dritteln der anwesenden Mitglieder des Kantonsrates ihres Amtes enthoben werden.
-2
+<sup>2</sup> Er erlässt die Verordnungen, zu denen ihn die Verfassung oder das Gesetz ermächtigen.
 
-Art. 47
+<sup>3</sup> Bei zeitlicher Dringlichkeit kann der Regierungsrat die Bestimmungen, die zur Einführung übergeordneten Rechts notwendig sind, durch Verordnung regeln. Dringliche Einführungsbestimmungen sind ohne Verzug durch ordentliches Recht abzulösen.
 
-Öffentlichkeit, Information
+<sup>4</sup> Der Regierungsrat schliesst unter Vorbehalt der Genehmigung des Kantonsrates und der Rechte des Volkes internationale und interkantonale Verträge ab. In die alleinige Kompetenz des Regierungsrates fallen Verträge, welche im Rahmen seiner Verordnungsbefugnisse liegen, von untergeordneter Bedeutung sind oder zu deren Abschluss ihn das Gesetz ermächtigt.
 
-Rechtsetzungsakte sind zu veröffentlichen und in eine Rechtssammlung
-aufzunehmen.
-1
+###### Art. 66 Finanzbefugnisse
 
-Die Verhandlungen des Kantonsrates und der Gerichte sind öffentlich. Ausnahmen bestimmt das Gesetz.
-2
+<sup>1</sup> Der Regierungsrat verwaltet das Kantonsvermögen.
 
-Die Behörden informieren die Öffentlichkeit über ihre Tätigkeit und gewähren auf Gesuch hin Einsicht in amtliche Akten, soweit keine überwiegenden
-öffentlichen oder privaten Interessen entgegenstehen.
-3
+<sup>2</sup> Er verabschiedet Voranschlag und Kantonsrechnung zuhanden des Kantonsrates.
 
-13
+<sup>3</sup> Er beschliesst über:
 
-101.000
+- a) neue einmalige Ausgaben bis Fr. 100'000.00 und neue jährlich wiederkehrende Ausgaben bis Fr. 20'000.00
+- b) Verfügungsgeschäfte über Liegenschaften des Finanzvermögens bis Fr. 1'000'000.00
 
-Kanton Schaffhausen
+<sup>4</sup> Er nimmt die erforderlichen Darlehen und Anleihen auf.
 
-Die Behörden stellen die Information künftiger Generationen sicher, indem
-sie ihre Tätigkeit angemessen dokumentieren und ihre Akten archivieren.
-4
+###### Art. 67 Weitere Befugnisse und Aufgaben
 
-Art. 48
+<sup>1</sup> Der Regierungsrat:
 
-Verantwortlichkeit
+- a) vertritt den Kanton nach aussen und innen
+- b) trägt die Verantwortung für die Wahrung der öffentlichen Ordnung und Sicherheit
+- c) bereitet die Geschäfte des Kantonsrates vor, soweit dieser sie nicht allein bearbeiten will
+- d) veröffentlicht die kantonalen Erlasse
+- e) sorgt für den Vollzug der Erlasse von Bund und Kanton, der Beschlüsse des Kantonsrates und der rechtskräftigen Urteile
+- f) übt nach Gesetz die Aufsicht über die Gemeinden aus
+- g) verabschiedet Vernehmlassungen an Bundesbehörden
+- h) entscheidet über Verwaltungsstreitigkeiten, soweit Verfassung und Gesetz dies vorsehen
+- i) erfüllt alle weiteren Aufgaben, die ihm durch Verfassung und Gesetz übertragen werden
 
-Der Kanton, die Gemeinden und die öffentlich-rechtlichen Organisationen
-haften für Schäden, die ihre Organe in Ausübung amtlicher Tätigkeit widerrechtlich verursachen.
-1
+###### Art. 68 Ausserordentliche Lagen
 
-Sie haften im Rahmen des Gesetzes auch für Schäden, die ihre Organe
-rechtmässig verursacht haben.
-2
+<sup>1</sup> Der Regierungsrat kann ohne gesetzliche Grundlage Massnahmen ergreifen, um eingetretenen oder unmittelbar drohenden schwerwiegenden Störungen der öffentlichen Ordnung und Sicherheit sowie sozialen Notständen zu begegnen.
 
-Das Gesetz regelt die Haftung der Behördenmitglieder sowie der Arbeitnehmerinnen und Arbeitnehmer gegenüber dem Kanton und den anderen
-Trägern öffentlicher Aufgaben.
-3
+<sup>2</sup> Notverordnungen hat er sofort dem Kantonsrat zur Genehmigung vorzulegen; sie fallen spätestens ein Jahr nach ihrem In-Kraft-Treten dahin.
 
-4.2 Aufgabenübertragung
-Art. 49
+## 4.5 Kantonale Verwaltung
 
-Aufgabenübertragung zwischen Behörden
+###### Art. 69 Aufbau, Organisation
 
-Rechtsetzungs- und Ausgabenbefugnisse des Volkes können dem
-Kantonsrat oder dem Regierungsrat übertragen werden, sofern sich die
-Übertragung auf ein bestimmtes Gebiet beschränkt und das Gesetz ihren
-Rahmen festlegt. Die direkte Übertragung von Befugnissen an andere Behörden ist ausgeschlossen.
-1
+<sup>1</sup> Die kantonale Verwaltung ist in Departemente gegliedert.
 
-Unter den gleichen Voraussetzungen können Befugnisse des Kantonsrats
-an den Regierungsrat übertragen werden.
-2
+<sup>2</sup> Die Staatskanzlei ist die Stabs- und Koordinationsstelle des Regierungsrates; sie stellt die Verbindung zum Kantonsrat sicher.
 
-Der Kantonsrat kann die verfassungsmässigen Ausgabenbefugnisse der
-Behörden der Veränderung des Geldwertes anpassen.
-3
+<sup>3</sup> Das Gesetz kann vorsehen, dass bestimmte Aufgaben der kantonalen Verwaltung auf regionaler Ebene oder durch besondere Kommissionen oder selbständige Organisationen erfüllt werden.
 
-Rechtsprechungsbefugnisse können durch das Gesetz einer Verwaltungsbehörde übertragen werden.
-4
+###### Art. 70 Übertragung von Entscheidungsbefugnissen
 
-Art. 50
+<sup>1</sup> Der Regierungsrat kann seine Entscheidungsbefugnisse auf andere Organe übertragen, wenn ihn das Gesetz dazu ermächtigt. Befugnisse der Departemente darf er ohne Ermächtigung im Gesetz durch Verordnung an nachgeordnete Dienststellen übertragen.
 
-Vorbehalt des Gesetzes
+<sup>2</sup> Das Weisungsrecht des Regierungsrates gegenüber allen Verwaltungsorganen bleibt vorbehalten; ausgenommen sind insbesondere Rechtsprechungstätigkeiten von Verwaltungsbehörden sowie die Strafverfolgung durch die Staatsanwaltschaft. \*
 
-Alle wichtigen Rechtssätze sind in der Form des Gesetzes zu erlassen. Dazu gehören Bestimmungen, für welche die Verfassung das Gesetz ausdrücklich vorsieht, sowie die grundlegenden Bestimmungen über:
-1
+## 4.6 Rechtspflegebehörden
 
-a)
-b)
-c)
-14
+###### Art. 71 Aufgabe, Stellung
 
-die Volksrechte
-Einschränkungen verfassungsmässiger Rechte
-die Rechte und Pflichten von Personen
+<sup>1</sup> Aufgabe der Gerichte und der ihnen aufsichtsrechtlich unterstellten weiteren Rechtspflegebehörden ist die unabhängige Rechtsanwendung im Bereich des Privatrechts, des Strafrechts und des übrigen öffentlichen Rechts.
 
-Kanton Schaffhausen
-d)
-e)
-f)
+<sup>2</sup> Die Rechtspflegebehörden sind von den anderen Behörden und den Streitparteien unabhängig und nur Recht und Gesetz unterworfen.
 
-101.000
+<sup>3</sup> Das Obergericht vertritt die Rechtspflegebehörden im Verkehr mit dem Kantonsrat und dem Regierungsrat.
 
-den Gegenstand und die Bemessung von Abgaben sowie den Kreis
-der Abgabenpflichtigen
-die Aufgaben und die Leistungen des Kantons
-die Organisation und das Verfahren der Behörden
+###### Art. 72 Gerichtsorganisation, Verfahrensrecht
 
-Art. 51
+<sup>1</sup> Die Rechtspflegebehörden und ihre Verfahren sind durch Gesetz übersichtlich und einfach einzurichten.
 
-Beizug Privater
+<sup>2</sup> Das Gesetz kann für einzelne Gebiete besondere Rechtspflegeinstanzen und den Einsatz von Fachrichterinnen und Fachrichtern vorsehen. \*
 
-Das Gesetz kann anstelle von staatlichen Regelungen private Vereinbarungen ermöglichen. Es bestimmt die notwendigen Zielvorgaben.
-1
+<sup>3</sup> … \*
 
-Kontroll- und Überwachungsmassnahmen können Privaten übertragen
-werden. Die Übertragung von Verfügungsbefugnissen und weiteren
-Vollzugsaufgaben bedarf einer Grundlage im Gesetz.
-2
+###### Art. 73 Wahlen
 
-Bei der Erfüllung öffentlicher Aufgaben durch Private gelten die Vorschriften über Aufsicht und Rechtsschutz sinngemäss. Für Schäden haftet die beauftragende Körperschaft oder Anstalt subsidiär.
-3
+<sup>1</sup> Der Kantonsrat wählt die Mitglieder und Ersatzmitglieder der Gerichte sowie der weiteren Rechtspflegebehörden, soweit Verfassung und Gesetz dies vorsehen.
 
-4.3 Kantonsrat
-Art. 52
+<sup>2</sup> Die übrigen Mitglieder der Rechtspflegebehörden und ihre Mitarbeiterinnen und Mitarbeiter werden durch das Obergericht beziehungsweise das Kantonsgericht gewählt. Das Obergericht kann die Anstellung der Mitarbeiterinnen und Mitarbeiter delegieren. \*
 
-Stellung, Zusammensetzung
+###### Art. 74 Rechtsbeistand, Rechtsauskunft
 
-Der aus 60 Mitgliedern bestehende Kantonsrat übt unter Vorbehalt der
-Volksrechte die oberste Gewalt aus. *
-1
+<sup>1</sup> Die freie Verbeiständung und Vertretung vor allen Rechtspflegeinstanzen des Kantons ist gewährleistet.
 
-Er ist die gesetzgebende Behörde und übt die Oberaufsicht über die staatlichen Organe des Kantons aus.
-2
+<sup>2</sup> Der Kanton kann unentgeltlich tätige private Rechtsauskunftsstellen unterstützen.
 
-Durch Verfassung und Gesetz können ihm wichtige Verwaltungsentscheide
-übertragen werden.
-3
+###### Art. 75
 
-Art. 53
+###### Art. 76 Strafverfolgungsbehörden
 
-Rechtsetzung
+<sup>1</sup> … \*
 
-Der Kantonsrat erlässt unter Vorbehalt der Rechte des Volkes die kantonalen Gesetze.
-1
+<sup>2</sup> Unter dem Vorbehalt des Weiterzugs an ein Gericht kann das Gesetz die Ahndung von Übertretungen mit Busse auch Verwaltungsbehörden von Kanton und Gemeinden zuweisen. \*
 
-Für ausführende Bestimmungen kann er Dekrete erlassen, soweit die Verfassung oder das Gesetz ihn ausdrücklich dazu ermächtigt. Dekrete unterliegen nicht der Volksabstimmung.
-2
+<sup>3</sup> Strafverfolgungsbehörden mit vorwiegend nichtrichterlicher Funktion können der Aufsicht des Regierungsrates unterstellt werden.
 
-3
+###### Art. 77 Kantonsgericht
 
-Er bereitet die Vorlagen zuhanden der Volksabstimmung vor.
+<sup>1</sup> Das Kantonsgericht beurteilt die ihm durch das Gesetz zur erstinstanzlichen oder endgültigen Behandlung zugewiesenen Zivil- und Strafsachen.
 
-Er genehmigt oder kündigt internationale und interkantonale Verträge, soweit sie nicht in die alleinige Kompetenz des Regierungsrates fallen.
-4
+<sup>2</sup> … \*
 
-15
+###### Art. 78 Obergericht
 
-101.000
-Art. 54
+<sup>1</sup> Das Obergericht beurteilt die ihm durch Gesetz zur erstinstanzlichen Behandlung zugewiesenen Streitfälle und die Rechtsmittel auf dem Gebiet des Zivil- und Strafrechts.
 
-Kanton Schaffhausen
-Planung
+<sup>2</sup> Es entscheidet staats- und verwaltungsrechtliche Streitigkeiten nach Massgabe von Verfassung und Gesetzgebung sowie Zuständigkeitskonflikte zwischen Verwaltungs- und Rechtspflegebehörden.
 
-Der Kantonsrat behandelt das Regierungsprogramm, den Finanzplan, den
-Richtplan über die raumwirksamen Tätigkeiten sowie weitere grundlegende
-Pläne.
-1
+<sup>3</sup> Es ist Aufsichtsbehörde über alle Gerichte des Kantons und die weiteren Rechtspflegebehörden, welche das Gesetz seiner Aufsicht unterstellt. \*
 
-Sofern dem Kantonsrat durch das Gesetz kein Änderungs- oder Genehmigungsrecht zukommt, kann er zu Planungen in einer eigenen Erklärung Stellung nehmen.
-2
+<sup>4</sup> Soweit gesetzliche Vorschriften fehlen oder eine gesetzliche Ermächtigung besteht, erlässt das Obergericht die notwendigen Verordnungen zur Ausübung der richterlichen Tätigkeit. \*
 
-Art. 55
+# 5 Öffentliche Aufgaben
 
-Aufsicht, Wirksamkeitsprüfung
+## 5.1 Allgemeines
 
-Der Kantonsrat übt die Oberaufsicht über den Regierungsrat, die Verwaltung und die anderen Träger öffentlicher Aufgaben sowie über die Gerichtsbehörden aus. Das Gesetz bestimmt die zur Ausübung der Oberaufsicht notwendigen Auskunftsrechte und Untersuchungsbefugnisse.
-1
+###### Art. 79 Grundsätze
 
-Der Kantonsrat prüft und genehmigt die Rechenschaftsberichte des Regierungsrates, des Obergerichts sowie der Rechtspflegekommission für die
-Justizverwaltung. *
-2
+<sup>1</sup> Der Kanton orientiert sich bei der Erfüllung seiner Aufgaben an den Bedürfnissen und am Wohlergehen aller.
 
-Er kann für eine unabhängige Überprüfung der Wirksamkeit kantonaler
-Massnahmen sorgen.
-3
+<sup>2</sup> Der Kanton erfüllt eine Aufgabe nur:
 
-Art. 56
-1
+- a) wenn das private Angebot nicht ausreicht oder
+- b) wenn die Gemeinden sie nicht wirtschaftlich und wirksam erfüllen können oder
+- c) wenn die Wahrung eines öffentlichen Interesses dies erfordert
 
-Der Kantonsrat beschliesst über:
+<sup>3</sup> Aufgaben sind regelmässig daraufhin zu prüfen, ob sie notwendig und finanzierbar sind und ob ihre Erfüllung wirtschaftlich und wirksam ist.
 
-a)
-b)
-c)
-d)
+<sup>4</sup> Das Gesetz regelt die Aufgabenteilung und die Zusammenarbeit zwischen Kanton und Gemeinden.
 
-den Voranschlag
-die Genehmigung der Kantonsrechnung
-die Festsetzung kantonaler Steuern und Abgaben im Rahmen der gesetzlichen Vorschriften
-Ausgaben, soweit sie nicht in die Kompetenz des Regierungsrates
-fallen, unter Vorbehalt von Art. 32 und 33
+## 5.2 Öffentlicher Friede und Sicherheit
 
-Art. 57
-1
+###### Art. 80 Öffentlicher Friede und Sicherheit
 
-Weitere Befugnisse und Aufgaben
+<sup>1</sup> Kanton und Gemeinden sorgen für die öffentliche Sicherheit und schützen das Recht. Sie sichern den öffentlichen Frieden.
 
-Der Kantonsrat:
+## 5.3 Lebensraum
 
-a)
-b)
+###### Art. 81 Umwelt, Naturschutz
 
-16
+<sup>1</sup> Kanton und Gemeinden sorgen für den Schutz der Menschen und der natürlichen Umwelt vor schädlichen oder lästigen Einwirkungen. Sie sorgen für eine dauerhafte Erhaltung der natürlichen Lebensgrundlagen und der Artenvielfalt.
 
-Finanzbefugnisse
+<sup>2</sup> Die Natur soll durch staatliche und private Tätigkeiten so wenig wie möglich belastet werden.
 
-beschliesst über die Gegenstände, die der Volksabstimmung unterliegen, ausser dem Begehren auf Abberufung des Kantonsrates
-entscheidet über die Ergreifung des fakultativen Referendums zusammen mit anderen Kantonen und über die Einreichung einer Standesinitiative auf Bundesebene
+<sup>3</sup> Kanton und Gemeinden fördern die Anwendung umweltgerechter Technologien.
 
-Kanton Schaffhausen
-c)
-d)
-e)
-f)
-g)
-2
+<sup>4</sup> Die Kosten für Umweltschutzmassnahmen sind in der Regel nach dem Verursacherprinzip zu tragen.
 
-101.000
+###### Art. 82 Raumplanung
 
-nimmt die ihm durch Verfassung und Gesetz übertragenen Wahlen
-vor
-beschliesst über Amnestie und Begnadigung
-erteilt das Kantonsbürgerrecht, soweit dies nicht durch das Gesetz einer anderen Stelle übertragen wird
-behandelt die an ihn gerichteten Petitionen und Beschwerden
-entscheidet über Verleihung, Änderung, Erneuerung und Übertragung wichtiger Konzessionen
+<sup>1</sup> Kanton und Gemeinden sorgen für eine geordnete Besiedlung des Kantonsgebietes, für eine zweckmässige und haushälterische Nutzung des Bodens und für den Schutz der Landschaft.
 
-Durch Gesetz können ihm weitere Aufgaben übertragen werden.
+<sup>2</sup> Sie erlassen Bau-, Schutz- und Gestaltungsvorschriften für eine menschenfreundliche und umweltgerechte Bebauung.
 
-Art. 58
+###### Art. 83 Verkehr
 
-Aufträge an den Regierungsrat, Grundsatzbeschlüsse
+<sup>1</sup> Kanton und Gemeinden sorgen für eine sichere, zweckmässige und umweltschonende Verkehrsordnung für alle am Verkehr Teilnehmenden.
 
-Der Kantonsrat kann dem Regierungsrat Aufträge erteilen. Soweit der Regierungsrat abschliessend zu entscheiden hat, kommt einem Auftrag der
-Charakter einer Richtlinie zu.
-1
+<sup>2</sup> Sie setzen sich für eine möglichst umweltverträgliche Bewältigung des Verkehrsaufkommens ein und fördern das Umsteigen auf umweltfreundliche Verkehrsmittel.
 
-Der Kantonsrat kann im Bereich seiner Zuständigkeiten Grundsatzbeschlüsse fassen.
-2
+###### Art. 84 Wasser, Energie, Entsorgung
 
-Art. 59
-1
+<sup>1</sup> Kanton und Gemeinden stellen die Wasserversorgung sicher und treffen Massnahmen für eine ausreichende und umweltschonende Energieversorgung.
 
-Stellung der Ratsmitglieder
+<sup>2</sup> Sie fördern Massnahmen für einen sparsamen und wirtschaftlichen Wasser- und Energieverbrauch. Sie begünstigen die Nutzung erneuerbarer Energien.
 
-Die Mitglieder des Kantonsrates beraten und stimmen ohne Instruktion.
+<sup>3</sup> Sie treffen Massnahmen zur Verminderung und Wiederverwertung von Abfällen und für deren fachgerechte Entsorgung. Sie sorgen für eine umweltgerechte Reinigung der Abwässer.
 
-Sie sind in ihren parlamentarischen Äusserungen frei und können dafür nur
-in den gesetzlich vorgesehenen Fällen zur Verantwortung gezogen werden.
-Der Aufhebung der parlamentarischen Immunität müssen zwei Drittel der
-anwesenden Ratsmitglieder zustimmen.
-2
+## 5.4 Soziales
 
-Sie sind zu den gesetzlich vorgesehenen parlamentarischen Vorstössen
-berechtigt.
-3
+###### Art. 85 Grundsatz
 
-Sie verfügen gegenüber der Verwaltung und den Gerichten über die im Gesetz bezeichneten besonderen Auskunfts- und Einsichtsrechte.
-4
+<sup>1</sup> Kanton und Gemeinden sorgen zusammen mit öffentlichen und privaten Institutionen dafür, materielle und persönliche Notlagen von Menschen abzuwenden, zu lindern oder zu beheben. Sie fördern Vorsorge, Selbsthilfe und Eigeninitiative.
 
-Sie können Fraktionen bilden. An diese können Beiträge ausgerichtet werden.
-5
+<sup>2</sup> Sie unterstützen Massnahmen zur gesellschaftlichen Integration.
 
-17
+###### Art. 86 Arbeit
 
-101.000
+<sup>1</sup> Kanton und Gemeinden treffen Massnahmen, um die Arbeitslosigkeit zu bekämpfen und deren Folgen zu mildern. Sie unterstützen Massnahmen zur Wiedereingliederung von Stellensuchenden.
 
-Kanton Schaffhausen
+<sup>2</sup> Sie unterstützen jugendliche Schulabgängerinnen und Schulabgänger bei der Eingliederung in berufsbezogene Bildungsgänge oder in die Arbeitswelt.
 
-4.4 Regierungsrat
-Art. 60
+###### Art. 87 Gesundheit
 
-Stellung, Zusammensetzung
+<sup>1</sup> Kanton und Gemeinden schützen und fördern die Gesundheit der Bevölkerung.
 
-Der aus fünf Mitgliedern bestehende Regierungsrat ist unter Vorbehalt der
-Befugnisse des Kantonsrates die oberste leitende und vollziehende Behörde
-des Kantons.
-1
+<sup>2</sup> Sie unterstützen die Gesundheitsvorsorge und die Gesundheitserziehung.
 
-2
+<sup>3</sup> Sie stellen eine wirksame medizinische und pflegerische Versorgung der Bevölkerung sicher.
 
-Der Regierungsrat fasst seine Beschlüsse als Kollegialbehörde.
+<sup>4</sup> Das Gesetz regelt die Patientenrechte.
 
-Art. 61
+## 5.5 Bildung
 
-Unvereinbarkeit
+###### Art. 88 Ziele
 
-Die Mitglieder des Regierungsrates dürfen keine bezahlte private Tätigkeit
-ausüben. In Erwerbsunternehmen können sie nur in Vertretung des Kantons
-tätig sein.
-1
+<sup>1</sup> Erziehung und Bildung haben zum Ziel, die Entwicklung zu selbstverantwortlichen Persönlichkeiten, den Willen zur sozialen Gerechtigkeit und die Verantwortung für die Umwelt zu fördern.
 
-Art. 62
-1
+###### Art. 89 Auftrag
 
-Stellung im Kantonsrat
+<sup>1</sup> Kanton und Gemeinden sorgen für ein umfassendes Bildungsangebot, das allen im Kanton Wohnenden zugänglich ist, und sichern den Zugang zu weiterführenden Schulen.
 
-Der Regierungsrat hat das Recht, dem Kantonsrat Anträge zu stellen.
+<sup>2</sup> Der Kanton gewährt Ausbildungsbeiträge.
 
-Seine Mitglieder nehmen in der Regel an den Sitzungen des Kantonsrates
-mit beratender Stimme teil. Dabei geniessen sie parlamentarische Immunität.
-2
+###### Art. 90 Zusammenarbeit
 
-Art. 63
+<sup>1</sup> Der Kanton setzt sich in Zusammenarbeit mit anderen Bildungsträgern und dem angrenzenden Ausland für die Koordination der Bildungsgänge ein, mit dem Ziel, deren Durchlässigkeit zu fördern.
 
-Planung, Koordination
+<sup>2</sup> Kanton und Gemeinden arbeiten mit den Eltern bei der Erziehung und Bildung ihrer Kinder partnerschaftlich zusammen.
 
-Der Regierungsrat bestimmt unter Vorbehalt der Zuständigkeit des
-Kantonsrates die Ziele staatlichen Handelns.
-1
+<sup>3</sup> Kanton und Gemeinden können zur Ergänzung der eigenen Bildungsangebote mit privaten Bildungsträgern zusammenarbeiten.
 
-Er erstellt zu Beginn jeder Amtsperiode ein Regierungsprogramm und
-einen Finanzplan. Am Ende der Amtsperiode legt er Rechenschaft ab.
-2
+## 5.6 Kultur, Heimatschutz, Freizeit
 
-3
+###### Art. 91 Kultur, Heimatschutz
 
-Er plant und koordiniert die Tätigkeiten des Kantons.
+<sup>1</sup> Kanton und Gemeinden:
 
-Art. 64
+- a) fördern das aktuelle kulturelle Schaffen und die Pflege des Brauchtums
+- b) erhalten und pflegen Kulturgüter, Denkmäler und schützenswerte Ortsbilder
+- c) erleichtern den Zugang zum kulturellen Leben
+- d) fördern die kulturellen Beziehungen zwischen verschiedenen Volksgruppen, unter den Kantonen und mit dem Ausland
+- e) unterstützen kulturelle Einrichtungen
 
-Leitung der Verwaltung
+###### Art. 92 Freizeitgestaltung
 
-Der Regierungsrat bestimmt im Rahmen von Verfassung und Gesetz die
-zweckmässige Organisation der kantonalen Verwaltung.
-1
+<sup>1</sup> Kanton und Gemeinden unterstützen die sinnvolle Freizeitgestaltung, insbesondere die Jugendarbeit und den Sport.
 
-2
+## 5.7 Wirtschaft
 
-Jedes Mitglied des Regierungsrates leitet ein Departement.
+###### Art. 93 Grundsatz
 
-Der Regierungsrat legt dem Kantonsrat Rechenschaft über die Verwaltungstätigkeit ab.
-3
+<sup>1</sup> Kanton und Gemeinden schaffen günstige Rahmenbedingungen für eine leistungsfähige Wirtschaft.
 
-18
+###### Art. 94 Kantonalbank
 
-Kanton Schaffhausen
-Art. 65
+<sup>1</sup> Der Kanton kann im Interesse der regionalen Volkswirtschaft eine Bank führen oder sich an einer solchen beteiligen.
 
-101.000
+###### Art. 95 Regalrechte
 
-Rechtsetzung
+<sup>1</sup> Der Kanton hält die Regalrechte gemäss Gesetz.
 
-Der Regierungsrat leitet in der Regel das Vorverfahren der Gesetzgebung.
-Er legt dem Kantonsrat Entwürfe zu Verfassungsänderungen, Gesetzen und
-Dekreten vor.
-1
+<sup>2</sup> Er kann die Nutzungsrechte Gemeinden oder Privaten übertragen.
 
-Er erlässt die Verordnungen, zu denen ihn die Verfassung oder das Gesetz
-ermächtigen.
-2
+# 6 Finanzordnung
 
-Bei zeitlicher Dringlichkeit kann der Regierungsrat die Bestimmungen, die
-zur Einführung übergeordneten Rechts notwendig sind, durch Verordnung
-regeln. Dringliche Einführungsbestimmungen sind ohne Verzug durch ordentliches Recht abzulösen.
-3
+###### Art. 96 Allgemeines
 
-Der Regierungsrat schliesst unter Vorbehalt der Genehmigung des
-Kantonsrates und der Rechte des Volkes internationale und interkantonale
-Verträge ab. In die alleinige Kompetenz des Regierungsrates fallen Verträge, welche im Rahmen seiner Verordnungsbefugnisse liegen, von untergeordneter Bedeutung sind oder zu deren Abschluss ihn das Gesetz ermächtigt.
-4
+<sup>1</sup> Kanton und Gemeinden führen ihren Finanzhaushalt sparsam, wirtschaftlich, konjunktur- und aufgabengerecht.
 
-Art. 66
-1
+<sup>2</sup> Der Kanton sorgt für eine umfassende, aufeinander abgestimmte Aufgaben- und Finanzplanung.
 
-Finanzbefugnisse
+<sup>3</sup> Vor der Übernahme neuer Aufgaben ist darzulegen, wie sie finanziert werden.
 
-Der Regierungsrat verwaltet das Kantonsvermögen.
+###### Art. 97 Sicherstellung des Haushaltgleichgewichts
 
-Er verabschiedet Voranschlag und Kantonsrechnung zuhanden des
-Kantonsrates.
-2
+<sup>1</sup> Der Finanzhaushalt muss mittelfristig ausgeglichen sein. Bilanzfehlbeträge sind innert fünf Jahren zu tilgen.
 
-3
+<sup>2</sup> Übersteigt der Fehlbetrag in der Bilanz des Kantons fünf Prozent der Einnahmen der laufenden Rechnung, so haben der Regierungsrat und der Kantonsrat Massnahmen zur Sicherstellung des Haushaltgleichgewichts zu treffen.
 
-Er beschliesst über:
+###### Art. 98 Mittelbeschaffung
 
-a)
-b)
-4
+<sup>1</sup> Der Kanton beschafft sich seine Mittel insbesondere:
 
-neue einmalige Ausgaben bis Fr. 100'000.00 und neue jährlich wiederkehrende Ausgaben bis Fr. 20'000.00
-Verfügungsgeschäfte über Liegenschaften des Finanzvermögens bis
-Fr. 1'000'000.00
+- a) durch Erheben von Steuern und anderen Abgaben
+- b) aus den Erträgen seines Vermögens
+- c) aus Leistungen des Bundes und Dritter
+- d) durch die Aufnahme von Darlehen und Anleihen
 
-Er nimmt die erforderlichen Darlehen und Anleihen auf.
+###### Art. 99 Grundsätze der Besteuerung
 
-Art. 67
-1
+<sup>1</sup> Bei der Ausgestaltung der Steuern sind die Grundsätze der Allgemeinheit, der Rechtsgleichheit und der wirtschaftlichen Leistungsfähigkeit der Steuerpflichtigen zu beachten.
 
-Weitere Befugnisse und Aufgaben
+<sup>2</sup> Die Steuern sind so zu bemessen, dass die gesamte Belastung der steuerpflichtigen Personen nach sozialen Grundsätzen tragbar ist, die Leistungsfähigkeit der Wirtschaft nicht überfordert, der Wille zur Einkommens- und Vermögenserzielung nicht geschwächt und die Selbstvorsorge gefördert werden.
 
-Der Regierungsrat:
+###### Art. 100 Finanzausgleich
 
-a)
-b)
-c)
-d)
+<sup>1</sup> Der Kanton fördert mit dem Finanzausgleich die Entwicklung zu leistungsfähigen Gemeinden und erstrebt eine ausgewogene Steuerbelastung.
 
-vertritt den Kanton nach aussen und innen
-trägt die Verantwortung für die Wahrung der öffentlichen Ordnung
-und Sicherheit
-bereitet die Geschäfte des Kantonsrates vor, soweit dieser sie nicht
-allein bearbeiten will
-veröffentlicht die kantonalen Erlasse
-19
+<sup>2</sup> Das Gesetz regelt den Finanzausgleich. Der Kanton leistet Beiträge daran.
 
-101.000
-e)
-f)
-g)
-h)
-i)
+###### Art. 101 Finanzkontrolle
 
-Kanton Schaffhausen
+<sup>1</sup> Die Finanzkontrolle des Kantons ist durch ein unabhängiges Organ sicherzustellen, das im Auftrag des Regierungsrates und des Kantonsrates tätig wird.
 
-sorgt für den Vollzug der Erlasse von Bund und Kanton, der Beschlüsse des Kantonsrates und der rechtskräftigen Urteile
-übt nach Gesetz die Aufsicht über die Gemeinden aus
-verabschiedet Vernehmlassungen an Bundesbehörden
-entscheidet über Verwaltungsstreitigkeiten, soweit Verfassung und
-Gesetz dies vorsehen
-erfüllt alle weiteren Aufgaben, die ihm durch Verfassung und Gesetz
-übertragen werden
+<sup>2</sup> Die Wahl der Leiterin oder des Leiters der Finanzkontrolle erfolgt auf Vorschlag des Regierungsrates durch den Kantonsrat.
 
-Art. 68
+# 7 Gemeinden
 
-Ausserordentliche Lagen
+###### Art. 102 Allgemeines
 
-Der Regierungsrat kann ohne gesetzliche Grundlage Massnahmen ergreifen, um eingetretenen oder unmittelbar drohenden schwerwiegenden Störungen der öffentlichen Ordnung und Sicherheit sowie sozialen Notständen
-zu begegnen.
-1
+<sup>1</sup> Die Gemeinden sind selbständige Körperschaften des öffentlichen Rechts.
 
-Notverordnungen hat er sofort dem Kantonsrat zur Genehmigung vorzulegen; sie fallen spätestens ein Jahr nach ihrem In-Kraft-Treten dahin.
-2
+<sup>2</sup> Sie erfüllen alle öffentlichen Aufgaben, für die nicht der Bund oder der Kanton zuständig sind.
 
-4.5 Kantonale Verwaltung
-Art. 69
-1
+<sup>3</sup> Die Grundsätze der Art. 38 bis 48 gelten auch für die Organe der Gemeinden, soweit sie sich nicht nur auf kantonale Behörden beziehen.
 
-Aufbau, Organisation
+<sup>4</sup> Das Gesetz kann Mindestanforderungen festlegen, die die Gemeinden bei der Erfüllung ihrer Aufgaben einzuhalten haben.
 
-Die kantonale Verwaltung ist in Departemente gegliedert.
+###### Art. 103 Gemeindeverfassung
 
-Die Staatskanzlei ist die Stabs- und Koordinationsstelle des Regierungsrates; sie stellt die Verbindung zum Kantonsrat sicher.
-2
+<sup>1</sup> Die Gemeinden legen im Rahmen des übergeordneten Rechts ihre Organisation in einer Gemeindeverfassung fest.
 
-Das Gesetz kann vorsehen, dass bestimmte Aufgaben der kantonalen Verwaltung auf regionaler Ebene oder durch besondere Kommissionen oder
-selbständige Organisationen erfüllt werden.
-3
+<sup>2</sup> Die Gemeindeverfassung wird mit der Genehmigung des Regierungsrates rechtsgültig.
 
-Art. 70
+###### Art. 104 Bestand, Neubildung
 
-Übertragung von Entscheidungsbefugnissen
+<sup>1</sup> Für den Zusammenschluss, die Aufteilung und die Neueinteilung von Gemeinden ist die Zustimmung der betroffenen Gemeinden und die Genehmigung des Kantonsrates erforderlich.
 
-Der Regierungsrat kann seine Entscheidungsbefugnisse auf andere Organe übertragen, wenn ihn das Gesetz dazu ermächtigt. Befugnisse der Departemente darf er ohne Ermächtigung im Gesetz durch Verordnung an
-nachgeordnete Dienststellen übertragen.
-1
+<sup>2</sup> Der Kanton kann den freiwilligen Zusammenschluss von Gemeinden fördern.
 
-Das Weisungsrecht des Regierungsrates gegenüber allen Verwaltungsorganen bleibt vorbehalten; ausgenommen sind insbesondere Rechtsprechungstätigkeiten von Verwaltungsbehörden sowie die Strafverfolgung durch
-die Staatsanwaltschaft. *
-2
+###### Art. 105 Gemeindeautonomie
 
-20
+<sup>1</sup> Die Gemeinden sind im Rahmen von Verfassung und Gesetz befugt, sich selbst zu organisieren, ihre Behörden zu wählen, ihre Aufgaben nach eigenem Ermessen zu erfüllen, die erforderlichen Abgaben zu erheben und ihre öffentlichen Sachen selbständig zu verwalten.
 
-Kanton Schaffhausen
+###### Art. 106 Zusammenarbeit zwischen den Gemeinden
 
-101.000
+<sup>1</sup> Der Kanton fördert die Zusammenarbeit zwischen den Gemeinden. Er kann sich an der Zusammenarbeit beteiligen. Er unterstützt die Interessen der Gemeinden über die Kantonsgrenzen hinweg.
 
-4.6 Rechtspflegebehörden
-Art. 71
+<sup>2</sup> Die Gemeinden können sich für die gemeinsame Erfüllung von Aufgaben zu Zweckverbänden zusammenschliessen oder andere Formen der Zusammenarbeit gemäss Gesetz wählen.
 
-Aufgabe, Stellung
+<sup>3</sup> Das Gesetz bestimmt, was zwingend in den Verbandsreglementen zu regeln ist. Die Mitwirkungsrechte der Stimmberechtigten und der Behörden der einzelnen Gemeinden sind zu wahren.
 
-Aufgabe der Gerichte und der ihnen aufsichtsrechtlich unterstellten weiteren Rechtspflegebehörden ist die unabhängige Rechtsanwendung im Bereich des Privatrechts, des Strafrechts und des übrigen öffentlichen Rechts.
-1
+<sup>4</sup> Ist eine Aufgabe nicht anders zu erfüllen, kann der Regierungsrat zwei oder mehrere Gemeinden zur Zusammenarbeit verpflichten.
 
-Die Rechtspflegebehörden sind von den anderen Behörden und den Streitparteien unabhängig und nur Recht und Gesetz unterworfen.
-2
+###### Art. 107 Zusammenarbeit mit dem Kanton
 
-Das Obergericht vertritt die Rechtspflegebehörden im Verkehr mit dem
-Kantonsrat und dem Regierungsrat.
-3
+<sup>1</sup> Kanton und Gemeinden können vereinbaren, einander einzelne Verwaltungsaufgaben gegen Entgelt zur Erledigung zu übertragen.
 
-Art. 72
+<sup>2</sup> Der Kanton kann mit Gemeinden Verwaltungsabteilungen oder Betriebe führen und gemeinsame Leitungs- und Aufsichtsorgane bilden. Die Rechte der Parlamente und der Stimmberechtigten bleiben vorbehalten.
 
-Gerichtsorganisation, Verfahrensrecht
+<sup>3</sup> Im Streitfall entscheidet das Obergericht.
 
-Die Rechtspflegebehörden und ihre Verfahren sind durch Gesetz übersichtlich und einfach einzurichten.
-1
+# 8 Kirchen und Religionsgemeinschaften
 
-Das Gesetz kann für einzelne Gebiete besondere Rechtspflegeinstanzen
-und den Einsatz von Fachrichterinnen und Fachrichtern vorsehen. *
-2
+###### Art. 108 Öffentlich-rechtliche Anerkennung
 
-3
+<sup>1</sup> Die evangelisch-reformierte, die römisch-katholische und die christkatholische Kirche sind als öffentlich-rechtliche Körperschaften mit eigener Rechtspersönlichkeit anerkannt.
 
-…*
+<sup>2</sup> Der Kantonsrat kann weitere Religionsgemeinschaften öffentlich-rechtlich anerkennen. Die Voraussetzungen und Auswirkungen der öffentlich-rechtlichen Anerkennung richten sich sinngemäss nach Art. 109 bis 113.
 
-Art. 73
+###### Art. 109 Selbständigkeit
 
-Wahlen
+<sup>1</sup> Die anerkannten Kirchen organisieren sich nach demokratischen und rechtsstaatlichen Grundsätzen selbständig.
 
-Der Kantonsrat wählt die Mitglieder und Ersatzmitglieder der Gerichte sowie der weiteren Rechtspflegebehörden, soweit Verfassung und Gesetz dies
-vorsehen.
-1
+<sup>2</sup> Sie geben sich ein Organisationsstatut, das vom Regierungsrat genehmigt werden muss.
 
-Die übrigen Mitglieder der Rechtspflegebehörden und ihre Mitarbeiterinnen
-und Mitarbeiter werden durch das Obergericht beziehungsweise das
-Kantonsgericht gewählt. Das Obergericht kann die Anstellung der Mitarbeiterinnen und Mitarbeiter delegieren. *
-2
+###### Art. 110 Mitgliedschaft
 
-Art. 74
+<sup>1</sup> Die Mitgliedschaft in einer anerkannten Kirche richtet sich nach deren Organisationsstatut.
 
-Rechtsbeistand, Rechtsauskunft
+<sup>2</sup> Der Austritt kann jederzeit durch schriftliche Erklärung erfolgen.
 
-Die freie Verbeiständung und Vertretung vor allen Rechtspflegeinstanzen
-des Kantons ist gewährleistet.
-1
+###### Art. 111 Kirchgemeinden
 
-Der Kanton kann unentgeltlich tätige private Rechtsauskunftsstellen unterstützen.
-2
+<sup>1</sup> Die anerkannten Kirchen können sich in Kirchgemeinden mit eigener Rechtspersönlichkeit gliedern.
 
-21
+<sup>2</sup> Sie regeln in ihrem Organisationsstatut die Aufsicht über die Kirchgemeinden und deren Finanzhaushalt sowie die Wahl ihrer Geistlichen.
 
-101.000
+###### Art. 112 Kirchensteuer, Finanzen
 
-Kanton Schaffhausen
+<sup>1</sup> Die anerkannten Kirchen können von ihren Mitgliedern Steuern erheben.
 
-Art. 75
-Art. 76
-1
+<sup>2</sup> Die Steuerpflicht richtet sich nach der kantonalen Steuergesetzgebung und Veranlagung.
 
-Strafverfolgungsbehörden
+<sup>3</sup> Das Gesetz regelt die Leistungen des Kantons an die anerkannten Kirchen.
 
-…*
+###### Art. 113 Rechtsschutz
 
-Unter dem Vorbehalt des Weiterzugs an ein Gericht kann das Gesetz die
-Ahndung von Übertretungen mit Busse auch Verwaltungsbehörden von
-Kanton und Gemeinden zuweisen. *
-2
+<sup>1</sup> Die anerkannten Kirchen sorgen für einen genügenden Rechtsschutz ihrer Mitglieder und der Kirchgemeinden.
 
-Strafverfolgungsbehörden mit vorwiegend nichtrichterlicher Funktion können der Aufsicht des Regierungsrates unterstellt werden.
-3
+<sup>2</sup> Entscheide der obersten kirchlichen Rechtsschutzinstanzen können beim Obergericht angefochten werden.
 
-Art. 77
+# 9 Revision der Kantonsverfassung
 
-Kantonsgericht
+###### Art. 114 Grundsatz
 
-Das Kantonsgericht beurteilt die ihm durch das Gesetz zur erstinstanzlichen oder endgültigen Behandlung zugewiesenen Zivil- und Strafsachen.
-1
+<sup>1</sup> Die Verfassung kann jederzeit ganz oder teilweise revidiert werden.
 
-2
+<sup>2</sup> Soweit die Verfassung nichts anderes bestimmt, werden Verfassungsrevisionen im Verfahren der Gesetzgebung vorgenommen.
 
-…*
+###### Art. 115 Teilrevision
 
-Art. 78
+<sup>1</sup> Mit einer Teilrevision können einzelne oder sachlich zusammenhängende Verfassungsbestimmungen geändert werden.
 
-Obergericht
+###### Art. 116 Totalrevision
 
-Das Obergericht beurteilt die ihm durch Gesetz zur erstinstanzlichen Behandlung zugewiesenen Streitfälle und die Rechtsmittel auf dem Gebiet des
-Zivil- und Strafrechts.
-1
+<sup>1</sup> Die Stimmberechtigten beschliessen die Einleitung der Totalrevision. Sie entscheiden gleichzeitig, ob ein Verfassungsrat oder der Kantonsrat die Revision vorbereiten soll.
 
-Es entscheidet staats- und verwaltungsrechtliche Streitigkeiten nach Massgabe von Verfassung und Gesetzgebung sowie Zuständigkeitskonflikte zwischen Verwaltungs- und Rechtspflegebehörden.
-2
+<sup>2</sup> Die Wahl und die Abberufung des Verfassungsrates unterliegen den Vorschriften über Wahl und Abberufung des Kantonsrates. Die Bestimmungen über die Unvereinbarkeiten und die Amtsdauer kommen nicht zur Anwendung. Der Verfassungsrat gibt sich eine Geschäftsordnung.
 
-Es ist Aufsichtsbehörde über alle Gerichte des Kantons und die weiteren
-Rechtspflegebehörden, welche das Gesetz seiner Aufsicht unterstellt. *
-3
+<sup>3</sup> Wird der Verfassungsentwurf nicht angenommen, so arbeitet der mit der Revision beauftragte Rat einen zweiten Entwurf aus. Wird auch dieser von den Stimmberechtigten verworfen, fällt der Revisionsbeschluss dahin.
 
-Soweit gesetzliche Vorschriften fehlen oder eine gesetzliche Ermächtigung
-besteht, erlässt das Obergericht die notwendigen Verordnungen zur Ausübung der richterlichen Tätigkeit. *
-4
+# 10 Übergangs- und Schlussbestimmungen
 
-22
+###### Art. 117 In-Kraft-Treten
 
-Kanton Schaffhausen
+<sup>1</sup> Die Kantonsverfassung wird auf einen vom Kantonsrat festgesetzten Zeitpunkt in Kraft gesetzt[^1].
 
-101.000
+<sup>2</sup> Auf diesen Zeitpunkt wird die Verfassung des Kantons Schaffhausen vom 24. März 1876 aufgehoben[^2].
 
-5 Öffentliche Aufgaben
-5.1 Allgemeines
-Art. 79
+###### Art. 118 Aufhebung des bisherigen Rechts
 
-Grundsätze
+<sup>1</sup> Bestimmungen im bisherigen Recht, welche dieser Verfassung widersprechen, sind aufgehoben.
 
-Der Kanton orientiert sich bei der Erfüllung seiner Aufgaben an den Bedürfnissen und am Wohlergehen aller.
-1
+###### Art. 119 Beschränkte Weitergeltung des bisherigen Rechts
 
-2
+<sup>1</sup> Erlasse, die von einer nicht mehr zuständigen Behörde oder in einem nicht mehr zulässigen Verfahren geschaffen worden sind, bleiben vorläufig in Kraft.
 
-Der Kanton erfüllt eine Aufgabe nur:
+<sup>2</sup> Die Änderung dieser Erlasse richtet sich nach dieser Verfassung.
 
-a)
-b)
-c)
+###### Art. 120 Erlass neuen Rechts
 
-wenn das private Angebot nicht ausreicht oder
-wenn die Gemeinden sie nicht wirtschaftlich und wirksam erfüllen
-können oder
-wenn die Wahrung eines öffentlichen Interesses dies erfordert
+<sup>1</sup> Ist nach dieser Verfassung neues Recht zu erlassen oder bestehendes Recht zu ändern, so hat dies ohne Verzug zu geschehen.
 
-Aufgaben sind regelmässig daraufhin zu prüfen, ob sie notwendig und finanzierbar sind und ob ihre Erfüllung wirtschaftlich und wirksam ist.
-3
+<sup>2</sup> Der Kantonsrat erlässt ein Rechtsetzungsprogramm.
 
-Das Gesetz regelt die Aufgabenteilung und die Zusammenarbeit zwischen
-Kanton und Gemeinden.
-4
+###### Art. 121 Behörden, Beamtinnen und Beamte
 
-5.2 Öffentlicher Friede und Sicherheit
-Art. 80
+<sup>1</sup> Behördenmitglieder sowie Angehörige der kantonalen Verwaltung und der Gerichte bleiben bei In-Kraft-Treten dieser Verfassung bis zum Ablauf der Amtsperiode nach bisherigem Recht im Amt.
 
-Öffentlicher Friede und Sicherheit
+<sup>2</sup> Für Neuwahlen und Ersatzwahlen gelten die Bestimmungen dieser Verfassung.
 
-Kanton und Gemeinden sorgen für die öffentliche Sicherheit und schützen
-das Recht. Sie sichern den öffentlichen Frieden.
-1
+###### Art. 122 Volksrechte
 
-5.3 Lebensraum
-Art. 81
+<sup>1</sup> Das bisherige Recht ist massgebend für Volksinitiativen, die vor dem In-Kraft-Treten dieser Verfassung eingereicht worden sind, sowie für Referenden, die sich gegen Vorlagen richten, die vor diesem Zeitpunkt verabschiedet worden sind.
 
-Umwelt, Naturschutz
+<sup>2</sup> Volksinitiativen auf Teilrevision der bisherigen Verfassung, die bis zur Annahme der neuen Verfassung eingereicht werden, wandelt der Kantonsrat in Vorlagen zur Teilrevision der neuen Verfassung um.
 
-Kanton und Gemeinden sorgen für den Schutz der Menschen und der natürlichen Umwelt vor schädlichen oder lästigen Einwirkungen. Sie sorgen für
-eine dauerhafte Erhaltung der natürlichen Lebensgrundlagen und der Artenvielfalt.
-1
+###### Art. 123 Veröffentlichung
 
-Die Natur soll durch staatliche und private Tätigkeiten so wenig wie möglich
-belastet werden.
-2
+<sup>1</sup> Die Verfassung ist im Amtsblatt zu veröffentlichen[^3] und in die kantonale Gesetzessammlung aufzunehmen.
 
-Kanton und Gemeinden fördern die Anwendung umweltgerechter Technologien.
-3
+###### Art. T1 \* Übergangsbestimmungen zu Art. 37a
 
-23
+<sup>1</sup> Art. 37a tritt so wie in der Abstimmung vom 9. Februar 2020 angenommen und ergänzt um die Absätze 1bis, 1ter, 2bis, 2ter und 5bis unmittelbar in Kraft.
 
-101.000
-
-Kanton Schaffhausen
-
-Die Kosten für Umweltschutzmassnahmen sind in der Regel nach dem
-Verursacherprinzip zu tragen.
-4
-
-Art. 82
-
-Raumplanung
-
-Kanton und Gemeinden sorgen für eine geordnete Besiedlung des
-Kantonsgebietes, für eine zweckmässige und haushälterische Nutzung des
-Bodens und für den Schutz der Landschaft.
-1
-
-Sie erlassen Bau-, Schutz- und Gestaltungsvorschriften für eine menschenfreundliche und umweltgerechte Bebauung.
-2
-
-Art. 83
-
-Verkehr
-
-Kanton und Gemeinden sorgen für eine sichere, zweckmässige und umweltschonende Verkehrsordnung für alle am Verkehr Teilnehmenden.
-1
-
-Sie setzen sich für eine möglichst umweltverträgliche Bewältigung des Verkehrsaufkommens ein und fördern das Umsteigen auf umweltfreundliche
-Verkehrsmittel.
-2
-
-Art. 84
-
-Wasser, Energie, Entsorgung
-
-Kanton und Gemeinden stellen die Wasserversorgung sicher und treffen
-Massnahmen für eine ausreichende und umweltschonende Energieversorgung.
-1
-
-Sie fördern Massnahmen für einen sparsamen und wirtschaftlichen
-Wasser- und Energieverbrauch. Sie begünstigen die Nutzung erneuerbarer
-Energien.
-2
-
-Sie treffen Massnahmen zur Verminderung und Wiederverwertung von Abfällen und für deren fachgerechte Entsorgung. Sie sorgen für eine umweltgerechte Reinigung der Abwässer.
-3
-
-5.4 Soziales
-Art. 85
-
-Grundsatz
-
-Kanton und Gemeinden sorgen zusammen mit öffentlichen und privaten Institutionen dafür, materielle und persönliche Notlagen von Menschen abzuwenden, zu lindern oder zu beheben. Sie fördern Vorsorge, Selbsthilfe und
-Eigeninitiative.
-1
-
-24
-
-Kanton Schaffhausen
-2
-
-101.000
-
-Sie unterstützen Massnahmen zur gesellschaftlichen Integration.
-
-Art. 86
-
-Arbeit
-
-Kanton und Gemeinden treffen Massnahmen, um die Arbeitslosigkeit zu
-bekämpfen und deren Folgen zu mildern. Sie unterstützen Massnahmen zur
-Wiedereingliederung von Stellensuchenden.
-1
-
-Sie unterstützen jugendliche Schulabgängerinnen und Schulabgänger bei
-der Eingliederung in berufsbezogene Bildungsgänge oder in die Arbeitswelt.
-2
-
-Art. 87
-
-Gesundheit
-
-Kanton und Gemeinden schützen und fördern die Gesundheit der Bevölkerung.
-1
-
-2
-
-Sie unterstützen die Gesundheitsvorsorge und die Gesundheitserziehung.
-
-Sie stellen eine wirksame medizinische und pflegerische Versorgung der
-Bevölkerung sicher.
-3
-
-4
-
-Das Gesetz regelt die Patientenrechte.
-
-5.5 Bildung
-Art. 88
-
-Ziele
-
-Erziehung und Bildung haben zum Ziel, die Entwicklung zu selbstverantwortlichen Persönlichkeiten, den Willen zur sozialen Gerechtigkeit und die
-Verantwortung für die Umwelt zu fördern.
-1
-
-Art. 89
-
-Auftrag
-
-Kanton und Gemeinden sorgen für ein umfassendes Bildungsangebot, das
-allen im Kanton Wohnenden zugänglich ist, und sichern den Zugang zu weiterführenden Schulen.
-1
-
-2
-
-Der Kanton gewährt Ausbildungsbeiträge.
-
-Art. 90
-
-Zusammenarbeit
-
-Der Kanton setzt sich in Zusammenarbeit mit anderen Bildungsträgern und
-dem angrenzenden Ausland für die Koordination der Bildungsgänge ein, mit
-dem Ziel, deren Durchlässigkeit zu fördern.
-1
-
-25
-
-101.000
-
-Kanton Schaffhausen
-
-Kanton und Gemeinden arbeiten mit den Eltern bei der Erziehung und Bildung ihrer Kinder partnerschaftlich zusammen.
-2
-
-Kanton und Gemeinden können zur Ergänzung der eigenen Bildungsangebote mit privaten Bildungsträgern zusammenarbeiten.
-3
-
-5.6 Kultur, Heimatschutz, Freizeit
-Art. 91
-1
-
-Kultur, Heimatschutz
-
-Kanton und Gemeinden:
-
-a)
-b)
-c)
-d)
-e)
-
-fördern das aktuelle kulturelle Schaffen und die Pflege des Brauchtums
-erhalten und pflegen Kulturgüter, Denkmäler und schützenswerte
-Ortsbilder
-erleichtern den Zugang zum kulturellen Leben
-fördern die kulturellen Beziehungen zwischen verschiedenen Volksgruppen, unter den Kantonen und mit dem Ausland
-unterstützen kulturelle Einrichtungen
-
-Art. 92
-
-Freizeitgestaltung
-
-Kanton und Gemeinden unterstützen die sinnvolle Freizeitgestaltung, insbesondere die Jugendarbeit und den Sport.
-1
-
-5.7 Wirtschaft
-Art. 93
-
-Grundsatz
-
-Kanton und Gemeinden schaffen günstige Rahmenbedingungen für eine
-leistungsfähige Wirtschaft.
-1
-
-Art. 94
-
-Kantonalbank
-
-Der Kanton kann im Interesse der regionalen Volkswirtschaft eine Bank
-führen oder sich an einer solchen beteiligen.
-1
-
-Art. 95
-1
-
-26
-
-Regalrechte
-
-Der Kanton hält die Regalrechte gemäss Gesetz.
-
-Kanton Schaffhausen
-2
-
-101.000
-
-Er kann die Nutzungsrechte Gemeinden oder Privaten übertragen.
-
-6 Finanzordnung
-Art. 96
-
-Allgemeines
-
-Kanton und Gemeinden führen ihren Finanzhaushalt sparsam, wirtschaftlich, konjunktur- und aufgabengerecht.
-1
-
-Der Kanton sorgt für eine umfassende, aufeinander abgestimmte Aufgaben- und Finanzplanung.
-2
-
-Vor der Übernahme neuer Aufgaben ist darzulegen, wie sie finanziert werden.
-3
-
-Art. 97
-
-Sicherstellung des Haushaltgleichgewichts
-
-Der Finanzhaushalt muss mittelfristig ausgeglichen sein. Bilanzfehlbeträge
-sind innert fünf Jahren zu tilgen.
-1
-
-Übersteigt der Fehlbetrag in der Bilanz des Kantons fünf Prozent der Einnahmen der laufenden Rechnung, so haben der Regierungsrat und der
-Kantonsrat Massnahmen zur Sicherstellung des Haushaltgleichgewichts zu
-treffen.
-2
-
-Art. 98
-1
-
-Mittelbeschaffung
-
-Der Kanton beschafft sich seine Mittel insbesondere:
-
-a)
-b)
-c)
-d)
-
-durch Erheben von Steuern und anderen Abgaben
-aus den Erträgen seines Vermögens
-aus Leistungen des Bundes und Dritter
-durch die Aufnahme von Darlehen und Anleihen
-
-Art. 99
-
-Grundsätze der Besteuerung
-
-Bei der Ausgestaltung der Steuern sind die Grundsätze der Allgemeinheit,
-der Rechtsgleichheit und der wirtschaftlichen Leistungsfähigkeit der Steuerpflichtigen zu beachten.
-1
-
-27
-
-101.000
-
-Kanton Schaffhausen
-
-Die Steuern sind so zu bemessen, dass die gesamte Belastung der steuerpflichtigen Personen nach sozialen Grundsätzen tragbar ist, die Leistungsfähigkeit der Wirtschaft nicht überfordert, der Wille zur Einkommens- und Vermögenserzielung nicht geschwächt und die Selbstvorsorge gefördert werden.
-2
-
-Art. 100
-
-Finanzausgleich
-
-Der Kanton fördert mit dem Finanzausgleich die Entwicklung zu leistungsfähigen Gemeinden und erstrebt eine ausgewogene Steuerbelastung.
-1
-
-2
-
-Das Gesetz regelt den Finanzausgleich. Der Kanton leistet Beiträge daran.
-
-Art. 101
-
-Finanzkontrolle
-
-Die Finanzkontrolle des Kantons ist durch ein unabhängiges Organ sicherzustellen, das im Auftrag des Regierungsrates und des Kantonsrates tätig
-wird.
-1
-
-Die Wahl der Leiterin oder des Leiters der Finanzkontrolle erfolgt auf Vorschlag des Regierungsrates durch den Kantonsrat.
-2
-
-7 Gemeinden
-Art. 102
-1
-
-Allgemeines
-
-Die Gemeinden sind selbständige Körperschaften des öffentlichen Rechts.
-
-Sie erfüllen alle öffentlichen Aufgaben, für die nicht der Bund oder der
-Kanton zuständig sind.
-2
-
-Die Grundsätze der Art. 38 bis 48 gelten auch für die Organe der Gemeinden, soweit sie sich nicht nur auf kantonale Behörden beziehen.
-3
-
-Das Gesetz kann Mindestanforderungen festlegen, die die Gemeinden bei
-der Erfüllung ihrer Aufgaben einzuhalten haben.
-4
-
-Art. 103
-
-Gemeindeverfassung
-
-Die Gemeinden legen im Rahmen des übergeordneten Rechts ihre Organisation in einer Gemeindeverfassung fest.
-1
-
-Die Gemeindeverfassung wird mit der Genehmigung des Regierungsrates
-rechtsgültig.
-2
-
-28
-
-Kanton Schaffhausen
-Art. 104
-
-101.000
-
-Bestand, Neubildung
-
-Für den Zusammenschluss, die Aufteilung und die Neueinteilung von
-Gemeinden ist die Zustimmung der betroffenen Gemeinden und die Genehmigung des Kantonsrates erforderlich.
-1
-
-Der Kanton kann den freiwilligen Zusammenschluss von Gemeinden fördern.
-2
-
-Art. 105
-
-Gemeindeautonomie
-
-Die Gemeinden sind im Rahmen von Verfassung und Gesetz befugt, sich
-selbst zu organisieren, ihre Behörden zu wählen, ihre Aufgaben nach eigenem Ermessen zu erfüllen, die erforderlichen Abgaben zu erheben und ihre
-öffentlichen Sachen selbständig zu verwalten.
-1
-
-Art. 106
-
-Zusammenarbeit zwischen den Gemeinden
-
-Der Kanton fördert die Zusammenarbeit zwischen den Gemeinden. Er
-kann sich an der Zusammenarbeit beteiligen. Er unterstützt die Interessen
-der Gemeinden über die Kantonsgrenzen hinweg.
-1
-
-Die Gemeinden können sich für die gemeinsame Erfüllung von Aufgaben
-zu Zweckverbänden zusammenschliessen oder andere Formen der Zusammenarbeit gemäss Gesetz wählen.
-2
-
-Das Gesetz bestimmt, was zwingend in den Verbandsreglementen zu regeln ist. Die Mitwirkungsrechte der Stimmberechtigten und der Behörden der
-einzelnen Gemeinden sind zu wahren.
-3
-
-Ist eine Aufgabe nicht anders zu erfüllen, kann der Regierungsrat zwei
-oder mehrere Gemeinden zur Zusammenarbeit verpflichten.
-4
-
-Art. 107
-
-Zusammenarbeit mit dem Kanton
-
-Kanton und Gemeinden können vereinbaren, einander einzelne Verwaltungsaufgaben gegen Entgelt zur Erledigung zu übertragen.
-1
-
-Der Kanton kann mit Gemeinden Verwaltungsabteilungen oder Betriebe
-führen und gemeinsame Leitungs- und Aufsichtsorgane bilden. Die Rechte
-der Parlamente und der Stimmberechtigten bleiben vorbehalten.
-2
-
-3
-
-Im Streitfall entscheidet das Obergericht.
-
-29
-
-101.000
-
-Kanton Schaffhausen
-
-8 Kirchen und Religionsgemeinschaften
-Art. 108
-
-Öffentlich-rechtliche Anerkennung
-
-Die evangelisch-reformierte, die römisch-katholische und die christkatholische Kirche sind als öffentlich-rechtliche Körperschaften mit eigener Rechtspersönlichkeit anerkannt.
-1
-
-Der Kantonsrat kann weitere Religionsgemeinschaften öffentlich-rechtlich
-anerkennen. Die Voraussetzungen und Auswirkungen der öffentlich-rechtlichen Anerkennung richten sich sinngemäss nach Art. 109 bis 113.
-2
-
-Art. 109
-
-Selbständigkeit
-
-Die anerkannten Kirchen organisieren sich nach demokratischen und
-rechtsstaatlichen Grundsätzen selbständig.
-1
-
-Sie geben sich ein Organisationsstatut, das vom Regierungsrat genehmigt
-werden muss.
-2
-
-Art. 110
-
-Mitgliedschaft
-
-Die Mitgliedschaft in einer anerkannten Kirche richtet sich nach deren Organisationsstatut.
-1
-
-2
-
-Der Austritt kann jederzeit durch schriftliche Erklärung erfolgen.
-
-Art. 111
-
-Kirchgemeinden
-
-Die anerkannten Kirchen können sich in Kirchgemeinden mit eigener
-Rechtspersönlichkeit gliedern.
-1
-
-Sie regeln in ihrem Organisationsstatut die Aufsicht über die Kirchgemeinden und deren Finanzhaushalt sowie die Wahl ihrer Geistlichen.
-2
-
-Art. 112
-1
-
-Kirchensteuer, Finanzen
-
-Die anerkannten Kirchen können von ihren Mitgliedern Steuern erheben.
-
-Die Steuerpflicht richtet sich nach der kantonalen Steuergesetzgebung und
-Veranlagung.
-2
-
-Das Gesetz regelt die Leistungen des Kantons an die anerkannten Kirchen.
-3
-
-30
-
-Kanton Schaffhausen
-Art. 113
-
-101.000
-
-Rechtsschutz
-
-Die anerkannten Kirchen sorgen für einen genügenden Rechtsschutz ihrer
-Mitglieder und der Kirchgemeinden.
-1
-
-Entscheide der obersten kirchlichen Rechtsschutzinstanzen können beim
-Obergericht angefochten werden.
-2
-
-9 Revision der Kantonsverfassung
-Art. 114
-1
-
-Grundsatz
-
-Die Verfassung kann jederzeit ganz oder teilweise revidiert werden.
-
-Soweit die Verfassung nichts anderes bestimmt, werden Verfassungsrevisionen im Verfahren der Gesetzgebung vorgenommen.
-2
-
-Art. 115
-
-Teilrevision
-
-Mit einer Teilrevision können einzelne oder sachlich zusammenhängende
-Verfassungsbestimmungen geändert werden.
-1
-
-Art. 116
-
-Totalrevision
-
-Die Stimmberechtigten beschliessen die Einleitung der Totalrevision. Sie
-entscheiden gleichzeitig, ob ein Verfassungsrat oder der Kantonsrat die Revision vorbereiten soll.
-1
-
-Die Wahl und die Abberufung des Verfassungsrates unterliegen den Vorschriften über Wahl und Abberufung des Kantonsrates. Die Bestimmungen
-über die Unvereinbarkeiten und die Amtsdauer kommen nicht zur Anwendung. Der Verfassungsrat gibt sich eine Geschäftsordnung.
-2
-
-Wird der Verfassungsentwurf nicht angenommen, so arbeitet der mit der
-Revision beauftragte Rat einen zweiten Entwurf aus. Wird auch dieser von
-den Stimmberechtigten verworfen, fällt der Revisionsbeschluss dahin.
-3
-
-31
-
-101.000
-
-Kanton Schaffhausen
-
-10 Übergangs- und Schlussbestimmungen
-Art. 117
-
-In-Kraft-Treten
-
-Die Kantonsverfassung wird auf einen vom Kantonsrat festgesetzten Zeitpunkt in Kraft gesetzt1).
-1
-
-Auf diesen Zeitpunkt wird die Verfassung des Kantons Schaffhausen vom
-24. März 1876 aufgehoben2).
-2
-
-Art. 118
-
-Aufhebung des bisherigen Rechts
-
-Bestimmungen im bisherigen Recht, welche dieser Verfassung widersprechen, sind aufgehoben.
-1
-
-Art. 119
-
-Beschränkte Weitergeltung des bisherigen Rechts
-
-Erlasse, die von einer nicht mehr zuständigen Behörde oder in einem nicht
-mehr zulässigen Verfahren geschaffen worden sind, bleiben vorläufig in
-Kraft.
-1
-
-2
-
-Die Änderung dieser Erlasse richtet sich nach dieser Verfassung.
-
-Art. 120
-
-Erlass neuen Rechts
-
-Ist nach dieser Verfassung neues Recht zu erlassen oder bestehendes
-Recht zu ändern, so hat dies ohne Verzug zu geschehen.
-1
-
-2
-
-Der Kantonsrat erlässt ein Rechtsetzungsprogramm.
-
-Art. 121
-
-Behörden, Beamtinnen und Beamte
-
-Behördenmitglieder sowie Angehörige der kantonalen Verwaltung und der
-Gerichte bleiben bei In-Kraft-Treten dieser Verfassung bis zum Ablauf der
-Amtsperiode nach bisherigem Recht im Amt.
-1
-
-Für Neuwahlen und Ersatzwahlen gelten die Bestimmungen dieser Verfassung.
-2
-
-1)
-2)
-
-32
-
-In Kraft getreten am 1. Januar 2003 (Amtsblatt 2002, S. 1974).
-Art. 5 der Verfassung des Kantons Schaffhausen vom 24. März 1876 bleibt vorläufig
-in Kraft (Amtsblatt 2002, S. 1974).
-
-Kanton Schaffhausen
-Art. 122
-
-101.000
-
-Volksrechte
-
-Das bisherige Recht ist massgebend für Volksinitiativen, die vor dem InKraft-Treten dieser Verfassung eingereicht worden sind, sowie für Referenden, die sich gegen Vorlagen richten, die vor diesem Zeitpunkt verabschiedet worden sind.
-1
-
-Volksinitiativen auf Teilrevision der bisherigen Verfassung, die bis zur Annahme der neuen Verfassung eingereicht werden, wandelt der Kantonsrat in
-Vorlagen zur Teilrevision der neuen Verfassung um.
-2
-
-Art. 123
-
-Veröffentlichung
-
-Die Verfassung ist im Amtsblatt zu veröffentlichen 3) und in die kantonale
-Gesetzessammlung aufzunehmen.
-1
-
-3)
-
-Amtsblatt 2002, S. 1975.
-
-33
-
-101.000
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-17.06.2002
-
-01.01.2003
-
-Erlass
-
-Erstfassung
+<sup>2</sup> Mit Annahme von Art. 37a Abs. 1bis, 1ter, 2bis, 2ter und 5bis sind bis zum Inkrafttreten der kantonalen Ausführungsgesetzgebung subsidiär die Offenlegungsvorschriften des Bundes sinngemäss anwendbar, insbesondere Art. 76b bis 76j des Bundesgesetzes über die politischen Rechte[^4] und Art. 11 des Bundesgesetzes über die Bundesversammlung. Der Regierungsrat erlässt nötigenfalls umgehend ergänzende Ausführungsbestimmungen.
 
 Abl. 2002, S. 1974
 
-17.05.2004
-
-01.01.2005
-
-Art. 78 Abs. 3
-
-geändert
-
-Abl. 2004, S. 1798, S. 1824
-
-17.05.2004
-
-01.01.2005
-
-Art. 78 Abs. 4
-
-geändert
-
-Abl. 2004, S. 1798, S. 1824
-
-29.08.2004
-
-01.01.2009
-
-Art. 52 Abs. 1
-
-geändert
-
-Abl. 2007, S. 1599, S. 1600
-
-03.07.2006
-
-01.01.2007
-
-Art. 43 Abs. 1
-
-geändert
-
-Abl. 2006, S. 1547, S. 1549
-
-29.10.2007
-
-01.05.2008
-
-Art. 25 Abs. 2
-
-geändert
-
-Abl. 2008, S. 531, S. 532
-
-09.11.2009
-
-01.01.2011
-
-Art. 17 Abs. 2
-
-aufgehoben
-
-Abl. 2010, S. 546, S. 547
-
-09.11.2009
-
-01.05.2010
-
-Art. 40 Abs. 1
-
-geändert
-
-Abl. 2010, S. 546, S. 547
-
-09.11.2009
-
-01.05.2010
-
-Art. 40 Abs. 1bis
-
-eingefügt
-
-Abl. 2010, S. 546, S. 547
-
-09.11.2009
-
-01.01.2011
-
-Art. 55 Abs. 2
-
-geändert
-
-Abl. 2010, S. 546, S. 547
-
-09.11.2009
-
-01.01.2011
-
-Art. 70 Abs. 2
-
-geändert
-
-Abl. 2010, S. 546, S. 547
-
-09.11.2009
-
-01.01.2011
-
-Art. 72 Abs. 2
-
-geändert
-
-Abl. 2010, S. 546, S. 547
-
-09.11.2009
-
-01.01.2011
-
-Art. 72 Abs. 3
-
-aufgehoben
-
-Abl. 2010, S. 546, S. 547
-
-09.11.2009
-
-01.01.2011
-
-Art. 73 Abs. 2
-
-geändert
-
-Abl. 2010, S. 546, S. 547
-
-09.11.2009
-
-01.05.2010
-
-Art. 75 Abs. 1
-
-aufgehoben
-
-Abl. 2010, S. 546, S. 547
-
-09.11.2009
-
-01.01.2011
-
-Art. 75 Abs. 2
-
-aufgehoben
-
-Abl. 2010, S. 546, S. 547
-
-09.11.2009
-
-01.01.2011
-
-Art. 76 Abs. 1
-
-aufgehoben
-
-Abl. 2010, S. 546, S. 547
-
-09.11.2009
-
-01.01.2011
-
-Art. 76 Abs. 2
-
-geändert
-
-Abl. 2010, S. 546, S. 547
-
-09.11.2009
-
-01.01.2011
-
-Art. 77 Abs. 2
-
-aufgehoben
-
-Abl. 2010, S. 546, S. 547
-
-09.02.2020
-
-09.02.2020
-
-Art. 37a
-
-eingefügt
-
-Abl. 2022, S. 1769
-
-34
-
-101.000
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-17.06.2002
-
-01.01.2003
-
-Erstfassung
-
-Abl. 2002, S. 1974
-
-Art. 17 Abs. 2
-
-09.11.2009
-
-01.01.2011
-
-aufgehoben
-
-Abl. 2010, S. 546, S. 547
-
-Art. 25 Abs. 2
-
-29.10.2007
-
-01.05.2008
-
-geändert
-
-Abl. 2008, S. 531, S. 532
-
-Art. 37a
-
-09.02.2020
-
-09.02.2020
-
-eingefügt
-
-Abl. 2022, S. 1769
-
-Art. 40 Abs. 1
-
-09.11.2009
-
-01.05.2010
-
-geändert
-
-Abl. 2010, S. 546, S. 547
-
-Art. 40 Abs. 1bis
-
-09.11.2009
-
-01.05.2010
-
-eingefügt
-
-Abl. 2010, S. 546, S. 547
-
-Art. 43 Abs. 1
-
-03.07.2006
-
-01.01.2007
-
-geändert
-
-Abl. 2006, S. 1547, S. 1549
-
-Art. 52 Abs. 1
-
-29.08.2004
-
-01.01.2009
-
-geändert
-
-Abl. 2007, S. 1599, S. 1600
-
-Art. 55 Abs. 2
-
-09.11.2009
-
-01.01.2011
-
-geändert
-
-Abl. 2010, S. 546, S. 547
-
-Art. 70 Abs. 2
-
-09.11.2009
-
-01.01.2011
-
-geändert
-
-Abl. 2010, S. 546, S. 547
-
-Art. 72 Abs. 2
-
-09.11.2009
-
-01.01.2011
-
-geändert
-
-Abl. 2010, S. 546, S. 547
-
-Art. 72 Abs. 3
-
-09.11.2009
-
-01.01.2011
-
-aufgehoben
-
-Abl. 2010, S. 546, S. 547
-
-Art. 73 Abs. 2
-
-09.11.2009
-
-01.01.2011
-
-geändert
-
-Abl. 2010, S. 546, S. 547
-
-Art. 75 Abs. 1
-
-09.11.2009
-
-01.05.2010
-
-aufgehoben
-
-Abl. 2010, S. 546, S. 547
-
-Art. 75 Abs. 2
-
-09.11.2009
-
-01.01.2011
-
-aufgehoben
-
-Abl. 2010, S. 546, S. 547
-
-Art. 76 Abs. 1
-
-09.11.2009
-
-01.01.2011
-
-aufgehoben
-
-Abl. 2010, S. 546, S. 547
-
-Art. 76 Abs. 2
-
-09.11.2009
-
-01.01.2011
-
-geändert
-
-Abl. 2010, S. 546, S. 547
-
-Art. 77 Abs. 2
-
-09.11.2009
-
-01.01.2011
-
-aufgehoben
-
-Abl. 2010, S. 546, S. 547
-
-Art. 78 Abs. 3
-
-17.05.2004
-
-01.01.2005
-
-geändert
-
-Abl. 2004, S. 1798, S. 1824
-
-Art. 78 Abs. 4
-
-17.05.2004
-
-01.01.2005
-
-geändert
-
-Abl. 2004, S. 1798, S. 1824
-
-35
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 17.06.2002 | 01.01.2003 | Erlass | Erstfassung | Abl. 2002, S. 1974 |
+| 17.05.2004 | 01.01.2005 | Art. 78 Abs. 3 | geändert | Abl. 2004, S. 1798, S. 1824 |
+| 17.05.2004 | 01.01.2005 | Art. 78 Abs. 4 | geändert | Abl. 2004, S. 1798, S. 1824 |
+| 29.08.2004 | 01.01.2009 | Art. 52 Abs. 1 | geändert | Abl. 2007, S. 1599, S. 1600 |
+| 03.07.2006 | 01.01.2007 | Art. 43 Abs. 1 | geändert | Abl. 2006, S. 1547, S. 1549 |
+| 29.10.2007 | 01.05.2008 | Art. 25 Abs. 2 | geändert | Abl. 2008, S. 531, S. 532 |
+| 09.11.2009 | 01.01.2011 | Art. 17 Abs. 2 | aufgehoben | Abl. 2010, S. 546, S. 547 |
+| 09.11.2009 | 01.05.2010 | Art. 40 Abs. 1 | geändert | Abl. 2010, S. 546, S. 547 |
+| 09.11.2009 | 01.05.2010 | Art. 40 Abs. 1<sup>bis</sup> | eingefügt | Abl. 2010, S. 546, S. 547 |
+| 09.11.2009 | 01.01.2011 | Art. 55 Abs. 2 | geändert | Abl. 2010, S. 546, S. 547 |
+| 09.11.2009 | 01.01.2011 | Art. 70 Abs. 2 | geändert | Abl. 2010, S. 546, S. 547 |
+| 09.11.2009 | 01.01.2011 | Art. 72 Abs. 2 | geändert | Abl. 2010, S. 546, S. 547 |
+| 09.11.2009 | 01.01.2011 | Art. 72 Abs. 3 | aufgehoben | Abl. 2010, S. 546, S. 547 |
+| 09.11.2009 | 01.01.2011 | Art. 73 Abs. 2 | geändert | Abl. 2010, S. 546, S. 547 |
+| 09.11.2009 | 01.05.2010 | Art. 75 Abs. 1 | aufgehoben | Abl. 2010, S. 546, S. 547 |
+| 09.11.2009 | 01.01.2011 | Art. 75 Abs. 2 | aufgehoben | Abl. 2010, S. 546, S. 547 |
+| 09.11.2009 | 01.01.2011 | Art. 76 Abs. 1 | aufgehoben | Abl. 2010, S. 546, S. 547 |
+| 09.11.2009 | 01.01.2011 | Art. 76 Abs. 2 | geändert | Abl. 2010, S. 546, S. 547 |
+| 09.11.2009 | 01.01.2011 | Art. 77 Abs. 2 | aufgehoben | Abl. 2010, S. 546, S. 547 |
+| 09.02.2020 | 09.02.2020 | Art. 37a | eingefügt | Abl. 2022, S. 1769 |
+| 24.11.2024 | 24.11.2024 | Art. 37a | Titel geändert | 2025-33 |
+| 24.11.2024 | 24.11.2024 | Art. 37a Abs. 1<sup>bis</sup> | eingefügt | 2025-33 |
+| 24.11.2024 | 24.11.2024 | Art. 37a Abs. 1<sup>ter</sup> | eingefügt | 2025-33 |
+| 24.11.2024 | 24.11.2024 | Art. 37a Abs. 2<sup>bis</sup> | eingefügt | 2025-33 |
+| 24.11.2024 | 24.11.2024 | Art. 37a Abs. 2<sup>ter</sup> | eingefügt | 2025-33 |
+| 24.11.2024 | 24.11.2024 | Art. 37a Abs. 5<sup>bis</sup> | eingefügt | 2025-33 |
+| 24.11.2024 | 24.11.2024 | Art. T1 | eingefügt | 2025-33 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.06.2002 | 01.01.2003 | Erstfassung | Abl. 2002, S. 1974 |
+| Art. 17 Abs. 2 | 09.11.2009 | 01.01.2011 | aufgehoben | Abl. 2010, S. 546, S. 547 |
+| Art. 25 Abs. 2 | 29.10.2007 | 01.05.2008 | geändert | Abl. 2008, S. 531, S. 532 |
+| Art. 37a | 09.02.2020 | 09.02.2020 | eingefügt | Abl. 2022, S. 1769 |
+| Art. 37a | 24.11.2024 | 24.11.2024 | Titel geändert | 2025-33 |
+| Art. 37a Abs. 1<sup>bis</sup> | 24.11.2024 | 24.11.2024 | eingefügt | 2025-33 |
+| Art. 37a Abs. 1<sup>ter</sup> | 24.11.2024 | 24.11.2024 | eingefügt | 2025-33 |
+| Art. 37a Abs. 2<sup>bis</sup> | 24.11.2024 | 24.11.2024 | eingefügt | 2025-33 |
+| Art. 37a Abs. 2<sup>ter</sup> | 24.11.2024 | 24.11.2024 | eingefügt | 2025-33 |
+| Art. 37a Abs. 5<sup>bis</sup> | 24.11.2024 | 24.11.2024 | eingefügt | 2025-33 |
+| Art. 40 Abs. 1 | 09.11.2009 | 01.05.2010 | geändert | Abl. 2010, S. 546, S. 547 |
+| Art. 40 Abs. 1<sup>bis</sup> | 09.11.2009 | 01.05.2010 | eingefügt | Abl. 2010, S. 546, S. 547 |
+| Art. 43 Abs. 1 | 03.07.2006 | 01.01.2007 | geändert | Abl. 2006, S. 1547, S. 1549 |
+| Art. 52 Abs. 1 | 29.08.2004 | 01.01.2009 | geändert | Abl. 2007, S. 1599, S. 1600 |
+| Art. 55 Abs. 2 | 09.11.2009 | 01.01.2011 | geändert | Abl. 2010, S. 546, S. 547 |
+| Art. 70 Abs. 2 | 09.11.2009 | 01.01.2011 | geändert | Abl. 2010, S. 546, S. 547 |
+| Art. 72 Abs. 2 | 09.11.2009 | 01.01.2011 | geändert | Abl. 2010, S. 546, S. 547 |
+| Art. 72 Abs. 3 | 09.11.2009 | 01.01.2011 | aufgehoben | Abl. 2010, S. 546, S. 547 |
+| Art. 73 Abs. 2 | 09.11.2009 | 01.01.2011 | geändert | Abl. 2010, S. 546, S. 547 |
+| Art. 75 Abs. 1 | 09.11.2009 | 01.05.2010 | aufgehoben | Abl. 2010, S. 546, S. 547 |
+| Art. 75 Abs. 2 | 09.11.2009 | 01.01.2011 | aufgehoben | Abl. 2010, S. 546, S. 547 |
+| Art. 76 Abs. 1 | 09.11.2009 | 01.01.2011 | aufgehoben | Abl. 2010, S. 546, S. 547 |
+| Art. 76 Abs. 2 | 09.11.2009 | 01.01.2011 | geändert | Abl. 2010, S. 546, S. 547 |
+| Art. 77 Abs. 2 | 09.11.2009 | 01.01.2011 | aufgehoben | Abl. 2010, S. 546, S. 547 |
+| Art. 78 Abs. 3 | 17.05.2004 | 01.01.2005 | geändert | Abl. 2004, S. 1798, S. 1824 |
+| Art. 78 Abs. 4 | 17.05.2004 | 01.01.2005 | geändert | Abl. 2004, S. 1798, S. 1824 |
+| Art. T1 | 24.11.2024 | 24.11.2024 | eingefügt | 2025-33 |
+
+[^1]: In Kraft getreten am 1. Januar 2003 (Amtsblatt 2002, S. 1974).
+[^2]: Art. 5 der Verfassung des Kantons Schaffhausen vom 24. März 1876 bleibt vorläufig in Kraft (Amtsblatt 2002, S. 1974).
+[^3]: Amtsblatt 2002, S. 1975.
+[^4]: BBI 2021 1492.
