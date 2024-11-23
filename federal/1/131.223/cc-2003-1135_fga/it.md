@@ -4,8 +4,8 @@ sr: "131.223"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/1135_fga"
 title: "Costituzione del Cantone di Sciaffusa, del 17 giugno 2002"
 lang: "it"
-version: "2021-09-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1135_fga/20210921/it/xml/fedlex-data-admin-ch-eli-cc-2003-1135_fga-20210921-it-xml-2.xml"
+version: "2024-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1135_fga/20241124/it/xml/fedlex-data-admin-ch-eli-cc-2003-1135_fga-20241124-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduzione[^1]
 
 Costituzione<br>del Cantone di Sciaffusa
 
-del 17 giugno 2002 (Stato 21 settembre 2021)[^2]
+del 17 giugno 2002 (Stato 24 novembre 2024)[^2]
 
 Il Popolo del Cantone di Sciaffusa,
 
@@ -400,7 +400,9 @@ Gli aventi diritto di voto possono chiedere che siano sottoposti al voto del Pop
 
 I partiti contribuiscono alla formazione dell’opinione e della volontà degli aventi diritto di voto.
 
-###### Art. 37a[^5]
+### Trasparenza del finanziamento delle elezioni, delle votazioni e dei partiti[^5]
+
+###### Art. 37a[^6]
 
 <sup>1</sup>
 
@@ -410,13 +412,28 @@ Le persone fisiche o giuridiche, quali tutti i partiti e altri gruppi politici, 
 - b. la ragione sociale delle persone giuridiche che hanno partecipato al finanziamento, con l’indicazione dell’importo versato;
 - c. l’identità delle persone fisiche che hanno partecipato al finanziamento, con l’indicazione dell’importo versato; sono esclusi i donatori le cui liberalità non superano complessivamente 3000 franchi per anno civile.
 
+<sup>1bis</sup>
+
+Sono esentate dagli obblighi di trasparenza di cui al capoverso 1:
+
+- a. le campagne in vista di votazioni o elezioni comunali nei Comuni con meno di 3000 abitanti;
+- b. le campagne in vista di votazioni o elezioni le cui spese ammontano complessivamente a meno di 3000 franchi.[^7]
+
+<sup>1ter</sup> L’accettazione di liberalità anonime è vietata.[^8]
+
 <sup>2</sup> Al momento di annunciare la loro candidatura, i candidati a un mandato pubblico sul piano cantonale come pure a livello esecutivo e legislativo comunale segnalano le loro relazioni d’interesse.
+
+<sup>2bis</sup> Sono esentati dagli obblighi di trasparenza di cui al capoverso 2 i candidati a un mandato pubblico sul piano comunale nei Comuni con meno di 3000 abitanti.[^9]
+
+<sup>2ter</sup> I capoversi 1 e 2 si applicano anche alle elezioni del Consiglio nazionale.[^10]
 
 <sup>3</sup> All’inizio dell’anno civile chi è stato eletto per un mandato pubblico ai sensi del capoverso 2 segnala le sue relazioni d’interesse.
 
 <sup>4</sup> L’amministrazione cantonale o un ente indipendente verificano la correttezza delle informazioni fornite secondo i capoversi 1–3 e compilano un registro pubblico accessibile sul sito Internet del Cantone di Sciaffusa.
 
 <sup>5</sup> Le persone candidate o elette a un mandato pubblico, nonché le persone fisiche o giuridiche, i partiti, i gruppi politici, i comitati di campagne, i gruppi di interesse e altre organizzazioni che violano gli obblighi di cui ai capoversi 1–3 sono puniti con una multa.
+
+<sup>5bis</sup> Le donazioni ai partiti politici che violano gli obblighi di trasparenza non sono fiscalmente deducibili.[^11]
 
 <sup>6</sup> La legge disciplina i particolari. Tiene conto in particolare del segreto professionale.
 
@@ -444,8 +461,9 @@ Le persone fisiche o giuridiche, quali tutti i partiti e altri gruppi politici, 
 
 ###### Art. 40
 
-- [tab] <sup>1</sup> Sono eleggibili al Gran Consiglio, al Consiglio di Stato e al Consiglio degli Stati i cittadini svizzeri d’ambo i sessi che hanno diritto di voto nel Cantone.[^6]
-- [tab] <sup>1bis</sup>Sono eleggibili al Tribunale d’appello e al Tribunale cantonale i cittadini svizzeri maggiorenni d’ambo i sessi. Dall’entrata in funzione, devono essere domiciliati nel Cantone di Sciaffusa.[^7]
+<sup>1</sup> Sono eleggibili al Gran Consiglio, al Consiglio di Stato e al Consiglio degli Stati i cittadini svizzeri d’ambo i sessi che hanno diritto di voto nel Cantone.[^12]
+
+<sup>1bis</sup> Sono eleggibili al Tribunale d’appello e al Tribunale cantonale i cittadini svizzeri maggiorenni d’ambo i sessi. Dall’entrata in funzione, devono essere domiciliati nel Cantone di Sciaffusa.[^13]
 
 <sup>2</sup> La legge disciplina le condizioni di eleggibilità a membro di altre autorità e le condizioni di nomina per il personale dell’amministrazione cantonale e delle autorità incaricate dell’amministrazione della giustizia. Per quest’ultime autorità, essa può prevedere requisiti supplementari.
 
@@ -473,7 +491,7 @@ Nessuno può far parte simultaneamente:
 
 ### Incompatibilità personali
 
-###### Art. 43[^8]
+###### Art. 43[^14]
 
 Non possono appartenere simultaneamente alla stessa autorità, eccettuati il Gran Consiglio, i parlamenti comunali e la Costituente: i coniugi, i partner in unione domestica registrata, i concubini, genitori e figli, fratelli e sorelle.
 
@@ -566,7 +584,7 @@ Tutte le norme importanti di diritto devono essere emanate in forma di legge. Vi
 
 ###### Art. 52
 
-<sup>1</sup> Il Gran Consiglio, composto di 60 membri, esercita il potere supremo, fatti salvi i diritti del Popolo.[^9]
+<sup>1</sup> Il Gran Consiglio, composto di 60 membri, esercita il potere supremo, fatti salvi i diritti del Popolo.[^15]
 
 <sup>2</sup> Esso è l’autorità legislativa e esercita l’alta vigilanza sugli organi statali del Cantone.
 
@@ -598,7 +616,7 @@ Tutte le norme importanti di diritto devono essere emanate in forma di legge. Vi
 
 <sup>1</sup> Il Gran Consiglio esercita l’alta vigilanza sul Consiglio di Stato, <br>sull’amministrazione e sugli altri titolari di compiti pubblici, nonché sulle autorità giudiziarie. La legge determina i diritti d’informazione e i poteri investigativi necessari all’esercizio dell’alta vigilanza.
 
-<sup>2</sup> Il Gran Consiglio esamina e approva i rendiconti del Consiglio di Stato, del Tribunale d’appello e del Consiglio della magistratura.[^10]
+<sup>2</sup> Il Gran Consiglio esamina e approva i rendiconti del Consiglio di Stato, del Tribunale d’appello e del Consiglio della magistratura.[^16]
 
 <sup>3</sup> Esso può prevedere una verifica indipendente dell’efficacia dei provvedimenti cantonali.
 
@@ -767,7 +785,7 @@ Il Consiglio di Stato:
 
 <sup>1</sup> Il Consiglio di Stato può delegare le sue attribuzioni decisionali ad altri organi, se la legge gliene conferisce la facoltà. Senza che la legge gliene conferisca la facoltà, può, mediante ordinanza, delegare le attribuzioni dei dipartimenti a servizi subalterni.
 
-<sup>2</sup> Rimane salvo il diritto del Consiglio di Stato di impartire istruzioni a tutti gli organi amministrativi; ne sono eccettuate in particolare le attività giurisprudenziali delle autorità amministrative, nonché il perseguimento penale ad opera del pubblico ministero.[^11]
+<sup>2</sup> Rimane salvo il diritto del Consiglio di Stato di impartire istruzioni a tutti gli organi amministrativi; ne sono eccettuate in particolare le attività giurisprudenziali delle autorità amministrative, nonché il perseguimento penale ad opera del pubblico ministero.[^17]
 
 ## 4.6 A Autorità incaricate dell’amministrazione della giustizia
 
@@ -787,9 +805,9 @@ Il Consiglio di Stato:
 
 <sup>1</sup> Le autorità incaricate dell’amministrazione della giustizia e le loro procedure sono strutturate in modo chiaro e semplice dalla legge.
 
-<sup>2</sup> La legge può prevedere giurisdizioni particolari per certi settori e prevedere altresì che si faccia capo a giudici specializzati.[^12]
+<sup>2</sup> La legge può prevedere giurisdizioni particolari per certi settori e prevedere altresì che si faccia capo a giudici specializzati.[^18]
 
-<sup>3</sup> …[^13]
+<sup>3</sup> ...[^19]
 
 ### Elezioni e nomine
 
@@ -797,7 +815,7 @@ Il Consiglio di Stato:
 
 <sup>1</sup> Il Gran Consiglio elegge i membri e i membri supplenti dei tribunali e delle altre autorità incaricate dell’amministrazione della giustizia, per quanto la Costituzione e la legge lo prevedano.
 
-<sup>2</sup> Gli altri membri delle autorità incaricate dell’amministrazione della giustizia e i loro collaboratori sono nominati dal Tribunale d’appello o dal Tribunale cantonale. Il Tribunale d’appello può delegare la nomina dei propri collaboratori.[^14]
+<sup>2</sup> Gli altri membri delle autorità incaricate dell’amministrazione della giustizia e i loro collaboratori sono nominati dal Tribunale d’appello o dal Tribunale cantonale. Il Tribunale d’appello può delegare la nomina dei propri collaboratori.[^20]
 
 ### Assistenza legale, <br>informazioni giuridiche
 
@@ -807,15 +825,15 @@ Il Consiglio di Stato:
 
 <sup>2</sup> Il Cantone può sostenere servizi privati d’informazioni giuridiche gratuite.
 
-###### Art. 75[^15]
+###### Art. 75[^21]
 
 ### Autorità di perseguimento penale
 
 ###### Art. 76
 
-<sup>1</sup> …[^16]
+<sup>1</sup> ...[^22]
 
-<sup>2</sup> Ferma restando la possibilità d’impugnazione presso un’autorità giudiziaria, la legge può autorizzare anche le autorità amministrative del Cantone e dei Comuni ad infliggere multe in caso di contravvenzioni.[^17]
+<sup>2</sup> Ferma restando la possibilità d’impugnazione presso un’autorità giudiziaria, la legge può autorizzare anche le autorità amministrative del Cantone e dei Comuni ad infliggere multe in caso di contravvenzioni.[^23]
 
 <sup>3</sup> Le autorità di perseguimento penale con funzioni non primariamente giudiziali possono essere sottoposte alla vigilanza del Consiglio di Stato.
 
@@ -825,7 +843,7 @@ Il Consiglio di Stato:
 
 <sup>1</sup> Il Tribunale cantonale giudica le cause civili e penali che la legge lo incarica di trattare in primo grado o definitivamente.
 
-<sup>2</sup> …[^18]
+<sup>2</sup> …[^24]
 
 ### Tribunale d’appello
 
@@ -835,9 +853,9 @@ Il Consiglio di Stato:
 
 <sup>2</sup> Esso dirime le controversie di diritto pubblico e amministrativo conformemente alla Costituzione e alla legge, nonché i conflitti di competenza tra autorità amministrative e autorità incaricate dell’amministrazione della giustizia.
 
-<sup>3</sup> Il Tribunale d’appello è autorità di vigilanza riguardo a tutti i tribunali del Cantone e riguardo alle altre autorità incaricate dell’amministrazione della giustizia che la legge sottopone alla sua vigilanza.[^19]
+<sup>3</sup> Il Tribunale d’appello è autorità di vigilanza riguardo a tutti i tribunali del Cantone e riguardo alle altre autorità incaricate dell’amministrazione della giustizia che la legge sottopone alla sua vigilanza.[^25]
 
-<sup>4</sup> In mancanza di disposizioni di legge o laddove la legge gliene conferisce la facoltà, il Tribunale d’appello emana le ordinanze necessarie all’esercizio dell’attività giudiziaria.[^20]
+<sup>4</sup> In mancanza di disposizioni di legge o laddove la legge gliene conferisce la facoltà, il Tribunale d’appello emana le ordinanze necessarie all’esercizio dell’attività giudiziaria.[^26]
 
 # 5 C Compiti pubblici
 
@@ -1251,6 +1269,12 @@ Le disposizioni del diritto attualmente in vigore contrarie alla presente Costit
 ###### Art. 123
 
 La presente Costituzione è pubblicata nel Bollettino ufficiale e integrata nella Raccolta cantonale delle leggi.
+
+# Disposizioni transitorie concernenti l’articolo 37a[^27]
+
+<sup>1</sup> L’articolo 37*a* entra immediatamente in vigore nella sua versione adottata nella votazione del 9 febbraio 2020 e integrata dai capoversi 1<sup>bis</sup>, 1<sup>ter</sup>, 2<sup>bis</sup>, 2<sup>ter</sup> e 5<sup>bis</sup>.
+
+<sup>2</sup> Con l’adozione dell’articolo 37*a* capoversi 1<sup>bis</sup>, 1<sup>ter</sup>, 2<sup>bis</sup>, 2<sup>ter</sup> e 5<sup>bis</sup>, e fino all’entrata in vigore delle disposizioni d’esecuzione cantonali, le norme federali sulla trasparenza si applicano per analogia a titolo sussidiario, nella fattispecie gli articoli 76*b**˗*76*j* della legge federale sui diritti politici[^28] e l’articolo 11 della legge sul Parlamento[^29]. Se del caso, il Consiglio di Stato emana immediatamente disposizioni d’esecuzione complementari.
 
 # Indice delle materie
 
@@ -1745,6 +1769,13 @@ Elezioni 24ss
   - [tab] – Consiglio di Stato 26
   - [tab] – Gran Consiglio 26
 
+Finanziamento
+
+- [tab] – delle
+  - [tab] – elezioni 37*a*
+  - [tab] – votazioni 37*a*
+  - [tab] – dei partiti 37*a*
+
 Giudice(i)
 
 - [tab] – autorità di perseguimento penale 76
@@ -2005,7 +2036,7 @@ Pace
 - [tab] – elezione del giudice di 75
 - [tab] – mediazione 75
 
-Partiti 37
+Partiti 25, 37, 37*a*
 
 Periodo amministrativo
 
@@ -2160,6 +2191,13 @@ Territorio
 - [tab] – occupazione razionale del 82
 - [tab] – votazioni popolari obbligatorie 32
 
+Trasparenza del finanziamento
+
+- [tab] – delle
+  - [tab] – elezioni 37*a*
+  - [tab] – votazioni 37*a*
+- [tab] – dei partiti 37*a*
+
 Tribunale(i)
 
 - [tab] – approvazione dei rendiconti del Tribunale d’appello 55
@@ -2217,25 +2255,33 @@ Votazioni
 - [tab] – votazioni popolari 32ss
   - [tab] – facoltative 33
   - [tab] – obbligatorie 32
-  - [tab]
 
 [^1]: Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
-[^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
+[^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi.
 [^3]: Abrogato nella votazione popolare del 7 mar. 2010, con effetto dal 1° gen. 2011 . Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 3, 2010 7007).
 [^4]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° mag. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 3, 2008 5277).
-[^5]: Accettato nella votazione popolare del 9 feb. 2020, in vigore dal 9 feb. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 2, 1414).
-[^6]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 3, 2010 7007).
-[^7]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 3, 2010 7007).
-[^8]: Accettato nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 5, 2007 6913).
-[^9]: Accettato nella votazione popolare del 29 ago. 2004, in vigore dal 1° gen. 2009. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 4 2579).
-[^10]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 3, 2010 7007).
-[^11]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 3, 2010 7007).
+[^5]: Accettato nella votazione popolare del 24 nov. 2024, in vigore dal 24 nov. 2024. Garanzia dell’AF del 22 set. 2025 (FF 2025 2770 art. 4, 1707). V. anche le disp. trans. alla fine del testo.
+[^6]: Accettato nella votazione popolare del 9 feb. 2020, in vigore dal 9 feb. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 2, 1414).
+[^7]: Accettato nella votazione popolare del 24 nov. 2024, in vigore dal 24 nov. 2024. Garanzia dell’AF del 22 set. 2025 (FF 2025 2770 art. 4, 1707). V. anche le disp. trans. alla fine del testo.
+[^8]: Accettato nella votazione popolare del 24 nov. 2024, in vigore dal 24 nov. 2024. Garanzia dell’AF del 22 set. 2025 (FF 2025 2770 art. 4, 1707). V. anche le disp. trans. alla fine del testo.
+[^9]: Accettato nella votazione popolare del 24 nov. 2024, in vigore dal 24 nov. 2024. Garanzia dell’AF del 22 set. 2025 (FF 2025 2770 art. 4, 1707). V. anche le disp. trans. alla fine del testo.
+[^10]: Accettato nella votazione popolare del 24 nov. 2024, in vigore dal 24 nov. 2024. Garanzia dell’AF del 22 set. 2025 (FF 2025 2770 art. 4, 1707). V. anche le disp. trans. alla fine del testo.
+[^11]: Accettato nella votazione popolare del 24 nov. 2024, in vigore dal 24 nov. 2024. Garanzia dell’AF del 22 set. 2025 (FF 2025 2770 art. 4, 1707). V. anche le disp. trans. alla fine del testo.
 [^12]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 3, 2010 7007).
-[^13]: Abrogato nella votazione popolare del 7 mar. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 3, 2010 7007).
-[^14]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 3, 2010 7007).
-[^15]: Abrogato nella votazione popolare del 7 mar. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 3, 2010 7007).
-[^16]: Abrogato nella votazione popolare del 7 mar. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 3, 2010 7007).
+[^13]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 3, 2010 7007).
+[^14]: Accettato nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 5, 2007 6913).
+[^15]: Accettato nella votazione popolare del 29 ago. 2004, in vigore dal 1° gen. 2009. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 4 2579).
+[^16]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 3, 2010 7007).
 [^17]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 3, 2010 7007).
-[^18]: Abrogato nella votazione popolare del 7 mar. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 3, 2010 7007).
-[^19]: Accettato nella votazione popolare del 29 ago. 2004, in vigore dal 1° gen. 2009. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 4 2579).
-[^20]: Accettato nella votazione popolare del 29 ago. 2004, in vigore dal 1° gen. 2009. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 4 2579).
+[^18]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 3, 2010 7007).
+[^19]: Abrogato nella votazione popolare del 7 mar. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 3, 2010 7007).
+[^20]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 3, 2010 7007).
+[^21]: Abrogato nella votazione popolare del 7 mar. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 3, 2010 7007).
+[^22]: Abrogato nella votazione popolare del 7 mar. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 3, 2010 7007).
+[^23]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 3, 2010 7007).
+[^24]: Abrogato nella votazione popolare del 7 mar. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 3, 2010 7007).
+[^25]: Accettato nella votazione popolare del 29 ago. 2004, in vigore dal 1° gen. 2009. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 4 2579).
+[^26]: Accettato nella votazione popolare del 29 ago. 2004, in vigore dal 1° gen. 2009. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 4 2579).
+[^27]: Accettato nella votazione popolare del 24 nov. 2024, in vigore dal 24 nov. 2024. Garanzia dell’AF del 22 set. 2025 (FF 2025 2770 art. 4, 1707).
+[^28]: RS 161.1
+[^29]: RS 171.10

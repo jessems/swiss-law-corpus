@@ -4,8 +4,8 @@ sr: "131.223"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/1135_fga"
 title: "Constitution du canton de Schaffhouse, du 17 juin 2002"
 lang: "fr"
-version: "2021-09-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1135_fga/20210921/fr/xml/fedlex-data-admin-ch-eli-cc-2003-1135_fga-20210921-fr-xml-2.xml"
+version: "2024-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1135_fga/20241124/fr/xml/fedlex-data-admin-ch-eli-cc-2003-1135_fga-20241124-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduction[^1]
 
 Constitution <br>du canton de Schaffhouse
 
-du 17 juin 2002 (État le 21 septembre 2021)[^2]
+du 17 juin 2002 (État le 24 novembre 2024)[^2]
 
 Responsable devant Dieu envers l’homme et la nature, le peuple du canton de Schaffhouse
 
@@ -117,7 +117,9 @@ La dignité humaine doit être respectée et protégée. Elle constitue la base 
 
 ###### Art. 12
 
-<sup>1</sup> Les libertés fondamentales sont garanties, notamment
+<sup>1</sup>
+
+Les libertés fondamentales sont garanties, notamment:
 
 - a. la liberté personnelle
 - b. la protection de la sphère privée
@@ -204,7 +206,9 @@ Les personnes qui, suite à une infraction, ont été atteintes dans leur intég
 
 ###### Art. 22
 
-<sup>1</sup> Le canton et les communes s’engagent, en complément de la responsabilité individuelle et de l’initiative privée, à ce que
+<sup>1</sup>
+
+Le canton et les communes s’engagent, en complément de la responsabilité individuelle et de l’initiative privée, à ce que:
 
 - a. toute personne bénéficie de la sécurité sociale
 - b. toute personne bénéficie des soins nécessaires à sa santé
@@ -240,7 +244,7 @@ Les personnes qui, suite à une infraction, ont été atteintes dans leur intég
 
 ###### Art. 24
 
-Les électeurs élisent
+Les électeurs élisent:
 
 - a. le Grand Conseil
 - b. le Conseil d’État
@@ -274,7 +278,9 @@ Les électeurs élisent
 
 ###### Art. 27
 
-<sup>1</sup> Par une initiative populaire, 1000 électeurs peuvent demander
+<sup>1</sup>
+
+Par une initiative populaire, 1000 électeurs peuvent demander:
 
 - a. la révision totale ou partielle de la Constitution
 - b. l’adoption, la modification ou l’abrogation d’une loi
@@ -289,7 +295,9 @@ Les électeurs élisent
 
 <sup>1</sup> Le Conseil d’État statue sur l’aboutissement d’une initiative populaire.
 
-<sup>2</sup> Le Grand Conseil se prononce sur la validité d’une initiative populaire. Celle-ci sera entièrement ou partiellement invalidée
+<sup>2</sup>
+
+Le Grand Conseil se prononce sur la validité d’une initiative populaire. Celle-ci sera entièrement ou partiellement invalidée:
 
 - a. si elle viole le droit supérieur
 - b. si elle est inexécutable
@@ -331,7 +339,7 @@ Les électeurs élisent
 
 ###### Art. 32
 
-Sont obligatoirement soumis au vote du peuple
+Sont obligatoirement soumis au vote du peuple:
 
 - a. les modifications de la Constitution
 - b. les traités internationaux et les conventions intercantonales qui sont directement applicables et qui dérogent à la Constitution
@@ -347,7 +355,9 @@ Sont obligatoirement soumis au vote du peuple
 
 ###### Art. 33
 
-<sup>1</sup> Les électeurs peuvent demander que soient soumis au vote du peuple
+<sup>1</sup>
+
+Les électeurs peuvent demander que soient soumis au vote du peuple:
 
 - a. les lois qui ont été approuvées par quatre cinquièmes au moins des membres du Grand Conseil présents au moment du vote
 - b. les traités internationaux et les conventions intercantonales directement applicables qui ont le caractère d’une loi
@@ -388,7 +398,9 @@ Sont obligatoirement soumis au vote du peuple
 
 Les partis politiques contribuent à la formation de l’opinion et de la volonté des électeurs.
 
-###### Art. 37a[^5]
+### Transparence du financement des élections, des votations et des partis[^5]
+
+###### Art. 37a[^6]
 
 <sup>1</sup>
 
@@ -398,13 +410,28 @@ Les personnes physiques ou morales, telles que tous les partis et autres groupem
 - b. la raison sociale des personnes morales ayant participé au financement, y compris les montants versés;
 - c. l’identité des personnes physiques ayant participé au financement, y compris les montants versés; sont exclus les donateurs dont les versements n’excèdent pas 3000 francs par année civile.
 
+<sup>1bis</sup>
+
+Sont exclues des obligations de transparence visées à l’al. 1:
+
+- a. les campagnes d’élection et de votation communales dans les communes de moins de 3000 habitants;
+- b. les campagnes d’élection et de votation dont les dépenses s’élèvent à moins de 3000 francs au total.[^7]
+
+<sup>1ter</sup> L’acceptation de libéralités anonymes est interdite.<sup>2</sup> Les candidats à des fonctions publiques au niveau du canton et à des fonctions exécutives ou législatives au niveau des communes signalent leurs liens d’intérêts au moment où ils posent leur candidature.[^8]
+
 <sup>2</sup> Les candidats à des fonctions publiques au niveau du canton et à des fonctions exécutives ou législatives au niveau des communes signalent leurs liens d’intérêts au moment où ils posent leur candidature.
+
+<sup>2bis</sup> Sont exclus des obligations de transparence visées à l’al. 2 les candidats à des fonctions communales dans les communes de moins de 3000 habitants.[^9]
+
+<sup>2ter</sup> Les al. 1 et 2 s’appliquent également aux élections au Conseil national.[^10]
 
 <sup>3</sup> Les personnes élues à une fonction publique signalent leurs liens d’intérêt au début de l’année civile conformément à l’al. 2.
 
 <sup>4</sup> L’administration cantonale ou un service indépendant vérifie l’exactitude des données fournies conformément aux al. 1 à 3 et établit un registre public accessible sur le site Internet du canton de Schaffhouse.
 
 <sup>5</sup> Les infractions commises par des candidats ou des élus ainsi que des personnes physiques ou morales, des partis, des groupements politiques, des comités de campagne, des lobbys ou d’autres organisations aux obligations prévues aux al. 1 à 3 de la présente disposition sont punis de l’amende.
+
+<sup>5bis</sup> Les donations aux partis politiques contrevenant aux obligations de transparence ne sont pas déductibles fiscalement.[^11]
 
 <sup>6</sup> La loi règle les modalités. Elle tient notamment compte du secret professionnel.
 
@@ -432,9 +459,9 @@ Les personnes physiques ou morales, telles que tous les partis et autres groupem
 
 ###### Art. 40
 
-<sup>1</sup> Tous les citoyens suisses ayant le droit de vote dans le canton sont éligibles au Grand Conseil, au Conseil d’État et au Conseil des États.[^6]
+<sup>1</sup> Tous les citoyens suisses ayant le droit de vote dans le canton sont éligibles au Grand Conseil, au Conseil d’État et au Conseil des États.[^12]
 
-- [tab] <sup>1bis</sup> Tous les citoyens suisses majeurs sont éligibles à la Cour suprême et au Tribunal cantonal. Ils doivent être domiciliés dans le canton de Schaffhouse dès leur entrée en fonction.[^7]
+<sup>1bis</sup> Tous les citoyens suisses majeurs sont éligibles à la Cour suprême et au Tribunal cantonal. Ils doivent être domiciliés dans le canton de Schaffhouse dès leur entrée en fonction.[^13]
 
 <sup>2</sup> La loi règle les conditions d’éligibilité des autres membres des autorités et les conditions de nomination du personnel de l’administration cantonale et des autorités judiciaires. Elle peut prévoir des exigences supplémentaires pour les autorités judiciaires.
 
@@ -448,7 +475,9 @@ Les membres du Grand Conseil, du Conseil d’État, des autorités judiciaires e
 
 ###### Art. 42
 
-<sup>1</sup> Nul ne peut simultanément faire partie
+<sup>1</sup>
+
+Nul ne peut simultanément faire partie:
 
 - a. du Grand Conseil, du Conseil d’État et d’une autorité judiciaire cantonale
 - b. du Conseil d’État, du Conseil national et du Conseil des États
@@ -460,7 +489,7 @@ Les membres du Grand Conseil, du Conseil d’État, des autorités judiciaires e
 
 ### Incompatibilités personnelles
 
-###### Art. 43[^8]
+###### Art. 43[^14]
 
 Ne peuvent appartenir simultanément à la même autorité, le Grand Conseil, les législatifs communaux et l’Assemblée constituante exceptés, les conjoints, les partenaires enregistrés, les concubins, les parents et leurs enfants, les frères et sœurs.
 
@@ -528,7 +557,7 @@ Avant leur entrée en fonctions, les membres des autorités s’engagent à resp
 
 ###### Art. 50
 
-Toutes les règles de droit importantes doivent être édictées sous forme de loi. En font partie les dispositions pour lesquelles la Constitution prévoit expressément la forme de la loi, ainsi que les dispositions fondamentales relatives
+Toutes les règles de droit importantes doivent être édictées sous forme de loi. En font partie les dispositions pour lesquelles la Constitution prévoit expressément la forme de la loi, ainsi que les dispositions fondamentales relatives:
 
 - a. aux droits populaires
 - b. à la restriction des droits constitutionnels
@@ -553,7 +582,7 @@ Toutes les règles de droit importantes doivent être édictées sous forme de l
 
 ###### Art. 52
 
-<sup>1</sup> Composé de 60 membres, le Grand Conseil exerce le pouvoir suprême, sous réserve des droits populaires.[^9]
+<sup>1</sup> Composé de 60 membres, le Grand Conseil exerce le pouvoir suprême, sous réserve des droits populaires.[^15]
 
 <sup>2</sup> Il est l’autorité législative et exerce la haute surveillance sur les organes cantonaux de l’État.
 
@@ -585,7 +614,7 @@ Toutes les règles de droit importantes doivent être édictées sous forme de l
 
 <sup>1</sup> Le Grand Conseil exerce la haute surveillance sur le Conseil d’État, sur l’administration, sur les autres organismes chargés de tâches publiques et sur les autorités judiciaires. La loi détermine les droits d’information et les compétences d’investigation nécessaires à l’exercice de la haute surveillance.
 
-<sup>2</sup> Le Grand Conseil examine et approuve les rapports de gestion du Conseil d’État, de la Cour suprême et du Conseil de la magistrature.[^10]
+<sup>2</sup> Le Grand Conseil examine et approuve les rapports de gestion du Conseil d’État, de la Cour suprême et du Conseil de la magistrature.[^16]
 
 <sup>3</sup> Il peut prévoir une évaluation indépendante, portant sur l’efficacité des mesures cantonales.
 
@@ -603,7 +632,9 @@ Toutes les règles de droit importantes doivent être édictées sous forme de l
 
 ###### Art. 57
 
-<sup>1</sup> Le Grand Conseil
+<sup>1</sup>
+
+Le Grand Conseil:
 
 - a. arrête les objets soumis à la votation populaire, à l’exception de la demande de révocation du Grand Conseil
 - b. décide du recours au référendum facultatif avec d’autres cantons et du dépôt, au niveau fédéral, d’une initiative du canton
@@ -701,7 +732,9 @@ Les membres du Conseil d’État ne peuvent exercer une activité lucrative priv
 
 <sup>2</sup> Il arrête le budget et le compte d’État à l’intention du Grand Conseil.
 
-<sup>3</sup> Il arrête
+<sup>3</sup>
+
+Il arrête:
 
 - a. les dépenses nouvelles uniques jusqu’à concurrence de 100 000 francs et les dépenses annuelles nouvelles jusqu’à concurrence de 20 000 francs
 - b. les actes de disposition concernant les biens-fonds du patrimoine financier jusqu’à concurrence d’un million de francs.
@@ -712,7 +745,7 @@ Les membres du Conseil d’État ne peuvent exercer une activité lucrative priv
 
 ###### Art. 67
 
-Le Conseil d’État
+Le Conseil d’État:
 
 - a. représente le canton à l’extérieur et à l’intérieur
 - b. répond du maintien de la sécurité et de l’ordre publics
@@ -750,7 +783,7 @@ Le Conseil d’État
 
 <sup>1</sup> Le Conseil d’État peut déléguer ses compétences décisionnelles à d’autres organes, si la loi l’y autorise. Il peut, par voie d’ordonnance, déléguer les compétences des départements à des services subalternes sans qu’une loi ne l’y autorise expressément.
 
-<sup>2</sup> Le droit du Conseil d’État de donner des instructions à tous les organes administratifs demeure réservé; en sont exceptées en particulier les activités juridictionnelles des autorités administratives et les activités de poursuite du ministère public.[^11]
+<sup>2</sup> Le droit du Conseil d’État de donner des instructions à tous les organes administratifs demeure réservé; en sont exceptées en particulier les activités juridictionnelles des autorités administratives et les activités de poursuite du ministère public.[^17]
 
 ## 4.6 A Autorités judiciaires
 
@@ -770,9 +803,9 @@ Le Conseil d’État
 
 <sup>1</sup> La loi prévoit une organisation simple et compréhensible des autorités judiciaires et de leurs procédures.
 
-<sup>2</sup> Pour certains domaines, la loi peut prévoir des instances judiciaires particulières et le recours à des juges spécialisés.[^12]
+<sup>2</sup> Pour certains domaines, la loi peut prévoir des instances judiciaires particulières et le recours à des juges spécialisés.[^18]
 
-<sup>3</sup> …[^13]
+<sup>3</sup> …[^19]
 
 ### Élections et nominations
 
@@ -780,7 +813,7 @@ Le Conseil d’État
 
 <sup>1</sup> Le Grand Conseil élit les membres et les membres suppléants des tribunaux et des autres autorités judiciaires, dans la mesure où la Constitution et la loi le prévoient.
 
-<sup>2</sup> Les autres membres des autorités judiciaires et leurs collaborateurs sont nommés par la Cour suprême ou par le Tribunal cantonal. La Cour suprême peut déléguer la nomination de ses collaborateurs.[^14]
+<sup>2</sup> Les autres membres des autorités judiciaires et leurs collaborateurs sont nommés par la Cour suprême ou par le Tribunal cantonal. La Cour suprême peut déléguer la nomination de ses collaborateurs.[^20]
 
 ### Assistance, informations juridiques
 
@@ -790,15 +823,15 @@ Le Conseil d’État
 
 <sup>2</sup> Le canton peut soutenir des services d’informations juridiques privés offrant leurs services gratuitement.
 
-###### Art. 75[^15]
+###### Art. 75[^21]
 
 ### Autorités de poursuite pénale
 
 ###### Art. 76
 
-<sup>1</sup> …[^16]
+<sup>1</sup> …[^22]
 
-<sup>2</sup> Sauf dans les cas où la cause doit être déférée à un tribunal, la loi peut confier à des autorités administratives du canton ou des communes la répression des contraventions par l’amende.[^17]
+<sup>2</sup> Sauf dans les cas où la cause doit être déférée à un tribunal, la loi peut confier à des autorités administratives du canton ou des communes la répression des contraventions par l’amende.[^23]
 
 <sup>3</sup> Les autorités de poursuite pénale dont la fonction première n’est pas judiciaire peuvent être soumises à la surveillance du Conseil d’État.
 
@@ -808,7 +841,7 @@ Le Conseil d’État
 
 <sup>1</sup> Le Tribunal cantonal connaît des affaires civiles ou pénales que la loi le charge de traiter en première instance ou définitivement.
 
-<sup>2</sup> …[^18]
+<sup>2</sup> …[^24]
 
 ### Cour suprême
 
@@ -818,9 +851,9 @@ Le Conseil d’État
 
 <sup>2</sup> Elle tranche les litiges de droit public ou de droit administratif conformément à la Constitution et à la loi, ainsi que les conflits de compétence entre les autorités administratives et judiciaires.
 
-<sup>3</sup> Elle est l’autorité de surveillance de tous les tribunaux du canton et de toutes les autres autorités judiciaires que la loi soumet à sa surveillance.[^19]
+<sup>3</sup> Elle est l’autorité de surveillance de tous les tribunaux du canton et de toutes les autres autorités judiciaires que la loi soumet à sa surveillance.[^25]
 
-<sup>4</sup> S’il n’existe pas de dispositions légales ou s’il existe une délégation de compétence, la Cour suprême édicte les ordonnances nécessaires à l’exercice de l’activité juridictionnelle.[^20]
+<sup>4</sup> S’il n’existe pas de dispositions légales ou s’il existe une délégation de compétence, la Cour suprême édicte les ordonnances nécessaires à l’exercice de l’activité juridictionnelle.[^26]
 
 # 5 T Tâches publiques
 
@@ -832,7 +865,9 @@ Le Conseil d’État
 
 <sup>1</sup> Dans l’accomplissement de ses tâches, le canton oriente son action en fonction des besoins et du bien-être de tous.
 
-<sup>2</sup> Le canton ne s’acquitte d’une tâche que
+<sup>2</sup>
+
+Le canton ne s’acquitte d’une tâche que:
 
 - a. si l’offre privée est insuffisante, ou
 - b. si les communes sont dans l’incapacité de remplir cette tâche de manière économique et efficace, ou
@@ -1012,7 +1047,7 @@ Le canton peut, dans l’intérêt de l’économie régionale, gérer une banqu
 
 ###### Art. 98
 
-Le canton tire ses ressources notamment
+Le canton tire ses ressources notamment:
 
 - a. de la perception d’impôts et d’autres taxes
 - b. des rendements de son patrimoine
@@ -1231,7 +1266,13 @@ Les dispositions du droit en vigueur qui sont contraires à la présente Constit
 
 ###### Art. 123
 
-La Constitution est publiée au journal officiel et intégrée dans le recueil des lois cantonales.<br>
+La Constitution est publiée au journal officiel et intégrée dans le recueil des lois cantonales.
+
+# Dispositions transitoires relatives à l’art. 37a[^27]
+
+<sup>1</sup> L’art. 37*a* tel qu’adopté lors de la votation du 9 février 2020 et complété par les al. 1<sup>bis</sup>, 1<sup>ter</sup>, 2<sup>bis</sup>, 2<sup>ter</sup> et 5<sup>bis</sup> entre en vigueur immédiatement.
+
+<sup>2</sup> Dès l’adoption de l’art. 37*a*, al. 1<sup>bis</sup>, 1<sup>ter</sup>, 2<sup>bis</sup>, 2<sup>ter</sup> et 5<sup>bis</sup>, et jusqu’à l’entrée en vigueur des dispositions d’exécution cantonales, les dispositions fédérales sur la transparence s’appliquent par analogie à titre subsidiaire, notamment les art. 76*b* à 76*j* de la loi fédérale sur les droits politiques[^28] et l’art. 11 de la loi sur l’Assemblée fédérale[^29]. Si nécessaire, le Conseil d’État adopte immédiatement les dispositions d’exécution complémentaires.<br>
 
 # Index des matières
 
@@ -1515,6 +1556,8 @@ Ecclésiastiques 111<sup>2</sup>
 - – scrutin majoritaire 25<sup>4</sup>
 - – scrutin proportionnel 25<sup>1</sup>
 
+**Élection**, transparence du financement 37*a*
+
 **Éligibilité** 40
 
 **Emprunts**
@@ -1673,6 +1716,8 @@ Juges
 
 - – incompatibilités personnelles 43
 
+Partis politiques, transparence du financement 37*a*
+
 Pétitions
 
 - – droit de pétition 19
@@ -1688,7 +1733,7 @@ Peuple
 - – initiative populaire 27–30, 32<sup>d</sup>, 122
 - – motion populaire 31
 - – relations culturelles entre les différentes communautés 91<sup>d</sup>
-- – votation populaire 27<sup>1c</sup>, 29<sup>1</sup>, 32–35, 53<sup>2,3</sup>, 57<sup>1a</sup>
+- – votation populaire 27<sup>1c</sup>, 29<sup>1</sup>, 32–35, 37*a*, 53<sup>2,3</sup>, 57<sup>1a</sup>
 
 **Population**
 
@@ -1766,6 +1811,8 @@ Taxes
 - – forme de loi 50<sup>d</sup>
 - – perception d’impôts 98<sup>a</sup>
 
+Transparence du financement des élections, des votations et des partis 37*a*
+
 Tribunaux
 
 - – généralités 71–78, 121
@@ -1788,22 +1835,31 @@ Tribunaux
 **Votation populaire** v. Peuple / votation populaire
 
 [^1]: Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent recueil.
-[^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
+[^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale.
 [^3]: Abrogé en votation populaire du 7 mars 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 3, 2010 7239).
 [^4]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er mai 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1, ch. 3, 2008 5497).
-[^5]: Accepté en votation populaire du 9 fév. 2020, en vigueur depuis le 9 fév. 2020. Garantie de l’Ass. féd. du 21 sept. 2021 (FF 2021 2340 art. 2, 1414).
-[^6]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 3, 2010 7239).
-[^7]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 3, 2010 7239).
-[^8]: Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1, ch. 5, 2007 7197).
-[^9]: Accepté en votation populaire du 29 août 2004, en vigueur depuis le 1er janv. 2009. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1, ch. 4 2715).
-[^10]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 3, 2010 7239).
-[^11]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 3, 2010 7239).
+[^5]: Accepté en votation populaire du 24 nov. 2024, en vigueur depuis le 24 nov. 2024. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 4, 1707). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^6]: Accepté en votation populaire du 9 fév. 2020, en vigueur depuis le 9 fév. 2020. Garantie de l’Ass. féd. du 21 sept. 2021 (FF 2021 2340 art. 2, 1414).
+[^7]: Accepté en votation populaire du 24 nov. 2024, en vigueur depuis le 24 nov. 2024. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 4, 1707). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^8]: Accepté en votation populaire du 24 nov. 2024, en vigueur depuis le 24 nov. 2024. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 4, 1707). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^9]: Accepté en votation populaire du 24 nov. 2024, en vigueur depuis le 24 nov. 2024. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 4, 1707). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^10]: Accepté en votation populaire du 24 nov. 2024, en vigueur depuis le 24 nov. 2024. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 4, 1707). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^11]: Accepté en votation populaire du 24 nov. 2024, en vigueur depuis le 24 nov. 2024. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 4, 1707). Voir aussi les disp. trans. de cette mod. à la fin du texte.
 [^12]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 3, 2010 7239).
-[^13]: Abrogé en votation populaire du 7 mars 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 3, 2010 7239).
-[^14]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 3, 2010 7239).
-[^15]: Abrogé en votation populaire du 7 mars 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 3, 2010 7239).
-[^16]: Abrogé en votation populaire du 7 mars 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 3, 2010 7239).
+[^13]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 3, 2010 7239).
+[^14]: Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1, ch. 5, 2007 7197).
+[^15]: Accepté en votation populaire du 29 août 2004, en vigueur depuis le 1er janv. 2009. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1, ch. 4 2715).
+[^16]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 3, 2010 7239).
 [^17]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 3, 2010 7239).
-[^18]: Abrogé en votation populaire du 7 mars 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 3, 2010 7239).
-[^19]: Accepté en votation populaire du 29 août 2004, en vigueur depuis le 1er janv. 2009. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1, ch. 4 2715).
-[^20]: Accepté en votation populaire du 29 août 2004, en vigueur depuis le 1er janv. 2009. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1, ch. 4 2715).
+[^18]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 3, 2010 7239).
+[^19]: Abrogé en votation populaire du 7 mars 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 3, 2010 7239).
+[^20]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 3, 2010 7239).
+[^21]: Abrogé en votation populaire du 7 mars 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 3, 2010 7239).
+[^22]: Abrogé en votation populaire du 7 mars 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 3, 2010 7239).
+[^23]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 3, 2010 7239).
+[^24]: Abrogé en votation populaire du 7 mars 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 3, 2010 7239).
+[^25]: Accepté en votation populaire du 29 août 2004, en vigueur depuis le 1er janv. 2009. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1, ch. 4 2715).
+[^26]: Accepté en votation populaire du 29 août 2004, en vigueur depuis le 1er janv. 2009. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1, ch. 4 2715).
+[^27]: Accepté en votation populaire du 24 nov. 2024, en vigueur depuis le 24 nov. 2024. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 4, 1707).
+[^28]: RS 161.1
+[^29]: RS 171.10

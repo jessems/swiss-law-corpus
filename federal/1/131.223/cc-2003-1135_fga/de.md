@@ -4,8 +4,8 @@ sr: "131.223"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/1135_fga"
 title: "Verfassung des Kantons Schaffhausen, vom 17. Juni 2002"
 lang: "de"
-version: "2021-09-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1135_fga/20210921/de/xml/fedlex-data-admin-ch-eli-cc-2003-1135_fga-20210921-de-xml-2.xml"
+version: "2024-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1135_fga/20241124/de/xml/fedlex-data-admin-ch-eli-cc-2003-1135_fga-20241124-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verfassung <br>des Kantons Schaffhausen
 
-vom 17. Juni 2002 (Stand am 21. September 2021)[^1]
+vom 17. Juni 2002 (Stand am 24. November 2024)[^1]
 
 In Verantwortung vor Gott für Mensch und Natur gibt sich das Volk des Kantons <br>Schaffhausen folgende Verfassung:
 
@@ -113,7 +113,9 @@ Die Würde des Menschen ist zu achten und zu schützen. Sie bildet die Grundlage
 
 ###### Art. 12
 
-<sup>1</sup> Die Freiheitsrechte sind gewährleistet, insbesondere
+<sup>1</sup>
+
+Die Freiheitsrechte sind gewährleistet, insbesondere:
 
 - a. die persönliche Freiheit
 - b. der Schutz der Privatsphäre
@@ -200,7 +202,9 @@ Personen, die infolge einer Straftat in ihrer körperlichen, psychischen oder se
 
 ###### Art. 22
 
-<sup>1</sup> Kanton und Gemeinden setzen sich in Ergänzung zu persönlicher Verantwortung und privater Initiative dafür ein, dass
+<sup>1</sup>
+
+Kanton und Gemeinden setzen sich in Ergänzung zu persönlicher Verantwortung und privater Initiative dafür ein, dass:
 
 - a. jede Person an der sozialen Sicherheit teilhat
 - b. jede Person die für ihre Gesundheit notwendige Pflege erhält
@@ -236,7 +240,7 @@ Personen, die infolge einer Straftat in ihrer körperlichen, psychischen oder se
 
 ###### Art. 24
 
-Die Stimmberechtigten wählen
+Die Stimmberechtigten wählen:
 
 - a. den Kantonsrat
 - b. den Regierungsrat
@@ -270,7 +274,9 @@ Die Stimmberechtigten wählen
 
 ###### Art. 27
 
-<sup>1</sup> Mit einer Volksinitiative können 1000 Stimmberechtigte das Begehren stellen auf
+<sup>1</sup>
+
+Mit einer Volksinitiative können 1000 Stimmberechtigte das Begehren stellen auf:
 
 - a. Total- oder Teilrevision der Verfassung
 - b. Erlass, Änderung oder Aufhebung eines Gesetzes
@@ -285,7 +291,9 @@ Die Stimmberechtigten wählen
 
 <sup>1</sup> Der Regierungsrat entscheidet über das Zustandekommen der Volksinitiative.
 
-<sup>2</sup> Der Kantonsrat entscheidet über die Gültigkeit der Volksinitiative. Diese ist ganz oder teilweise ungültig zu erklären, wenn sie
+<sup>2</sup>
+
+Der Kantonsrat entscheidet über die Gültigkeit der Volksinitiative. Diese ist ganz oder teilweise ungültig zu erklären, wenn sie:
 
 - a. gegen übergeordnetes Recht verstösst
 - b. undurchführbar ist
@@ -327,7 +335,7 @@ Die Stimmberechtigten wählen
 
 ###### Art. 32
 
-Die Stimmberechtigten entscheiden obligatorisch über
+Die Stimmberechtigten entscheiden obligatorisch über:
 
 - a. Verfassungsänderungen
 - b. internationale und interkantonale Verträge, die unmittelbar anwendbar sind und nicht mit der Verfassung übereinstimmen
@@ -343,7 +351,9 @@ Die Stimmberechtigten entscheiden obligatorisch über
 
 ###### Art. 33
 
-<sup>1</sup> Die Stimmberechtigten können verlangen, dass der Volksabstimmung unterstellt werden
+<sup>1</sup>
+
+Die Stimmberechtigten können verlangen, dass der Volksabstimmung unterstellt werden:
 
 - a. Gesetze, denen mindestens <sup>4</sup>/<sub>5</sub> der anwesenden Mitglieder des Kantonsrates zugestimmt haben
 - b. unmittelbar anwendbare internationale und interkantonale Verträge mit gesetzgebendem Charakter
@@ -384,7 +394,9 @@ Die Stimmberechtigten entscheiden obligatorisch über
 
 Die politischen Parteien wirken bei der Meinungs- und Willensbildung der Stimmberechtigten mit.
 
-###### Art. 37a[^4]
+### Transparente Wahl-, Abstimmungs- und Parteienfinanzierung[^4]
+
+###### Art. 37a[^5]
 
 <sup>1</sup>
 
@@ -394,13 +406,28 @@ Natürliche und juristische Personen, wie alle Parteien und sonstigen politische
 - b. die Namen der juristischen Personen, die zur Finanzierung beigetragen haben, mit Angabe des jeweiligen Betrags;
 - c. die Namen der natürlichen Personen, die zur Finanzierung beigetragen haben, mit Angabe des jeweiligen Betrags; ausgenommen sind Spenderinnen und Spender, deren Zuwendung insgesamt 3000 Franken pro Kalenderjahr nicht übersteigt.
 
+<sup>1bis</sup>
+
+Ausgenommen von den Offenlegungspflichten nach Absatz 1 sind:
+
+- a. Kommunale Wahl- und Abstimmungskämpfe in Gemeinden mit weniger als 3000 Einwohnerinnen und Einwohnern;
+- b. Wahl- und Abstimmungskampagnen, für die gesamthaft weniger als 3000 Franken aufgewendet werden.[^6]
+
+<sup>1ter</sup> Die Annahme anonymer Zuwendungen ist verboten.[^7]
+
 <sup>2</sup> Alle Kandidierenden für alle öffentlichen Ämter auf kantonaler und für Exekutiven und Legislativen auf kommunaler Ebene legen ihre Interessenbindungen bei der Anmeldung ihrer Kandidatur offen.
+
+<sup>2bis</sup> Ausgenommen von der Offenlegungspflicht nach Absatz 2 sind Kandidierende für kommunale Ämter in Gemeinden mit weniger als 3000 Einwohnerinnen und Einwohnern.[^8]
+
+<sup>2ter</sup> Der Geltungsbereich der Absätze 1 und 2 wird auf die Nationalratswahlen ausgedehnt.[^9]
 
 <sup>3</sup> Zu Beginn eines Kalenderjahres legen alle gewählten Mandatsträgerinnen und Mandatsträger in öffentlichen Ämtern gemäss Absatz 2 ihre Interessenbindungen offen.
 
 <sup>4</sup> Die kantonale Verwaltung oder eine unabhängige Stelle überprüfen die Richtigkeit der Angaben gemäss Absätzen 1–3 und erstellen ein öffentliches Register, einsehbar auf der Internetseite / Homepage des Kantons Schaffhausen.
 
 <sup>5</sup> Widerhandlungen von Kandidierenden und gewählten Mandatsträgerinnen und Mandatsträgern sowie von natürlichen und juristischen Personen, von Parteien, politischen Gruppierungen, Abstimmungskomitees, Lobbyorganisationen und sonstigen Organisationen gegen die Verpflichtungen von Absätzen 1–3 dieses Verfassungsartikels werden mit Busse sanktioniert.
+
+<sup>5bis</sup> Spenden an politische Parteien, die gegen die Offenlegungspflichten verstossen haben, sind steuerlich nicht abzugsfähig.[^10]
 
 <sup>6</sup> Das Gesetz regelt die Einzelheiten. Es trägt namentlich dem Schutz von Berufsgeheimnissen Rechnung.
 
@@ -428,9 +455,9 @@ Natürliche und juristische Personen, wie alle Parteien und sonstigen politische
 
 ###### Art. 40
 
-<sup>1</sup> In den Kantonsrat, den Regierungsrat und den Ständerat sind alle im Kanton stimmberechtigten Schweizerinnen und Schweizer wählbar.[^5]
+<sup>1</sup> In den Kantonsrat, den Regierungsrat und den Ständerat sind alle im Kanton stimmberechtigten Schweizerinnen und Schweizer wählbar.[^11]
 
-<sup>1bis</sup> In das Obergericht und das Kantonsgericht sind alle mündigen Schweizerinnen und Schweizer wählbar. Sie müssen ab Amtsantritt im Kanton Schaffhausen Wohnsitz haben.[^6]
+<sup>1bis</sup> In das Obergericht und das Kantonsgericht sind alle mündigen Schweizerinnen und Schweizer wählbar. Sie müssen ab Amtsantritt im Kanton Schaffhausen Wohnsitz haben.[^12]
 
 <sup>2</sup> Das Gesetz regelt die Wählbarkeit der übrigen Behördenmitglieder sowie des Personals der kantonalen Verwaltung und der Rechtspflegebehörden. Es kann für Rechtspflegebehörden zusätzliche Anforderungen stellen.
 
@@ -444,7 +471,9 @@ Die Mitglieder des Kantonsrates, des Regierungsrates, der Rechtspflegebehörden 
 
 ###### Art. 42
 
-<sup>1</sup> Niemand darf gleichzeitig angehören
+<sup>1</sup>
+
+Niemand darf gleichzeitig angehören:
 
 - a. dem Kantonsrat, dem Regierungsrat und einer kantonalen Rechtspflegebehörde
 - b. dem Regierungsrat, dem Nationalrat und dem Ständerat
@@ -456,7 +485,7 @@ Die Mitglieder des Kantonsrates, des Regierungsrates, der Rechtspflegebehörden 
 
 ### Persönliche <br>Unvereinbarkeit
 
-###### Art. 43[^7]
+###### Art. 43[^13]
 
 Der gleichen Behörde dürfen mit Ausnahme des Kantonsrates, der Gemeindeparlamente und des Verfassungsrates nicht gleichzeitig angehören: Ehepaare, Paare in eingetragener Partnerschaft, Konkubinatspaare, Eltern und Kinder, Geschwister.
 
@@ -524,7 +553,7 @@ Behördenmitglieder werden vor Amtsantritt auf Verfassung und Gesetz verpflichte
 
 ###### Art. 50
 
-Alle wichtigen Rechtssätze sind in der Form des Gesetzes zu erlassen. Dazu gehören Bestimmungen, für welche die Verfassung das Gesetz ausdrücklich vorsieht, sowie die grundlegenden Bestimmungen über
+Alle wichtigen Rechtssätze sind in der Form des Gesetzes zu erlassen. Dazu gehören Bestimmungen, für welche die Verfassung das Gesetz ausdrücklich vorsieht, sowie die grundlegenden Bestimmungen über:
 
 - a. die Volksrechte
 - b. Einschränkungen verfassungsmässiger Rechte
@@ -549,7 +578,7 @@ Alle wichtigen Rechtssätze sind in der Form des Gesetzes zu erlassen. Dazu geh�
 
 ###### Art. 52
 
-<sup>1</sup> Der aus 60 Mitgliedern bestehende Kantonsrat übt unter Vorbehalt der Volksrechte die oberste Gewalt aus.[^8]
+<sup>1</sup> Der aus 60 Mitgliedern bestehende Kantonsrat übt unter Vorbehalt der Volksrechte die oberste Gewalt aus.[^14]
 
 <sup>2</sup> Er ist die gesetzgebende Behörde und übt die Oberaufsicht über die staatlichen Organe des Kantons aus.
 
@@ -581,7 +610,7 @@ Alle wichtigen Rechtssätze sind in der Form des Gesetzes zu erlassen. Dazu geh�
 
 <sup>1</sup> Der Kantonsrat übt die Oberaufsicht über den Regierungsrat, die Verwaltung und die anderen Träger öffentlicher Aufgaben sowie über die Gerichtsbehörden aus. Das Gesetz bestimmt die zur Ausübung der Oberaufsicht notwendigen Auskunftsrechte und Untersuchungsbefugnisse.
 
-<sup>2</sup> Der Kantonsrat prüft und genehmigt die Rechenschaftsberichte des Regierungsrates, des Obergerichts sowie der Rechtspflegekommission für die Justizverwaltung.[^9]
+<sup>2</sup> Der Kantonsrat prüft und genehmigt die Rechenschaftsberichte des Regierungsrates, des Obergerichts sowie der Rechtspflegekommission für die Justizverwaltung.[^15]
 
 <sup>3</sup> Er kann für eine unabhängige Überprüfung der Wirksamkeit kantonaler Massnahmen sorgen.
 
@@ -599,7 +628,9 @@ Alle wichtigen Rechtssätze sind in der Form des Gesetzes zu erlassen. Dazu geh�
 
 ###### Art. 57
 
-<sup>1</sup> Der Kantonsrat
+<sup>1</sup>
+
+Der Kantonsrat:
 
 - a. beschliesst über die Gegenstände, die der Volksabstimmung unterliegen, ausser dem Begehren auf Abberufung des Kantonsrates
 - b. entscheidet über die Ergreifung des fakultativen Referendums zusammen mit anderen Kantonen und über die Einreichung einer Standesinitiative auf Bundesebene
@@ -697,7 +728,9 @@ Die Mitglieder des Regierungsrates dürfen keine bezahlte private Tätigkeit aus
 
 <sup>2</sup> Er verabschiedet Voranschlag und Kantonsrechnung zuhanden des Kantonsrates.
 
-<sup>3</sup> Er beschliesst über
+<sup>3</sup>
+
+Er beschliesst über:
 
 - a. neue einmalige Ausgaben bis 100 000 Franken und neue jährlich wiederkehrende Ausgaben bis 20 000 Franken
 - b. Verfügungsgeschäfte über Liegenschaften des Finanzvermögens bis 1 Mio. Franken.
@@ -708,7 +741,7 @@ Die Mitglieder des Regierungsrates dürfen keine bezahlte private Tätigkeit aus
 
 ###### Art. 67
 
-Der Regierungsrat
+Der Regierungsrat:
 
 - a. vertritt den Kanton nach aussen und innen
 - b. trägt die Verantwortung für die Wahrung der öffentlichen Ordnung und Sicherheit
@@ -746,7 +779,7 @@ Der Regierungsrat
 
 <sup>1</sup> Der Regierungsrat kann seine Entscheidungsbefugnisse auf andere Organe übertragen, wenn ihn das Gesetz dazu ermächtigt. Befugnisse der Departemente darf er ohne Ermächtigung im Gesetz durch Verordnung an nachgeordnete Dienststellen übertragen.
 
-<sup>2</sup> Das Weisungsrecht des Regierungsrates gegenüber allen Verwaltungsorganen bleibt vorbehalten; ausgenommen sind insbesondere Rechtsprechungstätigkeiten von Verwaltungsbehörden sowie die Strafverfolgung durch die Staatsanwaltschaft.[^10]
+<sup>2</sup> Das Weisungsrecht des Regierungsrates gegenüber allen Verwaltungsorganen bleibt vorbehalten; ausgenommen sind insbesondere Rechtsprechungstätigkeiten von Verwaltungsbehörden sowie die Strafverfolgung durch die Staatsanwaltschaft.[^16]
 
 ## 4.6 R Rechtspflegebehörden
 
@@ -766,9 +799,9 @@ Der Regierungsrat
 
 <sup>1</sup> Die Rechtspflegebehörden und ihre Verfahren sind durch Gesetz übersichtlich und einfach einzurichten.
 
-<sup>2</sup> Das Gesetz kann für einzelne Gebiete besondere Rechtspflegeinstanzen und den Einsatz von Fachrichterinnen und Fachrichtern vorsehen.[^11]
+<sup>2</sup> Das Gesetz kann für einzelne Gebiete besondere Rechtspflegeinstanzen und den Einsatz von Fachrichterinnen und Fachrichtern vorsehen.[^17]
 
-<sup>3</sup> …[^12]
+<sup>3</sup> …[^18]
 
 ### Wahlen
 
@@ -776,7 +809,7 @@ Der Regierungsrat
 
 <sup>1</sup> Der Kantonsrat wählt die Mitglieder und Ersatzmitglieder der Gerichte sowie der weiteren Rechtspflegebehörden, soweit Verfassung und Gesetz dies vorsehen.
 
-<sup>2</sup> Die übrigen Mitglieder der Rechtspflegebehörden und ihre Mitarbeiterinnen und Mitarbeiter werden durch das Obergericht beziehungsweise das Kantonsgericht gewählt. Das Obergericht kann die Anstellung der Mitarbeiterinnen und Mitarbeiter delegieren.[^13]
+<sup>2</sup> Die übrigen Mitglieder der Rechtspflegebehörden und ihre Mitarbeiterinnen und Mitarbeiter werden durch das Obergericht beziehungsweise das Kantonsgericht gewählt. Das Obergericht kann die Anstellung der Mitarbeiterinnen und Mitarbeiter delegieren.[^19]
 
 ### Rechtsbeistand, Rechtsauskunft
 
@@ -786,15 +819,15 @@ Der Regierungsrat
 
 <sup>2</sup> Der Kanton kann unentgeltlich tätige private Rechtsauskunftsstellen unterstützen.
 
-###### Art. 75[^14]
+###### Art. 75[^20]
 
 ### Strafverfolgungsbehörden
 
 ###### Art. 76
 
-<sup>1</sup> …[^15]
+<sup>1</sup> …[^21]
 
-<sup>2</sup> Unter dem Vorbehalt des Weiterzugs an ein Gericht kann das Gesetz die Ahndung von Übertretungen mit Busse auch Verwaltungsbehörden von Kanton und Gemeinden zuweisen.[^16]
+<sup>2</sup> Unter dem Vorbehalt des Weiterzugs an ein Gericht kann das Gesetz die Ahndung von Übertretungen mit Busse auch Verwaltungsbehörden von Kanton und Gemeinden zuweisen.[^22]
 
 <sup>3</sup> Strafverfolgungsbehörden mit vorwiegend nichtrichterlicher Funktion können der Aufsicht des Regierungsrates unterstellt werden.
 
@@ -804,7 +837,7 @@ Der Regierungsrat
 
 <sup>1</sup> Das Kantonsgericht beurteilt die ihm durch das Gesetz zur erstinstanzlichen oder endgültigen Behandlung zugewiesenen Zivil- und Strafsachen.
 
-<sup>2</sup> …[^17]
+<sup>2</sup> …[^23]
 
 ### Obergericht
 
@@ -814,9 +847,9 @@ Der Regierungsrat
 
 <sup>2</sup> Es entscheidet staats- und verwaltungsrechtliche Streitigkeiten nach Massgabe von Verfassung und Gesetzgebung sowie Zuständigkeitskonflikte zwischen Verwaltungs- und Rechtspflegebehörden.
 
-<sup>3</sup> Es ist Aufsichtsbehörde über alle Gerichte des Kantons und die weiteren Rechtspflegebehörden, welche das Gesetz seiner Aufsicht unterstellt.[^18]
+<sup>3</sup> Es ist Aufsichtsbehörde über alle Gerichte des Kantons und die weiteren Rechtspflegebehörden, welche das Gesetz seiner Aufsicht unterstellt.[^24]
 
-<sup>4</sup> Soweit gesetzliche Vorschriften fehlen oder eine gesetzliche Ermächtigung besteht, erlässt das Obergericht die notwendigen Verordnungen zur Ausübung der richterlichen Tätigkeit.[^19]
+<sup>4</sup> Soweit gesetzliche Vorschriften fehlen oder eine gesetzliche Ermächtigung besteht, erlässt das Obergericht die notwendigen Verordnungen zur Ausübung der richterlichen Tätigkeit.[^25]
 
 # 5 Ö Öffentliche Aufgaben
 
@@ -950,7 +983,7 @@ Erziehung und Bildung haben zum Ziel, die Entwicklung zu selbstverantwortlichen 
 
 ###### Art. 91
 
-Kanton und Gemeinden
+Kanton und Gemeinden:
 
 - a. fördern das aktuelle kulturelle Schaffen und die Pflege des Brauchtums
 - b. erhalten und pflegen Kulturgüter, Denkmäler und schützenswerte Ortsbilder
@@ -1010,7 +1043,7 @@ Der Kanton kann im Interesse der regionalen Volkswirtschaft eine Bank führen od
 
 ###### Art. 98
 
-Der Kanton beschafft sich seine Mittel insbesondere
+Der Kanton beschafft sich seine Mittel insbesondere:
 
 - a. durch Erheben von Steuern und anderen Abgaben
 - b. aus den Erträgen seines Vermögens
@@ -1230,6 +1263,12 @@ Bestimmungen im bisherigen Recht, welche dieser Verfassung widersprechen, sind a
 ###### Art. 123
 
 Die Verfassung ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+
+# Übergangsbestimmungen zu Art. 37a[^26]
+
+<sup>1</sup> Artikel 37*a* tritt so wie in der Abstimmung vom 9. Februar 2020 angenommen und ergänzt um die Absätze 1<sup>bis</sup>, 1<sup>ter</sup>, 2<sup>bis</sup>, 2<sup>ter</sup> und 5<sup>bis</sup> unmittelbar in Kraft.
+
+<sup>2</sup> Mit Annahme von Artikel 37*a* Absätze 1<sup>bis</sup>, 1<sup>ter</sup>, 2<sup>bis</sup>, 2<sup>ter</sup> und 5<sup>bis</sup> sind bis zum Inkrafttreten der kantonalen Ausführungsgesetzgebung subsidiär die Offenlegungsvorschriften des Bundes sinngemäss anwendbar, insbesondere die Artikel 76*b*–76*j* des Bundesgesetzes über die politischen Rechte[^27] und Artikel 11 des Bundesgesetzes über die Bundesversammlung[^28]. Der Regierungsrat erlässt nötigenfalls umgehend ergänzende Ausführungsbestimmungen.
 
 # Sachregister
 
@@ -1656,6 +1695,8 @@ Staat
 
 **Sitzzuteilung** im Kantonsrat 25<sup>2</sup>
 
+**Spenden** Transparente Wahl-, Abstimmungs- und Parteienfinanzierung 37*a*
+
 **Ständerat**
 
 - – Wahl 24<sup>c</sup>, 25<sup>4</sup>
@@ -1694,6 +1735,8 @@ Stimm- und Wahlrecht
 
 - – Opferhilfe 16
 - – Verfolgung und Untersuchung 76
+
+**Transparenz** Transparente Wahl-, Abstimmungs- und Parteienfinanzierung 37*a*
 
 **Treu und Glauben**7<sup>3</sup>
 
@@ -1777,6 +1820,7 @@ Wahlen
   - – Rechtspflegebehörden 73<sup>1</sup>
 - – Erneuerungswahl, nach Abberufung 26<sup>2</sup>
 - – Mehrheitswahl 25<sup>4</sup>
+- – Transparente Finanzierung 37*a*
 - – Verfahren 25
 - – Verhältniswahl 25<sup>1</sup>
 - – Volkswahlen
@@ -1793,22 +1837,31 @@ Wirtschaft 93–95
 
 **Zivilstreitigkeiten** 77<sup>1</sup>, 78<sup>1</sup>
 
-[^1]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
+[^1]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen.
 [^2]: Aufgehoben in der Volksabstimmung vom 7. März 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 3, 2010 7945).
 [^3]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Mai 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 3, 2008 6053).
-[^4]: Angenommen in der Volksabstimmung vom 9. Febr. 2020, in Kraft seit 9. Febr. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 2, 1414).
-[^5]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 3, 2010 7945).
-[^6]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 3, 2010 7945).
-[^7]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 5, 2007 7663).
-[^8]: Angenommen in der Volksabstimmung vom 29. Aug. 2004, in Kraft seit 1. Jan. 2009. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 4 2891).
-[^9]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 3, 2010 7945).
-[^10]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 3, 2010 7945).
+[^4]: Angenommen in der Volksabstimmung vom 24. Nov. 2024, in Kraft seit 24. Nov. 2024. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 4, 1707). Siehe auch die UeB am Schluss des Textes.
+[^5]: Angenommen in der Volksabstimmung vom 9. Febr. 2020, in Kraft seit 9. Febr. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 2, 1414).
+[^6]: Angenommen in der Volksabstimmung vom 24. Nov. 2024, in Kraft seit 24. Nov. 2024. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 4, 1707). Siehe auch die UeB am Schluss des Textes.
+[^7]: Angenommen in der Volksabstimmung vom 24. Nov. 2024, in Kraft seit 24. Nov. 2024. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 4, 1707). Siehe auch die UeB am Schluss des Textes.
+[^8]: Angenommen in der Volksabstimmung vom 24. Nov. 2024, in Kraft seit 24. Nov. 2024. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 4, 1707). Siehe auch die UeB am Schluss des Textes.
+[^9]: Angenommen in der Volksabstimmung vom 24. Nov. 2024, in Kraft seit 24. Nov. 2024. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 4, 1707). Siehe auch die UeB am Schluss des Textes.
+[^10]: Angenommen in der Volksabstimmung vom 24. Nov. 2024, in Kraft seit 24. Nov. 2024. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 4, 1707). Siehe auch die UeB am Schluss des Textes.
 [^11]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 3, 2010 7945).
-[^12]: Aufgehoben in der Volksabstimmung vom 7. März 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 3, 2010 7945).
-[^13]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 3, 2010 7945).
-[^14]: Aufgehoben in der Volksabstimmung vom 7. März 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 3, 2010 7945).
-[^15]: Aufgehoben in der Volksabstimmung vom 7. März 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 3, 2010 7945).
+[^12]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 3, 2010 7945).
+[^13]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 5, 2007 7663).
+[^14]: Angenommen in der Volksabstimmung vom 29. Aug. 2004, in Kraft seit 1. Jan. 2009. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 4 2891).
+[^15]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 3, 2010 7945).
 [^16]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 3, 2010 7945).
-[^17]: Aufgehoben in der Volksabstimmung vom 7. März 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 3, 2010 7945).
-[^18]: Angenommen in der Volksabstimmung vom 29. Aug. 2004, in Kraft seit 1. Jan. 2009. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 4 2891).
-[^19]: Angenommen in der Volksabstimmung vom 29. Aug. 2004, in Kraft seit 1. Jan. 2009. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 4 2891).
+[^17]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 3, 2010 7945).
+[^18]: Aufgehoben in der Volksabstimmung vom 7. März 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 3, 2010 7945).
+[^19]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 3, 2010 7945).
+[^20]: Aufgehoben in der Volksabstimmung vom 7. März 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 3, 2010 7945).
+[^21]: Aufgehoben in der Volksabstimmung vom 7. März 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 3, 2010 7945).
+[^22]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 3, 2010 7945).
+[^23]: Aufgehoben in der Volksabstimmung vom 7. März 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 3, 2010 7945).
+[^24]: Angenommen in der Volksabstimmung vom 29. Aug. 2004, in Kraft seit 1. Jan. 2009. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 4 2891).
+[^25]: Angenommen in der Volksabstimmung vom 29. Aug. 2004, in Kraft seit 1. Jan. 2009. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 4 2891).
+[^26]: Angenommen in der Volksabstimmung vom 24. Nov. 2024, in Kraft seit 24. Nov. 2024. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 4, 1707).
+[^27]: SR 161.1
+[^28]: SR 171.10
