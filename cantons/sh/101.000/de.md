@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "101.000"
 title: "Verfassung des Kantons Schaffhausen"
 lang: "de"
-version: "2020-02-09"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/101.000/versions/1616/show_as_json"
+version: "2024-11-24"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/101.000/versions/2058/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14100"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Schaffhausen
 
-Vom 17.06.2002 (Stand 09.02.2020)
+Vom 17.06.2002 (Stand 24.11.2024)
 
 In Verantwortung vor Gott für Mensch und Natur gibt sich das Volk des Kantons Schaffhausen folgende Verfassung:
 
@@ -310,7 +310,7 @@ In Verantwortung vor Gott für Mensch und Natur gibt sich das Volk des Kantons S
 
 <sup>1</sup> Die politischen Parteien wirken bei der Meinungs- und Willensbildung der Stimmberechtigten mit.
 
-###### Art. 37a \*
+###### Art. 37a \* Transparente Wahl-, Abstimmungs- und Parteienfinanzierung \*
 
 <sup>1</sup> Natürliche und juristische Personen, wie alle Parteien und sonstigen politischen Gruppierungen, Kampagnenkomitees, Lobbyorganisationen und sonstige Organisationen, die sich an Abstimmungskämpfen sowie an Wahlen beteiligen, die in die Kompetenz von Kanton und Gemeinden fallen, müssen ihre Finanzen offenlegen. Unter die Offenlegungspflichten fallen insbesondere:
 
@@ -318,13 +318,26 @@ In Verantwortung vor Gott für Mensch und Natur gibt sich das Volk des Kantons S
 - b) Die Namen der juristischen Personen, die zur Finanzierung beigetragen haben, mit Angabe des jeweiligen Betrags
 - c) Die Namen der natürlichen Personen, die zur Finanzierung beigetragen haben, mit Angabe des jeweiligen Betrags. Ausgenommen sind Spenderinnen und Spender, deren Zuwendung insgesamt Fr. 3'000.00 pro Kalenderjahr nicht übersteigt
 
+<sup>1<sup>bis</sup></sup> Ausgenommen von den Offenlegungspflichten nach Abs. 1 sind: \*
+
+- a) Kommunale Wahl- und Abstimmungskämpfe in Gemeinden mit weniger als 3000 Einwohnerinnen und Einwohnern;
+- b) Wahl- und Abstimmungskampagnen, für die gesamthaft weniger als CHF 3’000.– aufgewendet werden.
+
+<sup>1<sup>ter</sup></sup> Die Annahme anonymer Zuwendungen ist verboten. \*
+
 <sup>2</sup> Alle Kandidierenden für alle öffentlichen Ämter auf kantonaler und für Exekutiven und Legislativen auf kommunaler Ebene legen ihre Interessenbindungen bei der Anmeldung ihrer Kandidatur offen.
+
+<sup>2<sup>bis</sup></sup> Ausgenommen von der Offenlegungspflicht nach Abs. 2 sind Kandidierende für kommunale Ämter in Gemeinden mit weniger als 3000 Einwohnerinnen und Einwohnern. \*
+
+<sup>2<sup>ter</sup></sup> Der Geltungsbereich von Abs. 1 und Abs. 2 wird auf die Nationalratswahlen ausgedehnt. \*
 
 <sup>3</sup> Zu Beginn eines Kalenderjahres legen alle gewählten Mandatsträgerinnen und Mandatsträger in öffentlichen Ämtern gemäss Abs. 2 ihre Interessenbindungen offen.
 
 <sup>4</sup> Die kantonale Verwaltung oder eine unabhängige Stelle überprüfen die Richtigkeit der Angaben gemäss Abs. 1, 2 und 3 und erstellen ein öffentliches Register, einsehbar auf der Internetseite/Homepage des Kantons Schaffhausen.
 
 <sup>5</sup> Widerhandlungen von Kandidierenden und gewählten Mandatsträgerinnen und Mandatsträgern sowie von natürlichen und juristischen Personen, von Parteien, politischen Gruppierungen, Abstimmungskomitees, Lobbyorganisationen und sonstigen Organisationen gegen die Verpflichtungen von Abs. 1–3 dieses Verfassungsartikels werden mit Busse sanktioniert.
+
+<sup>5<sup>bis</sup></sup> Spenden an politische Parteien, die gegen die Offenlegungspflichten verstossen haben, sind steuerlich nicht abzugsfähig. \*
 
 <sup>6</sup> Das Gesetz regelt die Einzelheiten. Es trägt namentlich dem Schutz von Berufsgeheimnissen Rechnung.
 
@@ -984,6 +997,12 @@ In Verantwortung vor Gott für Mensch und Natur gibt sich das Volk des Kantons S
 
 <sup>1</sup> Die Verfassung ist im Amtsblatt zu veröffentlichen[^3] und in die kantonale Gesetzessammlung aufzunehmen.
 
+###### Art. T1 \* Übergangsbestimmungen zu Art. 37a
+
+<sup>1</sup> Art. 37a tritt so wie in der Abstimmung vom 9. Februar 2020 angenommen und ergänzt um die Absätze 1bis, 1ter, 2bis, 2ter und 5bis unmittelbar in Kraft.
+
+<sup>2</sup> Mit Annahme von Art. 37a Abs. 1bis, 1ter, 2bis, 2ter und 5bis sind bis zum Inkrafttreten der kantonalen Ausführungsgesetzgebung subsidiär die Offenlegungsvorschriften des Bundes sinngemäss anwendbar, insbesondere Art. 76b bis 76j des Bundesgesetzes über die politischen Rechte[^4] und Art. 11 des Bundesgesetzes über die Bundesversammlung. Der Regierungsrat erlässt nötigenfalls umgehend ergänzende Ausführungsbestimmungen.
+
 Abl. 2002, S. 1974
 
 # Änderungstabelle - Nach Beschluss
@@ -1010,6 +1029,13 @@ Abl. 2002, S. 1974
 | 09.11.2009 | 01.01.2011 | Art. 76 Abs. 2 | geändert | Abl. 2010, S. 546, S. 547 |
 | 09.11.2009 | 01.01.2011 | Art. 77 Abs. 2 | aufgehoben | Abl. 2010, S. 546, S. 547 |
 | 09.02.2020 | 09.02.2020 | Art. 37a | eingefügt | Abl. 2022, S. 1769 |
+| 24.11.2024 | 24.11.2024 | Art. 37a | Titel geändert | 2025-33 |
+| 24.11.2024 | 24.11.2024 | Art. 37a Abs. 1<sup>bis</sup> | eingefügt | 2025-33 |
+| 24.11.2024 | 24.11.2024 | Art. 37a Abs. 1<sup>ter</sup> | eingefügt | 2025-33 |
+| 24.11.2024 | 24.11.2024 | Art. 37a Abs. 2<sup>bis</sup> | eingefügt | 2025-33 |
+| 24.11.2024 | 24.11.2024 | Art. 37a Abs. 2<sup>ter</sup> | eingefügt | 2025-33 |
+| 24.11.2024 | 24.11.2024 | Art. 37a Abs. 5<sup>bis</sup> | eingefügt | 2025-33 |
+| 24.11.2024 | 24.11.2024 | Art. T1 | eingefügt | 2025-33 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1019,6 +1045,12 @@ Abl. 2002, S. 1974
 | Art. 17 Abs. 2 | 09.11.2009 | 01.01.2011 | aufgehoben | Abl. 2010, S. 546, S. 547 |
 | Art. 25 Abs. 2 | 29.10.2007 | 01.05.2008 | geändert | Abl. 2008, S. 531, S. 532 |
 | Art. 37a | 09.02.2020 | 09.02.2020 | eingefügt | Abl. 2022, S. 1769 |
+| Art. 37a | 24.11.2024 | 24.11.2024 | Titel geändert | 2025-33 |
+| Art. 37a Abs. 1<sup>bis</sup> | 24.11.2024 | 24.11.2024 | eingefügt | 2025-33 |
+| Art. 37a Abs. 1<sup>ter</sup> | 24.11.2024 | 24.11.2024 | eingefügt | 2025-33 |
+| Art. 37a Abs. 2<sup>bis</sup> | 24.11.2024 | 24.11.2024 | eingefügt | 2025-33 |
+| Art. 37a Abs. 2<sup>ter</sup> | 24.11.2024 | 24.11.2024 | eingefügt | 2025-33 |
+| Art. 37a Abs. 5<sup>bis</sup> | 24.11.2024 | 24.11.2024 | eingefügt | 2025-33 |
 | Art. 40 Abs. 1 | 09.11.2009 | 01.05.2010 | geändert | Abl. 2010, S. 546, S. 547 |
 | Art. 40 Abs. 1<sup>bis</sup> | 09.11.2009 | 01.05.2010 | eingefügt | Abl. 2010, S. 546, S. 547 |
 | Art. 43 Abs. 1 | 03.07.2006 | 01.01.2007 | geändert | Abl. 2006, S. 1547, S. 1549 |
@@ -1035,7 +1067,9 @@ Abl. 2002, S. 1974
 | Art. 77 Abs. 2 | 09.11.2009 | 01.01.2011 | aufgehoben | Abl. 2010, S. 546, S. 547 |
 | Art. 78 Abs. 3 | 17.05.2004 | 01.01.2005 | geändert | Abl. 2004, S. 1798, S. 1824 |
 | Art. 78 Abs. 4 | 17.05.2004 | 01.01.2005 | geändert | Abl. 2004, S. 1798, S. 1824 |
+| Art. T1 | 24.11.2024 | 24.11.2024 | eingefügt | 2025-33 |
 
 [^1]: In Kraft getreten am 1. Januar 2003 (Amtsblatt 2002, S. 1974).
 [^2]: Art. 5 der Verfassung des Kantons Schaffhausen vom 24. März 1876 bleibt vorläufig in Kraft (Amtsblatt 2002, S. 1974).
 [^3]: Amtsblatt 2002, S. 1975.
+[^4]: BBI 2021 1492.
