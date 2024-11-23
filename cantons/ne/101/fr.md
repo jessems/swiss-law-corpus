@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/227036/fr"
+version: "2024-11-24"
+source: "https://www.lexfind.ch/tolv/251411/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9978"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Constitution
 de la République et Canton de Neuchâtel (Cst. NE)
 
 Etat au
-1er janvier 2018
+24 novembre 2024
 
 Le peuple du canton de Neuchâtel,
 conscient de ses responsabilités à l’égard de la personne humaine, de la
@@ -232,15 +232,33 @@ La liberté personnelle est garantie.
 
 Sont en particulier garantis le droit à la vie, le droit à l'intégrité physique, mentale
 et psychique, ainsi que la liberté de mouvement.
+Intégrité
+numérique
+
+Art. 10a 6) 1L’intégrité numérique est garantie.
 
 5)
 
+6)
+
 Introduit par le contre-projet du D accepté en votation populaire du 15 mai 2022; promulgué le
 14 septembre 2022 (FO 2022 N° 37) avec effet au 1er octobre 2022
+Introduit par D accepté en votation populaire du 24 novembre 2024; promulgué le 12 février
+2025 (FO 2024 N° 24) avec effet au jour de son acceptation par le peuple
 
 3
 
 101
+Elle inclut notamment le droit d’être protégé contre le traitement abusif des
+données liées à sa vie numérique, le droit à la sécurité dans l’espace numérique,
+le droit à une vie hors ligne, ainsi que le droit à l’oubli.
+2
+
+L’Etat favorise l’inclusion numérique et sensibilise la population aux enjeux du
+numérique. Il s’engage en faveur du développement de la souveraineté
+numérique de la Suisse et collabore à sa mise en œuvre.
+3
+
 Droit au respect de Art. 11 1Toute personne a droit au respect de sa vie privée et familiale, de son
 la vie privée et
 domicile, de sa correspondance et de ses télécommunications.
@@ -330,10 +348,13 @@ La censure est interdite.
 Droit à
 l'information
 
+4
+
 Art. 18 Toute personne a le droit de consulter les documents officiels, dans la
 mesure où aucun intérêt public ou privé prépondérant ne s'y oppose. La loi règle
 ce droit à l'information.
 
+101
 Liberté
 d'association
 
@@ -350,9 +371,6 @@ manifestations et d'y prendre part. Nul ne peut y être contraint.
 
 La loi ou un règlement communal peut soumettre à autorisation les réunions et
 les manifestations organisées sur le domaine public.
-4
-
-101
 Droit de pétition
 
 Art. 21 1Toute personne a le droit d'adresser une pétition aux autorités et de
@@ -435,6 +453,9 @@ dossier et de recevoir une décision motivée.
 
 Les personnes dont les ressources sont insuffisantes ont droit à l'assistance
 juridique gratuite aux conditions fixées par la loi.
+5
+
+101
 Garanties de
 procédure
 judiciaire
@@ -444,9 +465,6 @@ judiciaire a droit à ce que cette cause soit portée devant un tribunal établi
 loi, compétent, indépendant et impartial. Sous réserve d'exceptions réglées par
 la loi, l'audience et le prononcé du jugement sont publics.
 
-5
-
-101
 Garanties en cas
 de privation de
 liberté
@@ -527,13 +545,13 @@ Art. 34 1Dans les limites de leurs compétences et en complément de l'initiativ
 et de la responsabilité des autres collectivités et des particuliers, l'Etat et les
 communes prennent des mesures permettant à toute personne:
 a) de se former et de se perfectionner selon ses aptitudes et ses goûts;
-b) de subvenir à ses besoins et à ceux de sa famille par un travail approprié et
-d'être protégée contre les conséquences du chômage;
-c) de trouver un logement convenable à des conditions raisonnables;
 
 6
 
 101
+b) de subvenir à ses besoins et à ceux de sa famille par un travail approprié et
+d'être protégée contre les conséquences du chômage;
+c) de trouver un logement convenable à des conditions raisonnables;
 d) de bénéficier de l’aide nécessaire lorsqu’elle se trouve dans le besoin
 notamment pour raison d’âge, de maladie ou de déficience physique, mentale
 ou psychique.
@@ -544,7 +562,7 @@ qui permettent notamment de concilier la vie familiale et la vie professionnelle
 
 Salaire minimum
 
-Art. 34a6) L'Etat institue un salaire minimum cantonal dans tous les domaines
+Art. 34a7) L'Etat institue un salaire minimum cantonal dans tous les domaines
 d'activité économique, en tenant compte des secteurs économiques ainsi que
 des salaires fixés dans les conventions collectives, afin que toute personne
 exerçant une activité salariée puisse disposer d'un salaire lui garantissant des
@@ -595,22 +613,16 @@ Election de la
 députation au
 Conseil des Etats
 suisse
-
-Art. 397) 1Les électrices et les électeurs élisent la députation du canton au
-Conseil des Etats suisse.
-
-6)
-
 7)
 
 Introduit par D accepté en votation populaire le 27 novembre 2011, promulgué le 18 janvier
 2012 (FO 2011 N° 27) avec effet rétroactif au 1er janvier 2012
-Modifié par D accepté en votation populaire le 26 septembre 2010, promulgué le 20 avril 2011
-(FO 2010 N° 5) avec effet au 1er mai 2011
 
 7
 
 101
+Art. 398) 1Les électrices et les électeurs élisent la députation du canton au
+Conseil des Etats suisse.
 2
 
 La circonscription électorale est le canton. L'élection se fait selon le système de
@@ -626,7 +638,7 @@ La loi règle la procédure électorale.
 
 Initiative populaire
 
-Art. 408) 1L’initiative populaire appartient à 4500 électrices ou électeurs, dont
+Art. 409) 1L’initiative populaire appartient à 4500 électrices ou électeurs, dont
 les signatures doivent être réunies dans un délai de six mois.
 L’initiative s’adresse au Grand Conseil. Elle peut avoir pour objet l’adoption, la
 modification ou l’abrogation d’un acte du Grand Conseil qui est lui-même exposé
@@ -651,9 +663,9 @@ ses membres.
 Référendum
 populaire facultatif
 
-Art. 429) 1La faculté de demander le vote populaire appartient à 4500 électrices
-ou électeurs, dont les signatures doivent être réunies dans un délai de nonante
-jours à compter de la publication de l'acte attaqué.
+Art. 4210) 1La faculté de demander le vote populaire appartient à 4500
+électrices ou électeurs, dont les signatures doivent être réunies dans un délai
+de nonante jours à compter de la publication de l'acte attaqué.
 2
 
 La demande de vote populaire doit faire l'objet d'une annonce préalable dans
@@ -669,26 +681,27 @@ c) les décrets par lesquels le Grand Conseil adresse une initiative à l’Asse
 fédérale;
 d) les avis que le Grand Conseil donne à l’autorité fédérale au sujet de
 l’implantation d’une installation atomique;
+
+8)
+
+Modifié par D accepté en votation populaire le 26 septembre 2010, promulgué le 20 avril 2011
+(FO 2010 N° 5) avec effet au 1er mai 2011
+9) Modifié par D accepté en votation populaire le 17 juin 2007, promulgué le 15 août 2007
+(FO 2007 N° 60)
+10) Modifié par D accepté en votation populaire le 17 juin 2007, promulgué le 15 août 2007
+(FO 2007 N° 60) et par D du 27 mars 2017; accepté en votation populaire le 24 septembre
+2017, promulgué le 11 novembre 2017 (FO 2017 N° 46), s’applique pour la première fois dès
+l’ouverture de la législature 2021-2025
+
+8
+
+101
 e) les décrets d’approbation des traités internationaux ou intercantonaux dont le
 contenu équivaut à l'un des actes mentionnés aux lettres a et b du présent
 alinéa;
 f) les décrets d’approbation des concordats conclus avec les Eglises et les
 autres communautés religieuses reconnues;
 g) d'autres actes du Grand Conseil, si trente de ses membres en décident ainsi.
-8)
-
-9)
-
-8
-
-Modifié par D accepté en votation populaire le 17 juin 2007, promulgué le 15 août 2007
-(FO 2007 N° 60)
-Modifié par D accepté en votation populaire le 17 juin 2007, promulgué le 15 août 2007
-(FO 2007 N° 60) et par D du 27 mars 2017; accepté en votation populaire le 24 septembre
-2017, promulgué le 11 novembre 2017 (FO 2017 N° 46), s’applique pour la première fois dès
-l’ouverture de la législature 2021-2025
-
-101
 4
 
 Sont toutefois exclus du référendum le budget, les comptes, les élections,
@@ -755,6 +768,9 @@ et les électeurs de nationalité suisse. La loi peut étendre l’éligibilité
 déclarer éligibles au Conseil d’Etat et aux autorités judiciaires des personnes
 qui sont domiciliées dans un autre canton suisse.
 
+9
+
+101
 Cas
 d’incompatibilité
 
@@ -764,23 +780,20 @@ autorité judiciaire peuvent être membres du Grand Conseil.
 Les membres du personnel de l’administration cantonale ne peuvent être
 membres simultanément ni du Conseil d'Etat ni, sous réserve d'exceptions
 fixées par la loi, d’aucune autorité judiciaire. Ils peuvent être membres du Grand
-2
-
-9
-
-101
 Conseil, à l’exception du personnel d'encadrement, des membres du personnel
 qui disposent d'un pouvoir décisionnel ou de police, du personnel des autorités
 judiciaires et des services du Grand Conseil, ainsi que des collaboratrices et des
 collaborateurs de l’entourage immédiat du Conseil d’Etat et de la chancellerie
 d’Etat; la loi définit ces catégories.
+2
+
 La loi peut prévoir d’autres cas d’incompatibilité.
 
 3
 
 Récusation
 
-Art. 4910) 1Les membres des autorités cantonales, de même que le personnel
+Art. 4911) 1Les membres des autorités cantonales, de même que le personnel
 de l’administration cantonale, doivent se récuser lorsque sont traitées des
 affaires qui les concernent personnellement.
 2
@@ -798,7 +811,7 @@ La loi peut en outre prévoir des dispositions spéciales sur la poursuite péna
 des membres du Conseil d'Etat et des tribunaux supérieurs.
 Destitution
 
-Art. 50a11) La loi peut prévoir la destitution des membres du Conseil d'Etat et
+Art. 50a12) La loi peut prévoir la destitution des membres du Conseil d'Etat et
 des autorités judiciaires, de même que la dissolution du Conseil d'Etat. Elle en
 règle la procédure et les conditions.
 
@@ -815,8 +828,22 @@ Nombre de
 membres et mode
 d’élection
 
-Art. 5212) 1Le pouvoir législatif est attribué à un Grand Conseil de cent
+Art. 5213) 1Le pouvoir législatif est attribué à un Grand Conseil de cent
 membres.
+
+11)
+
+Introduit par D accepté en votation populaire du 30 novembre 2014; promulgué le 19 janvier
+2015 (FO 2014 N° 38) avec effet au 30 novembre 2014
+12) Introduit par D accepté en votation populaire le 30 novembre 2014; promulgué le 19 janvier
+2015 (FO 2015 N° 3) avec effet au 30 novembre 2014
+13) Teneur selon D du 27 mars 2017; accepté en votation populaire le 24 septembre 2017,
+promulgué le 11 novembre 2017 (FO 2017 N° 46), s’applique pour la première fois à l’élection
+générale du Grand Conseil de 2021
+
+10
+
+101
 2
 
 Le Grand Conseil est élu par le peuple selon le système de la représentation
@@ -829,22 +856,10 @@ empêchés.
 Durée de la
 législature
 
-10)
-
-Introduit par D accepté en votation populaire du 30 novembre 2014; promulgué le 19 janvier
-2015 (FO 2014 N° 38) avec effet au 30 novembre 2014
-11) Introduit par D accepté en votation populaire le 30 novembre 2014; promulgué le 19 janvier
-2015 (FO 2015 N° 3) avec effet au 30 novembre 2014
-12) Teneur selon D du 27 mars 2017; accepté en votation populaire le 24 septembre 2017,
-promulgué le 11 novembre 2017 (FO 2017 N° 46), s’applique pour la première fois à l’élection
-générale du Grand Conseil de 2021
-
-10
-
-101
 Art. 53 Le Grand Conseil est élu pour quatre ans et renouvelé intégralement.
 Ses membres sont rééligibles. La législature prend fin quand le Grand Conseil
 nouvellement élu est constitué.
+
 Indépendance des
 membres
 
@@ -866,7 +881,7 @@ Il peut inviter le Conseil d'Etat à engager des négociations en vue de la
 conclusion d'un traité, ainsi qu'à dénoncer un traité existant.
 Finances
 
-Art. 5713) 1Le Grand Conseil arrête le budget et approuve les comptes. Il
+Art. 5714) 1Le Grand Conseil arrête le budget et approuve les comptes. Il
 autorise le recours à l’emprunt et fixe la limite de l’endettement.
 2
 
@@ -897,7 +912,16 @@ attribue.
 
 Haute surveillance
 
-Art. 5914) 1Le Grand Conseil exerce la haute surveillance sur l’activité du
+14)
+
+Modifié par D accepté en votation populaire le 5 juin 2005; promulgué le 1 er juillet 2005 (FO
+2005 N° 34) et par contre-projet du D accepté en votation populaire le 17 juin 2012; promulgué
+le 24 mars 2014 (FO 2014 N° 13)
+
+11
+
+101
+Art. 5915) 1Le Grand Conseil exerce la haute surveillance sur l’activité du
 Conseil d’Etat et de l’administration.
 2
 
@@ -908,17 +932,6 @@ Elections
 Art. 60 Le Grand Conseil élit les magistrats de l’ordre judiciaire, sauf les
 exceptions prévues par la loi.
 
-13)
-
-Modifié par D accepté en votation populaire le 5 juin 2005; promulgué le 1 er juillet 2005 (FO
-2005 N° 34) et par contre-projet du D accepté en votation populaire le 17 juin 2012; promulgué
-le 24 mars 2014 (FO 2014 N° 13)
-14) Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007
-(FO 2007 N° 86)
-
-11
-
-101
 Autres
 compétences
 
@@ -948,7 +961,7 @@ Il assume en outre les tâches qui incombent à l'Etat et qui ne sont pas attrib
 C. Organisation
 Sessions
 
-Art. 6215) 1Le Grand Conseil se réunit de plein droit quatre fois par an. La loi
+Art. 6216) 1Le Grand Conseil se réunit de plein droit quatre fois par an. La loi
 peut prévoir d’autres sessions.
 2
 
@@ -956,7 +969,7 @@ Le Grand Conseil se réunit également à la demande de trente de ses membres
 ou à l’invitation du Conseil d’Etat.
 Organes
 
-Art. 6316) 1Le Grand Conseil élit chaque année sa présidente ou son président
+Art. 6317) 1Le Grand Conseil élit chaque année sa présidente ou son président
 et forme un bureau.
 2
 
@@ -971,6 +984,20 @@ Initiative
 
 Art. 64 1L’initiative appartient à chaque membre du Grand Conseil, ainsi qu’au
 bureau, aux groupes et aux commissions.
+
+15)
+
+Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007
+(FO 2007 N° 86)
+16) Teneur selon D du 27 mars 2017; accepté en votation populaire le 24 septembre 2017,
+promulgué le 11 novembre 2017 (FO 2017 N° 46), s’applique pour la première fois dès
+l’ouverture de la législature 2021-2025
+17) Modifié par D accepté en votation populaire du 3 mars 2013; promulgué le 25 mars 2013 (FO
+2013 N° 13)
+
+12
+
+101
 L’initiative appartient également au Conseil d’Etat et à chaque commune.
 
 2
@@ -984,18 +1011,6 @@ délibérations
 
 Art. 65 Les délibérations du Grand Conseil sont publiques. La loi règle les
 exceptions.
-
-15)
-
-Teneur selon D du 27 mars 2017; accepté en votation populaire le 24 septembre 2017,
-promulgué le 11 novembre 2017 (FO 2017 N° 46), s’applique pour la première fois dès
-l’ouverture de la législature 2021-2025
-16) Modifié par D accepté en votation populaire du 3 mars 2013; promulgué le 25 mars 2013 (FO
-2013 N° 13)
-
-12
-
-101
 CHAPITRE 3
 
 Le Conseil d’Etat
@@ -1072,6 +1087,9 @@ les communes
 
 Art. 73 Le Conseil d’Etat exerce la surveillance sur les communes.
 
+13
+
+101
 Autres
 compétences
 
@@ -1082,14 +1100,12 @@ c) répond aux consultations fédérales, en tenant compte de l’avis du Grand
 Conseil si celui-ci en a donné un;
 d) conclut les concordats avec les Eglises et les autres communautés
 religieuses reconnues, sous réserve de l’approbation du Grand Conseil;
-13
-
-101
 e) statue sur les demandes de naturalisation;
 f) veille à la sécurité et à l’ordre publics et, lorsque ceux-ci sont sérieusement
 et directement menacés ou troublés, prend, même en l’absence de loi, les
 mesures qu’il faut pour les rétablir;
 g) exerce les autres compétences que lui attribuent les lois.
+
 Pouvoirs
 exceptionnels en
 cas de situations
@@ -1156,6 +1172,10 @@ d’Etat.
 
 Le droit individuel des membres du Grand Conseil à obtenir des informations
 est réglé par la loi.
+
+14
+
+101
 Programme de
 législature et plan
 financier
@@ -1171,10 +1191,7 @@ d’un débat.
 Motion et
 recommandation
 
-14
-
-101
-Art. 8117) 1Par la motion, le Grand Conseil peut enjoindre au Conseil d’Etat de
+Art. 8118) 1Par la motion, le Grand Conseil peut enjoindre au Conseil d’Etat de
 lui adresser un rapport ou un projet.
 2
 
@@ -1188,7 +1205,7 @@ séances du Grand
 Conseil et de ses
 organes
 
-Art. 8218) 1Les membres du Conseil d'Etat peuvent participer aux séances du
+Art. 8219) 1Les membres du Conseil d'Etat peuvent participer aux séances du
 Grand Conseil, y prendre la parole et y faire des propositions dans la mesure
 prévue par la loi.
 2
@@ -1202,7 +1219,7 @@ Organisation
 judiciaire et
 tribunaux
 
-Art. 8319)
+Art. 8320)
 
 L’organisation judiciaire est réglée par la loi.
 
@@ -1240,29 +1257,29 @@ n’appliquent pas les dispositions législatives ou réglementaires qui sont
 contraires à un droit supérieur. Sont réservées les règles du droit fédéral
 relatives à l’application des lois fédérales.
 
-17)
+18)
 
 Teneur selon D du 27 mars 2017; accepté en votation populaire le 24 septembre 2017,
 promulgué le 11 novembre 2017 (FO 2017 N° 46) s’applique pour la première fois dès
 l’ouverture de la législature 2021-2025
-18) Modifié par D accepté en votation populaire du 3 mars 2013; promulgué le 25 mars 2013 (FO
+19) Modifié par D accepté en votation populaire du 3 mars 2013; promulgué le 25 mars 2013 (FO
 2013 N° 13)
-19) Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007
+20) Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007
 (FO 2007 N° 86)
 
 15
 
 101
-TITRE V20)
+TITRE V21)
 
 Communes
-CHAPITRE PREMIER21)
-Art. 8722)
+CHAPITRE PREMIER22)
+Art. 8723)
 Nombre et
 territoire
 
-Art. 8823)
-CHAPITRE 224)
+Art. 8824)
+CHAPITRE 225)
 
 Tâches
 
@@ -1328,7 +1345,7 @@ intercommunale
 
 Art. 93
 
-20)
+21)
 
 1
 
@@ -1337,15 +1354,15 @@ Le pouvoir fiscal des communes est déterminé par la loi.
 Teneur selon D du 27 mars 2017; accepté en votation populaire le 24 septembre 2017,
 promulgué le 11 novembre 2017 (FO 2017 N° 46), s’applique pour la première fois à l’élection
 générale du Grand Conseil de 2021
-21) Abrogé par D du 27 mars 2017; accepté en votation populaire du 24 septembre 2017;
-promulgué le 11 novembre 2017 (FO 2017 N° 46), s’applique pour la première fois à l’élection
-générale du Grand Conseil de 2021
 22) Abrogé par D du 27 mars 2017; accepté en votation populaire du 24 septembre 2017;
 promulgué le 11 novembre 2017 (FO 2017 N° 46), s’applique pour la première fois à l’élection
 générale du Grand Conseil de 2021
 23) Abrogé par D du 27 mars 2017; accepté en votation populaire du 24 septembre 2017;
-promulgué le 11 novembre 2017 (FO 2017 N° 46) avec effet au 1 er janvier 2018
-24) L’intitulé du chapitre par D du 27 mars 2017; accepté en votation populaire du 24 septembre
+promulgué le 11 novembre 2017 (FO 2017 N° 46), s’applique pour la première fois à l’élection
+générale du Grand Conseil de 2021
+24) Abrogé par D du 27 mars 2017; accepté en votation populaire du 24 septembre 2017;
+promulgué le 11 novembre 2017 (FO 2017 N° 46) avec effet au 1er janvier 2018
+25) L’intitulé du chapitre par D du 27 mars 2017; accepté en votation populaire du 24 septembre
 2017; promulgué le 11 novembre 2017 (FO 2017 N° 46) avec effet au 1 er janvier 2018
 
 16
@@ -1364,7 +1381,7 @@ législation cantonale.
 
 Organisation
 
-Art. 9525) 1Chaque commune a un Conseil général, qui est l’autorité législative,
+Art. 9526) 1Chaque commune a un Conseil général, qui est l’autorité législative,
 et un Conseil communal, qui est l’autorité exécutive.
 2
 
@@ -1434,7 +1451,7 @@ Eglises reconnues demandent à leurs membres.
 
 Les services que les Eglises reconnues rendent à la collectivité donnent lieu à
 une participation financière de l'Etat ou des communes.
-25)
+26)
 
 Modifié par D accepté en votation populaire du 30 novembre 2014; promulgué le 19 janvier
 2015 (FO 2015 N° 3) avec effet au 30 novembre 2014
@@ -1528,11 +1545,11 @@ Abrogations
 
 Art. 105 Sont abrogés:
 a) la Constitution de la République et Canton de Neuchâtel, du 21 novembre
-185826);
-b) le décret concernant les couleurs cantonales, du 11 avril 184827);
+185827);
+b) le décret concernant les couleurs cantonales, du 11 avril 184828);
 c) le décret constitutionnel concernant l'application de la loi fédérale sur
 l'utilisation pacifique de l'énergie atomique et la protection contre les
-radiations, du 29 janvier 197928).
+radiations, du 29 janvier 197929).
 
 Adaptations
 formelles
@@ -1566,28 +1583,28 @@ Constitution adoptée par le Grand Conseil le 25 avril 2000 et par le peuple les
 Selon décret du Grand Conseil, du 19 juin 2001 (FO 2001 No 47), l'entrée en
 vigueur est fixée au 1er janvier 2002.
 
-Disposition transitoire à la modification du 26 janvier 201029)
+Disposition transitoire à la modification du 26 janvier 201030)
 L'élection de la députation du canton au Conseil des Etats suisse selon le
 système de la représentation proportionnelle a lieu en même temps que la
 prochaine élection au Conseil national suisse.
 
-Dispositions transitoires à la modification du 3 décembre 201530)
+Dispositions transitoires à la modification du 3 décembre 201531)
 1
 
 Afin d'entreprendre sans délai la réalisation d'une liaison ferroviaire directe
 entre Neuchâtel et La Chaux-de-Fonds dans le cadre global du projet de RER
 neuchâtelois, en cas de décision favorable de la Confédération sur la prise en
 charge financière de cette infrastructure, l'Etat de Neuchâtel ou une société de
-26)
+27)
 
 RLN I 6
 RLN I 28
-28) RLN VII 224
-29) Introduit par D accepté en votation populaire le 26 septembre 2010, promulgué le 20 avril 2011
+29) RLN VII 224
+30) Introduit par D accepté en votation populaire le 26 septembre 2010, promulgué le 20 avril 2011
 (FO 2010 N° 5) avec effet au 1er mai 2011
-30) Introduit par D accepté en votation populaire du 28 février 2016; promulgué le 25 avril 2016
+31) Introduit par D accepté en votation populaire du 28 février 2016; promulgué le 25 avril 2016
 (FO 2016 N° 29) avec effet au rétroactif au 1er mars 2016
-27)
+28)
 
 19
 
@@ -1607,11 +1624,11 @@ du paiement des intérêts passifs liés à la réalisation de la ligne directe.
 Le Grand Conseil constate l'avènement de ce moment par décret, dont la
 promulgation entraîne l'abrogation de la présente disposition transitoire.
 
-Disposition transitoire à la modification du 27 mars 201731)
+Disposition transitoire à la modification du 27 mars 201732)
 Les modifications du 27 mars 2017 s'appliquent pour la première fois à l'élection
 générale du Grand Conseil de 2021.
 
-31)
+32)
 
 20
 
@@ -1657,6 +1674,7 @@ Egalité et interdiction des discriminations ......................
 Protection de la bonne foi, interdiction de l'arbitraire,
 non-rétroactivité des lois ................................................
 Liberté personnelle ........................................................
+Intégrité numérique ........................................................
 Droit au respect de la vie privée et familiale, du
 domicile, de la correspondance et des
 télécommunications ........................................................
@@ -1688,6 +1706,7 @@ Restrictions aux droits fondamentaux ............................
 8
 9
 10
+10a
 11
 12
 13
