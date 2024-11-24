@@ -3,286 +3,245 @@ jurisdiction: "BL"
 number: "147.11"
 title: "Dienstordnung der Landeskanzlei"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/221807/de"
+version: "2024-11-25"
+source: "https://bl.clex.ch/api/de/texts_of_law/147.11/versions/4000/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3074"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 147.11
 
-Dienstordnung
-der Landeskanzlei
-Vom 3. März 2015 (Stand 1. April 2018)
-Der Landschreiber des Kantons Basel-Landschaft,
-gestützt auf § 15 Abs. 1 des Gesetzes über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL) vom 28. September 20171), *
-erlässt folgende Dienstordnung der Landeskanzlei:
-§ 1
-Gliederung
-1
-Die Landeskanzlei besteht aus:
-a.
-der Landeskanzlei im engeren Sinn und
-b.
-dem Staatsarchiv, das eine Dienststelle der Landeskanzlei ist.
-2
-Die Landeskanzlei wird vom Landschreiber oder der Landschreiberin geleitet.
-Die Stellvertretung obliegt dem 2. Landschreiber oder der 2. Landschreiberin.
-3
-Die Aufsicht über die Landeskanzlei übt ein durch die Geschäftsleitung des
-Landrats auf Antrag des Regierungsrats für die Dauer von 1 Legislaturperiode
-bezeichnetes Regierungsratsmitglied aus. *
-§ 2
-Organisation
-1
-Die Organisation der Landeskanzlei ist Aufgabe der Leitung und wird in einem Organigramm abgebildet.
-2
-Zur Regelung der Aufgaben und Leistungen des Staatsarchivs erlässt die Leitung der Landeskanzlei eine Dienstordnung. Diese ist vom Regierungsrat zu
-genehmigen.
-§ 3
-Aufgaben
-1
-Die Landeskanzlei erbringt für den Landrat einschliesslich seiner Organe und
-für den Regierungsrat folgende Dienstleistungen:
-a.
-Die Vorbereitung der Sitzungen und die Protokollführung,
-b.
-den Weibeldienst während der Sitzungen,
-
-1) SGS 140
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2015.012
-
-2
-
-147.11
-
-c.
-
-die Führung einer Kontrolle über die hängigen Geschäfte, Eingaben und
-Aufträge,
-d.
-Informations- und Dokumentationsdienste,
-e.
-die Beratung des Landratspräsidiums, der leitenden Organe und der
-Kommissionspräsidien des Landrats sowie des Regierungsrats in Fragen
-der Planung, der Organisation und der Geschäftsführung sowie hinsichtlich der Kommunikation einschliesslich der Öffentlichkeitsarbeit,
-f.
-die Organisation besonderer Anlässe,
-g.
-die Besorgung der Kanzleigeschäfte,
-h.
-den Empfang und die Zuweisung aller Eingaben,
-i.
-die Veröffentlichung, Vervielfältigung und Spedition der Unterlagen,
-j.
-die Führung des Rechnungs- und des Personalwesens.
-2
-Die Landeskanzlei hat im Rahmen der kantonalen Verwaltung folgende Aufgaben:
-a.
-Die Beratung der kantonalen Verwaltung in gesetzestechnischer und redaktioneller Hinsicht,
-b.
-die Kontrolle des Mitberichtsverfahrens,
-c.
-die Herausgabe der Gesetzessammlungen und des Amtsblatts in geeigneter Form,
-d.
-die Herausgabe eines internen Informationsmediums für die kantonale
-Verwaltung,
-e.
-die Pflege und Weiterentwicklung des Internetauftritts des Kantons,
-f.
-die Federführung und Koordination von E-Government.
-3
-Die Landeskanzlei erbringt hinsichtlich der Aussenbeziehungen des Kantons
-folgende Leistungen:
-a.
-Die Koordination und Dokumentation der interkantonalen und grenzüberschreitenden Aufgaben und Programme,
-b.
-die Koordination, Beratung und Unterstützung in der Interessenvertretung
-des Kantons gegenüber dem Bund,
-c.
-die Führung des Sekretariats der Nordwestschweizer Regierungskonferenz,
-d.
-die Führung des Sekretariats der Interparlamentarischen Konferenz der
-Nordwestschweiz,
-e.
-die Führung der Sekretariate interparlamentarischer Kommissionen.
-4
-Der Landeskanzlei obliegen betreffend Wahlen und Abstimmungen folgende
-Aufgaben:
-a.
-Die Abwicklung aller mit der Ausübung von Volksrechten in Beziehung
-stehenden Geschäfte,
-b.
-die Vorbereitung und Durchführung der eidgenössischen und kantonalen
-Wahlen und Abstimmungen,
-* Änderungstabellen am Schluss des Erlasses
+Dienstordnung<br>der Landeskanzlei
 
-GS 2015.012
+(Do LKA)
 
-3
+Vom 12.11.2024 (Stand 25.11.2024)
 
-147.11
+Die Landschreiberin des Kantons Basel-Landschaft,
 
-c.
+gestützt auf § 15 Abs. 1 des Gesetzes vom 28. September 2017[^1] über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL) und § 5 Abs. 1 der Verordnung vom 19. Dezember 2017[^2] zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft (Regierungs- und Verwaltungsorganisationsverordnung Basel-Landschaft, RVOV BL),
 
-die Antragstellung zu allen Sachgeschäften betreffend Wahlen und Abstimmungen einschliesslich Stimmrechtsbeschwerden nach dem Gesetz
-über die politischen Rechte2).
-5
-Die Landeskanzlei übernimmt folgende weiteren Aufgaben:
-a.
-Die Umsetzung des Öffentlichkeitsprinzips für die Belange des Regierungsrats sowie die weiteren Pflichten, die ihr in der Informations- und
-Datenschutzverordnung3) übertragen werden,
-b.
-die Führung des Rechnungs- und des Personalwesens der Finanzkontrolle, des Ombudsman und der Aufsichtsstelle Datenschutz,
-c.
-Beglaubigungen,
-d.
-die Ordnung der Nutzung und der Vermietung von Räumlichkeiten im Regierungsgebäude sowie
-e.
-weitere Aufgaben, die ihr in Gesetzen, Verordnungen und mit besonderen
-Beschlüssen zugewiesen werden.
-§ 4*
-Unterschriftenregelung
-1
-Für die Landeskanzlei gilt folgende Unterschriftenregelung:
-a.
-Die Unterzeichnung von Dokumenten aller Art erfolgt im Allgemeinen gemäss Stellenbeschreibung resp. Organigramm.
-b.
-Alle Schreiben an Dritte, welche verpflichtenden oder verfügenden Charakter haben, werden von der sachlich zuständigen Person sowie von der
-ihr vorgesetzten Person oder der Landschreiberin bzw. dem Landschreiber oder ihrer bzw. seiner Stellvertretung mit Doppelunterschrift unterzeichnet.
-c.
-Routinemitteilungen werden einzig von der sachbearbeitenden Person
-unterschrieben.
-d.
-Über die Unterschriftenregelung der Lernenden entscheiden die direkten
-Vorgesetzten im Einzelfall.
+beschliesst:[^3]
 
-2) SGS 120
-3) SGS 162.11
+# 1 Allgemeines
 
-* Änderungstabellen am Schluss des Erlasses
+###### § 1 Gliederung
 
-GS 2015.012
+<sup>1</sup> Die Landeskanzlei besteht aus:
 
-147.11
+- a. der Landeskanzlei im engeren Sinn;
+- b. dem Staatsarchiv.
 
-4
+###### § 2 Führung
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+<sup>1</sup> Die Landschreiberin oder der Landschreiber führt die Landeskanzlei, insbesondere mit Leistungsaufträgen und Zielvereinbarungen.
 
-Inkraft seit
+<sup>2</sup> Die Stellvertretung obliegt der 2. Landschreiberin oder dem 2. Landschreiber.
 
-Element
+<sup>3</sup> Anstellungsbehörde der Mitarbeitenden der Landeskanzlei im engeren Sinn ist die Landschreiberin oder der Landschreiber.
 
-Wirkung
+<sup>4</sup> Anstellungsbehörde der Mitarbeitenden des Staatsarchivs ist die Landschreiberin oder der Landschreiber zusammen mit der Staatsarchivarin oder dem Staatsarchivar.
 
-Publiziert mit
+###### § 3 Austausch mit der Aufsicht
 
-03.03.2015
+<sup>1</sup> Es findet jährlich ein Austausch zwischen dem für die Aufsicht über die Landeskanzlei zuständigen Mitglied des Regierungsrats und der Landschreiberin oder dem Landschreiber statt.
 
-03.03.2015
+<sup>2</sup> Das Landratspräsidium wird beigeladen.
 
-Erlass
+###### § 4 Ausgabenbewilligungen und Unterschriftenregelung
 
-Erstfassung
+<sup>1</sup> Die Landschreiberin oder der Landschreiber legt die detaillierten finanziellen Kompetenzen und die Zeichnungsberechtigungen der Mitarbeitenden in einer Kompetenzregelung fest.
 
-GS 2015.012
+# 2 Die Landeskanzlei im engeren Sinn
 
-19.12.2017
+## 2.1 Generelle Aufgaben
 
-01.01.2018
+###### § 5 Abbildung der Prozesse und Aufgaben
 
-Ingress
+<sup>1</sup> Prozesse und Aufgaben der Landeskanzlei werden digital erfasst und dokumentiert.
 
-geändert
+<sup>2</sup> Die Mitarbeitenden der Landeskanzlei sind in ihrem Arbeitsbereich dafür verantwortlich:
 
-GS 2017.086
+- a. bestehende Prozesse und Inhalte in den dafür vorgesehenen Tools zu aktualisieren;
+- b. neue Prozesse und Inhalte zu erfassen.
 
-20.03.2018
+<sup>3</sup> Die Abteilungsleitungen überprüfen regelmässig die Prozesse und Inhalte, für die sie verantwortlich sind.
 
-01.04.2018
+###### § 6 Aktenführung
 
-§ 1 Abs. 3
+<sup>1</sup> Die Aktenführung der Landeskanzlei wird mit einem Geschäftsverwaltungssystem (GEVER-System) sichergestellt.
 
-geändert
+<sup>2</sup> Die Landeskanzlei stellt die Trennung der elektronischen Geschäftsverwaltung von Landrat und Regierungsrat durch technische und organisatorische Massnahmen sicher.
 
-GS 2018.021
+<sup>3</sup> Der Landeskanzlei obliegt die Führung einer Geschäftskontrolle zu hängigen Geschäften, Eingaben und Aufträgen von Landrat und Regierungsrat.
 
-20.03.2018
+###### § 7 Kommunikationskanäle
 
-01.04.2018
+<sup>1</sup> Die Landeskanzlei verantwortet die kantonsinterne Organisation, den Betrieb und die Weiterentwicklung für die folgenden Kommunikationskanäle:
 
-§4
+- a. die kantonale Internetseite;
+- b. die kantonalen Social-Media-Kanäle;
+- c. das kantonale Intranet (Bereich Kommunikation);
+- d. das interne Informationsmedium für die kantonale Verwaltung.
 
-eingefügt
+###### § 8 Publikationsorgane
 
-GS 2018.021
+<sup>1</sup> Die Landeskanzlei nimmt als Herausgeberin der systematischen und chronologischen Gesetzessammlungen folgende Aufgaben wahr:
 
-* Änderungstabellen am Schluss des Erlasses
+- a. die Beratung der kantonalen Verwaltung und der Gemeinden in gesetzestechnischer und redaktioneller Hinsicht;
+- b. die gesetzestechnische und redaktionelle Prüfung von Erlassen im Mitberichtsverfahren;
+- c. die Veröffentlichung der Erlasse sowie das Pflegen der Gesetzessammlungen.
 
-GS 2015.012
+<sup>2</sup> Die Landeskanzlei nimmt als Herausgeberin des Amtsblatts die Aufgaben gemäss Verordnung zum Publikationsgesetz[^4] wahr.
 
-147.11
+## 2.2 Aufgaben im Speziellen
 
-5
+###### § 9 Kanzleidienstleistungen
 
-Änderungstabelle - Nach Artikel
-Element
+<sup>1</sup> Die Landeskanzlei erbringt folgende Kanzleidienstleistungen:
 
-Beschlussdatum
+- a. die Verarbeitung des Postein- und -ausgangs;
+- b. die Zuweisung oder die direkte Beantwortung aller Anfragen und Eingaben, einschliesslich Beschwerden an den Regierungsrat;
+- c. die Organisation von Anlässen für den Landrat;
+- d. den Weibeldienst an Landratssitzungen;
+- e. den Betrieb der Empfangszone im Regierungsgebäude;
+- f. die Ordnung der Nutzung und der Vermietung von Räumlichkeiten im Regierungsgebäude sowie die Betreuung und Bewirtschaftung derselben;
+- g. Beglaubigungen für die Verwendung im Verkehr mit inländischen und ausländischen Behörden.
 
-Inkraft seit
+<sup>2</sup> Beglaubigungen für die Verwendung im Verkehr mit inländischen und ausländischen Behörden dürfen von den sachlich zuständigen Mitarbeitenden unterzeichnet werden. Die Landschreiberin oder der Landschreiber kann weitere Mitarbeitende der Landeskanzlei zur Unterschrift von Beglaubigungen berechtigen.
 
-Wirkung
+###### § 10 Dienstleistungen für den Landrat
 
-Publiziert mit
+<sup>1</sup> Die Landeskanzlei erbringt für den Landrat einschliesslich seiner Organe folgende Dienstleistungen:
 
-Erlass
+- a. die Vorbereitung, Durchführung und Nachbereitung der Sitzungen einschliesslich der Protokollführung;
+- b. die Beratung des Landratspräsidiums, der leitenden Organe und der Präsidien der landrätlichen Kommissionen sowohl in fachlichen Belangen und in Verfahrensfragen als auch in Fragen der Planung, der Organisation und der Geschäftsführung;
+- c. die Führung der Sekretariate der Kommissionen einschliesslich die Mitwirkung bei der Erstellung von Kommissionsberichten;
+- d. die Führung des Sekretariats der Interparlamentarischen Konferenz der Nordwestschweiz (IPK NWCH) sowie weiterer interparlamentarischer Kommissionen;
+- e. das Bewirtschaften der Personendaten und die Auszahlungen des Taggelds.
 
-03.03.2015
+###### § 11 Dienstleistungen für den Regierungsrat
 
-03.03.2015
+<sup>1</sup> Die Landeskanzlei erbringt für den Regierungsrat folgende Dienstleistungen:
 
-Erstfassung
+- a. die Vorbereitung, Durchführung und Nachbereitung der Regierungsratssitzungen einschliesslich der Protokollführung sowie das Ausstellen der Beschlüsse;
+- b. die Führung eines Pendenzenverzeichnisses;
+- c. die Beratung des Regierungsrats in Fragen der Planung, der Organisation und der Geschäftsführung;
+- d. die Umsetzung des Öffentlichkeitsprinzips für die Belange des Regierungsrats sowie die weiteren Pflichten, die ihr in der Informations- und Datenschutzverordnung[^5] übertragen werden;
+- e. die Sicherstellung der Repräsentation bei offiziellen Anlässen sowie auf interkantonaler oder grenzüberschreitender Ebene, bei Bedarf in Begleitung einer Standesweibelin oder eines Standesweibels.
 
-GS 2015.012
+<sup>2</sup> Die Landeskanzlei erbringt hinsichtlich der Aussenbeziehungen des Kantons in Beratung und Unterstützung des Regierungsrats folgende Leistungen:
 
-Ingress
+- a. die Koordination der Interessenvertretung des Kantons gegenüber dem Bund;
+- b. die Koordination und Vertretung in interkantonalen Regierungskonferenzen;
+- c. die Koordination und Vertretung in Gremien der regionalen und grenzüberschreitenden Zusammenarbeit;
+- d. die Führung des Sekretariats der Nordwestschweizer Regierungskonferenz (NWRK).
 
-19.12.2017
+###### § 12 Politische Rechte
 
-01.01.2018
+<sup>1</sup> Die Landeskanzlei ist zuständig für die Abwicklung aller mit der Ausübung von politischen Rechten in Beziehung stehenden Geschäfte nach dem Gesetz über die politischen Rechte[^6].
 
-geändert
+<sup>2</sup> Der Landeskanzlei obliegen betreffend Wahlen und Abstimmungen folgende Aufgaben:
 
-GS 2017.086
+- a. die Koordination und Durchführung der eidgenössischen und der kantonalen Wahlen und Abstimmungen in Zusammenarbeit mit der Bundeskanzlei und den Gemeinden;
+- b. die Antragstellung beim Regierungsrat zu allen Sachgeschäften betreffend Wahlen und Abstimmungen einschliesslich Stimmrechtsbeschwerden;
+- c. das Erstellen der Abstimmungserläuterungen sowie der Erklärvideos zu Wahlen und Abstimmungen auf Basis der Erläuterungen der zuständigen Direktion zum Abstimmungsgegenstand.
 
-§ 1 Abs. 3
+###### § 13 Kommunikation
 
-20.03.2018
+<sup>1</sup> Die Landeskanzlei ist im Bereich der externen Kommunikation für folgende Aufgaben zuständig:
 
-01.04.2018
+- a. die Koordination von Anfragen seitens Medien und der Bevölkerung;
+- b. die Information über die Beschlüsse des Regierungsrats;
+- c. die Beratung des Landrats und des Regierungsrats in der Öffentlichkeitsarbeit.
 
-geändert
+###### § 14 Digitale Dienstleistungen
 
-GS 2018.021
+<sup>1</sup> Die Landeskanzlei ist für den behördenübergreifenden Betrieb, die Weiterentwicklung und den Support eines zentralen Zugangs zu den digitalen Behördendienstleistungen des Kantons zuständig.
 
-§4
+<sup>2</sup> Die Landeskanzlei stellt folgende behördenübergreifende digitalen Dienstleistungen zur Verfügung:
 
-20.03.2018
+- a. Online-Service-Plattform inkl. BL-Konto;
+- b. Leistungsverzeichnis mit Informationen zu Dienststellen, Leistungen und Behördengängen;
+- c. BL-Formulare.
 
-01.04.2018
+<sup>3</sup> Die Landeskanzlei stellt in ihrem Zuständigkeitsbereich die Vertretung der Interessen gegenüber kantonsübergreifenden Gremien sowie Gemeinden sicher.
 
-eingefügt
+###### § 15 Unterstützende Dienste
 
-GS 2018.021
+<sup>1</sup> Die Landeskanzlei berät und unterstützt die Ombudsstelle, die Aufsichtsstelle Datenschutz und die Finanzkontrolle in folgenden Bereichen:
 
-* Änderungstabellen am Schluss des Erlasses
+- a. Human Resources (HR);
+- b. Controlling und Rechnungswesen;
+- c. Digitale Transformation und Organisationsentwicklung.
 
-GS 2015.012
+# 3 Das Staatsarchiv
+
+###### § 16 Führung
+
+<sup>1</sup> Die Staatsarchivarin oder der Staatsarchivar führt das Staatsarchiv, insbesondere mit Leistungsaufträgen und Zielvereinbarungen.
+
+<sup>2</sup> Die Stellvertretung obliegt der stellvertretenden Staatsarchivarin oder dem stellvertretenden Staatsarchivar.
+
+###### § 17 Aktenführung
+
+<sup>1</sup> Die Aktenführung des Staatsarchivs wird mit einem Geschäftsverwaltungssystem (GEVER-System) sichergestellt.
+
+<sup>2</sup> Für die Erledigung seiner Kernaufgaben setzt das Staatsarchiv entsprechende Fachanwendungen ein.
+
+###### § 18 Archivierung
+
+<sup>1</sup> Das Staatsarchiv ist das zentrale Archiv der kantonalen Verwaltung und fungiert als Fachstelle für Fragen der digitalen Archivierung und Aktenführung nach Archivierungsgesetz[^7] und GEVER-Verordnung[^8]. Es erbringt folgende Dienstleistungen:
+
+- a. die Beratung und Unterstützung der kantonalen Dienststellen und weiterer Stellen bei der Organisation ihrer Aktenführung und bei der Archivierung;
+- b. die Beratung und Unterstützung der kantonalen Dienststellen bei der Einführung eines kantonalen GEVER-Systems (Fachstelle Aktenführung);
+- c. die Koordination und Überprüfung der ordnungsgemässen Aktenführung und Archivierung;
+- d. die Entscheidung über die Archivwürdigkeit von Unterlagen sowie deren regelmässige Übernahme ins Staatsarchiv einschliesslich der Archivierung von archivwürdigen Unterlagen natürlicher und juristischer Personen des Privatrechts;
+- e. die Übernahme sämtlicher Informationen, welche die archivierten Unterlagen beschreiben und zu Erschliessungsdaten verarbeitet werden;
+- f. die langfristige Erhaltung und Zugänglichmachung aller archivierter Unterlagen, unabhängig von ihrer originalen Ausprägung.
+
+###### § 19 Benutzung archivierter Unterlagen
+
+<sup>1</sup> Das Staatsarchiv ermöglicht den Zugang zu archivierten Unterlagen gemäss Archivierungsgesetz[^9] unter Einhaltung des Informations- und Datenschutzgesetzes[^10].
+
+<sup>2</sup> Das Staatsarchiv unterstützt die kantonale Verwaltung, Private und die Öffentlichkeit bei der Benutzung archivierter Unterlagen mittels folgender Dienstleistungen:
+
+- a. Beratung zu den Angeboten im Lesesaal;
+- b. Auskunftserteilung und Beratung bei der Recherche nach Archivgut;
+- c. Bestellung von physischen Archivunterlagen und Einsichtnahme;
+- d. zeitlich befristete Ausleihe von abgelieferten Unterlagen an die jeweilige Dienststelle;
+- e. Einsichtnahme in digitalisierte Bestände;
+- f. Betrieb und Ausbau des digitalen Lesesaals.
+
+<sup>3</sup> Die Staatsarchivarin oder der Staatsarchivar regelt die Benutzung der öffentlichen Räume des Staatsarchivs (Lesesaal, Fachbibliothek, Gruppenarbeitsräume, Konferenzraum, Foyer) in einer Benutzungsordnung.
+
+###### § 20 Vermittlung und Förderung regionaler Geschichtsforschung
+
+<sup>1</sup> Das Staatsarchiv ermöglicht mittels verschiedener archivpädagogischer Angebote die Vermittlung der archivierten Unterlagen für verschiedene Zielgruppen.
+
+<sup>2</sup> Das Staatsarchiv fördert die Erforschung der Geschichte des Kantons durch verschiedene Aktivitäten.
+
+GS 2024.051
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 12.11.2024 | 25.11.2024 | Erlass | Erstfassung | GS 2024.051 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 12.11.2024 | 25.11.2024 | Erstfassung | GS 2024.051 |
+
+[^1]: SGS 140
+[^2]: SGS 140.11
+[^3]: Genehmigt vom Regierungsrat am 12. November 2024 mit RRB Nr. 2024-1559.
+[^4]: SGS 106.11
+[^5]: SGS 162.11
+[^6]: SGS 120
+[^7]: SGS 163
+[^8]: SGS 140.13
+[^9]: SGS 163
+[^10]: SGS 162
