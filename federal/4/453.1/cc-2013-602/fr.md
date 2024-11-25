@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/602"
 title: "Ordonnance du DFI du 4 septembre 2013 sur le contrôle de la circulation des espèces de faune et de flore protégées (Ordonnance sur les contrôles CITES)"
 lang: "fr"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20240601/fr/xml/fedlex-data-admin-ch-eli-cc-2013-602-20240601-fr-xml-2.xml"
+version: "2024-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20241126/fr/xml/fedlex-data-admin-ch-eli-cc-2013-602-20241126-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI<br>sur le contrôle de la circulation des espèces de faune et
 
 (Ordonnance sur les contrôles CITES)
 
-du 4 septembre 2013 (État le 1<sup>er</sup> juin 2024)
+du 4 septembre 2013 (État le 26 novembre 2024)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -342,7 +342,7 @@ Annexe 1
 | 2.4.5 Armes, parties et accessoires d’armes |  |
 | ex 9305.1000; 9305.2000 | poignées de revolvers ou de pistolets, crosses et parties de fusils en bois de rose ou palissandre de Rio (*Dalbergia nigra*) |
 | 2.4.6 Meubles |  |
-| ex 9401.3100; 9401.3900; 9401.4100; 9401.4900; 9401.6100; 9401.6900; 9401.7100; 9401.7900; 9401.8000; 9401.9100; 9403.3000–6000; 9403.9100 | acajou du Mexique ou du Honduras (*Swietenia humilis*), almendro (*Dipteryx panamensis*[^20] originaire du Costa Rica ou du Nicaragua), araucaria ou pin des Andes (*Araucaria araucana*), ayuque (*Balmea stormiae*), bois d’alerce ou alerce (*Fitzroya**cupressoides*), bois de rose ou palissandre de Rio (*Dalbergia**nigra*), bubinga (*Guibourtia demeusei*, *G.**pellegriniana*, *G. tessmannii*, sauf exceptions énumérées au ch. 3), *Cedrela*spp., cèdre du Chili (*Pilgerodendron uviferum*), cyprès de Mulange (*Widdringtonia whytei*), cyprès de Patagonie, espèces d’ifs asiatiques et leurs sous-espèces et hybrides (*Taxus**chinensis*, *T. fuana*, *T. cuspidata*, *T. x media*, *T. sumatrana*; ne concerne pas l’if de l’Himalaya [*Taxus wallichiana*] ni les espèces américaines et européennes [*Taxus baccata*, *T. brevifolia*, *T. canadensis*, *T. globosa*, *T. floridana*]), gavilan (*Oreomunnea pterocarpa*), macacauba (*Platymiscium parviflorum*), magnolia taungme (*Magnolia liliifera* var. *obovata*), palissandre (*Dalbergia* spp., sauf exceptions énumérées au ch. 3), pin du Népal (*Podocarpus neriifolius*), pin parlatore (*Podocarpus**parlatorei*), *Pinus koraiensis* d’origine russe, piquia (*Caryocar costaricense*), prunier d’Afrique ou pygeum (*Prunus africana*), ramin (*Gonystylus* spp.), sapin du Guatemala (*Abies guatemalensis*) |
+| ex 9401.3100; 9401.3900; 9401.4100; 9401.4900; 9401.6100; 9401.6900; 9401.7100; 9401.7900; 9401.8000; 9401.9100; 9403.3000–6000; 9403.9100 | acajou du Mexique ou du Honduras (*Swietenia humilis*), araucaria ou pin des Andes (*Araucaria araucana*), ayuque (*Balmea stormiae*), bois d’alerce ou alerce (*Fitzroya**cupressoides*), bois de rose ou palissandre de Rio (*Dalbergia**nigra*), bubinga (*Guibourtia demeusei*, *G.**pellegriniana*, *G. tessmannii*, sauf exceptions énumérées au ch. 3), *Cedrela*spp., cèdre du Chili (*Pilgerodendron uviferum*), cyprès de Mulange (*Widdringtonia whytei*), cyprès de Patagonie, espèces d’ifs asiatiques et leurs sous-espèces et hybrides (*Taxus**chinensis*, *T. fuana*, *T. cuspidata*, *T. x media*, *T. sumatrana*; ne concerne pas l’if de l’Himalaya [*Taxus wallichiana*] ni les espèces américaines et européennes [*Taxus baccata*, *T. brevifolia*, *T. canadensis*, *T. globosa*, *T. floridana*]), gavilan (*Oreomunnea pterocarpa*), macacauba (*Platymiscium parviflorum*), magnolia taungme (*Magnolia liliifera* var. *obovata*), palissandre (*Dalbergia* spp., sauf exceptions énumérées au ch. 3), pin du Népal (*Podocarpus neriifolius*), pin parlatore (*Podocarpus**parlatorei*), *Pinus koraiensis* d’origine russe, piquia (*Caryocar costaricense*), prunier d’Afrique ou pygeum (*Prunus africana*), ramin (*Gonystylus* spp.), sapin du Guatemala (*Abies guatemalensis*) |
 | 2.4.7 Jouets, jeux |  |
 | ex 9503.0000 | marchandises classées sous ce numéro, notamment jeux de construction et jouets musicaux, en bois de cactées (*Trichocereus* = *Echinopsis* spp., *Eulychnia* spp.) ou en combinaison avec du bois de rose ou palissandre de Rio (*Dalbergia* *nigra)*ou du macacauba (*Platymiscium parviflorum*) |
 | ex 9504.9000 | marchandises classées sous ce numéro, notamment jeux de quilles ou accessoires pour bowling en ou en combinaison avec de l’acajou du Mexique ou du Honduras (*Swietenia**humilis*) ou du ramin (*Gonystylus* spp.) |
@@ -377,7 +377,6 @@ Le ch. 2.4.2 comprend les espèces suivantes:
 | Afrormosia, afromosia, African Teak, teck d’Afrique, assamela | *Pericopsis elata* *(= Afrormosia elata)* | II |
 | Afzelias, African Mahogany, doussié | *Afzelia*spp. | II Populations de l’Afrique |
 | Alerce, bois d’alerce, cyprès de Patagonie | *Fitzroya cupressoides* | I |
-| Almendro, almendro de montaña | *Dipteryx panamensis*[^21] | III Populations du Costa Rica et du Nicaragua |
 | Araucaria, pin des Andes | *Araucaria araucana**<br>(= A. imbricata, A. chilensis, A. dombeyi)* | I |
 | Argentine Lignum Vitae: cf. gaïac |  |  |
 | Assamela: cf. afrormosia |  |  |
@@ -408,13 +407,13 @@ Le ch. 2.4.2 comprend les espèces suivantes:
 | Cèdres, Cedrela, Cedro [tab]inclus les noms commerciaux suivants: cèdre des Andes, cèdre des Antilles, cèdre des Indes occidentales, cédrèle odorant, cèdre du Mexique | *Cedrela*spp. | II Populations néotropicales (Amérique centrale et Amérique du Sud) |
 | [tab]Chêne de Mongolie | *Quercus mongolica* | III Population de Russie |
 | Cocobolo: cf. palissandres |  |  |
-| Cumaru | *Dipteryx*spp.[^22] | II |
+| Cumaru | *Dipteryx*spp. | II |
 | Cyprès de Mulange | *Widdringtonia whytei* | II |
 | Doussié: cf. afzelias |  |  |
 | Ébène | *Diospyros*spp. | II Population de Madagascar |
-| Ébène verte, ipé | *Handroanthus* spp.[^23] | II |
-|  | *Roseodendron* spp.[^24] | II |
-|  | *Tabebuia* spp.[^25] | II |
+| Ébène verte, ipé | *Handroanthus* spp. | II |
+|  | *Roseodendron* spp. | II |
+|  | *Tabebuia* spp. | II |
 | Frêne de Mandchourie | *Fraxinus mandshurica* | III Population de Russie |
 | Gaïac, bois de vie d’Argentine, Lignum Vitae, palo santo, Pockholz | *Guaiacum*spp. | II |
 | Gaïacol, palo santo, Lignum Vitae du Paraguay | *Bulnesia sarmientoi* | II |
@@ -548,7 +547,7 @@ Annexe 4
 
 # Catégories de spécimens pour l’importation desquelles des autorisations de longue durée sont délivrées
 
-- 1. Fourrures et peaux d’espèces animales inscrites aux annexes II et III CITES[^26] et articles fabriqués à partir de ces fourrures et de ces peaux;
+- 1. Fourrures et peaux d’espèces animales inscrites aux annexes II et III CITES[^20] et articles fabriqués à partir de ces fourrures et de ces peaux;
 - 2. Peaux d’espèces animales inscrites aux annexes II et III CITES;
 - 3. Réactifs et médicaments contenant du venin de serpent;
 - 4. Tissus, échantillons de cellules ou de sang d’espèces inscrites aux annexes I à III CITES utilisés exclusivement à des fins de recherche dans les hautes écoles;
@@ -586,10 +585,4 @@ Annexe 5
 [^17]: [RO 2007 2677; 2008 2433; 2010 5389; 2012 583, 6479; 2013 2689]
 [^18]: [RO 1980 1878]
 [^19]: RS 0.453
-[^20]: A effet jusqu’au 25 nov. 2024.
-[^21]: A effet jusqu’au 25 nov. 2024.
-[^22]: En vigueur le 26 nov. 2024.
-[^23]: En vigueur le 26 nov. 2024.
-[^24]: En vigueur le 26 nov. 2024.
-[^25]: En vigueur le 26 nov. 2024.
-[^26]: RS 0.453
+[^20]: RS 0.453
