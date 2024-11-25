@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/602"
 title: "Ordinanza del DFI del 4 settembre 2013 sui controlli della circolazione delle specie di fauna e di flora protette (Ordinanza sui controlli CITES)"
 lang: "it"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20240601/it/xml/fedlex-data-admin-ch-eli-cc-2013-602-20240601-it-xml-2.xml"
+version: "2024-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20241126/it/xml/fedlex-data-admin-ch-eli-cc-2013-602-20241126-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI<br>sui controlli della circolazione delle specie di fauna<br>e
 
 (Ordinanza sui controlli CITES)
 
-del 4 settembre 2013 (Stato 1° giugno 2024)
+del 4 settembre 2013 (Stato 26 novembre 2024)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -342,7 +342,7 @@ Allegato 1
 | 2.4.5 Armi, parti e accessori di armi |  |
 | ex 9305.1000; 9305.2000 | Guance per revolver o pistole, nonché casse o parti di fucili in palissandro di Rio o legno di rosa brasiliano (*Dalbergia nigra*) |
 | 2.4.6 Mobili |  |
-| ex 9401.3100; 9401.3900; 9401.4100; 9401.4900; 9401.6100; 9401.6900; 9401.7100; 9401.7900; 9401.8000; 9401.9100; 9403.3000–6000; 9403.9100 | Pruno africano o Pygeum (*Prunus africana*), cedro di Mulanje (*Widdringtonia whytei*), almendro (*Dipteryx panamensis*[^20] originario della Costa Rica o del Nicaragua), araucaria o pino del Cile (*Araucaria araucana*), Ayuque (*Balmea stormiae*), Cedri (*Cedrela* spp.), tassi asiatici e loro sottospecie e ibridi (*Taxus chinensis, T. fuana, T. cuspidata, T. x media, T. sumatrana*; non concerne il tasso dell’Himalaya [*Taxus wallichiana*] e le specie europee e americane [*Taxus baccata, T. brevifolia, T. canadensis, T. globosa, T. floridana*]), Bubinga (*Guibourtia demeusei, G. pellegriniana, G. tessmannii*; escluse le eccezioni elencate al numero 3), larice del Cile (*Pilgerodendron uviferum*), Gavilan (*Oreomunnea pterocarpa*), abete del Guatemala (*Abies guatemalensis*), Macacauba (*Platymiscium parviflorum*), mogano messicano o dell’Honduras (*Swietenia humilis*), podocarpo (*Podocarpus neriifolius*), palissandro (*Dalbergia* spp.; escluse le eccezioni elencate al numero 3 ), palissandro di Rio o legno di rosa brasiliano (*Dalbergia nigra*), legno di Alerce (*Fitzroya cupressoides*), pino di parlatore (*Podocarpus**parlatorei*), noce della Costa Rica (*Caryocar costaricense*), *Pinus**koraiensis* originario della Federazione Russa, ramino (*Gonystylus* spp.), *Magnolia liliifera* var. obovata |
+| ex 9401.3100; 9401.3900; 9401.4100; 9401.4900; 9401.6100; 9401.6900; 9401.7100; 9401.7900; 9401.8000; 9401.9100; 9403.3000–6000; 9403.9100 | Pruno africano o Pygeum (*Prunus africana*), cedro di Mulanje (*Widdringtonia whytei*), araucaria o pino del Cile (*Araucaria araucana*), Ayuque (*Balmea stormiae*), Cedri (*Cedrela* spp.), tassi asiatici e loro sottospecie e ibridi (*Taxus chinensis, T. fuana, T. cuspidata, T. x media, T. sumatrana*; non concerne il tasso dell’Himalaya [*Taxus wallichiana*] e le specie europee e americane [*Taxus baccata, T. brevifolia, T. canadensis, T. globosa, T. floridana*]), Bubinga (*Guibourtia demeusei, G. pellegriniana, G. tessmannii*; escluse le eccezioni elencate al numero 3), larice del Cile (*Pilgerodendron uviferum*), Gavilan (*Oreomunnea pterocarpa*), abete del Guatemala (*Abies guatemalensis*), Macacauba (*Platymiscium parviflorum*), mogano messicano o dell’Honduras (*Swietenia humilis*), podocarpo (*Podocarpus neriifolius*), palissandro (*Dalbergia* spp.; escluse le eccezioni elencate al numero 3 ), palissandro di Rio o legno di rosa brasiliano (*Dalbergia nigra*), legno di Alerce (*Fitzroya cupressoides*), pino di parlatore (*Podocarpus**parlatorei*), noce della Costa Rica (*Caryocar costaricense*), *Pinus**koraiensis* originario della Federazione Russa, ramino (*Gonystylus* spp.), *Magnolia liliifera* var. obovata |
 | 2.4.7 Giocattoli, giochi |  |
 | ex 9503.0000 | Prodotti di questa voce di tariffa, segnatamente i giocattoli da costruzione e i giocattoli musicali in legno di cactacee (*Trichocereus**= Echinopsis*spp.*, Eulychnia*spp*.*) o con parti di palissandro di Rio o legno di rosa brasiliano (*Dalbergia**nigra*) o Macacauba (*Platymiscium parviflorum*) |
 | ex 9504.9000 | Prodotti di questa voce di tariffa, segnatamente giochi di birilli o accessori per bowling di o con parti di mogano messicano o dell’Honduras (*Swietenia humilis*) o ramino (*Gonystylus* spp.) |
@@ -361,10 +361,9 @@ Il numero 2.4.2 comprende le specie seguenti:
 |---|---|---|
 | Abete del Guatemala | *Abies guatemalensis* | I |
 | Afrormosia, teak africano, assamela | *Pericopsis elata**(= Afrormosia**elata)* | II |
-| Alberi di tromba, Ipê | *Handroanthus*spp.[^21] | II |
-|  | *Roseodendron*spp.[^22] | II |
-|  | *Tabebuia spp.*[^23] | II |
-| Almendro | *Dipteryx panamensis*[^24] | III Popolazioni del Costa Rica e del Nicaragua |
+| Alberi di tromba, Ipê | *Handroanthus*spp. | II |
+|  | *Roseodendron*spp. | II |
+|  | *Tabebuia spp.* | II |
 | Assamela: si veda Afrormosia |  |  |
 | Araucaria, pino del Cile | *Araucaria araucana (= A. imbricata, A. chilensis, A. dombeyi)* | I |
 | Ayuque | *Balmea stormae* | I |
@@ -380,7 +379,7 @@ Il numero 2.4.2 comprende le specie seguenti:
 | Cedro di Mulanje | *Widdringtonia whytei* | II |
 | Cedro spagnolo: si veda cedro |  |  |
 | Cocobolo: si veda palissandro |  |  |
-| Cumarù, Tonka | *Dipteryx*spp.[^25] | II |
+| Cumarù, Tonka | *Dipteryx*spp. | II |
 | Doussié: si veda mogano africano |  |  |
 | Ebano | *Diospyros*spp. | II Popolazione del Madagascar |
 | Fraxinus | Fraxinus mandshurica | III Popolazione della Russia |
@@ -462,7 +461,7 @@ Il numero 2.4.2 comprende le specie seguenti:
 | Teak: si veda Afrormosia |  |  |
 | Teak africano: si veda Afrormosia |  |  |
 | Tetracentron sinense | Tetracentron sinense | III Popolazione del Nepal |
-| Tonka, Cumarù | Dipteryx spp.[^26] | II |
+| Tonka, Cumarù | Dipteryx spp. | II |
 | * Le quantità indicate si riferiscono al peso del legno protetto. |  |  |
 
 Allegato 2
@@ -539,7 +538,7 @@ Allegato 4
 
 # Categorie di esemplari per la cui importazione sono rilasciate autorizzazioni permanenti
 
-- 1. Pelami e pellicce delle specie di fauna di cui agli allegati II e III CITES[^27] e prodotti ricavati da questi pelami e pellicce.
+- 1. Pelami e pellicce delle specie di fauna di cui agli allegati II e III CITES[^20] e prodotti ricavati da questi pelami e pellicce.
 - 2. Pelli delle specie di fauna di cui agli allegati II e III CITES.
 - 3. Reagenti e medicamenti contenenti veleno di serpente.
 - 4. Tessuti, campioni di cellule e di sangue delle specie di cui agli allegati I–III CITES esclusivamente per scopi di ricerca nelle scuole universitarie.
@@ -577,11 +576,4 @@ Allegato 5
 [^17]: [RU 2007 2677; 2008 2433; 2010 5389; 2012 583, 6479; 2013 2689]
 [^18]: [RU 1980 1878]
 [^19]: RS 0.453
-[^20]: Ha effetto sino al 25 nov. 2024.
-[^21]: In vigore del 26 nov. 2024.
-[^22]: In vigore del 26 nov. 2024.
-[^23]: In vigore del 26 nov. 2024.
-[^24]: Ha effetto sino al 25 nov. 2024.
-[^25]: In vigore del 26 nov. 2024.
-[^26]: In vigore del 26 nov. 2024.
-[^27]: RS 0.453
+[^20]: RS 0.453
