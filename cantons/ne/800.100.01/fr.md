@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.100.01"
 title: "Règlement sur l'autorisation d'exploitation et la surveillance des institutions"
 lang: "fr"
-version: "2023-04-05"
-source: "https://www.lexfind.ch/tolv/235046/fr"
+version: "2024-11-27"
+source: "https://www.lexfind.ch/tolv/250209/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10883"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'autorisation d'exploitation et la surveillance des
 institutions (RASI)1)
 
 Etat au
-5 avril 2023
+27 novembre 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19942);
@@ -136,11 +136,11 @@ fédérales et cantonales ainsi que toutes autres données nécessaires à la
 
 2
 
-Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1er janvier 2013, A du 16
+Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013, A du 16
 septembre 2015 (FO 2015 N° 37) avec effet au 1er octobre 2015 et A du 20 octobre 2021 (FO
 2021 N° 42) avec effet immédiat
 Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1er avril 2009, A du 25
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1 er avril 2009, A du 25
 septembre 2017 (FO 2017 N° 39) avec effet au 1 er septembre 2017 et A du 20 octobre 2021
 (FO 2021 N° 42) avec effet immédiat
 
@@ -699,8 +699,8 @@ Introduit par A du 20 octobre 2021 (FO 2021 N° 42 avec effet immédiat
 Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
 31) Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
 32) RSN 832.30
-33) Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1er janvier 2011, A du 19
-décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et A du 20 octobre 2021 (FO
+33) Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011, A du 19
+décembre 2012 (FO 2012 N° 51) avec effet au 1er janvier 2013 et A du 20 octobre 2021 (FO
 2021 N° 42) avec effet immédiat
 34) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
 30)
@@ -1441,11 +1441,39 @@ En plus des critères fixés à l’alinéa 1, les foyers de jours disposent d�
 minimum de 10 m2 par bénéficiaire pour le secteur «bénéficiaires».
 4
 
-Section 6: Nature particulière de la surveillance des ES77)
+Dérogation en cas
+de pénurie de
+place
+
+Art. 41f77) 1En cas de capacité d’accueil insuffisante dans le canton, le
+département peut prolonger les autorisations d’exploiter des établissements
+spécialisés (ES) qui ne sont pas en mesure de s’adapter à toutes les exigences
+du présent règlement mais qui respectent au minimum celles de l’article 41e,
+alinéa 2, lettres a et b, s’agissant pour cette dernière lettre des exigences en
+matière de sécurité fixées par directive du département.
+La capacité d’accueil insuffisante dans le canton se définit par un taux de lits
+en ES inférieur ou égal à 56.2 lits pour 1’000 personnes en âge AVS observé au
+cours de l’année précédente.
+2
+
+La prolongation de l’autorisation d’exploiter peut être accordée:
+
+3
+
+a) jusqu’à la date prévue de mise en exploitation d’une nouvelle construction,
+dès que celle-ci est dûment sanctionnée par un permis de construire entré en
+force;
+b) en principe d’année en année mais au maximum:
+- trois fois pour les ES qui ne peuvent pas s’adapter aux exigences
+architecturales et environnementales du présent règlement et qui
+prévoient une cessation d’activité;
+- cinq fois dans les autres cas de figure.
+
+Section 6: Nature particulière de la surveillance des ES78)
 Objets de la
 surveillance
 
-Art. 4278) La surveillance des établissements porte sur le respect des
+Art. 4279) La surveillance des établissements porte sur le respect des
 conditions d’octroi de l’autorisation d’exploiter et en particulier sur:
 a) la construction, la transformation ou la rénovation des infrastructures;
 b) le cadre de vie, les équipements et les installations nécessaires à la sécurité
@@ -1456,6 +1484,16 @@ d) les prestations socio-hôtelières;
 e) le concept et les programmes de l'animation;
 f) l'effectif, la qualification et les compétences des directions et du personnel.
 
+77)
+
+Introduit par A du 27 novembre 2024 (FO 2024 N° 48) avec effet immédiat
+Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
+79) Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
+78)
+
+19
+
+800.100.01
 CHAPITRE 3
 Hôpitaux, cliniques, centres de soins et de réadaptation
 Section 1: Définitions
@@ -1482,15 +1520,6 @@ d’exploitation, les hôpitaux et cliniques disposent d’un service médical d
 ou de piquet 24 h sur 24, 7 jours sur 7. Le médecin de piquet doit être atteignable
 en tout temps et en mesure d'intervenir dans les 15 minutes.
 
-77)
-78)
-
-Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
-Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
-
-19
-
-800.100.01
 Section 2: Conditions particulières de l'autorisation
 Direction générale
 
@@ -1526,10 +1555,12 @@ au moins, sous réserve d'une autre organisation agréée par le département.
 Autres personnes
 responsables
 
+20
+
+800.100.01
 Art. 47 L'institution désigne les personnes qualifiées pour la responsabilité de
 la pharmacie, du laboratoire, de la stérilisation, des services d'entretien ou de
 tout autre service technique ou hôtelier.
-
 Personnel
 
 Art. 48 La dotation minimale de l'institution en professionnels de la santé doit
@@ -1559,13 +1590,9 @@ Barrières
 architecturales et
 circulations
 
-20
-
 Art. 50 1Les barrières architecturales limitant les déplacements des personnes
 handicapées ne sont pas admises. Les normes SN 521.500 éditées par
 l'Association suisse des invalides sont applicables.
-
-800.100.01
 Les couloirs destinés à la circulation des patients ne doivent pas être d’une
 largeur inférieure à 1,60 m.
 2
@@ -1602,6 +1629,9 @@ exigences
 
 a) d’architecture, notamment en termes de dimension, de choix des matériaux,
 d’aération et de contrôle de l'asepsie;
+21
+
+800.100.01
 b) d’équipements et de matériels;
 c) d’instruments;
 d) de modalités d'utilisation.
@@ -1643,10 +1673,6 @@ la technique du soudage (ASS).
 Les hôpitaux et les cliniques pour soins physiques doivent prévoir un dispositif
 adéquat pour l'isolement des personnes hospitalisées contagieuses ou
 immunodéprimées.
-
-21
-
-800.100.01
 Locaux sanitaires
 pour les patients
 
@@ -1674,21 +1700,24 @@ transformation ou de rénovation touchant l'un des points fixés à ces articles
 pour autant que ceux-ci n'induisent pas des frais disproportionnés par rapport
 aux améliorations attendues.
 
-CHAPITRE 3A79)
+22
+
+800.100.01
+CHAPITRE 3A80)
 Maisons de naissance
-Section 1 : Définition80)
+Section 1 : Définition81)
 Définition
 
-Art. 57a81) Les maisons de naissance sont des institutions qui ont pour mission
+Art. 57a82) Les maisons de naissance sont des institutions qui ont pour mission
 de prendre en charge des accouchements présumés sans complications sur un
 mode ambulatoire ou en permettant un hébergement post-partum.
 
-Section 2 : Conditions particulières de l'autorisation82)
+Section 2 : Conditions particulières de l'autorisation83)
 Responsabilités
 a) Direction de
 l'institution
 
-Art. 57b83) 1La direction de l'institution au sens de l’article 5, lettre a, du présent
+Art. 57b84) 1La direction de l'institution au sens de l’article 5, lettre a, du présent
 règlement doit être assumée par une personne au bénéfice d’un des titres
 suivants:
 – diplôme sanctionnant des formations aux professions sociales ou de la santé
@@ -1703,23 +1732,8 @@ d'au moins 2 ans.
 b) Direction
 obstétricale
 
-Art. 57c84) 1La direction obstétricale de la maison de naissance est assumée
+Art. 57c85) 1La direction obstétricale de la maison de naissance est assumée
 par une sage-femme ou par un homme sage-femme au bénéfice d'une
-
-79)
-
-Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
-Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
-81) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1er février 2013
-82) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
-83) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
-84) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1er février 2013 et modifié par A
-du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
-80)
-
-22
-
-800.100.01
 autorisation de pratiquer au sens de la LS et d’une expérience professionnelle
 de deux ans minimum.
 Elle s’assure de la pertinence et de la qualité des soins fournis.
@@ -1729,12 +1743,12 @@ Elle s’assure de la pertinence et de la qualité des soins fournis.
 c) Conduite de
 l'accouchement
 
-Art. 57d85) L'accouchement dans une maison de naissance doit être conduit
+Art. 57d86) L'accouchement dans une maison de naissance doit être conduit
 sous la responsabilité technique d’une sage-femme ou d’un homme sagefemme au bénéfice d'une autorisation de pratiquer au sens de la loi de santé.
 
 d) Soins délégués
 
-Art. 57e86) Les soins de base délégués sont effectués par du personnel
+Art. 57e87) Les soins de base délégués sont effectués par du personnel
 disposant des qualifications requises à cet effet.
 
 Obligations
@@ -1742,9 +1756,28 @@ a) Conditions
 d'admission de
 la parturiente
 
-Art. 57f87) 1La maison de naissance n'accepte que des femmes qui présentent
+Art. 57f88) 1La maison de naissance n'accepte que des femmes qui présentent
 une grossesse physiologique, qui ont fait l'objet d'une surveillance adéquate
 durant leur grossesse, selon les recommandations de la Société suisse de
+
+80)
+
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
+82) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
+83) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
+84) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
+85) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013 et modifié par A
+du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
+86) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013 et modifié par A
+du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
+87) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
+88) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
+81)
+
+23
+
+800.100.01
 gynécologie et d'obstétrique et de la Société suisse des sages-femmes, et qui
 se sont fait connaître auprès d'elle avant l'accouchement.
 2
@@ -1753,7 +1786,7 @@ La sage-femme qui assure le suivi de la parturiente vérifie que, selon toute
 vraisemblance, l'accouchement se déroulera sans complications.
 b) Organisation
 
-Art. 57g88)
+Art. 57g89)
 
 1
 
@@ -1767,7 +1800,7 @@ de l'Association suisse des sages-femmes.
 c) Infrastructures
 et locaux
 
-Art. 57h89) 1La maison de naissance dispose d'un local de soin disposant de
+Art. 57h90) 1La maison de naissance dispose d'un local de soin disposant de
 l'équipement nécessaire aux soins prévus explicitement dans sa mission au
 sens de l'article 57a du présent règlement ainsi que du matériel, des
 pansements et des médicaments nécessaires à l'exercice de la profession.
@@ -1775,7 +1808,7 @@ pansements et des médicaments nécessaires à l'exercice de la profession.
 d) Transfert à
 l'hôpital
 
-Art. 57i90) 1La maison de naissance passe un accord réglant les transferts
+Art. 57i91) 1La maison de naissance passe un accord réglant les transferts
 éventuels de parturientes avec un hôpital situé à proximité, disposant d'un
 service d'obstétrique et de pédiatrie et figurant sur la liste hospitalière du canton
 de Neuchâtel pour ces prestations.
@@ -1790,26 +1823,13 @@ En cas d'apparition de difficultés imprévisibles lors de l'accouchement, toute
 les mesures appropriées doivent être prises pour effectuer un transfert rapide et
 approprié vers l'hôpital.
 
-85)
-
-Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013 et modifié par A
-du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
-86) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
-87) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
-88) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
-89) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
-90) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
-
-23
-
-800.100.01
 CHAPITRE 4
 Institutions parahospitalières, laboratoires et autres institutions
 Section 1: Définitions
 Institutions
 parahospitalières
 
-Art. 5891) 1Les institutions parahospitalières fournissent, pour les bénéficiaires,
+Art. 5892) 1Les institutions parahospitalières fournissent, pour les bénéficiaires,
 des prestations aux membres des professions de la santé et aux institutions, en
 principe sans relation thérapeutique individualisée.
 2
@@ -1824,6 +1844,17 @@ e) hématologie;
 f) immunologie;
 g) microbiologie;
 h) parasitologie;
+89)
+
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1er février 2013
+91) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
+92) Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
+90)
+
+24
+
+800.100.01
 i) radiologie.
 Laboratoires
 d’analyses
@@ -1872,14 +1903,6 @@ fournir des prestations à des tiers ne faisant pas partie du groupe.
 
 Un laboratoire de groupe exploité par plus de cinq médecins praticiens doit être
 placé sous la supervision d'un spécialiste au bénéfice du titre FAMH ou d'un
-
-91)
-
-24
-
-Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
-
-800.100.01
 autre titre reconnu et jugé équivalent. Il ne peut fournir des prestations à des
 tiers ne faisant pas partie du groupe.
 Laboratoires
@@ -1909,7 +1932,9 @@ titulaire d’un diplôme en médecine ou en pharmacie ou d’une formation
 universitaire en sciences naturelles reconnue par le département. Cette
 personne dispose en outre d'un titre FAMH ou d'une formation jugée équivalente
 dans le domaine des analyses médicales.
+25
 
+800.100.01
 Section 3: Conditions particulières de l'autorisation pour les autres
 institutions parahospitalières
 Institut d'anatomie
@@ -1929,7 +1954,7 @@ d'assurance de qualité.
 Centres de
 prélèvement
 
-Art. 65a92) 1Les centres de prélèvement sont des institutions parahospitalières
+Art. 65a93) 1Les centres de prélèvement sont des institutions parahospitalières
 autorisées à procéder à des prélèvements sur des bénéficiaires pour le compte
 de laboratoires autorisés.
 2
@@ -1952,14 +1977,6 @@ Le centre respecte les bonnes pratiques de laboratoires de microbiologie de
 l’annexe 1, de l’ordonnance fédérale sur les laboratoires de microbiologie, du 29
 avril 2015, notamment en ce qui concerne les locaux, la sécurité, la gestion des
 dossiers des bénéficiaires, les assurances qualités.
-92)
-
-Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat et modifié par A du 4
-juillet 2022 (FO 2022 N° 27) avec effet immédiat
-
-25
-
-800.100.01
 La demande d'autorisation d’exploiter doit être accompagnée:
 
 6
@@ -1975,7 +1992,7 @@ Voies de droit
 
 Art. 66 Sous réserve des dispositions particulières prévues par la loi de santé,
 la procédure et les voies de droit sont régies par loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 197993).
+juridiction administratives (LPJA), du 27 juin 197994).
 
 Dispositions
 pénales, mesures
@@ -1983,17 +2000,27 @@ administratives et
 mesures
 disciplinaires
 
-Art. 6794) Les dispositions pénales, les mesures administratives ainsi que les
+Art. 6795) Les dispositions pénales, les mesures administratives ainsi que les
 mesures disciplinaires prévues aux articles 122, 123 et 123b de la loi de santé
 sont applicables au présent règlement.
 
+93)
+
+Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat et modifié par A du 4
+juillet 2022 (FO 2022 N° 27) avec effet immédiat
+94) RSN 152.130
+95) Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1 er avril 2009
+
+26
+
+800.100.01
 TITRE V
-Dispositions transitoire et abrogatoire, du 21 août 200295)
+Dispositions transitoire et abrogatoire, du 21 août 200296)
 Dispositions
 transitoires
 a) en général
 
-Art. 6896) 1Les autorisations délivrées avant l’entrée en vigueur du présent
+Art. 6897) 1Les autorisations délivrées avant l’entrée en vigueur du présent
 règlement restent valables pour autant que leurs titulaires satisfassent aux
 nouvelles exigences.
 2
@@ -2007,40 +2034,27 @@ modalités particulières d’autorisation d’exploitation.
 b) familles
 d'accueil
 
-Art. 68a97)
+Art. 68a98)
 
 Abrogation
 
 Art. 69 Sont abrogés dès l'entrée en vigueur du présent règlement:
 a) le règlement provisoire sur les hôpitaux, cliniques et établissements
-spécialisés dans le canton de Neuchâtel, du 3 juillet 199698);
+spécialisés dans le canton de Neuchâtel, du 3 juillet 199699);
 b) l'arrêté concernant la surveillance des structures d'hébergement et d'accueil
 de personnes adultes, âgées, handicapées ou dépendantes, du 10 janvier
-200099).
+2000100).
 
-93)
-
-RSN 152.130
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1er avril 2009
-95) Teneur selon A du 20 octobre 2021 (FO 2012 N°42) avec effet immédiat
-96) Teneur selon A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 er janvier 2013
-97) Abrogé par A du 20 octobre 2021 (FO 2012 N°42) avec effet immédiat
-98) FO 1996 N° 51
-99) FO 2000 N° 4
-94)
-
-26
-
-800.100.01
-Dispositions transitoires à la modification du 20 octobre 2021100)
+Dispositions transitoires à la modification du 20 octobre 2021101)
 Prolongation
 automatique des
 autorisations
 d’exploiter
 
-Art. 69a101) 1Les ES autorisés avant le 20 octobre 2021 bénéficient d’une
-prolongation de leur autorisation d’exploiter selon l’ancien droit jusqu’au 31
-décembre 2024.
+Art. 69a102) 1Les ES autorisés avant le 20 octobre 2021 bénéficient d’une
+prolongation de leur autorisation d’exploiter selon l’ancien droit tant qu’une
+nouvelle décision d’autorisation d’exploiter n’est pas délivrée par le
+département.
 Cette prolongation de l’autorisation d’exploiter ne présume pas d’une
 autorisation de facturer à charge de l’assurance obligatoire des soins.
 2
@@ -2049,25 +2063,40 @@ autorisation de facturer à charge de l’assurance obligatoire des soins.
 
 Abrogé.
 
-En cas d’approbation de son plan quinquennal, l’ES transmet au service le
-projet institutionnel et le plan d’affaires dans les six mois qui suivent
-l’approbation du plan quinquennal.
+L’ES transmet au service le projet institutionnel et le plan d’affaires dans les six
+mois qui suivent le préavis relatif à son plan quinquennal émis par l’autorité
+compétente.
 4
 
 Foyers de jour
 
-Art. 69b102) Les foyers de jour attenants à des EMS ou extra-muros autorisés
+Art. 69b103) Les foyers de jour attenants à des EMS ou extra-muros autorisés
 avant le 20 octobre 2021 présentent au service le plan de leurs infrastructures
 ainsi que toutes les données utiles à la vérification du respect du présent arrêté
 et de la directive du département dans les six mois qui suivent l’entrée en vigueur
 des présentes dispositions.
 
 Pharmacie d’EMS
+96)
 
-Art. 69c103) Les ES transmettent au service les informations et documents
+Teneur selon A du 20 octobre 2021 (FO 2012 N°42) avec effet immédiat
+Teneur selon A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 er janvier 2013
+98) Abrogé par A du 20 octobre 2021 (FO 2012 N°42) avec effet immédiat
+99) FO 1996 N° 51
+100) FO 2000 N° 4
+101) Introduit par A du 20 octobre 2021 (FO 2012 N° 42) avec effet immédiat
+102) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat, modifié par A du 5
+avril 2023 (FO 2023 N° 14) avec effet immédiat et A du 27 novembre 2024 (FO 2024 N° 48)
+avec effet immédiat
+103) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
+97)
+
+27
+
+800.100.01
+Art. 69c104) Les ES transmettent au service les informations et documents
 relatifs à la pharmacie, exigés à l’article 36, dans les six mois dès l’entrée en
 vigueur des présentes dispositions.
-
 Entrée en vigueur
 et publication
 
@@ -2082,11 +2111,6 @@ Le présent règlement entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-100) Introduit par A du 20 octobre 2021 (FO 2012 N° 42) avec effet immédiat
-101) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat et modifié par A du 5
+104) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
 
-avril 2023 (FO 2023 N° 14) avec effet immédiat
-102) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
-103) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
-
-27
+28
