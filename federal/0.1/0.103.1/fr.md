@@ -4,8 +4,8 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Pacte international du 16 décembre 1966 relatif aux droits économiques, sociaux et culturels"
 lang: "fr"
-version: "2022-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20220217/fr/xml/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20220217-fr-xml-2.xml"
+version: "2024-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20241128/fr/xml/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20241128-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Pacte international<br>relatif aux droits économiques, sociaux et culturels
 
 Conclu à New York le 16 décembre 1966<br>Approuvé par l’Assemblée fédérale le 13 décembre 1991[^1]<br>Instrument d’adhésion déposé par la Suisse le 18 juin 1992<br>Entré en vigueur pour la Suisse le 18 septembre 1992
 
-(Etat le 17 février 2022)
+(État le 28 novembre 2024)
 
 Les États parties au présent Pacte,
 
@@ -274,9 +274,9 @@ Indépendamment des notifications prévues au par. 5 de l’art. 26, le Secréta
 
 (Suivent les signatures)
 
-Champ d’application le 17 février 2022
+Champ d’application le 28 novembre 2024
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan* | 24 janvier | 1983 A | 24 avril | 1983 |
 | Afrique du Sud* | 12 janvier | 2015 | 12 avril | 2015 |
@@ -426,7 +426,7 @@ Champ d’application le 17 février 2022
 | Île de Man | 20 mai | 1976 | 20 août | 1976 |
 | Îles Cayman | 20 mai | 1976 | 20 août | 1976 |
 | Îles Falkland | 20 mai | 1976 | 20 août | 1976 |
-| Îles Pitcairn (Ducie, Oeno, Henderson et Pitcairn) | 20 mai | 1976 | 20 août | 1976 |
+| Îles Pitcairn (Ducie,<br> Oeno, Henderson et Pitcairn) | 20 mai | 1976 | 20 août | 1976 |
 | Îles Turques et Caïques | 20 mai | 1976 | 20 août | 1976 |
 | Îles Vierges britanniques | 20 mai | 1976 | 20 août | 1976 |
 | Jersey | 20 mai | 1976 | 20 août | 1976 |
@@ -434,6 +434,7 @@ Champ d’application le 17 février 2022
 | Sainte-Hélène et dépendances<br> (Ascension et Tristan da Cunha) | 20 mai | 1976 | 20 août | 1976 |
 | Russie | 16 octobre | 1973 | 3 janvier | 1976 |
 | Rwanda | 16 avril | 1975 A | 3 janvier | 1976 |
+| Saint-Kitts-et-Nevis | 1<sup>er</sup> novembre | 2024 A | 1<sup>er</sup> février | 2025 |
 | Saint-Marin | 18 octobre | 1985 A | 18 janvier | 1986 |
 | [tab]Saint-Vincent-et-les Grenadines | 9 novembre | 1981 A | 9 février | 1982 |
 | Sao Tomé-et-Principe | 10 janvier | 2017 | 10 avril | 2017 |
@@ -445,6 +446,7 @@ Champ d’application le 17 février 2022
 | Slovénie | 6 juillet | 1992 S | 25 juin | 1991 |
 | Somalie | 24 janvier | 1990 A | 24 avril | 1990 |
 | Soudan | 18 mars | 1986 A | 18 juin | 1986 |
+| Soudan du Sud | 5 février | 2024 A | 5 mai | 2024 |
 | Sri Lanka | 11 juin | 1980 A | 11 septembre | 1980 |
 | Suède* ** | 6 décembre | 1971 | 3 janvier | 1976 |
 | Suisse** | 18 juin | 1992 A | 18 septembre | 1992 |
@@ -467,7 +469,7 @@ Champ d’application le 17 février 2022
 | Yémen* | 9 février | 1987 A | 9 mai | 1987 |
 | Zambie* | 10 avril | 1984 A | 10 juillet | 1984 |
 | Zimbabwe | 13 mai | 1991 A | 13 août | 1991 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 1993 724
 [^2]: RS 0.120
