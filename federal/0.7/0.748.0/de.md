@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Übereinkommen vom 7. Dezember 1944 über die internationale Zivilluftfahrt"
 lang: "de"
-version: "2024-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20240529/de/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20240529-de-xml-2.xml"
+version: "2024-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20241128/de/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20241128-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,9 +25,9 @@ Schweizerische Ratifikationsurkunde hinterlegt am 6. Februar 1947
 
 In Kraft getreten für die Schweiz am 4. April 1947
 
-(Stand am 29. Mai 2024)
+(Stand am 28. November 2024)
 
-# Einleitung
+*Einleitung*
 
 In der Erwägung, dass die künftige Entwicklung der internationalen Zivilluftfahrt in hohem Masse dazu beitragen kann, Freundschaft und Verständnis zwischen den Staaten und Völkern der Welt zu schaffen und zu erhalten, ihr Missbrauch jedoch zu einer Bedrohung der allgemeinen Sicherheit werden kann; und
 
@@ -620,7 +620,7 @@ Lizenzierung von Luftfahrtpersonal
 
 Vierzehnte Auflage, Juli 2018, anwendbar seit 3. November 2022
 
-Letzte Änderung: –
+Letzte Änderung: Nr. 179, anwendbar seit 28. November 2024
 
 Anhang 2
 
@@ -628,7 +628,7 @@ Verkehrsregeln
 
 Zehnte Auflage, Juli 2005
 
-Letzte Änderung: Nr. 46, anwendbar seit 8. November 2018
+Letzte Änderung: Nr. 48, anwendbar seit 28. November 2024
 
 Anhang 3
 
@@ -638,7 +638,7 @@ Zwanzigste Auflage, Juli 2018
 
 Teil II: Beilage und Zusätze
 
-Letzte Änderung: Nr. 80, anwendbar seit 4. November 2021
+Letzte Änderung: Nr. 81, anwendbar seit 28. November 2024
 
 Anhang 4
 
@@ -646,7 +646,7 @@ Luftfahrtkarten
 
 Elfte Auflage, Juli 2009
 
-Letzte Änderung: Nr. 61, anwendbar seit 4. November 2021
+Letzte Änderung: Nr. 62, anwendbar seit 28. November 2024
 
 Anhang 5
 
@@ -664,19 +664,19 @@ Teil I: Internationaler kommerzieller Lufttransport – Flugzeug
 
 Elfte Auflage, Juli 2018, anwendbar seit 8. November 2018
 
-Letzte Änderung: Nr. 48, anwendbar seit 29. Dezember 2022 und ab 1. Januar 2025
+Letzte Änderung: Nr. 49, anwendbar seit 28. November 2024
 
 Teil II: Internationale allgemeine Luftfahrt – Flugzeug
 
 Elfte Auflage, Juli 2022, anwendbar seit 3. November 2022
 
-Letzte Änderung: –
+Letzte Änderung: Nr. 41, anwendbar seit 28. November 2024
 
 Teil III: Internationale Flüge von Helikoptern
 
 Elfte Auflage, Juli 2018, anwendbar seit 3. November 2022
 
-Letzte Änderung: –
+Letzte Änderung: Nr. 25, anwendbar seit 28. November 2024
 
 Anhang 7
 
@@ -716,13 +716,13 @@ Volume II: Kommunikationsverfahren, inkl. jener mit Eigenschaften der Flugsicher
 
 Siebte Auflage, Juli 2016
 
-Letzte Änderung: Nr. 92, anwendbar seit 5. November 2020
+Letzte Änderung: Nr. 93, anwendbar seit 28. November 2024
 
 Volume III: Kommunikationssysteme (Teil 1 – Kommunikationssysteme digitaler Daten; Teil 2 – Sprachgestützte Kommunikationssysteme)
 
 Zweite Auflage, Juli 2007
 
-Letzte Änderung: Nr. 91, anwendbar seit 3. November 2022
+Letzte Änderung: Nr. 92, anwendbar seit 28. November 2024
 
 Volume IV: Überwachungs- und Antikollisionssysteme
 
@@ -742,7 +742,7 @@ Luftverkehrsdienste (ATC, Luftraumüberwachung)
 
 Fünfzehnte Auflage, Juli 2018
 
-Letzte Änderung: Nr. 52, anwendbar seit 5. November 2020
+Letzte Änderung: Nr. 53, anwendbar seit 28. November 2024
 
 Anhang 12
 
@@ -750,7 +750,7 @@ Suche und Rettung (SAR)
 
 Achte Auflage, Juli 2004
 
-Letzte Änderung: Nr. 18, anwendbar seit 22. November 2007
+Letzte Änderung: Nr. 19, anwendbar seit 28. November 2024
 
 Anhang 13
 
@@ -758,7 +758,7 @@ Flugunfalluntersuchung
 
 Zwölfte Auflage, Juli 2020, anwendbar seit 5. November 2020
 
-Letzte Änderung: –
+Letzte Änderung: Nr. 19, anwendbar seit 28. November 2024
 
 Anhang 14
 
@@ -774,7 +774,7 @@ Volume II: Helikopterlandeplätze
 
 Fünfte Auflage, anwendbar seit 5. November 2020
 
-Letzte Änderung: -
+Letzte Änderung: –
 
 Anhang 15
 
@@ -782,7 +782,7 @@ Flugverkehrsinformationsdienste
 
 Sechszehnte Auflage, Juli 2018
 
-Letzte Änderung: Nr. 42, anwendbar seit 4. November 2021
+Letzte Änderung: Nr. 43, anwendbar seit 28. November 2024
 
 Anhang 16
 
@@ -1067,6 +1067,6 @@ Meine Regierung hat mich beauftragt, Ihnen bekanntzugeben dass die schweizerisch
 [^12]: Eingefügt durch das Prot. vom 6. Okt. 1980, von der BVers genehmigt am 26. Nov. 1984, für die Schweiz in Kraft seit 20. Juni 1997 (AS 2004 3999 3995; BBl 1984 I 665).
 [^13]: Heute: Internationaler Gerichtshof (Art. 37 des Statuts des Internationalen Gerichtshofs – SR 0.193.501).
 [^14]: Heute: Internationaler Gerichtshof (Art. 37 des Statuts des Internationalen Gerichtshofs –SR 0.193.501).
-[^15]: Fassung gemäss Prot. vom 30. Sept. 1977, von der BVers genehmigt am 12. Dez. 1979, für die Schweiz in Kraft seit 17. Aug. 1999 (AS 2004 3999 3993; BBl 1979 II 1).
+[^15]: Fassung gemäss Prot. vom 30. Sept. 1977, von der BVers genehmigt am 12. Dez. 1979, für die Schweiz in Kraft seit 17. Aug. 1999 (AS 2004 3999, 3993; BBl 1979 II 1).
 [^16]: Link zum Text der Anhänge: www.bazl.admin.ch > Themen > Rechtliche Grundlagen > Anhänge zur Konvention der ICAO.
 [^17]: SR 0.631.112.514

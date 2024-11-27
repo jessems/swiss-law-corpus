@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convenzione del 7 dicembre 1944 relativa all'aviazione civile internazionale"
 lang: "it"
-version: "2024-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20240529/it/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20240529-it-xml-2.xml"
+version: "2024-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20241128/it/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20241128-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>relativa all’aviazione civile internazionale<sup>[^1]</sup>
 
 Conchiusa a Chicago il 7 dicembre 1944<br>Approvata dall’Assemblea federale il 13 dicembre 1946<br>Ratificazione depositata dalla Svizzera il 6 febbraio 1947<br>Entrata in vigore per la Svizzera il 4 aprile 1947
 
-(Stato 29 maggio 2024)
+(Stato 28 novembre 2024)
 
 *Preambolo*
 
@@ -243,7 +243,7 @@ A tale scopo, l’Organizzazione per l’Aviazione civile internazionale adotta 
 - g) la raccolta e lo scambio di informazioni meteorologiche;
 - h) i libri di bordo;
 - i) le carte e i diagrammi aeronautici;
-- i) le formalità doganali e di immigrazione;
+- j) le formalità doganali e di immigrazione;
 - k) gli aeromobili in pericolo e le inchieste sugli infortuni;
 
 e, se ciò sembri appropriato, tutte le altre questioni concernenti la sicurezza, la regolarità e il buon funzionamento della navigazione aerea.
@@ -608,7 +608,7 @@ Nel senso della presente Convenzione:
 
 Allegati
 
-1. Sono in vigore i seguenti allegati alla Convenzione relativa all’aviazione civile internazionale:
+1. Gli allegati alla Convenzione relativa all’aviazione civile internazionale in vigore sono i seguenti:
 
 Allegato 1
 
@@ -616,7 +616,7 @@ Licenze del personale
 
 Quattordicesima edizione, luglio 2018, applicabile dal 3 novembre 2022
 
-Ultimo emendamento: –
+Ultimo emendamento: n. 179, applicabile dal 28 novembre 2024
 
 Allegato 2
 
@@ -624,7 +624,7 @@ Regole dell’aria
 
 Decima edizione, luglio 2005
 
-Ultimo emendamento: n. 46, applicabile dall’8 novembre 2018
+Ultimo emendamento: n. 48, applicabile dal 28 novembre 2024
 
 Allegato 3
 
@@ -634,7 +634,7 @@ Ventesima edizione, luglio 2018
 
 Parte II: Appendici e supplementi
 
-Ultimo emendamento: n. 80, applicabile dal 4 novembre 2021
+Ultimo emendamento: n. 81, applicabile dal 28 novembre 2024
 
 Allegato 4
 
@@ -642,7 +642,7 @@ Carte aeronautiche
 
 Undicesima edizione, luglio 2009
 
-Ultimo emendamento: n. 61, applicabile dal 4 novembre 2021
+Ultimo emendamento: n. 62, applicabile dal 28 novembre 2024
 
 Allegato 5
 
@@ -660,19 +660,19 @@ Parte I: Trasporto aereo commerciale internazionale – Aeroplani
 
 Undicesima edizione, luglio 2018, applicabile dall’8 novembre 2018
 
-Ultimo emendamento: n. 48, applicabile dal 29 dicembre 2022 e a partire dal 1° gennaio 2025
+Ultimo emendamento: n. 49, applicabile dal 28 novembre 2024
 
 Parte II: Aviazione generale internazionale – Aeroplani
 
 Undicesima edizione, luglio 2022, applicabile dal 3 novembre 2022
 
-Ultimo emendamento: –
+Ultimo emendamento: n. 41, applicabile dal 28 novembre 2024
 
 Parte III: Voli internazionali – Elicotteri
 
 Undicesima edizione, luglio 2018, applicabile dal 3 novembre 2022
 
-Ultimo emendamento: –
+Ultimo emendamento: n. 25, applicabile dal 28 novembre 2024
 
 Allegato 7
 
@@ -680,7 +680,7 @@ Marche di nazionalità e di immatricolazione degli aeromobili
 
 Sesta edizione, luglio 2012
 
-Ultimo emendamento: n. 7, applicabile dal 2 novembre 2023 e a partire dal 26 novembre 2026
+Ultimo emendamento: n. 7, applicabile dal 2 novembre 2023 e dal 26 novembre 2026
 
 Allegato 8
 
@@ -708,17 +708,17 @@ Settima edizione, luglio 2018
 
 Ultimo emendamento: n. 92, applicabile dal 5 novembre 2020
 
-Volume II: Procedure di comunicazione, comprese quelle che hanno il carattere di procedure per i servizi di navigazione aerea
+Volume II: Procedure di comunicazione
 
 Settima edizione, luglio 2016
 
-Ultimo emendamento: n. 92, applicabile dal 5 novembre 2020
+Ultimo emendamento: n. 93, applicabile dal 28 novembre 2024
 
 Volume III: Sistemi di comunicazione (Parte 1: Sistemi di comunicazione di dati digitali; Parte 2: Sistemi di comunicazione vocale)
 
 Seconda edizione, luglio 2007
 
-Ultimo emendamento: n. 91, applicabile dal 3 novembre 2022
+Ultimo emendamento: n. 92, applicabile dal 28 novembre 2024
 
 Volume IV: Sistemi di sorveglianza e anticollisione
 
@@ -726,7 +726,7 @@ Quinta edizione, luglio 2014
 
 Ultimo emendamento: n. 91, applicabile dal 3 novembre 2022
 
-Volume V: Impiego dello spettro delle radiofrequenze aeronautiche
+Volume V: Impiego dello spettro delle radiofrequenze
 
 Terza edizione, luglio 2013, applicabile dal 14 novembre 2013
 
@@ -738,7 +738,7 @@ Servizi del traffico aereo
 
 Quindicesima edizione, luglio 2018
 
-Ultimo emendamento: n. 52, applicabile dal 5 novembre 2020
+Ultimo emendamento: n. 53, applicabile dal 28 novembre 2024
 
 Allegato 12
 
@@ -746,7 +746,7 @@ Ricerca e soccorso
 
 Ottava edizione, luglio 2004
 
-Ultimo emendamento: n. 18, applicabile dal 22 novembre 2007
+Ultimo emendamento: n. 19, applicabile dal 28 novembre 2024
 
 Allegato 13
 
@@ -754,7 +754,7 @@ Inchieste sugli incidenti aeronautici
 
 Dodicesima edizione, luglio 2020, applicabile dal 5 novembre 2020
 
-Ultimo emendamento: –
+Ultimo emendamento: n. 19, applicabile dal 28 novembre 2024
 
 Allegato 14
 
@@ -778,7 +778,7 @@ Servizio di informazioni aeronautiche
 
 Sedicesima edizione, luglio 2018
 
-Ultimo emendamento: n. 42, applicabile dal 4 novembre 2021
+Ultimo emendamento: n. 43, applicabile dal 28 novembre 2024
 
 Allegato 16
 
@@ -1067,5 +1067,5 @@ All’atto del deposito dello strumento di ratificazione, il 6 febbraio 1947, la
 [^14]: Ora: Corte internazionale di giustizia (art. 37 dello Statuto della Corte internazionale di giustizia – RS 0.193.501).
 [^15]: Ora: Corte internazionale di giustizia (art. 37 dello Statuto della Corte internazionale di giustizia – RS 0.193.501).
 [^16]: Emendato dal Prot. del 30 set. 1977, approvato dall’AF il 12 dic. 1979, in vigore per la Svizzera dal 17 ago. 1999 (RU 2004 3999 3993; FF 1979 II 1).
-[^17]: Link al testo degli allegati e degli emendamenti: www.bazl.admin.ch > Temi > Basi legali > Allegati della Convenzione dell’OACI.
+[^17]: www.bazl.admin.ch > Temi > Basi legali > Allegati della Convenzione dell'OACI.
 [^18]: RS 0.631.112.514
