@@ -4,8 +4,8 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Internationaler Pakt vom 16. Dezember 1966 über wirtschaftliche, soziale und kulturelle Rechte"
 lang: "de"
-version: "2022-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20220217/de/xml/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20220217-de-xml-2.xml"
+version: "2024-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20241128/de/xml/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20241128-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationaler Pakt über wirtschaftliche, <br>soziale und kulturelle Rechte
 
 Abgeschlossen in New York am 16. Dezember 1966 <br>Von der Bundesversammlung genehmigt am 13. Dezember 1991[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 18. Juni 1992 <br>In Kraft getreten für die Schweiz am 18. September 1992
 
-(Stand am 17. Februar 2022)
+(Stand am 28. November 2024)
 
 Die Vertragsstaaten dieses Paktes
 
@@ -63,7 +63,7 @@ Die Vertragsstaaten erkennen an, dass ein Staat die Ausübung der von ihm gemäs
 
 ###### Art. 5
 
-(l) Keine Bestimmung dieses Paktes darf dahin ausgelegt werden, dass sie für einen Staat, eine Gruppe oder eine Person das Recht begründet, eine Tätigkeit auszuüben oder eine Handlung zu begehen, die auf die Abschaffung der in diesem Pakt anerkannten Rechte und Freiheiten oder auf weitergehende Beschränkungen dieser Rechte und Freiheiten, als in dem Pakt vorgesehen, hinzielt.
+<sup>(1)</sup> Keine Bestimmung dieses Paktes darf dahin ausgelegt werden, dass sie für einen Staat, eine Gruppe oder eine Person das Recht begründet, eine Tätigkeit auszuüben oder eine Handlung zu begehen, die auf die Abschaffung der in diesem Pakt anerkannten Rechte und Freiheiten oder auf weitergehende Beschränkungen dieser Rechte und Freiheiten, als in dem Pakt vorgesehen, hinzielt.
 
 <sup>(2)</sup> Die in einem Land durch Gesetz, Übereinkommen, Verordnungen oder durch Gewohnheitsrecht anerkannten oder bestehenden grundlegenden Menschenrechte dürfen nicht unter dem Vorwand beschränkt oder ausser Kraft gesetzt werden, dass dieser Pakt derartige Rechte nicht oder nur in einem geringen Ausmass anerkenne.
 
@@ -77,7 +77,7 @@ Die Vertragsstaaten erkennen an, dass ein Staat die Ausübung der von ihm gemäs
 
 ###### Art. 7
 
-Die Vertragsstaaten erkennen das Recht eines jeden auf gerechte und günstige Arbeitsbedingungen an, durch die insbesondere gewährleistet wird
+Die Vertragsstaaten erkennen das Recht eines jeden auf gerechte und günstige Arbeitsbedingungen an, durch die insbesondere gewährleistet wird:
 
 - a) ein Arbeitsentgelt, das allen Arbeitnehmern mindestens sichert
   - i) angemessenen Lohn und gleiches Entgelt für gleichwertige Arbeit ohne Unterschied; insbesondere wird gewährleistet, dass Frauen keine ungünstigeren Arbeitsbedingungen als Männer haben und dass sie für gleiche Arbeit gleiches Entgelt erhalten,
@@ -107,7 +107,7 @@ Die Vertragsstaaten erkennen das Recht eines jeden auf Soziale Sicherheit an; di
 
 ###### Art. 10
 
-Die Vertragsstaaten erkennen an,
+Die Vertragsstaaten erkennen an:
 
 - 1. dass die Familie als die natürliche Kernzelle der Gesellschaft grösstmöglichen Schutz und Beistand geniessen soll, insbesondere im Hinblick auf ihre Gründung und solange sie für die Betreuung und Erziehung unterhaltsberechtigter Kinder verantwortlich ist. Eine Ehe darf nur im freien Einverständnis der künftigen Ehegatten geschlossen werden;
 - 2. dass Mütter während einer angemessenen Zeit vor und nach der Niederkunft besonderen Schutz geniessen sollen. Während dieser Zeit sollen berufstätige Mütter bezahlten Urlaub oder Urlaub mit angemessenen Leistungen aus der Sozialen Sicherheit erhalten;
@@ -117,7 +117,9 @@ Die Vertragsstaaten erkennen an,
 
 <sup>(1)</sup> Die Vertragsstaaten erkennen das Recht eines jeden auf einen angemessenen Lebensstandard für sich und seine Familie an, einschliesslich ausreichender Ernährung, Bekleidung und Unterbringung, sowie auf eine stetige Verbesserung der Lebensbedingungen. Die Vertragsstaaten unternehmen geeignete Schritte, um die Verwirklichung dieses Rechts zu gewährleisten, und erkennen zu diesem Zweck die entscheidende Bedeutung einer internationalen, auf freier Zustimmung beruhenden Zusammenarbeit an.
 
-<sup>(2)</sup> In Anerkennung des grundlegenden Rechts eines jeden, vor Hunger geschützt zu sein, werden die Vertragsstaaten einzeln und im Wege internationaler Zusammenarbeit die erforderlichen Massnahmen, einschliesslich besonderer Programme, durchführen
+<sup>(2)</sup>
+
+In Anerkennung des grundlegenden Rechts eines jeden, vor Hunger geschützt zu sein, werden die Vertragsstaaten einzeln und im Wege internationaler Zusammenarbeit die erforderlichen Massnahmen, einschliesslich besonderer Programme, durchführen:
 
 - a) zur Verbesserung der Methoden der Erzeugung, Haltbarmachung und Verteilung von Nahrungsmitteln durch volle Nutzung der technischen und wissenschaftlichen Erkenntnisse, durch Verbreitung der ernährungswissenschaftlichen Grundsätze sowie durch die Entwicklung oder Reform landwirtschaftlicher Systeme mit dem Ziel einer möglichst wirksamen Erschliessung und Nutzung der natürlichen Hilfsquellen;
 - b) zur Sicherung einer dem Bedarf entsprechenden gerechten Verteilung der Nahrungsmittelvorräte der Welt unter Berücksichtigung der Probleme der Nahrungsmittel einführenden und ausführenden Länder.
@@ -126,7 +128,9 @@ Die Vertragsstaaten erkennen an,
 
 <sup>(1)</sup> Die Vertragsstaaten erkennen das Recht eines jeden auf das für ihn erreichbare Höchstmass an körperlicher und geistiger Gesundheit an.
 
-<sup>(2)</sup> Die von den Vertragsstaaten zu unternehmenden Schritte zur vollen Verwirklichung dieses Rechts umfassen die erforderlichen Massnahmen
+<sup>(2)</sup>
+
+Die von den Vertragsstaaten zu unternehmenden Schritte zur vollen Verwirklichung dieses Rechts umfassen die erforderlichen Massnahmen:
 
 - a) zur Senkung der Zahl der Totgeburten und der Kindersterblichkeit sowie zur gesunden Entwicklung des Kindes;
 - b) zur Verbesserung aller Aspekte der Umwelt‑ und der Arbeitshygiene;
@@ -137,7 +141,9 @@ Die Vertragsstaaten erkennen an,
 
 <sup>(1)</sup> Die Vertragsstaaten erkennen das Recht eines jeden auf Bildung an. Sie stimmen überein, dass die Bildung auf die volle Entfaltung der menschlichen Persönlichkeit und des Bewusstseins ihrer Würde gerichtet sein und die Achtung vor den Menschenrechten und Grundfreiheiten stärken muss. Sie stimmen ferner überein, dass die Bildung es jedermann ermöglichen muss, eine nützliche Rolle in einer freien Gesellschaft zu spielen, dass sie Verständnis, Toleranz und Freundschaft unter allen Völkern und allen rassischen, ethnischen und religiösen Gruppen fördern sowie die Tätigkeit der Vereinten Nationen zur Erhaltung des Friedens unterstützen muss.
 
-<sup>(2)</sup> Die Vertragsstaaten erkennen an, dass im Hinblick auf die volle Verwirklichung dieses Rechts
+<sup>(2)</sup>
+
+Die Vertragsstaaten erkennen an, dass im Hinblick auf die volle Verwirklichung dieses Rechts:
 
 - a) der Grundschulunterricht für jedermann Pflicht und allen unentgeltlich zugänglich sein muss;
 - b) die verschiedenen Formen des höheren Schulwesens einschliesslich des höheren Fach‑ und Berufsschulwesens auf jede geeignete Weise, insbesondere durch allmähliche Einführung der Unentgeltlichkeit, allgemein verfügbar und jedermann zugänglich gemacht werden müssen;
@@ -155,7 +161,9 @@ Jeder Vertragsstaat, der zu dem Zeitpunkt, da er Vertragspartei wird, im Mutterl
 
 ###### Art. 15
 
-<sup>(1)</sup> Die Vertragsstaaten erkennen das Recht eines jeden an,
+<sup>(1)</sup>
+
+Die Vertragsstaaten erkennen das Recht eines jeden an:
 
 - a) am kulturellen Leben teilzunehmen;
 - b) an den Errungenschaften des wissenschaftlichen Fortschritts und seiner Anwendung teilzuhaben;
@@ -250,7 +258,7 @@ Die Bestimmungen dieses Paktes gelten ohne Einschränkung oder Ausnahme für all
 
 ###### Art. 30
 
-Unabhängig von den Notifikationen nach Artikel 26 Absatz 5 unterrichtet der Generalsekretär der Vereinten Nationen alle in Absatz 1 jenes Artikels bezeichneten Staaten
+Unabhängig von den Notifikationen nach Artikel 26 Absatz 5 unterrichtet der Generalsekretär der Vereinten Nationen alle in Absatz 1 jenes Artikels bezeichneten Staaten:
 
 - a) von den Unterzeichnungen, Ratifikationen und Beitritten nach Artikel 26;
 - b) vom Zeitpunkt des Inkrafttretens dieses Paktes nach Artikel 27 und vom Zeitpunkt des Inkrafttretens von Änderungen nach Artikel 29.
@@ -263,9 +271,9 @@ Unabhängig von den Notifikationen nach Artikel 26 Absatz 5 unterrichtet der Gen
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 17. Februar 2022
+Geltungsbereich am 28. November 2024
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan* | 24. Januar | 1983 B | 24. April | 1983 |
 | Ägypten* | 14. Januar | 1982 | 14. April | 1982 |
@@ -418,9 +426,11 @@ Geltungsbereich am 17. Februar 2022
 | Somalia | 24. Januar | 1990 B | 24. April | 1990 |
 | Spanien** | 27. April | 1977 | 27. Juli | 1977 |
 | Sri Lanka | 11. Juni | 1980 B | 11. September | 1980 |
+| St. Kitts und Nevis | 1. November | 2024 B | 1. Februar | 2025 |
 | St. Vincent und die Grenadinen | 9. November | 1981 B | 9. Februar | 1982 |
 | Südafrika* | 12. Januar | 2015 | 12. April | 2015 |
 | Sudan | 18. März | 1986 B | 18. Juni | 1986 |
+| Südsudan | 5. Februar | 2024 B | 5. Mai | 2024 |
 | Suriname | 28. Dezember | 1976 B | 28. März | 1977 |
 | Syrien* | 21. April | 1969 B | 3. Januar | 1976 |
 | Tadschikistan | 4. Januar | 1999 B | 4. April | 1999 |
@@ -450,13 +460,13 @@ Geltungsbereich am 17. Februar 2022
 | Jersey | 20. Mai | 1976 | 20. August | 1976 |
 | Kaimaninseln | 20. Mai | 1976 | 20. August | 1976 |
 | Montserrat | 20. Mai | 1976 | 20. August | 1976 |
-| Pitcairn-Inseln (Ducie, Oeno, Henderson und Pitcairn) | 20. Mai | 1976 | 20. August | 1976 |
+| Pitcairn-Inseln (Ducie, Oeno, <br> Henderson und Pitcairn) | 20. Mai | 1976 | 20. August | 1976 |
 | St. Helena und Nebengebiete <br> (Ascension und <br> Tristan da Cunha) | 20. Mai | 1976 | 20. August | 1976 |
 | Turks- und Caicosinseln | 20. Mai | 1976 | 20. August | 1976 |
 | Vietnam* | 24. September | 1982 B | 24. Dezember | 1982 |
 | Zentralafrikanische Republik | 8. Mai | 1981 B | 8. August | 1981 |
 | Zypern** | 2. April | 1969 | 3. Januar | 1976 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: AS 1993 724
 [^2]: SR 0.120

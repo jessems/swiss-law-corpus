@@ -4,8 +4,8 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Patto internazionale del 16 dicembre 1966 relativo ai diritti economici, sociali e culturali"
 lang: "it"
-version: "2022-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20220217/it/xml/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20220217-it-xml-2.xml"
+version: "2024-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20241128/it/xml/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20241128-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Patto internazionale relativo ai diritti economici, <br>sociali e culturali
 
 Concluso a Nuova York il 16 dicembre 1966<br>Approvato dall’Assemblea federale il 13 dicembre 1991[^1]<br>Istrumento d’adesione depositato dalla Svizzera il 18 giugno 1992<br>Entrato in vigore per la Svizzera il 18 settembre 1992
 
-(Stato 17 febbraio 2022)
+(Stato 28 novembre 2024)
 
 Gli Stati parti del presente Patto,
 
@@ -272,9 +272,9 @@ Indipendentemente dalle notifiche effettuate ai sensi del paragrafo 5 dell’art
 
 (Seguono le firme)
 
-Campo d’applicazione il 17 febbraio 2022
+Campo d’applicazione il 28 novembre 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan<sup>*</sup> | 24 gennaio | 1983 A | 24 aprile | 1983 |
 | Albania | 4 ottobre | 1991 A | 4 gennaio | 1992 |
@@ -427,6 +427,7 @@ Campo d’applicazione il 17 febbraio 2022
 | Romania<sup>* **</sup> | 9 dicembre | 1974 | 3 gennaio | 1976 |
 | Ruanda | 16 aprile | 1975 A | 3 gennaio | 1976 |
 | Russia | 16 ottobre | 1981 A | 3 gennaio | 1976 |
+| Saint Kitts e Nevis | 1° novembre | 2024 A | 1° febbraio | 2025 |
 | Saint Vincent e Grenadine | 9 novembre | 1981 A | 9 febbraio | 1982 |
 | Salomone, Isole | 17 marzo | 1982 S | 7 luglio | 1978 |
 | San Marino | 18 ottobre | 1985 A | 18 gennaio | 1986 |
@@ -443,6 +444,7 @@ Campo d’applicazione il 17 febbraio 2022
 | Sri Lanka | 11 giugno | 1980 A | 11 settembre | 1980 |
 | Sudafrica<sup>*</sup> | 12 gennaio | 2015 | 12 aprile | 2015 |
 | Sudan | 18 marzo | 1986 A | 18 giugno | 1986 |
+| Sudan del Sud | 5 febbraio | 2024 A | 5 maggio | 2024 |
 | Suriname | 28 dicembre | 1976 A | 28 marzo | 1977 |
 | Svezia<sup>*</sup> <sup>**</sup> | 6 dicembre | 1971 | 3 gennaio | 1976 |
 | Svizzera<sup>**</sup> | 18 giugno | 1992 A | 18 settembre | 1992 |
@@ -457,7 +459,7 @@ Campo d’applicazione il 17 febbraio 2022
 | Turkmenistan | 1° maggio | 1997 A | 1° agosto | 1997 |
 | Ucraina<sup>*</sup> | 12 novembre | 1973 | 3 gennaio | 1976 |
 | Uganda | 21 gennaio | 1987 A | 21 aprile | 1987 |
-| Ungheria<sup>* *</sup> | 17 gennaio | 1974 | 3 gennaio | 1976 |
+| Ungheria<sup>**</sup> | 17 gennaio | 1974 | 3 gennaio | 1976 |
 | Uruguay | 1° aprile | 1970 | 3 gennaio | 1976 |
 | Uzbekistan | 28 settembre | 1995 A | 28 dicembre | 1995 |
 | Venezuela | 10 maggio | 1978 | 10 agosto | 1978 |
