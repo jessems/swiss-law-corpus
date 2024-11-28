@@ -3,305 +3,130 @@ jurisdiction: "BL"
 number: "790.430"
 title: "Verordnung über das Naturschutzgebiet «Chapfflüeli», Waldenburg"
 lang: "de"
-version: "2024-09-28"
-source: "https://www.lexfind.ch/tolv/247678/de"
+version: "2024-11-29"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.430/versions/4051/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3963"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 790.430
 
-Verordnung
-über das Naturschutzgebiet «Chapfflüeli», Waldenburg
-Vom 5. Januar 1999 (Stand 28. September 2024)
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 19911) betreffend den Natur- und Landschaftsschutz, beschliesst:
-§ 1*
-Schutzgebiet
-1
-Das Naturschutzgebiet «Chapfflüeli», Gemeinde Waldenburg, durch Regierungsratsbeschluss als Objekt von regionaler Bedeutung in das Inventar der
-geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus einer Teilfläche der Parzelle Nr. 497 des Grundbuchs Waldenburg.
-2
-Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher
-auf dem Geoportal des Kantons Basel-Landschaft eingesehen werden kann.
-Die Gesamtfläche des Naturschutzgebiets beträgt 10.78 ha.
-§ 2
-Schutzziele
-1
-Für das Naturschutzgebiet gelten folgende Schutzziele:
-a.
-Erhaltung und Förderung der standortgemässen Waldgesellschaften mit
-ihrer typischen Fauna und Flora;
-b.
-Förderung und Erhaltung von Alt- und Totholz sowie von extensiv bewirtschafteten, strukturreichen und unerschlossenen Waldbeständen;
-c.
-Förderung lichter Wälder als Lebensräume licht- und wärmeliebender Arten;
-d.
-Erhaltung und Förderung des Felsstandortes mit seinen charakteristischen Lebensgemeinschaften;
-e.
-Förderung von naturnahen, stufig aufgebauten Waldrändern;
-f.
-Erhaltung und Förderung der Arten der Roten Listen, insbesondere Reptilien, Orchideen und Liliensimse.
-§ 3
-Schutzmassnahmen
-1
-Massnahmen, Veränderungen, Eingriffe und Störungen, welche einem der
-Schutzziele widersprechen, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
-1) GS 31.59, SGS 790
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0573
-
-2
-
-790.430
-
-Verboten sind insbesondere:
-a.
-Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen
-jeglicher Art, sofern diese nicht im Nutzungs- und Pflegekonzept vorgesehen sind;
-b. * Campieren, Lagern in Gruppen, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen, Klettern;
-c.
-Durchführen von sportlichen Veranstaltungen;
-d.
-Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
-e.
-Entfachen von Feuer ohne Bewilligung;
-f.
-Betreten mit Hunden, Reiten sowie Befahren mit Mountainbikes;
-g.
-Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln;
-h.
-Pflücken, Ausgraben oder Ansiedeln von Pflanzen und Pilzen sowie Sammeln, Fangen, Aussetzen oder Stören von Tieren;
-i.
-Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutzungsund Pflegeplan nicht enthalten sind.
-3
-Der Unterhalt bestehender Wald- und Maschinenwege bleibt gewährleistet.
-4
-Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. b bleibt das Befliegen mit
-Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
-gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
-2
-
-§ 4
-Aufsicht, Pflege und Unterhalt
-1
-Aufsicht, Pflege und Unterhalt obliegen der Grundeigentümerin in enger Zusammenarbeit mit der kantonalen Naturschutzfachstelle und dem Forstamt beider Basel. §§ 17, 27 und 28 des Gesetzes vom 20.November 1991 2) über den
-Natur- und Landschaftsschutz bleiben massgebend.
-2
-Die Grundeigentümerin kann Pflege und Aufsicht auch geeigneten Dritten
-übertragen. Im Waldareal erfolgt die Aufsicht durch den Forstdienst.
-3
-Der von der kantonalen Naturschutzfachstelle, dem Forstamt und der Eigentümerin gemeinsam erarbeitete Pflege- und Nutzungsplan bildet die Grundlage
-für Nutzung, Pflege und Unterhalt des geschützten Gebietes.
-4
-Der Pflege- und Nutzungsplan ist nach 25 Jahren von den beiden kantonalen
-Fachstellen gemeinsam mit der Grundeigentümerin zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen.
-
-2) GS 31.59, SGS 790
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0573
-
-3
-
-790.430
-
-Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
-5
-
-§ 5
-Haftung
-1
-Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
-sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
-2
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
-§ 6
-Waldareal
-1
-Bei der forstwirtschaftlichen Nutzung des Waldareales gelten die Grundsätze
-des naturnahen Waldbaus.
-2
-Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind jeweils bei Revisionen des Betriebsplanes in die forstliche Planung zu integrieren.
-3
-Für sämtliche Massnahmen, insbesondere für die Holznutzung gelten die Bestimmungen der Waldgesetzgebung.
-§ 7
-Jagd
-1
-Die Jagd bleibt im bisherigen Rahmen gewährleistet. Es gelten die einschlägigen gesetzlichen Bestimmungen. Der Einsatz von Jagdhunden zu Jagdzwecken ist weiterhin gestattet.
-2
-Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwendige Wildschutzmassnahmen natürlich
-verjüngt werden können.
-§ 8
-Veränderungen im Schutzgebiet
-1
-Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
-Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
-§ 9
-Übertretungen
-1
-Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. *
+Verordnung<br>über das Naturschutzgebiet «Chapfflüeli», Waldenburg
 
-* Änderungstabellen am Schluss des Erlasses
+Vom 05.11.2024 (Stand 29.11.2024)
 
-GS 33.0573
+Der Regierungsrat des Kantons Basel-Landschaft,
 
-4
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] sowie auf das Gesetz über den Natur- und Landschaftsschutz vom 20. November 1991[^2],
 
-790.430
+beschliesst:
 
-Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das
-Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
-Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
-2
+###### § 1 Schutzgebiet
 
-§ 10
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. März 1999 in Kraft
+<sup>1</sup> Das Naturschutzgebiet «Chapfflüeli», Gemeinde Waldenburg, durch Regierungsratsbeschluss als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus Teilflächen der Parzellen Nr. 497 und Nr. 779 des Grundbuchs Waldenburg.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher einen integralen Bestandteil dieser Verordnung bildet und auf dem Geoportal des Kantons Basel-Landschaft eingesehen werden kann. Die Gesamtfläche des Naturschutzgebiets besteht aus Wald und beträgt 17,7 ha.
 
-GS 33.0573
+###### § 2 Schutzziele
 
-790.430
+<sup>1</sup> Für das Naturschutzgebiet gelten folgende Schutzziele:
 
-5
+- a. Erhaltung und Förderung der standortgemässen Waldgesellschaften mit ihren typischen Faunen und Floren;
+- b. Erhaltung und Förderung von naturnah und extensiv bewirtschafteten Waldbeständen mit standortheimischer Baumartenzusammensetzung und hohem Alt- und Totholzanteil;
+- c. Förderung und Erhaltung des lichten Waldes mit Mahd als Lebensraum licht- und wärmeliebender Arten;
+- d. Erhaltung und Förderung der Fels- und der Felsschuttstandorte mit ihren charakteristischen Lebensgemeinschaften;
+- e. Erhaltung und Förderung der Feuchtgebiete mit den Quellfluren und den Fliessgewässern im naturnahen Zustand;
+- f. Erhaltung und Förderung der Lebensräume von Reptilien und Tagfaltern;
+- g. Förderung und Erhaltung des Schutzwaldes unterhalb des Chapfflüelifelsens mit prioritärer Steinschlagschutzfunktion;
+- h. Erhaltung und Förderung von naturnahen, stufig aufgebauten Waldrändern;
+- i. Erhaltung und Förderung der seltenen und der geschützten Tier- und Pflanzenarten, insbesondere der Arten der seltenen Waldgesellschaften, der Licht-, Fels- und Schuttstandorte, der wechseltrockenen Standorte und der Quellen, der Waldränder, der Alt- und Totholz bewohnenden Arten sowie der Arten der Roten Listen, insbesondere der Orchideen, Reptilien und Tagfalter.
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+###### § 3 Schutzmassnahmen
 
-Inkraft seit
+<sup>1</sup> Verboten sind insbesondere:
 
-Element
+- a. Bauten, Anlagen sowie Einrichtungen jeglicher Art;
+- b. Boden- und Terrainveränderungen, sofern sie nicht den Schutzzielen entsprechen;
+- c. Freizeitaktivitäten, welche die gebietsspezifischen Naturwerte gefährden, oder solche mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächige Störungen oder Schädigungen von Standorten seltener oder geschützter Arten;
+- d. das Durchführen von nicht bewilligten Veranstaltungen mit mehr als 50 Personen im Wald;
+- e. das Klettern ausserhalb des erlaubten Klettersektors;
+- f. das Campieren, Lagern in Gruppen sowie Entfachen von Feuer;
+- g. das Landen mit Helikoptern (ausser in Notfallsituationen) sowie das Befliegen mit Modellflugzeugen oder Drohnen;
+- h. das Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
+- i. das Laufenlassen von Hunden (ganzjährige Hundeleinenpflicht);
+- j. das Radfahren, Biken und Reiten abseits von Waldstrassen gemäss § 10 kWaG[^3] sowie Motorfahrzeugverkehr ausser zu forstlichen Zwecken gemäss Art. 15 WaG[^4];
+- k. das Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln jeglicher Art sowie das Ausbringen von Düngemitteln;
+- l. das Pflücken, Ausgraben oder unbewilligte Ansiedeln von Pflanzen sowie das Stören und unbewilligte Sammeln, Fangen oder Aussetzen von Tieren;
+- m. das Erstellen neuer Wald- und Maschinenwege.
 
-Wirkung
+<sup>2</sup> Massnahmen, Veränderungen, Eingriffe und Störungen, welche die Schutzziele gefährden, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
 
-Publiziert mit
+<sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen zur Pflege und Aufwertung des Naturschutzgebiets gemäss den Schutzzielen, zur Gewährleistung der Sicherheit sowie zur Bekämpfung von Problemarten.
 
-05.01.1999
+<sup>4</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 1 Bst. g bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen.
 
-01.03.1999
+<sup>5</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle, des Amts für Wald beider Basel und der Grundeigentümerschaft vorgenommen werden.
 
-Erlass
+<sup>6</sup> Die kantonale Naturschutzfachstelle kann in begründeten Fällen nach Absprache mit dem Amt für Wald beider Basel weitere Ausnahmen von den Schutzbestimmungen bewilligen.
 
-Erstfassung
+###### § 4 Bewilligungen
 
-GS 33.0573
+<sup>1</sup> Alle Veranstaltungen im Wald mit mehr als 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden, soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
 
-19.12.2006
+<sup>2</sup> Für Bewilligungen von Veranstaltungen im Wald sind der Gemeinderat oder, wenn mehrere Einwohnergemeinden betroffen sind, das Amt für Wald beider Basel zuständig. Für Veranstaltungen im Offenland erteilt der Gemeinderat die Bewilligung im Einverständnis mit der kantonalen Naturschutzfachstelle.
 
-01.01.2007
+###### § 5 Aufsicht, Pflege und Unterhalt
 
-§ 9 Abs. 1
+<sup>1</sup> Die kantonale Naturschutzfachstelle sorgt in Zusammenarbeit mit der Bürgergemeinde Waldenburg als Grundeigentümerschaft, dem Amt für Wald beider Basel und den Bewirtschaftern für die Betreuung und Pflege des Naturschutzgebiets gemäss den §§ 17, 27 und 28 des Gesetzes über den Natur- und Landschaftsschutz vom 20. November 1991[^5]. Die verantwortlichen Stellen können je in ihrem Zuständigkeitsbereich diese Aufgaben oder Teile davon Dritten übertragen. Der Kanton behält dabei die Oberaufsicht.
 
-geändert
+<sup>2</sup> Im Waldareal erfolgen Pflege und Aufsicht durch den Forstdienst. Die den Schutzzielen entsprechende Pflege der Offenlandbereiche wird mittels Bewirtschaftungsvereinbarungen sichergestellt. In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten übertragen werden.
 
-GS 35.1119
+<sup>3</sup> Das Nutz- und Schutzkonzept vom 27. November 2023 für die Wald-Naturschutzgebiete Waldenburg und Oberdorf sowie die zugehörige Abgeltungsberechnung bilden die Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebiets. Die Schutzziele sind nach 25 Jahren von den beiden kantonalen Fachstellen gemeinsam mit der Grundeigentümerschaft zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen. Gleichzeitig ist die finanzielle Abgeltung allfälliger Mindererträge neu zu ermitteln und für die nächste Periode zu entrichten.
 
-01.03.2011
+<sup>4</sup> Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
 
-01.04.2011
+###### § 6 Haftung
 
-§1
+<sup>1</sup> Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
 
-totalrevidiert
+<sup>2</sup> Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
 
-GS 37.0453
+###### § 7 Waldareal
 
-27.08.2024
+<sup>1</sup> Im Waldareal gelten für sämtliche Massnahmen die Bestimmungen der Waldgesetzgebung.
 
-28.09.2024
+###### § 8 Jagd
 
-§ 3 Abs. 2, lit. b.
+<sup>1</sup> Die Jagd bleibt im Rahmen der einschlägigen gesetzlichen Bestimmungen gewährleistet. Der Einsatz von Jagdhunden zu Jagdzwecken ist weiterhin erlaubt.
 
-geändert
+<sup>2</sup> Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwendige Wildschutzmassnahmen natürlich verjüngt werden können.
 
-GS 2024.057
+###### § 9 Übertretungen
 
-27.08.2024
+<sup>1</sup> Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft.
 
-28.09.2024
+<sup>2</sup> Bei Missachtung der Schutzvorschriften kann die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustands innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
 
-§ 3 Abs. 4
+GS 2024.059
 
-eingefügt
+# Anhänge
 
-GS 2024.057
+- [Anhang 1: Perimeter Naturschutzgebiet «Chapfflüeli»,Waldenburg](https://bl.clex.ch/api/annex_document_dictionaries/22879)
 
-* Änderungstabellen am Schluss des Erlasses
+# Änderungstabelle - Nach Beschlussdatum
 
-GS 33.0573
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 05.11.2024 | 29.11.2024 | Erlass | Erstfassung | GS 2024.059 |
 
-790.430
+# Änderungstabelle - Nach Paragraf
 
-6
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 05.11.2024 | 29.11.2024 | Erstfassung | GS 2024.059 |
 
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Erlass
-
-05.01.1999
-
-01.03.1999
-
-Erstfassung
-
-GS 33.0573
-
-§1
-
-01.03.2011
-
-01.04.2011
-
-totalrevidiert
-
-GS 37.0453
-
-§ 3 Abs. 2, lit. b.
-
-27.08.2024
-
-28.09.2024
-
-geändert
-
-GS 2024.057
-
-§ 3 Abs. 4
-
-27.08.2024
-
-28.09.2024
-
-eingefügt
-
-GS 2024.057
-
-§ 9 Abs. 1
-
-19.12.2006
-
-01.01.2007
-
-geändert
-
-GS 35.1119
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0573
+[^1]: SGS 100
+[^2]: SGS 790
+[^3]: SGS 570
+[^4]: SR 921.0
+[^5]: SGS 790
