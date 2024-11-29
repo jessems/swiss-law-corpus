@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/473"
 title: "Ordinanza dell’USAV del 2 settembre 2024 che istituisce provvedimenti per evitare l’ulteriore diffusione della febbre catarrale ovina"
 lang: "it"
-version: "2024-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/473/20240903/it/xml/fedlex-data-admin-ch-eli-cc-2024-473-20240903-it-xml-7.xml"
+version: "2024-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/473/20241130/it/xml/fedlex-data-admin-ch-eli-cc-2024-473-20241130-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,11 +12,11 @@ format: "akn"
 
 Ordinanza dell’USAV <br>che istituisce provvedimenti per evitare l’ulteriore diffusione della febbre catarrale ovina
 
-del 2 settembre 2024 (Stato 3 settembre 2024)
+del 2 settembre 2024 (Stato 30 novembre 2024)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
-visti gli articoli 50 capoverso 3 e 239*e* capoversi 2 e 3 dell’ordinanza del 27 giugno 1995[^1] sulle epizoozie,
+visti gli articoli 50 capoverso 3, 239*e* capoversi 2 e 3 nonché 239*f* dell’ordinanza del 27 giugno 1995[^1] sulle epizoozie,[^2]
 
 ordina:
 
@@ -28,9 +28,13 @@ Lo scopo della presente ordinanza è di evitare l’ulteriore diffusione della f
 
 La zona delimitata a causa della febbre catarrale ovina comprende tutta la Svizzera.
 
+###### Art. 2a[^3] Periodo privo di vettori
+
+È considerato periodo privo di vettori quello che va dal 1° dicembre al 31 marzo.
+
 ###### Art. 3 Importazione ed esportazione di artiodattili, ad eccezione dei suini, e di seme, ovuli ed embrioni
 
-L’importazione e l’esportazione di artiodattili, ad eccezione dei suini, e di seme, ovuli ed embrioni sono rette dall’allegato 1 dell’ordinanza del DFI del 18 novembre 2015[^2] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Stati membri dell’UE, Islanda e Norvegia nonché Irlanda del Nord, e dagli articoli 47 e 48 dell’ordinanza del 18 novembre 2015[^3] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi.
+L’importazione e l’esportazione di artiodattili, ad eccezione dei suini, e di seme, ovuli ed embrioni sono rette dall’allegato 1 dell’ordinanza del DFI del 18 novembre 2015[^4] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Stati membri dell’UE, Islanda e Norvegia nonché Irlanda del Nord, e dagli articoli 47 e 48 dell’ordinanza del 18 novembre 2015[^5] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi.
 
 ###### Art. 4 Utilizzo di seme, ovuli ed embrioni in caso di sospetto
 
@@ -40,7 +44,7 @@ L’importazione e l’esportazione di artiodattili, ad eccezione dei suini, e d
 
 Le restrizioni non si applicano a seme, ovuli ed embrioni che sono stati immagazzinati separatamente dal materiale germinale di cui al capoverso 1 e:
 
-- a. che soddisfano le condizioni di cui all’allegato II parte 5 capitolo II del regolamento delegato (UE) 2020/686[^4]; o
+- a. che soddisfano le condizioni di cui all’allegato II parte 5 capitolo II del regolamento delegato (UE) 2020/686[^6]; o
 - b. che sono stati prelevati 60 giorni prima della conferma ufficiale del caso sospetto.
 
 ###### Art. 5 Utilizzo di seme, ovuli ed embrioni in caso di epizoozia
@@ -56,7 +60,7 @@ Qualora la febbre catarrale ovina venga diagnosticata in una stazione di insemin
 
 Le restrizioni non si applicano a seme, ovuli ed embrioni che sono stati immagazzinati separatamente dal materiale germinale di cui al capoverso 1 e:
 
-- a. che soddisfano le condizioni di cui all’allegato II parte 5 capitolo II del regolamento delegato (UE) 2020/686[^5]; o
+- a. che soddisfano le condizioni di cui all’allegato II parte 5 capitolo II del regolamento delegato (UE) 2020/686[^7]; o
 - b. che sono stati prelevati 60 giorni prima della conferma ufficiale del caso sospetto.
 
 ###### Art. 6 Entrata in vigore
@@ -64,7 +68,9 @@ Le restrizioni non si applicano a seme, ovuli ed embrioni che sono stati immagaz
 La presente ordinanza entra in vigore il 3 settembre 2024.
 
 [^1]: RS 916.401
-[^2]: RS 916.443.111
-[^3]: RS 916.443.10
-[^4]: Regolamento delegato (UE) 2020/686 della Commissione, del 17 dicembre 2019, che integra il regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio per quanto riguarda il riconoscimento degli stabilimenti di materiale germinale e le prescrizioni in materia di tracciabilità e di sanità animale per i movimenti all’interno dell’Unione di materiale germinale di determinati animali terrestri detenuti, GU L 174 del 3.6.2020, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2023/647, GU L 81 del 21.3.2023, pag. 1.
-[^5]: V. nota a piè di pagina relativa all’art. 4 cpv. 2 lett. a.
+[^2]: Nuovo testo giusta la cifra I dell’O dell’USAV del 28 nov. 2024, in vigore dal 30 nov. 2024 (RU 2024 710).
+[^3]: Introdotto dalla cifra I dell’O dell’USAV del 28 nov. 2024, in vigore dal 30 nov. 2024 (RU 2024 710).
+[^4]: RS 916.443.111
+[^5]: RS 916.443.10
+[^6]: Regolamento delegato (UE) 2020/686 della Commissione, del 17 dicembre 2019, che integra il regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio per quanto riguarda il riconoscimento degli stabilimenti di materiale germinale e le prescrizioni in materia di tracciabilità e di sanità animale per i movimenti all’interno dell’Unione di materiale germinale di determinati animali terrestri detenuti, GU L 174 del 3.6.2020, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2023/647, GU L 81 del 21.3.2023, pag. 1.
+[^7]: V. nota a piè di pagina relativa all’art. 4 cpv. 2 lett. a.
