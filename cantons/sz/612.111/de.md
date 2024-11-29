@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "612.111"
 title: "Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/247987/de"
+version: "2024-11-30"
+source: "https://www.lexfind.ch/tolv/251037/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16772"
 format: "pdf-layout"
 ---
@@ -463,7 +463,7 @@ Ausbildung:
 
 Die Ausbildungsdauer beträgt mindestens sechs Semester, davon sind zumindest vier Semester in Vollzeitausbildung zu absolvieren.  Lehrpersonen mit einem Lehrdiplom für die Sekundarstufe I  Lehrpersonen mit einem Lehrdiplom für Maturitätsschulen (höheres Lehramt)  Lehrpersonen mit einem Sekundarstufen I-Diplom auf Grund einer kürzeren Ausbildungsdauer, die aber eine mindestens 15-jährige Unterrichtstätigkeit in der Sekundarschule vorweisen. 
 
-[^1]: GS 20-327 mit Änderungen vom 25. November 2003 (GS 20-462), vom 14. Dezember 2004 (GS 20-606), vom 9. August 2005 (GS 21-31a), vom 14. Juni 2006 (VVzVSV, GS 21-69b), vom 7. November 2006 (GS 21-94b), vom 12. Dezember 2006 (GS 21-105), vom 4. Dezember 2007 (GS 21-156), vom 17. Juni 2008 (GS 22-22x), vom 26. Juni 2012 (GS 23-41), vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69e), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Oktober 2014 (GS 24-17b), vom 1. Juli 2014 (Pensenpool, GS 24-50b), vom 30. Juni 2015 (GS 24-40), vom 25. Juni 2019 (GS 25-55), vom 6. Dezember 2022 (PV, GS 26-94a) und vom 4. Juli 2023 (GS 27-13).
+[^1]: GS 20-327 mit Änderungen vom 25. November 2003 (GS 20-462), vom 14. Dezember 2004 (GS 20-606), vom 9. August 2005 (GS 21-31a), vom 14. Juni 2006 (VVzVSV, GS 21-69b), vom 7. November 2006 (GS 21-94b), vom 12. Dezember 2006 (GS 21-105), vom 4. Dezember 2007 (GS 21-156), vom 17. Juni 2008 (GS 22-22x), vom 26. Juni 2012 (GS 23-41), vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69e), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Oktober 2014 (GS 24-17b), vom 1. Juli 2014 (Pensenpool, GS 24-50b), vom 30. Juni 2015 (GS 24-40), vom 25. Juni 2019 (GS 25-55), vom 6. Dezember 2022 (PV, GS 26-94a), vom 4. Juli 2023 (GS 27-13) und vom 19. November 2024 (GS 27-57).
 [^2]: SRSZ 612.110.
 [^3]: Neu eingefügt am 26. Juni 2012.
 [^4]: Neu eingefügt am 26. Juni 2012.
@@ -496,6 +496,6 @@ Die Ausbildungsdauer beträgt mindestens sechs Semester, davon sind zumindest vi
 [^31]: Bst. g in der Fassung vom 26. März 2013.
 [^32]: GS 15-591.
 [^33]: SRSZ 611.211.
-[^34]: Abl 2002 2116; Änderungen vom 25. November 2003 am 5. Dezember 2003 (Abl 2003 1942), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9. August 2005 am 12. August 2005 (Abl 2005 1301), vom 14. Juni 2006 am 1. August 2006 (Abl 2006 1064), vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2218), vom 4. Dezember 2007 am 1. Januar 2008 (Abl 2007 2368), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812), vom 26. Juni 2012 am 1. August 2013 (Abl 2012 1623), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Oktober 2014 am 1. November 2014 (Abl 2014 2393), vom 1. Juli 2014 am 1. August 2015 (Abl 2014 1620), vom 30. Juni 2015 am 1. August 2015 (Abl 2015 1634), vom 25. Juni 2019 am 1. August 2019 (Abl 2019 1571), vom 6. Dezember 2022 am 1. Januar 2023 (Abl 2022 3097) und vom 4. Juli 2023 am 1. August 2024 (Abl 2023 1538) in Kraft getreten.
+[^34]: Abl 2002 2116; Änderungen vom 25. November 2003 am 5. Dezember 2003 (Abl 2003 1942), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9. August 2005 am 12. August 2005 (Abl 2005 1301), vom 14. Juni 2006 am 1. August 2006 (Abl 2006 1064), vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2218), vom 4. Dezember 2007 am 1. Januar 2008 (Abl 2007 2368), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812), vom 26. Juni 2012 am 1. August 2013 (Abl 2012 1623), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Oktober 2014 am 1. November 2014 (Abl 2014 2393), vom 1. Juli 2014 am 1. August 2015 (Abl 2014 1620), vom 30. Juni 2015 am 1. August 2015 (Abl 2015 1634), vom 25. Juni 2019 am 1. August 2019 (Abl 2019 1571), vom 6. Dezember 2022 am 1. Januar 2023 (Abl 2022 3097), vom 4. Juli 2023 am 1. August 2024 (Abl 2023 1538) und vom 19. November 2024 am 30. November 2024 (Anhang, Abl 2024 2875) in Kraft getreten.
 [^35]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 6. Dezember 2022.
-[^36]: Fassung vom 26. Juni 2012.
+[^36]: Fassung vom 19. November 2024.
