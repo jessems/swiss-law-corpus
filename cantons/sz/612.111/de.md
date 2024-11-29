@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "612.111"
 title: "Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/247987/de"
+version: "2024-11-30"
+source: "https://www.lexfind.ch/tolv/251037/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16772"
 format: "pdf"
 ---
@@ -852,7 +852,8 @@ GS 20-327 mit Änderungen vom 25. November 2003 (GS 20-462), vom 14. Dezember 20
 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69e), vom 17. Dezember 2013 (RRB
 Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Oktober 2014 (GS 24-17b), vom 1.
 Juli 2014 (Pensenpool, GS 24-50b), vom 30. Juni 2015 (GS 24-40), vom 25. Juni 2019 (GS
-25-55), vom 6. Dezember 2022 (PV, GS 26-94a) und vom 4. Juli 2023 (GS 27-13).
+25-55), vom 6. Dezember 2022 (PV, GS 26-94a), vom 4. Juli 2023 (GS 27-13) und vom 19.
+November 2024 (GS 27-57).
 2
 SRSZ 612.110.
 3
@@ -936,12 +937,13 @@ vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 26. März 2013 am 1. Janu
 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Oktober 2014 am 1. November 2014 (Abl
 2014 2393), vom 1. Juli 2014 am 1. August 2015 (Abl 2014 1620), vom 30. Juni 2015 am 1.
 August 2015 (Abl 2015 1634), vom 25. Juni 2019 am 1. August 2019 (Abl 2019 1571), vom
-6. Dezember 2022 am 1. Januar 2023 (Abl 2022 3097) und vom 4. Juli 2023 am 1. August
-2024 (Abl 2023 1538) in Kraft getreten.
+6. Dezember 2022 am 1. Januar 2023 (Abl 2022 3097), vom 4. Juli 2023 am 1. August 2024
+(Abl 2023 1538) und vom 19. November 2024 am 30. November 2024 (Anhang, Abl 2024
+2875) in Kraft getreten.
 35
 Überschrift und Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 6. Dezember 2022.
 36
-Fassung vom 26. Juni 2012.
+Fassung vom 19. November 2024.
 
 SRSZ 1.2.2025
 
