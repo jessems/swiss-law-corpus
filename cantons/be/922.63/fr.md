@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.63"
 title: "Verordnung über den Wildtierschutz"
 lang: "fr"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/242468/fr"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/253576/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19570"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la protection de la faune sauvage (OPFS)
-du 26.02.2003 (état au 01.08.2024)
+du 26.02.2003 (état au 01.12.2024)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 21, alinéa 2 et l'article 34 de la loi du 25 mars 2002 sur la chasse et
@@ -42,8 +42,7 @@ procédures d'autorisation et de corapport, sur des projets qui touchent la faun
 sauvage et conseille les autorités et les particuliers.
 
 1.2 Zones de protection de la faune sauvage
-Art. 2
-Notion et instauration
+Art. 2 Notion et instauration
 1
 Les zones de protection de la faune sauvage sont des biotopes d'importance
 particulière sur le plan de l'écologie de la faune sauvage et suffisamment
@@ -78,8 +77,7 @@ Les milieux concernés et intéressés doivent au préalable être consultés.
 5
 
 La délimitation de zones de protection de la faune sauvage ne porte pas atteinte aux droits découlant de la propriété foncière.
-Art. 3
-Mesures de protection contre les dérangements
+Art. 3 Mesures de protection contre les dérangements
 1
 Les catégories suivantes de mesures de protection de la faune sauvage
 contre les dérangements peuvent être prises dans les zones cantonales de
@@ -119,21 +117,17 @@ d'un changement des conditions.
 
 Les dispositifs de protection de la faune sauvage mis en place par les exploitants et exploitantes d'installations à câble et visibles sur le terrain doivent être
 respectés. *
-Art. 3a *
-Mesures préventives
+Art. 3a * Mesures préventives
 1
 Si les besoins concernant la protection de la faune sauvage changent du fait
 d'événements naturels ou de maladies, l'Inspection de la chasse ordonne les
 mesures préventives nécessaires.
-Art. 4
-Limites des zones cantonales de protection de la faune sauvage *
+Art. 4 Limites des zones cantonales de protection de la faune sauvage *
 1
 Les zones cantonales de protection de la faune sauvage sont délimitées dans
 l'annexe 2 au moyen de géodonnées numériques et de descriptions. *
-Art. 5
-
-Tirs dans des zones avec interdiction de chasser, pénétration
-avec armes
+Art. 5 Tirs dans des zones avec interdiction de chasser, pénétration avec
+armes
 1
 Les tirs dans des zones caractérisées par une interdiction de chasser ne sont
 autorisés que s'ils sont nécessaires pour maintenir des populations équilibrées
@@ -146,8 +140,7 @@ Les gardes-faune et les personnes titulaires d'une autorisation spéciale corres
 
 Les prescriptions de la Confédération relatives aux aux districts francs s'appliquent par analogie au port d'armes dans des zones de protection de la faune
 sauvage caractérisées par une interdiction totale de chasser.
-Art. 6
-Manifestations
+Art. 6 Manifestations
 1
 Dans les zones cantonales de protection de la faune sauvage, l'organisation
 de réunions sportives et d'autres manifestations collectives n'est admise que si
@@ -175,8 +168,7 @@ Les manifestations à but commercial doivent en outre être organisées en un
 lieu de la zone de protection de la faune sauvage imposé par leur destination.
 
 1.3 Dérangement de la faune sauvage par des chiens et des chats
-Art. 7
-Chiens errants
+Art. 7 Chiens errants
 1
 Il est interdit de laisser errer des chiens sans surveillance.
 2
@@ -188,8 +180,7 @@ b
 s'ils peuvent à tout moment être maîtrisés par la personne qui les accompagne ou
 s'il s'agit de chiens de chasse appropriés pendant la saison de chasse.
 
-Art. 8
-Manifestations cynologiques
+Art. 8 Manifestations cynologiques
 1
 Les examens ou d'autres manifestations cynologiques nécessitent une autorisation de l'Office de l'agriculture et de la nature, lorsque *
 a
@@ -215,8 +206,7 @@ L'autorisation peut être refusée lorsque des atteintes sont portées à la vé
 Pendant la période de reproduction et de dépendance, des manifestations
 sont permises sans autorisation si elles ont lieu dans les zones habitées ou le
 long de routes et de chemins praticables, ou si les chiens sont tenus en laisse.
-Art. 9
-Tir de chiens et de chats harets
+Art. 9 Tir de chiens et de chats harets
 1
 Les gardes-faune sont autorisés à tirer des chiens
 a
@@ -239,8 +229,7 @@ Les gardes-faune sont autorisés à tirer des chats harets dans les forêts et �
 l'écart de maisons habitées.
 
 1.4 Dérangement de la faune sauvage par des clôtures et des filets *
-Art. 9a *
-Clôtures et filets
+Art. 9a * Clôtures et filets
 1
 Quiconque utilise des clôtures doit les choisir et les poser dans les règles de
 l'art et conformément à leur affectation, ainsi que les contrôler et les remettre
@@ -258,8 +247,7 @@ temporaires.
 Ils doivent être retirés dans les trois semaines s'ils ne sont plus utilisés. Cette
 obligation tombe s'il est prévu de réutiliser la surface concernée pour le pacage
 durant la période de végétation.
-Art. 9b *
-Retrait de clôtures et de filets ordonné par les autorités
+Art. 9b * Retrait de clôtures et de filets ordonné par les autorités
 1
 L'Inspection de la chasse ordonne le retrait
 a
@@ -273,8 +261,7 @@ Les recours contre les décisions de l'Inspection de la chasse édictées en ver
 contraire.
 
 2 Mise en réseau des biotopes
-Art. 10
-Perméabilité des voies de communication
+Art. 10 Perméabilité des voies de communication
 1
 Le canton et les communes veillent à la perméabilité suffisante des voies de
 communication pour les animaux sauvages.
@@ -286,8 +273,7 @@ Ils veillent à ce que cette perméabilité soit incluse tôt dans la phase de p
 
 6
 
-Art. 11
-Garantie de la fonction des passages à faune
+Art. 11 Garantie de la fonction des passages à faune
 1
 Au moyen de dispositions communales ou cantonales appropriées, le canton
 ou les communes veillent à ce que, dans l'aire d'accès à des ouvrages de passage à faune, la fonction de l'ouvrage ne soit pas entravée ultérieurement par
@@ -313,8 +299,7 @@ Lorsqu'une manifestation qui concerne la forêt doit aussi être autorisée par 
 Service forestier, l'Office de l'agriculture et de la nature coordonne les procédures et prend une décision globale. *
 
 5 Dispositions transitoires et dispositions finales
-Art. 14
-Disposition transitoire
+Art. 14 Disposition transitoire
 1
 L'Office de l'agriculture et de la nature peut désigner des zones de protection
 de la faune sauvage dans lesquelles des manifestations au sens de l'article 6
@@ -327,16 +312,13 @@ Il y aura lieu de statuer définitivement sur la suppression du régime de l'aut
 
 922.63
 
-Art. 15
-Modification d'un acte législatif
+Art. 15 Modification d'un acte législatif
 1
 L'ordonnance cantonale sur les forêts du 29 octobre 1997 (OCFo)2) est modifiée comme suit:
-Art. 16
-Abrogation d'un acte législatif
+Art. 16 Abrogation d'un acte législatif
 1
 L'ordonnance du 5 août 1992 sur les refuges de chasse et les réserves (ORCR) (RSB 922.63) est abrogée.
-Art. 17
-Entrée en vigueur
+Art. 17 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er mai 2003.
 
@@ -392,6 +374,7 @@ Décision
 13.12.2023
 13.12.2023
 13.12.2023
+23.10.2024
 
 Entrée en vigueur
 01.05.2003
@@ -427,6 +410,7 @@ Entrée en vigueur
 01.08.2024
 01.08.2024
 01.08.2024
+01.12.2024
 
 Elément
 
@@ -467,6 +451,7 @@ Art. 9b
 Art. 12 al. 1
 Annexe 1
 Annexe 2
+Annexe 2
 
 première version
 modifié
@@ -499,6 +484,7 @@ introduit
 introduit
 introduit
 modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 
@@ -535,6 +521,7 @@ Contenu modifié
 24-013
 24-013
 24-013
+24-047
 
 9
 
@@ -578,6 +565,7 @@ Annexe 2
 Annexe 2
 Annexe 2
 Annexe 2
+Annexe 2
 
 26.02.2003
 22.11.2017
@@ -612,6 +600,7 @@ Annexe 2
 22.11.2017
 18.03.2020
 13.12.2023
+23.10.2024
 
 Entrée en vigueur
 01.05.2003
@@ -647,6 +636,7 @@ Entrée en vigueur
 01.04.2018
 01.08.2020
 01.08.2024
+01.12.2024
 
 Modification
 
@@ -677,6 +667,7 @@ modifié
 modifié
 modifié
 modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -719,6 +710,7 @@ Contenu modifié
 18-011
 20-037
 24-013
+24-047
 
 1
 
@@ -1067,7 +1059,7 @@ ornithologique
 
 1
 Annexe 2 aux articles 3 et 4
-(état au 01.08.2024)
+(état au 01.12.2024)
 Toutes les descriptions de zones et de mesures dans les zones
 cantonales de protection de la faune sauvage
 
@@ -1099,16 +1091,16 @@ Catégorie E : Les chiens doivent être tenus en laisse en forêt du 1 er décem
 au 31 juillet.
 Catégorie F : La circulation d’aéronefs civils sans occupants (par ex. drones,
 modèles réduits d’avions) est interdite. Sont exemptés de cette interdiction les modèles réduits d’aéronefs dépourvus de caméra sur
-les terrains d’aéromodélisme existants et ceux sans moteur.
+les terrains d’aéromodélisme existants.
 Dans les zones centrales 1b et 1c, mesures supplémentaires :
 Catégorie D : Les piétons et les véhicules qui passent dans cette zone du 1 er décembre au 31 juillet ne doivent pas quitter les chemins et les routes
-existants et balisés. Les personnes habilitées à pêcher peuvent
-déroger à cette interdiction pour accéder à la rive bordant le Weissenbachgraben et le Ruersbach (zone 1c).
+existants et balisés.
 Catégorie F : La pratique des sports d’hiver et de la randonnée hivernale est
 interdite en dehors des itinéraires balisés.
 Le camping libre/sauvage et le bivouac sont interdits.
 Dans la zone centrale 1b, mesures supplémentaires :
-Catégorie C : À partir du 1er décembre, la chasse est interdite.
+Catégorie C : La chasse n’est autorisée que du 10 septembre au 30 novembre.
+À partir du 1er décembre, la chasse est interdite.
 La chasse aux marmottes et aux chamois mâles est interdite.
 
 5
@@ -1256,9 +1248,6 @@ Catégorie E : Les chiens doivent être tenus en laisse du 1 er décembre au
 31 mars.
 Catégorie F : La pratique des sports d’hiver et de la randonnée hivernale est
 interdite en dehors des itinéraires balisés.
-Le camping libre/sauvage et le bivouac sont interdits.
-La circulation d’aéronefs civils sans occupants (par ex. drones,
-modèles réduits d’avions) est interdite.
 
 20
 11. Gehrihorn
@@ -1284,7 +1273,7 @@ Il est permis d’accéder au site d’escalade glaciaire de Breitwangflue à pa
 Le camping libre/sauvage et le bivouac sont interdits.
 La circulation d’aéronefs civils sans occupants (par ex. drones,
 modèles réduits d’avions) est interdite. Sont exemptés de cette interdiction les modèles réduits d’aéronefs dépourvus de caméra sur
-les terrains d’aéromodélisme existants et ceux sans moteur.
+les terrains d’aéromodélisme existants.
 
 23
 12. Giferhorn
@@ -1315,7 +1304,7 @@ Dans toutes les zones centrales (1b, 1c, 1d, 2b, 3b), mesures supplémentaires :
 Catégorie C : La chasse est interdite du 1er décembre au 31 juillet.
 Catégorie D : Du 1er avril au 31 juillet, les piétons et les véhicules qui passent
 dans cette zone ne doivent pas quitter les chemins et les routes
-existants.
+existantes.
 Catégorie F : La pratique des sports d’hiver et de la randonnée hivernale est
 interdite en dehors des itinéraires balisés.
 
@@ -1399,12 +1388,12 @@ interdite.
 
 922.63-A2
 
-Catégorie D : Les piétons et les véhicules qui passent dans cette zone du 1er
-décembre au 7 août ne doivent pas quitter les chemins et les
-routes existants et balisés. Les personnes habilitées à pêcher peuvent déroger à cette interdiction pour accéder à la rive bordant le
-cours supérieur du Fallbach.
+Catégorie D : Les piétons et les véhicules qui passent dans cette zone du 1er décembre au 7 août ne doivent pas quitter les chemins et les routes
+existants et balisés. Les personnes habilitées à pêcher peuvent
+déroger à cette interdiction pour accéder à la rive bordant le cours
+supérieur du Fallbach.
 Catégorie E : Les chiens doivent être tenus en laisse du 1er décembre au 7 août.
-Catégorie F : Il est permis d’accéder aux voies d’escalade sur le site de Geisskirche à partir des chemins et des routes existants et balisés.
+Catégorie F : Il est permis d’accéder aux voies d’escalade sur les sites de Geisskirche et de Furggegütsch à partir des chemins et des routes existants et balisés.
 Il est interdit de perturber la couvaison.
 La pratique des sports d’hiver et de la randonnée hivernale est
 interdite en dehors des itinéraires balisés.
@@ -1427,7 +1416,8 @@ Catégorie D : Les piétons et les véhicules qui passent dans cette zone ne doi
 
 Mesure de protection :
 Catégorie A : La chasse est interdite.
-Catégorie F : La circulation d’aéronefs civils sans occupants (p. ex. modèles réduits d’avions, drones) est interdite.
+Catégorie F : La circulation d’aéronefs civils sans occupants (modèles réduits
+d’avions, drones) est interdite.
 
 39
 21. Junzlen
@@ -1440,7 +1430,8 @@ Catégorie F : La circulation d’aéronefs civils sans occupants (p. ex. modèl
 
 Mesure de protection :
 Catégorie B : La chasse à la sauvagine est interdite.
-Catégorie F : La circulation d’aéronefs civils sans occupants (p. ex. modèles réduits d’avions, drones) est interdite.
+Catégorie F : La circulation d’aéronefs civils sans occupants (modèles réduits
+d’avions, drones) est interdite.
 
 41
 22. Justistal
@@ -1494,8 +1485,8 @@ Mesures de protection :
 Zone 1a :
 Catégorie B : La chasse à la sauvagine est interdite (y compris sur l’ensemble
 de la surface de la Kander).
-Catégorie E : Les chiens doivent être tenus en laisse le long des eaux du
-1er mars au 31 juillet.
+Catégorie E : Les chiens doivent être tenus en laisse le long des eaux du 1er
+mars au 31 juillet.
 
 45
 
@@ -1540,7 +1531,6 @@ Il est interdit de chasser d’autres espèces.
 Catégorie E : Les chiens doivent être tenus en laisse.
 Catégorie F : La circulation d’aéronefs civils sans occupants (modèles réduits
 d’avions, drones) est interdite.
-o
 
 49
 27. Längenberg
@@ -1565,7 +1555,7 @@ au 31 juillet.
 
 Catégorie F : La circulation d’aéronefs civils sans occupants (par ex. drones,
 modèles réduits d’avions) est interdite. Sont exemptés de cette interdiction les modèles réduits d’aéronefs dépourvus de caméra sur
-les terrains d’aéromodélisme et ceux sans moteur.
+les terrains d’aéromodélisme.
 Dans la zone centrale 1a, mesures supplémentaires :
 Catégorie C : La chasse d’autres espèces n’est autorisée que du 10 septembre
 au 28 février. À partir du 1er décembre, la chasse avec des chiens
@@ -1573,7 +1563,7 @@ est interdite.
 Dans les zones centrales 1b, 1c, 1d, 1e et 1f, mesures supplémentaires :
 Catégorie C : La chasse n’est autorisée que du 10 septembre au 30 novembre.
 À partir du 1er décembre, seule la chasse à l’affût est encore autorisée dans les zones centrales 1e et 1f. Dans les zones centrales
-1b, 1c et 1d, la chasse est interdite à partir du 1er décembre.
+1b, 1c et 1d, la chasse est strictement interdite à partir du 1 er décembre.
 Catégorie D : Les piétons et les véhicules qui passent dans cette zone du 1 er décembre au 31 juillet ne doivent pas quitter les chemins et les routes
 existants et balisés.
 Catégorie F : La pratique des sports d’hiver et de la randonnée hivernale est
@@ -1658,7 +1648,7 @@ au 31 juillet.
 
 Catégorie F : La circulation d’aéronefs civils sans occupants (par ex. drones,
 modèles réduits d’avions) est interdite. Sont exemptés de cette interdiction les modèles réduits d’aéronefs dépourvus de caméra sur
-les terrains d’aéromodélisme existants et ceux sans moteur.
+les terrains d’aéromodélisme existants.
 Dans la zone centrale 1a, mesure supplémentaire :
 Catégorie C : La chasse d’autres espèces n’est autorisée que du 10 septembre
 au 28 février. À partir du 1er décembre, la chasse avec des chiens
@@ -1667,9 +1657,10 @@ Dans la zone centrale 1b, mesures supplémentaires :
 Catégorie C : La chasse n’est autorisée que du 10 septembre au 30 novembre.
 À partir du 1er décembre, la chasse est interdite.
 La chasse aux marmottes et aux chamois mâles est interdite.
-Catégorie D : Les piétons et les véhicules qui passent dans cette zone du 1er décembre au 31 juillet ne doivent pas quitter les chemins et les routes
-existants et balisés. Les personnes habilitées à pêcher peuvent
-déroger à cette interdiction pour accéder à la rive bordant le Morgetenbach.
+Catégorie D : Les piétons et les véhicules qui passent dans cette zone du 1 er
+décembre au 31 juillet ne doivent pas quitter les chemins et les
+routes existants et balisés. Les personnes habilitées à pêcher peuvent déroger à cette interdiction pour accéder à la rive bordant le
+Morgetenbach.
 Catégorie F : La pratique des sports d’hiver et de la randonnée hivernale est
 interdite en dehors des itinéraires balisés.
 Le camping libre/sauvage et le bivouac sont interdits.
@@ -1767,7 +1758,7 @@ Dans toutes les zones centrales (1b, 1c, 1d, 1e, 1f, 1g, 2b, 3b), mesures suppl�
 Catégorie C : La chasse est interdite du 1er décembre au 31 juillet.
 Catégorie D : Du 1er avril au 31 juillet, les piétons et les véhicules qui passent
 dans cette zone ne doivent pas quitter les chemins et les routes
-existants.
+existantes.
 Catégorie F : La pratique des sports d’hiver et de la randonnée hivernale est
 interdite en dehors des itinéraires balisés.
 
@@ -1789,7 +1780,7 @@ La circulation d’aéronefs civils sans occupants (modèles réduits
 d’avions, drones) est interdite.
 
 74
-39. Bleichenbachermoos et Sängeli
+39. Bleienbachermoos et Sängeli
 
 922.63-A2
 
@@ -2217,7 +2208,7 @@ Mesures de protection :
 Catégorie C : La chasse est autorisée. Du 1er décembre au 31 janvier, lorsque
 la zone est recouverte d’un manteau neigeux, la chasse avec des
 chiens est interdite.
-Catégorie E : Les chiens doivent être tenus en laisse du 1er février au 30 juin.
+Catégorie E : Les chiens doivent être tenus en laisse du 1 er février au 30 juin.
 Catégorie F : La pratique des sports d’hiver et de la randonnée hivernale est
 interdite en dehors des itinéraires balisés.
 
@@ -2351,7 +2342,7 @@ Mesures de protection :
 Catégorie A : La chasse est interdite.
 Catégorie D : Du 1er décembre au 30 juin, les piétons et les véhicules qui passent dans cette zone ne doivent pas quitter les chemins et les
 routes balisés.
-Catégorie E : Les chiens doivent être tenus en laisse du 1er février au 30 juin.
+Catégorie E : Les chiens doivent être tenus en laisse du 1 er février au 30 juin.
 
 146
 97. Etang de la Noz
@@ -2458,7 +2449,7 @@ Catégorie E : Les chiens doivent être tenus en laisse du 1er décembre au 31 j
 Catégorie F : Le camping libre/sauvage et le bivouac sont interdits.
 La circulation d’aéronefs civils sans occupants (par ex. drones,
 modèles réduits d’avions) est interdite. Sont exemptés de cette interdiction les modèles réduits d’aéronefs dépourvus de caméra sur
-les terrains d’aéromodélisme existants et ceux sans moteur.
+les terrains d’aéromodélisme existants.
 
 159
 103. Chorb-Turnen
@@ -2484,7 +2475,7 @@ interdite en dehors des itinéraires balisés.
 Le camping libre/sauvage et le bivouac sont interdits.
 La circulation d’aéronefs civils sans occupants (par ex. drones,
 modèles réduits d’avions) est interdite. Sont exemptés de cette interdiction les modèles réduits d’aéronefs dépourvus de caméra sur
-les terrains d’aéromodélisme existants et ceux sans moteur.
+les terrains d’aéromodélisme existants.
 
 162
 104. Arblihore-Sitewald
@@ -2512,7 +2503,7 @@ interdite en dehors des itinéraires balisés.
 Le camping libre/sauvage et le bivouac sont interdits.
 La circulation d’aéronefs civils sans occupants (par ex. drones,
 modèles réduits d’avions) est interdite. Sont exemptés de cette interdiction les modèles réduits d’aéronefs dépourvus de caméra sur
-les terrains d’aéromodélisme existants et ceux sans moteur.
+les terrains d’aéromodélisme existants.
 
 165
 105. Höllersberg
@@ -2540,7 +2531,7 @@ interdite en dehors des itinéraires balisés.
 Le camping libre/sauvage et le bivouac sont interdits.
 La circulation d’aéronefs civils sans occupants (par ex. drones,
 modèles réduits d’avions) est interdite. Sont exemptés de cette interdiction les modèles réduits d’aéronefs dépourvus de caméra sur
-les terrains d’aéromodélisme existants et ceux sans moteur.
+les terrains d’aéromodélisme existants.
 
 168
 106. Blattewald
@@ -2554,7 +2545,7 @@ les terrains d’aéromodélisme existants et ceux sans moteur.
 Mesures de protection :
 Catégorie C : À partir du 1er décembre, seule la chasse à l’affût peut encore être
 pratiquée.
-Catégorie D : Les piétons et les véhicules qui passent dans cette zone du 1er décembre au 31 mars ne doivent pas quitter les chemins et les routes
+Catégorie D : Les piétons et les véhicules qui passent dans cette zone du 1 er décembre au 31 mars ne doivent pas quitter les chemins et les routes
 existants.
 Catégorie E : Les chiens doivent être tenus en laisse du 1 er décembre au
 31 mars.
@@ -2568,7 +2559,7 @@ interdite en dehors des itinéraires balisés.
 Le camping libre/sauvage et le bivouac sont interdits.
 La circulation d’aéronefs civils sans occupants (par ex. drones,
 modèles réduits d’avions) est interdite. Sont exemptés de cette interdiction les modèles réduits d’aéronefs dépourvus de caméra sur
-les terrains d’aéromodélisme existants et ceux sans moteur.
+les terrains d’aéromodélisme existants.
 
 171
 107. Nessli
@@ -2598,7 +2589,7 @@ interdite en dehors des itinéraires balisés.
 Le camping libre/sauvage et le bivouac sont interdits.
 La circulation d’aéronefs civils sans occupants (par ex. drones,
 modèles réduits d’avions) est interdite. Sont exemptés de cette interdiction les modèles réduits d’aéronefs dépourvus de caméra sur
-les terrains d’aéromodélisme existants et ceux sans moteur.
+les terrains d’aéromodélisme existants.
 
 174
 108. Gridwald-Fürsteiniwald-Senggiwald
@@ -2611,7 +2602,7 @@ les terrains d’aéromodélisme existants et ceux sans moteur.
 
 Mesures de protection :
 Catégorie C : La chasse est interdite du 1er décembre au 28 février.
-Catégorie D : Les piétons et les véhicules qui passent dans cette zone du 1er décembre au 31 mars ne doivent pas quitter les chemins et les routes
+Catégorie D : Les piétons et les véhicules qui passent dans cette zone du 1 er décembre au 31 mars ne doivent pas quitter les chemins et les routes
 existants. Les personnes habilitées à pêcher peuvent déroger à
 cette interdiction pour accéder à la rive bordant la Simme et le
 Goldbach.
@@ -2620,14 +2611,14 @@ Goldbach.
 
 922.63-A2
 
-Catégorie E : Les chiens doivent être tenus en laisse du 1er décembre au
+Catégorie E : Les chiens doivent être tenus en laisse du 1 er décembre au
 31 mars.
 Catégorie F : La pratique des sports d’hiver et de la randonnée hivernale est
 interdite en dehors des itinéraires balisés.
 Le camping libre/sauvage et le bivouac sont interdits.
 La circulation d’aéronefs civils sans occupants (par ex. drones,
 modèles réduits d’avions) est interdite. Sont exemptés de cette interdiction les modèles réduits d’aéronefs dépourvus de caméra sur
-les terrains d’aéromodélisme existants et ceux sans moteur.
+les terrains d’aéromodélisme.
 
 177
 109. Aarestau Wynau
@@ -2679,4 +2670,4 @@ Catégorie E : Les chiens doivent être tenus en laisse.
 Catégorie F : Le camping libre/sauvage et le bivouac sont interdits.
 La circulation d’aéronefs civils sans occupants (par ex. drones,
 modèles réduits d’avions) est interdite. Sont exemptés de cette interdiction les modèles réduits d’aéronefs dépourvus de caméra sur
-les terrains d’aéromodélisme existants et ceux sans moteur.
+les terrains d’aéromodélisme.
