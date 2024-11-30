@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.855"
 title: "Studienordnung für den Masterstudiengang International Business an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/414.253.855-119.html"
+version: "2024-12-01"
+source: "https://zh.odat.ch/cc/414.253.855-127.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24013"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -80,12 +80,14 @@ Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Mas
 
 # D. Prüfungen und andere Leistungsnachweise
 
-###### § 8 Bestehen von Modulen
+###### § 8[^9] Bestehen von Modulen
 
-Ein Modul ist bestanden, wenn
+<sup>1</sup> Ein Modul ist bestanden, wenn
 
-- a. die Modulnote mindestens 4,00 beträgt und
-- b. alle nicht benoteten Leistungsnachweise des Moduls bestanden sind, sofern die Modulbeschreibung hierzu keine abweichende Bestehensvoraussetzung festhält.
+- a. die Modulnote mindestens 4,00 beträgt oder
+- b. das Modul mit «bestanden» bewertet wird.
+
+<sup>2</sup> Bei benoteten Modulen müssen alle nicht benoteten Leistungsnachweise bestanden sein. Die Modulbeschreibung kann abweichende oder zusätzliche Bestehensvoraussetzungen festhalten.
 
 ###### § 9 Expertinnen und Experten
 
@@ -103,7 +105,7 @@ Wer ein Modul nicht besteht, muss die Leistungsnachweise des Moduls nach Massgab
 
 # E. Studienabschluss und Masterdiplom
 
-###### § 12[^9] Titel
+###### § 12[^10] Titel
 
 Das Masterstudium wird mit dem Titel «Master of Science ZHAW in International Business» abgeschlossen.
 
@@ -118,7 +120,7 @@ Der Mastertitel wird vergeben, wenn
 
 Die Abschlussnote errechnet sich aus dem Durchschnitt der Noten der promotionsrelevanten Module. Die Modulnoten werden nach ECTS-Credits gewichtet.
 
-###### § 15[^10] Überzählige ECTS-Credits aus Wahlpflichtmodulen
+###### § 15[^11] Überzählige ECTS-Credits aus Wahlpflichtmodulen
 
 <sup>1</sup> Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
 
@@ -153,6 +155,7 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^6]: Fassung gemäss B vom 8. Juli 2021 (OS 77, 22; ABl 2021-10-29). In Kraft seit 1. Februar 2022.
 [^7]: Aufgehoben durch B vom 22. August 2019 (OS 75, 51; ABl 2019-11-01). In Kraft seit 1. April 2020.
 [^8]: Eingefügt durch B vom 8. Juli 2021 (OS 77, 22; ABl 2021-10-29). In Kraft seit 1. Februar 2022.
-[^9]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 521; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
-[^10]: Eingefügt durch B vom 22. August 2019 (OS 75, 51; ABl 2019-11-01). In Kraft seit 1. April 2020.
-[^11]: Eingefügt durch B vom 3. November 2016 (OS 72, 121; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^9]: Fassung gemäss B vom 5. September 2024 (OS 79, 414; ABl 2024-09-27). In Kraft seit 1. Dezember 2024.
+[^10]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 521; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^11]: Eingefügt durch B vom 22. August 2019 (OS 75, 51; ABl 2019-11-01). In Kraft seit 1. April 2020.
+[^12]: Eingefügt durch B vom 3. November 2016 (OS 72, 121; ABl 2017-01-13). In Kraft seit 1. April 2017.
