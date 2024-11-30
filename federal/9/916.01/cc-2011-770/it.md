@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2024-11-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20241113/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20241113-it-xml-4.xml"
+version: "2024-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20241201/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20241201-it-xml-13.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione di prodotti agricoli
 
 (Ordinanza sulle importazioni agricole, OIAgr)
 
-del 26 ottobre 2011 (Stato 13 novembre 2024)
+del 26 ottobre 2011 (Stato 1° dicembre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -2495,11 +2495,11 @@ Allegato 2
 
 # Aliquote di dazio dei disciplinamenti di mercato: <br>cereali da semina, alimenti per animali, semi oleosi, merci dalla cui trasformazione si ottengono alimenti per animali nonché aliquote di dazio sui cereali grezzi per l’alimentazione umana
 
-| Voce di <br>tariffa | Aliquota di dazio per 100 kg <br>lordi<br>(CHF) |  | Voce di <br>tariffa | Aliquota di dazio per 100 kg <br>lordi<br>(CHF) |  | Voce di <br>tariffa | Aliquota di dazio per 100 kg <br>lordi<br>(CHF) |  | Voce di <br>tariffa | Aliquota di dazio per 100 kg <br>lordi<br>(CHF) |  |
+| Voce di<br>tariffa | Aliquota<br>di dazio<br>per 100 kg<br>lordi<br>(CHF) |  | Voce di<br>tariffa | Aliquota<br>di dazio<br>per 100 kg<br>lordi<br>(CHF) |  | Voce di<br>tariffa | Aliquota<br>di dazio<br>per 100 kg<br>lordi<br>(CHF) |  | Voce di<br>tariffa | Aliquota<br>di dazio<br>per 100 kg<br>lordi<br>(CHF) |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 |  | **[1]** |  |  | **[1]** |  |  | **[1]** |  |  | **[1]** |  |
 | 0505.9011 | 5.70 |  | 0508.0091 | 5.70 |  | 0511.9110 | 0.00 |  | 0511.9911 | 4.70 |  |
-| 0511.9919 | 4.70 |  | 0708.9010 | 3.00 |  | 0709.9991 | 10.00 |  | 0712.9070 | 10.00 |  |
+| 0511.9919 | 4.70 |  | 0708.9010 | 3.00 |  | 0709.9991 | 11.00 | * | 0712.9070 | 11.00 | * |
 | 0713.1011 | 2.00 |  | 0713.1012 | 0.20 |  | 0713.1091 | 2.00 |  | 0713.2011 | 2.00 |  |
 | 0713.2012 | 0.20 |  | 0713.2091 | 2.00 |  | 0713.3111 | 3.00 |  | 0713.3112 | 0.30 |  |
 | 0713.3191 | 3.00 |  | 0713.3211 | 3.00 |  | 0713.3212 | 0.30 |  | 0713.3291 | 3.00 |  |
@@ -2514,31 +2514,31 @@ Allegato 2
 | 0802.2210 | 0.00 |  | 0802.2220 | 0.00 |  | 0802.3110 | 0.00 |  | 0802.3120 | 0.00 |  |
 | 0802.3210 | 0.00 |  | 0802.3220 | 0.00 |  | 0813.4081 | 0.00 |  | 0813.4092 | 0.00 |  |
 | 0813.5012 | 0.00 |  | 0813.5021 | 0.00 |  | 0813.5081 | 0.00 |  | 0813.5092 | 0.00 |  |
-| 0901.9011 | 0.00 |  | 1001.1100 | 11.90 |  | 1001.1931 | 14.00 |  | 1001.1939 | 11.00 |  |
-| 1001.1940 | 1.10 |  | 1001.9100 | 40.00 |  | 1001.9931 | 14.00 |  | 1001.9939 | 11.00 |  |
-| 1001.9940 | 1.10 |  | 1002.1000 | 55.00 |  | 1002.9031 | 14.00 |  | 1002.9039 | 12.00 |  |
-| 1002.9040 | 1.20 |  | 1003.1000 | 51.50 |  | 1003.9020 | 5.00 | * | 1003.9030 | 0.30 | * |
-| 1003.9041 | 2.30 | * | 1003.9051 | 14.00 |  | 1003.9059 | 10.00 | * | 1003.9060 | 1.50 | * |
+| 0901.9011 | 0.00 |  | 1001.1100 | 11.90 |  | 1001.1931 | 14.00 |  | 1001.1939 | 10.00 | * |
+| 1001.1940 | 1.00 | * | 1001.9100 | 40.00 |  | 1001.9931 | 14.00 |  | 1001.9939 | 10.00 | * |
+| 1001.9940 | 1.00 | * | 1002.1000 | 55.00 |  | 1002.9031 | 14.00 |  | 1002.9039 | 12.00 |  |
+| 1002.9040 | 1.20 |  | 1003.1000 | 51.50 |  | 1003.9020 | 5.00 |  | 1003.9030 | 0.30 |  |
+| 1003.9041 | 2.30 |  | 1003.9051 | 14.00 |  | 1003.9059 | 10.00 |  | 1003.9060 | 1.50 |  |
 | 1004.1000 | 42.00 |  | 1004.9021 | 0.00 |  | 1004.9031 | 14.00 |  | 1004.9039 | 0.00 |  |
-| 1004.9040 | 0.00 |  | 1005.1000 | 43.00 |  | 1005.9021 | 2.50 |  | 1005.9031 | 14.00 |  |
-| 1005.9039 | 10.00 |  | 1005.9040 | 1.00 |  | 1006.1021 | 14.00 |  | 1006.1029 | 0.00 |  |
+| 1004.9040 | 0.00 |  | 1005.1000 | 43.00 |  | 1005.9021 | 2.75 | * | 1005.9031 | 14.00 |  |
+| 1005.9039 | 11.00 | * | 1005.9040 | 1.10 | * | 1006.1021 | 14.00 |  | 1006.1029 | 0.00 |  |
 | 1006.2021 | 14.00 |  | 1006.2029 | 0.00 |  | 1006.3021 | 14.00 |  | 1006.3029 | 0.00 |  |
 | 1006.4021 | 14.00 |  | 1006.4029 | 0.00 |  | 1007.9031 | 14.00 |  | 1007.9039 | 0.00 |  |
 | 1007.9040 | 0.00 |  | 1008.1031 | 14.00 |  | 1008.1039 | 0.00 |  | 1008.1040 | 0.00 |  |
 | 1008.2931 | 14.00 |  | 1008.2939 | 0.00 |  | 1008.2940 | 0.00 |  | 1008.3031 | 14.00 |  |
-| 1008.3039 | 0.00 |  | 1008.3040 | 0.00 |  | 1008.4031 | 14.00 |  | 1008.4039 | 11.00 |  |
-| 1008.4040 | 0.35 |  | 1008.5031 | 14.00 |  | 1008.5039 | 11.00 |  | 1008.5040 | 0.35 |  |
+| 1008.3039 | 0.00 |  | 1008.3040 | 0.00 |  | 1008.4031 | 14.00 |  | 1008.4039 | 10.00 | * |
+| 1008.4040 | 0.30 | * | 1008.5031 | 14.00 |  | 1008.5039 | 10.00 | * | 1008.5040 | 0.30 | * |
 | 1008.6010 | 57.00 |  | 1008.6041 | 14.00 |  | 1008.6049 | 14.00 |  | 1008.6050 | 1.40 |  |
-| 1008.9035 | 14.00 |  | 1008.9037 | 11.00 |  | 1008.9040 | 0.35 |  | 1101.0051 | 18.00 |  |
-| 1101.0059 | 22.00 |  | 1102.2010 | 23.55 |  | 1102.2020 | 12.00 |  | 1102.9013 | 25.00 |  |
-| 1102.9045 | 18.00 |  | 1102.9046 | 16.00 |  | 1102.9052 | 2.00 |  | 1102.9062 | 22.00 |  |
-| 1103.1112 | 21.00 |  | 1103.1192 | 19.00 |  | 1103.1320 | 17.00 |  | 1103.1390 | 25.00 |  |
-| 1103.1912 | 21.00 |  | 1103.1922 | 15.00 |  | 1103.1929 | 20.00 |  | 1103.1932 | 3.00 |  |
-| 1103.1993 | 19.00 |  | 1103.2012 | 18.00 |  | 1103.2022 | 18.00 |  | 1103.2092 | 18.00 |  |
-| 1104.1220 | 16.00 |  | 1104.1290 | 20.00 |  | 1104.1912 | 19.00 |  | 1104.1922 | 19.00 | * |
-| 1104.1929 | 23.30 | * | 1104.1993 | 19.00 |  | 1104.2220 | 20.00 |  | 1104.2230 | 15.00 |  |
-| 1104.2320 | 0.00 |  | 1104.2390 | 26.95 |  | 1104.2912 | 19.00 |  | 1104.2923 | 1.00 |  |
-| 1104.2932 | 23.30 | * | 1104.2933 | 18.00 | * | 1104.2993 | 17.00 |  | 1104.3070 | 0.00 |  |
+| 1008.9035 | 14.00 |  | 1008.9037 | 10.00 | * | 1008.9040 | 0.30 | * | 1101.0051 | 17.00 | * |
+| 1101.0059 | 21.00 | * | 1102.2010 | 23.95 | * | 1102.2020 | 13.00 | * | 1102.9013 | 25.00 |  |
+| 1102.9045 | 18.00 |  | 1102.9046 | 16.00 |  | 1102.9052 | 3.00 | * | 1102.9062 | 21.00 | * |
+| 1103.1112 | 20.00 | * | 1103.1192 | 18.00 | * | 1103.1320 | 18.00 | * | 1103.1390 | 25.50 | * |
+| 1103.1912 | 21.00 |  | 1103.1922 | 16.00 | * | 1103.1929 | 20.00 |  | 1103.1932 | 4.00 | * |
+| 1103.1993 | 18.00 | * | 1103.2012 | 17.00 | * | 1103.2022 | 18.00 |  | 1103.2092 | 17.00 | * |
+| 1104.1220 | 17.00 | * | 1104.1290 | 20.00 |  | 1104.1912 | 18.00 | * | 1104.1922 | 19.00 |  |
+| 1104.1929 | 23.30 |  | 1104.1993 | 18.00 | * | 1104.2220 | 20.00 |  | 1104.2230 | 16.00 | * |
+| 1104.2320 | 0.00 |  | 1104.2390 | 27.65 | * | 1104.2912 | 18.00 | * | 1104.2923 | 1.00 |  |
+| 1104.2932 | 23.30 |  | 1104.2933 | 18.00 |  | 1104.2993 | 16.00 | * | 1104.3070 | 0.00 |  |
 | 1104.3081 | 0.00 |  | 1104.3093 | 5.00 |  | 1105.1021 | 0.00 |  | 1105.2021 | 0.00 |  |
 | 1106.1010 | 5.00 |  | 1106.2010 | 0.00 |  | 1106.3010 | 12.00 |  | 1107.1013 | 0.00 |  |
 | 1107.1094 | 0.00 |  | 1107.2013 | 0.00 |  | 1107.2094 | 0.00 |  | 1108.1120 | 0.00 |  |
@@ -2575,7 +2575,7 @@ Allegato 2
 | 1207.9117 | 0.10 |  | 1207.9921 | 0.00 |  | 1207.9922 | 0.10 |  | 1207.9923 | 47.55 |  |
 | 1207.9924 | 40.75 |  | 1207.9925 | 0.10 |  | 1207.9926 | 0.10 |  | 1207.9981 | 0.00 |  |
 | 1207.9983 | 0.10 |  | 1207.9984 | 68.25 |  | 1207.9985 | 61.45 |  | 1207.9986 | 0.10 |  |
-| 1207.9987 | 0.10 |  | 1208.1010 | 1.00 |  | 1208.9010 | 1.00 |  | 1209.1010 | 0.00 |  |
+| 1207.9987 | 0.10 |  | 1208.1010 | 0.00 | * | 1208.9010 | 0.00 | * | 1209.1010 | 0.00 |  |
 | 1209.2911 | 0.00 |  | 1209.2912 | 0.00 |  | 1209.9911 | 0.00 |  | 1209.9912 | 0.00 |  |
 | 1209.9991 | 0.00 |  | 1212.2910 | 0.00 |  | 1212.9110 | 0.00 |  | 1212.9291 | 0.00 |  |
 | 1212.9310 | 0.00 |  | 1212.9410 | 0.00 |  | 1212.9920 | 0.00 |  | 1213.0091 | 0.00 |  |
@@ -2599,19 +2599,19 @@ Allegato 2
 | 1516.2010 | 0.00 |  | 1516.3010 | 0.00 |  | 1517.1010 | 0.00 |  | 1517.9010 | 0.00 |  |
 | 1518.0011 | 0.00 |  | 1518.0081 | 0.00 |  | 1518.0093 | 0.00 |  | 1702.3021 | 0.00 |  |
 | 1702.3033 | 0.00 |  | 1702.4011 | 0.00 |  | 1702.6022 | 0.00 |  | 1702.9011 | 0.00 |  |
-| 1703.9091 | 6.00 |  | 1802.0010 | 0.00 |  | 1905.9021 | 3.00 |  | 2102.1091 | 0.00 |  |
+| 1703.9091 | 6.00 |  | 1802.0010 | 0.00 |  | 1905.9021 | 6.00 | * | 2102.1091 | 0.00 |  |
 | 2102.2011 | 0.00 |  | 2102.2021 | 0.00 |  | 2103.3011 | 0.00 |  | 2301.1011 | 0.00 |  |
 | 2301.1019 | 0.00 |  | 2301.2010 | 0.00 |  | 2302.1010 | 21.00 |  | 2302.3020 | 10.00 |  |
 | 2302.4030 | 11.00 |  | 2302.4091 | 11.00 |  | 2302.5010 | 0.00 |  | 2303.1011 | 0.00 |  |
-| 2303.1012 | 1.00 | * | 2303.1018 | 0.00 |  | 2303.2010 | 4.00 | * | 2303.3010 | 0.00 |  |
+| 2303.1012 | 3.00 | * | 2303.1018 | 0.00 |  | 2303.2010 | 4.00 |  | 2303.3010 | 1.00 | * |
 | 2304.0010 | 0.00 |  | 2305.0010 | 0.00 |  | 2306.1010 | 0.00 |  | 2306.2010 | 0.00 |  |
 | 2306.3010 | 0.00 |  | 2306.4110 | 0.00 |  | 2306.4910 | 0.00 |  | 2306.5010 | 0.00 |  |
 | 2306.6010 | 0.00 |  | 2306.9011 | 0.00 |  | 2306.9021 | 0.00 |  | 2308.0020 | 0.00 |  |
-| 2308.0030 | 0.00 |  | 2308.0040 | 0.00 |  | 2308.0050 | 3.00 | * | 2308.0060 | 0.00 |  |
-| 2309.9011 | 6.65 | * | 2309.9041 | 0.00 |  | 2309.9081 | 162.25 |  | 2309.9082 | 6.65 | * |
-| 2309.9089 | 6.65 | * | 3505.1010 | 0.00 |  | 3505.2010 | 0.00 |  | 3809.1010 | 0.00 |  |
+| 2308.0030 | 0.00 |  | 2308.0040 | 0.00 |  | 2308.0050 | 3.00 |  | 2308.0060 | 0.00 |  |
+| 2309.9011 | 6.70 | * | 2309.9041 | 0.00 |  | 2309.9081 | 162.20 | * | 2309.9082 | 6.70 | * |
+| 2309.9089 | 6.70 | * | 3505.1010 | 0.00 |  | 3505.2010 | 0.00 |  | 3809.1010 | 0.00 |  |
 | 3823.1110 | 0.00 |  | 3823.1210 | 0.00 |  | 3823.1910 | 0.00 |  |  |  |  |
-| [tab]**[1]**Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio sono contrassegnate con «*». |  |  |  |  |  |  |  |  |  |  |  |
+| **[1]**Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio sono contrassegnate con «*». |  |  |  |  |  |  |  |  |  |  |  |
 
 Allegato 3
 
@@ -2848,70 +2848,70 @@ Allegato 7
 [^1]: RS 910.1
 [^2]: RS 631.0
 [^3]: RS 632.10
-[^4]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 696).
-[^5]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3617).
-[^6]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5521).
-[^7]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3931).
-[^8]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3931).
+[^4]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 696).
+[^5]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3617).
+[^6]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5521).
+[^7]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3931).
+[^8]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3931).
 [^9]: RS 531
-[^10]: Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 1° ott. 2021 al 31 dic. 2026 (RU 2021 513, 679; 2022 87).
-[^11]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3931).
+[^10]: Nuovo testo giusta la cifra I dell’O del 25 ago. 2021, in vigore dal 1° ott. 2021 al 31 dic. 2026 (RU 2021 513, 679; 2022 87).
+[^11]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3931).
 [^12]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° giu. 2017.
 [^13]: RS 531
-[^14]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° lug. 2014 (RU 2013 3931).
-[^15]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3931).
-[^16]: Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3931).
-[^17]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3931).
-[^18]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3931).
+[^14]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° lug. 2014 (RU 2013 3931).
+[^15]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3931).
+[^16]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3931).
+[^17]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3931).
+[^18]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3931).
 [^19]: RS 916.341
-[^20]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3617).
-[^21]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3617).
-[^22]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3617).
-[^23]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6107).
-[^24]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3617).
-[^25]: Abrogati dal n. I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4545).
-[^26]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6107).
-[^27]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6107).
-[^28]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6107).
-[^29]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6107).
-[^30]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4083).
-[^31]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4191).
-[^32]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4545).
+[^20]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3617).
+[^21]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3617).
+[^22]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3617).
+[^23]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6107).
+[^24]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3617).
+[^25]: Abrogati dalla cifra I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4545).
+[^26]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6107).
+[^27]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6107).
+[^28]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6107).
+[^29]: Abrogato dalla cifra I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6107).
+[^30]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4083).
+[^31]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4191).
+[^32]: Introdotto dalla cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4545).
 [^33]: RS 916.401
 [^34]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° giu. 2017.
 [^35]: RS 531
 [^36]: RS 631.0
 [^37]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-[^38]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4545).
+[^38]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4545).
 [^39]: RS 631.01
-[^40]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4545).
+[^40]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4545).
 [^41]: RS 631.01
-[^42]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4545).
-[^43]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4545).
+[^42]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4545).
+[^43]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4545).
 [^44]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
 [^45]: RS 0.631.256.934.953
-[^46]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5521).
-[^47]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6107).
-[^48]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6107).
-[^49]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5521).
-[^50]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017, gli art. 40 cpv. 3, 4, 5 e 41 cpv. 1 lett. c entrano in vigore il 1° gen. 2018 (RU 2016 4083).
-[^51]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5521).
-[^52]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5521).
-[^53]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5521).
-[^54]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5521).
-[^55]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3617).
-[^56]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6107).
+[^46]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5521).
+[^47]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6107).
+[^48]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6107).
+[^49]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5521).
+[^50]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017, gli art. 40 cpv. 3, 4, 5 e 41 cpv. 1 lett. c entrano in vigore il 1° gen. 2018 (RU 2016 4083).
+[^51]: Introdotto dalla cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5521).
+[^52]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5521).
+[^53]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5521).
+[^54]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5521).
+[^55]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3617).
+[^56]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6107).
 [^57]: Nuovo testo giusta l’all. dell’O del 2 apr. 2014, in vigore dal 1° lug. 2014 (RU 2014 979).
 [^58]: RS 631.0
 [^59]: Nuovo testo giusta l’all. dell’O del 2 apr. 2014, in vigore dal 1° lug. 2014 (RU 2014 979).
 [^60]: RS 631.0
 [^61]: Abrogato dall’all. dell’O del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 979).
-[^62]: Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 696).
+[^62]: Abrogato dalla cifra I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 696).
 [^63]: [RU 1998 3125, 1999 3628, 2000 384 2838, 2001 299 2091 all. n. 14 2583, 2002 1482 1789 2506 3486, 2003 529 all. n. 6 5397, 2004 3055, 2005 503 all. n. 5, 2006 867 all. n. 5 889 2507 2995 all. 4 n. II 11 4845, 2007 1469 all. 4 n. 49 2327 3417 n. III 2 4477 n. IV 62 4631 4971 6225, 2008 3559 3817, 2009 1265 2585 5871, 2010 727 2323 3565 5539, 2011 2395 4389 4463 4773 5313 5317].
-[^64]: Abrogato dal n. I dell’O del 23 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3617).
-[^65]: Introdotto dal n. I dell’O del 26 ott. 2016 (RU 2016 4083). Abrogato dal n. I dell’O del 23 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3617).
-[^66]: Introdotto dal n. I dell’O del 18 ott. 2017 (RU 2017 6107). Abrogato dal n. I dell’O del 23 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3617).
-[^67]: Introdotto dal n. I 1 dell’O COVID-19 agricoltura del 1° apr. 2020, in vigore dal 2 apr. 2020 al 1° ott. 2020 (RU 2020 1141).
+[^64]: Abrogato dalla cifra I dell’O del 23 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3617).
+[^65]: Introdotto dalla cifra I dell’O del 26 ott. 2016 (RU 2016 4083). Abrogato dalla cifra I dell’O del 23 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3617).
+[^66]: Introdotto dalla cifra I dell’O del 18 ott. 2017 (RU 2017 6107). Abrogato dalla cifra I dell’O del 23 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3617).
+[^67]: Introdotto dalla cifra I 1 dell’O COVID-19 agricoltura del 1° apr. 2020, in vigore dal 2 apr. 2020 al 1° ott. 2020 (RU 2020 1141).
 [^68]: Questo art. ha un nuovo testo (RU 2020 5521).
-[^69]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4083).
+[^69]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4083).
 [^70]: Le mod. possono essere consultate alla RU 2011 5325.
