@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "115.11"
 title: "Reglement über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/220378/de"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/247929/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4403"
 format: "pdf"
 ---
 
 115.11
 Reglement über die Ausübung der politischen Rechte (PRR)
-vom 10.07.2001 (Fassung in Kraft getreten am 01.07.2019)
+vom 10.07.2001 (Fassung in Kraft getreten am 01.12.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 6. April 2001 über die Ausübung der politischen
@@ -20,10 +20,11 @@ auf Antrag der Direktion des Innern und der Landwirtschaft,
 
 beschliesst:
 1
+1.1
 
 Allgemeine Bestimmungen
+Stimmregister
 
-1.1 Stimmregister
 Art. 1
 Führung (Art. 2a Abs. 2 und Art. 4 PRG)
 1
@@ -136,9 +137,9 @@ Art. 7
 Aufgabenteilung und Aufsicht über die Urnengänge (Art. 10 und
 11 PRG)
 1
-Die Direktion der Institutionen und der Land- und Forstwirtschaft ist durch
-das Amt für institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen für die Aufgaben in Zusammenhang mit der Gesetzgebung über
-die Ausübung der politischen Rechte zuständig.
+Die Direktion der Institutionen und der Land- und Forstwirtschaft ist für die
+Aufgaben in Zusammenhang mit der Gesetzgebung über die Ausübung der
+politischen Rechte zuständig.
 2
 Die Staatskanzlei ist für die Arbeiten in Zusammenhang mit der Durchführung der Urnengänge und ihrer Auszählung, insbesondere für die Vorbereitung der Einberufungsbeschlüsse, die Veröffentlichung der Ergebnisse sowie
 die Wahl und die Implementierung von Computersoftware, zuständig.
@@ -155,13 +156,13 @@ Abgabe des Stimm- und Wahlmaterials an die Gemeinden (Art.
 1
 Die Staatskanzlei liefert den Gemeinden je nach Urnengang:
 a) die Stimmzettel;
+b) die leeren und gedruckten Wahllisten oder die Maske der Wahllisten;
 3
 
 115.11
 
 Politische Rechte – R
 
-b) die leeren und gedruckten Wahllisten oder die Maske der Wahllisten;
 c) die Stimmcouverts;
 d) die Antwortcouverts gegen Rechnung.
 2
@@ -200,18 +201,15 @@ ein Stimmcouvert;
 einen leeren Stimmzettel;
 4.
 die Erläuterungen des Staatsrates.
-
+b) bei kantonalen Wahlen:
+1.
+ein Stimmcouvert;
 4
 
 115.11
 
 Politische Rechte – R
 
-b)
-
-bei kantonalen Wahlen:
-1.
-ein Stimmcouvert;
 2.
 eine leere Wahlliste;
 3.
@@ -253,6 +251,7 @@ Registrierung und Kontrollverzeichnis
 Um mehrfache Stimmabgaben zu verhindern, wird der Name der stimmenden Person im Kontrollverzeichnis für den Urnengang gestrichen.
 2
 Das Kontrollverzeichnis kann in Papier- oder elektronischer Form vorliegen.
+
 5
 
 115.11
@@ -333,7 +332,7 @@ Ungültige Stimmzettel und Wahllisten, zurückgewiesene Antwortcouverts
 Enthält ein Couvert mehrere gleich lautende Stimmzettel oder Listen, so ist
 nur einer bzw. eine gültig; die übrigen werden für ungültig erklärt.
 2
-Wird ein Stimmzettel oder eine Wahlliste in einem nicht für ihn oder sie bestimmten Couvert abgegeben, so ist er oder sie ungültig.
+Wird ein Stimmzettel oder eine Wahlliste in einem nicht für ihn oder sie be stimmten Couvert abgegeben, so ist er oder sie ungültig.
 3
 Die Antwortcouverts, die in Anwendung von Artikel 18 Abs. 3 Bst. a, 2.
 Satz, PRG zurückgewiesen werden, werden nicht geöffnet. Sie werden im
@@ -570,7 +569,10 @@ Abs. 1, 139 Abs. 2 PRG)
 1
 Die für die Ausübung des Initiativ- und des Referendumsrechts erforderlichen Unterschriften und Erklärungen müssen spätestens am letzten Tag der
 gesetzlichen Frist, bis 17 Uhr, bei der zuständigen Behörde eintreffen.
-4 Schlussbestimmungen
+4
+
+Schlussbestimmungen
+
 Art. 33
 Aufhebung bisherigen Rechts
 1
@@ -655,6 +657,7 @@ Beschluss
 26.06.2018
 26.06.2018
 04.06.2019
+05.11.2024
 
 Berührtes Element
 Erlass
@@ -693,6 +696,7 @@ Art. 28
 Art. 19 Abs. 3
 Art. 19 Abs. 4
 Art. 19 Abs. 6
+Art. 7 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -727,6 +731,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -769,6 +774,7 @@ Inkrafttreten
 01.07.2018
 01.07.2018
 01.07.2019
+01.12.2024
 
 Quelle (ASF seit 2002)
 BL/AGS 2001 f 330 / d 333
@@ -807,6 +813,7 @@ BL/AGS 2001 f 330 / d 333
 2018_048
 2018_048
 2019_043
+2024_087
 
 Inkrafttreten
 01.08.2001
@@ -815,7 +822,6 @@ Inkrafttreten
 01.01.2006
 01.01.2006
 01.10.2016
-01.01.2006
 
 Quelle (ASF seit 2002)
 BL/AGS 2001 f 330 / d 333
@@ -824,7 +830,6 @@ BL/AGS 2001 f 330 / d 333
 2005_114
 2005_114
 2016_120
-2005_114
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -834,7 +839,6 @@ Art. 1
 Art. 2
 Art. 2a
 Art. 2a
-Art. 2b
 
 Änderungstyp
 Grunderlass
@@ -843,7 +847,6 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
 
 Beschluss
 10.07.2001
@@ -852,7 +855,6 @@ Beschluss
 14.11.2005
 14.11.2005
 19.09.2016
-14.11.2005
 
 14
 
@@ -861,10 +863,12 @@ Beschluss
 Politische Rechte – R
 Berührtes Element
 Art. 2b
+Art. 2b
 Art. 3
 Art. 5
 Art. 7
 Art. 7
+Art. 7 Abs. 1
 Art. 8
 Art. 9
 Art. 9
@@ -891,7 +895,9 @@ Art. 27a
 Art. 28
 
 Änderungstyp
+eingefügt
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -922,11 +928,13 @@ eingefügt
 geändert
 
 Beschluss
+14.11.2005
 19.09.2016
 19.09.2016
 19.09.2016
 03.12.2002
 19.09.2016
+05.11.2024
 19.09.2016
 14.11.2005
 19.09.2016
@@ -955,11 +963,13 @@ Beschluss
 15
 
 Inkrafttreten
+01.01.2006
 01.10.2016
 01.10.2016
 01.10.2016
 01.01.2003
 01.10.2016
+01.12.2024
 01.10.2016
 01.01.2006
 01.10.2016
@@ -986,11 +996,13 @@ Inkrafttreten
 01.10.2016
 
 Quelle (ASF seit 2002)
+2005_114
 2016_120
 2016_120
 2016_120
 2002_132
 2016_120
+2024_087
 2016_120
 2005_114
 2016_120

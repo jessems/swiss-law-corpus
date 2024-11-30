@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "115.11"
 title: "Reglement über die Ausübung der politischen Rechte"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/220378/fr"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/247929/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4403"
 format: "pdf"
 ---
 
 115.11
 Règlement sur l'exercice des droits politiques (REDP)
-du 10.07.2001 (version entrée en vigueur le 01.07.2019)
+du 10.07.2001 (version entrée en vigueur le 01.12.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 6 avril 2001 sur l'exercice des droits politiques (LEDP);
@@ -87,7 +87,10 @@ registre de toute commune, par le biais d'un ou d'une mandataire qui doit justif
 2
 Lors de la délivrance d'une copie du registre électoral, le conseil communal
 veille au respect de l'égalité de traitement, en particulier en matière de remboursement des frais.
-1.2 Bureau électoral communal
+1.2
+
+Bureau électoral communal
+
 Art. 5
 Nomination et organisation (art. 7 LEDP)
 1
@@ -101,6 +104,7 @@ Le ou la secrétaire communal-e assure le secrétariat du bureau électoral; en
 cas d'empêchement du ou de la secrétaire communal-e, le bureau électoral désigne son ou sa secrétaire.
 4
 Les décisions du bureau électoral sont prises à la majorité des voix exprimées; les abstentions ne comptent pas. En cas d'égalité, le président ou la présidente tranche.
+
 2
 
 115.11
@@ -119,14 +123,16 @@ d) les dispositions prises pour la conservation des urnes pendant les interrupti
 e) le genre d'urnes utilisées (dimensions, matériaux, fermetures);
 f)
 les opérations et décisions prises, par ordre chronologique.
-1.3 Scrutin et opérations après le scrutin
+1.3
+
+Scrutin et opérations après le scrutin
+
 Art. 7
 
 Répartition des tâches et surveillance des scrutins (art. 10 et 11
 LEDP)
 1
-La Direction des institutions, de l'agriculture et des forêts, par le Service des
-affaires institutionnelles, des naturalisations et de l'état civil, accomplit les
+La Direction des institutions, de l'agriculture et des forêts accomplit les
 tâches en lien avec la législation sur l'exercice des droits politiques.
 2
 La Chancellerie d'Etat accomplit les tâches relatives au déroulement des
@@ -393,7 +399,10 @@ Les mesures ordonnées par le Conseil d'Etat, notamment en cas de recours,
 sont réservées.
 6
 Pour le surplus, les dispositions de la législation sur l'archivage sont applicables.
-2 Elections
+2
+
+Elections
+
 Art. 20
 
 Usage exclusif de la dénomination d'une liste (art. 36 al. 1 et 3
@@ -682,6 +691,7 @@ Elément touché
 26.06.2018
 26.06.2018
 04.06.2019
+05.11.2024
 
 Acte
 Art. 7
@@ -719,6 +729,7 @@ Art. 28
 Art. 19 al. 3
 Art. 19 al. 4
 Art. 19 al. 6
+Art. 7 al. 1
 
 Type de
 modification
@@ -754,6 +765,7 @@ introduit
 introduit
 modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -797,6 +809,7 @@ vigueur
 01.07.2018
 01.07.2018
 01.07.2019
+01.12.2024
 
 Source (ROF depuis 2002)
 
@@ -805,7 +818,6 @@ vigueur
 01.08.2001
 01.01.2006
 01.10.2016
-01.01.2006
 01.01.2006
 
 Source (ROF depuis 2002)
@@ -846,6 +858,7 @@ BL/AGS 2001 f 330 / d 333
 2018_048
 2018_048
 2019_043
+2024_087
 
 Tableau des modifications – Par article
 Elément touché
@@ -853,7 +866,6 @@ Acte
 Art. 1
 Art. 1
 Art. 2
-Art. 2a
 
 Type de
 modification
@@ -861,13 +873,11 @@ acte de base
 modifié
 modifié
 modifié
-introduit
 
 Adoption
 10.07.2001
 14.11.2005
 19.09.2016
-14.11.2005
 14.11.2005
 
 14
@@ -876,12 +886,12 @@ BL/AGS 2001 f 330 / d 333
 2005_114
 2016_120
 2005_114
-2005_114
 
 115.11
 
 Droits politiques – R
 Elément touché
+Art. 2a
 Art. 2a
 Art. 2b
 Art. 2b
@@ -889,6 +899,7 @@ Art. 3
 Art. 5
 Art. 7
 Art. 7
+Art. 7 al. 1
 Art. 8
 Art. 9
 Art. 9
@@ -916,9 +927,11 @@ Art. 28
 
 Type de
 modification
+introduit
 modifié
 introduit
 abrogé
+modifié
 modifié
 modifié
 modifié
@@ -949,6 +962,7 @@ introduit
 modifié
 
 Adoption
+14.11.2005
 19.09.2016
 14.11.2005
 19.09.2016
@@ -956,6 +970,7 @@ Adoption
 19.09.2016
 03.12.2002
 19.09.2016
+05.11.2024
 19.09.2016
 14.11.2005
 19.09.2016
@@ -985,6 +1000,7 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2006
 01.10.2016
 01.01.2006
 01.10.2016
@@ -992,6 +1008,7 @@ vigueur
 01.10.2016
 01.01.2003
 01.10.2016
+01.12.2024
 01.10.2016
 01.01.2006
 01.10.2016
@@ -1018,6 +1035,7 @@ vigueur
 01.10.2016
 
 Source (ROF depuis 2002)
+2005_114
 2016_120
 2005_114
 2016_120
@@ -1025,6 +1043,7 @@ Source (ROF depuis 2002)
 2016_120
 2002_132
 2016_120
+2024_087
 2016_120
 2005_114
 2016_120
