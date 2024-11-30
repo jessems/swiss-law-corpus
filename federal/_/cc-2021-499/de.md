@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/499"
 title: "Verordnung des VBS vom 12. August 2021 über die Studiengänge an der Eidgenössischen Hochschule für Sport Magglingen (EHSM-Verordnung, EHSM-V)"
 short: "EHSM-V"
 lang: "de"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/499/20211001/de/xml/fedlex-data-admin-ch-eli-cc-2021-499-20211001-de-xml-7.xml"
+version: "2024-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/499/20241201/de/xml/fedlex-data-admin-ch-eli-cc-2021-499-20241201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des VBS<br>über die Studiengänge an der <br>Eidgenössischen Hochsc
 
 (EHSM-Verordnung, EHSM-V)
 
-vom 12. August 2021 (Stand am 1. Oktober 2021)
+vom 12. August 2021 (Stand am 1. Dezember 2024)
 
 Das Eidgenössische Departement für Verteidigung, <br>Bevölkerungsschutz und Sport (VBS),
 
@@ -55,13 +55,15 @@ Die Weiterbildungsstudiengänge ermöglichen nach Abschluss eines Hochschulstudi
 
 <sup>1</sup> Die Studiengänge gliedern sich in thematisch zusammenhängende und zeitlich abgeschlossene Studieneinheiten (Module). Ein Modul besteht aus einer oder mehreren Lehrveranstaltungen (Kurse).
 
-<sup>2</sup>
+<sup>2</sup> Der Bachelorstudiengang besteht aus einem Grundstudium und einem Fachstudium.[^2]
 
-Es werden folgende Kursarten unterschieden:
+<sup>3</sup>
 
-- a. Kurse, die für den Abschluss eines Moduls belegt werden müssen (Pflichtkurse);
-- b. Kurse, die aus einer Gruppe von Kursen ausgewählt und für den Abschluss eines Moduls belegt werden müssen (Wahlpflichtkurse);
-- c. Kurse, die aus einer Gruppe von Kursen frei gewählt werden können (Wahlkurse).
+Es werden folgende Modularten unterschieden:
+
+- a. Module, die belegt und für den Abschluss des Studiums bestanden werden müssen (Pflichtmodule);
+- b. Module, die aus einer bestimmten Anzahl von Modulen ausgewählt und im vorgegebenen Umfang belegt und für den Abschluss des Studiums bestanden werden müssen (Wahlpflichtmodule);
+- c. Module, die aus einer bestimmten Anzahl von Modulen belegt werden können und für den Erwerb von zusätzlichen ECTS-Punkten bestanden werden müssen (Wahlmodule).[^3]
 
 ###### Art. 4 Studienleistungen
 
@@ -69,7 +71,7 @@ Es werden folgende Kursarten unterschieden:
 
 <sup>2</sup> Der Bachelorstudiengang umfasst 180 ECTS-Punkte.
 
-<sup>3</sup> Der Masterstudiengang umfasst 120 ECTS-Punkte.
+<sup>3</sup> Der Masterstudiengang umfasst 90 ECTS-Punkte.[^4]
 
 <sup>4</sup>
 
@@ -84,30 +86,31 @@ Die Weiterbildungsstudiengänge umfassen:
 Das Bundesamt für Sport erlässt für jeden Studiengang ein Modulhandbuch. Dieses gibt Auskunft über:
 
 - a. die Studieninhalte mit allfälliger Vertiefungsrichtung;
-- b. die Kursart;
+- b.[^5] die Modulart und beim Bachelorstudiengang über die Zugehörigkeit zum Grund- oder Fachstudium;
 - c. die Lernziele;
-- d. die Inhalte der Kurse und die Zusammenfassung von Kursen zu einem Modul;
-- e. das erwartete Vorwissen zur Absolvierung der einzelnen Kurse;
+- d.[^6] die Inhalte der Module und die dem Modul zugeordneten Kurse;
+- e.[^7] das erwartete Vorwissen zur Absolvierung der einzelnen Module;
 - f. die Lehr- und Lernmethoden;
-- g. den Zeitpunkt der Durchführung der Kurse und der Kompetenznachweise;
+- g.[^8] den Zeitpunkt der Durchführung der Module und der Kompetenznachweise;
 - h. die Formen und Modalitäten der Kompetenznachweise sowie die Teilkompetenznachweise und deren Gewichtung untereinander;
-- i. die Zusammenfassung von einzelnen Kursen zu einem einzigen Kompetenznachweis;
-- j. die jedem Kurs und jedem Modul zugeordneten ECTS-Punkte;
-- k. die Präsenzregel für Kurse, die in Form von Blockwochen, Seminaren oder praktischen Kursen stattfinden, oder für Gastvorträge, die im Rahmen eines Kurses gehalten werden;
-- l. die Anzahl ECTS-Punkte, die in Wahlpflichtkursen erworben werden müssen;
-- m. zusätzliche Kosten, die den Studierenden in einzelnen Kursen erwachsen für Unterkunft, Transport und Verpflegung sowie spezifisches Material, sowie Angaben darüber, ob die Nichtteilnahme oder die nachträgliche Abmeldung kostenpflichtig ist;
-- n. bei Wahlpflichtkursen und Wahlkursen: die Mindestanzahl Personen, die für die Durchführung erforderlich ist, sowie gegebenenfalls die Höchstteilnehmerzahl;
-- o. die Mindestanzahl Personen, die zur Durchführung einer Vertiefung erforderlich ist.
+- i.[^9] …
+- j.[^10] die jedem Modul zugeordneten ECTS-Punkte;
+- k.[^11] allfällige Präsenzpflichten;
+- l.[^12] die Anzahl ECTS-Punkte, die in Wahlpflichtmodulen erworben werden müssen;
+- m.[^13] zusätzliche Kosten, die den Studierenden in einzelnen Modulen und Kursen erwachsen für Unterkunft, Transport und Verpflegung sowie spezifisches Material, sowie Angaben darüber, ob die Nichtteilnahme oder die nachträgliche Abmeldung kostenpflichtig ist;
+- n.[^14] bei Kursen in Wahlpflichtmodulen und Wahlmodulen: die Anzahl der Teilnehmenden, die für die Durchführung mindestens erforderlich ist, sowie gegebenenfalls die Anzahl der Teilnehmenden, die für die Durchführung höchstens zulässig ist;
+- o. die Mindestanzahl Personen, die zur Durchführung einer Vertiefung erforderlich ist;
+- p.[^15] die Unterrichtssprachen und die Sprachen, in denen die Kompetenznachweise absolviert werden können.
 
 ###### Art. 6 Unterrichtssprachen
 
-<sup>1</sup> Die Unterrichtssprache ist Deutsch oder Französisch.
+<sup>1</sup> Die Unterrichtssprache ist Deutsch, Französisch oder Italienisch.[^16]
 
 <sup>2</sup> Weiterbildungsstudiengänge, einzelne Kurse oder Teile der Bachelor- und Masterstudiengänge können in englischer Sprache gehalten werden.
 
-###### Art. 7 Anmeldung
+###### Art. 7[^17] Anmeldung
 
-Die Teilnahme an Zulassungsverfahren, Kursen, und Kompetenznachweisen setzt eine vollständige, frist- und formgerechte Anmeldung voraus.
+Die Teilnahme an Zulassungsverfahren, Modulen, Kursen in Wahlpflichtmodulen und Wahlmodulen sowie Kompetenznachweisen setzt eine vollständige, frist- und formgerechte Anmeldung voraus.
 
 ###### Art. 8 Fristen und Termine
 
@@ -118,6 +121,12 @@ Der akademische Kalender der EHSM legt die Fristen und Termine der Studiengänge
 <sup>1</sup> Wer an der EHSM im Rahmen eines Studienganges einen Abschluss erwerben will, muss sich als Studierende oder Studierender immatrikulieren.
 
 <sup>2</sup> Wer an der EHSM einen Kurs besuchen will, ohne einen Abschluss zu erwerben, muss sich als Hörerin oder Hörer registrieren.
+
+###### Art. 9a[^18] Anrechenbare Studienleistungen
+
+<sup>1</sup> Die Rektorin oder der Rektor entscheidet auf Gesuch hin über die Anrechnung von Studienleistungen, die vor dem Studienbeginn erbracht worden sind.
+
+<sup>2</sup> Studierende können im Rahmen ihres Studiums Kurse oder Module unter vorgängiger Zustimmung der Rektorin oder des Rektors an einer anderen Hochschule absolvieren. Diese oder dieser entscheidet über die Anrechenbarkeit der dort zu erbringenden Studienleistungen.
 
 ###### Art. 10 Diplom und Diploma Supplement
 
@@ -157,33 +166,33 @@ Zum Bachelorstudiengang wird unter Vorbehalt von Absatz 3 und Artikel 14 zugelas
 
 <sup>3</sup> Nicht zum Bachelorstudiengang zugelassen wird, wer bereits an einer Hochschule zu einem Bachelorstudiengang in den Bereichen Sport- und Bewegungswissenschaften, Sportunterricht oder Sportmanagement zugelassen worden ist und dieses Studium nicht erfolgreich abgeschlossen hat.
 
-<sup>4</sup> Spitzensportlerinnen und -sportler, die im Besitz einer Swiss Olympic Card Gold, Silber, Bronze oder Elite des Dachverbands des Schweizer Sports sind oder die bis höchstens ein Jahr vor der Anmeldung zur Eignungsabklärung im Besitz einer solchen waren, werden ohne Eignungsabklärung zum Bachelorstudiengang zugelassen, sofern sie die übrigen Zulassungsvoraussetzungen erfüllen.
+<sup>4</sup> Spitzensportlerinnen und -sportler, die im Besitz einer Swiss Olympic Card Gold, Silber, Bronze oder Elite des Dachverbands des Schweizer Sports sind oder die bis höchstens ein Jahr vor der Anmeldung zur Eignungsabklärung im Besitz einer solchen waren, werden zum Bachelorstudiengang zugelassen, sofern sie die Prüfung der persönlichen Eignung für das Berufsfeld bestanden haben und die Nachweise gemäss Absätze 1 und 2 fristgerecht erbracht haben.[^19]
 
 ###### Art. 12 Inhalt der Eignungsabklärung und Prüfungssprache
 
-<sup>1</sup> Die Eignungsabklärung umfasst einen sportpraktischen Teil. Dieser prüft die motorischen Fähigkeiten und Fertigkeiten.
+<sup>1</sup> Die Eignungsabklärung besteht aus zwei Prüfungsteilen. Im ersten Teil müssen die motorischen Fähigkeiten und Fertigkeiten geprüft werden. Im zweiten Teil muss die persönliche Eignung für das Berufsfeld geprüft werden.[^20]
 
-<sup>2</sup> Sie kann um einen kognitiven Teil erweitert werden. Dieser prüft die Fähigkeit zum analytischen Denken.
+<sup>2</sup> Die Prüfung der motorischen Fähigkeiten und Fertigkeiten kann aus einem oder mehreren Prüfungsbereichen bestehen.[^21]
 
-<sup>3</sup> Die Prüfungsteile können aus einem oder mehreren Prüfungsbereichen bestehen.
+<sup>3</sup> …[^22]
 
 <sup>4</sup> Die EHSM gibt den Inhalt der Eignungsabklärung rechtzeitig bekannt.
 
 <sup>5</sup> Die Prüfungssprache ist Deutsch oder Französisch.
 
-###### Art. 13 Bewertung und Bestehen der Eignungsabklärung
+###### Art. 13[^23] Bewertung und Bestehen der Eignungsabklärung
 
-<sup>1</sup> Die Prüfungsbereiche werden mit Noten von 1–6 bewertet und können verschieden gewichtet werden, wobei 6 die beste Note ist.
+<sup>1</sup> Die einzelnen Prüfungsbereiche der Prüfung der motorischen Fähigkeiten und Fertigkeiten werden mit Noten von 1–6 bewertet und können verschieden gewichtet werden, wobei 6 die beste Note ist.
 
-<sup>2</sup> Im sportpraktischen Prüfungsteil gelten geschlechterspezifische Bewertungsskalen, sofern biologische Unterschiede die Leistungsfähigkeit beeinflussen.
+<sup>2</sup> Die Prüfung der persönlichen Eignung für das Berufsfeld wird mit «bestanden» oder «nicht bestanden» bewertet.
 
-<sup>3</sup> Die Eignungsabklärung ist bestanden, wenn die Durchschnittsnote aller Prüfungsbereiche mindestens 4.00 beträgt. Die Note wird auf zwei Stellen nach dem Komma gerundet.
+<sup>3</sup> Die Eignungsabklärung ist bestanden, wenn die Durchschnittsnote aller Prüfungsbereiche der Prüfung der motorischen Fähigkeiten und Fertigkeiten mindestens 4,00 beträgt und die Prüfung der persönlichen Eignung für das Berufsfeld bestanden ist. Die Durchschnittsnote wird auf zwei Stellen nach dem Komma gerundet.
 
 ###### Art. 14 Begrenzte Anzahl Studienplätze
 
 <sup>1</sup> Bestehen mehr Kandidatinnen und Kandidaten die Eignungsabklärung, als Studienplätze zur Verfügung stehen, so vergibt die EHSM die Studienplätze in der Reihenfolge der Resultate der Eignungsabklärungen. Bei gleichlautenden Resultaten entscheidet das Los.
 
-<sup>2</sup> Kandidatinnen und Kandidaten nach Artikel 11 Absatz 4 haben Vorrang gegenüber Personen, die die Eignungsabklärung absolviert haben.
+<sup>2</sup> Kandidatinnen und Kandidaten nach Artikel 11 Absatz 4 haben Vorrang.[^24]
 
 ###### Art. 15 Gültigkeit der Eignungsabklärung
 
@@ -210,7 +219,7 @@ Eignen sich mehr Bewerberinnen und Bewerber, als Studienplätze zur Verfügung s
 
 <sup>4</sup> Nicht zum Masterstudiengang zugelassen wird, wer bereits an einer Hochschule zu einem Masterstudiengang in den Bereichen Sport- und Bewegungswissenschaften, Sportunterricht oder Sportmanagement zugelassen worden ist und dieses Studium nicht erfolgreich abgeschlossen hat.
 
-## 2. Abschnitt: Studiendauer, Studienunterbruch, anrechenbare Studienleistungen und Studienabschluss
+## 2. Abschnitt: Studiendauer, Studienunterbruch und Studienabschluss[^25]
 
 ###### Art. 18 Studiendauer
 
@@ -220,10 +229,15 @@ Eignen sich mehr Bewerberinnen und Bewerber, als Studienplätze zur Verfügung s
 
 Die Kompetenznachweise, die für den Abschluss erforderlich sind, müssen erbracht werden:
 
-- a. im Bachelorstudiengang: innerhalb von höchstens zwölf Semestern;
+- a.[^26] im Bachelorstudiengang: das Grundstudium innerhalb von höchstens sechs Semestern und das gesamte Studium innerhalb von höchstens zwölf Semestern;
 - b. im Masterstudiengang: innerhalb von höchstens acht Semestern.
 
-<sup>3</sup> Die Rektorin oder der Rektor kann die Studiendauer auf Gesuch hin um höchstens acht Semester verlängern.
+<sup>3</sup>
+
+Die Rektorin oder der Rektor kann die Studiendauer auf Gesuch hin verlängern:
+
+- a. im Bachelorstudiengang im Grundstudium um höchstens vier Semester und das gesamte Studium um höchstens acht Semester;
+- b. im Masterstudiengang um höchstens vier Semester.[^27]
 
 <sup>4</sup> Wer die zulässige Studiendauer überschreitet, wird vom Studiengang ausgeschlossen.
 
@@ -239,25 +253,24 @@ Die Kompetenznachweise, die für den Abschluss erforderlich sind, müssen erbrac
 
 <sup>5</sup> Während einer Verlängerung der Studiendauer nach Artikel 18 Absatz 3 wird kein Unterbruch bewilligt.
 
-###### Art. 20 Anrechenbare Studienleistungen
-
-<sup>1</sup> Die Rektorin oder der Rektor entscheidet über die Anrechnung von Studienleistungen, die vorgängig an anderen Hochschulen erbracht worden sind.
-
-<sup>2</sup> Studierende, welche im Rahmen ihres Studiums Kurse oder Module an einer anderen Hochschule absolvieren wollen, holen vorgängig die Zustimmung der Rektorin oder des Rektors ein. Diese oder dieser entscheidet über die Anrechenbarkeit der dort zu erbringenden Studienleistungen.
+###### Art. 20[^28]
 
 ###### Art. 21 Abschlussnote
 
 Die Abschlussnote eines Studiengangs errechnet sich aus dem nach ECTS-Punkten gewichteten Durchschnitt der Modulnoten.
 
-###### Art. 22 Bestehen des Studiengangs
+###### Art. 22[^29] Bestehen des Studiengangs
 
-Den Studiengang hat bestanden, wer alle Module bestanden hat.
+Den Studiengang hat bestanden, wer:
 
-## 3. Kapitel: Bewertung der Kurse und Module
+- a. alle Pflichtmodule bestanden hat; und
+- b. so viele Wahlpflichtmodule bestanden hat, wie zum Erwerb der notwendigen ECTS-Punkte erforderlich sind.
+
+## 3. Kapitel: Bewertung der Module[^30]
 
 ###### Art. 23 Kompetenznachweise
 
-<sup>1</sup> Der Abschluss jedes Kurses erfolgt mit einem Kompetenznachweis.
+<sup>1</sup> Der Abschluss jedes Moduls erfolgt mit einem Kompetenznachweis.[^31]
 
 <sup>2</sup>
 
@@ -268,17 +281,17 @@ Kompetenznachweise sind:
 
 <sup>3</sup> Kompetenznachweise können in elektronischer Form durchgeführt werden.
 
-<sup>4</sup> Mehrere Kurse desselben Moduls können zu einem gemeinsamen Kompetenznachweis zusammengefasst werden.
+<sup>4</sup> …[^32]
 
 <sup>5</sup> Ein Kompetenznachweis kann aus mehreren Teilkompetenznachweisen bestehen.
 
-<sup>6</sup> Voraussetzung für die Zulassung zum Kompetenznachweis im entsprechenden Kurs ist die Einhaltung der im Modulhandbuch festgelegten Präsenzregel. Die Rektorin oder der Rektor kann Studierende auf Gesuch hin zum Kompetenznachweis zulassen, wenn entschuldbare Gründe für die Nichteinhaltung der Präsenzzeiten vorliegen.
+<sup>6</sup> Voraussetzung für die Zulassung zum Kompetenznachweis im entsprechenden Modul ist die Einhaltung der Präsenzpflichten. Die Rektorin oder der Rektor kann Studierende auf Gesuch hin zum Kompetenznachweis zulassen, wenn entschuldbare Gründe für die Nichteinhaltung der Präsenzpflichten vorliegen.[^33]
 
 <sup>7</sup> Den Studierenden ist rechtzeitig bekannt zu geben, welche Leistungen im Rahmen eines Kompetenznachweises zu erbringen sind.
 
 ###### Art. 24 Modalitäten der Kompetenznachweise
 
-<sup>1</sup> Die Modalitäten eines bestimmten Kompetenznachweises, insbesondere Form, Modus, Dauer, Prüfungsgegenstand, Sprache und zulässige Hilfsmittel, werden für alle Studierenden einheitlich festgelegt.
+<sup>1</sup> Die Modalitäten eines bestimmten Kompetenznachweises, insbesondere Form, Modus, Dauer, Prüfungsgegenstand, Sprache und zulässige Hilfsmittel, werden für alle Studierenden je Prüfungssession einheitlich festgelegt.[^34]
 
 <sup>2</sup>
 
@@ -317,15 +330,13 @@ Kompetenznachweise sind in einer der Unterrichtssprachen zu erbringen.
 
 <sup>2</sup> Die Prüfenden halten den Vorfall schriftlich fest und melden ihn der Rektorin oder dem Rektor zur allfälligen Einleitung eines Disziplinarverfahrens gegen die fehlbare Person.
 
-###### Art. 29 Modulnoten
+###### Art. 29[^35] Modulnoten
 
-<sup>1</sup> Besteht ein Modul aus mehreren Kursen, so errechnet sich die Modulnote aus dem nach ECTS-Punkten gewichteten Durchschnitt sämtlicher Kursnoten des betreffenden Moduls. Für die Berechnung wird auf ein Viertel genau gerundet.
-
-<sup>2</sup> Werden in einem Modul von einer oder einem Studierenden mehr Kurse belegt, als für die Erreichung der dem Modul zugeordneten ECTS-Punkte erforderlich sind, so werden die Kurse mit den besten Ergebnissen berücksichtigt. Obligatorische Kurse werden immer berücksichtigt.
+Die Modulnote berechnet sich aus dem Durchschnitt sämtlicher Noten des betreffenden Moduls, unter Berücksichtigung der Gewichtung der einzelnen Teilkompetenznachweise. Für die Berechnung wird auf ein Viertel genau gerundet.
 
 ###### Art. 30 Bestehen eines Moduls
 
-<sup>1</sup> Ein Modul gilt als bestanden, wenn die errechnete Modulnote mindestens 4.00 beträgt.
+<sup>1</sup> Ein Modul gilt als bestanden, wenn der Kompetenznachweis erfolgreich erbracht wird. Dies ist der Fall bei benoteten Kompetenznachweisen, wenn die errechnete Modulnote mindestens 4,00 beträgt, und bei unbenoteten Kompetenznachweisen, wenn sie mit dem Prädikat «erfüllt» bewertet wird.[^36]
 
 <sup>2</sup> Für ein bestandenes Modul wird die volle Anzahl der dem Modul zugeordneten ECTS-Punkte vergeben. Für ein nicht bestandenes Modul werden keine ECTS-Punkte vergeben.
 
@@ -343,7 +354,7 @@ Die Prüfenden sind für die Dokumentation der erfolgten Kompetenznachweise sowi
 
 <sup>1</sup> Kompetenznachweise, die mit einer Note unter 4 benotet werden, und als «nicht erfüllt» beurteilte Kompetenznachweise können einmal wiederholt werden.
 
-<sup>2</sup> Die Wiederholung muss innerhalb der vorgegebenen Gesamtstudiendauer erfolgen.
+<sup>2</sup> Die Wiederholung muss innerhalb der zulässigen Studiendauer erfolgen.[^37]
 
 <sup>3</sup> Wurde der Kompetenznachweis wiederholt, so wird nur die bessere Note berücksichtigt.
 
@@ -373,9 +384,9 @@ Schliesst eine Studierende oder ein Studierender den Studiengang nicht ordentlic
 
 ###### Art. 36
 
-<sup>1</sup> Für die Studiengänge und Kurse an der EHSM werden Gebühren nach dem Anhang erhoben.
+<sup>1</sup> Für die Studiengänge und Module an der EHSM werden Gebühren nach dem Anhang erhoben.[^38]
 
-<sup>2</sup> Wird eine Gebühr nicht oder nach erfolgter Mahnung verspätet bezahlt, so führt dies zum Ausschluss vom Studiengang oder von den betroffenen Kursen im betreffenden Semester.
+<sup>2</sup> Wird eine Gebühr nicht oder nach erfolgter Mahnung verspätet bezahlt, so führt dies zum Ausschluss vom Studiengang oder von den betroffenen Modulen im betreffenden Semester.[^39]
 
 <sup>3</sup> Das zum Ausschluss führende Semester wird an die Gesamtstudiendauer angerechnet.
 
@@ -383,11 +394,21 @@ Schliesst eine Studierende oder ein Studierender den Studiengang nicht ordentlic
 
 ###### Art. 37 Aufhebung bisherigen Rechts
 
-Die EHSM-Verordnung vom 3. August 2012[^2] wird aufgehoben.
+Die EHSM-Verordnung vom 3. August 2012[^40] wird aufgehoben.
 
 ###### Art. 38 Übergangsbestimmung
 
 Personen, die das Diplom Sportlehrerin ESSM oder Sportlehrer ESSM vor dem Jahre 1999 erworben haben, können den bisherigen Fachhochschultitel «Sportlehrerin FH» oder «Sportlehrer FH» beantragen, sofern sie den Besuch eines Nachdiplomkurses auf Hochschulstufe oder über eine mindestens fünfjährige Berufspraxis im Bereich Sport nachweisen können. Sie sind berechtigt, den Titel «Bachelor of Science Eidgenössische Hochschule für Sport Magglingen in Sport» oder «Bachelor of Science Eidgenössische Hochschule für Sport Magglingen in Sports» zu führen.
+
+###### Art. 38a[^41] Übergangsbestimmung zur Änderung vom 7. Oktober 2024
+
+<sup>1</sup> Studierende, die ihr Studium vor dem Inkrafttreten der Änderung vom 7. Oktober 2024 begonnen haben, schliessen es nach bisherigem Recht ab, längstens jedoch bis Ende Frühlingssemester 2027. Die Kurse, die nach bisherigem Recht angeboten wurden, müssen bis Ende Frühlingssemester 2027 angeboten werden. Wiederholungen von Kompetenznachweisen müssen spätestens bis Ende Frühlingssemester 2027 absolviert werden.
+
+<sup>2</sup> Sie können ihr Studium auf schriftlichen Antrag hin nach neuem Recht abschliessen.
+
+<sup>3</sup> Studierende, die ihr Studium vor dem Inkrafttreten der Änderung vom 7. Oktober 2024 begonnen haben und ihr Studium nicht bis Ende Frühlingssemester 2027 abschliessen können, schliessen es nach neuem Recht ab.
+
+<sup>4</sup> Für Kurse, die nach neuem Recht nicht mehr angeboten werden, wird eine Äquivalenz nach der Äquivalenzliste[^42] erstellt.
 
 ###### Art. 39 Inkrafttreten
 
@@ -401,14 +422,54 @@ Anhang
 
 |  | Gebühren in Franken | Einheit |
 |---|---|---|
-| Anmeldung zur Eignungsabklärung <br>für den Bachelorstudiengang | 100 |  |
+| Anmeldung zur Eignungsabklärung für den Bachelorstudiengang | 100 |  |
 | Anmeldung zum Masterstudiengang | 100 |  |
 | Anmeldung zu Weiterbildungsstudiengängen | 100 |  |
-| Semestergebühr (Bachelor- oder <br>Masterstudiengänge) | 900 |  |
+| Semestergebühr <br>(Bachelor- oder Masterstudiengänge) | 900 |  |
 | Anmeldung als Hörerin oder Hörer | 100 | je Lehrveranstaltung |
 | Amtliche Weiterbildungsstudiengänge | 300 | je Kurstag |
 | Sonstige amtliche Weiterbildungsangebote <br>(je nach Umfang und Aufwand) | 50–250 | je Kurstag |
-| Äquivalenzprüfung von Hochschuldiplomen | 30 | je Stunde |
+| Äquivalenzprüfung von externen Studienleistungen und Hochschuldiplomen | 30 | je Stunde |
 
 [^1]: SR 415.01
-[^2]: [AS 2012 4623; 2016 939, 1281; 2017 7379;2018 1007]
+[^2]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^3]: Eingefügt durch Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^4]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^5]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^6]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^7]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^8]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^9]: Aufgehoben durch Ziff. I der V des VBS vom 7. Okt. 2024, mit Wirkung seit 1. Dez. 2024 (AS 2024 610).
+[^10]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^11]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^12]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^13]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^14]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^15]: Eingefügt durch Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^16]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^17]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^18]: Eingefügt durch Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^19]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^20]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^21]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^22]: Aufgehoben durch Ziff. I der V des VBS vom 7. Okt. 2024, mit Wirkung seit 1. Dez. 2024 (AS 2024 610).
+[^23]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^24]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^25]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^26]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^27]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^28]: Aufgehoben durch Ziff. I der V des VBS vom 7. Okt. 2024, mit Wirkung seit 1. Dez. 2024 (AS 2024 610).
+[^29]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^30]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^31]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^32]: Aufgehoben durch Ziff. I der V des VBS vom 7. Okt. 2024, mit Wirkung seit 1. Dez. 2024 (AS 2024 610).
+[^33]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^34]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^35]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^36]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^37]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^38]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^39]: Fassung gemäss Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^40]: [AS 2012 4623; 2016 939, 1281; 2017 7379;2018 1007]
+[^41]: Eingefügt durch Ziff. I der V des VBS vom 7. Okt. 2024, in Kraft seit 1. Dez. 2024 (AS 2024 610).
+[^42]: Die Äquivalenzliste vom 29. Aug. 2024 kann kostenlos abgerufen werden unter: www.ehsm.admin.ch > Über die EHSM > Rechtliche Grundlagen.
