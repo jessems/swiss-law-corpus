@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "701.12"
 title: "Verordnung über die Darstellung von Nutzungsplänen"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188477/de"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/247956/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22503"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ den Nutzungsplänen zu vermerken.
 § 4. 1 Das Ergebnis der Nutzungsplanungen wird im Grund- Darstellungszonenplan dargestellt, sofern diese Verordnung nicht die Darstellung umfang
 in Ergänzungsplänen vorschreibt.
 
-1. 7. 20 - 109
+1. 1. 25 - 127
 
 1
 
@@ -111,7 +111,7 @@ b. überkommunale Informationsinhalte:
 
 C. Ergänzungspläne
 § 10. 1 Der Grundzonenplan kann mit folgenden Plänen ergänzt
-werden:4
+werden:5
 a. Kernzonen und Weiler (EP 1),
 b. Quartiererhaltungszonen (EP 2),
 c. Zentrumszonen (EP 3),
@@ -119,20 +119,22 @@ d. Wald- oder Gewässerabstandslinien (EP 4),
 e. Baulinienpläne (EP 5),
 f. Hochhäuser (EP 6),
 g. Aussichtsschutz (EP 7),
-h. Baumschutz und Begrünung (EP 8),
+h. Bäume und Begrünung (EP 8),
 i. Aussenantennen (EP 9),
 j. Vorgaben zu Wohnnutzungen (EP 10),
 k. Vorgaben zu erneuerbaren Energien (EP 11),
 l. Feinerschliessung und Parkierung (EP 12),
 m. Sonderbauvorschriften (EP 13),
 n. öffentliche Gestaltungspläne (EP 14),
-o. private Gestaltungspläne (EP 15).
+o. private Gestaltungspläne (EP 15),
+p. Stellung und äussere Abmessungen von Bauten (EP 16),
+q. Uferbereiche (EP 17).
 2 Die Gemeinden können Inhalte der Ergänzungspläne, soweit dies
 zweckmässig ist, zusammengefasst darstellen.
 3 Ergänzungspläne können weitere öffentlich-rechtliche Eigentumsbeschränkungen als Informationsinhalte enthalten. Es werden die für
 den Kataster definierten Signaturen verwendet.
 
-1. 7. 20 - 109
+1. 1. 25 - 127
 
 3
 
@@ -150,6 +152,8 @@ Inkrafttreten: 1. August 2016.
 3 LS 700.1.
 4 Fassung gemäss RRB vom 17. April 2019 (OS 75, 294; ABl 2019-05-03). In Kraft
 seit 1. Juni 2020.
+5 Fassung gemäss RRB vom 25. September 2024 (OS 79, 426; ABl 2024-10-11).
+In Kraft seit 1. Dezember 2024.
 2
 
 4
@@ -162,7 +166,7 @@ Anhang
 zur Verordnung über die Darstellung
 von Nutzungsplänen
 
-1. 7. 20 - 109
+1. 1. 25 - 127
 
 5
 
@@ -275,7 +279,7 @@ gemäss Weisung
 Darstellung des Planes
 für das Grundbuchª
 
-1. 7. 20 - 109
+1. 1. 25 - 127
 
 7
 
@@ -345,7 +349,7 @@ Zentrumszonen 7 Vollgeschosse
 
 40/80/0/0
 
-1. 7. 20 - 109
+1. 1. 25 - 127
 
 9
 
@@ -517,7 +521,7 @@ Dienstleistungsgewerbe
 
 60/0/0/0
 
-1. 7. 20 - 109
+1. 1. 25 - 127
 
 11
 
@@ -640,7 +644,7 @@ Versatz = 3 mm
 
 ausgezogen
 
-1. 7. 20 - 109
+1. 1. 25 - 127
 
 13
 
@@ -792,7 +796,7 @@ Versatz = 3 mm
 
 ausgezogen
 
-1. 7. 20 - 109
+1. 1. 25 - 127
 
 15
 
@@ -914,7 +918,7 @@ kantonale und regionale Freihaltezonen
 
 kantonale Landwirtschaftszonen
 
-1. 7. 20 - 109
+1. 1. 25 - 127
 
 0.50
 
@@ -993,7 +997,7 @@ Breite = 0.8 mm
 0/0/0/0
 Breite = 0.4 mm
 
-1. 7. 20 - 109
+1. 1. 25 - 127
 
 19
 
@@ -1145,7 +1149,7 @@ aussenliegend
 Breite = 1.0 mm
 vorlage sind
 
-1. 7. 20 - 109
+1. 1. 25 - 127
 
 21
 
@@ -1253,6 +1257,6 @@ Breite = 2.5 mm
 
 RRB Nr. 2351/1998
 
-1. 7. 20 - 109
+1. 1. 25 - 127
 
 23
