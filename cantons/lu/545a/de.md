@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "545a"
 title: "Studien- und Prüfungsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2024-02-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/545a/versions/4171/show_as_json"
+version: "2024-12-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/545a/versions/4285/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11891"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Studien- und Prüfungsordnung<br>der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern
 
-vom 24.01.2018 (Stand 01.02.2024)
+vom 24.01.2018 (Stand 01.12.2024)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -64,23 +64,23 @@ beschliesst:
 
 <sup>1</sup> Die Fakultätsversammlung erlässt die Wegleitungen zu dieser Studien- und Prüfungsordnung. \*
 
-###### § 6 Studiendelegierte bzw. Studiendelegierter
+###### § 6 Studiendelegierte oder Studiendelegierter \*
 
-<sup>1</sup> Die Fakultätsversammlung bestimmt eine hauptamtliche Professorin bzw. einen hauptamtlichen Professor als Studiendelegierte bzw. als Studiendelegierten und umschreibt die Aufgaben.
+<sup>1</sup> Die Fakultätsversammlung bestimmt eine hauptamtliche Professorin oder einen hauptamtlichen Professor als Studiendelegierte oder als Studiendelegierten und umschreibt die Aufgaben. \*
 
 ###### § 7 Studienausschuss
 
-<sup>1</sup> Die Fakultätsversammlung kann einzelne Aufgaben einem Ausschuss übertragen, der mindestens aus der Dekanin bzw. dem Dekan und dem Studiendelegierten bzw. der Studiendelegierten besteht. Den Gruppierungen gemäss § 5 des Fakultätsreglements[^2] steht jeweils eine Vertretung zu.
+<sup>1</sup> Die Fakultätsversammlung kann einzelne Aufgaben einem Ausschuss übertragen, der mindestens aus der Dekanin oder dem Dekan und der oder dem Studiendelegierten besteht. Den Gruppierungen gemäss § 5 des Organisationsreglements der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern[^2] steht jeweils eine Vertretung zu. \*
 
 ###### § 8 Dekanatsadministration
 
-<sup>1</sup> Die Dekanatsadministration ist für die Umsetzung dieser Studien- und Prüfungsordnung und der Wegleitungen verantwortlich. Die bzw. der Studiendelegierte kann einzelne Aufgaben an die Dekanatsadministration delegieren. \*
+<sup>1</sup> Die Dekanatsadministration ist für die Umsetzung dieser Studien- und Prüfungsordnung und der Wegleitungen verantwortlich. Die oder der Studiendelegierte kann einzelne Aufgaben an die Dekanatsadministration delegieren. \*
 
 # 3 Zulassungs- und Studienvoraussetzungen
 
 ###### § 9 Allgemeines
 
-<sup>1</sup> Für die Zulassung zum Studium gelten die Bedingungen gemäss § 31 des Statuts der Universität Luzern vom 12. Dezember 2001[^3] (Universitätsstatut) und den darauf gestützten Zulassungsrichtlinien der Universität Luzern. \*
+<sup>1</sup> Die Zulassung richtet sich nach § 44 des Statuts der Universität Luzern vom 13. Dezember 2023 (Universitätsstatut[^3]). \*
 
 <sup>2</sup> Zu einem Studiengang wird nicht zugelassen, wer in derselben Studienrichtung an einer anderen Hochschule des In- oder Auslandes wegen ungenügender Leistungen endgültig abgewiesen worden ist. \*
 
@@ -148,7 +148,7 @@ beschliesst:
 
 ###### § 16 Gutachterinnen und Gutachter
 
-<sup>1</sup> Als Gutachterinnen bzw. Gutachter für Bachelor- und Masterarbeiten kommen Professorinnen und Professoren sowie Dozierende der Fakultät mit Promotion in Frage. \*
+<sup>1</sup> Als Gutachterinnen und Gutachter für Bachelor- und Masterarbeiten kommen Professorinnen und Professoren sowie Dozierende der Fakultät mit Promotion in Frage. \*
 
 ###### § 17 Bestehen, Nichtbestehen und Wiederholung
 
@@ -156,7 +156,7 @@ beschliesst:
 
 <sup>2</sup> Als ungenügend beurteilte Bachelor- und Masterarbeiten können höchstens einmal wiederholt werden. \*
 
-<sup>3</sup> Die Betreuerin bzw. der Betreuer beurteilt, ob die ungenügende Arbeit überarbeitet werden kann oder ob eine Arbeit mit einem neuen Thema zu verfassen ist. Ein ungenügender erster Versuch der Arbeit wird im Leistungsnachweis als Fehlversuch aufgeführt, die Credits werden nicht als Fehlversuch-Credits gezählt. Ausgenommen sind Fälle von Plagiat oder Ghostwriting (§ 38 Abs. 1<sup>bis</sup>). Die Abgabe der überarbeiteten bzw. der neuen Arbeit erfolgt auf die nächste reguläre Frist. Eine erneut ungenügende Beurteilung hat das endgültige Nichtbestehen der Bachelor- bzw. der Masterarbeit und den Studienausschluss zur Folge (§ 35 Abs. 2). \*
+<sup>3</sup> Die Betreuerin oder der Betreuer beurteilt, ob die ungenügende Arbeit überarbeitet werden kann oder ob eine Arbeit mit einem neuen Thema zu verfassen ist. Ein ungenügender erster Versuch der Arbeit wird im Leistungsnachweis als Fehlversuch aufgeführt, die Credits werden nicht als Fehlversuch-Credits gezählt. Ausgenommen sind Fälle von Plagiat oder Ghostwriting (§ 38 Abs. 1<sup>bis</sup>). Die Abgabe der überarbeiteten bzw. der neuen Arbeit erfolgt auf die nächste reguläre Frist. Eine erneut ungenügende Beurteilung hat das endgültige Nichtbestehen der Bachelor- bzw. der Masterarbeit und den Studienausschluss zur Folge (§ 35 Abs. 2). \*
 
 ###### § 18 Detailregelungen
 
@@ -223,7 +223,7 @@ beschliesst:
 
 ###### § 25 Anrechnung extern erbrachter Leistungen
 
-<sup>1</sup> Die bzw. der Studiendelegierte entscheidet über die Anrechnung von Studienleistungen anderer Hochschulen oder Fakultäten. Sie oder er überprüft dabei die Studienleistungen auf ihre inhaltliche Gleichwertigkeit mit dem Studium an der Fakultät.
+<sup>1</sup> Die oder der Studiendelegierte entscheidet über die Anrechnung von Studienleistungen anderer Hochschulen oder Fakultäten. Sie oder er überprüft dabei die Studienleistungen auf ihre inhaltliche Gleichwertigkeit mit dem Studium an der Fakultät. \*
 
 <sup>2</sup> Die Anrechnung von Studienleistungen setzt Leistungsnachweise der betreffenden Hochschulen voraus.
 
@@ -279,13 +279,13 @@ beschliesst:
 
 ###### § 32 Verzicht auf Prüfungsantritt und Prüfungsabbruch
 
-<sup>1</sup> Tritt die Kandidatin bzw. der Kandidat die Prüfung ohne triftigen Grund nicht an, so gilt die Prüfung als nicht bestanden und wird mit der Note 1,0 bewertet. Triftige Gründe sind namentlich eigene, durch Arztzeugnis nachgewiesene Krankheit oder schwere Erkrankung oder Todesfall in der Familie. Details sind in einer Wegleitung geregelt. \*
+<sup>1</sup> Tritt die Kandidatin oder der Kandidat die Prüfung ohne triftigen Grund nicht an, so gilt die Prüfung als nicht bestanden und wird mit der Note 1,0 bewertet. Triftige Gründe sind namentlich eigene, durch Arztzeugnis nachgewiesene Krankheit oder schwere Erkrankung oder Todesfall in der Familie. Details sind in einer Wegleitung geregelt. \*
 
 ###### § 33 Nachteilsausgleich allgemein und Verlängerung der Prüfungsdauer
 
 <sup>1</sup> Hinsichtlich des Ausgleichs von Nachteilen aufgrund einer körperlichen, geistigen oder psychischen Behinderung gelten die Richtlinien der Universität für die Gewährung eines Nachteilausgleichs[^4]. Zuständig für die Erteilung ist die oder der Studiendelegierte. \*
 
-<sup>2</sup> Die bzw. der Studiendelegierte kann bei Vorliegen triftiger Gründe, insbesondere wegen einer anderen Maturitätssprache als Deutsch, die Dauer mündlicher und schriftlicher Prüfungen im Einzelfall auf Gesuch hin angemessen verlängern.
+<sup>2</sup> Die oder der Studiendelegierte kann bei Vorliegen triftiger Gründe, insbesondere wegen einer anderen Maturitätssprache als Deutsch, die Dauer mündlicher und schriftlicher Prüfungen im Einzelfall auf Gesuch hin angemessen verlängern. \*
 
 ###### § 34 Prüfungseinsicht
 
@@ -308,7 +308,7 @@ beschliesst:
 - c. die Ruhe im Raum absichtlich zu stören,
 - d. weiterzuschreiben, nachdem durch die Prüfungsaufsicht das Ende der Prüfungszeit erklärt worden ist.
 
-<sup>2</sup> Unkorrektheiten haben das Nichtbestehen der Prüfung und die Vergabe der Note 1 zur Folge. Vorbehalten bleiben Sanktionen der Universität gemäss § 36 des Universitätsstatuts[^5].
+<sup>2</sup> Unkorrektheiten haben das Nichtbestehen der Prüfung und die Vergabe der Note 1 zur Folge. Vorbehalten bleiben Sanktionen der Universität gemäss § 48 des Universitätsstatuts[^5]. \*
 
 ###### § 37 Schriftliche Arbeiten
 
@@ -326,7 +326,7 @@ beschliesst:
 
 <sup>3</sup> Wird die Täuschung erst nach Beendigung des Studiums bekannt, kann der verliehene Grad entzogen werden.
 
-<sup>4</sup> Vorbehalten bleiben Sanktionen gemäss § 32 Absatz 2 und § 36 des Universitätsstatuts[^6]. \*
+<sup>4</sup> Vorbehalten bleiben Sanktionen gemäss § 48 des Universitätsstatuts[^6]. \*
 
 # 9 Studienabschluss
 
@@ -342,7 +342,7 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Im Hauptfachstudiengang setzt sich die Abschlussnote des Bachelorstudiums als nach Credits gewichteter Durchschnitt der Note des Hauptfachs sowie der Note des Nebenfachs zusammen. Die Berechnung der Note des Hauptfachs erfolgt analog zur Berechnung der Abschlussnote im Monostudiengang (Abs. 1). Die Note des Nebenfachs wird durch die anbietende Fakultät gemäss deren Regelungen berechnet. \*
 
-<sup>2</sup> Sind extern erbrachte Studienleistungen anzurechnen, legt die bzw. der Studiendelegierte die Zusammensetzung der Gesamtnote fest.
+<sup>2</sup> Sind extern erbrachte Studienleistungen anzurechnen, legt die oder der Studiendelegierte die Zusammensetzung der Gesamtnote fest. \*
 
 <sup>3</sup> Während des Masterstudiums absolvierte, benotete Auflagen fliessen in die Berechnung der Gesamtnote des Masterstudiums ein. Studienleistungen aus der Mastervorbereitungsstufe (Zulassung zum Master mit Bedingungen) werden bei der Berechnung der Gesamtnote nicht berücksichtigt. \*
 
@@ -414,8 +414,13 @@ G 2018-011
 | § 3 Abs. 3, a. | 13.12.2023 | 01.02.2024 | geändert | G 2023-107 |
 | § 3 Abs. 3, b. | 13.12.2023 | 01.02.2024 | geändert | G 2023-107 |
 | § 5 Abs. 1 | 13.12.2023 | 01.02.2024 | geändert | G 2023-107 |
+| § 6 | 18.10.2024 | 01.12.2024 | Titel geändert | G 2024-067 |
+| § 6 Abs. 1 | 18.10.2024 | 01.12.2024 | geändert | G 2024-067 |
+| § 7 Abs. 1 | 18.10.2024 | 01.12.2024 | geändert | G 2024-067 |
 | § 8 Abs. 1 | 13.12.2023 | 01.02.2024 | geändert | G 2023-107 |
+| § 8 Abs. 1 | 18.10.2024 | 01.12.2024 | geändert | G 2024-067 |
 | § 9 Abs. 1 | 13.12.2023 | 01.02.2024 | geändert | G 2023-107 |
+| § 9 Abs. 1 | 18.10.2024 | 01.12.2024 | geändert | G 2024-067 |
 | § 9 Abs. 2 | 13.12.2023 | 01.02.2024 | geändert | G 2023-107 |
 | § 10 Abs. 1 | 13.12.2023 | 01.02.2024 | geändert | G 2023-107 |
 | § 11 Abs. 1 | 13.12.2023 | 01.02.2024 | geändert | G 2023-107 |
@@ -437,15 +442,18 @@ G 2018-011
 | § 15 Abs. 2 | 19.12.2018 | 01.01.2019 | aufgehoben | G 2018-106 |
 | § 15 Abs. 3 | 13.12.2023 | 01.02.2024 | eingefügt | G 2023-107 |
 | § 16 Abs. 1 | 13.12.2023 | 01.02.2024 | geändert | G 2023-107 |
+| § 16 Abs. 1 | 18.10.2024 | 01.12.2024 | geändert | G 2024-067 |
 | § 17 Abs. 2 | 20.10.2021 | 01.11.2021 | geändert | G 2021-076 |
 | § 17 Abs. 3 | 20.10.2021 | 01.11.2021 | eingefügt | G 2021-076 |
 | § 17 Abs. 3 | 13.12.2023 | 01.02.2024 | geändert | G 2023-107 |
+| § 17 Abs. 3 | 18.10.2024 | 01.12.2024 | geändert | G 2024-067 |
 | § 18 Abs. 1 | 13.12.2023 | 01.02.2024 | geändert | G 2023-107 |
 | § 20 Abs. 1 | 13.12.2023 | 01.02.2024 | geändert | G 2023-107 |
 | § 21 Abs. 2, c. | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
 | § 21 Abs. 2, c. | 20.10.2021 | 01.11.2021 | geändert | G 2021-076 |
 | § 22 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
 | § 22 Abs. 2 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
+| § 25 Abs. 1 | 18.10.2024 | 01.12.2024 | geändert | G 2024-067 |
 | § 25 Abs. 3<sup>bis</sup> | 13.12.2023 | 01.02.2024 | eingefügt | G 2023-107 |
 | § 25 Abs. 5 | 25.03.2020 | 01.04.2020 | geändert | G 2020-025 |
 | § 25 Abs. 7 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
@@ -454,18 +462,23 @@ G 2018-011
 | § 30 Abs. 2 | 25.03.2020 | 01.04.2020 | geändert | G 2020-025 |
 | § 31 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
 | § 32 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
+| § 32 Abs. 1 | 18.10.2024 | 01.12.2024 | geändert | G 2024-067 |
 | § 33 Abs. 1 | 13.12.2023 | 01.02.2024 | geändert | G 2023-107 |
+| § 33 Abs. 2 | 18.10.2024 | 01.12.2024 | geändert | G 2024-067 |
 | § 35 Abs. 1 | 20.10.2021 | 01.08.2022 | geändert | G 2021-076 |
 | § 35 Abs. 1 | 13.12.2023 | 01.02.2024 | geändert | G 2023-107 |
 | § 35 Abs. 1<sup>bis</sup> | 13.12.2023 | 01.02.2024 | eingefügt | G 2023-107 |
+| § 36 Abs. 2 | 18.10.2024 | 01.12.2024 | geändert | G 2024-067 |
 | § 37 Abs. 2 | 20.10.2021 | 01.11.2021 | geändert | G 2021-076 |
 | § 37 Abs. 2 | 13.12.2023 | 01.02.2024 | geändert | G 2023-107 |
 | § 38 Abs. 1<sup>bis</sup> | 20.10.2021 | 01.11.2021 | eingefügt | G 2021-076 |
 | § 38 Abs. 4 | 13.12.2023 | 01.02.2024 | eingefügt | G 2023-107 |
+| § 38 Abs. 4 | 18.10.2024 | 01.12.2024 | geändert | G 2024-067 |
 | § 39 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
 | § 39 Abs. 1 | 13.12.2023 | 01.02.2024 | geändert | G 2023-107 |
 | § 40 Abs. 1 | 13.12.2023 | 01.02.2024 | geändert | G 2023-107 |
 | § 40 Abs. 1<sup>bis</sup> | 13.12.2023 | 01.02.2024 | eingefügt | G 2023-107 |
+| § 40 Abs. 2 | 18.10.2024 | 01.12.2024 | geändert | G 2024-067 |
 | § 40 Abs. 3 | 20.10.2021 | 01.11.2021 | eingefügt | G 2021-076 |
 | § 43 | 20.10.2021 | 01.11.2021 | Titel geändert | G 2021-076 |
 | § 43 Abs. 3 | 20.10.2021 | 01.11.2021 | aufgehoben | G 2021-076 |
@@ -546,6 +559,19 @@ G 2018-011
 | 13.12.2023 | 01.02.2024 | § 45 Abs. 1 | geändert | G 2023-107 |
 | 13.12.2023 | 01.02.2024 | § 46 Abs. 1 | geändert | G 2023-107 |
 | 13.12.2023 | 01.02.2024 | § 49 | eingefügt | G 2023-107 |
+| 18.10.2024 | 01.12.2024 | § 6 | Titel geändert | G 2024-067 |
+| 18.10.2024 | 01.12.2024 | § 6 Abs. 1 | geändert | G 2024-067 |
+| 18.10.2024 | 01.12.2024 | § 7 Abs. 1 | geändert | G 2024-067 |
+| 18.10.2024 | 01.12.2024 | § 8 Abs. 1 | geändert | G 2024-067 |
+| 18.10.2024 | 01.12.2024 | § 9 Abs. 1 | geändert | G 2024-067 |
+| 18.10.2024 | 01.12.2024 | § 16 Abs. 1 | geändert | G 2024-067 |
+| 18.10.2024 | 01.12.2024 | § 17 Abs. 3 | geändert | G 2024-067 |
+| 18.10.2024 | 01.12.2024 | § 25 Abs. 1 | geändert | G 2024-067 |
+| 18.10.2024 | 01.12.2024 | § 32 Abs. 1 | geändert | G 2024-067 |
+| 18.10.2024 | 01.12.2024 | § 33 Abs. 2 | geändert | G 2024-067 |
+| 18.10.2024 | 01.12.2024 | § 36 Abs. 2 | geändert | G 2024-067 |
+| 18.10.2024 | 01.12.2024 | § 38 Abs. 4 | geändert | G 2024-067 |
+| 18.10.2024 | 01.12.2024 | § 40 Abs. 2 | geändert | G 2024-067 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 545
