@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Verordnung über die Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/239497/de"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/248059/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.72.21
 Verordnung über die Einreihung der Funktionen des
 Staatspersonals
-vom 29.11.2022 (Fassung in Kraft getreten am 01.01.2024)
+vom 29.11.2022 (Fassung in Kraft getreten am 01.12.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Reglement vom 17. Dezember 2002 über das Staatspersonal
@@ -1782,18 +1782,17 @@ Sportlehrer/in Uni
 
 23–25
 
+3 80 020
+
+Praxislehrperson
+
+22–25
+
 3 80 030
 
 Oberassistent/in Uni
 
 25
-
-3 80 040
-
-Lehr– und Forschungsrätin/Lehr- und Forschungsrat
-Uni
-
-28
 
 16
 
@@ -1804,11 +1803,24 @@ Kodierungen Funktionen
 
 Klassen Status
 
+3 80 040
+
+Lehr- und Forschungsrätin/Lehr- und Forschungsrat
+Uni
+
+27–28
+
 3 80 050
 
 Lektor/in
 
 23–27
+
+3 80 060
+
+Fachdidaktiker/in
+
+22–25
 
 3 80 070
 
@@ -1828,22 +1840,33 @@ Institutsdirektor/in Uni
 
 31
 
-3 80 130
+3 80 120
 
-Assoziierte Professorin/Assoziierter Professor
+Ordentliche Professorin/ordentlicher Professor der
+Grundkategorie
 
 31
 
+3 80 130
+
+…
+
+…
+
+…
+
 3 80 140
 
-Ausserordentliche Professorin/Ausserordentlicher
-Professor
+…
 
-35
+…
+
+…
 
 3 80 150
 
-Ordentliche Professorin/Ordentlicher Professor
+Ordentliche Professorin/ordentlicher Professor der
+oberen Kategorie
 
 36
 
@@ -1901,6 +1924,12 @@ Lagerpersonal
 Art. A2-25
 1
 Die Einreihung der Funktionen des Staatspersonals des Bereichs «Handwerk und Betrieb» für den Unterbereich «Lagerpersonal»:
+
+17
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
 Kodierungen
 
 Funktionen
@@ -1925,17 +1954,11 @@ Magaziner/in
 
 …
 
-17
+4 20
 
 Status
 
 …
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – V
-
-4 20
 
 Hauswirtschaftspersonal
 
@@ -2054,6 +2077,19 @@ Chauffeur/in–Strassenwärter/in
 
 a
 
+18
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
+Kodierungen
+
+Funktionen
+
+Klassen
+
+Status
+
 4 30 070
 
 Chauffeur/in-Maschinist/in
@@ -2069,12 +2105,6 @@ a
 …
 
 …
-
-18
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – V
 
 4 40
 
@@ -2203,6 +2233,19 @@ Köchin Sous–Cheffe/Koch Sous-Chef
 
 a
 
+19
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
+Kodierungen
+
+Funktionen
+
+Klassen
+
+Status
+
 4 50 070
 
 Küchenchef/in
@@ -2210,12 +2253,6 @@ Küchenchef/in
 14–16
 
 a
-
-19
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – V
 
 5 00
 
@@ -3852,10 +3889,41 @@ aufgehoben
 Staatspersonal, Einreihung der Funktionen – V
 Beschluss
 12.12.2023
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+10.12.2024
 
 Berührtes Element
 Art. A2-40 Abs. 1,
 Tabelle, "5 60 510"
+Art. A2-23 Abs. 1,
+Tabelle, "3 80 020"
+Art. A2-23 Abs. 1,
+Tabelle, "3 80 040" /
+"Funktionen"
+Art. A2-23 Abs. 1,
+Tabelle, "3 80 040" /
+"Klassen"
+Art. A2-23 Abs. 1,
+Tabelle, "3 80 060"
+Art. A2-23 Abs. 1,
+Tabelle, "3 80 120"
+Art. A2-23 Abs. 1,
+Tabelle, "3 80 130"
+Art. A2-23 Abs. 1,
+Tabelle, "3 80 140"
+Art. A2-23 Abs. 1,
+Tabelle, "3 80 150" /
+"Funktionen"
+Art. A2-23 Abs. 1,
+Tabelle, "3 80 020" /
+"Klassen"
 
 Änderungstyp
 aufgehoben
@@ -3863,6 +3931,60 @@ aufgehoben
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2024
 2023_118
+
+eingefügt
+
+01.12.2024
+
+2024_090
+
+geändert
+
+01.12.2024
+
+2024_090
+
+geändert
+
+01.12.2024
+
+2024_090
+
+eingefügt
+
+01.12.2024
+
+2024_090
+
+eingefügt
+
+01.12.2024
+
+2024_090
+
+aufgehoben
+
+01.12.2024
+
+2024_090
+
+aufgehoben
+
+01.12.2024
+
+2024_090
+
+geändert
+
+01.12.2024
+
+2024_090
+
+geändert
+
+01.12.2024
+
+2024_105
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -3880,18 +4002,6 @@ Art. A2-1 Abs. 1, Tabelle, "1 10 330"
 Art. A2-1 Abs. 1, Tabelle, "1 10 350"
 Art. A2-1 Abs. 1, Tabelle, "1 10 370"
 Art. A2-1 Abs. 1, Tabelle, "1 10 480"
-Art. A2-1 Abs. 1, Tabelle, "1 10 490"
-Art. A2-1 Abs. 1, Tabelle, "1 10 520"
-Art. A2-1 Abs. 1, Tabelle, "1 10 620"
-Art. A2-1 Abs. 1, Tabelle, "1 10 720"
-Art. A2-1 Abs. 1, Tabelle, "1 10 725"
-Art. A2-1 Abs. 1, Tabelle, "1 10 790" /
-"Klassen"
-Art. A2-2 Abs. 1, Tabelle, "1 20 050"
-Art. A2-3 Abs. 1, Tabelle, "1 30 130"
-Art. A2-3 Abs. 1, Tabelle, "1 30 150"
-Art. A2-4 Abs. 1, Tabelle, "1 40 170"
-Art. A2-4 Abs. 1, Tabelle, "1 40 190"
 
 Änderungstyp
 Grunderlass
@@ -3987,12 +4097,62 @@ eingefügt
 
 2023_118
 
+30
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
+Berührtes Element
+Art. A2-1 Abs. 1, Tabelle, "1 10 490"
+Art. A2-1 Abs. 1, Tabelle, "1 10 520"
+Art. A2-1 Abs. 1, Tabelle, "1 10 620"
+Art. A2-1 Abs. 1, Tabelle, "1 10 720"
+Art. A2-1 Abs. 1, Tabelle, "1 10 725"
+Art. A2-1 Abs. 1, Tabelle, "1 10 790" /
+"Klassen"
+Art. A2-2 Abs. 1, Tabelle, "1 20 050"
+Art. A2-3 Abs. 1, Tabelle, "1 30 130"
+Art. A2-3 Abs. 1, Tabelle, "1 30 150"
+Art. A2-4 Abs. 1, Tabelle, "1 40 170"
+Art. A2-4 Abs. 1, Tabelle, "1 40 190"
+Art. A2-4 Abs. 1, Tabelle, "1 40 210"
+Art. A2-5 Abs. 1, Tabelle, "1 50 190"
+Art. A2-6 Abs. 1, Tabelle, "1 55 050"
+Art. A2-8 Abs. 1, Tabelle, "2 10 040"
+Art. A2-10 Abs. 1,
+Tabelle, "2 30 460"
+Art. A2-10 Abs. 1,
+Tabelle, "2 30 470" /
+"Funktionen"
+Art. A2-13 Abs. 1,
+Tabelle, "2 50 020"
+Abschnitt 3 30
+Art. A2-16 Abs. 1
+Art. A2-16 Abs. 1,
+Tabelle, "3 30 070" /
+"Funktionen"
+Art. A2-16 Abs. 1,
+Tabelle, "3 30 070" /
+"Klassen"
+Art. A2-16 Abs. 1,
+Tabelle, "3 30 110" /
+"Funktionen"
+Art. A2-21 Abs. 1,
+Tabelle, "3 60 090"
+Art. A2-23 Abs. 1,
+Tabelle, "3 80 020"
+Art. A2-23 Abs. 1,
+Tabelle, "3 80 020" /
+"Klassen"
+
+Änderungstyp
 aufgehoben
 
+Beschluss
 12.12.2023
 
+Inkrafttreten Quelle (ASF seit 2002)
 01.01.2024
-
 2023_118
 
 eingefügt
@@ -4075,73 +4235,12 @@ aufgehoben
 
 2023_118
 
-30
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – V
-Berührtes Element
-Art. A2-4 Abs. 1, Tabelle, "1 40 210"
-Art. A2-5 Abs. 1, Tabelle, "1 50 190"
-Art. A2-6 Abs. 1, Tabelle, "1 55 050"
-Art. A2-8 Abs. 1, Tabelle, "2 10 040"
-Art. A2-10 Abs. 1,
-Tabelle, "2 30 460"
-Art. A2-10 Abs. 1,
-Tabelle, "2 30 470" /
-"Funktionen"
-Art. A2-13 Abs. 1,
-Tabelle, "2 50 020"
-Abschnitt 3 30
-Art. A2-16 Abs. 1
-Art. A2-16 Abs. 1,
-Tabelle, "3 30 070" /
-"Funktionen"
-Art. A2-16 Abs. 1,
-Tabelle, "3 30 070" /
-"Klassen"
-Art. A2-16 Abs. 1,
-Tabelle, "3 30 110" /
-"Funktionen"
-Art. A2-21 Abs. 1,
-Tabelle, "3 60 090"
-Art. A2-24 Abs. 1,
-Tabelle, "4 10 070"
-Art. A2-24 Abs. 1,
-Tabelle, "4 10 090"
-Art. A2-25 Abs. 1,
-Tabelle, "4 15 050"
-Art. A2-27 Abs. 1,
-Tabelle, "4 25 070"
-Art. A2-28 Abs. 1,
-Tabelle, "4 30 110"
-Art. A2-32 Abs. 1,
-Tabelle, "5 10 170"
-Art. A2-32 Abs. 1,
-Tabelle, "5 10 250"
-Art. A2-32 Abs. 1,
-Tabelle, "5 10 270"
-Art. A2-32 Abs. 1,
-Tabelle, "5 10 290"
-Art. A2-32 Abs. 1,
-Tabelle, "5 10 330"
-Art. A2-34 Abs. 1,
-Tabelle, "5 20 030"
-Art. A2-35 Abs. 1,
-Tabelle, "5 25 050"
-Art. A2-36 Abs. 1,
-Tabelle, "5 30 030"
-Art. A2-37 Abs. 1,
-Tabelle, "5 35 170"
-
-Änderungstyp
 aufgehoben
 
-Beschluss
 12.12.2023
 
-Inkrafttreten Quelle (ASF seit 2002)
 01.01.2024
+
 2023_118
 
 aufgehoben
@@ -4232,117 +4331,21 @@ aufgehoben
 
 2023_118
 
-aufgehoben
+eingefügt
 
-12.12.2023
+13.11.2024
 
-01.01.2024
+01.12.2024
 
-2023_118
+2024_090
 
-aufgehoben
+geändert
 
-12.12.2023
+10.12.2024
 
-01.01.2024
+01.12.2024
 
-2023_118
-
-aufgehoben
-
-12.12.2023
-
-01.01.2024
-
-2023_118
-
-aufgehoben
-
-12.12.2023
-
-01.01.2024
-
-2023_118
-
-aufgehoben
-
-12.12.2023
-
-01.01.2024
-
-2023_118
-
-aufgehoben
-
-12.12.2023
-
-01.01.2024
-
-2023_118
-
-aufgehoben
-
-12.12.2023
-
-01.01.2024
-
-2023_118
-
-aufgehoben
-
-12.12.2023
-
-01.01.2024
-
-2023_118
-
-aufgehoben
-
-12.12.2023
-
-01.01.2024
-
-2023_118
-
-aufgehoben
-
-12.12.2023
-
-01.01.2024
-
-2023_118
-
-aufgehoben
-
-12.12.2023
-
-01.01.2024
-
-2023_118
-
-aufgehoben
-
-12.12.2023
-
-01.01.2024
-
-2023_118
-
-aufgehoben
-
-12.12.2023
-
-01.01.2024
-
-2023_118
-
-aufgehoben
-
-12.12.2023
-
-01.01.2024
-
-2023_118
+2024_105
 
 31
 
@@ -4350,6 +4353,51 @@ aufgehoben
 
 Staatspersonal, Einreihung der Funktionen – V
 Berührtes Element
+Art. A2-23 Abs. 1,
+Tabelle, "3 80 040" /
+"Funktionen"
+Art. A2-23 Abs. 1,
+Tabelle, "3 80 040" /
+"Klassen"
+Art. A2-23 Abs. 1,
+Tabelle, "3 80 060"
+Art. A2-23 Abs. 1,
+Tabelle, "3 80 120"
+Art. A2-23 Abs. 1,
+Tabelle, "3 80 130"
+Art. A2-23 Abs. 1,
+Tabelle, "3 80 140"
+Art. A2-23 Abs. 1,
+Tabelle, "3 80 150" /
+"Funktionen"
+Art. A2-24 Abs. 1,
+Tabelle, "4 10 070"
+Art. A2-24 Abs. 1,
+Tabelle, "4 10 090"
+Art. A2-25 Abs. 1,
+Tabelle, "4 15 050"
+Art. A2-27 Abs. 1,
+Tabelle, "4 25 070"
+Art. A2-28 Abs. 1,
+Tabelle, "4 30 110"
+Art. A2-32 Abs. 1,
+Tabelle, "5 10 170"
+Art. A2-32 Abs. 1,
+Tabelle, "5 10 250"
+Art. A2-32 Abs. 1,
+Tabelle, "5 10 270"
+Art. A2-32 Abs. 1,
+Tabelle, "5 10 290"
+Art. A2-32 Abs. 1,
+Tabelle, "5 10 330"
+Art. A2-34 Abs. 1,
+Tabelle, "5 20 030"
+Art. A2-35 Abs. 1,
+Tabelle, "5 25 050"
+Art. A2-36 Abs. 1,
+Tabelle, "5 30 030"
+Art. A2-37 Abs. 1,
+Tabelle, "5 35 170"
 Art. A2-38 Abs. 1,
 Tabelle, "5 37 120"
 Art. A2-40 Abs. 1,
@@ -4360,13 +4408,181 @@ Art. A2-40 Abs. 1,
 Tabelle, "5 60 510"
 
 Änderungstyp
-aufgehoben
+geändert
 
 Beschluss
-12.12.2023
+13.11.2024
 
 Inkrafttreten Quelle (ASF seit 2002)
+01.12.2024
+2024_090
+
+geändert
+
+13.11.2024
+
+01.12.2024
+
+2024_090
+
+eingefügt
+
+13.11.2024
+
+01.12.2024
+
+2024_090
+
+eingefügt
+
+13.11.2024
+
+01.12.2024
+
+2024_090
+
+aufgehoben
+
+13.11.2024
+
+01.12.2024
+
+2024_090
+
+aufgehoben
+
+13.11.2024
+
+01.12.2024
+
+2024_090
+
+geändert
+
+13.11.2024
+
+01.12.2024
+
+2024_090
+
+aufgehoben
+
+12.12.2023
+
 01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
 2023_118
 
 aufgehoben

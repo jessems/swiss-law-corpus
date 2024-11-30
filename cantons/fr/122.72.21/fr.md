@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Verordnung über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/239497/fr"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/248059/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.72.21
 Ordonnance relative à la classification des fonctions du
 personnel de l'Etat
-du 29.11.2022 (version entrée en vigueur le 01.01.2024)
+du 29.11.2022 (version entrée en vigueur le 01.12.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu le règlement du 17 décembre 2002 du personnel de l'Etat (RPers);
@@ -1710,6 +1710,12 @@ Maître/sse de sport Uni
 
 23–25
 
+3 80 020
+
+Formateur/trice praticien/ne
+
+22-25
+
 3 80 030
 
 Maître/sse assistant/e Uni
@@ -1720,13 +1726,19 @@ Maître/sse assistant/e Uni
 
 Maître/sse d'enseignement et de recherche Uni
 
-28
+27-28
 
 3 80 050
 
 Lecteur/trice
 
 23–27
+
+3 80 060
+
+Maître/sse de didactique disciplinaire
+
+22-25
 
 3 80 070
 
@@ -1746,21 +1758,31 @@ Directeur/trice d'institut Uni
 
 31
 
-3 80 130
+3 80 120
 
-Professeur/e associé/e
+Professeur/e ordinaire de catégorie de base
 
 31
 
+3 80 130
+
+…
+
+…
+
+…
+
 3 80 140
 
-Professeur/e extraordinaire
+…
 
-35
+…
+
+…
 
 3 80 150
 
-Professeur/e ordinaire
+Professeur/e ordinaire de catégorie supérieure
 
 36
 
@@ -3751,6 +3773,29 @@ Elément touché
 12.12.2023
 
 Art. A2-40 al. 1, Tableau, "5 60 510"
+Art. A2-23 al. 1, Tableau, "3 80 020"
+Art. A2-23 al. 1, Tableau, "3 80 040" /
+"Fonctions"
+Art. A2-23 al. 1, Tableau, "3 80 040" /
+"Classes"
+Art. A2-23 al. 1, Tableau, "3 80 060"
+Art. A2-23 al. 1, Tableau, "3 80 120"
+Art. A2-23 al. 1, Tableau, "3 80 130"
+Art. A2-23 al. 1, Tableau, "3 80 140"
+Art. A2-23 al. 1, Tableau, "3 80 150" /
+"Fonctions"
+Art. A2-23 al. 1, Tableau, "3 80 020" /
+"Classes"
+
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+10.12.2024
 
 Type de
 modification
@@ -3761,6 +3806,60 @@ vigueur
 01.01.2024
 
 Source (ROF depuis 2002)
+
+introduit
+
+01.12.2024
+
+2024_090
+
+modifié
+
+01.12.2024
+
+2024_090
+
+modifié
+
+01.12.2024
+
+2024_090
+
+introduit
+
+01.12.2024
+
+2024_090
+
+introduit
+
+01.12.2024
+
+2024_090
+
+abrogé
+
+01.12.2024
+
+2024_090
+
+abrogé
+
+01.12.2024
+
+2024_090
+
+modifié
+
+01.12.2024
+
+2024_090
+
+modifié
+
+01.12.2024
+
+2024_105
 
 Source (ROF depuis 2002)
 
@@ -3782,17 +3881,6 @@ Art. A2-1 al. 1, Tableau, "1 10 330"
 Art. A2-1 al. 1, Tableau, "1 10 350"
 Art. A2-1 al. 1, Tableau, "1 10 370"
 Art. A2-1 al. 1, Tableau, "1 10 480"
-Art. A2-1 al. 1, Tableau, "1 10 490"
-Art. A2-1 al. 1, Tableau, "1 10 520"
-Art. A2-1 al. 1, Tableau, "1 10 620"
-Art. A2-1 al. 1, Tableau, "1 10 720"
-Art. A2-1 al. 1, Tableau, "1 10 725"
-Art. A2-1 al. 1, Tableau, "1 10 790" /
-"Classes"
-Art. A2-2 al. 1, Tableau, "1 20 050"
-Art. A2-3 al. 1, Tableau, "1 30 130"
-Art. A2-3 al. 1, Tableau, "1 30 150"
-Art. A2-4 al. 1, Tableau, "1 40 170"
 
 Type de
 modification
@@ -3888,13 +3976,59 @@ introduit
 
 2023_118
 
+30
+
+2022_122
+2023_118
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+Elément touché
+Art. A2-1 al. 1, Tableau, "1 10 490"
+Art. A2-1 al. 1, Tableau, "1 10 520"
+Art. A2-1 al. 1, Tableau, "1 10 620"
+Art. A2-1 al. 1, Tableau, "1 10 720"
+Art. A2-1 al. 1, Tableau, "1 10 725"
+Art. A2-1 al. 1, Tableau, "1 10 790" /
+"Classes"
+Art. A2-2 al. 1, Tableau, "1 20 050"
+Art. A2-3 al. 1, Tableau, "1 30 130"
+Art. A2-3 al. 1, Tableau, "1 30 150"
+Art. A2-4 al. 1, Tableau, "1 40 170"
+Art. A2-4 al. 1, Tableau, "1 40 190"
+Art. A2-4 al. 1, Tableau, "1 40 210"
+Art. A2-5 al. 1, Tableau, "1 50 190"
+Art. A2-6 al. 1, Tableau, "1 55 050"
+Art. A2-8 al. 1, Tableau, "2 10 040"
+Art. A2-10 al. 1, Tableau, "2 30 460"
+Art. A2-10 al. 1, Tableau, "2 30 470" /
+"Fonctions"
+Art. A2-13 al. 1, Tableau, "2 50 020"
+Section 3 30
+Art. A2-16 al. 1
+Art. A2-16 al. 1, Tableau, "3 30 070" /
+"Fonctions"
+Art. A2-16 al. 1, Tableau, "3 30 070" /
+"Classes"
+Art. A2-16 al. 1, Tableau, "3 30 110" /
+"Fonctions"
+Art. A2-21 al. 1, Tableau, "3 60 090"
+Art. A2-23 al. 1, Tableau, "3 80 020"
+
+Type de
+modification
 abrogé
+
+Adoption
+
+Source (ROF depuis 2002)
 
 12.12.2023
 
+Entrée en
+vigueur
 01.01.2024
-
-2023_118
 
 introduit
 
@@ -3968,59 +4102,13 @@ abrogé
 
 2023_118
 
-30
-
-2022_122
-2023_118
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – O
-Elément touché
-Art. A2-4 al. 1, Tableau, "1 40 190"
-Art. A2-4 al. 1, Tableau, "1 40 210"
-Art. A2-5 al. 1, Tableau, "1 50 190"
-Art. A2-6 al. 1, Tableau, "1 55 050"
-Art. A2-8 al. 1, Tableau, "2 10 040"
-Art. A2-10 al. 1, Tableau, "2 30 460"
-Art. A2-10 al. 1, Tableau, "2 30 470" /
-"Fonctions"
-Art. A2-13 al. 1, Tableau, "2 50 020"
-Section 3 30
-Art. A2-16 al. 1
-Art. A2-16 al. 1, Tableau, "3 30 070" /
-"Fonctions"
-Art. A2-16 al. 1, Tableau, "3 30 070" /
-"Classes"
-Art. A2-16 al. 1, Tableau, "3 30 110" /
-"Fonctions"
-Art. A2-21 al. 1, Tableau, "3 60 090"
-Art. A2-24 al. 1, Tableau, "4 10 070"
-Art. A2-24 al. 1, Tableau, "4 10 090"
-Art. A2-25 al. 1, Tableau, "4 15 050"
-Art. A2-27 al. 1, Tableau, "4 25 070"
-Art. A2-28 al. 1, Tableau, "4 30 110"
-Art. A2-32 al. 1, Tableau, "5 10 170"
-Art. A2-32 al. 1, Tableau, "5 10 250"
-Art. A2-32 al. 1, Tableau, "5 10 270"
-Art. A2-32 al. 1, Tableau, "5 10 290"
-Art. A2-32 al. 1, Tableau, "5 10 330"
-Art. A2-34 al. 1, Tableau, "5 20 030"
-Art. A2-35 al. 1, Tableau, "5 25 050"
-
-Type de
-modification
 abrogé
-
-Adoption
-
-Source (ROF depuis 2002)
 
 12.12.2023
 
-Entrée en
-vigueur
 01.01.2024
+
+2023_118
 
 abrogé
 
@@ -4118,101 +4206,13 @@ abrogé
 
 2023_118
 
-abrogé
+introduit
 
-12.12.2023
+13.11.2024
 
-01.01.2024
+01.12.2024
 
-2023_118
-
-abrogé
-
-12.12.2023
-
-01.01.2024
-
-2023_118
-
-abrogé
-
-12.12.2023
-
-01.01.2024
-
-2023_118
-
-abrogé
-
-12.12.2023
-
-01.01.2024
-
-2023_118
-
-abrogé
-
-12.12.2023
-
-01.01.2024
-
-2023_118
-
-abrogé
-
-12.12.2023
-
-01.01.2024
-
-2023_118
-
-abrogé
-
-12.12.2023
-
-01.01.2024
-
-2023_118
-
-abrogé
-
-12.12.2023
-
-01.01.2024
-
-2023_118
-
-abrogé
-
-12.12.2023
-
-01.01.2024
-
-2023_118
-
-abrogé
-
-12.12.2023
-
-01.01.2024
-
-2023_118
-
-abrogé
-
-12.12.2023
-
-01.01.2024
-
-2023_118
-
-abrogé
-
-12.12.2023
-
-01.01.2024
-
-2023_118
+2024_090
 
 31
 
@@ -4222,26 +4222,201 @@ abrogé
 
 Personnel de l'Etat, classification des fonctions – O
 Elément touché
+Art. A2-23 al. 1, Tableau, "3 80 020" /
+"Classes"
+Art. A2-23 al. 1, Tableau, "3 80 040" /
+"Fonctions"
+Art. A2-23 al. 1, Tableau, "3 80 040" /
+"Classes"
+Art. A2-23 al. 1, Tableau, "3 80 060"
+Art. A2-23 al. 1, Tableau, "3 80 120"
+Art. A2-23 al. 1, Tableau, "3 80 130"
+Art. A2-23 al. 1, Tableau, "3 80 140"
+Art. A2-23 al. 1, Tableau, "3 80 150" /
+"Fonctions"
+Art. A2-24 al. 1, Tableau, "4 10 070"
+Art. A2-24 al. 1, Tableau, "4 10 090"
+Art. A2-25 al. 1, Tableau, "4 15 050"
+Art. A2-27 al. 1, Tableau, "4 25 070"
+Art. A2-28 al. 1, Tableau, "4 30 110"
+Art. A2-32 al. 1, Tableau, "5 10 170"
+Art. A2-32 al. 1, Tableau, "5 10 250"
+Art. A2-32 al. 1, Tableau, "5 10 270"
+Art. A2-32 al. 1, Tableau, "5 10 290"
+Art. A2-32 al. 1, Tableau, "5 10 330"
+Art. A2-34 al. 1, Tableau, "5 20 030"
+Art. A2-35 al. 1, Tableau, "5 25 050"
 Art. A2-36 al. 1, Tableau, "5 30 030"
 Art. A2-37 al. 1, Tableau, "5 35 170"
 Art. A2-38 al. 1, Tableau, "5 37 120"
 Art. A2-40 al. 1, Tableau, "5 60 440"
 Art. A2-40 al. 1, Tableau, "5 60 490"
-Art. A2-40 al. 1, Tableau, "5 60 510"
 
 Type de
 modification
-abrogé
+modifié
 
 Adoption
 
 Source (ROF depuis 2002)
 
-12.12.2023
+10.12.2024
 
 Entrée en
 vigueur
+01.12.2024
+
+modifié
+
+13.11.2024
+
+01.12.2024
+
+2024_090
+
+modifié
+
+13.11.2024
+
+01.12.2024
+
+2024_090
+
+introduit
+
+13.11.2024
+
+01.12.2024
+
+2024_090
+
+introduit
+
+13.11.2024
+
+01.12.2024
+
+2024_090
+
+abrogé
+
+13.11.2024
+
+01.12.2024
+
+2024_090
+
+abrogé
+
+13.11.2024
+
+01.12.2024
+
+2024_090
+
+modifié
+
+13.11.2024
+
+01.12.2024
+
+2024_090
+
+abrogé
+
+12.12.2023
+
 01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
 
 abrogé
 
@@ -4285,4 +4460,26 @@ abrogé
 
 32
 
+2024_105
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+Elément touché
+Art. A2-40 al. 1, Tableau, "5 60 510"
+
+Type de
+modification
+abrogé
+
+Adoption
+12.12.2023
+
+33
+
+Entrée en
+vigueur
+01.01.2024
+
+Source (ROF depuis 2002)
 2023_118
