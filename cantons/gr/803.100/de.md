@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "803.100"
 title: "Enteignungsgesetz des Kantons Graubünden"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/245047/de"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/247937/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7970"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 803.100
 
 Enteignungsgesetz des Kantons Graubünden
-Vom 26. Oktober 1958 (Stand 1. Januar 2013)
+Vom 26. Oktober 1958 (Stand 1. Dezember 2024)
 
 Vom Volke angenommen am 26. Oktober 19581)
 
@@ -252,6 +252,19 @@ Für den Ausstand sind die Bestimmungen des Verwaltungsrechtspflegegesetzes 5)
 massgebend. *
 3
 Erstreckt sich das auszuführende Werk über mehrere Enteignungskreise, so bestimmt die Regierung eine einzige Enteignungskommission.
+Art. 19a *
+2. Wahl
+1
+Die Mitglieder der Enteignungskommission gehören verschiedenen Berufsgruppen
+an und besitzen die für die Aufgabenerfüllung nötigen Fach-, Sprach- und Ortskenntnisse.
+2
+Das Obergericht wählt die Mitglieder der Enteignungskommission für die Dauer
+von vier Jahren. Ersatzwahlen während der Amtsdauer sind möglich.
+3
+Das Obergericht schreibt zu besetzende Stellen öffentlich aus, soweit sich keine
+amtierenden Mitglieder der Enteignungskommission zur Wiederwahl stellen.
+4
+Die Zusammensetzung der Enteignungskommission ist öffentlich bekannt zu geben.
 Art. 20
 Zuständigkeit
 1
@@ -266,18 +279,6 @@ d)
 Art und Höhe der Enteignungsentschädigung;
 e)
 vorzeitige Besitzeseinweisung und damit verbundene Massnahmen;
-f) * …
-g)
-nachträgliche Forderungen;
-h)
-Höhe der Entschädigung bei Verzicht auf die Enteignung;
-i)
-Möglichkeit des Rückforderungsrechtes und Höhe der allfälligen Gegenleistung;
-k) * Entschädigungsforderungen wegen enteignungsähnlicher Tatbestände (materielle Enteignung);
-l) * nachträgliche Entschädigungsansprüche, sofern ein Enteignungsverfahren
-nicht oder nicht gegen den Geschädigten durchgeführt worden ist;
-m) * das Vorliegen einer materiellen Enteignung.
-
 3)
 
 6
@@ -285,17 +286,19 @@ m) * das Vorliegen einer materiellen Enteignung.
 BR 370.100
 
 803.100
-Art. 21 *
-Aufsicht
-1
-Das Verwaltungsgericht übt die Aufsicht über die Enteignungskommissionen aus.
-2
-Es überwacht ihren Geschäftsgang in geeigneter Weise und kann ihnen allgemeine
-Weisungen erteilen.
-3
-Die Bestimmungen des Gerichtsorganisationgesetzes über die Justizaufsicht finden
-sinngemäss Anwendung.
+f) *
+g)
+h)
+i)
 
+…
+nachträgliche Forderungen;
+Höhe der Entschädigung bei Verzicht auf die Enteignung;
+Möglichkeit des Rückforderungsrechtes und Höhe der allfälligen Gegenleistung;
+k) * Entschädigungsforderungen wegen enteignungsähnlicher Tatbestände (materielle Enteignung);
+l) * nachträgliche Entschädigungsansprüche, sofern ein Enteignungsverfahren
+nicht oder nicht gegen den Geschädigten durchgeführt worden ist;
+m) * das Vorliegen einer materiellen Enteignung.
 4)
 
 Gemäss RB vom 30. Dezember 1958 und vom 19. März 1962 ist der ganze Kanton in acht
@@ -326,6 +329,16 @@ kantonalen Strassenpolizeiordnung unterstellt sind.
 7
 
 803.100
+Art. 21 *
+Aufsicht
+1
+Das Verwaltungsgericht übt die Aufsicht über die Enteignungskommissionen aus.
+2
+Es überwacht ihren Geschäftsgang in geeigneter Weise und kann ihnen allgemeine
+Weisungen erteilen.
+3
+Die Bestimmungen des Gerichtsorganisationgesetzes über die Justizaufsicht finden
+sinngemäss Anwendung.
 Art. 22 *
 Verwaltungsgericht
 1
@@ -362,13 +375,6 @@ Der Enteigner darf die für das enteignete Grundstück und den Minderwert eines
 nicht enteigneten Grundstückes bezahlte Entschädigung dem Eigentümer nur mit
 Zustimmung allfälliger Berechtigter aus beschränkten dinglichen und vorgemerkten
 persönlichen Rechten auszahlen. *
-2
-Zur Auszahlung der Entschädigung für die enteigneten Dienstbarkeiten an die Berechtigten ist die Zustimmung allfälliger Grundpfand- und Grundlastberechtigter des
-herrschenden Grundstückes erforderlich.
-3
-Können sich die in Betracht fallenden Berechtigten über die Verteilung nicht einigen, so trifft der Kommissionspräsident die ihm als angemessen erscheinenden
-Massnahmen. Er ist befugt, Fristen für die Klageerhebung anzusetzen mit der
-Androhung, dass bei Nichteinhalten dieser Frist die Verteilung in der von ihm vorgesehenen Weise vorgenommen werde.
 
 5)
 6)
@@ -379,6 +385,14 @@ BR 370.100
 Siehe Art. 52 ff. VGG, BR 370.100
 
 803.100
+2
+
+Zur Auszahlung der Entschädigung für die enteigneten Dienstbarkeiten an die Berechtigten ist die Zustimmung allfälliger Grundpfand- und Grundlastberechtigter des
+herrschenden Grundstückes erforderlich.
+3
+Können sich die in Betracht fallenden Berechtigten über die Verteilung nicht einigen, so trifft der Kommissionspräsident die ihm als angemessen erscheinenden
+Massnahmen. Er ist befugt, Fristen für die Klageerhebung anzusetzen mit der
+Androhung, dass bei Nichteinhalten dieser Frist die Verteilung in der von ihm vorgesehenen Weise vorgenommen werde.
 Art. 26
 Wirkung der Zahlung
 1
@@ -413,7 +427,6 @@ sichern. Auf Antrag des Enteigneten kann er zudem eine Sicherheitsleistung verla
 3
 Jedenfalls ist die endgültige Entschädigung vom Tage der Besitzergreifung an mit
 fünf Prozent zu verzinsen.
-
 9
 
 803.100
@@ -529,6 +542,7 @@ Beschluss
 16.06.2010
 16.06.2010
 11.06.2012
+14.06.2022
 
 12
 
@@ -566,6 +580,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2013
+01.12.2024
 
 Element
 Erlass
@@ -601,6 +616,7 @@ Art. 22 Abs. 2
 Art. 17 Abs. 2
 Art. 19 Abs. 2
 Art. 16 Abs. 1
+Art. 19a
 
 Änderung
 Erstfassung
@@ -636,6 +652,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 AGS Fundstelle
 2006, 3323
@@ -643,7 +660,7 @@ AGS Fundstelle
 2006, 3323
 2010, 2411
 2010, 2554
--
+2023-008
 
 803.100
 
@@ -666,6 +683,7 @@ Art. 16 Abs. 1
 Art. 17 Abs. 2
 Art. 19 Abs. 1
 Art. 19 Abs. 2
+Art. 19a
 Art. 20 Abs. 1, f)
 Art. 20 Abs. 1, k)
 Art. 20 Abs. 1, l)
@@ -701,6 +719,7 @@ Beschluss
 16.06.2010
 26.11.2000
 16.06.2010
+14.06.2022
 26.11.2000
 24.09.1978
 24.09.1978
@@ -736,6 +755,7 @@ Inkrafttreten
 01.01.2011
 01.01.2001
 01.01.2011
+01.12.2024
 01.01.2001
 01.01.1979
 01.01.1979
@@ -771,6 +791,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 aufgehoben
 eingefügt
 eingefügt
@@ -792,6 +813,7 @@ AGS Fundstelle
 2006, 3323
 2010, 2411
 2010, 2554
+2023-008
 2006, 4584
 2006, 3323
 -
