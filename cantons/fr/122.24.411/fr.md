@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.24.411"
 title: "Verordnung ILFD über die Organisation und die Arbeitsweise des Jugendrates"
 lang: "fr"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.24.411/versions/6057/show_as_json"
+version: "2024-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.24.411/versions/8076/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6341"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance DIAF sur l'organisation et le fonctionnement du Conseil des jeunes
 
-du 09.12.2016 (version entrée en vigueur le 01.07.2019)
+du 09.12.2016 (version entrée en vigueur le 01.12.2024)
 
 La Direction des institutions, de l'agriculture et des forêts
 
@@ -37,18 +37,18 @@ Adopte ce qui suit:
 
 <sup>2</sup> Elle définit également les compétences respectives du Conseil et de ses organes, régit ses relations avec les autorités et détermine sa composition, dans la mesure où ces questions ne sont pas régies par la législation spéciale.
 
-###### Art. 2 Service des affaires institutionnelles, des naturalisations et de l'état civil
+###### Art. 2 Direction des institutions, de l'agriculture et des forêts
 
-<sup>1</sup> Le Conseil est rattaché au Service des affaires institutionnelles, des naturalisations et de l'état civil (ci-après: le Service).
+<sup>1</sup> Le Conseil est rattaché à la Direction des institutions, de l'agriculture et des forêts (ci-après: la Direction).
 
-<sup>2</sup> Le Service veille à la bonne marche du Conseil. A ce titre, il dispose notamment des attributions suivantes:
+<sup>2</sup> La Direction veille à la bonne marche du Conseil. A ce titre, elle dispose notamment des attributions suivantes:
 
-- a) il est habilité à assister aux séances des organes du Conseil, avec voix consultative;
-- b) il inscrit chaque année, à son budget, un montant forfaitaire destiné à assurer le fonctionnement du Conseil;
-- c) il propose à la Direction des institutions, de l'agriculture et des forêts (ci-après: la Direction) les personnes susceptibles d'être nommées comme membres du Conseil;
-- d) il délivre aux personnes intéressées mais qui ne remplissent pas les conditions personnelles de nomination, en accord avec le Bureau, l'autorisation d'assister aux séances du Conseil et de ses organes sans droit de vote;
-- e) il est habilité à se faire produire par le Bureau, en tout temps, toute pièce nécessaire à l'exercice de ses activités d'appui et de contrôle;
-- f) il approuve, le cas échéant, le règlement interne du Conseil.
+- a) elle est habilitée à assister aux séances des organes du Conseil, avec voix consultative;
+- b) elle inscrit chaque année, à son budget, un montant forfaitaire destiné à assurer le fonctionnement du Conseil;
+- c) …
+- d) elle délivre aux personnes intéressées mais qui ne remplissent pas les conditions personnelles de nomination, en accord avec le Bureau, l'autorisation d'assister aux séances du Conseil et de ses organes sans droit de vote;
+- e) elle est habilitée à se faire produire par le Bureau, en tout temps, toute pièce nécessaire à l'exercice de ses activités d'appui et de contrôle;
+- f) elle approuve, le cas échéant, le règlement interne du Conseil.
 
 ###### Art. 3 Organes du Conseil
 
@@ -67,7 +67,7 @@ Adopte ce qui suit:
 
 ###### Art. 5 Composition et durée des fonctions
 
-<sup>1</sup> Le Conseil se compose en principe de quinze à trente membres, nommés pour un mandat de deux ans par la Direction sur la proposition du Service.
+<sup>1</sup> Le Conseil se compose en principe de quinze à trente membres, nommés pour un mandat de deux ans par la Direction.
 
 <sup>2</sup> Le Conseil est intégralement renouvelé à l'échéance du mandat. Les anciens membres peuvent se représenter aussi longtemps qu'ils remplissent les conditions personnelles de nomination.
 
@@ -94,7 +94,7 @@ Adopte ce qui suit:
 - b) par démission;
 - c) à l'âge de 25 ans révolus, sauf autorisation de la Direction.
 
-<sup>2</sup> La démission peut être présentée en tout temps. Elle est adressée par écrit au président ou à la présidente, qui la communique sans retard au Service, et mentionne la date à laquelle elle prend effet.
+<sup>2</sup> La démission peut être présentée en tout temps. Elle est adressée par écrit au président ou à la présidente, qui la communique sans retard à la Direction, et mentionne la date à laquelle elle prend effet.
 
 # 3 Assemblée générale du Conseil
 
@@ -154,9 +154,9 @@ Adopte ce qui suit:
 - f) il constitue les groupes de travail;
 - g) il veille au bon fonctionnement du Conseil, en particulier en planifiant à temps ses séances et en arrêtant la liste des objets à traiter;
 - h) il peut élaborer le règlement interne du Conseil, appelé à compléter le cas échéant les dispositions de la présente ordonnance;
-- i) il informe régulièrement le Service sur ses projets et activités, notamment par l'envoi systématique des convocations aux séances des organes du Conseil, des procès-verbaux y relatifs, des projets de rapport d'activité, de budget et de comptes.
+- i) il informe régulièrement la Direction sur ses projets et activités, notamment par l'envoi systématique des convocations aux séances des organes du Conseil, des procès-verbaux y relatifs, des projets de rapport d'activité, de budget et de comptes.
 
-<sup>3</sup> Le rapport d'activité ainsi que le programme d'activités qui fixe les grandes échéances et les animations que le Conseil entend mener sont remis au Service au plus tard à la fin du mois de janvier.
+<sup>3</sup> Le rapport d'activité ainsi que le programme d'activités qui fixe les grandes échéances et les animations que le Conseil entend mener sont remis à la Direction au plus tard à la fin du mois de janvier.
 
 ###### Art. 14 Bureau – Organisation et fonctionnement
 
@@ -188,7 +188,7 @@ Adopte ce qui suit:
 
 <sup>1</sup> Le caissier ou la caissière est immédiatement rééligible jusqu'à l'expiration de sa qualité de membre du Conseil.
 
-<sup>2</sup> Il ou elle vise les factures et les transmet au Service.
+<sup>2</sup> Il ou elle vise les factures et les transmet à la Direction.
 
 ###### Art. 19 Représentation du Conseil
 
@@ -232,7 +232,7 @@ Adopte ce qui suit:
 
 <sup>3</sup> Elle est élaborée dans les deux langues officielles du canton et est disponible sur le site Internet du Conseil.
 
-<sup>4</sup> Avant sa distribution ou sa publication, elle est présentée au Service.
+<sup>4</sup> Avant sa distribution ou sa publication, elle est présentée à la Direction.
 
 # 7 Droits et obligations des membres du Conseil
 
@@ -264,13 +264,13 @@ Adopte ce qui suit:
 
 <sup>3</sup> Le membre du Conseil excusé, mentionné absent ou dont le nom ne figure pas sur la liste lors d'un appel nominal est privé des indemnités.
 
-<sup>4</sup> Le membre qui manque d'assiduité aux séances reçoit un avertissement du Bureau; le cas échéant, le Bureau pourvoit à son remplacement au sein du groupe de travail concerné. Si les manquements perdurent, le Bureau propose à la Direction, par l'intermédiaire du Service, de déclarer ce membre démissionnaire du Conseil.
+<sup>4</sup> Le membre qui manque d'assiduité aux séances reçoit un avertissement du Bureau; le cas échéant, le Bureau pourvoit à son remplacement au sein du groupe de travail concerné. Si les manquements perdurent, le Bureau propose à la Direction de déclarer ce membre démissionnaire du Conseil.
 
 ###### Art. 28 Indemnités – En général
 
 <sup>1</sup> Les membres du Conseil reçoivent une indemnité de séance de 15 francs et, le cas échéant, une indemnité de déplacement pour leur participation aux assemblées générales et aux séances du Bureau.
 
-<sup>2</sup> Une indemnité annuelle et forfaitaire fixée à 100 francs est octroyée aux membres du Bureau. Elle est de 150 francs pour le président ou la présidente. Le Service peut octroyer au ou à la secrétaire ainsi qu'au caissier ou à la caissière une indemnité supplémentaire adaptée aux prestations fournies.
+<sup>2</sup> Une indemnité annuelle et forfaitaire fixée à 100 francs est octroyée aux membres du Bureau. Elle est de 150 francs pour le président ou la présidente. La Direction peut octroyer au ou à la secrétaire ainsi qu'au caissier ou à la caissière une indemnité supplémentaire adaptée aux prestations fournies.
 
 <sup>3</sup> Les membres ont droit au remboursement des autres frais qu'ils engagent dans le cadre de leurs activités au service du Conseil et du Bureau.
 
@@ -286,9 +286,9 @@ Adopte ce qui suit:
 
 ###### Art. 30
 
-<sup>1</sup> Les crédits alloués au Conseil sont gérés conformément aux instructions du Service.
+<sup>1</sup> Les crédits alloués au Conseil sont gérés conformément aux instructions de la Direction.
 
-<sup>2</sup> Le Service assume la tenue de la comptabilité du Conseil.
+<sup>2</sup> La Direction assume la tenue de la comptabilité du Conseil.
 
 # 9 Droit supplétif
 
@@ -314,10 +314,48 @@ Adopte ce qui suit:
 |---|---|---|---|---|
 | 09.12.2016 | Acte | acte de base | 01.01.2017 | 2016_167 |
 | 04.06.2019 | Art. 17 al. 2 | modifié | 01.07.2019 | 2019_043 |
+| 05.11.2024 | Art. 2 | titre modifié | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 2 al. 1 | modifié | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 2 al. 2 | modifié | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 2 al. 2, a) | modifié | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 2 al. 2, b) | modifié | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 2 al. 2, c) | abrogé | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 2 al. 2, d) | modifié | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 2 al. 2, e) | modifié | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 2 al. 2, f) | modifié | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 5 al. 1 | modifié | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 8 al. 2 | modifié | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 13 al. 2, i) | modifié | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 13 al. 3 | modifié | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 18 al. 2 | modifié | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 23 al. 4 | modifié | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 27 al. 4 | modifié | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 28 al. 2 | modifié | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 30 al. 1 | modifié | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 30 al. 2 | modifié | 01.12.2024 | 2024_087 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 09.12.2016 | 01.01.2017 | 2016_167 |
+| Art. 2 | titre modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 2 al. 1 | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 2 al. 2 | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 2 al. 2, a) | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 2 al. 2, b) | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 2 al. 2, c) | abrogé | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 2 al. 2, d) | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 2 al. 2, e) | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 2 al. 2, f) | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 5 al. 1 | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 8 al. 2 | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 13 al. 2, i) | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 13 al. 3 | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
 | Art. 17 al. 2 | modifié | 04.06.2019 | 01.07.2019 | 2019_043 |
+| Art. 18 al. 2 | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 23 al. 4 | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 27 al. 4 | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 28 al. 2 | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 30 al. 1 | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 30 al. 2 | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
