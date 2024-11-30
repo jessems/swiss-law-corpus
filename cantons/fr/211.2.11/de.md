@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "211.2.11"
 title: "Zivilstandsreglement"
 lang: "de"
-version: "2017-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/211.2.11/versions/7384/show_as_json"
+version: "2024-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/211.2.11/versions/8078/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5541"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Zivilstandsreglement
 
 (ZStR)
 
-vom 01.07.2013 (Fassung in Kraft getreten am 01.01.2017)
+vom 01.07.2013 (Fassung in Kraft getreten am 01.12.2024)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -39,7 +39,7 @@ beschliesst:
 - f) ZStGV: eidgenössische Verordnung vom 27. Oktober 1999 über die Gebühren im Zivilstandswesen;
 - g) ZStV: eidgenössische Verordnung vom 28. April 2004 über das Zivilstandswesen.
 
-<sup>2</sup> Die Direktion der Institutionen und der Land- und Forstwirtschaft, das Amt für institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen und die (ordentlichen und Sonder-) Zivilstandsbeamtinnen und Zivilstandsbeamten werden in diesem Reglement als Direktion, Amt, Zivilstandsbeamtinnen und Zivilstandsbeamten bezeichnet.
+<sup>2</sup> Die Direktion der Institutionen und der Land- und Forstwirtschaft, das Amt für Zivilstand und Einbürgerung und die (ordentlichen und Sonder-) Zivilstandsbeamtinnen und Zivilstandsbeamten werden in diesem Reglement als Direktion, Amt, Zivilstandsbeamtinnen und Zivilstandsbeamten bezeichnet.
 
 # 2 Organisation und Arbeitsweise
 
@@ -323,6 +323,7 @@ Die Änderung vom 12.04.2016 ist vom Eidgenössischen Justiz- und Polizeideparte
 | 12.04.2016 | Art. 9 | geändert | 01.01.2017 | 2016_058 |
 | 24.02.2017 | Art. 13 | geändert | 01.09.2013 | 2013_049a |
 | 24.02.2017 | Art. 14 | geändert | 01.09.2013 | 2013_049a |
+| 05.11.2024 | Art. 1 Abs. 2 | geändert | 01.12.2024 | 2024_087 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -331,6 +332,7 @@ Die Änderung vom 12.04.2016 ist vom Eidgenössischen Justiz- und Polizeideparte
 | Erlass | Grunderlass | 01.07.2013 | 01.09.2013 | 2013_049 / 2013_049a |
 | Art. 1 | geändert | 06.05.2015 | 01.04.2015 | 2015_044 |
 | Art. 1 | geändert | 12.04.2016 | 01.05.2016 | 2016_057 |
+| Art. 1 Abs. 2 | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
 | Abschnitt 2 | geändert | 12.04.2016 | 01.05.2016 | 2016_057 |
 | Art. 2 | geändert | 12.04.2016 | 01.05.2016 | 2016_057 |
 | Art. 3 | geändert | 12.04.2016 | 01.05.2016 | 2016_057 |
