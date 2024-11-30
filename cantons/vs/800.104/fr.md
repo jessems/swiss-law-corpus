@@ -3,619 +3,286 @@ jurisdiction: "VS"
 number: "800.104"
 title: "Beschluss betreffend die beim Vollzug des Gesundheitsgesetzes anfallenden Kosten"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/244198/fr"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/248014/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19021"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-800.104
+Arrêté sur les frais relatifs à l'application de la loi sur la santé
 
-Arrêté
-sur les frais relatifs à l'application de la loi
-sur la santé
-du 18.12.2013 (état 01.04.2021)
+du 18.12.2013 (état 01.12.2024)
 
 Le Conseil d'Etat du canton du Valais
-vu la loi fédérale sur les professions médicales universitaires du 23 juin 2006
-(Loi sur les professions médicales, LPMéd);
-vu la loi fédérale sur les professions relevant du domaine de la psychologie
-du 18 mars 2011 (LPsy);
+
+vu la loi fédérale sur les professions médicales universitaires du 23 juin 2006 (loi sur les professions médicales, LPMéd);
+
+vu la loi fédérale sur les professions relevant du domaine de la psychologie du 18 mars 2011 (LPsy);
+
 vu la loi fédérale sur les professions de la santé du 30 avril 2016 (LPSan);
-vu la loi fédérale sur les médicaments et les dispositifs médicaux du 15 décembre 2000 (Loi sur les produits thérapeutiques, LPTh) et ses dispositions
-d'application;
-vu la loi fédérale sur les stupéfiants et les substances psychotropes du 3 octobre 1951 (Loi sur les stupéfiants, LStup) et ses dispositions d'application;
-vu la loi sur la santé du 12 mars 2020 (LS) et ses dispositions d'application
-concernant notamment l'exercice des professions de la santé et leur surveillance, l'exploitation des établissements et institutions sanitaires;
-vu l'ordonnance sur les produits thérapeutiques du 4 mars 2009 ainsi que
-l'ordonnance sur la recherche biomédicale impliquant des êtres humains du
-4 mars 2009;
-vu l'article 88 et suivants de la loi sur la procédure et la juridiction adminis tratives du 6 octobre 1976 (LPJA);
-vu la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou
-administratives du 11 février 2009 (LTar);
-sur la proposition du département en charge de la santé, *
+
+vu la loi fédérale sur les médicaments et les dispositifs médicaux du 15 décembre 2000 (loi sur les produits thérapeutiques, LPTh) et ses dispositions d'application;
+
+vu la loi fédérale sur les stupéfiants et les substances psychotropes du 3 octobre 1951 (loi sur les stupéfiants, LStup) et ses dispositions d'application;
+
+vu la loi sur la santé du 12 mars 2020 (LS) et ses dispositions d'application concernant notamment l'exercice des professions de la santé et leur surveillance, l'exploitation des établissements et institutions sanitaires;
+
+vu l'ordonnance sur les produits thérapeutiques du 4 mars 2009;
+
+vu l'article 88 et suivants de la loi sur la procédure et la juridiction administratives du 6 octobre 1976 (LPJA);
+
+vu la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives du 11 février 2009 (LTar);
+
+sur la proposition du département en charge de la santé, \*
+
 arrête:
 
-* Tableaux des modifications à la fin du document
-
-1
+# 1 Dispositions générales
 
-800.104
-1 Dispositions générales
-Art. 1
+###### Art. 1 Buts
 
-Buts
-
-Le présent arrêté établit les émoluments et les débours perçus notamment
-en application de la loi fédérale sur les professions médicales universitaires
-du 23 juin 2006 (Loi sur les professions médicales, LPMéd) et de la loi sur la
-santé du 14 février 2008, ainsi que leurs dispositions d'application.
-1
+<sup>1</sup> Le présent arrêté établit les émoluments et les débours perçus notamment en application de la loi fédérale sur les professions médicales universitaires (loi sur les professions médicales, LPMéd) et de la loi sur la santé (LS), ainsi que leurs dispositions d'application. \*
 
-Dans les cas qui ne sont pas prévus par le présent arrêté, l'autorité procède par analogie en se fondant sur les règles prévues par la loi fixant le ta rif des frais et des dépens devant les autorités judiciaires et administratives
-du 11 février 2009 (LTar), incluant la rémunération des experts et des
-membres des commissions consultatives.
-2
+<sup>2</sup> Dans les cas qui ne sont pas prévus par le présent arrêté, l'autorité procède par analogie en se fondant sur les règles prévues par la loi fixant le tarif des frais et des dépens devant les autorités judiciaires et administratives (LTar), incluant la rémunération des experts et des membres des commissions consultatives. \*
 
-Art. 2
+###### Art. 2 Autorité compétente
 
-Autorité compétente
+<sup>1</sup> Sauf dispositions spéciales contraires, le département en charge de la santé (ci-après: le département) est autorisé à percevoir les émoluments fixés dans le présent arrêté. L'éventuel droit de timbre cantonal est perçu en plus. \*
 
-Sauf dispositions spéciales contraires, le Département de la santé, des affaires sociales et de la culture (ci-après: le département) est autorisé à percevoir les émoluments fixés dans le présent arrêté. L'éventuel droit de
-timbre cantonal est perçu en plus.
-1
+# 2 Tarifs des émoluments
 
-2 Tarifs des émoluments
-2.1 Professions de la santé
-Art. 3
+## 2.1 Professions de la santé
 
-Délivrance d'une autorisation pour les professions médicales
+###### Art. 3 Délivrance d'une autorisation pour les professions médicales
 
-Lors de la délivrance d'une autorisation de pratique pour les professions
-médicales au sens de la loi fédérale sur les professions médicales universitaires 23 juin 2006, les émoluments suivants sont perçus:
-1
+<sup>1</sup> Lors de la délivrance d'une autorisation de pratique pour les professions médicales au sens de la loi sur les professions médicales, les émoluments suivants sont perçus: \*
 
-a) * médecin autorisé à titre indépendant (comprenant le cours de formation obligatoire sur la
-connaissance du système de santé valaisan organisé par le service de la santé publique)
-Fr. 700
-bis
-a )*
-pharmacien, dentiste et chiropraticien autorisé à titre indépendant
-Fr. 600
-b)
-médecin, pharmacien, dentiste et chiropraticien
-autorisé à titre dépendant
-Fr. 600
-c)
-médecin-assistant et chiropraticien-assistant
-Fr. 200
-2
+- a) \* médecin et dentiste autorisé sous propre responsabilité professionnelle (comprenant le cours de formation obligatoire sur la connaissance du système de santé valaisan organisé par le service de la santé publique) Fr. 700
 
-800.104
-d)
+a <sup>bis</sup>) \* pharmacien et chiropraticien autorisé sous propre responsabilité professionnelle Fr. 600
 
-transformation d'une autorisation de médecin
-dentiste assistant délivré sous l'ancien droit pour
-une durée déterminée en autorisation à titre dépendant à durée indéterminée
-e)
-prolongation d'une autorisation
-f) * prolongation d'une autorisation pour les professions médicales, y compris examen par le médecin-conseil
-g) * cours de formation obligatoire sur la connaissance du système de santé valaisan organisé par
-le service de la santé publique
+- b) médecin, pharmacien, dentiste et chiropraticien autorisé à titre dépendant Fr. 600
+- c) médecin-assistant et chiropraticien-assistant Fr. 200
+- d) transformation d'une autorisation de médecin dentiste assistant délivré sous l'ancien droit pour une durée déterminée en autorisation à titre dépendant à durée indéterminée Fr. 200
+- e) prolongation d'une autorisation Fr. 150
+- f) \* prolongation de l'autorisation après 70 ans pour les professions médicales, y compris examen par le médecin-conseil Fr. 350
+- g) \* cours de formation obligatoire sur la connaissance du système de santé valaisan organisé par le service de la santé publique Fr. 100
 
-Fr. 200
-Fr. 150
-
-Fr. 350
-
-Fr. 100
-
-Lorsqu'un professionnel d'ores et déjà titulaire d'une autorisation requiert
-une autorisation pour un statut différent de son autorisation actuelle, l'émolument correspondant est perçu.
-2
-
-Lors de la délivrance d'une attestation de bonne conduite, un émolument
-de 90 francs est perçu, payable d'avance.
-3
-
-Art. 4
-
-Délivrance d'une autorisation pour les autres professions
-
-Lors de la délivrance d'une autorisation de pratique pour les autres professions de la santé au sens de la loi sur la santé du 14 février 2008, les émoluments suivants sont perçus:
-1
-
-a)
-
-b)
-c)
-
-ambulancier, diététicienne, droguiste, ergothérapeute,
-hygiéniste
-dentaire,
-infirmier,
-logopédiste/orthophoniste, opticien, ostéopathe,
-pédicure-podologue, physiothérapeute, sagefemme
-psychologue-psychothérapeute
-prolongation de l'autorisation
-
-Fr. 400
-Fr. 400
-Fr. 150
-
-2.2 Institutions et établissements de la santé
-Art. 5
-
-Délivrance d'une autorisation d'exploiter
-
-Lors de la délivrance d'une autorisation d'exploiter au sens de la loi sur la
-santé, les émoluments suivants sont perçus:
-1
-
-a)
-
-établissements hospitaliers:
-1.
-création de l'établissement
-2.
-modification de l'autorisation
-
-Fr. 1'500 à 3'000
-Fr. 1'500
-3
-
-800.104
-
-b)
-
-c) *
-
-d)
-
-e)
-
-f)
-
-g)
-
-h)
-
-4
-
-3.
-renouvellement de l'autorisation
-Fr. 500 à 1'500
-4.
-inspection
-Fr. 1'000
-établissements médico-sociaux pour personnes âgées, structures de
-soins de jour ou de nuit, ainsi que les autres structures dispensant des
-soins de longue durée et soumises à autorisation:
-1.
-procédure d'autorisation d'exploiter
-Fr. 1'000 à 2'000
-2.
-inspection
-Fr. 500
-organisation de soins et d’aide à domicile:
-1.
-procédure d'autorisation d'exploiter
-Fr. 1'000 à 2'000
-2.
-inspection
-Fr. 500
-établissements de cure balnéaire:
-1.
-création de l'établissement
-Fr. 1'000 à 2'000
-2.
-modification de l'autorisation
-Fr. 200 à 500
-3.
-renouvellement de l'autorisation
-Fr. 500 à 1'000
-4.
-inspection
-Fr. 500
-instituts médico-techniques liés aux hôpitaux:
-1.
-création de l'établissement
-Fr. 1'000 à 3'000
-2.
-modification de l'autorisation
-Fr. 200 à 500
-3.
-renouvellement de l'autorisation
-Fr. 500 à 1'000
-4.
-inspection
-Fr. 500 à 1'000
-laboratoires d'analyses médicales:
-1.
-création de l'établissement
-Fr. 1'000
-2.
-modification de l'autorisation
-Fr. 200 à 500
-3.
-renouvellement de l'autorisation
-Fr. 500
-4.
-inspection
-Fr. 500 à 1'000
-établissements effectuant des prestations ambulatoires:
-1.
-création de l'établissement
-Fr. 1'000
-2.
-modification de l'autorisation
-Fr. 200 à 500
-3.
-renouvellement de l'autorisation
-Fr. 500
-4.
-inspection
-Fr. 500 à 1'000
-clinique dentaire:
-1.
-création de l'établissement
-Fr. 1'000
-2.
-modification de l'autorisation
-Fr. 200 à 500
-3.
-renouvellement de l'autorisation
-Fr. 500
-
-800.104
-4.
-2
-
-inspection
-
-Fr. 500 à 1'000
-
-Adaptations mineures de l'autorisation d'exploiter: 100 à 200 francs. *
-
-Art. 5a *
-
-Procédures liées à l'assurance obligatoire des soins
-
-Dans le cadre des procédures liées à l'assurance obligatoire des soins (art.
-46 et 47 LAMal), les émoluments suivants sont perçus:
-1
-
-a)
-b)
-c)
-
-approbation d'une convention tarifaire
-prolongation du tarif en l'absence de convention
-tarifaire
-fixation d'autorité des tarifs
-
-Fr. 500
-Fr. 500
-Fr. 2'000
-
-Les émoluments sont mis à charge des deux parties solidairement entre
-elles chacune pour moitié.
-2
-
-Il peut être renoncé, à titre exceptionnel, à percevoir tout ou partie de
-l'émolument.
-3
-
-2.3 Produits thérapeutiques et stupéfiants
-Art. 6
-
-Délivrance d'une autorisation d'exploiter
-
-Lors de la délivrance d'une autorisation d'exploiter au sens de la loi sur la
-santé, les émoluments suivants sont perçus:
-1
-
-a)
-b)
-c)
-d)
-e)
-f)
-
-pharmacie publique
-pharmacie d'établissement ou d'institution
-pharmacie privée dans le cadre d'un cabinet médical
-droguerie
-modification de l'autorisation d'exploiter
-inspection dans le cadre du contrôle ultérieur selon l'article 24 de l'ordonnance fédérale sur les
-dispositifs médicaux du 17 octobre 2001 (ODim)
-
-Fr. 600
-Fr. 600 à 1'000
-Fr. 300
-Fr. 500
-Fr. 500
-
-Fr. 180/heure
-
-5
-
-800.104
-Art. 7
-
-Autres autorisations
-
-Lors de la délivrance d'autres autorisations découlant de la loi sur la santé
-ou d'une autre loi cantonale ou fédérale, les émoluments suivants sont perçus:
-1
-
-a)
-b)
-c)
-d)
-
-e)
-f)
-g)
-
-autorisation de vente par correspondance
-autorisation de stocker du sang
-renouvellement de l'autorisation de stocker du
-sang
-autorisation pour les établissements hospitaliers
-à se procurer, à détenir et à utiliser des stupéfiants dans les limites de leurs besoins
-modification de l'autorisation
-prolongation de l'autorisation
-autre autorisation ou attestation prévue par la législation cantonale ou fédérale
-
-Fr. 250
-Fr. 250
-Fr. 125
-
-Fr. 200
-Fr. 100
-Fr. 100
-Fr. 150 à 1'000
-
-2.4 Recherches sur l'être humain
-Art. 8
-
-Délivrance d'une autorisation d'exploiter une biobanque à des
-fins de recherche
-
-Lors de la délivrance d'autorisations d'exploiter une biobanque découlant
-de la loi sur la santé, les émoluments suivants sont perçus:
-1
-
-a)
-b)
-c)
-
-autorisation
-modification de l'autorisation
-prolongation de l'autorisation
-
-Fr. 500
-Fr. 200
-Fr. 200
-
-2.5 Etablissements d'hôtellerie et de restauration
-Art. 9
-
-Fumée passive
-
-Lors des contrôles de l'interdiction de fumer dans les établissements d'hôtellerie et de restauration, que le Service de la santé publique est chargé
-d'effectuer au sens de la loi sur la santé, les émoluments suivants sont perçus:
-1
-
-a)
-
-6
-
-contrôle et rapport suite à une infraction à la législation sur la protection contre la fumée passive
-
-Fr. 300
-
-800.104
-2.5a Equipements médico-techniques lourds *
-Art. 9a *
-
-Examen d'une demande d'autorisation de mise en service d’un
-équipement médico-technique lourd
-
-Lors de l'examen d'une demande d'autorisation pour la mise en service
-d’un équipement médico-technique lourd au sens de la loi sur la santé, les
-émoluments suivants sont perçus:
-1
-
-a)
-
-examen de la demande et délivrance ou refus de
-l’autorisation
-
-Fr. 2'000
-
-2.6 Dispositions communes
-Art. 10
-
-Inspections et contrôles
-
-Pour les inspections et contrôles non prévus expressément, le département perçoit un émolument fixé selon les frais effectifs chaque fois qu'une
-intervention est requise ou provoquée: 180 francs par heure.
-1
-
-Art. 11
-
-Prestations spéciales
-
-Emoluments perçus pour toute prestation spéciale qui a occasionné un travail dépassant l'activité ordinaire: 180 francs par heure.
-1
-
-2
-
-Décisions non fixées dans une autre disposition: 100 à 1000 francs. *
-
-3 Dispositions finales
-Art. 12
-
-Dispositions finales
-
-Sont abrogées toutes les dispositions contraires au présent arrêté notamment l'arrêté sur les frais et émoluments relatifs à l'application de la loi sur la
-santé du 26 mars 1997.
-1
-
-Le Département est chargé de l'exécution du présent arrêté qui sera publié
-au Bulletin officiel pour entrer en vigueur le 1er janvier 2014.
-2
-
-7
-
-800.104
+<sup>2</sup> Lorsqu'un professionnel d'ores et déjà titulaire d'une autorisation requiert une autorisation pour un statut différent de son autorisation actuelle, l'émolument correspondant est perçu.
+
+<sup>3</sup> Lors de la délivrance d'une attestation de bonne conduite, un émolument de 90 francs est perçu, payable d'avance.
+
+###### Art. 3a \* Délivrance d'une admission à pratiquer à la charge de l'assurance obligatoire des soins pour les professions médicales
+
+<sup>1</sup> Lors de la délivrance d'une admission à pratiquer à la charge de l'assurance obligatoire des soins pour les professions médicales au sens de la LPMéd, un émolument de 300 francs est perçu.
+
+###### Art. 4 Délivrance d'une autorisation pour les autres professions
+
+<sup>1</sup> Lors de la délivrance d'une autorisation de pratique pour les autres professions de la santé au sens de la loi sur la santé, les émoluments suivants sont perçus: \*
+
+- a) ambulancier, diététicienne, droguiste, ergothérapeute, hygiéniste dentaire, infirmier, logopédiste/orthophoniste, opticien, ostéopathe, pédicure-podologue, physiothérapeute, sage-femme Fr. 400
+- b) psychologue-psychothérapeute Fr. 400
+- c) prolongation de l'autorisation Fr. 150
+- d) \* prolongation de l'autorisation après 70 ans pour les autres professions, y compris examen par le médecin-conseil Fr. 350
+
+###### Art. 4a \* Délivrance d'une admission à pratiquer à la charge de l'assurance obligatoire des soins pour les autres professions
+
+<sup>1</sup> Lors de la délivrance d'une admission à pratiquer à la charge de l'assurance obligatoire des soins pour les autres professions de la santé au sens de la LS, un émolument de 200 francs est perçu.
+
+###### Art. 4b \* Délivrance d'une admission à pratiquer à la charge de l'assurance obligatoire des soins pour les institutions de soins ambulatoires dispensés par des médecins
+
+<sup>1</sup> Lors de la délivrance d'une admission à pratiquer à la charge de l'assurance obligatoire des soins pour les institutions de soins ambulatoires dispensés par des médecins, un émolument de 300 francs est perçu.
+
+###### Art. 4c \* Délivrance d'une admission à pratiquer à la charge de l'assurance obligatoire des soins pour les organisations pour les autres professionnels de la santé
+
+<sup>1</sup> Lors de la délivrance d'une admission à pratiquer à la charge de l'assurance obligatoire des soins pour les institutions de soins ambulatoires dispensés par les organisation pour les autres professionnels de la santé, un émolument de 200 francs est perçu.
+
+## 2.2 Institutions et établissements de la santé
+
+###### Art. 5 Délivrance d'une autorisation d'exploiter
+
+<sup>1</sup> Lors de la délivrance d'une autorisation d'exploiter au sens de la loi sur la santé, les émoluments suivants sont perçus:
+
+- a) établissements hospitaliers:
+  - 1. création de l'établissement Fr. 1'500 à 3'000
+  - 2. modification de l'autorisation Fr. 1'500
+  - 3. renouvellement de l'autorisation Fr. 500 à 1'500
+  - 4. inspection Fr. 1'000
+- b) établissements médico-sociaux pour personnes âgées, structures de soins de jour ou de nuit, ainsi que les autres structures dispensant des soins de longue durée et soumises à autorisation:
+  - 1. procédure d'autorisation d'exploiter Fr. 1'000 à 2'000
+  - 2. inspection Fr. 500
+- c) \* organisation de soins et d’aide à domicile:
+  - 1. procédure d'autorisation d'exploiter Fr. 1'000 à 2'000
+  - 2. inspection Fr. 500
+- d) établissements de cure balnéaire:
+  - 1. création de l'établissement Fr. 1'000 à 2'000
+  - 2. modification de l'autorisation Fr. 200 à 500
+  - 3. renouvellement de l'autorisation Fr. 500 à 1'000
+  - 4. inspection Fr. 500
+- e) instituts médico-techniques liés aux hôpitaux:
+  - 1. création de l'établissement Fr. 1'000 à 3'000
+  - 2. modification de l'autorisation Fr. 200 à 500
+  - 3. renouvellement de l'autorisation Fr. 500 à 1'000
+  - 4. inspection Fr. 500 à 1'000
+- f) laboratoires d'analyses médicales:
+  - 1. création de l'établissement Fr. 1'000
+  - 2. modification de l'autorisation Fr. 200 à 500
+  - 3. renouvellement de l'autorisation Fr. 500
+  - 4. inspection Fr. 500 à 1'000
+- g) établissements effectuant des prestations ambulatoires:
+  - 1. création de l'établissement Fr. 1'000
+  - 2. modification de l'autorisation Fr. 200 à 500
+  - 3. renouvellement de l'autorisation Fr. 500
+  - 4. inspection Fr. 500 à 1'000
+- h) clinique dentaire:
+  - 1. création de l'établissement Fr. 1'000
+  - 2. modification de l'autorisation Fr. 200 à 500
+  - 3. renouvellement de l'autorisation Fr. 500
+  - 4. inspection Fr. 500 à 1'000
+
+<sup>2</sup> Adaptations mineures de l'autorisation d'exploiter: 100 à 200 francs. \*
+
+###### Art. 5a \* Procédures liées à l'assurance obligatoire des soins
+
+<sup>1</sup> Dans le cadre des procédures liées à l'assurance obligatoire des soins (art. 46 et 47 LAMal), les émoluments suivants sont perçus:
+
+- a) approbation d'une convention tarifaire Fr. 500
+- b) prolongation du tarif en l'absence de convention tarifaire Fr. 500
+- c) fixation d'autorité des tarifs Fr. 2'000
+
+<sup>2</sup> Les émoluments sont mis à charge des deux parties solidairement entre elles chacune pour moitié.
+
+<sup>3</sup> Il peut être renoncé, à titre exceptionnel, à percevoir tout ou partie de l'émolument.
+
+## 2.3 Produits thérapeutiques et stupéfiants
+
+###### Art. 6 Délivrance d'une autorisation d'exploiter
+
+<sup>1</sup> Lors de la délivrance d'une autorisation d'exploiter au sens de la loi sur la santé, les émoluments suivants sont perçus:
+
+- a) pharmacie publique Fr. 600
+- b) pharmacie d'établissement ou d'institution Fr. 600 à 1'000
+- c) pharmacie privée dans le cadre d'un cabinet médical Fr. 300
+- d) droguerie Fr. 500
+- e) modification de l'autorisation d'exploiter Fr. 500
+- f) inspection dans le cadre du contrôle ultérieur selon l'article 24 de l'ordonnance fédérale sur les dispositifs médicaux du 17 octobre 2001 (ODim) Fr. 180/heure
+
+###### Art. 7 Autres autorisations
+
+<sup>1</sup> Lors de la délivrance d'autres autorisations découlant de la loi sur la santé ou d'une autre loi cantonale ou fédérale, les émoluments suivants sont perçus:
+
+- a) autorisation de vente par correspondance Fr. 250
+- b) autorisation de stocker du sang Fr. 250
+- c) renouvellement de l'autorisation de stocker du sang Fr. 125
+- d) autorisation pour les établissements hospitaliers à se procurer, à détenir et à utiliser des stupéfiants dans les limites de leurs besoins Fr. 200
+- e) modification de l'autorisation Fr. 100
+- f) prolongation de l'autorisation Fr. 100
+- g) autre autorisation ou attestation prévue par la législation cantonale ou fédérale Fr. 150 à 1'000
+
+## 2.4 Recherches sur l'être humain
+
+###### Art. 8 Délivrance d'une autorisation d'exploiter une biobanque à des fins de recherche
+
+<sup>1</sup> Lors de la délivrance d'autorisations d'exploiter une biobanque découlant de la loi sur la santé, les émoluments suivants sont perçus:
+
+- a) autorisation Fr. 500
+- b) modification de l'autorisation Fr. 200
+- c) prolongation de l'autorisation Fr. 200
+
+## 2.5 Etablissements d'hôtellerie et de restauration
+
+###### Art. 9 Fumée passive
+
+<sup>1</sup> Lors des contrôles de l'interdiction de fumer dans les établissements d'hôtellerie et de restauration, que le Service de la santé publique est chargé d'effectuer au sens de la loi sur la santé, les émoluments suivants sont perçus:
+
+- a) contrôle et rapport suite à une infraction à la législation sur la protection contre la fumée passive Fr. 300
+
+## 2.5a Equipements médico-techniques lourds \*
+
+###### Art. 9a \* Examen d'une demande d'autorisation de mise en service d’un équipement médico-technique lourd
+
+<sup>1</sup> Lors de l'examen d'une demande d'autorisation pour la mise en service d’un équipement médico-technique lourd au sens de la loi sur la santé, les émoluments suivants sont perçus:
+
+- a) examen de la demande et délivrance ou refus de l’autorisation Fr. 2'000
+
+## 2.6 Dispositions communes
+
+###### Art. 10 Inspections et contrôles
+
+<sup>1</sup> Pour les inspections et contrôles non prévus expressément, le département perçoit un émolument fixé selon les frais effectifs chaque fois qu'une intervention est requise ou provoquée: 180 francs par heure.
+
+###### Art. 11 Prestations spéciales
+
+<sup>1</sup> Emoluments perçus pour toute prestation spéciale qui a occasionné un travail dépassant l'activité ordinaire: 180 francs par heure.
+
+<sup>2</sup> Décisions non fixées dans une autre disposition: 100 à 1000 francs. \*
+
+# 3 Dispositions finales
+
+###### Art. 12 Dispositions finales
+
+<sup>1</sup> Sont abrogées toutes les dispositions contraires au présent arrêté notamment l'arrêté sur les frais et émoluments relatifs à l'application de la loi sur la santé du 26 mars 1997.
+
+<sup>2</sup> Le Département est chargé de l'exécution du présent arrêté qui sera publié au Bulletin officiel pour entrer en vigueur le 1<sup>er</sup> janvier 2014.
 
 Tableau des modifications par date de décision
-Adoption
-18.12.2013
-19.10.2016
-21.11.2018
-21.11.2018
-29.05.2019
-29.05.2019
-29.05.2019
-29.05.2019
-29.05.2019
-14.04.2021
-14.04.2021
-14.04.2021
 
-8
-
-Entrée en vigueur
-01.01.2014
-01.01.2017
-01.01.2019
-01.01.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.04.2021
-01.04.2021
-01.04.2021
-
-Elément
-Acte législatif
-Art. 5a
-Art. 3 al. 1, a)
-Art. 3 al. 1, a bis)
-Art. 3 al. 1, f)
-Art. 3 al. 1, g)
-Art. 5 al. 1, c)
-Art. 5 al. 2
-Art. 11 al. 2
-Préambule
-Titre 2.5a
-Art. 9a
-
-Modification
-première version
-introduit
-modifié
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-modifié
-introduit
-introduit
-
-Source publication
-BO/Abl. 52/2013
-BO/Abl. 44/2016
-RO/AGS 2018-067
-RO/AGS 2018-067
-RO/AGS 2019-051
-RO/AGS 2019-051
-RO/AGS 2019-051
-RO/AGS 2019-051
-RO/AGS 2019-051
-RO/AGS 2021-042
-RO/AGS 2021-042
-RO/AGS 2021-042
-
-800.104
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 18.12.2013 | 01.01.2014 | Acte législatif | première version | BO/Abl. 52/2013 |
+| 19.10.2016 | 01.01.2017 | Art. 5a | introduit | BO/Abl. 44/2016 |
+| 21.11.2018 | 01.01.2019 | Art. 3 al. 1, a) | modifié | RO/AGS 2018-067 |
+| 21.11.2018 | 01.01.2019 | Art. 3 al. 1, a <sup>bis</sup>) | introduit | RO/AGS 2018-067 |
+| 29.05.2019 | 01.07.2019 | Art. 3 al. 1, f) | introduit | RO/AGS 2019-051 |
+| 29.05.2019 | 01.07.2019 | Art. 3 al. 1, g) | introduit | RO/AGS 2019-051 |
+| 29.05.2019 | 01.07.2019 | Art. 5 al. 1, c) | modifié | RO/AGS 2019-051 |
+| 29.05.2019 | 01.07.2019 | Art. 5 al. 2 | introduit | RO/AGS 2019-051 |
+| 29.05.2019 | 01.07.2019 | Art. 11 al. 2 | introduit | RO/AGS 2019-051 |
+| 14.04.2021 | 01.04.2021 | Préambule | modifié | RO/AGS 2021-042 |
+| 14.04.2021 | 01.04.2021 | Titre 2.5a | introduit | RO/AGS 2021-042 |
+| 14.04.2021 | 01.04.2021 | Art. 9a | introduit | RO/AGS 2021-042 |
+| 27.11.2024 | 01.12.2024 | Préambule | modifié | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 1 al. 1 | modifié | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 1 al. 2 | modifié | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 2 al. 1 | modifié | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 3 al. 1 | modifié | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 3 al. 1, a) | modifié | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 3 al. 1, a <sup>bis</sup>) | modifié | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 3 al. 1, f) | modifié | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 3a | introduit | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 4 al. 1 | modifié | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 4 al. 1, d) | introduit | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 4a | introduit | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 4b | introduit | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 4c | introduit | RO/AGS 2024-138 |
 
 Tableau des modifications par disposition
-Elément
-Acte législatif
-Préambule
-Art. 3 al. 1, a)
-Art. 3 al. 1, a bis)
-Art. 3 al. 1, f)
-Art. 3 al. 1, g)
-Art. 5 al. 1, c)
-Art. 5 al. 2
-Art. 5a
-Titre 2.5a
-Art. 9a
-Art. 11 al. 2
 
-Adoption
-18.12.2013
-14.04.2021
-21.11.2018
-21.11.2018
-29.05.2019
-29.05.2019
-29.05.2019
-29.05.2019
-19.10.2016
-14.04.2021
-14.04.2021
-29.05.2019
-
-Entrée en vigueur
-01.01.2014
-01.04.2021
-01.01.2019
-01.01.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.01.2017
-01.04.2021
-01.04.2021
-01.07.2019
-
-Modification
-première version
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-
-Source publication
-BO/Abl. 52/2013
-RO/AGS 2021-042
-RO/AGS 2018-067
-RO/AGS 2018-067
-RO/AGS 2019-051
-RO/AGS 2019-051
-RO/AGS 2019-051
-RO/AGS 2019-051
-BO/Abl. 44/2016
-RO/AGS 2021-042
-RO/AGS 2021-042
-RO/AGS 2019-051
-
-9
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 18.12.2013 | 01.01.2014 | première version | BO/Abl. 52/2013 |
+| Préambule | 14.04.2021 | 01.04.2021 | modifié | RO/AGS 2021-042 |
+| Préambule | 27.11.2024 | 01.12.2024 | modifié | RO/AGS 2024-138 |
+| Art. 1 al. 1 | 27.11.2024 | 01.12.2024 | modifié | RO/AGS 2024-138 |
+| Art. 1 al. 2 | 27.11.2024 | 01.12.2024 | modifié | RO/AGS 2024-138 |
+| Art. 2 al. 1 | 27.11.2024 | 01.12.2024 | modifié | RO/AGS 2024-138 |
+| Art. 3 al. 1 | 27.11.2024 | 01.12.2024 | modifié | RO/AGS 2024-138 |
+| Art. 3 al. 1, a) | 21.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-067 |
+| Art. 3 al. 1, a) | 27.11.2024 | 01.12.2024 | modifié | RO/AGS 2024-138 |
+| Art. 3 al. 1, a <sup>bis</sup>) | 21.11.2018 | 01.01.2019 | introduit | RO/AGS 2018-067 |
+| Art. 3 al. 1, a <sup>bis</sup>) | 27.11.2024 | 01.12.2024 | modifié | RO/AGS 2024-138 |
+| Art. 3 al. 1, f) | 29.05.2019 | 01.07.2019 | introduit | RO/AGS 2019-051 |
+| Art. 3 al. 1, f) | 27.11.2024 | 01.12.2024 | modifié | RO/AGS 2024-138 |
+| Art. 3 al. 1, g) | 29.05.2019 | 01.07.2019 | introduit | RO/AGS 2019-051 |
+| Art. 3a | 27.11.2024 | 01.12.2024 | introduit | RO/AGS 2024-138 |
+| Art. 4 al. 1 | 27.11.2024 | 01.12.2024 | modifié | RO/AGS 2024-138 |
+| Art. 4 al. 1, d) | 27.11.2024 | 01.12.2024 | introduit | RO/AGS 2024-138 |
+| Art. 4a | 27.11.2024 | 01.12.2024 | introduit | RO/AGS 2024-138 |
+| Art. 4b | 27.11.2024 | 01.12.2024 | introduit | RO/AGS 2024-138 |
+| Art. 4c | 27.11.2024 | 01.12.2024 | introduit | RO/AGS 2024-138 |
+| Art. 5 al. 1, c) | 29.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-051 |
+| Art. 5 al. 2 | 29.05.2019 | 01.07.2019 | introduit | RO/AGS 2019-051 |
+| Art. 5a | 19.10.2016 | 01.01.2017 | introduit | BO/Abl. 44/2016 |
+| Titre 2.5a | 14.04.2021 | 01.04.2021 | introduit | RO/AGS 2021-042 |
+| Art. 9a | 14.04.2021 | 01.04.2021 | introduit | RO/AGS 2021-042 |
+| Art. 11 al. 2 | 29.05.2019 | 01.07.2019 | introduit | RO/AGS 2019-051 |

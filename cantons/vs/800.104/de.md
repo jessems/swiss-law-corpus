@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "800.104"
 title: "Beschluss betreffend die beim Vollzug des Gesundheitsgesetzes anfallenden Kosten"
 lang: "de"
-version: "2021-04-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/800.104/versions/2875/show_as_json"
+version: "2024-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/800.104/versions/3421/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19021"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>betreffend die beim Vollzug des Gesundheitsgesetzes anfallenden Kosten
 
-vom 18.12.2013 (Stand 01.04.2021)
+vom 18.12.2013 (Stand 01.12.2024)
 
 Der Staatsrat des Kantons Wallis
 
@@ -21,23 +21,19 @@ eingesehen das Bundesgesetz über die universitären Medizinalberufe vom 23. Jun
 
 eingesehen das Bundesgesetz über die Psychologieberufe vom 18. März 2011 (PsyG);
 
-eingesehen das Bundesgesetz über die Gesundheitsberufe vom 30. September 2016 (GesBG);
-
-eingesehen das Bundesgesetz über Arzneimittel und Medizinprodukte vom 15. Dezember 2000 (Heilmittelgesetz, HMG) und dessen Ausführungsbestimmungen;
+eingesehen das Bundesgesetz über die Gesundheitsberufe vom 30. September 2016 (GesBG); eingesehen das Bundesgesetz über Arzneimittel und Medizinprodukte vom 15. Dezember 2000 (Heilmittelgesetz, HMG) und dessen Ausführungsbestimmungen;
 
 eingesehen das Bundesgesetz über die Betäubungsmittel und die psychotropen Stoffe vom 3. Oktober 1951 (Betäubungsmittelgesetz, BetmG) und dessen Ausführungsbestimmungen;
 
 eingesehen das Gesundheitsgesetz vom 12. März 2020 (GG) und dessen Ausführungsbestimmungen, insbesondere was die Ausübung und die Beaufsichtigung der Gesundheitsberufe, den Betrieb von Krankenanstalten und -institutionen;
 
-eingesehen die Heilmittelverordnung vom 4. März 2009 und die Verordnung über biomedizinische Forschung am Menschen vom 4. März 2009;
+eingesehen die Heilmittelverordnung vom 4. März 2009;
 
 eingesehen Artikel 88 und folgende des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976 (VVRG);
 
 eingesehen das Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden vom 11. Februar 2009 (GTar);
 
-auf Antrag des für die Gesundheit zuständigen Departements,
-
-\*
+auf Antrag des für die Gesundheit zuständigen Departements, \*
 
 beschliesst:
 
@@ -45,13 +41,13 @@ beschliesst:
 
 ###### Art. 1 Allgemeine Bestimmungen
 
-<sup>1</sup> Der vorliegende Beschluss legt die zu beziehenden Gebühren und Spesen, insbesondere die Anwendung des Bundesgesetzes über die universitären Medizinalberufe vom 23. Juni 2006 (Medizinalberufegesetz, MedBG) und das Gesundheitsgesetz vom 14. Februar 2008 und dessen Ausführungsbestimmungen, fest.
+<sup>1</sup> Der vorliegende Beschluss legt die zu beziehenden Gebühren und Spesen, insbesondere die Anwendung des Bundesgesetzes über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) und das Gesundheitsgesetz (GG) und dessen Ausführungsbestimmungen, fest. \*
 
-<sup>2</sup> Für die im vorliegenden Beschluss nicht vorgesehenen Fälle finden sinngemäss die allgemeinen Bestimmungen des Gesetzes betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden vom 11. Februar 2009 (GTar), sowie die Bestimmungen über die Entschädigung der Experten und Mitglieder von Kommissionen Anwendung.
+<sup>2</sup> Für die im vorliegenden Beschluss nicht vorgesehenen Fälle finden sinngemäss die allgemeinen Bestimmungen des Gesetzes betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden (GTar), sowie die Bestimmungen über die Entschädigung der Experten und Mitglieder von Kommissionen Anwendung. \*
 
 ###### Art. 2 Zuständige Behörde
 
-<sup>1</sup> Sofern kein besonderes Gesetz Gegenteiliges vorsieht, ist das Departement für Gesundheit, Soziales und Kultur (nachfolgend: das Departement) befugt, die Gebühren, die in diesem Beschluss aufgeführt sind, zu erheben. Etwaige kantonale Stempelabgaben werden zusätzlich erhoben.
+<sup>1</sup> Sofern kein besonderes Gesetz Gegenteiliges vorsieht, ist das für die Gesundheit zuständige Departement (nachfolgend: das Departement) befugt, die Gebühren, die in diesem Beschluss aufgeführt sind, zu erheben. Etwaige kantonale Stempelabgaben werden zusätzlich erhoben. \*
 
 # 2 Gebührentarif
 
@@ -59,28 +55,45 @@ beschliesst:
 
 ###### Art. 3 Erteilung einer Bewilligung zur Berufsausübung für die Gesundheitsberufe
 
-<sup>1</sup> Nach Erteilung einer Bewilligung zur Berufsausübung im Sinne des Bundesgesetzes über die universitären Medizinalberufe vom 23. Juni 2006 (Medizinalberufegesetz, MedBG) werden folgende Gebühren erhoben:
+<sup>1</sup> Nach Erteilung einer Bewilligung zur Berufsausübung im Sinne des Medizinalberufegesetzes werden folgende Gebühren erhoben: \*
 
-- a) \* Ärzte mit einer Bewilligung zur selbstständigen Berufsausübung(der obligatorische Ausbildungskurs über die Kenntnisse des Walliser Gesundheitssystems, der von der Dienststelle für Gesundheitswesen organisiert wird, ist darin enthalten)
-- a <sup>bis</sup>) \* Apotheker, Zahnärzte und Chiropraktoren mit einer Bewilligung zur selbstständigen Berufsausübung
+- a) \* Ärzte und Zahnärzte mit einer Bewilligung in eigener fachlicher Verantwortung (der obligatorische Ausbildungskurs über die Kenntnisse des Walliser Gesundheitssystems, der von der Dienststelle für Gesundheitswesen organisiert wird, ist darin enthalten)
+- a <sup>bis</sup>) \* Apotheker und Chiropraktoren mit einer Bewilligung in eigener fachlicher Verantwortung
 - b) Ärzte, Apotheker, Zahnärzte und Chiropraktoren mit einer Bewilligung zur unselbstständigen Berufsausübung
 - c) Assistenzärzte und Assistenzchiropraktoren
 - d) Änderung der befristeten Bewilligung als Assistenzzahnarzt nach altem Recht in eine unbefristete Bewilligung zur unselbstständigen Berufsausübung
 - e) Verlängerung der Bewilligung
-- f) \* Verlängerung einer Bewilligung für die medizinischen Berufe, einschliesslich der Prüfung durch den Arzt
+- f) \* Verlängerung der Bewilligung nach 70. Lebensjahr für die medizinischen Berufe, einschliesslich der Prüfung durch den Arzt
 - g) \* Obligatorischer Kurs zur Kenntnis des Walliser Gesundheitssystems, organisiert von der Dienststelle für Gesundheitswesen
 
 <sup>2</sup> Wenn eine Gesundheitsfachperson, die bereits eine Bewilligung besitzt, aufgrund einer Statusänderung eine neue Bewilligung verlangt, wird die entsprechende Gebühr erhoben.
 
 <sup>3</sup> Für die Erteilung einer Unbedenklichkeitsbescheinigung wird eine Gebühr von 90 Franken erhoben. Diese ist im Voraus zu entrichten.
 
+###### Art. 3a \* Erteilung einer Zulassung zur Berufsausübung zu Lasten der obligatorischen Krankenpflegeversicherung für die Gesundheitsberufe
+
+<sup>1</sup> Bei der Erteilung einer Zulassung zur Berufsausübung zu Lasten der obligatorischen Krankenpflegeversicherung für die Gesundheitsberufe im Sinne des Medizinalberufegesetzes wird eine Gebühr von 300 Franken erhoben.
+
 ###### Art. 4 Erteilung einer Bewilligung für die übrigen Gesundheitsberufe
 
-<sup>1</sup> Für die Erteilung einer Bewilligung der übrigen Gesundheitsberufe im Sinne des das Gesundheitsgesetzes vom 14. Februar 2008 werden folgende Gebühren erhoben:
+<sup>1</sup> Für die Erteilung einer Bewilligung der übrigen Gesundheitsberufe im Sinne des Gesundheitsgesetzes werden folgende Gebühren erhoben: \*
 
 - a) Ambulanzpersonal, Ernährungsberater, Drogisten, Ergotherapeuten, Dentalhygieniker, Pflegefachfrauen/-männer, Logopäden/Orthophonisten, Optiker, Osteopathen, Fusspfleger/Podologen, Physiotherapeuten, Hebammen
 - b) Psychologen/Psychotherapeuten
 - c) Verlängerung der Bewilligung
+- d) \* Verlängerung der Bewilligung nach 70. Lebensjahr für andere Berufe, einschliesslich der Prüfung durch den Arzt
+
+###### Art. 4a \* Erteilung einer Zulassung zur Berufsausübung zu Lasten der obligatorischen Krankenpflegeversicherung für die übrigen Gesundheitsberufe
+
+<sup>1</sup> Bei der Erteilung einer Zulassung zur Berufsausübung zu Lasten der obligatorischen Krankenpflegeversicherung für die übrigen Gesundheitsberufe gemäss Gesundheitsgesetz wird eine Gebühr von 200 Franken erhoben.
+
+###### Art. 4b \* Erteilung einer Zulassung zur Berufsausübung zu Lasten der obligatorischen Krankenpflegeversicherung für Einrichtungen, die der ambulanten Krankenpflege durch Ärzte
+
+<sup>1</sup> Bei der Erteilung einer Zulassung zur Berufsausübung zu Lasten der obligatorischen Krankenpflegeversicherung für Einrichtungen die der ambulanten Krankenpflege durch Ärzte wird eine Gebühr von 300 Franken erhoben.
+
+###### Art. 4c \* Erteilung einer Zulassung zur Berufsausübung zu Lasten der obligatorischen Krankenpflegeversicherung für Einrichtungen, die der ambulanten Krankenpflege durch Organisationen für andere Gesundheitsfachpersonen
+
+<sup>1</sup> Bei der Erteilung einer Zulassung zur Berufsausübung zu Lasten der obligatorischen Krankenpflegeversicherung die der ambulanten Krankenpflege durch Organisationen für andere übrigen Gesundheitsfachpersonen wird eine Gebühr von 200 Franken erhoben.
 
 ## 2.2 Krankenanstalten und -institutionen
 
@@ -228,6 +241,20 @@ CSW BO/Abl. 52/2013
 | 14.04.2021 | 01.04.2021 | Ingress | geändert | RO/AGS 2021-042 |
 | 14.04.2021 | 01.04.2021 | Titel 2.5a | eingefügt | RO/AGS 2021-042 |
 | 14.04.2021 | 01.04.2021 | Art. 9a | eingefügt | RO/AGS 2021-042 |
+| 27.11.2024 | 01.12.2024 | Ingress | geändert | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 1 Abs. 1 | geändert | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 1 Abs. 2 | geändert | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 2 Abs. 1 | geändert | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 3 Abs. 1 | geändert | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 3 Abs. 1, a) | geändert | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 3 Abs. 1, a <sup>bis</sup>) | geändert | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 3 Abs. 1, f) | geändert | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 3a | eingefügt | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 4 Abs. 1 | geändert | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 4 Abs. 1, d) | eingefügt | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 4a | eingefügt | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 4b | eingefügt | RO/AGS 2024-138 |
+| 27.11.2024 | 01.12.2024 | Art. 4c | eingefügt | RO/AGS 2024-138 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -235,10 +262,24 @@ CSW BO/Abl. 52/2013
 |---|---|---|---|---|
 | Erlass | 18.12.2013 | 01.01.2014 | Erstfassung | BO/Abl. 52/2013 |
 | Ingress | 14.04.2021 | 01.04.2021 | geändert | RO/AGS 2021-042 |
+| Ingress | 27.11.2024 | 01.12.2024 | geändert | RO/AGS 2024-138 |
+| Art. 1 Abs. 1 | 27.11.2024 | 01.12.2024 | geändert | RO/AGS 2024-138 |
+| Art. 1 Abs. 2 | 27.11.2024 | 01.12.2024 | geändert | RO/AGS 2024-138 |
+| Art. 2 Abs. 1 | 27.11.2024 | 01.12.2024 | geändert | RO/AGS 2024-138 |
+| Art. 3 Abs. 1 | 27.11.2024 | 01.12.2024 | geändert | RO/AGS 2024-138 |
 | Art. 3 Abs. 1, a) | 21.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-067 |
+| Art. 3 Abs. 1, a) | 27.11.2024 | 01.12.2024 | geändert | RO/AGS 2024-138 |
 | Art. 3 Abs. 1, a <sup>bis</sup>) | 21.11.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-067 |
+| Art. 3 Abs. 1, a <sup>bis</sup>) | 27.11.2024 | 01.12.2024 | geändert | RO/AGS 2024-138 |
 | Art. 3 Abs. 1, f) | 29.05.2019 | 01.07.2019 | eingefügt | RO/AGS 2019-051 |
+| Art. 3 Abs. 1, f) | 27.11.2024 | 01.12.2024 | geändert | RO/AGS 2024-138 |
 | Art. 3 Abs. 1, g) | 29.05.2019 | 01.07.2019 | eingefügt | RO/AGS 2019-051 |
+| Art. 3a | 27.11.2024 | 01.12.2024 | eingefügt | RO/AGS 2024-138 |
+| Art. 4 Abs. 1 | 27.11.2024 | 01.12.2024 | geändert | RO/AGS 2024-138 |
+| Art. 4 Abs. 1, d) | 27.11.2024 | 01.12.2024 | eingefügt | RO/AGS 2024-138 |
+| Art. 4a | 27.11.2024 | 01.12.2024 | eingefügt | RO/AGS 2024-138 |
+| Art. 4b | 27.11.2024 | 01.12.2024 | eingefügt | RO/AGS 2024-138 |
+| Art. 4c | 27.11.2024 | 01.12.2024 | eingefügt | RO/AGS 2024-138 |
 | Art. 5 Abs. 1, c) | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-051 |
 | Art. 5 Abs. 2 | 29.05.2019 | 01.07.2019 | eingefügt | RO/AGS 2019-051 |
 | Art. 5a | 19.10.2016 | 01.01.2017 | eingefügt | BO/Abl. 44/2016 |
