@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.4"
 title: "Verkehrserschliessungsverordnung"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188476/de"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/247955/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22434"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Anlagen,
 d. Ausfahrten: die für die Benützung mit Fahrzeugen bestimmten Verbindungen zwischen einem Grundstück und einer Strasse,
 e. Strassenkörper: der Ober- und Unterbau sowie die weiteren nach
 der Strassengesetzgebung für den Bau und Betrieb der Strasse erforderlichen Bestandteile,
-1. 7. 20 - 109
+1. 1. 25 - 127
 
 1
 
@@ -136,7 +136,7 @@ Anforderungen
 2 Für die Bestimmung der Zufahrtsart ist das voraussichtliche Verkehrsaufkommen aufgrund der Nutzung mit Wohneinheiten gemäss den
 Ausgangswerten in Anhang 1 massgebend. Andere Nutzweisen werden
 nach Massgabe des voraussichtlichen Verkehrsaufkommens in Wohneinheiten umgerechnet.
-1. 7. 20 - 109
+1. 1. 25 - 127
 
 3
 
@@ -233,7 +233,7 @@ b. mindestens 2,65 m im Bereich von Trottoirs, Fuss- und Velowegen.
 2 Der Lichtraum ist dauernd freizuhalten. Baulinien-, Abstands- und
 Sondergebrauchsvorschriften bleiben vorbehalten.
 
-1. 7. 20 - 109
+1. 1. 25 - 127
 
 5
 
@@ -300,18 +300,26 @@ Verkehrserschliessungsverordnung (VErV)
 
 2 Fehlt in Strassenabschnitten ein normgerechter Schutz für Fussgängerinnen und Fussgänger, kann zur Gewährleistung der Verkehrssicherheit die Einhaltung eines Abstandes von bis zu 0,5 m angeordnet werden.
 
-§ 27. 1 Bei Pflanzen gelten folgende Abstände von der Strassen- Abstände von
+§ 27.5 1 Für Bäume gelten folgende Abstände, gemessen ab der Abstände von
 Pflanzen
-grenze:
-a. bei Bäumen 4 m, gemessen ab der Mitte des Stammes,
-b. bei anderen Pflanzen ein Abstand, bei dem sie nicht in den Lichtraum hineinragen, bei Sträuchern und Hecken aber mindestens 0,5 m.
-2 Der Abstand von Bäumen kann auf 2 m verringert werden:
-a. gegenüber Fusswegen, freigeführten Trottoirs, Velowegen und Strassen, die vorwiegend dem Quartierverkehr oder dem Verkehr der Anwohnerinnen und Anwohner dienen,
-b. im Interesse des Ortsbildes.
-3 Der Werkträger kann die Verringerung des Abstandes von einem
+Mitte des Stammes:
+a. im
+a. 2 m gegenüber der Strassengrenze innerorts,
+Allgemeinen
+b. 4 m gegenüber der Strassengrenze ausserorts,
+c. 0,5 m gegenüber Fusswegen, freigeführten Trottoirs und Velowegen.
+2 Bei anderen Pflanzen gilt ein Abstand, bei dem sie nicht in den
+Lichtraum hineinragen, bei Sträuchern und Hecken aber mindestens
+0,5 m, gemessen ab der Stockmitte.
+§ 27 a.4 1 Werden die Anforderungen an die Verkehrssicherheit, b. Verringerung
+insbesondere die Sichtweiten und die Lichtraumprofile, eingehalten,
+kann der Abstand von Bäumen verringert werden:
+a. innerorts, sofern der Strassenkörper und die Leitungen nicht beeinträchtigt werden,
+b. ausserorts im Interesse des Orts- oder des Landschaftsschutzes auf
+2 m.
+2 Der Werkträger kann die Verringerung des Abstandes von einem
 Unterhaltsvertrag abhängig machen.
-4 In den Fällen von Abs. 2 kann die entschädigungslose Beseitigung
-von Bäumen verlangt werden, wenn die Verkehrssicherheit nicht gewährleistet ist.
+3 Ist die Verkehrssicherheit nicht mehr gewährleistet, kann die entschädigungslose Beseitigung der Bäume angeordnet werden.
 § 28. Bei Mauern, geschlossenen Einfriedigungen und dichter Be- Abstände auf
 pflanzung von über 0,8 m Höhe an der Innenseite von Kurven kann aus der Innenseite
 Gründen der Verkehrssicherheit ein angemessener Abstand verlangt von Kurven
@@ -324,6 +332,14 @@ a. Ausstattungen und Ausrüstungen für den bestimmungsgemässen
 Gebrauch der Strasse,
 b. inventarisierte Schutzobjekte bei Strassen und Plätzen.
 
+1. 1. 25 - 127
+
+7
+
+700.4
+
+Verkehrserschliessungsverordnung (VErV)
+
 E. Übergangsbestimmung
 Diese Verordnung gilt für alle Bauvorhaben, die nach ihrem Inkrafttreten bei den örtlichen Baubehörden eingereicht werden.
 
@@ -332,9 +348,12 @@ Diese Verordnung gilt für alle Bauvorhaben, die nach ihrem Inkrafttreten bei de
 OS 75, 281; Begründung siehe ABl 2019-05-03. §§ 1–4 und 26–29 vom Kantonsrat am 20. April 2020 genehmigt.
 2 Inkrafttreten: 1. Juni 2020.
 3 LS 700.1.
-1. 7. 20 - 109
+4 Eingefügt durch RRB vom 14. September 2022 (OS 79, 429; ABl 2022-09-30).
+In Kraft seit 1. Dezember 2024.
+5 Fassung gemäss RRB vom 14. September 2022 (sOS 79, 429; ABl 2022-09-30).
+In Kraft seit 1. Dezember 2024.
 
-7
+8
 
 700.4
 
@@ -423,9 +442,9 @@ befahrbar bei Ausweichstellen)4
 
 Erschliessungsstrasse
 
-bis 600 (12002)
-
 Typ 1
+
+bis 600 (12002)
 
 LW/PW
 
@@ -474,7 +493,7 @@ mindestens 3,5 m
 7 einschliesslich Fläche teilweise befahrbarer Fussgängerschutz bei Ausweichstellen (Typ 3) oder Begegnungszone (Typ 2)
 8 nach Massgabe der Verkehrsanordnungen
 
-8
+1. 1. 25 - 127
 
 Abkürzungen:
 WE Wohneinheiten
@@ -485,6 +504,8 @@ R Radius in der Achse
 B Bankett begehbar
 (mindestens 0,3 m)
 T Trottoir mindestens 2 m
+
+9
 
 700.4
 
@@ -693,9 +714,7 @@ Sichtbereiche (m)1
 Die Sichtbereiche müssen vertikal in einem Bereich zwischen 0,8 m und 2,65 m bei Trottoirs, Fuss- und Velowegen bzw.
 in den übrigen Fällen 3 m frei sein.
 
-1. 7. 20 - 109
-
-9
+10
 
 700.4
 
@@ -744,16 +763,18 @@ Mauer
 
 h: 2,65 m
 
+1. 1. 25 - 127
+
 Fahrbahn b
 Strassengebiet
-
-10
 
 Strassengrenze
 
 Strassengrenze
 
 Trottoir
+
+11
 
 700.4
 
@@ -797,17 +818,15 @@ Beobachtungsdistanz
 
 Einlenkradius
 
-1. 7. 20 - 109
+12
+
+Breite
 
 de s s
 h
 nze
 Gre tbereic
 Sich
-
-Breite
-
-11
 
 700.4
 
@@ -846,4 +865,6 @@ Achslast höchstens
 
 20 t
 
-12
+1. 1. 25 - 127
+
+13
