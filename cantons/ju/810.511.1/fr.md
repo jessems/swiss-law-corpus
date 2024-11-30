@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "810.511.1"
 title: "Ordonnance concernant les unités de soins psychiatriques"
 lang: "fr"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/210098/fr"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/248001/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9293"
 format: "pdf"
 ---
@@ -146,31 +146,29 @@ Art. 1114)
 SECTION 3 : Direction administrative et médicale
 Centre médicopsychologique
 
-Art. 129)19) 1 La direction administrative et financière du Centre médicopsychologique est assumée par l'administrateur des unités de soins
-psychiatriques.
-2 Le
+Art. 1220) 1 La direction administrative et financière du Centre médicopsychologique est assumée par l'administrateur des unités de soins
+psychiatriques. Ce dernier est assisté par un secrétaire général.
+2 La responsabilité médicale des prestations fournies par les unités de
 
-médecin-chef du CMPEA assume la responsabilité médicale des
-prestations destinées aux enfants et adolescents.
-3 Le
-
-médecin-chef du CMPA assume la responsabilité médicale des
-prestations destinées aux adultes.
+soins psychiatriques est assumée par le directeur médical ou, à défaut,
+par les médecins-chefs des unités de soins psychiatriques pour leur
+unité.
+3 Chaque unité de soins psychiatriques est dirigée par un médecin-chef.
 
 3
 
 810.511.1
 
-4 Un comité de coordination, présidé par l'administrateur des unités de
+4 Un comité de direction, présidé par l'administrateur des unités de soins
 
-soins psychiatriques, et formé en outre des médecins-chefs des unités
-de soins psychiatriques assume les tâches d'organisation et de
-coordination assignées au Centre médico-psychologique.
+psychiatriques, et formé en outre du directeur médical, du secrétaire
+général et des collaborateurs desdites unités occupant une fonction de
+cadre, assume les tâches d'organisation et de coordination assignées au
+Centre médico-psychologique.
 Unités de soins
 psychiatriques
 
-Art. 13 1 Le médecin-chef de chaque unité de soins psychiatriques en
-assume, de manière indépendante, la direction médicale.
+Art. 13 1 …21)
 2 …10)
 3
 
@@ -202,51 +200,51 @@ avantageuse sur le plan financier.
 3 Demeure réservé le financement des unités confiées à des tiers.16)
 
 Personnel
-a) Médecinschefs,
-administrateur
+a) Administrateur, directeur
+médical,
+médecins-chefs
 
-Art. 15 1 Le Gouvernement nomme l'administrateur et les médecinschefs des unités psychiatriques dont la gestion n'est pas confiée à des
-tiers.12)16)
+Art. 1520) 1 Le Gouvernement nomme l'administrateur, le directeur
+médical, les médecins-chefs des unités de soins psychiatriques dont la
+gestion n'est pas confiée à des tiers.
 
 4
 
 810.511.1
 
-2 Les rapports de service
+2 Les rapports de service entre l'Etat et les personnes citées à l'alinéa 1
 
-entre l'Etat et l'administrateur des unités de
-soins psychiatriques, ainsi que ceux entre l'Etat et les médecins-chefs
-des unités de soins psychiatriques, sont réglés par un contrat de droit
-administratif.12)19)
-L’administrateur et les médecins-chefs des unités de soins
-psychiatriques sont soumis aux règles du statut du personnel des
-institutions jurassiennes de soins et des services d'aide et de soins à
-domicile.19)
+sont réglés par un contrat de droit administratif.
 3
 
-b) Autres
+Celles-ci sont soumises aux règles du statut du personnel des
+institutions jurassiennes de soins et des services de soins à domicile.
+b) Secrétaire
+général,
+personnel
+médical et
+soignant et
+autres
 collaborateurs
 
-Art. 16 1 Les collaborateurs des unités de soins psychiatriques sont
-engagés sur la base d’un contrat de droit administratif.19)
-2
+Art. 1620) 1 Le Département nomme le secrétaire général.
+2 Il nomme également
 
-Pour les collaborateurs non médecins, le contenu du contrat
-correspond aux règles du statut du personnel des institutions
-jurassiennes de soins et des services d’aide et de soins à domicile.
-3
+le personnel médical et soignant, ainsi que les
+autres collaborateurs des unités de soins psychiatriques, sur proposition
+de l'administrateur et du directeur médical ou, à défaut, des médecinschefs.
+3 Ceux-ci sont engagés par un contrat de droit administratif, exceptés les
 
-Les chefs de clinique et médecins-assistants sont engagés par un
-contrat de droit administratif qui s’inspire du contrat-type de travail pour
-les médecins-assistants7).
-4 Les temporaires, auxiliaires et stagiaires sont engagés sur la base d’un
+temporaires, les auxiliaires et les stagiaires qui sont engagés sur la base
+d’un contrat de travail relevant du Code des obligations8).
+4 Pour le personnel non médical, le contenu du contrat correspond aux
 
-contrat de travail relevant du Code des obligations8).
-5
+règles du statut du personnel des institutions jurassiennes de soins et
+des services d’aide et de soins à domicile.
+5 Pour les chefs de clinique et les médecins-assistants, le contenu du
 
-Le personnel médical et soignant est engagé par le chef du
-Département sur proposition du ou des médecins-chefs et de
-l’administrateur des unités de soins psychiatriques.
+contrat s'inspire du contrat-type de travail du 5 mai 1971 pour les
+médecins-assistants7).
 c) Création de
 postes
 
@@ -355,6 +353,10 @@ la protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 
 en vigueur depuis le 1er novembre 2021
 19) Nouvelle teneur selon le ch. I de l'ordonnance du 28 septembre 2021, en vigueur
 depuis le 1er novembre 2021
+20) Nouvelle teneur selon le ch. I de l'ordonnance du 22 octobre 2024, en vigueur depuis
+le 1er décembre 2024
+21) Abrogé par le ch. I de l'ordonnance du 22 octobre 2024, en vigueur depuis le
+1er décembre 2024
 
 7
 
