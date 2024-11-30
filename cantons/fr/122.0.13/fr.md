@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/236398/fr"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/247933/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.13
 Ordonnance désignant les unités administratives des
 Directions du Conseil d'Etat et de la Chancellerie d'Etat
-du 09.07.2002 (version entrée en vigueur le 01.03.2024)
+du 09.07.2002 (version entrée en vigueur le 01.12.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 71 al. 1 let. b et c et 51 al. 3 de la loi du 16 octobre 2001 sur
@@ -92,17 +92,16 @@ Direction des institutions, de l'agriculture et des forêts (DIAF)
 1
 La Direction des institutions, de l'agriculture et des forêts comprend les unités administratives subordonnées suivantes:
 a) le Secrétariat général (SG-DIAF);
-b) le Service des affaires institutionnelles, des naturalisations et de l'état
-civil (SAINEC);
+b) le Service de l'état civil et des naturalisation (SENa);
 c) le Service des communes (SCom);
 d) …
+e) le Service de la sécurité alimentaire et des affaires vétérinaires (SAAV);
 2
 
 Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
-e) le Service de la sécurité alimentaire et des affaires vétérinaires (SAAV);
 f)
 …
 g) le Service des forêts et de la nature (SFN).
@@ -140,13 +139,13 @@ La Direction de la santé et des affaires sociales comprend les unités administ
 a) le Secrétariat général (SG-DSAS);
 b) le Service de la santé publique (SSP);
 c) le Service du médecin cantonal (SMC);
+d) le Service dentaire scolaire (SDS);
 3
 
 Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
-d) le Service dentaire scolaire (SDS);
 e) …
 f)
 …
@@ -607,6 +606,8 @@ Annexe 1
 08.11.2022
 08.11.2022
 20.02.2024
+05.11.2024
+05.11.2024
 
 Art. 4 al. 2, c)
 Annexe 1
@@ -633,6 +634,8 @@ Art. 7 al. 1, a)
 Art. 2 al. 1, c)
 Annexe 1
 Art. 6 al. 1, g)
+Art. 3 al. 1, b)
+Annexe 1
 
 Type de
 modification
@@ -684,6 +687,8 @@ modifié
 modifié
 contenu modifié
 modifié
+modifié
+contenu modifié
 
 8
 
@@ -740,6 +745,8 @@ Source (ROF depuis 2002)
 01.12.2022
 01.12.2022
 01.03.2024
+01.12.2024
+01.12.2024
 
 2021_103
 2021_103
@@ -766,6 +773,8 @@ Source (ROF depuis 2002)
 2022_113
 2022_113
 2024_016
+2024_087
+2024_087
 
 2012_023
 2012_023
@@ -829,6 +838,7 @@ Art. 3
 Art. 3
 Art. 3
 Art. 3
+Art. 3 al. 1, b)
 Art. 3 al. 1, d)
 Art. 3 al. 1, g)
 Art. 3 al. 2, c)
@@ -840,7 +850,6 @@ Art. 4
 Art. 4 al. 1
 Art. 4 al. 1, a)
 Art. 4 al. 2, c)
-Art. 5
 Art. 5
 Art. 5
 Art. 5
@@ -881,6 +890,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 modifié
 modifié
@@ -892,7 +902,6 @@ titre modifié
 modifié
 modifié
 introduit
-modifié
 modifié
 modifié
 modifié
@@ -932,6 +941,7 @@ Adoption
 15.09.2009
 03.12.2012
 16.03.2015
+05.11.2024
 14.12.2021
 02.04.2019
 14.12.2021
@@ -947,7 +957,6 @@ Adoption
 21.12.2004
 10.12.2007
 11.02.2008
-19.05.2009
 
 9
 
@@ -986,6 +995,7 @@ vigueur
 01.01.2010
 01.01.2013
 01.04.2015
+01.12.2024
 01.01.2022
 01.04.2019
 01.01.2022
@@ -1001,7 +1011,6 @@ vigueur
 01.01.2005
 01.01.2008
 01.01.2008
-01.06.2009
 
 Source (ROF depuis 2002)
 2002_078
@@ -1037,6 +1046,7 @@ Source (ROF depuis 2002)
 2009_102
 2012_115
 2015_025
+2024_087
 2021_186
 2019_023
 2021_186
@@ -1052,12 +1062,12 @@ Source (ROF depuis 2002)
 2004_166
 2007_126
 2008_016
-2009_057
 
 122.0.13
 
 Unités administratives des Directions et de la Chancellerie – O
 Elément touché
+Art. 5
 Art. 5
 Art. 5
 Art. 5
@@ -1106,9 +1116,11 @@ Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
+Annexe 1
 
 Type de
 modification
+modifié
 modifié
 modifié
 modifié
@@ -1157,11 +1169,13 @@ contenu modifié
 contenu modifié
 contenu modifié
 contenu modifié
+contenu modifié
 
 Adoption
 
 Source (ROF depuis 2002)
 
+19.05.2009
 15.09.2009
 28.02.2012
 04.11.2014
@@ -1209,6 +1223,7 @@ Source (ROF depuis 2002)
 
 Entrée en
 vigueur
+01.06.2009
 01.01.2010
 01.01.2012
 01.01.2015
@@ -1258,19 +1273,23 @@ vigueur
 14.12.2021
 31.01.2022
 08.11.2022
+05.11.2024
 
 01.10.2020
 01.01.2022
 01.01.2022
 01.12.2022
+01.12.2024
 
 2021_103
 2021_186
 2022_010
 2022_113
+2024_087
 
 10
 
+2009_057
 2009_102
 2012_017
 2014_080
@@ -1315,6 +1334,12 @@ vigueur
 2016_149
 2017_107
 2019_023
+
+Unités administratives des Directions et de la Chancellerie – O
+
+11
+
+122.0.13
 
 Unités administratives des Directions et de la Chancellerie – O
 
