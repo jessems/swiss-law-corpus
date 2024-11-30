@@ -4,8 +4,8 @@ sr: "0.654.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/785"
 title: "Accordo multilaterale del 27 gennaio 2016 tra autorità competenti concernente lo scambio di rendicontazioni Paese per Paese"
 lang: "it"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20240901/it/xml/fedlex-data-admin-ch-eli-cc-2017-785-20240901-it-xml-2.xml"
+version: "2024-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20241201/it/xml/fedlex-data-admin-ch-eli-cc-2017-785-20241201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo multilaterale <br>tra autorità competenti concernente lo scambio <br>di
 
 Concluso il 27 gennaio 2016<br>Approvato dall’Assemblea federale il 16 giugno 2017[^1]<br>Entrato in vigore il 1° dicembre 2017
 
-(Stato 1° settembre 2024)
+(Stato 1° dicembre 2024)
 
 Considerato che le Giurisdizioni dei firmatari dell’Accordo multilaterale tra autorità competenti concernente lo scambio di rendicontazioni Paese per Paese («Accordo») sono le Parti della Convenzione sulla reciproca assistenza amministrativa in materia fiscale o della stessa Convenzione sulla reciproca assistenza amministrativa in materia fiscale così come emendata dal Protocollo («Convenzione»)[^2] oppure i territori compresi da questa Convenzione o che hanno firmato o espresso la loro intenzione di firmare la Convenzione e riconosciuto che la Convenzione deve essere in vigore ed effettiva nei loro confronti prima che vi sia il primo scambio automatico delle rendicontazioni Paese per Paese;
 
@@ -148,7 +148,7 @@ Salvo se stabilito diversamente nell’Accordo, il Segretariato dell’Organo di
 
 Fatto in francese e in inglese, entrambi i testi facenti ugualmente fede.
 
-Campo d’applicazione il 1° settembre 2024
+Campo d’applicazione il 1° dicembre 2024
 
 La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra autorità competenti concernente lo scambio di rendicontazioni Paese per Paese verso gli Stati e i territori seguenti conformemente al paragrafo 2 della sezione 8 del presente Accordo:
 
@@ -159,6 +159,7 @@ La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra aut
 | Anguilla | 1° gennaio 2018* |
 | Arabia Saudita | 1° gennaio 2018 |
 | Argentina | 1° gennaio 2018** |
+| Armenia | 1° gennaio 2026 |
 | Aruba | 1° gennaio 2019 |
 | Australia | 1° gennaio 2018** |
 | Austria | 1° gennaio 2018** |
@@ -185,9 +186,10 @@ La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra aut
 | Danimarca | 1° gennaio 2018** |
 | Emirati Arabi Uniti | 1° gennaio 2019* |
 | Estonia | 1° gennaio 2018** |
-| Færøer | 1° gennaio 2024 |
+| Fær Øer, Isole | 1° gennaio 2024 |
 | Finlandia | 1° gennaio 2018** |
 | Francia | 1° gennaio 2018** |
+| Georgia | 1° gennaio 2025 |
 | Germania | 1° gennaio 2018** |
 | Giappone | 1° gennaio 2018** |
 | Gibilterra | 1° gennaio 2018 |
@@ -217,6 +219,7 @@ La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra aut
 | Maurizio | 1° gennaio 2018 |
 | Messico | 1° gennaio 2018** |
 | Monaco | 1° gennaio 2018 |
+| Montenegro | 1° gennaio 2024 |
 | Montserrat | 1° gennaio 2024* |
 | Nigeria | 1° gennaio 2018* |
 | Norvegia | 1° gennaio 2018** |

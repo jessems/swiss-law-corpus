@@ -4,8 +4,8 @@ sr: "0.654.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/785"
 title: "Multilaterale Vereinbarung vom 27. Januar 2016 der zuständigen Behörden über den Austausch länderbezogener Berichte"
 lang: "de"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20240901/de/xml/fedlex-data-admin-ch-eli-cc-2017-785-20240901-de-xml-2.xml"
+version: "2024-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20241201/de/xml/fedlex-data-admin-ch-eli-cc-2017-785-20241201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 16. Juni 2017[^1]
 
 In Kraft getreten am 1. Dezember 2017
 
-(Stand am 1. September 2024)
+(Stand am 1. Dezember 2024)
 
 In der Erwägung, dass die Staaten der Unterzeichner der Multilateralen Vereinbarung der zuständigen Behörden über den Austausch länderbezogener Berichte («Vereinbarung») Vertragsparteien des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen oder des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen in der durch das Protokoll geänderten Fassung («Amtshilfeübereinkommen»)[^2] oder darunter fallende Hoheitsgebiete sind oder das Amtshilfeübereinkommen unterzeichnet oder ihre entsprechende Absicht bekundet haben und anerkennen, dass das Amtshilfeübereinkommen vor dem Beginn des automatischen Austauschs länderbezogener Berichte für sie in Kraft und wirksam sein muss;
 
@@ -152,7 +152,7 @@ Sofern die Vereinbarung nichts anderes vorsieht, benachrichtigt das Sekretariat 
 
 Geschehen in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist.
 
-Geltungsbereich am 1. September 2024
+Geltungsbereich am 1. Dezember 2024
 
 Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung der zuständigen Behörden über den Austausch länderbezogener Berichte in Bezug auf die folgenden Staaten und Gebiete gebunden, gemäss Abschnitt 8 Absatz 2 dieser Vereinbarung:
 
@@ -162,6 +162,7 @@ Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung der zust�
 | Andorra | 1. Januar 2018 |
 | Anguilla | 1. Januar 2018* |
 | Argentinien | 1. Januar 2018** |
+| Armenien | 1. Januar 2026 |
 | Aruba | 1. Januar 2019 |
 | Australien | 1. Januar 2018** |
 | Aserbaidschan | 1. Januar 2018 |
@@ -184,6 +185,7 @@ Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung der zust�
 | Färöer | 1. Januar 2024 |
 | Finnland | 1. Januar 2018** |
 | Frankreich | 1. Januar 2018** |
+| Georgien | 1. Januar 2025 |
 | Gibraltar | 1. Januar 2018 |
 | Griechenland | 1. Januar 2018** |
 | Grossbritannien | 1. Januar 2018** |
@@ -217,6 +219,7 @@ Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung der zust�
 | Mauritius | 1. Januar 2018 |
 | Mexiko | 1. Januar 2018** |
 | Monaco | 1. Januar 2018 |
+| Montenegro | 1. Januar 2024 |
 | Montserrat | 1. Januar 2024* |
 | Neuseeland | 1. Januar 2018** |
 | Niederlande | 1. Januar 2018** |
