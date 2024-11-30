@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "610.11"
 title: "Ausführungsreglement zum Gesetz über den Finanzhaushalt des Staates"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220439/de"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/248079/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4936"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 610.11
 Ausführungsreglement zum Gesetz über den Finanzhaushalt
 des Staates (FHR)
-vom 12.03.1996 (Fassung in Kraft getreten am 01.01.2022)
+vom 12.03.1996 (Fassung in Kraft getreten am 01.12.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 25. November 1994 über den Finanzhaushalt des
@@ -207,7 +207,10 @@ neu bewertet. Sie können auf- oder abgewertet werden.
 Ist bei einem Vermögenswert des Finanzvermögens eine dauerhafte Wertminderung absehbar, so ist dessen bilanzierter Wert sofort abzuwerten.
 3
 Die Neubewertung erfolgt grundsätzlich zum Verkehrswert am Bilanzstichtag.
-3.2 Staatsrechnung
+3.2
+
+Staatsrechnung
+
 Art. 8
 Investitionen (Art. 21 FHG) – Begriff
 1
@@ -253,8 +256,7 @@ Vor der Einführung der Kostenrechnung muss die Finanzverwaltung informiert werd
 Art. 12
 Abschreibungen (Art. 27 FHG)
 1
-Das Verwaltungsvermögen wird in der Regel auf dem Restbuchwert am
-Ende des laufenden Jahres abgeschrieben.
+Das Verwaltungsvermögen wird in der Regel auf dem Restbuchwert am Ende des laufenden Jahres abgeschrieben.
 2
 Es gelten folgende Abschreibungssätze und maximale Abschreibungsdauer:
 Art der Vermögensgüter
@@ -620,10 +622,11 @@ Franken betragen.
 Der Staatsrat überprüft die Zuweisung der Mittel aus dem Infrastrukturfonds
 im Rahmen des Legislaturfinanzplans. Er nimmt gegebenenfalls die notwendigen Anpassungen vor und informiert die Finanz- und Geschäftsprüfungskommission darüber.
 6
+6.1
 
 Finanzkompetenzen (siehe Anhang 2)
+Eingehen von Ausgabenverpflichtungen
 
-6.1 Eingehen von Ausgabenverpflichtungen
 Art. 25
 Begriff
 1
@@ -693,6 +696,7 @@ und 29 ganz oder teilweise entziehen.
 2
 Eine Direktion kann die Finanzkompetenzen, die sie einer Dienststelle oder
 einer Anstalt übertragen hat, jederzeit ganz oder teilweise entziehen.
+
 14
 
 610.11
@@ -703,8 +707,11 @@ Der Entscheid über den Entzug der Befugnisse wird der Finanzverwaltung
 und dem Finanzinspektorat mitgeteilt.
 3
 
-6.2 Zeichnung der Zahlungsanweisungen und der
+6.2
+
+Zeichnung der Zahlungsanweisungen und der
 Einnahmenverzeichnisse
+
 Art. 33
 Kontrolle
 1
@@ -1225,6 +1232,7 @@ Beschluss
 21.12.2010
 04.11.2014
 14.12.2021
+10.12.2024
 
 Berührtes Element
 Art. 14
@@ -1250,6 +1258,7 @@ Anhang 1
 Anhang 2
 Art. 1
 Art. 1 Abs. 3, d)
+Anhang 1
 
 Änderungstyp
 geändert
@@ -1275,6 +1284,7 @@ eingefügt
 Inhalt geändert
 geändert
 geändert
+Inhalt geändert
 
 Inkrafttreten
 01.01.2011
@@ -1300,6 +1310,7 @@ Inkrafttreten
 01.01.2011
 01.01.2015
 01.01.2022
+01.12.2024
 
 Quelle (ASF seit 2002)
 2010_161
@@ -1325,6 +1336,7 @@ Quelle (ASF seit 2002)
 2010_161
 2014_080
 2021_186
+2024_102
 
 Inkrafttreten
 01.07.1996
@@ -1348,7 +1360,6 @@ Inkrafttreten
 01.01.2003
 01.01.2011
 01.01.2011
-01.01.2011
 
 Quelle (ASF seit 2002)
 BL/AGS 1996 f 149 / d 151
@@ -1370,7 +1381,6 @@ BL/AGS 1996 f 149 / d 151
 2010_161
 2010_161
 2002_120
-2010_161
 2010_161
 2010_161
 
@@ -1397,7 +1407,6 @@ Art. 10
 Art. 11
 Art. 12
 Art. 13
-Art. 13a
 
 Änderungstyp
 Grunderlass
@@ -1421,7 +1430,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 
 Beschluss
 12.03.1996
@@ -1445,7 +1453,6 @@ Beschluss
 14.11.2002
 21.12.2010
 21.12.2010
-21.12.2010
 
 21
 
@@ -1453,6 +1460,7 @@ Beschluss
 
 Finanzhaushalt des Staates – R
 Berührtes Element
+Art. 13a
 Art. 14
 Art. 17
 Abschnitt 5
@@ -1501,10 +1509,11 @@ Art. 51
 Art. 53
 Art. 54
 Anhang 1
-Anhang 2
+Anhang 1
 Anhang 2
 
 Änderungstyp
+eingefügt
 geändert
 geändert
 geändert
@@ -1553,10 +1562,11 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
-Titel und Inhalt geändert
 Inhalt geändert
+Titel und Inhalt geändert
 
 Beschluss
+21.12.2010
 21.12.2010
 21.12.2010
 21.12.2010
@@ -1605,9 +1615,13 @@ Beschluss
 21.12.2010
 21.12.2010
 21.12.2010
+10.12.2024
 14.11.2002
 
+22
+
 Inkrafttreten
+01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1656,9 +1670,11 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.12.2024
 01.01.2003
 
 Quelle (ASF seit 2002)
+2010_161
 2010_161
 2010_161
 2010_161
@@ -1707,25 +1723,40 @@ Quelle (ASF seit 2002)
 2010_161
 2010_161
 2010_161
+2024_102
 2002_120
 
+610.11
+
+Finanzhaushalt des Staates – R
+Berührtes Element
+Anhang 2
+
+Änderungstyp
+Inhalt geändert
+
+Beschluss
 21.12.2010
 
+23
+
+Inkrafttreten Quelle (ASF seit 2002)
 01.01.2011
-
 2010_161
-
-22
 
 610.11
 
 Finanzhaushalt des Staates – R
 
 ANHANG 1
-Liste der gebunden Ausgaben gemäss Artikel 18 Abs. 2bis
+Liste der gebundenen Ausgaben gemäss Artikel 18 Abs. 2bis
 Kontonummer
 
 Bezeichnung
+
+3610.001
+
+Kantonsbeteiligung am Bahninfrastrukturfonds
 
 3611.000
 
@@ -1741,9 +1772,10 @@ immatrikulierte Studenten aus dem Kanton Freiburg
 Beiträge für Lehrlinge, die den Unterricht ausserhalb des
 Kantons besuchen
 
-3611.004
+3611.003
 
-Beiträge für Spitaleinweisungen ausserhalb des Kantons
+Beiträge für den Besuch von höheren Fachschulen ausserhalb
+des Kantons
 
 3611.005
 
@@ -1762,20 +1794,26 @@ Beiträge für den Besuch der Fachhochschulen
 
 Beitrag an das Interkantonale Gymnasium der Region Broye
 
-3611.010
-
-Sozialhilfe für in anderen Kantonen wohnhafte Freiburger
-
 3611.012
 
 Beiträge an landwirtschaftliche Lehranstalten
+
+3611.400
+
+Beiträge für ausserkantonale Spitalaufenthalte in einem
+öffentlichen Spital
+
+3611.500
+
+Beiträge für ausserkantonale Spitalaufenthalte in einem
+Privatspital
 
 3633.002
 
 Kantonsanteil an der Finanzierung der eidgenössischen
 Familienzulagen in der Landwirtschaft
 
-3633.007
+3633.004
 
 Kantonsanteil
 an
@@ -1786,26 +1824,41 @@ Arbeitslosenversicherung
 Beteiligung an den Betriebskosten des Interkantonalen Spitals
 der Broye
 
+3634.020
+
+Leistungen KVG HFR zu Lasten des Staates
+
+3634.030
+
+KVG-Leistungen des FNPG zu Lasten des Staates
+
 3636.009
 
-Kantonsbeiträge
-für
-behinderte
-Sonderschulen ausserhalb des Kantons
+Kantonsbeiträge für behinderte Minderjährige in Sonderschulen
+ausserhalb des Kantons
 
 3636.011
 
 Kantonsbeiträge für schwererziehbare Minderjährige
 Erziehungsheimen ausserhalb des Kantons
 
+1
+
+der
+
+Finanzierung
+
+der
+
+in
+
+610.11
+
+Finanzhaushalt des Staates – R
 3636.014
 
 Kantonsbeiträge für erwachsene Behinderte in Heimen
 ausserhalb des Kantons
-
-3637.207
-
-Sozialhilfe für im Ausland wohnhafte Freiburger
 
 3637.209
 
@@ -1815,18 +1868,19 @@ AHV-Ergänzungsleistungen
 
 IV-Ergänzungsleistungen
 
-der
-
-1
+3637.216
 
 Finanzierung
+der
+Krankenversicherung
 
-Minderjährige
+Zahlungsausstände
+
+2
+
+in
 
 der
-
-in
-in
 
 610.11
 
