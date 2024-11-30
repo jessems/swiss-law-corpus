@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "it"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/242120/it"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/247939/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sull'organizzazione del Governo e
 dell'Amministrazione (OOGA)
-del 24 ottobre 2006 (stato 1 aprile 2024)
+del 24 ottobre 2006 (stato 1 dicembre 2024)
 
 emanata dal Governo il 24 ottobre 2006
 visti l'art. 49 della Costituzione cantonale 1) e l'art. 24 della legge sull'organizzazione
@@ -253,6 +253,7 @@ Decisione
 05.03.2024
 05.03.2024
 05.03.2024
+26.11.2024
 
 6
 
@@ -274,6 +275,7 @@ Entrata in vigore
 01.04.2024
 01.04.2024
 01.04.2024
+01.12.2024
 
 Elemento
 atto normativo
@@ -293,6 +295,7 @@ Art. 15 cpv. 2, a)
 Art. 15 cpv. 2, b)
 Art. 16 cpv. 1
 Art. 16a
+Allegato 1
 
 Cambiamento
 prima versione
@@ -312,6 +315,7 @@ introduzione
 introduzione
 modifica
 introduzione
+contenuto modificato
 
 Rimando AGS
 2015-021
@@ -330,6 +334,7 @@ Rimando AGS
 2024-008
 2024-008
 2024-008
+2024-047
 
 170.310
 
@@ -346,6 +351,7 @@ Art. 15 cpv. 2, a)
 Art. 15 cpv. 2, b)
 Art. 16 cpv. 1
 Art. 16a
+Allegato 1
 Allegato 1
 Allegato 1
 Allegato 1
@@ -371,6 +377,7 @@ Decisione
 17.09.2019
 20.01.2020
 21.12.2021
+26.11.2024
 
 Entrata in vigore
 01.01.2007
@@ -390,6 +397,7 @@ Entrata in vigore
 01.10.2019
 01.04.2020
 01.01.2022
+01.12.2024
 
 Cambiamento
 prima versione
@@ -403,6 +411,7 @@ introduzione
 introduzione
 modifica
 introduzione
+contenuto modificato
 contenuto modificato
 contenuto modificato
 contenuto modificato
@@ -427,6 +436,7 @@ Rimando AGS
 2019-021
 2020-001
 2021-048
+2024-047
 
 7
 
@@ -434,7 +444,7 @@ Rimando AGS
 
 Allegato 1: Settori di competenza e articolazione dei
 Dipartimenti (art. 10 e 11)
-(Stato 1° gennaio 2022)
+(Stato 1° dicembre 2024)
 
 1. Settori di competenza dei Dipartimenti e della Cancelleria
 dello Stato
@@ -557,7 +567,7 @@ l) Protezione civile
 – formazione
 m) Protezione dei dati
 n) Cooperazione cantonale per la sicurezza
-– Stato maggiore cantonale di direzione
+– Stato maggiore di condotta cantonale
 – Stati maggiori comunali di direzione
 
 1.2.3. Sanità
@@ -600,7 +610,7 @@ n) Ospedali
 – pianificazione
 o) Spitex
 
-1.3.
+13.
 
 DIPARTIMENTO DELL'EDUCAZIONE, CULTURA E
 PROTEZIONE DELL'AMBIENTE
@@ -667,6 +677,7 @@ f) Imposte
 – gratuito patrocinio (presa di posizione prima della concessione, nonché obbligo di rimborso in procedure amministrative, civili e penali)
 g) Informatica
 h) Valutazioni immobiliari
+i) Amministrazione digitale
 
 1.4.2. Comuni
 a) Vigilanza sui comuni
@@ -751,13 +762,11 @@ g)
 h)
 i)
 j)
-k)
 
 Servizi generali di stato maggiore per il Governo
 Sostegno al Governo nella direzione
 Servizio d'informazione per il Governo
 Coordinamento delle relazioni esterne
-Coordinamento electronic government
 Diritti politici
 Servizio traduzioni per il Governo e l'Amministrazione cantonale
 Legislazione formale
@@ -786,13 +795,10 @@ g) Ufficio dell'economia e del turismo
 h) Ufficio per lo sviluppo del territorio
 i) Ufficio del servizio sociale
 Al Dipartimento dell'economia pubblica e socialità è attribuito:
+– Istituto delle assicurazioni sociali
 7
 
 170.310-A1
-–
-
-Istituto delle assicurazioni sociali
-
 2.2.
 
 DIPARTIMENTO DI GIUSTIZIA, SICUREZZA E SANITÀ
@@ -837,7 +843,7 @@ c) Scuola universitaria professionale dei Grigioni
 DIPARTIMENTO DELLE FINANZE E DEI COMUNI
 
 Il Dipartimento delle finanze e dei comuni si articola come segue:
-a) Segretariato del Dipartimento
+a) Segretariato del Dipartimento (incl. unità di gestione Amministrazione digitale)
 b) Ufficio per le valutazioni immobiliari
 c) Amministrazione delle finanze
 d) Ufficio del personale
@@ -854,21 +860,16 @@ b) Banca Cantonale Grigione2
 DIPARTIMENTO INFRASTRUTTURE, ENERGIA E
 MOBILITÀ
 
-Il Dipartimento infrastrutture, energia e mobilità si articola come segue:
+Il Dipartimento delle infrastrutture, dell'energia e della mobilità si articola come segue:
 a) Segretariato del Dipartimento
 b) Ufficio edile
 c) Ufficio dell'energia e dei trasporti
 d) Ufficio tecnico
 e) Ufficio foreste e pericoli naturali
 f) Ufficio per la caccia e la pesca
-Al Dipartimento infrastrutture, energia e mobilità è attribuito:
+Al Dipartimento delle infrastrutture, dell'energia e della mobilità è attribuito:
 – Centro di formazione forestale Maienfeld
 
-2.6.
-
-CANCELLERIA DELLO STATO
-
-La Cancelleria dello Stato si articola come segue:
 1
 
 2
@@ -881,16 +882,15 @@ Rettifica informale secondo l'art. 12 cpv. 1 della legge sulle pubblicazioni uff
 9
 
 170.310-A1
-a)
-b)
-c)
-d)
+2.6.
 
-Sostegno alla direzione
-Servizi generali
-Segreteria Direzione della Cancelleria
-Segreteria del Gran Consiglio
+CANCELLERIA DELLO STATO
 
+La Cancelleria dello Stato si articola come segue:
+a) Sostegno alla direzione
+b) Servizi generali
+c) Segreteria Direzione della Cancelleria
+d) Segreteria del Gran Consiglio
 Alla Cancelleria dello Stato è attribuito:
 – Servizio di vigilanza sulla protezione dei dati
 

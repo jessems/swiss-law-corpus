@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "de"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/242120/de"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/247939/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Regierungs- und Verwaltungsorganisationsverordnung
 (RVOV)
-Vom 24. Oktober 2006 (Stand 1. April 2024)
+Vom 24. Oktober 2006 (Stand 1. Dezember 2024)
 
 Gestützt auf Art. 49 der Kantonsverfassung1) und Art. 24 des Regierungs- und Verwaltungsorganisationsgesetzes2)
 von der Regierung erlassen am 24. Oktober 2006
@@ -248,6 +248,7 @@ Beschluss
 05.03.2024
 05.03.2024
 05.03.2024
+26.11.2024
 
 6
 
@@ -269,6 +270,7 @@ Inkrafttreten
 01.04.2024
 01.04.2024
 01.04.2024
+01.12.2024
 
 Element
 Erlass
@@ -288,6 +290,7 @@ Art. 15 Abs. 2, a)
 Art. 15 Abs. 2, b)
 Art. 16 Abs. 1
 Art. 16a
+Anhang 1
 
 Änderung
 Erstfassung
@@ -307,6 +310,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+Inhalt geändert
 
 AGS Fundstelle
 2015-021
@@ -325,6 +329,7 @@ AGS Fundstelle
 2024-008
 2024-008
 2024-008
+2024-047
 
 170.310
 
@@ -341,6 +346,7 @@ Art. 15 Abs. 2, a)
 Art. 15 Abs. 2, b)
 Art. 16 Abs. 1
 Art. 16a
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -366,6 +372,7 @@ Beschluss
 17.09.2019
 20.01.2020
 21.12.2021
+26.11.2024
 
 Inkrafttreten
 01.01.2007
@@ -385,6 +392,7 @@ Inkrafttreten
 01.10.2019
 01.04.2020
 01.01.2022
+01.12.2024
 
 Änderung
 Erstfassung
@@ -398,6 +406,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -422,6 +431,7 @@ AGS Fundstelle
 2019-021
 2020-001
 2021-048
+2024-047
 
 7
 
@@ -429,7 +439,7 @@ AGS Fundstelle
 
 Anhang 1: Aufgabenbereiche und Gliederung der
 Departemente (Art. 10 und 11)
-(Stand 1. Januar 2022)
+(Stand 1. Dezember 2024)
 
 1. Aufgabenbereiche der Departemente und der Standeskanzlei
 
@@ -661,6 +671,7 @@ f) Steuern
 – Unentgeltliche Rechtspflege (Stellungnahme vor Erteilung sowie Verpflichtung zur Rückforderung in verwaltungs-, zivil- und strafrechtlichen Verfahren)
 g) Informatik
 h) Immobilienbewertungen
+i) Digitale Verwaltung
 
 1.4.2. Gemeinden
 a) Gemeindeaufsicht
@@ -742,7 +753,6 @@ g)
 h)
 i)
 j)
-k)
 
 STANDESKANZLEI
 
@@ -750,7 +760,6 @@ Allgemeine Stabsdienste für die Regierung
 Führungsunterstützung für die Regierung
 Informationsdienst für die Regierung
 Koordination Aussenbeziehungen
-Koordination Electronic Government
 Politische Rechte
 Übersetzungsdienst für Regierung und kantonale Verwaltung
 Formelle Gesetzgebung
@@ -779,6 +788,7 @@ h) Amt für Raumentwicklung
 i) Sozialamt
 Dem Departement für Volkswirtschaft und Soziales ist zugewiesen:
 – Sozialversicherungsanstalt
+
 7
 
 170.310-A1
@@ -826,7 +836,7 @@ c) Fachhochschule Graubünden
 DEPARTEMENT FÜR FINANZEN UND GEMEINDEN
 
 Das Departement für Finanzen und Gemeinden gliedert sich wie folgt:
-a) Departementssekretariat
+a) Departementssekretariat (inkl. Stabsstelle Digitale Verwaltung)
 b) Amt für Immobilienbewertung
 c) Finanzverwaltung
 d) Personalamt
