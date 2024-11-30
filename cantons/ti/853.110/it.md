@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "853.110"
 title: "Regolamento della legge di applicazione della legge federale sull’assicurazione malattie"
 lang: "it"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/232437/it"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/247950/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20948"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 della legge di applicazione della legge federale sull’assicurazione malattie
 (RLCAMal)1
-del 29 maggio 2012 (stato 1° ottobre 2023)
+del 29 maggio 2012 (stato 1° dicembre 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge di applicazione della legge federale sull’assicurazione malattie del 26 giugno 1997
@@ -152,7 +152,8 @@ dalla Laps.
 a quello dei redditi esistenti al momento della presentazione dell’istanza di riduzione di premio.
 Capitolo terzo
 Premio medio di riferimento
-A. Categorie di assicurati (art. 28 cpv. 1 LCAMal)5
+A. Categorie di assicurati
+(art. 28 cpv. 1 LCAMal)5
 Art. 12
 I premi medi di riferimento sono stabiliti separatamente per gli assicurati minorenni, per
 gli assicurati di età compresa tra 18 e 25 anni e per gli assicurati di età superiore a 25 anni.
@@ -179,7 +180,6 @@ A. Accertamento al di fuori o in assenza della tassazione fiscale determinante
 (art. 30 cpv. 2 LCAMal)
 Art. 149 1Il reddito di riferimento è determinato sulla scorta della situazione finanziaria e familiare
 più recente nei seguenti casi:
-
 Art. introdotto dal R 21.1.2015; in vigore dal 1.1.2015 - BU 2015, 14.
 Nota marginale modificata dal R 21.1.2015; in vigore dal 1.1.2015 - BU 2015, 14.
 5 Nota marginale modificata dal R 21.1.2015; in vigore dal 1.1.2015 - BU 2015, 14.
@@ -259,8 +259,8 @@ Criterio di ripartizione dell’importo globale
 853.110
 1La riduzione dei premi è ripartita tra i membri dell’unità di riferimento che soggiacciono
 Art. 17
-all’obbligo assicurativo ai sensi della Legge federale sull’assicurazione malattie (LAMal), del 18
-marzo 1994, proporzionalmente al premio di riferimento di ciascun membro in rapporto al totale dei
+all’obbligo assicurativo ai sensi della legge federale sull’assicurazione malattie del 18 marzo 1994
+(LAMal), proporzionalmente al premio di riferimento di ciascun membro in rapporto al totale dei
 premi medi di riferimento dell’unità di riferimento.
 2Se nell’unità di riferimento sono inclusi minorenni e/o giovani di età compresa fra 18 e 25 anni in
 formazione, la ripartizione di cui al capoverso 1 è effettuata dopo l’attribuzione della riduzione di
@@ -751,36 +751,47 @@ d’autorizzazione al competente ufficio corredata di tutta la necessaria docume
 rilasciare delle autorizzazioni limitate nel tempo.
 3Nel caso in cui le condizioni non siano più soddisfatte, il Dipartimento della sanità e della socialità
 provvede a revocare l’autorizzazione ad esercitare a carico dell’AOMS.
+Limitazione infermieri e organizzazioni di cura e d’aiuto a domicilio
+(art. 55b LAMal)
+Art. 48n42 1Giusta l’art. 55b LAMal, qualora i costi annui per assicurato per le cure di cui all’art. 25a
+LAMal siano aumentati durante gli ultimi dieci anni in misura maggiore rispetto ai costi annui della
+media svizzera, l’Ufficio di sanità non rilascia nuove autorizzazioni AOMS a infermieri e
+organizzazioni di cura e d’aiuto a domicilio.
+2Per la verifica dei costi annui di cui al capoverso 1 fanno stato i dati della statistica dell’AOMS
+pubblicata dall’Ufficio federale della sanità pubblica.
+3Non sono sottoposte alla limitazione le istanze complete inoltrate all’Ufficio di sanità prima
+dell’entrata in vigore del presente articolo.
 Vigilanza
 (art. 38 LAMal)
-Art. 48n42 L’Ufficio di sanità vigila sui fornitori di prestazioni al beneficio dell’autorizzazione ad
+Art. 48o43 L’Ufficio di sanità vigila sui fornitori di prestazioni al beneficio dell’autorizzazione ad
 esercitare a carico dell’AOMS, al fine di garantire l’osservanza delle condizioni formali e pronuncia
 se del caso le necessarie misure.
-Tasse
-Art. 48o43 1Per l’istruzione delle pratiche amministrative, come pure per i compiti speciali di visita,
-di controllo, di ispezione e di consulenza sono percepite tasse e spese fino a un massimo di 2'000
-franchi.
-2Per le decisioni d’autorizzazione, di rifiuto o di revoca ad esercitare a carico dell’AOMS, sono prelevate
-delle tasse da 300 a 2'000 franchi.
-Rimedi di diritto
-Art. 48p44 Contro le decisioni dell’Ufficio di sanità e del Dipartimento della sanità e della socialità è
-dato ricorso al Consiglio di Stato, le cui decisioni sono impugnabili dinnanzi al Tribunale cantonale
-amministrativo. Il ricorso non ha effetto sospensivo.
 
 Titolo introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
 39 Titolo introdotto dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 359.
 40 Art. introdotto dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 359.
 41 Art. introdotto dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 359.
-42 Art. introdotto dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 359.
-43 Art. introdotto dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 359.
-44 Art. introdotto dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 359.
+42 Art. modificato dal R 27.11.2024; in vigore dal 1.12.2024 - BU 2024, 320; precedente modifica: BU
+2021, 359.
+43 Art. modificato dal R 27.11.2024; in vigore dal 1.12.2024 - BU 2024, 320; precedente modifica: BU
+2021, 359.
 37
 38
 
 12
 
 853.110
+Tasse
+Art. 48p44 1Per l’istruzione delle pratiche amministrative, come pure per i compiti speciali di visita,
+di controllo, di ispezione e di consulenza sono percepite tasse e spese fino a un massimo di 2'000
+franchi.
+2Per le decisioni d’autorizzazione, di rifiuto o di revoca ad esercitare a carico dell’AOMS, sono prelevate
+delle tasse da 300 a 2'000 franchi.
+Rimedi di diritto
+Art. 48q45 Contro le decisioni dell’Ufficio di sanità e del Dipartimento della sanità e della socialità è
+dato ricorso al Consiglio di Stato, le cui decisioni sono impugnabili dinnanzi al Tribunale cantonale
+amministrativo. Il ricorso non ha effetto sospensivo.
 TITOLO V
 Approvazione delle convenzioni tariffali
 Convenzioni tariffali
@@ -794,8 +805,8 @@ Disposizione abrogativa e finale
 A. Abrogazione
 1Il regolamento della legge di applicazione della legge federale sull’assicurazione
 Art. 50
-malattie (LCAMal), del 5 aprile 2011, è abrogato.
-2Rimangono applicabili45:
+malattie (LCAMal) del 5 aprile 2011, è abrogato.
+2Rimangono applicabili46:
 a) l’articolo 21 relativo all’importo minimo della riduzione di premio per l’anno 2012;
 b) gli articoli 33 cpv. 2 secondo trattino e 35 cpv. 1 lett. b. per le domande presentate prima del 1°
 gennaio 2012 e per le garanzie rilasciate su domande presentate entro il 31 dicembre 2011
@@ -811,16 +822,27 @@ cure medico-sanitarie dell’assicurazione obbligatoria fornite prima del 1° ge
 g) l’articolo 52 cpv. 2 e di conseguenza le seguenti disposizioni del Regolamento della legge di
 applicazione della legge federale sull’assicurazione malattie (LCAMal), del 13 novembre 2007:
 1) gli articoli 58 e 59 per i crediti scoperti maturati dall’assicuratore prima del 1° gennaio 2006;
-2) gli articoli 8–38 per determinare il diritto alla riduzione dei premi per l’anno 2011 e per gli
+2) gli articoli 8-38 per determinare il diritto alla riduzione dei premi per l’anno 2011 e per gli
 anni precedenti.
-Art. 50a46 Il decreto esecutivo che designa l’istanza deputata a verificare se sono adempiuti i
+Art. 50a47 Il decreto esecutivo che designa l’istanza deputata a verificare se sono adempiuti i
 requisiti per l’assunzione da parte del Cantone dei costi di cui all’art. 41 cpv. 3 LAMal del 10
 dicembre 2002, è abrogato.
 B. Entrata in vigore
 Art. 51
 Il presente regolamento è pubblicato nel Bollettino Ufficiale delle leggi e degli atti
-esecutivi ed entra in vigore immediatamente,47 tranne gli articoli 21 e 48 che entreranno in vigore il
+esecutivi ed entra in vigore immediatamente,48 tranne gli articoli 21 e 48 che entreranno in vigore il
 1° gennaio 2013.
+44 Art. modificato dal R 27.11.2024; in vigore dal 1.12.2024 - BU 2024, 320; precedente modifica: BU
+2021, 359.
+45 Art. introdotto dal R 27.11.2024; in vigore dal 1.12.2024 - BU 2024, 320.
+46 Gli articoli seguenti sono riportati alla fine del regolamento.
+47 Art. introdotto dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 382.
+48 Entrata in vigore: 1° giugno 2012 - BU 2012, 206.
+
+13
+
+853.110
+
 Pubblicato nel BU 2012, 206.
 DISPOSIZIONI PREVIGENTI
 
@@ -829,15 +851,6 @@ della legge di applicazione della legge federale sull’assicurazione malattie
 (LCAMal)
 (del 5 aprile 2011)
 
-Gli articoli seguenti sono riportati alla fine del regolamento.
-Art. introdotto dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 382.
-47 Entrata in vigore: 1° giugno 2012 - BU 2012, 206.
-45
-46
-
-13
-
-853.110
 B. Pagamento in generale
 I. Importo minimo della riduzione di premio
 (art. 39 LCAMal)
@@ -885,7 +898,12 @@ forzato, nei confronti dei genitori, per crediti scoperti riguardanti assicurati
 4In caso di realizzazione nell’ambito della procedura di esecuzione, l’assicuratore restituisce
 immediatamente alla Cassa cantonale di compensazione AVS/AI/IPG, in via prioritaria, quanto già
 anticipato dal Cantone per assicurati minorenni.
+
+14
+
+853.110
 5L’assicuratore è tenuto a dar seguito immediatamente a ogni richiesta della Cassa cantonale di
+
 compensazione AVS/AI/IPG riguardante crediti scoperti per assicurati minorenni, in particolare per
 quanto attiene alla presentazione dei medesimi per i pagamenti.
 D. Doveri degli assicuratori
@@ -899,13 +917,7 @@ solidali, tali attestati devono essere ceduti al Cantone.
 3Se nel quadro della procedura esecutiva l’assicuratore:
 a) realizza delle entrate: esso restituisce immediatamente alla Cassa cantonale di compensazione
 AVS/AI/IPG quanto da essa anticipato a titolo di crediti scoperti;
-
-14
-
-853.110
-b)
-
-ottiene un attestato di carenza di beni per il periodo durante il quale il Cantone ha assunto i
+b) ottiene un attestato di carenza di beni per il periodo durante il quale il Cantone ha assunto i
 crediti scoperti: cede questo titolo di credito alla Cassa cantonale di compensazione
 AVS/AI/IPG, nella forma originale.
 Ciò vale anche nel caso di procedure contro i debitori solidali.
@@ -951,6 +963,9 @@ c) le cliniche per cure di riabilitazione non praticata da EOC, previa prescrizi
 prestazioni di cui all’art. 44 lett. a) e b), e solo per interventi di prima necessità;
 d) servizi di autoambulanza.
 C. Cliniche private e istituti di riabilitazione ammessi
+15
+
+853.110
 Art. 46
 Per ogni pagamento richiesto, le cliniche di cui all’art. 45 lett. b) e c) devono fornire
 indicazioni di dettaglio dei motivi per i quali le cure fatturate sono da rapportare a situazioni di prima
@@ -965,10 +980,6 @@ carenza di beni rilasciato al paziente.
 due attestati di carenza di beni in un periodo di 24 mesi precedenti le richieste. In questo caso il
 fornitore di prestazioni deve allegare alla richiesta di pagamento la copia della dichiarazione di
 insolvenza rilasciata dall’Ufficio di esecuzione e falllimenti.
-
-15
-
-853.110
 E. Pagamenti del Cantone
 Art. 48
 I pagamenti verso i fornitori di prestazioni ammessi si limitano ai costi delle cure di prima
@@ -1013,7 +1024,11 @@ Art. 8
 calcolo della riduzione di premio.
 2Il premio riconosciuto è stabilito per gli assicurati minorenni, per gli assicurati di età compresa tra
 18 e 25 anni e per gli assicurati di età superiore a 25 anni.
+16
+
+853.110
 3All’assicuratore malattie è dato un termine di 30 giorni dalla notifica della decisione di approvazione
+
 del premio riconosciuto per presentare eventuali osservazioni.
 B. Quota media cantonale ponderata
 Art. 9
@@ -1026,11 +1041,7 @@ A. Norme generali
 1L’istanza di riduzione di premio avviene per mezzo dei moduli ufficiali. Resta riservato
 Art. 10
 l’art. 12.
-16
-
-853.110
 2I moduli ufficiali sono recapitati dall’Istituto delle assicurazioni sociali ai potenziali beneficiari della
-
 riduzione di premio o possono essere ritirati dai singoli richiedenti presso la Cancelleria del Comune
 di residenza.
 3L’istanza dev’essere corredata dei documenti richiesti con il modulo ufficiale.
@@ -1074,12 +1085,17 @@ sulla base dei dati fiscali dell’istante.
 B. Persone sole con reddito imponibile nullo o totale dei redditi registrati nella tassazione
 applicabile inferiore a 6’000.-- franchi
 I. in generale
+
+17
+
+853.110
 1Le persone sole con reddito imponibile nullo o totale dei redditi registrati nella
 Art. 16
 tassazione applicabile inferiore a 6’000.-- franchi, che ritengono di aver diritto alla riduzione di
 premio, devono indicare il nucleo primario di riferimento.
 2Il diritto alla riduzione di premio e l’importo della stessa sono stabiliti in base al reddito determinante
 del nucleo primario di riferimento (reddito di riferimento).
+
 II. persone nel frattempo economicamente autosufficienti
 1Le persone sole con reddito imponibile nullo o totale dei redditi registrati nella
 Art. 17
@@ -1089,10 +1105,6 @@ massimo per persone sole ai sensi della legge federale sulle prestazioni complem
 base mensile.
 2Il diritto alla riduzione di premio e l’importo della stessa sono definiti tramite la trasformazione delle
 entrate lorde in reddito determinante a partire dalle tabelle ufficiali di conversione.
-
-17
-
-853.110
 III. persone che al momento dell’istanza hanno un’età non inferiore ai 35 anni
 1Le persone sole con reddito imponibile nullo o totale dei redditi registrati nella
 Art. 18
@@ -1138,6 +1150,10 @@ A. Versamento della riduzione di premio all’assicuratore
 Art. 25
 Di regola la riduzione di premio è corrisposta all’assicurato tramite l’assicuratore presso
 cui è iscritto.
+
+18
+
+853.110
 B. Versamento diretto all’assicurato
 1Il versamento diretto dell’importo di riduzione di premio all’assicurato avviene quando:
 Art. 26
@@ -1154,10 +1170,6 @@ in ragione del mancato versamento personale degli oneri LAMal. Se così fosse, g
 saranno oggetto di compensazione;
 b) se ci sono degli scoperti presso l’assicuratore attuale. Se così fosse, il versamento diretto
 all’assicurato è momentaneamente sospeso in attesa di chiarimenti.
-18
-
-853.110
-
 Sezione V
 Conteggio degli importi di riduzione di premio
 A. Acconti agli assicuratori
@@ -1200,7 +1212,13 @@ d) persone sole che esercitano un’attività lucrativa o conducono esistenza au
 imponibile nullo o totale dei redditi registrati nella tassazione applicabile inferiore a 6’000.-franchi, secondo il periodo fiscale determinante;
 e) persone domiciliate che al momento dell’istanza non dispongono di alcuna tassazione fiscale
 e per le quali non sarà emessa una tassazione relativa al periodo fiscale determinante;
-f) persone al beneficio di misure ai sensi della legge sull’assicurazione contro la disoccupazione,
+
+19
+
+853.110
+f)
+
+persone al beneficio di misure ai sensi della legge sull’assicurazione contro la disoccupazione,
 dopo almeno sei mesi di inattività lucrativa;
 g) persone al beneficio di prestazioni ai sensi della legge sull’assistenza sociale, d’intesa con il
 competente Ufficio;
@@ -1218,11 +1236,8 @@ circolazione delle persone o dell’Accordo di emendamento della Convenzione ist
 dell’AELS, non tassate in Svizzera o tassate alla fonte.
 o) diminuzione importante dei valori di sostanza desunti dalla tassazione applicabile, nel caso in
 cui sia comprovato, e giustificato, l’utilizzo della sostanza per necessità primarie proprie. In
-19
-
-853.110
 questo caso la riduzione di premio è decisa in considerazione dei parametri di sostanza riportati
-nell’ultima tassazione cresciuta in giudicato al momento dell’istanza.48
+nell’ultima tassazione cresciuta in giudicato al momento dell’istanza.49
 B. Norme di controllo
 Art. 32
 L’Istituto delle assicurazioni sociali verifica l’attendibilità delle dichiarazioni dell’assicurato
@@ -1260,9 +1275,19 @@ partner registrati e quella per i figli a carico, in analogia con i disposti del
 Accordi bilaterali CH/CE o della Convenzione istitutiva dell’AELS, si richiamano le disposizioni
 federali specifiche relative al calcolo del reddito determinante.
 G. Rinuncia a sostanza
-Art. 36a49 1In caso di rinuncia a sostanza, per donazione o cessione in usufrutto durante il periodo
+Art. 36a50 1In caso di rinuncia a sostanza, per donazione o cessione in usufrutto durante il periodo
 fiscale di riferimento, sul medesimo sono riportati i valori antecedenti la rinuncia.
+49
+50
+
+20
+
+Lett. introdotta dal R 9.7.2008; in vigore dal 1.1.2008 - BU 2008, 478.
+Art. introdotto dal R 9.7.2008; in vigore dal 1.1.2008 - BU 2008, 478.
+
+853.110
 2Tali valori sono riportati anche sui periodi fiscali successivi. L’ammontare è ridotto annualmente di
+
 10’000.-- franchi.
 Capitolo III
 Pagamento dei premi per assicurati beneficiari di PC AVS AI
@@ -1276,15 +1301,6 @@ Art. 38
 retroattivi, il premio può essere versato direttamente all’assicurato.
 2In questo caso fa stato il riferimento per analogia all’art. 26.
 Sezione IV
-48
-49
-
-20
-
-Lett. introdotta dal R 9.7.2008; in vigore dal 1.1.2008 - BU 2008, 478.
-Art. introdotto dal R 9.7.2008; in vigore dal 1.1.2008 - BU 2008, 478.
-
-853.110
 Crediti scoperti maturati dall’assicuratore prima del 1° gennaio 2006
 A. Riferimento
 Art. 58
@@ -1293,12 +1309,12 @@ del DL che disciplina le conseguenze del mancato pagamento dei premi e delle par
 LAMal, sono assunti giusta i disposti di cui al Regolamento della legge sull’assicurazione
 obbligatoria contro le malattie del 18 maggio 1994, ad eccezione dell’art. 83.
 B. Deroghe al previgente regolamento
-Art. 5950 L’Istituto delle assicurazioni sociali può derogare all’art. 58 se, cumulativamente:
+Art. 5951 L’Istituto delle assicurazioni sociali può derogare all’art. 58 se, cumulativamente:
 a) si tratta di un caso di reintegrazione di cui agli art. 42, 45 e 47;
 b) è comprovata l’impossibilità di un pagamento in proprio da parte dell’assicurato, o per il tramite
 di enti o associazioni specifici, oppure di altre fonti.
 
-50
+51
 
 Art. modificato dal R 9.7.2008; in vigore dal 1.1.2008 - BU 2008, 478.
 21
