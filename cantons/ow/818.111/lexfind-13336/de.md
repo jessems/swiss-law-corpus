@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "818.111"
 title: "Ausführungsbestimmungen zum Veterinärgesetz"
 lang: "de"
-version: "2023-03-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/818.111/versions/1789/show_as_json"
+version: "2024-12-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/818.111/versions/1927/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13336"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen<br>zum Veterinärgesetz
 
 (AB VetG)
 
-vom 11.01.2011 (Stand 01.03.2023)
+vom 11.01.2011 (Stand 01.12.2024)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -44,23 +44,7 @@ beschliesst:
 
 <sup>1</sup> Die Identitas AG registriert in der Datenbank AMICUS als kantonale Stelle die mit Mikrochip gekennzeichneten Hunde von im Kanton Obwalden wohnhaften Hundehaltern und Hundehalterinnen gemäss den Artikeln 16, 17 und 18 TSV[^3]. \*
 
-###### Art. 4 Massnahmen bei Hunden
-
-<sup>1</sup> Der Kantonstierarzt oder die Kantonstierärztin ordnet die erforderlichen Massnahmen an, wenn:
-
-- a. die Halterinnen und Halter von Hunden ihren Pflichten nicht nachkommen;
-- b. Bissverletzungen gemeldet werden;
-- c. ein schwerwiegender Verdacht einer Bedrohung besteht;
-- d. Verhaltensauffälligkeiten festgestellt werden.
-
-<sup>2</sup> Der Kantonstierarzt oder die Kantonstierärztin kann insbesondere:
-
-- a. Weisungen über Erziehung, Pflege oder Unterbringung des Hundes erlassen;
-- b. Weisungen über Beaufsichtigung einschliesslich Leinen- und Maulkorbzwang erlassen;
-- c. einen Hund zulasten der Halterin oder des Halters unter Beobachtung stellen;
-- d. einen Wesenstest des Hundes anordnen;
-- e. den Besuch eines Erziehungskurses für Hunde anordnen;
-- f. in schwerwiegenden Fällen die Hundehaltung verbieten oder die Beseitigung des Hundes anordnen.
+###### Art. 4 …
 
 # 3. Tiergesundheitsberufe
 
@@ -116,7 +100,10 @@ Ursprüngliches Inkrafttreten: 1. Januar 2011
 geändert durch:
 
 - Nachtrag vom 1. Dezember 2015, in Kraft seit 1. Januar 2016 (OGS 2015, 69),
-- Nachtrag vom 24. Januar 2023, in Kraft seit 1.März 2023 (OGS 2023, 4)
+- Nachtrag vom 24. Januar 2023, in Kraft seit 1.März 2023 (OGS 2023, 4),
+- Nachtrag vom 5. November 2024, in Kraft seit 1. Dezember 2024 (OGS 2024, 34)
+
+Die Staatskanzlei hat gestützt auf Art. 11c Abs. 1 des Publikationsgesetzes Art. 4 aufgehoben, während gemäss OGS 2024, 34 nur die Abs. 1 und 2 des nur aus diesen beiden Absätzen bestehenden Art. 4 aufgehoben wurde (bedeutungsloser Darstellungsfehler).
 
 OGS 2011, 4
 
@@ -128,6 +115,8 @@ OGS 2011, 4
 | 01.12.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | OGS 2015, 69 |
 | 24.01.2023 | 01.03.2023 | Art. 8 Abs. 1 | geändert | OGS 2023, 4 |
 | 24.01.2023 | 01.03.2023 | Art. 8 Abs. 2 | aufgehoben | OGS 2023, 4 |
+| 05.11.2024 | 01.12.2024 | Art. 4 Abs. 1 | aufgehoben | OGS 2024, 34 |
+| 05.11.2024 | 01.12.2024 | Art. 4 Abs. 2 | aufgehoben | OGS 2024, 34 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -135,6 +124,8 @@ OGS 2011, 4
 |---|---|---|---|---|
 | Erlass | 11.01.2011 | 01.01.2011 | Erstfassung | OGS 2011, 4 |
 | Art. 3 Abs. 1 | 01.12.2015 | 01.01.2016 | geändert | OGS 2015, 69 |
+| Art. 4 Abs. 1 | 05.11.2024 | 01.12.2024 | aufgehoben | OGS 2024, 34 |
+| Art. 4 Abs. 2 | 05.11.2024 | 01.12.2024 | aufgehoben | OGS 2024, 34 |
 | Art. 8 Abs. 1 | 24.01.2023 | 01.03.2023 | geändert | OGS 2023, 4 |
 | Art. 8 Abs. 2 | 24.01.2023 | 01.03.2023 | aufgehoben | OGS 2023, 4 |
 
