@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "280.211"
 title: "Anwaltsreglement"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/230685/de"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/255157/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17081"
 format: "pdf-layout"
 ---
@@ -45,11 +45,11 @@ Dieses Reglement regelt:
 
 ###### § 3[^3] 2. Anforderungen an das Praktikum
 
-<sup>1</sup> Das Anwaltspraktikum dauert mindestens ein Jahr und ist im Kanton Schwyz zu absolvieren.
+<sup>1</sup> Das Anwaltspraktikum ist im Kanton Schwyz zu absolvieren und dauert netto mindestens ein Jahr.
 
-<sup>2</sup> Während mindestens eines halben Jahres hat die Ausbildung unter der Aufsicht und Verantwortung einer im Anwaltsregister des Kantons Schwyz aufgeführten Person zu erfolgen.
+<sup>2</sup> Während netto mindestens eines halben Jahres hat die Ausbildung unter Aufsicht und Verantwortung einer im Anwaltsregister des Kantons Schwyz aufgeführten Person zu erfolgen.
 
-<sup>3</sup> Als anrechenbares Praktikum für die restliche Praktikumszeit gilt auch die Tätigkeit bei einem Gericht, beim Rechts- und Beschwerdedienst des Sicherheitsdepartements, bei der Oberstaatsanwaltschaft oder einer Staatsanwaltschaft. Die Anwaltskommission kann weitere geeignete Stellen bezeichnen.
+<sup>3</sup> Als anrechenbares Praktikum für die restliche Praktikumszeit gilt auch die Tätigkeit bei einem Gericht, beim Rechts- und Beschwerdedienst des Sicherheitsdepartements, bei der Staatsanwaltschaft oder bei einem Notariat. Die Anwaltskommission kann weitere geeignete Stellen bezeichnen.
 
 <sup>4</sup> Die Anwaltskommission kann vor Antritt des Praktikums aus wichtigen Gründen eine andere Gestaltung bewilligen.
 
@@ -76,22 +76,20 @@ Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil. Zum mü
 
 ###### § 7[^5] 3. Schriftliche Prüfung
 
-<sup>1</sup> Die schriftliche Prüfung besteht aus zwei separat zu absolvierenden Teilprüfungen:
+<sup>1</sup> Die schriftliche Prüfung erstreckt sich auf das:
 
-- a) des eidgenössischen und kantonalen Privat- und/oder Strafrechts,
-- b) des eidgenössischen und kantonalen Staats- und/oder Verwaltungsrechts.
+- a) eidgenössische und kantonale Privat- und/oder Strafrecht sowie
+- b) eidgenössische und kantonale Staats- und/oder Verwaltungsrecht.
 
-In den einzelnen Fächern kann auch das Prozess- und Vollstreckungsrecht sowie das interkantonale und internationale Recht geprüft werden.
+Es kann jeweils auch das Prozess- und Vollstreckungsrecht, das Beurkundungsrecht sowie das interkantonale und internationale Recht geprüft werden.
 
-<sup>2</sup> Die Prüfungsdauer beträgt für jede der beiden Teilprüfungen höchstens acht Stunden. Die Anwaltskommission legt die Prüfungsdauer fest.
+<sup>2</sup> Die schriftliche Prüfung kann die Anwaltskommission an einem oder zwei Terminen abnehmen. Ein Prüfungstermin dauert höchstens zehn Stunden. Die Anwaltskommission legt die Prüfungsdauer, die zulässigen und zur Verfügung gestellten Hilfsmittel sowie weitere Prüfungsbedingungen fest.
 
 <sup>3</sup> Die Präsidentin oder der Präsident bestimmt je ein Mitglied der Anwaltskommission, welches im jeweiligen Themenbereich die schriftliche Teilprüfung stellt. Das Mitglied legt fest, welche Hilfsmittel zur Verfügung stehen und bestimmt den Prüfungstermin.
 
-<sup>4</sup> Beurteilt die Mehrheit der Mitglieder der Anwaltskommission eine schriftliche Arbeit als ungenügend, kann sie nach Ablauf von mindestens drei Monaten wiederholt werden. Die Anwaltskommission legt die Frist fest.
-
 ###### § 8[^6] 4. Mündliche Prüfung
 
-<sup>1</sup> Die Anwaltskommission setzt jährlich die Termine für die mündlichen Prüfungen fest und veröffentlicht diese im Amtsblatt.
+<sup>1</sup> Die mündliche Prüfung ist erstmalig innerhalb von zwei Jahren, gerechnet ab dem Prüfungsdatum der letzten bestandenen schriftlichen Prüfung oder Teilprüfung, zu absolvieren, andernfalls gilt die Anwaltsprüfung als nicht bestanden.
 
 <sup>2</sup> Die mündliche Prüfung dauert in der Regel zwei Stunden und erstreckt sich auf folgende, auf die Mitglieder der Anwaltskommission verteilte Fächer:
 
@@ -101,21 +99,21 @@ In den einzelnen Fächern kann auch das Prozess- und Vollstreckungsrecht sowie d
 - d) Staats- und Verwaltungsrecht,
 - e) Anwalts- und Beurkundungsrecht.
 
-In den einzelnen Fächern wird auch das interkantonale und internationale Recht geprüft.
+In den einzelnen Fächern kann auch das interkantonale und internationale Recht geprüft werden.
 
 <sup>3</sup> Beurteilt die Mehrheit der Mitglieder der Anwaltskommission die mündliche Prüfung als ungenügend, bestimmt die Anwaltskommission, wann die Prüfung frühestens wiederholt werden kann.
 
-###### § 9 5. Beurteilung
+###### § 9[^7] 5. Beurteilung
 
-Die Prüfungen werden entweder als bestanden oder nicht bestanden bewertet. Neben den Fachkenntnissen sind bei der Beurteilung auch das Denkvermögen und die sprachlichen Fähigkeiten zu berücksichtigen.
+Die Prüfungen werden entweder als bestanden oder nicht bestanden bewertet. Bei unentschuldigtem Nichterscheinen gilt die Prüfung als nicht bestanden. Neben den Fachkenntnissen sind bei der Beurteilung auch das Denkvermögen und die sprachlichen Fähigkeiten zu berücksichtigen.
 
-###### § 10[^7] 6. Eröffnung des Prüfungsergebnisses und Wiederholungen
+###### § 10[^8] 6. Eröffnung des Prüfungsergebnisses und Wiederholungen
 
 <sup>1</sup> Das Ergebnis der schriftlichen Prüfung wird schriftlich, dasjenige der mündlichen Prüfung in der Regel mündlich eröffnet. Innert 30 Tagen kann eine schriftliche Begründung des Ergebnisses verlangt werden.
 
-<sup>2</sup> Die schriftlichen Teilprüfungen und die mündliche Prüfung können je einmal wiederholt werden. Bei zweimaligem Misserfolg gilt die Anwaltsprüfung als nicht bestanden.
+<sup>2</sup> Die schriftliche Prüfung oder Teilprüfung und die mündliche Prüfung können je einmal wiederholt werden. Bei zweimaligem Misserfolg gilt die Anwaltsprüfung als nicht bestanden.
 
-<sup>3</sup> Wird eine nicht bestandene schriftliche Teilprüfung oder eine nicht bestandene mündliche Prüfung nicht innerhalb von 24 Monaten, gerechnet ab dem jeweiligen Prüfungsdatum, wiederholt, gilt die Anwaltsprüfung als nicht bestanden.
+<sup>3</sup> Wird eine nicht bestandene schriftliche Prüfung oder Teilprüfung sowie eine nicht bestandene mündliche Prüfung nicht innerhalb von 24 Monaten, gerechnet ab dem jeweiligen Prüfungsdatum, wiederholt, gilt die Anwaltsprüfung als nicht bestanden.
 
 <sup>4</sup> Eine nicht bestandene Anwaltsprüfung kann erst nach Ablauf der von der Anwaltskommission festgesetzten Frist wiederholt werden.
 
@@ -151,7 +149,7 @@ Die Prüfungen werden entweder als bestanden oder nicht bestanden bewertet. Nebe
 
 Die Gebühr für die Zulassung zum Praktikum wird durch die Anwaltskommission festgesetzt.
 
-###### § 14[^8] 2. Prüfungsgebühren
+###### § 14[^9] 2. Prüfungsgebühren
 
 <sup>1</sup> Die Gebühren für die kantonale Anwaltsprüfung bzw. die Eignungsprüfung betragen:
 
@@ -162,7 +160,7 @@ Die Gebühr für die Zulassung zum Praktikum wird durch die Anwaltskommission fe
 
 <sup>2</sup> Wird die schriftliche Prüfung nicht bestanden, werden Fr. 500.-- zurückerstattet.
 
-###### § 15[^9] 3. Gesprächsgebühr
+###### § 15[^10] 3. Gesprächsgebühr
 
 Die Gebühren für ein Gespräch zur Prüfung der beruflichen Fähigkeiten betragen:
 
@@ -178,27 +176,28 @@ Die Gebühren für ein Gespräch zur Prüfung der beruflichen Fähigkeiten betra
 
 <sup>2</sup> Bewerber die vor dem Inkrafttreten dieses Reglements die Anwaltsprüfung nicht bestanden und sich noch nicht für die Wiederholung der Anwaltsprüfung angemeldet haben, legen die Prüfung nach neuem Recht ab.
 
-###### § 17 2. Abänderung des Prüfungsreglements für Notare[^10]
+###### § 17 2. Abänderung des Prüfungsreglements für Notare[^11]
 
 § 1 Abs. 2 Die Präsidentin oder der Präsident der Prüfungskommission nimmt die Anmeldungen für die Prüfung entgegen, bestimmt den Referenten für die schriftliche Prüfung und verteilt die Fächer der Prüfung auf die Mitglieder der Kommission.
 
 ###### § 18 3. Aufhebung bisherigen Rechts und Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt mit der Aufhebung des Reglements für die Erteilung und den Entzug des Rechtsanwaltspatentes vom 28. Oktober 1952[^11] durch den Kantonsrat in Kraft.[^12]
+<sup>1</sup> Dieses Reglement tritt mit der Aufhebung des Reglements für die Erteilung und den Entzug des Rechtsanwaltspatentes vom 28. Oktober 1952[^12] durch den Kantonsrat in Kraft.[^13]
 
 <sup>2</sup> Mit dem Inkrafttreten des Reglements wird der Beschluss über die Gebühren für die Anwaltsprüfung vom 18. März 1977 aufgehoben.
 
 <sup>3</sup> Nach dem Inkrafttreten wird das Reglement im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: Abl 2003 202 mit Änderungen vom 16. Dezember 2013 (Abl 2014 82) vom 29. November 2014 (GS 24-22) und vom 4. Juli 2016 (GS 24-78).
+[^1]: Abl 2003 202 mit Änderungen vom 16. Dezember 2013 (Abl 2014 82), vom 29. November 2014 (GS 24-22), vom 4. Juli 2016 (GS 24-78) und vom 7. November 2024 (GS 27-48).
 [^2]: SRSZ 280.110.
-[^3]: Abs. 2 und 3 in der Fassung vom und Abs. 4 und 5 neu eingefügt am 4. Juli 2016.
+[^3]: Abs. 4 und 5 neu eingefügt am 4. Juli 2016; Abs. 1 bis 3 in der Fassung vom 7. November 2024.
 [^4]: Abs. 2 aufgehoben am 4. Juli 2016, bisheriger Abs. 3 wird zu Abs. 2.
-[^5]: Fassung vom 4. Juli 2016.
-[^6]: Abs. 2 in der Fassung vom 4. Juli 2016.
-[^7]: Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 4. Juli 2016, bisheriger Abs. 3 wird zu Abs. 4.
-[^8]: Abs. 1 in der Fassung vom 29. November 2014.
-[^9]: Fassung vom 29. November 2014.
-[^10]: SRSZ 213.511.
-[^11]: GS 13-415.
-[^12]: In Kraft getreten am 5. Februar 2003; Änderungen vom 16. Dezember 2013 am 1. Januar 2014 (Abl 2014 82), vom 29. November 2014 am 1. Januar 2015 (Abl 2014 2696) und vom 4. Juli 2016 am 1. August 2016 (Abl 2016 1639) in Kraft getreten.
+[^5]: Abs. 3 in der Fassung vom 4. Juli 2016; Abs. 1 und 2 in der Fassung vom, Abs. 4 aufgehoben am 7. November 2024.
+[^6]: Abs. 1 und 2 in der Fassung vom 7. November 2024.
+[^7]: Fassung vom 7. November 2024.
+[^8]: Abs. 3 neu eingefügt am 4. Juli 2016, bisheriger Abs. 3 wird zu Abs. 4; Abs. 2 und 3 in der Fassung vom 7. November 2024.
+[^9]: Abs. 1 in der Fassung vom 29. November 2014.
+[^10]: Fassung vom 29. November 2014.
+[^11]: SRSZ 213.511.
+[^12]: GS 13-415.
+[^13]: In Kraft getreten am 5. Februar 2003; Änderungen vom 16. Dezember 2013 am 1. Januar 2014 (Abl 2014 82), vom 29. November 2014 am 1. Januar 2015 (Abl 2014 2696), vom 4. Juli 2016 am 1. August 2016 (Abl 2016 1639) und vom 7. November 2024 am 1. Dezember 2024 (Abl 2024 2803) in Kraft getreten.
