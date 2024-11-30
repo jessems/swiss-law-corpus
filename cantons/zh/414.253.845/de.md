@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.845"
 title: "Studienordnung für den Masterstudiengang Management and Law an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/414.253.845-119.html"
+version: "2024-12-01"
+source: "https://zh.odat.ch/cc/414.253.845-127.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23965"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -84,11 +84,16 @@ Die Module werden in deutscher oder englischer Sprache durchgeführt.
 
 # D. Prüfungen und andere Leistungsnachweise
 
-###### § 9 Bewertung von Leistungsnachweisen und Benotung von Modulen
+###### § 9[^8] Bewertung von Leistungsnachweisen und Benotung von Modulen
 
 <sup>1</sup> Leistungsnachweise werden auf einer Notenskala von 6 bis 1 in Viertelnotenschritten bewertet. Für einzelne Leistungsnachweise kann auch die Bewertung «bestanden» oder «nicht bestanden» vergeben werden.
 
-<sup>2</sup> Sämtliche Module sind zu benoten. Werden mehrere Leistungsnachweise im Modul eingefordert, so werden die Modalitäten der Notenermittlung auf Modulebene in der Modulbeschreibung festgehalten.
+<sup>2</sup> Ein Modul ist bestanden, wenn
+
+- a. die Modulnote mindestens 4,0 beträgt oder
+- b. das Modul mit «bestanden» bewertet wird.
+
+<sup>3</sup> Bei benoteten Modulen müssen alle nicht benoteten Leistungsnachweise bestanden sein. Die Modulbeschreibung kann abweichende oder zusätzliche Bestehensvoraussetzungen festhalten.
 
 ###### § 10[^6]
 
@@ -118,7 +123,7 @@ Mit der Masterarbeit kann begonnen werden, wenn 50 ECTS-Credits[^5] erreicht sin
 
 # E. Studienabschluss und Masterdiplom
 
-###### § 15[^8] Titel
+###### § 15[^9] Titel
 
 Das Masterstudium wird mit dem Titel «Master of Science ZHAW in Management and Law» abgeschlossen.
 
@@ -133,7 +138,7 @@ Der Mastertitel wird vergeben, wenn
 
 Die Abschlussnote errechnet sich aus dem Durchschnitt der Noten der promotionsrelevanten Module. Die Modulnoten werden nach ECTS-Credits gewichtet.
 
-###### § 18[^9] Überzählige ECTS-Credits aus Wahlpflichtmodulen
+###### § 18[^10] Überzählige ECTS-Credits aus Wahlpflichtmodulen
 
 <sup>1</sup> Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
 
@@ -167,6 +172,7 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^5]: Fassung gemäss B vom 23. August 2018 (OS 74, 38; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
 [^6]: Aufgehoben durch B vom 23. August 2018 (OS 74, 38; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
 [^7]: Fassung gemäss B vom 22. August 2019 (OS 75, 49; ABl 2019-11-01). In Kraft seit 1. April 2020.
-[^8]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 520; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
-[^9]: Eingefügt durch B vom 22. August 2019 (OS 75, 49; ABl 2019-11-01). In Kraft seit 1. April 2020.
-[^10]: Eingefügt durch B vom 3. November 2016 (OS 72, 120; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^8]: Fassung gemäss B vom 5. September 2024 (OS 79, 413; ABl 2024-09-27). In Kraft seit 1. Dezember 2024.
+[^9]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 520; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^10]: Eingefügt durch B vom 22. August 2019 (OS 75, 49; ABl 2019-11-01). In Kraft seit 1. April 2020.
+[^11]: Eingefügt durch B vom 3. November 2016 (OS 72, 120; ABl 2017-01-13). In Kraft seit 1. April 2017.
