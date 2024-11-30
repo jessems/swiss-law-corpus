@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "251.1"
 title: "Gesetz über das kantonale Strafrecht"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/251.1/versions/817/show_as_json"
+version: "2024-12-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/251.1/versions/1308/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13066"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das kantonale Strafrecht
 
 (Kantonales Strafgesetz, kStG)
 
-vom 29.06.2016 (Stand 01.01.2017)
+vom 29.06.2016 (Stand 01.12.2024)
 
 Der Landrat von Nidwalden,
 
@@ -102,9 +102,7 @@ beschliesst:
 
 <sup>1</sup> Das Gesetz vom 27. April 1986 über das kantonale Strafrecht (Übertretungsstrafgesetz, ÜStG)[^7] wird aufgehoben.
 
-###### Art. 16 Befristung der kantonalen Straftatbestände
-
-<sup>1</sup> Die kantonalen Strafbestimmungen gemäss Art. 6–13 sind bis 31. Dezember 2024 befristet.
+###### Art. 16 \* …
 
 ###### Art. 17 Inkrafttreten
 
@@ -119,12 +117,14 @@ A 2016, 1193, 1604
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 29.06.2016 | 01.01.2017 | Erlass | Erstfassung | A 2016, 1193, 1604 |
+| 26.06.2024 | 01.12.2024 | Art. 16 | aufgehoben | 2024-030 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.06.2016 | 01.01.2017 | Erstfassung | A 2016, 1193, 1604 |
+| Art. 16 | 26.06.2024 | 01.12.2024 | aufgehoben | 2024-030 |
 
 [^1]: SR 311.0
 [^2]: SR 311.0
