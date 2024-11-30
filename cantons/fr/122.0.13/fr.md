@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2024-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/8036/show_as_json"
+version: "2024-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/8075/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance désignant les unités administratives des Directions du Conseil d'Etat et de la Chancellerie d'Etat
 
-du 09.07.2002 (version entrée en vigueur le 01.03.2024)
+du 09.07.2002 (version entrée en vigueur le 01.12.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -77,7 +77,7 @@ Arrête:
 <sup>1</sup> La Direction des institutions, de l'agriculture et des forêts comprend les unités administratives subordonnées suivantes:
 
 - a) le Secrétariat général (SG-DIAF);
-- b) le Service des affaires institutionnelles, des naturalisations et de l'état civil (SAINEC);
+- b) le Service de l'état civil et des naturalisation (SENa);
 - c) le Service des communes (SCom);
 - d) …
 - e) le Service de la sécurité alimentaire et des affaires vétérinaires (SAAV);
@@ -206,7 +206,7 @@ Arrête:
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Organigrammes (art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/6839)
+- [Annexe 1: Organigrammes (art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/7059)
 
 # Tableau des modifications – Par date d'adoption
 
@@ -309,6 +309,8 @@ Arrête:
 | 08.11.2022 | Art. 2 al. 1, c) | modifié | 01.12.2022 | 2022_113 |
 | 08.11.2022 | Annexe 1 | contenu modifié | 01.12.2022 | 2022_113 |
 | 20.02.2024 | Art. 6 al. 1, g) | modifié | 01.03.2024 | 2024_016 |
+| 05.11.2024 | Art. 3 al. 1, b) | modifié | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Annexe 1 | contenu modifié | 01.12.2024 | 2024_087 |
 
 # Tableau des modifications – Par article
 
@@ -347,6 +349,7 @@ Arrête:
 | Art. 3 | modifié | 15.09.2009 | 01.01.2010 | 2009_102 |
 | Art. 3 | modifié | 03.12.2012 | 01.01.2013 | 2012_115 |
 | Art. 3 | modifié | 16.03.2015 | 01.04.2015 | 2015_025 |
+| Art. 3 al. 1, b) | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
 | Art. 3 al. 1, d) | abrogé | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 3 al. 1, g) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 al. 2, c) | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
@@ -411,3 +414,4 @@ Arrête:
 | Annexe 1 | contenu modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Annexe 1 | contenu modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Annexe 1 | contenu modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
+| Annexe 1 | contenu modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
