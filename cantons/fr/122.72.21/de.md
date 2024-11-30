@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Verordnung über die Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.21/versions/8015/show_as_json"
+version: "2024-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.21/versions/8095/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Einreihung der Funktionen des Staatspersonals
 
-vom 29.11.2022 (Fassung in Kraft getreten am 01.01.2024)
+vom 29.11.2022 (Fassung in Kraft getreten am 01.12.2024)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -584,15 +584,18 @@ beschliesst:
 | Kodierungen | Funktionen | Klassen | Status |
 |---|---|---|---|
 | 3 80 010 | Sportlehrer/in Uni | 23–25 |  |
+| 3 80 020 | Praxislehrperson | 22–25 |  |
 | 3 80 030 | Oberassistent/in Uni | 25 |  |
-| 3 80 040 | Lehr– und Forschungsrätin/Lehr- und Forschungsrat Uni | 28 |  |
+| 3 80 040 | Lehr- und Forschungsrätin/Lehr- und Forschungsrat Uni | 27–28 |  |
 | 3 80 050 | Lektor/in | 23–27 |  |
+| 3 80 060 | Fachdidaktiker/in | 22–25 |  |
 | 3 80 070 | Wissenschaftliche Institutsmitarbeiterin/Wissenschaftlicher Institutsmitarbeiter | 19–23 |  |
 | 3 80 080 | Fakultätsverwalter/in | 22–24 |  |
 | 3 80 110 | Institutsdirektor/in Uni | 31 |  |
-| 3 80 130 | Assoziierte Professorin/Assoziierter Professor | 31 |  |
-| 3 80 140 | Ausserordentliche Professorin/Ausserordentlicher Professor | 35 |  |
-| 3 80 150 | Ordentliche Professorin/Ordentlicher Professor | 36 |  |
+| 3 80 120 | Ordentliche Professorin/ordentlicher Professor der Grundkategorie | 31 |  |
+| 3 80 130 | … | … | … |
+| 3 80 140 | … | … | … |
+| 3 80 150 | Ordentliche Professorin/ordentlicher Professor der oberen Kategorie | 36 |  |
 
 ## 4 00 HANDWERK UND BETRIEB
 
@@ -1035,6 +1038,15 @@ beschliesst:
 | 12.12.2023 | Art. A2-40 Abs. 1, Tabelle, "5 60 440" | aufgehoben | 01.01.2024 | 2023_118 |
 | 12.12.2023 | Art. A2-40 Abs. 1, Tabelle, "5 60 490" | aufgehoben | 01.01.2024 | 2023_118 |
 | 12.12.2023 | Art. A2-40 Abs. 1, Tabelle, "5 60 510" | aufgehoben | 01.01.2024 | 2023_118 |
+| 13.11.2024 | Art. A2-23 Abs. 1, Tabelle, "3 80 020" | eingefügt | 01.12.2024 | 2024_090 |
+| 13.11.2024 | Art. A2-23 Abs. 1, Tabelle, "3 80 040" / "Funktionen" | geändert | 01.12.2024 | 2024_090 |
+| 13.11.2024 | Art. A2-23 Abs. 1, Tabelle, "3 80 040" / "Klassen" | geändert | 01.12.2024 | 2024_090 |
+| 13.11.2024 | Art. A2-23 Abs. 1, Tabelle, "3 80 060" | eingefügt | 01.12.2024 | 2024_090 |
+| 13.11.2024 | Art. A2-23 Abs. 1, Tabelle, "3 80 120" | eingefügt | 01.12.2024 | 2024_090 |
+| 13.11.2024 | Art. A2-23 Abs. 1, Tabelle, "3 80 130" | aufgehoben | 01.12.2024 | 2024_090 |
+| 13.11.2024 | Art. A2-23 Abs. 1, Tabelle, "3 80 140" | aufgehoben | 01.12.2024 | 2024_090 |
+| 13.11.2024 | Art. A2-23 Abs. 1, Tabelle, "3 80 150" / "Funktionen" | geändert | 01.12.2024 | 2024_090 |
+| 10.12.2024 | Art. A2-23 Abs. 1, Tabelle, "3 80 020" / "Klassen" | geändert | 01.12.2024 | 2024_105 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1077,6 +1089,15 @@ beschliesst:
 | Art. A2-16 Abs. 1, Tabelle, "3 30 070" / "Klassen" | geändert | 12.12.2023 | 01.01.2024 | 2023_118 |
 | Art. A2-16 Abs. 1, Tabelle, "3 30 110" / "Funktionen" | geändert | 12.12.2023 | 01.01.2024 | 2023_118 |
 | Art. A2-21 Abs. 1, Tabelle, "3 60 090" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-23 Abs. 1, Tabelle, "3 80 020" | eingefügt | 13.11.2024 | 01.12.2024 | 2024_090 |
+| Art. A2-23 Abs. 1, Tabelle, "3 80 020" / "Klassen" | geändert | 10.12.2024 | 01.12.2024 | 2024_105 |
+| Art. A2-23 Abs. 1, Tabelle, "3 80 040" / "Funktionen" | geändert | 13.11.2024 | 01.12.2024 | 2024_090 |
+| Art. A2-23 Abs. 1, Tabelle, "3 80 040" / "Klassen" | geändert | 13.11.2024 | 01.12.2024 | 2024_090 |
+| Art. A2-23 Abs. 1, Tabelle, "3 80 060" | eingefügt | 13.11.2024 | 01.12.2024 | 2024_090 |
+| Art. A2-23 Abs. 1, Tabelle, "3 80 120" | eingefügt | 13.11.2024 | 01.12.2024 | 2024_090 |
+| Art. A2-23 Abs. 1, Tabelle, "3 80 130" | aufgehoben | 13.11.2024 | 01.12.2024 | 2024_090 |
+| Art. A2-23 Abs. 1, Tabelle, "3 80 140" | aufgehoben | 13.11.2024 | 01.12.2024 | 2024_090 |
+| Art. A2-23 Abs. 1, Tabelle, "3 80 150" / "Funktionen" | geändert | 13.11.2024 | 01.12.2024 | 2024_090 |
 | Art. A2-24 Abs. 1, Tabelle, "4 10 070" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
 | Art. A2-24 Abs. 1, Tabelle, "4 10 090" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
 | Art. A2-25 Abs. 1, Tabelle, "4 15 050" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Verordnung über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.21/versions/8015/show_as_json"
+version: "2024-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.21/versions/8095/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative à la classification des fonctions du personnel de l'Etat
 
-du 29.11.2022 (version entrée en vigueur le 01.01.2024)
+du 29.11.2022 (version entrée en vigueur le 01.12.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -586,15 +586,18 @@ Arrête:
 | Codes | Fonctions | Classes | Statut |
 |---|---|---|---|
 | 3 80 010 | Maître/sse de sport Uni | 23–25 |  |
+| 3 80 020 | Formateur/trice praticien/ne | 22-25 |  |
 | 3 80 030 | Maître/sse assistant/e Uni | 25 |  |
-| 3 80 040 | Maître/sse d'enseignement et de recherche Uni | 28 |  |
+| 3 80 040 | Maître/sse d'enseignement et de recherche Uni | 27-28 |  |
 | 3 80 050 | Lecteur/trice | 23–27 |  |
+| 3 80 060 | Maître/sse de didactique disciplinaire | 22-25 |  |
 | 3 80 070 | Collaborateur/trice d'institut Uni | 19–23 |  |
 | 3 80 080 | Administrateur/trice de faculté | 22–24 |  |
 | 3 80 110 | Directeur/trice d'institut Uni | 31 |  |
-| 3 80 130 | Professeur/e associé/e | 31 |  |
-| 3 80 140 | Professeur/e extraordinaire | 35 |  |
-| 3 80 150 | Professeur/e ordinaire | 36 |  |
+| 3 80 120 | Professeur/e ordinaire de catégorie de base | 31 |  |
+| 3 80 130 | … | … | … |
+| 3 80 140 | … | … | … |
+| 3 80 150 | Professeur/e ordinaire de catégorie supérieure | 36 |  |
 
 ## 4 00 MANUEL ET EXPLOITATION
 
@@ -1037,6 +1040,15 @@ Arrête:
 | 12.12.2023 | Art. A2-40 al. 1, Tableau, "5 60 440" | abrogé | 01.01.2024 | 2023_118 |
 | 12.12.2023 | Art. A2-40 al. 1, Tableau, "5 60 490" | abrogé | 01.01.2024 | 2023_118 |
 | 12.12.2023 | Art. A2-40 al. 1, Tableau, "5 60 510" | abrogé | 01.01.2024 | 2023_118 |
+| 13.11.2024 | Art. A2-23 al. 1, Tableau, "3 80 020" | introduit | 01.12.2024 | 2024_090 |
+| 13.11.2024 | Art. A2-23 al. 1, Tableau, "3 80 040" / "Fonctions" | modifié | 01.12.2024 | 2024_090 |
+| 13.11.2024 | Art. A2-23 al. 1, Tableau, "3 80 040" / "Classes" | modifié | 01.12.2024 | 2024_090 |
+| 13.11.2024 | Art. A2-23 al. 1, Tableau, "3 80 060" | introduit | 01.12.2024 | 2024_090 |
+| 13.11.2024 | Art. A2-23 al. 1, Tableau, "3 80 120" | introduit | 01.12.2024 | 2024_090 |
+| 13.11.2024 | Art. A2-23 al. 1, Tableau, "3 80 130" | abrogé | 01.12.2024 | 2024_090 |
+| 13.11.2024 | Art. A2-23 al. 1, Tableau, "3 80 140" | abrogé | 01.12.2024 | 2024_090 |
+| 13.11.2024 | Art. A2-23 al. 1, Tableau, "3 80 150" / "Fonctions" | modifié | 01.12.2024 | 2024_090 |
+| 10.12.2024 | Art. A2-23 al. 1, Tableau, "3 80 020" / "Classes" | modifié | 01.12.2024 | 2024_105 |
 
 # Tableau des modifications – Par article
 
@@ -1079,6 +1091,15 @@ Arrête:
 | Art. A2-16 al. 1, Tableau, "3 30 070" / "Classes" | modifié | 12.12.2023 | 01.01.2024 | 2023_118 |
 | Art. A2-16 al. 1, Tableau, "3 30 110" / "Fonctions" | modifié | 12.12.2023 | 01.01.2024 | 2023_118 |
 | Art. A2-21 al. 1, Tableau, "3 60 090" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-23 al. 1, Tableau, "3 80 020" | introduit | 13.11.2024 | 01.12.2024 | 2024_090 |
+| Art. A2-23 al. 1, Tableau, "3 80 020" / "Classes" | modifié | 10.12.2024 | 01.12.2024 | 2024_105 |
+| Art. A2-23 al. 1, Tableau, "3 80 040" / "Fonctions" | modifié | 13.11.2024 | 01.12.2024 | 2024_090 |
+| Art. A2-23 al. 1, Tableau, "3 80 040" / "Classes" | modifié | 13.11.2024 | 01.12.2024 | 2024_090 |
+| Art. A2-23 al. 1, Tableau, "3 80 060" | introduit | 13.11.2024 | 01.12.2024 | 2024_090 |
+| Art. A2-23 al. 1, Tableau, "3 80 120" | introduit | 13.11.2024 | 01.12.2024 | 2024_090 |
+| Art. A2-23 al. 1, Tableau, "3 80 130" | abrogé | 13.11.2024 | 01.12.2024 | 2024_090 |
+| Art. A2-23 al. 1, Tableau, "3 80 140" | abrogé | 13.11.2024 | 01.12.2024 | 2024_090 |
+| Art. A2-23 al. 1, Tableau, "3 80 150" / "Fonctions" | modifié | 13.11.2024 | 01.12.2024 | 2024_090 |
 | Art. A2-24 al. 1, Tableau, "4 10 070" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
 | Art. A2-24 al. 1, Tableau, "4 10 090" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
 | Art. A2-25 al. 1, Tableau, "4 15 050" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
