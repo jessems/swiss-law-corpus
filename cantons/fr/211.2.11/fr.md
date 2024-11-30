@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "211.2.11"
 title: "Zivilstandsreglement"
 lang: "fr"
-version: "2017-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/211.2.11/versions/7384/show_as_json"
+version: "2024-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/211.2.11/versions/8078/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5541"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'état civil
 
 (REC)
 
-du 01.07.2013 (version entrée en vigueur le 01.01.2017)
+du 01.07.2013 (version entrée en vigueur le 01.12.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -39,7 +39,7 @@ Arrête:
 - f) OEC, l'ordonnance fédérale du 28 avril 2004 sur l'état civil;
 - g) OEEC, l'ordonnance fédérale du 27 octobre 1999 sur les émoluments en matière d'état civil.
 
-<sup>2</sup> La Direction des institutions, de l'agriculture et des forêts, le Service des affaires institutionnelles, des naturalisations et de l'état civil, l'officier ou l'officière de l'état civil (ordinaire ou spécialisé-e) sont dénommés respectivement, dans le présent règlement, la Direction, le Service, l'officier ou l'officière.
+<sup>2</sup> La Direction des institutions, de l'agriculture et des forêts, le Service de l'état civil et naturalisations, l'officier ou l'officière de l'état civil (ordinaire ou spécialisé-e) sont dénommés respectivement, dans le présent règlement, la Direction, le Service, l'officier ou l'officière.
 
 # 2 Organisation et fonctionnement
 
@@ -323,6 +323,7 @@ La modification du 12.04.2016 a été approuvée par le Département fédéral d
 | 12.04.2016 | Art. 9 | modifié | 01.01.2017 | 2016_058 |
 | 24.02.2017 | Art. 13 | modifié | 01.09.2013 | 2013_049a |
 | 24.02.2017 | Art. 14 | modifié | 01.09.2013 | 2013_049a |
+| 05.11.2024 | Art. 1 al. 2 | modifié | 01.12.2024 | 2024_087 |
 
 # Tableau des modifications – Par article
 
@@ -331,6 +332,7 @@ La modification du 12.04.2016 a été approuvée par le Département fédéral d
 | Acte | acte de base | 01.07.2013 | 01.09.2013 | 2013_049 / 2013_049a |
 | Art. 1 | modifié | 06.05.2015 | 01.04.2015 | 2015_044 |
 | Art. 1 | modifié | 12.04.2016 | 01.05.2016 | 2016_057 |
+| Art. 1 al. 2 | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
 | Section 2 | modifié | 12.04.2016 | 01.05.2016 | 2016_057 |
 | Art. 2 | modifié | 12.04.2016 | 01.05.2016 | 2016_057 |
 | Art. 3 | modifié | 12.04.2016 | 01.05.2016 | 2016_057 |
