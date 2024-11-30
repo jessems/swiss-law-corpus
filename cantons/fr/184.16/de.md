@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.16"
 title: "Verordnung über das kantonale Bezugssystem von Daten von Personen, von Organisationen und von Verzeichnissen (Pilotprojekt)"
 lang: "de"
-version: "2023-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.16/versions/7797/show_as_json"
+version: "2024-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.16/versions/8077/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33327"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das kantonale Bezugssystem von Daten von Personen, von Organisationen und von Verzeichnissen (Pilotprojekt)
 
-vom 24.06.2019 (Fassung in Kraft getreten am 01.08.2023)
+vom 24.06.2019 (Fassung in Kraft getreten am 01.12.2024)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -193,7 +193,7 @@ beschliesst:
   -  die Kantonale Sozialversicherungsanstalt (KSVA);
   -  das Amt für Personal und Organisation (POA);
   -  das Handelsregisteramt (HRA);
-  -  das Amt für institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen (IAEZA).
+  -  das Generalsekretariat der Direktion der Institutionen und der Land- und Forstwirtschaft (GS-ILFD).
 
 <sup>2</sup> Mit den angemessenen Bewilligungen und in einem erlaubten Umfang darf das kantonale Bezugssystem mit Referenzdaten, die aus Informationssystemen des Bundes stammen, gespiesen werden; diese Systeme sind insbesondere:
 
@@ -408,6 +408,7 @@ beschliesst:
 | 31.01.2022 | Art. A5-3 Abs. 1 | geändert | 01.01.2022 | 2022_010 |
 | 31.01.2022 | Art. A5-3 Abs. 2 | geändert | 01.01.2022 | 2022_010 |
 | 06.07.2023 | Art. A5-1 Abs. 1 | geändert | 01.08.2023 | 2023_062 |
+| 05.11.2024 | Art. A2-1 Abs. 1, b), 5. | geändert | 01.12.2024 | 2024_087 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -419,6 +420,7 @@ beschliesst:
 | Art. 10 Abs. 2 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 10 Abs. 3 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 12 Abs. 2 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
+| Art. A2-1 Abs. 1, b), 5. | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
 | Art. A2-5 Abs. 1, f) | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. A3-1 Abs. 3 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. A5-1 Abs. 1 | geändert | 06.07.2023 | 01.08.2023 | 2023_062 |

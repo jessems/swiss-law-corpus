@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.16"
 title: "Verordnung über das kantonale Bezugssystem von Daten von Personen, von Organisationen und von Verzeichnissen (Pilotprojekt)"
 lang: "fr"
-version: "2023-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.16/versions/7797/show_as_json"
+version: "2024-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.16/versions/8077/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33327"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la mise en œuvre du Référentiel cantonal de données de personnes, organisations et nomenclatures (projet pilote)
 
-du 24.06.2019 (version entrée en vigueur le 01.08.2023)
+du 24.06.2019 (version entrée en vigueur le 01.12.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -193,7 +193,7 @@ Arrête:
   -  l'Etablissement cantonal des assurances sociales (ECAS);
   -  le Service du personnel et d'organisation (SPO);
   -  le Service du registre du commerce (SRC);
-  -  le Service des affaires institutionnelles, des naturalisations et de l'état civil (SAINEC).
+  -  le Secrétariat général de la Direction des institutions, de l'agriculture et des forêts (SG-DIAF).
 
 <sup>2</sup> Moyennant l'obtention des autorisations adéquates et sur un périmètre autorisé, le Référentiel cantonal peut être alimenté par les données de référence provenant de systèmes d'information fédéraux, en particulier:
 
@@ -408,6 +408,7 @@ Arrête:
 | 31.01.2022 | Art. A5-3 al. 1 | modifié | 01.01.2022 | 2022_010 |
 | 31.01.2022 | Art. A5-3 al. 2 | modifié | 01.01.2022 | 2022_010 |
 | 06.07.2023 | Art. A5-1 al. 1 | modifié | 01.08.2023 | 2023_062 |
+| 05.11.2024 | Art. A2-1 al. 1, b), 5. | modifié | 01.12.2024 | 2024_087 |
 
 # Tableau des modifications – Par article
 
@@ -419,6 +420,7 @@ Arrête:
 | Art. 10 al. 2 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 10 al. 3 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 12 al. 2 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
+| Art. A2-1 al. 1, b), 5. | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
 | Art. A2-5 al. 1, f) | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. A3-1 al. 3 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. A5-1 al. 1 | modifié | 06.07.2023 | 01.08.2023 | 2023_062 |
