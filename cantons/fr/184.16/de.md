@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.16"
 title: "Verordnung über das kantonale Bezugssystem von Daten von Personen, von Organisationen und von Verzeichnissen (Pilotprojekt)"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231291/de"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/247936/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33327"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über das kantonale Bezugssystem von Daten
 von Personen, von Organisationen und von Verzeichnissen
 (Pilotprojekt)
-vom 24.06.2019 (Fassung in Kraft getreten am 01.08.2023)
+vom 24.06.2019 (Fassung in Kraft getreten am 01.12.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 2. November 2016 über den E-GovernmentSchalter des Staates (E-GovSchG), umgewandelt in das E-GovernmentGesetz vom 18. Dezember 2020 (E-GovG), insbesondere auf die Artikel 17–
@@ -316,8 +316,8 @@ das Amt für Personal und Organisation (POA);
 4.
 das Handelsregisteramt (HRA);
 5.
-das Amt für institutionelle Angelegenheiten, Einbürgerungen und
-Zivilstandswesen (IAEZA).
+das Generalsekretariat der Direktion der Institutionen und der
+Land- und Forstwirtschaft (GS-ILFD).
 2
 Mit den angemessenen Bewilligungen und in einem erlaubten Umfang darf
 das kantonale Bezugssystem mit Referenzdaten, die aus Informationssystemen des Bundes stammen, gespiesen werden; diese Systeme sind insbesondere:
@@ -668,6 +668,7 @@ Beschluss
 31.01.2022
 31.01.2022
 06.07.2023
+05.11.2024
 
 Berührtes Element
 Erlass
@@ -682,6 +683,8 @@ Art. A5-3
 Art. A5-3 Abs. 1
 Art. A5-3 Abs. 2
 Art. A5-1 Abs. 1
+Art. A2-1 Abs. 1, b),
+5.
 
 Änderungstyp
 Grunderlass
@@ -696,6 +699,7 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
 
 Inkrafttreten
 01.08.2019
@@ -710,6 +714,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.08.2023
+01.12.2024
 
 Quelle (ASF seit 2002)
 2019_053
@@ -724,34 +729,7 @@ Quelle (ASF seit 2002)
 2022_010
 2022_010
 2023_062
-
-Inkrafttreten
-01.08.2019
-01.03.2021
-01.03.2021
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.08.2023
-01.01.2022
-01.01.2022
-01.01.2022
-
-Quelle (ASF seit 2002)
-2019_053
-2021_017
-2021_017
-2022_010
-2022_010
-2022_010
-2022_010
-2022_010
-2023_062
-2022_010
-2022_010
-2022_010
+2024_087
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -761,6 +739,8 @@ Art. 6 Abs. 1, a)
 Art. 10 Abs. 2
 Art. 10 Abs. 3
 Art. 12 Abs. 2
+Art. A2-1 Abs. 1, b),
+5.
 Art. A2-5 Abs. 1, f)
 Art. A3-1 Abs. 3
 Art. A5-1 Abs. 1
@@ -774,11 +754,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
 geändert
 geändert
 
@@ -789,11 +764,52 @@ Beschluss
 31.01.2022
 31.01.2022
 31.01.2022
+05.11.2024
+
+Inkrafttreten
+01.08.2019
+01.03.2021
+01.03.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.12.2024
+
+Quelle (ASF seit 2002)
+2019_053
+2021_017
+2021_017
+2022_010
+2022_010
+2022_010
+2024_087
+
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+
 31.01.2022
 31.01.2022
 06.07.2023
 31.01.2022
 31.01.2022
 31.01.2022
+
+01.01.2022
+01.01.2022
+01.08.2023
+01.01.2022
+01.01.2022
+01.01.2022
+
+2022_010
+2022_010
+2023_062
+2022_010
+2022_010
+2022_010
 
 17

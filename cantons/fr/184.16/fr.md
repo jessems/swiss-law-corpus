@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.16"
 title: "Verordnung über das kantonale Bezugssystem von Daten von Personen, von Organisationen und von Verzeichnissen (Pilotprojekt)"
 lang: "fr"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231291/fr"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/247936/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33327"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance concernant la mise en œuvre du Référentiel
 cantonal de données de personnes, organisations et
 nomenclatures (projet pilote)
-du 24.06.2019 (version entrée en vigueur le 01.08.2023)
+du 24.06.2019 (version entrée en vigueur le 01.12.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 2 novembre 2016 sur le guichet de cyberadministration (LGCyb)
@@ -321,8 +321,7 @@ le Service du personnel et d'organisation (SPO);
 4.
 le Service du registre du commerce (SRC);
 5.
-le Service des affaires institutionnelles, des naturalisations et de
-l'état civil (SAINEC).
+le Secrétariat général de la Direction des institutions, de l'agriculture et des forêts (SG-DIAF).
 
 7
 
@@ -380,7 +379,7 @@ c) assurer la liaison du réseau d'intendance des données avec les organes
 de la gouvernance et le SITel.
 2
 L'intendant ou l'intendante du Référentiel cantonal est rattaché-e hiérarchiquement au SStat. Il ou elle adresse régulièrement un rapport d'évaluation au
-comité de qualité sur l'avancement de ses travaux et de ceux du réseau d'intendance des données.
+comité de qualité sur l'avancement de ses travaux et de ceux du réseau d'in tendance des données.
 Art. A2-4 Réseau d'intendance des données
 1
 Les partenaires pilotes désignent chacun un intendant ou une intendante des
@@ -407,6 +406,7 @@ données référentielles à l'intérieur de leur métier. Les délégué-e-s à
 a) veiller à la conformité des traitements avec les exigences légales en matière de protection des données et les conventions établies à l'intérieur
 de leur métier;
 b) collaborer à l'établissement des conventions d'accès aux données référentielles;
+
 9
 
 184.16
@@ -681,6 +681,7 @@ Elément touché
 31.01.2022
 31.01.2022
 06.07.2023
+05.11.2024
 
 Acte
 Préambule
@@ -694,6 +695,7 @@ Art. A5-3
 Art. A5-3 al. 1
 Art. A5-3 al. 2
 Art. A5-1 al. 1
+Art. A2-1 al. 1, b), 5.
 
 Type de
 modification
@@ -706,6 +708,7 @@ modifié
 modifié
 modifié
 titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -724,6 +727,7 @@ vigueur
 01.01.2022
 01.01.2022
 01.08.2023
+01.12.2024
 
 Source (ROF depuis 2002)
 
@@ -735,6 +739,7 @@ vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.12.2024
 01.01.2022
 01.01.2022
 01.08.2023
@@ -756,6 +761,7 @@ Source (ROF depuis 2002)
 2022_010
 2022_010
 2023_062
+2024_087
 
 Tableau des modifications – Par article
 Elément touché
@@ -765,6 +771,7 @@ Art. 6 al. 1, a)
 Art. 10 al. 2
 Art. 10 al. 3
 Art. 12 al. 2
+Art. A2-1 al. 1, b), 5.
 Art. A2-5 al. 1, f)
 Art. A3-1 al. 3
 Art. A5-1 al. 1
@@ -775,6 +782,7 @@ Art. A5-3 al. 2
 Type de
 modification
 acte de base
+modifié
 modifié
 modifié
 modifié
@@ -794,6 +802,7 @@ Adoption
 31.01.2022
 31.01.2022
 31.01.2022
+05.11.2024
 31.01.2022
 31.01.2022
 06.07.2023
@@ -809,6 +818,7 @@ Adoption
 2022_010
 2022_010
 2022_010
+2024_087
 2022_010
 2022_010
 2023_062
