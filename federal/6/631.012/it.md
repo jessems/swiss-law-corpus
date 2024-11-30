@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2024-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20241101/it/xml/fedlex-data-admin-ch-eli-cc-2007-252-20241101-it-xml-1.xml"
+version: "2024-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20241201/it/xml/fedlex-data-admin-ch-eli-cc-2007-252-20241201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFF<br>sulle agevolazioni doganali per le merci in base allo scopo
 
 (Ordinanza sulle agevolazioni doganali, OADo)
 
-del 4 aprile 2007 (Stato 1° novembre 2024)
+del 4 aprile 2007 (Stato 1° dicembre 2024)
 
 Il Dipartimento federale delle finanze (DFF),
 
@@ -379,10 +379,10 @@ Allegato 1
 | 1008. 10 29 | Grano saraceno | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
 | 1008. 29 29 | Miglio | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
 | 1008. 30 20 | Scagliola | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
-| 1008. 40 29 | Fonio (*Digitaria spp.*) | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.50 |
-| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.50 |
+| 1008. 40 29 | Fonio (*Digitaria spp.*) | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.00 |
+| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.00 |
 | 1008. 60 39 | Triticale | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 7.00 |
-| 1008. 90 27 | Altri cereali | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.50 |
+| 1008. 90 27 | Altri cereali | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.00 |
 | 1101. 00 43 | Farina di spelta | per la fabbricazione industriale di amido, glutine e glucosio | —.75 |
 | 1101. 00 48 | Farina di frumento | per la fabbricazione industriale di amido, glutine e glucosio | —.75 |
 | 1102. 20 10 | Farina di granturco | per l’alimentazione umana, senza residui per il foraggiamento | 20.— |
@@ -403,7 +403,7 @@ Allegato 1
 | 1104. 19 29 | Cereali schiacciati o in fiocchi di orzo | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
 | 1104. 19 99 | Cereali schiacciati o in fiocchi di altri cereali | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
 | 1104. 22 20 | Altri cereali lavorati di avena | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
-| 1104. 22 20 | Altri cereali lavorati di avena | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 9.— |
+| 1104. 22 20 | Altri cereali lavorati, di avena | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 9.60 |
 | 1104. 22 20 | Avena per farina, mondata, contenente ancora circa 10 per cento di grani non mondati | per la fabbricazione di prodotti finiti di avena per l’alimentazione umana | —.60 |
 | 1104. 23 90 | Altri cereali lavorati di granoturco | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
 | 1104. 23 90 | Cosiddetto tritello di granoturco, cioè chicchi di granoturco spezzati grossolanamente, degerminati e mondati | per la fabbricazione di corn flakes | —.20 |
@@ -605,10 +605,10 @@ Per animali da reddito nell’agricoltura s’intendono gli animali delle specie
 [^7]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
 [^8]: Nuovo testo giusta l’all. 7 n. 2 dell’O del 26 ott. 2011 sulle importazioni agricole, vigore dal 1° gen. 2012 (RU 2011 5325).
 [^9]: RS 916.01
-[^10]: Nuovo testo giusta il n. I dell’O del DFF del 4 ago. 2010, in vigore dal 1° set. 2010 (RU 2010 3503).
+[^10]: Nuovo testo giusta la cifra I dell’O del DFF del 4 ago. 2010, in vigore dal 1° set. 2010 (RU 2010 3503).
 [^11]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
 [^12]: RS 916.112.231
-[^13]: Nuovo testo giusta il n. I dell’O del DFF del 17 lug. 2007, in vigore dal 1° lug. 2009 (RU 2009 3731).
+[^13]: Nuovo testo giusta la cifra I dell’O del DFF del 17 lug. 2007, in vigore dal 1° lug. 2009 (RU 2009 3731).
 [^14]: [RU 1999 2474; 2001 129; 2004 81, 453, 1841, 2351, 2965, 3381, 4127, 4349, 4563 4969; 2005 501, 727, 1247, 1827, 2125, 2509, 4237, 4567, 4729, 4955, 5731, 5733; 2006 75, 217, 1073, 1257, 1431, 2405, 2407, 2859, 3245, 3923, 4129, 4543, 5349, 5705; 2007 223, 279, 485, 731, 1301]
 [^15]: [RU 1996 2122, 1997 1476, 1999 1068]
 [^16]: RS 632.421.0
