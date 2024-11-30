@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "251.1"
 title: "Gesetz über das kantonale Strafrecht"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/229275/de"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/247943/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13066"
 format: "pdf"
 ---
@@ -13,13 +13,14 @@ format: "pdf"
 Gesetz
 über das kantonale Strafrecht
 (Kantonales Strafgesetz, kStG)
-vom 29. Juni 2016 (Stand 1. Januar 2017)
+vom 29. Juni 2016 (Stand 1. Dezember 2024)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 335
 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937
 (StGB)1),
 beschliesst:
+
 1 Allgemeine Bestimmungen
 Art. 1
 
@@ -29,7 +30,7 @@ Dieses Gesetz regelt die allgemeinen Bestimmungen des kantonalen
 Übertretungs- und Verwaltungsstrafrechts; vorbehalten bleiben abweichende Bestimmungen anderer Erlasse.
 1
 
-Es ergänzt die Straftatbestände des StGB 2), soweit dies den Kantonen
+Es ergänzt die Straftatbestände des StGB2), soweit dies den Kantonen
 im Rahmen des Übertretungsstrafrechts vorbehalten ist.
 2
 
@@ -187,12 +188,9 @@ A 1986, 740
 3
 
 251.1
-Art. 16
+Art. 16 *
 
-Befristung der kantonalen Straftatbestände
-
-Die kantonalen Strafbestimmungen gemäss Art. 6–13 sind bis 31. Dezember 2024 befristet.
-1
+…
 
 Art. 17
 
@@ -204,7 +202,7 @@ Dieses Gesetz untersteht dem fakultativen Referendum.
 
 2
 
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens 8).
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens8).
 
 8)
 
@@ -213,6 +211,7 @@ In Kraft seit 1. Januar 2017
 4
 
 251.1
+
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -234,9 +233,20 @@ Erstfassung
 
 A 2016, 1193, 1604
 
+26.06.2024
+
+01.12.2024
+
+Art. 16
+
+aufgehoben
+
+2024-030
+
 5
 
 251.1
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -257,5 +267,15 @@ Erlass
 Erstfassung
 
 A 2016, 1193, 1604
+
+Art. 16
+
+26.06.2024
+
+01.12.2024
+
+aufgehoben
+
+2024-030
 
 6
