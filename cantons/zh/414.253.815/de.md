@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.815"
 title: "Studienordnung für den Masterstudiengang Business Administration (Health Economics and Healthcare Management, Innovation and Entrepreneurship, Marketing, Public Management sowie Unternehmensentwicklung) an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2024-08-01"
-source: "https://zh.odat.ch/cc/414.253.815-125.html"
+version: "2024-12-01"
+source: "https://zh.odat.ch/cc/414.253.815-127.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23597"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -105,12 +105,14 @@ Die Module werden in deutscher oder englischer Sprache durchgeführt.
 
 # D. Prüfungen und andere Leistungsnachweise
 
-###### § 12 Bestehen von Modulen
+###### § 12[^14] Bestehen von Modulen
 
-Ein Modul ist bestanden, wenn
+<sup>1</sup> Ein Modul ist bestanden, wenn
 
-- a. die Modulnote mindestens 4,0 beträgt und
-- b. alle nicht benoteten Leistungsnachweise des Moduls bestanden sind.
+- a. die Modulnote mindestens 4,0 beträgt oder
+- b. das Modul mit «bestanden» bewertet wird.
+
+<sup>2</sup> Bei benoteten Modulen müssen alle nicht benoteten Leistungsnachweise bestanden sein. Die Modulbeschreibung kann abweisende oder zusätzliche Bestehensvoraussetzungen festhalten.
 
 ###### § 13 Expertinnen und Experten
 
@@ -136,7 +138,7 @@ Mit der Masterarbeit kann begonnen werden, wenn 50 ECTS-Credits[^5] erreicht sin
 
 # E. Studienabschluss und Masterdiplom
 
-###### § 17[^14] Titel
+###### § 17[^15] Titel
 
 Das Masterstudium wird mit dem Titel «Master of Science ZHAW in Business Administration mit Vertiefung in [gewählte Vertiefung]» abgeschlossen.
 
@@ -172,9 +174,9 @@ Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1.
 
 Die Studienordnung für den Masterstudiengang Business Administration (Marketing) an der Zürcher Hochschule für Angewandte Wissenschaften vom 18. September 2008 wird aufgehoben.
 
-# G. Übergangsbestimmungen[^15]
+# G. Übergangsbestimmungen[^16]
 
-###### § 22[^15] Vertiefung Public and Nonprofit Management
+###### § 22[^16] Vertiefung Public and Nonprofit Management
 
 <sup>1</sup> Studierende im Studiengang Business Administration mit Vertiefung in Public and Nonprofit Management, die ihr Studium vor dem Herbstsemester 2024/2025 begonnen haben, schliessen ihr Studium mit dem Titel «Master of Science ZHAW in Business Administration mit Vertiefung in Public and Nonprofit Management» ab.
 
@@ -209,9 +211,10 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^11]: Aufgehoben durch B vom 22. August 2019 (OS 75, 39; ABl 2019-11-01). In Kraft seit 1. April 2020.
 [^12]: Eingefügt durch B vom 8. Juli 2021 (OS 77, 15; ABl 2021-10-29). In Kraft seit 1. Februar 2022.
 [^13]: Eingefügt durch B vom 3. November 2016 (OS 72, 115; ABl 2017-01-13). In Kraft seit 1. April 2017.
-[^14]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 517; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
-[^15]: Eingefügt durch B vom 1. Juni 2023 (OS 78, 316; ABl 2023-07-21). In Kraft seit 1. August 2024.
-[^16]: Fassung gemäss B vom 8. September 2011 (OS 66, 812; ABl 2011, 2867). In Kraft seit 1. Januar 2012.
-[^17]: Aufgehoben durch B vom 8. September 2011 (OS 66, 812; ABl 2011, 2867). In Kraft seit 1. Januar 2012.
-[^18]: Fassung gemäss B vom 30. April 2015 (OS 70, 426; ABl 2015-10-09). In Kraft seit 1. November 2015.
-[^19]: Eingefügt durch B vom 24. Oktober 2017 (OS 73, 52; ABl 2017-11-17). In Kraft seit 1. Februar 2018.
+[^14]: Fassung gemäss B vom 5. September 2024 (OS 79, 410; ABl 2024-09-27). In Kraft seit 1. Dezember 2024.
+[^15]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 517; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^16]: Eingefügt durch B vom 1. Juni 2023 (OS 78, 316; ABl 2023-07-21). In Kraft seit 1. August 2024.
+[^17]: Fassung gemäss B vom 8. September 2011 (OS 66, 812; ABl 2011, 2867). In Kraft seit 1. Januar 2012.
+[^18]: Aufgehoben durch B vom 8. September 2011 (OS 66, 812; ABl 2011, 2867). In Kraft seit 1. Januar 2012.
+[^19]: Fassung gemäss B vom 30. April 2015 (OS 70, 426; ABl 2015-10-09). In Kraft seit 1. November 2015.
+[^20]: Eingefügt durch B vom 24. Oktober 2017 (OS 73, 52; ABl 2017-11-17). In Kraft seit 1. Februar 2018.
