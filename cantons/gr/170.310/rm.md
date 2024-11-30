@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "rm"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/242120/rm"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/247939/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart l'organisaziun da la regenza e da
 l'administraziun (OORA)
-dals 24-10-2006 (versiun dals 01-04-2024)
+dals 24-10-2006 (versiun dals 01-12-2024)
 
 sa basond sin l'art. 49 da la constituziun chantunala1) e sin l'art. 24 da la lescha davart
 l'organisaziun da la regenza e da l'administraziun2)
@@ -279,6 +279,7 @@ Conclus
 05-03-2024
 05-03-2024
 05-03-2024
+26-11-2024
 
 6
 
@@ -300,6 +301,7 @@ Entrada en vigur
 01-04-2024
 01-04-2024
 01-04-2024
+01-12-2024
 
 Element
 relasch
@@ -319,6 +321,7 @@ Art. 15 al. 2, a)
 Art. 15 al. 2, b)
 Art. 16 al. 1
 Art. 16a
+Agiunta 1
 
 Modificaziun
 emprima versiun
@@ -338,6 +341,7 @@ integraziun
 integraziun
 midada
 integraziun
+midada dal cuntegn
 
 Publicaziun en la CUL
 2015-021
@@ -356,6 +360,7 @@ Publicaziun en la CUL
 2024-008
 2024-008
 2024-008
+2024-047
 
 170.310
 
@@ -372,6 +377,7 @@ Art. 15 al. 2, a)
 Art. 15 al. 2, b)
 Art. 16 al. 1
 Art. 16a
+Agiunta 1
 Agiunta 1
 Agiunta 1
 Agiunta 1
@@ -397,6 +403,7 @@ Conclus
 17-09-2019
 20-01-2020
 21-12-2021
+26-11-2024
 
 Entrada en vigur
 01-01-2007
@@ -416,6 +423,7 @@ Entrada en vigur
 01-10-2019
 01-04-2020
 01-01-2022
+01-12-2024
 
 Modificaziun
 emprima versiun
@@ -429,6 +437,7 @@ integraziun
 integraziun
 midada
 integraziun
+midada dal cuntegn
 midada dal cuntegn
 midada dal cuntegn
 midada dal cuntegn
@@ -453,6 +462,7 @@ Publicaziun en la CUL
 2019-021
 2020-001
 2021-048
+2024-047
 
 7
 
@@ -460,11 +470,11 @@ Publicaziun en la CUL
 
 Agiunta 1: Champs d'incumbensa e structuraziun dals
 departaments (art. 10 ed 11)
-(Versiun dal 1. da schaner 2022)
+(Versiun dal 1. da december 2024)
 
 1.
 
-Champs d'incumbensa dals departaments e da la chanzlia
+Champs d'incumbensa dals departaments e da la Chanzlia
 chantunala
 
 1.1.
@@ -472,32 +482,29 @@ chantunala
 DEPARTAMENT D'ECONOMIA PUBLICA E FATGS
 SOCIALS
 
-1.1.1.
-
-Economia publica
-
-a) register funsil
+1.1.1. Economia publica
+a) Register funsil
 – surveglianza dal register funsil
 – dretg funsil puril
 – acquist da bains immobigliars tras persunas a l'exteriur
-b) register da commerzi
-c) agricultura
+b) Register da commerzi
+c) Agricultura
 – mesiras agriculas
 – mesiras da promoziun chantunalas
 – meglieraziuns da structura e svilup rural
 – segirezza da victualias e sanadad d'animals
 – furmaziun e cussegliaziun agricula (Plantahof)
-d) geoinfurmaziun e mesiraziun uffiziala
-e) industria, mastergn e lavur
+d) Geoinfurmaziun e mesiraziun uffiziala
+e) Industria, mastergn e lavur
 – cundiziuns da lavur
 – assicuranza cunter la dischoccupaziun ed intermediaziun da lavur
 – inspecturat da lavur (protecziun da la sanadad, segirezza da la lavur)
 – provediment economic dal pajais
 – publicaziun da pretschs e credit da consum
-f) turissem
+f) Turissem
 – mesiras da promoziun
 – fatgs da sport da naiv sco er da guidas e da guids da muntogna
-g) economia
+g) Economia
 – mesiras da promoziun
 – svilup da l'economia locala
 1
@@ -505,22 +512,19 @@ g) economia
 170.310-A1
 – svilup regiunal
 – tgira da l'economia existenta e domiciliaziuns
-h) statistica e registers
-i) svilup dal territori
+h) Statistica e registers
+i) Svilup dal territori
 – politica chantunala da l'organisaziun dal territori
 – planisaziuns directivas e planisaziuns d'utilisaziun
 – surveglianza dals fatgs communals da construcziun e da planisaziun
 – construir ordaifer las zonas da construcziun
-j) construcziun d'abitaziuns e fatgs da locaziun
-k) telefericas
-l) dumondas da l'Europa
-m) commerzi mundial
+j) Construcziun d'abitaziuns e fatgs da locaziun
+k) Telefericas
+l) Dumondas da l'Europa
+m) Commerzi mundial
 
-1.1.2.
-
-Fatgs socials
-
-a) agid social
+1.1.2. Fatgs socials
+a) Agid social
 – agid persunal
 – agid material
 – uffants da tgira
@@ -530,27 +534,25 @@ a) agid social
 – agid a victimas e protecziun dals uffants
 – agid per persunas dependentas
 – coordinaziun cunter violenza a chasa
-b) assicuranzas socialas
+b) Assicuranzas socialas
 – cassa da cumpensaziun da la AVS
 – uffizi da la AI
 – cassa da cumpensaziun per famiglias
 
 1.2.
 
-1.2.1.
-
 DEPARTAMENT DA GIUSTIA, SEGIREZZA
 E SANADAD
-Giustia
 
-a) giustia
+1.2.1. Giustia
+a) Giustia
 – fatgs giudizials
 – inquisiziun e persecuziun penala
 – dumondas generalas da la constituziun
-b) dretg penal ed execuziun da chastis
+b) Dretg penal ed execuziun da chastis
 – dretg penal general
 – execuziun da chastis e da mesiras
-c) dretg da burgais e dretg civil
+c) Dretg da burgais e dretg civil
 – natiralisaziuns
 – stadi civil
 2
@@ -559,84 +561,78 @@ c) dretg da burgais e dretg civil
 – midadas dal num
 – adopziuns
 – dretg da la protecziun d'uffants e da creschids
-d) fatgs d'advocatas ed advocats e fatgs da notariat
+d) Fatgs d'advocatas ed advocats e fatgs da notariat
 
-1.2.2.
-
-Segirezza
-
-a) polizia chantunala
+1.2.2. Segirezza
+a) Polizia chantunala
 – incumbensas generalas da la polizia
 – polizia da traffic
 – polizia criminala
 – polizia da segirezza
-b) dretg da persunas estras
+b) Dretg da persunas estras
 – polizia da persunas estras
 – integraziun
 – fatgs d'asil
-c) passaports e patentas
-d) surveglianza poliziala dals gieus da pitschna extensiun
-e) bullaziun e metrologia
-f) traffic sin via
+c) Passaports e patentas
+d) Surveglianza poliziala dals gieus da pitschna extensiun
+e) Bullaziun e metrologia
+f) Traffic sin via
 – taglias da traffic
 – examens da manischunzas e manischunzs ed examens da vehichels
 – permissiuns spezialas
 – mesiras administrativas
-g) navigaziun
-h) assicuranza d'edifizis
+g) Navigaziun
+h) Assicuranza d'edifizis
 – assicuranza d'edifizis
 – donns elementars
-i) polizia da fieu
+i) Polizia da fieu
 – prevenziun d'incendis
 – cumbat cunter incendis
-j) militar
+j) Militar
 – commando cirquital
-k) protecziun da la populaziun
-l) protecziun civila
+k) Protecziun da la populaziun
+l) Protecziun civila
 – edifizis
 – instrucziun
-m) protecziun da datas
-n) cooperaziun chantunala da segirezza
+m) Protecziun da datas
+n) Cooperaziun chantunala da segirezza
 – stab directiv chantunal
 – stabs directivs communals
 
-1.2.3.
-
-Sanadad
-
-a) chasas da persunas attempadas e da tgira
+1.2.3. Sanadad
+a) Chasas da persunas attempadas e da tgira
 – contribuziuns
 
 3
 
 170.310-A1
 – planisaziun
-fatgs da sepultura
-narcotics
-promoziun da la sanadad e prevenziun
-polizia da sanadad
+Fatgs da sepultura
+Narcotics
+Promoziun da la sanadad e prevenziun
+Polizia da sanadad
 – surveglianza
 – permissiuns
-f) protecziun da la sanadad
-g) medicaments
-h) assicuranza da malsauns
+f) Protecziun da la sanadad
+g) Medicaments
+h) Assicuranza da malsauns
 – reducziun da las premias
 – obligatori d'assicuranza
 – tariffas
 – admissiun e surveglianza dals furniturs da prestaziuns
-i) clinicas psichiatricas
+i) Clinicas psichiatricas
 – contribuziuns
 – planisaziun
-j) clinicas da reabilitaziun
+j) Clinicas da reabilitaziun
 – contribuziuns
 – planisaziun
-k) servetsch da salvament
-l) servetsch medicinal da scola
-m) tgira da dents per scolaras e scolars
-n) ospitals
+k) Servetsch da salvament
+l) Servetsch medicinal da scola
+m) Tgira da dents per scolaras e scolars
+n) Ospitals
 – contribuziuns
 – planisaziun
-o) spitex
+o) Spitex
 b)
 c)
 d)
@@ -644,7 +640,21 @@ e)
 
 1.3.
 
-1.3.1.
+DEPARTAMENT D'EDUCAZIUN, CULTURA
+E PROTECZIUN DA L'AMBIENT
+
+1.3.1. Educaziun
+a)
+b)
+c)
+d)
+
+Scola populara e scolaziun speziala
+Scolas medias e furmaziun terziara
+Furmaziun professiunala e cussegliaziun professiunala
+Sport e promoziun dal sport
+
+1.3.2. Cultura
 a)
 b)
 c)
@@ -652,142 +662,109 @@ d)
 
 4
 
-Educaziun
-
-scola populara e scolaziun speziala
-scolas medias e furmaziun terziara
-furmaziun professiunala e cussegliaziun professiunala
-sport e promoziun dal sport
-
-1.3.2.
-a)
-b)
-c)
-d)
-
-DEPARTAMENT D'EDUCAZIUN, CULTURA
-E PROTECZIUN DA L'AMBIENT
-
-Cultura
-
-cultura e promoziun da la lingua
-archeologia e tgira da monuments
-archiv dal stadi e biblioteca chantunala
-museums chantunals
+Cultura e promoziun da la lingua
+Archeologia e tgira da monuments
+Archiv dal stadi e Biblioteca chantunala
+Museums chantunals
 
 170.310-A1
-1.3.3.
+1.3.3. Protecziun da l'ambient
 a)
 b)
 c)
 d)
 e)
 
-Protecziun da l'ambient
-
-natira e cuntrada
-aua ed aua persa
-rument, explotaziun da material e terren
-aria, canera, radiaziun e clima
-provediment en cas d'incaps relevants e servetsch cunter donns
+Natira e cuntrada
+Aua ed aua persa
+Rument, explotaziun da material e terren
+Aria, canera, radiaziun e clima
+Prevenziun en cas d'incaps relevants e servetsch cunter donns
 
 1.4.
-1.4.1.
 
 DEPARTAMENT DA FINANZAS E VISCHNANCAS
-Finanzas
 
-a) politica da finanzas
-b) controlla da finanzas
-c) administraziun da finanzas
+1.4.1. Finanzas
+a) Politica da finanzas
+b) Controlla da finanzas
+c) Administraziun da finanzas
 – finanzas e contabilitad
 – tresoraria
 – surveglianza da las fundaziuns
 – fatgs d'assicuranza
 – post spezialisà SCI
 – public corporate governance
-d) persunal
-e) cassa da pensiun
-f) taglias
-– execuziun da la lescha chantunala da taglia
+d) Persunal
+e) Cassa da pensiun
+f) Taglias
+– execuziun da la Lescha chantunala da taglia
 – execuziun da la taglia federala directa
 – legislaziun (taglias generalas)
 – taglias communalas
 – giurisdicziun gratuita (posiziun avant la concessiun sco er obligaziun da
 restituziun en proceduras administrativas, civilas e penalas)
-g) informatica
-h) valitaziuns d'immobiglias
+g) Informatica
+h) Valitaziuns d'immobiglias
+i) Administraziun digitala
 
-1.4.2.
-
-Vischnancas
-
-a) surveglianza da las vischnancas
-b) refurma da vischnancas
-c) gulivaziun da finanzas per vischnancas
+1.4.2. Vischnancas
+a) Surveglianza da las vischnancas
+b) Refurma da vischnancas
+c) Gulivaziun da finanzas per vischnancas
 
 5
 
 170.310-A1
 1.5.
 
-1.5.1.
-
 DEPARTAMENT D'INFRASTRUCTURA, ENERGIA
 E MOBILITAD
-Construcziun
 
-a) construcziun e mantegniment da las vias
+1.5.1. Construcziun
+a) Construcziun e mantegniment da las vias
 – projectaziun
 – mantegniment da las vias
 – direcziun superiura da construcziun
 – acquist da terren ed administraziun
-b) correcziun dals curs d'aua (protecziun cunter aua gronda)
-c) construcziun auta
+b) Correcziun dals curs d'aua (protecziun cunter aua gronda)
+c) Construcziun auta
 – projects da construcziun
 – administraziun d'immobiglias
 
-1.5.2.
+1.5.2. Aua ed energia
+a) Utilisaziun da la forza idraulica
+b) Utilisaziun d'energia e cussegliaziun davart l'energia 1)
+c) Provediment d'energia
 
-Aua ed energia
-
-a) utilisaziun da la forza idraulica
-b) utilisaziun d'energia e cussegliaziun davart l'energia 1)
-c) provediment d'energia
-
-1.5.3.
-
-Traffic
-
-a) politica da traffic coordinada
-b) traffic public
+1.5.3. Traffic
+a) Politica da traffic coordinada
+b) Traffic public
 – viafiers
 – manaschis d'auto da posta e da bus
-c) traffic betg motorisà
-d) traffic aviatic
+c) Traffic betg motorisà
+d) Traffic aviatic
 
-1.5.4.
-
-Guaud e privels da la natira
-
-a) cultivaziun multifuncziunala dal guaud
+1.5.4. Guaud e privels da la natira
+a) Cultivaziun multifuncziunala dal guaud
 – guaud da protecziun
 – spazi da viver
 – producziun da laina
 – planisaziun ed avertura
-b) gestiun da privels da la natira
-c) mantegniment dal guaud
-d) organisaziun forestala e scolaziun
+b) Gestiun da privels da la natira
+c) Mantegniment dal guaud
+d) Organisaziun forestala e scolaziun
 
 1)
 
 6
 
-Nova designaziun "effizienza energetica", cf. conclus da la regenza nr. 630
+Nova designaziun «effizienza energetica», cf. conclus da la Regenza nr. 630
 dals 22 da matg 2007
 
 170.310-A1
-1.5.5.
+1.5.5. Chatscha, pestga, protecziun dal spazi da viver e da las
+spezias
 a)
 b)
 c)
@@ -796,16 +773,13 @@ e)
 f)
 g)
 
-Chatscha, pestga, protecziun dal spazi da viver e da las
-spezias
-
-surveglianza da la chatscha
-planisaziun da la chatscha
-tgira da la selvaschina
-surveglianza da la pestga
-regulaziun da la pestga
-manaschi da pestga
-protecziun dal spazi da viver e da las spezias
+Surveglianza da la chatscha
+Planisaziun da la chatscha
+Tgira da la selvaschina
+Surveglianza da la pestga
+Regulaziun da la pestga
+Manaschi da pestga
+Protecziun dal spazi da viver e da las spezias
 
 1.6.
 
@@ -820,24 +794,22 @@ f)
 g)
 h)
 i)
-j)
 
-servetschs generals da stab per la regenza
-sustegn da la direcziun per la regenza
-servetsch d'infurmaziun per la regenza
-coordinaziun da las relaziuns externas
-coordinaziun dal "electronic government"
-dretgs politics
-servetsch da translaziuns per la regenza e per l'administraziun chantunala
-legislaziun formala
-protecziun da datas (post da surveglianza)
-servetschs centrals (servetsch da posta, servetsch per stampats e per material,
+Servetschs generals da stab per la Regenza
+Sustegn da la direcziun per la Regenza
+Servetsch d'infurmaziun per la Regenza
+Coordinaziun da las relaziuns externas
+Dretgs politics
+Servetsch da translaziuns per la Regenza e per l'administraziun chantunala
+Legislaziun formala
+Protecziun da datas (post da surveglianza)
+Servetschs centrals (servetsch da posta, servetsch per stampats e per material,
 legalisaziuns)
-k) servetsch da protocol per occurrenzas da la regenza
+j) Servetsch da protocol per occurrenzas da la Regenza
 
 2.
 
-Structuraziun dals departaments e da la chanzlia
+Structuraziun dals departaments e da la Chanzlia
 chantunala
 
 2.1.
@@ -845,78 +817,85 @@ chantunala
 DEPARTAMENT D'ECONOMIA PUBLICA E FATGS
 SOCIALS
 
-Il departament d'economia publica e fatgs socials è structurà sco suonda:
-a) secretariat dal departament
-b) inspecturat dal register funsil e register da commerzi
+Il Departament d'economia publica e fatgs socials è structurà sco suonda:
+a) Secretariat dal departament
+b) Inspecturat dal register funsil e register da commerzi
 c) Plantahof
-d) uffizi d'agricultura e da geoinfurmaziun
-e) uffizi per la segirezza da victualias e per la sanadad d'animals
-f) uffizi per industria, mastergn e lavur
+d) Uffizi d'agricultura e da geoinfurmaziun
+e) Uffizi per la segirezza da victualias e per la sanadad d'animals
 7
 
 170.310-A1
-g) uffizi per economia e turissem
-h) uffizi per il svilup dal territori
-i) uffizi dal servetsch social
-Al departament d'economia publica e fatgs socials è attribuì:
-– l'institut d'assicuranza sociala
+f)
+g)
+h)
+i)
+
+Uffizi per industria, mastergn e lavur
+Uffizi per economia e turissem
+Uffizi per il svilup dal territori
+Uffizi dal servetsch social
+
+Al Departament d'economia publica e fatgs socials è attribuì:
+– l'Institut d'assicuranza sociala
 
 2.2.
 
 DEPARTAMENT DA GIUSTIA, SEGIREZZA
 E SANADAD
 
-Il departament da giustia, segirezza e sanadad è structurà sco suonda:
-a) secretariat dal departament
-b) uffizi per l'execuziun giudiziala
-c) polizia chantunala
-d) uffizi da migraziun e da dretg civil
-e) uffizi per il traffic sin via
-f) uffizi da militar e da protecziun civila
-g) uffizi da sanadad
-h) procura publica
-i) autoritads per la protecziun d'uffants e da creschids
-Al departament da giustia, segirezza e sanadad èn attribuids:
-a) ils servetschs psichiatrics dal Grischun
-b) l'institut d'assicuranza d'edifizis
+Il Departament da giustia, segirezza e sanadad è structurà sco suonda:
+a) Secretariat dal departament
+b) Uffizi per l'execuziun giudiziala
+c) Polizia chantunala
+d) Uffizi da migraziun e da dretg civil
+e) Uffizi per il traffic sin via
+f) Uffizi da militar e da protecziun civila
+g) Uffizi da sanadad
+h) Procura publica
+i) Autoritads per la protecziun d'uffants e da creschids
+Al Departament da giustia, segirezza e sanadad èn attribuids:
+a) ils Servetschs psichiatrics dal Grischun
+b) l'Institut d'assicuranza d'edifizis
 
 2.3.
 
 DEPARTAMENT D'EDUCAZIUN, CULTURA
 E PROTECZIUN DA L'AMBIENT
 
-Il departament d'educaziun, cultura e protecziun da l'ambient è structurà sco suonda:
-a) secretariat dal departament (incl. post da stab per l'egualitad da las schanzas)
-b) uffizi per la scola populara ed il sport
-c) uffizi per la furmaziun media-superiura
-d) uffizi per la furmaziun professiunala
-e) uffizi da cultura
-f) uffizi per la natira e l'ambient
-
+Il Departament d'educaziun, cultura e protecziun da l'ambient è structurà sco suonda:
+a) Secretariat dal departament (incl. Post da stab per l'egualitad da las schanzas per
+dunnas ed umens)
+b) Uffizi per la scola populara ed il sport
+c) Uffizi per la furmaziun media-superiura
+d) Uffizi per la furmaziun professiunala
+e) Uffizi da cultura
+f) Uffizi per la natira e l'ambient
 8
 
 170.310-A1
-Al departament d'educaziun, cultura e protecziun da l'ambient èn attribuids:
-a) il center da furmaziun per la sanadad ed ils fatgs socials
-b) la scola auta da pedagogia
-c) la scola auta spezialisada dal Grischun
+
+Al Departament d'educaziun, cultura e protecziun da l'ambient èn attribuids:
+a) il Center da furmaziun per la sanadad ed ils fatgs socials
+b) la Scola auta da pedagogia
+c) la Scola auta spezialisada dal Grischun
 
 2.4.
 
 DEPARTAMENT DA FINANZAS E VISCHNANCAS
 
-Il departament da finanzas e vischnancas è structurà sco suonda:
-a) secretariat dal departament
-b) uffizi per la valitaziun d'immobiglias
-c) administraziun da finanzas
-d) uffizi da persunal
-e) administraziun da taglia
-f) uffizi d'informatica
-g) uffizi da vischnancas
-h) controlla da finanzas (attribuida administrativamain)
-Al departament da finanzas e vischnancas èn attribuidas:
-a) la cassa da pensiun dal Grischun1
-b) la banca chantunala grischuna2
+Il Departament da finanzas e vischnancas è structurà sco suonda:
+a) Secretariat dal departament (incl. Post da stab Administraziun digitala)
+b) Uffizi per la valitaziun d'immobiglias
+c) Administraziun da finanzas
+d) Uffizi da persunal
+e) Administraziun da taglia
+f) Uffizi d'informatica
+g) Uffizi da vischnancas
+h) Controlla da finanzas (attribuida administrativamain)
+Al Departament da finanzas e vischnancas èn attribuidas:
+a) la Cassa da pensiun dal Grischun 1)
+b) la Banca Chantunala Grischuna 2)
 
 2.5.
 
@@ -924,19 +903,19 @@ DEPARTAMENT D'INFRASTRUCTURA, ENERGIA
 E MOBILITAD
 
 Il Departament d'infrastructura, energia e mobilitad è structurà sco suonda:
-a) secretariat dal departament
-b) uffizi da construcziun auta
-c) uffizi d'energia e da traffic
-d) uffizi da construcziun bassa
-e) uffizi da guaud e privels da la natira
-f) uffizi da chatscha e pestga
+a) Secretariat dal departament
+b) Uffizi da construcziun auta
+c) Uffizi d'energia e da traffic
+d) Uffizi da construcziun bassa
+e) Uffizi da guaud e privels da la natira
+f) Uffizi da chatscha e pestga
 Al Departament d'infrastructura, energia e mobilitad è attribuì:
-– il center da furmaziun per il guaud a Maiavilla
-1
-2
+– il Center da furmaziun per il guaud Maiavilla
+1)
+2)
 
-Rectificaziun nunformala tenor l'art. 12 al. 1 da la lescha da publicaziun (DG 180.100)
-Rectificaziun nunformala tenor l'art. 12 al. 1 da la lescha da publicaziun (DG 180.100)
+Rectificaziun nunformala tenor l'art. 12 al. 1 da la Lescha da publicaziun (DG 180.100)
+Rectificaziun nunformala tenor l'art. 12 al. 1 da la Lescha da publicaziun (DG 180.100)
 
 9
 
@@ -945,12 +924,12 @@ Rectificaziun nunformala tenor l'art. 12 al. 1 da la lescha da publicaziun (DG 1
 
 CHANZLIA CHANTUNALA
 
-La chanzlia chantunala è structurada sco suonda:
-a) sustegn da la direcziun
-b) servetschs generals
-c) secretariat da la direcziun da la chanzlia
-d) secretariat dal cussegl grond
-A la chanzlia chantunala è attribuì:
-– il post da surveglianza da la protecziun da datas
+La Chanzlia chantunala è structurada sco suonda:
+a) Sustegn da la direcziun
+b) Servetschs generals
+c) Secretariat da la direcziun da la chanzlia
+d) Secretariat dal Cussegl grond
+A la Chanzlia chantunala è attribuì:
+– il Post da surveglianza da la protecziun da datas
 
 10
