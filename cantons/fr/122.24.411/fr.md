@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.24.411"
 title: "Verordnung ILFD über die Organisation und die Arbeitsweise des Jugendrates"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/220411/fr"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/247934/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6341"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.24.411
 Ordonnance DIAF sur l'organisation et le fonctionnement
 du Conseil des jeunes
-du 09.12.2016 (version entrée en vigueur le 01.07.2019)
+du 09.12.2016 (version entrée en vigueur le 01.12.2024)
 
 La Direction des institutions, de l'agriculture et des forêts
 Vu les articles 15 et suivants de la loi du 12 mai 2006 sur l'enfance et la jeunesse (LEJ);
@@ -39,11 +39,10 @@ des jeunes (ci-après: le Conseil).
 Elle définit également les compétences respectives du Conseil et de ses organes, régit ses relations avec les autorités et détermine sa composition, dans
 la mesure où ces questions ne sont pas régies par la législation spéciale.
 Art. 2
-
-Service des affaires institutionnelles, des naturalisations et de
-l'état civil
+Direction des institutions, de l'agriculture et des forêts
 1
-Le Conseil est rattaché au Service des affaires institutionnelles, des naturalisations et de l'état civil (ci-après: le Service).
+Le Conseil est rattaché à la Direction des institutions, de l'agriculture et des
+forêts (ci-après: la Direction).
 
 1
 
@@ -51,21 +50,20 @@ Conseil des jeunes, organisation et fonctionnement – O
 
 122.24.411
 
-Le Service veille à la bonne marche du Conseil. A ce titre, il dispose notamment des attributions suivantes:
-a) il est habilité à assister aux séances des organes du Conseil, avec voix
-consultative;
-b) il inscrit chaque année, à son budget, un montant forfaitaire destiné à
+La Direction veille à la bonne marche du Conseil. A ce titre, elle dispose
+notamment des attributions suivantes:
+a) elle est habilitée à assister aux séances des organes du Conseil, avec
+voix consultative;
+b) elle inscrit chaque année, à son budget, un montant forfaitaire destiné à
 assurer le fonctionnement du Conseil;
-c) il propose à la Direction des institutions, de l'agriculture et des forêts
-(ci-après: la Direction) les personnes susceptibles d'être nommées
-comme membres du Conseil;
-d) il délivre aux personnes intéressées mais qui ne remplissent pas les
+c) …
+d) elle délivre aux personnes intéressées mais qui ne remplissent pas les
 conditions personnelles de nomination, en accord avec le Bureau, l'autorisation d'assister aux séances du Conseil et de ses organes sans droit
 de vote;
-e) il est habilité à se faire produire par le Bureau, en tout temps, toute
+e) elle est habilitée à se faire produire par le Bureau, en tout temps, toute
 pièce nécessaire à l'exercice de ses activités d'appui et de contrôle;
 f)
-il approuve, le cas échéant, le règlement interne du Conseil.
+elle approuve, le cas échéant, le règlement interne du Conseil.
 2
 
 Art. 3
@@ -93,7 +91,10 @@ Art. 5
 Composition et durée des fonctions
 1
 Le Conseil se compose en principe de quinze à trente membres, nommés
-pour un mandat de deux ans par la Direction sur la proposition du Service.
+pour un mandat de deux ans par la Direction.
+2
+Le Conseil est intégralement renouvelé à l'échéance du mandat. Les anciens
+membres peuvent se représenter aussi longtemps qu'ils remplissent les conditions personnelles de nomination.
 
 2
 
@@ -101,15 +102,12 @@ Conseil des jeunes, organisation et fonctionnement – O
 
 122.24.411
 
-Le Conseil est intégralement renouvelé à l'échéance du mandat. Les anciens
-membres peuvent se représenter aussi longtemps qu'ils remplissent les conditions personnelles de nomination.
-3
 Des nouveaux membres peuvent être désignés en cours de mandat. Le cas
 échéant, la durée de leurs fonctions s'étend jusqu'à l'échéance du mandat en
 cours.
 4
 La Direction veille à une équitable représentation des sexes, des deux communautés linguistiques, des régions, des courants d'idées et des milieux socioprofessionnels.
-2
+3
 
 Art. 6
 Conditions personnelles de nomination
@@ -130,7 +128,7 @@ b) par démission;
 c) à l'âge de 25 ans révolus, sauf autorisation de la Direction.
 2
 La démission peut être présentée en tout temps. Elle est adressée par écrit au
-président ou à la présidente, qui la communique sans retard au Service, et
+président ou à la présidente, qui la communique sans retard à la Direction, et
 mentionne la date à laquelle elle prend effet.
 3
 
@@ -141,6 +139,12 @@ Séances, tâches et décisions
 1
 L'Assemblée générale du Conseil réunit tous les membres en fonction du
 Conseil. Elle est convoquée au minimum deux fois par année.
+2
+L'Assemblée générale assume toutes les tâches qui ne sont pas expressément déléguées à un des organes du Conseil par la présente ordonnance. Il
+s'agit en particulier des tâches suivantes:
+a) élire parmi ses membres, pour l'intégralité de la période de deux ans ou
+jusqu'à l'échéance du mandat (art. 5 al. 1), le président ou la présidente
+du Conseil, les deux vice-présidents ou vice-présidentes du Conseil ainsi que le ou la secrétaire et le caissier ou la caissière du Conseil;
 
 3
 
@@ -148,12 +152,9 @@ Conseil des jeunes, organisation et fonctionnement – O
 
 122.24.411
 
-L'Assemblée générale assume toutes les tâches qui ne sont pas expressément déléguées à un des organes du Conseil par la présente ordonnance. Il
-s'agit en particulier des tâches suivantes:
-a) élire parmi ses membres, pour l'intégralité de la période de deux ans ou
-jusqu'à l'échéance du mandat (art. 5 al. 1), le président ou la présidente
-du Conseil, les deux vice-présidents ou vice-présidentes du Conseil ainsi que le ou la secrétaire et le caissier ou la caissière du Conseil;
-b) adopter un programme d'activités pour l'année à venir, notamment sur
+b)
+
+adopter un programme d'activités pour l'année à venir, notamment sur
 des thèmes d'actualité en lien avec la politique de la jeunesse;
 c) adopter le rapport d'activité, le budget et les comptes;
 d) mener des actions concrètes;
@@ -171,8 +172,6 @@ L'Assemblée générale ne peut siéger valablement que si la moitié au moins
 de ses membres est présente.
 5
 Les décisions sont prises à la majorité des membres présents. En cas d'égalité, la voix du président ou de la présidente du Conseil est prépondérante.
-2
-
 Art. 10
 Elections
 1
@@ -180,7 +179,10 @@ Les élections se font à bulletins secrets.
 2
 Au premier tour, l'élection a lieu à la majorité absolue, puis à la majorité
 simple. Lorsqu'il y a égalité des voix, le sort décide.
-4 Bureau du Conseil
+4
+
+Bureau du Conseil
+
 Art. 11
 Bureau – Statut
 1
@@ -190,21 +192,16 @@ Bureau – Composition
 1
 Le Bureau se compose:
 a) du président ou de la présidente du Conseil;
+b) des deux vice-présidents ou vice-présidentes du Conseil;
+c) du ou de la secrétaire du Conseil;
+d) du caissier ou de la caissière du Conseil;
+e) du ou de la responsable de l'«Info-Votation».
+
 4
 
 Conseil des jeunes, organisation et fonctionnement – O
 
-b)
-c)
-d)
-e)
-
 122.24.411
-
-des deux vice-présidents ou vice-présidentes du Conseil;
-du ou de la secrétaire du Conseil;
-du caissier ou de la caissière du Conseil;
-du ou de la responsable de l'«Info-Votation».
 
 Art. 13
 Bureau – Attributions
@@ -226,11 +223,11 @@ temps ses séances et en arrêtant la liste des objets à traiter;
 h) il peut élaborer le règlement interne du Conseil, appelé à compléter le
 cas échéant les dispositions de la présente ordonnance;
 i)
-il informe régulièrement le Service sur ses projets et activités, notamment par l'envoi systématique des convocations aux séances des organes du Conseil, des procès-verbaux y relatifs, des projets de rapport
+il informe régulièrement la Direction sur ses projets et activités, notamment par l'envoi systématique des convocations aux séances des organes du Conseil, des procès-verbaux y relatifs, des projets de rapport
 d'activité, de budget et de comptes.
 3
 Le rapport d'activité ainsi que le programme d'activités qui fixe les grandes
-échéances et les animations que le Conseil entend mener sont remis au Service au plus tard à la fin du mois de janvier.
+échéances et les animations que le Conseil entend mener sont remis à la Direction au plus tard à la fin du mois de janvier.
 Art. 14
 Bureau – Organisation et fonctionnement
 1
@@ -241,17 +238,18 @@ Conseil ou à la demande de trois membres du Bureau.
 Le Bureau peut charger le président ou la présidente du Conseil, ou une délégation de ses membres, d'exercer certaines compétences en son nom. Il peut
 également confier la préparation d'une affaire à une délégation de ses
 membres ou à un groupe de travail.
+Art. 15
+Présidence – Durée
+1
+Le président ou la présidente du Conseil et les deux vice-présidents ou viceprésidentes du Conseil sont immédiatement rééligibles jusqu'à l'expiration de
+leur qualité de membre du Conseil.
+
 5
 
 Conseil des jeunes, organisation et fonctionnement – O
 
 122.24.411
 
-Art. 15
-Présidence – Durée
-1
-Le président ou la présidente du Conseil et les deux vice-présidents ou viceprésidentes du Conseil sont immédiatement rééligibles jusqu'à l'expiration de
-leur qualité de membre du Conseil.
 Art. 16
 Présidence – Attributions
 1
@@ -281,7 +279,7 @@ Caisse
 Le caissier ou la caissière est immédiatement rééligible jusqu'à l'expiration
 de sa qualité de membre du Conseil.
 2
-Il ou elle vise les factures et les transmet au Service.
+Il ou elle vise les factures et les transmet à la Direction.
 Art. 19
 Représentation du Conseil
 1
@@ -292,18 +290,17 @@ jeunes et participe aux activités de la Fédération suisse des parlements de
 jeunes et d'autres organisations. En cas d'empêchement du président ou de la
 présidente et des deux personnes chargées de la vice-présidence, le Bureau
 propose un autre membre du Conseil.
+3
+Le Bureau propose une personne pour représenter le Conseil au sein de la
+Commission de l'enfance et de la jeunesse.
 
 6
 
 Conseil des jeunes, organisation et fonctionnement – O
 
-122.24.411
-
-Le Bureau propose une personne pour représenter le Conseil au sein de la
-Commission de l'enfance et de la jeunesse.
-3
-
 5
+
+122.24.411
 
 Groupes de travail
 
@@ -349,7 +346,7 @@ Fribourg.
 3
 Elle est élaborée dans les deux langues officielles du canton et est disponible sur le site Internet du Conseil.
 4
-Avant sa distribution ou sa publication, elle est présentée au Service.
+Avant sa distribution ou sa publication, elle est présentée à la Direction.
 
 7
 
@@ -400,7 +397,7 @@ pas sur la liste lors d'un appel nominal est privé des indemnités.
 Le membre qui manque d'assiduité aux séances reçoit un avertissement du
 Bureau; le cas échéant, le Bureau pourvoit à son remplacement au sein du
 groupe de travail concerné. Si les manquements perdurent, le Bureau propose
-à la Direction, par l'intermédiaire du Service, de déclarer ce membre démissionnaire du Conseil.
+à la Direction de déclarer ce membre démissionnaire du Conseil.
 
 8
 
@@ -416,7 +413,8 @@ le cas échéant, une indemnité de déplacement pour leur participation aux ass
 2
 Une indemnité annuelle et forfaitaire fixée à 100 francs est octroyée aux
 membres du Bureau. Elle est de 150 francs pour le président ou la présidente.
-Le Service peut octroyer au ou à la secrétaire ainsi qu'au caissier ou à la caissière une indemnité supplémentaire adaptée aux prestations fournies.
+La Direction peut octroyer au ou à la secrétaire ainsi qu'au caissier ou à la
+caissière une indemnité supplémentaire adaptée aux prestations fournies.
 3
 Les membres ont droit au remboursement des autres frais qu'ils engagent
 dans le cadre de leurs activités au service du Conseil et du Bureau.
@@ -434,10 +432,10 @@ Gestion financière
 
 Art. 30
 1
-Les crédits alloués au Conseil sont gérés conformément aux instructions du
-Service.
+Les crédits alloués au Conseil sont gérés conformément aux instructions de
+la Direction.
 2
-Le Service assume la tenue de la comptabilité du Conseil.
+La Direction assume la tenue de la comptabilité du Conseil.
 9
 
 Droit supplétif
@@ -479,47 +477,254 @@ Elément touché
 
 09.12.2016
 04.06.2019
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
 
 Acte
 Art. 17 al. 2
+Art. 2
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 2 al. 2, a)
+Art. 2 al. 2, b)
+Art. 2 al. 2, c)
+Art. 2 al. 2, d)
+Art. 2 al. 2, e)
+Art. 2 al. 2, f)
+Art. 5 al. 1
+Art. 8 al. 2
+Art. 13 al. 2, i)
+Art. 13 al. 3
+Art. 18 al. 2
+Art. 23 al. 4
+Art. 27 al. 4
+Art. 28 al. 2
+Art. 30 al. 1
+Art. 30 al. 2
 
 Type de
 modification
 acte de base
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 
 Entrée en
 vigueur
 01.01.2017
 01.07.2019
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2017
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
 01.07.2019
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
+01.12.2024
 
 Source (ROF depuis 2002)
 
 2016_167
 2019_043
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 2
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 2 al. 2, a)
+Art. 2 al. 2, b)
+Art. 2 al. 2, c)
+Art. 2 al. 2, d)
+Art. 2 al. 2, e)
+Art. 2 al. 2, f)
+Art. 5 al. 1
+Art. 8 al. 2
+Art. 13 al. 2, i)
+Art. 13 al. 3
 Art. 17 al. 2
+Art. 18 al. 2
+Art. 23 al. 4
+Art. 27 al. 4
+Art. 28 al. 2
+Art. 30 al. 1
 
 Type de
 modification
 acte de base
+titre modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 
 Adoption
 09.12.2016
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
 04.06.2019
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
 
 11
 
 2016_167
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
 2019_043
+2024_087
+2024_087
+2024_087
+2024_087
+2024_087
+
+122.24.411
+
+Conseil des jeunes, organisation et fonctionnement – O
+Elément touché
+Art. 30 al. 2
+
+Type de
+modification
+modifié
+
+Adoption
+05.11.2024
+
+12
+
+Entrée en
+vigueur
+01.12.2024
+
+Source (ROF depuis 2002)
+2024_087
