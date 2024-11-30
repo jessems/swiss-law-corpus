@@ -3,278 +3,132 @@ jurisdiction: "OW"
 number: "818.111"
 title: "Ausführungsbestimmungen zum Veterinärgesetz"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/236908/de"
+version: "2024-12-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/818.111/versions/1927/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13336"
-format: "pdf"
+format: "lexwork"
 ---
 
 818.111
-Ausführungsbestimmungen
-zum Veterinärgesetz
+
+Ausführungsbestimmungen<br>zum Veterinärgesetz
+
 (AB VetG)
-vom 11. Januar 2011 (Stand 1. März 2023)
+
+vom 11.01.2011 (Stand 01.12.2024)
+
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 1 Buchstabe b des Veterinärgesetzes vom 2. Dezember 20101),
+
+gestützt auf Artikel 1 Buchstabe b des Veterinärgesetzes vom 2. Dezember 2010[^1],
+
 beschliesst:
-1. Entschädigungen für Tierverluste
-Art. 1
 
-Grundsatz
+# 1. Entschädigungen für Tierverluste
 
-1
+###### Art. 1 Grundsatz
 
-Die Entschädigungen für Tierverluste aus seuchenpolizeilichen Gründen
-richten sich nach der Bundesgesetzgebung2).
-Art. 2
+<sup>1</sup> Die Entschädigungen für Tierverluste aus seuchenpolizeilichen Gründen richten sich nach der Bundesgesetzgebung[^2].
 
-Ausschluss oder Herabsetzung der Entschädigung bei Tierverlusten
+###### Art. 2 Ausschluss oder Herabsetzung der Entschädigung bei Tierverlusten
 
-1
+<sup>1</sup> Die Entschädigung für Tierverluste wird über die Ausschluss- und Herabsetzungsgründe gemäss Bundesgesetzgebung hinaus durch den Kantonstierarzt oder die Kantonstierärztin verweigert oder herabgesetzt, wenn:
 
-Die Entschädigung für Tierverluste wird über die Ausschluss- und Herabsetzungsgründe gemäss Bundesgesetzgebung hinaus durch den
-Kantonstierarzt oder die Kantonstierärztin verweigert oder herabgesetzt,
-wenn:
-a.
-den kranken Tieren nicht die nötige Behandlung und Pflege zuteil
-wurde, insbesondere wenn keine Tierärztin oder kein Tierarzt zugezogen oder Haltevorschriften missachtet wurden;
-b.
-der Verwertungsertrag durch fahrlässiges Verhalten der Tierhalterin
-oder des Tierhalters beeinträchtigt wurde;
-c.
-bei umgestandenen oder geschlachteten Tieren Unterlagen zur Sicherung der Diagnose, wie tierärztliche Befunde, Sektionsberichte,
-Laborbefunde oder für die Schätzung nötigen Unterlagen bezüglich
-Abstammung, Milchleistung, Trächtigkeit usw. nicht oder nur teilweise vorliegen;
-1)
-2)
+- a. den kranken Tieren nicht die nötige Behandlung und Pflege zuteil wurde, insbesondere wenn keine Tierärztin oder kein Tierarzt zugezogen oder Haltevorschriften missachtet wurden;
+- b. der Verwertungsertrag durch fahrlässiges Verhalten der Tierhalterin oder des Tierhalters beeinträchtigt wurde;
+- c. bei umgestandenen oder geschlachteten Tieren Unterlagen zur Sicherung der Diagnose, wie tierärztliche Befunde, Sektionsberichte, Laborbefunde oder für die Schätzung nötigen Unterlagen bezüglich Abstammung, Milchleistung, Trächtigkeit usw. nicht oder nur teilweise vorliegen;
+- d. Tierhalterbeiträge nicht entrichtet werden.
 
-GDB 818.1
-SR 916.40 (Art. 32)
+# 2. Hundehaltung
 
-OGS 2011, 4
+###### Art. 3 Datenbank für die Registrierung
 
-818.111
-d.
+<sup>1</sup> Die Identitas AG registriert in der Datenbank AMICUS als kantonale Stelle die mit Mikrochip gekennzeichneten Hunde von im Kanton Obwalden wohnhaften Hundehaltern und Hundehalterinnen gemäss den Artikeln 16, 17 und 18 TSV[^3]. \*
 
-Tierhalterbeiträge nicht entrichtet werden.
+###### Art. 4 …
 
-2. Hundehaltung
-Art. 3
+# 3. Tiergesundheitsberufe
 
-Datenbank für die Registrierung
+###### Art. 5 Meldepflicht
 
-1
+<sup>1</sup> Wer im Kanton Obwalden gewerbsmässig folgende Tätigkeiten ausübt:
 
-Die Identitas AG registriert in der Datenbank AMICUS als kantonale
-Stelle die mit Mikrochip gekennzeichneten Hunde von im Kanton Obwalden wohnhaften Hundehaltern und Hundehalterinnen gemäss den Artikeln 16, 17 und 18 TSV3). *
-Art. 4
+- a. Klauenpfleger oder Klauenpflegerin;
+- b. Besamer oder Besamerin;
+- c. Tierhomöopath oder Tierhomöopathin,
 
-Massnahmen bei Hunden
+hat dies innert 30 Tagen dem Kantonstierarzt oder der Kantonstierärztin schriftlich zu melden.
 
-1
+<sup>2</sup> Der Kantonstierarzt oder die Kantonstierärztin kann bei Beanstandungen weitere Angaben verlangen.
 
-Der Kantonstierarzt oder die Kantonstierärztin ordnet die erforderlichen
-Massnahmen an, wenn:
-a.
-die Halterinnen und Halter von Hunden ihren Pflichten nicht nachkommen;
-b.
-Bissverletzungen gemeldet werden;
-c.
-ein schwerwiegender Verdacht einer Bedrohung besteht;
-d.
-Verhaltensauffälligkeiten festgestellt werden.
-2
+# 4. Finanzierung der Tierseuchenbekämpfung
 
-Der Kantonstierarzt oder die Kantonstierärztin kann insbesondere:
-a.
-Weisungen über Erziehung, Pflege oder Unterbringung des Hundes
-erlassen;
-b.
-Weisungen über Beaufsichtigung einschliesslich Leinen- und Maulkorbzwang erlassen;
-c.
-einen Hund zulasten der Halterin oder des Halters unter Beobachtung stellen;
-d.
-einen Wesenstest des Hundes anordnen;
-e.
-den Besuch eines Erziehungskurses für Hunde anordnen;
-f.
-in schwerwiegenden Fällen die Hundehaltung verbieten oder die Beseitigung des Hundes anordnen.
-3. Tiergesundheitsberufe
-Art. 5
-1
+###### Art. 6 Kostenübernahme durch die Tierhalterin oder den Tierhalter
 
-Meldepflicht
+<sup>1</sup> Die Kosten der Tierseuchenbekämpfung werden durch den Kantonstierarzt oder die Kantonstierärztin bis zu 80 Prozent dem Tierhalter oder der Tierhalterin übertragen, wenn:
 
-Wer im Kanton Obwalden gewerbsmässig folgende Tätigkeiten ausübt:
-a.
-Klauenpfleger oder Klauenpflegerin;
-3)
+- a. die Massnahme eine Seuche betrifft, für die das Bekämpfungsziel keine Ausrottung vorsieht;
+- b. die Massnahme vom Tierhalter oder der Tierhalterin im Rahmen seiner bzw. ihrer Eigenkontrolle zu treffen ist;
+- c. die Massnahme auf Antrag oder in Zusammenhang mit einem Antrag des Tierhalters oder der Tierhalterin getroffen wird;
+- d. die Massnahme durch eine besondere Tätigkeit des Tierhalters oder der Tierhalterin, wie Export, Import, Ausstellungen und Märkte, Viehhandel, Betrieb einer KB-Station und Ähnliches verursacht wird;
+- e. der Tierhalter oder die Tierhalterin seuchenpolizeiliche Anordnungen missachtet, seine bzw. ihre Meldepflicht nicht befolgt, oder eine Seuche in anderer Weise mitverschuldet hat.
 
-2
+###### Art. 7 Beiträge der Tierhalter und Tierhalterinnen
 
-SR 916.401
+<sup>1</sup> Von den Tierhaltern und den Tierhalterinnen werden jährlich folgende Beiträge erhoben (Beträge in Fr.):
 
-818.111
-b.
-c.
+- a. je Grosseinheit
+- b. Bienen, je Volk
 
-Besamer oder Besamerin;
-Tierhomöopath oder Tierhomöopathin,
+###### Art. 8 Inkasso der Beiträge
 
-hat dies innert 30 Tagen dem Kantonstierarzt oder der Kantonstierärztin
-schriftlich zu melden.
-2
+<sup>1</sup> Die Beiträge der Tierhalter und der Tierhalterinnen werden in der Regel mit den landwirtschaftlichen Direktzahlungen verrechnet. Falls dies nicht möglich ist, werden Beiträge ab Fr. 20.– in Rechnung gestellt. \*
 
-Der Kantonstierarzt oder die Kantonstierärztin kann bei Beanstandungen
-weitere Angaben verlangen.
-4. Finanzierung der Tierseuchenbekämpfung
-Art. 6
+<sup>2</sup> … \*
 
-Kostenübernahme durch die Tierhalterin oder den Tierhalter
+# 5. Schlussbestimmungen
 
-1
+###### Art. 9 Inkrafttreten
 
-Die Kosten der Tierseuchenbekämpfung werden durch den Kantonstierarzt oder die Kantonstierärztin bis zu 80 Prozent dem Tierhalter oder der
-Tierhalterin übertragen, wenn:
-a.
-die Massnahme eine Seuche betrifft, für die das Bekämpfungsziel
-keine Ausrottung vorsieht;
-b.
-die Massnahme vom Tierhalter oder der Tierhalterin im Rahmen seiner bzw. ihrer Eigenkontrolle zu treffen ist;
-c.
-die Massnahme auf Antrag oder in Zusammenhang mit einem Antrag des Tierhalters oder der Tierhalterin getroffen wird;
-d.
-die Massnahme durch eine besondere Tätigkeit des Tierhalters oder
-der Tierhalterin, wie Export, Import, Ausstellungen und Märkte, Viehhandel, Betrieb einer KB-Station und Ähnliches verursacht wird;
-e.
-der Tierhalter oder die Tierhalterin seuchenpolizeiliche Anordnungen
-missachtet, seine bzw. ihre Meldepflicht nicht befolgt, oder eine Seuche in anderer Weise mitverschuldet hat.
-Art. 7
+<sup>1</sup> Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar 2011 in Kraft.
 
-Beiträge der Tierhalter und Tierhalterinnen
+**Informationen zum Erlass**
 
-1
-
-Von den Tierhaltern und den Tierhalterinnen werden jährlich folgende
-Beiträge erhoben (Beträge in Fr.):
-a.
-je Grosseinheit
-5.00
-b.
-Bienen, je Volk
-1.50
-Art. 8
-
-Inkasso der Beiträge
-
-1
-
-Die Beiträge der Tierhalter und der Tierhalterinnen werden in der Regel
-mit den landwirtschaftlichen Direktzahlungen verrechnet. Falls dies nicht
-möglich ist, werden Beiträge ab Fr. 20.– in Rechnung gestellt. *
-3
-
-818.111
-2
-
-…*
-
-5. Schlussbestimmungen
-Art. 9
-
-Inkrafttreten
-
-1
-
-Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar
-2011 in Kraft.
-
-Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2011, 4
+
 Ursprüngliches Inkrafttreten: 1. Januar 2011
+
 geändert durch:
-- Nachtrag vom 1. Dezember 2015, in Kraft seit 1. Januar 2016 (OGS
-2015, 69),
-- Nachtrag vom 24. Januar 2023, in Kraft seit 1.März 2023 (OGS 2023, 4)
 
-4
+- Nachtrag vom 1. Dezember 2015, in Kraft seit 1. Januar 2016 (OGS 2015, 69),
+- Nachtrag vom 24. Januar 2023, in Kraft seit 1.März 2023 (OGS 2023, 4),
+- Nachtrag vom 5. November 2024, in Kraft seit 1. Dezember 2024 (OGS 2024, 34)
 
-818.111
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-11.01.2011
-01.12.2015
-24.01.2023
-24.01.2023
-
-01.01.2011
-01.01.2016
-01.03.2023
-01.03.2023
-
-Erlass
-Art. 3 Abs. 1
-Art. 8 Abs. 1
-Art. 8 Abs. 2
-
-Erstfassung
-geändert
-geändert
-aufgehoben
+Die Staatskanzlei hat gestützt auf Art. 11c Abs. 1 des Publikationsgesetzes Art. 4 aufgehoben, während gemäss OGS 2024, 34 nur die Abs. 1 und 2 des nur aus diesen beiden Absätzen bestehenden Art. 4 aufgehoben wurde (bedeutungsloser Darstellungsfehler).
 
 OGS 2011, 4
-OGS 2015, 69
-OGS 2023, 4
-OGS 2023, 4
 
-5
+# Änderungstabelle - Nach Beschluss
 
-818.111
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 11.01.2011 | 01.01.2011 | Erlass | Erstfassung | OGS 2011, 4 |
+| 01.12.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | OGS 2015, 69 |
+| 24.01.2023 | 01.03.2023 | Art. 8 Abs. 1 | geändert | OGS 2023, 4 |
+| 24.01.2023 | 01.03.2023 | Art. 8 Abs. 2 | aufgehoben | OGS 2023, 4 |
+| 05.11.2024 | 01.12.2024 | Art. 4 Abs. 1 | aufgehoben | OGS 2024, 34 |
+| 05.11.2024 | 01.12.2024 | Art. 4 Abs. 2 | aufgehoben | OGS 2024, 34 |
 
-Änderungstabelle - Nach Artikel
-Element
+# Änderungstabelle - Nach Artikel
 
-Beschluss
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.01.2011 | 01.01.2011 | Erstfassung | OGS 2011, 4 |
+| Art. 3 Abs. 1 | 01.12.2015 | 01.01.2016 | geändert | OGS 2015, 69 |
+| Art. 4 Abs. 1 | 05.11.2024 | 01.12.2024 | aufgehoben | OGS 2024, 34 |
+| Art. 4 Abs. 2 | 05.11.2024 | 01.12.2024 | aufgehoben | OGS 2024, 34 |
+| Art. 8 Abs. 1 | 24.01.2023 | 01.03.2023 | geändert | OGS 2023, 4 |
+| Art. 8 Abs. 2 | 24.01.2023 | 01.03.2023 | aufgehoben | OGS 2023, 4 |
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Art. 3 Abs. 1
-Art. 8 Abs. 1
-Art. 8 Abs. 2
-
-11.01.2011
-01.12.2015
-24.01.2023
-24.01.2023
-
-01.01.2011
-01.01.2016
-01.03.2023
-01.03.2023
-
-Erstfassung
-geändert
-geändert
-aufgehoben
-
-OGS 2011, 4
-OGS 2015, 69
-OGS 2023, 4
-OGS 2023, 4
-
-6
+[^1]: GDB 818.1
+[^2]: SR 916.40 (Art. 32)
+[^3]: SR 916.401
