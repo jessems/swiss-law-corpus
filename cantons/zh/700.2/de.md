@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.2"
 title: "Allgemeine Bauverordnung"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/209587/de"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/247957/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22613"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ schen, Tieren oder Sachen eine feste Überdachung und in der Regel weitere Absch
 Grundfläche von höchstens 50 m2, deren Gesamthöhe 4,0 m, bei Schräg- und Anbauten
 dächern 5,0 m, nicht überschreitet und die nur Nebennutzflächen enthalten.
 
-1. 10. 21 - 114
+1. 1. 25 - 127
 
 1
 
@@ -149,7 +149,7 @@ und Windfänge ohne heiztechnische Installationen, soweit sie dem
 Energiesparen dienen, bis zu 20% der Summe aller anrechenbaren Geschossflächen.
 a.
 
-1. 10. 21 - 114
+1. 1. 25 - 127
 
 3
 
@@ -165,8 +165,17 @@ Bauteile
 sie dem Energiesparen dienen, kann die Überbauungsziffer um bis zu
 20% der zonengemässen Grundziffer erhöht werden.
 
-3. Die Baumassenziffer (§ 258 PBG)
-§ 12.15, 16
+3. Die Grünflächenziffer (§ 257 PBG)20
+Anrechenbare
+Grünflächen
+
+§ 12.15, 19 1 Als natürliche Bodenflächen gelten Flächen, die einen
+natürlichen Bodenaufbau und natürliche Versickerungseigenschaften
+aufweisen.
+2 Als bepflanzte Bodenflächen gelten Flächen mit einer hinreichenden Humusschicht, die eine dauerhafte Bepflanzung ermöglicht und
+die nicht regelmässig austrocknet.
+
+4. Die Baumassenziffer (§ 258 PBG)19
 Aufteilung der
 Baumassenziffer
 
@@ -186,20 +195,18 @@ Zurechnung
 § 18.8 Der besonderen Nutzung werden die ihr unmittelbar dienenden Räume unter Einschluss der dazugehörigen Erschliessungsflächen und Sanitärräume samt inneren Trennwänden zugerechnet.
 § 19.6
 
-Gemischte
-Bauten
-
-§ 20.8 1 Grenzen Räume für die besondere Nutzung unmittelbar
-an sonstige Räume oder an gemeinsame Nebenräume und Erschliessungsanlagen, erstreckt sich ihre Fläche bis zur halben Stärke der
-Trennwand.
-2 Gemeinsame Nebenräume und Erschliessungsflächen werden nach
-dem tatsächlichen Verhältnis zwischen besonderer und sonstiger Nutzung aufgeteilt.
-
 4
 
 Allgemeine Bauverordnung (ABV)
 
 700.2
+
+§ 20.8 1 Grenzen Räume für die besondere Nutzung unmittelbar Gemischte
+an sonstige Räume oder an gemeinsame Nebenräume und Erschlies- Bauten
+sungsanlagen, erstreckt sich ihre Fläche bis zur halben Stärke der
+Trennwand.
+2 Gemeinsame Nebenräume und Erschliessungsflächen werden nach
+dem tatsächlichen Verhältnis zwischen besonderer und sonstiger Nutzung aufgeteilt.
 
 V. Begriff und Messweise des kommunalen Grenzabstandes
 (§ 260 PBG)
@@ -225,22 +232,27 @@ bestimmt.
 hindurch bis zur äussersten sichtbaren Gebäudekante in oder vor
 der Fassadenflucht gemessen; vorspringende Teile gelten nur dann als
 selbstständige Fassadenteile, wenn ihr gegenseitiger Abstand wenigstens der Summe zweier Grundabstände entspricht.
-3 Bei abgewinkelten oder abgerundeten Fassaden wird die für den
-Mehrlängenzuschlag massgebende Länge gleich wie bei den seitlich
-gegliederten Fassaden bestimmt; dabei ist die Abwinklung oder Abrundung als seitlich gegliederte Fassade mit unendlich kleinen Abtreppungen zu betrachten.
-§ 25.14, 16 Kleinbauten und Anbauten fallen bei der Berechnung III. Bei
-des Mehrlängenzuschlages ausser Betracht, sofern die Bau- und Zonen- Kleinbauten
-und Anbauten
-ordnung nicht etwas anderes bestimmt.
 
-1. 10. 21 - 114
+1. 1. 25 - 127
 
 5
 
 700.2
-D. Mehrhöhenzuschlag
 
 Allgemeine Bauverordnung (ABV)
+
+3 Bei abgewinkelten oder abgerundeten Fassaden wird die für den
+Mehrlängenzuschlag massgebende Länge gleich wie bei den seitlich
+gegliederten Fassaden bestimmt; dabei ist die Abwinklung oder Abrundung als seitlich gegliederte Fassade mit unendlich kleinen Abtreppungen zu betrachten.
+
+III. Bei
+Kleinbauten
+und Anbauten
+
+§ 25.14, 16 Kleinbauten und Anbauten fallen bei der Berechnung
+des Mehrlängenzuschlages ausser Betracht, sofern die Bau- und Zonenordnung nicht etwas anderes bestimmt.
+
+D. Mehrhöhenzuschlag
 
 § 26. Der Mehrhöhenzuschlag im Sinne von § 260 Abs. 2 PBG2
 wird rechtwinklig zu den Fassaden und radial über die Gebäudeecken
@@ -264,19 +276,17 @@ Begriff
 2 Die Gebäudebreite ist die kürzere Seite des flächenkleinsten Rechtecks, welches die projizierte Fassadenlinie umfasst.
 3 Anbauten fallen ausser Ansatz, sofern die Bau- und Zonenordnung nicht etwas anderes bestimmt.
 
-VIII. Das Untergeschoss (§ 275 Abs. 3 PBG)14
-Messweise
-
-§ 29.14, 16 Das mittlere Mass, um welches Untergeschosse über die
-Fassadenlinie hinausragen dürfen, wird berechnet aus der Summe der
-Fassadenflächen über der Fassadenlinie, geteilt durch die Länge der
-projizierten Fassadenlinie.
-
 6
 
 Allgemeine Bauverordnung (ABV)
 
 700.2
+
+VIII. Das Untergeschoss (§ 275 Abs. 3 PBG)14
+§ 29.14, 16 Das mittlere Mass, um welches Untergeschosse über die Messweise
+Fassadenlinie hinausragen dürfen, wird berechnet aus der Summe der
+Fassadenflächen über der Fassadenlinie, geteilt durch die Länge der
+projizierten Fassadenlinie.
 
 IX. Besondere Begriffe
 § 30. 1 Als wesentliche Beeinträchtigung durch Schattenwurf im Beeinträchtigung durch
@@ -307,16 +317,16 @@ im Sinne der §§ 303–305 PBG2 gelten Wohnungen, die
 Wohnungsarten
 a. nicht an einem gemeinsamen Treppenhaus mit anderen Wohnungen liegen und einen unmittelbaren Zugang ins Freie haben,
 b. sich überdies in einem Gebäudeteil befinden, der äusserlich ähnlich einem Einfamilienhaus in Erscheinung tritt.
-§§ 32 a und 33.6
-§ 33 a.15
-
-1. 10. 21 - 114
+1. 1. 25 - 127
 
 7
 
 700.2
 
 Allgemeine Bauverordnung (ABV)
+
+§§ 32 a und 33.6
+§ 33 a.15
 
 X. Inkrafttreten
 Inkraftsetzung
@@ -349,12 +359,6 @@ LS 700.1.
 1. Februar 1992 (OS 52, 48).
 9 Eingefügt durch RRB vom 5. August 1992 (OS 52, 216). In Kraft seit 1. Oktober 1992 (OS 52, 240).
 10 Fassung gemäss RRB vom 5. August 1992 (OS 52, 216). In Kraft seit 1. Oktober 1992 (OS 52, 240).
-11 Eingefügt durch RRB vom 14. Mai 2003 (OS 58, 199). In Kraft seit 1. Januar
-2004 (OS 58, 250).
-12 Eingefügt durch RRB vom 10. September 2008 (OS 64, 127; ABl 2008, 1535).
-In Kraft seit 1. Juli 2009.
-13 Eingefügt durch RRB vom 11. Mai 2016 (OS 72, 60; ABl 2016-05-27). In Kraft
-seit 1. März 2017.
 2
 
 8
@@ -363,9 +367,15 @@ Allgemeine Bauverordnung (ABV)
 
 700.2
 
-14
+11
 
-Fassung gemäss RRB vom 11. Mai 2016 (OS 72, 60; ABl 2016-05-27). In Kraft
+Eingefügt durch RRB vom 14. Mai 2003 (OS 58, 199). In Kraft seit 1. Januar
+2004 (OS 58, 250).
+12 Eingefügt durch RRB vom 10. September 2008 (OS 64, 127; ABl 2008, 1535).
+In Kraft seit 1. Juli 2009.
+13 Eingefügt durch RRB vom 11. Mai 2016 (OS 72, 60; ABl 2016-05-27). In Kraft
+seit 1. März 2017.
+14 Fassung gemäss RRB vom 11. Mai 2016 (OS 72, 60; ABl 2016-05-27). In Kraft
 seit 1. März 2017.
 15 Aufgehoben durch RRB vom 11. Mai 2016 (OS 72, 60; ABl 2016-05-27). In
 Kraft seit 1. März 2017.
@@ -375,7 +385,11 @@ Kraft seit 1. März 2017.
 24. April 2019.
 18 Fassung gemäss RRB vom 18. März 2020 (OS 76, 263; ABl 2020-03-27). In
 Kraft seit 1. August 2021.
-1. 10. 21 - 114
+19 Eingefügt durch RRB vom 14. September 2022 (OS 79, 427; ABl 2022-09-30).
+In Kraft seit 1. Dezember 2024.
+20 Fassung gemäss RRB vom 14. September 2022 (OS 79, 427; ABl 2022-09-30).
+In Kraft seit 1. Dezember 2024.
+1. 1. 25 - 127
 
 9
 
@@ -407,7 +421,7 @@ $XVUVWXQJHQ
 
 VLQGWHFKQLVFKH(LQULFKWXQJHQYRQ%DXWHQXQG$QODJHQ
 
-1. 10. 21 - 114
+1. 1. 25 - 127
 
 11
 
@@ -465,7 +479,7 @@ Allgemeine Bauverordnung (ABV)
 
 Figur 3.1 und 3.2 Fassadenflucht und Fassadenlinie (§§ 6, 6 a ABV)
 
-1. 10. 21 - 114
+1. 1. 25 - 127
 
 13
 
@@ -483,7 +497,7 @@ Allgemeine Bauverordnung (ABV)
 
 Figur 3.4 Vorspringende Gebäudeteile (§ 6 c ABV)
 
-1. 10. 21 - 114
+1. 1. 25 - 127
 
 15
 
@@ -504,7 +518,7 @@ Allgemeine Bauverordnung (ABV)
 
 Figur 5.1 Gesamthöhe (§ 281 PBG)
 
-1. 10. 21 - 114
+1. 1. 25 - 127
 
 17
 
@@ -523,7 +537,7 @@ Figur 5.3 Kniestockhöhe (§ 275 Abs. 5 PBG)
 
 Figur 5.4 Lichte Höhe (§ 304 PBG)
 
-1. 10. 21 - 114
+1. 1. 25 - 127
 
 19
 
@@ -541,7 +555,7 @@ Allgemeine Bauverordnung (ABV)
 
 Figur 6.2 Untergeschosse (§ 275 Abs. 3 PBG)
 
-1. 10. 21 - 114
+1. 1. 25 - 127
 
 21
 
@@ -561,7 +575,7 @@ Figur 6.4 Attikageschosse (§ 275 Abs. 4 PBG)
 
 Figur 7.1 Bebaubarer Bereich und Baubereich (§ 7 ABV)
 
-1. 10. 21 - 114
+1. 1. 25 - 127
 
 23
 
@@ -641,7 +655,7 @@ J
 
 0+=
 
-1. 10. 21 - 114
+1. 1. 25 - 127
 
 ]XOlVVLJH)DVVDGHQK|KHIU
 GLH5HJHOEHUEDXXQJ
@@ -768,7 +782,7 @@ $QQDKPHQ
 
 */
 
-1. 10. 21 - 114
+1. 1. 25 - 127
 
 
 /=
@@ -977,7 +991,7 @@ lVVH
 0/
 0/
 
-1. 10. 21 - 114
+1. 1. 25 - 127
 
 OLQLH 3%*
 QGV
@@ -1108,7 +1122,7 @@ PD[
 
 %/
 
-1. 10. 21 - 114
+1. 1. 25 - 127
 
 31
 
@@ -1176,7 +1190,7 @@ PD[Pð
 MHPD[PðLP'*XQG8*
 QLFKWDQUHFKHQEDU
 
-1. 10. 21 - 114
+1. 1. 25 - 127
 
 33
 
@@ -1226,7 +1240,7 @@ D[
 
 /
 
-1. 10. 21 - 114
+1. 1. 25 - 127
 
 35
 
@@ -1316,7 +1330,7 @@ liegenden Gebäudeteile.
 2 Als Witterungsbereich gilt der äussere Teil des offenen Raumes
 bis zu einer Tiefe, die der halben Raumhöhe entspricht.
 
-1. 10. 21 - 114
+1. 1. 25 - 127
 
 37
 
@@ -1403,7 +1417,7 @@ LS 700.1.
 In Kraft seit 1. Juli 2009.
 2
 
-1. 10. 21 - 114
+1. 1. 25 - 127
 
 39
 
