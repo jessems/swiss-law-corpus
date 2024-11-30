@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "818.1"
 title: "Veterinärgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/818.1/versions/1697/show_as_json"
+version: "2024-12-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/818.1/versions/1894/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13293"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Veterinärgesetz
 
 (VetG)
 
-vom 02.12.2010 (Stand 01.01.2022)
+vom 02.12.2010 (Stand 01.12.2024)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -213,11 +213,29 @@ beschliesst:
 
 <sup>2</sup> Personen, die einen nach diesem Gesetz melde- oder bewilligungspflichtigen Beruf ausüben, haben Widerhandlungen gegen die Tierschutzgesetzgebung, die ihnen in ihrer beruflichen Tätigkeit bekannt werden, unverzüglich dem Kantonstierarzt oder der Kantonstierärztin zu melden.
 
+# 4a. Massnahmen bei Hunden \*
+
 ###### Art. 26 Massnahmen bei Hunden
 
-<sup>1</sup> Der Kanton bezeichnet für verhaltensauffällige Hunde einen Massnahmenkatalog.
+<sup>1</sup> Der Kantonstierarzt oder die Kantonstierärztin ordnet die erforderlichen Massnahmen an, wenn: \*
 
-<sup>2</sup> In anderen Kantonen rechtskräftig verfügte Massnahmen gelten auch im Kanton Obwalden.
+- a. \* die Halter und Halterinnen von Hunden ihren Pflichten nicht nachkommen;
+- b. \* Bissverletzungen gemeldet werden;
+- c. \* ein schwerwiegender Verdacht einer Bedrohung besteht;
+- d. \* Verhaltensauffälligkeiten festgestellt werden.
+
+<sup>2</sup> Der Kantonstierarzt oder die Kantonstierärztin kann insbesondere folgende Massnahmen einzeln oder kumulativ anordnen: \*
+
+- a. \* Weisungen über die Erziehung, Pflege und Unterbringung des Hundes erlassen;
+- b. \* Weisungen über die Beaufsichtigung einschliesslich Leinen- und Maulkorbzwang erlassen;
+- c. \* einen Hund zulasten des Halters oder der Halterin unter Beobachtung stellen;
+- d. \* einen Wesenstest des Hundes anordnen;
+- e. \* den Halter oder die Halterin zum Besuch eines Erziehungskurses mit dem Hund verpflichten;
+- f. \* die Hundehaltung verbieten;
+- g. \* die Beschlagnahmung des Hundes anordnen;
+- h. \* die Einschläferung des Hundes anordnen.
+
+<sup>3</sup> In anderen Kantonen rechtskräftig verfügte Massnahmen gelten auch im Kanton Obwalden. \*
 
 # 5. Tiergesundheitsberufe und Tierarzneimittel \*
 
@@ -339,7 +357,8 @@ Ursprüngliche Fundstelle: OGS 2010, 75 und OGS 2011, 3
 
 Geändert durch:
 
-- Nachtrag zum Gesundheitsgesetz vom 25. Juni 2021 (OGS 2021, 23), Botschaft und Vorlage des Regierungsrats vom 9. März 2021), Kantonsratssitzungen vom 27. Mai und 25. Juni 2021 (22.21.01), Volksabstimmung vom 28. November 2021 (ABl 2021, 1747), in Kraft seit 1. Januar 2022 (OGS 2021, 41)
+- Nachtrag zum Gesundheitsgesetz vom 25. Juni 2021 (OGS 2021, 23), Botschaft und Vorlage des Regierungsrats vom 9. März 2021), Kantonsratssitzungen vom 27. Mai und 25. Juni 2021 (22.21.01), Volksabstimmung vom 28. November 2021 (ABl 2021, 1747), in Kraft seit 1. Januar 2022 (OGS 2021, 41),
+- Nachtrag vom 12. September 2024 (OGS 2024, 21), Botschaft und Vorlage des Regierungsrats vom 19. März 2024, Kantonsratssitzungen vom 28. Juni und 12. September 2024 (22.24.05), in Kraft seit 1. Dezember 2024 (OGS 2024, 25)
 
 OGS 2010, 75
 
@@ -354,12 +373,44 @@ OGS 2010, 75
 | 25.06.2021 | 01.01.2022 | Titel 6. | aufgehoben | OGS 2021, 23 |
 | 25.06.2021 | 01.01.2022 | Art. 28 | aufgehoben | OGS 2021, 23 |
 | 25.06.2021 | 01.01.2022 | Art. 29 | aufgehoben | OGS 2021, 23 |
+| 12.09.2024 | 01.12.2024 | Titel 4a. | eingefügt | OGS 2024, 21 |
+| 12.09.2024 | 01.12.2024 | Art. 26 Abs. 1 | geändert | OGS 2024, 21 |
+| 12.09.2024 | 01.12.2024 | Art. 26 Abs. 1, a. | eingefügt | OGS 2024, 21 |
+| 12.09.2024 | 01.12.2024 | Art. 26 Abs. 1, b. | eingefügt | OGS 2024, 21 |
+| 12.09.2024 | 01.12.2024 | Art. 26 Abs. 1, c. | eingefügt | OGS 2024, 21 |
+| 12.09.2024 | 01.12.2024 | Art. 26 Abs. 1, d. | eingefügt | OGS 2024, 21 |
+| 12.09.2024 | 01.12.2024 | Art. 26 Abs. 2 | geändert | OGS 2024, 21 |
+| 12.09.2024 | 01.12.2024 | Art. 26 Abs. 2, a. | eingefügt | OGS 2024, 21 |
+| 12.09.2024 | 01.12.2024 | Art. 26 Abs. 2, b. | eingefügt | OGS 2024, 21 |
+| 12.09.2024 | 01.12.2024 | Art. 26 Abs. 2, c. | eingefügt | OGS 2024, 21 |
+| 12.09.2024 | 01.12.2024 | Art. 26 Abs. 2, d. | eingefügt | OGS 2024, 21 |
+| 12.09.2024 | 01.12.2024 | Art. 26 Abs. 2, e. | eingefügt | OGS 2024, 21 |
+| 12.09.2024 | 01.12.2024 | Art. 26 Abs. 2, f. | eingefügt | OGS 2024, 21 |
+| 12.09.2024 | 01.12.2024 | Art. 26 Abs. 2, g. | eingefügt | OGS 2024, 21 |
+| 12.09.2024 | 01.12.2024 | Art. 26 Abs. 2, h. | eingefügt | OGS 2024, 21 |
+| 12.09.2024 | 01.12.2024 | Art. 26 Abs. 3 | eingefügt | OGS 2024, 21 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.12.2010 | 01.01.2011 | Erstfassung | OGS 2010, 75 |
+| Titel 4a. | 12.09.2024 | 01.12.2024 | eingefügt | OGS 2024, 21 |
+| Art. 26 Abs. 1 | 12.09.2024 | 01.12.2024 | geändert | OGS 2024, 21 |
+| Art. 26 Abs. 1, a. | 12.09.2024 | 01.12.2024 | eingefügt | OGS 2024, 21 |
+| Art. 26 Abs. 1, b. | 12.09.2024 | 01.12.2024 | eingefügt | OGS 2024, 21 |
+| Art. 26 Abs. 1, c. | 12.09.2024 | 01.12.2024 | eingefügt | OGS 2024, 21 |
+| Art. 26 Abs. 1, d. | 12.09.2024 | 01.12.2024 | eingefügt | OGS 2024, 21 |
+| Art. 26 Abs. 2 | 12.09.2024 | 01.12.2024 | geändert | OGS 2024, 21 |
+| Art. 26 Abs. 2, a. | 12.09.2024 | 01.12.2024 | eingefügt | OGS 2024, 21 |
+| Art. 26 Abs. 2, b. | 12.09.2024 | 01.12.2024 | eingefügt | OGS 2024, 21 |
+| Art. 26 Abs. 2, c. | 12.09.2024 | 01.12.2024 | eingefügt | OGS 2024, 21 |
+| Art. 26 Abs. 2, d. | 12.09.2024 | 01.12.2024 | eingefügt | OGS 2024, 21 |
+| Art. 26 Abs. 2, e. | 12.09.2024 | 01.12.2024 | eingefügt | OGS 2024, 21 |
+| Art. 26 Abs. 2, f. | 12.09.2024 | 01.12.2024 | eingefügt | OGS 2024, 21 |
+| Art. 26 Abs. 2, g. | 12.09.2024 | 01.12.2024 | eingefügt | OGS 2024, 21 |
+| Art. 26 Abs. 2, h. | 12.09.2024 | 01.12.2024 | eingefügt | OGS 2024, 21 |
+| Art. 26 Abs. 3 | 12.09.2024 | 01.12.2024 | eingefügt | OGS 2024, 21 |
 | Titel 5. | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
 | Art. 27 Abs. 1 | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
 | Art. 27 Abs. 2 | 25.06.2021 | 01.01.2022 | aufgehoben | OGS 2021, 23 |
