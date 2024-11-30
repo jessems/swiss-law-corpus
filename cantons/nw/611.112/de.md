@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NW"
 number: "611.112"
-title: "Regierungsratsbeschluss betreffend die Fristverlängerung zur Inkraftsetzung der Zonenpläne sowie Bau- und Zonenreglemente der Gemeinden Buochs, Dallenwil, Ennetbürgen und Oberdorf"
+title: "Regierungsratsbeschluss betreffend die Fristverlängerung zur Inkraftsetzung der Zonenpläne sowie Bau- und Zonenreglemente der Gemeinden"
 lang: "de"
-version: "2024-10-01"
-source: "https://www.lexfind.ch/tolv/245901/de"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/247944/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34784"
 format: "pdf"
 ---
@@ -13,9 +13,8 @@ format: "pdf"
 Regierungsratsbeschluss
 betreffend die Fristverlängerung zur Inkraftsetzung der
 Zonenpläne sowie Bau- und Zonenreglemente der
-Gemeinden Buochs, Dallenwil, Ennetbürgen und
-Oberdorf
-vom 17. September 2024 (Stand 1. Oktober 2024)
+Gemeinden *
+vom 17. September 2024 (Stand 1. Dezember 2024)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 65 der Kantonsverfassung, in Ausführung von Art. 177
@@ -32,7 +31,14 @@ das öffentliche Baurecht (Planungs- und Baugesetz, PBG)2) eine Fristverlängeru
 Planungs- und Baugesetz gewährt.
 1
 
-Für diese vier Gemeinden ist Art. 177 Abs. 4 PBG bis am 31. Dezember 2026 nicht anwendbar. Baubewilligungsverfahren sind bis zum Inkrafttreten des neuen Zonenplans sowie Bau- und Zonenreglements jeweils nach bisherigem Recht abzuwickeln.
+Der Gemeinde Beckenried wird gestützt auf Art. 177 Abs. 2 PBG eine
+Fristverlängerung bis am 31. Dezember 2026 zur Inkraftsetzung der Anpassung ihres Zonenplans sowie ihres Bau- und Zonenreglements an
+das Planungs- und Baugesetz gewährt. *
+1a
+
+Für diese Gemeinden ist Art. 177 Abs. 4 PBG bis am 31. Dezember
+2026 nicht anwendbar. Baubewilligungsverfahren sind bis zum Inkrafttreten des neuen Zonenplans sowie Bau- und Zonenreglements jeweils
+nach bisherigem Recht abzuwickeln. *
 2
 
 1)
@@ -68,6 +74,36 @@ Erstfassung
 
 2024-027
 
+29.10.2024
+
+01.12.2024
+
+Erlasstitel
+
+geändert
+
+2024-037
+
+29.10.2024
+
+01.12.2024
+
+Ziff. 1 Abs. 1a
+
+eingefügt
+
+2024-037
+
+29.10.2024
+
+01.12.2024
+
+Ziff. 1 Abs. 2
+
+geändert
+
+2024-037
+
 2
 
 611.112
@@ -92,5 +128,35 @@ Erlass
 Erstfassung
 
 2024-027
+
+Erlasstitel
+
+29.10.2024
+
+01.12.2024
+
+geändert
+
+2024-037
+
+Ziff. 1 Abs. 1a
+
+29.10.2024
+
+01.12.2024
+
+eingefügt
+
+2024-037
+
+Ziff. 1 Abs. 2
+
+29.10.2024
+
+01.12.2024
+
+geändert
+
+2024-037
 
 3
