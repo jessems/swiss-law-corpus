@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.24.411"
 title: "Verordnung ILFD über die Organisation und die Arbeitsweise des Jugendrates"
 lang: "de"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.24.411/versions/6057/show_as_json"
+version: "2024-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.24.411/versions/8076/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6341"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung ILFD über die Organisation und die Arbeitsweise des Jugendrates
 
-vom 09.12.2016 (Fassung in Kraft getreten am 01.07.2019)
+vom 09.12.2016 (Fassung in Kraft getreten am 01.12.2024)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 
@@ -37,18 +37,18 @@ beschliesst:
 
 <sup>2</sup> Ferner werden die jeweiligen Zuständigkeiten des Rates und seiner Organe sowie seine Zusammensetzung festgelegt und die Beziehungen zu den Behörden geregelt, soweit diese Fragen nicht in der Spezialgesetzgebung geregelt werden.
 
-###### Art. 2 Amt für institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen
+###### Art. 2 Direktion der Institutionen und der Land- und Forstwirtschaft
 
-<sup>1</sup> Der Rat ist dem Amt für institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen (das Amt) zugewiesen.
+<sup>1</sup> Der Rat ist der Direktion der Institutionen und der Land- und Forstwirtschaft (die Direktion) zugewiesen.
 
-<sup>2</sup> Das Amt sorgt für einen guten Ratsbetrieb. Dazu verfügt es namentlich über die folgenden Befugnisse:
+<sup>2</sup> Die Direktion sorgt für einen guten Ratsbetrieb. Dazu verfügt sie namentlich über die folgenden Befugnisse:
 
-- a) Es kann mit beratender Stimme an den Sitzungen der Organe des Rates teilnehmen.
-- b) Es sieht jedes Jahr in seinem Voranschlag einen Pauschalbetrag vor, der die Ratsarbeit ermöglicht.
-- c) Es schlägt der Direktion der Institutionen und der Land- und Forstwirtschaft (die Direktion) Personen vor, die zu Ratsmitgliedern ernannt werden könnten.
-- d) Es stellt den interessierten Personen, die jedoch die persönlichen Ernennungsvoraussetzungen nicht erfüllen, im Einvernehmen mit dem Büro, eine Genehmigung aus, damit sie ohne Stimmrecht an den Sitzungen des Rates und seiner Organe teilnehmen können.
-- e) Es kann jederzeit vom Büro die zur Ausübung seiner Unterstützungs- und Kontrolltätigkeit erforderlichen Belege verlangen.
-- f) Es genehmigt gegebenenfalls das Geschäftsreglement des Rates.
+- a) Sie kann mit beratender Stimme an den Sitzungen der Organe des Rates teilnehmen.
+- b) Sie sieht jedes Jahr in ihrem Voranschlag einen Pauschalbetrag vor, der die Ratsarbeit ermöglicht.
+- c) …
+- d) Sie stellt den interessierten Personen, die jedoch die persönlichen Ernennungsvoraussetzungen nicht erfüllen, im Einvernehmen mit dem Büro, eine Genehmigung aus, damit sie ohne Stimmrecht an den Sitzungen des Rates und seiner Organe teilnehmen können.
+- e) Sie kann jederzeit vom Büro die zur Ausübung ihrer Unterstützungs- und Kontrolltätigkeit erforderlichen Belege verlangen.
+- f) Sie genehmigt gegebenenfalls das Geschäftsreglement des Rates.
 
 ###### Art. 3 Organe des Rates
 
@@ -67,7 +67,7 @@ beschliesst:
 
 ###### Art. 5 Zusammensetzung und Amtsdauer
 
-<sup>1</sup> Der Rat setzt sich grundsätzlich aus 15 bis 30 Mitgliedern zusammen, welche die Direktion auf Antrag des Amtes für eine Dauer von zwei Jahren ernennt.
+<sup>1</sup> Der Rat setzt sich grundsätzlich aus 15 bis 30 Mitgliedern zusammen, welche die Direktion für eine Dauer von zwei Jahren ernennt.
 
 <sup>2</sup> Nach Ablauf des Mandats wird der Rat vollständig erneuert. Die ehemaligen Mitglieder können sich um ein neues Mandat bewerben, solange sie die persönlichen Ernennungsvoraussetzungen erfüllen.
 
@@ -94,7 +94,7 @@ beschliesst:
 - b) mit der Rücktrittserklärung;
 - c) mit Vollendung des 25. Lebensjahres, es sei denn, die Direktion habe eine entsprechende Bewilligung erteilt.
 
-<sup>2</sup> Der Rücktritt kann jederzeit erklärt werden. Das Mitglied teilt ihn der Präsidentin oder dem Präsidenten schriftlich mit und gibt an, auf welches Datum es zurücktritt; die Präsidentin oder der Präsident setzt das Amt unverzüglich darüber in Kenntnis.
+<sup>2</sup> Der Rücktritt kann jederzeit erklärt werden. Das Mitglied teilt ihn der Präsidentin oder dem Präsidenten schriftlich mit und gibt an, auf welches Datum es zurücktritt; die Präsidentin oder der Präsident setzt die Direktion unverzüglich darüber in Kenntnis.
 
 # 3 Generalversammlung des Rates
 
@@ -154,9 +154,9 @@ beschliesst:
 - f) Es bildet die Arbeitsgruppen.
 - g) Es sorgt für einen guten Ratsbetrieb, indem es insbesondere die Sitzungen rechtzeitig plant und die Liste der Verhandlungsgegenstände beschliesst.
 - h) Es kann ein Geschäftsreglement des Rates ausarbeiten, das gegebenenfalls die Bestimmungen dieser Verordnung ergänzt.
-- i) Es informiert das Amt regelmässig über seine Projekte und Aktivitäten, namentlich indem es ihm die Einberufungen zu den Sitzungen der Organe des Rates, die entsprechenden Protokolle, die Entwürfe des Tätigkeitsberichts, des Voranschlags und der Rechnung systematisch zustellt.
+- i) Es informiert die Direktion regelmässig über seine Projekte und Aktivitäten, namentlich indem es ihr die Einberufungen zu den Sitzungen der Organe des Rates, die entsprechenden Protokolle, die Entwürfe des Tätigkeitsberichts, des Voranschlags und der Rechnung systematisch zustellt.
 
-<sup>3</sup> Der Tätigkeitsbericht sowie das Tätigkeitsprogramm mit den wichtigsten Eckdaten und Veranstaltungen des Rates müssen dem Amt bis spätestens Ende Januar zugestellt werden.
+<sup>3</sup> Der Tätigkeitsbericht sowie das Tätigkeitsprogramm mit den wichtigsten Eckdaten und Veranstaltungen des Rates müssen der Direktion bis spätestens Ende Januar zugestellt werden.
 
 ###### Art. 14 Büro – Organisation und Arbeitsweise
 
@@ -188,7 +188,7 @@ beschliesst:
 
 <sup>1</sup> Die Kassierin oder der Kassier kann wiedergewählt werden, solange sie oder er Mitglied des Rates ist.
 
-<sup>2</sup> Sie oder er visiert die Rechnungen und leitet sie an das Amt weiter.
+<sup>2</sup> Sie oder er visiert die Rechnungen und leitet sie an die Direktion weiter.
 
 ###### Art. 19 Vertretung des Rates
 
@@ -232,7 +232,7 @@ beschliesst:
 
 <sup>3</sup> Sie wird in den beiden Amtssprachen des Kantons verfasst und ist auf der Website des Rates zugänglich.
 
-<sup>4</sup> Bevor sie verteilt oder veröffentlicht wird, wird sie dem Amt vorgestellt.
+<sup>4</sup> Bevor sie verteilt oder veröffentlicht wird, wird sie der Direktion vorgestellt.
 
 # 7 Rechte und Pflichten der Mitglieder des Rates
 
@@ -264,13 +264,13 @@ beschliesst:
 
 <sup>3</sup> Ist ein Mitglied des Rates entschuldigt oder abwesend oder steht sein Name bei einer Abstimmung unter Namensaufruf nicht auf der Liste, so erhält es keine Entschädigung.
 
-<sup>4</sup> Nimmt ein Mitglied nicht regelmässig an den Sitzungen teil, so wird es vom Büro verwarnt; gegebenenfalls sorgt das Büro dafür, dass das Mitglied in der betreffenden Arbeitsgruppe ersetzt wird. Tritt keine Besserung ein, so beantragt das Büro der Direktion durch das Amt, das Mitglied als zurückgetreten zu erklären.
+<sup>4</sup> Nimmt ein Mitglied nicht regelmässig an den Sitzungen teil, so wird es vom Büro verwarnt; gegebenenfalls sorgt das Büro dafür, dass das Mitglied in der betreffenden Arbeitsgruppe ersetzt wird. Tritt keine Besserung ein, so beantragt das Büro der Direktion, das Mitglied als zurückgetreten zu erklären.
 
 ###### Art. 28 Entschädigungen – Im Allgemeinen
 
 <sup>1</sup> Die Mitglieder des Rates erhalten für die Teilnahme an den Generalversammlungen und den Sitzungen des Büros ein Sitzungsgeld von 15 Franken und gegebenenfalls eine Reiseentschädigung.
 
-<sup>2</sup> Die Mitglieder des Büros erhalten eine jährliche pauschale Entschädigung von 100 Franken. Die Entschädigung der Präsidentin oder des Präsidenten beträgt 150 Franken. Das Amt kann der Sekretärin oder dem Sekretär und der Kassierin oder dem Kassier eine zusätzliche Entschädigung gewähren, die den erbrachten Leistungen angepasst ist.
+<sup>2</sup> Die Mitglieder des Büros erhalten eine jährliche pauschale Entschädigung von 100 Franken. Die Entschädigung der Präsidentin oder des Präsidenten beträgt 150 Franken. Die Direktion kann der Sekretärin oder dem Sekretär und der Kassierin oder dem Kassier eine zusätzliche Entschädigung gewähren, die den erbrachten Leistungen angepasst ist.
 
 <sup>3</sup> Die Mitglieder haben Anspruch auf eine Entschädigung für die übrigen Kosten, die ihnen im Rahmen ihrer Tätigkeit für den Rat und das Büro erwachsen.
 
@@ -286,9 +286,9 @@ beschliesst:
 
 ###### Art. 30
 
-<sup>1</sup> Die dem Rat gewährten Kredite werden gemäss den Weisungen des Amtes verwaltet.
+<sup>1</sup> Die dem Rat gewährten Kredite werden gemäss den Weisungen der Direktion verwaltet.
 
-<sup>2</sup> Das Amt übernimmt die Buchführung des Rates.
+<sup>2</sup> Die Direktion übernimmt die Buchführung des Rates.
 
 # 9 Ergänzendes Recht
 
@@ -314,10 +314,48 @@ beschliesst:
 |---|---|---|---|---|
 | 09.12.2016 | Erlass | Grunderlass | 01.01.2017 | 2016_167 |
 | 04.06.2019 | Art. 17 Abs. 2 | geändert | 01.07.2019 | 2019_043 |
+| 05.11.2024 | Art. 2 | Titel geändert | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 2 Abs. 1 | geändert | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 2 Abs. 2 | geändert | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 2 Abs. 2, a) | geändert | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 2 Abs. 2, b) | geändert | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 2 Abs. 2, c) | aufgehoben | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 2 Abs. 2, d) | geändert | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 2 Abs. 2, e) | geändert | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 2 Abs. 2, f) | geändert | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 5 Abs. 1 | geändert | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 8 Abs. 2 | geändert | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 13 Abs. 2, i) | geändert | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 13 Abs. 3 | geändert | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 18 Abs. 2 | geändert | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 23 Abs. 4 | geändert | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 27 Abs. 4 | geändert | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 28 Abs. 2 | geändert | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 30 Abs. 1 | geändert | 01.12.2024 | 2024_087 |
+| 05.11.2024 | Art. 30 Abs. 2 | geändert | 01.12.2024 | 2024_087 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 09.12.2016 | 01.01.2017 | 2016_167 |
+| Art. 2 | Titel geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 2 Abs. 1 | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 2 Abs. 2 | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 2 Abs. 2, a) | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 2 Abs. 2, b) | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 2 Abs. 2, c) | aufgehoben | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 2 Abs. 2, d) | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 2 Abs. 2, e) | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 2 Abs. 2, f) | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 5 Abs. 1 | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 8 Abs. 2 | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 13 Abs. 2, i) | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 13 Abs. 3 | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
 | Art. 17 Abs. 2 | geändert | 04.06.2019 | 01.07.2019 | 2019_043 |
+| Art. 18 Abs. 2 | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 23 Abs. 4 | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 27 Abs. 4 | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 28 Abs. 2 | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 30 Abs. 1 | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 30 Abs. 2 | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
