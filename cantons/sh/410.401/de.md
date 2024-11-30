@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.401"
 title: "Verordnung über die Arbeitsverhältnisse der Lehrpersonen an den öffentlichen Schulen"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/246037/de"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/247949/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14000"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Schaffhausen
 Verordnung über die Arbeitsverhältnisse der
 Lehrpersonen an den öffentlichen Schulen
 (Lehrerverordnung)
-Vom 25. Oktober 2005 (Stand 1. August 2024)
+Vom 25. Oktober 2005 (Stand 1. Dezember 2024)
 Der Regierungsrat des Kantons Schaffhausen,
 gestützt auf Art. 55 des Schulgesetzes vom 27. April 1981, auf § 13 Abs. 2
 des Dekrets über die Schaffhauser Sonderschulen vom 19. Januar 2004, auf
@@ -1158,12 +1158,12 @@ Lehrperson im Kanton
 Schaffhausen, Konferenzpflichtiges Pensum während des gesamten Studiums
 
 Kindergartenlehrperso- 100% (exkl. Lehrmittel
-nen: 1.5 Jahreslektio- und Unterrichtsmaterinen und 4 Wochen
+nen: 4.5 Jahreslektio- und Unterrichtsmaterinen und 4 Wochen
 al)
 zwecks Verfassen der
-Masterarbeit; Lehrpersonen der Primarschule und der Sekundarstufe I: 2 Jahreslektionen und 4 Wochen
+Masterarbeit; Lehrpersonen der Primarschule und der Sekundarstufe I: 6 Jahreslektionen und 4 Wochen
 zwecks Verfassen der
-Masterarbeit
+Masterarbeit *
 
 Facherweiterung an ei- EDK anerkanntes
 ner pädagogischen
@@ -1259,335 +1259,180 @@ und Unterrichtsmaterial)
 Kanton Schaffhausen
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
+Beschluss Inkrafttreten Element
 
 Änderung
 
 Fundstelle
 
-25.10.2005
-
-01.11.2005
+25.10.2005 01.11.2005
 
 Erlass
 
-Erstfassung
+Erstfassung Abl. 2005, S.
+1401
 
-Abl. 2005, S. 1401
-
-12.06.2007
-
-01.08.2007
+12.06.2007 01.08.2007
 
 § 15
 
-totalrevidiert
+totalrevidiert Abl. 2007, S. 855
 
-Abl. 2007, S. 855
-
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 § 13 Abs. 2
 
 geändert
 
-Abl. 2007, S. 1025
+Abl. 2007, S.
+1025
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 § 17 Abs. 5
 
 geändert
 
-Abl. 2007, S. 1025
+Abl. 2007, S.
+1025
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 § 37 Abs. 2
 
 geändert
 
-Abl. 2007, S. 1025
+Abl. 2007, S.
+1025
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 § 38 Abs. 1
 
 geändert
 
-Abl. 2007, S. 1025
+Abl. 2007, S.
+1025
 
-20.06.2017
-
-01.08.2017
+20.06.2017 01.08.2017
 
 § 5 Abs. 1
 
 geändert
 
-Abl. 2017, S. 1015
+Abl. 2017, S.
+1015
 
-20.06.2017
-
-01.08.2017
+20.06.2017 01.08.2017
 
 §6
 
-totalrevidiert
+totalrevidiert Abl. 2017, S.
+1015
 
-Abl. 2017, S. 1015
-
-20.06.2017
-
-01.08.2017
+20.06.2017 01.08.2017
 
 § 13 Abs. 1
 
 geändert
 
-Abl. 2017, S. 1015
+Abl. 2017, S.
+1015
 
-20.06.2017
-
-01.08.2017
+20.06.2017 01.08.2017
 
 § 13 Abs. 3
 
 geändert
 
-Abl. 2017, S. 1015
+Abl. 2017, S.
+1015
 
-20.06.2017
-
-01.08.2017
+20.06.2017 01.08.2017
 
 § 13 Abs. 4
 
 geändert
 
-Abl. 2017, S. 1015
+Abl. 2017, S.
+1015
 
-20.06.2017
-
-01.08.2017
+20.06.2017 01.08.2017
 
 § 21 Abs. 1
 
 geändert
 
-Abl. 2017, S. 1015
+Abl. 2017, S.
+1015
 
-20.06.2017
-
-01.08.2017
+20.06.2017 01.08.2017
 
 § 22 Abs. 1
 
 geändert
 
-Abl. 2017, S. 1015
+Abl. 2017, S.
+1015
 
-20.06.2017
-
-01.08.2017
+20.06.2017 01.08.2017
 
 § 22 Abs. 2
 
 geändert
 
-Abl. 2017, S. 1015
+Abl. 2017, S.
+1015
 
-20.06.2017
-
-01.08.2017
+20.06.2017 01.08.2017
 
 § 23 Abs. 3
 
 geändert
 
-Abl. 2017, S. 1015
+Abl. 2017, S.
+1015
 
-20.06.2017
-
-01.08.2017
+20.06.2017 01.08.2017
 
 § 25 Abs. 2
 
 geändert
 
-Abl. 2017, S. 1015
+Abl. 2017, S.
+1015
 
-20.06.2017
-
-01.08.2017
+20.06.2017 01.08.2017
 
 § 28
 
-totalrevidiert
+totalrevidiert Abl. 2017, S.
+1015
 
-Abl. 2017, S. 1015
-
-20.06.2017
-
-01.08.2017
+20.06.2017 01.08.2017
 
 § 30
 
-totalrevidiert
+totalrevidiert Abl. 2017, S.
+1015
 
-Abl. 2017, S. 1015
-
-18.08.2020
-
-01.08.2020
+18.08.2020 01.08.2020
 
 § 1 Abs. 1
 
 geändert
 
-Abl. 2020, S. 1367
+Abl. 2020, S.
+1367
 
-18.08.2020
-
-01.08.2020
+18.08.2020 01.08.2020
 
 § 5 Abs. 3
 
 geändert
 
-Abl. 2020, S. 1367
-
-18.08.2020
-
-01.08.2020
-
-§ 27
-
-totalrevidiert
-
-Abl. 2020, S. 1367
-
-18.08.2020
-
-01.08.2020
-
-§ 35 Abs. 1
-
-geändert
-
-Abl. 2020, S. 1367
-
-18.08.2020
-
-01.08.2020
-
-§ 35 Abs. 2
-
-geändert
-
-Abl. 2020, S. 1367
-
-18.08.2020
-
-01.08.2020
-
-§ 35 Abs. 4
-
-geändert
-
-Abl. 2020, S. 1367
-
-18.08.2020
-
-01.08.2020
-
-§ 36 Abs. 3
-
-geändert
-
-Abl. 2020, S. 1367
-
-18.08.2020
-
-01.08.2020
-
-§ 37 Abs. 1
-
-geändert
-
-Abl. 2020, S. 1367
-
-08.12.2020
-
-01.01.2021
-
-§ 31a
-
-eingefügt
-
-Abl. 2020, S. 2163
-
-22.06.2021
-
-01.07.2021
-
-§ 31b
-
-eingefügt
-
-Abl. 2021, S. 1216
-
-15.03.2022
-
-01.08.2022
-
-§ 30
-
-totalrevidiert
-
-Abl. 2022, S. 483
-
-08.11.2022
-
-01.02.2023
-
-§ 34 Abs. 1
-
-geändert
-
-Abl. 2022, S. 2009
-
-08.11.2022
-
-01.02.2023
-
-§ 34 Abs. 2bis
-
-eingefügt
-
-Abl. 2022, S. 2009
-
-08.11.2022
-
-01.02.2023
-
-§ 34 Abs. 2ter
-
-eingefügt
-
-Abl. 2022, S. 2009
+Abl. 2020, S.
+1367
 
 23
 
@@ -1595,29 +1440,123 @@ Abl. 2022, S. 2009
 
 Kanton Schaffhausen
 
-Beschluss
-
-Inkrafttreten
-
-Element
+Beschluss Inkrafttreten Element
 
 Änderung
 
-Fundstelle
+18.08.2020 01.08.2020
 
-08.11.2022
+§ 27
 
-01.02.2023
+totalrevidiert Abl. 2020, S.
+1367
+
+18.08.2020 01.08.2020
+
+§ 35 Abs. 1
+
+geändert
+
+Abl. 2020, S.
+1367
+
+18.08.2020 01.08.2020
+
+§ 35 Abs. 2
+
+geändert
+
+Abl. 2020, S.
+1367
+
+18.08.2020 01.08.2020
+
+§ 35 Abs. 4
+
+geändert
+
+Abl. 2020, S.
+1367
+
+18.08.2020 01.08.2020
+
+§ 36 Abs. 3
+
+geändert
+
+Abl. 2020, S.
+1367
+
+18.08.2020 01.08.2020
+
+§ 37 Abs. 1
+
+geändert
+
+Abl. 2020, S.
+1367
+
+08.12.2020 01.01.2021
+
+§ 31a
+
+eingefügt
+
+Abl. 2020, S.
+2163
+
+22.06.2021 01.07.2021
+
+§ 31b
+
+eingefügt
+
+Abl. 2021, S.
+1216
+
+15.03.2022 01.08.2022
+
+§ 30
+
+totalrevidiert Abl. 2022, S. 483
+
+08.11.2022 01.02.2023
+
+§ 34 Abs. 1
+
+geändert
+
+Abl. 2022, S.
+2009
+
+08.11.2022 01.02.2023
+
+§ 34 Abs. 2bis
+
+eingefügt
+
+Abl. 2022, S.
+2009
+
+08.11.2022 01.02.2023
+
+§ 34 Abs. 2ter
+
+eingefügt
+
+Abl. 2022, S.
+2009
+
+08.11.2022 01.02.2023
 
 § 34 Abs. 4
 
 geändert
 
-Abl. 2022, S. 2009
+Abl. 2022, S.
+2009
 
-09.05.2023
-
-01.08.2023
+09.05.2023 01.08.2023
 
 § 17 Abs. 1
 
@@ -1625,39 +1564,25 @@ geändert
 
 Abl. 2023, S. 835
 
-09.05.2023
-
-01.08.2023
+09.05.2023 01.08.2023
 
 § 17 Abs. 2
 
-aufgehoben
+aufgehoben Abl. 2023, S. 835
 
-Abl. 2023, S. 835
-
-09.05.2023
-
-01.08.2023
+09.05.2023 01.08.2023
 
 § 17 Abs. 3
 
-aufgehoben
+aufgehoben Abl. 2023, S. 835
 
-Abl. 2023, S. 835
-
-09.05.2023
-
-01.08.2023
+09.05.2023 01.08.2023
 
 § 17 Abs. 4
 
-aufgehoben
+aufgehoben Abl. 2023, S. 835
 
-Abl. 2023, S. 835
-
-09.05.2023
-
-01.08.2023
+09.05.2023 01.08.2023
 
 Titel A1
 
@@ -1665,9 +1590,7 @@ eingefügt
 
 Abl. 2023, S. 835
 
-09.05.2023
-
-01.08.2023
+09.05.2023 01.08.2023
 
 § A1-1
 
@@ -1675,9 +1598,7 @@ eingefügt
 
 Abl. 2023, S. 835
 
-09.05.2023
-
-01.08.2023
+09.05.2023 01.08.2023
 
 § A1-2
 
@@ -1685,147 +1606,149 @@ eingefügt
 
 Abl. 2023, S. 835
 
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 § 17 Abs. 1
 
 geändert
 
-Abl. 07.06.2024, S. 9
+Abl. 07.06.2024,
+S. 9
 
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 § 17 Abs. 6
 
 eingefügt
 
-Abl. 07.06.2024, S. 9
+Abl. 07.06.2024,
+S. 9
 
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 § 21 Abs. 1
 
 eingefügt
 
-Abl. 07.06.2024, S. 9
+Abl. 07.06.2024,
+S. 9
 
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 § 30
 
-totalrevidiert
+totalrevidiert Abl. 07.06.2024,
+S. 9
 
-Abl. 07.06.2024, S. 9
+24
 
-04.06.2024
+Fundstelle
 
-01.08.2024
+410.401
+
+Kanton Schaffhausen
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+04.06.2024 01.08.2024
 
 § 39a
 
 eingefügt
 
-Abl. 07.06.2024, S. 9
+Abl. 07.06.2024,
+S. 9
 
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 Titel 6
 
 geändert
 
-Abl. 07.06.2024, S. 9
+Abl. 07.06.2024,
+S. 9
 
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 § 40
 
-totalrevidiert
+totalrevidiert Abl. 07.06.2024,
+S. 9
 
-Abl. 07.06.2024, S. 9
-
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 § 40a
 
 eingefügt
 
-Abl. 07.06.2024, S. 9
+Abl. 07.06.2024,
+S. 9
 
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 § 40b
 
 eingefügt
 
-Abl. 07.06.2024, S. 9
+Abl. 07.06.2024,
+S. 9
 
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 § T1
 
 eingefügt
 
-Abl. 07.06.2024, S. 9
+Abl. 07.06.2024,
+S. 9
 
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 § A1-1
 
-totalrevidiert
+totalrevidiert Abl. 07.06.2024,
+S. 9
 
-Abl. 07.06.2024, S. 9
-
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 Titel A2
 
 eingefügt
 
-Abl. 07.06.2024, S. 9
+Abl. 07.06.2024,
+S. 9
 
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 § A2-1
 
 eingefügt
 
-Abl. 07.06.2024, S. 9
+Abl. 07.06.2024,
+S. 9
 
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 § A2-2
 
 eingefügt
 
-Abl. 07.06.2024, S. 9
+Abl. 07.06.2024,
+S. 9
 
-24
+26.11.2024 01.12.2024
+
+§ A2-1 Abs. 1, Tabelle, "Master
+Schulische Heilpädagogik" / "Bezahlter Urlaub"
+
+geändert
+
+2024-07
+
+25
 
 410.401
 
@@ -1834,119 +1757,94 @@ Kanton Schaffhausen
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
+Beschluss Inkrafttreten Änderung
 
 Erlass
 
-25.10.2005
+25.10.2005 01.11.2005
 
-01.11.2005
-
-Erstfassung
-
-Abl. 2005, S. 1401
+Erstfassung Abl. 2005, S.
+1401
 
 § 1 Abs. 1
 
-18.08.2020
-
-01.08.2020
+18.08.2020 01.08.2020
 
 geändert
 
-Abl. 2020, S. 1367
+Abl. 2020, S.
+1367
 
 § 5 Abs. 1
 
-20.06.2017
-
-01.08.2017
+20.06.2017 01.08.2017
 
 geändert
 
-Abl. 2017, S. 1015
+Abl. 2017, S.
+1015
 
 § 5 Abs. 3
 
-18.08.2020
-
-01.08.2020
+18.08.2020 01.08.2020
 
 geändert
 
-Abl. 2020, S. 1367
+Abl. 2020, S.
+1367
 
 §6
 
-20.06.2017
+20.06.2017 01.08.2017
 
-01.08.2017
-
-totalrevidiert
-
-Abl. 2017, S. 1015
+totalrevidiert Abl. 2017, S.
+1015
 
 § 13 Abs. 1
 
-20.06.2017
-
-01.08.2017
+20.06.2017 01.08.2017
 
 geändert
 
-Abl. 2017, S. 1015
+Abl. 2017, S.
+1015
 
 § 13 Abs. 2
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 geändert
 
-Abl. 2007, S. 1025
+Abl. 2007, S.
+1025
 
 § 13 Abs. 3
 
-20.06.2017
-
-01.08.2017
+20.06.2017 01.08.2017
 
 geändert
 
-Abl. 2017, S. 1015
+Abl. 2017, S.
+1015
 
 § 13 Abs. 4
 
-20.06.2017
-
-01.08.2017
+20.06.2017 01.08.2017
 
 geändert
 
-Abl. 2017, S. 1015
+Abl. 2017, S.
+1015
 
 § 15
 
-12.06.2007
+12.06.2007 01.08.2007
 
-01.08.2007
-
-totalrevidiert
-
-Abl. 2007, S. 855
+totalrevidiert Abl. 2007, S. 855
 
 § 17 Abs. 1
 
-09.05.2023
-
-01.08.2023
+09.05.2023 01.08.2023
 
 geändert
 
@@ -1954,215 +1852,277 @@ Abl. 2023, S. 835
 
 § 17 Abs. 1
 
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 geändert
 
-Abl. 07.06.2024, S. 9
+Abl. 07.06.2024,
+S. 9
 
 § 17 Abs. 2
 
-09.05.2023
+09.05.2023 01.08.2023
 
-01.08.2023
-
-aufgehoben
-
-Abl. 2023, S. 835
+aufgehoben Abl. 2023, S. 835
 
 § 17 Abs. 3
 
-09.05.2023
+09.05.2023 01.08.2023
 
-01.08.2023
-
-aufgehoben
-
-Abl. 2023, S. 835
+aufgehoben Abl. 2023, S. 835
 
 § 17 Abs. 4
 
-09.05.2023
+09.05.2023 01.08.2023
 
-01.08.2023
-
-aufgehoben
-
-Abl. 2023, S. 835
+aufgehoben Abl. 2023, S. 835
 
 § 17 Abs. 5
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 geändert
 
-Abl. 2007, S. 1025
+Abl. 2007, S.
+1025
 
 § 17 Abs. 6
 
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 eingefügt
 
-Abl. 07.06.2024, S. 9
+Abl. 07.06.2024,
+S. 9
 
 § 21 Abs. 1
 
-20.06.2017
-
-01.08.2017
+20.06.2017 01.08.2017
 
 geändert
 
-Abl. 2017, S. 1015
+Abl. 2017, S.
+1015
 
 § 21 Abs. 1
 
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 eingefügt
 
-Abl. 07.06.2024, S. 9
+Abl. 07.06.2024,
+S. 9
 
 § 22 Abs. 1
 
-20.06.2017
-
-01.08.2017
+20.06.2017 01.08.2017
 
 geändert
 
-Abl. 2017, S. 1015
+Abl. 2017, S.
+1015
 
 § 22 Abs. 2
 
-20.06.2017
-
-01.08.2017
+20.06.2017 01.08.2017
 
 geändert
 
-Abl. 2017, S. 1015
+Abl. 2017, S.
+1015
+
+26
+
+Fundstelle
+
+410.401
+
+Kanton Schaffhausen
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
 
 § 23 Abs. 3
 
-20.06.2017
-
-01.08.2017
+20.06.2017 01.08.2017
 
 geändert
 
-Abl. 2017, S. 1015
+Abl. 2017, S.
+1015
 
 § 25 Abs. 2
 
-20.06.2017
-
-01.08.2017
+20.06.2017 01.08.2017
 
 geändert
 
-Abl. 2017, S. 1015
+Abl. 2017, S.
+1015
 
 § 27
 
-18.08.2020
+18.08.2020 01.08.2020
 
-01.08.2020
-
-totalrevidiert
-
-Abl. 2020, S. 1367
+totalrevidiert Abl. 2020, S.
+1367
 
 § 28
 
-20.06.2017
+20.06.2017 01.08.2017
 
-01.08.2017
-
-totalrevidiert
-
-Abl. 2017, S. 1015
+totalrevidiert Abl. 2017, S.
+1015
 
 § 30
 
-20.06.2017
+20.06.2017 01.08.2017
 
-01.08.2017
-
-totalrevidiert
-
-Abl. 2017, S. 1015
+totalrevidiert Abl. 2017, S.
+1015
 
 § 30
 
-15.03.2022
+15.03.2022 01.08.2022
 
-01.08.2022
-
-totalrevidiert
-
-Abl. 2022, S. 483
+totalrevidiert Abl. 2022, S. 483
 
 § 30
 
-04.06.2024
+04.06.2024 01.08.2024
 
-01.08.2024
-
-totalrevidiert
-
-Abl. 07.06.2024, S. 9
+totalrevidiert Abl. 07.06.2024,
+S. 9
 
 § 31a
 
-08.12.2020
-
-01.01.2021
+08.12.2020 01.01.2021
 
 eingefügt
 
-Abl. 2020, S. 2163
+Abl. 2020, S.
+2163
 
 § 31b
 
-22.06.2021
-
-01.07.2021
+22.06.2021 01.07.2021
 
 eingefügt
 
-Abl. 2021, S. 1216
+Abl. 2021, S.
+1216
 
 § 34 Abs. 1
 
-08.11.2022
-
-01.02.2023
+08.11.2022 01.02.2023
 
 geändert
 
-Abl. 2022, S. 2009
+Abl. 2022, S.
+2009
 
 § 34 Abs. 2bis
 
-08.11.2022
-
-01.02.2023
+08.11.2022 01.02.2023
 
 eingefügt
 
-Abl. 2022, S. 2009
+Abl. 2022, S.
+2009
 
-25
+§ 34 Abs. 2ter
+
+08.11.2022 01.02.2023
+
+eingefügt
+
+Abl. 2022, S.
+2009
+
+§ 34 Abs. 4
+
+08.11.2022 01.02.2023
+
+geändert
+
+Abl. 2022, S.
+2009
+
+§ 35 Abs. 1
+
+18.08.2020 01.08.2020
+
+geändert
+
+Abl. 2020, S.
+1367
+
+§ 35 Abs. 2
+
+18.08.2020 01.08.2020
+
+geändert
+
+Abl. 2020, S.
+1367
+
+§ 35 Abs. 4
+
+18.08.2020 01.08.2020
+
+geändert
+
+Abl. 2020, S.
+1367
+
+§ 36 Abs. 3
+
+18.08.2020 01.08.2020
+
+geändert
+
+Abl. 2020, S.
+1367
+
+§ 37 Abs. 1
+
+18.08.2020 01.08.2020
+
+geändert
+
+Abl. 2020, S.
+1367
+
+§ 37 Abs. 2
+
+10.07.2007 01.01.2008
+
+geändert
+
+Abl. 2007, S.
+1025
+
+§ 38 Abs. 1
+
+10.07.2007 01.01.2008
+
+geändert
+
+Abl. 2007, S.
+1025
+
+§ 39a
+
+04.06.2024 01.08.2024
+
+eingefügt
+
+Abl. 07.06.2024,
+S. 9
+
+27
 
 410.401
 
@@ -2170,169 +2130,56 @@ Kanton Schaffhausen
 
 Element
 
-Beschluss
-
-Inkrafttreten
-
-Änderung
+Beschluss Inkrafttreten Änderung
 
 Fundstelle
 
-§ 34 Abs. 2ter
-
-08.11.2022
-
-01.02.2023
-
-eingefügt
-
-Abl. 2022, S. 2009
-
-§ 34 Abs. 4
-
-08.11.2022
-
-01.02.2023
-
-geändert
-
-Abl. 2022, S. 2009
-
-§ 35 Abs. 1
-
-18.08.2020
-
-01.08.2020
-
-geändert
-
-Abl. 2020, S. 1367
-
-§ 35 Abs. 2
-
-18.08.2020
-
-01.08.2020
-
-geändert
-
-Abl. 2020, S. 1367
-
-§ 35 Abs. 4
-
-18.08.2020
-
-01.08.2020
-
-geändert
-
-Abl. 2020, S. 1367
-
-§ 36 Abs. 3
-
-18.08.2020
-
-01.08.2020
-
-geändert
-
-Abl. 2020, S. 1367
-
-§ 37 Abs. 1
-
-18.08.2020
-
-01.08.2020
-
-geändert
-
-Abl. 2020, S. 1367
-
-§ 37 Abs. 2
-
-10.07.2007
-
-01.01.2008
-
-geändert
-
-Abl. 2007, S. 1025
-
-§ 38 Abs. 1
-
-10.07.2007
-
-01.01.2008
-
-geändert
-
-Abl. 2007, S. 1025
-
-§ 39a
-
-04.06.2024
-
-01.08.2024
-
-eingefügt
-
-Abl. 07.06.2024, S. 9
-
 Titel 6
 
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 geändert
 
-Abl. 07.06.2024, S. 9
+Abl. 07.06.2024,
+S. 9
 
 § 40
 
-04.06.2024
+04.06.2024 01.08.2024
 
-01.08.2024
-
-totalrevidiert
-
-Abl. 07.06.2024, S. 9
+totalrevidiert Abl. 07.06.2024,
+S. 9
 
 § 40a
 
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 eingefügt
 
-Abl. 07.06.2024, S. 9
+Abl. 07.06.2024,
+S. 9
 
 § 40b
 
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 eingefügt
 
-Abl. 07.06.2024, S. 9
+Abl. 07.06.2024,
+S. 9
 
 § T1
 
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 eingefügt
 
-Abl. 07.06.2024, S. 9
+Abl. 07.06.2024,
+S. 9
 
 Titel A1
 
-09.05.2023
-
-01.08.2023
+09.05.2023 01.08.2023
 
 eingefügt
 
@@ -2340,9 +2187,7 @@ Abl. 2023, S. 835
 
 § A1-1
 
-09.05.2023
-
-01.08.2023
+09.05.2023 01.08.2023
 
 eingefügt
 
@@ -2350,19 +2195,14 @@ Abl. 2023, S. 835
 
 § A1-1
 
-04.06.2024
+04.06.2024 01.08.2024
 
-01.08.2024
-
-totalrevidiert
-
-Abl. 07.06.2024, S. 9
+totalrevidiert Abl. 07.06.2024,
+S. 9
 
 § A1-2
 
-09.05.2023
-
-01.08.2023
+09.05.2023 01.08.2023
 
 eingefügt
 
@@ -2370,32 +2210,38 @@ Abl. 2023, S. 835
 
 Titel A2
 
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 eingefügt
 
-Abl. 07.06.2024, S. 9
+Abl. 07.06.2024,
+S. 9
 
 § A2-1
 
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 eingefügt
 
-Abl. 07.06.2024, S. 9
+Abl. 07.06.2024,
+S. 9
+
+§ A2-1 Abs. 1, Tabelle, "Master
+Schulische Heilpädagogik" / "Bezahlter Urlaub"
+
+26.11.2024 01.12.2024
+
+geändert
+
+2024-07
 
 § A2-2
 
-04.06.2024
-
-01.08.2024
+04.06.2024 01.08.2024
 
 eingefügt
 
-Abl. 07.06.2024, S. 9
+Abl. 07.06.2024,
+S. 9
 
-26
+28
