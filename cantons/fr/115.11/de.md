@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.11"
 title: "Reglement über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.11/versions/6204/show_as_json"
+version: "2024-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.11/versions/8074/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4403"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Ausübung der politischen Rechte
 
 (PRR)
 
-vom 10.07.2001 (Fassung in Kraft getreten am 01.07.2019)
+vom 10.07.2001 (Fassung in Kraft getreten am 01.12.2024)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -93,7 +93,7 @@ beschliesst:
 
 ###### Art. 7 Aufgabenteilung und Aufsicht über die Urnengänge (Art. 10 und 11 PRG)
 
-<sup>1</sup> Die Direktion der Institutionen und der Land- und Forstwirtschaft ist durch das Amt für institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen für die Aufgaben in Zusammenhang mit der Gesetzgebung über die Ausübung der politischen Rechte zuständig.
+<sup>1</sup> Die Direktion der Institutionen und der Land- und Forstwirtschaft ist für die Aufgaben in Zusammenhang mit der Gesetzgebung über die Ausübung der politischen Rechte zuständig.
 
 <sup>2</sup> Die Staatskanzlei ist für die Arbeiten in Zusammenhang mit der Durchführung der Urnengänge und ihrer Auszählung, insbesondere für die Vorbereitung der Einberufungsbeschlüsse, die Veröffentlichung der Ergebnisse sowie die Wahl und die Implementierung von Computersoftware, zuständig.
 
@@ -423,6 +423,7 @@ BL/AGS 2001 f 330 / d 333
 | 26.06.2018 | Art. 19 Abs. 3 | geändert | 01.07.2018 | 2018_048 |
 | 26.06.2018 | Art. 19 Abs. 4 | geändert | 01.07.2018 | 2018_048 |
 | 04.06.2019 | Art. 19 Abs. 6 | geändert | 01.07.2019 | 2019_043 |
+| 05.11.2024 | Art. 7 Abs. 1 | geändert | 01.12.2024 | 2024_087 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -440,6 +441,7 @@ BL/AGS 2001 f 330 / d 333
 | Art. 5 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 7 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 7 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
+| Art. 7 Abs. 1 | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
 | Art. 8 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 9 | geändert | 14.11.2005 | 01.01.2006 | 2005_114 |
 | Art. 9 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
