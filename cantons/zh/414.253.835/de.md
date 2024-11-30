@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.835"
 title: "Studienordnung für den Masterstudiengang Wirtschaftsinformatik an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/414.253.835-119.html"
+version: "2024-12-01"
+source: "https://zh.odat.ch/cc/414.253.835-127.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23891"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -42,7 +42,7 @@ An der ZHAW oder andernorts erworbene ECTS-Credits werden während sechs Jahren 
 
 # B. Zulassung zum Studium
 
-###### § 5[^4] Voraussetzungen – a. Anforderungen an den Bachelor-abschluss
+###### § 5[^4] Voraussetzungen – a. Anforderungen an den Bachelorabschluss
 
 <sup>1</sup> Bewerberinnen und Bewerber mit folgenden Abschlüssen werden zum Studium zugelassen:
 
@@ -104,14 +104,16 @@ Die Module werden in deutscher oder englischer Sprache durchgeführt.
 
 Mit der Masterarbeit kann frühestens im dritten Semester begonnen werden.
 
-###### § 12 Bestehen und Wiederholung von Modulen
+###### § 12[^6] Bestehen und Wiederholung von Modulen
 
 <sup>1</sup> Ein Modul ist bestanden, wenn
 
-- a. die Modulnote mindestens 4,00 beträgt und
-- b. alle nicht benoteten Leistungsnachweise des Moduls bestanden sind.
+- a. die Modulnote mindestens 4,00 beträgt oder
+- b. das Modul mit «bestanden» bewertet wird.
 
-<sup>2</sup> Wer ein Modul nicht besteht, muss die Leistungsnachweise des Moduls nach Massgabe des Anhangs wiederholen. Die Studiengangleitung legt Termine und Modalitäten fest.[^4]
+<sup>2</sup> Bei benoteten Modulen müssen alle nicht benoteten Leistungsnachweise bestanden sein. Die Modulbeschreibung kann abweichende oder zusätzliche Bestehensvoraussetzungen festhalten.
+
+<sup>3</sup> Wer ein Modul nicht besteht, muss die Leistungsnachweise des Moduls nach Massgabe des Anhangs wiederholen. Die Studiengangleitung legt Termine und Modalitäten fest.[^4]
 
 # E. Studienabschluss und Masterdiplom
 
@@ -137,7 +139,7 @@ Die Abschlussnote errechnet sich aus dem Durchschnitt der Noten der promotionsre
 
 <sup>3</sup> Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
 
-###### § 16[^6] Titel
+###### § 16[^7] Titel
 
 Der Masterstudiengang wird mit folgendem Titel abgeschlossen: «Master of Science ZHAW in Wirtschaftsinformatik».
 
@@ -174,4 +176,5 @@ www.zhaw.ch ) eingesehen werden.
 [^3]: LS 414.252.3.
 [^4]: Fassung gemäss B vom 8. Juli 2021 (OS 77, 20; ABl 2021-10-29). In Kraft seit 1. Februar 2022.
 [^5]: Eingefügt durch B vom 8. Juli 2021 (OS 77, 20; ABl 2021-10-29). In Kraft seit 1. Februar 2022.
-[^6]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 519; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^6]: Fassung gemäss B vom 5. September 2024 (OS 79, 412; ABl 2024-09-27). In Kraft seit 1. Dezember 2024.
+[^7]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 519; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
