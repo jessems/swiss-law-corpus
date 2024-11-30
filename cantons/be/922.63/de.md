@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.63"
 title: "Verordnung über den Wildtierschutz"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/242468/de"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/253576/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19570"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Wildtierschutz (WTSchV)
-vom 26.02.2003 (Stand 01.08.2024)
+vom 26.02.2003 (Stand 01.12.2024)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 2 und Artikel 34 des Gesetzes vom 25. März
@@ -42,8 +42,7 @@ Es nimmt als kantonale Fachstelle im Rahmen von Bewilligungs- und Mitberichtsver
 Behörden und Private.
 
 1.2 Wildschutzgebiete
-Art. 2
-Begriff und Errichtung
+Art. 2 Begriff und Errichtung
 1
 Wildschutzgebiete sind ausreichend bemessene Lebensräume von besonderer wildtierökologischer Bedeutung zum Schutz der Wildtiere vor Störung.
 
@@ -77,8 +76,7 @@ Betroffene und interessierte Kreise sind vorgängig anzuhören.
 5
 
 Das Ausscheiden von Wildschutzgebieten beeinträchtigt die aus dem Grundeigentum fliessenden Rechte nicht.
-Art. 3
-Massnahmen zum Schutz vor Störung
+Art. 3 Massnahmen zum Schutz vor Störung
 1
 In den kantonalen Wildschutzgebieten können folgende Kategorien von
 Massnahmen zum Schutz der Wildtiere vor Störung getroffen werden: *
@@ -117,16 +115,13 @@ Seilbahnen zum Schutz des Wildes sind zu beachten. *
 
 922.63
 
-Art. 3a *
-Vorsorgliche Massnahmen
+Art. 3a * Vorsorgliche Massnahmen
 1
 Verändern sich die Schutzbedürfnisse von Wildtieren aufgrund von Naturereignissen oder Krankheiten, verfügt das Jagdinspektorat die nötigen vorsorglichen Massnahmen.
-Art. 4
-Abgrenzung der kantonalen Wildschutzgebiete *
+Art. 4 Abgrenzung der kantonalen Wildschutzgebiete *
 1
 Die kantonalen Wildschutzgebiete werden anhand digitaler Geodaten und Beschreibungen im Anhang 2 abgegrenzt. *
-Art. 5
-Abschüsse in Gebieten mit Jagdverbot, Betreten mit Waffen
+Art. 5 Abschüsse in Gebieten mit Jagdverbot, Betreten mit Waffen
 1
 Abschüsse in Gebieten mit Jagdverbot sind nur gestattet, wenn sie für die Erhaltung ausgewogener Wildtierbestände oder zur Vermeidung von untragbaren
 Wildschäden erforderlich sind.
@@ -137,8 +132,7 @@ Zu Abschüssen berechtigt sind die Wildhüterinnen und Wildhüter sowie Personen
 
 Für das Tragen von Waffen in Wildschutzgebieten mit Jagdverbot für alle
 Wildtiere gelten die Vorschriften des Bundes für die eidgenössischen Jagdbanngebiete sinngemäss.
-Art. 6
-Veranstaltungen und Anlässe
+Art. 6 Veranstaltungen und Anlässe
 1
 Die Durchführung von sportlichen Anlässen und sonstigen gesellschaftlichen
 Veranstaltungen in kantonalen Wildschutzgebieten ist nur zulässig, wenn dadurch das Schutzziel nicht beeinträchtigt werden kann. Die Veranstalterinnen
@@ -160,8 +154,7 @@ ein Gebiet zusätzlich belastet wird, das bereits durch andere Einflüsse gestö
 Kommerziellen Zwecken dienende Anlässe und Veranstaltungen müssen zudem einen Standort im Wildschutzgebiet erfordern.
 
 1.3 Störung von Wildtieren durch Hunde und verwilderte Hauskatzen
-Art. 7
-Laufenlassen von Hunden
+Art. 7 Laufenlassen von Hunden
 1
 Das unbeaufsichtigte Laufenlassen von Hunden ist verboten.
 
@@ -179,8 +172,7 @@ b
 sie von der Begleitperson jederzeit wirksam unter Kontrolle gehalten werden können oder
 es sich um geeignete Jagdhunde während der Jagdzeit handelt.
 
-Art. 8
-Veranstaltungen mit Hunden
+Art. 8 Veranstaltungen mit Hunden
 1
 Prüfungen und andere Veranstaltungen mit Hunden bedürfen einer Bewilligung des Amtes für Landwirtschaft und Natur, wenn *
 a
@@ -204,8 +196,7 @@ Wildtiere erheblich gestört werden oder das Gebiet durch andere Veranstaltungen
 
 Während der Brut- und Aufzuchtzeit sind Veranstaltungen ohne Bewilligung
 gestattet, wenn sie im Siedlungsraum oder entlang von Strassen und befahrbaren Wegen stattfinden oder wenn die Hunde an der Leine geführt werden.
-Art. 9
-Erlegen von Hunden und verwilderten Hauskatzen
+Art. 9 Erlegen von Hunden und verwilderten Hauskatzen
 1
 Die Wildhüterinnen und Wildhüter sind ermächtigt, Hunde zu erlegen, wenn
 diese
@@ -226,8 +217,7 @@ Walde und abseits von bewohnten Gebäuden zu erlegen.
 922.63
 
 1.4 Störung von Wildtieren durch Zäune und Netze *
-Art. 9a *
-Zäune und Netze
+Art. 9a * Zäune und Netze
 1
 Wer Zäune verwendet, muss diese ihrem Zweck entsprechend fachgerecht
 auswählen und aufstellen sowie regelmässig kontrollieren und unterhalten.
@@ -243,8 +233,7 @@ Mobile Weidenetze dürfen nur als temporäre Zäune verwendet werden.
 
 Sie sind bei Nichtgebrauch innert drei Wochen zu entfernen. Wird die Fläche
 während der Vegetationszeit erneut beweidet, entfällt diese Pflicht.
-Art. 9b *
-Behördliches Entfernen von Zäunen und Netzen
+Art. 9b * Behördliches Entfernen von Zäunen und Netzen
 1
 Das Jagdinspektorat ordnet das Entfernen an
 a
@@ -257,15 +246,13 @@ Beschwerden gegen Verfügungen des Jagdinspektorats gemäss Absatz 1
 kommt keine aufschiebende Wirkung zu, sofern in der Verfügung nichts anderes angeordnet wird.
 
 2 Vernetzung der Lebensräume
-Art. 10
-Passierbarkeit von Verkehrswegen
+Art. 10 Passierbarkeit von Verkehrswegen
 1
 Kanton und Gemeinden sorgen für eine ausreichende Passierbarkeit der Verkehrswege für Wildtiere.
 2
 
 Sie sorgen dafür, dass die Passierbarkeit frühzeitig bereits in der Planungsphase von Verkehrswegen einbezogen wird.
-Art. 11
-Sicherung des Zwecks von Wildquerungen
+Art. 11 Sicherung des Zwecks von Wildquerungen
 1
 Der Kanton oder die Gemeinden sorgen im Zugangsbereich von Bauwerken
 für die Wildquerung mit geeigneten kommunalen oder kantonalen Festlegungen dafür, dass die Funktion der Bauwerke durch spätere Bauten, Anlagen,
@@ -298,8 +285,7 @@ Muss ein Anlass oder eine Veranstaltung, die Wald betrifft, auch vom Forstdienst
 Verfahren und fällt einen Gesamtentscheid. *
 
 5 Übergangs- und Schlussbestimmungen
-Art. 14
-Übergangsbestimmung
+Art. 14 Übergangsbestimmung
 1
 Das Amt für Landwirtschaft und Natur kann Wildschutzgebiete bezeichnen, in
 denen Veranstaltungen und Anlässe gemäss Artikel 6 bis auf weiteres ohne
@@ -307,18 +293,15 @@ Bewilligung zulässig sind. *
 2
 
 Spätestens bei der nächsten Revision der Schutzbestimmungen eines Gebietes ist über die Aufhebung der Bewilligungspflicht definitiv zu entscheiden.
-Art. 15
-Änderung eines Erlasses
+Art. 15 Änderung eines Erlasses
 1
 Die Kantonale Waldverordnung vom 29. Oktober 1997 (KWaV 2)) wird wie folgt
 geändert:
-Art. 16
-Aufhebung eines Erlasses
+Art. 16 Aufhebung eines Erlasses
 1
 Die Verordnung vom 5. August 1992 über die Bannbezirke und Schutzgebiete
 (BSV) (BSG 922.63) wird aufgehoben.
-Art. 17
-Inkrafttreten
+Art. 17 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Mai 2003 in Kraft.
 
@@ -375,6 +358,7 @@ Beschluss
 13.12.2023
 13.12.2023
 13.12.2023
+23.10.2024
 
 Inkrafttreten
 01.05.2003
@@ -410,6 +394,7 @@ Inkrafttreten
 01.08.2024
 01.08.2024
 01.08.2024
+01.12.2024
 
 Element
 Erlass
@@ -445,6 +430,7 @@ Art. 9b
 Art. 12 Abs. 1
 Anhang 1
 Anhang 2
+Anhang 2
 
 Änderung
 Erstfassung
@@ -478,6 +464,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -515,6 +502,7 @@ BAG-Fundstelle
 24-013
 24-013
 24-013
+24-047
 
 9
 
@@ -555,6 +543,7 @@ Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
+Anhang 2
 
 Beschluss
 26.02.2003
@@ -590,6 +579,7 @@ Beschluss
 22.11.2017
 18.03.2020
 13.12.2023
+23.10.2024
 
 Inkrafttreten
 01.05.2003
@@ -625,6 +615,7 @@ Inkrafttreten
 01.04.2018
 01.08.2020
 01.08.2024
+01.12.2024
 
 Änderung
 Erstfassung
@@ -652,6 +643,7 @@ geändert
 geändert
 geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -695,6 +687,7 @@ BAG-Fundstelle
 18-011
 20-037
 24-013
+24-047
 
 1
 
@@ -1031,7 +1024,7 @@ C/D/E/F
 922.63-A2
 
 Anhang 2 zu Artikel 3 und 4
-(Stand 01.08.2024)
+(Stand 01.12.2024)
 Alle Gebiets- und Massnahmenbeschreibungen in den kantonalen
 Wildschutzgebieten
 
@@ -1357,8 +1350,8 @@ für die Begehung des Ufers des Fallbach-Oberlaufs.
 Kategorie E: Hunde sind vom 1. Dezember bis zum 7. August an der Leine zu
 führen.
 Kategorie F: Von den bestehenden und bezeichneten Wegen und Strassen aus
-ist der Zugang zu den Kletterrouten im Gebiet Geisskirche erlaubt.
-Die Störung des Brutgeschäfts ist verboten.
+ist der Zugang zu den Kletterrouten in den Gebieten Geisskirche
+und Furggegütsch erlaubt. Die Störung des Brutgeschäfts ist verboten.
 Wintersport und Winterwandern sind ausserhalb der bezeichneten
 Routen verboten.
 Freies/wildes Campieren und Biwakieren sowie das Lärmen und
@@ -1712,7 +1705,7 @@ die Verwendung von lärmerzeugenden Geräten sind verboten.
 Der Betrieb von zivilen, unbemannten Luftfahrzeugen (Modellflugzeuge, Drohnen) ist verboten.
 
 74
-39. Bleichenbachermoos und Sängeli
+39. Bleienbachermoos und Sängeli
 
 922.63-A2
 
