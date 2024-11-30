@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.865"
 title: "Studienordnung für den Masterstudiengang Accounting and Controlling an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/223669/de"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/247966/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24015"
 format: "pdf"
 ---
@@ -88,11 +88,11 @@ Durchführung
 Wahlpflichtmodul.
 
 D. Prüfungen und andere Leistungsnachweise
-Modulbewertung und
-Nachbesserung
+Modulbewertung
 
-§ 9. 1 Sämtliche Module sind zu benoten.
-2 Für einzelne Leistungsnachweise kann auch die Bewertung «bestanden» oder «nicht bestanden» vergeben werden.
+§ 9.11 1 Dein Modul ist bestanden, wenn
+a. die Modulnote mindestens 4,00 beträgt oder
+b. das Modul mit «bestanden» bewertet wird.
 
 2
 
@@ -100,33 +100,37 @@ Accounting and Controlling an der ZHAW
 
 414.253.865
 
-3 Eine Nachbesserung ist nur für Projektarbeiten und die Masterarbeit möglich, sofern dies in der Modulbeschreibung festgehalten ist
-und der nicht bestandene Leistungsnachweis mindestens mit der Note
-3,50 bewertet wurde. Nach erfolgter Nachbesserung kann höchstens
-die Note 4,00 vergeben werden.6
+2 Bei benoteten Modulen müssen alle nicht benoteten Leistungsnachweise bestanden sein. Die Modulbeschreibung kann abweichende
+oder zusätzliche Bestehensvoraussetzungen festhalten.
 
-§ 10. 1 Expertinnen und Experten können zur Beurteilung von Expertinnen
+§ 10.11 Eine Nachbesserung ist nur für Projektarbeiten und die Nachbesserung
+Masterarbeit möglich, sofern dies in der Modulbeschreibung festgehalten
+ist und der nicht bestandene Leistungsnachweis mindestens mit der
+Note 3,50 bewertet wurde. Nach erfolgter Nachbesserung kann höchstens die Note 4,00 vergeben werden.
+§ 11.12 1 Expertinnen und Experten können zur Beurteilung von Expertinnen
 Leistungsnachweisen, insbesondere von Masterarbeiten und Praxis- und Experten
 projekten, herangezogen werden.6
 2 Expertinnen und Experten haben bei der Bewertung eine beratende Funktion.
-§ 11.9 Wer ein Modul nicht besteht, muss alle nicht bestandenen Wiederholung
+§ 12.12 Wer ein Modul nicht besteht, muss alle nicht bestandenen Wiederholung
 Leistungsnachweise des Moduls wiederholen. Die Studiengangleitung von Modulen
 legt Termine und Modalitäten fest.
 
 E. Studienabschluss und Masterdiplom
-§ 12.10 Das Masterstudium wird mit dem Titel «Master of Science Titel
+§ 13.12 Das Masterstudium wird mit dem Titel «Master of Science Titel
 ZHAW in Accounting and Controlling» abgeschlossen.
-§ 13. Der Mastertitel wird vergeben, wenn
-a.6 alle erforderlichen Pflichtmodule bestanden und
+§ 14.12 Der Mastertitel wird vergeben, wenn
+a. alle erforderlichen Pflichtmodule bestanden und
 b. 90 ECTS-Credits6 erreicht sind.
 
 Abschluss des
 Studiums
 
-§ 14.9 Die Abschlussnote errechnet sich aus dem Durchschnitt der Abschlussnote
+6
+
+§ 15.12 Die Abschlussnote errechnet sich aus dem Durchschnitt der Abschlussnote
 Noten der promotionsrelevanten Module. Die Modulnoten werden nach
 ECTS-Credits gewichtet.
-§ 15.8 1 Werden mehr Wahlpflichtmodule als nötig belegt, so gel- Überzählige
+§ 16.12 1 Werden mehr Wahlpflichtmodule als nötig belegt, so gel- Überzählige
 ECTS-Credits
 ten die überzähligen Wahlpflichtmodule als Wahlmodule.
 aus Wahlpflicht2 Die Studienleitung regelt,
@@ -134,6 +138,15 @@ modulen
 a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
 b. wie die Studierenden bei der Wahl der Module bestimmen, welche
 Wahlpflichtmodule überzählig sind.
+
+1. 1. 23 - 119
+
+3
+
+414.253.865
+
+Accounting and Controlling an der ZHAW
+
 3 Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
 
 1
@@ -141,17 +154,7 @@ Wahlpflichtmodule überzählig sind.
 OS 71, 125; Begründung siehe ABl 2016-02-26. Vom Fachhochschulrat genehmigt am 9. Februar 2016.
 2 Inkrafttreten: 1. Mai 2016.
 3 LS 414.252.3.
-1. 1. 23 - 119
-
-3
-
-414.253.865
-
-4
-
-Accounting and Controlling an der ZHAW
-
-Eingefügt durch B vom 3. November 2016 (OS 72, 122; ABl 2017-01-13). In
+4 Eingefügt durch B vom 3. November 2016 (OS 72, 122; ABl 2017-01-13). In
 Kraft seit 1. April 2017.
 5 Fassung gemäss B vom 3. November 2016 (OS 72, 122; ABl 2017-01-13). In
 Kraft seit 1. April 2017.
@@ -165,6 +168,10 @@ seit 1. April 2020.
 seit 1. April 2020.
 10 Fassung gemäss B vom 2. Juni 2022 (OS 77, 522; ABl 2022-08-19). In Kraft seit
 1. Januar 2023.
+11 Fassung gemäss B vom 5. September 2024 (OS 79, 415; ABl 2024-09-27). In
+Kraft seit 1. Dezember 2024.
+12 Nummerierung gemäss B vom 5. September 2024 (OS 79, 415; ABl 2024-09-27).
+In Kraft seit 1. Dezember 2024.
 
 4
 
