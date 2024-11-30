@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.11"
 title: "Reglement über die Ausübung der politischen Rechte"
 lang: "fr"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.11/versions/6204/show_as_json"
+version: "2024-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.11/versions/8074/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4403"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'exercice des droits politiques
 
 (REDP)
 
-du 10.07.2001 (version entrée en vigueur le 01.07.2019)
+du 10.07.2001 (version entrée en vigueur le 01.12.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -93,7 +93,7 @@ Arrête:
 
 ###### Art. 7 Répartition des tâches et surveillance des scrutins (art. 10 et 11 LEDP)
 
-<sup>1</sup> La Direction des institutions, de l'agriculture et des forêts, par le Service des affaires institutionnelles, des naturalisations et de l'état civil, accomplit les tâches en lien avec la législation sur l'exercice des droits politiques.
+<sup>1</sup> La Direction des institutions, de l'agriculture et des forêts accomplit les tâches en lien avec la législation sur l'exercice des droits politiques.
 
 <sup>2</sup> La Chancellerie d'Etat accomplit les tâches relatives au déroulement des scrutins et à leur dépouillement, en particulier la préparation des arrêtés de convocation, la publication des résultats ainsi que le choix et l'implantation des logiciels informatiques.
 
@@ -423,6 +423,7 @@ BL/AGS 2001 f 330 / d 333
 | 26.06.2018 | Art. 19 al. 3 | modifié | 01.07.2018 | 2018_048 |
 | 26.06.2018 | Art. 19 al. 4 | modifié | 01.07.2018 | 2018_048 |
 | 04.06.2019 | Art. 19 al. 6 | modifié | 01.07.2019 | 2019_043 |
+| 05.11.2024 | Art. 7 al. 1 | modifié | 01.12.2024 | 2024_087 |
 
 # Tableau des modifications – Par article
 
@@ -440,6 +441,7 @@ BL/AGS 2001 f 330 / d 333
 | Art. 5 | modifié | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 7 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 7 | modifié | 19.09.2016 | 01.10.2016 | 2016_120 |
+| Art. 7 al. 1 | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
 | Art. 8 | modifié | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 9 | modifié | 14.11.2005 | 01.01.2006 | 2005_114 |
 | Art. 9 | modifié | 19.09.2016 | 01.10.2016 | 2016_120 |
