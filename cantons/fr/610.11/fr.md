@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "610.11"
 title: "Ausführungsreglement zum Gesetz über den Finanzhaushalt des Staates"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220439/fr"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/248079/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4936"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 610.11
 Règlement d'exécution de la loi sur les finances de l'Etat
 (RFE)
-du 12.03.1996 (version entrée en vigueur le 01.01.2022)
+du 12.03.1996 (version entrée en vigueur le 01.12.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 25 novembre 1994 sur les finances de l'Etat (LFE);
@@ -628,10 +628,11 @@ Le Conseil d'Etat réexamine l'allocation des moyens du fonds d'infrastructures 
 ajustements qui s'imposent et en informe la Commission des finances et de
 gestion.
 6
+6.1
 
 Compétences financières (voir annexe 2)
+Engagement des dépenses
 
-6.1 Engagement des dépenses
 Art. 25
 Définition
 1
@@ -717,7 +718,10 @@ Une Direction peut en tout temps retirer, totalement ou partiellement, les
 compétences financières qu'elle a déléguées à un service ou à un établissement.
 3
 La décision de retrait est portée à la connaissance de l'Administration des finances et de l'Inspection des finances.
-6.2 Signature des ordres de paiement et des bordereaux de recettes
+6.2
+
+Signature des ordres de paiement et des bordereaux de recettes
+
 Art. 33
 Contrôle
 1
@@ -729,7 +733,7 @@ Directions et établissements
 Le conseiller d'Etat-Directeur contresigne tous les ordres de paiement supérieurs à 50'000 francs émis par ses services. Il peut déléguer tout ou partie de
 cette compétence à son secrétaire général ou à son chef administratif. Il peut
 en tout temps abaisser la limite de 50'000 francs ou exiger de contresigner
-tous les ordres de paiement d'un de ses établissements ou services. Ces déci sions sont portées à la connaissance de l'Administration des finances et de
+tous les ordres de paiement d'un de ses établissements ou services. Ces décisions sont portées à la connaissance de l'Administration des finances et de
 l'Inspection des finances.
 2
 Le directeur d'établissement et son suppléant contresignent tous les ordres
@@ -933,7 +937,7 @@ Entrée en vigueur
 1
 Le présent règlement entre en vigueur le 1er juillet 1996.
 2
-Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
+Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et im primé en livrets.
 
 ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
@@ -1240,6 +1244,7 @@ Elément touché
 21.12.2010
 04.11.2014
 14.12.2021
+10.12.2024
 
 Art. 13a
 Art. 14
@@ -1265,6 +1270,7 @@ Annexe 1
 Annexe 2
 Art. 1
 Art. 1 al. 3, d)
+Annexe 1
 
 Type de
 modification
@@ -1292,6 +1298,7 @@ introduit
 contenu modifié
 modifié
 modifié
+contenu modifié
 
 Entrée en
 vigueur
@@ -1319,6 +1326,7 @@ vigueur
 01.01.2011
 01.01.2015
 01.01.2022
+01.12.2024
 
 Source (ROF depuis 2002)
 
@@ -1342,7 +1350,6 @@ vigueur
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2003
 
 Source (ROF depuis 2002)
 
@@ -1370,6 +1377,7 @@ Source (ROF depuis 2002)
 2010_161
 2014_080
 2021_186
+2024_102
 
 Tableau des modifications – Par article
 Elément touché
@@ -1391,7 +1399,6 @@ Section 3.2
 Art. 9
 Art. 9a
 Art. 10
-Art. 11
 
 Type de
 modification
@@ -1413,7 +1420,6 @@ modifié
 modifié
 introduit
 modifié
-modifié
 
 Adoption
 12.03.1996
@@ -1434,7 +1440,6 @@ Adoption
 21.12.2010
 21.12.2010
 21.12.2010
-14.11.2002
 
 20
 
@@ -1456,12 +1461,12 @@ BL/AGS 1996 f 149 / d 151
 2010_161
 2010_161
 2010_161
-2002_120
 
 610.11
 
 Finances de l'Etat – R
 Elément touché
+Art. 11
 Art. 12
 Art. 13
 Art. 13a
@@ -1512,12 +1517,12 @@ Art. 50
 Art. 51
 Art. 53
 Art. 54
-Annexe 1
 
 Type de
 modification
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -1566,9 +1571,9 @@ modifié
 modifié
 abrogé
 abrogé
-introduit
 
 Adoption
+14.11.2002
 21.12.2010
 21.12.2010
 21.12.2010
@@ -1619,12 +1624,12 @@ Adoption
 14.11.2002
 21.12.2010
 21.12.2010
-21.12.2010
 
 21
 
 Entrée en
 vigueur
+01.01.2003
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1675,9 +1680,9 @@ vigueur
 01.01.2003
 01.01.2011
 01.01.2011
-01.01.2011
 
 Source (ROF depuis 2002)
+2002_120
 2010_161
 2010_161
 2010_161
@@ -1728,17 +1733,20 @@ Source (ROF depuis 2002)
 2002_120
 2010_161
 2010_161
-2010_161
 
 610.11
 
 Finances de l'Etat – R
 Elément touché
+Annexe 1
+Annexe 1
 Annexe 2
 Annexe 2
 
 Type de
 modification
+introduit
+contenu modifié
 titre et contenu modifiés
 contenu modifié
 
@@ -1746,10 +1754,14 @@ Adoption
 
 Source (ROF depuis 2002)
 
+21.12.2010
+10.12.2024
 14.11.2002
 
 Entrée en
 vigueur
+01.01.2011
+01.12.2024
 01.01.2003
 
 21.12.2010
@@ -1760,6 +1772,8 @@ vigueur
 
 22
 
+2010_161
+2024_102
 2002_120
 
 610.11
@@ -1774,6 +1788,10 @@ comptable
 
 Libellé
 
+3610.001
+
+Participation cantonale au fonds d’infrastructure ferroviaire
+
 3611.000
 
 Contributions pour la fréquentation d’écoles hors du canton
@@ -1787,9 +1805,10 @@ d’autres universités cantonales
 
 Contributions pour les apprentis suivant les cours hors du canton
 
-3611.004
+3611.003
 
-Contributions pour les hospitalisations hors canton
+Contributions pour la fréquentation d’écoles supérieures hors du
+canton
 
 3611.005
 
@@ -1808,20 +1827,26 @@ Contributions pour la fréquentation des hautes écoles spécialisées
 
 Contribution au Gymnase intercantonal de la Broye
 
-3611.010
-
-Aide sociale des Fribourgeois domiciliés dans d’autres cantons
-
 3611.012
 
 Contributions pour les établissements d’enseignement agricoles
+
+3611.400
+
+Contributions pour les hospitalisations dans les hôpitaux publics
+hors du canton
+
+3611.500
+
+Contributions pour les hospitalisations dans les cliniques privées
+hors du canton
 
 3633.002
 
 Part du canton au financement des allocations familiales
 fédérales agricoles
 
-3633.007
+3633.004
 
 Part du canton au financement de l’assurance-chômage
 
@@ -1829,6 +1854,14 @@ Part du canton au financement de l’assurance-chômage
 
 Participation aux frais de fonctionnement de l’Hôpital
 intercantonal de la Broye
+
+3634.020
+
+Prestations LAMal du HFR à charge de l’Etat
+
+3634.030
+
+Prestations LAMal du RFSM à charge de l’Etat
 
 3636.009
 
@@ -1840,14 +1873,15 @@ dans les écoles spéciales hors du canton
 Subventions cantonales pour les personnes inadaptées mineures
 dans les maisons d’éducation hors du canton
 
+1
+
+610.11
+
+Finances de l'Etat – R
 3636.014
 
 Subventions cantonales pour les personnes handicapées adultes
 dans les institutions hors du canton
-
-3637.207
-
-Aide sociale des Fribourgeois domiciliés à l’étranger
 
 3637.209
 
@@ -1857,7 +1891,11 @@ Prestations complémentaires AVS
 
 Prestations complémentaires AI
 
-1
+3637.216
+
+Financement du contentieux de l’assurance maladie
+
+2
 
 610.11
 
