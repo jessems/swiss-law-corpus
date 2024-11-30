@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "803.100"
 title: "Enteignungsgesetz des Kantons Graubünden"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/245047/it"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/247937/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7970"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 803.100
 
 Legge sulle espropriazioni del Cantone dei Grigioni
-del 26 ottobre 1958 (stato 1 gennaio 2013)
+del 26 ottobre 1958 (stato 1 dicembre 2024)
 
 accettata dal Popolo il 26 ottobre 19581)
 
@@ -286,6 +286,20 @@ confine Versam/Valendas, la strada per Safien da Versam a Safien-Thalkirch e la 
 Per la ricusazione fanno stato le disposizioni della legge sulla giustizia amministrativa5). *
 3
 Se l'opera da eseguire si estende a più circondari d'espropriazione, il Governo designa una commissione d'espropriazione unica.
+Art. 19a *
+2. Nomina
+1
+I membri della commissione di espropriazione appartengono a diversi gruppi professionali e sono in possesso delle conoscenze specialistiche, linguistiche e del luogo
+necessarie per l'adempimento dei compiti.
+2
+Il Tribunale d'appello nomina i membri della commissione di espropriazione per la
+durata di quattro anni. È possibile procedere a nomine sostitutive durante il periodo
+di carica.
+3
+Il Tribunale d'appello pubblica i posti vacanti, per quanto non si presentino per una
+nuova nomina membri in carica della commissione di espropriazione.
+4
+La composizione della commissione di espropriazione deve essere resa nota pubblicamente.
 Art. 20
 Competenze
 1
@@ -315,7 +329,18 @@ Art. 21 *
 Vigilanza
 1
 Il Tribunale amministrativo esercita la vigilanza sulle commissioni d'espropriazione.
+
+5)
+
+8
+
+la Domigliasca da Rothenbrunnen a Sils i.D, nonché le strade d'allacciamento e le strade di
+accesso alle stazioni FR che che sottostanno all'ordinanza cantonale sulla polizia della stra da.
+CSC 370.100
+
+803.100
 2
+
 Esso esercita in maniera opportuna la vigilanza sul loro funzionamento e può impartire loro istruzioni generali.
 3
 Le disposizioni della legge sull'organizzazione giudiziaria relative alla vigilanza
@@ -329,20 +354,7 @@ della commissione d'espropriazione su oggetti.6)
 Se una parte presenta ricorso, l'altra parte ha diritto di aderivi. *
 3
 …*
-
-5)
-6)
-
-8
-
-la Domigliasca da Rothenbrunnen a Sils i.D, nonché le strade d'allacciamento e le strade di
-accesso alle stazioni FR che che sottostanno all'ordinanza cantonale sulla polizia della stra da.
-CSC 370.100
-Vedi gli art. 52 sgg. LTA, CSC 370.100
-
-803.100
 4
-
 …*
 
 6. Esecuzione dell'espropriazione
@@ -374,6 +386,13 @@ e non col consenso dei titolari di diritti di pegno immobiliare o di oneri fondi
 Se gli aventi diritto non riescono ad accordarsi circa la ripartizione, il presidente
 della commissione prende le misure che gli sembrano adeguate. Egli è competente a
 fissare un termine per l'inizio di una azione con la comminatoria che in caso di inosservanza del termine la ripartizione verrà fatta nel modo da lui previsto.
+6)
+
+Vedi gli art. 52 sgg. LTA, CSC 370.100
+
+9
+
+803.100
 Art. 26
 Effetti del pagamento
 1
@@ -384,10 +403,6 @@ Il pagamento produce i medesimi effetti nel caso che l'indennità sia stata fiss
 In mancanza d'intesa contraria fra le parti i diritti reali limitati nonché i diritti per sonali annotati nel registro fondiario che gravano il fondo espropriato si estinguono
 anche se, nonostante la diffida, essi colpevolmente non siano stati notificati e quindi
 la commissione non li abbia stimati.
-
-9
-
-803.100
 Art. 27
 
 Iscrizioni nel registro fondiario, spese, imposte per trapasso di proprietà
@@ -418,7 +433,12 @@ L'espropriato che non vi abbia rinunciato per iscritto può pretendere la retroc
 dell'indennità di deprezzamento quando, senza che tale diritto sia stato usato per uno
 scopo di pubblica utilità, si intenda alienarlo o adibirlo ad un uso per il quale non è
 ammessa l'espropriazione.
+
+10
+
+803.100
 2
+
 Il diritto di ottenere la retrocessione può essere esercitato dal precedente titolare o
 dai suoi eredi, in caso di espropriazione parziale però soltanto se essi siano ancora
 proprietari del resto del fondo o del fondo dominante.
@@ -431,10 +451,6 @@ Avviso agli aventi diritto
 L'espropriante che intenda alienare il diritto espropriato o adibirlo, a uno scopo per
 il quale l'espropriazione non è ammessa deve darne avviso a chi ha diritto di ottenere
 la retrocessione sotto pena di risarcimento.
-
-10
-
-803.100
 Art. 31
 Prescrizione
 1
@@ -462,7 +478,19 @@ Entrata in vigore, abrogazioni
 1
 Il Governo fissa l'entrata in vigore di questa legge, una volta che sia stata accettata
 dal Popolo.8)
+
+7)
+8)
+
+Cfr. OE della presente legge, CSC 803.110
+Legge entrata in vigore il 1o gen. 1959 giusta DG 30 dic. 1958; revisione entrata in vigore il
+1o gen. 1979 giusta DG 30 ott. 1978
+
+11
+
+803.100
 2
+
 A tal data si abrogano la legge sulla cessione di proprietà stabile provata a scopi
 d'utilità pubblica del 13 luglio 1839 e gli articoli suppletivi dell'8 gennaio 1853 9),
 nonché gli articoli 2-6 della legge edilizia del 6 maggio 1894.10)
@@ -476,19 +504,14 @@ Si applicano invece le disposizioni di questa legge sul ricorso, sull'esecuzione
 dell'espropriazione e sulla retrocessione a tutte le decisioni notificate dopo l'entrata
 in vigore della legge.
 
-7)
-
-Cfr. OE della presente legge, CSC 803.110
-Legge entrata in vigore il 1o gen. 1959 giusta DG 30 dic. 1958; revisione entrata in vigore il
-1o gen. 1979 giusta DG 30 ott. 1978
 9)
-RC I, 127
 10)
+
+12
+
+RC I, 127
 RC V, 503. Tutta questa legge venne abrogata dalla legge 26 apr. 1964 sulle costruzioni e la
 pianificazione, RC 1964, 430, abrogata a sua volta dalla legge 20 mag. 1973 sulla pianificazione territoriale del Canton Grigione, CSC 801.100
-8)
-
-11
 
 803.100
 
@@ -527,8 +550,7 @@ Decisione
 16.06.2010
 16.06.2010
 11.06.2012
-
-12
+14.06.2022
 
 Entrata in vigore
 01.01.1959
@@ -564,6 +586,7 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.01.2013
+01.12.2024
 
 Elemento
 atto normativo
@@ -599,6 +622,7 @@ Art. 22 cpv. 2
 Art. 17 cpv. 2
 Art. 19 cpv. 2
 Art. 16 cpv. 1
+Art. 19a
 
 Cambiamento
 prima versione
@@ -634,6 +658,7 @@ modifica
 modifica
 modifica
 modifica
+introduzione
 
 Rimando AGS
 2006, 3323
@@ -641,7 +666,9 @@ Rimando AGS
 2006, 3323
 2010, 2411
 2010, 2554
--
+2023-008
+
+13
 
 803.100
 
@@ -664,6 +691,7 @@ Art. 16 cpv. 1
 Art. 17 cpv. 2
 Art. 19 cpv. 1
 Art. 19 cpv. 2
+Art. 19a
 Art. 20 cpv. 1, f)
 Art. 20 cpv. 1, k)
 Art. 20 cpv. 1, l)
@@ -680,6 +708,8 @@ Art. 28 cpv. 1
 Art. 28 cpv. 2
 Art. 33 cpv. 1
 Art. 33 cpv. 2
+
+14
 
 Decisione
 26.10.1958
@@ -699,6 +729,7 @@ Decisione
 16.06.2010
 26.11.2000
 16.06.2010
+14.06.2022
 26.11.2000
 24.09.1978
 24.09.1978
@@ -734,6 +765,7 @@ Entrata in vigore
 01.01.2011
 01.01.2001
 01.01.2011
+01.12.2024
 01.01.2001
 01.01.1979
 01.01.1979
@@ -769,6 +801,7 @@ modifica
 modifica
 modifica
 modifica
+introduzione
 abrogazione
 introduzione
 introduzione
@@ -790,8 +823,7 @@ Rimando AGS
 2006, 3323
 2010, 2411
 2010, 2554
+2023-008
 2006, 4584
 2006, 3323
 -
-
-13

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "803.100"
 title: "Enteignungsgesetz des Kantons Graubünden"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/245047/rm"
+version: "2024-12-01"
+source: "https://www.lexfind.ch/tolv/247937/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7970"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 803.100
 
 Lescha d'expropriaziun dal chantun Grischun
-dals 26-10-1958 (versiun dals 01-01-2013)
+dals 26-10-1958 (versiun dals 01-12-2024)
 
 acceptada dal pievel ils 26 d'october 19581)
 
@@ -332,6 +332,23 @@ administrativa5). *
 3
 Sche l'ovra cumpiglia plirs circuls d'expropriaziun, fixescha la regenza in'unica
 cumissiun d'expropriaziun.
+Art. 19a *
+2. elecziun
+1
+Las commembras ed ils commembers da la cumissiun d'expropriaziun appartegnan
+a differentas gruppas professiunalas ed han las enconuschientschas tecnicas,
+linguisticas e localas ch'èn necessarias per ademplir las incumbensas.
+2
+La Dretgira superiura elegia las commembras ed ils commembers da la cumissiun
+d'expropriaziun per ina durada da 4 onns. Elecziuns substitutivas durant la durada
+d'uffizi èn pussaivlas.
+3
+La Dretgira superiura publitgescha uffizialmain las plazzas che ston vegnir
+occupadas, sche naginas commembras e nagins commembers da la cumissiun
+d'expropriaziun en uffizi na sa mettan a disposiziun per ina reelecziun.
+4
+La cumposiziun da la cumissiun d'expropriaziun sto vegnir communitgada
+publicamain.
 Art. 20
 Cumpetenza
 1
@@ -366,7 +383,15 @@ La dretgira administrativa surveglia las cumissiuns d'expropriaziun.
 2
 Ella surveglia l'andament da lur fatschentas en moda adattada e po dar instrucziuns
 generalas ad ellas.
+5)
+
+DG 370.100
+
+7
+
+803.100
 3
+
 Las disposiziuns da la lescha davart l'organisaziun giudiziala concernent la
 surveglianza da la giustia vegnan applitgadas analogamain.
 Art. 22 *
@@ -382,15 +407,6 @@ Sch'ina partida fa recurs, ha la cuntrapartida il dretg dal recurs adesiv. *
 4
 …*
 
-5)
-6)
-
-DG 370.100
-vesair ils art. 52 ss. LDA, DG 370.100
-
-7
-
-803.100
 6. Execuziun da l'expropriaziun
 Art. 23
 Scadenza da l'indemnisaziun
@@ -426,6 +442,13 @@ areguard la repartiziun, prenda il president da la cumissiun las mesiras che al 
 cunvegnentas. El è autorisà da fixar termins per inoltrar il plant cun la smanatscha
 che – sche quest termin na vegnia betg resguardà – vegnia la repartiziun fatga uschia
 sco quai ch'el ha previs.
+6)
+
+8
+
+vesair ils art. 52 ss. LDA, DG 370.100
+
+803.100
 Art. 26
 Effect dal pajament
 1
@@ -440,10 +463,6 @@ Sche autras cunvegnas da las partidas mancan, scadan ils dretgs reals restrensch
 ed ils dretgs persunals prenotads en il register funsil ch'engrevgeschan la proprietad
 expropriada, er sch'els n'èn per atgna culpa betg vegnids annunziads e stimads da la
 cumissiun d'expropriaziun, malgrà ch'igl era vegnì fatg attent sin quai.
-
-8
-
-803.100
 Art. 27
 Inscripziun en il register funsil, custs, taglia sin midada da maun
 1
@@ -481,7 +500,12 @@ cun restituir l'indemnisaziun ch'el ha survegnì per quai – pretender la retro
 d'in dretg exproprià e, nua che las relaziuns permettan quai, er da la valur reducida,
 sch'il dretg vegn – senza esser vegnì duvrà per in intent public – alienà u sch'el duai
 vegnir duvrà per in intent, per il qual il dretg d'expropriaziun n'è betg dà.
+
+9
+
+803.100
 2
+
 Il dretg da restituziun po vegnir executà dal possessur d'avant u da ses ertavels, tar
 ina expropriaziun parziala dentant mo, sch'els èn anc adina proprietaris dal bain
 immobigliar restant u da l'immobiglia dominanta.
@@ -494,10 +518,6 @@ Obligaziun d'annunzia
 L'expropriant sto denunziar la persuna cun dretg da restituziun cun inditgar las
 consequenzas d'indemnisaziun, sch'el vul alienar il dretg exproprià u sch'el vul al
 duvrar per in intent, per il qual il dretg d'expropriaziun n'è betg dà.
-
-9
-
-803.100
 Art. 31
 Surannaziun
 1
@@ -528,7 +548,20 @@ Art. 34
 Entrada en vigur, aboliziun dal dretg vertent
 1
 La regenza metta en vigur questa lescha suenter l'acceptaziun dal pievel.8)
+
+7)
+8)
+
+10
+
+cf. OECG tar questa lescha, DG 803.110
+lescha messa en vigur per il 1. da schaner 1959 cun CR dals 30 da december 1958, revisiun
+dals 24 da settember 1978 messa en vigur per il 1. da schaner 1979 cun CR dals 30
+d'october 1978
+
+803.100
 2
+
 Per quest termin vegnan abolids la lescha davart la renunzia da proprietad privata
 giaschonta per intents publics dals 13 da fanadur 1839,9) ils artitgels cumplementars
 dals 8 da schaner 185310) sco er ils artitgels 2 fin 6 da la lescha da construcziun dals
@@ -538,31 +571,20 @@ Disposiziuns transitoricas
 1
 Cas, per ils quals l'expropriaziun è gia introducida il mument che questa lescha
 entra en vigur, vegnan tractads tenor il dretg vertent.
+2
+Percunter vegnan applitgadas las disposiziuns da questa lescha davart il recurs,
+l'execuziun da l'expropriaziun ed il dretg da restituziun per tut las decisiuns che
+vegnan communitgadas suenter l'entrada en vigur da questa lescha.
 
-7)
-
-cf. OECG tar questa lescha, DG 803.110
-lescha messa en vigur per il 1. da schaner 1959 cun CR dals 30 da december 1958, revisiun
-dals 24 da settember 1978 messa en vigur per il 1. da schaner 1979 cun CR dals 30
-d'october 1978
 9)
+
 vDG 966
-10)
 vDG 968
 11)
 vDG 965, abolì l'entira lescha tras la lescha da construcziun e da planisaziun dals 26
 d'avrigl 1964, CUL 1964, 430, questa è puspè vegnida remplazzada tras la lescha davart la
 planisaziun dal territori dals 20 da matg 1973, DG 801.100
-8)
-
-10
-
-803.100
-2
-
-Percunter vegnan applitgadas las disposiziuns da questa lescha davart il recurs,
-l'execuziun da l'expropriaziun ed il dretg da restituziun per tut las decisiuns che
-vegnan communitgadas suenter l'entrada en vigur da questa lescha.
+10)
 
 11
 
@@ -603,6 +625,7 @@ Conclus
 16-06-2010
 16-06-2010
 11-06-2012
+14-06-2022
 
 12
 
@@ -640,6 +663,7 @@ Entrada en vigur
 01-01-2011
 01-01-2011
 01-01-2013
+01-12-2024
 
 Element
 relasch
@@ -675,6 +699,7 @@ Art. 22 al. 2
 Art. 17 al. 2
 Art. 19 al. 2
 Art. 16 al. 1
+Art. 19a
 
 Modificaziun
 emprima versiun
@@ -710,6 +735,7 @@ midada
 midada
 midada
 midada
+integraziun
 
 Publicaziun en la CUL
 2006, 3323
@@ -717,7 +743,7 @@ Publicaziun en la CUL
 2006, 3323
 2010, 2411
 2010, 2554
--
+2023-008
 
 803.100
 
@@ -740,6 +766,7 @@ Art. 16 al. 1
 Art. 17 al. 2
 Art. 19 al. 1
 Art. 19 al. 2
+Art. 19a
 Art. 20 al. 1, f)
 Art. 20 al. 1, k)
 Art. 20 al. 1, l)
@@ -775,6 +802,7 @@ Conclus
 16-06-2010
 26-11-2000
 16-06-2010
+14-06-2022
 26-11-2000
 24-09-1978
 24-09-1978
@@ -810,6 +838,7 @@ Entrada en vigur
 01-01-2011
 01-01-2001
 01-01-2011
+01-12-2024
 01-01-2001
 01-01-1979
 01-01-1979
@@ -845,6 +874,7 @@ midada
 midada
 midada
 midada
+integraziun
 aboliziun
 integraziun
 integraziun
@@ -866,6 +896,7 @@ Publicaziun en la CUL
 2006, 3323
 2010, 2411
 2010, 2554
+2023-008
 2006, 4584
 2006, 3323
 -
