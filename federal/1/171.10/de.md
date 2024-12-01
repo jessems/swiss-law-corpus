@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG)"
 short: "ParlG"
 lang: "de"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2003-510-20241001-de-xml-6.xml"
+version: "2024-12-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20241202/de/xml/fedlex-data-admin-ch-eli-cc-2003-510-20241202-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Bundesversammlung
 
 (Parlamentsgesetz, ParlG)
 
-vom 13. Dezember 2002 (Stand am 1. Oktober 2024)
+vom 13. Dezember 2002 (Stand am 2. Dezember 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -145,7 +145,17 @@ Die Ratsmitglieder erhalten für ihre parlamentarische Tätigkeit vom Bund ein E
 
 Die Ratsmitglieder sind verpflichtet, an den Sitzungen der Räte und Kommissionen teilzunehmen.
 
-###### Art. 10a[^10]
+###### Art. 10a[^10] Virtuelle Teilnahme an Ratssitzungen
+
+<sup>1</sup> Ein Rat kann aufgrund von Ereignissen, welche mehreren Ratsmitgliedern die physische Teilnahme an Ratssitzungen verunmöglichen könnten, die virtuelle Teilnahme einzelner Ratsmitglieder an Ratssitzungen ermöglichen, solange das Quorum gemäss Artikel 159 Absatz 1 der Bundesverfassung erreicht wird.
+
+<sup>2</sup> Ein Ratsmitglied kann nur dann virtuell an den Ratssitzungen teilnehmen, wenn es im Rahmen der Ereignisse nach Absatz 1 aufgrund einer behördlichen Anordnung oder weil ein Fall höherer Gewalt vorliegt, an der physischen Teilnahme gehindert wird. Es informiert rechtzeitig die Ratspräsidentin oder den Ratspräsidenten.
+
+<sup>3</sup> Die virtuell teilnehmenden Ratsmitglieder haben die gleichen Rechte wie die physisch teilnehmenden Ratsmitglieder; die Teilnahme an Wahlen und geheimen Beratungen nach Artikel 4 Absatz 2 ist ausgeschlossen.
+
+<sup>4</sup> Abstimmungen werden nicht wiederholt, wenn Ratsmitglieder ihre Stimme aus technischen Gründen nicht abgeben konnten.
+
+<sup>5</sup> Der Rat und die Öffentlichkeit werden darüber informiert, welche Ratsmitglieder zu den Sitzungen virtuell zugeschaltet sind.
 
 ###### Art. 10b[^11]
 
@@ -2085,7 +2095,7 @@ In den nachfolgenden Bestimmungen sind gesetzliche Ermächtigungen zur Bewältig
 [^7]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
 [^8]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
 [^9]: SR 171.21
-[^10]: Eingefügt durch Ziff. I des BG vom 10. Dez. 2020 (Covid-19: Teilnahme an Abstimmungen im Nationalrat; Unterbruch oder Verschiebung der Session) (AS 2020 5375; BBl 2020 9271, 9283). Fassung gemäss Ziff. III 1 des BG vom 17. Dez. 2021, in Kraft vom 18. Dez. 2021 bis zum 31. Dez. 2022 (AS 2021 878; BBl 2021 2515), verlängert bis zum 30. Juni 2024 durch Anhang Ziff. 1 des BG vom 16. Dez. 2022 (AS 2022 817; BBl 2022 1549).
+[^10]: Eingefügt durch Ziff. I des BG vom 10. Dez. 2020 (Covid-19: Teilnahme an Abstimmungen im Nationalrat; Unterbruch oder Verschiebung der Session) (AS 2020 5375; BBl 2020 9271, 9283). Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 2. Dez. 2024 (AS 2023 483; 2024 675; BBl 2022 301, 433).
 [^11]: Eingefügt durch Ziff. I des BG vom 10. Dez. 2020 (Covid-19: Teilnahme an Abstimmungen im Nationalrat; Unterbruch oder Verschiebung der Session), in Kraft vom 11. Dez. 2020 bis längstens zum 1. Okt. 2021 (AS 2020 5375; BBl 2020 9271, 9283).
 [^12]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 2. Dez. 2019 (AS 2018 3461; BBl 2017 6797, 6865).
 [^13]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 2. Dez. 2019 (AS 2018 3461; BBl 2017 6797, 6865).
