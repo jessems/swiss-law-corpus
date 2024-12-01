@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.115"
 title: "Ausführungsbestimmungen zur Bau- und Planungsverordnung"
 lang: "de"
-version: "2024-07-18"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.115/versions/6366/show_as_json"
+version: "2024-12-02"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.115/versions/6451/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen zur Bau- und Planungsverordnung[^1]
 
 (ABPV)
 
-Vom 29. März 2018 (Stand 18. Juli 2024)
+Vom 29. März 2018 (Stand 2. Dezember 2024)
 
 Das Bau- und Gastgewerbeinspektorat des Kantons Basel-Stadt,
 
@@ -110,7 +110,8 @@ beschliesst:
 - k) \* Solaranlagen in der Industrie- und Gewerbezone (Zone 7);
 - l) \* aussen aufgestellte Wärmepumpen im Vorgarten, sofern sie gut in die Umgebung eingebettet sind und eine Abmessung von 100x160x70 cm nicht überschreiten;
 - m) \* kompakte Solaranlagen an Fassaden in den Zonen 4, 5, 5a und 6, von einer minimalen Grösse von 100 m² und einer minimalen Leistung von 12 kW Peak, die sich gut in die Fassadengestaltung integrieren;
-- n) aussen aufgestellte Wärmepumpen hinter der Baulinie, sofern sie gut in die Umgebung eingebettet sind und eine Abmessung von 2 m³ nicht überschreiten.
+- n) \* aussen aufgestellte Wärmepumpen hinter der Baulinie, sofern sie gut in die Umgebung eingebettet sind und eine Abmessung von 2 m³ nicht überschreiten;
+- o) \* liegende Dachflächenfenster in allen Zonen, sofern sie im Rahmen einer nur meldepflichtigen Solar- oder PV-Anlage realisiert werden.
 
 <sup>2</sup> Bei Vorhaben, die der Meldepflicht unterstehen, prüft das Bau- und Gastgewerbeinspektorat, ob die Voraussetzungen für ein Meldeverfahren vorliegen. Das Meldeverfahren wird abgeschlossen insbesondere mit der schriftlichen Mitteilung:
 
@@ -677,6 +678,8 @@ KB 25.04.2018
 | 05.07.2024 | 18.07.2024 | § 36 Abs. 4 | geändert | KB 13.07.2024 |
 | 05.07.2024 | 18.07.2024 | § 36 Abs. 5 | aufgehoben | KB 13.07.2024 |
 | 05.07.2024 | 18.07.2024 | § 36 Abs. 6 | aufgehoben | KB 13.07.2024 |
+| 22.11.2024 | 02.12.2024 | § 7 Abs. 1, lit. n) | geändert | KB: 27.11.2024 |
+| 22.11.2024 | 02.12.2024 | § 7 Abs. 1, lit. o) | eingefügt | KB: 27.11.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -689,6 +692,8 @@ KB 25.04.2018
 | § 7 Abs. 1, lit. k) | 16.12.2019 | 09.01.2020 | eingefügt | KB 04.01.2020 |
 | § 7 Abs. 1, lit. l) | 22.09.2020 | 05.10.2020 | geändert | KB 30.09.2020 |
 | § 7 Abs. 1, lit. m) | 22.09.2020 | 05.10.2020 | geändert | KB 30.09.2020 |
+| § 7 Abs. 1, lit. n) | 22.11.2024 | 02.12.2024 | geändert | KB: 27.11.2024 |
+| § 7 Abs. 1, lit. o) | 22.11.2024 | 02.12.2024 | eingefügt | KB: 27.11.2024 |
 | § 7 Abs. 4 | 16.12.2019 | 09.01.2020 | geändert | KB 04.01.2020 |
 | § 7 Abs. 5 | 04.01.2021 | 11.01.2021 | geändert | KB 06.01.2021 |
 | § 7 Abs. 6 | 16.12.2019 | 09.01.2020 | eingefügt | KB 04.01.2020 |
