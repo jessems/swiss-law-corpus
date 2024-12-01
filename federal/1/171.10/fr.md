@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Loi du 13 décembre 2002 sur l'Assemblée fédérale (Loi sur le Parlement, LParl)"
 short: "LParl"
 lang: "fr"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2003-510-20241001-fr-xml-6.xml"
+version: "2024-12-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20241202/fr/xml/fedlex-data-admin-ch-eli-cc-2003-510-20241202-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi*<br>*sur l’Assemblée fédérale
 
 (Loi sur le Parlement, LParl)
 
-du 13 décembre 2002 (État le 1<sup>er</sup> octobre 2024)
+du 13 décembre 2002 (État le 2 décembre 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -141,7 +141,17 @@ La Confédération verse aux députés des indemnités journalières et des cont
 
 Les députés sont tenus de participer aux séances du conseil et des commissions dont ils sont membres.
 
-###### Art. 10a[^11]
+###### Art. 10a[^11] Participation en ligne à des séances du conseil
+
+<sup>1</sup> Lorsque des évènements pourraient empêcher plusieurs députés de participer physiquement à des séances d’un conseil, ce dernier peut permettre aux députés concernés la participation en ligne, pour autant que le quorum visé à l’art. 159, al. 1, de la Constitution est atteint.
+
+<sup>2</sup> Un député ne peut participer en ligne à des débats de son conseil que si, en lien avec les évènements visés à l’al. 1, il ne peut y participer physiquement en raison de mesures prises par une autorité ou d’un cas de force majeure. Il en informe à temps le président du conseil.
+
+<sup>3</sup> Il dispose des mêmes droits que les députés présents physiquement, à l’exception de celui de participer aux élections et aux délibérations à huis clos selon l’art. 4, al. 2.
+
+<sup>4</sup> Les votes ne sont pas répétés si des députés n’ont pas pu, pour des raisons techniques, communiquer leur suffrage.
+
+<sup>5</sup> Le nom des députés participant en ligne aux séances est communiqué au conseil et au public.
 
 ###### Art. 10b[^12]
 
@@ -2084,7 +2094,7 @@ Les dispositions suivantes prévoient une compétence relative à la gestion d�
 [^8]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information des commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537; FF 2011 1727 1749).
 [^9]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information des commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537; FF 2011 1727 1749).
 [^10]: RS 171.21
-[^11]: Introduit par le ch. I de la LF du 10 déc. 2020 (COVID-19: participation aux votes du Conseil national; interruption ou report de la session) (RO 2020 5375; FF 2020 8963, 8975). Nouvelle teneur selon le ch. III 1 de la LF du 17 déc. 2021, en vigueur du 18 déc. 2021 au 31 déc. 2022 (RO 2021 878; FF 2021 2515) et prolongé jusqu’au 30 juin 2024 par l’annexe ch. 1 de la LF du 16 déc. 2022 (RO 2022 817; FF 2022 1549).
+[^11]: Introduit par le ch. I de la LF du 10 déc. 2020 (COVID-19: participation aux votes du Conseil national; interruption ou report de la session) (RO 2020 5375; FF 2020 8963, 8975). Nouvelle teneur selon le ch. I de la LF du 17 mars 2024(Amélioration du fonctionnement du Parlement, notamment en situation de crise), en vigueur depuis le 2 déc. 2024 (RO 2023 483; 2024 675; FF 2022 301, 433).
 [^12]: Introduit par le ch. I de la LF du 10 déc. 2020 (COVID-19: participation aux votes du Conseil national; interruption ou report de la session), en vigueur du 11 déc. 2020 au 1er oct. 2021 au plus tard (RO 2020 5375; FF 2020 8963, 8975).
 [^13]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3461; FF 2017 6425 6493).
 [^14]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3461; FF 2017 6425 6493).
