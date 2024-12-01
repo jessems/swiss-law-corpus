@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.115"
 title: "Ausführungsbestimmungen zur Bau- und Planungsverordnung"
 lang: "de"
-version: "2024-07-18"
-source: "https://www.lexfind.ch/tolv/241807/de"
+version: "2024-12-02"
+source: "https://www.lexfind.ch/tolv/247979/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4458"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Ausführungsbestimmungen zur Bau- und Planungsverordnung
 
 1)
 
-Vom 29. März 2018 (Stand 18. Juli 2024)
+Vom 29. März 2018 (Stand 2. Dezember 2024)
 Das Bau- und Gastgewerbeinspektorat des Kantons Basel-Stadt,
 gestützt auf § 67 der Bau- und Planungsverordnung (BPV) vom 19. Dezember 2000 2),
 beschliesst:
@@ -176,7 +176,8 @@ k) *
 l) *
 m) *
 
-n)
+n) *
+o) *
 
 730.115
 
@@ -199,7 +200,8 @@ kompakte Solaranlagen an Fassaden in den Zonen 4, 5, 5a und 6, von einer minimal
 Grösse von 100 m² und einer minimalen Leistung von 12 kW Peak, die sich gut in die
 Fassadengestaltung integrieren;
 aussen aufgestellte Wärmepumpen hinter der Baulinie, sofern sie gut in die Umgebung
-eingebettet sind und eine Abmessung von 2 m³ nicht überschreiten.
+eingebettet sind und eine Abmessung von 2 m³ nicht überschreiten;
+liegende Dachflächenfenster in allen Zonen, sofern sie im Rahmen einer nur meldepflichtigen Solar- oder PV-Anlage realisiert werden.
 
 Bei Vorhaben, die der Meldepflicht unterstehen, prüft das Bau- und Gastgewerbeinspektorat, ob die
 Voraussetzungen für ein Meldeverfahren vorliegen. Das Meldeverfahren wird abgeschlossen insbesondere mit der schriftlichen Mitteilung:
@@ -1561,6 +1563,26 @@ aufgehoben
 
 KB 13.07.2024
 
+22.11.2024
+
+02.12.2024
+
+§ 7 Abs. 1, lit. n)
+
+geändert
+
+KB: 27.11.2024
+
+22.11.2024
+
+02.12.2024
+
+§ 7 Abs. 1, lit. o)
+
+eingefügt
+
+KB: 27.11.2024
+
 18
 
 730.115
@@ -1647,6 +1669,26 @@ KB 30.09.2020
 geändert
 
 KB 30.09.2020
+
+§ 7 Abs. 1, lit. n)
+
+22.11.2024
+
+02.12.2024
+
+geändert
+
+KB: 27.11.2024
+
+§ 7 Abs. 1, lit. o)
+
+22.11.2024
+
+02.12.2024
+
+eingefügt
+
+KB: 27.11.2024
 
 § 7 Abs. 4
 
