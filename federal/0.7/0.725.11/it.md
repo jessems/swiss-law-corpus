@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834"
 title: "Accordo europeo del 15 novembre 1975 sulle grandi strade a traffico internazionale (AGR) (con All.)"
 short: "AGR"
 lang: "it"
-version: "2023-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20230705/it/xml/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20230705-it-xml-2.xml"
+version: "2024-12-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20241203/it/xml/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20241203-it-xml-24.xml"
 format: "akn"
 ---
 
@@ -16,17 +16,13 @@ RU **1988** 1834; FF **1987** III 141
 
 Traduzione
 
-Accordo europeo<br>sulle grandi strade a traffico internazionale<br>(AGR)
+Accordo europeo <br>sulle grandi strade a traffico internazionale
 
-Concluso a Ginevra il 15 novembre 1975
+(AGR)
 
-Approvato dall’Assemblea federale il 1° marzo 1988[^1]
+Concluso a Ginevra il 15 novembre 1975 <br>Approvato dall’Assemblea federale il 1° marzo 1988[^1] <br>Istrumento di ratificazione depositato dalla Svizzera il 5 agosto 1988 <br>Entrato in vigore per la Svizzera il 3 novembre 1988
 
-Istrumento di ratificazione depositato dalla Svizzera il 5 agosto 1988
-
-Entrato in vigore per la Svizzera il 3 novembre 1988
-
-(Stato 5 luglio 2023)
+(Stato 3 dicembre 2024)
 
 Le Parti contraenti,
 
@@ -193,24 +189,20 @@ Successivamente al 31 dicembre 1976, l’originale del presente Accordo sarà de
 
 Fatto a Ginevra, il quindici novembre millenovecentosettantacinque in un solo esemplare, in lingua francese, inglese e russa, i tre testi facenti ugualmente fede.
 
-(
-
-Seguono le firme
-
-)
+(Seguono le firme)
 
 Campo d’applicazione il 5 luglio 2023
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 2 agosto | 2006 A | 31 ottobre | 2006 |
 | Armenia | 9 giugno | 2006 A | 7 settembre | 2006 |
 | Azerbaigian | 16 agosto | 1996 A | 14 novembre | 1996 |
-| Belarus<sup>*</sup> | 17 dicembre | 1982 A | 17 marzo | 1983 |
+| Belarus* | 17 dicembre | 1982 A | 17 marzo | 1983 |
 | Belgio | 15 aprile | 1985 A | 14 luglio | 1985 |
 | Bosnia e Erzegovina | 1° settembre | 1993 S | 6 marzo | 1992 |
 | Bulgaria | 17 novembre | 1977 | 15 marzo | 1983 |
-| Ceca, Repubblica<sup>*</sup> | 2 giugno | 1993 S | 1° gennaio | 1993 |
+| Ceca, Repubblica* | 2 giugno | 1993 S | 1° gennaio | 1993 |
 | Croazia | 2 febbraio | 1994 S | 8 ottobre | 1991 |
 | Danimarca | 2 novembre | 1987 A | 31 gennaio | 1988 |
 | Finlandia | 19 novembre | 1991 A | 17 febbraio | 1992 |
@@ -220,29 +212,29 @@ Campo d’applicazione il 5 luglio 2023
 | Grecia | 11 ottobre | 1988 A | 9 gennaio | 1989 |
 | Italia | 2 luglio | 1981 A | 15 marzo | 1983 |
 | Kazakstan | 17 luglio | 1995 A | 15 ottobre | 1995 |
-| [tab]Lettonia | 12 giugno | 1997 A | 10 septembre | 1997 |
+| Lettonia | 12 giugno | 1997 A | 10 septembre | 1997 |
 | Lituania | 27 agosto | 1993 A | 25 novembre | 1993 |
 | Lussemburgo | 20 novembre | 1981 | 15 marzo | 1983 |
 | Macedonia del Nord | 20 dicembre | 1999 S | 17 novembre | 1991 |
 | Moldova | 25 maggio | 2006 A | 23 agosto | 2006 |
 | Montenegro | 23 ottobre | 2006 S | 3 giugno | 2006 |
 | Norvegia | 14 settembre | 1992 A | 13 dicembre | 1992 |
-| Paesi Bassi<sup>*</sup> | 12 dicembre | 1979 A | 15 marzo | 1983 |
+| Paesi Bassi* | 12 dicembre | 1979 A | 15 marzo | 1983 |
 | Polonia | 9 novembre | 1984 | 7 febbraio | 1985 |
 | Portogallo | 8 gennaio | 1991 A | 8 aprile | 1991 |
-| Romania<sup>*</sup> | 2 luglio | 1985 A | 30 settembre | 1985 |
+| Romania* | 2 luglio | 1985 A | 30 settembre | 1985 |
 | Russia | 14 dicembre | 1982 A | 15 marzo | 1983 |
 | Serbia | 12 marzo | 2001 S | 27 aprile | 1992 |
-| Slovacchia<sup>*</sup> | 28 maggio | 1993 S | 1° gennaio | 1993 |
+| Slovacchia* | 28 maggio | 1993 S | 1° gennaio | 1993 |
 | Slovenia | 6 luglio | 1992 S | 25 giugno | 1991 |
 | Svezia | 27 ottobre | 1992 A | 25 gennaio | 1993 |
 | Svizzera | 5 agosto | 1988 | 3 novembre | 1988 |
 | Turchia | 16 ottobre | 1992 A | 14 gennaio | 1993 |
 | Turkmenistan | 31 agosto | 2020 A | 29 novembre | 2020 |
-| Ucraina<sup>*</sup> | 29 dicembre | 1982 A | 29 marzo | 1983 |
-| Ungheria<sup>*</sup> | 1° settembre | 1978 A | 15 marzo | 1983 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni, non sono pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| Ucraina* | 29 dicembre | 1982 A | 29 marzo | 1983 |
+| Ungheria* | 1° settembre | 1978 A | 15 marzo | 1983 |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni, non sono pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 1988 1833
-[^2]: Gli all. non sono pubblicati nella RU (RU 1992 811, 1996 881, 2004 3983, 2008 3969, 2010 3591, 2014 3607 e 2018 543). I testi in lingua francese e inglese possono essere consultati sul sito Internet della Commissione economica per l’Europa delle Nazioni Unite: www.unece.org/trans/main/sc1/sc1rep.html oppure essere ottenuti presso l’Ufficio federale delle strade, 3003 Berna.
+[^2]: Gli all. e gli emendamenti concernenti gli all. non sono pubblicati nella RU (RU 1992 811; 1996 881; 2004 3983; 2008 3969; 2010 3591; 2014 3607; 2018 543; 2024 585). I testi in lingua francese e inglese degli all. e degli emendamenti concernenti gli all. possono essere consultati sul sito Internet della Commissione economica per l’Europa delle Nazioni Unite: https://unece.org/DAM/trans/doc/2017/sc1/ECE-TRANS-SC1-2016-03-Rev1f.pdf , https://unece.org/DAM/trans/doc/2016/sc1/ECE-TRANS-SC1-2016-03-Rev1e.pdf , https://unece.org/sites/default/files/2024-02/ECE-TRANS-SC.1-420f.pdf (emendamenti), https://unece.org/sites/default/files/2023-11/ECE-TRANS-SC.1-420e.pdf (emendamenti), oppure ottenuti presso l’Ufficio federale delle strade, 3003 Berna. Non sono disponibili traduzioni in lingua italiana e tedesca.
 [^3]: Nuovo testo giusta l’emendamento entrato in vigore il 15 gen. 2008 (RU 2008 3969).

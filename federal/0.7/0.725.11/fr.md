@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834"
 title: "Accord européen du 15 novembre 1975 sur les grandes routes de trafic international (AGR) (avec annexes)"
 short: "AGR"
 lang: "fr"
-version: "2023-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20230705/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20230705-fr-xml-2.xml"
+version: "2024-12-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20241203/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20241203-fr-xml-24.xml"
 format: "akn"
 ---
 
@@ -16,17 +16,13 @@ RO **1988** 1834; FF **1987** III 173
 
 Texte original
 
-Accord européen<br>sur les grandes routes de trafic international<br>(AGR)
+Accord européen <br>sur les grandes routes de trafic international
 
-Conclu à Genève le 15 novembre 1975
+(AGR)
 
-Approuvé par l’Assemblée fédérale le 1<sup>er</sup> mars 1988[^1]
+Conclu à Genève le 15 novembre 1975<br>Approuvé par l’Assemblée fédérale le 1<sup>er</sup> mars 1988[^1]<br>Instrument de ratification déposé par la Suisse le 5 août 1988<br>Entré en vigueur pour la Suisse le 3 novembre 1988
 
-Instrument de ratification déposé par la Suisse le 5 août 1988
-
-Entré en vigueur pour la Suisse le 3 novembre 1988
-
-(État le 5 juillet 2023)
+(État le 3 décembre 2024)
 
 Les Parties contractantes,
 
@@ -70,7 +66,9 @@ Les routes du réseau international «E» auquel se réfère l’article premier
 
 <sup>1.</sup> Le présent Accord sera ouvert jusqu’au 31 décembre 1976 à la signature des États qui sont soit membres de la Commission économique pour l’Europe des Nations Unies, soit admis à la Commission à titre consultatif conformément au paragraphe 8 du Mandat de cette Commission.
 
-<sup>2.</sup> Ces États pourront devenir parties au présent Accord par
+<sup>2.</sup>
+
+Ces États pourront devenir parties au présent Accord par:
 
 - a) signature sans réserve de ratification, acceptation ou approbation;
 - b) signature sous réserve de ratification, acceptation ou approbation, suivie de ratification, acceptation ou approbation, ou
@@ -195,7 +193,7 @@ Fait à Genève, le quinze novembre mil neuf cent soixante‑quinze en un seul e
 
 Champ d’application le 5 juillet 2023
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 2 août | 2006 A | 31 octobre | 2006 |
 | Allemagne | 3 août | 1978 | 15 mars | 1983 |
@@ -205,7 +203,7 @@ Champ d’application le 5 juillet 2023
 | Belgique | 15 avril | 1985 A | 14 juillet | 1985 |
 | Bosnie et Herzégovine | 1<sup>er</sup> septembre | 1993 S | 6 mars | 1992 |
 | Bulgarie | 17 novembre | 1977 | 15 mars | 1983 |
-| [tab]Croatie | 2 février | 1994 S | 8 octobre | 1991 |
+| Croatie | 2 février | 1994 S | 8 octobre | 1991 |
 | Danemark | 2 novembre | 1987 A | 31 janvier | 1988 |
 | Finlande | 19 novembre | 1991 A | 17 février | 1992 |
 | France | 15 décembre | 1982 A | 15 mars | 1983 |
@@ -214,10 +212,10 @@ Champ d’application le 5 juillet 2023
 | Hongrie* | 1<sup>er</sup> septembre | 1978 A | 15 mars | 1983 |
 | Italie | 2 juillet | 1981 A | 15 mars | 1983 |
 | Kazakhstan | 17 juillet | 1995 A | 15 octobre | 1995 |
-| [tab]Lettonie | 12 juin | 1997 A | 10 septembre | 1997 |
+| Lettonie | 12 juin | 1997 A | 10 septembre | 1997 |
 | Lituanie | 27 août | 1993 A | 25 novembre | 1993 |
 | Luxembourg | 20 novembre | 1981 | 15 mars | 1983 |
-| [tab]Macédoine du Nord | 20 décembre | 1999 S | 17 novembre | 1991 |
+| Macédoine du Nord | 20 décembre | 1999 S | 17 novembre | 1991 |
 | Moldova | 25 mai | 2006 A | 23 août | 2006 |
 | Monténégro | 23 octobre | 2006 S | 3 juin | 2006 |
 | Norvège | 14 septembre | 1992 A | 13 décembre | 1992 |
@@ -235,9 +233,9 @@ Champ d’application le 5 juillet 2023
 | Turkménistan | 31 août | 2020 A | 29 novembre | 2020 |
 | Turquie | 16 octobre | 1992 A | 14 janvier | 1993 |
 | Ukraine* | 29 décembre | 1982 A | 29 mars | 1983 |
-| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 1988 1833
-[^2]: Les annexes ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de la Commission économique pour l’Europe des Nations Unies: www.unece.org/trans/main/sc1/sc1rep.html, ou obtenus à l’Office fédéral des routes, 3003 Berne (RO 1992 811, 1996 881, 2004 3983, 2008 3969, 2010 3591, 2014 3607, 2018 543).
+[^2]: Les annexes ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés sur le site Internet de la Commission économique pour l’Europe des Nations Unies: https://unece.org/DAM/trans/doc/2017/sc1/ECE-TRANS-SC1-2016-03-Rev1f.pdf , https://unece.org/DAM/trans/doc/2016/sc1/ECE-TRANS-SC1-2016-03-Rev1e.pdf , https://unece.org/sites/default/files/2024-02/ECE-TRANS-SC.1-420f.pdf (amendements), https://unece.org/sites/default/files/2023-11/ECE-TRANS-SC.1-420e.pdf (amendements), ou obtenus auprès de l’Office fédéral des routes, 3003 Berne (RO 1992 811; 1996 881; 2004 3983; 2008 3969; 2010 3591; 2014 3607; 2018 543; 2024 585).
 [^3]: Nouvelle teneur selon l’Am. entré en vigueur le 15 janv. 2008 (RO 2008 3969).
 [^4]: RS 0.120
