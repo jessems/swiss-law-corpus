@@ -4,8 +4,8 @@ sr: "0.814.011.268"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/124"
 title: "Accordo del 23 novembre 2017 tra la Confederazione Svizzera e l'Unione europea sul collegamento dei rispettivi sistemi di scambio di quote di emissioni di gas a effetto serra (con allegati)"
 lang: "it"
-version: "2024-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/124/20240404/it/xml/fedlex-data-admin-ch-eli-cc-2018-124-20240404-it-xml-2.xml"
+version: "2024-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/124/20241204/it/xml/fedlex-data-admin-ch-eli-cc-2018-124-20241204-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo <br>tra la Confederazione Svizzera e l’Unione europea sul collegamento
 
 Concluso a Berna il 23 novembre 2017<br>Applicazione provvisoria degli articoli 11–13 dal 23 novembre 2017<br>Approvato dall’Assemblea federale il 22 marzo 2019[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 6 dicembre 2019<br>In vigore dal 1° gennaio 2020[^2] [^3]
 
-(Stato 4 aprile 2024)
+(Stato 4 dicembre 2024)
 
 La Confederazione Svizzera,<br>(in seguito denominata «Svizzera»), da una parte,<br>e<br>l’Unione europea,<br>(in seguito denominata «Unione»), dall’altra,
 
@@ -401,41 +401,32 @@ Allegato II
 
 # Norme tecniche di collegamento
 
-Per rendere operativo il collegamento tra il SSQE dell’UE e il SSQE della Svizzera, una soluzione provvisoria sarà predisposta entro il maggio 2020 o il prima possibile dopo tale data. Le parti cooperano per sostituire al più presto la soluzione provvisoria con un registro permanente.
+Nel 2020 è stata attuata una soluzione provvisoria per rendere operativo il collegamento tra il SSQE dell’UE e il SSQE della Svizzera. A partire dal 2023, il collegamento tra i due sistemi di scambio di quote di emissione si trasformerà gradualmente in un collegamento permanente dei registri, la cui attuazione è prevista entro il 2024, che consentirà ai mercati collegati, in termini di vantaggi derivanti dalla liquidità del mercato e dall’esecuzione di operazioni tra i due sistemi collegati, di funzionare in modo equivalente a un mercato composto da due sistemi che si presenta ai partecipanti come un unico mercato, subordinatamente alle sole disposizioni regolamentari individuali delle Parti contraenti.
 
 Le norme tecniche di collegamento (NTC) precisano:
 
 - – l’architettura del collegamento di comunicazione;
+- – le comunicazioni tra l’SSTL e l’EUTL;
 - – la sicurezza del trasferimento dei dati;
 - – l’elenco delle funzioni (operazioni, spunta contabile ecc.);
-- – la definizione dei servizi web;
+- – la definizione del livello di trasporto (*transport layer*);
 - – le disposizioni relative alla registrazione dei dati;
 - – le modalità operative (servizio di chiamata, assistenza);
 - – il piano di attivazione della comunicazione e la procedura di prova;
 - – la procedura di prova della sicurezza.
 
-Le NTC specificano che gli amministratori devono adottare tutte le misure ragionevoli per assicurare che lo SSTL, l’EUTL e il collegamento siano operativi 24 ore al giorno e 7 giorni su 7 e che le interruzioni dell’attività dello SSTL, dell’EUTL e del collegamento devono essere ridotte al minimo.
+Le NTC specificano che gli amministratori devono adottare tutte le misure ragionevoli per assicurare che l’SSTL, l’EUTL e il collegamento siano operativi 24 ore al giorno e 7 giorni su 7 e che le interruzioni dell’attività dell’SSTL, dell’EUTL e del collegamento devono essere ridotte al minimo.
 
-Le NTC precisano che le comunicazioni tra l’SSTL e l’EUTL costituiscono scambi sicuri di messaggi di servizi web basati sulle tecnologie seguenti∗ o su tecnologie equivalenti:
+Le NTC stabiliscono per il registro della Svizzera, l’SSTL, il registro dell’Unione e l’EUTL prescrizioni supplementari di sicurezza che sono documentate in un «piano di gestione della sicurezza». In particolare, precisano che:
 
-- – servizi web tramite SOAP (Simple Object Access Protocol);
-- – rete privata virtuale (Virtual Private Network) basata su hardware;
-- – linguaggio di marcatura estensibile XML (Extensible Markup Language);
-- – firma digitale; e
-- – protocolli temporali di rete (Network Time Protocols).
+- – se si sospetta che la sicurezza del registro della Svizzera, dell’SSTL, del registro dell’Unione o dell’EUTL sia stata compromessa, entrambe le Parti contraenti si informano reciprocamente e immediatamente e sospendono il collegamento tra l’SSTL e l’EUTL;
+- – in caso di violazione della sicurezza, le Parti contraenti si impegnano a condividere immediatamente tra loro le informazioni. Nella misura in cui sono disponibili dettagli tecnici, entro 24 ore dall’individuazione di un incidente identificato come violazione della sicurezza l’amministratore del registro della Svizzera e l’amministratore centrale dell’Unione si scambiano una relazione che illustra l’evento (data, causa, impatto, misure correttive).
 
-* Tali tecnologie sono attualmente utilizzate per stabilire un collegamento tra il registro dell’Unione e il catalogo internazionale delle operazioni, nonché tra il registro della Svizzera e il catalogo internazionale delle operazioni.
-
-Le NTC stabiliscono per il registro della Svizzera, lo SSTL, il registro dell’Unione e l’EUTL prescrizioni supplementari di sicurezza che sono documentate in un «piano di gestione della sicurezza». In particolare, precisano che:
-
-- – se si sospetta che la sicurezza del registro svizzero, dello SSTL, del registro dell’Unione o dell’EUTL sia stata compromessa, entrambe le parti si informano reciprocamente e immediatamente e sospendono il collegamento tra lo SSTL e l’EUTL;
-- – in caso di violazione della sicurezza, le parti si impegnano a condividere immediatamente tra loro le informazioni. Nella misura in cui sono disponibili dettagli tecnici, nelle 24 ore dopo la violazione della sicurezza l’amministratore del registro della Svizzera e l’amministratore centrale dell’Unione si scambiano una relazione che illustra l’evento (data, causa, impatto, misure correttive).
-
-La procedura di prova della sicurezza di cui alle NTC è completata prima dell’istituzione del collegamento di comunicazione tra lo SSTL e l’EUTL e ogniqualvolta si rende necessaria una nuova versione dello SSTL o dell’EUTL.
+La procedura di prova della sicurezza di cui alle NTC è completata prima dell’istituzione del collegamento di comunicazione tra l’SSTL e l’EUTL e ogniqualvolta si rende necessaria una nuova versione dell’SSTL o dell’EUTL.
 
 Le NTC prevedono due ambienti di prova oltre all’ambiente di produzione: un ambiente di prova dello sviluppatore e un ambiente di collaudo.
 
-Le parti dimostrano, tramite l’amministratore del registro della Svizzera e l’amministratore centrale dell’Unione, che è stata effettuata una valutazione indipendente della sicurezza dei loro sistemi nei dodici mesi precedenti, in conformità delle prescrizioni di sicurezza di cui alle NTC. Le prove di sicurezza, in particolare i test di penetrazione, sono effettuate su tutte le nuove versioni rilevanti del software in conformità delle prescrizioni di sicurezza di cui alle NTC. I test di penetrazione non sono eseguiti dallo sviluppatore del software né da un suo subappaltatore.
+Le Parti contraenti dimostrano, tramite l’amministratore del registro della Svizzera e l’amministratore centrale dell’Unione, che è stata effettuata una valutazione indipendente della sicurezza dei loro sistemi nei 12 mesi precedenti, in conformità delle prescrizioni di sicurezza di cui alle NTC. Le prove di sicurezza, in particolare i test di penetrazione, sono effettuate su tutte le nuove versioni rilevanti del software in conformità delle prescrizioni di sicurezza di cui alle NTC. I test di penetrazione non sono eseguiti dallo sviluppatore del software né da un suo subappaltatore.
 
 Allegato III
 
@@ -557,8 +548,8 @@ Sulla base delle valutazioni della riservatezza e dell’integrità ai sensi del
 [^5]: RS 0.814.011
 [^6]: RS 0.748.131.934.92
 [^7]: RS 0.814.012
-[^8]: Le procedure operative comuni (POC) possono essere consultate al sito: www.fedlex.admin.ch > Registro degli accordi settoriali UE > Decisioni dei Comitati misti > 23. Scambio di quote di emissione
-[^9]: Le norme tecniche di collegamento (LTS) possono essere consultate al sito: www.fedlex.admin.ch > Registro degli accordi settoriali UE > Decisioni dei Comitati misti > 23. Scambio di quote di emissione
+[^8]: Le procedure operative comuni (POC) possono essere consultate nella RS 0.814.011.268.1
+[^9]: Le norme tecniche di collegamento (LTS) possono essere consultate nella RS 0.814.011.268.1
 [^10]: RS 0.814.011
 [^11]: RS 641.711
 [^12]: RS 641.71
