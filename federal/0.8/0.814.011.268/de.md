@@ -4,8 +4,8 @@ sr: "0.814.011.268"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/124"
 title: "Abkommen vom 23. November 2017 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Union zur Verknüpfung ihrer jeweiligen Systeme für den Handel mit Treibhausgasemissionen (mit Anhängen)"
 lang: "de"
-version: "2024-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/124/20240404/de/xml/fedlex-data-admin-ch-eli-cc-2018-124-20240404-de-xml-2.xml"
+version: "2024-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/124/20241204/de/xml/fedlex-data-admin-ch-eli-cc-2018-124-20241204-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Abkommen<br>zwischen der Schweizerischen Eidgenossenschaft und <br>der Europäis
 
 Abgeschlossen in Bern am 23. November 2017 <br>Provisorische Anwendung der Artikel 11–13 ab 23. November 2017 <br>Von der Bundesversammlung genehmigt am 22. März 2019[^1] <br>Ratifikationsurkunde hinterlegt am 6. Dezember 2019 <br>In Kraft getreten am 1. Januar 2020[^2] [^3]
 
-(Stand am 4. April 2024)
+(Stand am 4. Dezember 2024)
 
 Die Schweizerische Eidgenossenschaft, <br>(im Folgenden «Schweiz»), einerseits, <br>und<br>die Europäische Union, <br>(im Folgenden «Union»), andererseits,
 
@@ -401,14 +401,15 @@ Anhang II
 
 # Technische Verknüpfungsstandards
 
-Für die Operationalisierung der Verknüpfung zwischen dem EU‑EHS und dem EHS der Schweiz muss bis Mai 2020 oder so bald wie möglich danach eine vorläufige Lösung eingeführt werden. Die Vertragsparteien arbeiten zusammen, um so bald wie möglich die vorläufige Lösung durch eine dauerhafte Registerverbindung zu ersetzen.
+Für die Operationalisierung der Verknüpfung zwischen dem EU-EHS und dem EHS der Schweiz wurde 2020 eine vorläufige Lösung umgesetzt. Ab 2023 wird sich die Registerverknüpfung zwischen den beiden Emissionshandelssystemen schrittweise zu einer dauerhaften Verknüpfung entwickeln, die voraussichtlich spätestens 2024 umgesetzt wird und die das Funktionieren der verknüpften Märkte in Bezug auf die Vorteile der Marktliquidität und die Ausführung von Transaktionen zwischen den beiden verknüpften Systemen in einer Weise ermöglichen wird, die einem einzigen, aus zwei Systemen bestehenden Markt entspricht, sodass die Marktteilnehmer so handeln können, als befänden sie sich auf einem einzigen Markt, der nur den individuellen Regulierungsvorschriften der Vertragsparteien unterliegt.
 
 In den technischen Verknüpfungsstandards (Linking Technical Standards, im Folgenden «LTS») ist Folgendes festgelegt:
 
 - – Architektur der Kommunikationsverbindung;
+- – Kommunikationsverbindung zwischen dem SSTL und dem EUTL;
 - – Sicherheit der Datenübermittlung;
 - – Liste der Funktionen (Transaktionen, Kontenabstimmung usw.);
-- – Festlegung der Webdienste;
+- – Festlegung der Transportschicht;
 - – Anforderungen an die Datenprotokollierung;
 - – Betriebsregelungen (Helpdesk, Unterstützung);
 - – Strategie für die Kommunikationsaktivierung und Prüfverfahren;
@@ -416,22 +417,12 @@ In den technischen Verknüpfungsstandards (Linking Technical Standards, im Folge
 
 In den LTS ist festzulegen, dass die Verwalter alle angemessenen Massnahmen ergreifen sollen, um zu gewährleisten, dass das SSTL und das EUTL sowie die Verknüpfung täglich rund um die Uhr funktionsbereit sind, und dass Unterbrechungen der Funktionsfähigkeit des SSTL, des EUTL und der Verknüpfung auf ein Minimum zu reduzieren sind.
 
-In den LTS ist festzulegen, dass die Kommunikation zwischen dem SSTL und dem EUTL in Form eines gesicherten Austauschs von Webdienstmeldungen auf der Grundlage der folgenden* oder gleichwertiger Technologien erfolgt:
-
-- – Webdienste mit Simple Object Access Protocol (SOAP);
-- – hardwarebasiertes virtuelles privates Netzwerk (VPN);
-- – erweiterbare Auszeichnungssprache (XML);
-- – digitale Signatur; und
-- – Netzzeitprotokolle (Network Time Protocols).
-
-* Diese Technologien werden derzeit für die Einrichtung einer Verbindung zwischen dem Unionsregister und dem internationalen Transaktionsprotokoll bzw. zwischen dem Schweizer Register und dem internationalen Transaktionsprotokoll genutzt.
-
 In den LTS sind zusätzliche Sicherheitsvorschriften für das Schweizer Register, das SSTL, das Unionsregister und das EUTL enthalten, die in einem «Sicherheitsmanagementplan» dokumentiert werden. Insbesondere ist in den LTS Folgendes festzulegen:
 
 - – Falls der Verdacht besteht, dass die Sicherheit des Schweizer Registers, des SSTL, des Unionsregisters oder des EUTL beeinträchtigt wurde, informieren die beiden Vertragsparteien einander unverzüglich darüber und unterbrechen die Verknüpfung zwischen dem SSTL und dem EUTL.
-- – Die Vertragsparteien verpflichten sich, im Falle einer Sicherheitsverletzung Informationen unverzüglich auszutauschen. Soweit die technischen Einzelheiten verfügbar sind, tauschen der Registerverwalter der Schweiz und der Zentralverwalter der Union innerhalb von 24 Stunden nach der Sicherheitsverletzung einen Bericht aus, in dem der Vorfall beschrieben ist (Datum, Ursache Auswirkungen, Abhilfemassnahmen).
+- – Die Vertragsparteien verpflichten sich, im Falle einer Sicherheitsverletzung Informationen unverzüglich auszutauschen. Soweit die technischen Einzelheiten verfügbar sind, tauschen der Registerverwalter der Schweiz und der Zentralverwalter der Union innerhalb von 24 Stunden, nachdem festgestellt wurde, dass es sich bei einem Sicherheitsvorfall um eine Sicherheitsverletzung handelt, einen Bericht aus, in dem der Vorfall beschrieben ist (Datum, Ursache, Auswirkungen, Abhilfemassnahmen).
 
-Das in den LTS festgelegten Sicherheitsprüfverfahren muss abgeschlossen sein, bevor die Kommunikationsverbindung zwischen dem SSTL und dem EUTL aufgebaut wird, und immer, wenn eine neue Version des SSTL oder des EUTL erforderlich ist.
+Das in den LTS festgelegte Sicherheitsprüfverfahren muss abgeschlossen sein, bevor die Kommunikationsverbindung zwischen dem SSTL und dem EUTL aufgebaut wird, und immer, wenn eine neue Version des SSTL oder des EUTL erforderlich ist.
 
 In den LTS sind neben der Produktionsumgebung zwei Testumgebungen vorgesehen: eine Testumgebung für Entwickler und eine Abnahmeumgebung.
 
@@ -557,8 +548,8 @@ Auf der Grundlage der Einstufungen der Vertraulichkeit und Integrität nach Absc
 [^5]: SR 0.814.011
 [^6]: SR 0.748.131.934.92
 [^7]: SR 0.814.012
-[^8]: Die Gemeinsamen Verfahrensvorschriften (COP) können in den Beschlüssen des Gemischten Ausschusses eingesehen werden: www.fedlex.admin.ch > Rechtsammlung zu den sektoriellen Abkommen mit der EU > Beschlüsse der gemischten Ausschüsse > 23. Emissionshandel
-[^9]: Die Technische Verknüpfungsstandards (LTS) können in den Beschlüssen des Gemischten Ausschusses eingesehen werden: www.fedlex.admin.ch > Rechtsammlung zu den sektoriellen Abkommen mit der EU > Beschlüsse der gemischten Ausschüsse > 23. Emissionshandel
+[^8]: Die Gemeinsamen Verfahrensvorschriften (COP) können in SR 0.814.011.268.1 eingesehen werden.
+[^9]: Die Technische Verknüpfungsstandards (LTS) können in SR 0.814.011.268.1 eingesehen werden.
 [^10]: SR 0.814.011
 [^11]: SR 641.711
 [^12]: SR 641.71

@@ -4,8 +4,8 @@ sr: "0.814.011.268"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/124"
 title: "Accord du 23 novembre 2017 entre la Confédération suisse et l'Union européenne sur le couplage de leurs systèmes d'échange de quotas d'émission de gaz à effet de serre (avec annexes)"
 lang: "fr"
-version: "2024-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/124/20240404/fr/xml/fedlex-data-admin-ch-eli-cc-2018-124-20240404-fr-xml-2.xml"
+version: "2024-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/124/20241204/fr/xml/fedlex-data-admin-ch-eli-cc-2018-124-20241204-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord<br>entre la Confédération suisse et l’Union européenne<br>sur le cou
 
 Conclu à Berne le 23 novembre 2017<br>Application provisoire des art. 11 à 13 dès le 23 novembre 2017<br>Approuvé par l’Assemblée fédérale le 22 mars 2019[^1]<br>Instrument de ratification suisse déposé le 6 décembre 2019<br>Entré en vigueur le 1<sup>er</sup> janvier 2020[^2] [^3]
 
-(État le 4 avril 2024)
+(État le 4 décembre 2024)
 
 La Confédération suisse,<br>(ci-après dénommée la «Suisse»), d’une part,<br>et<br>l’Union européenne,<br>(ci-après dénommée «l’Union»), d’autre part,
 
@@ -401,14 +401,15 @@ Annexe II
 
 # Normes techniques de couplage
 
-Afin de rendre effectif le couplage entre le SEQE-UE et le SEQE suisse, une solution provisoire sera mise en place d’ici à mai 2020 ou dès que possible après cette date. Les parties coopèrent pour remplacer dès que possible cette solution provisoire par un registre permanent.
+Afin de rendre opérationnel le couplage entre le SEQE de l’UE et le SEQE de la Suisse, une solution provisoire a été mise en place en 2020. À partir de 2023, le couplage des registres entre les deux systèmes d’échange de quotas d’émission prendra progressivement la forme d’un couplage permanent des registres dont la mise en œuvre est prévue pour 2024 au plus tard, et qui permettra aux marchés couplés, en ce qui concerne les bénéfices tirés de la liquidité de marché et l’exécution des transactions entre les deux systèmes couplés, de fonctionner d’une manière équivalente à un seul marché composé de deux systèmes et donnera aux acteurs du marché la possibilité d’agir comme s’il s’agissait d’un seul marché, soumis uniquement aux dispositions réglementaires individuelles des parties.
 
 Les normes techniques de couplage précisent:
 
 - – l’architecture du lien de communication;
+- – les communications entre le SSTL et l’EUTL;
 - – la sécurité du transfert des données;
 - – la liste des fonctions (transactions, rapprochement, etc.);
-- – la définition des services internet;
+- – la définition de la couche de transport;
 - – les normes d’archivage des données;
 - – les modalités opérationnelles (service d’appel, assistance);
 - – le plan d’activation de communication et la procédure d’essai;
@@ -416,26 +417,16 @@ Les normes techniques de couplage précisent:
 
 Les normes techniques de couplage prévoient que les administrateurs doivent prendre des mesures raisonnables pour s’assurer que le SSTL, l’EUTL et le lien sont opérationnels 24 heures sur 24 et 7 jours sur 7 et que les interruptions du fonctionnement du SSTL, de l’EUTL et du lien sont limitées le plus possible.
 
-Les normes techniques de couplage prévoient que les communications entre le SSTL et l’EUTL consistent en des échanges sécurisés de messages par services internet reposant sur les technologies suivantes* ou sur des technologies équivalentes:
-
-- – services internet utilisant SOAP (Simple Object Access Protocol),
-- – réseau privé virtuel (VPN) basé sur matériel,
-- – XML (Extensible Markup Language),
-- – signature numérique, et
-- – protocoles de synchronisation réseau.
-
-* Ces technologies sont actuellement utilisées pour établir une connexion entre le registre de l’Union et le relevé international des transactions ainsi qu’entre le registre suisse et le relevé international des transactions.
-
 Les normes techniques de couplage énoncent des exigences supplémentaires en matière de sécurité pour le registre suisse, le SSTL, le registre de l’Union et l’EUTL et sont documentées dans un «plan de gestion de la sécurité». Les normes techniques de couplage prévoient notamment ce qui suit:
 
-- – en cas de suspicion d’atteinte à la sécurité du registre suisse, du SSTL, du registre de l’Union ou de l’EUTL, les deux parties s’informent immédiatement et suspendent immédiatement le lien entre le SSTL et l’EUTL;
+- – en cas de suspicion d’atteinte à la sécurité du registre suisse, du SSTL, du registre de l’Union ou de l’EUTL, les deux parties s’informent immédiatement et suspendent immédiatement le lien entre le SSTL et l’EUTL.
 - – en cas de faille de sécurité, les parties s’engagent à s’échanger immédiatement les informations concernées. Dans la mesure où les détails techniques sont disponibles, un rapport décrivant l’incident (date, cause, conséquences, mesures correctives) est partagé entre l’administrateur du registre suisse et l’administrateur central de l’Union dans les 24 heures suivant la faille de sécurité.
 
 La procédure d’essai de sécurité prévue dans les normes techniques de couplage est exécutée avant que le lien de communication entre le SSTL et l’EUTL ne soit établi et lorsqu’une nouvelle version ou édition du SSTL ou de l’EUTL est nécessaire.
 
 Les normes techniques de couplage prévoient deux environnements d’essai en plus de l’environnement de production: un environnement d’essai développeur et un environnement d’acceptation.
 
-Par l’intermédiaire de l’administrateur du registre suisse et de l’administrateur central de l’Union, les parties fournissent la preuve qu’une évaluation indépendante de la sécurité de leurs systèmes a été effectuée au cours des douze mois précédents, conformément aux exigences de sécurité établies dans les normes techniques de couplage. Des essais de sécurité, et plus précisément des essais d’intrusion, sont effectués sur toutes les nouvelles versions majeures du logiciel, conformément aux exigences de sécurité énoncées dans les normes techniques de couplage. L’essai d’intrusion n’est pas effectué par le développeur du logiciel ni par un sous-traitant du développeur du logiciel.
+Par l’intermédiaire de l’administrateur du registre suisse et de l’administrateur central de l’Union, les parties fournissent la preuve qu’une évaluation indépendante de la sécurité de leurs systèmes a été effectuée au cours des 12 derniers mois, conformément aux exigences de sécurité établies dans les normes techniques de couplage. Des essais de sécurité, et plus précisément des essais d’intrusion, sont effectués sur toutes les nouvelles versions majeures du logiciel, conformément aux exigences de sécurité énoncées dans les normes techniques de couplage. L’essai d’intrusion n’est pas effectué par le développeur du logiciel ni par un sous-traitant du développeur du logiciel.
 
 Annexe III
 
@@ -557,8 +548,8 @@ En se fondant sur les niveaux de confidentialité et d’intégrité en vertu de
 [^5]: RS 0.814.011
 [^6]: RS 0.748.131.934.92
 [^7]: RS 0.814.012
-[^8]: Les procédures opérationnelles communes peuvent être consultées dans les décisions du Comité mixte: www.fedlex.admin.ch > Registre des accords sectoriels UE > Décisions des Comités mixtes > 23. Échange de quotas d’émission
-[^9]: Les normes techniques de couplage peuvent être consultées dans les décisions du Comité mixte: www.fedlex.admin.ch > Registre des accords sectoriels UE > Décisions des Comités mixtes > 23. Échange de quotas d’émission
+[^8]: Les procédures opérationnelles communes (POC) peuvent être consultées au RS 0.814.011.268.1.
+[^9]: Les normes techniques de couplage (NTC) peuvent être consultées consultées au RS 0.814.011.268.1.
 [^10]: RS 0.814.011
 [^11]: RS 641.711
 [^12]: RS 641.71
