@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 20.01"
 title: "Règlement concernant la retraite des membres du Conseil d'Etat, de la chancelière ou du chancelier d'Etat et des magistrates et magistrats de la Cour des comptes"
 lang: "fr"
-version: "2023-06-01"
-source: "https://www.lexfind.ch/tolv/230549/fr"
+version: "2024-12-04"
+source: "https://www.lexfind.ch/tolv/248009/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31580"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 1 20.01: Règlement concernant la retraite des membres du Conseil d'Etat,
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er juin 2023
+Dernières modifications au 4 décembre 2024
 
 Règlement concernant la retraite
 des membres du Conseil d'Etat,
@@ -121,6 +121,9 @@ ou le chancelier d’Etat assurés en vertu du présent article.
 5 La caisse de prévoyance peut effectuer un placement à terme auprès de l’Etat de Genève. La caisse de
 prévoyance adopte un règlement fixant les termes et conditions du placement à terme auprès de l’Etat de
 Genève.
+Modification du 27 novembre 2024
+6 En dérogation à l'alinéa 1, la durée maximale de l'assurance temporaire par la caisse de prévoyance est
+prolongée jusqu'au 31 décembre 2025.(6)
 
 RSG
 
@@ -130,9 +133,6 @@ B 1 20.01 R concernant la retraite des
 membres du Conseil d'Etat, de
 la chancelière ou du chancelier
 d'Etat et des magistrates et
-magistrats de la Cour des
-comptes
-Modifications :
 
 Date
 d'adoption
@@ -147,6 +147,9 @@ vigueur
 Source SILGENEVE PUBLIC, 2
 
 rsGE B 1 20.01: Règlement concernant la retraite des membres du Conseil d'Etat, de la chancelière ...
+magistrats de la Cour des
+comptes
+Modifications :
 1. n. : 4A
 2. a. : 7 (d. : 8 >> 7)
 3. n.t. : 2, 5, 6
@@ -155,6 +158,7 @@ rsGE B 1 20.01: Règlement concernant la retraite des membres du Conseil d'Etat,
 n.t. : intitulé du règlement, 1, 2 (note),
 2/1, 3 (note), 4;
 a. : 3/1
+6. n. : 8/6
 
 22.07.2009
 26.07.2017
@@ -167,5 +171,9 @@ a. : 3/1
 31.01.2018
 23.10.2019
 01.06.2023
+
+27.11.2024
+
+04.12.2024
 
 Source SILGENEVE PUBLIC, 3
