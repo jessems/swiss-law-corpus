@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "497.300"
 title: "Denkmalverzeichnis"
 lang: "de"
-version: "2024-11-21"
-source: "https://www.lexfind.ch/tolv/247639/de"
+version: "2024-12-05"
+source: "https://www.lexfind.ch/tolv/248115/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3216"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Denkmalverzeichnis
 497.300
 
 Denkmalverzeichnis
-Vom 23. Juni 1981 (Stand 21. November 2024)
+Vom 23. Juni 1981 (Stand 5. Dezember 2024)
 Der Regierungsrat des Kantons Basel-Stadt,
 Der Regierungsrat veröffentlicht, gestützt auf die §§ 14 und 15 des Denkmalschutzgesetzes vom
 20. März 1980 1), erlässt folgendes Denkmalverzeichnis: 2)
@@ -137,6 +137,16 @@ Inhalt geändert
 
 KB 16.11.2024
 
+26.11.2024
+
+05.12.2024
+
+Anhang 02
+
+Inhalt geändert
+
+30.11.2024
+
 2
 
 497.300
@@ -233,6 +243,16 @@ Anhang 02
 Inhalt geändert
 
 17.08.2024
+
+Anhang 02
+
+26.11.2024
+
+05.12.2024
+
+Inhalt geändert
+
+30.11.2024
 
 Anhang 03
 
@@ -1906,14 +1926,14 @@ Erlensträsschen 9 13)
 Grendelgasse 77 14)
 Hackbergstrasse 29 15)
 Hellring 3 - 9 (vormals: Bettingerstrasse 127, 129)
-Inzlingerstrasse 301 16)
-Kirchplatz 5, 7 / Kirchstrasse 20 17)
+Höhenstrasse 15 16)
+Inzlingerstrasse 301 17)
+Kirchplatz 5, 7 / Kirchstrasse 20 18)
 Kirchstrasse 1
 Kirchstrasse 8
 Kirchstrasse 13
-Kirchstrasse 20 / Kirchplatz 5, 7 18)
-Martinsrain 10 19)
-Mohrhaldenstrasse 133 20)
+Kirchstrasse 20 / Kirchplatz 5, 7 19)
+Martinsrain 10 20)
 
 Cagliostro-Pavillon des Glöcklihofs
 Bäumlihof oder Klein-Riehen
@@ -1929,6 +1949,7 @@ Wenkenhof
 Meierhof
 Mattenhof
 Kleiner Wenkenhof
+
 (mit 2 Linden)
 Meierhof
 Klösterli
@@ -1941,53 +1962,66 @@ Doppeladressen sind unter beiden Strassennamen aufgeführt.
 Kirchen: Bezüglich der Subventionierung der Kirchengebäude als geschichtliche Kunstdenkmäler gemäss Kirchengesetz siehe Kirchenverordnung
 vom 13.12.1994 (SG 190.110).
 3) RRB vom 5.3.1996 (wirksam seit 10.3.1996).
-4) Infolge Umnummerierung gilt heute anstelle der Adresse Äussere Baselstrasse 1 die Adresse Äussere Baselstrasse 13.
-5) Hauptgebäude aufgenommen durch RRB vom 11.10.1983 (wirksam seit 19.10.1983).
-6) Schutzumfang gemäss Vertrag vom 13.9.2021 (einsehbar bei der Kantonalen Denkmalpflege).
+4)
+Infolge Umnummerierung gilt heute anstelle der Adresse Äussere Baselstrasse 1 die Adresse Äussere Baselstrasse 13.
+5)
+Hauptgebäude aufgenommen durch RRB vom 11.10.1983 (wirksam seit 19.10.1983).
+6)
+Schutzumfang gemäss Vertrag vom 13.9.2021 (einsehbar bei der Kantonalen Denkmalpflege).
 7)
 RRB vom 30.11.2021 (rechtskräftig seit 14.12.2021).
-8) RRB vom 24.9.2024 (KB 28.9.2024, P241383). Schutzumfang gemäss Vertrag vom 22.5.2024 (einsehbar bei der Kantonalen Denkmalpflege).
+8)
+RRB vom 24.9.2024 (KB 28.9.2024, P241383). Schutzumfang gemäss Vertrag vom 22.5.2024 (einsehbar bei der Kantonalen Denkmalpflege).
 9) RRB vom 22.2.2011 (wirksam seit 27.2.2011).
-10) RRB vom 3.12.1991 (wirksam seit 19.12.1991).
-11 RRB vom 12.1.2021 (KB 16.1.2021). Schutzumfang gemäss Vertrag vom 22.1.2020 (einsehbar bei der Kantonalen Denkmalpflege).
-12) RRB vom 12.6.2007 (wirksam seit 21.6.2007).
+10)
+RRB vom 3.12.1991 (wirksam seit 19.12.1991).
+11
+RRB vom 12.1.2021 (KB 16.1.2021). Schutzumfang gemäss Vertrag vom 22.1.2020 (einsehbar bei der Kantonalen Denkmalpflege).
+12)
+RRB vom 12.6.2007 (wirksam seit 21.6.2007).
 13)
 Infolge Umnummerierung gelten heute anstelle der Adresse Erlensträsschen 9 die Adressen Kirchstrasse 20 / Kirchplatz 5, 7.
-14) RRB vom 16.2.1993 (wirksam seit 21.2.1993).
+14)
+RRB vom 16.2.1993 (wirksam seit 21.2.1993).
 15) RRB vom 21.12.1993 (wirksam seit 30.12.1993).
-16) Gestützt auf § 41 der Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch sind die beiden zum Baudenkmal gehörenden
+16)
+RRB vom 26.11.2024 (KB 30.11.2024, P241670). Schutzumfang gemäss Vertrag vom 24.4.2024 (einsehbar bei der Kantonalen Denkmalpflege).
+17)
+Gestützt auf § 41 der Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch sind die beiden zum Baudenkmal gehörenden
 Linden ausdrücklich geschützt. Diese sind zu erhalten und vor jeder Beschädigung zu schützen. Allfällige Massnahmen, welche den Bestand, die
 Gesundheit oder das Wachstum der beiden geschützten Bäume beeinträchtigen können, unterliegen der Bewilligung des Regierungsrates (Fussnote
 ist Bestandteil des Erlasses).
-17) Infolge Umnummerierung gelten heute anstelle der Adresse Erlensträsschen 9 die Adressen Kirchstrasse 20 / Kirchplatz 5, 7.
 18) Infolge Umnummerierung gelten heute anstelle der Adresse Erlensträsschen 9 die Adressen Kirchstrasse 20 / Kirchplatz 5, 7.
-19) RRB vom 13.08.2024 (KB 17.8.2024, P241043).
-20) RRB vom 15.10.2019 (in Kraft seit 24.10.2019).
+19)
+Infolge Umnummerierung gelten heute anstelle der Adresse Erlensträsschen 9 die Adressen Kirchstrasse 20 / Kirchplatz 5, 7.
+20)
+RRB vom 13.08.2024 (KB 17.8.2024, P241043).
 2)
 
 1
 
 Denkmalverzeichnis: Riehen
-Mooshaldeweg 5 21)
-Oberdorfstrasse 4 22)
+Mohrhaldenstrasse 133 21)
+Mooshaldeweg 5 22)
+Oberdorfstrasse 4 23)
 Oberdorfstrasse 10
 Oberdorfstrasse 20, 22
 (heute auch: Schützengasse 51)
-Obere Wenkenhofstrasse 29 23)
-Rössligasse 7 24)
-Rössligasse 19 25)
-Rössligasse 20 26)
+Obere Wenkenhofstrasse 29 24)
+Rössligasse 7 25)
+Rössligasse 19 26)
+Rössligasse 20 27)
 Rössligasse 67
-Sandreuterweg 44 27)
-Schlipfweg 22 28)
-Schlossgasse 2329)
-Schnitterweg 40 30)
+Sandreuterweg 44 28)
+Schlipfweg 22 29)
+Schlossgasse 2330)
+Schnitterweg 40 31)
 Schützengasse 51 (vormals:
 Oberdorfstrasse 20, 22)
-Vierjuchartenweg 24 31)
-Waltersgrabenweg 21 32)
-Wenkenstrasse 39 33)
-Wenkenstrasse 81 34)
+Vierjuchartenweg 24 32)
+Waltersgrabenweg 21 33)
+Wenkenstrasse 39 34)
+Wenkenstrasse 81 35)
 
 Anhang 2
 
@@ -2005,25 +2039,34 @@ Mohrhalde
 
 21)
 
+RRB vom 15.10.2019 (in Kraft seit 24.10.2019).
 RRB vom 12.6.2007 (wirksam seit 21.6.2007).
-RRB vom 23.8.1983 (wirksam seit 28.8.1983).
+23) RRB vom 23.8.1983 (wirksam seit 28.8.1983).
+24)
 RRB vom 28.11.1989 (wirksam seit 3.12.1989).
-24) RRB vom 18.10.2005 (wirksam seit 27.10.2005).
-25) RRB vom 20.3.1990 (wirksam seit 25.3.1990).
+25)
+RRB vom 18.10.2005 (wirksam seit 27.10.2005).
 26)
+RRB vom 20.3.1990 (wirksam seit 25.3.1990).
+27)
 RRB vom 21.10.1986 (wirksam seit 26.10.1986).
-27) RRB vom 12.7.2005. Mit Appellationsgerichtsurteil vom 13.6.2006 wurde die Fussnote («Schutz des Äusseren und des Inneren mit der Massgabe,
+28)
+RRB vom 12.7.2005. Mit Appellationsgerichtsurteil vom 13.6.2006 wurde die Fussnote («Schutz des Äusseren und des Inneren mit der Massgabe,
 dass die Liegenschaft aus Sicht des Denkmalschutzes gemäss Baugesuch Nr. 9006629 vom 2. Juli 2004 des Bauinspektorats des Kantons BaselStadt erweitert werden darf») aufgehoben.
-28) RRB vom 8.1.2002 (wirksam seit 24.1.2002).
 29)
+RRB vom 8.1.2002 (wirksam seit 24.1.2002).
+30)
 RRB vom 30.3.2021 (KB 3.4.2021). Schutzumfang gemäss Vertrag vom 29.1.2021 (einsehbar bei der Kantonalen Denkmalpflege).
-30) RRB vom 12.6.2007 (wirksam seit 21.6.2007).
-31) RRB vom 20.1.2009 (wirksam seit 29.1.2009).
-32) RRB vom 12.6.2007 (wirksam seit 21.6.2007).
-33) RRB vom 11.9.1984 (rechtskräftig mit Appellationsgerichtsurteil vom 31.5.1985).
-34) RRB vom 12.6.2007 (wirksam seit 21.6.2007).
+31)
+RRB vom 12.6.2007 (wirksam seit 21.6.2007).
+32)
+RRB vom 20.1.2009 (wirksam seit 29.1.2009).
+33) RRB vom 12.6.2007 (wirksam seit 21.6.2007).
+34)
+RRB vom 11.9.1984 (rechtskräftig mit Appellationsgerichtsurteil vom 31.5.1985).
+35)
+RRB vom 12.6.2007 (wirksam seit 21.6.2007).
 22)
-23)
 
 2
 
