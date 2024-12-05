@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Ordonnance du 23 avril 2008 sur la protection des animaux (OPAn)"
 short: "OPAn"
 lang: "fr"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2008-416-20240201-fr-xml-4.xml"
+version: "2024-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20241206/fr/xml/fedlex-data-admin-ch-eli-cc-2008-416-20241206-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection des animaux
 
 (OPAn)
 
-du 23 avril 2008 (État le 1<sup>er</sup> février 2024)
+du 23 avril 2008 (État le 6 décembre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -4111,7 +4111,7 @@ Les délais transitoires mentionnés dans la colonne C s’appliquent aux articl
 | 45 | Art. 203, al. 1 | Formation des formateurs | 2 ans | Formation des détenteurs de chiens |  |
 | 46 | Art. 203, al. 2 | Reconnaissance des cours pour formateurs | 2 ans | Formation des détenteurs de chiens |  |
 | 47 | Art. 205, let. c | Document attestant qu’un contrôle externe de la qualité de l’institut de formation a été effectué | 2 ans | Formation des détenteurs de chiens |  |
-| 48 | Annexe 1, tableau 1, ch. 1 et 32 | Dimensions (longueur et largeur) pour les jeunes animaux détenus à l’attache et pour les vaches détenues à l’attache ou en groupe | 5 ans | Unités d’élevage existant le 1<sup>er</sup> septembre 2008 dont les couches ou box de repos présentent des dimensions inférieures aux dimensions ci-contre: | Jeunes animaux de 301 à 400 kg – sur couche courte: largeur de 90 cm et longueur de 145 cm Jeunes animaux de plus de 400 kg – sur couche courte: largeur de 100 cm et longueur de 155 cm Vaches ayant une hauteur au garrot de plus de 130 cm – sur couche courte: largeur de plus de 165 cm– sur couche moyenne: largeur de 110 cm et longueur de 200 cm– box de repos adossés à la paroi: largeur de 120 cm et longueur de 240 cm – box de repos opposés: largeur de 120 cm et longueur de 220 cm |
+| 48 | Annexe 1, tableau 1, ch. 1 et 32 | Dimensions (longueur et largeur) pour les jeunes animaux détenus à l’attache et pour les vaches détenues à l’attache ou en groupe | 5 ans | Unités d’élevage existant le 1<sup>er</sup> septembre 2008 dont les couches ou box de repos présentent des dimensions inférieures aux dimensions ci-contre: | Jeunes animaux de 301 à 400 kg – sur couche courte: largeur de 90 cm et longueur de 145 cm Jeunes animaux de plus de 400 kg – sur couche courte: largeur de 100 cm et longueur de 155 cm Vaches ayant une hauteur au garrot de plus de 130 cm – sur couche courte: largeur de 110 cm et longueur de 165 cm– sur couche moyenne: largeur de 110 cm et longueur de 200 cm– box de repos adossés à la paroi: largeur de 120 cm et longueur de 240 cm – box de repos opposés: largeur de 120 cm et longueur de 220 cm |
 | 49 | Annexe 1, tableau 3, ch. 21 | Dimensions des logettes pour les truies | 5 ans | Unités d’élevage existant le 1<sup>er</sup> septembre 2008 | Au maximum un tiers des logettes peut avoir les dimensions de 55 cm × 170 cm. |
 | 50 | Annexe 1, tableau 3, ch. 31 et note 7 | Surface pour les verrats (longueur du côté du box) | 5 ans | Unités d’élevage existant le 1<sup>er</sup> septembre 2008 |  |
 | 51 | Annexe 1, tableau 4, ch. 21 et 22 | Largeur de la place à la mangeoire et surface des box pour les moutons | 10 ans | Unités d’élevage existant le 1<sup>er</sup> septembre 2008 | 1. Concernant les box existant le 1<sup>er</sup> septembre 2008 dans les stabulations libres, la surface des box sur laquelle les animaux peuvent se déplacer doit être, par animal, de 0,5 m<sup>2</sup> pour les agneaux à l’engrais de 25 à 50 kg, de 0,7 m<sup>2</sup> pour les moutons âgés d’un an de 50 à 60 kg, de 1,0 m<sup>2</sup> pour les brebis de 60 à 70 kg sans agneaux de 1,5 m<sup>2</sup> pour les brebis de 60 à 70 kg avec agneaux et de 1,5 m<sup>2</sup> pour les béliers de plus de 70 kg.2. Pour les box existant le 1<sup>er</sup> septembre 2008, dans les stabulations libres, la largeur de la place à la mangeoire pour les agneaux à l’engrais doit être de 20 cm pour les agneaux à l’engrais de 25 à 50 kg, de 30 cm pour les moutons âgés d’un an de 50 à 60 kg, de 40 cm pour les brebis de 60 à 70 kg sans agneaux et de 60 cm pour les brebis de 60 à 70 kg avec agneaux, et de 50 cm pour les béliers de plus de 70 kg. Pour les mangeoires circulaires, la largeur peut être diminuée de 40 %. |
