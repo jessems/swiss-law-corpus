@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.433"
 title: "Verordnung über das Naturschutzgebiet «Ränggen», Diegten"
 lang: "de"
-version: "2024-09-28"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.433/versions/4062/show_as_json"
+version: "2024-12-06"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.433/versions/4085/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3960"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Ränggen», Diegten
 
-Vom 17.08.1999 (Stand 28.09.2024)
+Vom 17.08.1999 (Stand 06.12.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -23,11 +23,11 @@ beschliesst:
 
 ###### § 1 Schutzgebiet
 
-<sup>1</sup> Das Gebiet «Ränggen», Diegten, bestehend aus Teilfläche von Parzelle Nr.2811, im Eigentum der Bürgergemeinde Diegten, wird als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen.
+<sup>1</sup> Das Gebiet «Ränggen», Diegten, bestehend aus einer Teilfläche von Parzelle Nr. 2811, im Eigentum der Bürgergemeinde Diegten, wird als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen. \*
 
 <sup>2</sup> Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, der bei der kantonalen Naturschutzfachstelle eingesehen werden kann.
 
-<sup>3</sup> Die Gesamtfläche des Naturschutzgebiets beträgt 17,24 ha.
+<sup>3</sup> Die Gesamtfläche des Naturschutzgebietes beträgt 17,49 ha. \*
 
 ###### § 2 Schutzziel
 
@@ -44,17 +44,17 @@ beschliesst:
 
 <sup>2</sup> Verboten sind insbesondere:
 
-- a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen jeglicher Art, sofern diese nicht im Nutzungs- und Pflegekonzept vorgesehen sind;
-- b. \* Campieren, Lagern in Gruppen, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen, Klettern sowie Durchführen von sportlichen Veranstaltungen abseits der Wege;
+- a. \* Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen jeglicher Art, sofern diese nicht im Nutz- und Schutzkonzept vorgesehen sind;
+- b. \* Campieren, Lagern in Gruppen, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen, Klettern sowie Durchführen von nicht bewilligten Veranstaltungen mit mehr als 50 Personen;
 - c. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - d. Laufenlassen von Hunden;
 - e. Reiten sowie Befahren mit Mountainbikes abseits der erlaubten Wege;
 - f. Entfachen von Feuer ausserhalb der erlaubten Feuerstellen;
 - g. Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln sowie Ausbringen von Düngemitteln;
 - h. Pflücken, Ausgraben oder Ansiedeln von Pflanzen und Pilzen sowie Sammeln, Fangen, Aussetzen oder Stören von Tieren;
-- i. Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutzungs- und Pflegeplan nicht enthalten sind.
+- i. \* Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutz- und Schutzkonzept nicht enthalten sind.
 
-<sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflege- und Nutzungsplan.
+<sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutz- und Schutzkonzept. \*
 
 <sup>4</sup> Der Unterhalt bestehender Wald- und Maschinenwege bleibt gewährleistet.
 
@@ -62,13 +62,13 @@ beschliesst:
 
 ###### § 4 Aufsicht, Pflege und Unterhalt
 
-<sup>1</sup> Aufsicht, Pflege und Unterhalt obliegen der Grundeigentümerin in enger Zusammenarbeit mit der kantonalen Naturschutzfachstelle und dem Forstamt beider Basel. §§ 17, 27 und 28 des Gesetzes über den Natur- und Landschaftsschutz vom 20. November 1991[^2] bleiben massgebend.
+<sup>1</sup> Aufsicht, Pflege und Unterhalt obliegen der Grundeigentümerin in enger Zusammenarbeit mit der kantonalen Naturschutzfachstelle und dem Amt für Wald beider Basel. §§ 17, 27 und 28 des Gesetzes über den Natur- und Landschaftsschutz vom 20. November 1991[^2] bleiben massgebend. \*
 
 <sup>2</sup> Die Grundeigentümer können Pflege und Aufsicht auch geeigneten Dritten übertragen. Im Waldareal erfolgt die Aufsicht durch den Forstdienst.
 
-<sup>3</sup> Der von der kantonalen Naturschutzfachstelle, dem Forstamt und der Eigentümerin gemeinsam erarbeitete Pflege- und Nutzungsplan bildet die Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebiets.
+<sup>3</sup> Das von der kantonalen Naturschutzfachstelle, dem Amt für Wald beider Basel und der Grundeigentümerin gemeinsam erarbeitete Nutz- und Schutzkonzept bildet die Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebiets. \*
 
-<sup>4</sup> Der Pflege- und Nutzungsplan ist nach 25 Jahren von den beiden kantonalen Fachstellen gemeinsam mit den betroffenen Grundeigentümern zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen.
+<sup>4</sup> Das Nutz- und Schutzkonzept ist nach 25 Jahren von den beiden kantonalen Fachstellen gemeinsam mit den betroffenen Grundeigentümern zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen. \*
 
 <sup>5</sup> Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
 
@@ -100,13 +100,17 @@ beschliesst:
 
 <sup>1</sup> Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. \*
 
-<sup>2</sup> Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
+<sup>2</sup> Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das Amt für Wald beider Basel oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustands innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren durchführen zu lassen. \*
 
 ###### § 10 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt am 1. Oktober 1999 in Kraft.
 
 GS 33.0761
+
+# Anhänge
+
+- [Anhang 1: Perimeter Naturschutzgebiet «Ränggen», Diegten](https://bl.clex.ch/api/annex_document_dictionaries/22943)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -116,15 +120,37 @@ GS 33.0761
 | 19.12.2006 | 01.01.2007 | § 9 Abs. 1 | geändert | GS 35.1119 |
 | 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. b. | geändert | GS 2024.057 |
 | 27.08.2024 | 28.09.2024 | § 3 Abs. 5 | eingefügt | GS 2024.057 |
+| 19.11.2024 | 06.12.2024 | § 1 Abs. 1 | geändert | GS 2024.064 |
+| 19.11.2024 | 06.12.2024 | § 1 Abs. 3 | geändert | GS 2024.064 |
+| 19.11.2024 | 06.12.2024 | § 3 Abs. 2, Bst. a. | geändert | GS 2024.064 |
+| 19.11.2024 | 06.12.2024 | § 3 Abs. 2, Bst. b. | geändert | GS 2024.064 |
+| 19.11.2024 | 06.12.2024 | § 3 Abs. 2, Bst. i. | geändert | GS 2024.064 |
+| 19.11.2024 | 06.12.2024 | § 3 Abs. 3 | geändert | GS 2024.064 |
+| 19.11.2024 | 06.12.2024 | § 4 Abs. 1 | geändert | GS 2024.064 |
+| 19.11.2024 | 06.12.2024 | § 4 Abs. 3 | geändert | GS 2024.064 |
+| 19.11.2024 | 06.12.2024 | § 4 Abs. 4 | geändert | GS 2024.064 |
+| 19.11.2024 | 06.12.2024 | § 9 Abs. 2 | geändert | GS 2024.064 |
+| 19.11.2024 | 06.12.2024 | Anhang 1 | eingefügt | GS 2024.064 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 17.08.1999 | 01.10.1999 | Erstfassung | GS 33.0761 |
+| § 1 Abs. 1 | 19.11.2024 | 06.12.2024 | geändert | GS 2024.064 |
+| § 1 Abs. 3 | 19.11.2024 | 06.12.2024 | geändert | GS 2024.064 |
+| § 3 Abs. 2, Bst. a. | 19.11.2024 | 06.12.2024 | geändert | GS 2024.064 |
 | § 3 Abs. 2, Bst. b. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 2, Bst. b. | 19.11.2024 | 06.12.2024 | geändert | GS 2024.064 |
+| § 3 Abs. 2, Bst. i. | 19.11.2024 | 06.12.2024 | geändert | GS 2024.064 |
+| § 3 Abs. 3 | 19.11.2024 | 06.12.2024 | geändert | GS 2024.064 |
 | § 3 Abs. 5 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 4 Abs. 1 | 19.11.2024 | 06.12.2024 | geändert | GS 2024.064 |
+| § 4 Abs. 3 | 19.11.2024 | 06.12.2024 | geändert | GS 2024.064 |
+| § 4 Abs. 4 | 19.11.2024 | 06.12.2024 | geändert | GS 2024.064 |
 | § 9 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1119 |
+| § 9 Abs. 2 | 19.11.2024 | 06.12.2024 | geändert | GS 2024.064 |
+| Anhang 1 | 19.11.2024 | 06.12.2024 | eingefügt | GS 2024.064 |
 
 [^1]: SGS 790
 [^2]: SGS 790
