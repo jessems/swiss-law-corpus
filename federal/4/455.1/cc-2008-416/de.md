@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Tierschutzverordnung vom 23. April 2008 (TSchV)"
 short: "TSchV"
 lang: "de"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2008-416-20240201-de-xml-4.xml"
+version: "2024-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20241206/de/xml/fedlex-data-admin-ch-eli-cc-2008-416-20241206-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Tierschutzverordnung
 
 (TSchV)
 
-vom 23. April 2008 (Stand am 1. Februar 2024)
+vom 23. April 2008 (Stand am 6. Dezember 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -3123,12 +3123,12 @@ Anmerkungen zu Tabelle 9-1 – Haushühner
 
 Anmerkungen zu Tabelle 9-3 Haustauben
 
-| a) Diese Gehege müssen eine Mindesthöhe von 1,8 m aufweisen.b) Das Innengehege muss eine Grundfläche von mindestens 2 m<sup>2</sup> aufweisen. Als Grundfläche zählt die Fläche mit der geforderten Mindesthöhe.c) Das Offenfrontgehege besteht aus einem Aussengehege und einem integrierten Innengehege. Die Grundfläche des Offenfrontgeheges muss mindestens 3 m lang und mindestens 1 m breit sein. Auf mindestens einem Drittel der Grundfläche müssen die Wände dreiseitig geschlossen sein. Die Überdachung darf maximal 50 % betragen. d) Das Aussengehege muss mindestens 75 % des Innengeheges betragen, jedoch mindestens 3 m lang und 1 m breit sein. Es muss tagsüber zugänglich sein. Die Überdachung darf maximal 50 % betragen. e) Kleine Rassen (Kl): Ringgrösse 7–9; grosse Rassen (Gr): Ringgrösse 10–13) |
+| a) Diese Gehege müssen eine Mindesthöhe von 1,8 m aufweisen.b) Das Innengehege muss eine Grundfläche von mindestens 2 m<sup>2</sup> aufweisen. Als Grundfläche zählt die Fläche mit der geforderten Mindesthöhe.c) Das Offenfrontgehege besteht aus einem Aussengehege und einem integrierten Innengehege. Die Grundfläche des Offenfrontgeheges muss mindestens 3 m lang und mindestens 1 m breit sein. Auf mindestens einem Drittel der Grundfläche müssen die Wände dreiseitig geschlossen sein. Die Überdachung darf maximal 50 % betragen.d) Das Aussengehege muss mindestens 75 % des Innengeheges betragen, jedoch mindestens 3 m lang und 1 m breit sein. Es muss tagsüber zugänglich sein. Die Überdachung darf maximal 50 % betragen.e) Kleine Rassen (Kl): Ringgrösse 7–9; grosse Rassen (Gr): Ringgrösse 10–13) |
 |---|
 
 Besondere Anforderungen
 
-| 1) Im Innengehege oder im integrierten Innengehege braucht es pro Taube 1 erhöhte Sitzgelegenheit. Als Sitzgelegenheiten gelten insbesondere Sitzbretter in Regalen, Einzel-Sitzplätze, Sitzbretter an Wänden oder Zellen in Regalen. Im Aussengehege können die erhöhten Sitzgelegenheiten auf verschiedenen Höhen auch in Form von Sitzstangen angeboten werden. 2) Pro Zuchtpaar braucht es 1 Zelle mit einer Nesteinrichtung, z.B. Schale.3) Die Mindestfläche der Zellen beträgt für kleine Rassen 0,2 m<sup>2</sup> und für grosse Rassen 0,3 m<sup>2</sup>.Zellen, die die Mindestfläche aufweisen, dürfen für die Berechnung der Besatzdichte zur Grundfläche dazugezählt werden, jedoch höchstens im Umfang von 100 % der vorhandenen Grundfläche ohne Zellen. Eine solche Zelle gilt als Sitzgelegenheit für zwei Tauben. Zellen mit kleineren Flächen gelten nur als Nest und als Sitzgelegenheit. |
+| 1) Im Innengehege oder im integrierten Innengehege braucht es pro Taube 1 erhöhte Sitzgelegenheit. Als Sitzgelegenheiten gelten insbesondere Sitzbretter in Regalen, Einzel-Sitzplätze, Sitzbretter an Wänden oder Zellen in Regalen. Im Aussengehege können die erhöhten Sitzgelegenheiten auf verschiedenen Höhen auch in Form von Sitzstangen angeboten werden.2) Pro Zuchtpaar braucht es 1 Zelle mit einer Nesteinrichtung, z.B. Schale.3) Die Mindestfläche der Zellen beträgt für kleine Rassen 0,2 m<sup>2</sup> und für grosse Rassen 0,3 m<sup>2</sup>.Zellen, die die Mindestfläche aufweisen, dürfen für die Berechnung der Besatzdichte zur Grundfläche dazugezählt werden, jedoch höchstens im Umfang von 100 % der vorhandenen Grundfläche ohne Zellen. Eine solche Zelle gilt als Sitzgelegenheit für zwei Tauben. Zellen mit kleineren Flächen gelten nur als Nest und als Sitzgelegenheit. |
 |---|
 
 Tabelle 10
