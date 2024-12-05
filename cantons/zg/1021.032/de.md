@@ -1,0 +1,47 @@
+---
+jurisdiction: "ZG"
+number: "1021.032"
+title: "Kantonsratsbeschluss betreffend Objektkredit für die Planung der Instandsetzung und des Umbaus «Casa Rossa» und den damit verbundenen Landerwerb in Zug"
+lang: "de"
+version: "2024-12-06"
+source: "https://bgs.zg.ch/api/de/texts_of_law/1021.032/versions/2779/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/34834"
+format: "lexwork"
+---
+
+1021.032
+
+Kantonsratsbeschluss betreffend Objektkredit für die Planung der Instandsetzung und des Umbaus «Casa Rossa» und den damit verbundenen Landerwerb in Zug
+
+Vom 26. September 2024 (Stand 6. Dezember 2024)
+
+Der Kantonsrat des Kantons Zug,
+
+gestützt auf § 41 Abs. 1 Bst. b der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^1] und auf § 28 Abs. 2 Bst. b des Gesetzes über den Finanzhaushalt des Kantons und der Gemeinden (Finanzhaushaltgesetz, FHG) vom 31. August 2006[^2],
+
+beschliesst:
+
+###### § 1
+
+<sup>1</sup> Für die Planung der Instandsetzung und des Umbaus «Casa Rossa» wird zulasten der Investitionsrechnung ein Objektkredit von 360 000 Franken (inkl. 8,1 % MWST) bewilligt (Preisbasis: Zentralschweizer Baukostenindex April 2023).
+
+###### § 2
+
+<sup>1</sup> Für den Erwerb des GS Nr. 1479, Gemeinde Zug, mit einer Fläche von 1433 m² wird zulasten der Investitionsrechnung ein Objektkredit von 9,83 Millionen Franken bewilligt.
+
+GS 2024/067
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 26.09.2024 | 06.12.2024 | Erlass | Erstfassung | GS 2024/067 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.09.2024 | 06.12.2024 | Erstfassung | GS 2024/067 |
+
+[^1]: BGS 111.1
+[^2]: BGS 611.1
