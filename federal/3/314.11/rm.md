@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordinaziun dals 16 da schaner 2019 davart las multas disciplinaras (OMD)"
 short: "OMD"
 lang: "rm"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20240401/rm/xml/fedlex-data-admin-ch-eli-cc-2019-93-20240401-rm-xml-1.xml"
+version: "2024-12-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20241209/rm/xml/fedlex-data-admin-ch-eli-cc-2019-93-20241209-rm-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinaziun davart las multas disciplinaras
 
 (OMD)
 
-dals 16 da schaner 2019 (versiun dal 1. d’avrigl 2024)
+dals 16 da schaner 2019 (versiun dals 9 da december 2024)
 
 Il Cussegl federal svizzer,
 
@@ -613,14 +613,13 @@ Agiunta 2
 | 7300. Betg purtar ils segns a vista prescrits u purtar segns a vista scumandads durant il staziunament (art. 40 al. 1 LNI, art. 18, 21 al. 1, 26, 28, 29 e 71 ONI u art. 3.03 e 3.08 RNC) | 100 |
 | 7301. Pestga professiunala |  |
 | 1. Betg purtar la balla melna u la glisch melna cun metter ora e trair en las raits (art. 40 al. 1 LNI, art. 31 al. 1 ONI) | 50 |
-| 2. Betg purtar la balla alva durant la pestga (art. 40 al. 1 LNI, art. 31 al. 1 ONI) | 50 |
-| 3. Purtar la balla melna u la glisch melna ordaifer il temp che las raits vegnan messas ora e tratgas en (art. 40 al. 1 LNI, art. 31 al. 1 ONI) | 50 |
-| 4. Purtar la balla alva ordaifer il temp ch’i vegn pestgà (art. 40 al. 1 LNI, art. 31 al. 1 ONI, art. 3.10 al. 1 RNC) | 50 |
+| 2. Purtar la balla melna u la glisch melna ordaifer il temp che las raits vegnan messas ora e tratgas en (art. 40 al. 1 LNI, art. 21 e 31 al. 1 ONI) | 50 |
+| 3. Purtar la balla alva ordaifer il temp ch’i vegn pestgà (art. 40 al. 1 LNI, art. 3.03 al. 1 e 3.10 al. 1 RNC) | 50 |
 | 7302. Pestga a pertga stratga |  |
 | 1. Betg purtar la balla alva durant la pestga a pertga stratga (art. 40 al. 1 LNI, art. 31 al. 2 ONI) | 50 |
 | 2. Betg purtar la bandiera alva durant la pestga a pertga stratga (art. 40 al. 1 LNI, art. 3.10 al. 2 RNC) | 50 |
-| 3. Purtar la balla alva ordaifer il temp ch’i vegn pestgà a pertga stratga (art. 40 al. 1 LNI, art. 31 al. 2 ONI) | 50 |
-| 4. Purtar la bandiera alva ordaifer il temp ch’i vegn pestgà a pertga stratga (art. 40 al. 1 LNI, art. 3.10 al. 2 RNC) | 50 |
+| 3. Purtar la balla alva ordaifer il temp ch’i vegn pestgà a pertga stratga (art. 40 al. 1 LNI, art. 21 e 31 al. 2 ONI) | 50 |
+| 4. Purtar la bandiera alva ordaifer il temp ch’i vegn pestgà a pertga stratga (art. 40 al. 1 LNI, art. 3.03 al. 1 e 3.10 al. 2 RNC) | 50 |
 | 7303. Betg metter il segn prescrit (lit. «A» dal Cudesch internaziunal da bandieras) cun sfunsar u illuminar en moda inefficazia il segn durant la notg (art. 40 al. 1 LNI, art. 32 ONI, art. 3.13 RNC) | 50 |
 | 4. Reglas da navigaziun |  |
 | 7401. Betg resguardar la distanza da segirezza envers bartgas prioritaras ed envers bartgas da pestgaders professiunals che portan ils segns prescrits (art. 40 al. 1 LNI, art. 48 ONI, art. 6.06 RNC) | 50 |

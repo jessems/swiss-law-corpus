@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordinanza del 16 gennaio 2019 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20240401-it-xml-7.xml"
+version: "2024-12-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20241209/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20241209-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le multe disciplinari
 
 (OMD)
 
-del 16 gennaio 2019 (Stato 1° aprile 2024)
+del 16 gennaio 2019 (Stato 9 dicembre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -611,14 +611,13 @@ Allegato 2
 | 7300. Omissione di portare i segnali a vista prescritti o porto di segnali a vista non ammessi nello stazionamento (art. 40 cpv. 1 LNI, art. 18, 21 cpv. 1 e 26, 28, 29 e 71 ONI o art. 3.03 e 3.08 RNC) | 100 |
 | 7301. Pesca professionale |  |
 | 1. Omissione di portare il pallone o il fanale gialli durante la posa o il ritiro delle reti (art. 40 cpv. 1 LNI, art. 31 cpv. 1 ONI) | 50 |
-| 2. Omissione di portare il pallone bianco durante la pesca (art. 40 cpv. 1 LNI, art. 31 cpv. 1 ONI) | 50 |
-| 3. Porto del pallone o del fanale gialli al di fuori della posa o del ritiro delle reti (art. 40 cpv. 1 LNI, art. 31 cpv. 1 RNC) | 50 |
-| 4. Porto del pallone bianco al di fuori della pesca (art. 40 cpv. 1 LNI, art. 31 cpv. 1 ONI, art. 3.10 cpv. 1 RNC) | 50 |
+| 2. Porto del pallone o del fanale gialli al di fuori della posa o del ritiro delle reti (art. 40 cpv. 1 LNI, art. 21 e 31 cpv. 1 RNC) | 50 |
+| 3. Porto del pallone bianco al di fuori della pesca (art. 40 cpv. 1 LNI, art. 3.03 cpv. 1 e 3.10 cpv. 1 RNC) | 50 |
 | 7302. Pesca con la sciabica |  |
 | 1. Omissione di portare il pallone bianco durante la pesca con la sciabica (art. 40 cpv. 1 LNI, art. 31 cpv. 2 ONI) | 50 |
 | 2. Omissione di portare la bandiera bianca durante la pesca a traino (art. 40 cpv. 1 LNI, art. 3.10 cpv. 2 RNC) | 50 |
-| 3. Porto del pallone bianco al di fuori della pesca con la sciabica (art. 40 cpv. 1 LNI, art. 31 cpv. 2 ONI) | 50 |
-| 4. Porto della bandiera bianca al di fuori della pesca a traino (art. 40 cpv. 1 LNI, art. 3.10 cpv. 2 RNC) | 50 |
+| 3. Porto del pallone bianco al di fuori della pesca con la sciabica (art. 40 cpv. 1 LNI, art. 21 e 31 cpv. 2 ONI) | 50 |
+| 4. Porto della bandiera bianca al di fuori della pesca a traino (art. 40 cpv. 1 LNI, art. 3.03 cpv. 1 e 3.10 cpv. 2 RNC) | 50 |
 | 7303. Omissione di mostrare la segnalazione prescritta (lettera «A» del codice internazionale dei segnali) durante le immersioni oppure illuminazione inefficace della segnalazione di notte (art. 40 cpv. 1 LNI, art. 32 ONI, art. 3.13 RNC) | 50 |
 | 4. Disposizioni sulla navigazione |  |
 | 7401. Inosservanza della distanza di sicurezza nei confronti di battelli con precedenza e di imbarcazioni di pescatori professionisti che portano i segnali prescritti (art. 40 cpv. 1 LNI, art. 48 ONI, art. 6.06 RNC) | 50 |
@@ -706,7 +705,7 @@ Gli atti normativi qui appresso sono modificati come segue:
 
 [^1]: RS 314.1
 [^2]: RS 741.01
-[^3]: [RU 1996 1078; 1997 2404 n. II 1; 1998 1440 n. III, 1796 art. 1 n. 2; 2000 2880; 2001 1372; 2002 1928, 3210, 4212 art. 29 cpv. 2 n. 1; 2004 3517; 2005 4481; 2006 1669; 2009 5699; 2011 4931; 2012 1819; 2013 4681; 2015 1311, 2449; 2017 2647]
+[^3]: [RU 1996 1078; 1997 2404 cifra II n. 1; 1998 1440 cifra III, 1796 art. 1 n. 2; 2000 2880; 2001 1372; 2002 1928, 3210, 4212 art. 29 cpv. 2 n. 1; 2004 3517; 2005 4481; 2006 1669; 2009 5699; 2011 4931; 2012 1819; 2013 4681; 2015 1311, 2449; 2017 2647]
 [^4]: RS 741.01
 [^5]: O del 13 nov. 1962 sulle norme della circolazione stradale (RS 741.11).
 [^6]: O del 5 set. 1979 sulla segnaletica stradale (RS 741.21).

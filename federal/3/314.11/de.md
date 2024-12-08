@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20240401-de-xml-7.xml"
+version: "2024-12-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20241209/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20241209-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussenverordnung
 
 (OBV)
 
-vom 16. Januar 2019 (Stand am 1. April 2024)
+vom 16. Januar 2019 (Stand am 9. Dezember 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -613,14 +613,13 @@ Anhang 2
 | 7300. Nichtführen der vorgeschriebenen Sichtzeichen oder Führen verbotener Sichtzeichen beim Stillliegen (Art. 40 Abs. 1 BSG, Art. 18, 21 Abs. 1, 26, 28, 29 und 71 BSV oder Art. 3.03 und 3.08 BSO) | 100 |
 | 7301. Berufsfischerei |  |
 | 1. Nichtführen des gelben Balles oder Lichtes beim Setzen und Einholen der Netze (Art. 40 Abs. 1 BSG, Art. 31 Abs. 1 BSV) | 50 |
-| 2. Nichtführen des weissen Balles beim Fang (Art. 40 Abs. 1 BSG, Art. 31 Abs. 1 BSV) | 50 |
-| 3. Führen des gelben Balles oder Lichtes ausserhalb des Setzens und Einholens der Netze (Art. 40 Abs. 1 BSG, Art. 31 Abs. 1 BSV) | 50 |
-| 4. Führen des weissen Balles ausserhalb des Fanges (Art. 40 Abs. 1 BSG, Art. 31 Abs. 1 BSV, Art. 3.10 Abs. 1 BSO) | 50 |
+| 2. Führen des gelben Balles oder Lichtes ausserhalb des Setzens und Einholens der Netze (Art. 40 Abs. 1 BSG, Art. 21 und 31 Abs. 1 BSV) | 50 |
+| 3. Führen des weissen Balles ausserhalb des Fanges (Art. 40 Abs. 1 BSG, Art. 3.03 Abs. 1 und 3.10 Abs. 1 BSO) | 50 |
 | 7302. Schleppangelfischerei |  |
 | 1. Nichtführen des weissen Balles beim Ausüben der Schleppangelfischerei (Art. 40 Abs. 1 BSG, Art. 31 Abs. 2 BSV) | 50 |
 | 2. Nichtführen der weissen Flagge beim Ausüben der Schleppangelfischerei (Art. 40 Abs. 1 BSG, Art. 3.10 Abs. 2 BSO) | 50 |
-| 3. Führen des weissen Balles ohne Ausüben der Schleppangelfischerei (Art. 40 Abs. 1 BSG, Art. 31 Abs. 2 BSV) | 50 |
-| 4. Führen der weissen Flagge ohne Ausüben der Schleppangelfischerei (Art. 40 Abs. 1 BSG, Art. 3.10 Abs. 2 BSO) | 50 |
+| 3. Führen des weissen Balles ohne Ausüben der Schleppangelfischerei (Art. 40 Abs. 1 BSG, Art. 21 und 31 Abs. 2 BSV) | 50 |
+| 4. Führen der weissen Flagge ohne Ausüben der Schleppangelfischerei (Art. 40 Abs. 1 BSG, Art. 3.03 Abs. 1 und 3.10 Abs. 2 BSO) | 50 |
 | 7303. Nichtanbringen des vorgeschriebenen Zeichens (Bst. «A» der Internationalen Flaggenordnung) beim Tauchen oder unwirksames Anleuchten des Zeichens bei Nacht (Art. 40 Abs. 1 BSG, Art. 32 BSV, Art. 3.13 BSO) | 50 |
 | 4. Regeln für die Fahrt |  |
 | 7401. Nichteinhalten des Sicherheitsabstandes gegenüber Vorrangschiffen und Schiffen von Berufsfischern, welche die vorgeschriebenen Zeichen führen (Art. 40 Abs. 1 BSG, Art. 48 BSV, Art. 6.06 BSO) | 50 |
