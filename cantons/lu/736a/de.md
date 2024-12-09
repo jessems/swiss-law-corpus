@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2024-11-12"
-source: "https://www.lexfind.ch/tolv/247589/de"
+version: "2024-12-10"
+source: "https://www.lexfind.ch/tolv/248127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 12. November 2024)
+vom 4. Juli 2017 (Stand 10. Dezember 2024)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 20131
@@ -117,6 +117,7 @@ Mauensee *
 Hohenrain *
 Ebikon *
 Altishofen *
+Rickenbach *
 
 4. März 2018
 9. März 2018
@@ -156,6 +157,7 @@ Altishofen *
 5. Mai 2023
 18. Juni 2023
 23. Januar 2024
+26. Juni 2024
 
 3. Juli 2018
 19. März 2019
@@ -195,6 +197,7 @@ Altishofen *
 2. Juli 2024
 24. September 2024
 12. November 2024
+10. Dezember 2024
 
 Nr. 736a
 
@@ -536,6 +539,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Ebikon"
 Ziff. 1 Abs. 1, Tabelle,
 "Altishofen"
+Ziff. 1 Abs. 1, Tabelle,
+"Rickenbach"
 
 Nr. 736a
 Beschlussdatum
@@ -613,6 +618,14 @@ G 2024-059
 eingefügt
 
 G 2024-073
+
+10.12.2024
+
+10.12.2024
+
+eingefügt
+
+G 2024-103
 
 Nr. 736a
 
@@ -976,6 +989,10 @@ Inkrafttreten
 
 12.11.2024
 
+10.12.2024
+
+10.12.2024
+
 Element
 Ziff. 1 Abs. 1, Tabelle,
 "Schwarzenberg"
@@ -995,6 +1012,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Ebikon"
 Ziff. 1 Abs. 1, Tabelle,
 "Altishofen"
+Ziff. 1 Abs. 1, Tabelle,
+"Rickenbach"
 
 Änderung
 eingefügt
@@ -1033,3 +1052,7 @@ G 2024-059
 eingefügt
 
 G 2024-073
+
+eingefügt
+
+G 2024-103
