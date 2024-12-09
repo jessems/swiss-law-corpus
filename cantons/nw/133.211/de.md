@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NW"
 number: "133.211"
-title: "Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2024"
+title: "Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2025"
 lang: "de"
-version: "2023-12-13"
-source: "https://www.lexfind.ch/tolv/233042/de"
+version: "2024-12-10"
+source: "https://www.lexfind.ch/tolv/248160/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32139"
 format: "pdf"
 ---
@@ -12,57 +12,61 @@ format: "pdf"
 133.211
 Regierungsratsbeschluss
 über die Festlegung der Quorumszahlen für das Jahr
-2024
-vom 12. Dezember 2023 (Stand 13. Dezember 2023)
+2025
+vom 10. Dezember 2024 (Stand 10. Dezember 2024)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 75 Abs. 2 und Art. 77 Abs. 1 der Kantonsverfassung, in
-Ausführung von Art. 21 des Gesetzes vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz, GemG) 1),
+Ausführung von Art. 21 des Gesetzes vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz, GemG)1),
 stellt fest:
 Ziff. 1
-In den Gemeinden sind im Jahre 2024 für das Begehren um Einberufung einer ausserordentlichen Gemeindeversammlung, für das Begehren um Anordnung einer Urnenabstimmung sowie für das Referendum
+In den Gemeinden sind im Jahre 2025 für das Begehren um Einberufung einer ausserordentlichen Gemeindeversammlung, für das Begehren um Anordnung einer Urnenabstimmung sowie für das Referendum
 die nachstehende Anzahl Unterschriften von in Gemeindeangelegenheiten Stimmberechtigten erforderlich:
 1
 
 2
 
-Politische Gemeinden und Schulgemeinden:
+Politische Gemeinden:
 
-Politische Gemeinden und Schul- Stimmberechtigte Quorum 1/20
-gemeinden
+Politische Gemeinden
+
+Stimmberechtigte
+
+Quorum 1/20
+
 Stans
 
-5'854
+5'934
 
-293
+297
 
 Ennetmoos
 
-1'653
+1'662
 
-83
+84
 
 Dallenwil
 
-1'393
+1'377
 
-70
+69
 
 Stansstad
 
-3'330
+3'317
 
-167
+166
 
 Oberdorf
 
-2'297
+2'289
 
 115
 
 Buochs
 
-3'792
+3'796
 
 190
 
@@ -74,15 +78,21 @@ Ennetbürgen
 
 Wolfenschiessen
 
-1'477
+1'507
 
-74
+76
 
 Beckenried
 
-2'660
+2'665
 
-133
+134
+
+Hergiswil
+
+4'070
+
+204
 
 1)
 
@@ -93,17 +103,15 @@ NG 171.1
 1
 
 133.211
-Politische Gemeinden und Schul- Stimmberechtigte Quorum 1/20
-gemeinden
-Hergiswil
+Politische Gemeinden
 
-4'059
+Stimmberechtigte
 
-203
+Quorum 1/20
 
 Emmetten
 
-1'133
+1'131
 
 57
 
@@ -118,87 +126,87 @@ Stimmberechtigte Quorum 1/20
 
 Stans-Oberdorf
 
-4'837
+4'763
 
-242
+239
 
 Dallenwil
 
-1'001
+968
 
-51
+49
 
 Buochs
 
-2'453
+2'378
 
-123
+119
 
 Ennetbürgen
 
-2'163
+2'104
 
-109
+106
 
 Wolfenschiessen
 
-1'044
+1'049
 
 53
 
 Beckenried
 
-1'799
+1'758
 
-90
+88
 
 Hergiswil
 
-2'118
+2'030
 
-106
+102
 
 Emmetten
 
-636
+619
 
-32
+31
 
 Stansstad
 
-1'440
+1'393
 
-72
+70
 
 Obbürgen
 
-295
+286
 
 15
 
 Ennetmoos
 
-1'056
+1'047
 
 53
 
 Kehrsiten
 
-89
+86
 
 5
 
 Büren / Niederrickenbach
 
-616
+608
 
 31
 
 Oberrickenbach
 
-120
+124
 
-6
+7
 
 4
 
@@ -208,9 +216,9 @@ Evangelisch-reformierte Kirchge- Stimmberechtigte Quorum 1/20
 meinden
 Evangelisch-reformierte Kirchgemeinden
 
-3'109
+3'051
 
-156
+153
 
 Ziff. 2
 Massgebend ist das zum Zeitpunkt der Einreichung des Begehrens
@@ -220,6 +228,7 @@ geltende Quorum.
 2
 
 133.211
+
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -231,19 +240,20 @@ Element
 
 Fundstelle
 
-12.12.2023
+10.12.2024
 
-13.12.2023
+10.12.2024
 
 Erlass
 
 Erstfassung
 
-2023-045
+2024-046
 
 3
 
 133.211
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -257,12 +267,12 @@ Fundstelle
 
 Erlass
 
-12.12.2023
+10.12.2024
 
-13.12.2023
+10.12.2024
 
 Erstfassung
 
-2023-045
+2024-046
 
 4
