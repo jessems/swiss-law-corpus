@@ -4,28 +4,30 @@ sr: "0.631.252.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/797_803_823"
 title: "Convention internationale du 10 janvier 1952 pour faciliter le franchissement des frontières aux voyageurs et aux bagages transportés par voie ferrée"
 lang: "fr"
-version: "1975-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/797_803_823/19750401/fr/xml/fedlex-data-admin-ch-eli-cc-1957-797_803_823-19750401-fr-xml-2.xml"
+version: "2024-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/797_803_823/20241211/fr/xml/fedlex-data-admin-ch-eli-cc-1957-797_803_823-20241211-fr-xml-3.xml"
 format: "akn"
 ---
 
-0.631.252.55 (Etat le 5 novembre 1999)Nicht löschen bitte "[^1] " !!
-
 0.631.252.55
+
+<sup></sup>RO **1957** 803; FF **1957** I 37
 
 Texte original
 
 Convention internationale<br>pour faciliter le franchissement<br>des frontières aux voyageurs et aux bagages<br>transportés par voie ferrée
 
-Conclue à Genève le 10 janvier 1952<br>Approuvée par l’Assemblée fédérale le 8 mars 1957[^2]<br>Instrument de ratification déposé par la Suisse le 5 juin 1957<br>Entrée en vigueur pour la Suisse le 5 juin 1957
+Conclue à Genève le 10 janvier 1952<br>Approuvée par l’Assemblée fédérale le 8 mars 1957[^1]<br>Instrument de ratification déposé par la Suisse le 5 juin 1957<br>Entrée en vigueur pour la Suisse le 5 juin 1957
+
+(État le 11 décembre 2024)
 
 Les soussignés, dûment autorisés,
 
-Réunis à Genève, sous les auspices de la Commission économique pour l’Europe,
+réunis à Genève, sous les auspices de la Commission économique pour l’Europe,
 
-Afin de faciliter le franchissement des frontières aux voyageurs et aux bagages transportés par voie ferrée,
+afin de faciliter le franchissement des frontières aux voyageurs et aux bagages transportés par voie ferrée,
 
-Sont convenus des dispositions suivantes:
+sont convenus des dispositions suivantes:
 
 # Titre I Création et régime des gares-frontière à contrôles nationaux juxtaposés
 
@@ -45,7 +47,7 @@ Cette zone comprend en général:
 
 - a. Un secteur déterminé de la gare;
 - b. Les trains de voyageurs et la section de voie sur laquelle ces trains stationnent pendant toute la durée des opérations de contrôle;
-- c. Les portions de quais et de voies déterminées, dans chaque cas d’un commun accord, par les administrations compétentes des pays intéressés; et
+- c. Les portions de quais et de voies déterminées, dans chaque cas d’un commun accord, par les administrations compétentes des pays intéressés, et
 - d. Les trains de voyageurs entre la gare et la frontière du pays limitrophe.
 
 ###### Art. 3
@@ -75,7 +77,7 @@ L’application, à l’intérieur de la zone créée conformément à l’art. 
 Les accords bilatéraux visés à l’art. 3 détermineront:
 
 - a. L’effectif maximum de fonctionnaires et agents des administrations compétentes du pays limitrophe autorisés à effectuer des contrôles dans la zone créée conformément à l’art. 2;
-- b. Les conditions dans lesquelles leur rappel peut être requis; et
+- b. Les conditions dans lesquelles leur rappel peut être requis, et
 - c. Les conditions dans lesquelles ils peuvent être porteurs de leurs armes et s’en servir dans l’exercice de leurs fonctions à l’intérieur de ladite zone.
 
 ###### Art. 6
@@ -113,8 +115,8 @@ Les Parties contractantes établissent, sur chaque itinéraire important, des li
 
 Les contrôles de police et de douane s’effectuent, dans toute la mesure du possible, pendant la marche des trains internationaux, pourvu que lesdits contrôles s’avèrent à la fois plus efficaces et plus avantageux pour les voyageurs:
 
-- a. Dans tous les cas où les parcours de ces trains, effectués sans arrêt, soit avant, soit après la gare-frontière de chacun des deux pays limitrophes, laissent sur leur territoire un délai suffisant pour l’accomplissement des formalités nécessaires à ces contrôles; et
-- b. A condition que les contrôles en cours de route aient pour résultat de réduire sensiblement la durée des arrêts de ces trains, soit dans les gares-frontière, soit dans la gare à contrôles juxtaposés.
+- a. Dans tous les cas où les parcours de ces trains, effectués sans arrêt, soit avant, soit après la gare-frontière de chacun des deux pays limitrophes, laissent sur leur territoire un délai suffisant pour l’accomplissement des formalités nécessaires à ces contrôles, et
+- b. À condition que les contrôles en cours de route aient pour résultat de réduire sensiblement la durée des arrêts de ces trains, soit dans les gares-frontière, soit dans la gare à contrôles juxtaposés.
 
 <sup>2.</sup> Lorsque, pour accélérer les opérations de contrôle ou supprimer tout arrêt aux frontières, il est reconnu nécessaire d’autoriser les fonctionnaires et agents d’un pays limitrophe à monter dans les trains internationaux et à y exercer des contrôles sur le territoire de l’autre pays limitrophe, les autorités compétentes des deux pays déterminent dans un accord bilatéral les conditions dans lesquelles ces opérations sont effectuées.
 
@@ -141,7 +143,7 @@ En vue de l’application des dispositions du présent titre:
 - a. Les Parties contractantes reconnaissent, en principe, les scellements de douane des autres Parties contractantes, sauf faculté pour chaque administration des douanes d’y ajouter son scellement propre, si elle l’estime indispensable;
 - b. Les Parties contractantes adoptent, pour autant qu’il n’existe pas de système plus simple, le modèle de déclaration-soumission internationale de douane annexé à la présente Convention;
 - c. La déclaration-soumission internationale de douane est imprimée en deux langues, le français et la langue du pays de départ; elle est établie, sauf exception, en deux exemplaires pour chaque pays;
-- d. La déclaration de l’expéditeur est faite en caractères latins et dans la langue du pays de départ ou en français, l’administration des chemins de fer devant, le cas échéant, en faire la traduction; et
+- d. La déclaration de l’expéditeur est faite en caractères latins et dans la langue du pays de départ ou en français, l’administration des chemins de fer devant, le cas échéant, en faire la traduction, et
 - e. Cette règle n’exclut pas la possibilité, pour les administrations des douanes et des chemins de fer qui le désirent, d’admettre l’usage d’autres langues pour les trafics intéressant exclusivement leurs pays.
 
 <sup>6.</sup> Ce modèle de déclaration-soumission internationale de douane pourra être modifié suivant la procédure simplifiée prévue à l’art. 16 de la présente Convention.
@@ -164,7 +166,7 @@ En vue de l’application des dispositions du présent titre:
 
 ###### Art. 13
 
-La présente Convention pourra être dénoncée au moyen d’un préavis de six mois donné au Secrétaire général des Nations Unies qui notifiera cette dénonciation aux autres Parties contractantes. A l’expiration de ce délai de six mois, la Convention cessera d’être en vigueur pour la Partie contractante qui l’aura dénoncée.
+La présente Convention pourra être dénoncée au moyen d’un préavis de six mois donné au Secrétaire général des Nations Unies qui notifiera cette dénonciation aux autres Parties contractantes. À l’expiration de ce délai de six mois, la Convention cessera d’être en vigueur pour la Partie contractante qui l’aura dénoncée.
 
 ###### Art. 14
 
@@ -194,14 +196,11 @@ Fait à Genève, en un seul exemplaire, en langues anglaise et française, l’u
 
 (Suivent les signatures)
 
-Champ d’application de la convention le 1
+Champ d’application de la convention le 11 décembre 2024
 
-er
-
-janvier 1985
-
-| Etats parties | Ratification<br>Signature sans<br>réserve de<br>ratification (Si)<br>Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Signature sans<br>réserve de<br>ratification (Si)<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
+| Albanie | 22 avril | 2004 A | 22 avril | 2004 |
 | Autriche | 8 janvier | 1956 A | 8 janvier | 1956 |
 | Belgique | 22 juillet | 1953 | 22 juillet | 1953 |
 | France | 1<sup>er</sup> avril | 1953 | 1<sup>er</sup> avril | 1953 |
@@ -211,7 +210,6 @@ janvier 1985
 | Pays-Bas | 10 janvier | 1952 Si | 1<sup>er</sup> avril | 1953 |
 | Portugal | 24 septembre | 1956 A | 24 septembre | 1956 |
 | Suisse* | 5 juin | 1957 | 5 juin | 1957 |
-| * | La convention s’applique également à la Principauté de Liechtenstein, aussi longtemps que celle-ci reste liée à la Suisse par un traité d’union douanière. |  |  |  |
+| * La convention s’applique également à la Principauté de Liechtenstein, aussi longtemps que celle-ci reste liée à la Suisse par un traité d’union douanière. |  |  |  |  |
 
-[^1]: RO 1957 803; FF 1957 I 37
-[^2]: RO 1957 801
+[^1]: RO 1957 801
