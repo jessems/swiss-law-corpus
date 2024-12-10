@@ -4,8 +4,8 @@ sr: "0.191.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/918_960_876"
 title: "Fakultativprotokoll vom 24. April 1963 zum Wiener Übereinkommen über konsularische Beziehungen betreffend die obligatorische Beilegung von Streitigkeiten"
 lang: "de"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/918_960_876/20121001/de/xml/fedlex-data-admin-ch-eli-cc-1968-918_960_876-20121001-de-xml-2.xml"
+version: "2024-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/918_960_876/20241211/de/xml/fedlex-data-admin-ch-eli-cc-1968-918_960_876-20241211-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Fakultativprotokoll <br>zum Wiener Übereinkommen <br>über konsularische Bezieh
 
 Abgeschlossen in Wien am 24. April 1963 <br>Von der Bundesversammlung genehmigt am 18. Dezember 1964[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 3. Mai 1965 <br>In Kraft getreten für die Schweiz am 19. März 1967
 
-(Stand am 1. Oktober 2012)
+(Stand am 11. Dezember 2024)
 
 Die Vertragsstaaten dieses Protokolls und des Wiener Übereinkommens über konsularische Beziehungen[^2], im folgenden als «Übereinkommen» bezeichnet, das von der vom 4. März bis zum 22. April 1963 in Wien abgehaltenen Konferenz der Vereinten Nationen angenommen wurde,
 
@@ -65,7 +65,7 @@ Dieses Protokoll liegt zum Beitritt für alle Staaten auf, die Vertragsparteien 
 
 ###### Art. IX
 
-Der Generalsekretär der Vereinten Nationen notifiziert allen Staaten, die Vertragsparteien des Übereinkommens werden,
+Der Generalsekretär der Vereinten Nationen notifiziert allen Staaten, die Vertragsparteien des Übereinkommens werden:
 
 - a. die Unterzeichnungen dieses Protokolls und die Hinterlegung der Ratifikations- und Beitrittsurkunden gemäss den Artikeln V, VI und VIII;
 - b. die gemäss Artikel IV abgegebenen Erklärungen;
@@ -81,7 +81,7 @@ Geschehen zu Wien am vierundzwanzigsten April neunzehnhundertdreiundsechzig.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 1. Oktober 2012
+Geltungsbereich am 11. Dezember 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -115,7 +115,7 @@ Geltungsbereich am 1. Oktober 2012
 | Nepal | 28. September | 1965 B | 19. März | 1967 |
 | Neuseeland | 10. September | 1974 B | 10. Oktober | 1974 |
 | Nicaragua | 9. Januar | 1990 B | 8. Februar | 1990 |
-| Niederlande<sup>a</sup> | 17. Dezember | 1985 B | 16. Januar | 1986 |
+| Niederlande <sup>a</sup> | 17. Dezember | 1985 B | 16. Januar | 1986 |
 | Aruba | 17. Dezember | 1985 | 16. Januar | 1986 |
 | Curaçao | 17. Dezember | 1985 | 16. Januar | 1986 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 17. Dezember | 1985 | 16. Januar | 1986 |
@@ -125,6 +125,7 @@ Geltungsbereich am 1. Oktober 2012
 | Oman | 31. Mai | 1974 B | 30. Juni | 1974 |
 | Österreich | 12. Juni | 1969 | 12. Juli | 1969 |
 | Pakistan | 29. März | 1976 B | 28. April | 1976 |
+| Palästina | 18. März | 2019 B | 17. April | 2019 |
 | Panama | 28. August | 1967 | 27. September | 1967 |
 | Paraguay | 23. Dezember | 1969 B | 22. Januar | 1970 |
 | Peru | 23. März | 2007 | 22. April | 2007 |
@@ -140,7 +141,7 @@ Geltungsbereich am 1. Oktober 2012
 | Ungarn | 8. Dezember | 1989 B | 7. Januar | 1990 |
 | Vereinigtes Königreich | 9. Mai | 1972 | 8. Juni | 1972 |
 | Gebiete unter territorialer <br> Souveränität des Vereinigten <br> Königreichs | 9. Mai | 1972 | 8. Juni | 1972 |
-| <sup>a</sup>Für das Königreich in Europa. |  |  |  |  |
+| <sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: AS 1968 885
 [^2]: SR 0.191.02
