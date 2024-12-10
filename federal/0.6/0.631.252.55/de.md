@@ -4,20 +4,22 @@ sr: "0.631.252.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/797_803_823"
 title: "Internationales Abkommen vom 10. Januar 1952 zur Erleichterung des Grenzüberganges für Reisende und Gepäck im Eisenbahnverkehr"
 lang: "de"
-version: "1975-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/797_803_823/19750401/de/xml/fedlex-data-admin-ch-eli-cc-1957-797_803_823-19750401-de-xml-2.xml"
+version: "2024-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/797_803_823/20241211/de/xml/fedlex-data-admin-ch-eli-cc-1957-797_803_823-20241211-de-xml-3.xml"
 format: "akn"
 ---
 
-0.631.252.55Nicht löschen bitte "[^1] " !! (Stand am 5. November 1999)
-
 0.631.252.55
 
-Übersetzung*[^2]*
+AS **1957** 797; BBl **1957**I 37
 
-Internationales Abkommen<br>zur Erleichterung des Grenzüberganges<br>für Reisende und Gepäck im Eisenbahnverkehr
+Übersetzung
 
-Abgeschlossen in Genf am 10. Januar 1952<br>Von der Bundesversammlung genehmigt am 8. März 1957[^3]<br>Schweizerische Ratifikationsurkunde hinterlegt am 5. Juni 1957<br>In Kraft getreten für die Schweiz am 5. Juni 1957
+Internationales Abkommen <br>zur Erleichterung des Grenzüberganges <br>für Reisende und Gepäck im Eisenbahnverkehr
+
+Abgeschlossen in Genf am 10. Januar 1952 <br>Von der Bundesversammlung genehmigt am 8. März 1957[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 5. Juni 1957 <br>In Kraft getreten für die Schweiz am 5. Juni 1957
+
+(Stand am 11. Dezember 2024)
 
 Die gehörig bevollmächtigten Unterzeichneten,
 
@@ -109,7 +111,9 @@ Die Vertragsparteien errichten auf allen Hauptstrecken direkte Telefonlinien fü
 
 ###### Art. 9
 
-<sup>1.</sup> Die polizeilichen Kontrollen und die Zollabfertigung in den internationalen Zügen sind wenn immer möglich während der Fahrt durchzuführen, sofern sich die Kontrollen auf diese Weise wirksamer und für die Reisenden günstiger erweisen, und zwar
+<sup>1.</sup>
+
+Die polizeilichen Kontrollen und die Zollabfertigung in den internationalen Zügen sind wenn immer möglich während der Fahrt durchzuführen, sofern sich die Kontrollen auf diese Weise wirksamer und für die Reisenden günstiger erweisen, und zwar:
 
 - a. in allen Fällen, in denen die ununterbrochene Fahrt der Züge entweder vor oder nach dem Grenzbahnhof jedes der beiden Nachbarländer auf deren Gebiet genügend Zeit zur Durchführung der erforderlichen Formalitäten belässt, und
 - b. sofern die Kontrollen im fahrenden Zuge eine fühlbare Verkürzung der Haltezeiten auf den Grenzbahnhöfen beziehungsweise auf dem Bahnhof mit gleichzeitigen Grenzkontrollen durch beide Nachbarländer ermöglichen.
@@ -192,10 +196,11 @@ Gegeben in Genf, am zehnten Januar neunzehnhundertzweiundfünfzig, in einer einz
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich des Abkommens am 1. Januar 1985
+Geltungsbereich am 11. Dezember 2024
 
-| Vertragsstaaten | Ratifikation<br>Unterzeichnung ohne<br>Ratifikations-<br>vorbehalt (U)<br>Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Unterzeichnung ohne<br>Ratifikations-<br>vorbehalt (U) <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Albanien | 22. April | 2004 B | 22. April | 2004 |
 | Belgien | 22. Juli | 1953 | 22. Juli | 1953 |
 | Frankreich | 1. April | 1953 | 1. April | 1953 |
 | Italien | 22. Juni | 1955 | 22. Juni | 1955 |
@@ -205,8 +210,6 @@ Geltungsbereich des Abkommens am 1. Januar 1985
 | Österreich | 8. Januar | 1956 B | 8. Januar | 1956 |
 | Portugal | 24. September | 1956 B | 24. September | 1956 |
 | Schweiz* | 5. Juni | 1957 | 5. Juni | 1957 |
-| * | Das Abkommen erstreckt sich auch auf das Fürstentum Liechtenstein, solange dieses durch einen Zollanschlussvertrag mit der Schweiz verbunden ist. |  |  |  |
+| * Das Abkommen erstreckt sich auch auf das Fürstentum Liechtenstein, solange dieses durch einen Zollanschlussvertrag mit der Schweiz verbunden ist. |  |  |  |  |
 
-[^1]: AS 1957 797; BBl 1957 I 37
-[^2]: Der französische Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
-[^3]: AS 1957 795
+[^1]: AS 1957 795
