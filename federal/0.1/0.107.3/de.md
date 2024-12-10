@@ -4,8 +4,8 @@ sr: "0.107.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/330"
 title: "Fakultativprotokoll vom 19. Dezember 2011 zum Übereinkommen über die Rechte des Kindes betreffend ein Mitteilungsverfahren"
 lang: "de"
-version: "2022-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20220923/de/xml/fedlex-data-admin-ch-eli-cc-2017-330-20220923-de-xml-7.xml"
+version: "2024-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20241211/de/xml/fedlex-data-admin-ch-eli-cc-2017-330-20241211-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Beitrittsurkunde von der Schweiz hinterlegt am 24. April 2017
 
 In Kraft getreten für die Schweiz am 24. Juli 2017
 
-(Stand am 23. September 2022)
+(Stand am 11. Dezember 2024)
 
 Die Vertragsstaaten dieses Protokolls,
 
@@ -252,7 +252,7 @@ Der Generalsekretär unterrichtet alle Staaten von:
 
 *(Es folgen die Unterschriften)*
 
-Geltungsbereich am 23. September 2022
+Geltungsbereich am 11. Dezember 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -277,11 +277,14 @@ Geltungsbereich am 23. September 2022
 | Georgien | 19. September | 2016 B | 19. Dezember | 2016 |
 | Irland | 24. September | 2014 | 24. Dezember | 2014 |
 | Italien* | 4. Februar | 2016 | 4. Mai | 2016 |
+| Kasachstan | 7. Februar | 2024 | 7. Mai | 2024 |
 | Kroatien | 18. April | 2017 | 18. Juli | 2017 |
 | Liechtenstein* | 25. Januar | 2017 | 25. April | 2017 |
+| Litauen | 3. Oktober | 2022 | 3. Januar | 2023 |
 | Luxemburg | 12. Februar | 2016 | 12. Mai | 2016 |
 | Malediven | 27. September | 2019 | 27. Dezember | 2019 |
 | Marshallinseln | 29. Januar | 2019 B | 29. April | 2019 |
+| Moldau | 22. September | 2023 B | 22. Dezember | 2023 |
 | Monaco* | 24. September | 2014 B | 24. Dezember | 2014 |
 | Mongolei | 28. September | 2015 | 28. Dezember | 2015 |
 | Montenegro | 24. September | 2013 | 14. April | 2014 |
@@ -305,7 +308,7 @@ Geltungsbereich am 23. September 2022
 | Ukraine* | 2. September | 2016 | 2. Dezember | 2016 |
 | Uruguay | 23. Februar | 2015 | 23. Mai | 2015 |
 | Zypern** | 11. September | 2017 | 11. Oktober | 2017 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Fakultativprotokoll gilt nicht für Grönland und die Färöer.<sup>b</sup> Das Fakultativprotokoll gilt nicht für Tokelau. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Fakultativprotokoll gilt nicht für Grönland und die Färöer.<sup>b</sup> Das Fakultativprotokoll gilt nicht für Tokelau. |  |  |  |  |
 
 Erklärung
 
