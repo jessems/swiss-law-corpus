@@ -4,20 +4,22 @@ sr: "0.631.252.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/797_803_823"
 title: "Convenzione internazionale del 10 gennaio 1952 intesa ad agevolare il passaggio alle frontiere dei viaggiatori e dei bagagli trasportati per ferrovia"
 lang: "it"
-version: "1975-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/797_803_823/19750401/it/xml/fedlex-data-admin-ch-eli-cc-1957-797_803_823-19750401-it-xml-2.xml"
+version: "2024-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/797_803_823/20241211/it/xml/fedlex-data-admin-ch-eli-cc-1957-797_803_823-20241211-it-xml-3.xml"
 format: "akn"
 ---
 
-0.631.252.55 (Stato 5 novembre 1999)Nicht löschen bitte "[^1] " !!
-
 0.631.252.55
 
-Traduzione*[^2]*
+<sup></sup>RU **1957** 823; FF **1957** I 37
+
+Traduzione
 
 Convenzione internazionale<br>intesa ad agevolare il passaggio<br>alle frontiere dei viaggiatori e dei bagagli<br>trasportati per ferrovia
 
-Conchiusa a Ginevra il 10 gennaio 1952<br>Approvata dall’Assemblea federale l’8 marzo 1957[^3]<br>Istrumento di ratificazione depositato dalla Svizzera il 5 giugno 1957<br>Entrata in vigore per la Svizzera il 5 giugno 1957
+Conchiusa a Ginevra il 10 gennaio 1952<br>Approvata dall’Assemblea federale l’8 marzo 1957[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 5 giugno 1957<br>Entrata in vigore per la Svizzera il 5 giugno 1957
+
+(Stato 11 dicembre 2024)
 
 I sottoscritti, debitamente autorizzati,
 
@@ -194,12 +196,11 @@ Fatto a Ginevra, in un solo esemplare, in lingua inglese e francese, i due testi
 
 (Seguono le firme)
 
-Allegato
-
-# Campo d’applicazione della convenzione il 1° gennaio 1985
+Campo d’applicazione l’11 dicembre 2024
 
 | Stati partecipanti | Ratificazione<br>Firma senza riserva<br>di ratificazione (Fi)<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Albania | 22 aprile | 2004 A | 22 aprile | 2004 |
 | Austria | 8 gennaio | 1956 A | 8 gennaio | 1956 |
 | Belgio | 22 luglio | 1953 | 22 luglio | 1953 |
 | Francia | 1° aprile | 1953 | 1° aprile | 1953 |
@@ -208,10 +209,7 @@ Allegato
 | Norvegia | 28 ottobre | 1952 | 1° aprile | 1953 |
 | Paesi Bassi | 10 gennaio | 1952 Fi | 1° aprile | 1953 |
 | Portogallo | 24 settembre | 1956 A | 24 settembre | 1956 |
-| Spagna | 17 aprile | 1962 A | 17 aprile | 1962 |
 | Svizzera* | 5 giugno | 1957 | 5 giugno | 1957 |
-| * | La convenzione s’applica parimenti al Principato del Liechtenstein, fintantoché esso sarà vincolato alla Svizzera da un trattato d’unione doganale. |  |  |  |
+| * La Conv. s’applica parimenti al Principato del Liechtenstein, fintantoché esso sarà vincolato alla Svizzera da un trattato d’unione doganale. |  |  |  |  |
 
-[^1]: RU 1957 823; FF 1957 I 37 ediz. ted. 1957 I 37 ediz. franc.
-[^2]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^3]: RU 1957 821
+[^1]: RU 1957 821
