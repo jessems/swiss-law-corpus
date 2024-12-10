@@ -4,14 +4,14 @@ sr: "0.191.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/918_960_876"
 title: "Protocole de signature facultative du 24 avril 1963 à la Convention de Vienne sur les relations consulaires, concernant le règlement obligatoire des différends"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/918_960_876/20121001/fr/xml/fedlex-data-admin-ch-eli-cc-1968-918_960_876-20121001-fr-xml-2.xml"
+version: "2024-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/918_960_876/20241211/fr/xml/fedlex-data-admin-ch-eli-cc-1968-918_960_876-20241211-fr-xml-4.xml"
 format: "akn"
 ---
 
 0.191.021
 
-RO **1968** 960
+<sup></sup>RO **1968** 960; FF **1964** II 477
 
 Texte original
 
@@ -19,9 +19,9 @@ Protocole de signature facultative<br>à la Convention de Vienne sur les relatio
 
 Conclu à Vienne le 24 avril 1963<br>Approuvé par l’Assemblée fédérale le 18 décembre 1964[^1]<br>Instrument de ratification déposé par la Suisse le 3 mai 1965<br>Entré en vigueur pour la Suisse le 19 mars 1967
 
-(Etat le 1<sup>er</sup> octobre 2012)
+(État le 11 décembre 2024)
 
-Les Etats parties au présent Protocole et à la Convention de Vienne sur les relations consulaires[^2], ci‑après dénommée «la Convention», qui a été adoptée par la Conférence des Nations Unies tenue à Vienne du 4 mars au 22 avril 1963,
+Les États parties au présent Protocole et à la Convention de Vienne sur les relations consulaires[^2], ci‑après dénommée «la Convention», qui a été adoptée par la Conférence des Nations Unies tenue à Vienne du 4 mars au 22 avril 1963,
 
 exprimant leur désir de recourir, pour ce qui les concerne, à la juridiction obligatoire de la Cour internationale de Justice pour la solution de tous différends touchant l’interprétation ou l’application de la Convention, à moins qu’un autre mode de règlement n’ait été accepté d’un commun accord par les parties dans un délai raisonnable.
 
@@ -43,11 +43,11 @@ Les parties peuvent convenir, dans un délai de deux mois après notification pa
 
 ###### Art. IV
 
-Les Etats parties à la Convention, au Protocole de signature facultative concernant l’acquisition de la nationalité et au présent Protocole peuvent à tout moment déclarer étendre les dispositions du présent Protocole aux différends résultant de l’interprétation ou de l’application du Protocole de signature facultative concernant l’acquisition de la nationalité. Ces déclarations seront notifiées au Secrétaire général de l’Organisation des Nations Unies.
+Les États parties à la Convention, au Protocole de signature facultative concernant l’acquisition de la nationalité et au présent Protocole peuvent à tout moment déclarer étendre les dispositions du présent Protocole aux différends résultant de l’interprétation ou de l’application du Protocole de signature facultative concernant l’acquisition de la nationalité. Ces déclarations seront notifiées au Secrétaire général de l’Organisation des Nations Unies.
 
 ###### Art. V
 
-Le présent Protocole sera ouvert à la signature de tous les Etats qui deviendront Parties à la Convention, de la manière suivante: jusqu’au 31 octobre 1963 au Ministère fédéral des Affaires étrangères de la République d’Autriche, et ensuite, jusqu’au 31 mars 1964, au siège de l’Organisation des Nations Unies à New York.
+Le présent Protocole sera ouvert à la signature de tous les États qui deviendront Parties à la Convention, de la manière suivante: jusqu’au 31 octobre 1963 au Ministère fédéral des Affaires étrangères de la République d’Autriche, et ensuite, jusqu’au 31 mars 1964, au siège de l’Organisation des Nations Unies à New York.
 
 ###### Art. VI
 
@@ -55,17 +55,17 @@ Le présent Protocole sera ratifié. Les instruments de ratification seront dép
 
 ###### Art. VII
 
-Le présent Protocole restera ouvert à l’adhésion de tous les Etats qui deviendront Parties à la Convention. Les instruments d’adhésion seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
+Le présent Protocole restera ouvert à l’adhésion de tous les États qui deviendront Parties à la Convention. Les instruments d’adhésion seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 
 ###### Art. VIII
 
 <sup>1.</sup> Le présent Protocole entrera en vigueur le même jour que la Convention ou, si cette seconde date est plus éloignée, le trentième jour suivant la date de dépôt du second instrument de ratification du Protocole ou d’adhésion à ce Protocole auprès du Secrétaire général de l’Organisation des Nations Unies.
 
-<sup>2.</sup> Pour chaque Etat qui ratifiera le présent Protocole ou y adhérera après son entrée en vigueur conformément au par.1 du présent article, le Protocole entrera en vigueur le trentième jour après le dépôt par cet Etat de son instrument de ratification ou d’adhésion.
+<sup>2.</sup> Pour chaque État qui ratifiera le présent Protocole ou y adhérera après son entrée en vigueur conformément au par.1 du présent article, le Protocole entrera en vigueur le trentième jour après le dépôt par cet État de son instrument de ratification ou d’adhésion.
 
 ###### Art. IX
 
-Le Secrétaire général de l’Organisation des Nations Unies notifiera à tous les Etats qui peuvent devenir Parties à la Convention:
+Le Secrétaire général de l’Organisation des Nations Unies notifiera à tous les États qui peuvent devenir Parties à la Convention:
 
 - a. Les signatures apposées au présent Protocole et le dépôt des instruments de ratification ou d’adhésion, conformément aux art. V, VI et VII;
 - b. Les déclarations faites conformément à lart. IV du présent Protocole;
@@ -73,7 +73,7 @@ Le Secrétaire général de l’Organisation des Nations Unies notifiera à tous
 
 ###### Art. X
 
-L’original du présent Protocole, dont les textes anglais, chinois, espagnol, français et russe font également foi, sera déposé auprès du Secrétaire général de l’Organisation des Nations Unies, qui en adressera des copies certifiées conformes à tous les Etats visés à l’art. V.
+L’original du présent Protocole, dont les textes anglais, chinois, espagnol, français et russe font également foi, sera déposé auprès du Secrétaire général de l’Organisation des Nations Unies, qui en adressera des copies certifiées conformes à tous les États visés à l’art. V.
 
 *En foi de quoi,* les plénipotentiaires soussignés, dûment autorisés par leurs gouvernements respectifs, ont signé le présent Protocole.
 
@@ -81,13 +81,9 @@ Fait à Vienne, le vingt‑quatre avril mil neuf cent soixante‑trois.
 
 (Suivent les signatures)
 
-Champ d’application le 1
+Champ d’application le 11 décembre 2024
 
-er
-
-octobre 2012
-
-| Etats parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification <br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne | 7 septembre | 1971 | 7 octobre | 1971 |
 | Australie | 12 février | 1973 A | 14 mars | 1973 |
@@ -125,28 +121,27 @@ octobre 2012
 | Nouvelle-Zélande | 10 septembre | 1974 A | 10 octobre | 1974 |
 | Oman | 31 mai | 1974 A | 30 juin | 1974 |
 | Pakistan | 29 mars | 1976 A | 28 avril | 1976 |
+| Palestine | 18 mars | 2019 A | 17 avril | 2019 |
 | Panama | 28 août | 1967 | 27 septembre | 1967 |
 | Paraguay | 23 décembre | 1969 A | 22 janvier | 1970 |
-| Pays-Bas<sup>a</sup> | 17 décembre | 1985 A | 16 janvier | 1986 |
-| [tab]Antilles néerlandaises | 17 décembre | 1985 | 16 janvier | 1986 |
-| [tab]Aruba | 17 décembre | 1985 | 16 janvier | 1986 |
-| Curaçao<sup>a</sup> | 17 décembre | 1985 | 16 janvier | 1986 |
-| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba)<sup>a</sup> | 17 décembre | 1985 | 16 janvier | 1986 |
-| Sint Maarten<sup>a</sup> | 17 décembre | 1985 | 16 janvier | 1986 |
+| Pays-Bas <sup>a</sup> | 17 décembre | 1985 A | 16 janvier | 1986 |
+| Aruba | 17 décembre | 1985 | 16 janvier | 1986 |
+| Curaçao | 17 décembre | 1985 | 16 janvier | 1986 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 17 décembre | 1985 | 16 janvier | 1986 |
+| Sint Maarten | 17 décembre | 1985 | 16 janvier | 1986 |
 | Pérou | 23 mars | 2007 | 22 avril | 2007 |
 | Philippines | 15 novembre | 1965 | 19 mars | 1967 |
 | République dominicaine | 4 mars | 1964 | 19 mars | 1967 |
 | Roumanie | 19 septembre | 2007 A | 19 octobre | 2007 |
 | Royaume-Uni | 9 mai | 1972 | 8 juin | 1972 |
-| [tab]Territoires sous la souveraineté territoriale du Royaume-Uni | 9 mai | 1972 | 8 juin | 1972 |
+| Territoires sous la souveraineté <br> territoriale du Royaume-Uni | 9 mai | 1972 | 8 juin | 1972 |
 | Sénégal | 29 avril | 1966 A | 19 mars | 1967 |
 | Seychelles | 29 mai | 1979 A | 28 juin | 1979 |
 | Slovaquie | 27 avril | 1999 A | 27 mai | 1999 |
 | Suède | 19 mars | 1974 | 18 avril | 1974 |
 | Suisse | 3 mai | 1965 | 19 mars | 1967 |
 | Suriname | 11 septembre | 1980 A | 11 octobre | 1980 |
-
-<sup>a</sup> Pour le Royaume en Europe.
+| <sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 1968 925
 [^2]: RS 0.191.02
