@@ -4,26 +4,22 @@ sr: "0.191.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/918_960_876"
 title: "Protocollo di firma facoltativa del 24 aprile 1963 alla Convenzione di Vienna sulle relazioni consolari, concernente il regolamento obbligatorio delle controversie"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/918_960_876/20121001/it/xml/fedlex-data-admin-ch-eli-cc-1968-918_960_876-20121001-it-xml-2.xml"
+version: "2024-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/918_960_876/20241211/it/xml/fedlex-data-admin-ch-eli-cc-1968-918_960_876-20241211-it-xml-4.xml"
 format: "akn"
 ---
 
 0.191.021
 
+RU **1968** 876; FF **1964** II 1849
+
 Traduzione
 
 Protocollo di firma facoltativa<br>alla Convenzione di Vienna sulle relazioni consolari,<br>concernente il regolamento obbligatorio delle controversie
 
-Conchiuso a Vienna il 24 aprile 1963
+Conchiuso a Vienna il 24 aprile 1963<br>Approvato dall’Assemblea federale il 18 dicembre 1964[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 3 maggio 1965<br>Entrato in vigore per la Svizzera il 19 marzo 1967
 
-Approvato dall’Assemblea federale il 18 dicembre 1964[^1]
-
-Istrumento di ratificazione depositato dalla Svizzera il 3 maggio 1965
-
-Entrato in vigore per la Svizzera il 19 marzo 1967
-
-(Stato 1° ottobre 2012)
+(Stato 11 dicembre 2024)
 
 Gli Stati Parti al presente Protocollo e alla Convenzione di Vienna sulle relazioni consolari[^2],
 
@@ -85,9 +81,9 @@ Fatto a Vienna, il ventiquattro aprile millenovecentosessantatre.
 
 (Seguono le firme)
 
-Campo d’applicazione il 1° ottobre 2012
+Campo d’applicazione l’11 dicembre 2024
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Australia | 12 febbraio | 1973 A | 14 marzo | 1973 |
 | Austria | 12 giugno | 1969 | 12 luglio | 1969 |
@@ -127,9 +123,10 @@ Campo d’applicazione il 1° ottobre 2012
 | Paesi Bassi <sup>a</sup> | 17 dicembre | 1985 A | 16 gennaio | 1986 |
 | Aruba | 17 dicembre | 1985 | 16 gennaio | 1986 |
 | Curaçao | 17 dicembre | 1985 | 16 gennaio | 1986 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 17 dicembre | 1985 | 16 gennaio | 1986 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 17 dicembre | 1985 | 16 gennaio | 1986 |
 | Sint Maarten | 17 dicembre | 1985 | 16 gennaio | 1986 |
 | Pakistan | 29 marzo | 1976 A | 28 aprile | 1976 |
+| Palestina | 18 marzo | 2019 A | 17 aprile | 2019 |
 | Panama | 28 agosto | 1967 | 27 settembre | 1967 |
 | Paraguay | 23 dicembre | 1969 A | 22 gennaio | 1970 |
 | Perù | 23 marzo | 2007 | 22 aprile | 2007 |
@@ -146,5 +143,5 @@ Campo d’applicazione il 1° ottobre 2012
 | Ungheria | 8 dicembre | 1989 A | 7 gennaio | 1990 |
 | <sup>a</sup> Per il Regno in Europa. |  |  |  |  |
 
-[^1]: RU 1968 876; FF 1964 II 1849 RU 1968 841
+[^1]: RU 1968 841
 [^2]: RS 0.191.02
