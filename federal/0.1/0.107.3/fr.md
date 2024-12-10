@@ -4,8 +4,8 @@ sr: "0.107.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/330"
 title: "Protocole facultatif du 19 décembre 2011 à la Convention relative aux droits de l'enfant établissant une procédure de présentation de communications"
 lang: "fr"
-version: "2022-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20220923/fr/xml/fedlex-data-admin-ch-eli-cc-2017-330-20220923-fr-xml-7.xml"
+version: "2024-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20241211/fr/xml/fedlex-data-admin-ch-eli-cc-2017-330-20241211-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 24 avril 2017
 
 Entré en vigueur pour la Suisse le 24 juillet 2017
 
-(État le 23 septembre 2022)
+(État le 11 décembre 2024)
 
 Les États parties au présent Protocole,
 
@@ -252,9 +252,9 @@ Le Secrétaire général informe tous les États:
 
 *(Suivent les signatures)*
 
-Champ d’application le 23 septembre 2022
+Champ d’application le 11 décembre 2024
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie* | 29 mai | 2013 | 14 avril | 2014 |
 | Allemagne* | 28 février | 2013 | 14 avril | 2014 |
@@ -270,7 +270,7 @@ Champ d’application le 23 septembre 2022
 | Chypre** | 11 septembre | 2017 | 11 octobre | 2017 |
 | Costa Rica | 14 janvier | 2014 | 14 avril | 2014 |
 | Croatie | 18 avril | 2017 | 18 juillet | 2017 |
-| Danemark <sup>a</sup> | 7 octobre | 2015 A | 7 janvier | 2016 |
+| Danemark<sup>a</sup> | 7 octobre | 2015 A | 7 janvier | 2016 |
 | El Salvador | 9 février | 2015 | 9 mai | 2015 |
 | Équateur | 19 septembre | 2018 | 19 décembre | 2018 |
 | Espagne | 3 juin | 2013 | 14 avril | 2014 |
@@ -281,9 +281,12 @@ Champ d’application le 23 septembre 2022
 | Îles Marshall | 29 janvier | 2019 A | 29 avril | 2019 |
 | Irlande | 24 septembre | 2014 | 24 décembre | 2014 |
 | Italie* | 4 février | 2016 | 4 mai | 2016 |
+| Kazakhstan | 7 février | 2024 | 7 mai | 2024 |
 | Liechtenstein* | 25 janvier | 2017 | 25 avril | 2017 |
+| Lituanie | 3 octobre | 2022 | 3 janvier | 2023 |
 | Luxembourg | 12 février | 2016 | 12 mai | 2016 |
 | Maldives | 27 septembre | 2019 | 27 décembre | 2019 |
+| Moldova | 22 septembre | 2023 A | 22 décembre | 2023 |
 | Monaco* | 24 septembre | 2014 A | 24 décembre | 2014 |
 | Mongolie | 28 septembre | 2015 | 28 décembre | 2015 |
 | Monténégro | 24 septembre | 2013 | 14 avril | 2014 |
@@ -291,8 +294,8 @@ Champ d’application le 23 septembre 2022
 | Palestine | 10 avril | 2019 A | 10 juillet | 2019 |
 | Panama | 16 février | 2017 A | 16 mai | 2017 |
 | Paraguay | 20 janvier | 2017 | 20 avril | 2017 |
-| Portugal* | 24 septembre | 2013 | 14 avril | 2014 |
 | Pérou | 6 janvier | 2016 | 6 avril | 2016 |
+| Portugal* | 24 septembre | 2013 | 14 avril | 2014 |
 | République tchèque* | 2 décembre | 2015 | 2 mars | 2016 |
 | Saint-Marin* | 26 septembre | 2018 A | 26 décembre | 2018 |
 | Samoa | 29 avril | 2016 A | 29 juillet | 2016 |
@@ -305,7 +308,7 @@ Champ d’application le 23 septembre 2022
 | Turquie* | 26 décembre | 2017 | 26 mars | 2018 |
 | Ukraine* | 2 septembre | 2016 | 2 décembre | 2016 |
 | Uruguay | 23 février | 2015 | 23 mai | 2015 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Protocole facultatif ne s’applique pas au Groenland et aux îles Féroé.<sup>b</sup> Le Protocole facultatif ne s’applique pas au Tokélaou. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Protocole facultatif ne s’applique pas au Groenland et aux îles Féroé.<sup>b</sup> Le Protocole facultatif ne s’applique pas au Tokélaou. |  |  |  |  |
 
 Déclaration
 
