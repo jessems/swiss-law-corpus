@@ -4,8 +4,8 @@ sr: "0.107.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/330"
 title: "Protocollo facoltativo del 19 dicembre 2011 alla Convenzione sui diritti del fanciullo che istituisce una procedura per la presentazione di comunicazioni"
 lang: "it"
-version: "2022-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20220923/it/xml/fedlex-data-admin-ch-eli-cc-2017-330-20220923-it-xml-7.xml"
+version: "2024-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20241211/it/xml/fedlex-data-admin-ch-eli-cc-2017-330-20241211-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ RU **2017** 3239; FF **2016** 163
 
 Protocollo facoltativo alla Convenzione sui diritti<br>del fanciullo che istituisce una procedura<br>per la presentazione di comunicazioni
 
-Concluso a New York il 19 dicembre 2011
+Concluso a New York il 19 dicembre 2011<br>Approvato dall’Assemblea federale il 16 dicembre 2016[^1]<br>Strumento di adesione depositato dalla Svizzera il 24 aprile 2017<br>Entrato in vigore per la Svizzera il 24 luglio 2017
 
-Approvato dall’Assemblea federale il 16 dicembre 2016[^1]
-
-Strumento di adesione depositato dalla Svizzera il 24 aprile 2017
-
-Entrato in vigore per la Svizzera il 24 luglio 2017
-
-(Stato 23 settembre 2022)
+(Stato 11 dicembre 2024)
 
 Gli Stati parte al presente Protocollo,
 
@@ -252,9 +246,9 @@ II Segretario generale informa tutti gli Stati parte in merito:
 
 *(Seguono le firme)*
 
-Campo d’applicazione il 23 settembre 2022
+Campo d’applicazione l’11 dicembre 2024
 
-| Stati parte | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica <br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania* | 29 maggio | 2013 | 14 aprile | 2014 |
 | Andorra | 25 settembre | 2014 | 25 dicembre | 2014 |
@@ -279,10 +273,13 @@ Campo d’applicazione il 23 settembre 2022
 | Germania* | 28 febbraio | 2013 | 14 aprile | 2014 |
 | Irlanda | 24 settembre | 2014 | 24 dicembre | 2014 |
 | Italia* | 4 febbraio | 2016 | 4 maggio | 2016 |
+| Kazakistan | 7 febbraio | 2024 | 7 maggio | 2024 |
 | Liechtenstein* | 25 gennaio | 2017 | 25 aprile | 2017 |
+| Lituania | 3 ottobre | 2022 | 3 gennaio | 2023 |
 | Lussemburgo | 12 febbraio | 2016 | 12 maggio | 2016 |
 | Maldive | 27 settembre | 2019 | 27 dicembre | 2019 |
 | Marshall, Isole | 29 gennaio | 2019 A | 29 aprile | 2019 |
+| Moldova | 22 settembre | 2023 A | 22 dicembre | 2023 |
 | Monaco* | 24 settembre | 2014 A | 24 dicembre | 2014 |
 | Mongolia | 28 settembre | 2015 | 28 dicembre | 2015 |
 | Montenegro | 24 settembre | 2013 | 14 aprile | 2014 |
@@ -305,7 +302,7 @@ Campo d’applicazione il 23 settembre 2022
 | Turchia* | 26 dicembre | 2017 | 26 marzo | 2018 |
 | Ucraina* | 2 settembre | 2016 | 2 dicembre | 2016 |
 | Uruguay | 23 febbraio | 2015 | 23 maggio | 2015 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU, ad eccezione delle riserve e dichiarazioni della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. facoltativo non si applica alla Groenlandia e alle Isole Faeröer.<sup>b</sup> Il Protocollo facoltativo non si applica a Tokelau. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU, ad eccezione delle riserve e dichiarazioni della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. facoltativo non si applica alla Groenlandia e alle Isole Faeröer.<sup>b</sup> Il Prot. facoltativo non si applica a Tokelau. |  |  |  |  |
 
 Dichiarazione
 
