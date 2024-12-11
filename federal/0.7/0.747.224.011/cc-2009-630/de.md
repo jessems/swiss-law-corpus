@@ -4,8 +4,8 @@ sr: "0.747.224.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/630"
 title: "Übereinkommen vom 9. September 1996 über die Sammlung, Abgabe und Annahme von Abfällen in der Rhein- und Binnenschifffahrt (mit Anlagen)"
 lang: "de"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2009-630-20241001-de-xml-6.xml"
+version: "2024-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20241212/de/xml/fedlex-data-admin-ch-eli-cc-2009-630-20241212-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Originaltext
 
 Abgeschlossen in Strassburg am 9. September 1996 <br>Von der Bundesversammlung genehmigt am 19. Dezember 1997[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 1998 <br>In Kraft getreten für die Schweiz am 1. November 2009
 
-(Stand am 1. Oktober 2024)
+(Stand am 12. Dezember 2024)
 
 Die Bundesrepublik Deutschland, <br>Das Königreich Belgien, <br>Die Französische Republik, <br>Das Grossherzogtum Luxemburg, <br>Das Königreich der Niederlande, <br>Die Schweizerische Eidgenossenschaft,
 
@@ -650,7 +650,7 @@ Die Absätze 1 und 4 finden keine Anwendung für Schiffe, die ausschliesslich ei
 - a) die Lieferung von Treibstoffen, Trinkwasser und Bordvorräten an See- und an Binnenschiffe (Bevorratungsschiffe);
 - b) die Sammlung öl- und fetthaltiger Abfälle der See- und Binnenschiffe;
 - c) den Transport von verflüssigten Gasen (ADN Typ G);
-- d) den Transport von flüssigem Schwefel (bei 180 °C), Zementpulver, Flugasche und vergleichbaren Gütern, die als Schüttgut oder pumpbare Ladung befördert werden, wobei von einem ausschliesslich für die betroffene Güterkategorie geeigneten System für Beladung, Entladung und Lagerung an Bord Gebrauch gemacht wird;
+- d) den Transport von flüssigem Schwefel, Zementpulver, Flugasche und vergleichbaren Gütern, die als Schüttgut oder pumpbare Ladung befördert werden, wobei von einem ausschließlich für die betroffene Güterkategorie geeigneten System für Beladung, Entladung und Lagerung an Bord Gebrauch gemacht wird;
 - e) den Transport von Sand, Kies und/oder Baggergut von der Baggerstelle zur Entladestelle.
 
 Diese Bestimmung findet keine Anwendung auf den Transport gemischter Ladungen mit solchen Schiffen.

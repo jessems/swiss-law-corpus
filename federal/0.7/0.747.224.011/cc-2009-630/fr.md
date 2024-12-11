@@ -4,8 +4,8 @@ sr: "0.747.224.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/630"
 title: "Convention du 9 septembre 1996 relative à la collecte, au dépôt et à la réception des déchets survenant en navigation rhénane et intérieure (avec annexes)"
 lang: "fr"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2009-630-20241001-fr-xml-6.xml"
+version: "2024-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20241212/fr/xml/fedlex-data-admin-ch-eli-cc-2009-630-20241212-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>relative à la collecte, au dépôt et à la réception des déche
 
 Conclue à Strasbourg le 9 septembre 1996<br>Approuvée par l’Assemblée fédérale le 19 décembre 1997[^1]<br>Instrument de ratification déposé par la Suisse le 16 juillet 1998<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> novembre 2009
 
-(État le 1<sup>er</sup> octobre 2024)
+(État le 12 décembre 2024)
 
 La République fédérale d’Allemagne,<br>le Royaume de Belgique,<br>la République française,<br>le Grand Duché de Luxembourg,<br>le Royaume des Pays-Bas,<br>la Confédération suisse,
 
@@ -650,7 +650,7 @@ Les ch. 1 et 4 ne s’appliquent pas aux bateaux uniquement utilisés pour:
 - a) la livraison de carburants, d’eau potable et d’avitaillements de bord à des navires de mer et bateaux de la navigation intérieure (bateaux avitailleurs);
 - b) la collecte de déchets huileux et graisseux provenant de navires de mer et bateaux de la navigation intérieure;
 - c) le transport de gaz liquéfiés (ADN, Type G);
-- d) le transport de soufre brut liquide (à 180 °C), de ciment, de cendres volantes et de matières comparables qui sont transportées en vrac ou pouvant être pompées, lorsqu’un système approprié exclusivement pour la catégorie de cargaison concernée est utilisé pour le chargement, le déchargement et le stockage à bord;
+- d) le transport de soufre brut liquide, de ciment, de cendres volantes et de matières comparables qui sont transportées en vrac ou pouvant être pompées, lorsqu’un système approprié exclusivement pour la catégorie de cargaison concernée est utilisé pour le chargement, le déchargement et le stockage à bord;
 - e) le transport de sable, de graviers et/ou de produits de dragage depuis le lieu d’extraction vers le site de déchargement.
 
 La présente disposition ne s’applique pas au transport de cargaisons mixtes à bord de tels bateaux.
