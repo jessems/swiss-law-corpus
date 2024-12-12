@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordinanza del 4 marzo 2022 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2024-10-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20241017/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20241017-it-xml-2.xml"
+version: "2024-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20241213/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20241213-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti in relazione <br>alla situazione in Ucraina
 
-del 4 marzo 2022 (Stato 17 ottobre 2024)
+del 4 marzo 2022 (Stato 13 dicembre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -2994,372 +2994,372 @@ Allegato 33
 
 [^1]: RS 101
 [^2]: RS 946.231
-[^3]: Nuovo testo giusta il n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^4]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^5]: Introdotta dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^6]: Introdotta dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^7]: Introdotta dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^8]: Introdotta dal n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^9]: Abrogato dal n. I dell’O del 23 nov. 2022, con effetto dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^10]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^11]: Con effetto fino al 22 nov. 2026 (RU 2023 452 n. III).
-[^12]: Introdotto dal n. I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 al 28 mar. 2027 (RU 2023 168).
-[^13]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 al 15 ago. 2027 (RU 2023 452).
-[^14]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^15]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^3]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^4]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^5]: Introdotta dalla cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^6]: Introdotta dalla cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^7]: Introdotta dalla cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^8]: Introdotta dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^9]: Abrogato dalla cifra I dell’O del 23 nov. 2022, con effetto dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^10]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^11]: Con effetto fino al 22 nov. 2026 (RU 2023 452 cifra III).
+[^12]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 al 28 mar. 2027 (RU 2023 168).
+[^13]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 al 15 ago. 2027 (RU 2023 452).
+[^14]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^15]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
 [^16]: RS 0.515.08
-[^17]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^18]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^19]: Nuovo testo giusta il n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^20]: Abrogato dal n. I dell’O del 23 nov. 2022, con effetto dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^17]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^18]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^19]: Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^20]: Abrogato dalla cifra I dell’O del 23 nov. 2022, con effetto dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
 [^21]: RS 946.202.1
-[^22]: Nuovo testo giusta il n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^22]: Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
 [^23]: In vigore fino al 28 feb. 2026 (RU 2022 198).
-[^24]: Introdotto dal n. I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^24]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
 [^25]: In vigore fino al 28 feb. 2026 (RU 2022 198).
 [^26]: Con effetto fino al 15 ago. 2027 (RU 2023 452).
-[^27]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^28]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^29]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 al 28 feb. 2026 (RU 2022 198).
-[^30]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00, la lett. b con effetto fino al 15 ago. 2027 (RU 2023 452).
+[^27]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^28]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^29]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 al 28 feb. 2026 (RU 2022 198).
+[^30]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00, la lett. b con effetto fino al 15 ago. 2027 (RU 2023 452).
 [^31]: In vigore fino al 28 feb. 2026 (RU 2022 198).
 [^32]: Con effetto fino al 15 ago. 2027 (RU 2023 452).
-[^33]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^34]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 al 28 feb. 2026 (RU 2022 198).
+[^33]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^34]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 al 28 feb. 2026 (RU 2022 198).
 [^35]: In vigore fino al 28 feb. 2026 (RU 2022 198).
-[^36]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^37]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^38]: Abrogata dal n. I dell’O del 31 ago. 2022, con effetto dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^36]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^37]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^38]: Abrogata dalla cifra I dell’O del 31 ago. 2022, con effetto dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
 [^39]: RS 946.202.1
-[^40]: Introdotto dal n. I dell’O del 29 mar. 2023 (RU 2023 168). Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^41]: Nuovo testo giusta il n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^42]: Nuovo testo giusta il n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^43]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^44]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^45]: Introdotta dal n. I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^46]: Introdotta dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^47]: Introdotto dal n. I dell’O del 29 mar. 2023 (RU 2023 168). Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^48]: Nuovo testo giusta il n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^40]: Introdotto dalla cifra I dell’O del 29 mar. 2023 (RU 2023 168). Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^41]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^42]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^43]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^44]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^45]: Introdotta dalla cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^46]: Introdotta dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^47]: Introdotto dalla cifra I dell’O del 29 mar. 2023 (RU 2023 168). Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^48]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
 [^49]: RS 946.202.1
-[^50]: Introdotto dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^51]: Nuovo testo giusta il n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^50]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^51]: Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
 [^52]: RS 946.202.1
-[^53]: Nuovo testo giusta il n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^54]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^55]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^56]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^57]: Introdotto dal n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^58]: Introdotto dal n. I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta il n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^59]: Introdotto dal n. I dell’O del 25 gen. 2023 (RU 2023 31). Nuovo testo giusta il n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^60]: Introdotto dal n. I dell’O del 16 ago. 2023 (RU 2023 452). Nuovo testo giusta il n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^61]: Introdotto dal n. I dell’O del 16 ago. 2023 (RU 2023 452). Nuovo testo giusta il n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^62]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^63]: Introdotto dal n. I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^64]: Introdotto dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^53]: Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^54]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^55]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^56]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^57]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^58]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^59]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^60]: Introdotto dalla cifra I dell’O del 16 ago. 2023 (RU 2023 452). Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^61]: Introdotto dalla cifra I dell’O del 16 ago. 2023 (RU 2023 452). Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^62]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^63]: Introdotto dalla cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^64]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
 [^65]: In vigore fino al 28 feb. 2026 (RU 2022 198).
 [^66]: In vigore fino al 28 feb. 2026 (RU 2022 198).
 [^67]: Con effetto fino al 15 ago. 2027 (RU 2023 452).
-[^68]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^68]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
 [^69]: In vigore fino al 28 feb. 2026 (RU 2022 198).
 [^70]: In vigore fino al 28 feb. 2026 (RU 2022 198).
-[^71]: Introdotto dal n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^72]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 fino al 26 apr. 2026 (RU 2023 452).
+[^71]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^72]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 fino al 26 apr. 2026 (RU 2023 452).
 [^73]: Con effetto fino al 15 ago. 2027 (RU 2023 452).
-[^74]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^74]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
 [^75]: In vigore fino al 26 apr. 2026 (RU 2022 260).
-[^76]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^76]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
 [^77]: Con effetto fino al 15 ago. 2027 (RU 2023 452).
-[^78]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^79]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^80]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^81]: Nuovo testo giusta il n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^82]: Nuovo testo giusta il n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^83]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^84]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^85]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^86]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^87]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^88]: Nuovo testo giusta il n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^89]: Abrogato dal n. I dell’O del 31 gen. 2024, con effetto dal 20 giu. 2024 (RU 2024 51).
-[^90]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 20 giu. 2024 (RU 2024 51).
-[^91]: Introdotto dal n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^92]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^93]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^94]: Nuovo testo giusta il n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^95]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^96]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^97]: Introdotta dal n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^98]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^99]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^100]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^101]: Introdotta dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^102]: Introdotta dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^103]: Introdotta dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^104]: Introdotta dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^105]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^106]: Introdotto dal n. I dell’O del 25 gen. 2023 (RU 2023 31). Nuovo testo giusta il n. I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^107]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^108]: Introdotta dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^109]: Abrogato dal n. I dell’O del 16 ago. 2023, con effetto dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^110]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^111]: Nuovo testo giusta il n. I dell’O del 16 dic. 2022, in vigore dal 16 dic. 2022 alle ore 18.00 (RU 2022 824).
-[^112]: Introdotto dal n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^113]: Introdotto dal n. I dell’O del 29 giu. 2022 (RU 2022 381). Nuovo testo giusta il n. I dell’O del 16 dic. 2022, in vigore dal 16 dic. 2022 alle ore 18.00 (RU 2022 824).
-[^114]: Introdotto dal n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^115]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^116]: Introdotto dal n. I dell’O del 25 gen. 2023 (RU 2023 31). Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^117]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^118]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^119]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^120]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^121]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^122]: Introdotto dal n. I dell’O del 25 mar. 2022 (RU 2022 198). Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00, il cpv. 2 in vigore dal 30 set. 2023 (RU 2022 708).
-[^123]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^124]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^125]: Introdotto dal n. I dell’O del 16 ago. 2023 (RU 2023 452). Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^126]: Introdotto dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^127]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^128]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^129]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^130]: Introdotto dal n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^131]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^132]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^133]: Introdotto dal n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00, cpv. 3 vigore dal 29 lug. 2022 (RU 2022 260).
-[^134]: Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^135]: Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^136]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^137]: Introdotta dal n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^138]: Introdotto dal n. I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta il n. I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^139]: Nuovo testo giusta il n. I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
-[^140]: Introdotto dal n. I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^141]: Introdotto dal n. I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta il n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^142]: Introdotto dal n. I dell’O del 3 ago. 2022, in vigore dal 3 ago. 2022 alle ore 18.00 (RU 2022 436).
-[^143]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^144]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^145]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^146]: Introdotto dal n. I dell’O del 25 gen. 2023 (RU 2023 31). Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024, cpv. 4 dal 1° mar. 2024 dal 1° mar. 2024 (RU 2024 51).
-[^147]: Nuovo testo giusta il n. I dell’O del 21 ago. 2024, in vigore dal 1° set. 2024 (RU 2024 433).
-[^148]: Introdotto dal n. I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
-[^149]: Introdotto dal n. I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
-[^150]: Nuovo testo giusta il n. I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
-[^151]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^152]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 20 mar. 2024 (RU 2024 51).
-[^153]: Nuovo testo giusta il n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^154]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^155]: Nuovo testo giusta il n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^156]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^157]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^158]: Introdotta dal n. I dell’O del 16 ago. 2023 (RU 2023 452). Abrogata dal n. I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^159]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^160]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^161]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^162]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^163]: Abrogata dal n. I dell’O del 29 mar. 2023, con effetto dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^164]: Introdotta dal n. I dell’O del 3 ago. 2022, in vigore dal 3 ago. 2022 alle ore 18.00 (RU 2022 436).
-[^165]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^166]: Introdotto dal n. I dell’O del 27 apr. 2022 (RU 2022 260). Nuovo testo giusta il n. I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^78]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^79]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^80]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^81]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^82]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^83]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^84]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^85]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^86]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^87]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^88]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^89]: Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 20 giu. 2024 (RU 2024 51).
+[^90]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 20 giu. 2024 (RU 2024 51).
+[^91]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^92]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^93]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^94]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^95]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^96]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^97]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^98]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^99]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^100]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^101]: Introdotta dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^102]: Introdotta dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^103]: Introdotta dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^104]: Introdotta dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^105]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^106]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^107]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^108]: Introdotta dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^109]: Abrogato dalla cifra I dell’O del 16 ago. 2023, con effetto dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^110]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^111]: Nuovo testo giusta la cifra I dell’O del 16 dic. 2022, in vigore dal 16 dic. 2022 alle ore 18.00 (RU 2022 824).
+[^112]: Introdotto dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^113]: Introdotto dalla cifra I dell’O del 29 giu. 2022 (RU 2022 381). Nuovo testo giusta la cifra I dell’O del 16 dic. 2022, in vigore dal 16 dic. 2022 alle ore 18.00 (RU 2022 824).
+[^114]: Introdotto dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^115]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^116]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^117]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^118]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^119]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^120]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^121]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^122]: Introdotto dalla cifra I dell’O del 25 mar. 2022 (RU 2022 198). Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00, il cpv. 2 in vigore dal 30 set. 2023 (RU 2022 708).
+[^123]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^124]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^125]: Introdotto dalla cifra I dell’O del 16 ago. 2023 (RU 2023 452). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^126]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^127]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^128]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^129]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^130]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^131]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^132]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^133]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00, cpv. 3 vigore dal 29 lug. 2022 (RU 2022 260).
+[^134]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^135]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^136]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^137]: Introdotta dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^138]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^139]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
+[^140]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^141]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^142]: Introdotto dalla cifra I dell’O del 3 ago. 2022, in vigore dal 3 ago. 2022 alle ore 18.00 (RU 2022 436).
+[^143]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^144]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^145]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^146]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024, cpv. 4 dal 1° mar. 2024 dal 1° mar. 2024 (RU 2024 51).
+[^147]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2024, in vigore dal 1° set. 2024 (RU 2024 433).
+[^148]: Introdotto dalla cifra I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
+[^149]: Introdotto dalla cifra I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
+[^150]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
+[^151]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^152]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 20 mar. 2024 (RU 2024 51).
+[^153]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^154]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^155]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^156]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^157]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^158]: Introdotta dalla cifra I dell’O del 16 ago. 2023 (RU 2023 452). Abrogata dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^159]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^160]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^161]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^162]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^163]: Abrogata dalla cifra I dell’O del 29 mar. 2023, con effetto dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^164]: Introdotta dalla cifra I dell’O del 3 ago. 2022, in vigore dal 3 ago. 2022 alle ore 18.00 (RU 2022 436).
+[^165]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^166]: Introdotto dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
 [^167]: Regolamento (UE) n. 269/2014 del Consiglio, del 17 marzo 2014, concernente misure restrittive relative ad azioni che compromettono o minacciano l’integrità territoriale, al sovranità e l’indipendenza dell’Ucraina, versione della GU L 78 del 17.3.2014, modificato dal regolamento (UE) 2023/2873 del Consiglio, del 18 dicembre 2023, versione della GU L, 2023/2873, 18.12.2023.
-[^168]: Introdotto dal n. I dell’O del 29 mar. 2023 (RU 2023 168). Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^169]: Introdotto dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^170]: Introdotto dal n. I dell’O del 25 mar. 2022 (RU 2022 198). Nuovo testo giusta il n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^171]: Nuovo testo giusta il n. I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^172]: Introdotto dal n. I dell’O del 27 apr. 2022 (RU 2022 260). Nuovo testo giusta il n. I dell’O del 3 ago. 2022, in vigore dal 3 ago. 2022 alle ore 18.00 (RU 2022 436).
-[^173]: Introdotto dal n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^174]: Introdotto dal n. I dell’O del 29 mar. 2023 (RU 2023 168). Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^175]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^176]: Introdotto dal n. I dell’O del 3 ago. 2022 (RU 2022 436). Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^177]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^178]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^179]: Introdotto dal n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^180]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^181]: Introdotto dal n. I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^182]: Introdotto dal n. I dell’O del 29 mar. 2023 (RU 2023 168). Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^183]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^184]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^185]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^186]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^187]: Introdotto dal n. I dell’O del 3 ago. 2022 (RU 2022 436). Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^188]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^168]: Introdotto dalla cifra I dell’O del 29 mar. 2023 (RU 2023 168). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^169]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^170]: Introdotto dalla cifra I dell’O del 25 mar. 2022 (RU 2022 198). Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^171]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^172]: Introdotto dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Nuovo testo giusta la cifra I dell’O del 3 ago. 2022, in vigore dal 3 ago. 2022 alle ore 18.00 (RU 2022 436).
+[^173]: Introdotto dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^174]: Introdotto dalla cifra I dell’O del 29 mar. 2023 (RU 2023 168). Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^175]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^176]: Introdotto dalla cifra I dell’O del 3 ago. 2022 (RU 2022 436). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^177]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^178]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^179]: Introdotto dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^180]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^181]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^182]: Introdotto dalla cifra I dell’O del 29 mar. 2023 (RU 2023 168). Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^183]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^184]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^185]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^186]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^187]: Introdotto dalla cifra I dell’O del 3 ago. 2022 (RU 2022 436). Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^188]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
 [^189]: N. 13 della correzione del 15 mar. 2024 (RU 2024 107). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^190]: Introdotto dal n. I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^191]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^192]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^193]: Nuovo testo giusta il n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^194]: Nuovo testo giusta il n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00, la lett. b in vigore dal 17 mar. 2023 (RU 2023 31).
-[^195]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^196]: Nuovo testo giusta il n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^197]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^198]: Introdotta dal n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^199]: Introdotta dal n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^200]: Nuovo testo giusta il n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^201]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^202]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^203]: Nuovo testo giusta il n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^204]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^205]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 2 mar. 2024 (RU 2024 51).
-[^206]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^207]: Introdotta dal n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^208]: Introdotta dal n. I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^209]: Nuovo testo giusta il n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^210]: Nuovo testo giusta il n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^211]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^212]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^213]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^214]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^215]: Nuovo testo giusta il n. I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^216]: Introdotto dal n. I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^217]: Introdotto dal n. I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^218]: Introdotto dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^219]: Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^220]: Introdotto dal n. I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta il n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00, le lett. b-d in vigore il 24 feb. 2023 (RU 2023 31).
-[^221]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^222]: Nuovo testo giusta il n. I dell’O del 3 ago. 2022, in vigore dal 3 ago. 2022 alle ore 18.00 (RU 2022 436).
-[^223]: Introdotta dal n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^224]: Introdotta dal n. I dell’O del 3 ago. 2022 (RU 2022 436). Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^225]: Introdotta dal n. I dell’O del 3 ago. 2022 (RU 2022 436). Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^226]: Introdotta dal n. I dell’O del 3 ago. 2022, in vigore dal 3 ago. 2022 alle ore 18.00 (RU 2022 436).
-[^227]: Introdotta dal n. I dell’O del 29 mar. 2023 (RU 2023 168). Abrogata dal n. I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^228]: Nuovo testo giusta il n. I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^229]: Nuovo testo giusta il n. I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^230]: Nuovo testo giusta il n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^231]: Introdotto dal n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^232]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^233]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^234]: Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^235]: Nuovo testo giusta il n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^236]: Introdotto dal n. I dell’O del 25 mar. 2022, in vigore dal 15 apr. 2022 (RU 2022 198).
-[^237]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^238]: Introdotto dal n. I dell’O del 25 mar. 2022 (RU 2022 198). Nuovo testo giusta il n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^239]: Nuovo testo giusta il n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^240]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^241]: Introdotto dal n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^242]: Nuovo testo giusta il n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^190]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^191]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^192]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^193]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^194]: Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00, la lett. b in vigore dal 17 mar. 2023 (RU 2023 31).
+[^195]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^196]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^197]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^198]: Introdotta dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^199]: Introdotta dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^200]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^201]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^202]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^203]: Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^204]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^205]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 2 mar. 2024 (RU 2024 51).
+[^206]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^207]: Introdotta dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^208]: Introdotta dalla cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^209]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^210]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^211]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^212]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^213]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^214]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^215]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^216]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^217]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^218]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^219]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^220]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00, le lett. b-d in vigore il 24 feb. 2023 (RU 2023 31).
+[^221]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^222]: Nuovo testo giusta la cifra I dell’O del 3 ago. 2022, in vigore dal 3 ago. 2022 alle ore 18.00 (RU 2022 436).
+[^223]: Introdotta dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^224]: Introdotta dalla cifra I dell’O del 3 ago. 2022 (RU 2022 436). Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^225]: Introdotta dalla cifra I dell’O del 3 ago. 2022 (RU 2022 436). Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^226]: Introdotta dalla cifra I dell’O del 3 ago. 2022, in vigore dal 3 ago. 2022 alle ore 18.00 (RU 2022 436).
+[^227]: Introdotta dalla cifra I dell’O del 29 mar. 2023 (RU 2023 168). Abrogata dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^228]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^229]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^230]: Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^231]: Introdotto dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^232]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^233]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^234]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^235]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^236]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 15 apr. 2022 (RU 2022 198).
+[^237]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^238]: Introdotto dalla cifra I dell’O del 25 mar. 2022 (RU 2022 198). Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^239]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^240]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^241]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^242]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
 [^243]: RS 0.422.10
 [^244]: RS 0.424.10
-[^245]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^246]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^247]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^248]: Introdotto dal n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00, il cpv. 2 entra in vigore il 29 mag. 2022 (RU 2022 260).
-[^249]: Abrogato temporanemente dal n. I dell’O del 29 giu. 2022, con effetto dal 29 giu. 2022 alle ore 18.00 al 31 lug. 2022 (RU 2022 381).
-[^250]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^251]: Introdotta dal n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^252]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 381).
-[^253]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^254]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^255]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^256]: Introdotto dal n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^257]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^258]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^259]: Nuovo testo giusta il n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^260]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^261]: Nuovo testo giusta il n. I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^262]: Introdotto dal n. I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta il n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^263]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^264]: Introdotto dal n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^265]: Introdotto dal n. I dell’O del 25 gen. 2023 (RU 2023 31). Abrogato dal n. I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^266]: Nuovo testo giusta il n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^267]: Introdotta dal n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^268]: Introdotta dal n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^269]: Introdotta dal n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^270]: Introdotta dal n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^271]: Introdotta dal n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^272]: Introdotta dal n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^273]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^274]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^275]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^276]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^277]: Introdotto dal n. I dell’O del 29 mar. 2023, in vigore dal 27 apr. 2023 (RU 2023 168).
-[^278]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^245]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^246]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^247]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^248]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00, il cpv. 2 entra in vigore il 29 mag. 2022 (RU 2022 260).
+[^249]: Abrogato temporanemente dalla cifra I dell’O del 29 giu. 2022, con effetto dal 29 giu. 2022 alle ore 18.00 al 31 lug. 2022 (RU 2022 381).
+[^250]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^251]: Introdotta dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^252]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 381).
+[^253]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^254]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^255]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^256]: Introdotto dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^257]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^258]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^259]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^260]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^261]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^262]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^263]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^264]: Introdotto dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^265]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^266]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^267]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^268]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^269]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^270]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^271]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^272]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^273]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^274]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^275]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^276]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^277]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 27 apr. 2023 (RU 2023 168).
+[^278]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
 [^279]: RS 142.204
-[^280]: Introdotto dal n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^281]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^282]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^280]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^281]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^282]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
 [^283]: RS 748.111.1
-[^284]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^285]: Introdotto dal n. I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^286]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^287]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^288]: Introdotto dal n. I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^284]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^285]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^286]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^287]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^288]: Introdotto dalla cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
 [^289]: RS 172.056.1
 [^290]: Questo Concordato intercantonale può essere consultato all’indirizzo www.lexfind.ch/fe/de/tol/33879/versions/219579/de
 [^291]: Questo Concordato intercantonale può essere consultato all’indirizzo www.lexfind.ch/fe/de/tol/33884/versions/219203/de
 [^292]: RU 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144
 [^293]: RU 2014 877, 1003, 1213, 2479
-[^294]: Nuovo testo giusta il n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^295]: Introdotta dal n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^296]: Nuovo testo giusta il n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^297]: Introdotta dal n. I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^294]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^295]: Introdotta dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^296]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^297]: Introdotta dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
 [^298]: RS 946.202.1
-[^299]: Nuovo testo giusta il n. I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
-[^300]: Nuovo testo giusta il n. I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
-[^301]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^302]: Nuovo testo giusta il n. I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
-[^303]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^304]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^305]: Nuovo testo giusta il n. I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
-[^306]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^307]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^308]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^309]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^310]: Introdotta dal n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^311]: Introdotta dal n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^312]: Introdotta dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^299]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
+[^300]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
+[^301]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^302]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
+[^303]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^304]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^305]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
+[^306]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^307]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^308]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^309]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^310]: Introdotta dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^311]: Introdotta dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^312]: Introdotta dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
 [^313]: RU 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144
 [^314]: RU 2014 877, 1003, 1213, 2479
 [^315]: RS 0.975.277.2
-[^316]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^317]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^318]: Originario cpv. 1bis. Introdotto dal n. I dell’O del 27 apr. 2022, in vigore dal 29 lug. 2022 (RU 2022 260).
-[^319]: Introdotto dal n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^320]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^321]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^322]: Introdotto dal n. I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^316]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^317]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^318]: Originario cpv. 1bis. Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 29 lug. 2022 (RU 2022 260).
+[^319]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^320]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^321]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^322]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
 [^323]: RS 631.0
-[^324]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^325]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^324]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^325]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
 [^326]: [RU 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144]
-[^327]: Introdotti dal n. I dell’O del 25 mar. 2022 (RU 2022 198). Abrogati dal n. I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^327]: Introdotti dalla cifra I dell’O del 25 mar. 2022 (RU 2022 198). Abrogati dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
 [^328]: Ora: articolo 14a capoversi 1 e 3
-[^329]: Introdotto dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^330]: Introdotto dal n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^331]: Introdotto dal n. I dell’O del 27 apr. 2022 (RU 2022 260). Nuovo testo giusta il n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^332]: Introdotta dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^333]: Introdotta dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^334]: Introdotto dal n. I dell’O del 27 apr. 2022 (RU 2022 260). Abrogato dal n. I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^335]: Introdotti dal n. I dell’O del 27 apr. 2022 (RU 2022 260). Abrogati dal n. I dell’O del 16 ago. 2023, con effetto dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^336]: Introdotto dal n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^337]: Introdotto dal n. I dell’O del 27 apr. 2022 (RU 2022 260). Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^338]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^339]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^340]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^341]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^342]: Introdotto dal n. I dell’O del 29 giu. 2022 (RU 2022 381). Abrogato dal n. I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^343]: Introdotto dal n. I dell’O del 23 nov. 2022 (RU 2022 708). Abrogato dal n. I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^344]: Introdotto dal n. I dell’O del 25 gen. 2023 (RU 2023 31). Abrogato dal n. I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^345]: Introdotti dal n. I dell’O del 23 nov. 2022 (RU 2022 708). Abrogati dal n. I dell’O del 16 ago. 2023, con effetto dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^346]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^347]: Nuovo testo giusta il n. I dell’O del 16 dic. 2022, in vigore dal 16 dic. 2022 alle ore 18.00 (RU 2022 824).
-[^348]: Introdotta dal n. I dell’O del 16 dic. 2022 (RU 2022 824). Nuovo testo giusta il n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^349]: Introdotta dal n. I dell’O del 15 feb. 2023, in vigore dal 15 feb. 2023 alle ore 18.00 (RU 2023 71).
-[^350]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^351]: Abrogata dal n. I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^352]: Introdotta dal n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^353]: Introdotta dal n. I dell’O del 25 gen. 2023 (RU 2023 31). Abrogata dal n. I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^354]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^355]: Introdotto dal n. I dell’O del 23 nov. 2022 (RU 2022 708). Abrogato dal n. I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^356]: Introdotto dal n. I dell’O del 25 gen. 2023 (RU 2023 31). Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^357]: Introdotto dal n. I dell’O del 31 gen. 2024 (RU 2024 51). Nuovo testo giusta il n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^358]: Nuovo testo giusta il n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^359]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^360]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^361]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^362]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^363]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^364]: Introdotto dal n. I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^365]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/564 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^366]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/564 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^329]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^330]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^331]: Introdotto dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^332]: Introdotta dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^333]: Introdotta dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^334]: Introdotto dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^335]: Introdotti dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Abrogati dalla cifra I dell’O del 16 ago. 2023, con effetto dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^336]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^337]: Introdotto dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^338]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^339]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^340]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^341]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^342]: Introdotto dalla cifra I dell’O del 29 giu. 2022 (RU 2022 381). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^343]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^344]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^345]: Introdotti dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Abrogati dalla cifra I dell’O del 16 ago. 2023, con effetto dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^346]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^347]: Nuovo testo giusta la cifra I dell’O del 16 dic. 2022, in vigore dal 16 dic. 2022 alle ore 18.00 (RU 2022 824).
+[^348]: Introdotta dalla cifra I dell’O del 16 dic. 2022 (RU 2022 824). Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^349]: Introdotta dalla cifra I dell’O del 15 feb. 2023, in vigore dal 15 feb. 2023 alle ore 18.00 (RU 2023 71).
+[^350]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^351]: Abrogata dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^352]: Introdotta dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^353]: Introdotta dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Abrogata dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^354]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^355]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^356]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^357]: Introdotto dalla cifra I dell’O del 31 gen. 2024 (RU 2024 51). Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^358]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^359]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^360]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^361]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^362]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^363]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^364]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^365]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/769 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^366]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/769 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^367]: In vigore dal 20 mar. 2024.
-[^368]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/517 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^368]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/769 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^369]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^370]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^371]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
@@ -3368,7 +3368,7 @@ Allegato 33
 [^374]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^375]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/708 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^376]: In vigore dal 20 mar. 2024.
-[^377]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/564 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^377]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/769 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^378]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/347 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^379]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/564 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^380]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/564 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
