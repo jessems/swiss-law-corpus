@@ -4,8 +4,8 @@ sr: "0.741.611.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/280"
 title: "Protocole additionnel du 20 février 2008 à la Convention relative au contrat de transport international de marchandises par route (CMR) concernant la lettre de voiture électronique"
 lang: "fr"
-version: "2024-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20240405/fr/xml/fedlex-data-admin-ch-eli-cc-2011-280-20240405-fr-xml-2.xml"
+version: "2024-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20241213/fr/xml/fedlex-data-admin-ch-eli-cc-2011-280-20241213-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocole additionnel<br>à la Convention relative au contrat de transport inter
 
 Conclu à Genève le 20 février 2008<br>Instrument d’adhésion déposé par la Suisse le 26 janvier 2009<br>Entré en vigueur pour la Suisse le 5 juin 2011
 
-(État le 5 avril 2024)
+(État le 13 décembre 2024)
 
 Les Parties au présent Protocole,
 
@@ -185,11 +185,13 @@ Fait à Genève, le vingt février deux mille huit, en un seul exemplaire, en la
 
 (Suivent les signatures)
 
-Champ d’application le 5 avril 2024
+Champ d’application le 13 décembre 2024
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne | 5 janvier | 2022 A | 5 avril | 2022 |
+| Arménie | 8 octobre | 2024 A | 6 janvier | 2025 |
+| Autriche | 6 août | 2024 A | 4 novembre | 2024 |
 | Azerbaïdjan* | 27 décembre | 2022 A | 27 mars | 2023 |
 | Bélarus | 7 février | 2019 A | 8 mai | 2019 |
 | Bulgarie | 15 septembre | 2010 A | 5 juin | 2011 |
@@ -199,7 +201,9 @@ Champ d’application le 5 avril 2024
 | Finlande | 11 janvier | 2019 | 11 avril | 2019 |
 | France | 5 octobre | 2016 A | 3 janvier | 2017 |
 | Grèce | 23 octobre | 2023 A | 21 janvier | 2024 |
+| Hongrie | 28 août | 2024 A | 26 novembre | 2024 |
 | Iran* | 8 novembre | 2017 A | 6 février | 2018 |
+| Italie | 28 juin | 2024 A | 26 septembre | 2024 |
 | Kirghizistan | 26 août | 2022 A | 24 novembre | 2022 |
 | Lettonie | 3 février | 2010 | 5 juin | 2011 |
 | Lituanie | 7 mars | 2011 | 5 juin | 2011 |
@@ -223,6 +227,6 @@ Champ d’application le 5 avril 2024
 | Turkménistan | 21 décembre | 2022 A | 21 mars | 2023 |
 | Turquie* | 31 janvier | 2018 A | 1<sup>er</sup> mai | 2018 |
 | Ukraine* | 10 juillet | 2020 A | 8 octobre | 2020 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Protocole ne s’applique pas aux îles Féroé et au Groenland.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Protocole ne s’applique pas aux îles Féroé et au Groenland.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RS 0.741.611
