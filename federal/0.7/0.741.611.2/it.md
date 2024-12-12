@@ -4,8 +4,8 @@ sr: "0.741.611.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/280"
 title: "Protocollo addizionale del 20 febbraio 2008 della Convenzione concernente il contratto di trasporto internazionale di merci su strada (CMR), relativo alla lettera di vettura elettronica"
 lang: "it"
-version: "2024-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20240405/it/xml/fedlex-data-admin-ch-eli-cc-2011-280-20240405-it-xml-2.xml"
+version: "2024-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20241213/it/xml/fedlex-data-admin-ch-eli-cc-2011-280-20241213-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocollo addizionale<br>della Convenzione concernente il contratto<br>di trasp
 
 Concluso a Ginevra il 20 febbraio 2008<br>Strumento di adesione depositato dalla Svizzera il 26 gennaio 2009<br>Entrato in vigore per la Svizzera il 5 giugno 2011
 
-(Stato 5 aprile 2024)
+(Stato 13 dicembre 2024)
 
 Le Parti del presente Protocollo,
 
@@ -181,14 +181,16 @@ L’originale del presente Protocollo è depositato presso il Segretario general
 
 Fatto a Ginevra il venti febbraio duemilaotto, in un solo esemplare, nelle lingue inglese e francese, i due testi facenti ugualmente fede.
 
-*In fede di che*, i sottoscritti, debitamente autorizzati, hanno firmato il presente Protocollo.
+*In fede du che,*i sottoscritti, debitamente autorizzati, hanno firmato il presente Protocollo.
 
 (Seguono le firme)
 
-Campo d’applicazione il 5 aprile 2024
+Campo d’applicazione il 13 dicembre 2024
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Armenia | 8 ottobre | 2024 A | 6 gennaio | 2025 |
+| Austria | 6 agosto | 2024 A | 4 novembre | 2024 |
 | Azerbaigian* | 27 dicembre | 2022 A | 27 marzo | 2023 |
 | Belarus | 7 febbraio | 2019 A | 8 maggio | 2019 |
 | Bulgaria | 15 settembre | 2010 A | 5 giugno | 2011 |
@@ -200,6 +202,7 @@ Campo d’applicazione il 5 aprile 2024
 | Germania | 5 gennaio | 2022 A | 5 aprile | 2022 |
 | Grecia | 23 ottobre | 2023 A | 21 gennaio | 2024 |
 | Iran* | 8 novembre | 2017 A | 6 febbraio | 2018 |
+| Italia | 28 giugno | 2024 A | 26 settembre | 2024 |
 | Kirghizistan | 26 agosto | 2022 A | 24 novembre | 2022 |
 | Lettonia | 3 febbraio | 2010 | 5 giugno | 2011 |
 | Lituania | 7 marzo | 2011 | 5 giugno | 2011 |
@@ -222,7 +225,8 @@ Campo d’applicazione il 5 aprile 2024
 | Turchia* | 31 gennaio | 2018 A | 1° maggio | 2018 |
 | Turkmenistan | 21 dicembre | 2022 A | 21 marzo | 2023 |
 | Ucraina* | 10 luglio | 2020 A | 8 ottobre | 2020 |
+| Ungheria | 28 agosto | 2024 A | 26 novembre | 2024 |
 | Uzbekistan | 16 ottobre | 2020 A | 14 gennaio | 2021 |
-| * Riserve e dichiarazioniLe riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. non si applica alle Isole Faeröer e alla Groenlandia.<sup>b</sup> Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioniLe riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: https://treaties.un.org, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. non si applica alle Isole Faeröer e alla Groenlandia.<sup>b</sup> Per il Regno in Europa. |  |  |  |  |
 
 [^1]: RS 0.741.611
