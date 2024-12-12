@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "741.280"
 title: "Decreto esecutivo concernente gli incentivi per l'acquisto di veicoli, motoveicoli, quadricicli e tricicli elettrici, lo sviluppo di infrastrutture di ricarica e la messa fuori circolazione di veicoli inquinanti"
 lang: "it"
-version: "2023-10-27"
-source: "https://www.lexfind.ch/tolv/232652/it"
+version: "2024-12-13"
+source: "https://www.lexfind.ch/tolv/248102/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23515"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Decreto esecutivo
 concernente gli incentivi per l'acquisto di veicoli, motoveicoli, quadricicli e
 tricicli elettrici, lo sviluppo di infrastrutture di ricarica e la messa fuori
 circolazione di veicoli inquinanti
-dell’8 marzo 2023 (stato 27 ottobre 2023)
+dell’8 marzo 2023 (stato 13 dicembre 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge cantonale sull’energia dell’8 febbraio 1994 (Len);
@@ -149,15 +149,15 @@ nome per un periodo di almeno 12 mesi.
 7L'incentivo di cui al presente articolo non è cumulabile con l'incentivo di cui all'articolo 8.
 
 Messa fuori circolazione di un veicolo ad alte emissioni di CO2 e inquinanti
-1Per la messa fuori circolazione di un'automobile dotata di motore a combustione interna
+1Per la messa fuori circolazione di un'automobile dotata di motore a combustione interna,
 Art. 8
-immatricolata prima del 1° gennaio 2009 è concesso l'incentivo seguente:
+con codice di emissione B04 o inferiore, è concesso l'incentivo seguente:
 –
-fr. 2'000.- in caso di immatricolazione di una nuova automobile ibrida con codice di emissione
+fr. 2'000. – in caso di immatricolazione di una nuova automobile ibrida con codice di emissione
 B6a o superiore, oppure
 –
-fr. 4'000.- in caso di immatricolazione di una nuova automobile totalmente elettrica o a celle a
-combustibile, con codice di emissione A24 rispettivamente A27.
+fr. 4'000. – in caso di immatricolazione di una nuova automobile totalmente elettrica o a celle a
+combustibile, con codice di emissione A24 rispettivamente A27.9
 2Per la messa fuori circolazione di motoveicoli, quadricicli a motore o tricicli a motore aventi una
 velocità massima per la loro costruzione superiore a 45 km/h immatricolati prima del 1° gennaio
 2005 è concesso l'incentivo seguente:
@@ -168,7 +168,7 @@ emissione C05 o superiore, oppure
 –
 fr. 2'000.− in caso di immatricolazione di motoveicoli, quadricicli a motore o tricicli a motore con
 propulsione totalmente elettrica aventi una velocità massima per la loro costruzione superiore
-a 45 km/h.9
+a 45 km/h.10
 3Gli incentivi di cui ai capoversi 1 e 2 sono concessi unicamente se sono date cumulativamente le
 seguenti condizioni:
 –
@@ -186,31 +186,34 @@ né all'estero;
 –
 il nuovo veicolo è acquistato presso concessionari o rivenditori con sede in Ticino. Fanno
 eccezione i veicoli che non dispongono di concessionari o rivenditori in Ticino. Sono esclusi
-veicoli acquistati al di fuori della Svizzera.10
+veicoli acquistati al di fuori della Svizzera.11
 4In deroga al capoverso 3 la SPAAS si riserva la facoltà di concedere l’incentivo per l'acquisto di veicoli
 di dimostrazione di concessionari o rivenditori con sede in Ticino. Veicoli di dimostrazione sono
 considerati tali solo se sono stati immatricolati da meno di un anno e:
-– per le automobili: se hanno meno di 5'000 km;
-– per i motoveicoli, quadricicli a motore o tricicli a motore aventi una velocità massima per la loro
-costruzione superiore a 45 km/h: se hanno meno di 2'000 km.11
+–
+per le automobili: se hanno meno di 5'000 km;
+–
+per i motoveicoli, quadricicli a motore o tricicli a motore aventi una velocità massima per la loro
+costruzione superiore a 45 km/h: se hanno meno di 2'000 km.12
 5Ogni richiedente (persona fisica o giuridica) può presentare al massimo una richiesta d’incentivo
 ai sensi del capoverso 1 e una ai sensi del capoverso 2.
 6L’ottenimento dell’incentivo vincola il richiedente a mantenere il nuovo veicolo immatricolato a
 proprio nome per un periodo di almeno 12 mesi.
 Capitolo quarto
 Disposizioni finali
-Abrogazione
 Cpv. modificato dal DE 25.10.2023; in vigore dal 27.10.2023 - BU 2023, 298.
 Cpv. modificato dal DE 25.10.2023; in vigore dal 27.10.2023 - BU 2023, 298.
-9 Cpv. modificato dal DE 25.10.2023; in vigore dal 27.10.2023 - BU 2023, 298.
+9 Cpv. modificato dal DE 11.12.2024; in vigore dal 13.12.2024 - BU 2024, 326.
 10 Cpv. modificato dal DE 25.10.2023; in vigore dal 27.10.2023 - BU 2023, 298.
 11 Cpv. modificato dal DE 25.10.2023; in vigore dal 27.10.2023 - BU 2023, 298.
+12 Cpv. modificato dal DE 25.10.2023; in vigore dal 27.10.2023 - BU 2023, 298.
 7
 8
 
 3
 
 741.280
+Abrogazione
 Art. 9
 Il decreto esecutivo concernente le condizioni per l’ottenimento degli incentivi per
 l’acquisto di automobili totalmente elettriche e per l’installazione di stazioni di ricarica elettrica a
@@ -223,12 +226,12 @@ esecutivo.
 2Le richieste di incentivo per stazioni di ricarica giusta l’articolo 6 del DE 2019 pendenti, sono decise
 sulla base di tale decreto.
 Entrata in vigore
-1Il presente decreto esecutivo entra in vigore immediatamente.12
+1Il presente decreto esecutivo entra in vigore immediatamente.13
 Art. 11
 2Esso decade con l’esaurimento del credito.
 Pubblicato nel BU 2023, 74.
 
-12
+13
 
 4
 
