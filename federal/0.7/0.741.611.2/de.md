@@ -4,8 +4,8 @@ sr: "0.741.611.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/280"
 title: "Zusatzprotokoll vom 20. Februar 2008 zum Übereinkommen über den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR) betreffend den elektronischen Frachtbrief"
 lang: "de"
-version: "2024-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20240405/de/xml/fedlex-data-admin-ch-eli-cc-2011-280-20240405-de-xml-2.xml"
+version: "2024-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20241213/de/xml/fedlex-data-admin-ch-eli-cc-2011-280-20241213-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 26. Januar 2009
 
 In Kraft getreten für die Schweiz am 5. Juni 2011
 
-(Stand am 5. April 2024)
+(Stand am 13. Dezember 2024)
 
 Die Vertragsparteien dieses Protokolls,
 
@@ -189,10 +189,11 @@ Geschehen zu Genf am 20. Februar 2008, in einer Originalausfertigung in englisch
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 5. April 2024
+Geltungsbereich am 13. Dezember 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Armenien | 8. Oktober | 2024 B | 6. Januar | 2025 |
 | Aserbaidschan<sup>*</sup> | 27. Dezember | 2022 B | 27. März | 2023 |
 | Belarus | 7. Februar | 2019 B | 8. Mai | 2019 |
 | Bulgarien | 15. September | 2010 B | 5. Juni | 2011 |
@@ -203,6 +204,7 @@ Geltungsbereich am 5. April 2024
 | Frankreich | 5. Oktober | 2016 B | 3. Januar | 2017 |
 | Griechenland | 23. Oktober | 2023 B | 21. Januar | 2024 |
 | Iran<sup>*</sup> | 8. November | 2017 B | 6. Februar | 2018 |
+| Italien | 28. Juni | 2024 B | 26. September | 2024 |
 | Kirgisistan | 26. August | 2022 B | 24. November | 2022 |
 | Lettland | 3. Februar | 2010 | 5. Juni | 2011 |
 | Litauen | 7. März | 2011 | 5. Juni | 2011 |
@@ -211,6 +213,7 @@ Geltungsbereich am 5. April 2024
 | Niederlande <sup>b</sup> | 7. Januar | 2009 | 5. Juni | 2011 |
 | Norwegen | 11. Juni | 2020 | 9. September | 2020 |
 | Oman<sup>*</sup> | 23. September | 2020 B | 22. Dezember | 2020 |
+| Österreich | 6. August | 2024 B | 4. November | 2024 |
 | Polen | 13. Juni | 2019 B | 11. September | 2019 |
 | Portugal | 26. September | 2019 B | 25. Dezember | 2019 |
 | Rumänien | 14. März | 2019 B | 12. Juni | 2019 |
@@ -225,6 +228,7 @@ Geltungsbereich am 5. April 2024
 | Türkei<sup>*</sup> | 31. Januar | 2018 B | 1. Mai | 2018 |
 | Turkmenistan | 21. Dezember | 2022 B | 21. März | 2023 |
 | Ukraine<sup>*</sup> | 10. Juli | 2020 B | 8. Oktober | 2020 |
+| Ungarn | 28. August | 2024 B | 26. November | 2024 |
 | Usbekistan | 16. Oktober | 2020 B | 14. Januar | 2021 |
 | Vereinigtes Königreich | 20. Dezember | 2019 B | 19. März | 2020 |
 | * Vorbehalte und Erklärungen.Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
