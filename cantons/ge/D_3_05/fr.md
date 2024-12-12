@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 lang: "fr"
-version: "2024-11-21"
-source: "https://www.lexfind.ch/tolv/247922/fr"
+version: "2024-12-13"
+source: "https://www.lexfind.ch/tolv/248181/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30988"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 21 novembre 2024
+Dernières modifications au 13 décembre 2024
 
 Loi générale sur les contributions
 publiques
@@ -2095,6 +2095,10 @@ répondant pas aux normes EURO 05 et suivantes.(230)
 5 Pour les voitures de tourisme dont les émissions de CO ne sont pas répertoriées, le système de coefficient
 2
 multiplicateur de l'alinéa 4 ne s'applique pas.(230)
+Art. 415A(261)
+1 Les corbillards, véhicules cellulaires et véhicules d’habitation sont exclus du champ d'application de l'article
+415. Ils sont taxés selon l'article 416.
+2 Les véhicules vétérans ne sont pas soumis aux surtaxes prévues à l’article 415, alinéas 2 et 3.
 Art. 416 Camions, voitures de livraison, chariots à moteur
 1 Les véhicules automobiles destinés au transport de choses sont taxés d’après leur poids total. (209)
 2 Le barème est le suivant :
@@ -2121,19 +2125,18 @@ Art. 417(95) Autocars
 Les véhicules automobiles destinés au transport des personnes et comportant 10 places et plus (y compris
 celle du conducteur) sont frappés d’un impôt de 28 francs par place (non compris celle du conducteur).
 Art. 418(209) Motocyclettes, tricycles, quadricycles
+Source SILGENEVE PUBLIC, 34
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 1 Les motocycles, tricycles et quadricycles sont taxés d’après la puissance effective de leur moteur calculée en
+
 kW.
 2 Le barème est le suivant :
 a) jusqu’à 2 kW
 25 fr.
-Source SILGENEVE PUBLIC, 34
-
-rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-b)
-
-en sus, par tranche ou fraction de tranche de
-4 fr.
+b) en sus, par tranche ou fraction de tranche de
 1 kW, jusqu’à 20 kW
+4 fr.
 c) en sus, par tranche ou fraction de tranche de
 4 fr.
 5 kW
@@ -2174,7 +2177,7 @@ Chapitre III
 Dispositions communes
 
 Art. 423(209) Paiement de l’impôt
-1 L’impôt est payable en une fois par période annuelle, avant le 1 er janvier.
+1 L’impôt est payable en une fois par période annuelle, avant le 1er janvier.
 2 Pour l'année civile 2025, l'impôt peut être payé en une fois ou réparti sur plusieurs mois. La totalité de l'impôt
 est payable avant le 1er juillet 2025.(260)
 3 Pour l'année civile 2026, l'impôt peut être payé en une fois ou réparti sur plusieurs mois. La totalité de l'impôt
@@ -2182,22 +2185,25 @@ est payable avant le 1er juillet 2026.(260)
 4 Si les plaques de contrôle ou le permis de circulation sont délivrés en cours d’année, l’impôt est dû dès le jour
 de la délivrance et calculé jusqu’au 31 décembre.(260)
 Art. 424 Dégrèvement
-Dès que les plaques de contrôle sont déposées en mains de l’office cantonal des véhicules (250), l’impôt cesse
+Dès que les plaques de contrôle sont déposées en mains de l’office cantonal des véhicules(250), l’impôt cesse
 d’être dû et le montant correspondant à la période non courue est restitué au détenteur.
-Art. 425 Divisibilité
+Art. 425
+
+Divisibilité
+
+Source SILGENEVE PUBLIC, 35
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 1 L'impôt est divisible à raison de 1/365 par jour. (228) Toutefois, en cas de dégrèvement par suite de dépôt des
+
 plaques de contrôle, l’impôt effectivement perçu ne peut être inférieur au montant afférent à 30 jours. De même,
 il n’est pas accordé de dégrèvement d’un montant inférieur à celui de l’impôt dû pour 30 jours.
 2 (228)
 3 L’article 105, alinéa 2, de la loi fédérale sur la circulation routière, du 19 décembre 1958, est réservé.
 
 Art. 426(209) Exonération
-Source SILGENEVE PUBLIC, 35
-
-rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 1 Sont exonérés de l’impôt les véhicules immatriculés au nom de la Confédération et de l’Etat.
 2 Le Conseil d’Etat a la faculté d’exonérer de tout ou en partie de l’impôt :
-
 a) les véhicules spécialement aménagés de personnes infirmes dépourvues de ressources financières
 suffisantes;
 b) les véhicules des forains;
@@ -2205,7 +2211,7 @@ c) les véhicules de faible consommation ou peu polluants, pour une durée maxim
 première immatriculation;
 d) les véhicules spécialement aménagés pour le transport professionnel de personnes en situation de
 handicap utilisés pour exercer les activités régies par la loi sur les taxis et les voitures de transport avec
-chauffeur, du 28 janvier 2022, pour une durée correspondant aux frais de transformation engagés. (256)
+chauffeur, du 28 janvier 2022, pour une durée correspondant aux frais de transformation engagés.(256)
 Art. 427 Plaques interchangeables
 Lorsqu’un jeu de plaques de contrôle interchangeables est délivré pour plusieurs véhicules qui n’utilisent jamais
 simultanément la voie publique, l’impôt n’est perçu que sur celui de ces véhicules qui est le plus fortement taxé.
@@ -2223,7 +2229,7 @@ Art. 430(209) Réclamation – Recours
 1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation,
 dans les 30 jours qui suivent sa notification.
 2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les
-30 jours à compter de la notification de la décision attaquée, au Tribunal administratif de première instance (236).
+30 jours à compter de la notification de la décision attaquée, au Tribunal administratif de première instance(236).
 Art. 430A(209) Prescription
 La perception et le remboursement d’impôt se prescrivent dans un délai de 5 ans, non compris l’année courante.
 Art. 431 Dispositions d’exécution
@@ -2249,17 +2255,17 @@ Art. 433(115) Débiteur
 L’impôt est dû par le détenteur du bateau.
 Art. 433A(115) Paiement de l’impôt
 1 L’impôt est payable en une fois par période annuelle, avant le 31 mars. (228)
+Source SILGENEVE PUBLIC, 36
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 2 Si le permis de navigation est délivré en cours d’année fiscale, l’impôt est dû dès le premier jour du mois où
+
 l’immatriculation a lieu et est calculé jusqu’au 31 mars de l’année suivante.(228)
 3 Lorsque le permis de navigation est remis à l’autorité émettrice, l’impôt cesse d’être dû et le montant
 correspondant à la période non courue est restitué au détenteur. Le montant remboursé est calculé dès le
 premier jour du mois où la restitution du permis est intervenue. Cependant, l’impôt perçu ne peut être inférieur
 au montant dû pour 30 jours. Les montants inférieurs à 10 francs ne sont pas remboursés.(228)
 4 Reste réservé l’article 61, alinéas 2 et 3, de la loi fédérale sur la navigation intérieure, du 3 octobre 1975.
-Source SILGENEVE PUBLIC, 36
-
-rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-
 Art. 433B(209) Perception
 Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 
@@ -2324,6 +2330,9 @@ dans les 30 jours qui suivent sa notification.
 2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les
 30 jours à compter de la notification de la décision attaquée, au Tribunal administratif de première instance (236).
 Art. 437B(209) Prescription
+Source SILGENEVE PUBLIC, 37
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 La perception et le remboursement d’impôt se prescrivent dans un délai de 5 ans, non compris l’année courante.
 Art. 437C(209) Dispositions d’exécution
 Le Conseil d’Etat édicte les prescriptions nécessaires à l’exécution du présent titre.
@@ -2332,9 +2341,6 @@ Titre VIII
 
 (159)
 
-Source SILGENEVE PUBLIC, 37
-
-rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 [Art. 438, 439, 440, 441, 442](159)
 
 Titre IX
@@ -2385,6 +2391,9 @@ est due.
 3 L’adaptation ne peut dépasser en quotité le rapport entre le dernier indice genevois des prix à la consommation
 et celui du mois de janvier 1991, ou du mois de l’entrée en vigueur de la dernière augmentation légale ultérieure
 du montant de la contribution en cause.
+Source SILGENEVE PUBLIC, 38
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 
 Partie V
 
@@ -2397,12 +2406,8 @@ Art. 459(234) Dispositions transitoires
 vigueur de la présente modification restent en fonction jusqu’au 31 mai 2011. Le mandat suivant court du 1 er
 juin 2011 au 31 mai 2014. Dès 2014, la durée du mandat et le moment du renouvellement correspondent à ce
 qui est prévu par l’article 2, alinéa 2, de la loi sur les commissions officielles, du 18 septembre 2009.
-Source SILGENEVE PUBLIC, 38
-
-rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 Modification du 15 octobre 2015
 2 Les commissions de réclamation en matière de taxe professionnelle communale sont dissoutes de plein droit
-
 dès l'entrée en vigueur de la loi 11458. Les réclamations pendantes devant ces commissions et formées avant
 son entrée en vigueur sont transmises d'office aux autorités de taxation en matière de taxe professionnelle
 communale.(245)
@@ -2426,6 +2431,50 @@ b) Meyrin : la première année, 500 000 francs, la deuxième, 1 000 000 francs,
 la quatrième, 2 000 000 francs, la cinquième, 2 000 000 francs, et la sixième, 1 000 000 francs;
 c) Versoix : la première année, 40 000 francs, la deuxième, 80 000 francs, la troisième, 120 000 francs, la
 quatrième, 170 000 francs, la cinquième, 170 000 francs, et la sixième, 85 000 francs.(257)
+Modification du 13 décembre 2024
+6 L'article 415A est applicable à partir de la période annuelle débutant au 1 er janvier 2025.(261)
+7 Pendant les périodes annuelles débutant le 1 er janvier 2025, le 1er janvier 2026 et le 1er janvier 2027, l’impôt
+annuel sur les voitures de tourisme (art. 415) immatriculées pour la dernière fois avant le 1er janvier 2025 ne
+peut excéder au total 200% de la charge fiscale qui aurait résulté d’un impôt calculé de la manière suivante :
+a) un barème de base dépendant de la puissance effective du moteur de la voiture calculée en kilowatts (kW)
+serait appliqué comme suit :
+1° jusqu’à 31 kW
+182 fr.
+2° en sus, par tranche ou fraction de tranche de 5 kW,
+jusqu’à 76 kW
+5,50 fr.
+3° en sus, par tranche ou fraction de tranche de 5 kW,
+jusqu’à 106 kW
+22 fr.
+4° en sus, par tranche ou fraction de tranche de 5 kW,
+jusqu’à 141 kW
+33 fr.
+5° en sus, par tranche ou fraction de tranche de 5 kW
+44 fr.
+b) pour les voitures de tourisme dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un
+coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener la
+preuve de la puissance inférieure de son véhicule, cas échéant;
+c) au montant calculé selon le barème de base susmentionné s’appliquerait – pour les voitures dont la date
+de première mise en circulation est postérieure au 1er janvier 2010 – un coefficient multiplicateur selon le
+barème suivant :
+émissions de CO2 coefficient multiplicateur bonus/malus
+1° ≤ 120 g/km
+0,5
+bonus de 50%
+2° > 120 g/km et
+≤ 200 g/km
+1
+bonus de 0%
+3° > 200 g/km
+1,5
+malus de 50%
+Source SILGENEVE PUBLIC, 39
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+Le bonus décrit sous le chiffre 1 ne serait pas accordé aux voitures diesel non équipées d’un filtre à
+particules ou ne répondant pas aux normes EURO 05 et suivantes;
+d) pour les voitures de tourisme dont les émissions de CO2 ne sont pas répertoriées, le système de coefficient
+multiplicateur de la lettre c ne s’appliquerait pas.(261)
 
 Extrait des dispositions transitoires de la modification du 16 octobre 1986
 Art. 4 Dispositions transitoires
@@ -2457,30 +2506,6 @@ avec les autres lois d’impôts
 3. n.t. : titre X de la quatrième partie 455457
 (articles de l’annexe 1958 correspondant
 à ceux du ROLG 1922)
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-09.11.1887
-
-14.12.1887
-
-13.05.1908
-
-24.06.1908
-
-29.05.1912
-07.10.1922
-
-01.01.1913
-01.01.1923
-
-Source SILGENEVE PUBLIC, 39
-
-rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 4. n. : 14/2, 337bis;
 n.t. : 2, 4, 16, 21, 27-29, 31-32, 33, 37,
 39, 44, 50-51, 65-66, 68, 73, 212, 256,
@@ -2503,6 +2528,51 @@ troisième partie (319-371)
 (articles de l’annexe 1958 correspondant
 à ceux du ROLG 1928)
 9. n.t. : 292/2
+
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+09.11.1887
+
+14.12.1887
+
+13.05.1908
+
+24.06.1908
+
+29.05.1912
+07.10.1922
+
+01.01.1913
+01.01.1923
+
+24.12.1924
+
+01.01.1925
+
+29.05.1926
+
+11.07.1926
+
+20.10.1928
+
+28.11.1928
+
+17.11.1928
+01.12.1928
+
+01.01.1929
+12.01.1929
+
+22.03.1930
+
+19.05.1930
+Source SILGENEVE PUBLIC, 40
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 10. n.t. : titre IX de la quatrième partie (443454)
 (articles de l’annexe 1958 correspondant
 à ceux du ROLG 1930)
@@ -2537,29 +2607,32 @@ celui du ROLG 1938)
 23. n.t. : 395
 (article de l’annexe 1958 correspondant à
 celui du ROLG 1941)
+24. n. : 446; n.t. : 444
+(articles de l’annexe 1958 correspondant
+à ceux du ROLG 1941)
+25. n.t. : 111/1
+26. n.t. : 400/2, 406/a
+(articles de l’annexe 1958 correspondant
+à ceux du ROLG 1943)
+27. n.t. : 457
+(article de l’annexe 1958 correspondant à
+celui du ROLG 1945)
+28. n.t. : 443/1
+(article de l’annexe 1958 correspondant à
+celui du ROLG 1946)
+29. n.t. : 35/6°, 39, 47, 97
+30. n. : 21/10°, 21bis;
+n.t. : 21/8°, 31, 33/2, 377
+(l’article 377 de l’annexe 1958
+correspond à celui du ROLG 1948)
+31. n.t. : 421, 423
+(articles de l’annexe 1958 correspondant
+à ceux du ROLG 1948)
+32. n.t. : 112, 214, 217-219, 221, 224, 227,
+261, 263-265, 285
 
-24.12.1924
-
-01.01.1925
-
-29.05.1926
-
-11.07.1926
-
-20.10.1928
-
-28.11.1928
-
-17.11.1928
-01.12.1928
-
-01.01.1929
-12.01.1929
-
-22.03.1930
 28.06.1930
 
-19.05.1930
 15.09.1930
 
 29.12.1932
@@ -2604,32 +2677,41 @@ celui du ROLG 1941)
 21.12.1938
 03.10.1941
 
-Source SILGENEVE PUBLIC, 40
+12.11.1941
+
+01.02.1942
+
+27.11.1943
+04.12.1943
+
+05.01.1944
+05.12.1943
+
+03.02.1945
+
+01.01.1945
+
+11.09.1946
+
+01.11.1946
+
+08.11.1947
+14.01.1948
+
+17.12.1947
+01.01.1948
+
+06.11.1948
+
+14.12.1948
+
+10.06.1950
+
+01.08.1950
+
+Source SILGENEVE PUBLIC, 41
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-24. n. : 446; n.t. : 444
-(articles de l’annexe 1958 correspondant
-à ceux du ROLG 1941)
-25. n.t. : 111/1
-26. n.t. : 400/2, 406/a
-(articles de l’annexe 1958 correspondant
-à ceux du ROLG 1943)
-27. n.t. : 457
-(article de l’annexe 1958 correspondant à
-celui du ROLG 1945)
-28. n.t. : 443/1
-(article de l’annexe 1958 correspondant à
-celui du ROLG 1946)
-29. n.t. : 35/6°, 39, 47, 97
-30. n. : 21/10°, 21bis;
-n.t. : 21/8°, 31, 33/2, 377
-(l’article 377 de l’annexe 1958
-correspond à celui du ROLG 1948)
-31. n.t. : 421, 423
-(articles de l’annexe 1958 correspondant
-à ceux du ROLG 1948)
-32. n.t. : 112, 214, 217-219, 221, 224, 227,
-261, 263-265, 285
 33. n. : 21/11°-13°, 32bis, 66bis;
 n.t. : 11, 21/8°, 31-32, 33, 50
 34. n.t. : 33
@@ -2664,38 +2746,30 @@ a. : 394/2
 43. n. : 10bis; n.t. : 10/1
 44. n.t. : 353/3 phr. 1
 45. n.t. : 353/3
-
-12.11.1941
-
-01.02.1942
-
-27.11.1943
-04.12.1943
-
-05.01.1944
-05.12.1943
-
-03.02.1945
-
-01.01.1945
-
-11.09.1946
-
-01.11.1946
-
-08.11.1947
-14.01.1948
-
-17.12.1947
-01.01.1948
-
-06.11.1948
-
-14.12.1948
-
-10.06.1950
-
-01.08.1950
+46. n.t. : 276/p
+(article de l’annexe 1958 correspondant à
+celui du ROLG 1958)
+47. n.t. : 386 in fine
+(article de l’annexe 1958 correspondant à
+celui du ROLG 1958)
+48. n. : (d. : 355/2 >> 355/3) 355/2, 372;
+n.t. : 111/1d
+Création du rs/GE
+49. n. : 424; n.t. : 423/1
+(articles de l’annexe 1958 correspondant
+à ceux du ROLG 1958)
+50. n. : 21/16°
+51. n. : titre IV de la première partie, chap. II
+du titre VI de la quatrième partie, chap. III
+du titre VI de la quatrième partie, section
+9 du chap. II du titre VI de la quatrième
+partie;
+n.t. : 7, 56, 75/1b, 111/1g, 111/1h, 129,
+130, 131, 133, 134, 143/4, 289, 302bis,
+309/1, 355/2, quatrième partie, titre V de
+la quatrième partie, chap. III du titre V de
+la quatrième partie, chap. IV du titre VI
+de la quatrième partie, 430
 
 18.10.1952
 
@@ -2730,39 +2804,36 @@ a. : 394/2
 26.10.1957
 09.12.1957
 16.05.1958
+28.06.1958
 
 01.01.1957
 01.01.1957
 06.12.1957
 01.12.1957
 23.05.1958
-Source SILGENEVE PUBLIC, 41
+08.08.1958
+
+15.11.1958
+
+28.12.1958
+
+15.11.1958
+
+01.04.1959
+
+23.12.1958
+
+01.01.1959
+
+18.02.1959
+18.02.1959
+
+01.01.1959
+01.04.1959
+
+Source SILGENEVE PUBLIC, 42
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-46. n.t. : 276/p
-(article de l’annexe 1958 correspondant à
-celui du ROLG 1958)
-47. n.t. : 386 in fine
-(article de l’annexe 1958 correspondant à
-celui du ROLG 1958)
-48. n. : (d. : 355/2 >> 355/3) 355/2, 372;
-n.t. : 111/1d
-Création du rs/GE
-49. n. : 424; n.t. : 423/1
-(articles de l’annexe 1958 correspondant
-à ceux du ROLG 1958)
-50. n. : 21/16°
-51. n. : titre IV de la première partie, chap. II
-du titre VI de la quatrième partie, chap. III
-du titre VI de la quatrième partie, section
-9 du chap. II du titre VI de la quatrième
-partie;
-n.t. : 7, 56, 75/1b, 111/1g, 111/1h, 129,
-130, 131, 133, 134, 143/4, 289, 302bis,
-309/1, 355/2, quatrième partie, titre V de
-la quatrième partie, chap. III du titre V de
-la quatrième partie, chap. IV du titre VI
-de la quatrième partie, 430
 52. n. : 74/2, 75/1f;
 a. : 75/1c in fine, 75/1e in fine
 53. n. : 406/a 3°;
@@ -2797,28 +2868,30 @@ n.t. : 58/1, 58/2
 71. n. : 2/1c 4°, 2/1d, 3A, (d. : 16/2d >> 16/2j)
 16/2d, 17/4, 17/5, 23/g, 64/2, 66/g, 66/h;
 n.t. : 7/3, 9/2, 14/2, 16/2e, 19/3, 21/f,
-
-28.06.1958
-
-08.08.1958
-
-15.11.1958
-
-28.12.1958
-
-15.11.1958
-
-01.04.1959
-
-23.12.1958
-
-01.01.1959
-
-18.02.1959
-18.02.1959
-
-01.01.1959
-01.04.1959
+31, 32, 32A/1, 32B/1, 33, 47/2, 50, 51,
+320, 365/1, 375, 377;
+a. : 4/1 (d. : 4/2-4 >> 4/1-3)
+72. n. : 21/r, 21/s
+73. n.t. : 19/3
+74. n. : 56/6;
+n.t. : 57/2, 58;
+n. : (d. : 18 >> 18A) 18;
+n.t. : 48/c, 48/d, 76/2
+75. n.t. : 316/2
+76. n.t. : 386
+77. n.t. : 321
+78. n. : 331A, 332/2, 332/3, 341A, 345A;
+n.t. : 326/1, 333/2, 335, 340/3, 341, 342
+79. n.t. : 347/1
+80. n. : chap. I du titre VIII de la quatrième
+partie, 440A, chap. II du titre VIII de la
+quatrième partie, 442A, 442B, 442C,
+chap. III du titre VIII de la quatrième
+partie, 442D, 442E, 442F, 442G, 442H,
+chap. IV du titre VIII de la quatrième
+partie, 442I, 442J, chap. V du titre VIII de
+la quatrième partie, 442K, chap. VI du
+titre VIII de la quatrième partie, 442L;
 
 06.03.1959
 
@@ -2874,33 +2947,34 @@ n.t. : 7/3, 9/2, 14/2, 16/2e, 19/3, 21/f,
 01.01.1963
 01.01.1964
 
-Source SILGENEVE PUBLIC, 42
+16.11.1963
+03.04.1964
+24.04.1964
+
+01.01.1964
+15.05.1964
+01.01.1964
+01.01.1965
+
+22.05.1964
+19.06.1964
+12.12.1964
+11.09.1965
+
+03.07.1964
+31.07.1964
+22.01.1965
+23.10.1965
+
+24.09.1965
+10.09.1966
+
+06.11.1965
+01.01.1967
+
+Source SILGENEVE PUBLIC, 43
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-31, 32, 32A/1, 32B/1, 33, 47/2, 50, 51,
-320, 365/1, 375, 377;
-a. : 4/1 (d. : 4/2-4 >> 4/1-3)
-72. n. : 21/r, 21/s
-73. n.t. : 19/3
-74. n. : 56/6;
-n.t. : 57/2, 58;
-n. : (d. : 18 >> 18A) 18;
-n.t. : 48/c, 48/d, 76/2
-75. n.t. : 316/2
-76. n.t. : 386
-77. n.t. : 321
-78. n. : 331A, 332/2, 332/3, 341A, 345A;
-n.t. : 326/1, 333/2, 335, 340/3, 341, 342
-79. n.t. : 347/1
-80. n. : chap. I du titre VIII de la quatrième
-partie, 440A, chap. II du titre VIII de la
-quatrième partie, 442A, 442B, 442C,
-chap. III du titre VIII de la quatrième
-partie, 442D, 442E, 442F, 442G, 442H,
-chap. IV du titre VIII de la quatrième
-partie, 442I, 442J, chap. V du titre VIII de
-la quatrième partie, 442K, chap. VI du
-titre VIII de la quatrième partie, 442L;
 n.t. : titre VIII de la quatrième partie,
 438, 439, 440, 441, 442
 81. n.t. : 457
@@ -2936,31 +3010,28 @@ n.t. : 21/h, 21/n, 21/o, 21/p, 30, 31/1,
 (cf. modification n° 90)
 95. n. : 347/3, 347/4, 416/3;
 n.t. : 10A, 21/h, 21/k, 21/n, 21/o, 21/p,
-
-16.11.1963
-03.04.1964
-24.04.1964
-
-01.01.1964
-15.05.1964
-01.01.1964
-01.01.1965
-
-22.05.1964
-19.06.1964
-12.12.1964
-11.09.1965
-
-03.07.1964
-31.07.1964
-22.01.1965
-23.10.1965
-
-24.09.1965
-10.09.1966
-
-06.11.1965
-01.01.1967
+21/t, 30, 31/1, 32/2, 347/2, 415/1, 415/2,
+416/2, 417, 418/2, 418/3, 418/5, 419,
+420/2, 421, 422;
+a. : 414
+96. n. : 83/3, 86A;
+n.t. : 56/2, 81/1a, 85/1e, 87/1;
+a. : 85/2 (d. : 85/3 >> 85/2)
+97. n. : (d. : 30 >> 30A) 30;
+n.t. : 21/n, 21/o, 21/p, 21/t, 30A, 31/1,
+32/2;
+a. : 426
+b. ad titre III de la première partie : les
+articles 92 à 265 et 285 ne s’appliquent
+ni aux droits de succession selon l’article
+74 de la loi sur les droits de succession
+(D 3 25), ni aux droits d’enregistrement
+selon l’article 186 de la loi sur les droits
+d’enregistrement (D 3 30)
+97A. n.t. : 308/3; a. : 302/3
+98. a. : 111/h
+99. n.t. : 21A/a, 347/2
+100. n. : 332A, 342A
 
 10.09.1966
 07.10.1966
@@ -3009,31 +3080,28 @@ n.t. : 10A, 21/h, 21/k, 21/n, 21/o, 21/p,
 04.02.1972
 
 01.01.1972
-Source SILGENEVE PUBLIC, 43
+
+04.02.1972
+
+15.03.1972
+
+04.02.1972
+
+01.01.1973
+
+25.02.1972
+01.12.1972
+25.05.1973
+21.09.1973
+
+01.01.1972
+01.01.1973
+01.09.1973
+03.11.1973
+
+Source SILGENEVE PUBLIC, 44
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-21/t, 30, 31/1, 32/2, 347/2, 415/1, 415/2,
-416/2, 417, 418/2, 418/3, 418/5, 419,
-420/2, 421, 422;
-a. : 414
-96. n. : 83/3, 86A;
-n.t. : 56/2, 81/1a, 85/1e, 87/1;
-a. : 85/2 (d. : 85/3 >> 85/2)
-97. n. : (d. : 30 >> 30A) 30;
-n.t. : 21/n, 21/o, 21/p, 21/t, 30A, 31/1,
-32/2;
-a. : 426
-b. ad titre III de la première partie : les
-articles 92 à 265 et 285 ne s’appliquent
-ni aux droits de succession selon l’article
-74 de la loi sur les droits de succession
-(D 3 25), ni aux droits d’enregistrement
-selon l’article 186 de la loi sur les droits
-d’enregistrement (D 3 30)
-97A. n.t. : 308/3; a. : 302/3
-98. a. : 111/h
-99. n.t. : 21A/a, 347/2
-100. n. : 332A, 342A
 101. n. : (d. : 295 >> 295A) 295;
 n.t. : 293/B phr. 1, 295A, 296;
 d.t. : 293/B phr. 1, 295/2
@@ -3071,25 +3139,29 @@ titre VII de la quatrième partie, 434,
 116. d.t. : 434/b 2° devenu sans objet
 (cf. modification n° 115)
 117. n. : 66/i; n.t. : 68/c; a. : 66/a 2°
+118. n.t. : 23/a
+119. n. : (d. : 89/5 >> 89/6) 89/5
+120. n. : 12/4
+121. n.t. : 21/e
+122. n.t. : 111/1d
+123. n. : 348/3
+124. n.t. : 352/2, 362/2, 362/3, 364;
+a. : 86/2, 91/3, 352/3
+125. n. : 14A, 65A
+126. n.t. : 371/1
+127. n. : 10/4, 32C, 32D, 33A, 51A;
+n.t. : 1/a, 21/h 2° phr. 1, 21/k 1°,
+21/k 2°, 21/t, 31/1, 32/1, 32A/1, 32B,
+65;
+a. : 30
+128. n.t. : 401/1b, 408/2
+129. n. : 347/2e;
+n.t. : 347/2 premier paragraphe, 347/3
+130. n.t. : 443/1a; a. : 443/1c
+131. n.t. : 2A
 
-04.02.1972
-
-15.03.1972
-
-04.02.1972
-
-01.01.1973
-
-25.02.1972
-01.12.1972
-25.05.1973
-21.09.1973
 15.02.1974
 
-01.01.1972
-01.01.1973
-01.09.1973
-03.11.1973
 01.01.1974
 
 25.10.1974
@@ -3138,31 +3210,45 @@ titre VII de la quatrième partie, 434,
 01.01.1981
 
 18.09.1980
+18.09.1980
+18.09.1980
+18.09.1980
+18.09.1980
+19.09.1980
+13.11.1980
+18.12.1980
 
 01.01.1981
-Source SILGENEVE PUBLIC, 44
+01.01.1981
+01.01.1981
+01.01.1981
+01.01.1981
+01.01.1981
+01.01.1981
+01.01.1981
+
+12.02.1981
+07.05.1981
+09.04.1981
+
+01.04.1981
+01.01.1982
+01.01.1982
+
+17.12.1981
+22.01.1982
+
+30.01.1982
+13.03.1982
+
+18.03.1982
+14.05.1982
+
+01.01.1982
+10.07.1982
+Source SILGENEVE PUBLIC, 45
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-118. n.t. : 23/a
-119. n. : (d. : 89/5 >> 89/6) 89/5
-120. n. : 12/4
-121. n.t. : 21/e
-122. n.t. : 111/1d
-123. n. : 348/3
-124. n.t. : 352/2, 362/2, 362/3, 364;
-a. : 86/2, 91/3, 352/3
-125. n. : 14A, 65A
-126. n.t. : 371/1
-127. n. : 10/4, 32C, 32D, 33A, 51A;
-n.t. : 1/a, 21/h 2° phr. 1, 21/k 1°,
-21/k 2°, 21/t, 31/1, 32/1, 32A/1, 32B,
-65;
-a. : 30
-128. n.t. : 401/1b, 408/2
-129. n. : 347/2e;
-n.t. : 347/2 premier paragraphe, 347/3
-130. n.t. : 443/1a; a. : 443/1c
-131. n.t. : 2A
 132. n.t. : 271, 272, 273, 274, 275, 283
 133. n.t. : 295A/3
 134. n.t. : 374, 378
@@ -3198,39 +3284,30 @@ n.t. : 2A/2, 16/1, 21/h, 21A/e, 21A/f,
 31B, 32B/2;
 a. : 16/2 in fine, 21/s;
 d.t. : 21A/e
+155. n. : 86B;
+n.t. : titre II de la première partie, 53/1,
+80, 81, 82, 83, 84, 85, 86, 86A, 87
+156. n.t. : 18/b, 76/2, 399/4
+157. n.t. : 198/r, 220/1, 359/3
+158. n. : 32/2; n.t. : 31/2, 31/3a, 31/3b,
+31/3d, 33A
+159. n. : 409;
+n.t. : 293C, 377/d, 401/1, 404, 405/1,
+405/4, 408, 444/3, 446/4, 447, 448,
+449, 450/1, 452;
+a. : titre II de la quatrième partie, 379,
+380, 381, 382, 383, 384, 385, titre III de
+la quatrième partie, chap. I du titre III de
+la quatrième partie, 386, 387, 388,
+chap. II du titre III de la quatrième
+partie, 389, 390, titre VIII de la
+quatrième partie, chap. I du titre VIII de
+la quatrième partie, 438, 439, 440, 441,
+chap. II du titre VIII de la quatrième
+partie, 442, 442A, 442B, 442C, chap. III
+du titre VIII de la quatrième partie,
+442D, 442E, 442F, 442G, 442H,
 
-18.09.1980
-18.09.1980
-18.09.1980
-18.09.1980
-19.09.1980
-13.11.1980
-18.12.1980
-
-01.01.1981
-01.01.1981
-01.01.1981
-01.01.1981
-01.01.1981
-01.01.1981
-01.01.1981
-
-12.02.1981
-07.05.1981
-09.04.1981
-
-01.04.1981
-01.01.1982
-01.01.1982
-
-17.12.1981
-22.01.1982
-
-30.01.1982
-13.03.1982
-
-18.03.1982
-14.05.1982
 23.06.1983
 15.09.1983
 16.09.1983
@@ -3251,8 +3328,6 @@ d.t. : 21A/e
 21.06.1985
 21.06.1985
 
-01.01.1982
-10.07.1982
 01.09.1983
 01.01.1984
 01.01.1984
@@ -3286,32 +3361,25 @@ d.t. : 21A/e
 02.03.1987
 01.01.1987
 
-Source SILGENEVE PUBLIC, 45
+13.11.1986
+
+01.01.1987
+
+10.04.1987
+10.04.1987
+05.06.1987
+
+13.06.1987
+01.08.1987
+01.01.1988
+
+12.11.1987
+
+01.01.1988
+
+Source SILGENEVE PUBLIC, 46
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-155. n. : 86B;
-n.t. : titre II de la première partie, 53/1,
-80, 81, 82, 83, 84, 85, 86, 86A, 87
-156. n.t. : 18/b, 76/2, 399/4
-157. n.t. : 198/r, 220/1, 359/3
-158. n. : 32/2; n.t. : 31/2, 31/3a, 31/3b,
-31/3d, 33A
-159. n. : 409;
-n.t. : 293C, 377/d, 401/1, 404, 405/1,
-405/4, 408, 444/3, 446/4, 447, 448,
-449, 450/1, 452;
-a. : titre II de la quatrième partie, 379,
-380, 381, 382, 383, 384, 385, titre III de
-la quatrième partie, chap. I du titre III de
-la quatrième partie, 386, 387, 388,
-chap. II du titre III de la quatrième
-partie, 389, 390, titre VIII de la
-quatrième partie, chap. I du titre VIII de
-la quatrième partie, 438, 439, 440, 441,
-chap. II du titre VIII de la quatrième
-partie, 442, 442A, 442B, 442C, chap. III
-du titre VIII de la quatrième partie,
-442D, 442E, 442F, 442G, 442H,
 chap. IV du titre VIII de la quatrième
 partie, 442I, 442J, chap. V du titre VIII
 de la quatrième partie, 442K, chap. VI
@@ -3347,22 +3415,28 @@ a. : 401, 412
 177. n. : 10B
 178. n.t. : 347/2 premier paragraphe, 347/2i,
 347/3
-
-13.11.1986
-
-01.01.1987
-
-10.04.1987
-10.04.1987
-05.06.1987
-
-13.06.1987
-01.08.1987
-01.01.1988
-
-12.11.1987
-
-01.01.1988
+179. n.t. : 20, 48/c, 48/e phr. 1, 55/1
+180. n.t. : 75/1f; a. : 73/5, 75/1e
+181. n. : (d. : 313/2-3 >> 313/3-4) 313/2
+182. n.t. : 32/1, 32A/1, 32B/1, 33/2, 33/3;
+a. : 33A
+183. n.t. : 32/1, 32A/1, 32B/1 (ACE)
+184. n.t. : dénomination du département
+(21 phr. 1, 266, 347/2c, 392/1, 395/4,
+396/2, 404, 437A/2, 444/3, 446/4,
+448/1, 448/2, 449, 450/1, 452, 456)
+185. n. : 347A
+186. n. : section 2 du chap. II du titre I de la
+première partie, 74
+187. n. : 33A;
+n.t. : 74, titre II de la première partie,
+80, 81, 82, 83, 84, 85, 86, 86A, 86B,
+371;
+d.t. : 85/4 in fine
+188. a. : chap. II du titre I de la première
+partie, 60, 61, 62, 63, 64, 65, 66, 67,
+68, 69, 70, 71, 72, 73, 74, 75
+189. n.t. : 31C; a. : 2A
 
 17.03.1988
 06.05.1988
@@ -3414,31 +3488,42 @@ a. : 401, 412
 13.03.1993
 01.07.1993
 
-Source SILGENEVE PUBLIC, 46
+29.04.1993
+24.06.1993
+24.06.1993
+16.09.1993
+
+01.01.1994
+01.01.1994
+01.01.1994
+01.01.1994
+
+17.11.1993
+28.04.1994
+
+01.01.1994
+25.06.1994
+
+17.06.1994
+23.06.1994
+
+06.08.1994
+01.01.1995
+
+23.06.1994
+
+01.01.1995
+
+23.09.1994
+
+01.01.1995
+
+23.09.1994
+
+01.01.1995
+Source SILGENEVE PUBLIC, 47
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-179. n.t. : 20, 48/c, 48/e phr. 1, 55/1
-180. n.t. : 75/1f; a. : 73/5, 75/1e
-181. n. : (d. : 313/2-3 >> 313/3-4) 313/2
-182. n.t. : 32/1, 32A/1, 32B/1, 33/2, 33/3;
-a. : 33A
-183. n.t. : 32/1, 32A/1, 32B/1 (ACE)
-184. n.t. : dénomination du département
-(21 phr. 1, 266, 347/2c, 392/1, 395/4,
-396/2, 404, 437A/2, 444/3, 446/4,
-448/1, 448/2, 449, 450/1, 452, 456)
-185. n. : 347A
-186. n. : section 2 du chap. II du titre I de la
-première partie, 74
-187. n. : 33A;
-n.t. : 74, titre II de la première partie,
-80, 81, 82, 83, 84, 85, 86, 86A, 86B,
-371;
-d.t. : 85/4 in fine
-188. a. : chap. II du titre I de la première
-partie, 60, 61, 62, 63, 64, 65, 66, 67,
-68, 69, 70, 71, 72, 73, 74, 75
-189. n.t. : 31C; a. : 2A
 190. n. : 363A, 367A, 371A, 371B;
 n.t. : 320, 360, 361, 362, 363, 364, 365,
 366, 367, 368 (note), 369/1, 371
@@ -3474,41 +3559,33 @@ a. : 10/1, 10A, 10B, 12, 17, 21/k, 21/l,
 28, 29
 207. a. : 21, 22, 23, 30, 30B, 31, 31A, 31B,
 31C, 32, 32A, 32B, 32C, 33, 33A, 33B,
-
-29.04.1993
-24.06.1993
-24.06.1993
-16.09.1993
-
-01.01.1994
-01.01.1994
-01.01.1994
-01.01.1994
-
-17.11.1993
-28.04.1994
-
-01.01.1994
-25.06.1994
-
-17.06.1994
-23.06.1994
-
-06.08.1994
-01.01.1995
-
-23.06.1994
-
-01.01.1995
+33C, 43/3, 52, 57, 59, 88, 89, 90, 91,
+91A
+208. n. : 444/4, 444/5;
+n.t. : 444/1, 445, 448/1;
+a. : 446, 447, 454
+209. n. : 414, 426, 430A, 433B, 437B, 437C;
+n.t. : 415, 416 (note), 416/1, 418 (note),
+418/1, 418/2, 418/3, 419/1, 419/2, 420
+(note), 420/1, 422/1, 422/2, 422/3,
+422/5, 422/6, 423, 429, 430, 434, 436,
+437A;
+a. : 418/4, 418/5, 418/6, 424/2
+210. n. : 350/4, 367/5;
+n.t. : 310B, 310D/2, 315/1, 316, 318C,
+troisième partie, titre IV de la troisième
+partie, 409;
+a. : 10/2, 10/3, 10/4, 10/5, 10/6, 10/7,
+titre I de la troisième partie, 319, 320,
+321, 322, 323, 324, 325, 326, 327, 328,
+329, 330, 331, 331A, titre II de la
+troisième partie, 332, 333, 334, 335,
+336, 337, 338, 339, titre III de la
+troisième partie, 340, 341, 342, 343,
+344, 345, 345A, 346, 347, 348, 349,
 
 23.09.1994
 
-01.01.1995
-
-23.09.1994
-23.09.1994
-
-01.01.1995
 01.01.1995
 
 23.09.1994
@@ -3565,33 +3642,21 @@ a. : 10/1, 10A, 10B, 12, 17, 21/k, 21/l,
 
 01.01.2001
 
-Source SILGENEVE PUBLIC, 47
+26.11.2000
+
+15.12.2000
+
+29.06.2001
+
+01.01.2002
+
+04.10.2001
+
+01.01.2002
+
+Source SILGENEVE PUBLIC, 48
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-33C, 43/3, 52, 57, 59, 88, 89, 90, 91,
-91A
-208. n. : 444/4, 444/5;
-n.t. : 444/1, 445, 448/1;
-a. : 446, 447, 454
-209. n. : 414, 426, 430A, 433B, 437B, 437C;
-n.t. : 415, 416 (note), 416/1, 418 (note),
-418/1, 418/2, 418/3, 419/1, 419/2, 420
-(note), 420/1, 422/1, 422/2, 422/3,
-422/5, 422/6, 423, 429, 430, 434, 436,
-437A;
-a. : 418/4, 418/5, 418/6, 424/2
-210. n. : 350/4, 367/5;
-n.t. : 310B, 310D/2, 315/1, 316, 318C,
-troisième partie, titre IV de la troisième
-partie, 409;
-a. : 10/2, 10/3, 10/4, 10/5, 10/6, 10/7,
-titre I de la troisième partie, 319, 320,
-321, 322, 323, 324, 325, 326, 327, 328,
-329, 330, 331, 331A, titre II de la
-troisième partie, 332, 333, 334, 335,
-336, 337, 338, 339, titre III de la
-troisième partie, 340, 341, 342, 343,
-344, 345, 345A, 346, 347, 348, 349,
 titre V de la troisième partie, 351, 352,
 353, 354, 355, 356, 357, 358, 359, 368,
 369
@@ -3627,18 +3692,28 @@ a. : 219/2
 a. : 425/2, 437
 229. n.t. : 293/B phr. 1, 295/2
 230. n. : 415/4, 415/5; n.t. : 415/1
-
-26.11.2000
-
-15.12.2000
-
-29.06.2001
-
-01.01.2002
-
-04.10.2001
-
-01.01.2002
+231. n. : 80A;
+n.t. : 76/2, 82/5, 310C phr. 1, 374/2,
+377/c
+232. n.t. : 78
+233. n.t. : rectification selon 7C/1, B 2 05
+(266, 395/4, 404, 444/3, 448/1, 448/2,
+450/1, 452)
+234. n. : 5e partie, 459;
+n.t. : 312/6
+235. n.t. : 175/b, 198/r, 212/3, 220/1, 276/h;
+a. : 189
+236. n.t. : rectification selon 7C/1, B 2 05
+(303/2, 315 (note), 315/1, 315/2, 315/3,
+316 (note), 316, 430/2, 437A/2)
+237. n.t. : titre IV de la 4e partie, 391, 392,
+393, 394, 395, 396;
+a. : chap. I du titre IV de la 4e partie,
+397, chap. II du titre IV de la 4e partie,
+398, 399
+238. n.t. : 304/3b;
+a. : titre IX de la 4e partie, 443, 444,
+445, 448, 450, 452
 
 27.06.2003
 01.10.2003
@@ -3690,34 +3765,41 @@ a. : 425/2, 437
 
 27.09.2009
 27.09.2009
+27.09.2009
 
 01.01.2009
 01.01.2010
-Source SILGENEVE PUBLIC, 48
+01.01.2010
+
+07.03.2010
+18.05.2010
+
+05.08.2010
+18.05.2010
+
+02.07.2010
+
+31.08.2010
+
+28.11.2010
+
+01.01.2011
+
+01.01.2011
+
+01.01.2011
+
+27.11.2011
+
+01.01.2012
+
+27.11.2011
+
+01.01.2013
+
+Source SILGENEVE PUBLIC, 49
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-231. n. : 80A;
-n.t. : 76/2, 82/5, 310C phr. 1, 374/2,
-377/c
-232. n.t. : 78
-233. n.t. : rectification selon 7C/1, B 2 05
-(266, 395/4, 404, 444/3, 448/1, 448/2,
-450/1, 452)
-234. n. : 5e partie, 459;
-n.t. : 312/6
-235. n.t. : 175/b, 198/r, 212/3, 220/1, 276/h;
-a. : 189
-236. n.t. : rectification selon 7C/1, B 2 05
-(303/2, 315 (note), 315/1, 315/2, 315/3,
-316 (note), 316, 430/2, 437A/2)
-237. n.t. : titre IV de la 4e partie, 391, 392,
-393, 394, 395, 396;
-a. : chap. I du titre IV de la 4e partie,
-397, chap. II du titre IV de la 4e partie,
-398, 399
-238. n.t. : 304/3b;
-a. : titre IX de la 4e partie, 443, 444,
-445, 448, 450, 452
 239. n.t. : rectification selon 7C/1, B 2 05
 (265, 377/d)
 240. n.t. : rectification selon 7C/1, B 2 05
@@ -3754,36 +3836,22 @@ section 2 du chap. I du titre III de la
 n.t. : 293/B phr. 1, 295/2
 253. n.t. : 289 (note), 289/1
 254. n.t. : 457
-
-27.09.2009
-
-01.01.2010
-
-07.03.2010
-18.05.2010
-
-05.08.2010
-18.05.2010
-
-02.07.2010
-
-31.08.2010
-
-28.11.2010
-
-01.01.2011
-
-01.01.2011
-
-01.01.2011
-
-27.11.2011
-
-01.01.2012
-
-27.11.2011
-
-01.01.2013
+255. n.t. : rectification selon 7C/1, B 2 05
+(266)
+256. n. : 426/2d
+257. n. : 459/3, 459/4, 459/5;
+n.t. : 291, 292/4, titre III de la 2e partie,
+301, 302, 303, 304;
+a. : 303A, 305, 306, 307, 307A, 307B,
+308, 308A, 308B, 308C, 309, 310,
+310A, 310B, 310C, 310D, 311, 313,
+314, 315, 316, 317, 318, 318A, 318B,
+318C
+258. n.t. : rectification selon 7C/1, B 2 05
+(82/4, 266, 404)
+259. n.t. : 377/c
+260. n. : (d. : 423/2 >> 423/4) 423/2, 423/3
+261. n. : 415A, 459/6, 459/7
 
 21.02.2012
 
@@ -3837,30 +3905,10 @@ n.t. : 293/B phr. 1, 295/2
 
 13.09.2019
 30.10.2020
+31.08.2021
 
 09.11.2019
 01.01.2021
-Source SILGENEVE PUBLIC, 49
-
-rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-255. n.t. : rectification selon 7C/1, B 2 05
-(266)
-256. n. : 426/2d
-257. n. : 459/3, 459/4, 459/5;
-n.t. : 291, 292/4, titre III de la 2e partie,
-301, 302, 303, 304;
-a. : 303A, 305, 306, 307, 307A, 307B,
-308, 308A, 308B, 308C, 309, 310,
-310A, 310B, 310C, 310D, 311, 313,
-314, 315, 316, 317, 318, 318A, 318B,
-318C
-258. n.t. : rectification selon 7C/1, B 2 05
-(82/4, 266, 404)
-259. n.t. : 377/c
-260. n. : (d. : 423/2 >> 423/4) 423/2, 423/3
-
-31.08.2021
-
 31.08.2021
 
 28.01.2022
@@ -3875,8 +3923,10 @@ a. : 303A, 305, 306, 307, 307A, 307B,
 
 01.09.2023
 21.11.2024
+13.12.2024
 
 01.01.2024
 21.11.2024
+13.12.2024
 
 Source SILGENEVE PUBLIC, 50
