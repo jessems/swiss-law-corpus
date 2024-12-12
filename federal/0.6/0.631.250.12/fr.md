@@ -4,26 +4,26 @@ sr: "0.631.250.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/512_508_524"
 title: "Convention européenne du 9 décembre 1960 relative au régime douanier des palettes utilisées dans les transports internationaux"
 lang: "fr"
-version: "2011-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/512_508_524/20110223/fr/xml/fedlex-data-admin-ch-eli-cc-1963-512_508_524-20110223-fr-xml-2.xml"
+version: "2024-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/512_508_524/20241213/fr/xml/fedlex-data-admin-ch-eli-cc-1963-512_508_524-20241213-fr-xml-1.xml"
 format: "akn"
 ---
 
 0.631.250.12
 
-RO **1963** 508; FF **1962** II 1161
+<sup></sup>RO **1963** 508; FF **1962** II 1161
 
 Convention européenne<br>relative au régime douanier des palettes utilisées<br>dans les transports internationaux
 
 Conclue à Genève le 9 décembre 1960<br>Approuvée par l’Assemblée fédérale le 7 mars 1963[^1]<br>Instrument de ratification déposé par la Suisse le 24 avril 1963<br>Entrée en vigueur pour la Suisse le 23 juillet 1963
 
-(Etat le 23 février 2011)
+(État le 13 décembre 2024)
 
 Les Parties contractantes,
 
-Constatant l’extension de l’emploi des palettes dans les transports internationaux, notamment grâce à l’utilisation en commun de ces dispositifs,
+constatant l’extension de l’emploi des palettes dans les transports internationaux, notamment grâce à l’utilisation en commun de ces dispositifs,
 
-Désireuses, pour faciliter les transports internationaux et en réduire le coût, de favoriser cette extension,
+désireuses, pour faciliter les transports internationaux et en réduire le coût, de favoriser cette extension,
 
 sont convenues de ce qui suit:
 
@@ -47,7 +47,7 @@ Aux fins de la présente Convention, on entend:
 
 Chaque Partie contractante admettra les palettes à l’importation en franchise des droits et taxes d’entrée, sans prohibitions ni restrictions d’importation, à la condition:
 
-- (a) qu’elles aient été exportées préalablement ou qu’elles soient réexportées ultérieurement; ou
+- (a) qu’elles aient été exportées préalablement ou qu’elles soient réexportées ultérieurement, ou
 - (b) qu’un nombre égal de palettes de même type et de valeur sensiblement égale ait été exporté préalablement ou soit exporté ultérieurement.
 
 <sup>2.</sup> Sous réserve des dispositions de l’article 3 de la présente Convention, la procédure et les modalités d’application du régime prévu au paragraphe 1 du présent article seront déterminées par la réglementation de chacune des Parties contractantes. Cette réglementation pourra notamment comprendre des dispositions destinées à empêcher qu’il ne puisse être importé à titre définitif en franchise des droits et taxes d’entrée un plus grand nombre de palettes qu’il n’en a été ou qu’il n’en sera exporté.
@@ -85,7 +85,9 @@ La présente Convention ne s’oppose pas à l’octroi pour les importations et
 
 ###### Art. 6
 
-<sup>1.</sup> Les pays membres de la Commission économique pour l’Europe et les pays admis à la Commission à titre consultatif conformément au paragraphe 8 du mandat de cette Commission peuvent devenir Parties contractantes à la présente Convention
+<sup>1.</sup>
+
+Les pays membres de la Commission économique pour l’Europe et les pays admis à la Commission à titre consultatif conformément au paragraphe 8 du mandat de cette Commission peuvent devenir Parties contractantes à la présente Convention:
 
 - (a) en la signant,
 - (b) en la ratifiant après l’avoir signée sous réserve de ratification, ou
@@ -133,7 +135,7 @@ La présente Convention cessera de produire ses effets si, après son entrée en
 
 <sup>2.</sup> Toute Partie contractante qui aura formulé une réserve conformément au paragraphe 1 du présent article pourra à tout moment lever cette réserve par une notification adressée au Secrétaire général.
 
-<sup>3.</sup> A l’exception de la réserve prévue au paragraphe 1 du présent article, aucune réserve à la présente Convention ne sera admise.
+<sup>3.</sup> À l’exception de la réserve prévue au paragraphe 1 du présent article, aucune réserve à la présente Convention ne sera admise.
 
 ###### Art. 13
 
@@ -147,7 +149,9 @@ La présente Convention cessera de produire ses effets si, après son entrée en
 
 <sup>1.</sup> Toute Partie contractante pourra proposer un ou plusieurs amendements à la présente Convention. Le texte de tout projet d’amendement sera communiqué au Secrétaire général de l’Organisation des Nations Unies, qui le communiquera à toutes les Parties contractantes et le portera à la connaissance des autres pays visés au paragraphe 1 de l’article 6 de la présente Convention.
 
-<sup>2.</sup> Dans un délai de six mois à compter de la date de la communication par le Secrétaire général du projet d’amendement, toute Partie contractante peut faire connaître au Secrétariat général
+<sup>2.</sup>
+
+Dans un délai de six mois à compter de la date de la communication par le Secrétaire général du projet d’amendement, toute Partie contractante peut faire connaître au Secrétariat général:
 
 - (a) soit qu’elle a une objection à l’amendement proposé,
 - (b) soit que, bien qu’elle ait l’intention d’accepter le projet, les conditions nécessaires à cette acceptation ne se trouvent pas encore remplies dans son pays.
@@ -160,10 +164,11 @@ La présente Convention cessera de produire ses effets si, après son entrée en
 
 Si aucune objection n’a été formulée au projet d’amendement dans les conditions prévues aux paragraphes 2 et 3 du présent article, l’amendement sera réputé accepté à la date suivante:
 
-- (a) lorsque aucune Partie contractante n’a adressé de communication en application du paragraphe 2 (b) du présent article, à l’expiration du délai de six mois visé à ce paragraphe 2,
-- (b) lorsque au moins une Partie contractante a adressé une communication en application du paragraphe 2 (b) du présent article, à la plus rapprochée des deux dates suivantes:
-- – date à laquelle toutes les Parties contractantes ayant adressé une telle communication auront notifié au Secrétaire général leur acceptation du projet, cette date étant toutefois reportée à l’expiration du délai de six mois visé au paragraphe 2 si toutes les acceptations étaient notifiées antérieurement à cette expiration;
-- – expiration du délai de neuf mois visé au paragraphe 3 du présent article.
+- (a) lorsque aucune Partie contractante n’a adressé de communication en application du paragraphe 2 (b) du présent article, à l’expiration du délai de six mois visé à ce paragraphe 2;
+- (b)
+  lorsque au moins une Partie contractante a adressé une communication en application du paragraphe 2 (b) du présent article, à la plus rapprochée des deux dates suivantes:
+  - – date à laquelle toutes les Parties contractantes ayant adressé une telle communication auront notifié au Secrétaire général leur acceptation du projet, cette date étant toutefois reportée à l’expiration du délai de six mois visé au paragraphe 2 si toutes les acceptations étaient notifiées antérieurement à cette expiration,
+  - – expiration du délai de neuf mois visé au paragraphe 3 du présent article.
 
 <sup>6.</sup> Tout amendement réputé accepté entrera en vigueur six mois après la date à laquelle il aura été réputé accepté.
 
@@ -191,9 +196,9 @@ Fait à Genève, le neuf décembre mil neuf cent soixante, en un seul exemplaire
 
 (Suivent les signatures)
 
-# Champ d'application le 23 février 2011[^2]
+Champ d’application le 13 décembre 2024
 
-| Etats parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 14 octobre | 2008 A | 12 janvier | 2009 |
 | Allemagne | 29 septembre | 1964 | 28 décembre | 1964 |
@@ -203,47 +208,45 @@ Fait à Genève, le neuf décembre mil neuf cent soixante, en un seul exemplaire
 | Bosnie et Herzégovine | 12 janvier | 1994 S | 6 mars | 1992 |
 | Bulgarie | 28 février | 1961 Si | 12 juin | 1962 |
 | Chine |  |  |  |  |
-| [tab]Hong Kong<sup>a</sup> | 6 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
+| Hong Kong <sup>a</sup> | 6 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
 | Croatie | 31 août | 1994 S | 8 octobre | 1991 |
-| Cuba<sup>*</sup> | 26 septembre | 1963 A | 25 décembre | 1963 |
+| Cuba* | 26 septembre | 1963 A | 25 décembre | 1963 |
 | Danemark | 14 mars | 1961 Si | 12 juin | 1962 |
 | Espagne | 2 février | 1973 A | 3 mai | 1973 |
 | Finlande | 19 août | 1966 A | 17 novembre | 1966 |
 | France | 12 mars | 1962 | 12 juin | 1962 |
-| Hongrie<sup>*</sup> | 26 juillet | 1963 A | 24 octobre | 1963 |
+| Hongrie* | 26 juillet | 1963 A | 24 octobre | 1963 |
 | Italie | 5 janvier | 1967 | 5 avril | 1967 |
 | Luxembourg | 31 juillet | 1962 | 29 octobre | 1962 |
 | Monténégro | 23 octobre | 2006 S | 3 juin | 2006 |
 | Norvège | 27 octobre | 1964 A | 25 janvier | 1965 |
 | Pays-Bas | 22 octobre | 1962 | 20 janvier | 1963 |
-| [tab]Aruba<sup>b</sup> | 30 décembre | 1985 | 1<sup>er</sup> janvier | 1986 |
-| [tab]Curaçao | 22 octobre | 1962 | 20 janvier | 1963 |
-| [tab]Sint Maarten | 22 octobre | 1962 | 20 janvier | 1963 |
+| Aruba | 22 octobre | 1962 | 20 janvier | 1963 |
+| Curaçao | 22 octobre | 1962 | 20 janvier | 1963 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 22 octobre | 1962 | 20 janvier | 1963 |
+| Sint Maarten | 22 octobre | 1962 | 20 janvier | 1963 |
 | Pologne | 4 septembre | 1969 A | 3 décembre | 1969 |
 | Portugal | 15 janvier | 1968 A | 14 avril | 1968 |
-| République tchèque<sup>*</sup> | 2 juin | 1993 S | 1<sup>er</sup> janvier | 1993 |
-| Roumanie<sup>*</sup> | 15 mai | 1964 A | 13 août | 1964 |
+| République tchèque* | 2 juin | 1993 S | 1<sup>er</sup> janvier | 1993 |
+| Roumanie* | 15 mai | 1964 A | 13 août | 1964 |
 | Royaume-Uni | 1<sup>er</sup> octobre | 1962 | 30 décembre | 1962 |
-| [tab]Ile de Man | 1<sup>er</sup> octobre | 1962 A | 30 décembre | 1962 |
-| [tab]Iles Falkland | 1<sup>er</sup> octobre | 1962 A | 30 décembre | 1962 |
-| [tab]Iles de la Manche | 1<sup>er</sup> octobre | 1962 A | 30 décembre | 1962 |
-| [tab]Montserrat | 1<sup>er</sup> octobre | 1962 A | 30 décembre | 1962 |
+| Île de Man | 1<sup>er</sup> octobre | 1962 A | 30 décembre | 1962 |
+| Îles Falkland | 1<sup>er</sup> octobre | 1962 A | 30 décembre | 1962 |
+| Îles de la Manche | 1<sup>er</sup> octobre | 1962 A | 30 décembre | 1962 |
+| Montserrat | 1<sup>er</sup> octobre | 1962 A | 30 décembre | 1962 |
 | Serbie | 12 mars | 2001 S | 27 avril | 1992 |
-| Slovaquie<sup>*</sup> | 28 mai | 1993 S | 1<sup>er</sup> janvier | 1993 |
+| Slovaquie* | 28 mai | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 3 novembre | 1992 S | 25 juin | 1991 |
 | Suède | 1<sup>er</sup> mars | 1961 Si | 12 juin | 1962 |
-| Suisse<sup>*</sup> | 24 avril | 1963 | 23 juillet | 1963 |
+| Suisse* | 24 avril | 1963 | 23 juillet | 1963 |
 | Turquie | 10 octobre | 1974 A | 8 janvier | 1975 |
-| * | Réserves et déclarations.<br>Les réserves et déclarations, à l’exception de celle de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |
-| <sup>a</sup> | Du 30 déc. 1962 au 30 juin 1997, la convention était applicable à Hong Kong sur la base <br>d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |
-| <sup>b</sup> | Au 1<sup>er</sup> janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le fonctionnement des relations constitutionnelles internes au sein du Royaume. |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 30 déc. 1962 au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
 
 Déclaration
 
 Suisse
 
-La convention s’applique également à la Principauté de Liechtenstein, aussi longtemps que celle‑ci reste liée à la Suisse par un traité d’union douanière[^3].
+La convention s’applique également à la Principauté de Liechtenstein, aussi longtemps que celle‑ci reste liée à la Suisse par un traité d’union douanière[^2].
 
 [^1]: Art. 1 de l’AF du 7 mars 1963 (RO 1963 439).
-[^2]: RO 1975 899, 1983 149, 2005 1221, 2008 4127 et 2011 1011. Une version du champ d’application mise à jour est publiée sur le site web du DFAE (http://www.dfae.admin.ch/traites).
-[^3]: RS 0.631.112.514
+[^2]: RS 0.631.112.514

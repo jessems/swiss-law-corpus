@@ -4,22 +4,22 @@ sr: "0.631.250.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/512_508_524"
 title: "Convenzione europea del 9 dicembre 1960 concernente il trattamento doganale delle palette impiegate nei trasporti internazionali"
 lang: "it"
-version: "2011-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/512_508_524/20110223/it/xml/fedlex-data-admin-ch-eli-cc-1963-512_508_524-20110223-it-xml-2.xml"
+version: "2024-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/512_508_524/20241213/it/xml/fedlex-data-admin-ch-eli-cc-1963-512_508_524-20241213-it-xml-1.xml"
 format: "akn"
 ---
 
 0.631.250.12
 
-RU **1963** 524; FF **1962** II 1177 ediz. ted.; 1161 ediz. franc.
+<sup></sup>RU **1963** 524; FF **1962** II 1177 ediz. ted.; 1161 ediz. franc.
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione europea <br>concernente il trattamento doganale <br>delle palette impiegate nei trasporti internazionali
 
-Conchiusa a Ginevra il 9 dicembre 1960<br>Approvata dall’Assemblea federale il 7 marzo 1963[^2]<br>Istrumento di ratificazione depositato dalla Svizzera il 24 aprile 1963<br>Entrata in vigore per la Svizzera il 23 luglio 1963
+Conchiusa a Ginevra il 9 dicembre 1960<br>Approvata dall’Assemblea federale il 7 marzo 1963[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 24 aprile 1963<br>Entrata in vigore per la Svizzera il 23 luglio 1963
 
-(Stato 23 febbraio 2011)
+(Stato 13 dicembre 2024)
 
 Le Parti contraenti,
 
@@ -75,9 +75,9 @@ Le disposizioni del numero 1 sono applicabili solamente se:
 
 ###### Art. 4
 
-<sup>1.</sup> Ciascuna Parte contraente si riserva il diritto di riscuotere i diritti e le tasse interne e segnatamente i diritti e le tasse d’importazione in vigore sul suo territorio per le palette acquistate oppure contrattate in altro modo da parte di persone domiciliate o stabilite nello stesso.
+Ciascuna Parte contraente si riserva il diritto di riscuotere i diritti e le tasse interne e segnatamente i diritti e le tasse d’importazione in vigore sul suo territorio per le palette acquistate oppure contrattate in altro modo da parte di persone domiciliate o stabilite nello stesso.
 
-<sup>2.</sup> Ciascuna Parte contraente si riserva inoltre il diritto di rifiutare, in caso d’esportazione di palette in virtù della presente Convenzione, la restituzione dei diritti e <br>tasse come anche la concessione parziale o completa delle altre agevolazioni che fossero altrimenti previsti per l’esportazione.
+Ciascuna Parte contraente si riserva inoltre il diritto di rifiutare, in caso d’esportazione di palette in virtù della presente Convenzione, la restituzione dei diritti e <br>tasse come anche la concessione parziale o completa delle altre agevolazioni che fossero altrimenti previsti per l’esportazione.
 
 ###### Art. 5
 
@@ -167,9 +167,10 @@ Nel termine di sei mesi a contare dalla data in cui è stato comunicato il testo
 Ove non fosse stata sollevata nessuna obiezione di cui ai numeri 2 e 3, l’emendamento è considerato accettato:
 
 - (a) alla scadenza del termine indicato al numero 2;
-- (b) se invece una o più parti avessero applicato la disposizione del numero 2, lettera (b), alla più vicina delle due date seguenti:
-- – sei mesi dalla data in cui tutte le Parti contraenti che hanno applicato detta disposizione hanno notificato l’accettazione al Segretario generale, semprechè le notificazioni delle altre Parti siano avvenute entro il termine di sei mesi prescritto al numero 3.
-- – la scadenza dei nove mesi di cui al numero 4.
+- (b)
+  se invece una o più parti avessero applicato la disposizione del numero 2, lettera (b), alla più vicina delle due date seguenti:
+  - – sei mesi dalla data in cui tutte le Parti contraenti che hanno applicato detta disposizione hanno notificato l’accettazione al Segretario generale, semprechè le notificazioni delle altre Parti siano avvenute entro il termine di sei mesi prescritto al numero 3,
+  - – la scadenza dei nove mesi di cui al numero 4.
 
 <sup>6.</sup> Ogni emendamento accettato entra in vigore dopo sei mesi a contare dalla data d’accettazione.
 
@@ -201,9 +202,9 @@ Seguono le firme
 
 )
 
-# Campo d'applicazione il 23 febbraio 2011[^3]
+Campo d'applicazione il 13 dicembre 2024
 
-| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 14 ottobre | 2008 A | 12 gennaio | 2009 |
 | Australia | 1° ottobre | 1969 A | 30 dicembre | 1969 |
@@ -213,7 +214,7 @@ Seguono le firme
 | Bulgaria<sup>a</sup> | 28 febbraio | 1961 F | 12 giugno | 1962 |
 | Ceca, Repubblica<sup>*</sup> | 2 giugno | 1993 S | 1° gennaio | 1993 |
 | Cina |  |  |  |  |
-| [tab]Hong Kong<sup>a</sup> | 6 giugno | 1997 | 1° luglio | 1997 |
+| [tab]Hong Kong <sup>a</sup> | 6 giugno | 1997 | 1° luglio | 1997 |
 | Croazia | 31 agosto | 1994 S | 8 ottobre | 1991 |
 | Cuba<sup>*</sup> | 26 settembre | 1963 A | 25 dicembre | 1963 |
 | Danimarca | 14 marzo | 1961 F | 12 giugno | 1962 |
@@ -225,9 +226,9 @@ Seguono le firme
 | Montenegro | 23 ottobre | 2006 S | 3 giugno | 2006 |
 | Norvegia | 27 ottobre | 1964 A | 25 gennaio | 1965 |
 | Paesi Bassi | 22 ottobre | 1962 | 20 gennaio | 1963 |
-| [tab]Aruba<sup>b</sup> | 30 dicembre | 1985 | 1° gennaio | 1986 |
-| [tab]Curaçao | 22 ottobre | 1962 | 20 gennaio | 1963 |
-| [tab]Sint Maarten | 22 ottobre | 1962 | 20 gennaio | 1963 |
+| Aruba | 22 ottobre | 1962 | 20 gennaio | 1963 |
+| Curasao | 22 ottobre | 1962 | 20 gennaio | 1963 |
+| Parte caraibica (Bonaire, <br> Sint Eustatius e Saba) | 22 ottobre | 1962 | 20 gennaio | 1963 |
 | Polonia | 4 settembre | 1969 A | 3 dicembre | 1969 |
 | Portogallo | 15 gennaio | 1968 A | 14 aprile | 1968 |
 | Regno Unito | 1° ottobre | 1962 | 30 dicembre | 1962 |
@@ -244,14 +245,11 @@ Seguono le firme
 | Svizzera<sup>*</sup> | 24 aprile | 1963 | 23 luglio | 1963 |
 | Turchia | 10 ottobre | 1974 A | 8 gennaio | 1975 |
 | Ungheria<sup>*</sup> | 26 luglio | 1963 A | 24 ottobre | 1963 |
-| * | Riserve e dichiarazioni.<br>Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet della <br>Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti presso<br>la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |
-| <sup>a</sup> | Dal 30 dic. 1962 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |
-| <sup>b</sup> | Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente sulle relazioni di diritto costituzionale interne al Regno. |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet della <br>Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti presso<br>la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna |  |  |  |  |
+| <sup>a</sup> Dal 30 dic. 1962 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
 
 Dichiarazione svizzera
 
 La convenzione s’applica parimenti al Principato del Liechtenstein fintantoché esso sarà vincolato alla Svizzera da un trattato d’unione doganale.
 
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: Art. 1 del DF del 7 mar. 1963 (RU 1963 459).
-[^3]: RU 1975 899, 1983 149, 2005 1221, 2008 4127 e 2011 1011. Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (http://www.dfae.admin.ch/trattati).
+[^1]: Art. 1 del DF del 7 mar. 1963 (RU 1963 459).

@@ -4,8 +4,8 @@ sr: "0.631.250.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/512_508_524"
 title: "Europäisches Abkommen vom 9. Dezember 1960 über die Zollbehandlung von Paletten, die im internationalen Verkehr verwendet werden"
 lang: "de"
-version: "2011-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/512_508_524/20110223/de/xml/fedlex-data-admin-ch-eli-cc-1963-512_508_524-20110223-de-xml-2.xml"
+version: "2024-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/512_508_524/20241213/de/xml/fedlex-data-admin-ch-eli-cc-1963-512_508_524-20241213-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 AS **1963** 512; BBl **1962** II 1177
 
-Übersetzung*[^1]*
+Übersetzung
 
 Europäisches Abkommen <br>über die Zollbehandlung von Paletten, <br>die im internationalen Verkehr verwendet werden
 
-Abgeschlossen in Genf am 9. Dezember 1960 <br>Von der Bundesversammlung genehmigt am 7. März 1963[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 24. April 1963 <br>In Kraft getreten für die Schweiz am 23. Juli 1963
+Abgeschlossen in Genf am 9. Dezember 1960 <br>Von der Bundesversammlung genehmigt am 7. März 1963[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 24. April 1963 <br>In Kraft getreten für die Schweiz am 23. Juli 1963
 
-(Stand am 23. Februar 2011)
+(Stand am 13. Dezember 2024)
 
 Die Vertragsparteien,
 
@@ -33,7 +33,9 @@ sind wie folgt übereingekommen:
 
 ###### Art. 1
 
-<sup>1.</sup> Im Sinne dieses Abkommens bedeutet der Begriff
+<sup>1.</sup>
+
+Im Sinne dieses Abkommens bedeutet der Begriff:
 
 - (a) «Eingangsabgaben» nicht nur die Zölle, sondern auch alle anderen aus Anlass der Einfuhr zu erhebenden Abgaben;
 - (b) «Palette» eine Vorrichtung, auf deren Boden sich eine gewisse Gütermenge zu einer Verladeeinheit zusammenfassen lässt, um als solche befördert oder mit mechanischen Geräten bewegt oder gestapelt zu werden. Diese Vorrichtung besteht entweder aus zwei durch Stützen miteinander verbundenen <br> Böden oder aus einem auf Füssen ruhenden Boden; ihre Gesamthöhe ist möglichst niedrig gehalten, ohne dass dadurch die Handhabung mit Gabelstaplern oder Palettenwagen behindert wird; sie kann auch mit einem Aufsetzrahmen versehen sein;
@@ -43,7 +45,9 @@ sind wie folgt übereingekommen:
 
 ###### Art. 2
 
-<sup>1.</sup> Jede Vertragspartei lässt die Einfuhr von Paletten ohne Entrichtung der Eingangsabgaben und ohne Anwendung von Einfuhrverboten und Einfuhrbeschränkungen zu, sofern
+<sup>1.</sup>
+
+Jede Vertragspartei lässt die Einfuhr von Paletten ohne Entrichtung der Eingangsabgaben und ohne Anwendung von Einfuhrverboten und Einfuhrbeschränkungen zu, sofern:
 
 - (a) sie vorher ausgeführt worden sind oder später wieder ausgeführt werden, oder
 - (b) die gleiche Anzahl Paletten von gleichem Typ und annähernd gleichem Wert vorher ausgeführt worden ist oder später ausgeführt wird.
@@ -54,13 +58,17 @@ sind wie folgt übereingekommen:
 
 ###### Art. 3
 
-<sup>1.</sup> Bei der Anwendung des Artikels 2 Absatz 1 auf Paletten, die auf Grund einer Vereinbarung gemeinschaftlich genutzt werden, verzichtet jede Vertragspartei bei der Ein‑ und Ausfuhr auf die Vorlage eines Zollpapiers und auf eine Sicherheitsleistung für die Eingangsabgaben, wenn die Vereinbarung vorsieht, dass die daran Beteiligten
+<sup>1.</sup>
+
+Bei der Anwendung des Artikels 2 Absatz 1 auf Paletten, die auf Grund einer Vereinbarung gemeinschaftlich genutzt werden, verzichtet jede Vertragspartei bei der Ein‑ und Ausfuhr auf die Vorlage eines Zollpapiers und auf eine Sicherheitsleistung für die Eingangsabgaben, wenn die Vereinbarung vorsieht, dass die daran Beteiligten:
 
 - (a) untereinander von Land zu Land Paletten des gleichen Typs bei internationalen Warentransporten austauschen,
 - (b) nach Palettentypen getrennt über die Anzahl der auf diese Weise von Land zu Land ausgetauschten Paletten Buch führen und
 - (c) sich verpflichten, innerhalb einer bestimmten Frist einander Paletten der einzelnen Typen in der Zahl zu liefern, die erforderlich ist, um die Salden der so geführten Konten in regelmässigen Zeitabständen zweiseitig oder mehrseitig auszugleichen.
 
-<sup>2.</sup> Absatz 1 gilt nur, wenn
+<sup>2.</sup>
+
+Absatz 1 gilt nur, wenn:
 
 - (a) die Paletten mit einem Kennzeichen versehen sind, das dem in der Vereinbarung über die gemeinschaftliche Nutzung vorgesehenen entspricht und
 - (b) die Vereinbarung über die gemeinschaftliche Nutzung den Zollverwaltungen der beteiligten Vertragsparteien zugeleitet worden ist und diese sie anerkannt haben, weil sie die Palettentypen für genügend bestimmt und die ordnungsmässige Ausführung der Vereinbarung für hinreichend gesichert halten.
@@ -79,7 +87,9 @@ Dieses Abkommen schliesst nicht aus, dass für die Ein‑ und Ausfuhr von Palett
 
 ###### Art. 6
 
-<sup>1.</sup> Die Mitgliedsländer der Wirtschaftskommission für Europa sowie die Länder, die nach Absatz 8 des der Kommission erteilten Auftrages in beratender Eigenschaft zu der Kommission zugelassen sind, können Vertragsparteien dieses Abkommens werden
+<sup>1.</sup>
+
+Die Mitgliedsländer der Wirtschaftskommission für Europa sowie die Länder, die nach Absatz 8 des der Kommission erteilten Auftrages in beratender Eigenschaft zu der Kommission zugelassen sind, können Vertragsparteien dieses Abkommens werden:
 
 - (a) durch Unterzeichnung,
 - (b) durch Ratifikation, nachdem sie das Abkommen unter dem Vorbehalt der Ratifikation unterzeichnet haben, oder
@@ -141,7 +151,9 @@ Dieses Abkommen tritt ausser Kraft, wenn zu irgendeiner Zeit nach seinem Inkraft
 
 <sup>1.</sup> Jede Vertragspartei kann Änderungen dieses Abkommens vorschlagen. Der Wortlaut jedes Änderungsvorschlages ist dem Generalsekretär der Vereinten Nationen mitzuteilen; dieser übermittelt ihn allen Vertragsparteien und bringt ihn den anderen in Artikel 6 Absatz 1 bezeichneten Ländern zur Kenntnis.
 
-<sup>2.</sup> Binnen sechs Monaten nach dem Tage der Übermittlung des Änderungsvorschlages durch den Generalsekretär kann jede Vertragspartei diesem bekanntgeben,
+<sup>2.</sup>
+
+Binnen sechs Monaten nach dem Tage der Übermittlung des Änderungsvorschlages durch den Generalsekretär kann jede Vertragspartei diesem bekanntgeben:
 
 - (a) dass sie gegen die vorgeschlagene Änderung Einspruch erhebt, oder
 - (b) dass sie den Vorschlag zwar anzunehmen beabsichtigt, aber die für die Annahme erforderlichen Voraussetzungen in ihrem Land noch nicht erfüllt sind.
@@ -166,7 +178,7 @@ Ist gegen die vorgeschlagene Änderung kein Einspruch nach den Absätzen 2 und 3
 
 ###### Art. 15
 
-<sup>1.</sup> Ausser den in den Artikeln 13 und 14 vorgesehenen Mitteilungen notifiziert der Generalsekretär der Vereinten Nationen den in Artikel 6 Absatz 1 bezeichneten Ländern sowie den Ländern, die nach Artikel 6 Absatz 2 Vertragsparteien geworden sind,
+Ausser den in den Artikeln 13 und 14 vorgesehenen Mitteilungen notifiziert der Generalsekretär der Vereinten Nationen den in Artikel 6 Absatz 1 bezeichneten Ländern sowie den Ländern, die nach Artikel 6 Absatz 2 Vertragsparteien geworden sind,
 
 - (a) die Unterzeichnungen, Ratifikationen und Beitritte nach Artikel 6;
 - (b) die Zeitpunkte, zu denen dieses Abkommen nach Artikel 7 in Kraft tritt;
@@ -186,7 +198,7 @@ Geschehen zu Genf, am neunten Dezember neunzehnhundertsechzig, in einer einzigen
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 23. Februar 2011
+Geltungsbereich am 13. Dezember 2024
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) <br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -196,7 +208,7 @@ Geltungsbereich am 23. Februar 2011
 | Bosnien und Herzegowina | 12. Januar | 1994 N | 6. März | 1992 |
 | Bulgarien | 28. Februar | 1961 U | 12. Juni | 1962 |
 | China |  |  |  |  |
-| [tab]Hongkong<sup>a</sup> | 6. Juni | 1997 | 1. Juli | 1997 |
+| [tab]Hongkong <sup>a</sup> | 6. Juni | 1997 | 1. Juli | 1997 |
 | Dänemark | 14. März | 1961 U | 12. Juni | 1962 |
 | Deutschland | 29. September | 1964 | 28. Dezember | 1964 |
 | Finnland | 19. August | 1966 B | 17. November | 1966 |
@@ -207,9 +219,10 @@ Geltungsbereich am 23. Februar 2011
 | Luxemburg | 31. Juli | 1962 | 29. Oktober | 1962 |
 | Montenegro | 23. Oktober | 2006 N | 3. Juni | 2006 |
 | Niederlande | 22. Oktober | 1962 | 20. Januar | 1963 |
-| [tab]Aruba<sup>b</sup> | 30. Dezember | 1985 | 1. Januar | 1986 |
-| [tab]Curaçao | 22. Oktober | 1962 | 20. Januar | 1963 |
-| [tab]Sint Maarten | 22. Oktober | 1962 | 20. Januar | 1963 |
+| Aruba | 22. Oktober | 1962 | 20. Januar | 1963 |
+| Curaçao | 22. Oktober | 1962 | 20. Januar | 1963 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 22. Oktober | 1962 | 20. Januar | 1963 |
+| Sint Maarten | 22. Oktober | 1962 | 20. Januar | 1963 |
 | Norwegen | 27. Oktober | 1964 B | 25. Januar | 1965 |
 | Österreich | 7. Oktober | 1963 B | 5. Januar | 1964 |
 | Polen | 4. September | 1969 B | 3. Dezember | 1969 |
@@ -226,18 +239,15 @@ Geltungsbereich am 23. Februar 2011
 | Ungarn* | 26. Juli | 1963 B | 24. Oktober | 1963 |
 | Vereinigtes Königreich | 1. Oktober | 1962 | 30. Dezember | 1962 |
 | [tab]Falklandinseln | 1. Oktober | 1962 B | 30. Dezember | 1962 |
-| [tab]Grenada | 1. Oktober | 1962 B | 30. Dezember | 1962 |
 | [tab]Insel Man | 1. Oktober | 1962 B | 30. Dezember | 1962 |
 | [tab]Kanalinseln | 1. Oktober | 1962 B | 30. Dezember | 1962 |
 | [tab]Montserrat | 1. Oktober | 1962 B | 30. Dezember | 1962 |
-| * | Vorbehalte und Erklärungen. |  |  |  |
-|  | Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
-| <sup>a</sup> | Vom 30. Dez. 1962 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit <br>dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |
-| <sup>b</sup> | Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der Niederlande. |  |  |  |
+| * Vorbehalte und Erklärungen. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>a</sup> Vom 30. Dez. 1962 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit <br>dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 
 Schweizerische Erklärung
 
 Das Abkommen erstreckt sich auch auf das Fürstentum Liechtenstein, solange dieses durch einen Zollanschlussvertrag mit der Schweiz verbunden ist.
 
-[^1]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
-[^2]: Art. 1 des BB vom 7. März 1963 (AS 1963 443)
+[^1]: Art. 1 des BB vom 7. März 1963 (AS 1963 443)
