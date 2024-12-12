@@ -4,8 +4,8 @@ sr: "0.740.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/257"
 title: "Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport de marchandises et de voyageurs par rail et par route (avec annexes et acte final)"
 lang: "fr"
-version: "2023-12-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20231214/fr/xml/fedlex-data-admin-ch-eli-cc-2002-257-20231214-fr-xml-2.xml"
+version: "2024-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20241213/fr/xml/fedlex-data-admin-ch-eli-cc-2002-257-20241213-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification suisse déposé le 16 octobre 2000
 
 Entré en vigueur le 1<sup>er</sup> juin 2002
 
-(État le 14 décembre 2023)
+(État le 13 décembre 2024)
 
 La Confédération suisse,
 
@@ -753,7 +753,7 @@ Aux fins du présent Accord, les dispositions du chap. V du règlement (CE) n<su
 
 – Règlement d’exécution (UE) 2016/68 de la Commission du 21 janvier 2016 relatif aux procédures et spécifications communes nécessaires pour l’interconnexion des registres électroniques des cartes de conducteur (JO L 15 du 22.1.2016, p. 51), modifié par le règlement d’exécution (UE) 2017/1503 de la Commission du 25 août 2017 (JO L 221 du 26.8.2017, p. 10).
 
-– Règlement d’exécution (UE) 2016/799 de la Commission du 18 mars 2016 mettant en œuvre le règlement (UE) n<sup>o</sup> 165/2014 du Parlement européen et du Conseil en ce qui concerne les exigences applicables à la construction, aux essais, à l’installation, à l’utilisation et à la réparation des tachygraphes et de leurs composants (JO L 139 du 26.5.2016, p. 1), modifié par le règlement d’exécution (UE) 2018/502 de la Commission du 28 février 2018 (JO L 85 du 28.3.2018, p. 1).
+– Règlement d’exécution (UE) 2016/799 de la Commission du 18 mars 2016 mettant en œuvre le règlement (UE) n<sup>o</sup> 165/2014 du Parlement européen et du Conseil en ce qui concerne les exigences applicables à la construction, aux essais, à l’installation, à l’utilisation et à la réparation des tachygraphes et de leurs composants (JO L 139 du 26.5.2016, p. 1), modifié en dernier lieu par le règlement d’exécution (UE) 2020/158 de la Commission du 5 février 2020 (JO L 34 du 6.2.2020, p. 20).
 
 – Règlement d’exécution (UE) 2017/548 de la Commission du 23 mars 2017 établissant un formulaire standard pour la déclaration écrite concernant le retrait ou la casse d’un scellement de tachygraphe (JO L 79 du 24.3.2017, p. 1).
 
@@ -781,13 +781,19 @@ Véhicules à moteur
 
 – Règlement (CE) n<sup>o</sup> 595/2009 du Parlement européen et du Conseil du 18 juin 2009 relatif à la réception des véhicules à moteur et des moteurs au regard des émissions des véhicules utilitaires lourds (Euro VI) et à l’accès aux informations sur la réparation et l’entretien des véhicules, et modifiant le règlement (CE) n<sup>o</sup> 715/2007 et la directive 2007/46/CE, et abrogeant les directives 80/1269/CEE, 2005/55/CE et 2005/78/CE (JO L 188 du 18.7.2009, p. 1), modifié en dernier lieu par le règlement (UE) n<sup>o</sup> 133/2014 de la Commission du 31 janvier 2014 (JO L 47 du 18.2.2014, p. 1).
 
-– Règlement (CE) n<sup>o</sup> 661/2009 du Parlement européen et du Conseil du 13 juillet 2009 concernant les prescriptions pour l’homologation relatives à la sécurité générale des véhicules à moteur, de leurs remorques et des systèmes, composants et entités techniques distinctes qui leur sont destinés (JO L 200 du 31.7.2009, p. 1), modifié en dernier lieu par le règlement (UE) 2016/1004 de la Commission du 22 juin 2016 (JO L 165 du 23.6.2016, p. 1).
-
 – Règlement (UE) n<sup>o</sup> 582/2011 de la Commission du 25 mai 2011 portant modalités d’application et modification du règlement (CE) n<sup>o</sup> 595/2009 du Parlement européen et du Conseil au regard des émissions des véhicules utilitaires lourds (Euro VI) et modifiant les annexes I et III de la directive 2007/46/CE du Parlement européen et du Conseil (JO L 167 du 25.6.2011, p. 1), modifié en dernier lieu par le règlement (UE) n<sup>o</sup> 627/2014 de la Commission du 12 juin 2014 (JO L 174 du 13.6.2014, p. 28).
 
 – Directive 2014/45/UE du Parlement européen et du Conseil du 3 avril 2014 relative au contrôle technique périodique des véhicules à moteur et de leurs remorques, et abrogeant la directive 2009/40/CE (JO L 127 du 29.4.2014, p. 51).
 
-– Règlement (UE) n<sup>o</sup> 540/2014 du Parlement européen et du Conseil du 16 avril 2014 concernant le niveau sonore des véhicules à moteur et des systèmes de silencieux de remplacement, et modifiant la directive 2007/46/CE et abrogeant la directive 70/157/CEE (JO L 158 du 27.5.2014, p. 131), modifié par le règlement délégué (UE) 2017/1576 de la Commission du 26 juin 2017 (JO L 239 du 19.9.2017, p. 3).
+– Règlement (UE) n<sup>o</sup> 540/2014 du Parlement européen et du Conseil du 16 avril 2014 concernant le niveau sonore des véhicules à moteur et des systèmes de silencieux de remplacement, et modifiant la directive 2007/46/CE et abrogeant la directive 70/157/CEE (JO L 158 du 27.5.2014, p. 131), modifié en dernier lieu par le règlement (UE) n<sup>o</sup> 2019/839 de la Commission du 7 mars 2019 (JO L 138 du 24.5.2019, p. 70).
+
+– Règlement (UE) n<sup>o</sup> 2019/2144 du Parlement européen et du conseil du 27 novembre 2019 relatif aux prescriptions applicables à la réception par type des véhicules à moteur et de leurs remorques, ainsi que des systèmes, composants et entités techniques distinctes destinés à ces véhicules, en ce qui concerne leur sécurité générale et la protection des occupants des véhicules et des usagers vulnérables de la route, modifiant le règlement (UE) 2018/858 du Parlement européen et du Conseil et abrogeant les règlements (CE) n<sup>o</sup> 78/2009, (CE) n<sup>o</sup> 79/2009 et (CE) n<sup>o</sup> 661/2009 du Parlement européen et du Conseil et les règlements (CE) n<sup>o</sup> 631/2009, (UE) n<sup>o</sup> 406/2010, (UE) n<sup>o</sup> 672/2010, (UE) n<sup>o</sup> 1003/2010, (UE) n<sup>o</sup> 1005/2010, (UE) n<sup>o</sup> 1008/2010, (UE) n<sup>o</sup> 1009/2010, (UE) n<sup>o</sup> 19/2011, (UE) n<sup>o</sup> 109/2011, (UE) n<sup>o</sup> 458/2011, (UE) n<sup>o</sup> 65/2012, (UE) n<sup>o</sup> 130/2012, (UE) n<sup>o</sup> 347/2012, (UE) n<sup>o</sup> 351/2012, (UE) n<sup>o</sup> 1230/2012 et (UE) 2015/166 de la Commission (JO L 325 du 16.12.2019, p. 1).
+
+– Règlement délégué (UE) n<sup>o</sup> 2021/1958 de la Commission du 23 juin 2021 complétant le règlement (UE) 2019/2144 du Parlement européen et du Conseil en établissant des règles détaillées relatives aux procédures d’essai et aux prescriptions techniques spécifiques pour la réception par type des véhicules à moteur en ce qui concerne leurs systèmes d’adaptation intelligente de la vitesse et pour la réception par type de ces systèmes en tant qu’entités techniques distinctes et modifiant l’annexe II dudit règlement (JO L 409 du 17.11.2021, p. 1).
+
+– Règlement délégué (UE) n<sup>o</sup> 2022/545 de la Commission du 26 janvier 2022 complétant le règlement (UE) 2019/2144 du Parlement européen et du Conseil en établissant des règles détaillées relatives aux procédures d’essai et aux prescriptions techniques spécifiques pour la réception par type des véhicules à moteur en ce qui concerne leur enregistreur de données d’événements et pour la réception par type de ces systèmes en tant qu’entités techniques distinctes et modifiant l’annexe II dudit règlement (JO L 107 du 06.4.2022, p. 18).
+
+– Règlement délégué (UE) n<sup>o</sup> 2023/2590 de la commission du 13 juillet 2023 complétant le règlement (UE) 2019/2144 du Parlement européen et du Conseil en établissant des règles détaillées relatives aux procédures d’essai et aux prescriptions techniques spécifiques pour la réception par type des véhicules à moteur en ce qui concerne leurs systèmes avancés d’avertissement de distraction du conducteur et modifiant ledit règlement (JO L, 2023/2590, 22.11.2023).
 
 Transport de marchandises dangereuses
 
@@ -945,8 +951,6 @@ Date d’expiration: 1<sup>er</sup> janvier 2029.
 
 – Décision 2007/756/CE de la Commission du 9 novembre 2007 adoptant une spécification commune du registre national des véhicules prévu aux art. 14, par. 4 et 5, des directives 96/48/CE et 2001/16/CE (JO L 305 du 23.11.2007, p. 30), modifiée par la décision 2011/107/UE de la Commission du 10 février 2011 (JO L 43 du 17.2.2011, p. 33).
 
-– Règlement (CE) n<sup>o</sup> 1371/2007 du Parlement européen et du Conseil du 23 octobre 2007 sur les droits et obligations des voyageurs ferroviaires (JO L 315 du 3.12.2007, p. 14).
-
 – Directive 2008/57/CE du Parlement européen et du Conseil du 17 juin 2008 relative à l’interopérabilité du système ferroviaire au sein de la Communauté (refonte) (JO L 191 du 18.7.2008, p. 1), modifiée en dernier lieu par la directive 2014/38/UE de la Commission du 10 mars 2014 (JO L 70 du 11.3.2014, p. 20).
 
 – Décision 2009/965/CE de la Commission du 30 novembre 2009 relative au document de référence visé à l’art. 27, par. 4, de la directive 2008/57/CE du Parlement européen et du Conseil relative à l’interopérabilité du système ferroviaire au sein de la Communauté (JO L 341 du 22.12.2009, p. 1), modifiée par la décision d’exécution (UE) 2015/2299 de la Commission du 17 novembre 2015 (JO L 324 du 10.12.2015, p. 15).
@@ -965,101 +969,145 @@ Date d’expiration: 1<sup>er</sup> janvier 2029.
 
 – Règlement (UE) n<sup>o</sup> 454/2011 de la Commission du 5 mai 2011 relatif à la spécification technique d’interopérabilité concernant le sous-système «Applications télématiques au service des voyageurs» du système ferroviaire transeuropéen (JO L 123 du 12.5.2011, p. 11), modifié en dernier lieu par le règlement d’exécution (UE) 2019/775 de la Commission du 16 mai 2019 (JO L 139 I du 27.05.2019, p. 103).
 
-– Décision d’exécution 2011/665/UE de la Commission du 4 octobre 2011 relative au registre européen des types de véhicules ferroviaires autorisés (JO L 264 du 8.10.2011, p. 32), modifiée par le règlement d’exécution (UE) 2019/776 de la Commission du 16 mai 2019 (JO L 139 I du 27.5.2019, p. 108).
+– Décision d’exécution 2011/665/UE de la Commission du 4 octobre 2011 relative au registre européen des types de véhicules ferroviaires autorisés (JO L 264 du 8.10.2011, p. 32), modifiée en dernier lieu par le règlement d’exécution (UE) 2023/1696 de la Commission du 10 août 2023 (JO L 222 I du 8.9.2023, p. 561).
 
 – Décision 2011/765/UE de la Commission du 22 novembre 2011 concernant les critères de reconnaissance des centres de formation dispensant des formations de conducteur de train, les critères de reconnaissance des examinateurs chargés d’évaluer les conducteurs de train et les critères relatifs à l’organisation des examens conformément à la directive 2007/59/CE du Parlement européen et du Conseil (JO L 314 du 29.11.2011, p. 36).
 
 – Règlement (UE) n<sup>o</sup> 1078/2012 de la Commission du 16 novembre 2012 concernant une méthode de sécurité commune aux fins du contrôle que doivent exercer les entreprises ferroviaires et les gestionnaires d’infrastructure après l’obtention d’un certificat de sécurité ou d’un agrément de sécurité, ainsi que les entités chargées de l’entretien (JO L 320 du 17.11.2012, p. 8).
 
-– Règlement (UE) n<sup>o</sup> 321/2013 de la Commission du 13 mars 2013 relatif à la spécification technique d’interopérabilité concernant le sous-système «matériel roulant – wagons pour le fret» du système ferroviaire dans l’Union européenne et abrogeant la décision 2006/861/CE (JO L 104 du 12.4.2013, p. 1), modifié en dernier lieu par le règlement d’exécution (UE) 2019/776 de la Commission du 16 mai 2019 (JO L 139 I du 27.5.2019, p. 108).
+– Règlement (UE) n<sup>o</sup> 321/2013 de la Commission du 13 mars 2013 relatif à la spécification technique d’interopérabilité concernant le sous-système «matériel roulant – wagons pour le fret» du système ferroviaire dans l’Union européenne et abrogeant la décision 2006/861/CE (JO L 104 du 12.4.2013, p. 1), modifié en dernier lieu par le règlement d’exécution (UE) 2023/1694 de la Commission du 10 août 2023 (JO L 222 du 8.9.2023, p. 88).
 
 – Règlement d’exécution (UE) n<sup>o</sup> 402/2013 de la Commission du 30 avril 2013 concernant la méthode de sécurité commune relative à l’évaluation et à l’appréciation des risques et abrogeant le règlement (CE) n<sup>o</sup> 352/2009 (JO L 121 du 3.5.2013, p. 8), modifié par le règlement d’exécution (UE) 2015/1136 de la Commission du 13 juillet 2015 (JO L 185 du 14.7.2015, p. 6).
 
-– Règlement (UE) n<sup>o</sup> 1299/2014 de la Commission du 18 novembre 2014 concernant les spécifications techniques d’interopérabilité relatives au sous-système «Infrastructure» du système ferroviaire dans l’Union européenne (JO L 356 du 12.12.2014, p. 1), modifié par le règlement d’exécution (UE) 2019/776 de la Commission du 16 mai 2019 (JO L 139 I du 27.5.2019, p. 108).
+– Règlement (UE) n<sup>o</sup> 1299/2014 de la Commission du 18 novembre 2014 concernant les spécifications techniques d’interopérabilité relatives au sous-système «Infrastructure» du système ferroviaire dans l’Union européenne (JO L 356 du 12.12.2014, p. 1), modifié en dernier lieu par le règlement d’exécution (UE) 2023/1694 de la Commission du 10 août 2023 (JO L 222 du 8.9.2023, p. 88).
 
-– Règlement (UE) n<sup>o</sup> 1300/2014 de la Commission du 18 novembre 2014 sur les spécifications techniques d’interopérabilité relatives à l’accessibilité du système ferroviaire de l’Union pour les personnes handicapées et les personnes à mobilité réduite (JO L 356 du 12.12.2014, p. 110); modifié par le règlement d’exécution (UE) 2019/772 de la Commission du 16 mai 2019 (JO L 139 I du 27.5.2019, p. 1).
+Les cas spécifiques suivants visés à l’article 6 de la décision n<sup>o</sup> 2/2019 du Comité mixte s’appliquent en Suisse:
 
-La règle nationale suivante visée à l’art. 6 de la décision n<sup>o</sup> 2/2019 du Comité mixte s’applique en Suisse:
-
-- – CH-TSI PRM-001 (version 2.0 de juin 2021): Accès autonome aux trains.
-
-– Règlement (UE) n<sup>o</sup> 1301/2014 de la Commission du 18 novembre 2014 concernant les spécifications techniques d’interopérabilité relatives au sous-système «énergie» du système ferroviaire de l’Union (JO L 356 du 12.12.2014, p. 179); modifié en dernier lieu par le règlement d’exécution (UE) 2019/776 de la Commission du 16 mai 2019 (JO L 139 I du 27.5.2019, p. 108).
-
-Les cas spécifiques suivants visés à l’art. 6 de la décision n<sup>o</sup> 2/2019 du Comité mixte s’appliquent en Suisse:
-
-- – Cas spécifique permanent CH-STI ENE-001: gabarit de chargement du pantographe, article référencé des STI 4.2.10 (2)
+- – Cas spécifique permanent CH-STI INF-001: Profil d’espace libre: général
 -
-  Pour les sous-systèmes «énergie» nouveaux, mis à jour ou renouvelés sur le réseau interopérable suisse, le gabarit de chargement du pantographe est spécifié conformément aux dispositions d’exécution de l’ordonnance sur les chemins de fer du 15 décembre 1983 (DE-OCF; RS *742.141.11*) version du 01.11.2020, ad art. 18, voie normale, DE 18, figures, figure 12, et ad art. 18/47, DE 18.2/47.2, Contour de référence, ch. 14, comme suit:
+  La compatibilité des gabarits OCF avec les gabarits internationaux selon EN 15273‑1:2013+A1:2016 est la suivante:
+  - – Gabarit G1: admission sans restrictions.
+  - – Gabarit GA: admission avec restrictions dans le gabarit OCF O1. Les formules associées au gabarit G1 sont à appliquer pour le calcul du gabarit cinématique du matériel roulant (partie supérieure), pour toutes les hauteurs h. En Suisse, l’utilisation des particularités prévues par l’EN 15273‑2, Annexe B, B.3.3.1, B.3.4.1, B.3.5.1 et B.3.6.1 n’est pas autorisée pour les hauteurs h > 3,250 m. Le gabarit OCF O1 est compatible avec les chargements standards pour le gabarit GA, précisés par la fiche UIC 506, Annexe B, article B.1.1.
+  - – Gabarit GB: admission avec restrictions dans le gabarit OCF O2. Les formules associées au gabarit G1 sont à appliquer pour le calcul du gabarit cinématique du matériel roulant (partie supérieure), pour toutes les hauteurs h. En Suisse, l’utilisation des particularités prévues par l’EN 15273‑2, Annexe B, B.3.3.1, B.3.4.1, B.3.5.1 et B.3.6.1 n’est pas autorisée pour les hauteurs h > 3,250 m. Le gabarit OCF O2 est compatible avec les chargements standards pour le gabarit GB, précisés par la Fiche UIC 506, Annexe B, article B.1.1.
+  - – Gabarit GC: admission sans restrictions dans le gabarit OCF O4.
+  - Le gabarit de l’infrastructure (partie supérieure) pour tous les types de gabarit (par ex. OCF O1, OCF O2, OCF O4) est calculé en conformité à l’EN 15273‑1:2013, Annexe C, C.2.1, Tableau C1 (respectivement Annexe C, C.2.3, Tableau C4), sous réserve des profils cinématiques de référence et des règles de calcul associées. En Suisse, l’utilisation des formules données dans l’EN 15273‑3:2013, Annexe C, Tableaux C.2 et C.3 (pour les hauteurs h > 3,250 m) n’est pas autorisée.
+- – Cas spécifique permanent CH-STI INF-002: Portes d’accès en position ouverte et emmarchements mobiles en position sortie.
+- En Suisse, les prescriptions selon les DE-OCF, DE47, art. 47.2, ch. 7 doivent être respectées en plus des règles de la norme EN 15273‑2, annexe A, A.3.14 «Règles particulières pour les portes d’accès en position ouverte et les emmarchements mobiles en position sortie».
+- Selon ces directives, un dépassement du gabarit des véhicules de la valeur wi, qui ne doit pas dépasser 0,035 m, n’est pas autorisé en dessous de 0,6 m au-dessus du niveau du sol du PDR (plan de roulement).
+- Les portes d’accès qui respectent les prescriptions de la Fiche UIC 560, ch. 1.1.4 à 1.1.4.3, sont toutefois autorisées.
+- – Cas spécifique permanent CH-STI INF-007: Procédure d’acceptation relative aux petits rayons (R < 250 m)
+- Afin de permettre la circulation d’une ligne avec un grand nombre de rayons < 250 m, une procédure d’acceptation des caractéristiques de marche des véhicules ferroviaires pour cette gamme de rayons est nécessaire (voir également R RTE 29001). Les spécifications pour les essais et l’évaluation sont définies dans le règlement SBB R I‑50127, basé sur la norme EN 14363:2016+A2:2022 (2<sup>e</sup> impression).
+- Les véhicules qui ne satisfont pas à ces spécifications ne sont pas autorisés à circuler sur les lignes définies avec un grand nombre de très petits rayons (voir SBB R I‑50127, ch. 1.2).
+- – Cas spécifique permanent CH-STI INF-008: Présence de courbes serrées et des appareils de voie
+- Le tracé des voies dans certaines gares en Suisse est techniquement difficile à utiliser en raison de la présence de courbes serrées (rayons inférieurs à 160 m) et de courtes sections intermédiaires de voies avec une distance réduite entre les centres de voies. Par conséquent, une procédure d’acceptation de l’évaluation du comportement des véhicules dans les appareils de voie et les croisements est nécessaire.
+- La norme EN 14363:2016+A2:2022 (2ème impression) ne spécifie aucune exigence pour l’évaluation du comportement des véhicules dans les appareils de voie et las croisements.
+- Les spécifications pour l’essai et l’évaluation du comportement des véhicules dans les appareils de voie et les croisements applicables en Suisse sont définies dans les règlements R RTE 29001 et SBB R I‑50007.
+- Les véhicules qui ne satisfont pas aux spécifications du règlement SBB R I‑50007 ne sont pas autorisés à circuler en service régulier sur le réseau ferroviaire suisse.
+- – Cas spécifique permanent CH-STI INF-010: Force de ripage
+- La force maximale admissible de ripage (somme des forces de guidage) par essieu est limitée, côté infrastructure, par la résistance au ripage admissible des voies.
+- Vu la conception de la superstructure des voies en Suisse, il y a lieu d’appliquer un coefficient α = k1 = 0,85 comme valeur réglementaire pour calculer la force maximale admissible de ripage.
+- Un coefficient α = k1 = 1,0 peut être appliqué dans des cas exceptionnels et requiert des vérifications spéciales.
+- Les essais dynamiques en vue de l’homologation doivent être effectués sur la base du coefficient α = k1 = 0,85.
+- – Cas spécifique permanent CH-STI INF-013: Insuffisance de dévers
+- La vitesse de circulation admissible sur le réseau ferroviaire suisse est définie sur la base d’une insuffisance de dévers de 130 mm (trains de marchandises) et de 150 mm (trains voyageurs); ces insuffisances de dévers sont acceptées sans examen supplémentaire. Pour garantir la sécurité de l’exploitation, il est donc impératif que les véhicules soient testés pour de telles insuffisances de dévers.
+- Les véhicules qui n’ont pas été testés pour de telles insuffisances de dévers ne peuvent pas circuler sur le réseau ferroviaire suisse.
+- – Cas spécifique permanent CH-STI INF-014: Spécifications relatives au rayon minimal < 150 m
+-
+  En Suisse, le rayon minimal pour la libre circulation des véhicules s’applique:
+  - – aux voies de circulation: 150 m
+  - – aux voies de manœuvre: 135 m
+  - – aux voies de raccordement: 80 m (libre utilisation des locomotives de manœuvre et des wagons marchandises) et 35 m (plus petit rayon de courbe horizontale autorisé pour certains wagons dans les cas extrêmes).
+- Ces rayons sont également spécifiés dans les règlements R RTE 29001 et SBB R I‑50007. Ils sont basés sur les exigences de la Fiche UIC 645.
+- Les véhicules qui ne satisfont pas à ces spécifications doivent s’attendre à des restrictions dans l’utilisation des voies de manœuvre et de raccordement (par exemple, très important pour les systèmes d’attelage automatique).
+- – Cas spécifique permanent CH-STI INF-017: Quais – Aménagement (la hauteur et la distance par rapport à l’axe de la voie) et tracé (rayon et dever)
+- Les spécifications relatives à la planification des quais (la hauteur, la distance par rapport à l’axe de la voie) et au tracé de la voie le long du quai (rayon minimum, dévers maximum) sont définies dans l’homologation ZR44TZ2009-02-0004, délivrée par l’OFT le 3 août 2021.
+-
+  En outre, une hauteur de quai de 350 mm au-dessus du rail est autorisée si une hauteur de quai de 550 mm (la hauteur de quai standard en Suisse):
+  - – ne peut pas être réalisée sur le tracé géométrique de la voie, ou
+  - – ne peut pas être réalisée à un coût raisonnable (dans ce cas, des hauteurs de quai partielles sont autorisées).
+- Les quais construits conformément à l’homologation mentionnée ci-dessus respectent les spécifications de la partie inférieure du gabarit de la structure conformément au ch. 4.2.3.1, paragraphe (2) de la STI Infrastructure.
+- Il n’y a donc aucune restriction au passage des véhicules interopérables.
+
+Les règles nationales suivantes visée à l’art. 6 de la décision n<sup>o</sup> 2/2019 du Comité mixte s’applique en Suisse:
+
+- – CH-TSI INF-004 (version 2.0 de juin 2024): Dévers maximal dans les courbes à petit rayon;
+- – CH-TSI INF-005 (version 2.0 de juin 2024): Géométrie en service des appareils de voie et des croisements;
+- – CH-TSI INF-006 (version 2.0 de juin 2024): Résistance longitudinale de la voie; compatibilité avec les systèmes de freinage;
+- – CH-TSI INF-009 (version 2.0 de juin 2024): Résistance transversale de la voie; homologation de trains pendulaires liée au tronçons insuffisance de dévers sur la voie et sur la voie directe de branchements et de croisements.
+
+– Règlement (UE) n<sup>o</sup> 1300/2014 de la Commission du 18 novembre 2014 sur les spécifications techniques d’interopérabilité relatives à l’accessibilité du système ferroviaire de l’Union pour les personnes handicapées et les personnes à mobilité réduite (JO L 356 du 12.12.2014, p. 110), modifié en dernier lieu par le règlement d’exécution (UE) 2023/1694 de la Commission du 10 août 2023 (JO L 222 du 8.9.2023, p. 88).
+
+Les règles nationales suivantes visée à l’art. 6 de la décision n<sup>o</sup> 2/2019 du Comité mixte s’appliquent en Suisse:
+
+- – CH-TSI PRM-001 (version 2.0 de juin 2021): Accès autonome aux trains;
+- – CH-TSI PRM-002 (juin 2015): Sous-système infrastructure: spécifications fonctionnelles et techniques;
+- – CH-TSI PRM-003 (juin 2017): Sous-système infrastructure: position des marches pour monter et descendre du train.
+
+– Règlement (UE) n<sup>o</sup> 1301/2014 de la Commission du 18 novembre 2014 concernant les spécifications techniques d’interopérabilité relatives au sous‑système «énergie» du système ferroviaire de l’Union (JO L 356 du 12.12.2014, p. 179), modifié en dernier lieu par le règlement d’exécution (UE) 2023/1694 de la Commission du 10 août 2023 (JO L 222 du 8.9.2023, p. 88).
+
+Les cas spécifiques suivants visés à l’article 6 de la décision n<sup>o</sup> 2/2019 du Comité mixte s’appliquent en Suisse:
+
+- – Cas spécifique permanent CH-STI ENE-001: gabarit de chargement du panto-graphe (article référencé des STI 4.2.10 (1))
+-
+  Pour les sous-systèmes «énergie» nouveaux, mis à jour ou renouvelés sur le réseau interopérable suisse, le gabarit de chargement du pantographe est spécifié conformément aux dispositions d’exécution de l’ordonnance sur les chemins de fer du 15 décembre 1983 (DE-OCF; RS *742.141.11*) version du 01.07.2024, ad art. 18, voie normale, DE 18, figures, figure 12, et ad art. 18/47, DE 18.2/47.2, Contour de référence, ch. 14, comme suit:
   - – OCF S1: géométrie de l’archet type 1450 mm avec cornes en matériau isolant
   - – OCF S2: géométrie de l’archet type 1450 mm ou type 1600 mm avec cornes en matériau isolant
   - – OCF S3: géométrie de l’archet type 1600 mm
   - – OCF S4: géométrie de l’archet type 1950 mm
 - Remarque: pour circuler sur les tronçons existants, les unités électriques (matériel roulant) doivent être équipées d’un pantographe dont l’archet a une largeur de 1450 mm (avec cornes en matériau isolant) conformément à la figure B.1 de la norme EN 50367:2020.
-- – Cas spécifique permanent CH-STI ENE-002: Attestation de la tension utile moyenne, article référencé des STI 6.2.4.1
--
-  À défaut d’une évaluation de la tension moyenne utile conformément au projet de norme EN 50388:xxxx, clause 15.4, la performance du système d’alimentation électrique peut également être évaluée au moyen:
-  - –
-    d’une comparaison avec une référence lorsque la solution d’alimentation électrique est utilisée pour un horaire des trains similaire ou plus exigeant. Les éléments suivants de la référence doivent être similaires ou plus importants:
-    - – distance jusqu’à la barre omnibus à tension contrôlée (poste convertisseur de fréquences),
-    - – impédance du système LAC.
-  - – d’une estimation approximative de U<sub>moyenne utile</sub> pour les cas simples, donnant lieu à une augmentation des capacités supplémentaires pour la croissance future du trafic.
 
-– Règlement (UE) n<sup>o</sup> 1302/2014 de la Commission du 18 novembre 2014 concernant une spécification technique d’interopérabilité relative au sous-système «matériel roulant» – «Locomotives et matériel roulant destiné au transport de passagers» du système ferroviaire dans l’Union européenne (JO L 356 du 12.12.2014, p. 228); modifié en dernier lieu par le règlement d’exécution (UE) 2019/776 de la Commission du 16 mai 2019 (JO L 139 I du 27.5.2019, p. 108).
+– Règlement (UE) n<sup>o</sup> 1302/2014 de la Commission du 18 novembre 2014 concernant une spécification technique d’interopérabilité relative au sous-système «matériel roulant» – «Locomotives et matériel roulant destiné au transport de passagers» du système ferroviaire dans l’Union européenne (JO L 356 du 12.12.2014, p. 228), modifié en dernier lieu par le règlement d’exécution (UE) 2023/1694 de la Commission du 10 août 2023 (JO L 222 du 8.9.2023, p. 88).
 
-Les cas spécifiques suivants visés à l’art. 6 de la décision n<sup>o</sup> 2/2019 du Comité mixte s’appliquent en Suisse:
+Les cas spécifiques suivants visés à l’article 6 de la décision n<sup>o</sup> 2/2019 du Comité mixte s’appliquent en Suisse:
 
-- – Cas spécifique permanent CH-STI LOC&PAS-004: force de ripage, article référencé des STI 4.2.3.4
+- – Cas spécifique permanent CH-STI LOC&PAS-004: force de ripage (article référencé des STI 4.2.3.4)
 - La force maximale admissible de ripage (somme des forces de guidage) par essieu est limitée, côté infrastructure, par la résistance au ripage admissible des voies. Vu la conception de la superstructure des voies en Suisse, il y a lieu d’appliquer un coefficient α = k1 = 0,85 comme valeur réglementaire pour calculer la force maximale admissible de ripage.
 - Un coefficient α = k1 = 1,0 peut être appliqué dans des cas exceptionnels et requiert des vérifications spéciales.
 - Les essais dynamiques en vue de l’homologation doivent être effectués sur la base du coefficient α = k1 = 0,85
-- – Cas spécifique permanent CH-STI LOC&PAS-005: insuffisance de dévers, articles référencés des STI LOC&PAS 4.2.3.4.2 et STI WAG 4.2.3.5
+- – Cas spécifique permanent CH-STI LOC&PAS-005: insuffisance de dévers (articles référencés des STI LOC&PAS 4.2.3.4.2 et STI WAG 4.2.3.5)
 - La vitesse de circulation admissible sur le réseau ferroviaire suisse est définie sur la base d’une insuffisance de dévers de 130 mm (trains de marchandises) et de 150 mm (trains voyageurs); ces insuffisances de dévers sont acceptées sans examen supplémentaire. Pour garantir la sécurité de l’exploitation, il est donc impératif que les véhicules soient examinés sous l’aspect de telles insuffisances de dévers.
 - Les véhicules qui n’ont pas été examinés sous l’aspect de telles insuffisances de dévers ne peuvent pas circuler sur le réseau ferroviaire suisse.
-- – Cas spécifique permanent CH-STI LOC&PAS-017: profil d’espace libre: général, article référencé des STI LOC&PAS 4.2.3.1
+- – Cas spécifique permanent CH-STI LOC&PAS-017: profil d’espace libre: général (article référencé des STI LOC&PAS 4.2.3.1)
 -
-  La compatibilité des gabarits OCF avec les gabarits internationaux de l’EN 15273-1:2013 est la suivante:
+  La compatibilité des gabarits OCF avec les gabarits internationaux de l’EN 15273‑1:2013 est la suivante:
   - – Gabarit G1: admission sans restrictions.
-  - – Gabarit GA: admission avec restrictions dans le gabarit OCF O1. Les formules associées au gabarit G1 sont à appliquer pour le calcul du gabarit cinématique du matériel roulant (partie supérieure), pour toutes les hauteurs h. En Suisse, l’utilisation des particularités prévues par l’EN 15273-2, Annexe B, B.3.3.1, B.3.4.1, B.3.5.1 et B.3.6.1 n’est pas autorisée pour les hauteurs h > 3,250 m. Le gabarit OCF O1 accepte les chargements standards pour le gabarit GA, précisés par la fiche UIC 506, Annexe B, article B.1.1.
-  - – Gabarit GB: admission avec restrictions dans le gabarit OCF O2. Les formules associées au gabarit G1 sont à appliquer pour le calcul du gabarit cinématique du matériel roulant (partie supérieure), pour toutes les hauteurs h. En Suisse, l’utilisation des particularités prévues par l’EN 15273-2, Annexe B, B.3.3.1, B.3.4.1, B.3.5.1 et B.3.6.1 n’est pas autorisée pour les hauteurs h > 3,250 m. Le gabarit OCF O2 accepte les chargements standards pour le gabarit GB, précisés par la Fiche UIC 506, Annexe B, article B.1.1.
+  - – Gabarit GA: admission avec restrictions dans le gabarit OCF O1. Les formules associées au gabarit G1 sont à appliquer pour le calcul du gabarit cinématique du matériel roulant (partie supérieure), pour toutes les hauteurs h. En Suisse, l’utilisation des particularités prévues par l’EN 15273‑2, Annexe B, B.3.3.1, B.3.4.1, B.3.5.1 et B.3.6.1 n’est pas autorisée pour les hauteurs h > 3,250 m. Le gabarit OCF O1 accepte les chargements standards pour le gabarit GA, précisés par la fiche UIC 506, Annexe B, article B.1.1.
+  - – Gabarit GB: admission avec restrictions dans le gabarit OCF O2. Les formules associées au gabarit G1 sont à appliquer pour le calcul du gabarit cinématique du matériel roulant (partie supérieure), pour toutes les hauteurs h. En Suisse, l’utilisation des particularités prévues par l’EN 15273‑2, Annexe B, B.3.3.1, B.3.4.1, B.3.5.1 et B.3.6.1 n’est pas autorisée pour les hauteurs h > 3,250 m. Le gabarit OCF O2 accepte les chargements standards pour le gabarit GB, précisés par la Fiche UIC 506, Annexe B, article B.1.1.
   - – Gabarit GC: admission sans restrictions dans le gabarit OCF O4.
-- Le gabarit de l’infrastructure (partie supérieure) pour tous les types de gabarit (par ex. OCF O1, OCF O2, OCF O4) est calculé en conformité à l’EN 15273-1:2013, Annexe C, C.2.1, Tableau C1 (respectivement Annexe C, C.2.3, Tableau C4), sous réserve des profils cinématiques de référence et des règles de calcul associées. En Suisse, l’utilisation des formules données dans l’EN 15273-3:2013, Annexe C, Tableaux C.2 et C.3 (pour les hauteurs h > 3,250 m) n’est pas autorisée.
-- – Cas spécifique permanent CH-STI LOC&PAS-028: profil d’espace libre, portes, article référencé des STI LOC&PAS 4.2.3.1
-- Les portes d’embarquement qui remplissent les conditions des fiches UIC 560, ch. 1.1.4 à 1.1.4.3, sont admises. De manière générale, les points suivants sont applicables:
--
-  La compatibilité des gabarits OCF avec les gabarits internationaux de l’EN 15273-1:2013 est la suivante:
-  - – Gabarit G1: admission sans restrictions.
-  - – Gabarit GA: admission avec restrictions dans le gabarit OCF O1. Les formules associées au gabarit G1 sont à appliquer pour le calcul du gabarit cinématique du matériel roulant (partie supérieure), pour toutes les hauteurs h. En Suisse, l’utilisation des particularités prévues par l’EN 15273-2, Annexe B, B.3.3.1, B.3.4.1, B.3.5.1 et B.3.6.1 n’est pas autorisée pour les hauteurs h > 3,250 m. Le gabarit OCF O1 accepte les chargements standards pour le gabarit GA, précisés par la fiche UIC 506, Annexe B, article B.1.1.
-  - – Gabarit GB: admission avec restrictions dans le gabarit OCF O2. Les formules associées au gabarit G1 sont à appliquer pour le calcul du gabarit cinématique du matériel roulant (partie supérieure), pour toutes les hauteurs h. En Suisse, l’utilisation des particularités prévues par l’EN 15273-2, Annexe B, B.3.3.1, B.3.4.1, B.3.5.1 et B.3.6.1 n’est pas autorisée pour les hauteurs h > 3,250 m. Le gabarit OCF O2 accepte les chargements standards pour le gabarit GB, précisés par la Fiche UIC 506, Annexe B, article B.1.1.
-  - – Gabarit GC: admission sans restrictions dans le gabarit OCF O4.
-- Le gabarit de l’infrastructure (partie supérieure) pour tous les types de gabarit (par ex. OCF O1, OCF O2, OCF O4) est calculé en conformité à l’EN 15273-1:2013, Annexe C, C.2.1, Tableau C1 (respectivement Annexe C, C.2.3, Tableau C4), sous réserve des profils cinématiques de référence et des règles de calcul associées. En Suisse, l’utilisation des formules données dans l’EN 15273-3:2013, Annexe C, Tableaux C.2 et C.3 (pour les hauteurs h > 3,250 m) n’est pas autorisée.
+  - Le gabarit de l’infrastructure (partie supérieure) pour tous les types de gabarit (par ex. OCF O1, OCF O2, OCF O4) est calculé en conformité à l’EN 15273‑1:2013, Annexe C, C.2.1, Tableau C1 (respectivement Annexe C, C.2.3, Tableau C4), sous réserve des profils cinématiques de référence et des règles de calcul associées. En Suisse, l’utilisation des formules données dans l’EN 15273‑3:2013, Annexe C, Tableaux C.2 et C.3 (pour les hauteurs h > 3,250 m) n’est pas autorisée.
+- – Cas spécifique permanent CH-STI LOC&PAS-028: profil d’espace libre, portes (article référencé des STI LOC&PAS 4.2.3.1)
+- Les prescriptions selon les DE-OCF, ad art. 47, DE 47.2, ch. 7 doivent être respectées en plus des règles de la norme EN 15273‑2, annexe A, A.3.14 «Règles particulières pour les portes d’accès en position ouverte et les emmarchements mobiles en position sortie». Celles-ci n’autorisent aucun dépassement du gabarit de construction pour les portes d’accès latérales et les emmarchements mobiles en dessous de 0,6 m au-dessus du PDR (plan de roulement).
+- Les portes d’accès qui respectent les prescriptions de la Fiche UIC 560, ch. 1.1.4 à 1.1.4.3, sont toutefois autorisées.
 
-Les règles nationales suivantes visées à l’art. 6 de la décision n<sup>o</sup> 2/2019 du Comité mixte s’appliquent en Suisse:
+Les règles nationales suivantes visées à l’article 6 de la décision n<sup>o</sup> 2/2019 du Comité mixte s’appliquent en Suisse:
 
-- – CH-TSI LOC&PAS-001 (version 1.0 de juin 2015): Largeur de l’archet du pantographe;
-- – CH-TSI LOC&PAS-002 (version 2.0 de juin 2021): Diagonale étroite / attestations de conduite sur aiguillages;
-- – CH-TSI LOC&PAS-003 (version 2.0 de juin 2021): Petits rayons r < 250 m;
-- – CH-TSI LOC&PAS-006 (version 2.0 de juin 2021): Homologation de véhicules pendulaires selon catégorie N;
-- – CH-TSI LOC&PAS-007 (version 2.0 de juin 2021): Dispositif de graissage de boudin;
-- – CH-TSI LOC&PAS-009 (version 1.0 de juin 2015): Emissions de gaz d’échappement des véhicules à moteur thermique (règle potentiellement non compatible avec le règlement (UE) 2016/1628, la règle est à réexaminer avant le 31 décembre 2024);
-- – CH-TSI LOC&PAS-011 (version 2.0 de juin 2021): Limitation de la prestation de traction;
+- – CH-TSI LOC&PAS-001 (version 1.1 de juin 2024): Largeur de l’archet du pantographe;
+- – CH-TSI LOC&PAS-002 (version 2.1 de juin 2024): Diagonale étroite / attestations de conduite sur aiguillages;
+- – CH-TSI LOC&PAS-003 (version 2.1 de juin 2024): Petits rayons r < 250 m;
+- – CH-TSI LOC&PAS-006 (version 2.1 de juin 2024): Homologation de véhicules pendulaires selon catégorie N;
+- – CH-TSI LOC&PAS-007 (version 2.1 de juin 2024): Dispositif de graissage de boudin;
+- – CH-TSI LOC&PAS-009 (version 1.1 de juin 2024): Emissions de gaz d’échappement des véhicules à moteur thermique (règle potentiellement non compatible avec le règlement (UE) 2016/1628, la règle est à réexaminer avant le 31 décembre 2025);
 - – CH-TSI LOC&PAS-012 (version 1.0 de juillet 2016): Admittance;
-- – CH-TSI LOC&PAS-013 (version 1.0 de juillet 2016): Interaction pantographe / ligne de contact;
-- – CH-TSI LOC&PAS-014*a* (version 2.0 de juin 2021): Caractéristiques du matériel roulant nécessaires pour assurer la compatibilité avec les systèmes de détection des trains par circuits de voie;
-- – CH-TSI LOC&PAS-014*b* (version 2.0 de juin 2021): Caractéristiques du matériel roulant nécessaires pour assurer la compatibilité avec les systèmes de détection des trains par compteurs d’essieux;
-- – CH-TSI LOC&PAS-019 (version 2.0 de juin 2019): Signal «non leading input» pour le véhicule de tête (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2024);
-- – CH-TSI LOC&PAS-020 (version 2.0 de juin 2019): Signal «sleeping input» en conduite multiple (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2024);
-- – CH-TSI LOC&PAS-022 (version 2.1 de juin 2021): Réinitialisation du freinage d’urgence;
-- – CH-TSI LOC&PAS-025 (version 2.0 de juin 2019): Sécurisation du dispositif de déconnexion de l’équipement ETCS embarqué (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2024);
-- – CH-TSI LOC&PAS-026 (version 2.0 de juin 2019): Interdiction de SIGNUM/ZUB sur les véhicules équipés de l’ERTMS/ETCS Baseline 3;
-- – CH-TSI LOC&PAS-027 (version 2.0 de juin 2019): Radiocommande manuelle lors des manœuvres (mode d’exploitation «shunting») (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2024);
+- – CH-TSI LOC&PAS-013 (version 1.1 de juin 2024): Interaction pantographe / ligne de contact;
+- – CH-TSI LOC&PAS-014a (version 2.0 de juin 2021): Caractéristiques du matériel roulant nécessaires pour assurer la compatibilité avec les systèmes de détection des trains par circuits de voie;
+- – CH-TSI LOC&PAS-014b (version 2.0 de juin 2021): Caractéristiques du matériel roulant nécessaires pour assurer la compatibilité avec les systèmes de détection des trains par compteurs d’essieux;
+- – CH-TSI LOC&PAS-019 (version 3.0 de juin 2024): Signal «non leading input» pour le véhicule de tête (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2025);
+- – CH-TSI LOC&PAS-020 (version 3.0 de juin 2024): Signal «sleeping input» en conduite multiple (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2025);
+- – CH-TSI LOC&PAS-022 (version 3.0 de juin 2024): Réinitialisation du freinage d’urgence;
+- – CH-TSI LOC&PAS-025 (version 2.2 de juin 2024): Sécurisation du dispositif de déconnexion de l’équipement ETCS embarqué (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2025);
+- – CH-TSI LOC&PAS-027 (version 3.0 de juin 2024): Radiocommande manuelle lors des manœuvres (mode d’exploitation «shunting») (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2025);
 - – CH-TSI LOC&PAS-030 (version 2.0 de juin 2021): Utilisation de systèmes de freinage n’agissant pas sur l’adhérence;
-- – CH-TSI LOC&PAS-031 (version 2.1 de novembre 2020): Coupure de la traction en toute sécurité (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2024);
-- – CH-TSI LOC&PAS-035 (version 2.1 de novembre 2020): Puissance suffisante du freinage d’urgence (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2024);
-- – CH-TSI LOC&PAS-036 (version 2.0 de juin 2019): Véhicules dotés d’un pupitre de commande pour les deux sens de marche (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2024).
+- – CH-TSI LOC&PAS-031 (version 3.0 de juin 2024): Coupure de la traction en toute sécurité (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2025);
+- – CH-TSI LOC&PAS-035 (version 2.2 de juin 2024): Puissance suffisante du freinage d’urgence (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2025);
+- – CH-TSI LOC&PAS-036 (version 2.2 de juin 2024): Véhicules dotés d’un pupitre de commande pour les deux sens de marche (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2025).
 
-– Règlement (UE) n<sup>o</sup> 1303/2014 de la Commission du 18 novembre 2014 concernant la spécification technique d’interopérabilité relative à la sécurité dans les tunnels ferroviaires du système ferroviaire de l’Union européenne (JO L 356 du 12.12.2014, p. 394), modifié en dernier lieu par le règlement d’exécution (UE) 2019/776 de la Commission du 16 mai 2019 (JO L 139 I du 27.5.2019, p. 108).
+– Règlement (UE) n<sup>o</sup> 1303/2014 de la Commission du 18 novembre 2014 concernant la spécification technique d’interopérabilité relative à la sécurité dans les tunnels ferroviaires du système ferroviaire de l’Union européenne (JO L 356 du 12.12.2014, p. 394), modifié en dernier lieu par le règlement d’exécution (UE) 2023/1694 (JO L 222 du 8.9.2023, p. 88).
 
-– Règlement (UE) n<sup>o</sup> 1304/2014 de la Commission du 26 novembre 2014 relatif à la spécification technique d’interopérabilité concernant le sous-système «Matériel roulant – bruit», modifiant la décision 2008/232/CE et abrogeant la décision 2011/229/UE (JO L 356 du 12.12.2014, p. 421), modifié par le règlement d’exécution (UE) 2019/774 de la Commission du 16 mai 2019 (JO L 139 I du 27.5.2019, p. 89).
+– Règlement (UE) n<sup>o</sup> 1304/2014 de la Commission du 26 novembre 2014 relatif à la spécification technique d’interopérabilité concernant le sous-système «Matériel roulant – bruit», modifiant la décision 2008/232/CE et abrogeant la décision 2011/229/UE (JO L 356 du 12.12.2014, p. 421), modifié en dernier lieu par le règlement d’exécution (UE) 2023/1694 de la Commission du 10 août 2023 (JO L 222 du 8.9.2023, p. 88).
+
+Les règles nationales suivantes visées à l’article 6 de la décision n<sup>o</sup> 2/2019 du Comité mixte s’appliquent en Suisse:
+
+- – CH-TSI NOI-001 (version 2.0 de juin 2024): Valeurs limite d’émission des wagons de marchandises.
 
 – Règlement (UE) n<sup>o</sup> 1305/2014 de la Commission du 11 décembre 2014 relatif à la spécification technique d’interopérabilité concernant le sous-système «Applications télématiques au service du fret» du système ferroviaire de l’Union européenne et abrogeant le règlement (CE) n<sup>o</sup> 62/2006 (JO L 356 du 12.12.2014, p. 438), modifié en dernier lieu par le règlement d’exécution (UE) 2019/778 de la Commission du 16 mai 2019 (JO L 139 I du 27.5.2019, p. 356).
 
@@ -1071,32 +1119,9 @@ Les règles nationales suivantes visées à l’art. 6 de la décision n<sup>o</
 
 – Règlement d’exécution (UE) 2015/1100 de la Commission du 7 juillet 2015 concernant les obligations d’information incombant aux États membres dans le cadre de la surveillance du marché ferroviaire (JO L 181 du 9.7.2015, p. 1).
 
-– Directive (UE) 2016/797 du Parlement européen et du Conseil du 11 mai 2016 relative à l’interopérabilité du système ferroviaire au sein de l’Union européenne (JO L 138 du 26.5.2016, p. 44); seules les dispositions suivantes s’appliquent en Suisse: art. 7 (par. 1 à 3), 8 à 10, 12, 15, 17, 21 (sans par. 7), 22 à 25, 27 à 42, 44, 45 et 49, ainsi que les annexes II, III et IV.
+– Directive 2016/797 du 11.05.2016 relative à l’interopérabilité du système ferroviaire au sein de l’Union européenne (JO L 138 du 26.5.2016, p. 44).
 
-– Directive (UE) 2016/798 du Parlement européen et du Conseil du 11 mai 2016 relative à la sécurité ferroviaire (JO L 138 du 26.5.2016, p. 102); seules les dispositions suivantes s’appliquent en Suisse: art. 9, 10 (sans par. 7), 13, 14 et 17, ainsi que l’annexe III.
-
-– Règlement (UE) 2016/919 de la Commission du 27 mai 2016 relatif à la spécification technique d’interopérabilité concernant les sous-systèmes «contrôle-commande et signalisation» du système ferroviaire dans l’Union européenne (JO L 158 du 15.6.2016, p. 1), modifié par le règlement d’exécution (UE) 2019/776 de la Commission du 16 mai 2019 (JO L 139 I du 27.5.2019, p. 108).
-
-Les règles nationales suivantes visées à l’art. 6 de la décision n<sup>o</sup> 2/2019 du Comité mixte s’appliquent en Suisse:
-
-- – CH-TSI CCS-003 (version 2.0 de juin 2019): Activation / désactivation de la transmission du paquet 44 aux systèmes ZUB / SIGNUM;
-- – CH-TSI CCS-006 (version 2.1 de novembre 2020): Perte du signal «non leading permitted» en mode d’exploitation «Non Leading» (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 31 décembre 2024);
-- – CH-TSI CCS-007 (version 3.0 de novembre 2020): Règle sur les courbes de freinage pour ERTMS/ETCS Baseline 2;
-- – CH-TSI CCS-008 (version 3.0 de juin 2021): Implémentation minimale des «Change Requests»;
-- – CH-TSI CCS-011 (version 2.0 de juin 2019): Fonction Euroloop;
-- – CH-TSI CCS-015 (version 2.0 de juin 2019): Gestion simultanée de deux canaux de données GSM-R;
-- – CH-TSI CCS-016 (version 3.0 de juin 2021): Utilisation de paramètres et de fonctions spécifiques au pays;
-- – CH-TSI CCS-018 (version 2.0 de juin 2019): Interdiction des Levels STM/NTC pour ZUB/SIGNUM;
-- – CH-TSI CCS-019 (version 3.0 de novembre 2020): Reprise et affichage automatiques des données du train (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 31 décembre 2024);
-- – CH-TSI CCS-022 (version 2.0 de juin 2019): Marche arrière en mode d’exploitation «Unfitted»;
-- – CH-TSI CCS-023 (version 2.0 de juin 2019): Affichage des messages texte;
-- – CH-TSI CCS-024 (version 3.0 de juin 2021): Saisie flexible des données;
-- – CH-TSI CCS-026 (version 2.1 de novembre 2020): Monitoring en ligne de l’équipement de voie à partir du véhicule (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 31 décembre 2024);
-- – CH-TSI CCS-032 (version 2.1 de novembre 2020): Saisie du numéro de train unique pour l’équipement ETCS embarqué et la radio cabine GSM-R (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 31 décembre 2024);
-- – CH-TSI CCS-033 (version 1.1 de novembre 2020): Fonctionnalités GSM-R Voice (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 31 décembre 2024);
-- – CH-TSI CCS-034 (version 1.0 de juin 2019): Mode d’exploitation «Non Leading»;
-- – CH-TSI CCS-038 (version 1.1 de novembre 2020): Message signalant un élargissement important de l’intervalle de confiance en odométrie (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 31 décembre 2024);
-- – CH-CSM-RA-001 (version 1.0 de juin 2019): Concept de dossier de sécurité pour l’obtention de l’homologation ETCS en Suisse (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 31 décembre 2024).
+– Directive (UE) 2016/798 du Parlement européen et du Conseil du 11 mai 2016 relative à la sécurité ferroviaire (JO L 138 du 26.5.2016, p. 102).
 
 – Règlement d’exécution (UE) 2018/545 de la Commission du 4 avril 2018 établissant les modalités pratiques du processus d’autorisation des véhicules ferroviaires et d’autorisation par type de véhicule ferroviaire conformément à la directive (UE) 2016/797 du Parlement européen et du Conseil (JO L 90 du 6.4.2018, p. 66).
 
@@ -1108,19 +1133,68 @@ Les règles nationales suivantes visées à l’art. 6 de la décision n<sup>o</
 
 – Règlement d’exécution (UE) 2019/250 de la Commission du 12 février 2019 sur les modèles de déclarations «CE» et de certificats pour les constituants d’interopérabilité et sous-systèmes ferroviaires, sur le modèle de déclaration de conformité à un type autorisé de véhicule ferroviaire et sur les procédures de vérification «CE» des sous-systèmes conformément à la directive (UE) 2016/797 du Parlement européen et du Conseil, et abrogeant le règlement (UE) n<sup>o</sup> 201/2011 de la Commission (JO L 42 du 13.2.2019, p. 9).
 
-– Règlement d’exécution (UE) 2019/773 de la Commission du 16 mai 2019 concernant la spécification technique d’interopérabilité relative au sous-système «Exploitation et gestion du trafic» du système ferroviaire au sein de l’Union européenne et abrogeant la décision 2012/757/UE (JO L 139 I du 27.5.2019, p. 5).
+– Règlement d’exécution (UE) 2019/773 de la Commission du 16 mai 2019 concernant la spécification technique d’interopérabilité relative au sous-système «Exploitation et gestion du trafic» du système ferroviaire au sein de l’Union européenne et abrogeant la décision 2012/757/UE (JO L 139 I du 27.5.2019, p. 5), modifié en dernier lieu par le règlement d’exécution (UE) 2023/1693 de la Commission du 10 août 2023 (JO L 222 du 8.9.2023, p. 1).
 
 Les règles nationales suivantes visées à l’article 6 de la décision n<sup>o</sup> 2/2019 du Comité mixte s’appliquent en Suisse:
 
-- – CH-TSI OPE-006 (version 1.0 de juillet 2020): Processus d’exploitation ferroviaire: concepts de communication;
-- – CH-TSI OPE-007 (version 1.0 de juillet 2020): Processus d’exploitation ferroviaire, sans base dans la STI OPE;
-- – CH-TSI OPE-008 (version 1.0 de juillet 2020): Règlements qui concernent exclusivement les GI ou qui concernent exclusivement les ETF.
+- – CH-TSI OPE-001 (juillet 2024): Signaux pour la manœuvre;
+- – CH-TSI OPE-002 (juillet 2024): Marche pour les mouvements de manœuvre en pleine voie;
+- – CH-TSI OPE-003 (juillet 2024): Comportement dans la communication de manœuvre;
+- – CH-TSI OPE-004 (juillet 2024): L’ensemble des processus de la manœuvre;
+- – CH-TSI OPE-005 (juillet 2024): Courbes et contre-courbes de petit rayon;
+- – CH-TSI OPE-006 (juillet 2024): Catalogue des signaux du système national de signalisation;
+- – CH-TSI OPE-007 (juillet 2024): Déroulement de la circulation des trains dans le cadre du système national de signalisation;
+- – CH-TSI OPE-008 (juillet 2024): Procédures de circulation des trains dans le cadre du système national de signalisation en cas de perturbations;
+- – CH-TSI OPE-009 (juillet 2024): Entrée en gare sans accès dénivelé aux quais;
+- – CH-TSI OPE-010 (juillet 2024): Vitesse sur le tronçon en dérangement;
+- – CH-TSI OPE-011 (juillet 2024): Signaux pour les travaux de construction pendant l’exploitation;
+- – CH-TSI OPE-012 (juillet 2024): Comportement en matière de communication lors de travaux de construction pendant l’exploitation;
+- – CH-TSI OPE-013 (juillet 2024): Courses d’essai;
+- – CH-TSI OPE-014 (juillet 2024): Signal d’arrêt lors de danger;
+- – CH-TSI OPE-015 (juillet 2024): Dépendance de la securité d’un établissement d’une liaison de communication;
+- – CH-TSI OPE-016 (juillet 2024): Catégorisation des procédures de transmission.
 
-– Règlement d’exécution (UE) 2019/777 de la Commission du 16 mai 2019 relatif aux spécifications communes du registre de l’infrastructure ferroviaire et abrogeant la décision d’exécution 2014/880/UE (JO L 139 I du 27.5.2019, p. 312).
+– Règlement d’exécution (UE) 2019/777 de la Commission du 16 mai 2019 relatif aux spécifications communes du registre de l’infrastructure ferroviaire et abrogeant la décision d’exécution 2014/880/UE (JO L 139 I du 27.5.2019, p. 312), modifié en dernier lieu par le règlement d’exécution (UE) 2023/1694 de la Commission du 10 août 2023 (JO L 222 du 8.9.2023, p. 88).
+
+– Règlement d’exécution (UE) 2019/779 de la Commission du 16 mai 2019 établissant des dispositions détaillées concernant un système de certification des entités chargées de l’entretien des véhicules conformément à la directive (UE) 2016/798 du Parlement européen et du Conseil et abrogeant le règlement (UE) n<sup>o</sup> 445/2011 de la Commission (JO L 139 I du 27.5.2019, p. 360).
 
 – Recommandation (UE) 2019/780 de la Commission du 16 mai 2019 sur les modalités pratiques de la délivrance d’agréments de sécurité aux gestionnaires de l’infrastructure (JO L 139 I du 27.5.2019, p. 390).
 
 – Décision d’exécution (UE) 2020/453 de la Commission du 27 mars 2020 sur les normes harmonisées relatives aux équipements ferroviaires élaborées à l’appui de la directive 2008/57/CE du Parlement européen et du Conseil relative à l’interopérabilité du système ferroviaire au sein de la Communauté (JO L 95 du 30.3.2020, p. 1).
+
+– Règlement (UE) 2021/782 du Parlement européen et du Conseil du 29 avril 2021 sur les droits et obligations des voyageurs ferroviaires (refonte) (JO L 172 du 17.5.2021, p. 1).
+
+– Règlement d’exécution (UE) 2023/1693 de la Commission du 10 août 2023 concernant la spécification technique d’interopérabilité relative au sous-système «Exploitation et gestion du trafic» du système ferroviaire au sein de l’Union européenne (JO L 222 du 8.9.2023, p. 1).
+
+– Règlement d’exécution (UE) 2023/1694 de la Commission du 10 août 2023 modifiant les règlements (UE) n<sup>o</sup> 321/2013, (UE) n<sup>o</sup> 1299/2014, (UE) n<sup>o</sup> 1300/2014, (UE) n<sup>o</sup> 1301/2014, (UE) n<sup>o</sup> 1302/2014 et (UE) n<sup>o</sup> 1304/2014 ainsi que le règlement d’exécution (UE) 2019/777 (JO L 222 du 8.9.2023, p. 88).
+
+– Règlement d’exécution (UE) 2023/1695 de la Commission du 10 août 2023 relatif à la spécification technique d’interopérabilité concernant les sous-systèmes «contrôle-commande et signalisation» du système ferroviaire dans l’Union européenne et abrogeant le règlement (UE) 2016/919 (JO L 222 du 8.9.2023, p. 380).
+
+Les règles nationales suivantes visées à l’article 6 de la décision n<sup>o</sup> 2/2019 du Comité mixte s’appliquent en Suisse:
+
+- – CH-TSI CCS-003 (version 2.1 de juin 2024): Activation / désactivation de la transmission du paquet 44 aux systèmes ZUB/SIGNUM;
+- – CH-TSI CCS-006 (version 3.0 de novembre 2024): Perte du signal «non leading permitted» en mode d’exploitation «Non Leading» (règle potentiellement non compatible avec le règlement (UE) 2023/1695, la règle est à réexaminer avant le 31 décembre 2025);
+- – CH-TSI CCS-007 (version 2.2 de juin 2024): Règle sur les courbes de freinage pour ERTMS/ETCS Baseline 2;
+- – CH-TSI CCS-008 (version 4.0 de juin 2024): Implémentation minimale des «Change Requests»;
+- – CH-TSI CCS-011 (version 2.1 de juin 2024): Fonction Euroloop;
+- – CH-TSI CCS-016 (version 3.1 de juin 2024): Utilisation de paramètres et de fonctions spécifiques au pays;
+- – CH-TSI CCS-018 (version 2.0 de juin 2024): Interdiction des Levels STM/NTC pour ZUB/SIGNUM;
+- – CH-TSI CCS-019 (version 3.1 de juin 2024): Reprise et affichage automatiques des données du train (règle potentiellement non compatible avec le règlement (UE) 2023/1695, la règle est à réexaminer avant le 31 décembre 2025);
+- – CH-TSI CCS-022 (version 2.2 de juin 2024): Marche arrière en mode d’exploitation «Unfitted»;
+- – CH-TSI CCS-023 (version 2.1 de juin 2024): Affichage des messages texte;
+- – CH-TSI CCS-024 (version 4.0 de juin 2024): Saisie flexible des données;
+- – CH-TSI CCS-026 (version 2.2 de juin 2024): Monitoring en ligne de l’équipement de voie à partir du véhicule (règle potentiellement non compatible avec le règlement (UE) 2023/1695, la règle est à réexaminer avant le 31 décembre 2025);
+- – CH-TSI CCS-032 (version 2.2 de juin 2024): Saisie du numéro de train unique pour l’équipement ETCS embarqué et la radio cabine GSM-R (règle potentiellement non compatible avec le règlement (UE) 2023/1695, la règle est à réexaminer avant le 31 décembre 2025);
+- – CH-TSI CCS-033 (version 2.1 de juin 2024): Fonctionnalités GSM-R Voice (règle potentiellement non compatible avec le règlement (UE) 2023/1695, la règle est à réexaminer avant le 31 décembre 2025);
+- – CH-TSI CCS-034 (version 1.1 de juin 2024): Mode d’exploitation «Non Leading»;
+- – CH-TSI CCS-038 (version 1.2 de juin 2024): Message signalant un élargissement important de l’intervalle de confiance en odométrie (règle potentiellement non compatible avec le règlement (UE) 2023/1695, la règle est à réexaminer avant le 31 décembre 2025);
+- – CH-CSM-RA-001 (version 2.1 de juin 2024): Concept de dossier de sécurité pour l’obtention de l’homologation ETCS en Suisse (règle potentiellement non compatible avec le règlement (UE) 2023/1695, la règle est à réexaminer avant le 31 décembre 2025).
+
+– Décision d’exécution (UE) 2023/1696 de la Commission du 10 août 2023 modifiant la décision d’exécution 2011/665/UE en ce qui concerne la spécification du registre européen des types de véhicules autorisés visé à l’article 48 de la directive (UE) 2016/797 du Parlement européen et du Conseil (JO L 222 du 8.9.2023, p. 561).
+
+– Décision d’exécution (UE) 2023/2584 de la Commission du 15 novembre 2023 relative aux normes harmonisées concernant l’interopérabilité des systèmes ferroviaires élaborées à l’appui de la directive (UE) 2016/797 du Parlement européen et du Conseil (JO L, 2023/2584, 21.11.2023).
+
+– Règlement d’exécution (UE) 2024/949 de la Commission du 27 mars 2024 établissant un formulaire commun pour les demandes de remboursement et d’indemnisation des voyageurs ferroviaires en cas de retards, de correspondances manquées et d’annulations de services ferroviaires conformément au règlement (UE) 2021/782 du Parlement européen et du Conseil (JO L, 2024/949, 2.4.2024).
 
 ## Section 5 Autres domaines
 
@@ -1160,11 +1234,11 @@ Annexe 3
 | Signe distinctif de l’État membre[^14] qui délivre la licence |  | Dénomination de l’autorité ou de l’organisme compétent |
 |---|---|---|
 
-**Licence n° ...****<br>****ou****<br>****copie certifiée conforme n° ...**
+**Licence n° …****<br>****ou****<br>****copie certifiée conforme n° …**
 
 pour le transport international de marchandises par route pour compte d’autrui
 
-La présente licence autorise[^15]………………………………...………………………
+La présente licence autorise[^15]…………………………………………………………
 
 ………………………………………………………………………………………..
 
@@ -1172,10 +1246,10 @@ La présente licence autorise[^15]………………………………...……�
 
 à effectuer, sur toutes les relations de trafic, pour les trajets effectués sur le territoire de la Communauté, des transports internationaux de marchandises par route pour compte d’autrui tels que définis dans le règlement (CE) n° 1072/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes pour l’accès au marché du transport international de marchandises par route et conformément aux dispositions générales de la présente licence.
 
-| Observations particulières: ……………………………………........................................................................................... ……………………………………........................................................................................... ……………………………………........................................................................................... |  |
+| Observations particulières: ……………………………………………………………………………………………………………………. ……………………………………………………………………………………………………………………. ……………………………………………………………………………………………………………………. |  |
 |---|---|
-| La présente licence est valable du ....................................................................... | <br>au ………………………………………....... |
-| Délivrée à …………........................................................ | le <br>………...…………….................................... |
+| La présente licence est valable du …………………………………………………………….. | <br>au ……………………………………………. |
+| Délivrée à ………………………………………………………….. | le <br>……………………………………………………… |
 | <br>………………………………………………………………………..[^16] |  |
 
 (b)
@@ -1238,21 +1312,31 @@ Annexe 5
 
 | Pays | Accord signé le | Entrée en vigueur le | Conditions |
 |---|---|---|---|
-| Allemagne | 17.12.1953[^19] | 1.2.1954 | *art. 7* selon le droit national: trafic triangulaire proprement dit autorisé; trafic triangulaire improprement dit interdit. |
-| Autriche | 22.10.1958[^20] | 4.4.1959 | *art. 8* Les entrepreneurs ayant le droit d’effectuer des transports de marchandises sont autorisés à transporter, au moyen de véhicules immatriculés dans l’un des États contractants:a. Des marchandises à destination ou en provenance d’un des États. Trafic triangulaire proprement dit autorisé; trafic triangulaire improprement dit interdit. |
-| Belgique | 25.2.1975[^21] | 24.7.1975 | *art. 4, ch. 1, let. b* Trafic triangulaire proprement dit autorisé; trafic triangulaire improprement dit interdit. |
-| Danemark | 27.8.1981[^22] | 25.3.1982 | *art. 4, ch. 2* Les transports au départ d’un pays tiers à destination de l’autre Partie contractante ou au départ de l’autre Partie contractante à destination d’un pays tiers sont soumis à autorisation délivrée au cas par cas par l’autre Partie contractante. |
-| Espagne | 23.1.1963[^23] | 21.8.1963 | *Protocole du 29 octobre 1971* Transport triangulaire proprement dit admis; transport triangulaire improprement dit interdit. |
-| Finlande | 16.1.1980[^24] | 28.5.1981 | *art. 6, ch. 2, et Procès-verbal* de la réunion de la Commission mixte helvético-finlandaise des 23 et 24 mai 1989 ad point 2.2: trafics triangulaires proprement dit et improprement dit admis moyennant autorisation. |
-| France | 20.11.1951[^25] | 1.4.1952 | Selon le droit national. *Transporteurs suisses:* transports triangulaires proprement dit et improprement dit interdits en France. *Transporteurs français:* transports triangulaires proprement dit et improprement dit autorisés en Suisse. |
-| Grèce | 8.8.1970[^26] | 6.9.1971 | *art. 3 et Procès-verbal* de la réunion de la Commission mixte helvético-grecque qui s’est réunie du 11 au 13 décembre 1972 = transports triangulaires proprement dit et improprement dit admis (autorisations spéciales contingentées). |
-| Italie | –– | –– | Procès verbal de la réunion de la Commission mixte Suisse-Italie du 14 juin 1993 *Transporteurs suisses:* autorisations contingentées pour le trafic triangulaire proprement dit. Le trafic triangulaire improprement dit est interdit. *Transporteurs italiens:* transport triangulaire proprement dit admis sans autorisation. Autorisations contingentées pour le trafic triangulaire improprement dit. |
-| Irlande | –– | –– | Selon le droit national. *Transporteurs suisses:* Transports triangulaires proprement dit et improprement dit interdits sauf autorisation délivrée par les autorités irlandaises. *Transporteurs irlandais:* Transports triangulaires proprement dit et improprement dit admis en trafic avec la Suisse. |
-| Luxembourg | 17.5.1972[^27] | 1.6.1972 | L’accord ne s’applique qu’au transport de voyageurs. Aucun arrangement n’a été convenu en ce qui concerne le transport de marchandises. Transports triangulaires admis selon le droit national. (Application du principe de la réciprocité). Transports triangulaires proprement dit et improprement dit admis. |
-| Pays-Bas | 20.5.1952[^28] | 15.6.1952 | L’accord ne s’applique qu’au transport de voyageurs. Aucun arrangement n’a été convenu en ce qui concerne le transport de marchandises. Transports triangulaires admis selon le droit national. (Application du principe de la réciprocité). Transports triangulaires proprement dit et improprement dit admis. |
-| Portugal | 28.6.1973[^29] | 1.1.1974 | Transports triangulaires proprement dit et improprement dit libéralisés en vertu de la décision prise par la réunion de la Commission mixte helvético-portugaise du 6 juin 1996. |
-| Royaume-Uni | 20.12.1974[^30] | 21.11.1975 | *art. 3, let. b* Transport triangulaire proprement dit admis. Transport triangulaire improprement dit interdit. |
-| Suède | 12.12.1973[^31] | 22.4.1974 | *art. 4, ch. 1 et 2* Transports triangulaires admis moyennant autorisation spéciale contingentée. |
+| Allemagne | 17.12.1953[^19] | 01.02.1954 | Article 7 selon le droit national: trafic triangulaire proprement dit autorisé; trafic triangulaire improprement dit interdit. |
+| Autriche | 22.10.1958[^20] | 04.04.1959 | Article 8 Les entrepreneurs ayant le droit d’effectuer des transports de marchandises sont autorisés à transporter, au moyen de véhicules immatriculés dans l’un des États contractants:a. Des marchandises à destination ou en provenance d’un des États. Trafic triangulaire proprement dit autorisé; trafic triangulaire improprement dit interdit. |
+| Belgique | 25.02.1975[^21] | 24.07.1975 | Article 4, chiffre 1, lettre b Trafic triangulaire proprement dit autorisé; trafic triangulaire improprement dit interdit. |
+| Bulgarie | 30.05.1974[^22] | 03.10.1974 | Article 4, paragraphe 1 chiffre b et article 4, pararagraphe 2 Trafic triangulaire proprement dit autorisé; autorisations contingentées pour le trafic triangulaire improprement dit. |
+| Croatie | 30.06.1995[^23] | 17.05.1996 | Article 4, chiffre b Transports triangulaires proprement dit et improprement dit autorisé. |
+| Danemark | 27.08.1981[^24] | 25.03.1982 | Article 4, chiffre 2 Les transports au départ d’un pays tiers à destination de l’autre Partie contractante ou au départ de l’autre Partie contractante à destination d’un pays tiers sont soumis à autorisation délivrée au cas par cas par l’autre Partie contractante. |
+| Espagne | 23.01.1963[^25] | 21.08.1963 | Protocole du 29 octobre 1971 Transport triangulaire proprement dit admis; transport triangulaire improprement dit interdit. |
+| Estonie | 25.06.1997[^26] | 27.08.1997 | Article 4, chiffre b Transports triangulaires proprement dit et improprement dit autorisé. |
+| Finlande | 16.01.1980[^27] | 28.05.1981 | *Article 6, chiffre 2, et Procès-verbal* de la réunion de la Commission mixte helvético-finlandaise des 23 et 24 mai 1989 ad point 2.2: trafics triangulaires proprement dit et improprement dit admis moyennant autorisation. |
+| France | 20.11.1951[^28] | 01.04.1952 | Selon le droit national. *Transporteurs suisses:* transports triangulaires proprement dit et improprement dit interdits en France. *Transporteurs français:* transports triangulaires proprement dit et improprement dit autorisés en Suisse. |
+| Grèce | 08.08.1970[^29] | 06.09.1971 | *Article 3 et Procès-verbal* de la réunion de la Commission mixte helvético-grecque qui s’est réunie du 11 au 13 décembre 1972 = transports triangulaires proprement dit et improprement dit admis (autorisations spéciales contingentées). |
+| Hongrie | 16.01.1980[^30] | 24.08.1980 | Article 4, paragraphe 3, chiffre c Autorisations contingentées pour le trafic triangulaire proprement dit. Le trafic triangulaire improprement dit est interdit. |
+| Italie | – | – | Procès verbal de la réunion de la Commission mixte Suisse-Italie du 14 juin 1993 *Transporteurs suisses:* autorisations contingentées pour le trafic triangulaire proprement dit. Le trafic triangulaire improprement dit est interdit. *Transporteurs italiens:* transport triangulaire proprement dit admis sans autorisation. Autorisations contingentées pour le trafic triangulaire improprement dit. |
+| Irlande | – | – | Selon le droit national. *Transporteurs suisses:* Transports triangulaires proprement dit et improprement dit interdits sauf autorisation délivrée par les autorités irlandaises. *Transporteurs irlandais:* Transports triangulaires proprement dit et improprement dit admis en trafic avec la Suisse. |
+| Lettonie | 28.04.1998[^31] | 13.12.1998 | Article 4, chiffre b Transports triangulaires proprement dit et improprement dit autorisé. |
+| Lituanie | 26.05.1998[^32] | 15.01.2000 | Article 4, chiffre b Transports triangulaires proprement dit et improprement dit autorisé. |
+| Luxembourg | 17.05.1972[^33] | 01.06.1972 | L’accord ne s’applique qu’au transport de voyageurs. Aucun arrangement n’a été convenu en ce qui concerne le transport de marchandises. Transports triangulaires admis selon le droit national. (Application du principe de la réciprocité). Transports triangulaires proprement dit et improprement dit admis. |
+| Pays-Bas | 20.05.1952[^34] | 15.06.1952 | L’accord ne s’applique qu’au transport de voyageurs. Aucun arrangement n’a été convenu en ce qui concerne le transport de marchandises. Transports triangulaires admis selon le droit national. (Application du principe de la réciprocité). Transports triangulaires proprement dit et improprement dit admis. |
+| Pologne | 31.01.1971[^35] | 13.09.1977 | Article 4, paragraphe 1, chiffre b Transports triangulaires proprement dit et improprement dit autorisé. |
+| Portugal | 28.06.1973[^36] | 01.01.1974 | Transports triangulaires proprement dit et improprement dit libéralisés en vertu de la décision prise par la réunion de la Commission mixte helvético-portugaise du 6 juin 1996. |
+| République tchèque | 17.12.1975[^37] | 15.01.1976 | Article 4, paragraphe 2 Autorisations contingentées pour le trafic triangulaire proprement dit. Le trafic triangulaire improprement dit est interdit. |
+| Roumanie | 02.09.1977[^38] | 30.03.1978 | Article 5 Autorisations contingentées pour le trafic triangulaire proprement dit. Le trafic triangulaire improprement dit est interdit. |
+| Slovaquie | 13.11.1997[^39] | 26.01.1998 | Article 4, chiffre b Transports triangulaires proprement dit et improprement dit autorisé. |
+| Slovénie | 15.10.1998[^40] | 06.07.1999 | Article 4, chiffre b Transports triangulaires proprement dit et improprement dit autorisé. |
+| Suède | 12.12.1973[^41] | 22.04.1974 | Article 4, chiffres 1 et 2 Transports triangulaires admis moyennant autorisation spéciale contingentée. |
 | Trafic triangulaire proprement dit = lorsque le véhicule transite, selon l’itinéraire normal, le pays dans lequel il est immatriculé. P. ex. véhicule suisse effectuant un transport d’Allemagne en Italie en transit par la Suisse. Trafic triangulaire improprement dit = lorsque le véhicule ne transite pas le pays dans lequel il est immatriculé. P. ex. un véhicule suisse effectuant un transport d’Allemagne en Italie en transit par l’Autriche. |  |  |  |
 
 Annexe 6
@@ -1261,11 +1345,11 @@ Annexe 6
 
 ## I. Exemption à la limite de poids pendant la période se terminant le 31 décembre 2004
 
-Pour des courses en provenance de l’étranger à destination de la zone suisse proche de la frontière[^32] (et inversement), des exceptions sont autorisées, sans émolument, pour des marchandises quelconques jusqu’à un poids total de 40 t et pour le transport de conteneurs ISO de 40 pieds en trafic combiné, jusqu’à concurrence de 44 t. Pour des raisons de construction de routes, certains bureaux de douane appliquent des poids inférieurs.
+Pour des courses en provenance de l’étranger à destination de la zone suisse proche de la frontière[^42] (et inversement), des exceptions sont autorisées, sans émolument, pour des marchandises quelconques jusqu’à un poids total de 40 t et pour le transport de conteneurs ISO de 40 pieds en trafic combiné, jusqu’à concurrence de 44 t. Pour des raisons de construction de routes, certains bureaux de douane appliquent des poids inférieurs.
 
 ## II. Autres exemptions à la limite de poids
 
-Pour des courses en provenance de l’étranger à destination d’un lieu situé au-delà de la zone suisse proche de la frontière[^33] (et inversement) et pour le transit à travers la Suisse, un poids total effectif en charge supérieur au poids maximal autorisé en Suisse peut aussi être autorisé, pour les transports non visés à l’art. 8:
+Pour des courses en provenance de l’étranger à destination d’un lieu situé au-delà de la zone suisse proche de la frontière[^43] (et inversement) et pour le transit à travers la Suisse, un poids total effectif en charge supérieur au poids maximal autorisé en Suisse peut aussi être autorisé, pour les transports non visés à l’art. 8:
 
 - a) pour le transport de marchandises indivisibles lorsque, malgré l’emploi d’un véhicule approprié, les prescriptions ne peuvent pas être respectées;
 - b) pour les transferts ou l’emploi de véhicules spéciaux, notamment de véhicules de travail qui, en raison de l’usage auquel ils sont destinés, ne peuvent être adaptés aux prescriptions sur le poids;
@@ -1341,7 +1425,7 @@ L’autorisation détermine:
 - c) la durée de validité de l’autorisation;
 - d) les arrêts et les horaires.
 
-<sup>4.</sup> L’autorisation doit être conforme au modèle établi par le règlement (UE) n° 361/2014[^34].
+<sup>4.</sup> L’autorisation doit être conforme au modèle établi par le règlement (UE) n° 361/2014[^44].
 
 <sup>5.</sup> L’autorisation habilite son ou ses titulaires à effectuer le service régulier sur le territoire des Parties contractantes.
 
@@ -1355,7 +1439,7 @@ Dans ce cas, le transporteur doit assurer que les documents suivants se trouvent
 
 ###### Art. 3 Introduction des demandes d’autorisation
 
-<sup>1.</sup> L’introduction des demandes d’autorisation par des opérateurs de l’Union européenne est effectuée en conformité avec les dispositions de l’art. 7 du règlement (CE) n° 1073/2009[^35] et l’introduction des demandes d’autorisation par des opérateurs suisses est effectuée en conformité avec les dispositions du chapitre 3 de l’ordonnance du 4 novembre 2009 sur le transport de voyageurs (OTV)[^36]. Pour les services exonérés d’autorisation en Suisse mais soumis à autorisation dans l’Union européenne, l’introduction des demandes d’autorisation par les opérateurs suisses sera effectuée auprès des autorités compétentes suisses si le point de départ de ces services se trouve en Suisse.
+<sup>1.</sup> L’introduction des demandes d’autorisation par des opérateurs de l’Union européenne est effectuée en conformité avec les dispositions de l’art. 7 du règlement (CE) n° 1073/2009[^45] et l’introduction des demandes d’autorisation par des opérateurs suisses est effectuée en conformité avec les dispositions du chapitre 3 de l’ordonnance du 4 novembre 2009 sur le transport de voyageurs (OTV)[^46]. Pour les services exonérés d’autorisation en Suisse mais soumis à autorisation dans l’Union européenne, l’introduction des demandes d’autorisation par les opérateurs suisses sera effectuée auprès des autorités compétentes suisses si le point de départ de ces services se trouve en Suisse.
 
 <sup>2.</sup> Les demandes doivent être conformes au modèle établi par le règlement (UE) n° 361/2014.
 
@@ -1455,7 +1539,7 @@ Dans le cas d’un transport pour compte propre, l’attestation (ou une copie c
 
 ###### Art. 12 Assistance mutuelle et sanctions
 
-<sup>1.</sup> Les autorités compétentes des Parties contractantes se prêtent mutuellement assistance pour assurer l’application et le contrôle des dispositions prévues dans la présente annexe. Ils procèdent à des échanges d’informations par l’intermédiaire des points de contact nationaux mis en place conformément à l’art. 18 du règlement (CE) n° 1071/2009[^37].
+<sup>1.</sup> Les autorités compétentes des Parties contractantes se prêtent mutuellement assistance pour assurer l’application et le contrôle des dispositions prévues dans la présente annexe. Ils procèdent à des échanges d’informations par l’intermédiaire des points de contact nationaux mis en place conformément à l’art. 18 du règlement (CE) n° 1071/2009[^47].
 
 <sup>2.</sup>
 
@@ -1494,21 +1578,31 @@ Annexe 8
 
 | Pays | Accord signé le | Entrée en vigueur le | Conditions |
 |---|---|---|---|
-| Allemagne | 17.12.1953[^38] | 1.2.1954 | *art. 4 et 5* – selon le droit national– respect de la réciprocité |
-| Autriche | 22.10.1958[^39] | 4.4.1959 | *art. 6* – selon le droit national– respect de la réciprocité |
-| Belgique | 25.2.1975[^40] | 24.7.1975 | *art. 3* – selon le droit national |
-| Danemark | 27.8.1981[^41] | 25.3.1982 | *art. 3 et 5* – selon le droit national |
-| Espagne | 23.1.1963[^42] | 21.8.1963 | *art. 2 et 3* – autorisation expresse de l’autre Partie contractante– d’un commun accord (réciprocité) |
-| Finlande | 16.1.1980[^43] | 28.5.1981 | *art. 3* – selon le droit national |
-| France | 20.11.1951[^44] | 1.4.1952 | *Chap. II* – d’un commun accord– respect de la réciprocité |
-| Grèce | 8.8.1970[^45] | 6.9.1971 | *art. 2* – d’un commun accord (réciprocité) |
+| Allemagne | 17.12.1953[^48] | 01.02.1954 | Articles 4 et 5 – selon le droit national– respect de la réciprocité |
+| Autriche | 22.10.1958[^49] | 04.04.1959 | Article 6 – selon le droit national– respect de la réciprocité |
+| Belgique | 25.02.1975[^50] | 24.07.1975 | Article 3 – selon le droit national |
+| Bulgarie | 30.05.1974[^51] | 03.10.1974 | Article 3, paragraphe 2 – selon le droit national |
+| Croatie | 30.06.1995[^52] | 17.05.1996 | Article 3, paragraphe 4 – selon le droit national |
+| Danemark | 27.08.1981[^53] | 25.03.1982 | Articles 3 et 5 – selon le droit national |
+| Espagne | 23.01.1963[^54] | 21.08.1963 | Articles 2 et 3 – autorisation expresse de l’autre Partie contractante– d’un commun accord (réciprocité) |
+| Estonie | 25.06.1997[^55] | 27.08.1997 | Article 3 paragraphe 4 – selon le droit national– respect de la réciprocité |
+| Finlande | 16.01.1980[^56] | 28.05.1981 | Article 3 – selon le droit national |
+| France | 20.11.1951[^57] | 01.04.1952 | Chapitre II – d’un commun accord– respect de la réciprocité |
+| Grèce | 08.08.1970[^58] | 06.09.1971 | Article 2 – d’un commun accord (réciprocité) |
+| Hongrie | 16.01.1980[^59] | 24.08.1980 | Protocole à l’accord, chiffre 1, paragraphe 1 – autorisation expresse de l’autre Partie contractante |
 | Italie | – | – | Selon le droit national (pas d’accord bilatéral) |
 | Irlande | – | – | Selon le droit national (pas d’accord bilatéral) |
-| Luxembourg | 17.5.1972[^46] | 1.6.1972 | *art. 3* – selon le droit national |
-| Pays-Bas | 20.5.1952[^47] | 15.6.1952 | *Par. 2, ch. 2* – selon le droit national |
-| Portugal | 28.6.1973[^48] | 1.1.1974 | *Protocole à l’accord, ch. 5 et 6* – entente réciproque– réciprocité |
-| Royaume-Uni | 20.12.1974[^49] | 21.11.1975 | Selon le droit national (l’accord ne concerne que le transport des marchandises) |
-| Suède | 12.12.1973[^50] | 22.4.1974 | *art. 3* – selon le droit national |
+| Lettonie | 28.04.1998[^60] | 13.12.1998 | Article 3 paragraphe 4 – selon le droit national– respect de la réciprocité |
+| Lituanie | 26.05.1998[^61] | 15.01.2000 | Article 3 paragraphe 4 – selon le droit national– respect de la réciprocité |
+| Luxembourg | 17.05.1972[^62] | 01.06.1972 | Article 3 – selon le droit national |
+| Pays-Bas | 20.05.1952[^63] | 15.06.1952 | Paragraphe 2, chiffre 2 – selon le droit national |
+| Pologne | 31.01.1971[^64] | 13.09.1977 | Article 3, paragraphe 2 – selon le droit national |
+| Portugal | 28.06.1973[^65] | 01.01.1974 | Protocole à l’accord, chiffres 5 et 6 – entente réciproque– réciprocité |
+| République tchèque | 17.12.1975[^66] | 15.01.1976 | Article 3, paragraphe 3 – selon le droit national |
+| Roumanie | 02.09.1977[^67] | 30.03.1978 | Article 5 Autorisations contingentées pour le trafic triangulaire proprement dit. Le trafic triangulaire improprement dit est interdit. |
+| Slovaquie | 13.11.1997[^68] | 26.01.1998 | Article 3 paragraphe 4 – selon le droit national– respect de la réciprocité |
+| Slovénie | 15.10.1998[^69] | 06.07.1999 | Article 3, paragraphe 3 – selon le droit national |
+| Suède | 12.12.1973[^70] | 22.04.1974 | Article 3 – selon le droit national |
 
 Annexe 9
 
@@ -1573,7 +1667,7 @@ Les Parties contractantes déclarent que les dispositions de l’art. 38, par. 6
 
 ## Déclaration commune relative à de futures négociations additionnelles
 
-La Communauté européenne et la Confédération suisse déclarent leur intention d’engager des négociations en vue de conclure des accords dans les domaines d’intérêt commun tels que la mise à jour du Protocole 2[^51] de l’Accord de libre-échange de 1972, la participation suisse à certains programmes communautaires pour la formation, la jeunesse, les médias, les statistiques et l’environnement. Ces négociations devraient être préparées rapidement après la conclusion des négociations bilatérales actuelles.
+La Communauté européenne et la Confédération suisse déclarent leur intention d’engager des négociations en vue de conclure des accords dans les domaines d’intérêt commun tels que la mise à jour du Protocole 2[^71] de l’Accord de libre-échange de 1972, la participation suisse à certains programmes communautaires pour la formation, la jeunesse, les médias, les statistiques et l’environnement. Ces négociations devraient être préparées rapidement après la conclusion des négociations bilatérales actuelles.
 
 ## Déclaration relative à la participation de la Suisse aux comités
 
@@ -1586,7 +1680,7 @@ Le Conseil convient que les représentants de la Suisse participent en qualité 
 
 Ces comités se réunissent sans la présence des représentants de la Suisse lors des votes.
 
-En ce qui concerne les autres comités traitant des domaines couverts par les présents accords et pour lesquels la Suisse, soit a repris l’acquis communautaire, soit l’applique par équivalence, la Commission consultera les experts de la Suisse selon la formule de l’art. 100 de l’accord EEE[^52].
+En ce qui concerne les autres comités traitant des domaines couverts par les présents accords et pour lesquels la Suisse, soit a repris l’acquis communautaire, soit l’applique par équivalence, la Commission consultera les experts de la Suisse selon la formule de l’art. 100 de l’accord EEE[^72].
 
 ## Déclaration de la Suisse relative à l’utilisation des contingents (40 t)
 
@@ -1628,34 +1722,54 @@ Afin de faciliter le dédouanement aux points de passage routiers aux frontière
 [^19]: RS 0.741.619.136
 [^20]: RS 0.741.619.163
 [^21]: RS 0.741.619.172
-[^22]: RS 0.741.619.314
-[^23]: RS 0.741.619.332
-[^24]: RS 0.741.619.345
-[^25]: RS 0.741.619.349.1
-[^26]: RS 0.741.619.372
-[^27]: RS 0.741.619.518
-[^28]: RS 0.741.619.636
-[^29]: RS 0.741.619.654
-[^30]: RS 0.741.619.367
-[^31]: RS 0.741.619.714
-[^32]: La zone proche de la frontière est définie dans l’annexe 4 au compte rendu de la 5e réunion du Comité mixte institué dans le cadre de l’accord de 1992, tenue à Bruxelles le 2 avril 1998. En règle générale, il s’agit d’une zone ayant un rayon de 10 km mesuré à partir du bureau de douane.
-[^33]: La zone proche de la frontière est définie dans l’annexe 4 au compte rendu de la 5e réunion du Comité mixte institué dans le cadre de l’accord de 1992, tenue à Bruxelles le 2 avril 1998. En règle générale, il s’agit d’une zone ayant un rayon de 10 km mesuré à partir du bureau de douane.
-[^34]: Règlement (UE) n° 361/2014 de la Commission du 9 avril 2014 portant modalités d’application du règlement (CE) n° 1073/2009 du Parlement européen et du Conseil en ce qui concerne les documents relatifs aux transports internationaux de voyageurs effectués par autocar et autobus, et abrogeant le règlement (CE) n° 2121/98 de la Commission (JO L 107 du 10.4.2014, p. 39).
-[^35]: Règlement (CE) n° 1073/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes pour l’accès au marché international des services de transport par autocars et autobus, et modifiant le règlement (CE) n° 561/2006 (JO L 300 du 14.11.2009, p. 88), modifié en dernier lieu par le règlement (UE) n° 517/2013 du Conseil du 13 mai 2013 (JO L 158 du 10.6.2013, p. 1).
-[^36]: RS 745.11
-[^37]: Règlement (CE) n° 1071/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes sur les conditions à respecter pour exercer la profession de transporteur par route, et abrogeant la directive 96/26/CE du Conseil (JO L 300 du 14.11.2009, p. 51), modifié en dernier lieu par le règlement (UE) n° 517/2013 du Conseil du 13 mai 2013 (JO L 158 du 10.6.2013, p. 1).
-[^38]: RS 0.741.619.136
-[^39]: RS 0.741.619.163
-[^40]: RS 0.741.619.172
-[^41]: RS 0.741.619.314
-[^42]: RS 0.741.619.332
-[^43]: RS 0.741.619.345
-[^44]: RS 0.741.619.349.1
-[^45]: RS 0.741.619.372
-[^46]: RS 0.741.619.518
-[^47]: RS 0.741.619.636
-[^48]: RS 0.741.619.654
-[^49]: RS 0.741.619.367
-[^50]: RS 0.741.619.714
-[^51]: RS 0.632.401.2
-[^52]: FF 1992 IV 655
+[^22]: RS 0.741.619.214
+[^23]: RS 0.741.619.291
+[^24]: RS 0.741.619.314
+[^25]: RS 0.741.619.332
+[^26]: RS 0.741.619.334
+[^27]: RS 0.741.619.345
+[^28]: RS 0.741.619.349.1
+[^29]: RS 0.741.619.372
+[^30]: RS 0.741.619.418
+[^31]: RS 0.741.619.487
+[^32]: RS 0.741.619.516
+[^33]: RS 0.741.619.518
+[^34]: RS 0.741.619.636
+[^35]: RS 0.741.619.649
+[^36]: RS 0.741.619.654
+[^37]: RS 0.741.619.741
+[^38]: RS 0.741.619.663
+[^39]: RS 0.741.619.690
+[^40]: RS 0.741.619.691
+[^41]: RS 0.741.619.714
+[^42]: La zone proche de la frontière est définie dans l’annexe 4 au compte rendu de la 5e réunion du Comité mixte institué dans le cadre de l’accord de 1992, tenue à Bruxelles le 2 avril 1998. En règle générale, il s’agit d’une zone ayant un rayon de 10 km mesuré à partir du bureau de douane.
+[^43]: La zone proche de la frontière est définie dans l’annexe 4 au compte rendu de la 5e réunion du Comité mixte institué dans le cadre de l’accord de 1992, tenue à Bruxelles le 2 avril 1998. En règle générale, il s’agit d’une zone ayant un rayon de 10 km mesuré à partir du bureau de douane.
+[^44]: Règlement (UE) n° 361/2014 de la Commission du 9 avril 2014 portant modalités d’application du règlement (CE) n° 1073/2009 du Parlement européen et du Conseil en ce qui concerne les documents relatifs aux transports internationaux de voyageurs effectués par autocar et autobus, et abrogeant le règlement (CE) n° 2121/98 de la Commission (JO L 107 du 10.4.2014, p. 39).
+[^45]: Règlement (CE) n° 1073/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes pour l’accès au marché international des services de transport par autocars et autobus, et modifiant le règlement (CE) n° 561/2006 (JO L 300 du 14.11.2009, p. 88), modifié en dernier lieu par le règlement (UE) n° 517/2013 du Conseil du 13 mai 2013 (JO L 158 du 10.6.2013, p. 1).
+[^46]: RS 745.11
+[^47]: Règlement (CE) n° 1071/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes sur les conditions à respecter pour exercer la profession de transporteur par route, et abrogeant la directive 96/26/CE du Conseil (JO L 300 du 14.11.2009, p. 51), modifié en dernier lieu par le règlement (UE) n° 517/2013 du Conseil du 13 mai 2013 (JO L 158 du 10.6.2013, p. 1).
+[^48]: RS 0.741.619.136
+[^49]: RS 0.741.619.163
+[^50]: RS 0.741.619.172
+[^51]: RS 0.741.619.214
+[^52]: RS 0.741.619.291
+[^53]: RS 0.741.619.314
+[^54]: RS 0.741.619.332
+[^55]: RS 0.741.619.334
+[^56]: RS 0.741.619.345
+[^57]: RS 0.741.619.349.1
+[^58]: RS 0.741.619.372
+[^59]: RS 0.741.619.418
+[^60]: RS 0.741.619.487
+[^61]: RS 0.741.619.516
+[^62]: RS 0.741.619.518
+[^63]: RS 0.741.619.636
+[^64]: RS 0.741.619.649
+[^65]: RS 0.741.619.654
+[^66]: RS 0.741.619.741
+[^67]: RS 0.741.619.663
+[^68]: RS 0.741.619.690
+[^69]: RS 0.741.619.691
+[^70]: RS 0.741.619.714
+[^71]: RS 0.632.401.2
+[^72]: FF 1992 IV 655
