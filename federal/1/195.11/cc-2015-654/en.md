@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/654"
 title: "Ordinance of 7 October 2015 on Swiss Persons and Institutions Abroad (Swiss Abroad Ordinance, SAO)"
 short: "SAO"
 lang: "en"
-version: "2023-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/654/20231201/en/xml/fedlex-data-admin-ch-eli-cc-2015-654-20231201-en-xml-2.xml"
+version: "2024-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/654/20241215/en/xml/fedlex-data-admin-ch-eli-cc-2015-654-20241215-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on Swiss Persons and Institutions Abroad
 
 (Swiss Abroad Ordinance, SAO)
 
-of 7 October 2015 (Status as of 1 December 2023)
+of 7 October 2015 (Status as of 15 December 2024)
 
 The Swiss Federal Council,
 
@@ -434,9 +434,9 @@ If the Confederation, on the basis of the provisions set out in this Chapter, pr
 
 ### Section 1 Support Fund for Swiss Nationals Abroad
 
-###### Art. 43 Purpose
+###### Art. 43[^6] Purpose
 
-<sup>1</sup> A special fund (known as the Support Fund for Swiss Nationals Abroad) is provided for in Article 52 of the Financial Budget Act of 7 October 2005[^6]. It is made up of the special funds, donations and legacies referred to in the Annex, the purposes and requirements of which remain binding.
+<sup>1</sup> A special fund (known as the Support Fund for Swiss Nationals Abroad) is provided for in Article 52 of the Financial Budget Act of 7 October 2005[^7]. It is made up in particular of the special funds and donations referred to in the Annex, the purposes and requirements of which remain binding.
 
 <sup>2</sup> The Fund is designed to prevent or mitigate cases of hardship and need if Swiss nationals living abroad have no other means of support based on this Ordinance.
 
@@ -457,7 +457,7 @@ The Fund may pay benefits to:
 
 <sup>1</sup> The assets of the Fund are managed separately by the Federal Finance Administration.
 
-<sup>2</sup> The return on the Fund's assets is governed by Article 70 paragraph 2 of the Financial Budget Ordinance of 5 April 2006[^7].
+<sup>2</sup> The return on the Fund's assets is governed by Article 70 paragraph 2 of the Financial Budget Ordinance of 5 April 2006[^8].
 
 <sup>3</sup> The capital gains, interest yields and other revenues are allocated to the Fund annually.
 
@@ -595,9 +595,9 @@ In the event of child abductions, the FDFA may provide the following assistance 
 
 The provisions of the following agreements shall remain reserved:
 
-- a. European Convention of 20 May 1980[^8] on the Recognition and Enforcement of Decisions concerning Custody of Children and on Restoration of Custody of Children;
-- b. Convention of 25 October 1980[^9] on the Civil Aspects of International Child Abduction;
-- c. Hague Convention of 19 October 1996[^10] on the Protection of Children.
+- a. European Convention of 20 May 1980[^9] on the Recognition and Enforcement of Decisions concerning Custody of Children and on Restoration of Custody of Children;
+- b. Convention of 25 October 1980[^10] on the Civil Aspects of International Child Abduction;
+- c. Hague Convention of 19 October 1996[^11] on the Protection of Children.
 
 ###### Art. 56 Foreign legal proceedings (Art. 45 SAA)
 
@@ -724,11 +724,11 @@ Legalisation requests will be rejected, in particular if:
 - b. there is doubt about the authenticity of the seal or signature;
 - c. the risk of negative implications for Switzerland's image cannot automatically be ruled out, in particular where money laundering, capital flight or tax evasion is suspected;
 - d. documents with obviously dubious content are presented;
-- e. the document requires legalisation by means of apostille in accordance with the Hague Convention of 5 October 1961[^11] Abolishing the Requirement of Legalisation for Foreign Public Documents.
+- e. the document requires legalisation by means of apostille in accordance with the Hague Convention of 5 October 1961[^12] Abolishing the Requirement of Legalisation for Foreign Public Documents.
 
 ###### Art. 70 Certification of foreign decisions and documents regarding civil status
 
-The certification of foreign decisions and documents regarding civil status that are submitted to the representation to be forwarded to the competent Swiss civil status authorities for registration in the Swiss civil status register is, subject to international agreements, governed by Article 5 of the Ordinance of 28 April 2004[^12] on Civil Status.
+The certification of foreign decisions and documents regarding civil status that are submitted to the representation to be forwarded to the competent Swiss civil status authorities for registration in the Swiss civil status register is, subject to international agreements, governed by Article 5 of the Ordinance of 28 April 2004[^13] on Civil Status.
 
 ###### Art. 71 Certificate
 
@@ -776,20 +776,20 @@ The FDFA may issue provisions regarding the appointment, tasks and powers of hon
 
 The following legislation is repealed:
 
-- 1. Ordinance of 16 October 1991[^13] on the Political Rights of Swiss Nationals Living Abroad;
-- 2. Regulations of the Swiss Diplomatic and Consular Service of 24 November 1967[^14];
-- 3. Ordinance of 26 February 2003[^15] on Financial Support for Swiss Abroad Institutions;
-- 4. Ordinance of 4 November 2009[^16] on Social Assistance and Loans to Swiss Citizens Abroad.
+- 1. Ordinance of 16 October 1991[^14] on the Political Rights of Swiss Nationals Living Abroad;
+- 2. Regulations of the Swiss Diplomatic and Consular Service of 24 November 1967[^15];
+- 3. Ordinance of 26 February 2003[^16] on Financial Support for Swiss Abroad Institutions;
+- 4. Ordinance of 4 November 2009[^17] on Social Assistance and Loans to Swiss Citizens Abroad.
 
 ###### Art. 76 Amendment of other pieces of legislation
 
 The following legislation is amended as follows:
 
-…[^17]
+…[^18]
 
 ###### Art. 77 Transitional provision
 
-The cantons may submit applications for the reimbursement of costs in accordance with Article 3 of the Federal Act of 21 March 1973[^18] on Social Assistance and Loans to Swiss Citizens Abroad until 30 April 2016.
+The cantons may submit applications for the reimbursement of costs in accordance with Article 3 of the Federal Act of 21 March 1973[^19] on Social Assistance and Loans to Swiss Citizens Abroad until 30 April 2016.
 
 ###### Art. 78 Commencement
 
@@ -797,23 +797,23 @@ This Ordinance comes into force on 1 November 2015.
 
 Annex
 
-(Art. 43 para. 1 second sentence)
+(Art. 43 para. 1)
 
 # Support Fund for Swiss Nationals Abroad
 
-The Support Fund for Swiss Nationals Abroad is made up of the following special funds, donations and legacies:
+The Support Fund for Swiss Nationals Abroad is made up in particular of monies from the following special funds and donations:
 
 - 1. Legat Allemandi, Paris
 - 2. «Helvetia» benevolent society, Istanbul
 - 3. Donation from Jacques Vögeli, Sofia
-- 4. Donation from the «former Schweizerinnenheim, Frankfurt»
+- 4. Donation from the former «Schweizerinnenheim, Frankfurt»
 - 5. Testamentary donation from Hugo Bachmann, Düsseldorf
 - 6. Fund of the former Swiss association, Riga
 - 7. Fund of the former Swiss association, Warsaw
 - 8. Fund of the Swiss benevolent society, Prague
 - 9. Donation from the «Hilfskasse Helvetia», Belgrade
-- 10. Special fund of the «former Swiss Benevolent Society Helvetia, Shanghai»
-- 11. Fund of the «former Société de Bienfaisance Laurenço Marqués», Maputo
+- 10. Special fund of the former «Swiss Benevolent Society Helvetia, Shanghai»
+- 11. Fund of the former «Société de Bienfaisance Laurenço Marqués», Maputo
 - 12. Donation from the former «Association des Suisses de l‘Algérie»
 - 13. Fund of former Swiss association, Zagreb, Croatia
 - 14. G. A. Streiff Fund, Los Angeles
@@ -824,16 +824,17 @@ The Support Fund for Swiss Nationals Abroad is made up of the following special 
 [^3]: Repealed by No III of the FA of 25 Oct., with effect from 1 Dec. 2023 (AS 2023 636).
 [^4]: Amended by No III of the FA of 25 Oct. 2023, in force since 1 Dec. 2023 (AS 2023 636).
 [^5]: SR 210
-[^6]: SR 611.0
-[^7]: SR 611.01
-[^8]: SR 0.211.230.01
-[^9]: SR 0.211.230.02
-[^10]: SR 0.211.231.011
-[^11]: SR 0.172.030.4
-[^12]: SR 211.112.2
-[^13]: [AS 1991 2391, 2002 1758, 2007 4477 No IV 4]
-[^14]: [AS 1967 1994, 1978 1402, 2004 2915 Art. 99 para. 2, 2007 4477 No IV 8, 2015 357 No II]
-[^15]: [AS 2003 505, 2009 6425]
-[^16]: [AS 2009 5861, 2014 3789 No I 6]
-[^17]: The amendments may be consulted under AS 2015 3879.
-[^18]: SR 852.1
+[^6]: Amended by No I of the O of 13 Nov. 2024, in force since 15 Dec. 2024 (AS 2024 691).
+[^7]: SR 611.0
+[^8]: SR 611.01
+[^9]: SR 0.211.230.01
+[^10]: SR 0.211.230.02
+[^11]: SR 0.211.231.011
+[^12]: SR 0.172.030.4
+[^13]: SR 211.112.2
+[^14]: [AS 1991 2391, 2002 1758, 2007 4477 No IV 4]
+[^15]: [AS 1967 1994, 1978 1402, 2004 2915 Art. 99 para. 2, 2007 4477 No IV 8, 2015 357 No II]
+[^16]: [AS 2003 505, 2009 6425]
+[^17]: [AS 2009 5861, 2014 3789 No I 6]
+[^18]: The amendments may be consulted under AS 2015 3879.
+[^19]: SR 852.1
