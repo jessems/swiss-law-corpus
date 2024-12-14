@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/654"
 title: "Verordnung vom 7. Oktober 2015 über Schweizer Personen und Institutionen im Ausland (Auslandschweizerverordnung, V-ASG)"
 short: "V-ASG"
 lang: "de"
-version: "2023-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/654/20231201/de/xml/fedlex-data-admin-ch-eli-cc-2015-654-20231201-de-xml-3.xml"
+version: "2024-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/654/20241215/de/xml/fedlex-data-admin-ch-eli-cc-2015-654-20241215-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Schweizer Personen und Institutionen <br>im Ausland
 
 (Auslandschweizerverordnung, V-ASG)
 
-vom 7. Oktober 2015 (Stand am 1. Dezember 2023)
+vom 7. Oktober 2015 (Stand am 15. Dezember 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -432,9 +432,9 @@ Leistet der Bund aufgrund der Bestimmungen dieses Kapitels Sozialhilfe an eine P
 
 ### 1. Abschnitt: «Hilfsfonds Schweizer Staatsangehörige im Ausland»
 
-###### Art. 43 Zweck
+###### Art. 43[^6] Zweck
 
-<sup>1</sup> Unter dem Namen «Hilfsfonds Schweizer Staatsangehörige im Ausland» (Fonds) besteht ein Spezialfonds im Sinne von Artikel 52 des Finanzhaushaltsgesetzes vom 7. Oktober 2005[^6]. Er setzt sich zusammen aus den im Anhang genannten Spezialfonds, Schenkungen und Vermächtnissen, deren Zwecke und Auflagen für ihn verbindlich bleiben.
+<sup>1</sup> Unter dem Namen «Hilfsfonds Schweizer Staatsangehörige im Ausland» (Fonds) besteht ein Spezialfonds im Sinne von Artikel 52 des Finanzhaushaltsgesetzes vom 7. Oktober 2005[^7]. Er setzt sich insbesondere aus den im Anhang genannten Spezialfonds und Zuwendungen zusammen, deren Zwecke und Auflagen für ihn verbindlich bleiben.
 
 <sup>2</sup> Der Fonds dient der Vermeidung oder Milderung von Härtefällen und Fällen von Bedürftigkeit, wenn Auslandschweizerinnen und -schweizer gestützt auf diese Verordnung nicht anderweitig unterstützt werden können.
 
@@ -455,7 +455,7 @@ Leistungen des Fonds können ausgerichtet werden an:
 
 <sup>1</sup> Das Vermögen des Fonds wird von der Eidgenössischen Finanzverwaltung separat verwaltet.
 
-<sup>2</sup> Die Verzinsung des Fondsvermögens richtet sich nach Artikel 70 Absatz 2 der Finanzhaushaltverordnung vom 5. April 2006[^7].
+<sup>2</sup> Die Verzinsung des Fondsvermögens richtet sich nach Artikel 70 Absatz 2 der Finanzhaushaltverordnung vom 5. April 2006[^8].
 
 <sup>3</sup> Die Kapitalgewinne, Zinserträge und die übrigen Erlöse werden dem Fonds jährlich zur Verfügung gestellt.
 
@@ -593,9 +593,9 @@ Bei Kindesentführungen können die Hilfeleistungen des EDA an den betroffenen E
 
 Die Bestimmungen der folgenden Übereinkommen bleiben vorbehalten:
 
-- a. Europäisches Übereinkommen vom 20. Mai 1980[^8] über die Anerkennung und Vollstreckung von Entscheiden über das Sorgerecht für Kinder und die Wiederherstellung des Sorgerechts;
-- b. Übereinkommen vom 25. Oktober 1980[^9] über die zivilrechtlichen Aspekte internationaler Kindesentführung;
-- c. Haager Kindesschutzübereinkommen vom 19. Oktober 1996[^10].
+- a. Europäisches Übereinkommen vom 20. Mai 1980[^9] über die Anerkennung und Vollstreckung von Entscheiden über das Sorgerecht für Kinder und die Wiederherstellung des Sorgerechts;
+- b. Übereinkommen vom 25. Oktober 1980[^10] über die zivilrechtlichen Aspekte internationaler Kindesentführung;
+- c. Haager Kindesschutzübereinkommen vom 19. Oktober 1996[^11].
 
 ###### Art. 56 Rechtliche Verfahren im Ausland (Art. 45 ASG)
 
@@ -722,11 +722,11 @@ Die Beglaubigung wird insbesondere verweigert, wenn:
 - b. Zweifel an der Echtheit von Stempel oder Unterschrift bestehen;
 - c. das Risiko negativer Auswirkungen auf das Image der Schweiz nicht ohne weiteres ausgeschlossen werden kann, insbesondere bei Verdacht auf Geldwäscherei, Kapital- oder Steuerflucht;
 - d. Schriftstücke offensichtlich zweifelhaften Inhalts vorgelegt werden;
-- e. die Beglaubigung des Schriftstücks mittels Apostille gemäss Übereinkommen vom 5. Oktober 1961[^11] zur Befreiung ausländischer öffentlicher Urkunden von der Beglaubigung zu erfolgen hat.
+- e. die Beglaubigung des Schriftstücks mittels Apostille gemäss Übereinkommen vom 5. Oktober 1961[^12] zur Befreiung ausländischer öffentlicher Urkunden von der Beglaubigung zu erfolgen hat.
 
 ###### Art. 70 Beglaubigung ausländischer Entscheidungen und Urkunden über den Zivilstand
 
-Die Beglaubigung von ausländischen Entscheidungen und Urkunden über den Zivilstand, die der Vertretung zur Übermittlung an die zuständigen schweizerischen Zivilstandbehörden zum Zweck der Beurkundung im schweizerischen Personenstandsregister eingereicht werden, richtet sich unter Vorbehalt völkerrechtlicher Verträge nach Artikel 5 der Zivilstandsverordnung vom 28. April 2004[^12].
+Die Beglaubigung von ausländischen Entscheidungen und Urkunden über den Zivilstand, die der Vertretung zur Übermittlung an die zuständigen schweizerischen Zivilstandbehörden zum Zweck der Beurkundung im schweizerischen Personenstandsregister eingereicht werden, richtet sich unter Vorbehalt völkerrechtlicher Verträge nach Artikel 5 der Zivilstandsverordnung vom 28. April 2004[^13].
 
 ###### Art. 71 Bestätigung
 
@@ -774,20 +774,20 @@ Das EDA kann Bestimmungen über die Ernennung und die Aufgaben und Befugnisse vo
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 16. Oktober 1991[^13] über die politischen Rechte der Auslandschweizer;
-- 2. Reglement des schweizerischen diplomatischen und konsularischen Dienstes vom 24. November 1967[^14];
-- 3. Verordnung vom 26. Februar 2003[^15] über die finanzielle Unterstützung von Auslandschweizer Institutionen;
-- 4. Verordnung vom 4. November 2009[^16] über Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland.
+- 1. Verordnung vom 16. Oktober 1991[^14] über die politischen Rechte der Auslandschweizer;
+- 2. Reglement des schweizerischen diplomatischen und konsularischen Dienstes vom 24. November 1967[^15];
+- 3. Verordnung vom 26. Februar 2003[^16] über die finanzielle Unterstützung von Auslandschweizer Institutionen;
+- 4. Verordnung vom 4. November 2009[^17] über Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland.
 
 ###### Art. 76 Änderung anderer Erlasse
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^17]
+…[^18]
 
 ###### Art. 77 Übergangsbestimmung
 
-Die Kantone können Anträge auf Rückvergütung von Kosten nach Artikel 3 des Bundesgesetzes vom 21. März 1973[^18] über Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland noch bis zum 30. April 2016 einreichen.
+Die Kantone können Anträge auf Rückvergütung von Kosten nach Artikel 3 des Bundesgesetzes vom 21. März 1973[^19] über Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland noch bis zum 30. April 2016 einreichen.
 
 ###### Art. 78 Inkrafttreten
 
@@ -795,24 +795,24 @@ Diese Verordnung tritt am 1. November 2015 in Kraft.
 
 Anhang
 
-(Art. 43 Abs. 1 zweiter Satz)
+(Art. 43 Abs. 1)
 
 # «Hilfsfonds Schweizer Staatsangehörige im Ausland»
 
-Der «Hilfsfonds Schweizer Staatsangehörige im Ausland» setzt sich aus den folgenden Spezialfonds, Schenkungen und Vermächtnissen zusammen:
+Der «Hilfsfonds Schweizer Staatsangehörige im Ausland» setzt sich insbesondere aus den Finanzmitteln aus den folgenden Spezialfonds und aus den folgenden Zuwendungen zusammen:
 
 - 1. Legat Allemandi, Paris
 - 2. Hilfsverein «Helvetia», Istanbul
 - 3. Schenkung Jacques Vögeli, Sofia
-- 4. Schenkung «ehemaliges Schweizerinnenheim, Frankfurt»
+- 4. Schenkung ehemaliges Schweizerinnenheim, Frankfurt
 - 5. Testamentarische Schenkung Hugo Bachmann, Düsseldorf
 - 6. Fonds ehemaliger Schweizerverein, Riga
 - 7. Fonds ehemaliger Schweizerverein, Warschau
 - 8. Fonds Schweizer Hilfsverein, Prag
-- 9. Donation «Hilfskasse Helvetia», Belgrad
-- 10. Spezialfonds «ehemalige Swiss Benevolent Society Helvetia, Shanghai»
-- 11. Fonds «ehemalige Société de Bienfaisance Laurenço Marqués», Maputo
-- 12. Schenkung ancienne «Association des Suisses de l‘Algérie»
+- 9. Schenkung «Hilfskasse Helvetia», Belgrad
+- 10. Spezialfonds ehemalige «Swiss Benevolent Society Helvetia», Shanghai
+- 11. Fonds ehemalige «Société de Bienfaisance Laurenço Marqués», Maputo
+- 12. Schenkung ehemalige «Association des Suisses de l’Algérie»
 - 13. Fonds ehemaliger Schweizer Verein Kroatien, Zagreb
 - 14. G. A. Streiff Fonds, Los Angeles
 - 15. Hilfsfonds für Auslandschweizer und Rückwanderer des Bundesamtes für Justiz
@@ -822,16 +822,17 @@ Der «Hilfsfonds Schweizer Staatsangehörige im Ausland» setzt sich aus den fol
 [^3]: Aufgehoben durch Ziff. III des BG vom 25. Okt., mit Wirkung seit 1. Dez. 2023 (AS 2023 636).
 [^4]: Fassung gemäss Ziff. III des BG vom 25. Okt. 2023, in Kraft seit 1. Dez. 2023 (AS 2023 636).
 [^5]: SR 210
-[^6]: SR 611.0
-[^7]: SR 611.01
-[^8]: SR 0.211.230.01
-[^9]: SR 0.211.230.02
-[^10]: SR 0.211.231.011
-[^11]: SR 0.172.030.4
-[^12]: SR 211.112.2
-[^13]: [AS 1991 2391, 2002 1758, 2007 4477 Ziff. IV 4]
-[^14]: [AS 1967 1994, 1978 1402, 2004 2915 Art. 99 Abs. 2, 2007 4477 Ziff. IV 8, 2015 357 Ziff. II]
-[^15]: [AS 2003 505, 2009 6425]
-[^16]: [AS 2009 5861, 2014 3789 Ziff. I 6]
-[^17]: Die Änd. können unter AS 2015 3879 konsultiert werden.
-[^18]: SR 852.1
+[^6]: Fassung gemäss Ziff. I der V vom 13. Nov. 2024, in Kraft seit 15. Dez. 2024 (AS 2024 691).
+[^7]: SR 611.0
+[^8]: SR 611.01
+[^9]: SR 0.211.230.01
+[^10]: SR 0.211.230.02
+[^11]: SR 0.211.231.011
+[^12]: SR 0.172.030.4
+[^13]: SR 211.112.2
+[^14]: [AS 1991 2391; 2002 1758; 2007 4477 Ziff. IV 4]
+[^15]: [AS 1967 1994; 1978 1402; 2004 2915 Art. 99 Abs. 2; 2007 4477 Ziff. IV 8; 2015 357 Ziff. II]
+[^16]: [AS 2003 505; 2009 6425]
+[^17]: [AS 2009 5861; 2014 3789 Ziff. I 6]
+[^18]: Die Änd. können unter AS 2015 3879 konsultiert werden.
+[^19]: SR 852.1
