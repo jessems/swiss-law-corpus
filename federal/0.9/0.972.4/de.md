@@ -4,8 +4,8 @@ sr: "0.972.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/397_397_397"
 title: "Übereinkommen vom 8. April 1959 zur Errichtung der Interamerikanischen Entwicklungsbank (mit Anhängen)"
 lang: "de"
-version: "1989-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/397_397_397/19890801/de/xml/fedlex-data-admin-ch-eli-cc-1977-397_397_397-19890801-de-xml-2.xml"
+version: "2024-12-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/397_397_397/20241216/de/xml/fedlex-data-admin-ch-eli-cc-1977-397_397_397-20241216-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -29,7 +29,7 @@ In Kraft getreten für die Schweiz am 9. Juli 1976
 
 Geändert mit Wirkung am 27. April 1977
 
-(Stand am 1. August 1989)
+(Stand am 16. Dezember 2024)
 
 Die Staaten, in deren Namen dieses Übereinkommen unterzeichnet wird, vereinbaren, die Interamerikanische Entwicklungsbank zu gründen, die nach Massgabe folgender Bestimmungen tätig wird:
 
@@ -46,7 +46,7 @@ a) Zur Erfüllung ihres Zweckes hat die Bank folgende Aufgaben:
 - i) den Einsatz öffentlichen und privaten Kapitals für Entwicklungszwecke zu fördern;
 - ii) ihr eigenes Kapital, von ihr auf den Geld- und Kapitalmärkten aufgenommene Gelder und sonstige zur Verfügung stehende Mittel zur Finanzierung der Entwicklung der Mitgliedstaaten zu verwenden, wobei diejenigen Darlehen und Garantien Vorrang geniessen, die am wirksamsten zu ihrem wirtschaftlichen Wachstum beitragen;
 - iii) private Kapitalanlagen in Vorhaben, Unternehmungen und Tätigkeiten zu fördern, die zur wirtschaftlichen Entwicklung beitragen, und private Kapitalanlagen zu ergänzen, wenn privates Kapital zu angemessenen Bedingungen nicht zur Verfügung steht;
-- iv) mit den Mitgliedstaaten zusammenzuarbeiten, um deren Entwicklungspolitik auf eine bessere Nutzung ihrer Hilfsquellen auszurichten, und zwar in einer Weise, die zur Zielsetzung gerecht wird, die gegenseitige Ergänzung ihrer Volkswirtschaften und das geordnete Wachstum ihres Aussenhandels zu fördern, und
+- iv) mit den Mitgliedstaaten zusammenzuarbeiten, um deren Entwicklungspolitik auf eine bessere Nutzung ihrer Hilfsquellen auszurichten, und zwar in einer Weise, die zur Zielsetzung gerecht wird, die gegenseitige Ergänzung ihrer Volkswirtschaften und das geordnete Wachstum ihres Aussenhandels zu fördern; und
 - v) bei der Vorbereitung, Finanzierung und Durchführung von Entwicklungsplänen und -projekten technische Hilfe zu leisten, wobei diese die Abklärung von Prioritäten und die Ausarbeitung von Vorschlägen für einzelne Vorhaben einschliesst.
 
 b) Bei der Erfüllung ihrer Aufgaben arbeitet die Bank soweit wie möglich mit nationalen und internationalen Institutionen und mit privaten Kapitalgebern zusammen.
@@ -71,16 +71,16 @@ a) Das genehmigte ordentliche Stammkapital der Bank beträgt zunächst achthunde
 
 b) Das genehmigte ordentliche Stammkapital zerfällt in eingezahlte Anteile und abrufbare Anteile. Der Gegenwert von vierhundert Millionen US-Dollar ($400 000 000) ist einzuzahlen, und vierhundertfünfzig Millionen US-Dollar ($450 000 000) sind für die in Abschnitt 4 Buchstabe a Ziffer ii genannten Zwecke abrufbar.
 
-c) Das ordentliche Stammkapital nach Buchstabe a ist um fünfhundert Millionen US-Dollar ($500 000 000) mit dem Gewicht und Feingehalt vom 1. Januar 1959 zu erhöhen,
+c) Das ordentliche Stammkapital nach Buchstabe a ist um fünfhundert Millionen US-Dollar ($500 000 000) mit dem Gewicht und Feingehalt vom 1. Januar 1959 zu erhöhen:
 
-- i) sofern der nach Abschnitt 4 für die Einzahlung aller Zeichnungen gesetzte Termin verstrichen ist und
+- i) sofern der nach Abschnitt 4 für die Einzahlung aller Zeichnungen gesetzte Termin verstrichen ist; und
 - ii) sofern der Gouverneursrat auf einer so bald wie möglich nach dem unter Ziffer i erwähnten Zeitpunkt abgehaltenen ordentlichen oder ausserordentlichen Tagung die erwähnte Erhöhung um fünfhundert Millionen US-Dollar ($500 000 000) mit einer Mehrheit von drei Vierteln der Gesamtstimmenzahl der Mitgliedstaaten genehmigt hat.
 
 d) Die Erhöhung des Stammkapitals nach Buchstabe c erfolgt in der Form abrufbaren Kapitals.
 
 e)[^4] Ungeachtet der Buchstaben c und d und vorbehaltlich des Artikels VIII Abschnitt 4 Buchstabe b kann das genehmigte ordentliche Stammkapital erhöht werden, wenn der Gouverneursrat dies für ratsam hält; die Art der Erhöhung wird mit Dreiviertelmehrheit der Gesamtstimmenzahl der Mitgliedstaaten einschliesslich einer Dreiviertelmehrheit aller Gouverneure, die eine Zweidrittelmehrheit der Gouverneure der regionalen Mitglieder umfassen muss, beschlossen.
 
-f) ...[^5]
+f) …[^5]
 
 ## Abschnitt 3 Zeichnung von Anteilen
 
@@ -94,7 +94,7 @@ d) Die Haftung der Mitgliedstaaten auf Grund der Anteile am ordentlichen Kapital
 
 e) Die Anteile am ordentlichen Stammkapital dürfen weder verpfändet noch belastet werden, und sie sind nur auf die Bank übertragbar.
 
-f) ...[^8]
+f) …[^8]
 
 ## Abschnitt 4 Einzahlung der gezeichneten Beträge
 
@@ -107,9 +107,9 @@ a) Die Einzahlung der gezeichneten Beträge des ordentlichen Stammkapitals der B
 
 b) Jede Zahlung eines Mitglieds in seiner Landeswährung nach Buchstabe a Ziffer i erfolgt in einem Betrag, der nach Auffassung der Bank dem vollen Wert des zahlbaren Teils der Zeichnung in US-Dollar mit dem Gewicht und Feingehalt vom 1. Januar 1959 entspricht. Die Erstzahlung erfolgt in einem Betrag, den das Mitglied auf Grund dieser Bestimmungen für angemessen hält, unterliegt jedoch einer binnen 60 Tagen nach dem Fälligkeitsdatum durchzuführenden Berichtigung, wenn eine solche nach Feststellung der Bank zur Erreichung des vollen Dollargegenwerts nach Massgabe dieses Buchstabens erforderlich ist.
 
-c) Sofern nicht der Gouverneursrat mit Dreiviertelmehrheit der Gesamtstimmenzahl der Mitgliedstaaten etwas anderes beschliesst, setzt die Haftung der Mitglieder für die Zahlung der zweiten und dritten Rate des eingezahlten Teils ihrer Zeichnungen auf das Stammkapital voraus, dass nicht weniger als 90 Prozent der Gesamtverpflichtungen der Mitglieder für
+c) Sofern nicht der Gouverneursrat mit Dreiviertelmehrheit der Gesamtstimmenzahl der Mitgliedstaaten etwas anderes beschliesst, setzt die Haftung der Mitglieder für die Zahlung der zweiten und dritten Rate des eingezahlten Teils ihrer Zeichnungen auf das Stammkapital voraus, dass nicht weniger als 90 Prozent der Gesamtverpflichtungen der Mitglieder für:
 
-- i) die erste bzw. zweite Rate des eingezahlten Teils der Zeichnungen und
+- i) die erste bzw. zweite Rate des eingezahlten Teils der Zeichnungen; und
 - ii) die Erstzahlung und alle früheren Abrufe auf die Zeichnungsquoten für den Fonds
 
 gezahlt sind.
@@ -155,7 +155,7 @@ Die Bestände und Einrichtungen der Bank werden ausschliesslich zur Erfüllung d
 Vorbehaltlich der in diesem Artikel festgesetzten Bedingungen kann die Bank jedem Mitglied, jeder seiner Dienststellen oder Gebietskörperschaften und jedem Unternehmen im Hoheitsgebiet eines Mitglieds sowie der Karibischen Entwicklungsbank auf folgende Weise Darlehen gewähren oder garantieren:[^15]
 
 - i) durch Gewährung von oder Beteiligung an direkten Darlehen aus Mitteln, die dem uneingeschränkt verfügbaren eingezahlten ordentlichen Kapital und – unter Vorbehalt des Abschnitts 13 – ihren Reserven und nicht ausgeschütteten Überschüssen entsprechen, oder aus den uneingeschränkt verfügbaren Mitteln des Fonds;
-- ii) durch Gewährung von oder Beteiligung an direkten Darlehen aus Mitteln, welche die Bank auf dem Kapitalmarkt oder im Wege der Kreditaufnahme beschafft oder auf andere Weise erworben hat, um sie in ihre ordentlichen Kapitalmittel oder die Mittel des Fonds einzubringen, und[^16]
+- ii) durch Gewährung von oder Beteiligung an direkten Darlehen aus Mitteln, welche die Bank auf dem Kapitalmarkt oder im Wege der Kreditaufnahme beschafft oder auf andere Weise erworben hat, um sie in ihre ordentlichen Kapitalmittel oder die Mittel des Fonds einzubringen; und[^16]
 - iii) durch die mit Hilfe der ordentlichen Kapitalmittel[^17] oder der Mittel des Fonds übernommenen Teil- oder Gesamtgarantien für Darlehen, die – ausser in Sonderfällen – von privaten Anlegern gewährt worden sind.
 
 ## Abschnitt 5[^18] Grenzen der Geschäftstätigkeit
@@ -169,7 +169,7 @@ b) Werden Darlehen aus Mitteln gewährt, welche die Bank durch Kreditaufnahme be
 Bei der Gewährung von oder Beteiligung an direkten Darlehen kann die Bank Finanzierungsmittel wie folgt zur Verfügung stellen:
 
 - a) indem sie dem Darlehensnehmer die zur Deckung des Devisenaufwands für das betreffende Vorhaben erforderlichen Währungen der Mitglieder mit Ausnahme der Währung des Mitglieds zur Verfügung stellt, in dessen Hoheitsgebiet das Vorhaben durchgeführt werden soll;
-- [tab] (b)[^20] indem sie Finanzierungsmittel für die mit den Zwecken des Darlehens zusammenhängenden Ausgaben im Hoheitsgebiet des Staates, in dem das Vorhaben durchgeführt werden soll, zur Verfügung stellt. Nur in Sonderfällen, insbesondere wenn das Vorhaben mittelbar eine Erhöhung der Devisennachfrage in jenem Staat nach sich zieht, werden die von der Bank gewährten Finanzierungsmittel zur Deckung örtlicher Ausgaben in Gold oder in anderen Währungen als der Landeswährung des betreffenden Staates zur Verfügung gestellt; in diesem Fall dürfen die von der Bank für diesen Zweck zur Verfügung gestellten Finanzierungsmittel einen vertretbaren Teil der dem Darlehensnehmer entstehenden örtlichen Ausgaben nicht übersteigen.
+- b)[^20] indem sie Finanzierungsmittel für die mit den Zwecken des Darlehens zusammenhängenden Ausgaben im Hoheitsgebiet des Staates, in dem das Vorhaben durchgeführt werden soll, zur Verfügung stellt. Nur in Sonderfällen, insbesondere wenn das Vorhaben mittelbar eine Erhöhung der Devisennachfrage in jenem Staat nach sich zieht, werden die von der Bank gewährten Finanzierungsmittel zur Deckung örtlicher Ausgaben in Gold oder in anderen Währungen als der Landeswährung des betreffenden Staates zur Verfügung gestellt; in diesem Fall dürfen die von der Bank für diesen Zweck zur Verfügung gestellten Finanzierungsmittel einen vertretbaren Teil der dem Darlehensnehmer entstehenden örtlichen Ausgaben nicht übersteigen.
 
 ## Abschnitt 7 Vorschriften und Bedingungen für die Darlehensgewährung oder die Übernahme von Garantien
 
@@ -179,7 +179,7 @@ a) Die Bank kann unter Beachtung folgender Vorschriften und Bedingungen Darlehen
 - ii) bei der Beurteilung eines Darlehens- oder Garantiegesuchs hat die Bank zu berücksichtigen, ob der Darlehensnehmer in der Lage ist, das Darlehen aus privaten Finanzierungsquellen zu Bedingungen zu erhalten, die der Bank in Anbetracht aller sachdienlichen Faktoren als dem Empfänger zumutbar erscheinen;
 - iii) bei der Gewährung eines Darlehens oder einer Darlehensgarantie hat die Bank gebührend zu berücksichtigen, ob die Aussicht besteht, dass der Darlehensnehmer und gegebenenfalls sein Bürge ihre Verpflichtungen aus dem Darlehensvertrag erfüllen können;
 - iv) der Zinssatz, die sonstigen Lasten und die Termine für die Rückzahlung des Kapitals müssen nach Auffassung der Bank dem betreffenden Vorhaben angemessen sein;
-- v) bei der Gewährung einer Garantie für ein von anderen Kapitalgebern gewährtes Darlehen muss die Bank eine angemessene Risikovergütung erhalten und
+- v) bei der Gewährung einer Garantie für ein von anderen Kapitalgebern gewährtes Darlehen muss die Bank eine angemessene Risikovergütung erhalten; und
 - vi) die von der Bank gewährten Darlehen oder übernommenen Garantien haben in erster Linie der Finanzierung bestimmter Projekte zu dienen, einschliesslich solcher, die Teil eines nationalen oder regionalen Entwicklungsprogramms sind. Die Bank kann jedoch Sammeldarlehen an Entwicklungsinstitutionen oder ähnliche Einrichtungen der Mitglieder gewähren oder garantieren, damit diese die Finanzierung bestimmter Entwicklungsprojekte ermöglichen, deren Finanzbedarf im Einzelfall nach Auffassung der Bank zu gering ist, um eine direkte Überwachung durch die Bank zu rechtfertigen.
 
 b) Die Bank sieht von der Finanzierung eines Vorhabens im Hoheitsgebiet eines Mitglieds ab, wenn dieses Mitglied dagegen Einspruch erhebt.
@@ -192,7 +192,7 @@ b) Die Bank kann an die Gewährung von Darlehen oder Garantien alle von ihr für
 
 ## Abschnitt 9 Verwendung der von der Bank gewährten oder garantierten Darlehen
 
-a) Vorbehältlich des Artikels V Abschnitt 1 macht es die Bank nicht zur Bedingung, dass die Darlehensmittel im Hoheitsgebiet eines bestimmten Staates ausgegeben werden oder dass diese Mittel in den Hoheitsgebieten eines oder mehrerer bestimmter Mitglieder nicht ausgegeben werden; jedoch kann im Rahmen einer Erhöhung der Bankmittel die Frage der Beschränkung von Beschaffungen durch die Bank oder durch ein Mitglied in bezug auf diejenigen Mitglieder, die sich an einer Erhöhung zu den vom Gouverneursrat festgelegten Bedingungen nicht beteiligen, vom Gouverneursrat entschieden werden.
+a) Vorbehältlich des Artikels V Abschnitt 1 macht es die Bank nicht zur Bedingung, dass die Darlehensmittel im Hoheitsgebiet eines bestimmten Staates ausgegeben werden oder dass diese Mittel in den Hoheitsgebieten eines oder mehrerer bestimmter Mitglieder nicht ausgegeben werden; jedoch kann im Rahmen einer Erhöhung der Bankmittel die Frage der Beschränkung von Beschaffungen durch die Bank oder durch ein Mitglied in Bezug auf diejenigen Mitglieder, die sich an einer Erhöhung zu den vom Gouverneursrat festgelegten Bedingungen nicht beteiligen, vom Gouverneursrat entschieden werden.
 
 b) Die Bank trifft alle erforderlichen Massnahmen, um sicherzustellen, dass die Mittel aller Darlehen, welche die Bank gewährt oder garantiert oder an denen sie sich beteiligt, nur für die Zwecke, für die das Darlehen gewährt wurde, und unter gebührender Berücksichtigung von Wirtschaftlichkeits- und Leistungsfähigkeitserwägungen verwendet werden.
 
@@ -200,7 +200,7 @@ b) Die Bank trifft alle erforderlichen Massnahmen, um sicherzustellen, dass die 
 
 Verträge über direkte Darlehen, die von der Bank gemäss Abschnitt 4 geschlossen werden, legen folgendes fest:
 
-- a) alle Bedingungen in bezug auf jedes Darlehen, u. a. Bestimmungen über die Zahlung von Kapital, Zinsen und sonstigen Lasten, Fälligkeits- und Zahlungstermine, und
+- a) alle Bedingungen in Bezug auf jedes Darlehen, u. a. Bestimmungen über die Zahlung von Kapital, Zinsen und sonstigen Lasten, Fälligkeits- und Zahlungstermine; und
 - b) die Währung oder Währungen, in denen Zahlungen an die Bank zu erfolgen haben.
 
 ## Abschnitt 11 Garantien
@@ -247,9 +247,9 @@ d) Die Zahlung der Quoten wird auf folgende Weise vorgenommen:
 
 e) Jede Zahlung eines Mitglieds in seiner Landeswährung nach Buchstabe d erfolgt in einem Betrag, der nach Auffassung der Bank dem vollen Wert des zahlbaren Teils der Quote in US-Dollar mit dem Gewicht und Feingehalt vom 1. Januar 1959 entspricht. Die Erstzahlung erfolgt in einem Betrag, den das Mitglied auf Grund dieser Bestimmungen für angemessen hält; er unterliegt jedoch einer binnen 60 Tagen nach dem Fälligkeitsdatum durchzuführenden Berichtigung, wenn eine solche nach Feststellung der Bank zur Erreichung des vollen Dollargegenwerts nach Massgabe dieses Buchstabens erforderlich ist.
 
-f) Sofern nicht der Gouverneursrat mit Dreiviertelmehrheit der Gesamtstimmenzahl der Mitgliedstaaten etwas anderes beschliesst, setzt die Haftung der Mitglieder für die Zahlung auf einen Abruf des nicht eingezahlten Teils ihrer Zeichnungsquoten für den Fonds voraus, dass nicht weniger als 90 Prozent der Gesamtverpflichtungen der Mitglieder für
+f) Sofern nicht der Gouverneursrat mit Dreiviertelmehrheit der Gesamtstimmenzahl der Mitgliedstaaten etwas anderes beschliesst, setzt die Haftung der Mitglieder für die Zahlung auf einen Abruf des nicht eingezahlten Teils ihrer Zeichnungsquoten für den Fonds voraus, dass nicht weniger als 90 Prozent der Gesamtverpflichtungen der Mitglieder für:
 
-- i) die Erstzahlung und alle früheren Abrufe solcher Quotenzeichnungen auf den Fonds und
+- i) die Erstzahlung und alle früheren Abrufe solcher Quotenzeichnungen auf den Fonds; und
 - ii) alle für den eingezahlten Teil der Zeichnungen auf das Stammkapital der Bank fälligen Raten
 
 gezahlt sind.
@@ -260,7 +260,7 @@ h) In diesem Übereinkommen bezeichnet der Ausdruck «Mittel des Fonds» folgend
 
 - i) Beiträge der Mitglieder nach den Buchstaben c und g;
 - ii)[^22] alle durch Kreditaufnahme aufgebrachten Mittel, auf welche die in Artikel II Abschnitt 4 Buchstabe a Ziffer ii vorgesehene Verpflichtung keine Anwendung findet, d. h. solche Mittel, die ausdrücklich zu Lasten der Bestände des Fonds gehen;
-- iii) alle Mittel aus der Rückzahlung von Darlehen, die aus den oben genannten Mitteln gewährt wurden,
+- iii) alle Mittel aus der Rückzahlung von Darlehen, die aus den oben genannten Mitteln gewährt wurden;
 - iv) alle Einnahmen aus Operationen, für welche die oben genannten Mittel verwendet oder verpflichtet wurden;
 - v) alle sonstigen dem Fonds zur Verfügung stehenden Mittel.
 
@@ -280,9 +280,9 @@ Die Rechte der Mitglieder der Bank aus ihren Beiträgen zum Fonds dürfen weder 
 
 ## Abschnitt 7 Erfüllung der Verbindlichkeiten des Fonds aus der Aufnahme von Krediten
 
-Zahlungen zur Erfüllung von Verbindlichkeiten aus der Aufnahme von Krediten zwecks Einschluss in die Bestände des Fonds gehen
+Zahlungen zur Erfüllung von Verbindlichkeiten aus der Aufnahme von Krediten zwecks Einschluss in die Bestände des Fonds gehen:
 
-- i) zunächst zu Lasten einer zu diesem Zweck gebildeten Reserve und
+- i) zunächst zu Lasten einer zu diesem Zweck gebildeten Reserve; und
 - ii) sodann zu Lasten sonstiger in den Mitteln des Fonds verfügbarer Mittel.
 
 ## Abschnitt 8 Verwaltung
@@ -326,7 +326,7 @@ Artikel X findet auch auf den Fonds Anwendung, wobei die Begriffe, die sich auf 
 - (i) Gold und Dollarbeträge, die der Bank nach Artikel II bzw. Artikel IV als der 50prozentige Teil der Zeichnung eines jeden Mitglieds auf Anteile des ordentlichen Kapitals der Bank und als der 50prozentige Teil der Beitragsquote eines jeden Mitglieds zum Fonds gezahlt werden;
 - (ii) Währungen von Mitgliedern, die mit den unter Ziffer i bezeichneten Beständen erworben wurden;
 - (iii) Währungen, die durch Kreditaufnahmen nach Artikel VII Abschnitt 1 Ziffer i zwecks Auffüllung der Kapitalbestände der Bank erworben wurden;
-- (iv) Gold und Dollarbeträge, welche die Bank durch Kapitalrückzahlung oder durch Zahlung von Zinsen und sonstigen Spesen für Darlehen, die mit den unter Ziffer i bezeichneten Gold- und Dollarmitteln gewährt wurden, erhalten hat; Währungen, die durch Kapitalrückzahlung oder durch Zahlung von Zinsen und sonstigen Spesen für Darlehen, die mit den unter Ziffern ii und iii bezeichneten Währungen gewährt wurden, eingegangen sind, und Währungen, die durch Zahlung von Provisionen und Gebühren für alle von der Bank gegebenen Garantien eingegangen sind, sowie
+- (iv) Gold und Dollarbeträge, welche die Bank durch Kapitalrückzahlung oder durch Zahlung von Zinsen und sonstigen Spesen für Darlehen, die mit den unter Ziffer i bezeichneten Gold- und Dollarmitteln gewährt wurden, erhalten hat; Währungen, die durch Kapitalrückzahlung oder durch Zahlung von Zinsen und sonstigen Spesen für Darlehen, die mit den unter Ziffern ii und iii bezeichneten Währungen gewährt wurden, eingegangen sind, und Währungen, die durch Zahlung von Provisionen und Gebühren für alle von der Bank gegebenen Garantien eingegangen sind; sowie
 - (v) Währungen, mit Ausnahme der Landeswährung des Mitglieds, welche die Bank bei der Ausschüttung der Reingewinne nach Artikel VII Abschnitt 4 Buchstabe d und Artikel IV Abschnitt 10 ausgezahlt hat.
 
 (c)[^25] Die Währung eines Mitglieds, welche die Bank entweder in ihren ordentlichen Kapitalbeständen oder in den Beständen des Fonds besitzt und die nicht unter Buchstabe b fällt, kann ebenfalls von der Bank oder einem Empfänger der Bank ohne jede Beschränkung für Zahlungen in jedem Staat verwendet werden, sofern das betreffende Mitglied nicht der Bank seinen Wunsch notifiziert, diese Währung ganz oder teilweise auf die unter Buchstabe a bezeichneten Verwendungszwecke zu beschränken.
@@ -357,9 +357,9 @@ Anstelle eines beliebigen Teils der Währung eines Mitglieds, der dem fünfzigpr
 
 ## Abschnitt 1 Technische Beratung und Hilfe
 
-Die Bank kann auf Verlangen eines oder mehrerer Mitglieder oder auf Verlangen privater Firmen, die von ihr Darlehen erhalten können, im Rahmen ihres Tätigkeitsbereichs technische Beratung und Hilfe gewähren, insbesondere in bezug auf
+Die Bank kann auf Verlangen eines oder mehrerer Mitglieder oder auf Verlangen privater Firmen, die von ihr Darlehen erhalten können, im Rahmen ihres Tätigkeitsbereichs technische Beratung und Hilfe gewähren, insbesondere in Bezug auf:
 
-- i) Vorbereitung, Finanzierung und Durchführung von Entwicklungsplänen und -projekten, einschliesslich der Abklärung von Prioritäten sowie Ausarbeitung von Darlehensvorschlägen für bestimmte nationale oder regionale Entwicklungsprojekte und
+- i) Vorbereitung, Finanzierung und Durchführung von Entwicklungsplänen und -projekten, einschliesslich der Abklärung von Prioritäten sowie Ausarbeitung von Darlehensvorschlägen für bestimmte nationale oder regionale Entwicklungsprojekte; und
 - ii) Heranbildung und Weiterbildung von Kräften, die sich auf die Ausarbeitung und Durchführung von Entwicklungsplänen und ‑projekten spezialisieren, durch Seminare und sonstige Ausbildungsmethoden.
 
 ## Abschnitt 2 Übereinkünfte auf der Grundlage der Zusammenarbeit über technische Hilfe
@@ -376,12 +376,12 @@ b)[^31] Die Kosten für technische Hilfe, die nicht von den Empfängern gezahlt 
 
 ## Abschnitt 1 Verschiedene Befugnisse der Bank
 
-Neben den sonst in diesem Übereinkommen vorgesehenen Befugnissen hat die Bank die Befugnis,
+Neben den sonst in diesem Übereinkommen vorgesehenen Befugnissen hat die Bank die Befugnis:
 
 - i)[^32] Kredite aufzunehmen und in diesem Zusammenhang alle von ihr bestimmten Sicherheiten dafür zu stellen, vorausgesetzt, dass sie vor einer Veräusserung ihrer Schuldverschreibungen auf dem Markt eines Staates die Zustimmung dieses Staates sowie des Mitglieds einholt, auf dessen Währung die Schuldverschreibungen lauten. Darüber hinaus hat die Bank bei der Kreditaufnahme von Mitteln zwecks Auffüllung ihrer ordentlichen Kapitalmittel … die Zustimmung dieser Staaten zur uneingeschränkten Umwechslung der Beträge in die Währung jedes anderen Staates einzuholen;
 - ii) Wertpapiere, die sie ausgegeben oder garantiert oder in denen sie Mittel angelegt hat, zu kaufen und zu verkaufen, vorausgesetzt, dass die Bank die Zustimmung des Staates einholt, in dessen Hoheitsgebiet die Wertpapiere gekauft oder verkauft werden sollen;
 - iii) mit Zustimmung einer Zweidrittelmehrheit der Gesamtstimmenzahl der Mitgliedstaaten die Mittel, die sie für ihre Geschäftstätigkeit nicht benötigt, in von ihr bestimmten Schuldverschreibungen anzulegen;
-- iv) Wertpapiere, die in ihrem Portefeuille enthalten sind, zu garantieren, um ihren Verkauf zu erleichtern, und
+- iv) Wertpapiere, die in ihrem Portefeuille enthalten sind, zu garantieren, um ihren Verkauf zu erleichtern; und
 - v) alle sonstigen Befugnisse auszuüben, die zur Förderung ihres Zwecks und ihrer Aufgaben im Einklang mit diesem Übereinkommen notwendig oder wünschenswert sind.
 
 ## Abschnitt 2 Auf Wertpapiere zu setzender Hinweis
@@ -392,14 +392,14 @@ Jedes von der Bank ausgegebene oder garantierte Wertpapier hat auf der Vordersei
 
 a) Im Fall eines tatsächlichen oder drohenden Zahlungsverzugs bei Darlehen, welche die Bank unter Verwendung ihrer ordentlichen Kapitalmittel … gewährt oder garantiert, trifft sie alle ihr angebracht erscheinenden Massnahmen zur Änderung der Darlehensbedingungen; ausgenommen ist die Änderung der Rückzahlungswährung.
 
-b) Mit Zahlungen zur Erfüllung der Verbindlichkeiten der Bank für Kredite oder Garantien nach Artikel III Abschnitt 4 Ziffern ii und iii, die zu Lasten der ordentlichen Kapitalmittel der Bank gehen, werden
+b) Mit Zahlungen zur Erfüllung der Verbindlichkeiten der Bank für Kredite oder Garantien nach Artikel III Abschnitt 4 Ziffern ii und iii, die zu Lasten der ordentlichen Kapitalmittel der Bank gehen, werden:
 
-- i) zuerst die in Artikel III Abschnitt 13 vorgesehenen Sonderreserven belastet und
+- i) zuerst die in Artikel III Abschnitt 13 vorgesehenen Sonderreserven belastet; und
 - ii) sodann, soweit erforderlich, nach freiem Ermessen der Bank die übrigen Reserven, Überschüsse und Mittel belastet, die dem auf die Anteile am ordentlichen Kapital eingezahlten Kapital entsprechen.
 
-c) Zur Erfüllung ihrer aus den ordentlichen Kapitalmitteln zu leistenden vertraglichen Zahlungen von Zinsen, sonstigen Spesen oder Tilgungsbeträgen für von der Bank aufgenommene Kredite oder zur Erfüllung ihrer Verbindlichkeiten in bezug auf ähnliche Zahlungen für von ihr garantierte Darlehen, die zu Lasten ihrer ordentlichen Kapitalmittel gehen, kann die Bank nötigenfalls nach Artikel II Abschnitt 4 Buchstabe a Ziffer ii die Mitglieder auffordern, einen angemessenen Betrag ihrer Zeichnungen auf das abrufbare ordentliche Kapital zu leisten. Darüber hinaus kann die Bank, wenn nach ihrer Auffassung ein Verzug von langer Dauer sein wird, einen weiteren Teil der Zeichnungen, der jedoch in einem Jahr 1 Prozent der Gesamtzeichnungen der Mitglieder auf die ordentlichen Kapitalmittel nicht überschreiten darf, für folgende Zwecke abrufen:
+c) Zur Erfüllung ihrer aus den ordentlichen Kapitalmitteln zu leistenden vertraglichen Zahlungen von Zinsen, sonstigen Spesen oder Tilgungsbeträgen für von der Bank aufgenommene Kredite oder zur Erfüllung ihrer Verbindlichkeiten in Bezug auf ähnliche Zahlungen für von ihr garantierte Darlehen, die zu Lasten ihrer ordentlichen Kapitalmittel gehen, kann die Bank nötigenfalls nach Artikel II Abschnitt 4 Buchstabe a Ziffer ii die Mitglieder auffordern, einen angemessenen Betrag ihrer Zeichnungen auf das abrufbare ordentliche Kapital zu leisten. Darüber hinaus kann die Bank, wenn nach ihrer Auffassung ein Verzug von langer Dauer sein wird, einen weiteren Teil der Zeichnungen, der jedoch in einem Jahr 1 Prozent der Gesamtzeichnungen der Mitglieder auf die ordentlichen Kapitalmittel nicht überschreiten darf, für folgende Zwecke abrufen:
 
-- i) um den ausstehenden Kapitalbetrag eines von ihr zu Lasten ihrer ordentlichen Kapitalmittel garantierten Darlehens, für den der Schuldner sich in Verzug befindet, ganz oder teilweise vor der Fälligkeit abzulösen oder ihre Verbindlichkeit insoweit auf andere Weise zu erfüllen und
+- i) um den ausstehenden Kapitalbetrag eines von ihr zu Lasten ihrer ordentlichen Kapitalmittel garantierten Darlehens, für den der Schuldner sich in Verzug befindet, ganz oder teilweise vor der Fälligkeit abzulösen oder ihre Verbindlichkeit insoweit auf andere Weise zu erfüllen; und
 - ii) um ihre eigenen ausstehenden Verpflichtungen, die aus ihren ordentlichen Kapitalmitteln zu zahlen sind, ganz oder teilweise zurückzukaufen oder ihre Verbindlichkeit insoweit auf andere Weise zu erfüllen.
 
 ## Abschnitt 4[^34] Ausschüttung oder Überweisung der Reingewinne und Überschüsse
@@ -424,7 +424,7 @@ Die Bank hat einen Gouverneursrat, ein Direktorium, einen Präsidenten, einen Ge
 
 a) Alle Befugnisse der Bank liegen beim Gouverneursrat. Jedes Mitglied ernennt einen Gouverneur und einen Stellvertreter für eine Amtszeit von fünf Jahren, wobei es die Ernennung jederzeit rückgängig machen oder erneuern kann. Stellvertreter nehmen nur bei Abwesenheit ihres Gouverneurs an der Abstimmung teil. Der Rat wählt einen der Gouverneure zum Vorsitzenden, der bis zur nächsten regelmässigen Tagung des Rates im Amt bleibt.
 
-b) Der Gouverneursrat kann alle seine Befugnisse auf das Direktorium übertragen, jedoch mit Ausnahme der Befugnis,
+b) Der Gouverneursrat kann alle seine Befugnisse auf das Direktorium übertragen, jedoch mit Ausnahme der Befugnis:
 
 - (i) neue Mitglieder aufzunehmen und die Bedingungen für ihre Aufnahme festzusetzen;
 - (ii)[^35] das genehmigte ordentliche Stammkapital der Bank sowie die Beiträge zum Fonds zu erhöhen oder herabzusetzen;
@@ -436,7 +436,7 @@ b) Der Gouverneursrat kann alle seine Befugnisse auf das Direktorium übertragen
 - (viii)[^36] nach einer Überprüfung des Berichts der Rechnungsprüfer die allgemeine Bilanz und die Gewinn- und Verlustrechnung der Institution zu geneh-migen;
 - (ix)[^37] über die Reserven und die Ausschüttung der Reingewinne der ordent-lichen Kapitalbestände und des Fonds zu befinden;
 - (x)[^38] externe Rechnungsprüfer zur Bestätigung der allgemeinen Bilanz und der Gewinn- und Verlustrechnung der Institution auszuwählen;
-- (xi) dieses Übereinkommen zu ändern und
+- (xi) dieses Übereinkommen zu ändern; und
 - (xii) die Beendigung der Geschäftstätigkeit der Bank und die Verteilung ihrer Vermögenswerte zu beschliessen.
 
 c) Der Gouverneursrat behält volle Weisungsbefugnis in allen nach Buchstabe b dem Direktorium übertragenen Angelegenheiten.
@@ -456,7 +456,7 @@ h) Die Gouverneure und ihre Stellvertreter sind in dieser Eigenschaft ohne Verg�
 a) Das Direktorium ist für die Leitung der Geschäftstätigkeit der Bank verantwortlich und kann zu diesem Zweck alle ihm vom Gouverneursrat übertragenen Befugnisse ausüben.
 
 - b) i) Exekutivdirektoren müssen anerkannt qualifizierte und erfahrene Wirt-schafts- und Finanzfachleute sein; sie dürfen jedoch nicht Gouverneure sein.
-- ii) Ein Exekutivdirektor wird von dem Mitgliedstaat ernannt, der die meisten Anteile an der Bank besitzt, zwei Exekutivdirektoren werden von den Gouverneuren der nichtregionalen Mitgliedstaaten gewählt, und mindestens acht weitere werden von Gouverneuren der übrigen Mitgliedstaaten gewählt. Die Anzahl der in der letztgenannten Kategorie zu wählenden Exekutivdirektoren und das Verfahren zur Wahl aller wählbaren Direktoren wird durch Vorschriften geregelt, die der Gouverneursrat mit Dreiviertelmehrheit der Gesamtstimmenzahl der Mitgliedstaaten beschliesst; diese Mehrheit umfasst in bezug auf die Bestimmungen, die sich ausschliesslich auf die Wahl der Direktoren durch die nichtregionalen Mitgliedstaaten beziehen, eine Zweidrittelmehrheit der Gouverneure der nichtregionalen Mitglieder, und in bezug auf die Bestimmungen, die sich ausschliesslich auf die Anzahl und Wahl der Direktoren durch die übrigen Mitgliedstaaten beziehen, eine Zweidrittelmehrheit der Gouverneure der regionalen Mitglieder. Die Genehmigung einer Änderung dieser Vorschriften bedarf derselben Stimmenmehrheit.
+- ii) Ein Exekutivdirektor wird von dem Mitgliedstaat ernannt, der die meisten Anteile an der Bank besitzt, zwei Exekutivdirektoren werden von den Gouverneuren der nichtregionalen Mitgliedstaaten gewählt, und mindestens acht weitere werden von Gouverneuren der übrigen Mitgliedstaaten gewählt. Die Anzahl der in der letztgenannten Kategorie zu wählenden Exekutivdirektoren und das Verfahren zur Wahl aller wählbaren Direktoren wird durch Vorschriften geregelt, die der Gouverneursrat mit Dreiviertelmehrheit der Gesamtstimmenzahl der Mitgliedstaaten beschliesst; diese Mehrheit umfasst in Bezug auf die Bestimmungen, die sich ausschliesslich auf die Wahl der Direktoren durch die nichtregionalen Mitgliedstaaten beziehen, eine Zweidrittelmehrheit der Gouverneure der nichtregionalen Mitglieder, und in Bezug auf die Bestimmungen, die sich ausschliesslich auf die Anzahl und Wahl der Direktoren durch die übrigen Mitgliedstaaten beziehen, eine Zweidrittelmehrheit der Gouverneure der regionalen Mitglieder. Die Genehmigung einer Änderung dieser Vorschriften bedarf derselben Stimmenmehrheit.
 - iii) Die Exekutivdirektoren werden für eine Amtszeit von drei Jahren ernannt oder gewählt; sie können für weitere Amtszeiten wiederernannt oder wiedergewählt werden.
 
 c) Jeder Exekutivdirektor ernennt einen Stellvertreter, der die Vollmacht hat, in seiner Abwesenheit für ihn zu handeln. Die Direktoren und ihre Stellvertreter müssen Angehörige der Mitgliedstaaten sein. Keiner der gewählten Direktoren und ihrer Stellvertreter darf dieselbe Staatsangehörigkeit besitzen, ausser im Fall der Staaten, die nicht Kreditnehmer sind. Stellvertreter dürfen an den Sitzungen teilnehmen, jedoch nur dann mit abstimmen, wenn sie für ihren Direktor handeln.
@@ -481,7 +481,7 @@ b) Eine Erhöhung der Zeichnung eines Mitglieds … auf das ordentliche Stammkap
 
 c) Bei der Abstimmung im Gouverneursrat kann jeder Gouverneur die Stimmen des von ihm vertretenen Mitgliedstaats abgeben. Sofern nicht in diesem Übereinkommen ausdrücklich etwas anderes vorgesehen ist, bedürfen Beschlüsse zu allen dem Gouverneursrat vorliegenden Fragen einer Mehrheit der Gesamtstimmenzahl der Mitgliedstaaten.
 
-d) Bei der Abstimmung im Direktorium
+d) Bei der Abstimmung im Direktorium:
 
 - i) kann der ernannte Direktor die Anzahl der Stimmen des Mitgliedstaats abgeben, der ihn ernannt hat;
 - ii) kann jeder gewählte Direktor so viele Stimmen abgeben, wie er bei seiner Wahl erhalten hat; diese Stimmen sind als Block abzugeben; und
@@ -531,7 +531,7 @@ Während der Suspendierung darf ein Mitglied seine Rechte aus dem Übereinkommen
 
 ## Abschnitt 3 Abrechnung
 
-a) Nach dem Erlöschen der Mitgliedschaft eines Staates ist dieser nicht mehr an den Gewinnen und Verlusten der Bank beteiligt, und es entstehen ihm keine Verbindlichkeiten in bezug auf später von der Bank gewährten Darlehen und Garantien. Er haftet jedoch weiterhin für alle Beträge die er der Bank schuldet, sowie für seine Eventualverbindlichkeiten gegenüber der Bank, solange ein Teil der vor dem Zeitpunkt, an dem die Mitgliedschaft des Staates erlosch, von der Bank gewährten Darlehen oder Garantien aussteht.
+a) Nach dem Erlöschen der Mitgliedschaft eines Staates ist dieser nicht mehr an den Gewinnen und Verlusten der Bank beteiligt, und es entstehen ihm keine Verbindlichkeiten in Bezug auf später von der Bank gewährten Darlehen und Garantien. Er haftet jedoch weiterhin für alle Beträge die er der Bank schuldet, sowie für seine Eventualverbindlichkeiten gegenüber der Bank, solange ein Teil der vor dem Zeitpunkt, an dem die Mitgliedschaft des Staates erlosch, von der Bank gewährten Darlehen oder Garantien aussteht.
 
 b) Erlischt die Mitgliedschaft eines Staates, so trifft die Bank im Rahmen der Abrechnung mit diesem Staat nach diesem Abschnitt Vorkehrungen für den Rückkauf des Stammkapitals dieses Staates; dem Staat stehen jedoch auf Grund dieses Übereinkommens nur die in diesem Abschnitt und in Artikel XIII Abschnitt 2 vorgesehenen Rechte zu.
 
@@ -549,7 +549,7 @@ e) In keinem Fall werden einem Staat für seine Anteile auf Grund dieses Abschni
 
 ## Abschnitt 1 Zeitweilige Einstellung der Geschäftstätigkeit
 
-Im Notfall kann das Exekutivdirektorium die Geschäftstätigkeit in bezug auf neue Darlehen und Garantien bis zu dem Zeitpunkt einstellen, in dem der Gouverneursrat Gelegenheit hat, die Lage zu überprüfen und geeignete Massnahmen zu treffen.
+Im Notfall kann das Exekutivdirektorium die Geschäftstätigkeit in Bezug auf neue Darlehen und Garantien bis zu dem Zeitpunkt einstellen, in dem der Gouverneursrat Gelegenheit hat, die Lage zu überprüfen und geeignete Massnahmen zu treffen.
 
 ## Abschnitt 2 Beendigung der Geschäftstätigkeit
 
@@ -577,10 +577,10 @@ Um der Bank die Erfüllung ihres Zwecks und der ihr zugewiesenen Aufgaben zu erm
 
 ## Abschnitt 2 Rechtsstellung
 
-Die Bank besitzt Rechtspersönlichkeit und hat insbesondere die uneingeschränkte Fähigkeit,
+Die Bank besitzt Rechtspersönlichkeit und hat insbesondere die uneingeschränkte Fähigkeit:
 
 - a) Verträge zu schliessen;
-- b) unbewegliches und bewegliches Vermögen zu erwerben und darüber zu verfügen sowie
+- b) unbewegliches und bewegliches Vermögen zu erwerben und darüber zu verfügen; sowie
 - c) vor Gericht zu stehen.
 
 ## Abschnitt 3 Gerichtsbarkeit
@@ -621,14 +621,14 @@ a) Die Bank, ihr Eigentum, ihre sonstigen Vermögenswerte, ihre Einnahmen sowie 
 
 b) Die von der Bank den Exekutivdirektoren, Stellvertretern, leitenden und sonstigen Bediensteten der Bank, die nicht Inländer sind, gezahlten Gehälter und Vergütungen unterliegen keiner Art von Besteuerung.
 
-c) Von der Bank ausgegebene Schuldverschreibungen oder Wertpapiere einschliesslich der Dividenden oder Zinsen dafür, gleichviel in wessen Besitz sie sich befinden, unterliegen keiner Art von Besteuerung,
+c) Von der Bank ausgegebene Schuldverschreibungen oder Wertpapiere einschliesslich der Dividenden oder Zinsen dafür, gleichviel in wessen Besitz sie sich befinden, unterliegen keiner Art von Besteuerung:
 
-- i) die eine solche Schuldverschreibung oder ein solches Wertpapier nur deshalb benachteiligt, weil diese Urkunde von der Bank ausgegeben wurde, oder
+- i) die eine solche Schuldverschreibung oder ein solches Wertpapier nur deshalb benachteiligt, weil diese Urkunde von der Bank ausgegeben wurde; oder
 - ii) deren einzige rechtliche Grundlage der Ort oder die Währung, in denen diese Urkunde ausgegeben oder bezahlt worden oder zahlbar ist, oder der Sitz einer Geschäftsstelle oder eines Büros der Bank ist.
 
-d) Von der Bank garantierte Schuldverschreibungen oder Wertpapiere einschliesslich der Dividenden oder Zinsen dafür, gleichviel in wessen Besitz sie sich befinden, unterliegen keiner Art von Besteuerung,
+d) Von der Bank garantierte Schuldverschreibungen oder Wertpapiere einschliesslich der Dividenden oder Zinsen dafür, gleichviel in wessen Besitz sie sich befinden, unterliegen keiner Art von Besteuerung:
 
-- i) die eine solche Schuldverschreibung oder ein solches Wertpapier nur deshalb benachteiligt, weil diese Urkunde von der Bank garantiert ist, oder
+- i) die eine solche Schuldverschreibung oder ein solches Wertpapier nur deshalb benachteiligt, weil diese Urkunde von der Bank garantiert ist; oder
 - ii) deren einzige rechtliche Grundlage der Sitz einer Geschäftsstelle oder eines Büros der Bank ist.
 
 ## Abschnitt 10 Durchführung
@@ -639,10 +639,10 @@ Jedes Mitglied trifft in Übereinstimmung mit seinem Rechtssystem alle Massnahme
 
 a)[^44] Dieses Übereinkommen kann nur durch Beschluss des Gouverneursrats mit der Mehrheit aller Gouverneure einschliesslich zwei Drittel der Gouverneure der regionalen Mitglieder geändert werden, die dabei mindestens drei Viertel der Gesamtstimmenzahl der Mitgliedstaaten vertreten müssen; die Abstimmungsmehrheiten in Artikel II Abschnitt 1 Buchstabe b können jedoch nur mit den dort genannten Abstimmungsmehrheiten geändert werden.
 
-b) Ungeachtet des Buchstabens a ist Einstimmigkeit im Gouverneursrat erforderlich bei einer Änderung
+b) Ungeachtet des Buchstabens a ist Einstimmigkeit im Gouverneursrat erforderlich bei einer Änderung:
 
-- i) des Rechts zum Austritt aus der Bank nach Artikel IX Abschnitt 1,
-- ii) des Rechts zum Erwerb von Stammkapital der Bank sowie zur Beteiligung am Fonds nach Artikel II Abschnitt 3 Buchstabe b bzw. Artikel IV Abschnitt 3 Buchstabe g und
+- i) des Rechts zum Austritt aus der Bank nach Artikel IX Abschnitt 1;
+- ii) des Rechts zum Erwerb von Stammkapital der Bank sowie zur Beteiligung am Fonds nach Artikel II Abschnitt 3 Buchstabe b bzw. Artikel IV Abschnitt 3 Buchstabe g; und
 - iii)[^45] der Haftungsbeschränkung nach Artikel II Abschnitt 3 Buchstabe d, … sowie nach Artikel IV Abschnitt 5.
 
 c) Alle Vorschläge zur Änderung dieses Übereinkommens, gleichviel ob sie von einem Mitglied oder vom Direktorium ausgehen, sind dem Vorsitzenden des Gouverneursrats zuzuleiten, der sie dem Rat vorlegt. Ist eine Änderung angenommen worden, so bestätigt die Bank die Annahme in einer an alle Mitglieder gerichteten amtlichen Mitteilung. Änderungen treten für alle Mitglieder drei Monate nach dem Tag der amtlichen Mitteilung in Kraft, sofern nicht der Gouverneursrat eine andere Frist festsetzt.
@@ -777,8 +777,9 @@ Nichtregionale Staaten, die Mitglieder des Internationalen Währungsfonds sind, 
 
 - a) Die in der Resolution «Änderungen des Übereinkommens zur Errichtung der Bank in bezug auf die Schaffung des interregionalen Stammkapitals der Bank und damit zusammenhängende Angelegenheiten» vorgesehenen Änderungen des Übereinkommens zur Errichtung der Bank sind in Kraft getreten;
 - b) die in der Resolution «Erhöhung des genehmigten abrufbaren ordentlichen Stammkapitals und Zeichnungen darauf im Zusammenhang mit der Aufnahme nichtregionaler Mitgliedstaaten» vorgesehene Erhöhung des genehmigten ordentlichen Stammkapitals ist wirksam geworden;
-- c) mindestens acht nichtregionale Staaten, darunter wenigstens vier Staaten mit Einzelbeiträgen zum Fonds für Spezialoperationen in Höhe von mindestens 60 Mio. US-Dollar, haben durch Hinterlegung entsprechender Urkunden bei der Bank vereinbart,
-  - i) nach Abschnitt 2 mindestens 31 100 Anteile am interregionalen Stammkapital zu zeichnen;
+- c)
+  mindestens acht nichtregionale Staaten, darunter wenigstens vier Staaten mit Einzelbeiträgen zum Fonds für Spezialoperationen in Höhe von mindestens 60 Mio. US-Dollar, haben durch Hinterlegung entsprechender Urkunden bei der Bank vereinbart:
+  - i) nach Abschnitt 2 mindestens 31 100 Anteile am interregionalen Stammkapital zu zeichnen,
   - ii) nach Abschnitt 3 mindestens den Gegenwert von 375 Mio. US-Dollar[^46] zu den Mitteln des Fonds für Spezialoperationen beizutragen.
 
 Das Direktorium kann, sofern es dies nach dem 1. März 1976 für angebracht hält, die gesamten unter den Ziffern i und ii vorgesehenen Anteilzeichnungen und Beiträge zum Fonds für Spezialoperationen herabsetzen.
@@ -879,7 +880,7 @@ c) Jeder Staat nimmt seine Zeichnung auf das eingezahlte interregionale Stammkap
 
 - i) Der Zeichnungspreis je Anteil beträgt 10 000 US‑Dollar mit dem Gewicht und Feingehalt vom 1. Januar 1959.
 - ii) Die Einzahlung des von jedem Staat gezeichneten Betrags zum eingezahlten interregionalen Stammkapital erfolgt in drei gleichen Raten; unter Berücksichtigung besonderer Umstände bei bestimmten Staaten kann sich das Exekutivdirektorium jedoch damit einverstanden erklären, i) dass die Höhe der von dem betreffenden Staat zu zahlenden ersten Rate auf nicht weniger als 20 Prozent des dem Staat zugewiesenen Betrags zum eingezahlten Kapital herabgesetzt wird, wobei die beiden folgenden Raten entsprechend anzugleichen sind, oder ii) dass die Zahlung durch den betreffenden Staat in fünf gleichen Jahresraten erfolgt. Die erste Rate wird von jedem Staat binnen dreissig Tagen nach Inkrafttreten dieser Allgemeinen Vorschriften entweder vor oder an dem Tag der Hinterlegung der Annahme‑ oder Ratifikationsurkunde nach Abschnitt 4 Buchstabe c Ziffer ii gezahlt, je nachdem, welcher Zeitpunkt später liegt. Will ein Staat die erste Rate bar bezahlen, so kann er die Zahlung bis zum Ablauf des Kalenderjahrs, in dem diese Allgemeinen Vorschriften in Kraft treten, oder des Kalenderjahrs vornehmen, in dem das Mitglied seine Ratifikationsurkunde hinterlegt, sofern dieser Zeitpunkt später liegt. Die restlichen Jahresraten werden jeweils im Abstand von einem Jahr nach Fälligwerden der ersten Rate fällig.
-- iii) Jede Rate ist in voller Höhe in der Landeswährung des Beitragsstaats zu leisten; dieser hat der Bank ausreichend erscheinende Vorkehrungen zu treffen, um sicherzustellen, dass diese Währung für die Zwecke der Geschäftstätigkeit der Bank in die Währungen anderer Staaten frei konvertierbar ist,
+- iii) Jede Rate ist in voller Höhe in der Landeswährung des Beitragsstaats zu leisten; dieser hat der Bank ausreichend erscheinende Vorkehrungen zu treffen, um sicherzustellen, dass diese Währung für die Zwecke der Geschäftstätigkeit der Bank in die Währungen anderer Staaten frei konvertierbar ist.
 - iv) 50 Prozent jeder Rate fallen unter Artikel V Abschnitt 1 Buchstabe b Ziffer i des Übereinkommens zur Errichtung der Bank und sind bar zu zahlen. Sofern ein Staat nicht eine Barzahlung auch der übrigen 50 Prozent jeder Rate vorzieht, legt das Direktorium eine Tabelle fest, nach der alle nach Artikel V Abschnitt 4 angenommenen nicht übertragbaren, unverzinslichen Schuldscheine oder ähnlichen Wertpapiere an die Bank zu zahlen sind.
 
 d) Jeder Staat nimmt seine Zeichnung auf das abrufbare interregionale Stammkapital unter folgenden Bedingungen vor:
@@ -913,13 +914,13 @@ i) Ungeachtet des Artikels IV Abschnitt 3 Buchstabe g des Übereinkommens zur Er
 
 ### Abschnitt 4 Voraussetzungen für die Mitgliedschaft nichtregionaler Staaten
 
-Ein nichtregionaler Staat wird Mitglied der Bank,
+Ein nichtregionaler Staat wird Mitglied der Bank:
 
 - a) sobald das Exekutivdirektorium festgestellt hat, dass alle Bedingungen des Abschnitts 1 erfüllt sind;
-- b) sobald diese Allgemeinen Vorschriften nach Abschnitt 10 in Kraft getreten sind und
+- b) sobald diese Allgemeinen Vorschriften nach Abschnitt 10 in Kraft getreten sind; und
 - c)
   sobald der Präsident erklärt hat, dass der Staat alle folgenden Voraussetzungen erfüllt hat:
-  - i) Sein gehörig befugter Vertreter hat die beim Generalsekretariat der Organisation Amerikanischer Staaten hinterlegte Urschrift des Übereinkommens in seiner jeweils geänderten Fassung unterzeichnet;
+  - i) Sein gehörig befugter Vertreter hat die beim Generalsekretariat der Organisation Amerikanischer Staaten hinterlegte Urschrift des Übereinkommens in seiner jeweils geänderten Fassung unterzeichnet,
   - ii) er hat beim Generalsekretariat der Organisation Amerikanischer Staaten eine Urkunde hinterlegt, aus der hervorgeht, dass er das Übereinkommen sowie alle in diesen Allgemeinen Vorschriften niedergelegten Bedingungen in Übereinstimmung mit seiner Rechtsordnung angenommen oder ratifiziert hat und dass er alle notwendigen Schritte unternommen hat, um seine sämtlichen Verpflichtungen aus dem Übereinkommen und aus diesen Allgemeinen Vorschriften zu erfüllen, und
   - iii) er hat der Bank den Nachweis erbracht, dass er alle notwendigen Massnahmen zur Unterzeichnung des Übereinkommens und zur Hinterlegung der Annahme‑ oder Ratifikationsurkunde nach den Ziffern i und ii ergriffen hat, und er hat der Bank alle von ihr erbetenen Informationen über diese Massnahmen zur Verfügung gestellt.
 
@@ -929,15 +930,15 @@ Zusätzliche in Abschnitt 1 nicht aufgeführte nichtregionale Staaten können zu
 
 ### Abschnitt 6 Nicht gezeichnetes Kapital und Beitragsquoten
 
-Sind binnen zwei Jahren nach Inkrafttreten dieser Allgemeinen Vorschriften das in Abschnitt 1 Buchstabe c vorgesehene interregionale Stammkapital und die Beitragsquoten zum Fonds für Spezialoperationen von den in Abschnitt 1 aufgeführten nichtregionalen Staaten oder von den zusätzlichen nichtregionalen Staaten nach Abschnitt 5 nicht gezeichnet worden, so können sie von den nichtregionalen Staaten, die zu diesem Zeitpunkt Mitglieder sind, gezeichnet werden. Jedes derartige Mitglied hat das Recht, einen Teil des verfügbaren Stammkapitals zu zeichnen, der dem Anteil des von ihm bereits gezeichneten Kapitals am gesamten gezeichneten interregionalen Stammkapital entspricht. Ebenso hat jedes derartige Mitglied das Recht, einen Teil der nicht gezeichneten Quoten des Fonds für Spezialoperationen zu zeichnen, der dem Anteil seiner Beitragsquote an den gesamten gezeichneten Quotenbeiträgen entspricht. Bei jeder Zeichnung ist das in diesen Allgemeinen Vorschriften festgelegte Verhältnis zwischen eingezahltem und abrufbarem Kapital sowie zwischen den Beiträgen zum Fonds für Spezialoperationen und den Zeichnungen auf das Stammkapital zu wahren. Zahlungen auf das eingezahlte Kapital und die Beitragsquoten zum Fonds für Spezialoperationen sowie Zeichnungen auf das auf diese Weise gezeichnete abrufbare Kapital müssen innerhalb von drei Jahren nach Inkrafttreten dieser Allgemeinen Vorschriften vollzogen sein,
+Sind binnen zwei Jahren nach Inkrafttreten dieser Allgemeinen Vorschriften das in Abschnitt 1 Buchstabe c vorgesehene interregionale Stammkapital und die Beitragsquoten zum Fonds für Spezialoperationen von den in Abschnitt 1 aufgeführten nichtregionalen Staaten oder von den zusätzlichen nichtregionalen Staaten nach Abschnitt 5 nicht gezeichnet worden, so können sie von den nichtregionalen Staaten, die zu diesem Zeitpunkt Mitglieder sind, gezeichnet werden. Jedes derartige Mitglied hat das Recht, einen Teil des verfügbaren Stammkapitals zu zeichnen, der dem Anteil des von ihm bereits gezeichneten Kapitals am gesamten gezeichneten interregionalen Stammkapital entspricht. Ebenso hat jedes derartige Mitglied das Recht, einen Teil der nicht gezeichneten Quoten des Fonds für Spezialoperationen zu zeichnen, der dem Anteil seiner Beitragsquote an den gesamten gezeichneten Quotenbeiträgen entspricht. Bei jeder Zeichnung ist das in diesen Allgemeinen Vorschriften festgelegte Verhältnis zwischen eingezahltem und abrufbarem Kapital sowie zwischen den Beiträgen zum Fonds für Spezialoperationen und den Zeichnungen auf das Stammkapital zu wahren. Zahlungen auf das eingezahlte Kapital und die Beitragsquoten zum Fonds für Spezialoperationen sowie Zeichnungen auf das auf diese Weise gezeichnete abrufbare Kapital müssen innerhalb von drei Jahren nach Inkrafttreten dieser Allgemeinen Vorschriften vollzogen sein.
 
 ### Abschnitt 7[^54] Besondere Beschlussfähigkeit und Stimmenzahl
 
 a) Für Beschlüsse ist eine Zweidrittelmehrheit aller Gouverneure der nichtregionalen Mitglieder, die mindestens drei Viertel der Gesamtstimmenzahl der nichtregionalen Mitgliedstaaten vertreten, bei folgenden Angelegenheiten erforderlich:
 
-- jede Änderung des Übereinkommens zur Errichtung der Bank in bezug auf 1. die Anzahl der von den nichtregionalen Mitgliedstaaten zu ernennenden Gouverneure; 2. die Anzahl der von den Gouverneuren der nichtregionalen Mitgliedstaaten nach Artikel VIII Abschnitt 3 Buchstabe b Ziffer ii des Übereinkommens zu wählenden Direktoren; 3. Artikel VII Abschnitt 3 Buchstaben d, e und f des Übereinkommens oder 4. die Bestimmungen über die Ausschüttung der Reingewinne und Überschüsse der interregionalen Kapitalmittel nach Artikel VII Abschnitt 4 des Übereinkommens.
+- jede Änderung des Übereinkommens zur Errichtung der Bank in bezug auf: 1. die Anzahl der von den nichtregionalen Mitgliedstaaten zu ernennenden Gouverneure; 2. die Anzahl der von den Gouverneuren der nichtregionalen Mitgliedstaaten nach Artikel VIII Abschnitt 3 Buchstabe b Ziffer ii des Übereinkommens zu wählenden Direktoren; 3. Artikel VII Abschnitt 3 Buchstaben d, e und f des Übereinkommens oder 4. die Bestimmungen über die Ausschüttung der Reingewinne und Überschüsse der interregionalen Kapitalmittel nach Artikel VII Abschnitt 4 des Übereinkommens.
 
-b) Eine Erhöhung der Zeichnung eines Mitglieds entweder auf das ordentliche Stammkapital oder auf das interregionale Stammkapital wird nicht wirksam, und das Recht auf Zeichnung dieses Kapitals wird hiermit aufgehoben, wenn diese Erhöhung zur Folge hätte, dass die Stimmenzahl i) der in der Entwicklung befindlichen regionalen Mitglieder unter 53,5 Prozent der Gesamtstimmenzahl der Mitgliedstaaten, ii) des Mitglieds mit den meisten Anteilen unter 34,5 Prozent der Gesamtstimmenzahl oder iii) Kanadas unter 4 Prozent der Gesamtstimmenzahl sinkt; ungeachtet dieser Bestimmungen und des Artikels VIII Abschnitt 4 Buchstabe b des Übereinkommens zur Errichtung der Bank hat jedoch jede Entschliessung des Gouverneursrats über eine Erhöhung des ordentlichen Stammkapitals oder des interregionalen Stammkapitals der Bank festzulegen, dass 1. zur Vermeidung eines Sinkens der Stimmenzahl der in der Entwicklung befindlichen regionalen Mitglieder als Gruppe unter den festgesetzten Hundertsatz ein Mitglied aus der Gruppe die einem anderen Mitglied der Gruppe zugeteilten Anteile zeichnen kann, wenn dieses Mitglied die Anteile nicht selbst zeichnen will; 2. die Bestimmung über den jeweiligen Prozentsatz der Stimmenzahl von den in der Entwicklung befindlichen regionalen Mitgliedern als Gruppe in bezug auf Ziffer i und von den Vereinigten Staaten und Kanada in bezug auf Ziffer ii bzw. Ziffer iii aufgehoben werden kann und 3. ein Mitglied aus der Gruppe der nichtregionalen Mitglieder die einem anderen Mitglied dieser Gruppe zugeteilten Anteile zeichnen kann, wenn dieses Mitglied die Anteile nicht selbst zeichnen will.
+b) Eine Erhöhung der Zeichnung eines Mitglieds entweder auf das ordentliche Stammkapital oder auf das interregionale Stammkapital wird nicht wirksam, und das Recht auf Zeichnung dieses Kapitals wird hiermit aufgehoben, wenn diese Erhöhung zur Folge hätte, dass die Stimmenzahl: i) der in der Entwicklung befindlichen regionalen Mitglieder unter 53,5 Prozent der Gesamtstimmenzahl der Mitgliedstaaten, ii) des Mitglieds mit den meisten Anteilen unter 34,5 Prozent der Gesamtstimmenzahl oder iii) Kanadas unter 4 Prozent der Gesamtstimmenzahl sinkt; ungeachtet dieser Bestimmungen und des Artikels VIII Abschnitt 4 Buchstabe b des Übereinkommens zur Errichtung der Bank hat jedoch jede Entschliessung des Gouverneursrats über eine Erhöhung des ordentlichen Stammkapitals oder des interregionalen Stammkapitals der Bank festzulegen, dass: 1. zur Vermeidung eines Sinkens der Stimmenzahl der in der Entwicklung befindlichen regionalen Mitglieder als Gruppe unter den festgesetzten Hundertsatz ein Mitglied aus der Gruppe die einem anderen Mitglied der Gruppe zugeteilten Anteile zeichnen kann, wenn dieses Mitglied die Anteile nicht selbst zeichnen will; 2. die Bestimmung über den jeweiligen Prozentsatz der Stimmenzahl von den in der Entwicklung befindlichen regionalen Mitgliedern als Gruppe in bezug auf Ziffer i und von den Vereinigten Staaten und Kanada in bezug auf Ziffer ii bzw. Ziffer iii aufgehoben werden kann und 3. ein Mitglied aus der Gruppe der nichtregionalen Mitglieder die einem anderen Mitglied dieser Gruppe zugeteilten Anteile zeichnen kann, wenn dieses Mitglied die Anteile nicht selbst zeichnen will.
 
 ### Abschnitt 8 Änderung der Vorschriften für die Wahl der Direktoren
 
@@ -1036,13 +1037,13 @@ Streitigkeiten, die während des Wahlganges auftauchen, werden durch die Stimmen
 
 ## IV. Abänderung des Reglements
 
-15. Dieses Reglement kann vom Gouverneursrat auf einer seiner Tagungen oder durch Abstimmung ohne Anberaumung einer Tagung mit Dreiviertelsmehrheit der Gesamtstimmenzahl der Mitgliedstaaten einschliesslich
+15. Dieses Reglement kann vom Gouverneursrat auf einer seiner Tagungen oder durch Abstimmung ohne Anberaumung einer Tagung mit Dreiviertelsmehrheit der Gesamtstimmenzahl der Mitgliedstaaten einschliesslich:
 
-- a) einer Zweidrittelsmehrheit der Gouverneure der regionalen Mitglieder bei einer Änderung der Abschnitte 1, 2, 3, 5 bis 14 und 15 Buchstabe a) und
-- b) einer Zweidrittelsmehrheit der Gouverneure der nichtregionalen Mitglieder bei der Änderung der Abschnitte 4 und 15 Buchstabe b)
+- a) einer Zweidrittelsmehrheit der Gouverneure der regionalen Mitglieder bei einer Änderung der Abschnitte 1, 2, 3, 5 bis 14 und 15 Buchstabe a); und
+- b) einer Zweidrittelsmehrheit der Gouverneure der nichtregionalen Mitglieder bei der Änderung der Abschnitte 4 und 15 Buchstabe b),
 - [tab] geändert werden.
 
-Geltungsbereich des Übereinkommens am 1. August 1989
+Geltungsbereich am 16. Dezember 2024
 
 | Vertragsstaaten | Ratifikation oder Annahme |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1070,79 +1071,76 @@ Geltungsbereich des Übereinkommens am 1. August 1989
 | Italien | 26. Mai | 1977 | 26. Mai | 1977 |
 | Jamaika | 30. Dezember | 1969 | 30. Dezember | 1969 |
 | Japan | 9. Juli | 1976 | 9. Juli | 1976 |
-| Jugoslawien | 9. Juli | 1976 | 9. Juli | 1976 |
 | Kanada | 3. Mai | 1972 | 3. Mai | 1972 |
 | Kolumbien | 21. Dezember | 1959 | 30. Dezember | 1959 |
 | Mexiko | 30. Dezember | 1959 | 30. Dezember | 1959 |
 | Nicaragua | 29. Dezember | 1959 | 30. Dezember | 1959 |
-| Niederlande* | 10. Januar | 1977 | 10. Januar | 1977 |
+| Niederlande | 10. Januar | 1977 | 10. Januar | 1977 |
+| Aruba | 10. Januar | 1977 | 10. Januar | 1977 |
+| Curaçao | 10. Januar | 1977 | 10. Januar | 1977 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 10. Januar | 1977 | 10. Januar | 1977 |
+| Sint Maarten | 10. Januar | 1977 | 10. Januar | 1977 |
 | Norwegen | 7. Juli | 1986 | 7. Juli | 1986 |
-| Oesterreich | 10. Januar | 1977 | 10. Januar | 1977 |
+| Österreich | 10. Januar | 1977 | 10. Januar | 1977 |
 | Panama | 29. Dezember | 1959 | 30. Dezember | 1959 |
 | Paraguay | 16. Dezember | 1959 | 30. Dezember | 1959 |
 | Peru | 30. Dezember | 1959 | 30. Dezember | 1959 |
 | Portugal | 25. März | 1980 | 25. März | 1980 |
 | Schweden | 19. September | 1977 | 19. September | 1977 |
 | Schweiz | 9. Juli | 1976 | 9. Juli | 1976 |
+| Serbien | 9. Juli | 1976 | 9. Juli | 1976 |
 | Spanien | 9. Juli | 1976 | 9. Juli | 1976 |
-| Surinam | 12. Dezember | 1980 | 12. Dezember | 1980 |
+| Suriname | 12. Dezember | 1980 | 12. Dezember | 1980 |
 | Trinidad und Tobago | 10. Juli | 1967 | 10. Juli | 1967 |
 | Uruguay | 12. Februar | 1960 | 12. Februar | 1960 |
 | Venezuela | 13. Februar | 1960 | 13. Februar | 1960 |
-| Vereinigte Staaten [tab]von Amerika | 14. Oktober | 1959 | 30. Dezember | 1959 |
-| * Erklärung siehe hiernach |  |  |  |  |
-
-Erklärung
-
-Niederlande
-
-Das Übereinkommen gilt für das Königreich in Europa, die Niederländischen Antillen und Aruba.
+| Vereinigte Staaten | 14. Oktober | 1959 | 30. Dezember | 1959 |
 
 [^1]: AS 1977 395
-[^2]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^3]: Vermittels einer Reihe von zu verschiedenen Zeitpunkten gefassten Beschlüssen, wo von der letzte am Tage der Bestätigung dieses Textes in Kraft trat, erhöhte die Versammlung der Gouverneure das bewilligte Kapital der Bank auf 8 465 810 000 US-Dollar, Gold- gewicht und Feinheit wie oben angegeben (entsprechend dem jetzigen Wert von 10 212 673 000 US-Dollar), verteilt auf 846 581 Aktien. Diese Beschlüsse haben auch die Dollarbeträge und die Anzahl der Aktien betreffend das übliche Kapital modifiziert, das im Vertrag anderweitig erwähnt ist.
-[^4]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^5]: Aufgehoben durch Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^6]: Fassung gemäss Abschnitt 2 der Entschliessung AG6-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^7]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^8]: Aufgehoben durch Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^9]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^10]: Text aufgehoben gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
+[^2]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^3]: Vermittels einer Reihe von zu verschiedenen Zeitpunkten gefassten Beschlüssen, wo von der letzte am Tage der Bestätigung dieses Textes in Kraft trat, erhöhte die Versammlung der Gouverneure das bewilligte Kapital der Bank auf 8 465 810 000 US-Dollar, Goldgewicht und Feinheit wie oben angegeben (entsprechend dem jetzigen Wert von 10 212 673 000 US-Dollar), verteilt auf 846 581 Aktien. Diese Beschlüsse haben auch die Dollarbeträge und die Anzahl der Aktien betreffend das übliche Kapital modifiziert, das im Vertrag anderweitig erwähnt ist.
+[^4]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^5]: Aufgehoben durch Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, mt Wirkung seit 31. Dez. 1987 (AS 1988 1902).
+[^6]: Fassung gemäss Abschnitt 2 der Entschliessung AG6-8/87 vom 24. Dez. 1987, mit Wirkung seit 31. Dez. 1987 (AS 1988 1902).
+[^7]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^8]: Aufgehoben durch Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, mit Wirkung seit 31. Dez. 1987 (AS 1988 1902).
+[^9]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^10]: Text aufgehoben gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, mit Wirkung seit 31. Dez. 1987 (AS 1988 1902).
 [^11]: Fassung gemäss Ziff. I Bst. a der Entschliessung AG-1/77 vom 27. Jan. 1977, in Kraft seit 27. April 1977 (AS 1988 1900).
-[^12]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^13]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^14]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
+[^12]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^13]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^14]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
 [^15]: Fassung gemäss Ziff I Bst. b der Entschliessung AG-1/77 vom 27. Jan. 1977, in Kraft seit 27. April 1977 (AS 1988 1900).
-[^16]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^17]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^18]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
+[^16]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^17]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^18]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
 [^19]: Geänderter, vom Gouverneurrat genehmigter Wortlaut mit Wirkung ab 27. April 1977.
 [^20]: Fassung gemäss Ziff. I Bst. c der Entschliessung AG-1/77 vom 27. Jan. 1977, in Kraft seit 27. April 1977 (AS 1988 1900).
 [^21]: Vermittels einer Reihe von zu verschiedenen Zeitpunkten gefassten Beschlüssen, wovon der letzte am Tage der Beglaubigung dieses Textes in Kraft trat, erhöhte die Versammlung der Gouverneure die autorisierten Mittel des Fonds auf einen Betrag, der 5 439 974 000 US-Dollar des jetzigen Wertes entspricht.
-[^22]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^23]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^24]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^25]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^26]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^27]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^28]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^29]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^30]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^31]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^32]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^33]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^34]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^35]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^36]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^37]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^38]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^39]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^40]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^41]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^42]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^43]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^44]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
-[^45]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
+[^22]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987 (AS 1988 1902).
+[^23]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^24]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^25]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^26]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^27]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^28]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^29]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^30]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^31]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^32]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^33]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^34]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^35]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^36]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^37]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^38]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^39]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^40]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^41]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^42]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^43]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^44]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
+[^45]: Fassung gemäss Abschnitt 2 der Entschliessung AG-8/87 vom 24. Dez. 1987, in Kraft seit 31. Dez. 1987 (AS 1988 1902).
 [^46]: US-Dollar mit dem Gewicht und Feingehalt der seit dem 18. Oktober 1973 geltenden geänderten Parität des US-Dollars.
 [^47]: US-Dollar mit dem Gewicht und Feingehalt vom 1. Januar 1959.
 [^48]: US-Dollar mit dem Gewicht und Feingehalt der seit dem 18. Oktober 1973 geltenden geänderten Parität des US-Dollars.
@@ -1151,4 +1149,4 @@ Das Übereinkommen gilt für das Königreich in Europa, die Niederländischen An
 [^51]: US-Dollar mit dem Gewicht und Feingehalt vom 1. Januar 1959.
 [^52]: US-Dollar mit dem Gewicht und Feingehalt der seit dem 18. Oktober 1973 geltenden geänderten Parität des US-Dollars.
 [^53]: US-Dollar mit dem Gewicht und Feingehalt der seit dem 18. Oktober 1973 geltenden geänderten Parität des US-Dollars.
-[^54]: Fassung gemäss Abschnitt 3 der Entschliessung AG-8/87 vom 24. Dez. 1987 (SR 0.972.40).
+[^54]: Fassung gemäss Abschnitt 3 der Entschliessung AG-8/87 vom 24. Dez. 1987 (AS 1988 1902).
