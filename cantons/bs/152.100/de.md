@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.100"
 title: "Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/6475/show_as_json"
+version: "2024-12-16"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/6476/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2877"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Geschäftsordnung des Grossen Rates
 
 (GO)
 
-Vom 29. Juni 2006 (Stand 1. August 2023)
+Vom 29. Juni 2006 (Stand 16. Dezember 2024)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -178,7 +178,8 @@ erlässt folgendes Gesetz:
 - h) es koordiniert die Öffentlichkeitsarbeit des Grossen Rates und seiner Organe,
 - i) \* es entscheidet über die Einreihung der Stellen sowie ad personam-Einreihungen der dem Grossen Rat unterstellten oder zugeordneten Dienste,
 - j) \* es entscheidet über die Teilnahme der Gerichte an den Grossratssitzungen gemäss § 27a,
-- k) \* es vertritt den Grossen Rat in allen ihn betreffenden rechtlichen Verfahren.
+- k) \* es vertritt den Grossen Rat in allen ihn betreffenden rechtlichen Verfahren,
+- l) \* es ergreift Massnahmen zum Schutz der persönlichen Integrität der Ratsmitglieder und legt in einem Reglement die Einzelheiten wie Anwendungsbereich, Massnahmen und Verfahren fest.
 
 ###### § 19 Parlamentsdienst
 
@@ -864,6 +865,8 @@ KB 05.07.2006
 | 08.02.2023 | 01.08.2023 | § 64 Abs. 1 | geändert | KB 11.02.2023 |
 | 08.02.2023 | 01.08.2023 | § 64 Abs. 3 | eingefügt | KB 11.02.2023 |
 | 08.02.2023 | 01.08.2023 | § 82 Abs. 2<sup>bis</sup> | eingefügt | KB 11.02.2023 |
+| 16.10.2024 | 16.12.2024 | § 18 Abs. 2, lit. k) | geändert | KB 19.10.2024 |
+| 16.10.2024 | 16.12.2024 | § 18 Abs. 2, lit. l) | eingefügt | KB 19.10.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -890,6 +893,8 @@ KB 05.07.2006
 | § 18 Abs. 2, lit. j) | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
 | § 18 Abs. 2, lit. j) | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 18 Abs. 2, lit. k) | 08.02.2023 | 01.08.2023 | eingefügt | KB 11.02.2023 |
+| § 18 Abs. 2, lit. k) | 16.10.2024 | 16.12.2024 | geändert | KB 19.10.2024 |
+| § 18 Abs. 2, lit. l) | 16.10.2024 | 16.12.2024 | eingefügt | KB 19.10.2024 |
 | § 20 Abs. 1<sup>bis</sup> | 08.02.2023 | 01.08.2023 | eingefügt | KB 11.02.2023 |
 | § 21 Abs. 2 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
 | § 21 Abs. 2 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
