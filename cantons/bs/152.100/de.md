@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.100"
 title: "Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/248078/de"
+version: "2024-12-16"
+source: "https://www.lexfind.ch/tolv/248114/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2877"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Geschäftsordnung des Grossen Rates
 
 Gesetz über die Geschäftsordnung des Grossen Rates
 (GO)
-Vom 29. Juni 2006 (Stand 1. August 2023)
+Vom 29. Juni 2006 (Stand 16. Dezember 2024)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf § 99 der Verfassung des Kantons Basel-Stadt vom 23. März 2005 1), nach Einsichtnahme in den Bericht der Spezialkommission für die Umsetzung der neuen Verfassung Nr. 06.5165.02
 vom 23. Mai 2006,
@@ -294,7 +294,11 @@ Grossen Rat unterstellten oder zugeordneten Dienste,
 j) *
 es entscheidet über die Teilnahme der Gerichte an den Grossratssitzungen gemäss § 27a,
 k) *
-es vertritt den Grossen Rat in allen ihn betreffenden rechtlichen Verfahren.
+es vertritt den Grossen Rat in allen ihn betreffenden rechtlichen Verfahren,
+l) *
+es ergreift Massnahmen zum Schutz der persönlichen Integrität der Ratsmitglieder und
+legt in einem Reglement die Einzelheiten wie Anwendungsbereich, Massnahmen und
+Verfahren fest.
 1
 
 § 19
@@ -2400,6 +2404,26 @@ eingefügt
 
 KB 11.02.2023
 
+16.10.2024
+
+16.12.2024
+
+§ 18 Abs. 2, lit. k)
+
+geändert
+
+KB 19.10.2024
+
+16.10.2024
+
+16.12.2024
+
+§ 18 Abs. 2, lit. l)
+
+eingefügt
+
+KB 19.10.2024
+
 bis
 
 21
@@ -2628,6 +2652,26 @@ KB 11.02.2023
 eingefügt
 
 KB 11.02.2023
+
+§ 18 Abs. 2, lit. k)
+
+16.10.2024
+
+16.12.2024
+
+geändert
+
+KB 19.10.2024
+
+§ 18 Abs. 2, lit. l)
+
+16.10.2024
+
+16.12.2024
+
+eingefügt
+
+KB 19.10.2024
 
 § 20 Abs. 1bis
 
@@ -2873,6 +2917,23 @@ KB 09.12.2017
 
 bis
 
+22
+
+152.100
+
+Geschäftsordnung des Grossen Rates
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+bis
+
 06.12.2017
 
 01.02.2018
@@ -2890,25 +2951,6 @@ KB 09.12.2017
 geändert
 
 KB 11.02.2023
-
-§ 43 Abs. 4
-
-bis
-
-22
-
-152.100
-
-Geschäftsordnung des Grossen Rates
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 43 Abs. 5
 
@@ -3390,6 +3432,23 @@ geändert
 
 -
 
+§ 43 Abs. 4
+
+23
+
+152.100
+
+Geschäftsordnung des Grossen Rates
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 85
 
 17.10.2012
@@ -3409,21 +3468,6 @@ totalrevidiert
 aufgehoben
 
 KB 12.12.2015
-
-23
-
-152.100
-
-Geschäftsordnung des Grossen Rates
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 85 Abs. 1, lit. d)
 
