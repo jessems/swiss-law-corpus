@@ -4,8 +4,8 @@ sr: "0.972.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/397_397_397"
 title: "Accordo istitutivo dell'8 aprile 1959 della Banca interamericana di sviluppo (con All.)"
 lang: "it"
-version: "1989-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/397_397_397/19890801/it/xml/fedlex-data-admin-ch-eli-cc-1977-397_397_397-19890801-it-xml-2.xml"
+version: "2024-12-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/397_397_397/20241216/it/xml/fedlex-data-admin-ch-eli-cc-1977-397_397_397-20241216-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,23 +13,13 @@ format: "akn"
 
 RU **1977** 397; FF **1975** II 505
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo istitutivo<br>della Banca interamericana di sviluppo
 
-Conchiuso in Washington l’8 aprile 1959
+Conchiuso in Washington l’8 aprile 1959<br>Emendato nel 1964, 1968, 1972, 1974<br>Approvato dall’Assemblea federale il 2 dicembre 1975[^1]<br>Accettato con strumento depositato dalla Svizzera il 9 luglio 1976<br>Entrato in vigore per la Svizzera il 9 luglio 1976<br>Emendato con effetto al 27 aprile 1977
 
-Emendato nel 1964, 1968, 1972, 1974
-
-Approvato dall’Assemblea federale il 2 dicembre 1975[^2]
-
-Accettato con strumento depositato dalla Svizzera il 9 luglio 1976
-
-Entrato in vigore per la Svizzera il 9 luglio 1976
-
-Emendato con effetto al 27 aprile 1977
-
-(Stato 1° agosto 1989)
+(Stato 16 dicembre 2024)
 
 I Paesi, i cui rappresentanti firmano il presente accordo,
 
@@ -63,13 +53,13 @@ La Banca si prefigge di contribuire ad accelerare il processo di sviluppo, econo
 
 I Paesi extraregionali, membri del Fondo monetario internazionale, e la Svizzera possono essere associati alla Banca nelle date e giusta le norme generali previamente stabilite dall’Assemblea dei governatori. Dette norme non potranno essere modificate se non tramite una decisione dell’Assemblea dei governatori, presa con la maggioranza dei due terzi del numero totale dei governatori, comprendente i due terzi dei governatori dei membri extraregionali e rappresentante almeno i tre quarti dei voti dei Paesi membri.
 
-## Sezione 1 A[^3] Categorie di risorse
+## Sezione 1 A[^2] Categorie di risorse
 
 Le risorse della Banca constano delle risorse ordinarie di capitale, previste nel presente articolo, e delle risorse del Fondo delle operazioni speciali (d’appresso «Fondo») definito nell’articolo IV.
 
 ## Sezione 2 Capitale ordinario autorizzato
 
-(a) Il capitale ordinario autorizzato della Banca sarà inizialmente di ottocentocinquanta milioni di dollari ($ 850 000 000) degli Stati Uniti, peso e titolo vigenti il 1° gennaio 1959, suddivisi in 85 000 azioni, d’un valore nominale di diecimila dollari ($ 10 000), offerte in sottoscrizione ai Paesi membri, conformemente alla sezione 3 del presente articolo[^4].
+(a) Il capitale ordinario autorizzato della Banca sarà inizialmente di ottocentocinquanta milioni di dollari ($ 850 000 000) degli Stati Uniti, peso e titolo vigenti il 1° gennaio 1959, suddivisi in 85 000 azioni, d’un valore nominale di diecimila dollari ($ 10 000), offerte in sottoscrizione ai Paesi membri, conformemente alla sezione 3 del presente articolo[^3].
 
 (b) Il capitale ordinario autorizzato è suddiviso in capitale azionario versato e in capitale azionario richiamabile. Il capitale azionario versato sarà di quattrocento milioni di dollari ($ 400 000 000) e il capitale azionario richiamabile sarà di quattrocentocinquanta milioni di dollari ($ 450 000 000) per gli scopi specificati nella sezione 4 (a) (ii) del presente articolo.
 
@@ -80,15 +70,15 @@ Le risorse della Banca constano delle risorse ordinarie di capitale, previste ne
 
 (d) L’aumento del capitale, previsto al paragrafo precedente, si effettuerà in quanto capitale azionario richiamabile.
 
-(e)[^5] Nonostante i paragrafi (c) e (d) della presente sezione e con riserva dell’articolo VIII sezione 4 (b), il capitale ordinario autorizzato potrà venir aumentato mediante decisione dell’Assemblea dei governatori, presa con la maggioranza dei tre quarti dei voti dei Paesi membri, inclusa la maggioranza dei tre quarti del numero totale dei Governatori, comprendente a sua volta la maggioranza dei due terzi dei Governatori dei membri regionali alla data e nella forma che l’Assemblea stessa avrà ritenuto opportune.
+(e)[^4] Nonostante i paragrafi (c) e (d) della presente sezione e con riserva dell’articolo VIII sezione 4 (b), il capitale ordinario autorizzato potrà venir aumentato mediante decisione dell’Assemblea dei governatori, presa con la maggioranza dei tre quarti dei voti dei Paesi membri, inclusa la maggioranza dei tre quarti del numero totale dei Governatori, comprendente a sua volta la maggioranza dei due terzi dei Governatori dei membri regionali alla data e nella forma che l’Assemblea stessa avrà ritenuto opportune.
 
-(f)...[^6]
+(f)[^5] ...
 
 ## Sezione 3 Sottoscrizione delle azioni
 
-(a)[^7] Ogni Paese membro sottoscriverà la propria parte d’azioni sul capitale ordinario della Banca. Il numero delle azioni sottoscrivende dei membri fondatori è fissato nell’Allegato A, il quale specifica gli obblighi incombenti a ciascun membro per quanto concerne il capitale azionario versato effettivamente e il capitale azionario richiamabile. Il numero delle azioni sottoscrivende dagli altri membri sarà stabilito dalla Banca.
+(a)[^6] Ogni Paese membro sottoscriverà la propria parte d’azioni sul capitale ordinario della Banca. Il numero delle azioni sottoscrivende dei membri fondatori è fissato nell’Allegato A, il quale specifica gli obblighi incombenti a ciascun membro per quanto concerne il capitale azionario versato effettivamente e il capitale azionario richiamabile. Il numero delle azioni sottoscrivende dagli altri membri sarà stabilito dalla Banca.
 
-(b)[^8] In caso d’aumento del capitale ordinario, giusta la sezione 2 (c) o (e) del presente articolo, ogni Paese membro avrà diritto, alle condizioni fissate dalla Banca, a una frazione dell’aumento pari al rapporto intercorrente tra le azioni da esso sottoscritte e il capitale della Banca precedente l’aumento. Tuttavia nessun Paese membro sarà tenuto a sottoscrivere una parte qualunque dell’aumento di capitale.
+(b)[^7] In caso d’aumento del capitale ordinario, giusta la sezione 2 (c) o (e) del presente articolo, ogni Paese membro avrà diritto, alle condizioni fissate dalla Banca, a una frazione dell’aumento pari al rapporto intercorrente tra le azioni da esso sottoscritte e il capitale della Banca precedente l’aumento. Tuttavia nessun Paese membro sarà tenuto a sottoscrivere una parte qualunque dell’aumento di capitale.
 
 (c) Le azioni sul capitale ordinario, sottoscritte dai Membri fondatori, saranno emesse alla pari. Le azioni successivamente sottoscritte saranno pure emesse alla pari tranne ove, per circostanze speciali, in Banca avesse deciso di emetterle altrimenti.
 
@@ -96,14 +86,14 @@ Le risorse della Banca constano delle risorse ordinarie di capitale, previste ne
 
 (e) Le azioni sul capitale ordinario non potranno essere né costituite in pegno né gravate di onere alcuno, e saranno unicamente trasferibili alla Banca.
 
-(f) ...[^9]
+(f)[^8] ...
 
 ## Sezione 4 Pagamento delle sottoscrizioni
 
 (a) Il pagamento delle azioni sottoscritte sul capitale ordinario della Banca, giusta l’allegato A, verrà effettuato come segue:
 
 - (i) l’ammontare sottoscritto da ogni Paese sul capitale azionario versato sarà suddiviso in tre rate, la prima equivalente al 20 per cento, la seconda e la terza equivalenti ciascuna al 40 per cento del detto ammontare. Ogni Paese verserà la prima rata in un giorno qualsiasi successivo alla data in cui il presente accordo sarà stato firmato in suo nome e ne sarà stato depositato lo strumento d’accettazione o di ratificazione, giusta l’articolo XV sezione 1, tuttavia non oltre il 30 settembre 1960. Le due altre rate saranno pagate alle date stabilite dalla Banca, comunque non prima del 30 settembre 1961, rispettivamente del 30 settembre 1962. Il pagamento di ogni rata va effettuato come segue: 50 per cento in oro o in dollari degli Stati Uniti d’America, oppure nelle due forme, e 50 per cento nella moneta nazionale del Paese membro;
-- (ii)[^10] La parte della sottoscrizione sul capitale azionario ordinario richiamabile sarà richiesta soltanto qualora la Banca ne abbisogni per far fronte a impegni derivanti dall’articolo III sezione 4 (ii) e (iii), purché detti impegni corrispondano sia a mutui integrati nelle risorse ordinarie di capitale della Banca, sia a garanzie che impegnano dette risorse. Nel caso di un tale richiamo, il pagamento verrà attuato, a scelta del membro, in oro, in dollari USA, nella moneta pienamente convertibile del Paese membro oppure nella moneta necessaria per regolare quegli impegni della Banca che hanno motivato il richiamo.
+- (ii)[^9] La parte della sottoscrizione sul capitale azionario ordinario richiamabile sarà richiesta soltanto qualora la Banca ne abbisogni per far fronte a impegni derivanti dall’articolo III sezione 4 (ii) e (iii), purché detti impegni corrispondano sia a mutui integrati nelle risorse ordinarie di capitale della Banca, sia a garanzie che impegnano dette risorse. Nel caso di un tale richiamo, il pagamento verrà attuato, a scelta del membro, in oro, in dollari USA, nella moneta pienamente convertibile del Paese membro oppure nella moneta necessaria per regolare quegli impegni della Banca che hanno motivato il richiamo.
 - Il richiami di sottoscrizioni non ancora pagate devono concernere una percentuale uniforme per tutte le azioni.
 
 (b) Ogni pagamento d’un Membro nella propria moneta, giusta il paragrafo (a) (i) della presente sezione, dovrà consistere in un ammontare il quale, secondo l’opinione della Banca, risulti, in dollari SUA del peso e titolo vigenti il 1° gennaio 1959, pari al valore totale di quella parte di sottoscrizione il cui regolamento è in atto. Il versamento iniziale consterà dell’ammontare che il Membro riterrà adeguato, ma resterà soggetto a rettifiche da attuare entro i 60 giorni successivi alla scadenza del versamento. La Banca determinerà l’entità delle rettifiche necessarie per raggiungere l’equivalente in dollari dell’ammontare totale da pagare in virtù del presente paragrafo.
@@ -123,23 +113,23 @@ Rimane inteso che, nel presente accordo, l’espressione «risorse ordinarie di 
 - (iv) tutti i redditi provenienti dai mutui concessi sulle risorse qui sopra indicate o provenienti da garanzie cui si applichino le clausole della sezione 4 (a) (ii) del presente articolo; e
 - (v) tutti gli altri redditi provenienti da una qualunque delle fonti sopra elencate.
 
-# Art. IIA[^11]Capitale interregionale della Banca
+# Art. IIA[^10]Capitale interregionale della Banca
 
 # Art. IIIOperazioni
 
-## Sezione 1[^12] Impiego delle risorse
+## Sezione 1[^11] Impiego delle risorse
 
 Le risorse e i servizi della Banca vanno utilizzati esclusivamente per attuare gli scopi e per svolgere i compiti elencati nell’articolo I del presente accordo, come pure per finanziare lo sviluppo di qualsiasi Membro della Banca di sviluppo dei Caraibi, mediante la concessione di mutui e d’assistenza tecnica a questa istituzione.
 
 ## Sezione 2 Categorie d’operazioni
 
-(a)[^13] Le operazioni della Banca si articolano in operazioni ordinarie e operazioni speciali;
+(a)[^12] Le operazioni della Banca si articolano in operazioni ordinarie e operazioni speciali;
 
-(b)[^14] Le operazioni ordinarie vanno finanziate tramite le risorse ordinarie di capitale della Banca, quali definite nell’Articolo II Sezione 5, e consisteranno esclusivamente in mutui, eseguiti o garantiti dalla Banca, o in mutui cui essa partecipa, rimborsabili soltanto nella o nelle monete nelle quali sono stati concessi. Queste operazioni sono assoggettate ai termini e alle condizioni che la Banca avrà ritenuto opportuni e che risulteranno compatibili con i disposti del presente Accordo.
+(b)[^13] Le operazioni ordinarie vanno finanziate tramite le risorse ordinarie di capitale della Banca, quali definite nell’Articolo II Sezione 5, e consisteranno esclusivamente in mutui, eseguiti o garantiti dalla Banca, o in mutui cui essa partecipa, rimborsabili soltanto nella o nelle monete nelle quali sono stati concessi. Queste operazioni sono assoggettate ai termini e alle condizioni che la Banca avrà ritenuto opportuni e che risulteranno compatibili con i disposti del presente Accordo.
 
 (c) Le operazioni speciali sono quelle finanziate con le risorse del Fondo, giusta l’articolo IV.
 
-## Sezione 3[^15] Direttiva della separazione
+## Sezione 3[^14] Direttiva della separazione
 
 (a) Le risorse ordinarie del capitale (art. II sez. 5) e le risorse del Fondo (art. IV sez. 3 (h)) dovranno essere mantenute, utilizzate, impegnate, investite o collocate in un modo qualunque, ma sempre indipendentemente le une dalle altre.
 
@@ -151,25 +141,25 @@ Le risorse e i servizi della Banca vanno utilizzati esclusivamente per attuare g
 
 ## Sezione 4 Metodi per consentire o garantire i mutui
 
-Con riserva delle condizioni definite nel presente articolo, la Banca potrà consentire o garantire mutui in favore dei Membri, delle suddivisioni politiche e degli enti governativi dei medesimi, delle imprese site nei loro territori, come pure in favore della Banca di sviluppo dei Caraibi, conformandosi a uno dei seguenti metodi:[^16]
+Con riserva delle condizioni definite nel presente articolo, la Banca potrà consentire o garantire mutui in favore dei Membri, delle suddivisioni politiche e degli enti governativi dei medesimi, delle imprese site nei loro territori, come pure in favore della Banca di sviluppo dei Caraibi, conformandosi a uno dei seguenti metodi:[^15]
 
 - (i) consentire mutui diretti o partecipare a mutui diretti utilizzando le risorse del proprio capitale ordinario versato (visti i disposti della sez. 13 del presente articolo), oppure le risorse provenienti dalle proprie riserve e dall’eccedenza non distribuita, o infine le risorse del Fondo libere da oneri;
-- (ii) consentire mutui diretti o partecipare a mutui diretti utilizzando le risorse acquisite sul mercato capitalizio, mediante prestito o altra operazione, per essere incorporate alle risorse ordinarie di capitale della Banca o alle risorse del Fondo e[^17]
-- (iii)[^18] garantire, in tutto o in parte, tramite risorse ordinarie di capitale …[^19] o risorse del Fondo, i mutui consentiti, tranne casi eccezionali, tramite l’investimento privato.
+- (ii) consentire mutui diretti o partecipare a mutui diretti utilizzando le risorse acquisite sul mercato capitalizio, mediante prestito o altra operazione, per essere incorporate alle risorse ordinarie di capitale della Banca o alle risorse del Fondo e[^16]
+- (iii)[^17] garantire, in tutto o in parte, tramite risorse ordinarie di capitale …[^18] o risorse del Fondo, i mutui consentiti, tranne casi eccezionali, tramite l’investimento privato.
 
-## Sezione 5[^20] Limitazione delle operazioni
+## Sezione 5[^19] Limitazione delle operazioni
 
 (a) L’ammontare totale dei mutui e delle garanzie correnti, accordati dalla Banca come operazioni ordinarie, non dovrà superare in nessun momento l’ammontare totale del capitale ordinario della Banca, sottoscritto e libero di oneri, aumentato dell’eccedenza non distribuita e delle riserve non gravate comprese nelle risorse ordinarie di capitale, quali definite nell’articolo II sezione 5, ma esclusi i redditi destinati alla riserva speciale, di cui nella sezione 13 del presente articolo, ed esclusi pure i redditi delle risorse ordinarie di capitale destinati, per decisione dell’Assemblea dei governatori, alle riserve non utilizzabili per mutui o garanzie.
 
 (b) Nel caso di prestiti consentiti sui fondi mutuati dalla Banca, cui è applicabile l’articolo II sezione 4 (a) (ii), l’ammontare di capitale dovuto e pagabile alla Banca in una data moneta non dovrà mai superare il saldo delle somme non ancora rimborsate che la Banca ha mutuato per incorporarle alle proprie risorse ordinarie di capitale e che sono pagabili in quella stessa moneta.
 
-## Sezione 6[^21] Finanziamento di mutui diretti
+## Sezione 6[^20] Finanziamento di mutui diretti
 
 La Banca, nel concedere mutui diretti o nel partecipare a tali mutui, potrà realizzare il finanziamento ricorrendo ad una delle seguenti forme:
 
 (a) Fornire al mutuatario quelle monete dei Paesi membri, diverse dalla moneta del Membro sul cui territorio si realizza il progetto, le quali gli tornino necessarie per coprire la parte del costo del progetto che va pagata in divise straniere.
 
-(b)[^22] Assicurare il finanziamento delle spese connesse con gli obiettivi del mutuo, effettuate nel territorio stesso del Membro ove si realizza il progetto. Tuttavia, e soltanto in casi speciali, segnatamente allorché il progetto comporta indirettamente un accrescimento della domanda di divise straniere nel detto Paese, il finanziamento accordato dalla Banca, per le spese locali, potrà essere fornito sia in oro, sia in monete diverse da quella del Paese interessato. In tale circostanza l’ammontare del finanziamento non dovrà eccedere una porzione ragionevole delle spese locali assunte dal mutuatario.
+(b)[^21] Assicurare il finanziamento delle spese connesse con gli obiettivi del mutuo, effettuate nel territorio stesso del Membro ove si realizza il progetto. Tuttavia, e soltanto in casi speciali, segnatamente allorché il progetto comporta indirettamente un accrescimento della domanda di divise straniere nel detto Paese, il finanziamento accordato dalla Banca, per le spese locali, potrà essere fornito sia in oro, sia in monete diverse da quella del Paese interessato. In tale circostanza l’ammontare del finanziamento non dovrà eccedere una porzione ragionevole delle spese locali assunte dal mutuatario.
 
 ## Sezione 7 Norme e condizioni per consentire o garantire i mutui
 
@@ -235,7 +225,7 @@ Il Fondo è retto dalle disposizioni del presente articolo e dalle altre norme d
 
 (b) I membri dell’Organizzazione degli Stati Americani, ammessi alla Banca dopo la data stipulata nell’articolo XV sezione 1 alinea a), il Canada, le Bahamas e la Guyana, nonché i Paesi ammessi in applicazione dell’articolo II sezione 1 alinea b), apporteranno al Fondo le quote stabilite dalla Banca, con le condizioni da questa fissate.
 
-(c) Il Fondo sarà impostato con risorse iniziali di centocinquanta milioni di dollari ($ 150 000 000) degli Stati Uniti, peso e titolo vigenti il 1° gennaio 1959, versati dai Membri fondatori giusta le quote specificate nell’allegato B[^23].
+(c) Il Fondo sarà impostato con risorse iniziali di centocinquanta milioni di dollari ($ 150 000 000) degli Stati Uniti, peso e titolo vigenti il 1° gennaio 1959, versati dai Membri fondatori giusta le quote specificate nell’allegato B[^22].
 
 (d) Il pagamento delle quote avverrà nel modo seguente:
 
@@ -255,7 +245,7 @@ Il Fondo è retto dalle disposizioni del presente articolo e dalle altre norme d
 (h) Rimane inteso che, nel presente testo, l’espressione «risorse del Fondo» si riferisce ai seguenti elementi:
 
 - (i) contributi apportati dei Membri giusta i paragrafi (c) e (g) della presente sezione;
-- (ii<sup>)</sup>[^24] fondi provenienti da mutui, cui non s’applica l’articolo II sezione 4 (a) (ii) e specificamente ascrivibili alle risorse del Fondo;
+- (ii<sup>)</sup>[^23] fondi provenienti da mutui, cui non s’applica l’articolo II sezione 4 (a) (ii) e specificamente ascrivibili alle risorse del Fondo;
 - (iii) fondi ricevuti come rimborsi di mutui consentiti mediante le risorse indicate qui sopra;
 - (iv) redditi provenienti da operazioni che hanno utilizzato o vincolato qualunque risorsa summenzionata;
 - (v) ogni altra risorsa a disposizione del Fondo.
@@ -315,9 +305,9 @@ I disposti dell’articolo X s’applicheranno parimente al Fondo, rimanendo int
 
 ## Sezione 1 Impiego delle monete
 
-(a)[^25] La moneta di qualsiasi Paese membro, detenuta dalla Banca come parte delle proprie risorse ordinarie di capitale o delle risorse del Fondo, potrà essere, indipendentemente dal modo in cui è stata acquisita, utilizzata dalla Banca e da qualunque detentore che da essa l’avesse ricevuta, senza restrizione alcuna da parte del Membro in questione, per il pagamento di beni e servizi prodotti sul territorio del medesimo.
+(a)[^24] La moneta di qualsiasi Paese membro, detenuta dalla Banca come parte delle proprie risorse ordinarie di capitale o delle risorse del Fondo, potrà essere, indipendentemente dal modo in cui è stata acquisita, utilizzata dalla Banca e da qualunque detentore che da essa l’avesse ricevuta, senza restrizione alcuna da parte del Membro in questione, per il pagamento di beni e servizi prodotti sul territorio del medesimo.
 
-(b)[^26] I Paesi membri non potranno mantenere né imporre misure restrittive d’alcun genere, le quali, in vista di pagamenti in un Paese qualsiasi, limitino l’uso delle risorse seguenti da parte della Banca o di qualunque detentore che da questa le avesse ricevute:
+(b)[^25] I Paesi membri non potranno mantenere né imporre misure restrittive d’alcun genere, le quali, in vista di pagamenti in un Paese qualsiasi, limitino l’uso delle risorse seguenti da parte della Banca o di qualunque detentore che da questa le avesse ricevute:
 
 - (i) oro e dollari ricevuti dalla Banca in pagamento del 50 per cento della sottoscrizione di ogni Membro al capitale azionario ordinario della Banca e del 50 per cento della quotaparte di ogni Membro nel Fondo, conformemente ai disposti dell’articolo II e dell’articolo IV, rispettivamente;
 - (ii) monete dei Membri, acquistate con le risorse di cui nel precedente capoverso;
@@ -325,11 +315,11 @@ I disposti dell’articolo X s’applicheranno parimente al Fondo, rimanendo int
 - (iv) oro e dollari, ricevuti dalla Banca come ammortamento di capitale o pagamento d’interessi e altri oneri su mutui consentiti mediante i fondi in oro e in dollari, di cui nel capoverso (i) del presente paragrafo; monete ricevute come pagamento di capitale, degli interessi e di altri oneri su mutui consentiti nelle monete, di cui ai capoversi (ii) e (iii) del presente paragrafo, e monete ricevute in pagamento di provvigioni o di tasse relative alle garanzie concesse dalla Banca;
 - (v) monete, diverse dalla moneta nazionale di un Membro, ricevute dalla Banca giusta l’articolo VII sezione 4 (d) e l’articolo IV sezione 10, provenienti dalla ripartizione degli utili netti.
 
-(c)[^27] La moneta di un Membro, detenuta dalla Banca in quanto parte delle sue risorse ordinarie di capitale o come parte delle risorse del Fondo, la quale non rientri in una delle categorie elencate nel paragrafo (b) della presente sezione, potrà pure essere utilizzata dalla Banca, o da qualunque detentore che da essa l’avesse ricevuta, per effettuare pagamenti in qualsiasi Paese, senza restrizione alcuna, tranne ove il Membro abbia notificato alla Banca il suo desiderio che l’autorizzazione della propria moneta, o di una parte di essa, venga limitata ai fini specificati nel paragrafo (a) della presente sezione.
+(c)[^26] La moneta di un Membro, detenuta dalla Banca in quanto parte delle sue risorse ordinarie di capitale o come parte delle risorse del Fondo, la quale non rientri in una delle categorie elencate nel paragrafo (b) della presente sezione, potrà pure essere utilizzata dalla Banca, o da qualunque detentore che da essa l’avesse ricevuta, per effettuare pagamenti in qualsiasi Paese, senza restrizione alcuna, tranne ove il Membro abbia notificato alla Banca il suo desiderio che l’autorizzazione della propria moneta, o di una parte di essa, venga limitata ai fini specificati nel paragrafo (a) della presente sezione.
 
-(d)[^28] I Membri non potranno imporre restrizione alcuna al diritto della Banca di conservare le monete ricevute come rimborso di mutui diretti, accordati mediante i fondi mutuati integrati nelle risorse ordinarie … di capitale della Banca, e d’impiegare dette monete, sia per l’ammortamento, sia per il pagamento anticipato, sia per il riscatto totale o parziale delle proprie obbligazioni.
+(d)[^27] I Membri non potranno imporre restrizione alcuna al diritto della Banca di conservare le monete ricevute come rimborso di mutui diretti, accordati mediante i fondi mutuati integrati nelle risorse ordinarie … di capitale della Banca, e d’impiegare dette monete, sia per l’ammortamento, sia per il pagamento anticipato, sia per il riscatto totale o parziale delle proprie obbligazioni.
 
-(e)[^29] L’oro o le monete, detenuti dalla Banca come parte delle proprie risorse ordinarie di capitale ... o delle risorse del Fondo, non potranno essere impiegati dalla Banca per acquistare altre monete, tranne ove la Banca stessa ne sia stata autorizzata con la maggioranza dei due terzi dei voti dei Membri. Le monete, acquistate conformemente ai disposti del presente paragrafo, non saranno sottoposte alle norme relative al mantenimento del valore delle monete, stipulate nella sezione 3 del presente articolo.
+(e)[^28] L’oro o le monete, detenuti dalla Banca come parte delle proprie risorse ordinarie di capitale ... o delle risorse del Fondo, non potranno essere impiegati dalla Banca per acquistare altre monete, tranne ove la Banca stessa ne sia stata autorizzata con la maggioranza dei due terzi dei voti dei Membri. Le monete, acquistate conformemente ai disposti del presente paragrafo, non saranno sottoposte alle norme relative al mantenimento del valore delle monete, stipulate nella sezione 3 del presente articolo.
 
 ## Sezione 2 Valutazione delle monete
 
@@ -337,15 +327,15 @@ Ogniqualvolta tornasse necessario ai fini del presente accordo, la valutazione d
 
 ## Sezione 3 Mantenimento del valore delle monete possedute dalla Banca
 
-(a)[^30] Ogniqualvolta, presso il Fondo monetario internazionale, il valore alla pari della moneta di un Membro risulterà ridotto, oppure il tasso di cambio della moneta di un Membro risulterà, secondo l’opinione della Banca, considerevolmente deteriorato, il Membro dovrà, entro ragionevole termine, versare, nella propria moneta, alla Banca una somma aggiuntiva sufficiente a ristabilire sul livello iniziale il valore totale in dollari della propria moneta, detenuta dalla Banca come risorsa ordinaria di capitale ... o come risorsa del Fondo; resta eccettuata invece la moneta proveniente dai mutui contratti dalla Banca. Come tallone monetario fungerà il dollaro degli Stati Uniti d’America, peso e titolo vigenti il 1° gennaio 1959.
+(a)[^29] Ogniqualvolta, presso il Fondo monetario internazionale, il valore alla pari della moneta di un Membro risulterà ridotto, oppure il tasso di cambio della moneta di un Membro risulterà, secondo l’opinione della Banca, considerevolmente deteriorato, il Membro dovrà, entro ragionevole termine, versare, nella propria moneta, alla Banca una somma aggiuntiva sufficiente a ristabilire sul livello iniziale il valore totale in dollari della propria moneta, detenuta dalla Banca come risorsa ordinaria di capitale ... o come risorsa del Fondo; resta eccettuata invece la moneta proveniente dai mutui contratti dalla Banca. Come tallone monetario fungerà il dollaro degli Stati Uniti d’America, peso e titolo vigenti il 1° gennaio 1959.
 
-(b)[^31] Ogniqualvolta, presso il Fondo monetario internazionale, il valore alla pari della moneta d’un Membro risulterà aumentato, oppure il tasso di cambio della moneta di un Membro risulterà, secondo l’opinione della Banca, considerevolmente rivalutato, la Banca dovrà, entro ragionevole termine, restituire al detto Membro una quantità della moneta di questo, pari all’accrescimento di valore dell’ammontare totale che la Banca detiene, in detta moneta, come risorsa ordinaria di capitale … o come risorsa del Fondo; restano eccettuati invece i fondi provenienti dai mutui contratti dalla Banca. All’uopo, il tallone monetario resterà lo stesso di quello indicato nel paragrafo precedente.
+(b)[^30] Ogniqualvolta, presso il Fondo monetario internazionale, il valore alla pari della moneta d’un Membro risulterà aumentato, oppure il tasso di cambio della moneta di un Membro risulterà, secondo l’opinione della Banca, considerevolmente rivalutato, la Banca dovrà, entro ragionevole termine, restituire al detto Membro una quantità della moneta di questo, pari all’accrescimento di valore dell’ammontare totale che la Banca detiene, in detta moneta, come risorsa ordinaria di capitale … o come risorsa del Fondo; restano eccettuati invece i fondi provenienti dai mutui contratti dalla Banca. All’uopo, il tallone monetario resterà lo stesso di quello indicato nel paragrafo precedente.
 
 (c) La Banca potrà rinunciare ai disposti della presente sezione allorché il Fondo monetario internazionale avrà modificato, in proporzione uniforme, il valore alla pari delle monete di tutti i Membri.
 
 (d) Nonostante qualunque altro disposto della presente sezione, i termini e le condizioni di ogni aumento delle risorse del Fondo, conformemente all’articolo IV sezione 3 (g), potranno comprendere disposizioni relative al mantenimento del valore delle monte, diverse da quelle previste nella presente sezione, applicabili alle risorse del Fondo provenienti da questo aumento.
 
-## Sezione 4[^32] Metodi di conservazione delle monete
+## Sezione 4[^31] Metodi di conservazione delle monete
 
 La Banca accetterà, da ogni Membro, titoli di credito o titoli analoghi emessi dal governo del medesimo, o dal depositario da esso designato, in sostituzione della moneta del Membro stesso, tuttavia non oltre quel 50 per cento della sottoscrizione di capitale ordinario autorizzato né quel 50 per cento della sottoscrizione alle risorse del Fondo che, giusta gli articoli II e IV rispettivamente, risultano pagabili in moneta nazionale, purché questa moneta non sia necessaria alla Banca stessa per condurre innanzi le proprie operazioni. I titoli di cui sopra non saranno negoziabili, non frutteranno interesse e saranno pagabili alla Banca, su domanda della medesima, al loro valore alla pari. Con le stesse condizioni, la Banca accetterà pure siffatti titoli in sostituzione di qualunque parte della sottoscrizione d’un Membro …, le cui condizioni di sottoscrizione non esigano il pagamento in moneta.
 
@@ -366,7 +356,7 @@ Per raggiungere le finalità del presente articolo, la Banca potrà conchiudere 
 
 (a) La Banca potrà conchiudere, con i Membri o con le aziende beneficiarie dell’assistenza tecnica, intese comportanti il rimborso di spese, alle condizioni che la Banca riterrà adeguate.
 
-(b)[^33] Le spese incorse per l’assistenza tecnica, e non rimborsate dai beneficiari, saranno coperte mediante i profitti netti delle risorse ordinarie di capitale … o del Fondo. Tuttavia, durante i tre primi mesi dell’operazione, la Banca potrà utilizzare, per far fronte alle spese, le risorse iniziali del Fondo, sino a concorrenza del 3 per cento.
+(b)[^32] Le spese incorse per l’assistenza tecnica, e non rimborsate dai beneficiari, saranno coperte mediante i profitti netti delle risorse ordinarie di capitale … o del Fondo. Tuttavia, durante i tre primi mesi dell’operazione, la Banca potrà utilizzare, per far fronte alle spese, le risorse iniziali del Fondo, sino a concorrenza del 3 per cento.
 
 # Art. VIIPoteri diversi e ripartizione dei benefici
 
@@ -374,7 +364,7 @@ Per raggiungere le finalità del presente articolo, la Banca potrà conchiudere 
 
 Oltre i poteri indicati nelle altre parti del presente accordo, la Banca è facoltata:
 
-- (i)[^34] a mutuare dei fondi, e all’uopo a fornire le garanzie che riterrà convenienti, purché, prima di vendere le proprie obbligazioni sul mercato d’un Paese, abbia ottenuto l’assenso del Paese stesso e del Membro nella cui moneta le obbligazioni sono stilate. Inoltre, nel caso di mutui per fondi da incorporare nelle risorse ordinarie di capitale … la Banca dovrà ottenere l’assenso dei detti Paesi affinché il prodotto del mutuo possa poi essere scambiato con la moneta di qualunque altro Paese, senza restrizione alcuna;
+- (i)[^33] a mutuare dei fondi, e all’uopo a fornire le garanzie che riterrà convenienti, purché, prima di vendere le proprie obbligazioni sul mercato d’un Paese, abbia ottenuto l’assenso del Paese stesso e del Membro nella cui moneta le obbligazioni sono stilate. Inoltre, nel caso di mutui per fondi da incorporare nelle risorse ordinarie di capitale … la Banca dovrà ottenere l’assenso dei detti Paesi affinché il prodotto del mutuo possa poi essere scambiato con la moneta di qualunque altro Paese, senza restrizione alcuna;
 - (ii) ad acquistare e vendere i titoli da essa emessi o garantiti, o nei quali ha investito dei fondi, a condizione d’ottenere l’assenso del Paese nel cui territorio detti valori devono essere acquistati o venduti;
 - (iii) a investire, con l’approvazione della maggioranza dei due terzi dei voti dei Membri, i fondi non indispensabili per le proprie operazioni, nelle obbligazioni che essa avrà determinato;
 - (iv) a garantire i titoli che tiene in portafoglio onde facilitarne la vendita;
@@ -384,14 +374,13 @@ Oltre i poteri indicati nelle altre parti del presente accordo, la Banca è faco
 
 Sul recto di ogni valore garantito o emesso dalla Banca sarà chiaramente indicato che questo valore non costituisce un obbligo d’un Governo; qualora, per contro, esso obblighi un determinato Governo, il titolo ne recherà espressa menzione.
 
-## Sezione 3[^35] Modalità d’esecuzione degli impegni della Banca in caso di carenza di pagamento
+## Sezione 3[^34] Modalità d’esecuzione degli impegni della Banca in caso di carenza di pagamento
 
 (a) La Banca, in caso di carenza o di minaccia di carenza di rimborso d’un mutuo consentito o garantito tramite le risorse ordinarie … dovrà prendere i provvedimenti che riterrà opportuni per modificare le condizioni del mutuo stesso, tranne per quanto concerne la moneta nella quale il mutuo va rimborsato.
 
 (b) Gli ammontari per i pagamenti da effettuarsi dalla Banca, onde rispondere ai propri obblighi risultanti da mutui contratti o da garanzie accordate in virtù dell’articolo III sezione 4 (ii) e (iii) e concernenti le proprie risorse ordinarie di capitale, verranno attinti:
 
-- (i) innanzi tutto dalla riserva speciale prevista nell’articolo III sezione 13;
-- e
+- (i) innanzi tutto dalla riserva speciale prevista nell’articolo III sezione 13; e
 - (ii) successivamente, nella misura necessaria e nel momento dalla Banca ritenuto opportuno, dalle altre riserve, dall’eccedenza e dai fondi corrispondenti al capitale pagato tramite le azioni di capitale ordinario.
 
 (c) La Banca potrà, come disposto nell’articolo II sezione 4 (a) (ii), richiamare un ammontare conveniente sulle sottoscrizioni di capitale ordinario non versate dai Membri, onde far fronte ai pagamenti contrattuali d’interessi, agli altri oneri e agli ammortamenti dei suoi propri prestiti, pagabili tramite le proprie risorse ordinarie di capitale, oppure per far fronte agli obblighi relativi a pagamenti analoghi concernenti i prestiti pagabili o garantiti tramite le proprie risorse ordinarie di capitale. La Banca inoltre, se ritiene che la carenza di pagamento sarà di lunga durata, potrà richiamare, su dette sottoscrizioni non pagate, una parte aggiuntiva la quale non dovrà superare, nel corso d’un anno qualunque, l’1 per cento del totale delle sottoscrizioni dei Membri alle risorse ordinarie di capitale, onde:
@@ -399,7 +388,7 @@ Sul recto di ogni valore garantito o emesso dalla Banca sarà chiaramente indica
 - (i) liberarsi, tramite riscatto anzitermine, o tramite qualunque altra via, dei propri obblighi concernenti, in tutto o in parte, il capitale non rimborsato d’un prestito da essa garantito che impegni le sue risorse ordinarie di capitale e il cui debitore è in mora;
 - (ii) liberarsi, tramite riscatto o qualunque altra via, dei propri impegni relativi all’insieme o a una parte delle sue obbligazioni ancora pendenti, pagabili tramite le proprie risorse ordinarie di capitale.
 
-## Sezione 4[^36] Ripartizione o trasferimento dei benefici netti e dell’eccedenza
+## Sezione 4[^35] Ripartizione o trasferimento dei benefici netti e dell’eccedenza
 
 (a) L’Assemblea dei governatori potrà periodicamente determinare quale quota dei benefici netti e dell’eccedenza delle risorse ordinarie di capitale … potrà essere distribuita. La ripartizione avrà luogo solamente allorché le riserve avranno raggiunto un livello ritenuto sufficiente dall’Assemblea dei governatori.
 
@@ -424,15 +413,15 @@ La Banca comprenderà un’Assemblea dei governatori, un Consiglio dei direttori
 (b) L’Assemblea dei governatori potrà delegare, al Consiglio dei direttori esecutivi, tutti i suoi poteri, tranne i seguenti:
 
 - (i) ammettere nuovi membri e stabilirne le condizioni d’ammissione;
-- (ii)[^37] aumentare o ridurre il capitale ordinario autorizzato della Banca e le contribuzioni al Fondo;
+- (ii)[^36] aumentare o ridurre il capitale ordinario autorizzato della Banca e le contribuzioni al Fondo;
 - (iii) eleggere il presidente della Banca e stabilirne la rimunerazione;
 - (iv) pronunciare la sospensione d’un Membro, giusta l’articolo IX sezione 2;
 - (v) stabilire la rimunerazione dei direttori esecutivi e dei loro supplenti;
 - (vi) decidere, in sede d’appello, circa le interpretazioni date al presente accordo dal Consiglio dei direttori esecutivi;
 - (vii) permettere la conclusione d’intese di carattere generale, onde collaborare con altri enti internazionali;
-- (viii)[^38] approvare, presa conoscenza del rapporto di verifica dei conti, il bilancio generale e lo stato delle perdite e dei profitti dell’istituto;
-- (ix)[^39] definire le riserve e stabilire la ripartizione dei benefici netti delle risorse ordinarie di capitale e del Fondo;
-- (x)[^40] assumere contrattualmente periti contabili, estranei all’istituto, per verificare e vidimare il bilancio generale, nonché gli stati delle perdite e dei profitti dell’istituto stesso;
+- (viii)[^37] approvare, presa conoscenza del rapporto di verifica dei conti, il bilancio generale e lo stato delle perdite e dei profitti dell’istituto;
+- (ix)[^38] definire le riserve e stabilire la ripartizione dei benefici netti delle risorse ordinarie di capitale e del Fondo;
+- (x)[^39] assumere contrattualmente periti contabili, estranei all’istituto, per verificare e vidimare il bilancio generale, nonché gli stati delle perdite e dei profitti dell’istituto stesso;
 - (xi) emendare il presente accordo;
 - (xii) decidere di por termine alle operazioni della Banca e di procedere alla ripartizione dell’attivo.
 
@@ -470,7 +459,7 @@ La Banca comprenderà un’Assemblea dei governatori, un Consiglio dei direttori
 
 (i) Il Consiglio dei direttori esecutivi stabilirà la struttura basilare della Banca, inclusi il numero e le attribuzioni generali dei principali posti amministrativi e tecnici, ed approverà il preventivo dell’istituto.
 
-## Sezione 4[^41] Votazioni
+## Sezione 4[^40] Votazioni
 
 (a) Ogni Membro dispone di 135 voti, più un voto per ogni azione posseduta sul capitale ordinario …, rimanendo tuttavia inteso che, per quanto concerne l’aumento del capitale ordinario …, autorizzato, l’Assemblea dei governatori potrà negare alle relative azioni il diritto di voto nonché sottrarre detto aumento di capitale ai diritti di prelazione, stabiliti nell’articolo II sezione 3 (b).
 
@@ -506,7 +495,7 @@ Il vicepresidente esecutivo partecipa alle riunioni del Consiglio dei direttori 
 
 ## Sezione 6 Pubblicazione di rapporti e comunicazione d’informazioni
 
-(a)[^42] La Banca pubblicherà un rapporto annuo recante i conti debitamente verificati e certificati da commissari ai conti. Essa, ogni tre mesi, distribuirà pure ai Membri un riassunto della propria situazione finanziaria e uno stato delle perdite e profitti dando risalto, per il periodo in questione, ai risultati delle operazioni ordinarie.
+(a)[^41] La Banca pubblicherà un rapporto annuo recante i conti debitamente verificati e certificati da commissari ai conti. Essa, ogni tre mesi, distribuirà pure ai Membri un riassunto della propria situazione finanziaria e uno stato delle perdite e profitti dando risalto, per il periodo in questione, ai risultati delle operazioni ordinarie.
 
 (b) La Banca potrà pubblicare qualunque altro rapporto ritenuto utile per il raggiungimento delle proprie finalità e per l’assolvimento dei propri compiti.
 
@@ -526,7 +515,7 @@ Il Paese sospeso perde automaticamente la propria qualità di Membro un anno dop
 
 Il Paese sospeso non potrà, fintanto che il provvedimento vige, esercitare alcun diritto derivante dal presente accordo, tranne quello di recesso, ma continuerà ad essere vincolato a tutti gli obblighi che gli incombono.
 
-## Sezione 3[^43] Regolamento dei conti
+## Sezione 3[^42] Regolamento dei conti
 
 (a) Un Paese, non appena abbia cessato d’essere Membro, non partecipa più ai profitti e alle perdite della Banca e non assume più responsabilità alcuna per quanto concerne i mutui e le garanzie consentiti dalla Banca; tuttavia dovrà soddisfare i debiti e gli obblighi verso la Banca finché resterà pendente una parte di mutui o garanzie assunti dalla Banca prima ch’esso cessasse d’esserne Membro.
 
@@ -556,7 +545,7 @@ La Banca può cessare le operazioni mediante una decisione dell’Assemblea dei 
 
 (a) La responsabilità dei Membri, per quanto concerne le sottoscrizioni sul capitale e il deprezzamento delle loro monete, non cesserà se non quando tutti gli obblighi della Banca, compresi quelli di carattere eventuale, saranno stati soddisfatti.
 
-(b)[^44] I creditori diretti verranno pagati dapprima sugli attivi della Banca e, in seguito, sui fondi ottenuti come capitale azionario da versare effettivamente ma non pagato e sui fondi ottenuti come capitale azionario richiamabile. Prima d’effettuare un qualunque pagamento ai creditori diretti, il Consiglio dei direttori esecutivi dovrà prendere le disposizioni necessarie per assicurare una distribuzione al prorata tra i creditori portatori d’obbligazioni dirette e i creditori portatori d’obbligazioni eventuali.
+(b)[^43] I creditori diretti verranno pagati dapprima sugli attivi della Banca e, in seguito, sui fondi ottenuti come capitale azionario da versare effettivamente ma non pagato e sui fondi ottenuti come capitale azionario richiamabile. Prima d’effettuare un qualunque pagamento ai creditori diretti, il Consiglio dei direttori esecutivi dovrà prendere le disposizioni necessarie per assicurare una distribuzione al prorata tra i creditori portatori d’obbligazioni dirette e i creditori portatori d’obbligazioni eventuali.
 
 ## Sezione 4 Ripartizione dell’attivo
 
@@ -634,13 +623,13 @@ Ogni Membro prenderà, conformemente al suo sistema legale, i provvedimenti nece
 
 # Art. XIIEmendamenti
 
-(a)[^45] Il presente accordo potrà essere emendato per decisione dell’Assemblea dei governatori, presa con la maggioranza dei governatori comprendente i due terzi dei governatori dei Membri regionali, rappresentanti almeno i tre quarti dei voti dei Membri, rimanendo inteso tuttavia che le maggioranze previste nell’articolo II sezione 1 (b) non possono venir modificate se non con le maggioranze stesse che vi sono enunciate.
+(a)[^44] Il presente accordo potrà essere emendato per decisione dell’Assemblea dei governatori, presa con la maggioranza dei governatori comprendente i due terzi dei governatori dei Membri regionali, rappresentanti almeno i tre quarti dei voti dei Membri, rimanendo inteso tuttavia che le maggioranze previste nell’articolo II sezione 1 (b) non possono venir modificate se non con le maggioranze stesse che vi sono enunciate.
 
 (b) Nonostante i disposti del paragrafo (a), qui innanzi, occorre l’unanimità nell’Assemblea dei governatori per adottare emendamenti concernenti:
 
 - (i) il diritto di recesso dalla Banca, previsto nell’articolo IX sezione 1;
 - (ii) il diritto di acquistare azioni della Banca e di contribuire al Fondo, previsto nell’articolo II sezione 3 (b) e nell’articolo IV sezione 3 (g), rispettivamente;
-- [tab] (iii)[^46] la limitazione della responsabilità, prevista nell’articolo II sezione 3 (d) … e nell’articolo IV sezione 5.
+- (iii)[^45] la limitazione della responsabilità, prevista nell’articolo II sezione 3 (d) … e nell’articolo IV sezione 5.
 
 (c) Ogni proposta d’emendare il presente accordo, emanante da un Membro o dal Consiglio dei direttori esecutivi, va comunicata al presidente dell’Assemblea dei governatori, il quale la sottoporrà all’esame della medesima. Adottato che sia un emendamento, la Banca lo comunica, con nota ufficiale, a tutti i Membri. Gli emendamenti entreranno in vigore, per tutti i Membri, 3 mesi dopo la data della nota ufficiale, a meno che l’Assemblea dei governatori abbia stabilito un altro termine.
 
@@ -653,6 +642,8 @@ Ogni Membro prenderà, conformemente al suo sistema legale, i provvedimenti nece
 I Membri particolarmente interessati nella vertenza avranno il diritto di farsi rappresentare nel Consiglio dei direttori esecutivi, conformemente all’articolo VII sezione 3 (g).
 
 (b) Ogni Membro, di fronte ad una decisione del Consiglio dei direttori esecutivi pronunciata in virtù del paragrafo precedente, potrà chiedere che la vertenza venga deferita all’Assemblea dei governatori; la decisione di quest’ultima è definitiva. Fintanto che la decisione dell’Assemblea dei governatori è pendente, la Banca, nella misura ritenuta necessaria, potrà agire in base alla decisione del Consiglio dei direttori esecutivi.
+
+## Sezione 2 Arbitrato
 
 Le vertenze che insorgessero tra la Banca e un Paese non più membro, o tra la Banca e un Membro dopo la decisione di cessare le operazioni, verranno sottoposte ad un tribunale arbitrale trimembre. Un arbitro verrà nominato dalla Banca, un altro dal Paese interessato e il terzo, ove le Parti non convengano altrimenti, dal Segretario generale dell’Organizzazione degli Stati Americani. Qualora gli sforzi per giungere ad un’intesa unanime fallissero, si procederà alla pronuncia del lodo, preso con la maggioranza dei 3 arbitri.
 
@@ -775,7 +766,7 @@ I Paesi extraregionali, partecipi del Fondo monetario internazionale, e la Svizz
 - c)
   Otto Paesi extraregionali, almeno, compresi almeno quattro Paesi i cui contributi al Fondo delle operazioni speciali (Fondo) risulti, come minimo, di 60 000 000 di dollari statunitensi ciascuno, devono, tramite deposito, presso la Banca, degli istrumenti adeguati, essersi obbligati:
   - i) A sottoscrivere almeno 31 100 azioni del capitale interregionale, conformemente alla sezione 2 delle presenti norme generali;
-  - ii) A versare al Fondo una somma equivalente ad almeno 375 000 000 di dollari statunitensi[^47], giusta la sezione 3 delle presenti norme.
+  - ii) A versare al Fondo una somma equivalente ad almeno 375 000 000 di dollari statunitensi[^46], giusta la sezione 3 delle presenti norme.
 
 Il Consiglio dei direttori esecutivi, qualora lo ritenga opportuno, potrà ridurre, dopo il 1° marzo 1976, l’ammontare totale delle sottoscrizioni d’azioni e l’ammontare totale dei contributi al Fondo, specificati negli alinea (i) e (ii) qui innanzi.
 
@@ -783,7 +774,7 @@ Le sottoscrizioni al capitale interregionale e i contributi al Fondo da parte de
 
 ## Sottoscrizioni al capitale interregionale versato
 
-| Paesi | Azioni | Ammontari<br>in dollari<br>del 1959<sup>[^48]</sup> | Ammontari<br>in dollari<br>correnti<sup>[^49]</sup> |
+| Paesi | Azioni | Ammontari<br>in dollari<br>del 1959<sup>[^47]</sup> | Ammontari<br>in dollari<br>correnti<sup>[^48]</sup> |
 |---|---|---|---|
 | Austria | 69 | 690 000 | 832 377 |
 | Belgio | 171 | 1 710 000 | 2 062 847 |
@@ -804,7 +795,7 @@ Le sottoscrizioni al capitale interregionale e i contributi al Fondo da parte de
 
 ## Totale delle sottoscrizioni al capitale interregionale
 
-| Paesi | Azioni | Ammontari<br>in dollari<br>del 1959<sup>[^50]</sup> | Ammontari<br>in dollari<br>correnti<sup>[^51]</sup> |
+| Paesi | Azioni | Ammontari<br>in dollari<br>del 1959<sup>[^49]</sup> | Ammontari<br>in dollari<br>correnti<sup>[^50]</sup> |
 |---|---|---|---|
 | Austria | 419 | 4 190 000 | 5 054 578 |
 | Belgio | 1 036 | 10 360 000 | 12 497 716 |
@@ -825,7 +816,7 @@ Le sottoscrizioni al capitale interregionale e i contributi al Fondo da parte de
 
 ## Sottoscrizioni al capitale interregionale richiamabile
 
-| Paesi | Azioni | Ammontari<br>in dollari<br>del 1959<sup>[^52]</sup> | Ammontari<br>in dollari<br>correnti<sup>[^53]</sup> |
+| Paesi | Azioni | Ammontari<br>in dollari<br>del 1959<sup>[^51]</sup> | Ammontari<br>in dollari<br>correnti<sup>[^52]</sup> |
 |---|---|---|---|
 | Austria | 350 | 3 500 000 | 4 222 201 |
 | Belgio | 865 | 8 650 000 | 10 434 869 |
@@ -846,7 +837,7 @@ Le sottoscrizioni al capitale interregionale e i contributi al Fondo da parte de
 
 ## Contributi al Fondo delle operazioni speciali
 
-| Paesi | Ammontari<br>in dollari<br>correnti[^54] |
+| Paesi | Ammontari<br>in dollari<br>correnti[^53] |
 |---|---|
 | Austria | 5 054 578 |
 | Belgio | 12 497 716 |
@@ -927,12 +918,12 @@ I Paesi extraregionali diversi da quelli enumerati nella sezione 1 delle present
 
 Le azioni sul capitale interregionale e le quote contributive al Fondo, previste nella sezione 1 (c) delle presenti norme ma non sottoscritte dai Paesi extraregionali (sezione 1 delle norme) o da altri Paesi extraregionali (sezione 5 delle norme) entro 2 anni dall’entrata in vigore delle norme stesse, potranno essere sottoscritte allora dagli Extraregionali che, in quel momento, avranno la qualità di membro. Ognuno di questi Membri avrà il diritto di sottoscrivere una parte delle azioni disponibili equivalente alla proporzione intercorrente tra le azioni già sottoscritte e l’ammontare totale del capitale interregionale sottoscritto. Analogamente, ognuno di questi Membri avrà il diritto di sottoscrivere una parte delle quote non sottoscritte al Fondo, equivalente alla proporzione intercorrente tra il suo contributo e l’ammontare totale dei contributi sottoscritti. In occasione di ogni sottoscrizione, si curerà di mantenere la proporzione tra il capitale versato e il capitale richiamabile, nonché tra i contributi al Fondo e le sottoscrizioni di capitale determinata nelle presenti norme. I pagamenti delle sottoscrizioni di capitale versato e dei contributi al Fondo, come anche le sottoscrizioni al capitale richiamabile, andranno fatti entro un termine di 3 anni a contare dalla data d’entrata in vigore delle presenti norme.
 
-### Sezione 7[^55] Quorum speciale e numero di voti
+### Sezione 7[^54] Quorum speciale e numero di voti
 
 (a) L’accordo della maggioranza dei due terzi dei governatori dei Membri extraregionali, rappresentante almeno i tre quarti dei voti dei Membri extraregionali, è necessario per l’approvazione di:
 
 - Ogni emendamento dell’Accordo istitutivo che tocchi:
-- [tab] (1) il numero dei governatori nominandi dai Membri extraregionali; (2) il numero dei direttori esecutivi eligendi dai Governi dei Membri extraregionali, come detto nell’articolo VIII sezione 3 (b) (ii) dell’Accordo; (3) l’articolo VII sezione 3 (d), (e) e (f) dell’Accordo; oppure (4) le disposizioni concernenti la ripartizione dei benefici netti e dell’eccedenza di risorse interregionali di capitale, figuranti nell’articolo 7 sezione 4 dell’Accordo.
+- il numero dei governatori nominandi dai Membri extraregionali; (2) il numero dei direttori esecutivi eligendi dai Governi dei Membri extraregionali, come detto nell’articolo VIII sezione 3 (b) (ii) dell’Accordo; (3) l’articolo VII sezione 3 (d), (e) e (f) dell’Accordo; oppure (4) le disposizioni concernenti la ripartizione dei benefici netti e dell’eccedenza di risorse interregionali di capitale, figuranti nell’articolo 7 sezione 4 dell’Accordo.
 
 (b) Nessun aumento della sottoscrizione di un Membro, al capitale ordinario o al capitale interregionale, potrà essere attuato (e si rinuncia con le presenti al relativo diritto) qualora esso comporti la riduzione del numero dei voti (i) dei Membri in sviluppo della regione, a meno del 53,5 per cento del totale dei voti dei Membri; (ii) del Membro che possiede il maggior numero d’azioni della Banca, a meno del 34,5 per cento del detto totale; oppure (iii) del Canada, a meno del 4 per cento del detto totale; rimane nondimeno inteso che, nonostante i precedenti disposti e l’articolo VIII sezione 4 (b) dell’Accordo istitutivo, ogni risoluzione dell’Assemblea dei governatori aumentante il capitale ordinario o il capitale interregionale della Banca dovrà specificare che: (1) per evitare la caduta, sotto la percentuale fissata, del numero dei voti del gruppo specifico dei Paesi emergenti della regione, ogni membro del gruppo può sottoscrivere le azioni assegnate a un altro membro del gruppo, qualora questi non desideri farlo; (2) il gruppo di Paesi emergenti della regione può rinunciare al disposto concernente le percentuali dei voti, per quanto concerne l’alinea (i), mentre gli Stati Uniti e il Canada possono agire analogamente per quanto concerne rispettivamente gli alinea (ii) e (iii); e (3) ogni Membro del gruppo degli Extraregionali può sottoscrivere le azioni assegnate a un altro membro del gruppo, qualora questo non desideri farlo.
 
@@ -1038,9 +1029,9 @@ Le controversie che venissero a insorgere in occasione della procedura elettoral
 - (a) Per quanto concerne gli emendamenti delle sezioni 1, 2, 3, 5 a 14 e 15 (a), la maggioranza dei due terzi dei governatori dei Membri regionali; e
 - (b) Per quanto concerne gli emendamenti delle sezioni 4 e 15 (b), la maggioranza dei due terzi dei governatori dei Membri extraregionali.
 
-Campo d’applicazione dell’accordo il 1° agosto 1989
+Campo d’applicazione il 16 dicembre 2024
 
-| Stati partecipanti | Ratificazione o Accettazione |  | Entrata in vigore |  |
+| Stati partecipanti | Ratificazione o <br>Accettazione |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Argentina | 14 ottobre | 1959 | 30 dicembre | 1959 |
 | Austria | 10 gennaio | 1977 | 10 gennaio | 1977 |
@@ -1067,85 +1058,81 @@ Campo d’applicazione dell’accordo il 1° agosto 1989
 | Honduras | 29 dicembre | 1959 | 30 dicembre | 1959 |
 | Israele | 9 luglio | 1976 | 9 luglio | 1976 |
 | Italia | 26 maggio | 1977 | 26 maggio | 1977 |
-| Jugoslavia | 9 luglio | 1976 | 9 luglio | 1976 |
 | Messico | 30 dicembre | 1959 | 30 dicembre | 1959 |
 | Nicaragua | 29 dicembre | 1959 | 30 dicembre | 1959 |
 | Norvegia | 7 luglio | 1986 | 7 luglio | 1986 |
-| Paesi Bassi* | 10 gennaio | 1977 | 10 gennaio | 1977 |
+| Paesi Bassi | 10 gennaio | 1977 | 10 gennaio | 1977 |
+| Aruba | 10 gennaio | 1977 | 10 gennaio | 1977 |
+| Curaçao | 10 gennaio | 1977 | 10 gennaio | 1977 |
+| Parte caraibica (Bonaire, <br> Sint Eustatius e Saba) | 10 gennaio | 1977 | 10 gennaio | 1977 |
+| Sint Maarten | 10 gennaio | 1977 | 10 gennaio | 1977 |
 | Panama | 29 dicembre | 1959 | 30 dicembre | 1959 |
 | Paraguay | 16 dicembre | 1959 | 30 dicembre | 1959 |
 | Perù | 30 dicembre | 1959 | 30 dicembre | 1959 |
 | Portogallo | 25 marzo | 1980 | 25 marzo | 1980 |
 | Repubblica Dominicana | 16 dicembre | 1959 | 30 dicembre | 1959 |
 | Salvador | 29 dicembre | 1959 | 30 dicembre | 1959 |
+| Serbia | 9 luglio | 1976 | 9 luglio | 1976 |
 | Spagna | 9 luglio | 1976 | 9 luglio | 1976 |
-| Stati Uniti d’America | 14 ottobre | 1959 | 30 dicembre | 1959 |
+| Stati Uniti | 14 ottobre | 1959 | 30 dicembre | 1959 |
 | Surinam | 12 dicembre | 1980 | 12 dicembre | 1980 |
 | Svezia | 19 settembre | 1977 | 19 settembre | 1977 |
 | Svizzera | 9 luglio | 1976 | 9 luglio | 1976 |
 | Trinidad e Tobago | 10 luglio | 1967 | 10 luglio | 1967 |
 | Uruguay | 12 febbraio | 1960 | 12 febbraio | 1960 |
 | Venezuela | 13 febbraio | 1960 | 13 febbraio | 1960 |
-| * Dichiarazione, vedi qui appresso. |  |  |  |  |
 
-# Dichiarazione
-
-Paesi Bassi
-
-L’accordo è applicabile al Regno in Europa, alle Antille olandesi e ad Aruba.
-
-[^1]: Dal testo originale francese.
-[^2]: RU 1977 395
-[^3]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^4]: Con diverse successive risoluzioni, l’Assemblea dei Governatori ha aumentato il capitale autorizzato a 8 465 810 000 dollari USA, di peso e titolo specificati sopra (equivalenti a 10 212 673 000 dollari correnti), ripartito in 846 581 azioni. Le risoluzioni in parola hanno parimenti modificato gli ammontari e i numeri di azioni citati in altri passi del testo.
-[^5]: Nuovo tenore giusta al sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^6]: Abrogata giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^7]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^8]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^9]: Abrogata giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^10]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^11]: Testo abrogato giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^12]: Nuovo tenore giusta il n. I lett. a della risoluzione AG-1/77 del 27 gen. 1977, in vigore dal 27 apr. 1977 (RU 1988 1900).
-[^13]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^14]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^15]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^16]: Nuovo tenore giusta il n. I lett. b della risoluzione AG-1/77 del 27 gen. 1977, in vigore dal 27 apr. 1977 (RU 1988 1900).
-[^17]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^18]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^19]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^20]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^21]: Testo emendato, approvato dal Consiglio dei governatori con effetto dal 27 aprile 1977.
-[^22]: Nuovo tenore giusta il n. I lett. c della risoluzione AG-1/77 del 27 gen. 1977, in vigore dal 27 apr. 1977 (RU 1988 1900).
-[^23]: In virtù di una serie di risoluzioni di data diversa, l’ultima delle quali ha avuto effetto il giorno in cui il presente testo è stato certificato, l’Assemblea dei governatori ha aumentato le risorse autorizzate del Fondo a 5 439 974 000 $ correnti degli SUA.
-[^24]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^25]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^26]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^27]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^28]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^29]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^30]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^31]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^32]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^33]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^34]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^35]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^36]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^37]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^38]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^39]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^40]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^41]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^42]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^43]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^44]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^45]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^46]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
-[^47]: Dollari SUA, peso e titolo vigenti allorché è intervenuta, il 18 ottobre 1973, la modificazione della parità.
-[^48]: Dollari degli Stati Uniti di peso e titolo vigenti il 1° gennaio 1959.
-[^49]: Dollari degli Stati Uniti di peso e titolo vigenti in seguito alla modifica della parità, effettuata il 18 ottobre 1973.
-[^50]: Dollari degli Stati Uniti di peso e titolo vigenti il 1° gennaio 1959.
-[^51]: Dollari degli Stati Uniti di peso e titolo vigenti in seguito alla modifica della parità, effettuata il 18 ottobre 1973.
-[^52]: Dollari degli Stati Uniti di peso e titolo vigenti il 1° gennaio 1959.
-[^53]: Dollari degli Stati Uniti di peso e titolo vigenti in seguito alla modifica della parità, effettuata il 18 ottobre 1973.
-[^54]: Dollari degli Stati Uniti di peso e titolo vigenti in seguito alla modifica della parità, effettuata il 18 ottobre 1973.
-[^55]: Nuovo tenore giusta la sezione 3 della risoluzione AG-8/87 del 24 dic. 1987 (RS 0.972.40).
+[^1]: RU 1977 395
+[^2]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^3]: Con diverse successive risoluzioni, l’Assemblea dei Governatori ha aumentato il capitale autorizzato a 8 465 810 000 dollari USA, di peso e titolo specificati sopra (equivalenti a 10 212 673 000 dollari correnti), ripartito in 846 581 azioni. Le risoluzioni in parola hanno parimenti modificato gli ammontari e i numeri di azioni citati in altri passi del testo.
+[^4]: Nuovo tenore giusta al sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^5]: Abrogata giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, con effeto dal 31 dic. 1987 (RU 1988 1902).
+[^6]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^7]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^8]: Abrogata giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, con effeto dal 31 dic. 1987 (RU 1988 1902).
+[^9]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^10]: Testo abrogato giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, con effeto dal 31 dic. 1987 (RU 1988 1902).
+[^11]: Nuovo tenore giusta il n. I lett. a della risoluzione AG-1/77 del 27 gen. 1977, in vigore dal 27 apr. 1977 (RU 1988 1900).
+[^12]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^13]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^14]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^15]: Nuovo tenore giusta il n. I lett. b della risoluzione AG-1/77 del 27 gen. 1977, in vigore dal 27 apr. 1977 (RU 1988 1900).
+[^16]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^17]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^18]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^19]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^20]: Testo emendato, approvato dal Consiglio dei governatori con effetto dal 27 apr. 1977.
+[^21]: Nuovo tenore giusta il n. I lett. c della risoluzione AG-1/77 del 27 gen. 1977, in vigore dal 27 apr. 1977 (RU 1988 1900).
+[^22]: In virtù di una serie di risoluzioni di data diversa, l’ultima delle quali ha avuto effetto il giorno in cui il presente testo è stato certificato, l’Assemblea dei governatori ha aumentato le risorse autorizzate del Fondo a 5 439 974 000 $ correnti degli SUA.
+[^23]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^24]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^25]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^26]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^27]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^28]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^29]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^30]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^31]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^32]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^33]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^34]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^35]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^36]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^37]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^38]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^39]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^40]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^41]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^42]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^43]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^44]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^45]: Nuovo tenore giusta la sezione 2 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RU 1988 1902).
+[^46]: Dollari SUA, peso e titolo vigenti allorché è intervenuta, il 18 ottobre 1973, la modificazione della parità.
+[^47]: Dollari degli Stati Uniti di peso e titolo vigenti il 1° gen. 1959.
+[^48]: Dollari degli Stati Uniti di peso e titolo vigenti in seguito alla modifica della parità, effettuata il 18 ott. 1973.
+[^49]: Dollari degli Stati Uniti di peso e titolo vigenti il 1° gen. 1959.
+[^50]: Dollari degli Stati Uniti di peso e titolo vigenti in seguito alla modifica della parità, effettuata il 18 ott. 1973.
+[^51]: Dollari degli Stati Uniti di peso e titolo vigenti il 1° gen. 1959.
+[^52]: Dollari degli Stati Uniti di peso e titolo vigenti in seguito alla modifica della parità, effettuata il 18 ott. 1973.
+[^53]: Dollari degli Stati Uniti di peso e titolo vigenti in seguito alla modifica della parità, effettuata il 18 ott. 1973.
+[^54]: Nuovo tenore giusta la sezione 3 della risoluzione AG-8/87 del 24 dic. 1987, in vigore dal 31 dic. 1987 (RS 0.972.40).
