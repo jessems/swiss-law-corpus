@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/553"
 title: "Ordinance of 1 July 2020 on Clinical Trials with Medical Devices (CTO-MedD)"
 short: "CTO-MedD"
 lang: "en"
-version: "2024-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/553/20241101/en/xml/fedlex-data-admin-ch-eli-cc-2020-553-20241101-en-xml-1.xml"
+version: "2024-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/553/20241217/en/xml/fedlex-data-admin-ch-eli-cc-2020-553-20241217-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on Clinical Trials of Medical Devices
 
 (ClinO-MD)
 
-of 1 July 2020 (Status as of 1 November 2024)
+of 1 July 2020 (Status as of 17 December 2024)
 
 The Swiss Federal Council,
 
@@ -163,14 +163,21 @@ Performance studies fall into category A if:
   - 2. the device to be investigated is used in accordance with the instructions for use,
   - 3. it is not prohibited to make the device to be investigated available on the market, put it into service or use it in Switzerland,
   - 4. none of the procedures stated in letter b point 2 are used;
-- b. one of the following two conditions is met (sub-category A2):
-- 1. a non-interventional performance study that is not covered by Article 2*a* paragraphs 1-3 is involved,
-- 2.
-- [tab]
-  <sup>2</sup> Performance studies fall into category C if an interventional performance study is involved and:
-  - a. the device to be investigated carries a conformity marking in accordance with Article 12 IvDO, but is not used in accordance with the instructions for use (sub-category C1);
-  - b. the device to be investigated does not carry a conformity marking in accordance with Article 12 IvDO (sub-category C2); or
-  - c. it is prohibited to make the device to be investigated available on the market, put it into service or use it in Switzerland (sub-category C3).
+- b.
+  one of the following two conditions is met (sub-category A2):
+  - 1. a non-interventional performance study that is not covered by Article 2*a* paragraphs 1-3 is involved,
+  - 2.
+    an interventional performance study in accordance with letter a points 1–3 is involved and:
+    - – surgically invasive procedures are used in order to collect biological material from the participants exclusively for the purpose of the performance study, or
+    - – the participants undergo additional invasive or burdensome procedures compared to the procedures performed under the normal conditions of use of the device to be investigated.
+
+<sup>2</sup>
+
+Performance studies fall into category C if an interventional performance study is involved and:
+
+- a. the device to be investigated carries a conformity marking in accordance with Article 12 IvDO, but is not used in accordance with the instructions for use (sub-category C1);
+- b. the device to be investigated does not carry a conformity marking in accordance with Article 12 IvDO (sub-category C2); or
+- c. it is prohibited to make the device to be investigated available on the market, put it into service or use it in Switzerland (sub-category C3).
 
 ###### Art. 7 Exemption from mandatory approval
 
@@ -252,9 +259,10 @@ The areas to be reviewed by the ethics committee are governed *mutatis mutandis*
 The sponsor shall submit the additional application documents specified in Annex 1 number 5 if:
 
 - a. a radiopharmaceutical employed is not used in accordance with the authorisation or is not authorised in Switzerland;
-- b. a medical device employed which is capable of emitting ionising radiation:
-- 1. is not used in accordance with the instructions for use, or
-- 2. does not bear a conformity marking in accordance with Article 13 MedDO<sup>[^50]</sup>; or
+- b.
+  a medical device employed which is capable of emitting ionising radiation:
+  - 1. is not used in accordance with the instructions for use, or
+  - 2. does not bear a conformity marking in accordance with Article 13 MedDO<sup>[^50]</sup>; or
 - c. some other radioactive source is used.
 
 <sup>3</sup> The ethics committee shall forward the application documents to the FOPH in accordance with Annex 1 number 5.
@@ -307,9 +315,10 @@ For clinical trials, Swissmedic shall verify:
 
 It shall conduct a simplified review if the sponsor demonstrates the following in its application:
 
-- a.[^53] the clinical trial involves:
-- 1. a clinical investigation in sub-category C1 or C2 with a non-invasive device classified as class I or IIa under Article 15 MedDO<sup>[^54]</sup>, or
-- 2. an interventional performance study in sub-category C1 or C2 with a device classified as class A or B under Article 14 IvDO<sup>[^55]</sup>.
+- a.[^53]
+  the clinical trial involves:
+  - 1. a clinical investigation in sub-category C1 or C2 with a non-invasive device classified as class I or IIa under Article 15 MedDO<sup>[^54]</sup>, or
+  - 2. an interventional performance study in sub-category C1 or C2 with a device classified as class A or B under Article 14 IvDO<sup>[^55]</sup>.
 - b. the use of the device to be investigated entails at most minimal risk for the trial participants;
 - c. the investigator has signed a written agreement with the sponsor requiring the investigator to notify the sponsor without delay of serious adverse events or any other incident as specified in Article 32;
 - d. the sponsor operates a risk management and safety monitoring system.
@@ -559,15 +568,15 @@ If a clinical trial in accordance with Article 48 is a performance study, in the
 
 ###### Art. 48b<sup>[^101]</sup> Transitional provisions to the Amendment of 7 June 2024
 
-For clinical trials of devices authorised before the Amendment of 7 June 2024 comes into force, with regard to liability and coverage requirements, Article 10 paragraphs 1 letter c<sup>[^102]</sup> and 2 and Articles 11–14 ClinO<sup>[^103]</sup> apply. If approval for the clinical trial was granted for a limited period, these requirements are governed by the amended law when the approval is renewed.
+For clinical trials of devices authorised before the Amendment of 7 June 2024 comes into force, with regard to liability and coverage requirements, Article 10 paragraphs 1 letter c in the version of 26 May 2022[^102] and 2 and Articles 11–14 ClinO in the version of 1 January 2014[^103] apply. If approval for the clinical trial was granted for a limited period, these requirements are governed by the amended law when the approval is renewed.[^104]
 
-###### Art. 49[^104]
+###### Art. 49[^105]
 
 ###### Art. 50 Commencement
 
 <sup>1</sup> Subject to the exceptions in paragraph 2, this Ordinance comes into force on 26 May 2021.
 
-<sup>2</sup> ...[^105]
+<sup>2</sup> ...[^106]
 
 Annex 1
 
@@ -578,7 +587,7 @@ Annex 1
 ## 1 Application documents for category A clinical trials
 
 - 1.1
-  The application documents specified in Chapter II of Annex XV to EU-MDR[^106] or Chapter I of Annex XIV and Section 2.3.2 letter c of Annex XIII to EU-IVDR[^107], taking account of the amendments to these Annexes adopted by the European Commission by means of delegated acts on the basis of Article 70 EU-MDR and Article 66 EU-IVDR, must be submitted, including:
+  The application documents specified in Chapter II of Annex XV to EU-MDR[^107] or Chapter I of Annex XIV and Section 2.3.2 letter c of Annex XIII to EU-IVDR[^108], taking account of the amendments to these Annexes adopted by the European Commission by means of delegated acts on the basis of Article 70 EU-MDR and Article 66 EU-IVDR, must be submitted, including:
   - a. the following specification with reference to Chapter II Sections 1.1 and 3.1.2 of Annex XV to EU-MDR and Chapter I Section 1.1 of Annex XIV to EU-IVDR: name, address and contact details of the sponsor and, where the sponsor is not domiciled or does not have a place of business in Switzerland, its agent in Switzerland;
   - b. the following information in addition to that required by Chapter II Section 3.1 of Annex XV to EU-MDR and Section 2.3.2 letter c of Annex XIII to EU-IVDR for multi-centre clinical trials in Switzerland: name, address and contact details of the coordinating investigator in Switzerland.
 - 1.1bis For clinical trials that are also being conducted or are due to be conducted in EU or EEA states, any opinions of the relevant foreign ethics committee on the clinical trial must also be submitted, including any conditions and the reasons for these conditions.
@@ -607,14 +616,14 @@ Annex 1
 For clinical trials of devices capable of emitting ionising radiation and for accompanying examinations involving ionising radiation (Art. 14 para. 1), the following additional information and documents must be submitted:
 
 - a. Details of all relevant radiological protection aspects, and in particular a calculation or estimate of the effective dose, organ doses and any tumour doses;
-- b. the licences required under Article 28 of the Radiological Protection Act of 22 March 1991[^108].
+- b. the licences required under Article 28 of the Radiological Protection Act of 22 March 1991[^109].
 
 ## 5 Additional application documents for category C clinical trials of devices capable of emitting ionising radiation and for clinical trials which include accompanying examinations involving ionising radiation and require an opinion from the FOPH in accordance with Article 14 paragraph 2
 
 For category C clinical trials of devices capable of emitting ionising radiation (Art. 18) and for accompanying examinations involving ionising radiation which require an opinion from the FOPH in accordance with Article 14 paragraph 2, the following information must be submitted in addition to the information listed under number 4:
 
 - 5.1
-  Information specified in the FOPH form for clinical trials involving radiopharmaceuticals or radiolabelled compounds<sup>[^109]</sup>. This comprises:
+  Information specified in the FOPH form for clinical trials involving radiopharmaceuticals or radiolabelled compounds<sup>[^110]</sup>. This comprises:
   - a. information on the properties, and in particular on pharmacokinetics, quality, stability, radiochemical purity and radionuclide purity,
   - b. information on the effective dose and on organ doses,
   - c. for authorised radiopharmaceuticals: the prescribing information,
@@ -630,7 +639,7 @@ Annex 2
 
 The following are amended as follows:
 
-...[^110]
+...[^111]
 
 [^1]: SR 810.30
 [^2]: SR 812.21
@@ -734,11 +743,12 @@ The following are amended as follows:
 [^100]: Inserted by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
 [^101]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 323).
 [^102]: AS 2022 294
-[^103]: SR 810.305
-[^104]: Repealed by No I of the O of 4 May 2022, with effect from 26 May 2022 (AS 2022 294).
+[^103]: SR 810.305; AS 2013 3407
+[^104]: Correction of 17 Dec. 2024 (AS 2024 779).
 [^105]: Repealed by No I of the O of 4 May 2022, with effect from 26 May 2022 (AS 2022 294).
-[^106]: See the footnote to Art. 4 para. 1 let. a.
-[^107]: See the footnote to Art. 2a para. 3.
-[^108]: SR 814.50
-[^109]: This form can be obtained [in French/German] from the Federal Office of Public Health, Radiological Protection Division, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Gesetze & Bewilligungen > Gesuche & Bewilligungen > Strahlenschutz: Bewilligungen, Voraussetzungen und Aufsicht.
-[^110]: The amendments may be consulted under AS 2020 3033.
+[^106]: Repealed by No I of the O of 4 May 2022, with effect from 26 May 2022 (AS 2022 294).
+[^107]: See the footnote to Art. 4 para. 1 let. a.
+[^108]: See the footnote to Art. 2a para. 3.
+[^109]: SR 814.50
+[^110]: This form can be obtained [in French/German] from the Federal Office of Public Health, Radiological Protection Division, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Gesetze & Bewilligungen > Gesuche & Bewilligungen > Strahlenschutz: Bewilligungen, Voraussetzungen und Aufsicht.
+[^111]: The amendments may be consulted under AS 2020 3033.

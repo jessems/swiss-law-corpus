@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/553"
 title: "Ordonnance du 1<sup>er</sup> juillet 2020 sur les essais cliniques de dispositifs médicaux (OClin-Dim)"
 short: "OClin-Dim"
 lang: "fr"
-version: "2024-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/553/20241101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-553-20241101-fr-xml-4.xml"
+version: "2024-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/553/20241217/fr/xml/fedlex-data-admin-ch-eli-cc-2020-553-20241217-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur les essais cliniques de dispositifs médicaux
 
 (OClin-Dim)
 
-du 1<sup>er</sup> juillet 2020 (État le 1<sup>er</sup> novembre 2024)
+du 1<sup>er</sup> juillet 2020 (État le 17 décembre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -48,8 +48,6 @@ La présente ordonnance règle:
 <sup>2</sup> Dans la présente ordonnance, le terme *dispositifs* désigne tous les dispositifs visés à l’al. 1, let. a.
 
 ###### Art. 2 Définitions
-
-<sup>1</sup>
 
 Au sens de la présente ordonnance, on entend par:
 
@@ -570,15 +568,15 @@ Si l’essai clinique visé à l’art. 48 est une étude des performances, le p
 
 ###### Art. 48b[^103] Dispositions transitoires relatives à la modification du 7 juin 2024
 
-Pour les obligations en matière de responsabilité et de garantie, les dispositions de l’art. 10, al. 1, let. c[^104], et 2, et des art. 11 à 14 OClin[^105] sont applicables aux essais cliniques de dispositifs autorisés avant l’entrée en vigueur de la modification du 7 juin 2024. Si l’autorisation de l’essai clinique a été octroyée pour une durée limitée, ces obligations sont régies, en cas de renouvellement de l’autorisation, par le nouveau droit.
+Pour les obligations en matière de responsabilité et de garantie, les dispositions de l’art. 10, al. 1, let. c dans sa version du 26 mai 2022[^104], et 2, et des art. 11 à 14 OClin dans leur version du 1<sup>er</sup> janvier 2014[^105] sont applicables aux essais cliniques de dispositifs autorisés avant l’entrée en vigueur de la modification du 7 juin 2024. Si l’autorisation de l’essai clinique a été octroyée pour une durée limitée, ces obligations sont régies, en cas de renouvellement de l’autorisation, par le nouveau droit.[^106]
 
-###### Art. 49[^106]
+###### Art. 49[^107]
 
 ###### Art. 50 Entrée en vigueur
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 26 mai 2021, sous réserve de l’al. 2.
 
-<sup>2</sup> …[^107]
+<sup>2</sup> …[^108]
 
 Annexe 1
 
@@ -589,7 +587,7 @@ Annexe 1
 ## 1 Documents requis pour les essais cliniques de catégorie A
 
 - 1.1
-  Le promoteur doit transmettre les documents visés à l’annexe XV, chapitre II, RDM-UE[^108] ou ceux visés à l’annexe XIV, chapitre I et à l’annexe XIII, section 2.3.2, let. c, RDIV-UE[^109], en tenant compte des amendements apportés par la Commission européenne au moyen de ses actes délégués en vertu de l’art. 70 RDM-UE ou de l’art. 66 RDIV-UE, avec:
+  Le promoteur doit transmettre les documents visés à l’annexe XV, chapitre II, RDM-UE[^109] ou ceux visés à l’annexe XIV, chapitre I et à l’annexe XIII, section 2.3.2, let. c, RDIV-UE[^110], en tenant compte des amendements apportés par la Commission européenne au moyen de ses actes délégués en vertu de l’art. 70 RDM-UE ou de l’art. 66 RDIV-UE, avec:
   - a. concernant l’annexe XV, chapitre II, sections 1.1 et 3.1.2, RDM-UE ou l’annexe XIV, chapitre I, section 1.1, RDIV-UE, les spécifications suivantes: le nom, l’adresse et les coordonnées du promoteur et, s’il n’a pas son siège ni un établissement en Suisse, ceux de son représentant en Suisse;
   - b. concernant l’annexe XV, chapitre II, section 3.1.3, RDM-UE ou l’annexe XIII, section 2.3.2, let. c, RDIV-UE, les données suivantes supplémentaires lors d’essais cliniques multicentriques en Suisse: le nom, l’adresse et les coordonnées de l’investigateur coordinateur en Suisse.
 - 1.1<sup>bis</sup> Pour les essais cliniques qui sont aussi ou doivent aussi être réalisés dans des États de l’UE ou de l’EEE, il doit en outre transmettre les éventuelles expertises établies par la commission d’éthique étrangère concernée sur l’essai clinique, y compris les éventuelles charges et la motivation de celles-ci.
@@ -618,14 +616,14 @@ Annexe 1
 Pour les essais cliniques avec des dispositifs pouvant émettre des rayonnements ionisants et pour les examens complémentaires au moyen de rayonnements ionisants (art. 14, al. 1), le promoteur doit également transmettre les données et documents ci-après:
 
 - a. les données sur les aspects essentiels de la radioprotection, en particulier un calcul ou une estimation de la dose effective, des doses délivrées aux organes et des éventuelles doses tumorales;
-- b. les autorisations nécessaires en vertu de l’art. 28 de la loi du 22 mars 1991 sur la radioprotection<sup>[^110]</sup>.
+- b. les autorisations nécessaires en vertu de l’art. 28 de la loi du 22 mars 1991 sur la radioprotection<sup>[^111]</sup>.
 
 ## 5. Documents supplémentaires requis pour les essais cliniques de catégorie C avec des dispositifs pouvant émettre des rayonnements ionisants et pour les essais cliniques comportant des examens complémentaires au moyen de rayonnements ionisants et nécessitant un avis de l’OFSP selon l’art. 14, al. 2
 
 Pour les essais cliniques de catégorie C avec des dispositifs pouvant émettre des rayonnements ionisants (art. 18) et pour les examens complémentaires au moyen de rayonnements ionisants nécessitant un avis de l’OFSP en vertu de l’art. 14, al. 2, le promoteur doit transmettre les données ci-après en sus de la documentation visée au ch. 4:
 
 - 5.1
-  Les données demandées dans le formulaire de l’OFSP pour les essais cliniques de produits radiopharmaceutiques ou de substances radiomarquées[^111]. En font partie:
+  Les données demandées dans le formulaire de l’OFSP pour les essais cliniques de produits radiopharmaceutiques ou de substances radiomarquées[^112]. En font partie:
   - a. les données relatives aux propriétés, notamment la pharmacocinétique, la qualité, la stabilité, la pureté radiochimique et la pureté du radionucléide;
   - b. les données sur la dose efficace et sur les doses aux organes;
   - c. pour les produits radiopharmaceutiques autorisés, l’information professionnelle;
@@ -641,7 +639,7 @@ Annexe 2
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^112]
+…[^113]
 
 [^1]: RS 810.30
 [^2]: RS 812.21
@@ -747,11 +745,12 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^102]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
 [^103]: Introduit par le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
 [^104]: RO 2022 294
-[^105]: RS 810.305
-[^106]: Abrogé par le ch. I de l’O du 4 mai 2022, avec effet au 26 mai 2022 (RO 2022 294).
+[^105]: RS 810.305; RO 2013 3407
+[^106]: Erratum du 17 déc. 2024 (RO 2024 779).
 [^107]: Abrogé par le ch. I de l’O du 4 mai 2022, avec effet au 26 mai 2022 (RO 2022 294).
-[^108]: Cf. note de bas de page relative à l’art. 4, al. 1, let. a.
-[^109]: Cf. note de bas de page relative à l’art. 2a, al. 3.
-[^110]: RS 814.50
-[^111]: 11 Ce formulaire peut être obtenu auprès de l’Office fédéral de la santé publique, division Radioprotection, 3003 Berne, ou consulté sur le site de l’office à l’adresse suivante: www.ofsp.admin.ch > Lois & autorisations > Demandes & autorisations > Radioprotection: Autorisations, conditions et surveillance.
-[^112]: Les mod. peuvent être consultées au RO 2020 3033.
+[^108]: Abrogé par le ch. I de l’O du 4 mai 2022, avec effet au 26 mai 2022 (RO 2022 294).
+[^109]: Cf. note de bas de page relative à l’art. 4, al. 1, let. a.
+[^110]: Cf. note de bas de page relative à l’art. 2a, al. 3.
+[^111]: RS 814.50
+[^112]: 11 Ce formulaire peut être obtenu auprès de l’Office fédéral de la santé publique, division Radioprotection, 3003 Berne, ou consulté sur le site de l’office à l’adresse suivante: www.ofsp.admin.ch > Lois & autorisations > Demandes & autorisations > Radioprotection: Autorisations, conditions et surveillance.
+[^113]: Les mod. peuvent être consultées au RO 2020 3033.
