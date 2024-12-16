@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/553"
 title: "Ordinanza del 1° luglio 2020 sulle sperimentazioni cliniche con dispositivi medici (OSRUm-Dmed)"
 short: "OSRUm-Dmed"
 lang: "it"
-version: "2024-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/553/20241101/it/xml/fedlex-data-admin-ch-eli-cc-2020-553-20241101-it-xml-4.xml"
+version: "2024-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/553/20241217/it/xml/fedlex-data-admin-ch-eli-cc-2020-553-20241217-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle sperimentazioni cliniche con dispositivi medici
 
 (OSRUm-Dmed)
 
-del 1° luglio 2020 (Stato 1° novembre 2024)
+del 1° luglio 2020 (Stato 17 dicembre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -566,15 +566,15 @@ Se la sperimentazione clinica di cui all’articolo 48 è uno studio delle prest
 
 ###### Art. 48b[^100] Disposizioni transitorie relative alla modifica del 7 giugno 2024
 
-Per le sperimentazioni cliniche con dispositivi autorizzate prima dell’entrata in vigore della modifica del 7 giugno 2024, in merito agli obblighi di responsabilità e garanzia si applicano gli articoli 10 capoversi 1 lettera c[^101] e 2 nonché gli articoli 11–14 OSRUm[^102]. Se l’autorizzazione per la sperimentazione clinica è stata rilasciata a tempo determinato, in caso di rinnovo dell’autorizzazione tali obblighi sono retti dal nuovo diritto.
+Per le sperimentazioni cliniche con dispositivi autorizzate prima dell’entrata in vigore della modifica del 7 giugno 2024, in merito agli obblighi di responsabilità e garanzia si applicano gli articoli 10 capoversi 1 lettera c nella versione del 26 maggio 2022[^101], e 2 nonché gli articoli 11–14 OSRUm nella versione del 1° gennaio 2014[^102]. Se l’autorizzazione per la sperimentazione clinica è stata rilasciata a tempo determinato, in caso di rinnovo dell’autorizzazione tali obblighi sono retti dal nuovo diritto.[^103]
 
-###### Art. 49[^103]
+###### Art. 49[^104]
 
 ###### Art. 50 Entrata in vigore
 
 <sup>1</sup> Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 26 maggio 2021.
 
-<sup>2</sup> ...[^104]
+<sup>2</sup> ...[^105]
 
 Allegato 1
 
@@ -585,7 +585,7 @@ Allegato 1
 ## 1. Documenti per le sperimentazioni cliniche della categoria A
 
 - 1.1
-  Occorre presentare i documenti di cui all’allegato XV capo II UE-MDR[^105] o di cui all’allegato XIV capo I e all’allegato XIII punto 2.3.2 lettera c UE-IVDR[^106], tenendo conto delle modifiche a tali allegati apportate dalla Commissione europea mediante atti delegati basati sull’articolo 70 UE-MDR o sull’articolo 66 UE-IVDR, con:
+  Occorre presentare i documenti di cui all’allegato XV capo II UE-MDR[^106] o di cui all’allegato XIV capo I e all’allegato XIII punto 2.3.2 lettera c UE-IVDR[^107], tenendo conto delle modifiche a tali allegati apportate dalla Commissione europea mediante atti delegati basati sull’articolo 70 UE-MDR o sull’articolo 66 UE-IVDR, con:
   - a. le seguenti precisazioni concernenti l’allegato XV capo II punti 1.1 e 3.1.2 UE-MDR o l’allegato XIV capo I punto 1.1 UE-IVDR: nome, indirizzo e coordinate del promotore e, qualora non abbia né sede né domicilio in Svizzera, del suo rappresentante in Svizzera;
   - b. le seguenti ulteriori indicazioni concernenti l’allegato XV capo II punto 3.1.3 UE-MDR o l’allegato XIII punto 2.3.2 lettera c UE-IVDR per le sperimentazioni cliniche multicentriche in Svizzera: nome, indirizzo e dati di contatto dello sperimentatore coordinatore in Svizzera.
 - 1.1<sup>bis</sup> Per le sperimentazioni cliniche che sono o devono essere svolte anche in Stati UE o SEE, occorre inoltre presentare eventuali perizie sulla sperimentazione clinica effettuate dalla commissione d’etica estera corrispondente, inclusi gli eventuali oneri e la motivazione di questi oneri.
@@ -614,14 +614,14 @@ Allegato 1
 Per le sperimentazioni cliniche con dispositivi che possono emettere radiazioni ionizzanti e per gli esami di accompagnamento con radiazioni ionizzanti (art. 14 cpv. 1) occorre inoltre presentare le indicazioni e i documenti seguenti:
 
 - a. indicazioni relative ad aspetti essenziali della radioprotezione, in particolare un calcolo o una stima della dose efficace di radiazioni, delle dosi relative agli organi e delle eventuali dosi tumorali;
-- b. le licenze richieste conformemente alla legge federale del 22 marzo 1991[^107] sulla radioprotezione (LRaP).
+- b. le licenze richieste conformemente alla legge federale del 22 marzo 1991[^108] sulla radioprotezione (LRaP).
 
 ## 5 Ulteriori documenti per le sperimentazioni cliniche della categoria C con dispositivi che possono emettere radiazioni ionizzanti nonché per le sperimentazioni cliniche che comprendono esami di accompagnamento con radiazioni ionizzanti e richiedono un parere dell’UFSP conformemente all’articolo 14 capoverso 2
 
 Oltre ai documenti di cui al numero 4, per le sperimentazioni cliniche della categoria C con dispositivi che possono emettere radiazioni ionizzanti (art. 18) e per gli esami di accompagnamento con radiazioni ionizzanti, che richiedono un parere dell’UFSP conformemente all’articolo 14 capoverso 2, occorre presentare le seguenti indicazioni:
 
 - 5.1
-  Indicazioni secondo il modulo di domanda dell’UFSP per la realizzazione di sperimentazioni cliniche con radiofarmaci o con sostanze marcate radioattivamente[^108]. Tra queste fugurano:
+  Indicazioni secondo il modulo di domanda dell’UFSP per la realizzazione di sperimentazioni cliniche con radiofarmaci o con sostanze marcate radioattivamente[^109]. Tra queste fugurano:
   - a. le indicazioni sulle caratteristiche, segnatamente in materia di farmacocinetica, qualità, stabilità, purezza radiochimica e purezza del radionuclide,
   - b. le indicazioni sulla dose efficace e sulle dosi relative agli organi,
   - c. per i radiofarmaci omologati: l’informazione professionale,
@@ -637,114 +637,115 @@ Allegato 2
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^109]
+...[^110]
 
 [^1]: RS 810.30
 [^2]: RS 812.21
-[^3]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^3]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
 [^4]: RS 812.213
 [^5]: RS 812.219
-[^6]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^7]: Introdotta dal n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^6]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^7]: Introdotta dalla cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
 [^8]: RS 812.213
-[^9]: Introdotta dal n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^9]: Introdotta dalla cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
 [^10]: RS 812.219
-[^11]: Introdotto dal n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^11]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
 [^12]: RS 810.301
 [^13]: RS 810.305
 [^14]: Regolamento (UE) 2017/746 del Parlamento europeo e del Consiglio, del 5 aprile 2017, relativo ai dispositivi medico-diagnostici in vitro e che abroga la direttiva 98/79/CE e la decisione 2010/227/UE della Commissione, GU L 117 del 5.5.2017, pag. 176; modificato da ultimo dal regolamento (UE) 2023/607, GU L 80 del 20.3.2023, pag. 24.
 [^15]: Nuovo testo giusta l’all. n. 1 dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
 [^16]: RS 812.213
 [^17]: RS 810.305
-[^18]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
-[^19]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
-[^20]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
+[^18]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
+[^19]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
+[^20]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
 [^21]: RS 812.213
 [^22]: RS 812.219
-[^23]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^24]: Abrogato dal n. I dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294).
+[^23]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^24]: Abrogato dalla cifra I dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294).
 [^25]: Nuovo testo giusta l’all. n. 1 dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
 [^26]: Regolamento (UE) 2017/745 del Parlamento europeo e del Consiglio, del 5 aprile 2017, relativo ai dispositivi medici, che modifica la direttiva 2001/83/CE, il regolamento (CE) n. 178/2002 e il regolamento (CE) n. 1223/2009 e che abroga le direttive 90/385/CEE e 93/42/CEE del Consiglio; GU L 117 del 5.5.2017, pag. 1; modificato da ultimo dal regolamento (UE) 2023/607, GU L 80 del 20.3.2023, pag. 24.
 [^27]: Cfr. nota a piè di pagina relativa all’art. 2a cpv. 3.
-[^28]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^28]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
 [^29]: RS 812.213
 [^30]: RS 812.219
-[^31]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^32]: Introdotta dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
-[^33]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^34]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^31]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^32]: Introdotta dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
+[^33]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^34]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
 [^35]: RS 812.213
-[^36]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^37]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^38]: Introdotto dal n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^36]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^37]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^38]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
 [^39]: RS 812.219
-[^40]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^40]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
 [^41]: RS 812.213
 [^42]: RS 812.219
-[^43]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^44]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
+[^43]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^44]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
 [^45]: Nuovo testo giusta l’all. n. 1 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^46]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
-[^47]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
+[^46]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
+[^47]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
 [^48]: RS 810.305
-[^49]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
+[^49]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
 [^50]: RS 812.213
-[^51]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^52]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^51]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^52]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
 [^53]: RS 812.213
 [^54]: RS 812.219
 [^55]: Nuovo testo giusta l’all. n. 1 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^56]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
-[^57]: Introdotto dall’all. n. 1 dell’O del 19 mag. 2021 (RU 2021 281). Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^56]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
+[^57]: Introdotto dall’all. n. 1 dell’O del 19 mag. 2021 (RU 2021 281). Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
 [^58]: Privo di oggetto (RU 2022 294).
 [^59]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. a.
 [^60]: RS 812.213
 [^61]: Cfr. nota a piè di pagina relativa all’art. 2a cpv. 3.
 [^62]: RS 812.219
-[^63]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^64]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^63]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^64]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
 [^65]: RS 812.213
 [^66]: RS 812.219
 [^67]: Introdotto dall’all. n. 1 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^68]: Nuova espressione giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323). Di detta mod. è tenuto conto in tutto il testo.
+[^68]: Nuova espressione giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323). Di detta mod. è tenuto conto in tutto il testo.
 [^69]: Nuovo testo giusta l’all. n. 1 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^70]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^71]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
+[^70]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^71]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
 [^72]: Introdotto dall’all. n. 1 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
 [^73]: Introdotto dall’all. n. 1 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
 [^74]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. a.
 [^75]: Cfr. nota a piè di pagina relativa all’art. 2a cpv. 3.
-[^76]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^77]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
-[^78]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
+[^76]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^77]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
+[^78]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
 [^79]: RS 814.501
-[^80]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
-[^81]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
-[^82]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
-[^83]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
+[^80]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
+[^81]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
+[^82]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
+[^83]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
 [^84]: RS 812.213
-[^85]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
-[^86]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
-[^87]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
-[^88]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^85]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
+[^86]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
+[^87]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
+[^88]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
 [^89]: RS 810.305
-[^90]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^90]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
 [^91]: RS 810.305
-[^92]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^92]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
 [^93]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. a.
 [^94]: Cfr. nota a piè di pagina relativa all’art. 2a cpv. 3.
-[^95]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^96]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^97]: Abrogata dal n. I dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294).
+[^95]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^96]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^97]: Abrogata dalla cifra I dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294).
 [^98]: RS 810.305
-[^99]: Introdotto dal n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^100]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
+[^99]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^100]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
 [^101]: RU 2022 294
 [^102]: RS 810.305
-[^103]: Abrogato dal n. I dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294).
-[^104]: Abrogato dal n. I dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294).
-[^105]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. a.
-[^106]: Cfr. nota a piè di pagina relativa all’art. 2a cpv. 3.
-[^107]: RS 814.50
-[^108]: Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, divisione Radioprotezione, 3003 Berna, oppure scaricato dal sito www.ufsp.admin.ch > Leggi e autorizzazioni > Domande & autorizzazioni > Radioprotezione: Licenze, condizioni e supervisione.
-[^109]: Le mod. possono essere consultate alla RU 2020 3033.
+[^103]: Correzione del 17 dic. 2024 (RU 2024 779).
+[^104]: Abrogato dalla cifra I dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294).
+[^105]: Abrogato dalla cifra I dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294).
+[^106]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. a.
+[^107]: Cfr. nota a piè di pagina relativa all’art. 2a cpv. 3.
+[^108]: RS 814.50
+[^109]: Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, divisione Radioprotezione, 3003 Berna, oppure scaricato dal sito www.ufsp.admin.ch > Leggi e autorizzazioni > Domande & autorizzazioni > Radioprotezione: Licenze, condizioni e supervisione.
+[^110]: Le mod. possono essere consultate alla RU 2020 3033.
