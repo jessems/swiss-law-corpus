@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/553"
 title: "Verordnung vom 1. Juli 2020 über klinische Versuche mit Medizinprodukten (KlinV-Mep)"
 short: "KlinV-Mep"
 lang: "de"
-version: "2024-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/553/20241101/de/xml/fedlex-data-admin-ch-eli-cc-2020-553-20241101-de-xml-4.xml"
+version: "2024-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/553/20241217/de/xml/fedlex-data-admin-ch-eli-cc-2020-553-20241217-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über klinische Versuche mit Medizinprodukten
 
 (KlinV-Mep)
 
-vom 1. Juli 2020 (Stand am 1. November 2024)
+vom 1. Juli 2020 (Stand am 17. Dezember 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -566,15 +566,15 @@ Handelt es sich beim klinischen Versuch nach Artikel 48 um eine Leistungsstudie,
 
 ###### Art. 48b[^101] Übergangsbestimmungen zur Änderung vom 7. Juni 2024
 
-Für klinische Versuche mit Produkten, die vor dem Inkrafttreten der Änderung vom 7. Juni 2024 bewilligt wurden, sind betreffend die Haftungs- und Sicherstellungspflichten die Artikel 10 Absätze 1 Buchstabe c[^102] und 2 sowie Artikel 11–14 KlinV[^103] anwendbar. Wurde die Bewilligung für den klinischen Versuch befristet erteilt, so richten sich diese Pflichten bei Erneuerung der Bewilligung nach neuem Recht.
+Für klinische Versuche mit Produkten, die vor dem Inkrafttreten der Änderung vom 7. Juni 2024 bewilligt wurden, sind betreffend die Haftungs- und Sicherstellungspflichten die Artikel 10 Absätze 1 Buchstabe c in der Fassung vom 26. Mai 2022[^102], und 2 sowie Artikel 11–14 KlinV in der Fassung vom 1. Januar 2014[^103], anwendbar. Wurde die Bewilligung für den klinischen Versuch befristet erteilt, so richten sich diese Pflichten bei Erneuerung der Bewilligung nach neuem Recht.[^104]
 
-###### Art. 49[^104]
+###### Art. 49[^105]
 
 ###### Art. 50 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 26. Mai 2021 in Kraft.
 
-<sup>2</sup> …[^105]
+<sup>2</sup> …[^106]
 
 Anhang 1
 
@@ -585,7 +585,7 @@ Anhang 1
 ## 1 Gesuchsunterlagen für klinische Versuche der Kategorie A
 
 - 1.1
-  Einzureichen sind die Gesuchsunterlagen nach Anhang XV Kapitel II EU-MDR[^106] oder nach Anhang XIV Kapitel I und Anhang XIII Abschnitt 2.3.2 Buchstabe c EU-IVDR[^107], unter Berücksichtigung der Änderungen dieser Anhänge, die von der Europäischen Kommission mittels auf Artikel 70 EU-MDR beziehungsweise Artikel 66 EU-IVDR gestützter delegierter Rechtsakte vorgenommen werden, mit:
+  Einzureichen sind die Gesuchsunterlagen nach Anhang XV Kapitel II EU-MDR[^107] oder nach Anhang XIV Kapitel I und Anhang XIII Abschnitt 2.3.2 Buchstabe c EU-IVDR[^108], unter Berücksichtigung der Änderungen dieser Anhänge, die von der Europäischen Kommission mittels auf Artikel 70 EU-MDR beziehungsweise Artikel 66 EU-IVDR gestützter delegierter Rechtsakte vorgenommen werden, mit:
   - a. der folgenden Spezifikation bezüglich Anhang XV Kapitel II Abschnitte 1.1 und 3.1.2 EU-MDR beziehungsweise Anhang XIV Kapitel I Abschnitt 1.1 EU-IVDR: Name, Anschrift und Kontaktdaten des Sponsors und, falls dieser weder einen Sitz noch eine Niederlassung in der Schweiz hat, seines Vertreters in der Schweiz;
   - b. folgenden zusätzlichen Angaben zu Anhang XV Kapitel II Abschnitt 3.1.3 EU-MDR beziehungsweise Anhang XIII Abschnitt 2.3.2 Buchstabe c EU-IVDR bei multizentrischen klinischen Versuchen in der Schweiz: Name, Anschrift und Kontaktdaten zur koordinierenden Prüfperson in der Schweiz.
 - 1.1<sup>bis</sup> Bei klinischen Versuchen, die auch in EU- oder EWR-Staaten durchgeführt werden oder werden sollen, sind zusätzlich allfällige Gutachten der entsprechenden ausländischen Ethikkommission zum klinischen Versuch, einschliesslich allfälliger Auflagen und der Begründung für diese Auflagen, einzureichen.
@@ -614,14 +614,14 @@ Anhang 1
 Für klinische Versuche mit Produkten, die ionisierende Strahlung aussenden können, sowie für Begleituntersuchungen mit ionisierender Strahlung (Art. 14 Abs. 1), müssen zusätzlich folgende Angaben und Unterlagen eingereicht werden:
 
 - a. Angaben zu wesentlichen Strahlenschutzaspekten, insbesondere eine Berechnung beziehungsweise Abschätzung der effektiven Strahlendosis, der Organdosen und allfälliger Tumordosen;
-- b. die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 1991[^108].
+- b. die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 1991[^109].
 
 ## 5. Zusätzliche Gesuchsunterlagen für klinische Versuche der Kategorie C mit Produkten, die ionisierende Strahlung aussenden können sowie für klinische Versuche, die Begleituntersuchungen mit ionisierender Strahlung umfassen und eine Stellungnahme des BAG nach Artikel 14 Absatz 2 erfordern
 
 Für klinische Versuche der Kategorie C mit Produkten, die ionisierende Strahlung aussenden können (Art. 18) sowie für Begleituntersuchungen mit ionisierender Strahlung, die eine Stellungnahme des BAG nach Artikel 14 Absatz 2 erfordern, müssen zusätzlich zu den Unterlagen nach Ziffer 4 folgende Angaben eingereicht werden:
 
 - 5.1
-  Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen[^109]. Darunter fallen:
+  Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen[^110]. Darunter fallen:
   - a. Angaben zu den Eigenschaften, namentlich zur Pharmakokinetik, Qualität, Stabilität, radiochemischen Reinheit und Radionuklidreinheit,
   - b. Angaben zur effektiven Dosis und zu Organdosen,
   - c. bei zugelassenen Radiopharmazeutika: die Fachinformation,
@@ -637,7 +637,7 @@ Anhang 2
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^110]
+…[^111]
 
 [^1]: SR 810.30
 [^2]: SR 812.21
@@ -741,11 +741,12 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^100]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
 [^101]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 323).
 [^102]: AS 2022 294
-[^103]: SR 810.305
-[^104]: Aufgehoben durch Ziff. I der V vom 4. Mai 2022, mit Wirkung seit 26. Mai 2022 (AS 2022 294).
+[^103]: SR 810.305; AS 2013 3407
+[^104]: Berichtigung vom 17. Dez. 2024 (AS 2024 779).
 [^105]: Aufgehoben durch Ziff. I der V vom 4. Mai 2022, mit Wirkung seit 26. Mai 2022 (AS 2022 294).
-[^106]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. a.
-[^107]: Siehe Fussnote zu Art. 2a Abs. 3.
-[^108]: SR 814.50
-[^109]: Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz, 3003 Bern, bezogen oder unter der Internetadresse www.bag.admin.ch > Gesetze & Bewilligungen > Gesuche & Bewilligungen > Strahlenschutz: Bewilligungen, Voraussetzungen und Aufsicht abgerufen werden.
-[^110]: Die Änderungen können unter AS 2020 3033 konsultiert werden.
+[^106]: Aufgehoben durch Ziff. I der V vom 4. Mai 2022, mit Wirkung seit 26. Mai 2022 (AS 2022 294).
+[^107]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. a.
+[^108]: Siehe Fussnote zu Art. 2a Abs. 3.
+[^109]: SR 814.50
+[^110]: Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz, 3003 Bern, bezogen oder unter der Internetadresse www.bag.admin.ch > Gesetze & Bewilligungen > Gesuche & Bewilligungen > Strahlenschutz: Bewilligungen, Voraussetzungen und Aufsicht abgerufen werden.
+[^111]: Die Änderungen können unter AS 2020 3033 konsultiert werden.
