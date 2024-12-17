@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.131.6"
 title: "Règlement transitoire d'exécution de la loi fédérale concernant l’adoption et la modification d’actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT) en matière de formation scolaire spéciale"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238524/fr"
+version: "2024-12-18"
+source: "https://www.lexfind.ch/tolv/250230/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12068"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ Confédération et les cantons (RPT) en matière de
 formation scolaire spéciale (REFOSCOS)
 
 Etat au
-1er mars 2024
+18 décembre 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’arrêté fédéral concernant la réforme de la péréquation financière et de la
@@ -133,13 +133,13 @@ organes et personnes concernés.
 
 2
 
-Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1er septembre 2015 et A du 1er
+Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 er septembre 2015 et A du 1er
 juillet 2020 (FO 2020 N° 27) avec effet au 17 août 2020. La désignation du département a été
 adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
 départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant
 modification de l’A fixant les attributions et l'organisation des départements et de la
 chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er mars 2024
-Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 er septembre 2015
+Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1er septembre 2015
 
 410.131.6
 Pour les enfants domiciliés dans d’autres cantons scolarisés dans des
@@ -360,15 +360,39 @@ L’office procède aux investigations nécessaires.
 
 Il requiert en cas de besoin une expertise médicale ou autre.
 
+Section 4: Moyens auxiliaires14)
+Art. 17bis 1Dans la mesure de l’article premier, l’office met des moyens
+auxiliaires, sous forme de dispositifs numériques permettant une progression
 12)
-13)
 
 Teneur selon A du 31 octobre 2016 (FO 2016 N° 44) avec effet au 1er janvier 2017
 RSN 152.130
+14) Introduit par A du 18 décembre 2024 (FO 2024 N° 51) avec effet immédiat
+13)
 
 5
 
 410.131.6
+dans les apprentissages, à disposition des élèves présentant des troubles
+spécifiques de l’apprentissage qui ne sont plus en mesure de suivre le plan
+d’études.
+La mise à disposition est en principe déterminée sur la base d’une attestation
+délivrée par un spécialiste des troubles spécifiques de l’apprentissage. Elle est
+fonction des moyens déjà offerts à l’élève par l’environnement scolaire qu’elle
+ou il fréquente.
+2
+
+L’office met à disposition les dispositifs numériques, sous forme techniques ou
+d’applications, et finance cas échéant, un nombre limité d’heures
+d’accompagnement, notamment d’enseignement et coaching, pour assurer
+l’utilisation du dispositif.
+3
+
+L’office règle la mise en œuvre dans une directive, qui détaille les
+aménagements concernés, ainsi que les conditions de mise à disposition et
+celles de financement d’un accompagnement.
+4
+
 TITRE IV
 Ecoles spécialisées
 CHAPITRE PREMIER
@@ -411,6 +435,10 @@ dossier
 
 Art. 21 1En cas de besoin, l’office peut requérir l’avis d’experts ou de la
 commission consultative au sens du titre V du présent règlement.
+
+6
+
+410.131.6
 2
 
 Il sollicite au demeurant les observations du prestataire auprès duquel il
@@ -436,9 +464,6 @@ Art. 24 A la suite du préavis positif de l’office, les représentants légaux
 l’intéressé prennent contact avec l’école spécialisée concernée, qui accueille
 l’enfant en stage.
 
-6
-
-410.131.6
 Projet de prise en
 charge
 
@@ -448,7 +473,7 @@ avec les représentants légaux, puis soumis à l’office.
 
 Décision
 
-Art. 2614) 1L’office décide en principe de l’octroi de mesures en vue de leur mise
+Art. 2615) 1L’office décide en principe de l’octroi de mesures en vue de leur mise
 en œuvre durant l’année scolaire suivante.
 Les mesures peuvent être déployées en cours d’année ou à l’échéance d’un
 semestre lorsque l’office conclut à des besoins urgents ou hautement
@@ -460,25 +485,34 @@ dépôt des demandes.
 3
 
 Section 3: Communication de données
-Lors du dépôt d’une demande de prise en charge pour une formation
+Communication de Art. 27 Lors du dépôt d’une demande de prise en charge pour une formation
+données
 professionnelle initiale auprès de l’office de l’assurance-invalidité compétent, le
+
 dossier de l’intéressé est transmis à cet office, ainsi que toutes les données
 nécessaires au traitement de la demande.
-
-Communication de Art. 27
-données
 
 TITRE V
 Commission de conseil et d’expertise
 Nomination et
 composition
 
-Art. 2815) La commission de conseil et d’expertise en matière de pédagogie
+Art. 2816) La commission de conseil et d’expertise en matière de pédagogie
 spécialisée (ci-après: la commission), est une commission consultative nommée
 au début de chaque législature par le département, et composée des personnes
 suivantes:
 a) un-e représentant-e par école spécialisée au sens de l’article 18;
 b) deux représentants des directions de l’enseignement obligatoire;
+15)
+16)
+
+Teneur selon A du 1er juillet 2020 (FO 2020 N° 27) avec effet au 17 août 2020
+Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 er septembre 2015 et A du 22
+novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
+
+7
+
+410.131.6
 c) un-e représentant-e de la filière 4 de l’ANMEA (Association neuchâteloise
 des maisons d’éducation pour enfants, adolescents et adultes);
 d) un-e représentant-e du service éducatif itinérant;
@@ -491,17 +525,6 @@ j) un-e représentant-e du SPAJ;
 k) un-e représentant-e de l'OCOSP;
 l) un médecin;
 m) un membre de l’association neuchâteloise de pédiatrie;
-
-14)
-15)
-
-Teneur selon A du 1er juillet 2020 (FO 2020 N° 27) avec effet au 17 août 2020
-Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 er septembre 2015 et A du 22
-novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1er juin 2017
-
-7
-
-410.131.6
 n) deux représentants des associations de parents siégeant au sein de la
 commission cantonale d’intégration scolaire;
 o) le-la chef-fe de l’office, qui en assure la présidence.
@@ -557,31 +580,25 @@ Art. 33 1Les membres de la commission, du bureau et leurs invités sont tenus
 
 Les dispositions particulières applicables en matière de secret de fonction et de
 secret médical demeurent réservées.
+8
 
+410.131.6
 TITRE VI
 Dispositions financières
 CHAPITRE PREMIER
 Disposition générale
 Principe
 
-Art. 3416) 1Le canton assure le paiement des prestations individuelles en
+Art. 3417) 1Le canton assure le paiement des prestations individuelles en
 matière de formation scolaire spéciale auparavant prises en charge par
 l’assurance-invalidité, les charges occasionnées par la scolarisation spéciale
 extracantonale, ainsi que les frais de construction et d’exploitation des écoles
 spécialisées au sens de l’article 18.
-
-16)
-
-8
-
-Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
-
-410.131.6
 2
 
 Sous réserve des dispositions ci-dessous, le règlement d'exécution de la loi sur
 l'aide financière aux établissements spécialisés pour enfants et adolescents du
-canton (RELESEA)17) est applicable.
+canton (RELESEA)18) est applicable.
 
 CHAPITRE 2
 Mesures pédago-thérapeutiques ambulatoires
@@ -605,7 +622,7 @@ surveillance financière et pédagogique de l’office.
 Participation des
 parents
 
-Art. 3718) 1Le montant de la participation équitable des parents aux frais de
+Art. 3719) 1Le montant de la participation équitable des parents aux frais de
 pension d’un interne s’élève à 22 francs par jour, et à 11.50 francs par repas
 principal pour un externe.
 2
@@ -619,6 +636,17 @@ Subventions
 Art. 38 Le canton alloue des subventions aux organismes formant des
 spécialistes dans la même mesure que sous l’ancien droit.
 
+17)
+
+Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
+RSN 832.101
+19) Teneur selon A du 2 avril 2008 (FO 2008 N° 20) avec effet rétroactif au 1er avril 2008, A du 16
+novembre 2011 (FO 2011 N° 46) avec effet au 1 er janvier 2012
+18)
+
+9
+
+410.131.6
 TITRE VII
 Dispositions transitoire et finales
 Disposition
@@ -635,7 +663,7 @@ cantonal de
 pédagogie
 spécialisée
 
-Art. 39bis19) 1Outre les critères définis à l'article 3 du présent règlement, sont
+Art. 39bis20) 1Outre les critères définis à l'article 3 du présent règlement, sont
 pris en charge par des mesures pédago-thérapeutiques les troubles
 psychomoteurs graves diagnostiqués sur la base des tests M-ABC, NP-MOT.
 2
@@ -643,19 +671,6 @@ psychomoteurs graves diagnostiqués sur la base des tests M-ABC, NP-MOT.
 D'autres troubles psychomoteurs graves diagnostiqués par observation clinique
 sur la base des échelles de développement reconnues peuvent être pris en
 charge.
-
-17)
-
-RSN 832.101
-Teneur selon A du 2 avril 2008 (FO 2008 N° 20) avec effet rétroactif au 1er avril 2008, A du 16
-novembre 2011 (FO 2011 N° 46) avec effet au 1 er janvier 2012
-19) Introduit par A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 er septembre 2015 et modifié par
-A du 1er juillet 2020 (FO 2020 N° 27) avec effet au 17 août 2020
-18)
-
-9
-
-410.131.6
 3
 
 Outre les critères définis à l'article 3 du présent règlement, sont pris en charge
@@ -673,61 +688,55 @@ Modification du
 droit antérieur
 
 Art. 40 1Le règlement d’organisation du Département de l’éducation, de la
-culture et des sports, du 18 octobre 200620), est modifié comme suit:
-Art. 4, al. 4 et 5, let. c21)
-Art. 5, al. 4, let. c (nouvelle)22)
-Art. 7a (nouveau)23)
+culture et des sports, du 18 octobre 200621), est modifié comme suit:
+Art. 4, al. 4 et 5, let. c22)
+Art. 5, al. 4, let. c (nouvelle)23)
+Art. 7a (nouveau)24)
 Le règlement d’exécution de la loi sur l’aide financière aux établissements
-spécialisés pour enfants et adolescents du canton, du 29 mars 198924), est
+spécialisés pour enfants et adolescents du canton, du 29 mars 198925), est
 modifié comme suit:
 2
 
-Article 3a (nouveau)25)
+Article 3a (nouveau)26)
 Le règlement d’exécution de la loi sur les mesures en faveur des invalides, du
-29 mars 198926), est modifié comme suit:
+29 mars 198927), est modifié comme suit:
 3
 
-Article 4a (nouveau)27)
-L’arrêté concernant l’orthophonie, du 2 février 200528), est modifié comme suit:
+Article 4a (nouveau)28)
+L’arrêté concernant l’orthophonie, du 2 février 200529), est modifié comme suit:
 
 4
 
-Article premier29)
-Art. 230)
-Art. 3, note marginale (nouvelle)31)
-Art. 432)
-Le règlement concernant l’exercice des professions médicales et des autres
-professions de la santé, du 2 mars 199833), est modifié comme suit:
-5
-
-Art. 41, al. 234)
-
 20)
 
-RSN 152.100.05
-Abrogés dans ledit R
-22) Texte inséré dans ledit R
+Introduit par A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 er septembre 2015 et modifié par
+A du 1er juillet 2020 (FO 2020 N° 27) avec effet au 17 août 2020
+21) RSN 152.100.05
+22) Abrogés dans ledit R
 23) Texte inséré dans ledit R
-24) RSN 832.101
-25) Texte inséré dans ledit R
-26) RSN 820.221
-27) Texte inséré dans ledit R
-28) RSN 410.840
-29) Texte inséré dans ledit A
-30) Texte inséré dans ledit A
-31) Texte inséré dans ledit A
-32) Texte inséré dans ledit A
-33) RSN 801.100
-34) Texte inséré dans ledit R
-21)
+24) Texte inséré dans ledit R
+25) RSN 832.101
+26) Texte inséré dans ledit R
+27) RSN 820.221
+28) Texte inséré dans ledit R
+29) RSN 410.840
 
 10
 
 410.131.6
+Article premier30)
+Art. 231)
+Art. 3, note marginale (nouvelle)32)
+Art. 433)
+Le règlement concernant l’exercice des professions médicales et des autres
+professions de la santé, du 2 mars 199834), est modifié comme suit:
+5
+
+Art. 41, al. 235)
 Abrogation
 
 Art. 41 L’article 6 de l’arrêté fixant les modalités de subventionnement des
-dépenses scolaires (scolarité obligatoire), du 20 décembre 200035), est abrogé.
+dépenses scolaires (scolarité obligatoire), du 20 décembre 200036), est abrogé.
 
 Publication et
 entrée en vigueur
@@ -743,8 +752,15 @@ Le présent règlement entre en vigueur le 1er janvier 2008.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-35)
+30)
 
-RSN 410.106
+Texte inséré dans ledit A
+Texte inséré dans ledit A
+32) Texte inséré dans ledit A
+33) Texte inséré dans ledit A
+34) RSN 801.100
+35) Texte inséré dans ledit R
+36) RSN 410.106
+31)
 
 11
