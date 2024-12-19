@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "857.110"
 title: "Regolamento della legge sul rilancio dell’occupazione e sul sostegno ai disoccupati"
 lang: "it"
-version: "2023-01-27"
-source: "https://www.lexfind.ch/tolv/225404/it"
+version: "2024-12-20"
+source: "https://www.lexfind.ch/tolv/248187/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21651"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 della legge sul rilancio dell’occupazione e sul sostegno ai disoccupati
 (RL-rilocc)1
-del 4 febbraio 1998 (stato 27 gennaio 2023)
+del 4 febbraio 1998 (stato 20 dicembre 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sul rilancio dell’occupazione e sul sostegno ai disoccupati del 13 ottobre 1997 (Lrilocc);
@@ -289,16 +289,16 @@ b) condizioni relative al partecipante
 Art. 7b48 1L’incentivo può essere concesso solo in relazione all’assunzione di disoccupati che:
 sono in possesso di un attestato federale di capacità o di una formazione equivalente o di un
 diploma superiore,
-hanno concluso la formazione di cui sopra da meno di 24 mesi e
-hanno 30 anni al massimo.
+hanno concluso la formazione di cui sopra da meno di 12 mesi e
+hanno 25 anni al massimo.49
 c) versamento
 2Il sussidio è erogato dopo la conclusione del periodo di pratica professionale e la determinazione
 dell’ammontare a carico del datore di lavoro da parte della cassa di disoccupazione competente.
-3Il sussidio ammonta al 50% dell’importo a carico del datore di lavoro.49
+3Il sussidio ammonta al 50% dell’importo a carico del datore di lavoro.50
 Incentivo al termine di un apprendistato o di una formazione professionale
 (art. 4a cpv. 2 e 3 L-rilocc)
 a) condizioni relative al datore di lavoro
-Art. 7c50 1L’incentivo di cui all’art. 4a cpv. 2 L-rilocc è concesso:
+Art. 7c51 1L’incentivo di cui all’art. 4a cpv. 2 L-rilocc è concesso:
 a) a aziende attive nei settori economici indicati nell’allegato 1 e stabilimenti di impresa siti nelle
 regioni definite nell’allegato 1a;
 b) per assunzioni a tempo indeterminato nella professione in cui il disoccupato si è formato;
@@ -312,29 +312,31 @@ capacità, di una formazione equivalente o di un diploma superiore;
 c) hanno concluso la propria formazione da meno di 24 mesi e hanno 30 anni al massimo.
 3Sono considerati giovani disoccupati svantaggiati le persone alla ricerca d’impiego da oltre 3 mesi.
 c) domanda
-Art. 7d51 La domanda di rimborso, corredata dei giustificativi richiesti dall’autorità cantonale, deve
+Art. 7d52 La domanda di rimborso, corredata dei giustificativi richiesti dall’autorità cantonale, deve
 essere inoltrata dopo che il rapporto di lavoro è durato almeno il doppio del periodo sussidiato, ma
 non oltre 30 mesi dall’inizio del rapporto di lavoro medesimo.
 Assegno di formazione professionale
 (art. 4c L-rilocc)
 a) condizioni relative al partecipante
-Art. 7e52 1L’assegno è concesso a disoccupati che:
-a) sono iscritti al servizio pubblico di collocamento alla ricerca di un impiego;
+Art. 7e53 1L’assegno è concesso a disoccupati che:
 45 Art. abrogato dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedenti modifiche: BU 2000,
 288; BU 2009, 167.
 46 Nota marginale modificata dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550.
 47 Art. introdotto dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
 48 Art. introdotto dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-49 Cpv. introdotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550.
-50 Art. introdotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550.
+49 Cpv. modificato dal R 18.12.2024; in vigore dal 20.12.2024 - BU 2024, 352.
+50 Cpv. introdotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550.
 51 Art. introdotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550.
 52 Art. introdotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550.
+53 Art. introdotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550.
 
 5
 
 857.110
+a)
 b)
 
+sono iscritti al servizio pubblico di collocamento alla ricerca di un impiego;
 sono in possesso di un certificato federale di formazione pratica, di un attestato federale di
 capacità, di una formazione equivalente o di un diploma superiore, oppure hanno almeno 25
 anni o figli a carico;
@@ -352,7 +354,7 @@ servizi dell’amministrazione cantonale o associazioni di categoria. L’intere
 collaborare alla determinazione delle attitudini professionali e alle prospettive di successo della
 formazione.
 d) ammontare
-Art. 7f53 1La situazione economica del richiedente è valutata annualmente secondo le modalità
+Art. 7f54 1La situazione economica del richiedente è valutata annualmente secondo le modalità
 di calcolo applicate dall’Ufficio delle borse di studio e dei sussidi (determinazione fabbisogno
 finanziario) applicabili all’assegno di riqualifica professionale (art. 22 e seg. LASt).
 2L’importo mensile dell’assegno corrisponde alla differenza tra il salario di formazione lordo versato
@@ -362,11 +364,10 @@ a) 2’000 franchi per persone di età compresa tra i 18 e i 24 anni;
 b) 2’500 franchi per persone di età compresa tra i 25 e i 29 anni;
 c) 3’500 franchi per persone di età superiore ai 30 anni.
 4Per i richiedenti senza un fabbisogno finanziario l’importo determinante ammonta a:
-a) 1’400 franchi per persone di età compresa tra i 18 e i 24 anni;
-b) 1’700 franchi per persone di età compresa tra i 25 e i 29 anni;
-c) 2’400 franchi per persone di età superiore ai 30 anni.
+a) 350 franchi per persone di età compresa tra i 18 e i 24 anni;
+b) 1’200 franchi per persone di età compresa tra i 25 e i 29 anni.55
 e) durata e versamento del sussidio
-Art. 7g54 1L’assegno è riconosciuto per il periodo usualmente necessario al conseguimento del
+Art. 7g56 1L’assegno è riconosciuto per il periodo usualmente necessario al conseguimento del
 diploma.
 2L’assegno è anticipato dal datore di lavoro e versato congiuntamente al salario. Alla domanda di
 rimborso devono essere allegati tutti i giustificativi richiesti dall’autorità competente.
@@ -376,30 +377,30 @@ Assegno d’inserimento professionale
 (art. 5 L-rilocc)
 a) beneficiari
 1L’autorità competente può decidere di derogare all’art. 5 cpv. 4 L-rilocc nel caso in cui,
-Art. 855
+Art. 857
 nonostante l’azienda abbia operato licenziamenti o soppresso posti di lavoro per motivi economici
 nei 12 mesi precedenti, vi sia stata una creazione di nuovi posti di lavoro ai sensi dell’art. 6 cpv. 1 e
 2 del presente regolamento.
 2Il datore di lavoro elabora e presenta all’autorità competente un piano d’inserimento che precisi le
 fasi dell’introduzione, la loro durata, i contenuti principali e gli obiettivi, i compiti e le attività affidate
 al neo dipendente e alla persona o alle persone responsabili dell’introduzione.
-b) piano d’inserimento56
+b) piano d’inserimento58
 3La durata del periodo sussidiato è fissata tenendo conto del profilo e dell’esperienza professionale
 del neo assunto, del piano d’introduzione e della struttura aziendale.
-
 Art. introdotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550.
-Art. introdotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550.
-55 Art. modificato dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedente modifica: BU 2000,
+Cpv. modificato dal R 18.12.2024; in vigore dal 20.12.2024 - BU 2024, 352.
+56 Art. introdotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550.
+57 Art. modificato dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedente modifica: BU 2000,
 288.
-56 Nota marginale modificata dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedente
+58 Nota marginale modificata dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedente
 modifica: BU 2000, 288.
-53
 54
+55
 
 6
 
 857.110
-c) ammontare, durata e versamento del sussidio57
+c) ammontare, durata e versamento del sussidio59
 4Il salario d’uso determinante per la calcolazione del contributo (art. 5 cpv. 2 L-rilocc) non può
 superare il guadagno massimo assicurabile ai sensi della LADI.
 5Il contributo finanziario viene versato al termine del periodo sussidiato sulla base dei giustificativi
@@ -407,17 +408,17 @@ richiesti dall’autorità cantonale e a condizioni che il rapporto di lavoro no
 economici. Tali documenti devono essere inoltrati entro 2 mesi dopo la scadenza del periodo
 sussidiato.
 Misure di sostegno alla ricerca d’impiego
-(art. 4b e 5b L-rilocc)58
-Art. 8a59 1La partecipazione alle misure di sostegno è possibile se:
+(art. 4b e 5b L-rilocc)60
+Art. 8a61 1La partecipazione alle misure di sostegno è possibile se:
 il partecipante è iscritto al servizio pubblico di collocamento e soddisfa le prescrizioni di
 controllo,
 l’Ufficio regionale di collocamento ha preavvisato favorevolmente la partecipazione alla misura.
 2Sono ammesse quali misure di sostegno ai sensi degli art. 4b e 5b L-rilocc le misure di sostegno
-alla ricerca d’impiego e al collocamento predisposte dall’Ufficio delle misure attive (art. 2b lett. a).60
+alla ricerca d’impiego e al collocamento predisposte dall’Ufficio delle misure attive (art. 2b lett. a).62
 3Il Cantone assume i costi d’organizzazione dei corsi, escluse le spese di vitto e di viaggio.
 Sostegno alla assunzione di persone di età uguale o superiore ai 55 anni
 (art. 5a L-rilocc)
-Art. 8b61 1La durata del sussidio è fissata in considerazione dell’età della persona assunta ed è
+Art. 8b63 1La durata del sussidio è fissata in considerazione dell’età della persona assunta ed è
 di:
 a) 24 mesi per persone di età compresa tra i 55 e i 60 anni;
 b) 48 mesi per persone di età compresa tra i 61 e i 65 anni.
@@ -428,16 +429,16 @@ Incentivi per nuove attività indipendenti
 (art. 6 L-rilocc)
 a) presupposti del diritto
 1Possono chiedere il sostegno di cui all’art. 6 L-rilocc le persone che desiderano avviare
-Art. 962
+Art. 964
 una nuova attività indipendente o rilevare un’attività esistente se:
-a) hanno almeno 20 anni, oppure almeno 18 anni e una formazione professionale conclusa e63
+a) hanno almeno 20 anni, oppure almeno 18 anni e una formazione professionale conclusa e65
 b) non hanno avviato altre attività lucrative indipendenti nel corso dei cinque anni precedenti la
 domanda.
 2Il Cantone assume i costi d’organizzazione dei corsi di formazione solo per i partecipanti che non
 sono al beneficio di prestazioni di sostegno all’attività indipendente previste dalla LADI.
 b) …
 c) domanda
-Art. 1064 1La domanda deve essere presentata in forma scritta su formulario ufficiale, completa
+Art. 1066 1La domanda deve essere presentata in forma scritta su formulario ufficiale, completa
 della documentazione richiesta dall'autorità competente (art. 6 cpv. 2 L-rilocc).
 2Per l'esame della domanda l'autorità competente può avvalersi del supporto di altri uffici
 dell'amministrazione cantonale o di enti esterni.
@@ -445,27 +446,27 @@ d) rimborso degli oneri sociali
 
 Nota marginale introdotta dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550.
 Nota marginale modificata dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550.
-59 Art. introdotto dal R 31.5.2011; in vigore dal 1.6.2011 - BU 2011, 336.
-60 Cpv. modificato dal R 5.6.2019; in vigore dal 19.7.2019 - BU 2019, 263.
-61 Art. introdotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550.
-62 Art. modificato dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedenti modifiche: BU 2000,
+61 Art. introdotto dal R 31.5.2011; in vigore dal 1.6.2011 - BU 2011, 336.
+62 Cpv. modificato dal R 5.6.2019; in vigore dal 19.7.2019 - BU 2019, 263.
+63 Art. introdotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550.
+64 Art. modificato dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedenti modifiche: BU 2000,
 288; BU 2008, 37; BU 2011, 336.
-63 Lett. modificata dal R 25.1.2023; in vigore dal 27.1.2023 - BU 2023, 24.
-64 Art. modificato dal R 5.6.2019; in vigore dal 19.7.2019 - BU 2019, 263; precedenti modifiche: BU 2008,
+65 Lett. modificata dal R 25.1.2023; in vigore dal 27.1.2023 - BU 2023, 24.
+66 Art. modificato dal R 5.6.2019; in vigore dal 19.7.2019 - BU 2019, 263; precedenti modifiche: BU 2008,
 37; BU 2015, 550.
-57
-58
+59
+60
 
 7
 
 857.110
-Art. 1165 1Se è comprovato il pagamento degli oneri sociali, il sussidio viene versato annualmente
+Art. 1167 1Se è comprovato il pagamento degli oneri sociali, il sussidio viene versato annualmente
 sulla base dei giustificativi richiesti dall’autorità cantonale. Tali documenti devono essere inoltrati
 entro i primi sei mesi dell’anno successivo a quello per il quale si è richiesto il rimborso.
 2I salari massimi di riferimento corrispondono al salario determinante per l’assicurazione contro la
 disoccupazione (guadagno assicurato).
 e) fideiussione
-Art. 11a66 1L’aiuto cantonale può essere concesso solo in relazione a fideiussioni accordate da
+Art. 11a68 1L’aiuto cantonale può essere concesso solo in relazione a fideiussioni accordate da
 organizzazioni che beneficiano degli aiuti previsti dalla legge federale sugli aiuti finanziari alle
 organizzazioni che concedono fideiussioni alle piccole e medie imprese del 6 ottobre 2006.
 2I costi relativi all’esame della pratica da parte dell’organizzazione che concede fideiussioni può
@@ -475,7 +476,7 @@ diritto cantonale.
 4La Divisione dell’economia decide in merito alle domande di garanzia e tiene una contabilità
 separata dei rischi di perdita.
 f) Corsi di formazione
-Art. 11b67 1Sono ammesse quali misure di sostegno esclusivamente i corsi di formazione in
+Art. 11b69 1Sono ammesse quali misure di sostegno esclusivamente i corsi di formazione in
 rapporto diretto con lo sviluppo delle competenze necessarie alla progettazione e alla gestione delle
 nuove attività indipendenti.
 2Sono espressamente escluse dalle misure finanziabili le formazioni di base, di perfezionamento o
@@ -485,54 +486,54 @@ dall’Ufficio delle misure attive.
 Indennità di trasloco
 (art. 7 L-rilocc)
 a) domanda
-Art. 1268 1Assieme alla domanda d’indennità il richiedente deve presentare:
+Art. 1270 1Assieme alla domanda d’indennità il richiedente deve presentare:
 a) …;
 b) il contratto di lavoro e di locazione nella regione di destinazione;
 c) tutti i documenti giustificativi comprovanti le spese di trasporto sostenute a causa del trasloco.
-b) termini69
+b) termini71
 2La domanda d’indennità deve essere presentata all’autorità competente entro 6 mesi dall’inizio
 dell’attività lavorativa.
-c) decisione70
+c) decisione72
 3L’autorità competente determina l’importo riconosciuto e procede al rimborso direttamente al
 beneficiario.
 Sezione 2
 Sostegno ai disoccupati
 Indennità straordinarie
 (art. 10 e 11 L-rilocc)
-1…71
+1…73
 Art. 13
 2L’indennità straordinaria di disoccupazione viene versata nella forma di un’indennità giornaliera.
 Per una settimana vengono corrisposte cinque indennità giornaliere.
 3Il disoccupato che chiede il versamento delle indennità straordinarie di disoccupazione soggiace
 alle prescrizioni di controllo previste dalla LADI.
-4…72
+4…74
 Art. modificato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
 Art. introdotto dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-67 Art. introdotto dal R 31.5.2011; in vigore dal 1.6.2011 - BU 2011, 336.
-68 Art. modificato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-69 Nota marginale modificata dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-70 Nota marginale modificata dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-71 Cpv. abrogato dal R 17.12.2002; in vigore dal 1.2.2003 - BU 2003, 45; precedente modifica: BU 2002,
+69 Art. introdotto dal R 31.5.2011; in vigore dal 1.6.2011 - BU 2011, 336.
+70 Art. modificato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
+71 Nota marginale modificata dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
+72 Nota marginale modificata dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
+73 Cpv. abrogato dal R 17.12.2002; in vigore dal 1.2.2003 - BU 2003, 45; precedente modifica: BU 2002,
 288.
-72 Cpv. abrogato dal R 17.12.2002; in vigore dal 1.2.2003 - BU 2003, 45.
-65
-66
+74 Cpv. abrogato dal R 17.12.2002; in vigore dal 1.2.2003 - BU 2003, 45.
+67
+68
 
 8
 
 857.110
-5…73
-6…74
+5…75
+6…76
 
 Contributo ai premi assicurativi
 (art. 13 L-rilocc)
-Art. 1475 La domanda per l’ottenimento del sussidio deve essere presentata entro 6 mesi
+Art. 1477 La domanda per l’ottenimento del sussidio deve essere presentata entro 6 mesi
 dall’ultima indennità federale o cantonale percepita.
 Capitolo III
 Disposizioni diverse
 Art. 15
 
-…76
+…78
 
 Obblighi del datore di lavoro
 (art. 21 L-rilocc)
@@ -551,17 +552,17 @@ licenziato.
 Prestito di personale - impiego della cauzione
 (art. 14 LC)
 a) determinazione dei crediti salariali
-Art. 1777 1L’autorità competente, in caso d’impiego di una cauzione ai sensi dell’art. 39 cpv. 4
+Art. 1779 1L’autorità competente, in caso d’impiego di una cauzione ai sensi dell’art. 39 cpv. 4
 ordinanza sul collocamento e il personale a prestito del 16 gennaio 1991 (OC), procede alla
 pubblicazione nel Foglio ufficiale cantonale di un avviso per l’insinuazione dei crediti salariali e dei
-relativi mezzi di prova.78
+relativi mezzi di prova.80
 2Il termine per l’insinuazione dei crediti è di 30 giorni.
 3Scaduto il termine di cui al capoverso 1 l’autorità sottopone al prestatore e al garante i crediti
 insinuati e fissa un termine per pronunciarsi in merito agli stessi.
 4I crediti insinuati tardivamente sono ammessi sino al momento della ripartizione. Il creditore deve
 pagare le spese cagionate dal ritardo e può essere costretto ad una conveniente anticipazione.
 b) piano di ripartizione
-Art. 17a79 1L’autorità si determina in merito ad ogni credito insinuato e redige un piano di
+Art. 17a81 1L’autorità si determina in merito ad ogni credito insinuato e redige un piano di
 ripartizione.
 2Il piano di ripartizione è intimato ai lavoratori che hanno insinuato un credito salariale, al garante e
 alla cassa cantonale di disoccupazione. Se è pendente una procedura di fallimento nei confronti del
@@ -572,16 +573,16 @@ pubblicazione, sopportate per l’impiego della cauzione.
 
 Cpv. abrogato dal R 17.12.2002; in vigore dal 1.2.2003 - BU 2003, 45.
 Cpv. abrogato dal R 17.12.2002; in vigore dal 1.2.2003 - BU 2003, 45.
-75 Art. reintrodotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedente modifica: BU 2008,
-37.
-76 Art. abrogato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
 77 Art. reintrodotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedente modifica: BU 2008,
 37.
-78 Cpv. modificato dal R 25.1.2023; in vigore dal 27.1.2023 - BU 2023, 24.
-79 Art. modificato dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedente modifica: BU 2008,
+78 Art. abrogato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
+79 Art. reintrodotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedente modifica: BU 2008,
 37.
-73
-74
+80 Cpv. modificato dal R 25.1.2023; in vigore dal 27.1.2023 - BU 2023, 24.
+81 Art. modificato dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedente modifica: BU 2008,
+37.
+75
+76
 
 9
 
@@ -603,7 +604,7 @@ Art. 19
 È abrogato il regolamento della legge sul sostegno all’occupazione e ai disoccupati del
 9 marzo 1994.
 Norma transitoria
-Art. 2080 Possono beneficiare delle indennità straordinarie di disoccupazione per gli ex dipendenti
+Art. 2082 Possono beneficiare delle indennità straordinarie di disoccupazione per gli ex dipendenti
 solo i disoccupati che hanno esaurito il diritto alle prestazioni LADI successivamente all’entrata in
 vigore del modificato art. 10 L-rilocc.
 Entrata in vigore
@@ -612,7 +613,7 @@ Questo regolamento, ottenuta l’approvazione della Confederazione giusta l’ar
 1 LADI, è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi del Canton Ticino ed entra
 in vigore il 1° marzo 1998.
 Pubblicato nel BU 1998, 37.
-Allegato 181
+Allegato 183
 I settori economici che possono beneficiare dell’incentivo all’assunzione (art. 3 cpv. 6 L-rilocc) sono*:
 B
 05-09
@@ -663,24 +664,24 @@ R
 90-93
 Attività artistiche, di intrattenimento e divertimento
 * La suddivisione delle attività segue la sistematica della nomenclatura generale delle attività
-economiche (NOGA) dell’Ufficio federale di statistica, Berna (Ed. 2008).82
+economiche (NOGA) dell’Ufficio federale di statistica, Berna (Ed. 2008).84
 
-80 Art. reintrodotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedente modifica: BU 2008,
+82 Art. reintrodotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedente modifica: BU 2008,
 
 37.
 Allegato modificato dal R 31.3.2021; in vigore dal 2.4.2021 - BU 2021, 114; precedenti modifiche: BU
 2000, 290 e 312; BU 2003, 240; BU 2004, 332; BU 2011, 366; BU 2015, 550; BU 2017, 93.
-82 Frase modificata dal R 25.1.2023; in vigore dal 27.1.2023 - BU 2023, 24; precedente modifica: BU 2022,
+84 Frase modificata dal R 25.1.2023; in vigore dal 27.1.2023 - BU 2023, 24; precedente modifica: BU 2022,
 34.
-81
+83
 
 10
 
 857.110
-Allegato 1a83
+Allegato 1a85
 Nessun distretto può beneficiare dell’incentivo all’assunzione (art. 3 cpv. 6 L-rilocc) e dell’incentivo
 all’assunzione di giovani al primo impiego (art. 4a cpv. 3 L-rilocc).
-Allegato 284
+Allegato 286
 Comprensori di competenza degli Uffici regionali di collocamento (art. 2a cpv. 2).
 La competenza territoriale degli Uffici regionali di collocamento è stabilita come segue:
 Ufficio regionale di collocamento di Bellinzona e Valli
@@ -799,8 +800,8 @@ Vico Morcote
 
 Allegato modificato dal R 25.1.2023; in vigore dal 27.1.2023 - BU 2023, 24; precedenti modifiche: BU
 2015, 550; BU 2017, 93; BU 2019, 143; BU 2021, 114; BU 2022, 34.
-84 Allegato modificato dal R 26.10.2022; in vigore dal 1.1.2023 - BU 2022, 253; precedenti modifiche: BU
+86 Allegato modificato dal R 26.10.2022; in vigore dal 1.1.2023 - BU 2022, 253; precedenti modifiche: BU
 2008, 37; BU 2017, 93.
-83
+85
 
 11
