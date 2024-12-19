@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2024-05-31"
-source: "https://www.lexfind.ch/tolv/243259/de"
+version: "2024-12-20"
+source: "https://www.lexfind.ch/tolv/248178/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Delegationsverordnung
 (DelV)
-Vom 28. November 2017 (Stand 31. Mai 2024)
+Vom 28. November 2017 (Stand 20. Dezember 2024)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 6 Abs. 1 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 19981),
@@ -24,7 +24,7 @@ beschliesst:
 Zweck
 1
 Die Verordnung bezweckt, Entscheidungsbefugnisse in Verwaltungsangelegenheiten in einzelnen, genau bezeichneten Bereichen vom Regierungsrat
-an die Direktionen oder an die Staatskanzlei zu delegieren.
+an die Direktionen bzw. an die Staatskanzlei zu delegieren. *
 § 2
 Personalgeschäfte
 1
@@ -73,7 +73,8 @@ Die Finanzdirektion ist für den Abschluss der Versicherungsverträge bezüglich
 § 3
 Geschäfte der Direktionen und der Staatskanzlei
 1
-Die Direktionen und die Staatskanzlei entscheiden über folgende Geschäfte: *
+Die jeweils zuständige Direktion bzw. die Staatskanzlei entscheidet über
+folgende Geschäfte: *
 1.
 Einholung von verwaltungsexternen Gutachten bis zum Betrag von
 Fr. 500'000.– mit der Möglichkeit zur Delegation an die ihnen direkt
@@ -112,19 +113,21 @@ Dritten betreffend die Übertragung öffentlicher Aufgaben des Kantons
 bis zu einer Vergütung von Fr. 100'000.–. Eine Delegation im Sinne
 von § 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 19988) ist ausgeschlossen.
 2
-Die zuständige Direktion trifft im erstinstanzlichen Verwaltungsverfahren
-und im Verwaltungsbeschwerdeverfahren die verfahrensleitenden Entscheide, sofern die Zuständigkeit nicht bereits im Gesetz geregelt ist. Sie kann im
-Rahmen eines Zwischenentscheides über die Gewährung der unentgeltlichen Rechtspflege sowie des unentgeltlichen Rechtsbeistandes entscheiden
-(§ 6 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April 19769)).
+Die jeweils zuständige Direktion bzw. die Staatskanzlei trifft im erstinstanzlichen Verwaltungsverfahren und im Verwaltungsbeschwerdeverfahren die verfahrensleitenden Entscheide, sofern die Zuständigkeit nicht bereits im Gesetz geregelt ist. Sie kann im Rahmen eines Zwischenentscheides
+über die Gewährung der unentgeltlichen Rechtspflege sowie des unentgeltlichen Rechtsbeistandes entscheiden (§ 6 des Gesetzes über den Rechtsschutz
+in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April
+19769)). *
 3
-Die zuständige Direktion entscheidet über Anordnung und Aufhebung einer Sistierung. *
+Die jeweils zuständige Direktion bzw. die Staatskanzlei entscheidet über
+Anordnung und Aufhebung einer Sistierung. *
 4
-Die zuständige Direktion kann in folgenden Fällen über Gesuche, Einsprachen, Verwaltungsbeschwerden, Stimmrechtsbeschwerden, Rechtsverweigerungs- und Aufsichtsbeschwerden, die an den Regierungsrat gerichtet
-sind, entscheiden (§ 6 Abs. 1 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April
-197610)): *
+Die jeweils zuständige Direktion bzw. die Staatskanzlei kann in folgenden
+Fällen über Gesuche, Einsprachen, Verwaltungsbeschwerden, Stimmrechtsbeschwerden, Rechtsverweigerungs- und Aufsichtsbeschwerden, die an den
+Regierungsrat gerichtet sind, entscheiden (§ 6 Abs. 1 des Gesetzes über den
+Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG)
+vom 1. April 197610)): *
 1.
 Der Regierungsrat ist offensichtlich nicht zuständig.
-
 7)
 
 BGS 171.1
@@ -162,19 +165,22 @@ erlassen worden.
 10. * Das Gesuch, die Einsprache oder die Beschwerde erweist sich aus
 anderen Gründen offensichtlich als gegenstandslos.
 5
-In Fällen von Abs. 4 entscheidet die zuständige Direktion im Entscheid
-ausserdem über Verfahrenskosten, die Parteientschädigung sowie die Bezifferung der finanziellen Entschädigung an den unentgeltlichen Rechtsbeistand. Soweit noch kein Zwischenentscheid über die Gewährung der unentgeltlichen Rechtspflege sowie des unentgeltlichen Rechtsbeistandes ergangen ist, wird darüber im Abschreibungsentscheid entschieden (§ 6 Abs. 1
-des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April 197611)).
+In Fällen von Abs. 4 entscheidet die jeweils zuständige Direktion bzw. die
+Staatskanzlei im Entscheid ausserdem über Verfahrenskosten, die Parteientschädigung sowie die Bezifferung der finanziellen Entschädigung an den
+unentgeltlichen Rechtsbeistand. Soweit noch kein Zwischenentscheid über
+die Gewährung der unentgeltlichen Rechtspflege sowie des unentgeltlichen
+Rechtsbeistandes ergangen ist, wird darüber im Abschreibungsentscheid
+entschieden (§ 6 Abs. 1 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April
+197611)). *
 6
 Wird gegen einen Entscheid des Regierungsrats ein Rechtsmittel ergriffen,
-vertritt die instruierende Direktion oder die instruierende Staatskanzlei den
-Regierungsrat als Vorinstanz im Rechtsmittelverfahren. *
+vertritt die jeweils instruierende Direktion bzw. die instruierende Staatskanzlei den Regierungsrat als Vorinstanz im Rechtsmittelverfahren. *
 7
 Die Staatskanzlei nimmt die gegen den Kanton zugestellten Zahlungsbefehle entgegen. Sie ist zur Erhebung des Rechtsvorschlags berechtigt und
 verpflichtet. Der Regierungsrat regelt die Zuständigkeiten und Abläufe in
 einem Beschluss. *
 8
-Im Übrigen vertritt die zuständige Direktion den Kanton in Schuldbetreibungs- und Konkurssachen. *
+Im Übrigen vertritt die jeweils zuständige Direktion den Kanton in Schuldbetreibungs- und Konkurssachen. *
 11)
 
 4
@@ -1006,6 +1012,7 @@ Beschluss
 28.05.2024
 28.05.2024
 28.05.2024
+10.12.2024
 
 Inkrafttreten
 23.10.2021
@@ -1046,6 +1053,7 @@ Inkrafttreten
 31.05.2024
 31.05.2024
 31.05.2024
+20.12.2024
 
 Element
 § 5 Abs. 1
@@ -1086,6 +1094,7 @@ Element
 § 7 Abs. 1, 13.
 § 7 Abs. 1, 14.
 § 9 Abs. 1, 4.
+§ 1 Abs. 1
 
 Änderung
 geändert
@@ -1126,6 +1135,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
 
 GS Fundstelle
 GS 2021/050
@@ -1166,14 +1176,64 @@ GS 2024/035
 GS 2024/035
 GS 2024/035
 GS 2024/035
+GS 2024/079
 
 19
+
+153.3
+Beschluss
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+
+20
+
+Inkrafttreten
+20.12.2024
+20.12.2024
+20.12.2024
+20.12.2024
+20.12.2024
+20.12.2024
+20.12.2024
+
+Element
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 3 Abs. 4
+§ 3 Abs. 5
+§ 3 Abs. 6
+§ 3 Abs. 8
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2024/079
+GS 2024/079
+GS 2024/079
+GS 2024/079
+GS 2024/079
+GS 2024/079
+GS 2024/079
 
 153.3
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 1 Abs. 1
 § 2 Abs. 1
 § 2 Abs. 2
 § 2 Abs. 2, 2., c)
@@ -1186,12 +1246,16 @@ Erlass
 § 2 Abs. 3, 3.
 § 2 Abs. 3, 3.
 § 3 Abs. 1
+§ 3 Abs. 1
 § 3 Abs. 1, 2.
 § 3 Abs. 1, 4.
+§ 3 Abs. 2
+§ 3 Abs. 3
 § 3 Abs. 3
 § 3 Abs. 4
 § 3 Abs. 4
 § 3 Abs. 4
+§ 3 Abs. 4
 § 3 Abs. 4, 2.
 § 3 Abs. 4, 2.
 § 3 Abs. 4, 4.
@@ -1200,20 +1264,14 @@ Erlass
 § 3 Abs. 4, 8.
 § 3 Abs. 4, 10.
 § 3 Abs. 4, 10.
+§ 3 Abs. 5
 § 3 Abs. 6
 § 3 Abs. 6
 § 3 Abs. 6
-§ 3 Abs. 7
-§ 3 Abs. 8
-§ 4 Abs. 1
-§ 4 Abs. 1, 3.
-§ 4 Abs. 1, 10.
-§ 4 Abs. 1, 10.
-
-20
 
 Beschluss
 28.11.2017
+10.12.2024
 19.10.2021
 28.05.2024
 28.05.2024
@@ -1226,12 +1284,16 @@ Beschluss
 10.07.2018
 28.05.2024
 19.10.2021
+10.12.2024
 12.03.2019
 09.05.2023
+10.12.2024
 28.05.2024
+10.12.2024
 10.12.2019
 11.04.2023
 28.05.2024
+10.12.2024
 11.04.2023
 28.05.2024
 11.04.2023
@@ -1240,18 +1302,14 @@ Beschluss
 28.05.2024
 11.04.2023
 28.05.2024
+10.12.2024
 12.03.2019
 19.10.2021
 11.04.2023
-19.10.2021
-19.10.2021
-19.10.2021
-10.12.2019
-12.03.2019
-09.05.2023
 
 Inkrafttreten
 01.01.2018
+20.12.2024
 23.10.2021
 31.05.2024
 31.05.2024
@@ -1264,12 +1322,16 @@ Inkrafttreten
 03.11.2018
 31.05.2024
 23.10.2021
+20.12.2024
 23.03.2019
 01.07.2023
+20.12.2024
 31.05.2024
+20.12.2024
 14.12.2019
 14.04.2023
 31.05.2024
+20.12.2024
 14.04.2023
 31.05.2024
 14.04.2023
@@ -1278,20 +1340,16 @@ Inkrafttreten
 31.05.2024
 14.04.2023
 31.05.2024
+20.12.2024
 23.03.2019
 23.10.2021
 14.04.2023
-23.10.2021
-23.10.2021
-23.10.2021
-14.12.2019
-23.03.2019
-01.07.2023
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1303,31 +1361,31 @@ eingefügt
 aufgehoben
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2017/075
+GS 2024/079
 GS 2021/050
 GS 2024/035
 GS 2024/035
@@ -1340,12 +1398,16 @@ GS 2024/035
 GS 2018/033
 GS 2024/035
 GS 2021/050
+GS 2024/079
 GS 2019/020
 GS 2023/020
+GS 2024/079
 GS 2024/035
+GS 2024/079
 GS 2019/086
 GS 2023/018
 GS 2024/035
+GS 2024/079
 GS 2023/018
 GS 2024/035
 GS 2023/018
@@ -1354,18 +1416,23 @@ GS 2023/018
 GS 2024/035
 GS 2023/018
 GS 2024/035
+GS 2024/079
 GS 2019/020
 GS 2021/050
 GS 2023/018
-GS 2021/050
-GS 2021/050
-GS 2021/050
-GS 2019/086
-GS 2019/020
-GS 2023/020
+
+21
 
 153.3
 Element
+§ 3 Abs. 6
+§ 3 Abs. 7
+§ 3 Abs. 8
+§ 3 Abs. 8
+§ 4 Abs. 1
+§ 4 Abs. 1, 3.
+§ 4 Abs. 1, 10.
+§ 4 Abs. 1, 10.
 § 4 Abs. 1, 11.
 § 4 Abs. 1, 16.
 § 4 Abs. 1, 17.
@@ -1397,15 +1464,18 @@ Element
 § 9 Abs. 1, 3.
 § 9 Abs. 1, 4.
 § 10 Abs. 1
-§ 11 Abs. 1
-§ 12 Abs. 1, 2.
-§ 12 Abs. 1, 3., a)
-§ 12 Abs. 1, 4., c)
-§ 12 Abs. 1, 4., c)
-§ 12 Abs. 1, 4., d)
-§ 14 Abs. 1
+
+22
 
 Beschluss
+10.12.2024
+19.10.2021
+19.10.2021
+10.12.2024
+19.10.2021
+10.12.2019
+12.03.2019
+09.05.2023
 28.05.2024
 11.04.2023
 12.03.2019
@@ -1437,15 +1507,16 @@ Beschluss
 12.03.2019
 28.05.2024
 19.10.2021
-19.10.2021
-18.12.2018
-30.05.2017
-18.12.2018
-19.02.2019
-18.12.2018
-19.10.2021
 
 Inkrafttreten
+20.12.2024
+23.10.2021
+23.10.2021
+20.12.2024
+23.10.2021
+14.12.2019
+23.03.2019
+01.07.2023
 31.05.2024
 14.04.2023
 23.03.2019
@@ -1477,16 +1548,17 @@ Inkrafttreten
 23.03.2019
 31.05.2024
 23.10.2021
-23.10.2021
-01.01.2019
-01.01.2019
-01.01.2019
-23.02.2019
-01.01.2019
-23.10.2021
 
 Änderung
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
 geändert
 geändert
 eingefügt
@@ -1515,17 +1587,18 @@ geändert
 geändert
 eingefügt
 eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
 eingefügt
 geändert
 
 GS Fundstelle
+GS 2024/079
+GS 2021/050
+GS 2021/050
+GS 2024/079
+GS 2021/050
+GS 2019/086
+GS 2019/020
+GS 2023/020
 GS 2024/035
 GS 2023/018
 GS 2019/020
@@ -1557,6 +1630,45 @@ GS 2019/020
 GS 2019/020
 GS 2024/035
 GS 2021/050
+
+153.3
+Element
+§ 11 Abs. 1
+§ 12 Abs. 1, 2.
+§ 12 Abs. 1, 3., a)
+§ 12 Abs. 1, 4., c)
+§ 12 Abs. 1, 4., c)
+§ 12 Abs. 1, 4., d)
+§ 14 Abs. 1
+
+Beschluss
+19.10.2021
+18.12.2018
+30.05.2017
+18.12.2018
+19.02.2019
+18.12.2018
+19.10.2021
+
+Inkrafttreten
+23.10.2021
+01.01.2019
+01.01.2019
+01.01.2019
+23.02.2019
+01.01.2019
+23.10.2021
+
+Änderung
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+geändert
+
+GS Fundstelle
 GS 2021/050
 GS 2018/065
 GS 2018/061
@@ -1565,4 +1677,4 @@ GS 2019/016
 GS 2018/065
 GS 2021/050
 
-21
+23
