@@ -4,8 +4,8 @@ sr: "0.311.35"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/168"
 title: "Convenzione del Consiglio d'Europa dell' 11 maggio 2011 sulla prevenzione e la lotta contro la violenza nei confronti delle donne e la violenza domestica (Convenzione di Istanbul) (con allegato)"
 lang: "it"
-version: "2022-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/168/20221028/it/xml/fedlex-data-admin-ch-eli-cc-2018-168-20221028-it-xml-3.xml"
+version: "2024-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/168/20241220/it/xml/fedlex-data-admin-ch-eli-cc-2018-168-20241220-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,15 +19,9 @@ Convenzione del Consiglio d’Europa <br>sulla prevenzione e la lotta contro la 
 
 (Convenzione di Istanbul)
 
-Conclusa a Istanbul l’11 maggio 2011
+Conclusa a Istanbul l’11 maggio 2011<br>Approvata dall’Assemblea federale il 16 giugno 2017[^1]<br>Strumento di ratifica depositato dalla Svizzera il 14 dicembre 2017<br>Entrata in vigore per la Svizzera il 1° aprile 2018
 
-Approvata dall’Assemblea federale il 16 giugno 2017[^1]
-
-Strumento di ratifica depositato dalla Svizzera il 14 dicembre 2017
-
-Entrata in vigore per la Svizzera il 1° aprile 2018
-
-(Stato 28 ottobre 2022)
+(Stato 20 dicembre 2024)
 
 Preambolo
 
@@ -788,9 +782,9 @@ Allegato
 
 6. I privilegi e le immunità sono concessi alle persone di cui al paragrafo 1 del presente allegato non per loro vantaggio personale, bensì per garantire l’esercizio indipendente delle loro funzioni nell’interesse del GREVIO. La revoca delle immunità concesse alle persone di cui al paragrafo 1 del presente allegato è pronunciata dal Segretario Generale del Consiglio d’Europa, in tutti i casi in cui, a suo parere, l’immunità potrebbe ostacolare il corso della giustizia e tale immunità potrebbe essere sospesa senza arrecare pregiudizio agli interessi del GREVIO.
 
-Campo d’applicazione il 28 ottobre 2022
+Campo d’applicazione il 20 dicembre 2024
 
-| Stati partecipanti | Ratifica |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 4 febbraio | 2013 | 1° agosto | 2014 |
 | Andorra* | 22 aprile | 2014 | 1° agosto | 2014 |
@@ -809,6 +803,7 @@ Campo d’applicazione il 28 ottobre 2022
 | Irlanda* | 8 marzo | 2019 | 1° luglio | 2019 |
 | Islanda | 26 aprile | 2018 | 1° agosto | 2018 |
 | Italia | 10 settembre | 2013 | 1° agosto | 2014 |
+| Lettonia* | 10 gennaio | 2024 | 1° maggio | 2024 |
 | Liechtenstein<sup>*</sup> | 17 giugno | 2021 | 1° ottobre | 2021 |
 | Lussemburgo | 7 agosto | 2018 | 1° dicembre | 2018 |
 | Macedonia del Nord* | 23 marzo | 2018 | 1° luglio | 2018 |
@@ -829,7 +824,8 @@ Campo d’applicazione il 28 ottobre 2022
 | Svezia* ** | 1° luglio | 2014 | 1° novembre | 2014 |
 | Svizzera* ** | 14 dicembre | 2017 | 1° aprile | 2018 |
 | Ucraina<sup>*</sup> | 18 luglio | 2022 | 1° novembre | 2022 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: https://www.coe.int/fr/web/conventions/home <br>oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Convenzione non si applica alle Isole Faroe e alle Groenlandia.<sup>b</sup> La Convenzione si applica alla parte europea dei Paesi Bassi. |  |  |  |  |
+| Unione europea (UE)* | 28 giugno | 2023 A | 1° ottobre | 2023 |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alle Isole Faroe e alle Groenlandia.<sup>b</sup> La Conv. si applica alla parte europea dei Paesi Bassi. |  |  |  |  |
 
 Dichiarazioni
 
@@ -839,8 +835,8 @@ Conformemente all’articolo 78 paragrafo 2 della Convenzione, la Svizzera si ri
 
 - – di non applicare l’articolo 44 paragrafo 1 lettera e;
 - – di non applicare l’articolo 44 paragrafo 3 per quanto concerne la violenza sessuale nei confronti degli adulti (art. 36 della Convenzione) e l’aborto forzato e la sterilizzazione forzata (art. 39 della Convenzione);
-- – di non applicare, o di applicare soltanto in casi specifici o a condizioni specifiche, le disposizioni dell’articolo 55 paragrafo 1 per quanto riguarda i reati minori (art. 35 della Convenzione);
-- – di non applicare, o di applicare soltanto in casi specifici o a condizioni specifiche, le disposizioni dell’articolo 59.
+- – di non applicare, o di applicare soltanto in casi specifici o a condizioni specifiche, le disposizioni dell’articolo 55 paragrafo 1 per quanto riguarda i reati minori (art. 35 della Convenzione).
+- – [^19] …
 
 [^1]: RU 2018 1117
 [^2]: RS 0.101
@@ -851,12 +847,13 @@ Conformemente all’articolo 78 paragrafo 2 della Convenzione, la Svizzera si ri
 [^7]: RS 0.108
 [^8]: RS 0.108.1
 [^9]: RS 0.107
-[^10]: RS 0.107.1/.2
+[^10]: RS 0.107.1, 0.107.2
 [^11]: RS 0.109
 [^12]: RS 0.312.1
 [^13]: RS 0.518.51
-[^14]: RS 0.518.521/.522
+[^14]: RS 0.518.521,0.518.522
 [^15]: Conv. del 28 lug. 1951 sullo statuto dei rifugiati (RS 0.142.30).
 [^16]: RS 0.235.1
 [^17]: RS 0.192.030
 [^18]: Art. 1 cpv. 3 del DF del 16 giu. 2017 (RU 2018 1117).
+[^19]: Abrogo dalla notifica del 3 dic. 2024, con effetto dal 1° gen. 2025 (RU 2024 799).
