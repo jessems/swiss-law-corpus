@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "752.100"
 title: "Legge sui trasporti pubblici"
 lang: "it"
-version: "2018-04-13"
-source: "https://www.lexfind.ch/tolv/215447/it"
+version: "2024-12-20"
+source: "https://www.lexfind.ch/tolv/248185/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19994"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Legge
 sui trasporti pubblici
 (LTPub)1
-(del 6 dicembre 1994)
+del 6 dicembre 1994 (stato 20 dicembre 2024)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamate:
@@ -60,7 +60,7 @@ TITOLO Ia5
 Trasporto di viaggiatori su strada
 Competenza per autorizzazioni, tasse e sorveglianza
 Titolo modificato dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
-Ora L sulle poste del 30 aprile 1997; RS 783.0
+Ora legge sulle poste del 30 aprile 1997.
 3 Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
 4 Art. modificato dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 185.
 5 Titolo introdotto dalla L 10.3.1998; in vigore dal 1.5.1998 - BU 1998, 155.
@@ -365,31 +365,43 @@ Art. 34
 
 Le spese per le linee d’importanza locale competono ai Comuni.
 CAPITOLO IV
-Partecipazione finanziaria dei privati
+…20
 
-Principio
-Art. 3520 Chi genera importanti correnti di traffico è tenuto a contribuire al finanziamento
-dell’offerta di trasporto pubblico tramite il versamento di una tassa di collegamento.
-CAPITOLO V21
-Traffico regionale
+Art. 35
+
+…21
+CAPITOLO V
+…22
+
 Art. 35a
 
-…22
-TITOLO V
-Servizi integrativi
+…23
 
-Lett. modificata dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 71; precedente modifica: BU 2009,
+18 Lett. modificata dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 71; precedente modifica: BU 2009,
 80.
 19 Art. abrogato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
-20 Art. modificato dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 34; precedente modifica: BU 2006,
-233.
-21 Capitolo introdotto dalla L 10.3.1998; in vigore dal 1.5.1998 - BU 1998, 155.
-22 Art. abrogato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 53; introdotto dalla L 10.3.1998 BU 1998, 155.
-18
+20 Capitolo abrogato dalla L 14.12.2024; in vigore dal 20.12.2024 - BU 2024, 327; precedenti modifiche:
+BU 2016, 322 e BU 2022, 98.
+21 Art. abrogato dalla L 14.12.2024; in vigore dal 20.12.2024 - BU 2024, 327; precedenti modifiche: BU
+2006, 233; BU 2015, 34.
+22 Capitolo abrogato dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322; precedente modifica: BU
+1998, 155.
+23 Art. abrogato dalla L 14.10.2024; in vigore dal 20.12.2024 - BU 2024, 327; precedenti modifiche: BU
+1998, 155; BU 2005, 53; BU 2016, 322 e BU 2022, 98.
 
 6
 
 752.100
+Art. 35b-35t
+
+…24
+
+Art. 35u
+
+…25
+TITOLO V
+Servizi integrativi
+
 Definizione
 Art. 36
 Sono considerati servizi integrativi quelli al beneficio di una concessione federale II o
@@ -420,8 +432,8 @@ Convenzione
 1I rapporti con i beneficiari dei contributi sono regolati da convenzioni che indicano in
 Art. 40
 particolare la loro durata, il servizio prestato, le modalità d’esecuzione ed il contributo concesso.
-2La Convenzione è stipulata dal Consiglio di Stato.
-3A livello comunale la Convenzione è stipulata dal Municipio con la ratifica del suo legislativo.
+2La convenzione è stipulata dal Consiglio di Stato.
+3A livello comunale la convenzione è stipulata dal Municipio con la ratifica del suo legislativo.
 Rapporti e controlli
 1I beneficiari del contributo sono tenuti a sottoporre al Consiglio di Stato rispettivamente
 Art. 41
@@ -437,11 +449,22 @@ o parziale dei contributi da parte del beneficiario, è dato ricorso al Tribunal
 amministrativo.
 Disposizioni speciali:
 a) Commissioni regionali
+
+Art. abrogati dalla L 14.10.2024; in vigore dal 20.12.2024 - BU 2024, 327; precedenti modifiche: BU
+2016, 322 e BU 2022, 98.
+25 Art. abrogato dalla L 14.10.2024; in vigore dal 20.12.2024 - BU 2024, 327; precedente modifica: BU
+2022, 98.
+24
+
+7
+
+752.100
 1Se le Commissioni regionali non sono ancora costituite, la pianificazione cantonale,
 Art. 43
 l’offerta di trasporto e la costituzione di comunità tariffali, sono elaborate dal Consiglio di Stato in
 collaborazione con i Comuni e le imprese interessate.
 2Le altre disposizioni in materia rimangono invariate.
+
 b) Comunità tariffali
 1Per motivi d’opportunità o d’urgenza, il Cantone può decidere la costituzione di comunità
 Art. 44
@@ -449,10 +472,6 @@ tariffali in attesa dell’adozione della pianificazione cantonale e dell’offe
 2La procedura applicata per analogia è quella prevista per l’allestimento dell’offerta (art. 9 segg.) e
 le competenze sono quelle stabilite dalla presente legge (art. 26).
 Disposizioni abrogative
-
-7
-
-752.100
 Art. 45
 Con la sua entrata in vigore la presente legge abroga la legge di sovvenzione cantonale
 alla costituzione delle ferrovie del 24 gennaio 1902.
@@ -460,8 +479,8 @@ Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata
 Art. 46
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.23
-Disposizione transitoria delle modifica del 17 dicembre 201424
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.26
+Disposizione transitoria delle modifica del 17 dicembre 201427
 Il Consiglio di Stato presenta al Gran Consiglio, durante il 2015, previa un’apposita consultazione
 dei diretti interessati, un messaggio e il relativo disegno di modifica della legge sui trasporti pubblici
 del 6 dicembre 1994, concernente le disposizioni sulla tassa di collegamento di cui al principio
@@ -470,8 +489,8 @@ conseguenti, segnatamente il conteggio dei parcheggi privati potenzialmente ogge
 collegamento.
 Pubblicata nel BU 1995, 39.
 
-23
-24
+26
+27
 
 8
 
