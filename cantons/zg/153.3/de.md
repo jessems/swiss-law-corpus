@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2024-05-31"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/2572/show_as_json"
+version: "2024-12-20"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/2653/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Delegationsverordnung
 
 (DelV)
 
-Vom 28. November 2017 (Stand 31. Mai 2024)
+Vom 28. November 2017 (Stand 20. Dezember 2024)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 Zweck
 
-<sup>1</sup> Die Verordnung bezweckt, Entscheidungsbefugnisse in Verwaltungsangelegenheiten in einzelnen, genau bezeichneten Bereichen vom Regierungsrat an die Direktionen oder an die Staatskanzlei zu delegieren.
+<sup>1</sup> Die Verordnung bezweckt, Entscheidungsbefugnisse in Verwaltungsangelegenheiten in einzelnen, genau bezeichneten Bereichen vom Regierungsrat an die Direktionen bzw. an die Staatskanzlei zu delegieren. \*
 
 ###### § 2 Personalgeschäfte
 
@@ -53,7 +53,7 @@ beschliesst:
 
 ###### § 3 Geschäfte der Direktionen und der Staatskanzlei
 
-<sup>1</sup> Die Direktionen und die Staatskanzlei entscheiden über folgende Geschäfte: \*
+<sup>1</sup> Die jeweils zuständige Direktion bzw. die Staatskanzlei entscheidet über folgende Geschäfte: \*
 
 - 1. Einholung von verwaltungsexternen Gutachten bis zum Betrag von Fr. 500'000.– mit der Möglichkeit zur Delegation an die ihnen direkt unterstellten Ämter bis zum Betrag von Fr. 150'000.– (§ 20 Abs. 1 des Kantonsratsbeschlusses über die Geschäftsordnung des Regierungsrats (GO RR) vom 26. September 2013[^5]);
 - 2. \* Genehmigung von Vereinbarung und Verbandsordnung von Zweckverbänden (§ 45 Abs. 2 und § 46 Abs. 2 des Gesetzes über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz, GG) vom 4. September 1980[^6]). Zuständig ist diejenige Direktion, in deren Fachbereich das Geschäft schwergewichtsmässig fällt. Sofern die Direktion erwägt, ganz oder teilweise nicht zu genehmigen oder die Genehmigung mit Auflagen zu verbinden, ist das Geschäft dem Regierungsrat zum Entscheid vorzulegen;
@@ -62,11 +62,11 @@ beschliesst:
 - 5. Untergeordnete Änderungen oder Ergänzungen von Leistungsvereinbarungen mit einer Vergütung über Fr. 100'000.–, sofern damit keine zusätzlichen Kosten für den Kanton entstehen; werden mit mehreren solchen Änderungen oder Ergänzungen wesentliche Vereinbarungsbestandteile geändert, ist die Zustimmung des Regierungsrats einzuholen;
 - 6. Abschluss von Leistungsvereinbarungen des Kantons mit privaten Dritten betreffend die Übertragung öffentlicher Aufgaben des Kantons bis zu einer Vergütung von Fr. 100'000.–. Eine Delegation im Sinne von § 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 1998[^8] ist ausgeschlossen.
 
-<sup>2</sup> Die zuständige Direktion trifft im erstinstanzlichen Verwaltungsverfahren und im Verwaltungsbeschwerdeverfahren die verfahrensleitenden Entscheide, sofern die Zuständigkeit nicht bereits im Gesetz geregelt ist. Sie kann im Rahmen eines Zwischenentscheides über die Gewährung der unentgeltlichen Rechtspflege sowie des unentgeltlichen Rechtsbeistandes entscheiden (§ 6 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April 1976[^9]).
+<sup>2</sup> Die jeweils zuständige Direktion bzw. die Staatskanzlei trifft im erstinstanzlichen Verwaltungsverfahren und im Verwaltungsbeschwerdeverfahren die verfahrensleitenden Entscheide, sofern die Zuständigkeit nicht bereits im Gesetz geregelt ist. Sie kann im Rahmen eines Zwischenentscheides über die Gewährung der unentgeltlichen Rechtspflege sowie des unentgeltlichen Rechtsbeistandes entscheiden (§ 6 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April 1976[^9]). \*
 
-<sup>3</sup> Die zuständige Direktion entscheidet über Anordnung und Aufhebung einer Sistierung. \*
+<sup>3</sup> Die jeweils zuständige Direktion bzw. die Staatskanzlei entscheidet über Anordnung und Aufhebung einer Sistierung. \*
 
-<sup>4</sup> Die zuständige Direktion kann in folgenden Fällen über Gesuche, Einsprachen, Verwaltungsbeschwerden, Stimmrechtsbeschwerden, Rechtsverweigerungs- und Aufsichtsbeschwerden, die an den Regierungsrat gerichtet sind, entscheiden (§ 6 Abs. 1 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April 1976[^10]): \*
+<sup>4</sup> Die jeweils zuständige Direktion bzw. die Staatskanzlei kann in folgenden Fällen über Gesuche, Einsprachen, Verwaltungsbeschwerden, Stimmrechtsbeschwerden, Rechtsverweigerungs- und Aufsichtsbeschwerden, die an den Regierungsrat gerichtet sind, entscheiden (§ 6 Abs. 1 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April 1976[^10]): \*
 
 - 1. Der Regierungsrat ist offensichtlich nicht zuständig.
 - 2. \* Die Gesuchstellenden, die Einsprechenden oder die Beschwerdeführenden sind offensichtlich nicht zur Gesuchstellung, zur Einsprache oder zur Beschwerde legitimiert.
@@ -79,13 +79,13 @@ beschliesst:
 - 9. Bei einer Rechtsverweigerungs- oder Rechtsverzögerungsbeschwerde ist der fehlende Entscheid von der Vorinstanz inzwischen vollständig erlassen worden.
 - 10. \* Das Gesuch, die Einsprache oder die Beschwerde erweist sich aus anderen Gründen offensichtlich als gegenstandslos.
 
-<sup>5</sup> In Fällen von Abs. 4 entscheidet die zuständige Direktion im Entscheid ausserdem über Verfahrenskosten, die Parteientschädigung sowie die Bezifferung der finanziellen Entschädigung an den unentgeltlichen Rechtsbeistand. Soweit noch kein Zwischenentscheid über die Gewährung der unentgeltlichen Rechtspflege sowie des unentgeltlichen Rechtsbeistandes ergangen ist, wird darüber im Abschreibungsentscheid entschieden (§ 6 Abs. 1 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April 1976[^11]).
+<sup>5</sup> In Fällen von Abs. 4 entscheidet die jeweils zuständige Direktion bzw. die Staatskanzlei im Entscheid ausserdem über Verfahrenskosten, die Parteientschädigung sowie die Bezifferung der finanziellen Entschädigung an den unentgeltlichen Rechtsbeistand. Soweit noch kein Zwischenentscheid über die Gewährung der unentgeltlichen Rechtspflege sowie des unentgeltlichen Rechtsbeistandes ergangen ist, wird darüber im Abschreibungsentscheid entschieden (§ 6 Abs. 1 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April 1976[^11]). \*
 
-<sup>6</sup> Wird gegen einen Entscheid des Regierungsrats ein Rechtsmittel ergriffen, vertritt die instruierende Direktion oder die instruierende Staatskanzlei den Regierungsrat als Vorinstanz im Rechtsmittelverfahren. \*
+<sup>6</sup> Wird gegen einen Entscheid des Regierungsrats ein Rechtsmittel ergriffen, vertritt die jeweils instruierende Direktion bzw. die instruierende Staatskanzlei den Regierungsrat als Vorinstanz im Rechtsmittelverfahren. \*
 
 <sup>7</sup> Die Staatskanzlei nimmt die gegen den Kanton zugestellten Zahlungsbefehle entgegen. Sie ist zur Erhebung des Rechtsvorschlags berechtigt und verpflichtet. Der Regierungsrat regelt die Zuständigkeiten und Abläufe in einem Beschluss. \*
 
-<sup>8</sup> Im Übrigen vertritt die zuständige Direktion den Kanton in Schuldbetreibungs- und Konkurssachen. \*
+<sup>8</sup> Im Übrigen vertritt die jeweils zuständige Direktion den Kanton in Schuldbetreibungs- und Konkurssachen. \*
 
 ###### § 4 Direktion des Innern
 
@@ -305,12 +305,21 @@ GS 2017/075
 | 28.05.2024 | 31.05.2024 | § 7 Abs. 1, 13. | geändert | GS 2024/035 |
 | 28.05.2024 | 31.05.2024 | § 7 Abs. 1, 14. | eingefügt | GS 2024/035 |
 | 28.05.2024 | 31.05.2024 | § 9 Abs. 1, 4. | eingefügt | GS 2024/035 |
+| 10.12.2024 | 20.12.2024 | § 1 Abs. 1 | geändert | GS 2024/079 |
+| 10.12.2024 | 20.12.2024 | § 3 Abs. 1 | geändert | GS 2024/079 |
+| 10.12.2024 | 20.12.2024 | § 3 Abs. 2 | geändert | GS 2024/079 |
+| 10.12.2024 | 20.12.2024 | § 3 Abs. 3 | geändert | GS 2024/079 |
+| 10.12.2024 | 20.12.2024 | § 3 Abs. 4 | geändert | GS 2024/079 |
+| 10.12.2024 | 20.12.2024 | § 3 Abs. 5 | geändert | GS 2024/079 |
+| 10.12.2024 | 20.12.2024 | § 3 Abs. 6 | geändert | GS 2024/079 |
+| 10.12.2024 | 20.12.2024 | § 3 Abs. 8 | geändert | GS 2024/079 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.11.2017 | 01.01.2018 | Erstfassung | GS 2017/075 |
+| § 1 Abs. 1 | 10.12.2024 | 20.12.2024 | geändert | GS 2024/079 |
 | § 2 Abs. 1 | 19.10.2021 | 23.10.2021 | geändert | GS 2021/050 |
 | § 2 Abs. 2 | 28.05.2024 | 31.05.2024 | geändert | GS 2024/035 |
 | § 2 Abs. 2, 2., c) | 28.05.2024 | 31.05.2024 | aufgehoben | GS 2024/035 |
@@ -323,12 +332,16 @@ GS 2017/075
 | § 2 Abs. 3, 3. | 10.07.2018 | 03.11.2018 | eingefügt | GS 2018/033 |
 | § 2 Abs. 3, 3. | 28.05.2024 | 31.05.2024 | aufgehoben | GS 2024/035 |
 | § 3 Abs. 1 | 19.10.2021 | 23.10.2021 | geändert | GS 2021/050 |
+| § 3 Abs. 1 | 10.12.2024 | 20.12.2024 | geändert | GS 2024/079 |
 | § 3 Abs. 1, 2. | 12.03.2019 | 23.03.2019 | geändert | GS 2019/020 |
 | § 3 Abs. 1, 4. | 09.05.2023 | 01.07.2023 | aufgehoben | GS 2023/020 |
+| § 3 Abs. 2 | 10.12.2024 | 20.12.2024 | geändert | GS 2024/079 |
 | § 3 Abs. 3 | 28.05.2024 | 31.05.2024 | geändert | GS 2024/035 |
+| § 3 Abs. 3 | 10.12.2024 | 20.12.2024 | geändert | GS 2024/079 |
 | § 3 Abs. 4 | 10.12.2019 | 14.12.2019 | geändert | GS 2019/086 |
 | § 3 Abs. 4 | 11.04.2023 | 14.04.2023 | geändert | GS 2023/018 |
 | § 3 Abs. 4 | 28.05.2024 | 31.05.2024 | geändert | GS 2024/035 |
+| § 3 Abs. 4 | 10.12.2024 | 20.12.2024 | geändert | GS 2024/079 |
 | § 3 Abs. 4, 2. | 11.04.2023 | 14.04.2023 | geändert | GS 2023/018 |
 | § 3 Abs. 4, 2. | 28.05.2024 | 31.05.2024 | geändert | GS 2024/035 |
 | § 3 Abs. 4, 4. | 11.04.2023 | 14.04.2023 | geändert | GS 2023/018 |
@@ -337,11 +350,14 @@ GS 2017/075
 | § 3 Abs. 4, 8. | 28.05.2024 | 31.05.2024 | geändert | GS 2024/035 |
 | § 3 Abs. 4, 10. | 11.04.2023 | 14.04.2023 | geändert | GS 2023/018 |
 | § 3 Abs. 4, 10. | 28.05.2024 | 31.05.2024 | geändert | GS 2024/035 |
+| § 3 Abs. 5 | 10.12.2024 | 20.12.2024 | geändert | GS 2024/079 |
 | § 3 Abs. 6 | 12.03.2019 | 23.03.2019 | geändert | GS 2019/020 |
 | § 3 Abs. 6 | 19.10.2021 | 23.10.2021 | geändert | GS 2021/050 |
 | § 3 Abs. 6 | 11.04.2023 | 14.04.2023 | geändert | GS 2023/018 |
+| § 3 Abs. 6 | 10.12.2024 | 20.12.2024 | geändert | GS 2024/079 |
 | § 3 Abs. 7 | 19.10.2021 | 23.10.2021 | eingefügt | GS 2021/050 |
 | § 3 Abs. 8 | 19.10.2021 | 23.10.2021 | eingefügt | GS 2021/050 |
+| § 3 Abs. 8 | 10.12.2024 | 20.12.2024 | geändert | GS 2024/079 |
 | § 4 Abs. 1 | 19.10.2021 | 23.10.2021 | geändert | GS 2021/050 |
 | § 4 Abs. 1, 3. | 10.12.2019 | 14.12.2019 | geändert | GS 2019/086 |
 | § 4 Abs. 1, 10. | 12.03.2019 | 23.03.2019 | geändert | GS 2019/020 |
