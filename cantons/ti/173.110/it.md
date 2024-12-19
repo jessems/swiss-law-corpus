@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.110"
 title: "Regolamento dei dipendenti dello Stato"
 lang: "it"
-version: "2024-06-01"
-source: "https://www.lexfind.ch/tolv/239746/it"
+version: "2024-12-20"
+source: "https://www.lexfind.ch/tolv/248186/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20292"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 dei dipendenti dello Stato
 (RDSt)1
-dell’11 luglio 2017 (stato 1° giugno 2024)
+dell’11 luglio 2017 (stato 20 dicembre 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 viste la legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995 (LORD)
@@ -1279,32 +1279,39 @@ comportamento corretto.
 Trasferimento a funzione inferiore
 1In caso di soppressione di posto, derivante dall’abbandono del compito, da
 Art. 55
-riorganizzazione interna, da inabilità lavorativa o da un trasferimento del compito all’esterno
-dell’Amministrazione cantonale, oppure in caso di situazioni conflittuali, il titolare che viene trasferito
-a funzione di classe inferiore mantiene lo stipendio precedente per un massimo di 2 anni.37
+riorganizzazione interna o da un trasferimento del compito all’esterno dell’Amministrazione
+cantonale, oppure in caso di situazioni conflittuali o di inabilità lavorativa, il titolare che viene
+trasferito a funzione di classe inferiore mantiene lo stipendio precedente per un massimo di 2 anni.37
 2…38
 Premio per prestazioni eccezionali
-1…39
+1In caso di soppressione di posto, derivante dall’abbandono del compito, da
 Art. 56
+riorganizzazione interna o da un trasferimento del compito all’esterno dell’Amministrazione
+cantonale, oppure in caso di situazioni conflittuali o di inabilità lavorativa, il titolare che viene
+39
+trasferito a funzione di classe inferiore mantiene lo stipendio precedente per un massimo di 2 anni.
 2Il Consiglio di Stato può stabilire annualmente l’importo complessivo disponibile a scopo di premio
 per prestazioni eccezionali.
-3Il premio versato, convertito in corsi o perfezionamento professionale oppure consumato in tempo
-libero, non può superare il 5% del salario annuo del destinatario, riferito al periodo in cui è stata
-prodotta la prestazione eccezionale, rispettivamente 10 giorni di congedo pagato.
-Conversione tredicesima in giorni di congedo
-1Il congedo totale corrisponde a 22 giorni lavorativi rapportati al grado d’occupazione.
-Art. 57
 
 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
-Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
+Cpv. modificato dal R 18.12.2024; in vigore dal 20.12.2024 - BU 2024, 349; precedente modifica: BU
+2019, 108.
 38 Cpv. abrogato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
-39 Cpv. abrogato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
+39 Cpv. reintrodotto al R 18.12.2024; in vigore dal 20.12.2024 - BU 2024, 349; precedente modifica: BU
+2019, 108.
 36
 37
 
 17
 
 173.110
+3Il premio versato, convertito in corsi o perfezionamento professionale oppure consumato in tempo
+
+libero, non può superare il 5% del salario annuo del destinatario, riferito al periodo in cui è stata
+prodotta la prestazione eccezionale, rispettivamente 10 giorni di congedo pagato.
+Conversione tredicesima in giorni di congedo
+1Il congedo totale corrisponde a 22 giorni lavorativi rapportati al grado d’occupazione.
+Art. 57
 2La concessione è subordinata al preavviso favorevole del funzionario dirigente, che ne verifica la
 compatibilità con le esigenze di servizio e con il consumo di altri diritti del dipendente.
 3La decisione su preavviso del funzionario dirigente è di competenza dei servizi centrali; per le
@@ -1315,7 +1322,6 @@ ad eccezione della Pretura di Lugano, del presidente della Pretura di Lugano, de
 minorenni.
 4I diritti concessi, ma non consumati, vengono computati sul salario del mese di gennaio dell’anno
 seguente.
-
 Gratifica per anzianità di servizio
 1Il diritto alla gratifica è proporzionale al grado d’occupazione del giorno in cui matura il
 Art. 58
@@ -1359,12 +1365,6 @@ dalla classe di funzione 12 alla classe di funzione 20: fr. 500.– mensili.
 8Per i docenti restano riservate le disposizioni del regolamento sulle supplenze dei docenti del 13
 febbraio 1996 e le altre norme applicabili.
 Indennità d’uscita in caso di scioglimento del rapporto d’impiego
-1Per il calcolo dell’indennità di uscita fanno stato gli anni interi di servizio prestati. I
-Art. 61
-congedi non pagati non vengono computati.
-2Nei casi di grado d’occupazione parziale durante gli anni di servizio prestati, per il calcolo
-dell’indennità di uscita giusta l’art. 27 LStip, viene computato il grado di occupazione medio.
-Rifiuto indennità di uscita
 
 Cpv. abrogato dal R 10.4.2024; in vigore dal 1.1.2024 - BU 2024, 108.
 Cpv. abrogato dal R 10.4.2024; in vigore dal 1.1.2024 - BU 2024, 108; precedente modifica: BU 2019,
@@ -1375,6 +1375,13 @@ Cpv. abrogato dal R 10.4.2024; in vigore dal 1.1.2024 - BU 2024, 108; precedente
 18
 
 173.110
+1Per il calcolo dell’indennità di uscita fanno stato gli anni interi di servizio prestati. I
+Art. 61
+congedi non pagati non vengono computati.
+2Nei casi di grado d’occupazione parziale durante gli anni di servizio prestati, per il calcolo
+dell’indennità di uscita giusta l’art. 27 LStip, viene computato il grado di occupazione medio.
+
+Rifiuto indennità di uscita
 1Le prestazioni di cui all’art. 27 LStip sono rifiutate nei casi in cui al dipendente venga
 Art. 62
 offerto un posto di lavoro adeguato nel settore pubblico o privato.
@@ -1387,7 +1394,6 @@ c) quando il dipendente intraprende un’attività indipendente.
 4La riduzione tiene conto della presumibile differenza di stipendio tra il posto di lavoro precedente e
 quello nuovo; quando il posto di lavoro offerto è a tempo parziale sia esso adeguato o parzialmente
 adeguato l’indennità è ridotta fino ad un massimo del 50%, tenendo conto del presumibile guadagno.
-
 Diritto allo stipendio in caso di assenza per malattia o infortunio non professionale
 1Il computo dei giorni di assenza inizia a partire dal primo giorno di inabilità lavorativa
 Art. 63
@@ -1428,11 +1434,6 @@ il corretto adempimento degli obblighi di informazione nei confronti delle assic
 sottoscrivere transazioni di risarcimento senza il preventivo consenso scritto dell’Ufficio degli
 stipendi e delle assicurazioni e, se richiesto, la cessione dei propri diritti allo Stato fino a concorrenza
 dello stipendio ricevuto.
-2L’omissione colpevole di tali obblighi da parte del dipendente interessato può comportare l’obbligo
-di risarcimento nei confronti dello Stato.
-3La surrogazione è limitata alle prestazioni e pretese connesse all’incapacità lavorativa o di
-guadagno nella funzione o in una funzione sostitutiva del dipendente.
-Protezione giuridica
 
 42
 43
@@ -1442,6 +1443,12 @@ Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
 19
 
 173.110
+2L’omissione colpevole di tali obblighi da parte del dipendente interessato può comportare l’obbligo
+di risarcimento nei confronti dello Stato.
+3La surrogazione è limitata alle prestazioni e pretese connesse all’incapacità lavorativa o di
+guadagno nella funzione o in una funzione sostitutiva del dipendente.
+
+Protezione giuridica
 1Nell’ambito di un procedimento penale aperto contro dipendenti dello Stato a seguito di
 Art. 68
 atti o omissioni legati allo svolgimento delle proprie funzioni, lo Stato può assumere, fino a
@@ -1464,7 +1471,6 @@ b) il personale ausiliario ai sensi dell’art. 20 LORD;
 c) i collaboratori personali dei Consiglieri di Stato ai sensi dell’art. 19 LORD.
 7I cpv. 1 e 3 del presente articolo non si applicano agli agenti di polizia, per i quali fanno stato le
 norme sulla protezione giuridica fissate nel regolamento sulla polizia del 6 marzo 1990.
-
 Capitolo undicesimo
 Disposizioni transitorie e finali
 Periodo malattia
@@ -1494,11 +1500,6 @@ Art. 73
 Il regolamento dei dipendenti dello Stato del 2 luglio 2014 è abrogato.
 
 Entrata in vigore
-Art. 74
-Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore
-il 1° gennaio 2018.
-Pubblicato nel BU 2017, 233.
-
 44
 45
 
@@ -1506,3 +1507,11 @@ Pubblicato nel BU 2017, 233.
 
 Art. modificato dal R 17.11.2017; in vigore dal 1.1.2018 - BU 2017, 401.
 Art. introdotto dal R 10.4.2024; in vigore dal 1.1.2024 - BU 2024, 108.
+
+173.110
+Art. 74
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore
+il 1° gennaio 2018.
+Pubblicato nel BU 2017, 233.
+
+21
