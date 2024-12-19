@@ -4,8 +4,8 @@ sr: "0.311.35"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/168"
 title: "Übereinkommen des Europarats vom 11. Mai 2011 zur Verhütung und Bekämpfung von Gewalt gegen Frauen und häuslicher Gewalt (Istanbul-Konvention) (mit Anhang)"
 lang: "de"
-version: "2022-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/168/20221028/de/xml/fedlex-data-admin-ch-eli-cc-2018-168-20221028-de-xml-3.xml"
+version: "2024-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/168/20241220/de/xml/fedlex-data-admin-ch-eli-cc-2018-168-20241220-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 14. Dezember 2017
 
 In Kraft getreten für die Schweiz am 1. April 2018
 
-(Stand am 28. Oktober 2022)
+(Stand am 20. Dezember 2024)
 
 *Präambel*
 
@@ -788,9 +788,9 @@ Anhang
 
 6. Die Vorrechte und Immunitäten werden den in Absatz 1 genannten Personen nicht zu ihrem persönlichen Vorteil gewährt, sondern zu dem Zweck, die unabhängige Wahrnehmung ihrer Aufgaben im Interesse von GREVIO sicherzustellen. Die Immunität der in Absatz 1 genannten Personen wird vom Generalsekretär des Europarats in allen Fällen aufgehoben, in denen sie seiner Auffassung nach verhindern würde, dass der Gerechtigkeit Genüge geschieht, und in denen sie ohne Schädigung der Interessen von GREVIO aufgehoben werden kann.
 
-Geltungsbereich am 28. Oktober 2022
+Geltungsbereich am 20. Dezember 2024
 
-| Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 4. Februar | 2013 | 1. August | 2014 |
 | Andorra* | 22. April | 2014 | 1. August | 2014 |
@@ -799,6 +799,7 @@ Geltungsbereich am 28. Oktober 2022
 | Deutschland* | 12. Oktober | 2017 | 1. Februar | 2018 |
 | Dänemark* <sup>a</sup> | 23. April | 2014 | 1. August | 2014 |
 | Estland* | 26. Oktober | 2017 | 1. Februar | 2018 |
+| Europäische Union (EU)* | 28. Juni | 2023 B | 1. Oktober | 2023 |
 | Finnland* ** | 17. April | 2015 | 1. August | 2015 |
 | Frankreich* | 4. Juli | 2014 | 1. November | 2014 |
 | Georgien* | 19. Mai | 2017 | 1. September | 2017 |
@@ -807,6 +808,7 @@ Geltungsbereich am 28. Oktober 2022
 | Island | 26. April | 2018 | 1. August | 2018 |
 | Italien | 10. September | 2013 | 1. August | 2014 |
 | Kroatien<sup>*</sup> | 12. Juni | 2018 | 1. Oktober | 2018 |
+| Lettland* | 10. Januar | 2024 | 1. Mai | 2024 |
 | Liechtenstein* | 17. Juni | 2021 | 1. Oktober | 2021 |
 | Luxemburg | 7. August | 2018 | 1. Dezember | 2018 |
 | Malta* | 29. Juli | 2014 | 1. November | 2014 |
@@ -840,7 +842,7 @@ Gemäss Artikel 78 Absatz 2 des Übereinkommens behält sich die Schweiz das Rec
 - – Artikel 44 Absatz1 Buchstabe e nicht anzuwenden;
 - – Artikel 44 Absatz 3 bezüglich sexueller Gewalt gegen Erwachsene (Art. 36 des Übereinkommens) sowie Zwangsabtreibung und Zwangssterilisierung (Art. 39 des Übereinkommens) nicht anzuwenden;
 - – die Vorschriften in Artikel 55 Absatz 1 bezüglich Vergehen nicht oder nur in bestimmten Fällen oder unter bestimmten Bedingungen anzuwenden (Art. 35 des Übereinkommens);
-- – die Vorschriften in Artikel 59 nicht oder nur in bestimmten Fällen oder unter bestimmten Bedingungen anzuwenden.
+- – ...[^19]
 
 [^1]: AS 2018 1117
 [^2]: SR 0.101
@@ -860,3 +862,4 @@ Gemäss Artikel 78 Absatz 2 des Übereinkommens behält sich die Schweiz das Rec
 [^16]: SR 0.235.1
 [^17]: SR 0.192.030
 [^18]: Art. 1 Abs. 1 des BB vom 16. Juni 2017 (AS 2018 1117).
+[^19]: Auf den 1. Jan. 2025 zurückgezogen durch Notifikation vom 3. Dez. 2024 (AS 2024 799).

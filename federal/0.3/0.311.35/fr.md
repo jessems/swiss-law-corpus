@@ -4,8 +4,8 @@ sr: "0.311.35"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/168"
 title: "Convention du Conseil de l'Europe du 11 mai 2011 sur la prévention et la lutte contre la violence à l'égard des femmes et la violence domestique (Convention d'Istanbul) (avec annexe)"
 lang: "fr"
-version: "2022-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/168/20221028/fr/xml/fedlex-data-admin-ch-eli-cc-2018-168-20221028-fr-xml-3.xml"
+version: "2024-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/168/20241220/fr/xml/fedlex-data-admin-ch-eli-cc-2018-168-20241220-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Instrument de ratification déposé par la Suisse le 14 décembre 2017
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> avril 2018
 
-(État le 28 octobre 2022)
+(État le 20 décembre 2024)
 
 *Préambule*
 
@@ -788,19 +788,19 @@ Annexe
 
 6. Les privilèges et immunités sont accordés aux personnes mentionnées au par. 1 de la présente annexe, non pour leur bénéfice personnel, mais dans le but d’assurer en toute indépendance l’exercice de leurs fonctions dans l’intérêt du GREVIO. La levée des immunités accordées aux personnes mentionnées au par. 1 de la présente annexe est effectuée par le Secrétaire Général du Conseil de l’Europe, dans tous les cas où, à son avis, l’immunité empêcherait que justice soit faite et où l’immunité peut être levée sans nuire aux intérêts du GREVIO.
 
-Champ d’application le 28 octobre 2022
+Champ d’application le 20 décembre 2024
 
-| États parties | Ratification |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 4 février | 2013 | 1<sup>er</sup> août | 2014 |
 | Allemagne* | 12 octobre | 2017 | 1<sup>er</sup> février | 2018 |
 | Andorre* | 22 avril | 2014 | 1<sup>er</sup> août | 2014 |
-| Autriche<sup>**</sup> | 14 novembre | 2013 | 1<sup>er</sup> août | 2014 |
+| Autriche** | 14 novembre | 2013 | 1<sup>er</sup> août | 2014 |
 | Belgique* | 14 mars | 2016 | 1<sup>er</sup> juillet | 2016 |
 | Bosnie et Herzégovine | 7 novembre | 2013 | 1<sup>er</sup> août | 2014 |
 | Chypre* | 10 novembre | 2017 | 1<sup>er</sup> mars | 2018 |
 | Croatie* | 12 juin | 2018 | 1<sup>er</sup> octobre | 2018 |
-| Danemark<sup>*</sup> <sup>a</sup> | 23 avril | 2014 | 1<sup>er</sup> août | 2014 |
+| Danemark* <sup>a</sup> | 23 avril | 2014 | 1<sup>er</sup> août | 2014 |
 | Espagne* | 10 avril | 2014 | 1<sup>er</sup> août | 2014 |
 | Estonie* | 26 octobre | 2017 | 1<sup>er</sup> février | 2018 |
 | Finlande* ** | 17 avril | 2015 | 1<sup>er</sup> août | 2015 |
@@ -810,26 +810,28 @@ Champ d’application le 28 octobre 2022
 | Irlande* | 8 mars | 2019 | 1<sup>er</sup> juillet | 2019 |
 | Islande | 26 avril | 2018 | 1<sup>er</sup> août | 2018 |
 | Italie | 10 septembre | 2013 | 1<sup>er</sup> août | 2014 |
-| Liechtenstein<sup>*</sup> | 17 juin | 2021 | 1<sup>er</sup> octobre | 2021 |
+| Lettonie* | 10 janvier | 2024 | 1<sup>er</sup> mai | 2024 |
+| Liechtenstein* | 17 juin | 2021 | 1<sup>er</sup> octobre | 2021 |
 | Luxembourg | 7 août | 2018 | 1<sup>er</sup> décembre | 2018 |
 | Macédoine du Nord* | 23 mars | 2018 | 1<sup>er</sup> juillet | 2018 |
 | Malte* | 29 juillet | 2014 | 1<sup>er</sup> novembre | 2014 |
-| Moldova<sup>*</sup> | 31 janvier | 2022 | 1<sup>er</sup> mai | 2022 |
+| Moldova* | 31 janvier | 2022 | 1<sup>er</sup> mai | 2022 |
 | Monaco* | 7 octobre | 2014 | 1<sup>er</sup> février | 2015 |
 | Monténégro | 22 avril | 2013 | 1<sup>er</sup> août | 2014 |
 | Norvège** | 5 juillet | 2017 | 1<sup>er</sup> novembre | 2017 |
-| Pays-Bas<sup>**</sup> <sup>b</sup> | 18 novembre | 2015 | 1<sup>er</sup> mars | 2016 |
+| Pays-Bas** <sup>b</sup> | 18 novembre | 2015 | 1<sup>er</sup> mars | 2016 |
 | Pologne* | 27 avril | 2015 | 1<sup>er</sup> août | 2015 |
 | Portugal | 5 février | 2013 | 1<sup>er</sup> août | 2014 |
 | Roumanie* | 23 mai | 2016 | 1<sup>er</sup> septembre | 2016 |
-| Royaume-Uni<sup>*</sup> | 21 juillet | 2022 | 1<sup>er</sup> novembre | 2022 |
+| Royaume-Uni* | 21 juillet | 2022 | 1<sup>er</sup> novembre | 2022 |
 | Saint-Marin | 28 janvier | 2016 | 1<sup>er</sup> mai | 2016 |
 | Serbie* | 21 novembre | 2013 | 1<sup>er</sup> août | 2014 |
 | Slovénie* | 5 février | 2015 | 1<sup>er</sup> juin | 2015 |
-| Suisse* ** | 14 décembre | 2017 | 1<sup>er</sup> avril | 2018 |
 | Suède* ** | 1<sup>er</sup> juillet | 2014 | 1<sup>er</sup> novembre | 2014 |
-| Ukraine<sup>*</sup> | 18 juillet | 2022 | 1<sup>er</sup> novembre | 2022 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas au Îles Féroé et au Groenland.<sup>b</sup> La Convention s’applique pour la partie européenne des Pays-Bas. |  |  |  |  |
+| Suisse* ** | 14 décembre | 2017 | 1<sup>er</sup> avril | 2018 |
+| Ukraine* | 18 juillet | 2022 | 1<sup>er</sup> novembre | 2022 |
+| Union européenne (UE)* | 28 juin | 2023 A | 1<sup>er</sup> octobre | 2023 |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas au Îles Féroé et au Groenland.<sup>b</sup> La Convention s’applique pour la partie européenne des Pays-Bas. |  |  |  |  |
 
 Déclarations
 
@@ -840,7 +842,7 @@ Conformément à l’art. 78, par. 2, de la Convention, la Suisse se réserve le
 - – de ne pas appliquer l’art. 44, par. 1.e;
 - – de ne pas appliquer l’art. 44, par. 3, en ce qui concerne la violence sexuelle à l’égard des adultes (art. 36 de la Convention) et l’avortement et la stérilisation forcées (art. 39 de la Convention);
 - – de ne pas appliquer, ou de n’appliquer que dans des cas ou des conditions spécifiques, les dispositions établies à l’art. 55, par. 1, en ce qui concerne les infractions mineures (art. 35 de la Convention);
-- – de ne pas appliquer, ou de n’appliquer que dans des cas ou des conditions spécifiques, les dispositions établies à l’art. 59.
+- – [^19] …
 
 [^1]: RO 2018 1117
 [^2]: RS 0.101
@@ -860,3 +862,4 @@ Conformément à l’art. 78, par. 2, de la Convention, la Suisse se réserve le
 [^16]: RS 0.235.1
 [^17]: RS 0.192.030
 [^18]: Art. 1 al. 3 de l’AF du 16 juin 2017 (RO 2018 1117).
+[^19]: Abrogé par la notification du 3 déc. 2024, avec effet au 1er janv. 2025 (RO 2024 799).
