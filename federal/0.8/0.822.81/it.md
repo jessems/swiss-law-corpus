@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Convenzione sul lavoro marittimo, 2006 del 23 febbraio 2006 (con norme, codice e allegati)"
 lang: "it"
-version: "2023-08-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20230829/it/xml/fedlex-data-admin-ch-eli-cc-2013-530-20230829-it-xml-3.xml"
+version: "2024-12-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20241223/it/xml/fedlex-data-admin-ch-eli-cc-2013-530-20241223-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione sul lavoro marittimo, 2006
 
 Conclusa a Ginevra il 23 febbraio 2006<br>Approvata dall’Assemblea federale il 1° ottobre 2010[^1]<br>Documento di ratifica svizzero depositato il 21 febbraio 2011<br>Entrata in vigore per la Svizzera il 20 agosto 2013
 
-(Stato 29 agosto 2023)
+(Stato 23 dicembre 2024)
 
 La Conferenza Generale dell’Organizzazione Internazionale del Lavoro (OIL),
 
@@ -527,7 +527,7 @@ Norma A1.4 Reclutamento e collocamento
   - iii) verifichino che i marittimi reclutati o collocati tramite la loro mediazione possiedano le qualificazioni necessarie e detengano i documenti necessari per l’occupazione in questione, e che i contratti di impiego marittimo siano conformi alle leggi, ai regolamenti applicabili e ad ogni accordo di contrattazione collettiva che faccia parte del contratto di arruolamento,
   - iv) si assicurino, per quanto possibile, che l’armatore abbia i mezzi per evitare che i marittimi siano abbandonati in un porto straniero,
   - v) esaminino e rispondano ad ogni reclamo concernente le loro attività ed avvisino l’autorità competente di ogni reclamo non risolto,
-  - vi) realizzino un sistema tutorio, mediante un’assicurazione o un’altra adeguata misura equivalente, mirante ad indennizzare i marittimi che abbia subito perdite pecuniarie nella quale possano incorrere per il fatto che il servizio di reclutamento e collocamento oppure il pertinente armatore soggetto al contratto di lavoro marittimo non abbiano onorato i loro obblighi nei loro confronti.
+  - vi)[^22] realizzino un sistema tutorio, mediante un’assicurazione o un’altra adeguata misura equivalente, mirante ad indennizzare i marittimi che abbiano subito perdite pecuniarie nelle quali possono incorrere per il fatto che il servizio di reclutamento e collocamento oppure il pertinente armatore soggetto al contratto di lavoro marittimo non abbiano onorato i loro obblighi nei loro confronti, e si assicurino che i marittimi siano informati, prima o al momento dell’arruolamento, dei loro diritti previsti nel quadro del suddetto sistema.
 
 6. L’autorità competente deve attentamente sorvegliare e controllare tutti i servizi di reclutamento e collocamento dei marittimi che operano sul territorio dello Stato Membro interessato. Ogni licenza o certificato o altra autorizzazione che permetta il funzionamento di servizi privati sul territorio è concessa o rinnovata solamente previa verifica che il servizio di reclutamento e collocamento interessato soddisfi le condizioni previste dalle leggi e dai regolamenti nazionali.
 
@@ -635,7 +635,7 @@ Norma A2.1 Contratti di arruolamento dei marittimi
 7. Ogni Stato membro esige che un contratto di arruolamento dei marittimi continui a essere valido quando i marittimi sono tenuti prigionieri a bordo o all’esterno della nave a seguito di atti di pirateria o di rapine a mano armata contro navi, a prescindere dal fatto che il suo termine di scadenza sia superato o che una delle due parti lo abbia sospeso o rescisso. Ai sensi del presente paragrafo:
 
 - a) la nozione di *pirateria* ha lo stesso significato che nella Convenzione delle Nazioni Unite sul diritto del mare del 1982;
-- b) l’espressione *rapina a mano armata contro navi* indica ogni atto illecito di violenza o di sequestro, o ogni atto o minaccia di rapina, a eccezione degli atti di pirateria, commesso a fini privati e rivolto contro una nave o persone o beni a bordo di tale nave nelle acque interne, arcipelagiche o territoriali di uno Stato, o ogni azione che sia di incitamento o di facilitazione intenzionale a commettere uno degli atti sopra descritti.[^22]
+- b) l’espressione *rapina a mano armata contro navi* indica ogni atto illecito di violenza o di sequestro, o ogni atto o minaccia di rapina, a eccezione degli atti di pirateria, commesso a fini privati e rivolto contro una nave o persone o beni a bordo di tale nave nelle acque interne, arcipelagiche o territoriali di uno Stato, o ogni azione che sia di incitamento o di facilitazione intenzionale a commettere uno degli atti sopra descritti.[^23]
 
 Linea guida B2.1 Contratti di arruolamento dei marittimi
 
@@ -666,7 +666,7 @@ Norma A2.2 Salari
 
 6. Ogni Stato Membro che adotti leggi o regolamenti nazionali che disciplinino i salari dei marittimi deve tenere debitamente in considerazione le direttive enunciate nella Parte B del Codice.
 
-7. Se a seguito di atti di pirateria o di rapine a mano armata contro navi i marittimi sono tenuti prigionieri a bordo o all’esterno della nave, i salari e ulteriori diritti devono continuare a essere corrisposti ai sensi del contratto di arruolamento dei marittimi, del pertinente contratto collettivo di lavoro o delle normative nazionali applicabili, compreso il trasferimento di importi parziali previsto al paragrafo 4 della presente norma, per l’intera durata della prigionia e fino al momento del rilascio e del regolare rimpatrio secondo la norma A2.5.1 o, in caso di decesso durante la prigionia, fino al momento del decesso dichiarato conformemente alle normative nazionali applicabili. Le nozioni di *pirateria* e *rapina a mano armata contro navi* hanno lo stesso significato di cui alla norma A2.1 paragrafo 7.[^23]
+7. Se a seguito di atti di pirateria o di rapine a mano armata contro navi i marittimi sono tenuti prigionieri a bordo o all’esterno della nave, i salari e ulteriori diritti devono continuare a essere corrisposti ai sensi del contratto di arruolamento dei marittimi, del pertinente contratto collettivo di lavoro o delle normative nazionali applicabili, compreso il trasferimento di importi parziali previsto al paragrafo 4 della presente norma, per l’intera durata della prigionia e fino al momento del rilascio e del regolare rimpatrio secondo la norma A2.5.1 o, in caso di decesso durante la prigionia, fino al momento del decesso dichiarato conformemente alle normative nazionali applicabili. Le nozioni di *pirateria* e *rapina a mano armata contro navi* hanno lo stesso significato di cui alla norma A2.1 paragrafo 7.[^24]
 
 Linea guida B2.2 Salari
 
@@ -714,7 +714,7 @@ Linea guida B2.2.2 Calcolo e pagamento
 - i) nessuna ritenuta dovrebbe essere effettuata sulla retribuzione del marittimo in relazione al conseguimento ed al mantenimento dell’occupazione;
 - j) dovrebbero essere proibite ammende contro i marittimi diverse da quelle autorizzate dalle leggi o dai regolamenti nazionali o dai contratti collettivi o da altre disposizioni;
 - k) l’autorità competente dovrebbe essere autorizzata ad ispezionare le provviste ed i servizi disponibili a bordo delle navi per garantire che siano applicati prezzi giusti e ragionevoli nell’interesse dei marittimi interessati; e
-- l) nella misura in cui i diritti dei marittimi relativi ai loro salari ed alle altre somme dovute in ragione del loro impiego non siano garantiti conformemente alle previsioni della Convenzione Internazionale sui Privilegi e le Ipoteche Marittimi del 1993, tali diritti dovrebbero essere tutelati secondo la Convenzione dell’OIL sulla Salvaguardia dei Diritti dei Lavoratori in caso di Insolvenza del Datore di lavoro[^24] del 1992 (n. 173).
+- l) nella misura in cui i diritti dei marittimi relativi ai loro salari ed alle altre somme dovute in ragione del loro impiego non siano garantiti conformemente alle previsioni della Convenzione Internazionale sui Privilegi e le Ipoteche Marittimi del 1993, tali diritti dovrebbero essere tutelati secondo la Convenzione dell’OIL sulla Salvaguardia dei Diritti dei Lavoratori in caso di Insolvenza del Datore di lavoro[^25] del 1992 (n. 173).
 
 5. Ogni Stato Membro, previa consultazione con le organizzazioni rappresentative degli armatori e dei marittimi, dovrebbe instaurare procedure per indagare sui reclami relativi ad ogni questione contenuta dalla presente Linea guida.
 
@@ -872,7 +872,7 @@ Scopo: Garantire che i marittimi possano di tornare a casa
 
 2. Ogni Stato Membro deve esigere che navi battenti la sua bandiera forniscano una garanzia finanziaria per garantire che i marittimi siano debitamente rimpatriati, conformemente al Codice.
 
-Norma A2.5.1[^25] Rimpatrio
+Norma A2.5.1[^26] Rimpatrio
 
 1. Ogni Stato Membro deve garantire che i marittimi imbarcati su navi battenti la sua bandiera abbiano diritto ad essere rimpatriati nei seguenti casi:
 
@@ -899,15 +899,17 @@ Norma A2.5.1[^25] Rimpatrio
 - b) le spese sostenute per il rimpatrio dei marittimi devono essere rimborsate da parte dell’armatore agli Stati Membri di bandiera;
 - c) le spese di rimpatrio non devono in alcun caso essere a carico dei marittimi, tranne per quanto previsto dal paragrafo 3 della presente Norma.
 
-6. Tenendo conto degli strumenti internazionali applicabili, inclusa la Convenzione Internazionale sul Sequestro di Navi[^26] del 1999, uno Stato Membro che abbia pagato il costo del rimpatrio conformemente alle disposizioni di questo Codice può sequestrare, o richiedere il sequestro, delle navi dell’armatore interessato, fino a che il rimborso sia stato effettuato in conformità con il paragrafo 5 della presente Norma.
+6. Tenendo conto degli strumenti internazionali applicabili, inclusa la Convenzione Internazionale sul Sequestro di Navi[^27] del 1999, uno Stato Membro che abbia pagato il costo del rimpatrio conformemente alle disposizioni di questo Codice può sequestrare, o richiedere il sequestro, delle navi dell’armatore interessato, fino a che il rimborso sia stato effettuato in conformità con il paragrafo 5 della presente Norma.
 
 7. Ogni Stato Membro deve agevolare il rimpatrio dei marittimi in servizio sulle navi che fanno scalo nei suoi porti o che attraversano le sue acque territoriali o interne, come pure la loro sostituzione a bordo.
 
 8. In particolare, uno Stato Membro non deve negare ad alcun marittimo il diritto di rimpatrio in ragione delle condizioni finanziarie di un armatore oppure a causa dell’incapacità o della riluttanza dell’armatore a sostituire l’interessato.
 
-9. Ogni Stato Membro deve esigere che le navi battenti la sua bandiera pubblichino e mettano a disposizione dei marittimi una copia delle disposizioni nazionali applicabili al rimpatrio, redatta in una lingua appropriata.
+9. Gli Stati Membri devono facilitare il pronto rimpatrio dei marittimi, anche quando sono considerati abbandonati ai sensi del paragrafo 2 della Norma A2.5.2. Gli Stati del porto, gli Stati di bandiera e gli Stati fornitori di manodopera cooperano per garantire che i marittimi arruolati a bordo di una nave per sostituire quelli abbandonati sul loro territorio, o su una nave battente la loro bandiera, beneficino dei diritti e delle prestazioni previsti dalla presente Convenzione.[^28]
 
-Norma A2.5.2[^27] Garanzia finanziaria
+10. Ogni Stato Membro deve esigere che le navi battenti la sua bandiera pubblichino e mettano a disposizione dei marittimi una copia delle disposizioni nazionali applicabili al rimpatrio, redatta in una lingua appropriata. [^29]
+
+Norma A2.5.2[^30] Garanzia finanziaria
 
 1. In applicazione di Regolamento 2.5 paragrafo 2, la presente norma fissa prescrizioni per garantire la fornitura di un sistema di garanzia finanziaria rapido ed efficace a favore dei marittimi in caso di loro abbandono.
 
@@ -983,7 +985,7 @@ Linea guida B2.5.1 Diritto al rimpatrio
 
 7. I marittimi dovrebbero avere il diritto di scegliere, fra le destinazioni stabilite, il luogo nel quale desiderano essere rimpatriati.
 
-8. Il diritto di rimpatrio può estinguersi se i marittimi interessati non lo rivendicano entro un termine ragionevole che deve essere stabilito dalle leggi o dai regolamenti nazionali o dai contratti collettivi, tranne nei casi in cui sono tenuti prigionieri a bordo o all’esterno della nave a seguito di atti di pirateria o di rapine a mano armata contro navi. Le nozioni di *pirateria* e *rapina a mano armata contro navi* hanno lo stesso significato di cui alla norma A2.1 paragrafo 7.[^28]
+8. Il diritto di rimpatrio può estinguersi se i marittimi interessati non lo rivendicano entro un termine ragionevole che deve essere stabilito dalle leggi o dai regolamenti nazionali o dai contratti collettivi, tranne nei casi in cui sono tenuti prigionieri a bordo o all’esterno della nave a seguito di atti di pirateria o di rapine a mano armata contro navi. Le nozioni di *pirateria* e *rapina a mano armata contro navi* hanno lo stesso significato di cui alla norma A2.1 paragrafo 7.[^31]
 
 Linea guida B2.5.2 Esecuzione da parte degli Stati Membri
 
@@ -1000,7 +1002,7 @@ Linea guida B2.5.2 Esecuzione da parte degli Stati Membri
 
 3. Se, dopo che giovani marittimi al di sotto di 18 anni sono stati impiegati su una nave per almeno quattro mesi nel corso del loro primo viaggio di lungo corso, diventa evidente che essi sono inidonei alla vita in mare, ad essi dovrebbe essere data l’opportunità di essere rimpatriati, senza spese a loro carico, nel primo porto di scalo disponibile nel quale ci siano servizi consolari dello Stato di bandiera della nave, o dello Stato della nazionalità o di residenza del giovane marittimo. Comunicazione di siffatto rimpatrio, con i relativi motivi, dovrebbe essere data all’autorità che ha rilasciato le certificazioni che abilitano i giovani marittimi interessati ad assumere l’impiego sulla nave alturiera.
 
-Linea guida B2.5.3[^29] Garanzia finanziaria
+Linea guida B2.5.3[^32] Garanzia finanziaria
 
 1. In applicazione del paragrafo 8 della Norma A2.5.2, il tempo eventualmente necessario per controllare la validità di taluni aspetti della richiesta del marittimo o dal suo rappresentante designato non dovrebbe impedire al marittimo di ricevere immediatamente la parte di assistenza richiesta che è stata riconosciuta come giustificata.
 
@@ -1129,7 +1131,7 @@ Norma A3.1 Alloggi e strutture ricreative
   - i) è ragionevole,
   - ii) non risulta disagevole per i marittimi;
 - b) l’alloggio deve essere adeguatamente isolato;
-- c) nelle navi diverse da quelle passeggeri, così come stabilito nel Regolamento 2e) e f) della Convenzione Internazionale per la Salvaguardia della Vita in Mare[^30] del 1974, come emendata (Convenzione «SOLAS»), le cabine devono essere situate al di sopra della linea di carico, al centro della nave oppure a poppa, eccetto in casi eccezionali, quando la dimensione, il tipo della nave o il servizio cui è destinata rendano ogni altra collocazione irrealizzabile, le camere da letto possono essere situate nella parte anteriore della nave, tranne che nella parte prodiera della paratia di collisione;
+- c) nelle navi diverse da quelle passeggeri, così come stabilito nel Regolamento 2e) e f) della Convenzione Internazionale per la Salvaguardia della Vita in Mare[^33] del 1974, come emendata (Convenzione «SOLAS»), le cabine devono essere situate al di sopra della linea di carico, al centro della nave oppure a poppa, eccetto in casi eccezionali, quando la dimensione, il tipo della nave o il servizio cui è destinata rendano ogni altra collocazione irrealizzabile, le camere da letto possono essere situate nella parte anteriore della nave, tranne che nella parte prodiera della paratia di collisione;
 - d) sulle navi passeggeri e sulle navi speciali costruite in conformità con il Codice di Sicurezza per Navi con Fini Speciali dell’IMO del 1983, e delle sue successive modifiche (più avanti chiamate «navi speciali»), l’autorità competente può, a condizione che adeguate disposizioni siano stati prese per l’illuminazione e l’aerazione, permettere l’ubicazione delle cabine al di sotto la linea di carico, ma in nessun caso che esse siano ubicate immediatamente al di sotto degli stretti passaggi di servizio;
 - e) non deve avere nessuna apertura diretta che renda comunicanti le cabine con i luoghi di carico o dei macchinari, oppure con la cucina di bordo, con le dispense, con gli essiccatori o le installazioni sanitarie comuni; la parte della paratia che separa questi luoghi dalle camere da letto e dalle paratie esterne deve essere efficientemente costruita in acciaio o in altro materiale approvato ed essere a tenuta d’acqua e di gas;
 - f) i materiali usati per costruire paratie interne, i pannelli ed i rivestimenti, i pavimenti e le congiunzioni devono essere adeguati allo scopo e atti a garantire condizioni ambientali salubri;
@@ -1199,7 +1201,7 @@ Norma A3.1 Alloggi e strutture ricreative
 
 16. Le navi regolarmente impiegate in porti infestati da zanzare devono essere attrezzate con appropriati dispositivi, come disposto dall’autorità competente.
 
-17. A bordo delle navidevono essere previsti a beneficio di tutti i marittimi appropriate attrezzature, strutture e servizi ricreativi per i marittimi, adeguati alle particolari necessità dei marittimi che devono vivere e lavorare sulla nave, tenendo conto del Regolamento 4.3 e delle connesse disposizioni del Codice sulla tutela della salute e della sicurezza e prevenzione degli incidenti.
+17. A bordo delle navi devono essere previsti a beneficio di tutti i marittimi appropriate attrezzature, strutture e servizi ricreativi per i marittimi, ivi compresa la connettività sociale, adeguati alle particolari necessità dei marittimi che devono vivere e lavorare sulla nave, tenendo conto del regolamento 4.3 e delle connesse disposizioni del Codice sulla tutela della salute e della sicurezza e prevenzione degli incidenti.[^34]
 
 18. L’autorità competente deve esigere che si effettuino frequenti ispezioni a bordo delle navi, da parte o previa autorizzazione del capitano, in modo da garantire che l’alloggio del marittimo sia mantenuto in buono stato di pulizia ed in adeguate condizioni di abitabilità. I risultati di ogni siffatta ispezione devono essere annotati in un registro ed essere disponibili per la consultazione.
 
@@ -1374,13 +1376,15 @@ Linea guida B3.1.11 Impianti ricreativi, posta ed accordi per la visita a bordo 
 - g) mezzi per lavori manuali ricreativi;
 - h) impianti elettronici come radio, TV, videoregistratori, lettori DVD/CD, personal computer e software e lettore/registratore di cassette, e
 - i) eventualmente, bar per i marittimi, tranne che siano contrari ai costumi nazionali, religiosi e sociali; e
-- j) ragionevole accesso alle comunicazioni telefoniche nave-terra ed agli impianti di posta elettronica ed Internet, eventualmente, con costi di importo moderato.
+- j)[^35] accesso ragionevole alle comunicazioni telefoniche nave-terra, dove appropriato, eventualmente a tariffe moderate.
 
 5. Dovrebbe essere compiuto ogni sforzo per garantire che l’inoltro della posta dei marittimi sia il più sicuro e sollecito possibile. Ulteriori sforzi dovrebbero essere previsti per evitare che sia richiesto ai marittimi di pagare un sopratassa postale nel caso in cui la posta debba essere loro rispedita a causa di circostanze indipendenti alla loro volontà.
 
 6. Dovrebbero essere prese in considerazione misure volte a garantire, subordinatamente ad ogni legge o regolamento nazionale o internazionale applicabile, che, quando sia possibile e ragionevole, ai marittimi sia sollecitamente concessa l’autorizzazione di ricevere i loro partner, parenti ed amici come visitatori a bordo della nave quando si trovi in porto. Siffatte misure dovrebbero tenere conto delle autorizzazioni richieste ai fini della sicurezza.
 
 7. Dovrebbe essere valutata la possibilità di permettere ai marittimi di essere accompagnati dai loro partner di tanto in tanto in occasione di un viaggio, quando ciò è possibile e ragionevole. Tali partner dovrebbero avere un’adeguata copertura assicurativa contro i rischi di infortuni e malattie; gli armatori dovrebbero dare al marittimo ogni assistenza per sottoscrivere tale assicurazione.
+
+8. Gli Stati Membri dovrebbero, nella misura in cui sia ragionevole e possibile, fornire ai marittimi a bordo delle loro navi un accesso a Internet, eventualmente a tariffe moderate.[^36]
 
 Linea guida B3.1.12 Prevenzione del rumore e delle vibrazioni
 
@@ -1410,8 +1414,8 @@ Norma A3.2 Vitto e servizio di catering
 
 2. Ogni Stato Membro deve garantire che le navi battenti la sua bandiera osservino le seguenti norme minime:
 
-- a) una sufficiente scorta di alimenti e di acqua potabile, di valore nutritivo, qualità e varietà soddisfacenti, tenuto conto del numero dei marittimi a bordo, delle loro esigenze religiose e delle loro pratiche culturali in materia alimentare e della durata e natura del viaggio,;
-- b) la sistemazione e l’attrezzatura del servizio di cucina e di catering deve essere in grado di consentire la fornitura ai marittimi di pasti adeguati, variati e nutritivi, preparati e serviti in condizioni igieniche soddisfacenti; e
+- a)[^37] una sufficiente scorta di alimenti e di acqua potabile, di valore nutritivo, qualità e varietà soddisfacenti, tenuto conto del numero dei marittimi a bordo, delle loro esigenze religiose e delle loro pratiche culturali in materia alimentare e della durata e natura del viaggio, e fornita gratuitamente durante il periodo di arruolamento;
+- b)[^38] la sistemazione e l’attrezzatura del servizio di cucina e di catering deve essere in grado di consentire la fornitura ai marittimi di pasti adeguati, variati, equilibrati e nutritivi preparati e serviti in condizioni igieniche soddisfacenti;
 - c) il personale del servizio di cucina e di catering deve essere adeguatamente formato ed istruito per l’esercizio delle sue funzioni.
 
 3. Gli armatori devono assicurare che i marittimi ingaggiati come cuochi della nave siano addestrati, qualificati e provvisti della qualifica e della competenza per esercitare questa funzione conformemente alle disposizioni delle leggi e dei regolamenti dello Stato Membro interessato.
@@ -1424,7 +1428,7 @@ Norma A3.2 Vitto e servizio di catering
 
 7. In conformità con la vigente procedura prevista al Titolo 5, l’autorità competente deve esigere che ispezioni documentate frequenti siano compiute a bordo della nave, dal capitano o con la sua autorizzazione, in riferimento ai seguenti settori:
 
-- a) le scorte di prodotti alimentari ed acqua potabile;
+- a)[^39] le scorte di prodotti alimentari ed acqua potabile, in termini di quantità, valore nutrizionale, qualità e varietà;
 - b) ogni spazio ed impianto usato per l’immagazzinamento ed il trattamento dei prodotti alimentari e dell’acqua potabile;
 - c) la cucina di bordo ed ogni altro impianto utilizzato per la preparazione ed il servizio dei pasti.
 
@@ -1486,7 +1490,14 @@ Norma A4.1 Assistenza medica a bordo della nave e a terra
 - a) tutte le navi devono disporre di una farmacia di bordo, di attrezzatura medica ed di una guida medica, le cui specificazioni devono essere prescritte e soggette a regolare ispezione da parte dell’autorità competente; le prescrizioni nazionali devono tenere conto del tipo di nave, del numero delle persone a bordo e della natura, della destinazione e della durata dei viaggi come pure delle relative norme mediche raccomandate sul piano nazionale ed internazionale;
 - b) navi che trasportano 100 o più persone ed ordinariamente impiegate in viaggi internazionali che durino più di tre giorni devono disporre a bordo di un medico qualificato che sia responsabile della fornitura dell’assistenza medica; le leggi nazionali ed i regolamenti devono, altresì, specificare quali altre navi sono obbligate a disporre di un medico a bordo, tenendo conto, in particolare, di fattori come la durata, la natura e le condizioni del viaggio ed il numero di marittimi a bordo;
 - c) una nave che non abbia un medico a bordo deve essere obbligata ad avere come minimo un marittimo incaricato dell’assistenza medica e della amministrazione delle medicine nel quadro delle sue normali mansioni oppure almeno un marittimo a bordo competente a prestare il pronto soccorso. Le persone incaricate di garantire l’assistenza medica a bordo e che non siano medici devono aver completato soddisfacentemente la formazione professionale in merito all’assistenza medica che sia conforme alle prescrizioni della Convenzione Internazionale del 1978 sulle Norme di Formazione Professionale, Certificazione e Tenute della Guardia per i Marittimi del 1978, come emendata («STCW»); i marittimi incaricati di fornire il primo soccorso medico devono avere soddisfacentemente completato una formazione per il primo soccorso medico, che risponda alle disposizioni della STCW; le leggi ed i regolamenti nazionali devono precisare il livello della formazione richiesta tenendo conto, in particolare, di certi fattori, come la durata, la natura e le condizioni di viaggio come pure il numero di marittimi a bordo; e
-- d) l’autorità competente deve garantire, in virtù di un sistema predisposto, che a qualsiasi ora del giorno e della notte, per le navi in mare siano disponibili consulti medici, mediante radio o comunicazione satellitare, inclusi consulti di specialisti. Tali consulti medici, inclusa la trasmissione di messaggi medici a mezzo radio o per mezzo di comunicazione satellitare fra una nave e le persone a terra che emettono consigli, deve essere garantite gratuitamente a tutte le navi, indipendentemente dalla bandiera che battono.
+
+d) l’autorità competente deve garantire, in virtù di un sistema predisposto, che a qualsiasi ora del giorno e della notte, per le navi in mare siano disponibili consulti medici, mediante radio o comunicazione satellitare, inclusi consulti di specialisti. Tali consulti medici, inclusa la trasmissione di messaggi medici a mezzo radio o per mezzo di comunicazione satellitare fra una nave e le persone a terra che emettono consigli, deve essere garantite gratuitamente a tutte le navi, indipendentemente dalla bandiera che battono.
+
+5. Ogni Stato Membro deve garantire che i marittimi che necessitano di assistenza medica immediata siano prontamente sbarcati dalle navi sul suo territorio e abbiano accesso alle strutture mediche a terra per ricevere le cure appropriate.[^40]
+
+6. Se un marittimo muore durante il viaggio di una nave, lo Stato Membro nel cui territorio avviene il decesso o, se il decesso avviene in alto mare, nelle cui acque territoriali la nave entra successivamente, deve facilitare il rimpatrio del corpo o delle ceneri da parte dell’armatore conformemente ai desideri del marittimo o dei suoi parenti più stretti, a seconda dei casi.[^41]
+
+- [tab]
 
 Linea guida B4.1 Assistenza medica a bordo della nave e a terra
 
@@ -1523,6 +1534,18 @@ Linea guida B4.1.3 Cure mediche a terra
 
 3. Dovrebbero essere adottate misure adeguate per agevolare la cura dei marittimi che soffrano di una malattia. In particolare, i marittimi dovrebbero essere ammessi sollecitamente nelle cliniche e negli ospedali a terra, senza difficoltà e indipendentemente dalla nazionalità o dalla fede religiosa e, ove possibile, dovrebbero essere prese disposizioni per garantire, quando necessario, la continuazione della cura a integrazione delle servizi sanitari disponibili per loro.
 
+4. Ogni Stato Membro dovrebbe garantire che ai marittimi non sia impedito di sbarcare per motivi di salute pubblica e che possano rifornire le officine della nave e le sue riserve di carburante, acqua, alimenti e provviste.[^42]
+
+5. I marittimi dovrebbero essere considerati bisognosi di cure mediche immediate nei seguenti casi, tra gli altri:
+
+- a) infortunio o malattia grave;
+- b) infortunio o malattia che potrebbe causare un’invalidità temporanea o permanente;
+- c) una malattia trasmissibile che potrebbe diffondersi ad altri membri dell’equipaggio;
+- d) infortunio dovuto a una frattura, a una grave emorragia, a un dente rotto o a un’infiammazione dentale oppure a una grave ustione;
+- e) dolori intensi che non possono essere trattati a bordo della nave, tenendo conto della regolare attività della nave, della disponibilità di analgesici appropriati e degli effetti sulla salute dell’uso prolungato di tali analgesici;
+- f) rischio di suicidio;
+- g) trattamento a terra raccomandato da un servizio di consulenza di telemedicina.[^43]
+
 Linea guida B4.1.4 Assistenza medica alle altre navi e cooperazione internazionale
 
 1. Ogni Stato Membro dovrebbe prestare la dovuta attenzione alla sua partecipazione in attività di cooperazione internazionale in materia di assistenza, di programmi e di ricerca nei settori della tutela della salute e dell’assistenza medica. Siffatta cooperazione potrebbe mirare a:
@@ -1540,7 +1563,7 @@ Linea guida B4.1.4 Assistenza medica alle altre navi e cooperazione internaziona
 - h) raccogliere e valutare le statistiche concernenti gli infortuni sul lavoro, le malattie ed i decessi di origine professionale dei marittimi, integrarle ed armonizzarle nel sistema nazionale di statistiche sugli infortuni sul lavoro, sulle malattie e sulle morti di origine professionale che coprono altre categorie di lavoratori;
 - i) organizzare scambi internazionali di informazioni tecniche, di materiale di formazione professionale e di personale docente, come anche di corsi di formazione, seminari e gruppi di lavoro internazionali;
 - j) garantire a tutti i marittimi assistenza speciale, per la cura e la prevenzione, e servizi medici nei porti, o rendere loro disponibili servizi di assistenza medica generale, sanitari e riabilitativi; e
-- k) predisporre il rimpatrio dei corpi o delle ceneri dei marittimi deceduti, conformemente ai desideri dei parenti stretti, non appena possibile.
+- k)[^44] predisporre il rimpatrio, non appena possibile, del corpo o delle ceneri dei marittimi deceduti, conformemente ai desideri del marittimo o dei suoi parenti più stretti, a seconda dei casi.
 
 2. La cooperazione internazionale nel settore della tutela della salute e dell’assistenza medica dei marittimi dovrebbe basarsi su accordi bilaterali o multilaterali o consultazioni tra gli Stati Membri.
 
@@ -1556,7 +1579,7 @@ Scopo: Garantire che i marittimi siano protetti dalle conseguenze finanziarie do
 
 2. Il presente Regolamento non pregiudica ogni altra azione giudiziaria di cui un marittimo possa disporre.
 
-Norma A4.2.1[^31] Responsabilità degli armatori
+Norma A4.2.1[^45] Responsabilità degli armatori
 
 1. Ogni Stato Membro deve adottare leggi e regolamenti che dispongano che gli armatori delle navi battenti la sua bandiera siano responsabili della tutela della salute e dell’assistenza medica di tutti i marittimi che lavorano a bordo di queste navi, conformemente alle seguenti norme minime:
 
@@ -1590,21 +1613,21 @@ Norma A4.2.1[^31] Responsabilità degli armatori
 - b) non deve essere esercitata alcuna pressione ad accettare pagamenti per un importo inferiore a quello stabilito per contratto;
 - c) qualora la natura della disabilità a lungo termine di un marittimo rendesse difficile valutare l’indennizzo integrale eventualmente spettantegli, il marittimo deve ricevere uno o più pagamenti intermedi in modo da non subire indebite privazioni;
 - d) ai sensi del Regolamento 4.2 paragrafo 2 il marittimo riceve il pagamento fatti salvi gli altri diritti spettantigli a norma di legge; l’armatore può tuttavia dedurre tale pagamento dalle indennità derivanti da qualsiasi altra richiesta di indennizzo da parte del marittimo nei suoi confronti riferita allo stesso evento;
-- e) la richiesta di indennizzo contrattuale può essere presentata direttamente dal marittimo in questione da un suo parente prossimo o da un suo rappresentante o da un beneficiario designati.[^32]
+- e) la richiesta di indennizzo contrattuale può essere presentata direttamente dal marittimo in questione da un suo parente prossimo o da un suo rappresentante o da un beneficiario designati.[^46]
 
-9. La legislazione nazionale deve garantire che i marittimi siano informati preventivamente nel caso in cui la garanzia finanziaria dell’armatore debba essere annullata o rescissa.[^33]
+9. La legislazione nazionale deve garantire che i marittimi siano informati preventivamente nel caso in cui la garanzia finanziaria dell’armatore debba essere annullata o rescissa.[^47]
 
-10. La legislazione nazionale deve garantire che l’autorità competente dello Stato di bandiera sia informata dal fornitore della garanzia finanziaria qualora la garanzia finanziaria dell’armatore sia annullata o rescissa.[^34]
+10. La legislazione nazionale deve garantire che l’autorità competente dello Stato di bandiera sia informata dal fornitore della garanzia finanziaria qualora la garanzia finanziaria dell’armatore sia annullata o rescissa.[^48]
 
-11. Ogni Stato Membro deve disporre che a bordo delle navi che battono la sua bandiera sia conservato un certificato o altra prova documentale di garanzia finanziaria rilasciati dal fornitore della garanzia finanziaria. Una copia deve essere collocata a bordo, in un luogo ben visibile, a disposizione dei marittimi. Qualora la copertura sia fornita da più di un fornitore di garanzia finanziaria, deve essere conservato a bordo il documento fornito da ciascun fornitore.[^35]
+11. Ogni Stato Membro deve disporre che a bordo delle navi che battono la sua bandiera sia conservato un certificato o altra prova documentale di garanzia finanziaria rilasciati dal fornitore della garanzia finanziaria. Una copia deve essere collocata a bordo, in un luogo ben visibile, a disposizione dei marittimi. Qualora la copertura sia fornita da più di un fornitore di garanzia finanziaria, deve essere conservato a bordo il documento fornito da ciascun fornitore.[^49]
 
-12. La garanzia finanziaria non cessa prima del termine del periodo di validità della stessa a meno che il fornitore della garanzia finanziaria ne abbia dato notifica, con un preavviso di almeno 30 giorni, all’autorità competente dello Stato di bandiera.[^36]
+12. La garanzia finanziaria non cessa prima del termine del periodo di validità della stessa a meno che il fornitore della garanzia finanziaria ne abbia dato notifica, con un preavviso di almeno 30 giorni, all’autorità competente dello Stato di bandiera.[^50]
 
-13. La garanzia finanziaria deve prevedere il pagamento di tutte le rivendicazioni contrattuali da essa coperte che si presentino durante il periodo di validità del documento.[^37]
+13. La garanzia finanziaria deve prevedere il pagamento di tutte le rivendicazioni contrattuali da essa coperte che si presentino durante il periodo di validità del documento.[^51]
 
-14. Il certificato o altra prova documentale di garanzia finanziaria deve contenere le informazioni prescritte nell’Allegato A4-I. Il documento deve essere redatto in inglese o accompagnato da una traduzione in lingua inglese.[^38]
+14. Il certificato o altra prova documentale di garanzia finanziaria deve contenere le informazioni prescritte nell’Allegato A4-I. Il documento deve essere redatto in inglese o accompagnato da una traduzione in lingua inglese.[^52]
 
-Norma A4.2.2[^39] Trattamento delle rivendicazioni contrattuali
+Norma A4.2.2[^53] Trattamento delle rivendicazioni contrattuali
 
 1. Ai fini della Norma A4.2.1 paragrafo 8 e della presente norma, l’espressione «rivendicazione contrattuale» indica ogni rivendicazione connessa a decesso o disabilità a lungo termine di marittimi derivante da infortunio sul lavoro, malattia o rischio professionale conformemente alla legislazione nazionale, al contratto di arruolamento del marittimo o al contratto collettivo.
 
@@ -1612,15 +1635,15 @@ Norma A4.2.2[^39] Trattamento delle rivendicazioni contrattuali
 
 3. La legislazione nazionale deve garantire che siano in atto misure efficaci per ricevere, gestire e risolvere con imparzialità le richieste di indennizzo per rivendicazioni contrattuali di cui alla Norma A4.2.1 paragrafo 8 mediante procedure rapide ed eque.
 
-Linea guida B4.2.1[^40] Responsabilità degli armatori
+Linea guida B4.2.1[^54] Responsabilità degli armatori
 
-1. Il pagamento di tutto l’ammontare del salario previsto al paragrafo 3 a) della Norma A4.2.1[^41] può escludere le indennità.
+1. Il pagamento di tutto l’ammontare del salario previsto al paragrafo 3 a) della Norma A4.2.1[^55] può escludere le indennità.
 
 2. Le leggi o i regolamenti nazionali possono inoltre prevedere che un armatore cessi di essere tenuto a provvedere alle spese di un marittimo malato o infortunato dal momento in cui quest’ultimo possa avere diritto a indennità sanitarie in virtù di un regime di assicurazione obbligatoria sulla malattia, assicurazione obbligatoria sull’infortunio oppure ad indennità per gli infortuni sul lavoro.
 
 3. Le leggi o i regolamenti nazionali possono prevedere che le spese delle esequie pagate dall’armatore debbano essere rimborsate da un ente assicurativo, nei casi in cui la legislazione relativa all’assicurazione sociale o all’indennità dei lavoratori prevedano una prestazione per le spese delle esequie.
 
-Linea guida B4.2.2[^42] Trattamento delle rivendicazioni contrattuali
+Linea guida B4.2.2[^56] Trattamento delle rivendicazioni contrattuali
 
 1. La legislazione nazionale dovrebbe prevedere che le parti al pagamento di una rivendicazione contrattuale possano utilizzare i moduli di ricevuta e di liberatoria di cui all’Allegato B4-I.
 
@@ -1634,12 +1657,12 @@ Scopo: Garantire che l’ambiente di lavoro dei marittimi a bordo delle navi fav
 
 3. Ogni Stato Membro deve adottare leggi, regolamenti ed altri provvedimenti concernenti le questioni precisate nel Codice, tenendo conto dei relativi strumenti internazionali, e fissare norme relative alla tutela della sicurezza e della salute sul lavoro ed alla prevenzione degli incidenti sulle navi battenti la sua bandiera.
 
-Norma A 4.3 Protezione della salute e della sicurezza e prevenzione degli infortuni
+Norma A4.3 Tutela della salute e della sicurezza e prevenzione degli infortuni[^57]
 
 1. Le leggi, i regolamenti e gli altri provvedimenti da adottare conformemente al paragrafo 3 del Regolamento 4.3. devono includere quanto segue:
 
 - a) l’adozione e l’effettiva applicazione come pure la promozione di politiche e di programmi di sicurezza e di salute sul lavoro a bordo delle navi battenti la bandiera dello Stato Membro, compresa la valutazione dei rischi e la formazione e l’istruzione dei marittimi;
-- b) le precauzioni ragionevoli per prevenire incidenti, infortuni sul lavoro e le malattie professionali a bordo della nave, incluse le misure tendenti a ridurre ed a prevenire i rischi di esposizione a livelli nocivi di fattori ambientali e prodotti chimici, come pure i rischi di infortunio o di malattia che possano scaturire dall’uso dell’attrezzatura e dei macchinari a bordo delle navi;
+- b)[^58] le precauzioni ragionevoli per prevenire incidenti, infortuni sul lavoro e le malattie professionali a bordo della nave, incluse la fornitura dei necessari dispositivi per la tutela personale nelle taglie appropriate, e le misure tendenti a ridurre e a prevenire i rischi di esposizione a livelli nocivi di fattori ambientali e prodotti chimici, come pure i rischi di infortunio o di malattia che possano scaturire dall’uso dell’attrezzatura e dei macchinari a bordo delle navi;
 - c) programmi di bordo per la prevenzione degli incidenti sul lavoro e degli infortuni e delle malattie professionali, come pure un costante miglioramento della tutela della sicurezza e della salute sul lavoro, coinvolgendo nella loro attuazione i rappresentanti dei marittimi ed ogni altra persona interessata, tenendo conto delle misure preventive, inclusi il controllo del progetto e delle opere d’ingegneria, la sostituzione delle operazioni e delle procedure applicabili alla mansioni collettive ed individuali, ed uso dell’equipaggiamento protettivopersonale; e
 - d) le prescrizioni relative all’ispezione, alla notifica e alla correzione delle condizioni pericolose e all’indagine sugli infortuni sul lavoro verificatisi a bordo ed alla loro notifica.
 
@@ -1654,11 +1677,11 @@ Norma A 4.3 Protezione della salute e della sicurezza e prevenzione degli infort
 
 4. Il rispetto delle prescrizioni degli strumenti internazionali applicabili riguardanti i livelli accettabili di esposizione ai rischi professionali a bordo delle navi e sull’elaborazione e sull’applicazione delle politiche e dei programmi in materia di sicurezza e di salute sul lavoro a bordo delle navi deve essere considerata equivalente al rispetto delle prescrizioni della presente Convenzione.
 
-5. L’autorità competente deve garantire che:
+5. Ogni Stato Membro deve garantire che:[^59]
 
-- a) gli incidenti sul lavoro, gli infortuni e le malattie professionali siano debitamente dichiarati, tenendo conto degli orientamenti forniti dall’OIL con riguardo alla notifica e alla registrazione degli incidenti sul lavoro e delle malattie professionali;
-- b) statistiche esaurienti di siffatti incidenti e malattie siano tenute, analizzate e pubblicate e, se opportuno, seguite da indagini sulle tendenze generali e sui rischi identificati;
-- c) gli incidenti sui luoghi di lavoro siano oggetto di indagine.
+- a)[^60] tutti i decessi dei marittimi impiegati, arruolati o che lavorano a bordo di navi battenti la sua bandiera siano oggetto di un’indagine appropriata, siano debitamente registrati e siano dichiarati annualmente al Direttore Generale dell’Ufficio Internazionale del Lavoro per la loro pubblicazione in un registro globale;
+- b)[^61] statistiche esaurienti di siffatti incidenti e malattie siano tenute, analizzate e pubblicate e, se opportuno, seguite da indagini sulle tendenze generali e sui rischi identificati;
+- c)[^62] gli incidenti sui luoghi di lavoro siano oggetto di indagine.
 
 6. Le relazioni e le indagini relative alle questioni di sicurezza e di salute nel luogo di lavoro devono essere predisposte per garantire la tutela dei dati personali dei marittimi, e devono tener conto degli orientamenti forniti dall’OIL su questa materia.
 
@@ -1672,7 +1695,7 @@ Linea guida B4.3.1 Disposizioni riguardanti gli incidenti sul lavoro, gli infort
 
 1. Le disposizioni considerate alla Norma A4.3 dovrebbero tener conto della raccolta di direttive pratiche dell’OIL intitolato *Prevenzione degli Incidenti a bordo delle navi in mare e nei porti* del 1996, e di successive versioni, come pure di altre norme di direttive collegate dell’OIL e di altre norme, linee guida e raccolte delle pratiche internazionali relative alla protezione della sicurezza e della salute sul lavoro, inclusi i livelli di esposizione che essi possano identificare.
 
-Dovrebbero inoltre tenere conto della versione più recente del documento *Guidance on eliminating shipboard harassment and bullying* (direttive per l’eliminazione di molestie e maltrattamenti a bordo delle navi) pubblicato congiuntamente dall’International Chamber of Shipping e dalla Federazione internazionale dei lavoratori dei trasporti.[^43]
+Dovrebbero inoltre tenere conto della versione più recente del documento *Guidance on eliminating shipboard harassment and bullying* (direttive per l’eliminazione di molestie e maltrattamenti a bordo delle navi) pubblicato congiuntamente dall’International Chamber of Shipping e dalla Federazione internazionale dei lavoratori dei trasporti.[^63]
 
 2. L’autorità competente dovrebbe garantire che le linee guida nazionali relative alla gestione della sicurezza e della salute sul lavoro trattino in particolare i seguenti punti:
 
@@ -1702,7 +1725,7 @@ Dovrebbero inoltre tenere conto della versione più recente del documento *Guida
 - a) risposta alle emergenze ed agli incidenti;
 - b) effetti della dipendenza dalla droga e dall’alcool;
 - c) protezione e prevenzione dall’HIV/AIDS; e
-- d)[^44] molestie e maltrattamenti.
+- d)[^64] molestie e maltrattamenti.
 
 Linea guida B4.3.2 Esposizione al rumore
 
@@ -1728,7 +1751,7 @@ Linea guida B4.3.4 Obblighi degli armatori
 
 1. Qualsiasi obbligo dell’armatore di fornire equipaggiamento protettivo o altri dispositivi per prevenire gli infortuni dovrebbe, in generale, essere accompagnato da norme concernenti l’obbligo per i marittimi di usare tali dispositivi e di osservare le misure previste per la prevenzione degli incidenti e la tutela della salute che li riguardano.
 
-2. Si dovrebbe, altresì, tenere conto degli articoli 7 e 11 della Convenzione sulla Guardia delle Macchine[^45] del 1963 (n. 119), e delle corrispondenti norme della Raccomandazione sulla Guardia alle Macchine del 1963 (n. 118) che dispongono l’obbligo per il datore di lavoro di garantire che il macchinario in funzione sia fornito di dispositivi di protezione e che sia proibito il suo uso senza tali adeguati dispositivi, mentre sussiste un obbligo del lavoratore di non utilizzare il macchinario se i dispositivi di protezione previsti di cui è fornito non sono collocati nel posto giusto, e di non rendere inefficaci tali dispositivi.
+2. Si dovrebbe, altresì, tenere conto degli articoli 7 e 11 della Convenzione sulla Guardia delle Macchine[^65] del 1963 (n. 119), e delle corrispondenti norme della Raccomandazione sulla Guardia alle Macchine del 1963 (n. 118) che dispongono l’obbligo per il datore di lavoro di garantire che il macchinario in funzione sia fornito di dispositivi di protezione e che sia proibito il suo uso senza tali adeguati dispositivi, mentre sussiste un obbligo del lavoratore di non utilizzare il macchinario se i dispositivi di protezione previsti di cui è fornito non sono collocati nel posto giusto, e di non rendere inefficaci tali dispositivi.
 
 Linea guida B4.3.5 Relazione e raccolta di statistiche
 
@@ -1737,6 +1760,10 @@ Linea guida B4.3.5 Relazione e raccolta di statistiche
 2. Le statistiche di cui al paragrafo 1 della presente Linea guida dovrebbero documentare i numeri, la natura, le cause e le conseguenze degli incidenti, degli infortuni e delle malattie professionali, con una indicazione chiara, se possibile, del reparto a bordo della nave, del tipo di incidente e se si sia verificato in mare oppure in porto.
 
 3. Ogni Stato Membro dovrebbe avere il dovuto riguardo per ogni sistema o modello internazionale di documentazione degli incidenti dei marittimi eventualmente stabilito dall’OIL.
+
+4. I dati sui decessi da dichiarare in conformità alla lettera a) del paragrafo 5 della Norma A4.3 devono essere presentati nella modalità e nella classificazione stabilite dall’Ufficio Internazionale del Lavoro.[^66]
+
+5. I dati sui decessi dovrebbero includere, tra l’altro, informazioni sul tipo (classificazione) del decesso, sul tipo e sulla stazza lorda della nave, sul luogo del decesso (in mare, in porto, in posto di ormeggio) e sul sesso, sull’età, sulla funzione e sul servizio del marittimo.[^67]
 
 Linea guida B4.3.6 Indagini
 
@@ -1750,7 +1777,7 @@ Linea guida B4.3.6 Indagini
 - d) i problemi derivanti dallo stress fisico a bordo delle navi, in particolare come conseguenza dell’incremento del carico di lavoro;
 - e) i problemi e le conseguenze derivanti dagli effetti dei progressi tecnici, come pure della loro influenza sulla composizione degli equipaggi;
 - f) i problemi derivanti da ogni incapacità umana; e
-- g)[^46] i problemi derivanti da molestie e maltrattamenti.
+- g)[^68] i problemi derivanti da molestie e maltrattamenti.
 
 Linea guida B4.3.7 Programmi nazionali di tutela e prevenzione
 
@@ -1879,13 +1906,15 @@ Linea guida B4.4.2 Servizi di assistenza sociale nei porti
 
 4. Tali strutture possono essere fornite mettendo a disposizione dei marittimi, secondo le loro necessità, strutture progettate per un uso più generale.
 
-5. Nel caso in cui gran numero di marittimi di differenti nazionalità richiedano alcune strutture come alberghi, club e impianti sportivi in un determinato porto, le autorità o gli enti competenti dei loro Paesi di origine e degli Stati di bandiera, come pure le associazioni internazionali interessate, dovrebbero procedere a consultazioni e cooperare tra di loro, con le autorità e con gli enti competenti del Paese nel quale il porto è situato, con lo scopo di raggruppare le loro risorse ed evitare superflui doppioni.
+5. Gli Stati Membri dovrebbero, nella misura in cui sia ragionevole e possibile, fornire ai marittimi a bordo delle navi che si trovano nei loro porti e ai loro posti di ormeggio associati, un accesso a Internet, eventualmente a tariffe moderate.[^69]
 
-6. Dovrebbero essere accessibili ai marittimi alberghi oppure ostelli adeguati alle loro esigenze, là dove ciò sia necessario. Essi dovrebbero fornire servizi equivalenti a quelli degli alberghi di buona categoria, e dovrebbero essere, per quanto possibile, ben situati lontano dalle immediate vicinanze delle zone portuali. Siffatti alberghi o ostelli dovrebbero essere sottoposti ad un controllo adeguato, e i prezzi richiesti dovrebbero essere di importo ragionevole e, quando necessario e possibile, dovrebbero essere adottate disposizioni per ospitare i familiari dei marittimi.
+6. Nel caso in cui gran numero di marittimi di differenti nazionalità richiedano alcune strutture come alberghi, club e impianti sportivi in un determinato porto, le autorità o gli enti competenti dei loro Paesi di origine e degli Stati di bandiera, come pure le associazioni internazionali interessate, dovrebbero procedere a consultazioni e cooperare tra di loro, con le autorità e con gli enti competenti del Paese nel quale il porto è situato, con lo scopo di raggruppare le loro risorse ed evitare superflui doppioni. [^70]
 
-7. Tali strutture dovrebbe essere aperte a tutti i marittimi, indipendentemente da nazionalità, razza, colore, sesso, religione, opinione politica o origine sociale ed indipendentemente dallo Stato di bandiera della nave a bordo della quale sono arruolati o ingaggiati o lavorano. Senza che sia in qualsiasi modo violato questo principio, può essere necessario, in alcuni porti, fornire diversi tipi di strutture di livelli comparabili ma adattati ai costumi ed alle necessità di differenti gruppi di marittimi.
+7. Dovrebbero essere accessibili ai marittimi alberghi oppure ostelli adeguati alle loro esigenze, là dove ciò sia necessario. Essi dovrebbero fornire servizi equivalenti a quelli degli alberghi di buona categoria, e dovrebbero essere, per quanto possibile, ben situati lontano dalle immediate vicinanze delle zone portuali. Siffatti alberghi o ostelli dovrebbero essere sottoposti ad un controllo adeguato, e i prezzi richiesti dovrebbero essere di importo ragionevole e, quando necessario e possibile, dovrebbero essere adottate disposizioni per ospitare i familiari dei marittimi. [^71]
 
-8. Dovrebbero essere adottate disposizioni per garantire, nella misura in cui ciò sia necessario, che persone tecnicamente competenti siano impiegate, in aggiunta a eventuali lavoratori volontari, a tempo pieno nella gestione delle strutture e dei servizi di assistenza sociale dei marittimi.
+8. Tali strutture dovrebbe essere aperte a tutti i marittimi, indipendentemente da nazionalità, razza, colore, sesso, religione, opinione politica o origine sociale ed indipendentemente dallo Stato di bandiera della nave a bordo della quale sono arruolati o ingaggiati o lavorano. Senza che sia in qualsiasi modo violato questo principio, può essere necessario, in alcuni porti, fornire diversi tipi di strutture di livelli comparabili ma adattati ai costumi ed alle necessità di differenti gruppi di marittimi. [^72]
+
+9. Dovrebbero essere adottate disposizioni per garantire, nella misura in cui ciò sia necessario, che persone tecnicamente competenti siano impiegate, in aggiunta a eventuali lavoratori volontari, a tempo pieno nella gestione delle strutture e dei servizi di assistenza sociale dei marittimi. [^73]
 
 Linea guida B4.4.3 Comitati di assistenza sociale
 
@@ -2103,9 +2132,9 @@ Norma A5.1.3 Certificato di lavoro marittimo e dichiarazione di conformità del 
 
 3. Nonostante il paragrafo 1 della presente Norma, quando l’ispettorato effettuato ai fini di un rinnovo ha avuto luogo nei tre mesi che precedono la scadenza del certificato in corso, il nuovo certificato di lavoro marittimo deve essere valido a partire dalla data in cui l’ispettorato in questione è stato effettuato, per un periodo non eccedente cinque anni dalla data di scadenza dell’attuale certificato di lavoro marittimo.
 
-Quando l’ispettorato effettuato ai fini di un rinnovo è completato più di tre mesi prima della data di scadenza del certificato in corso, il nuovo certificato di lavoro marittimo deve essere valido per un periodo non eccedente cinque anni dalla data in cui l’ispettorato in questione ha avuto luogo.[^47]
+Quando l’ispettorato effettuato ai fini di un rinnovo è completato più di tre mesi prima della data di scadenza del certificato in corso, il nuovo certificato di lavoro marittimo deve essere valido per un periodo non eccedente cinque anni dalla data in cui l’ispettorato in questione ha avuto luogo.[^74]
 
-4. Nonostante il paragrafo 1 della presente Norma, quando da un’ispezione effettuata ai fini del rinnovo di un certificato di lavoro marittimo prima della sua scadenza emerge che la nave continua a essere conforme alla legislazione nazionale o alle altre misure che attuano le prescrizioni della presente Convenzione, ma un nuovo certificato non può essere consegnato e messo a disposizione a bordo immediatamente, l’autorità competente o l’organismo riconosciuto debitamente abilitato a tale scopo può prorogare e vistare il certificato per una durata che non superi i cinque mesi dalla data di scadenza del certificato in corso. Il nuovo certificato è valido per un periodo non eccedente i cinque anni a partire dalla data di cui al paragrafo 3 della presente Norma.[^48]
+4. Nonostante il paragrafo 1 della presente Norma, quando da un’ispezione effettuata ai fini del rinnovo di un certificato di lavoro marittimo prima della sua scadenza emerge che la nave continua a essere conforme alla legislazione nazionale o alle altre misure che attuano le prescrizioni della presente Convenzione, ma un nuovo certificato non può essere consegnato e messo a disposizione a bordo immediatamente, l’autorità competente o l’organismo riconosciuto debitamente abilitato a tale scopo può prorogare e vistare il certificato per una durata che non superi i cinque mesi dalla data di scadenza del certificato in corso. Il nuovo certificato è valido per un periodo non eccedente i cinque anni a partire dalla data di cui al paragrafo 3 della presente Norma.[^75]
 
 5. Un certificato di lavoro marittimo può essere rilasciato provvisoriamente:
 
@@ -2434,7 +2463,7 @@ Il certificato o altra prova documentale di cui alla Norma A2.5.2 paragrafo 7 de
 - d) numero OMI della nave;
 - e) nome e indirizzo del fornitore o dei fornitori della garanzia finanziaria;
 - f) recapiti delle persone o dell’ente responsabili del trattamento delle richieste di assistenza dei marittimi;
-- g) nome dell’armatore;
+- g) nome dell’armatore o del proprietario registrato, se diverso dall’armatore;
 - h) periodo di validità della garanzia finanziaria;
 - i) un attestato del fornitore della garanzia finanziaria che certifichi che la garanzia finanziaria è conforme alle prescrizioni della Norma A2.5.2.
 
@@ -2450,7 +2479,7 @@ Il certificato o altra prova documentale di garanzia finanziaria prescritti dall
 - d) numero OMI della nave;
 - e) nome e indirizzo del fornitore o dei fornitori della garanzia finanziaria;
 - f) recapiti delle persone o dell’ente responsabili del trattamento delle richieste di assistenza dei marittimi;
-- g) nome dell’armatore;
+- g) nome dell’armatore o del proprietario registrato, se diverso dall’armatore;
 - h) periodo di validità della garanzia finanziaria;
 - i) un attestato del fornitore della garanzia finanziaria che certifichi che la garanzia finanziaria è conforme alle prescrizioni della Norma A4.2.1.
 
@@ -2546,13 +2575,13 @@ Porto di iscrizione
 
 Data di iscrizione
 
-Totale lordo del tonnellaggio[^49]
+Totale lordo del tonnellaggio[^76]
 
 Numero IMO
 
 Tipo di nave
 
-Nome e indirizzo dell’armatore[^50]
+Nome e indirizzo dell’armatore[^77]
 
 Quanto specificato vuole attestare:
 
@@ -2758,7 +2787,7 @@ Con la presente certifico che le misure di cui sopra sono state redatte al fine 
 |  | Titolo: |
 |  | Firma del firmatario autorizzato: |
 |  | Data: |
-|  | (Sigillo o timbro dell’armatore[^51]) |
+|  | (Sigillo o timbro dell’armatore[^78]) |
 
 La misure di cui sopra sono state riesaminate da (*inserire il nome dell’autorità competente o dell’organismo debitamente riconosciuto)*e, a seguito dell’ispezione della nave, sono state giudicate rispondenti alle prescrizioni disposte nel paragrafo 10 b) della Norma A5.1.3, riguardante le misure volte ad assicurare la conformità iniziale e continua alle prescrizioni disposte nella Parte I della presente Dichiarazione.
 
@@ -2791,13 +2820,13 @@ Porto di registrazione:
 
 Data di registrazione:
 
-Tonnellaggio lordo[^52]:
+Tonnellaggio lordo[^79]:
 
 Numero/Codice IMO:
 
 Tipo di nave:
 
-Nome e recapito dell’armatore[^53]
+Nome e recapito dell’armatore[^80]
 
 La presente sta a certificare, ai fini del paragrafo 7 della Norma A5.1.3 della Convenzione, che:
 
@@ -3060,35 +3089,62 @@ Campo d’applicazione il 29 agosto 2023
 [^19]: [RU 1990 1572]
 [^20]: RS 0.120
 [^21]: RS 0.747.341.2
-[^22]: Introdotto dalla cifra I dagli emendamenti adottati dalla Commissione speciale tripartita il 27 apr. 2018, in vigore dal 26 dic. 2020 (RU 2025 116).
-[^23]: Introdotto dalla cifra II dagli emendamenti adottati dalla Commissione speciale tripartita il 27 apr. 2018, in vigore dal 26 dic. 2020 (RU 2025 116).
-[^24]: RS 0.822.727.3
-[^25]: Originaria: Norma A2.5.
-[^26]: RS 0.747.323.1
-[^27]: Introdotta dalla cifra I A dagli emendamenti adottati dalla Commissione speciale tripartita l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
-[^28]: Nuovo testo giusta la cifra III dagli emendamenti adottati dalla Commissione speciale tripartita il 27 apr. 2018, in vigore dal 26 dic. 2020 (RU 2025 116).
-[^29]: Introdotta dalla cifra I B dagli emendamenti adottati dalla Commissione speciale tripartita l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
-[^30]: RS 0.747.363.33
-[^31]: Originaria: Norma A4.2.
-[^32]: Introdotto dalla cifra II A dagli emendamenti adottati dalla Commissione speciale tripartita l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
-[^33]: Introdotto dalla cifra II A dagli emendamenti adottati dalla Commissione speciale tripartita l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
-[^34]: Introdotto dalla cifra II A dagli emendamenti adottati dalla Commissione speciale tripartita l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
-[^35]: Introdotto dalla cifra II A dagli emendamenti adottati dalla Commissione speciale tripartita l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
-[^36]: Introdotto dalla cifra II A dagli emendamenti adottati dalla Commissione speciale tripartita l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
-[^37]: Introdotto dalla cifra II A dagli emendamenti adottati dalla Commissione speciale tripartita l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
-[^38]: Introdotto dalla cifra II A dagli emendamenti adottati dalla Commissione speciale tripartita l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
-[^39]: Introdotto dalla cifra II A dagli emendamenti adottati dalla Commissione speciale tripartita l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
-[^40]: Originaria: Linea guida B4.2.
-[^41]: Originaria: Norma A4.2.
-[^42]: Introdotta dalla cifra II B dagli emendamenti adottati dalla Commissione speciale tripartita l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
-[^43]: Paragrafo introdotto dalla cifra I degli emendamenti adottati dalla Commissione speciale tripartita il 10 feb. 2016, in vigore dall’8 gen. 2019 (RU 2018 5435).
-[^44]: Introdotta dalla cifra I degli emendamenti adottati dalla Commissione speciale tripartita il 10 feb. 2016, in vigore dall’8 gen. 2019 (RU 2018 5435).
-[^45]: RS 0.822.721.9
-[^46]: Introdotta dalla cifra I degli emendamenti adottati dalla Commissione speciale tripartita il 10 feb. 2016, in vigore dall’8 gen. 2019 (RU 2018 5435).
-[^47]: Originario paragrafo 4.
-[^48]: Nuovo testo giusta il n. II degli emendamenti adottati dalla Commissione speciale tripartita il 10 feb. 2016, in vigore dall’8 gen. 2019 (RU 2018 5435).
-[^49]: Per le navi coperte dallo schema provvisorio di misurazione di tonnellaggio adottato dall’IMO, il totale lordo del tonnellaggio è quello che viene incluso nella rubrica OSSERVAZIONI del Certificato Internazionale di Tonnellaggio (1969). V. art. II (1) c) della Conv.
-[^50]: Per «armatore» si intende il proprietario della nave, o un’organizzazione o una persona fisica, quale un amministratore, un noleggiatore di barca, che abbia assunto la responsabilità dell’operazione della nave dal proprietario e che, nell’assumersi tale responsabilità, abbia acconsentito a farsi carico dei doveri e delle responsabilità imposte agli armatori in conformità della Conv., noncurante dell’ipotesi che qualunque altra organizzazione o persona fisica compia alcuni dei doveri o delle responsabilità per conto dell’armatore. V. art. II (1) j) della Conv.
-[^51]: Armatore sta ad indicare il proprietario della nave o diversa organizzazione o persona, quale un amministratore, un agente o un noleggiatore a scafo nudo, che si sia assunto la responsabilità della gestione della nave del proprietario e che, nell’assumersi tale responsabilità, abbia accettato di farsi carico dei doveri e delle responsabilità imposte agli armatori conformemente a questa Conv., senza riguardo a che altre organizzazioni o persone adempiano ad alcuni dei doveri o responsabilità a carico dell’amatore. Si veda l’art. II(1) j) di questa Conv.
-[^52]: Per le navi coperte da uno schema temporaneo di misurazione del tonnellaggio adottato dall’IMO, il tonnellaggio lordo è quello che è incluso nella colonna delle OSSERVAZIONI del Certificato Internazionale di Tonnellaggio del 1969. Si veda l’art. II(1) c) della Conv.
-[^53]: Armatore sta ad indicare il proprietario della nave o diversa organizzazione o persona, quale un amministratore, un agente o un noleggiatore a scafo nudo, che si sia assunto la responsabilità della gestione della nave del proprietario e che, nell’assumersi tale responsabilità, abbia accettato di farsi carico dei doveri e delle responsabilità imposte agli armatori in conformità con la presente Conv., senza riguardo a che altre organizzazioni o persone adempiano ad alcuni dei doveri o responsabilità a carico dell’armatore. Si veda l’art. II (1) j) della presente Conv.
+[^22]: Nuovo testo giusta la cifra I degli emendamenti adottati dalla Commissione tripartita speciale il 13 mag. 2022, in vigore dal 23 dic. 2024 (RU 2025 117).
+[^23]: Introdotto dalla cifra I dagli emendamenti adottati dalla Commissione speciale tripartita il 27 apr. 2018, in vigore dal 26 dic. 2020 (RU 2025 116).
+[^24]: Introdotto dalla cifra II dagli emendamenti adottati dalla Commissione speciale tripartita il 27 apr. 2018, in vigore dal 26 dic. 2020 (RU 2025 116).
+[^25]: RS 0.822.727.3
+[^26]: Originaria: Norma A2.5.
+[^27]: RS 0.747.323.1
+[^28]: Introdotto dalla cifra II degli emendamenti adottati dalla Commissione tripartita speciale il 13 mag. 2022, in vigore dal 23 dic. 2024 (RU 2025 117).
+[^29]: Originario para. 9.
+[^30]: Introdotta dalla cifra I A dagli emendamenti adottati dalla Commissione speciale tripartita l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
+[^31]: Nuovo testo giusta la cifra III dagli emendamenti adottati dalla Commissione speciale tripartita il 27 apr. 2018, in vigore dal 26 dic. 2020 (RU 2025 116).
+[^32]: Introdotta dalla cifra I B dagli emendamenti adottati dalla Commissione speciale tripartita l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
+[^33]: RS 0.747.363.33
+[^34]: Nuovo testo giusta la cifra III degli emendamenti adottati dalla Commissione tripartita speciale il 13 mag. 2022, in vigore dal 23 dic. 2024 (RU 2025 117).
+[^35]: Nuovo testo giusta la cifra III degli emendamenti adottati dalla Commissione tripartita speciale il 13 mag. 2022, in vigore dal 23 dic. 2024 (RU 2025 117).
+[^36]: Introdotto dalla cifra III degli emendamenti adottati dalla Commissione tripartita speciale il 13 mag. 2022, in vigore dal 23 dic. 2024 (RU 2025 117).
+[^37]: Nuovo testo giusta la cifra IV degli emendamenti adottati dalla Commissione tripartita speciale il 13 mag. 2022, in vigore dal 23 dic. 2024 (RU 2025 117).
+[^38]: Nuovo testo giusta la cifra IV degli emendamenti adottati dalla Commissione tripartita speciale il 13 mag. 2022, in vigore dal 23 dic. 2024 (RU 2025 117).
+[^39]: Nuovo testo giusta la cifra IV degli emendamenti adottati dalla Commissione tripartita speciale il 13 mag. 2022, in vigore dal 23 dic. 2024 (RU 2025 117).
+[^40]: Introdotto dalla cifra V degli emendamenti adottati dalla Commissione tripartita speciale il 13 mag. 2022, in vigore dal 23 dic. 2024 (RU 2025 117).
+[^41]: Introdotto dalla cifra V degli emendamenti adottati dalla Commissione tripartita speciale il 13 mag. 2022, in vigore dal 23 dic. 2024 (RU 2025 117).
+[^42]: Introdotto dalla cifra V degli emendamenti adottati dalla Commissione tripartita speciale il 13 mag. 2022, in vigore dal 23 dic. 2024 (RU 2025 117).
+[^43]: Introdotto dalla cifra V degli emendamenti adottati dalla Commissione tripartita speciale il 13 mag. 2022, in vigore dal 23 dic. 2024 (RU 2025 117).
+[^44]: Nuovo testo giusta la cifra V degli emendamenti adottati dalla Commissione tripartita speciale il 13 mag. 2022, in vigore dal 23 dic. 2024 (RU 2025 117).
+[^45]: Originaria: Norma A4.2.
+[^46]: Introdotto dalla cifra II A dagli emendamenti adottati dalla Commissione speciale tripartita l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
+[^47]: Introdotto dalla cifra II A dagli emendamenti adottati dalla Commissione speciale tripartita l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
+[^48]: Introdotto dalla cifra II A dagli emendamenti adottati dalla Commissione speciale tripartita l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
+[^49]: Introdotto dalla cifra II A dagli emendamenti adottati dalla Commissione speciale tripartita l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
+[^50]: Introdotto dalla cifra II A dagli emendamenti adottati dalla Commissione speciale tripartita l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
+[^51]: Introdotto dalla cifra II A dagli emendamenti adottati dalla Commissione speciale tripartita l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
+[^52]: Introdotto dalla cifra II A dagli emendamenti adottati dalla Commissione speciale tripartita l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
+[^53]: Introdotto dalla cifra II A dagli emendamenti adottati dalla Commissione speciale tripartita l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
+[^54]: Originaria: Linea guida B4.2.
+[^55]: Originaria: Norma A4.2.
+[^56]: Introdotta dalla cifra II B dagli emendamenti adottati dalla Commissione speciale tripartita l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
+[^57]: Nuovo testo gusta la cifra VI degli emendamenti adottati dalla Commissione tripartita speciale il 13 mag. 2022, in vigore dal 23 dic. 2024 (RU 2025 117).
+[^58]: Nuovo testo gusta la cifra VI degli emendamenti adottati dalla Commissione tripartita speciale il 13 mag. 2022, in vigore dal 23 dic. 2024 (RU 2025 117).
+[^59]: Nuovo testo gusta la cifra VI degli emendamenti adottati dalla Commissione tripartita speciale il 13 mag. 2022, in vigore dal 23 dic. 2024 (RU 2025 117).
+[^60]: Introdotta dalla cifra VI degli emendamenti adottati dalla Commissione tripartita speciale il 13 mag. 2022, in vigore dal 23 dic. 2024 (RU 2025 117).
+[^61]: Originaria lett. a
+[^62]: Originaria lett. b
+[^63]: Para. introdotto dalla cifra I degli emendamenti adottati dalla Commissione speciale tripartita il 10 feb. 2016, in vigore dall’8 gen. 2019 (RU 2018 5435).
+[^64]: Introdotta dalla cifra I degli emendamenti adottati dalla Commissione speciale tripartita il 10 feb. 2016, in vigore dall’8 gen. 2019 (RU 2018 5435).
+[^65]: RS 0.822.721.9
+[^66]: Introdotto dalla cifra VI degli emendamenti adottati dalla Commissione tripartita speciale il 13 mag. 2022, in vigore dal 23 dic. 2024 (RU 2025 117).
+[^67]: Introdotto dalla cifra VI degli emendamenti adottati dalla Commissione tripartita speciale il 13 mag. 2022, in vigore dal 23 dic. 2024 (RU 2025 117).
+[^68]: Introdotta dalla cifra I degli emendamenti adottati dalla Commissione speciale tripartita il 10 feb. 2016, in vigore dall’8 gen. 2019 (RU 2018 5435).
+[^69]: Introdotto dalla cifra III degli emendamenti adottati dalla Commissione tripartita speciale il 13 mag. 2022, in vigore dal 23 dic. 2024 (RU 2025 117).
+[^70]: Originario para. 5.
+[^71]: Originario para. 6.
+[^72]: Originario para. 7.
+[^73]: Originario para. 8.
+[^74]: Originario para. 4.
+[^75]: Nuovo testo giusta la cifra II degli emendamenti adottati dalla Commissione speciale tripartita il 10 feb. 2016, in vigore dall’8 gen. 2019 (RU 2018 5435).
+[^76]: Per le navi coperte dallo schema provvisorio di misurazione di tonnellaggio adottato dall’IMO, il totale lordo del tonnellaggio è quello che viene incluso nella rubrica OSSERVAZIONI del Certificato Internazionale di Tonnellaggio (1969). V. art. II (1) c) della Conv.
+[^77]: Per «armatore» si intende il proprietario della nave, o un’organizzazione o una persona fisica, quale un amministratore, un noleggiatore di barca, che abbia assunto la responsabilità dell’operazione della nave dal proprietario e che, nell’assumersi tale responsabilità, abbia acconsentito a farsi carico dei doveri e delle responsabilità imposte agli armatori in conformità della Conv., noncurante dell’ipotesi che qualunque altra organizzazione o persona fisica compia alcuni dei doveri o delle responsabilità per conto dell’armatore. V. art. II (1) j) della Conv.
+[^78]: Armatore sta ad indicare il proprietario della nave o diversa organizzazione o persona, quale un amministratore, un agente o un noleggiatore a scafo nudo, che si sia assunto la responsabilità della gestione della nave del proprietario e che, nell’assumersi tale responsabilità, abbia accettato di farsi carico dei doveri e delle responsabilità imposte agli armatori conformemente a questa Conv., senza riguardo a che altre organizzazioni o persone adempiano ad alcuni dei doveri o responsabilità a carico dell’amatore. Si veda l’art. II(1) j) di questa Conv.
+[^79]: Per le navi coperte da uno schema temporaneo di misurazione del tonnellaggio adottato dall’IMO, il tonnellaggio lordo è quello che è incluso nella colonna delle OSSERVAZIONI del Certificato Internazionale di Tonnellaggio del 1969. Si veda l’art. II(1) c) della Conv.
+[^80]: Armatore sta ad indicare il proprietario della nave o diversa organizzazione o persona, quale un amministratore, un agente o un noleggiatore a scafo nudo, che si sia assunto la responsabilità della gestione della nave del proprietario e che, nell’assumersi tale responsabilità, abbia accettato di farsi carico dei doveri e delle responsabilità imposte agli armatori in conformità con la presente Conv., senza riguardo a che altre organizzazioni o persone adempiano ad alcuni dei doveri o responsabilità a carico dell’armatore. Si veda l’art. II (1) j) della presente Conv.
