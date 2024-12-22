@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Convention du travail maritime, 2006 du 23 février 2006 (avec règles, code et annexes)"
 lang: "fr"
-version: "2023-08-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20230829/fr/xml/fedlex-data-admin-ch-eli-cc-2013-530-20230829-fr-xml-3.xml"
+version: "2024-12-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20241223/fr/xml/fedlex-data-admin-ch-eli-cc-2013-530-20241223-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 21 février 2011
 
 Entrée en vigueur pour la Suisse le 20 août 2013
 
-(État le 29 août 2023)
+(État le 23 décembre 2024)
 
 La Conférence générale de l’Organisation internationale du Travail (OIT),
 
@@ -548,7 +548,7 @@ Tout Membre adoptant le système mentionné au par. 2 de la présente norme doit
   - iii) vérifient que les gens de mer recrutés ou placés par leur intermédiaire possèdent les qualifications requises et détiennent les documents nécessaires pour l’emploi considéré, et que les contrats d’engagement maritime sont conformes à la législation et à toute convention collective incluse dans le contrat,
   - iv) s’assurent, dans la mesure où cela est réalisable, que l’armateur a les moyens d’éviter que les gens de mer ne soient abandonnés dans un port étranger,
   - v) examinent toute plainte concernant leurs activités et y répondent et avisent l’autorité compétente des plaintes pour lesquelles aucune solution n’a été trouvée,
-  - vi) mettent en place un système de protection, sous la forme d’une assurance ou d’une mesure équivalente appropriée, pour indemniser les gens de mer ayant subi des pertes pécuniaires du fait que le service de recrutement et de placement ou l’armateur en vertu du contrat d’engagement maritime n’a pas rempli ses obligations à leur égard.
+  - vi)[^22] mettent en place un système de protection, sous la forme d’une assurance ou d’une mesure équivalente appropriée, pour indemniser les gens de mer ayant subi des pertes pécuniaires du fait que le service de recrutement et de placement ou l’armateur en vertu du contrat d’engagement maritime n’a pas rempli ses obligations à leur égard et s’assurent que les gens de mer sont informés, avant ou au moment de leur engagement, de leurs droits prévus dans le cadre dudit système.
 
 <sup>6.</sup> L’autorité compétente supervise et contrôle étroitement tous les services de recrutement et de placement des gens de mer opérant sur le territoire du Membre concerné. Les licences ou agréments ou autres autorisations permettant de gérer un service privé sur le territoire sont accordés ou renouvelés seulement après vérification que le service de recrutement et de placement concerné remplit les conditions prévues par la législation nationale.
 
@@ -670,7 +670,7 @@ Tout Membre doit adopter une législation indiquant les mentions à inclure dans
 Tout Membre exige qu’un contrat d’engagement maritime continue à produire ses effets lorsque, à la suite d’actes de piraterie ou de vols à main armée à l’encontre des navires le marin est tenu en captivité à bord du navire ou ailleurs, même si la date fixée pour son échéance est passée ou que l’une ou l’autre partie a notifié sa suspension ou résiliation. Aux fins du présent paragraphe, l’expression:
 
 - a) *piraterie* s’entend au sens de la Convention des Nations Unies sur le droit de la mer de 1982;
-- b) *vols à main armée à l’encontre des navires* désigne tout acte illicite de violence, de détention ou de déprédation, ou menace de tels actes, autre qu’un acte de piraterie, commis à des fins privées contre un navire, ou contre des personnes ou des biens à son bord, dans les eaux intérieures, les eaux archipélagiques ou la mer territoriale d’un État, ou tout acte ayant pour but d’inciter à commettre un acte défini ci-dessus ou commis dans l’intention de le faciliter.[^22]
+- b) *vols à main armée à l’encontre des navires* désigne tout acte illicite de violence, de détention ou de déprédation, ou menace de tels actes, autre qu’un acte de piraterie, commis à des fins privées contre un navire, ou contre des personnes ou des biens à son bord, dans les eaux intérieures, les eaux archipélagiques ou la mer territoriale d’un État, ou tout acte ayant pour but d’inciter à commettre un acte défini ci-dessus ou commis dans l’intention de le faciliter.[^23]
 
 #### Principe directeur B2.1 Contrat d’engagement maritime
 
@@ -703,7 +703,7 @@ Les mesures à prendre pour assurer que les gens de mer pourront faire parvenir 
 
 <sup>6.</sup> Tout Membre qui adopte des lois ou règlements régissant les salaires des gens de mer doit dûment envisager d’appliquer les principes directeurs énoncés dans la partie B du code.
 
-<sup>7.</sup> Lorsque, à la suite d’actes de *piraterie* ou de *vols à main armée à l’encontre des navires*, un marin est tenu en captivité à bord du navire ou ailleurs, le salaire et autres prestations prévus dans son contrat d’engagement maritime, la convention collective ou la législation nationale applicables continuent de lui être versés, et les virements prévus continuent d’être effectués, conformément au par. 4 de la présente norme, pendant toute la période de captivité, jusqu’à ce que le marin soit libéré et dûment rapatrié, conformément à la norme A2.5.1 ou, lorsque le marin décède pendant sa captivité, jusqu’à la date de son décès telle que déterminée conformément à la législation nationale applicable. Les expressions piraterie et vols à main armée à l’encontre des navires ont la même signification qu’au par. 7 de la norme A2.1.[^23]
+<sup>7.</sup> Lorsque, à la suite d’actes de *piraterie* ou de *vols à main armée à l’encontre des navires*, un marin est tenu en captivité à bord du navire ou ailleurs, le salaire et autres prestations prévus dans son contrat d’engagement maritime, la convention collective ou la législation nationale applicables continuent de lui être versés, et les virements prévus continuent d’être effectués, conformément au par. 4 de la présente norme, pendant toute la période de captivité, jusqu’à ce que le marin soit libéré et dûment rapatrié, conformément à la norme A2.5.1 ou, lorsque le marin décède pendant sa captivité, jusqu’à la date de son décès telle que déterminée conformément à la législation nationale applicable. Les expressions piraterie et vols à main armée à l’encontre des navires ont la même signification qu’au par. 7 de la norme A2.1.[^24]
 
 #### Principe directeur B2.2 Salaires
 
@@ -759,7 +759,7 @@ La législation nationale adoptée après consultation des organisations représ
 - i) aucune retenue ne devrait être effectuée sur la rémunération du marin pour l’obtention ou la conservation d’un emploi;
 - j) il devrait être interdit d’infliger aux gens de mer des amendes autres que celles autorisées par la législation nationale, les conventions collectives ou d’autres dispositions;
 - k) l’autorité compétente devrait être habilitée à inspecter les magasins et services disponibles à bord afin de s’assurer qu’ils pratiquent des prix justes et raisonnables dans l’intérêt des gens de mer concernés;
-- l) les créances des travailleurs relatives à leurs salaires et autres sommes dues au titre de leur emploi, dans la mesure où elles ne sont pas garanties conformément à la Convention internationale de 1993 sur les privilèges et hypothèques maritimes, devraient être protégées par un privilège, conformément à la Convention n<sup>o</sup> 173 sur la protection des créances des travailleurs en cas d’insolvabilité de leur employeur[^24], 1992.
+- l) les créances des travailleurs relatives à leurs salaires et autres sommes dues au titre de leur emploi, dans la mesure où elles ne sont pas garanties conformément à la Convention internationale de 1993 sur les privilèges et hypothèques maritimes, devraient être protégées par un privilège, conformément à la Convention n<sup>o</sup> 173 sur la protection des créances des travailleurs en cas d’insolvabilité de leur employeur[^25], 1992.
 
 <sup>5.</sup> Tout Membre devrait, après consultation des organisations représentatives des armateurs et des gens de mer, instituer des procédures pour instruire les plaintes relatives à toutes questions couvertes par le présent principe directeur.
 
@@ -933,7 +933,7 @@ Ne devraient pas être comptés dans le congé payé annuel:
 
 <sup>2.</sup> Tout Membre exige des navires battant son pavillon qu’ils fournissent une garantie financière en vue d’assurer que les gens de mer sont dûment rapatriés, conformément au code.
 
-#### Norme A2.5.1[^25] Rapatriement
+#### Norme A2.5.1[^26] Rapatriement
 
 <sup>1.</sup>
 
@@ -966,15 +966,17 @@ Si un armateur omet de prendre des dispositions pour le rapatriement d’un mari
 - b) l’État du pavillon pourra recouvrer auprès de l’armateur les frais encourus pour le rapatriement du marin;
 - c) les frais de rapatriement ne doivent en aucun cas être à la charge du marin, sauf dans les conditions prévues au par. 3 de la présente norme.
 
-<sup>6.</sup> En tenant compte des instruments internationaux applicables, y compris la Convention internationale de 1999 sur la saisie conservatoire des navires[^26], un Membre qui a payé le coût du rapatriement conformément aux dispositions du code peut immobiliser les navires de l’armateur concerné, ou demander leur immobilisation, jusqu’à ce que le remboursement soit effectué conformément aux dispositions du par. 5 de la présente norme.
+<sup>6.</sup> En tenant compte des instruments internationaux applicables, y compris la Convention internationale de 1999 sur la saisie conservatoire des navires[^27], un Membre qui a payé le coût du rapatriement conformément aux dispositions du code peut immobiliser les navires de l’armateur concerné, ou demander leur immobilisation, jusqu’à ce que le remboursement soit effectué conformément aux dispositions du par. 5 de la présente norme.
 
 <sup>7.</sup> Tout Membre facilite le rapatriement des gens de mer qui servent sur des navires faisant escale dans ses ports ou traversant ses eaux territoriales ou intérieures, ainsi que leur remplacement à bord.
 
 <sup>8.</sup> En particulier, un Membre ne doit pas refuser à un marin le droit d’être rapatrié du fait de la situation financière d’un armateur ou au motif que celui-ci est dans l’impossibilité ou refuse de remplacer l’intéressé.
 
-<sup>9.</sup> Tout Membre exige que, sur les navires battant son pavillon, une copie des dispositions nationales applicables au rapatriement soit détenue et mise à la disposition des gens de mer, dans la langue qui convient.
+<sup>9.</sup> Les Membres doivent faciliter le prompt rapatriement des gens de mer, y compris lorsqu’ils sont considérés comme ayant été abandonnés au sens du par. 2 de la norme A2.5.2. Les États du port, les États du pavillon et les États fournisseurs de main-d’œuvre coopèrent pour garantir que les gens de mer engagés à bord d’un navire pour remplacer ceux qui ont été abandonnés sur leur territoire, ou sur un navire battant leur pavillon, bénéficieront des droits et des prestations prévus par la présente convention.[^28]
 
-#### Norme A2.5.2[^27] Garantie financière
+<sup>10.</sup> Tout Membre exige que, sur les navires battant son pavillon, une copie des dispositions nationales applicables au rapatriement soit détenue et mise à la disposition des gens de mer, dans la langue qui convient.[^29]
+
+#### Norme A2.5.2[^30] Garantie financière
 
 <sup>1.</sup> En application de la règle 2.5, par. 2, la présente norme énonce des prescriptions visant à assurer la fourniture d’un dispositif de garantie financière rapide et efficace en vue de prêter assistance aux gens de mer en cas d’abandon.
 
@@ -1060,7 +1062,7 @@ Tout Membre devrait prévoir que l’armateur aura la responsabilité d’organi
 
 <sup>7.</sup> Le marin devrait avoir le droit de choisir, parmi les destinations prescrites, le lieu vers lequel il doit être rapatrié.
 
-<sup>8.</sup> Le droit au rapatriement peut expirer si le marin intéressé ne le revendique pas dans un délai raisonnable défini par la législation nationale ou les conventions collectives, sauf lorsque le marin est tenu en captivité à bord du navire ou ailleurs, à la suite d’actes de piraterie ou de vols à main armée à l’encontre d’un navire. Les expressions *piraterie* et *vols à main armée à l’encontre des navires* ont la même signification qu’au par. 7 de la norme A2.1.[^28]
+<sup>8.</sup> Le droit au rapatriement peut expirer si le marin intéressé ne le revendique pas dans un délai raisonnable défini par la législation nationale ou les conventions collectives, sauf lorsque le marin est tenu en captivité à bord du navire ou ailleurs, à la suite d’actes de piraterie ou de vols à main armée à l’encontre d’un navire. Les expressions *piraterie* et *vols à main armée à l’encontre des navires* ont la même signification qu’au par. 7 de la norme A2.1.[^31]
 
 #### Principe directeur B2.5.2 Mise en œuvre par les Membres
 
@@ -1079,7 +1081,7 @@ Tout Membre devrait en particulier s’assurer que des arrangements satisfaisant
 
 <sup>3.</sup> S’il apparaît qu’après avoir servi sur un navire pendant au moins quatre mois au cours de son premier voyage à l’étranger un marin de moins de 18 ans n’est pas apte à la vie en mer, il devrait avoir la possibilité d’être rapatrié, sans frais pour lui-même, du premier port de relâche qui s’y prête dans lequel se trouvent des services consulaires de l’État du pavillon du navire ou de l’État dont le jeune marin est ressortissant ou de l’État où il réside. Le rapatriement effectué dans les conditions ci‑dessus ainsi que ses raisons devraient être notifiés aux autorités qui ont délivré le document ayant permis au jeune marin d’embarquer.
 
-#### Principe directeur B2.5.3[^29] Garantie financière
+#### Principe directeur B2.5.3[^32] Garantie financière
 
 <sup>1.</sup> En application du par. 8 de la norme A2.5.2, si la vérification de la validité de certains éléments de la demande du marin ou de son représentant désigné nécessite du temps, le marin ne devrait pas pour autant se voir privé de recevoir immédiatement l’assistance correspondant aux éléments dont la validité a été établie.
 
@@ -1220,7 +1222,7 @@ En ce qui concerne les prescriptions générales relatives aux logements:
   - i) est raisonnable;
   - ii) ne nuit pas au confort des gens de mer;
 - b) les logements doivent être convenablement isolés;
-- c) sur les navires autres que les navires à passagers, tels que définis à la règle 2 e) et f) de la Convention internationale de 1974 pour la sauvegarde de la vie humaine en mer[^30], telle que modifiée (Convention SOLAS), les cabines doivent être situées au-dessus de la ligne de charge, au milieu ou à l’arrière du navire, sauf dans des cas exceptionnels où elles peuvent être situées à l’avant du navire, parce qu’un autre emplacement ne serait pas envisageable compte tenu du type du navire, de ses dimensions ou du service auquel il est destiné mais en aucun cas au-delà de la cloison d’abordage;
+- c) sur les navires autres que les navires à passagers, tels que définis à la règle 2 e) et f) de la Convention internationale de 1974 pour la sauvegarde de la vie humaine en mer[^33], telle que modifiée (Convention SOLAS), les cabines doivent être situées au-dessus de la ligne de charge, au milieu ou à l’arrière du navire, sauf dans des cas exceptionnels où elles peuvent être situées à l’avant du navire, parce qu’un autre emplacement ne serait pas envisageable compte tenu du type du navire, de ses dimensions ou du service auquel il est destiné mais en aucun cas au-delà de la cloison d’abordage;
 - d) sur les navires à passagers, et sur les navires spéciaux construits conformément aux dispositions du Recueil de règles de sécurité applicables aux navires spéciaux de l’OMI, 1983, et de ses versions ultérieures (dénommés ci‑après «navires spéciaux»), l’autorité compétente peut, sous réserve que des dispositions satisfaisantes soient prises pour l’éclairage et la ventilation, permettre que les cabines soient installées au-dessous de la ligne de charge mais en aucun cas juste au-dessous des coursives de service;
 - e) les cabines ne doivent pas ouvrir directement sur les compartiments affectés à la cargaison, la salle des machines, les cuisines, les magasins, les séchoirs ou les installations sanitaires communes; les parties des cloisons séparant ces locaux des cabines, ainsi que les cloisons extérieures, doivent être convenablement construites en acier ou en tout autre matériau approuvé et être imperméables à l’eau et aux gaz;
 - f) les matériaux utilisés pour construire les cloisons intérieures, les panneaux et les revêtements, les sols et les raccordements doivent être adaptés à leur usage et propres à garantir un environnement sans danger pour la santé;
@@ -1298,7 +1300,7 @@ En ce qui concerne les prescriptions pour les installations sanitaires:
 
 <sup>16.</sup> Les navires touchant régulièrement des ports infestés de moustiques doivent être équipés en conséquence selon les prescriptions de l’autorité compétente.
 
-<sup>17.</sup> Des installations, commodités et services de loisirs appropriés, adaptés aux besoins particuliers des gens de mer qui doivent vivre et travailler à bord des navires, sont mis à la disposition de tous les gens de mer à bord, en tenant compte des dispositions de la règle 4.3 et des dispositions correspondantes du code qui ont trait à la protection de la santé et de la sécurité et à la prévention des accidents.
+<sup>17.</sup> Des installations, commodités et services de loisirs appropriés, y compris la connectivité sociale, adaptés aux besoins particuliers des gens de mer qui doivent vivre et travailler à bord des navires, sont mis à la disposition de tous les gens de mer à bord, en tenant compte des dispositions de la règle 4.3 et des dispositions correspondantes du code qui ont trait à la protection de la santé et de la sécurité et à la prévention des accidents.[^34]
 
 <sup>18.</sup> L’autorité compétente doit exiger que des inspections fréquentes soient menées à bord des navires par le capitaine ou sous son autorité, de façon à ce que le logement des gens de mer soit maintenu en bon état d’entretien et de propreté et offre des conditions d’habitabilité décentes. Les résultats de chaque inspection sont consignés par écrit et sont disponibles pour consultation.
 
@@ -1491,13 +1493,15 @@ Lorsque cela est réalisable, il faudrait aussi envisager de fournir gratuitemen
 - g) des moyens de réaliser des travaux d’artisanat pour se détendre;
 - h) des appareils électroniques tels que radios, télévisions, magnétoscopes, lecteurs de CD/DVD, ordinateurs, logiciels, magnétophones à cassettes;
 - i) s’il y a lieu, des bars pour les gens de mer, à moins que cela ne soit contraire aux habitudes nationales, religieuses ou sociales;
-- j) un accès raisonnable à des communications téléphoniques avec la terre ainsi qu’à des services de messagerie électronique et à Internet, s’il y a lieu, le cas échéant pour un tarif raisonnable.
+- j)[^35] un accès raisonnable à des communications téléphoniques avec la terre, s’il y a lieu, le cas échéant pour un tarif raisonnable.
 
 <sup>5.</sup> Tout devrait être mis en œuvre pour que le courrier des gens de mer soit acheminé dans les conditions les plus sûres et les plus rapides possible. Des efforts devraient aussi être envisagés pour éviter que les gens de mer n’aient à payer des frais supplémentaires lorsque le courrier leur est réexpédié par suite de circonstances indépendantes de leur volonté.
 
 <sup>6.</sup> Des mesures devraient être envisagées pour garantir, sous réserve de la législation nationale ou internationale applicable, que, chaque fois que cela est possible et raisonnable, les gens de mer obtiennent rapidement l’autorisation de recevoir leur partenaire ou leurs parents et amis à bord de leur navire à titre de visiteurs quand celui-ci se trouve au port. Ces mesures devraient tenir compte des autorisations requises à des fins de sûreté.
 
 <sup>7.</sup> La possibilité d’autoriser les gens de mer à être accompagnés de leur partenaire de temps à autre lors d’un voyage devrait être prise en considération, lorsque cela est possible et raisonnable. Les partenaires devraient être munis d’une assurance adéquate couvrant les risques d’accident et de maladie; l’armateur devrait accorder aux gens de mer tout son concours pour contracter cette assurance.
+
+<sup>8.</sup> Les armateurs devraient, pour autant que cela est raisonnablement possible, fournir aux gens de mer à bord de leurs navires un accès à Internet, le cas échéant pour un tarif raisonnable.[^36]
 
 #### Principe directeur B3.1.12 Prévention du bruit et des vibrations
 
@@ -1529,8 +1533,8 @@ Objet: assurer aux gens de mer une alimentation de bonne qualité, y compris l�
 
 Tout Membre veille à ce que les navires qui battent son pavillon observent les normes minimales suivantes:
 
-- a) un approvisionnement suffisant en vivres et en eau potable, d’une valeur nutritive, d’une qualité et d’une variété satisfaisantes, compte tenu du nombre de gens de mer à bord, de leur religion et de leurs habitudes culturelles en matière alimentaire ainsi que de la durée et de la nature du voyage;
-- b) un aménagement et un équipement du service de cuisine et de table qui permettent de fournir aux gens de mer des repas convenables, variés et nutritifs, préparés et servis dans des conditions d’hygiène satisfaisantes;
+- a)[^37] un approvisionnement suffisant en vivres et en eau potable, d’une valeur nutritive, d’une qualité et d’une variété satisfaisantes, compte tenu du nombre de gens de mer à bord, de leur religion et de leurs habitudes culturelles en matière alimentaire ainsi que de la durée et de la nature du voyage, et assuré gratuitement pendant la période d’engagement;
+- b)[^38] un aménagement et un équipement du service de cuisine et de table qui permettent de fournir aux gens de mer des repas convenables, variés, équilibrés et nutritifs, préparés et servis dans des conditions d’hygiène satisfaisantes;
 - c) un personnel de cuisine et de table convenablement formé ou ayant reçu l’instruction nécessaire.
 
 <sup>3.</sup> Les armateurs veillent à ce que les gens de mer engagés comme cuisinier de navire soient formés, qualifiés et reconnus compétents pour le poste conformément aux dispositions de la législation du Membre concerné.
@@ -1545,7 +1549,7 @@ Tout Membre veille à ce que les navires qui battent son pavillon observent les 
 
 Conformément aux procédures prévues au titre 5 en matière de conformité continue des dispositions, l’autorité compétente exige que des inspections documentées fréquentes soient menées à bord des navires, par le capitaine ou sous son autorité, dans les domaines suivants:
 
-- a) l’approvisionnement en vivres et en eau potable;
+- a)[^39] l’approvisionnement en vivres et en eau potable en ce qui concerne leur quantité, leur valeur nutritionnelle, leur qualité et leur variété;
 - b) tous locaux et équipements utilisés pour le stockage et la manipulation des vivres et de l’eau potable;
 - c) la cuisine et toute autre installation utilisée pour la préparation et le service des repas.
 
@@ -1615,6 +1619,10 @@ La législation nationale exige au minimum le respect des prescriptions suivante
 - c) les navires n’ayant pas de médecin à bord doivent compter au moins un marin chargé des soins médicaux et de l’administration des médicaments dans le cadre de ses fonctions normales ou un marin apte à administrer les premiers secours. Les gens de mer chargés d’assurer les soins médicaux à bord et qui ne sont pas médecins doivent avoir suivi avec succès une formation aux soins médicaux qui soit conforme aux dispositions de la Convention internationale de 1978 sur les normes de formation des gens de mer, de délivrance des brevets et de veille, telle que modifiée (STCW). Les gens de mer chargés d’administrer les premiers secours doivent avoir suivi avec succès une formation aux premiers secours, conforme aux dispositions de la STCW. La législation nationale précise le niveau de formation exigé compte tenu notamment de facteurs comme la durée, la nature et les conditions des voyages, ainsi que le nombre de gens de mer à bord;
 - d) l’autorité compétente prend les mesures voulues pour que des consultations médicales par radio ou par satellite, y compris des conseils de spécialistes, soient possibles pour les navires en mer, à toute heure. Ces consultations médicales, y compris la transmission par radio ou par satellite de messages médicaux entre un navire et les personnes à terre donnant des conseils, sont assurées gratuitement à tous les navires, quel que soit leur pavillon.
 
+<sup>5.</sup> Tout Membre s’assure que les gens de mer ayant besoin de soins médicaux immédiats soient rapidement débarqués des navires qui se trouvent sur son territoire et aient accès à des installations médicales à terre pour recevoir un traitement approprié.[^40]
+
+<sup>6.</sup> Lorsqu’un marin décède au cours du voyage d’un navire, le Membre sur le territoire duquel le décès survient ou, si le décès survient en haute mer, dans les eaux territoriales duquel le navire entre ensuite, facilite le rapatriement du corps ou des cendres par l’armateur, conformément aux souhaits du marin ou de ses parents les plus proches, selon le cas.[^41]
+
 #### Principe directeur B4.1 Soins médicaux à bord des navires et à terre
 
 #### Principe directeur B4.1.1 Fourniture de soins médicaux
@@ -1654,6 +1662,20 @@ Des mesures devraient être prises pour que les gens de mer, dans les ports, pui
 
 <sup>3.</sup> Des mesures appropriées devraient être prises pour faciliter le traitement des gens de mer malades. En particulier, les gens de mer devraient être promptement admis dans les cliniques et les hôpitaux à terre, sans difficulté et sans distinction de nationalité ou de confession, et, dans toute la mesure possible, des dispositions devraient être prises pour assurer, lorsque cela est nécessaire, la continuité du traitement complétant l’action des services sanitaires qui leur sont ouverts.
 
+<sup>4.</sup> Chaque Membre devrait veiller à ce que les gens de mer ne soient pas empêchés de débarquer pour des raisons de santé publique et à ce qu’ils puissent réapprovisionner les magasins du navire et reconstituer ses réserves en carburant, eau, vivres et provisions.[^42]
+
+<sup>5.</sup>
+
+Les gens de mer devraient être considérés comme requérant des soins médicaux immédiats entre autres dans les cas suivants:
+
+- a) lésion ou maladie grave;
+- b) lésion ou maladie qui pourrait entraîner une incapacité temporaire ou permanente;
+- c) maladie transmissible risquant de se propager à d’autres membres de l’équipage;
+- d) lésion due à une fracture, un saignement important, une dent cassée ou une inflammation dentaire ou une brûlure grave;
+- e) douleurs intenses ne pouvant pas être traitées à bord du navire, compte tenu du mode d’exploitation de ce dernier, de la disponibilité d’analgésiques appropriés et des effets sur la santé de la prise prolongée desdits analgésiques;
+- f) risque de suicide;
+- g) traitement à terre recommandé par un service consultatif de télémédecine.[^43]
+
 #### Principe directeur B4.1.4 Assistance médicale aux autres navires et coopération internationale
 
 <sup>1.</sup>
@@ -1673,7 +1695,7 @@ Tout Membre devrait dûment envisager de participer à la coopération internati
 - h) collecter et évaluer les statistiques sur les accidents du travail, les maladies professionnelles et les décès de gens de mer et les intégrer dans le système national de statistiques sur les accidents du travail et les maladies professionnelles couvrant d’autres catégories de travailleurs, en les harmonisant avec ce système;
 - i) organiser des échanges internationaux d’informations techniques, de matériel pédagogique et de personnel enseignant ainsi que des cours de formation, des séminaires et des groupes de travail internationaux;
 - j) assurer à tous les gens de mer des services de santé et des services médicaux, curatifs et préventifs, qui leur soient spécialement destinés dans les ports ou mettre à leur disposition des services généraux médicaux, de santé et de rééducation;
-- k) prendre les dispositions nécessaires en vue de rapatrier, dès que cela est possible, le corps ou les cendres des gens de mer décédés, conformément aux souhaits de leurs parents les plus proches.
+- k)[^44] prendre les dispositions nécessaires en vue de rapatrier, dès que cela est possible, le corps ou les cendres des gens de mer décédés, conformément à leurs souhaits ou à ceux de leurs parents les plus proches, selon le cas.
 
 <sup>2.</sup> La coopération internationale dans le domaine de la protection de la santé et des soins médicaux des gens de mer devrait se fonder sur des accords bilatéraux ou multilatéraux ou des consultations entre Membres.
 
@@ -1689,7 +1711,7 @@ Tout Membre devrait dûment envisager de participer à la coopération internati
 
 <sup>2.</sup> La présente règle est sans préjudice des autres moyens de droit dont le marin pourrait disposer.
 
-#### Norme A4.2.1[^31] Responsabilité des armateurs
+#### Norme A4.2.1[^45] Responsabilité des armateurs
 
 <sup>1.</sup>
 
@@ -1731,21 +1753,21 @@ La législation nationale prévoit que le dispositif de garantie financière des
 - b) aucune pression n’est exercée en vue de faire accepter une prestation inférieure au montant contractuel;
 - c) si l’incapacité de longue durée d’un marin est de nature telle qu’elle ne permet pas d’établir facilement le montant total de l’indemnité à laquelle il peut prétendre, un ou plusieurs paiements provisoires sont effectués en sa faveur pour lui éviter de se retrouver dans une situation précaire injustifiée;
 - d) conformément à la règle 4.2, par. 2, le marin reçoit un paiement sans préjudice d’autres droits garantis par la loi, ce paiement pouvant toutefois être déduit par l’armateur de toute indemnité résultant de toute autre réclamation formulée par le marin à son encontre et découlant du même incident;
-- e) toute réclamation en vue d’une indemnisation contractuelle peut être présentée directement par le marin concerné, ses plus proches parents, un représentant du marin ou le bénéficiaire désigné.[^32]
+- e) toute réclamation en vue d’une indemnisation contractuelle peut être présentée directement par le marin concerné, ses plus proches parents, un représentant du marin ou le bénéficiaire désigné.[^46]
 
-<sup>9.</sup> La législation nationale dispose que les gens de mer reçoivent un préavis si la garantie financière de l’armateur doit être annulée ou résiliée.[^33]
+<sup>9.</sup> La législation nationale dispose que les gens de mer reçoivent un préavis si la garantie financière de l’armateur doit être annulée ou résiliée.[^47]
 
-<sup>10.</sup> La législation nationale dispose que l’autorité compétente de l’État du pavillon est avisée par le prestataire de la garantie financière de l’annulation ou de la résiliation de la garantie financière de l’armateur.[^34]
+<sup>10.</sup> La législation nationale dispose que l’autorité compétente de l’État du pavillon est avisée par le prestataire de la garantie financière de l’annulation ou de la résiliation de la garantie financière de l’armateur.[^48]
 
-<sup>11.</sup> Chaque Membre exige que les navires battant son pavillon détiennent à bord un certificat ou toute autre preuve documentaire de la garantie financière délivrée par le prestataire de cette garantie. Une copie doit être affichée bien en vue à un endroit accessible aux gens de mer. Lorsque la couverture est assurée par plusieurs prestataires, le document fourni par chacun d’eux est conservé à bord.[^35]
+<sup>11.</sup> Chaque Membre exige que les navires battant son pavillon détiennent à bord un certificat ou toute autre preuve documentaire de la garantie financière délivrée par le prestataire de cette garantie. Une copie doit être affichée bien en vue à un endroit accessible aux gens de mer. Lorsque la couverture est assurée par plusieurs prestataires, le document fourni par chacun d’eux est conservé à bord.[^49]
 
-<sup>12.</sup> La garantie financière ne peut cesser avant la fin de sa période de validité, à moins que le prestataire de la garantie financière n’ait donné un préavis d’au moins trente jours à l’autorité compétente de l’État du pavillon.[^36]
+<sup>12.</sup> La garantie financière ne peut cesser avant la fin de sa période de validité, à moins que le prestataire de la garantie financière n’ait donné un préavis d’au moins trente jours à l’autorité compétente de l’État du pavillon.[^50]
 
 <sup>13.</sup> La garantie financière prévoit le paiement de toutes créances contractuelles couvertes qui se présentent durant la période de validité du document.
 
-<sup>14.</sup> Le certificat ou toute autre preuve documentaire de la garantie financière doit contenir les informations requises à l’annexe A4-I. Il doit être rédigé en anglais ou accompagné d’une traduction en anglais.[^37]
+<sup>14.</sup> Le certificat ou toute autre preuve documentaire de la garantie financière doit contenir les informations requises à l’annexe A4-I. Il doit être rédigé en anglais ou accompagné d’une traduction en anglais.[^51]
 
-#### Norme A4.2.2[^38] Traitement des créances contractuelles
+#### Norme A4.2.2[^52] Traitement des créances contractuelles
 
 <sup>1.</sup> Aux fins du par. 8 de la norme A4.2.1, et de la présente norme, le terme «créance contractuelle» s’entend de toute créance liée au décès ou à une incapacité de longue durée des gens de mer résultant d’un accident de travail, d’une maladie professionnelle ou d’un risque professionnel, tel que prévu par la législation nationale, le contrat d’engagement maritime ou une convention collective.
 
@@ -1753,15 +1775,15 @@ La législation nationale prévoit que le dispositif de garantie financière des
 
 3. La législation nationale garantit que des dispositions efficaces sont prises pour recevoir, traiter et régler en toute impartialité les demandes d’indemnisation pour des créances contractuelles, telles que visées au par. 8 de la norme A4.2.1 au moyen de procédures rapides et équitables.
 
-#### Principe directeur B4.2.1[^39] Responsabilité de l’armateur
+#### Principe directeur B4.2.1[^53] Responsabilité de l’armateur
 
-<sup>1.</sup> Le paiement de la totalité du salaire, prévu par le par. 3 a) de la norme A4.2.1[^40], peut exclure les primes.
+<sup>1.</sup> Le paiement de la totalité du salaire, prévu par le par. 3 a) de la norme A4.2.1[^54], peut exclure les primes.
 
 <sup>2.</sup> La législation nationale peut prévoir que l’armateur cesse d’être tenu de prendre en charge les frais d’un marin malade ou blessé dès que celui-ci peut bénéficier de prestations médicales dans le cadre d’un régime d’assurance maladie ou d’assurance accident obligatoire ou d’indemnisation des travailleurs accidentés.
 
 <sup>3.</sup> La législation nationale peut prévoir le remboursement par une institution d’assurance des frais d’inhumation supportés par l’armateur, lorsque le système d’assurance sociale ou de réparation comporte une prestation en ce qui concerne le marin décédé.
 
-#### Principe directeur B4.2.2[^41] Traitement des créances contractuelles
+#### Principe directeur B4.2.2[^55] Traitement des créances contractuelles
 
 <sup>1.</sup> La législation nationale devrait prévoir que les parties au paiement d’une créance contractuelle pourront utiliser le modèle de reçu et de décharge figurant dans l’annexe B4-I.
 
@@ -1782,7 +1804,7 @@ La législation nationale prévoit que le dispositif de garantie financière des
 La législation et les autres mesures à adopter conformément au par. 3 de la règle 4.3 couvrent les sujets suivants:
 
 - a) l’adoption et l’application effective ainsi que la promotion de politiques et programmes de sécurité et de santé au travail à bord des navires qui battent le pavillon du Membre, y compris l’évaluation des risques et la formation et l’instruction des gens de mer;
-- b) les précautions raisonnables afin de prévenir les accidents du travail et les lésions et maladies professionnelles à bord des navires, y compris les mesures visant à réduire et à prévenir les risques d’exposition à des niveaux nocifs de facteurs ambiants et de produits chimiques, ainsi que les risques de lésion ou de maladie pouvant résulter de l’utilisation de l’équipement et des machines à bord des navires;
+- b)[^56] les précautions raisonnables afin de prévenir les accidents du travail et les lésions et maladies professionnelles à bord des navires, y compris par la fourniture de tout équipement de protection individuelle nécessaire dans des tailles appropriées et des mesures visant à réduire et à prévenir les risques d’exposition à des niveaux nocifs de facteurs ambiants et de produits chimiques, ainsi que les risques de lésion ou de maladie pouvant résulter de l’utilisation de l’équipement et des machines à bord des navires;
 - c) des programmes à bord visant la prévention des accidents du travail et des lésions et maladies professionnelles, ainsi qu’une amélioration constante de la protection de la sécurité et de la santé au travail, avec la participation des représentants des gens de mer et de toutes autres personnes intéressées à leur mise en œuvre, en tenant compte des mesures de prévention, y compris le contrôle de la conception et les mesures d’ingénierie, le remplacement des processus et procédures applicables aux tâches collectives et individuelles et l’utilisation de l’équipement de protection individuelle;
 - d) les prescriptions relatives à l’inspection, à la notification et à la correction des situations dangereuses ainsi qu’à l’enquête sur les accidents du travail survenus à bord et à leur notification.
 
@@ -1801,11 +1823,12 @@ Les dispositions prévues au par. 1 de la présente norme doivent:
 
 <sup>5.</sup>
 
-L’autorité compétente veille à ce que:
+Tout Membre veille à ce que:[^57]
 
-- a) les accidents du travail et les lésions et maladies professionnelles soient dûment déclarés, en tenant compte des orientations fournies par l’OIT au sujet de la notification et de l’enregistrement des accidents du travail et des maladies professionnelles;
-- b) des statistiques complètes de ces accidents et maladies soient tenues, analysées et publiées et, s’il y a lieu, suivies par des recherches sur les tendances générales et les risques identifiés;
-- c) les accidents du travail fassent l’objet d’une enquête.
+- a)[^58] tous les décès de gens de mer employés, engagés ou travaillant à bord de navires battant son pavillon fassent l’objet d’une enquête appropriée, soient dûment enregistrés et soient déclarés chaque année au Directeur général du Bureau international du Travail en vue de leur publication dans un registre mondial;
+- b)[^59] les accidents du travail et les lésions et maladies professionnelles soient dûment déclarés, en tenant compte des orientations fournies par l’OIT au sujet de la notification et de l’enregistrement des accidents du travail et des maladies professionnelles;
+- c)[^60] des statistiques complètes de ces accidents et maladies soient tenues, analysées et publiées et, s’il y a lieu, suivies par des recherches sur les tendances générales et les risques identifiés;
+- d)[^61] les accidents du travail fassent l’objet d’une enquête.
 
 <sup>6.</sup> Les déclarations et enquêtes relatives aux questions de sécurité et de santé au travail sont de nature à garantir la protection des données personnelles des gens de mer et tiennent compte des orientations fournies par l’OIT à ce sujet.
 
@@ -1817,7 +1840,7 @@ L’autorité compétente veille à ce que:
 
 #### Principe directeur B4.3.1 Dispositions concernant les accidents du travail et les lésions et maladies professionnelles
 
-<sup>1.</sup> Les dispositions visées à la norme A4.3 devraient tenir compte du recueil de directives pratiques du BIT intitulé Prévention des accidents à bord des navires en mer et dans les ports, 1996, et de ses versions ultérieures, ainsi que des autres normes et directives connexes de l’OIT, et des autres normes, directives et recueils pratiques internationaux concernant la protection de la sécurité et de la santé au travail, y compris les niveaux d’exposition qui y figurent. Il conviendrait de prendre en compte également la version la plus récente du document *Guidance on eliminating shipboard harassment and bullying* (Orientations sur l’élimination du harcèlement et de l’intimidation à bord des navires) publiée conjointement par l’International Chamber of Shipping et la Fédération internationale des ouvriers du transport.[^42]
+<sup>1.</sup> Les dispositions visées à la norme A4.3 devraient tenir compte du recueil de directives pratiques du BIT intitulé Prévention des accidents à bord des navires en mer et dans les ports, 1996, et de ses versions ultérieures, ainsi que des autres normes et directives connexes de l’OIT, et des autres normes, directives et recueils pratiques internationaux concernant la protection de la sécurité et de la santé au travail, y compris les niveaux d’exposition qui y figurent. Il conviendrait de prendre en compte également la version la plus récente du document *Guidance on eliminating shipboard harassment and bullying* (Orientations sur l’élimination du harcèlement et de l’intimidation à bord des navires) publiée conjointement par l’International Chamber of Shipping et la Fédération internationale des ouvriers du transport.[^62]
 
 <sup>2.</sup>
 
@@ -1851,7 +1874,7 @@ Par ailleurs, l’autorité compétente devrait veiller à ce qu’il soit tenu 
 - a) réponse aux urgences et aux accidents;
 - b) effets de la dépendance envers les drogues et l’alcool;
 - c) protection et prévention relatives au VIH/SIDA;
-- d)[^43] harcèlement et intimidation.
+- d)[^63] harcèlement et intimidation.
 
 #### Principe directeur B4.3.2 Exposition au bruit
 
@@ -1881,7 +1904,7 @@ L’examen visé au par. 1 du présent principe directeur devrait inclure les ef
 
 <sup>1.</sup> Toute obligation incombant à l’armateur de fournir du matériel de protection ou d’autres dispositifs de prévention des accidents devrait être assortie, en général, de dispositions en vertu desquelles les gens de mer sont tenus d’utiliser ces dispositifs et d’observer les mesures de prévention des accidents et de protection de la santé qui les concernent.
 
-<sup>2.</sup> Il faudrait aussi tenir compte des art. 7 et 11 de la Convention n<sup>o</sup> 119 sur la protection des machines[^44], 1963, et des dispositions correspondantes de la recommandation n<sup>o</sup> 118 sur la protection des machines, 1963, qui disposent qu’il incombe, d’une part, à l’employeur de veiller à ce que les machines soient munies de dispositifs de protection appropriés et à ce qu’aucune machine ne soit utilisée sans ces dispositifs et, d’autre part, au travailleur de ne pas utiliser une machine si les dispositifs de protection dont elle est pourvue ne sont pas en place, et de ne pas rendre inopérants ces dispositifs.
+<sup>2.</sup> Il faudrait aussi tenir compte des art. 7 et 11 de la Convention n<sup>o</sup> 119 sur la protection des machines[^64], 1963, et des dispositions correspondantes de la recommandation n<sup>o</sup> 118 sur la protection des machines, 1963, qui disposent qu’il incombe, d’une part, à l’employeur de veiller à ce que les machines soient munies de dispositifs de protection appropriés et à ce qu’aucune machine ne soit utilisée sans ces dispositifs et, d’autre part, au travailleur de ne pas utiliser une machine si les dispositifs de protection dont elle est pourvue ne sont pas en place, et de ne pas rendre inopérants ces dispositifs.
 
 #### Principe directeur B4.3.5 Déclaration des accidents du travail et compilation des statistiques
 
@@ -1890,6 +1913,10 @@ L’examen visé au par. 1 du présent principe directeur devrait inclure les ef
 <sup>2.</sup> Les statistiques visées au par. 1 du présent principe directeur devraient porter sur le nombre, la nature, les causes et les conséquences des accidents, des lésions et des maladies professionnels et préciser, le cas échéant, dans quel service du navire l’accident s’est produit, le type d’accident et s’il est survenu en mer ou dans un port.
 
 <sup>3.</sup> Tout Membre devrait tenir dûment compte de tout système ou modèle international d’enregistrement des accidents des gens de mer éventuellement établi par l’OIT.
+
+<sup>4.</sup> Les données relatives aux décès qui doivent être déclarés conformément à l’al. a) du par. 5 de la norme A4.3 devraient être présentées selon les modalités et la classification déterminées par le Bureau international du Travail.[^65]
+
+<sup>5.</sup> Les données relatives aux décès devraient inclure entre autres des informations sur le type (classification) du décès, le type et la jauge brute du navire, le lieu du décès (en mer, dans un port, à un poste de mouillage), et le sexe, l’âge, la fonction et le service du marin.[^66]
 
 #### Principe directeur B4.3.6 Enquêtes
 
@@ -1905,7 +1932,7 @@ Il faudrait envisager d’inclure les points suivants parmi ceux qui pourraient 
 - d) les problèmes résultant de la tension physique à bord des navires, en particulier lorsqu’elle est la conséquence de l’accroissement de la charge de travail;
 - e) les problèmes et les conséquences résultant des progrès techniques, ainsi que de leur influence sur la composition des équipages;
 - f) les problèmes résultant de défaillances humaines;
-- g)[^45] les problèmes résultant du harcèlement et de l’intimidation.
+- g)[^67] les problèmes résultant du harcèlement et de l’intimidation.
 
 #### Principe directeur B4.3.7 Programmes nationaux de protection et de prévention
 
@@ -2050,13 +2077,15 @@ Les installations nécessaires de bien-être et de loisirs devraient être cré�
 
 <sup>4.</sup> Ces installations peuvent être fournies en mettant à la disposition des gens de mer, selon leurs besoins, les installations destinées à un usage plus général.
 
-<sup>5.</sup> Lorsqu’un grand nombre de gens de mer de différentes nationalités ont besoin, dans un port déterminé, de certaines installations telles qu’hôtels, clubs ou installations sportives, les autorités ou les institutions compétentes de leurs pays d’origine et des États du pavillon ainsi que les associations internationales intéressées devraient procéder à des consultations et coopérer entre elles, de même qu’avec les autorités et les organes compétents du pays dans lequel le port est situé, en vue de mettre leurs ressources en commun et d’éviter les doubles emplois inutiles.
+<sup>5.</sup> Les Membres devraient, pour autant que cela est raisonnablement possible, fournir aux gens de mer à bord des navires se trouvant dans leurs ports et à leurs postes de mouillage associés, un accès à Internet, le cas échéant pour un tarif raisonnable.[^68]
 
-<sup>6.</sup> Il devrait y avoir des hôtels ou foyers adaptés aux besoins des gens de mer, là où cela est nécessaire. Ils devraient offrir des services équivalant à ceux d’un hôtel de bonne classe et devraient, autant que possible, être bien situés et ne pas se trouver à proximité immédiate des installations portuaires. Ces hôtels ou foyers devraient être soumis à un contrôle approprié, les prix devraient être raisonnables et, lorsque cela est nécessaire et réalisable, des dispositions devraient être prises pour permettre de loger les familles des gens de mer.
+<sup>6.</sup> Lorsqu’un grand nombre de gens de mer de différentes nationalités ont besoin, dans un port déterminé, de certaines installations telles qu’hôtels, clubs ou installations sportives, les autorités ou les institutions compétentes de leurs pays d’origine et des États du pavillon ainsi que les associations internationales intéressées devraient procéder à des consultations et coopérer entre elles, de même qu’avec les autorités et les organes compétents du pays dans lequel le port est situé, en vue de mettre leurs ressources en commun et d’éviter les doubles emplois inutiles.[^69]
 
-<sup>7.</sup> Ces installations devraient être ouvertes à tous les gens de mer sans distinction de nationalité, de race, de couleur, de sexe, de religion, d’opinion politique ou d’origine sociale et quel que soit l’État du pavillon du navire à bord duquel ils sont employés ou engagés ou travaillent. Sans contrevenir de quelque manière que ce soit à ce principe, il pourrait être nécessaire, dans certains ports, de prévoir plusieurs types d’installations d’un niveau comparable mais adaptées aux coutumes et aux besoins des différents groupes de gens de mer.
+<sup>7.</sup> Il devrait y avoir des hôtels ou foyers adaptés aux besoins des gens de mer, là où cela est nécessaire. Ils devraient offrir des services équivalant à ceux d’un hôtel de bonne classe et devraient, autant que possible, être bien situés et ne pas se trouver à proximité immédiate des installations portuaires. Ces hôtels ou foyers devraient être soumis à un contrôle approprié, les prix devraient être raisonnables et, lorsque cela est nécessaire et réalisable, des dispositions devraient être prises pour permettre de loger les familles des gens de mer.[^70]
 
-<sup>8.</sup> Des dispositions devraient être prises pour que, dans la mesure où cela est nécessaire, du personnel qualifié soit employé à plein temps, en plus d’éventuels agents bénévoles, pour la gestion des installations et services de bien-être des gens de mer.
+<sup>8.</sup> Ces installations devraient être ouvertes à tous les gens de mer sans distinction de nationalité, de race, de couleur, de sexe, de religion, d’opinion politique ou d’origine sociale et quel que soit l’État du pavillon du navire à bord duquel ils sont employés ou engagés ou travaillent. Sans contrevenir de quelque manière que ce soit à ce principe, il pourrait être nécessaire, dans certains ports, de prévoir plusieurs types d’installations d’un niveau comparable mais adaptées aux coutumes et aux besoins des différents groupes de gens de mer.[^71]
+
+<sup>9.</sup> Des dispositions devraient être prises pour que, dans la mesure où cela est nécessaire, du personnel qualifié soit employé à plein temps, en plus d’éventuels agents bénévoles, pour la gestion des installations et services de bien-être des gens de mer.[^72]
 
 #### Principe directeur B4.4.3 Conseils du bien-être
 
@@ -2290,9 +2319,9 @@ Aux fins de la présente règle, «voyage international» désigne un voyage d�
 
 <sup>3.</sup> Nonobstant le par. 1 de la présente norme, lorsque l’inspection effectuée aux fins d’un renouvellement a eu lieu dans les trois mois précédant l’échéance du certificat en cours, le nouveau certificat de travail maritime est valide à partir de la date à laquelle l’inspection en question a été effectuée, pour une durée n’excédant pas cinq ans à partir de la date d’échéance du certificat en cours.
 
-Lorsque l’inspection effectuée aux fins d’un renouvellement a eu lieu plus de trois mois avant la date d’échéance du certificat en cours, le nouveau certificat de travail maritime est valide pour une durée n’excédant pas cinq ans à partir de la date à laquelle l’inspection en question a eu lieu.[^46]
+Lorsque l’inspection effectuée aux fins d’un renouvellement a eu lieu plus de trois mois avant la date d’échéance du certificat en cours, le nouveau certificat de travail maritime est valide pour une durée n’excédant pas cinq ans à partir de la date à laquelle l’inspection en question a eu lieu.[^73]
 
-<sup>4.</sup> Nonobstant le paragraphe 1 de la présente norme, lorsqu’il ressort d’une inspection effectuée aux fins du renouvellement d’un certificat de travail maritime avant son échéance que le navire continue d’être conforme à la législation nationale ou aux autres mesures mettant en oeuvre les prescriptions de la présente convention, mais qu’un nouveau certificat ne peut être délivré et mis à disposition à bord immédiatement, l’autorité compétente, ou l’organisme reconnu dûment habilité à cet effet, peut proroger et viser le certificat pour une durée n’excédant pas cinq mois à partir de la date d’échéance du certificat en cours. Le nouveau certificat est valide pour une durée n’excédant pas cinq ans à partir de la date prévue au par. 3 de la présente norme.[^47]
+<sup>4.</sup> Nonobstant le paragraphe 1 de la présente norme, lorsqu’il ressort d’une inspection effectuée aux fins du renouvellement d’un certificat de travail maritime avant son échéance que le navire continue d’être conforme à la législation nationale ou aux autres mesures mettant en oeuvre les prescriptions de la présente convention, mais qu’un nouveau certificat ne peut être délivré et mis à disposition à bord immédiatement, l’autorité compétente, ou l’organisme reconnu dûment habilité à cet effet, peut proroger et viser le certificat pour une durée n’excédant pas cinq mois à partir de la date d’échéance du certificat en cours. Le nouveau certificat est valide pour une durée n’excédant pas cinq ans à partir de la date prévue au par. 3 de la présente norme.[^74]
 
 <sup>5.</sup>
 
@@ -2653,7 +2682,7 @@ Le certificat ou toute autre preuve documentaire visée au par. 7 de la norme A2
 - d) le numéro OMI du navire;
 - e) le nom et l’adresse du prestataire ou des prestataires de la garantie financière;
 - f) les coordonnées des personnes ou de l’entité chargée de traiter les demandes d’assistance des gens de mer;
-- g) le nom de l’armateur;
+- g) le nom de l’armateur ou du propriétaire inscrit, s’il diffère de l’armateur;
 - h) la durée de validité de la garantie financière;
 - i) une attestation du prestataire de la garantie financière selon laquelle la garantie financière satisfait aux exigences de la norme A2.5.2.
 
@@ -2669,7 +2698,7 @@ Le certificat ou toute autre preuve documentaire de la garantie financière pres
 - d) le numéro OMI du navire;
 - e) le nom et l’adresse du prestataire ou des prestataires de la garantie financière;
 - f) les coordonnées des personnes ou de l’entité chargée de traiter les demandes d’assistance des gens de mer;
-- g) le nom de l’armateur;
+- g) le nom de l’armateur ou du propriétaire inscrit, s’il diffère de l’armateur;
 - h) la durée de validité de la garantie financière;
 - i) une attestation du prestataire de la garantie financière selon laquelle la garantie financière satisfait aux exigences de la norme A4.2.1.
 
@@ -2765,13 +2794,13 @@ Port d’immatriculation:
 
 Date d’immatriculation:
 
-Jauge brute[^48]:
+Jauge brute[^75]:
 
 Numéro OMI:
 
 Type de navire:
 
-Nom et adresse de l’armateur[^49]:
+Nom et adresse de l’armateur[^76]:
 
 Il est certifié:
 
@@ -2988,7 +3017,7 @@ Les mesures ci-après ont été établies par l’armateur dont le nom figure da
 
 Je soussigné certifie que les mesures ci-dessus ont été établies afin d’assurer entre les inspections la conformité continue aux prescriptions citées dans la partie I.
 
-|  | Nom de l’armateur[^50]: |
+|  | Nom de l’armateur[^77]: |
 |---|---|
 |  | Adresse de la société: |
 |  | Nom de la personne habilitée à signer: |
@@ -3028,13 +3057,13 @@ Port d’immatriculation:
 
 Date d’immatriculation: .
 
-Jauge brute[^51]:
+Jauge brute[^78]:
 
 Numéro OMI:
 
 Type de navire:
 
-Nom et adresse de l’armateur[^52]:
+Nom et adresse de l’armateur[^79]:
 
 Il est certifié, aux fins du par. 7 de la norme A5.1.3 de la Convention, que:
 
@@ -3297,34 +3326,61 @@ Champ d’application le 29 août 2023
 [^19]: RO 1990 1572
 [^20]: RS 0.120
 [^21]: RS 0.747.341.2
-[^22]: Introduit par le ch. I des Am. adoptés par la Commission tripartite spéciale le 27 avr. 2018, en vigueur depuis le 26 déc. 2020 (RO 2025 116).
-[^23]: Introduit par le ch. II des Am. adoptés par la Commission tripartite spéciale le 27 avr. 2018, en vigueur depuis le 26 déc. 2020 (RO 2025 116).
-[^24]: RS 0.822.727.3
-[^25]: Anciennement Norme A2.5
-[^26]: RS 0.747.323.1
-[^27]: Introduite par le ch. I A des Am. adoptés par la Commission tripartite spéciale le 11 avr. 2014, en vigueur depuis le 18 janv. 2017 (RO 2017 3663).
-[^28]: Nouvelle teneur selon le ch. III des Am. adoptés par la Commission tripartite spéciale le 27 avr. 2018, en vigueur depuis le 26 déc. 2020 (RO 2025 116).
-[^29]: Introduit par le ch. I B des Am. adoptés par la Commission tripartite spéciale le 11 avr. 2014, en vigueur depuis le 18 janv. 2017 (RO 2017 3663).
-[^30]: RS 0.747.363.33
-[^31]: Anciennement Norme A4.2
-[^32]: Introduit par le ch. II A des Am. adoptés par la Commission tripartite spéciale le 11 avr. 2014, en vigueur depuis le 18 janv. 2017 (RO 2017 3663).
-[^33]: Introduit par le ch. II A des Am. adoptés par la Commission tripartite spéciale le 11 avr. 2014, en vigueur depuis le 18 janv. 2017 (RO 2017 3663).
-[^34]: Introduit par le ch. II A des Am. adoptés par la Commission tripartite spéciale le 11 avr. 2014, en vigueur depuis le 18 janv. 2017 (RO 2017 3663).
-[^35]: Introduit par le ch. II A des Am. adoptés par la Commission tripartite spéciale le 11 avr. 2014, en vigueur depuis le 18 janv. 2017 (RO 2017 3663).
-[^36]: Introduit par le ch. II A des Am. adoptés par la Commission tripartite spéciale le 11 avr. 2014, en vigueur depuis le 18 janv. 2017 (RO 2017 3663).
-[^37]: Introduit par le ch. II A des Am. adoptés par la Commission tripartite spéciale le 11 avr. 2014, en vigueur depuis le 18 janv. 2017 (RO 2017 3663).
-[^38]: Introduite par le ch. II A des Am. adoptés par la Commission tripartite spéciale le 11 avr. 2014, en vigueur depuis le 18 janv. 2017 (RO 2017 3663).
-[^39]: Anciennement B4.2
-[^40]: Anciennement Norme A4.2
-[^41]: Introduit par le ch. II B des Am. adoptés par la Commission tripartite spéciale le 11 avr. 2014, en vigueur depuis le 18 janv. 2017 (RO 2017 3663).
-[^42]: Phrase introduite par le ch. I des Am. adoptés par la Commission tripartite spéciale le 10 fév. 2016, en vigueur depuis le 8 janv. 2019 (RO 2018 5435).
-[^43]: Introduite par le ch. I des Am. adoptés par la Commission tripartite spéciale le 10 fév. 2016, en vigueur depuis le 8 janv. 2019 (RO 2018 5435).
-[^44]: RS 0.822.721.9
-[^45]: Introduite par le ch. I des Am. adoptés par la Commission tripartite spéciale le 10 fév. 2016, en vigueur depuis le 8 janv. 2019 (RO 2018 5435).
-[^46]: Anciennement par. 4.
-[^47]: Introduit par le ch. II des Am. adoptés par la Commission tripartite spéciale le 10 fév. 2016, en vigueur depuis le 8 janv. 2019 (RO 2018 5435).
-[^48]: Pour les navires couverts par les dispositions transitoires concernant le jaugeage adoptées par l’OMI, la jauge brute est celle qui est indiquée dans la rubrique OBSERVATIONS du Certificat international de jaugeage des navires (1969). (Art. II.1 c) de la Conv.).
-[^49]: Armateur désigne le propriétaire du navire ou une autre entité ou personne, telle que le gérant, l’agent ou l’affréteur coque nue, à laquelle le propriétaire a confié la responsabilité de l’exploitation du navire et qui, en assumant cette responsabilité, a accepté de se charger des tâches et obligations incombant aux armateurs aux termes de la présente Conv., indépendamment du fait que d’autres entités ou personnes s’acquittent en son nom de certaines de ces tâches ou responsabilités. (Art. II.1 j) de la Conv.).
-[^50]: Armateur désigne le propriétaire du navire ou une autre entité ou personne, telle que le gérant, l’agent ou l’affréteur coque nue, à laquelle le propriétaire a confié la responsabilité de l’exploitation du navire et qui, en assumant cette responsabilité, a accepté de se charger des tâches et obligations incombant aux armateurs aux termes de la présente Conv., indépendamment du fait que d’autres entités ou personnes s’acquittent en son nom de certaines de ces tâches ou responsabilités. (Art. II.1 j) de la Conv.).
-[^51]: Pour les navires couverts par les dispositions transitoires concernant le jaugeage adoptées par l’OMI, la jauge brute est celle qui est indiquée dans la rubrique OBSERVATIONS du Certificat international de jaugeage des navires (1969). (Art. II.1 c) de la Conv.).
-[^52]: Armateur désigne le propriétaire du navire ou une autre entité ou personne, telle que le gérant, l’agent ou l’affréteur coque nue, à laquelle le propriétaire a confié la responsabilité de l’exploitation du navire et qui, en assumant cette responsabilité, a accepté de se charger des tâches et obligations incombant aux armateurs aux termes de la présente Conv., indépendamment du fait que d’autres entités ou personnes s’acquittent en son nom de certaines de ces tâches ou responsabilités. (Art. II.1 j) de la Conv.).
+[^22]: Nouvelle teneur selon le ch. I des Am. adoptés par la Commission tripartite spéciale le 13 mai 2022, en vigueur depuis le 23 déc. 2024 (RO 2025 117).
+[^23]: Introduit par le ch. I des Am. adoptés par la Commission tripartite spéciale le 27 avr. 2018, en vigueur depuis le 26 déc. 2020 (RO 2025 116).
+[^24]: Introduit par le ch. II des Am. adoptés par la Commission tripartite spéciale le 27 avr. 2018, en vigueur depuis le 26 déc. 2020 (RO 2025 116).
+[^25]: RS 0.822.727.3
+[^26]: Anciennement Norme A2.5
+[^27]: RS 0.747.323.1
+[^28]: Introduit par le ch. II des Am. adoptés par la Commission tripartite spéciale le 13 mai 2022, en vigueur depuis le 23 déc. 2024 (RO 2025 117).
+[^29]: Anciennement par. 9
+[^30]: Introduite par le ch. I A des Am. adoptés par la Commission tripartite spéciale le 11 avr. 2014, en vigueur depuis le 18 janv. 2017 (RO 2017 3663).
+[^31]: Nouvelle teneur selon le ch. III des Am. adoptés par la Commission tripartite spéciale le 27 avr. 2018, en vigueur depuis le 26 déc. 2020 (RO 2025 116).
+[^32]: Introduit par le ch. I B des Am. adoptés par la Commission tripartite spéciale le 11 avr. 2014, en vigueur depuis le 18 janv. 2017 (RO 2017 3663).
+[^33]: RS 0.747.363.33
+[^34]: Nouvelle teneur selon le ch. III des Am. adoptés par la Commission tripartite spéciale le 13 mai 2022, en vigueur depuis le 23 déc. 2024 (RO 2025 117).
+[^35]: Nouvelle teneur selon le ch. III des Am. adoptés par la Commission tripartite spéciale le 13 mai 2022, en vigueur depuis le 23 déc. 2024 (RO 2025 117).
+[^36]: Introduit par le ch. III des Am. adoptés par la Commission tripartite spéciale le 13 mai 2022, en vigueur depuis le 23 déc. 2024 (RO 2025 117).
+[^37]: Nouvelle teneur selon le ch. IV des Am. adoptés par la Commission tripartite spéciale le 13 mai 2022, en vigueur depuis le 23 déc. 2024 (RO 2025 117).
+[^38]: Nouvelle teneur selon le ch. IV des Am. adoptés par la Commission tripartite spéciale le 13 mai 2022, en vigueur depuis le 23 déc. 2024 (RO 2025 117).
+[^39]: Nouvelle teneur selon le ch. IV des Am. adoptés par la Commission tripartite spéciale le 13 mai 2022, en vigueur depuis le 23 déc. 2024 (RO 2025 117).
+[^40]: Introduit par le ch. V des Am. adoptés par la Commission tripartite spéciale le 13 mai 2022, en vigueur depuis le 23 déc. 2024 (RO 2025 117).
+[^41]: Introduit par le ch. V des Am. adoptés par la Commission tripartite spéciale le 13 mai 2022, en vigueur depuis le 23 déc. 2024 (RO 2025 117).
+[^42]: Introduit par le ch. V des Am. adoptés par la Commission tripartite spéciale le 13 mai 2022, en vigueur depuis le 23 déc. 2024 (RO 2025 117).
+[^43]: Introduit par le ch. V des Am. adoptés par la Commission tripartite spéciale le 13 mai 2022, en vigueur depuis le 23 déc. 2024 (RO 2025 117).
+[^44]: Nouvelle teneur selon le ch. V des Am. adoptés par la Commission tripartite spéciale le 13 mai 2022, en vigueur depuis le 23 déc. 2024 (RO 2025 117).
+[^45]: Anciennement Norme A4.2
+[^46]: Introduit par le ch. II A des Am. adoptés par la Commission tripartite spéciale le 11 avr. 2014, en vigueur depuis le 18 janv. 2017 (RO 2017 3663).
+[^47]: Introduit par le ch. II A des Am. adoptés par la Commission tripartite spéciale le 11 avr. 2014, en vigueur depuis le 18 janv. 2017 (RO 2017 3663).
+[^48]: Introduit par le ch. II A des Am. adoptés par la Commission tripartite spéciale le 11 avr. 2014, en vigueur depuis le 18 janv. 2017 (RO 2017 3663).
+[^49]: Introduit par le ch. II A des Am. adoptés par la Commission tripartite spéciale le 11 avr. 2014, en vigueur depuis le 18 janv. 2017 (RO 2017 3663).
+[^50]: Introduit par le ch. II A des Am. adoptés par la Commission tripartite spéciale le 11 avr. 2014, en vigueur depuis le 18 janv. 2017 (RO 2017 3663).
+[^51]: Introduit par le ch. II A des Am. adoptés par la Commission tripartite spéciale le 11 avr. 2014, en vigueur depuis le 18 janv. 2017 (RO 2017 3663).
+[^52]: Introduite par le ch. II A des Am. adoptés par la Commission tripartite spéciale le 11 avr. 2014, en vigueur depuis le 18 janv. 2017 (RO 2017 3663).
+[^53]: Anciennement B4.2
+[^54]: Anciennement Norme A4.2
+[^55]: Introduit par le ch. II B des Am. adoptés par la Commission tripartite spéciale le 11 avr. 2014, en vigueur depuis le 18 janv. 2017 (RO 2017 3663).
+[^56]: Nouvelle teneur selon le ch. VI des Am. adoptés par la Commission tripartite spéciale le 13 mai 2022, en vigueur depuis le 23 déc. 2024 (RO 2025 117).
+[^57]: Nouvelle teneur selon le ch. VI des Am. adoptés par la Commission tripartite spéciale le 13 mai 2022, en vigueur depuis le 23 déc. 2024 (RO 2025 117).
+[^58]: Introduit par le ch. VI des Am. adoptés par la Commission tripartite spéciale le 13 mai 2022, en vigueur depuis le 23 déc. 2024 (RO 2025 117).
+[^59]: Anciennement al. a)
+[^60]: Anciennement al. b)
+[^61]: Anciennement al. c)
+[^62]: Phrase introduite par le ch. I des Am. adoptés par la Commission tripartite spéciale le 10 fév. 2016, en vigueur depuis le 8 janv. 2019 (RO 2018 5435).
+[^63]: Introduite par le ch. I des Am. adoptés par la Commission tripartite spéciale le 10 fév. 2016, en vigueur depuis le 8 janv. 2019 (RO 2018 5435).
+[^64]: RS 0.822.721.9
+[^65]: Introduit par le ch. VI des Am. adoptés par la Commission tripartite spéciale le 13 mai 2022, en vigueur depuis le 23 déc. 2024 (RO 2025 117).
+[^66]: Introduit par le ch. VI des Am. adoptés par la Commission tripartite spéciale le 13 mai 2022, en vigueur depuis le 23 déc. 2024 (RO 2025 117).
+[^67]: Introduite par le ch. I des Am. adoptés par la Commission tripartite spéciale le 10 fév. 2016, en vigueur depuis le 8 janv. 2019 (RO 2018 5435).
+[^68]: Introduit par le ch. III des Am. adoptés par la Commission tripartite spéciale le 13 mai 2022, en vigueur depuis le 23 déc. 2024 (RO 2025 117).
+[^69]: Anciennement par. 5
+[^70]: Anciennement par. 6
+[^71]: Anciennement par. 7
+[^72]: Anciennement par. 8
+[^73]: Anciennement par. 4.
+[^74]: Introduit par le ch. II des Am. adoptés par la Commission tripartite spéciale le 10 fév. 2016, en vigueur depuis le 8 janv. 2019 (RO 2018 5435).
+[^75]: Pour les navires couverts par les dispositions transitoires concernant le jaugeage adoptées par l’OMI, la jauge brute est celle qui est indiquée dans la rubrique OBSERVATIONS du Certificat international de jaugeage des navires (1969). (Art. II.1 c) de la Conv.).
+[^76]: Armateur désigne le propriétaire du navire ou une autre entité ou personne, telle que le gérant, l’agent ou l’affréteur coque nue, à laquelle le propriétaire a confié la responsabilité de l’exploitation du navire et qui, en assumant cette responsabilité, a accepté de se charger des tâches et obligations incombant aux armateurs aux termes de la présente Conv., indépendamment du fait que d’autres entités ou personnes s’acquittent en son nom de certaines de ces tâches ou responsabilités. (Art. II.1 j) de la Conv.).
+[^77]: Armateur désigne le propriétaire du navire ou une autre entité ou personne, telle que le gérant, l’agent ou l’affréteur coque nue, à laquelle le propriétaire a confié la responsabilité de l’exploitation du navire et qui, en assumant cette responsabilité, a accepté de se charger des tâches et obligations incombant aux armateurs aux termes de la présente Conv., indépendamment du fait que d’autres entités ou personnes s’acquittent en son nom de certaines de ces tâches ou responsabilités. (Art. II.1 j) de la Conv.).
+[^78]: Pour les navires couverts par les dispositions transitoires concernant le jaugeage adoptées par l’OMI, la jauge brute est celle qui est indiquée dans la rubrique OBSERVATIONS du Certificat international de jaugeage des navires (1969). (Art. II.1 c) de la Conv.).
+[^79]: Armateur désigne le propriétaire du navire ou une autre entité ou personne, telle que le gérant, l’agent ou l’affréteur coque nue, à laquelle le propriétaire a confié la responsabilité de l’exploitation du navire et qui, en assumant cette responsabilité, a accepté de se charger des tâches et obligations incombant aux armateurs aux termes de la présente Conv., indépendamment du fait que d’autres entités ou personnes s’acquittent en son nom de certaines de ces tâches ou responsabilités. (Art. II.1 j) de la Conv.).
