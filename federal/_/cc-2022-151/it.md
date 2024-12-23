@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordinanza del 4 marzo 2022 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2024-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20241213/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20241213-it-xml-2.xml"
+version: "2024-12-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20241224/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20241224-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti in relazione <br>alla situazione in Ucraina
 
-del 4 marzo 2022 (Stato 13 dicembre 2024)
+del 4 marzo 2022 (Stato 24 dicembre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -343,7 +343,7 @@ I divieti di cui ai capoversi 1 e 2 non si applicano alla vendita, alla fornitur
 - a.[^88] per il trasporto di petrolio e gas naturale, compresi prodotti derivanti dalla raffinazione del petrolio, dalla Federazione Russa, o attraverso la Federazione Russa, in Svizzera o nello SEE; o
 - b. per la prevenzione o mitigazione urgente di un evento che potrebbe avere conseguenze gravi e rilevanti sulla salute e sulla sicurezza delle persone o sull’ambiente.
 
-<sup>4</sup> ...[^89]
+<sup>4</sup> …[^89]
 
 <sup>5</sup>
 
@@ -701,7 +701,7 @@ Il divieto di cui al capoverso 2 non si applica quando la fornitura di averi o l
 
 - a. per lo svolgimento di attività umanitarie o di aiuto alla popolazione civile in relazione alla situazione in Ucraina da parte di organismi pubblici o di imprese e organizzazioni che ricevono un finanziamento dalla Confederazione per svolgere attività umanitarie o fornire aiuto alla popolazione civile;
 - b. per lo svolgimento delle attività ufficiali delle rappresentanze diplomatiche o consolari della Svizzera e l’adempimento di missioni ufficiali della Confederazione; oppure
-- [tab] c.[^158]... .[^159]
+- c.[^158] …[^159]
 
 <sup>3bis</sup>
 
@@ -1031,7 +1031,7 @@ Se non altrimenti vietato, il divieto di cui al capoverso 1 non si applica:[^221
 - e.[^224] alle transazioni necessarie per l’acquisto, l’importazione o il trasporto, diretti o indiretti, di petrolio, compresi i prodotti derivanti dalla raffinazione del petrolio, dalla Federazione Russa o attraverso la Federazione Russa;
 - f.[^225] alle transazioni necessarie per l’acquisto, l’importazione o il trasporto di prodotti farmaceutici, dispositivi medici e prodotti agricoli e alimentari, compresi il frumento e i concimi;
 - g.[^226] alle transazioni necessarie per garantire l’accesso a procedimenti giudiziari, amministrativi o arbitrali in Svizzera o in uno Stato membro del SEE o per il riconoscimento o l’esecuzione di una sentenza o di un lodo arbitrale resi in Svizzera o in uno Stato membro del SEE;
-- h.[^227] ...
+- h.[^227] …
 
 <sup>3</sup>
 
@@ -1229,7 +1229,7 @@ I divieti di cui ai capoversi 1<sup>bis</sup>–1<sup>quater</sup> non si applic
 - b. la prevenzione o la mitigazione urgente di un evento che potrebbe avere conseguenze gravi e rilevanti sulla salute e sulla sicurezza delle persone o sull’ambiente;
 - c. gestire le catastrofi naturali.[^264]
 
-<sup>2quater</sup> ...[^265]
+<sup>2quater</sup> …[^265]
 
 <sup>3</sup>
 
@@ -1530,7 +1530,7 @@ L’ordinanza del 27 agosto 2014[^326] che istituisce provvedimenti in relazione
 
 <sup>4</sup> In deroga ai divieti di cui agli articoli 4 capoversi 1 e 2 e 5 capoversi 1 e 2, la SECO autorizza le domande presentate entro l’8 maggio 2022 per attività destinate a fini civili e a destinatari finali civili basate su contratti conclusi prima del 5 marzo 2022. I destinatari finali di cui all’allegato 2 rientrano in questa disposizione se le attività per cui fanno domanda sono di natura esclusivamente civile.
 
-<sup>5</sup> a <sup>7</sup> ...[^327]
+<sup>5</sup> a <sup>7</sup> …[^327]
 
 <sup>8</sup> L’articolo 14*a*capoversi 1 e 2[^328] non si applica agli affari concordati in via contrattuale prima del 26 marzo 2022 ed eseguiti entro il 17 giugno 2022.[^329]
 
@@ -1541,41 +1541,41 @@ L’ordinanza del 27 agosto 2014[^326] che istituisce provvedimenti in relazione
 L’articolo 11*a* non si applica agli affari riguardanti:
 
 - a. i beni di cui all’allegato 23 numero 2, se l’affare è stato concordato prima del 1° febbraio 2024 ed eseguito entro il 1° giugno 2024;
-- b. i beni di cui all’allegato 23 numero 3, se l’affare è stato concordato prima del 17 ottobre 2024 ed eseguito entro il 17 gennaio 2025;[^331]
-- c. [^332] i beni della voce di tariffa doganale 2602, se l’affare è stato concordato prima del 17 ottobre 2024 ed eseguito entro il 17 novembre 2024;
-- d. [^333] i beni delle voci di tariffa doganale 8481 80 e 8708 99, se l’affare è stato concordato prima del 17 ottobre 2024 ed eseguito entro il 14 gennaio 2025.
+- b. i beni di cui all’allegato 23 numero 3, se l’affare è stato concordato prima del 17 ottobre 2024 ed eseguito entro il 17 gennaio 2025;
+- c. i beni della voce di tariffa doganale 2602, se l’affare è stato concordato prima del 17 ottobre 2024 ed eseguito entro il 17 novembre 2024;
+- d. i beni delle voci di tariffa doganale 8481 80 e 8708 99, se l’affare è stato concordato prima del 17 ottobre 2024 ed eseguito entro il 14 gennaio 2025.[^331]
 
-<sup>11</sup> ...[^334]
+<sup>11</sup> …[^332]
 
-<sup>12</sup> e <sup>13</sup> …[^335]
+<sup>12</sup> e <sup>13</sup> …[^333]
 
-<sup>14</sup> L’articolo 28*c* capoverso 1 non si applica agli affari concordati in via contrattuale prima del 28 aprile 2022 ed eseguiti entro il 29 ottobre 2022.[^336]
+<sup>14</sup> L’articolo 28*c* capoverso 1 non si applica agli affari concordati in via contrattuale prima del 28 aprile 2022 ed eseguiti entro il 29 ottobre 2022.[^334]
 
 <sup>15</sup>
 
 L’articolo *12a*capoversi 1 e 2 non si applica:
 
 - a. agli affari riguardanti l’acquisto, l’importazione, il transito o il trasporto di merci della voce di tariffa 2709 00 concordati in via contrattuale prima del 30 giugno 2022 ed eseguiti entro il 5 dicembre 2022, e alle operazioni una tantum per consegna a breve termine dello stesso contenuto eseguite entro il 5 dicembre 2022, a condizione che i contratti esistenti siano notificati alla SECO entro il 21 luglio 2022 e le operazioni una tantum per consegna a breve termine siano notificate alla SECO entro 10 giorni dal completamento;
-- b. agli affari riguardanti l’acquisto, l’importazione, il transito o il trasporto di merci della voce di tariffa 2710 concordati in via contrattuale prima del 30 giugno 2022 ed eseguiti entro il 5 febbraio 2023, e alle operazioni una tantum per consegna a breve termine dello stesso contenuto eseguite entro il 5 febbraio 2023, a condizione che i contratti esistenti siano notificati alla SECO entro il 21 luglio 2022 e le operazioni una tantum per consegna a breve termine siano notificate alla SECO entro 10 giorni dal completamento.[^337]
+- b. agli affari riguardanti l’acquisto, l’importazione, il transito o il trasporto di merci della voce di tariffa 2710 concordati in via contrattuale prima del 30 giugno 2022 ed eseguiti entro il 5 febbraio 2023, e alle operazioni una tantum per consegna a breve termine dello stesso contenuto eseguite entro il 5 febbraio 2023, a condizione che i contratti esistenti siano notificati alla SECO entro il 21 luglio 2022 e le operazioni una tantum per consegna a breve termine siano notificate alla SECO entro 10 giorni dal completamento.[^335]
 
-<sup>16</sup> L’articolo 12*b* capoverso 1 non si applica agli affari concordati in via contrattuale prima del 30 giugno 2022 ed eseguiti entro il 5 dicembre 2022.[^338]
+<sup>16</sup> L’articolo 12*b* capoverso 1 non si applica agli affari concordati in via contrattuale prima del 30 giugno 2022 ed eseguiti entro il 5 dicembre 2022.[^336]
 
 <sup>17</sup>
 
 L’articolo 24*a* capoverso 1 non si applica:
 
 - a. all’accettazione dei pagamenti dovuti dalle banche, imprese o organizzazioni di cui all’articolo 24*a*capoverso 1 nell’ambito di contratti eseguiti prima del 15 maggio 2022;
-- b.[^339] alle transazioni, compresa la vendita, necessarie per la liquidazione, entro il 31 dicembre 2024, di una joint venture o di un istituto giuridico affine costituiti prima del 26 marzo 2022 e a cui partecipa una banca, un’impresa o un’organizzazione di cui all’articolo 24*a* capoverso 1.[^340]
+- b.[^337] alle transazioni, compresa la vendita, necessarie per la liquidazione, entro il 31 dicembre 2024, di una joint venture o di un istituto giuridico affine costituiti prima del 26 marzo 2022 e a cui partecipa una banca, un’impresa o un’organizzazione di cui all’articolo 24*a* capoverso 1.[^338]
 
-<sup>18</sup> L’articolo 28*d*capoverso 1 non si applica alle transazioni necessarie per porre fine entro il 31 luglio 2022 ai contratti stipulati prima del 28 aprile 2022 incompatibili con il presente articolo.[^341]
+<sup>18</sup> L’articolo 28*d*capoverso 1 non si applica alle transazioni necessarie per porre fine entro il 31 luglio 2022 ai contratti stipulati prima del 28 aprile 2022 incompatibili con il presente articolo.[^339]
 
-<sup>19</sup> ...[^342]
+<sup>19</sup> …[^340]
 
-<sup>20</sup> ...[^343]
+<sup>20</sup> …[^341]
 
-<sup>20bis</sup> ...[^344]
+<sup>20bis</sup> …[^342]
 
-<sup>21</sup> e <sup>23</sup>…[^345]
+<sup>21</sup> e <sup>23</sup>…[^343]
 
 <sup>24</sup>
 
@@ -1584,7 +1584,7 @@ L’articolo 12*b*capoverso 2 non si applica:
 - a. agli affari riguardanti la fornitura di servizi di ogni genere in relazione con il petrolio greggio della voce di tariffa doganale 2709 00 concordati in via contrattuale prima del 30 giugno 2022 ed eseguiti entro il 5 dicembre 2022;
 - b. agli affari riguardanti la fornitura di servizi di ogni genere in relazione con i prodotti petroliferi della voce di tariffa doganale 2710 concordati in via contrattuale prima del 30 giugno 2022 ed eseguiti entro il 5 febbraio 2023;
 - c. al pagamento, dopo il 5 dicembre 2022, per il petrolio greggio della voce di tariffa doganale 2709 00 di crediti assicurativi sulla base di contratti di assicurazione conclusi prima del 30 giugno 2022 a condizione che la copertura assicurativa sia cessata alla data del pagamento;
-- d. al pagamento, dopo il 5 febbraio 2023, per i prodotti petroliferi della voce di tariffa doganale 2710 di crediti assicurativi sulla base di contratti di assicurazione conclusi prima del 30 giugno 2022 a condizione che la copertura assicurativa sia cessata alla data del pagamento.[^346]
+- d. al pagamento, dopo il 5 febbraio 2023, per i prodotti petroliferi della voce di tariffa doganale 2710 di crediti assicurativi sulla base di contratti di assicurazione conclusi prima del 30 giugno 2022 a condizione che la copertura assicurativa sia cessata alla data del pagamento.[^344]
 
 <sup>25</sup>
 
@@ -1592,44 +1592,44 @@ L’articolo 12*b* capoversi 1 e 2 non si applica:
 
 - a. al trasporto del petrolio greggio della voce di tariffa doganale 2709 00, se il trasporto avviene entro il 5 dicembre 2022;
 - b. al trasporto dei prodotti petroliferi della voce di tariffa doganale 2710, se il trasporto avviene entro il 5 febbraio 2023;
-- c.[^347]
+- c.[^345]
   al trasporto di petrolio greggio e di prodotti petroliferi per un periodo di 90 giorni dopo una modifica dell’allegato 28 né alla fornitura di assistenza tecnica, di servizi di intermediazione e di servizi finanziari né alla concessione di mezzi finanziari in relazione con tale trasporto, se:
   - 1. le attività menzionate sono svolte sulla base di un contratto concluso prima della modifica dell’allegato 28, e
   - 2. il prezzo di acquisto non supera il limite massimo fissato nell’allegato 28 alla data di conclusione di tale contratto;
-- d.[^348] al trasporto di petrolio greggio della voce di tariffa doganale 2709 00 originario della Federazione Russa o proveniente dalla Federazione Russa caricato su una nave nel porto di carico prima del 16 dicembre 2022 e scaricato nel porto di destinazione finale prima del 19 gennaio 2023 e il cui prezzo di acquisto supera il limite massimo fissato nell’allegato 28;
-- e.[^349] agli scambi, all’intermediazione e al trasporto di prodotti petroliferi della voce di tariffa doganale 2710 originari della Federazione Russa o provenienti dalla Federazione Russa caricati su una nave nel porto di carico prima del 15 febbraio 2023 e scaricati nel porto di destinazione finale prima dell’11 aprile 2023 e il cui prezzo di acquisto supera il limite massimo fissato nell’allegato 28.[^350]
+- d.[^346] al trasporto di petrolio greggio della voce di tariffa doganale 2709 00 originario della Federazione Russa o proveniente dalla Federazione Russa caricato su una nave nel porto di carico prima del 16 dicembre 2022 e scaricato nel porto di destinazione finale prima del 19 gennaio 2023 e il cui prezzo di acquisto supera il limite massimo fissato nell’allegato 28;
+- e.[^347] agli scambi, all’intermediazione e al trasporto di prodotti petroliferi della voce di tariffa doganale 2710 originari della Federazione Russa o provenienti dalla Federazione Russa caricati su una nave nel porto di carico prima del 15 febbraio 2023 e scaricati nel porto di destinazione finale prima dell’11 aprile 2023 e il cui prezzo di acquisto supera il limite massimo fissato nell’allegato 28.[^348]
 
 <sup>26</sup>
 
 L’articolo 24*a* capoverso 1 non si applica:
 
 - a. all’accettazione dei pagamenti dovuti dall’organizzazione menzionata nell’allegato 15 al numero SSID 175-57347 nell’ambito di contratti eseguiti entro il 4 febbraio 2023;
-- b.[^351] ...
-- c.[^352] all’accettazione dei pagamenti dovuti dall’organizzazione menzionata nell’allegato 15 al numero SSID 175-59958 nell’ambito di contratti eseguiti entro il 26 aprile 2023;
-- d.[^353] ... .[^354]
+- b.[^349] …
+- c.[^350] all’accettazione dei pagamenti dovuti dall’organizzazione menzionata nell’allegato 15 al numero SSID 175-59958 nell’ambito di contratti eseguiti entro il 26 aprile 2023;
+- d.[^351] … .[^352]
 
-<sup>27</sup> ...[^355]
+<sup>27</sup> …[^353]
 
-<sup>28</sup> L’articolo 28*e* capoverso 1<sup>quater</sup> non si applica agli affari necessari per porre fine entro il 3 maggio 2024 ai contratti stipulati prima del 1° febbraio 2024 incompatibili con l’articolo 28*e*.[^356]
+<sup>28</sup> L’articolo 28*e* capoverso 1<sup>quater</sup> non si applica agli affari necessari per porre fine entro il 3 maggio 2024 ai contratti stipulati prima del 1° febbraio 2024 incompatibili con l’articolo 28*e*.[^354]
 
-<sup>29</sup> L’articolo 14*f*capoverso 1 non si applica agli affari concordati in via contrattuale prima del 1° febbraio 2024 ed eseguiti entro il 1° gennaio 2025 o i cui contratti sono scaduti, a seconda dell’evento che si verifica per primo.[^357]
+<sup>29</sup> L’articolo 14*f*capoverso 1 non si applica agli affari concordati in via contrattuale prima del 1° febbraio 2024 ed eseguiti entro il 1° gennaio 2025 o i cui contratti sono scaduti, a seconda dell’evento che si verifica per primo.[^355]
 
 <sup>30</sup>
 
 L’articolo 14*c* non si applica agli affari riguardanti:
 
-- a.[^358] i beni delle voci di tariffa doganale 2804 29 e 2845 40, se l’affare è stato concordato prima del 17 ottobre 2024 ed eseguito entro il 17 gennaio 2025;
-- b. i beni delle voci di tariffa doganale 2711 12, 2711 13, 2711 14, 2711 19 e 7202, se l’affare è stato concordato prima del 1° febbraio 2024 ed eseguito entro il 20 dicembre 2024.[^359]
+- a.[^356] i beni delle voci di tariffa doganale 2804 29 e 2845 40, se l’affare è stato concordato prima del 17 ottobre 2024 ed eseguito entro il 17 gennaio 2025;
+- b. i beni delle voci di tariffa doganale 2711 12, 2711 13, 2711 14, 2711 19 e 7202, se l’affare è stato concordato prima del 1° febbraio 2024 ed eseguito entro il 20 dicembre 2024.[^357]
 
-<sup>31</sup> L’articolo 14*g* capoverso 1 non si applica agli affari concordati in via contrattuale prima del 17 ottobre 2024 ed eseguiti entro il 26 giugno 2025 o i cui contratti sono scaduti, a seconda dell’evento che si verifica per primo.[^360]
+<sup>31</sup> L’articolo 14*g* capoverso 1 non si applica agli affari concordati in via contrattuale prima del 17 ottobre 2024 ed eseguiti entro il 26 giugno 2025 o i cui contratti sono scaduti, a seconda dell’evento che si verifica per primo.[^358]
 
-<sup>32</sup> L’articolo 10*a* non si applica agli affari concordati in via contrattuale prima del 17 ottobre 2024 ed eseguiti entro il 17 gennaio 2025.[^361]
+<sup>32</sup> L’articolo 10*a* non si applica agli affari concordati in via contrattuale prima del 17 ottobre 2024 ed eseguiti entro il 17 gennaio 2025.[^359]
 
-<sup>33</sup> L’articolo 12*f* capoverso 1 non si applica agli affari concordati in via contrattuale prima del 17 ottobre 2024 ed eseguiti entro il 14 aprile 2025.[^362]
+<sup>33</sup> L’articolo 12*f* capoverso 1 non si applica agli affari concordati in via contrattuale prima del 17 ottobre 2024 ed eseguiti entro il 14 aprile 2025.[^360]
 
-<sup>34</sup> L’articolo 12*e*capoversi 1 e 2 non si applica agli affari concordati in via contrattuale prima del 17 ottobre 2024 ed eseguiti entro il 17 gennaio 2025.[^363]
+<sup>34</sup> L’articolo 12*e*capoversi 1 e 2 non si applica agli affari concordati in via contrattuale prima del 17 ottobre 2024 ed eseguiti entro il 17 gennaio 2025.[^361]
 
-<sup>35</sup> L’articolo 27*a* capoverso 2 non si applica agli affari concordati in via contrattuale prima del 24 marzo 2024 con banche, imprese o organizzazioni di cui all’allegato 14*a* ed eseguiti entro il 19 gennaio 2025.[^364]
+<sup>35</sup> L’articolo 27*a* capoverso 2 non si applica agli affari concordati in via contrattuale prima del 24 marzo 2024 con banche, imprese o organizzazioni di cui all’allegato 14*a* ed eseguiti entro il 19 gennaio 2025.[^362]
 
 ###### Art. 36 Entrata in vigore
 
@@ -1639,17 +1639,17 @@ Allegato 1
 
 (art. 5 cpv. 1 e 2)
 
-# Beni per il rafforzamento militare e tecnologico o per lo sviluppo del settore della difesa e della sicurezza[^365]
+# Beni per il rafforzamento militare e tecnologico o per lo sviluppo del settore della difesa e della sicurezza[^363]
 
 Allegato 2
 
 (art. 6 cpv. 3 lett. a, 35 cpv. 4)
 
-# Destinatari finali secondo gli articoli 6 capoverso 3 lettera a e<br>35 capoverso 4[^366]
+# Destinatari finali secondo gli articoli 6 capoverso 3 lettera a e<br>35 capoverso 4[^364]
 
 Allegato 3
 
-(art. 9 cpv. 1–3 e 6<sup>bis</sup>–6<sup>quinquies</sup>, nonché 14*f*cpv. 1[^367])
+(art. 9 cpv. 1–3 e 6<sup>bis</sup>–6<sup>quinquies</sup>, nonché 14*f*cpv. 1[^365])
 
 # Beni per l’aviazione e l’industria spaziale
 
@@ -1959,43 +1959,43 @@ Allegato 8
 
 (art. 15 cpv. 1 e 4, 29 cpv. 1)
 
-# Persone fisiche soggette alle misure finanziarie e al divieto di entrata e di transito, nonché imprese e organizzazioni soggette alle misure finanziarie[^368]
+# Persone fisiche soggette alle misure finanziarie e al divieto di entrata e di transito, nonché imprese e organizzazioni soggette alle misure finanziarie[^366]
 
 Allegato 9
 
 (art. 18 cpv. 1 lett. a e b, 19 cpv. 3 lett. c)
 
-# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^369]
+# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^367]
 
 Allegato 10
 
 (art. 18 cpv. 2 lett. a e b)
 
-# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^370]
+# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^368]
 
 Allegato 11
 
 (art. 18 cpv. 2 lett. a e b)
 
-# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^371]
+# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^369]
 
 Allegato 12
 
 (art. 18 cpv. 3 lett. a)
 
-# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^372]
+# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^370]
 
 Allegato 13
 
 (art. 18 cpv. 3 lett. a)
 
-# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^373]
+# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^371]
 
 Allegato 14
 
 (art. 27)
 
-# Banche e altre organizzazioni soggette al divieto di fornire servizi specializzati di messaggistica finanziaria[^374]
+# Banche e altre organizzazioni soggette al divieto di fornire servizi specializzati di messaggistica finanziaria[^372]
 
 Allegato 14a
 
@@ -2009,7 +2009,7 @@ Allegato 15
 
 (art. 15 cpv. 9<sup>bis</sup>, 24*a* cpv. 1 lett. a e 2 lett. b e d, nonché 28*b* cpv. 2<sup>bis</sup>)
 
-# Banche e altre organizzazioni soggette al divieto di transazioni[^375]
+# Banche e altre organizzazioni soggette al divieto di transazioni[^373]
 
 Allegato 15a
 
@@ -2509,7 +2509,7 @@ Il divieto di cui all’articolo 14*b* si applica ai beni di lusso di valore sup
 
 Allegato 19
 
-(art. 9*b* cpv. 1 e 14*f* cpv. 1[^376])
+(art. 9*b* cpv. 1 e 14*f* cpv. 1[^374])
 
 # Carboturbi e additivi per carburanti
 
@@ -2783,7 +2783,7 @@ Allegato 23
 
 (art. 11*a* cpv. 1)
 
-# Beni per il rafforzamento dell’industria[^377]
+# Beni per il rafforzamento dell’industria[^375]
 
 Allegato 23a
 
@@ -2823,7 +2823,7 @@ Allegato 25
 
 (art. 29*b*)
 
-# Media russi[^378]
+# Media russi[^376]
 
 Allegato 26
 
@@ -2954,7 +2954,7 @@ Allegato 31
 
 (art. 14*f*cpv. 1 e 14*g* cpv. 1)
 
-# Beni ad alta priorità[^379]
+# Beni ad alta priorità[^377]
 
 Allegato 32
 
@@ -2990,7 +2990,7 @@ Allegato 33
 
 (art. 12*d* cpv. 1–6)
 
-# Navi soggette a restrizioni[^380]
+# Navi soggette a restrizioni[^378]
 
 [^1]: RS 101
 [^2]: RS 946.231
@@ -3323,52 +3323,50 @@ Allegato 33
 [^329]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
 [^330]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
 [^331]: Introdotto dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^332]: Introdotta dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^333]: Introdotta dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^334]: Introdotto dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^335]: Introdotti dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Abrogati dalla cifra I dell’O del 16 ago. 2023, con effetto dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^336]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^337]: Introdotto dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^332]: Introdotto dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^333]: Introdotti dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Abrogati dalla cifra I dell’O del 16 ago. 2023, con effetto dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^334]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^335]: Introdotto dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^336]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^337]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
 [^338]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^339]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^340]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^341]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^342]: Introdotto dalla cifra I dell’O del 29 giu. 2022 (RU 2022 381). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^343]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^344]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^345]: Introdotti dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Abrogati dalla cifra I dell’O del 16 ago. 2023, con effetto dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^346]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^347]: Nuovo testo giusta la cifra I dell’O del 16 dic. 2022, in vigore dal 16 dic. 2022 alle ore 18.00 (RU 2022 824).
-[^348]: Introdotta dalla cifra I dell’O del 16 dic. 2022 (RU 2022 824). Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^349]: Introdotta dalla cifra I dell’O del 15 feb. 2023, in vigore dal 15 feb. 2023 alle ore 18.00 (RU 2023 71).
-[^350]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^351]: Abrogata dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^352]: Introdotta dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^353]: Introdotta dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Abrogata dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^354]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^355]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^356]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^357]: Introdotto dalla cifra I dell’O del 31 gen. 2024 (RU 2024 51). Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^358]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^359]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^339]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^340]: Introdotto dalla cifra I dell’O del 29 giu. 2022 (RU 2022 381). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^341]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^342]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^343]: Introdotti dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Abrogati dalla cifra I dell’O del 16 ago. 2023, con effetto dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^344]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^345]: Nuovo testo giusta la cifra I dell’O del 16 dic. 2022, in vigore dal 16 dic. 2022 alle ore 18.00 (RU 2022 824).
+[^346]: Introdotta dalla cifra I dell’O del 16 dic. 2022 (RU 2022 824). Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^347]: Introdotta dalla cifra I dell’O del 15 feb. 2023, in vigore dal 15 feb. 2023 alle ore 18.00 (RU 2023 71).
+[^348]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^349]: Abrogata dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^350]: Introdotta dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^351]: Introdotta dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Abrogata dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^352]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^353]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^354]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^355]: Introdotto dalla cifra I dell’O del 31 gen. 2024 (RU 2024 51). Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^356]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^357]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^358]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^359]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
 [^360]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
 [^361]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
 [^362]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^363]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^364]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^365]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/769 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^366]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/769 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^367]: In vigore dal 20 mar. 2024.
-[^368]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/769 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^363]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/769 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^364]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/792 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^365]: In vigore dal 20 mar. 2024.
+[^366]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/792 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^367]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^368]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^369]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^370]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^371]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^372]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^373]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^374]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^375]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/708 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^376]: In vigore dal 20 mar. 2024.
-[^377]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/769 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^378]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/347 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^379]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/564 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^380]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/564 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^373]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/708 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^374]: In vigore dal 20 mar. 2024.
+[^375]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/769 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^376]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/347 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^377]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/564 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^378]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/792 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
