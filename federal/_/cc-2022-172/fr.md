@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/172"
 title: "Ordonnance du 16 mars 2022 instituant des mesures à l’encontre du Bélarus"
 lang: "fr"
-version: "2024-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/172/20241031/fr/xml/fedlex-data-admin-ch-eli-cc-2022-172-20241031-fr-xml-5.xml"
+version: "2024-12-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/172/20241224/fr/xml/fedlex-data-admin-ch-eli-cc-2022-172-20241224-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures à l’encontre du Bélarus
 
-du 16 mars 2022 (État le 31 octobre 2024)
+du 16 mars 2022 (État le 24 décembre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -705,8 +705,6 @@ Le SECO peut, jusqu’au 31 mars 2025 et après avoir consulté les services com
 # Section 4b[^58] <br>Dommages-intérêts et protection des personnes et entités suisses
 
 ###### Art. 27c
-
-<sup>1</sup>
 
 Les ressortissants suisses, les personnes physiques résidant en Suisse et les personnes morales, entités et organismes établis en Suisse ont le droit, dans le cadre d’une procédure judiciaire engagée auprès des tribunaux suisses compétents, d’exiger des dommages-intérêts pour les frais, y compris les frais de justice, qu’ils ont supportés à la suite de demandes produites devant des tribunaux d’États tiers par les personnes, entreprises et entités mentionnées ci-après, en rapport avec tout contrat ou toute opération dont l’exécution a été empêchée ou affectée, directement ou indirectement, par des mesures instituées en vertu de la présente ordonnance, à condition que la personne concernée n’ait pas accès à un recours effectif devant la juridiction compétente:
 
@@ -1731,7 +1729,7 @@ Logiciels de conception et de fabrication utilisés dans les domaines de l’arc
 [^77]: Le contenu de la présente annexe est publié au RO et au RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: «hyperlink -f %URL» > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^78]: La présente annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
 [^79]: Le contenu de la présente annexe est publié au RO et au RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: «hyperlink -f %URL» > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^80]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/413 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^80]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/791 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^81]: La présente annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
 [^82]: La présente annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
 [^83]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: «hyperlink -f %URL» > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
