@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 153.840"
 title: "Reglement betreffend die Erhebung von Verwaltungsgebühren"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20153.840/versions/4935/show_as_json"
+version: "2024-12-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20153.840/versions/6491/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5021"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement betreffend die Erhebung von Verwaltungsgebühren
 
 (Verwaltungsgebührenreglement)
 
-Vom 15. Juni 2020 (Stand 1. Juli 2020)
+Vom 15. Juni 2020 (Stand 26. Dezember 2024)
 
 Der Gemeinderat Bettingen,
 
@@ -99,23 +99,29 @@ beschliesst:
 |  | Art der Gebühr | Gebühr |
 |---|---|---|
 | 1. | Arbeiten und Dienstleistungen des Aussendienstes pro Stunde und Mitarbeitenden | Fr. 90.00 |
-| 2. | Transport- und Spezialfahrzeuge inkl. Bedienung | Fr. 120.00 |
+| 2. | Fahrzeuge bedient pro Stunde: \* | Aufwand pro Stunde: \* |
+| 2.1 \* | Transportfahrzeug inkl. Bedienung | Fr. 110.00 |
+| 2.2 \* | Spezialfahrzeug inkl. Bedienung | Fr. 220.00 |
 | 3. | Hausnummern | Fr. 40.00 |
-| 4. | Materialbezug ab Werkhof | nach Aufwand |
-| 5. | Absperrmaterial und Signalisation - abgeholft ab Werkhof: |  |
-|  | 5.1 Miete | Fr. 10.00 |
-|  | 5.2 Depot | Fr. 30.00 |
-| 6. | Tischgarnituren zur Nutzung in Bettingen: |  |
-|  | 6.1 Miete pro Stück und Bestellung | Fr. 5.00 |
-|  | 6.2 Miete pro Stück und Bestellung inkl. Lieferung in Bettingen | Fr. 10.00 |
-| 7. | Tischgarnituren zur Nutzung in Riehen und Basel: |  |
-|  | 7.1 Miete pro Stück und Bestellung | Fr. 10.00 |
-|  | 7.2 Depot | Fr. 500.00 |
-| 8. | Partyzelt 3x4m pro Wochenende | Fr. 70.00 |
+| 4. \* | … | … |
+| 5. \* | … | … |
+| \* | … | … |
+| \* | … | … |
+| 6. \* | … | … |
+| \* | … | … |
+| \* | … | … |
+| 7. \* | … | … |
+| \* | … | … |
+| \* | … | … |
+| 8. \* | … | … |
 
-<sup>3</sup> Die Ansätze der Gebühren für die Inanspruchnahme des öffentlichen Raums richten sich nach der Verordnung zum Allmendgebührengesetz vom 26. November 2002.
+<sup>3</sup> Die Ansätze der Gebühren für die Inanspruchnahme des öffentlichen Raums richten sich nach der Gebührenverordnung zum Gesetz über die Nutzung des öffentlichen Raumes (GebV NöRG) vom 1. November 2022[^5]. \*
 
-<sup>4</sup> Der Verkauf von Tageskarten Gemeinde der SBB durch die Gemeindeverwaltung wird in einem separaten Gemeinderatsbeschluss geregelt.
+<sup>4</sup> … \*
+
+###### § 7 \* Gebührenzuschlag
+
+<sup>1</sup> Es können Zuschläge erhoben werden gemäss § 9 der kantonalen Verordnung über die Beglaubigungsgebühren sowie die Gebühren auf dem Gebiet der Einwohnerkontrolle und des Ausländerrechts (GVo) vom 4. Juni 2024[^6].
 
 *Schlussbestimmung*
 
@@ -128,14 +134,52 @@ KB 24.06.2020
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 15.06.2020 | 01.07.2020 | Erlass | Erstfassung | KB 24.06.2020 |
+| 16.12.2024 | 26.12.2024 | § 6 Abs. 2, Tabelle, "2." / "Art der Gebühr" | geändert | KB 21.12.2024 |
+| 16.12.2024 | 26.12.2024 | § 6 Abs. 2, Tabelle, "2." / "Gebühr" | geändert | KB 21.12.2024 |
+| 16.12.2024 | 26.12.2024 | § 6 Abs. 2, Tabelle, "2.1" | eingefügt | KB 21.12.2024 |
+| 16.12.2024 | 26.12.2024 | § 6 Abs. 2, Tabelle, "2.2" | eingefügt | KB 21.12.2024 |
+| 16.12.2024 | 26.12.2024 | § 6 Abs. 2, Tabelle, "4." | aufgehoben | KB 21.12.2024 |
+| 16.12.2024 | 26.12.2024 | § 6 Abs. 2, Tabelle, "5." | aufgehoben | KB 21.12.2024 |
+| 16.12.2024 | 26.12.2024 | § 6 Abs. 2, Tabelle, "" | aufgehoben | KB 21.12.2024 |
+| 16.12.2024 | 26.12.2024 | § 6 Abs. 2, Tabelle, "" | aufgehoben | KB 21.12.2024 |
+| 16.12.2024 | 26.12.2024 | § 6 Abs. 2, Tabelle, "6." | aufgehoben | KB 21.12.2024 |
+| 16.12.2024 | 26.12.2024 | § 6 Abs. 2, Tabelle, "" | aufgehoben | KB 21.12.2024 |
+| 16.12.2024 | 26.12.2024 | § 6 Abs. 2, Tabelle, "" | aufgehoben | KB 21.12.2024 |
+| 16.12.2024 | 26.12.2024 | § 6 Abs. 2, Tabelle, "7." | aufgehoben | KB 21.12.2024 |
+| 16.12.2024 | 26.12.2024 | § 6 Abs. 2, Tabelle, "" | aufgehoben | KB 21.12.2024 |
+| 16.12.2024 | 26.12.2024 | § 6 Abs. 2, Tabelle, "" | aufgehoben | KB 21.12.2024 |
+| 16.12.2024 | 26.12.2024 | § 6 Abs. 2, Tabelle, "8." | aufgehoben | KB 21.12.2024 |
+| 16.12.2024 | 26.12.2024 | § 6 Abs. 3 | geändert | KB 21.12.2024 |
+| 16.12.2024 | 26.12.2024 | § 6 Abs. 4 | aufgehoben | KB 21.12.2024 |
+| 16.12.2024 | 26.12.2024 | § 7 | eingefügt | KB 21.12.2024 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.06.2020 | 01.07.2020 | Erstfassung | KB 24.06.2020 |
+| § 6 Abs. 2, Tabelle, "2." / "Art der Gebühr" | 16.12.2024 | 26.12.2024 | geändert | KB 21.12.2024 |
+| § 6 Abs. 2, Tabelle, "2." / "Gebühr" | 16.12.2024 | 26.12.2024 | geändert | KB 21.12.2024 |
+| § 6 Abs. 2, Tabelle, "2.1" | 16.12.2024 | 26.12.2024 | eingefügt | KB 21.12.2024 |
+| § 6 Abs. 2, Tabelle, "2.2" | 16.12.2024 | 26.12.2024 | eingefügt | KB 21.12.2024 |
+| § 6 Abs. 2, Tabelle, "4." | 16.12.2024 | 26.12.2024 | aufgehoben | KB 21.12.2024 |
+| § 6 Abs. 2, Tabelle, "5." | 16.12.2024 | 26.12.2024 | aufgehoben | KB 21.12.2024 |
+| § 6 Abs. 2, Tabelle, "" | 16.12.2024 | 26.12.2024 | aufgehoben | KB 21.12.2024 |
+| § 6 Abs. 2, Tabelle, "" | 16.12.2024 | 26.12.2024 | aufgehoben | KB 21.12.2024 |
+| § 6 Abs. 2, Tabelle, "6." | 16.12.2024 | 26.12.2024 | aufgehoben | KB 21.12.2024 |
+| § 6 Abs. 2, Tabelle, "" | 16.12.2024 | 26.12.2024 | aufgehoben | KB 21.12.2024 |
+| § 6 Abs. 2, Tabelle, "" | 16.12.2024 | 26.12.2024 | aufgehoben | KB 21.12.2024 |
+| § 6 Abs. 2, Tabelle, "7." | 16.12.2024 | 26.12.2024 | aufgehoben | KB 21.12.2024 |
+| § 6 Abs. 2, Tabelle, "" | 16.12.2024 | 26.12.2024 | aufgehoben | KB 21.12.2024 |
+| § 6 Abs. 2, Tabelle, "" | 16.12.2024 | 26.12.2024 | aufgehoben | KB 21.12.2024 |
+| § 6 Abs. 2, Tabelle, "8." | 16.12.2024 | 26.12.2024 | aufgehoben | KB 21.12.2024 |
+| § 6 Abs. 3 | 16.12.2024 | 26.12.2024 | geändert | KB 21.12.2024 |
+| § 6 Abs. 4 | 16.12.2024 | 26.12.2024 | aufgehoben | KB 21.12.2024 |
+| § 7 | 16.12.2024 | 26.12.2024 | eingefügt | KB 21.12.2024 |
 
 [^1]: SG 111.100
 [^2]: SG 153.800
 [^3]: SG 122.200
 [^4]: BeE 111.100
+[^5]: SG 724.910
+[^6]: SG 519.400
