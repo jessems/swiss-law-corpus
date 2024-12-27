@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convention du 28 mai 1999 pour l'unification de certaines règles relatives au transport aérien international"
 lang: "fr"
-version: "2024-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20240813/fr/xml/fedlex-data-admin-ch-eli-cc-2005-566-20240813-fr-xml-2.xml"
+version: "2024-12-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20241228/fr/xml/fedlex-data-admin-ch-eli-cc-2005-566-20241228-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 7 juillet 2005
 
 Entrée en vigueur pour la Suisse le 5 septembre 2005
 
-(État le 13 août 2024)
+(État le 28 décembre 2024)
 
 Les États parties à la présente Convention,
 
@@ -206,22 +206,22 @@ Dans le cas où il fait la preuve que la négligence ou un autre acte ou omissio
 
 ###### Art. 21 Indemnisation en cas de mort ou de lésion subie par le passager
 
-<sup>1</sup> Pour les dommages visés au par. 1 de l’art. 17 et ne dépassant pas 113 100[^4] droits de tirage spéciaux par passager, le transporteur ne peut exclure ou limiter sa responsabilité.
+<sup>1</sup> Pour les dommages visés au par. 1 de l’art. 17 et ne dépassant pas 151 880 droits de tirage spéciaux par passager[^4], le transporteur ne peut exclure ou limiter sa responsabilité.
 
 <sup>2</sup>
 
-Le transporteur n’est pas responsable des dommages visés au par. 1 de l’art. 17 dans la mesure où ils dépassent 113 100[^5] droits de tirage spéciaux par passager, s’il prouve:
+Le transporteur n’est pas responsable des dommages visés au par. 1 de l’art. 17 dans la mesure où ils dépassent 151 880 droits de tirage spéciaux par passager[^5], s’il prouve:
 
 - a) que le dommage n’est pas dû à la négligence ou à un autre acte ou omission préjudiciable du transporteur, de ses préposés ou de ses mandataires, ou
 - b) que ces dommages résultent uniquement de la négligence ou d’un autre acte ou omission préjudiciable d’un tiers.
 
 ###### Art. 22 Limites de responsabilité relatives aux retards, aux bagages et aux marchandises
 
-<sup>1</sup> En cas de dommage subi par des passagers résultant d’un retard, aux termes de l’art. 19, la responsabilité du transporteur est limitée à la somme de 4694[^6] droits de tirage spéciaux par passager.
+<sup>1</sup> En cas de dommage subi par des passagers résultant d’un retard, aux termes de l’art. 19, la responsabilité du transporteur est limitée à la somme de 6 303 droits de tirage spéciaux par passager[^6].
 
-<sup>2</sup> Dans le transport de bagages, la responsabilité du transporteur en cas de destruction, perte, avarie ou retard est limitée à la somme de 1131[^7] droits de tirage spéciaux par passager, sauf déclaration spéciale d’intérêt à la livraison faite par le passager au moment de la remise des bagages enregistrés au transporteur et moyennant le paiement éventuel d’une somme supplémentaire. Dans ce cas, le transporteur sera tenu de payer jusqu’à concurrence de la somme déclarée, à moins qu’il prouve qu’elle est supérieure à l’intérêt réel du passager à la livraison.
+<sup>2</sup> Dans le transport de bagages, la responsabilité du transporteur en cas de destruction, perte, avarie ou retard est limitée à la somme de 1 519 droits de tirage spéciaux par passager[^7], sauf déclaration spéciale d’intérêt à la livraison faite par le passager au moment de la remise des bagages enregistrés au transporteur et moyennant le paiement éventuel d’une somme supplémentaire. Dans ce cas, le transporteur sera tenu de payer jusqu’à concurrence de la somme déclarée, à moins qu’il prouve qu’elle est supérieure à l’intérêt réel du passager à la livraison.
 
-<sup>3</sup> Dans le transport de marchandises, la responsabilité du transporteur, en cas de destruction, de perte, d’avarie ou de retard, est limitée à la somme de 19[^8] droits de tirage spéciaux par kilogramme, sauf déclaration spéciale d’intérêt à la livraison faite par l’expéditeur au moment de la remise du colis au transporteur et moyennant le paiement d’une somme supplémentaire éventuelle. Dans ce cas, le transporteur sera tenu de payer jusqu’à concurrence de la somme déclarée, à moins qu’il prouve qu’elle est supérieure à l’intérêt réel de l’expéditeur à la livraison.
+<sup>3</sup> Dans le transport de marchandises, la responsabilité du transporteur, en cas de destruction, de perte, d’avarie ou de retard, est limitée à la somme de 26 droits de tirage spéciaux par kilogramme[^8], sauf déclaration spéciale d’intérêt à la livraison faite par l’expéditeur au moment de la remise du colis au transporteur et moyennant le paiement d’une somme supplémentaire éventuelle. Dans ce cas, le transporteur sera tenu de payer jusqu’à concurrence de la somme déclarée, à moins qu’il prouve qu’elle est supérieure à l’intérêt réel de l’expéditeur à la livraison.
 
 <sup>4</sup> En cas de destruction, de perte, d’avarie ou de retard d’une partie des marchandises, ou de tout objet qui y est contenu, seul le poids total du ou des colis dont il s’agit est pris en considération pour déterminer la limite de responsabilité du transporteur. Toutefois, lorsque la destruction, la perte, l’avarie ou le retard d’une partie des marchandises, ou d’un objet qui y est contenu, affecte la valeur d’autres colis couverts par la même lettre de transport aérien ou par le même récépissé ou, en l’absence de ces documents, par les mêmes indications consignées par les autres moyens visés à l’art. 4, par. 2, le poids total de ces colis doit être pris en considération pour déterminer la limite de responsabilité.
 
@@ -624,11 +624,11 @@ Champ d’application le 13 août 2024
 [^1]: RO 2005 4393
 [^2]: RS 0.748.410
 [^3]: RS 0.748.0
-[^4]: Nouvelle limite de responsabilité selon la mod. du 4 nov. 2009, en vigueur depuis le 30 déc. 2009 (RO 2010 63).
-[^5]: Nouvelle limite de responsabilité selon la mod. du 4 nov. 2009, en vigueur depuis le 30 déc. 2009 (RO 2010 63).
-[^6]: Nouvelle limite de responsabilité selon la mod. du 4 nov. 2009, en vigueur depuis le 30 déc. 2009 (RO 2010 63).
-[^7]: Nouvelle limite de responsabilité selon la mod. du 4 nov. 2009, en vigueur depuis le 30 déc. 2009 (RO 2010 63).
-[^8]: Nouvelle limite de responsabilité selon la mod. du 4 nov. 2009, en vigueur depuis le 30 déc. 2009 (RO 2010 63).
+[^4]: Nouvelle limite de responsabilité selon la mod. du 16 oct. 2024, en vigueur depuis le 28 déc. 2024 (RO 2026 106).
+[^5]: Nouvelle limite de responsabilité selon la mod. du 16 oct. 2024, en vigueur depuis le 28 déc. 2024 (RO 2026 106).
+[^6]: Nouvelle limite de responsabilité selon la mod. du 16 oct. 2024, en vigueur depuis le 28 déc. 2024 (RO 2026 106).
+[^7]: Nouvelle limite de responsabilité selon la mod. du 16 oct. 2024, en vigueur depuis le 28 déc. 2024 (RO 2026 106).
+[^8]: Nouvelle limite de responsabilité selon la mod. du 16 oct. 2024, en vigueur depuis le 28 déc. 2024 (RO 2026 106).
 [^9]: RS 0.748.410.1
 [^10]: RS 0.748.410.2
 [^11]: RS 0.748.410.3, 0.748.410.4, 0.748.410.6
