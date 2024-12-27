@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Übereinkommen vom 28. Mai 1999 zur Vereinheitlichung bestimmter Vorschriften über die Beförderung im internationalen Luftverkehr"
 lang: "de"
-version: "2024-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20240813/de/xml/fedlex-data-admin-ch-eli-cc-2005-566-20240813-de-xml-2.xml"
+version: "2024-12-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20241228/de/xml/fedlex-data-admin-ch-eli-cc-2005-566-20241228-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 7. Juli 2005
 
 Inkrafttreten für die Schweiz am 5. September 2005
 
-(Stand am 13. August 2024)
+(Stand am 28. Dezember 2024)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -110,7 +110,7 @@ Falls notwendig, kann vom Absender verlangt werden, zur Einhaltung der Vorschrif
 
 ###### Art. 8 Mehrere Frachtstücke
 
-Handelt es sich um mehrere Frachtstücke,
+Handelt es sich um mehrere Frachtstücke:
 
 - a) so kann der Luftfrachtführer vom Absender die Ausstellung einzelner Luftfrachtbriefe verlangen;
 - b) so kann der Absender vom Luftfrachtführer die Aushändigung einzelner Empfangsbestätigungen verlangen, wenn andere Aufzeichnungen im Sinne des Artikels 4 Absatz 2 verwendet werden.
@@ -206,20 +206,22 @@ Weist der Luftfrachtführer nach, dass die Person, die den Schadenersatzanspruch
 
 ###### Art. 21 Schadenersatz bei Tod oder Körperverletzung von Reisenden
 
-<sup>1</sup> Für Schäden nach Artikel 17 Absatz 1, die 113 100 Sonderziehungsrechte je Reisenden nicht übersteigen, kann die Haftung des Luftfrachtführers nicht ausgeschlossen oder beschränkt werden.[^4]
+<sup>1</sup> Für Schäden nach Artikel 17 Absatz 1, die 151 880 Sonderziehungsrechte je Reisenden[^4] nicht übersteigen, kann die Haftung des Luftfrachtführers nicht ausgeschlossen oder beschränkt werden.
 
-<sup>2</sup> Der Luftfrachtführer haftet nicht für Schäden nach Artikel 17 Absatz 1, soweit sie 113 100 Sonderziehungsrechte je Reisenden übersteigen, wenn er nachweist, dass[^5]
+<sup>2</sup>
+
+Der Luftfrachtführer haftet nicht für Schäden nach Artikel 17 Absatz 1, soweit sie 151 880 Sonderziehungsrechte je Reisenden[^5] übersteigen, wenn er nachweist, dass:
 
 - a) dieser Schaden nicht auf eine unrechtmässige Handlung oder Unterlassung des Luftfrachtführers oder seiner Leute, sei sie auch nur fahrlässig begangen, zurückzuführen ist oder
 - b) dieser Schaden ausschliesslich auf eine unrechtmässige Handlung oder Unterlassung eines Dritten, sei sie auch nur fahrlässig begangen, zurückzuführen ist.
 
 ###### Art. 22 Haftungshöchstbeträge bei Verspätung sowie für Reisegepäck <br>und Güter
 
-<sup>1</sup> Für Verspätungsschäden im Sinne des Artikels 19 haftet der Luftfrachtführer bei der Beförderung von Personen nur bis zu einem Betrag von 4 694 Sonderziehungsrechten je Reisenden.[^6]
+<sup>1</sup> Für Verspätungsschäden im Sinne des Artikels 19 haftet der Luftfrachtführer bei der Beförderung von Personen nur bis zu einem Betrag von 6 303 Sonderziehungsrechten je Reisenden[^6].
 
-<sup>2</sup> Bei der Beförderung von Reisegepäck haftet der Luftfrachtführer für Zerstörung, Verlust, Beschädigung oder Verspätung nur bis zu einem Betrag von 1 131 Sonderziehungsrechten je Reisenden; diese Beschränkung gilt nicht, wenn der Reisende bei der Übergabe des aufgegebenen Reisegepäcks an den Luftfrachtführer das Interesse an der Ablieferung am Bestimmungsort betragsmässig angegeben und den verlangten Zuschlag entrichtet hat. In diesem Fall hat der Luftfrachtführer bis zur Höhe des angegebenen Betrags Ersatz zu leisten, sofern er nicht nachweist, dass dieser höher ist als das tatsächliche Interesse des Reisenden an der Ablieferung am Bestimmungsort.[^7]
+<sup>2</sup> Bei der Beförderung von Reisegepäck haftet der Luftfrachtführer für Zerstörung, Verlust, Beschädigung oder Verspätung nur bis zu einem Betrag von 1 519 Sonderziehungsrechten je Reisenden[^7]; diese Beschränkung gilt nicht, wenn der Reisende bei der Übergabe des aufgegebenen Reisegepäcks an den Luftfrachtführer das Interesse an der Ablieferung am Bestimmungsort betragsmässig angegeben und den verlangten Zuschlag entrichtet hat. In diesem Fall hat der Luftfrachtführer bis zur Höhe des angegebenen Betrags Ersatz zu leisten, sofern er nicht nachweist, dass dieser höher ist als das tatsächliche Interesse des Reisenden an der Ablieferung am Bestimmungsort.
 
-<sup>3</sup> Bei der Beförderung von Gütern haftet der Luftfrachtführer für Zerstörung, Verlust, Beschädigung oder Verspätung nur bis zu einem Betrag von 19 Sonderziehungsrechten für das Kilogramm; diese Beschränkung gilt nicht, wenn der Absender bei der Übergabe des Frachtstücks an den Luftfrachtführer das Interesse an der Ablieferung am Bestimmungsort betragsmässig angegeben und den verlangten Zuschlag entrichtet hat. In diesem Fall hat der Luftfrachtführer bis zur Höhe des angegebenen Betrags Ersatz zu leisten, sofern er nicht nachweist, dass dieser höher ist als das tatsächliche Interesse des Absenders an der Ablieferung am Bestimmungsort.[^8]
+<sup>3</sup> Bei der Beförderung von Gütern haftet der Luftfrachtführer für Zerstörung, Verlust, Beschädigung oder Verspätung nur bis zu einem Betrag von 26 Sonderziehungsrechten für das Kilogramm[^8]; diese Beschränkung gilt nicht, wenn der Absender bei der Übergabe des Frachtstücks an den Luftfrachtführer das Interesse an der Ablieferung am Bestimmungsort betragsmässig angegeben und den verlangten Zuschlag entrichtet hat. In diesem Fall hat der Luftfrachtführer bis zur Höhe des angegebenen Betrags Ersatz zu leisten, sofern er nicht nachweist, dass dieser höher ist als das tatsächliche Interesse des Absenders an der Ablieferung am Bestimmungsort.
 
 <sup>4</sup> Im Fall der Zerstörung, des Verlusts, der Beschädigung oder der Verspätung eines Teiles der Güter oder irgendeines darin enthaltenen Gegenstands ist für die Feststellung, bis zu welchem Betrag der Luftfrachtführer haftet, nur das Gesamtgewicht der betroffenen Frachtstücke massgebend. Beeinträchtigt jedoch die Zerstörung, der Verlust, die Beschädigung oder die Verspätung eines Teiles der Güter oder eines darin enthaltenen Gegenstands den Wert anderer Frachtstücke, die in demselben Luftfrachtbrief oder derselben Empfangsbestätigung oder, wenn diese nicht ausgestellt wurden, in den anderen Aufzeichnungen im Sinne des Artikels 4 Absatz 2 aufgeführt sind, so ist das Gesamtgewicht dieser Frachtstücke für die Feststellung, bis zu welchem Betrag der Luftfrachtführer haftet, massgebend.
 
@@ -291,7 +293,9 @@ Stirbt die zum Schadenersatz verpflichtete Person, so kann der Anspruch auf <br>
 
 <sup>2</sup> Die Klage auf Ersatz des Schadens, der durch Tod oder Körperverletzung eines Reisenden entstanden ist, kann bei einem der in Absatz 1 genannten Gerichte oder im Hoheitsgebiet eines Vertragsstaats erhoben werden, in dem der Reisende im Zeitpunkt des Unfalls seinen ständigen Wohnsitz hatte und in das oder aus dem der Luftfrachtführer Reisende im Luftverkehr gewerbsmässig befördert, und zwar entweder mit seinen eigenen Luftfahrzeugen oder aufgrund einer geschäftlichen Vereinbarung mit Luftfahrzeugen eines anderen Luftfrachtführers, und in dem der Luftfrachtführer sein Gewerbe von Geschäftsräumen aus betreibt, deren Mieter oder Eigentümer er selbst oder ein anderer Luftfrachtführer ist, mit dem er eine geschäftliche Vereinbarung geschlossen hat.
 
-<sup>3</sup> Im Sinne des Absatzes 2 bedeutet
+<sup>3</sup>
+
+Im Sinne des Absatzes 2 bedeutet:
 
 - a) «geschäftliche Vereinbarung» einen Vertrag zwischen Luftfrachtführern über die Erbringung gemeinsamer Beförderungsdienstleistungen für Reisende im Luftverkehr mit Ausnahme eines Agenturvertrags,
 - b) «ständiger Wohnsitz» den Hauptwohnsitz und gewöhnlichen Aufenthalt des Reisenden im Zeitpunkt des Unfalls. Die Staatsangehörigkeit des Reisenden ist in dieser Hinsicht nicht entscheidend.
@@ -414,7 +418,9 @@ Der Begriff «Tage» im Sinne dieses Übereinkommens bedeutet Kalendertage, nich
 
 <sup>7</sup> Für andere Staaten und für andere Organisationen der regionalen Wirtschaftsintegration tritt dieses Übereinkommen sechzig Tage nach Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
 
-<sup>8</sup> Der Depositar notifiziert allen Unterzeichnern und Vertragsstaaten umgehend
+<sup>8</sup>
+
+Der Depositar notifiziert allen Unterzeichnern und Vertragsstaaten umgehend:
 
 - a) jede Unterzeichnung dieses Übereinkommens und deren Zeitpunkt;
 - b) jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde und den Zeitpunkt der Hinterlegung;
@@ -430,7 +436,7 @@ Der Begriff «Tage» im Sinne dieses Übereinkommens bedeutet Kalendertage, nich
 
 ###### Art. 55 Verhältnis zu anderen mit dem Warschauer Abkommen <br>zusammenhängenden Übereinkünften
 
-Dieses Übereinkommen geht allen Vorschriften vor, die für die Beförderung im internationalen Luftverkehr gelten
+Dieses Übereinkommen geht allen Vorschriften vor, die für die Beförderung im internationalen Luftverkehr gelten:
 
 - 1.
   zwischen Vertragsstaaten dieses Übereinkommens aufgrund dessen, dass diese Staaten gemeinsam Vertragsparteien folgender Übereinkünfte sind:
@@ -447,14 +453,16 @@ Dieses Übereinkommen geht allen Vorschriften vor, die für die Beförderung im 
 
 <sup>2</sup> Die Erklärungen werden dem Depositar notifiziert und müssen ausdrücklich angeben, auf welche Gebietseinheiten sich das Übereinkommen erstreckt.
 
-<sup>3</sup> Hinsichtlich eines Vertragsstaats, der eine solche Erklärung abgegeben hat,
+<sup>3</sup>
+
+Hinsichtlich eines Vertragsstaats, der eine solche Erklärung abgegeben hat:
 
 - a) sind Bezugnahmen auf die «Landeswährung» in Artikel 23 als Bezugnahmen auf die Währung der betreffenden Gebietseinheit dieses Staates zu verstehen und
 - b) ist die Bezugnahme auf das «nationale Recht» in Artikel 28 als Bezugnahme auf das Recht der betreffenden Gebietseinheit dieses Staates zu verstehen.
 
 ###### Art. 57 Vorbehalte
 
-Zu diesem Übereinkommen dürfen keine Vorbehalte angebracht werden; allerdings kann ein Vertragsstaat jederzeit durch eine an den Depositar gerichtete Notifikation erklären, dass dieses Übereinkommen nicht gilt für
+Zu diesem Übereinkommen dürfen keine Vorbehalte angebracht werden; allerdings kann ein Vertragsstaat jederzeit durch eine an den Depositar gerichtete Notifikation erklären, dass dieses Übereinkommen nicht gilt für:
 
 - a) die Beförderung im internationalen Luftverkehr, die unmittelbar von diesem Vertragsstaat zu nichtgewerblichen Zwecken im Hinblick auf seine Aufgaben und Pflichten als souveräner Staat ausgeführt und betrieben wird;
 - b) die Beförderung von Personen, Gütern und Reisegepäck für seine militärischen Dienststellen mit in diesem Vertragsstaat eingetragenen oder von ihm gemieteten Luftfahrzeugen, die ausschliesslich diesen Dienststellen vorbehalten sind.
@@ -467,7 +475,7 @@ Geschehen zu Montreal am 28. Mai 1999 in arabischer, chinesischer, englischer, f
 
 Geltungsbereich am 13. August 2024
 
-| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 24. Februar | 2005 B | 25. April | 2005 |
 | Albanien | 20. Oktober | 2004 B | 19. Dezember | 2004 |
@@ -616,11 +624,11 @@ Geltungsbereich am 13. August 2024
 [^1]: AS 2005 4393
 [^2]: SR 0.748.410
 [^3]: SR 0.748.0
-[^4]: Höchstbetrag gemäss Änd. vom 4. Nov. 2009, in Kraft seit 30. Dez. 2009 (AS 2010 63).
-[^5]: Höchstbetrag gemäss Änd. vom 4. Nov. 2009, in Kraft seit 30. Dez. 2009 (AS 2010 63).
-[^6]: Höchstbetrag gemäss Änd. vom 4. Nov. 2009, in Kraft seit 30. Dez. 2009 (AS 2010 63).
-[^7]: Höchstbetrag gemäss Änd. vom 4. Nov. 2009, in Kraft seit 30. Dez. 2009 (AS 2010 63).
-[^8]: Höchstbetrag gemäss Änd. vom 4. Nov. 2009, in Kraft seit 30. Dez. 2009 (AS 2010 63).
+[^4]: Haftungshöchstbetrag gemäss Änd. vom 16. Okt. 2024, in Kraft seit 28. Dez. 2024 (AS 2026 106).
+[^5]: Haftungshöchstbetrag gemäss Änd. vom 16. Okt. 2024, in Kraft seit 28. Dez. 2024 (AS 2026 106).
+[^6]: Haftungshöchstbetrag gemäss Änd. vom 16. Okt. 2024, in Kraft seit 28. Dez. 2024 (AS 2026 106).
+[^7]: Haftungshöchstbetrag gemäss Änd. vom 16. Okt. 2024, in Kraft seit 28. Dez. 2024 (AS 2026 106).
+[^8]: Haftungshöchstbetrag gemäss Änd. vom 16. Okt. 2024, in Kraft seit 28. Dez. 2024 (AS 2026 106).
 [^9]: SR 0.748.410.1
 [^10]: SR 0.748.410.2
 [^11]: SR 0.748.410.3,0.748.410.4,0.748.410.6
