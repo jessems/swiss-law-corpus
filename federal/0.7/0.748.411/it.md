@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convenzione del 28 maggio 1999 per l'unificazione di alcune norme sul trasporto aereo internazionale"
 lang: "it"
-version: "2024-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20240813/it/xml/fedlex-data-admin-ch-eli-cc-2005-566-20240813-it-xml-2.xml"
+version: "2024-12-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20241228/it/xml/fedlex-data-admin-ch-eli-cc-2005-566-20241228-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>per l’unificazione di alcune norme sul trasporto <br>aereo inte
 
 Conclusa a Montreal il 28 maggio 1999<br>Approvata dall’Assemblea federale il 17 dicembre 2004[^1]<br>Ratificata tramite strumenti depositati dalla Svizzera il 7 luglio 2005<br>Entrata in vigore per la Svizzera il 5 settembre 2005
 
-(Stato 13 agosto 2024)
+(Stato 28 dicembre 2024)
 
 Gli Stati parte alla presente Convenzione,
 
@@ -200,22 +200,22 @@ Il vettore, qualora dimostri che la persona che chiede il risarcimento o il suo 
 
 ###### Art. 21 Risarcimento in caso di morte o lesione del passeggero
 
-<sup>1</sup> Per i danni di cui all’articolo 17 paragrafo 1, che non eccedono i 113 100[^4] diritti speciali di prelievo per passeggero, il vettore non può escludere né limitare la propria responsabilità.
+<sup>1</sup> Per i danni di cui all’articolo 17 paragrafo 1, che non eccedono i 151 880 diritti speciali di prelievo per passeggero[^4], il vettore non può escludere né limitare la propria responsabilità.
 
 <sup>2</sup>
 
-Il vettore non risponde dei danni di cui all’articolo 17 paragrafo 1 che eccedono i 113 100[^5] diritti speciali di prelievo per passeggero qualora dimostri che:
+Il vettore non risponde dei danni di cui all’articolo 17 paragrafo 1 che eccedono i 151 880 diritti speciali di prelievo per passeggero[^5] qualora dimostri che:
 
 - a) il danno non è dovuto a negligenza, atto illecito o omissione propria o dei propri dipendenti o incaricati oppure che
 - b) il danno è dovuto esclusivamente a negligenza, atto illecito o omissione di terzi.
 
 ###### Art. 22 Limitazioni di responsabilità per ritardo, per il bagaglio <br>e per le merci
 
-<sup>1</sup> Nel trasporto di persone, in caso di danno da ritardo, così come specificato all’articolo 19, la responsabilità del vettore è limitata alla somma di 4694[^6] diritti speciali di prelievo per passeggero.
+<sup>1</sup> Nel trasporto di persone, in caso di danno da ritardo, così come specificato all’articolo 19, la responsabilità del vettore è limitata alla somma di 6 303 diritti speciali di prelievo per passeggero[^6].
 
-<sup>2</sup> Nel trasporto di bagagli, la responsabilità del vettore in caso di distruzione, perdita, deterioramento o ritardo è limitata alla somma di 1131[^7] diritti speciali di prelievo per passeggero, salvo dichiarazione speciale di interesse alla consegna a destinazione effettuata dal passeggero al momento della consegna al vettore del bagaglio, dietro pagamento di un’eventuale tassa supplementare. In tal caso il vettore sarà tenuto al risarcimento sino a concorrenza della somma dichiarata, a meno che egli non dimostri che tale somma è superiore all’interesse reale del mittente alla consegna a destinazione.
+<sup>2</sup> Nel trasporto di bagagli, la responsabilità del vettore in caso di distruzione, perdita, deterioramento o ritardo è limitata alla somma di 1 519 diritti speciali di prelievo per passeggero[^7], salvo dichiarazione speciale di interesse alla consegna a destinazione effettuata dal passeggero al momento della consegna al vettore del bagaglio, dietro pagamento di un’eventuale tassa supplementare. In tal caso il vettore sarà tenuto al risarcimento sino a concorrenza della somma dichiarata, a meno che egli non dimostri che tale somma è superiore all’interesse reale del mittente alla consegna a destinazione.
 
-<sup>3</sup> Nel trasporto di merci, la responsabilità del vettore in caso di distruzione, perdita, deterioramento o ritardo è limitata alla somma di 19[^8] diritti speciali di prelievo per chilogrammo, salvo dichiarazione speciale di interesse alla consegna a destinazione, effettuata dal mittente al momento della consegna del collo al vettore, dietro pagamento di un’eventuale tassa supplementare. In tal caso il vettore sarà tenuto al risarcimento sino a concorrenza della somma dichiarata, a meno che egli non dimostri che tale somma è superiore all’interesse reale del mittente alla consegna a destinazione.
+<sup>3</sup> Nel trasporto di merci, la responsabilità del vettore in caso di distruzione, perdita, deterioramento o ritardo è limitata alla somma di 26 diritti speciali di prelievo per chilogrammo[^8], salvo dichiarazione speciale di interesse alla consegna a destinazione, effettuata dal mittente al momento della consegna del collo al vettore, dietro pagamento di un’eventuale tassa supplementare. In tal caso il vettore sarà tenuto al risarcimento sino a concorrenza della somma dichiarata, a meno che egli non dimostri che tale somma è superiore all’interesse reale del mittente alla consegna a destinazione.
 
 <sup>4</sup> In caso di distruzione, perdita, deterioramento o ritardo di una parte delle merci o di qualsiasi oggetto in esse contenuto, per determinare il limite di responsabilità del vettore si tiene esclusivamente conto del peso totale del collo o dei colli interessati. Tuttavia, allorché la distruzione, la perdita, il deterioramento o il ritardo di una parte delle merci, o di un oggetto in esse contenuto, pregiudichi il valore di altri colli coperti dalla stessa lettera di trasporto aereo o dalla stessa ricevuta di carico o, qualora tali documenti non siano stati rilasciati, dalla stessa registrazione con altri mezzi di cui all’articolo 4 paragrafo 2, ai fini della determinazione del limite di responsabilità si deve altresì tener conto del peso totale di tali altri colli.
 
@@ -620,12 +620,12 @@ Campo d’applicazione il 13 agosto 2024[^12]
 [^1]: RU 2005 4393
 [^2]: RS 0.748.410
 [^3]: RS 0.748.0
-[^4]: Nuovo limite di responsabilità giusta la mod. del 4 nov. 2009, in vigore dal 30 dic. 2009 (RU 2010 63).
-[^5]: Nuovo limite di responsabilità giusta la mod. del 4 nov. 2009, in vigore dal 30 dic. 2009 (RU 2010 63).
-[^6]: Nuovo limite di responsabilità giusta la mod. del 4 nov. 2009, in vigore dal 30 dic. 2009 (RU 2010 63).
-[^7]: Nuovo limite di responsabilità giusta la mod. del 4 nov. 2009, in vigore dal 30 dic. 2009 (RU 2010 63).
-[^8]: Nuovo limite di responsabilità giusta la mod. del 4 nov. 2009, in vigore dal 30 dic. 2009 (RU 2010 63).
+[^4]: Nuovo limite di responsabilità giusta la mod. del 16 ott. 2024, in vigore dal 28 dic. 2024 (RU 2026 106).
+[^5]: Nuovo limite di responsabilità giusta la mod. del 16 ott. 2024, in vigore dal 28 dic. 2024 (RU 2026 106).
+[^6]: Nuovo limite di responsabilità giusta la mod. del 16 ott. 2024, in vigore dal 28 dic. 2024 (RU 2026 106).
+[^7]: Nuovo limite di responsabilità giusta la mod. del 16 ott. 2024, in vigore dal 28 dic. 2024 (RU 2026 106).
+[^8]: Nuovo limite di responsabilità giusta la mod. del 16 ott. 2024, in vigore dal 28 dic. 2024 (RU 2026 106).
 [^9]: RS 0.748.410.1
 [^10]: RS 0.748.410.2
 [^11]: RS 0.748.410.3,0.748.410.4, 0.748.410.6
-[^12]: RU 2005 4395; 2006 3357; 2007 5431; 2008 1649; 2009 3717; 2010 63; 2011 4321; 2014 2389; 2015 5993; 2017 507, 6009; 2018 5399; 2023 322; 2024 417. Una versione aggiornata del campo d’applicazione è pubblicata sulla piattaforma di pubblicazione del diritto federale «Fedlex» all’indirizzo seguente: www.fedlex.admin.ch/it/treaty.
+[^12]: RU 2005 4395; 2006 3357; 2007 5431; 2008 1649; 2009 3717; 2010 63; 2011 4321; 2014 2389; 2015 5993; 2017 507, 6009; 2018 5399; 2023 322; 2024 417. Una versione aggiornata del campo d’applicazione è pubblicata sulla piattaforma di pubblicazione del diritto federale «Fedlex» all’indirizzo seguente: www.fedlex.admin.ch/it/treaty .
