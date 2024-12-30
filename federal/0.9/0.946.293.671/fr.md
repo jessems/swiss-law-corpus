@@ -4,8 +4,8 @@ sr: "0.946.293.671"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/1071"
 title: "Accord commercial du 11 février 2019 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord (avec annexes et déclarations)"
 lang: "fr"
-version: "2022-12-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1071/20221231/fr/xml/fedlex-data-admin-ch-eli-cc-2020-1071-20221231-fr-xml-3.xml"
+version: "2024-12-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1071/20241231/fr/xml/fedlex-data-admin-ch-eli-cc-2020-1071-20241231-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 19 juin 2020[^1]
 
 Entré en vigueur par échange de notes le 1<sup>er</sup> janvier 2021
 
-(État le 31 décembre 2022)
+(État le 31 décembre 2024)
 
 La Confédération suisse<br>(la «Suisse»)<br>et<br>le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord<br>(le «Royaume-Uni»),<br>dénommés collectivement les «Parties»,
 
@@ -149,9 +149,82 @@ Aux fins du présent Accord, l’accord de libre-échange[^13] incorporé est mo
 - (b) L’art. 1, par. 3, n’est pas incorporé.
 - (c) Les art. 2, 3, 4 et 5 sont remplacés comme suit:
 
-## «Art. 2Application de mesures de compensation des prix
+###### «Art. 2 Application de mesures de compensation des prix
 
 Pour tenir compte de différences du coût des matières premières agricoles utilisées dans la fabrication des produits mentionnés au tableau I, l’accord n’exclut pas l’application de mesures de compensation des prix, à savoir le prélèvement d’éléments agricoles à l’importation de ces produits.
+
+###### Art. 3 Mesures de compensation des prix à l’importation
+
+<sup>1.</sup> Une Partie peut prélever des éléments agricoles pour tenir compte de différences du coût des matières premières agricoles spécifiées au tableau III.
+
+<sup>2.</sup> L’élément agricole appliqué par la Suisse pour les produits originaires du Royaume-Uni spécifiés au tableau I ne dépasse pas l’élément agricole que la Suisse applique pour les mêmes produits originaires de l’Union européenne conformément au Protocole n<sup>o</sup> 2 de l’accord de libre-échange. La Suisse ne prélève aucun droit de douane sur les produits originaires du Royaume-Uni spécifiés au tableau IV.
+
+<sup>3.</sup> Si le prix de référence intérieur suisse pour les matières premières agricoles qui est fixé au Protocole n<sup>o</sup> 2 de l’accord de libre-échange est inférieur au prix intérieur de la matière première au Royaume-Uni pour cette matière première agricole, le Royaume-Uni peut, conformément à l’art. 2, appliquer des mesures de compensation des prix aux produits contenant cette matière première agricole. Dans ce cas, le Royaume-Uni notifie à la Suisse le prix intérieur correspondant de la matière première. L’élément agricole prélevé par le Royaume-Uni sur des produits originaires de la Suisse ne doit pas dépasser l’élément agricole que l’Union européenne prélève sur des produits originaires de la Suisse conformément au Protocole n<sup>o</sup> 2 de l’accord de libre-échange.
+
+<sup>4.</sup> Nonobstant les par. 2 et 3, dans les cas où les prix intérieurs pour les matières premières agricoles au Royaume-Uni diffèrent considérablement du prix intérieur de référence de l’Union européenne conformément au Protocole n<sup>o</sup> 2 de l’accord de libre-échange, une Partie peut demander la tenue de consultations au sein du Comité mixte institué en application du présent Accord sur toutes les adaptions nécessaires des règles sur le prélèvement de l’élément agricole conformément au présent Protocole.
+
+###### Art. 4 Prix de référence
+
+La Suisse notifie au Royaume-Uni les prix de référence pour les matières premières agricoles de la Suisse et de l’Union européenne fixés dans le Protocole n<sup>o</sup> 2 de l’accord de libre-échange.
+
+###### Art. 5 Réexamen des prix
+
+À la demande d’une Partie, le Comité mixte réexamine les prix notifiés par les Parties, conformément à l’art. 3, par. 3, et à l’art. 4.»
+
+- (d) À l’art. 7, par. 1, «, les appendices des tableaux» n’est pas incorporé.
+- (e) Le tableau III est remplacé par:
+
+Tableau III
+
+Matières premières agricoles qui peuvent faire l’objet de mesures de compensation des prix
+
+| Matière première agricole |
+|---|
+| Blé tendre |
+| Blé dur |
+| Seigle |
+| Orge |
+| Maïs |
+| Farine de blé tender |
+| Lait entier en poudre |
+| Lait écrémé en poudre |
+| Beurre |
+| Sucre blanc |
+| Œufs |
+| Pommes de terre fraîches |
+| Graisse végétale |
+
+- (f) Le tableau IV est remplacé par:
+
+Tableau IV
+
+Régime suisse des importations
+
+Le droit de douane pour les produits énumérés dans le tableau ci-dessous est égal à zéro.
+
+| N° du tarif douanier suisse dans le SH 2012 | Observations |
+|---|---|
+| 1901.9099 |  |
+| 1904.9020 |  |
+| 1905.9040 |  |
+| 2103.2000 |  |
+| ex 2103.9000 | Autres que chutney de mangue liquide |
+| 2104.1000 |  |
+| 2106.9010 |  |
+| 2106.9024 |  |
+| 2106.9029 |  |
+| 2106.9030 |  |
+| 2106.9040 |  |
+| 2106.9099 |  |
+| ex 2202.9090 | Contenant des composants laitiers des n<sup>o</sup> 0401 et 0402 |
+| 2208.9010 |  |
+| 2208.9021 |  |
+| 2208.9022 |  |
+| 2208.9099 |  |
+
+<sup>3.</sup> Le Protocole n<sup>o</sup> 3[^15] relatif à la définition de la notion de «produits originaires» et aux méthodes de coopération administrative est remplacé par le texte en appendice.
+
+<sup>4.</sup> S’agissant du Protocole additionnel relatif à l’assistance administrative mutuelle en matière douanière[^16], la déclaration commune des parties au protocole additionnel, qui crée un groupe de travail chargé d’apporter une assistance dans la gestion du protocole additionnel, s’applique *mutatis mutandis* aux Parties au présent Accord et avec les mêmes effets juridiques, sous réserve des dispositions du présent Instrument.
 
 Appendice à l’annexe 1
 
@@ -263,7 +336,7 @@ Art. 41 Ceuta et Melilla
 
 Art. 42 Produits en transit ou en entrepôt
 
-# Liste des annexes
+Liste des annexes
 
 Annexe I Notes introductives à la liste de l’annexe II
 
@@ -283,7 +356,7 @@ Annexe VIII Liste des États
 
 # Titre I Dispositions générales
 
-###### Art. 1 <sup>er</sup><sup></sup>Définitions
+###### Art. 1 <sup>er</sup><sup></sup> Définitions
 
 Aux fins du présent protocole, on entend par:
 
@@ -293,7 +366,7 @@ Aux fins du présent protocole, on entend par:
   «envoi», les produits qui sont:
   - i) envoyés simultanément par un même exportateur à un même destinataire, ou
   - ii) acheminés de l’exportateur au destinataire sous le couvert d’un document de transport unique ou, à défaut de ce document, sous le couvert d’une facture unique;
-- d) «valeur en douane», la valeur déterminée conformément à l’accord relatif à la mise en œuvre de l’art. VII de l’accord général sur les tarifs douaniers et le commerce de 1994 (accord de l’OMC sur la valeur en douane)[^15];
+- d) «valeur en douane», la valeur déterminée conformément à l’accord relatif à la mise en œuvre de l’art. VII de l’accord général sur les tarifs douaniers et le commerce de 1994 (accord de l’OMC sur la valeur en douane)[^17];
 - e) «prix départ usine», le prix payé pour le produit au fabricant de la partie dans l’entreprise duquel s’est effectuée la dernière ouvraison ou transformation, y compris la valeur de toutes les matières mises en œuvre et tous les autres coûts liés à sa production, et déduction faite de toutes les taxes intérieures qui sont ou peuvent être restituées lorsque le produit obtenu est exporté. Si la dernière ouvraison ou transformation a été sous-traitée à un fabricant, le terme «fabricant» désigne l’entreprise qui a fait appel au sous-traitant.
 - Si le prix effectivement payé ne reflète pas tous les coûts liés à la fabrication du produit qui sont effectivement supportés dans la partie, on entend par «prix départ usine» la somme de tous ces coûts, déduction faite de toutes les taxes intérieures qui sont ou peuvent être restituées lorsque le produit obtenu est exporté;
 - f) «matières fongibles» ou «produits fongibles», des matières ou produits qui sont de nature et de qualité commerciale identiques, qui possèdent les mêmes caractéristiques techniques et physiques et qui ne peuvent être distingués les uns des autres;
@@ -435,7 +508,7 @@ Le cumul prévu à l’art. 7 ne peut être appliqué qu’aux conditions suivan
 - a) un accord commercial préférentiel conforme à l’art. XXIV de l’Accord général sur les tarifs douaniers et le commerce de 1994 (GATT) existe entre l’un des États visés à l’annexe VIII participant à l’acquisition du caractère originaire et chaque partie, et
 - b) les marchandises ont acquis leur caractère originaire par l’application de règles d’origine identiques à celles qui figurent dans le présent protocole.
 
-<sup>2.</sup> Nonobstant le par. 1, al. b), le cumul prévu à l’art. 7 peut être appliqué aux biens ayant acquis leur caractère originaire par l’application des règles d’origine conformément à l’appendice I et aux dispositions pertinentes de l’appendice II de la Convention régionale sur les règles d’origine préférentielles paneuroméditerranéennes <br>ou d’autres règles d’origine dont les parties peuvent convenir par la suite[^16].
+<sup>2.</sup> Nonobstant le par. 1, al. b), le cumul prévu à l’art. 7 peut être appliqué aux biens ayant acquis leur caractère originaire par l’application des règles d’origine conformément à l’appendice I et aux dispositions pertinentes de l’appendice II de la Convention régionale sur les règles d’origine préférentielles paneuroméditerranéennes <br>ou d’autres règles d’origine dont les parties peuvent convenir par la suite[^18].
 
 <sup>3.</sup> Des avis précisant que les conditions nécessaires à l’application du cumul sont remplies sont publiés dans une publication officielle de chaque partie, selon ses propres procédures.
 
@@ -445,7 +518,7 @@ Le cumul prévu à l’art. 7 s’applique à partir de la date indiquée dans c
 
 Dans les cas où un certificat de circulation des marchandises EUR.1 est utilisé comme preuve de l’origine, cette mention est inscrite dans la case 7 du certificat de circulation des marchandises EUR.1.
 
-<sup>5.</sup> Les parties peuvent décider de déroger à l’obligation d’inclure la mention visée au par. 4[^17].
+<sup>5.</sup> Les parties peuvent décider de déroger à l’obligation d’inclure la mention visée au par. 4[^19].
 
 <sup>6.</sup> Les parties conviennent de réexaminer périodiquement la possibilité d’étendre le cumul aux États ayant conclu un accord de libre-échange avec chaque partie. Le premier réexamen a lieu au plus tard deux ans après l’entrée en vigueur de la décision n<sup>o</sup>2/2021 du Comité mixte du commerce Suisse‒Royaume-Uni.
 
@@ -838,7 +911,7 @@ Sans préjudice de l’art. 2, un produit originaire de la Principauté d’Ando
 
 <sup>1.</sup> Aux fins du présent protocole, le terme «Union européenne» ne comprend pas Ceuta et Melilla.
 
-<sup>2.</sup> Les produits originaires d’une partie bénéficient à tous égards, lors de leur importation à Ceuta et Melilla, du même régime douanier que celui qui est appliqué aux produits originaires du territoire douanier de l’Union européenne en vertu du protocole n<sup>o</sup> 2 de l’acte d’adhésion du Royaume d’Espagne et de la République portugaise et aux adaptations des traités[^18]. Les parties accordent aux importations de produits couverts par le présent accord et originaires de Ceuta et Melilla le même régime douanier que celui qu’elles accordent aux produits importés de l’Union européenne et originaires de celle-ci.
+<sup>2.</sup> Les produits originaires d’une partie bénéficient à tous égards, lors de leur importation à Ceuta et Melilla, du même régime douanier que celui qui est appliqué aux produits originaires du territoire douanier de l’Union européenne en vertu du protocole n<sup>o</sup> 2 de l’acte d’adhésion du Royaume d’Espagne et de la République portugaise et aux adaptations des traités[^20]. Les parties accordent aux importations de produits couverts par le présent accord et originaires de Ceuta et Melilla le même régime douanier que celui qu’elles accordent aux produits importés de l’Union européenne et originaires de celle-ci.
 
 <sup>3.</sup> Aux fins du par. 2 concernant les produits originaires de Ceuta et Melilla, le présent protocole s’applique *mutatis mutandis*, sous réserve des conditions particulières définies à l’annexe V.
 
@@ -875,7 +948,7 @@ Note 3 – Exemples de la manière d’appliquer les règles
 - Si une règle prévoit que des matières non originaires se trouvant à un stade d’élaboration déterminé ne peuvent pas être utilisées, l’utilisation de telles matières se trouvant à un stade moins avancé est autorisée, alors que l’utilisation de telles matières se trouvant à un stade plus avancé ne l’est pas.
 - Exemple: lorsque la règle de la liste pour le chapitre 19 impose que «les matières non originaires des n<sup>os</sup> 1101 à 1108 ne puissent pas dépasser 20 % en poids», l’utilisation (c’est-à-dire l’importation) de céréales du chap. 10 (matières à un stade antérieur de fabrication) n’est pas limitée.
 - 3.3. Sans préjudice de la note 3.2, lorsqu’une règle utilise l’expression «fabrication à partir de matières de toute position», les matières de toute position (même les matières de la même désignation et de la même position que le produit) peuvent être utilisées, sous réserve, toutefois, des restrictions particulières susceptibles d’être aussi énoncées dans la règle.
-- Toutefois, lorsqu’une règle utilise l’expression «fabrication à partir de matières de toute position, y compris à partir des autres matières du n<sup>o</sup> ...» ou «fabrication à partir de matières de toute position, y compris à partir des autres matières de la même position que le produit», les matières de toute position peuvent être utilisées, à l’exclusion des matières de la même désignation que le produit telle qu’elle apparaît dans la colonne (2) de la liste.
+- Toutefois, lorsqu’une règle utilise l’expression «fabrication à partir de matières de toute position, y compris à partir des autres matières du n<sup>o</sup> …» ou «fabrication à partir de matières de toute position, y compris à partir des autres matières de la même position que le produit», les matières de toute position peuvent être utilisées, à l’exclusion des matières de la même désignation que le produit telle qu’elle apparaît dans la colonne (2) de la liste.
 - 3.4. Lorsqu’une règle de la liste précise qu’un produit peut être fabriqué à partir de plusieurs matières, cela signifie qu’une ou plusieurs de ces matières peuvent être utilisées. Elle n’implique évidemment pas que toutes ces matières doivent être utilisées simultanément.
 - 3.5. Lorsqu’une règle prévoit, dans la liste, qu’un produit doit être fabriqué à partir d’une matière déterminée, cette condition n’empêche évidemment pas l’utilisation d’autres matières qui, en raison de leur nature même, ne peuvent pas satisfaire à cette règle.
 - 3.6. S’il est prévu, dans une règle de la liste, deux pourcentages concernant la valeur maximale de matières non originaires pouvant être utilisées, ces pourcentages ne peuvent pas être additionnés. Il s’ensuit que la valeur maximale de toutes les matières non originaires utilisées ne peut jamais excéder le plus élevé des pourcentages considérés. En outre, les pourcentages spécifiques qui s’appliquent à des produits particuliers ne doivent pas être dépassés.
@@ -1308,11 +1381,11 @@ Version italienne
 
 L’esportatore delle merci contemplate nel presente documento (autorizzazione doganale n. ………<sup>(1)</sup>) dichiara che, salvo indicazione contraria, le merci sono di origine preferenziale ……………..<sup>(2)</sup>.
 
-........................................................................................................................................
+……………………………………………………………………………………………………………………….
 
 (Lieu et date)<sup>(3)</sup>
 
-........................................................................................................................................
+……………………………………………………………………………………………………………………….
 
 (Signature de l’exportateur et indication, en toutes lettres, du nom de la personne qui signe la déclaration)<sup>(4)</sup>
 
@@ -1354,33 +1427,33 @@ Je soussigné, exportateur des marchandises désignées au recto,
 
 Précise les circonstances qui ont permis à ces marchandises de remplir ces conditions:
 
-........................................................................................................................................
+……………………………………………………………………………………………………………………….
 
-........................................................................................................................................
+……………………………………………………………………………………………………………………….
 
-........................................................................................................................................
+……………………………………………………………………………………………………………………….
 
-........................................................................................................................................
+……………………………………………………………………………………………………………………….
 
-Présente les pièces justificatives suivantes[^19]:
+Présente les pièces justificatives suivantes[^21]:
 
-........................................................................................................................................
+……………………………………………………………………………………………………………………….
 
-........................................................................................................................................
+……………………………………………………………………………………………………………………….
 
-........................................................................................................................................
+……………………………………………………………………………………………………………………….
 
-........................................................................................................................................
+……………………………………………………………………………………………………………………….
 
 *M’engage* à présenter, à la demande des autorités compétentes, toutes justifications supplémentaires que celles-ci jugeraient nécessaires en vue de la délivrance du certificat ci-annexé, ainsi qu’à accepter, le cas échéant, tout contrôle par lesdites autorités de ma comptabilité et des circonstances de la fabrication des marchandises susvisées;
 
 *Demande* la délivrance du certificat ci-annexé pour ces marchandises.
 
-........................................................................................................................................
+……………………………………………………………………………………………………………………….
 
 (Lieu et date)
 
-........................................................................................................................................
+……………………………………………………………………………………………………………………….
 
 (Signature)
 
@@ -1475,7 +1548,7 @@ Je soussigné, fournisseur des marchandises énumérées dans le document fourni
 | Désignation des marchandises fournies | Valeur ajoutée totale acquise hors de [indiquer le nom de la partie concernée]<sup>(5)</sup> |
 |---|---|
 
-La présente déclaration est valable pour toutes les expéditions futures de ces marchandises effectuées du ...........................................................................................
+La présente déclaration est valable pour toutes les expéditions futures de ces marchandises effectuées du ……………………………………………………………………………….
 
 au………………………………………………<sup>(6)</sup>
 
@@ -1530,7 +1603,7 @@ Annexe 2
 
 # Modification de l’accord sur les marchés publics
 
-Aux fins du présent Accord, l’accord sur les marchés publics[^20] incorporé est modifié comme suit:
+Aux fins du présent Accord, l’accord sur les marchés publics[^22] incorporé est modifié comme suit:
 
 1. Le par. 2 du préambule n’est pas incorporé.
 
@@ -1571,7 +1644,7 @@ Annexe 3
 
 # Modification de l’accord relatif à la reconnaissance mutuelle
 
-Aux fins du présent Accord, l’accord relatif à la reconnaissance mutuelle[^21] incorporé est modifié comme suit:
+Aux fins du présent Accord, l’accord relatif à la reconnaissance mutuelle[^23] incorporé est modifié comme suit:
 
 1. À l’art. 10, le paragraphe suivant est ajouté après le par. 5:
 
@@ -1579,21 +1652,23 @@ Aux fins du présent Accord, l’accord relatif à la reconnaissance mutuelle[^2
 
 2. L’art. 12 est remplacé par:
 
-## «Art. 12Échange d’informations
+###### «Art. 12 Échange d’informations
 
-1. Les Parties échangent toute information utile concernant la mise en œuvre et l’application des dispositions législatives, réglementaires et administratives citées à l’annexe 1.
+<sup>1.</sup> Les Parties échangent toute information utile concernant la mise en œuvre et l’application des dispositions législatives, réglementaires et administratives citées à l’annexe 1.
 
-2. Si une Partie s’attend à ce que ses dispositions législatives, réglementaires et administratives citées à l’annexe 1 présentent des divergences par rapport aux dispositions correspondantes figurant dans l’accord relatif à la reconnaissance mutuelle, elle en informe l’autre Partie dès que possible, mais au plus tard 60 jours avant l’entrée en vigueur des divergences en question. Il y a divergence lorsque la législation d’une Partie ne peut plus être considérée comme équivalente aux dispositions mentionnées ci-dessus.
+<sup>2.</sup> Si une Partie s’attend à ce que ses dispositions législatives, réglementaires et administratives citées à l’annexe 1 présentent des divergences par rapport aux dispositions correspondantes figurant dans l’accord relatif à la reconnaissance mutuelle, elle en informe l’autre Partie dès que possible, mais au plus tard 60 jours avant l’entrée en vigueur des divergences en question. Il y a divergence lorsque la législation d’une Partie ne peut plus être considérée comme équivalente aux dispositions mentionnées ci-dessus.
 
-3. Chaque Partie fournit des informations complémentaires sur les raisons d’une telle divergence si l’autre Partie en fait la demande. L’autre Partie peut soumettre le cas au Comité, qui en examinera les conséquences sur l’Accord et décidera d’une ligne de conduite appropriée.
+<sup>3.</sup> Chaque Partie fournit des informations complémentaires sur les raisons d’une telle divergence si l’autre Partie en fait la demande. L’autre Partie peut soumettre le cas au Comité, qui en examinera les conséquences sur l’Accord et décidera d’une ligne de conduite appropriée.
 
-4. Lorsque la législation d’une Partie prévoit qu’une certaine information doit être tenue à disposition de l’autorité compétente par une personne établie sur son territoire, cette autorité compétente peut également s’adresser à l’autorité compétente de l’autre Partie ou directement au fabricant ou, le cas échéant, à son mandataire établi sur le territoire de l’autre Partie pour obtenir cette information.
+<sup>4.</sup> Lorsque la législation d’une Partie prévoit qu’une certaine information doit être tenue à disposition de l’autorité compétente par une personne établie sur son territoire, cette autorité compétente peut également s’adresser à l’autorité compétente de l’autre Partie ou directement au fabricant ou, le cas échéant, à son mandataire établi sur le territoire de l’autre Partie pour obtenir cette information.
 
-5. Chaque Partie informe immédiatement l’autre Partie des mesures de sauvegarde prises sur son territoire.
+<sup>5.</sup> Chaque Partie informe immédiatement l’autre Partie des mesures de sauvegarde prises sur son territoire.
 
-6. Chaque Partie informe l’autre Partie par écrit des modifications intervenues concernant ses autorités de désignation et autorités compétentes.»
+<sup>6.</sup> Chaque Partie informe l’autre Partie par écrit des modifications intervenues concernant ses autorités de désignation et autorités compétentes.»
 
-3. Au chapitre 12 (véhicules à moteur) de l’annexe 1:
+<sup>3.</sup>
+
+Au chapitre 12 (véhicules à moteur) de l’annexe 1:
 
 - (a) La section V.1 n’est pas incorporée.
 - (b) La dernière phrase de la section V.3 est remplacée par:
@@ -1604,7 +1679,9 @@ Aux fins du présent Accord, l’accord relatif à la reconnaissance mutuelle[^2
 
 «2. Les Parties engagent dès que possible des consultations en y associant, en particulier, l’autorité responsable qui a accordé la réception par type. Le Comité est tenu informé et, si nécessaire, engage des consultations appropriées en vue de parvenir à un règlement.»
 
-4. Au chapitre 14 (Bonnes pratiques de laboratoire, BPL) de l’annexe 1:
+<sup>4.</sup>
+
+Au chapitre 14 (Bonnes pratiques de laboratoire, BPL) de l’annexe 1:
 
 - (a) À la section III, les autorités de désignation de l’Union européenne et l’autorité de désignation de la Suisse sont remplacées par:
 
@@ -1622,7 +1699,9 @@ www.glp.admin.ch»
 
 Les Parties se transmettent toutes les informations complémentaires relatives à l’inspection d’une installation d’essai ou à la vérification d’études, dès lors qu’une demande raisonnable en ce sens a été adressée par l’autre Partie.»
 
-5. Au chapitre 15 (Inspections BPF des médicaments et certification des lots) de l’annexe 1:
+<sup>5.</sup>
+
+Au chapitre 15 (Inspections BPF des médicaments et certification des lots) de l’annexe 1:
 
 - (a) Le premier paragraphe suivant le sous-titre «Libération officielle d’un lot» est remplacé par:
 
@@ -1638,13 +1717,13 @@ Les Parties se transmettent toutes les informations complémentaires relatives �
 
 les services officiels d’inspection BPF visés à la section II.»
 
-6. La déclaration commune sur la reconnaissance des bonnes pratiques cliniques et des inspections BPC des Parties de l’accord relatif à la reconnaissance mutuelle s’applique *mutatis mutandis* avec les mêmes effets juridiques entre les Parties, sous réserve des dispositions du présent instrument.
+<sup>6.</sup> La déclaration commune sur la reconnaissance des bonnes pratiques cliniques et des inspections BPC des Parties de l’accord relatif à la reconnaissance mutuelle s’applique *mutatis mutandis* avec les mêmes effets juridiques entre les Parties, sous réserve des dispositions du présent instrument.
 
 Annexe 4
 
 # Modification de l’accord agricole
 
-Aux fins du présent Accord, l’accord agricole[^22] incorporé est modifié comme suit:
+Aux fins du présent Accord, l’accord agricole[^24] incorporé est modifié comme suit:
 
 1. L’annexe 1 est remplacée par le texte de l’appendice A.
 
@@ -1679,15 +1758,17 @@ Aux fins du présent Accord, l’accord agricole[^22] incorporé est modifié co
 - (a) À l’art. 2, par. 1, «uniforme» n’est pas incorporé.
 - (b) L’art. 8 est remplacé par:
 
-## «Art. 8Dénominations homonymes
+###### «Art. 8 Dénominations homonymes
 
-(1) En cas d’homonymie entre des indications géographiques citées à l’appendice I, la protection est accordée à chacune d’entre elles dès lors que l’utilisation est de bonne foi et que, dans les conditions pratiques d’utilisation fixées par les Parties dans le cadre du Comité, un traitement équitable des producteurs concernés est garanti et que le consommateur n’est pas induit en erreur.
+<sup>(1)</sup> En cas d’homonymie entre des indications géographiques citées à l’appendice I, la protection est accordée à chacune d’entre elles dès lors que l’utilisation est de bonne foi et que, dans les conditions pratiques d’utilisation fixées par les Parties dans le cadre du Comité, un traitement équitable des producteurs concernés est garanti et que le consommateur n’est pas induit en erreur.
 
-(2) En cas d’homonymie entre une indication géographique citée à l’appendice I et une indication géographique d’un pays tiers, l’art. 23, par. 3, de l’accord sur les ADPIC s’applique *mutatis mutandis*.»
+<sup>(2)</sup> En cas d’homonymie entre une indication géographique citée à l’appendice I et une indication géographique d’un pays tiers, l’art. 23, par. 3, de l’accord sur les ADPIC s’applique *mutatis mutandis*.»
 
 - (c) Les indications géographiques de l’annexe 12, appendice I se référant à des parties de l’Union européenne qui ne sont pas le Royaume-Uni ne sont pas incorporées.
 
-6. Les déclarations communes suivantes des Parties de l’accord agricole s’appliquent *mutatis mutandis* avec les mêmes effets juridiques entre les Parties, sous réserve des dispositions du présent instrument:
+<sup>6.</sup>
+
+Les déclarations communes suivantes des Parties de l’accord agricole s’appliquent *mutatis mutandis* avec les mêmes effets juridiques entre les Parties, sous réserve des dispositions du présent instrument:
 
 - (a) Déclaration commune relative au classement tarifaire des poudres de légumes et poudres de fruits;
 - (b) Déclaration commune relative au mode de gestion par la Suisse de ses contingents tarifaires dans le secteur de la viande;
@@ -1695,7 +1776,7 @@ Aux fins du présent Accord, l’accord agricole[^22] incorporé est modifié co
 - (d) Déclaration de la Communauté européenne concernant les préparations dites «fondues», et
 - (e) Déclaration de la Communauté sur les méthodes de gestion par la Suisse de ses contingents tarifaires.
 
-7. L’annexe 9 est remplacée par le texte de l’appendice C.
+<sup>7.</sup> L’annexe 9 est remplacée par le texte de l’appendice C.
 
 Appendice A
 
@@ -1728,56 +1809,56 @@ La Suisse accorde pour les produits originaires du Royaume-Uni les concessions t
 | ex 0409 00 00 | Miel naturel d’acacia | 8 | 11 |
 | ex 0409 00 00 | Miel naturel, autre (sauf acacia) | 26 | 3 |
 | 0602 10 00 | Boutures non racinées et greffons | droit nul | illimitée |
-| [tab] | Plants sous forme de porte-greffe de fruit à pépins (issus de semis ou de multiplication végétative): | droit nul | <sup>(1)</sup> |
+|  | Plants sous forme de porte-greffe de fruit à pépins (issus de semis ou de multiplication végétative): | droit nul | <sup>(1)</sup> |
 | 0602 20 11 | – greffés, à racines nues |  |  |
 | 0602 20 19 | – greffés, avec motte |  |  |
 | 0602 20 21 | – non greffés, à racines nues |  |  |
 | 0602 20 29 | – non greffés, avec motte |  |  |
-| [tab] | Plants sous forme de porte-greffe de fruit à noyaux (issus de semis ou de multiplication végétative): | droit nul | <sup>(1)</sup> |
+|  | Plants sous forme de porte-greffe de fruit à noyaux (issus de semis ou de multiplication végétative): | droit nul | <sup>(1)</sup> |
 | 0602 20 31 | – greffés, à racines nues |  |  |
 | 0602 20 39 | – greffés, avec motte |  |  |
 | 0602 20 41 | – non greffés, à racines nues |  |  |
 | 0602 20 49 | – non greffés, avec motte |  |  |
-| [tab] | Plants autres que sous forme de porte-greffe de fruits à pépins ou à noyaux (issus de semis ou de multiplication végétative), à fruits comestibles: | droit nul | illimitée |
+|  | Plants autres que sous forme de porte-greffe de fruits à pépins ou à noyaux (issus de semis ou de multiplication végétative), à fruits comestibles: | droit nul | illimitée |
 | 0602 20 51 | – à racines nues |  |  |
 | 0602 20 59 | – autres qu’à racines nues |  |  |
-| [tab] | Arbres, arbustes, arbrisseaux et buissons, à fruits comestibles, à racines nues: | droit nul | <sup>(1)</sup> |
+|  | Arbres, arbustes, arbrisseaux et buissons, à fruits comestibles, à racines nues: | droit nul | <sup>(1)</sup> |
 | 0602 20 71 | – de fruits à pépins |  |  |
 | 0602 20 72 | – de fruits à noyaux |  |  |
 | 0602 20 79 | – autres que de fruits à pépins ou à noyaux | droit nul | illimitée |
-| [tab] | Arbres, arbustes, arbrisseaux et buissons, à fruits comestibles, avec motte: | droit nul | <sup>(1)</sup> |
+|  | Arbres, arbustes, arbrisseaux et buissons, à fruits comestibles, avec motte: | droit nul | <sup>(1)</sup> |
 | 0602 20 81 | – de fruits à pépins |  |  |
 | 0602 20 82 | – de fruits à noyaux |  |  |
 | 0602 20 89 | – autres que de fruits à pépins ou à noyaux | droit nul | illimitée |
 | 0602 30 00 | Rhododendrons et azalées, greffées ou non | droit nul | illimitée |
-| [tab] | Rosiers, greffés ou non: | droit nul | illimitée |
+|  | Rosiers, greffés ou non: | droit nul | illimitée |
 | 0602 40 10 | – rosiers-sauvageons et rosiers-tiges <br>sauvages |  |  |
-| [tab] | autres que rosiers-sauvageons et rosiers-tiges sauvages: |  |  |
+|  | autres que rosiers-sauvageons et rosiers-tiges sauvages: |  |  |
 | 0602 40 91 | – à racines nues |  |  |
 | 0602 40 99 | – autres qu’à racines nues, avec motte |  |  |
-| [tab] | Plants (issus de semis ou de multiplication végétative) de végétaux d’utilité; blancs de champignons: | droit nul | illimitée |
+|  | Plants (issus de semis ou de multiplication végétative) de végétaux d’utilité; blancs de champignons: | droit nul | illimitée |
 | 0602 90 11 | – plants de légumes et gazon en rouleau |  |  |
 | 0602 90 12 | – blancs de champignons |  |  |
 | 0602 90 19 | – autres que plants de légumes, gazon en rouleau et blanc de champignons |  |  |
-| [tab] | Autres plantes vivantes (y compris leurs racines): | droit nul | illimitée |
+|  | Autres plantes vivantes (y compris leurs racines): | droit nul | illimitée |
 | 0602 90 91 | – à racines nues |  |  |
 | 0602 90 99 | – autres qu’à racines nues, avec motte |  |  |
 | 0603 11 10 | Roses, coupées, pour bouquets ou pour ornements, fraîches, du 1<sup>er</sup> mai au 25 octobre | droit nul | 54 |
 | 0603 12 10 | Œillets, coupés, pour bouquets ou pour ornements, frais, du 1<sup>er</sup> mai au 25 octobre |  |  |
 | 0603 13 10 | Orchidées, coupées, pour bouquets ou pour ornements, fraîches, du 1<sup>er</sup> mai au 25 octobre |  |  |
 | 0603 14 10 | Chrysanthèmes, coupés, pour bouquets ou pour ornements, frais, du 1<sup>er</sup> mai au 25 octobre |  |  |
-| [tab] | Fleurs et boutons de fleurs (autres que les œillets, les roses, les orchidées ou les chrysanthèmes), coupés, pour bouquets ou pour ornements, frais, du 1<sup>er</sup> mai au 25 octobre: |  |  |
+|  | Fleurs et boutons de fleurs (autres que les œillets, les roses, les orchidées ou les chrysanthèmes), coupés, pour bouquets ou pour ornements, frais, du 1<sup>er</sup> mai au 25 octobre: |  |  |
 | 0603 19 11 | – ligneux |  |  |
 | 0603 19 19 | – autres que ligneux |  |  |
 | 0603 12 30 | Œillets, coupés, pour bouquets ou pour ornements, frais, du 26 octobre au 30 avril | droit nul | illimitée |
 | 0603 13 30 | Orchidées, coupées, pour bouquets ou pour ornements, fraîches, du 26 octobre au 30 avril |  |  |
 | 0603 14 30 | Chrysanthèmes, coupés, pour bouquets ou pour ornements, frais, du 26 octobre au 30 avril |  |  |
 | 0603 19 30 | Tulipes coupées, pour bouquets ou pour ornements, fraîches, du 26 octobre au 30 avril |  |  |
-| [tab] | Autres fleurs et boutons de fleurs, coupés, pour bouquets ou pour ornements, frais, du 26 octobre au 30 avril: | droit nul | illimitée |
+|  | Autres fleurs et boutons de fleurs, coupés, pour bouquets ou pour ornements, frais, du 26 octobre au 30 avril: | droit nul | illimitée |
 | 0603 19 31 | – ligneux |  |  |
 | 0603 19 39 | – autres que ligneux |  |  |
-| [tab] | Tomates, à l’état frais ou réfrigéré: | droit nul | 537 |
-| [tab] | – tomates cerises (cherry): |  |  |
+|  | Tomates, à l’état frais ou réfrigéré: | droit nul | 537 |
+|  | – tomates cerises (cherry): |  |  |
 | 0702 00 10 | – du 21 octobre au 30 avril |  |  |
 |  | – tomates Peretti (forme allongée): |  |  |
 | 0702 00 20 | – du 21 octobre au 30 avril |  |  |
@@ -1785,27 +1866,27 @@ La Suisse accorde pour les produits originaires du Royaume-Uni les concessions t
 | 0702 00 30 | – du 21 octobre au 30 avril |  |  |
 |  | – autres: |  |  |
 | 0702 00 90 | – du 21 octobre au 30 avril |  |  |
-| [tab] | Salade iceberg sans feuille externe: | droit nul | 107 |
+|  | Salade iceberg sans feuille externe: | droit nul | 107 |
 | 0705 11 11 | – du 1<sup>er</sup> janvier à la fin février |  |  |
-| [tab] | Chicorées witloofs à l’état frais ou réfrigéré: | droit nul | 107 |
+|  | Chicorées witloofs à l’état frais ou réfrigéré: | droit nul | 107 |
 | 0705 21 10 | – du 21 mai au 30 septembre |  |  |
 | 0707 00 10 | Concombres pour la salade, du 21 octobre au 14 avril | 5 | 11 |
 | 0707 00 30 | Concombres pour la conserve, d’une longueur > 6 cm mais ≤ 12 cm, frais ou réfrigérés, du 21 octobre au 14 avril | 5 | 5 |
 | 0707 00 31 | Concombres pour la conserve, d’une longueur > 6 cm mais ≤ 12 cm, frais ou réfrigérés, du 15 avril au 20 octobre | 5 | 113 |
 | 0707 00 50 | Cornichons frais ou réfrigérés | 3,5 | 43 |
-| [tab] | Aubergines, à l’état frais ou réfrigéré: | droit nul | 54 |
+|  | Aubergines, à l’état frais ou réfrigéré: | droit nul | 54 |
 | 0709 30 10 | – du 16 octobre au 31 mai |  |  |
 | 0709 51 000709 59 00 | Champignons, à l’état frais ou réfrigéré, <br>du genre *Agaricus*ou autres, à l’exception <br>des truffes | droit nul | illimitée |
 | 0709 60 11 | Poivrons, à l’état frais ou réfrigéré: du 1<sup>er</sup> novembre au 31 mars | 2,5 | illimitée |
 | 0709 60 12 | Poivrons à l’état frais ou réfrigérés du 1<sup>er</sup> avril au 31 octobre | 5 | 70 |
-| [tab] | Courgettes (y compris les fleurs de courgettes), à l’état frais ou réfrigéré: | droit nul | 107 |
+|  | Courgettes (y compris les fleurs de courgettes), à l’état frais ou réfrigéré: | droit nul | 107 |
 | 0709 90 50 | – du 31 octobre au 19 avril |  |  |
 | ex 0710 80 90 | Champignons, non cuits ou cuits à l’eau ou à la vapeur, congelés | droit nul | illimitée |
 | 0711 90 90 | Légumes et mélanges de légumes, conservés provisoirement (par ex. au moyen de gaz sulfureux ou dans de l’eau salée, soufrée <br>ou additionnée d’autres substances servant <br>à assurer provisoirement leur conservation), mais impropres à l’alimentation en l’état | 0 | 8 |
 | 0712 20 00 | Oignons, séchés, même coupés en morceaux ou en tranches ou bien broyés ou pulvérisés, mais non autrement préparés | 0 | 5 |
 | 0713 10 11 | Pois (*Pisum sativum*), secs, écossés, en grains entiers, non travaillés, pour l’alimentation des animaux | Rabais de 0.90 sur le droit appliqué | 54 |
 | 0713 10 19 | Pois (*Pisum sativum*), secs, écossés, en grains entiers, non travaillés <br>(à l’exclusion de ceux pour l’alimentation <br>des animaux, pour usages techniques ou pour la fabrication de la bière) | 0 | 54 |
-| [tab] | Noisettes (*Corylus*spp.), fraîches ou sèches: | droit nul | illimitée |
+|  | Noisettes (*Corylus*spp.), fraîches ou sèches: | droit nul | illimitée |
 | 0802 21 90 | – en coques, autres que pour l’alimentation des animaux ou pour l’extraction de l’huile |  |  |
 | 0802 22 90 | – sans coques, autres que pour l’alimentation des animaux ou pour l’extraction de l’huile |  |  |
 | 0802 32 90 | Fruits à coque | droit nul | 5 |
@@ -1814,9 +1895,9 @@ La Suisse accorde pour les produits originaires du Royaume-Uni les concessions t
 | 0805 20 00 | Mandarines (y compris tangerines et satsumas), clémentines, wilkings et hybrides similaires d’agrumes, frais ou secs | droit nul | illimitée |
 | 0807 11 00 | Pastèques fraîches | droit nul | illimitée |
 | 0807 19 00 | Melons, frais, autres que les pastèques | droit nul | illimitée |
-| [tab] | Abricots, frais, à découvert: | droit nul | 113 |
+|  | Abricots, frais, à découvert: | droit nul | 113 |
 | 0809 10 11 | – du 1<sup>er</sup> septembre au 30 juin |  |  |
-| [tab] | autrement emballés: | [tab] | [tab] |
+|  | autrement emballés: |  |  |
 | 0809 10 91 | – du 1<sup>er</sup> septembre au 30 juin |  |  |
 | 0809 40 13 | Prunes, fraîches, à découvert, du 1<sup>er</sup> juillet au 30 septembre | 0 | 32 |
 | 0810 10 10 | Fraises, fraîches, du 1<sup>er</sup> septembre au 14 mai | droit nul | 537 |
@@ -1831,35 +1912,35 @@ La Suisse accorde pour les produits originaires du Royaume-Uni les concessions t
 | 0910 20 00 | Safran | droit nul | illimitée |
 | 1001 90 60 | Froment (blé) et méteil [à l’exclusion du froment (blé) dur], dénaturés, pour l’alimentation des animaux | Rabais de 0.60 sur le droit appliqué | 2685 |
 | 1005 90 30 | Maïs pour l’alimentation des animaux | Rabais de 0.50 sur le droit appliqué | 698 |
-| [tab] | Huile d’olive, vierge, autre que pour l’alimentation des animaux: |  |  |
+|  | Huile d’olive, vierge, autre que pour l’alimentation des animaux: |  |  |
 | 1509 10 91 | – en récipients de verre d’une contenance n’excédant pas 2 l | 60,60 <sup>(2)</sup> | illimitée |
 | 1509 10 99 | – en récipients de verre d’une contenance excédant 2 l, ou en autres récipients | 86,70 <sup>(2)</sup> | illimitée |
-| [tab] | Huile d’olive et ses fractions, même raffinées, mais non chimiquement modifiées, autres que pour l’alimentation des animaux: |  |  |
+|  | Huile d’olive et ses fractions, même raffinées, mais non chimiquement modifiées, autres que pour l’alimentation des animaux: |  |  |
 | 1509 90 91 | – en récipients de verre d’une contenance n’excédant pas 2 l | 60,60 <sup>(2)</sup> | illimitée |
 | 1509 90 99 | – en récipients de verre d’une contenance excédant 2 l, ou en autres récipients | 86,70 <sup>(2)</sup> | illimitée |
 | ex 0210 19 91 | Jambon saumuré sans os, introduit dans une vessie ou dans un boyau artificiel | droit nul | 199 |
 | ex 0210 19 91 | Morceau de côtelette sans os, fumé |  |  |
 | 1601 00 111601 00 21 | Saucisses, saucissons et produits similaires, de viande, d’abats ou de sang; préparations alimentaires à base de ces produits des <br>animaux relevant des positions 0101 à 0104, à l’exclusion des sangliers |  |  |
 | ex 0210 19 91ex 1602 49 10 | Cou de porc saumuré et séché à l’air, en pièce entière, en morceaux ou en fines tranches |  |  |
-| [tab] | Tomates, entières ou en morceaux, préparées ou conservées autrement qu’au vinaigre ou <br>à l’acide acétique: |  |  |
+|  | Tomates, entières ou en morceaux, préparées ou conservées autrement qu’au vinaigre ou <br>à l’acide acétique: |  |  |
 | 2002 10 10 | – en récipients excédant 5 kg | 2,50 | illimitée |
 | 2002 10 20 | – en récipients n’excédant pas 5 kg | 4,50 | illimitée |
-| [tab] | Tomates préparées ou conservées autrement qu’au vinaigre ou à ou à l’acide acétique, autres qu’entières ou en morceaux: | droit nul | illimitée |
+|  | Tomates préparées ou conservées autrement qu’au vinaigre ou à ou à l’acide acétique, autres qu’entières ou en morceaux: | droit nul | illimitée |
 | 2002 90 10 | – en récipients excédant 5 kg |  |  |
 | 2002 90 21 | Pulpes, purées et concentrés de tomates, en récipients hermétiquement fermés, dont la teneur en extrait sec est de 25 % en poids ou plus, composés de tomates et d’eau, même additionnés de sel ou d’assaisonnement, en récipients n’excédant pas 5 kg | droit nul | illimitée |
 | 2002 90 29 | Tomates préparées ou conservées autrement qu’au vinaigre ou à l’acide acétique, autres qu’entières ou en morceaux, et autres que pulpes, purées et concentrés de tomates: | droit nul | illimitée |
-| [tab] | – en récipient n’excédant pas 5 kg |  |  |
+|  | – en récipient n’excédant pas 5 kg |  |  |
 | 2003 10 00 | Champignons du genre *Agaricus*, préparés ou conservés autrement qu’au vinaigre ou à l’acide acétique | 0 | 91 |
-| [tab] | Artichauts préparés ou conservés autrement qu’au vinaigre ou à l’acide acétique, congelés, autres que les produits du n<sup>o</sup> 2006: |  |  |
+|  | Artichauts préparés ou conservés autrement qu’au vinaigre ou à l’acide acétique, congelés, autres que les produits du n<sup>o</sup> 2006: |  |  |
 | ex 2004 90 18 | – en récipients excédant 5 kg | 17,5 | illimitée |
 | ex 2004 90 49 | – en récipients n’excédant pas 5 kg | 24,5 | illimitée |
-| [tab] | Asperges préparées ou conservées autrement qu’au vinaigre ou à l’acide acétique, non congelées, autres que les produits du n<sup>o</sup> 2006: | droit nul | illimitée |
+|  | Asperges préparées ou conservées autrement qu’au vinaigre ou à l’acide acétique, non congelées, autres que les produits du n<sup>o</sup> 2006: | droit nul | illimitée |
 | 2005 60 10 | – en récipients excédant 5 kg |  |  |
 | 2005 60 90 | – en récipients n’excédant pas 5 kg |  |  |
-| [tab] | Olives préparées ou conservées autrement qu’au vinaigre ou à l’acide acétique, non congelées, autres que les produits du n<sup>o</sup> 2006: | droit nul | illimitée |
+|  | Olives préparées ou conservées autrement qu’au vinaigre ou à l’acide acétique, non congelées, autres que les produits du n<sup>o</sup> 2006: | droit nul | illimitée |
 | 2005 70 10 | – en récipients excédant 5 kg |  |  |
 | 2005 70 90 | – en récipients n’excédant pas 5 kg |  |  |
-| [tab] | Câpres et artichauts, préparés ou conservés autrement qu’au vinaigre ou à l’acide acétique, non congelés, autres que les produits du n<sup>o</sup> 2006: |  |  |
+|  | Câpres et artichauts, préparés ou conservés autrement qu’au vinaigre ou à l’acide acétique, non congelés, autres que les produits du n<sup>o</sup> 2006: |  |  |
 | ex 2005 99 11 | – en récipients excédant 5 kg | 17,5 | illimitée |
 | ex 2005 99 41 | – en récipients n’excédant pas 5 kg | 24,5 | illimitée |
 | 2008 30 90 | Agrumes, autrement préparés ou conservés, avec ou sans addition de sucre ou d’autres édulcorants ou d’alcool, non dénommés ni compris ailleurs | droit nul | illimitée |
@@ -1867,10 +1948,10 @@ La Suisse accorde pour les produits originaires du Royaume-Uni les concessions t
 | 2008 50 90 | Abricots, autrement préparés ou conservés, avec ou sans addition de sucre ou d’autres édulcorants ou d’alcool, non dénommés ni compris ailleurs | 15 | illimitée |
 | 2008 70 10 | Pulpes de pêches, autrement préparées ou conservées non additionnées de sucre ou d’autres édulcorants, non dénommées ni comprises ailleurs | droit nul | illimitée |
 | 2008 70 90 | Pêches, autrement préparées ou conservées, avec ou sans addition de sucre ou d’autres édulcorants ou d’alcool, non dénommées ni comprises ailleurs | droit nul | illimitée |
-| [tab] | Jus de tout autre agrume que d’orange ou de pamplemousse ou de pomelo, non fermentés, sans addition d’alcool: |  |  |
+|  | Jus de tout autre agrume que d’orange ou de pamplemousse ou de pomelo, non fermentés, sans addition d’alcool: |  |  |
 | ex 2009 39 19 | – non additionnés de sucre ou d’autres édulcorants, concentrés | 6 | illimitée |
 | ex 2009 39 20 | – additionnés de sucre ou d’autres édulcorants, concentrés<br> | 14 | illimitée |
-| [tab] | Vins doux, spécialités et mistelles en récipients d’une contenance: |  |  |
+|  | Vins doux, spécialités et mistelles en récipients d’une contenance: |  |  |
 | 2204 21 50 | – n’excédant pas 2 l <sup>(3)</sup> | 8,5 | illimitée |
 | 2204 29 50 | – excédant 2 l <sup>(3)</sup> | 8,5 | illimitée |
 | [tab]2309 1021[tab]2309 1029 | Aliments pour chiens et chats, en récipients fermés | droit nul | 322 |
@@ -2012,9 +2093,14 @@ Chaque Partie fournit des informations à l’autre Partie par écrit et en temp
 
 ###### Art. 6 Durée de validité et réexamen
 
-<sup>1.</sup> La présente annexe sera appliquée pendant une période transitoire se terminant le 31 décembre 2024.
+<sup>1.</sup>
 
-<sup>2.</sup> Au moins six mois avant la fin de la période transitoire, le Groupe de travail examinera si la présente annexe doit être encore appliquée ou remplacée par une annexe plus complète. Le Comité mixte peut, sur recommandation du Groupe de travail, décider de continuer à appliquer la présente annexe, avec ou sans modifications, pendant une période transitoire prolongée, ou de la remplacer.
+La présente annexe sera appliquée pendant une période transitoire se terminant au plus tôt:
+
+- a. à la date à laquelle entrera en vigueur un accord de libre-échange modernisé se substituant à l’accord commercial et traitant des sujets de cette annexe;
+- b. à la date à laquelle entrera en vigueur tout autre accord entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord traitant des sujets de cette annexe et se substituant à cette dernière.
+
+<sup>2.</sup> Par dérogation au par. 1, le Comité mixte peut, sur recommandation du Groupe de travail, modifier en tout temps la période transitoire et décider de continuer à appliquer la présente annexe, avec ou sans modifications, pendant une nouvelle période transitoire, ou de la remplacer.
 
 <sup>3.</sup> Chaque Partie peut à tout moment communiquer sa décision de mettre fin à l’application de la présente annexe ou de la suspendre. L’extinction ou la suspension prend effet 30 jours après réception de la notification par l’autre partie.
 
@@ -2218,30 +2304,6 @@ Email: organics@iol.ie
 
 Website: www.organic-trust.org
 
-## 9 Global Trust Certification Ltd (GB-ORG-16)
-
-3<sup>rd</sup> Floor
-
-Block 3
-
-Quayside Business Park
-
-Mill Street Dundalk
-
-Co. Louth
-
-Republic of Ireland
-
-A91 WNH1
-
-Téléphone: (+353) 42 932 0912
-
-Fax: (+353) 42 938 6864
-
-Courriel: eoghan.stedman@saiglobal.com
-
-Site Internet: www.saiglobal.com»
-
 Appendice IV
 
 # Législation sur les produits biologiques applicable
@@ -2266,7 +2328,7 @@ Annexe 5
 
 # Modification de l’échange de lettres SPG
 
-Aux fins du présent Accord, l’échange de lettres SPG[^23] incorporé est modifié comme suit:
+Aux fins du présent Accord, l’échange de lettres SPG[^25] incorporé est modifié comme suit:
 
 1. Au par. 1, «dispositions en matière de cumul de l’origine avec des matières originaires, au sens des règles d’origine du SPG, de la Communauté européenne, de la Suisse ou de la Norvège» est remplacé par «dispositions en matière de cumul de l’origine avec des matières originaires, au sens des règles d’origine du SPG, du Royaume-Uni, de l’Union européenne, de la Suisse ou de la Norvège».
 
@@ -2282,7 +2344,7 @@ Annexe 6
 
 # Modification de l’accord sur la lutte contre la fraude
 
-Aux fins du présent Accord, l’accord sur la lutte contre la fraude[^24] incorporé est modifié comme suit:
+Aux fins du présent Accord, l’accord sur la lutte contre la fraude[^26] incorporé est modifié comme suit:
 
 1. À l’art. 39, par. 3, «et au moins une fois par an» n’est pas incorporé.
 
@@ -2360,13 +2422,15 @@ J’ai l’honneur de confirmer que la proposition précitée est acceptable pou
 [^12]: Compte tenu des dispositions mentionnées dans l’échange de lettres du 8 juillet 2019 joint à cet accord, le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord et la Confédération suisse n’appliquent pas l’Accord aux bases militaires souveraines.
 [^13]: RS 0.632.401
 [^14]: RS 0.632.401.23
-[^15]: RS 0.632.20 annexe 1A.8
-[^16]: Les parties conviennent que le présent paragraphe s’applique à l’Accord de commerce et de coopération du 24 décembre 2020 entre l’Union européenne et la Communauté européenne de l’énergie atomique, d’une part, et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord, d’autre part, et à l’Accord de libre-échange du 29 décembre 2020 entre le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord et la République de Turquie, à partir de l’application provisoire de la décision no 2/2021 du Comité mixte du commerce Suisse‒Royaume-Uni.
-[^17]: Les parties conviennent de déroger à l’obligation d’inclure sur la preuve d’origine la mention visée à l’art. 8, par. 4.
-[^18]: JO CE L 302 du 15.11.1985, p. 23.
-[^19]: Par exemple: documents d’importation, certificats de circulation, factures, déclarations du fabricant, etc., se référant aux produits mis en œuvre ou aux marchandises réexportées en l’état.
-[^20]: RS 0.172.052.68
-[^21]: RS 0.946.526.81
-[^22]: RS 0.916.026.81
-[^23]: RS 0.632.401.021
-[^24]: RS 0.351.926.81
+[^15]: RS 0.632.401.31
+[^16]: RS 0.632.401.02
+[^17]: RS 0.632.20 annexe 1A.8
+[^18]: Les parties conviennent que le présent paragraphe s’applique à l’Accord de commerce et de coopération du 24 décembre 2020 entre l’Union européenne et la Communauté européenne de l’énergie atomique, d’une part, et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord, d’autre part, et à l’Accord de libre-échange du 29 décembre 2020 entre le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord et la République de Turquie, à partir de l’application provisoire de la décision no 2/2021 du Comité mixte du commerce Suisse‒Royaume-Uni.
+[^19]: Les parties conviennent de déroger à l’obligation d’inclure sur la preuve d’origine la mention visée à l’art. 8, par. 4.
+[^20]: JO CE L 302 du 15.11.1985, p. 23.
+[^21]: Par exemple: documents d’importation, certificats de circulation, factures, déclarations du fabricant, etc., se référant aux produits mis en œuvre ou aux marchandises réexportées en l’état.
+[^22]: RS 0.172.052.68
+[^23]: RS 0.946.526.81
+[^24]: RS 0.916.026.81
+[^25]: RS 0.632.401.021
+[^26]: RS 0.351.926.81
