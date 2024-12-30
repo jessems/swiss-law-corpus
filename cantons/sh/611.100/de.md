@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "611.100"
 title: "Finanzhaushaltsgesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/246263/de"
+version: "2024-12-31"
+source: "https://www.lexfind.ch/tolv/254930/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14556"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kanton Schaffhausen
 611.100
 
 Finanzhaushaltsgesetz
-Vom 20. Februar 2017 (Stand 1. Januar 2024)
+Vom 20. Februar 2017 (Stand 31. Dezember 2024)
 Der Kantonsrat Schaffhausen
 gestützt auf Art. 96 f. der Kantonsverfassung
 beschliesst:
@@ -376,7 +376,8 @@ sofern die Reserve genügend geäufnet ist.
 
 Der Kantonsrat bzw. die Gemeindeversammlung oder der Einwohnerrat
 beschliessen die Auflösung einer finanzpolitischen Reserve spätestens am
-Ende des genehmigten Zeitraums. Die vorzeitige Auflösung ist jederzeit zulässig.
+Ende des genehmigten Zeitraums. Der aufzulösende Betrag wird im ausserordentlichen Ertrag verbucht und ist wieder frei verwendbar. Die vorzeitige
+Auflösung ist jederzeit zulässig. *
 6
 
 Art. 13
@@ -421,7 +422,6 @@ c)
 nennt die Grundlagen der Rechnungslegung und begründeten Abweichungen von dem vom Regierungsrat bezeichneten Rechnungslegungsmodell
 fasst die Rechnungslegungsgrundsätze einschliesslich der wesentlichen Bilanzierungs- und Bewertungsgrundsätze zusammen
 zeigt die Ursachen der Veränderungen im Eigenkapital auf (Eigenkapitalnachweis)
-
 7
 
 611.100
@@ -1026,11 +1026,12 @@ der Anpassung gemäss Absatz 2 beginnt.
 
 Art. 45bis * Übergangsbestimmung zu Art. 12a
 Für finanzpolitische Reserven und Vorfinanzierungen, die vor Inkrafttreten
-des neuen Rechts (Fassung gemäss Gesetz vom Datum) beschlossen wurden, gelangt das bisherige Recht zur Anwendung. Die genehmigten Vorgaben wie Zweck, Zeitraum, Äufnung, Entnahme und Auflösung dieser Reserven dürfen nicht mehr geändert werden und es dürfen keine weiteren Einlagen mehr getätigt werden.
+des neuen Rechts (Fassung gemäss Gesetz vom 31. März 2025) beschlossen wurden, gelangt mit Ausnahme der Auflösung das bisherige Recht zur
+Anwendung. Die genehmigten Vorgaben wie Zweck, Zeitraum, Äufnung,
+Entnahme dieser Reserven dürfen nicht mehr geändert werden und es dürfen keine weiteren Einlagen mehr getätigt werden. Bei Auflösung einer finanzpolitischen Reserve wird der aufzulösende Betrag im ausserordentlichen Ertrag verbucht und ist wieder frei verwendbar. *
 1
 
 Art. 46
-
 1)
 
 18
@@ -1090,29 +1091,17 @@ Amtsblatt 2017, S 335.
 Kanton Schaffhausen
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
+Beschluss Inkrafttreten Element
 
 Änderung
 
-Fundstelle
-
-20.02.2017
-
-01.01.2018
+20.02.2017 01.01.2018
 
 Erlass
 
-Erstfassung
+Erstfassung Abl. 2017, S. 335, S. 866
 
-Abl. 2017, S. 335, S. 866
-
-02.12.2019
-
-31.12.2019
+02.12.2019 31.12.2019
 
 Art. 1 Abs. 2
 
@@ -1120,9 +1109,7 @@ geändert
 
 Abl. 2019, S. 2047, 2020, S. 475
 
-02.12.2019
-
-31.12.2019
+02.12.2019 31.12.2019
 
 Art. 32 Abs. 2
 
@@ -1130,9 +1117,7 @@ geändert
 
 Abl. 2019, S. 2047, 2020, S. 475
 
-02.12.2019
-
-31.12.2019
+02.12.2019 31.12.2019
 
 Art. 45 Abs. 1
 
@@ -1140,19 +1125,13 @@ geändert
 
 Abl. 2019, S. 2047, 2020, S. 475
 
-15.05.2023
-
-01.01.2024
+15.05.2023 01.01.2024
 
 Art. 12a
 
-totalrevidiert
+totalrevidiert Abl. 2023, S. 902, S. 2119
 
-Abl. 2023, S. 902, S. 2119
-
-15.05.2023
-
-01.01.2024
+15.05.2023 01.01.2024
 
 Art. 45bis
 
@@ -1160,7 +1139,23 @@ eingefügt
 
 Abl. 2023, S. 902, S. 2119
 
+31.03.2025 31.12.2024
+
+Art. 12a Abs. 6 geändert
+
+Abl. 04.04.2025, S. 13, Abl.
+04.07.2025, S. 14
+
+31.03.2025 31.12.2024
+
+Art. 45bis Abs. 1 geändert
+
+Abl. 04.04.2025, S. 13, Abl.
+04.07.2025, S. 14
+
 20
+
+Fundstelle
 
 611.100
 
@@ -1169,49 +1164,40 @@ Kanton Schaffhausen
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
-
-Inkrafttreten
-
-Änderung
+Beschluss Inkrafttreten Änderung
 
 Fundstelle
 
 Erlass
 
-20.02.2017
+20.02.2017 01.01.2018
 
-01.01.2018
-
-Erstfassung
-
-Abl. 2017, S. 335, S. 866
+Erstfassung Abl. 2017, S. 335, S. 866
 
 Art. 1 Abs. 2
 
-02.12.2019
-
-31.12.2019
+02.12.2019 31.12.2019
 
 geändert
 
-Abl. 2019, S. 2047, 2020, S. 475
-
 Art. 12a
 
-15.05.2023
+15.05.2023 01.01.2024
 
-01.01.2024
+totalrevidiert Abl. 2023, S. 902, S. 2119
 
-totalrevidiert
+Abl. 2019, S. 2047, 2020, S. 475
 
-Abl. 2023, S. 902, S. 2119
+Art. 12a Abs. 6 31.03.2025 31.12.2024
+
+geändert
+
+Abl. 04.04.2025, S. 13, Abl.
+04.07.2025, S. 14
 
 Art. 32 Abs. 2
 
-02.12.2019
-
-31.12.2019
+02.12.2019 31.12.2019
 
 geändert
 
@@ -1219,9 +1205,7 @@ Abl. 2019, S. 2047, 2020, S. 475
 
 Art. 45 Abs. 1
 
-02.12.2019
-
-31.12.2019
+02.12.2019 31.12.2019
 
 geändert
 
@@ -1229,12 +1213,17 @@ Abl. 2019, S. 2047, 2020, S. 475
 
 Art. 45bis
 
-15.05.2023
-
-01.01.2024
+15.05.2023 01.01.2024
 
 eingefügt
 
 Abl. 2023, S. 902, S. 2119
+
+Art. 45bis Abs. 1 31.03.2025 31.12.2024
+
+geändert
+
+Abl. 04.04.2025, S. 13, Abl.
+04.07.2025, S. 14
 
 21
