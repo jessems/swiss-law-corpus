@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.1"
 title: "Baugesetz"
 lang: "de"
-version: "2023-02-01"
-source: "https://www.lexfind.ch/tolv/246985/de"
+version: "2024-12-31"
+source: "https://www.lexfind.ch/tolv/248966/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18823"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Baugesetz
 (BauG)
-vom 15.12.2016 (Stand 01.02.2023)
+vom 15.12.2016 (Stand 31.12.2024)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 6, 31 Absatz 1 und 42 Absatz 1 der Kantonsverfassung;
@@ -1592,6 +1592,8 @@ a)
 
 b)
 
+2
+
 32
 
 die Ausnützungsziffer nach altem Recht wird mit Inkrafttreten des vorliegenden Gesetzes durch die GFZ ersetzt. Eine Tabelle im Anhang
@@ -1599,13 +1601,10 @@ zur BauV gibt für die bisherigen Werte der Ausnützungsziffer die entsprechende
 keinesfalls zu einer Verringerung des Baupotenzials führen;
 bis die kantonalen Bestimmungen im BZR eingefügt worden sind, werden die Gesamthöhe und die Fassadenhöhe nach altem Recht berechnet.
 
-705.1
-Die BZR sind innert sieben Jahren ab Inkrafttreten des vorliegenden Gesetzes anzupassen.
-2
+Die BZR müssen bis 31. Dezember 2029 angepasst werden. *
 
-In einer Übergangszeit von sieben Jahren kann der Gemeinderat mittels
-Beschlüssen rein redaktionelle nichtmaterielle Anpassungen wie die terminologischen Neuerungen und die veränderten Verweise auf das neue Recht
-sowie der Hinweis auf die derogatorische Kraft der neuen kantonalen Gesetzgebung festlegen.
+705.1
+Während der Übergangsfrist können rein redaktionelle und nicht materiellrechtliche Anpassungen wie terminologische Neubestimmungen und die Änderung von Verweisen auf das neue Recht sowie der Hinweis auf den Vorrang der neuen kantonalen Gesetzgebung Gegenstand eines Gemeinderatsbeschlusses sein. *
 3
 
 Personen, welche die Mindestqualifikationen für die Erarbeitung von Plänen nicht erfüllen, erhalten eine Frist von fünf Jahren ab Inkrafttreten des
@@ -1707,6 +1706,8 @@ Art. T2-1
 15.09.2022
 15.09.2022
 15.09.2022
+12.12.2024
+12.12.2024
 
 Art. 2a
 Art. 2a Abs. 1
@@ -1735,6 +1736,8 @@ Art. 50 Abs. 4
 Art. 60a
 Titel T3
 Art. T3-1
+Art. T1-1 Abs. 2
+Art. T1-1 Abs. 3
 
 34
 
@@ -1765,6 +1768,8 @@ Art. T3-1
 01.02.2023
 01.02.2023
 01.02.2023
+31.12.2024
+31.12.2024
 
 Änderung
 Erstfassung
@@ -1854,6 +1859,10 @@ eingefügt
 RO/AGS 2023-012
 eingefügt
 RO/AGS 2023-012
+geändert
+RO/AGS 2024-146
+geändert
+RO/AGS 2024-146
 
 705.1
 
@@ -1938,6 +1947,8 @@ Art. 47 Abs. 2quinquies
 Art. 47 Abs. 3
 Art. 50 Abs. 4
 Art. 60a
+Art. T1-1 Abs. 2
+Art. T1-1 Abs. 3
 Titel T2
 
 15.09.2022
@@ -1948,6 +1959,8 @@ Titel T2
 15.09.2022
 15.09.2022
 15.09.2022
+12.12.2024
+12.12.2024
 15.12.2016
 
 Art. T2-1
@@ -1981,6 +1994,8 @@ Art. T3-1
 01.02.2023
 01.02.2023
 01.02.2023
+31.12.2024
+31.12.2024
 01.01.2022
 
 Quelle Publikation
@@ -2057,6 +2072,10 @@ geändert
 RO/AGS 2023-012
 eingefügt
 RO/AGS 2023-012
+geändert
+RO/AGS 2024-146
+geändert
+RO/AGS 2024-146
 eingefügt
 RO/AGS 2021-182, 2021-183,
 2021-184

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.1"
 title: "Baugesetz"
 lang: "fr"
-version: "2023-02-01"
-source: "https://www.lexfind.ch/tolv/246985/fr"
+version: "2024-12-31"
+source: "https://www.lexfind.ch/tolv/248966/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18823"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 sur les constructions
 (LC)
-du 15.12.2016 (état 01.02.2023)
+du 15.12.2016 (état 31.12.2024)
 
 Le Grand Conseil du canton du Valais
 vu les articles 6, 31 alinéa 1 et 42 alinéa 1 de la Constitution cantonale;
@@ -1656,6 +1656,8 @@ a)
 
 b)
 
+2
+
 l'indice d'utilisation selon l'ancienne loi est remplacé à l'entrée en vigueur de la présente loi par l'IBUS. Un tableau annexé à l'OC indique
 les valeurs correspondantes de l'IBUS par rapport à l'ancien indice
 d'utilisation. Dans tous les cas, aucune réduction de potentiel à bâtir
@@ -1663,13 +1665,13 @@ ne doit résulter de ce remplacement d'indice;
 la hauteur totale et celle des façades des constructions sont calculées
 selon l'ancien droit jusqu'à l'implémentation des dispositions cantonales dans le RCCZ.
 
-Les RCCZ doivent être adaptés dans les sept ans à partir de l'entrée en vigueur de la présente loi.
-2
+Les RCCZ doivent être adaptés d’ici au 31 décembre 2029. *
 
-Dans la période transitoire de sept ans, les adaptations exclusivement rédactionnelles et non matérielles, telles que le remplacement des notions et
-la modification des renvois au nouveau droit, ainsi que la mise en garde de
-la primauté de la nouvelle législation cantonale peuvent faire l'objet d'une
-décision du conseil municipal.
+Durant la période transitoire, les adaptations exclusivement rédactionnelles
+et non matérielles, telles que le remplacement des notions et la modification
+des renvois au nouveau droit, ainsi que la mise en garde de la primauté de
+la nouvelle législation cantonale peuvent faire l'objet d'une décision du
+conseil municipal. *
 3
 
 Les personnes ne répondant pas aux exigences minimales posées pour
@@ -1684,13 +1686,13 @@ Le Conseil d’Etat constate pour chaque commune et pour le SeCC que la
 plateforme fonctionne de manière adéquate.
 1
 
-33
-
-705.1
 Durant les 6 mois suivant la constatation par le Conseil d’Etat du fonctionnement adéquat de la plateforme dans une commune ou au SeCC, les dossiers déposés sous forme papier sont digitalisés et déposés sans frais sur la
 plateforme par l’autorité compétente.
 2
 
+33
+
+705.1
 T3 Disposition transitoire de la modification du 15 septembre
 2022 *
 Art. T3-1 *
@@ -1777,6 +1779,8 @@ Art. T2-1
 15.09.2022
 15.09.2022
 15.09.2022
+12.12.2024
+12.12.2024
 
 Art. 2a
 Art. 2a al. 1
@@ -1805,6 +1809,8 @@ Art. 50 al. 4
 Art. 60a
 Titre T3
 Art. T3-1
+Art. T1-1 al. 2
+Art. T1-1 al. 3
 
 01.02.2023
 01.02.2023
@@ -1833,6 +1839,8 @@ Art. T3-1
 01.02.2023
 01.02.2023
 01.02.2023
+31.12.2024
+31.12.2024
 
 Modification
 Source publication
@@ -1922,6 +1930,10 @@ introduit
 RO/AGS 2023-012
 introduit
 RO/AGS 2023-012
+modifié
+RO/AGS 2024-146
+modifié
+RO/AGS 2024-146
 
 35
 
@@ -1963,6 +1975,8 @@ Art. 47 al. 2quinquies
 Art. 47 al. 3
 Art. 50 al. 4
 Art. 60a
+Art. T1-1 al. 2
+Art. T1-1 al. 3
 Titre T2
 Art. T2-1
 Titre T3
@@ -2083,6 +2097,12 @@ RO/AGS 2023-012
 15.09.2022 01.02.2023
 introduit
 RO/AGS 2023-012
+12.12.2024 31.12.2024
+modifié
+RO/AGS 2024-146
+12.12.2024 31.12.2024
+modifié
+RO/AGS 2024-146
 15.12.2016 01.01.2022
 introduit
 RO/AGS 2021-182,
@@ -2097,3 +2117,7 @@ RO/AGS 2023-012
 15.09.2022 01.02.2023
 introduit
 RO/AGS 2023-012
+
+705.1
+
+37
