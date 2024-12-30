@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.1"
 title: "Baugesetz"
 lang: "fr"
-version: "2023-02-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/705.1/versions/3366/show_as_json"
+version: "2024-12-31"
+source: "https://lex.vs.ch/api/fr/texts_of_law/705.1/versions/3430/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18823"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur les constructions
 
 (LC)
 
-du 15.12.2016 (état 01.02.2023)
+du 15.12.2016 (état 31.12.2024)
 
 Le Grand Conseil du canton du Valais
 
@@ -738,9 +738,9 @@ Dans les cas de peu de gravité, l'amende peut être réduite.
 - a) l'indice d'utilisation selon l'ancienne loi est remplacé à l'entrée en vigueur de la présente loi par l'IBUS. Un tableau annexé à l'OC indique les valeurs correspondantes de l'IBUS par rapport à l'ancien indice d'utilisation. Dans tous les cas, aucune réduction de potentiel à bâtir ne doit résulter de ce remplacement d'indice;
 - b) la hauteur totale et celle des façades des constructions sont calculées selon l'ancien droit jusqu'à l'implémentation des dispositions cantonales dans le RCCZ.
 
-<sup>2</sup> Les RCCZ doivent être adaptés dans les sept ans à partir de l'entrée en vigueur de la présente loi.
+<sup>2</sup> Les RCCZ doivent être adaptés d’ici au 31 décembre 2029. \*
 
-<sup>3</sup> Dans la période transitoire de sept ans, les adaptations exclusivement rédactionnelles et non matérielles, telles que le remplacement des notions et la modification des renvois au nouveau droit, ainsi que la mise en garde de la primauté de la nouvelle législation cantonale peuvent faire l'objet d'une décision du conseil municipal.
+<sup>3</sup> Durant la période transitoire, les adaptations exclusivement rédactionnelles et non matérielles, telles que le remplacement des notions et la modification des renvois au nouveau droit, ainsi que la mise en garde de la primauté de la nouvelle législation cantonale peuvent faire l'objet d'une décision du conseil municipal. \*
 
 <sup>4</sup> Les personnes ne répondant pas aux exigences minimales posées pour les auteurs de plans disposent d'un délai de cinq ans dès l'entrée en vigueur de la présente loi pour acquérir les compétences ou les reconnaissances requises.
 
@@ -804,6 +804,8 @@ RCV BO/Abl. 1/2017, 31/2017
 | 15.09.2022 | 01.02.2023 | Art. 60a | introduit | RO/AGS 2023-012 |
 | 15.09.2022 | 01.02.2023 | Titre T3 | introduit | RO/AGS 2023-012 |
 | 15.09.2022 | 01.02.2023 | Art. T3-1 | introduit | RO/AGS 2023-012 |
+| 12.12.2024 | 31.12.2024 | Art. T1-1 al. 2 | modifié | RO/AGS 2024-146 |
+| 12.12.2024 | 31.12.2024 | Art. T1-1 al. 3 | modifié | RO/AGS 2024-146 |
 
 # Tableau des modifications par disposition
 
@@ -843,6 +845,8 @@ RCV BO/Abl. 1/2017, 31/2017
 | Art. 47 al. 3 | 15.09.2022 | 01.02.2023 | modifié | RO/AGS 2023-012 |
 | Art. 50 al. 4 | 15.09.2022 | 01.02.2023 | modifié | RO/AGS 2023-012 |
 | Art. 60a | 15.09.2022 | 01.02.2023 | introduit | RO/AGS 2023-012 |
+| Art. T1-1 al. 2 | 12.12.2024 | 31.12.2024 | modifié | RO/AGS 2024-146 |
+| Art. T1-1 al. 3 | 12.12.2024 | 31.12.2024 | modifié | RO/AGS 2024-146 |
 | Titre T2 | 15.12.2016 | 01.01.2022 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
 | Art. T2-1 | 15.12.2016 | 01.01.2022 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
 | Titre T3 | 15.09.2022 | 01.02.2023 | introduit | RO/AGS 2023-012 |
