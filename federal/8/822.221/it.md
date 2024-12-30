@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031"
 title: "Ordinanza del 19 giugno 1995 sulla durata del lavoro e del riposo dei conducenti professionali di veicoli a motore (Ordinanza per gli autisti, OLR 1)"
 short: "OLR 1"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20230901-it-xml-2.xml"
+version: "2024-12-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20241231/it/xml/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20241231-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla durata del lavoro e del riposo <br>dei conducenti professiona
 
 (Ordinanza per gli autisti, OLR 1)
 
-del 19 giugno 1995 (Stato 1° settembre 2023)
+del 19 giugno 1995 (Stato 31 dicembre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -395,19 +395,21 @@ Il conducente deve apportare sul disco le seguenti indicazioni:
 
 ###### Art. 14c[^98] Presentazione dei documenti o dei dati riguardanti il tachigrafo
 
-<sup>1</sup> Se guida un veicolo con un tachigrafo analogico, il conducente deve essere in grado di presentare in qualsiasi momento all’autorità d’esecuzione il disco del giorno in corso e i dischi utilizzati nei precedenti 28 giorni nonché la carta del conducente, nel caso sia titolare di una tale carta; i dischi precedenti sono restituiti al datore di lavoro affinché li conservi (art. 18 cpv. 3).[^99]
+<sup>1</sup> Se guida un veicolo con un tachigrafo analogico, il conducente deve essere in grado di presentare in qualsiasi momento all’autorità d’esecuzione il disco del giorno in corso e i dischi utilizzati nei precedenti 56 giorni nonché la carta del conducente, nel caso sia titolare di una tale carta; i dischi precedenti sono restituiti al datore di lavoro affinché li conservi (art. 18 cpv. 3).[^99]
+
+<sup>1bis</sup> Se guida a titolo professionale un autoveicolo per il trasporto di persone che, oltre a quello del conducente, ha un numero di posti a sedere non superiore a 16 (art. 4 cpv. 2 lett. a in combinato disposto con art. 4 cpv. 2<sup>bis</sup>) ed è provvisto di tachigrafo analogico, il conducente deve essere in grado di presentare in qualsiasi momento all’autorità di esecuzione il disco del giorno in corso e i dischi utilizzati nei precedenti 28 giorni nonché la carta del conducente, nel caso sia titolare di una tale carta.[^100]
 
 <sup>2</sup> Se guida un veicolo con un tachigrafo digitale, il conducente deve essere in grado di presentare in ogni momento all’autorità d’esecuzione la carta del conducente.
 
 <sup>3</sup>
 
-Se guida alternativamente un veicolo con tachigrafo analogico e un veicolo con tachigrafo digitale, il conducente deve poter presentare in ogni momento all’autorità:
+Se guida alternativamente un veicolo con tachigrafo analogico e un veicolo con tachigrafo digitale, il conducente deve poter presentare in ogni momento all’autorità d’esecuzione:[^101]
 
 - a. il disco e gli estratti della giornata in corso conformemente all’articolo 14*b* capoversi 4 e 5;
-- b. i dischi e gli estratti dei precedenti 28 giorni durante i quali ha guidato un veicolo conformemente all’articolo 14*b* capoversi 4 e 5;
-- c. la carta del conducente.[^100]
+- b.[^102] i dischi, i fogli speciali di cui all’articolo 14*b* capoverso 4 e gli estratti secondo l’articolo 14*b* capoverso 5 dei precedenti 56 giorni durante i quali ha guidato un veicolo;
+- c. la carta del conducente.[^103]
 
-###### Art. 14d[^101] Tachigrafo digitale per veicoli da noleggio
+###### Art. 14d[^104] Tachigrafo digitale per veicoli da noleggio
 
 I noleggiatori di veicoli devono, su richiesta, mettere a disposizione del locatario, al più tardi entro un mese dalla fine del periodo di noleggio, i dati registrati nella memoria del tachigrafo che si riferiscono alle corse effettuate dal locatario e ai quali quest’ultimo non può accedere direttamente. A tale riguardo dev’essere garantita la protezione dei dati.
 
@@ -417,7 +419,7 @@ I noleggiatori di veicoli devono, su richiesta, mettere a disposizione del locat
 
 Il lavoratore compila un libretto di lavoro indicante la durata del suo lavoro, se:
 
-- a.[^102] non gli è dato di provarla con altri mezzi di controllo (dischi del tachigrafo, carta del conducente, estratti, rapporti giornalieri e apparecchi di controllo del tempo di lavoro); o
+- a.[^105] non gli è dato di provarla con altri mezzi di controllo (dischi del tachigrafo, carta del conducente, estratti, rapporti giornalieri e apparecchi di controllo del tempo di lavoro); o
 - b. non esercita un’attività secondo un orario fisso di lavoro.
 
 <sup>2</sup> Il lavoratore può utilizzare soltanto un libretto di lavoro alla volta, anche se è occupato presso più di un datore di lavoro. Il libretto di lavoro è personale e non trasferibile.
@@ -437,7 +439,7 @@ Mediante i mezzi di controllo disponibili, il datore di lavoro si accerta in con
 - c. i tempi di disponibilità;
 - d. i periodi di riposo giornalieri effettuati e, in caso di eventuale ripartizione del riposo, la durata dei periodi parziali di riposo;
 - e. i giorni di riposo settimanali effettuati e, in caso di eventuale riduzione, la durata dei periodi di riposo ridotti;
-- f. eventuali periodi di lavoro presso altri datori di lavoro.[^103]
+- f. eventuali periodi di lavoro presso altri datori di lavoro.[^106]
 
 <sup>2</sup>
 
@@ -445,19 +447,19 @@ I conducenti indipendenti iscrivono in un registro le seguenti indicazioni:
 
 - a. il periodo di guida giornaliero;
 - b. i periodi di riposo giornalieri effettuati e, in caso di eventuale ripartizione del riposo, la durata dei periodi parziali di riposo;
-- c. i giorni di riposo settimanali effettuati e, in caso di eventuale riduzione, la durata dei periodi di riposo ridotti.[^104]
+- c. i giorni di riposo settimanali effettuati e, in caso di eventuale riduzione, la durata dei periodi di riposo ridotti.[^107]
 
 <sup>3</sup> Per i conducenti il cui periodo di guida giornaliero è manifestamente inferiore a 7 ore, secondo il controllo sommario dei dischi del tachigrafo, non è necessario iscrivere nel registro la durata della guida.
 
-<sup>4</sup> Al più tardi alla fine del mese, il registro previsto nei capoversi 1 e 2 deve contenere tutte le iscrizioni relative al penultimo mese. Per i conducenti che svolgono l’attività all’estero il registro deve essere compilato appena possibile dopo il rientro in Svizzera.[^105]
+<sup>4</sup> Al più tardi alla fine del mese, il registro previsto nei capoversi 1 e 2 deve contenere tutte le iscrizioni relative al penultimo mese. Per i conducenti che svolgono l’attività all’estero il registro deve essere compilato appena possibile dopo il rientro in Svizzera.[^108]
 
-<sup>4bis</sup> Su richiesta del lavoratore, il datore di lavoro deve consegnargli una copia del registro.[^106]
+<sup>4bis</sup> Su richiesta del lavoratore, il datore di lavoro deve consegnargli una copia del registro.[^109]
 
-<sup>5</sup> I datori di lavoro e i conducenti indipendenti che fanno tenere da terzi il registro o la gestione dei dati memorizzati restano responsabili dell’esattezza delle iscrizioni, della sicurezza, della conservazione dei dati scaricati e della loro completezza.[^107]
+<sup>5</sup> I datori di lavoro e i conducenti indipendenti che fanno tenere da terzi il registro o la gestione dei dati memorizzati restano responsabili dell’esattezza delle iscrizioni, della sicurezza, della conservazione dei dati scaricati e della loro completezza.[^110]
 
-<sup>6</sup> L’autorità di esecuzione può dispensare dal compilare il registro dei periodi di lavoro, di guida e di riposo secondo i capoversi 1 e 2 il conducente che esercita l’attività professionale secondo un orario quotidiano invariabile, che escluda ogni infrazione delle prescrizioni sulla durata del lavoro, della guida e del riposo. La corrispondente decisione di dispensa, la cui validità è limitata a un anno, menziona l’orario e il nome del conducente ed eventualmente del datore di lavoro; non può essere prorogata se, durante il periodo di dispensa, il conducente ha effettuato oltre 20 corse all’infuori dell’orario.[^108]
+<sup>6</sup> L’autorità di esecuzione può dispensare dal compilare il registro dei periodi di lavoro, di guida e di riposo secondo i capoversi 1 e 2 il conducente che esercita l’attività professionale secondo un orario quotidiano invariabile, che escluda ogni infrazione delle prescrizioni sulla durata del lavoro, della guida e del riposo. La corrispondente decisione di dispensa, la cui validità è limitata a un anno, menziona l’orario e il nome del conducente ed eventualmente del datore di lavoro; non può essere prorogata se, durante il periodo di dispensa, il conducente ha effettuato oltre 20 corse all’infuori dell’orario.[^111]
 
-###### Art. 16a[^109] Scaricamento di dati dal tachigrafo digitale
+###### Art. 16a[^112] Scaricamento di dati dal tachigrafo digitale
 
 Se il veicolo è provvisto di tachigrafo digitale, i datori di lavoro e i conducenti indipendenti devono provvedere affinché:
 
@@ -466,7 +468,6 @@ Se il veicolo è provvisto di tachigrafo digitale, i datori di lavoro e i conduc
   - 1. al più tardi ogni tre mesi a partire dal primo giorno della registrazione,
   - 2. prima che un veicolo o un tachigrafo sia noleggiato a un’altra azienda o venduto; oppure
   - 3. se il tachigrafo non funziona più correttamente, ma i dati possono ancora essere scaricati;
-
 - b.
   i dati siano scaricati dalla carta del conducente:
   - 1. settimanalmente,
@@ -488,20 +489,20 @@ Se il veicolo è provvisto di tachigrafo digitale, i datori di lavoro e i conduc
 Il datore di lavoro deve ripartire l’attività professionale del conducente in modo che questi, nell’arco di quattro settimane consecutive e al fine di effettuare un periodo di riposo settimanale di almeno 45 ore, possa ritornare:
 
 - a. nella sede dell’impresa da cui normalmente dipende e dove inizia il suo periodo di riposo settimanale; oppure
-- b. al proprio domicilio.[^110]
+- b. al proprio domicilio.[^113]
 
 <sup>1ter</sup>
 
 Laddove il conducente abbia effettuato due periodi di riposo settimanale ridotti consecutivi ai sensi dell’articolo 11 capoverso 7, il datore di lavoro deve ripartire l’attività professionale del conducente in modo che questi possa ritornare, già prima dell’inizio del periodo di riposo settimanale regolare superiore a 45 ore effettuato a compensazione:
 
 - a. nella sede dell’impresa da cui normalmente dipende e dove inizia il suo periodo di riposo settimanale; oppure
-- b. al proprio domicilio.[^111]
+- b. al proprio domicilio.[^114]
 
 <sup>2</sup> Il datore di lavoro deve vegliare a che il lavoratore osservi le disposizioni sulla durata del lavoro, della guida e del riposo, tenga correttamente i mezzi di controllo e glieli consegni per tempo.
 
 <sup>3</sup> Il datore di lavoro tiene un elenco comprendente i nomi dei conducenti, il loro indirizzo e la loro data di nascita nonché l’eventuale numero dei libretti di lavoro.
 
-<sup>3bis</sup> Il datore di lavoro deve vegliare a che i dati personali dei conducenti raccolti in relazione all’esecuzione della presente ordinanza siano utilizzati unicamente ai fini della stessa e protetti da accessi non autorizzati.[^112]
+<sup>3bis</sup> Il datore di lavoro deve vegliare a che i dati personali dei conducenti raccolti in relazione all’esecuzione della presente ordinanza siano utilizzati unicamente ai fini della stessa e protetti da accessi non autorizzati.[^115]
 
 <sup>4</sup> Il salario dei lavoratori non può essere calcolato in base alle distanze percorse, al volume delle merci trasportate o ad altre prestazioni che compromettono la sicurezza della circolazione stradale.
 
@@ -513,25 +514,25 @@ Laddove il conducente abbia effettuato due periodi di riposo settimanale ridotti
 
 <sup>3</sup>
 
-I datori di lavoro e i conducenti indipendenti devono conservare per tre anni, ordinati per conducente, presso la sede dell’azienda:[^113]
+I datori di lavoro e i conducenti indipendenti devono conservare per tre anni, ordinati per conducente, presso la sede dell’azienda:[^116]
 
 - a. i dischi del tachigrafo (art. 14);
-- b.[^114] tutti i dati scaricati sia dalla memoria del tachigrafo digitale sia dalle carte del conducente e dell’azienda e le rispettive copie di sicurezza (art. 16*a*); il termine di conservazione decorre dal momento in cui il pacchetto di dati è scaricato;
-- c.[^115] i fogli settimanali del libretto di lavoro, prove equivalenti e i libretti di lavoro riempiti (art. 15);
-- d.[^116] il registro dei periodi di lavoro, di guida e di risposo (art. 16);
-- e.[^117] eventuali decisioni di dispensa (art. 16 cpv. 6).
+- b.[^117] tutti i dati scaricati sia dalla memoria del tachigrafo digitale sia dalle carte del conducente e dell’azienda e le rispettive copie di sicurezza (art. 16*a*); il termine di conservazione decorre dal momento in cui il pacchetto di dati è scaricato;
+- c.[^118] i fogli settimanali del libretto di lavoro, prove equivalenti e i libretti di lavoro riempiti (art. 15);
+- d.[^119] il registro dei periodi di lavoro, di guida e di risposo (art. 16);
+- e.[^120] eventuali decisioni di dispensa (art. 16 cpv. 6).
 
-<sup>4</sup> Le succursali che dispongono di veicoli in maniera autonoma conservano questi documenti e questi dati nella propria sede.[^118]
+<sup>4</sup> Le succursali che dispongono di veicoli in maniera autonoma conservano questi documenti e questi dati nella propria sede.[^121]
 
-<sup>5</sup> Su richiesta, i documenti e i dati devono essere presentati o inviati all’autorità d’esecuzione nella forma richiesta da quest’ultima.[^119]
+<sup>5</sup> Su richiesta, i documenti e i dati devono essere presentati o inviati all’autorità d’esecuzione nella forma richiesta da quest’ultima.[^122]
 
-<sup>6</sup> Le informazioni a fini statistici o di ricerca sono rette dalle disposizioni della legge federale del 25 settembre 2020[^120] sulla protezione dei dati, dell’ordinanza del 31 agosto 2022[^121] sulla protezione dei dati e della legge federale del 9 ottobre 1992[^122] sulla statistica federale.[^123]
+<sup>6</sup> Le informazioni a fini statistici o di ricerca sono rette dalle disposizioni della legge federale del 25 settembre 2020[^123] sulla protezione dei dati, dell’ordinanza del 31 agosto 2022[^124] sulla protezione dei dati e della legge federale del 9 ottobre 1992[^125] sulla statistica federale.[^126]
 
 # Sezione 5: Disposizioni speciali
 
-###### Art. 19[^124] Persone che seguono la formazione di autista di veicoli pesanti AFC
+###### Art. 19[^127] Persone che seguono la formazione di autista di veicoli pesanti AFC
 
-<sup>1</sup> Le disposizioni del presente capoverso si applicano soltanto alle persone che seguono la formazione di autista di veicoli pesanti AFC (art. 6 cpv. 2 OAC[^125]) e che non hanno compiuto il 18° anno d’età. La durata quotidiana del lavoro della persona che segue la formazione di autista di veicoli pesanti non può superare nove ore; il tempo dedicato ai corsi obbligatori è considerato tempo di lavoro. Il tempo di lavoro deve essere compreso tra le ore 05.00 e le ore 22.00; i Cantoni possono prevedere eccezioni nell’interesse della formazione professionale. Il periodo di riposo giornaliero di cui all’articolo 9 capoverso 2 non può essere ridotto.
+<sup>1</sup> Le disposizioni del presente capoverso si applicano soltanto alle persone che seguono la formazione di autista di veicoli pesanti AFC (art. 6 cpv. 2 OAC[^128]) e che non hanno compiuto il 18° anno d’età. La durata quotidiana del lavoro della persona che segue la formazione di autista di veicoli pesanti non può superare nove ore; il tempo dedicato ai corsi obbligatori è considerato tempo di lavoro. Il tempo di lavoro deve essere compreso tra le ore 05.00 e le ore 22.00; i Cantoni possono prevedere eccezioni nell’interesse della formazione professionale. Il periodo di riposo giornaliero di cui all’articolo 9 capoverso 2 non può essere ridotto.
 
 <sup>2</sup> Le persone in formazione e gli istruttori sottostanno alle prescrizioni in materia di controllo conformemente all’articolo 15.
 
@@ -553,7 +554,7 @@ Durante le corse di guida effettuate nell’ambito della formazione, l’istrutt
 
 <sup>3</sup> Per i conducenti impiegati a titolo accessorio, che all’infuori di tale occupazione non esercitano altra attività lucrativa in qualità di lavoratore, quali contadini, studenti e casalinghe, l’autorità di esecuzione stabilisce un numero di ore come base di durata del lavoro, nella misura in cui ciò s’imponga a causa dell’occupazione nella loro professione principale.
 
-###### Art. 20a[^126] Conducenti del servizio invernale
+###### Art. 20a[^129] Conducenti del servizio invernale
 
 <sup>1</sup>
 
@@ -579,22 +580,22 @@ Nei casi di cui al capoverso 1 vigono le seguenti disposizioni:
 
 ###### Art. 21 Disposizioni penali
 
-<sup>1</sup> Chiunque viola le disposizioni sulla durata del lavoro, della guida, delle pause, del riposo e del tempo di disponibilità (art. 5–11) è punito con la multa.[^127]
+<sup>1</sup> Chiunque viola le disposizioni sulla durata del lavoro, della guida, delle pause, del riposo e del tempo di disponibilità (art. 5–11) è punito con la multa.[^130]
 
 <sup>2</sup>
 
-È punito con la multa chiunque viola le disposizioni sul controllo (art. 13–18), in particolare chi:[^128]
+È punito con la multa chiunque viola le disposizioni sul controllo (art. 13–18), in particolare chi:[^131]
 
 - a. non tiene o non tiene correttamente i mezzi di controllo (art. 13), non se ne serve o non se ne serve correttamente, non li usa o li danneggia;
 - b. fornisce dati personali falsi o incompleti all’autorità competente per il rilascio delle carte per il tachigrafo (art. 13*a*–13*d*);
-- c.[^129] non mantiene in funzione il tachigrafo, lo adopera scorrettamente, ne falsifica le registrazioni o non provvede a farlo riparare per tempo;
+- c.[^132] non mantiene in funzione il tachigrafo, lo adopera scorrettamente, ne falsifica le registrazioni o non provvede a farlo riparare per tempo;
 - d. fa iscrizioni non veritiere o incomplete nei documenti di controllo o nei dati elettronici, ne rende difficoltosa la lettura, ne altera il contenuto o provoca una cancellazione parziale o totale dei dati;
 - e. utilizza carte difettose, contraffatte o non valide o non usa nessuna carta per il tachigrafo digitale;
 - f. mette a disposizione di terzi la sua carta per il tachigrafo oppure ne utilizza una di cui non è il titolare;
-- g.[^130] ...
-- h. manipola l’intero sistema del tachigrafo digitale in modo tale che i dati da esso forniti sono errati.[^131]
+- g.[^133] ...
+- h. manipola l’intero sistema del tachigrafo digitale in modo tale che i dati da esso forniti sono errati.[^134]
 
-<sup>3</sup> Chiunque contravviene agli obblighi o alle prescrizioni da osservare secondo le disposizioni speciali (art. 19–20*a*) è punito con la multa.[^132]
+<sup>3</sup> Chiunque contravviene agli obblighi o alle prescrizioni da osservare secondo le disposizioni speciali (art. 19–20*a*) è punito con la multa.[^135]
 
 <sup>4</sup> Il datore di lavoro che induce un conducente a commettere un atto punibile ai sensi della presente ordinanza oppure non glielo impedisce, nei limiti delle sue possibilità, è passibile della stessa pena inflitta al conducente. Il giudice può attenuare la pena per il lavoratore o esentarlo da una pena se le circostanze lo giustificano.
 
@@ -606,35 +607,35 @@ Nei casi di cui al capoverso 1 vigono le seguenti disposizioni:
 
 # Sezione 7: Esecuzione
 
-###### Art. 23[^133] Compiti dei Cantoni
+###### Art. 23[^136] Compiti dei Cantoni
 
-<sup>1</sup> I Cantoni applicano la presente ordinanza e designano le autorità competenti per l’esecuzione nonché gli uffici competenti per il rilascio, la revoca e la dichiarazione di non validità delle carte di controllo.[^134]
+<sup>1</sup> I Cantoni applicano la presente ordinanza e designano le autorità competenti per l’esecuzione nonché gli uffici competenti per il rilascio, la revoca e la dichiarazione di non validità delle carte di controllo.[^137]
 
-<sup>2</sup> Il controllo dei periodi di riposo e di lavoro sulla strada e nelle aziende è retto dall’ordinanza del 28 marzo 2007[^135] sul controllo della circolazione stradale.[^136]
+<sup>2</sup> Il controllo dei periodi di riposo e di lavoro sulla strada e nelle aziende è retto dall’ordinanza del 28 marzo 2007[^138] sul controllo della circolazione stradale.[^139]
 
-<sup>3</sup> ...[^137]
+<sup>3</sup> ...[^140]
 
 <sup>4</sup> Le autorità d’esecuzione approntano un elenco delle aziende aventi la sede sociale o una succursale nel Cantone. Esse tengono un elenco dei libretti di lavoro rilasciati a ciascuna azienda.
 
 ###### Art. 24 Compiti della Confederazione
 
-<sup>1</sup> Il DATEC[^138] può emanare istruzioni generali per l’esecuzione della presente ordinanza.
+<sup>1</sup> Il DATEC[^141] può emanare istruzioni generali per l’esecuzione della presente ordinanza.
 
-<sup>2</sup> Nel caso particolare, l’Ufficio federale delle strade[^139] può autorizzare, per motivi impellenti, deroghe a singole disposizioni.
+<sup>2</sup> Nel caso particolare, l’Ufficio federale delle strade[^142] può autorizzare, per motivi impellenti, deroghe a singole disposizioni.
 
-<sup>3</sup> L’Ufficio federale delle strade, in conformità con le prescrizioni internazionali, fissa la forma e l’aspetto delle carte per il tachigrafo e li pubblica.[^140]
+<sup>3</sup> L’Ufficio federale delle strade, in conformità con le prescrizioni internazionali, fissa la forma e l’aspetto delle carte per il tachigrafo e li pubblica.[^143]
 
-<sup>4</sup> L’UDSC è competente per il rilascio, la revoca e la dichiarazione di non validità delle carte per le officine.[^141]
+<sup>4</sup> L’UDSC è competente per il rilascio, la revoca e la dichiarazione di non validità delle carte per le officine.[^144]
 
-<sup>5</sup> L’Ufficio federale delle strade è competente per il rilascio, la revoca e la dichiarazione di non validità delle carte del conducente e dell’azienda.[^142]
+<sup>5</sup> L’Ufficio federale delle strade è competente per il rilascio, la revoca e la dichiarazione di non validità delle carte del conducente e dell’azienda.[^145]
 
-# Sezione 8: Disposizioni transitorie[^143]
+# Sezione 8: Disposizioni transitorie[^146]
 
-###### Art. 25[^144]
+###### Art. 25[^147]
 
 Le carte di controllo rilasciate prima del 15 marzo 2019 conservano la validità di 5 anni.
 
-###### Art. 26 a 28[^145]
+###### Art. 26 a 28[^148]
 
 # Sezione 9: Entrata in vigore
 
@@ -642,148 +643,151 @@ Le carte di controllo rilasciate prima del 15 marzo 2019 conservano la validità
 
 La presente ordinanza entra in vigore il 1° ottobre 1995.
 
-[^1]: Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^1]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
 [^2]: RS 741.01
 [^3]: RS 822.11
-[^4]: Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2012 (RU 2010 3239 5087).
-[^5]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^6]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^7]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^8]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^9]: Introdotta dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^10]: Introdotta dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^11]: Introdotta dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^12]: Introdotta dal n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^13]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^14]: Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^15]: Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^16]: Introdotta dal n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^17]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^18]: Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3324).
-[^19]: Nuovo testo giusta l’all. n. II 7 dell’O del 23 feb. 2005 concernente i veicoli della Confederazione e i loro conducenti, in vigore dal 1° mar. 2005 (RU 2005 1167).
+[^4]: Introdotto dalla cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2012 (RU 2010 3239, 5087).
+[^5]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^6]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^7]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^8]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^9]: Introdotta dalla cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^10]: Introdotta dalla cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^11]: Introdotta dalla cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^12]: Introdotta dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^13]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^14]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^15]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^16]: Introdotta dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^17]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^18]: Nuovo testo giusta la cifra I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3324).
+[^19]: Nuovo testo giusta l’all. cifra II n. 7 dell’O del 23 feb. 2005 concernente i veicoli della Confederazione e i loro conducenti, in vigore dal 1° mar. 2005 (RU 2005 1167).
 [^20]: RS 514.31
-[^21]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^22]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^23]: Introdotta dal n. I dell’O del 30 giu. 2010 (RU 2010 3239). Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^24]: Introdotta dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^25]: Introdotta dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^26]: Introdotta dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^21]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^22]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^23]: Introdotta dalla cifra I dell’O del 30 giu. 2010 (RU 2010 3239). Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^24]: Introdotta dalla cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^25]: Introdotta dalla cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^26]: Introdotta dalla cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
 [^27]: RS 741.31
 [^28]: RS 741.51
 [^29]: RS 822.222
-[^30]: Introdotto dal n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3324).
+[^30]: Introdotto dalla cifra I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3324).
 [^31]: RS 822.21
-[^32]: Introdotto dall’all. 1 n. 4 dell’O del 2 set. 1998 (RU 1998 2352). Abrogato dal n. I dell’O del 30 giu. 2010, con effetto dal 1° gen. 2010 (RU 2010 3239).
-[^33]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^34]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^35]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^36]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^37]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^38]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^39]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^40]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^41]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^42]: Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^43]: Abrogato dal n. I dell’O del 30 giu. 2010, con effetto dal 1° gen. 2010 (RU 2010 3239).
-[^44]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^45]: Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^46]: Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^47]: Introdotto dal n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^48]: Introdotto dal n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^49]: Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^32]: Introdotto dall’all. 1 n. 4 dell’O del 2 set. 1998 (RU 1998 2352). Abrogato dalla cifra I dell’O del 30 giu. 2010, con effetto dal 1° gen. 2010 (RU 2010 3239).
+[^33]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^34]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^35]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^36]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^37]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^38]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^39]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^40]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^41]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^42]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^43]: Abrogato dalla cifra I dell’O del 30 giu. 2010, con effetto dal 1° gen. 2010 (RU 2010 3239).
+[^44]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^45]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^46]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^47]: Introdotto dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^48]: Introdotto dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^49]: Introdotto dalla cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
 [^50]: RS 745.11
-[^51]: Nuova espr. giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335). Di detta mod. é tenuto conto in tutto il presente testo.
-[^52]: Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^53]: Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^54]: Introdotto dal n. I dell’O del 30 giu. 2010 (RU 2010 3239). Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^55]: Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^56]: Introdotto dal n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^57]: Introdotto dal n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^58]: Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^59]: Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^60]: Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^61]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^62]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^63]: Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^51]: Nuova espr. giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335). Di detta mod. é tenuto conto in tutto il presente testo.
+[^52]: Introdotto dalla cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^53]: Introdotto dalla cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^54]: Introdotto dalla cifra I dell’O del 30 giu. 2010 (RU 2010 3239). Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^55]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^56]: Introdotto dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^57]: Introdotto dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^58]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^59]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^60]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^61]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^62]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^63]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
 [^64]: RS 741.51
-[^65]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2191).
+[^65]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2191).
 [^66]: RS 741.58
-[^67]: Nuovo testo giusta l’all. 4 n. II 10 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
-[^68]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^69]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^70]: Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^67]: Nuovo testo giusta l’all. 4 cifra II n. 10 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^68]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^69]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^70]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
 [^71]: RS 741.41
 [^72]: Regolamento (UE) n. 165/2014 del Parlamento europeo e del Consiglio del 4 febbraio 2014 relativo ai tachigrafi nel settore dei trasporti su strada, che abroga il regolamento (CEE) n. 3821/85 del Consiglio relativo all’apparecchio di controllo nel settore dei trasporti su strada e modifica il regolamento (CE) n. 561/2006 del Parlamento europeo e del Consiglio relativo all’armonizzazione di alcune disposizioni in materia sociale nel settore dei trasporti su strada, versione della GU L 60 del 28.2.2014, pag. 1.
-[^73]: Nuovo testo giusta l’all. 4 n. II 10 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^73]: Nuovo testo giusta l’all. 4 cifra II n. 10 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
 [^74]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta modifica è tenuto conto in tutto il presente testo.
 [^75]: RS 741.58
-[^76]: Nuovo testo giusta l’all. 4 n. II 10 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
-[^77]: Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^76]: Nuovo testo giusta l’all. 4 cifra II n. 10 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^77]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
 [^78]: RS 741.58
-[^79]: Nuovo testo giusta l’all. 4 n. II 10 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
-[^80]: Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^79]: Nuovo testo giusta l’all. 4 cifra II n. 10 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^80]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
 [^81]: RS 741.58
-[^82]: Nuovo testo giusta l’all. 4 n. II 10 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
-[^83]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
-[^84]: Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^85]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^86]: Introdotto dal n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
-[^87]: Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^88]: Introdotta dal n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^89]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^90]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^91]: Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^92]: Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 2 feb. 2022 (RU 2021 792).
-[^93]: Nuovo testo giusta il n. I dell’O dell’11 feb. 2015, in vigore dal 1° mag. 2015 (RU 2015 1089).
-[^94]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^95]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^96]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^97]: Introdotto dal n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
-[^98]: Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^99]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^100]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^101]: Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^102]: Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^103]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^104]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^105]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^106]: Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^107]: Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^108]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^109]: Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^110]: Introdotto dal n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^111]: Introdotto dal n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^112]: Introdotto dal n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
-[^113]: Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^114]: Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^115]: Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^116]: Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^117]: Introdotta dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^118]: Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^119]: Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^120]: RS 235.1
-[^121]: RS 235.11
-[^122]: RS 431.01
-[^123]: Introdotto dal n. I dell’O del 29 mar. 2006 (RU 2006 1689). Nuovo testo giusta l’all. 2 n. II 111 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^124]: Nuovo testo giusta il n. I dell’O dell’11 feb. 2015, in vigore dal 1° mag. 2015 (RU 2015 1089).
-[^125]: RS 741.51
-[^126]: Introdotto dal n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^127]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^128]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2191).
-[^129]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
-[^130]: Abrogata dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2191).
-[^131]: Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^132]: Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^133]: Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^134]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^135]: RS 741.013
-[^136]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2191).
-[^137]: Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2191).
-[^138]: Nuova espr. giusta l’art. 1 n. 21 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998 (RU 1998 1796).
-[^139]: Nuova espr. giusta l’art. 1 n. 21 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998 (RU 1998 1796).
-[^140]: Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^141]: Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689). La correzione del 3 ago. 2022 concerne soltanto il testo francese (RU 2022 434).
-[^142]: Introdotto dal n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^143]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^144]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
-[^145]: Abrogati dal n. I dell’O del 29 mar. 2006, con effetto dal 1° nov. 2006 (RU 2006 1689).
+[^82]: Nuovo testo giusta l’all. 4 cifra II n. 10 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^83]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
+[^84]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^85]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^86]: Introdotto dalla cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
+[^87]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^88]: Introdotta dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^89]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^90]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^91]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^92]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 2 feb. 2022 (RU 2021 792).
+[^93]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2015, in vigore dal 1° mag. 2015 (RU 2015 1089).
+[^94]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^95]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^96]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^97]: Introdotto dalla cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
+[^98]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^99]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 31 dic. 2024 (RU 2021 792).
+[^100]: Introdotto dalla cifra I dell’O del 28 ago. 2024, in vigore dal 31 dic. 2024 (RU 2024 482).
+[^101]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 31 dic. 2024 (RU 2021 792).
+[^102]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 31 dic. 2024 (RU 2021 792).
+[^103]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^104]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^105]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^106]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^107]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^108]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^109]: Introdotto dalla cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^110]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^111]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^112]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^113]: Introdotto dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^114]: Introdotto dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^115]: Introdotto dalla cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
+[^116]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^117]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^118]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^119]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^120]: Introdotta dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^121]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^122]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^123]: RS 235.1
+[^124]: RS 235.11
+[^125]: RS 431.01
+[^126]: Introdotto dalla cifra I dell’O del 29 mar. 2006 (RU 2006 1689). Nuovo testo giusta l’all. 2 n. II 111 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^127]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2015, in vigore dal 1° mag. 2015 (RU 2015 1089).
+[^128]: RS 741.51
+[^129]: Introdotto dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^130]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^131]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2191).
+[^132]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
+[^133]: Abrogata dalla cifra I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2191).
+[^134]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^135]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^136]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^137]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^138]: RS 741.013
+[^139]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2191).
+[^140]: Abrogato dalla cifra I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2191).
+[^141]: Nuova espr. giusta l’art. 1 n. 21 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998 (RU 1998 1796).
+[^142]: Nuova espr. giusta l’art. 1 n. 21 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998 (RU 1998 1796).
+[^143]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^144]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689). La correzione del 3 ago. 2022 concerne soltanto il testo francese (RU 2022 434).
+[^145]: Introdotto dalla cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^146]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^147]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
+[^148]: Abrogati dalla cifra I dell’O del 29 mar. 2006, con effetto dal 1° nov. 2006 (RU 2006 1689).
