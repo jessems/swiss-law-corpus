@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "611.100"
 title: "Finanzhaushaltsgesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/611.100/versions/1822/show_as_json"
+version: "2024-12-31"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/611.100/versions/1999/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14556"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Finanzhaushaltsgesetz
 
-Vom 20.02.2017 (Stand 01.01.2024)
+Vom 20.02.2017 (Stand 31.12.2024)
 
 Der Kantonsrat Schaffhausen
 
@@ -179,7 +179,7 @@ beschliesst:
 
 <sup>5</sup> Entnahmen aus einer finanzpolitischen Reserve dürfen budgetiert werden, sofern die Reserve genügend geäufnet ist.
 
-<sup>6</sup> Der Kantonsrat bzw. die Gemeindeversammlung oder der Einwohnerrat beschliessen die Auflösung einer finanzpolitischen Reserve spätestens am Ende des genehmigten Zeitraums. Die vorzeitige Auflösung ist jederzeit zulässig.
+<sup>6</sup> Der Kantonsrat bzw. die Gemeindeversammlung oder der Einwohnerrat beschliessen die Auflösung einer finanzpolitischen Reserve spätestens am Ende des genehmigten Zeitraums. Der aufzulösende Betrag wird im ausserordentlichen Ertrag verbucht und ist wieder frei verwendbar. Die vorzeitige Auflösung ist jederzeit zulässig. \*
 
 ###### Art. 13 Investitionsrechnung
 
@@ -482,7 +482,7 @@ beschliesst:
 
 ###### Art. 45<sup>bis</sup> \* Übergangsbestimmung zu Art. 12a
 
-<sup>1</sup> Für finanzpolitische Reserven und Vorfinanzierungen, die vor Inkrafttreten des neuen Rechts (Fassung gemäss Gesetz vom Datum) beschlossen wurden, gelangt das bisherige Recht zur Anwendung. Die genehmigten Vorgaben wie Zweck, Zeitraum, Äufnung, Entnahme und Auflösung dieser Reserven dürfen nicht mehr geändert werden und es dürfen keine weiteren Einlagen mehr getätigt werden.
+<sup>1</sup> Für finanzpolitische Reserven und Vorfinanzierungen, die vor Inkrafttreten des neuen Rechts (Fassung gemäss Gesetz vom 31. März 2025) beschlossen wurden, gelangt mit Ausnahme der Auflösung das bisherige Recht zur Anwendung. Die genehmigten Vorgaben wie Zweck, Zeitraum, Äufnung, Entnahme dieser Reserven dürfen nicht mehr geändert werden und es dürfen keine weiteren Einlagen mehr getätigt werden. Bei Auflösung einer finanzpolitischen Reserve wird der aufzulösende Betrag im ausserordentlichen Ertrag verbucht und ist wieder frei verwendbar. \*
 
 ###### Art. 46 Änderung bisherigen Rechts[^1]
 
@@ -514,6 +514,8 @@ Abl. 2017, S. 335, S. 866
 | 02.12.2019 | 31.12.2019 | Art. 45 Abs. 1 | geändert | Abl. 2019, S. 2047, 2020, S. 475 |
 | 15.05.2023 | 01.01.2024 | Art. 12a | totalrevidiert | Abl. 2023, S. 902, S. 2119 |
 | 15.05.2023 | 01.01.2024 | Art. 45<sup>bis</sup> | eingefügt | Abl. 2023, S. 902, S. 2119 |
+| 31.03.2025 | 31.12.2024 | Art. 12a Abs. 6 | geändert | Abl. 04.04.2025, S. 13, Abl. 04.07.2025, S. 14 |
+| 31.03.2025 | 31.12.2024 | Art. 45<sup>bis</sup> Abs. 1 | geändert | Abl. 04.04.2025, S. 13, Abl. 04.07.2025, S. 14 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -522,9 +524,11 @@ Abl. 2017, S. 335, S. 866
 | Erlass | 20.02.2017 | 01.01.2018 | Erstfassung | Abl. 2017, S. 335, S. 866 |
 | Art. 1 Abs. 2 | 02.12.2019 | 31.12.2019 | geändert | Abl. 2019, S. 2047, 2020, S. 475 |
 | Art. 12a | 15.05.2023 | 01.01.2024 | totalrevidiert | Abl. 2023, S. 902, S. 2119 |
+| Art. 12a Abs. 6 | 31.03.2025 | 31.12.2024 | geändert | Abl. 04.04.2025, S. 13, Abl. 04.07.2025, S. 14 |
 | Art. 32 Abs. 2 | 02.12.2019 | 31.12.2019 | geändert | Abl. 2019, S. 2047, 2020, S. 475 |
 | Art. 45 Abs. 1 | 02.12.2019 | 31.12.2019 | geändert | Abl. 2019, S. 2047, 2020, S. 475 |
 | Art. 45<sup>bis</sup> | 15.05.2023 | 01.01.2024 | eingefügt | Abl. 2023, S. 902, S. 2119 |
+| Art. 45<sup>bis</sup> Abs. 1 | 31.03.2025 | 31.12.2024 | geändert | Abl. 04.04.2025, S. 13, Abl. 04.07.2025, S. 14 |
 
 [^1]: Gegenstandslos.
 [^2]: Siehe SHR 611.104.
