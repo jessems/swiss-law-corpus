@@ -4,8 +4,8 @@ sr: "0.946.293.671"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/1071"
 title: "Handelsabkommen vom 11. Februar 2019 zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland (mit Anhängen und Gemeinsamen Erkl.)"
 lang: "de"
-version: "2022-12-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1071/20221231/de/xml/fedlex-data-admin-ch-eli-cc-2020-1071-20221231-de-xml-3.xml"
+version: "2024-12-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1071/20241231/de/xml/fedlex-data-admin-ch-eli-cc-2020-1071-20241231-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ AS **2020** 6605; BBl **2020** 1979
 
 Originaltext
 
-Handelsabkommen<br>zwischen der Schweizerischen Eidgenossenschaft<br>und dem Vereinigten Königreich von Grossbritannien<br>und Nordirland
+Handelsabkommen <br>zwischen der Schweizerischen Eidgenossenschaft <br>und dem Vereinigten Königreich von Grossbritannien <br>und Nordirland
 
 Abgeschlossen am 11. Februar 2019
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 19. Juni 2020[^1]
 
 In Kraft getreten durch Noteaustausch am 1. Januar 2021
 
-(Stand am 31. Dezember 2022)
+(Stand am 31. Dezember 2024)
 
 Die Schweizerische Eidgenossenschaft <br>(die «Schweiz») <br>und <br>das Vereinigte Königreich von Grossbritannien und Nordirland <br>(das «Vereinigte Königreich»), <br>gemeinsam als die «Vertragsparteien» bezeichnet;
 
@@ -132,7 +132,7 @@ Mit dem Ziel, ihre engen Handels- und Wirtschaftsbeziehungen aufrechtzuerhalten 
 
 Geschehen zu Bern am 11. Februar 2019 in zwei Urschriften in deutscher und englischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist. Im Falle von Abweichungen zwischen den Sprachversionen ist der englische Wortlaut massgebend.
 
-| Für die<br>Regierung der Schweizerischen<br>Eidgenossenschaft: Guy Parmelin | Für die Regierung<br>des Vereinigten Königreichs<br>von Grossbritannien und Nordirland: Liam Fox |
+| Für die <br>Regierung der Schweizerischen <br>Eidgenossenschaft: Guy Parmelin | Für die Regierung <br>des Vereinigten Königreichs <br>von Grossbritannien und Nordirland: Liam Fox |
 |---|---|
 
 Anhang 1
@@ -149,9 +149,82 @@ Für die Zwecke dieses Abkommen wird das Inkorporierte Freihandelsabkommen[^13] 
 - (b) Artikel 1 Absatz 3 wird nicht inkorporiert.
 - (c) Die Artikel 2, 3, 4 und 5 werden wie folgt ersetzt:
 
-## «Art. 2Anwendung von Preisausgleichsmassnahmen
+###### «Art. 2 Anwendung von Preisausgleichsmassnahmen
 
 Um Unterschieden bei den Kosten der landwirtschaftlichen Rohstoffe, die für die Herstellung der in Tabelle I genannten Erzeugnisse verwendet werden, Rechnung zu tragen, schliesst das Abkommen die Anwendung von Preisausgleichsmassnahmen in Form der Erhebung von Agrarteilbeträgen bei der Einfuhr dieser Erzeugnisse nicht aus.
+
+###### Art. 3 Preisausgleichsmassnahmen bei Einfuhren
+
+<sup>1.</sup> Eine Vertragspartei kann Agrarteilbeträge erheben, um den unterschiedlichen Kosten der in Tabelle III aufgeführten landwirtschaftlichen Rohstoffe Rechnung zu tragen.
+
+<sup>2.</sup> Der von der Schweiz angewandte Agrarteilbetrag für die in Tabelle I aufgeführten Erzeugnisse mit Ursprung im Vereinigten Königreich darf den Agrarteilbetrag, den die Schweiz gemäss Protokoll Nr. 2 des Freihandelsabkommens für die gleichen Erzeugnisse mit Ursprung in der Europäischen Union anwendet, nicht überschreiten. Für die in Tabelle IV aufgeführten Erzeugnisse mit Ursprung im Vereinigten Königreich wird von der Schweiz kein Zoll erhoben.
+
+<sup>3.</sup> Wenn der inländische Referenzpreis der Schweiz für landwirtschaftliche Rohstoffe, der in Protokoll Nr. 2 des Freihandelsabkommens festgelegt ist, niedriger ist als der inländische Rohstoffpreis des Vereinigten Königreichs für diesen landwirtschaftlichen Rohstoff, kann das Vereinigte Königreich Preisausgleichsmassnahmen gemäss Artikel 2 für Erzeugnisse anwenden, die diesen landwirtschaftlichen Rohstoff enthalten. In diesem Fall notifiziert das Vereinigte Königreich der Schweiz den entsprechenden inländischen Rohstoffpreis. Der vom Vereinigten Königreich erhobene Agrarteilbetrag für Erzeugnisse mit Ursprung in der Schweiz darf den Agrarteilbetrag, den die Europäische Union gemäss Protokoll Nr. 2 des Freihandelsabkommens für Erzeugnisse mit Ursprung in der Schweiz erhebt, nicht überschreiten.
+
+<sup>4.</sup> Ungeachtet der Absätze 2 und 3 kann eine Vertragspartei in Fällen, in denen die Inlandspreise für landwirtschaftliche Rohstoffe im Vereinigten Königreich erheblich vom inländischen Referenzpreis der Europäischen Union gemäss Protokoll Nr. 2 des Freihandelsabkommens abweichen, im unter diesem Abkommen eingesetzten Gemischten Ausschuss Konsultationen über alle erforderlichen Anpassungen der Vorschriften zur Erhebung des Agrarteilbetrags gemäss diesem Protokoll beantragen.
+
+###### Art. 4 Referenzpreise
+
+Die Schweiz notifiziert dem Vereinigten Königreich die in Protokoll Nr. 2 des Freihandelsabkommens festgelegten Referenzpreise für landwirtschaftliche Rohstoffe der Schweiz und der Europäischen Union.
+
+###### Art. 5 Überprüfung von Preisen
+
+Der Gemischte Ausschuss überprüft auf Antrag einer Vertragspartei die gemäss Artikel 3 Absatz 3 und Artikel 4 von den Vertragsparteien notifizierten Preise.»
+
+- (d) In Artikel 7 Absatz 1 wird «, die Anhänge dieser Tabellen» nicht inkorporiert.
+- (e) Tabelle III wird ersetzt durch:
+
+Tabelle III
+
+Landwirtschaftliche Rohstoffe, für die ein Preisausgleich <br>zur Anwendung kommt
+
+| Landwirtschaftlicher Rohstoff |
+|---|
+| Weichweizen |
+| Hartweizen |
+| Roggen |
+| Gerste |
+| Mais |
+| Weichweizenmehl |
+| Vollmilchpulver |
+| Magermilchpulver |
+| Butter |
+| Weisszucker |
+| Eier |
+| Kartoffeln, frisch |
+| Pflanzliche Fette |
+
+- (f) Tabelle IV wird ersetzt durch:
+
+Tabelle IV
+
+Schweizerische Einfuhrregelung
+
+Für die in der folgenden Tabelle aufgeführten Erzeugnisse wird kein Zoll erhoben.
+
+| Schweizerische Zollposition im HS 2012 | Anmerkungen |
+|---|---|
+| 1901.9099 |  |
+| 1904.9020 |  |
+| 1905.9040 |  |
+| 2103.2000 |  |
+| ex 2103.9000 | Ausgenommen Mango-Chutney, flüssig |
+| 2104.1000 |  |
+| 2106.9010 |  |
+| 2106.9024 |  |
+| 2106.9029 |  |
+| 2106.9030 |  |
+| 2106.9040 |  |
+| 2106.9099 |  |
+| ex 2202.9090 | Milcherzeugnisse der Positionen 0401 und 0402 enthaltend |
+| 2208.9010 |  |
+| 2208.9021 |  |
+| 2208.9022 |  |
+| 2208.9099 |  |
+
+<sup>3.</sup> Das Protokoll Nr. 3[^15] über die Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder «Ursprungserzeugnisse» und über die Methoden der Zusammenarbeit der Verwaltungen wird durch den Text in der Anlage ersetzt.
+
+<sup>4.</sup> In Zusammenhang mit dem Zusatzprotokoll[^16] über die gegenseitige Amtshilfe im Zollbereich findet die Gemeinsame Erklärung der Parteien des Zusatzprotokolls, die eine Arbeitsgruppe zur Unterstützung bei der Verwaltung des Zusatzprotokolls einsetzt, mit derselben Rechtswirkung *mutatis mutandis* Anwendung zwischen den Vertragsparteien dieses Abkommens, vorbehältlich der Bestimmungen dieses Instruments.
 
 Anlage zu Anhang 1
 
@@ -727,7 +800,7 @@ Die Ursprungserklärung, deren Wortlaut nachstehend wiedergegeben ist, ist gemä
 
 Englische Fassung
 
-The exporter of the products covered by this document (customs authorization N<sup>o</sup>………<sup>1</sup>) declares that, except where otherwise clearly indicated, these products are of ……………..<sup>2</sup> preferential origin.
+The exporter of the products covered by this document (customs authorisation N<sup>o</sup>………<sup>1</sup>) declares that, except where otherwise clearly indicated, these products are of ……………..<sup>2</sup> preferential origin.
 
 Französische Fassung
 
@@ -760,7 +833,7 @@ L’esportatore delle merci contemplate nel presente documento (autorizzazione d
 
 [Bild]
 
-## Anmerkungen
+# Anmerkungen
 
 - 1. Die Warenverkehrsbescheinigung darf weder Radierungen noch Übermalungen aufweisen. Etwaige Änderungen sind so vorzunehmen, dass die irrtümlichen Eintragungen gestrichen und gegebenenfalls die beabsichtigten Eintragungen hinzugefügt werden. Jede so vorgenommene Änderung muss von demjenigen, der die Bescheinigung ausgefüllt hat, gebilligt und von den Zollbehörden des ausstellenden Staats oder Gebiets bestätigt werden.
 - 2. Zwischen den in der Warenverkehrsbescheinigung angeführten Warenposten dürfen keine Zwischenräume bestehen, jedem Warenposten muss eine laufende Nummer vorangehen. Unmittelbar unter dem letzten Warenposten ist ein waagrechter Schlussstrich zu ziehen. Leerfelder sind durch Streichungen unbrauchbar zu machen.
@@ -779,7 +852,7 @@ Anhang IV
 - 1. Jede Bescheinigung hat das Format 210 × 297 mm, wobei die Länge höchstens 5 mm weniger und 8 mm mehr betragen darf. Es ist weisses, holzfreies, geleimtes Schreibpapier mit einem Quadratmetergewicht von mindestens 25 g zu verwenden. Dieses ist mit einem grünen, guillochierten Überdruck zu versehen, auf dem jede mechanisch oder chemisch vorgenommene Verfälschung sichtbar wird.
 - 2. Die zuständigen Behörden der Vertragsparteien können sich den Druck der Bescheinigungen vorbehalten oder ihn Druckereien überlassen, die sie hierzu ermächtigt haben. In diesem Fall muss in jeder Bescheinigung auf diese Ermächtigung hingewiesen werden. Jede Bescheinigung muss den Namen und die Anschrift oder das Kennzeichen der Druckerei enthalten. Sie trägt ferner zur Kennzeichnung eine Seriennummer, die auch aufgedruckt sein kann
 
-# Erklärung des Ausführers/exporteurs
+## Erklärung des Ausführers/exporteurs
 
 Der Unterzeichner, Ausführer/Exporteur der auf der Vorderseite beschriebenen Waren,
 
@@ -893,7 +966,7 @@ Anhang VII
 
 Die Langzeit-Lieferantenerklärung mit nachstehendem Wortlaut ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
 
-# Langzeit-Lieferantenerklärung
+## Langzeit-Lieferantenerklärung
 
 für Waren, die in der anderen Vertragspartei oder einem in Anhang VIII erwähnten Land be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
 
@@ -967,7 +1040,7 @@ Anhang 2
 
 # Änderungen des Abkommens<br>über das öffentliche Beschaffungswesen
 
-Für die Zwecke dieses Abkommens wird das Inkorporierte Abkommen über das öffentliche Beschaffungswesen[^15] wie folgt geändert:
+Für die Zwecke dieses Abkommens wird das Inkorporierte Abkommen über das öffentliche Beschaffungswesen[^17] wie folgt geändert:
 
 1. Absatz 2 der Präambel wird nicht inkorporiert.
 
@@ -1008,7 +1081,7 @@ Anhang 3
 
 # Änderungen des Abkommens<br>über die gegenseitige Anerkennung
 
-Für die Zwecke dieses Abkommens wird das Inkorporierte Abkommen über die gegenseitige Anerkennung[^16] wie folgt geändert:
+Für die Zwecke dieses Abkommens wird das Inkorporierte Abkommen über die gegenseitige Anerkennung[^18] wie folgt geändert:
 
 1. In Artikel 10 wird der folgende Absatz nach Absatz 5 eingefügt:
 
@@ -1016,21 +1089,23 @@ Für die Zwecke dieses Abkommens wird das Inkorporierte Abkommen über die gegen
 
 2. Artikel 12 wird ersetzt durch:
 
-## «Art. 12Informationsaustausch
+###### «Art. 12 Informationsaustausch
 
-1. Die Vertragsparteien tauschen alle zweckdienlichen Informationen über die Umsetzung und Anwendung der in Anhang 1 aufgeführten Rechts- und Verwaltungsvorschriften aus.
+<sup>1.</sup> Die Vertragsparteien tauschen alle zweckdienlichen Informationen über die Umsetzung und Anwendung der in Anhang 1 aufgeführten Rechts- und Verwaltungsvorschriften aus.
 
-2. Erwartet eine Vertragspartei, dass ihre in Anhang 1 aufgeführten Rechts- und Verwaltungsvorschriften von den entsprechenden Vorschriften im Abkommen über die gegenseitige Anerkennung abweichen werden, informiert sie die andere Vertragspartei so bald wie möglich darüber, spätestens aber 60 Tage vor dem Inkrafttreten der Abweichungen. Abweichungen liegen vor, wenn die Rechtsvorschriften einer Vertragspartei mit den oben erwähnten Rechtsakten nicht länger als gleichwertig erachtet werden.
+<sup>2.</sup> Erwartet eine Vertragspartei, dass ihre in Anhang 1 aufgeführten Rechts- und Verwaltungsvorschriften von den entsprechenden Vorschriften im Abkommen über die gegenseitige Anerkennung abweichen werden, informiert sie die andere Vertragspartei so bald wie möglich darüber, spätestens aber 60 Tage vor dem Inkrafttreten der Abweichungen. Abweichungen liegen vor, wenn die Rechtsvorschriften einer Vertragspartei mit den oben erwähnten Rechtsakten nicht länger als gleichwertig erachtet werden.
 
-3. Jede Vertragspartei stellt auf Anfrage der anderen Vertragspartei zusätzliche Informationen zur Verfügung, die die Gründe für die Abweichung erläutern. Die andere Vertragspartei kann die Angelegenheit an den Ausschuss weiterleiten, der die Auswirkungen auf das Abkommen prüfen und über das angemessene Vorgehen entscheiden wird.
+<sup>3.</sup> Jede Vertragspartei stellt auf Anfrage der anderen Vertragspartei zusätzliche Informationen zur Verfügung, die die Gründe für die Abweichung erläutern. Die andere Vertragspartei kann die Angelegenheit an den Ausschuss weiterleiten, der die Auswirkungen auf das Abkommen prüfen und über das angemessene Vorgehen entscheiden wird.
 
-4. Sofern die Rechtsvorschriften einer Vertragspartei vorsehen, dass bestimmte Informationen von einer in ihrem Gebiet ansässigen Person für die zuständige Behörde zur Verfügung gehalten werden müssen, kann die zuständige Behörde sich auch an die zuständige Behörde der anderen Vertragspartei oder direkt an den Hersteller oder gegebenenfalls an seinen im Gebiet der anderen Vertragspartei ansässigen Bevollmächtigten wenden, um diese Informationen zu erhalten.
+<sup>4.</sup> Sofern die Rechtsvorschriften einer Vertragspartei vorsehen, dass bestimmte Informationen von einer in ihrem Gebiet ansässigen Person für die zuständige Behörde zur Verfügung gehalten werden müssen, kann die zuständige Behörde sich auch an die zuständige Behörde der anderen Vertragspartei oder direkt an den Hersteller oder gegebenenfalls an seinen im Gebiet der anderen Vertragspartei ansässigen Bevollmächtigten wenden, um diese Informationen zu erhalten.
 
-5. Jede Vertragspartei unterrichtet unverzüglich die andere Vertragspartei über die in ihrem Gebiet getroffenen Schutzmassnahmen.
+<sup>5.</sup> Jede Vertragspartei unterrichtet unverzüglich die andere Vertragspartei über die in ihrem Gebiet getroffenen Schutzmassnahmen.
 
-6. Jede Vertragspartei notifiziert der anderen Vertragspartei schriftlich Änderungen bei ihren benennenden Behörden oder ihren zuständigen Behörden.»
+<sup>6.</sup> Jede Vertragspartei notifiziert der anderen Vertragspartei schriftlich Änderungen bei ihren benennenden Behörden oder ihren zuständigen Behörden.»
 
-3. In Kapitel 12 (Kraftfahrzeuge) in Anhang 1:
+<sup>3.</sup>
+
+In Kapitel 12 (Kraftfahrzeuge) in Anhang 1:
 
 - (a) Abschnitt V.1 wird nicht inkorporiert.
 - (b) Der letzte Satz in Abschnitt V.3 wird ersetzt durch:
@@ -1041,7 +1116,9 @@ Für die Zwecke dieses Abkommens wird das Inkorporierte Abkommen über die gegen
 
 «2. Die Vertragsparteien führen so bald wie möglich Konsultationen durch und beziehen insbesondere die jeweilige Genehmigungsbehörde mit ein, die die Typgenehmigung erteilt hat. Der Ausschuss wird laufend unterrichtet und führt erforderlichenfalls Konsultationen durch, um eine Lösung herbeizuführen.»
 
-4. In Kapitel 14 (Gute Laborpraxis, GLP) in Anhang 1:
+<sup>4.</sup>
+
+In Kapitel 14 (Gute Laborpraxis, GLP) in Anhang 1:
 
 - (a) In Abschnitt III werden die benennenden Behörden der Europäischen Union und die benennende Behörde für die Schweiz ersetzt durch:
 
@@ -1051,7 +1128,7 @@ www.gov.uk/guidance/good-laboratory-practice-glp-for-safety-tests-on-chemicals
 
 Für die Schweiz:
 
-www.glp.admin.ch»
+www.glp.admin.ch »
 
 - (b) Abschnitt V.1 wird ersetzt durch:
 
@@ -1059,7 +1136,9 @@ www.glp.admin.ch»
 
 Die Vertragsparteien stellen einander auf begründeten Antrag der anderen Vertragspartei hin alle zusätzlichen Informationen über die Inspektion einer Prüfeinrichtung oder die Überprüfung von Untersuchungen (Prüfungsaudit) zur Verfügung.»
 
-5. In Kapitel 15 (Inspektion der guten Herstellungspraxis (GMP) für Arzneimittel und Zertifizierung der Chargen) in Anhang 1:
+<sup>5.</sup>
+
+In Kapitel 15 (Inspektion der guten Herstellungspraxis (GMP) für Arzneimittel und Zertifizierung der Chargen) in Anhang 1:
 
 - (a) Der erste Absatz unter «Behördliche Freigabe der Chargen» wird ersetzt durch:
 
@@ -1075,13 +1154,13 @@ Die Vertragsparteien stellen einander auf begründeten Antrag der anderen Vertra
 
 Amtliche GMP-Inspektorate nach Abschnitt II.»
 
-6. Die Gemeinsame Erklärung der Vertragsparteien des Abkommens über die gegenseitige Anerkennung zur gegenseitigen Anerkennung der Guten klinischen Praxis (GCP) und der GCP-Inspektionen finden unter Vorbehalt der Bestimmungen dieses Instruments mit derselben Rechtswirkung *mutatis mutandis* Anwendung zwischen den Vertragsparteien.
+<sup>6.</sup> Die Gemeinsame Erklärung der Vertragsparteien des Abkommens über die gegenseitige Anerkennung zur gegenseitigen Anerkennung der Guten klinischen Praxis (GCP) und der GCP-Inspektionen finden unter Vorbehalt der Bestimmungen dieses Instruments mit derselben Rechtswirkung *mutatis mutandis* Anwendung zwischen den Vertragsparteien.
 
 Anhang 4
 
 # Änderungen des Agrarabkommens
 
-Für die Zwecke dieses Abkommens wird das Inkorporierte Agrarabkommen[^17] wie folgt geändert:
+Für die Zwecke dieses Abkommens wird das Inkorporierte Agrarabkommen[^19] wie folgt geändert:
 
 1. Anhang 1 wird durch den Text in Anlage A ersetzt.
 
@@ -1116,15 +1195,17 @@ Für die Zwecke dieses Abkommens wird das Inkorporierte Agrarabkommen[^17] wie f
 - (a) In Artikel 2 Absatz 1 wird «einheitliches» nicht inkorporiert.
 - (b) Artikel 8 wird ersetzt durch:
 
-## «Art. 8Homonyme Namen
+###### «Art. 8 Homonyme Namen
 
-(1) Sind in Anlage I aufgeführte geografische Angaben homonym, so wird jede Angabe geschützt, sofern sie in gutem Glauben verwendet wird und sofern im Einklang mit praktischen Verwendungsbedingungen, die von den Vertragsparteien im Rahmen des Ausschusses festzulegen sind, gewährleistet ist, dass die betreffenden Erzeuger gleichbehandelt und die Verbraucher nicht irregeführt werden.
+<sup>(1)</sup> Sind in Anlage I aufgeführte geografische Angaben homonym, so wird jede Angabe geschützt, sofern sie in gutem Glauben verwendet wird und sofern im Einklang mit praktischen Verwendungsbedingungen, die von den Vertragsparteien im Rahmen des Ausschusses festzulegen sind, gewährleistet ist, dass die betreffenden Erzeuger gleichbehandelt und die Verbraucher nicht irregeführt werden.
 
-(2) Wenn eine in Anlage I aufgeführte geografische Angabe homonym mit einer geografischen Angabe eines Drittlandes ist, so findet Artikel 23 Absatz 3 des TRIPS-Übereinkommens *mutatis mutandis* Anwendung.»
+<sup>(2)</sup> Wenn eine in Anlage I aufgeführte geografische Angabe homonym mit einer geografischen Angabe eines Drittlandes ist, so findet Artikel 23 Absatz 3 des TRIPS-Übereinkommens *mutatis mutandis* Anwendung.»
 
 - (c) Geografische Angaben in Anhang 12 Anlage I, die sich auf Teile der Europäischen Union beziehen, die nicht das Vereinigte Königreich sind, werden nicht inkorporiert.
 
-6. Die folgenden gemeinsamen Erklärungen der Vertragsparteien des Agrarabkommens finden unter Vorbehalt der Bestimmungen dieses Instruments mit derselben Rechtswirkung *mutatis mutandis* Anwendung zwischen den Vertragsparteien:
+<sup>6.</sup>
+
+Die folgenden gemeinsamen Erklärungen der Vertragsparteien des Agrarabkommens finden unter Vorbehalt der Bestimmungen dieses Instruments mit derselben Rechtswirkung *mutatis mutandis* Anwendung zwischen den Vertragsparteien:
 
 - (a) Gemeinsame Erklärung über die zolltarifliche Einreihung von Pulver von Gemüsen und Pulver von Früchten;
 - (b) Gemeinsame Erklärung zur Verwaltung der schweizerischen Zollkontingente für den Fleischsektor durch die Schweiz;
@@ -1132,7 +1213,7 @@ Für die Zwecke dieses Abkommens wird das Inkorporierte Agrarabkommen[^17] wie f
 - (d) Erklärung der Europäischen Gemeinschaft zu den «Käsefondue» genannten Zubereitungen; und
 - (e) Erklärung der Gemeinschaft zu den Verfahren der Schweiz zur Verwaltung ihrer Zollkontingente.
 
-7. Anhang 9 wird durch den Wortlaut in Anlage C ersetzt.
+<sup>7.</sup> Anhang 9 wird durch den Wortlaut in Anlage C ersetzt.
 
 Anlage A zu Anhang 4
 
@@ -1163,56 +1244,56 @@ Die Schweiz räumt für nachstehende Erzeugnisse mit Ursprung im Vereinigten Kö
 | ex 0409 00 00 | Natürlicher Honig, von Akazien | 8 | 11 |
 | ex 0409 00 00 | Natürlicher Honig, anderer (ausgenommen von Akazien) | 26 | 3 |
 | 0602 10 00 | Stecklinge, unbewurzelt, und Propfreiser | frei | unbegrenzt |
-| [tab] | Unterlagen von Kernobst (Sämlinge, Pflänzlinge): | frei | <sup>(1)</sup> |
+|  | Unterlagen von Kernobst (Sämlinge, Pflänzlinge): | frei | <sup>(1)</sup> |
 | 0602 20 11 | – veredelt, mit nackten Wurzeln |  |  |
 | 0602 20 19 | – veredelt, mit Wurzelballen |  |  |
 | 0602 20 21 | – nicht veredelt, mit nackten Wurzeln |  |  |
 | 0602 20 29 | – nicht veredelt, mit Wurzelballen |  |  |
-| [tab] | Unterlagen von Steinobst <br>(Sämlinge, Pflänzlinge): | frei | <sup>(1)</sup> |
+|  | Unterlagen von Steinobst <br>(Sämlinge, Pflänzlinge): | frei | <sup>(1)</sup> |
 | 0602 20 31 | – veredelt, mit nackten Wurzeln |  |  |
 | 0602 20 39 | – veredelt, mit Wurzelballen |  |  |
 | 0602 20 41 | – nicht veredelt, mit nackten Wurzeln |  |  |
 | 0602 20 49 | – nicht veredelt, mit Wurzelballen |  |  |
-| [tab] | Pflanzen von geniessbaren Fruchtarten, ausgenommen Unterlagen von Kern- oder Steinobst (Sämlinge, Pflänzlinge): | frei | unbegrenzt |
+|  | Pflanzen von geniessbaren Fruchtarten, ausgenommen Unterlagen von Kern- oder Steinobst (Sämlinge, Pflänzlinge): | frei | unbegrenzt |
 | 0602 20 51 | – mit nackten Wurzeln |  |  |
 | 0602 20 59 | – andere als mit nackten Wurzeln |  |  |
-| [tab] | Bäume, Sträucher und Stauden von geniessbaren Fruchtarten, mit nackten Wurzeln: | frei | <sup>(1)</sup> |
+|  | Bäume, Sträucher und Stauden von geniessbaren Fruchtarten, mit nackten Wurzeln: | frei | <sup>(1)</sup> |
 | 0602 20 71 | – von Kernobst |  |  |
 | 0602 20 72 | – von Steinobst |  |  |
 | 0602 20 79 | – andere als von Kern- oder Steinobst | frei | unbegrenzt |
-| [tab] | Bäume, Sträucher und Stauden von geniessbaren Fruchtarten, mit Wurzelballen: | frei | <sup>(1)</sup> |
+|  | Bäume, Sträucher und Stauden von geniessbaren Fruchtarten, mit Wurzelballen: | frei | <sup>(1)</sup> |
 | 0602 20 81 | – von Kernobst |  |  |
 | 0602 20 82 | – von Steinobst |  |  |
 | 0602 20 89 | – andere als von Kern- oder Steinobst | frei | unbegrenzt |
 | 0602 30 00 | Rhododendren und Azaleen, auch veredelt | frei | unbegrenzt |
-| [tab] | Rosen, auch veredelt: | frei | unbegrenzt |
+|  | Rosen, auch veredelt: | frei | unbegrenzt |
 | 0602 40 10 | – Rosenwildlinge und Rosenwildstämme |  |  |
-| [tab] | andere als Rosenwildlinge und Rosenwildstämme |  |  |
+|  | andere als Rosenwildlinge und Rosenwildstämme |  |  |
 | 0602 40 91 | – Mit nackten Wurzeln |  |  |
 | 0602 40 99 | – andere als mit nackten Wurzeln, mit Wurzelballen |  |  |
-| [tab] | Setzlinge (Sämlinge, Pflänzlinge) von Nutzpflanzen; Pilzmycel | frei | unbegrenzt |
+|  | Setzlinge (Sämlinge, Pflänzlinge) von Nutzpflanzen; Pilzmycel | frei | unbegrenzt |
 | 0602 90 11 | – Gemüsesetzlinge und Rollrasen |  |  |
 | 0602 90 12 | – Pilzmycel |  |  |
 | 0602 90 19 | – andere als Gemüsesetzlinge, Rollrasen oder Pilzmycel |  |  |
-| [tab] | Andere lebende Pflanzen <br>(einschliesslich ihrer Wurzeln): | frei | unbegrenzt |
+|  | Andere lebende Pflanzen <br>(einschliesslich ihrer Wurzeln): | frei | unbegrenzt |
 | 0602 90 91 | – mit nackten Wurzeln |  |  |
 | 0602 90 99 | – andere als mit nackten Wurzeln, mit Wurzelballen |  |  |
 | 0603 11 10 | Rosen, geschnitten, zu Binde- oder Zier-zwecken, frisch, vom 1. Mai bis 25. Oktober | frei | 54 |
 | 0603 12 10 | Nelken, geschnitten, zu Binde- oder Zier-zwecken, frisch, vom 1. Mai bis 25. Oktober |  |  |
 | 0603 13 10 | Orchideen, geschnitten, zu Binde- oder Zierzwecken, frisch, vom 1. Mai bis 25. Oktober |  |  |
 | 0603 14 10 | Chrysanthemen, geschnitten, zu Binde- <br>oder Zierzwecken, frisch, vom 1. Mai bis 25. Oktober |  |  |
-| [tab] | Blüten und Blütenknospen (ausser Nelken, Rosen, Orchideen und Chrysanthemen), geschnitten, zu Binde- oder Zierzwecken, frisch, vom 1. Mai bis 25. Oktober: |  |  |
+|  | Blüten und Blütenknospen (ausser Nelken, Rosen, Orchideen und Chrysanthemen), geschnitten, zu Binde- oder Zierzwecken, frisch, vom 1. Mai bis 25. Oktober: |  |  |
 | 0603 19 11 | – verholzend |  |  |
 | 0603 19 19 | – andere als verholzend |  |  |
 | 0603 12 30 | Nelken, geschnitten, zu Binde- oder Zierzwecken, frisch, vom 26. Oktober bis 30. April | frei | unbegrenzt |
 | 0603 13 30 | Orchideen, geschnitten, zu Binde- oder Zierzwecken, frisch, vom 26. Oktober bis 30. April |  |  |
 | 0603 14 30 | Chrysanthemen, geschnitten, zu Binde- oder Zierzwecken, frisch, vom 26. Oktober bis 30. April |  |  |
 | 0603 19 30 | Tulpen, geschnitten, zu Binde- oder Zierzwecken, frisch, vom 26. Oktober bis 30. April |  |  |
-| [tab] | Blüten und Blütenknospen (ausser Nelken, Rosen, Orchideen und Chrysanthemen), geschnitten, zu Binde- oder Zierzwecken, frisch, vom 26. Oktober bis 30. April: | frei | unbegrenzt |
+|  | Blüten und Blütenknospen (ausser Nelken, Rosen, Orchideen und Chrysanthemen), geschnitten, zu Binde- oder Zierzwecken, frisch, vom 26. Oktober bis 30. April: | frei | unbegrenzt |
 | 0603 19 31 | – verholzend |  |  |
 | 0603 19 39 | – andere als verholzend |  |  |
-| [tab] | Tomaten, Frisch oder gekühlt: | frei | 537 |
-| [tab] | – Cherry-Tomaten (Kirschtomaten) |  |  |
+|  | Tomaten, Frisch oder gekühlt: | frei | 537 |
+|  | – Cherry-Tomaten (Kirschtomaten) |  |  |
 | 0702 00 10 | – vom 21. Oktober bis 30 April |  |  |
 |  | – Peretti Tomaten (längliche Form): |  |  |
 | 0702 00 20 | – vom 21. Oktober bis 30. April |  |  |
@@ -1220,27 +1301,27 @@ Die Schweiz räumt für nachstehende Erzeugnisse mit Ursprung im Vereinigten Kö
 | 0702 00 30 | – vom 21. Oktober bis 30. April |  |  |
 |  | – andere: |  |  |
 | 0702 00 90 | – vom 21. Oktober bis 30. April |  |  |
-| [tab] | Eisbergsalat ohne Umblatt: | frei | 107 |
+|  | Eisbergsalat ohne Umblatt: | frei | 107 |
 | 0705 11 11 | – vom 1. Januar bis Ende Februar |  |  |
-| [tab] | Witloof-Zichorie, frisch oder gekühlt: | frei | 107 |
+|  | Witloof-Zichorie, frisch oder gekühlt: | frei | 107 |
 | 0705 21 10 | – vom 21. Mai bis 30. September |  |  |
 | 0707 00 10 | Salatgurken, vom 21. Oktober bis 14. April | 5 | 11 |
 | 0707 00 30 | Einmachgurken mit einer Länge von mehr als 6 cm, jedoch nicht mehr als 12 cm, frisch oder gekühlt, vom 21. Oktober bis 14. April | 5 | 5 |
 | 0707 00 31 | Einmachgurken mit einer Länge von mehr als 6 cm, jedoch nicht mehr als 12 cm, frisch oder gekühlt, vom 15. April bis 20. Oktober | 5 | 113 |
 | 0707 00 50 | Cornichons, frisch oder gekühlt | 3,5 | 43 |
-| [tab] | Auberginen, frisch oder gekühlt: | frei | 54 |
+|  | Auberginen, frisch oder gekühlt: | frei | 54 |
 | 0709 30 10 | – vom 16. Oktober bis 31. Mai |  |  |
 | 0709 51 000709 59 00 | Pilze, frisch oder gekühlt, der Gattung *Agaricus* oder andere, ausgenommen Trüffeln | frei | unbegrenzt |
 | 0709 60 11 | Peperoni, frisch oder gekühlt, vom 1. November bis 31. März | 2,5 | unbegrenzt |
 | 0709 60 12 | Peperoni, frisch oder gekühlt, vom 1. April bis 31. Oktober | 5 | 70 |
-| [tab] | Zucchetti (einschliesslich Zucchettiblüten), frisch oder gekühlt: | frei | 107 |
+|  | Zucchetti (einschliesslich Zucchettiblüten), frisch oder gekühlt: | frei | 107 |
 | 0709 90 50 | – vom 31. Oktober bis 19. April |  |  |
 | ex 0710 80 90 | Pilze, auch in Wasser oder Dampf gekocht, gefroren | frei | unbegrenzt |
 | 0711 90 90 | Gemüse und Gemüsemischungen, vorläufig haltbar gemacht (z. B. durch Schwefeldioxid oder in Wasser mit Zusatz von Salz, Schwefeldioxid oder anderen vorläufig konservierenden Stoffen), jedoch in diesem Zustand zum unmittelbaren Genuss nicht geeignet | 0 | 8 |
 | 0712 20 00 | Speisezwiebeln, getrocknet, auch in Stücke oder Scheiben geschnitten, oder anders zerkleinert oder in Pulverform, aber nicht weiter zubereitet | 0 | 5 |
 | 0713 10 11 | Trockene Erbsen (*Pisum sativum*), ausgelöste, ganz, unbearbeitet, zu Futterzwecken | Ermässigung von 0.90 auf den Zollansatz | 54 |
 | 0713 10 19 | Trockene Erbsen (*Pisum sativum*), ausgelöste, ganz, unbearbeitet (weder zu Futterzwecken noch zu technischen Zwecken <br>oder zur Herstellung von Bier) | 0 | 54 |
-| [tab] | Haselnüsse (*Corylus* spp.), frisch oder getrocknet: | frei | unbegrenzt |
+|  | Haselnüsse (*Corylus* spp.), frisch oder getrocknet: | frei | unbegrenzt |
 | 0802 21 90 | – in der Schale, weder zu Futterzwecken noch zur Ölgewinnung |  |  |
 | 0802 22 90 | – ohne Schale, weder zu Futterzwecken noch zur Ölgewinnung |  |  |
 | 0802 32 90 | Nüsse | frei | 5 |
@@ -1249,9 +1330,9 @@ Die Schweiz räumt für nachstehende Erzeugnisse mit Ursprung im Vereinigten Kö
 | 0805 20 00 | Mandarinen (einschliesslich Tangerinen und Satsumas); Wilkings und ähnliche Kreuzungen von Zitrusfrüchten, frisch <br>oder getrocknet | frei | unbegrenzt |
 | 0807 11 00 | Wassermelonen, frisch | frei | unbegrenzt |
 | 0807 19 00 | andere Melonen als Wassermelonen, frisch | frei | unbegrenzt |
-| [tab] | Aprikosen, frisch, in offener Packung: | frei | 113 |
+|  | Aprikosen, frisch, in offener Packung: | frei | 113 |
 | 0809 10 11 | – vom 1. September bis 30. Juni |  |  |
-| [tab] | in anderer Verpackung: | [tab] | [tab] |
+|  | in anderer Verpackung: |  |  |
 | 0809 10 91 | – vom 1. September bis 30. Juni |  |  |
 | 0809 40 13 | Pflaumen, frisch, in offener Packung, vom 1. Juli bis 30. September | 0 | 32 |
 | 0810 10 10 | Erdbeeren, frisch, vom 1. September bis 14. Mai | frei | 537 |
@@ -1266,35 +1347,35 @@ Die Schweiz räumt für nachstehende Erzeugnisse mit Ursprung im Vereinigten Kö
 | 0910 20 00 | Safran | frei | unbegrenzt |
 | 1001 90 60 | Weizen und Mengkorn (mit Ausnahme von Hartweizen), denaturiert, zu Futterzwecken | Ermässigung von 0.60 auf den Zollansatz | 2685 |
 | 1005 90 30 | Mais zu Futterzwecken | Ermässigung von 0.50 auf den Zollansatz | 698 |
-| [tab] | Olivenöl, unbehandelt, nicht zu Futterzwecken: |  |  |
+|  | Olivenöl, unbehandelt, nicht zu Futterzwecken: |  |  |
 | 1509 10 91 | – in Behältnissen aus Glas mit einem Fassungsvermögen von nicht mehr als 2 l | 60,60 <sup>(2)</sup> | unbegrenzt |
 | 1509 10 99 | – in Behältnissen aus Glas mit einem Fassungsvermögen von mehr als 2 l oder in anderen Behältnissen | 86,70 <sup>(2)</sup> | unbegrenzt |
-| [tab] | Olivenöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert, nicht zu Futterzwecken: |  |  |
+|  | Olivenöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert, nicht zu Futterzwecken: |  |  |
 | 1509 90 91 | – in Behältnissen aus Glas mit einem Fassungsvermögen von nicht mehr als 2 l | 60,60 <sup>(2)</sup> | unbegrenzt |
 | 1509 90 99 | – in Behältnissen aus Glas mit einem <br>Fassungsvermögen von mehr als 2 l <br>oder in anderen Behältnissen | 86,70 <sup>(2)</sup> | unbegrenzt |
 | ex 0210 19 91 | Schinken, in Salzlake, ohne Knochen, umgeben von einer Blase oder einem Kunstdarm | frei | 199 |
 | ex 0210 19 91 | Knochenloses Kotelettstück, geräuchert |  |  |
 | 1601 00 111601 00 21 | Würste und ähnliche Erzeugnisse, aus Fleisch, Schlachtnebenerzeugnissen oder Blut; Lebensmittelzubereitungen auf der Grundlage dieser Erzeugnisse von Tieren der Positionen 0101–0104, andere als Wildschweine |  |  |
 | ex 0210 19 91ex 1602 49 10 | Schweinenacken, luftgetrocknet, auch gewürzt, ganz, in Stücken oder in dünnen Scheiben |  |  |
-| [tab] | Tomaten, ganz oder in Stücken, in anderer Weise als mit Essig oder Essigsäure <br>zubereitet oder haltbar gemacht: |  |  |
+|  | Tomaten, ganz oder in Stücken, in anderer Weise als mit Essig oder Essigsäure <br>zubereitet oder haltbar gemacht: |  |  |
 | 2002 10 10 | – in Behältnissen von mehr als 5 kg | 2,50 | unbegrenzt |
 | 2002 10 20 | – in Behältnissen von nicht mehr als 5 kg | 4,50 | unbegrenzt |
-| [tab] | Tomaten, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar <br>gemacht, weder ganz noch in Stücken: | frei | unbegrenzt |
+|  | Tomaten, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar <br>gemacht, weder ganz noch in Stücken: | frei | unbegrenzt |
 | 2002 90 10 | – in Behältnissen von nicht mehr als 5 kg |  |  |
 | 2002 90 21 | Tomatenpulpe, Tomatenpüree und Tomatenkonzentrat, in luftdicht verschlossenen Behältnissen, mit einem Gehalt an Trockensubstanz von 25 Gewichtsprozent oder mehr, aus Tomaten und Wasser bestehend, auch mit Salz oder anderen Würzzusätzen, <br>in Behältnissen von nicht mehr als 5 kg | frei | unbegrenzt |
 | 2002 90 29 | Tomaten, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar <br>gemacht, weder ganz noch in Stücken, <br>Pulpe, Püree oder Tomatenkonzentrat: | frei | unbegrenzt |
-| [tab] | – in Behältnissen von nicht mehr als 5 kg |  |  |
+|  | – in Behältnissen von nicht mehr als 5 kg |  |  |
 | 2003 10 00 | Pilze der Gattung *Agaricus*, in anderer <br>Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht | 0 | 91 |
-| [tab] | Artischocken, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, gefroren, andere als Erzeugnisse der Nr. 2006: |  |  |
+|  | Artischocken, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, gefroren, andere als Erzeugnisse der Nr. 2006: |  |  |
 | ex 2004 90 18 | – in Behältnissen von mehr als 5 kg | 17,5 | unbegrenzt |
 | ex 2004 90 49 | – in Behältnissen von nicht mehr als 5 kg | 24,5 | unbegrenzt |
-| [tab] | Spargel, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, nicht gefroren, andere als Erzeugnisse der Nr. 2006: | frei | unbegrenzt |
+|  | Spargel, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, nicht gefroren, andere als Erzeugnisse der Nr. 2006: | frei | unbegrenzt |
 | 2005 60 10 | – in Behältnissen von mehr als 5 kg |  |  |
 | 2005 60 90 | – in Behältnissen von nicht mehr als 5 kg |  |  |
-| [tab] | Oliven, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, nicht gefroren, andere als Erzeugnisse der Nr. 2006: | frei | unbegrenzt |
+|  | Oliven, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, nicht gefroren, andere als Erzeugnisse der Nr. 2006: | frei | unbegrenzt |
 | 2005 70 10 | – in Behältnissen von mehr als 5 kg |  |  |
 | 2005 70 90 | – in Behältnissen von nicht mehr als 5 kg |  |  |
-| [tab] | Kapern und Artischocken, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, nicht gefroren, andere als Erzeugnisse der Nr. 2006: |  |  |
+|  | Kapern und Artischocken, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, nicht gefroren, andere als Erzeugnisse der Nr. 2006: |  |  |
 | ex 2005 99 11 | – in Behältnissen von mehr als 5 kg | 17,5 | unbegrenzt |
 | ex 2005 99 41 | – in Behältnissen von nicht mehr als 5 kg | 24,5 | unbegrenzt |
 | 2008 30 90 | Zitrusfrüchte, in anderer Weise zubereitet oder haltbar gemacht, auch mit Zusatz von Zucker oder anderen Süssstoffen oder von Alkohol, anderweit weder genannt noch inbegriffen | frei | unbegrenzt |
@@ -1302,10 +1383,10 @@ Die Schweiz räumt für nachstehende Erzeugnisse mit Ursprung im Vereinigten Kö
 | 2008 50 90 | Aprikosen, in anderer Weise zubereitet oder haltbar gemacht, auch mit Zusatz von Zucker oder anderen Süssstoffen oder von Alkohol, anderweit weder genannt noch inbegriffen | 15 | unbegrenzt |
 | 2008 70 10 | Pfirsichpulpe, in anderer Weise zubereitet oder haltbar gemacht, ohne Zusatz von Zucker oder anderen Süssstoffen, anderweit weder genannt noch inbegriffen | frei | unbegrenzt |
 | 2008 70 90 | Pfirsiche, in anderer Weise zubereitet oder haltbar gemacht, auch mit Zusatz von Zucker oder anderen Süssstoffen oder von Alkohol, anderweit weder genannt noch inbegriffen | frei | unbegrenzt |
-| [tab] | Saft von anderen Zitrusfrüchten als Orangen, Pampelmusen oder Grapefruit, nicht gegoren, ohne Zusatz von Alkohol: |  |  |
+|  | Saft von anderen Zitrusfrüchten als Orangen, Pampelmusen oder Grapefruit, nicht gegoren, ohne Zusatz von Alkohol: |  |  |
 | ex 2009 39 19 | – ohne Zusatz von Zucker oder anderem Süssstoffen, eingedickt | 6 | unbegrenzt |
 | ex 2009 39 20 | – mit Zusatz von Zucker oder anderen Süssstoffen eingedickt | 14 | unbegrenzt |
-| [tab] | Süssweine, Weinspezialitäten und Mistellen in Behältnissen: |  |  |
+|  | Süssweine, Weinspezialitäten und Mistellen in Behältnissen: |  |  |
 | 2204 21 50 | – mit einem Fassungsvermögen von nicht mehr als 2 l <sup>(3)</sup> | 8,5 | unbegrenzt |
 | 2204 29 50 | – mit einem Fassungsvermögen von mehr als 2 l <sup>(3)</sup> | 8,5 | unbegrenzt |
 | [tab]2309 1021[tab]2309 1029 | Hunde- und Katzenfutter in verschlossenen Behältern | frei | 322 |
@@ -1439,9 +1520,14 @@ Jede Vertragspartei notifiziert der anderen Vertragspartei schriftlich und recht
 
 ###### Art. 6 Geltungsdauer und Überprüfung
 
-<sup>1.</sup> Dieser Anhang gilt für eine Übergangszeit, die am 31. Dezember 2024 endet.
+<sup>1.</sup>
 
-<sup>2.</sup> Spätestens sechs Monate vor Ablauf der Übergangszeit prüft die Arbeitsgruppe, ob dieser Anhang weiterhin Anwendung finden oder durch einen umfassenderen Anhang ersetzt werden soll. Auf Empfehlung der Arbeitsgruppe entscheidet der Gemischte Ausschuss, ob dieser Anhang mit oder ohne Anpassungen während einer verlängerten Übergangszeit Anwendung findet oder ob er ersetzt wird.
+Dieser Anhang gilt für eine Übergangszeit, die zu dem früheren der beiden folgenden Zeitpunkte endet:
+
+- a. mit Inkrafttreten eines modernisierten Freihandelsabkommens, welches das Handelsabkommen ablöst und in diesem Anhang aufgeführte Aspekte behandelt;
+- b. mit Inkrafttreten eines anderen Abkommens zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, welches in diesem Anhang aufgeführte Aspekte behandelt und diesen Anhang ablöst.
+
+<sup>2.</sup> Ungeachtet des Absatzes 1 kann der Gemischte Ausschuss auf Empfehlung der Arbeitsgruppe die Übergangsfrist jederzeit ändern und entscheiden, ob dieser Anhang mit oder ohne Anpassungen während einer alternativen Übergangsfrist weiterhin Anwendung findet oder ob er ersetzt wird.
 
 <sup>3.</sup> Eine Vertragspartei kann der anderen Vertragspartei jederzeit ihren Beschluss zur Beendigung oder Aussetzung der Anwendung dieses Anhangs notifizieren. Eine solche Beendigung oder Aussetzung tritt 30 Tage nach Erhalt der Notifikation bei der anderen Vertragspartei in Kraft.
 
@@ -1645,39 +1731,15 @@ Email: organics@iol.ie
 
 Website: www.organic-trust.org
 
-## 9 Global Trust Certification Ltd (GB-ORG-16)
-
-3<sup>rd</sup> Floor
-
-Block 3
-
-Quayside Business Park
-
-Mill Street Dundalk
-
-Co. Louth
-
-Republic of Ireland
-
-A91 WNH1
-
-Telefon: (+353) 42 932 0912
-
-Fax: (+353) 42 938 6864
-
-E-Mail: eoghan.stedman@saiglobal.com
-
-Webseite: www.saiglobal.com
-
 Anlage IV
 
 # Einschlägige Rechtsvorschriften für ökologische Erzeugnisse
 
 Teil 1
 
-Verordnung des Bundesrates über die biologische Landwirtschaft und die Kennzeichnung biologisch produzierter Erzeugnisse und Lebensmittel vom 22. September 1997[^18], wie sie gilt, unmittelbar bevor die Handelsabkommen Schweiz–EU für das Vereinigte Königreich nicht mehr anwendbar sind.
+Verordnung des Bundesrates über die biologische Landwirtschaft und die Kennzeichnung biologisch produzierter Erzeugnisse und Lebensmittel vom 22. September 1997[^20], wie sie gilt, unmittelbar bevor die Handelsabkommen Schweiz–EU für das Vereinigte Königreich nicht mehr anwendbar sind.
 
-Verordnung des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung über die biologische Landwirtschaft vom 22. September 1997[^19], wie sie gilt, unmittelbar bevor die Handelsabkommen Schweiz–EU für das Vereinigte Königreich nicht mehr anwendbar sind.
+Verordnung des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung über die biologische Landwirtschaft vom 22. September 1997[^21], wie sie gilt, unmittelbar bevor die Handelsabkommen Schweiz–EU für das Vereinigte Königreich nicht mehr anwendbar sind.
 
 Teil 2
 
@@ -1695,7 +1757,7 @@ Anhang 5
 
 # Änderungen des APS-Briefwechsels
 
-Für die Zwecke dieses Abkommens wird der Inkorporierte APS-Briefwechsel[^20] wie folgt geändert:
+Für die Zwecke dieses Abkommens wird der Inkorporierte APS-Briefwechsel[^22] wie folgt geändert:
 
 1. In Absatz 1 wird «Bestimmungen über die regionale Kumulierung mit Vormaterialien, die ihren Ursprung im Sinne der APS-Ursprungsregeln in der Europäischen Gemeinschaft, der Schweiz oder in Norwegen haben» ersetzt durch «Bestimmungen über die regionale Kumulierung mit Vormaterialien, die ihren Ursprung im Sinne der APS-Ursprungsregeln im Vereinigten Königreich, in der Europäischen Union, der Schweiz oder in Norwegen haben».
 
@@ -1711,7 +1773,7 @@ Anhang 6
 
 # Änderungen des Betrugsbekämpfungsabkommens
 
-Für die Zwecke dieses Abkommens wird das Inkorporierte Betrugsbekämpfungsabkommen[^21] wie folgt geändert:
+Für die Zwecke dieses Abkommens wird das Inkorporierte Betrugsbekämpfungsabkommen[^23] wie folgt geändert:
 
 1. In Artikel 39 Absatz 3 wird «mindestens jedoch einmal jährlich» nicht inkorporiert.
 
@@ -1751,7 +1813,7 @@ Unterzeichnet zu Bern am 11. Februar 2019 in zwei Urschriften in deutscher und e
 
 # Briefwechsel zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien <br>und Nordirland über die Anwendung des Handelsabkommens zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland <br>auf die souveränen Basisgebiete Akrotiri und Dhekelia
 
-| Staatssekretariat für Wirtschaft SECO<br>Stefan Flückiger | Bern, 8. Juli 2019<br> Frau Jane Owen Botschafterin des Vereinigten Königreichs<br>Britische Botschaft 3005 Bern |
+| Staatssekretariat für Wirtschaft SECO <br>Stefan Flückiger | Bern, 8. Juli 2019 <br> Frau Jane Owen Botschafterin des Vereinigten Königreichs<br>Britische Botschaft 3005 Bern |
 |---|---|
 
 Frau Botschafterin
@@ -1789,10 +1851,12 @@ Ich beehre mich, Ihnen zu bestätigen, dass die Schweizerische Eidgenossenschaft
 [^12]: Angesichts der Regelungen des diesem Abk. angefügten Briefwechsels vom 8. Juli 2019 wenden das Vereinigte Königreich von Grossbritannien und Nordirland und die Schweizerische Eidgenossenschaft das Abkommen nicht auf die souveränen Basisgebiete an.
 [^13]: SR 0.632.401
 [^14]: SR 0.632.401.23
-[^15]: SR 0.172.052.68
-[^16]: SR 0.946.526.81
-[^17]: SR 0.916.026.81
-[^18]: SR 910.18
-[^19]: SR 910.181
-[^20]: SR 0.632.401.021
-[^21]: SR 0.351.926.81
+[^15]: SR 0.632.401.31
+[^16]: SR 0.632.401.02
+[^17]: SR 0.172.052.68
+[^18]: SR 0.946.526.81
+[^19]: SR 0.916.026.81
+[^20]: SR 910.18
+[^21]: SR 910.181
+[^22]: SR 0.632.401.021
+[^23]: SR 0.351.926.81
