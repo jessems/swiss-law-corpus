@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.1"
 title: "Baugesetz"
 lang: "de"
-version: "2023-02-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/705.1/versions/3366/show_as_json"
+version: "2024-12-31"
+source: "https://lex.vs.ch/api/fr/texts_of_law/705.1/versions/3430/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18823"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Baugesetz
 
 (BauG)
 
-vom 15.12.2016 (Stand 01.02.2023)
+vom 15.12.2016 (Stand 31.12.2024)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -738,9 +738,9 @@ In leichten Fällen kann die Busse reduziert werden.
 - a) die Ausnützungsziffer nach altem Recht wird mit Inkrafttreten des vorliegenden Gesetzes durch die GFZ ersetzt. Eine Tabelle im Anhang zur BauV gibt für die bisherigen Werte der Ausnützungsziffer die entsprechenden GFZ-Werte an. Die Einführung der neuen Bauziffer soll keinesfalls zu einer Verringerung des Baupotenzials führen;
 - b) bis die kantonalen Bestimmungen im BZR eingefügt worden sind, werden die Gesamthöhe und die Fassadenhöhe nach altem Recht berechnet.
 
-<sup>2</sup> Die BZR sind innert sieben Jahren ab Inkrafttreten des vorliegenden Gesetzes anzupassen.
+<sup>2</sup> Die BZR müssen bis 31. Dezember 2029 angepasst werden. \*
 
-<sup>3</sup> In einer Übergangszeit von sieben Jahren kann der Gemeinderat mittels Beschlüssen rein redaktionelle nichtmaterielle Anpassungen wie die terminologischen Neuerungen und die veränderten Verweise auf das neue Recht sowie der Hinweis auf die derogatorische Kraft der neuen kantonalen Gesetzgebung festlegen.
+<sup>3</sup> Während der Übergangsfrist können rein redaktionelle und nicht materiell-rechtliche Anpassungen wie terminologische Neubestimmungen und die Änderung von Verweisen auf das neue Recht sowie der Hinweis auf den Vorrang der neuen kantonalen Gesetzgebung Gegenstand eines Gemeinderatsbeschlusses sein. \*
 
 <sup>4</sup> Personen, welche die Mindestqualifikationen für die Erarbeitung von Plänen nicht erfüllen, erhalten eine Frist von fünf Jahren ab Inkrafttreten des vorliegenden Gesetzes, um die erforderlichen Kompetenzen oder Anerkennungen zu erwerben.
 
@@ -804,6 +804,8 @@ CSW BO/Abl. 1/2017, 31/2017
 | 15.09.2022 | 01.02.2023 | Art. 60a | eingefügt | RO/AGS 2023-012 |
 | 15.09.2022 | 01.02.2023 | Titel T3 | eingefügt | RO/AGS 2023-012 |
 | 15.09.2022 | 01.02.2023 | Art. T3-1 | eingefügt | RO/AGS 2023-012 |
+| 12.12.2024 | 31.12.2024 | Art. T1-1 Abs. 2 | geändert | RO/AGS 2024-146 |
+| 12.12.2024 | 31.12.2024 | Art. T1-1 Abs. 3 | geändert | RO/AGS 2024-146 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -843,6 +845,8 @@ CSW BO/Abl. 1/2017, 31/2017
 | Art. 47 Abs. 3 | 15.09.2022 | 01.02.2023 | geändert | RO/AGS 2023-012 |
 | Art. 50 Abs. 4 | 15.09.2022 | 01.02.2023 | geändert | RO/AGS 2023-012 |
 | Art. 60a | 15.09.2022 | 01.02.2023 | eingefügt | RO/AGS 2023-012 |
+| Art. T1-1 Abs. 2 | 12.12.2024 | 31.12.2024 | geändert | RO/AGS 2024-146 |
+| Art. T1-1 Abs. 3 | 12.12.2024 | 31.12.2024 | geändert | RO/AGS 2024-146 |
 | Titel T2 | 15.12.2016 | 01.01.2022 | eingefügt | RO/AGS 2021-182, 2021-183, 2021-184 |
 | Art. T2-1 | 15.12.2016 | 01.01.2022 | eingefügt | RO/AGS 2021-182, 2021-183, 2021-184 |
 | Titel T3 | 15.09.2022 | 01.02.2023 | eingefügt | RO/AGS 2023-012 |
