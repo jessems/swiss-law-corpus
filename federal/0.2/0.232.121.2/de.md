@@ -4,8 +4,8 @@ sr: "0.232.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/889_889_889"
 title: "Haager Abkommen über die internationale Hinterlegung gewerblicher Muster oder Modelle, revidiert in Den Haag am 28. November 1960"
 lang: "de"
-version: "2014-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/889_889_889/20140512/de/xml/fedlex-data-admin-ch-eli-cc-1984-889_889_889-20140512-de-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/889_889_889/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1984-889_889_889-20250101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,15 @@ format: "akn"
 
 AS **1984** 889; BBl **1962** I 453
 
-Übersetzung*[^1]*
+Übersetzung
 
-Haager Abkommen <br>über die internationale Hinterlegung <br>gewerblicher Muster oder Modelle <br>revidiert in Den Haag am 28. November 1960**<sup>[^2]</sup>**
+Haager Abkommen <br>über die internationale Hinterlegung <br>gewerblicher Muster oder Modelle <br>revidiert in Den Haag am 28. November 1960<sup>[^1]</sup>
 
-Abgeschlossen in Den Haag am 28. November 1960 <br>Von der Bundesversammlung genehmigt am 21. September 1962[^3] <br>Schweizerische Ratifikationsurkunde hinterlegt am 31. Oktober 1962 <br>In Kraft getreten für die Schweiz am 1. August 1984
+Abgeschlossen in Den Haag am 28. November 1960 <br>Von der Bundesversammlung genehmigt am 21. September 1962[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 31. Oktober 1962 <br>In Kraft getreten für die Schweiz am 1. August 1984
 
-(Stand am 12. Mai 2014)
+Suspendiert mit Wirkung am 1. Januar 2025[^3]
+
+(Stand am 1. Januar 2025)
 
 Die vertragsschliessenden Staaten,
 
@@ -384,13 +386,13 @@ Geltungsbereich am 12. Mai 2014
 | Luxemburg | 23. Oktober | 1978 | 1. August | 1984 |
 | Mali | 7. August | 2006 B | 7. September | 2006 |
 | Marokko | 13. September | 1999 B | 13. Oktober | 1999 |
-| Mazedonien | 18. Februar | 1997 B | 18. März | 1997 |
 | Moldau | 14. Februar | 1994 B | 14. März | 1994 |
 | Monaco | 13. Oktober | 1981 | 1. August | 1984 |
 | Mongolei | 12. März | 1997 B | 12. April | 1997 |
 | Montenegro | 4. Dezember | 2006 N | 3. Juni | 2006 |
-| Niederlande<sup>a</sup> | 15. Februar | 1979 | 1. August | 1984 |
+| Niederlande <sup>a</sup> | 15. Februar | 1979 | 1. August | 1984 |
 | Niger | 20. August | 2004 B | 20. September | 2004 |
+| Nordmazedonien | 18. Februar | 1997 B | 18. März | 1997 |
 | Rumänien | 17. Juni | 1992 B | 18. Juli | 1992 |
 | Schweiz | 31. Oktober | 1962 | 1. August | 1984 |
 | Senegal | 30. Mai | 1984 B | 1. August | 1984 |
@@ -399,11 +401,11 @@ Geltungsbereich am 12. Mai 2014
 | Suriname | 16. November | 1976 B | 1. August | 1984 |
 | Ukraine | 28. Mai | 2002 B | 28. August | 2002 |
 | Ungarn | 7. März | 1984 B | 1. August | 1984 |
-| <sup>a</sup> | Das Abk. gilt für das Königreich in Europa. |  |  |  |
+| <sup>a</sup> Das Abk. gilt für das Königreich in Europa. |  |  |  |  |
 
-[^1]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
-[^2]: Siehe auch die ergänzenden Vereinbarungen und die Ausführungsordnung unter SR 0.232.121.12/.14.
-[^3]: Art. 1 Ziff. 1 des BB vom 21. Sept. 1962 (AS 1962 1553)
+[^1]: Siehe auch die ergänzenden Vereinbarungen und die Ausführungsordnung unter SR 0.232.121.12/.14.
+[^2]: Art. 1 Ziff. 1 des BB vom 21. Sept. 1962 (AS 1962 1553)
+[^3]: Beschluss der Versammlung der WIPO vom 17. Juli 2024 (AS 2025 502).
 [^4]: SR 0.232.121.1
 [^5]: [BS 11 1039]
 [^6]: SR 0.232.121.1

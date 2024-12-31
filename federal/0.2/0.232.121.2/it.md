@@ -4,22 +4,22 @@ sr: "0.232.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/889_889_889"
 title: "Accordo dell'Aja concernente il deposito internazionale dei disegni o modelli industriali riveduto all'Aja il 28 novembre 1960"
 lang: "it"
-version: "2014-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/889_889_889/20140512/it/xml/fedlex-data-admin-ch-eli-cc-1984-889_889_889-20140512-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/889_889_889/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1984-889_889_889-20250101-it-xml.xml"
 format: "akn"
 ---
 
 0.232.121.2
 
-RU **1984** 889; FF **1962** I 453 ediz. ted. 473 ediz. franc.
+<sup></sup>RU **1984** 889; FF **1962** I 453 ediz. ted. 473 ediz. franc.
 
-Traduzione[^1]
+Traduzione
 
-Accordo dell’Aja<br>concernente il deposito internazionale<br>dei disegni o modelli industriali<br>riveduto all’Aja il 28 novembre 1960<sup>[^2]</sup>
+Accordo dell’Aja<br>concernente il deposito internazionale<br>dei disegni o modelli industriali<br>riveduto all’Aja il 28 novembre 1960<sup>[^1]</sup>
 
-Conchiuso all’Aja il 28 novembre 1960<br>Approvato dall’Assemblea federale il 21 settembre 1962[^3]<br>Istrumento di ratificazione depositato dalla Svizzera il 31 ottobre 1962<br>Entrato in vigore per la Svizzera il 1° agosto 1984
+Conchiuso all’Aja il 28 novembre 1960<br>Approvato dall’Assemblea federale il 21 settembre 1962[^2]<br>Istrumento di ratificazione depositato dalla Svizzera il 31 ottobre 1962<br>Entrato in vigore per la Svizzera il 1° agosto 1984<br>Sospeso l’Assemblea dell’OMPI per il 1° gen. 2025[^3]
 
-(Stato 12 maggio 2014)
+(Stato 1° gennaio 2025)
 
 Gli Stati contraenti,
 
@@ -377,7 +377,7 @@ Fatto all’Aja il ventotto novembre millenovecentosessanta.
 
 Campo d’applicazione il 12 maggio 2014
 
-| Stati partecipanti | Ratifica<br>Adesione (A) Dichiarazione di<br>successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) <br>Dichiarazione di<br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 19 febbraio | 2007 A | 19 marzo | 2007 |
 | Belgio | 15 febbraio | 1979 | 1° agosto | 1984 |
@@ -397,7 +397,7 @@ Campo d’applicazione il 12 maggio 2014
 | Kirghizistan | 17 febbraio | 2003 A | 13 marzo | 2003 |
 | Liechtenstein | 1° marzo | 1966 | 1° agosto | 1984 |
 | Lussemburgo | 23 ottobre | 1978 | 1° agosto | 1984 |
-| Macedonia | 18 febbraio | 1997 A | 18 marzo | 1997 |
+| Macedonia del Nord | 18 febbraio | 1997 A | 18 marzo | 1997 |
 | Mali | 7 agosto | 2006 A | 7 settembre | 2006 |
 | Marocco | 13 settembre | 1999 A | 13 ottobre | 1999 |
 | Moldova | 14 febbraio | 1994 A | 14 marzo | 1994 |
@@ -405,7 +405,7 @@ Campo d’applicazione il 12 maggio 2014
 | Mongolia | 12 marzo | 1997 A | 12 aprile | 1997 |
 | Montenegro | 4 dicembre | 2006 S | 3 giugno | 2006 |
 | Niger | 20 agosto | 2004 A | 20 settembre | 2004 |
-| Paesi Bassi<sup>a</sup> | 15 febbraio | 1979 | 1° agosto | 1984 |
+| Paesi Bassi <sup>a</sup> | 15 febbraio | 1979 | 1° agosto | 1984 |
 | Romania | 17 giugno | 1992 A | 18 luglio | 1992 |
 | Senegal | 30 maggio | 1984 A | 1° agosto | 1984 |
 | Serbia | 25 novembre | 1993 | 30 dicembre | 1993 |
@@ -414,22 +414,22 @@ Campo d’applicazione il 12 maggio 2014
 | Svizzera | 31 ottobre | 1962 | 1° agosto | 1984 |
 | Ucraina | 28 maggio | 2002 A | 28 agosto | 2002 |
 | Ungheria | 7 marzo | 1984 A | 1° agosto | 1984 |
-| <sup>a</sup> | L’Acc. si applica al Regno in Europa. |  |  |  |
+| <sup>a</sup> L’Acc. si applica al Regno in Europa. |  |  |  |  |
 
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: Vedi anche gli atti complementari ed il RE sotto 0.232.121.12/.14
-[^3]: Art. 1 n. 1 del DF del 21 set. 1962 (RU 1962 1633).
+[^1]: Vedi anche gli atti complementari ed il RE sotto RS 0.232.121.12, 0.232.121.12.
+[^2]: Art. 1 n. 1 del DF del 21 set. 1962 (RU 1962 1633).
+[^3]: Durante la riunione del 17 lug. 2024, l’Assemblea dell’OMPI ha deciso di sospendere questo Acc., con effetto dal 1° gen. 2025 (RU 2025 502).
 [^4]: RS 0.232.121.1
 [^5]: [CS 11 1000]
 [^6]: RS 0.232.121.1
 [^7]: RS 0.232.121.14
 [^8]: Ora: Ufficio internazionale della proprietà intellettuale (art. 7 cpv. 1 dell’Atto complementare di Stoccolma del 14 lug. 1967 – RS 0.232.121.12).
-[^9]: Abrogato per gli Stati partecipanti all’Atto complementare di Stoccolma del 14 lug. 1967 (RS 0.232.121.12 art. 7 cpv. 2).
+[^9]: Abrogato per gli Stati partecipanti all’Atto complementare di Stoccolma del 14 lug. 1967 (RS 0.232.121.12, art. 7 cpv. 2).
 [^10]: Abrogato per gli Stati partecipanti all’Atto complementare di Stoccolma del 14 lug. 1967 (RS 0.232.121.12 art. 7 cpv. 2).
 [^11]: RS 0.232.01/.04
-[^12]: Abrogato per gli Stati partecipanti all’Atto complementare di Stoccolma del 14 lug. 1967 (RS 0.232.121.12 art. 7 cpv. 2).
+[^12]: Abrogato per gli Stati partecipanti all’Atto complementare di Stoccolma del 14 lug. 1967 (RS 0.232.121.12, art. 7 cpv. 2).
 [^13]: Ora: Direttore generale (art. 7 cpv. 3 dell’Atto complementare di Stoccolma del 14 lug. 1967 – RS 0.232.121.12).
-[^14]: Abrogato per gli Stati partecipanti all’Atto complementare di Stoccolma del 14 lug. 1967 (RS 0.232.121.12 art. 7 cpv. 2).
+[^14]: Abrogato per gli Stati partecipanti all’Atto complementare di Stoccolma del 14 lug. 1967 (RS 0.232.121.12, art. 7 cpv. 2).
 [^15]: Ora: Direttore generale (art. 7 cpv. 3 dell’Atto complementare di Stoccolma del 14 lug. 1967 – RS 0.232.121.12).
 [^16]: Ora: Direttore generale (art. 7 cpv. 3 dell’Atto complementare di Stoccolma del 14 lug. 1967 – RS 0.232.121.12).
 [^17]: Ora: Direttore generale (art. 7 cpv. 3 dell’Atto complementare di Stoccolma del 14 lug. 1967 – RS 0.232.121.12).
@@ -439,8 +439,8 @@ Campo d’applicazione il 12 maggio 2014
 [^21]: Ora: Direttore generale (art. 7 cpv. 3 dell’Atto complementare di Stoccolma del 14 lug. 1967 – RS 0.232.121.12).
 [^22]: Ora: Direttore generale (art. 7 cpv. 3 dell’Atto complementare di Stoccolma del 14 lug. 1967 – RS 0.232.121.12).
 [^23]: Ora: Direttore generale (art. 7 cpv. 3 dell’Atto complementare di Stoccolma del 14 lug. 1967 – RS 0.232.121.12).
-[^24]: Termini soppressi per gli Stati partecipanti all’Atto complementare di Stoccolma del 14 lug. 1967 (RS 0.232.121.12 art. 7 cpv. 4).
-[^25]: Termini soppressi per gli Stati partecipanti all’Atto complementare di Stoccolma del 14 lug. 1967 (RS 0.232.121.12 art. 7 cpv. 4).
+[^24]: Termini soppressi per gli Stati partecipanti all’Atto complementare di Stoccolma del 14 lug. 1967 (RS 0.232.121.12, art. 7 cpv. 4).
+[^25]: Termini soppressi per gli Stati partecipanti all’Atto complementare di Stoccolma del 14 lug. 1967 (RS 0.232.121.12, art. 7 cpv. 4).
 [^26]: Ora: Direttore generale (art. 7 cpv. 3 dell’Atto complementare di Stoccolma del 14 lug. 1967 – RS 0.232.121.12).
 [^27]: Ora: Direttore generale (art. 7 cpv. 3 dell’Atto complementare di Stoccolma del 14 lug. 1967 – RS 0.232.121.12).
 [^28]: RS 0.232.121.13
