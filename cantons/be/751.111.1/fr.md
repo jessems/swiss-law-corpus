@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "751.111.1"
 title: "Wasserbauverordnung"
 lang: "fr"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/242460/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253570/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20286"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'aménagement des eaux * (OAE)
-du 15.11.1989 (état au 01.08.2020)
+du 15.11.1989 (état au 01.01.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 58 de la loi du 14 février 1989 sur l'entretien et sur l'aménagement
@@ -23,19 +23,14 @@ des eaux (loi sur l'aménagement des eaux, LAE)1), *
 arrête:
 
 1 Dispositions générales
-Art. 1 *
-
-…
-
-Art. 2
-Application
+Art. 1 * …
+Art. 2 Application
 1
 Lorsque l'entretien, l'aménagement et la surveillance d'eaux sont subordonnés à une autre Direction que celle des travaux publics et des transports en
 vertu de la loi sur l'aménagement des eaux2), du plan directeur des eaux ou
 d'un arrêté du Conseil-exécutif, ces Directions appliquent la loi sur l'aménagement des eaux et la présente ordonnance par analogie, sauf prescription
 contraire des autres lois (art. 4, 1er al. LAE3)). *
-Art. 2a *
-Compétences
+Art. 2a * Compétences
 1
 Au sein de la Direction des travaux publics et des transports, l'Office des eaux
 et des déchets est compétent pour la régulation du niveau des eaux selon l'article 4, alinéa 3 LAE4) et pour l’obligation d’aménager les eaux de la Ire et IIe
@@ -109,8 +104,7 @@ services compétents de la Direction de l’économie, de l’énergie et de l�
 
 751.111.1
 
-Art. 2b *
-Eaux requérant un niveau de coordination élevé
+Art. 2b * Eaux requérant un niveau de coordination élevé
 1
 Les eaux requérant un niveau de coordination élevé sont
 a
@@ -148,15 +142,9 @@ l'Urtenen,
 la Worble.
 
 2 Entretien et aménagement des eaux
-Art. 3 *
-
-…
-
-Art. 4
-
-Entretien
-1 Travaux de réfection de faible envergure (art. 6, al. 3, lit. b
-LAE) *
+Art. 3 * …
+Art. 4 Entretien
+1 Travaux de réfection de faible envergure (art. 6, al. 3, lit. b LAE) *
 1
 Les travaux de réfection ponctuels effectués sur un ouvrage hydraulique, tels
 que la remise en état des niches d'arrachement, la réparation des dégâts (remplacement des enrochements, des longrines; remise en état des murs de rives,
@@ -168,6 +156,10 @@ l'article 6, 3e alinéa, lettre b de la loi sur l'aménagement des eaux5).
 Par ouvrage au sens du 1er alinéa, on entend le tronçon de rive ayant subi
 des aménagements de même nature. Sont réputés de même nature, dans leur
 catégorie respective, les différents types de murs en béton, de pavages, d'enrochements ou de corrections combinées (pierres et bois avec plantations, stabilisation végétale), etc.
+3
+
+Les travaux de réfection liés par un rapport de temps et de matière doivent
+être considérés comme un tout.
 5)
 
 RSB 751.11
@@ -176,10 +168,6 @@ RSB 751.11
 
 4
 
-3
-
-Les travaux de réfection liés par un rapport de temps et de matière doivent
-être considérés comme un tout.
 4
 
 Les travaux de réfection cessent d'être réputés de faible envergure lorsqu'ils
@@ -189,8 +177,7 @@ complet de l'ouvrage.
 
 Est par ailleurs réputé de faible envergure, quel que soit le coût de la mesure,
 le remplacement, par des ouvrages de même nature, des rampes en enrochement, des seuils en rondins, des déversoirs en pierres ou en bois et des ouvrages qui leur sont assimilés, dans la mesure où la hauteur de la chute n'entrave pas la migration des poissons.
-Art. 5
-2 Autres travaux d'entretien *
+Art. 5 2 Autres travaux d'entretien *
 1
 Les interventions au sens de l'article 6, 2e et 3e alinéas de la loi sur l'aménagement des eaux6) englobent par exemple l'entaillage et le pliage des tiges
 principales de la berge, la fixation d'arbres entiers, la remise en état des petites
@@ -198,15 +185,13 @@ niches d'arrachement, l'installation de petites rampes en enrochement ou de
 seuils en rondins, de déversoirs en pierres ou en bois isolés, dans la mesure
 où ces travaux sont exécutés d'une manière proche du naturel et n'entravent
 pas la migration des poissons.
-Art. 6
-Zones inondables
+Art. 6 Zones inondables
 1
 Des zones inondables peuvent être délimitées à condition qu'aucun être humain ni bâtiment ou installation importants ne s'en trouvent gravement menacés et que la fréquence probable des crues ne nuise pas exagérément à l'exploitation agricole.
 2
 
 La délimitation des zones inondables peut être assortie des restrictions d'affectation requises.
-Art. 7
-Elimination du bois flottant sur les lacs *
+Art. 7 Elimination du bois flottant sur les lacs *
 1
 La Police cantonale (police des lacs) est compétente pour l'utilisation de barrages de collecte du bois flottant sur les lacs. *
 2
@@ -216,6 +201,10 @@ L'Office des eaux et des déchets est compétent pour l'enlèvement et la valori
 
 L'Office des eaux et des déchets est compétent pour l'élimination du bois flottant (dans les eaux) des zones riveraines, pour autant que ce bois flottant
 tombe sous le coup de l'article 6, alinéa 4 LAE. *
+4
+
+Les exploitants portuaires sont compétents pour le repêchage et l'élimination
+du bois flottant dans les ports. *
 6)
 
 RSB 751.11
@@ -224,10 +213,6 @@ RSB 751.11
 
 751.111.1
 
-4
-
-Les exploitants portuaires sont compétents pour le repêchage et l'élimination
-du bois flottant dans les ports. *
 5
 
 L'Office de l'agriculture et de la nature est compétent pour le repêchage et
@@ -236,9 +221,8 @@ l'élimination du bois flottant échoué dans les réserves naturelles. *
 
 Les propriétaires des immeubles riverains ou les titulaires des droits de superficie sont compétents pour le repêchage et l'élimination du bois flottant
 échoué sur les autres rives. *
-Art. 8
-
-Mesures sans grandes conséquences sur le plan de l'aménagement des eaux (art. 20, 2e al. LAE)
+Art. 8 Mesures sans grandes conséquences sur le plan de l'aménagement
+des eaux (art. 20, 2e al. LAE)
 1
 Les mesures sans grandes conséquences pour les eaux sur le plan de leur
 aménagement au sens de l'article 20, 2e alinéa, lettre a de loi sur l'aménagement des eaux7) sont essentiellement
@@ -253,9 +237,7 @@ seul projet.
 
 3 Procédure
 3.1 Plan directeur des eaux
-Art. 9
-
-Promulgation du plan directeur des eaux
+Art. 9 Promulgation du plan directeur des eaux
 1 Etudes de base, conceptions et projet
 1
 Lors de l'élaboration des études de base, des conceptions et du projet de
@@ -266,10 +248,10 @@ des eaux et des déchets, dans la mesure où ceux-ci sont concernés. *
 2
 
 Il fait appel aux communes et aux régions concernées ainsi qu'aux autres services concernés. *
-Art. 10
-2 Procédure de participation
+Art. 10 2 Procédure de participation
 1
 L'Office des ponts et chaussées mène la procédure de participation en appliquant par analogie l'article 58 de la loi sur les constructions8).
+
 7)
 8)
 
@@ -280,8 +262,7 @@ RSB 721.0
 
 6
 
-Art. 11
-3 Décision
+Art. 11 3 Décision
 1
 Une fois que le projet a été mis au point par l'Office des ponts et chaussées,
 la Direction des travaux publics et des transports mène la procédure de corapport auprès des Directions et soumet une proposition au Conseil-exécutif. *
@@ -289,15 +270,12 @@ la Direction des travaux publics et des transports mène la procédure de corapp
 
 Le Conseil-exécutif arrête le plan directeur des eaux en dernière instance
 cantonale. *
-Art. 12
-
-Modification du plan directeur des eaux
+Art. 12 Modification du plan directeur des eaux
 1 Principe
 1
 Pour modifier le plan directeur des eaux, on applique la même procédure que
 pour l'édicter.
-Art. 13
-2 Modification en rapport avec un projet d'aménagement des eaux
+Art. 13 2 Modification en rapport avec un projet d'aménagement des eaux
 1
 Si un plan ou un permis d'aménagement des eaux, en contradiction avec le
 plan directeur des eaux, entre en force (art. 25, al. 5 et art. 30, al. 1, lit. b LAE),
@@ -306,9 +284,7 @@ une proposition d'adaptation du plan directeur des eaux. Il est renoncé à la p
 
 3.2 Procédure de promulgation du plan d'aménagement des eaux et
 d'octroi du permis d'aménagement des eaux *
-Art. 14
-
-Procédure de promulgation du plan d'aménagement des eaux
+Art. 14 Procédure de promulgation du plan d'aménagement des eaux
 1 Documents indispensables
 1
 Les documents énoncés ci-après sont indispensables à l'appréciation du plan
@@ -354,15 +330,13 @@ doivent être exécutées sans que la procédure d'octroi du permis d'aménageme
 4
 
 On peut, avec l'accord de l'Office des ponts et chaussées, s'abstenir de présenter certains documents.
-Art. 15
-2 Documents supplémentaires
+Art. 15 2 Documents supplémentaires
 1
 L'Office des ponts et chaussées peut demander des documents supplémentaires, tels qu'un plan d'ensemble, la présentation séparée de certains ouvrages spéciaux, une analyse hydrogéologique, un inventaire des biotopes, un
 plan des plantations ou un plan d'aménagement, le descriptif des travaux futurs
 d'entretien des eaux, si ces documents sont indispensables à l'appréciation du
 projet. *
-Art. 16
-3 Forme et contenu
+Art. 16 3 Forme et contenu
 1
 La forme et le contenu des documents sont définis dans les directives et les
 instructions de l'Office des ponts et chaussées.
@@ -370,9 +344,7 @@ Art. 17–18 *
 
 …
 
-Art. 19
-
-Procédure d'octroi du permis d'aménagement des eaux; documents
+Art. 19 Procédure d'octroi du permis d'aménagement des eaux; documents
 1
 Les documents énoncés ci-après sont indispensables en procédure d'octroi
 du permis d'aménagement des eaux:
@@ -447,8 +419,7 @@ RSB 751.11
 751.111.1
 
 3.4 Avis d'entretien *
-Art. 21
-Avis
+Art. 21 Avis
 1
 L'avis d'entretien est présenté sur le formulaire de l'Office des ponts et chaussées 30 jours au moins avant le début des travaux. Il est déposé en trois exemplaires à l'Office des ponts et chaussées.
 2
@@ -478,12 +449,9 @@ L'assujetti à l'obligation d'aménager les eaux ou l'assujetti à l'exécution 
 ne présenter qu'un seul avis d'entretien pour tous les travaux effectués sur une
 même eau durant une année civile. L'avis collectif doit être remis 30 jours au
 moins avant le début des premiers travaux.
-Art. 22
+Art. 22 Examen formel *
 1
 …*
-
-Examen formel *
-
 2
 
 L'Office des ponts et chaussées examine dès la réception de l'avis s'il répond
@@ -492,8 +460,7 @@ aux exigences formelles fixées à l'article 21. Il peut impartir un délai pour
 
 Une fois que l'avis se présente sous la forme requise, il en transmet un exemplaire à l'Inspection de la pêche et au Service de la promotion de la nature ainsi
 qu'aux autres services concernés. *
-Art. 23
-Examen matériel
+Art. 23 Examen matériel
 1
 L'article 35, 4e alinéa de la loi sur l'aménagement des eaux 13) est applicable à
 l'examen matériel.
@@ -510,8 +477,7 @@ RSB 751.11
 
 L'Office des ponts et chaussées vérifie en outre que les travaux annoncés
 sont conformes aux principes d'action au sens de l'article 15 de la loi sur l'aménagement des eaux et au plan directeur des eaux.
-Art. 24 *
-Décision de subventionnement
+Art. 24 * Décision de subventionnement
 1
 L'Office des ponts et chaussées renseigne l'assujetti à l'obligation d'aménager
 les eaux ou l'assujetti à l'exécution sur le résultat de l'examen au sens de l'article 23. *
@@ -524,14 +490,12 @@ Cette information n'ouvre aucun droit au subventionnement. *
 …*
 
 3.5 Plan cantonal d'aménagement des eaux
-Art. 25
-Elaboration du projet; information et participation
+Art. 25 Elaboration du projet; information et participation
 1
 L'Office des ponts et chaussées ou l'Office des eaux et des déchets élabore
 le projet. Les articles 9, 10, 14 et 20 sont applicables. Il est possible de renoncer à l'information et à la participation si le projet fait l'objet du plan directeur
 des eaux. *
-Art. 26
-Dépôt public et opposition
+Art. 26 Dépôt public et opposition
 1
 L'Office des ponts et chaussées dépose publiquement le projet de plan ainsi
 que le rapport de participation pendant 30 jours dans toute commune sur le territoire de laquelle le plan prévoit une mesure. En outre, il publie le dépôt en
@@ -544,8 +508,7 @@ L'article 24, 2e et 3e alinéas de la loi sur l'aménagement des eaux est applic
 Le préfet mène les pourparlers de conciliation en présence d'une délégation
 de l'Office des ponts et chaussées. Il transmet le projet accompagné du procès-verbal des pourparlers de conciliation et de son rapport à l'Office des ponts
 et chaussées.
-Art. 27
-Décision et effets
+Art. 27 Décision et effets
 1
 La Direction des travaux publics et des transports arrête le plan cantonal
 d'aménagement des eaux sur proposition de l'Office des ponts et chaussées.
@@ -565,8 +528,7 @@ L'article 26 de la loi sur l'aménagement des eaux s'applique par analogie aux
 effets.
 
 3.6 Aménagement des eaux incombant au canton *
-Art. 28
-Procédure applicable aux cas définis par l'art. 9, 3e al. LAE
+Art. 28 Procédure applicable aux cas définis par l'art. 9, 3e al. LAE
 1
 Lorsque l'obligation d'aménager les eaux incombe au canton, la Direction des
 travaux publics et des transports édicte le plan cantonal d'aménagement des
@@ -586,7 +548,6 @@ d'entretien des eaux. *
 Les travaux d'entretien des eaux sont exécutés par l'Office des ponts et
 chaussées ou l'Office des eaux et des déchets, d'entente avec les autres services cantonaux intéressés.
 Art. 28a *
-
 Obligation du canton d'aménager les eaux en rapport avec les
 routes cantonales (art. 9, 3e al., lit. a LAE) *
 1
@@ -610,21 +571,19 @@ Lorsque la route enjambe un cours d'eau, le canton est assujetti à l'aménageme
 
 4 Financement
 4.1 Dispositions générales
-Art. 29
-Coûts imputables *
+Art. 29 Coûts imputables *
 1
 Le canton n'alloue de subventions qu'en faveur des frais attestés, engendrés *
 a
 par les ouvrages hydrauliques exécutés conformément à la loi,
-b * par les travaux d'entretien majeur des eaux exécutés conformément à la
-loi,
+b * par les travaux d'entretien des eaux donnant droit à subvention exécutés
+conformément à la loi,
 c
 par les études de base,
 d
 par la planification conceptuelle et les projets généraux.
 2
-Les honoraires relatifs aux travaux d'entretien donnent droit à des subventions s'ils ne dépassent pas 4000 francs ou 12 pour cent du prix de l'ouvrage.
-Des dérogations sont possibles dans des cas particuliers qu'il convient de motiver, par exemple lors de mesures d'accompagnement indispensables et onéreuses. *
+…*
 3
 
 Les frais suivants, notamment, ne donnent pas droit à des subventions: *
@@ -654,16 +613,14 @@ ou dans des zones de danger connues. *
 6
 
 Les travaux suivants, en particulier, sont réputés ne pas avoir été exécutés
-conformément à la loi:
+conformément à la loi: *
 a
 
 les travaux qui n'ont pas été exécutés conformément au projet autorisé
 ainsi que les travaux supplémentaires manifestement nécessités par des
 lacunes dans l'exécution;
-b
-la construction d'ouvrages hydrauliques qui a débuté ou qui a été menée
-à terme sans plan approuvé ni permis d'aménagement des eaux ou autorisation ou permis spécial; les articles 20, 3e alinéa et 33 de la loi sur
-l'aménagement des eaux14) sont réservés;
+b * la construction d'ouvrages hydrauliques qui a débuté ou qui a été menée
+à terme sans plan approuvé ni permis d'aménagement des eaux ou autorisation ou permis spécial; les articles 20, alinéa 3 et 33 LAE14) sont réservés;
 c
 les travaux d'entretien des eaux qui ont été exécutés en contradiction
 grave avec les termes de l'avis d'entretien ou sans autorisation ou permis
@@ -673,28 +630,26 @@ L'approbation ou l'octroi après-coup du permis ou de l'autorisation sont réser
 
 …*
 
-Art. 29a * Obligation du canton d'aménager les eaux de l'Aar
+Art. 29a *
+Obligation du canton d'aménager les eaux de l'Aar
 1
 L'Office des ponts et chaussées facture aux communes riveraines les coûts
 imputables au sens de l'article 29, déduction faite des contributions fédérales et
 des frais pris en charge par le canton.
-Art. 30
-Versement d'acomptes
+Art. 30 Versement d'acomptes
 1
 Si la promesse de subvention a été accordée et que les travaux aient débuté,
 le canton peut verser des acomptes pour les frais partiels attestés. *
-Art. 31
-Contrôle périodique
+Art. 31 Contrôle périodique
 1
 La Direction des travaux publics et des transports contrôle tous les quatre ans
 que les taux de subventionnement moyens fixés par la loi sur l'aménagement
 des eaux soient respectés. *
 
 4.2 Subventions cantonales en faveur de l'entretien *
-Art. 32
-Entretien majeur
+Art. 32 Entretien majeur (art. 37, al. 1a LAE) *
 1
-L'entretien au sens de l'article 6 LAE et des articles 4 et 5 est majeur si *
+L'entretien est majeur si *
 a * par avis d'entretien, il engendre des frais subventionnables bruts supérieurs à 8000 francs et
 14)
 
@@ -705,16 +660,14 @@ RSB 751.11
 14
 
 b * il est indispensable pour
-1. garantir la capacité d'écoulement des eaux,
-2. préserver la stabilité du lit des eaux ou l'efficacité des ouvrages hydrauliques,
+1.–2. *
+…
 3. aménager les eaux dans un état plus proche du naturel,
 4. préserver le chemin de rive lorsque ce dernier sert exclusivement à
 l'entretien des eaux.
-Art. 33 *
-
-…
-
-Art. 33a * Frais d'entretien de la Ire et de la IIe correction des eaux du Jura
+Art. 33 * …
+Art. 33a *
+Frais d'entretien de la Ire et de la IIe correction des eaux du Jura
 1
 Les frais de l'entretien courant du réseau des canaux de la I re et de la IIe correction des eaux du Jura comprennent *
 a*
@@ -765,8 +718,7 @@ publics et des transports. *
 
 4.3 Indemnités versées aux personnes lésées dans les zones
 inondables
-Art. 34
-Restriction d'affectation
+Art. 34 Restriction d'affectation
 1
 S'il est prouvé que la restriction d'affectation au sens de l'article 6, 2 e alinéa
 provoque à elle seule une perte pécuniaire, une indemnité unique d'un montant
@@ -775,8 +727,7 @@ provoque à elle seule une perte pécuniaire, une indemnité unique d'un montant
 
 Les dispositions de la loi sur l'expropriation16) sont réservées.
 
-Art. 35
-Dommages dus aux inondations
+Art. 35 Dommages dus aux inondations
 1
 Le montant de l'indemnité équitable versée pour les dommages dus aux inondations est fixé en fonction de la valeur de la récolte des cultures les plus
 usuelles, des difficultés de récolte, des cultures de remplacement et du rétablissement de l'état antérieur. Il est fixé en même temps que le montant des
@@ -794,36 +745,28 @@ les dommages, mais au plus tard dans les 10 jours.
 
 L'organe compétent en matière financière décide l'indemnisation sur proposition de l'Office des ponts et chaussées ou des tiers mandatés. L'indemnité est
 versée selon les crédits budgétaires disponibles.
-Art. 36 *
-
-…
+Art. 36 * …
 
 4.4 Subventions cantonales en faveur des autres postes du coût des
 eaux (art. 36, lit. a, d, e, f et g, et art. 40 LAE) *
-Art. 37 *
+Art. 37 * …
 
 16)
 
 RSB 711.0
-
-…
 
 751.111.1
 
 16
 
 5 Surveillance
-Art. 38
-
-Décision de l'Office des ponts et chaussées en cas de doute sur
-le champ d'application de la loi (art. 3 LAE) *
+Art. 38 Décision de l'Office des ponts et chaussées en cas de doute sur le
+champ d'application de la loi (art. 3 LAE) *
 1
 L'Office des ponts et chaussées statue sur la qualification comme eaux au
 sens de l'article 3 LAE, sur requête d'un assujetti à l'obligation d'aménager les
 eaux, d'un assujetti à l'exécution ou d'un propriétaire foncier. *
-Art. 39 *
-
-Police des eaux
+Art. 39 * Police des eaux
 1 Périmètre d'évaluation
 1
 En l'absence d'espace réservé aux eaux, les demandes pour des bâtiments
@@ -831,7 +774,9 @@ ou des installations situés dans les 15 mètres à partir de la ligne des eaux
 moyennes ou, pour des cours d'eau enterrés situés dans les 15 mètres à partir
 de l'axe central, doivent être soumises à l'Office des ponts et chaussées. L'Office des ponts et chaussées décide si une autorisation de police des eaux est
 nécessaire au sens de l'article 48 LAE.
-Art. 39a * 2 Conditions d'octroi d'autorisations selon l'article 48, alinéa 3 LAE
+Art. 39a *
+2 Conditions d'octroi d'autorisations selon l'article 48, alinéa 3
+LAE
 1
 Il est notamment porté atteinte aux eaux, à leur entretien ou à leur aménagement lorsque
 a
@@ -852,8 +797,7 @@ des eaux sont mises sous terre ou sous voûtage;
 des eaux sont comblées ou
 des frais supplémentaires résultant du projet sont à prévoir pour l'aménagement ou l'entretien des eaux.
 
-Art. 40
-3 Extraction de gravier *
+Art. 40 3 Extraction de gravier *
 1
 Les conditions fixées à l'article 49 de la loi sur l'aménagement des eaux
 doivent être remplies pour que la concession ou l'autorisation de police des
@@ -880,14 +824,11 @@ ou les limiter dans le temps.
 
 …*
 
-Art. 41 *
-
-…
+Art. 41 * …
 
 6 Corporation de digues
 6.1 Constitution
-Art. 42
-Projets de règlements, de périmètre et de registre des membres
+Art. 42 Projets de règlements, de périmètre et de registre des membres
 1
 Le conseil communal élabore les projets de règlement communal (règlement
 d'organisation ou autre), de règlement de la corporation et de plan du périmètre
@@ -915,8 +856,7 @@ les droits et les obligations des membres.
 Les titulaires de droits de conduite ou de passage peuvent également être
 inscrits au registre des membres s'ils doivent être admis dans la corporation de
 digues.
-Art. 43
-Examen préalable
+Art. 43 Examen préalable
 1
 Les projets de règlements et de plan du périmètre sont remis à l'Office des
 ponts et chaussées en trois exemplaires pour examen préalable.
@@ -933,8 +873,7 @@ RS 210
 
 L'Office des ponts et chaussées procède à l'examen préalable en consultant
 l’Office des affaires communales et de l’organisation du territoire. *
-Art. 44
-Procédure d'opposition
+Art. 44 Procédure d'opposition
 1
 Le conseil communal dépose publiquement les projets de règlements, de plan
 du périmètre et de registre des membres pendant 30 jours en mentionnant le
@@ -959,14 +898,12 @@ communale avant la fin du dépôt public.
 
 Les pourparlers de conciliation doivent avoir lieu, dans les communes pourvues d'un conseil général ou d'un conseil de ville, avant que cette autorité ne
 délibère des projets, dans les autres communes, avant la votation communale.
-Art. 45
-Arrêté populaire
+Art. 45 Arrêté populaire
 1
 Les dispositions du règlement communal au sens de l'article 42, 2e alinéa
 doivent être soumises au corps électoral. Les dispositions de l'ordonnance sur
 les communes18) sont applicables à l'information.
-Art. 46
-Approbation du règlement communal et du plan du périmètre
+Art. 46 Approbation du règlement communal et du plan du périmètre
 1
 Le conseil communal adresse le règlement communal et les projets de plan
 du périmètre et de registre des membres à la Direction des travaux publics et
@@ -1005,16 +942,14 @@ approuvés sous réserve de la constitution de la corporation de digues.
 
 …*
 
-Art. 47
-Effets du plan du périmètre et du registre des membres
+Art. 47 Effets du plan du périmètre et du registre des membres
 1
 Le plan du périmètre approuvé et le registre des membres mis au point désignent les propriétaires d'immeubles et les titulaires de droits de conduite et de
 passage devant être inclus dans la corporation de digues.
 2
 
 Ils servent de base au conseil communal pour convoquer l'assemblée constitutive.
-Art. 48
-Assemblée constitutive
+Art. 48 Assemblée constitutive
 1
 Lors de l'assemblée constitutive, chaque membre futur de la corporation dispose d'une voix par immeuble dont il est propriétaire et par droit de superficie
 et si les titulaires de droits de conduite et de droit de passage doivent être admis dans la corporation de digues (art. 42, 4e al.), d'une voix par droit de
@@ -1033,13 +968,11 @@ convoquée pour l'élection.
 
 20
 
-Art. 49
-Approbation du règlement de la corporation
+Art. 49 Approbation du règlement de la corporation
 1
 L’Office des ponts et chaussées approuve le règlement de la corporation et
 statue sur les oppositions non vidées. Il consulte l’Office des affaires communales et de l’organisation du territoire avant de rendre sa décision. *
-Art. 50
-Effets
+Art. 50 Effets
 1
 L'approbation de son règlement confère à la corporation de digues la personnalité morale. Elle est soumise à la loi sur les communes19). Les organes ne
 sont toutefois pas assermentés.
@@ -1048,8 +981,7 @@ sont toutefois pas assermentés.
 L'obligation d'exécuter les tâches de l'aménagement des eaux est déléguée à
 la corporation de digues au jour de l'approbation, à moins qu'une autre date ne
 soit fixée dans la décision d'approbation.
-Art. 51
-Engagements contractés avant l'approbation
+Art. 51 Engagements contractés avant l'approbation
 1
 Les actes faits au nom de la corporation de digues avant l'approbation entraînent la responsabilité personnelle et solidaire de leurs auteurs.
 2
@@ -1089,8 +1021,7 @@ territoire. *
 …*
 
 6.3 Dissolution de la corporation de digues
-Art. 53
-Décision de dissolution
+Art. 53 Décision de dissolution
 1
 Si la corporation de digues entend se dissoudre, elle en avise le conseil communal et l'Office des ponts et chaussées un an au moins avant la date prévue
 pour l'assemblée de dissolution.
@@ -1110,16 +1041,14 @@ manière dont seront achevés les ouvrages hydrauliques dont les travaux ont
 4
 
 La dissolution est décidée à la majorité des personnes présentes à l'assemblée des membres.
-Art. 54
-Effets
+Art. 54 Effets
 1
 La dissolution, décidée à la date prévue dans l'avis ou à celle fixée par l'Office
 des ponts et chaussées, provoque le transfert immédiat à la commune de l'obligation d'exécuter les tâches de l'aménagement des eaux.
 2
 
 Le règlement communal est adapté dans un délai d'un an à compter de la dissolution de la corporation de digues.
-Art. 55
-Liquidation
+Art. 55 Liquidation
 1
 La liquidation incombe aux organes de la corporation de digues.
 
@@ -1148,19 +1077,15 @@ l'entend des fonds, elle ne peut néanmoins pas réserver une autre affectation
 liée.
 
 7 Dispositions transitoires
-Art. 56
-
-Généralités
-1 Réglementation exhaustive dans la loi sur l'aménagement des
-eaux
+Art. 56 Généralités
+1 Réglementation exhaustive dans la loi sur l'aménagement des eaux
 1
 Si un sujet est réglementé exhaustivement par la loi sur l'aménagement des
 eaux, les dispositions contraires du règlement communal, du règlement du syndicat de communes ou du règlement de la corporation sont immédiatement
 abrogées. Cela s'applique en particulier à l'étendue de l'obligation d'aménager
 les eaux, à l'assujetti à l'obligation, aux principes de planification et d'action, à
 la procédure, aux redevances préférentielles et à la surveillance.
-Art. 57
-2 Respect des délais, nouveau délai
+Art. 57 2 Respect des délais, nouveau délai
 1
 Le délai d'adaptation du règlement communal, du règlement du syndicat de
 communes ou du règlement de la corporation est réputé respecté lorsque le
@@ -1170,9 +1095,8 @@ ponts et chaussées. *
 
 Si le délai n'est pas respecté, l’Office des ponts et chaussées peut impartir un
 nouveau délai, éventuellement sous commination d'adaptation d'office. *
-Art. 58
-
-Adaptation des prescriptions dans les communes avec corporations de digues (art. 61 LAE)
+Art. 58 Adaptation des prescriptions dans les communes avec corporations
+de digues (art. 61 LAE)
 1 Principe
 1
 Tant que la commune et la corporation de digues n'en ont pas décidé autrement, l'exécution des tâches de l'aménagement des eaux sur les eaux dont la
@@ -1182,8 +1106,7 @@ corporation de digues devait s'occuper sous l'ancien droit, est réputée délé
 
 751.111.1
 
-Art. 59
-2 Décision de la commune
+Art. 59 2 Décision de la commune
 1
 La commune décide, dans un délai d'un an à compter de l'entrée en vigueur
 de la loi sur l'aménagement des eaux, si elle entend déléguer également à la
@@ -1193,8 +1116,7 @@ son compte tout ou partie de l'exécution de l'obligation d'aménager les eaux.
 
 Si la commune exécute elle-même l'obligation d'aménager les eaux, l'article
 60 de la loi sur l'aménagement des eaux est applicable.
-Art. 60
-3 Adaptation du règlement de la corporation
+Art. 60 3 Adaptation du règlement de la corporation
 1
 La corporation de digues adapte les dispositions de son règlement sur son organisation et sur la perception de contributions aux nouvelles prescriptions
 dans les trois ans qui suivent l'entrée en vigueur de la loi sur l'aménagement
@@ -1204,13 +1126,11 @@ des eaux22).
 Si le délai au sens du 1er alinéa n'est pas respecté, l’Office des ponts et
 chaussées peut impartir un nouveau délai au sens de l'article 57, 2 e alinéa,
 éventuellement sous commination de dissolution de la corporation. *
-Art. 61
-4 Procédure applicable
+Art. 61 4 Procédure applicable
 1
 Au demeurant, les prescriptions sont adaptées selon la procédure au sens de
 l'article 52.
-Art. 62
-Adaptation des prescriptions des syndicats de communes
+Art. 62 Adaptation des prescriptions des syndicats de communes
 1
 La modification des règlements des syndicats de communes s'effectue
 conformément à l'ordonnance sur les communes, sauf disposition contraire de
@@ -2193,6 +2113,14 @@ Décision
 24.06.2020
 24.06.2020
 24.06.2020
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
 
 28
 Entrée en vigueur
@@ -2225,6 +2153,14 @@ Entrée en vigueur
 01.08.2020
 01.08.2020
 01.08.2020
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Elément
 
@@ -2261,6 +2197,14 @@ Art. 33a al. 4
 Art. 33a al. 5
 Art. 35 al. 2
 Art. 46 al. 1
+Art. 29 al. 1, b
+Art. 29 al. 2
+Art. 29 al. 6
+Art. 29 al. 6, b
+Art. 32
+Art. 32 al. 1
+Art. 32 al. 1, b, 1.
+Art. 32 al. 1, b, 2.
 
 introduit
 modifié
@@ -2291,6 +2235,14 @@ modifié
 modifié
 modifié
 modifié
+modifié
+abrogé
+modifié
+modifié
+titre modifié
+modifié
+abrogé
+abrogé
 
 14-105
 14-105
@@ -2321,6 +2273,14 @@ modifié
 20-065
 20-065
 20-065
+24-058
+24-058
+24-058
+24-058
+24-058
+24-058
+24-058
+24-058
 
 29
 
@@ -2822,6 +2782,8 @@ Art. 28a al. 4
 Art. 29
 Art. 29 al. 1
 Art. 29 al. 1, b
+Art. 29 al. 1, b
+Art. 29 al. 2
 Art. 29 al. 2
 Art. 29 al. 3
 Art. 29 al. 3, a
@@ -2832,9 +2794,7 @@ Art. 29 al. 3, e
 Art. 29 al. 3, f
 Art. 29 al. 4
 Art. 29 al. 5
-Art. 29 al. 7
-Art. 29a
-Art. 30 al. 1
+Art. 29 al. 6
 
 18.10.1995
 29.10.2014
@@ -2867,6 +2827,9 @@ Art. 30 al. 1
 29.10.2014
 22.08.2001
 18.10.1995
+20.11.2024
+18.10.1995
+20.11.2024
 18.10.1995
 18.10.1995
 18.10.1995
@@ -2876,10 +2839,7 @@ Art. 30 al. 1
 18.10.1995
 18.10.1995
 18.10.1995
-18.10.1995
-29.10.2014
-29.10.2014
-22.08.2001
+20.11.2024
 
 Entrée en vigueur
 01.01.1996
@@ -2913,6 +2873,9 @@ Entrée en vigueur
 01.01.2015
 01.01.2002
 01.01.1996
+01.01.2025
+01.01.1996
+01.01.2025
 01.01.1996
 01.01.1996
 01.01.1996
@@ -2922,10 +2885,7 @@ Entrée en vigueur
 01.01.1996
 01.01.1996
 01.01.1996
-01.01.1996
-01.01.2015
-01.01.2015
-01.01.2002
+01.01.2025
 
 Modification
 
@@ -2964,15 +2924,15 @@ modifié
 modifié
 modifié
 modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 abrogé
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 introduit
 modifié
 
@@ -3007,6 +2967,9 @@ modifié
 14-105
 01-60
 95-95 | 95-75
+24-058
+95-95 | 95-75
+24-058
 95-95 | 95-75
 95-95 | 95-75
 95-95 | 95-75
@@ -3016,10 +2979,7 @@ modifié
 95-95 | 95-75
 95-95 | 95-75
 95-95 | 95-75
-95-95 | 95-75
-14-105
-14-105
-01-60
+24-058
 
 751.111.1
 
@@ -3029,13 +2989,21 @@ Elément
 
 Décision
 
+Art. 29 al. 6, b
+Art. 29 al. 7
+Art. 29a
+Art. 30 al. 1
 Art. 31 al. 1
 Art. 31 al. 1
 Art. 31 al. 1
 Titre 4.2
+Art. 32
+Art. 32 al. 1
 Art. 32 al. 1
 Art. 32 al. 1, a
 Art. 32 al. 1, b
+Art. 32 al. 1, b, 1.
+Art. 32 al. 1, b, 2.
 Art. 33
 Art. 33
 Art. 33a
@@ -3065,22 +3033,22 @@ Art. 38
 Art. 38 al. 1
 Art. 39
 Art. 39a
-Art. 40
-Art. 40 al. 5
-Art. 41
-Art. 43 al. 2
-Art. 44 al. 3, a
-Art. 44 al. 3, b
-Art. 46 al. 1
-Art. 46 al. 1
 
+20.11.2024
+29.10.2014
+29.10.2014
+22.08.2001
 24.03.1993
 29.10.2008
 24.06.2020
 22.08.2001
+20.11.2024
 29.10.2014
+20.11.2024
 18.10.1995
 18.10.1995
+20.11.2024
+20.11.2024
 18.10.1995
 22.08.2001
 26.02.1997
@@ -3110,23 +3078,23 @@ Art. 46 al. 1
 29.10.2014
 29.10.2014
 29.10.2014
-29.10.2014
-22.02.1995
-29.10.2014
-29.10.2008
-22.08.2001
-29.10.2008
-24.03.1993
-29.10.2008
 
 Entrée en vigueur
+01.01.2025
+01.01.2015
+01.01.2015
+01.01.2002
 01.01.1993
 01.01.2009
 01.08.2020
 01.01.2002
+01.01.2025
 01.01.2015
+01.01.2025
 01.01.1996
 01.01.1996
+01.01.2025
+01.01.2025
 01.01.1996
 01.01.2002
 01.05.1997
@@ -3156,26 +3124,26 @@ Entrée en vigueur
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
-01.05.1995
-01.01.2015
-01.01.2009
-01.01.2002
-01.01.2009
-01.01.1993
-01.01.2009
 
 Modification
 
 Référence ROB
 
 modifié
+abrogé
+introduit
 modifié
 modifié
 modifié
 modifié
 modifié
+titre modifié
 modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
 modifié
 abrogé
 introduit
@@ -3205,22 +3173,22 @@ titre modifié
 modifié
 modifié
 introduit
-titre modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
 
+24-058
+14-105
+14-105
+01-60
 1993 d 254 | f 268
 08-122
 20-065
 01-60
+24-058
 14-105
+24-058
 95-95 | 95-75
 95-95 | 95-75
+24-058
+24-058
 95-95 | 95-75
 01-60
 97-29
@@ -3250,14 +3218,6 @@ modifié
 14-105
 14-105
 14-105
-14-105
-95-24
-14-105
-08-122
-01-60
-08-122
-1993 d 254 | f 268
-08-122
 
 33
 
@@ -3267,6 +3227,14 @@ Elément
 
 Décision
 
+Art. 40
+Art. 40 al. 5
+Art. 41
+Art. 43 al. 2
+Art. 44 al. 3, a
+Art. 44 al. 3, b
+Art. 46 al. 1
+Art. 46 al. 1
 Art. 46 al. 1
 Art. 46 al. 1
 Art. 46 al. 2
@@ -3297,6 +3265,14 @@ Annexe 5
 Annexe 5
 Annexe 5
 
+29.10.2014
+22.02.1995
+29.10.2014
+29.10.2008
+22.08.2001
+29.10.2008
+24.03.1993
+29.10.2008
 14.10.2009
 24.06.2020
 29.10.2008
@@ -3328,6 +3304,14 @@ Annexe 5
 29.10.2014
 
 Entrée en vigueur
+01.01.2015
+01.05.1995
+01.01.2015
+01.01.2009
+01.01.2002
+01.01.2009
+01.01.1993
+01.01.2009
 01.01.2010
 01.08.2020
 01.01.2009
@@ -3362,6 +3346,14 @@ Modification
 
 Référence ROB
 
+titre modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -3392,6 +3384,14 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+14-105
+95-24
+14-105
+08-122
+01-60
+08-122
+1993 d 254 | f 268
+08-122
 09-119
 20-065
 08-122
