@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "772.423"
 title: "Ausführungsbestimmungen über die Fischerei im Linthkanal"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/84093/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263572/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17026"
 format: "pdf-layout"
 ---
@@ -55,13 +55,13 @@ Fischereiberechtigte können Kinder und Jugendliche bis zum vollendeten 12. Alte
 
 # III. Erlaubte Gerätschaften
 
-###### § 5 Fanggeräte und Hilfsmittel
+###### § 5[^3] Fanggeräte und Hilfsmittel
 
 <sup>1</sup> Für die Fischerei sind folgende Fanggeräte und Hilfsmittel erlaubt:
 
 - a) eine Angelrute;
-- b) höchstens zwei Köder;
-- c) natürliche und künstliche Köder mit maximal zwei Anbissstellen pro Köder (ein Einfach- oder ein Mehrfachhaken gilt als eine Anbissstelle);
+- b) höchstens ein Köder, der am Ende der Montage befestigt sein muss;
+- c) natürliche und künstliche Köder mit höchstens zwei Anbissstellen (ein Einfach- oder ein Mehrfachhaken gilt als eine Anbissstelle);
 - d) tote Köderfische, Köderfisch-Imitationen (Löffel, Spinner, Wobler, Gummifische und in ihrer Wirkung vergleichbare Köder) sind nur in der Zeit vom 1. Februar bis zum 30. September erlaubt;
 - e) Feumer (Kescher) zum Anlanden gefangener Fische;
 - f) Fanggeräte zum Köderfischfang gemäss § 7.
@@ -106,9 +106,9 @@ Im Linthkanal darf gefischt werden:
 |---|---|
 | b) während der übrigen Zeit: | von 06.00 Uhr bis 20.00 Uhr. |
 
-###### § 11 Fangzahlbeschränkung
+###### § 11[^4] Fangzahlbeschränkung
 
-<sup>1</sup> Fischerinnen und Fischer dürfen an einem Tag höchstens vier Forellen oder Äschen sowie höchstens sechs Felchen fangen.
+<sup>1</sup> Fischereiberechtigte dürfen an einem Tag höchstens eine Forelle und eine Äsche sowie höchstens 6 Felchen entnehmen.
 
 <sup>2</sup> Fischerinnen und Fischer dürfen in einem Kalenderjahr höchstens 100 Edelfische (Forellen, Äschen und Felchen) fangen.
 
@@ -134,7 +134,7 @@ Die Fischereiberechtigung, die Fischfangstatistik sowie ein amtlicher Ausweis si
 
 ###### § 16 Meldepflicht
 
-Der Fang markierter Fische ist unter Angaben von Länge, Gewicht, Fangdatum und –ort der Patentausgabestelle, der kantonalen Fischereiverwaltung oder der Fischereiaufsicht sofort zu melden. Die Marke ist der Meldung beizulegen.
+Der Fang markierter Fische ist unter Angaben von Länge, Gewicht, Fangdatum und -ort der Patentausgabestelle, der kantonalen Fischereiverwaltung oder der Fischereiaufsicht sofort zu melden. Die Marke ist der Meldung beizulegen.
 
 # VI. Aufsicht und Bewirtschaftung
 
@@ -161,7 +161,7 @@ Die Fischereikommission und die Kantone können für Laichfischfänge, Bestandes
 
 ###### § 19 Inkrafttreten
 
-Diese Ausführungsbestimmungen treten nach Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation am 1. Januar 2011 in Kraft.
+Diese Ausführungsbestimmungen treten nach Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation am 1. Januar 2011 in Kraft.[^5]
 
 ###### § 20 Aufhebung
 
@@ -171,5 +171,17 @@ Mit Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimm
 
 Die Ausführungsbestimmungen sind in den Gesetzsammlungen der Kantone Schwyz, Glarus und St. Gallen zu veröffentlichen.
 
-[^1]: GS 22-138.
+# Anhang:[^6]
+
+Ganzjährige Schongebiete für Linthkanal Die Fischereiausübung vom Ufer aus oder im Wasser stehend ist an folgenden Linthkanalabschnitten verboten:
+
+- a) Linksufrig von der Strassenbrücke Schwärzistrasse Weesen bis zur Mündung des Rautibaches.
+- b) Linksufrig vom Beginn der neuen Fluss-Aufweitung beim Hänggelgiessen bis zur Kantonsgrenze Glarus/St. Gallen (ca. 200 m flussabwärts der Wildtier-Unterführung)
+- c) Rechtsufrig vom Beginn der neuen Flussaufweitung beim Hänggelgiessen bis auf die Höhe des oberen Endes der gegenüberliegenden Wildtierunterführung.
+
+[^1]: GS 22-138 mit Änderungen vom 13. Juni 2024 (GS 27-49).
 [^2]: SRSZ 772.421.1.
+[^3]: Abs. 1 Bst. b und c in der Fassung vom 13. Juni 2024.
+[^4]: Abs. 1 in der Fassung vom 13. Juni 2024.
+[^5]: Änderungen vom 13. Juni 2024 am 1. Januar 2025 (Abl 2024 2957) in Kraft getreten.
+[^6]: Anhang neu eingefügt am 13. Juni 2024.
