@@ -3,170 +3,71 @@ jurisdiction: "ZG"
 number: "826.251"
 title: "Verordnung über die Anpassung der Mutterschaftsbeiträge an die Preisentwicklung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227515/de"
+version: "2025-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/826.251/versions/2656/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21665"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 826.251
 
-Verordnung
-über die Anpassung der Mutterschaftsbeiträge an die
-Preisentwicklung
-Vom 6. Dezember 2018 (Stand 1. Januar 2023)
+Verordnung<br>über die Anpassung der Mutterschaftsbeiträge an die Preisentwicklung
+
+Vom 6. Dezember 2018 (Stand 1. Januar 2025)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
-gestützt auf § 8 Abs. 1 und § 10 Abs. 1 des Gesetzes über die Ausrichtung
-kantonaler Mutterschaftsbeiträge vom 1. September 1988 1) sowie § 6 Abs. 1
-Ziff. 1 der Delegationsverordnung vom 28. November 2017 (DelV)2),
+
+gestützt auf § 8 Abs. 1 und § 10 Abs. 1 des Gesetzes über die Ausrichtung kantonaler Mutterschaftsbeiträge vom 1. September 1988[^1] sowie § 6 Abs. 1 Ziff. 1 der Delegationsverordnung vom 28. November 2017 (DelV)[^2],
+
 beschliesst:
-§ 1
-Anpassung der Beiträge
-1
-Die Ansätze zur Berechnung des Lebensbedarfs sowie der Vermögensgrenze werden in den nachfolgend genannten Bestimmungen des Gesetzes
-über die Ausrichtung kantonaler Mutterschaftsbeiträge vom 1. September
-19883) wie folgt an die Preisentwicklung angepasst:
-a) * Der Grundbetrag für eine alleinstehende Frau beträgt pro Monat
-Fr. 1675.– sowie für ein Ehepaar pro Monat Fr. 2513.– (§ 5 Abs. 1
-Bst. a).
-b) * Für jedes im gleichen Haushalt lebende Kind wird ein Zuschlag von
-Fr. 356.– berechnet (§ 5 Abs. 1 Bst. b).
-c) * Prämien für Kranken- und Unfallversicherungen, höchstens jedoch
-Fr. 405.– pro Monat für eine erwachsene Person, für junge Erwachsene Fr. 280.– und Fr. 92.– pro Monat und Kind (§ 5 Abs. 2
-Bst. b).
-d) * Die Vermögensgrenze, bei der kein Anspruch auf Mutterschaftsbeiträge besteht, beträgt 90'825.– (§ 7 Abs. 1).
 
-1)
-2)
-3)
+###### § 1 Anpassung der Beiträge
 
-BGS 826.25
-BGS 153.3
-BGS 826.25
+<sup>1</sup> Die Ansätze zur Berechnung des Lebensbedarfs sowie der Vermögensgrenze werden in den nachfolgend genannten Bestimmungen des Gesetzes über die Ausrichtung kantonaler Mutterschaftsbeiträge vom 1. September 1988[^3] wie folgt an die Preisentwicklung angepasst:
+
+- a) \* Der Grundbetrag für eine alleinstehende Frau beträgt pro Monat Fr. 1723.– sowie für ein Ehepaar pro Monat Fr. 2584.– (§ 5 Abs. 1 Bst. a).
+- b) \* Für jedes im gleichen Haushalt lebende Kind wird ein Zuschlag von Fr. 366.– berechnet (§ 5 Abs. 1 Bst. b).
+- c) \* Prämien für Kranken- und Unfallversicherungen, höchstens jedoch Fr. 470.– pro Monat für eine erwachsene Person, für junge Erwachsene Fr. 326.– und Fr. 110.– pro Monat und Kind (§ 5 Abs. 2 Bst. b).
+- d) \* Die Vermögensgrenze, bei der kein Anspruch auf Mutterschaftsbeiträge besteht, beträgt 93'459.– (§ 7 Abs. 1).
 
 GS 2019/011
 
-1
+# Änderungstabelle - Nach Beschluss
 
-826.251
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 06.12.2018 | 01.01.2019 | Erlass | Erstfassung | GS 2019/011 |
+| 12.01.2021 | 01.01.2021 | § 1 Abs. 1, a) | geändert | GS 2021/004 |
+| 12.01.2021 | 01.01.2021 | § 1 Abs. 1, b) | geändert | GS 2021/004 |
+| 12.01.2021 | 01.01.2021 | § 1 Abs. 1, c) | geändert | GS 2021/004 |
+| 12.01.2021 | 01.01.2021 | § 1 Abs. 1, d) | geändert | GS 2021/004 |
+| 10.01.2023 | 01.01.2023 | § 1 Abs. 1, a) | geändert | GS 2023/004 |
+| 10.01.2023 | 01.01.2023 | § 1 Abs. 1, b) | geändert | GS 2023/004 |
+| 10.01.2023 | 01.01.2023 | § 1 Abs. 1, c) | geändert | GS 2023/004 |
+| 10.01.2023 | 01.01.2023 | § 1 Abs. 1, d) | geändert | GS 2023/004 |
+| 13.12.2024 | 01.01.2025 | § 1 Abs. 1, a) | geändert | GS 2024/078 |
+| 13.12.2024 | 01.01.2025 | § 1 Abs. 1, b) | geändert | GS 2024/078 |
+| 13.12.2024 | 01.01.2025 | § 1 Abs. 1, c) | geändert | GS 2024/078 |
+| 13.12.2024 | 01.01.2025 | § 1 Abs. 1, d) | geändert | GS 2024/078 |
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-06.12.2018
-12.01.2021
-12.01.2021
-12.01.2021
-12.01.2021
-10.01.2023
-10.01.2023
-10.01.2023
-10.01.2023
+# Änderungstabelle - Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.12.2018 | 01.01.2019 | Erstfassung | GS 2019/011 |
+| § 1 Abs. 1, a) | 12.01.2021 | 01.01.2021 | geändert | GS 2021/004 |
+| § 1 Abs. 1, a) | 10.01.2023 | 01.01.2023 | geändert | GS 2023/004 |
+| § 1 Abs. 1, a) | 13.12.2024 | 01.01.2025 | geändert | GS 2024/078 |
+| § 1 Abs. 1, b) | 12.01.2021 | 01.01.2021 | geändert | GS 2021/004 |
+| § 1 Abs. 1, b) | 10.01.2023 | 01.01.2023 | geändert | GS 2023/004 |
+| § 1 Abs. 1, b) | 13.12.2024 | 01.01.2025 | geändert | GS 2024/078 |
+| § 1 Abs. 1, c) | 12.01.2021 | 01.01.2021 | geändert | GS 2021/004 |
+| § 1 Abs. 1, c) | 10.01.2023 | 01.01.2023 | geändert | GS 2023/004 |
+| § 1 Abs. 1, c) | 13.12.2024 | 01.01.2025 | geändert | GS 2024/078 |
+| § 1 Abs. 1, d) | 12.01.2021 | 01.01.2021 | geändert | GS 2021/004 |
+| § 1 Abs. 1, d) | 10.01.2023 | 01.01.2023 | geändert | GS 2023/004 |
+| § 1 Abs. 1, d) | 13.12.2024 | 01.01.2025 | geändert | GS 2024/078 |
 
-Inkrafttreten
-01.01.2019
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-
-Element
-Erlass
-§ 1 Abs. 1, a)
-§ 1 Abs. 1, b)
-§ 1 Abs. 1, c)
-§ 1 Abs. 1, d)
-§ 1 Abs. 1, a)
-§ 1 Abs. 1, b)
-§ 1 Abs. 1, c)
-§ 1 Abs. 1, d)
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 2019/011
-GS 2021/004
-GS 2021/004
-GS 2021/004
-GS 2021/004
-GS 2023/004
-GS 2023/004
-GS 2023/004
-GS 2023/004
-
-826.251
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-§ 1 Abs. 1, a)
-§ 1 Abs. 1, a)
-§ 1 Abs. 1, b)
-§ 1 Abs. 1, b)
-§ 1 Abs. 1, c)
-§ 1 Abs. 1, c)
-§ 1 Abs. 1, d)
-§ 1 Abs. 1, d)
-
-Beschluss
-06.12.2018
-12.01.2021
-10.01.2023
-12.01.2021
-10.01.2023
-12.01.2021
-10.01.2023
-12.01.2021
-10.01.2023
-
-Inkrafttreten
-01.01.2019
-01.01.2021
-01.01.2023
-01.01.2021
-01.01.2023
-01.01.2021
-01.01.2023
-01.01.2021
-01.01.2023
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 2019/011
-GS 2021/004
-GS 2023/004
-GS 2021/004
-GS 2023/004
-GS 2021/004
-GS 2023/004
-GS 2021/004
-GS 2023/004
-
-3
+[^1]: BGS 826.25
+[^2]: BGS 153.3
+[^3]: BGS 826.25
