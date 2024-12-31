@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/242870/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249142/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II A/3/3
 Verordnung über die Organisation des Regierungsrates
 und der Verwaltung
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
-Vom 21. März 2006 (Stand 1. Januar 2024)
+Vom 21. März 2006 (Stand 1. Januar 2025)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) sowie Artikel 30 Absatz 2 des Gesetzes vom 2. Mai 2004 über die Organisation des
@@ -773,6 +773,8 @@ e.
 Signalisation National- und Kantonsstrassen,
 f.
 Fuss- und Wanderwege,
+f1. *
+Velowege
 g.
 Wasserbau und Hochwasserschutz,
 h.
@@ -810,13 +812,12 @@ Zu den Aufgaben des Departements Volkswirtschaft und Inneres gehören
 insbesondere:
 a.
 Gemeindewesen und Korporationswesen,
-b.
-Wirtschafts- und Tourismusförderung,
 1
 
 14
 
 II A/3/3
+b.
 c.
 d.
 e. *
@@ -836,6 +837,7 @@ s. *
 t.
 u.
 
+Wirtschafts- und Tourismusförderung,
 Regionalpolitik,
 Europafragen,
 Landwirtschaft einschliesslich Pflanzenschutz und Weinbau,
@@ -1108,7 +1110,7 @@ Abteilung Mobilität
 1.2. *
 Wanderwege
 1.3. *
-Radroute
+Velowege
 2. *
 Abteilung Tiefbau
 2.1. *
@@ -3081,6 +3083,26 @@ geändert
 
 SBE 2023 34
 
+27.08.2024
+
+01.01.2025
+
+Art. A1-4 Abs. 1, f1.
+
+eingefügt
+
+SBE 2024 24
+
+27.08.2024
+
+01.01.2025
+
+Art. A2-4 Abs. 1, b., 1.3.
+
+geändert
+
+SBE 2024 24
+
 26
 
 II A/3/3
@@ -3489,6 +3511,16 @@ eingefügt
 
 SBE 2022 15
 
+Art. A1-4 Abs. 1, f1.
+
+27.08.2024
+
+01.01.2025
+
+eingefügt
+
+SBE 2024 24
+
 Art. A1-5 Abs. 1, e.
 
 16.12.2014
@@ -3879,16 +3911,6 @@ geändert
 
 SBE 2022 15
 
-Art. A2-3 Abs. 1, b., 2.2.
-
-18.06.2019
-
-01.08.2019
-
-aufgehoben
-
-SBE 2019 27
-
 28
 
 II A/3/3
@@ -3901,6 +3923,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. A2-3 Abs. 1, b., 2.2.
+
+18.06.2019
+
+01.08.2019
+
+aufgehoben
+
+SBE 2019 27
 
 Art. A2-3 Abs. 1, c., 0.1.1.
 
@@ -4112,6 +4144,16 @@ eingefügt
 
 SBE 2021 33
 
+Art. A2-4 Abs. 1, b., 1.3.
+
+27.08.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 24
+
 Art. A2-4 Abs. 1, b., 2.
 
 07.12.2021
@@ -4292,6 +4334,19 @@ geändert
 
 SBE 2023 16
 
+29
+
+II A/3/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. A2-5 Abs. 1, b., 3.3.
 
 16.12.2014
@@ -4311,19 +4366,6 @@ Art. A2-5 Abs. 1, b., 3.4.
 aufgehoben
 
 SBE 2014 69
-
-29
-
-II A/3/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. A2-5 Abs. 1, c., 0.1.
 
@@ -4715,6 +4757,19 @@ geändert
 
 SBE 2018 51
 
+30
+
+II A/3/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. A2-6 Abs. 1, d., 5.1.
 
 18.12.2018
@@ -4734,19 +4789,6 @@ Art. A2-6 Abs. 1, e., 1.
 geändert
 
 SBE 2021 14
-
-30
-
-II A/3/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. A2-6 Abs. 1, e., 2.
 
