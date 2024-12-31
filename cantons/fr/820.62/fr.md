@@ -1,18 +1,18 @@
 ---
 jurisdiction: "FR"
 number: "820.62"
-title: "Verordnung über den Kantonsanteil für das Jahr 2024 an den Kosten der Leistungen der Akut- und Übergangspflege"
+title: "Verordnung über den Kantonsanteil für das Jahr 2025 an den Kosten der Leistungen der Akut- und Übergangspflege"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233414/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249127/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6491"
 format: "pdf"
 ---
 
 820.62
 Ordonnance fixant la part cantonale aux coûts des
-prestations de soins aigus et de transition pour l'année 2024
-du 28.02.2023 (version entrée en vigueur le 01.01.2024)
+prestations de soins aigus et de transition pour l'année 2025
+du 20.02.2024 (version entrée en vigueur le 01.01.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 8 al. 1 de la loi du 9 décembre 2010 d'application de la loi fédé rale sur le nouveau régime de financement des soins;
@@ -22,7 +22,7 @@ Arrête:
 Art. 1
 1
 La part cantonale aux coûts des prestations de soins aigus et de transition est
-fixée à 55 % pour l'année 2024.
+fixée à 55 % pour l'année 2025.
 
 1
 
@@ -32,7 +32,7 @@ Adoption
 
 Elément touché
 
-28.02.2023
+20.02.2024
 
 Acte
 
@@ -42,17 +42,17 @@ acte de base
 
 Entrée en
 vigueur
-01.01.2024
+01.01.2025
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-01.01.2024
+01.01.2025
 
 Source (ROF depuis 2002)
 
-2023_025
+2024_015
 
 Tableau des modifications – Par article
 Elément touché
@@ -63,8 +63,8 @@ modification
 acte de base
 
 Adoption
-28.02.2023
+20.02.2024
 
 2
 
-2023_025
+2024_015
