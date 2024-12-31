@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordonnance du 10 novembre 1993 sur l'assurance militaire (OAM)"
 short: "OAM"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20240101-fr-xml-5.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20250101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’assurance militaire
 
 (OAM)
 
-du 10 novembre 1993 (État le 1<sup>er</sup> janvier 2024)
+du 10 novembre 1993 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -224,7 +224,7 @@ L’ordonnance du 3 juillet 2002 sur le calcul des coûts et le classement des p
 
 ###### Art. 15 Gain annuel maximum assuré pris en compte pour le calcul de l’indemnité journalière ou de la rente d’invalidité
 
-<sup>1</sup> Le montant du gain annuel maximum assuré selon l’art. 28, al. 4, de la loi, pris en compte pour le calcul de l’indemnité journalière et, selon l’art. 40, al. 3, de la loi, pour le calcul de la rente d’invalidité s’élève à 159 502 francs.[^56]
+<sup>1</sup> Le montant du gain annuel maximum assuré selon l’art. 28, al. 4, de la loi, pris en compte pour le calcul de l’indemnité journalière et, selon l’art. 40, al. 3, de la loi, pour le calcul de la rente d’invalidité s’élève à 163 722 francs.[^56]
 
 <sup>2</sup> Le gain qui dépasse le montant maximum du gain assuré n’est pas pris en compte. Est réservée la détermination du taux d’incapacité de travail selon l’art. 28, al. 3, de la loi, ou du taux d’invalidité selon l’art. 16 LPGA.[^57]
 
@@ -318,7 +318,7 @@ L’assurance militaire peut faire appel aux offices régionaux ou communs de l�
 
 ###### Art. 26 Montant annuel des rentes et valeur annuelle de la rente
 
-<sup>1</sup> Le montant annuel servant de base au calcul de la rente pour atteinte à l’intégrité s’élève à 21 378 francs. La rente annuelle est calculée sur la base du montant annuel de la rente, du taux de l’atteinte à l’intégrité et du taux de responsabilité de la Confédération.[^75]
+<sup>1</sup> Le montant annuel servant de base au calcul de la rente pour atteinte à l’intégrité s’élève à 21 961 francs. La rente annuelle est calculée sur la base du montant annuel de la rente, du taux de l’atteinte à l’intégrité et du taux de responsabilité de la Confédération.[^75]
 
 <sup>2</sup> L’adaptation du montant annuel des rentes selon l’art. 49, al. 4, de la loi a lieu en même temps que l’adaptation des rentes selon l’art. 43 de la loi.
 
@@ -338,7 +338,7 @@ La valeur capitalisée de la rente est calculée à partir de la date de la déc
 
 ###### Art. 28a Primes pour les prestations en cas de maladie
 
-<sup>1</sup> La prime mensuelle pour les prestations en cas de maladie est de 430 francs.[^80]
+<sup>1</sup> La prime mensuelle pour les prestations en cas de maladie est de 450 francs.[^80]
 
 <sup>2</sup>
 
@@ -354,7 +354,7 @@ La prime est réduite comme suit pour les assurés à titre professionnel dont l
 
 ###### Art. 28b[^82] Prime pour les prestations en cas d’accident des assurés auprès de l’assurance de base facultative
 
-Pour les assurés auprès de l’assurance de base facultative (assurés à titre facultatif), le supplément prévu pour les prestations en cas d’accident, qui s’ajoute à la prime pour les prestations en cas de maladie, s’élève à 52 francs par mois.
+Pour les assurés auprès de l’assurance de base facultative (assurés à titre facultatif), le supplément prévu pour les prestations en cas d’accident, qui s’ajoute à la prime pour les prestations en cas de maladie, s’élève à 61 francs par mois.
 
 ###### Art. 28c Prélèvement des primes des assurés à titre professionnel
 
@@ -560,7 +560,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1994.
 [^53]: RS 832.10
 [^54]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 27 juin 1995 sur l’assurance-maladie, en vigueur depuis le 1er janv. 1996 (RO 1995 3867).
 [^55]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
-[^56]: Nouvelle teneur selon l’art. 5 al. 2 de l’O AM du 16 nov. 2022 sur l’adaptation, en vigueur depuis le 1er janv. 2023 (RO 2022 705).
+[^56]: Nouvelle teneur selon l’art. 5 al. 2 de l’O AM du 20 nov. 2024 sur l’adaptation, en vigueur depuis le 1er janv. 2025 (RO 2024 698).
 [^57]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3937).
 [^58]: RS 836.2
 [^59]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
@@ -579,14 +579,14 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1994.
 [^72]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3937).
 [^73]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3937).
 [^74]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3883).
-[^75]: Nouvelle teneur selon l’art. 5 al. 2 de l’O AM du 16 nov. 2022 sur l’adaptation, en vigueur depuis le 1er janv. 2023 (RO 2022 705).
+[^75]: Nouvelle teneur selon l’art. 5 al. 2 de l’O AM du 20 nov. 2024 sur l’adaptation, en vigueur depuis le 1er janv. 2025 (RO 2024 698).
 [^76]: Nouvelle teneur selon l’app. 2 ch. 7 de l’O du 10 avr. 2002 sur le recrutement, en vigueur depuis le 1er mai 2002 (RO 2002 723).
 [^77]: Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
 [^78]: Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
 [^79]: Introduite par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6345).
-[^80]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 679).
+[^80]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 660).
 [^81]: RS 172.220.111.3
-[^82]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 679).
+[^82]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 660).
 [^83]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3937).
 [^84]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
 [^85]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3937).

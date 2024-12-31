@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordinanza del 10 novembre 1993 sull'assicurazione militare (OAM)"
 short: "OAM"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20240101-it-xml-5.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20250101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’assicurazione militare
 
 (OAM)
 
-del 10 novembre 1993 (Stato 1° gennaio 2024)
+del 10 novembre 1993 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -224,7 +224,7 @@ L’ordinanza del 3 luglio 2002[^47] sul calcolo dei costi e la registrazione de
 
 ###### Art. 15 Importo massimo del guadagno annuo assicurato in caso di indennità giornaliera e in caso di rendita di invalidità
 
-<sup>1</sup> L’importo massimo del guadagno annuo assicurato secondo l’articolo 28 capoverso 4 della legge necessario per determinare l’indennità giornaliera e, secondo l’articolo 40 capoverso 3 della legge, per determinare la rendita d’invalidità ammonta a 159 502 franchi.[^56]
+<sup>1</sup> L’importo massimo del guadagno annuo assicurato secondo l’articolo 28 capoverso 4 della legge necessario per determinare l’indennità giornaliera e, secondo l’articolo 40 capoverso 3 della legge, per determinare la rendita d’invalidità ammonta a 163 722 franchi.[^56]
 
 <sup>2</sup> Il guadagno il cui importo supera il guadagno massimo assicurato non è preso in considerazione. È fatta salva la determinazione del grado dell’incapacità al lavoro secondo l’articolo 28 capoverso 3 della legge o del grado d’invalidità secondo l’articolo 16 LPGA.[^57]
 
@@ -318,7 +318,7 @@ L’assicurazione militare è autorizzata a interpellare gli uffici cantonali e 
 
 ###### Art. 26 Importo annuo delle rendite e valore annuo della rendita
 
-<sup>1</sup> L’importo annuo che serve da base per il calcolo delle rendite per menomazione dell’integrità ammonta a 21 378 franchi. La rendita annua risulta dall’importo annuo che serve da base per il calcolo delle rendite, dalla percentuale della menomazione dell’integrità e dalla percentuale della responsabilità della Confederazione.[^75]
+<sup>1</sup> L’importo annuo che serve da base per il calcolo delle rendite per menomazione dell’integrità ammonta a 21 961 franchi. La rendita annua risulta dall’importo annuo che serve da base per il calcolo delle rendite, dalla percentuale della menomazione dell’integrità e dalla percentuale della responsabilità della Confederazione.[^75]
 
 <sup>2</sup> L’adeguamento dell’importo annuo che serve da base per il calcolo delle rendite per menomazione dell’integrità secondo l’articolo 49 capoverso 4 della legge avviene ogni volta simultaneamente all’adeguamento delle rendite secondo l’articolo 43 della legge.
 
@@ -338,7 +338,7 @@ Il valore attuale della rendita viene calcolato fondandosi sull’importo annuo 
 
 ###### Art. 28a Premio per prestazioni in caso di malattia
 
-<sup>1</sup> Il premio mensile per le prestazioni in caso di malattia ammonta a 430 franchi.[^80]
+<sup>1</sup> Il premio mensile per le prestazioni in caso di malattia ammonta a 450 franchi.[^80]
 
 <sup>2</sup>
 
@@ -354,7 +354,7 @@ Per gli assicurati a titolo professionale, il cui stipendio rientra in una delle
 
 ###### Art. 28b[^82] Premio per prestazioni in caso di infortunio per gli assicurati dell’assicurazione di base facoltativa
 
-Per gli assicurati dell’assicurazione di base facoltativa (assicurati a titolo facoltativo), il supplemento al premio per le prestazioni in caso di malattia previsto per le prestazioni in caso di infortunio ammonta a 52 franchi al mese.
+Per gli assicurati dell’assicurazione di base facoltativa (assicurati a titolo facoltativo), il supplemento al premio per le prestazioni in caso di malattia previsto per le prestazioni in caso di infortunio ammonta a 61 franchi al mese.
 
 ###### Art. 28c Riscossione dei premi per gli assicurati a titolo professionale
 
@@ -507,47 +507,47 @@ La presente ordinanza entra in vigore il 1° gennaio 1994.
 
 [^1]: RS 830.1
 [^2]: RS 833.1
-[^3]: Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
+[^3]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
 [^4]: RS 510.10
 [^5]: RS 512.21
-[^6]: Nuovo testo giusta l’all. 7 n. II 8 dell’O del 22 nov. 2017 concernente l’obbligo di prestare servizio militare, in vigore dal 1° gen. 2018 (RU 2017 7405).
-[^7]: Abrogato dal n. I dell’O del 19 nov. 1997, con effetto dal 1° gen. 1998 (RU 1997 2751).
+[^6]: Nuovo testo giusta l’all. 7 cifra II n. 8 dell’O del 22 nov. 2017 concernente l’obbligo di prestare servizio militare, in vigore dal 1° gen. 2018 (RU 2017 7405).
+[^7]: Abrogato dalla cifra I dell’O del 19 nov. 1997, con effetto dal 1° gen. 1998 (RU 1997 2751).
 [^8]: RS 520.1
 [^9]: RS 520.11
-[^10]: Nuovo testo giusta l’all. 6 n. II 2 dell’O dell’11 nov. 2020 sulla protezione civile, in vigore dal 1° gen. 2021 (RU 2020 5031).
-[^11]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^10]: Nuovo testo giusta l’all. 6 cifra II n. 2 dell’O dell’11 nov. 2020 sulla protezione civile, in vigore dal 1° gen. 2021 (RU 2020 5031).
+[^11]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
 [^12]: RS 510.10
 [^13]: Nuovo testo giusta l’art. 9 n. 2 dell’O del 26 nov. 2003 concernente l’istruzione premilitare, in vigore dal 1° gen. 2004 (RU 2003 4599).
-[^14]: Introdotta dal n. I dell’O del 30 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3861).
+[^14]: Introdotta dalla cifra I dell’O del 30 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3861).
 [^15]: Nuovo testo giusta l’art. 57 dell’O del 5 dic. 2003 sul tiro, in vigore dal 1° gen. 2004 (RU 2003 5119).
 [^16]: RS 512.31
-[^17]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
-[^18]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^17]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^18]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
 [^19]: Nuovo testo giusta l’all. n. 4 dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
-[^20]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
-[^21]: Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2751).
-[^22]: [RU 2003 4187, 4327;2005 2881; 2006 2197 all. n. 47; 2009 6617 all. n. 3; 2010 6015 all. n. 4; 2011 5891; 2014 3545 art. 23; 2015 187; 2016 4277 all. n. 7; 2018 5343 all. n. 7. RU 2020 4995 all. n. I]. Vedi ora la LF del 20 dic. 2019 sulla protezione della popolazione e sulla protezione civile (RS 520.1).
+[^20]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^21]: Nuovo testo giusta la cifra I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2751).
+[^22]: [RU 2003 4187, 4327;2005 2881; 2006 2197 all. n. 47; 2009 6617 all. n. 3; 2010 6015 all. n. 4; 2011 5891; 2014 3545 art. 23; 2015 187; 2016 4277 all. n. 7; 2018 5343 all. n. 7. RU 2020 4995 all. cifra I]. Vedi ora la LF del 20 dic. 2019 sulla protezione della popolazione e sulla protezione civile (RS 520.1).
 [^23]: Nuovo testo giusta l’all. n. 4 dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
-[^24]: Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
+[^24]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
 [^25]: RS 193.9
-[^26]: Introdotto dall’appendice 3 n. 8 dell’O dell’11 set. 1996 sul servizio civile (RU 1996 2685). Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2751).
+[^26]: Introdotto dall’appendice 3 n. 8 dell’O dell’11 set. 1996 sul servizio civile (RU 1996 2685). Nuovo testo giusta la cifra I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2751).
 [^27]: RS 824.0
 [^28]: RS 824.01
-[^29]: Introdotto dal n. I dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3092).
-[^30]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6345).
-[^31]: Introdotto dal n. I dell’O del 16 nov. 2005 (RU 2005 5645). Abrogato dal n. I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6345).
+[^29]: Introdotto dalla cifra I dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3092).
+[^30]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6345).
+[^31]: Introdotto dalla cifra I dell’O del 16 nov. 2005 (RU 2005 5645). Abrogato dalla cifra I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6345).
 [^32]: RS 832.20
 [^33]: Introdotto dall’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^34]: Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
+[^34]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
 [^35]: Nuovo testo giusta l’appendice 3 n. 8 dell’O dell’11 set. 1996 sul servizio civile, in vigore dal 1° ott. 1996 (RU 1996 2685).
 [^36]: RS 834.1
 [^37]: Nuovo testo giusta l’appendice 3 n. 8 dell’O dell’11 set. 1996 sul servizio civile, in vigore dal 1° ott. 1996 (RU 1996 2685).
 [^38]: Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^39]: Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^40]: Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^41]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5081).
+[^41]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5081).
 [^42]: RS 832.102
-[^43]: Nuova espr. giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6345). Di detta mod. é tenuto conto in tutto il presente testo.
+[^43]: Nuova espr. giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6345). Di detta mod. é tenuto conto in tutto il presente testo.
 [^44]: Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^45]: RS 832.10
 [^46]: Introdotto dall’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
@@ -560,12 +560,12 @@ La presente ordinanza entra in vigore il 1° gennaio 1994.
 [^53]: RS 832.10
 [^54]: Nuovo testo giusta l’all. n. 5 dell’O del 27 giu. 1995 sull’assicurazione militare, in vigore dal 1° gen. 1996 (RU 1995 3867).
 [^55]: Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^56]: Nuovo testo giusta l’art. 5 cpv. 2 dell’O AM del 16 nov. 2022 concernente l’adeguamento, in vigore dal 1° gen. 2023 (RU 2022 705).
-[^57]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^56]: Nuovo testo giusta l’art. 5 cpv. 2 dell’O AM del 20 nov. 2024 concernente l’adeguamento, in vigore dal 1° gen. 2025 (RU 2024 698).
+[^57]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
 [^58]: RS 836.2
 [^59]: Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^60]: Nuovo testo del per. giusta il n. I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5645).
-[^61]: Nuovo testo giusta il n. I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5645).
+[^60]: Nuovo testo del per. giusta la cifra I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5645).
+[^61]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5645).
 [^62]: RS 831.101
 [^63]: RS 831.10
 [^64]: Nuovo testo giusta l’all. n. 10 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
@@ -573,47 +573,47 @@ La presente ordinanza entra in vigore il 1° gennaio 1994.
 [^66]: RS 831.101
 [^67]: RS 831.10
 [^68]: Nuovo testo giusta l’all. n. 10 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^69]: Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2637).
+[^69]: Nuovo testo giusta la cifra I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2637).
 [^70]: RS 831.10
 [^71]: Nuovo testo giusta l’all. n. 10 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^72]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
-[^73]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
-[^74]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3883).
-[^75]: Nuovo testo giusta l’art. 5 cpv. 2 dell’O AM del 16 nov. 2022 concernente l’adeguamento, in vigore dal 1° gen. 2023 (RU 2022 705).
+[^72]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^73]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^74]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3883).
+[^75]: Nuovo testo giusta l’art. 5 cpv. 2 dell’O AM del 20 nov. 2024 concernente l’adeguamento, in vigore dal 1° gen. 2025 (RU 2024 698).
 [^76]: Nuovo testo giusta l’all. 2 n. 7 dell’O del 10 apr. 2002 sul reclutamento, in vigore dal 1° mag. 2002 (RU 2002 723).
-[^77]: Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
-[^78]: Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
-[^79]: Introdotta dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6345).
-[^80]: Nuovo testo giusta il n. I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 679).
+[^77]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
+[^78]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
+[^79]: Introdotta dalla cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6345).
+[^80]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 660).
 [^81]: RS 172.220.111.3
-[^82]: Nuovo testo giusta il n. I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 679).
-[^83]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^82]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 660).
+[^83]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
 [^84]: Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^85]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3937).
-[^86]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
-[^87]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3883).
-[^88]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3883).
-[^89]: Originario avanti art. 33. Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
-[^90]: Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
-[^91]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
-[^92]: Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^85]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3937).
+[^86]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^87]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3883).
+[^88]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3883).
+[^89]: Originario avanti art. 33. Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
+[^90]: Introdotto dalla cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^91]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^92]: Introdotto dalla cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
 [^93]: Abrogato dall’all. n. 3 dell’O del 9 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4393).
-[^94]: Originario art. 35. Nuovo testo giusta il n. II 99 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^95]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6345).
-[^96]: Introdotta dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2919).
+[^94]: Originario art. 35. Nuovo testo giusta la cifra II n. 99 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^95]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6345).
+[^96]: Introdotta dalla cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2919).
 [^97]: RS 172.041.0
-[^98]: Abrogato dal n. I dell’O del 27 apr. 2005, con effetto dal 1° lug. 2005 (RU 2005 2885).
-[^99]: Abrogato dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2919).
-[^100]: Introdotto dal n. I dell’O del 6 giu. 1994, in vigore dal 1° lug. 1994 (RU 1994 1400).
-[^101]: Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
-[^102]: Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
+[^98]: Abrogato dalla cifra I dell’O del 27 apr. 2005, con effetto dal 1° lug. 2005 (RU 2005 2885).
+[^99]: Abrogato dalla cifra I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2919).
+[^100]: Introdotto dalla cifra I dell’O del 6 giu. 1994, in vigore dal 1° lug. 1994 (RU 1994 1400).
+[^101]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
+[^102]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
 [^103]: RS 510.10
-[^104]: Abrogato dal n. I dell’O del 27 apr. 2005, con effetto dal 1° lug. 2005 (RU 2005 2885).
+[^104]: Abrogato dalla cifra I dell’O del 27 apr. 2005, con effetto dal 1° lug. 2005 (RU 2005 2885).
 [^105]: Originaria Sez. 5.
 [^106]: [RU 1964 257, 1971 994, 1983 1826, 1992 2100]
 [^107]: [RU 1968 622, 1979 14]
-[^108]: Abrogato dal n. IV 54 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^109]: Abrogato dal n. I dell’O del 19 nov. 1997, con effetto dal 1° gen. 1998 (RU 1997 2751).
+[^108]: Abrogato dalla cifra IV n. 54 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^109]: Abrogato dalla cifra I dell’O del 19 nov. 1997, con effetto dal 1° gen. 1998 (RU 1997 2751).
 [^110]: Introdotto dall’all. n. 10 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^111]: RU 2023 92
 [^112]: RS 831.10
