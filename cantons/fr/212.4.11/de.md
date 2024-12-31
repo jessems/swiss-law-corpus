@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "212.4.11"
 title: "Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen"
 lang: "de"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/212.4.11/versions/7686/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/212.4.11/versions/8453/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33760"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen
 
 (IHBUV)
 
-vom 14.12.2021 (Fassung in Kraft getreten am 01.01.2023)
+vom 14.12.2021 (Fassung in Kraft getreten am 01.01.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -27,11 +27,11 @@ beschliesst:
 
 # 1 Allgemeine Bestimmungen
 
-###### Art. 1 Zuständige Behörde (Art. 2 IHBUG)
+###### Art. 1 Zuständige Behörde (Art. 2 IHBUG[^1])
 
 <sup>1</sup> Das Kantonale Sozialamt (KSA) ist die zuständige Behörde, welche die Inkassohilfe leistet und die Bevorschussung von familienrechtlichen Unterhaltsbeiträgen gewährt.
 
-###### Art. 2 Aufgaben (Art. 3 und 23 IHBUG)
+###### Art. 2 Aufgaben (Art. 3 und 23 IHBUG[^2])
 
 <sup>1</sup> Für das Inkasso kann das KSA sämtliche erforderlichen zivilrechtlichen und strafrechtlichen Verfahren einleiten. Das KSA entscheidet, in Übereinstimmung mit den Interessen der unterhaltsberechtigten Personen, welche Verfahren einzuleiten sind; Fälle, in denen das KSA beschliesst, ein Inkassounternehmen für das Inkasso zu beauftragen, bleiben vorbehalten.
 
@@ -41,7 +41,7 @@ beschliesst:
 
 <sup>4</sup> Wenn nötig, organisiert das KSA die Übersetzung von Unterhaltstiteln und streckt die damit verbundenen Kosten vor.
 
-###### Art. 3 Informationsgesuch an andere Behörden (Art. 7 InkHV und Art. 4 IHBUG)
+###### Art. 3 Informationsgesuch an andere Behörden (Art. 7 InkHV[^3] und Art. 4 IHBUG[^4])
 
 <sup>1</sup> Die Informationen, welche das KSA bei anderen Behörden einholen kann, müssen sich strikt auf die für die Erfüllung seines Auftrages unbedingt erforderlichen Informationen beschränken.
 
@@ -65,11 +65,11 @@ beschliesst:
 
 ## 2.1 Allgemeine Bestimmungen
 
-###### Art. 4 Wohnsitz (Art. 5 Abs. 1 InkHV; Art. 5 Abs. 4 Bst. a IHBUG)
+###### Art. 4 Wohnsitz (Art. 5 Abs. 1 InkHV; Art. 5 Abs. 4 Bst. a IHBUG[^5])
 
 <sup>1</sup> Um eine Bevorschussung oder Inkassohilfe zu erhalten, muss die unterhaltsberechtigte Person ihren zivilrechtlichen Wohnsitz im Kanton Freiburg haben.
 
-###### Art. 5 Person ausländischer Nationalität (Art. 5 Abs. 5 IHBUG)
+###### Art. 5 Person ausländischer Nationalität (Art. 5 Abs. 5 IHBUG[^6])
 
 <sup>1</sup> Die unterhaltsberechtigte Person ausländischer Nationalität kann eine Unterhaltsbevorschussung während des Verfahrens zur Verlängerung ihres Ausländerausweises verlangen, ausser wenn die Voraussetzungen für eine Verlängerung des Aufenthalts nicht gegeben sind.
 
@@ -77,13 +77,13 @@ beschliesst:
 
 <sup>3</sup> Asylsuchende können keine Bevorschussung in Anspruch nehmen.
 
-###### Art. 6 Unterhaltstitel für das volljährige Kind (Art. 6 Abs. 2 und 3 IHBUG)
+###### Art. 6 Unterhaltstitel für das volljährige Kind (Art. 6 Abs. 2 und 3 IHBUG[^7])
 
 <sup>1</sup> Damit eine Bevorschussung geleistet wird, muss das volljährige Kind dem KSA alle in seinem Besitz befindlichen Unterlagen zustellen, die aufzeigen, dass die unterhaltspflichtige Person im Zeitpunkt, als sie den nicht von der Justizbehörde genehmigten Vertrag unterzeichnete, über ausreichende Ressourcen verfügte, um den vorgesehenen Unterhaltsbeitrag zu bezahlen.
 
 ## 2.2 Bevorschussung von Unterhaltsbeiträgen
 
-###### Art. 7 Beginn des Anspruchs auf Bevorschussung (Art. 7 und 10 IHBUG)
+###### Art. 7 Beginn des Anspruchs auf Bevorschussung (Art. 7 und 10 IHBUG[^8])
 
 <sup>1</sup> Der Anspruch auf Bevorschussung besteht ab jenem Tag, an dem das vollständige Gesuch der Post oder dem KSA übergeben wird.
 
@@ -109,9 +109,9 @@ beschliesst:
 
 <sup>4</sup> Das KSA erbringt keine Hilfeleistungen für allfällige Unterhaltsausstände, die zum Zeitpunkt der Dossiereröffnung bereits bestehen.
 
-## 2.3 Einkommens- und Vermögensgrenzen für die Bevorschussung (Art. 8 Abs. 3 IHBUG)
+## 2.3 Einkommens- und Vermögensgrenzen für die Bevorschussung (Art. 8 Abs. 3 IHBUG[^9])
 
-###### Art. 8 Massgebendes Einkommen (Art. 10 IHBUG)
+###### Art. 8 Massgebendes Einkommen (Art. 10 IHBUG[^10])
 
 <sup>1</sup> Das massgebende Einkommen beinhaltet:
 
@@ -170,12 +170,12 @@ beschliesst:
 | Bevorschussung | Einkommen (1 Erwachsene/r 1 Kind) | Einkommen (1 Erwachsene/r 2 Kinder) | Einkommen (1 Erwachsene/r 3 Kinder) | Einkommen (1 Erwachsene/r 4 Kinder) |
 |---|---|---|---|---|
 | Höchstbetrag gemäss Art. 9 Abs. 1 Bst. a IHBUG | bis Fr. 4530 | bis Fr. 5310 | bis Fr. 6320 | bis Fr. 7230 |
-| Fr. 840 | bis Fr. 4605 | bis Fr. 5400 | bis Fr. 6425 | bis Fr. 7350 |
-| Fr. 700 | bis Fr. 4680 | bis Fr. 5490 | bis Fr. 6530 | bis Fr. 7470 |
-| Fr. 560 | bis Fr. 4755 | bis Fr. 5580 | bis Fr. 6635 | bis Fr. 7590 |
-| Fr. 420 | bis Fr. 4830 | bis Fr. 5670 | bis Fr. 6740 | bis Fr. 7710 |
-| Fr. 280 | bis Fr. 4905 | bis Fr. 5760 | bis Fr. 6845 | bis Fr. 7830 |
-| Fr. 140 | bis Fr. 4990 | bis Fr. 5850 | bis Fr. 6950 | bis Fr. 7950 |
+| Fr. 864 | bis Fr. 4605 | bis Fr. 5400 | bis Fr. 6425 | bis Fr. 7350 |
+| Fr. 720 | bis Fr. 4680 | bis Fr. 5490 | bis Fr. 6530 | bis Fr. 7470 |
+| Fr. 576 | bis Fr. 4755 | bis Fr. 5580 | bis Fr. 6635 | bis Fr. 7590 |
+| Fr. 432 | bis Fr. 4830 | bis Fr. 5670 | bis Fr. 6740 | bis Fr. 7710 |
+| Fr. 288 | bis Fr. 4905 | bis Fr. 5760 | bis Fr. 6845 | bis Fr. 7830 |
+| Fr. 144 | bis Fr. 4990 | bis Fr. 5850 | bis Fr. 6950 | bis Fr. 7950 |
 | Kein Anspruch auf Bevorschussung | ab Fr. 4991 | ab Fr. 5851 | ab Fr. 6951 | ab Fr. 7951 |
 
 <sup>3</sup> Für eine alleinstehende Person mit mehr als vier Kindern werden die folgenden Beträge zu den Einkommensgrenzen nach Absatz 2 hinzugerechnet:
@@ -191,12 +191,12 @@ beschliesst:
 | Bevorschussung | Einkommen (2 Erwachsene 1 Kind) | Einkommen (2 Erwachsene 2 Kinder) | Einkommen (2 Erwachsene 3 Kinder) | Einkommen (2 Erwachsene 4 Kinder) |
 |---|---|---|---|---|
 | Höchstbetrag gemäss Art. 9 Abs. 1 Bst. a IHBUG | bis Fr. 5480 | bis Fr. 6230 | bis Fr. 7240 | bis Fr. 8150 |
-| Fr. 840 | bis Fr. 5565 | bis Fr. 6330 | bis Fr. 7360 | bis Fr. 8280 |
-| Fr. 700 | bis Fr. 5650 | bis Fr. 6430 | bis Fr. 7480 | bis Fr. 8410 |
-| Fr. 560 | bis Fr. 5735 | bis Fr. 6530 | bis Fr. 7600 | bis Fr. 8540 |
-| Fr. 420 | bis Fr. 5820 | bis Fr. 6630 | bis Fr. 7720 | bis Fr. 8670 |
-| Fr. 280 | bis Fr. 5905 | bis Fr. 6730 | bis Fr. 7840 | bis Fr. 8800 |
-| Fr. 140 | bis Fr. 5990 | bis Fr. 6830 | bis Fr. 7960 | bis Fr. 8930 |
+| Fr. 864 | bis Fr. 5565 | bis Fr. 6330 | bis Fr. 7360 | bis Fr. 8280 |
+| Fr. 720 | bis Fr. 5650 | bis Fr. 6430 | bis Fr. 7480 | bis Fr. 8410 |
+| Fr. 576 | bis Fr. 5735 | bis Fr. 6530 | bis Fr. 7600 | bis Fr. 8540 |
+| Fr. 432 | bis Fr. 5820 | bis Fr. 6630 | bis Fr. 7720 | bis Fr. 8670 |
+| Fr. 288 | bis Fr. 5905 | bis Fr. 6730 | bis Fr. 7840 | bis Fr. 8800 |
+| Fr. 144 | bis Fr. 5990 | bis Fr. 6830 | bis Fr. 7960 | bis Fr. 8930 |
 | Kein Anspruch auf Bevorschussung | ab Fr. 5991 | ab Fr. 6831 | ab Fr. 7961 | ab Fr. 8931 |
 
 <sup>5</sup> Für ein Ehe- oder stabiles Konkubinatspaar mit mehr als 4 Kindern werden die folgenden Beträge zu den Einkommensgrenzen nach Absatz 4 hinzugerechnet:
@@ -214,12 +214,12 @@ beschliesst:
 | Einkommen | Bevorschussung |
 |---|---|
 | bis Fr. 1200 | Höchstbetrag gemäss Art. 9 Abs. 1 Bst. a IHBUG |
-| bis Fr. 1300 | Fr. 840 |
-| bis Fr. 1400 | Fr. 700 |
-| bis Fr. 1500 | Fr. 560 |
-| bis Fr. 1600 | Fr. 420 |
-| bis Fr. 1700 | Fr. 280 |
-| bis Fr. 1800 | Fr. 140 |
+| bis Fr. 1300 | Fr. 864 |
+| bis Fr. 1400 | Fr. 720 |
+| bis Fr. 1500 | Fr. 576 |
+| bis Fr. 1600 | Fr. 432 |
+| bis Fr. 1700 | Fr. 288 |
+| bis Fr. 1800 | Fr. 144 |
 | ab Fr. 1801 | Kein Anspruch auf Bevorschussung |
 
 ###### Art. 11 Einkommensgrenzen für die Bevorschussung zugunsten von Ehegattinnen und Ehegatten und Ex-Ehegattinnen und Ex-Ehegatten
@@ -274,7 +274,7 @@ beschliesst:
 
 <sup>2</sup> Nicht hinzugefügt wird dieser Betrag dem Einkommen von alleinlebenden minderjährigen oder volljährigen Kindern im Sinne von Artikel 10 Abs. 7 dieser Verordnung.
 
-# 3 Observierung (Art. 19 Abs. 1 und Abs. 3 IHBUG)
+# 3 Observierung (Art. 19 Abs. 1 und Abs. 3 IHBUG[^11])
 
 ###### Art. 14 Einsichtnahme in das gesammelte Material
 
@@ -296,7 +296,7 @@ beschliesst:
 
 ###### Art. 16 Vernichtung des gesammelten Materials
 
-<sup>1</sup> Sobald ein Entscheid über die während Observierung gesammelten Daten rechtskräftig geworden ist, müssen sämtliche Dokumente und sämtliche Belege, die im Rahmen einer Observierung erlangt worden sind, zerstört werden; Artikel 19 Abs. 2 IHBUG bleibt vorbehalten.
+<sup>1</sup> Sobald ein Entscheid über die während Observierung gesammelten Daten rechtskräftig geworden ist, müssen sämtliche Dokumente und sämtliche Belege, die im Rahmen einer Observierung erlangt worden sind, zerstört werden; Artikel 19 Abs. 2 IHBUG[^12] bleibt vorbehalten.
 
 # 4 Inkassoauftrag
 
@@ -323,7 +323,7 @@ beschliesst:
 
 <sup>2</sup> Im Falle einer Widerhandlung gegen eine dieser Voraussetzungen kann dem Inkassounternehmen jederzeit der Auftrag entzogen werden und einer anderen Partnerin oder einem anderen Partner erteilt werden.
 
-# 5 Kosten der Inkassohilfe (Art. 17–19 InkHV und Art. 26 IHBUG)
+# 5 Kosten der Inkassohilfe (Art. 17–19 InkHV[^13] und Art. 26 IHBUG[^14])
 
 ###### Art. 19 Allgemeines
 
@@ -331,7 +331,7 @@ beschliesst:
 
 <sup>2</sup> Kosten Dritter, insbesondere die Betreibungskosten, die Verfahrenskosten und die Übersetzungskosten, werden vom KSA vorgestreckt. Sie werden der unterhaltspflichtigen Person in Rechnung gestellt.
 
-<sup>3</sup> Die Kosten Dritter können der unterhaltsberechtigten Person in den Fällen nach Artikel 26 IHBUG und Artikel 20 dieser Verordnung auferlegt werden.
+<sup>3</sup> Die Kosten Dritter können der unterhaltsberechtigten Person in den Fällen nach Artikel 26 IHBUG[^15] und Artikel 20 dieser Verordnung auferlegt werden.
 
 ###### Art. 20 Kosten Dritter zulasten der unterhaltsberechtigten Person und Verletzung der Mitwirkungspflicht
 
@@ -339,7 +339,7 @@ beschliesst:
 
 <sup>2</sup> Dazu müssen drei Voraussetzungen kumulativ erfüllt sein:
 
-- a) Die unterhaltsberechtigte Person hat falsche Informationen gegeben oder hat es unterlassen, aktuelle Informationen mitzuteilen, wodurch sie die Mitwirkung nach Artikel 7 IHBUG verletzt hat.
+- a) Die unterhaltsberechtigte Person hat falsche Informationen gegeben oder hat es unterlassen, aktuelle Informationen mitzuteilen, wodurch sie die Mitwirkung nach Artikel 7 IHBUG[^16] verletzt hat.
 - b) Gestützt auf diese Informationen sind Verfahren eingeleitet worden.
 - c) Dem KSA sind in diesen Verfahren Kosten auferlegt worden.
 
@@ -378,21 +378,39 @@ beschliesst:
 | 31.01.2022 | Art. 12 Abs. 4 | totalrevidiert | 01.01.2022 | 2022_006 |
 | 31.01.2022 | Art. 13 Abs. 1 | geändert | 01.01.2022 | 2022_006 |
 | 31.01.2022 | Art. 13 Abs. 2 | geändert | 01.01.2022 | 2022_006 |
-| 20.12.2022 | Art. 10 Abs. 2, Tabelle, "Fr. 840" | umbenannt | 01.01.2023 | 2022_145 |
-| 20.12.2022 | Art. 10 Abs. 2, Tabelle, "Fr. 700" | umbenannt | 01.01.2023 | 2022_145 |
-| 20.12.2022 | Art. 10 Abs. 2, Tabelle, "Fr. 560" | umbenannt | 01.01.2023 | 2022_145 |
-| 20.12.2022 | Art. 10 Abs. 2, Tabelle, "Fr. 420" | umbenannt | 01.01.2023 | 2022_145 |
-| 20.12.2022 | Art. 10 Abs. 2, Tabelle, "Fr. 280" | umbenannt | 01.01.2023 | 2022_145 |
-| 20.12.2022 | Art. 10 Abs. 4, Tabelle, "Fr. 840" | umbenannt | 01.01.2023 | 2022_145 |
-| 20.12.2022 | Art. 10 Abs. 4, Tabelle, "Fr. 700" | umbenannt | 01.01.2023 | 2022_145 |
-| 20.12.2022 | Art. 10 Abs. 4, Tabelle, "Fr. 560" | umbenannt | 01.01.2023 | 2022_145 |
-| 20.12.2022 | Art. 10 Abs. 4, Tabelle, "Fr. 420" | umbenannt | 01.01.2023 | 2022_145 |
-| 20.12.2022 | Art. 10 Abs. 4, Tabelle, "Fr. 280" | umbenannt | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 2, Tabelle, "Fr. 864" | umbenannt | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 2, Tabelle, "Fr. 720" | umbenannt | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 2, Tabelle, "Fr. 576" | umbenannt | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 2, Tabelle, "Fr. 432" | umbenannt | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 2, Tabelle, "Fr. 288" | umbenannt | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 4, Tabelle, "Fr. 864" | umbenannt | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 4, Tabelle, "Fr. 720" | umbenannt | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 4, Tabelle, "Fr. 576" | umbenannt | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 4, Tabelle, "Fr. 432" | umbenannt | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 4, Tabelle, "Fr. 288" | umbenannt | 01.01.2023 | 2022_145 |
 | 20.12.2022 | Art. 10 Abs. 7, Tabelle, "bis Fr. 1300" / "Bevorschussung" | geändert | 01.01.2023 | 2022_145 |
 | 20.12.2022 | Art. 10 Abs. 7, Tabelle, "bis Fr. 1400" / "Bevorschussung" | geändert | 01.01.2023 | 2022_145 |
 | 20.12.2022 | Art. 10 Abs. 7, Tabelle, "bis Fr. 1500" / "Bevorschussung" | geändert | 01.01.2023 | 2022_145 |
 | 20.12.2022 | Art. 10 Abs. 7, Tabelle, "bis Fr. 1600" / "Bevorschussung" | geändert | 01.01.2023 | 2022_145 |
 | 20.12.2022 | Art. 10 Abs. 7, Tabelle, "bis Fr. 1700" / "Bevorschussung" | geändert | 01.01.2023 | 2022_145 |
+| 05.11.2024 | Art. 10 Abs. 2, Tabelle, "Fr. 864" | umbenannt | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 Abs. 2, Tabelle, "Fr. 720" | umbenannt | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 Abs. 2, Tabelle, "Fr. 576" | umbenannt | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 Abs. 2, Tabelle, "Fr. 432" | umbenannt | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 Abs. 2, Tabelle, "Fr. 288" | umbenannt | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 Abs. 2, Tabelle, "Fr. 144" | umbenannt | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 Abs. 4, Tabelle, "Fr. 864" | umbenannt | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 Abs. 4, Tabelle, "Fr. 720" | umbenannt | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 Abs. 4, Tabelle, "Fr. 576" | umbenannt | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 Abs. 4, Tabelle, "Fr. 432" | umbenannt | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 Abs. 4, Tabelle, "Fr. 288" | umbenannt | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 Abs. 4, Tabelle, "Fr. 144" | umbenannt | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 Abs. 7, Tabelle, "bis Fr. 1300" / "Bevorschussung" | geändert | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 Abs. 7, Tabelle, "bis Fr. 1400" / "Bevorschussung" | geändert | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 Abs. 7, Tabelle, "bis Fr. 1500" / "Bevorschussung" | geändert | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 Abs. 7, Tabelle, "bis Fr. 1600" / "Bevorschussung" | geändert | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 Abs. 7, Tabelle, "bis Fr. 1700" / "Bevorschussung" | geändert | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 Abs. 7, Tabelle, "bis Fr. 1800" / "Bevorschussung" | geändert | 01.01.2025 | 2024_088 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -401,26 +419,44 @@ beschliesst:
 | Erlass | Grunderlass | 14.12.2021 | 01.01.2022 | 2021_184 |
 | Art. 10 Abs. 1 | geändert | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 10 Abs. 2 | totalrevidiert | 31.01.2022 | 01.01.2022 | 2022_006 |
-| Art. 10 Abs. 2, Tabelle, "Fr. 840" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
-| Art. 10 Abs. 2, Tabelle, "Fr. 700" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
-| Art. 10 Abs. 2, Tabelle, "Fr. 560" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
-| Art. 10 Abs. 2, Tabelle, "Fr. 420" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
-| Art. 10 Abs. 2, Tabelle, "Fr. 280" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 2, Tabelle, "Fr. 864" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 2, Tabelle, "Fr. 864" | umbenannt | 05.11.2024 | 01.01.2025 | 2024_088 |
+| Art. 10 Abs. 2, Tabelle, "Fr. 720" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 2, Tabelle, "Fr. 720" | umbenannt | 05.11.2024 | 01.01.2025 | 2024_088 |
+| Art. 10 Abs. 2, Tabelle, "Fr. 576" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 2, Tabelle, "Fr. 576" | umbenannt | 05.11.2024 | 01.01.2025 | 2024_088 |
+| Art. 10 Abs. 2, Tabelle, "Fr. 432" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 2, Tabelle, "Fr. 432" | umbenannt | 05.11.2024 | 01.01.2025 | 2024_088 |
+| Art. 10 Abs. 2, Tabelle, "Fr. 288" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 2, Tabelle, "Fr. 288" | umbenannt | 05.11.2024 | 01.01.2025 | 2024_088 |
+| Art. 10 Abs. 2, Tabelle, "Fr. 144" | umbenannt | 05.11.2024 | 01.01.2025 | 2024_088 |
 | Art. 10 Abs. 3 | totalrevidiert | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 10 Abs. 4 | totalrevidiert | 31.01.2022 | 01.01.2022 | 2022_006 |
-| Art. 10 Abs. 4, Tabelle, "Fr. 840" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
-| Art. 10 Abs. 4, Tabelle, "Fr. 700" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
-| Art. 10 Abs. 4, Tabelle, "Fr. 560" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
-| Art. 10 Abs. 4, Tabelle, "Fr. 420" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
-| Art. 10 Abs. 4, Tabelle, "Fr. 280" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 4, Tabelle, "Fr. 864" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 4, Tabelle, "Fr. 864" | umbenannt | 05.11.2024 | 01.01.2025 | 2024_088 |
+| Art. 10 Abs. 4, Tabelle, "Fr. 720" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 4, Tabelle, "Fr. 720" | umbenannt | 05.11.2024 | 01.01.2025 | 2024_088 |
+| Art. 10 Abs. 4, Tabelle, "Fr. 576" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 4, Tabelle, "Fr. 576" | umbenannt | 05.11.2024 | 01.01.2025 | 2024_088 |
+| Art. 10 Abs. 4, Tabelle, "Fr. 432" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 4, Tabelle, "Fr. 432" | umbenannt | 05.11.2024 | 01.01.2025 | 2024_088 |
+| Art. 10 Abs. 4, Tabelle, "Fr. 288" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 4, Tabelle, "Fr. 288" | umbenannt | 05.11.2024 | 01.01.2025 | 2024_088 |
+| Art. 10 Abs. 4, Tabelle, "Fr. 144" | umbenannt | 05.11.2024 | 01.01.2025 | 2024_088 |
 | Art. 10 Abs. 5 | totalrevidiert | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 10 Abs. 6 | totalrevidiert | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 10 Abs. 7 | totalrevidiert | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 10 Abs. 7, Tabelle, "bis Fr. 1300" / "Bevorschussung" | geändert | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 7, Tabelle, "bis Fr. 1300" / "Bevorschussung" | geändert | 05.11.2024 | 01.01.2025 | 2024_088 |
 | Art. 10 Abs. 7, Tabelle, "bis Fr. 1400" / "Bevorschussung" | geändert | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 7, Tabelle, "bis Fr. 1400" / "Bevorschussung" | geändert | 05.11.2024 | 01.01.2025 | 2024_088 |
 | Art. 10 Abs. 7, Tabelle, "bis Fr. 1500" / "Bevorschussung" | geändert | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 7, Tabelle, "bis Fr. 1500" / "Bevorschussung" | geändert | 05.11.2024 | 01.01.2025 | 2024_088 |
 | Art. 10 Abs. 7, Tabelle, "bis Fr. 1600" / "Bevorschussung" | geändert | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 7, Tabelle, "bis Fr. 1600" / "Bevorschussung" | geändert | 05.11.2024 | 01.01.2025 | 2024_088 |
 | Art. 10 Abs. 7, Tabelle, "bis Fr. 1700" / "Bevorschussung" | geändert | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 7, Tabelle, "bis Fr. 1700" / "Bevorschussung" | geändert | 05.11.2024 | 01.01.2025 | 2024_088 |
+| Art. 10 Abs. 7, Tabelle, "bis Fr. 1800" / "Bevorschussung" | geändert | 05.11.2024 | 01.01.2025 | 2024_088 |
 | Art. 11 Abs. 1 | geändert | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 11 Abs. 2 | totalrevidiert | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 11 Abs. 3 | totalrevidiert | 31.01.2022 | 01.01.2022 | 2022_006 |
@@ -428,3 +464,20 @@ beschliesst:
 | Art. 12 Abs. 4 | totalrevidiert | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 13 Abs. 1 | geändert | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 13 Abs. 2 | geändert | 31.01.2022 | 01.01.2022 | 2022_006 |
+
+[^1]: SGF 212.4.1
+[^2]: SGF 212.4.1
+[^3]: SR 211.214.32
+[^4]: SGF 212.4.1
+[^5]: SGF 212.4.1
+[^6]: SGF 212.4.1
+[^7]: SGF 212.4.1
+[^8]: SGF 212.4.1
+[^9]: SGF 212.4.1
+[^10]: SGF 212.4.1
+[^11]: SGF 212.4.1
+[^12]: SGF 212.4.1
+[^13]: SR 211.214.32
+[^14]: SGF 212.4.1
+[^15]: SGF 212.4.1
+[^16]: SGF 212.4.1

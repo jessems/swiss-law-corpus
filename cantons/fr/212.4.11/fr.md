@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "212.4.11"
 title: "Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen"
 lang: "fr"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/212.4.11/versions/7686/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/212.4.11/versions/8453/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33760"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur l'aide au recouvrement et l'avance de contributions d'entretien
 
 (OARACE)
 
-du 14.12.2021 (version entrée en vigueur le 01.01.2023)
+du 14.12.2021 (version entrée en vigueur le 01.01.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -27,11 +27,11 @@ Arrête:
 
 # 1 Dispositions générales
 
-###### Art. 1 Autorité compétente (art. 2 LARACE)
+###### Art. 1 Autorité compétente (art. 2 LARACE[^1])
 
 <sup>1</sup> Le Service de l'action sociale (SASoc) est l'autorité compétente en matière d'avances et d'aide au recouvrement des créances d'entretien du droit de la famille.
 
-###### Art. 2 Attributions (art. 3 et 23 LARACE)
+###### Art. 2 Attributions (art. 3 et 23 LARACE[^2])
 
 <sup>1</sup> En vue du recouvrement, le SASoc peut introduire toutes les procédures nécessaires en matière civile ou pénale. Lui seul décide, conformément aux intérêts des personnes créancières d'entretien, quelles procédures doivent être introduites, sauf s'il décide de mandater une maison d'encaissement pour le recouvrement.
 
@@ -41,7 +41,7 @@ Arrête:
 
 <sup>4</sup> Le SASoc organise et avance les frais liés à la traduction des titres d'entretien si cela s'avère nécessaire.
 
-###### Art. 3 Demande de renseignements à d'autres autorités (art. 7 OAir et art. 4 LARACE)
+###### Art. 3 Demande de renseignements à d'autres autorités (art. 7 OAir[^3] et art. 4 LARACE[^4])
 
 <sup>1</sup> Les renseignements que peut obtenir le SASoc auprès d'autres autorités doivent être strictement limités aux informations absolument nécessaires à l'exercice de son mandat.
 
@@ -65,11 +65,11 @@ Arrête:
 
 ## 2.1 Généralités
 
-###### Art. 4 Domicile (art. 5 al. 1 OAir et art. 5 al. 4 let. a LARACE)
+###### Art. 4 Domicile (art. 5 al. 1 OAir[^5] et art. 5 al. 4 let. a LARACE[^6])
 
 <sup>1</sup> Pour obtenir une avance ou une aide à l'encaissement, la personne créancière doit avoir son domicile civil dans le canton de Fribourg.
 
-###### Art. 5 Personne de nationalité étrangère (art. 5 al. 5 LARACE)
+###### Art. 5 Personne de nationalité étrangère (art. 5 al. 5 LARACE[^7])
 
 <sup>1</sup> La personne créancière de nationalité étrangère peut prétendre à l'avance de contribution d'entretien pendant la procédure de prolongation de son titre de séjour, à moins que les conditions de la prolongation ne soient pas réalisées.
 
@@ -77,13 +77,13 @@ Arrête:
 
 <sup>3</sup> Les requérants et requérantes d'asile ne peuvent pas bénéficier de l'avance.
 
-###### Art. 6 Titre d'entretien pour l'enfant majeur-e (art. 6 al. 2 et 3 LARACE)
+###### Art. 6 Titre d'entretien pour l'enfant majeur-e (art. 6 al. 2 et 3 LARACE[^8])
 
 <sup>1</sup> Pour que des avances soient prestées, l'enfant majeur-e doit transmettre au SASoc tous les éléments en sa possession qui démontrent que le parent débiteur d'entretien disposait, au moment de la signature de la convention, non homologuée par l'autorité judiciaire, de ressources suffisantes pour s'acquitter de la contribution d'entretien prévue.
 
 ## 2.2 Avances de contribution d'entretien
 
-###### Art. 7 Début du droit aux avances (art. 7 et 10 LARACE)
+###### Art. 7 Début du droit aux avances (art. 7 et 10 LARACE[^9])
 
 <sup>1</sup> Le droit aux avances débute le jour où la demande complète est déposée à la poste ou en main du SASoc.
 
@@ -109,9 +109,9 @@ Arrête:
 
 <sup>4</sup> Le SASoc n'apporte aucune aide pour l'éventuel arriéré de contributions d'entretien existant au moment de l'ouverture du dossier.
 
-## 2.3 Limites de revenus et de fortune pour l'avance (art. 8 al. 3 LARACE)
+## 2.3 Limites de revenus et de fortune pour l'avance (art. 8 al. 3 LARACE[^10])
 
-###### Art. 8 Revenu déterminant (art. 10 LARACE)
+###### Art. 8 Revenu déterminant (art. 10 LARACE[^11])
 
 <sup>1</sup> Le revenu déterminant est composé:
 
@@ -170,12 +170,12 @@ Arrête:
 | Montant de l'avance | Revenus (1 adulte 1 enfant) | Revenus (1 adulte 2 enfants) | Revenus (1 adulte 3 enfants) | Revenus (1 adulte 4 enfants) |
 |---|---|---|---|---|
 | Montant maximal selon l'art. 9 al. 1 let. a LARACE | jusqu'à Fr. 4530 | jusqu'à Fr. 5310 | jusqu'à Fr. 6320 | jusqu'à Fr. 7230 |
-| Fr. 840 | jusqu'à Fr. 4605 | jusqu'à Fr. 5400 | jusqu'à Fr. 6425 | jusqu'à Fr. 7350 |
-| Fr. 700 | jusqu'à Fr. 4680 | jusqu'à Fr. 5490 | jusqu'à Fr. 6530 | jusqu'à Fr. 7470 |
-| Fr. 560 | jusqu'à Fr. 4755 | jusqu'à Fr. 5580 | jusqu'à Fr. 6635 | jusqu'à Fr. 7590 |
-| Fr. 420 | jusqu'à Fr. 4830 | jusqu'à Fr. 5670 | jusqu'à Fr. 6740 | jusqu'à Fr. 7710 |
-| Fr. 280 | jusqu'à Fr. 4905 | jusqu'à Fr. 5760 | jusqu'à Fr. 6845 | jusqu'à Fr. 7830 |
-| Fr. 140 | jusqu'à Fr. 4990 | jusqu'à Fr. 5850 | jusqu'à Fr. 6950 | jusqu'à Fr. 7950 |
+| Fr. 864 | jusqu'à Fr. 4605 | jusqu'à Fr. 5400 | jusqu'à Fr. 6425 | jusqu'à Fr. 7350 |
+| Fr. 720 | jusqu'à Fr. 4680 | jusqu'à Fr. 5490 | jusqu'à Fr. 6530 | jusqu'à Fr. 7470 |
+| Fr. 576 | jusqu'à Fr. 4755 | jusqu'à Fr. 5580 | jusqu'à Fr. 6635 | jusqu'à Fr. 7590 |
+| Fr. 432 | jusqu'à Fr. 4830 | jusqu'à Fr. 5670 | jusqu'à Fr. 6740 | jusqu'à Fr. 7710 |
+| Fr. 288 | jusqu'à Fr. 4905 | jusqu'à Fr. 5760 | jusqu'à Fr. 6845 | jusqu'à Fr. 7830 |
+| Fr. 144 | jusqu'à Fr. 4990 | jusqu'à Fr. 5850 | jusqu'à Fr. 6950 | jusqu'à Fr. 7950 |
 | Pas de droit à l'avance | dès Fr. 4991 | dès Fr. 5851 | dès Fr. 6951 | dès Fr. 7951 |
 
 <sup>3</sup> Pour une personne seule avec plus de quatre enfants, les montants suivants sont ajoutés aux limites de revenus fixées à l'alinéa 2:
@@ -191,12 +191,12 @@ Arrête:
 | Montant de l'avance | Revenus (2 adultes 1 enfant) | Revenus (2 adultes 2 enfants) | Revenus (2 adultes 3 enfants) | Revenus (2 adultes 4 enfants) |
 |---|---|---|---|---|
 | Montant maximal selon l'art. 9 al. 1 let. a LARACE | jusqu'à Fr. 5480 | jusqu'à Fr. 6230 | jusqu'à Fr. 7240 | jusqu'à Fr. 8150 |
-| Fr. 840 | jusqu'à Fr. 5565 | jusqu'à Fr. 6330 | jusqu'à Fr. 7360 | jusqu'à Fr. 8280 |
-| Fr. 700 | jusqu'à Fr. 5650 | jusqu'à Fr. 6430 | jusqu'à Fr. 7480 | jusqu'à Fr. 8410 |
-| Fr. 560 | jusqu'à Fr. 5735 | jusqu'à Fr. 6530 | jusqu'à Fr. 7600 | jusqu'à Fr. 8540 |
-| Fr. 420 | jusqu'à Fr. 5820 | jusqu'à Fr. 6630 | jusqu'à Fr. 7720 | jusqu'à Fr. 8670 |
-| Fr. 280 | jusqu'à Fr. 5905 | jusqu'à Fr. 6730 | jusqu'à Fr. 7840 | jusqu'à Fr. 8800 |
-| Fr. 140 | jusqu'à Fr. 5990 | jusqu'à Fr. 6830 | jusqu'à Fr. 7960 | jusqu'à Fr. 8930 |
+| Fr. 864 | jusqu'à Fr. 5565 | jusqu'à Fr. 6330 | jusqu'à Fr. 7360 | jusqu'à Fr. 8280 |
+| Fr. 720 | jusqu'à Fr. 5650 | jusqu'à Fr. 6430 | jusqu'à Fr. 7480 | jusqu'à Fr. 8410 |
+| Fr. 576 | jusqu'à Fr. 5735 | jusqu'à Fr. 6530 | jusqu'à Fr. 7600 | jusqu'à Fr. 8540 |
+| Fr. 432 | jusqu'à Fr. 5820 | jusqu'à Fr. 6630 | jusqu'à Fr. 7720 | jusqu'à Fr. 8670 |
+| Fr. 288 | jusqu'à Fr. 5905 | jusqu'à Fr. 6730 | jusqu'à Fr. 7840 | jusqu'à Fr. 8800 |
+| Fr. 144 | jusqu'à Fr. 5990 | jusqu'à Fr. 6830 | jusqu'à Fr. 7960 | jusqu'à Fr. 8930 |
 | Pas de droit à l'avance | dès Fr. 5991 | dès Fr. 6831 | dès Fr. 7961 | dès Fr. 8931 |
 
 <sup>5</sup> Pour un couple marié ou deux adultes en concubinage stable avec plus de quatre enfants, les montants suivants sont ajoutés aux limites de revenus fixées à l'alinéa 4:
@@ -214,12 +214,12 @@ Arrête:
 | Revenu | Montant de l'avance |
 |---|---|
 | Jusqu'à Fr. 1200 | Montant maximal selon art. 9 al. 1 let. a LARACE |
-| Jusqu'à Fr. 1300 | Fr. 840 |
-| Jusqu'à Fr. 1400 | Fr. 700 |
-| Jusqu'à Fr. 1500 | Fr. 560 |
-| Jusqu'à Fr. 1600 | Fr. 420 |
-| Jusqu'à Fr. 1700 | Fr. 280 |
-| Jusqu'à Fr. 1800 | Fr. 140 |
+| Jusqu'à Fr. 1300 | Fr. 864 |
+| Jusqu'à Fr. 1400 | Fr. 720 |
+| Jusqu'à Fr. 1500 | Fr. 576 |
+| Jusqu'à Fr. 1600 | Fr. 432 |
+| Jusqu'à Fr. 1700 | Fr. 288 |
+| Jusqu'à Fr. 1800 | Fr. 144 |
 | Dès Fr. 1801 | Pas de droit à l'avance |
 
 ###### Art. 11 Limites de revenus pour les avances concernant les conjoints, conjointes, ex-conjoints et ex-conjointes
@@ -274,7 +274,7 @@ Arrête:
 
 <sup>2</sup> Ce montant n'est pas ajouté aux revenus des enfants mineurs et majeurs, régis à l'article 10 al. 7, qui ne vivent pas chez leurs parents.
 
-# 3 Observation (art. 19 al. 1 et 3 LARACE)
+# 3 Observation (art. 19 al. 1 et 3 LARACE[^12])
 
 ###### Art. 14 Consultation du matériel recueilli
 
@@ -296,7 +296,7 @@ Arrête:
 
 ###### Art. 16 Destruction du matériel recueilli
 
-<sup>1</sup> Une fois la décision fondée sur les données récoltées lors de l'observation entrée en force, tous les documents et toutes les pièces obtenues dans le cadre d'une observation doivent être détruits, sous réserve de l'article 19 al. 2 LARACE.
+<sup>1</sup> Une fois la décision fondée sur les données récoltées lors de l'observation entrée en force, tous les documents et toutes les pièces obtenues dans le cadre d'une observation doivent être détruits, sous réserve de l'article 19 al. 2 LARACE[^13].
 
 # 4 Mandat de recouvrement
 
@@ -323,7 +323,7 @@ Arrête:
 
 <sup>2</sup> En cas de violation de l'une de ces conditions, le mandat pourra être, en tout temps, retiré à la maison d'encaissement et confié à un ou une autre partenaire.
 
-# 5 Frais de l'aide au recouvrement (art. 17-19 OAiR et art. 26 LARACE)
+# 5 Frais de l'aide au recouvrement (art. 17-19 OAiR[^14] et art. 26 LARACE[^15])
 
 ###### Art. 19 Généralités
 
@@ -331,7 +331,7 @@ Arrête:
 
 <sup>2</sup> Les frais de tiers, notamment ceux de poursuite, de procédure et les frais de traduction, sont avancés par le SASoc. Ils sont facturés à la personne débitrice.
 
-<sup>3</sup> Les frais de tiers peuvent être mis à la charge de la personne créancière dans les cas visés à l'article 26 LARACE et à l'article 20 de la présente ordonnance.
+<sup>3</sup> Les frais de tiers peuvent être mis à la charge de la personne créancière dans les cas visés à l'article 26 LARACE[^16] et à l'article 20 de la présente ordonnance.
 
 ###### Art. 20 Frais de tiers à charge de la personne créancière et violation de l'obligation de collaboration
 
@@ -339,7 +339,7 @@ Arrête:
 
 <sup>2</sup> Pour ce faire, trois conditions cumulatives doivent être remplies:
 
-- a) la personne créancière a donné de fausses informations ou a omis de transmettre les informations actuelles, en violation de son devoir de collaboration prévu à l'article 7 LARACE;
+- a) la personne créancière a donné de fausses informations ou a omis de transmettre les informations actuelles, en violation de son devoir de collaboration prévu à l'article 7 LARACE[^17];
 - b) des procédures ont été introduites sur la base de ces informations;
 - c) des frais ont été mis à la charge du SASoc dans ces procédures.
 
@@ -378,21 +378,39 @@ Arrête:
 | 31.01.2022 | Art. 12 al. 4 | révisé totalement | 01.01.2022 | 2022_006 |
 | 31.01.2022 | Art. 13 al. 1 | modifié | 01.01.2022 | 2022_006 |
 | 31.01.2022 | Art. 13 al. 2 | modifié | 01.01.2022 | 2022_006 |
-| 20.12.2022 | Art. 10 al. 2, Tableau, "Fr. 840" | renommé | 01.01.2023 | 2022_145 |
-| 20.12.2022 | Art. 10 al. 2, Tableau, "Fr. 700" | renommé | 01.01.2023 | 2022_145 |
-| 20.12.2022 | Art. 10 al. 2, Tableau, "Fr. 560" | renommé | 01.01.2023 | 2022_145 |
-| 20.12.2022 | Art. 10 al. 2, Tableau, "Fr. 420" | renommé | 01.01.2023 | 2022_145 |
-| 20.12.2022 | Art. 10 al. 2, Tableau, "Fr. 280" | renommé | 01.01.2023 | 2022_145 |
-| 20.12.2022 | Art. 10 al. 4, Tableau, "Fr. 840" | renommé | 01.01.2023 | 2022_145 |
-| 20.12.2022 | Art. 10 al. 4, Tableau, "Fr. 700" | renommé | 01.01.2023 | 2022_145 |
-| 20.12.2022 | Art. 10 al. 4, Tableau, "Fr. 560" | renommé | 01.01.2023 | 2022_145 |
-| 20.12.2022 | Art. 10 al. 4, Tableau, "Fr. 420" | renommé | 01.01.2023 | 2022_145 |
-| 20.12.2022 | Art. 10 al. 4, Tableau, "Fr. 280" | renommé | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 al. 2, Tableau, "Fr. 864" | renommé | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 al. 2, Tableau, "Fr. 720" | renommé | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 al. 2, Tableau, "Fr. 576" | renommé | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 al. 2, Tableau, "Fr. 432" | renommé | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 al. 2, Tableau, "Fr. 288" | renommé | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 al. 4, Tableau, "Fr. 864" | renommé | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 al. 4, Tableau, "Fr. 720" | renommé | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 al. 4, Tableau, "Fr. 576" | renommé | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 al. 4, Tableau, "Fr. 432" | renommé | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 al. 4, Tableau, "Fr. 288" | renommé | 01.01.2023 | 2022_145 |
 | 20.12.2022 | Art. 10 al. 7, Tableau, "Jusqu'à Fr. 1300" / "Montant de l'avance" | modifié | 01.01.2023 | 2022_145 |
 | 20.12.2022 | Art. 10 al. 7, Tableau, "Jusqu'à Fr. 1400" / "Montant de l'avance" | modifié | 01.01.2023 | 2022_145 |
 | 20.12.2022 | Art. 10 al. 7, Tableau, "Jusqu'à Fr. 1500" / "Montant de l'avance" | modifié | 01.01.2023 | 2022_145 |
 | 20.12.2022 | Art. 10 al. 7, Tableau, "Jusqu'à Fr. 1600" / "Montant de l'avance" | modifié | 01.01.2023 | 2022_145 |
 | 20.12.2022 | Art. 10 al. 7, Tableau, "Jusqu'à Fr. 1700" / "Montant de l'avance" | modifié | 01.01.2023 | 2022_145 |
+| 05.11.2024 | Art. 10 al. 2, Tableau, "Fr. 864" | renommé | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 al. 2, Tableau, "Fr. 720" | renommé | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 al. 2, Tableau, "Fr. 576" | renommé | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 al. 2, Tableau, "Fr. 432" | renommé | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 al. 2, Tableau, "Fr. 288" | renommé | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 al. 2, Tableau, "Fr. 144" | renommé | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 al. 4, Tableau, "Fr. 864" | renommé | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 al. 4, Tableau, "Fr. 720" | renommé | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 al. 4, Tableau, "Fr. 576" | renommé | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 al. 4, Tableau, "Fr. 432" | renommé | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 al. 4, Tableau, "Fr. 288" | renommé | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 al. 4, Tableau, "Fr. 144" | renommé | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 al. 7, Tableau, "Jusqu'à Fr. 1300" / "Montant de l'avance" | modifié | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 al. 7, Tableau, "Jusqu'à Fr. 1400" / "Montant de l'avance" | modifié | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 al. 7, Tableau, "Jusqu'à Fr. 1500" / "Montant de l'avance" | modifié | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 al. 7, Tableau, "Jusqu'à Fr. 1600" / "Montant de l'avance" | modifié | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 al. 7, Tableau, "Jusqu'à Fr. 1700" / "Montant de l'avance" | modifié | 01.01.2025 | 2024_088 |
+| 05.11.2024 | Art. 10 al. 7, Tableau, "Jusqu'à Fr. 1800" / "Montant de l'avance" | modifié | 01.01.2025 | 2024_088 |
 
 # Tableau des modifications – Par article
 
@@ -401,26 +419,44 @@ Arrête:
 | Acte | acte de base | 14.12.2021 | 01.01.2022 | 2021_184 |
 | Art. 10 al. 1 | modifié | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 10 al. 2 | révisé totalement | 31.01.2022 | 01.01.2022 | 2022_006 |
-| Art. 10 al. 2, Tableau, "Fr. 840" | renommé | 20.12.2022 | 01.01.2023 | 2022_145 |
-| Art. 10 al. 2, Tableau, "Fr. 700" | renommé | 20.12.2022 | 01.01.2023 | 2022_145 |
-| Art. 10 al. 2, Tableau, "Fr. 560" | renommé | 20.12.2022 | 01.01.2023 | 2022_145 |
-| Art. 10 al. 2, Tableau, "Fr. 420" | renommé | 20.12.2022 | 01.01.2023 | 2022_145 |
-| Art. 10 al. 2, Tableau, "Fr. 280" | renommé | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 al. 2, Tableau, "Fr. 864" | renommé | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 al. 2, Tableau, "Fr. 864" | renommé | 05.11.2024 | 01.01.2025 | 2024_088 |
+| Art. 10 al. 2, Tableau, "Fr. 720" | renommé | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 al. 2, Tableau, "Fr. 720" | renommé | 05.11.2024 | 01.01.2025 | 2024_088 |
+| Art. 10 al. 2, Tableau, "Fr. 576" | renommé | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 al. 2, Tableau, "Fr. 576" | renommé | 05.11.2024 | 01.01.2025 | 2024_088 |
+| Art. 10 al. 2, Tableau, "Fr. 432" | renommé | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 al. 2, Tableau, "Fr. 432" | renommé | 05.11.2024 | 01.01.2025 | 2024_088 |
+| Art. 10 al. 2, Tableau, "Fr. 288" | renommé | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 al. 2, Tableau, "Fr. 288" | renommé | 05.11.2024 | 01.01.2025 | 2024_088 |
+| Art. 10 al. 2, Tableau, "Fr. 144" | renommé | 05.11.2024 | 01.01.2025 | 2024_088 |
 | Art. 10 al. 3 | révisé totalement | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 10 al. 4 | révisé totalement | 31.01.2022 | 01.01.2022 | 2022_006 |
-| Art. 10 al. 4, Tableau, "Fr. 840" | renommé | 20.12.2022 | 01.01.2023 | 2022_145 |
-| Art. 10 al. 4, Tableau, "Fr. 700" | renommé | 20.12.2022 | 01.01.2023 | 2022_145 |
-| Art. 10 al. 4, Tableau, "Fr. 560" | renommé | 20.12.2022 | 01.01.2023 | 2022_145 |
-| Art. 10 al. 4, Tableau, "Fr. 420" | renommé | 20.12.2022 | 01.01.2023 | 2022_145 |
-| Art. 10 al. 4, Tableau, "Fr. 280" | renommé | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 al. 4, Tableau, "Fr. 864" | renommé | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 al. 4, Tableau, "Fr. 864" | renommé | 05.11.2024 | 01.01.2025 | 2024_088 |
+| Art. 10 al. 4, Tableau, "Fr. 720" | renommé | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 al. 4, Tableau, "Fr. 720" | renommé | 05.11.2024 | 01.01.2025 | 2024_088 |
+| Art. 10 al. 4, Tableau, "Fr. 576" | renommé | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 al. 4, Tableau, "Fr. 576" | renommé | 05.11.2024 | 01.01.2025 | 2024_088 |
+| Art. 10 al. 4, Tableau, "Fr. 432" | renommé | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 al. 4, Tableau, "Fr. 432" | renommé | 05.11.2024 | 01.01.2025 | 2024_088 |
+| Art. 10 al. 4, Tableau, "Fr. 288" | renommé | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 al. 4, Tableau, "Fr. 288" | renommé | 05.11.2024 | 01.01.2025 | 2024_088 |
+| Art. 10 al. 4, Tableau, "Fr. 144" | renommé | 05.11.2024 | 01.01.2025 | 2024_088 |
 | Art. 10 al. 5 | révisé totalement | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 10 al. 6 | révisé totalement | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 10 al. 7 | révisé totalement | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 10 al. 7, Tableau, "Jusqu'à Fr. 1300" / "Montant de l'avance" | modifié | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 al. 7, Tableau, "Jusqu'à Fr. 1300" / "Montant de l'avance" | modifié | 05.11.2024 | 01.01.2025 | 2024_088 |
 | Art. 10 al. 7, Tableau, "Jusqu'à Fr. 1400" / "Montant de l'avance" | modifié | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 al. 7, Tableau, "Jusqu'à Fr. 1400" / "Montant de l'avance" | modifié | 05.11.2024 | 01.01.2025 | 2024_088 |
 | Art. 10 al. 7, Tableau, "Jusqu'à Fr. 1500" / "Montant de l'avance" | modifié | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 al. 7, Tableau, "Jusqu'à Fr. 1500" / "Montant de l'avance" | modifié | 05.11.2024 | 01.01.2025 | 2024_088 |
 | Art. 10 al. 7, Tableau, "Jusqu'à Fr. 1600" / "Montant de l'avance" | modifié | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 al. 7, Tableau, "Jusqu'à Fr. 1600" / "Montant de l'avance" | modifié | 05.11.2024 | 01.01.2025 | 2024_088 |
 | Art. 10 al. 7, Tableau, "Jusqu'à Fr. 1700" / "Montant de l'avance" | modifié | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 al. 7, Tableau, "Jusqu'à Fr. 1700" / "Montant de l'avance" | modifié | 05.11.2024 | 01.01.2025 | 2024_088 |
+| Art. 10 al. 7, Tableau, "Jusqu'à Fr. 1800" / "Montant de l'avance" | modifié | 05.11.2024 | 01.01.2025 | 2024_088 |
 | Art. 11 al. 1 | modifié | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 11 al. 2 | révisé totalement | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 11 al. 3 | révisé totalement | 31.01.2022 | 01.01.2022 | 2022_006 |
@@ -428,3 +464,21 @@ Arrête:
 | Art. 12 al. 4 | révisé totalement | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 13 al. 1 | modifié | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 13 al. 2 | modifié | 31.01.2022 | 01.01.2022 | 2022_006 |
+
+[^1]: RSF 212.4.1
+[^2]: RSF 212.4.1
+[^3]: RS 211.214.32
+[^4]: RSF 212.4.1
+[^5]: RS 211.214.32
+[^6]: RSF 212.4.1
+[^7]: RSF 212.4.1
+[^8]: RSF 212.4.1
+[^9]: RSF 212.4.1
+[^10]: RSF 212.4.1
+[^11]: RSF 212.4.1
+[^12]: RSF 212.4.1
+[^13]: RSF 212.4.1
+[^14]: RS 211.214.32
+[^15]: RSF 212.4.1
+[^16]: RSF 212.4.1
+[^17]: RSF 212.4.1
