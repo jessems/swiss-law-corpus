@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 164.100"
 title: "Ordnung betreffend Entlöhnung der Mitarbeiterinnen und Mitarbeiter der Bürgergemeinde der Stadt Basel"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/240840/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250150/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5048"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Lohnordnung
 Ordnung betreffend Entlöhnung der Mitarbeiterinnen und Mitarbeiter der
 Bürgergemeinde der Stadt Basel
 (Lohnordnung)
-Vom 2. April 1996 (Stand 1. Januar 2023)
+Vom 2. April 1996 (Stand 1. Januar 2025)
 Der Bürgergemeinderat der Stadt Basel
 erlässt, gestützt auf § 9 Abs. 1 Ziff. 6 des Gemeindegesetzes vom 17. Oktober 1984 1) und § 11
 Abs. 1 Ziff. 7 der Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22. Oktober 1985 2), die
@@ -92,6 +92,14 @@ Ferner kann der Bürgerrat eine einmalige Auszahlung eines Geldbetrages an die M
 und Mitarbeiter beschliessen. *
 2
 
+§ 5a *
+
+Ausserordentliche generelle Lohnanpassung
+
+Der Bürgerrat kann Personalgruppen, bei deren Lohnanpassung ein Teuerungsausgleich gemäss
+kantonalem Recht aufgrund einer zwischen einer Institution und dem Kanton abgeschlossenen Leistungsvereinbarung zu berücksichtigen ist, eine ausserordentliche generelle Lohnanpassung gewähren.
+1
+
 § 6
 
 Lohnanpassungen
@@ -140,6 +148,12 @@ Sinne von Art. 328 ZGB für den Unterhalt von Blutsverwandten aufkommen, mit den
 Die Höhe der Unterhaltszulagen sowie weitere Einzelheiten, wie der Anspruch von Teilzeitbeschäftigten und Alleinerziehenden, werden vom Bürgerrat geregelt.
 1
 
+2
+
+BaB 164.100
+
+Lohnordnung
+
 § 10
 
 Besondere Einteilung der Arbeitszeit
@@ -150,12 +164,6 @@ oder Zeit ausgerichtet, deren Höhe vom Bürgerrat festgelegt und unter Berücks
 Regelmässig ausgerichtete Zulagen für stark von der Norm abweichende Einteilung der Arbeitszeit
 sind bei der Berechnung des Ferienlohns zu berücksichtigen; die Einzelheiten regelt der Bürgerrat. *
 1
-
-2
-
-BaB 164.100
-
-Lohnordnung
 
 § 11
 
@@ -222,16 +230,6 @@ Weiterzahlung des Lohnes im Todesfall
 Den nächsten Angehörigen, an deren Lebensunterhalt die verstorbene Mitarbeiterin oder der verstorbene Mitarbeiter wesentlich beigetragen hat, wird bis Ende des dritten dem Todestag folgenden Monats der Lohn im Umfang des bisherigen Lohnes weiter ausgerichtet. 3)
 2
 In besonderen Fällen kann der Bürgerrat die Weiterzahlung um höchstens drei Monate verlängern.
-3
-…*
-1
-
-§ 18 *
-
-Sozialpartnerschaftliche Begutachtungskommission
-
-Die paritätisch zusammengesetzte Begutachtungskommission begutachtet zuhanden des Bürgerrates
-alle grundsätzlichen Fragen der Ausgestaltung und Handhabung des Lohnsystems sowie von Vorschlägen zur Änderung der Lohnordnung und zum Erlass und zur Änderung der zugehörigen Ausführungsbestimmungen.
 1
 
 3)
@@ -243,6 +241,17 @@ alle grundsätzlichen Fragen der Ausgestaltung und Handhabung des Lohnsystems so
 BaB 164.100
 
 Lohnordnung
+3
+
+…*
+
+§ 18 *
+
+Sozialpartnerschaftliche Begutachtungskommission
+
+Die paritätisch zusammengesetzte Begutachtungskommission begutachtet zuhanden des Bürgerrates
+alle grundsätzlichen Fragen der Ausgestaltung und Handhabung des Lohnsystems sowie von Vorschlägen zur Änderung der Lohnordnung und zum Erlass und zur Änderung der zugehörigen Ausführungsbestimmungen.
+1
 
 § 19 *
 
@@ -638,6 +647,16 @@ Inhalt geändert
 
 KB 21.12.2022
 
+10.12.2024
+
+01.01.2025
+
+§ 5a
+
+eingefügt
+
+KB 14.12.2024
+
 5
 
 BaB 164.100
@@ -774,6 +793,16 @@ KB 24.05.2017
 geändert
 
 KB 24.05.2017
+
+§ 5a
+
+10.12.2024
+
+01.01.2025
+
+eingefügt
+
+KB 14.12.2024
 
 § 6 Abs. 1
 
@@ -1001,10 +1030,10 @@ Anhang BaB 164.100
 
 Lohnordnung
 
-Anhang 1
+Anhang 1)
 
 Aktuelle Lohnbereiche:
-Jahreslöhne 2023
+Jahreslöhne 2025
 (inkl. 13. Monatslohn)
 
 a
@@ -1013,84 +1042,86 @@ b
 
 Lohnbereich 1
 
-43'079
+43’510
 
 -
 
-64'865
+65’514
 
-49'650
+50’147
 
 -
 
-75'275
+76’028
 
 Lohnbereich 2
 
-49'916
+50’415
 
 -
 
-78’420
+79’204
 
-60'594
+61’200
 
 -
 
-87'019
+87’889
 
 Lohnbereich 3
 
-61'168
+61’779
 
 -
 
-95'150
+96’101
 
-71'983
+72’703
 
-- 109'788
+- 110’886
 
 Lohnbereich 4
 
-72'584
+73’309
 
-- 120'244
+- 121’447
 
-89'080
+89’971
 
-- 135'928
+- 137’288
 
 Lohnbereich 5
 
-91'930
+92’850
 
-- 156'840
+- 158’409
 
-113'231
+114’364
 
-- 166'484
+- 168’149
 
 Lohnbereich 6
 
-114'634
+115’780
 
-- 193'436
+- 195’371
 
-141'540
+142’955
 
-- 219'577
+- 221’772
 
 Lohnbereich 7
 
-151'612
+153’128
 
-- 261'401
+- 264’015
 
-193'436
+195’371
 
-- 292'769
+- 295’696
 
-1 Fassung vom 13. Dezember 2022, in Kraft seit 1. Januar 2023 (KB 21.12.2022)
+1)
+
+Fassung vom 10. Dezember 2024, in Kraft seit 1. Januar 2025 (KB 14.12.2024)
 
 1
