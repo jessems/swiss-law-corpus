@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/680"
 title: "Legge federale del 20 marzo 2009 sul trasporto di viaggiatori (Legge sul trasporto di viaggiatori, LTV)"
 short: "LTV"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2009-680-20230901-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2009-680-20250101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sul trasporto di viaggiatori
 
 (Legge sul trasporto di viaggiatori, LTV)
 
-del 20 marzo 2009[^1] (Stato 1° settembre 2023)
+del 20 marzo 2009[^1] (Stato 1° gennaio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -86,17 +86,17 @@ Il Consiglio federale può autorizzare deroghe alla privativa.
 
 <sup>1</sup> Le sciovie e i piccoli impianti di trasporto a fune senza funzione di collegamento necessitano di un’autorizzazione del Cantone.
 
-<sup>2</sup> Il Consiglio federale può prevedere che i Cantoni possano accordare autorizzazioni per altre offerte di trasporto scarsamente rilevanti.
+<sup>2</sup> Il Consiglio federale può prevedere che i Cantoni possano accordare autorizzazioni per altre offerte di trasporto[^12] scarsamente rilevanti.
 
 <sup>3</sup> Il Consiglio federale può prevedere agevolazioni per tali offerte di trasporto.
 
 <sup>4</sup> L’autorizzazione è accordata per dieci anni al massimo. Può essere trasferita, modificata e rinnovata.
 
-###### Art. 8 Traffico internazionale viaggiatori[^12]
+###### Art. 8 Traffico internazionale viaggiatori[^13]
 
 <sup>1</sup> Il DATEC può rilasciare autorizzazioni per il trasporto esclusivamente internazionale di viaggiatori.
 
-<sup>2</sup> Per conseguire un’uniformità legislativa nel traffico internazionale viaggiatori[^13], il Consiglio federale può emanare disposizioni che derogano alla presente legge.
+<sup>2</sup> Per conseguire un’uniformità legislativa nel traffico internazionale viaggiatori[^14], il Consiglio federale può emanare disposizioni che derogano alla presente legge.
 
 <sup>3</sup> Il Consiglio federale può concludere con altri Stati accordi che prevedano il reciproco riconoscimento delle autorizzazioni e delle disposizioni che derogano alla presente legge.
 
@@ -106,7 +106,7 @@ Il Consiglio federale può autorizzare deroghe alla privativa.
 
 ###### Art. 9 Condizioni per il rilascio, il ritiro e la revoca di concessioni e <br>autorizzazioni
 
-<sup>1</sup> L’impresa che chiede una concessione o un’autorizzazione deve disporre delle autorizzazioni necessarie all’utilizzazione delle vie di comunicazione e delle stazioni. Per l’esercizio di una linea filoviaria essa deve in particolare disporre dell’autorizzazione prevista dal diritto cantonale per l’uso della via pubblica ai fini della posa degli impianti elettrici.
+<sup>1</sup> L’impresa che chiede una concessione o un’autorizzazione deve disporre delle autorizzazioni necessarie all’utilizzazione delle vie di comunicazione e delle stazioni. Per l’esercizio di una linea filoviaria essa deve in particolare disporre dell’autorizzazione prevista dal diritto cantonale per l’uso della via pubblica ai fini della posa degli impianti elettrici.[^15]
 
 <sup>2</sup>
 
@@ -119,7 +119,7 @@ L’impresa deve dimostrare che:
   - 2. le offerte di trasporto cofinanziate dall’ente pubblico con contributi d’esercizio o d’investimento sono completate (traffico regionale);
 - c. possiede tutti i diritti necessari per l’utilizzazione delle vie di comunicazione;
 - d. garantisce il rispetto delle disposizioni legali;
-- e. rispetta le norme del diritto del lavoro e garantisce condizioni di lavoro equivalenti a quelle usuali nel settore.[^14]
+- e. rispetta le norme del diritto del lavoro e garantisce condizioni di lavoro equivalenti a quelle usuali nel settore.[^16]
 
 <sup>3</sup>
 
@@ -127,11 +127,11 @@ Sentiti i Cantoni interessati, l’UFT ritira la concessione o l’autorizzazion
 
 - a. non esercita o esercita solo parzialmente i diritti che le sono conferiti;
 - b. non soddisfa più le condizioni del rilascio; o
-- c. viola ripetutamente o gravemente gli obblighi che le sono imposti dalla legge, dalla concessione o dall’autorizzazione.[^15]
+- c. viola ripetutamente o gravemente gli obblighi che le sono imposti dalla legge, dalla concessione o dall’autorizzazione.[^17]
 
-<sup>4</sup> Nel caso di offerte di trasporto oggetto di ordinazione, l’UFT può inoltre ritirare la concessione se l’impresa non adempie, in più punti o in un punto essenziale, una convenzione sugli obiettivi (art. 33) o una convenzione in materia di aggiudicazione (art. 32*k*).[^16]
+<sup>4</sup> Nel caso di offerte oggetto di ordinazione, l’UFT può inoltre ritirare la concessione se l’impresa non adempie, in più punti o in un punto essenziale, una convenzione sugli obiettivi di cui all’articolo 31ater.[^18]
 
-<sup>5</sup> L’UFT revoca la concessione o l’autorizzazione se interessi pubblici importanti lo giustificano. L’impresa è indennizzata adeguatamente.[^17]
+<sup>5</sup> L’UFT revoca la concessione o l’autorizzazione se interessi pubblici importanti lo giustificano. L’impresa è indennizzata adeguatamente.[^19]
 
 ###### Art. 10 Agevolazioni per motivi gravi
 
@@ -145,7 +145,7 @@ In caso di offerte senza una funzione di collegamento, la concessione o l’auto
 - b. il punto di partenza del trasporto previsto è facilmente raggiungibile con i mezzi di trasporto pubblici;
 - c. la nuova offerta non minaccia la sopravvivenza economica di offerte già esistenti e adeguate ai bisogni;
 - d. l’attrezzatura turistica già esistente o prevista nell’ambito dell’offerta lascia presumere una domanda sufficiente a coprire i costi d’esercizio;
-- e. l’offerta già esistente di trasporti della regione è ben utilizzata e la nuova offerta non peggiora notevolmente la situazione;
+- e. l’offerta già esistente[^20] della regione è ben utilizzata e la nuova offerta non peggiora notevolmente la situazione;
 - f. il finanziamento previsto e il risultato economico prevedibile lasciano presumere che gli edifici, gli impianti e i veicoli occorrenti potranno essere oggetto di una manutenzione conforme alle esigenze di sicurezza e di ammortamenti sufficienti.
 
 # Sezione 3: Obblighi fondamentali delle imprese
@@ -170,7 +170,7 @@ Le imprese eseguono ogni trasporto, purché:
 
 <sup>2</sup> Gli orari delle imprese titolari di una concessione secondo l’articolo 6 sono messi a disposizione del pubblico in una raccolta comune. La diffusione degli orari contenuti nella raccolta non può essere sottoposta a limiti o soggetta a tassa.
 
-<sup>3</sup> Il Consiglio federale disciplina la procedura di allestimento e di pubblicazione degli orari tenendo conto delle prescrizioni e dei termini internazionali pertinenti. Nella procedura, prevede una consultazione dei Cantoni e delle imprese di trasporto ferroviario.[^18] [^19]
+<sup>3</sup> Il Consiglio federale disciplina la procedura di allestimento e di pubblicazione degli orari tenendo conto delle prescrizioni e dei termini internazionali pertinenti. Nella procedura, prevede una consultazione dei Cantoni e delle imprese di trasporto ferroviario.[^21] [^22]
 
 ###### Art. 14 Obbligo d’esercizio
 
@@ -178,7 +178,7 @@ Le imprese eseguono ogni trasporto, purché:
 
 <sup>2</sup> Se un’impresa contravviene all’obbligo d’esercizio, l’avente diritto può chiedere il risarcimento del danno.
 
-###### Art. 15[^20] Obblighi relativi alle tariffe
+###### Art. 15[^23] Obblighi relativi alle tariffe
 
 <sup>1</sup> Le imprese fissano le tariffe per le loro prestazioni. Le tariffe stabiliscono le condizioni alle quali si applica un determinato prezzo del trasporto e delle altre prestazioni connesse.
 
@@ -197,9 +197,11 @@ Le imprese possono fissare le tariffe in modo da permettere di:
 
 <sup>6</sup> Le imprese possono concedere, mediante accordi speciali, riduzioni di prezzo o altre agevolazioni.
 
+<sup>6bis</sup> Le imprese fissano prezzi ridotti, segnatamente per le carte giornaliere, per bambini e giovani soggetti all’obbligo scolastico che viaggiano in gruppi accompagnati per partecipare ad attività organizzate in ambito scolastico, culturale o sportivo.[^24]
+
 <sup>7</sup> Su richiesta, le imprese presentano all’UFT le basi di calcolo, segnatamente i conti economici delle singole linee.
 
-###### Art. 15a[^21] Obbligo d’informazione
+###### Art. 15a[^25] Obbligo d’informazione
 
 <sup>1</sup> Le imprese informano i viaggiatori prima e durante il trasporto, in particolare sui ritardi o sulle soppressioni di corse.
 
@@ -220,14 +222,24 @@ Allo scopo di garantire il trasporto diretto, le imprese regolano i loro rapport
 - a. gli ambiti ai quali s’estende la cooperazione;
 - b. i presupposti per partecipare al trasporto diretto;
 - c. la ripartizione delle spese amministrative comuni;
-- d. la ripartizione dei ricavi[^22] del trasporto;
+- d. la ripartizione dei ricavi[^26] del trasporto;
 - e. la responsabilità collettiva e il regresso reciproco.
 
 <sup>2</sup> Se il trasporto diretto assume importanza particolare, l’UFT può stabilire altre esigenze organizzative.
 
 <sup>3</sup> Le convenzioni sul trasporto diretto e sulla responsabilità possono tener conto degli interessi particolari di singole imprese soltanto per quanto non pregiudichino gli interessi generali del trasporto pubblico. Tali convenzioni devono essere sottoposte per approvazione all’UFT.
 
-<sup>4</sup> Se le imprese non provvedono per tempo ad allestire un trasporto diretto conforme ai bisogni, l’UFT emana le disposizioni che s’impongono.
+<sup>4</sup> …[^27]
+
+###### Art. 17a[^28] Piattaforma comune di distribuzione
+
+<sup>1</sup> Le imprese titolari di una concessione secondo l’articolo 6 gestiscono una piattaforma comune per la distribuzione delle loro offerte (piattaforma di distribuzione).
+
+<sup>2</sup> Mettono a disposizione per tempo i dati tecnici e personali necessari per la distribuzione.
+
+<sup>3</sup> Possono chiedere un indennizzo adeguato per l’utilizzazione della piattaforma di distribuzione da parte di terzi.
+
+<sup>4</sup> Disciplinano le condizioni non discriminatorie per l’utilizzazione della piattaforma di distribuzione da parte di terzi.
 
 ###### Art. 18 Altri obblighi
 
@@ -235,15 +247,19 @@ Allo scopo di garantire il trasporto diretto, le imprese regolano i loro rapport
 
 Le imprese devono:
 
-- a. se necessario, coordinare le loro prestazioni con altre imprese di trasporto pubblico;
+- a. [^29] se necessario, coordinare le loro offerte e prestazioni con altre imprese di trasporto pubblico;
 - b. attenersi agli standard minimi relativi alla qualità, alla sicurezza e allo statuto del personale;
-- c.[^23] istituire una procedura per il trattamento dei reclami relativi ai diritti dei viaggiatori stabiliti nella presente legge.
+- c.[^30] istituire una procedura per il trattamento dei reclami relativi ai diritti dei viaggiatori stabiliti nella presente legge.
 
 <sup>2</sup> Il Consiglio federale stabilisce gli standard minimi.
 
-# Sezione 3a:[^24] Uso degli impianti e dei veicoli
+###### Art. 18a[^31] Decisioni dell’UFT
 
-###### Art. 18a Prescrizioni sull’uso
+Se le imprese non adempiono i loro obblighi fondamentali, l’UFT pronuncia le decisioni necessarie.
+
+# Sezione 3a:[^32] Uso degli impianti e dei veicoli
+
+###### Art. 18b[^33] Prescrizioni sull’uso
 
 <sup>1</sup> Le imprese possono emanare prescrizioni sull’uso dei loro impianti e veicoli, nella misura in cui tali prescrizioni siano necessarie per un esercizio sicuro e senza intoppi degli impianti e dei veicoli e gli obblighi relativi al comportamento non risultino dal contratto di trasporto di viaggiatori.
 
@@ -251,7 +267,7 @@ Le imprese devono:
 
 <sup>3</sup> Pubblicano le prescrizioni sull’uso.
 
-###### Art. 18b Utilizzazioni accessorie
+###### Art. 18c[^34] Utilizzazioni accessorie
 
 <sup>1</sup>
 
@@ -274,11 +290,11 @@ Oltre che per il trasporto di viaggiatori, le imprese possono mettere gli impian
 
 <sup>2</sup> Il contratto conferisce al viaggiatore il diritto di utilizzare le corse pubblicate nell’orario e le corse speciali accessibili al pubblico.
 
-<sup>3</sup> Nel traffico internazionale viaggiatori[^25] ai sensi dell’articolo 8 l’impresa consegna a ogni viaggiatore un titolo di trasporto individuale o collettivo. L’UFT stabilisce gli standard minimi.
+<sup>3</sup> Nel traffico internazionale viaggiatori[^35] ai sensi dell’articolo 8 l’impresa consegna a ogni viaggiatore un titolo di trasporto individuale o collettivo. L’UFT stabilisce gli standard minimi.
 
 ###### Art. 20 Viaggiatori senza titolo di trasporto
 
-<sup>1</sup> Il viaggiatore che non presenta un titolo di trasporto valido deve dimostrare la propria identità e pagare, oltre al prezzo del trasporto, un supplemento.[^26] Se non paga subito, deve fornire una garanzia corrispondente. Altrimenti può essere escluso dal proseguimento del viaggio.
+<sup>1</sup> Il viaggiatore che non presenta un titolo di trasporto valido deve dimostrare la propria identità e pagare, oltre al prezzo del trasporto, un supplemento.[^36] Se non paga subito, deve fornire una garanzia corrispondente. Altrimenti può essere escluso dal proseguimento del viaggio.
 
 <sup>2</sup> Nelle tariffe le imprese fissano l’ammontare del supplemento. Vi regolano inoltre le eccezioni e il rimborso.
 
@@ -286,7 +302,7 @@ Oltre che per il trasporto di viaggiatori, le imprese possono mettere gli impian
 
 L’ammontare del supplemento dipende:
 
-- a. dalla perdita di ricavo[^27] presunta causata dal viaggiatore senza titolo di trasporto valido;
+- a. dalla perdita di ricavo[^37] presunta causata dal viaggiatore senza titolo di trasporto valido;
 - b. dalle spese che il viaggiatore causa all’impresa.
 
 <sup>4</sup>
@@ -302,7 +318,7 @@ Il supplemento può essere ridotto o soppresso se il viaggiatore:
 
 <sup>7</sup> È fatto salvo il perseguimento penale.
 
-###### Art. 20a[^28] Sistemi d’informazione sui viaggiatori senza titolo di trasporto valido
+###### Art. 20a[^38] Sistemi d’informazione sui viaggiatori senza titolo di trasporto valido
 
 <sup>1</sup>
 
@@ -342,11 +358,11 @@ Il Consiglio federale disciplina in particolare:
 - c. le esigenze in materia di sicurezza dei dati;
 - d. i termini per la cancellazione e la distruzione dei dati.
 
-###### Art. 21[^29] Ritardo: diritto a proseguire il viaggio
+###### Art. 21[^39] Ritardo: diritto a proseguire il viaggio
 
 Se a causa del ritardo o della soppressione di una corsa nel traffico concessionario perde la corsa prevista, il viaggiatore ha diritto a proseguire il viaggio con la successiva corsa adatta, senza spese supplementari.
 
-###### Art. 21a[^30] Ritardo: rimborso del prezzo del trasporto
+###### Art. 21a[^40] Ritardo: rimborso del prezzo del trasporto
 
 Se rende verosimile che a causa del ritardo o della soppressione di una corsa nel traffico concessionario il viaggio ha perso la sua ragion d’essere, il viaggiatore ha diritto:
 
@@ -354,19 +370,19 @@ Se rende verosimile che a causa del ritardo o della soppressione di una corsa ne
 - b. a ritornare immediatamente alla stazione di partenza e a ottenere il rimborso integrale del prezzo del trasporto;
 - c. a non proseguire il viaggio e a ottenere il rimborso proporzionale del prezzo del trasporto.
 
-###### Art. 21b[^31] Ritardo: indennizzo per il prezzo del trasporto
+###### Art. 21b[^41] Ritardo: indennizzo per il prezzo del trasporto
 
 <sup>1</sup> Se il ritardo o la soppressione di una corsa nel traffico concessionario non ha dato luogo a un rimborso del prezzo del trasporto, il viaggiatore può chiedere all’impresa un indennizzo.
 
 <sup>2</sup> Il Consiglio federale disciplina i dettagli relativi all’indennizzo.
 
-###### Art. 21c[^32] Ritardo: assistenza
+###### Art. 21c[^42] Ritardo: assistenza
 
 <sup>1</sup> In caso di ritardo di oltre 60 minuti alla partenza o all’arrivo nel traffico concessionario l’impresa fornisce un’assistenza adeguata ai viaggiatori.
 
 <sup>2</sup> Il Consiglio federale disciplina i dettagli dell’obbligo di assistenza.
 
-###### Art. 21d[^33] Ritardo: responsabilità
+###### Art. 21d[^43] Ritardo: responsabilità
 
 <sup>1</sup> Nel traffico concessionario l’impresa risponde del danno immediato quale i costi per vitto e alloggio quando, a causa di un’inosservanza dell’orario, il viaggiatore perde l’ultima coincidenza prevista dall’orario o non raggiunge la destinazione del viaggio prevista.
 
@@ -374,7 +390,7 @@ Se rende verosimile che a causa del ritardo o della soppressione di una corsa ne
 
 <sup>3</sup> Sono escluse ulteriori pretese di risarcimento per danni dovuti al ritardo.
 
-###### Art. 22[^34] Condizioni generali
+###### Art. 22[^44] Condizioni generali
 
 Le imprese possono stabilire condizioni generali per l’uso degli impianti e dei veicoli, come pure per il comportamento dei viaggiatori durante la corsa. Vi possono prevedere indennità per le spese in caso di violazioni delle prescrizioni sull’uso.
 
@@ -391,7 +407,7 @@ L’impresa risponde della perdita o del danneggiamento del bagaglio a mano se:
 
 <sup>3</sup> Il viaggiatore è responsabile di tutti i danni causati dal bagaglio a mano se non prova che non gli è imputabile alcuna colpa.
 
-###### Art. 23a[^35] Biciclette
+###### Art. 23a[^45] Biciclette
 
 L’impresa consente al viaggiatore di portare con sé una bicicletta sul veicolo se il trasporto non ne risulta pregiudicato. Può far pagare un prezzo per tale prestazione.
 
@@ -434,27 +450,29 @@ Il mittente è tenuto a:
 
 <sup>3</sup> Se si è verificato un danno, si presume che sia dovuto al trasporto. Tuttavia, se dimostra l’esistenza di circostanze particolari, definite dal Consiglio federale, indicanti un’altra origine del danno, l’impresa è responsabile soltanto in quanto il danneggiato provi che il danno non è dovuto a tali circostanze.
 
-# Sezione 6: Offerta di trasporto oggetto di ordinazione: disposizioni generali[^36]
+# Sezione 6: Offerta di trasporto oggetto di ordinazione: disposizioni generali[^46]
 
-###### Art. 28 Indennità dei costi non coperti dell’offerta di trasporto oggetto<br>di ordinazione
+###### Art. 28 Indennità dei costi non coperti dell’offerta di trasporto[^47] oggetto<br>di ordinazione
 
-<sup>1</sup> La Confederazione e i Cantoni (i committenti) indennizzano le imprese di trasporto per i costi non coperti, pianificati in quanto tali, dell’offerta di trasporto da essi ordinata congiuntamente nell’ambito del traffico regionale viaggiatori.[^37]
+<sup>1</sup> La Confederazione e i Cantoni (i committenti) indennizzano le imprese di trasporto per i costi non coperti, pianificati in quanto tali, dell’offerta di trasporto da essi ordinata congiuntamente nell’ambito del traffico regionale viaggiatori.[^48]
 
-<sup>1bis</sup> ...[^38]
+<sup>1bis</sup> …[^49]
 
-<sup>2</sup> Le offerte del traffico locale e quelle senza funzione di collegamento sono escluse dalle prestazioni federali.
+<sup>1ter</sup> Dei costi non coperti pianificati in quanto tali fanno parimenti parte i costi relativi al materiale rotabile storico.[^50]
 
-<sup>2bis</sup> ...[^39]
+<sup>2</sup> La Confederazione non partecipa all’indennizzo dei costi non coperti di offerte del traffico locale e di offerte senza funzione di collegamento.[^51]
 
-<sup>3</sup> La Confederazione assume integralmente l’onere dei costi non coperti, pianificati in quanto tali, delle offerte di trasporto d’importanza nazionale da essa ordinate. Può inoltre assumere i costi di prestazioni legate all’offerta di trasporto quando esse giovano o sono accessibili a tutte le imprese.[^40]
+<sup>2bis</sup> …[^52]
 
-<sup>4</sup> La Confederazione, i Cantoni e i Comuni possono ordinare ulteriori offerte o il miglioramento di quelle esistenti o agevolazioni tariffali[^41]. Ne assumono i costi non coperti, pianificati in quanto tali.
+<sup>3</sup> La Confederazione assume integralmente l’onere dei costi non coperti, pianificati in quanto tali, delle offerte di trasporto d’importanza nazionale da essa ordinate. Può inoltre assumere i costi di prestazioni legate all’offerta di trasporto quando esse giovano o sono accessibili a tutte le imprese.[^53]
 
-<sup>5</sup> ...[^42]
+<sup>4</sup> La Confederazione, i Cantoni e i Comuni possono ordinare ulteriori offerte o il miglioramento di quelle esistenti o agevolazioni tariffali[^54]. Ne assumono i costi non coperti, pianificati in quanto tali.[^55]
 
-###### Art. 28a[^43]
+<sup>5</sup> …[^56]
 
-###### Art. 28b[^44]
+###### Art. 28a[^57]
+
+###### Art. 28b[^58]
 
 ###### Art. 29 Condizioni
 
@@ -464,13 +482,13 @@ La Confederazione indennizza unicamente le imprese:
 
 - a. la cui presentazione dei conti soddisfa le esigenze della sezione 7;
 - b. la cui contabilità è suddivisa in settori e attesta i costi non coperti di ogni settore;
-- c. che gestiscono come settori distinti almeno il traffico internazionale viaggiatori[^45] e l’eventuale infrastruttura ferroviaria;
+- c.[^59] che gestiscono come settore distinto il traffico regionale viaggiatori ordinato congiuntamente dalla Confederazione e dai Cantoni;
 - d. che hanno una personalità giuridica indipendente dai committenti; e
 - e. nel cui consiglio di amministrazione, o simile organo, non siedono membri partecipi direttamente della procedura di ordinazione o attivi in un’unità amministrativa coinvolta in tale procedura.
 
-<sup>2</sup> La Confederazione può accordare agevolazioni alle imprese a traffico ridotto e alle imprese straniere con poche linee in Svizzera.
+<sup>2</sup> Il Consiglio federale può prevedere deroghe alle condizioni di cui al capoverso 1 per le imprese a traffico ridotto e le imprese straniere con poche linee in Svizzera.[^60]
 
-###### Art. 30[^46] Ripartizione finanziaria
+###### Art. 30[^61] Ripartizione finanziaria
 
 <sup>1</sup> La Confederazione assume una quota pari al 50 per cento dell’indennità complessiva per l’offerta di trasporto nel traffico regionale viaggiatori ordinata congiuntamente dalla Confederazione e dai Cantoni.
 
@@ -482,64 +500,87 @@ La Confederazione indennizza unicamente le imprese:
 
 <sup>5</sup> I Cantoni stabiliscono se i Comuni o altri enti partecipano all’indennità.
 
-###### Art. 30a[^47] Credito d’impegno
+###### Art. 30a[^62] Credito d’impegno
 
-L’Assemblea federale stanzia, di volta in volta per quattro anni, un credito d’impegno per indennizzare i costi non coperti dell’offerta di trasporto oggetto di ordinazione.
+L’Assemblea federale stanzia, di volta in volta per quattro anni, un credito d’impegno per la quota federale dell’indennità per i costi non coperti dell’offerta ordinata congiuntamente dalla Confederazione e dai Cantoni.
 
-###### Art. 31[^48] Aiuti finanziari
+###### Art. 31[^63] Aiuti finanziari
 
-<sup>1</sup> Se un’impresa investe nel settore dei trasporti, la Confederazione può concedere una fideiussione al creditore ove lo esiga l’interesse dei committenti. L’UFT disciplina nei particolari la forma e le condizioni della fideiussione.[^49]
+<sup>1</sup> Se un’impresa investe nel settore dei trasporti, la Confederazione può concedere una fideiussione al creditore ove lo esiga l’interesse dei committenti. L’UFT disciplina nei particolari la forma e le condizioni della fideiussione.[^64]
 
-<sup>2</sup> In casi particolari, segnatamente per promuovere soluzioni innovative, la Confederazione può accordare contributi e mutui senza interessi per l’acquisto di veicoli e la costruzione di impianti e installazioni.
+<sup>2</sup> Per le offerte di cui all’articolo 28 la Confederazione può accordare alle imprese aiuti finanziari al fine di promuovere l’innovazione.[^65]
 
 <sup>3</sup> Per il finanziamento di investimenti sostitutivi e di investimenti di rinnovo nel settore dei trasporti, la Confederazione può convertire i mutui rimborsabili in mutui condizionalmente rimborsabili o sospenderne il rimborso.
 
-<sup>4</sup> I mutui condizionalmente rimborsabili della Confederazione possono essere convertiti in capitale proprio, fatte salve le decisioni necessarie a tal fine secondo il diritto della società anonima, segnatamente per consentire la partecipazione alle necessarie misure di risanamento finanziarie.[^50]
+<sup>4</sup> I mutui condizionalmente rimborsabili della Confederazione possono essere convertiti in capitale proprio, fatte salve le decisioni necessarie a tal fine secondo il diritto della società anonima, segnatamente per consentire la partecipazione alle necessarie misure di risanamento finanziarie.[^66]
 
-###### Art. 31a[^51] Offerta di trasporto e procedura di ordinazione
+###### Art. 31a[^67] Determinazione dell’offerta
 
-<sup>1</sup> L’offerta di trasporto e l’indennità nel traffico regionale viaggiatori sono convenute anticipatamente per scritto tra i committenti e l’impresa in una convenzione sull’offerta di prestazioni, sulla scorta dei conti di previsione dell’impresa. I conti di previsione si fondano sulla convenzione sugli obiettivi o sulla convenzione in materia di aggiudicazione conclusa tra i committenti e l’impresa.
+<sup>1</sup>
 
-<sup>2</sup> Il Consiglio federale disciplina d’intesa con i Cantoni la procedura di ordinazione, nonché i principi dell’offerta di trasporto e dell’indennità. Può stabilire una procedura di ordinazione semplificata se esiste una convenzione in materia di aggiudicazione. Tutela l’autonomia delle imprese in materia di gestione.
+Nel determinare l’offerta e l’indennità i committenti tengono conto innanzitutto della domanda. Inoltre considerano:
 
-<sup>3</sup>
-
-L’offerta di trasporto e l’indennità sono determinate tenendo conto innanzitutto della domanda e dell’infrastruttura esistente.[^52] Inoltre si considerano:
-
-- a. la messa a disposizione di collegamenti basilari adeguati;
+- a. la messa a disposizione di collegamenti di base adeguati;
 - b. gli imperativi della politica regionale, in particolare le esigenze inerenti allo sviluppo economico delle regioni periferiche e di montagna;
-- c. gli imperativi della politica di assetto del territorio;
+- c. gli imperativi della politica di pianificazione del territorio;
 - d. gli imperativi della protezione dell’ambiente;
-- e. le esigenze dei disabili.
+- e. le esigenze delle persone con disabilità.
 
-<sup>4</sup>
+<sup>2</sup> Sentiti i Cantoni, il Consiglio federale precisa questi principi.
 
-La convenzione sull’offerta di prestazioni disciplina in particolare:
+###### Art. 31a<sup>bis</sup>[^68] Indici
 
-- a. il piano dell’offerta e l’orario;
-- b. la vendita, compresi i punti di vendita e il servizio di vendita;
-- c. l’offerta nell’ambito del trasporto dei bagagli;
-- d. le tariffe.
+<sup>1</sup> L’UFT rileva indici finanziari e qualitativi presso le imprese i cui costi non coperti dell’offerta ordinata congiuntamente dalla Confederazione e dai Cantoni sono indennizzati secondo l’articolo 28.
 
-<sup>5</sup> La conclusione della convenzione sull’offerta di prestazioni conferisce alle imprese interessate un diritto a sé stante all’indennità nei confronti di ogni committente.
+<sup>2</sup> Sulla base di questi indici, l’UFT effettua un confronto sistematico delle offerte oggetto di ordinazione. Tiene debitamente conto delle diverse condizioni di produzione, in particolare della topografia, delle variazioni stagionali della domanda e dell’attesa per coincidenze in ritardo volta a garantire la continuità della catena di trasporto.
 
-<sup>6</sup> Se i committenti e le imprese non riescono ad accordarsi su una convenzione sull’offerta di prestazioni o sulla sua applicazione, l’UFT determina l’offerta di trasporto e l’indennità tenendo conto dei principi di cui al capoverso 3.
+<sup>3</sup> Pubblica gli indici e il confronto sistematico in forma appropriata.
 
-###### Art. 31b[^53] Periodicità della procedura di ordinazione
+###### Art. 31a<sup>ter</sup>[^69] Convenzione sugli obiettivi
 
-La procedura di ordinazione è svolta ogni due anni. L’UFT armonizza la procedura di ordinazione con la periodicità dell’orario.
+<sup>1</sup> Per le offerte ordinate congiuntamente la Confederazione e i Cantoni concludono con l’impresa interessata una convenzione sugli obiettivi.
 
-###### Art. 31c[^54] Pianificazione della messa a concorso
+<sup>2</sup>
 
-<sup>1</sup> I committenti pianificano la messa a concorso relativa al traffico regionale viaggiatori su strada e su rotaia; in particolare stabiliscono i motivi e la data della messa a concorso di un’offerta di trasporto. A tal fine tengono conto delle esigenze locali e regionali. Includono nella pianificazione anche le linee che mettono a concorso congiuntamente ma che non ordinano congiuntamente.
+Nella convenzione sugli obiettivi possono concordare in particolare:
+
+- a. obiettivi di prestazione riguardanti la qualità, la quantità, i proventi e i costi dell’offerta;
+- b. il periodo durante il quale l’impresa deve raggiungere gli obiettivi;
+- c. provvedimenti da adottare nel caso in cui gli obiettivi non fossero raggiunti;
+- d. un sistema di bonus-malus relativo alla qualità e agli indici finanziari;
+- e. il previsto sviluppo a medio termine dell’offerta.
+
+<sup>3</sup> Il Consiglio federale disciplina i casi in cui non dev’essere conclusa una convenzione sugli obiettivi.
+
+###### Art. 31a<sup>quater</sup>[^70] Convenzione sull’offerta
+
+<sup>1</sup> Le offerte ordinate congiuntamente da Confederazione e Cantoni e la relativa indennità sono convenute anticipatamente per scritto tra i committenti e l’impresa in una convenzione sull’offerta basata sui conti di previsione dell’impresa. Se del caso, i conti di previsione si fondano sulle convenzioni sugli obiettivi.
+
+<sup>2</sup> La convenzione sull’offerta conferisce all’impresa un diritto a sé stante all’indennità nei confronti di ogni committente.
+
+<sup>3</sup> Il Consiglio federale precisa il contenuto della convenzione sull’offerta.
+
+###### Art. 31b[^71] Procedura di ordinazione
+
+<sup>1</sup> La procedura di ordinazione è svolta ogni due anni. L’UFT armonizza la procedura di ordinazione con la pianificazione delle prestazioni e dell’offerta.
+
+<sup>2</sup> Sentiti i Cantoni, il Consiglio federale stabilisce i dettagli della procedura di ordinazione e definisce i principi alla base dell’indennità.
+
+###### Art. 31b<sup>bis</sup>[^72] Composizione delle controversie
+
+Se i committenti e l’impresa non riescono ad accordarsi sull’offerta ordinata congiuntamente in occasione della negoziazione o dell’applicazione di una convenzione sugli obiettivi o di una convenzione sull’offerta, l’UFT determina l’offerta e l’indennità mediante decisione.
+
+###### Art. 31c[^73] Pianificazione della messa a concorso
+
+<sup>1</sup> I committenti pianificano la messa a concorso relativa al traffico regionale viaggiatori su strada e su rotaia. Nella pianificazione stabiliscono in primo luogo i motivi e la data della messa a concorso di un’offerta. A tal fine tengono conto segnatamente dei piani viari volti a ottimizzare i trasporti pubblici e delle esigenze e bisogni locali e regionali. Includono nella pianificazione anche le linee che mettono a concorso congiuntamente ma che non ordinano congiuntamente.[^74]
 
 <sup>2</sup> La pianificazione della messa a concorso avviene per Cantone. La responsabilità incombe ai Cantoni. L’UFT provvede a una pianificazione unitaria e al coordinamento fra i Cantoni.
 
 <sup>3</sup> La pianificazione della messa a concorso è vincolante per le autorità. Non può essere impugnata mediante ricorso.
 
-# Sezione 6a: Offerta di trasporto oggetto di ordinazione: procedura di messa<br>a concorso[^55]
+# Sezione 6a: Offerta di trasporto oggetto di ordinazione: procedura di messa<br>a concorso[^75]
 
-###### Art. 32[^56] Messa a concorso
+###### Art. 32[^76] Messa a concorso
 
 <sup>1</sup> I committenti mettono a concorso di comune intesa le offerte ordinate congiuntamente nell’ambito del traffico regionale viaggiatori su strada.
 
@@ -561,39 +602,41 @@ Non vi è messa a concorso se:
 
 <sup>5</sup> I committenti possono mettere a concorso congiuntamente le offerte di trasporto anche se queste sono ordinate unicamente dai Cantoni senza la partecipazione della Confederazione.
 
-###### Art. 32a[^57] Messa a concorso di offerte di trasporto con tratti di linea <br>in Stati confinanti
+###### Art. 32a[^77] Messa a concorso di offerte di trasporto con tratti di linea <br>in Stati confinanti
 
 <sup>1</sup> La messa a concorso di offerte di trasporto con tratti di linea situati in Stati confinanti è coordinata con le procedure di messa a concorso di questi Stati.
 
 <sup>2</sup> Il Consiglio federale può disciplinare la messa a concorso di tali offerte in convenzioni concluse con gli Stati confinanti.
 
-<sup>3</sup> In assenza di una convenzione, l’UFT può rinunciare a una messa a concorso e ordinare l’offerta all’impresa che nella procedura di messa a concorso ha ottenuto l’aggiudicazione per il tratto di linea situato nello Stato confinante.
+<sup>3</sup> In assenza di una convenzione, l’offerta può essere ordinata all’impresa che nella procedura di messa a concorso ha ottenuto l’aggiudicazione per il tratto di linea situato nello Stato confinante.[^78]
 
-###### Art. 32b[^58] Coordinamento con la concessione
+###### Art. 32b[^79] Coordinamento con la concessione
 
-<sup>1</sup> La procedura di messa a concorso è coordinata con la procedura di rilascio o di rinnovo della concessione. La decisione di aggiudicazione presa in seguito alla procedura di messa a concorso e il rilascio o il rinnovo della concessione fanno parte della stessa decisione.
+<sup>1</sup> La procedura di messa a concorso delle offerte ordinate congiuntamente dalla Confederazione e dai Cantoni è coordinata con la procedura di rilascio o di rinnovo della concessione.
 
-<sup>2</sup> La durata della concessione corrisponde alla durata di validità dell’offerta di trasporto prevista nella documentazione relativa alla messa a concorso.
+<sup>2</sup> La messa a concorso di cui al capoverso 1 può includere anche offerte non ordinate dalla Confederazione. La procedura congiunta di messa a concorso è retta dalle disposizioni della presente sezione.
 
-###### Art. 32c[^59] Disposizioni speciali per la messa a concorso di offerte <br>di trasporto su strada
+<sup>3</sup> La durata di validità dell’offerta prevista nella documentazione relativa alla messa a concorso è determinante per stabilire la durata della concessione.
+
+###### Art. 32c[^80] Disposizioni speciali per la messa a concorso di offerte nell’ambito del trasporto su strada[^81]
 
 <sup>1</sup> Un’offerta di trasporto del traffico regionale viaggiatori su strada ordinata congiuntamente è messa a concorso quando è previsto il rilascio di una nuova concessione.
 
 <sup>2</sup>
 
-Nel periodo di durata della concessione i committenti mettono a concorso l’offerta di trasporto oggetto di ordinazione se l’impresa:
+Nel periodo di durata della concessione i committenti mettono a concorso l’offerta oggetto di ordinazione se l’impresa:[^82]
 
 - a. non esercita i diritti che le sono conferiti o li esercita solo parzialmente oppure viola ripetutamente o gravemente gli obblighi che le sono imposti dalla legge o dalla concessione;
-- b. non adempie, in diversi punti o in un punto importante, una convenzione sugli obiettivi, sempreché la convenzione per questo caso preveda quale sanzione la messa a concorso;
-- c. non soddisfa una richiesta di miglioramento dei prezzi, della qualità o della quantità dell’offerta di trasporto stabilita in una convenzione in materia di aggiudicazione, sempreché la convenzione per questo caso preveda quale sanzione la messa a concorso.
+- b.[^83] non adempie, in diversi punti o in un punto importante, la convenzione sugli obiettivi, in particolare non soddisfa una richiesta di miglioramento dei prezzi, della qualità o della quantità dell’offerta e per tale caso la convenzione prevede la messa a concorso;
+- c.[^84] …
 
 <sup>3</sup> In occasione del rinnovo di una concessione, i committenti mettono a concorso l’offerta di trasporto oggetto di ordinazione se ciò è previsto dalla loro pianificazione della messa a concorso.
 
-###### Art. 32d[^60] Principi procedurali
+###### Art. 32d[^85] Principi procedurali
 
 <sup>1</sup>
 
-Nella procedura di messa a concorso i committenti osservano i seguenti principi:
+Nella procedura di messa a concorso i committenti di offerte ordinate congiuntamente[^86] osservano i seguenti principi:
 
 - a. in tutte le fasi della procedura assicurano la parità di trattamento delle imprese;
 - b. aggiudicano l’offerta di trasporto soltanto a un’impresa che garantisce il rispetto delle disposizioni in materia di protezione del lavoro e delle condizioni di lavoro della manodopera; i committenti definiscono le disposizioni determinanti nella documentazione relativa alla messa a concorso e tengono conto di convenzioni esistenti;
@@ -607,15 +650,15 @@ Le imprese devono osservare i seguenti principi:
 - a. l’offerta è inoltrata entro il termine previsto ed è completa;
 - b. la messa in esercizio avviene entro il termine previsto; se la messa in esercizio è ritardata in seguito a ricorso, l’impresa è liberata da tale impegno.
 
-###### Art. 32e[^61] Idoneità
+###### Art. 32e[^87] Idoneità
 
-<sup>1</sup> I committenti possono esigere dalle imprese la prova della loro idoneità finanziaria, economica, tecnica e gestionale. A tal fine, precisano i criteri di idoneità.
+<sup>1</sup> I committenti di offerte ordinate congiuntamente possono esigere dalle imprese la prova della loro idoneità finanziaria, economica, tecnica e gestionale. A tal fine, precisano i criteri di idoneità.
 
 <sup>2</sup> I requisiti per la prova e i criteri di idoneità sono resi noti nella documentazione relativa alla messa a concorso.
 
-###### Art. 32f[^62] Esclusione dalla procedura di messa a concorso
+###### Art. 32f[^88] Esclusione dalla procedura di messa a concorso
 
-I committenti possono escludere un’impresa dalla procedura di messa a concorso, in particolare se:
+I committenti di offerte ordinate congiuntamente possono escludere un’impresa dalla procedura di messa a concorso, in particolare se:
 
 - a. non adempie i criteri di idoneità;
 - b. ha dato ai committenti indicazioni false;
@@ -624,19 +667,19 @@ I committenti possono escludere un’impresa dalla procedura di messa a concorso
 - e. ha pattuito comportamenti tali da impedire un’effettiva libera concorrenza o da ostacolarla in modo rilevante;
 - f. nei suoi confronti è pendente una procedura di fallimento.
 
-###### Art. 32g[^63] Decisione di aggiudicazione
+###### Art. 32g[^89] Decisione di aggiudicazione
 
-<sup>1</sup> I committenti aggiudicano l’offerta di trasporto messa a concorso all’impresa che ha presentato l’offerta più favorevole dal profilo economico.
+<sup>1</sup> I committenti delle offerte ordinate congiuntamente aggiudicano l’offerta messa a concorso all’impresa che ha presentato l’offerta più vantaggiosa.[^90]
 
-<sup>2</sup> L’offerta più favorevole dal profilo economico è determinata considerando in particolare la qualità, la concezione dell’offerta, i proventi, i costi e la compatibilità ambientale.
+<sup>2</sup> L’offerta più vantaggiosa è determinata considerando in particolare la qualità, il piano dell’offerta, i costi, il contenuto innovativo, la sostenibilità e la plausibilità dell’offerta.[^91]
 
 <sup>3</sup> L’offerta di trasporto è aggiudicata per la durata di validità prevista nella documentazione relativa alla messa a concorso.
 
-###### Art. 32h[^64] Revoca della decisione di aggiudicazione
+###### Art. 32h[^92] Revoca della decisione di aggiudicazione
 
-I committenti possono revocare la decisione di aggiudicazione per gli stessi motivi per cui possono escludere un’impresa dalla procedura.
+I committenti di offerte ordinate congiuntamente possono revocare la decisione di aggiudicazione per gli stessi motivi per cui possono escludere un’impresa dalla procedura.
 
-###### Art. 32i[^65] Decisioni
+###### Art. 32i[^93] Decisioni
 
 <sup>1</sup>
 
@@ -650,90 +693,90 @@ L’UFT decide:
 
 <sup>2</sup> L’UFT può notificare la decisione di cui al capoverso 1 lettera b assieme alla decisione di cui al capoverso 1 lettera c o d.
 
-###### Art. 32j[^66] Pubblicazione
+###### Art. 32j[^94] Pubblicazione
 
 <sup>1</sup> L’UFT pubblica le decisioni di cui all’articolo 32*i* capoverso 1 lettere a, c, d, e.
 
 <sup>2</sup> Il Consiglio federale disciplina le eccezioni e designa l’organo incaricato della pubblicazione.
 
-###### Art. 32k[^67] Convenzione in materia di aggiudicazione
+###### Art. 32k[^95] Decisione di aggiudicazione
 
-<sup>1</sup> Non appena la decisione di aggiudicazione è passata in giudicato, i committenti concludono con l’impresa una convenzione in materia di aggiudicazione.
+Non appena la decisione di aggiudicazione è passata in giudicato, i committenti concludono con l’impresa una convenzione sugli obiettivi.
 
-<sup>2</sup> La convenzione stabilisce essenzialmente, in base all’offerta, la durata di validità, l’offerta di trasporto, la qualità, i costi, i proventi, i meccanismi di adattamento e la supervisione.
+###### Art. 32l[^96] Cambiamento dell’impresa incaricata
 
-###### Art. 32l[^68] Cambiamento dell’impresa incaricata
-
-<sup>1</sup> Se un’offerta del traffico regionale viaggiatori è ordinata presso una nuova impresa in seguito a una messa a concorso, su richiesta dei committenti l’impresa precedentemente incaricata deve trasferire alla nuova impresa, al valore contabile residuo, i mezzi d’esercizio acquisiti appositamente per l’offerta di trasporto, sempreché tali mezzi d’esercizio siano di importanza fondamentale per le linee del traffico regionale viaggiatori oggetto del concorso.
+<sup>1</sup> Se un’offerta oggetto di un’ordinazione congiunta è ordinata a una nuova impresa in seguito a una messa a concorso, su richiesta dei committenti o del precedente gestore l’impresa precedentemente incaricata deve trasferire alla nuova impresa, al valore contabile residuo, gli impianti e i veicoli (mezzi d’esercizio) acquisiti appositamente per l’offerta, sempreché tali mezzi d’esercizio siano di importanza fondamentale per le linee oggetto del concorso.[^97]
 
 <sup>2</sup> Su richiesta dell’impresa precedentemente incaricata o dei committenti, la nuova impresa deve riprendere tali mezzi d’esercizio al valore contabile residuo.
 
 <sup>3</sup> La nuova impresa deve offrire ai dipendenti dell’impresa precedentemente incaricata, alle condizioni usuali del settore, i posti di lavoro supplementari necessari per eseguire l’offerta di trasporto.
 
-# Sezione 6b: Offerta di trasporto oggetto di ordinazione: disposizioni speciali <br>per le offerte non messe a concorso[^69]
+# Sezione 6b: …
 
-###### Art. 33[^70] Convenzione sugli obiettivi
+###### Art. 33[^98]
 
-<sup>1</sup> Per le offerte di trasporto oggetto di ordinazione che non sono messe a concorso, i committenti possono concludere una convenzione sugli obiettivi con l’impresa interessata.
+###### Art. 33a[^99]
 
-<sup>2</sup> La convenzione sugli obiettivi può comprendere in particolare obiettivi di prestazione riguardanti la qualità, la quantità, i proventi e i costi dell’offerta di trasporto che l’impresa deve raggiungere in un determinato periodo. Può prevedere misure nel caso in cui gli obiettivi non siano raggiunti.
+###### Art. 34[^100]
 
-<sup>3</sup> La convenzione sugli obiettivi può contemplare un sistema di bonus-malus applicabile alla qualità e agli indicatori finanziari.
-
-<sup>4</sup> La convenzione sugli obiettivi è conclusa per una durata minima di due periodi d’orario.
-
-###### Art. 33a[^71] Misure per raggiungere gli obiettivi, riduzione dell’indennità
-
-Sentiti i Cantoni, l’UFT può disporre misure per raggiungere gli obiettivi o esigere il rimborso di prestazioni finanziarie se l’impresa:
-
-- a. non fornisce come convenuto le prestazioni ordinate;
-- b. non raggiunge gli obiettivi fissati;
-- c. non rispetta le scadenze fissate; o
-- d. non è gestita in modo economicamente razionale.
-
-###### Art. 34[^72]
-
-# Sezione 7: Contabilità
+# Sezione 7[^101]: Presentazione dei conti
 
 ###### Art. 35 Principi
 
-<sup>1</sup> Consultati il Dipartimento federale delle finanze e i Cantoni, il DATEC disciplina mediante ordinanza la presentazione dei conti delle imprese titolari di una concessione secondo l’articolo 6 della presente legge o secondo l’articolo 5 della legge federale del 20 dicembre 1957[^73] sulle ferrovie.
+<sup>1</sup> Le imprese titolari di una concessione secondo l’articolo 6 della presente legge o l’articolo 5 della legge federale del 20 dicembre 1957[^102] sulle ferrovie (Lferr) presentano agli enti pubblici dai quali ricevono aiuti finanziari o indennità il rapporto di gestione e gli altri documenti stabiliti dalla presente legge o dalle sue disposizioni d’esecuzione. Su richiesta, presentano a questi enti pubblici documenti supplementari e forniscono loro informazioni.
 
-<sup>2</sup> Il DATEC può in particolare emanare ulteriori prescrizioni sull’allibramento, l’iscrizione a bilancio e gli ammortamenti, nonché disposizioni sugli accantonamenti, il conto di costruzione, la suddivisione in settori, il conto economico per ogni linea e l’obbligo d’informare la Confederazione e i Cantoni.
+<sup>2</sup>
 
-<sup>3</sup> Del rimanente si applicano le disposizioni del Codice delle obbligazioni[^74] sulla contabilità commerciale.
+Le imprese che ricevono aiuti finanziari o indennità secondo la presente legge o la Lferr:
 
-###### Art. 36 Presentazione dei risultati conseguiti nei singoli settori
+- a. applicano norme considerate norme contabili riconosciute in materia di presentazione dei conti;
+- b. dichiarano agli enti pubblici dai quali ricevono gli aiuti finanziari o le indennità di rispettare i principi della legislazione sui sussidi.
 
-<sup>1</sup> L’impresa che non può coprire i costi globali di un settore di trasporto per mezzo dei suoi ricavi[^75] e delle prestazioni finanziarie della Confederazione e dei Cantoni risponde essa stessa del suo disavanzo. Essa lo riporta nel nuovo esercizio.
+<sup>3</sup> Il Consiglio federale disciplina i dettagli della presentazione dei conti. Emana in particolare prescrizioni sull’allibramento, l’iscrizione a bilancio e gli ammortamenti, nonché disposizioni sul conto di costruzione, la suddivisione in settori, il conto dei costi d’esercizio e delle prestazioni, il conto di previsione e l’obbligo d’informare gli enti pubblici. Può prevedere deroghe all’obbligo di cui al capoverso 2 lettera a.
 
-<sup>2</sup> Se i ricavi[^76] e le prestazioni finanziarie della Confederazione e dei Cantoni superano i costi globali di un settore di trasporto che dà diritto all’indennità, l’impresa attribuisce almeno due terzi di tale eccedenza alla riserva speciale per la copertura di disavanzi futuri dei settori di trasporto che danno diritto all’indennità. Se la riserva speciale dei settori di trasporto raggiunge il 25 per cento della cifra d’affari annuale dei settori che danno diritto all’indennità o 12 milioni di franchi, l’impresa può disporre liberamente dell’utile.
+<sup>4</sup> L’UFT definisce le norme da applicare per la presentazione dei conti.
 
-<sup>2bis</sup> ...[^77]
+###### Art. 35a Computabilità di costi e proventi
 
-<sup>3</sup> Se l’impresa cessa la sua attività nel settore di trasporto che dà diritto all’indennità, la riserva speciale deve essere sciolta.
+<sup>1</sup> Nel determinare i costi non coperti l’impresa non può computare né remunerazioni del capitale proprio né maggiorazioni per utili e per rischi. Questo vale anche per i costi di prestazioni fornitele da società del gruppo da essa controllate, salvo che il prezzo della prestazione sia stato definito in una procedura secondo la legge federale del 21 giugno 2019[^103] sugli appalti pubblici. Per le offerte messe a concorso in virtù dell’articolo 32 della presente legge l’ammontare dell’indennità si basa sull’offerta presentata dall’impresa aggiudicataria.
 
-<sup>4</sup> Se i ricavi[^78] di un settore del traffico concessionario che non dà diritto all’indennità superano i costi globali di tale settore, l’impresa può disporre liberamente dell’eccedenza dei ricavi. Essa può accantonarla integralmente o in parte per la copertura di disavanzi futuri dello stesso settore. Se cessa la sua attività nel settore concessionario, l’impresa deve sciogliere l’accantonamento.
+<sup>2</sup> Se un’impresa o una società del gruppo da essa controllata fornisce a terzi singole prestazioni prevalentemente ai prezzi di mercato al di fuori del trasporto di viaggiatori concessionario, in deroga al capoverso 1 dette prestazioni possono essere computate dall’impresa stessa, dalle persone a essa vicine o dalle società del gruppo da essa controllate ai prezzi di mercato nell’ambito del trasporto di viaggiatori concessionario.
 
-###### Art. 37 Verifica nell’ottica del diritto dei sussidi da parte dell’autorità di vigilanza
+<sup>3</sup> Il Consiglio federale emana ulteriori disposizioni sulla computabilità di costi e proventi.
 
-<sup>1</sup> I conti e i bilanci devono essere chiusi alla fine dell’anno di esercizio. Le imprese che ricevono contributi o mutui dall’ente pubblico presentano il conto annuale, con i pertinenti documenti giustificativi, all’UFT.[^79] L’UFT può chiedere alle imprese ulteriori documenti.
+<sup>4</sup> Con il consenso dei committenti, l’impresa può contabilizzare i costi della manutenzione dei veicoli livellandoli lungo la durata di vita degli stessi. In questo caso iscrive a bilancio la differenza tra costi contabilizzati ed effettivi.
 
-<sup>2</sup> L’UFT verifica, periodicamente o all’occorrenza, se i conti sono conformi alle prescrizioni di legge e alle relative convenzioni in materia di contributi e mutui dell’ente pubblico.[^80] Determina l’entità della verifica. La verifica dei conti nell’ottica del diritto dei sussidi da parte dell’autorità di vigilanza completa il controllo dell’ufficio di revisione dell’impresa.
+<sup>5</sup> Le convenzioni sull’indennità dei costi concluse tra l’impresa e i committenti secondo il diritto previgente restano valide.
 
-<sup>3</sup> L’impresa pubblica nel suo rapporto di gestione il risultato della verifica dei conti nell’ottica del diritto dei sussidi.
+###### Art. 36 Riserve
 
-<sup>4</sup> Oltre alla verifica dei conti nell’ottica del diritto dei sussidi, l’UFT può effettuare verifiche più approfondite presso le imprese di trasporto. Se necessario, l’UFT può prendere visione di tutta la gestione dell’impresa.[^81]
+<sup>1</sup> L’impresa attribuisce a una riserva speciale la metà dell’utile derivante dalle offerte ordinate congiuntamente dalla Confederazione e dai Cantoni che non sono state messe a concorso secondo l’articolo 32 e dai miglioramenti ordinati di queste offerte. Può impiegare la riserva speciale soltanto per coprire perdite connesse alle offerte ordinate congiuntamente dalla Confederazione e dai Cantoni.
 
-###### Art. 38 Controversie
+<sup>2</sup> L’impresa può attribuire a una riserva l’utile derivante dalle offerte del trasporto di viaggiatori concessionario alla cui ordinazione la Confederazione non ha partecipato. Può impiegare la riserva soltanto per coprire perdite connesse alle offerte del trasporto di viaggiatori concessionario alla cui ordinazione la Confederazione non ha partecipato. I Cantoni committenti possono esigere che alla riserva sia attribuita al massimo la metà dell’utile corrispondente.
 
-<sup>1</sup> Se i conti e i documenti giustificativi non corrispondono alle prescrizioni degli articoli 35–37, l’UFT, sentita l’impresa, prende i provvedimenti necessari.
+<sup>3</sup> Se l’offerta ordinata congiuntamente dalla Confederazione e dai Cantoni termina, l’impresa trasferisce, se del caso, la dotazione della riserva speciale alla riserva di cui al capoverso 2. Se cessa il trasporto di viaggiatori concessionario, l’impresa trasferisce tutte le riserve di cui ai capoversi 1 e 2 alla riserva legale da capitale di cui all’articolo 671 del Codice delle obbligazioni (CO)[^104].
 
-<sup>2</sup> Se l’approvazione è rifiutata a causa di una contestazione circa la destinazione dell’utile netto, la somma litigiosa è disponibile solo dopo che la controversia sia stata risolta con decisione passata in giudicato.
+<sup>4</sup> Alla riserva legale da capitale possono essere attribuiti soltanto gli utili rimanenti dopo l’attribuzione alle riserve di cui ai capoversi 1 e 2.
 
-###### Art. 39 Ufficio di revisione
+###### Art. 37 Verifica da parte dell’autorità di vigilanza
 
-Indipendentemente dalla sua forma giuridica, l’impresa designa un ufficio di revisione secondo le disposizioni del Codice delle obbligazioni[^82] sull’ufficio di revisione della società anonima.
+<sup>1</sup> In quanto autorità di vigilanza l’UFT verifica, periodicamente o all’occorrenza, se i conti delle imprese che hanno ricevuto aiuti finanziari o indennità dalla Confederazione sono conformi alle prescrizioni di legge e alle relative convenzioni. La competenza dell’UFT si estende anche alle società del gruppo dalle quali le imprese ottengono prestazioni.
+
+<sup>2</sup> L’UFT può effettuare accertamenti e verifiche approfondite presso le imprese. Può prendere visione di tutti gli elementi della gestione delle imprese. Se sono ottenute prestazioni da società del gruppo, la competenza dell’UFT di effettuare accertamenti e verifiche approfondite si estende anche a queste società.
+
+<sup>3</sup> L’UFT determina l’entità della verifica. Può comunicare alle autorità cantonali competenti le informazioni e le conclusioni ricavate dalle verifiche.
+
+###### Art. 38 Ufficio di revisione
+
+<sup>1</sup> Indipendentemente dalla sua forma giuridica, l’impresa designa un ufficio di revisione secondo gli articoli 727–731*a* CO[^105]. Non può rinunciare alla revisione.
+
+<sup>2</sup> Le imprese che ricevono dall’ente pubblico aiuti finanziari o indennità secondo la presente legge o la Lferr[^106] devono effettuare la revisione ordinaria di cui all’articolo 727 CO se il totale annuo degli aiuti finanziari e delle indennità supera i 10 milioni di franchi.
+
+<sup>3</sup> Le imprese che ricevono dall’ente pubblico aiuti finanziari o indennità secondo la presente legge o la Lferr devono far svolgere ogni anno una verifica speciale se il totale annuo degli aiuti finanziari e delle indennità supera 1 milione di franchi. L’UFT disciplina i dettagli di questa verifica.
+
+###### Art. 39 Controversie
+
+Se dall’applicazione degli articoli 35–38 risultano controversie, sentita l’impresa l’UFT pronuncia le decisioni necessarie.
 
 # Sezione 8: Prestazioni particolari a favore di amministrazioni pubbliche
 
@@ -761,7 +804,7 @@ L’impresa risponde del danno causato nell’esercizio delle loro incombenze di
 
 Sono nulle le disposizioni tariffali e le convenzioni tra l’impresa e gli utenti che escludono anticipatamente, del tutto o in parte, la responsabilità dell’impresa o che attribuiscono l’onere della prova all’utente. Per il rimanente, il contratto di trasporto rimane valido.
 
-###### Art. 44a[^83] Pagamenti anticipati in caso di decesso o lesioni
+###### Art. 44a[^107] Pagamenti anticipati in caso di decesso o lesioni
 
 <sup>1</sup> In caso di decesso o lesioni di un suo viaggiatore a seguito di un incidente, l’impresa ferroviaria effettua senza indugio, al viaggiatore o ai suoi parenti prossimi, i pagamenti anticipati necessari per soddisfare le immediate necessità economiche, proporzionalmente al danno subito.
 
@@ -826,27 +869,27 @@ L’impresa ha sul bagaglio i diritti di un creditore pignoratizio per tutti i c
 
 ###### Art. 51
 
-<sup>1</sup> La responsabilità extracontrattuale delle imprese titolari di una concessione è retta dagli articoli 40*b*–40*f* della legge federale del 20 dicembre 1957[^84] sulle ferrovie.
+<sup>1</sup> La responsabilità extracontrattuale delle imprese titolari di una concessione è retta dagli articoli 40*b*–40*f* Lferr[^108].[^109]
 
-<sup>2</sup> Ai veicoli a motore si applicano le disposizioni sulla responsabilità della legge federale del 19 dicembre 1958[^85] sulla circolazione stradale.
+<sup>2</sup> Ai veicoli a motore si applicano le disposizioni sulla responsabilità della legge federale del 19 dicembre 1958[^110] sulla circolazione stradale.
 
 # Sezione 11: Vigilanza
 
 ###### Art. 52 Autorità di vigilanza
 
-Il trasporto pubblico di viaggiatori[^86] sottostà alla vigilanza dell’UFT. Esso può abrogare le decisioni e le istruzioni di organi o servizi delle imprese o a impedirne l’applicazione se infrangono la presente legge, la concessione, l’autorizzazione o accordi internazionali oppure ledono importanti interessi nazionali.
+Il trasporto pubblico di viaggiatori[^111] sottostà alla vigilanza dell’UFT. Esso può abrogare le decisioni e le istruzioni di organi o servizi delle imprese o a impedirne l’applicazione se infrangono la presente legge, la concessione, l’autorizzazione o accordi internazionali oppure ledono importanti interessi nazionali.
 
-###### Art. 52a[^87] Informazione sulla vigilanza
+###### Art. 52a[^112] Informazione sulla vigilanza
 
 <sup>1</sup> L’UFT informa il pubblico sulla sua attività di vigilanza.
 
-<sup>2</sup> La legge del 17 dicembre 2004[^88] sulla trasparenza non si applica ai rapporti concernenti audit, controlli d’esercizio e ispezioni dell’UFT e ad altri documenti ufficiali nella misura in cui contengano dati personali riguardanti la sicurezza tecnica o dell’esercizio.
+<sup>2</sup> La legge del 17 dicembre 2004[^113] sulla trasparenza non si applica ai rapporti concernenti audit, controlli d’esercizio e ispezioni dell’UFT e ad altri documenti ufficiali nella misura in cui contengano dati personali riguardanti la sicurezza tecnica o dell’esercizio.
 
 ###### Art. 53 Trattamento di dati da parte dell’UFT
 
-<sup>1</sup> Nell’ambito della sua attività di vigilanza, l’UFT è autorizzato a rilevare i dati necessari presso le imprese e a elaborarli. Le imprese forniscono i dati necessari per la statistica ufficiale dei trasporti.[^89]
+<sup>1</sup> Nell’ambito della sua attività di vigilanza, l’UFT è autorizzato a rilevare i dati necessari presso le imprese e a elaborarli. Le imprese forniscono i dati necessari per la statistica ufficiale dei trasporti.[^114]
 
-<sup>2</sup> L’UFT può raccogliere i dati che servono per allestire una licenza presso le persone interessate e trattarli ulteriormente.[^90]
+<sup>2</sup> L’UFT può raccogliere i dati che servono per allestire una licenza presso le persone interessate e trattarli ulteriormente.[^115]
 
 <sup>3</sup> Ai fini della pianificazione dei trasporti, l’UFT può chiedere alle imprese di rilevare e trasmettergli dati relativi alle tratte. Può divulgarli nella misura necessaria per conseguire gli obiettivi prefissati e se sussiste un interesse pubblico preponderante.
 
@@ -859,11 +902,31 @@ Dopo aver valutato la proporzionalità del provvedimento, l’UFT può pubblicar
 
 <sup>5</sup> Il Consiglio federale disciplina i dettagli, in particolare la forma della pubblicazione.
 
-###### Art. 54[^91] Trattamento di dati da parte del titolare della concessione
+# Sezione 11a: Trattamento di dati da parte delle imprese[^116]
 
-<sup>1</sup> Per le loro attività che rientrano nella concessione o nell’autorizzazione, le imprese sottostanno agli articoli 33–42 della legge federale del 25 settembre 2020[^92] sulla protezione dei dati (LPD). Se agiscono secondo il diritto privato, sottostanno invece agli articoli 30–32 LPD.
+###### Art. 54[^117] Trattamento di dati personali
 
-<sup>2</sup> Le imprese possono trattare dati personali degni di particolare protezione se è necessario per il trasporto dei viaggiatori e per l’esercizio o per la sicurezza dei viaggiatori, dell’esercizio o dell’infrastruttura. Ciò vale anche per terzi che assumono i compiti di un’impresa titolare di una concessione o autorizzazione secondo gli articoli 6–8. L’impresa rimane responsabile del rispetto delle disposizioni della legislazione sulla protezione dei dati.
+<sup>1</sup> Le imprese possono trattare dati personali se è necessario per il trasporto dei viaggiatori e per l’esercizio o per la sicurezza dei viaggiatori, dell’esercizio o dell’infrastruttura.
+
+<sup>2</sup>
+
+Le imprese possono:
+
+- a. effettuare una profilazione sulla base delle stazioni di salita e discesa dei viaggiatori al fine di determinare e fatturare il prezzo del trasporto;
+- b. trattare dati personali degni di particolare protezione concernenti la salute dei viaggiatori con disabilità al fine di eliminare o ridurre gli svantaggi nell’accesso a installazioni o veicoli dell’impresa.
+
+<sup>3</sup> Non possono subordinare il trasporto di viaggiatori al consenso di questi ultimi al trattamento dei loro dati personali.
+
+<sup>4</sup> Devono offrire, a condizioni simili, contratti di trasporto di viaggiatori che non richiedono il trattamento di dati personali.
+
+<sup>5</sup>
+
+Le imprese sottostanno agli articoli 30–32 della legge federale del 25 settembre 2020[^118] sulla protezione dei dati per le offerte di mobilità che comprendono:
+
+- a. prestazioni di trasporto non soggette alla presente legge;
+- b. altri servizi essenziali quali offerte turistiche o culturali.
+
+<sup>6</sup> I capoversi 1–5 si applicano anche ai terzi che vendono titoli di trasporto secondo la presente legge.
 
 ###### Art. 55 Videosorveglianza
 
@@ -887,9 +950,9 @@ Dopo aver valutato la proporzionalità del provvedimento, l’UFT può pubblicar
 
 <sup>2</sup> Alle rimanenti controversie si applicano le disposizioni sulla giurisdizione amministrativa federale.
 
-<sup>3</sup> Nella procedura di ricorso contro le decisioni prese conformemente all’articolo 32*i* non può essere invocata l’inadeguatezza.[^93]
+<sup>3</sup> Nella procedura di ricorso contro le decisioni prese conformemente all’articolo 32*i* non può essere invocata l’inadeguatezza.[^119]
 
-###### Art. 57[^94] Contravvenzioni
+###### Art. 57[^120] Contravvenzioni
 
 <sup>1</sup>
 
@@ -918,26 +981,26 @@ A querela di parte, è punito con la multa chiunque intenzionalmente:
 
 <sup>5</sup> Il Consiglio federale può dichiarare punibili le violazioni delle disposizioni d’esecuzione o delle prescrizioni sull’uso.
 
-###### Art. 58[^95] Delitti
+###### Art. 58[^121] Delitti
 
 <sup>1</sup> Chiunque, intenzionalmente, registra, conserva, utilizza o comunica segnali video violando le prescrizioni di cui all’articolo 55 è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.
 
-<sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 aliquote giornaliere.[^96]
+<sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 aliquote giornaliere.[^122]
 
 ###### Art. 59 Perseguimento d’ufficio
 
-I reati previsti dal Codice penale[^97] sono perseguiti d’ufficio se sono commessi contro le seguenti persone durante il loro servizio:
+I reati previsti dal Codice penale[^123] sono perseguiti d’ufficio se sono commessi contro le seguenti persone durante il loro servizio:
 
 - a. gli impiegati delle imprese titolari di una concessione o autorizzazione secondo gli articoli 6–8;
 - b. le persone incaricate di un compito in luogo degli impiegati di cui alla lettera a.
 
-###### Art. 60[^98] Competenze
+###### Art. 60[^124] Competenze
 
-<sup>1</sup> Il perseguimento e il giudizio delle contravvenzioni di cui all’articolo 57 capoversi 1 e 2 competono all’UFT.[^99]
+<sup>1</sup> Il perseguimento e il giudizio delle contravvenzioni di cui all’articolo 57 capoversi 1 e 2 competono all’UFT.[^125]
 
-<sup>2</sup> Il perseguimento e il giudizio delle contravvenzioni di cui all’articolo 57 capoversi 3–5 e dei delitti di cui all’articolo 58 competono ai Cantoni.[^100]
+<sup>2</sup> Il perseguimento e il giudizio delle contravvenzioni di cui all’articolo 57 capoversi 3–5 e dei delitti di cui all’articolo 58 competono ai Cantoni.[^126]
 
-<sup>3</sup> La procedura dinanzi all’UFT è retta dalla legge federale del 22 marzo 1974[^101] sul diritto penale amministrativo.
+<sup>3</sup> La procedura dinanzi all’UFT è retta dalla legge federale del 22 marzo 1974[^127] sul diritto penale amministrativo.
 
 ###### Art. 61 Misure amministrative
 
@@ -952,9 +1015,9 @@ L’UFT e l’autorità di rilascio possono ritirare provvisoriamente o definiti
 
 <sup>3</sup> Su richiesta dell’UFT, gli impiegati, gli incaricati o i membri degli organi di un’impresa titolare di una concessione o di un’autorizzazione secondo gli articoli 6–8 che nell’esercizio delle loro funzioni hanno ripetutamente dato adito a reclami fondati devono essere destituiti da tali funzioni.
 
-<sup>4</sup> Se vi è il sospetto che sia stata commessa una contravvenzione di cui all’articolo 57 capoverso 1 o 2, la corsa dei veicoli in questione può essere subordinata al deposito di una somma pari alla multa presumibilmente inflitta.[^102]
+<sup>4</sup> Se vi è il sospetto che sia stata commessa una contravvenzione di cui all’articolo 57 capoverso 1 o 2, la corsa dei veicoli in questione può essere subordinata al deposito di una somma pari alla multa presumibilmente inflitta.[^128]
 
-<sup>5</sup> Le misure di cui ai capoversi 1–4 possono essere prese indipendentemente dall’avvio e dall’esito di un procedimento penale.[^103]
+<sup>5</sup> Le misure di cui ai capoversi 1–4 possono essere prese indipendentemente dall’avvio e dall’esito di un procedimento penale.[^129]
 
 ###### Art. 62 Obbligo di notifica
 
@@ -974,124 +1037,150 @@ Le autorità di polizia e penali nonché gli uffici doganali notificano all’au
 
 ###### Art. 64 Diritto previgente: abrogazione
 
-La legge del 18 giugno 1993[^104] sul trasporto viaggiatori è abrogata.
+La legge del 18 giugno 1993[^130] sul trasporto viaggiatori è abrogata.
 
 ###### Art. 65 Disposizione transitoria
 
 I consigli di amministrazione o i membri di organi analoghi che non adempiono le condizioni di cui all’articolo 29 capoverso 1 lettera e possono rimanere in carica fino a tre anni dopo l’entrata in vigore della presente legge, senza che l’impresa perda il diritto alle indennità.
 
-###### Art. 66[^105]
+###### Art. 66[^131]
 
-###### Art. 67[^106] Disposizione transitoria della modifica del 17 marzo 2017
+###### Art. 67[^132] Disposizione transitoria della modifica del 17 marzo 2017
 
 Le concessioni per impianti a fune rilasciate o rinnovate per la durata massima ammessa secondo il diritto vigente prima della modifica del 17 marzo 2017 sono considerate rilasciate o rinnovate per 40 anni.
 
-Data dell’entrata in vigore: [^107] 1° gennaio 2010 <br>L’art. 29 cpv. 1 lett. d entra in vigore il 1° gennaio 2012
+Data dell’entrata in vigore: [^133] 1° gennaio 2010 <br>L’art. 29 cpv. 1 lett. d entra in vigore il 1° gennaio 2012
 
 [^1]: All. 1 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2 (RU 2009 5597).
 [^2]: RS 101
 [^3]: FF 2005 2183
 [^4]: FF 2007 2457
-[^5]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^5]: Nuovo testo giusta la cifra I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
 [^6]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 [^7]: Correzione della Commissione di redazione dell’AF del 25 feb. 2020, pubblicata il 3 mar. 2020, concerne soltanto il testo francese. (RU 2020 627).
-[^8]: Nuovo testo giusta il n. I 9 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
-[^9]: Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^8]: Nuovo testo giusta la cifra I n. 9 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
+[^9]: Nuovo testo giusta la cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
 [^10]: RS 172.056.1
-[^11]: Introdotto dall’all. 7 n. II 6 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
-[^12]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^11]: Introdotto dall’all. 7 cifra II n. 6 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
+[^12]: Nuova espressione giusta la cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485). Di detta mod. é tenuto conto in tutto il presente testo.
 [^13]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^14]: Nuovo testo giusta il n. I 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^15]: Nuovo testo giusta il n. I 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^16]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^17]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^18]: Nuovo testo del per. giusta il n. I 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^19]: Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^20]: Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^21]: Introdotto dal n. I 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1889; FF 2016 7711).
-[^22]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^23]: Introdotta dal n. I 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° ge. 2021 (RU 2020 1889; FF 2016 7711).
-[^24]: Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^25]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^26]: Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
-[^27]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^28]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^29]: Nuovo testo giusta il n. I 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1889; FF 2016 7711).
-[^30]: Introdotto dal n. I 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1889; FF 2016 7711).
-[^31]: Introdotto dal n. I 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1889; FF 2016 7711).
-[^32]: Introdotto dal n. I 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1889; FF 2016 7711).
-[^33]: Introdotto dal n. I 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1889; FF 2016 7711).
-[^34]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^35]: Introdotto dal n. I 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1889; FF 2016 7711).
-[^36]: Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^37]: Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^38]: Introdotto dal n. I 4 della LF del 25 set. 2020 sul sostegno ai trasporti pubblici nella crisi della COVID-19 (RU 2020 3825; FF 2020 5907). Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Proroga del sostegno ai trasporti pubblici nella crisi della COVID-19), in vigore dal 1° gen. 2022 al 31 dic. 2022 (RU 2021 877; FF 2021 2614).
-[^39]: Introdotto dal n. I 4 della LF del 25 set. 2020 sul sostegno ai trasporti pubblici nella crisi della COVID-19 (RU 2020 3825; FF 2020 5907). Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Proroga del sostegno ai trasporti pubblici nella crisi della COVID-19), in vigore dal 1° gen. 2022 al 31 dic. 2022 (RU 2021 877; FF 2021 2614).
-[^40]: Nuovo testo del per. giusta il n. I 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^41]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^42]: Abrogato dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, con effetto dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^43]: Introdotto dal n. I 4 della LF del 25 set. 2020 sul sostegno ai trasporti pubblici nella crisi della COVID-19 (RU 2020 3825; FF 2020 5907). Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Proroga del sostegno ai trasporti pubblici nella crisi della COVID-19), in vigore dal 1° gen. 2022 al 31 dic. 2022 (RU 2021 877; FF 2021 2614).
-[^44]: Introdotto dal n. I 4 della LF del 25 set. 2020 sul sostegno ai trasporti pubblici nella crisi della COVID-19, in vigore dal 26 set. 2020 al 31 dic. 2021 (RU 2020 3825; FF 2020 5907).
-[^45]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^46]: Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^47]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2 (RU 2012 5619; FF 2011 823). Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° mar. 2018 (RU 2018 869; FF 2016 7859).
-[^48]: Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^49]: Nuovo testo giusta il n. I 8 della LF del 19 mar. 2021 concernente agevolazioni amministrative e misure di sgravio del bilancio della Confederazione, in vigore dal 1° gen. 2022 (RU 2021 654; FF 2020 6109).
-[^50]: Introdotto dal n. I 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^51]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^52]: Nuovo testo giusta il n. I 9 della LF del 28 set. 2018, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^53]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^54]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^55]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^56]: Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^57]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^58]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^59]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^60]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^61]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^62]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^63]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^64]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^65]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^66]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^67]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^68]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^69]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^70]: Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^71]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2 (RU 2012 5619; FF 2011 823). Nuovo testo giusta il n. I 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^72]: Abrogato dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, con effetto dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^73]: RS 742.101
-[^74]: RS 220
-[^75]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^76]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^77]: Introdotto dal n. I 4 della LF del 25 set. 2020 sul sostegno ai trasporti pubblici nella crisi della COVID-19 (RU 2020 3825; FF 2020 5907). Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Proroga del sostegno ai trasporti pubblici nella crisi della COVID-19), in vigore dal 1° gen. 2022 al 31 dic. 2022 (RU 2021 877; FF 2021 2614).
-[^78]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^79]: Nuovo testo del per. giusta il n. I 9 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
-[^80]: Nuovo testo del per. giusta il n. I 9 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
-[^81]: La correzione della Commissione di redazione dell’AF del 31 ago. 2016, pubblicata il 13 set. 2016 concerne soltanto il testo tedesco (RU 2016 3169).
-[^82]: RS 220
-[^83]: Introdotto dal n. I 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1889; FF 2016 7711).
-[^84]: RS 742.101
-[^85]: RS 741.01
-[^86]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^87]: Introdotto dal n. I 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^88]: RS 152.3
-[^89]: Per. introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^90]: Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^91]: Nuovo testo giusta l’all. 1 n. II 62 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^92]: RS 235.1
-[^93]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^94]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^95]: Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
-[^96]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^97]: RS 311.0
-[^98]: Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
-[^99]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^100]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^101]: RS 313.0
-[^102]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^103]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^104]: [RU 1993 3128; 1997 2452 all. n. 6; 1998 2859; 2000 2877 n. I 2; 2006 5753 all. n. 2]
-[^105]: Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2 (RU 2012 5619; FF 2011 823). Abrogato dal n. I della LF del 16 giu. 2017, con effetto dal 1° mar. 2018 (RU 2018 869; FF 2016 7859).
-[^106]: Introdotto dal n. I 9 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
-[^107]: DCF del 4 nov. 2009 (RU 2009 5597).
+[^14]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^15]: La mod. giusta la cifra I della LF del 16 dic. 2022 sul trasporto dei viaggiatori, in vigore dal 1° gen. 2025, concerne soltanto il testo in francese (RU 2024 575; FF 2021 1485).
+[^16]: Nuovo testo giusta la cifra I n. 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^17]: Nuovo testo giusta la cifra I n. 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^18]: Introdotto dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619; FF 2011 823). Nuovo testo giusta la cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^19]: Introdotto dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^20]: Nuova espressione giusta la cifra I della LF del 16 dic. 2022 sul trasporto dei viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485). Di detta mod. é tenuto conto in tutto il presente testo.
+[^21]: Nuovo testo del per. giusta la cifra I n. 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^22]: Nuovo testo giusta la cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^23]: Nuovo testo giusta la cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^24]: Introdotto dalla cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^25]: Introdotto dalla cifra I n. 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1889; FF 2016 7711).
+[^26]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^27]: Abrogato dalla cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), con effetto dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^28]: Introdotto dalla cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^29]: Nuovo testo giusta la cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^30]: Introdotta dalla cifra I n. 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1889; FF 2016 7711).
+[^31]: Introdotto dalla cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^32]: Introdotta dalla cifra I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^33]: Orginario art. 18a.
+[^34]: Originario art. 18b.
+[^35]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^36]: Nuovo testo giusta la cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
+[^37]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^38]: Introdotto dalla cifra I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^39]: Nuovo testo giusta la cifra I n. 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1889; FF 2016 7711).
+[^40]: Introdotto dalla cifra I n. 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1889; FF 2016 7711).
+[^41]: Introdotto dalla cifra I n. 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1889; FF 2016 7711).
+[^42]: Introdotto dalla cifra I n. 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1889; FF 2016 7711).
+[^43]: Introdotto dalla cifra I n. 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1889; FF 2016 7711).
+[^44]: Nuovo testo giusta la cifra I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^45]: Introdotto dalla cifra I n. 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1889; FF 2016 7711).
+[^46]: Nuovo testo giusta la cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^47]: Nuova espressione giusta la cifra I della LF del 16 dic. 2022 sul trasporto dei viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485). Di detta mod. é tenuto conto in tutto il presente testo.
+[^48]: Nuovo testo giusta la cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^49]: Introdotto dalla cifra I n. 4 della LF del 25 set. 2020 sul sostegno ai trasporti pubblici nella crisi della COVID-19 (RU 2020 3825; FF 2020 5907). Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Proroga del sostegno ai trasporti pubblici nella crisi della COVID-19), in vigore dal 1° gen. 2022 al 31 dic. 2022 (RU 2021 877; FF 2021 2614).
+[^50]: Introdotto dalla cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^51]: Nuovo testo giusta la cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^52]: Introdotto dalla cifra I n. 4 della LF del 25 set. 2020 sul sostegno ai trasporti pubblici nella crisi della COVID-19 (RU 2020 3825; FF 2020 5907). Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Proroga del sostegno ai trasporti pubblici nella crisi della COVID-19), in vigore dal 1° gen. 2022 al 31 dic. 2022 (RU 2021 877; FF 2021 2614).
+[^53]: Nuovo testo del per. giusta la cifra I n. 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^54]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^55]: Nuovo testo giusta la cifra I della LF del 16 dic. 2022, in vigore dal 1° gen. 2025, concerne soltanto il testo in francese (RU 2024 575; FF 2021 1485).
+[^56]: Abrogato dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, con effetto dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^57]: Introdotto dalla cifra I n. 4 della LF del 25 set. 2020 sul sostegno ai trasporti pubblici nella crisi della COVID-19 (RU 2020 3825; FF 2020 5907). Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Proroga del sostegno ai trasporti pubblici nella crisi della COVID-19), in vigore dal 1° gen. 2022 al 31 dic. 2022 (RU 2021 877; FF 2021 2614).
+[^58]: Introdotto dalla cifra I n. 4 della LF del 25 set. 2020 sul sostegno ai trasporti pubblici nella crisi della COVID-19, in vigore dal 26 set. 2020 al 31 dic. 2021 (RU 2020 3825; FF 2020 5907).
+[^59]: Nuovo testo giusta la cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^60]: Nuovo testo giusta la cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^61]: Nuovo testo giusta la cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^62]: Introdotto dalla cifra I n.7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2 (RU 2012 5619; FF 2011 823). Nuovo testo giusta la cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^63]: Nuovo testo giusta la cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^64]: Nuovo testo giusta la cifra I n. 8 della LF del 19 mar. 2021 concernente agevolazioni amministrative e misure di sgravio del bilancio della Confederazione, in vigore dal 1° gen. 2022 (RU 2021 654; FF 2020 6109).
+[^65]: Nuovo testo giusta la cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^66]: Introdotto dalla cifra I n. 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^67]: Introdotto dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619; FF 2011 823). Nuovo testo giusta la cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^68]: Introdotto dalla cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^69]: Introdotto dalla cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^70]: Introdotto dalla cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^71]: Introdotto dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619; FF 2011 823). Nuovo testo giusta la cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^72]: Introdotto dalla cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^73]: Introdotto dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^74]: Nuovo testo giusta la cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^75]: Introdotto dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^76]: Nuovo testo giusta la cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^77]: Introdotto dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^78]: Nuovo testo giusta il nn. I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^79]: Introdotto dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619; FF 2011 823). Nuovo testo giusta la cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^80]: Introdotto dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^81]: Nuovo testo giusta la cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^82]: Nuovo testo giusta la cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^83]: Nuovo testo giusta la cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^84]: Abrogata dalla cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), con effetto dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^85]: Introdotto dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^86]: Nuova espressione giusta la cifra I della LF del 16 dic. 2022 sul trasporto dei viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485). Di detta mod. é tenuto conto in tutto il presente testo.
+[^87]: Introdotto dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^88]: Introdotto dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^89]: Introdotto dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^90]: Nuovo testo giusta la cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^91]: Nuovo testo giusta la cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^92]: Introdotto dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^93]: Introdotto dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^94]: Introdotto dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^95]: Introdotto dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619; FF 2011 823). Nuovo testo giusta la cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^96]: Introdotto dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^97]: Nuovo testo giusta la cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^98]: Abrogato dalla cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), con effetto dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^99]: Introdotto dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2 (RU 2012 5619; FF 2011 823). Abrogato dalla cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), con effetto dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^100]: Abrogato dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, con effetto dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^101]: Nuovo testo giuta la cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^102]: RS 742.101
+[^103]: RS 172.056.1
+[^104]: RS 220
+[^105]: RS 220
+[^106]: RS 742.101
+[^107]: Introdotto dalla cifra I n. 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1889; FF 2016 7711).
+[^108]: RS 742.101
+[^109]: Nuovo testo giusta la cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^110]: RS 741.01
+[^111]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^112]: Introdotto dalla cifra I n. 9 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^113]: RS 152.3
+[^114]: Per. introdotto dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^115]: Nuovo testo giusta la cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^116]: Introdotto dalla cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^117]: Nuovo testo giusta la cifra I cpv. 1 della L del 16 dic. 2022 sul trasporto dei viaggiatori (Riforma del traffico regionale viaggiatori e della presentazione dei conti), in vigore dal 1° gen. 2025 (RU 2024 575; FF 2021 1485).
+[^118]: RS 235.1
+[^119]: Introdotto dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^120]: Nuovo testo giusta la cifra I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^121]: Nuovo testo giusta la cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
+[^122]: Nuovo testo giusta la cifra I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^123]: RS 311.0
+[^124]: Nuovo testo giusta la cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
+[^125]: Nuovo testo giusta la cifra I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^126]: Nuovo testo giusta la cifra I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^127]: RS 313.0
+[^128]: Nuovo testo giusta la cifra I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^129]: Introdotto dalla cifra I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^130]: [RU 1993 3128; 1997 2452 all. n. 6; 1998 2859; 2000 2877 cifra I n. 2; 2006 5753 all. n. 2]
+[^131]: Introdotto dalla cifra I n. 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2 (RU 2012 5619; FF 2011 823). Abrogato dalla cifra I della LF del 16 giu. 2017, con effetto dal 1° mar. 2018 (RU 2018 869; FF 2016 7859).
+[^132]: Introdotto dalla cifra I n. 9 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
+[^133]: DCF del 4 nov. 2009 (RU 2009 5597).
