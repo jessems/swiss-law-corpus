@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/47/121_125_70"
 title: "Pfandbriefverordnung vom 23. Januar 1931 (PfV)"
 short: "PfV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/121_125_70/20230101/de/xml/fedlex-data-admin-ch-eli-cc-47-121_125_70-20230101-de-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/121_125_70/20250101/de/xml/fedlex-data-admin-ch-eli-cc-47-121_125_70-20250101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Pfandbriefverordnung
 
 (PfV)<sup>[^1]</sup>
 
-vom 23. Januar 1931 (Stand am 1. Januar 2023)
+vom 23. Januar 1931 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -97,7 +97,7 @@ Das Pfandregister der Mitglieder einer Zentrale (Art. 21 des Gesetzes) setzt sic
   - 11. den Schätzungswert;
   - 12. die Belehnungsgrenze;
   - 13. Bemerkungen zu Pfandänderungen.
-- [tab] Das Inventar kann als Kartei oder nach Absatz 5 als EDV-Liste geführt werden.
+- Das Inventar kann als Kartei oder nach Absatz 5 als EDV-Liste geführt werden.
 - b.
   einem Journal, das aufführt:
   - 1. das Datum der Eintragung;
@@ -144,21 +144,27 @@ Das Pfandregister der Zentralen (Art. 16 des Gesetzes) ist gleich anzuordnen wie
 
 <sup>2</sup> Als Ergänzung der Deckung im Sinne von Artikel 25 des Gesetzes sind auch durch den Bund garantierte oder verbürgte börsenkotierte Schuldverschreibungen zugelassen.
 
-###### Art. 15[^15]
+###### Art. 14b[^15] Mindestdeckung
+
+<sup>1</sup> Der Nominalwert der Darlehensdeckung der Mitglieder muss jederzeit mindestens 110 Prozent des Nominalwerts der Darlehen der Pfandbriefzentralen betragen. Sind Grundpfandforderungen im Deckungsstock enthalten, die die Mitglieder abweichend von den Vorgaben ihrer internen Weisungen in Bezug auf die Tragbarkeit nach Artikel 72*d* der Eigenmittelverordnung vom 1. Juni 2012[^16] vergeben haben, so gilt ein Wert von 115 Prozent.
+
+<sup>2</sup> Der unter Berücksichtigung der Belehnungsgrenzen anrechenbare Wert der Darlehensdeckung muss jederzeit mindestens 108 Prozent des Nominalwerts der Darlehen der Pfandbriefzentralen betragen. Die Eidgenössische Finanzmarktaufsicht (FINMA) kann einen höheren Mindestdeckungsgrad festlegen, insbesondere um erhöhte Risiken im Deckungsstock zu berücksichtigen.
+
+###### Art. 15[^17]
 
 <sup>1</sup> Wird in die Deckung eine Forderung mit vorgehenden Pfandrechten (Art. 34 des Gesetzes) eingelegt, so kommt die nachgehende Forderung nur mit einem Abzug von 15 Prozent des Vorganges als Deckung in Betracht.
 
 <sup>2</sup> Bestehen neben der als Deckung dienenden Forderung im gleichen Range weitere Forderungen, so ist der Deckungswert innerhalb der betreffenden Pfandstelle ebenfalls um 15 Prozent dieser Drittforderungen zu kürzen.
 
-###### Art. 16[^16]
+###### Art. 16[^18]
 
 ###### Art. 17
 
 Unter Faustpfandforderungen im Sinne von Artikel 19 des Gesetzes sind durch Faustpfand gesicherte Darlehen mit festen Schuldsummen und festen Verfallzeiten oder mit Kündigungsfristen von mindestens drei Monaten zu verstehen.
 
-# V. Bilanz, Erfolgsrechnung und Geschäftsbericht[^17]
+# V. Bilanz, Erfolgsrechnung, Geschäftsbericht und Offenlegung[^19]
 
-###### Art. 18[^18] Zwischenbilanzen[^19]
+###### Art. 18[^20] Zwischenbilanzen[^21]
 
 <sup>1</sup>
 
@@ -169,20 +175,20 @@ Die beiden Pfandbriefzentralen haben drei Zwischenbilanzen auf die ersten drei V
 - 1.1.1 Darlehen an Mitglieder
 - 1.1.2 Darlehen an Nichtmitglieder
 - 1.1.3 Schuldverschreibungen des Bundes, der Kantone und der Gemeinden
-- 1.1.4[^20] Geld
+- 1.1.4[^22] Geld
 - 1.1.5 Gülten
 - 1.2 Freie Aktiven:
 - 1.2.1 Hypothekaranlagen (andere Gülten, Schuldbriefe, Grundpfandverschreibungen)
-- 1.2.2[^21] Bei der SNB repofähige Effekten
-- 1.2.3[^22] Eigene Pfandbriefe
-- 1.2.4[^23] Obligationen Inland
-- 1.2.5[^24] Bankendebitoren auf Sicht
-- 1.2.6[^25] Bankendebitoren auf Zeit
-- 1.2.7[^26] Kassa, Giroguthaben
-- 1.2.8[^27] Eigene Liegenschaften
-- 1.2.9[^28] Zu tilgende Emissionskosten
-- 1.2.10[^29] Sonstige Aktiven
-- 1.2.11[^30] …
+- 1.2.2[^23] Bei der SNB repofähige Effekten
+- 1.2.3[^24] Eigene Pfandbriefe
+- 1.2.4[^25] Obligationen Inland
+- 1.2.5[^26] Bankendebitoren auf Sicht
+- 1.2.6[^27] Bankendebitoren auf Zeit
+- 1.2.7[^28] Kassa, Giroguthaben
+- 1.2.8[^29] Eigene Liegenschaften
+- 1.2.9[^30] Zu tilgende Emissionskosten
+- 1.2.10[^31] Sonstige Aktiven
+- 1.2.11[^32] …
 - 1.3 Nicht einbezahltes Aktien- oder Genossenschaftskapital
 - 1.4 Verlustvortrag
 - 1.5 *Bilanzsumme*
@@ -201,17 +207,17 @@ Die beiden Pfandbriefzentralen haben drei Zwischenbilanzen auf die ersten drei V
 
 <sup>2</sup> Zum Eigenkapital im Sinne von Artikel 10 des Gesetzes gehören, ausser dem einbezahlten Aktien- oder Genossenschaftskapital, den ausgewiesenen Reserven und dem Aktivsaldo, 75 Prozent des nicht einbezahlten Aktien- oder Genossenschaftskapitals, für das Verpflichtungsscheine vorhanden sind.
 
-<sup>2bis</sup> und <sup>2ter</sup> …[^31]
+<sup>2bis</sup> und <sup>2ter</sup> …[^33]
 
 <sup>3</sup> Jeder Zwischenbilanz ist beizufügen: die Summe der Jahreszinslast der Pfandbriefe und des Jahreszinsertrages der Pfandbriefdeckung sowie das Verhältnis des Eigenkapitals zum gesamten Fremdkapital.
 
-###### Art. 19[^32]
+###### Art. 19[^34]
 
 Die Jahresschlussbilanz der beiden Zentralen hat die gleichen Posten wie die Zwischenbilanzen zu enthalten und überdies den Jahresgewinn oder Jahresverlust.
 
-###### Art. 20[^33] Erfolgsrechnung[^34]
+###### Art. 20[^35] Erfolgsrechnung[^36]
 
-Die Erfolgsrechnung der beiden Zentralen ist mindestens wie folgt zu gliedern:[^35]
+Die Erfolgsrechnung der beiden Zentralen ist mindestens wie folgt zu gliedern:[^37]
 
 - 1. Ertrag
 - 1.1 Aktivzinsen auf
@@ -220,7 +226,7 @@ Die Erfolgsrechnung der beiden Zentralen ist mindestens wie folgt zu gliedern:[^
 - 1.1.1.2 Darlehen an Nichtmitglieder
 - 1.1.1.3 Schuldverschreibungen des Bundes, der Kantone und der Gemeinden
 - 1.1.1.4 Gülten
-- 1.1.2[^36] Freien Aktiven
+- 1.1.2[^38] Freien Aktiven
 - 1.1.2.1 Hypothekaranlagen (andere Gülten, Schuldbriefe, Grundpfandverschreibungen)
 - 1.1.2.2 Bei der SNB repofähige Effekten
 - 1.1.2.3 Eigene Pfandbriefe
@@ -247,7 +253,7 @@ Die Erfolgsrechnung der beiden Zentralen ist mindestens wie folgt zu gliedern:[^
 - 2.8 Jahresgewinn
 - 2.9 *Total*
 
-###### Art. 21[^37]
+###### Art. 21[^39]
 
 <sup>1</sup> Die Pfandbriefzentralen erstellen für jedes Geschäftsjahr einen Geschäftsbericht. Dieser setzt sich aus Jahresrechnung und Jahresbericht zusammen.
 
@@ -257,21 +263,38 @@ Die Erfolgsrechnung der beiden Zentralen ist mindestens wie folgt zu gliedern:[^
 
 <sup>4</sup> Das Testat der Prüfgesellschaft ist im Geschäftsbericht wiederzugeben.
 
-# Va.[^38] Informationen durch die beauftragte Person bei Massnahmen der Eidgenössischen Finanzmarktaufsicht
+###### Art. 21a[^40] Offenlegung
 
-###### Art. 21a
+Die Pfandbriefzentralen müssen mindestens halbjährlich und innerhalb von zwei Monaten nach dem Stichtag des Zwischenabschlusses die folgenden Informationen offenlegen:
 
-<sup>1</sup> Ordnet die Eidgenössische Finanzmarktaufsicht (FINMA) gegen ein Mitglied Massnahmen nach den Artikeln 40 und 40*a* des Gesetzes an, so kann die von der FINMA beauftragte Person den Pfandbriefzentralen alle Auskünfte erteilen, die diese zur Erfüllung ihrer Aufgaben benötigen.
+- a. Wert der Pfandbriefe und der Deckung;
+- b. Verteilung des Deckungsstocks nach Standort und Art der Liegenschaft sowie nach Grösse der einzelnen Deckungsforderungen;
+- c. Zinsertrag der Pfandbriefe und der Deckung;
+- d. Währungsrisiko;
+- e. Fälligkeitsstruktur der Pfandbriefe und der Deckung;
+- f. Anteil der seit mehr als 90 Tagen überfälligen Deckungsforderungen.
+
+# Va.[^41] Informationen durch die beauftragte Person bei Massnahmen der Eidgenössischen Finanzmarktaufsicht
+
+###### Art. 21a<sup>bis</sup>[^42]
+
+<sup>1</sup> Ordnet die FINMA gegen ein Mitglied Massnahmen nach den Artikeln 40 und 40*a* des Gesetzes an, so kann die von der FINMA beauftragte Person den Pfandbriefzentralen alle Auskünfte erteilen, die diese zur Erfüllung ihrer Aufgaben benötigen.[^43]
 
 <sup>2</sup> Die beauftragte Person informiert die Pfandbriefzentralen regelmässig über den Stand des Verfahrens, soweit sie davon betroffen sind.
 
-# VI. Inkrafttreten[^39]
+# Vb.[^44] Übergangsbestimmung zur Änderung vom 29. November 2023
 
-###### Art. 22–24[^40]
+###### Art. 21b
+
+Die erstmalige Offenlegung nach Artikel 21*a* erfolgt per Stichtag 31. Dezember 2025. Die FINMA kann im Einzelfall einen späteren Stichtag im Jahr 2026 zulassen.
+
+# VI. Inkrafttreten[^45]
+
+###### Art. 22–24[^46]
 
 ###### Art. 25
 
-Diese Verordnung tritt gleichzeitig mit dem Bundesgesetz vom 25. Juni 1930[^41] über die Ausgabe von Pfandbriefen am 1. Februar 1931 in Kraft.
+Diese Verordnung tritt gleichzeitig mit dem Bundesgesetz vom 25. Juni 1930[^47] über die Ausgabe von Pfandbriefen am 1. Februar 1931 in Kraft.
 
 Formulare Nr. 1–3
 
@@ -289,13 +312,13 @@ Formulare Nr. 1–3
 [^12]: Eingefügt durch Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
 [^13]: Fassung gemäss Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
 [^14]: Eingefügt durch Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
-[^15]: Fassung gemäss Ziff. I des BRB vom 31. Jan. 1968, in Kraft seit 15. Febr. 1968 (AS 1968 198).
-[^16]: Aufgehoben durch Ziff. I der V vom 16. April 1986, mit Wirkung seit 1. Juli 1986 (AS 1986 694).
-[^17]: Fassung gemäss Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
-[^18]: Fassung gemäss Ziff. I der V vom 26. Sept. 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1708).
-[^19]: Eingefügt durch Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
-[^20]: Fassung gemäss Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
-[^21]: Fassung gemäss Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
+[^15]: Eingefügt durch Anhang Ziff. 1 der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^16]: SR 952.03
+[^17]: Fassung gemäss Ziff. I des BRB vom 31. Jan. 1968, in Kraft seit 15. Febr. 1968 (AS 1968 198).
+[^18]: Aufgehoben durch Ziff. I der V vom 16. April 1986, mit Wirkung seit 1. Juli 1986 (AS 1986 694).
+[^19]: Fassung gemäss Anhang Ziff. 1 der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^20]: Fassung gemäss Ziff. I der V vom 26. Sept. 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1708).
+[^21]: Eingefügt durch Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
 [^22]: Fassung gemäss Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
 [^23]: Fassung gemäss Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
 [^24]: Fassung gemäss Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
@@ -304,15 +327,21 @@ Formulare Nr. 1–3
 [^27]: Fassung gemäss Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
 [^28]: Fassung gemäss Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
 [^29]: Fassung gemäss Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
-[^30]: Aufgehoben durch Anhang Ziff. 1 der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 804).
-[^31]: Eingefügt durch Ziff. I der V vom 18. Febr. 2009, in Kraft vom 1. März 2009 bis 31. Dez. 2014 (AS 2009 823).
-[^32]: Fassung gemäss Ziff. I der V vom 26. Sept. 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1708).
-[^33]: Fassung gemäss Ziff. I der V vom 26. Sept. 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1708).
-[^34]: Eingefügt durch Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
-[^35]: Fassung gemäss Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
-[^36]: Fassung gemäss Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
-[^37]: Fassung gemäss Anhang Ziff. 4 der Finanzmarktprüfverordnung vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (SR AS 2008 5363).
-[^38]: Eingefügt durch Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
-[^39]: Fassung gemäss Ziff. I der V vom 20. Okt. 1982, in Kraft seit 1. Jan. 1983 (AS 1982 1879).
-[^40]: Aufgehoben durch Ziff. I der V vom 20. Okt. 1982, mit Wirkung seit 1. Jan. 1983 (AS 1982 1879).
-[^41]: Heute: Pfandbriefgesetz.
+[^30]: Fassung gemäss Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
+[^31]: Fassung gemäss Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
+[^32]: Aufgehoben durch Anhang Ziff. 1 der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 804).
+[^33]: Eingefügt durch Ziff. I der V vom 18. Febr. 2009, in Kraft vom 1. März 2009 bis 31. Dez. 2014 (AS 2009 823).
+[^34]: Fassung gemäss Ziff. I der V vom 26. Sept. 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1708).
+[^35]: Fassung gemäss Ziff. I der V vom 26. Sept. 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1708).
+[^36]: Eingefügt durch Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
+[^37]: Fassung gemäss Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
+[^38]: Fassung gemäss Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
+[^39]: Fassung gemäss Anhang Ziff. 4 der Finanzmarktprüfverordnung vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (SR AS 2008 5363).
+[^40]: Eingefügt durch Anhang Ziff. 1 der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^41]: Eingefügt durch Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
+[^42]: Ursprünglich: Art. 21a.
+[^43]: Fassung gemäss Anhang Ziff. 1 der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^44]: Eingefügt durch Anhang Ziff. 1 der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^45]: Fassung gemäss Ziff. I der V vom 20. Okt. 1982, in Kraft seit 1. Jan. 1983 (AS 1982 1879).
+[^46]: Aufgehoben durch Ziff. I der V vom 20. Okt. 1982, mit Wirkung seit 1. Jan. 1983 (AS 1982 1879).
+[^47]: Heute: Pfandbriefgesetz.
