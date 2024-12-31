@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Verordnung vom 21. Mai 2008 über Geoinformation (Geoinformationsverordnung, GeoIV)"
 short: "GeoIV"
 lang: "de"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2008-389-20240201-de-xml-8.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2008-389-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Geoinformation
 
 (Geoinformationsverordnung, GeoIV)
 
-vom 21. Mai 2008 (Stand am 1. Februar 2024)
+vom 21. Mai 2008 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -794,6 +794,7 @@ Anhang 1
 | Amtliche Vermessung | SR *211.432.2* Art. 6 | Kantone [V+D] | X |  | A | X | 228 |
 | Projekte für Photovoltaik-Grossanlagen nach Art. 71*a* EnG | SR *730.01* Art. 9*h* | BFE |  |  | A | X | 229 |
 | Projekte für Windenergieanlagen nach Artikel 71*c* EnG | SR *730.01* Art. 9*k* | BFE |  |  | A | X | 230 |
+| Produktionsanlagen, die erneuerbare Brenn- und Treibstoffe sowie Wasserstoff herstellen | SR *730.01* <br>Art. 69*b* SR *730.010.2* Art. 4 | BFE |  |  | A | X | 231 |
 
 Anhang 2
 
