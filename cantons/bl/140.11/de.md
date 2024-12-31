@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.11"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/248427/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/252410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3700"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ zum Regierungs- und Verwaltungsorganisationsgesetz
 Basel-Landschaft (Regierungs- und
 Verwaltungsorganisationsverordnung Basel-Landschaft,
 RVOV BL)
-Vom 19. Dezember 2017 (Stand 1. Juli 2023)
+Vom 19. Dezember 2017 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 24 des Gesetzes vom 28. September 20171) über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL),
 beschliesst:
@@ -48,10 +48,7 @@ Behindertenangebote.
 c.
 Finanz- und Kirchendirektion: Finanzen, Personal, Soziales, Gemeinden,
 Kirchen, Informatik.
-d. * Sicherheitsdirektion: Polizei, Bevölkerungsschutz, Motorfahrzeuge, Strafverfolgung und -vollzug, Migration, Einbürgerungen, Zivilrecht.
-e.
-Volkswirtschafts- und Gesundheitsdirektion: Wirtschaftliche Entwicklung,
-Arbeit, Landwirtschaft, Wald und Wild, Gesundheit, Geoinformation.
+d. * Sicherheitsdirektion: Polizei, Bevölkerungsschutz, Motorfahrzeuge, Strafverfolgung und -vollzug, Migration, Einbürgerungen, Zivilrecht, Schuldbetreibung und Konkurs.
 1) SGS 140
 
 * Änderungstabellen am Schluss des Erlasses
@@ -61,6 +58,11 @@ GS 2017.086
 2
 
 140.11
+
+e.
+
+Volkswirtschafts- und Gesundheitsdirektion: Wirtschaftliche Entwicklung,
+Arbeit, Landwirtschaft, Wald und Wild, Gesundheit, Geoinformation.
 
 § 2
 Organisation der Direktionen
@@ -97,14 +99,6 @@ engsten sachlichen Zusammenhang aufweisen.
 2
 In Zweifelsfällen entscheidet der Regierungsrat über die Zuordnung.
 
-2 Gliederung der Direktionen
-§ 7
-Bau- und Umweltschutzdirektion (BUD)
-1
-Die Bau- und Umweltschutzdirektion gliedert sich in folgende Bereiche und
-Dienststellen: *
-a. * Bereich Generalsekretariat, umfassend das Generalsekretariat;
-
 2) SGS 100
 
 * Änderungstabellen am Schluss des Erlasses
@@ -114,27 +108,25 @@ GS 2017.086
 140.11
 
 3
-b. *
-c. *
-d. *
-e. *
-f. *
-g. *
-h. *
-i. *
+2 Gliederung der Direktionen
+
+§ 7
+Bau- und Umweltschutzdirektion (BUD)
+1
+Die Bau- und Umweltschutzdirektion gliedert sich in folgende Bereiche und
+Dienststellen: *
+a. * Bereich Generalsekretariat, umfassend das Generalsekretariat;
+b. * Bereich Umweltschutz und Energie, umfassend das Amt für Umweltschutz und Energie sowie das Lufthygieneamt beider Basel;
+c. * Bereich Tiefbau, umfassend das Tiefbauamt;
+d. * Bereich Immobilien, umfassend das Hochbauamt;
+e. * Bereich Raumplanung, umfassend das Amt für Raumplanung;
+f. * Bereich Bauinspektorat, umfassend das Bauinspektorat;
+g. * Bereich Abwasser und Deponien, umfassend das Amt für Industrielle
+Betriebe.
+h. * …
+i. * …
 2
 …*
-
-Bereich Umweltschutz und Energie, umfassend das Amt für Umweltschutz und Energie sowie das Lufthygieneamt beider Basel;
-Bereich Tiefbau, umfassend das Tiefbauamt;
-Bereich Immobilien, umfassend das Hochbauamt;
-Bereich Raumplanung, umfassend das Amt für Raumplanung;
-Bereich Bauinspektorat, umfassend das Bauinspektorat;
-Bereich Abwasser und Deponien, umfassend das Amt für Industrielle
-Betriebe.
-…
-…
-
 § 8
 Bildungs-, Kultur- und Sportdirektion (BKSD)
 1
@@ -167,37 +159,35 @@ Kantonales Sozialamt;
 d.
 Personalamt;
 e. * Amt für Daten und Statistik (AfDS);
-f.
-Steuerverwaltung;
-*
-g.
-Zentrale Informatik;
-h. * Dienststelle Digitale Transformation (DiDiT).
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.086
 
-4
-
 140.11
 
-§ 10
+4
+f.
+g. *
+h. *
+
+Steuerverwaltung;
+Zentrale Informatik;
+Dienststelle Digitale Transformation (DiDiT).
+
+§ 10 *
 Sicherheitsdirektion (SID)
 1
 Die Sicherheitsdirektion umfasst folgende Dienststellen:
 a.
 Generalsekretariat;
-bis *
-a . Amt für Justizvollzug;
-b. * Amt für Migration und Bürgerrecht;
+b.
+Amt für Justizvollzug;
 c.
-Amt für Militär und Bevölkerungsschutz;
+Amt für Migration, Integration und Bürgerrecht;
 d.
-Jugendanwaltschaft;
-*
+Amt für Militär und Bevölkerungsschutz;
 e.
-…
+Jugendanwaltschaft;
 f.
 Motorfahrzeugkontrolle;
 g.
@@ -208,8 +198,6 @@ i.
 Staatsanwaltschaft;
 j.
 Zivilrechtsverwaltung.
-2
-…*
 § 11
 Volkswirtschafts- und Gesundheitsdirektion (VGD)
 1
@@ -218,7 +206,7 @@ a. * Generalsekretariat (GS);
 b. * Standortförderung Baselland (StaFö Baselland);
 c. * Amt für Industrie, Gewerbe und Arbeit (KIGA Baselland);
 d. * Amt für Geoinformation (AGI);
-e. * Amt für Wald beider Basel (AfW beider Basel);
+e. * Amt für Wald und Wild beider Basel (AfWW beider Basel);
 f. * Ebenrain-Zentrum für Landwirtschaft, Natur und Ernährung (Ebenrain);
 g. * Amt für Lebensmittelsicherheit und Veterinärwesen (ALV);
 h. * Amt für Gesundheit (AfG).
@@ -231,8 +219,8 @@ GS 2017.086
 
 5
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -251,26 +239,6 @@ Erlass
 Erstfassung
 
 GS 2017.086
-
-20.03.2018
-
-01.01.2019
-
-§ 10 Abs. 1, Bst. abis.
-
-eingefügt
-
-GS 2018.024
-
-20.03.2018
-
-01.01.2019
-
-§ 10 Abs. 2, Bst. d.
-
-geändert
-
-GS 2018.024
 
 10.04.2018
 
@@ -317,26 +285,6 @@ GS 2018.027
 01.01.2019
 
 § 1 Abs. 2, Bst. d.
-
-geändert
-
-GS 2018.040
-
-05.06.2018
-
-01.01.2019
-
-§ 10 Abs. 1, Bst. b.
-
-geändert
-
-GS 2018.040
-
-05.06.2018
-
-01.01.2019
-
-§ 10 Abs. 2, Bst. c.
 
 geändert
 
@@ -421,26 +369,6 @@ GS 2018.048
 geändert
 
 GS 2018.048
-
-27.11.2018
-
-01.01.2019
-
-§ 10 Abs. 2
-
-aufgehoben
-
-GS 2018.075
-
-04.02.2020
-
-01.01.2021
-
-§ 10 Abs. 1, Bst. e.
-
-aufgehoben
-
-GS 2020.014
 
 18.02.2020
 
@@ -621,6 +549,36 @@ GS 2023.049
 eingefügt
 
 GS 2023.049
+
+17.12.2024
+
+01.01.2025
+
+§ 11 Abs. 1, Bst. e.
+
+geändert
+
+GS 2024.074
+
+17.12.2024
+
+01.01.2025
+
+§ 1 Abs. 2, Bst. d.
+
+geändert
+
+GS 2024.076
+
+17.12.2024
+
+01.01.2025
+
+§ 10
+
+totalrevidiert
+
+GS 2024.076
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -630,10 +588,10 @@ GS 2017.086
 
 6
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -660,6 +618,16 @@ GS 2017.086
 geändert
 
 GS 2018.040
+
+§ 1 Abs. 2, Bst. d.
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.076
 
 § 7 Abs. 1
 
@@ -881,65 +849,15 @@ eingefügt
 
 GS 2023.049
 
-§ 10 Abs. 1, Bst. abis.
+§ 10
 
-20.03.2018
+17.12.2024
 
-01.01.2019
+01.01.2025
 
-eingefügt
+totalrevidiert
 
-GS 2018.024
-
-§ 10 Abs. 1, Bst. b.
-
-05.06.2018
-
-01.01.2019
-
-geändert
-
-GS 2018.040
-
-§ 10 Abs. 1, Bst. e.
-
-04.02.2020
-
-01.01.2021
-
-aufgehoben
-
-GS 2020.014
-
-§ 10 Abs. 2
-
-27.11.2018
-
-01.01.2019
-
-aufgehoben
-
-GS 2018.075
-
-§ 10 Abs. 2, Bst. c.
-
-05.06.2018
-
-01.01.2019
-
-geändert
-
-GS 2018.040
-
-§ 10 Abs. 2, Bst. d.
-
-20.03.2018
-
-01.01.2019
-
-geändert
-
-GS 2018.024
+GS 2024.076
 
 § 11 Abs. 1, Bst. a.
 
@@ -991,6 +909,16 @@ geändert
 
 GS 2018.048
 
+§ 11 Abs. 1, Bst. e.
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.074
+
 § 11 Abs. 1, Bst. f.
 
 26.06.2018
@@ -1022,13 +950,5 @@ geändert
 GS 2018.048
 
 * Änderungstabellen am Schluss des Erlasses
-
-GS 2017.086
-
-7
-
-* Änderungstabellen am Schluss des Erlasses
-
-140.11
 
 GS 2017.086
