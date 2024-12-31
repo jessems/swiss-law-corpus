@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "rm"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/245010/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/258345/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposiziuns executivas tar la lescha chantunala da
 sustegn * (DEtLS)
-dals 08-11-2005 (versiun dals 01-01-2023)
+dals 08-11-2005 (versiun dals 01-01-2025)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1) e sin l'art. 18 da la lescha
 chantunala da sustegn2)
@@ -76,30 +76,30 @@ pauschala per mais
 
 1 persuna
 
-fr. 1031.– *
+fr. 1061.– *
 
 2 persunas
 
-fr. 1577.– *
+fr. 1624.– *
 
 3 persunas
 
-fr. 1918.– *
+fr. 1974.– *
 
 4 persunas
 
-fr. 2206.– *
+fr. 2271.– *
 
 5 persunas *
 
-fr. 2495.– *
+fr. 2568.– *
 
 per mintga ulteriura persuna *
 
-fr. 209.– *
+fr. 216.– *
 
 Art. 4
-Import d'entrada liber da taglia
+Import d'entrada liber
 1
 Sch'i vegn cumenzada u pratitgada in'activitad da gudogn u sche la dimensiun da
 l'activitad da gudogn vegn engrondida durant il sustegn, na sto l'entrada obtegnida or
@@ -131,13 +131,13 @@ fr. 500.–
 2
 
 Per calcular il basegn da sustegn da las entradas da gudogn sto l'import d'entrada
-liber da taglia vegnir deducì vinavant anc sis mais suenter che la persuna sustegnida
-po atgnamain procurar suffizientamain ord agens meds per sia existenza e per quella
-da ses confamigliars.
+liber vegnir deducì vinavant anc sis mais suenter che la persuna sustegnida po
+atgnamain procurar suffizientamain ord agens meds per sia existenza e per quella da
+ses confamigliars.
 Art. 5
-Import da facultad liber da taglia
+Import da facultad liber
 1
-Ils suandants imports da facultad libers da taglia na ston betg vegnir imputads per
+Ils suandants imports da facultad libers na ston betg vegnir imputads per
 determinar il basegn da sustegn ed il sustegn sco tal:
 a)
 persunas singulas
@@ -171,10 +171,10 @@ d'integraziun per regla tranter 100 e 300 francs per persuna e per mais. *
 …*
 Art. 7
 
-Limita superiura per ils imports d'entrada libers da taglia e per ils
+Limita superiura per ils imports d'entrada libers e per ils
 supplements d'integraziun
 1
-La limita superiura per ils imports d'entrada libers da taglia e per ils supplements
+La limita superiura per ils imports d'entrada libers e per ils supplements
 d'integraziun importa totalmain 650 francs per chasada e per mais.
 Art. 8
 Tschains da locaziun
@@ -194,7 +194,7 @@ Vehichel a motor
 1
 A tgi ch'è proprietari d'in vehichel a motor, senza esser dependent da quel per
 motivs professiunals u da sanadad, vegn mess a quint la valur da facultad che
-surpassa l'import da facultad liber da taglia. *
+surpassa l'import da facultad liber. *
 2
 Tgi che fa regularmain diever d'in vehichel a motor, senza esser dependent da quel
 per motivs professiunals u da sanadad, sto cumprovar ch'el na dispona betg d'ina
@@ -390,13 +390,56 @@ Controlla periodica
 L'uffizi chantunal dal servetsch social controlla periodicamain il grad da la cuvrida
 dals custs da las contribuziuns pajadas a las vischnancas sco er las incumbensas
 surordinadas ed ils custs da talas.
+
+3. Obligaziun da restituziun *
 Art. 13
-Disposiziun finala e transitorica *
+Restituziun ord entradas *
 1
-Questas disposiziuns executivas entran en vigur il 1. da schaner 2006.
+Las entradas ch'èn decisivas per la restituziun importan la mesadad da l'import
+calculà tenor l'alinea 2. *
 2
-Cas da sustegn currents vegnan liquidads a partir dal 1. d'avrigl 2016 tenor las
-disposiziuns che valan a partir dal 1. da schaner 2016. *
+L'import resulta da la summa da las entradas suttamessas a la taglia minus las
+suandantas posiziuns: *
+a) * tariffa dubla dal basegn fundamental per ils custs da viver;
+b) * custs d'abitar effectivs;
+c) * provediment medicinal da basa;
+d) * custs d'acquist e da scolaziun;
+e) * ulteriurs custs: taglias, assicuranzas, contribuziuns da mantegniment, custs da
+malsogna, tschains da debits ed amortisaziun dals debits sco er ulteriuras
+expensas motivadas tenor ils custs effectivs.
+Art. 14 *
+Restituziun ord augment da facultad
+1
+En cas d'in augment da facultad ston vegnir resguardads ils suandants imports
+libers:
+a)
+per persunas singulas:
+30 000.– francs
+b)
+per pèrs maridads e pèrs en partenadi registrà:
+50 000.– francs
+c)
+per mintga uffant minoren:
+15 000.– francs
+2
+Indemnisaziuns d'integritad e prestaziuns da satisfacziun n'èn betg suttamessas a
+l'obligaziun da restituziun.
+Art. 15 *
+Scuntrada
+1
+Ina pretensiun da restituziun pervia da prestaziuns da sustegn retratgas
+nungiustifitgadamain po vegnir scuntrada cun prestaziuns da sustegn currentas.
+2
+La scuntrada vegn fatga cun il basegn fundamental per ils custs da viver. Er
+resguardond ina reducziun, na dastga questa scuntrada dentant betg reducir il basegn
+fundamental per ils custs da viver per pli che 30 pertschient.
+3
+Sch'i resulta ina scuntrada da pli che 10 pertschient, è questa scuntrada limitada a
+maximalmain 6 mais. Autras limitaziuns temporaras na datti betg.
+4
+Pretensiuns da restituziun pertutgant prestaziuns, ch'èn vegnidas pajadas pervia d'in
+sbagl da l'autoritad da sustegn senza in motiv giuridic, na dastgan betg vegnir
+scuntradas.
 
 7
 
@@ -731,6 +774,50 @@ Entrada en vigur
 
 01-01-2023
 
+19-11-2024
+
+01-01-2025
+
+19-11-2024
+
+01-01-2025
+
+19-11-2024
+
+01-01-2025
+
+19-11-2024
+
+01-01-2025
+
+19-11-2024
+
+01-01-2025
+
+19-11-2024
+
+01-01-2025
+
+04-02-2025
+04-02-2025
+04-02-2025
+04-02-2025
+04-02-2025
+04-02-2025
+04-02-2025
+04-02-2025
+04-02-2025
+
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+
 Element
 Art. 3 al. 1, tabella, "per
 mintga ulteriura
@@ -775,6 +862,33 @@ per mais"
 Art. 3 al. 1, tabella, "per
 mintga ulteriura
 persuna" / ""
+Art. 3 al. 1, tabella, "1
+persuna" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "2
+persunas" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "3
+persunas" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "4
+persunas" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "5
+persunas" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "per
+mintga ulteriura
+persuna" / ""
+Titel 3.
+Art. 13
+Art. 13 al. 1
+Art. 13 al. 2
+Art. 13 al. 2, a)
+Art. 13 al. 2, b)
+Art. 13 al. 2, c)
+Art. 13 al. 2, d)
+Art. 13 al. 2, e)
 
 Modificaziun
 midada
@@ -838,7 +952,74 @@ midada
 
 2022-045
 
+midada
+
+2024-039
+
+midada
+
+2024-039
+
+midada
+
+2024-039
+
+midada
+
+2024-039
+
+midada
+
+2024-039
+
+midada
+
+2024-039
+
+integraziun
+midada dal titel
+midada
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
+
 9
+
+546.270
+Conclus
+04-02-2025
+04-02-2025
+
+10
+
+Entrada en vigur
+01-01-2025
+01-01-2025
+
+Element
+Art. 14
+Art. 15
+
+Modificaziun
+integraziun
+integraziun
+
+Publicaziun en la CUL
+2025-021
+2025-021
 
 546.270
 
@@ -861,6 +1042,12 @@ per mais"
 Art. 3 al. 1, tabella, "1
 persuna" / "pauschala
 per mais"
+Art. 3 al. 1, tabella, "1
+persuna" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "2
+persunas" / "pauschala
+per mais"
 Art. 3 al. 1, tabella, "2
 persunas" / "pauschala
 per mais"
@@ -877,6 +1064,12 @@ Art. 3 al. 1, tabella, "3
 persunas" / "pauschala
 per mais"
 Art. 3 al. 1, tabella, "3
+persunas" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "3
+persunas" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "4
 persunas" / "pauschala
 per mais"
 Art. 3 al. 1, tabella, "4
@@ -896,20 +1089,6 @@ per mais"
 Art. 3 al. 1, tabella, "5
 persunas" / "pauschala
 per mais"
-Art. 3 al. 1, tabella, "5
-persunas" / "pauschala
-per mais"
-Art. 3 al. 1, tabella, "5
-persunas" / "pauschala
-per mais"
-Art. 3 al. 1, tabella, "per
-mintga ulteriura
-persuna"
-Art. 3 al. 1, tabella, "per
-mintga ulteriura
-persuna" / ""
-
-10
 
 Conclus
 08-11-2005
@@ -969,6 +1148,14 @@ midada
 
 2022-045
 
+19-11-2024
+
+01-01-2025
+
+midada
+
+2024-039
+
 25-06-2019
 
 01-01-2020
@@ -993,6 +1180,14 @@ midada
 
 2022-045
 
+19-11-2024
+
+01-01-2025
+
+midada
+
+2024-039
+
 25-06-2019
 
 01-01-2020
@@ -1017,6 +1212,14 @@ midada
 
 2022-045
 
+19-11-2024
+
+01-01-2025
+
+midada
+
+2024-039
+
 25-06-2019
 
 01-01-2020
@@ -1040,6 +1243,14 @@ midada
 midada
 
 2022-045
+
+19-11-2024
+
+01-01-2025
+
+midada
+
+2024-039
 
 15-12-2015
 
@@ -1065,40 +1276,28 @@ midada
 
 2019-008
 
-16-03-2021
-
-01-01-2022
-
-midada
-
-2021-012
-
-13-12-2022
-
-01-01-2023
-
-midada
-
-2022-045
-
-15-12-2015
-
-01-01-2016
-
-integraziun
-
-2015-048
-
-25-06-2019
-
-01-01-2020
-
-midada
-
-2019-008
+11
 
 546.270
 Element
+Art. 3 al. 1, tabella, "5
+persunas" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "5
+persunas" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "5
+persunas" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "per
+mintga ulteriura
+persuna"
+Art. 3 al. 1, tabella, "per
+mintga ulteriura
+persuna" / ""
+Art. 3 al. 1, tabella, "per
+mintga ulteriura
+persuna" / ""
 Art. 3 al. 1, tabella, "per
 mintga ulteriura
 persuna" / ""
@@ -1136,8 +1335,21 @@ Art. 12c
 Art. 12c al. 1, c)
 Art. 12c al. 1, d)
 Art. 12d
+Titel 3.
 Art. 13
+Art. 13
+Art. 13 al. 1
 Art. 13 al. 2
+Art. 13 al. 2
+Art. 13 al. 2, a)
+Art. 13 al. 2, b)
+Art. 13 al. 2, c)
+Art. 13 al. 2, d)
+Art. 13 al. 2, e)
+Art. 14
+Art. 15
+
+12
 
 Conclus
 16-03-2021
@@ -1158,6 +1370,54 @@ Publicaziun en la CUL
 midada
 
 2022-045
+
+19-11-2024
+
+01-01-2025
+
+midada
+
+2024-039
+
+15-12-2015
+
+01-01-2016
+
+integraziun
+
+2015-048
+
+25-06-2019
+
+01-01-2020
+
+midada
+
+2019-008
+
+16-03-2021
+
+01-01-2022
+
+midada
+
+2021-012
+
+13-12-2022
+
+01-01-2023
+
+midada
+
+2022-045
+
+19-11-2024
+
+01-01-2025
+
+midada
+
+2024-039
 
 12-12-2006
 15-12-2015
@@ -1190,8 +1450,19 @@ midada
 06-02-2018
 06-02-2018
 24-01-2017
+04-02-2025
 15-12-2015
+04-02-2025
+04-02-2025
 15-12-2015
+04-02-2025
+04-02-2025
+04-02-2025
+04-02-2025
+04-02-2025
+04-02-2025
+04-02-2025
+04-02-2025
 
 01-01-2007
 01-01-2016
@@ -1224,8 +1495,19 @@ midada
 01-01-2018
 01-01-2018
 01-01-2017
+01-01-2025
 01-01-2016
+01-01-2025
+01-01-2025
 01-01-2016
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
 
 midada
 midada
@@ -1258,8 +1540,19 @@ integraziun
 midada
 integraziun
 integraziun
+integraziun
+midada dal titel
 midada dal titel
 midada
+midada
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
 
 2015-048
 2015-048
@@ -1279,7 +1572,20 @@ midada
 2018-001
 2018-001
 2017-001
+2025-021
 2015-048
+2025-021
+2025-021
 2015-048
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
 
-11
+546.270
+
+13
