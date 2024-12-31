@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2022-12-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.1/versions/3412/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.1/versions/3708/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14880"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialhilfegesetz
 
 (SHG)
 
-vom 27.09.1998 (Stand 01.12.2022)
+vom 27.09.1998 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -109,6 +109,14 @@ als Gesetz:[^2]
 
 <sup>2</sup> Die Regierung regelt in Abstimmung mit den Gemeinden die Zuständigkeiten, die Finanzierung und den Vollzug von Aufgaben des Kantons betreffend Sozialhilfe im Asylbereich.
 
+###### Art. 6a\* Fach- und Anlaufstelle Radikalisierung und Extremismus
+
+<sup>1</sup> Für Früherkennung sowie zur Beratung und Unterstützung von Jugendlichen, Erwachsenen und Fachpersonen besteht eine Fach- und Anlaufstelle Radikalisierung und Extremismus.
+
+<sup>2</sup> Die Regierung legt die zuständige Stelle fest und schliesst eine Leistungsvereinbarung ab.
+
+<sup>3</sup> Die Fach- und Anlaufstelle Radikalisierung und Extremismus steht unter der Aufsicht des Departementes des Innern.
+
 ## (2.2.) 2. Betreuende Sozialhilfe
 
 ###### Art. 7 Grundsatz
@@ -142,7 +150,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die mit dem Vollzug dieses Gesetzes betrauten Organe geben Personendaten, einschliesslich besonders schützenswerter Personendaten, im Einzelfall ohne Einwilligung der betroffenen Person bekannt, wenn:
 
-- a) die Daten für den Empfänger zur Erfüllung seiner gesetzlichen Aufgabe unentbehrlich sind und
+- a)\* die Daten für die Empfängerin oder den Empfänger zur Erfüllung der gesetzlichen Aufgabe unentbehrlich sind und
 - b) die Bekanntgabe dazu dient, die soziale oder berufliche Integration zu fördern, und
 - c) der Bekanntgabe keine überwiegenden Interessen entgegenstehen.
 
@@ -150,7 +158,7 @@ als Gesetz:[^2]
 
 ###### Art. 9 Anspruch a) Grundsatz\*
 
-<sup>1</sup> Wer für seinen Lebensunterhalt nicht hinreichend oder nicht rechtzeitig aus eigenen Mitteln aufkommen kann, hat Anspruch auf finanzielle Sozialhilfe.
+<sup>1</sup> Wer für den eigenen Lebensunterhalt nicht hinreichend oder nicht rechtzeitig aus eigenen Mitteln aufkommen kann, hat Anspruch auf finanzielle Sozialhilfe.\*
 
 <sup>1<sup>bis</sup></sup> Der Anspruch auf finanzielle Sozialhilfe fällt dahin, wenn der Nachweis der Bedürftigkeit nicht erbracht wird.\*
 
@@ -194,7 +202,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die finanzielle Sozialhilfe deckt das soziale Existenzminimum unter Berücksichtigung der Lebenssituation der hilfebedürftigen Person. Sie wird so bemessen, dass die hilfebedürftige Person die laufenden Bedürfnisse für den Lebensunterhalt aus eigenen Mitteln decken kann. Schulden können berücksichtigt werden, wenn dadurch eine bestehende oder drohende Notlage behoben oder vermieden werden kann.\*
 
-<sup>1<sup>bis</sup></sup> Die Bemessung orientiert sich an den Richtlinien der St.Gallischen Konferenz der Sozialhilfe. Die Regierung erklärt diese Richtlinien für allgemein verbindlich, wenn sie von der Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten anerkannt sind und:\*
+<sup>1<sup>bis</sup></sup> Die Bemessung orientiert sich an den Richtlinien der St.Gallischen Konferenz der Sozialhilfe. Die Regierung erklärt diese Richtlinien für allgemein verbindlich, wenn sie vom Verband St.Galler Gemeindepräsidien anerkannt sind und:\*
 
 - a) wenigstens zwei Drittel der Räte der politischen Gemeinden dies beantragen oder
 - b) die Räte von politischen Gemeinden, die zusammen wenigstens zwei Drittel der Wohnbevölkerung des Kantons umfassen, dies beantragen oder
@@ -235,7 +243,7 @@ als Gesetz:[^2]
 - b) geeignet sind, die Hilfebedürftigkeit zu beseitigen oder zu mildern, oder
 - c) geeignet sind, die Selbsthilfe der hilfebedürftigen Person und ihrer Familienangehörigen sowie ihre soziale und berufliche Integration zu fördern.
 
-<sup>2</sup> Wer sein Kind selbst betreut, kann während sechs Monaten seit der Geburt nicht zur Annahme einer Arbeit oder zu Massnahmen zur beruflichen Integration verpflichtet werden.
+<sup>2</sup> Wer ein eigenes Kind selbst betreut, kann während sechs Monaten seit der Geburt nicht zur Annahme einer Arbeit oder zu Massnahmen zur beruflichen Integration verpflichtet werden.\*
 
 ###### Art. 13 Nachzahlung von Vorschüssen
 
@@ -269,7 +277,7 @@ als Gesetz:[^2]
 
 ###### Art. 16<sup>ter</sup>\* c) weitere Massnahmen zur Abklärung des Sachverhalts
 
-<sup>1</sup> Das mit dem Vollzug dieses Gesetzes betraute Organ kann ohne Ermächtigung der hilfesuchenden Person Mitarbeitende des mit dem Vollzug dieses Gesetzes betrauten Organs, die Polizei oder Dritte, insbesondere Privatdetektive, mit Abklärungen über die hilfesuchende Person und ihre wirtschaftliche Situation betrauen, wenn:
+<sup>1</sup> Das mit dem Vollzug dieses Gesetzes betraute Organ kann ohne Ermächtigung der hilfesuchenden Person Mitarbeitende des mit dem Vollzug dieses Gesetzes betrauten Organs, die Polizei oder Dritte, insbesondere Privatdetektivinnen oder Privatdetektive, mit Abklärungen über die hilfesuchende Person und ihre wirtschaftliche Situation betrauen, wenn:\*
 
 - a) das mit dem Vollzug dieses Gesetzes betraute Organ begründete Zweifel an der Richtigkeit oder Vollständigkeit der Auskunft der hilfesuchenden Person hat und
 - b) die Abklärungen für die Feststellung oder Überprüfung des Anspruchs auf finanzielle Sozialhilfe notwendig sind.
@@ -306,12 +314,12 @@ als Gesetz:[^2]
 
 ###### Art. 18\* Rückerstattung a) durch die unterstützte Person 1. bei rechtmässigem Bezug
 
-<sup>1</sup> Wer für sich, für Familienangehörige, für eine Person, die mit ihm in eingetragener Partnerschaft[^11] lebt, oder für ein Kind, das in der Gemeinschaft der eingetragenen Partnerschaft lebt, finanzielle Sozialhilfe bezogen hat, erstattet diese zurück, wenn sich seine finanzielle Lage gebessert hat und die Rückerstattung zumutbar ist.
+<sup>1</sup> Wer für sich, für Familienangehörige, für eine Person, die mit ihm in eingetragener Partnerschaft[^11] lebt, oder für ein Kind, das in der Gemeinschaft der eingetragenen Partnerschaft lebt, finanzielle Sozialhilfe bezogen hat, erstattet diese zurück, wenn sich die eigene finanzielle Lage gebessert hat und die Rückerstattung zumutbar ist.\*
 
 <sup>1<sup>bis</sup></sup> Nicht zur Rückerstattung verpflichtet ist, wer:\*
 
-- a) nach der Geburt seines Kindes Sozialhilfe bezieht, wobei die Rückerstattungspflicht für sechs Monate seit Geburt des Kindes entfällt;
-- b)\* sein Kind betreut, für das kein oder ein den gebührenden Unterhalt nicht deckender Unterhaltsbeitrag festgelegt wurde;
+- a)\* nach der Geburt des eigenen Kindes Sozialhilfe bezieht, wobei die Rückerstattungspflicht für sechs Monate seit Geburt des Kindes entfällt;
+- b)\* das eigene Kind betreut, für das kein oder ein den gebührenden Unterhalt nicht deckender Unterhaltsbeitrag festgelegt wurde;
 - c) für sich während der Minderjährigkeit oder bis zum Abschluss einer in dieser Zeit begonnenen Ausbildung, längstens jedoch bis zur Vollendung des 25. Altersjahres, finanzielle Sozialhilfe bezogen hat.
 
 <sup>2</sup> Die Rückerstattung erstreckt sich nicht auf:\*
@@ -325,9 +333,9 @@ als Gesetz:[^2]
 
 <sup>1</sup> Wer unrechtmässig finanzielle Sozialhilfe erwirkt hat, erstattet diese samt Zins nach den Bestimmungen des Obligationenrechts[^12] zurück.\*
 
-###### Art. 20 b) durch Erben der unterstützten Person
+###### Art. 20 b) durch Erbinnen oder Erben der unterstützten Person\*
 
-<sup>1</sup> Erben erstatten die vom Erblasser bezogene finanzielle Sozialhilfe zurück, soweit sie aus dem Nachlass bereichert sind.
+<sup>1</sup> Erbinnen oder Erben erstatten die von der Erblasserin oder dem Erblasser bezogene finanzielle Sozialhilfe zurück, soweit sie aus dem Nachlass bereichert sind.\*
 
 ###### Art. 21 c) Verfahren
 
@@ -401,7 +409,7 @@ als Gesetz:[^2]
 
 <sup>2</sup> Nicht als stationäre Einrichtung gilt eine räumliche Einheit, die von den betroffenen Personen hauptsächlich zu Wohnzwecken im Rahmen eines Mietverhältnisses nach den Bestimmungen des Obligationenrechts[^15] genutzt wird.
 
-## (3.1.) 1<sup>bis</sup>. Stationäre Einrichtungen für Betagte und Sterbehospiz-Einrichtungen\*
+## (3.1.) 1<sup>bis</sup>. Stationäre Einrichtungen für Betagte und spezialisierte Pflegeeinrichtungen\*
 
 ###### Art. 28\* Grundsatz
 
@@ -413,21 +421,29 @@ als Gesetz:[^2]
 - b) mit Leistungsvereinbarung an die Ortsgemeinde oder an private Institutionen übertragen;
 - c) …
 
-<sup>3</sup> Der Kanton fördert die Bereitstellung eines bedarfsgerechten Angebots an Plätzen in Sterbehospiz-Einrichtungen.\*
+<sup>3</sup> Der Kanton fördert die Bereitstellung eines bedarfsgerechten Angebots an Plätzen in spezialisierten Pflegeeinrichtungen für:\*
+
+- a)\* Gerontopsychiatrie;
+- b)\* Schwerst- und komplexe Pflege;
+- c)\* spezialisierte palliative Pflege.
+
+<sup>4</sup> Er kann dazu Leistungsvereinbarungen mit öffentlichen oder privaten Institutionen abschliessen.\*
+
+<sup>5</sup> Als spezialisierte Pflegeeinrichtungen gelten auch Plätze für die spezialisierte Pflege nach Abs. 3 dieser Bestimmung in stationären Einrichtungen zur Betreuung und Pflege von Betagten.\*
 
 ###### Art. 29 Angebotsplanung\*
 
-<sup>1</sup> Die politische Gemeinde erstellt gestützt auf die Bedarfsermittlung eine Angebotsplanung für stationäre Einrichtungen zur Betreuung und Pflege von Betagten. Sie passt sie periodisch an.\*
+<sup>1</sup> Die politische Gemeinde erstellt gestützt auf die Bedarfsermittlung eine Angebotsplanung für stationäre Einrichtungen zur Betreuung und Pflege von Betagten. Der Kanton erstellt gestützt auf die Bedarfsermittlung eine Angebotsplanung für spezialisierte Pflegeeinrichtungen. Sie passen diese periodisch an.\*
 
-<sup>2</sup> In der Angebotsplanung werden Art, Grösse, Leistungsumfang und Einzugsgebiet der stationären Einrichtungen festgelegt.\*
+<sup>2</sup> In der Angebotsplanung werden Art, Grösse, Leistungsumfang und Einzugsgebiet der Einrichtungen festgelegt.\*
 
-<sup>3</sup> Die Regierung legt Planungsrichtwerte für Plätze in stationären Einrichtungen zur Betreuung und Pflege von Betagten sowie für Plätze in Sterbehospiz-Einrichtungen fest.\*
+<sup>3</sup> Die Regierung legt Planungsrichtwerte für Plätze in stationären Einrichtungen zur Betreuung und Pflege von Betagten sowie für spezialisierte Pflegeeinrichtungen fest. Das zuständige Departement führt gestützt auf die Planungsrichtwerte die Pflegeheimliste nach Art. 39 Abs. 1 Bst. e in Verbindung mit Abs. 3 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^16].\*
 
 ###### Art. 30\* …
 
 ###### Art. 30a\* Qualitätsanforderungen
 
-<sup>1</sup> Stationäre Einrichtungen für Betagte und Sterbehospiz-Einrichtungen erfüllen qualitative Mindestanforderungen an Pflege und Betreuung in stationären Einrichtungen.\*
+<sup>1</sup> Stationäre Einrichtungen für Betagte und spezialisierte Pflegeeinrichtungen erfüllen qualitative Mindestanforderungen an Pflege und Betreuung in stationären Einrichtungen.\*
 
 <sup>2</sup> Sie erfüllen die qualitativen Mindestanforderungen an Pflege und Betreuung, wenn insbesondere:
 
@@ -440,25 +456,27 @@ als Gesetz:[^2]
 - e) der Betrieb wirtschaftlich gesichert erscheint;
 - f) die interne Aufsicht sichergestellt ist.
 
+<sup>3</sup> Spezialisierte Pflegeeinrichtungen erfüllen zusätzliche Qualitätsanforderungen.\*
+
 ###### Art. 30b\* Finanzierung
 
-<sup>1</sup> Die Finanzierung der Pflegeleistungen in stationären Einrichtungen zur Betreuung und Pflege von Betagten sowie in Sterbehospiz-Einrichtungen richtet sich nach dem Gesetz über die Pflegefinanzierung vom 13. Februar 2011[^16].
+<sup>1</sup> Die Finanzierung der Pflegeleistungen in stationären Einrichtungen zur Betreuung und Pflege von Betagten sowie in spezialisierten Pflegeeinrichtungen richtet sich nach dem Gesetz über die Pflegefinanzierung vom 13. Februar 2011[^17].\*
 
-<sup>2</sup> Der Kanton leistet Beiträge an die Bereitstellung von nicht als Pflegeleistungen erfassten Betreuungsleistungen in Sterbehospiz-Einrichtungen, wenn diese als Leistungserbringer auf der Pflegeheimliste[^17] aufgeführt sind und eine Leistungsvereinbarung mit dem zuständigen Departement besteht.
+<sup>2</sup> Der Kanton leistet Beiträge an die Zusatzaufwände in spezialisierten Pflegeeinrichtungen, wenn diese als spezialisierte Leistungserbringer auf der Pflegeheimliste[^18] aufgeführt sind und eine Leistungsvereinbarung mit dem zuständigen Departement besteht.\*
 
-<sup>3</sup> Die Beitragsleistung nach Abs. 2 dieser Bestimmung wird nach Aufenthaltstagen von Personen mit Wohnsitz im Kanton St.Gallen bemessen. Das zuständige Departement legt das Verhältnis von Beitragsleistung zum anrechenbaren Nettoaufwand fest.
+<sup>3</sup> Die Beitragsleistung nach Abs. 2 dieser Bestimmung richtet sich nach Aufenthaltstagen von Personen mit Wohnsitz im Kanton St.Gallen. Die Regierung legt die Höhe der Beiträge an die Zusatzaufwände durch Verordnung fest.\*
 
-<sup>4</sup> Die Beitragsleistung nach Abs. 2 dieser Bestimmung kann auf begründeten Antrag zur Deckung von Debitorenverlusten erhöht werden, die der Einrichtung trotz gebotener Sorgfalt entstanden sind.
+<sup>4</sup> Die Beitragsleistung nach Abs. 2 dieser Bestimmung kann für Leistungserbringer der spezialisierten palliativen Pflege nach Art. 28 Abs. 3 Bst. c dieses Erlasses auf begründeten Antrag zur Deckung von Debitorenverlusten erhöht werden, die der Einrichtung trotz gebotener Sorgfalt entstanden sind.\*
 
 ###### Art. 31\* …
 
 ###### Art. 32\* Private Betagten- und Pflegeheime a) Betriebsbewilligung
 
-<sup>1</sup> Wer ein privates Betagten- oder Pflegeheim mit mehr als fünf Plätzen betreibt, bedarf einer Betriebsbewilligung des zuständigen Departementes[^18], soweit keine Leistungsvereinbarung nach Art. 28 Abs. 2 Bst. b dieses Gesetzes vorliegt.
+<sup>1</sup> Wer ein privates Betagten- oder Pflegeheim mit mehr als fünf Plätzen betreibt, bedarf einer Betriebsbewilligung des zuständigen Departementes[^19], soweit keine Leistungsvereinbarung nach Art. 28 Abs. 2 Bst. b dieses Gesetzes vorliegt.
 
 ###### Art. 33\* b) Aufsicht
 
-<sup>1</sup> Die zuständige Stelle der Gemeinde beaufsichtigt die Heime, soweit eine Leistungsvereinbarung nach Art. 28 Abs. 2 Bst. b dieses Erlasses vorliegt. Die zuständige Stelle des Kantons beaufsichtigt die übrigen Heime.\*
+<sup>1</sup> Die zuständige Stelle der Gemeinde beaufsichtigt die Heime, soweit eine Leistungsvereinbarung nach Art. 28 Abs. 2 Bst. b dieses Erlasses vorliegt. Die zuständige Stelle des Kantons beaufsichtigt die übrigen Heime und die in der Pflegeheimliste als spezialisierte Pflegeeinrichtungen aufgeführten Einrichtungen.\*
 
 <sup>2</sup> Die für die Aufsicht zuständige Stelle überprüft die Einhaltung der qualitativen Mindestanforderungen nach Art. 30a dieses Erlasses.\*
 
@@ -471,7 +489,7 @@ als Gesetz:[^2]
 
 ###### Art. 35 Fachkommission für Altersfragen a) Aufgaben\*
 
-<sup>1</sup> Das zuständige Departement[^19] setzt eine Fachkommission für Altersfragen ein. Vertreten sind insbesondere politische Gemeinden und stationäre Einrichtungen für Betagte.\*
+<sup>1</sup> Das zuständige Departement[^20] setzt eine Fachkommission für Altersfragen ein. Vertreten sind insbesondere politische Gemeinden und stationäre Einrichtungen für Betagte.\*
 
 <sup>2</sup> Die Fachkommission für Altersfragen:\*
 
@@ -483,6 +501,8 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die Regierung erlässt qualitative Mindestanforderungen an Pflege und Betreuung durch Verordnung.
 
+<sup>2</sup> Die Regierung legt zusätzliche Qualitätsanforderungen für spezialisierte Pflegeeinrichtungen fest. Diese umfassen insbesondere konzeptionelle Grundlagen, Qualifikation des Personals, Stellenetat und Infrastruktur.\*
+
 ## (3.2.) 2. Notunterkünfte für Opfer häuslicher Gewalt und deren Kinder\*
 
 ###### Art. 36 Grundsatz
@@ -491,8 +511,8 @@ als Gesetz:[^2]
 
 <sup>2</sup> Anrechenbar ist der Betriebsaufwand:
 
-- a)\* wenn er zur Erfüllung der Aufgaben notwendig und durch wirtschaftliche Betriebsführung gerechtfertigt ist. Massgeblich sind die anrechenbaren Aufenthaltstage nach Art. 30a des Einführungsgesetzes zur Schweizerischen Straf- und Jugendstrafprozessordnung vom 3. August 2010[^20];
-- b)\* soweit er die Einnahmen aus der Kostenbeteiligung der betroffenen Person nach Art. 16 des eidgenössischen Opferhilfegesetzes vom 23. März 2007[^21] übersteigt.
+- a)\* wenn er zur Erfüllung der Aufgaben notwendig und durch wirtschaftliche Betriebsführung gerechtfertigt ist. Massgeblich sind die anrechenbaren Aufenthaltstage nach Art. 30a des Einführungsgesetzes zur Schweizerischen Straf- und Jugendstrafprozessordnung vom 3. August 2010[^21];
+- b)\* soweit er die Einnahmen aus der Kostenbeteiligung der betroffenen Person nach Art. 16 des eidgenössischen Opferhilfegesetzes vom 23. März 2007[^22] übersteigt.
 
 <sup>3</sup> …\*
 
@@ -500,7 +520,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die Regierung anerkennt beitragsberechtigte Notunterkünfte und legt den Leistungsauftrag fest. Der Leistungsauftrag umfasst auch Opfer von Menschenhandel oder Zwangsprostitution.\*
 
-<sup>2</sup> Das zuständige Departement:[^22]
+<sup>2</sup> Das zuständige Departement:[^23]
 
 - a)\* genehmigt Budget und Betriebsrechnung;
 - b)\* bestimmt den anrechenbaren Tagessatz für Personen mit Wohnsitz ausserhalb des Kantons St.Gallen und das anrechenbare Kostgeld für Personen ohne Anspruch auf Opferhilfe. Das anrechenbare Kostgeld entspricht den durchschnittlichen Kosten für Unterkunft und Verpflegung;
@@ -526,13 +546,13 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die politische Gemeinde sorgt im Einzelfall für die Unterbringung von Kindern, Jugendlichen und Erwachsenen, die der stationären Sozialhilfe bedürfen.\*
 
-<sup>2</sup> Vorbehalten bleiben die Bestimmungen der Gesetzgebung über das Kindes- und Erwachsenenschutzrecht[^23], über die soziale Sicherung und Integration von Menschen mit Behinderung[^24], über die Suchthilfe[^25] und des Volksschulgesetzes zu den sonderpädagogischen Massnahmen[^26].\*
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen der Gesetzgebung über das Kindes- und Erwachsenenschutzrecht[^24], über die soziale Sicherung und Integration von Menschen mit Behinderung[^25], über die Suchthilfe[^26] und des Volksschulgesetzes zu den sonderpädagogischen Massnahmen[^27].\*
 
 ###### Art. 39a\* Gemischte Einrichtungen a) Begriff
 
 <sup>1</sup> Eine natürliche oder juristische Person gilt als gemischte Einrichtung, wenn sie:
 
-- a)\* wenigstens drei Personen aufnehmen kann, deren Betreuung, Pflege oder Beschäftigung nach der besonderen Gesetzgebung über Einrichtungen für Menschen mit Behinderung[^27], Betagten- und Pflegeheime[^28], Kinder- und Jugendheime[^29] oder die Aufnahme von Pflegekindern[^30] einer Bewilligung bedarf und
+- a)\* wenigstens drei Personen aufnehmen kann, deren Betreuung, Pflege oder Beschäftigung nach der besonderen Gesetzgebung über Einrichtungen für Menschen mit Behinderung[^28], Betagten- und Pflegeheime[^29], Kinder- und Jugendheime[^30] oder die Aufnahme von Pflegekindern[^31] einer Bewilligung bedarf und
 - a<sup>bis</sup>)\* Leistungen für wenigstens zwei verschiedene Zielgruppen nach Bst. a dieser Bestimmung anbietet und
 - b) nicht unter eine Bewilligungspflicht der besonderen Gesetzgebung nach Bst. a dieser Bestimmung fällt.
 
@@ -605,7 +625,7 @@ als Gesetz:[^2]
 <sup>1</sup> Das zuständige Departement anerkennt Kinder- und Jugendheime im Kanton als beitragsberechtigt, wenn sie:
 
 - a) zur Sicherstellung eines bedarfsgerechten Angebots notwendig sind;
-- b) über eine Bewilligung für Heimpflege nach der eidgenössischen Pflegekinderverordnung[^31] verfügen;
+- b) über eine Bewilligung für Heimpflege nach der eidgenössischen Pflegekinderverordnung[^32] verfügen;
 - c) einen gemeinnützigen Zweck verfolgen und ihre Mittel zweckgebunden verwenden.
 
 <sup>2</sup> Kinder- und Jugendheime, die der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE unterstellt sind, können von der Regierung als Notunterkunft für Minderjährige anerkannt werden, soweit das Angebot bedarfsgerecht ist.
@@ -650,11 +670,11 @@ als Gesetz:[^2]
 <sup>1</sup> Die zuständige politische Gemeinde trägt bei Unterbringung in ein beitragsberechtigtes Kinder- oder Jugendheim:\*
 
 - a)\* zwei Drittel der Leistungsabgeltung auf Basis der erteilten Kostenübernahmegarantie und nach Abzug der Beiträge der Unterhaltspflichtigen sowie der weiteren gesetzlichen Kostenträger;
-- b) die Beiträge der Unterhaltspflichtigen nach Art. 22 der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE[^32], wenn diese nicht leistungsfähig sind.
+- b) die Beiträge der Unterhaltspflichtigen nach Art. 22 der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE[^33], wenn diese nicht leistungsfähig sind.
 
 <sup>2</sup> Der Kanton trägt einen Drittel der pauschalierten Leistungsabgeltung oder den verbleibenden Betrag der effektiven Leistungsabgeltung einschliesslich eines allfälligen Defizits.\*
 
-<sup>3</sup> Die Kostentragung bei strafrechtlicher Unterbringung richtet sich nach der Schweizerischen Jugendstrafprozessordnung[^33].
+<sup>3</sup> Die Kostentragung bei strafrechtlicher Unterbringung richtet sich nach der Schweizerischen Jugendstrafprozessordnung[^34].
 
 ###### Art. 43a\* 2. bei anerkannten Notunterkünften für Minderjährige
 
@@ -671,11 +691,17 @@ als Gesetz:[^2]
 - c) Geltendmachung der Leistungsabgeltung gegenüber anderen Kantonen und Kostenübernahmegarantien;
 - d) Berechnung von Beiträgen der Unterhaltspflichtigen und Leistungsabgeltungen.
 
+## (4.3.) 3. Beiträge an Pilotprojekte\*
+
+###### Art. 45<sup>bis</sup>\* Integrierte Angebotsgestaltung
+
+<sup>1</sup> Die Regierung kann im Rahmen der bewilligten Kredite Beiträge an befristete Pilotprojekte ausrichten, die der Weiterentwicklung im Bereich der integrierten Angebotsgestaltung unter Einbezug ambulanter, teilstationärer und stationärer Leistungserbringer dienen.
+
 # (4<sup>bis</sup>) IV<sup>bis</sup>. Weitere Beiträge\*
 
 ###### Art. 45a\* Integrationspauschalen a) Grundsatz
 
-<sup>1</sup> Der Kanton und die politischen Gemeinden sorgen im Rahmen ihrer jeweiligen Zuständigkeiten und im Sinn der Grundsätze der Integrationsförderung[^34] für einen möglichst zielgruppenspezifischen und wirkungsvollen Einsatz der Integrationspauschalen, die der Bund nach Art. 58 Abs. 2 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration vom 16. Dezember 2005[^35] ausrichtet.
+<sup>1</sup> Der Kanton und die politischen Gemeinden sorgen im Rahmen ihrer jeweiligen Zuständigkeiten und im Sinn der Grundsätze der Integrationsförderung[^35] für einen möglichst zielgruppenspezifischen und wirkungsvollen Einsatz der Integrationspauschalen, die der Bund nach Art. 58 Abs. 2 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration vom 16. Dezember 2005[^36] ausrichtet.
 
 <sup>2</sup> Die Hauptverantwortung für die Erfüllung der Aufgaben, die mit den Integrationspauschalen finanziert werden, liegt bei den politischen Gemeinden.
 
@@ -686,7 +712,7 @@ als Gesetz:[^2]
 - a) die Verwendung der Mittel aus den Integrationspauschalen im Rahmen der bundesrechtlichen Vorgaben und der Vereinbarung nach Art. 45f dieses Erlasses;
 - b) die Berichterstattung über die Verwendung der Mittel an die zuständige Stelle des Kantons.
 
-<sup>2</sup> Sie stellen für die in ihrer Zuständigkeit liegenden Personen nach Art. 58 Abs. 2 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration vom 16. Dezember 2005[^36] eine durchgehende Fallführung, in der Regel gestützt auf einen individuellen Integrationsplan, sicher.
+<sup>2</sup> Sie stellen für die in ihrer Zuständigkeit liegenden Personen nach Art. 58 Abs. 2 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration vom 16. Dezember 2005[^37] eine durchgehende Fallführung, in der Regel gestützt auf einen individuellen Integrationsplan, sicher.
 
 <sup>3</sup> Sie beachten bei der Verwendung der Mittel aus den Integrationspauschalen die Vorgaben der Gesetzgebung über das öffentliche Beschaffungswesen, soweit diese im Rahmen der Aufgaben, die mit den Integrationspauschalen finanziert werden, anwendbar sind.
 
@@ -710,7 +736,7 @@ als Gesetz:[^2]
 
 ###### Art. 45f\* Vereinbarung
 
-<sup>1</sup> Zur Umsetzung der Bestimmungen dieses Abschnitts schliessen die Regierung und die Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten eine Vereinbarung ab. Darin werden insbesondere festgelegt:
+<sup>1</sup> Zur Umsetzung der Bestimmungen dieses Abschnitts schliessen die Regierung und der Verband St.Galler Gemeindepräsidien eine Vereinbarung ab. Darin werden insbesondere festgelegt: \*
 
 - a) grundlegende Kriterien, die Angebote erfüllen müssen, damit sie mit den Integrationspauschalen finanziert werden können;
 - b) Einzelheiten der Finanzierung, insbesondere:
@@ -726,42 +752,42 @@ als Gesetz:[^2]
 
 # (5.) V. Schlussbestimmungen
 
-###### Art. 46 [^37]
+###### Art. 46 [^38]
 
-###### Art. 47 [^38]
+###### Art. 47 [^39]
 
-###### Art. 48 [^39]
+###### Art. 48 [^40]
 
-###### Art. 49 [^40]
+###### Art. 49 [^41]
 
-###### Art. 50 [^41]
+###### Art. 50 [^42]
 
-###### Art. 51 [^42]
+###### Art. 51 [^43]
 
-###### Art. 52 [^43]
+###### Art. 52 [^44]
 
-###### Art. 53 [^44]
+###### Art. 53 [^45]
 
-###### Art. 54 [^45]
+###### Art. 54 [^46]
 
 ###### Art. 55 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Aufgehoben werden:
 
-- a) Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen in der Landwirtschaft vom 8. Juni 1953;[^46]
-- b) Gesetz über die öffentliche Fürsorge vom 18. Mai 1964;[^47]
-- c) Grossratsbeschluss über Beiträge an das Frauenhaus St.Gallen vom 14. Januar 1993;[^48]
-- d) Grossratsbeschluss über die Übergangsregelung zur Heimvereinbarung vom 8. Januar 1987.[^49]
+- a) Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen in der Landwirtschaft vom 8. Juni 1953;[^47]
+- b) Gesetz über die öffentliche Fürsorge vom 18. Mai 1964;[^48]
+- c) Grossratsbeschluss über Beiträge an das Frauenhaus St.Gallen vom 14. Januar 1993;[^49]
+- d) Grossratsbeschluss über die Übergangsregelung zur Heimvereinbarung vom 8. Januar 1987.[^50]
 
 ###### Art. 56 Übergangsbestimmungen a) laufende Unterstützung
 
-<sup>1</sup> Bei Vollzugsbeginn dieses Gesetzes laufende Unterstützung wird nach dem Gesetz über die öffentliche Fürsorge vom 18. Mai 1964[^50] ausgerichtet.
+<sup>1</sup> Bei Vollzugsbeginn dieses Gesetzes laufende Unterstützung wird nach dem Gesetz über die öffentliche Fürsorge vom 18. Mai 1964[^51] ausgerichtet.
 
 <sup>2</sup> Die Rückerstattung richtet sich nach neuem Recht. Die Frist nach Art. 21 Abs. 2 dieses Gesetzes beginnt mit dessen Vollzugsbeginn zu laufen.
 
 ###### Art. 57 b) Gemeindebeitrag an die Invalidenversicherung
 
-<sup>1</sup> Die politische Gemeinde bezahlt den Beitrag nach Art. 15 des Einführungsgesetzes zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung vom 13. Januar 1994[^51] in der Fassung vor Aufhebung durch das Sozialhilfegesetz innert vier Jahren seit Vollzugsbeginn des Sozialhilfegesetzes.
+<sup>1</sup> Die politische Gemeinde bezahlt den Beitrag nach Art. 15 des Einführungsgesetzes zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung vom 13. Januar 1994[^52] in der Fassung vor Aufhebung durch das Sozialhilfegesetz innert vier Jahren seit Vollzugsbeginn des Sozialhilfegesetzes.
 
 <sup>2</sup> Sie bestimmt Zahl und Höhe der Raten.
 
@@ -773,7 +799,7 @@ als Gesetz:[^2]
 
 <sup>2</sup> Kommt innert zwei Jahren seit Vollzugsbeginn dieses Erlasses keine Vereinbarung über die Abtretung und Entschädigung nach Abs. 1 dieser Bestimmung zustande, entscheidet das zuständige Departement.
 
-###### Art. 57b\* d) des V. Nachtrags vom 29. Januar 2019[^52]
+###### Art. 57b\* d) des V. Nachtrags vom 29. Januar 2019[^53]
 
 <sup>1</sup> Die bei Vollzugsbeginn dieses Nachtrags dem Bereich A der Interkantonalen Vereinbarung über soziale Einrichtungen IVSE unterstellten Einrichtungen gelten als beitragsberechtigte Einrichtungen nach Art. 40d dieses Erlasses.
 
@@ -789,7 +815,7 @@ als Gesetz:[^2]
 
 ###### Art. 61 Finanzreferendum
 
-<sup>1</sup> Dieses Gesetz untersteht dem obligatorischen Finanzreferendum.[^53]
+<sup>1</sup> Dieses Gesetz untersteht dem obligatorischen Finanzreferendum.[^54]
 
 nGS 33–104
 
@@ -813,6 +839,7 @@ nGS 33–104
 | Art. 6<sup>bis</sup>, Abs. 1, b) | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 6<sup>bis</sup>, Abs. 1, c) | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 6<sup>ter</sup> | eingefügt | 2019-024 | 29.01.2019 | 01.01.2019 |
+| Art. 6a | eingefügt | 2024-026 | 25.06.2024 | 01.01.2025 |
 | Art. 7, Abs. 1 | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 7, Abs. 1, a) | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 7, Abs. 1, b) | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
@@ -827,7 +854,9 @@ nGS 33–104
 | Art. 8, Abs. 2 | eingefügt | 2019-024 | 29.01.2019 | 01.04.2019 |
 | Art. 8a | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 8b | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 8b, Abs. 1, a) | geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
 | Art. 9 | Artikeltitel geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 9, Abs. 1 | geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
 | Art. 9, Abs. 1<sup>bis</sup> | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 9, Abs. 2 | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 9a | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
@@ -844,14 +873,17 @@ nGS 33–104
 | Art. 11 | Artikeltitel geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 11, Abs. 1 | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 11, Abs. 1<sup>bis</sup> | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 11, Abs. 1<sup>bis</sup> | geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
 | Art. 11, Abs. 2 | aufgehoben | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 11, Abs. 3 | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 11a | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 12a | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 12b | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 12b, Abs. 2 | geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
 | Art. 16 | Artikeltitel geändert | 2013-005 | 06.08.2013 | 01.10.2013 |
 | Art. 16<sup>bis</sup> | eingefügt | 2013-005 | 06.08.2013 | 01.10.2013 |
 | Art. 16<sup>ter</sup> | eingefügt | 2013-005 | 06.08.2013 | 01.10.2013 |
+| Art. 16<sup>ter</sup>, Abs. 1 | geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
 | Art. 17 | Artikeltitel geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 17, Abs. 1 | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 17, Abs. 1, d) | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
@@ -863,13 +895,18 @@ nGS 33–104
 | Art. 17a | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 18 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 18 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
+| Art. 18, Abs. 1 | geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
 | Art. 18, Abs. 1<sup>bis</sup> | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 18, Abs. 1<sup>bis</sup>, a) | geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
 | Art. 18, Abs. 1<sup>bis</sup>, b) | geändert | 2019-024 | 29.01.2019 | 01.04.2019 |
+| Art. 18, Abs. 1<sup>bis</sup>, b) | geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
 | Art. 18, Abs. 2 | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 18, Abs. 2, a) | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 18, Abs. 2, b) | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 18, Abs. 3 | aufgehoben | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 19, Abs. 1 | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 20 | Artikeltitel geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
+| Art. 20, Abs. 1 | geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
 | Art. 22a | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 24, Abs. 1 | geändert | 2014-037 | 28.01.2014 | 01.01.2014 |
 | Art. 24, Abs. 2 | geändert | 2014-037 | 28.01.2014 | 01.01.2014 |
@@ -879,21 +916,38 @@ nGS 33–104
 | Art. 27a | eingefügt | 2019-024 | 29.01.2019 | 01.04.2019 |
 | Art. 27b | eingefügt | 2019-024 | 29.01.2019 | 01.04.2019 |
 | Gliederungstitel 3.1. | geändert | 2019-024 | 29.01.2019 | 01.04.2019 |
+| Gliederungstitel 3.1. | geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
 | Art. 28 | geändert | 46–7 | 14.12.2010 | *keine Angabe* |
 | Art. 28, Abs. 3 | eingefügt | 2019-024 | 29.01.2019 | 01.04.2019 |
+| Art. 28, Abs. 3 | geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
+| Art. 28, Abs. 3, a) | eingefügt | 2024-051 | 24.11.2024 | 01.01.2025 |
+| Art. 28, Abs. 3, b) | eingefügt | 2024-051 | 24.11.2024 | 01.01.2025 |
+| Art. 28, Abs. 3, c) | eingefügt | 2024-051 | 24.11.2024 | 01.01.2025 |
+| Art. 28, Abs. 4 | eingefügt | 2024-051 | 24.11.2024 | 01.01.2025 |
+| Art. 28, Abs. 5 | eingefügt | 2024-051 | 24.11.2024 | 01.01.2025 |
 | Art. 29 | Artikeltitel geändert | 2019-024 | 29.01.2019 | 01.04.2019 |
 | Art. 29, Abs. 1 | geändert | 2019-024 | 29.01.2019 | 01.04.2019 |
+| Art. 29, Abs. 1 | geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
 | Art. 29, Abs. 2 | geändert | 2019-024 | 29.01.2019 | 01.04.2019 |
+| Art. 29, Abs. 2 | geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
 | Art. 29, Abs. 3 | geändert | 2019-024 | 29.01.2019 | 01.04.2019 |
+| Art. 29, Abs. 3 | geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
 | Art. 30 | aufgehoben | 43–38 | 23.09.2007 | *keine Angabe* |
 | Art. 30a | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
 | Art. 30a, Abs. 1 | geändert | 2019-024 | 29.01.2019 | 01.04.2019 |
+| Art. 30a, Abs. 1 | geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
+| Art. 30a, Abs. 3 | eingefügt | 2024-051 | 24.11.2024 | 01.01.2025 |
 | Art. 30b | eingefügt | 2019-024 | 29.01.2019 | 01.04.2019 |
+| Art. 30b, Abs. 1 | geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
+| Art. 30b, Abs. 2 | geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
+| Art. 30b, Abs. 3 | geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
+| Art. 30b, Abs. 4 | geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
 | Art. 31 | aufgehoben | 2014-028 | 28.01.2014 | 01.01.2014 |
 | Art. 32 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
 | Art. 33 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
 | Art. 33, Abs. 1 | geändert | 2014-028 | 28.01.2014 | 01.01.2014 |
 | Art. 33, Abs. 1 | geändert | 2019-024 | 29.01.2019 | 01.04.2019 |
+| Art. 33, Abs. 1 | geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
 | Art. 33, Abs. 2 | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
 | Art. 35 | Artikeltitel geändert | 2014-028 | 28.01.2014 | 01.01.2014 |
 | Art. 35, Abs. 1 | geändert | 2014-028 | 28.01.2014 | 01.01.2014 |
@@ -902,6 +956,7 @@ nGS 33–104
 | Art. 35, Abs. 2, b) | geändert | 2014-028 | 28.01.2014 | 01.01.2014 |
 | Art. 35, Abs. 2, c) | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
 | Art. 35a | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 35a, Abs. 2 | eingefügt | 2024-051 | 24.11.2024 | 01.01.2025 |
 | Gliederungstitel 3.2. | geändert | 2019-024 | 29.01.2019 | 01.01.2020 |
 | Art. 36, Abs. 1 | geändert | 2019-024 | 29.01.2019 | 01.01.2020 |
 | Art. 36, Abs. 2, a) | geändert | 2019-024 | 29.01.2019 | 01.01.2020 |
@@ -957,6 +1012,8 @@ nGS 33–104
 | Art. 44 | aufgehoben | 47–139 | 07.08.2012 | 01.01.2013 |
 | Art. 45 | geändert | 41–27 | 24.01.2006 | *keine Angabe* |
 | Art. 45, Abs. 1, b) | geändert | 2019-024 | 29.01.2019 | 01.04.2019 |
+| Gliederungstitel 4.3. | eingefügt | 2024-051 | 24.11.2024 | 01.01.2025 |
+| Art. 45<sup>bis</sup> | eingefügt | 2024-051 | 24.11.2024 | 01.01.2025 |
 | Gliederungstitel 4<sup>bis</sup> | eingefügt | 2022-060 | 15.11.2022 | 01.12.2022 |
 | Art. 45a | eingefügt | 2022-060 | 15.11.2022 | 01.12.2022 |
 | Art. 45b | eingefügt | 2022-060 | 15.11.2022 | 01.12.2022 |
@@ -964,6 +1021,7 @@ nGS 33–104
 | Art. 45d | eingefügt | 2022-060 | 15.11.2022 | 01.12.2022 |
 | Art. 45e | eingefügt | 2022-060 | 15.11.2022 | 01.12.2022 |
 | Art. 45f | eingefügt | 2022-060 | 15.11.2022 | 01.12.2022 |
+| Art. 45f, Abs. 1 | geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
 | Art. 57a | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 57b | eingefügt | 2019-024 | 29.01.2019 | 01.01.2020 |
 | Art. 58 | geändert | 41–27 | 24.01.2006 | *keine Angabe* |
@@ -1144,6 +1202,38 @@ nGS 33–104
 | 15.11.2022 | 01.12.2022 | Art. 45d | eingefügt | 2022-060 |
 | 15.11.2022 | 01.12.2022 | Art. 45e | eingefügt | 2022-060 |
 | 15.11.2022 | 01.12.2022 | Art. 45f | eingefügt | 2022-060 |
+| 25.06.2024 | 01.01.2025 | Art. 6a | eingefügt | 2024-026 |
+| 24.11.2024 | 01.01.2025 | Art. 8b, Abs. 1, a) | geändert | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 9, Abs. 1 | geändert | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 11, Abs. 1<sup>bis</sup> | geändert | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 12b, Abs. 2 | geändert | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 16<sup>ter</sup>, Abs. 1 | geändert | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 18, Abs. 1 | geändert | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 18, Abs. 1<sup>bis</sup>, a) | geändert | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 18, Abs. 1<sup>bis</sup>, b) | geändert | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 20 | Artikeltitel geändert | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 20, Abs. 1 | geändert | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Gliederungstitel 3.1. | geändert | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 28, Abs. 3 | geändert | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 28, Abs. 3, a) | eingefügt | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 28, Abs. 3, b) | eingefügt | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 28, Abs. 3, c) | eingefügt | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 28, Abs. 4 | eingefügt | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 28, Abs. 5 | eingefügt | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 29, Abs. 1 | geändert | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 29, Abs. 2 | geändert | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 29, Abs. 3 | geändert | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 30a, Abs. 1 | geändert | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 30a, Abs. 3 | eingefügt | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 30b, Abs. 1 | geändert | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 30b, Abs. 2 | geändert | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 30b, Abs. 3 | geändert | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 30b, Abs. 4 | geändert | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 33, Abs. 1 | geändert | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 35a, Abs. 2 | eingefügt | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Gliederungstitel 4.3. | eingefügt | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 45<sup>bis</sup> | eingefügt | 2024-051 |
+| 24.11.2024 | 01.01.2025 | Art. 45f, Abs. 1 | geändert | 2024-051 |
 
 [^1]: ABl 1997, 1769.
 [^2]: Abgekürzt SHG. Vom Grossen Rat erlassen am 5. Mai 1998; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 27. September 1998; in Vollzug ab 1. Januar 1999.
@@ -1160,28 +1250,28 @@ nGS 33–104
 [^13]: BG über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz) vom 24. Juni 1977, SR 851.1.
 [^14]: Departement für Inneres und Militär; Art. 22 lit. h GeschR, sGS 141.3.
 [^15]: SR 220.
-[^16]: sGS 331.2.
-[^17]: sGS 381.181.
-[^18]: Departement des Inneres; Art. 22 Bst. h GeschR, sGS 141.3.
-[^19]: Departement des Innern; Art. 22 lit. h GeschR, sGS 141.3.
-[^20]: sGS 962.1.
-[^21]: SR 312.5.
-[^22]: Departement für Inneres und Militär; Art. 22 lit. h GeschR, sGS 141.3.
-[^23]: sGS 912.5.
-[^24]: sGS 381.4.
-[^25]: sGS 311.2.
-[^26]: sGS 213.1.
-[^27]: Art. 8 des Gesetzes über die Förderung der sozialen Sicherung und Integration von Menschen mit Behinderung, sGS 381.4.
-[^28]: Art. 32 des Sozialhilfegesetzes, sGS 381.1.
-[^29]: Art. 2 der Verordnung über Kinder- und Jugendheime, sGS 912.4.
-[^30]: Art. 4 der eidgV über die Aufnahme von Pflegekindern vom 19. Oktober 1977, SR 211.222.338.
-[^31]: SR 211.222.338.
-[^32]: sGS 381.31.
-[^33]: SR 312.1.
-[^34]: Art. 53 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration vom 16. Dezember 2005, SR 142.20.
-[^35]: SR 142.20.
+[^16]: SR 832.10.
+[^17]: sGS 331.2.
+[^18]: sGS 381.181.
+[^19]: Departement des Inneres; Art. 22 Bst. h GeschR, sGS 141.3.
+[^20]: Departement des Innern; Art. 22 lit. h GeschR, sGS 141.3.
+[^21]: sGS 962.1.
+[^22]: SR 312.5.
+[^23]: Departement für Inneres und Militär; Art. 22 lit. h GeschR, sGS 141.3.
+[^24]: sGS 912.5.
+[^25]: sGS 381.4.
+[^26]: sGS 311.2.
+[^27]: sGS 213.1.
+[^28]: Art. 8 des Gesetzes über die Förderung der sozialen Sicherung und Integration von Menschen mit Behinderung, sGS 381.4.
+[^29]: Art. 32 des Sozialhilfegesetzes, sGS 381.1.
+[^30]: Art. 2 der Verordnung über Kinder- und Jugendheime, sGS 912.4.
+[^31]: Art. 4 der eidgV über die Aufnahme von Pflegekindern vom 19. Oktober 1977, SR 211.222.338.
+[^32]: SR 211.222.338.
+[^33]: sGS 381.31.
+[^34]: SR 312.1.
+[^35]: Art. 53 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration vom 16. Dezember 2005, SR 142.20.
 [^36]: SR 142.20.
-[^37]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^37]: SR 142.20.
 [^38]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^39]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^40]: Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -1190,11 +1280,12 @@ nGS 33–104
 [^43]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^44]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^45]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^46]: nGS 19–81 (sGS 373.1).
-[^47]: nGS 28–48 (sGS 381.1).
-[^48]: nGS 28–17 (sGS 382.1).
-[^49]: nGS 27–24 (sGS 387.2).
-[^50]: nGS 28–48 (sGS 381.1).
-[^51]: sGS 350.1.
-[^52]: nGS 2019-024.
-[^53]: Art. 6 RIG, sGS 125.1.
+[^46]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^47]: nGS 19–81 (sGS 373.1).
+[^48]: nGS 28–48 (sGS 381.1).
+[^49]: nGS 28–17 (sGS 382.1).
+[^50]: nGS 27–24 (sGS 387.2).
+[^51]: nGS 28–48 (sGS 381.1).
+[^52]: sGS 350.1.
+[^53]: nGS 2019-024.
+[^54]: Art. 6 RIG, sGS 125.1.
