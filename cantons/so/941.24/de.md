@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "941.24"
 title: "Verordnung zum Energiegesetz über Staatsbeiträge"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/237861/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249403/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15885"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 941.24
 Verordnung zum Energiegesetz über
 Staatsbeiträge (EnGVB)
-Vom 25. September 2012 (Stand 1. Januar 2021)
+Vom 25. September 2012 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 3, 5, 19 Absatz 2 Buchstabe b des kantonalen Energiegesetzes (EnGSO) vom 3. März 19911) sowie auf § 165 Absatz 1 Buchstabe b des
@@ -129,7 +129,7 @@ Bei einer Fristverlängerung nach § 9 Absatz 4 werden die aktuellen Fördersät
 Für die Installation von Anlagen in Bauten mit überdurchschnittlich hohem Energieverbrauch (Elektrizität und Wärme) werden keine Beiträge geleistet.
 4
 Beiträge nach § 2 dürfen unter Anrechnung von Beiträgen des Bundes
-und Dritter nach § 1 Absatz 3 50 Prozent der Gesamtaufwendungen nicht
+und Dritter nach § 1 Absatz 3 60 Prozent der Gesamtaufwendungen nicht
 übersteigen.*
 § 4
 Darlehen
@@ -210,7 +210,7 @@ Die Energiefachstelle kann die Frist nach Absatz 1 Buchstabe a in begründeten F
 § 10
 Übergangsbestimmungen
 1
-Für Gesuche, die vor dem 1. Januar 2020 eingereicht worden sind, aber
+Für Gesuche, die vor dem 1. Januar 2025 eingereicht worden sind, aber
 noch keine Beitragszusicherung rechtskräftig ist, gilt das alte Recht.*
 RRB Nr. 2012/1967 vom 25. September 2012.
 Der gegen diese Verordnung erhobene Einspruch wurde vom Kantonsrat
@@ -339,6 +339,18 @@ Anhang 1
 
 Anhang 1
 
+02.09.2024
+02.09.2024
+02.09.2024
+
+01.01.2025
+01.01.2025
+01.01.2025
+
+§ 3 Abs. 4
+§ 10 Abs. 1
+Anhang 1
+
 Änderung
 Inhalt geändert
 geändert
@@ -373,6 +385,9 @@ geändert
 geändert
 geändert
 Inhalt geändert
+Inhalt geändert
+geändert
+geändert
 Inhalt geändert
 
 GS Fundstelle
@@ -410,6 +425,9 @@ GS 2019, 26
 GS 2019, 26
 GS 2019, 26
 GS 2020, 54
+GS 2024, 23
+GS 2024, 23
+GS 2024, 23
 
 5
 
@@ -438,12 +456,14 @@ Element
 § 3 Abs. 1
 § 3 Abs. 4
 § 3 Abs. 4
+§ 3 Abs. 4
 § 4 Abs. 1
 § 4 Abs. 2
 § 4 Abs. 3
 § 6 Abs. 2
 § 9 Abs. 1, a)
 § 9 Abs. 4
+§ 10 Abs. 1
 § 10 Abs. 1
 § 10 Abs. 1
 Anhang 1
@@ -471,6 +491,7 @@ Beschluss
 29.08.2016
 29.08.2016
 17.09.2019
+02.09.2024
 29.08.2016
 29.08.2016
 29.08.2016
@@ -479,6 +500,7 @@ Beschluss
 29.08.2016
 29.08.2016
 17.09.2019
+02.09.2024
 27.10.2015
 
 Inkrafttreten
@@ -504,6 +526,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2020
+01.01.2025
 01.01.2017
 01.01.2017
 01.01.2017
@@ -512,6 +535,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2020
+01.01.2025
 01.01.2016
 
 Anhang 1
@@ -531,6 +555,12 @@ Anhang 1
 15.09.2020
 
 01.01.2021
+
+Anhang 1
+
+02.09.2024
+
+01.01.2025
 
 6
 
@@ -565,6 +595,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -593,6 +626,7 @@ GS 2016, 25
 GS 2016, 25
 GS 2016, 25
 GS 2019, 26
+GS 2024, 23
 GS 2016, 25
 GS 2016, 25
 GS 2016, 25
@@ -601,20 +635,22 @@ GS 2016, 25
 GS 2016, 25
 GS 2016, 25
 GS 2019, 26
+GS 2024, 23
 GS 2015, 50
 GS 2016, 25
 GS 2019, 26
 GS 2020, 54
+GS 2024, 23
 
 941.24
 Anhang I1)
 Neubau/Ersatzneubau
 nach Minergie-P
-•
+
 
-•
+
 
-•
+
 
 Neubau/Ersatzneubau EFH nach
 etabliertem Minergie-PStandard
@@ -629,9 +665,9 @@ CHF 40 pro m2 EBF
 
 CHF 30 pro m2 EBF
 
-ab CHF 100´000
-(alle Kategorien
-kumuliert) individuelle Förderung
+ab CHF 100´000 (alle
+Kategorien kumuliert) individuelle
+Förderung
 Plusenergiehäuser können
 Minergie-P - Häusern unter bestimmten Bedingungen fördermässig
 gleichgestellt werden.
@@ -640,134 +676,85 @@ Energetische Verbesserung der Gebäudehülle
 (Fördermöglichkeiten für bereits im
 Ausgangszustand beheizte Gebäude
 mit Baubewilligungsjahr vor 2000)
-•
+
 
-•
+
 
 Wärmedämmungen von opaken Bauteilen gegen Aussenklima
-Wärmedämmungen gegen
-Erdreich
+Wärmedämmungen gegen Erdreich
 
 CHF 40 pro m2
 
 CHF 40 pro m2
-ab CHF 100´000
-(alle Bauteile kumuliert) individuelle Förderung
+ab CHF 100´000 (alle
+Bauteile kumuliert)
+individuelle Förderung
 
+Besonders energieeffiziente Gesamtsanierungen
+(Bonus)
+…2)
 1)
+2)
 
-Anhang I Fassung vom 15. September 2020.
+Anhang I Fassung vom 2. September 2024.
+Gesamter Inhalt aufgehoben am 2. September 2024.
 
 1
 
 941.24
-Besonders energieeffiziente
-Gesamtsanierungen (Bonus)
-•
-•
-•
-•
-•
-•
-
-Sanierung EFH nach etabliertem
-Minergie-Standard
-Sanierung EFH nach etabliertem
-Minergie-P-Standard
-Sanierung MFH nach etabliertem
-Minergie-Standard
-Sanierung MFH nach etabliertem
-Minergie-P-Standard
-Sanierung Nicht-Wohnbauten nach
-etabliertem Minergie-Standard
-Sanierung Nicht-Wohnbauten nach
-etabliertem Minergie-P-Standard
-
-CHF 100 pro m2 EBF
-CHF 155 pro m2 EBF
-CHF 60 pro m2 EBF
-CHF 90 pro m2 EBF
-CHF 40 pro m2 EBF
-CHF 65 pro m2 EBF
-
-ab CHF 100´000
-(alle Kategorien kumuliert)
-individuelle
-Förderung
-Plusenergiehäuser können Minergie- und
-Minergie-P - Häusern unter bestimmten
-Bedingungen fördermässig gleichgestellt
-werden.
-
-2
-
-941.24
 Thermische Solaranlagen
-•
+
 
-Sonnenkollektoren auf/an/bei bestehenden Gebäuden
+Sonnenkollektoren auf/an/bei
+bestehenden Gebäuden
+bis 70 kW 1)
 
-CHF 1‘800 + CHF 750
-pro kW1)
+CHF 1‘800 +
+CHF 750 pro kW2)
 
 Holzenergie
-(Holzfeuerungen als Ersatz für bestehende
-Öl-, Erdgas- oder Elektroheizungen)
-•
+(Holzfeuerungen als Ersatz für bestehende Öl-, Erdgas- oder Elektroheizungen)
+
+
+Stückholzfeuerung oder
+Pelletfeuerung mit Tagesbehälter
 
 pauschal
 CHF 3'000
 pro Anlage
+
+Erstinstallation neues, wasserführendes Wärmeverteilsystem, z.B. beim
+Ersatz von direkt-elektrischen Bodenheizungen
+
 pauschal
 CHF 2'000
 pro Anlage
 als Bonus
 
-Stückholzfeuerung oder
-Pelletfeuerung mit Tagesbehälter
-
-Erstinstallation neues, wasserführendes
-Wärmeverteilsystem, z.B. beim Ersatz von
-direkt-elektrischen Bodenheizungen
-
-Automatische Holzfeuerung bis
-70 kW
-
-CHF 7‘500 +
-CHF 125 pro kWth2)
-
-Erstinstallation neues, wasserführendes
-Wärmeverteilsystem, z.B. beim Ersatz von
-direkt-elektrischen Bodenheizungen
-
-CHF 1‘600 +
-CHF 40 pro kWth als
-Bonus
+
 
 Automatische Holzfeuerung
-ab 70 kW ohne Wärmenetz
-
-CHF 10'000 +
-CHF 250 pro kWth3)
-
-•
-
-•
+bis 70 kW
 
 …4)
+
 
-•
+CHF 7‘500 +
+CHF 125 pro kWth3)
+…5)
 
-Automatische Holzfeuerung
-70 kW bis 300 kW mit Wärmenetz
-
-ab CHF 100´000
-individuelle
-Förderung
-
-CHF 10'000 +
-CHF 250 pro kWth5)
 …6)
+
+…7)
+…8)
+…9)
+
+
+
+…10)
+
+…11)
+…12)
 
 1)
 2)
@@ -775,136 +762,144 @@ CHF 250 pro kWth5)
 4)
 5)
 6)
+7)
+8)
+9)
+10)
+11)
+12)
 
+2
+
+Fassung vom 2. September 2024.
 Fassung vom 17. September 2019.
 Fassung vom 15. September 2020.
-Fassung vom 15. September 2020.
-Aufgehoben am 15. September 2020.
-Fassung vom 15. September 2020.
-Aufgehoben am 15. September 2020.
-
-3
+Aufgehoben am 2. September 2024.
+Aufgehoben am 2. September 2024.
+Aufgehoben am 2. September 2024.
+Aufgehoben am 2. September 2024.
+Aufgehoben am 15. September 2020
+Aufgehoben am 2. September 2024.
+Aufgehoben am 2. September 2024.
+Aufgehoben am 2. September 2024.
+Aufgehoben am 15. September 2020
 
 941.24
 Wärmepumpen
-(Wärmepumpen als Ersatz für bestehende
-Öl-, Erdgas- oder Elektroheizungen
+(Wärmepumpen als Ersatz für bestehende Öl-, Erdgas- oder Elektroheizungen
 oder in intelligenter Kombination)
-•
+
 
 Sole-Wasser / Wasser-Wasser
-bis 500 kWth
+bis 70 kW 1)
 
 CHF 6‘000 +
-CHF 450 pro kWth1)
+CHF 450 pro kWth2)
 
-•
+
 
-Sole-Wasser / Wasser-Wasser
-ab 500 kWth
-
-CHF 42‘400 +
-CHF 100 pro kWth
-
-Erstinstallation neues, wasserführendes
-Wärmeverteilsystem, z.B. beim Ersatz von
-direkt-elektrischen Bodenheizungen
-
-CHF 1‘600 + CHF 40
-pro kWth als Bonus
-
-Wärmepumpen Luft-Wasser
-(Wärmepumpen als Ersatz für bestehende
-Öl-, Erdgas- oder Elektroheizungen)2)
-•
-
-Luft-Wasser
-
-Erstinstallation neues, wasserführendes
-Wärmeverteilsystem, z.B. beim Ersatz von
-direkt-elektrischen Bodenheizungen
-
-1)
-2)
-3)
-
-4
-
-Fassung vom 17. September 2019.
-Fassung vom 17. September 2019.
-Fassung vom 17. September 2019.
-
-CHF 4‘000 +
-CHF 150 pro kWth3)
-CHF 1‘600 + CHF 40
-pro kWth als Bonus
-
-ab CHF 100´000
-(inkl. allfälliger
-Bonus) individuelle Förderung
-
-941.24
-Anschluss an Wärmenetz
-(Falls die bezogene Wärme hauptsächlich
-aus erneuerbaren Energien oder Abwärme kommt und der Anschluss eine
-bestehende Öl-, Erdgas- oder Elektroheizung ersetzt)
-•
-
-Einzelanschluss
-
-Bis 500 kWth:
-CHF 8‘000 +
-CHF 40 pro kWth1)
-Ab 500 kWth:
-CHF 18‘000 +
-CHF 20 pro kWth2)
-
-Erstinstallation neues, wasserführendes
-Wärmeverteilsystem, z.B. beim Ersatz
-von direkt-elektrischen Bodenheizungen
-
-CHF 1‘600 +
-CHF 40 pro kWth
-als Bonus
 …3)
 
-Neubau/Erweiterung
-Wärmenetz und
-Neubau/Erweiterung
-Wärmeerzeugungsanlage4)
-(Falls die bezogene Wärme hauptsächlich
-aus erneuerbaren Energien oder Abwärme kommt und der Anschluss eine
-bestehende Öl-, Erdgas- oder Elektroheizung ersetzt)
-•
+…4)
 
-Neubau/Erweiterung
-Wärme-/Anergienetz
-
-CHF 40 pro
-MWh/Jahr
-
-•
-
-Neubau/Erweiterung
-Wärmeerzeugungsanlage
-
-CHF 130 pro
-MWh/Jahr
-ab CHF 100´000
-individuelle Förderung
+…6)
 
 …5)
+
+…7)
+
+Wärmepumpen Luft-Wasser
+(Wärmepumpen als Ersatz für bestehende Öl-, Erdgas- oder Elektroheizungen)8)
+
+
+Luft-Wasser
+bis 15 kW 9)
+
+CHF 3‘55010)
+
+
+
+Luft-Wasser
+ab 15 kW bis 70 kW 11)
+
+CHF 1'000 +
+CHF 150 pro kWth12)
+
+…13)
+
+…14)
 
 1)
 2)
 3)
 4)
 5)
+6)
+7)
+8)
+9)
+10)
+11)
+12)
+13)
+14)
 
-Fassung vom 15. September 2020.
-Fassung vom 15. September 2020.
-Aufgehoben am 15. September 2020.
-Tabelle angefügt am 17. September 2019.
-Aufgehoben am 15. September 2020.
+Fassung vom 2. September 2024.
+Fassung vom 17. September 2019.
+Aufgehoben am 2. September 2024.
+Aufgehoben am 2. September 2024.
+Aufgehoben am 2. September 2024.
+Aufgehoben am 2. September 2024.
+Aufgehoben am 2. September 2024.
+Fassung vom 17. September 2019.
+Fassung vom 2. September 2024.
+Fassung vom 2. September 2024.
+Eingefügt am 2. September 2024.
+Eingefügt am 2. September 2024.
+Aufgehoben am 2. September 2024.
+Aufgehoben am 2. September 2024.
 
-5
+3
+
+941.24
+Anschluss an Wärmenetz
+(Falls die bezogene Wärme hauptsächlich
+aus erneuerbaren Energien oder Abwärme kommt und der Anschluss eine
+bestehende Öl-, Erdgas- oder Elektroheizung ersetzt)
+
+
+Einzelanschluss
+bis 70 kW 1)
+
+CHF 12‘000 +
+CHF 60 pro kWth 2)
+…3)
+
+…4)
+
+…5)
+…6)
+
+Neubau/Erweiterung
+Wärmenetz und
+Neubau/Erweiterung
+Wärmeerzeugunganlage
+…7)
+
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
+4
+
+Fassung vom 2. September 2024.
+Fassung vom 2. September 2024.
+Aufgehoben am 2. September 2024.
+Aufgehoben am 2. September 2024.
+Aufgehoben am 2. September 2024.
+Aufgehoben am 15. September 2020.
+Gesamter Inhalt aufgehoben am 2. September 2024.
