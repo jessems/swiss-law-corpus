@@ -3,313 +3,197 @@ jurisdiction: "GR"
 number: "500.900"
 title: "Gesetz über die Psychiatrischen Dienste Graubünden"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/244974/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263142/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8518"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-500.900
-
 Gesetz über die Psychiatrischen Dienste Graubünden
-Vom 23. Oktober 2012 (Stand 1. Januar 2021)
 
-Der Grosse Rat des Kantons Graubünden1),
-gestützt auf Art. 87 der Kantonsverfassung2),
-nach Einsicht in die Botschaft der Regierung vom 3. Juli 20123),
+Vom 23. Oktober 2012 (Stand 1. Januar 2025)
+
+Der Grosse Rat des Kantons Graubünden[^1],
+
+gestützt auf Art. 87 der Kantonsverfassung[^2],
+
+nach Einsicht in die Botschaft der Regierung vom 3. Juli 2012[^3],
+
 beschliesst:
 
-1. Allgemeine Bestimmungen
-Art. 1
-Gegenstand
-1
-Dieses Gesetz regelt Rechtsform, Aufgaben und Organisation der Psychiatrischen
-Dienste Graubünden.
-Art. 2
-Rechtsform, Name und Sitz
-1
-Unter der Bezeichnung "Psychiatrische Dienste Graubünden" besteht eine selbstständige Anstalt des kantonalen öffentlichen Rechts mit Sitz in Chur.
-Art. 3
-Auftrag
-1
-Die Psychiatrischen Dienste Graubünden stellen stationär und ergänzend ambulant
-eine sichere, wirksame, patientenbezogene, zeitgerechte und effiziente psychiatrische Versorgung der Erwachsenen, Jugendlichen und Kinder im Kanton mit chancengleichem Zugang zu den Leistungen sicher. *
-2
-Sie führen dazu psychiatrische Kliniken, eine Klinikschule, geschützte Wohn-,
-Arbeits- und Tagesstrukturplätze für Menschen mit psychischer Behinderung und erbringen den Konsiliardienst für die öffentlichen Spitäler im Kanton. *
+# 1. Allgemeine Bestimmungen
 
-1)
-2)
-3)
+###### Art. 1 Gegenstand
 
-GRP 2012/2013, 250
-BR 110.100
-Seite 535
+<sup>1</sup> Dieses Gesetz regelt Rechtsform, Aufgaben und Organisation der Psychiatrischen Dienste Graubünden.
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 2 Rechtsform, Name und Sitz
 
-1
+<sup>1</sup> Unter der Bezeichnung "Psychiatrische Dienste Graubünden" besteht eine selbstständige Anstalt des kantonalen öffentlichen Rechts mit Sitz in Chur.
 
-500.900
-3
+###### Art. 3 Auftrag
 
-Sie bieten Aus- und Weiterbildungsplätze für Assistenzärztinnen und -ärzte, für
-Berufe der Gesundheits- und Krankenpflege, für andere Berufe des Gesundheitswesens wie auch für sozialpädagogische Berufe an.
-4
-Die Psychiatrischen Dienste Graubünden können mit weiteren Aufgaben betraut
-werden.
-5
-Die Regierung legt in Absprache mit den Psychiatrischen Diensten Graubünden die
-Eigentümerziele fest.
-Art. 4
-Unternehmerische Freiheit
-1
-Die Psychiatrischen Dienste Graubünden sind in ihrer unternehmerischen Tätigkeit
-frei, soweit dies mit ihrem Auftrag und den Eigentümerzielen zu vereinbaren ist.
-2
-Sie können namentlich:
-a)
-Dienstleistungen für Dritte erbringen;
-b)
-mit andern Leistungserbringern zusammenarbeiten und gemeinsame Dienstleistungsbetriebe führen;
-c)
-sich mit Zustimmung der Regierung an Unternehmungen beteiligen.
-Art. 5
-Haftung
-1
-Der Kanton haftet nicht für die Verbindlichkeiten der Psychiatrischen Dienste
-Graubünden.
+<sup>1</sup> Die Psychiatrischen Dienste Graubünden stellen stationär und ergänzend ambulant eine sichere, wirksame, patientenbezogene, zeitgerechte und effiziente psychiatrische Versorgung der Erwachsenen, Jugendlichen und Kinder im Kanton mit chancengleichem Zugang zu den Leistungen sicher. \*
 
-2. Organisation
-Art. 6
-Organisation, Betriebs- und Rechnungsführung
-1
-Die Psychiatrischen Dienste Graubünden sind in ihrer Organisation und Betriebsführung selbstständig.
-2
-Die Rechnungsführung richtet sich nach den Vorschriften der Krankenversicherungs-, der Krankenpflege- und der Behindertenintegrationsgesetzgebung.
-Art. 7
-Aufsicht
-1
-Die Regierung ist insbesondere zuständig für:
-a)
-die Wahl der Mitglieder des Verwaltungsrates und Bezeichnung des Präsidiums und des Vizepräsidiums;
-b)
-die Wahl der Revisionsstelle;
-c)
-die Genehmigung des Jahresberichtes und der Jahresrechnung;
-d)
-die Vergütung des Verwaltungsrates.
-2
-Der Jahresbericht und die Jahresrechnung sind dem Grossen Rat zur Kenntnis zu
-bringen.
+<sup>2</sup> Sie führen dazu psychiatrische Kliniken, eine Klinikschule, geschützte Wohn-, Arbeits- und Tagesstrukturplätze für Menschen mit psychischer Behinderung und erbringen den Konsiliardienst für die öffentlichen Spitäler im Kanton. \*
 
-2
+<sup>3</sup> Sie bieten Aus- und Weiterbildungsplätze für Assistenzärztinnen und -ärzte, für Berufe der Gesundheits- und Krankenpflege, für andere Berufe des Gesundheitswesens wie auch für sozialpädagogische Berufe an.
 
-500.900
-Art. 8
-Organe
-1
-Die Organe der Psychiatrischen Dienste Graubünden sind:
-a)
-der Verwaltungsrat;
-b)
-die Direktion;
-c)
-die Revisionsstelle.
-Art. 9
-Verwaltungsrat
-1
-Der Verwaltungsrat besteht aus fünf bis sieben Mitgliedern.
-2
-Ihm obliegen insbesondere folgende Geschäfte:
-a)
-strategische Führung der Psychiatrischen Dienste Graubünden;
-b)
-Wahl und Entlassung sowie Festlegung der Vergütung der Direktion und der
-Leiterinnen oder Leiter der Unternehmenseinheiten;
-c)
-Beaufsichtigung der Direktion;
-d)
-Genehmigung des Budgets und Verabschiedung des Jahresberichts und der
-Jahresrechnung zuhanden der Regierung;
-e)
-Erlass ergänzender Bestimmungen zum Personalgesetz;
-f)
-Erlass von Bestimmungen über die Organisation und den Betrieb der Psychiatrischen Dienste Graubünden;
-g)
-Erlass ergänzender Bestimmungen zum Gesetz über die Psychiatrischen
-Dienste Graubünden.
-Art. 10
-Direktion
-1
-Der Direktion obliegt die operative Führung der Psychiatrischen Dienste Graubünden und deren Vertretung gegenüber Dritten.
-2
-Sie ist für alle Geschäfte zuständig, die keinem anderen Organ übertragen sind.
-Art. 11
-Revisionsstelle
-1
-Die Revisionsstelle prüft, ob die Buchführung und die Jahresrechnung den gesetzlichen Anforderungen entsprechen, und erstattet dem Verwaltungsrat und der Regierung Bericht.
+<sup>4</sup> Die Psychiatrischen Dienste Graubünden können mit weiteren Aufgaben betraut werden.
 
-3. Personalrechtliche Entscheide
-Art. 12
-Anfechtbarkeit
-1
-Personalrechtliche Entscheide der Leiterinnen oder Leiter von Unternehmenseinheiten können mit Verwaltungsbeschwerde bei der Direktion angefochten werden.
-2
-Personalrechtliche Entscheide der Direktion gegenüber Leiterinnen oder Leitern
-von Unternehmenseinheiten können von diesen beim Verwaltungsrat angefochten
-werden.
+<sup>5</sup> Die Regierung legt in Absprache mit den Psychiatrischen Diensten Graubünden die Eigentümerziele fest.
 
-3
+###### Art. 4 Unternehmerische Freiheit
 
-500.900
-3
+<sup>1</sup> Die Psychiatrischen Dienste Graubünden sind in ihrer unternehmerischen Tätigkeit frei, soweit dies mit ihrem Auftrag und den Eigentümerzielen zu vereinbaren ist.
 
-Die Beschwerde gegen personalrechtliche Entscheide der Direktion an den Verwaltungsrat ist nur zulässig, wenn der Weiterzug an das Verwaltungsgericht ausgeschlossen ist.
+<sup>2</sup> Sie können namentlich:
 
-4. Finanzierung
-Art. 13
-Mittel
-1
-Die zur Erfüllung der Aufgaben erforderlichen Mittel werden insbesondere aufgebracht durch:
-a)
-Entgelte für Dienstleistungen;
-b)
-Beiträge der Krankenversicherer und der Kantone gemäss Krankenversicherungs- und Krankenpflegegesetzgebung;
-c)
-Beiträge der Kantone und die Kostenbeteiligung der betreuten Personen gemäss Behindertenintegrationsgesetzgebung;
-d)
-Beiträge des Kantons in seiner Eigenschaft als Träger der Psychiatrischen
-Dienste Graubünden;
-e)
-Dotationskapital;
-f)
-Reserven;
-g)
-die Aufnahme von Darlehen und Krediten;
-h)
-Erträge aus Vermögen;
-i)
-Beiträge und Zuwendungen Dritter.
-2
-Die Beiträge gemäss Absatz 1 Litera d bemessen sich insbesondere an allfällig in
-den vereinbarten oder festgelegten Vergütungen für stationäre und ambulante Leistungen gemäss der Krankenversicherungsgesetzgebung nicht abgegoltene Anlagenutzungskosten.
-Art. 14
-Dotationskapital
-1
-Der Kanton stattet die Psychiatrischen Dienste Graubünden mit einem Dotationskapital von maximal zehn Millionen Franken aus.
-2
-Die Regierung beschliesst auf Antrag der Psychiatrischen Dienste Graubünden die
-Höhe des für eine wirtschaftliche Betriebsführung erforderlichen Dotationskapitals.
-Bei einer Reduktion des Dotationskapitals ist auf dem Rückzahlungsbetrag ein Zuschlag auf der Basis des Eigenkapitals zu leisten.
-3
-Das Dotationskapital ist marktkonform zu verzinsen.
-Art. 15
-Reserven
-1
-Jahresgewinne sind zur Abdeckung künftiger Verluste den Reserven zuzuweisen
-und zweckgebunden für den Geschäftsbereich zu verwenden, in dem sie entstanden
-sind.
+- a) Dienstleistungen für Dritte erbringen;
+- b) mit andern Leistungserbringern zusammenarbeiten und gemeinsame Dienstleistungsbetriebe führen;
+- c) sich mit Zustimmung der Regierung an Unternehmungen beteiligen.
 
-4
+###### Art. 5 Haftung
 
-500.900
-5. Rechtsbeziehungen
-Art. 16
-Anwendbares Recht
-1
-Die Rechtsbeziehungen zwischen den Psychiatrischen Diensten Graubünden und
-ihren Nutzerinnen und Nutzern richten sich nach den Bestimmungen des Privatrechts.
+<sup>1</sup> Der Kanton haftet nicht für die Verbindlichkeiten der Psychiatrischen Dienste Graubünden.
 
-6. Schlussbestimmungen
-Art. 17
-Baurecht
-1
-Der Kanton räumt den Psychiatrischen Diensten Graubünden an den zur Erfüllung
-des ihnen erteilten Auftrages notwendigen Grundstücken der psychiatrischen Kliniken Waldhaus und Beverin, der Heimzentren Montalin und Rothenbrunnen sowie
-der Arbeits- und Beschäftigungsstätten Chur und Rothenbrunnen ein selbstständiges
-und dauerndes Baurecht ein. Das Baurecht wird für die Dauer von 50 Jahren begründet. Es kann von den Vertragsparteien verlängert werden. Das Baurecht ist nicht zu
-verzinsen.
-2
-Er überträgt den Psychiatrischen Diensten alle Gebäude und Anlagen auf den
-Grundstücken gemäss Absatz 1 in Form einer Sacheinlage entschädigungslos zu bedingtem Eigentum.
-3
-Die Regierung regelt vertraglich mit den Psychiatrischen Diensten Graubünden die
-Rahmenbedingungen des Baurechts und der Nutzung sowie des Unterhalts der Gebäude und Anlagen wie auch die Beteiligung des Kantons an einem allfälligen Ver kauf der Gebäude und Anlagen.
-Art. 18
-Aufhebung bisherigen Rechts
-1
-Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Organisation der
-Kantonalen Psychiatrischen Dienste und Wohnheime für psychisch behinderte Menschen des Kantons Graubünden vom 10. Juni 2001 aufgehoben.
-Art. 19
-Referendum, Inkrafttreten
-1
-Dieses Gesetz untersteht dem fakultativen Referendum4).
-2
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens5) dieses Gesetzes.
+# 2. Organisation
 
-4)
-5)
+###### Art. 6 Organisation, Betriebs- und Rechnungsführung
 
-Die Referendumsfrist ist am 30. Januar 2013 unbenutzt abgelaufen.
-Mit RB vom 11. Februar 2013 rückwirkend auf den 1. Januar 2013 in Kraft gesetzt.
+<sup>1</sup> Die Psychiatrischen Dienste Graubünden sind in ihrer Organisation und Betriebsführung selbstständig.
 
-5
+<sup>2</sup> Die Rechnungsführung richtet sich nach den Vorschriften der Krankenversicherungs-, der Krankenpflege- und der Behindertenintegrationsgesetzgebung.
 
-500.900
+###### Art. 7 Aufsicht
+
+<sup>1</sup> Die Regierung ist insbesondere zuständig für:
+
+- a) die Wahl der Mitglieder des Verwaltungsrates und Bezeichnung des Präsidiums und des Vizepräsidiums;
+- b) die Wahl der Revisionsstelle;
+- c) die Genehmigung des Jahresberichtes und der Jahresrechnung;
+- d) die Vergütung des Verwaltungsrates.
+
+<sup>2</sup> Der Jahresbericht und die Jahresrechnung sind dem Grossen Rat zur Kenntnis zu bringen.
+
+###### Art. 8 Organe
+
+<sup>1</sup> Die Organe der Psychiatrischen Dienste Graubünden sind:
+
+- a) der Verwaltungsrat;
+- b) die Direktion;
+- c) die Revisionsstelle.
+
+###### Art. 9 Verwaltungsrat
+
+<sup>1</sup> Der Verwaltungsrat besteht aus fünf bis sieben Mitgliedern.
+
+<sup>2</sup> Ihm obliegen insbesondere folgende Geschäfte:
+
+- a) strategische Führung der Psychiatrischen Dienste Graubünden;
+- b) Wahl und Entlassung sowie Festlegung der Vergütung der Direktion und der Leiterinnen oder Leiter der Unternehmenseinheiten;
+- c) Beaufsichtigung der Direktion;
+- d) Genehmigung des Budgets und Verabschiedung des Jahresberichts und der Jahresrechnung zuhanden der Regierung;
+- e) Erlass ergänzender Bestimmungen zum Personalgesetz;
+- f) Erlass von Bestimmungen über die Organisation und den Betrieb der Psychiatrischen Dienste Graubünden;
+- g) Erlass ergänzender Bestimmungen zum Gesetz über die Psychiatrischen Dienste Graubünden.
+
+###### Art. 10 Direktion
+
+<sup>1</sup> Der Direktion obliegt die operative Führung der Psychiatrischen Dienste Graubünden und deren Vertretung gegenüber Dritten.
+
+<sup>2</sup> Sie ist für alle Geschäfte zuständig, die keinem anderen Organ übertragen sind.
+
+###### Art. 11 Revisionsstelle
+
+<sup>1</sup> Die Revisionsstelle prüft, ob die Buchführung und die Jahresrechnung den gesetzlichen Anforderungen entsprechen, und erstattet dem Verwaltungsrat und der Regierung Bericht.
+
+# 3. Personalrechtliche Entscheide
+
+###### Art. 12 Anfechtbarkeit
+
+<sup>1</sup> Personalrechtliche Entscheide der Leiterinnen oder Leiter von Unternehmenseinheiten können mit Verwaltungsbeschwerde bei der Direktion angefochten werden.
+
+<sup>2</sup> Personalrechtliche Entscheide der Direktion gegenüber Leiterinnen oder Leitern von Unternehmenseinheiten können von diesen beim Verwaltungsrat angefochten werden.
+
+<sup>3</sup> Die Beschwerde gegen personalrechtliche Entscheide der Direktion an den Verwaltungsrat ist nur zulässig, wenn der Weiterzug an das Obergericht ausgeschlossen ist. \*
+
+# 4. Finanzierung
+
+###### Art. 13 Mittel
+
+<sup>1</sup> Die zur Erfüllung der Aufgaben erforderlichen Mittel werden insbesondere aufgebracht durch:
+
+- a) Entgelte für Dienstleistungen;
+- b) Beiträge der Krankenversicherer und der Kantone gemäss Krankenversicherungs- und Krankenpflegegesetzgebung;
+- c) Beiträge der Kantone und die Kostenbeteiligung der betreuten Personen gemäss Behindertenintegrationsgesetzgebung;
+- d) Beiträge des Kantons in seiner Eigenschaft als Träger der Psychiatrischen Dienste Graubünden;
+- e) Dotationskapital;
+- f) Reserven;
+- g) die Aufnahme von Darlehen und Krediten;
+- h) Erträge aus Vermögen;
+- i) Beiträge und Zuwendungen Dritter.
+
+<sup>2</sup> Die Beiträge gemäss Absatz 1 Litera d bemessen sich insbesondere an allfällig in den vereinbarten oder festgelegten Vergütungen für stationäre und ambulante Leistungen gemäss der Krankenversicherungsgesetzgebung nicht abgegoltene Anlagenutzungskosten.
+
+###### Art. 14 Dotationskapital
+
+<sup>1</sup> Der Kanton stattet die Psychiatrischen Dienste Graubünden mit einem Dotationskapital von maximal zehn Millionen Franken aus.
+
+<sup>2</sup> Die Regierung beschliesst auf Antrag der Psychiatrischen Dienste Graubünden die Höhe des für eine wirtschaftliche Betriebsführung erforderlichen Dotationskapitals. Bei einer Reduktion des Dotationskapitals ist auf dem Rückzahlungsbetrag ein Zuschlag auf der Basis des Eigenkapitals zu leisten.
+
+<sup>3</sup> Das Dotationskapital ist marktkonform zu verzinsen.
+
+###### Art. 15 Reserven
+
+<sup>1</sup> Jahresgewinne sind zur Abdeckung künftiger Verluste den Reserven zuzuweisen und zweckgebunden für den Geschäftsbereich zu verwenden, in dem sie entstanden sind.
+
+# 5. Rechtsbeziehungen
+
+###### Art. 16 Anwendbares Recht
+
+<sup>1</sup> Die Rechtsbeziehungen zwischen den Psychiatrischen Diensten Graubünden und ihren Nutzerinnen und Nutzern richten sich nach den Bestimmungen des Privatrechts.
+
+# 6. Schlussbestimmungen
+
+###### Art. 17 Baurecht
+
+<sup>1</sup> Der Kanton räumt den Psychiatrischen Diensten Graubünden an den zur Erfüllung des ihnen erteilten Auftrages notwendigen Grundstücken der psychiatrischen Kliniken Waldhaus und Beverin, der Heimzentren Montalin und Rothenbrunnen sowie der Arbeits- und Beschäftigungsstätten Chur und Rothenbrunnen ein selbstständiges und dauerndes Baurecht ein. Das Baurecht wird für die Dauer von 50 Jahren begründet. Es kann von den Vertragsparteien verlängert werden. Das Baurecht ist nicht zu verzinsen.
+
+<sup>2</sup> Er überträgt den Psychiatrischen Diensten alle Gebäude und Anlagen auf den Grundstücken gemäss Absatz 1 in Form einer Sacheinlage entschädigungslos zu bedingtem Eigentum.
+
+<sup>3</sup> Die Regierung regelt vertraglich mit den Psychiatrischen Diensten Graubünden die Rahmenbedingungen des Baurechts und der Nutzung sowie des Unterhalts der Gebäude und Anlagen wie auch die Beteiligung des Kantons an einem allfälligen Verkauf der Gebäude und Anlagen.
+
+###### Art. 18 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Organisation der Kantonalen Psychiatrischen Dienste und Wohnheime für psychisch behinderte Menschen des Kantons Graubünden vom 10. Juni 2001 aufgehoben.
+
+###### Art. 19 Referendum, Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum[^4].
+
+<sup>2</sup> Die Regierung bestimmt den Zeitpunkt des Inkrafttretens[^5] dieses Gesetzes.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-23.10.2012
-30.08.2017
-26.08.2020
 
-6
-
-Inkrafttreten
-01.01.2013
-01.01.2018
-01.01.2021
-
-Element
-Erlass
-Art. 3 Abs. 1
-Art. 3 Abs. 2
-
-Änderung
-Erstfassung
-geändert
-geändert
-
-AGS Fundstelle
-2017-050
-2020-060
-
-500.900
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 23.10.2012 | 01.01.2013 | Erlass | Erstfassung | - |
+| 30.08.2017 | 01.01.2018 | Art. 3 Abs. 1 | geändert | 2017-050 |
+| 26.08.2020 | 01.01.2021 | Art. 3 Abs. 2 | geändert | 2020-060 |
+| 14.06.2022 | 01.01.2025 | Art. 12 Abs. 3 | geändert | 2023-008 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 3 Abs. 1
-Art. 3 Abs. 2
 
-Beschluss
-23.10.2012
-30.08.2017
-26.08.2020
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.10.2012 | 01.01.2013 | Erstfassung | - |
+| Art. 3 Abs. 1 | 30.08.2017 | 01.01.2018 | geändert | 2017-050 |
+| Art. 3 Abs. 2 | 26.08.2020 | 01.01.2021 | geändert | 2020-060 |
+| Art. 12 Abs. 3 | 14.06.2022 | 01.01.2025 | geändert | 2023-008 |
 
-Inkrafttreten
-01.01.2013
-01.01.2018
-01.01.2021
-
-Änderung
-Erstfassung
-geändert
-geändert
-
-AGS Fundstelle
-2017-050
-2020-060
-
-7
+[^1]: GRP 2012/2013, 250
+[^2]: BR 110.100
+[^3]: Seite 535
+[^4]: Die Referendumsfrist ist am 30. Januar 2013 unbenutzt abgelaufen.
+[^5]: Mit RB vom 11. Februar 2013 rückwirkend auf den 1. Januar 2013 in Kraft gesetzt.
