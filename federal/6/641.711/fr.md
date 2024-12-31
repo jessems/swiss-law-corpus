@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordonnance du 30 novembre 2012 sur la réduction des émissions de CO<sub>2</sub> (Ordonnance sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-856-20240101-fr-xml-20.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-856-20250101-fr-xml-13.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur la réduction des émissions de CO<sub>2</sub>
 
 (Ordonnance sur le CO<sub>2</sub>)
 
-du 30 novembre 2012 (État le 1<sup>er</sup> janvier 2024)
+du 30 novembre 2012 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -233,13 +233,13 @@ La période de crédit pour les projets ou les programmes réalisés en Suisse q
 
 <sup>6</sup> Dans le cas de projets ou de programmes qui requièrent un accompagnement scientifique, les rapports de suivi, les rapports de vérification correspondants et les résultats de l’accompagnement scientifique doivent être remis à l’OFEV chaque année. La quantification des réductions d’émissions ou du renforcement des prestations de puits de carbone doit être réévaluée chaque année.
 
-<sup>7</sup> Dans le cas de projets ou de programmes qui présentent un lien avec un objectif d’émission au sens de l’art. 67, les rapports de suivi et les rapports de vérification doivent être remis à l’OFEV chaque année, au plus tard le 31 mai de l’année suivante.
+<sup>7</sup> Dans le cas de projets et de programmes en lien avec un engagement de réduction au sens de l’art. 31 de la loi sur le CO<sub>2</sub>, les rapports de suivi et les rapports de vérification doivent être remis à l’OFEV chaque année, au plus tard le 31 août de l’année suivante. Le nombre d’attestations demandées qui concernent les installations d’un exploitant ayant pris un engagement de réduction doit être communiqué sans délai à l’exploitant ayant pris l’engagement et à l’OFEV.[^20]
 
 <sup>8</sup> Dans le cas de projets ou de programmes de stockage de carbone, quelle que soit leur durée, un rapport de suivi et un rapport de vérification doivent être remis à l’OFEV pour l’année 2030.
 
 <sup>9</sup> L’OFEV fixe les exigences formelles applicables au rapport de suivi et au rapport de vérification.
 
-###### Art. 10[^20] Délivrance des attestations
+###### Art. 10[^21] Délivrance des attestations
 
 <sup>1</sup> L’OFEV contrôle le rapport de suivi et le rapport de vérification correspondant. Il procède à d’autres examens auprès du requérant si la délivrance d’attestations le requiert.
 
@@ -253,11 +253,11 @@ La période de crédit pour les projets ou les programmes réalisés en Suisse q
 
 <sup>6</sup> Les attestations sont délivrées à hauteur de la totalité des réductions d’émissions ou du renforcement des prestations de puits de carbone prouvés chaque année.
 
-<sup>7</sup> Des attestations pour des réductions d’émissions ou le renforcement des prestations de puits de carbone qui découlent de prestations pécuniaires à fonds perdu allouées par la Confédération, les cantons ou les communes, destinées à encourager les énergies renouvelables, l’efficacité énergétique ou la protection du climat, ne sont délivrées au requérant que s’il démontre que la collectivité publique compétente ne fait pas valoir les réductions d’émissions autrement. Les réductions d’émissions réalisées grâce à l’octroi de fonds sur la base de l’art. 19 de la loi du 30 septembre 2016 sur l’énergie (LEne)[^21] ne donnent pas lieu à la délivrance d’attestations.
+<sup>7</sup> Des attestations pour des réductions d’émissions ou le renforcement des prestations de puits de carbone qui découlent de prestations pécuniaires à fonds perdu allouées par la Confédération, les cantons ou les communes, destinées à encourager les énergies renouvelables, l’efficacité énergétique ou la protection du climat, ne sont délivrées au requérant que s’il démontre que la collectivité publique compétente ne fait pas valoir les réductions d’émissions autrement. Les réductions d’émissions réalisées grâce à l’octroi de fonds sur la base de l’art. 19 de la loi du 30 septembre 2016 sur l’énergie (LEne)[^22] ne donnent pas lieu à la délivrance d’attestations.
 
 <sup>8</sup> La plus-value écologique des réductions d’émissions ou du renforcement des prestations de puits de carbone est indemnisée par le biais de la délivrance des attestations. Aucune attestation n’est délivrée si la plus-value écologique a déjà été rétribuée.
 
-###### Art. 11[^22] Modifications importantes du projet ou du programme
+###### Art. 11[^23] Modifications importantes du projet ou du programme
 
 <sup>1</sup> Les modifications importantes du projet ou du programme qui interviennent après la décision concernant l’adéquation ou la prolongation de la période de crédit doivent être communiquées à l’OFEV.
 
@@ -278,66 +278,66 @@ La modification d’un projet ou d’un programme est importante notamment dans 
 
 <sup>6</sup> Après une nouvelle validation, la période de crédit dure depuis la date d’entrée en vigueur de la modification importante jusqu’au 31 décembre 2030 au plus tard.
 
-###### Art. 11a[^23] Organismes de validation et de vérification
+###### Art. 11a[^24] Organismes de validation et de vérification
 
 <sup>1</sup>
 
 L’OFEV délivre son agrément à un organisme de validation ou de vérification qui en fait la demande si celui-ci remplit les conditions suivantes:
 
-- a. il possède des compétences techniques avérées en matière de validation ou de vérification de projets de compensation;
+- il possède des compétences techniques avérées en matière de validation ou de vérification de projets de compensation;
 - b. il applique des procédures d’assurance qualité;
 - c. il s’acquitte de ses tâches en toute indépendance.
 
 <sup>2</sup> L’OFEV ordonne des mesures si un organisme de validation ou de vérification ne remplit plus les conditions fixées à l’al. 1. Il peut retirer son agrément si les mesures ordonnées ne sont pas mises en œuvre de manière satisfaisante.
 
-## Section 5a Attestations pour les exploitants d’installations [^24]
+## Section 5a Attestations pour les exploitants d’installations [^25]
 
-###### Art. 12[^25] Attestations pour les exploitants ayant pris un engagement de réduction[^26]
+###### Art. 12[^26] Attestations pour les exploitants ayant pris un engagement de réduction[^27]
 
 <sup>1</sup>
 
-Des attestations pour des réductions d’émissions réalisées en Suisse entre 2013 et 2021 sont délivrées sur demande aux exploitants ayant pris un engagement de réduction au sens de l’art. 66, al. 1, dont l’ampleur est fixée par un objectif d’émission au sens de l’art. 67, et qui ne réalisent pas de projets ou de programmes au sens de l’art. 5 ou 5*a* permettant d’obtenir des réductions d’émissions prévues par l’objectif d’émission, si les conditions suivantes sont réunies:[^27]
+Des attestations pour des réductions d’émissions réalisées en Suisse entre 2013 et 2021 sont délivrées sur demande aux exploitants ayant pris un engagement de réduction au sens de l’art. 66, al. 1, dont l’ampleur est fixée par un objectif d’émission au sens de l’art. 67, et qui ne réalisent pas de projets ou de programmes au sens de l’art. 5 ou 5*a* permettant d’obtenir des réductions d’émissions prévues par l’objectif d’émission, si les conditions suivantes sont réunies:[^28]
 
 - a. l’exploitant peut montrer de manière crédible que l’objectif d’émission sera atteint sans prendre en compte des certificats de réduction des émissions;
-- b.[^28]
+- b.[^29]
   au cours de l’année concernée, les émissions de gaz à effet de serre des installations ont été:
   - 1. inférieures de plus de 5 % à la trajectoire de réduction au sens de l’art. 67 entre 2013 et 2020,
   - 2. inférieures de plus de 10 % à la trajectoire de réduction au sens de l’art. 67 en 2021, et
-- c. aucune prestation pécuniaire à fonds perdu de la Confédération, des cantons ou des communes, destinée à encourager les énergies renouvelables, l’efficacité énergétique ou la protection du climat, ni fonds provenant du supplément visé à l’art. 35 LEne[^29] pour de l’énergie géothermique, de la biomasse ou des déchets provenant de la biomasse n’ont été octroyés pour des mesures de réduction des émissions; sont exceptés les exploitants qui avaient déjà fait une annonce pour l’obtention de fonds de ce type avant l’entrée en vigueur de la modification du 8 octobre 2014[^30].[^31]
+- c. aucune prestation pécuniaire à fonds perdu de la Confédération, des cantons ou des communes, destinée à encourager les énergies renouvelables, l’efficacité énergétique ou la protection du climat, ni fonds provenant du supplément visé à l’art. 35 LEne[^30] pour de l’énergie géothermique, de la biomasse ou des déchets provenant de la biomasse n’ont été octroyés pour des mesures de réduction des émissions; sont exceptés les exploitants qui avaient déjà fait une annonce pour l’obtention de fonds de ce type avant l’entrée en vigueur de la modification du 8 octobre 2014[^31].[^32]
 
-<sup>1bis</sup> La demande de délivrance d’attestations doit être déposée auprès de l’OFEV au plus tard le 31 décembre 2023.[^32]
+<sup>1bis</sup> La demande de délivrance d’attestations doit être déposée auprès de l’OFEV au plus tard le 31 décembre 2023.[^33]
 
-<sup>2</sup> Les attestations pour les réductions d’émissions sont délivrées à hauteur de la différence entre la trajectoire de réduction, déduction faite du pourcentage déterminant en vertu de l’al. 1, let. b, et les émissions de gaz à effet de serre au cours de l’année concernée, et ce pour la dernière fois en 2021.[^33]
+<sup>2</sup> Les attestations pour les réductions d’émissions sont délivrées à hauteur de la différence entre la trajectoire de réduction, déduction faite du pourcentage déterminant en vertu de l’al. 1, let. b, et les émissions de gaz à effet de serre au cours de l’année concernée, et ce pour la dernière fois en 2021.[^34]
 
-<sup>3</sup> …[^34]
+<sup>3</sup> …[^35]
 
-###### Art. 12a[^35] Attestations pour les exploitants d’installations ayant conclu une convention d’objectifs concernant l’évolution de leur consommation d’énergie[^36]
+###### Art. 12a[^36] Attestations pour les exploitants d’installations ayant conclu une convention d’objectifs concernant l’évolution de leur consommation d’énergie[^37]
 
 <sup>1</sup>
 
-Les exploitants d’installations qui ont conclu une convention d’objectifs concernant l’évolution de leur consommation d’énergie avec la Confédération et qui s’engagent, en outre, à réduire leurs émissions de CO<sub>2</sub> (convention d’objectifs avec objectif d’émission), sans être pour autant exemptés de la taxe sur le CO<sub>2</sub>, se voient délivrer, sur demande, des attestations pour des réductions d’émissions réalisées en Suisse entre 2013 et 2021 si les conditions suivantes sont réunies:[^37]
+Les exploitants d’installations qui ont conclu une convention d’objectifs concernant l’évolution de leur consommation d’énergie avec la Confédération et qui s’engagent, en outre, à réduire leurs émissions de CO<sub>2</sub> (convention d’objectifs avec objectif d’émission), sans être pour autant exemptés de la taxe sur le CO<sub>2</sub>, se voient délivrer, sur demande, des attestations pour des réductions d’émissions réalisées en Suisse entre 2013 et 2021 si les conditions suivantes sont réunies:[^38]
 
 - a. la convention d’objectifs avec objectif d’émission est conforme aux exigences de l’art. 67, al. 1 à 3, et a été validée, aux frais de l’exploitant, par un organisme agréé par l’OFEV et jugée adéquate par ce dernier;
 - b. l’exploitant remet chaque année, au plus tard le 31 mai, un rapport de suivi au sens de l’art. 72;
-- c.[^38]
+- c.[^39]
   au cours des trois années précédentes, les émissions de CO<sub>2</sub> des installations ont été:
   - 1. inférieures de plus de 5 % à la trajectoire de réduction définie dans la convention d’objectifs avec objectif d’émission chaque année entre 2013 et 2020,
   - 2. inférieures de plus de 10 % à la trajectoire de réduction définie dans la convention d’objectifs avec objectif d’émission en 2021, et
-- d. aucune prestation pécuniaire à fonds perdu de la Confédération, des cantons ou des communes, destinée à encourager les énergies renouvelables, l’efficacité énergétique ou la protection du climat, ni fonds provenant du supplément visé à l’art. 35, al. 1, LEne[^39] pour de l’énergie géothermique, de la biomasse ou des déchets provenant de la biomasse n’ont été octroyés à l’exploitant pour des mesures de réduction des émissions; sont exceptés les exploitants qui avaient déjà fait une annonce pour l’obtention de fonds de ce type avant l’entrée en vigueur de la modification du 8 octobre 2014[^40].[^41]
+- d. aucune prestation pécuniaire à fonds perdu de la Confédération, des cantons ou des communes, destinée à encourager les énergies renouvelables, l’efficacité énergétique ou la protection du climat, ni fonds provenant du supplément visé à l’art. 35, al. 1, LEne[^40] pour de l’énergie géothermique, de la biomasse ou des déchets provenant de la biomasse n’ont été octroyés à l’exploitant pour des mesures de réduction des émissions; sont exceptés les exploitants qui avaient déjà fait une annonce pour l’obtention de fonds de ce type avant l’entrée en vigueur de la modification du 8 octobre 2014[^41].[^42]
 
-<sup>1bis</sup> La demande de délivrance d’attestations doit être déposée auprès de l’OFEV au plus tard le 31 décembre 2023.[^42]
+<sup>1bis</sup> La demande de délivrance d’attestations doit être déposée auprès de l’OFEV au plus tard le 31 décembre 2023.[^43]
 
 <sup>2</sup> La convention d’objectifs avec objectif d’émission validée doit être remise à l’OFEV au plus tard le 31 mai de l’année à partir de laquelle les attestations sont demandées.
 
 <sup>3</sup> Les modifications importantes et durables au sens de l’art. 73 ainsi que les changements au sens de l’art. 78 doivent être annoncés à l’OFEV. L’OFEV ordonne, si nécessaire, une nouvelle validation.
 
-<sup>4</sup> Les attestations pour les réductions d’émissions sont délivrées à hauteur de la différence entre la trajectoire de réduction, déduction faite du pourcentage déterminant en vertu de l’al. 1, let. c, et les émissions de gaz à effet de serre au cours de l’année concernée, et ce pour la dernière fois en 2021.[^43]
+<sup>4</sup> Les attestations pour les réductions d’émissions sont délivrées à hauteur de la différence entre la trajectoire de réduction, déduction faite du pourcentage déterminant en vertu de l’al. 1, let. c, et les émissions de gaz à effet de serre au cours de l’année concernée, et ce pour la dernière fois en 2021.[^44]
 
-## Section 5b Gestion des attestations et protection des données[^44]
+## Section 5b Gestion des attestations et protection des données[^45]
 
-###### Art. 13[^45] Gestion des attestations et des données
+###### Art. 13[^46] Gestion des attestations et des données
 
-<sup>1</sup> Quiconque demande la délivrance d’attestations doit simultanément indiquer à l’OFEV le compte sur lequel les attestations devront être délivrées. Les attestations sont délivrées dans le Registre des échanges de quotas d’émission (Registre) et gérées conformément aux art. 57 à 65.[^46]
+<sup>1</sup> Quiconque demande la délivrance d’attestations doit simultanément indiquer à l’OFEV le compte sur lequel les attestations devront être délivrées. Les attestations sont délivrées dans le Registre des échanges de quotas d’émission (Registre) et gérées conformément aux art. 57 à 65.[^47]
 
 <sup>2</sup>
 
@@ -346,23 +346,23 @@ Les données et documents suivants sont gérés dans une banque de données expl
 - a. le prénom, le nom et les coordonnées du requérant, de l’organisme de validation et de l’organisme de vérification;
 - b. le nombre d’attestations délivrées;
 - c. les données principales du projet ou du programme, et
-- d.[^47] la description du projet et du programme, les rapports de validation, les rapports de suivi, les rapports de vérification et les données correspondantes.
+- d.[^48] la description du projet et du programme, les rapports de validation, les rapports de suivi, les rapports de vérification et les données correspondantes.
 
 <sup>3</sup> Le titulaire d’une attestation peut consulter, sur demande, les données relatives à son attestation visées à l’al. 2, let. a et b. L’accès aux données et aux documents visés à l’al. 2, let. c et d, peut être accordé s’il ne compromet ni le secret de fabrication ni le secret d’affaires.
 
-###### Art. 14[^48] Publication d’informations concernant des projets et des programmes
+###### Art. 14[^49] Publication d’informations concernant des projets et des programmes
 
 <sup>1</sup>
 
 L’OFEV peut publier les données suivantes si elles ne compromettent ni le secret de fabrication ni le secret d’affaires:
 
-- a.[^49] la description des projets et des programmes de réduction des émissions ou de renforcement des prestations de puits de carbone;
-- b.[^50] les rapports de validation au sens de l’art. 6, al. 6;
+- a.[^50] la description des projets et des programmes de réduction des émissions ou de renforcement des prestations de puits de carbone;
+- b.[^51] les rapports de validation au sens de l’art. 6, al. 6;
 - c. les rapports de suivi au sens de l’art. 9, al. 1;
 - d. les rapports de vérification au sens de l’art. 9, al. 4;
-- e.[^51] les décisions au sens des art. 8, al. 1, et 10, al. 1<sup>bis</sup>.
+- e.[^52] les décisions au sens des art. 8, al. 1, et 10, al. 3[^53].
 
-<sup>2</sup> Avant la publication, l’OFEV remet au requérant les documents mentionnés à l’al. 1. Il demande au requérant de lui signaler les informations qui, selon lui, sont couvertes par le secret de fabrication ou le secret d’affaires.[^52]
+<sup>2</sup> Avant la publication, l’OFEV remet au requérant les documents mentionnés à l’al. 1. Il demande au requérant de lui signaler les informations qui, selon lui, sont couvertes par le secret de fabrication ou le secret d’affaires.[^54]
 
 ## Section 6 Coordination des mesures d’adaptation
 
@@ -389,41 +389,81 @@ Le rapport doit comporter les informations suivantes:
 
 <sup>3</sup> Sur demande, les cantons mettent à la disposition de l’OFEV les documents sur lesquels se fonde le rapport.
 
-# Chapitre 3[^53] Mesures visant à réduire les émissions de CO<sub>2</sub> des voitures de tourisme, des voitures de livraison et des tracteurs à sellette légers
+# Chapitre 3[^55] Mesures visant à réduire les émissions de CO2 des véhicules[^56]
 
 ## Section 1 Dispositions générales
 
-###### Art. 17[^54] Importateur
+###### Art. 17[^57]
 
-<sup>1</sup> Est considéré comme importateur au sens de l’art. 10, al. 3, de la loi sur le CO<sub>2</sub> quiconque dispose d’une attestation d’importateur délivrée par l’Office fédéral de l’énergie (OFEN) en vertu de l’art. 23, al. 4.
+###### Art. 17a[^58] Voitures de tourisme
 
-<sup>2</sup> Si aucune attestation n’a été délivrée, est considéré comme l’importateur du véhicule quiconque est inscrit en tant que tel dans le système d’information relatif à l’admission à la circulation visé à l’art. 89*a* de la loi fédérale du 19 décembre 1958 sur la circulation routière[^55].
+<sup>1</sup> Les dispositions du présent chapitre s’appliquent aux voitures de tourisme au sens de l’art. 11, al. 2, let. a, de l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers (OETV)[^59].
 
-<sup>3</sup> Si aucune attestation n’a été délivrée et que le système d’information relatif à l’admission à la circulation ne permet pas d’identifier l’importateur du véhicule, est considéré comme importateur quiconque est désigné comme tel dans la déclaration en douane.
+<sup>2</sup>
 
-###### Art. 17a[^56] Voitures de tourisme
+Elles ne s’appliquent pas:
 
-<sup>1</sup> Les dispositions du présent chapitre s’appliquent aux voitures de tourisme au sens de l’art. 11, al. 2, let. a, de l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers (OETV)[^57].
+- a. aux véhicules à usage spécial visés à l’annexe I, partie A, ch. 5, du règlement (UE) 2018/858[^60];
+- b. aux véhicules militaires visés à l’art. 4, let. a, de l’ordonnance du 11 février 2004 sur la circulation militaire (OCM)[^61] utilisés à des fins militaires.[^62]
 
-<sup>2</sup> Elles ne s’appliquent pas aux véhicules à usage spécial au sens de l’annexe I, partie A, ch. 5, du règlement (UE) 2018/858[^58].[^59]
+###### Art. 17b[^63] Voitures de livraison
 
-###### Art. 17b[^60] Voitures de livraison
+<sup>1</sup>
 
-<sup>1</sup> Les dispositions du présent chapitre s’appliquent aux voitures de livraison au sens de l’art. 11, al. 2, let. e, ch. 1, OETV dont le poids total n’excède pas 3,50 t et aux véhicules équipés d’un système de propulsion à émission nulle et dont le poids total dépasse 3,50 t mais n’excède pas 4,25 t qui, mis à part le poids, correspondent à la définition d’une voiture de livraison et dont le surplus de poids au-delà de 3,50 t n’est dû qu’au système de propulsion à émission nulle.
+Les dispositions du présent chapitre s’appliquent aux voitures de livraison suivantes:
 
-<sup>2</sup> Elles ne s’appliquent pas aux voitures de livraison dont le poids à vide est supérieur à 2,585 t, dont les émissions ont été mesurées selon la procédure ad hoc pour les voitures automobiles lourdes prévue dans le règlement (CE) n<sup>o</sup> 595/2009[^61] et dont la source de propulsion n’est pas exclusivement l’électricité ou l’hydrogène, ni aux véhicules à usage spécial au sens de l’annexe I, partie A, ch. 5, du règlement (UE) 2018/858[^62].[^63]
+- a. voitures de livraison visées à l’art. 11, al. 2, let. e, OETV[^64] dont le poids total n’excède pas 3,50 t;
+- b. véhicules équipés d’un système de propulsion à émission nulle et dont le poids total dépasse 3,50 t mais n’excède pas 4,25 t qui, mis à part le poids, correspondent à la définition d’une voiture de livraison et dont le surplus de poids au-delà de 3,50 t n’est dû qu’au système de propulsion à émission nulle.
 
-###### Art. 17c[^64] Tracteurs à sellette légers
+<sup>2</sup>
+
+Elles ne s’appliquent pas:
+
+- a. aux véhicules à usage spécial visés à l’annexe I, partie A, ch. 5, du règlement (UE) 2018/858[^65];
+- b. aux véhicules militaires visés à l’art. 4, let. a, OCM[^66] utilisés à des fins militaires.
+
+###### Art. 17c[^67] Tracteurs à sellette légers
 
 <sup>1</sup> Les dispositions du présent chapitre s’appliquent aux tracteurs à sellette au sens de l’art. 11, al. 2, let. i, OETV dont le poids total n’excède pas 3,50 t.
 
-<sup>2</sup> Elles ne s’appliquent pas aux tracteurs à sellette dont le poids à vide est supérieur à 2,585 t et dont les émissions ont été mesurées selon la procédure ad hoc pour les voitures automobiles lourdes prévue dans le règlement (CE) n<sup>o</sup> 595/2009[^65], ni aux véhicules à usage spécial au sens de l’annexe I, partie A, ch. 5, du règlement (UE) 2018/858[^66].[^67]
+<sup>2</sup>
 
-###### Art. 17d[^68] Première immatriculation
+Elles ne s’appliquent pas:
+
+- a. aux véhicules à usage spécial visés à l’annexe I, partie A, ch. 5, du règlement (UE) 2018/858[^68];
+- b. aux véhicules militaires visés à l’art. 4, let. a, OCM[^69] utilisés à des fins militaires.[^70]
+
+###### Art. 17c<sup>bis</sup>[^71] Véhicule lourd
+
+<sup>1</sup>
+
+Les dispositions du présent chapitre s’appliquent aux véhicules lourds suivants:
+
+- a.
+  camions visés à l’art. 11, al. 2, let. f, OETV[^72]:
+  - 1. avec une configuration d’essieux de 4 × 2 et un poids total supérieur à 16 t, ou
+  - 2. avec une configuration d’essieux de 6 × 2;
+- b.
+  tracteurs à sellette visés à l’art. 11, al. 2, let. i, OETV:
+  - 1. avec une configuration d’essieux de 4 × 2 et un poids total supérieur à 16 t, ou
+  - 2. avec une configuration d’essieux de 6 × 2.
+
+<sup>2</sup> Dans le cas de véhicules disposant d’une réception par type multi-étapes au sens de l’art. 3, ch. 8, du règlement (UE) 2018/858[^73], l’état déterminant est celui du véhicule de base.
+
+<sup>3</sup>
+
+Les dispositions du présent chapitre ne s’appliquent pas:
+
+- a. aux véhicules de collecte des ordures ménagères;
+- b. aux véhicules spéciaux visés à l’art. 25 OETV;
+- c. aux véhicules militaires visés à l’art. 4, let. a, OCM[^74] utilisés à des fins militaires;
+- d. aux véhicules dédouanés avant juillet 2019.
+
+###### Art. 17d[^75] Première immatriculation
 
 <sup>1</sup> Sont considérés comme des véhicules immatriculés pour la première fois en Suisse les véhicules admis pour la première fois à la circulation en Suisse et dont l’utilisation fixée dans le cadre de la première admission correspond à l’utilisation effective par les utilisateurs finaux.
 
-<sup>2</sup> Les véhicules immatriculés dans une enclave douanière au sens de l’art. 3, al. 3, de la loi du 18 mars 2005 sur les douanes (LD)[^69] ainsi qu’au Liechtenstein sont considérés comme immatriculés en Suisse. Ceux qui sont immatriculés dans une enclave douanière au sens de l’art. 3, al. 2, LD, à l’exception du Liechtenstein, sont considérés immatriculés à l’étranger.
+<sup>2</sup> Les véhicules immatriculés dans une enclave douanière au sens de l’art. 3, al. 3, de la loi du 18 mars 2005 sur les douanes (LD)[^76] ainsi qu’au Liechtenstein sont considérés comme immatriculés en Suisse. Ceux qui sont immatriculés dans une enclave douanière au sens de l’art. 3, al. 2, LD, à l’exception du Liechtenstein, sont considérés immatriculés à l’étranger.
 
 <sup>3</sup>
 
@@ -433,56 +473,47 @@ Ne sont pas réputés immatriculés pour la première fois les véhicules import
 - b.
   qui ont été immatriculés à l’étranger entre six et douze mois avant leur déclaration en douane en Suisse et qui présentent une prestation kilométrique de 5000 km ou plus:
   - 1. lors de leur déclaration en douane, ou
-  - 2. si la prestation kilométrique n’est pas recensée au moment de leur déclaration en douane, lors de leur première admission à la circulation.[^70]
+  - 2. si la prestation kilométrique n’est pas recensée au moment de leur déclaration en douane, lors de leur première admission à la circulation.[^77]
 
-<sup>4</sup> …[^71]
+<sup>4</sup> …[^78]
 
-###### Art. 17e[^72] Année de référence
+###### Art. 17e[^79] Année de référence
 
 L’année de référence est l’année civile pour laquelle l’atteinte des valeurs cibles spécifiques est vérifiée.
 
-###### Art. 17f[^73] Procédures de corrélation et d’essai applicables et valeurs cibles visées à l’art. 10, al. 1 et 2, de la loi sur le CO<sub>2</sub>
-
-<sup>1</sup>
-
-Les valeurs cibles visées à l’art. 10, al. 1 et 2, de la loi sur le CO<sub>2</sub> sont déterminées au moyen des procédures de corrélation et d’essai suivantes:
-
-- a. la procédure d’essai mondiale harmonisée pour les voitures particulières et véhicules utilitaires légers selon le règlement (UE) 2017/1151[^74] (WLTP);
-- b. les procédures de corrélation et d’essai établies à l’annexe I du règlement d’exécution (UE) 2017/1152[^75];
-- c. les procédures de corrélation et d’essai établies à l’annexe I du règlement d’exécution (UE) 2017/1153[^76].
-
-<sup>2</sup>
-
-En application des procédures de corrélation et d’essai visées à l’al. 1, les valeurs cibles suivantes correspondent à celles visées à l’art. 10, al. 1 et 2, de la loi sur le CO<sub>2</sub>:
-
-- a. pour les voitures de tourisme: 118 grammes CO<sub>2</sub>/km;
-- b. pour les voitures de livraison et les tracteurs à sellette légers: 186 grammes CO<sub>2</sub>/km.
+###### Art. 17f[^80]
 
 ## Section 2 Importateurs et constructeurs
 
-###### Art. 18[^77] Grand importateur
+###### Art. 17g[^81] Importateur
+
+<sup>1</sup> Est considéré comme importateur au sens de l’art. 11, al. 1, de la loi sur le CO<sub>2</sub> quiconque dispose d’une attestation délivrée par l’Office fédéral de l’énergie (OFEN) en vertu de l’art. 23, al. 4, ou communique à l’OFEN les données conformément à l’art. 23*a*, al. 1, let. b.
+
+<sup>2</sup> Si aucune attestation n’a été délivrée, est considéré comme l’importateur du véhicule quiconque est inscrit en tant que tel dans le système d’information relatif à l’admission à la circulation visé à l’art. 89*a* de la loi fédérale du 19 décembre 1958 sur la circulation routière[^82].
+
+<sup>3</sup> Si aucune attestation n’a été délivrée et que le système d’information relatif à l’admission à la circulation ne permet pas d’identifier l’importateur du véhicule, est considéré comme importateur quiconque est désigné comme tel dans la déclaration en douane.
+
+###### Art. 18[^83] Grand importateur
 
 <sup>1</sup>
 
 Un importateur est réputé, pour les véhicules concernés, grand importateur au cours d’une année de référence si, au 31 décembre de l’année de référence, le parc de véhicules neufs concerné comporte au moins:
 
-- a. 50 voitures de tourisme, ou
-- b. six voitures de livraison ou tracteurs à sellette légers.
+- a. 50 voitures de tourisme;
+- b. six voitures de livraison ou tracteurs à sellette légers, ou
+- c.[^84] deux véhicules lourds.
 
 <sup>2</sup> Si, l’année précédente, le parc de véhicules neufs d’un importateur comportait au moins le nombre de véhicules visés à l’al. 1, l’importateur est réputé, pour l’année de référence, provisoirement grand importateur pour les véhicules concernés.
 
-<sup>3</sup> Si, l’année précédente, le parc de véhicules neufs d’un importateur comportait moins de véhicules que ceux visés l’al. 1, l’importateur peut demander à l’OFEN d’être traité provisoirement, pour l’année de référence, comme grand importateur pour les véhicules concernés dès la date de l’approbation de la demande.[^78]
+<sup>3</sup> Si, l’année précédente, le parc de véhicules neufs d’un importateur comportait moins de véhicules que ceux visés l’al. 1, l’importateur peut demander à l’OFEN d’être traité provisoirement, pour l’année de référence, comme grand importateur pour les véhicules concernés dès la date de l’approbation de la demande.[^85]
 
 <sup>4</sup> Si, au 31 décembre de l’année de référence, il apparaît que le parc de véhicules neufs au sens des al. 2 ou 3 comporte, pour l’année de référence, moins de véhicules que ceux visés à l’al. 1, l’importateur est réputé petit importateur pour les véhicules concernés.
 
-###### Art. 19[^79]
+###### Art. 19[^86]
 
-###### Art. 20[^80] Petit importateur
+###### Art. 20[^87] Petit importateur
 
-Un importateur est réputé, pour les véhicules concernés, petit importateur au cours d’une année de référence si, au 31 décembre de l’année de référence, le parc de véhicules neufs concerné comporte moins de:
-
-- a. 50 voitures de tourisme, ou
-- b. six voitures de livraison ou tracteurs à sellette légers.
+Un importateur est réputé, pour les véhicules concernés, petit importateur au cours d’une année de référence si, au 31 décembre de l’année de référence, le parc de véhicules neufs concerné comporte moins de véhicules que ceux énumérés à l’art. 18, al. 1.
 
 ###### Art. 21 Constructeur
 
@@ -490,98 +521,194 @@ Un constructeur est soumis par analogie, pour l’année de référence, aux dis
 
 ###### Art. 22 Groupement d’émission
 
-<sup>1</sup> Les importateurs et les constructeurs qui souhaitent se réunir en un groupement d’émission doivent déposer une demande idoine auprès de l’OFEN au plus tard le 31 décembre de l’année précédant l’année de référence, pour une durée d’un à cinq ans.[^81]
+<sup>1</sup> Les importateurs et les constructeurs qui souhaitent se réunir en un groupement d’émission doivent déposer une demande idoine auprès de l’OFEN au plus tard le 31 décembre de l’année précédant l’année de référence, pour une durée d’un à cinq ans.[^88]
 
 <sup>2</sup> Le groupement d’émission doit désigner un représentant.
 
-###### Art. 22a[^82] Convention de reprise de véhicules
+###### Art. 22a[^89] Convention de reprise de véhicules
 
 <sup>1</sup> Un importateur peut convenir avec un grand importateur que celui-ci lui reprenne des véhicules, y compris toutes les obligations découlant du présent chapitre.
 
-<sup>2</sup> L’importateur ou le grand importateur annonce une telle reprise à l’OFEN avant la première immatriculation des véhicules concernés.[^83]
+<sup>2</sup> L’importateur ou le grand importateur annonce une telle reprise à l’OFEN avant la première immatriculation des véhicules concernés.[^90]
 
-<sup>3</sup> Les véhicules ne peuvent être cédés qu’une seule fois. Une cession ne peut pas être révoquée.[^84]
+<sup>3</sup> Les véhicules ne peuvent être cédés qu’une seule fois. Une cession ne peut pas être révoquée.[^91]
 
 ## Section 3 Bases de calcul
 
-###### Art. 23[^85] Obligations des importateurs
+###### Art. 23[^92] Obligations des importateurs de voitures de tourisme, de voitures de livraison et de tracteurs à sellette légers[^93]
 
-<sup>1</sup> Avant la première immatriculation, l’importateur communique à l’Office fédéral des routes (OFROU) les données requises pour l’attribution de ce véhicule et pour le calcul d’une éventuelle sanction.
+<sup>1</sup> Avant la première immatriculation d’un véhicule, l’importateur de voitures de tourisme, de voitures de livraison et de tracteurs à sellette légers communique à l’Office fédéral des routes (OFROU) les données requises pour l’attribution de ce véhicule et pour le calcul d’une éventuelle sanction.[^94]
 
 <sup>2</sup>
 
-Pour calculer l’éventuelle sanction portant sur les véhicules suivants, l’OFEN se fonde sur les données basées sur le certificat de conformité prévu aux art. 36 ou 37 du règlement (UE) 2018/858[^86] (*certificate of conformity*, COC) et non sur les données visées à l’al. 1, pour autant que le grand importateur les lui ait communiquées au plus tard le 31 janvier de l’année suivant l’année de référence:
+Pour calculer l’éventuelle sanction portant sur les véhicules suivants, l’OFEN se fonde sur les données basées sur le certificat de conformité prévu aux art. 36 ou 37 du règlement (UE) 2018/858[^95] (*certificate of conformity*, COC) et non sur les données visées à l’al. 1, pour autant que le grand importateur les lui ait communiquées au plus tard le 31 janvier de l’année suivant l’année de référence:
 
-- a. véhicules disposant d’une réception par type ou d’une fiche de données au sens des art. 3 ou 3*a* de l’ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers (ORT)[^87];
+- a. véhicules disposant d’une réception par type ou d’une fiche de données au sens des art. 3 ou 3*a* de l’ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers (ORT)[^96];
 - b. voitures de livraison et tracteurs à sellette légers disposant d’une réception par type multi-étapes au sens de l’art. 3, ch. 8, du règlement (UE) 2018/858.
 
 <sup>3</sup> Dans le cadre du contrôle des données communiquées conformément à l’al. 2, l’OFEN peut exiger que le grand importateur remette ultérieurement un duplicata ou une copie du COC.
 
 <sup>4</sup> Les petits importateurs doivent faire attester le véhicule par l’OFEN avant la première immatriculation.
 
-###### Art. 24[^88] Sources des données nécessaires au calcul de la valeur cible et des émissions moyennes de CO<sub>2</sub> du parc de véhicules neufs
+###### Art. 23a[^97] Obligations des importateurs de véhicules lourds
 
-Les données utilisées pour calculer la valeur cible spécifique et les émissions moyennes de CO<sub>2</sub> du parc de véhicules neufs doivent figurer dans un document établi par un constructeur de véhicules, une autorité étatique ou un des organes d’expertise mentionnés à l’annexe 2 ORT[^89] ou encore un organe d’expertise étranger; ce document doit équivaloir à un COC.
+<sup>1</sup>
 
-###### Art. 25[^90] Détermination des émissions de CO<sub>2</sub> d’un véhicule
+L’importateur de véhicules lourds doit communiquer à l’autorité compétente, avant la première immatriculation d’un véhicule, les données requises pour que ce véhicule lui soit attribué, à savoir:
 
-<sup>1</sup> Les émissions de CO<sub>2</sub> d’un véhicule sont déterminées au moyen des émissions établies selon le WLTP.[^91]
+- a. à l’OFROU: s’il existe pour le véhicule une réception par type ou une fiche de données au sens de l’art. 23, al. 2, let. a, ou un certificat de conformité sous forme électronique;
+- b. à l’OFEN: si aucun des documents visés à la let. a n’existe.
+
+<sup>2</sup> Il doit communiquer à l’OFEN, au plus tard le 31 mars de l’année suivant l’année de référence, les données requises pour le calcul d’une éventuelle sanction.
+
+###### Art. 24[^98] Sources des données nécessaires au calcul de la valeur cible et des émissions moyennes de CO<sub>2</sub> du parc de véhicules neufs
+
+Les données utilisées pour calculer la valeur cible spécifique et les émissions moyennes de CO<sub>2</sub> du parc de véhicules neufs doivent figurer dans un document établi par un constructeur de véhicules, une autorité étatique ou un des organes d’expertise mentionnés à l’annexe 2 ORT[^99] ou encore un organe d’expertise étranger; ce document doit équivaloir à un COC.
+
+###### Art. 25[^100] Détermination des émissions de CO<sub>2</sub> des voitures de tourisme, des voitures de livraison et des tracteurs à sellette légers[^101]
+
+<sup>1</sup> Les émissions de CO<sub>2</sub> d’une voiture de tourisme, d’une voiture de livraison ou d’un tracteur à sellette léger sont déterminées au moyen des émissions établies selon la procédure d’essai harmonisée au niveau mondial pour les véhicules légers prévue à l’annexe XXI du règlement (UE) 2017/1151[^102] (WLTP).[^103]
 
 <sup>2</sup> Les émissions de CO<sub>2</sub> des véhicules pour lesquels aucune valeur déterminée selon la procédure WLTP n’est disponible (valeurs WLTP), sont calculées selon l’annexe 4.
 
 <sup>3</sup> Lorsque les émissions de CO<sub>2</sub> ne peuvent pas être calculées conformément à l’annexe 4, on admet 350 g CO<sub>2</sub>/km pour les voitures de tourisme et 400 g CO<sub>2</sub>/km pour les voitures de livraison et les tracteurs à sellette légers.
 
-###### Art. 26[^92] Facteurs de réduction du CO<sub>2</sub> pris en compte pour les véhicules
+###### Art. 25a[^104] Détermination des émissions de CO2 d’un véhicule lourd
 
-<sup>1</sup> Si les émissions moyennes de CO<sub>2</sub> pour un parc de véhicules neufs de grands importateurs ou pour un véhicule de petits importateurs sont réduites au moyen de l’utilisation d’éco-innovations, cette réduction est prise en compte à hauteur de 7 g CO<sub>2</sub>/km au plus.
+<sup>1</sup>
+
+Les émissions de CO2 d’un véhicule lourd sont déterminées sur la base:
+
+- a. de l’attribution du véhicule à un sous-groupe de véhicules conformément à l’annexe I, ch. 1, du règlement (UE) 2019/1242[^105];
+- b. de la valeur des émissions en grammes par tonne-kilomètre (tkm), calculée conformément à l’annexe I, ch. 2.2, du règlement (UE) 2019/1242.
 
 <sup>2</sup>
 
-Les réductions de CO<sub>2</sub> obtenues au moyen d’éco-innovations qui sont attestées par le COC sont multipliées par les facteurs ci-après, le résultat étant arrondi arithmétiquement au dixième de gramme de CO<sub>2</sub>/km:
+Lorsque les émissions de CO<sub>2</sub> ne peuvent pas être déterminées conformément à l’al. 1, les valeurs d’émissions suivantes sont admises:
 
-- a. pour l’année de référence 2021: 1,9;
-- b. pour l’année de référence 2022: 1,7;
-- c. pour l’année de référence 2023: 1,5.
+- a. pour les véhicules qui ne sont pas à propulsion purement électrique: la valeur initiale du sous-groupe de véhicules correspondant multipliée par 1,1, conformément à l’annexe 4*a*, ch. 3.3;
+- b. pour les véhicules qui sont à propulsion purement électrique: 0 gramme par tkm.
 
-<sup>3</sup> Pour les véhicules pouvant être propulsés au mélange de carburants composé de gaz naturel et de biogaz, le pourcentage que représente la part biogène fixée à l’art. 12*a*, al. 2, de l’ordonnance du 1<sup>er</sup> novembre 2017 sur les exigences relatives à l’efficacité énergétique[^93] est déduit des émissions de CO<sub>2</sub>, le résultat étant arrondi arithmétiquement au dixième de gramme de CO<sub>2</sub>/km.
+## Section 4[^106] <br>Prise en compte des réductions des émissions de CO<sub>2</sub> et allègements
 
-###### Art. 27 Calcul des émissions moyennes de CO<sub>2</sub> pour les grands importateurs
+###### Art. 26 Réduction par des éco-innovations
 
-<sup>1</sup> Les émissions moyennes de CO<sub>2</sub> d’un parc de véhicules neufs d’un grand importateur sont obtenues en calculant la moyenne arithmétique des émissions de CO<sub>2</sub> de ses voitures de tourisme, voitures de livraison ou tracteurs à sellette légers immatriculés pour la première fois durant l’année de référence, arrondie à trois décimales.
+Si, dans le cas de voitures de tourisme ou de voitures de livraison et de tracteurs à sellette légers, les émissions moyennes de CO<sub>2</sub> d’un parc de véhicules neufs d’un grand importateur ou les émissions de CO<sub>2</sub> d’un véhicule d’un petit importateur sont réduites grâce à des éco-innovations, cette réduction est prise en compte à hauteur de 7 g CO<sub>2</sub>/km au plus.
 
-<sup>2</sup> S’agissant du calcul des émissions moyennes de CO<sub>2</sub> d’un parc de voitures de livraison et de tracteurs à sellettes légers neufs, seuls 95 % des véhicules présentant les émissions de CO<sub>2</sub> les plus basses sont pris en compte pour l’année de référence 2022.[^94]
+###### Art. 26a Réduction par le gaz naturel et le biogaz
+
+<sup>1</sup> Dans le cas des véhicules pouvant être propulsés par un mélange de carburants composé de gaz naturel et de biogaz, le pourcentage que représente la part biogène reconnue visée à l’art. 12*a*, al. 2, de l’ordonnance du 1<sup>er</sup> novembre 2017 sur les exigences relatives à l’efficacité énergétique[^107] est pris en compte en tant que réduction des émissions de CO<sub>2</sub>.
+
+<sup>2</sup>
+
+Le résultat est arrondi comme suit:
+
+- a. pour les voitures de tourisme, les voitures de livraison et les tracteurs à sellette légers: au centième de gramme de CO<sub>2</sub>/km;
+- b. pour les véhicules lourds: au centième de gramme de CO<sub>2</sub>/tkm.
+
+###### Art. 26b Réduction par des carburants synthétiques renouvelables
+
+<sup>1</sup> La réduction des émissions de CO<sub>2</sub> obtenue par l’utilisation de carburants synthétiques renouvelables qui est prise en compte pour déterminer les émissions moyennes de CO<sub>2</sub> d’un parc de véhicules neufs d’un grand importateur ou celles d’un véhicule d’un petit importateur se calcule conformément à l’annexe 4*b*.
+
+<sup>2</sup>
+
+Sont considérés comme des carburants synthétiques renouvelables au sens de l’art. 11*a* de la loi sur le CO<sub>2</sub> les carburants renouvelables:
+
+- a. produits en utilisant des sources d’énergie renouvelables autres que la biomasse, et
+- b. utilisés pour propulser des véhicules.
 
 <sup>3</sup>
 
-S’agissant du calcul des émissions moyennes de CO<sub>2</sub> d’un parc de voitures de tourisme neuves et d’un parc de voitures de livraison et de tracteurs à sellettes légers neufs, les véhicules dont les émissions de CO<sub>2</sub> sont inférieures à 50 g CO<sub>2</sub>/km sont pris en compte comme suit pour les années de références 2020 à 2022:[^95]
+La demande de prise en compte d’une réduction des émissions de CO<sub>2</sub> doit être déposée auprès de l’OFEN dans le délai suivant:
 
-- a. pour l’année de référence 2020: 2 fois;
-- b. pour l’année de référence 2021: 1,67 fois;
-- c. pour l’année de référence 2022: 1,33 fois.[^96]
+- a. pour les grands importateurs de voitures de tourisme, de voitures de livraison et de tracteurs à sellette légers: au plus tard le 31 janvier de l’année suivant l’année de référence;
+- b. pour les petits importateurs de voitures de tourisme, de voitures de livraison et de tracteurs à sellette légers: avant la première mise en circulation;
+- c. pour les importateurs de véhicules lourds: au plus tard le 31 mars de l’année suivant l’année de référence.
 
-<sup>4</sup> La prise en compte multiple de véhicules au sens de l’al. 3 n’est possible que jusqu’à une réduction des émissions moyennes de CO<sub>2</sub> du parc de véhicules neufs en question d’au plus 9,3 g CO<sub>2</sub>/km calculés selon la méthode WLTP. Les réductions obtenues en 2020, dont la quantité a été calculée au moyen des méthodes de mesure utilisées jusqu’à fin 2020, sont multipliées par un facteur de 1,24.[^97]
+###### Art. 26c Allègements dans le cas de véhicules à faible taux d’émission ou à émission nulle
 
-###### Art. 28[^98] Valeur cible spécifique
+<sup>1</sup>
+
+Si la part calculée conformément à l’annexe 4*c*, ch. 1.1.3, des voitures de tourisme ou des voitures de livraison et des tracteurs à sellette légers à faible taux d’émission ou à émission nulle du parc de véhicules neufs d’un grand importateur dépasse les pourcentages suivants dans les années 2025 à 2027 et 2030, une réduction égale à celle visée à l’al. 3 est effectuée lors du calcul des émissions moyennes de CO<sub>2</sub> de ce parc de véhicules neufs pour l’année de référence concernée:
+
+- a.
+  s’agissant des voitures de tourisme:
+  - 1. pour l’année de référence 2025: 23 %,
+  - 2. pour l’année de référence 2026: 24 %,
+  - 3. pour l’année de référence 2027: 25 %;
+- b.
+  s’agissant des voitures de livraison et des tracteurs à sellette légers:
+  - 1. pour l’année de référence 2025: 8 %,
+  - 2. pour l’année de référence 2026: 9 %,
+  - 3. pour l’année de référence 2027: 10 %,
+  - 4. pour l’année de référence 2030: 30 %.
+
+<sup>2</sup>
+
+Si la part des véhicules lourds à émission nulle du parc de véhicules neufs d’un grand importateur dépasse les pourcentages suivants dans les années 2025 à 2027 et 2030, une réduction égale à celle visée à l’al. 3 est effectuée lors du calcul des émissions moyennes de CO<sub>2</sub> pour l’année de référence concernée:
+
+- a. pour les années de référence 2025 à 2027: 6 %;
+- b. pour l’année de référence 2030: 10 %.
+
+<sup>3</sup>
+
+La réduction correspond au pourcentage de dépassement, mais au plus aux pourcentages suivants:
+
+- a.
+  s’agissant des voitures de tourisme:
+  - 1. pour l’année de référence 2025: 7 %,
+  - 2. pour l’année de référence 2026: 6 %,
+  - 3. pour l’année de référence 2027: 5 %;
+- b.
+  s’agissant des voitures de livraison et des tracteurs à sellette légers:
+  - 1. pour l’année de référence 2025: 7 %,
+  - 2. pour l’année de référence 2026: 6 %,
+  - 3. pour l’année de référence 2027: 5 %,
+  - 4. pour l’année de référence 2030: 5 %;
+- c. s’agissant des véhicules lourds: 3 %.
+
+## Section 5[^108] <br>Calcul des émissions de CO<sub>2</sub> et des valeurs cibles spécifiques, et calcul et perception de la sanction[^109]
+
+###### Art. 27[^110] Calcul des émissions de CO<sub>2</sub> moyennes d’un parc de véhicules neufs d’un grand importateur
+
+Les émissions moyennes de CO<sub>2</sub> d’un parc de véhicules neufs d’un grand importateur sont calculées:
+
+- a. pour un parc de véhicules neufs composé de voitures de tourisme, de voitures de livraison ou de tracteurs à sellette légers: conformément à l’annexe 4*c*, ch. 1.1;
+- b. pour un parc de véhicules neufs composé de véhicules lourds: conformément à l’annexe 4*c*, ch. 1.2.
+
+###### Art. 27a[^111] Calcul des émissions de CO<sub>2</sub> d’un véhicule lourd
+
+Les émissions de CO<sub>2</sub> d’un véhicule lourd sont calculées conformément à l’annexe 4*c*, ch. 2.
+
+###### Art. 28[^112] Valeur cible spécifique
 
 Le mode de calcul de la valeur cible spécifique pour les émissions de CO<sub>2</sub> du parc de véhicules neufs d’un grand importateur ou des différents véhicules d’un petit importateur est défini à l’annexe 4*a*.
 
 ###### Art. 29 Montants des sanctions
 
-<sup>1</sup> Le DETEC fixe à l’annexe 5 chaque année pour l’année de référence suivante les montants sur la base de l’art. 13, al. 1, de la loi sur le CO<sub>2</sub>. Il se fonde sur les montants en vigueur eu sein de l’Union européenne prévus à l’art. 8 du règlement (UE) 2019/631[^99] et sur le taux de change défini à l’al. 2.[^100]
+<sup>1</sup>
+
+Le DETEC fixe chaque année à l’annexe 5, pour l’année de référence suivante, les montants visés à l’art. 13, al. 1, de la loi sur le CO<sub>2</sub>. Pour ce faire, il se fonde sur les dispositions suivantes, en vigueur au sein de l’Union européenne:
+
+- a. pour les voitures de tourisme, les voitures de livraison et les tracteurs à sellette légers: art. 8 du règlement (UE) 2019/631[^113];
+- b. pour les véhicules lourds: art. 8 du règlement (UE) 2019/1242[^114].[^115]
 
 <sup>2</sup> La conversion en francs suisses est toujours calculée avec la moyenne du cours du jour des devises (à la vente) des douze mois précédant le 30 juin de l’année avant l’année de référence.
 
-## Section 4 Facturation et recouvrement de la sanction pour les grands importateurs
+###### Art. 30 Sanction applicable aux grands importateurs[^116]
 
-###### Art. 30 Sanction en cas de non-respect de la valeur cible spécifique
+<sup>1</sup> Si les émissions moyennes de CO<sub>2</sub> d’un parc de véhicules neufs d’un grand importateur dépassent la valeur cible spécifique, l’OFEN prononce une sanction.[^117]
 
-<sup>1</sup> Si les émissions moyennes de CO<sub>2</sub> d’un parc de véhicules neufs d’un grand importateur dépassent la valeur cible spécifique, l’OFEN prononce une sanction.[^101]
+<sup>2</sup>
 
-<sup>2</sup> Si les émissions dépassent la valeur cible spécifique, le nombre de grammes de CO<sub>2</sub>/km est arrondi au dixième de gramme inférieur lors du calcul de la sanction.
+Les émissions excédant la valeur cible spécifique sont arrondies vers le bas comme suit pour le calcul de la sanction:
 
-<sup>3</sup> Si le grand importateur ne paie pas la sanction dans les délais, il doit acquitter un intérêt moratoire. Le Département fédéral des finances (DFF) en fixe le taux.[^102]
+- a. pour les voitures de tourisme, les voitures de livraison et les tracteurs à sellette légers: au centième de gramme de CO<sub>2</sub>/km;
+- b. pour les véhicules lourds: au centième de gramme de CO<sub>2</sub>/tkm.[^118]
 
-<sup>4</sup> …[^103]
+<sup>3</sup> Si le grand importateur ne paie pas la sanction dans les délais, il doit acquitter un intérêt moratoire. Le Département fédéral des finances (DFF) en fixe le taux.[^119]
+
+<sup>4</sup> …[^120]
 
 ###### Art. 31 Acomptes trimestriels
 
@@ -593,13 +720,13 @@ Il peut facturer aux grands importateurs des acomptes trimestriels en prenant en
 
 - a. si les émissions de CO<sub>2</sub> moyennes d’un parc de véhicules neufs dépassent la valeur cible spécifique de plus de 5 g CO<sub>2</sub>/km durant l’année de référence;
 - b. si le grand importateur a son siège à l’étranger;
-- c. si le grand importateur fait l’objet de poursuites ou d’un acte de défaut de biens.[^104]
+- c. si le grand importateur fait l’objet de poursuites ou d’un acte de défaut de biens.[^121]
 
 <sup>3</sup> L’OFEN calcule le montant des acomptes en se fondant sur les données visées à l’al. 1. La facture tient compte des acomptes déjà versés.
 
-<sup>4</sup> Si les montants versés dépassent la sanction due pour l’année entière, l’OFEN rembourse la différence, intérêts compris.[^105]
+<sup>4</sup> Si les montants versés dépassent la sanction due pour l’année entière, l’OFEN rembourse la différence, intérêts compris.[^122]
 
-###### Art. 32 et 33[^106]
+###### Art. 32 et 33[^123]
 
 ###### Art. 34 Garanties
 
@@ -607,117 +734,92 @@ Il peut facturer aux grands importateurs des acomptes trimestriels en prenant en
 
 <sup>2</sup> Si l’OFEN estime que le règlement de la sanction ou des intérêts moratoires est menacé, il peut décider que l’importateur doit apporter des garanties sous forme d’un dépôt en espèces ou d’une garantie bancaire.
 
-## Section 5 Facturation et recouvrement de la sanction pour les petits importateurs
+###### Art. 35[^124] Sanction applicable aux petits importateurs[^125]
 
-###### Art. 35[^107]
+<sup>1</sup> Si les émissions de CO<sub>2</sub> d’un véhicule d’un petit importateur dépassent la valeur cible spécifique, l’OFEN prononce une sanction.[^126]
 
-<sup>1</sup> Si les émissions de CO<sub>2</sub> d’un véhicule d’un petit importateur dépassent la valeur cible spécifique, l’OFEN prononce une sanction.[^108]
-
-<sup>1bis</sup> La sanction doit être acquittée avant la première immatriculation du véhicule.[^109]
+<sup>1bis</sup> Pour les voitures de tourisme, les voitures de livraison et les tracteurs à sellette légers, la sanction doit être acquittée avant la première immatriculation du véhicule.[^127]
 
 <sup>2</sup> L’art. 30, al. 2 et 3, s’applique par analogie.
 
-<sup>3</sup> Les éventuelles sanctions prononcées pour des voitures de livraison ou des tracteurs à sellette légers sont réduites de 5 % en 2022.[^110]
+<sup>3</sup> …[^128]
 
-## Section 6 Rapport et information du public
+## Section 6 …
 
-###### Art. 36
+###### Art. 36[^129]
 
-<sup>1</sup> Le DETEC établit en 2019, puis tous les trois ans, un rapport adressé aux commissions compétentes du Conseil national et du Conseil des États sur les valeurs cibles spécifiques atteintes et l’efficacité des mesures destinées à réduire les émissions de CO<sub>2</sub> des voitures de tourisme.
+## Section 7 …
 
-<sup>2</sup> Un rapport sur les voitures de livraison et les tracteurs à sellette légers est établi pour la première fois en 2022, puis tous les trois ans.
+###### Art. 37[^130]
 
-<sup>3</sup>
-
-L’OFEN informe chaque année le public, sous une forme appropriée, de la réalisation des valeurs cibles et publie notamment les données suivantes à ce sujet:
-
-- a. le montant total des sanctions infligées et les frais administratifs;
-- b. le nombre de grands importateurs ou de groupements d’émission;
-- c. le nombre et le type de parcs de véhicules neufs.
-
-## Section 7 Utilisation du produit de la sanction prévue à l’art. 13 de la loi sur le CO<sub>2</sub>
-
-###### Art. 37
-
-<sup>1</sup> Un éventuel produit de la sanction visée à l’art. 13 de la loi sur le CO<sub>2</sub> est versé au fonds prévu par la loi fédérale du 30 septembre 2016 sur le fonds pour les routes nationales et le trafic d’agglomération[^111].[^112]
-
-<sup>2</sup> Le produit correspond aux sanctions perçues pour l’année de référence, y compris les intérêts moratoires et après déduction des frais d’exécution, des pertes sur débiteurs et des intérêts sur montants à rembourser.
-
-###### Art. 38 et 39
-
-Abrogés
+###### Art. 38 et 39[^131]
 
 # Chapitre 4 Système d’échange de quotas d’émission
 
-## Section 1 Exploitant d’installations[^113]
+## Section 1 Exploitant d’installations[^132]
 
-###### Art. 40 Exploitants d’installations[^114] tenus de participer
+###### Art. 40 Exploitants d’installations[^133] tenus de participer
 
-<sup>1</sup> Tout exploitant d’installations qui exerce une des activités visées à l’annexe 6 est tenu de participer au SEQE.[^115]
+<sup>1</sup> Tout exploitant d’installations qui exerce une des activités visées à l’annexe 6 est tenu de participer au SEQE.[^134]
 
-<sup>2</sup> Un exploitant d’installations qui souhaite démarrer une des activités visées à l’annexe 6 en informe l’OFEV au moins trois mois avant le début de l’activité.[^116]
+<sup>2</sup> Un exploitant d’installations qui souhaite démarrer une des activités visées à l’annexe 6 en informe l’OFEV au moins trois mois avant le début de l’activité.[^135]
 
-<sup>3</sup> L’annonce doit comporter des informations concernant les activités visées à l’annexe 6 et les émissions de gaz à effet de serre.[^117]
+<sup>3</sup> L’annonce doit comporter des informations concernant les activités visées à l’annexe 6 et les émissions de gaz à effet de serre.[^136]
 
-<sup>4</sup> L’OFEV peut demander toutes les informations qui lui sont nécessaires pour évaluer l’annonce.[^118]
+<sup>4</sup> L’OFEV peut demander toutes les informations qui lui sont nécessaires pour évaluer l’annonce.[^137]
 
-###### Art. 41[^119] Exemption de l’obligation de participer
+###### Art. 41[^138] Exemption de l’obligation de participer
 
 <sup>1</sup> Un exploitant d’installations au sens de l’art. 40, al. 1, peut demander jusqu’au 1<sup>er</sup> juin à être exempté de l’obligation de participer au SEQE, avec effet au début de l’année suivante, si les émissions de gaz à effet de serre des installations ont été inférieures à 25 000 tonnes d’éq.-CO<sub>2</sub> par an au cours des trois années précédentes.
 
 <sup>1bis</sup> Un exploitant d’installations au sens de l’art. 40, al. 2, qui apporte la preuve crédible que les émissions de gaz à effet de serre des installations seront durablement inférieures à 25 000 tonnes d’éq.-CO<sub>2</sub> par an peut demander à être exempté de l’obligation de participer au SEQE avec effet immédiat.
 
-<sup>1ter</sup> Un exploitant de centrales de réserve fonctionnant au gaz ou avec d’autres agents énergétiques qui produit de l’électricité et l’injecte dans le réseau dans le cadre d’un recours à la réserve d’électricité visé par l’ordonnance du 25 janvier 2023 sur une réserve d’hiver[^120] ne peut pas demander à être exempté au sens des al. 1 et 1<sup>bis</sup>.[^121]
+<sup>1ter</sup> Un exploitant de centrales de réserve fonctionnant au gaz ou avec d’autres agents énergétiques qui produit de l’électricité et l’injecte dans le réseau dans le cadre d’un recours à la réserve d’électricité visé par l’ordonnance du 25 janvier 2023 sur une réserve d’hiver[^139] ne peut pas demander à être exempté au sens des al. 1 et 1<sup>bis</sup>.[^140]
 
 <sup>2</sup> L’exploitant d’installations doit continuer de remettre un plan de suivi (art. 51) et un rapport de suivi (art. 52), sauf s’il s’est engagé à limiter les émissions de gaz à effet de serre des installations selon l’art. 31, al. 1, de la loi sur le CO<sub>2</sub>.
 
-<sup>3</sup> Si les émissions de gaz à effet de serre des installations s’élèvent à plus de 25 000 tonnes d’éq.-CO<sub>2</sub> au cours d’une année, l’exploitant devra participer au SEQE dès le début de l’année suivante. Les émissions des groupes électrogènes de secours et des installations CCF qui sont générées dans le cadre d’un recours à la réserve d’électricité visé par l’ordonnance sur une réserve d’hiver ne sont pas prises en compte.[^122]
+<sup>3</sup> Si les émissions de gaz à effet de serre des installations s’élèvent à plus de 25 000 tonnes d’éq.-CO<sub>2</sub> au cours d’une année, l’exploitant devra participer au SEQE dès le début de l’année suivante. Les émissions des groupes électrogènes de secours et des installations CCF qui sont générées dans le cadre d’un recours à la réserve d’électricité visé par l’ordonnance sur une réserve d’hiver ne sont pas prises en compte.[^141]
 
 ###### Art. 42 Participation sur demande
 
-<sup>1</sup>
+<sup>1</sup> Un exploitant d’installations peut participer sur demande au SEQE si la puissance calorifique totale de combustion des installations est d’au moins 10 mégawatts (MW).[^142]
 
-Un exploitant d’installations peut participer sur demande au SEQE si les conditions suivantes sont réunies:
+<sup>2</sup> Un exploitant d’installations qui remplira vraisemblablement pour la première fois les conditions fixées à l’al. 1 doit déposer la demande dans un délai de trois mois au moins avant de remplir ces dernières.[^143]
 
-- a. il exerce une des activités visées à l’annexe 7, et
-- b. la puissance calorifique totale de combustion des installations pour ces activités est d’au moins 10 mégawatts (MW).[^123]
-
-<sup>2</sup> Un exploitant d’installations qui remplira vraisemblablement pour la première fois les conditions fixées à l’al. 1 doit déposer la demande dans un délai de trois mois au moins avant de remplir ces dernières.[^124]
-
-<sup>2bis</sup> …[^125]
+<sup>2bis</sup> …[^144]
 
 <sup>3</sup>
 
 La demande doit contenir les informations suivantes:
 
-- a. les activités visées à l’annexe 7 qu’exerce l’exploitant d’installations;
-- b.[^126] les puissances calorifiques de combustion installées dans les installations;
-- c.[^127] les gaz à effet de serre rejetés par les installations au cours des trois années précédentes.
+- a.[^145] …
+- b.[^146] les puissances calorifiques de combustion installées dans les installations;
+- c.[^147] les gaz à effet de serre rejetés par les installations au cours des trois années précédentes.
 
 <sup>4</sup> L’OFEV peut demander toutes les informations qui lui sont nécessaires pour évaluer la demande.
 
-###### Art. 43 Installations non prises en compte[^128]
+###### Art. 43 Installations non prises en compte[^148]
 
-<sup>1</sup> Les installations des hôpitaux ne sont pas prises en compte pour déterminer si les conditions fixées aux art. 40, al. 1, ou 42, al. 1, sont remplies, ni lors du calcul de la quantité de droits d’émission que l’exploitant d’installations doit remettre chaque année à la Confédération.[^129]
+<sup>1</sup> Les installations des hôpitaux ne sont pas prises en compte pour déterminer si les conditions fixées aux art. 40, al. 1, ou 42, al. 1, sont remplies, ni lors du calcul de la quantité de droits d’émission que l’exploitant d’installations doit remettre chaque année à la Confédération.[^149]
 
 <sup>2</sup>
 
-L’exploitant d’installations peut demander que les installations suivantes ne soient pas non plus prises en compte:[^130]
+L’exploitant d’installations peut demander que les installations suivantes ne soient pas non plus prises en compte:[^150]
 
 - a. les installations utilisées exclusivement pour la recherche, le développement et le contrôle de produits et de procédés nouveaux;
-- b.[^131] les installations principalement destinées à l’élimination des déchets spéciaux au sens de l’art. 3, let. c, de l’ordonnance du 4 décembre 2015 sur les déchets (OLED)[^132].
+- b.[^151] les installations principalement destinées à l’élimination des déchets spéciaux au sens de l’art. 3, let. c, de l’ordonnance du 4 décembre 2015 sur les déchets (OLED)[^152].
 
-<sup>3</sup> La taxe sur le CO<sub>2</sub> prélevée sur des combustibles utilisés dans des installations non prises en compte n’est pas remboursée.[^133]
+<sup>3</sup> La taxe sur le CO<sub>2</sub> prélevée sur des combustibles utilisés dans des installations non prises en compte n’est pas remboursée.[^153]
 
-###### Art. 43a[^134] Sortie
+###### Art. 43a[^154] Sortie
 
 Un exploitant d’installations qui ne remplit plus de manière durable les conditions fixées aux art. 40, al. 1, ou 42, al. 1, peut demander jusqu’au 1<sup>er</sup> juin à ne plus participer au SEQE avec effet au début de l’année suivante.
 
-###### Art. 44[^135] Décision
+###### Art. 44[^155] Décision
 
 L’OFEV statue par décision sur la participation des exploitants d’installations au SEQE et sur la non-prise en compte d’installations au sens de l’art. 43.
 
-###### Art. 45[^136] Quantité maximale de droits d’émission disponibles
+###### Art. 45[^156] Quantité maximale de droits d’émission disponibles
 
 <sup>1</sup> L’OFEV calcule la quantité maximale de droits d’émission disponibles chaque année dans le SEQE pour l’ensemble des exploitants d’installations. Ce calcul se fait conformément à l’annexe 8.
 
@@ -725,7 +827,7 @@ L’OFEV statue par décision sur la participation des exploitants d’installat
 
 Il garde chaque année en réserve une part de la quantité calculée en vertu de l’al. 1 pour les exploitants d’installations suivants:
 
-- a.[^137] exploitants d’installations ayant droit à une attribution à titre gratuit de droits d’émission en vertu de l’art. 46*a*, al. 1, et
+- a.[^157] exploitants d’installations ayant droit à une attribution à titre gratuit de droits d’émission en vertu de l’art. 46*a*, al. 1, et
 - b.
   exploitants d’installations qui participent déjà au SEQE:
   - 1. s’ils mettent en service des nouveaux éléments d’attribution au sens de l’art. 46*a*, al. 2, ou
@@ -735,7 +837,7 @@ Il garde chaque année en réserve une part de la quantité calculée en vertu d
 
 La part visée à l’al. 2 s’obtient en additionnant les éléments suivants:
 
-- a.[^138] au moins 5 % des droits d’émission calculés en vertu de l’al. 1, et
+- a.[^158] au moins 5 % des droits d’émission calculés en vertu de l’al. 1, et
 - b.
   tous les droits d’émission qui ne sont plus attribués à titre gratuit en raison:
   - 1. de l’exemption de l’obligation de participer au SEQE en vertu de l’art. 41 ou d’une sortie du SEQE en vertu de l’art. 43*a*,
@@ -749,19 +851,19 @@ Si la part visée à l’al. 2 ne suffit pas pour satisfaire entièrement aux pr
 - a. les exploitants visés à l’art. 46*a* qui participent au SEQE depuis au moins une année civile complète ou dont les nouveaux éléments d’attribution sont en service depuis au moins une année civile complète;
 - b. les exploitants visés à l’art. 46*a* qui participent au SEQE depuis l’année précédente ou dont les nouveaux éléments d’attribution ont été mis en service durant l’année précédente;
 - c. les exploitants d’installations visés à l’al. 2, let. b, ch. 2;
-- d. les exploitants d’installations visés à l’art. 46*a* qui participent au SEQE pour la première fois durant l’année concernée ou dont les nouveaux éléments d’attribution ont été mis en service durant l’année concernée.[^139]
+- d. les exploitants d’installations visés à l’art. 46*a* qui participent au SEQE pour la première fois durant l’année concernée ou dont les nouveaux éléments d’attribution ont été mis en service durant l’année concernée.[^159]
 
-<sup>5</sup> Si les prétentions ne peuvent pas être entièrement satisfaites pour un des groupes visés à l’al. 4, let. a, b ou d, c’est la date de la participation au SEQE ou de la mise en service des nouveaux éléments d’attribution qui est déterminante pour l’attribution des droits d’émission aux différents exploitants. Si l’annonce n’est effectuée qu’après le début de l’activité ou qu’après la mise en service d’un nouvel élément d’attribution, c’est la date de l’annonce qui est déterminante.[^140]
+<sup>5</sup> Si les prétentions ne peuvent pas être entièrement satisfaites pour un des groupes visés à l’al. 4, let. a, b ou d, c’est la date de la participation au SEQE ou de la mise en service des nouveaux éléments d’attribution qui est déterminante pour l’attribution des droits d’émission aux différents exploitants. Si l’annonce n’est effectuée qu’après le début de l’activité ou qu’après la mise en service d’un nouvel élément d’attribution, c’est la date de l’annonce qui est déterminante.[^160]
 
-<sup>6</sup> Si les prétentions ne peuvent pas être entièrement satisfaites pour le groupe visé à l’al. 4, let. c, l’OFEV réduit proportionnellement les droits d’émission devant être attribués à titre gratuit aux différents exploitants.[^141]
+<sup>6</sup> Si les prétentions ne peuvent pas être entièrement satisfaites pour le groupe visé à l’al. 4, let. c, l’OFEV réduit proportionnellement les droits d’émission devant être attribués à titre gratuit aux différents exploitants.[^161]
 
-###### Art. 46[^142] Attribution de droits d’émission à titre gratuit
+###### Art. 46[^162] Attribution de droits d’émission à titre gratuit
 
 <sup>1</sup> L’OFEV calcule la quantité de droits d’émission attribués chaque année à titre gratuit aux exploitants d’installations sur la base des référentiels et des coefficients d’adaptation figurant à l’annexe 9. Il prend en considération à cet égard les prescriptions de l’Union européenne.
 
-<sup>2</sup> Lorsque la quantité totale de droits d’émission à attribuer à titre gratuit dépasse la quantité maximale de droits d’émission disponibles, déduction faite de la quantité visée à l’art. 45, al. 3, let. a, l’OFEV réduit proportionnellement la quantité de droits d’émission attribués aux différents exploitants.[^143]
+<sup>2</sup> La réduction proportionnelle visée à l’art. 19, al. 7, de la loi sur le CO<sub>2</sub> est calculée à l’avance pour les périodes d’attribution conformément à l’annexe 9, ch. 2.3. La limitation à 5 % au plus de la réduction proportionnelle est appliquée chaque année.[^163]
 
-###### Art. 46a[^144] Attribution de droits d’émission à titre gratuit aux exploitants d’installations participant pour la première fois au SEQE et aux exploitants d’installations avec de nouveaux éléments d’attribution
+###### Art. 46a[^164] Attribution de droits d’émission à titre gratuit aux exploitants d’installations participant pour la première fois au SEQE et aux exploitants d’installations avec de nouveaux éléments d’attribution
 
 <sup>1</sup> Un exploitant d’installations qui participe pour la première fois au SEQE à partir du 2 janvier 2021 se voit attribuer, à titre gratuit, des droits d’émission pris sur la part visée à l’art. 45, al. 2, à partir de la date de participation au SEQE.
 
@@ -769,7 +871,7 @@ Si la part visée à l’al. 2 ne suffit pas pour satisfaire entièrement aux pr
 
 <sup>3</sup> L’attribution de droits d’émission à titre gratuit est régie par les art. 46 et 46*b*.
 
-###### Art. 46b[^145] Adaptation de la quantité de droits d’émission attribués à titre gratuit
+###### Art. 46b[^165] Adaptation de la quantité de droits d’émission attribués à titre gratuit
 
 <sup>1</sup> La quantité de droits d’émission attribués chaque année à titre gratuit à un exploitant d’installations est adaptée si le niveau d’activité d’un élément d’attribution est modifié conformément à l’annexe 9, ch. 5.1.1. L’adaptation est effectuée conformément aux exigences de l’annexe 9, ch. 5.1.
 
@@ -781,15 +883,15 @@ Si la part visée à l’al. 2 ne suffit pas pour satisfaire entièrement aux pr
 
 <sup>5</sup> Si un élément d’attribution est mis à l’arrêt, l’exploitant ne se voit plus attribuer de droits d’émission à titre gratuit pour l’élément d’attribution concerné à partir de la date de mise hors service.
 
-<sup>6</sup> La demande visée à l’al. 2 et la preuve visée à l’al. 3 doivent être remises en même temps que le rapport de suivi au sens de l’art. 52.[^146]
+<sup>6</sup> La demande visée à l’al. 2 et la preuve visée à l’al. 3 doivent être remises en même temps que le rapport de suivi au sens de l’art. 52.[^166]
 
-###### Art. 46c[^147]
+###### Art. 46c[^167]
 
-## Section 1a[^148] Exploitants d’aéronefs
+## Section 1a[^168] Exploitants d’aéronefs
 
 ###### Art. 46d Exploitants d’aéronefs tenus de participer
 
-<sup>1</sup> Tout exploitant d’aéronefs au sens de l’annexe de l’ordonnance du 14 novembre 1973 sur l’aviation[^149] (exploitant d’aéronefs) est tenu de participer au SEQE dès lors qu’il effectue des vols relevant de l’annexe 13.
+<sup>1</sup> Tout exploitant d’aéronefs au sens de l’annexe de l’ordonnance du 14 novembre 1973 sur l’aviation[^169] (exploitant d’aéronefs) est tenu de participer au SEQE dès lors qu’il effectue des vols relevant de l’annexe 13.
 
 <sup>2</sup> Tout exploitant d’aéronefs tenu de participer au SEQE s’annonce sans délai à l’autorité compétente visée à l’annexe 14.
 
@@ -797,27 +899,25 @@ Si la part visée à l’al. 2 ne suffit pas pour satisfaire entièrement aux pr
 
 <sup>4</sup> L’OFEV peut exiger que l’exploitant d’aéronefs désigne un domicile de notification en Suisse.
 
-###### Art. 46e[^150] Quantité maximale de droits d’émission disponibles
+###### Art. 46e[^170] Quantité maximale de droits d’émission disponibles
 
-<sup>1</sup> L’OFEV calcule la quantité maximale de droits d’émission disponibles chaque année pour l’ensemble des exploitants d’aéronefs. Le calcul est effectué conformément à l’annexe 15, ch. 1.[^151]
+<sup>1</sup> L’OFEV calcule la quantité maximale de droits d’émission disponibles chaque année pour l’ensemble des exploitants d’aéronefs. Le calcul est effectué conformément à l’annexe 15, ch. 1.[^171]
 
 <sup>2</sup> Si le champ d’application géographique du SEQE est modifié, l’OFEV peut adapter la quantité maximale de droits d’émission disponibles chaque année pour les aéronefs et la quantité de droits d’émission attribués à titre gratuit aux exploitants d’aéronefs. Il tient compte de la réglementation correspondante de l’UE.
 
-<sup>3</sup> Il garde en réserve chaque année une part de la quantité calculée en vertu de l’al. 1 pour la mettre à la disposition des nouveaux exploitants d’aéronefs ou de ceux en forte croissance. Cette part est calculée conformément à l’annexe 15, ch. 2.[^152]
-
-<sup>4</sup> La quantité de droits d’émission visés à l’al. 3 est versée dans la réserve spéciale en vertu de l’annexe IB de l’Accord du 23 novembre 2017 entre la Confédération suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission de gaz à effet de serre (accord SEQE)[^153].
+<sup>3 et <sup>4</sup></sup> …[^172]
 
 ###### Art. 46f Attribution de droits d’émission à titre gratuit
 
-<sup>1</sup> L’OFEV calcule conformément à l’annexe 15, ch. 3, la quantité de droits d’émission attribués à titre gratuit à un exploitant d’aéronefs. Les droits d’émission ne sont attribués que si ce dernier a remis un rapport de suivi des tonnes-kilomètres conformément à l’ordonnance du 2 juin 2017 sur la collecte des données relatives aux tonnes-kilomètres et l’établissement de plans de suivi liés aux distances parcourues par les aéronefs[^154].[^155]
+<sup>1</sup> L’OFEV calcule conformément à l’annexe 15, ch. 3, la quantité de droits d’émission attribués à titre gratuit à un exploitant d’aéronefs. Les droits d’émission ne sont attribués que si ce dernier a remis un rapport de suivi des tonnes-kilomètres conformément à l’ordonnance du 2 juin 2017 sur la collecte des données relatives aux tonnes-kilomètres et l’établissement de plans de suivi liés aux distances parcourues par les aéronefs[^173].[^174]
 
-<sup>2</sup> …[^156]
+<sup>2</sup> …[^175]
 
-<sup>3</sup> Si un exploitant d’aéronefs à qui des droits d’émission ont été attribués à titre gratuit n’effectue aucun vol relevant de l’annexe 13 au cours d’une année donnée, il est tenu de restituer à l’OFEV les droits d’émission qui lui ont été attribués à titre gratuit pour l’année en question au plus tard le 30 novembre de l’année suivante. Les droits d’émission restitués sont annulés.[^157]
+<sup>3</sup> Si un exploitant d’aéronefs à qui des droits d’émission ont été attribués à titre gratuit n’effectue aucun vol relevant de l’annexe 13 au cours d’une année donnée, il est tenu de restituer à l’OFEV les droits d’émission qui lui ont été attribués à titre gratuit pour l’année en question au plus tard le 30 novembre de l’année suivante. Les droits d’émission restitués sont annulés.[^176]
 
-<sup>4</sup> …[^158]
+<sup>4</sup> …[^177]
 
-###### Art. 46g[^159] Attribution supplémentaire de droits d’émission à titre gratuit pour les vols à destination des régions ultrapériphériques
+###### Art. 46g[^178] Attribution supplémentaire de droits d’émission à titre gratuit pour les vols à destination des régions ultrapériphériques
 
 <sup>1</sup> Pour les vols à destination des régions ultrapériphériques, des droits d’émission sont attribués à titre gratuit aux exploitants d’aéronefs en sus des droits d’émission attribués en vertu de l’art. 46*f*. Sont considérées comme régions ultrapériphériques les régions mentionnées à l’annexe 13, ch. 1*a*.
 
@@ -827,7 +927,7 @@ Si la part visée à l’al. 2 ne suffit pas pour satisfaire entièrement aux pr
 
 <sup>4</sup> La preuve doit être fournie au moyen du modèle mis à disposition par l’OFEV.
 
-## Section 2[^160] Mise aux enchères de droits d’émission
+## Section 2[^179] Mise aux enchères de droits d’émission
 
 ###### Art. 47 Habilitation à participer
 
@@ -835,9 +935,9 @@ Sont habilités à participer aux enchères de droits d’émission les exploita
 
 ###### Art. 48 Déroulement de la mise aux enchères
 
-<sup>1</sup> L’OFEV met régulièrement aux enchères les droits d’émission pour installations et les droits d’émission pour aéronefs de l’année correspondante qui ne sont pas attribués à titre gratuit.[^161]
+<sup>1</sup> L’OFEV met régulièrement aux enchères les droits d’émission pour installations et les droits d’émission pour aéronefs de l’année correspondante qui ne sont pas attribués à titre gratuit.[^180]
 
-<sup>1bis</sup> La quantité de droits d’émission pour installations mis aux enchères est réduite de 50 % lorsque la différence entre l’offre et la demande (quantité en circulation) dépasse de plus de 50 % la quantité maximale disponible pour l’année précédente en vertu de l’art. 45, al. 1. La quantité en circulation est calculée conformément à l’annexe 8, ch. 2.[^162]
+<sup>1bis</sup> La quantité de droits d’émission pour installations mis aux enchères est réduite de 50 % lorsque la différence entre l’offre et la demande (quantité en circulation) dépasse de plus de 50 % la quantité maximale disponible pour l’année précédente en vertu de l’art. 45, al. 1. La quantité en circulation est calculée conformément à l’annexe 8, ch. 2.[^181]
 
 <sup>2</sup>
 
@@ -891,36 +991,36 @@ Les entreprises de l’EEE admises aux enchères de l’Union européenne doiven
 
 ## Section 3 Collecte de données et suivi
 
-###### Art. 50[^163] Collecte de données
+###### Art. 50[^182] Collecte de données
 
 <sup>1</sup>
 
 L’OFEV ou un service mandaté par celui-ci recueille les données nécessaires:
 
 - a. au calcul de la quantité maximale de droits d’émission disponibles chaque année dans le SEQE pour l’ensemble des exploitants d’aéronefs;
-- b. au premier calcul de la quantité de droits d’émission attribués à titre gratuit.[^164]
+- b. au premier calcul de la quantité de droits d’émission attribués à titre gratuit.[^183]
 
-<sup>1bis</sup> L’exploitant recueille les données nécessaires à l’adaptation, en vertu de l’art. 46*b*, de la quantité de droits attribués à titre gratuit.[^165]
+<sup>1bis</sup> L’exploitant recueille les données nécessaires à l’adaptation, en vertu de l’art. 46*b*, de la quantité de droits attribués à titre gratuit.[^184]
 
 <sup>2</sup> Les exploitants d’installations sont tenus de collaborer. S’ils enfreignent leur obligation de collaborer, aucun droit d’émission à titre gratuit ne leur est attribué.
 
 <sup>3</sup> Les exploitants d’aéronefs sont responsables de la collecte des données qui concernent leurs activités au sens de la présente ordonnance.
 
-###### Art. 51[^166] Plan de suivi
+###### Art. 51[^185] Plan de suivi
 
-<sup>1</sup> Les exploitants d’installations soumettent pour approbation à l’autorité compétente visée à l’annexe 14 un plan de suivi au plus tard trois mois après l’expiration du délai fixé à l’art. 40, al. 2, ou après le dépôt de la demande de participation visée à l’art. 42. Ils utilisent à cet effet le modèle mis à disposition ou approuvé par l’OFEV.[^167]
+<sup>1</sup> Les exploitants d’installations soumettent pour approbation à l’autorité compétente visée à l’annexe 14 un plan de suivi au plus tard trois mois après l’expiration du délai fixé à l’art. 40, al. 2, ou après le dépôt de la demande de participation visée à l’art. 42. Ils utilisent à cet effet le modèle mis à disposition ou approuvé par l’OFEV.[^186]
 
-<sup>2</sup> Les exploitants d’aéronefs participant au SEQE de la Suisse soumettent pour approbation à l’autorité compétente visée à l’annexe 14 un plan de suivi au plus tard trois mois après l’annonce de la première participation obligatoire prévue à l’art. 46*d*, al. 2. Lorsque le plan de suivi doit être soumis à l’OFEV, ils utilisent le modèle mis à disposition ou approuvé par l’OFEV.[^168]
+<sup>2</sup> Les exploitants d’aéronefs participant au SEQE de la Suisse soumettent pour approbation à l’autorité compétente visée à l’annexe 14 un plan de suivi au plus tard trois mois après l’annonce de la première participation obligatoire prévue à l’art. 46*d*, al. 2. Lorsque le plan de suivi doit être soumis à l’OFEV, ils utilisent le modèle mis à disposition ou approuvé par l’OFEV.[^187]
 
 <sup>3</sup> Le plan de suivi doit satisfaire aux exigences de l’annexe 16.
 
-<sup>4</sup> Le plan de suivi doit être adapté lorsqu’il ne satisfait plus aux exigences de l’annexe 16. Le plan de suivi adapté doit être remis pour approbation à l’autorité compétente visée à l’annexe 14.[^169]
+<sup>4</sup> Le plan de suivi doit être adapté lorsqu’il ne satisfait plus aux exigences de l’annexe 16. Le plan de suivi adapté doit être remis pour approbation à l’autorité compétente visée à l’annexe 14.[^188]
 
-<sup>5</sup> Le plan de suivi du CO<sub>2</sub> selon l’ordonnance du 2 juin 2017 sur la collecte des données relatives aux tonnes-kilomètres et l’établissement de plans de suivi liés aux distances parcourues par les aéronefs[^170] tient lieu de plan de suivi.
+<sup>5</sup> Le plan de suivi du CO<sub>2</sub> selon l’ordonnance du 2 juin 2017 sur la collecte des données relatives aux tonnes-kilomètres et l’établissement de plans de suivi liés aux distances parcourues par les aéronefs[^189] tient lieu de plan de suivi.
 
-###### Art. 52[^171] Rapport de suivi
+###### Art. 52[^190] Rapport de suivi
 
-<sup>1</sup> Les exploitants d’installations ou d’aéronefs remettent le rapport de suivi chaque année à l’autorité compétente visée à l’annexe 14, au plus tard le 31 mars de l’année suivante. Lorsque le rapport de suivi doit être soumis à l’OFEV, un des modèles mis à disposition ou approuvés par l’OFEV doit être utilisé.[^172]
+<sup>1</sup> Les exploitants d’installations ou d’aéronefs remettent le rapport de suivi chaque année à l’autorité compétente visée à l’annexe 14, au plus tard le 31 mars de l’année suivante. Lorsque le rapport de suivi doit être soumis à l’OFEV, un des modèles mis à disposition ou approuvés par l’OFEV doit être utilisé.[^191]
 
 <sup>2</sup> Le rapport de suivi doit comporter les données exigées à l’annexe 17. L’OFEV peut demander toutes les informations complémentaires qui lui sont nécessaires pour assurer le suivi.
 
@@ -928,15 +1028,15 @@ L’OFEV ou un service mandaté par celui-ci recueille les données nécessaires
 
 <sup>4</sup> Les exploitants d’aéronefs doivent faire vérifier leur rapport de suivi par un organisme de vérification conformément à l’annexe 18.
 
-<sup>5</sup> Le rapport de suivi des exploitants d’aéronefs dont les émissions de CO<sub>2</sub> sont inférieures aux seuils énoncés à l’art. 28*a*, par. 6, de la directive 2003/87/CE[^173] est considéré comme vérifié quand l’exploitant d’aéronefs fait usage à cet effet d’un instrument décrit à l’art. 55, par. 2, du règlement d’exécution (UE) 2018/2066[^174].[^175]
+<sup>5</sup> Le rapport de suivi des exploitants d’aéronefs dont les émissions de CO<sub>2</sub> sont inférieures aux seuils énoncés à l’art. 28*a*, par. 4, de la directive 2003/87/CE[^192] est considéré comme vérifié quand les émissions de CO<sub>2</sub> sont déterminées à l’aide de l’instrument pour les petits émetteurs prévu par le règlement (UE) n<sup>o</sup> 606/2010[^193] sur la base des données de l’Organisation européenne pour la sécurité de la navigation aérienne (Eurocontrol).[^194]
 
-<sup>6</sup> Si le rapport de suivi est erroné ou incomplet ou s’il n’est pas remis dans les délais, l’autorité compétente visée à l’annexe 14 procède à l’estimation des émissions déterminantes, aux frais de l’exploitant d’installations ou de l’exploitant d’aéronefs.[^176]
+<sup>6</sup> Si le rapport de suivi est erroné ou incomplet ou s’il n’est pas remis dans les délais, l’autorité compétente visée à l’annexe 14 procède à l’estimation des émissions déterminantes, aux frais de l’exploitant d’installations ou de l’exploitant d’aéronefs.[^195]
 
 <sup>7</sup> En cas de doutes sur l’exactitude du rapport de suivi vérifié, l’autorité compétente visée à l’annexe 14 peut corriger les émissions dans les limites de son pouvoir d’appréciation.
 
-<sup>8</sup> Si les données requises dans le rapport de suivi pour une adaptation en vertu de l’art. 46*b* sont erronées ou incomplètes, l’OFEV fixe un délai approprié pour corriger le rapport. Si aucune correction n’est apportée dans le délai imparti, aucun droit d’émission n’est attribué à titre gratuit pour les éléments d’attribution en question pour l’année concernée.[^177]
+<sup>8</sup> Si les données requises dans le rapport de suivi pour une adaptation en vertu de l’art. 46*b* sont erronées ou incomplètes, l’OFEV fixe un délai approprié pour corriger le rapport. Si aucune correction n’est apportée dans le délai imparti, aucun droit d’émission n’est attribué à titre gratuit pour les éléments d’attribution en question pour l’année concernée.[^196]
 
-###### Art. 53[^178] Obligation de communiquer les changements
+###### Art. 53[^197] Obligation de communiquer les changements
 
 <sup>1</sup>
 
@@ -952,35 +1052,42 @@ Les participants au SEQE informent immédiatement l’autorité compétente vis�
 Les exploitants d’installations qui exercent une des activités visées à l’annexe 6 et sont exemptés de l’obligation de participer au SEQE informent immédiatement l’OFEV:
 
 - a. lorsque les émissions annuelles de gaz à effet de serre des installations s’élèvent à 25 000 tonnes d’éq.-CO<sub>2</sub> ou plus;
-- b. des changements de coordonnées.[^179]
+- b. des changements de coordonnées.[^198]
 
 ###### Art. 54 Tâches des cantons
 
-<sup>1</sup> Les cantons contrôlent que les exploitants d’installations s’acquittent de leurs obligations d’information en vertu des art. 40, al. 2, et 53, al. 1 et 3, et que les informations qu’ils livrent sont complètes et compréhensibles.[^180]
+<sup>1</sup> Les cantons contrôlent que les exploitants d’installations s’acquittent de leurs obligations d’information en vertu des art. 40, al. 2, et 53, al. 1 et 3, et que les informations qu’ils livrent sont complètes et compréhensibles.[^199]
 
 <sup>2</sup> L’OFEV fournit aux cantons les indications nécessaires pour qu’ils puissent accomplir leurs tâches.
 
 <sup>3</sup> Si le canton constate que les exigences de la présente ordonnance ne sont pas remplies, il en informe immédiatement l’OFEV.
 
-<sup>4</sup> L’OFEV peut solliciter les cantons pour clarifier des questions indispensables à l’exécution des dispositions relatives au SEQE.[^181]
+<sup>4</sup> L’OFEV peut solliciter les cantons pour clarifier des questions indispensables à l’exécution des dispositions relatives au SEQE.[^200]
 
-## Section 4 Obligation de remettre les droits d’émission[^182]
+## Section 4 Obligation de remettre les droits d’émission[^201]
 
-###### Art. 55[^183] Obligation
+###### Art. 55[^202] Obligation
 
-<sup>1</sup> Les exploitants d’installations remettent chaque année à l’OFEV des droits d’émission. Seules les émissions de gaz à effet de serre pertinentes des installations prises en compte sont déterminantes.[^184]
+<sup>1</sup> Les exploitants d’installations remettent chaque année à l’OFEV des droits d’émission. Seules les émissions de gaz à effet de serre pertinentes des installations prises en compte sont déterminantes.[^203]
 
-<sup>2</sup> Les exploitants d’aéronefs remettent chaque année à l’autorité compétente visée à l’annexe 14 des droits d’émission. Sont déterminantes les émissions de CO<sub>2</sub> de l’exploitant d’aéronefs relevées en vertu de l’art. 52.[^185]
+<sup>1bis</sup>
 
-<sup>2bis</sup> Si un exploitant d’aéronefs doit remplir des obligations aussi bien dans le SEQE de la Suisse que dans celui de l’UE, l’OFEV impute tout d’abord les droits d’émission remis par les exploitants qu’il administre à l’obligation découlant du SEQE de l’UE.[^186]
+Ne sont pas considérées comme des émissions de gaz à effet de serre pertinentes les émissions de CO<sub>2</sub>:
 
-<sup>3</sup> Les participants au SEQE ont jusqu’au 30 septembre pour s’acquitter de cette obligation pour les émissions de gaz à effet de serre de l’année précédente.[^187]
+- a. captées et stockées géologiquement de manière durable ou captées et piégés chimiquement de manière durable dans des carbonates minéraux utilisés dans des produits de construction, en Suisse conformément aux exigences de l’annexe 19;
+- b. captées et stockées géologiquement de manière durable sur un site de stockage agréé, conformément au chapitre 3 de la directive 2009/31/CE[^204], ou captées et piégées chimiquement de manière durable dans des carbonates minéraux utilisés dans des produits de construction, sur le territoire d’un État partie à l’EEE.[^205]
 
-###### Art. 55a[^188] Cas de rigueur
+<sup>2</sup> Les exploitants d’aéronefs remettent chaque année à l’autorité compétente visée à l’annexe 14 des droits d’émission. Sont déterminantes les émissions de CO<sub>2</sub> de l’exploitant d’aéronefs relevées en vertu de l’art. 52.[^206]
+
+<sup>2bis</sup> Si un exploitant d’aéronefs doit remplir des obligations aussi bien dans le SEQE de la Suisse que dans celui de l’UE, l’OFEV impute tout d’abord les droits d’émission remis par les exploitants qu’il administre à l’obligation découlant du SEQE de l’UE.[^207]
+
+<sup>3</sup> Les participants au SEQE ont jusqu’au 30 septembre pour s’acquitter de cette obligation pour les émissions de gaz à effet de serre de l’année précédente.[^208]
+
+###### Art. 55a[^209] Cas de rigueur
 
 <sup>1</sup>
 
-Dans les cas où les droits d’émission européens ne sont pas reconnus dans le SEQE suisse en vertu de l’art. 4, al. 1, de l’accord SEQE[^189], l’OFEV peut, sur demande, imputer des droits d’émission européens à un participant au SEQE pour qu’il remplisse son obligation au sens de l’art. 55 si celui-ci prouve:
+Dans les cas où les droits d’émission européens ne sont pas reconnus dans le SEQE suisse en vertu de l’art. 4, al. 1, de l’accord SEQE[^210], l’OFEV peut, sur demande, imputer des droits d’émission européens à un participant au SEQE pour qu’il remplisse son obligation au sens de l’art. 55 si celui-ci prouve:
 
 - a. qu’il n’est pas en mesure de remplir son obligation au sens de l’art. 55 sans cette imputation;
 - b. qu’il a participé à la mise aux enchères de droits d’émission au sens de l’art. 48 et qu’il a soumis des offres aux prix du marché pour la quantité de droits d’émission nécessaire;
@@ -992,25 +1099,25 @@ Dans les cas où les droits d’émission européens ne sont pas reconnus dans l
 
 <sup>4</sup> Les droits d’émission européens doivent être transférés chaque année sur un compte de la Confédération suisse dans le registre des échanges de quotas d’émission de l’Union européenne, pour autant que les SEQE suisse et européen n’aient pas été couplés ou ne soient pas en passe de l’être.
 
-###### Art. 55b à 55d[^190]
+###### Art. 55b à 55d[^211]
 
 ###### Art. 56 Non-respect de l’obligation
 
-<sup>1</sup> Lorsqu’un participant au SEQE ne remplit pas son obligation de remettre des droits d’émission dans les délais, l’OFEV prononce la sanction prévue à l’art. 21 de la loi sur le CO<sub>2</sub>.[^191]
+<sup>1</sup> Lorsqu’un participant au SEQE ne remplit pas son obligation de remettre des droits d’émission dans les délais, l’OFEV prononce la sanction prévue à l’art. 21 de la loi sur le CO<sub>2</sub>.[^212]
 
-<sup>2</sup> Le délai de paiement est de 30 jours à compter de la notification de la décision. Un intérêt moratoire s’applique en cas de retard de paiement. Le DFF en fixe le taux.[^192]
+<sup>2</sup> Le délai de paiement est de 30 jours à compter de la notification de la décision. Un intérêt moratoire s’applique en cas de retard de paiement. Le DFF en fixe le taux.[^213]
 
-<sup>3</sup> Si le participant au SEQE ne remet pas les droits d’émission manquants au 31 janvier de l’année suivante, ceux-ci sont compensés par les droits d’émission attribués à titre gratuit pour l’année en cours.[^193]
+<sup>3</sup> Si le participant au SEQE ne remet pas les droits d’émission manquants au 31 janvier de l’année suivante, ceux-ci sont compensés par les droits d’émission attribués à titre gratuit pour l’année en cours.[^214]
 
-## Section 5 Registre des échanges de quotas d’émission[^194]
+## Section 5 Registre des échanges de quotas d’émission[^215]
 
-###### Art. 57[^195] Principe
+###### Art. 57[^216] Principe
 
 <sup>1</sup> Les participants au SEQE doivent posséder un compte exploitant dans le Registre; sont exceptés les exploitants d’aéronefs administrés par une autorité étrangère visée à l’annexe 14.
 
 <sup>2</sup> Les exploitants d’installations et d’aéronefs participant au SEQE de l’Union européenne ainsi que les autres entreprises de l’EEE admises aux mises aux enchères dans l’Union européenne qui souhaitent participer à la mise aux enchères doivent disposer d’un compte non-exploitant.
 
-<sup>3</sup> Les importateurs et les producteurs de carburants fossiles au sens du chap. 7 qui souhaitent détenir ou échanger des droits d’émission, des certificats de réduction des émissions ou des attestations dans le Registre doivent posséder un compte exploitant ou un compte non-exploitant.[^196]
+<sup>3</sup> Les importateurs et les producteurs de carburants fossiles au sens du chap. 7 qui souhaitent détenir ou échanger des droits d’émission, des certificats de réduction des émissions ou des attestations dans le Registre doivent posséder un compte exploitant ou un compte non-exploitant.[^217]
 
 <sup>4</sup> Toutes les autres entreprises et personnes qui souhaitent détenir ou échanger des droits d’émission, des certificats de réduction des émissions ou des attestations dans le Registre doivent posséder un compte non-exploitant.
 
@@ -1018,7 +1125,7 @@ Dans les cas où les droits d’émission européens ne sont pas reconnus dans l
 
 <sup>6</sup> Un titulaire de comptes non-exploitants peut conserver au maximum un million de droits d’émission sur ses comptes non-exploitants.
 
-###### Art. 58[^197] Ouverture d’un compte
+###### Art. 58[^218] Ouverture d’un compte
 
 <sup>1</sup> Quiconque demande l’ouverture d’un compte en vertu de l’art. 57 doit soumettre une demande à l’OFEV.
 
@@ -1028,7 +1135,7 @@ La demande doit contenir:
 
 - a. pour les exploitants d’installations ou d’aéronefs ainsi que pour les autres entreprises: un extrait du registre du commerce ainsi qu’une copie de la pièce d’identité de la personne habilitée à représenter l’exploitant ou l’entreprise concernés;
 - b. pour les personnes physiques: une pièce d’identité;
-- b<sup>bis</sup>.[^198] pour les autorités compétentes d’un État partenaire: une attestation officielle du gouvernement ainsi qu’une copie de la pièce d’identité de la personne habilitée à représenter le gouvernement;
+- b<sup>bis</sup>.[^219] pour les autorités compétentes d’un État partenaire: une attestation officielle du gouvernement ainsi qu’une copie de la pièce d’identité de la personne habilitée à représenter le gouvernement;
 - c. le prénom, le nom, l’adresse postale, l’adresse électronique et la pièce d’identité du requérant;
 - d. le prénom, le nom, l’adresse postale, l’adresse électronique personnelle, le numéro de téléphone mobile, la pièce d’identité et un extrait du casier judiciaire d’au moins une personne ayant procuration sur le compte, mais de quatre personnes au plus;
 - e. le prénom, le nom, l’adresse postale, l’adresse électronique personnelle, le numéro de téléphone mobile, la pièce d’identité et un extrait du casier judiciaire d’au moins une personne habilitée à valider les transactions, mais de quatre personnes au plus;
@@ -1046,7 +1153,7 @@ La demande doit contenir:
 
 <sup>8</sup> Les exploitants d’aéronefs relevant de la compétence de l’OFEV sont tenus de présenter une demande d’ouverture de compte dans le Registre dans les 30 jours ouvrables suivant l’approbation de leur plan de suivi ou leur attribution à la Suisse. Cette demande doit contenir l’immatriculation de chacun des aéronefs couverts par le SEQE de la Suisse ou de l’Union européenne qui sont exploités par le requérant.
 
-###### Art. 59[^199] Domicile de notification et siège social ou domicile
+###### Art. 59[^220] Domicile de notification et siège social ou domicile
 
 <sup>1</sup>
 
@@ -1063,7 +1170,7 @@ Quiconque possède un compte exploitant ou non-exploitant au sens de l’art. 57
 - a. les personnes habilitées à soumettre des offres, et
 - b. les personnes habilitées à valider les offres.
 
-<sup>2bis</sup> Quiconque ayant son siège social ou son domicile au Royaume-Uni peut désigner un domicile de notification au Royaume-Uni pour les personnes visées à l’al. 2 au lieu d’un domicile de notification en Suisse ou dans l’EEE.[^200]
+<sup>2bis</sup> Quiconque ayant son siège social ou son domicile au Royaume-Uni peut désigner un domicile de notification au Royaume-Uni pour les personnes visées à l’al. 2 au lieu d’un domicile de notification en Suisse ou dans l’EEE.[^221]
 
 <sup>3</sup> Une entreprise qui possède un compte exploitant ou non-exploitant au sens de l’art. 57 doit désigner un siège social en Suisse ou dans l’EEE et disposer d’un compte bancaire en Suisse ou dans l’EEE.
 
@@ -1075,9 +1182,9 @@ Les al. 3 et 4 ne sont pas applicables:
 
 - a. aux comptes d’exploitants d’aéronefs en dehors de la Suisse et de l’EEE;
 - b. aux entreprises et aux personnes ayant leur siège social ou leur domicile au Royaume-Uni, à condition qu’elles disposent d’un compte bancaire en Suisse, dans l’EEE ou au Royaume-Uni;
-- c.[^201] aux autorités compétentes d’un État partenaire.[^202]
+- c.[^222] aux autorités compétentes d’un État partenaire.[^223]
 
-###### Art. 59a[^203] Refus d’ouverture d’un compte
+###### Art. 59a[^224] Refus d’ouverture d’un compte
 
 <sup>1</sup>
 
@@ -1088,9 +1195,9 @@ L’OFEV refuse l’ouverture d’un compte ou l’inscription de personnes ayan
 
 <sup>2</sup> Il suspend l’ouverture du compte ou l’inscription si une enquête à l’encontre de l’entreprise ou d’une des personnes visées à l’al. 1, let. b, est en cours concernant une des infractions mentionnées à l’al. 1, let. b.
 
-<sup>3</sup> Lorsque l’ouverture d’un compte est refusée à un exploitant d’installations ou d’aéronefs tenu de participer au SEQE, l’OFEV ouvre un compte bloqué sur lequel les droits d’émission attribués en vertu des art. 46, 46*b* ou 46*f* sont crédités. Le compte est bloqué jusqu’à ce que les motifs ayant entraîné le refus d’ouverture du compte soient caducs.[^204]
+<sup>3</sup> Lorsque l’ouverture d’un compte est refusée à un exploitant d’installations ou d’aéronefs tenu de participer au SEQE, l’OFEV ouvre un compte bloqué sur lequel les droits d’émission attribués en vertu des art. 46, 46*b* ou 46*f* sont crédités. Le compte est bloqué jusqu’à ce que les motifs ayant entraîné le refus d’ouverture du compte soient caducs.[^225]
 
-###### Art. 60[^205] Inscription au Registre
+###### Art. 60[^226] Inscription au Registre
 
 <sup>1</sup> Tous les droits d’émission et certificats de réduction des émissions et toutes les attestations ainsi que les offres soumises dans le cadre de mises aux enchères doivent être inscrits au Registre.
 
@@ -1104,9 +1211,9 @@ Les certificats de réduction des émissions obtenus pour les réductions d’é
 - b. les réductions d’émissions certifiées temporaires (RECt);
 - c. les réductions d’émissions certifiées obtenues pour des projets de captage et de stockage géologique du CO<sub>2</sub> (CSC).
 
-<sup>4</sup> L’OFEV tient un journal des attestations et des droits d’émission sous la forme d’une banque de données électronique.[^206]
+<sup>4</sup> L’OFEV tient un journal des attestations et des droits d’émission sous la forme d’une banque de données électronique.[^227]
 
-###### Art. 61[^207] Transactions
+###### Art. 61[^228] Transactions
 
 <sup>1</sup> Les droits d’émission, les certificats de réduction des émissions et les attestations sont librement échangeables.
 
@@ -1123,7 +1230,7 @@ Pour chaque ordre de transaction de droits d’émission, de certificats de réd
 
 <sup>5</sup> La transaction suit une procédure uniformisée.
 
-###### Art. 62[^208] Gestion du Registre
+###### Art. 62[^229] Gestion du Registre
 
 <sup>1</sup> L’OFEV gère le Registre sous forme électronique et consigne toutes les transactions et les offres soumises dans le cadre de mises aux enchères.
 
@@ -1131,17 +1238,17 @@ Pour chaque ordre de transaction de droits d’émission, de certificats de réd
 
 <sup>3</sup> Il peut à tout moment demander les informations qui lui sont nécessaires pour assurer la sécurité de la gestion du Registre en plus de celles fournies à l’ouverture du compte.
 
-<sup>4</sup> Il vérifie au moins une fois tous les trois ans si les informations fournies pour l’ouverture du compte sont toujours complètes, à jour et correctes; le cas échéant, il demande au titulaire du compte de déclarer les éventuels changements.[^209]
+<sup>4</sup> Il vérifie au moins une fois tous les trois ans si les informations fournies pour l’ouverture du compte sont toujours complètes, à jour et correctes; le cas échéant, il demande au titulaire du compte de déclarer les éventuels changements.[^230]
 
 ###### Art. 63 Exclusion de responsabilité
 
 La Confédération ne répond pas des dommages dus à:
 
-- a.[^210] une transaction erronée de droits d’émission, de certificats de réduction des émissions, d’attestations ou d’offres soumises dans le cadre de mises aux enchères;
+- a.[^231] une transaction erronée de droits d’émission, de certificats de réduction des émissions, d’attestations ou d’offres soumises dans le cadre de mises aux enchères;
 - b. un accès restreint au Registre;
 - c. un usage abusif du Registre par des tiers.
 
-###### Art. 64[^211] Blocage et fermeture d’un compte
+###### Art. 64[^232] Blocage et fermeture d’un compte
 
 <sup>1</sup> En cas d’infraction aux prescriptions sur le Registre ou lorsqu’une enquête est en cours en raison d’une des infractions mentionnées à l’art. 59*a*, al. 1, let. b, l’OFEV bloque les accès ou les comptes concernés. Le blocage dure jusqu’à ce que les prescriptions soient à nouveau respectées ou que l’enquête soit close.
 
@@ -1151,13 +1258,13 @@ L’OFEV peut fermer les comptes:
 
 - a. sur lesquels n’est inscrit aucun droit d’émission, certificat de réduction des émissions ni attestation et qui n’ont pas été utilisés pendant un an au moins;
 - b. dont les titulaires ou les utilisateurs enregistrés contreviennent depuis au moins un an aux prescriptions régissant le Registre;
-- c. pour lesquels les émoluments annuels de gestion du compte n’ont pas été payés depuis plus d’un an.[^212]
+- c. pour lesquels les émoluments annuels de gestion du compte n’ont pas été payés depuis plus d’un an.[^233]
 
-<sup>2bis</sup> À partir du 1<sup>er</sup> janvier 2026, il ferme les comptes d’exploitants ayant pris un engagement de réduction au sens de l’art. 31 de la loi sur le CO<sub>2</sub>. Les exploitants concernés ont la possibilité d’ouvrir un compte non-exploitant au sens de l’art. 57, al. 4.[^213]
+<sup>2bis</sup> À partir du 1<sup>er</sup> janvier 2026, il ferme les comptes d’exploitants ayant pris un engagement de réduction au sens de l’art. 31 de la loi sur le CO<sub>2</sub>. Les exploitants concernés ont la possibilité d’ouvrir un compte non-exploitant au sens de l’art. 57, al. 4.[^234]
 
-<sup>3</sup> Lorsqu’un compte devant être fermé présente un solde positif, l’OFEV demande au titulaire du compte de désigner, dans un délai de 40 jours ouvrables, un autre compte sur lequel les unités doivent être transférées. Si le titulaire du compte ne donne pas suite à cette demande, l’OFEV annule les unités concernées.[^214]
+<sup>3</sup> Lorsqu’un compte devant être fermé présente un solde positif, l’OFEV demande au titulaire du compte de désigner, dans un délai de 40 jours ouvrables, un autre compte sur lequel les unités doivent être transférées. Si le titulaire du compte ne donne pas suite à cette demande, l’OFEV annule les unités concernées.[^235]
 
-###### Art. 65[^215] Publication d’informations et protection des données
+###### Art. 65[^236] Publication d’informations et protection des données
 
 L’OFEV peut publier sous forme électronique les données ci-après contenues dans le Registre si elles ne compromettent ni le secret de fabrication ni le secret d’affaires:
 
@@ -1171,173 +1278,254 @@ L’OFEV peut publier sous forme électronique les données ci-après contenues 
   - 5. les personnes habilitées à valider les transactions;
 - c. les droits d’émission, les certificats de réduction des émissions et les attestations par compte;
 - c<sup>bis</sup>. les transactions;
-- d.[^216] pour les participants au SEQE: les données concernant les installations, les aéronefs et les émissions, la quantité de droits d’émission attribués à titre gratuit et la quantité de droits d’émission et de certificats de réduction des émissions remis pour remplir l’obligation;
-- d<sup>bis</sup>.[^217] pour les exploitants d’aéronefs administrés par une autorité étrangère jusqu’à l’entrée en vigueur de l’accord SEQE[^218]: les données concernant les aéronefs et les émissions, la quantité de droits d’émission attribués à titre gratuit, la quantité de droits d’émission remis pour remplir l’obligation et les certificats de réduction des émissions, au plus tôt depuis 2012;
-- d<sup>ter</sup>.[^219] pour les mises aux enchères: les offres soumises, la date et la quantité de droits d’émission vendus aux enchères, la quantité minimale et maximale, le prix d’adjudication, la quantité de droits d’émission adjugée et les participants admis aux enchères;
-- e.[^220] pour les projets et les programmes de réduction des émissions ou de renforcement des prestations de puits de carbone réalisés en Suisse et à l’étranger: la quantité d’attestations délivrées par période de suivi ainsi que le numéro du compte exploitant ou du compte non-exploitant sur lequel les attestations pour le projet ou le programme ont été délivrées;
-- f.[^221] pour les personnes soumises à l’obligation de compenser: le taux de compensation ainsi que la quantité d’attestations, de certificats de réduction des émissions et de droits d’émission remis pour remplir l’obligation;
-- g.[^222] pour les exploitants ayant pris un engagement de réduction: la quantité de certificats de réduction des émissions et de droits d’émission remis pour remplir l’engagement de réduction.
+- d.[^237] pour les participants au SEQE: les données concernant les installations, les aéronefs et les émissions, la quantité de droits d’émission attribués à titre gratuit et la quantité de droits d’émission et de certificats de réduction des émissions remis pour remplir l’obligation;
+- d<sup>bis</sup>.[^238] pour les exploitants d’aéronefs administrés par une autorité étrangère jusqu’à l’entrée en vigueur de l’accord SEQE[^239]: les données concernant les aéronefs et les émissions, la quantité de droits d’émission attribués à titre gratuit, la quantité de droits d’émission remis pour remplir l’obligation et les certificats de réduction des émissions, au plus tôt depuis 2012;
+- d<sup>ter</sup>.[^240] pour les mises aux enchères: les offres soumises, la date et la quantité de droits d’émission vendus aux enchères, la quantité minimale et maximale, le prix d’adjudication, la quantité de droits d’émission adjugée et les participants admis aux enchères;
+- e.[^241] pour les projets et les programmes de réduction des émissions ou de renforcement des prestations de puits de carbone réalisés en Suisse et à l’étranger: la quantité d’attestations délivrées par période de suivi ainsi que le numéro du compte exploitant ou du compte non-exploitant sur lequel les attestations pour le projet ou le programme ont été délivrées;
+- f.[^242] pour les personnes soumises à l’obligation de compenser: le taux de compensation ainsi que la quantité d’attestations, de certificats de réduction des émissions et de droits d’émission remis pour remplir l’obligation;
+- g.[^243] pour les exploitants ayant pris un engagement de réduction: la quantité de certificats de réduction des émissions, de droits d’émission et d’attestations remis pour remplir l’engagement de réduction.
 
 # Chapitre 5 Engagement de réduction des émissions de gaz à effet de serre
 
-###### Art. 66[^223] Conditions
+## Section 1 Conditions et contenu[^244]
 
-<sup>1</sup>
+###### Art. 66[^245] Conditions
 
-Un exploitant d’installations peut s’engager à réduire ses émissions de gaz à effet de serre au sens de l’art. 31, al. 1, de la loi sur le CO<sub>2</sub> (exploitant ayant pris un engagement de réduction) si les conditions suivantes sont réunies:
-
-- a. il exerce une des activités visées à l’annexe 7;
-- b. il génère, avec l’activité visée à l’annexe 7, au moins 60 % de ses émissions de gaz à effet de serre;
-- c. il a rejeté au total un volume de gaz à effet de serre supérieur à 100 tonnes d’éq.-CO<sub>2</sub> au cours d’une des deux années écoulées.[^224]
-
-<sup>2</sup> L’ampleur de la réduction des émissions de gaz à effet de serre est fixée par un objectif d’émission ou un objectif fondé sur des mesures.
-
-<sup>3</sup>
-
-Plusieurs exploitants d’installations peuvent s’engager ensemble à réduire leurs émissions de gaz à effet de serre si les conditions suivantes sont réunies:
-
-- a. chacun d’entre eux exerce une des activités visées à l’annexe 7;
-- b. chacun d’entre eux génère, avec l’activité visée à l’annexe 7, au moins 60 % de ses émissions de gaz à effet de serre;
-- c. ils ont rejeté ensemble au total un volume de gaz à effet de serre supérieur à 100 tonnes d’éq.-CO<sub>2</sub> au cours d’une des deux années écoulées.[^225]
-
-<sup>4</sup> Les exploitants d’installations visés à l’al. 3 sont considérés comme un seul exploitant. Ils doivent désigner un représentant.[^226]
-
-###### Art. 67 Objectif d’émission
-
-<sup>1</sup> L’objectif d’émission correspond à la quantité totale maximale de gaz à effet de serre que l’exploitant d’installations peut rejeter jusqu’à la fin de 2020.[^227]
-
-<sup>2</sup> Il est déterminé par l’OFEV sur la base d’une trajectoire de réduction linéaire.
-
-<sup>3</sup>
-
-La trajectoire de réduction linéaire se détermine en fonction de l’art. 31, al. 3, de la loi sur le CO<sub>2</sub> et des éléments suivants:
-
-- a.[^228] émissions de gaz à effet de serre des installations au cours des deux années précédentes;
-- b.[^229] état de la technique utilisée dans les installations;
-- c. mesures de réduction des émissions de gaz à effet de serre réalisées et effets de ces mesures;
-- d. potentiel de réduction supplémentaire des émissions;
-- e. rentabilité des mesures possibles de réduction des émissions de gaz à effet de serre;
-- f.[^230] …
-- g. part de chaleur ou de réfrigération à distance produite par l’exploitant d’installations;
-- h. ensemble des taxes sur le CO<sub>2</sub> pouvant être économisées.
-
-<sup>4</sup> Les exploitants d’installations qui avaient pris un engagement de réduction au cours de la période allant de 2008 à 2012 et qui souhaitent le poursuivre sans interruption à partir de 2013 peuvent déposer une demande pour une détermination simplifiée de la trajectoire de réduction.[^231]
-
-<sup>5</sup> Lorsque la trajectoire de réduction est déterminée de façon simplifiée, elle s’appuie sur les émissions de gaz à effet de serre des installations en 2010 et 2011 et sur l’art. 3 de la loi sur le CO<sub>2</sub>. Si, au cours de la période allant de 2008 à 2012, l’exploitant d’installations a réalisé des prestations supplémentaires par rapport à l’engagement qu’il a pris, celles-ci sont prises en compte lors de la détermination de la trajectoire de réduction. Les prestations supplémentaires obtenues par l’emploi de déchets utilisés comme combustibles sont exclues.[^232]
-
-###### Art. 68 Objectif fondé sur des mesures
-
-<sup>1</sup> Un exploitant dont les installations ne rejettent généralement pas plus de 1500 tonnes d’éq.-CO<sub>2</sub> par an peut demander que l’ampleur de la réduction des émissions soit fixée par un objectif fondé sur des mesures.[^233]
-
-<sup>2</sup> L’objectif fondé sur des mesures correspond à la diminution de la quantité totale d’émissions de gaz à effet de serre que l’exploitant d’installations doit obtenir jusqu’à la fin de 2020 en mettant en œuvre des mesures.[^234]
-
-<sup>3</sup>
-
-Il se fonde sur l’art. 31, al. 3, de la loi sur le CO<sub>2</sub> et sur les éléments suivants:
-
-- a.[^235] état de la technique utilisée dans les installations;
-- b. potentiel de réduction supplémentaire;
-- c. rentabilité des mesures de réduction des émissions de gaz à effet de serre possibles;
-- d.[^236] …
-- e. part de chaleur ou de réfrigération à distance produite par l’exploitant d’installations;
-- f. ensemble des taxes sur le CO<sub>2</sub> qui peuvent être économisées.
-
-###### Art. 69 Demande de définition d’un engagement de réduction
-
-<sup>1</sup> La demande de définition d’un engagement de réduction doit être déposée auprès de l’OFEV au plus tard le 1<sup>er</sup> septembre de l’année précédente. L’OFEV peut, sur demande, prolonger ce délai de manière appropriée. Il définit la forme de la demande dans une directive.[^237]
+<sup>1</sup> Les exploitants d’installations peuvent prendre un engagement de réduction au sens de l’art. 31, al. 1, de la loi sur le CO<sub>2</sub> si les émissions de gaz à effet de serre découlant de l’activité économique ou de droit public correspondent au moins à 60 % des émissions totales de gaz à effet de serre du site.
 
 <sup>2</sup>
 
-La demande doit contenir des informations concernant:
+Un exploitant exerce une activité économique si les conditions suivantes sont réunies:
 
-- a. les activités visées à l’annexe 7 qu’exerce l’exploitant d’installations;
-- b. les émissions de gaz à effet de serre et les volumes de production des deux années précédentes;
-- c. l’objectif d’émission ou l’objectif fondé sur des mesures visé par l’exploitant d’installations.
+- a. il est inscrit au registre du commerce;
+- b. il dispose d’un numéro d’identification (IDE);
+- c. son activité se trouve en concurrence avec d’autres acteurs du marché.
 
-<sup>2bis</sup> La proposition d’objectif fondé sur des mesures doit être élaborée avec le concours de l’un des organismes privés mandatés à cet effet par l’OFEV en vertu de l’art. 130, al. 6.[^238]
+<sup>3</sup> La production de chaleur ou de froid pour des bâtiments d’habitation n’est pas considérée comme une activité économique.
 
-<sup>3</sup>
+<sup>4</sup>
 
-L’OFEV peut demander toutes les informations nécessaires pour définir l’engagement de réduction, notamment:
+Un engagement de réduction peut être pris si les installations exploitées par une collectivité publique sont utilisées pour l’une des activités de droit public suivantes:
 
-- a.[^239] l’état de la technique utilisée dans les installations;
-- b.[^240] les mesures de réduction des émissions de gaz à effet de serre réalisées, les effets de ces mesures et leur financement;
-- c. les mesures de réduction des émissions de gaz à effet de serre pouvant être mises en œuvre des points de vue technique et économique, avec une estimation de leurs effets et de leur coût.
+- a. exploitation de bains;
+- b. exploitation de patinoires artificielles;
+- c. exploitation de locomotives à vapeur ou de bateaux à vapeur;
+- d. exploitation d’hôpitaux et de centres médico-sociaux;
+- e. production, à partir de combustibles fossiles, de chaleur ou de froid injectés dans des réseaux régionaux de chauffage ou de refroidissement à distance ou utilisés par des exploitants d’installations visés à l’al. 1; la production de chaleur ou de froid pour des bâtiments d’habitation est exceptée.
 
-<sup>4</sup> Il peut exiger que l’exploitant d’installations remette un plan de suivi au sens de l’art. 51.[^241]
+<sup>5</sup> Les exploitants d’installations qui reçoivent une contribution pour la réduction des émissions de CO<sub>2</sub> des bâtiments ne peuvent pas prendre d’engagement de réduction pour l’année concernée.
 
-###### Art. 70 Décision
-
-L’OFEV définit l’engagement de réduction par voie de décision.
-
-###### Art. 71 Améliorations de produits en dehors des installations de production de l’exploitant d’installations
+###### Art. 66a[^246] Objet de l’engagement de réduction
 
 <sup>1</sup>
 
-Les réductions d’émissions qu’un exploitant d’installations obtient en dehors de ses propres installations de production grâce à une amélioration des produits peuvent être prises en compte sur demande pour le respect de l’engagement de réduction si les conditions suivantes sont réunies:
+Par son engagement de réduction, l’exploitant s’engage:
 
-- a. elles remplissent par analogie les conditions fixées à l’art. 5;
-- b. elles ont un lien direct avec l’activité de l’exploitant d’installations.
+- a. à atteindre une meilleure efficacité en ce qui concerne les émissions de gaz à effet de serre lui permettant de remplir l’objectif découlant de la convention d’objectifs visée à l’art. 41 ou 46, al. 2, LEne[^247], mais qui doit être chaque année au moins égale à 2,25 % de la valeur initiale de la convention d’objectifs (engagement de réduction avec objectif d’efficacité en ce qui concerne les émissions de gaz à effet de serre), ou
+- b. à atteindre un effet global de ses mesures lui permettant de remplir l’objectif de mesures découlant de la convention d’objectifs visée à l’art. 41 ou 46, al. 2, LEne, mais au moins un effet global correspondant à une réduction de gaz à effet de serre annuelle d’au moins 2,25 % par rapport à la valeur initiale de la convention d’objectifs (engagement de réduction avec objectif fondé sur des mesures).
 
-<sup>2</sup> La procédure est régie par les art. 6 à 11, qui s’appliquent par analogie.
+<sup>2</sup> La valeur minimale de 2,25 % ne s’applique qu’aux émissions de gaz à effet de serre provenant de combustibles fossiles classiques.
 
-###### Art. 72[^242] Rapport de suivi
+<sup>3</sup> L’engagement de réduction peut aussi comprendre des mesures grâce auxquelles le CO<sub>2</sub> est capté et stocké géologiquement de manière durable ou capté et piégé chimiquement de manière durable dans des carbonates minéraux utilisés dans des produits de construction, conformément aux exigences de l’annexe 19.
 
-<sup>1</sup> L’exploitant d’installations remet chaque année, au plus tard le 31 mai de l’année suivante, un rapport de suivi aux organismes privés mandatés en vertu de l’art. 130, al. 6. Si la collaboration avec les organismes privés se termine, l’exploitant remet le rapport de suivi à l’OFEN. Les organismes privés ou l’OFEN transmettent le rapport de suivi à l’OFEV.[^243]
+<sup>4</sup> Pour fixer l’objectif d’efficacité en ce qui concerne les émissions de gaz à effet de serre ou l’objectif fondé sur des mesures, toutes les mesures dont la durée d’amortissement est de six ans au plus sont prises en compte. Pour les mesures relatives aux infrastructures, notamment les mesures concernant les bâtiments, les installations à longue durée de vie et les installations conçues pour plusieurs produits ou procédés, la durée d’amortissement est de douze ans au plus.
+
+###### Art. 67[^248] Engagement de réduction avec objectif d’efficacité en ce qui concerne les émissions de gaz à effet de serre
+
+Peuvent prendre un engagement de réduction avec objectif d’efficacité en ce qui concerne les émissions de gaz à effet de serre les exploitants d’installations suivants:
+
+- a. les exploitants dont les installations ont émis des gaz à effet de serre à hauteur d’au moins 200 tonnes d’éq.‑CO<sub>2</sub> par an au cours des deux dernières années;
+- b. les exploitants qui, en vertu de l’art. 39 LEne[^249], souhaitent se faire rembourser le supplément perçu sur le réseau.
+
+###### Art. 68[^250] Engagement de réduction avec objectif fondé sur des mesures
+
+Les exploitants d’installations qui ont émis des gaz à effet de serre à hauteur de 1500 tonnes d’éq.‑CO<sub>2</sub> par an au plus au cours des deux dernières années peuvent demander un engagement de réduction avec un objectif fondé sur des mesures.
+
+###### Art. 68a[^251] Groupement d’engagement de réduction
+
+<sup>1</sup> Plusieurs exploitants d’installations peuvent s’associer en un groupement d’engagement de réduction si les conditions de l’art. 66 sont remplies pour chaque site.
+
+<sup>2</sup> La convention d’objectifs du groupement visée à l’art. 41 ou 46, al. 2, LEne[^252] doit comprendre tous les sites des exploitants participants. Un groupement ne doit pas dépasser 50 sites. L’OFEV peut octroyer, sur demande, des dérogations si les sites sont administrés de manière centralisée.
+
+<sup>3</sup> Les mesures de chaque site doivent figurer dans le plan de décarbonation. Plusieurs plans de décarbonation peuvent être soumis par groupement.
+
+<sup>4</sup> Le groupement doit désigner un représentant.
+
+## Section 2 Demande de définition d’un engagement de réduction[^253]
+
+###### Art. 69[^254]
+
+<sup>1</sup> La demande de définition d’un engagement de réduction doit être déposée auprès de l’OFEV, au plus tard le 1<sup>er</sup> septembre de l’année précédant le début de l’engagement, au moyen du système d’information et de documentation visé à l’art. 40*c*, al. 1, de la loi sur le CO<sub>2</sub>.
 
 <sup>2</sup>
 
-Le rapport de suivi doit contenir:
+Elle contient:
 
-- a. des informations concernant l’évolution des émissions de gaz à effet de serre;
-- b. des informations concernant l’évolution des volumes de production;
-- c. une comptabilité des combustibles;
-- d. une description des mesures de réduction des émissions de gaz à effet de serre mises en œuvre;
-- e. des informations concernant les éventuels écarts par rapport à la trajectoire de réduction ou à l’objectif fondé sur des mesures, avec une justification et les mesures correctives prévues.
+- a. le nom et l’adresse de l’exploitant des installations;
+- b. dans le cas d’un groupement, le nom et l’adresse de tous les exploitants participants;
+- c. le nom et les coordonnées des personnes responsables;
+- d. les informations concernant les activités économiques ou de droit public;
+- e. la quantité de gaz à effet de serre émis lors des deux années précédentes, en tonnes d’éq.‑CO<sub>2</sub>;
+- f. une analyse du potentiel de réduction;
+- g. les EGID pour chaque installation;
+- h. les IDE;
+- i. les informations concernant la caisse de compensation compétente et les numéros de décompte AVS;
+- j. dans le cas où un exploitant, en plus des installations pour lesquelles il demande la définition d’un engagement de réduction, exploite des installations pour lesquelles il ne reçoit pas de remboursement de la taxe sur le CO<sub>2</sub> ou avec lesquelles il participe au SEQE: les informations concernant la délimitation de ces installations entre les numéros de décompte AVS de l’exploitant;
+- k. la convention d’objectifs visée à l’art. 41 ou 46, al. 2, LEne[^255], y compris l’objectif d’efficacité visé en ce qui concerne les émissions de gaz à effet de serre ou l’objectif visé fondé sur des mesures.
 
-<sup>3</sup> Les données doivent être présentées dans un tableau synoptique en regard de celles des années précédentes. L’OFEV définit la forme du rapport de suivi dans une directive.
+<sup>3</sup> L’OFEV peut demander les informations supplémentaires dont il a besoin pour définir l’engagement de réduction.
 
-<sup>4</sup> L’OFEV peut demander toutes les informations qui lui sont nécessaires pour assurer le suivi.
+<sup>4</sup> Lorsqu’un exploitant d’installations utilise d’autres combustibles que les combustibles fossiles classiques, l’OFEV peut exiger qu’il remette le plan de suivi visé à l’art. 51.
 
-###### Art. 73 Adaptation de l’objectif d’émission
+<sup>5</sup> Si les informations visées à l’al. 2, let. f et k, ne sont pas encore disponibles au moment du dépôt de la demande, l’OFEV peut, sur demande, prolonger de manière appropriée le délai imparti pour fournir ces données.
+
+###### Art. 70 et 71[^256]
+
+## Section 3 Rapport de suivi et plan de décarbonation[^257]
+
+###### Art. 72[^258] Rapport de suivi
+
+<sup>1</sup> Les exploitants ayant pris un engagement de réduction remettent à l’OFEN chaque année, au plus tard le 31 mai, un rapport de suivi en la forme prescrite.
+
+<sup>2</sup>
+
+Le rapport de suivi contient les informations suivantes se rapportant à l’année précédente:
+
+- a. informations concernant l’évolution des émissions de gaz à effet de serre;
+- b. informations concernant les mesures appliquées et leur effet sur la réduction des émissions de gaz à effet de serre;
+- c. dans le cas d’un engagement de réduction avec objectif d’efficacité en ce qui concerne les émissions de gaz à effet de serre: informations concernant l’évolution de l’efficacité en ce qui concerne les émissions de gaz à effet de serre;
+- d. informations concernant l’évolution des indicateurs de production;
+- e. comptabilité des combustibles;
+- f. informations concernant les éventuels écarts par rapport à l’engagement de réduction, avec justification et mesures correctives prévues;
+- g. informations sur le type et l’effet des mesures définies dans la convention d’objectifs visée à l’art. 41 ou 46, al. 2, LEne[^259] qui, en vertu de l’art. 72*d*, ne peuvent pas être prises en compte dans le respect de l’engagement de réduction, et
+- h. tableau synoptique sous forme de série chronologique comparant les données de l’année de suivi aux données des années précédentes et aux valeurs cibles.
+
+<sup>3</sup> Si une mesure comprend l’utilisation de combustibles renouvelables, l’exploitant doit prouver que les garanties d’origine correspondantes visées à la section 2*a* de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’énergie (OEne)[^260] lui ont été attribuées dans le système des garanties d’origine des combustibles et carburants. Si cette preuve peut être apportée, le facteur d’émission pour ces combustibles est égal à zéro. La quantité de combustibles renouvelables doit être indiquée sur les factures.
+
+<sup>4</sup> L’OFEV peut demander les informations supplémentaires dont il a besoin pour évaluer le suivi.
+
+###### Art. 72a[^261] Contenu du plan de décarbonation
 
 <sup>1</sup>
 
-L’OFEV adapte l’objectif d’émission si, en raison d’une modification importante et durable des volumes de production ou de l’assortiment de produits, ou de par l’acquisition de chaleur ou de froid auprès d’un tiers, les émissions de gaz à effet de serre des installations ont été supérieures ou inférieures à la trajectoire de réduction:[^244]
+Le plan de décarbonation visé à l’art. 31*a*, let. b, de la loi sur le CO<sub>2</sub> doit contenir au minimum:
 
-- a. d’au moins 10 % par an pendant trois années consécutives, ou
-- b. d’au moins 30 % au cours d’une année.
+- a. un bilan de la totalité des émissions directes de gaz à effet de serre (art. 2, let. b, de la loi fédérale du 30 septembre 2022 sur les objectifs en matière de protection du climat, sur l’innovation et sur le renforcement de la sécurité énergétique [LCl][^262]) provenant de combustibles fossiles;
+- b. une description des installations et procédés existants;
+- c. une analyse montrant avec quelles solutions il est possible de réduire, et dans quelle mesure, les émissions de gaz à effet de serre provenant de combustibles fossiles;
+- d. les mesures à prendre sur la base de la let. c en vue de réduire les émissions de gaz à effet de serre provenant de combustibles fossiles, et
+- e. une trajectoire de réduction jusqu’en 2040 pour les émissions directes de gaz à effet de serre; la trajectoire de réduction doit être axée sur l’objectif de zéro net visé à l’art. 3 LCl et sur les valeurs indicatives visées à l’art. 4 LCl.
 
-<sup>2</sup> Il adapte l’objectif d’émission avec effet rétroactif au début de l’année au cours de laquelle la trajectoire de réduction a présenté un écart pour la première fois.
+<sup>2</sup>
 
-<sup>3</sup> Il tient compte à cet effet des critères fixés à l’art. 67, al. 3.
+S’agissant des mesures visées à l’al. 1, let. d, les informations suivantes doivent être fournies:
 
-###### Art. 74 Adaptation de l’objectif fondé sur des mesures
+- a. une description précise des mesures;
+- b. une estimation des coûts de mise en œuvre;
+- c. un calcul de l’effet des mesures en tonnes d’éq.-CO<sub>2</sub> et de son influence sur la consommation d’énergie;
+- d. un calendrier pour la mise en œuvre.
 
-<sup>1</sup> L’OFEV adapte l’objectif fondé sur des mesures lorsque les émissions de gaz à effet de serre des installations changent de manière importante en raison d’une modification des volumes de production ou de l’assortiment de produits, ou de par l’acquisition de chaleur ou de froid auprès d’un tiers.[^245]
+<sup>3</sup> Il n’est pas possible de faire valoir la remise d’attestations nationales ou internationales comme mesure dans le cadre du plan de décarbonation.
 
-<sup>2</sup> Il tient compte à cet effet des critères fixés à l’art. 68, al. 3.
+###### Art. 72b[^263] Contrôle du plan de décarbonation
 
-###### Art. 74a[^246] Imputation des attestations à l’objectif d’émission
+Le plan de décarbonation doit être contrôlé par une personne qui est enregistrée conformément à l’art. 8 de l’ordonnance du 27 novembre 2024 sur la protection du climat[^264] ou qui travaille au sein d’une organisation privée mandatée en vertu de l’art. 39, al. 2, de la loi sur le CO<sub>2</sub>.
 
-Les réductions d’émissions pour lesquelles des attestations au sens des art. 5 ou 12, al. 2, sont délivrées sont considérées, pour ce qui est de la réalisation de l’objectif, comme des gaz à effet de serre de l’exploitant d’installations.
+###### Art. 72c[^265] Remise et actualisation du plan de décarbonation
 
-###### Art. 74b[^247] Adaptation de l’engagement de réduction des exploitants d’installations CCF[^248]
+<sup>1</sup> Le plan de décarbonation doit être remis pour la première fois à l’OFEV au plus tard le 31 décembre de la troisième année de l’engagement de réduction.
 
-<sup>1</sup> L’OFEV adapte sur demande l’engagement de réduction des exploitants d’installations CCF qui demandent le remboursement de la taxe sur le CO<sub>2</sub> en vertu de l’art. 96*a*.[^249]
+<sup>2</sup> Il doit être actualisé tous les trois ans et remis à l’OFEV au plus tard le 31 décembre.
 
-<sup>2</sup> La demande doit être transmise à l’OFEV jusqu’au 31 mai de l’année suivante.
+<sup>3</sup> La remise et l’actualisation du plan de décarbonation se font au moyen du système d’information et de documentation que l’OFEV exploite en vertu de l’art. 40*c*, al. 1, de la loi sur le CO<sub>2</sub>.
+
+## Section 4[^266] Respect de l’engagement de réduction
+
+###### Art. 72d Non-prise en compte de réductions d’émissions
+
+Ne sont pas prises en compte pour le respect de l’engagement de réduction:
+
+- a. les réductions d’émissions pour lesquelles des attestations telles que visées à l’art. 9, al. 7 ont été délivrées;
+- b. les réductions d’émissions dues à des mesures pour lesquelles une aide financière de la Confédération a été accordée.
+
+###### Art. 72e Imputation d’attestations au respect de l’engagement de réduction en 2030
+
+<sup>1</sup> Un exploitant qui, pour la période 2025 à 2030, n’a pas atteint son objectif d’efficacité en ce qui concerne les émissions de gaz à effet de serre ou son objectif fondé sur des mesures peut, sur demande, se faire imputer des attestations nationales ou internationales à hauteur de 2,5 % des émissions de gaz à effet de serre qu’il a générées durant cette période afin de respecter son engagement de réduction.
+
+<sup>2</sup> La quantité imputable visée à l’al. 1 est réduite au pro rata temporis lorsque l’engagement pris par l’exploitant ne couvre qu’une partie de la période 2025 à 2030.
+
+###### Art. 72f Non-prise en compte des émissions supplémentaires de gaz à effet de serre en cas de changement d’agent énergétique et en cas de recours à la réserve pour la production d’électricité
+
+<sup>1</sup>
+
+Lorsque les émissions de gaz à effet de serre générées par les installations d’un exploitant augmentent pour l’une des raisons suivantes, les émissions supplémentaires ne sont, sur demande, pas prises en compte dans l’évaluation du respect ou du non-respect de l’engagement de réduction:
+
+- a. changement d’agent énergétique ordonné par le Conseil fédéral ou recommandé par le Département fédéral de l’économie, de la formation et de la recherche et le DETEC;
+- b. production d’électricité due au recours à la réserve d’électricité visé par l’ordonnance du 25 janvier 2023 sur une réserve d’hiver[^267].
+
+<sup>2</sup> La demande de non-prise en compte des émissions supplémentaires de gaz à effet de serre doit être remise à l’OFEV, en la forme prescrite par celui-ci, au plus tard le 31 mai de l’année suivante.
 
 <sup>3</sup>
 
-La demande doit contenir des informations concernant:
+Elle doit notamment contenir les informations suivantes:
 
-- a. les émissions de CO<sub>2</sub> pour l’année 2012 dues à la production mesurée d’électricité injectée dans le réseau;
-- b. l’évolution annuelle des émissions de CO<sub>2</sub> dues à la production mesurée d’électricité injectée dans le réseau.
+- a. le type et la quantité de l’agent énergétique remplacé l’année précédente et du nouvel agent énergétique utilisé dans le cadre du changement d’agent énergétique, ou de l’agent énergétique supplémentaire utilisé pour la production d’électricité;
+- b. le type et la quantité d’émissions de gaz à effet de serre supplémentaires générées l’année précédente;
+- c. la durée d’utilisation, durant l’année précédente, de l’autre ou du nouvel agent énergétique ou de production d’électricité due au recours à la réserve.
 
-<sup>4</sup> L’OFEV définit des consignes concernant la forme de la demande.
+## Section 5 <br>Adaptation et résiliation anticipée de l’engagement de réduction[^268]
 
-###### Art. 75[^250] Prise en compte des certificats de réduction des émissions
+###### Art. 73[^269] Obligation de communiquer les changements
+
+L’exploitant d’installations communique immédiatement à l’OFEV tout changement:
+
+- a. susceptible d’avoir des conséquences sur l’engagement de réduction;
+- b. susceptible d’avoir des conséquences sur l’obligation de participer au SEQE;
+- c. d’exploitant d’installations;
+- d. de caisse de compensation ou de numéro de décompte AVS;
+- e. de coordonnées des personnes responsables.
+
+###### Art. 73a[^270] Exclusion d’un exploitant de l’engagement de réduction pris par un groupement
+
+<sup>1</sup>
+
+Un exploitant d’installations peut être exclu pour un site de l’engagement de réduction pris par un groupement si l’une des conditions suivantes est remplie:
+
+- a. les installations ont été vendues;
+- b. l’exploitant doit participer au SEQE en raison d’une augmentation des émissions de gaz à effet de serre ses installations;
+- c. l’exploitant n’utilise plus de combustibles fossiles classiques à des fins énergétiques pour son exploitation courante;
+- d. l’exploitant ne remplit plus les conditions fixées à l’art. 66;
+- e. il n’existe plus de convention d’objectifs conformément à l’art. 31*b*, al. 2, de la loi sur le CO<sub>2</sub>, ou l’exploitant ne remet pas de plan de décarbonation.
+
+<sup>2</sup> Un site pour lequel un exploitant a été exclu d’un engagement de réduction ne peut plus faire l’objet d’un engagement de réduction.
+
+###### Art. 74[^271] Adaptation de l’engagement de réduction
+
+<sup>1</sup>
+
+L’OFEV adapte un engagement de réduction si une adaptation est indiquée en particulier pour l’une des raisons suivantes:
+
+- a. les valeurs cibles de la convention d’objectifs visée à l’art. 41 ou 46, al. 2, LEne[^272] sont adaptées;
+- b. une convention d’objectifs au sens de l’art. 41 ou 46, al. 2, LEne est remplacée;
+- c. un exploitant est libéré de l’engagement de réduction (art. 73*a* ou 74*c*);
+- d. il découle d’une communication faite conformément à l’art. 73 que l’engagement de réduction doit être adapté.
+
+<sup>2</sup> En cas d’adaptation de l’engagement de réduction, l’engagement adapté est valable avec effet rétroactif dès le début de l’année où les modifications prennent effet.
+
+###### Art. 74a et 74b[^273]
+
+###### Art. 74c[^274] Résiliation anticipée de l’engagement de réduction
+
+<sup>1</sup> Un exploitant qui souhaite résilier son engagement de réduction de manière anticipée au 31 décembre 2030 doit en faire la demande à l’OFEV le 31 mai 2031 au plus tard.
+
+<sup>2</sup>
+
+Un exploitant qui souhaite résilier son engagement de réduction de manière anticipée pour la fin d’une année civile pour l’une des raisons suivantes doit en faire la demande à l’OFEV le 31 mai de l’année suivante au plus tard:
+
+- a. l’exploitant doit participer au SEQE en raison d’une augmentation des émissions de gaz à effet de serre des installations;
+- b. l’exploitant n’utilise plus de combustibles fossiles classiques à des fins énergétiques pour son exploitation courante.
+
+###### Art. 75[^275] Prise en compte des certificats de réduction des émissions
 
 <sup>1</sup>
 
@@ -1345,56 +1533,50 @@ Les exploitants d’installations qui n’ont pas atteint leur objectif d’émi
 
 - a. pour les exploitants d’installations ayant pris un engagement de réduction au cours de la période allant de 2008 à 2012: 8 % du quintuple des émissions autorisées en moyenne par an au cours de cette période, déduction faite des certificats de réduction des émissions imputés au cours de cette période dont l’exploitant n’a pas eu besoin pour respecter l’engagement de réduction pour la période concernée;
 - b. pour les autres exploitants d’installations et les autres émissions de gaz à effet de serre: 4,5 % des émissions de gaz à effet de serre au cours de la période allant de 2013 à 2020;
-- c.[^251] pour les exploitants d’installations qui prolongent leur engagement de réduction en vertu de l’art. 31, al. 1<sup>bis</sup>, de la loi sur le CO<sub>2</sub> jusqu’à fin 2021: 4,5 % des émissions de gaz à effet de serre au cours de la période allant de 2013 à 2021.
+- c.[^276] pour les exploitants d’installations qui prolongent leur engagement de réduction en vertu de l’art. 31, al. 1<sup>bis</sup>, de la loi sur le CO<sub>2</sub> jusqu’à fin 2021: 4,5 % des émissions de gaz à effet de serre au cours de la période allant de 2013 à 2021.
 
 <sup>2</sup>
 
 La quantité des certificats de réduction des émissions pouvant être imputés conformément à l’al. 1 est modifiée comme suit:
 
 - a. pour les exploitants d’installations n’ayant pris que temporairement un engagement de réduction au cours de la période allant de 2013 à 2020, elle est diminuée au prorata de la période applicable;
-- b.[^252] pour les exploitants d’installations ayant produit, jusqu’en 2021, plus d’électricité utilisée en dehors des installations par rapport à 2012, elle est augmentée à raison de 50 % de la prestation de réduction supplémentaire nécessaire à cet effet;
+- b.[^277] pour les exploitants d’installations ayant produit, jusqu’en 2021, plus d’électricité utilisée en dehors des installations par rapport à 2012, elle est augmentée à raison de 50 % de la prestation de réduction supplémentaire nécessaire à cet effet;
 - c. pour les exploitants d’installations au sens de l’al. 1, let. a, dont l’objectif d’émission ou l’objectif fondé sur des mesures est adapté, elle est augmentée ou diminuée en fonction de l’adaptation effectuée; la quantité de certificats de réduction des émissions imputables est réduite au maximum à 8 % du quintuple des émissions autorisées en moyenne par an au cours de la période allant de 2008 à 2012, déduction faite des certificats de réduction des émissions imputés au cours de cette période.
 
-###### Art. 76 Non-respect de l’engagement de réduction et de l’obligation d’investissement[^253]
+## Section 6 <br>Non-respect de l’engagement de réduction et garantie pour la sanction[^278]
 
-<sup>1</sup> Lorsqu’un exploitant d’installations ne respecte pas son engagement de réduction des émissions, l’OFEV prononce la sanction prévue à l’art. 32 de la loi sur le CO<sub>2</sub>.[^254]
+###### Art. 76[^279] Non-respect de l’engagement de réduction
 
-<sup>1bis</sup> Si un exploitant d’installations CCF ne respecte pas l’obligation d’investissement à laquelle il s’est soumis en vertu de l’art. 96*a*, al. 2, ou 98*a*, al. 2, l’OFEV prononce la restitution de 40 % du montant perçu dans le cadre du remboursement de la taxe sur le CO<sub>2</sub> prélevée sur les combustibles utilisés pour produire de l’électricité conformément à l’art. 32*a* de la loi sur le CO<sub>2</sub>.[^255]
+<sup>1</sup> Lorsqu’un exploitant d’installations ne respecte pas son engagement de réduction faute d’avoir atteint en 2030 ou en 2040 les valeurs cibles, l’OFEV prononce la sanction visée à l’art. 32 de la loi sur le CO<sub>2</sub>.
 
-<sup>2</sup> Le délai de paiement est de 30 jours à compter de la notification de la décision. Un intérêt moratoire s’applique en cas de retard de paiement. Le DFF en fixe le taux.[^256]
+<sup>2</sup> Si l’engagement de réduction n’est pas respecté, la quantité de tonnes d’éq.-CO<sub>2</sub> émises en excédent est calculée sur la base de l’effet manquant des mesures.
 
-<sup>3</sup> Les montants restitués au titre de l’al. 1<sup>bis</sup> sont considérés comme des recettes provenant de la taxe sur le CO2.[^257]
+<sup>3</sup> Le délai de paiement de la sanction est de 30 jours à compter de la notification de la décision. Des intérêts moratoires s’appliquent en cas de retard de paiement. Le DFF en fixe le taux.
 
-###### Art. 77 Garantie pour la sanction
+###### Art. 77[^280] Garantie pour la sanction
 
-Si l’exploitant d’installations risque de ne pas atteindre son objectif, l’OFEV peut exiger une garantie pour la future sanction jusqu’à la suppression du risque.
+Si l’exploitant d’installations risque de ne pas respecter ses valeurs cibles, l’OFEV peut exiger de la part de l’Office fédéral de la douane et de la sécurité des frontières (OFDF) qu’il garantisse, jusqu’à la suppression du risque, le paiement de la sanction probable visée à l’art. 32 de la loi sur le CO<sub>2</sub>.
 
-###### Art. 78 Obligation de communiquer les changements[^258]
+###### Art. 78[^281]
 
-L’exploitant d’installations informe immédiatement l’OFEV:[^259]
+## Section 7 Publication d’informations[^282]
 
-- a. des changements susceptibles d’avoir un impact sur l’engagement de réduction des émissions;
-- b. des changements de coordonnées.
+###### Art. 79[^283]
 
-###### Art. 79[^260] Publication d’informations
+L’OFEV peut publier des informations concernant les exploitants d’installations ayant pris un engagement de réduction si elles ne compromettent ni le secret de fabrication ni le secret d’affaires. Il s’agit en particulier des informations suivantes:
 
-L’OFEV peut publier les informations suivantes si elles ne compromettent ni le secret de fabrication ni le secret d’affaires:
-
-- a. le nom des exploitants d’installations ayant pris un engagement de réduction ou des exploitants d’installations CCF;
-- b. les objectifs d’émission ou les objectifs fondés sur des mesures;
-- c. les émissions de gaz à effet de serre de chaque installation;
-- d. le volume des réductions d’émissions au sens de l’art. 71 que chaque exploitant d’installations fait imputer afin de respecter son engagement de réduction;
-- e.[^261] le nombre de certificats de réduction des émissions ou de droits d’émission que chaque exploitant d’installations remet;
-- f. le nombre de crédits au sens de l’art. 138, al. 1, let. b, que chaque exploitant d’installations fait imputer afin de respecter son engagement de réduction;
-- g. le nombre d’attestations au sens de l’art. 12 délivrées à chaque exploitant d’installations;
-- h. le volume des investissements réalisés en vertu des art. 96*a*, al. 2 ou 98*a*, al. 2;
-- i.[^262] l’organisme privé mandaté en vertu de l’art. 69, al. 2<sup>bis</sup>.
+- a. le nom et l’adresse des exploitants d’installations;
+- b. les objectifs d’efficacité en ce qui concerne les émissions de gaz à effet de serre ou les objectifs fondés sur des mesures, et leur réalisation;
+- c. les trajectoires de réduction conformément aux plans de décarbonation, et leur respect;
+- d. les organisations privées mandatées en vertu de l’art. 39, al. 2, de la loi sur le CO<sub>2</sub>.
 
 # Chapitre 6 …
 
-###### Art. 80 à 85[^263]
+###### Art. 80 à 85[^284]
 
-# Chapitre 7 Compensation des émissions de CO<sub>2</sub> des carburants
+# Chapitre 7 Mesures relatives aux carburants fossiles[^285]
+
+## Section 1 <br>Compensation des émissions de CO<sub>2</sub> générées avec des carburants fossiles[^286]
 
 ###### Art. 86 Obligation de compenser
 
@@ -1405,13 +1587,13 @@ Est soumis à l’obligation de compenser les émissions de CO<sub>2</sub> quico
 - a. met à la consommation des carburants visés à l’annexe 10, ou
 - b. transforme des gaz fossiles de combustion en gaz de carburant visés à l’annexe 10.
 
-<sup>2</sup> Les émissions de CO<sub>2</sub> des carburants qui sont totalement exonérés de l’impôt sur les huiles minérales en vertu de l’art. 17 de la loi du 21 juin 1996 sur l’imposition des huiles minérales<sup>[^264]</sup> ne doivent pas être compensées.
+<sup>2</sup> Les émissions de CO<sub>2</sub> des carburants qui sont totalement exonérés de l’impôt sur les huiles minérales en vertu de l’art. 17 de la loi du 21 juin 1996 sur l’imposition des huiles minérales<sup>[^287]</sup> ne doivent pas être compensées.
 
-###### Art. 87 Dérogation à l’obligation de compenser en cas de faibles quantités
+###### Art. 87[^288] Dérogation à l’obligation de compenser en cas de faibles quantités
 
-<sup>1</sup> L’obligation de compenser les émissions de CO<sub>2</sub>visée à l’art. 86, al. 1, ne s’applique pas aux personnes qui, au cours des trois années précédentes, ont mis à la consommation des quantités de carburants dont l’utilisation énergétique a généré moins de 1000 tonnes de CO<sub>2</sub> par an.
+<sup>1</sup> L’obligation de compenser les émissions de CO<sub>2</sub> prévue à l’art. 86, al. 1, ne s’applique pas aux personnes qui, au cours des trois années précédentes, ont mis à la consommation des quantités de carburants dont l’utilisation énergétique a généré moins de 10 000 tonnes de CO<sub>2</sub> par an.
 
-<sup>2</sup> La dérogation s’applique jusqu’au début de l’année au cours de laquelle les émissions de CO<sub>2</sub> générées lors de l’utilisation énergétique des carburants mis à la consommation s’élèvent à plus de 1000 tonnes de CO<sub>2</sub>.
+<sup>2</sup> La dérogation s’applique jusqu’au début de l’année au cours de laquelle les émissions de CO<sub>2</sub> générées lors de l’utilisation énergétique des carburants mis à la consommation s’élèvent à plus de 10 000 tonnes.
 
 ###### Art. 88 Groupements de compensation
 
@@ -1421,23 +1603,28 @@ Est soumis à l’obligation de compenser les émissions de CO<sub>2</sub> quico
 
 <sup>3</sup> Il doit désigner un représentant.
 
-###### Art. 89[^265] Taux de compensation
+###### Art. 89[^289] Taux de compensation
 
 <sup>1</sup> Les émissions de CO<sub>2</sub> générées lors de l’utilisation énergétique des carburants mis à la consommation au cours de l’année concernée doivent être compensées.
 
-<sup>2</sup> Le taux de compensation en Suisse est fixé à au moins 15 % à partir de 2022.
+<sup>2</sup> La part des émissions de CO<sub>2</sub> à compenser (taux de compensation) en Suisse est fixée à au moins 12 % à partir de 2025.[^290]
 
 <sup>3</sup>
 
 Le taux de compensation total est fixé comme suit:
 
-- a. pour 2022: 17 %;
-- b. pour 2023: 20 %;
-- c. à partir de 2024: 23 %.
+- a. pour 2025: 25 %;
+- b. pour 2026: 30 %;
+- c. pour 2027: 35 %;
+- d. pour 2028: 40 %;
+- e. pour 2029: 45 %;
+- f. pour 2030: 50 %.[^291]
 
 <sup>4</sup> Les émissions de CO<sub>2</sub> de chaque carburant sont calculées à l’aide des facteurs d’émission définis à l’annexe 10.
 
-###### Art. 90[^266] Mesures compensatoires admises
+<sup>5</sup> En 2027, l’OFEV contrôle les taux de compensation en tenant compte des émissions dues aux transports et des prix des attestations internationales.[^292]
+
+###### Art. 90[^293] Mesures compensatoires admises
 
 <sup>1</sup> Pour remplir l’obligation de compenser, la remise d’attestations pour des réductions d’émissions ou pour le renforcement des prestations de puits de carbone est admise.
 
@@ -1447,13 +1634,13 @@ Le taux de compensation total est fixé comme suit:
 
 ###### Art. 91 Respect de l’obligation de compenser
 
-<sup>1</sup> La personne soumise à l’obligation de compenser les émissions de CO<sub>2</sub> a jusqu’au 31 décembre de l’année suivante pour remplir cette obligation.[^267]
+<sup>1</sup> La personne soumise à l’obligation de compenser les émissions de CO<sub>2</sub> a jusqu’au 31 décembre de l’année suivante pour remplir cette obligation.[^294]
 
-<sup>2</sup> …[^268]
+<sup>2</sup> …[^295]
 
-<sup>3</sup> …[^269]
+<sup>3</sup> …[^296]
 
-<sup>4</sup> Pour respecter son obligation de compenser, la personne soumise à cette obligation rend compte de manière détaillée et transparente des coûts par tonne de CO<sub>2</sub> compensée.[^270]
+<sup>4</sup> Pour respecter son obligation de compenser, la personne soumise à cette obligation rend compte de manière détaillée et transparente des coûts par tonne de CO<sub>2</sub> compensée.[^297]
 
 <sup>5</sup>
 
@@ -1461,17 +1648,17 @@ Pour chaque personne soumise à l’obligation de compenser, les données et les
 
 - a. la quantité d’émissions de CO<sub>2</sub> qui doivent être compensées;
 - b. la quantité d’attestations non encore utilisées pour remplir l’obligation de compenser;
-- c. le montant des coûts par tonne de CO<sub>2</sub> compensée.[^271]
+- c. le montant des coûts par tonne de CO<sub>2</sub> compensée.[^298]
 
 ###### Art. 92 Non-respect de l’obligation de compenser
 
 <sup>1</sup> Si la personne soumise à l’obligation de compenser les émissions de CO<sub>2</sub>ne remplit pas son obligation dans les délais, l’OFEV lui impartit un délai supplémentaire approprié.
 
-<sup>2</sup> Si elle n’a pas rempli son obligation à l’expiration de ce délai, l’OFEV prononce la sanction prévue à l’art. 28 de la loi sur le CO<sub>2</sub>.
+<sup>2</sup> Si elle n’a pas rempli son obligation à l’expiration de ce délai, l’OFEV prononce la sanction prévue à l’art. 28*e*[^299] de la loi sur le CO<sub>2</sub>.
 
-<sup>3</sup> Le délai de paiement est de 30 jours à compter de la notification de la décision. Un intérêt moratoire s’applique en cas de retard de paiement. Le DFF en fixe le taux.[^272]
+<sup>3</sup> Le délai de paiement est de 30 jours à compter de la notification de la décision. Un intérêt moratoire s’applique en cas de retard de paiement. Le DFF en fixe le taux.[^300]
 
-<sup>4</sup> Le délai concernant la remise des droits d’émission et des attestations internationales est fixé au 1<sup>er</sup> juin de l’année suivante.[^273]
+<sup>4</sup> Le délai concernant la remise des droits d’émission et des attestations internationales est fixé au 1<sup>er</sup> juin de l’année suivante.[^301]
 
 # Chapitre 8 Taxe sur le CO<sub>2</sub>
 
@@ -1482,7 +1669,7 @@ Pour chaque personne soumise à l’obligation de compenser, les données et les
 La fabrication, l’extraction et l’importation des combustibles suivants sont soumises à la taxe sur le CO<sub>2</sub>:
 
 - a. charbon;
-- b. autres combustibles énumérés à l’art. 2 de la loi sur le CO<sub>2</sub>, dans la mesure où ils sont soumis à l’impôt sur les huiles minérales au sens de la loi du 21 juin 1996 sur l’imposition des huiles minérales<sup>[^274]</sup>.
+- b. autres combustibles énumérés à l’art. 2 de la loi sur le CO<sub>2</sub>, dans la mesure où ils sont soumis à l’impôt sur les huiles minérales au sens de la loi du 21 juin 1996 sur l’imposition des huiles minérales<sup>[^302]</sup>.
 
 ###### Art. 94 Montant de la taxe
 
@@ -1499,11 +1686,11 @@ Le montant de la taxe augmente comme suit:
   à partir du 1<sup>er</sup> janvier 2018:
   - 1. à 96 francs par tonne de CO<sub>2</sub> si, en 2016, les émissions de CO<sub>2</sub> générées par les combustibles sont supérieures à 73 % des émissions de 1990,
   - 2. à 120 francs par tonne de CO<sub>2</sub> si, en 2016, les émissions de CO<sub>2</sub> générées par les combustibles sont supérieures à 76 % des émissions de 1990;
-- d.[^275] à partir du 1<sup>er</sup> janvier 2022: à 120 francs par tonne de CO<sub>2</sub> si, en 2020, les émissions de CO<sub>2</sub> générées par les combustibles sont supérieures à 67 % des émissions de 1990.
+- d.[^303] à partir du 1<sup>er</sup> janvier 2022: à 120 francs par tonne de CO<sub>2</sub> si, en 2020, les émissions de CO<sub>2</sub> générées par les combustibles sont supérieures à 67 % des émissions de 1990.
 
 <sup>2</sup> La taxe sur le CO<sub>2</sub> est perçue selon le tarif fixé à l’annexe 11.
 
-###### Art. 95[^276] Preuve du versement de la taxe
+###### Art. 95[^304] Preuve du versement de la taxe
 
 Quiconque fait le commerce des combustibles visés à l’art. 93 doit indiquer, sur les factures destinées aux acquéreurs, la quantité de combustibles soumis à la taxe sur le CO<sub>2</sub> et le montant de la taxe appliqué.
 
@@ -1517,7 +1704,7 @@ Peuvent demander le remboursement de la taxe sur le CO<sub>2</sub> les exploitan
 
 - a. qui sont exemptés de la taxe sur le CO<sub>2</sub>;
 - b. qui exploitent des installations CCF ne participant pas au SEQE et qui n’ont pas pris d’engagement de réduction (art. 32*a*, al. 1, loi sur le CO<sub>2</sub>), ou
-- c. qui n’utilisent pas à des fins énergétiques les combustibles soumis à la taxe sur le CO<sub>2</sub> (art. 32*c* de la loi sur le CO<sub>2</sub>).[^277]
+- c. qui n’utilisent pas à des fins énergétiques les combustibles soumis à la taxe sur le CO<sub>2</sub> (art. 32*c* de la loi sur le CO<sub>2</sub>).[^305]
 
 <sup>2</sup>
 
@@ -1525,33 +1712,11 @@ Sont exemptés de la taxe sur le CO<sub>2</sub>:
 
 - a. les exploitants d’installations participant au SEQE (art. 17 de la loi sur le CO<sub>2</sub>);
 - b. *abrogée*
-- c. les exploitants d’installations ayant pris un engagement de réduction (art. 31 et 31*a* de la loi sur le CO<sub>2</sub>).[^278]
+- c. les exploitants d’installations ayant pris un engagement de réduction (art. 31 et 31*a* de la loi sur le CO<sub>2</sub>).[^306]
 
-###### Art. 96a[^279] Remboursement pour les exploitants d’installations CCF ayant pris un engagement de réduction[^280]
+###### Art. 96a[^307]
 
-<sup>1</sup>
-
-Sur demande, un exploitant d’installations ayant pris un engagement de réduction et qui exploite des installations CCF obtient le remboursement de 60 % de la taxe sur le CO<sub>2</sub> prélevée sur les combustibles utilisés pour produire de l’électricité conformément à l’art. 32*a* de la loi sur le CO<sub>2</sub>:[^281]
-
-- a. si une ou plusieurs installations CCF possèdent une puissance calorifique de combustion d’au moins 0,5 MW et au plus de 20 MW;
-- b. si une ou plusieurs installations CCF ont produit 1,2 GWh supplémentaire par an par rapport à 2012 à partir de combustibles fossiles, et
-- c.[^282] si l’électricité supplémentaire produite a été utilisée en dehors des installations.
-
-<sup>2</sup>
-
-Il a droit au remboursement des 40 % restants de la taxe sur le CO<sub>2</sub> prélevée sur les combustibles utilisés pour produire de l’électricité conformément à l’art. 32*a* de la loi sur le CO<sub>2</sub>:[^283]
-
-- a.[^284] s’il engage ce montant dans des mesures visées à l’art. 31*a*, al. 2, de la loi sur le CO<sub>2</sub>;
-- b. si les mesures servent à accroître efficacement la performance énergétique;
-- c.[^285] s’il ne met pas en œuvre les mesures dans une autre installation dont l’exploitant est soumis à un engagement de réduction ou participe au SEQE;
-- d.[^286] s’il ne fait pas valoir l’efficacité des mesures autrement;
-- e.[^287] s’il met en œuvre les mesures d’ici 2021;
-- f.[^288] s’il fournit régulièrement un rapport à l’OFEV, conformément à l’art. 72, et
-- g.[^289] s’il annonce et justifie auprès de l’OFEV les éventuels écarts par rapport à l’obligation d’investissement visée à la let. a, et qu’il indique les mesures de correction prévues.
-
-<sup>3</sup> L’OFEV peut prolonger le délai prévu à l’al. 2, let. e, de deux ans sur demande.
-
-###### Art. 96b[^290] Remboursement pour les exploitants de centrales thermiques à combustibles fossiles
+###### Art. 96b[^308] Remboursement pour les exploitants de centrales thermiques à combustibles fossiles
 
 <sup>1</sup> Sur demande, un exploitant de centrales thermiques à combustibles fossiles obtient le remboursement de la différence entre la taxe sur le CO2 prélevée sur les combustibles qu’il a payée et le prix minimal selon l’art. 17 de la loi sur le CO<sub>2</sub>.
 
@@ -1564,43 +1729,42 @@ Sont réputées centrales thermiques à combustibles fossiles les installations 
 - c. qui vendent de l’électricité à des tiers;
 - d. qui sont exploitées sur un emplacement pendant au moins deux ans ou pendant plus de 50 heures par an;
 - e. qui ne sont pas utilisées exclusivement à des fins de recherche, de développement ou de mise à l’étude de procédés et produits nouveaux, et
-- f. dont le but principal n’est pas l’élimination des déchets urbains et des déchets spéciaux au sens de l’art. 3, let. a et c, OLED[^291].
+- f. dont le but principal n’est pas l’élimination des déchets urbains et des déchets spéciaux au sens de l’art. 3, let. a et c, OLED[^309].
 
 <sup>3</sup> Pour le calcul des coûts externes au sens de l’art. 17 de la loi sur le CO<sub>2</sub>, l’OFEV tient compte en particulier de l’état respectif des connaissances scientifiques.
 
-<sup>4</sup> Les exploitants de centrales thermiques à combustibles fossiles ont jusqu’au 30 juin pour présenter la demande de remboursement à l’OFEV à l’attention de l’autorité d’exécution. La demande doit indiquer le prix payé pour l’acquisition des droits d’émission des douze mois écoulés. Les justificatifs nécessaires doivent être joints à la demande.
+<sup>4</sup> Les exploitants doivent demander à l’OFEV le 30 juin au plus tard une confirmation de la quantité de combustible donnant droit au remboursement et du montant du remboursement partiel. Ils doivent indiquer le prix payé pour l’acquisition des droits d’émission des douze mois écoulés et fournir les justificatifs nécessaires. L’OFEV peut demander les informations complémentaires qui lui sont nécessaires pour délivrer la confirmation.[^310]
 
-<sup>5</sup> Si l’exploitant ne fournit pas de données pouvant être prouvées sur les montants acquittés, ceux-ci sont réputés avoir une valeur de zéro franc.[^292]
+<sup>5</sup> Si l’exploitant ne fournit pas de données pouvant être prouvées sur les montants acquittés, ceux-ci sont réputés avoir une valeur de zéro franc.[^311]
 
-###### Art. 97 Demande de remboursement[^293]
+<sup>6</sup> L’exploitant peut demander à l’OFDF, en la forme prescrite par ce dernier, le versement du montant à rembourser dans un délai de six mois à compter de la délivrance de la confirmation de l’OFEV.[^312]
 
-<sup>1</sup> La demande de remboursement doit être présentée en la forme prescrite par l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^294].
+<sup>7</sup> La confirmation de l’OFEV et les factures correspondant aux taxes sur le CO<sub>2</sub> qui ont été versées doivent être fournies à l’OFDF sur demande.[^313]
 
-<sup>2</sup>
+<sup>8</sup>
 
-Elle doit comporter:
+Le droit au remboursement s’éteint:
 
-- a. une liste exacte des taxes sur le CO<sub>2</sub> qui ont été versées;
-- b.[^295] …
-- c. la quantité et le genre de combustibles acquis;
-- d. le montant de la taxe appliqué.
+- a. si la confirmation de l’OFEV n’est pas obtenue dans les délais, ou
+- b. si le versement du montant à rembourser n’est pas demandé dans les délais à l’OFDF.[^314]
 
-<sup>3</sup> L’OFDF peut demander toutes les preuves qui lui sont nécessaires pour rembourser la taxe. En particulier, les factures correspondant aux taxes sur le CO<sub>2</sub> qui ont été versées doivent être fournies sur demande.[^296]
+###### Art. 97 Demande de remboursement[^315]
 
-###### Art. 98 Périodicité du remboursement[^297]
+<sup>1</sup> La demande de remboursement doit être présentée à l’OFDF en la forme prescrite par ce dernier.[^316]
 
-<sup>1</sup> La demande de remboursement porte sur une période de douze mois. Lorsqu’elle concerne un montant d’au moins 100 000 francs, elle peut porter sur une période plus courte.[^298]
+<sup>2</sup> Elle doit indiquer la quantité et le genre de combustible par achat.[^317]
 
-<sup>2</sup>
+<sup>3</sup> L’OFDF[^318] peut demander toutes les preuves qui lui sont nécessaires pour rembourser la taxe. En particulier, les factures correspondant aux taxes sur le CO<sub>2</sub> qui ont été versées doivent être fournies sur demande.[^319]
 
-Elle doit être déposée au plus tard le 30 juin pour les taxes sur le CO<sub>2</sub> versées:
+###### Art. 98 Périodicité du remboursement[^320]
 
-- a. l’année précédente;
-- b. au cours de l’exercice clos l’année précédente.
+<sup>1</sup> Une demande de remboursement peut porter sur une période allant d’un à douze mois.[^321]
+
+<sup>2</sup> Elle doit être présentée dans les six mois suivant la fin de l’exercice au cours duquel le combustible soumis à la taxe sur le CO<sub>2</sub> a été acheté.[^322]
 
 <sup>3</sup> Le droit au remboursement s’éteint si la demande n’est pas présentée dans les délais.
 
-###### Art. 98a[^299] Remboursement pour les exploitants d’installations CCF qui ne participent pas au SEQE et ne sont pas non plus soumis à un engagement de réduction
+###### Art. 98a[^323] Remboursement pour les exploitants d’installations CCF qui ne participent pas au SEQE et ne sont pas non plus soumis à un engagement de réduction
 
 <sup>1</sup> Sur demande, un exploitant d’installations qui ne participe pas au SEQE et n’est pas non plus soumis à un engagement de réduction et qui exploite des installations CCF conformément à l’art. 32*a*, al. 1, de la loi sur le CO<sub>2</sub> obtient, pour chaque installation CCF dont la puissance calorifique de combustion atteint au moins 0,5 MW et au plus 20 MW, le remboursement de 60 % de la taxe sur le CO<sub>2</sub> prélevée sur les combustibles utilisés pour produire de l’électricité.
 
@@ -1616,43 +1780,54 @@ L’exploitant d’installations CCF a droit au remboursement des 40 % restants 
 
 <sup>3</sup> Sur demande, l’OFEV peut prolonger de deux ans le délai fixé à l’al. 2, let. e.
 
-###### Art. 98b[^300] Demande de remboursement pour les exploitants d’installations CCF qui ne participent pas au SEQE et ne sont pas non plus soumis à un engagement de réduction[^301]
+###### Art. 98b[^324] Demande de remboursement pour les exploitants d’installations CCF qui ne participent pas au SEQE et ne sont pas non plus soumis à un engagement de réduction[^325]
 
 <sup>1</sup>
 
-Les exploitants d’installations CCF qui ne participent pas au SEQE et ne sont pas non plus soumis à un engagement de réduction ont jusqu’au 30 juin pour présenter la demande de remboursement à l’attention de l’autorité d’exécution. La demande doit comporter notamment les éléments suivants:[^302]
+Un exploitant d’installations CCF qui ne participe pas au SEQE et n’est pas soumis à un engagement de réduction doit, le 30 juin au plus tard, demander à l’OFEV une confirmation de la quantité de combustible donnant droit au remboursement. Il doit notamment fournir les informations suivantes:[^326]
 
 - a. la quantité de combustibles soumis à la taxe utilisée pour la production d’électricité, calculée sur la base de la quantité d’électricité annuelle indiquée sur la garantie d’origine et du pouvoir calorifique de l’agent énergétique utilisé;
-- b. la garantie d’origine visée à l’art. 9, al. 1, LEne[^303];
+- b. la garantie d’origine visée à l’art. 9, al. 1, LEne[^327];
 - c. les informations relatives à la puissance calorifique de combustion;
 - d. le rapport de suivi;
 - e. les informations relatives à l’évolution annuelle des émissions de CO<sub>2</sub> générées par la production d’électricité mesurée;
-- f. la confirmation du canton d’implantation attestant que l’ordonnance sur la protection de l’air est respectée;
+- f.[^328] la confirmation du canton d’implantation attestant que les valeurs limites d’émission fixées par l’ordonnance du 16 décembre 1985 sur la protection de l’air[^329] ont été respectées;
 - g. des informations sur les mesures prévues;
-- [tab] h. et i.[^304]…
-- j.[^305] la confirmation attestant que les installations CCF n’ont pas été exploitées en recourant à des combustibles soumis à la taxe sur le CO<sub>2</sub> et l’indication du montant de la taxe appliqué.
+- h. et i.[^330] …
+- j.[^331] la confirmation attestant que les installations CCF n’ont pas été exploitées en recourant à des combustibles soumis à la taxe sur le CO<sub>2</sub> et l’indication du montant de la taxe appliqué.
 
-<sup>2</sup> L’OFEV définit des consignes concernant la forme de la demande.
+<sup>2</sup> …[^332]
 
-<sup>3</sup> Il examine les conditions visées à l’al. 1, let. a à g, et transmet la demande à l’OFDF pour décision.
+<sup>3</sup> L’exploitant peut demander à l’OFDF, en la forme prescrite par ce dernier, le versement du montant à rembourser dans les six mois suivant la délivrance de la confirmation de l’OFEV.[^333]
 
-<sup>3bis</sup> Sur demande, les factures correspondant aux taxes sur le CO<sub>2</sub> qui ont été versées doivent être fournies à l’OFDF.[^306]
+<sup>3bis</sup> La confirmation de l’OFEV et les factures correspondant aux taxes sur le CO<sub>2</sub> qui ont été versées doivent être fournies à l’OFDF sur demande.[^334]
 
 <sup>4</sup> Le rapport de suivi visé à l’al. 1, let. d, doit notamment comporter des informations relatives à l’évolution des émissions de CO<sub>2</sub> générées par la production d’électricité, ainsi qu’une description des mesures prises et des investissements effectués. L’OFEV définit des consignes concernant la forme du rapport.
 
-###### Art. 98c[^307] Périodicité du remboursement pour les exploitants d’installations CCF qui ne participent pas au SEQE et ne sont pas non plus soumis à un engagement de réduction[^308]
+###### Art. 98c[^335] Périodicité du remboursement pour les exploitants d’installations CCF qui ne participent pas au SEQE et ne sont pas non plus soumis à un engagement de réduction[^336]
 
 <sup>1</sup> La demande de remboursement au sens de l’art. 98*b* est déposée pour une période de douze mois et porte sur les combustibles utilisés l’année précédente, ou au cours de l’exercice clos l’année précédente.
 
 <sup>2</sup> Le remboursement est effectué par l’OFDF et équivaut à 100 % de la taxe sur le CO<sub>2</sub> prélevée sur les carburants utilisés pour produire de l’électricité.
 
-<sup>3</sup> Le droit au remboursement s’éteint si la demande n’est pas présentée dans les délais.
+<sup>3</sup>
+
+Le droit au remboursement s’éteint:
+
+- a. si la confirmation de l’OFEV n’est pas obtenue dans les délais, ou
+- b. si le versement du montant à rembourser n’est pas demandé dans les délais à l’OFDF.[^337]
+
+###### Art. 98d[^338] Non-respect de l’obligation d’investissement incombant aux exploitants d’installations CCF qui ne participent pas au SEQE et n’est pas soumis à un engagement de réduction
+
+<sup>1</sup> Si un exploitant d’installations CCF qui ne participe pas au SEQE et n’est pas soumis à un engagement de réduction ne respecte pas l’obligation d’investissement prévue à l’art. 32*b*, al. 2, de la loi sur le CO<sub>2</sub>, l’OFEV ordonne la restitution de 40 % du remboursement obtenu.
+
+<sup>2</sup> Les montants restitués sont considérés comme des recettes de la taxe sur le CO<sub>2</sub>.
 
 ###### Art. 99 Remboursement pour une utilisation non énergétique
 
 <sup>1</sup> Quiconque utilise des combustibles soumis à la taxe à des fins non énergétiques et souhaite demander un remboursement doit apporter la preuve que les quantités concernées n’ont pas été utilisées à des fins énergétiques. Il doit à cet effet tenir des relevés de l’entrée, de la sortie et de la consommation des combustibles et des relevés de stocks (contrôles de la consommation).
 
-<sup>1bis</sup> L’OFDF peut accorder le remboursement de la taxe prélevée sur les combustibles utilisés à des fins non énergétiques sur la base de la quantité achetée, pour autant que les conditions d’exploitation ne laissent aucun doute quant à l’utilisation à des fins non énergétiques et que le requérant confirme à l’OFDF que les combustibles concernés n’ont pas été utilisés à des fins énergétiques.[^309]
+<sup>1bis</sup> L’OFDF peut accorder le remboursement de la taxe prélevée sur les combustibles utilisés à des fins non énergétiques sur la base de la quantité achetée, pour autant que les conditions d’exploitation ne laissent aucun doute quant à l’utilisation à des fins non énergétiques et que le requérant confirme à l’OFDF que les combustibles concernés n’ont pas été utilisés à des fins énergétiques.[^339]
 
 <sup>2</sup> La demande de remboursement doit être présentée en la forme prescrite par l’OFDF.
 
@@ -1662,23 +1837,23 @@ Elle doit comporter des informations sur:
 
 - a. le type d’utilisation non énergétique;
 - b. la quantité et le genre de combustibles utilisés à des fins non énergétiques;
-- c. le montant de la taxe appliqué.
+- c.[^340] …
 
-<sup>4</sup> L’OFDF peut demander toutes les preuves qui lui sont nécessaires pour rembourser la taxe. En particulier, les factures correspondant aux taxes sur le CO<sub>2</sub> qui ont été versées doivent être fournies sur demande.[^310]
+<sup>4</sup> L’OFDF peut demander toutes les preuves qui lui sont nécessaires pour rembourser la taxe. En particulier, les factures correspondant aux taxes sur le CO<sub>2</sub> qui ont été versées doivent être fournies sur demande.[^341]
 
 ###### Art. 100 Périodicité du remboursement pour une utilisation non énergétique
 
 <sup>1</sup> La demande de remboursement peut porter sur des périodes allant d’un à douze mois.
 
-<sup>2</sup> Elle doit être déposée dans les trois mois suivant la clôture de l’exercice.
+<sup>2</sup> Elle doit être déposée dans les six mois suivant la fin de l’exercice au cours duquel le combustible a été consommé ou acheté.[^342]
 
-<sup>3</sup> Les combustibles qui ont été utilisés plus de deux ans avant le dépôt de la demande ne peuvent pas faire l’objet d’un remboursement.
+<sup>3</sup> Le droit au remboursement s’éteint si la demande n’est pas déposée dans les délais.[^343]
 
 ###### Art. 101 Conservation des pièces justificatives
 
 Tous les documents importants pour le remboursement doivent être conservés pendant cinq ans et présentés sur demande à l’OFDF.
 
-###### Art. 102[^311] Montant minimal
+###### Art. 102[^344] Montant minimal
 
 Les montants inférieurs à 100 francs par demande ne sont pas remboursés.
 
@@ -1688,7 +1863,15 @@ Si un exploitant d’installations ou une personne au sens de l’art. 96 enfrei
 
 # Chapitre 9 Utilisation du produit de la taxe sur le CO<sub>2</sub>
 
-## Section 1[^312] Contributions globales pour la réduction à long terme des émissions de CO<sub>2</sub> des bâtiments
+## Section 1[^345] Calcul du produit de la taxe sur le CO<sub>2</sub>
+
+###### Art. 103a
+
+<sup>1</sup> Le produit de la taxe sur le CO<sub>2</sub> se compose des recettes courantes de la taxe, déduction faite de l’indemnité d’exécution (art. 132) et des pertes sur débiteurs.
+
+<sup>2</sup> Sont considérées comme recettes courantes les recettes brutes issues de la taxe, déduction faite des remboursements de la taxe et de la part de la Principauté de Liechtenstein visée à l’art. 6, al. 2, de l’accord du 29 janvier 2010 relatif au Traité entre la Confédération suisse et la Principauté de Liechtenstein concernant les taxes environnementales dans la Principauté de Liechtenstein[^346].
+
+## Section 1a[^347] <br>Contributions globales pour la réduction à long terme des émissions de CO<sub>2</sub> des bâtiments
 
 ###### Art. 104 Droit aux contributions globales
 
@@ -1696,7 +1879,7 @@ Si un exploitant d’installations ou une personne au sens de l’art. 96 enfrei
 
 La Confédération accorde des contributions globales aux cantons, conformément à l’art. 34, al. 1, de la loi sur le CO<sub>2</sub>, afin d’encourager des mesures de réduction à long terme des émissions de CO<sub>2</sub> des bâtiments y compris les mesures de diminution de la consommation d’électricité durant les mois d’hiver:
 
-- a. si les exigences visées aux art. 55 à 60 de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’énergie (OEne)[^313] sont respectées;
+- a. si les exigences visées aux art. 55 à 60 de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’énergie (OEne)[^348] sont respectées;
 - b. si les mesures réduisent efficacement les émissions de CO<sub>2</sub> et contribuent également à la diminution de la consommation d’électricité durant les mois d’hiver, et
 - c. si les mesures sont mises en œuvre de manière harmonisée au niveau intercantonal.
 
@@ -1704,20 +1887,20 @@ La Confédération accorde des contributions globales aux cantons, conformément
 
 Elle n’accorde pas de contributions globales notamment pour les mesures suivantes:
 
-- a.[^314] mesures mises en œuvre dans des installations dont l’exploitant est soumis à un engagement de réduction conformément à la loi sur le CO<sub>2</sub> ou participe au SEQE;
+- a.[^349] mesures mises en œuvre dans des installations dont l’exploitant est soumis à un engagement de réduction conformément à la loi sur le CO<sub>2</sub> ou participe au SEQE;
 - b. mesures mises en œuvre dans le cadre d’accords passés avec la Confédération au sens de l’art. 4, al. 3, de la loi sur le CO<sub>2</sub> en vue d’atteindre l’objectif de réduction légal, lorsqu’elles ne permettent pas de réduire davantage les émissions;
 - c. mesures faisant déjà l’objet d’une aide de la Confédération ou d’une organisation privée du domaine du climat, lorsqu’elles ne permettent pas de réduire davantage les émissions.
 
 ###### Art. 105 Procédure
 
-La procédure est régie par les art. 63, 64 et 67 OEne[^315] et prévoit les modalités suivantes:
+La procédure est régie par les art. 63, 64 et 67 OEne[^350] et prévoit les modalités suivantes:
 
 - a. le canton doit, en outre, dans sa demande de contributions globales, se déclarer disposé à mener un programme de mesures conformément à l’art. 104;
 - b. l’OFEN transmet la demande à l’OFEV pour information.
 
 ###### Art. 106 Utilisation des moyens
 
-Le canton doit utiliser au moins 80 % des moyens dont il dispose grâce aux contributions globales de la Confédération et aux crédits alloués par les cantons eux-mêmes au programme concerné, pour des mesures destinées à l’utilisation de l’énergie et des rejets de chaleur conformément à l’art. 50 LEne[^316].
+Le canton doit utiliser au moins 80 % des moyens dont il dispose grâce aux contributions globales de la Confédération et aux crédits alloués par les cantons eux-mêmes au programme concerné, pour des mesures destinées à l’utilisation de l’énergie et des rejets de chaleur conformément à l’art. 50 LEne[^351].
 
 ###### Art. 107 Versement
 
@@ -1737,7 +1920,7 @@ Les contributions globales sont versées annuellement aux cantons.
 
 ###### Art. 110 Rapport
 
-<sup>1</sup> Le rapport est élaboré conformément à l’art. 59 OEne[^317].
+<sup>1</sup> Le rapport est élaboré conformément à l’art. 59 OEne[^352].
 
 <sup>2</sup> Outre les informations visées à l’art. 59, al. 3, OEne, le rapport doit fournir pour chaque projet ayant fait l’objet d’une aide, en les détaillant mesure par mesure, des renseignements adéquats sur les réductions d’émissions attendues et obtenues grâce au programme d’encouragement.
 
@@ -1745,25 +1928,25 @@ Les contributions globales sont versées annuellement aux cantons.
 
 ###### Art. 111 Contrôle
 
-Le contrôle visant à déterminer si les contributions globales sont utilisées correctement se fonde sur l’art. 60 OEne[^318].
+Le contrôle visant à déterminer si les contributions globales sont utilisées correctement se fonde sur l’art. 60 OEne[^353].
 
 ###### Art. 111a
 
 Abrogé
 
-## Section 1a Soutien de projets d’utilisation directe de la géothermie pour la production de chaleur[^319]
+## Section 1b[^354] Soutien de projets d’utilisation directe de la géothermie pour la production de chaleur[^355]
 
-###### Art. 112[^320] Projets donnant droit à une contribution
+###### Art. 112[^356] Projets donnant droit à une contribution
 
 <sup>1</sup> Des projets visant à utiliser directement la géothermie pour la production de chaleur (art. 34, al. 2, loi sur le CO<sub>2</sub>) peuvent recevoir des contributions pour la prospection et la mise en valeur de réservoirs géothermiques, s’ils remplissent les exigences visées à l’annexe 12.
 
 <sup>2</sup> Les contributions se montent au plus à 60 % des coûts d’investissement imputables du projet; elles sont fixées à l’annexe 12.
 
-###### Art. 113[^321] Demande
+###### Art. 113[^357] Demande
 
 <sup>1</sup> La demande de contribution doit être déposée auprès de l’OFEN.
 
-<sup>2</sup> La demande de soutien à la prospection doit remplir les exigences visées à l’annexe 12, ch. 3.1, et la demande de soutien pour la mise en valeur, les exigences visées à l’annexe 12, ch. 4.1 et 4.2. Le requérant doit apporter la preuve que les demandes d’autorisations et de concessions nécessaires à la réalisation du projet ont été déposées de manière complète auprès des autorités compétentes et que le financement du projet est garanti.[^322]
+<sup>2</sup> La demande de soutien à la prospection doit remplir les exigences visées à l’annexe 12, ch. 3.1, et la demande de soutien pour la mise en valeur, les exigences visées à l’annexe 12, ch. 4.1 et 4.2. Le requérant doit apporter la preuve que les demandes d’autorisations et de concessions nécessaires à la réalisation du projet ont été déposées de manière complète auprès des autorités compétentes et que le financement du projet est garanti.[^358]
 
 <sup>3</sup> Pour examiner les demandes, l’OFEN recourt à un groupe d’experts indépendant du projet composé de six spécialistes au plus. Le canton d’implantation peut en outre déléguer un représentant au sein du groupe d’experts.
 
@@ -1771,15 +1954,15 @@ Abrogé
 
 <sup>5</sup> Si les conditions donnant droit à une contribution sont remplies, la Confédération conclut un contrat de droit administratif avec le requérant. Ce contrat fixe notamment les conditions de la restitution prévue par l’art. 113*b*.
 
-###### Art. 113a[^323] Ordre de prise en compte
+###### Art. 113a[^359] Ordre de prise en compte
 
 <sup>1</sup> S’il n’y a pas ou pas suffisamment de moyens à disposition pour un projet, l’OFEN inscrit celui-ci sur une liste d’attente sauf s’il ne remplit vraisemblablement pas les conditions d’octroi. L’OFEN notifie au requérant que son projet a été inscrit sur la liste d’attente.
 
 <sup>2</sup> S’il dispose à nouveau de moyens, l’OFEN prend en compte les projets les plus avancés. Si plusieurs projets présentent le même stade d’avancement, le projet pour lequel une demande complète a été déposée le plus tôt est pris en compte en premier.
 
-###### Art. 113b[^324] Restitution
+###### Art. 113b[^360] Restitution
 
-<sup>1</sup> Les art. 28 à 30 de la loi du 5 octobre 1990 sur les subventions (LSu)[^325] s’appliquent par analogie à la restitution des contributions. Celles-ci peuvent en outre faire l’objet d’une demande de restitution si l’exploitation de l’installation génère des gains démontrant *a posteriori* que les subventions n’étaient pas nécessaires.
+<sup>1</sup> Les art. 28 à 30 de la loi du 5 octobre 1990 sur les subventions (LSu)[^361] s’appliquent par analogie à la restitution des contributions. Celles-ci peuvent en outre faire l’objet d’une demande de restitution si l’exploitation de l’installation génère des gains démontrant *a posteriori* que les subventions n’étaient pas nécessaires.
 
 <sup>2</sup> Si le projet est utilisé à d’autres fins et génère ainsi des gains, l’OFEN peut ordonner par décision la restitution proportionnelle ou complète des contributions versées.
 
@@ -1803,7 +1986,7 @@ La Confédération cautionne des prêts pour des installations et des procédés
 - b. l’exploitant d’installations emprunteur peut montrer de manière crédible qu’il est solvable;
 - c. le bailleur de fonds tient compte du cautionnement lors de la détermination du taux d’intérêt.
 
-<sup>2</sup> Elle ne cautionne que des prêts accordés par une banque au sens de la loi du 8 novembre 1934 sur les banques<sup>[^326]</sup> ou par un autre bailleur de fonds approprié.
+<sup>2</sup> Elle ne cautionne que des prêts accordés par une banque au sens de la loi du 8 novembre 1934 sur les banques<sup>[^362]</sup> ou par un autre bailleur de fonds approprié.
 
 <sup>3</sup> Le cautionnement peut garantir tout ou partie du prêt. Il ne peut dépasser trois millions de francs.
 
@@ -1822,7 +2005,7 @@ La demande de garantie du cautionnement doit contenir:
 
 <sup>3</sup> L’OFEV peut demander toutes les informations qui lui sont nécessaires pour évaluer la demande.
 
-<sup>4</sup> Il peut, dans des cas fondés, exiger des garanties pour obtenir le cautionnement.[^327]
+<sup>4</sup> Il peut, dans des cas fondés, exiger des garanties pour obtenir le cautionnement.[^363]
 
 ###### Art. 116 Obligation de communiquer et rapport
 
@@ -1835,15 +2018,15 @@ Tout exploitant d’installations emprunteur à qui la Confédération a accord�
 
 <sup>2</sup>
 
-Il fait chaque trimestre rapport à l’OFEV sur:[^328]
+Il fait chaque trimestre rapport à l’OFEV sur:[^364]
 
 - a. la situation du prêt cautionné;
-- b.[^329] l’évolution de l’exploitant d’installations et les prévisions concernant son développement, et
-- c.[^330] la liquidité et la structure financière.
+- b.[^365] l’évolution de l’exploitant d’installations et les prévisions concernant son développement, et
+- c.[^366] la liquidité et la structure financière.
 
-<sup>3</sup> Il fait parvenir chaque année à l’OFEV le rapport d’activité ainsi que le bilan et le compte de résultats. Ces documents doivent être remis au plus tard trois mois après la clôture des comptes.[^331]
+<sup>3</sup> Il fait parvenir chaque année à l’OFEV le rapport d’activité ainsi que le bilan et le compte de résultats. Ces documents doivent être remis au plus tard trois mois après la clôture des comptes.[^367]
 
-###### Art. 117[^332] Exécution
+###### Art. 117[^368] Exécution
 
 <sup>1</sup> Le DETEC institue pour la gestion du fonds de technologie un comité de pilotage et, par contrat de droit administratif, un comité de cautionnement et un secrétariat. Il fixe les principes du cautionnement et de l’organisation.
 
@@ -1853,7 +2036,7 @@ Il fait chaque trimestre rapport à l’OFEV sur:[^328]
 
 <sup>4</sup> Le secrétariat assume la direction opérationnelle du fonds de technologie. Il est notamment chargé de l’examen des demandes de cautionnement, de la gestion des cautionnements, des mesures à prendre à la survenance d’un cas de cautionnement ainsi que du contrôle des rapports visés à l’art. 116. Il fait rapport au comité de pilotage sur les activités et la situation financière du fonds de technologie.
 
-<sup>5</sup> Le secrétariat prélève auprès des entreprises cautionnées des émoluments pour l’examen des demandes de cautionnement ainsi que pour le contrôle des entreprises cautionnées durant la validité de la caution. Les émoluments pour l’examen de la demande de cautionnement sont calculés sur une base forfaitaire et s’appuient sur le ch. 9 de l’annexe à l’ordonnance du 3 juin 2005 sur les émoluments de l’OFEV (OEmol-OFEV)[^333]. Les émoluments annuels liés au cautionnement sont calculés d’après l’investissement (art. 4 OEmol-OFEV); leur montant annuel ne saurait dépasser 0,9 % du montant de la caution.[^334]
+<sup>5</sup> Le secrétariat prélève auprès des entreprises cautionnées des émoluments pour l’examen des demandes de cautionnement ainsi que pour le contrôle des entreprises cautionnées durant la validité de la caution. Les émoluments pour l’examen de la demande de cautionnement sont calculés sur une base forfaitaire et s’appuient sur le ch. 9 de l’annexe à l’ordonnance du 3 juin 2005 sur les émoluments de l’OFEV (OEmol-OFEV)[^369]. Les émoluments annuels liés au cautionnement sont calculés d’après l’investissement (art. 4 OEmol-OFEV); leur montant annuel ne saurait dépasser 0,9 % du montant de la caution.[^370]
 
 ###### Art. 118 Financement
 
@@ -1865,22 +2048,29 @@ Il fait chaque trimestre rapport à l’OFEV sur:[^328]
 
 ## Section 3 Redistribution à la population
 
-###### Art. 119 Part de la population
+###### Art. 119[^371] Part de la population
 
-<sup>1</sup> La part du produit de la taxe qui revient à la population (part de la population) comprend la part du produit annuel estimé revenant à la population pour l’année de prélèvement et la différence par rapport à la part estimée deux ans auparavant, ainsi que la part de la population aux moyens financiers visés à l’art. 34, al. 4, de la loi sur le CO<sub>2</sub> qui n’ont pas été épuisés deux ans auparavant.[^335]
+<sup>1</sup>
 
-<sup>2</sup> L’estimation du produit annuel se fonde sur une projection des recettes au 31 décembre, y compris les intérêts positifs et négatifs.
+La part du produit de la taxe qui revient à la population (part de la population) comprend la part revenant à la population:
+
+- a. du produit de la taxe sur le CO<sub>2</sub> qui n’a pas été remboursée deux ans avant l’année de prélèvement en raison du non-respect des conditions fixées à l’art. 32*b* de la loi sur le CO<sub>2</sub>;
+- b. du produit estimé de la taxe sur le CO<sub>2</sub> au sens de l’art. 36, al. 1, let. b, de la loi sur le CO<sub>2</sub> pour l’année de prélèvement, déduction faite de la différence par rapport à la part estimée deux ans avant l’année de prélèvement;
+- c. des moyens qui, deux ans avant l’année de prélèvement, ont dépassé le montant de 150 millions de francs visé à l’art. 33*a*, al. 2, de la loi sur le CO<sub>2</sub>, et
+- d. des moyens qui, jusqu’à la fin de la deuxième année précédant l’année de prélèvement, n’ont pas été utilisés aux fins visées à l’art. 33*a*, al. 3, de la loi sur le CO<sub>2</sub>.
+
+<sup>2</sup> Les moyens visés à l’al. 1, let. d, sont ajoutés tous les cinq ans à la part de la population.
 
 ###### Art. 120 Redistribution
 
-<sup>1</sup> La part de la population est redistribuée par les assureurs l’année de prélèvement, sur mandat et sous surveillance de l’OFEV. La différence entre le montant estimé et le montant effectif, ainsi que la part de la population aux moyens financiers visés à l’art. 34, al. 4, de la loi sur le CO<sub>2</sub> qui ne sont pas épuisés sont compensés lors de la redistribution du produit de la taxe deux ans plus tard.[^336]
+<sup>1</sup> La part de la population est redistribuée par les assureurs l’année de prélèvement, sur mandat et sous surveillance de l’OFEV.[^372]
 
 <sup>2</sup>
 
 On entend par assureurs:
 
-- a. ceux qui pratiquent l’assurance-maladie obligatoire selon la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)<sup>[^337]</sup>;
-- b. l’assurance militaire selon la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)<sup>[^338]</sup>.
+- a. ceux qui pratiquent l’assurance-maladie obligatoire selon la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)<sup>[^373]</sup>;
+- b. l’assurance militaire selon la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)<sup>[^374]</sup>.
 
 <sup>3</sup>
 
@@ -1910,31 +2100,54 @@ Chaque assureur informe l’Office fédéral de la santé publique jusqu’au 20
 - a. du nombre de ses assurés qui remplissent les conditions fixées à l’art. 120, al. 3, au 1<sup>er</sup> janvier de l’année de prélèvement;
 - b. de la somme des montants effectivement redistribués l’année précédente.
 
-<sup>2</sup> Les assureurs informent leurs assurés du montant qui leur sera redistribué en même temps qu’ils leur communiquent le montant de la nouvelle prime pour l’année de prélèvement. Ils fournissent en outre aux personnes assurées une fiche sur le déroulement de la redistribution établie par l’OFEV.[^339]
+<sup>2</sup> Les assureurs informent leurs assurés du montant qui leur sera redistribué en même temps qu’ils leur communiquent le montant de la nouvelle prime pour l’année de prélèvement. Ils fournissent en outre aux personnes assurées une fiche sur le déroulement de la redistribution établie par l’OFEV.[^375]
 
 ###### Art. 123 Indemnisation des assureurs
 
-Les assureurs reçoivent, à titre d’indemnisation des tâches qu’ils accomplissent en application de la présente ordonnance et de l’ordonnance du 12 novembre 1997 sur la taxe d’incitation sur les composés organiques volatils<sup>[^340]</sup>, un montant total de 30 centimes par assuré qui remplit les conditions fixées à l’art. 120, al. 3, au 1<sup>er</sup> janvier de l’année de prélèvement.
+Les assureurs reçoivent, à titre d’indemnisation des tâches qu’ils accomplissent en application de la présente ordonnance et de l’ordonnance du 12 novembre 1997 sur la taxe d’incitation sur les composés organiques volatils<sup>[^376]</sup>, un montant total de 30 centimes par assuré qui remplit les conditions fixées à l’art. 120, al. 3, au 1<sup>er</sup> janvier de l’année de prélèvement.
 
-## Section 4 Redistribution aux milieux économiques[^341]
+## Section 4 Redistribution aux milieux économiques[^377]
 
-###### Art. 124 Part des milieux économiques
+###### Art. 124[^378] Part des milieux économiques
 
-<sup>1</sup> La part du produit de la taxe qui revient aux milieux économiques (part des milieux économiques) comprend la part du produit annuel estimé revenant aux milieux économiques pour l’année de prélèvement et la différence par rapport à la part estimée deux ans auparavant, ainsi que les moyens financiers visés à l’art. 34, al. 4, de la loi sur le CO<sub>2</sub> qui ne sont pas épuisés, moins la part de la population aux moyens financiers visés à l’art. 34, al. 4, de la loi sur le CO<sub>2</sub> qui n’ont pas été épuisés deux ans auparavant.[^342]
+<sup>1</sup>
 
-<sup>2</sup> L’estimation du produit annuel se fonde sur une projection des recettes au 31 décembre, y compris les intérêts positifs et négatifs.
+La part du produit de la taxe qui revient aux milieux économiques (part des milieux économiques) comprend la part revenant aux milieux économiques:
+
+- a. du produit de la taxe sur le CO<sub>2</sub> qui n’a pas été remboursée deux ans avant l’année de prélèvement en raison du non-respect des conditions fixées à l’art. 32*b* de la loi sur le CO<sub>2</sub>;
+- b. du produit estimé de la taxe sur le CO<sub>2</sub> au sens de l’art. 36, al. 1, let. b, de la loi sur le CO<sub>2</sub> pour l’année de prélèvement, déduction faite de la différence par rapport à la part estimée deux ans avant l’année de prélèvement;
+- c. des moyens qui, deux ans avant l’année de prélèvement, ont dépassé le montant de 150 millions de francs visé à l’art. 33*a*, al. 2, de la loi sur le CO<sub>2</sub>, et
+- d. des moyens qui, jusqu’à la fin de la deuxième année précédant l’année de prélèvement, n’ont pas été utilisés aux fins visées à l’art. 33*a*, al. 3, de la loi sur le CO<sub>2</sub>.
+
+<sup>2</sup> Les moyens visés à l’al. 1, let. d, sont ajoutés tous les cinq ans à la part des milieux économiques.
+
+###### Art. 124a[^379] Exclusion de la redistribution
+
+<sup>1</sup> Les exploitants qui ont pris un engagement de réduction et utilisent le même numéro de décompte AVS pour des installations implantées sur plusieurs sites sont exclus de la redistribution de la part des milieux économiques uniquement pour la masse salariale des employés qui travaillent sur des sites pour lesquels ils sont exemptés de la taxe sur le CO<sub>2</sub> (exclusion partielle).
+
+<sup>2</sup> Pour qu’un exploitant reçoive la part qui lui revient dans le cadre de l’exclusion partielle, il doit déclarer à la caisse de compensation la masse salariale concernée au plus tard le 15 avril de l’année de prélèvement.
+
+<sup>3</sup> Les exploitants dont l’engagement de réduction est résilié de manière anticipée ont droit à la part des milieux économiques dès l’année suivante. La redistribution est effectuée par l’OFEV. Les moyens utilisés peuvent provenir du produit de la taxe sur le CO<sub>2</sub> d’une autre année.
+
+<sup>4</sup>
+
+Dans les trois mois à compter de la date de la demande, les exploitants visés à l’al. 3 doivent communiquer à l’OFEV en particulier:
+
+- a. la masse salariale concernée par la redistribution;
+- b. des coordonnées bancaires;
+- c. le nom de la caisse de compensation.
 
 ###### Art. 125 Redistribution
 
-<sup>1</sup> La part des milieux économiques est redistribuée par les caisses de compensation AVS (caisses de compensation), sur mandat et sous surveillance de l’OFEV, selon les instructions de l’Office fédéral des assurances sociales et avec la participation de la Centrale de compensation. La différence entre le montant estimé et le montant effectif, ainsi que la part de la population aux moyens financiers visés à l’art. 34, al. 4, de la loi sur le CO<sub>2</sub> qui ne sont pas épuisés sont compensés lors de la redistribution du produit de la taxe deux ans plus tard.[^343]
+<sup>1</sup> La part des milieux économiques est redistribuée aux employeurs par les caisses de compensation AVS (caisses de compensation), sur mandat et sous surveillance de l’OFEV, selon les instructions de l’Office fédéral des assurances sociales et avec la participation de la Centrale de compensation.[^380]
 
-<sup>2</sup> Les caisses de compensation redistribuent la part des milieux économiques au plus tard le 30 septembre de l’année de prélèvement. Sur demande, l’OFEV peut prolonger le délai de manière appropriée pour de justes motifs.[^344]
+<sup>2</sup> Les caisses de compensation redistribuent la part des milieux économiques au plus tard le 30 septembre de l’année de prélèvement. Sur demande, l’OFEV peut prolonger le délai de manière appropriée pour de justes motifs.[^381]
 
 <sup>3</sup> Elles redistribuent la part des milieux économiques proportionnellement au salaire déterminant versé aux employés deux ans avant l’année de prélèvement. La masse salariale corrigée après un contrôle des employeurs n’est pas prise en compte.
 
-<sup>4</sup> Les caisses de compensation redistribuent la part des milieux économiques en la déduisant des cotisations dues par l’employeur pour l’année de prélèvement ou en la versant à l’employeur. Les montants ne pouvant pas être déduits des cotisations sont versés à partir d’un montant de 50 francs. En cas de mutations, les montants à partir de 50 francs sont déduits des cotisations ou versés.[^345]
+<sup>4</sup> Les caisses de compensation redistribuent la part des milieux économiques en la déduisant des cotisations dues par l’employeur pour l’année de prélèvement ou en la versant à l’employeur. Les montants ne pouvant pas être déduits des cotisations sont versés à partir d’un montant de 50 francs. En cas de mutations, les montants à partir de 50 francs sont déduits des cotisations ou versés.[^382]
 
-<sup>5</sup> Dans le cadre de la révision de clôture, les offices de révision des caisses de compensation contrôlent la redistribution de la part des milieux économiques et informent l’OFEV conformément aux instructions de l’Office fédéral des assurances sociales.[^346]
+<sup>5</sup> Dans le cadre de la révision de clôture, les offices de révision des caisses de compensation contrôlent la redistribution de la part des milieux économiques et informent l’OFEV conformément aux instructions de l’Office fédéral des assurances sociales.[^383]
 
 ###### Art. 126 Organisation
 
@@ -1952,7 +2165,7 @@ Les assureurs reçoivent, à titre d’indemnisation des tâches qu’ils accomp
 
 ###### Art. 128 Encouragement de la formation et de la formation continue
 
-<sup>1</sup> L’OFEV encourage, en collaboration avec les cantons et les organisations du monde du travail au sens de l’art. 1 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^347], la formation et la formation continue des personnes exerçant des activités liées à la réduction des émissions de gaz à effet de serre ou à la maîtrise des conséquences de l’augmentation de la concentration des gaz à effet de serre dans l’atmosphère.
+<sup>1</sup> L’OFEV encourage, en collaboration avec les cantons et les organisations du monde du travail au sens de l’art. 1 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^384], la formation et la formation continue des personnes exerçant des activités liées à la réduction des émissions de gaz à effet de serre ou à la maîtrise des conséquences de l’augmentation de la concentration des gaz à effet de serre dans l’atmosphère.
 
 <sup>2</sup> Il octroie, dans les limites des crédits approuvés, des aides financières à des organisations publiques ou privées qui proposent des cours de formation et de formation continue dans le domaine de la protection du climat et de la maîtrise des conséquences de l’augmentation de la concentration des gaz à effet de serre dans l’atmosphère.
 
@@ -1968,9 +2181,9 @@ L’OFEV informe le public en particulier:
 
 ###### Art. 130 Autorités d’exécution
 
-<sup>1</sup> L’OFEV est chargé de l’exécution de la présente ordonnance. Les al. 2 à 7 ainsi que l’annexe 14, ch. 2.1, sont réservés.[^348]
+<sup>1</sup> L’OFEV est chargé de l’exécution de la présente ordonnance. Les al. 2 à 7 ainsi que l’annexe 14, ch. 2.1, sont réservés.[^385]
 
-<sup>2</sup> L’OFEN exécute les dispositions concernant la réduction des émissions de CO<sub>2</sub> des voitures de tourisme, des voitures de livraison et des tracteurs à sellette légers. Il bénéficie du soutien de l’OFROU.[^349]
+<sup>2</sup> L’OFEN exécute les dispositions concernant la réduction des émissions de CO<sub>2</sub> des voitures de tourisme, des voitures de livraison et des tracteurs à sellette légers. Il bénéficie du soutien de l’OFROU.[^386]
 
 <sup>3</sup> L’OFDF exécute les dispositions concernant la taxe sur le CO<sub>2</sub>.
 
@@ -1979,17 +2192,17 @@ L’OFEV informe le public en particulier:
 L’OFEV exécute:
 
 - a. en accord avec l’OFEN: les dispositions relatives aux attestations pour des réductions d’émissions et pour le renforcement des prestations de puits de carbone réalisés en Suisse et à l’encouragement des technologies visant la réduction des émissions de gaz à effet de serre;
-- b. en accord avec l’OFEN, le Secrétariat d’État à l’économie et le Département fédéral des affaires étrangères: les dispositions relatives aux attestations pour des réductions d’émissions et pour le renforcement des prestations de puits de carbone réalisés à l’étranger.[^350]
+- b. en accord avec l’OFEN, le Secrétariat d’État à l’économie et le Département fédéral des affaires étrangères: les dispositions relatives aux attestations pour des réductions d’émissions et pour le renforcement des prestations de puits de carbone réalisés à l’étranger.[^387]
 
-<sup>4bis</sup> L’OFEN exécute les dispositions concernant les contributions globales destinées à la réduction à long terme des émissions de CO<sub>2</sub> des bâtiments et les contributions pour l’utilisation directe de la géothermie.[^351]
+<sup>4bis</sup> L’OFEN exécute les dispositions concernant les contributions globales destinées à la réduction à long terme des émissions de CO<sub>2</sub> des bâtiments et les contributions pour l’utilisation directe de la géothermie.[^388]
 
 <sup>5</sup> L’OFEV exécute, après consultation de l’OFEN, les dispositions concernant l’encouragement de la formation et de la formation continue.
 
 <sup>6</sup> L’OFEN et les organismes privés mandatés par l’OFEN et l’OFEV soutiennent l’OFEV dans l’application des dispositions concernant l’engagement de réduction des émissions de gaz à effet de serre.
 
-<sup>7</sup> L’Office fédéral de l’aviation civile (OFAC) soutient l’OFEV dans l’exécution des dispositions concernant l’échange de quotas d’émission pour les exploitants d’aéronefs.[^352]
+<sup>7</sup> L’Office fédéral de l’aviation civile (OFAC) soutient l’OFEV dans l’exécution des dispositions concernant l’échange de quotas d’émission pour les exploitants d’aéronefs.[^389]
 
-###### Art. 130a[^353] Systèmes d’information et de documentation
+###### Art. 130a[^390] Systèmes d’information et de documentation
 
 <sup>1</sup>
 
@@ -2012,19 +2225,19 @@ Les procédures suivantes sont exécutées électroniquement via les systèmes d
 L’OFEV détermine, sur la base de l’inventaire des gaz à effet de serre, si l’objectif de réduction fixé à l’art. 3 de la loi sur le CO2 a été atteint. Les droits d’émission provenant de l’Union européenne qui sont remis dans le SEQE par des exploitants d’installations sont pris en compte:
 
 - a. si les émissions de ces installations enregistrées dans le SEQE suisse sont supérieures à la quantité totale de droits d’émission suisses pour installations disponibles dans le SEQE de la Suisse, et
-- b. si les émissions totales de la Suisse dépassent l’objectif de réduction visé à l’art. 3, al. 1, de la loi sur le CO<sub>2</sub>.[^354]
+- b. si les émissions totales de la Suisse dépassent l’objectif de réduction visé à l’art. 3, al. 1, de la loi sur le CO<sub>2</sub>.[^391]
 
-<sup>3</sup> Les droits d’émission sont imputés à l’objectif national à hauteur des émissions supplémentaires au sens de l’al. 2 après déduction des certificats de réduction des émissions remis. L’OFEV indique la quantité de ces droits dans le rapport sur la réalisation de l’objectif.[^355]
+<sup>3</sup> Les droits d’émission sont imputés à l’objectif national à hauteur des émissions supplémentaires au sens de l’al. 2 après déduction des certificats de réduction des émissions remis. L’OFEV indique la quantité de ces droits dans le rapport sur la réalisation de l’objectif.[^392]
 
-<sup>4</sup> La quantité totale de droits d’émission suisses correspond à la somme de la quantité disponible de droits d’émission pour installations selon l’art. 18, al. 1, de la loi sur le CO<sub>2</sub> et des droits d’émission reportés selon l’art. 48, al. 1, de la loi sur le CO<sub>2</sub>, déduction faite des droits d’émission annulés en vertu de l’art. 19, al. 5, de la loi sur le CO<sub>2</sub>.[^356]
+<sup>4</sup> La quantité totale de droits d’émission suisses correspond à la somme de la quantité disponible de droits d’émission pour installations selon l’art. 18, al. 1, de la loi sur le CO<sub>2</sub> et des droits d’émission reportés selon l’art. 48, al. 1, de la loi sur le CO<sub>2</sub>, déduction faite des droits d’émission annulés en vertu de l’art. 19, al. 5, de la loi sur le CO<sub>2</sub>.[^393]
 
-###### Art. 132[^357] Indemnisation des frais
+###### Art. 132[^394] Indemnisation des frais
 
 L’indemnisation pour les frais d’exécution s’élève à 1,85 % des recettes de la taxe sur le CO<sub>2</sub> (recettes). En cas d’augmentation des recettes, le DETEC abaisse le pourcentage en accord avec le Département fédéral des finances.
 
 ###### Art. 133 Contrôles et obligation de renseigner
 
-<sup>1</sup> Les autorités d’exécution sont habilitées à procéder à tout moment à des contrôles inopinés, notamment auprès des participants au SEQE, des exploitants d’installations ayant pris un engagement de réduction, des exploitants d’installations CCF, des entreprises et des personnes assujetties à la taxe et auprès des personnes qui présentent une demande de remboursement de la taxe sur le CO<sub>2</sub>.[^358]
+<sup>1</sup> Les autorités d’exécution sont habilitées à procéder à tout moment à des contrôles inopinés, notamment auprès des participants au SEQE, des exploitants d’installations ayant pris un engagement de réduction, des exploitants d’installations CCF, des entreprises et des personnes assujetties à la taxe et auprès des personnes qui présentent une demande de remboursement de la taxe sur le CO<sub>2</sub>.[^395]
 
 <sup>2</sup>
 
@@ -2039,31 +2252,31 @@ Sur demande des autorités d’exécution, les exploitants d’installations et 
 
 Les données recueillies aux fins d’exécution de la présente ordonnance sont à la disposition des autorités qui en ont besoin pour l’exécution. Les autorités suivantes transmettent notamment aux autorités indiquées les données ci-après:
 
-- a.[^359] l’OFDF transmet à l’OFROU et à l’OFEN les données relatives aux importations qui sont nécessaires pour l’exécution du chapitre 3 et l’OFROU transmet à l’OFEN les autres données nécessaires pour l’exécution du chapitre 3;
-- b.[^360]
+- a.[^396] l’OFDF transmet à l’OFROU et à l’OFEN les données relatives aux importations qui sont nécessaires pour l’exécution du chapitre 3 et l’OFROU transmet à l’OFEN les autres données nécessaires pour l’exécution du chapitre 3;
+- b.[^397]
   l’OFEV transmet à l’OFEN les données nécessaires pour le contrôle:
   - 1. des demandes de délivrance d’attestations (art. 7, 12 et 12*a*),
   - 2. des demandes de définition d’un engagement de réduction, et
   - 3. des rapports de suivi (art. 9, 52, 72 et 91);
-- c.[^361]
+- c.[^398]
   l’OFDF transmet à l’OFEV les données nécessaires pour le contrôle:
   - 1. du respect de l’obligation de compenser les émissions issues des carburants,
   - 2. des rapports de suivi (art. 9, 52, 72 et 91), et
   - 3. des demandes de délivrance d’attestations (art. 7, 12 et 12*a*);
-- d.[^362] l’OFEV transmet à l’OFDF les données nécessaires pour le remboursement de la taxe sur le CO<sub>2</sub>;
-- e.[^363]
+- d.[^399] l’OFEV transmet à l’OFDF les données nécessaires pour le remboursement de la taxe sur le CO<sub>2</sub>;
+- e.[^400]
   l’OFAC transmet à l’OFEV les données nécessaires pour le contrôle:
   - 1. de l’obligation de participer (art. 46*d*),
   - 2. des plans de suivi (art. 51), et
   - 3. des rapports de suivi (art. 52).
 
-<sup>2</sup> La Direction générale des douanes et l’Organisation suisse de stockage obligatoire pour carburants et combustibles liquides (Carbura) peuvent échanger des données pour l’exécution des dispositions relatives à la compensation des émissions de CO<sub>2</sub> pour les carburants.[^364]
+<sup>2</sup> La Direction générale des douanes et l’Organisation suisse de stockage obligatoire pour carburants et combustibles liquides (Carbura) peuvent échanger des données pour l’exécution des dispositions relatives à la compensation des émissions de CO<sub>2</sub> pour les carburants.[^401]
 
-<sup>3</sup> L’OFEV propose aux Archives fédérales, conformément à la loi du 26 juin 1998 sur l’archivage[^365], les données personnelles dont il n’a plus besoin en vue de leur conservation. Les données jugées sans valeur archivistique par les Archives fédérales sont détruites.[^366]
+<sup>3</sup> L’OFEV propose aux Archives fédérales, conformément à la loi du 26 juin 1998 sur l’archivage[^402], les données personnelles dont il n’a plus besoin en vue de leur conservation. Les données jugées sans valeur archivistique par les Archives fédérales sont détruites.[^403]
 
-###### Art. 134a[^367] Coordination avec l’Union européenne
+###### Art. 134a[^404] Coordination avec l’Union européenne
 
-L’OFEV soutient la Commission européenne dans le cadre de l’art. 11 de l’accord SEQE[^368]. Il lui transmet notamment les informations nécessaires à cette fin.
+L’OFEV soutient la Commission européenne dans le cadre de l’art. 11 de l’accord SEQE[^405]. Il lui transmet notamment les informations nécessaires à cette fin.
 
 ###### Art. 135 Adaptation des annexes
 
@@ -2071,20 +2284,20 @@ Le DETEC adapte:
 
 - a. l’annexe 2 en fonction des critères définis à l’art. 6, al. 2, de la loi sur le CO<sub>2</sub>;
 - b. l’annexe 3 à l’évolution technique et économique;
-- [tab] b<sup>bis</sup>.[^369] l’annexe 3*a* à l’évolution technique et économique;
-- b<sup>ter</sup>.[^370] l’annexe 3*b* à l’évolution technique et économique;
+- b<sup>bis</sup>.[^406] l’annexe 3*a* à l’évolution technique et économique;
+- b<sup>ter</sup>.[^407] l’annexe 3*b* à l’évolution technique et économique;
 - c. l’annexe 4*a*, ch. 2, pour la détermination annuelle du poids à vide moyen des voitures de tourisme, des voitures de livraison et des tracteurs à sellette légers, immatriculés pour la première fois au cours de l’année civile précédente;
-- c<sup>bis</sup>.[^371] l’annexe 5, pour la détermination annuelle des montants visés à l’art. 13, al. 1, de la loi sur le CO<sub>2</sub>;
-- c<sup>ter</sup>.[^372] l’annexe 6 lorsque les catégories d’installation sont modifiées en raison d’une réglementation internationale comparable;
+- c<sup>bis</sup>.[^408] l’annexe 5, pour la détermination annuelle des montants visés à l’art. 13, al. 1, de la loi sur le CO<sub>2</sub>;
+- c<sup>ter</sup>.[^409] l’annexe 6 lorsque les catégories d’installation sont modifiées en raison d’une réglementation internationale comparable;
 - d. l’annexe 7 lorsque d’autres secteurs économiques évoluent dans un cadre similaire;
-- d<sup>bis</sup>.[^373] l’annexe 9, ch. 1 et 4, lorsque le règlement d’exécution (UE) 2021/447 de la Commission du 12 mars 2021[^374] est modifié ou remplacé;
-- d<sup>ter</sup>.[^375] l’annexe 9, ch. 3, lorsque la décision déléguée (UE) 2019/708 de la Commission du 15 février 2019[^376] est modifiée ou remplacée;
+- d<sup>bis</sup>.[^410] l’annexe 9, ch. 1 et 4, lorsque le règlement d’exécution (UE) 2021/447 de la Commission du 12 mars 2021[^411] est modifié ou remplacé;
+- d<sup>ter</sup>.[^412] l’annexe 9, ch. 3, lorsque la décision déléguée (UE) 2019/708 de la Commission du 15 février 2019[^413] est modifiée ou remplacée;
 - e. l’annexe 11 selon l’augmentation du montant de la taxe (art. 94, al. 1);
-- f.[^377] l’annexe 14 lorsque le règlement (CE) n<sup>o</sup> 748/2009[^378] est modifié.
+- f.[^414] l’annexe 14 lorsque le règlement (CE) n<sup>o</sup> 748/2009[^415] est modifié.
 
-###### Art. 135a[^379] Approbation de décisions de portée secondaire
+###### Art. 135a[^416] Approbation de décisions de portée secondaire
 
-Le DETEC peut approuver des décisions techniques et administratives de portée secondaire prises par le comité mixte de l’accord SEQE[^380].
+Le DETEC peut approuver des décisions techniques et administratives de portée secondaire prises par le comité mixte de l’accord SEQE[^417].
 
 # Chapitre 12 Dispositions finales
 
@@ -2094,19 +2307,19 @@ Le DETEC peut approuver des décisions techniques et administratives de portée 
 
 Les ordonnances suivantes sont abrogées:
 
-- 1. ordonnance du 22 juin 2005 sur l’imputation du CO<sub>2</sub> <sup>[^381]</sup>;
-- 2. ordonnance du 8 juin 2007 sur le CO<sub>2</sub><sup>[^382]</sup>;
-- 3. ordonnance du DETEC du 27 septembre 2007 sur le registre national des échanges de quotas d’émission<sup>[^383]</sup>;
-- 4. ordonnance du 24 novembre 2010 sur la compensation du CO<sub>2</sub><sup>[^384]</sup>;
-- 5. ordonnance du 16 décembre 2011 sur la réduction des émissions de CO<sub>2</sub> des voitures de tourisme<sup>[^385]</sup>.
+- 1. ordonnance du 22 juin 2005 sur l’imputation du CO<sub>2</sub> <sup>[^418]</sup>;
+- 2. ordonnance du 8 juin 2007 sur le CO<sub>2</sub><sup>[^419]</sup>;
+- 3. ordonnance du DETEC du 27 septembre 2007 sur le registre national des échanges de quotas d’émission<sup>[^420]</sup>;
+- 4. ordonnance du 24 novembre 2010 sur la compensation du CO<sub>2</sub><sup>[^421]</sup>;
+- 5. ordonnance du 16 décembre 2011 sur la réduction des émissions de CO<sub>2</sub> des voitures de tourisme<sup>[^422]</sup>.
 
 ###### Art. 137 Modification du droit en vigueur
 
-…[^386]
+…[^423]
 
 ## Section 2 Dispositions transitoires
 
-###### Art. 138[^387] Conversion des droits d’émission non utilisés
+###### Art. 138[^424] Conversion des droits d’émission non utilisés
 
 <sup>1</sup>
 
@@ -2118,19 +2331,19 @@ Le 30 juin 2014, les droits d’émission non utilisés au cours de la période 
 
 <sup>2</sup> Les exploitants d’installations ayant pris un engagement de réduction peuvent demander à tout moment que leurs crédits au sens de l’al. 1, let. b, soient convertis en attestations.
 
-###### Art. 139 Report des certificats de réduction des émissions non utilisés de la période allant de 2008 à 2012[^388]
+###### Art. 139 Report des certificats de réduction des émissions non utilisés de la période allant de 2008 à 2012[^425]
 
-<sup>1</sup> Les exploitants d’installations participant au SEQE ou les exploitants d’installations ayant pris un engagement de réduction peuvent demander à l’OFEV de reporter, sur la période allant de 2013 à 2020, les certificats de réduction des émissions de la période allant de 2008 à 2012 qu’ils n’ont pas utilisés, à concurrence du nombre de certificats qu’ils pourront probablement remettre au cours de cette période pour remplir leurs obligations au sens de la présente ordonnance.[^389]
+<sup>1</sup> Les exploitants d’installations participant au SEQE ou les exploitants d’installations ayant pris un engagement de réduction peuvent demander à l’OFEV de reporter, sur la période allant de 2013 à 2020, les certificats de réduction des émissions de la période allant de 2008 à 2012 qu’ils n’ont pas utilisés, à concurrence du nombre de certificats qu’ils pourront probablement remettre au cours de cette période pour remplir leurs obligations au sens de la présente ordonnance.[^426]
 
 <sup>2</sup> Seuls des certificats de réduction des émissions satisfaisant aux conditions fixées à l’art. 4 peuvent être reportés.
 
 <sup>3</sup> L’OFEV fixe le volume total de certificats pouvant être reporté en vertu des obligations internationales de la Suisse.
 
-<sup>4</sup> Il accorde en priorité le report de certificats aux exploitants d’installations participant au SEQE et aux exploitants d’installations ayant pris un engagement de réduction.[^390]
+<sup>4</sup> Il accorde en priorité le report de certificats aux exploitants d’installations participant au SEQE et aux exploitants d’installations ayant pris un engagement de réduction.[^427]
 
-<sup>5</sup> Les certificats de réduction des émissions qui ne sont pas reportés peuvent être remis jusqu’au 30 avril 2015 afin de remplir des obligations au sens de la présente ordonnance pour autant qu’ils satisfassent aux conditions fixées à l’art. 4.[^391]
+<sup>5</sup> Les certificats de réduction des émissions qui ne sont pas reportés peuvent être remis jusqu’au 30 avril 2015 afin de remplir des obligations au sens de la présente ordonnance pour autant qu’ils satisfassent aux conditions fixées à l’art. 4.[^428]
 
-<sup>6</sup> Les certificats de réduction des émissions non reportés seront annulés par l’OFEV après le 30 avril 2015.[^392]
+<sup>6</sup> Les certificats de réduction des émissions non reportés seront annulés par l’OFEV après le 30 avril 2015.[^429]
 
 ###### Art. 140 Attestations pour des projets de réduction des émissions réalisés en Suisse
 
@@ -2154,11 +2367,11 @@ Les voitures de tourisme dont les émissions de CO<sub>2</sub> sont inférieures
 
 <sup>3</sup> Les exploitants d’installations couverts par le SEQE qui souhaitent obtenir une dérogation à l’obligation de participer au SEQE à partir de 2013 doivent déposer leur demande au plus tard le 1<sup>er</sup> juin 2013.
 
-###### Art. 142a[^393] Délai pour la déclaration d’un siège social ou d’un domicile pour les comptes non-exploitants
+###### Art. 142a[^430] Délai pour la déclaration d’un siège social ou d’un domicile pour les comptes non-exploitants
 
 Les titulaires de comptes non-exploitants dont le siège social ou le domicile se situe en dehors de la Suisse ou de l’EEE doivent désigner un siège social ou un domicile en Suisse ou dans l’EEE dans un délai de 12 mois suivant l’entrée en vigueur de la modification du 13 novembre 2019. Passé ce délai, l’OFEV peut fermer les comptes concernés en application de l’art. 64.
 
-###### Art. 143[^394]
+###### Art. 143[^431]
 
 ###### Art. 144 Engagement de réduction des émissions de gaz à effet de serre
 
@@ -2166,7 +2379,7 @@ Les titulaires de comptes non-exploitants dont le siège social ou le domicile s
 
 <sup>2</sup> L’évaluation du respect ou du non-respect des engagements de réduction et les sanctions découlant d’un non-respect de ces engagements au cours de la période allant de 2008 à 2012 sont régies par l’ancien droit.
 
-###### Art. 145[^395]
+###### Art. 145[^432]
 
 ###### Art. 146 Remboursement de la taxe sur le CO<sub>2</sub>
 
@@ -2179,7 +2392,7 @@ L’OFDF peut procéder, sur demande, à un remboursement provisoire de la taxe 
 
 <sup>2</sup> Lorsqu’un exploitant d’installations ne remplit pas les conditions de participation au SEQE ou que la demande de définition d’un engagement de réduction est refusée, il doit restituer les sommes remboursées provisoirement, intérêts compris.
 
-## Section 2a[^396] Dispositions transitoires relatives à la modification du 8 octobre 2014
+## Section 2a[^433] Dispositions transitoires relatives à la modification du 8 octobre 2014
 
 ###### Art. 146a Attestations pour des réductions d’émissions réalisées en Suisse
 
@@ -2191,14 +2404,14 @@ L’OFEV transfère dans le Registre, au plus tard le 30 juin 2015, les attestat
 
 Les certificats de réduction des émissions au sens de l’art. 60, al. 3, inscrits au Registre avant l’entrée en vigueur de la modification du 8 octobre 2014 doivent, au plus tard le 30 avril 2015, être:
 
-- a. transférés dans le registre des échanges de quotas d’émission d’une autre Partie contractante visée à l’annexe B du Protocole de Kyoto[^397], ou
+- a. transférés dans le registre des échanges de quotas d’émission d’une autre Partie contractante visée à l’annexe B du Protocole de Kyoto[^434], ou
 - b. annulés volontairement conformément aux règles du Protocole de Kyoto.
 
 <sup>2</sup> Les certificats de réduction des émissions au sens de l’art. 60, al. 3, qui expirent avant le 30 avril 2015, doivent être remplacés par le même nombre de certificats de réduction des émissions au sens de l’art. 4 pouvant être pris en compte conformément aux règles du Protocole de Kyoto.
 
 <sup>3</sup> Les certificats de réduction des émissions échus sont supprimés.
 
-## Section 2b[^398] Dispositions transitoires[^399]
+## Section 2b[^435] Dispositions transitoires[^436]
 
 ###### Art. 146c
 
@@ -2206,15 +2419,15 @@ Les certificats de réduction des émissions au sens de l’art. 60, al. 3, insc
 
 <sup>2</sup> Les moyens financiers non utilisés des conventions-programmes conclues avant l’entrée en vigueur de la présente modification du 22 juin 2016 sont restitués à la Confédération par le canton au plus tard trois ans après l’expiration de la convention-programme.
 
-###### Art. 146d[^400]
+###### Art. 146d[^437]
 
 Les dispositions du chap. 3 entrent en vigueur dès l’année de référence 2020, pour autant qu’elles concernent des voitures de livraison et des tracteurs à sellette légers.
 
-###### Art. 146e[^401]
+###### Art. 146e[^438]
 
 Lors de la première application de l’art. 37, le décompte final comprend aussi les moyens issus de sanctions perçues en vertu de l’art. 13 de la loi sur le CO<sub>2</sub> jusqu’à l’entrée en vigueur de la présente ordonnance.
 
-## Section 2c[^402] <br>Dispositions transitoires relatives à la modification du <br>25 novembre 2020
+## Section 2c[^439] <br>Dispositions transitoires relatives à la modification du <br>25 novembre 2020
 
 ###### Art. 146f Crédits
 
@@ -2268,19 +2481,19 @@ Sont tenus de rembourser les sommes remboursées provisoirement, intérêts comp
 
 <sup>2</sup> L’OFEV adapte l’objectif d’émission au sens de l’art. 67 et l’objectif fondé sur des mesures au sens de l’art. 68 pour l’année 2020 uniquement si, en raison de l’acquisition de chaleur ou de froid auprès d’un tiers ou de la fermeture d’une installation, les émissions de gaz à effet de serre ont été inférieures à la trajectoire de réduction.
 
-## Section 2d[^403] Dispositions transitoires relatives à la modification <br>du 24 novembre 2021
+## Section 2d[^440] Dispositions transitoires relatives à la modification <br>du 24 novembre 2021
 
 ###### Art. 146k
 
 L’OFEV peut reporter le délai visé à l’art. 55, al. 3, concernant la remise des droits d’émission pour l’année 2021 à une date postérieure au 30 avril 2022 si le calcul de la quantité de droits d’émission attribués à titre gratuit est retardé.
 
-## Section 2e[^404] Dispositions transitoires relatives à la modification du 4 mai 2022
+## Section 2e[^441] Dispositions transitoires relatives à la modification du 4 mai 2022
 
 ###### Art. 146l Prise en compte de réductions d’émissions jusqu’en 2021 pour des projets réalisés à l’étranger
 
 Les réductions d’émissions réalisées à l’étranger sont prises en compte jusqu’en 2021 si les conditions suivantes sont réunies:
 
-- a. les réductions sont attestées par un certificat de réduction des émissions conforme à la Convention-cadre des Nations Unies du 9 mai 1992 sur les changements climatiques[^405];
+- a. les réductions sont attestées par un certificat de réduction des émissions conforme à la Convention-cadre des Nations Unies du 9 mai 1992 sur les changements climatiques[^442];
 - b. l’annexe 2 n’exclut pas leur prise en compte.
 
 ###### Art. 146m Début de la mise en œuvre pour les projets et programmes réalisés à l’étranger ou pour le renforcement des prestations de puits de carbone en Suisse
@@ -2325,17 +2538,17 @@ Les exploitants d’installations qui prolongent leur engagement de réduction e
 
 <sup>2</sup> L’OFEV adapte l’objectif d’émission au sens de l’art. 67 et l’objectif fondé sur des mesures au sens de l’art. 68 pour l’année 2021 si les émissions de gaz à effet de serre ont été inférieures à la trajectoire de réduction uniquement en raison de l’acquisition de chaleur ou de froid auprès d’un tiers ou de la fermeture d’une installation.
 
-###### Art. 146s[^406]
+###### Art. 146s[^443]
 
 ###### Art. 146t Prise en compte de droits d’émission
 
 Les exploitants d’installations qui n’ont pas atteint leur objectif d’émission ou leur objectif fondé sur des mesures et à qui aucune attestation au sens de l’art. 12 n’a été délivrée peuvent se faire imputer des droits d’émission pour les années 2022 à 2024 à hauteur de 4,5 % des émissions de gaz à effet de serre générées au cours des années 2022 à 2024, afin de respecter leur engagement de réduction.
 
-###### Art. 146u[^407] Adaptation de l’objectif d’émission et de l’objectif fondé sur des mesures pour les années 2022 à 2024
+###### Art. 146u[^444] Adaptation de l’objectif d’émission et de l’objectif fondé sur des mesures pour les années 2022 à 2024
 
 L’OFEV adapte l’objectif d’émission prévu à l’art. 67 et l’objectif fondé sur des mesures prévu à l’art. 68 pour les années 2022 à 2024 si les émissions de gaz à effet de serre ont été inférieures à la trajectoire de réduction uniquement en raison de l’acquisition de chaleur ou de froid auprès d’un tiers ou de la fermeture d’une installation.
 
-###### Art. 146v[^408] Non-prise en compte des émissions de CO<sub>2</sub> en cas de changement d’agent énergétique
+###### Art. 146v[^445] Non-prise en compte des émissions de CO<sub>2</sub> en cas de changement d’agent énergétique
 
 <sup>1</sup> Les émissions de CO<sub>2</sub> générées par un changement d’agent énergétique recommandé par le Département fédéral de l’économie, de la formation et de la recherche et par le DETEC ou ordonné par le Conseil fédéral ne sont, sur demande, pas prises en compte dans l’évaluation du respect ou du non-respect de l’engagement de réduction durant les années 2022 à 2024.
 
@@ -2350,13 +2563,13 @@ La demande de non-prise en compte des émissions de CO<sub>2</sub> prévue à l�
 
 <sup>3</sup> L’OFEV peut publier la quantité d’émissions générées suite au changement d’agent énergétique.
 
-## Section 2f[^409] Dispositions transitoires de la modification du 25 janvier 2023
+## Section 2f[^446] Dispositions transitoires de la modification du 25 janvier 2023
 
 ###### Art. 146w
 
-Jusqu’en 2024, les émissions générées dans le cadre d’un recours à la réserve d’électricité visé par l’ordonnance du 25 janvier 2023 sur une réserve d’hiver[^410] ne sont pas prises en compte dans l’évaluation du respect ou du non-respect de l’engagement de réduction.
+Jusqu’en 2024, les émissions générées dans le cadre d’un recours à la réserve d’électricité visé par l’ordonnance du 25 janvier 2023 sur une réserve d’hiver[^447] ne sont pas prises en compte dans l’évaluation du respect ou du non-respect de l’engagement de réduction.
 
-## Section 2g[^411] <br>Dispositions transitoires relatives à la modification du 29 septembre 2023
+## Section 2g[^448] <br>Dispositions transitoires relatives à la modification du 29 septembre 2023
 
 ###### Art. 146x Véhicules déjà dédouanés
 
@@ -2364,9 +2577,61 @@ L’art. 17*d*, al. 3, dans son ancienne version s’applique jusqu’au 31 déc
 
 ###### Art. 146y Droits d’émission pour les exploitants d’aéronefs
 
-<sup>1</sup> En dérogation à l’art. 46*e*, al. 3, l’OFEV ne garde pas en réserve chaque année une part des droits d’émission pour la mettre à la disposition des nouveaux exploitants d’aéronefs ou de ceux en forte croissance tant que la réserve spéciale visée à l’annexe IB de l’accord SEQE[^412] contient suffisamment de droits d’émission.
+<sup>1</sup> En dérogation à l’art. 46*e*, al. 3, l’OFEV ne garde pas en réserve chaque année une part des droits d’émission pour la mettre à la disposition des nouveaux exploitants d’aéronefs ou de ceux en forte croissance tant que la réserve spéciale visée à l’annexe IB de l’accord SEQE[^449] contient suffisamment de droits d’émission.
 
 <sup>2</sup> Les droits d’émission qui ne sont pas attribués à titre gratuit en vertu de l’art. 46*f* pour les années 2020 à 2023 sont annulés.
+
+## Section 2h[^450] <br>Dispositions transitoires relatives à la modification du 2 avril 2025
+
+###### Art. 146z Participation au SEQE au 1<sup>er</sup> janvier 2025
+
+<sup>1</sup> Les exploitants d’installations qui remplissent les conditions visées à l’art. 40 à la suite de la modification de l’annexe 6 doivent l’annoncer à l’OFEV le 1<sup>er</sup> juin 2025 au plus tard, en dérogation à l’art. 40. La participation au SEQE intervient avec effet rétroactif au 1<sup>er</sup> janvier 2025. Les exploitants d’installations visés à la 1<sup>re</sup> phrase remettent à l’OFEV pour approbation, en même temps que l’annonce, le plan de suivi visé à l’art. 51.
+
+<sup>2</sup> Les exploitants d’installations qui remplissent les conditions visées à l’art. 41 et souhaitent être exemptés de l’obligation de participer au SEQE à partir du 1<sup>er</sup> janvier 2025 doivent remettre leur demande le 1<sup>er</sup> juin 2025 au plus tard, en dérogation à l’art. 41. L’exclusion de la participation au SEQE intervient avec effet rétroactif au 1<sup>er</sup> janvier 2025.
+
+<sup>3</sup> Les exploitants d’installations qui remplissent désormais les conditions visées à l’art. 42 et souhaitent participer au SEQE doivent remettre leur demande le 1<sup>er</sup> juin 2025 au plus tard, en dérogation à l’art. 42. La participation au SEQE intervient avec effet rétroactif au 1<sup>er</sup> janvier 2025. Les exploitants d’installations visés à la 1<sup>re</sup> phrase remettent à l’OFEV pour approbation, en même temps que l’annonce, un plan de suivi au sens de l’art. 51.
+
+###### Art. 146 aaContenu de l’engagement de réduction
+
+<sup>1</sup> Pour fixer l’objectif d’efficacité en ce qui concerne les émissions de gaz à effet de serre ou l’objectif fondé sur des mesures conformément à une convention d’objectifs conclue avant le 1<sup>er</sup> janvier 2025, toutes les mesures dont la durée d’amortissement est de quatre ans au plus sont prises en compte, en dérogation à l’art. 66*a*, al. 4.
+
+<sup>2</sup> Pour les mesures relatives aux infrastructures, notamment les mesures concernant les bâtiments, les installations à longue durée de vie et les installations conçues pour plusieurs produits ou procédés, la durée d’amortissement est de huit ans au plus.
+
+###### Art. 146 abDemande d’engagement de réduction en 2025
+
+Les exploitants d’installations qui souhaitent s’engager à réduire leurs émissions au sens de l’art. 31 de la loi sur le CO<sub>2</sub> à partir du 1<sup>er</sup> janvier 2025 doivent remettre leur demande le 1<sup>er</sup> septembre 2025 au plus tard. En dérogation à l’art. 69, al. 2, let. e, ils fournissent des indications sur leurs émissions de gaz à effet de serre pour les années 2022 et 2023.
+
+###### Art. 146 acRemboursement provisoire de la taxe sur le CO<sub>2</sub> en 2025
+
+<sup>1</sup> L’OFDF peut, sur demande, rembourser provisoirement la taxe sur le CO<sub>2</sub> aux exploitants d’installations qui avaient pris un engagement de réduction ou qui participaient au SEQE jusqu’au 31 décembre 2024 et qui ont remis une demande d’engagement de réduction à partir du 1<sup>er</sup> janvier 2025 au sens de l’art. 31 de la loi sur le CO<sub>2</sub>.
+
+<sup>2</sup> Les exploitants doivent restituer les sommes remboursées provisoirement, intérêts compris, si leur engagement de réduction n’est pas rempli d’ici au 31 décembre 2026.
+
+###### Art. 146 adDélai de remise de la demande de remboursement
+
+Les délais mentionnés aux art. 98, al. 2, et 100, al. 2 et 3, de l’ancien droit s’appliquent aux demandes de remboursement de la taxe sur le CO<sub>2</sub> remises le 30 juin 2026 au plus tard.
+
+###### Art. 146 aeRedistribution à la population et aux milieux économiques
+
+<sup>1</sup> En dérogation à l’art. 125, al. 2, la redistribution de la part des milieux économiques pour l’année 2025 a lieu en 2026, en même temps que la redistribution de la part des milieux économiques pour l’année 2026, et se fonde sur le salaire déterminant versé aux employés en 2024.
+
+<sup>2</sup> La part de la population comprend jusqu’à fin 2026 la part de la population aux moyens financiers qui n’ont pas été épuisés deux ans auparavant, en application de l’art. 34, al. 4, de la loi du 23 décembre 2011 sur le CO<sub>2</sub> dans sa version du 1<sup>er</sup> janvier 2020[^451]. Jusqu’en 2026, cette part est compensée lors de la redistribution du produit de la taxe deux ans plus tard.
+
+<sup>3</sup> Jusqu’à la fin de l’année 2026, la part de la population aux moyens financiers qui n’ont pas été épuisés deux ans auparavant au sens de l’art. 34, al. 4, de la loi sur le CO<sub>2</sub>dans sa version du 1<sup>er</sup> janvier 2020 est déduite de la part des milieux économiques au produit de la taxe sur le CO<sub>2</sub>.
+
+###### Art. 146 afCoefficient angulaire des droites de la valeur cible et véhicules mesurés selon la procédure ad hoc pour les véhicules lourds
+
+<sup>1</sup> S’agissant des petits importateurs de voitures de tourisme, de voitures de livraison et de tracteurs à sellette légers, les valeurs selon l’ancien droit s’appliquent pour le coefficient angulaire des droites de la valeur cible (a) selon l’annexe 4*a* jusqu’au 30 avril 2025.
+
+<sup>2</sup> L’ancien art. 17*b*, al. 2, s’applique jusqu’au 30 avril 2025 aux voitures de livraison dont le poids à vide est supérieur à 2,585 t, dont les émissions ont été mesurées selon la procédure ad hoc pour les voitures automobiles lourdes prévue dans le règlement (CE) n<sup>o</sup> 595/2009[^452] et dont la source de propulsion n’est pas exclusivement l’électricité ou l’hydrogène.
+
+<sup>3</sup> L’ancien art. 17*c*, al. 2, s’applique jusqu’au 30 avril 2025 aux tracteurs à sellette dont le poids à vide est supérieur à 2,585 t et dont les émissions ont été mesurées selon la procédure ad hoc pour les voitures automobiles lourdes prévue dans le règlement (CE) n<sup>o</sup> 595/2009.
+
+###### Art. 146 agDemandes d’aides financières pour les mesures d’adaptation ainsi que pour les mesures visant à décarboner les installations soumises au SEQE
+
+<sup>1</sup> En 2025, les demandes visées à l’art. 127*h*, al. 4, peuvent être déposées jusqu’au 31 août 2025.
+
+<sup>2</sup> En 2025, les demandes visées à l’art. 127*j*, al. 4, peuvent être déposées jusqu’au 31 juillet 2025.
 
 ## Section 3 Entrée en vigueur
 
@@ -2452,7 +2717,7 @@ Annexe 2
 
 3. Le ch. 1, let. a, ne s’applique pas:
 
-- a. aux certificats de réduction des émissions découlant de projets au sens de l’art. 12 du Protocole de Kyoto du 11 décembre 1997[^413] enregistrés avant le 1<sup>er</sup> janvier 2013;
+- a. aux certificats de réduction des émissions découlant de projets au sens de l’art. 12 du Protocole de Kyoto du 11 décembre 1997[^453] enregistrés avant le 1<sup>er</sup> janvier 2013;
 - b. aux certificats de réduction des émissions découlant de projets au sens de l’art. 6 du Protocole de Kyoto du 11 décembre 1997 pour des réductions d’émissions réalisées avant le 1<sup>er</sup> janvier 2013.
 
 Annexe 2a
@@ -2488,19 +2753,19 @@ Aucune attestation nationale n’est délivrée pour un projet ou un programme r
 
 - a. en ayant recours à l’énergie nucléaire;
 - b. par le biais de la recherche et du développement ou de l’information et du conseil;
-- c. en ayant recours à des biocombustibles ou à des biocarburants ne répondant pas aux exigences écologiques et sociales de l’art. 12*b* de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^414] et des dispositions d’exécution correspondantes;
+- c. en ayant recours à des biocombustibles ou à des biocarburants ne répondant pas aux exigences écologiques et sociales de l’art. 12*b* de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^454] et des dispositions d’exécution correspondantes;
 - d. par le remplacement d’agents énergétiques fossiles par des agents énergétiques fossiles (p. ex. dans des chaudières, véhicules ou véhicules hybrides);
 - e.
   en ayant recours à l’hydrogène, sauf en cas d’utilisation:
-  - 1. d’hydrogène issu de la biomasse ou d’agents énergétiques renouvelables autres que les biocarburants (art. 19*a*, let. f, de l’ordonnance du 20 novembre 1996 sur l’imposition des huiles minérales[^415]) qui satisfait aux exigences de l’art. 12*b* de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^416],
+  - 1. d’hydrogène issu de la biomasse ou d’agents énergétiques renouvelables autres que les biocarburants (art. 19*a*, let. f, de l’ordonnance du 20 novembre 1996 sur l’imposition des huiles minérales[^455]) qui satisfait aux exigences de l’art. 12*b* de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^456],
   - 2. d’hydrogène issu de la biomasse ou d’autres agents énergétiques renouvelables qui satisfait aux exigences de l’art. 12*b* de la loi du 21 juin 1996 sur l’imposition des huiles minérales et n’est pas utilisé comme carburant;
 - f. par l’utilisation d’électricité en remplacement de combustibles pour la chaleur industrielle, sauf l’utilisation dans les pompes à chaleur;
 - g. par renoncement à l’utilisation ou par sous-utilisation;
 - h.
   en ayant recours à du charbon végétal, sauf:
-  - 1. s’il est utilisé comme engrais en quantités inférieures à 8 t par hectare et par période de crédit et qu’il répond aux exigences de l’ordonnance du 10 janvier 2001 sur les engrais[^417], ou
+  - 1. s’il est utilisé comme engrais en quantités inférieures à 8 t par hectare et par période de crédit et qu’il répond aux exigences de l’ordonnance du 10 janvier 2001 sur les engrais[^457], ou
   - 2. s’il est utilisé comme matériau de construction;
-- i. en ayant recours à des techniques d’adsorption et d’absorption pour la fourniture de froid ou de chaleur, sauf si celles-ci sont utilisées dans le cadre de l’utilisation décentralisée de rejets de chaleur au sens de l’art. 2, let. e, de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables[^418] dont la disponibilité est suffisante.
+- i. en ayant recours à des techniques d’adsorption et d’absorption pour la fourniture de froid ou de chaleur, sauf si celles-ci sont utilisées dans le cadre de l’utilisation décentralisée de rejets de chaleur au sens de l’art. 2, let. e, de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables[^458] dont la disponibilité est suffisante.
 
 Annexe 3a
 
@@ -2568,7 +2833,7 @@ où:
 - ESR<sub>nc,y</sub> Émissions du scénario de référence des nouveaux consommateurs au cours de l’année y [t éq.‑CO<sub>2</sub>]; cf. équation (2)
 - ESR<sub>ce,y</sub> Émissions du scénario de référence des consommateurs existants au cours de l’année y [t éq.‑CO<sub>2</sub>]; cf. équation (3)
 - ESR<sub>SEQE,y</sub> Paramètre destiné à éviter le double comptage des émissions du scénario de référence et de celles du SEQE; ce paramètre est égal à 0.
-- Si le projet s’approvisionne en chaleur auprès d’une source de chaleursituée dans le périmètre d’une installation dont l’exploitant participe au SEQE, le paramètre est remplacé par la valeur des droits d’émission attribués au cours de l’année y [t éq.‑CO<sub>2</sub>]; cette valeur est déterminée lors de la demande d’évaluation de l’adéquation du projet et ne change pendant la période de crédit que si des modifications du SEQE rendent une adaptation nécessaire.
+- Si le projet s’approvisionne en chaleur auprès d’une source de chaleur située dans le périmètre d’une installation dont l’exploitant participe au SEQE, le paramètre est remplacé par la valeur des droits d’émission attribués au cours de l’année y [t éq.‑CO<sub>2</sub>]; cette valeur est déterminée lors de la demande d’évaluation de l’adéquation du projet et ne change pendant la période de crédit que si des modifications du SEQE rendent une adaptation nécessaire.
 
 Les termes se calculent comme suit:
 
@@ -2577,10 +2842,11 @@ Les termes se calculent comme suit:
 où:
 
 - QC<sub>nc,i,y</sub> Estimation de la quantité de chaleur qui sera fournie aux nouveaux consommateurs au cours de l’année y [MWh]; dans le suivi, ce paramètre est remplacé par la valeur mesurée conformément au ch. 4.2.
-- i Tous les nouveaux consommateurs, à l’exclusion:
-- – des nouvelles constructions,
-- – des bâtiments dont le chauffage est déjà neutre en CO<sub>2</sub> avant leur raccordement au réseau de chauffage à distance,
-- – des exploitants d’installations exemptés de la taxe sur le CO<sub>2</sub> en vertu de l’art. 96, al. 2.
+- i
+  Tous les nouveaux consommateurs, à l’exclusion:
+  - – des nouvelles constructions,
+  - – des bâtiments dont le chauffage est déjà neutre en CO<sub>2</sub> avant leur raccordement au réseau de chauffage à distance,
+  - – des exploitants d’installations exemptés de la taxe sur le CO<sub>2</sub> en vertu de l’art. 96, al. 2.
 - FE<sub>RC</sub> Facteur d’émission global du réseau de chauffage à distance = 0,211 t éq.‑CO<sub>2</sub>/MWh.
 
 *ESR**<sub>ce,y</sub>**= ∑**<sub>k</sub>**QC**<sub>ce,k,y</sub>*** FE**<sub>ce</sub>*** FR**<sub>y</sub>***1/(1–WVN))* (3)
@@ -2591,11 +2857,12 @@ où:
 - <sub>k</sub> Tous les consommateurs de chaleur existants à l’exclusion des exploitants d’installations exemptés de la taxe sur le CO<sub>2</sub> en vertu de l’art. 96, al. 2.
 - FR<sub>y</sub> Le facteur de référence de l’année y vaut 100 % si l’année y se situe dans la période des 20 années consécutives à l’année d’installation de la plus ancienne source de chaleur centrale alimentée aux combustibles fossiles; dans tous les autres cas, il vaut 70 %.
 - PR Déduction globale de 10 % pour les pertes de chaleur du réseau de distribution de chaleur.
-- FE<sub>ce</sub> Facteur d’émission du réseau de chauffage à distance existant, rendement compris, dépendant de la nature de la ou des sources de chaleur centrale à remplacer; il est calculé comme suit:
-- – projets concernant le seul remplacement de sources de chaleur alimentées au gaz naturel: FE<sub>ce</sub> = 0,226 t de CO<sub>2</sub>/MWh,
-- – projets concernant le seul remplacement de sources de chaleur alimentées à l’huile de chauffage: FE<sub>ce</sub> = 0,312 t de CO<sub>2</sub>/MWh,
-- – projets concernant le seul remplacement de sources de chaleur alimentées au gaz naturel et à l’huile de chauffage: FE<sub>ce</sub> = 0,269 t de CO<sub>2</sub>/MWh,
-- – projets concernant le remplacement de sources de chaleur alimentées aux combustibles fossiles et aux énergies renouvelables: FE<sub>ce</sub> = 0,113 t de CO<sub>2</sub>/MWh.
+- FE<sub>ce</sub>
+  Facteur d’émission du réseau de chauffage à distance existant, rendement compris, dépendant de la nature de la ou des sources de chaleur centrale à remplacer; il est calculé comme suit:
+  - – projets concernant le seul remplacement de sources de chaleur alimentées au gaz naturel: FE<sub>ce</sub> = 0,226 t de CO<sub>2</sub>/MWh,
+  - – projets concernant le seul remplacement de sources de chaleur alimentées à l’huile de chauffage: FE<sub>ce</sub> = 0,312 t de CO<sub>2</sub>/MWh,
+  - – projets concernant le seul remplacement de sources de chaleur alimentées au gaz naturel et à l’huile de chauffage: FE<sub>ce</sub> = 0,269 t de CO<sub>2</sub>/MWh,
+  - – projets concernant le remplacement de sources de chaleur alimentées aux combustibles fossiles et aux énergies renouvelables: FE<sub>ce</sub> = 0,113 t de CO<sub>2</sub>/MWh.
 
 ### 3.5 Calcul des émissions du projet ou du programme
 
@@ -2647,7 +2914,7 @@ La mesure de la quantité de chaleur fournie aux nouveaux consommateurs et aux c
 - b. les données sont collectées au moyen d’un compteur de chaleur;
 - c. le résultat de la mesure est exprimé en kilowatt-heures [kWh] ou en mégawatt-heures [MWh];
 - d. la mesure est effectuée en continu;
-- e. l’assurance qualité est mise en oeuvre conformément aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure (OIMes)[^419] et aux dispositions d’exécution correspondantes du Département fédéral de justice et police (DFJP);
+- e. l’assurance qualité est mise en oeuvre conformément aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure (OIMes)[^459] et aux dispositions d’exécution correspondantes du Département fédéral de justice et police (DFJP);
 - f. la mesure est effectuée au point de fourniture de la chaleur au consommateur.
 
 ### 4.3 Âge de la source de chaleur centrale alimentée aux combustibles fossiles à remplacer
@@ -2692,7 +2959,7 @@ La mesure de l’énergie électrique (Q<sub>él,y</sub>) doit remplir les condi
 
 Annexe 3b
 
-(art. 6, al. 3[^420])
+(art. 6, al. 3[^460])
 
 # Exigences relatives au calcul des réductions des émissions et au plan de suivi des projets et des programmes portant sur le gaz de décharge
 
@@ -2859,49 +3126,54 @@ Annexe 4
 
 # Calcul des émissions de CO<sub>2</sub> pour les véhicules en l’absence des informations visées à l’art. 25, al. 2
 
-## 1 Calcul des émissions de CO<sub>2</sub> des voitures de tourisme
+## 1 Légende
 
-- 1.1
-  Moteur à essence et boîte à vitesses manuelle:
-  - [tab] CO<sub>2</sub> = 0,045 m + 0,345 p + 59,490
-- 1.2
-  Moteur à essence et boîte à vitesses automatique:
-  - [tab] CO<sub>2</sub> = 0,069 m + 0,234 p + 36,506
-- 1.3
-  Moteur à essence et moteur électrique hybride:
-  - [tab] CO<sub>2</sub> = 0,046 m + 0,324 p + 38,999
-- 1.4
-  Moteur diesel et boîte à vitesses manuelle:
-  - [tab] CO<sub>2</sub> = 0,100 m + 0,048 p – 16,230
-- 1.5
-  Moteur diesel et boîte à vitesses automatique:
-  - [tab] CO<sub>2</sub> = 0,083 m + 0,045 p + 15,290
-- 1.6
-  Moteur diesel et moteur électrique hybride:
-  - [tab] CO<sub>2</sub> = 0,085 m + 6,157
-- 1.7
-  Moteur électrique hybride rechargeable:
-  - [tab] CO<sub>2</sub> = 0,027 m + 3,730
-- 1.8 Les émissions de CO<sub>2</sub> des voitures de tourisme équipées d’un moteur à combustion qui ne fonctionne ni à l’essence ni au diesel sont calculées, en fonction du système de propulsion, avec les équations correspondantes utilisées pour les véhicules équipés d’un moteur à essence.
-- 1.9 La valeur applicable aux émissions de CO<sub>2</sub> des voitures de tourisme équipées d’un moteur fonctionnant uniquement à l’électricité ou d’un moteur fonctionnant avec une pile à combustible est 0 g/km.
+-
+  Dans les formules suivantes, on entend par:
   - CO<sub>2</sub>: émissions de CO<sub>2</sub> (combinées) exprimées en g/km
   - m: poids à vide du véhicule en kg
   - p: puissance maximale du moteur exprimée en kW
 
-## 2 Calcul des émissions de CO<sub>2</sub> des voitures de livraison<br>et des tracteurs à sellette légers
+## 2 Calcul des émissions de CO<sub>2</sub> des voitures de tourisme
 
 - 2.1
-  Moteur diesel et boîte à vitesses manuelle:
-  - [tab] CO<sub>2</sub> = 0,101 m + 0,505 p – 39,981
+  Moteur à essence et boîte à vitesses manuelle:
+  - [tab] CO<sub>2</sub> = 0,050 m + 0,371 p + 37,751
 - 2.2
+  Moteur à essence et boîte à vitesses automatique:
+  - [tab] CO<sub>2</sub> = 0,077 m + 0,226 p + 14,107
+- 2.3
+  Moteur à essence et moteur électrique hybride:
+  - [tab] CO<sub>2</sub> = 0,025 m + 0,392 p + 53,679
+- 2.4
+  Moteur diesel et boîte à vitesses manuelle:
+  - [tab] CO<sub>2</sub> = 0,086 m + 0,160 p – 19,698
+- 2.5
   Moteur diesel et boîte à vitesses automatique:
-  - [tab] CO<sub>2</sub> = 0,108 m – 11,462
-  - CO<sub>2</sub>: émissions de CO<sub>2</sub> (combinées) exprimées en g/km
-  - m: poids à vide du véhicule en kg
-  - p: puissance maximale du moteur exprimée en kW
-- 2.3 Les émissions de CO<sub>2</sub> des voitures de livraison et les tracteurs à sellette légers qui ne sont pas couverts par les ch. 2.1 ou 2.2 sont calculées avec les équations correspondantes utilisées pour les voitures de tourisme visées au ch. 1.
+  - [tab] CO<sub>2</sub> = 0,093 m + 0,089 p – 21,938
+- 2.6
+  Moteur diesel et moteur électrique hybride:
+  - [tab] CO<sub>2</sub> = 0,072 m + 0,170 p – 18,692
+- 2.7
+  Moteur électrique hybride rechargeable:
+  - [tab] CO<sub>2</sub> = – 0,025 m + 0,205 p + 56,308
+- 2.8 Les émissions de CO<sub>2</sub> des voitures de tourisme équipées d’un moteur à combustion qui ne fonctionne ni à l’essence ni au diesel sont calculées, en fonction du système de propulsion, avec les équations correspondantes utilisées pour les véhicules équipés d’un moteur à essence.
+- 2.9 La valeur applicable aux émissions de CO<sub>2</sub> des voitures de tourisme équipées d’un moteur fonctionnant uniquement à l’électricité ou d’un moteur fonctionnant avec une pile à combustible est de 0 g/km.
 
-## 3 Valeur arrondie des émissions de CO<sub>2</sub>
+## 3 Calcul des émissions de CO<sub>2</sub> des voitures de livraison et des tracteurs à sellette légers
+
+- 3.1
+  Moteur diesel et boîte à vitesses manuelle:
+  - [tab] CO<sub>2</sub> = 0,133 m + 0,512 p – 113,494
+- 3.2
+  Moteur diesel et boîte à vitesses automatique:
+  - [tab] CO<sub>2</sub> = 0,133 m – 61,014
+- 3.3
+  Moteur à essence:
+  - [tab] CO<sub>2</sub> = 0,017 m + 0,954 p + 61,697
+- 3.4 Les émissions de CO<sub>2</sub> des voitures de livraison et des tracteurs à sellette légers qui ne sont pas couverts par les ch. 3.1, 3.2 ou 3.3 sont calculées avec les équations correspondantes utilisées pour les voitures de tourisme visées au ch. 2.
+
+## 4 Valeur arrondie des émissions de CO<sub>2</sub>
 
 -
   Les émissions de CO<sub>2</sub> sont arrondies à la première décimale comme suit:
@@ -2914,21 +3186,25 @@ Annexe 4a
 
 # Calcul de la valeur cible spécifique
 
-## 1 Calcul de la valeur cible spécifique
+## 1 Calcul de la valeur cible spécifique pour les voitures de tourisme, les voitures de livraison et les tracteurs à sellette légers
 
 - 1.1 La valeur cible spécifique assignée aux petits importateurs pour les émissions de CO<sub>2</sub> est calculée individuellement pour chaque véhicule au moyen de la formule suivante et elle est arrondie à trois décimales:
-- Valeur cible spécifique du véhicule: z + a ∙ (m – M<sub>t-2</sub>) g CO<sub>2</sub>/km;
-- 1.2 La valeur cible spécifique assignée aux grands importateurs pour les émissions de CO<sub>2</sub> moyennes est calculée individuellement pour chaque parc de véhicules neufs au moyen de la formule suivante et elle est arrondie à trois décimales:
-- Valeur cible spécifique du parc de véhicules neufs: z + a ∙ (M<sub>i,t</sub> – M<sub>t-2</sub>) g CO<sub>2</sub>/km;
-  - z: valeur cible pour les émissions de CO<sub>2</sub> visée à l’art. 10, al. 4, de la loi sur le CO<sub>2</sub> et à l’art. 17*b*de la présente ordonnance:
-  - pour les voitures de tourisme: 118 g CO<sub>2</sub>/km
-  - pour les voitures de livraison et les tracteurs à sellette légers: 186 g CO<sub>2</sub>/km
-  - a: coefficient angulaire des droites de la valeur cible:
-  - pour les voitures de tourisme: 0,0333
-  - pour les voitures de livraison et les tracteurs à sellette légers: 0,096
-  - m: poids à vide, exprimé en kg, de la voiture de tourisme, de la voiture de livraison ou du tracteur à sellette léger (art. 24 et 25)
-  - M<sub>i,t</sub>: poids à vide moyen, exprimé en kg, des voitures de tourisme, des voitures de livraison ou des tracteurs à sellette légers immatriculés pour la première fois durant l’année de référence, arrondi à trois décimales
-  - M<sub>t-2</sub>: poids à vide moyen, exprimé en kg, des voitures de tourisme, des voitures de livraison ou des tracteurs à sellette légers immatriculés pour la première fois en Suisse durant l’avant-dernière année civile précédant l’année de référence
+- Valeur cible spécifique du véhicule: *z + a * (m – M**<sub>t-2</sub>**) g CO**<sub>2</sub>**/km*
+- 1.2 La valeur cible spécifique assignée aux grands importateurs pour les émissions moyennes de CO<sub>2</sub> est calculée individuellement pour chaque parc de véhicules neufs au moyen de la formule suivante et elle est arrondie à trois décimales:
+- Valeur cible spécifique du parc de véhicules neufs: <br> *z + a * (M**<sub>i,t</sub>**– M**<sub>t–2</sub>**) g CO**<sub>2</sub>**/km*
+- 1.3
+  Les paramètres suivants s’appliquent dans les formules indiquées aux ch. 1.1 et 1.2:
+  - z valeur cible pour les émissions de CO<sub>2</sub> visée à l’art. 10, al. 1, de la loi sur le CO<sub>2</sub>:
+  - pour les voitures de tourisme: 93,6 g CO<sub>2</sub>/km pour 2025–2029; 49,5 g CO<sub>2</sub>/km à partir de 2030
+  - pour les voitures de livraison et les tracteurs à sellette légers: 153,9 g CO<sub>2</sub>/km entre 2025 et 2029; 90,6 g CO<sub>2</sub>/km à partir de 2030
+  - a coefficient angulaire des droites de la valeur cible:
+  - pour les voitures de tourisme: –0,0144 pour 2025–2029; –0,0076 à partir de 2030
+  - pour les voitures de livraison et les tracteurs à sellette légers:
+  - pour 2025–2029: 0,1064 pour les véhicules ou parcs de véhicules dont le poids à vide est supérieur à M<sub>t–2</sub>; 0,0848 pour les véhicules ou parcs de véhicules dont le poids à vide est inférieur ou égal à M<sub>t–2</sub>
+  - à partir de 2030: 0,1064 pour les véhicules ou parcs de véhicules dont le poids à vide est supérieur à M<sub>t–2</sub>; 0,0499 pour les véhicules ou parcs de véhicules dont le poids à vide est inférieur ou égal à M<sub>t–2</sub>
+  - m poids à vide, exprimé en kg, de la voiture de tourisme, de la voiture de livraison ou du tracteur à sellette léger
+  - M<sub>i,t</sub> poids à vide moyen, exprimé en kg, des voitures de tourisme, des voitures de livraison ou des tracteurs à sellette légers immatriculés pour la première fois durant l’année de référence, arrondi à trois décimales
+  - M<sub>t–2</sub> poids à vide moyen, exprimé en kg, des voitures de tourisme, des voitures de livraison ou des tracteurs à sellette légers immatriculés pour la première fois en Suisse durant l’avant-dernière année civile précédant l’année de référence
 
 ## 2 Poids à vide moyen
 
@@ -2943,7 +3219,8 @@ Annexe 4a
   - e. 2019: 1636 kg;
   - f. 2020: 1674 kg;
   - g. 2021: 1693 kg;
-  - h. 2022: 1727 kg.
+  - h. 2022: 1727 kg;
+  - i. 2023: 1767 kg.
 
 ### 2.2 Voitures de livraison et tracteurs à sellette légers
 
@@ -2953,7 +3230,115 @@ Annexe 4a
   - b. 2019: 2067 kg;
   - c. 2020: 2089 kg;
   - d. 2021: 2094 kg;
-  - e. 2022: 2117 kg.
+  - e. 2022: 2117 kg;
+  - f. 2023: 2110 kg.
+
+## 3 Calcul de la valeur cible spécifique pour les véhicules lourds
+
+- 3.1 La valeur cible spécifique assignée aux petits importateurs pour les émissions de CO<sub>2</sub> est calculée individuellement pour chaque véhicule au moyen de la formule suivante et elle est arrondie à trois décimales:
+- Valeur cible spécifique du véhicule en grammes de CO<sub>2</sub> par tonne-kilomètre: *MPW**<sub>sg</sub>* ** (1 – fr) * VDCO**<sub>2sg</sub>**g CO**<sub>2</sub>**/tkm*
+- 3.2 La valeur cible spécifique assignée aux grands importateurs pour les émissions moyennes de CO<sub>2</sub> est calculée individuellement pour chaque parc de véhicules neufs au moyen de la formule suivante et elle est arrondie à trois décimales:
+- Valeur cible spécifique du parc de véhicules neufs en grammes de CO<sub>2</sub> par tonne-kilomètre: *∑**<sub>sg</sub>**Part**<sub>sg</sub>*** MPW**<sub>sg</sub>*** (1 – fr) * VDCO**<sub>2sg</sub>**g CO**<sub>2</sub>**/tkm*
+- 3.3
+  Les paramètres suivants s’appliquent dans les formules indiquées aux ch. 3.1 et 3.2:
+  - Part<sub>sg</sub> parts des sous-groupes dans le parc de véhicules neufs de l’importateur
+  - MPW<sub>sg</sub> facteur de pondération du kilométrage et de la charge utile (annexe I, ch. 2.6, du règlement [UE] 2019/1242[^461])
+  - fr facteur de réduction pour les émissions moyennes de CO<sub>2</sub>:
+  - entre 2025 et 2029: 15 %
+  - à partir de 2030: 30 %
+  - VDCO<sub>2sg</sub> 4-UD: 307,23
+  - 4-RD: 197,16
+  - 4-LH: 105,96
+  - 5-RD: 84,00
+  - 5-LH: 56,60
+  - 9-RD: 110,98
+  - 9-LH: 65,16
+  - 10-RD: 83,26
+  - 10-LH: 58,26
+
+Annexe 4b
+
+(art. 26*b*)
+
+# Réduction des émissions de CO<sub>2</sub> obtenue par l’utilisation de carburants synthétiques renouvelables
+
+## 1 Calcul de la réduction pour les voitures de tourisme, les voitures de livraison et les tracteurs à sellette légers
+
+RédCarbS = CarbS * FE<sub>réf</sub> * 1 000 000 / DV g CO<sub>2</sub>/km
+
+- RédCarbS réduction des émissions de CO<sub>2</sub> imputable par la prise en compte d’un type de carburant synthétique, exprimée par la quantité totale en g CO<sub>2</sub>/km
+- CarbS quantité de carburant synthétique à prendre en compte, exprimée en kWh d’énergie contenue, selon les garanties d’origine attribuées en vertu de l’art. 92*c*
+- FE<sub>réf</sub> facteur d’émission du carburant fossile selon l’annexe 10 à remplacer, converti en t CO<sub>2</sub>/kWh
+- DV durée de vie moyenne, exprimée en km: 175 000 km
+
+## 2 Calcul de la réduction pour les véhicules lourds
+
+RédCarbS = CarbS * FE<sub>réf</sub> * 1 000 000 / (PT<sub>moy</sub> * Nbvéh) g CO<sub>2</sub>/tkm
+
+- RédCarbS réduction des émissions de CO<sub>2</sub> imputable par la prise en compte d’un type de carburant synthétique, exprimée par la moyenne du parc en g CO<sub>2</sub>/km
+- CarbS quantité de carburant synthétique à prendre en compte, exprimée en kWh d’énergie contenue, selon les garanties d’origine attribuées en vertu de l’art. 92*c*
+- FE<sub>réf</sub> facteur d’émission du carburant fossile selon l’annexe 10 à remplacer, converti en t CO<sub>2</sub>/kWh
+- PT<sub>moy</sub>
+  performance de transport moyenne des véhicules du parc de véhicules neufs tout au long de la durée de vie de ceux-ci. Elle correspond à la moyenne des valeurs des sous-groupes, pondérée en fonction des parts des sous-groupes dans le parc de véhicules neufs. Les performances de transport sont les suivantes pour les différents sous-groupes:
+  - [tab] 4-UD: 1 113 000 tkm
+  - [tab] 4-RD: 1 736 280 tkm
+  - [tab] 4-LH: 5 090 120 tkm
+  - [tab] 5-RD: 5 600 868 tkm
+  - [tab] 5-LH: 9 689 400 tkm
+  - [tab] 9-RD: 3 209 080 tkm
+  - [tab] 9-LH: 9 380 000 tkm
+  - [tab] 10-RD: 4 882 808 tkm
+  - [tab] 10-LH: 9 689 400 tkm
+- Nbvéh nombre de véhicules dans le parc de véhicules neufs
+
+Annexe 4c
+
+(art. 27)
+
+# Calcul des émissions de CO<sub>2</sub>
+
+## 1 Émissions moyennes de CO<sub>2</sub> des parcs de véhicules neufs des grands importateurs
+
+### 1.1 Parc de véhicules neufs composé de voitures de tourisme ou de voitures de livraison et de tracteurs à sellette légers
+
+- 1.1.1 Les émissions moyennes de CO<sub>2</sub> d’un parc de véhicules neufs composé de voitures de tourisme ou de voitures de livraison et de tracteurs à sellette légers sont calculées au moyen de la formule suivante et arrondies à trois décimales:
+- *MCO**<sub>2</sub>**= (1 – ZLEV) * [(∑**<sub>véh</sub>**CO**<sub>2véh</sub>**/ Nbvéh] – RédCarbS / Nbvéh g CO**<sub>2</sub>**/km*
+- 1.1.2
+  Les paramètres suivants s’appliquent:
+  - MCO<sub>2</sub> émissions moyennes de CO<sub>2</sub>, exprimées en g CO<sub>2</sub>/km, du parc de véhicules neufs
+  - ZLEV réduction du fait du dépassement des parts prévues de voitures de tourisme, de voitures de livraison ou de tracteurs à sellette légers à faible taux d’émission ou à émission nulle, exprimée en points de pourcentage (art. 26*c*)
+  - CO<sub>2véh</sub> émissions de CO<sub>2</sub> des différents véhicules du parc de véhicules neufs, en tenant compte des éventuelles réductions obtenues au moyen d’écoinnovations (art. 26) ou obtenues grâce au recours au gaz naturel et au biogaz (art. 26*a*)
+  - Nbvéh nombre de véhicules dans le parc de véhicules neufs
+  - RédCarbS réduction des émissions de CO<sub>2</sub> obtenue par l’utilisation de carburants synthétiques renouvelables, exprimée en g CO<sub>2</sub>/km (art. 26*b*)
+- 1.1.3
+  Pour le calcul de la part des véhicules à faible taux d’émission et à émission nulle, les véhicules sont pondérés comme suit selon la valeur de leurs émissions:
+  - [tab] Voitures de tourisme: pondération = 1 – CO<sub>2véh</sub> * 0,7 / 50
+  - [tab] Voitures de livraison et tracteurs à sellette légers: pondération = 1–CO<sub>2véh</sub>/50
+  - [tab] Les véhicules dont la valeur de pondération est négative ne sont pas considérés comme à faible taux d’émission ou à émission nulle.
+
+### 1.2 Parc de véhicules neufs composé de véhicules lourds
+
+- 1.2.1 Les émissions moyennes de CO<sub>2</sub> d’un parc de véhicules neufs composé de véhicules lourds sont calculées au moyen de la formule suivante et arrondies à trois décimales:
+- *MCO**<sub>2</sub>**= (1 – ZLEV) * [∑**<sub>sg</sub>**(Part**<sub>sg</sub>*** MPW**<sub>sg</sub>*** MCO**<sub>2sg</sub>**)] – RédCarbS g CO**<sub>2</sub>**/tkm*
+- 1.2.2
+  Les paramètres suivants s’appliquent:
+  - MCO<sub>2</sub> émissions moyennes de CO<sub>2</sub> du parc de véhicules neufs en grammes de CO<sub>2</sub> par tonne-kilomètre
+  - ZLEV réduction du fait du dépassement des parts prévues de véhicules lourds à émission nulle, exprimée en points de pourcentage (art. 26*c*)
+  - Part<sub>sg</sub> parts des sous-groupes dans le parc de véhicules neufs
+  - MPW<sub>sg</sub> facteur de pondération des sous-groupes pour le kilométrage et la charge utile selon l’annexe I, ch. 2.6, du règlement (UE) 2019/1242[^462]
+  - MCO<sub>2sg</sub> émissions moyennes de CO<sub>2</sub> par sous-groupe dans le parc de véhicules neufs, calculées au moyen de la formule indiquée à l’annexe I, ch. 2.2, du règlement (UE) 2019/1242, à partir des valeurs par véhicule visées à l’art. 25*a*, al. 1, let. b, en tenant compte des éventuelles réductions obtenues grâce au recours au gaz naturel et au biogaz (art. 26*a*)
+  - RédCarbS réduction des émissions de CO<sub>2</sub> obtenue par l’utilisation de carburants synthétiques renouvelables, exprimée en g CO<sub>2</sub>/tkm (art. 26*b*)
+
+## 2 Émissions de CO<sub>2</sub> déterminantes d’un véhicule lourd
+
+- 2.1 Les émissions de CO<sub>2</sub> d’un véhicule lourd sont calculées au moyen de la formule suivante et arrondies à trois décimales:
+- *CO**<sub>2</sub>**= MPW**<sub>sg</sub>*** CO**<sub>2véh</sub>**– RédCarbS g CO**<sub>2</sub>**/tkm*
+- 2.2
+  Les paramètres suivants s’appliquent:
+  - CO<sub>2</sub> émissions de CO<sub>2</sub> du véhicule en grammes de CO<sub>2</sub> par tonne-kilomètre
+  - MPW<sub>sg</sub> facteur de pondération du sous-groupe concerné pour le kilométrage et la charge utile (annexe I, ch. 2.6, du règlement [UE] 2019/1242[^463])
+  - CO<sub>2véh</sub> émissions de CO<sub>2</sub> du véhicule calculées selon l’annexe I, ch. 2.2, du règlement (UE) 2019/1242, obtenues à partir des valeurs visées à l’art. 25*a*, al. 1, en tenant compte des éventuelles réductions obtenues grâce au recours au gaz naturel et au biogaz (art. 26*a*)
+  - RédCarbS réduction des émissions de CO<sub>2</sub> obtenue par l’utilisation de carburants synthétiques renouvelables, exprimée en g CO<sub>2</sub>/tkm conformément à l’annexe 4*b*
 
 Annexe 5
 
@@ -2961,34 +3346,16 @@ Annexe 5
 
 # Sanction en cas de non-respect de la valeur cible spécifique (art. 13, al. 1, de la loi sur le CO<sub>2</sub>)
 
-## 1 Montants pour l’année de référence 2017
+## 1 Montants pour les voitures de tourisme, les voitures de livraison et les tracteurs à sellette légers
 
-Pour l’année de référence 2017, les montants à verser en cas de dépassement de la valeur cible spécifique sont les suivants:
+-
+  Les montants à verser en cas de dépassement de la valeur cible spécifique, par gramme supplémentaire de CO<sub>2</sub>/km (à partir de 0,1 g), sont les suivants:
+  - a. pour l’année de référence 2024: 95 francs;
+  - b. pour l’année de référence 2025: 95 francs.
 
-- a. pour le premier gramme supplémentaire de CO<sub>2</sub>/km (à partir de 0,1 g jusqu’à 1 g y compris): 5,50 francs;
-- b. pour le deuxième gramme supplémentaire de CO<sub>2</sub>/km (à partir de 1,1 g jusqu’à 2 g y compris): 16,50 francs;
-- c. pour le troisième gramme supplémentaire de CO<sub>2</sub>/km (à partir de 2,1 g jusqu’à 3 g y compris): 27,50 francs;
-- d. pour chaque gramme supplémentaire de CO<sub>2</sub>/km (à partir de 3,1 g): 104,50 francs.
+## 2 Montants pour les véhicules lourds
 
-## 2 Montants pour l’année de référence 2018
-
-Pour l’année de référence 2018, les montants à verser en cas de dépassement de la valeur cible spécifique sont les suivants:
-
-- a. pour le premier gramme supplémentaire de CO<sub>2</sub>/km (à partir de 0,1 g jusqu’à 1 g y compris): 5,50 francs;
-- b. pour le deuxième gramme supplémentaire de CO<sub>2</sub>/km (à partir de 1,1 g jusqu’à 2 g y compris): 16,50 francs;
-- c. pour le troisième gramme supplémentaire de CO<sub>2</sub>/km (à partir de 2,1 g jusqu’à 3 g y compris): 27,50 francs;
-- d. pour chaque gramme supplémentaire de CO<sub>2</sub>/km (à partir de 3,1 g): 103,50 francs.
-
-## 3 Montants pour les années de référence 2019 et suivantes
-
-Les montants à verser en cas de dépassement de la valeur cible spécifique par gramme supplémentaire de CO<sub>2</sub>/km (à partir de 0,1 g) sont les suivants:
-
-- a. pour l’année de référence 2019: 111,00 francs;
-- b. pour l’année de référence 2020: 109,00 francs;
-- c. pour l’année de référence 2021: 103,50 francs;
-- d. pour l’année de référence 2022: 104,00 francs;
-- e. pour l’année de référence 2023: 101,00 francs;
-- f. pour l’année de référence 2024: 95,00 francs.
+- Pour l’année de référence 2025, le montant à verser en cas de dépassement de la valeur cible spécifique, par gramme supplémentaire de CO<sub>2</sub>/tkm (à partir de 0,01 g), est de 4250 francs.
 
 Annexe 6
 
@@ -2998,61 +3365,37 @@ Annexe 6
 
 Tout exploitant d’installations qui exerce au moins une des activités suivantes est tenu de participer au SEQE:
 
-- 1. combustion d’agents énergétiques fossiles ou partiellement fossiles avec une puissance calorifique totale de combustion supérieure à 20 MW, à l’exception de l’incinération d’agents énergétiques fossiles ou partiellement fossiles dans des installations principalement destinées à l’élimination des déchets urbains au sens de l’art. 3, let. a, OLED[^421];
-- 2. raffinage d’huiles minérales;
+- 1. combustion d’agents énergétiques fossiles ou partiellement fossiles avec une puissance calorifique totale de combustion supérieure à 20 MW, à l’exception de l’incinération d’agents énergétiques fossiles ou partiellement fossiles dans des installations principalement destinées à l’élimination des déchets urbains au sens de l’art. 3, let. a, OLED[^464];
+- 2. raffinage d’huiles, lorsque des unités de combustion d’une puissance calorifique totale de combustion supérieure à 20 MW sont exploitées;
 - 3. production de coke;
 - 4. grillage ou frittage y compris la pelletisation, de minerai métallique (y compris de minerai sulfuré);
 - 5. production de fonte ou d’acier (fusion primaire ou secondaire), y compris les équipements pour coulée continue d’une capacité de plus de 2,5 tonnes par heure;
-- 6. production ou transformation de métaux ferreux (y compris les ferro-alliages) lorsque des unités de combustion d’une puissance calorifique totale de combustion supérieure à 20 MW sont exploitées; par transformation de métaux ferreux on entend notamment leur transformation dans des laminoirs, des réchauffeurs, des fours de recuit, des forges, des fonderies, des unités de revêtement et des unités de décapage;
-- 7. production d’aluminium primaire;
+- 6. production ou transformation de métaux ferreux (y compris les ferro-alliages), lorsque des unités de combustion d’une puissance calorifique totale de combustion supérieure à 20 MW sont exploitées. La transformation se fait entre autres dans des laminoirs, des réchauffeurs, des fours de recuit, des forges, des fonderies, des unités de revêtement et des unités de décapage;
+- 7. production d’aluminium primaire ou d’alumine;
 - 8. production d’aluminium secondaire, lorsque des unités de combustion d’une puissance calorifique totale de combustion supérieure à 20 MW sont exploitées;
-- 9. production ou transformation de métaux non ferreux, y compris la production d’alliages, l’affinage et le moulage en fonderie, lorsque des unités de combustion d’une puissance calorifique totale de combustion (y compris les combustibles utilisés comme agents réducteurs) supérieure à 20 MW sont exploitées;
+- 9. production ou transformation de métaux non ferreux, y compris la production d’alliages, l’affinage, le moulage en fonderie, etc., lorsque des unités de combustion d’une puissance calorifique totale de combustion (y compris les agents énergétiques utilisés comme agents réducteurs) supérieure à 20 MW sont exploitées;
 - 10. production de ciment clinker dans des fours rotatifs avec une capacité de production supérieure à 500 tonnes par jour ou dans d’autres types de fours avec une capacité de production supérieure à 50 tonnes par jour;
 - 11. production de chaux ou calcination de dolomite ou de magnésite dans des fours rotatifs ou dans d’autres types de fours avec une capacité de production supérieure à 50 tonnes par jour;
 - 12. fabrication du verre, y compris fabrication de fibres de verre, avec une capacité de fusion supérieure à 20 tonnes par jour;
 - 13. fabrication de produits céramiques par cuisson, notamment de tuiles, de briques, de pierres réfractaires, de carrelages, de grès ou de porcelaine, avec une capacité de production supérieure à 75 tonnes par jour;
 - 14. fabrication de matériau isolant en laine minérale à partir de verre, de roche ou de laitier, avec une capacité de fusion supérieure à 20 tonnes par jour;
-- 15. séchage ou calcination du plâtre ou fabrication de plaques de plâtre ou d’autres compositions à base de plâtre, lorsque des unités de combustion d’une puissance calorifique totale de combustion supérieure à 20 MW sont exploitées;
+- 15. séchage ou calcination du plâtre ou fabrication de plaques de plâtre ou d’autres compositions à base de plâtre, avec une capacité de production totale supérieure à 20 tonnes par jour pour le plâtre calciné ou le gypse secondaire sec;
 - 16. production de pâte à papier à partir du bois ou d’autres matières fibreuses;
 - 17. production de papier ou de carton avec une capacité de production supérieure à 20 tonnes par jour;
-- 18. production de noir de carbone, y compris la carbonisation de substances organiques telles que les huiles, les goudrons, les résidus de craquage et de distillation, lorsque des unités de combustion d’une puissance calorifique totale de combustion supérieure à 20 MW sont exploitées;
+- 18. production de noir de carbone, y compris la carbonisation de substances organiques telles que les huiles, les goudrons, les résidus de craquage et de distillation, avec une capacité de production supérieure à 50 tonnes par jour;
 - 19. production d’acide nitrique;
 - 20. production d’acide adipique;
 - 21. production de glyoxal ou d’acide glyoxylique;
 - 22. production d’ammoniac;
 - 23. production de produits chimiques organiques en vrac par craquage, reformage, oxydation partielle ou totale, ou par d’autres procédés similaires, avec une capacité de production supérieure à 100 tonnes par jour;
-- 24. production d’hydrogène (H<sub>2</sub>) et de gaz de synthèse par reformage ou oxydation partielle avec une capacité de production supérieure à 25 tonnes par jour;
+- 24. production d’hydrogène (H<sub>2</sub>) et de gaz de synthèse, avec une capacité de production supérieure à 5 tonnes par jour;
 - 25. production de soude (Na<sub>2</sub>CO<sub>3</sub>) et de bicarbonate de sodium (NaHCO<sub>3</sub>);
-- 26. fabrication de niacine.
+- 26. fabrication de niacine;
+- 27. captage de gaz à effet de serre des installations participant au SEQE en vue de leur transport et de leur stockage géologique;
+- 28. transport des gaz à effet de serre captés d’installations participant au SEQE au moyen d’installations de transport stationnaires;
+- 29. stockage géologique des gaz à effet de serre émis par des installations participant au SEQE.
 
 Annexe 7
-
-(art. 42, al. 1, let. a, 66, al 1, let. a et b, et 3, let. a et b)
-
-# Activités donnant droit de participer au SEQE ou d’être exempté de la taxe en prenant un engagement de réduction
-
-- 1. culture de plantes en serre;
-- 2. extraction de roches ou de terre ou autres activités minières;
-- 3. transformation de produits issus de l’agriculture et de la pêche pour la fabrication de denrées alimentaires ou d’aliments pour animaux;
-- 3<sup>bis</sup>. engraissement de porcs et de volailles;
-- 4. fabrication de boissons;
-- 5. transformation du tabac;
-- 6. fabrication et nettoyage de textiles;
-- 7. fabrication de panneaux de bois (plaqué, contreplaqué, fibre de bois et aggloméré) ou de granulés de bois;
-- 8. fabrication de pâte à papier, de cellulose, de papier, de carton ou d’articles fabriqués à partir de papier et de carton, tels que carton ondulé, produits d’emballage, articles de toilette et papiers peints, ainsi que fabrication de produits imprimés à séchage intensif (sans impression de journaux, héliographie et reprographie);
-- 9. cokerie ou traitement des huiles minérales;
-- 10. fabrication de produits chimiques ou pharmaceutiques ainsi que développement des technologies correspondantes;
-- 11. fabrication d’articles en matières plastiques;
-- 12. fabrication de verre, d’articles en verre ou de céramique, transformation de roches ou de terre (sans usinage ni traitement des pierres ornementales ou de construction), ainsi que fabrication de produits à base d’asphalte;
-- 13. métallurgie de base, revêtements ou traitements à la chaleur ou peinture de carrosseries, excepté dans les ateliers mécaniques et les serrureries;
-- 14. fabrication de corps de chauffe, de pièces matricées ou estampées, d’articles en fil de fer ou d’acier, de chaînes ou de ressorts;
-- 15. fabrication de générateurs, de transformateurs, d’appareils électriques ménagers ou de fils ou câbles électriques;
-- 16. fabrication de montres;
-- 17. fabrication de machines pour des activités visées aux ch. 1 à 16, de pompes, de compresseurs, d’automobiles, d’autres véhicules ou de moteurs;
-- 18. exploitation de bains, de patinoires artificielles, d’hôtels utilisés à des fins touristiques, de locomotives à vapeur et de bateaux à vapeur;
-- 19. entrepôts dans des centrales de distribution;
-- 20. production, à partir de combustibles fossiles, de chaleur ou de froid (éventuellement couplée à la production d’électricité) injectés dans des réseaux régionaux de chauffage ou de refroidissement à distance ou fournis à des exploitants d’installations exerçant des activités visées aux ch. 1 à 19 et 21;
-- 21. nettoyage de fûts, de conteneurs et d’autres récipients utilisés dans le cadre d’activités listées dans cette annexe.
 
 Annexe 8
 
@@ -3060,15 +3403,17 @@ Annexe 8
 
 # Calcul de la quantité maximale de droits d’émission disponibles pour les exploitants d’installations participant au SEQE et calcul de la quantité en circulation
 
-## 1 Quantité maximale de droits d’émission disponibles <br>pour les exploitants d’installations participant au SEQE
+## 1 Quantité maximale de droits d’émission disponibles pour les exploitants d’installations participant au SEQE
 
 La quantité maximale de droits d’émission disponibles chaque année pour l’ensemble des exploitants d’installations participant au SEQE se calcule comme suit:
 
-*Cap*<sub>i</sub>*= [∑ ØFZ + ∑ ØÉmissions] * [0,826 – (i-2020) * 0,022]*
-
-- Cap<sub>i</sub>: quantité maximale de droits d’émission suisses disponibles pour les exploitants d’installations pour l’année i
-- ∑ ØFZ: somme des droits d’émission attribués en moyenne chaque année au cours de la période de 2008 à 2012 pour les installations qui ont été prises en compte dans le SEQE durant toute cette période et ont continué de l’être après 2012
-- ∑ ØÉmissions: somme des gaz à effet de serre rejetés par les installations en moyenne annuelle au cours de la période de 2009 à 2011 et des gaz à effet de serre pris en compte dans le SEQE à partir de 2013
+- a. De 2025 à 2027:
+- *Capi = [∑ ØFZ + ∑ ØÉmissions] * [0,717 – (i – 2024) * 0,043]*
+- b. De 2028 à 2030:
+- *Capi = [∑ ØFZ + ∑ ØÉmissions] * [0,588 – (i – 2027) * 0,044]*
+- Capi quantité maximale de droits d’émission suisses disponibles pour les exploitants d’installations pour l’année i
+- ∑ ØFZ somme des droits d’émission attribués en moyenne chaque année au cours de la période de 2008 à 2012 pour les installations qui ont été prises en compte dans le SEQE durant toute cette période et ont continué de l’être après 2012
+- ∑ ØÉmissions somme des gaz à effet de serre rejetés par les installations en moyenne annuelle au cours de la période de 2009 à 2011 et des gaz à effet de serre pris en compte dans le SEQE à partir de 2013
 
 ## 2 Calcul de la quantité en circulation
 
@@ -3078,8 +3423,7 @@ La quantité maximale de droits d’émission disponibles chaque année pour l�
   - a. 157 741 droits d’émission non utilisés au cours de la période de 2008 à 2012 qui ont été reportés sur la période de 2013 à 2020 pour les exploitants d’installations visés à l’art. 138, al. 1, let. a;
   - b. droits d’émission pour installations qui ont été attribués à titre gratuit durant la période allant de 2013 jusqu’à l’année précédente;
   - c. droits d’émission pour installations qui ont été mis aux enchères durant la période allant de 2013 jusqu’à l’année précédente.
-- 2.3 La demande de droits d’émission pour installations correspond au résultat de la soustraction suivante:
-- émissions de gaz à effet de serre pertinentes visées à l’art. 55 émises entre 2013 et la fin de l’année précédente, moins les certificats de réduction des émissions qui ont été remis pour couvrir ces émissions de gaz à effet de serre au cours de la période de 2013 à 2020.
+- 2.3 La demande de droits d’émission pour installations correspond au résultat de la soustraction suivante: émissions de gaz à effet de serre pertinentes visées à l’art. 55 émises entre 2013 et la fin de l’année précédente, moins les certificats de réduction des émissions qui ont été remis pour couvrir ces émissions de gaz à effet de serre au cours de la période de 2013 à 2020.
 
 Annexe 9
 
@@ -3160,7 +3504,7 @@ Annexe 9
 - 1.5 Lorsque des gaz provenant de processus et présentant une forte teneur en carbone dont l’oxydation est incomplète (gaz résiduels) sont utilisés, des droits d’émission supplémentaires sont attribués à titre gratuit en compensation des émissions de CO<sub>2</sub> plus élevées et de l’efficacité plus faible de l’utilisation des gaz résiduels par rapport au gaz naturel. Cette attribution n’intervient que si le gaz résiduel est utilisé en dehors d’un élément d’attribution avec référentiel de produit ou au sein de l’installation couverte par le SEQE pour produire de la chaleur mesurable ou non mesurable ou pour produire de l’électricité.
 - 1.6 Aucun droit d’émission n’est attribué à titre gratuit pour la chaleur produite lors de la fabrication d’acide nitrique.
 - 1.7 Lorsque la chaleur consommée à l’intérieur d’un élément d’attribution assorti d’un référentiel de produit est importée par des tiers hors SEQE, provient de la production d’acide nitrique ou est produite en ayant recours à de l’électricité ou à l’énergie nucléaire, la quantité de droits d’émission attribués à titre gratuit qui est calculée sur la base du référentiel de produit est réduite à hauteur de cette quantité de chaleur multipliée par le référentiel de chaleur de 47,3 droits d’émission par TJ.
-- 1.8 La quantité de droits d’émission attribués chaque année à titre gratuit pour les installations principalement destinées à l’élimination des déchets spéciaux au sens de l’art. 3, let. c, OLED[^422] est calculée conformément au ch. 1.3 s’agissant des combustibles de soutien utilisés et conformément au ch. 1.4 s’agissant des émissions issues de l’incinération des déchets spéciaux.
+- 1.8 La quantité de droits d’émission attribués chaque année à titre gratuit pour les installations principalement destinées à l’élimination des déchets spéciaux au sens de l’art. 3, let. c, OLED[^465] est calculée conformément au ch. 1.3 s’agissant des combustibles de soutien utilisés et conformément au ch. 1.4 s’agissant des émissions issues de l’incinération des déchets spéciaux.
 
 ## 2 Calcul général de la quantité de droits d’émission attribués<br>à titre gratuit
 
@@ -3178,7 +3522,7 @@ Annexe 9
 ## 3 Coefficients d’adaptation
 
 - 3.1
-  Pour les secteurs et les sous-secteurs ne figurant pas dans l’annexe de la décision 2019/708/UE[^423], les quantités calculées selon les règles fixées aux ch. 2 et 4 sont multipliées par les coefficients d’adaptation suivants:
+  Pour les secteurs et les sous-secteurs ne figurant pas dans l’annexe de la décision 2019/708/UE[^466], les quantités calculées selon les règles fixées aux ch. 2 et 4 sont multipliées par les coefficients d’adaptation suivants:
   - 3.1.1 pour 2021: 0,3
   - 3.1.2 pour 2022: 0,3
   - 3.1.3 pour 2023: 0,3
@@ -3191,7 +3535,7 @@ Annexe 9
   - 3.1.10 pour 2030: 0
 - 3.2 Lorsqu’un exploitant d’installations fournit de la chaleur à des tiers, le coefficient d’adaptation du consommateur de la chaleur est déterminant.
 - 3.3 Le coefficient d’adaptation est 0,3 pour la chaleur mesurable distribuée via un réseau et utilisée pour la production d’eau chaude ou pour le chauffage ou le refroidissement de locaux dans des bâtiments ou des sites dont les exploitants ne participent pas au SEQE; est exceptée la chaleur mesurable utilisée directement ou indirectement pour la fabrication de produits ou la production d’électricité.
-- 3.4 Pour la fabrication de niacine et pour les installations principalement destinées à l’élimination des déchets spéciaux au sens de l’art. 3, let. c, OLED[^424], le coefficient d’adaptation est 1.
+- 3.4 Pour la fabrication de niacine et pour les installations principalement destinées à l’élimination des déchets spéciaux au sens de l’art. 3, let. c, OLED[^467], le coefficient d’adaptation est 1.
 
 ## 4 Coefficients d’adaptation particuliers pour des procédés de production utilisant des combustibles et de l’électricité
 
@@ -3255,7 +3599,7 @@ Annexe 10
 
 # Carburants dont les émissions de CO<sub>2</sub> doivent être compensées
 
-| N<sup>o</sup> du tarif des douanes<sup>[^425]</sup> | Désignation <br>de la marchandise | Facteur d’émission <br>en t de CO<sub>2</sub>/1000 kg | Facteur d’émission <br>en t de CO<sub>2</sub>/TJ | Facteur d’émission <br>en t de CO<sub>2</sub>/m<sup>3</sup> |
+| N<sup>o</sup> du tarif des douanes<sup>[^468]</sup> | Désignation <br>de la marchandise | Facteur d’émission <br>en t de CO<sub>2</sub>/1000 kg | Facteur d’émission <br>en t de CO<sub>2</sub>/TJ | Facteur d’émission <br>en t de CO<sub>2</sub>/m<sup>3</sup> |
 |---|---|---|---|---|
 | 2710.1211 | Essence et ses fractions et part d’huile minérale dans des mélanges de ce numéro, sans l’essence pour avions | 3,15 | 73,80 pour un pouvoir calorifique (PCl) de 42,6 MJ/kg | 2,32 pour une densité* de 737 kg/m<sup>3</sup> |
 | ex 2710.1211 | Essence pour avions | 3,17 | 72,50 pour un pouvoir calorifique (PCl) de 43,7 MJ/kg | 2,27 pour une densité* de 715 kg/m<sup>3</sup> |
@@ -3281,7 +3625,7 @@ Annexe 11
 
 Les montants suivants s’appliquent aux combustibles ci-après:
 
-| N<sup>o</sup> du tarif des douanes<sup>[^426]</sup> | Désignation de la marchandise | Montant de la taxe en francs |
+| N<sup>o</sup> du tarif des douanes<sup>[^469]</sup> | Désignation de la marchandise | Montant de la taxe en francs |
 |---|---|---|
 |  |  | par 1000 kg |
 | 2701. | Houille; briquettes et autres combustibles solides tirés de la houille: |  |
@@ -3363,7 +3707,7 @@ Les montants suivants s’appliquent aux combustibles ci-après:
 
 ### 3.2 Montants
 
-Les combustibles utilisés au sens du ch. 3.1 sont soumis aux montants visés au ch. 2.
+- Les combustibles utilisés au sens du ch. 3.1 sont soumis aux montants visés au ch. 2.
 
 Annexe 12
 
@@ -3488,7 +3832,7 @@ Annexe 12
 ## 5 Géodonnées
 
 - 5.1 Le requérant met gratuitement à la disposition de swisstopo et du canton d’implantation, au plus tard six mois après leur relevé, les géodonnées correspondantes, conformément aux prescriptions techniques de swisstopo.
-- 5.2 swisstopo peut utiliser et adapter ces géodonnées conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation[^427] et de l’ordonnance du 21 mai 2008 sur la géologie nationale[^428], les cantons d’implantation peuvent le faire conformément à leur propre réglementation cantonale.
+- 5.2 swisstopo peut utiliser et adapter ces géodonnées conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation[^470] et de l’ordonnance du 21 mai 2008 sur la géologie nationale[^471], les cantons d’implantation peuvent le faire conformément à leur propre réglementation cantonale.
 - 5.3 swisstopo met les géodonnées primaires et les géodonnées primaires traitées à la disposition du public au plus tard 24 mois après l’achèvement de la prospection et dans les 12 mois suivant l’achèvement de la mise en valeur.
 
 Annexe 13
@@ -3518,7 +3862,7 @@ Annexe 13
   - a. les vols effectués exclusivement aux fins de transporter, en mission officielle, un monarque régnant et sa proche famille, des chefs d’État, des chefs de gouvernement et des ministres, lorsque cela est corroboré par une indication appropriée du statut dans le plan de vol;
   - b. les vols effectués par un avion militaire, les services des douanes et la police;
   - c. les vols de recherche et de sauvetage, les vols de lutte contre le feu, les vols humanitaires et les vols médicaux d’urgence;
-  - d. les vols effectués exclusivement selon les règles de vol à vue telles que définies à l’annexe 2 de la convention du 7 décembre 1944 relative à l’aviation civile internationale[^429];
+  - d. les vols effectués exclusivement selon les règles de vol à vue telles que définies à l’annexe 2 de la convention du 7 décembre 1944 relative à l’aviation civile internationale[^472];
   - e. les vols se terminant à l’aérodrome d’où l’aéronef a décollé et au cours desquels aucun atterrissage intermédiaire prévu n’a été effectué;
   - f. les vols d’entraînement effectués exclusivement aux fins de l’obtention ou du maintien d’une licence, ou d’une qualification dans le cas du personnel navigant technique, pour autant que cela soit corroboré par une inscription correspondante dans le plan de vol et que les vols ne servent pas au transport de passagers ou de marchandises, ni pour la mise en place ou le convoyage des aéronefs;
   - g. les vols effectués exclusivement aux fins de travaux de recherche scientifique;
@@ -3541,7 +3885,7 @@ Annexe 14
 
 ## 2 Exploitants d’aéronefs
 
-- 2.1 Un État responsable est désigné conformément aux dispositions du règlement (CE) n<sup>o</sup> 748/2009[^430] pour tout exploitant d’aéronefs tenu de participer au SEQE.
+- 2.1 Un État responsable est désigné conformément aux dispositions du règlement (CE) n<sup>o</sup> 748/2009[^473] pour tout exploitant d’aéronefs tenu de participer au SEQE.
 - 2.2
   La responsabilité de l’exploitant d’aéronefs est attribuée:
   - a. à l’État qui a délivré la licence d’exploitation, ou
@@ -3583,14 +3927,18 @@ Annexe 15
 - 1.2.2 Quantité maximale de droits d’émission disponibles chaque année pour les années 2021 à 2023
 - *Cap**<sub>202x</sub>**= Cap**<sub>2020</sub>**– x * 0,022 * Cap**<sub>2020</sub>*
 - Cap<sub>202x</sub> Plafond d’émission pour l’année 202x, où x = 1, 2, 3
-- 1.2.3 Quantité maximale de droits d’émission disponibles chaque année à partir de 2024
-- *Cap**<sub>202x</sub>**=* *Cap**<sub>2023</sub>**consolidé + Cap(RUP)**<sub>2023</sub>**virtuel – (x–3) * 0,043 * (Cap**<sub>2020</sub>**consolidé**+**Cap(RUP)**<sub>2020</sub>**virtuel**)*
-- Cap<sub>202x</sub> Plafond d’émission pour l’année 202x, où x = 4, 5
-- Cap<sub>2023</sub> consolidé = 0,934 * 0,97 * Cap<sub>2020</sub>
+- 1.2.3 Quantité maximale de droits d’émission disponibles chaque année pour les années 2024 à 2027
+- *Cap**<sub>202x</sub>**= Cap**<sub>2023</sub>**consolidé + Cap(RUP)**<sub>2023</sub>**virtuel – (x – 3) * 0,043 * (Cap**2020**consolidé + Cap(RUP)**<sub>2020</sub>**virtuel)*
+- Cap<sub>202x</sub> Plafond d’émission pour l’année 202x, où x = 4, 5, 6, 7
+- Cap<sub>2023</sub> consolidé = 0,934 * 0,97 * Cap2020
 - Cap(RUP)<sub>2023</sub> virtuel = 0,934 * ∑tkmRUP * Réf<sub>2020</sub> * 0,97 / 0,82
-- ∑tkmRUP = somme des tonnes-kilomètres des vols à destination des régions ultrapériphériques (RUP)
-- Cap2020 consolidé = 0,97 * Cap<sub>2020</sub>
+- ∑tkmRUP = Somme des tonnes-kilomètres des vols à destination des régions ultrapériphériques (RUP) en 2018
+- Cap<sub>2020</sub> consolidé = 0,97 * Cap<sub>2020</sub>
 - Cap(RUP)<sub>2020</sub> virtuel = ∑tkmRUP * Réf<sub>2020</sub> * 0,97 / 0,82
+- 1.2.4 Quantité maximale de droits d’émission disponibles chaque année à partir de 2028
+- *Cap**<sub>y</sub>**= Cap**<sub>2027</sub>**– (y – 2027) * 0,044 * (Cap**2020**consolidé + Cap(RUP)**<sub>2020</sub>**virtuel)*
+- Cap*<sub>y</sub>* Plafond d’émission pour l’année y, où y = 2028, 2029, 2030
+- Cap<sub>2027</sub> Plafond d’émission pour l’année 2027
 - **2** **Utilisation de la quantité maximale de droits d’émission disponibles chaque année pour l’ensemble des exploitants d’aéronefs**
 -
   La quantité maximale de droits d’émission disponibles chaque année pour l’ensemble des exploitants d’aéronefs pour les années 2020 à 2023 est utilisée comme suit:
@@ -3608,7 +3956,7 @@ Annexe 15
 - Attribution<sub>202x</sub> Attribution pour l’année 202x, où x = 1, 2, 3
 - **3.3** **Quantité de droits d’émission attribués à titre gratuit pour l’année 2024**
 - *Attribution**<sub>2024; sans RUP</sub>**= 0,891*∑tkm**<sub>exploitant</sub>*** Réf**<sub>2024</sub>*
-- **3*****.*****4** **Quantité de droits d’émission attribués à titre gratuit pour l’année 2025**
+- **3.****4** **Quantité de droits d’émission attribués à titre gratuit pour l’année 2025**
 - *Attribution**<sub>2025; sans RUP</sub>* *= 0,848*∑tkm**<sub>exploitant</sub>*** Réf**<sub>2025</sub>*
 - **4** **Quantité de droits d’émission supplémentaires attribués à titre gratuit à chaque exploitant** **d’aéronefs****en vertu de l’art. 46***g***pour les vols à destination des régions ultrapériphériques**
 - La quantité de droits d’émission supplémentaires attribués à titre gratuit à chaque exploitant d’aéronefs en vertu de l’art. 46*g* pour les vols à destination des régions ultrapériphériques est calculée comme suit:
@@ -3635,14 +3983,19 @@ Annexe 16
 
 ## 2 Plan de suivi remis par les exploitants d’aéronefs
 
-- 2.1 Le plan de suivi doit garantir le recensement complet de l’ensemble des vols pour lesquels des données relatives aux émissions de CO<sub>2</sub> doivent être collectées et la détermination précise des données relatives aux émissions de CO<sub>2</sub> pour les différents vols. Ces dernières sont calculées conformément au ch. 3.
+- 2.1
+  Le plan de suivi doit garantir:
+  - a. le recensement complet de l’ensemble des vols pour lesquels des données relatives aux émissions de CO<sub>2</sub> doivent être collectées et la détermination précise des données relatives aux émissions de CO<sub>2</sub> pour les différents vols. Ces dernières sont calculées conformément au ch. 3;
+  - b. les données nécessaires pour déterminer les autres effets climatiques des différents vols afin de représenter l’incidence climatique des autres émissions du trafic aérien.
 - 2.2
   Il doit comporter les données suivantes:
   - a. les données permettant d’identifier l’exploitant d’aéronefs;
   - b. les données permettant d’identifier les aéronefs utilisés et les types de carburant associés aux différents types d’aéronefs;
   - c. une description de la méthode garantissant le recensement complet de l’ensemble des aéronefs pour lesquels des données doivent être collectées;
   - d. une description de la méthode garantissant le recensement de l’ensemble des vols pour lesquels des données doivent être collectées;
-  - e. une description de la méthode utilisée pour déterminer les émissions de CO<sub>2</sub> de chaque vol.
+  - e. une description de la méthode utilisée pour déterminer les émissions de CO<sub>2</sub> de chaque vol;
+  - f. une description de la méthode utilisée pour déterminer la part des carburants renouvelables et à faible taux d’émission;
+  - g. une description de la méthode utilisée pour déterminer les autres effets climatiques des différents vols.
 - 2.3
   S’agissant des exploitants d’aéronefs qui génèrent plus de 25 000 tonnes de CO<sub>2</sub> par an, le plan de suivi doit de surcroît comporter les données suivantes:
   - a. une procédure permettant de recenser la consommation de carburant de chaque aéronef;
@@ -3657,7 +4010,11 @@ Annexe 16
 - kérosène (Jet A-1 ou Jet A): 3,16
 - Jet B: 3,10
 - essence pour avions (AVGAS): 3,10
-- 3.3 Le facteur d’émission des carburants produits à partir de biomasse est nul, pour autant que la biomasse utilisée satisfasse aux critères de durabilité fixés à l’art. 29 de la directive (UE) 2018/2001[^431].
+- 3.3
+  Le facteur d’émission des carburants suivants est nul:
+  - a. carburants renouvelables produits à partir de biomasse, pour autant que la biomasse utilisée satisfasse aux critères de durabilité visés à l’art. 29 de la directive (UE) 2018/2001[^474];
+  - b. carburants synthétiques renouvelables dont la teneur énergétique provient d’autres sources d’énergies renouvelables que la biomasse et qui remplissent les exigences énoncées à l’art. 29*a* de la directive (UE) 2018/2001.
+- 3.4 Pour le calcul et la déclaration du facteur d’émission d’un mélange de carburants, le facteur d’émission visé au ch. 3.2 est multiplié par la part fossile du carburant.
 
 Annexe 17
 
@@ -3674,7 +4031,9 @@ Annexe 17
   - c. comptabilité des agents énergétiques;
   - d. informations sur d’éventuelles modifications des capacités de production;
   - e. quantités (données primaires) et paramètres utilisés pour le calcul des émissions de gaz à effet de serre et de la consommation d’énergie;
-  - f. périodes de service des installations de mesure, informations sur les pannes de mesure et leur prise en considération ainsi que résultats de mesure compréhensibles.
+  - f. périodes de service des installations de mesure, informations sur les pannes de mesure et leur prise en considération ainsi que résultats de mesure compréhensibles;
+  - g. preuve que, pour les agents énergétiques utilisés, les parts renouvelables sont indiquées sur les factures et que les garanties d’origine correspondantes ont été attribuées au SEQE dans le système des garanties d’origine des combustibles et carburants, dans la mesure où il faut faire valoir l’utilisation de ces agents énergétiques dans le SEQE avec un facteur d’émission inférieur à celui des agents énergétiques fossiles;
+  - h. preuve des fractions de la biomasse dans les agents énergétiques qui ne sont pas inscrits dans le système des garanties d’origine des combustibles et carburants, ou dans les matériaux mis en œuvre dans des procédés, dans la mesure où il faut faire valoir leur utilisation dans le SEQE avec un facteur d’émission inférieur à celui des agents énergétiques fossiles.
 - 1.2 Les données doivent être présentées dans un tableau synoptique en regard de celles des années précédentes. L’OFEV définit la forme du rapport de suivi dans une directive.
 
 ## 2 Rapport de suivi remis par les exploitants d’aéronefs
@@ -3686,11 +4045,20 @@ Annexe 17
   - c. une référence au plan de suivi approuvé ainsi que la description et la motivation d’éventuels écarts par rapport au plan de suivi de base;
   - d. les données permettant d’identifier les aéronefs utilisés;
   - e. le nombre total de vols répertoriés;
-  - f. le facteur d’émission et la consommation de chacun des types de carburant faisant l’objet d’un calcul des émissions de CO<sub>2</sub>;
+  - f. le facteur d’émission et la consommation de chacun des types de carburant;
   - g. la somme, ventilée en fonction des États de départ et d’arrivée ainsi que du SEQE concerné (suisse ou européen), des émissions de CO<sub>2</sub> des vols qui ont été effectués par l’exploitant au cours de l’année civile et pour lesquels des données doivent être collectées;
   - h. s’il existe des déficits de données, une description des raisons desdits déficits et de la méthode utilisée pour déterminer les données de remplacement ainsi que les émissions calculées sur cette base;
-  - i. pour chaque paire d’aérodromes, le code OACI des deux aérodromes, le nombre de vols pour lesquels des données doivent être collectées et les émissions annuelles découlant de ces derniers.
-- 2.2 Les petits émetteurs mentionnés à l’art. 55, par. 1, du règlement d’exécution (UE) 2018/2066[^432] peuvent estimer leur consommation de carburant à l’aide d’un instrument visé à l’art. 55, par. 2, dudit règlement.
+  - i. pour chaque paire d’aérodromes, le code OACI des deux aérodromes, le nombre de vols pour lesquels des données doivent être collectées et les émissions annuelles découlant de ces derniers;
+  - j. des informations, ventilées en fonction des aérodromes de départ et d’arrivée, sur les équivalents CO<sub>2</sub>, calculés conformément à l’art. 56*a* du règlement d’exécution (UE) 2018/2066[^475], des autres effets climatiques des vols qui ont été effectués par l’exploitant au cours de l’année civile et pour lesquels des données doivent être collectées.
+- 2.2 Les petits émetteurs mentionnés à l’art. 55, par. 1, du règlement d’exécution (UE) 2018/2066 peuvent estimer leur consommation de carburant à l’aide d’un instrument conformément à l’art. 55, par. 2, dudit règlement.
+- 2.3 Les dispositions particulières suivantes s’appliquent à l’utilisation de carburants visés à l’annexe 16, ch. 3.3:
+- 2.3.1 Pour les mélanges de carburants, l’exploitant d’aéronefs peut indiquer la part des carburants visés à l’annexe 16, ch. 3.3, comme 100 % fossile ou déterminer aussi précisément que possible la part des carburants selon l’annexe 16, ch. 3.3.
+- 2.3.2 Les exploitants d’aéronefs doivent attribuer les carburants visés à l’annexe 16, ch. 3.3, à leurs vols assujettis à la taxe au sens de l’art. 55, al. 2, en proportion de leurs émissions totales à partir de la Suisse, pour autant que les carburants ne soient pas livrés à l’aéronef dans des lots physiquement identifiables.
+- 2.3.3 Concernant les seuils pour la participation au SEQE, pour la qualification comme petit émetteur et pour l’exemption de l’obligation de vérification, les facteurs d’émission visés à l’annexe 16, ch. 3.2, doivent s’appliquer aux carburants visés à l’annexe 16, ch. 3.3.
+- 2.3.4
+  Les exploitants d’aéronefs doivent prouver que:
+  - a. la part des carburants visés à l’annexe 16, ch. 3.3, qui est attribuée aux vols agrégés par paire d’aérodromes, ne dépasse pas, pour ces carburants, le plafond de mélange défini conformément à une norme internationale reconnue;
+  - b. pour les carburants visés à l’annexe 16, ch. 3.3, les parts renouvelables sont indiquées sur les factures et les garanties d’origine correspondantes ont été attribuées au SEQE dans le système des garanties d’origine des combustibles et carburants, dans la mesure où ils veulent faire imputer ces carburants dans le SEQE.
 
 Annexe 18
 
@@ -3725,57 +4093,24 @@ La vérification des rapports de suivi comprend les étapes suivantes:
 
 - 4.1
   Pour exercer l’activité de vérification qui lui est confiée, l’organisme de vérification doit être accrédité conformément:
-  - a. à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^433], ou
-  - b. au règlement (CE) n<sup>o</sup> 765/2008<sup>[^434]</sup> et au règlement d’exécution (UE) 2018/2067<sup>[^435]</sup>.
+  - a. à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^476], ou
+  - b. au règlement (CE) n<sup>o</sup> 765/2008[^477] et au règlement d’exécution (UE) 2018/2067[^478].
 - 4.2 Il doit être indépendant de l’exploitant d’aéronefs et exercer ses activités avec professionnalisme et objectivité.
 - 4.3 Il doit justifier d’une compétence technique attestée en matière de vérification des données relatives aux émissions de CO<sub>2</sub> dans le secteur de l’aviation et d’une bonne connaissance de la procédure d’élaboration du rapport de suivi, en particulier aux stades de la collecte, de la mesure, du calcul et de la transmission des données.
 - 4.4 Il doit avoir une bonne connaissance de l’ensemble des dispositions pertinentes ainsi que des prescriptions légales et administratives en vigueur.
 
-# Annexes
+Annexe 19
 
-# Effet des gaz à effet de serre sur le réchauffement climatique en éq.-CO<sub>2</sub>Annexe 1
+(art. 5, al. 2, 55, al. 1<sup>bis</sup>, et 66*a*, al. 2)
 
-# Réductions d’émissions réalisées à l’étranger non prises en compteAnnexe 2
+# Stockage et piégeage chimique du CO<sub>2</sub>
 
-# Réductions d’émissions ou renforcement des prestations de puits de carbone réalisés à l’étranger ne pouvant pas faire l’objet d’attestationsAnnexe 2a
+Dans le cadre du stockage géologique ou du piégeage chimique du CO<sub>2</sub> capté, les exigences suivantes doivent être remplies:
 
-# Réductions d’émissions ou renforcement des prestations de puits de carbone réalisés en Suisse ne pouvant pas faire l’objet d’attestationsAnnexe 3
-
-# Exigences relatives au calcul des réductions d’émissions et au plan de suivi concernant les projets et les programmes en relation avec un réseau de chauffage à distanceAnnexe 3a
-
-# Exigences relatives au calcul des réductions des émissions et au plan de suivi des projets et des programmes portant sur le gaz de déchargeAnnexe 3b
-
-# Calcul des émissions de CO<sub>2</sub> pour les véhicules en l’absence des informations visées à l’art. 25, al. 2Annexe 4
-
-# Calcul de la valeur cible spécifiqueAnnexe 4a
-
-# Sanction en cas de non-respect de la valeur cible spécifique (art. 13, al. 1, de la loi sur le CO<sub>2</sub>)Annexe 5
-
-# Exploitants d’installations tenus de participer au SEQE Annexe 6
-
-# Activités donnant droit de participer au SEQE ou d’être exempté de la taxe en prenant un engagement de réductionAnnexe 7
-
-# Calcul de la quantité maximale de droits d’émission disponibles pour les exploitants d’installations participant au SEQE et calcul de la quantité en circulationAnnexe 8
-
-# Calcul des droits d’émission attribués à titre gratuit aux exploitants d’installations participant au SEQEAnnexe 9
-
-# Carburants dont les émissions de CO<sub>2</sub> doivent être compenséesAnnexe 10
-
-# Tarif de la taxe sur le CO2 prélevée sur les combustibles: <br>120 francs par tonne de CO2Annexe 11
-
-# Utilisation directe de la géothermie pour la production <br>de chaleur.Annexe 12
-
-# Exploitants d’aéronefs tenus de participer au SEQEAnnexe 13
-
-# Autorité compétente pour les participants au SEQEAnnexe 14
-
-# Calcul de la quantité maximale de droits d’émission disponibles et de la quantité de droits d’émission attribués à titre gratuit pour les aéronefsAnnexe 15
-
-# Exigences relatives au plan de suiviAnnexe 16
-
-# Exigences relatives au rapport de suiviAnnexe 17
-
-# Vérification des rapports de suivi remis par les exploitants d’aéronefs et exigences à satisfaire par l’organisme de vérificationAnnexe 18
+- a. La permanence du stockage ou piégeage du carbone est garantie et est démontrée de manière compréhensible.
+- b. La permanence du stockage ou piégeage du carbone doit être contrôlée chaque année. Les fuites sont considérées comme des émissions de CO<sub>2</sub> et doivent être signalées à l’OFEV.
+- c. Les fuites lors du transport du CO<sub>2</sub> capté vers un puits de carbone géologique sont considérées comme des émissions de CO<sub>2</sub> et doivent être signalées à l’OFEV.
+- d. Le stockage géologique doit être réalisé sur un site de stockage agréé et inscrit au registre foncier en Suisse ou sur un site de stockage agréé à l’étranger conformément à la directive 2009/31/CE[^479].
 
 [^1]: RS 641.71
 [^2]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
@@ -3796,419 +4131,463 @@ La vérification des rapports de suivi comprend les étapes suivantes:
 [^17]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
 [^18]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
 [^19]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 581).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^21]: RS 730.0
-[^22]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^23]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 581).
-[^24]: Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^22]: RS 730.0
+[^23]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^24]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 581).
+[^25]: Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
 [^28]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^29]: RS 730.0
-[^30]: RO 2014 3293
-[^31]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^32]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^34]: Abrogé par le ch. I de l’O du 1er nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6753).
-[^35]: Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293). Erratum du 9 déc. 2014 (RO 2014 4437).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^30]: RS 730.0
+[^31]: RO 2014 3293
+[^32]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^33]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^35]: Abrogé par le ch. I de l’O du 1er nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6753).
+[^36]: Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293). Erratum du 9 déc. 2014 (RO 2014 4437).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
 [^38]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^39]: RS 730.0
-[^40]: RO 2014 3293
-[^41]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^42]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^44]: Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^49]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^40]: RS 730.0
+[^41]: RO 2014 3293
+[^42]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^43]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^45]: Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
 [^50]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^51]: Introduite par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^52]: Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
-[^53]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018, sauf l’art. 37, en vigueur depuis le 1er déc. 2017 (RO 2017 6753).
-[^54]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
-[^55]: RS 741.01
-[^56]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^57]: RS 741.41
-[^58]: Règlement (UE) 2018/858 du Parlement européen et du Conseil du 30 mai 2018 relatif à la réception et à la surveillance du marché des véhicules à moteur et de leurs remorques, ainsi que des systèmes, composants et entités techniques distinctes destinés à ces véhicules, modifiant les règlements (CE) no 715/2007 et (CE) no 595/2009 et abrogeant la directive 2007/46/CE, JO L 151 du 14.6.2018, p. 1; modifié en dernier lieu par le règlement (UE) 2019/2144, JO L 325 du 16.12.2019, p. 1.
-[^59]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 581).
-[^60]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^61]: Règlement (CE) no 595/2009 du Parlement européen et du Conseil du 18 juin 2009 relatif à la réception des véhicules à moteur et des moteurs au regard des émissions des véhicules utilitaires lourds (Euro VI) et à l’accès aux informations sur la réparation et l’entretien des véhicules, modifiant le règlement (CE) no 715/2007 et la directive 2007/46/CE et abrogeant les directives 80/1269/CEE, 2005/55/CE et 2005/78/CE, JO L 188 du 18.7.2009, p. 1; modifié en dernier lieu par le règlement (UE) no 133/2014, JO L 47 du 18.2.2014, p. 1.
-[^62]: Voir note de bas de page relative à l’art. 17a, al. 2.
-[^63]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 581, 605).
-[^64]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^65]: Voir note de bas de page relative à l’art. 17b, al. 2.
-[^66]: Voir note de bas de page relative à l’art. 17a, al. 2.
-[^67]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 581).
-[^68]: Anciennement art. 17a. Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
-[^69]: RS 631.0
-[^70]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
-[^71]: Abrogé par le ch. I de l’O du 29 sept. 2023, avec effet au 1er janv. 2024 (RO 2023 581).
-[^72]: Anciennement art. 17a, puis 17abis. Introduit par le ch. I de l’O du 25 nov. 2020 (RO 2020 6081). Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
-[^73]: Anciennement art. 17b. Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^74]: Règlement (UE) 2017/1151 de la Commission du 1er juin 2017 complétant le règlement (CE) no 715/2007 du Parlement européen et du Conseil relatif à la réception des véhicules à moteur au regard des émissions des véhicules particuliers et utilitaires légers (Euro 5 et Euro 6) et aux informations sur la réparation et l’entretien des véhicules, modifiant la directive 2007/46/CE du Parlement européen et du Conseil, le règlement (CE) no 692/2008 de la Commission et le règlement (UE) no 1230/2012 de la Commission et abrogeant le règlement (CE) no 692/2008 de la Commission, JO L175 du 7.7.2017, p. 1; modifié en dernier lieu par le règlement (UE) 2020/49, JO L 17 du 22.1.2020, p. 1.
-[^75]: Règlement d’exécution (UE) 2017/1152 de la Commission du 2 juin 2017 établissant une méthode de détermination des paramètres de corrélation nécessaires pour tenir compte de la modification de la procédure d’essai réglementaire en ce qui concerne les véhicules utilitaires légers et modifiant le règlement d’exécution (UE) no 293/2012, JO L 175 du 7.7.2017, p. 644; modifié en dernier lieu par le règlement d’exécution (UE) 2019/1839, JO L 282 du 4.11.2019, p. 1.
-[^76]: Règlement d’exécution (UE) 2017/1153 de la Commission du 2 juin 2017 établissant une méthode de détermination des paramètres de corrélation nécessaires pour tenir compte de la modification de la procédure d’essai réglementaire et modifiant le règlement (UE) no 1014/2010, JO L 175 du 7.7.2017, p. 679; modifié en dernier lieu par le règlement d’exécution (UE) 2019/1840, JO L 282 du 4.11.2019, p. 9.
-[^77]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 311).
-[^78]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 581).
-[^79]: Abrogé par le ch. I de l’O du 4 mai 2022, avec effet au 1er janv. 2023 (RO 2022 311).
-[^80]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 311).
-[^81]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^82]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
-[^83]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
-[^84]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^85]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
-[^86]: Voir note de bas de page relative à l’art. 17a, al. 2.
-[^87]: RS 741.511
-[^88]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
-[^89]: RS 741.511
-[^90]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
-[^91]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 581).
-[^92]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^93]: RS 730.02
-[^94]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
-[^95]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
-[^96]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^97]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^52]: Introduite par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^53]: Le renvoi a été adapté au 1er juin 2022 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^54]: Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018, sauf l’art. 37, en vigueur depuis le 1er déc. 2017 (RO 2017 6753).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^57]: Abrogé par le ch. I de l’O du 2 avr. 2025, avec effet au 1er janv. 2025 (RO 2025 248).
+[^58]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^59]: RS 741.41
+[^60]: Règlement (UE) 2018/858 du Parlement européen et du Conseil du 30 mai 2018 relatif à la réception et à la surveillance du marché des véhicules à moteur et de leurs remorques, ainsi que des systèmes, composants et entités techniques distinctes destinés à ces véhicules, modifiant les règlements (CE) no 715/2007 et (CE) no 595/2009 et abrogeant la directive 2007/46/CE, JO L 151 du 14.6.2018, p. 1; modifié en dernier lieu par le règlement (UE) 2019/2144, JO L 325 du 16.12.2019, p. 1.
+[^61]: RS 510.710
+[^62]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^63]: Introduit par le ch. I de l’O du 4 mai 2022 (RO 2022 311). Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^64]: RS 741.41
+[^65]: Cf. note de bas de page relative à l’art. 17a, al. 2.
+[^66]: RS 510.710
+[^67]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^68]: Cf. note de bas de page relative à l’art. 17a, al. 2.
+[^69]: RS 510.710
+[^70]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^71]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^72]: RS 741.41
+[^73]: Cf. note de bas de page relative à l’art. 17a, al. 2.
+[^74]: RS 510.710
+[^75]: Anciennement art. 17a. Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
+[^76]: RS 631.0
+[^77]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
+[^78]: Abrogé par le ch. I de l’O du 29 sept. 2023, avec effet au 1er janv. 2024 (RO 2023 581).
+[^79]: Anciennement art. 17a, puis 17abis. Introduit par le ch. I de l’O du 25 nov. 2020 (RO 2020 6081). Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
+[^80]: Anciennement art. 17b. Introduit par le ch. I de l’O du 25 nov. 2020 (RO 2020 6081). Abrogé par le ch. I de l’O du 2 avr. 2025, avec effet au 1er janv. 2025 (RO 2025 248).
+[^81]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^82]: RS 741.01
+[^83]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 311).
+[^84]: Introduite par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^85]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 581).
+[^86]: Abrogé par le ch. I de l’O du 4 mai 2022, avec effet au 1er janv. 2023 (RO 2022 311).
+[^87]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^88]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^89]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
+[^90]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
+[^91]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^92]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
+[^93]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^94]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^95]: Voir note de bas de page relative à l’art. 17a, al. 2.
+[^96]: RS 741.511
+[^97]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
 [^98]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
-[^99]: Cf. note de bas de page relative à l’art. 24, al. 3, let. a, ch. 3.
-[^100]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^101]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
-[^102]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^103]: Abrogé par le ch. I de l’O du 24 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 859).
-[^104]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^105]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
-[^106]: Abrogés par le ch. I de l’O du 24 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 859).
-[^107]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
-[^108]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
-[^109]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
-[^110]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 311).
-[^111]: RS 725.13
-[^112]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 581).
-[^113]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^114]: Nouvelle expression selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335; 2022 150). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
-[^115]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^116]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^117]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^118]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^119]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^120]: RS 734.722
-[^121]: Introduit par l’annexe ch. II 1 de l’O du 25 janv. 2023 sur une réserve d’hiver, en vigueur du 15 fév. 2023 au 31 déc. 2026 (RO 2023 43).
-[^122]: Nouvelle teneur selon l’annexe ch. II 1 de l’O du 25 janv. 2023 sur une réserve d’hiver, en vigueur du 15 fév. 2023 au 31 déc. 2026 (RO 2023 43).
-[^123]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^124]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^125]: Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Abrogé par le ch. I de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6081).
-[^126]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^127]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^128]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^129]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^130]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^131]: Nouvelle teneur selon l’annexe 6 ch. 2 de l’O du 4 déc. 2015 sur les déchets, en vigueur depuis le 1er janv. 2016 (RO 2015 5699).
-[^132]: RS 814.600
-[^133]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^134]: Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^135]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^136]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^137]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^138]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^139]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^140]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^141]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^142]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^99]: RS 741.511
+[^100]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
+[^101]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^102]: Règlement (UE) 2017/1151 de la commission du 1er juin 2017 complétant le règlement (CE) no 715/2007 du Parlement européen et du Conseil relatif à la réception des véhicules à moteur au regard des émissions des véhicules particuliers et utilitaires légers (Euro 5 et Euro 6) et aux informations sur la réparation et l’entretien des véhicules, modifiant la directive 2007/46/CE du Parlement européen et du Conseil, le règlement (CE) no 692/2008 de la Commission et le règlement (UE) no 1230/2012 de la Commission et abrogeant le règlement (CE) no 692/2008, JO L 175 du 7.7.2017, p. 1; modifié en dernier lieu par le règlement (UE) 2023/443, JO L 66 du 2.3.2023, p. 1.
+[^103]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^104]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^105]: Règlement (UE) 2019/1242 du Parlement européen et du Conseil du 20 juin 2019 établissant des normes de performance en matière d’émissions de CO2 pour les véhicules utilitaires lourds neufs et modifiant les règlements (CE) no 595/2009 et (UE) 2018/956 du Parlement européen et du Conseil et la directive 96/53/CE du Conseil, version du JO L 198 du 25.7.2019, p. 202.
+[^106]: Anciennement avant l’art. 30. Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^107]: RS 730.02
+[^108]: Anciennement avant l’art. 35.
+[^109]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^110]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^111]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^112]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
+[^113]: Règlement (UE) 2019/631 du Parlement européen et du Conseil du 17 avril 2019 établissant des normes de performance en matière d’émissions de CO2 pour les voitures particulières neuves et pour les véhicules utilitaires légers neufs, et abrogeant les règlements (CE) no 443/2009 et (UE) no 510/2011 (refonte), JO L 111 du 25.4.2019, p. 13.
+[^114]: Cf. note de bas de page relative à l’art. 25a, al. 1, let. a.
+[^115]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^116]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^117]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
+[^118]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^119]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^120]: Abrogé par le ch. I de l’O du 24 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 859).
+[^121]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^122]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
+[^123]: Abrogés par le ch. I de l’O du 24 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 859).
+[^124]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
+[^125]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^126]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
+[^127]: Introduit par le ch. I de l’O du 29 sept. 2023 (RO 2023 581). Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^128]: Introduit par le ch. I de l’O du 4 mai 2022 (RO 2022 311). Abrogé par le ch. I de l’O du 2 avr. 2025, avec effet au 1er janv. 2025 (RO 2025 248).
+[^129]: Abrogé par le ch. I de l’O du 2 avr. 2025, avec effet au 1er janv. 2025 (RO 2025 248).
+[^130]: Abrogé par le ch. I de l’O du 2 avr. 2025, avec effet au 1er janv. 2025 (RO 2025 248).
+[^131]: Abrogés par le ch. I de l’O du 1er nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6753).
+[^132]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^133]: Nouvelle expression selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335; 2022 150). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^134]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^135]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^136]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^137]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^138]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^139]: RS 734.722
+[^140]: Introduit par l’annexe ch. II 1 de l’O du 25 janv. 2023 sur une réserve d’hiver, en vigueur du 15 fév. 2023 au 31 déc. 2026 (RO 2023 43).
+[^141]: Nouvelle teneur selon l’annexe ch. II 1 de l’O du 25 janv. 2023 sur une réserve d’hiver, en vigueur du 15 fév. 2023 au 31 déc. 2026 (RO 2023 43).
+[^142]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
 [^143]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^144]: Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^145]: Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^146]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
-[^147]: Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Abrogé par le ch. I de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6081).
-[^148]: Introduite par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^149]: RS 748.01
-[^150]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^151]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
-[^152]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
-[^153]: RS 0.814.011.268
-[^154]: RO 2017 3477; 2019 1477
-[^155]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
-[^156]: Abrogé par le ch. I de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6081).
+[^144]: Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Abrogé par le ch. I de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6081).
+[^145]: Abrogée par le ch. I de l’O du 2 avr. 2025, avec effet au 1er janv. 2025 (RO 2025 248).
+[^146]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^147]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^148]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^149]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^150]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^151]: Nouvelle teneur selon l’annexe 6 ch. 2 de l’O du 4 déc. 2015 sur les déchets, en vigueur depuis le 1er janv. 2016 (RO 2015 5699).
+[^152]: RS 814.600
+[^153]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^154]: Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^155]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^156]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
 [^157]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^158]: Abrogé par le ch. I de l’O du 29 sept. 2023, avec effet au 1er janv. 2024 (RO 2023 581).
-[^159]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
-[^160]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^161]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
-[^162]: Introduit par le ch. I de l’O du 24 nov. 2021 (RO 2021 859). Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
-[^163]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^164]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^165]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^166]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^167]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^168]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^169]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^170]: [RO 2017 3477; 2019 1477]
-[^171]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^172]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^173]: Directive 2003/87/CE du Parlement européen et du Conseil du 13 octobre 2013 établissant un système d’échange de quotas d’émission de gaz à effet de serre dans la Communauté et modifiant la directive 96/61/CE du Conseil, JO L 275 du 25.10.2003, p. 32; modifiée en dernier lieu par la directive 2018/410, JO L 76 du 19.3.2018, p. 3.
-[^174]: Règlement d’exécution (UE) 2018/2066 de la Commission du 19 décembre 2018 relatif à la surveillance et à la déclaration des émissions de gaz à effet de serre au titre de la directive 2003/87/CE du Parlement européen et du Conseil et modifiant le règlement (UE) no 601/2012 de la Commission, JO L 334 du 31.12.2018, p. 1; modifié en dernier lieu par le règlement d’exécution 2020/2085, JO L 423 du 15.12.2020, p. 37.
-[^175]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^158]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^159]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^160]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^161]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^162]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^163]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^164]: Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^165]: Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^166]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
+[^167]: Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Abrogé par le ch. I de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6081).
+[^168]: Introduite par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^169]: RS 748.01
+[^170]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^171]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
+[^172]: Abrogés par le ch. I de l’O du 2 avr. 2025, avec effet au 1er janv. 2025 (RO 2025 248).
+[^173]: RO 2017 3477; 2019 1477
+[^174]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
+[^175]: Abrogé par le ch. I de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6081).
 [^176]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^177]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^178]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^179]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^180]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^181]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^182]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^183]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^184]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^185]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^186]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^187]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
-[^188]: Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^189]: RS 0.814.011.268
-[^190]: Introduits par le ch. I de l’O du 13 nov. 2019 (RO 2019 4335). Abrogés par le ch. I de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6081).
-[^191]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^192]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^193]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^194]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^195]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^196]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^177]: Abrogé par le ch. I de l’O du 29 sept. 2023, avec effet au 1er janv. 2024 (RO 2023 581).
+[^178]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
+[^179]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^180]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
+[^181]: Introduit par le ch. I de l’O du 24 nov. 2021 (RO 2021 859). Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
+[^182]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^183]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^184]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^185]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^186]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^187]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^188]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^189]: [RO 2017 3477; 2019 1477]
+[^190]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^191]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^192]: Directive 2003/87/CE du Parlement européen et du Conseil du 13 octobre 2003 établissant un système d’échange de quotas d’émission de gaz à effet de serre dans la Communauté et modifiant la directive 96/61/CE du Conseil, JO L 275 du 25.10.2003, p. 32; modifiée en dernier lieu par le règlement (UE) 2024/795, JO L, 2024/795, 29.2.2024.
+[^193]: Règlement (UE) n° 606/2010 de la Commission du 9 juillet 2010 portant approbation d’un instrument simplifié mis au point par l’Organisation européenne pour la sécurité de la navigation aérienne (Eurocontrol) afin d’estimer la consommation de carburant de certains exploitants d’aéronefs qui sont des petits émetteurs, version du JO L 175 du 10.7.2010, p. 25.
+[^194]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^195]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^196]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
 [^197]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^198]: Introduite par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^199]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^200]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^201]: Introduite par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^202]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^203]: Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^204]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^205]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^198]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^199]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^200]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^201]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^202]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^203]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^204]: Directive 2009/31/CE du Parlement européen et du Conseil du 23 avril 2009 sur le stockage géologique du dioxyde de carbone et modifiant la directive 85/337/CEE du Conseil, les directives 2000/60/CE, 2001/80/CE, 2004/35/CE, 2006/12/CE et 2008/1/CE et le règlement (CE) no 1013/2006 du Parlement européen et du Conseil, JO L 140 du 5.6.2009, p. 114; modifiée en dernier lieu par le règlement (UE) 2018/1999, JO L 328 du 21.12.2018, p. 1.
+[^205]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
 [^206]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^207]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^208]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^209]: Introduit par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^210]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^211]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^212]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^213]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^214]: Introduit par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^215]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^216]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^207]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^208]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
+[^209]: Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^210]: RS 0.814.011.268
+[^211]: Introduits par le ch. I de l’O du 13 nov. 2019 (RO 2019 4335). Abrogés par le ch. I de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6081).
+[^212]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^213]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^214]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^215]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^216]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
 [^217]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^218]: RS 0.814.011.268
-[^219]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^220]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^221]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^222]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^223]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^224]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^225]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^226]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^227]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^228]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^229]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^230]: Abrogée par le ch. I de l’O du 4 mai 2022, avec effet au 1er janv. 2022 (RO 2022 311).
-[^231]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^232]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^218]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^219]: Introduite par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^220]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^221]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^222]: Introduite par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^223]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^224]: Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^225]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^226]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^227]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^228]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^229]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^230]: Introduit par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^231]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^232]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
 [^233]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^234]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^235]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^236]: Abrogée par le ch. I de l’O du 4 mai 2022, avec effet au 1er janv. 2022 (RO 2022 311).
-[^237]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^238]: Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016 (RO 2016 2473).
-[^239]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^240]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^241]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^242]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^243]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^244]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^245]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^246]: Introduit par le ch. I de l’O du 1er nov. 2017 (RO 2017 6753). Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^247]: Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
-[^248]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^249]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^250]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^251]: Introduite par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^252]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^253]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
-[^254]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^255]: Introduit par le ch. I de l’O du 1er nov. 2017 (RO 2017 6753). Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^256]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^257]: Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
-[^258]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^259]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^260]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^261]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^262]: Introduite par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^263]: Abrogés par le ch. I de l’O du 13 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 4335).
-[^264]: RS 641.61
-[^265]: Nouvelle teneur le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 311).
-[^266]: Nouvelle teneur le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 311).
-[^267]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^268]: Abrogé par le ch. I de l’O du 4 mai 2022, avec effet au 1er janv. 2022 (RO 2022 311).
-[^269]: Abrogé par le ch. I de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6081).
-[^270]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^271]: Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 581).
-[^272]: Nouvelle teneur le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 311).
-[^273]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 581).
-[^274]: RS 641.61
-[^275]: Introduite par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^276]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^277]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^278]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^279]: Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
-[^280]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^281]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^282]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^283]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^284]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^285]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^286]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^287]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^288]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^289]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^290]: Introduit par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^291]: RS 814.600
-[^292]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^293]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^294]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
-[^295]: Abrogée par le ch. I de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6081).
-[^296]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^297]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^298]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
-[^299]: Introduit par le ch. I de l’O du 1er nov. 2017 (RO 2017 6753). Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^300]: Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
-[^301]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^302]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^303]: RS 730.0
-[^304]: Abrogées par le ch. I de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6081).
-[^305]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^306]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^307]: Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
-[^308]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^309]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^310]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^311]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
-[^312]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
-[^313]: RS 730.01
-[^314]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^315]: RS 730.01
-[^316]: RS 730.0
-[^317]: RS 730.01
-[^318]: RS 730.01
-[^319]: Introduit selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
-[^320]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
-[^321]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
-[^322]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
-[^323]: Introduit selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
-[^324]: Introduit selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
-[^325]: RS 616.1
-[^326]: RS 952.0
-[^327]: Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^328]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^329]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^330]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^331]: Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^332]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^333]: RS 814.014
-[^334]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^335]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
-[^336]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
-[^337]: RS 832.10
-[^338]: RS 833.1
-[^339]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^340]: RS 814.018
-[^341]: Nouvelle expression selon l’erratum du 4 mars 2022, en vigueur depuis le 4 mars 2022 (RO 2022 150). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
-[^342]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
-[^343]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^344]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
-[^345]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^346]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^347]: RS 412.10
-[^348]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^349]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
-[^350]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^351]: Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
-[^352]: Introduit par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^353]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^354]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^355]: Introduit par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^356]: Introduit par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^357]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 581).
-[^358]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^359]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
-[^360]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^361]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^362]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^363]: Introduite par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^364]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4479).
-[^365]: RS 152.1
-[^366]: Introduit par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^367]: Introduit par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^368]: RS 0.814.011.268
-[^369]: Introduite par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3477).
-[^370]: Introduite par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3477).
-[^371]: Introduite par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
-[^372]: Introduite par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^373]: Introduite par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
-[^374]: Règlement d ’exécution (UE) 2021/447 de la Commission du 12 mars 2021 déterminant les valeurs révisées des référentiels pour l ’allocation de quotas d ’émission à titre gratuit pour la période 2021-2025, conformément à l ’art. 10bis, par. 2, de la directive 2003/87/CE du Parlement européen et du Conseil, version du JO L 87 du 15.3.2021, p. 29.
-[^375]: Introduite par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
-[^376]: Décision déléguée (UE) 2019/708 de la Commission du 15 février 2019 complétant la directive 2003/87/CE du Parlement européen et du Conseil en ce qui concerne l ’établissement de la liste des secteurs et sous-secteurs considérés comme exposés à un risque de fuite de carbone pour la période 2021-2030, version du JO L 120 du 8.5.2019, p. 20.
-[^377]: Introduite par le ch. I de l’O du 13 nov. 2019 (RO 2019 4335). Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
-[^378]: Règlement (CE) no 748/2009 de la Commission du 5 août 2009 concernant la liste des exploitants d’aéronefs ayant exercé une activité aérienne visée à l’annexe I de la directive 2003/87/CE à compter du 1er janvier 2006 et précisant l’État membre responsable de chaque exploitant d’aéronefs, JO L 219 du 22.8.2009, p. 1; modifié en dernier lieu par le règlement (UE) 2023/838, JO L 108 du 21.4.2023, p. 1.
-[^379]: Introduit par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^380]: RS 0.814.011.268
-[^381]: [RO 2005 3581, 2007 2915 art. 33, 2012 1195]
-[^382]: [RO 2007 2915, 2009 5945, 2010 953 2167, 2011 17 art. 6 1945 3331 annexe 3 ch. 15, 2012 355 art. 29]
-[^383]: [RO 2007 4531, 2011 6205]
-[^384]: [RO 2011 17]
-[^385]: [RO 2012 355 1817]
-[^386]: La mod. peut être consultée au RO 2012 7005.
-[^387]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^388]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^389]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^390]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^391]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^392]: Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^234]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^235]: Introduit par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^236]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^237]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^238]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^239]: RS 0.814.011.268
+[^240]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^241]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^242]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^243]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^244]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^245]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^246]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^247]: RS 730.0
+[^248]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^249]: RS 730.0
+[^250]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^251]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^252]: RS 730.0
+[^253]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^254]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^255]: RS 730.0
+[^256]: Abrogés par le ch. I de l’O du 2 avr. 2025, avec effet au 1er janv. 2025 (RO 2025 248).
+[^257]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^258]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^259]: RS 730.0
+[^260]: RS 730.01
+[^261]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^262]: RS 814.310
+[^263]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^264]: RS 814.310.1
+[^265]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^266]: Introduite par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^267]: RS 734.722
+[^268]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^269]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^270]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^271]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^272]: RS 730.0
+[^273]: Introduits par le ch. I de l’O du 1er nov. 2017 (RO 2017 6753). Abrogés par le ch. I de l’O du 2 avr. 2025, avec effet au 1er janv. 2025 (RO 2025 248).
+[^274]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^275]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^276]: Introduite par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^277]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^278]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^279]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^280]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^281]: Abrogé par le ch. I de l’O du 2 avr. 2025, avec effet au 1er janv. 2025 (RO 2025 248).
+[^282]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^283]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^284]: Abrogés par le ch. I de l’O du 13 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 4335).
+[^285]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^286]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^287]: RS 641.61
+[^288]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^289]: Nouvelle teneur le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 311).
+[^290]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^291]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^292]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^293]: Nouvelle teneur le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 311).
+[^294]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^295]: Abrogé par le ch. I de l’O du 4 mai 2022, avec effet au 1er janv. 2022 (RO 2022 311).
+[^296]: Abrogé par le ch. I de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6081).
+[^297]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^298]: Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 581).
+[^299]: Le renvoi a été adapté au 1er janv. 2025 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^300]: Nouvelle teneur le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 311).
+[^301]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 581).
+[^302]: RS 641.61
+[^303]: Introduite par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^304]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^305]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^306]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^307]: Introduit par le ch. I de l’O du 1er nov. 2017 (RO 2017 6753). Abrogé par le ch. I de l’O du 2 avr. 2025, avec effet au 1er janv. 2025 (RO 2025 248).
+[^308]: Introduit par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^309]: RS 814.600
+[^310]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^311]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^312]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^313]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^314]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^315]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^316]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^317]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^318]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^319]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^320]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^321]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^322]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^323]: Introduit par le ch. I de l’O du 1er nov. 2017 (RO 2017 6753). Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^324]: Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
+[^325]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^326]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^327]: RS 730.0
+[^328]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^329]: RS 814.318.142.1
+[^330]: Abrogées par le ch. I de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6081).
+[^331]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^332]: Abrogé par le ch. I de l’O du 2 avr. 2025, avec effet au 1er janv. 2025 (RO 2025 248).
+[^333]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^334]: Introduit par le ch. I de l’O du 25 nov. 2020 (RO 2020 6081). Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^335]: Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
+[^336]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^337]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^338]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^339]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^340]: Abrogée par le ch. I de l’O du 2 avr. 2025, avec effet au 1er janv. 2025 (RO 2025 248).
+[^341]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^342]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^343]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^344]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
+[^345]: Introduite par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^346]: RS 0.641.751.411
+[^347]: Anciennement sec. 1. Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
+[^348]: RS 730.01
+[^349]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^350]: RS 730.01
+[^351]: RS 730.0
+[^352]: RS 730.01
+[^353]: RS 730.01
+[^354]: Anciennement sec. 1a.
+[^355]: Introduit selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
+[^356]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
+[^357]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
+[^358]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
+[^359]: Introduit selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
+[^360]: Introduit selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
+[^361]: RS 616.1
+[^362]: RS 952.0
+[^363]: Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^364]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^365]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^366]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^367]: Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^368]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^369]: RS 814.014
+[^370]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^371]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^372]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^373]: RS 832.10
+[^374]: RS 833.1
+[^375]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^376]: RS 814.018
+[^377]: Nouvelle expression selon l’erratum du 4 mars 2022, en vigueur depuis le 4 mars 2022 (RO 2022 150). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^378]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^379]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^380]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^381]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
+[^382]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^383]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^384]: RS 412.10
+[^385]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^386]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
+[^387]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^388]: Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
+[^389]: Introduit par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^390]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^391]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^392]: Introduit par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
 [^393]: Introduit par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
-[^394]: Abrogé par le ch. I de l’O du 8 oct. 2014, avec effet au 1er déc. 2014 (RO 2014 3293).
-[^395]: Abrogé par le ch. I de l’O du 13 nov. 2019avec effet au 1er janv. 2020 (RO 2019 4335).
-[^396]: Introduite par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
-[^397]: RS 0.814.011
-[^398]: Introduite par le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016 (RO 2016 2473).
-[^399]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er déc. 2017 (RO 2017 6753).
-[^400]: Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
-[^401]: Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er déc. 2017 (RO 2017 6753).
-[^402]: Introduite par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
-[^403]: Introduite par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
-[^404]: Introduite par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er janv. 2022, à l’exception de l’art. 146m, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^405]: RS 0.814.01
-[^406]: Abrogé par le ch. I de l’O du 16 sept. 2022, avec effet au 1er oct. 2022 (RO 2022 513).
-[^407]: Introduit par le ch. I de l’O du 16 sept. 2022, en vigueur depuis le 1er oct. 2022 (RO 2022 513).
-[^408]: Introduit par le ch. I de l’O du 16 sept. 2022, en vigueur depuis le 1er oct. 2022 (RO 2022 513).
-[^409]: Introduite par l’annexe ch. II 1 de l’O du 25 janv. 2023 sur une réserve d’hiver, en vigueur du 15 fév. 2023 au 31 déc. 2026 (RO 2023 43).
-[^410]: RS 734.722
-[^411]: Introduite par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
-[^412]: RS 0.814.011.268
-[^413]: RS 0.814.011
-[^414]: RS 641.61
-[^415]: RS 641.611
-[^416]: RS 641.61
-[^417]: RS 916.171
-[^418]: RS 730.03
-[^419]: RS 941.210
-[^420]: Le renvoi a été adapté en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^421]: RS 814.600
-[^422]: RS 814.600
-[^423]: Décision déléguée (UE) 2019/708 de la Commission du 15 février 2019 complétant la directive 2003/87/CE du Parlement européen et du Conseil en ce qui concerne l’établissement de la liste des secteurs et sous-secteurs considérés comme exposés à un risque de fuite de carbone pour la période 2021-2030, Version du JO L 120 du 8.5.2019, p. 20.
-[^424]: RS 814.600
-[^425]: RS 632.10 annexe
-[^426]: RS 632.10, annexe
-[^427]: RS 510.62
-[^428]: RS 510.624
-[^429]: RS 0.748.0
-[^430]: Voir note de bas de page relative à l’art. 135, let. f.
-[^431]: Directive (UE) 2018/2001 du Parlement européen et du Conseil du 11 décembre 2018 relative à la promotion de l’utilisation de l’énergie produite à partir de sources renouvelables (refonte), JO L 328 du 21.12.2018, p. 82.
-[^432]: Voir note de bas de page relative à l’art. 52, al. 5
-[^433]: RS 946.512
-[^434]: Règlement (CE) no 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le règlement (CEE) no 339/93 du Conseil, JO L 218 du 13.8.2008, p. 30; modifié en dernier lieu par le règlement (UE) 2019/1020, JO L 169 du 25.6.2019, p. 1.
-[^435]: Règlement d’exécution (UE) 2018/2067 de la Commission du 19 décembre 2018 concernant la vérification des données et l’accréditation des vérificateurs conformément à la directive 2003/87/CE du Parlement européen et du Conseil, JO L 334 du 31.12.2018, p. 94; modifié en dernier lieu par le règlement d’exécution (UE) 2020/2084, JO L 423 du 15.12.2020, p. 23.
+[^394]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 581).
+[^395]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^396]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
+[^397]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^398]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^399]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^400]: Introduite par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^401]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4479).
+[^402]: RS 152.1
+[^403]: Introduit par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^404]: Introduit par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^405]: RS 0.814.011.268
+[^406]: Introduite par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3477).
+[^407]: Introduite par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3477).
+[^408]: Introduite par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
+[^409]: Introduite par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^410]: Introduite par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
+[^411]: Règlement d ’exécution (UE) 2021/447 de la Commission du 12 mars 2021 déterminant les valeurs révisées des référentiels pour l ’allocation de quotas d ’émission à titre gratuit pour la période 2021-2025, conformément à l ’art. 10bis, par. 2, de la directive 2003/87/CE du Parlement européen et du Conseil, version du JO L 87 du 15.3.2021, p. 29.
+[^412]: Introduite par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
+[^413]: Décision déléguée (UE) 2019/708 de la Commission du 15 février 2019 complétant la directive 2003/87/CE du Parlement européen et du Conseil en ce qui concerne l ’établissement de la liste des secteurs et sous-secteurs considérés comme exposés à un risque de fuite de carbone pour la période 2021-2030, version du JO L 120 du 8.5.2019, p. 20.
+[^414]: Introduite par le ch. I de l’O du 13 nov. 2019 (RO 2019 4335). Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
+[^415]: Règlement (CE) no 748/2009 de la Commission du 5 août 2009 concernant la liste des exploitants d’aéronefs ayant exercé une activité aérienne visée à l’annexe I de la directive 2003/87/CE à compter du 1er janvier 2006 et précisant l’État membre responsable de chaque exploitant d’aéronefs, JO L 219 du 22.8.2009, p. 1; modifié en dernier lieu par le règlement (UE) 2023/838, JO L 108 du 21.4.2023, p. 1.
+[^416]: Introduit par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^417]: RS 0.814.011.268
+[^418]: [RO 2005 3581, 2007 2915 art. 33, 2012 1195]
+[^419]: [RO 2007 2915, 2009 5945, 2010 953 2167, 2011 17 art. 6 1945 3331 annexe 3 ch. 15, 2012 355 art. 29]
+[^420]: [RO 2007 4531, 2011 6205]
+[^421]: [RO 2011 17]
+[^422]: [RO 2012 355 1817]
+[^423]: La mod. peut être consultée au RO 2012 7005.
+[^424]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^425]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^426]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^427]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^428]: Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^429]: Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^430]: Introduit par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4335).
+[^431]: Abrogé par le ch. I de l’O du 8 oct. 2014, avec effet au 1er déc. 2014 (RO 2014 3293).
+[^432]: Abrogé par le ch. I de l’O du 13 nov. 2019avec effet au 1er janv. 2020 (RO 2019 4335).
+[^433]: Introduite par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3293).
+[^434]: RS 0.814.011
+[^435]: Introduite par le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016 (RO 2016 2473).
+[^436]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er déc. 2017 (RO 2017 6753).
+[^437]: Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6753).
+[^438]: Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er déc. 2017 (RO 2017 6753).
+[^439]: Introduite par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6081).
+[^440]: Introduite par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 859).
+[^441]: Introduite par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er janv. 2022, à l’exception de l’art. 146m, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^442]: RS 0.814.01
+[^443]: Abrogé par le ch. I de l’O du 16 sept. 2022, avec effet au 1er oct. 2022 (RO 2022 513).
+[^444]: Introduit par le ch. I de l’O du 16 sept. 2022, en vigueur depuis le 1er oct. 2022 (RO 2022 513).
+[^445]: Introduit par le ch. I de l’O du 16 sept. 2022, en vigueur depuis le 1er oct. 2022 (RO 2022 513).
+[^446]: Introduite par l’annexe ch. II 1 de l’O du 25 janv. 2023 sur une réserve d’hiver, en vigueur du 15 fév. 2023 au 31 déc. 2026 (RO 2023 43).
+[^447]: RS 734.722
+[^448]: Introduite par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 581).
+[^449]: RS 0.814.011.268
+[^450]: Introduite par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 248).
+[^451]: RO 2012 6989; 2017 6825, 6839; 2019 4327
+[^452]: Règlement (CE) no 595/2009 du Parlement européen et du Conseil du 18 juin 2009 relatif à la réception des véhicules à moteur et des moteurs au regard des émissions des véhicules utilitaires lourds (Euro VI) et à l’accès aux informations sur la réparation et l’entretien des véhicules, modifiant le règlement (CE) no 715/2007 et la directive 2007/46/CE et abrogeant les directives 80/1269/CEE, 2005/55/CE et 2005/78/CE, JO L 188 du 18.7.2009, p. 1; modifié en dernier lieu par le règlement (UE) no 133/2014, JO L 47 du 18.2.2014, p. 1.
+[^453]: RS 0.814.011
+[^454]: RS 641.61
+[^455]: RS 641.611
+[^456]: RS 641.61
+[^457]: RS 916.171
+[^458]: RS 730.03
+[^459]: RS 941.210
+[^460]: Le renvoi a été adapté en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^461]: Cf. note de bas de page relative à l’art. 25a, al. 1, let. a.
+[^462]: Cf. note de bas de page relative à l’art. 25a, al. 1, let. a.
+[^463]: Cf. note de bas de page relative à l’art. 25a, al. 1, let. a.
+[^464]: RS 814.600
+[^465]: RS 814.600
+[^466]: Décision déléguée (UE) 2019/708 de la Commission du 15 février 2019 complétant la directive 2003/87/CE du Parlement européen et du Conseil en ce qui concerne l’établissement de la liste des secteurs et sous-secteurs considérés comme exposés à un risque de fuite de carbone pour la période 2021-2030, Version du JO L 120 du 8.5.2019, p. 20.
+[^467]: RS 814.600
+[^468]: RS 632.10 annexe
+[^469]: RS 632.10, annexe
+[^470]: RS 510.62
+[^471]: RS 510.624
+[^472]: RS 0.748.0
+[^473]: Voir note de bas de page relative à l’art. 135, let. f.
+[^474]: Directive (UE) 2018/2001 du Parlement européen et du Conseil du 11 décembre 2018 relative à la promotion de l’utilisation de l’énergie produite à partir de sources renouvelables (refonte), JO L 328 du 21.12 2018, p. 82; modifiée en dernier lieu par la directive (UE) 2024/1711, JO L, 2024/1711, 26.6.2024.
+[^475]: Règlement d’exécution (UE) 2018/2066 de la Commission du 19 décembre 2018 relatif à la surveillance et à la déclaration des émissions de gaz à effet de serre au titre de la directive 2003/87/CE du Parlement européen et du Conseil et modifiant le règlement (UE) no 601/2012 de la Commission, JO L 334 du 31.12.2018, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2024/2493, JO L, 2024/2493, 27.9.2024.
+[^476]: RS 946.512
+[^477]: Règlement (CE) no 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le règlement (CEE) no 339/93 du Conseil, JO L 218 du 13.8.2008, p. 30; modifié en dernier lieu par le règlement (UE) 2019/1020, JO L 169 du 25.6.2019, p. 1.
+[^478]: Règlement d’exécution (UE) 2018/2067 de la Commission du 19 décembre 2018 concernant la vérification des données et l’accréditation des vérificateurs conformément à la directive 2003/87/CE du Parlement européen et du Conseil, JO L 334 du 31.12.2018, p. 94; modifié en dernier lieu par le règlement d’exécution (UE) 2024/1321, JO L, 2024/1321, 13.5.2024.
+[^479]: Cf. note de bas de page relative à l’art. 55, al. 1bis, let. b.
