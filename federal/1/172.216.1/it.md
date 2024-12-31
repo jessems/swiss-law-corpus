@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/344"
 title: "Ordinanza del 14 giugno 1999 sull'organizzazione del Dipartimento federale dell'economia, della formazione e della ricerca (Org-DEFR)"
 short: "Org-DEFR"
 lang: "it"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20241001/it/xml/fedlex-data-admin-ch-eli-cc-1999-344-20241001-it-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1999-344-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Dipartimento federale dell’economia, de
 
 (Org-DEFR)[^1]
 
-del 14 giugno 1999 (Stato 1° ottobre 2024)
+del 14 giugno 1999 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -144,15 +144,15 @@ L’UFAG persegue in particolare i seguenti obiettivi:
 - a. promuovere nell’ambito economico interno ed esterno un’agricoltura multifunzionale con il compito di fornire un contributo essenziale alla garanzia dell’approvvigionamento alimentare della popolazione, alla tutela delle basi vitali naturali, alla cura del paesaggio rurale e all’occupazione decentrata del territorio;
 - b.[^24] creare e garantire condizioni quadro favorevoli per la produzione e lo smercio di prodotti agricoli in Svizzera e all’estero, per prestazioni ecologiche dell’agricoltura mediante una gestione compatibile con l’ambiente, per uno sviluppo dell’agricoltura socialmente sostenibile nonché per una proprietà fondiaria rurale.
 
-<sup>3</sup> Agroscope è subordinata all’UFAG. Agroscope è il centro di competenza della Confederazione per le questioni di ricerca per l’agricoltura e la filiera alimentare. Essa sostiene gli sforzi dell’agricoltura intesi a produrre derrate alimentari di alta qualità, competitive e conformi al principio dello sviluppo sostenibile. L’organizzazione e i compiti di Agroscope sono disciplinati negli articoli 114 e 115 della legge del 29 aprile 1998[^25] sull’agricoltura e nell’ordinanza del 23 maggio 2012[^26] concernente la ricerca agronomica.[^27]
+<sup>3</sup> La stazione di ricerca agronomica Agroscope è subordinata all’UFAG. Agroscope è il centro di competenza della Confederazione nel settore della ricerca per l’agricoltura e la filiera alimentare. Sostiene gli sforzi dell’agricoltura tesi a produrre prodotti di alta qualità e competitivi in linea con il principio dello sviluppo sostenibile. La sua organizzazione e i suoi compiti sono disciplinati negli articoli 114 e 115 della legge del 29 aprile 19987 sull’agricoltura e nell’ordinanza del 6 novembre 20248 concernente la ricerca agronomica.[^25]
 
-<sup>4</sup> ...[^28]
+<sup>4</sup> ...[^26]
 
 <sup>5</sup> L’UFAG gestisce la segreteria del Comitato nazionale dell’Organizzazione delle Nazioni Unite per l’Alimentazione e l’Agricoltura (Comitato FAO).
 
-<sup>6</sup> Nel campo della proprietà intellettuale, l’UFAG svolge i compiti che gli sono conferiti dalla legge federale del 20 marzo 1975[^29] sulla protezione delle novità vegetali.
+<sup>6</sup> Nel campo della proprietà intellettuale, l’UFAG svolge i compiti che gli sono conferiti dalla legge federale del 20 marzo 1975[^27] sulla protezione delle novità vegetali.
 
-###### Art. 8[^30]
+###### Art. 8[^28]
 
 ###### Art. 9 Ufficio federale per l’approvvigionamento economico del Paese
 
@@ -166,11 +166,11 @@ In collaborazione con l’economia privata, l’UFAE persegue in particolare i s
 - b. in caso di perturbazioni dell’approvvigionamento in beni e servizi di importanza vitale, provvedere, congiuntamente all’economia privata, affinché le importazioni, le scorte, il consumo, i servizi e la logistica siano coordinati nel migliore dei modi grazie a misure di disciplinamento appropriate;
 - c. promuovere la cooperazione e la solidarietà internazionale per garantire l’approvvigionamento.
 
-<sup>3</sup> L’organizzazione dell’approvvigionamento economico del Paese è disciplinata da atti legislativi particolari[^31].
+<sup>3</sup> L’organizzazione dell’approvvigionamento economico del Paese è disciplinata da atti legislativi particolari[^29].
 
 ###### Art. 10 Ufficio federale delle abitazioni
 
-<sup>1</sup> L’Ufficio federale delle abitazioni (UFAB) è il centro di competenza della Confederazione in materia di politica dell’alloggio; è competente per quanto concerne le misure intese a promuovere la costruzione d’abitazioni e l’accesso alla loro proprietà e adempie i compiti connessi con la legislazione sulle pigioni ai sensi dell’articolo 109 della Costituzione federale[^32].[^33]
+<sup>1</sup> L’Ufficio federale delle abitazioni (UFAB) è il centro di competenza della Confederazione in materia di politica dell’alloggio; è competente per quanto concerne le misure intese a promuovere la costruzione d’abitazioni e l’accesso alla loro proprietà e adempie i compiti connessi con la legislazione sulle pigioni ai sensi dell’articolo 109 della Costituzione federale[^30].[^31]
 
 <sup>2</sup>
 
@@ -181,9 +181,9 @@ L’UFAB persegue in particolare i seguenti obiettivi:
 - c. impedire pretese abusive derivanti dai rapporti di locazione e vigilare sull’equilibrio degli interessi divergenti dei locatori e dei conduttori;
 - d. promuovere rapporti contrattuali paritari fra locatori e conduttori, in particolare i contratti-quadro di locazione e il conferimento dell’obbligatorietà generale a tali contratti.
 
-<sup>3</sup> ...[^34]
+<sup>3</sup> ...[^32]
 
-###### Art. 10a[^35] Ufficio federale del servizio civile
+###### Art. 10a[^33] Ufficio federale del servizio civile
 
 <sup>1</sup> L’Ufficio federale del servizio civile (CIVI) è il centro di competenza della Confederazione per il servizio civile. Provvede a trattare rapidamente le domande di ammissione al servizio civile, organizzare efficacemente l’impiego delle persone soggette al servizio civile e garantire l’utilità economica del servizio civile.
 
@@ -195,7 +195,7 @@ Il CIVI svolge segnatamente i compiti seguenti:
 - b. riconosce gli istituti d’impiego;
 - c. si occupa dell’impiego delle persone soggette al servizio civile.
 
-<sup>3</sup> L’organizzazione e i compiti precisi del CIVI sono disciplinati dalla legge del 6 ottobre 1995[^36] sul servizio civile e dalle relative ordinanze.
+<sup>3</sup> L’organizzazione e i compiti precisi del CIVI sono disciplinati dalla legge del 6 ottobre 1995[^34] sul servizio civile e dalle relative ordinanze.
 
 ## Sezione 3: Altre unità dell’Amministrazione federale centrale
 
@@ -205,23 +205,23 @@ Il CIVI svolge segnatamente i compiti seguenti:
 
 <sup>2</sup> L’obiettivo della Sorveglianza dei prezzi è di impedire e di eliminare i prezzi abusivi e di creare la trasparenza in materia di prezzi.
 
-<sup>3</sup> L’organizzazione e i compiti della Sorveglianza dei prezzi sono disciplinati da atti legislativi particolari[^37].
+<sup>3</sup> L’organizzazione e i compiti della Sorveglianza dei prezzi sono disciplinati da atti legislativi particolari[^35].
 
 ###### Art. 12 L’Ufficio del consumo
 
 <sup>1</sup> L’Ufficio del consumo è il centro di competenza della Confederazione per le questioni che riguardano i consumatori nell’ambito della politica economica generale.
 
-<sup>2</sup> L’organizzazione e i compiti dell’Ufficio del consumo sono disciplinati da atti legislativi particolari[^38].
+<sup>2</sup> L’organizzazione e i compiti dell’Ufficio del consumo sono disciplinati da atti legislativi particolari[^36].
 
-###### Art. 13[^39]
+###### Art. 13[^37]
 
-###### Art. 14[^40]
+###### Art. 14[^38]
 
 # Capitolo 3: Unità dell’Amministrazione federale decentrata
 
 ###### Art. 15 La Commissione della concorrenza
 
-<sup>1</sup> La Commissione della concorrenza (COMCO) e la sua segreteria sono il centro di competenza della Confederazione per le questioni in materia di concorrenza e di legislazione sul mercato interno[^41].
+<sup>1</sup> La Commissione della concorrenza (COMCO) e la sua segreteria sono il centro di competenza della Confederazione per le questioni in materia di concorrenza e di legislazione sul mercato interno[^39].
 
 <sup>2</sup>
 
@@ -230,58 +230,56 @@ La COMCO persegue in particolare i seguenti obiettivi:
 - a. favorire la concorrenza nell’interesse di un’economia di mercato fondata su un ordinamento liberale;
 - b. favorire l’accesso senza discriminazioni al mercato interno svizzero.
 
-<sup>2bis</sup> ...[^42]
+<sup>2bis</sup> ...[^40]
 
-<sup>3</sup> L’organizzazione e i compiti della COMCO sono disciplinati da atti legislativi particolari[^43].
+<sup>3</sup> L’organizzazione e i compiti della COMCO sono disciplinati da atti legislativi particolari[^41].
 
-###### Art. 15a[^44] Settore dei politecnici federali
+###### Art. 15a[^42] Settore dei politecnici federali
 
 <sup>1</sup> Il settore dei politecnici federali (settore dei PF) partecipa alla preparazione e attuazione della politica della Confederazione in materia di scuole universitarie, ricerca e tecnologia.
 
-<sup>2</sup> I compiti e l’organizzazione del settore dei PF sono disciplinati nella legge del 4 ottobre 1991[^45] sui PF e nell’ordinanza del 19 novembre 2003[^46] sul settore dei PF.
+<sup>2</sup> I compiti e l’organizzazione del settore dei PF sono disciplinati nella legge del 4 ottobre 1991[^43] sui PF e nell’ordinanza del 19 novembre 2003[^44] sul settore dei PF.
 
-###### Art. 15b[^47] Politecnico federale di Zurigo e Politecnico federale di Losanna
+###### Art. 15b[^45] Politecnico federale di Zurigo e Politecnico federale di Losanna
 
-I compiti e l’organizzazione del Politecnico federale di Zurigo (PFZ) e del Politecnico federale di Losanna (PFL) sono disciplinati nella legge del 4 ottobre 1991[^48] sui PF e nelle relative ordinanze del Consiglio federale e del Consiglio dei PF.
+I compiti e l’organizzazione del Politecnico federale di Zurigo (PFZ) e del Politecnico federale di Losanna (PFL) sono disciplinati nella legge del 4 ottobre 1991[^46] sui PF e nelle relative ordinanze del Consiglio federale e del Consiglio dei PF.
 
-###### Art. 15c[^49] Istituti di ricerca del settore dei PF
+###### Art. 15c[^47] Istituti di ricerca del settore dei PF
 
-I compiti e l’organizzazione dei quattro istituti di ricerca seguenti del settore dei PF sono disciplinati nella legge del 4 ottobre 1991[^50] sui PF e nelle relative ordinanze del Consiglio federale e del Consiglio dei PF:
+I compiti e l’organizzazione dei quattro istituti di ricerca seguenti del settore dei PF sono disciplinati nella legge del 4 ottobre 1991[^48] sui PF e nelle relative ordinanze del Consiglio federale e del Consiglio dei PF:
 
 - a. Istituto Paul-Scherrer (PSI);
 - b. Istituto federale di ricerca per la foresta, la neve e il paesaggio (FNP);
 - c. Laboratorio federale di prova dei materiali e di ricerca (LPMR);
 - d. Istituto federale per l’approvvigionamento, la depurazione e la protezione delle acque (IFADPA).
 
-###### Art. 15d[^51] Agenzia svizzera per la promozione dell’innovazione
+###### Art. 15d[^49] Agenzia svizzera per la promozione dell’innovazione
 
-<sup>1</sup> Innosuisse è l’organo della Confederazione incaricato di promuovere l’innovazione fondata sulla scienza in tutte le discipline presenti nei centri di ricerca universitari di cui all’articolo 4 lettera c della legge federale del 14 dicembre 2012[^52] sulla promozione della ricerca e dell’innovazione (LPRI).
+<sup>1</sup> Innosuisse è l’organo della Confederazione incaricato di promuovere l’innovazione fondata sulla scienza in tutte le discipline presenti nei centri di ricerca universitari di cui all’articolo 4 lettera c della legge federale del 14 dicembre 2012[^50] sulla promozione della ricerca e dell’innovazione (LPRI).
 
-<sup>2</sup> L’organizzazione e i compiti di Innosuisse sono disciplinati nella legge del 17 giugno 2016[^53] su Innosuisse.
+<sup>2</sup> L’organizzazione e i compiti di Innosuisse sono disciplinati nella legge del 17 giugno 2016[^51] su Innosuisse.
 
-###### Art. 15e[^54] Scuola universitaria federale per la formazione professionale
+###### Art. 15e[^52] Scuola universitaria federale per la formazione professionale
 
 <sup>1</sup> La SUFFP è il centro di competenze della Confederazione per l’insegnamento e la ricerca nei campi della pedagogia per la formazione professionale, della formazione professionale e dello sviluppo professionale.
 
-<sup>2</sup> L’organizzazione e i compiti della scuola sono disciplinati nell’ordinanza IUFFP del 14 settembre 2005[^55].
+<sup>2</sup> L’organizzazione e i compiti della scuola sono disciplinati nell’ordinanza IUFFP del 14 settembre 2005[^53].
 
-###### Art. 15f[^56] Assicurazione svizzera contro i rischi delle esportazioni
+###### Art. 15f[^54] Assicurazione svizzera contro i rischi delle esportazioni
 
-L’organizzazione e i compiti dell’Assicurazione svizzera contro i rischi delle esportazioni (ASRE) sono definiti dalla legge federale del 16 dicembre 2005[^57] concernente l’Assicurazione contro i rischi delle esportazioni.
+L’organizzazione e i compiti dell’Assicurazione svizzera contro i rischi delle esportazioni (ASRE) sono definiti dalla legge federale del 16 dicembre 2005[^55] concernente l’Assicurazione contro i rischi delle esportazioni.
 
-###### Art. 15g[^58] Svizzera Turismo
+###### Art. 15g[^56] Svizzera Turismo
 
-L’organizzazione e i compiti di Svizzera Turismo (ST) sono disciplinati nella legge federale del 21 dicembre 1955[^59] concernente Svizzera Turismo.
+L’organizzazione e i compiti di Svizzera Turismo (ST) sono disciplinati nella legge federale del 21 dicembre 1955[^57] concernente Svizzera Turismo.
 
-###### Art. 15h[^60] Società svizzera di credito alberghiero
+###### Art. 15h[^58] Società svizzera di credito alberghiero
 
-L’organizzazione e i compiti della Società svizzera di credito alberghiero (SCA) sono disciplinati nella legge federale del 20 giugno 2003[^61] sulla promozione del settore alberghiero.
+L’organizzazione e i compiti della Società svizzera di credito alberghiero (SCA) sono disciplinati nella legge federale del 20 giugno 2003[^59] sulla promozione del settore alberghiero.
 
-###### Art. 15i[^62] SIFEM SA
+###### Art. 15i[^60] SIFEM SA
 
-<sup>1</sup> SIFEM SA è una società anonima di diritto privato della Confederazione. In quanto società finanziaria di sviluppo investe in fondi locali o regionali in favore delle PMI nei Paesi in sviluppo e nei Paesi emergenti.
-
-<sup>2</sup> I compiti e l’organizzazione di SIFEM SA sono disciplinati nell’ordinanza del 12 dicembre 1977[^63] sulla cooperazione allo sviluppo e l’aiuto umanitario internazionali.
+I compiti e l’organizzazione della SIFEM SA sono disciplinati nella legge SIFEM del 14 giugno 2024[^61].
 
 # Capitolo 4: Disposizioni finali
 
@@ -295,78 +293,76 @@ Il dipartimento emana un regolamento d’organizzazione ai sensi dell’articolo
 
 Sono abrogati:
 
-- a. il decreto del Consiglio federale del 15 gennaio 1946[^64] sull’organizzazione dell’Ufficio federale dell’industria, delle arti e mestieri e del lavoro;
-- b. l’ordinanza del 1° luglio 1992[^65] concernente l’Istituto di virologia e d’immunoprofilassi (OIVI).
+- a. il decreto del Consiglio federale del 15 gennaio 1946[^62] sull’organizzazione dell’Ufficio federale dell’industria, delle arti e mestieri e del lavoro;
+- b. l’ordinanza del 1° luglio 1992[^63] concernente l’Istituto di virologia e d’immunoprofilassi (OIVI).
 
-<sup>2</sup> a <sup>4</sup> ...[^66]
+<sup>2</sup> a <sup>4</sup> ...[^64]
 
 ###### Art. 18 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1999.
 
-[^1]: Nuovo testo giusta il n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
+[^1]: Nuovo testo giusta la cifra I n. 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
 [^2]: RS 172.010
 [^3]: RS 172.010.1
-[^4]: Nuovo testo giusta il n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
+[^4]: Nuovo testo giusta la cifra I n. 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
 [^5]: Nuovo testo giusta l’all. 3 n. 5 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-[^6]: Introdotta dal n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti (RU 2012 3631). Nuovo testo giusta l’all. 3 n. II 2 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^6]: Introdotta dalla cifra I n. 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti (RU 2012 3631). Nuovo testo giusta l’all. 3 cifra II n. 2 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
 [^7]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° ago. 2021. Di detta modifica è tenuto conto in tutto il presente testo.
 [^8]: RS 916.40
-[^9]: Nuovo testo giusta il n. I dell’O del 7 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4573).
+[^9]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4573).
 [^10]: Introdotto dall’all. 3 n. 5 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
 [^11]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il testo.
 [^12]: Nuovo testo giusta l’art. 15 dell’O del 8 dic. 2006 sul coordinamento della politica della Confederazione in favore delle piccole e medie imprese, in vigore dal 1° feb. 2007 (RU 2007 73).
-[^13]: Introdotta dal n. III 3 dell’O del 10 mar. 2006 (RU 2006 1089). Abrogata dall’all. 3 n. 5 dell’O del 30 giu. 2010, con effetto dal 1° ago. 2010 (RU 2010 3175).
-[^14]: Introdotta dall’O del 8 dic. 2006 sul coordinamento della politica della Confederazione in favore delle piccole e medie imprese (RU 2007 73). Nuovo testo giusta il n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
-[^15]: Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 7).
-[^16]: Introdotto dal n. I dell’O del 6 dic. 2019, in vigore dal 1° feb. 2020 (RU 2019 4733).
+[^13]: Introdotta dalla cifra III n. 3 dell’O del 10 mar. 2006 (RU 2006 1089). Abrogata dall’all. 3 n. 5 dell’O del 30 giu. 2010, con effetto dal 1° ago. 2010 (RU 2010 3175).
+[^14]: Introdotta dall’O del 8 dic. 2006 sul coordinamento della politica della Confederazione in favore delle piccole e medie imprese (RU 2007 73). Nuovo testo giusta la cifra I n. 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
+[^15]: Introdotto dalla cifra I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 7).
+[^16]: Introdotto dalla cifra I dell’O del 6 dic. 2019, in vigore dal 1° feb. 2020 (RU 2019 4733).
 [^17]: RS 930.31
-[^18]: Introdotto dal n. I dell’O del 15 mar. 2024, in vigore dal 1° ott. 2024 al 20 set. 2034 (RU 2024 121).
+[^18]: Introdotto dalla cifra I dell’O del 15 mar. 2024, in vigore dal 1° ott. 2024 al 20 set. 2034 (RU 2024 121).
 [^19]: O del 12 dic. 1977 su la cooperazione allo sviluppo e l’aiuto umanitario internazionali (RS 974.01). O del 19 dic. 2018 concernente la cooperazione con gli Stati dell’Europa dell’Est (RS 974.11). O del 14 ago. 1991 sull’attuazione di programmi e progetti ecologici d’importanza globale nei Paesi in sviluppo (RS 172.018).
 [^20]: Introdotto dall’all. 3 n. 5 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
 [^21]: Introdotto dall’all. 3 n. 5 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-[^22]: Nuovo testo giusta il n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
-[^23]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5391).
-[^24]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5391).
-[^25]: RS 910.1
-[^26]: RS 915.7
-[^27]: Nuovo testo giusta l’art. 14 cpv. 2 dell’O del 23 mag. 2012 concernente la ricerca agronomica, in vigore dal 1° gen. 2013 (RU 2012 3431).
-[^28]: Abrogato dall’all. 3 n. 5 dell’O del 30 giu. 2010, con effetto dal 1° ago. 2010 (RU 2010 3175).
-[^29]: RS 232.16
-[^30]: Abrogato dal n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 1° gen. 2013 (RU 2012 3631).
-[^31]: LF del 17 giu. 2016 sull’approvvigionamento del Paese (RS 531); O del 10 mag. 2017 sull’approvvigionamento economico del Paese (RS 531.11).
-[^32]: RS 101
-[^33]: Nuovo testo giusta il n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
-[^34]: Abrogato dal n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 1° gen. 2013 (RU 2012 3631).
-[^35]: Introdotto dal n. I dell’O del 7 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4573).
-[^36]: RS 824.0
-[^37]: LF del 20 dic. 1985 sulla sorveglianza dei prezzi (RS 942.20).
-[^38]: LF del 5 ott. 1990 sull’informazione dei consumatori (RS 944.0).
-[^39]: Abrogato dal n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 1° gen. 2013 (RU 2012 3631).
-[^40]: Abrogato dal n. I dell’O del 7 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4573).
-[^41]: LF del 6 ott. 1995 sul mercato interno (RS 943.02). LF del 6 ott. 1995 sui cartelli (RS 251).
-[^42]: Introdotto dal n. I dell’O del 10 mar. 2006 (RU 2006 1067). Abrogato dall’all. 3 n. 5 dell’O del 30 giu. 2010, con effetto dal 1° ago. 2010 (RU 2010 3175).
-[^43]: LF del 6 ott. 1995 sul mercato interno (RS 943.02). LF del 6 ott. 1995 sui cartelli (RS 251). LF del 21 dic. 1948 sulla navigazione aerea (RS 748.0).
-[^44]: Introdotto dal n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
-[^45]: RS 414.110
-[^46]: RS 414.110.3
-[^47]: Introdotto dal n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
+[^22]: Nuovo testo giusta la cifra I n. 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
+[^23]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5391).
+[^24]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5391).
+[^25]: Nuovo testo giusta l’art. 17 dell’O del 6 nov. 2024 concernente la ricerca agronomica, in vigore dal 1° gen. 2025 (RU 2024 652).
+[^26]: Abrogato dall’all. 3 n. 5 dell’O del 30 giu. 2010, con effetto dal 1° ago. 2010 (RU 2010 3175).
+[^27]: RS 232.16
+[^28]: Abrogato dalla cifra I n. 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 1° gen. 2013 (RU 2012 3631).
+[^29]: LF del 17 giu. 2016 sull’approvvigionamento del Paese (RS 531); O del 10 mag. 2017 sull’approvvigionamento economico del Paese (RS 531.11).
+[^30]: RS 101
+[^31]: Nuovo testo giusta la cifra I n. 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
+[^32]: Abrogato dalla cifra I n. 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 1° gen. 2013 (RU 2012 3631).
+[^33]: Introdotto dalla cifra I dell’O del 7 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4573).
+[^34]: RS 824.0
+[^35]: LF del 20 dic. 1985 sulla sorveglianza dei prezzi (RS 942.20).
+[^36]: LF del 5 ott. 1990 sull’informazione dei consumatori (RS 944.0).
+[^37]: Abrogato dalla cifra I n. 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 1° gen. 2013 (RU 2012 3631).
+[^38]: Abrogato dalla cifra I dell’O del 7 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4573).
+[^39]: LF del 6 ott. 1995 sul mercato interno (RS 943.02). LF del 6 ott. 1995 sui cartelli (RS 251).
+[^40]: Introdotto dalla cifra I dell’O del 10 mar. 2006 (RU 2006 1067). Abrogato dall’all. 3 n. 5 dell’O del 30 giu. 2010, con effetto dal 1° ago. 2010 (RU 2010 3175).
+[^41]: LF del 6 ott. 1995 sul mercato interno (RS 943.02). LF del 6 ott. 1995 sui cartelli (RS 251). LF del 21 dic. 1948 sulla navigazione aerea (RS 748.0).
+[^42]: Introdotto dalla cifra I n. 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
+[^43]: RS 414.110
+[^44]: RS 414.110.3
+[^45]: Introdotto dalla cifra I n. 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
+[^46]: RS 414.110
+[^47]: Introdotto dalla cifra I n. 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
 [^48]: RS 414.110
-[^49]: Introdotto dal n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
-[^50]: RS 414.110
-[^51]: Originario art. 15a. Introdotto dall’all. 3 n. 5 dell’O del 30 giu. 2010 (RU 2010 3175). Nuovo testo giusta l’all. n. 2 dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
-[^52]: RS 420.1
-[^53]: RS 420.2
-[^54]: Originario art. 15a poi 15b. Introdotto dall’all. n. 1 dell’O del 14 set. 2005 sull’IUFFP, in vigore dal 1° gen. 2007 (RU 2005 4607).
-[^55]: [RU 2005 4607; 2009 5933; 2016 575; 2017 3539. RU 2021 405 art. 5 cpv. 1]. Vedi ora l’O del 18 giu. 2021 sulla SUFFP (RS 412.106.1).
-[^56]: Originario art. 15b poi 15c. Introdotto dall’art. 30 n. 1 dell’O del 25 ott. 2006 concernente l’Assicurazione svizzera contro i rischi delle esportazioni, in vigore dal 1° gen. 2007 (RU 2006 4403).
-[^57]: RS 946.10
-[^58]: Originario art. 15d. Introdotto dall’all. 3 n. 5 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-[^59]: RS 935.21
-[^60]: Originario art. 15e. Introdotto dall’all. 3 n. 5 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-[^61]: RS 935.12
-[^62]: Introdotto dal n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
-[^63]: RS 974.01
-[^64]: [CS 1 396; RU 1948 119]
-[^65]: [RU 1992 1506]
-[^66]: Le mod. possono essere consultate alla RU 1999 2179.
+[^49]: Originario art. 15a. Introdotto dall’all. 3 n. 5 dell’O del 30 giu. 2010 (RU 2010 3175). Nuovo testo giusta l’all. n. 2 dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
+[^50]: RS 420.1
+[^51]: RS 420.2
+[^52]: Originario art. 15a poi 15b. Introdotto dall’all. n. 1 dell’O del 14 set. 2005 sull’IUFFP, in vigore dal 1° gen. 2007 (RU 2005 4607).
+[^53]: [RU 2005 4607; 2009 5933; 2016 575; 2017 3539. RU 2021 405 art. 5 cpv. 1]. Vedi ora l’O del 18 giu. 2021 sulla SUFFP (RS 412.106.1).
+[^54]: Originario art. 15b poi 15c. Introdotto dall’art. 30 n. 1 dell’O del 25 ott. 2006 concernente l’Assicurazione svizzera contro i rischi delle esportazioni, in vigore dal 1° gen. 2007 (RU 2006 4403).
+[^55]: RS 946.10
+[^56]: Originario art. 15d. Introdotto dall’all. 3 n. 5 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^57]: RS 935.21
+[^58]: Originario art. 15e. Introdotto dall’all. 3 n. 5 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^59]: RS 935.12
+[^60]: Introdotto dalla cifra I n. 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti) (RU 2012 3631). Nuovo testo giusta la cifra II dell’O del 27 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 737).
+[^61]: RS 974.4
+[^62]: [CS 1 396; RU 1948 119]
+[^63]: [RU 1992 1506]
+[^64]: Le mod. possono essere consultate alla RU 1999 2179.

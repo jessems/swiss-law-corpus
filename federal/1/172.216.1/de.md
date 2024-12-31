@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/344"
 title: "Organisationsverordnung vom 14. Juni 1999 für das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (OV-WBF)"
 short: "OV-WBF"
 lang: "de"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20241001/de/xml/fedlex-data-admin-ch-eli-cc-1999-344-20241001-de-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1999-344-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Organisationsverordnung <br>für das Eidgenössische Departement <br>für Wirtsc
 
 (OV–WBF)[^1]
 
-vom 14. Juni 1999 (Stand am 1. Oktober 2024)
+vom 14. Juni 1999 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -144,7 +144,7 @@ Das BLW verfolgt insbesondere folgende Ziele:
 - a. Es setzt sich im binnen- und aussenwirtschaftlichen Bereich für eine multifunktionale Landwirtschaft ein, die einen wesentlichen Beitrag leistet zur sicheren Versorgung der Bevölkerung mit Nahrungsmitteln, zur Erhaltung der natürlichen Lebensgrundlagen, zur Pflege der Kulturlandschaft und zur dezentralen Besiedlung des Landes.
 - b.[^22] Es schafft und sichert günstige Rahmenbedingungen für die Produktion und den Absatz landwirtschaftlicher Erzeugnisse im In- und Ausland, für ökologische Leistungen der Landwirtschaft mittels einer umweltverträglichen Bewirtschaftung, für eine sozialverträgliche Entwicklung der Landwirtschaft sowie für ein bäuerliches Grundeigentum.
 
-<sup>3</sup> Dem BLW ist Agroscope unterstellt. Agroscope ist das Kompetenzzentrum des Bundes im Bereich der Forschung für die Land- und Ernährungswirtschaft. Sie unterstützt die Landwirtschaft im Bestreben, qualitativ hochwertige und wettbewerbsfähige Produkte im Einklang mit dem Prinzip der nachhaltigen Entwicklung zu erzeugen. Ihre Organisation und ihre Aufgaben sind in den Artikeln 114 und 115 des Landwirtschaftsgesetzes vom 29. April 1998[^23] und in der Verordnung vom 23. Mai 2012[^24] über die landwirtschaftliche Forschung geregelt.[^25]
+<sup>3</sup> Dem BLW unterstellt ist die landwirtschaftliche Forschungsanstalt Agroscope. Agroscope ist das Kompetenzzentrum des Bundes im Bereich der Forschung für die Land- und Ernährungswirtschaft. Sie unterstützt die Landwirtschaft im Bestreben, qualitativ hochwertige und wettbewerbsfähige Produkte im Einklang mit dem Prinzip der nachhaltigen Entwicklung zu erzeugen. Ihre Organisation und ihre Aufgaben sind in den Artikeln 114 und 115 des Landwirtschaftsgesetzes vom 29. April 1998[^23] und in der Verordnung vom 6. November 2024[^24] über die landwirtschaftliche Forschung geregelt.[^25]
 
 <sup>4</sup> …[^26]
 
@@ -279,9 +279,7 @@ Organisation und Aufgaben der Schweizerischen Gesellschaft für Hotelkredit (SGH
 
 ###### Art. 15i[^60] SIFEM AG
 
-<sup>1</sup> Die SIFEM AG ist eine Aktiengesellschaft des Bundes unter privatem Recht. Als Entwicklungsfinanzierungsgesellschaft investiert sie in lokale oder regionale Fonds zugunsten von KMU in Entwicklungs- und Schwellenländern.
-
-<sup>2</sup> Aufgaben und Organisation der SIFEM AG sind in der Verordnung vom 12. Dezember 1977[^61] über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe geregelt.
+Aufgaben und Organisation der SIFEM AG sind im SIFEM-Gesetz vom 14. Juni 2024[^61] geregelt.
 
 # 4. Kapitel: Schlussbestimmungen
 
@@ -328,7 +326,7 @@ Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 [^22]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5391).
 [^23]: SR 910.1
 [^24]: SR 915.7
-[^25]: Fassung gemäss Art. 14 Abs. 2 der V vom 23. Mai 2012 über die landwirtschaftliche Forschung, in Kraft seit 1. Jan. 2013 (AS 2012 3431).
+[^25]: Fassung gemäss Art. 17 der V vom 6. Nov. 2024 über die landwirtschaftliche Forschung, in Kraft seit 1. Jan. 2025 (AS 2024 652).
 [^26]: Aufgehoben durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, mit Wirkung seit 1. Aug. 2010 (AS 2010 3175).
 [^27]: SR 232.16
 [^28]: Aufgehoben durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
@@ -363,8 +361,8 @@ Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 [^57]: SR 935.21
 [^58]: Urspünglich 15e. Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
 [^59]: SR 935.12
-[^60]: Eingefügt durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3631).
-[^61]: SR 974.01
+[^60]: Eingefügt durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente) (AS 2012 3631). Fassung gemäss Ziff. II der V vom 27. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 737).
+[^61]: SR 974.4
 [^62]: [BS 1 423; AS 1948 123]
 [^63]: [AS 1992 1506]
 [^64]: Die Änderungen können unter AS 1999 2179 konsultiert werden.
