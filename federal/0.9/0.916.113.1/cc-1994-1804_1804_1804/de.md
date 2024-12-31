@@ -4,8 +4,8 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Internationales Zucker-Übereinkommen von 1992 vom 20. März 1992 (mit Anhang)"
 lang: "de"
-version: "2024-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20240913/de/xml/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20240913-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20250101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 27. Januar 1994
 
 Endgültig in Kraft getreten für die Schweiz am 10. Dezember 1996
 
-(Stand am 13. September 2024)
+(Stand am 1. Januar 2025)
 
 # Kapitel I Ziele des Übereinkommens
 
@@ -591,5 +591,5 @@ Panama
 [^2]: AS 1991 454
 [^3]: [AS 1991 454]
 [^4]: [AS 1991 454]
-[^5]: Verlängert vom Internationalen Zuckerrat bis 31. Dez. 1997 mit der Resolution vom 1. Dez. 1995 (AS 1996 1116), bis 31. Dez. 1999 mit der Resolution vom 29. Mai 1997 (AS 1997 2450), bis 31. Dez. 2001 mit der Resolution vom 27. Mai 1999 (AS 1999 2513), bis 31. Dez. 2003 mit der Resolution vom 30. Mai 2001 (AS 2001 2746), bis 31. Dez. 2005 mit der Resolution vom 29. Mai 2003 (AS 2003 2451), bis 31. Dez. 2007 mit der Resolution vom 26. Mai 2005 (AS 2005 2643), bis 31. Dez. 2011 mit der Resolution vom 28. Mai 2009 (AS 2009 3435), bis 31. Dez. 2013 mit der Resolution vom 2. Juni 2011 (AS 2013 197), bis 31. Dez. 2015 mit der Resolution vom 6. Juni 2013 (AS 2013 2105), bis 31. Dez. 2017 mit der Resolution vom 25. Juni 2015 (AS 2015 2643), bis 31. Dez. 2019 mit der Resolution vom 1. Dez. 2017 (AS 2017 7767), bis 31. Dez. 2021 mit der Resolution vom 19. Juli 2019 (AS 2019 2625), bis 31. Dez. 2023 mit der Resolution vom 26. Nov. 2021 (AS 2021 817) und bis 31. Dez. 2024 mit der Resolution vom 24. Nov. 2023 (AS 2023 796).
+[^5]: Verlängert vom Internationalen Zuckerrat bis 31. Dez. 1997 mit der Resolution vom 1. Dez. 1995 (AS 1996 1116), bis 31. Dez. 1999 mit der Resolution vom 29. Mai 1997 (AS 1997 2450), bis 31. Dez. 2001 mit der Resolution vom 27. Mai 1999 (AS 1999 2513), bis 31. Dez. 2003 mit der Resolution vom 30. Mai 2001 (AS 2001 2746), bis 31. Dez. 2005 mit der Resolution vom 29. Mai 2003 (AS 2003 2451), bis 31. Dez. 2007 mit der Resolution vom 26. Mai 2005 (AS 2005 2643), bis 31. Dez. 2011 mit der Resolution vom 28. Mai 2009 (AS 2009 3435), bis 31. Dez. 2013 mit der Resolution vom 2. Juni 2011 (AS 2013 197), bis 31. Dez. 2015 mit der Resolution vom 6. Juni 2013 (AS 2013 2105), bis 31. Dez. 2017 mit der Resolution vom 25. Juni 2015 (AS 2015 2643), bis 31. Dez. 2019 mit der Resolution vom 1. Dez. 2017 (AS 2017 7767), bis 31. Dez. 2021 mit der Resolution vom 19. Juli 2019 (AS 2019 2625), bis 31. Dez. 2023 mit der Resolution vom 26. Nov. 2021 (AS 2021 817), bis 31. Dez. 2024 mit der Resolution vom 24. Nov. 2023 (AS 2023 796) und bis 31. Dez. 2026 mit der Resolution vom 29. Nov. 2024 (AS 2024 764).
 [^6]: [AS 1991 454]
