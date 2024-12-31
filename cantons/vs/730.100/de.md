@@ -1,1440 +1,1234 @@
 ---
 jurisdiction: "VS"
 number: "730.100"
-title: "Verordnung betreffend die rationelle Energienutzung in Bauten und Anlagen"
+title: "Energieverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/244283/de"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/730.100/versions/3513/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19272"
-format: "pdf"
+format: "lexwork"
 ---
 
 730.100
 
-Verordnung
-betreffend die rationelle Energienutzung in
-Bauten und Anlagen
-(VREN)
-vom 09.02.2011 (Stand 01.01.2023)
+Energieverordnung
+
+(kEnV)
+
+vom 20.03.2024 (Stand 01.01.2025)
 
 Der Staatsrat des Kantons Wallis
-eingesehen das Energiegesetz vom 15. Januar 2004 (kEnG);
-eingesehen das Baugesetz vom 15. Dezember 2016 (BauG), insbesondere
-Artikel 4 Absatz 2;
-auf Antrag des für die Energie zuständigen Departements, *
+
+eingesehen Artikel 57 Absatz 2 der Kantonsverfassung;
+
+eingesehen Artikel 6 Absatz 3 des Energiegesetzes vom 8. September 2023 (kEnG);
+
+auf Antrag des für die Energie zuständigen Departements,
+
 verordnet:
 
-1 Allgemeines
-Art. 1
+# 1 Allgemeines
 
-Ziele
+###### Art. 1 Gegenstand
 
-Die vorliegende Verordnung legt die Anforderungen betreffend einer
-wirtschaftlichen und rationellen Energienutzung, sowie der Nutzung von erneuerbaren Energien fest. Die Verordnung betrifft sowohl die Planung, die
-Realisierung sowie den Betrieb von Gebäuden, Anlagen und ihren technischen Installationen.
-1
+<sup>1</sup> Die vorliegende Verordnung enthält die Ausführungsbestimmungen zum kantonalen Energiegesetz.
 
-Art. 2
+<sup>2</sup> Sie legt die Ziele fest und regelt insbesondere:
 
-Zuständigkeit
+- a) die wirtschaftlichen Berechnungen und die externen Kosten;
+- b) die Ausnahmen;
+- c) die Energieplanung;
+- d) die Energieversorgung;
+- e) die sparsame und effiziente Nutzung von Energie;
+- f) die Anforderungen an die Deckung des Wärmebedarfs und die Eigenstromerzeugung bei neuen und bestehenden Gebäuden;
+- g) die Vorbildfunktion der öffentlichen Verwaltung;
+- h) die Grossverbraucher: Gebäude und Prozesse;
+- i) die Finanzhilfen und die Fördermassnahmen.
 
-Die zuständigen Behörden im öffentlichen Baurecht stellen den Vollzug der
-vorliegenden Verordnung sicher.
-1
+###### Art. 2 Begriffe
 
-Das für die Energie zuständige Departement, über seine Dienststelle für
-Energie und Wasserkraft (nachfolgend: Dienststelle):
-2
+<sup>1</sup> Primärenergien sind natürlich vorkommende Energieressourcen. Sie können in erneuerbare und nicht erneuerbare Energieressourcen eingeteilt werden.
 
-a)
-b)
+<sup>2</sup> Erneuerbare Energieressourcen sind:
 
-übt die Aufsicht über den Vollzug dieser Verordnung aus;
-ist für die Ausnahmebewilligungen dieser Verordnung zuständig.
+- a) die Sonnenenergie;
+- b) die Wasserkraft;
+- c) die Windenergie;
+- d) die Biomasse (Holz, organisches Material wie Grünabfälle, Dünger aus der Landwirtschaft oder Klärschlamm usw.);
+- e) die Geothermie;
+- f) die Umweltwärme.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>3</sup> Nicht erneuerbare Energieressourcen sind:
 
-1
+- a) das Erdöl;
+- b) das Erdgas;
+- c) das Uran;
+- d) die Kohle.
 
-730.100
-Die Dienststelle welche für den Bau und den Unterhalt des Immobilienparks des Kantons Wallis zuständig ist, ist verantwortlich für die Einhaltung
-von energietechnischen Anforderungen und erhöhten oder zumindest gleichwertigen Komfortanforderungen gemäss Minergie-Standard, dies für alle Gebäude in welchen der Kanton als Eigentümer auftritt oder als Eigentumer ein
-Grundstück im Baurecht zur Verfügung stellt.
-3
+<sup>4</sup> Sekundärenergien werden durch die Umwandlung von Primärenergie gewonnen. Dazu gehören Strom, Biogas, Synthesegas (Wasserstoff, Methan, usw.), synthetische Flüssigbrennstoffe, Fernwärme und raffinierte Erdölprodukte. Gewisse Sekundärenergien können je nach der zu ihrer Erzeugung verwendeten Primärenergie aus erneuerbaren oder nicht erneuerbaren Quellen stammen.
 
-Art. 3
-1
+<sup>5</sup> Im Sinne dieser Verordnung bedeuten:
 
-Geltungsbereich
+- a) erneuerbare und einheimische Energieressourcen: die im Kanton Wallis verfügbaren erneuerbaren Energieressourcen;
+- b) Abwärme: nach dem Stand der Technik nicht vermeidbare Wärmeverluste, die aus Energieumwandlungsprozessen oder aus chemischen Prozessen, beispielsweise in Kehrichtverbrennungsanlagen (KVA), entstehen, ausgenommen Heizwärme aus Anlagen, welche die gekoppelte Produktion von elektrischer und thermischer Energie als primäre und gleichrangige Ziele haben;
+- c) Energiekonzept: das Ergebnis eines systematischen Vorgehens, einschliesslich der Ausarbeitung von Varianten, welches darauf abzielt, den Energiebedarf eines Gebäudes und seiner Anlagen zu begrenzen und den Einsatz nicht erneuerbarer Energien zu minimieren. Es beruht auf der Entwicklung eines kohärenten architektonischen und technischen Konzepts, das auf den Bedürfnissen der Nutzer und den Möglichkeiten und Einschränkungen der Projektumgebung basiert;
+- d) Umweltwärme: die verfügbare Wärme, in der Luft, in Oberflächengewässern und im Erdreich.
 
-Die Anforderungen dieser Verordnung gelten bei:
+###### Art. 3 Ziele
 
-a)
-b)
+<sup>1</sup> Bis 2035 werden die folgenden Ziele verfolgt:
 
-c)
+- a) der Endenergieverbrauch pro Einwohner ist gegenüber 2000 um 43 Prozent zu senken, ohne Berücksichtigung des Verbrauchs der Grossindustrie;
+- b) der Stromverbrauch pro Einwohner ist gegenüber 2000 um 13 Prozent zu senken ohne Berücksichtigung des Verbrauchs der Grossindustrie;
+- c) die 10-jährige durchschnittliche Stromerzeugung aus Wasserkraft soll netto 9’750 GWh/a betragen;
+- d) die Stromerzeugung aus erneuerbaren Energien (ohne Wasserkraft) soll 1’300 GWh/a betragen;
+- e) die Produktion von Wärme aus erneuerbaren Energien und die Verwertung von Abwärme soll 1’050 GWh/a betragen;
+- f) die Produktion von erneuerbaren Energien in Walliser Hand (privat und öffentlich) soll 60 Prozent des Energieverbrauchs des Kantons decken, wobei der Verbrauch der Grossindustrie berücksichtigt wird.
 
-d)
-e)
+<sup>2</sup> Bis 2040 soll gegenüber 2020 eine durchschnittliche zusätzliche Wasserkraftproduktion in den Wintermonaten von 1'200 GWh/a erreicht werden.
 
-Neubauten und Anlagen, welche beheizt, belüftet, gekühlt oder befeuchtet werden;
-Umbauten und Umnutzungen von bestehenden Gebäuden und Anlagen, welche beheizt, belüftet, gekühlt oder befeuchtet werden, auch
-wenn diese Massnahmen baurechtlich nicht bewilligungspflichtig sind;
-Neuinstallationen haustechnischer Anlagen zur Aufbereitung und Verteilung von Wärme, Kälte, Warmwasser und Raumluft, auch wenn diese Massnahmen baurechtlich nicht bewilligungspflichtig sind;
-Erneuerung, Umbau oder Änderung technischer Anlagen, auch wenn
-diese Massnahmen baurechtlich nicht bewilligungspflichtig sind;
-Beleuchtungsanlagen in Grossbauten.
+###### Art. 4 Wirtschaftliche Berechnung und externe Kosten
 
-Die Realisierung von Anbauten und neubauartigen Umbauten, wie zum
-Beispiel Auskernungen, Räumung von internen Wänden und Böden, oder
-ähnliche Arbeiten, gelten als Neubauten und haben die Anforderungen für
-Neubauten zu erfüllen. Die vorliegende Bestimmung gilt nicht bei Bagatellfällen.
-2
+<sup>1</sup> Bei Variantenstudien, in denen verschiedene Energielösungen (Gebäudehüllen und/oder technische Anlagen usw.) verglichen werden, müssen die Berechnungen der Wirtschaftlichkeit über die Lebensdauer der verschiedenen Varianten die externen Energiekosten einschliessen.
 
-Die zuständige Behörde kann die Anforderungen in den Fällen von Absatz
-1 Buchstaben b bis e reduzieren, wenn dadurch ein öffentliches Interesse
-besser geschützt werden kann.
-3
+<sup>2</sup> Für die wirtschaftlichen Berechnungen gilt die Norm SIA 480.
 
-Art. 4
+<sup>3</sup> Die externen Kosten der Nutzung von Energieträgern für wirtschaftliche Berechnungen werden von der für Energie zuständigen Dienststelle (nachstehend: Dienststelle) in regelmässigen Abständen veröffentlicht.
 
-Begriffsdefinitionen
+<sup>4</sup> Steuern, die der Bund für Energie- oder Klimaschutzzwecke auf Energieträger erhebt, gelten als in den externen Kosten enthalten, solange sie nicht höher sind als diese. Dies betrifft insbesondere die CO<sub>2</sub>-Abgabe oder den Zuschlag auf die Stromübertragungskosten.
 
-Die Begriffsdefinitionen von Artikel 1 der Energieverordnung des Bundes
-vom 7. Dezember 1998 und jene von Ziffer 1 "Verständigung" der Norm SIA
-380/1 "Thermische Energie im Hochbau" sind gültig, soweit sie in der vorliegenden Verordnung analog verwendet sind.
-1
+###### Art. 5 Ausnahmen
 
-2
+<sup>1</sup> Das Ausnahmegesuch ist an die für die Baubewilligung zuständige Behörde oder, falls eine solche nicht vorhanden ist, an die Dienststelle zu richten.
 
-730.100
-2
+<sup>2</sup> Es ist schriftlich einzureichen und unter Angabe allfälliger Beweismittel zu begründen.
 
-Des weiteren bedeuten in dieser Verordnung:
+<sup>3</sup> Als persönliche Situation einer natürlichen Person oder einer juristischen Person gelten grundsätzlich alle Umstände, die im konkreten Einzelfall eine vom Gesetz vorgeschriebene Massnahme als unzumutbar, unverhältnismässig oder unangemessen erscheinen lassen.
 
-a)
+<sup>4</sup> Die finanzielle Situation gilt namentlich als Grund für eine Ausnahme, wenn die erforderliche Investition zu einer übermässigen Verschuldung führt oder die Person keine Bankfinanzierung erhalten kann.
 
-b)
+<sup>5</sup> Bei der Bewertung der Gebäudesituation werden kurzfristige Projekte (eine grössere Sanierung, eine Erweiterung oder der Abriss des Gebäudes usw.) betrachtet, die innerhalb von 5 Jahren umgesetzt werden.
 
-c)
+# 2 Energieplanung
 
-d)
+###### Art. 6 Energiekataster
 
-e)
+<sup>1</sup> Das Energiekataster ersetzt nicht die Kataster der Gemeinden oder von Akteuren im Energiebereich.
 
-f)
+<sup>2</sup> Es wird in einer Form präsentiert, die geeignet ist, allgemeine Informationen zu liefern. Es ist nicht dazu gedacht, die genaue Lage der Energieinfrastrukturen anzugeben.
 
-Baute/Gebäude: im Erdboden eingelassene oder darauf stehende,
-künstlich geschaffene, auf Dauer angelegte bauliche Einrichtung, die
-einen Raum zum Schutze von Menschen und Sachen gegen äussere,
-namentlich atmosphärische Einflüsse mehr oder weniger vollständig
-abschliesst. Darunter fallen auch Fahrnisbauten, sofern sie über einen
-längeren Zeitraum ortsfest verwendet werden;
-Anlage: Künstlich geschaffene und auf Dauer angelegte Einrichtung,
-die in fester Beziehung zum Erdboden steht und keine Baute darstellt,
-wie bespielsweise: Rampen, Parkplätze, Sportplätze, Schiessplätze,
-Seilbahnen, usw.;
-Ausstattungen und Ausrüstungen/Haustechnische Anlagen: Energierelevante Installationen, die im Zusammenhang mit einer Baute oder Anlage stehen, wie beispielsweise: Heizkessel, Lüftungsanlagen, usw.;
-Von einem Umbau betroffen: ein Bauteil gilt als "von einem Umbau
-betroffen", wenn an ihm mehr als blosse Oberflächen-Auffrischungsoder Reparaturarbeiten vorgenommen werden;
-Von einer Änderung betroffen: eine haustechnische Anlage gilt als
-"von einer Änderung betroffen" wenn an ihr Arbeiten oder Einstellungen vorgenommen werden, welche über die Unterhalts- und Wartunsarbeiten oder Reparaturen gehen;
-Von einer Umnutzung betroffen: ein Bauteil gilt als "von einer Umnutzung betroffen", wenn daran durch die Umnutzung die Temperaturdifferenz aufgrund der Standardnutzung verändert wird (SIA 380/1).
+###### Art. 7 Kommunale oder interkommunale Energieplanung
 
-Art. 5
+<sup>1</sup> Die kommunale oder interkommunale Energieplanung ist ein Dokument von strategischer Bedeutung. Die Gemeinden können Teile davon verbindlich machen, indem sie diese in ihre Reglemente aufnehmen.
 
-Anrechnung von erneuerbarer Energie
+<sup>2</sup> Sie umfasst insbesondere:
 
-Im Sinne der vorliegenden Verordnung, kann die thermische oder elektrische Energie welche von erneuerbarer Quelle stammt, nur als erneuerbare
-Energie angerechnet werden, falls sie direkt auf dem betreffenden Gelände
-produziert wird, oder falls sie von einem Fernwärmenetz geliefert wird.
-1
+- a) eine räumliche Energieplanung;
+- b) Vorschläge zu organisatorischen Massnahmen im Zusammenhang mit kommunalen Aktivitäten;
+- c) Vorschläge zu finanziellen Massnahmen zur Beschleunigung der Energiewende;
+- d) Vorschläge für Bestimmungen, die in spezifische Verordnungen (z. B. über Fördermassnahmen für die effiziente Energienutzung und erneuerbare Energien) oder in Raumplanungsinstrumente (ZNP, KBZR, SNP, usw.) aufgenommen werden sollen, wenn die Massnahmen lokal begrenzte territoriale Auswirkungen haben.
 
-Art. 6
+<sup>3</sup> Die Planung zeigt mögliche Interessenkonflikte zwischen energiepolitischen Zielen und Zielen zum Schutz anderer Interessen auf.
 
-Stand der Technik
+<sup>4</sup> Das für Energie zuständige Departement (nachstehend: Departement) stellt den Gemeinden ein Beispiel für die kommunale Energieplanung zur Verfügung.
 
-Die gemäss der vorliegenden Verordnung notwendigen energetischen und
-raumlufthygienischen Massnahmen sind nach dem Stand der Technik zu
-planen und auszuführen.
-1
+###### Art. 8 Räumliche Energieplanung
 
-3
+<sup>1</sup> Die räumliche Energieplanung umfasst:
 
-730.100
-Soweit Gesetz und Verordnung nichts anderes bestimmen, gelten als
-Stand der Technik die Anforderungen und Rechenmethoden der geltenden
-Normen und Empfehlungen der Fachorganisationen und der Konferenz
-Kantonaler Energiedirektoren (EnDK) oder der Konferenz Kantonaler Energiefachstellen (EnFK).
-2
+- a) eine Diagnose, die auf der grafischen und kartografischen Erstellung der lokalen Energiesituation basiert, mit der Identifizierung des aktuellen Energieverbrauchs nach Energieträgern, der bestehenden und geplanten Infrastruktur (Gas, Fernwärme, usw.) und des Potenzials an erneuerbaren Energien und Abwärme, die lokal genutzt und verwertet werden können;
+- b) Szenarien, die auf einer Bewertung des zukünftigen Verbrauchs basieren, der mit dem lokal ermittelten Energieerzeugungs- und -verwertungspotenzial in Beziehung gesetzt wird; ein Vergleich der Leistungen der verschiedenen Szenarien, zumindest im Hinblick auf die Energieeffizienz und den Anteil erneuerbarer Energien, ist erforderlich;
+- c) Empfehlungen, fundiert auf der Grundlage des Szenarienvergleichs.
 
-Die Dienststelle erstellt eine Liste der wichtigsten Normen und Empfehlungen.
-3
+<sup>2</sup> Für ihr gesamtes Gebiet oder einen Teil davon können die Gemeinden in spezifischen Reglementen oder in den Instrumenten der Raumplanung (ZNP, KBZR, SNP, usw.) besondere Energieanforderungen einführen, insbesondere:
 
-Im Falle einer Revision oder Anpassung der gültigen Normen und Empfehlungen durch die Fachorganisationen, kann die Dienststelle eine Übergangszeit bis zur Anwendung der neuen Bestimmungen festlegen.
-4
+- a) die Verwendung oder das Verbot eines bestimmten Energieträgers;
+- b) höhere Anforderungen an die effiziente Energienutzung und die Nutzung erneuerbarer Energien;
+- c) Anschluss von Gebäuden an ein Fernwärme- oder Fernkältenetz, das hauptsächlich durch erneuerbare Energien und/oder Abwärme gespeist wird, einschliesslich Wärme aus Wärme-Kraft-Kopplungsanlagen.
 
-Art. 7
+<sup>3</sup> Werden in einem spezifischen Reglement besondere Energieanforderungen für bestimmte Gebiete eingeführt, werden diese Gebiete mit hinweisendem Charakter in die Zonennutzungsplanung übertragen, z. B. ein Gebiet mit Anschlusspflicht an eine gemeinsame Heizzentrale für eine Gruppe von Gebäuden oder ein Quartier.
 
-Ausnahmen
+###### Art. 9 Energiedaten
 
-Liegen ausserordentliche Verhältnisse vor und bedeutet die Einhaltung der
-Bestimmungen dieser Verordnung eine unverhältnismässige Härte, so kann
-die Dienststelle Ausnahmen von einzelnen Vorschriften gewähren, wenn dadurch keine öffentlichen Interessen verletzt werden.
-1
+<sup>1</sup> Die Dienststelle arbeitet für die Verarbeitung und Verwaltung der Energiedaten mit dem für die öffentliche Statistik zuständigen Amt zusammen.
 
-Vorbehältlich ausdrücklicher anderweitiger Regelung besteht kein Anspruch auf Gewährung von Ausnahmen.
-2
+<sup>2</sup> Sie arbeitet mit Berufsverbänden zusammen, deren Mitglieder Eigentümer von Energiedaten sind, um den Datenaustausch im Hinblick auf die Digitalisierung von Prozessen zu erleichtern.
 
-Die Behörde kann eine Ausnahmebewilligung an Bedingungen und Auflagen knüpfen. Die Ausnahmebewilligung kann befristet werden.
-3
+###### Art. 10 Umgang mit personenbezogenen Daten
 
-Das Gesuch um Erteilung einer Ausnahmebewilligung hat den Kriterien der
-Dienststelle zu entsprechen. Vom Gesuchsteller kann die Einreichung spezieller Nachweise verlangt werden, namentlich für Denkmalpflege, Bauphysik,
-usw.
-4
+<sup>1</sup> Die persönlichen Daten, die verarbeitet werden, werden innerhalb der Grenzen von Artikel 14 des Energiegesetzes (kEnG) behandelt. Dies aber nur, wenn die Notwendigkeit nachgewiesen wird und es in Übereinstimmung mit dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung (GIDA) erfolgt.
 
-Die wirtschaftlichen Aspekte werden insbesondere auf der Basis der Rentabilitätsrechnungen behandelt, welche die externen Kosten der Energie berücksichtigen. Ein Entscheid des Staatsrates legt regelmässig die Berechnungsmethoden und den Wert der externen Kosten fest.
-5
+<sup>2</sup> Personenbezogene Daten können bis zu 10 Jahre lang aufbewahrt werden.
 
-2 Gebäudehülle
-Art. 8
+<sup>3</sup> Die Authentizität, Zuverlässigkeit, Integrität und Nutzbarkeit der Daten wird sichergestellt, um den Datenschutz in angemessener Weise zu gewährleisten. Die eingesetzten technischen und organisatorischen Massnahmen werden regelmässig überprüft.
 
-Planung
+###### Art. 11 Datenübermittlung
 
-Innerhalb der architektonischen und städtebaulichen Grenzen werden die
-Gebäude so geplant, dass die Nutzung der passiven und aktiven Sonnenenergie begünstigt wird. Dies wird durch die Orientierung des Gebäudes, die
-Ver-teilung und der Anteil der verglasten Flächen, sowie durch die Wahl der
-Materialien realisiert.
-1
+<sup>1</sup> Der Verantwortliche für die Datenbearbeitung meldet dem Datenempfänger die Aktualität und Zuverlässigkeit der von ihm bekannt gegebenen Personendaten, sofern diese Informationen nicht aus den Daten selbst oder aus den Umständen hervorgehen.
 
-4
+<sup>2</sup> Die Dienststelle stellt im Rahmen eines Vertrags sicher, dass dieses Gesetz und die Datenschutzvorschriften vom Datenempfänger eingehalten werden.
 
-730.100
-Um die Installation einer Klimaanlage möglichst zu vermeiden oder ihren
-Energiekonsum so klein wie möglich zu halten sind Räume soweit möglich,
-durch geeignete Massnahmen an der Gebäudehülle, vor übermässiger Erwärmung durch Sonneneinstrahlung zu schützen.
-2
+<sup>3</sup> Die Daten werden auf sichere Weise übermittelt.
 
-Art. 9
+# 3 Energieversorgung
 
-Anforderungen und Nachweis winterlicher Wärmeschutz
+###### Art. 12 Kantonales Interesse an der Nutzung erneuerbarer und einheimischer Energiequellen
 
-Die Anforderungen an den Wärmeschutz von Gebäuden richten sich, ausser bei Kühlräumen sowie gewerblichen und landwirtschaftlichen Gewächshäusern und Traglufthallen, nach der Norm SIA 380/1.
-1
+<sup>1</sup> Als Anlagen von kantonalem Interesse gelten:
 
-Der Nachweis anhand der Systemanforderungen stützt sich auf die gegebenen Wetterdaten von:
-2
+- a) eine Wasserkraftanlage, die eine mittlere erwartete Produktion von mindestens 5 GWh pro Jahr verfügt;
+- b) eine Windkraftanlage oder ein Windpark, die/der mindestens 10 GWh pro Jahr produziert;
+- c) eine Photovoltaikanlage mit einer Leistung von mindestens 30 kWp;
+- d) ein Holz- oder Pelletsheizkessel, der mindestens 1 GWh Wärme pro Jahr erzeugt, sofern er sich in einer Höhenlage über 800 m.ü.M. befindet;
+- e) eine mit Holz befeuerte Wärmekraftkopplungsanlage mit einer Leistung von mindestens 3 MW und einem Gesamtwirkungsgrad (Strom und Wärme) von mindestens 75 Prozent, sofern sie sich in einer Höhenlage über 800 m.ü.M. befindet;
+- f) eine mit Holz betriebene Wärmeerzeugungsanlage gemäss Buchstaben d und e, die in einer Höhe von weniger als 800 m.ü.M. installiert wird, sofern sie ein Fernwärmenetz speist, das zu mindestens 75 Prozent aus erneuerbaren Energien besteht;
+- g) eine Wärmepumpe, die mindestens 0,1 GWh pro Jahr Wärme erzeugt;
+- h) eine thermische Solaranlage, die mindestens 0,05 GWh pro Jahr erzeugt;
+- i) eine Anlage zur Biogaserzeugung, die mindestens 1 GWh netto pro Jahr erzeugt und in das Gasnetz einspeist oder bei einer Verwertung am Produktionsstandort mit einem Gesamtwirkungsgrad (elektrisch und thermisch) von mindestens 75 Prozent. Die erzeugte Nettoenergiemenge berücksichtigt die Energie, die zur Erzeugung des Biogases verbraucht wird.
 
-a)
-b)
-c)
+<sup>2</sup> Auch wenn eine Heizungs- oder Stromerzeugungsanlage nicht die in Absatz 1 geforderte Grösse oder Bedeutung aufweist, kann der Staatsrat ihr ausnahmsweise ein kantonales Interesse zuerkennen, wenn die folgenden Bedingungen erfüllt sind:
 
-Sion für ein Gebäude auf einer Höhe unter 1'000 Meter;
-Montana oder Zermatt (gemäss der angemesseren Station) für eine
-Höhe zwischen 1'000 und 1'800 Meter;
-Grosser St. Bernhard für eine Höhe über 1'800 Meter.
+- a) sie trägt wesentlich zur Erreichung der Ziele des Gesetzes bei;
+- b) die Standortgemeinde dies durch ihren Gemeinderat beantragt.
 
-In besonderen Fällen und gestützt auf einen technischen Nachweis können
-sich die Forderungen und die Berechnungen des Heizwärmebedarfs auf
-andere angemessenere Klimadaten beziehen.
-3
+<sup>3</sup> Bei der Beurteilung des Gesuchs der Gemeinde berücksichtigt der Staatsrat mögliche alternative Standorte und deren Anzahl.
 
-4
+###### Art. 13 Abwärme bei Elektrizitätserzeugungsanlagen
 
-Der Heizwärmebedarf wird mit Hilfe einer anerkannten Software berechnet.
+<sup>1</sup> Unter landwirtschaftlicher Biomasse im Sinne von Artikel 22 Absatz 2 kEnG, versteht man die in einem landwirtschaftlichen Betrieb anfallenden Biomasseabfälle wie Gülle, Exkremente, Grünabfälle, usw.
 
-Der Systemnachweis für Umbauten und Umnutzungen hat alle Räume zu
-umfassen, die Bauteile aufweisen, die vom Umbau oder von der Umnutzung
-betroffen werden. Die vom Umbau oder der Umnutzung nicht betroffenen
-Räume können ebenfalls in den Systemnachweis einbezogen werden. Der
-Heizwärmebedarf darf den geforderten Grenzwert von einer früher erteilten
-Baubewilligung, direkt oder indirekt über Einzelanforderungen, nicht überschreiten.
-5
+<sup>2</sup> Stromerzeugende Anlagen, die mit Biomasse betrieben werden, die für die Energieerzeugung angebaut wird, sind nicht von der Pflicht zur Nutzung von Abwärme befreit.
 
-Art. 10
+###### Art. 14 Vergütung für Wärme und Synthesegas aus erneuerbaren Quellen
 
-Anforderungen und Nachweis sommerlicher Wärmeschutz
+<sup>1</sup> Die Beteiligung für die Amortisation des Netzes wird auf der Grundlage der durchschnittlichen Amortisation des Netzes und des Durchschnitts der vom Netzbetreiber über 5 Jahre verteilten Energie berechnet.
 
-Der sommerliche Wärmeschutz von Gebäuden ist im Sinne der Norm SIA
-382/1 nachzuweisen.
-1
+# 4 Sparsame und effiziente Energienutzung
 
-Bei gekühlten Räumen oder bei Räumen, bei welchen eine Kühlung notwendig oder erwünscht ist, sind die Anforderungen an den g-Wert, die
-Steuerung und die Windfestigkeit des Sonnenschutzes nach dem Stand der
-Technik einzuhalten.
-2
+## 4.1 Allgemeine Bestimmungen
 
-Bei den anderen Räumen sind die Anforderungen an den g-Wert des Sonnenschutzes nach dem Stand der Technik einzuhalten.
-3
+###### Art. 15 Kantonales Interesse an Energieeffizienz
 
-5
+<sup>1</sup> Als kantonales Interesse an der Energieeffizienz gelten alle Energiesparmassnahmen, die Folgendes ermöglichen:
 
-730.100
-Art. 11
+- a) den Energiebedarf um mindestens 100'000 kWh pro Jahr zu senken, wobei keine Bedingungen an den Prozentsatz der Senkung des Energiebedarfs gestellt werden dürfen;
+- b) den absoluten Energiebedarf um mindestens 10'000 kWh pro Jahr zu senken, vorausgesetzt, die Senkung des Bedarfs beträgt mindestens 30 Prozent pro 10'000 kWh pro Jahr;
+- c) den relativen Energiebedarf linear zwischen 10'000 und 100'000 kWh nach der Formel 1/3 [100 – (die absolute Einsparung / 1'000)] zu reduzieren.
 
-Kühlräume
+<sup>2</sup> In graficher Form stellt sich das kantonale Interesse an der Energieeffizienz wie folgt dar:
 
-Bei Kühlräumen, die auf weniger als 8°C gekühlt werden, darf der mittlere
-Wärmefluss durch die umschliessenden Bauteile pro Temperaturzone 5W/
-m² nicht überschreiten.
-1
+[Bild]
 
-Für die entsprechende Berechnung ist von der Auslegungstemperatur des
-Kühlraums einerseits und den folgenden Umgebungstemperaturen andererseits auszugehen:
-2
+<sup>3</sup> Die Stromeinsparung wird mit dem Faktor 2 gewichtet. So entspricht eine eingesparte kWh Strom bei der Anwendung von Absatz 1 eingesparten kWh.
 
-a)
-b)
-c)
+###### Art. 16 Stand der Technik
 
-in beheizten Räumen
-Auslegungstemperatur für die Heizung
-gegen Aussenklima
-20°C
-gegen Erdreich oder unbeheizte Räume
-10°C
+<sup>1</sup> Die in dieser Verordnung vorgeschriebenen energie- und raumlufthygienischen Massnahmen sind nach dem Stand der Technik zu planen und umzusetzen.
 
-Für Kühlräume mit weniger als 30m³ Nutzvolumen sind die Anforderungen
-auch erfüllt, wenn die umschliessenden Bauteile einen mittleren U-Wert von
-U kleiner oder gleich 0.15W/m²K einhalten.
-3
+<sup>2</sup> Ohne ausdrückliche anderslautende Vorschrift gelten als Stand der Technik die Anforderungen und Rechenmethoden der geltenden Normen und Empfehlungen der Fachorganisationen, der EnDK oder der EnFK. Bei Abweichungen entscheidet die Dienststelle.
 
-Art. 12
+<sup>3</sup> Die Dienststelle erstellt eine Liste der wichtigsten Normen und Empfehlungen.
 
-Gewächshäuser und beheizte Traglufthallen
+<sup>4</sup> Im Falle einer Revision oder Anpassung der gültigen Normen und Empfehlungen durch die Fachorganisationen, kann die Dienststelle eine Übergangszeit bis zur Anwendung der neuen Bestimmungen festlegen
 
-Gewerbliche und landwirtschaftliche Gewächshäuser, in denen für die Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene Wachstumsbedingungen aufrecht erhalten werden müssen, gelten die Anforderungen gemäss der Empfehlung "Beheizte Gewächshäuser" der Konferenz der
-Kantonalen Energiefachstellen (EnFK).
-1
+###### Art. 17 Begriffsdefinitionen
 
-Für beheizte Traglufthallen gelten die Anforderungen gemäss Empfehlung
-"Beheizte Traglufthallen" der EnFK.
-2
+<sup>1</sup> Die Begriffsdefinitionen gemäss Kapitel 1 "Verständigung" der Norm SIA 380/1 "Heizwärmebedarf", gelten, soweit sie in der vorliegenden Verordnung analog verwendet sind.
 
-Art. 13
+<sup>2</sup> Des Weiteren bedeuten in dieser Verordnung:
 
-Befreiung und Erleichterungen
+- a) Baute / Gebäude: Bauten, Kleinbauten, Anbauten, unterirdische Bauten oder teilweise unterirdische Bauten im Sinne der Interkantonalen Vereinbarung zur Harmonisierung der Baubegriffe (IVHB). Diesen gleichgestellt sind mobile Bauten, sofern sie länger als drei Monate am selben Ort stationiert sind;
+- b) Installation / Anlage: Künstlich geschaffene und auf Dauer angelegte Einrichtung, die in fester Beziehung zum Erdboden steht und keine Baute darstellt, wie beispielsweise: Rampen, Parkplätze, Sportplätze, Schiessplätze, Seilbahnen, usw.;
+- c) Ausstattungen und Ausrüstungen/haustechnische Anlagen: Energierelevante Installationen, die im Zusammenhang mit einer Baute oder Anlage stehen, wie beispielsweise: Heizkessel, Lüftungsanlagen, Wärmepumpe, usw.;
+- d) von einem Umbau betroffen: ein Bauteil gilt als "von einem Umbau betroffen", wenn an ihm mehr als blosse Oberflächen-Auffrischungs- oder Reparaturarbeiten vorgenommen werden;
+- e) von einer Änderung betroffen: eine haustechnische Anlage gilt als "von einer Änderung betroffen" wenn an ihr Arbeiten oder Einstellungen vorgenommen werden, welche über die Unterhalts- und Wartungsarbeiten oder Reparaturen gehen;
+- f) von einer Umnutzung betroffen: ein Bauteil gilt als "von einer Umnutzung betroffen", wenn daran durch die Umnutzung die Temperaturdifferenz aufgrund der Standardnutzung verändert wird (Norm SIA 380/1);
+- g) Energiebezugsfläche (EBF): Definiert in der Norm SIA 380, ist die Summe aller ober- und unterirdischen Geschossflächen die innerhalb der thermischen Gebäudehülle liegen und für deren eine Nutzung ein Konditionieren notwendig ist; der Begriff der beheizten Bruttofläche, der in der Norm SIA 416 definiert ist, ist identisch;
+- h) EnDK: Konferenz kantonaler Energiedirektoren;
+- i) EnFK: Konferenz kantonaler Energiefachstellen.
 
-Erleichterungen von den Anforderungen an den winterlichen Wärmeschutz
-der Gebäudehülle gemäss Artikel 9 sind möglich bei:
-1
+###### Art. 18 Labels, Ausweise und Normen
 
-a)
-b)
-c)
-d)
+<sup>1</sup> Sofern nichts anderes bestimmt ist, sind die Labels, Ausweise und Normen auf die in dieser Verordnung verwiesen wird, jene, die in Kraft sind.
 
-Gebäuden, die auf weniger als 10°C aktiv beheizt werden, ausgenommen Kühlräume;
-Kühlräumen, die nicht auf unter 8°C aktiv gekühlt werden;
-Gebäuden, deren Baubewilligung auf maximal drei Jahre befristet sind
-(provisorische Gebäude);
-regelmässig für die Heizperiode errichteten, provisorischen Bauten.
+<sup>2</sup> Die wichtigsten Labels, Zertifikate und Standards sind:
 
-Umnutzungen, wenn damit keine Erhöhung oder Absenkung der Raumlufttemperaturen verbunden ist und somit keine höhere Temperaturdifferenz bei
-der thermischen Gebäudehülle entsteht, sind von den Anforderungen an den
-winterlichen Wärmeschutz der Gebäudehülle gemäss Artikel 9 befreit.
-2
+- a) die MINERGIE® -Labels, die vom Verein MINERGIE® definiert sind;
+- b) der Gebäudeenergieausweis der Kantone (GEAK), der von der EnDK definiert ist;
+- c) die Norm SIA 180 "Wärmeschutz, Feuchteschutz und Raumklima in Gebäuden" (Norm SIA 180);
+- d) die Norm SIA 380 "Grundlagen für die energetische Berechnung von Gebäuden" (Norm SIA 380);
+- e) die Norm SIA 380/1 "Heizwärmebedarf" (Norm SIA 380/1);
+- f) die Norm-SIA 382/1 "Lüftungs- und Klimaanlagen - Allgemeine Grundlagen und Anforderungen" (Norm SIA 382/1);
+- g) die Norm SIA 385/1 "Anlagen für Trinkwarmwasser in Gebäuden – Grundlagen und Anforderungen" (Norm SIA 385/1);
+- h) die Norm SIA 387/4 "Elektrizität in Gebäuden - Beleuchtung: Berechnung und Anforderungen" (Norm SIA 387/4);
+- i) die Norm SIA 480 "Wirtschaftlichkeitsrechnung für Investitionen im Hochbau" (Norm SIA 480);
+- j) das Merkblatt SIA 2060 "Infrastruktur für Elektrofahrzeuge in Gebäuden";
+- k) die Norm SN EN 13201 "Strassenbeleuchtung" der Schweizerischen Normenvereinigung (SNV) (Norm SN EN 13201).
 
-6
+###### Art. 19 Gebäudeenergieausweis der Kantone (GEAK)
 
-730.100
-Erleichterungen von den Anforderungen an den sommerlichen Wärmeschutz der Gebäudehülle gemäss Artikel 10 sind möglich bei:
-3
+<sup>1</sup> Die Energieklassifizierung eines Gebäudes wird mithilfe des Gebäudeenergieausweises der Kantone GEAK ermittelt.
 
-a)
-b)
+<sup>2</sup> Der GEAK gilt für die Gebäudekategorien der Norm SIA 380/1, die im "Reglement für Produkte" des GEAK-Vereins definiert sind.
 
-Gebäuden, deren Baubewilligung auf maximal drei Jahre befristet sind
-(provisorische Gebäude);
-regelmässig für die Sommersaison errichteten, provisorischen Bauten.
+<sup>3</sup> Der GEAK kann als Nachweis für Anforderungen nach dieser Verordnung dienen.
 
-Von den Anforderungen an den sommerlichen Wärmeschutz der Gebäudehülle gemäss Artikel 10 sind befreit:
-4
+###### Art. 20 Geltungsbereich der Mindestanforderungen für Bauten und Anlagen
 
-a)
-b)
+<sup>1</sup> Die Anforderungen dieser Verordnung gelten bei:
 
-Umnutzungen, wenn damit keine Räume neu unter Artikel 10 fallen;
-Vorhaben, für die mit einem anerkannten Rechenverfahren nachgewiesen wird, dass kein erhöhter Energieverbrauch auftreten wird.
+- a) Neubauten und Anlagen, welche beheizt, belüftet, gekühlt oder befeuchtet werden;
+- b) Umbauten und Umnutzungen von bestehenden Gebäuden und Anlagen, welche beheizt, belüftet, gekühlt oder befeuchtet werden;
+- c) Neuinstallationen haustechnischer Anlagen zur Aufbereitung und Verteilung von Wärme, Kälte, Warmwasser und Raumluft;
+- d) Erneuerung, Umbau oder Änderung technischer Anlagen.
 
-3 Höchstanteil an nicht erneuerbaren Energien bei Neubauten
-Art. 14
+<sup>2</sup> Die Anforderungen dieser Verordnung gelten auch für Arbeiten, die nach den baurechtlichen Bestimmungen nicht bewilligungspflichtig sind.
 
-Höchstanteil an nicht erneuerbaren Energien
+<sup>3</sup> Die Realisierung von Anbauten und neubauartigen Umbauten, wie zum Beispiel Auskernungen, Räumung von internen Wänden und Böden, oder ähnliche Arbeiten, gelten als Neubauten und haben die Anforderungen für Neubauten zu erfüllen. Die vorliegende Bestimmung gilt nicht bei Bagatellfällen.
 
-Neubauten und Erweiterungen von bestehenden Gebäuden (Aufstockungen, Anbauten, usw.) müssen so gebaut und ausgerüstet werden, dass
-höchstens 80 Prozent des zulässigen Wärmebedarfs für Heizung und
-Warmwasser mit nicht erneuerbaren Energien gedeckt werden.
-1
+### 4.1.1 Gebäudehülle
 
-Von den Anforderungen gemäss Absatz 1 befreit sind Erweiterungen von
-bestehenden Gebäuden, wenn die neu geschaffene Energiebezugsfläche
-weniger als 50 Quadratmeter beträgt, oder maximal 20 Prozent der Energiebezugsfläche des bestehenden Gebäudeteiles und nicht mehr als 1'000
-Quadratmeter.
-2
+###### Art. 21 Planung
 
-Art. 15
+<sup>1</sup> Innerhalb der architektonischen und städtebaulichen Grenzen werden die Gebäude so geplant, dass die Nutzung der passiven und aktiven Sonnenenergie begünstigt wird. Dies wird durch die Orientierung des Gebäudes, die Verteilung und den Anteil der verglasten Flächen, sowie durch die Wahl der Materialien realisiert.
 
-Berechnungsregeln
+<sup>2</sup> Die in der Norm SIA 180 geforderten Leistungen müssen eingehalten werden. Diese Leistungen gelten insbesondere für die Bereiche Komfort, Dichtheit der Gebäudehülle und Lüftungsmethoden.
 
-Der zulässige Wärmebedarf für Neubauten ergibt sich aus dem Grenzwert
-für den Heizwärmebedarf (gemäss Art. 9) und dem Wärmebedarf für Warmwasser entsprechend der Standardnutzung gemäss SIA Norm 380/1.
-1
+<sup>3</sup> Um die Installation einer Kühlanlage möglichst zu vermeiden oder zumindest den Energieverbrauch so gering wie möglich zu halten, sind die Gebäude nach den Anforderungen der Normen SIA 180 und SIA 382/1 zu konzipieren, wobei insbesondere die Räume durch geeignete Massnahmen an der Gebäudehülle vor übermässiger Erwärmung durch die Sonnenstrahlung geschützt werden müssen.
 
-Bei Gebäuden mit mechanischen Lüftungsanlagen kann bei der Berechnung des Heizwärmebedarfs der effektive Energiebedarf der Lüftung inkl.
-Energiebedarf für Luftförderung eingesetzt werden. Der hygienisch notwendige Aussenluftvolumenstrom ist dabei zu gewährleisten.
-2
+###### Art. 22 Anforderungen und Nachweis winterlicher Wärmeschutz
 
-Elektrizität die zur Deckung des Heizwärmebedarfs und zur Erzeugung von
-Warmwasser, sowie zur Luftförderung der Lüftung genutzt wird, wird mit
-dem Faktor 2 gerechnet.
-3
+<sup>1</sup> Die Anforderungen an den Wärmeschutz von Gebäuden richten sich nach der Norm SIA 380/1, unter Vorbehalt der in den Artikeln 24, 25, 26, 27, 28 und 29 beschriebenen Anforderungen.
 
-7
+<sup>2</sup> In Bezug auf die Einhaltung der Einzelanforderungen für die Wärmedämmung jedes einzelnen Elements der Gebäudehülle von Neubauten und neue Bauteile bei Umbauten oder Nutzungsänderungen gelten die folgenden Grenzwerte sowie die in den Absätzen 3 und 4 genannten Grenzwerte:
 
-730.100
-Art. 16
+Grenzwerte U<sub>li</sub> in W/(m²·K) mit Wärmebrückennachweis
 
-Nachweis mittels Standardlösung
+| Bauteil | Bauteil gegen Aussenklima oder weniger als 2 m im Erdreich | Bauteil gegen unbeheizte Räume oder mehr als 2 m im Erdreich |
+|---|---|---|
+| Opake Bauteile (Dach, Decke, Wand, Boden) | 0,17 | 0,25 |
+| Fenster, Fenstertüren | 1,0 | 1,3 |
+| Türen | 1,2 | 1,5 |
+| Tore (gemäss Norm SIA 343) | 1,7 | 2,0 |
+| Storenkasten | 0,5 | 0,5 |
 
-Die Anforderung gemäss Artikel 14 gilt als erbracht, wenn eine der folgenden Standardlösungen fachgerecht ausgeführt wird:
-1
+<sup>3</sup> Längenbezogener Wärmedurchgangskoeffizient Ψ:
 
-a)
+- a) Typ 1: Auskragungen in Form von Platten oder Riegeln
+- b) Typ 2: Unterbrechung der Wärmedämmschicht durch Wände, Böden oder Decken
+- c) Typ 3: Unterbrechung der Wärmedämmschicht an horizontalen oder vertikalen Gebäudekanten
+- d) Typ 5: Fensteranschlag
 
-b)
+<sup>4</sup> Punktbezogener Wärmedurchgangkoeffizient Χ:
 
-c)
+- a) Punktuelle Durchdringung der Wärmedämmung
 
-d)
+<sup>5</sup> In Bezug auf die Einhaltung der Einzelanforderungen für die Wärmedämmung jedes einzelnen Elements der Gebäudehülle, die für alle Bauteile von einem Umbau oder einer Nutzungsänderung betroffenen sind, gelten folgende Grenzwerte:
 
-e)
-f)
+Grenzwerte U<sub>li</sub> in W/(m²·K):
 
-g)
+| Bauteil | Bauteil gegen Aussenklima oder weniger als 2 m im Erdreich | Bauteil gegen unbeheizte Räume oder mehr als 2 m im Erdreich |
+|---|---|---|
+| Opake Bauteile (Dach, Decke,Wand, Boden) | 0,25 | 0,28 |
+| Fenster, Fenstertüren | 1,0 | 1,3 |
+| Türen | 1,2 | 1,5 |
+| Tore (gemäss Norm SIA 343) | 1,7 | 2,0 |
+| Storenkasten | 0,5 | 0,5 |
 
-h)
+<sup>6</sup> Was die Einhaltung der Gesamtleistung in Form der Berechnung des Heizwärmebedarfs und der spezifischen Heizleistung von Neubauten betrifft, so sind die Grenzwerte mit folgenden Werten zu berechnen:
 
-8
+| Gebäudekategorien | Name | Q<sub>H,li0</sub> | ΔQ<sub>H,li</sub> | P<sub>H,li</sub> |
+|---|---|---|---|---|
+| I | Wohnen MFH | 13 | 15 | 20 |
+| II | Wohnen EFH | 16 | 15 | 25 |
+| III | Verwaltung | 13 | 15 | 25 |
+| IV | Schulen | 14 | 15 | 20 |
+| V | Verkauf | 7 | 14 | - |
+| VI | Restaurants | 16 | 15 | - |
+| VII | Versammlungslokale | 18 | 15 | - |
+| VII | Spitäler | 18 | 17 | - |
+| IX | Industrie | 10 | 14 | - |
+| X | Lager | 14 | 14 | - |
+| XI | Sportbauten | 16 | 14 | - |
+| XII | Hallenbäder | 15 | 18 | - |
 
-verbesserte Wärmedämmung:
-1.
-U-Wert opake Bauteile gegen aussen
-< 0.12W/m²K
-2.
-und U-Wert Fenster
-< 1.0W/m²K
-verbesserte Wärmedämmung und Komfortlüftung:
-1.
-U-Wert opake Bauteile gegen aussen
-< 0.15W/m²K
-2.
-und U-Wert Fenster
-< 1.0W/m²K
-3.
-und Komfortlüftung mit Zuluft, Abluft und Wärmerückgewinnung;
-verbesserte Wärmedämmung und Solaranlage:
-1.
-U-Wert opake Bauteile gegen aussen
-< 0.15W/m²K
-2.
-und U-Wert Fenster
-< 1.0W/m²K
-3.
-und Sonnenkollektoren für Wassererwärmung mindestens 2 Prozent der EBF. Als Mass der Sonnenkollektorfläche gilt die Fläche
-von verglasten, selektiv beschichteten Absorbern;
-Holzfeuerung und Solaranlage:
-1.
-Holzfeuerung für Heizung,
-2.
-und Sonnenkollektoren für Wassererwärmung mindestens 2 Prozent der EBF. Als Mass der Sonnenkollektorfläche gilt die Fläche
-von verglasten, selektiv beschichteten Absorbern;
-automatische Holzfeuerung: Automatische Holzfeuerung für Heizung
-und Wassererwärmung ganzjährig (z.B. Pelletsheizung);
-Wärmepumpe mit Erdsonde oder Wasser: Elektrisch angetriebene
-Sole-Wasser-Wärmepumpe mit Erdwärmesonde oder WasserWasser-Wärmepumpe mit Grund- oder Oberflächenwasser als Wärmequelle, für Heizung und Wassererwärmung ganzjährig;
-Wärmepumpe mit Aussenluft: Elektrisch angetriebene AussenluftWasser-Wärmepumpe für Heizung und Wassererwärmung ganzjährig.
-Die Luft-Wasser-Wärmepumpe ist so auszulegen, dass der Wärmeleistungsbedarf für das ganze Gebäude und für die Wassererwärmung
-ohne zusätzliche elektrische Nachwärmung erbracht werden kann.
-Maximale Vorlauftemperatur von 35°C für die Heizung;
-Komfortlüftung und Solaranlage:
-1.
-Komfortlüftung mit Zuluft, Abluft und Wärmerückgewinnung,
+<sup>7</sup> Der Grenzwert für Umbauten oder Umnutzungen Q<sub>H,li,re</sub> für alle Gebäudekategorien entspricht 1,5 Q<sub>H,li</sub> kWh/m².
 
-730.100
-2.
+<sup>8</sup> Für zu errichtende oder als zu errichten geltende Gebäude gelten zusätzlich die Anforderungen von Kapitel 4.2.
 
-i)
+###### Art. 23 Wetterdaten
 
-j)
+<sup>1</sup> Der Nachweis anhand der Systemanforderungen erfolgt grundsätzlich mit den Wetterdaten der Station Sitten für ein Gebäude auf einer Höhe von bis zu 1’000 m und mit den Wetterdaten von Montana für ein Gebäude in einer höheren Höhe.
 
-k)
+<sup>2</sup> In besonderen Fällen und gestützt auf einen technischen Nachweis können sich die Forderungen und die Berechnungen des Heizwärmebedarfs auf andere angemessenere Klimadaten beziehen.
 
-und Sonnenkollektoren für Heizung und Wassererwärmung mindestens fünf Prozent der EBF. Als Mass der Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv beschichteten Absorbern;
-Solaranlage: Sonnenkollektoren für Heizung und Wassererwärmung
-mindestens sieben Prozent der EBF. Als Mass der Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv beschichteten Absorbern;
-Abwärme: Nutzung von Abwärme z.B. Fernwärme aus KVA, warme
-Fernwärme aus ARA oder Abwärme aus Industrie; für Heizung und
-Wassererwärmung ganzjährig;
-Wärmekraftkopplung: Wärmekraftkopplungsanlage mit einem elektrischen Wirkungsgrad von mindestens 30 Prozent für mindestens 70
-Prozent des Wärmebedarfs für Heizung und Warmwasser.
+###### Art. 24 Grenzwerte
 
-4 Haustechnische Anlagen
-Art. 17
+<sup>1</sup> Für die Einzelanforderungen ist keine Klimakorrektur der Grenzwerte erforderlich.
 
-Dimensionierung und Betrieb
+<sup>2</sup> Für die Gesamteffizienz sind die Grenzwerte für den Heizwärmebedarf pro Jahr und die spezifische Heizleistung für die Beheizung von von Neubauten, Umbauten oder Umnutzungen, die bei Jahresdurchschnittstemperatur von 9,4°C und Auslegungstemperatur von -8°C gelten, mit den in Artikel 22 Absatz 6 genannten Werten zu berechnen.
 
-Die Dimensionierung der Anlagen muss dem Stand der Technik entsprechen.
-1
+<sup>3</sup> Diese Grenzwerte werden um 6 Prozent erhöht bzw. gesenkt, wenn die Jahresdurchschnittstemperatur um 1 Kelvin niedriger bzw. höher ist.
 
-Wärme- und Kälteerzeuger mit einer Leistung grösser als 20kW sowie alle
-Ventilations- und Klimatisationsanlagen mit einer Förderleistung von mehr
-als 10kW, werden mit Messgeräten für den Energieverbrauch ausgestattet.
-2
+<sup>4</sup> Im Falle eines Systemnachweises im Sinne der Norm SIA 380/1 darf bei neu zu errichtenden Gebäuden die spezifische Heizleistung (P<sub>H</sub>) bei Schulgebäuden und Mehrfamilienhäusern 20 W pro m² EBF und bei Einfamilienhäusern und Verwaltungsgebäuden 25 W pro m² EBF nicht überschreiten.
 
-Beim Ersatz von technischen Anlagen muss jede neue Anlage unter Berücksichtigung der Betriebsdaten und des vorgängig bestimmten Verbrauchs
-dimensioniert werden.
-3
+<sup>5</sup> Der Grenzwert für die spezifische Heizleistung (P<sub>H,li</sub>) wird unter Berücksichtigung der Abweichung zwischen der tatsächlichen Auslegungstemperatur und der Temperatur von - 8°C angepasst.
 
-Die Anlagen müssen nach den fachkundigen Regeln in Betrieb gesetzt
-werden und ein entsprechendes Betriebshandbuch ist auszuhändigen.
-4
+###### Art. 25 Umbauten, Umnutzungen und umfassende Renovationen
 
-Über die Anlage erfolgt eine Schlussabnahme. Bei einer Kontrolle kann die
-zuständige Behörde das zu diesem Zeitpunkt erstellte Protokoll verlangen.
-5
+<sup>1</sup> Der Systemnachweis für Umbauten und Umnutzungen hat alle Räume zu umfassen, die Bauteile aufweisen, die vom Umbau oder von der Umnutzung oder von umfassenden Renovationen betroffen werden.
 
-Art. 18
+<sup>2</sup> Die vom Umbau oder der Umnutzung nicht betroffenen Räume können ebenfalls in den Systemnachweis einbezogen werden.
 
-Wärmeerzeugung
+<sup>3</sup> Der Heizwärmebedarf darf den in früher erteilten Baubewilligungen, direkt oder indirekt über Einzelanforderungen, geforderten Grenzwert nicht überschreiten.
 
-Die Anforderungen bezüglich der Abgasverluste werden durch die Bestimmungen der Luftreinhalteverordnung (LRV) festgelegt.
-1
+###### Art. 26 Erleichterungen und Befreiung für den winterlichen Wärmeschutz
 
-Mit fossilen Brennstoffen betriebene Heizkessel bei Neubauten mit einer
-Absicherungstemperatur von weniger als 110°C müssen die Kondensationswärme ausnützen können.
-2
+<sup>1</sup> Eine Erleichterung der Anforderungen von Artikel 22 an den winterlichen Wärmeschutz ist möglich für:
 
-9
+- a) Gebäude, die auf weniger als 10°C aktiv beheizt werden, ausgenommen Kühlräume;
+- b) Kühlräume, die nicht auf unter 8°C aktiv gekühlt werden;
+- c) Gebäude, deren Baubewilligung auf maximal 3 Jahre befristet sind (provisorische Gebäude).
 
-730.100
-Die gleiche Anforderung gilt beim Ersatz einer Wärmeerzeugungsanlage,
-soweit es technisch möglich und der Aufwand verhältnismässig ist.
-3
+<sup>2</sup> Umnutzungen, wenn damit keine Erhöhung oder Absenkung der Raumlufttemperaturen verbunden ist und somit keine höhere Temperaturdifferenz bei der thermischen Gebäudehülle entsteht, sind von den Anforderungen an den winterlichen Wärmeschutz der Gebäudehülle gemäss Artikel 22 befreit.
 
-Art. 19
+###### Art. 27 Anforderungen und Nachweis sommerlicher Wärmeschutz
 
-Ortsfeste elektrische Widerstandsheizungen
+<sup>1</sup> Der sommerliche Wärmeschutz von Gebäuden ist nachzuweisen.
 
-Die Neuinstallation ortsfester elektrischer Widerstandsheizungen zur Gebäudeheizung wird nur bewilligt, falls es sich um eine Notheizung handelt
-welche zur Ergänzung der Leistung einer Hauptheizung installiert wird. Die
-Hauptheizung muss dabei gemäss aktuellen SIA Normen korrekt dimensioniert sein zur Beheizung des gesamten Gebäudes. Namentlich gilt dies für
-folgende Fälle:
-1
+<sup>2</sup> Bei gekühlten Räumen oder bei Räumen, bei welchen eine Kühlung notwendig oder erwünscht ist, sind die Anforderungen an den g-Wert, die Steuerung und die Windfestigkeit des Sonnenschutzes nach dem Stand der Technik einzuhalten.
 
-a)
-b)
+<sup>3</sup> Bei den anderen Räumen sind die Anforderungen an den g-Wert des Sonnenschutzes nach dem Stand der Technik einzuhalten.
 
-c)
+###### Art. 28 Erleichterungen für den sommerlichen Wärmeschutz
 
-d)
-e)
+<sup>1</sup> Eine Erleichterung der Anforderungen von Artikel 27 an den sommerlichen Wärmeschutz ist möglich für:
 
-bei Wärmepumpen, insbesondere für Aussentemperaturen unter der
-Auslegetemperatur;
-bei handbeschickten Holzheizungen, um befristete Abwesenheiten der
-Bewohner zu berücksichtigen, deren installierte elektrische Leistung
-nicht grösser als 50 Prozent des Heizleistungsbedarfs bei Auslegetemperatur ist;
-bei bestimmten Räumen, für deren Nutzung ausserhalb der Heizperiode andernfalls die Inbetriebnahme des Hauptheizsystems nötig wäre
-(z.B. Therapiezimmer, Badezimmer);
-bei Installationen welche an ein Nah-/Fernwärmenetz angeschlossen
-sind welches ausserhalb der Heizperiode abgeschaltet wird;
-bei Installationen für die Bauaustrocknung.
+- a) Gebäude, deren Baugenehmigung auf höchstens 3 Jahre befristet ist (provisorische Bauten);
+- b) Umnutzungen, sofern keine Räume von Artikel 25 betroffen sind;
+- c) Projekte, bei denen auf der Grundlage eines anerkannten, fachgerechten Berechnungsverfahrens oder einer dynamischen Simulation nachgewiesen wird, dass es nicht zu einem erhöhten Energieverbrauch kommt und dass der Komfort gewährleistet ist;
+- d) Gebäude der Kategorie XII und Räume, die nicht für den längeren Aufenthalt von Personen (weniger als eine Stunde pro Tag) genutzt werden;
+- e) Gebäudeteile, die aus betrieblichen Gründen nicht angepasst werden können.
 
-Die Installation ortsfester elektrischer Widerstandsheizungen als Zusatzheizung wird nicht bewilligt. Eine Heizung gilt als Zusatzheizung, wenn sie als
-Ergänzung einer zu klein dimensionierten Hauptheizung (gemäss aktuellen
-SIA Normen) eingesetzt wird, welche bei der Auslegungstemperatur nicht
-den ganzen Leistungsbedarf decken kann.
-2
+###### Art. 29 Saisonale provisorische Bauten
 
-Der Ersatz von ortsfesten elektrischen Widerstandsheizungen mit Wasserverteilsystem durch eine ortsfeste elektrische Widerstandheizung wird nicht
-bewilligt.
-3
+<sup>1</sup> Für Bauten, die jedes Jahr während einer Saisonperiode errichtet oder genutzt werden, kann eine Ausnahmebewilligung erteilt werden.
 
-Der Ersatz von defekten ortsfesten elektrischen Widerstandsheizungen
-wird nur bewilligt, falls das Gebäude kein Wasserverteilsystem zur Heizung
-besitzt.
-4
+###### Art. 30 Kühlräume
 
-5
+<sup>1</sup> Bei Kühlräumen, die auf weniger als 8°C gekühlt werden, darf der mittlere Wärmefluss durch die umschliessenden Bauteile pro Temperaturzone 5W/m² nicht überschreiten.
 
-Die Absätze 1 bis 4 gelten nicht für:
+<sup>2</sup> Die entsprechende Berechnung ist einerseits auf der geplanten Solltemperatur für den Raum und andererseits auf folgenden Umgebungstemperaturen auszulegen:
 
-a)
-b)
+- a) in beheizten Räumen Auslegungstemperatur für die Heizung;
+- b) gegen Aussenklima: 20°C;
+- c) gegen Erdreich oder unbeheizte Räume: 10°C.
 
-10
+<sup>3</sup> Für Kühlräume mit weniger als 30 m³ Nutzvolumen sind die Anforderungen auch erfüllt, wenn die umschliessenden Bauteile einen mittleren U-Wert von U kleiner oder gleich 0,15 W/(m² K) einhalten.
 
-elektrische Systeme, die lediglich der Komfortsteigerung in Badezimmern dienen;
-Begleitheizungen von Warmwasserverteilleitungen;
+###### Art. 31 Gewächshäuser und beheizte Traglufthallen
 
-730.100
-c)
-d)
+<sup>1</sup> Für Gewächshäuser, in denen zur Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene Wachstumsbedingungen aufrechterhalten werden müssen, gelten die Anforderungen gemäss Empfehlung EnFK "Beheizte Gewächshäuser".
 
-elektrische Widerstandsheizungen für gewerbliche und industrielle
-Prozesse;
-elektrische Aussenheizungen zur Frostschutzsicherung.
+<sup>2</sup> Für beheizte Traglufthallen gelten die Anforderungen gemäss Empfehlung EnFK "Beheizte Traglufthallen".
 
-Art. 20
+### 4.1.2 Haustechnische Anlagen
 
-Wassererwärmer und Wärmespeicher
+###### Art. 32 Dimensionierung und Betrieb
 
-Wassererwärmer sowie Warmwasser- und Wärmespeicher, für die nach
-Bundesrecht keine energetischen Anforderungen bestehen, müssen bezüglich allseitiger Wärmedämmung im Minimum die Dämmstärken gemäss Anhang 1 erreichen.
-1
+<sup>1</sup> Die Dimensionierung der Anlagen muss dem Stand der Technik entsprechen.
 
-Wassererwärmer sind für eine Betriebstemperatur von max. 60°C auszulegen. Ausgenommen werden können Wassererwärmer, deren Temperatur
-permanent aus betrieblichen oder aus hygienischen Gründen höher sein
-muss (z.B. um die Vermehrung von Legionellen-Bakterien zu verhindern).
-2
+<sup>2</sup> Wenn technische Anlagen ersetzt werden, muss jedes neue Gerät unter Berücksichtigung der zuvor gesammelten Betriebs- und Verbrauchsdaten dimensioniert werden.
 
-Der Neubau einer Direkt-Elektroheizung zur Erzeugung von Brauchwarmwasser ist in Wohnbauten nur erlaubt, wenn:
-3
+<sup>3</sup> Bei der Installation eines Wärme- oder Kälteerzeugers (Heizkessel, Kühlaggregat, Wärmepumpe, thermische Solaranlage, usw.) muss dieser mit Energiezählern ausgestattet sein, die eine Kontrolle der Gesamtenergieeffizienz (Nutzanteil, JAZ, usw.) ermöglichen und es dem Betreiber erlauben, eine Energiebuchhaltung auf der Grundlage einer periodischen Ablesung zu erstellen.
 
-a)
+<sup>4</sup> Bei der Installation einer Wasser-Wasser-Wärmepumpe mit einer thermischen Leistung von 100 kW oder mehr muss diese zusätzlich zu den in Absatz 3 vorgesehenen Ausrüstungen mit Vorrichtungen ausgestattet sein, die es ermöglichen, die der Umwelt (Grundwasser, See, usw.) entzogene Energie zu quantifizieren. Der Wasserdurchfluss und die Temperatur des entnommenen Wassers sowie die Temperatur des abgeleiteten Wassers müssen gemessen werden.
 
-b)
+<sup>5</sup> Bei der Installation einer zentralen mechanischen Lüftungsanlage muss diese mit einem Elektrizitätszähler ausgestattet sein, die es dem Betreiber ermöglicht, eine Energiebuchhaltung auf der Grundlage einer periodischen Ablesung zu erstellen.
 
-das Brauchwarmwasser während der Heizperiode mit dem genutzten
-Wärmeerzeuger für die Raumheizung erwärmt oder vorgewärmt wird,
-oder falls
-das Brauchwarmwasser mehrheitlich mittels erneuerbarer Energie
-oder nicht anders nutzbarer Abwärme erwärmt wird.
+<sup>6</sup> Bei den in den Absätzen 3, 4 und 5 vorgesehenen Energiezählern handelt es sich um nicht geeichte Zähler.
 
-Die Leistung einer elektrischen Widerstandsheizung welche als Zusatzheizung zur Erzeugung von Brauchwarmwasser oder als Notheizung im Falle
-einer Panne des Hauptwärmeerzeugers vorgesehen ist, wird limitiert damit
-nur der Standard definiert durch die Norm SIA 385/3 "Warmwasserversorgungen für Trinkwasser in Gebäuden" gewährleistet wird.
-4
+<sup>7</sup> Die Anlagen müssen nach den Regeln der Technik in Betrieb genommen und eingestellt werden und mit einer anlagenspezifischen Betriebsdokumentation ausgestattet sein, die dem Bauherrn bei der Endabnahme übergeben wird.
 
-Art. 21
+<sup>8</sup> Über die Anlage erfolgt eine Schlussabnahme. Bei einer Kontrolle kann die zuständige Behörde das zu diesem Zeitpunkt erstellte Protokoll verlangen.
 
-Wärmeverteilung und Abgabe
+###### Art. 33 Wärmeerzeugung
 
-Die Vorlauftemperaturen für neue oder ersetzte Wärmeabgabesysteme
-dürfen bei der massgebenden Auslegetemperatur höchstens 50°C betragen.
-Für Bodenheizungen und im generellen für Flächenheizungen (Decken,
-Wände, usw.) gilt eine Limite von 35°C. Ausgenommen sind Hallenheizungen mittels Bandstrahler sowie Heizungssysteme für Gewächshäuser und
-Ähnliches, sofern dieses nachgewiesenermassen eine höhere Vorlauftemperatur benötigt.
-1
+<sup>1</sup> Die Anforderungen bezüglich der Abgasverluste werden durch die Bestimmungen der eidgenössischen Luftreinhalte-Verordnung (LRV) festgelegt.
 
-Folgende neue oder im Rahmen eines Umbaus neu erstellte Installationen
-inklusive Armaturen und Pumpen sind durchgehend mindestens mit den
-Dämmstärken gemäss Anhang 2 gegen Wärmeverluste zu dämmen:
-2
+<sup>2</sup> Bei der Einrichtung neuer Heizkessel, die mit fossilen Brennstoffen betrieben werden, wird die Kondensationswärme im Rahmen der technischen Möglichkeiten genutzt.
 
-a)
+###### Art. 34 Ortsfeste elektrische Widerstandsheizungen
 
-Verteilleitungen der Heizung in unbeheizten Räumen und im Freien;
-11
+<sup>1</sup> Die Neuinstallation ortsfester elektrischer Widerstandsheizungen zur Gebäudeheizung, unabhängig davon, ob es sich um Strahlungsheizungen handelt oder nicht, wird nur bewilligt, falls es sich um eine Notheizung handelt welche zur Ergänzung der Leistung einer Hauptheizung installiert wird. Die Hauptheizung muss dabei gemäss aktuellen Normen SIA korrekt dimensioniert sein zur Beheizung des gesamten Gebäudes. Namentlich gilt dies für folgende Fälle:
 
-730.100
-b)
+- a) bei Wärmepumpen, insbesondere für Aussentemperaturen unter der Auslegetemperatur;
+- b) bei handbeschickten Holzheizungen, um befristete Abwesenheiten der Bewohner zu berücksichtigen, deren installierte elektrische Leistung nicht grösser als 50 Prozent des Heizleistungsbedarfs bei Auslegetemperatur ist;
+- c) bei bestimmten Räumen, für deren Nutzung ausserhalb der Heizperiode andernfalls die Inbetriebnahme des Hauptheizsystems nötig wäre (z. B. Therapiezimmer, Badezimmer);
+- d) bei Installationen welche an ein Nah-/Fernwärmenetz angeschlossen sind welches ausserhalb der Heizperiode abgeschaltet wird;
+- e) bei Installationen für die Bauaustrocknung.
 
-c)
-d)
+<sup>2</sup> Der Einbau einer fest installierten elektrischen Widerstandsheizung als Zusatzheizung ist nicht zulässig. Als Zusatzheizung gilt jede Anlage, die dazu dient, eine unterdimensionierte Hauptheizung (gemäss der geltenden Norm SIA) zu ergänzen, um den gesamten Leistungsbedarf bei der Auslegungstemperatur zu decken.
 
-Warmwasserleitungen in unbeheizten Räumen und im Freien, ausgenommen Stichleitungen ohne Begleitheizungen zu einzelnen Zapfstellen;
-Warmwasserleitungen von Zirkulationssystemen oder Warmwasserleitungen mit Begleitheizungen in beheizten Räumen;
-Warmwasserleitungen vom Speicher bis zum Verteiler (inkl. Verteiler).
+<sup>3</sup> Die Absätze 1 und 2 gelten nicht für:
 
-In begründeten Fällen können die Dämmstärken reduziert werden, wie zum
-Beispiel:
-3
+- a) elektrische Systeme, die lediglich der Komfortsteigerung in Badezimmern dienen;
+- b) Begleitheizungen von Warmwasserverteilleitungen;
+- c) elektrische Widerstandsheizungen für gewerbliche und industrielle Prozesse;
+- d) elektrische Aussenheizungen zur Frostschutzsicherung, auf maximal +5°C eingestellt, wenn keine anderen Betriebs- oder Sicherheitsmassnahmen möglich sind (z. B. Rinnen, Pumpstationen in den Bergen usw.).
 
-a)
-b)
-c)
+###### Art. 35 Wassererwärmer und Wärmespeicher
 
-bei Kreuzungen, Wand- und Deckendurchbrüchen;
-bei maximalen Vorlauftemperaturen von 30°C;
-bei Armaturen, Pumpen, usw.
+<sup>1</sup> Wassererwärmer sowie Warmwasser- und Wärmespeicher, für die nach Bundesrecht keine energetischen Anforderungen bestehen, müssen bezüglich allseitiger Wärmedämmung im Minimum die folgenden Dämmstärken erreichen:
 
-Die angegebenen Dämmstärken gelten für Betriebstemperaturen bis 90°C.
-Falls höhere Betriebstemperaturen notwendig sind, wird die Dämmstärke
-proportional erhöht.
-Bei erdverlegten Leitungen dürfen die UR-Werte gemäss Anhang 3 nicht
-überschritten werden.
-4
+| Speicherinhalt | Dämmstärke bei λ > 0,03 W/m·K bis λ ≤ 0,05 W/m·K | Dämmstärke bei λ > 0,03 W/m·K |
+|---|---|---|
+| bis 400 Liter | 110 mm | 90 mm |
+| von 401 bis 2'000 Liter | 130 mm | 100 mm |
+| grösser als 2'000 Liter | 160 mm | 120 mm |
 
-Beim Ersatz des Wärmeerzeugers oder eines Wassererwärmers sind frei
-zugängliche Leitungen den Anforderungen gemäss Absatz 2 anzupassen,
-soweit es die örtlichen Platzverhältnisse zulassen.
-5
+<sup>2</sup> Wassererwärmer sind für eine Betriebstemperatur von max. 60°C auszulegen. Ausgenommen werden können Wassererwärmer, deren Temperatur permanent aus betrieblichen oder aus hygienischen Gründen höher sein muss (z. B. um die Vermehrung von Legionellen-Bakterien zu verhindern).
 
-In beheizten Räumen sind Einrichtungen zu installieren, die es ermöglichen, die Raumlufttemperatur einzeln einzustellen und selbsttätig zu regeln.
-Ausgenommen sind Räume, die überwiegend mittels träger Flächenheizungen mit einer Vorlauftemperatur von höchstens 30°C beheizt werden.
-6
+<sup>3</sup> Der Neubau einer Direkt-Elektroheizung zur Erzeugung von Brauchwarmwasser ist in Wohnbauten nur erlaubt, wenn:
 
-Die Heizbänder und die Umwälzpumpen des Warmwassers müssen mit
-den elektrischen Anschlüssen ausgestattet werden, welche die Installation
-einer Uhr oder eines Steuerungsthermostats erlauben.
-7
+- a) während der Heizperiode das Warmwasser mit dem zu Heizzwecken betriebenen Wärmeerzeuger erwärmt oder vorgewärmt wird, oder wenn
+- b) das Warmwasser zu mindestens 50 Prozent mit erneuerbaren Energien oder anderweitig nicht nutzbarer Abwärme erwärmt wird.
 
-Art. 22
+<sup>4</sup> Die Leistung einer elektrischen Widerstandsheizung welche als Zusatzheizung zur Erzeugung von Brauchwarmwasser oder als Notheizung im Falle einer Panne des Hauptwärmeerzeugers vorgesehen ist, wird so begrenzt, dass nur ein minimaler Komfort gewährleistet ist.
 
-Regulierung der Heizung in Ferienhäusern
+###### Art. 36 Wärmeverteilung und Abgabe
 
-In neu erstellten Einfamilienhäsuern, die nur zeitweise belegt sind, muss
-die Raumtemperatur mittels Fernbedienung (z.B. per Telefon, Internet, SMS)
-auf mindestens zwei unterschiedliche Niveaus regulierbar sein.
-1
+<sup>1</sup> Die Vorlauftemperaturen für neue oder ersetzte Wärmeabgabesysteme dürfen bei der massgebenden Auslegetemperatur höchstens 50°C betragen. Für Bodenheizungen und im generellen für Flächenheizungen (Decken, Wände, usw.) gilt eine Limite von 35°C. Ausgenommen sind Hallenheizungen mittels Bandstrahler sowie Heizungssysteme für Gewächshäuser und Ähnliches, sofern dieses nachgewiesenermassen eine höhere Vorlauftemperatur benötigt.
 
-In neu erstellten Mehrfamilienhäusern, die nur zeitweise bewohnt sind,
-muss die Raumtemperatur für jede Einheit getrennt mittels Fernbedienung
-(z.B. per Telefon, Internet, SMS) auf mindestens zwei unterschiedliche Niveaus regulierbar sein.
-2
+<sup>2</sup> Neue Anlagen und Anlagen, die bei Umbauten ersetzt werden, müssen nach den folgenden Anforderungen gegen Wärmeverluste isoliert sein:
 
-12
+| Rohrnennweite [DN] | Rohrnennweite [Zoll] | Dämmstärke bei λ > 0,03 W/m·K bis λ ≤ 0,05 W/m·K | Dämmstärke bei λ ≤ 0,03 W/m K |
+|---|---|---|---|
+| 10-15 | 3/8" | 40 mm | 30 mm |
+| 20-32 | ¾" - 1¼" | 50 mm | 40 mm |
+| 40-50 | 1½" - 2" | 60 mm | 50 mm |
+| 65-80 | 2½"-3" | 80 mm | 60 mm |
+| 100-150 | 4" - 6" | 100 mm | 80 mm |
+| 175-200 | 7" - 8" | 120 mm | 80 mm |
 
-730.100
-Die gleiche Vorschrift ist bei der Sanierung des Heizverteilsystems in Mehrfamilienhäusern oder beim Austausch des Wärmeerzeugers in Einfamilienhäusern anzuwenden.
-3
+<sup>3</sup> Die in Absatz 2 genannten Anforderungen gelten auch für:
 
-Art. 23
+- a) Armaturen;
+- b) Pumpen;
+- c) Wärmeverteilungsleitungen in unbeheizten Räumen und im Freien;
+- d) alle Teile des Warmwasserverteilungssystems, die in beheizten oder unbeheizten Räumen und im Freien auf Temperatur gehalten werden, mit Ausnahme derjenigen, die ohne Zirkulation oder Heizband isolierte Zapfstellen versorgen.
 
-Abwärmenutzung
+<sup>4</sup> Eine geringere Dicke der Wärmedämmung kann in begründeten Fällen zugelassen werden, z. B. bei der Verschneidung oder Durchdringung von Wänden und Decken oder wenn die Vorlauftemperaturen 30°C nicht überschreiten, sowie für Armaturen, Pumpen etc. Die angegebenen Dicken gelten für Betriebstemperaturen bis 90°C. Bei höheren Betriebstemperaturen wird die Wärmedämmung proportional erhöht.
 
-Im Gebäude anfallende Abwärme, insbesondere jene aus Kälteerzeugung
-sowie aus gewerblichen und industriellen Prozessen, ist zu nutzen, soweit
-dies technisch und betrieblich möglich und wirtschaftlich tragbar ist.
-1
+<sup>5</sup> Erdverlegte Leitungen müssen so isoliert werden, dass die folgenden UR-Werte nicht überschritten werden:
 
-Art. 24
+| DN | Zoll | Starre Rohre - W/m·K | Flexible Rohre sowie Doppelrohre - W/m·K |
+|---|---|---|---|
+| 20 | ¾'' | 0,14 | 0,16 |
+| 25 | 1'' | 0,17 | 0,18 |
+| 32 | 5/4'' | 0,18 | 0,18 |
+| 40 | 1½'' | 0,21 | 0,24 |
+| 50 | 2'' | 0,22 | 0,27 |
+| 65 | 2½'' | 0,25 | 0,27 |
+| 80 | 3'' | 0,27 | 0,28 |
+| 100 | 4'' | 0,28 | 0,31 |
+| 125 | 5'' | 0,31 | 0,34 |
+| 150 | 6'' | 0,34 | 0,36 |
+| 175 | 7'' | 0,36 | 0,38 |
+| 200 | 8'' | 0,37 | 0,40 |
 
-Heizungen im Freien
+<sup>6</sup> Beim Ersatz eines Wärmeerzeugers oder eines Wassererwärmers müssen die frei zugänglichen Leitungen den Anforderungen nach Absatz 2 angepasst werden, soweit es die örtlichen Platzverhältnisse zulassen.
 
-Heizungen im Freien (welche Wärme liefern ausserhalb von geschlossenen Räumen wie für Terrassen, für Rampen, für Rinnen, für Sitzplätze, usw.)
-sind ausschliesslich mit erneuerbarer Energie oder nicht anders nutzbarer
-Abwärme zu betreiben.
-1
+<sup>7</sup> Beheizte Räume müssen mit Vorrichtungen ausgestattet sein, die es ermöglichen, für jeden Raum unabhängig eine Raumtemperatur festzulegen und diese automatisch zu regeln. Ausgenommen von diesen Anforderungen sind Räume, die vorrangig mit einer Fussboden- Deckenheizung mit einer Vorlauftemperatur von höchstens 30°C beheizt werden. In diesen Fällen muss mindestens eine Regelung pro Wohn- oder Nutzungseinheit in einem Referenzraum installiert werden.
 
-Ausnahmen zu Absatz 1 für den Bau neuer sowie für den Ersatz und die
-Änderung bestehender Heizungen im Freien können bewilligt werden, wenn
-kumulativ:
-2
+<sup>8</sup> Warmwasserverteilungssysteme können nur mit zeitgesteuerten, selbstregelnden Heizbändern oder mit einer zeitgesteuerten Umwälzpumpe und einem Steuerungsthermostat auf Temperatur gehalten werden.
 
-a)
+###### Art. 37 Regulierung der Heizung in zeitweise belegten Gebäuden
 
-b)
+<sup>1</sup> In neu zu errichtenden Gebäuden, in denen einzelne Nutzungseinheiten nur zeitweise belegt werden, müssen mindestens 2 Raumtemperaturniveaus pro Nutzungseinheit ferngesteuert werden können (z. B. per Telefon, Internet, SMS).
 
-c)
+<sup>2</sup> Die gleiche Vorschrift ist bei der Sanierung des Heizverteilsystems in Gebäuden mit mehreren Nutzungseinheiten oder beim Austausch des Wärmeerzeugers in Gebäuden mit nur einer Nutzungseinheit.
 
-die Sicherheit von Personen, Tieren und Sachen oder der Schutz von
-technischen Einrichtungen den Betrieb einer Heizung im Freien erfordert; und
-bauliche Massnahmen (z.B. Überdachungen) und betriebliche Massnahmen (z.B. Schneeräumungen) nicht ausführbar oder unverhältnismässig sind; und
-die Heizung im Freien mit einer temperatur- und feuchteabhängigen
-Regelung ausgerüstet ist.
+###### Art. 38 Abwärmenutzung
 
-Art. 25
+<sup>1</sup> Im Gebäude anfallende Abwärme, insbesondere jene aus Kälteerzeugung sowie aus gewerblichen und industriellen Prozessen, ist zu nutzen, soweit dies technisch und betrieblich möglich und wirtschaftlich tragbar ist.
 
-Lüftungstechnische Anlagen
+###### Art. 39 Heizungen im Freien bei Veranstaltungen von begrenzter Dauer
 
-Lüftungstechnische Anlagen mit Aussenluft und Fortluft sind mit einer Wärmerückgewinnung auszurüsten, welche einen Temperatur-Änderungsgrad
-nach dem Stand der Technik aufweist.
-1
+<sup>1</sup> Eine Ausnahme für eine Freiluftheizung zur Gewährleistung eines Mindestkomforts für Personen, die im Rahmen einer Veranstaltung von begrenzter Dauer (Markt, Weihnachtsmarkt, usw.) im Freien arbeiten, kann unter den folgenden kumulativen Bedingungen erteilt werden:
 
-Einfache Abluftanlagen von beheizten Räumen sind entweder mit einer
-kontrollierten Zuführung der Ersatzluft und einer Wärmerückgewinnung oder
-einer Nutzung der Wärme der Abluft auszurüsten, sofern der Abluftvolumenstrom mehr als 1'000m³/h und die Betriebsdauer mehr als 500h/a beträgt.
-Dabei gelten mehrere getrennte einfache Abluftanlagen im gleichen Gebäude als eine Anlage.
-2
+- a) die Heizung ist ausschliesslich für einen Arbeitsplatz und nicht für die Kundschaft vorgesehen;
+- b) die Anlage wird in einem überdachten Unterstand aufgestellt, der nach Möglichkeit auf mindestens 3 Seiten geschlossen ist;
+- c) der Betrieb ist auf die offiziellen Zeiten der Veranstaltung beschränkt;
+- d) das Gerät ist so ausgestattet, dass eine Regelung der Heizung (Ein- und Ausschalten, Temperaturniveau, usw.) möglich ist.
 
-13
+<sup>2</sup> Die für die Bewilligung einer Veranstaltung zuständige Behörde achtet darauf, ihre Ausnahmebewilligung an die oben genannten Bedingungen zu knüpfen sowie die Einhaltung anderer Bedingungen zu kontrollieren, die sich insbesondere aus dem Umweltschutz (LRV, VLP, usw.) und dem Brandschutz ergeben.
 
-730.100
-Die Luftgeschwindigkeiten dürfen in Apparaten, bezogen auf die Nettofläche, 2m/s und im massgebenden Strang der Kanäle folgende Werte nicht
-überschreiten:
-3
+###### Art. 40 Lüftungstechnische Anlagen
 
-a)
-b)
-c)
-d)
-e)
-4
+<sup>1</sup> Lüftungsanlagen mit Frischluft und Abluft müssen mit Wärmerückgewinnungsanlagen ausgestattet sein. Der Wärmerückgewinnungsindex muss dem Stand der Technik entsprechen, sofern keine besonderen Anforderungen aus der eidgenössischen Energieeffizienzverordnung (EEV) bestehen.
 
-bis 1000m³/j
-bis 2000m³/j
-bis 4000m³/j
-bis 10'000m³/j
-über 10'000m³/j
+<sup>2</sup> Einfache Abluftanlagen in beheizten Räumen müssen ausgestattet sein:
 
-3m/s,
-4m/s,
-5m/s,
-6m/s,
-7m/s,
+- a) entweder mit einer kontrollierten Zuführung der Ersatzluft und einer Wärmerückgewinnung;
+- b) oder mit einer Vorrichtung zur Nutzung der Wärme aus der Abluft, sofern der Abluftvolumenstrom mehr als 1'000 m³/h beträgt und die Betriebsdauer mehr als 500 h/a beträgt.
 
-Grössere Luftgeschwindigkeiten sind zulässig, falls:
+<sup>3</sup> Im Falle mehrerer getrennter einfacher Abluftanlagen, die sich in demselben Gebäude befinden, sind diese als eine einzige Anlage zu betrachten. Andere Lösungen als die in Absatz 2 genannten sind zulässig, wenn durch eine fachmännische Berechnung des Energieverbrauchs oder eine dynamische Simulation nachgewiesen werden kann, dass ein grösseres Luftvolumen und eine längere Betriebszeit nicht zu einem Mehrverbrauch führen.
 
-a)
-b)
-c)
+<sup>4</sup> Die Luftgeschwindigkeiten dürfen in Apparaten, bezogen auf die Nettofläche, 2 m/s und im massgebenden Strang der Kanäle folgende Werte nicht überschreiten:
 
-wenn mit Hilfe einer fachgerechten Energieverbrauchsrechnung nachgewiesen wird, dass kein zusätzlicher Energieverbrauch auftritt, oder
-falls die Installation weniger als 1'000 Stunden pro Jahr in Betrieb ist,
-oder
-wenn diese Geschwindigkeit wegen einzelner räumlicher Hindernisse
-nicht vermeidbar ist.
+- a) bis 1’000 m³/h: 3 m/s;
+- b) bis 2’000 m³/h: 4 m/s;
+- c) bis 4’000 m³/h: 5 m/s;
+- d) bis 10’000 m³/h: 6 m/s;
+- e) über 10’000 m³/h: 7 m/s.
 
-Lufttechnische Anlagen für Räume oder Raumgruppen mit wesentlich abweichenden Nutzungen oder Betriebszeiten sind mit Einrichtungen auszurüsten, die einen individuellen Betrieb ermöglichen.
-5
+<sup>5</sup> Grössere Luftgeschwindigkeiten sind zulässig, falls:
 
-Art. 26
+- a) wenn durch eine fachmännisch erstellte Berechnung des Energieverbrauchs nachgewiesen werden kann, dass die Überschreitung keinen Mehrverbrauch verursacht;
+- b) falls die Installation weniger als 1'000 Stunden pro Jahr in Betrieb ist;
+- c) wenn diese Geschwindigkeiten wegen einzelner räumlicher Hindernisse nicht vermeidbar sind.
 
-Wärmedämmung von lüftungstechnischen Anlagen
+<sup>6</sup> Lüftungstechnische Anlagen für Räume oder Raumgruppen mit wesentlich abweichenden Nutzungen oder Betriebszeiten sind mit Einrichtungen auszustatten, die einen individuellen Betrieb ermöglichen.
 
-Luftkanäle, Rohre und Geräte von Lüftungs- und Klimaanlagen müssen je
-nach Temperaturdifferenz im Auslegefall und λ-Wert des Dämmmaterials
-gemäss Anhang 4 gegen Wärmeübertragung (Wärmeverlust und Wärmeaufnahme) geschützt werden. In begründeten Fällen wie z.B. bei Kreuzungen,
-Wand- und Deckendurchbrüchen, wenig benutzten Leitungen mit Klappen
-im Bereich der thermischen Hülle sowie bei Platzproblemen bei Ersatz und
-Erneuerungen können die Dämmstärken reduziert werden.
-1
+###### Art. 41 Wärmedämmung von lüftungstechnischen Anlagen
 
-Art. 27
+<sup>1</sup> Luftkanäle, Rohre und Geräte von Lüftungs- und Klimaanlagen müssen je nach Temperaturdifferenz im Auslegefall und λ-Wert des Dämmmaterials gemäss den Anforderungen der geltenden Norm SIA 382/1 gegen Wärmeübertragung (Wärmeverlust und Wärmeaufnahme) geschützt werden. In begründeten Fällen wie z. B. bei kurzen Abschnitten von Leitungen, Kreuzungen, Wand- und Deckendurchbrüchen, wenig benutzten Leitungen mit Klappen im Bereich der thermischen Hülle sowie bei Platzproblemen bei Ersatz und Erneuerungen können die Dämmstärken reduziert werden.
 
-Kühlung, Be- und Entfeuchtung
+###### Art. 42 Kühlung, Be- und Entfeuchtung
 
-Die Installation neuer Anlagen sowie der Ersatz bestehender Anlagen für
-Kühlung, Be- und Entfeuchtung ist immer zulässig, wenn der elektrische
-Leistungsbedarf für die Medienförderung und die Medienaufbereitung inklusiver allfälliger Kühlung, Befeuchtung, Entfeuchtung und Wasseraufbereitung 7W/m² in Neubauten resp. 12W/m² in bestehenden Gebäuden nicht
-überschreitet.
-1
+<sup>1</sup> Anlagen zur Kühlung, Befeuchtung und Entfeuchtung, die der Verbesserung des Komforts in bestehenden Gebäuden dienen, müssen so geplant und ausgeführt werden, dass sie:
 
-14
+- a) die für den Transport und die Behandlung von Fluiden erforderliche elektrische Leistung, einschliesslich der Leistung für Kühlung, Befeuchtung, Entfeuchtung und Wasserbehandlung, 12 W pro m² gekühlte Nettofläche nicht überschreitet, oder
+- b) die Kaltwassertemperaturen und die Leistungszahlen für die Kälteerzeugung dem Stand der Technik entsprechen, ebenso wie die Planung und der Betrieb einer eventuellen Entfeuchtung.
 
-730.100
-Bei Anlagen für die Komfortkühlung, welche nicht unter Absatz 1 fallen,
-sind die Kaltwassertemperaturen und die Leistungszahlen für die Kälteerzeugung nach dem Stand der Technik auszulegen und zu betreiben, dies im
-Sinne der Norm SIA 382/1.
-2
+<sup>2</sup> Bei Anlagen welche Absatz 1 nicht erfüllen, ist die Eigenstromproduktion nach Artikel 60 Absatz 2 mit dem Verhältnis der Energy Efficiency Ratio (EER) nach dem Stand der Technik zur EER des eingesetzten Prozesses zu multiplizieren.
 
-Bei Anlagen, welche nicht unter Absatz 1 fallen, müssen die Auslegung
-und der Betrieb einer allfälligen Befeuchtung nach dem Stand der Technik
-erfolgen, dies im Sinne der Norm SIA 382/1.
-3
+<sup>3</sup> Für Wohngebäude, die nicht unter Artikel 60 fallen und Absatz 1 nicht einhalten können, kann eine Ausnahme im Sinne einer eigenen Stromproduktion gewährt werden, die den Mehrverbrauch an Elektrizität gegenüber dem Stand der Technik ausgleicht.
 
-Art. 28
+###### Art. 43 Elektrizitätsbedarf für die Beleuchtung grosser Gebäude
 
-Elektrische Energie in Gebäuden
+<sup>1</sup> Bei Neubauten, Umbauten und Umnutzungen mit einer Energiebezugsfläche (EBF) von mehr als 1000 m² muss die Einhaltung der Grenzwerte für den jährlichen Elektrizitätsbedarf für Beleuchtung E<sub>L</sub> gemäss Norm SIA 387/4, nachgewiesen werden. Davon ausgenommen sind Wohnbauten oder Teile davon.
 
-Für Neubauten, Umbauten und Umnutzungen mit einer Energiebezugsfläche (AE) von mehr als 1'000 Quadratmetern muss die Einhaltung der Grenzwerte für den jährlichen Elektrizitätsbedarf gemäss SIA 380/4 "Elektrische
-Energie im Hochbau", für Beleuchtung E'Li und entweder Lüftung E'V oder
-Lüftung/Klimatisierung E'VCH nachgewiesen werden. Davon ausgenommen
-sind Wohnbauten oder Teile davon.
-1
+<sup>2</sup> Die Anforderung gemäss Absatz 1 gilt ebenfalls als erfüllt, wenn mit dem Hilfsprogramm Beleuchtung der EnFK nachgewiesen wird, dass die Vorgabe an die spezifische Leistung p<sub>L</sub> bestimmt aus Grenz- respektive Zielwert gemäss Tabelle 13 der Norm SIA 387/4 eingehalten wird.
 
-Beleuchtung: Wird der Nachweis erbracht, dass der Zielwert der spezifischen Leistung für die Beleuchtung pLi eingehalten wird, kann auf den
-Nachweis der Einhaltung des Grenzwerts für den jährlichen Elektrizitätsbedarf Beleuchtung verzichtet werden.
-2
+###### Art. 44 Leuchtreklamen im Aussenbereich
 
-Lüftung: Wird der Nachweis erbracht, dass der Grenzwert der spezifischen
-Leistung für die Lüftung pV eingehalten wird, kann auf den Nachweis der
-Einhaltung des Grenzwerts für den jährlichen Elektrizitätsbedarfs Lüftung
-verzichtet werden. Auf den Nachweis Lüftung kann verzichtet werden, wenn
-die mechanisch belüftete Nettofläche weniger als 500 Quadratmeter beträgt.
-3
+<sup>1</sup> Als Leuchtreklamen im Aussenbereich gelten Lichtwerbeanlage mit textlicher oder bildlicher Darstellung von Namen, Logos, Slogans, usw.
 
-Lüftung/Klimatisierung: Wird der Nachweis erbracht, dass der elektrische
-Leistungsbedarf für Lüftung/Klimatisierung für eine neue Anlage 7W/m² oder
-für eine bestehende und sanierte Anlage 12W/m² oder kleiner ist (vgl. Art.
-27), kann auf den Nachweis der Einhaltung des Grenzwerts für den jährlichen Elektrizitätsbedarf Lüftung/Kimatisierung verzichtet werden.
-4
+<sup>2</sup> Leuchtreklamen im Aussenbereich werden zwischen Mitternacht und 6 Uhr ausgeschaltet, wenn die von der Reklame betroffene Aktivität eingestellt wurde.
 
-Art. 28a * Pflicht zur Nutzung der Sonnenenergie bei neuen Gebäuden
-Beim Bau neuer Gebäude mit einer anrechenbaren Gebäudefläche von
-mehr als 300 m² ist auf den Dächern oder an den Fassaden eine Solaranlage, zu erstellen. Als anrechenbare Gebäudefläche gilt die Fläche innerhalb
-der projizierten Fassadenlinie.
-1
+<sup>3</sup> Wenn die von der Leuchtreklame betroffenen Aktivitäten nach Mitternacht fortgesetzt werden, wird die Leuchtreklame spätestens eine Stunde nach Beendigung der Aktivität ausgeschaltet.
 
-Die Fläche der Solarpanels oder der Sonnenkollektoren muss mindestens
-40 Prozent der anrechenbaren Gebäudefläche betragen.
-2
+<sup>4</sup> Von diesen zeitlichen Beschränkungen ausgenommen sind Leuchtreklamen im Aussenbereich von öffentlichem Interesse, die insbesondere eine Sicherheitsfunktion haben oder einen Notdienst betreffen, insbesondere für Krankenhäuser, Notdienstapotheken, Feuerwehr, Polizei sowie die Leuchtreklame von Hotels und anderen touristisch relevanten Einrichtungen.
 
-15
+###### Art. 45 Nächtliche Beleuchtung von Nichtwohnbauten
 
-730.100
-Die Anträge auf Ausnahmen sind in Artikel 7 dieser Verordnung geregelt.
-Nicht als wirtschaftlich unverhältnismässig gilt eine Solaranlage, deren Gestehungskosten bei Berechnung mit einer Amortisationszeit von 25 Jahren
-unter 20 Rp/kWh liegen.
-3
+<sup>1</sup> Unter nächtlicher Beleuchtung von Nichtwohnbauten versteht man die von aussen erfolgte Beleuchtung von Gebäudefassaden und Aussenräumen oder die von aussen sichtbare Innenbeleuchtung von Geschäften (Schaufenstern), Büros, öffentlichen Einrichtungen, Unternehmen oder Lagerhäusern sowie von öffentlichen Infrastrukturen genutzt wird.
 
-5 Beheizte Schwimmbäder
-Art. 29
+<sup>2</sup> Die nächtliche Beleuchtung dieser Bauten oder Bauteile wird zwischen Mitternacht und 6 Uhr morgens ausgeschaltet, wenn die Aktivität in dem Gebäude eingestellt wurde.
 
-Grundsatz
+<sup>3</sup> Wenn die entsprechenden Aktivitäten nach Mitternacht fortgesetzt werden, wird die Beleuchtung spätestens eine Stunde nach Beendigung der Aktivitäten ausgeschaltet.
 
-Der Bau neuer und die Sanierung bestehender beheizter Bäder sowie der
-Ersatz und die wesentliche Änderung der technischen Anlagen zu deren Beheizung sind bewilligungspflichtig.
-1
+<sup>4</sup> Ausgenommen von diesen zeitlichen Beschränkungen ist die Beleuchtung von Gebäuden, die eine Sicherheitsfunktion haben oder einen Notdienst betreffen, insbesondere Krankenhäuser, Notfallapotheken, Feuerwehr, Polizei und andere eminente touristische Orte.
 
-Wasserbecken mit weniger als 8m³ Inhalt gelten nicht als Schwimmbäder
-im Sinne von Absatz 1.
-2
+<sup>5</sup> Die Spezialgesetzgebung, insbesondere im Bereich der Sicherheit und öffentlichen Ordnung, bleibt vorbehalten.
 
-Die Beheizung mithilfe einer Wärmepumpe ist erlaubt, unter der Bedingung
-dass das Schwimmbad mit einer Abdeckung der Wasserfläche gegen Wärmeverluste ausgerüstet wird.
-3
+###### Art. 46 Ladestationen für Elektrofahrzeuge
 
-Art. 30
+<sup>1</sup> Die neuen Ladeinfrastrukturen müssen ein dynamisches Lastmanagement ermöglichen, sobald mehrere Ladestationen am gleichen Anschlusspunkt an das Verteilnetz installiert werden könnten.
 
-Allgemeine Anforderungen
+<sup>2</sup> Im Übrigen gilt das Merkblatt SIA 2060 "Infrastruktur für Elektrofahrzeuge in Gebäuden".
 
-Das Schwimmbad muss mit einer Abdeckung der Wasserfläche gegen
-Wärmeverluste ausgerüstet sein.
-1
+### 4.1.3 Beheizte Schwimmbäder
 
-2
+###### Art. 47 Grundsätze
 
-Die Wärme aus dem Schwimmbadabwasser ist zurückzugewinnen.
+<sup>1</sup> Soweit nicht anders geregelt, gelten die Anforderungen dieses Kapitels für Innen- und Aussenanlagen beim Bau, der Errichtung und der Sanierung von beheizten Schwimmbädern sowie für den Ersatz und den Umbau der technischen Anlagen, die diese mit Wärme, Wasser und Luft versorgen.
 
-Die Regelung der Wassertemperatur des Schwimmbads muss mit Instrumenten hoher Präzision ausgeführt werden.
-3
+<sup>2</sup> Als Schwimmbad gelten alle Wasserbecken mit einem Fassungsvermögen von 8 m³ oder mehr.
 
-Die Wände des Schwimmbads sowie sein Grund auf mindestens drei Meter ins Innere müssen vor Wärmeverlusten geschützt sein. Der U-Wert muss
-kleiner oder gleich als 0.4W/m²K sein.
-4
+<sup>3</sup> Das Wasser des Schwimmbads wird ohne fossile Energie oder elektrische Direktheizung beheizt.
 
-Art. 31
+<sup>4</sup> Die Wasserfläche des Schwimmbeckens muss mit einer Abdeckung gegen Verdunstung und Wärmeverluste ausgerüstet sein.
 
-Schwimmbäder im Innenbereich
+<sup>5</sup> Die im abgelassenen Wasser enthaltene Wärme, die für die tägliche Erneuerung des Zusatzwassers benötigt wird, muss zurückgewonnen werden.
 
-Das Wasser des Schwimmbads ist im Minimum zur Hälfte durch erneuerbare Energien oder nicht anders nutzbarer Abwärme zu beheizen.
-1
+<sup>6</sup> Die Auflagen über Raumheizung, Lüftung und Warmwasser bleiben vorbehalten.
 
-Handelt es sich um ein öffentlich zugängliches Schwimmbad und ist die
-Wasserfläche grösser als 50 Quadratmeter, so wird wenn möglich mindestens die Hälfte des Wassers mit erneuerbarer Energie oder nicht anders
-nutzbarer Abwärme beheizt.
-2
+###### Art. 48 Isolation von Schwimmbecken
 
-16
+<sup>1</sup> Die Wände des Schwimmbeckens sowie sein Grund auf mindestens drei Meter ins Innere müssen vor Wärmeverlusten geschützt sein. Der einzuplanende U-Wert muss kleiner oder gleich als 0,4 W/(m²·K) sein.
 
-730.100
-Die Auflagen bezüglich der Beheizung von Räumen und der Lüftung bleiben vorbehalten.
-3
+<sup>2</sup> Bei der Sanierung von Schwimmbecken beziehen sich die in Absatz 1 genannten Anforderungen nur auf die von den Umbauten betroffenen Elemente des benetzten Perimeters.
 
-Art. 32
+###### Art. 49 Zerlegbare oberirdische Schwimmbäder
 
-Freiluftbäder
+<sup>1</sup> Ein oberirdisches zerlegbares Schwimmbad, das nicht nach den Anforderungen von Artikel 48 Absatz 1 isoliert ist, darf nicht beheizt werden.
 
-Das Wasser des Schwimmbads ist mit erneuerbarer Energie oder nicht
-anders nutzbarer Abwärme zu beheizen.
-1
+<sup>2</sup> Ein oberirdisches, zerlegbares Schwimmbad, das gemäss den Anforderungen von Artikel 48 Absatz 1 isoliert ist, darf ausschliesslich durch erneuerbare Energien oder Abwärme (Wärmepumpe, Solarthermie, usw.) beheizt werden.
 
-Handelt es sich um ein öffentlich zugängliches Schwimmbad und ist die
-Wasserfläche grösser als 200 Quadratmeter, so wird mindestens die Hälfte
-des Wassers mit erneuerbarer Energie oder nicht anders nutzbarer Abwärme beheizt.
-2
+### 4.1.4 Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
 
-6 Verbrauchsabhängige Heiz- und
-Warmwasserkostenabrechnung
-Art. 33
+###### Art. 50 Ausrüstungspflicht bei Neubauten
 
-Ausrüstungspflicht bei Neubauten
+<sup>1</sup> Neue Gebäude mit zentraler Wärmeversorgung für fünf oder mehr Nutzeinheiten sind mit den nötigen Geräten zur Erfassung des individuellen Wärmeverbrauchs für Warmwasser auszurüsten.
 
-Neue Gebäude und neue Gebäudegruppen mit zentraler Wärmeversorgung für fünf oder mehr Nutzeinheiten sind mit den nötigen Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser
-auszurüsten.
-1
+<sup>2</sup> Neue Gebäude mit zentraler Wärmeversorgung für eine Gebäudegruppe sind mit den nötigen Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung pro Gebäude auszurüsten.
 
-Bei Flächenheizungen ist für den Bauteil zwischen der Wärmeabgabe und
-der angrenzenden Nutzeinheit ein U-Wert von maximal 0.7W/m²K einzuhalten.
-2
+###### Art. 51 Ausrüstungspflicht für umfassende Renovationen
 
-Art. 34
+<sup>1</sup> Wenn die Heizungsanlage (Wärmeerzeugung und Verteilung) und/oder die Warmwassererzeugung und Verteilung in einem bestehenden Gebäude, das über eine Heizzentrale für 5 oder mehr Nutzeinheiten verfügt, ersetzt wird, muss das Gebäude mit den Geräten ausgestattet werden, die für die Erfassung der individuellen Abrechnung der Heiz- und/oder Warmwasserkosten erforderlich sind.
 
-Ausrüstungspflicht für bestehende Bauten
+<sup>2</sup> In einer Gruppe von Gebäuden, die an eine Heizzentrale angeschlossen sind, müssen die für die Erstellung der individuellen Heizkostenabrechnung pro Gebäude erforderlichen Geräte installiert werden, wenn mehr als 75 Prozent der Gebäudehülle eines oder mehrerer Gebäude renoviert wird.
 
-Bestehende Gebäude und bestehende Gebäudegruppen mit zentraler
-Wärmeversorgung für fünf oder mehr Nutzeinheiten sind mit den nötigen
-Geräten zur Erfassung des individuellen Wärmeverbrauchs für die Heizung
-auszurüsten und mit Einrichtungen zu versehen, die es ermöglichen, die
-Raumlufttemperatur individuell einzustellen und selbstständig zu regeln, soweit dies technisch wie betrieblich möglich und der Aufwand verhältnismässig ist.
-1
+###### Art. 52 Wärmedämmung bei Flächenheizungen
 
-Der individuelle Wärmeverbrauch für Warmwasser muss mit entsprechenden Einrichtungen erfasst und abgerechnet werden können. Dies gilt von
-dem Zeitpunkt an, ab dem das Warmwasser-Verteilsystem ersetzt ist.
-2
+<sup>1</sup> Bei Flächenheizungen ist für den Bauteil zwischen der Wärmeabgabe und der angrenzenden Nutzeinheit ein U-Wert von maximal 0,7 W/(m²·K) einzuhalten.
 
-17
+###### Art. 53 Abrechnung
 
-730.100
-Art. 35
+<sup>1</sup> In Gebäuden und Gebäudegruppen, für welche eine Ausrüstungspflicht besteht, sind die Kosten für den Wärmeverbrauch (Heizenergie und Warmwasser) zum überwiegenden Teil anhand des effektiv gemessenen Verbrauchs der einzelnen Nutzeinheiten abzurechnen.
 
-Ausrüstungspflicht bei wesentlichen Änderungen
+<sup>2</sup> Für die entsprechenden Abrechnungen dürfen nur Geräte verwendet werden, die der Verordnung über Messmittel für thermische Energie (TMmV) entsprechen.
 
-Bestehende Gebäude mit zentraler Wärmeversorgung für fünf oder mehr
-Nutzeinheiten sind bei einer Gesamterneuerung des Heizungs- und/oder
-des Produktions- und Verteilung des Warmwassersystems mit den Geräten
-zur Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
-1
+<sup>3</sup> Für die Verteilung der Kosten sind die im Abrechnungsmodell des Bundesamtes für Energie formulierten Grundsätze einzuhalten.
 
-Bestehende Gebäudegruppen mit zentraler Wärmeversorgung sind mit den
-Geräten zur Erfassung des Wärmeverbrauchs für Heizung pro Gebäude
-auszurüsten, wenn an einem oder mehreren Gebäuden die Gebäudehülle
-zu über 75 Prozent saniert wird.
-2
+<sup>4</sup> Die Nutzeinheiten, deren Zähler durch eine Zählerpanne ausser Betrieb gesetzt wurden, erhalten ihre Abrechnung anhand eines Berechnungsschlüssels, welcher sich auf die bewohnte Fläche, das Volumen der Räume oder einen anderen nachvollziehbaren Verteilschlüssel stützt. Die restlichen Nutzeinheiten ohne Zählerpanne, erhalten Ihre Abrechnung weiterhin aufgrund der gemessenen Verbräuche.
 
-Art. 36
+###### Art. 54 Ausnahme für energieeffiziente Gebäude
 
-Abrechnung
+<sup>1</sup> Neue Gebäude sind von der Ausrüstungspflicht und der Pflicht zur Erstellung einer individuellen Heizkostenabrechnung befreit, wenn sie über ein Label Minergie-P®, Minergie-A® oder ein GEAK A/A verfügen.
 
-In Gebäuden und Gebäudegruppen, für welche eine Ausrüstungspflicht besteht, sind die Kosten für den Wärmeverbrauch (Heizenergie und Warmwasser) zum überwiegenden Teil anhand des effektiv gemessenen Verbrauchs
-der einzelnen Nutzeinheiten abzurechnen.
-1
+<sup>2</sup> Bestehende Gebäude und Gebäudegruppen mit 5 oder mehr Nutzeinheiten sind von der Ausstattungspflicht und der Pflicht zur Erstellung einer individuellen Heizkostenabrechnung ausgenommen, wenn:
 
-Für die entsprechenden Abrechnungen dürfen nur Geräte verwendet werden, deren Konformität durch das Bundesamt für Metrologie METAS anerkannt wird.
-2
+- a) die installierte Leistung für die Wärmeerzeugung (einschliesslich Warmwasser) weniger als 20 W pro m² EBF beträgt, oder
+- b) sie verfügen über ein Minergie-Systemerneuerung®-Label, oder
+- c) sie verfügen über ein GEAK C/C nach der Renovation, oder
+- d) d) ihr Wärmebedarf (Heizung und Warmwasser) wird mindestens zur Hälfte durch erneuerbare Energien oder ungenutzte Abwärme gedeckt.
 
-Für die Verteilung der Kosten sind die im Abrechnungsmodell des Bundesamtes für Energie formulierten Grundsätze einzuhalten.
-3
+## 4.2 Anforderungen an die Deckung des Wärmebedarfs und die eigene Elektrizitätserzeugung bei Neubauten
 
-Die Nutzeinheiten, deren Zähler durch eine Zählerpanne ausser Betrieb
-gesetzt wurden, erhalten ihre Abrechnung anhand eines Berechnungsschlüssels, welcher sich auf die bewohnte Fläche, das Volumen der Räume
-oder einen anderen nachvollziehbaren Verteilschlüssel stützt. Die restlichen
-Nutzeinheiten ohne Zählerpanne, erhalten Ihre Abrechnung weiterhin aufgrund der gemessenen Verbräuche.
-4
+###### Art. 55 Anforderungen an die Deckung des Wärmebedarfs bei Neubauten
 
-Art. 37
+<sup>1</sup> Der gewichtete jährliche Energiebedarf für Heizung, Warmwasserbereitung, Lüftung und Kühlung in neu zu errichtenden Gebäuden und Erweiterungen (Aufstockungen, Anbauten, usw.) darf die folgenden Werte nicht überschreiten:
 
-Befreiung bei Neubauten und bei wesentlichen Erneuerungen
+| Gebäudekategorie | Name | Grenzwerte für Neubauten EHWLK in kWh/m² |
+|---|---|---|
+| I | Wohnen MFH | 35 |
+| II | Wohnen EFH | 35 |
+| III | Verwaltung | 40 |
+| IV | Schulen | 35 |
+| V | Verkauf | 40 |
+| VI | Restaurants | 45 |
+| VII | Versammlungslokale | 40 |
+| VIII | Spitäler | 70 |
+| IX | Industrie | 20 |
+| X | Lager | 20 |
+| XI | Sportbauten | 25 |
+| XII | Hallenbäder | Keine Anforderung |
 
-Von der Ausrüstungs- und Abrechnungspflicht verbrauchsabhängiger Heizund Warmwasserkostenabrechnung befreit sind Gebäude und Gebäudegruppen:
-1
+<sup>2</sup> Für die Kategorien VI (Restaurants) und XI (Sportbauten) berücksichtigen die Grenzwerte nicht den Bedarf für Warmwasser.
 
-a)
-b)
-c)
+<sup>3</sup> Bei Projekten der Kategorie XII (Hallenbäder) muss die Nutzung der Abwärme aus der Abluft und dem Bade- und Duschwasser optimiert werden.
 
-18
+<sup>4</sup> Für die Verwendung erneuerbarer gasförmiger oder flüssiger Brennstoffe sowie synthetischer Brennstoffe aus erneuerbaren Energieressourcen gelten die folgenden Anforderungen:
 
-deren installierte Wärmeerzeugerleistung (inkl. Warmwasser) weniger
-als 20 Watt pro Quadratmeter Energiebezugsfläche beträgt, oder
-die ein MINERGIE-Zertifikat erhalten haben, oder
-deren Wärmebedarf (Heizung und Warmwasser) im minimum zu 50
-Prozent durch erneuerbare Energien gedeckt wird.
+- a) der Einsatz dieser Brennstoffe bewirkt eine Emissionsminderung im Treibhausgasinventar der Schweiz im laufenden oder in einem der beiden Vorjahre unter Berücksichtigung der nationalen Gewichtungsfaktoren;
+- b) die Brennstoffe stammen nicht aus dem Lebensmittel- oder Energiepflanzenanbau;
+- c) die Zertifikate werden von anerkannten Stellen ausgestellt;
+- d) die Bilanzierung wird von einer anerkannten, zentralen Stelle vorgenommen, deren Daten öffentlich einsehbar sind;
+- e) die Zertifikate, die einer Lebensdauer des Heizkessels von 20 Jahren entsprechen, werden einmalig im Rahmen des Antrags auf eine Baugenehmigung für den neuen Wärmeerzeuger ausgestellt;
+- f) die zu erwerbenden Zertifikate in kWh werden wie folgt berechnet: der berechnete jährliche Energiebedarf für Heizung und Warmwasser x 20 Jahre x 2[^1] .
 
-730.100
-7 Vorzeigefunktion von öffentlichen Gebäuden
-Art. 38
+<sup>5</sup> Die Anforderungen müssen durch Massnahmen erfüllt werden, die vor Ort angewendet werden.
 
-Grundsatz
+###### Art. 56 Grundsätze für die Berechnung
 
-Bauten und Anlagen, die im Besitz des Kantons, der Gemeinden oder
-anderer öffentlicher Körperschaften sind, sollen beispielhaft gebaut und
-betrieben werden.
-1
+<sup>1</sup> Zur Berechnung des gewichteten Jahresenergiebedarfs für Heizung, Warmwasserbereitung, Lüftung und Kühlung wird der Wärmebedarf für Heizung (Q<sub>H,eff</sub>) und Warmwasser (Q<sub>WW</sub>) durch den Wirkungsgrad (η) der installierten Wärmeerzeuger unter Berücksichtigung ihres jeweiligen Anteils an der Wärmebereitstellung dividiert. Das Ergebnis wird mit dem Gewichtungsfaktor (g) der verwendeten Energieträger multipliziert. Zum Ergebnis der Multiplikation wird der Stromaufwand für Lüftung und Kühlung (E<sub>LK</sub>) addiert, der ebenfalls mit dem Gewichtungsfaktor (g) multipliziert wird.
 
-Insbesondere werden die Bauten und Anlagen so gebaut, dass der Energieverbrauch minimal ist und dass eine höchstmögliche Deckung des verbleibenden Energiebedarfs mittels Abwärme und erneuerbarer Energien erbracht wird.
-2
+<sup>2</sup> Bei der Berechnung des Energiebedarfs wird nur hochwertige Energie berücksichtigt, die dem Gebäude zur Beheizung, Belüftung und Kühlung von Räumen sowie zur Warmwasserbereitung zugeführt wird, ohne Berücksichtigung einer möglichen Energie für Produktionsprozesse, die insbesondere von einer besonderen Nutzung der Räume abhängt.
 
-Art. 39
+<sup>3</sup> Strom aus eigener Produktion wird bei der Berechnung des gewichteten Jahresenergiebedarfs nicht berücksichtigt. Ausgenommen ist jedoch Strom aus Wärmekraftkopplungsanlagen (WKK), die in dem betreffenden Gebäude installiert sind.
 
-Vom Kanton erbaute oder subventionierte Gebäude
+<sup>4</sup> Die Gewichtungsfaktoren (g), die auf die verschiedenen Energieträger angewendet werden, sind die von der EnDK festgelegten nationalen Faktoren.
 
-Neubauten und bedeutende Renovationen die vom Kanton ausgeführt werden, haben energietechnischen Anforderungen und erhöhten oder zumindest gleichwertigen Komfortanforderungen gemäss dem Reglement des Minergie-Standards zu entsprechen.
-1
+###### Art. 57 Nachweis mithilfe von Standardlösungen
 
-Neubauten und bedeutende Renovationen im öffentlichen Interesse die
-vom Kanton subventioniert werden, haben dem Minergie-Standard zu entsprechen. Andernfalls verlieren diese Bauten, nach Ansetzung einer genügenden Nachbesserungsfrist, die entsprechenden Subventionen.
-2
+<sup>1</sup> Für die Gebäudekategorien I (Mehrfamilienhaus) und II (Einfamilienhaus) gilt die Anforderung nach Artikel 55 als erfüllt, wenn das Projekt einer der nachfolgend aufgeführten Kombinationen von Standardlösungen entspricht, die nach den Regeln der Technik angewendet werden.
 
-Ausnahmen im Sinne von Artikel 7 werden vom zuständigen Departement
-behandelt. Sie können gewährt werden:
-3
+<sup>2</sup> Bei neuen Gebäuden, deren opake Bauteile gegen aussen einen U<sub>w</sub>-Wert von 0,17 W/(m²·K) und deren Fenster einen U<sub>w</sub>-Wert von 1,00 W/(m²·K) einhalten, muss alternativ vorgesehen werden:
 
-a)
-b)
-c)
-d)
+- a) einer kontrollierten mechanischen Wohnungslüftung kombiniert mit:
+  -  einer elektrischen Wärmepumpe, Erdsonde/Wasser oder Wasser/Wasser,
+  -  einer automatischen Holzfeuerung,
+  -  einer Fernwärmeheizung (KVA, ARA oder erneuerbare Energien),
+  -  einer elektrischen Wärmepumpe Luft/Wasser;
+- b) einer thermischen Solaranlage zur Warmwasserbereitung mit einer Fläche von mindestens 2 Prozent des EBF, kombiniert mit:
+  -  einer elektrischen Wärmepumpe, Erdsonde/Wasser oder Wasser/Wasser,
+  -  einer automatischen Holzfeuerung,
+  -  einer Fernwärmeheizung (KVA, ARA oder erneuerbare Energien),
+  -  einer elektrischen Wärmepumpe Luft/Wasser,
+  -  einer Stückholzfeuerung.
 
-für geschützte Bauten;
-für Bauten, deren Nutzungszweck die Anwendung des Minergie-Standards nicht rechtfertigt;
-für Renovationen bei denen der Einbau einer kontrollierten Lüftung unverhältnismässig ist;
-für Neubauten oder Renovationen, die an eine bestehende mit fossilen
-Energien betriebene Fernwärmeheizung angeschlossen werden und
-bei welchen die Erreichung des Minergie-Standards Isolationswerte
-verlangen würde, welche besser als 65 Prozent der Grenzwerte der
-Norm SIA 380/1 sind.
+<sup>3</sup> Bei neuen Gebäuden, deren opake Bauteile gegen aussen einen U<sub>w</sub>-Wert von 0,15 W/(m²·K) einhalten, muss alternativ vorgesehen werden:
 
-19
+- a) Fenster mit einem U<sub>w</sub> -Wert von 1,00 W/(m²·K) in Kombination mit:
+  -  einer elektrischen Wärmepumpe, Erdsonde/Wasser oder Wasser/Wasser,
+  -  einer automatischen Holzheizung,
+  -  einer Fernwärmeheizung (KVA, ARA oder erneuerbare Energien);
+- b) Fenster mit einem U<sub>w</sub> -Wert von 0,80 W/(m²·K) in Kombination mit;
+  -  einer elektrischen Wärmepumpe, Erdsonde/Wasser oder Wasser/Wasser,
+  -  einer automatischen Holzheizung,
+  -  einer Fernwärmeheizung (KVA, ARA oder erneuerbare Energien),
+  -  einer elektrischen Wärmepumpe Luft/Wasser.
 
-730.100
-8 Qualitätsstandards im Gebäudebereich
-Art. 40
+<sup>4</sup> Die betreffenden Standardlösungen werden nur dann anerkannt, wenn die folgenden zusätzlichen Bedingungen erfüllt sind:
 
-Bonus auf die Ausnützungsziffer
+- a) Der Wirkungsgrad der Wärmerückgewinnung der kontrollierten mechanischen Wohnungslüftung muss mindestens 80 Prozent betragen;
+- b) Der fossile Energieanteil der Fernwärme darf kleiner oder gleich 25 Prozent betragen.
 
-Gesuchsteller einer Baubewilligung für ein Minergie-Gebäude oder zum
-Umbau eines bestehenden Gebäudes in ein Minergie-Gebäude haben Anrecht auf den im Artikel 20 Absatz 1 des Energiegesetzes vom 15. Januar
-2004 vorgesehenen Bonus auf die Ausnützungsziffer.
-1
+<sup>5</sup> Das von der EnDK zur Verfügung gestellte Nachweisinstrument für einfache Gebäude (ENteb) kann anstelle der Kombinationen von Standardlösungen aus Absatz 1 verwendet werden.
 
-Bei Vorlegen eines anderen Qualitäts-Energie-Zertifikats, national oder international anerkannt, kann das Departement nach Analyse der Gleichwertigkeit entscheiden, ob ein Bonus auf die Ausnützungsziffer gemäss Artikel
-20 Absatz 1 des Energiegesetzes, erteilt werden kann.
-2
+###### Art. 58 Eigene Elektrizitätserzeugung bei Neubauten und Erweiterungen bestehender Gebäude
 
-In Zonen ohne Ausnützungsziffer gewähren die Gemeinden andere Fördermassnahmen sinngemäss und im Rahmen des Möglichen.
-3
+<sup>1</sup> Unter einer Anlage "in der Nähe des Gebäudes" versteht man eine Anlage, die sich auf derselben Parzelle wie das Gebäude oder auf einer benachbarten Parzelle befindet.
 
-Art. 41
+<sup>2</sup> Die finanzielle Beteiligung an einer Anlage zur Erzeugung erneuerbarer Energie, die sich ausserhalb des Standorts befindet, ist in Artikel 59 geregelt.
 
-Nutzung des Grundwassers
+###### Art. 59 Finanzielle Beteiligung an einer Anlage, die eine erneuerbare Energieressource nutzt
 
-Grundwasser kann unentgeltlich zu thermischen Zwecken für Minergie und
-Minergie-P-Gebäude genutzt werden. Die Bestimmungen des kantonalen
-Gesetzes über die Nutzbarmachung der Wasserkräfte und der Gewässerschutzgesetzgebung bleiben vorbehalten.
-1
+<sup>1</sup> Wenn der Gesuchsteller einer Baubewilligung sich anstelle der Installation einer Elektrizitätserzeugungsanlage im, auf oder in der Nähe des Gebäudes finanziell an einer Anlage zur Elektrizitätserzeugung beteiligen will, die eine erneuerbare Energieressource auf dem Gebiet des Kantons oder eines Nachbarkantons nutzt, muss er das Dossier dem Baubewilligungsgesuch beilegen.
 
-9 Vollzug
-Art. 42
+<sup>2</sup> Das Dossier umfasst:
 
-Baubewilligungsgesuch
+- a) die vollständigen Kontaktdaten des Antragstellers;
+- b) relevante Informationen über das Gebäude, das im Prinzip mit einer Photovoltaikanlage ausgestattet werden sollte;
+- c) den Lageplan der Stromerzeugungsanlage;
+- d) detaillierte Angaben zum Projektträger der Stromerzeugungsanlage;
+- e) Informationen über den Fortschritt des Stromerzeugungsprojekts;
+- f) Informationen über die spezifische Investition in die Stromerzeugungsanlage in Franken pro jährlich erzeugte Kilowattstunde.
 
-Die Einhaltung der Bestimmungen dieser Verordnung, sowie allfällige Ausnahmen werden mittels eines Energienachweises erbracht.
-1
+<sup>3</sup> Die für die Baubewilligung zuständige Behörde muss eine Vormeinung der Dienststelle verlangen.
 
-Der Nachweis wird anhand der entsprechenden Formulare und den Richtlinien der Dienststelle erbracht. Der Nachweis ist sowohl vom Bauherrn als
-auch vom Projektverfasser zu unterschreiben.
-2
+<sup>4</sup> Der Antrag auf finanzielle Beteiligung an einer Anlage zur Erzeugung von Strom aus erneuerbaren Energiequellen oder an einer Erweiterung dieser Anlage wird angenommen, wenn:
 
-Ein Minergie-Zertifikat gilt als Energienachweis für die Anforderungen von
-Artikel 9 ''Anforderungen und Nachweis winterlicher Wärmeschutz'' und für
-die Anforderungen von Kapitel 3 ''Höchstanteil an nicht erneuerbaren Energien bei Neubauten''.
-3
+- a) die Anlage über eine rechtskräftige Baugenehmigung verfügt;
+- b) die Anlage zum Zeitpunkt des Baugesuchs noch nicht in Betrieb ist;
+- c) der Eigentümer der Anlage sich mit der finanziellen Beteiligung des Antragstellers einverstanden erklärt;
+- d) die vom Gesuchsteller finanzierte voraussichtliche Jahresproduktion mindestens derjenigen, die mit einer Photovoltaikanlage auf dem geplanten Gebäude erreicht werden könnte entspricht.
 
-20
+<sup>5</sup> Der Besitzer der Anlage reicht der Dienststelle das Inbetriebnahmeprotokoll innerhalb von 30 Tagen nach Erhalt ein.
 
-730.100
-Art. 43
+###### Art. 60 Deckung des Strombedarfs für die Kühlung, Befeuchtung und Entfeuchtung von Gebäuden
 
-Baubewilligungspflichtige Projekte
+<sup>1</sup> Der saisonale Stromverbrauch der Hauptgeräte, die für die Erzeugung und Verteilung von Kälte oder Dampf benötigt werden, bestimmt die Menge an Strom, die in dem betreffenden Zeitraum erzeugt werden muss.
 
-Bei den Bauten und Anlagen welche aufgrund der Baugesetzgebung einer
-Baubewilligung unterliegen, ist der Energienachweis integrierender Bestandteil des Baugesuches.
-1
+<sup>2</sup> Die benötigte Strommenge in kWh kann der Einfachheit halber berechnet werden, indem die gesamte elektrische Leistung in kW der Geräte, die für die Erzeugung und Verteilung von Kälte und Dampf benötigt werden, mit 1'000 Stunden multipliziert wird.
 
-Das Dossier wird im Rahmen des ordentlichen Baubewilligungsverfahrens
-behandelt.
-2
+<sup>3</sup> Die Stromerzeugung, die für die Kühlung benötigt wird, wird von April bis September betrachtet. Die Stromerzeugung im Zusammenhang mit der Befeuchtung und Entfeuchtung wird von November bis Februar betrachtet.
 
-Wenn die Gemeinde für den Vollzug die notwendigen Kenntnisse nicht hat
-und diesen nicht an Dritte delegiert, holt sie für die folgenden Bestimmungen
-bei der Dienststelle eine Vormeinung ein: "Kühlräume" (Art. 11), "Gewächshäuser und beheizte Traglufthallen" (Art. 12), "Heizungen im Freien" (Art.
-24), "Kühlung, Be- und Entfeuchtung" (Art. 27), "Elektrische Energie in Gebäuden" (Art. 28), und "Beheizte Schwimmbäder" (Art. 29, 30, 31 und 32).
-3
+<sup>4</sup> Eine Simulation der benötigten Strommenge, die von einem spezialisierten Büro erstellt und fachgerecht durchgeführt wird, wird akzeptiert.
 
-Eine Vormeinung der Dienststelle muss bei Ausnahmebewilligungen abgegeben werden.
-4
+<sup>5</sup> Eine gleichwertige Stromproduktion durch die finanzielle Beteiligung an einer Anlage zur Erzeugung erneuerbarer Energie, die sich ausserhalb des Standorts befindet, ist nach Artikel 59 möglich.
 
-Art. 44
+###### Art. 61 Anforderungen an die Deckung des gesamten Energiebedarfs
 
-Nicht baubewilligungspflichtige Projekte
+<sup>1</sup> Gebäude mit einem Label Minergie-P®, Minergie-A® oder einem GEAK A/A müssen die Einhaltung der Teilanforderungen der Artikel 32, 33 und 34 kEnG nicht nachweisen.
 
-Wenn für ein Projekt keine Baubewilligung oder Energienachweis erforderlich ist, achtet der Bauherr selber auf die Einhaltung der Bestimmungen der
-Gesetzgebung im Energiebereich.
-1
+<sup>2</sup> Grosse Gebäudekomplexe mit einem Minergie-Quartier®-Label müssen die Einhaltung der Teilanforderungen der Artikel 32, 33 und 34 kEnG nicht nachweisen.
 
-Art. 45
+## 4.3 Anforderungen an die Deckung des Wärmebedarfs und die eigene Elektrizitätserzeugung bei bestehenden Gebäuden
 
-Informations-Anfrage bei den Verteilern von leitungsgebundener
-Energie
+###### Art. 62 Erneuerbare Wärme beim Ersatz von Wärmeerzeugungsanlagen
 
-Für Projekte, bei welchen eine Heizungs-, Kühlungs- und/oder Warmwassererzeugungsanlage mittels leitungsgebundener Energie (Gas, Elektrizität,
-Fernwärme, usw.) vorgesehen ist, muss sich der Bauherr oder sein Auftragnehmer vor der Baueingabe über die technischen Möglichkeiten und Anschlussbedingungen bei den Verteilern von leitungsgebundener Energie informieren. Diese Bedingung gilt insbesondere bei Wärmepumpen, Kühlanlagen, Heizkesseln, Warmwasserboilern, usw.
-1
+<sup>1</sup> Die in Artikel 38 Absatz 3 kEnG geforderte Anforderung gilt als erfüllt, wenn:
 
-Die gleiche Bedingung gilt beim Ersatz einer Anlage, auch wenn diese keiner Baubewilligung unterliegt.
-2
+- a) das Projekt einer Standardlösung nach Absatz 2 oder einer Kombination von Standardlösungen nach Absatz 3 entspricht, oder
+- b) das Projekt erfüllt die Anforderungen des Absatzes 4, oder
+- c) das Gebäude mit dem Minergie®-Label ausgezeichnet ist, oder
+- d) das Gebäude mindestens die Klasse D des GEAK für die Gesamtenergieeffizienz erreicht.
 
-Art. 46
+<sup>2</sup> Eine der folgenden Standardlösungen wird für den Ersatz des Wärmeerzeugers ausgeführt:
 
-Gebühren
+- a) Einbau einer thermischen Solaranlage für Heizung und Wassererwärmung – Bedingung: Kollektorfläche ≥ 7 Prozent der Energiebezugsfläche;
+- b) Anschluss an ein Fernwärmenetz, dessen Hauptenergiequelle zu mindestens 75 Prozent erneuerbar ist;
+- c) Wärmepumpenboiler, der an die Heizanlage angeschlossen ist, und eine Photovoltaikanlage. Bedingung: Leistung der Photovoltaikanlage ≥ 5 Wp/m² Energiebezugsfläche;
+- d) mit erneuerbaren Energien automatisch betriebener Grundlast-Wärmeerzeuger mit bivalent betriebenem fossilem Spitzenlastkessel – Bedingung: Der Grundlast-Wärmeerzeuger wird mit erneuerbaren Energien betrieben (Holzschnitzel, Pellets, Erdwärme, Grundwasser oder Aussenluft) und verfügt über eine thermische Leistung von mindestens 50 Prozent der Leistung, die bei der Auslegungstemperatur der Heizungsanlage benötigt wird;
+- e) Einbau einer Wärmepumpe für Heizung und Wassererwärmung;
+- f) Einbau einer automatischen Holzfeuerung für Heizung und Wassererwärmung.
 
-Gebühren und Kosten für die Nachweise, welche Bestandteil des Baugesuchs sind, werden im Rahmen der Baugesetzgebung festgelegt.
-1
+<sup>3</sup> Mindestens zwei der folgenden Standardlösungen müssen ausgeführt sein oder innerhalb von 3 Jahren nach dem Wärmeerzeugerersatz ausgeführt werden:
 
-21
+- a) kompletter Fensterersatz entlang der thermischen Gebäudehülle – Bedingung: U<sub>w</sub> ≤ 0,7 W/(m²·K) und Abstandhalter in Kunststoff oder Edelstahl;
+- b) Dämmung der Fassade – Bedingung: U<sub>w</sub> ≤ 0,20 W/(m²·K);
+- c) Dämmung des Dachs – Bedingung: U<sub>w</sub> ≤ 0,20 W/(m²·K);
+- d) Einbau einer thermischen Solaranlage für die Wassererwärmung – Bedingung: Kollektorfläche ≥ 2 Prozent der Energiebezugsfläche;
+- e) Einbau einer kontrollierten Wohnungslüftungsanlage mit Wärmerückgewinnung. Der Wirkungsgrad der Wärmerückgewinnung muss mindestens 70 Prozent betragen;
+- f) Einbau eines Wärmepumpenboilers.
 
-730.100
-Im Rahmen der Vollzugskontrolle dieser Verordnung erhebt die Dienststelle beim Vorliegen von Mängeln eine Gebühr zwischen 100 und 500 Franken
-beim Bauherrn.
-2
+<sup>4</sup> Die Verwendung von erneuerbaren Brennstoffen beim Austausch in Form von Gasen oder Flüssigkeiten ist zulässig, sofern die folgenden Anforderungen erfüllt sind:
 
-Die Dienststelle legt die Gebühren aufgrund des Umfangs und des Schwierigkeitsgrads der Dossiers sowie der zur Prüfung der Dossiers benötigten
-Zeit fest.
-3
+- a) der Einsatz dieser Brennstoffe bewirkt eine Emissionsminderung im Treibhausgasinventar der Schweiz im laufenden oder in einem der beiden Vorjahre unter Berücksichtigung der nationalen Gewichtungsfaktoren;
+- b) die Brennstoffe stammen nicht aus dem Lebensmittel- oder Energiepflanzenanbau;
+- c) die Zertifikate werden von anerkannten Stellen ausgestellt.
+- d) die Bilanzierung wird von einer anerkannten, zentralen Stelle vorgenommen, deren Daten öffentlich einsehbar sind;
+- e) die Zertifikate für die gesamte Lebensdauer des Heizkessels von 20 Jahren werden einmalig im Rahmen des Baubewilligungsverfahrens für den Wärmeerzeugerersatz vorgelegt;
+- f) die zu erwerbenden Zertifikate in kWh werden wie folgt berechnet: Energiebezugsfläche (m²) × 100 kWh (pro m² und pro Jahr) × 20 Jahre × 0,4[^2] .
 
-Art. 47
+<sup>5</sup> Jedes Wärmeerzeugungssystem, das eine fossile Energie nutzen kann, unterliegt einer Vormeinung von der Dienststelle in Anwendung von Artikel 54 Absatz 2 kEnG.
 
-Vollzugsaufgaben an Private
+<sup>6</sup> Die Anforderungen müssen durch Massnahmen erfüllt werden, die vor Ort angewendet werden.
 
-Die Gemeinde kann Dritte oder private Organisationen zum Vollzug beiziehen und diesen namentlich Prüf-, Kontroll- und Überwachungsaufgaben
-übertragen.
-1
+<sup>7</sup> Ausgenommen von diesen Anforderungen sind Gebäude mit gemischter Nutzung, wenn die Wohnfläche (Kategorien I und II der Norm SIA 380/1) nicht mehr als 150 m² EBF beträgt.
 
-Der Mandatsbeauftragte muss über die notwendigen spezialisierten Kenntnisse und Eignungen verfügen.
-2
+<sup>8</sup> Wenn keiner der in Absatz 1 genannten Vorschläge berücksichtigt wird, muss eine Nachweisführung für die Einhaltung der Reduktion der Deckung des Gesamtwärmebedarfs durch nicht erneuerbare Energien um mindestens 20 Prozent vorgelegt werden.
 
-Art. 48
+###### Art. 63 Ersatz von dezentralen elektrischen Heizungen
 
-Konformitätsbestätigung
+<sup>1</sup> Als umfassende Renovierung im Sinne von Artikel 40 kEnG, gilt eine Renovierung, die es ohne technische Schwierigkeiten ermöglicht, im Rahmen der geplanten Arbeiten eine hydraulische Wärmeverteilung zu installieren.
 
-Nach Abschluss der Arbeiten hat der Bauherr und der Projektverantwortliche gegenüber der zuständigen Behörde eine Bestätigung abzugeben, dass
-die Ausführung dem bewilligten Projekt entspricht.
-1
+<sup>2</sup> Für die Anwendung von Artikel 40 Absatz 2 Buchstabe e kEnG:
 
-Art. 49
+- a) der saisonale Elektrizitätsverbrauch der dezentralen Elektroheizungen bestimmt die in dem betreffenden Zeitraum zu erzeugende Elektrizitätsmenge;
+- b) kann der Verbrauch nachgewiesen werden:
+  -  durch die Vorlage detaillierter Rechnungen der letzten 3 Jahre, oder
+  -  durch die Berechnung der benötigten Strommenge in kWh, indem die gesamte elektrische Leistung in kW der zur Wärmeerzeugung benötigten Geräte mit 2'300 Stunden multipliziert wird, oder
+  -  durch eine Simulation der benötigten Strommenge, die von einem spezialisierten Büro nach den Regeln der Technik für den betreffenden Ort über die gesamte Heizperiode durchgeführt wird;
+- c) muss der Dienststelle die Berechnung der winterlichen Stromerzeugung am Standort mit dem Solarrechner von EnergieSchweiz oder einem anderen anerkannten Tool vorgelegt werden;
+- d) ist eine gleichwertige Stromproduktion durch finanzielle Beteiligung an einer Anlage zur Erzeugung erneuerbarer Energie ausserhalb des Standorts gemäss Artikel 59 möglich.
 
-Aufhebung
+###### Art. 64 Eigenstrom- oder Wärmeerzeugung bei bestehenden Gebäuden
 
-Alle mit der vorliegenden Verordnung in Widerspruch stehenden Bestimmungen werden aufgehoben, dies nach dem Inkrafttreten der jeweiligen Bestimmungen.
-1
+<sup>1</sup> Wenn die Dacheindeckung entfernt wird, muss eine Solaranlage mit einer installierten Leistung von Minimum 20 W pro m² EBF installiert werden, wobei eine Leistung von mehr als 30 kW nicht vorgeschrieben ist.
 
-Art. 50
+<sup>2</sup> Die Fläche der Anlage muss jedoch nicht mehr als 80 Prozent der Dachflächen betragen, deren Dacheindeckung hinterlegt ist.
 
-Inkrafttreten
+<sup>3</sup> Als energetische Fassadenrenovierung gemäss Artikel 43 Absatz 1 Buchstabe b kEnG, die gleichzeitig mit einer Dachrenovation vorgenommen wird, gilt die Renovation aller Fassaden gegen aussen, deren Wärmeschutz die punktuellen Anforderungen der Norm SIA 380/1 erfüllt.
 
-Die vorliegende Verordnung, mit Ausnahme der Artikel 14, 15, 16, 19, 28
-und 31, tritt am 1. März 2011 in Kraft.
-1
+<sup>4</sup> Als Gebäude, die nur in der Sommersaison genutzt werden, gelten Gebäude, die im Winter nicht zugänglich sind und nur in den Monaten Mai bis Oktober genutzt werden.
 
-2
+<sup>5</sup> In Anwendung von Artikel 43 Absatz 2 EnG muss eine Fläche mit Photovoltaikmodulen errichtet werden, die mindestens 40 Prozent der Dachfläche entspricht oder eine installierte Leistung von mindestens 20 W pro m² EBF aufweist.
 
-Die Artikel 14, 15, 16, 19, 28 und 31 treten am 1. Juni 2011 in Kraft.
+<sup>6</sup> Eine gleichwertige Stromproduktion durch finanzielle Beteiligung an einer Anlage zur Erzeugung erneuerbarer Energie, die sich ausserhalb des Standorts befindet, ist nach Artikel 59 möglich.
 
-A1 Anhang 1 zu Artikel 20 Absatz 1
-Art. A1-1
-Minimale Dämmstärke bei Wassererwärmern sowie Warmwasser- und
-Wärmespeichern:
-1
+## 4.4 Vorbildfunktion der öffentlichen Hand
 
-22
+###### Art. 65 Grundsätze
 
-730.100
-Speicherinhalt in Litern
+<sup>1</sup> Der Kanton und die Gemeinden sorgen dafür, dass die Ziele des Energiegesetzes namentlich in ihrer Gesetzgebungs- und Verwaltungstätigkeit, beim Bau und bei der Nutzung ihrer Güter, insbesondere bei ihren Immobiliengeschäften, bei Subventionierungen, Beteiligungen und Ausschreibungen in vorbildlicher Weise eingehalten werden.
 
-Dämmstärke in mm bei λ > 0.03 W/mK bis
-λ ≤ 0.05 W/mK
+<sup>2</sup> Bauten, Infrastrukturen und Anlagen sind so zu erstellen und auszustatten, dass sie einen minimalen Energieverbrauch gewährleisten und den verbleibenden Energiebedarf soweit wie möglich durch Abwärme sowie erneuerbare und einheimische Energien decken.
 
-Dämmstärke in mm bei λ ≤ 0.03 W/mK
+<sup>3</sup> Die Wahl der Energieträger erfolgt mit dem Ziel, bis 2050 für die Gemeinden und bis 2035 für die Gebäude und Anlagen des Kantons eine Wärmeversorgung aus 100 Prozent erneuerbaren und einheimischen Quellen zu gewährleisten.
 
-bis 400
+<sup>4</sup> Die Einhaltung der Ziele der Vorbildfunktion kann durch einen umfassenden Ansatz für Energiefragen auf der Ebene eines Gebäudebestands nachgewiesen werden, sofern dieser Ansatz von der Dienststelle validiert wurde.
 
-110
+###### Art. 66 Immobilienpark
 
-90
+<sup>1</sup> Gebäude, die sich im Eigentum des Kantons oder der Gemeinden befinden oder an deren Bau, Renovation oder Betrieb sie sich finanziell beteiligen, müssen erhalten:
 
-> 400 bis 2000
+- a) für neue Gebäude das Label Minergie-P® oder Minergie-A® oder der GEAK A/A;
+- b) für renovierte Gebäude das Label Minergie-Renovation® oder der GEAK B/B.
 
-130
+<sup>2</sup> Die Gesuche um Abweichung von den Anforderungen in Absatz 1 sind Gegenstand eines Beschlusses des Staatsrates, der dem Baubewilligungsgesuch beizulegen ist. Sie können insbesondere gewährt werden für:
 
-100
+- a) denkmalgeschützte Gebäude;
+- b) Gebäude, deren Nutzung die Anwendung der festgelegten Standards nicht rechtfertigt;
+- c) neue oder renovierte Gebäude, bei denen das Erreichen der definierten Standards zu unüberwindbaren Problemen führen würde, z. B. die Notwendigkeit, bessere Dämmwerte als 60 Prozent der Grenzwerte der Norm SIA 380/1 zu verwenden.
 
-> 2000
+<sup>3</sup> Die für den Bau und den Unterhalt des Immobilienparks des Staates Wallis zuständige Dienststelle sorgt für die Einhaltung der oben erwähnten Vorschriften. Sie legt ein Programm zur energetischen Verbesserung des Immobilienparks des Staates Wallis fest und verfolgt den Energieverbrauch.
 
-160
+<sup>4</sup> Bei Architekturwettbewerben für Bauten der öffentlichen Hand müssen die energetischen Aspekte des Gebäudes als Beurteilungskriterium berücksichtigt werden.
 
-120
+###### Art. 67 Infrastrukturen, Fahrzeugpark und Geräte
 
-A2 Anhang 2 zu Artikel 21 Absatz 2
-Art. A2-1
-Minimale Dämmstärke bei Verteilleitungen der Heizung sowie bei Warmwasserleitungen:
-1
+<sup>1</sup> Die Dienststellen, die Infrastrukturen betreiben, legen ein Programm zur Verbesserung der Energieeffizienz fest und überwachen den Energieverbrauch.
 
-Rohrnennweite
-[DN]
+<sup>2</sup> Der Kanton beschafft die energieeffizientesten Fahrzeuge und Geräte, die mit der Erfüllung seiner Aufgaben vereinbar sind.
 
-Rohrnennweite
-[Zoll]
+<sup>3</sup> Elektrofahrzeugen wird Vorrang vor Hybrid- oder Verbrennungsmotorfahrzeugen eingeräumt.
 
-Dämmstärke in Dämmstärke in
-mm - bei λ >
-mm - bei λ ≤
-0.03 W/mK bis λ 0.03 W/mK
-≤ 0.05 W/mK
+###### Art. 68 Neue öffentliche Beleuchtung
 
-10-15
+<sup>1</sup> Neue und erneuerte öffentliche Beleuchtungsanlagen sind nach dem Stand der Technik, insbesondere nach der Norm SN EN 13201 und den Richtlinien für die öffentliche Beleuchtung SLG 202 der Schweizerischen Lichttechnischen Gesellschaft (SLG) zu planen, zu erstellen und zu betreiben. Die Grenzwerte für Energie und Leistung gemäss den dort aufgeführten Beleuchtungsklassen dürfen nicht überschritten werden. Vorbehalten bleiben die geltenden Umweltschutzbestimmungen oder Sicherheitsbestimmungen.
 
-3/8" - 1/2"
+## 4.5 Grossverbraucher: Gebäude und Prozesse
 
-40
+###### Art. 69 Gebäude mit hohen energetischen Auswirkungen
 
-30
+<sup>1</sup> Der für die Optimierung der Energieversorgung in Betracht zu ziehende Perimeter wird zuvor in Absprache zwischen dem Projektträger, der Gemeinde und der Dienststelle festgelegt.
 
-20-32
+<sup>2</sup> Alle Massnahmen, die zur Minimierung des Energiebedarfs des betreffenden Gebäudes durchgeführt werden, und alle Massnahmen, die zur Optimierung der Energieversorgung des betreffenden Perimeters vorgesehen sind, werden in den Unterlagen zum Energiekonzept, die der Dienststelle übermittelt werden, angegeben, die auch Folgendes enthalten müssen:
 
-3/4" - 11/4"
+- a) die Unterlagen zum Energienachweis des betreffenden Gebäudes (Projektnachweise, Energieberechnungen, Projektskizzen, Prinzipschemen, usw.);
+- b) den Plan des betrachteten Quartiers mit Angaben zur installierten Leistung und zu den Energieträgern, die in bestehenden oder geplanten Gebäuden verwendet werden (Heizung, Warmwasser, Lüftung, Kühlung, usw.);
+- c) eine Liste der Massnahmen, die umgesetzt wurden, um die energetischen Auswirkungen des betreffenden Objekts zu begrenzen (verstärkte Isolierung, Wärmerückgewinnung, Optimierung technischer Anlagen, Verbesserung der Effizienz von Anlagen, usw.
 
-50
+###### Art. 70 Optimierung des Betriebs von grossen Nichtwohnbauten
 
-40
+<sup>1</sup> Die Betriebsoptimierung gilt für Gebäude der folgenden Kategorien mit einem Stromverbrauch von 0,2 bis 0,5 GWh pro Jahr oder einem Wärmeverbrauch von 1,0 bis 5,0 GWh pro Jahr oder einem EBF, der grösser oder gleich dem unten angegebenen Wert ist:
 
-40-50
+| Gebäudekategorien | Name | Richtwerte |
+|---|---|---|
+| III | Verwaltung | 10'000 m² |
+| IV | Schulen | 15'000 m² |
+| V | Verkauf | 5'000 m² |
+| VI | Restaurants | 5'000 m² |
+| VII | Versammlungslokale | 5'000 m² |
+| VIII | Spitäler | 5'000 m² |
+| IX | Industrie | 5'000 m² |
+| X | Lager | 5'000 m² |
+| XI | Sportbauten | 5'000 m² |
+| XII | Hallenbäder | 2'000 m² |
 
-11/2" - 2"
+<sup>2</sup> Die Optimierung eines Betriebs beinhaltet die Kontrolle der Soll- und Verbrauchswerte von Heizungs-, Lüftungs-, Klima-, Kälte- und Sanitäranlagen sowie von elektrischen Systemen und Automatisierungsgeräten.
 
-60
+<sup>3</sup> Über die Durchführung der Betriebsoptimierung muss ein Bericht erstellt werden, der Informationen über die durchgeführten Optimierungsleistungen und Angaben zu folgenden Punkten enthält:
 
-50
+- a) den Ausgangszustand der Einstellungen und Anweisungen der Anlagen;
+- b) etwaige Anpassungsmassnahmen, die zur Steigerung der Energieeffizienz der Anlagen ergriffen wurden;
+- c) die Entwicklung des Energieverbrauchs;
+- d) den Plan für die Kontrollen und die zeitliche Überwachung der Anlagen;
+- e) die Kosten und die Investitionsrendite für jede Massnahme.
 
-65-80
+<sup>4</sup> Die Dokumentation über die Analyse und Optimierung der Anlagen muss mindestens 10 Jahre aufbewahrt werden. Auf Verlangen ist sie der Dienststelle vorzulegen.
 
-21/2" - 3"
+<sup>5</sup> Eine Überprüfung der Betriebsoptimierung muss alle 5 Jahre durchgeführt werden.
 
-80
+###### Art. 71 Grundsätze
 
-60
+<sup>1</sup> Jeder Grossverbraucher, der an einem Standort angesiedelt ist, muss angemessene Massnahmen auf der Grundlage einer Energieverbrauchsanalyse (EVA) ergreifen, wobei die Effizienz, mit der die Energie zum Zeitpunkt der Festlegung der Massnahmen genutzt wird, sowie die wahrscheinliche technische und wirtschaftliche Entwicklung in Bezug auf den spezifischen Fall zu berücksichtigen sind.
 
-100-150
+<sup>2</sup> Die EVA muss obligatorisch und kumulativ:
 
-4" - 6"
+- a) von einem externen Spezialisten des Grossverbrauchers durchgeführt werden, der von diesem beauftragt wird und aus einem im Energiebereich tätigen Büro stammt, das vom Unternehmen unabhängig ist;
+- b) sich an die aktuelle Ausgabe des von der EnDK herausgegebenen "Leitfadens für die Analyse des Energieverbrauchs" halten;
+- c) die von der EnDK zur Verfügung gestellten IT-Tools verwenden.
 
-100
+<sup>3</sup> Die Amortisationsdauer gilt als angemessen, wenn sie für gebäudetechnische Anlagen und deren Hülle weniger als 8 Jahre und für einen industriellen Prozess weniger als 4 Jahre beträgt.
 
-80
+###### Art. 72 Universelle Zielvereinbarung
 
-175-200
+<sup>1</sup> Als Alternative zur EVA haben Grossverbraucher die Wahl, sich individuell durch eine Zielvereinbarung mit dem Bund zu verpflichten, die auf eine Verbesserung der Energieeffizienz abzielt.
 
-7" - 8"
+<sup>2</sup> Eine solche universelle Zielvereinbarung entspricht der Richtlinie vom 30. September 2014 über die mit dem Bund abgeschlossenen Zielvereinbarungen zur Verbesserung der Energieeffizienz. Der Beitritt zur Vereinbarung erfolgt über ein Verfahren, das von der Energieagentur der Wirtschaft (EnAW), von Cleantech Schweiz (Act) oder durch den Beitritt zu einer Gruppe verwaltet wird, die im gleichen Kontext eine Sondervereinbarung mit dem Bund unterzeichnet hat.
 
-120
+<sup>3</sup> In der Vereinbarung müssen genaue Energieziele vereinbart werden, die sich auf Folgendes stützen:
 
-80
+- a) Energieeffizienz für Unternehmen mit einem mittleren bis hohen Energieverbrauch, oder
+- b) einen detaillierten Massnahmenplan für Unternehmen mit einem niedrigen bis mittleren Energieverbrauch.
 
-A3 Anhang 3 zu Artikel 21 Absatz 4
-Art. A3-1
-1
+<sup>4</sup> Nach Ablauf einer Vereinbarung mit dem Bund, wenn das Unternehmen weiterhin ein Grossverbraucher ist und die Vereinbarung nicht erneuern will, gilt Artikel 71.
 
-Maximale UR-Werte für erdverlegte Leitungen:
+<sup>5</sup> Ab dem Zeitpunkt, an dem die Verbraucher nicht mehr unter einer Vereinbarung stehen, müssen ihre Gebäude und Anlagen, die während der Gültigkeit der Vereinbarung errichtet wurden, innerhalb von 3 Jahren alle Anforderungen des kEnG und dieser Verordnung vollständig erfüllen.
 
-DN 20
+# 5 Finanzhilfen und Fördermassnahmen
 
-25 32
+## 5.1 Umsetzung der Finanzhilfen
 
-3/4" 1"
-2
+###### Art. 73 Grundsatz
 
-40
+<sup>1</sup> Jede natürliche oder juristische Person des privaten oder öffentlichen Rechts kann in den Genuss einer Finanzhilfe nach Artikel 47 kEnG kommen.
 
-5/4" 11/2"
+###### Art. 74 Gesuch um Finanzhilfe
 
-50 65
+<sup>1</sup> Das Gesuchsdossier für eine Finanzhilfe muss alle Dokumente und Informationen enthalten, die für die Prüfung der gesetzlichen, technischen, wirtschaftlichen und finanziellen Aspekte erforderlich sind, einschliesslich aller weiteren erwarteten Subventionen.
 
-80 100 125 150 175 200
+<sup>2</sup> Liegt ein entsprechendes Gesuchsformular vor, ist dieses zu verwenden.
 
-2"
+<sup>3</sup> Das Gesuch muss der Dienststelle vorgelegt werden.
 
-3"
+<sup>4</sup> Auf Gesuche bereits in Angriff genommener oder ausgeführter Arbeiten wird nicht eingetreten.
 
-21/2"
+<sup>5</sup> Bei Gesuchen zur Förderung des Labels Minergie-P® oder Minergie-A® sowie für das Erreichen des GEAK A/A, wird für Neubauten, Wiederaufbauten, Umbauten oder Ausbauten von Gebäuden nicht eingetreten, wenn der Stand der Ausführung der Arbeiten soweit ist, dass das Gebäude bereits die angestrebte energetische Qualität erfüllt.
 
-4"
+###### Art. 75 Höhe und Bedingungen der Finanzhilfe
 
-5"
+<sup>1</sup> Die Höhe der Finanzhilfe ist abhängig vom Interesse und der Bedeutung des Vorhabens im Rahmen der kantonalen Energiepolitik.
 
-6"
+<sup>2</sup> Die Dienststelle schlägt der zuständigen Behörde die Bedingungen, die Form und den Betrag der Finanzhilfe vor.
 
-7"
+<sup>3</sup> Darüber hinaus sind die Bestimmungen des Subventionsgesetzes anwendbar. Grundsätzlich besteht auf Finanzhilfen kein Rechtsanspruch.
 
-8"
+###### Art. 76 Auszahlung
 
-Für starre Rohre [W/mK]:
-23
+<sup>1</sup> Die Auszahlung der Finanzhilfe erfolgt nach Abschluss der Arbeiten und nach Vorlage der administrativen und technischen Nachweise.
 
-730.100
-Uc 0.14 0.17 0.18 0.21 0.22 0.25 0.27 0.28 0.31 0.34 0.36 0.37
+<sup>2</sup> Vorhandene Abnahme- und Inbetriebnahmeprotokolle können zur Vervollständigung des Dossiers verlangt werden.
 
-3
+<sup>3</sup> Ausnahmsweise können Anzahlungen aufgrund anerkannter Situationsabrechnungen geleistet werden.
 
-Für flexible Rohre sowie Doppelrohre [W/mK]:
+###### Art. 77 Auskunftspflicht
 
-Uc 0.16 0.18 0.18 0.24 0.27 0.27 0.28 0.31 0.34 0.36 0.38 0.40
+<sup>1</sup> Der Gesuchssteller für eine Finanzhilfe gewährt der Dienststelle sowohl den freien Zugang zu allen Dokumenten im Zusammenhang des Entscheids als auch den freien Zugang zu den erzielten Ergebnissen der unterstützten Massnahmen.
 
-A4 Anhang 4 zu Artikel 26 Absatz 1
-Art. A4-1
-Minimale Dämmstärken bei Luftkanälen, Rohren und Geräten von Lüftungs- und Klimaanlagen:
-1
+###### Art. 78 Projektänderung
 
-Temperaturdifferenz in K im Auslegungsfall
+<sup>1</sup> Jede Änderung eines Projektes, welches Gegenstand einer Entscheidung um Finanzhilfe war, muss der Dienststelle vorgelegt und durch diese genehmigt werden.
 
-5
+###### Art. 79 Gültigkeit
 
-10 15 oder mehr
+<sup>1</sup> Ohne gegenteilige Bestimmung in einer Richtlinie des Departements oder in der Entscheidung über die Finanzhilfe verliert die Zusage der Finanzhilfe ihre Gültigkeit:
 
-Dämmstärke in mm bei λ > 0.03 W/mK bis λ ≤ 0.05 30 60 100
-W/mK
+- a) wenn die Arbeiten nicht binnen eines Jahres seit dem Entscheid durch die zuständige Instanz begonnen wurden und wenn sie nicht in einem Zeitraum von 2 Jahren beendet wurden;
+- b) wenn die Abrechnung nicht am darauffolgenden Jahr des Arbeitsabschlusses vorgelegt wird.
 
-24
+###### Art. 80 Rückzahlung
 
-730.100
+<sup>1</sup> Zu Unrecht bezogene Finanzhilfen werden zurückgefordert. Die Rückforderung erfolgt auch, wenn eine Anlage oder Massnahme innerhalb von 10 Jahren aufgegeben oder ihrem Zweck entfremdet wird, oder wenn Bedingungen und Auflagen nicht eingehalten werden.
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-09.02.2011
-14.12.2022
-14.12.2022
+<sup>2</sup> Die Rückerstattungsansprüche verjähren mit Ablauf eines Jahres, nachdem die zuständigen Organe des Kantons davon Kenntnis erhalten haben, in jedem Fall aber mit dem Ablauf von 10 Jahre seit der Entstehung des Anspruches. Für die Unterbrechung der Verjährung gelten die Bestimmungen des schweizerischen Obligationenrechts (OR).
 
-Inkrafttreten
-01.06.2011
-01.01.2023
-01.01.2023
+<sup>3</sup> Bei Versuchsanlagen, die nicht zu den gewünschten Resultaten führten, kann auf die Zurückerstattung ganz oder teilweise verzichtet werden. Das für die Energie zuständige Departement trifft die dazu nötigen Vorkehrungen.
 
-Element
-Erlass
-Ingress
-Art. 28a
+## 5.2 Fördermassnahmen und Unterstützung
 
-Änderung
-Erstfassung
-geändert
-eingefügt
+###### Art. 81 Fördermassnahmen
 
-Quelle Publikation
-BO/Abl. 7/2011
-RO/AGS 2022-103
-RO/AGS 2022-103
+<sup>1</sup> Fördermassnahmen im Energiebereich bestehen für:
 
-25
+- a) Information und Beratung der Spezialisten und der Öffentlichkeit;
+- b) Aus- und Weiterbildung sowie berufliche Umschulung;
+- c) Studien;
+- d) Forschung und Entwicklung neuer Technologien;
+- e) beispielhafte Projekte hinsichtlich der sparsamen und effizienten Energienutzung, der Einsatz von erneuerbarer Energiequellen, die Speicherung erneuerbarer Energie und der Nutzung der Abwärmenutzung.
 
-730.100
+###### Art. 82 Unterstützung
 
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Ingress
-Art. 28a
+<sup>1</sup> Die Unterstützung wird in folgenden Formen gewährt:
 
-26
+- a) Leistungen durch die Dienststelle;
+- b) finanzielle Beteiligung an Projekten, die zusammen mit dem Bundesamt für Energie, mit anderen Kantonen, anderen kantonalen Dienststellen, den Gemeinden oder privaten Organisationen ausgearbeitet werden;
+- c) Finanzhilfe in Form eines nichtrückzahlbaren Beitrags, eines zinslosen Darlehens oder einer Bürgschaft bei Projekten ohne direkte Beteiligung der Dienststelle.
 
-Beschluss
-09.02.2011
-14.12.2022
-14.12.2022
+###### Art. 83 Information und Beratung
 
-Inkrafttreten
-01.06.2011
-01.01.2023
-01.01.2023
+<sup>1</sup> Als Informationstätigkeiten gelten namentlich:
 
-Änderung
-Erstfassung
-geändert
-eingefügt
+- a) die Verteilung des für die breite Bevölkerung vorgesehenen Informationsmaterials;
+- b) die Erarbeitung einer Zeitung, Zeitschrift oder eines Rundschreibens;
+- c) die Öffentlichkeitsarbeit zur Erreichung einer medialen Berichterstattung;
+- d) die Einrichtung eines Messe- oder Ausstellungsstandes;
+- e) die Durchführung von Tagen der offenen Türe;
+- f) eine Veranstaltung oder eine andere Aktivität zum Thema Energie.
 
-Quelle Publikation
-BO/Abl. 7/2011
-RO/AGS 2022-103
-RO/AGS 2022-103
+<sup>2</sup> Als Beratungstätigkeiten gelten namentlich:
+
+- a) ein projektbezogenes Gespräch;
+- b) eine detaillierte, in einem Bericht festgehaltenen Projektprüfung;
+- c) eine Projektbegleitung.
+
+###### Art. 84 Ausbildung, Weiterbildung und Umschulung
+
+<sup>1</sup> Als Ausbildungs-, Weiterbildungs- und Umschulungsaktivitäten gelten namentlich:
+
+- a) die Durchführung von Kursen, Seminare und Ausbildungswerkstätten;
+- b) die Bereitstellung von Unterrichtsmaterial;
+- c) die Durchführung von Energietagen oder -wochen in Unternehmungen.
+
+###### Art. 85 Studien
+
+<sup>1</sup> Als Studien in diesem Sinne gelten namentlich:
+
+- a) Machbarkeitsstudien;
+- b) Marktstudien;
+- c) Funktionsanalyse einer bestimmten Anlage;
+- d) die Ausarbeitung einer räumlichen Energieplanung;
+- e) Grundlagenstudien zur Energiewirtschaft.
+
+###### Art. 86 Forschung und Entwicklung
+
+<sup>1</sup> Die Unterstützungsleistungen für Forschungs- und Entwicklungsaktivitäten werden subsidiär zu den Leistungen der verantwortlichen Instanzen zur Förderung der Energieforschung und des Bundesamtes für Energie gewährt.
+
+<sup>2</sup> Versuchs- und Demonstrationsprojekte im Energiebereich können von einer Unterstützung profitieren, wenn:
+
+- a) sie die rationelle Energienutzung oder die Nutzung von erneuerbaren Energien fördern;
+- b) das Anwendungspotential und die Erfolgswahrscheinlichkeit ausreichend genug sind;
+- c) das Projekt mit der kantonalen Energiepolitik vereinbar ist;
+- d) die erzielten Resultate der Öffentlichkeit zugänglich sind und den interessierten Kreisen mitgeteilt werden.
+
+<sup>3</sup> Absatz 2 ist analog anwendbar auf die Unterstützung von Analysen und Feldversuchen.
+
+###### Art. 87 Beispielhafte Bauten und Anlagen
+
+<sup>1</sup> Das Departement führt Förderungsprogramme ein, die darauf abzielen, Massnahmen zu unterstützen, zur:
+
+- a) effizienten Energienutzung in Gebäuden;
+- b) Erhöhung der Energieeffizienz an Anlagen;
+- c) die Erzeugung von Energie aus erneuerbaren Quellen;
+- d) Abwärmenutzung.
+
+<sup>2</sup> Die Förderprogramme mit ihren jeweiligen Zulassungsbedingungen, die Form sowie der Betrag der Finanzhilfen sind in den durch das Departement erlassenen Richtlinien aufgeführt.
+
+<sup>3</sup> Projekte, welche aufgrund ihrer Aussergewöhnlichkeit, nicht Gegenstand der Förderungsprogramme sein können, können ebenfalls unterstützt werden. Die Finanzhilfe berücksichtigt die Rentabilität des Projekts und übersteigt nicht 20 Prozent der Investitionskosten.
+
+###### Art. 88 Bonus auf die Ausnützungsziffer
+
+<sup>1</sup> Zusätzlich zu Gebäuden, die nach den Anforderungen der Labels MINERGIE-P® oder Minergie-A® oder nach den Anforderungen zur Erreichung der Klassen A/A des GEAK gebaut oder renoviert wurden, kann die Dienststelle auch andere nationale oder international anerkannte Energiequalitätszertifikate anerkennen.
+
+###### Art. 89 Kostenlose Nutzung des Grund- und Oberflächengewässer
+
+<sup>1</sup> Öffentliche Grund- und Oberflächengewässer dürfen vom Empfänger der Wasserentnahmebewilligung unentgeltlich zu thermoenergetischen Zwecken für Gebäude mit sehr hoher Energieeffizienz genutzt werden, insbesondere:
+
+- a) bei Neubauten solche mit einem Label Minergie-P® oder Minergie-A® oder solche mit einem GEAK A/A.
+- b) bei bestehenden Gebäuden solche mit einem Label Minergie-Renovation® oder mit einem GEAK B/B.
+
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen des kantonalen Gesetzes über die Nutzbarmachung der Wasserkräfte und der Gewässerschutzgesetzgebung.
+
+# 6 Vollzug
+
+###### Art. 90 Energienachweis
+
+<sup>1</sup> Die Einhaltung der Bestimmungen dieser Verordnung werden mittels eines Energienachweises erbracht.
+
+<sup>2</sup> Der Nachweis wird anhand der entsprechenden Formulare und den Richtlinien der Dienststelle erbracht. Der Nachweis ist sowohl vom Bauherrn als auch vom Projektverfasser zu unterschreiben.
+
+###### Art. 91 Baubewilligungspflichtige Projekte
+
+<sup>1</sup> Wenn die Gemeinde für den Vollzug die notwendigen Kenntnisse nicht hat und diesen nicht an Dritte delegiert, holt sie für die folgenden Bestimmungen bei der Dienststelle eine Vormeinung ein: 30 "Kühlräume", 31 "Gewächshäuser und beheizte Traglufthallen", 42 "Kühlung, Be- und Entfeuchtung", 43 "Elektrizitätsbedarf für die Beleuchtung grosser Gebäude" sowie die Artikel 47, 48 und 49 über "Beheizte Schwimmbäder".
+
+###### Art. 92 Nicht baubewilligungspflichtige Projekte
+
+<sup>1</sup> Wenn für ein Projekt keine Baubewilligung oder Energienachweis erforderlich ist, achtet der Bauherr selbst auf die Einhaltung der Bestimmungen der Gesetzgebung im Energiebereich.
+
+###### Art. 93 Informations-Anfrage bei den Verteilern von leitungsgebundener Energie
+
+<sup>1</sup> Für Projekte, bei welchen eine Heizungs-, Kühlungs- und/oder Warmwassererzeugungsanlage mittels leitungsgebundener Energie (Gas, Elektrizität, Fernwärme, usw.) vorgesehen ist, muss sich der Bauherr oder sein Auftragnehmer vor der Baueingabe über die technischen Möglichkeiten und Anschlussbedingungen bei den Verteilern von leitungsgebundener Energie informieren. Diese Bedingung gilt insbesondere bei Wärmepumpen, Kühlanlagen, Heizkesseln, Warmwasserboilern, Photovoltaikanlagen, usw.
+
+<sup>2</sup> Die gleiche Bedingung gilt beim Ersatz einer Anlage, auch wenn diese keiner Baubewilligung unterliegt.
+
+###### Art. 94 Konformitätsbestätigung
+
+<sup>1</sup> Nach Abschluss der Arbeiten hat der Bauherr und der Projektverantwortliche gegenüber der zuständigen Behörde eine Bestätigung abzugeben, dass die Ausführung dem bewilligten Projekt entspricht.
+
+###### Art. 95 Daten zum jährlichen Monitoring
+
+<sup>1</sup> Die Dienststelle stellt eine Informatikdatei für die jährliche Übermittlung von Daten über die Kontrolle der Baubewilligungsdossiers, die Überwachung der durchgeführten Bauarbeiten und den Ersatz von Wärmeerzeugungsanlagen zur Verfügung.
+
+###### Art. 96 Gebühren
+
+<sup>1</sup> Für die Ausarbeitung einer Stellungnahme im Sinne von Artikel 54 Absatz 2 und 3 kEnG, sofern diese negativ ausfällt, kann die Dienststelle über die betroffenen Gemeindeverwaltungen eine Gebühr erheben, deren Höhe zwischen 100 und 500 Franken liegt.
+
+<sup>2</sup> Die Rechnungen für die Kosten werden den Gemeindeverwaltungen zugestellt; 5 Prozent des Betrages werden für die Kosten des Inkassos durch die Gemeinden abgezogen.
+
+<sup>3</sup> Im Rahmen der Vollzugskontrolle dieser Verordnung und sofern ein Mangel festgestellt worden ist, erhebt das Amt vom Bauherrn eine Gebühr, deren Betrag zwischen 100 und 1'000 Franken liegt.
+
+<sup>4</sup> Die Dienststelle setzt die Gebühr nach der Bedeutung und den Schwierigkeiten des Dossiers sowie nach der für die Prüfung des Dossiers benötigten Zeit fest.
+
+CSW RO/AGS 2024-089
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 20.03.2024 | 01.01.2025 | Erlass | Erstfassung | RO/AGS 2024-089 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 20.03.2024 | 01.01.2025 | Erstfassung | RO/AGS 2024-089 |
+
+[^1]: Der Koeffizient 2 entspricht dem geforderten Anteil an erneuerbarer Energie (100 %) geteilt durch den Gewichtungsfaktor (0,5).
+[^2]: Die 100 kWh entsprechen dem voraussichtlichen jährlichen Energiebedarf für Heizung und Wassererwärmung. Der Faktor von 0,4 entspricht dem erforderlichen Anteil an erneuerbaren Energien (20 %) dividiert durch den Gewichtungsfaktor (0,5).
