@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.01"
 title: "Loi sur la police du commerce"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/232290/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250226/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11801"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur la police du commerce (LPCom)
 
 Etat au
-1er avril 2021
+1er janvier 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, alinéa 1, lettres b, e, f et h, 26 et 33 de la Constitution de la
@@ -68,7 +68,7 @@ responsabilité opérationnelle d'une activité soumise à autorisation;
 FO 2014 No 11
 1) RSN 101
 2) Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
-3) Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1 er janvier 2021
+3) Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
 et L du 26 janvier 2021 (FO 2021 N° 7) avec effet au 1 er avril 2021
 
 1
@@ -444,7 +444,7 @@ producteurs du canton sont exemptés de redevance.
 6
 
 Teneur selon L du 26 janvier 2021 (FO 2021 N° 7) avec effet au 1er avril 2021
-Teneur selon L du 2 décembre 2014 (FO 2014 N° 51) avec effet au 1 er janvier 2015
+Teneur selon L du 2 décembre 2014 (FO 2014 N° 51) avec effet au 1er janvier 2015
 Teneur selon L du 26 juin 2018 (FO 2018 N° 28) avec effet au 1 er janvier 2019
 
 941.01
@@ -714,9 +714,7 @@ commerce d'armes et de munitions.
 
 Métaux précieux
 
-Art. 42 Le Conseil d'Etat peut créer des bureaux de contrôle des métaux
-précieux et des ouvrages en métaux précieux ou autoriser la création de tels
-bureaux.
+Art. 4225)
 
 Indication des prix
 
@@ -751,7 +749,7 @@ Inspection et
 prélèvement
 d’échantillons
 
-Art. 4525) 1Dans l’accomplissement de leur tâche, les agents du service et
+Art. 4526) 1Dans l’accomplissement de leur tâche, les agents du service et
 de la police ont accès, pendant les heures d’exploitation usuelles, aux biensfonds, exploitations, locaux et véhicules.
 2
 
@@ -760,18 +758,20 @@ Ils peuvent:
 a) procéder au contrôle de l’identité des personnes qui y travaillent;
 b) requérir la production de pièces;
 c) prélever des échantillons.
+3
+
+Les dispositions du Code de procédure pénale suisse27) sont réservées.
 
 25)
 
+Abrogé par L du 3 septembre 2024 (RSN 941.2; FO 2024 N° 37) avec effet au 1er janvier 2025
+Teneur selon L du 30 août 2016 (RSN 941.70; FO 2016 N° 37) avec effet au 1 er janvier 2017
+27) RS 312.0
+26)
+
 10
 
-Teneur selon L du 30 août 2016 (RSN 941.70; FO 2016 N° 37) avec effet au 1er janvier 2017
-
 941.01
-3
-
-Les dispositions du Code de procédure pénale suisse26) sont réservées.
-
 Mesures
 
 Art. 46 1En complément aux autres mesures prévues par la législation fédérale
@@ -824,7 +824,7 @@ Recours
 Art. 50 Les décisions rendues par le service en application des législations
 fédérales et cantonales peuvent faire l'objet d'un recours au département puis
 au Tribunal cantonal, conformément à loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197927).
+administratives (LPJA), du 27 juin 197928).
 
 CHAPITRE 12
 Dispositions pénales
@@ -838,19 +838,17 @@ dispositions d'exécution sont punies de l'amende d'un montant maximum de
 
 La tentative et la complicité sont punissables.
 
-26)
-27)
+Ordonnances
+pénales
 
-RS 312.0
+28)
+
 RSN 152.130
 
 11
 
 941.01
-Ordonnances
-pénales
-
-Art. 5228) 1Le service poursuit et sanctionne les contraventions aux législations
+Art. 5229) 1Le service poursuit et sanctionne les contraventions aux législations
 cantonale et fédérale par voie d'ordonnance pénale, conformément au code de
 procédure pénale.
 2
@@ -901,22 +899,22 @@ l’entrée en vigueur de la présente loi.
 Abrogation
 
 Art. 56 Sont abrogées:
-a) la loi sur la police du commerce, du 30 septembre 199129);
-b) la loi sur les collectes, du 30 septembre 199130),
+a) la loi sur la police du commerce, du 30 septembre 199130);
+b) la loi sur les collectes, du 30 septembre 199131),
 c) la loi concernant l'exécution de la loi fédérale, du 8 juin 1923, sur les loteries
-et les paris professionnels (LE-LFLot), du 19 mai 192431),
-d) la loi concernant la profession de maître coiffeur, du 18 novembre 194232),
-e) l'article 50, alinéa 5, de la loi de la loi de santé (LS), du 6 février 199533).
+et les paris professionnels (LE-LFLot), du 19 mai 192432),
+d) la loi concernant la profession de maître coiffeur, du 18 novembre 194233),
+e) l'article 50, alinéa 5, de la loi de la loi de santé (LS), du 6 février 199534).
 
-28)
+29)
 
 Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 RLN XVI 559
-30) RLN XVI 582
-31) RLN I 451
-32) RLN I 782
-33) FO 1995 N° 14
-29)
+31) RLN XVI 582
+32) RLN I 451
+33) RLN I 782
+34) FO 1995 N° 14
+30)
 
 12
 
