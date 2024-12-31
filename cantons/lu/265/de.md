@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "265"
 title: "Verordnung über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/237024/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249251/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10458"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Kosten in Zivil-, Straf- und
 verwaltungsgerichtlichen Verfahren
 (Justiz-Kostenverordnung, JusKV)
-vom 26. März 2013 (Stand 1. Januar 2022)
+vom 26. März 2013 (Stand 1. Januar 2025)
 
 Das Kantonsgericht des Kantons Luzern,
 gestützt auf § 94 Absatz 1 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (Justizgesetz) vom 10. Mai
@@ -533,6 +533,25 @@ Abgegolten sind zudem die geschäftlichen Grundkosten.
 
 Für die Rechnungsstellung kann keine Gebühr beansprucht werden.
 
+§ 30a *
+
+Akontozahlungen bei amtlicher Verteidigung oder unentgeltlicher Rechtsverbeiständung
+1
+Die Entschädigung für die amtliche Verteidigung oder die unentgeltliche Rechtsverbeiständung wird am Ende des Verfahrens festgelegt. Hat ein Mandat im Rahmen der amtlichen Verteidigung oder der unentgeltlichen Rechtsverbeiständung eine Dauer von
+zwölf Monaten überschritten und steht das Verfahren nicht vor dem Abschluss, so können auf Gesuch hin Akontozahlungen gewährt werden.
+2
+
+Die Entscheidung über die Auszahlung von Akontozahlungen obliegt der Verfahrensleitung.
+3
+
+In Ausnahmefällen, insbesondere wenn für die amtliche Verteidigung oder die unentgeltliche Rechtsverbeiständung bereits innerhalb eines kürzeren Zeitraums ein erheblicher Aufwand erforderlich war, kann die Verfahrensleitung auf Gesuch hin unabhängig
+von der genannten Dauer eine Akontozahlung anordnen.
+4
+
+Eine geleistete Akontozahlung ist zurückzuerstatten, wenn der unentgeltlich vertretenen Partei eine Parteientschädigung zugesprochen wird. Etwas anderes gilt, wenn die
+Parteientschädigung bei der Gegenpartei nicht oder voraussichtlich nicht einbringlich ist
+und der Rechtsbeistand durch den Kanton entschädigt wird.
+
 § 31
 
 Verfahren nach der ZPO und nach dem VRG
@@ -547,6 +566,10 @@ Im Rechtsmittelverfahren nach der ZPO beträgt die ordentliche Gebühr 50 bis 12
 3
 
 In Verfahren nach VRG beträgt die Gebühr 100 bis 20 000 Franken.
+
+10
+
+Nr. 265
 
 § 32
 
@@ -581,10 +604,6 @@ Auslagenersatz nach Ermessen des Gerichts zugesprochen werden.
 
 Für Fahrtkosten gilt § 23 Absatz 4.
 
-10
-
-Nr. 265
-
 4
 
 Fotokopien werden mit 30 Rappen pro Stück vergütet. Das Kopieren der eigenen Akten (Rechtsschriften, Korrespondenzen u.Ä.) wird nicht entschädigt; bei berufsmässigen
@@ -609,11 +628,17 @@ Die Behörde kann von Amtes wegen oder auf Gesuch hin Gebühren und Auslagen
 stunden oder auf ihre Erhebung ganz oder teilweise verzichten, wenn
 a.
 für die gebührenpflichtige Person ein Härtefall vorliegt oder
-b.
-die Amtshandlung oder die Benützung von öffentlichen Einrichtungen im öffentlichen Interesse liegt und keine wirtschaftlichen Interessen verfolgt werden oder
-c.
-besondere Gründe vorliegen.
 1
+
+Nr. 265
+b.
+
+11
+
+die Amtshandlung oder die Benützung von öffentlichen Einrichtungen im öffentlichen Interesse liegt und keine wirtschaftlichen Interessen verfolgt werden oder
+besondere Gründe vorliegen.
+
+c.
 
 § 36
 
@@ -655,15 +680,9 @@ effektive Kosten
 g.
 andere Dienstleistungen
 Fr. 20.– bis Fr. 500.–
-1
-
-Nr. 265
-
-11
-
 2
-
 Die Gebühr kann bis zu 50 Prozent erhöht werden, wenn die Dienstleistung auf Ersuchen hin dringlich verrichtet wird.
+1
 
 § 37
 1
@@ -679,6 +698,16 @@ Die Verordnung des Obergerichts über die Verfahrens- und Verwaltungskosten
 (Kostenverordnung Obergericht) vom 17. Dezember 20108 und die Kostenverordnung
 für das Verwaltungsgericht und die seiner Aufsicht unterstellten Instanzen vom 14. September 19769 werden aufgehoben.
 1
+
+8
+9
+
+G 2010 450 (SRL Nr. 265)
+G 1976 187 (SRL Nr. 46)
+
+12
+
+Nr. 265
 
 § 39
 
@@ -697,8 +726,6 @@ sowie in weiteren Verfahren (Kostenverordnung) vom 6. November 200310 anwendbar.
 § 40
 1
 
-8
-9
 10
 11
 
@@ -706,15 +733,13 @@ Inkrafttreten
 
 Die Verordnung tritt am 1. Juni 2013 in Kraft.11 Sie ist zu veröffentlichen.
 
-G 2010 450 (SRL Nr. 265)
-G 1976 187 (SRL Nr. 46)
 G 2003 334 (SRL Nr. 265)
 Nach Inkrafttreten des Gesetzes über die Schaffung des Kantonsgerichtes vom 14. Mai 2012 durch
 das Kantonsgericht bestätigt am 10. Juni 2013.
 
-12
-
 Nr. 265
+
+13
 
 Änderungstabelle - nach Paragraf
 Element
@@ -725,6 +750,7 @@ Erlass
 § 20 Abs. 1, b.
 § 23
 § 23 Abs. 5
+§ 30a
 § 32 Abs. 4
 § 36 Abs. 1, b.
 § 36 Abs. 1, b., 1.
@@ -742,6 +768,7 @@ Beschlussdatum
 12.06.2017
 12.06.2017
 12.06.2017
+12.11.2024
 12.06.2017
 23.11.2021
 23.11.2021
@@ -759,6 +786,7 @@ Inkrafttreten
 01.07.2017
 01.07.2017
 01.07.2017
+01.01.2025
 01.07.2017
 01.01.2022
 01.01.2022
@@ -777,6 +805,7 @@ geändert
 Titel geändert
 eingefügt
 eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -793,6 +822,7 @@ G 2017-069
 G 2017-069
 G 2017-069
 G 2017-069
+G 2024-082
 G 2017-069
 G 2021-081
 G 2021-081
@@ -802,9 +832,9 @@ G 2021-081
 G 2021-081
 G 2021-081
 
-Nr. 265
+14
 
-13
+Nr. 265
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -823,6 +853,7 @@ Beschlussdatum
 23.11.2021
 23.11.2021
 23.11.2021
+12.11.2024
 
 Inkrafttreten
 01.06.2013
@@ -840,6 +871,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2025
 
 Element
 Erlass
@@ -857,6 +889,7 @@ Erlass
 § 36 Abs. 1, c.
 § 36 Abs. 1, c., 1.
 § 36 Abs. 1, c., 2.
+§ 30a
 
 Änderung
 Erstfassung
@@ -872,6 +905,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -891,3 +925,4 @@ G 2021-081
 G 2021-081
 G 2021-081
 G 2021-081
+G 2024-082
