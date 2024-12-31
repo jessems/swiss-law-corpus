@@ -1,337 +1,122 @@
 ---
 jurisdiction: "ZG"
 number: "213.713"
-title: "Verordnung 23 betreffend Anpassungen an die Lohn- und Preisentwicklung bei der Bevorschussung von Unterhaltsbeiträgen"
+title: "Verordnung 25 betreffend Anpassungen an die Lohn- und Preisentwicklung bei der Bevorschussung von Unterhaltsbeiträgen"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227506/de"
+version: "2025-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/213.713/versions/2627/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20526"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 213.713
 
-Verordnung
-23 betreffend Anpassungen an die Lohn- und
-Preisentwicklung bei der Bevorschussung von
-Unterhaltsbeiträgen *
-Vom 16. Dezember 2014 (Stand 1. Januar 2023)
+Verordnung<br>25 betreffend Anpassungen an die Lohn- und Preisentwicklung bei der Bevorschussung von Unterhaltsbeiträgen \*
+
+Vom 16. Dezember 2014 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Zug,
-gestützt auf § 7bis des Gesetzes über Inkassohilfe und Bevorschussung von
-Unterhaltsbeiträgen (Inkassohilfe- und Bevorschussungsgesetz) vom
-29. April 19931),
+
+gestützt auf § 7<sup>bis</sup> des Gesetzes über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen (Inkassohilfe- und Bevorschussungsgesetz) vom 29. April 1993[^1],
+
 beschliesst:
-§ 1
-1
-Die Höchstbeträge für die Bevorschussung von Unterhaltsbeiträgen nach
-§ 4 Absatz 1 des Inkassohilfe- und Bevorschussungsgesetzes werden wie
-folgt der Lohn- und Preisentwicklung angepasst:
-a) * für das erste und das zweite Kind auf monatlich je Fr. 1'323.–
-b) * für das dritte und das vierte Kind auf monatlich je Fr. 884.–
-c) * für das fünfte und jedes weitere Kind auf monatlich je Fr. 444.–
-d) * für Erwachsene mit Kindern im Alter von weniger als 18 Jahren auf
-monatlich Fr. 1'766.–
-2
-Die Einkommens- und Vermögensgrenzen nach § 6 des Inkassohilfe- und
-Bevorschussungsgesetzes werden wie folgt der Lohn- und Preisentwicklung
-angepasst:
-a) * beim unverheirateten oder in getrennter Ehe lebenden obhutsberechtigten Elternteil auf Fr. 52'690.–
-b) * beim in ungetrennter Ehe lebenden obhutsberechtigten Elternteil auf
-Fr. 63'210.–
 
-1)
+###### § 1
 
-BGS 213.711
+<sup>1</sup> Die Höchstbeträge für die Bevorschussung von Unterhaltsbeiträgen nach § 4 Abs. 1 des Inkassohilfe- und Bevorschussungsgesetzes werden wie folgt der Lohn- und Preisentwicklung angepasst: \*
+
+- a) \* für das erste und das zweite Kind auf monatlich je Fr. 1'362.–
+- b) \* für das dritte und das vierte Kind auf monatlich je Fr. 910.–
+- c) \* für das fünfte und jedes weitere Kind auf monatlich je Fr. 457.–
+- d) \* für Erwachsene mit Kindern im Alter von weniger als 18 Jahren auf monatlich Fr. 1'818.–
+
+<sup>2</sup> Die Einkommens- und Vermögensgrenzen nach § 6 des Inkassohilfe- und Bevorschussungsgesetzes werden wie folgt der Lohn- und Preisentwicklung angepasst:
+
+- a) \* beim unverheirateten oder in getrennter Ehe lebenden obhutsberechtigten Elternteil auf Fr. 54'220.–
+- b) \* beim in ungetrennter Ehe lebenden obhutsberechtigten Elternteil auf Fr. 65'050.–
+
+###### § 2
+
+<sup>1</sup> Die nach § 1 angepassten Höchst- bzw. Grenzbeträge entsprechen einem Rentenindex von 229.1 Punkten (Rentenindex gemäss Art. 33<sup>ter</sup> des Bundesgesetzes über die Alters- und Hinterlassenenversicherung, AHVG[^2]; Stand gemäss Art. 4 der Verordnung über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO ab dem Jahr 2025 vom 28. August 2024[^3]). \*
 
 GS 2014/069
 
-1
+# Änderungstabelle - Nach Beschluss
 
-213.713
-§ 2
-1
-Die nach § 1 angepassten Höchst- bzw. Grenzbeträge entsprechen einem
-Rentenindex von 222.7 Punkten (Rentenindex gemäss Art. 33ter des Bundesgesetzes über die Alters- und Hinterlassenenversicherung, AHVG 2); Stand
-gemäss Art. 4 der Verordnung 23 über Anpassungen an die Lohn- und
-Preisentwicklung bei der AHV/IV/EO vom 12. Oktober 20223)). *
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 16.12.2014 | 01.01.2015 | Erlass | Erstfassung | GS 2014/069 |
+| 20.11.2018 | 01.01.2019 | Erlasstitel | geändert | GS 2018/040 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 1, a) | geändert | GS 2018/040 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 1, b) | geändert | GS 2018/040 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 1, c) | geändert | GS 2018/040 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 1, d) | geändert | GS 2018/040 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 2, a) | geändert | GS 2018/040 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 2, b) | geändert | GS 2018/040 |
+| 24.11.2020 | 01.01.2021 | Erlasstitel | geändert | GS 2020/076 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 1, a) | geändert | GS 2020/076 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 1, b) | geändert | GS 2020/076 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 1, c) | geändert | GS 2020/076 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 1, d) | geändert | GS 2020/076 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 2, a) | geändert | GS 2020/076 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 2, b) | geändert | GS 2020/076 |
+| 24.11.2020 | 01.01.2021 | § 2 Abs. 1 | geändert | GS 2020/076 |
+| 06.12.2022 | 01.01.2023 | Erlasstitel | geändert | GS 2022/060 |
+| 06.12.2022 | 01.01.2023 | § 1 Abs. 1, a) | geändert | GS 2022/060 |
+| 06.12.2022 | 01.01.2023 | § 1 Abs. 1, b) | geändert | GS 2022/060 |
+| 06.12.2022 | 01.01.2023 | § 1 Abs. 1, c) | geändert | GS 2022/060 |
+| 06.12.2022 | 01.01.2023 | § 1 Abs. 1, d) | geändert | GS 2022/060 |
+| 06.12.2022 | 01.01.2023 | § 1 Abs. 2, a) | geändert | GS 2022/060 |
+| 06.12.2022 | 01.01.2023 | § 1 Abs. 2, b) | geändert | GS 2022/060 |
+| 06.12.2022 | 01.01.2023 | § 2 Abs. 1 | geändert | GS 2022/060 |
+| 29.10.2024 | 01.01.2025 | Erlasstitel | geändert | GS 2024/056 |
+| 29.10.2024 | 01.01.2025 | § 1 Abs. 1 | geändert | GS 2024/056 |
+| 29.10.2024 | 01.01.2025 | § 1 Abs. 1, a) | geändert | GS 2024/056 |
+| 29.10.2024 | 01.01.2025 | § 1 Abs. 1, b) | geändert | GS 2024/056 |
+| 29.10.2024 | 01.01.2025 | § 1 Abs. 1, c) | geändert | GS 2024/056 |
+| 29.10.2024 | 01.01.2025 | § 1 Abs. 1, d) | geändert | GS 2024/056 |
+| 29.10.2024 | 01.01.2025 | § 1 Abs. 2, a) | geändert | GS 2024/056 |
+| 29.10.2024 | 01.01.2025 | § 1 Abs. 2, b) | geändert | GS 2024/056 |
+| 29.10.2024 | 01.01.2025 | § 2 Abs. 1 | geändert | GS 2024/056 |
 
-2)
-3)
+# Änderungstabelle - Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.12.2014 | 01.01.2015 | Erstfassung | GS 2014/069 |
+| Erlasstitel | 20.11.2018 | 01.01.2019 | geändert | GS 2018/040 |
+| Erlasstitel | 24.11.2020 | 01.01.2021 | geändert | GS 2020/076 |
+| Erlasstitel | 06.12.2022 | 01.01.2023 | geändert | GS 2022/060 |
+| Erlasstitel | 29.10.2024 | 01.01.2025 | geändert | GS 2024/056 |
+| § 1 Abs. 1 | 29.10.2024 | 01.01.2025 | geändert | GS 2024/056 |
+| § 1 Abs. 1, a) | 20.11.2018 | 01.01.2019 | geändert | GS 2018/040 |
+| § 1 Abs. 1, a) | 24.11.2020 | 01.01.2021 | geändert | GS 2020/076 |
+| § 1 Abs. 1, a) | 06.12.2022 | 01.01.2023 | geändert | GS 2022/060 |
+| § 1 Abs. 1, a) | 29.10.2024 | 01.01.2025 | geändert | GS 2024/056 |
+| § 1 Abs. 1, b) | 20.11.2018 | 01.01.2019 | geändert | GS 2018/040 |
+| § 1 Abs. 1, b) | 24.11.2020 | 01.01.2021 | geändert | GS 2020/076 |
+| § 1 Abs. 1, b) | 06.12.2022 | 01.01.2023 | geändert | GS 2022/060 |
+| § 1 Abs. 1, b) | 29.10.2024 | 01.01.2025 | geändert | GS 2024/056 |
+| § 1 Abs. 1, c) | 20.11.2018 | 01.01.2019 | geändert | GS 2018/040 |
+| § 1 Abs. 1, c) | 24.11.2020 | 01.01.2021 | geändert | GS 2020/076 |
+| § 1 Abs. 1, c) | 06.12.2022 | 01.01.2023 | geändert | GS 2022/060 |
+| § 1 Abs. 1, c) | 29.10.2024 | 01.01.2025 | geändert | GS 2024/056 |
+| § 1 Abs. 1, d) | 20.11.2018 | 01.01.2019 | geändert | GS 2018/040 |
+| § 1 Abs. 1, d) | 24.11.2020 | 01.01.2021 | geändert | GS 2020/076 |
+| § 1 Abs. 1, d) | 06.12.2022 | 01.01.2023 | geändert | GS 2022/060 |
+| § 1 Abs. 1, d) | 29.10.2024 | 01.01.2025 | geändert | GS 2024/056 |
+| § 1 Abs. 2, a) | 20.11.2018 | 01.01.2019 | geändert | GS 2018/040 |
+| § 1 Abs. 2, a) | 24.11.2020 | 01.01.2021 | geändert | GS 2020/076 |
+| § 1 Abs. 2, a) | 06.12.2022 | 01.01.2023 | geändert | GS 2022/060 |
+| § 1 Abs. 2, a) | 29.10.2024 | 01.01.2025 | geändert | GS 2024/056 |
+| § 1 Abs. 2, b) | 20.11.2018 | 01.01.2019 | geändert | GS 2018/040 |
+| § 1 Abs. 2, b) | 24.11.2020 | 01.01.2021 | geändert | GS 2020/076 |
+| § 1 Abs. 2, b) | 06.12.2022 | 01.01.2023 | geändert | GS 2022/060 |
+| § 1 Abs. 2, b) | 29.10.2024 | 01.01.2025 | geändert | GS 2024/056 |
+| § 2 Abs. 1 | 24.11.2020 | 01.01.2021 | geändert | GS 2020/076 |
+| § 2 Abs. 1 | 06.12.2022 | 01.01.2023 | geändert | GS 2022/060 |
+| § 2 Abs. 1 | 29.10.2024 | 01.01.2025 | geändert | GS 2024/056 |
 
-SR 831.10
-SR 831.108
-
-213.713
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-16.12.2014
-20.11.2018
-20.11.2018
-20.11.2018
-20.11.2018
-20.11.2018
-20.11.2018
-20.11.2018
-24.11.2020
-24.11.2020
-24.11.2020
-24.11.2020
-24.11.2020
-24.11.2020
-24.11.2020
-24.11.2020
-06.12.2022
-06.12.2022
-06.12.2022
-06.12.2022
-06.12.2022
-06.12.2022
-06.12.2022
-06.12.2022
-
-Inkrafttreten
-01.01.2015
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-
-Element
-Erlass
-Erlasstitel
-§ 1 Abs. 1, a)
-§ 1 Abs. 1, b)
-§ 1 Abs. 1, c)
-§ 1 Abs. 1, d)
-§ 1 Abs. 2, a)
-§ 1 Abs. 2, b)
-Erlasstitel
-§ 1 Abs. 1, a)
-§ 1 Abs. 1, b)
-§ 1 Abs. 1, c)
-§ 1 Abs. 1, d)
-§ 1 Abs. 2, a)
-§ 1 Abs. 2, b)
-§ 2 Abs. 1
-Erlasstitel
-§ 1 Abs. 1, a)
-§ 1 Abs. 1, b)
-§ 1 Abs. 1, c)
-§ 1 Abs. 1, d)
-§ 1 Abs. 2, a)
-§ 1 Abs. 2, b)
-§ 2 Abs. 1
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 2014/069
-GS 2018/040
-GS 2018/040
-GS 2018/040
-GS 2018/040
-GS 2018/040
-GS 2018/040
-GS 2018/040
-GS 2020/076
-GS 2020/076
-GS 2020/076
-GS 2020/076
-GS 2020/076
-GS 2020/076
-GS 2020/076
-GS 2020/076
-GS 2022/060
-GS 2022/060
-GS 2022/060
-GS 2022/060
-GS 2022/060
-GS 2022/060
-GS 2022/060
-GS 2022/060
-
-3
-
-213.713
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Erlasstitel
-Erlasstitel
-Erlasstitel
-§ 1 Abs. 1, a)
-§ 1 Abs. 1, a)
-§ 1 Abs. 1, a)
-§ 1 Abs. 1, b)
-§ 1 Abs. 1, b)
-§ 1 Abs. 1, b)
-§ 1 Abs. 1, c)
-§ 1 Abs. 1, c)
-§ 1 Abs. 1, c)
-§ 1 Abs. 1, d)
-§ 1 Abs. 1, d)
-§ 1 Abs. 1, d)
-§ 1 Abs. 2, a)
-§ 1 Abs. 2, a)
-§ 1 Abs. 2, a)
-§ 1 Abs. 2, b)
-§ 1 Abs. 2, b)
-§ 1 Abs. 2, b)
-§ 2 Abs. 1
-§ 2 Abs. 1
-
-4
-
-Beschluss
-16.12.2014
-20.11.2018
-24.11.2020
-06.12.2022
-20.11.2018
-24.11.2020
-06.12.2022
-20.11.2018
-24.11.2020
-06.12.2022
-20.11.2018
-24.11.2020
-06.12.2022
-20.11.2018
-24.11.2020
-06.12.2022
-20.11.2018
-24.11.2020
-06.12.2022
-20.11.2018
-24.11.2020
-06.12.2022
-24.11.2020
-06.12.2022
-
-Inkrafttreten
-01.01.2015
-01.01.2019
-01.01.2021
-01.01.2023
-01.01.2019
-01.01.2021
-01.01.2023
-01.01.2019
-01.01.2021
-01.01.2023
-01.01.2019
-01.01.2021
-01.01.2023
-01.01.2019
-01.01.2021
-01.01.2023
-01.01.2019
-01.01.2021
-01.01.2023
-01.01.2019
-01.01.2021
-01.01.2023
-01.01.2021
-01.01.2023
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 2014/069
-GS 2018/040
-GS 2020/076
-GS 2022/060
-GS 2018/040
-GS 2020/076
-GS 2022/060
-GS 2018/040
-GS 2020/076
-GS 2022/060
-GS 2018/040
-GS 2020/076
-GS 2022/060
-GS 2018/040
-GS 2020/076
-GS 2022/060
-GS 2018/040
-GS 2020/076
-GS 2022/060
-GS 2018/040
-GS 2020/076
-GS 2022/060
-GS 2020/076
-GS 2022/060
+[^1]: BGS 213.711
+[^2]: SR 831.10
+[^3]: SR 831.108
