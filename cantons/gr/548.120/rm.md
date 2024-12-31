@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "548.120"
 title: "Ausführungsbestimmungen zum Gesetz über die Familienzulagen"
 lang: "rm"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/245013/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249217/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8226"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposiziuns executivas tar la lescha davart ils supplements
 da famiglia (DERtLSF)
-dals 28-10-2008 (versiun dals 01-01-2023)
+dals 28-10-2008 (versiun dals 01-01-2025)
 
 relaschadas da la regenza ils 28 d'october 2008
 
@@ -262,7 +262,7 @@ tschains da retard sin contribuziuns.
 La valitaziun da las activas e da las passivas sa drizza tenor las directivas che valan
 per las cassas da cumpensaziun da la AVS.
 3
-La taxa da gulivaziun importa 0,12 pertschient da las summas dals salaris ch'èn
+La taxa da gulivaziun importa 0,08 pertschient da las summas dals salaris ch'èn
 suttamessas a las contribuziuns respectivamain da las entradas ch'èn suttamessas a
 las contribuziuns da la AVS e ch'èn limitadas tenor l'artitgel 16 alinea 4 LSFam. *
 
@@ -333,6 +333,7 @@ Conclus
 11-10-2022
 11-10-2022
 11-10-2022
+29-10-2024
 
 Entrada en vigur
 01-01-2009
@@ -354,6 +355,7 @@ Entrada en vigur
 01-01-2023
 01-01-2023
 01-01-2023
+01-01-2025
 
 Element
 relasch
@@ -375,6 +377,7 @@ Art. 1 al. 1, a)
 Art. 1 al. 1, b)
 Art. 13 al. 1
 Art. 13 al. 2
+Art. 15 al. 3
 
 Modificaziun
 emprima versiun
@@ -396,6 +399,7 @@ midada
 midada
 midada
 midada
+midada
 
 Publicaziun en la CUL
 2017-036
@@ -405,6 +409,7 @@ Publicaziun en la CUL
 2022-033
 2022-033
 2022-033
+2024-030
 
 7
 
@@ -426,6 +431,7 @@ Art. 13 al. 1
 Art. 13 al. 2
 Art. 13 al. 2
 Art. 14
+Art. 15 al. 3
 Art. 15 al. 3
 Art. 15 al. 3
 Art. 15 al. 3
@@ -453,6 +459,7 @@ Conclus
 24-10-2017
 12-11-2019
 27-10-2020
+29-10-2024
 18-12-2012
 
 Entrada en vigur
@@ -474,6 +481,7 @@ Entrada en vigur
 01-01-2018
 01-01-2020
 01-01-2021
+01-01-2025
 01-01-2013
 
 Modificaziun
@@ -495,6 +503,7 @@ midada
 midada
 midada
 midada
+midada
 revisiun totala
 
 Publicaziun en la CUL
@@ -505,4 +514,5 @@ Publicaziun en la CUL
 2017-036
 2019-023
 2020-045
+2024-030
 -
