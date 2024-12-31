@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "643.111"
 title: "Ausführungsbestimmungen zum Allgemeinen Gebührengesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/643.111/versions/1729/show_as_json"
+version: "2025-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/643.111/versions/1895/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12917"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen<br>zum Allgemeinen Gebührengesetz
 
 (AB AGG)
 
-vom 07.06.2005 (Stand 01.01.2018)
+vom 07.06.2005 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -62,7 +62,7 @@ beschliesst:
 <sup>1</sup> Für die einzelnen Verwaltungsgeschäfte der Staatskanzlei werden folgende Gebühren erhoben (Beträge in Fr.):
 
 - a. \* …
-- b Beglaubigung für das Ausland oder Ausstellung einer Apostille
+- b \* Beglaubigung für das Ausland oder Ausstellung einer Apostille
 - c. Rechtskraftbescheinigung
 
 <sup>2</sup> Die Staatskanzlei kann auf Gebühren für die Legalisation ganz oder teilweise verzichten, wenn die entsprechenden Urkunden ausschliesslich gemeinnützigen Zwecken dienen.
@@ -125,7 +125,8 @@ Ursprüngliches Inkrafttreten: 1. Juli 2005
 Geändert durch
 
 - Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64),
-- AB zur Bürgerrechtsverordnung vom 19. Dezember 2017, in Kraft seit 1. Januar 2018 (OGS 2017, 69)
+- AB zur Bürgerrechtsverordnung vom 19. Dezember 2017, in Kraft seit 1. Januar 2018 (OGS 2017, 69),
+- Nachtrag vom 22. Oktober 2024, in Kraft seit 1. Januar 2025 (OGS 2024, 26)
 
 OGS 2005, 39
 
@@ -138,6 +139,7 @@ OGS 2005, 39
 | 08.11.2016 | 01.01.2017 | Art. 2 Abs. 3 | eingefügt | OGS 2016, 64 |
 | 08.11.2016 | 01.01.2017 | Art. 2 Abs. 4 | eingefügt | OGS 2016, 64 |
 | 19.12.2017 | 01.01.2018 | Art. 4 Abs. 1, a. | aufgehoben | OGS 2017, 69 |
+| 22.10.2024 | 01.01.2025 | Art. 4 Abs. 1, b | geändert | OGS 2024, 26 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -148,6 +150,7 @@ OGS 2005, 39
 | Art. 2 Abs. 3 | 08.11.2016 | 01.01.2017 | eingefügt | OGS 2016, 64 |
 | Art. 2 Abs. 4 | 08.11.2016 | 01.01.2017 | eingefügt | OGS 2016, 64 |
 | Art. 4 Abs. 1, a. | 19.12.2017 | 01.01.2018 | aufgehoben | OGS 2017, 69 |
+| Art. 4 Abs. 1, b | 22.10.2024 | 01.01.2025 | geändert | OGS 2024, 26 |
 
 [^1]: GDB 643.1
 [^2]: GDB 133.21
