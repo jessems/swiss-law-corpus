@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "842.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2020-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/842.1/versions/2043/show_as_json"
+version: "2025-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/842.1/versions/2660/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20596"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
 
 (EG KVG)
 
-Vom 29. Februar 1996 (Stand 1. Januar 2020)
+Vom 29. Februar 1996 (Stand 1. Januar 2025)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf Art. 97 des Bundesgesetzes über die Krankenversicherung (KVG)[^1] und § 41 Abs. 1 Bst. b der Kantonsverfassung, \*
+gestützt auf Art. 97 des Bundesgesetzes über die Krankenversicherung (KVG)[^1] und § 41 Abs. 1 Bst. b der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^2], \*
 
 beschliesst:
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz regelt den Vollzug der obligatorischen Krankenpflegeversicherung und sichert den Rechtsschutz.
 
-<sup>2</sup> Für die Prämienverbilligung gilt das Gesetz betreffend individuelle Prämienverbilligung in der Krankenpflegeversicherung vom 15. Dezember 1994[^2].
+<sup>2</sup> Für die Prämienverbilligung gilt das Gesetz betreffend individuelle Prämienverbilligung in der Krankenpflegeversicherung vom 15. Dezember 1994[^3].
 
 # 2. Organisation und Zuständigkeiten
 
@@ -106,33 +106,23 @@ beschliesst:
 
 ###### § 5e \* Organisation
 
-<sup>1</sup> Der Regierungsrat bezeichnet im Einvernehmen mit den Gemeinden die zuständige kantonale Behörde (Durchführungsstelle).
+<sup>1</sup> Die Ausgleichskasse des Kantons Zug ist die zuständige kantonale Behörde im Sinne von Art. 64a KVG (Durchführungsstelle). \*
 
-<sup>2</sup> Die Durchführungsstelle ist für die administrative Abwicklung zuständig. Sie gewährleistet insbesondere den Informationsfluss von den Versicherern zu den Gemeinden, wickelt die Zahlungen ab und führt die Liste der Versicherten mit Leistungsaufschub.
+<sup>2</sup> Die Durchführungsstelle ist für die administrative Abwicklung zuständig. Sie gewährleistet insbesondere den Informationsfluss von den Versicherern zu den Gemeinden und wickelt die Zahlungen ab. \*
 
 <sup>3</sup> Der Regierungsrat bezeichnet im Einvernehmen mit den Gemeinden die Revisionsstelle nach Art. 64a Abs. 3 KVG.
 
 <sup>4</sup> Die Versicherer melden der Durchführungsstelle die Schuldnerinnen und Schuldner, die betrieben werden.
 
-###### § 5f \* Leistungsaufschub
-
-<sup>1</sup> Die zuständige Gemeinde verfügt für Versicherte, die vom Versicherer betrieben werden, spätestens bei Vorliegen des Verlustscheines die Aufnahme in die Liste nach Art. 64a Abs. 7 KVG (Leistungsaufschub). Ausgenommen sind minderjährige Versicherte.
-
-<sup>2</sup> Leistungserbringer mit einer KVG-Zulassung sind im Hinblick auf eine konkrete Leistung berechtigt, Auskunft darüber zu erhalten, ob eine bestimmte Person aktuell auf der Liste verzeichnet ist.
-
-<sup>3</sup> Der Regierungsrat regelt das Nähere.
+###### § 5f \* …
 
 ###### § 5g \* Finanzierung
 
 <sup>1</sup> Die zuständige Gemeinde, in welcher der Verlustschein ausgestellt wurde, übernimmt die Forderungen nach Art. 64a Abs. 4 KVG.
 
-<sup>2</sup> Die Gemeinden tragen die Kosten der Durchführungsstelle.
+<sup>2</sup> Der Kanton trägt die Kosten der Durchführungsstelle. \*
 
-###### § 5h \* Rechtsmittel
-
-<sup>1</sup> Gegen Verfügungen der Gemeinden kann innert 20 Tagen seit der Mitteilung bei der zuständigen Gemeinde schriftlich und begründet Einsprache erhoben werden.
-
-<sup>2</sup> Gegen Einspracheentscheide der Gemeinden kann innert 30 Tagen seit der Mitteilung beim Verwaltungsgericht des Kantons Zug schriftlich und begründet Beschwerde geführt werden.
+###### § 5h \* …
 
 # 3a. Rechtspflege \*
 
@@ -142,7 +132,7 @@ beschliesst:
 
 ###### § 6<sup>bis</sup> \* Kostengutsprache
 
-<sup>1</sup> Das Verfahren für Kostengutsprachen (Art. 41 Abs. 3 KVG) sowie das Erlöschen des Anspruchs und die Rückerstattung richten sich nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG)[^3].
+<sup>1</sup> Das Verfahren für Kostengutsprachen (Art. 41 Abs. 3 KVG) sowie das Erlöschen des Anspruchs und die Rückerstattung richten sich nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG)[^4].
 
 ###### § 7 Zivilrechtspflege
 
@@ -156,20 +146,18 @@ beschliesst:
 
 <sup>1</sup> Als Schiedsgericht amtet die sozialversicherungsrechtliche Kammer des Verwaltungsgerichts in Dreierbesetzung, ergänzt durch je einen Vertreter oder eine Vertreterin der beteiligten Parteien.
 
-# 4. Schlussbestimmungen
+# 4. … \*
 
-###### § 9 Aufhebung bisherigen Rechts
+###### § 9 Übergangsbestimmung \*
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
+<sup>1</sup> Wird bis zum Inkrafttreten der am 11. April 2024 beschlossenen Änderung von § 5e Abs. 1 kein Einvernehmen über die Bezeichnung der zuständigen kantonalen Behörde (Durchführungsstelle) erzielt, bezeichnet der Regierungsrat die Durchführungsstelle und legt die Höhe der Entschädigung (§ 5g Abs. 2) fest. \*
 
-- a) das Einführungsgesetz zum Bundesgesetz über die Kranken- und Unfallversicherung vom 19. November 1970[^4];
-- b) § 23 des Gesetzes über das Spitalwesen vom 20. Februar 1975[^5].
+- a) \* …
+- b) \* …
 
-###### § 10 Änderung bisherigen Rechts[^6]
+###### § 10 \* …
 
-###### § 11 Inkrafttreten
-
-<sup>1</sup> Dieses Gesetz tritt unter dem Vorbehalt des Referendums gemäss § 34 der Kantonsverfassung rückwirkend auf den 1. Januar 1996 in Kraft.
+###### § 11 \* …
 
 GS 25, 257
 
@@ -201,6 +189,19 @@ GS 25, 257
 | 27.10.2011 | 01.01.2012 | Titel 3a. | eingefügt | GS 31, 389 |
 | 29.11.2018 | 01.01.2020 | Ingress | geändert | GS 2019/081 |
 | 29.11.2018 | 01.01.2020 | § 5 Abs. 1 | geändert | GS 2019/081 |
+| 11.04.2024 | 01.01.2025 | Ingress | geändert | GS 2024/083 |
+| 11.04.2024 | 01.01.2025 | § 5e Abs. 1 | geändert | GS 2024/083 |
+| 11.04.2024 | 01.01.2025 | § 5e Abs. 2 | geändert | GS 2024/083 |
+| 11.04.2024 | 01.01.2025 | § 5f | aufgehoben | GS 2024/083 |
+| 11.04.2024 | 01.01.2025 | § 5g Abs. 2 | geändert | GS 2024/083 |
+| 11.04.2024 | 01.01.2025 | § 5h | aufgehoben | GS 2024/083 |
+| 11.04.2024 | 01.01.2025 | Titel 4. | aufgehoben | GS 2024/083 |
+| 11.04.2024 | 01.01.2025 | § 9 | Titel geändert | GS 2024/083 |
+| 11.04.2024 | 01.01.2025 | § 9 Abs. 1 | geändert | GS 2024/083 |
+| 11.04.2024 | 01.01.2025 | § 9 Abs. 1, a) | aufgehoben | GS 2024/083 |
+| 11.04.2024 | 01.01.2025 | § 9 Abs. 1, b) | aufgehoben | GS 2024/083 |
+| 11.04.2024 | 01.01.2025 | § 10 | aufgehoben | GS 2024/083 |
+| 11.04.2024 | 01.01.2025 | § 11 | aufgehoben | GS 2024/083 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -208,6 +209,7 @@ GS 25, 257
 |---|---|---|---|---|
 | Erlass | 29.02.1996 | 01.01.1996 | Erstfassung | GS 25, 257 |
 | Ingress | 29.11.2018 | 01.01.2020 | geändert | GS 2019/081 |
+| Ingress | 11.04.2024 | 01.01.2025 | geändert | GS 2024/083 |
 | § 2 Abs. 1, b) | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 4 | 22.12.1998 | 01.01.1999 | Titel geändert | GS 26, 191 |
 | § 4 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
@@ -223,17 +225,27 @@ GS 25, 257
 | Titel 2b | 27.10.2011 | 01.01.2012 | eingefügt | GS 31, 389 |
 | Titel 3. | 27.10.2011 | 01.01.2012 | aufgehoben | GS 31, 389 |
 | § 5e | 27.10.2011 | 01.01.2012 | eingefügt | GS 31, 389 |
+| § 5e Abs. 1 | 11.04.2024 | 01.01.2025 | geändert | GS 2024/083 |
+| § 5e Abs. 2 | 11.04.2024 | 01.01.2025 | geändert | GS 2024/083 |
 | § 5f | 27.10.2011 | 01.01.2012 | eingefügt | GS 31, 389 |
+| § 5f | 11.04.2024 | 01.01.2025 | aufgehoben | GS 2024/083 |
 | § 5g | 27.10.2011 | 01.01.2012 | eingefügt | GS 31, 389 |
+| § 5g Abs. 2 | 11.04.2024 | 01.01.2025 | geändert | GS 2024/083 |
 | § 5h | 27.10.2011 | 01.01.2012 | eingefügt | GS 31, 389 |
+| § 5h | 11.04.2024 | 01.01.2025 | aufgehoben | GS 2024/083 |
 | Titel 3a. | 27.10.2011 | 01.01.2012 | eingefügt | GS 31, 389 |
 | § 6<sup>bis</sup> | 30.10.2008 | 01.03.2009 | eingefügt | GS 30, 1 |
 | § 7 Abs. 2 | 26.08.2010 | 01.01.2010 | aufgehoben | GS 30, 619 |
 | § 7 Abs. 3 | 26.08.2010 | 01.01.2010 | aufgehoben | GS 30, 619 |
+| Titel 4. | 11.04.2024 | 01.01.2025 | aufgehoben | GS 2024/083 |
+| § 9 | 11.04.2024 | 01.01.2025 | Titel geändert | GS 2024/083 |
+| § 9 Abs. 1 | 11.04.2024 | 01.01.2025 | geändert | GS 2024/083 |
+| § 9 Abs. 1, a) | 11.04.2024 | 01.01.2025 | aufgehoben | GS 2024/083 |
+| § 9 Abs. 1, b) | 11.04.2024 | 01.01.2025 | aufgehoben | GS 2024/083 |
+| § 10 | 11.04.2024 | 01.01.2025 | aufgehoben | GS 2024/083 |
+| § 11 | 11.04.2024 | 01.01.2025 | aufgehoben | GS 2024/083 |
 
 [^1]: SR 832.10
-[^2]: BGS 842.6
-[^3]: SR 830.1
-[^4]: GS 20, 125
-[^5]: GS 20, 545
-[^6]: Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht abgedruckt.
+[^2]: BGS 111.1
+[^3]: BGS 842.6
+[^4]: SR 830.1
