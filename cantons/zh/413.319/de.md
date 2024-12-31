@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.319"
 title: "Verordnung über die Berufs-, Studien- und Laufbahnberatung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234582/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249566/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22660"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Integration in das Bildungssystem und in die Berufs- und Arbeitswelt,
 e. Unterstützung der Lehrpersonen der Sekundarstufe I und II bei
 der Vorbereitung ihrer Lernenden auf die Schul-, Berufs- und Studienwahl,
 
-1. 1. 21 - 111
+1. 1. 25 - 127
 
 1
 
@@ -129,7 +129,7 @@ schluss auf Sekundarstufe II,
 b. Personen, denen wirtschaftliche Hilfe gemäss Sozialhilfegesetzgebung gewährt wird,
 c.8 Personen, die innerhalb der letzten zwei Monate vor der Anmeldung bei der Beratungsstelle in Ausbildung standen und dafür Ausbildungsbeiträge eines Kantons bezogen haben,
 
-1. 1. 21 - 111
+1. 1. 25 - 127
 
 3
 
@@ -139,9 +139,7 @@ Berufs-, Studien- und Laufbahnberatung (V BSLB)
 
 d.8 Personen, bei denen die Stipendienstelle des Kantons oder eines
 öffentlichen Organs zur Prüfung ihres Gesuchs um Ausbildungsbeiträge die Abklärung verlangt,
-e.9 Personen über 40 Jahre, die eine Beratung gemäss der vom Bundesrat beschlossenen Massnahme «Kostenlose Standortbestimmung,
-Potenzialabklärung und Laufbahnberatung für Erwachsene über
-40 Jahre (STAPAL)» in Anspruch nehmen.
+e.9 Personen über 40 Jahre, die eine Standortbestimmung, Potenzialabklärung und Laufbahnberatung gemäss der vom Bundesrat beschlossenen Massnahme «viamia» in Anspruch nehmen,
 2 Abweichend von Abs. 1 werden Gebühren erhoben von:
 a. Personen gemäss Abs. 1 lit. a–d, wenn sie durch ein Regionales
 Arbeitsvermittlungszentrum überwiesen worden sind,
@@ -191,9 +189,9 @@ Kraft seit 1. Juni 2018.
 In Kraft seit 1. Februar 2019.
 8 Fassung gemäss RRB vom 17. Juni 2020 (OS 75, 440; ABl 2020-07-03). In Kraft
 seit 1. Januar 2021.
-9 Eingefügt durch RRB vom 2. September 2020 (OS 75, 480; ABl 2020-09-11).
-In Kraft seit 1. Januar 2021. Diese Änderung gilt bis zum 31. Dezember 2024.
-1. 1. 21 - 111
+9 Fassung gemäss RRB vom 10. April 2024 (OS 79, 226; ABl 2024-04-26). In
+Kraft seit 1. Januar 2025. Diese Änderung gilt bis zum 31. Dezember 2028.
+1. 1. 25 - 127
 
 5
 
