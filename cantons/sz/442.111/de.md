@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "442.111"
 title: "Strassenverordnung"
 lang: "de"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/245265/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/255165/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16686"
 format: "pdf-layout"
 ---
@@ -304,56 +304,61 @@ Der Anhang zur Vollzugsverordnung zur Verordnung über die Umweltverträglichkei
 | Birchlistrasse | Grosser Herrgott | Verkehrsknoten Birchli | 996 |
 | Etzelstrasse | Grosser Herrgott | Hühnermattdamm (exklusiv) | 1485 |
 | Alte Etzelstrasse | Hauptstrasse Nr. 386 (Horgenberg) | Etzelstrasse | 405 |
-| Staumauer-/ | Staumauer (exklusiv) | Hauptstrasse Nr. 386 | 2774 |
-| Rabenneststrasse |  | (Horgenberg) |  |
-| Staumauer-/Sulzelstrasse Staumauer (exklusiv) |  | Viaduktstrasse (Willerzell) | 3369 |
+| Staumauer-/Rabennest- | Staumauer (exklusiv) | Hauptstrasse Nr. 386 | 2774 |
+| strasse |  | (Horgenberg) |  |
+| Staumauer-/Sulzelstrasse | Staumauer (exklusiv) | Viaduktstrasse (Willerzell) | 3369 |
 | Seestrasse | Kirche Willerzell | Hauptstrasse Nr. 386 (Steinbachviadukt) | 3332 |
 | Eggerstrasse | Verkehrsknoten Langrüti | Kirche Egg | 1574 |
-| Studenstrasse | Hauptstrasse Nr. 386 (Höhbort) | Gemeindegrenze Unteriberg | 2094 24856 |
+| Studenstrasse | Hauptstrasse Nr. 386 (Höhbort) Gemeindegrenze Unteriberg |  | 2094 24 856 |
 | Bezirk Küssnacht Bahnhof-/Haltikerstrasse | Hauptstrasse Nr. 2 | Kantonsgrenze SZ/LU | 3044 |
-| Verbindung Vollanschluss | Verkehrskreisel | Einmündung Gsteigstrasse | 83 |
-| Baer | Bahnhofstrasse |  |  |
-| Eichlistrasse | Hauptstrasse Nr. 2 (Post) | Dorfplatz Immensee | 545 3672 |
-| Gemeinde Schwyz[^32] |  |  |  |
+| Verbindung Vollanschluss | Verkehrskreisel Bahnhofstrasse Einmündung Gsteigstrasse |  | 83 |
+| Baer Eichlistrasse | Hauptstrasse Nr. 2 (Post) | Dorfplatz Immensee | 545 3672 |
 |  | Anfangspunkt: | Endpunkt: | Länge in m[^1]: |
+| Gemeinde Schwyz[^32] |  |  |  |
 | Gemeinde Muotathal[^33] Bisisthalerstrasse | Stützli | Gasthaus Schönenboden | 6118 |
 | Gemeinde Steinen Rossbergstrasse | Dorfplatz | Gemeindegrenze Sattel | 2873 |
 | Gemeinde Sattel Steinerstrasse | Hauptstrasse Nr. 371 (Ecce Homo) | Gemeindegrenze Steinen | 202 |
+
 | Gemeinde Unteriberg[^34] Studenstrasse | Bezirksgrenze Einsiedeln | Sihlbrücke Studen (inklusive) | 85 |
+|---|---|---|---|
 | Waagtalstrasse | Hauptstrasse Nr. 386 | Weglosen | 4449 4534 |
-| Gemeinde Morschach Morschacherstrasse | Katastergrenze Bezirksstrasse Post Morschach |  | 331 |
+| Gemeinde Morschach Morschacherstrasse | Katastergrenze Bezirksstrasse | Post Morschach | 331 |
+
 | Gemeinde Alpthal Alpthalerstrasse | Bezirksgrenze Einsiedeln | Brunni | 5725 |
+|---|---|---|---|
 | Gemeinde Illgau Illgauerstrasse | Hauptstrasse Nr. 387 | Schulhaus Illgau | 3426 |
 | Gemeinde Riemenstalden Riemenstaldenstrasse | Kantonsgrenze UR/SZ | Kirche Riemenstalden | 5147 |
 | Gemeinde Wangen Seestrasse | Hauptstrasse Nr. 390 (Knoten Wangen) | Kollegium Nuolen | 2160 |
+
 | Gemeinde Reichenburg[^35] Allmeindli- und | Hauptstrasse Nr. 3 | Knoten Speer-/ | 1084 |
-| Benknerstrasse | (Reichenburg) | Benknerstrasse |  |
-| Gemeinde Wollerau Bächerstrasse | Hauptstrasse Nr. 389 | Hauptstrasse Nr. 3 (Bäch) | 1430 |
-| Roosstrasse | Hauptstrasse Nr. 389 (Dorfplatz) | A3-Zubringer | 421 |
-| Samstagernstrasse | Hauptstrasse Nr. 389 (Fürti) | Kantonsgrenze SZ/ZH | 1756 |
-| Verenastrasse | A3-Zubringer | Roosstrasse | 222 |
-| Wilenstrasse | Hauptstrasse Nr. 389 (Weingarten) | Gemeindegrenze Freienbach | 152 3981 |
-| Gemeinde Freienbach Wilenstrasse | Hauptstrasse Nr. 3 (Freienbach) | Gemeindegrenze Wollerau | 2823 |
-| Gemeinde Feusisberg Brandstrasse | Hauptstrasse Nr. 8 (Verkehrskreisel Chrüzstrasse) | Kirche Feusisberg | 1735 |
-|  | Anfangspunkt: | Endpunkt: | Länge in m[^1]: |
-
-Oberallmeindkorporation Schwyz[^36]
-
-Genossame Muotathal[^37]
-
-Elektrizitätswerk des Bezirkes Schwyz[^38]
-
-Etzelwerk AG, Altendorf[^39]
-
-| Strassenkonsortium Studen-Ochsenboden Studenstrasse | Sihlbrücke (exklusiv) | Dorfeingang Studen | 253 |
 |---|---|---|---|
-| Schweizerische Südostbahn, Wädenswil SOB-Übergang Radschuh in Steinen (Rossbergstrasse) |  |  | 30 |
-| SOB-Übergang Schutt in |  |  | 15 |
-| Goldau (Steinerstrasse) SOB-Übergang |  |  | 11 |
-| Waldschloss in Biberbrugg (Bennauerstrasse) SOB-Übergang in Wilen (Wilenstrasse) |  |  | 25 81 |
-| Total Länge[^40] |  |  | 89 653 |
+| Benknerstrasse | (Reichenburg) | Benknerstrasse |  |
 
-[^1]: GS 19-482 mit Änderungen vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 29. November 2005 (GS 21-43), vom 24. Oktober 2006 (GS 21-90), vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159a), vom 18. Juni 2008 (VVzPBG, GS 22-19e), vom 16. Dezember 2008 (GS 22-53), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 22. März 2022 (PolV, GS 26-72b), vom 23. Mai 2023 (GS 27-7), vom 29. August 2023 (GS 27-15) und vom 5. März 2024 (GS 27-29).
+| Gemeinde Wollerau[^36] Bächerstrasse | Hauptstrasse Nr. 389 Hauptstrasse Nr. 3 (Bäch) | 1430 |
+|---|---|---|
+| Samstagernstrasse | Hauptstrasse Nr. 389 (Fürti) Kantonsgrenze SZ/ZH | 1756 |
+| Wilenstrasse | Hauptstrasse Nr. 389 Gemeindegrenze Freienbach (Weingarten) | 152 3338 |
+|  | Anfangspunkt: Endpunkt: | Länge in m[^1]: |
+| Gemeinde Freienbach Wilenstrasse | Hauptstrasse Nr. 3 (Freienbach) Gemeindegrenze Wollerau | 2823 |
+| Gemeinde Feusisberg Brandstrasse | Hauptstrasse Nr. 8 Kirche Feusisberg (Verkehrskreisel Chrüzstrasse) | 1735 |
+
+Oberallmeindkorporation Schwyz[^37]
+
+Genossame Muotathal[^38]
+
+Elektrizitätswerk des Bezirkes Schwyz[^39]
+
+Etzelwerk AG, Altendorf[^40]
+
+| Strassenkonsortium Studen-Ochsenboden Studenstrasse Sihlbrücke (exklusiv) | Dorfeingang Studen | 253 |
+|---|---|---|
+| Schweizerische Südostbahn, Wädenswil SOB-Übergang Radschuh in Steinen (Rossbergstrasse) |  | 30 |
+| SOB-Übergang Schutt in |  | 15 |
+| Goldau (Steinerstrasse) SOB-Übergang Waldschloss in Biberbrugg (Bennauerstrasse) |  | 11 |
+| SOB-Übergang in Wilen (Wilenstrasse) |  | 25 81 |
+| Total Länge[^41] |  | 89 010 |
+
+[^1]: GS 19-482 mit Änderungen vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 29. November 2005 (GS 21-43), vom 24. Oktober 2006 (GS 21-90), vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159a), vom 18. Juni 2008 (VVzPBG, GS 22-19e), vom 16. Dezember 2008 (GS 22-53), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 22. März 2022 (PolV, GS 26-72b), vom 23. Mai 2023 (GS 27-7), vom 29. August 2023 (GS 27-15), vom 5. März 2024 (GS 27-29) und vom 10. Dezember 2024 (GS 27-55).
 [^2]: SRSZ 442.110.
 [^3]: SRSZ 400.100.
 [^4]: Fassung vom 7. Januar 2002.
@@ -380,7 +385,7 @@ Etzelwerk AG, Altendorf[^39]
 [^25]: Neu eingefügt am 5. März 2024.
 [^26]: GS 15-110.
 [^27]: SRSZ 711.114.
-[^28]: Änderungen vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54); vom 29. November 2005 am 29. November 2005 (Abl 2005 1971); vom 24. Oktober 2006 am 1. Januar 2007 (Abl 2006 1902), vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402), vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323), vom 16. Dezember 2008 am 1. Januar 2009 (Abl 2009 3), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 22. März 2022 am 1. April 2022 (Abl 2022 851), vom 23. Mai 2023 am 1. Januar 2024 (Abl 2023 1187), vom 29. August 2023 am 1. Januar 2024 (Abl 2023 1986) und vom 5. März 2024 am 1. April 2024 (Abl 2024 680) in Kraft getreten.
+[^28]: Änderungen vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54); vom 29. November 2005 am 29. November 2005 (Abl 2005 1971); vom 24. Oktober 2006 am 1. Januar 2007 (Abl 2006 1902), vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402), vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323), vom 16. Dezember 2008 am 1. Januar 2009 (Abl 2009 3), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 22. März 2022 am 1. April 2022 (Abl 2022 851), vom 23. Mai 2023 am 1. Januar 2024 (Abl 2023 1187), vom 29. August 2023 am 1. Januar 2024 (Abl 2023 1986), vom 5. März 2024 am 1. April 2024 (Abl 2024 680) und vom 10. Dezember 2024 am 1. Januar 2025 (Abl 2024 3115) in Kraft getreten.
 [^29]: Fassung vom 29. August 2023.
 [^30]: Fassung vom 23. Mai 2023.
 [^31]: Fassung vom 16. Dezember 2008.
@@ -388,8 +393,9 @@ Etzelwerk AG, Altendorf[^39]
 [^33]: Fassung vom 29. November 2005.
 [^34]: Fassung vom 24. Oktober 2006.
 [^35]: Neu eingefügt am 23. Mai 2023.
-[^36]: Aufgehoben am 29. November 2005.
+[^36]: Fassung vom 10. Dezember 2024.
 [^37]: Aufgehoben am 29. November 2005.
 [^38]: Aufgehoben am 29. November 2005.
-[^39]: Aufgehoben am 24. Oktober 2006.
-[^40]: Fassung vom 29. August 2023.
+[^39]: Aufgehoben am 29. November 2005.
+[^40]: Aufgehoben am 24. Oktober 2006.
+[^41]: Fassung vom 29. August 2023.
