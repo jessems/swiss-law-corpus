@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.37"
 title: "Verordnung über die Referenztarife der Spitäler und Geburtshäuser"
 lang: "de"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.37/versions/7856/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.37/versions/8090/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6502"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Referenztarife der Spitäler und Geburtshäuser
 
-vom 14.11.2023 (Fassung in Kraft getreten am 01.01.2024)
+vom 10.12.2024 (Fassung in Kraft getreten am 01.01.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -25,7 +25,7 @@ Nach Artikel 41 Abs. 1<sup>bis</sup>, 2. Satz, KVG müssen der Versicherer und d
 
 Deshalb müssen Referenztarife festgelegt werden.
 
-Aufgrund der Anpassung der Parameter, auf denen die Berechnung der Referenztarife beruht, werden sowohl der Referenztarif (Baserate) für Leistungen, die von einem Spital oder Geburtshaus des Kantons Freiburg, das in der Freiburger Spitalliste verzeichnet ist, erbracht werden können, als auch die Tarife für die Rehabilitation angepasst.
+Aufgrund der Anpassung der Parameter, auf denen die Berechnung der Referenztarife beruht, werden sowohl der Referenztarif (Baserate) für Leistungen, die von einem Spital oder Geburtshaus des Kantons Freiburg, das in der Freiburger Spitalliste verzeichnet ist, erbracht werden können, als auch Referenztarife für alle übrigen Leistungen und die Tarife für die Rehabilitation und die paraplegische Rehabilitation angepasst.
 
 Auf Antrag der Direktion für Gesundheit und Soziales,
 
@@ -33,20 +33,21 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Die Referenztarife (Baserates) gemäss Artikel 41 Abs. 1<sup>bis</sup>, 2. Satz, KVG für akutsomatische Spitalaufenthalte werden wie folgt festgesetzt:
+<sup>1</sup> Die Referenztarife (Baserates gemäss SwissDRG) gemäss Artikel 41 Abs. 1<sup>bis</sup>, 2. Satz, KVG[^1] für akutsomatische Spitalaufenthalte werden wie folgt festgesetzt:
 
-- a) Leistungen, die von einem Spital oder Geburtshaus des Kantons Freiburg, das in der Freiburger Spitalliste verzeichnet ist, erbracht werden können: Fr. 9146
-- b) alle übrigen Leistungen: Fr. 10'650
+- a) Leistungen, die von einem Spital oder Geburtshaus des Kantons Freiburg, das in der Freiburger Spitalliste verzeichnet ist, erbracht werden können: Fr. 9433
+- b) alle übrigen Leistungen: Fr. 10'950
 
 ###### Art. 2
 
-<sup>1</sup> Der Referenztarif (Baserate) gemäss Artikel 41 Abs. 1<sup>bis</sup>, 2. Satz, KVG für nicht akutsomatische Spitalaufenthalte wird wie folgt festgesetzt:
+<sup>1</sup> Der Referenztarif (Baserate gemäss ST Reha) gemäss Artikel 41 Abs. 1<sup>bis</sup>, 2. Satz, KVG[^2] für nicht akutsomatische Spitalaufenthalte wird wie folgt festgesetzt:
 
-- a) Rehabilitation (ausser paraplegische Rehabilitation, für welche der geltende Tarif gemäss KVG des Leistungserbringers angewendet wird): Fr. 645
+- a) Rehabilitation (ausser paraplegische Rehabilitation): Fr. 655
+- b) Paraplegische Rehabilitation (Baserate gemäss SwissDRG): Fr. 9'216
 
 ###### Art. 3
 
-<sup>1</sup> Der Referenztarif (Baserate) gemäss Artikel 41 Abs. 1<sup>bis</sup>, 2. Satz, KVG für psychiatrische Spitalaufenthalte wird wie folgt festgesetzt:
+<sup>1</sup> Der Referenztarif (Baserate gemäss TARPSY) gemäss Artikel 41 Abs. 1<sup>bis</sup>, 2. Satz, KVG[^3] für psychiatrische Spitalaufenthalte wird wie folgt festgesetzt:
 
 - a) Psychiatrie: Fr. 680
 
@@ -58,16 +59,20 @@ beschliesst:
 
 <sup>1</sup> Die Referenztarife können jederzeit geändert werden. Rückwirkende Änderungen und finanzielle Ausgleiche sind jedoch ausgeschlossen.
 
-2023_098
+2024_103
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 14.11.2023 | Erlass | Grunderlass | 01.01.2024 | 2023_098 |
+| 10.12.2024 | Erlass | Grunderlass | 01.01.2025 | 2024_103 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 14.11.2023 | 01.01.2024 | 2023_098 |
+| Erlass | Grunderlass | 10.12.2024 | 01.01.2025 | 2024_103 |
+
+[^1]: SR 832.10
+[^2]: SR 832.10
+[^3]: SR 832.10
