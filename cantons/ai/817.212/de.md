@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "817.212"
 title: "Standeskommissionsbeschluss über die Entschädigungen und Gebühren im Veterinärwesen"
 lang: "de"
-version: "2018-07-03"
-source: "https://ai.clex.ch/api/de/texts_of_law/817.212/versions/1659/show_as_json"
+version: "2025-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/817.212/versions/2344/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1667"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss über die Entschädigungen und Gebühren im Veterin�
 
 (StKB Vet)
 
-vom 19.12.2017 (Stand 03.07.2018)
+vom 19.12.2017 (Stand 01.01.2025)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -193,9 +193,7 @@ beschliesst:
 
 <sup>2</sup> Die Gebühren für die Entsorgung von tierischen Nebenprodukten bemessen sich nach den effektiven Entsorgungskosten.
 
-###### Art. 16<sup>bis</sup> \* Viehhandelspatent
-
-<sup>1</sup> Die Gebühr für das Viehhandelspatent beträgt jährlich Fr. 200.--.
+###### Art. 16<sup>bis</sup> \* …
 
 # IV. Schlussbestimmungen
 
@@ -218,6 +216,7 @@ cGS -
 |---|---|---|---|---|
 | 19.12.2017 | 01.01.2018 | Erlass | Erstfassung | - |
 | 03.07.2018 | 03.07.2018 | Art. 16<sup>bis</sup> | eingefügt | - |
+| 04.02.2025 | 01.01.2025 | Art. 16<sup>bis</sup> | aufgehoben | 2025-7 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -225,3 +224,4 @@ cGS -
 |---|---|---|---|---|
 | Erlass | 19.12.2017 | 01.01.2018 | Erstfassung | - |
 | Art. 16<sup>bis</sup> | 03.07.2018 | 03.07.2018 | eingefügt | - |
+| Art. 16<sup>bis</sup> | 04.02.2025 | 01.01.2025 | aufgehoben | 2025-7 |
