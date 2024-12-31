@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233379/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249128/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "pdf"
 ---
 
 821.0.1
 Loi sur la santé (LSan)
-du 16.11.1999 (version entrée en vigueur le 01.01.2024)
+du 16.11.1999 (version entrée en vigueur le 01.01.2025)
 
 Le Grand Conseil du canton de Fribourg
 Vu le message du Conseil d'Etat du 23 mars 1999;
@@ -25,7 +25,7 @@ Dispositions générales
 Art. 1
 Objet et champ d'application
 1
-La présente loi régit les soins et les autres activités exercées dans le domaine de la santé par des personnes physiques ou morales, de droit privé ou
+La présente loi régit les soins et les autres activités exercées dans le do maine de la santé par des personnes physiques ou morales, de droit privé ou
 de droit public.
 2
 Par soin, on entend tout service fourni à une personne, à un groupe de personnes ou à la population, dans le but de promouvoir, d'améliorer, de protéger, d'évaluer, de surveiller, de maintenir ou de rétablir la santé.
@@ -71,7 +71,7 @@ L'Etat et les communes tiennent compte de la santé dans la définition et la
 réalisation de leurs tâches et soutiennent l'aménagement de conditions de vie
 favorables à la santé.
 2
-Dans la limite de leurs compétences, l'Etat et les communes veillent à la coordination des activités dans le domaine de la santé, notamment en encourageant les pratiques interprofessionnelles et interinstitutionnelles en réseaux de
+Dans la limite de leurs compétences, l'Etat et les communes veillent à la co ordination des activités dans le domaine de la santé, notamment en encourageant les pratiques interprofessionnelles et interinstitutionnelles en réseaux de
 soins.
 3
 Sur demande de la Direction compétente en matière de santé, le Conseil
@@ -271,6 +271,18 @@ mise en œuvre du plan cantonal de promotion de la santé et de prévention.
 3
 Le détail de ses compétences, sa composition et son organisation sont fixés
 par le Conseil d'Etat.
+Art. 16a Commission cantonale pour les mesures sanitaires d'urgence
+1
+Une commission cantonale pour les mesures sanitaires d'urgence (CCMSU)
+est instituée en tant qu'organe consultatif du Conseil d'Etat et de la Direction.
+2
+Elle a pour tâche d'émettre des propositions et recommandations dans le domaine des urgences sanitaires.
+3
+Elle est composée de membres permanents et non permanents représentant
+les milieux concernés.
+4
+Le détail de ses compétences, sa composition et son organisation sont fixés
+par le Conseil d'Etat.
 Art. 17
 Commission de surveillance
 1
@@ -284,7 +296,15 @@ soumises à surveillance;
 b) veille au respect des dispositions de la présente loi et de ses dispositions
 d'exécution concernant les droits des patients et patientes;
 c) contrôle la prise des mesures de contrainte;
-d) conseille la Direction et ses services dans les domaines relevant de sa
+6
+
+821.0.1
+
+Santé – L
+
+d)
+
+conseille la Direction et ses services dans les domaines relevant de sa
 compétence.
 3
 Elle désigne en son sein un ou plusieurs médiateurs chargés de concilier les
@@ -295,12 +315,7 @@ milieux concernés, son secrétariat étant assuré par un ou une juriste. Sa co
 Art. 17a Organe de conduite sanitaire
 1
 Un organe de conduite sanitaire (OCS) est institué.
-6
-
-821.0.1
-
-Santé – L
-
+2
 Il a pour tâches de prendre des mesures de prévention par rapport à des situations extraordinaires sur le plan sanitaire, de diriger la préparation à de
 telles situations et de conduire l'engagement en cas d'événement.
 3
@@ -314,8 +329,6 @@ des instructions. Il collabore également avec les organes de conduite sanitaire
 5
 Le détail de ses compétences, de sa composition et de son organisation est
 fixé par le Conseil d'Etat.
-2
-
 Art. 18
 Préfet
 1
@@ -332,6 +345,13 @@ La commune est l'autorité sanitaire locale. Il lui incombe la prescription et
 l'exécution des mesures d'hygiène générale et de police des cimetières. Elle
 exécute également toutes les tâches et compétences qui lui sont attribuées par
 la législation cantonale.
+
+7
+
+821.0.1
+
+Santé – L
+
 2.2
 
 Planification sanitaire cantonale
@@ -341,13 +361,7 @@ Principe
 1
 Sur la proposition du Conseil d'Etat, le Grand Conseil établit les objectifs de
 la planification sanitaire cantonale.
-
-7
-
-821.0.1
-
-Santé – L
-
+2
 Sur la base d'une évaluation de la santé de la population, la planification sanitaire cantonale a pour buts de déterminer les besoins en soins compte tenu
 de l'évolution démographique, de définir les moyens de les satisfaire de la façon la plus rationnelle et la plus économique et de garantir des soins appropriés de qualité. Elle comprend notamment la planification dans les domaines
 hospitalier et préhospitalier ainsi que dans les domaines des soins en santé
@@ -356,8 +370,6 @@ Dans ces domaines, elle intègre en outre la planification en matière de promot
 3
 La réalisation et l'exécution de la planification sanitaire cantonale sont
 fixées dans des dispositions spécifiques.
-2
-
 Art. 20a Restrictions en matière d'équipements
 1
 Sur la proposition de la Commission de planification sanitaire, le Conseil
@@ -382,6 +394,13 @@ Sur la base des statistiques et des autres moyens de mesures nécessaires à la
 réalisation et à l'évaluation de la planification sanitaire cantonale, la Direction
 établit un rapport sur la santé de la population, qui est publié au moins tous
 les cinq ans. Elle peut mandater un organisme public ou privé pour l'établissement de ce rapport.
+
+8
+
+821.0.1
+
+Santé – L
+
 Art. 23
 Financement
 1
@@ -389,16 +408,9 @@ L'Etat ne peut en principe financer que les activités qui correspondent aux
 priorités fixées dans la planification sanitaire cantonale. Ce faisant, il tient
 compte des dispositions spéciales en matière de financement des soins et en
 matière de répartition des charges entre l'Etat et les communes.
-8
-
-821.0.1
-
-Santé – L
-
+2
 Les conditions de financement des activités dans le domaine de la santé sont
 fixées dans des dispositions spécifiques, les articles 28 et 98 étant réservés.
-2
-
 3
 3.1
 
@@ -418,8 +430,9 @@ La prévention a pour but d'éviter et de réduire le nombre et la gravité des
 maladies et des accidents. Elle comprend également les mesures destinées à
 en atténuer les conséquences.
 Art. 26
+
 Mesures et projets de promotion de la santé et de prévention
-1
+
 Les mesures de promotion de la santé et de prévention concernent notamment:
 a) l'information et l'éducation de la population sur la santé et ses facteurs
 d'influence, ainsi que sur les problèmes de santé, notamment dans le but
@@ -433,16 +446,18 @@ e) la recherche épidémiologique;
 f)
 la formation des professionnels de la santé et des autres personnes intervenant dans la promotion de la santé et la prévention;
 g) l'aménagement de conditions de vie favorables à la santé.
-2
-La conception, la réalisation et l'évaluation de ces mesures font l'objet de
-projets spécifiques qui peuvent être réalisés par des organismes publics ou
-privés.
+1
 
 9
 
 821.0.1
 
 Santé – L
+
+La conception, la réalisation et l'évaluation de ces mesures font l'objet de
+projets spécifiques qui peuvent être réalisés par des organismes publics ou
+privés.
+2
 
 Art. 27
 Plan cantonal de promotion de la santé et de prévention
@@ -485,9 +500,6 @@ Promotion de la santé des enfants et adolescents
 L'Etat définit l'organisation de la promotion de la santé et de la prévention
 dans les structures d'accueil extrafamilial et les écoles enfantines, primaires,
 du cycle d'orientation, d'enseignement secondaire supérieur et professionnelles, en collaboration avec les communes et les institutions de santé.
-2
-Il définit également l'organisation de la médecine scolaire et de la surveillance de la santé dans les structures d'accueil extrafamilial et les écoles
-enfantines, primaires, du cycle d'orientation, d'enseignement secondaire supérieur et professionnelles.
 
 10
 
@@ -495,9 +507,12 @@ enfantines, primaires, du cycle d'orientation, d'enseignement secondaire supéri
 
 Santé – L
 
+Il définit également l'organisation de la médecine scolaire et de la surveillance de la santé dans les structures d'accueil extrafamilial et les écoles
+enfantines, primaires, du cycle d'orientation, d'enseignement secondaire supérieur et professionnelles.
+3
 Il fixe en particulier les tâches, les compétences et l'organisation des médecins scolaires et des autres professionnels et institutions de la santé responsables de la santé scolaire ainsi que les tâches et compétences des communes
 en la matière.
-3
+2
 
 Art. 31
 Maladies transmissibles
@@ -528,13 +543,14 @@ AVS.
 Le Conseil d'Etat peut prévoir la collecte de données supplémentaires à
 celles qui sont prévues par le droit fédéral. A cette fin, il peut notamment autoriser des professionnels et institutions soumis au secret professionnel à
 communiquer de telles données au registre.
-5
-En dérogation à l'article 17a de la loi du 23 mai 1986 sur le contrôle des habitants, le registre peut bénéficier d'un accès direct, par le biais d'une procédure d'appel, à la plate-forme informatique contenant les données des registres des habitants.
 11
 
 821.0.1
 
 Santé – L
+
+En dérogation à l'article 17a de la loi du 23 mai 1986 sur le contrôle des habitants, le registre peut bénéficier d'un accès direct, par le biais d'une procé dure d'appel, à la plate-forme informatique contenant les données des registres des habitants.
+5
 
 Art. 33
 Santé mentale
@@ -551,7 +567,7 @@ L'Etat soutient les projets de prévention du tabagisme, de l'alcoolisme et
 d'autres addictions ainsi que les projets de prise en charge des personnes dépendantes.
 2
 Le Conseil d'Etat définit les tâches et les compétences des institutions de
-santé qui réalisent ces projets dans le cadre de la politique cantonale de promotion de la santé et de prévention.
+santé qui réalisent ces projets dans le cadre de la politique cantonale de pro motion de la santé et de prévention.
 Art. 35
 Prévention des addictions – Publicité
 1
@@ -572,22 +588,20 @@ g) les installations de sport;
 h) les établissements publics au sens de la loi sur les établissements publics, indépendamment de la catégorie de patente;
 i)
 les bâtiments et les véhicules de transport public;
-j)
-les magasins de vente et les centres commerciaux.
-
 12
 
 821.0.1
 
 Santé – L
 
+j)
+les magasins de vente et les centres commerciaux.
+2
 La direction de l'exploitation peut autoriser à fumer dans des locaux spécialement aménagés et qui ne servent pas de lieu de travail, à condition que
 ceux-ci soient isolés des autres espaces par une séparation étanche, désignés
 comme tels et dotés d'une ventilation efficace (locaux fumeurs).
 3
 Le Conseil d'Etat fixe les conditions relatives à la conception de locaux fumeurs et à la ventilation. En outre, il peut édicter des dispositions dérogatoires pour les établissements destinés à la détention ainsi que pour les établissements de séjour permanent ou prolongé.
-2
-
 Art. 36
 Santé et sécurité au travail
 1
@@ -622,10 +636,9 @@ Devoirs des patients et patientes
 Les patients et patientes s'efforcent de contribuer au bon déroulement des
 soins, notamment en suivant les prescriptions qu'ils ont acceptées et en fournissant aux professionnels de la santé les renseignements les plus complets
 sur leur santé.
+2
 En institution, ils observent le règlement intérieur et font preuve d'égards
 envers les professionnels de la santé et les autres patients et patientes.
-2
-
 13
 
 821.0.1
@@ -746,7 +759,7 @@ admission dans une institution de santé, une information par écrit sur ses
 droits et ses devoirs ainsi que sur les conditions de son séjour.
 3
 Dans les limites de ses compétences, tout ou toute professionnel-le de la
-santé s'assure que les patients et patientes qu'il ou elle soigne ont reçu les informations nécessaires afin de donner valablement leur consentement.
+santé s'assure que les patients et patientes qu'il ou elle soigne ont reçu les in formations nécessaires afin de donner valablement leur consentement.
 Art. 48
 
 Consentement libre et éclairé – Personne capable de discernement
@@ -792,7 +805,7 @@ Soins en cas de placement à des fins d'assistance
 Les soins en cas de placement à des fins d'assistance sont régis par le droit
 fédéral.
 2
-Les professionnels de la santé respectent la volonté du patient ou de la patiente capable de discernement qui fait l'objet d'un placement à des fins d'assistance.
+Les professionnels de la santé respectent la volonté du patient ou de la patiente capable de discernement qui fait l'objet d'un placement à des fins d'as sistance.
 Art. 53
 Mesures de contrainte – En général
 1
@@ -854,8 +867,11 @@ et patientes et compte tenu des exigences des soins et du fonctionnement de
 l'institution.
 2
 Des facilités sont accordées aux parents d'enfants hospitalisés.
-4.3 Traitement des données sur la santé et dossier du patient ou de la
+4.3
+
+Traitement des données sur la santé et dossier du patient ou de la
 patiente
+
 Art. 56
 Principe
 1
@@ -1319,7 +1335,7 @@ Art. 91
 Publicité et utilisation de dénomination professionnelle
 1
 Les personnes pratiquant une profession de la santé s'abstiennent de toute
-publicité qui n'est pas objective et qui ne répond pas à l'intérêt général; la publicité ne doit en outre ni induire en erreur ni importuner.
+publicité qui n'est pas objective et qui ne répond pas à l'intérêt général; la pu blicité ne doit en outre ni induire en erreur ni importuner.
 2
 Une personne pratiquant une profession de la santé ne peut utiliser une dénomination professionnelle, porter un titre académique ou se référer à une
 formation particulière que si elle possède le titre de formation correspondant
@@ -1478,7 +1494,7 @@ fixer un nombre maximal de personnes que l'institution peut prendre en
 charge.
 4
 Le Conseil d'Etat définit les conditions concernant l'obligation de s'annoncer
-incombant aux institutions de santé établies dans un autre canton ou à l'étran ger qui ont le droit d'offrir, sans autorisation, leurs prestations dans le canton
+incombant aux institutions de santé établies dans un autre canton ou à l'étranger qui ont le droit d'offrir, sans autorisation, leurs prestations dans le canton
 de Fribourg pendant une période limitée (prestataires de services).
 
 31
@@ -1526,7 +1542,7 @@ charge d'une personne que si la continuité des soins est garantie.
 
 Santé – L
 
-Elles doivent, dans l'intérêt des patients et patientes et de la santé de la population, collaborer avec les autres institutions et les professionnels de la santé et fonctionner de manière coordonnée.
+Elles doivent, dans l'intérêt des patients et patientes et de la santé de la po pulation, collaborer avec les autres institutions et les professionnels de la santé et fonctionner de manière coordonnée.
 3
 Elles doivent, compte tenu de leur mission et de leurs dimensions, participer
 à la formation et à la formation continue des professionnels de la santé.
@@ -1550,28 +1566,30 @@ Art. 107 Obligations de l'Etat et des communes
 Les obligations de l'Etat et des communes concernant l'organisation et l'exploitation des institutions de santé nécessaires à la couverture en soins de la
 population sont fixées dans des dispositions spécifiques.
 2
-L'Etat assure l'organisation et l'exploitation d'une centrale d'appels d'urgence
-sanitaire. Le Conseil d'Etat fixe la mission, l'organisation et le financement de
-la centrale; il peut également confier à un tiers son exploitation, sur la base
-d'un mandat de prestations.
+L'Etat assure l'organisation et l'exploitation d'une centrale d'appels en cas
+d'urgences sanitaires vitales, ainsi que d'une centrale d'appels en cas d'urgences non vitales. Le Conseil d'Etat fixe la mission, l'organisation et le financement de ces centrales; il peut également confier à des tiers leur exploitation, sur la base de mandats de prestations.
 3
 Les communes assurent l'organisation et l'exploitation des services d'ambulance, au besoin en faisant appel à des organismes privés. A cette fin, elles
 peuvent se constituer en association conformément à la loi sur les communes.
+4
+L'Etat assure l'équité entre les régions en matière de coûts pour les interventions de sauvetage effectuées par les services d'ambulances, indépendamment
+du lieu et du temps d'intervention. En outre, il peut soutenir toute mesure susceptible de renforcer la prise en charge des cas d'urgences notamment dans
+les régions périphériques.
 Art. 108 Responsabilité civile
 1
 La responsabilité civile des institutions publiques ainsi que des membres de
 leurs organes et de leur personnel est régie par la loi sur la responsabilité civile des collectivités publiques et de leurs agents.
-2
-La responsabilité des médecins d'hôpitaux publics qui ont le droit de soigner
-des patients et patientes privés est régie, pour le préjudice qu'ils causent à
-ceux-ci, par le droit fédéral. Leur responsabilité à cet égard doit être couverte
-par une assurance.
-
 33
 
 821.0.1
 
 Santé – L
+
+La responsabilité des médecins d'hôpitaux publics qui ont le droit de soigner
+des patients et patientes privés est régie, pour le préjudice qu'ils causent à
+ceux-ci, par le droit fédéral. Leur responsabilité à cet égard doit être couverte
+par une assurance.
+2
 
 7
 
@@ -1595,18 +1613,12 @@ c) dispose du personnel qualifié en relation avec l'importance de la pharmacie 
 d) a mis en place un système d'assurance de qualité adéquat.
 3
 La ou les personnes responsables de l'exploitation assument personnellement la direction de la pharmacie ou de la droguerie. A cet effet, elles doivent
-être présentes durant les heures d'ouverture. A défaut, il leur incombe de désigner au sein du personnel de la pharmacie ou de la droguerie un ou des professionnels suppléants autorisés à pratiquer pour assumer la responsabilité de
+être présentes durant les heures d'ouverture. A défaut, il leur incombe de désigner au sein du personnel de la pharmacie ou de la droguerie un ou des pro fessionnels suppléants autorisés à pratiquer pour assumer la responsabilité de
 l'exploitation durant les absences.
 4
 En outre, les dispositions de la présente loi concernant les institutions de
 santé s'appliquent aux pharmacies et drogueries, à l'exception des articles 99
 à 100a et 105.
-Art. 111 Autorisation de fabrication et de mise sur le marché
-1
-La fabrication de médicaments d'après une formule magistrale ou une formule officinale ainsi que leur mise sur le marché ne sont pas soumises à autorisation spécifique. Ces activités font partie de l'autorisation d'exploiter une
-pharmacie publique, une pharmacie d'hôpital ou d'institution, ou une droguerie; elles peuvent toutefois être restreintes en fonction de leur complexité.
-2
-…
 
 34
 
@@ -1614,6 +1626,13 @@ pharmacie publique, une pharmacie d'hôpital ou d'institution, ou une droguerie;
 
 Santé – L
 
+Art. 111 Autorisation de fabrication et de mise sur le marché
+1
+La fabrication de médicaments d'après une formule magistrale ou une formule officinale ainsi que leur mise sur le marché ne sont pas soumises à autorisation spécifique. Ces activités font partie de l'autorisation d'exploiter une
+pharmacie publique, une pharmacie d'hôpital ou d'institution, ou une droguerie; elles peuvent toutefois être restreintes en fonction de leur complexité.
+2
+…
+3
 La fabrication de médicaments d'après une formule propre à l'établissement
 («spécialités de comptoir») ou d'après une formule publiée dans la littérature
 spécialisée ainsi que la mise sur le marché de tels médicaments sont soumises
@@ -1622,8 +1641,6 @@ spécialisée ainsi que la mise sur le marché de tels médicaments sont soumise
 La fabrication de médicaments pour lesquels il est prouvé qu'aucun médicament de substitution et équivalent n'est autorisé ou disponible ainsi que leur
 dispensation ne sont pas soumises à autorisation spécifique. Ces éléments
 font partie de l'autorisation d'exploiter une pharmacie d'hôpital.
-3
-
 Art. 112 Remise des médicaments
 1
 La remise des médicaments doit avoir lieu en pharmacie publique ou en
@@ -1637,21 +1654,13 @@ Les médecins vétérinaires peuvent remettre des médicaments dans les limites 
 4
 La Direction peut en outre exceptionnellement autoriser des personnes ou
 des institutions à remettre des médicaments pour la thérapie de leurs propres
-patients et patientes, ces autorisations ayant valeur d'autorisation du commerce de détail au sens de la législation fédérale. Elle peut en particulier autoriser:
+patients et patientes, ces autorisations ayant valeur d'autorisation du commerce de détail au sens de la législation fédérale. Elle peut en particulier au toriser:
 a) un ou une médecin à tenir une pharmacie privée dans une localité où les
 possibilités d'accès à une pharmacie publique sont insuffisantes, afin de
 satisfaire les besoins de la population;
 b) une institution de santé ou un autre établissement à tenir une pharmacie
 privée sous la responsabilité d'un pharmacien ou d'une pharmacienne et
 dans la mesure nécessaire pour remplir sa mission;
-c) les conseillers et conseillères du service du planning familial à remettre
-des médicaments dans le cadre de la contraception d'urgence («pilule du
-lendemain»);
-d) d'autres personnes dûment formées à remettre certains médicaments
-non soumis à ordonnance, dans les limites du droit fédéral.
-5
-La Direction peut déléguer au ou à la vétérinaire cantonal-e la compétence
-d'octroyer les autorisations dans le domaine de la remise de médicaments vétérinaires.
 
 35
 
@@ -1659,9 +1668,19 @@ d'octroyer les autorisations dans le domaine de la remise de médicaments vété
 
 Santé – L
 
+c)
+
+les conseillers et conseillères du service du planning familial à remettre
+des médicaments dans le cadre de la contraception d'urgence («pilule du
+lendemain»);
+d) d'autres personnes dûment formées à remettre certains médicaments
+non soumis à ordonnance, dans les limites du droit fédéral.
+5
+La Direction peut déléguer au ou à la vétérinaire cantonal-e la compétence
+d'octroyer les autorisations dans le domaine de la remise de médicaments vétérinaires.
 Art. 113 Prescription et administration de médicaments
 1
-Seuls les médecins, les médecins dentistes, les chiropraticiens ou chiropraticiennes et les médecins vétérinaires autorisés à pratiquer ont le droit de prescrire et d'administrer des médicaments soumis à ordonnance, dans les limites
+Seuls les médecins, les médecins dentistes, les chiropraticiens ou chiropraticiennes et les médecins vétérinaires autorisés à pratiquer ont le droit de pres crire et d'administrer des médicaments soumis à ordonnance, dans les limites
 de leurs compétences. Les alinéas 2 et 4 demeurent réservés.
 2
 Les ordonnances médicales sont exécutées par les pharmaciens ou pharmaciennes dans une pharmacie publique.
@@ -1685,6 +1704,13 @@ la Direction.
 Art. 115 Registre d'importations en petite quantité
 1
 Le Conseil d'Etat fixe ce qui doit figurer dans le registre consignant les importations en petite quantité de médicaments prêts à l'emploi non autorisés.
+
+36
+
+821.0.1
+
+Santé – L
+
 Art. 116 Stockage du sang et des produits sanguins
 1
 Le stockage du sang et des produits sanguins est soumis à autorisation de la
@@ -1694,19 +1720,11 @@ Art. 116a Lutte contre l'abus de médicaments
 Les professionnels de la santé doivent, dans leur pratique professionnelle,
 être vigilants à l'égard de toute consommation abusive ou inadéquate de médicaments, en particulier de stupéfiants et substances psychotropes utilisés
 comme tels.
-
-36
-
-821.0.1
-
-Santé – L
-
+2
 Le Conseil d'Etat fixe les mesures de lutte contre l'abus de médicaments. Il
 peut notamment prévoir, pour des cas d'abus, des obligations d'annonce et de
 renseignements aux autorités de surveillance ainsi que des limitations de
 prescription et de remise.
-2
-
 Art. 117 Surveillance du marché et inspections
 1
 Dans le cadre des attributions cantonales, la Direction assure la surveillance
@@ -1733,15 +1751,6 @@ la désinfection des locaux publics ou privés;
 5.
 toutes les autres mesures justifiées par les circonstances;
 c) ils veillent à l'application des dispositions sur la déclaration respectivement des maladies transmissibles et des zoonoses.
-2
-Le Conseil d'Etat fixe les modalités d'application de la législation fédérale
-sur la lutte contre les maladies transmissibles et les zoonoses, notamment les
-compétences du ou de la médecin cantonal-e, du ou de la vétérinaire cantonal-e, de la Direction, des professionnels et des institutions de la santé.
-Art. 119 Lutte contre les maladies transmissibles – Déclaration obligatoire
-1
-Les professionnels de la santé soumis à l'obligation de déclarer les maladies
-transmissibles et les zoonoses doivent, dans les délais, annoncer respectivement au ou à la médecin cantonal-e et au ou à la vétérinaire cantonal-e les cas
-de maladies prévues dans la législation fédérale.
 
 37
 
@@ -1749,6 +1758,16 @@ de maladies prévues dans la législation fédérale.
 
 Santé – L
 
+Le Conseil d'Etat fixe les modalités d'application de la législation fédérale
+sur la lutte contre les maladies transmissibles et les zoonoses, notamment les
+compétences du ou de la médecin cantonal-e, du ou de la vétérinaire cantonal-e, de la Direction, des professionnels et des institutions de la santé.
+2
+
+Art. 119 Lutte contre les maladies transmissibles – Déclaration obligatoire
+1
+Les professionnels de la santé soumis à l'obligation de déclarer les maladies
+transmissibles et les zoonoses doivent, dans les délais, annoncer respectivement au ou à la médecin cantonal-e et au ou à la vétérinaire cantonal-e les cas
+de maladies prévues dans la législation fédérale.
 Art. 120 Stupéfiants
 1
 Le Conseil d'Etat fixe les modalités d'application de la législation fédérale
@@ -1780,8 +1799,15 @@ habitants et habitantes. Elles élaborent un règlement de police soumis à l'ap
 2
 L'établissement, l'agrandissement ou la transformation d'un cimetière
 doivent être autorisés par la Direction.
-3
+38
+
+821.0.1
+
+Santé – L
+
 Le Conseil d'Etat fixe les lieux de sépulture ainsi que les conditions d'établissement, d'agrandissement ou de transformation des cimetières.
+3
+
 8a
 
 Mesures en cas de situation extraordinaire sur le plan sanitaire
@@ -1792,12 +1818,6 @@ En tant que services de la santé au sens de la législation sur la protection d
 la population, les institutions de la santé dans les secteurs privé et public ainsi
 que les professionnels de la santé participent à la prévention, à la préparation
 et à l'engagement en cas de situation extraordinaire sur le plan sanitaire.
-38
-
-821.0.1
-
-Santé – L
-
 Art. 123b Participation des services de la santé – Prévention et préparation
 1
 Les institutions de santé se préparent à faire face à des situations extraordi naires sur le plan sanitaire. Elles peuvent être appelées à participer aux mesures de prévention et de préparation décidées par l'OCS.
@@ -1820,15 +1840,22 @@ doivent être prises en cas de situation extraordinaire sur le plan sanitaire.
 Mesures administratives et disciplinaires, procédure et sanctions
 pénales
 
-Art. 124
-
-Mesures administratives
-
+Art. 124 Mesures administratives
+1
 La Direction peut prendre toute mesure utile afin de faire cesser un état de
 fait contraire au droit. Elle peut en particulier:
 a) soumettre à conditions, suspendre ou interdire des activités nocives à la
 santé;
-b) limiter ou interdire la circulation des personnes, des animaux ou des
+
+39
+
+821.0.1
+
+Santé – L
+
+b)
+
+limiter ou interdire la circulation des personnes, des animaux ou des
 biens;
 c) ordonner la fermeture de locaux;
 d) ordonner le séquestre, la confiscation ou la destruction de biens ayant
@@ -1838,14 +1865,7 @@ profession de la santé ou une autorisation d'exploiter une institution de
 santé si une condition d'octroi n'est plus remplie ou si apparaissent
 après coup des faits qui auraient justifié une limitation, une charge ou
 un refus.
-1
-
-39
-
-821.0.1
-
-Santé – L
-
+2
 Elle prend en outre toutes les mesures prévues par la présente loi qui ne sont
 pas attribuées à une autre autorité.
 3
@@ -1854,8 +1874,6 @@ sont à la charge des personnes responsables.
 4
 Les mesures visant au respect de l'article 35a dans les établissements publics
 relèvent de la Direction chargée de la police du commerce 2).
-2
-
 Art. 125 Mesures disciplinaires – Disposition générale
 1
 En cas de violation des dispositions de la présente loi ou de ses dispositions
@@ -1872,7 +1890,17 @@ e) l'interdiction définitive de pratiquer une profession de la santé ou d'expl
 En cas de violation des devoirs professionnels énoncés à l'article 87 de la
 présente loi, seules peuvent être prononcées les mesures disciplinaires visées
 à l'alinéa 1 let. a à c. Elles peuvent toutefois être accompagnées de l'obligation de suivre une formation complémentaire.
-3
+
+2)
+
+Actuellement: Direction de la sécurité, de la justice et du sport.
+
+40
+
+821.0.1
+
+Santé – L
+
 L'amende peut être prononcée en plus de l'interdiction visée à l'alinéa 1 let.
 d et e.
 4
@@ -1886,16 +1914,7 @@ de l'exploitation.
 L'autorité compétente peut décider de publier les mesures disciplinaires
 dans la Feuille officielle et dans d'autres journaux, les coûts de la publication
 étant à la charge des personnes ou institutions sanctionnées.
-
-2)
-
-Actuellement: Direction de la sécurité, de la justice et du sport.
-
-40
-
-821.0.1
-
-Santé – L
+3
 
 Art. 126 Mesures disciplinaires – Interdiction définitive de pratiquer
 1
@@ -1924,7 +1943,12 @@ Art. 127a Procédure – Autorité compétente
 1
 La Direction est l'autorité compétente pour la surveillance des professionnels de la santé, des institutions de santé ainsi que des personnes visées aux
 articles 76, 77 et 78.
-2
+41
+
+821.0.1
+
+Santé – L
+
 En cas de violation des dispositions de la présente loi ou de ses dispositions
 d'exécution concernant les devoirs des personnes et institutions soumises à
 surveillance, la Direction peut transmettre la cause à la Commission de surveillance pour préavis ou décision.
@@ -1933,12 +1957,7 @@ La Commission de surveillance peut également agir d'office, sur plainte
 d'un patient ou d'une patiente ou sur dénonciation écrite de tiers.
 4
 …
-
-41
-
-821.0.1
-
-Santé – L
+2
 
 Art. 127b Procédure – Prescription
 1
@@ -1969,11 +1988,6 @@ Art. 127d Procédure – Médiation
 1
 La Commission de surveillance peut proposer aux parties que leur litige soit
 soumis au médiateur ou à la médiatrice. Si une des parties s'y refuse, la Commission de surveillance se saisit de l'affaire.
-2
-La Commission de surveillance fixe les conditions et la procédure de la médiation.
-Art. 127e Procédure – Instruction
-1
-L'instruction devant la Commission de surveillance est menée par une délégation composée par le président ou la présidente en fonction des circonstances.
 
 42
 
@@ -1981,11 +1995,16 @@ L'instruction devant la Commission de surveillance est menée par une délégati
 
 Santé – L
 
+La Commission de surveillance fixe les conditions et la procédure de la médiation.
+2
+
+Art. 127e Procédure – Instruction
+1
+L'instruction devant la Commission de surveillance est menée par une délégation composée par le président ou la présidente en fonction des circonstances.
+2
 L'affaire est ensuite examinée par la Commission de surveillance, qui délibère valablement si cinq de ses membres sont présents. La Commission de
 surveillance se prononce sur la base du dossier; elle peut demander des actes
 d'instruction complémentaires.
-2
-
 Art. 127f Procédure – Préavis
 1
 La Commission rend, à l'intention de la Direction, un préavis adopté à la
@@ -2003,7 +2022,7 @@ Art. 127i Procédure – Droit applicable et voies de droit
 Sous réserve des dispositions particulières de la présente loi ou de ses dispositions d'exécution, le code de procédure et de juridiction administrative s'applique.
 2
 Les décisions prises par la Direction ou la Commission de surveillance en
-vertu de la présente loi ou de ses dispositions d'exécution sont sujettes à re cours auprès du Tribunal cantonal.
+vertu de la présente loi ou de ses dispositions d'exécution sont sujettes à recours auprès du Tribunal cantonal.
 Art. 128 Sanctions pénales
 1
 Est passible de l'amende jusqu'à 100'000 francs la personne qui:
@@ -2011,21 +2030,22 @@ a) n'aura pas transmis des informations utiles aux autorités en violation
 des dispositions de la présente loi;
 b) aura imposé des mesures de contrainte à un patient ou une patiente en
 violation grave des exigences de l'article 53;
-c) aura induit délibérément en erreur des tiers de bonne foi sur ses compétences et sur ses activités dans le domaine des soins;
-d) aura, sans droit, délibérément prodigué des soins qui relèvent d'une profession soumise à la loi au sens de l'article 75 al. 2;
-e) aura, sans droit, pratiqué une profession de la santé;
-f)
-aura contrevenu délibérément à ses devoirs professionnels prévus aux
-articles 83, 84, 85, 86, 86a, 87, 89, 92 et 95;
+
 43
 
 821.0.1
 
 Santé – L
 
-g)
+c)
 
-aura contrevenu délibérément aux restrictions de publicité prévues aux
+aura induit délibérément en erreur des tiers de bonne foi sur ses compétences et sur ses activités dans le domaine des soins;
+d) aura, sans droit, délibérément prodigué des soins qui relèvent d'une profession soumise à la loi au sens de l'article 75 al. 2;
+e) aura, sans droit, pratiqué une profession de la santé;
+f)
+aura contrevenu délibérément à ses devoirs professionnels prévus aux
+articles 83, 84, 85, 86, 86a, 87, 89, 92 et 95;
+g) aura contrevenu délibérément aux restrictions de publicité prévues aux
 articles 35 et 91;
 h) aura, sans droit, délibérément modifié ou détruit tout ou partie d'un dossier de patient ou patiente ou qui aura, sans droit, délibérément enfreint
 l'accès d'un patient ou d'une patiente à son dossier;
@@ -2049,20 +2069,16 @@ La tentative est punissable.
 3
 La poursuite et le jugement des infractions ont lieu conformément à la loi
 sur la justice.
-9a Traitement de données et émoluments
+9a
+
+Traitement de données et émoluments
+
 Art. 129 Traitement de données personnelles
 1
 Les organes chargés d'appliquer la présente loi sont habilités à traiter et à
 faire traiter les données personnelles, y compris des données sensibles et les
 profils de la personnalité, qui leur sont nécessaires pour accomplir leurs
 tâches.
-2
-Ils peuvent notamment communiquer ces données:
-a) à d'autres autorités et organes cantonaux, intercantonaux, fédéraux,
-étrangers ou internationaux lorsqu'elles sont nécessaires à l'accomplissement de leurs tâches;
-b) à des organes ou des personnes privés lorsqu'elles sont nécessaires à
-l'accomplissement d'une tâche qui leur est confiée par la législation ou
-d'un devoir légal qui leur incombe.
 
 44
 
@@ -2070,10 +2086,17 @@ d'un devoir légal qui leur incombe.
 
 Santé – L
 
+Ils peuvent notamment communiquer ces données:
+a) à d'autres autorités et organes cantonaux, intercantonaux, fédéraux,
+étrangers ou internationaux lorsqu'elles sont nécessaires à l'accomplissement de leurs tâches;
+b) à des organes ou des personnes privés lorsqu'elles sont nécessaires à
+l'accomplissement d'une tâche qui leur est confiée par la législation ou
+d'un devoir légal qui leur incombe.
+3
 La Direction peut ouvrir aux autorités et organes mentionnés à l'alinéa 2
 l'accès aux données du registre des professionnels de la santé au moyen d'une
 procédure d'appel, notamment par un accès en ligne.
-3
+2
 
 Art. 129a Emoluments
 1
@@ -2106,6 +2129,13 @@ Art. 134 Modifications – Lutte contre l'alcoolisme
 1
 La loi du 7 mai 1965 sur la lutte contre l'alcoolisme (RSF 821.44.1) est modifiée comme il suit:
 ...
+
+45
+
+821.0.1
+
+Santé – L
+
 Art. 135 Modifications – Hôpitaux
 1
 La loi du 23 février 1984 sur les hôpitaux (RSF 822.0.1) est modifiée
@@ -2116,12 +2146,6 @@ Art. 136 Modifications – Soins et aide familiale à domicile
 La loi du 27 septembre 1990 sur les soins et l'aide familiale à domicile (RSF
 823.1) est modifiée comme il suit:
 ...
-45
-
-821.0.1
-
-Santé – L
-
 Art. 137
 
 Modifications – Institutions spécialisées pour personnes handicapées ou inadaptées
@@ -2995,6 +3019,9 @@ Elément touché
 16.10.2019
 16.10.2019
 12.10.2023
+07.02.2024
+07.02.2024
+07.02.2024
 
 Art. 87
 Art. 90a
@@ -3023,6 +3050,9 @@ Art. 105
 Art. 90a
 Art. 90a al. 2, a1)
 Art. 60 al. 3
+Art. 16a
+Art. 107 al. 2
+Art. 107 al. 4
 
 Type de
 modification
@@ -3053,6 +3083,9 @@ modifié
 titre modifié
 introduit
 modifié
+introduit
+modifié
+introduit
 
 Entrée en
 vigueur
@@ -3083,6 +3116,9 @@ vigueur
 01.07.2020
 01.07.2020
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
 
 Source (ROF depuis 2002)
 
@@ -3101,9 +3137,6 @@ vigueur
 01.04.2010
 01.01.2003
 01.01.2003
-01.01.2018
-01.01.2018
-01.04.2010
 
 Source (ROF depuis 2002)
 
@@ -3134,6 +3167,9 @@ Source (ROF depuis 2002)
 2019_082
 2019_082
 2023_087
+2024_055
+2024_055
+2024_055
 
 Tableau des modifications – Par article
 Elément touché
@@ -3150,9 +3186,6 @@ Art. 7
 Art. 8
 Art. 9
 Art. 10
-Art. 10a
-Art. 11
-Art. 12
 
 Type de
 modification
@@ -3167,9 +3200,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-introduit
 modifié
 modifié
 
@@ -3187,9 +3217,6 @@ Adoption
 08.05.2009
 14.11.2002
 14.11.2002
-16.11.2017
-16.11.2017
-08.05.2009
 
 50
 
@@ -3206,17 +3233,18 @@ BL/AGS 1999 f 430 / d 439
 2009_051
 2002_120
 2002_120
-2017_098
-2017_098
-2009_051
 
 821.0.1
 
 Santé – L
 Elément touché
+Art. 10a
+Art. 11
+Art. 12
 Art. 15
 Art. 15
 Art. 16
+Art. 16a
 Art. 17
 Art. 17a
 Art. 20
@@ -3261,21 +3289,12 @@ Art. 65
 Section 4.4.2
 Art. 66
 Art. 66
-Art. 67
-Art. 67
-Art. 67
-Art. 68
 
 Type de
 modification
-modifié
-modifié
-modifié
-modifié
 introduit
 modifié
 modifié
-introduit
 modifié
 modifié
 modifié
@@ -3284,6 +3303,11 @@ modifié
 introduit
 modifié
 modifié
+introduit
+modifié
+modifié
+modifié
+introduit
 modifié
 introduit
 modifié
@@ -3293,6 +3317,10 @@ introduit
 modifié
 modifié
 modifié
+introduit
+modifié
+modifié
+modifié
 abrogé
 abrogé
 modifié
@@ -3313,17 +3341,17 @@ abrogé
 abrogé
 abrogé
 abrogé
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 
 Adoption
+16.11.2017
+16.11.2017
+08.05.2009
 14.11.2002
 08.05.2009
 08.05.2009
+07.02.2024
 08.05.2009
 13.12.2007
 05.10.2006
@@ -3368,18 +3396,18 @@ Adoption
 08.05.2009
 08.05.2009
 16.11.2017
-08.05.2009
-15.06.2012
-16.11.2017
-08.05.2009
 
 51
 
 Entrée en
 vigueur
+01.01.2018
+01.01.2018
+01.04.2010
 01.01.2003
 01.01.2012
 01.04.2010
+01.01.2025
 01.04.2010
 01.01.2008
 01.01.2008
@@ -3424,15 +3452,15 @@ vigueur
 01.04.2010
 01.04.2010
 01.01.2018
-01.04.2010
-01.01.2013
-01.01.2018
-01.04.2010
 
 Source (ROF depuis 2002)
+2017_098
+2017_098
+2009_051
 2002_120
 2009_051
 2009_051
+2024_055
 2009_051
 2007_135
 2006_116
@@ -3477,15 +3505,15 @@ Source (ROF depuis 2002)
 2009_051
 2009_051
 2017_098
-2009_051
-2012_052
-2017_098
-2009_051
 
 821.0.1
 
 Santé – L
 Elément touché
+Art. 67
+Art. 67
+Art. 67
+Art. 68
 Art. 68
 Art. 68
 Art. 69
@@ -3533,13 +3561,13 @@ Art. 94
 Art. 94
 Art. 95
 Art. 95
-Art. 96
-Art. 98
-Art. 99
-Art. 99
 
 Type de
 modification
+modifié
+modifié
+modifié
+modifié
 modifié
 abrogé
 modifié
@@ -3587,12 +3615,12 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-modifié
-modifié
-modifié
 
 Adoption
+08.05.2009
+15.06.2012
+16.11.2017
+08.05.2009
 15.06.2012
 16.11.2017
 08.05.2009
@@ -3640,15 +3668,15 @@ Adoption
 30.03.2018
 08.05.2009
 16.11.2017
-13.12.2007
-30.03.2018
-08.05.2009
-16.11.2017
 
 52
 
 Entrée en
 vigueur
+01.04.2010
+01.01.2013
+01.01.2018
+01.04.2010
 01.01.2013
 01.01.2018
 01.04.2010
@@ -3696,12 +3724,12 @@ vigueur
 01.01.2018
 01.04.2010
 01.01.2018
-01.01.2008
-01.01.2018
-01.04.2010
-01.01.2018
 
 Source (ROF depuis 2002)
+2009_051
+2012_052
+2017_098
+2009_051
 2012_052
 2017_098
 2009_051
@@ -3749,15 +3777,15 @@ Source (ROF depuis 2002)
 2017_098a
 2009_051
 2017_098
-2007_135
-2017_098a
-2009_051
-2017_098
 
 821.0.1
 
 Santé – L
 Elément touché
+Art. 96
+Art. 98
+Art. 99
+Art. 99
 Art. 100
 Art. 100
 Art. 100a
@@ -3769,6 +3797,8 @@ Art. 105
 Art. 106
 Art. 107
 Art. 107
+Art. 107 al. 2
+Art. 107 al. 4
 Section 7
 Art. 109
 Art. 110
@@ -3803,68 +3833,66 @@ Art. 127d
 Art. 127e
 Art. 127f
 Art. 127g
-Art. 127h
-Art. 127h
-Art. 127i
-Art. 128
-Art. 128
-Art. 128
 
 Type de
 modification
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 
 Adoption
+13.12.2007
+30.03.2018
+08.05.2009
+16.11.2017
 08.05.2009
 16.11.2017
 08.05.2009
@@ -3876,6 +3904,8 @@ Adoption
 16.11.2017
 08.05.2009
 16.11.2017
+07.02.2024
+07.02.2024
 08.05.2009
 08.05.2009
 08.05.2009
@@ -3909,18 +3939,16 @@ Adoption
 08.05.2009
 08.05.2009
 08.05.2009
-08.05.2009
-08.05.2009
-15.06.2012
-08.05.2009
-06.10.2006
-20.06.2008
 08.05.2009
 
 53
 
 Entrée en
 vigueur
+01.01.2008
+01.01.2018
+01.04.2010
+01.01.2018
 01.04.2010
 01.01.2018
 01.04.2010
@@ -3932,6 +3960,8 @@ vigueur
 01.01.2018
 01.04.2010
 01.01.2018
+01.01.2025
+01.01.2025
 01.04.2010
 01.04.2010
 01.04.2010
@@ -3965,15 +3995,13 @@ vigueur
 01.04.2010
 01.04.2010
 01.04.2010
-01.04.2010
-01.04.2010
-01.01.2013
-01.04.2010
-01.01.2007
-01.07.2009
 01.04.2010
 
 Source (ROF depuis 2002)
+2007_135
+2017_098a
+2009_051
+2017_098
 2009_051
 2017_098
 2009_051
@@ -3985,6 +4013,8 @@ Source (ROF depuis 2002)
 2017_098
 2009_051
 2017_098
+2024_055
+2024_055
 2009_051
 2009_051
 2009_051
@@ -4018,18 +4048,18 @@ Source (ROF depuis 2002)
 2009_051
 2009_051
 2009_051
-2009_051
-2009_051
-2012_052
-2009_051
-2006_120
-2008_071
 2009_051
 
 821.0.1
 
 Santé – L
 Elément touché
+Art. 127h
+Art. 127h
+Art. 127i
+Art. 128
+Art. 128
+Art. 128
 Art. 128
 Art. 128
 Section 9a
@@ -4042,6 +4072,12 @@ Art. 131
 
 Type de
 modification
+introduit
+abrogé
+introduit
+modifié
+modifié
+modifié
 modifié
 modifié
 introduit
@@ -4053,6 +4089,12 @@ abrogé
 abrogé
 
 Adoption
+08.05.2009
+15.06.2012
+08.05.2009
+06.10.2006
+20.06.2008
+08.05.2009
 31.05.2010
 16.11.2017
 08.05.2009
@@ -4067,6 +4109,12 @@ Adoption
 
 Entrée en
 vigueur
+01.04.2010
+01.01.2013
+01.04.2010
+01.01.2007
+01.07.2009
+01.04.2010
 01.01.2011
 01.01.2018
 01.04.2010
@@ -4078,6 +4126,12 @@ vigueur
 01.01.2018
 
 Source (ROF depuis 2002)
+2009_051
+2012_052
+2009_051
+2006_120
+2008_071
+2009_051
 2010_066
 2017_098
 2009_051

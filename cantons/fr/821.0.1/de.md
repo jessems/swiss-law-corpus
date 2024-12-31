@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233379/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249128/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "pdf"
 ---
 
 821.0.1
 Gesundheitsgesetz (GesG)
-vom 16.11.1999 (Fassung in Kraft getreten am 01.01.2024)
+vom 16.11.1999 (Fassung in Kraft getreten am 01.01.2025)
 
 Der Grosse Rat des Kantons Freiburg
 nach Einsicht in die Botschaft des Staatsrats vom 23. März 1999;
@@ -97,8 +97,14 @@ Spezialgesetzgebung.
 
 Gesundheitsgesetz
 
-2 Zuständige Behörden und Gesundheitsplanung
-2.1 Zuständige Behörden
+2
+
+Zuständige Behörden und Gesundheitsplanung
+
+2.1
+
+Zuständige Behörden
+
 Art. 6
 Staatsrat
 1
@@ -262,6 +268,24 @@ zu steuern. Sie äussert sich zudem zu den Projekten für Gesundheitsförderung 
 3
 Ihre Kompetenzen, ihre Zusammensetzung und Organisation werden im
 Einzelnen vom Staatsrat festgesetzt.
+Art. 16a Kantonale Kommission für sanitätsdienstliche Notmassnahmen
+1
+Als beratendes Organ des Staatsrats und der Direktion wird eine Kantonale
+Kommission für sanitätsdienstliche Notmassnahmen (KKSNM) eingesetzt.
+2
+Ihre Aufgabe besteht darin, Vorschläge und Empfehlungen im Bereich der
+sanitätsdienstlichen Notfälle abzugeben.
+3
+Sie besteht aus ständigen und nichtständigen Mitgliedern, welche die betroffenen Kreise vertreten.
+4
+Ihre Kompetenzen, Zusammensetzung und Organisation werden im Einzelnen vom Staatsrat festgesetzt.
+
+6
+
+821.0.1
+
+Gesundheitsgesetz
+
 Art. 17
 Aufsichtskommission
 1
@@ -271,16 +295,7 @@ Sie nimmt die Aufgaben wahr, die ihr aufgrund des Gesetzes zukommen.
 Insbesondere:
 a) sorgt sie für die Einhaltung der Bestimmungen des Gesetzes und seiner
 Ausführungsbestimmungen über die Pflichten der Personen und Institutionen, die der Aufsicht unterstellt sind;
-
-6
-
-821.0.1
-
-Gesundheitsgesetz
-
-b)
-
-sorgt sie für die Einhaltung der Bestimmungen des Gesetzes und seiner
+b) sorgt sie für die Einhaltung der Bestimmungen des Gesetzes und seiner
 Ausführungsbestimmungen über die Patientenrechte;
 c) kontrolliert sie die Anwendung von Zwangsmassnahmen;
 d) berät sie die Direktion und ihre Dienststellen innerhalb ihres Zuständigkeitsbereichs.
@@ -307,6 +322,13 @@ Richtlinien und Weisungen erhält. Es arbeitet auch mit den sanitätsdienstliche
 5
 Seine Zuständigkeiten, seine Zusammensetzung und seine Organisation
 werden vom Staatsrat im Einzelnen festgesetzt.
+
+7
+
+821.0.1
+
+Gesundheitsgesetz
+
 Art. 18
 Oberamtmann oder Oberamtfrau
 1
@@ -317,13 +339,6 @@ des Bezirks betroffen sind.
 Teilen sich Gemeinden mehrerer Bezirke in eine Aufgabe, so beraten die
 betroffenen Oberamtfrauen und Oberamtmänner miteinander und beauftragen
 jemanden unter ihnen, die Aufgaben der Gemeinden zu koordinieren.
-
-7
-
-821.0.1
-
-Gesundheitsgesetz
-
 Art. 19
 Gemeinde
 1
@@ -353,23 +368,21 @@ stationären und ambulanten öffentlichen oder privaten Sektor die Inbetriebnahm
 2
 Die Kriterien und das Verzeichnis der Ausrüstungen, deren Inbetriebnahme
 bewilligungspflichtig ist, werden vom Staatsrat festgesetzt.
-Art. 21
-Statistik und andere Indikatoren
-1
-Die Direktion regelt nach den entsprechenden anerkannten Normen die Erhebung, die Analyse und die Veröffentlichung der statistischen Daten und der
-weiteren Indikatoren, die zur Erstellung und Evaluation der kantonalen Gesundheitsplanung benötigt werden.
-
 8
 
 821.0.1
 
 Gesundheitsgesetz
 
+Art. 21
+Statistik und andere Indikatoren
+1
+Die Direktion regelt nach den entsprechenden anerkannten Normen die Erhebung, die Analyse und die Veröffentlichung der statistischen Daten und der
+weiteren Indikatoren, die zur Erstellung und Evaluation der kantonalen Gesundheitsplanung benötigt werden.
+2
 Die Gesundheitsfachpersonen und Institutionen des Gesundheitswesens sind
 gehalten, zur Erhebung der statistischen Daten und der weiteren Indikatoren,
 die zur Erstellung und Evaluation der kantonalen Gesundheitsplanung benötigt werden, beizutragen.
-2
-
 Art. 22
 Bericht über die Gesundheit der Bevölkerung
 1
@@ -398,11 +411,12 @@ Die Gesundheitsförderung bezweckt die Verbesserung des Gesundheitszustandes der
 auf die Förderung von Lebensgewohnheiten und Lebensbedingungen hin, die
 der Gesundheit zuträglich sind.
 Art. 25
+
 Prävention
+
+Die Prävention hat zum Ziel, Erkrankungen und Unfälle zu verhüten und ihre Zahl und Schwere zu vermindern. Sie umfasst zudem die Massnahmen zur
+Abschwächung der Krankheits- und Unfallfolgen.
 1
-Die Prävention hat zum Ziel, Erkrankungen und Unfälle zu verhüten und
-ihre Zahl und Schwere zu vermindern. Sie umfasst zudem die Massnahmen
-zur Abschwächung der Krankheits- und Unfallfolgen.
 
 9
 
@@ -580,6 +594,7 @@ Gesundheit und Sicherheit am Arbeitsplatz
 Der Staat fördert die Massnahmen, die der Gesundheit und Sicherheit am
 Arbeitsplatz in allen Berufssparten dienen. Er vollzieht die entsprechenden
 bundesrechtlichen Bestimmungen.
+
 13
 
 821.0.1
@@ -627,8 +642,7 @@ Jede Person, die sich in einer Institution des Gesundheitswesens aufhält, hat
 Anspruch auf Betreuung und auf Beratung während des ganzen Aufenthaltes.
 Sie hat insbesondere Anspruch auf Unterstützung von Seiten ihrer Angehörigen.
 2
-Vom Staatsrat anerkannte unabhängige Organisationen können bei der Begleitung der Patientinnen und Patienten in einer Institution des Gesundheitswesens helfen. Die Institutionen halten für ihre Patientinnen und Patienten
-eine Liste dieser Organisationen zur Verfügung.
+Vom Staatsrat anerkannte unabhängige Organisationen können bei der Begleitung der Patientinnen und Patienten in einer Institution des Gesundheitswesens helfen. Die Institutionen halten für ihre Patientinnen und Patienten eine Liste dieser Organisationen zur Verfügung.
 
 14
 
@@ -760,6 +774,7 @@ für alle Gesundheitsfachpersonen im Sinne dieses Gesetzes.
 Art. 50
 
 …
+
 17
 
 821.0.1
@@ -830,7 +845,10 @@ Die Patientinnen und Patienten müssen in Kontakt mit ihrer gewohnten Umgebung b
 den geordneten Institutionsbetrieb erforderlich ist.
 2
 Den Eltern stationär betreuter Kinder ist besonders entgegenzukommen.
-4.3 Behandlung der Gesundheitsdaten und Patientendossier
+4.3
+
+Behandlung der Gesundheitsdaten und Patientendossier
+
 Art. 56
 Grundsatz
 1
@@ -869,8 +887,7 @@ spätestens 20 Jahren vernichtet. Die Person kann jedoch einer längeren Aufbewa
 2
 Gesundheitsfachpersonen, die ihre Tätigkeit vorübergehend oder endgültig
 einstellen, teilen dies ihren Patientinnen und Patienten mit. Auf Verlangen
-werden die Dossiers den Patientinnen und Patienten ausgehändigt oder an
-eine von ihnen bezeichnete Gesundheitsfachperson weitergeleitet.
+werden die Dossiers den Patientinnen und Patienten ausgehändigt oder an eine von ihnen bezeichnete Gesundheitsfachperson weitergeleitet.
 3
 Ist eine Gesundheitsperson nicht in der Lage, diesen Verpflichtungen nachzukommen, namentlich im Todesfall, so gelangen die Dossiers unter die Verantwortung der Direktion.
 Art. 60
@@ -886,9 +903,10 @@ schwerwiegende Folgen für die Patientin oder den Patienten haben könnte, so
 kann sie vorschlagen, dass die Einsichtnahme nur in ihrer Gegenwart oder in
 Gegenwart einer anderen, von der Patientin oder vom Patienten bezeichneten
 Gesundheitsfachperson erfolgt.
-4.4 Besondere medizinische Massnahmen
+4.4
 4.4.1
 
+Besondere medizinische Massnahmen
 ...
 
 Art. 61
@@ -1014,7 +1032,10 @@ Vorbehalten bleiben die Verfügungen der Gerichtsbehörden.
 
 Gesundheitsgesetz
 
-5 Berufe des Gesundheitswesens
+5
+
+Berufe des Gesundheitswesens
+
 5.1
 
 Allgemeine Bestimmungen
@@ -1087,7 +1108,10 @@ Die Bestimmungen dieses Gesetzes über die Patientenrechte und -pflichten
 sowie diejenigen über die Berufsrechte und -pflichten gelten für Personen,
 die einen Psychologieberuf mit direktem Bezug zur Gesundheit ausüben.
 Diese Personen unterstehen ausserdem den Bestimmungen über die Disziplinarmassnahmen und das Verfahren.
-5.2 Berufsausübungsbewilligung
+5.2
+
+Berufsausübungsbewilligung
+
 Art. 79
 Grundsätze
 1
@@ -1514,6 +1538,7 @@ Gesundheit der Bevölkerung mit den anderen Institutionen und den Gesundheitsfac
 Sie müssen in Berücksichtigung ihres Auftrags und ihrer Grösse zur Ausbildung und Fortbildung der Gesundheitsfachpersonen beitragen.
 4
 …
+
 33
 
 821.0.1
@@ -1538,11 +1563,17 @@ Art. 107 Pflichten des Staates und der Gemeinden
 Die Verpflichtungen des Staates und der Gemeinden in der Organisation
 und im Betrieb der Institutionen, die zur Deckung des Pflegebedarfs der Bevölkerung nötig sind, werden in besonderen Bestimmungen festgelegt.
 2
-Der Staat stellt die Organisation und den Betrieb einer Sanitätsnotrufzentrale sicher. Der Staatsrat legt den Auftrag, die Organisation und die Finanzierung der Zentrale fest; er kann mit einem Leistungsauftrag Dritte mit dem
-Betrieb der Zentrale betrauen.
+Der Staat stellt die Organisation und den Betrieb einer Telefonzentrale für
+lebensbedrohliche Notfälle und einer Telefonzentrale für nicht lebensbedrohliche Notfälle sicher. Der Staatsrat legt den Auftrag, die Organisation und die
+Finanzierung dieser Zentralen fest; er kann mit einem Leistungsauftrag Dritte
+mit ihrem Betrieb beauftragen.
 3
 Die Gemeinden stellen die Organisation und den Betrieb der Ambulanzdienste sicher, indem sie bei Bedarf private Organisationen beiziehen. Zu diesem Zweck können sie sich in einem Verband gemäss dem Gesetz über die
 Gemeinden organisieren.
+4
+Der Staat garantiert die regionale Gleichbehandlung im Bereich der Kosten
+für die Rettungseinsätze der Ambulanzdienste, unabhängig vom Ort und der
+Dauer des Einsatzes. Darüber hinaus kann er sämtliche Massnahmen unterstützen, die geeignet sind, die Notfallversorgung insbesondere in den Randregionen zu stärken.
 Art. 108 Haftpflicht
 1
 Die Haftpflicht der öffentlichen Institutionen sowie der Mitglieder ihrer Organe und ihres Personals wird durch das Gesetz über die Haftung der
@@ -1552,17 +1583,6 @@ Die Haftpflicht der zur Behandlung von Privatpatientinnen und -patienten
 berechtigten Ärztinnen und Ärzte öffentlicher Spitäler wird durch das Bundesrecht geregelt, soweit es die von ihnen verursachten Schädigungen von
 Personen dieser Patientenkategorie betrifft. Diese Privathaftpflicht muss
 durch eine Versicherung gedeckt werden.
-7
-
-Heilmittel
-
-Art. 109
-
-Geltungsbereich
-
-Dieser Abschnitt regelt die Anwendung der Bundesgesetzgebung über die
-Heilmittel (Arzneimittel und Medizinprodukte).
-1
 
 34
 
@@ -1570,6 +1590,14 @@ Heilmittel (Arzneimittel und Medizinprodukte).
 
 Gesundheitsgesetz
 
+7
+
+Heilmittel
+
+Art. 109 Geltungsbereich
+1
+Dieser Abschnitt regelt die Anwendung der Bundesgesetzgebung über die
+Heilmittel (Arzneimittel und Medizinprodukte).
 Art. 110 Bewilligung zum Betrieb einer Apotheke oder Drogerie
 1
 Die Einrichtung, der Umbau und die Führung einer öffentlichen Apotheke,
@@ -1600,10 +1628,6 @@ Apotheke, einer Spital- oder einer Institutionsapotheke oder einer Drogerie
 enthalten, können aber je nach Komplexität beschränkt werden.
 2
 …
-3
-Die Herstellung von Arzneimitteln nach eigener Formel der Apotheke oder
-Drogerie («Hausspezialitäten») oder einer in der Fachliteratur veröffentlichten Formel sowie das Inverkehrbringen solcher Arzneimittel bedürfen einer
-Bewilligung der Direktion. Für die Bewilligung gilt ein vereinfachtes Verfahren.
 
 35
 
@@ -1611,9 +1635,13 @@ Bewilligung der Direktion. Für die Bewilligung gilt ein vereinfachtes Verfahren
 
 Gesundheitsgesetz
 
+Die Herstellung von Arzneimitteln nach eigener Formel der Apotheke oder
+Drogerie («Hausspezialitäten») oder einer in der Fachliteratur veröffentlichten Formel sowie das Inverkehrbringen solcher Arzneimittel bedürfen einer
+Bewilligung der Direktion. Für die Bewilligung gilt ein vereinfachtes Verfahren.
+4
 Die Herstellung von Arzneimitteln, für die nachweislich kein gleichwertiges
 Ersatz-Arzneimittel zugelassen oder verfügbar ist, sowie ihre Abgabe bedürfen keiner besonderen Bewilligung. Diese Tätigkeiten sind in der Bewilligung zum Betrieb einer Spitalapotheke enthalten.
-4
+3
 
 Art. 112 Abgabe von Arzneimitteln
 1
@@ -1640,16 +1668,17 @@ ist;
 c) den Beraterinnen und Beratern des Dienstes für Familienplanung die
 Bewilligung erteilen, Arzneimittel im Rahmen der postkoitalen Verhütung («Pille danach») abzugeben;
 d) weiteren entsprechend ausgebildeten Personen in den Grenzen des Bundesrechts die Bewilligung erteilen, bestimmte nicht verschreibungspflichtige Arzneimittel abzugeben.
-5
-Im Bereich der Tierarzneimittelabgabe kann die Direktion die Zuständigkeit
-für die Erteilung der Bewilligungen an die Kantonstierärztin oder den
-Kantonstierarzt übertragen.
 
 36
 
 821.0.1
 
 Gesundheitsgesetz
+
+Im Bereich der Tierarzneimittelabgabe kann die Direktion die Zuständigkeit
+für die Erteilung der Bewilligungen an die Kantonstierärztin oder den
+Kantonstierarzt übertragen.
+5
 
 Art. 113 Verschreibung und Anwendung von Arzneimitteln
 1
@@ -2994,6 +3023,9 @@ Beschluss
 16.10.2019
 16.10.2019
 12.10.2023
+07.02.2024
+07.02.2024
+07.02.2024
 
 Berührtes Element
 Art. 99
@@ -3020,6 +3052,9 @@ Art. 105
 Art. 90a
 Art. 90a Abs. 2, a1)
 Art. 60 Abs. 3
+Art. 16a
+Art. 107 Abs. 2
+Art. 107 Abs. 4
 
 Änderungstyp
 geändert
@@ -3046,6 +3081,9 @@ geändert
 Titel geändert
 eingefügt
 geändert
+eingefügt
+geändert
+eingefügt
 
 Inkrafttreten
 01.01.2018
@@ -3072,6 +3110,9 @@ Inkrafttreten
 01.07.2020
 01.07.2020
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
 
 Quelle (ASF seit 2002)
 2017_098
@@ -3098,6 +3139,9 @@ Quelle (ASF seit 2002)
 2019_082
 2019_082
 2023_087
+2024_055
+2024_055
+2024_055
 
 Inkrafttreten
 01.01.2001
@@ -3118,9 +3162,6 @@ Inkrafttreten
 01.04.2010
 01.01.2003
 01.01.2012
-01.04.2010
-01.04.2010
-01.01.2008
 
 Quelle (ASF seit 2002)
 BL/AGS 1999 f 430 / d 439
@@ -3141,9 +3182,6 @@ BL/AGS 1999 f 430 / d 439
 2009_051
 2002_120
 2009_051
-2009_051
-2009_051
-2007_135
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -3165,9 +3203,6 @@ Art. 11
 Art. 12
 Art. 15
 Art. 15
-Art. 16
-Art. 17
-Art. 17a
 
 Änderungstyp
 Grunderlass
@@ -3188,9 +3223,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-eingefügt
 
 Beschluss
 16.11.1999
@@ -3211,9 +3243,6 @@ Beschluss
 08.05.2009
 14.11.2002
 08.05.2009
-08.05.2009
-08.05.2009
-13.12.2007
 
 52
 
@@ -3221,6 +3250,10 @@ Beschluss
 
 Gesundheitsgesetz
 Berührtes Element
+Art. 16
+Art. 16a
+Art. 17
+Art. 17a
 Art. 20
 Art. 20
 Art. 20a
@@ -3269,13 +3302,13 @@ Art. 67
 Art. 68
 Art. 68
 Art. 68
-Art. 69
-Art. 69
-Art. 70
-Art. 70
 
 Änderungstyp
 geändert
+eingefügt
+geändert
+eingefügt
+geändert
 geändert
 eingefügt
 geändert
@@ -3321,14 +3354,14 @@ geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
 geändert
 aufgehoben
 
 Beschluss
+08.05.2009
+07.02.2024
+08.05.2009
+13.12.2007
 05.10.2006
 08.05.2009
 08.05.2009
@@ -3377,14 +3410,14 @@ Beschluss
 08.05.2009
 15.06.2012
 16.11.2017
-08.05.2009
-16.11.2017
-08.05.2009
-16.11.2017
 
 53
 
 Inkrafttreten
+01.04.2010
+01.01.2025
+01.04.2010
+01.01.2008
 01.01.2008
 01.04.2010
 01.04.2010
@@ -3433,12 +3466,12 @@ Inkrafttreten
 01.04.2010
 01.01.2013
 01.01.2018
-01.04.2010
-01.01.2018
-01.04.2010
-01.01.2018
 
 Quelle (ASF seit 2002)
+2009_051
+2024_055
+2009_051
+2007_135
 2006_116
 2009_051
 2009_051
@@ -3487,15 +3520,15 @@ Quelle (ASF seit 2002)
 2009_051
 2012_052
 2017_098
-2009_051
-2017_098
-2009_051
-2017_098
 
 821.0.1
 
 Gesundheitsgesetz
 Berührtes Element
+Art. 69
+Art. 69
+Art. 70
+Art. 70
 Abschnitt 4.4.3
 Art. 71
 Art. 71
@@ -3544,12 +3577,12 @@ Art. 99
 Art. 100
 Art. 100
 Art. 100a
-Art. 100a
-Art. 105
-Art. 105
-Art. 105
 
 Änderungstyp
+geändert
+aufgehoben
+geändert
+aufgehoben
 aufgehoben
 geändert
 geändert
@@ -3598,12 +3631,12 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
 
 Beschluss
+08.05.2009
+16.11.2017
+08.05.2009
+16.11.2017
 08.05.2009
 14.11.2002
 08.05.2009
@@ -3652,14 +3685,14 @@ Beschluss
 08.05.2009
 16.11.2017
 08.05.2009
-16.11.2017
-27.06.2006
-13.12.2007
-16.11.2017
 
 54
 
 Inkrafttreten
+01.04.2010
+01.01.2018
+01.04.2010
+01.01.2018
 01.04.2010
 01.01.2003
 01.04.2010
@@ -3708,12 +3741,12 @@ Inkrafttreten
 01.04.2010
 01.01.2018
 01.04.2010
-01.01.2018
-01.01.2007
-01.01.2008
-01.01.2018
 
 Quelle (ASF seit 2002)
+2009_051
+2017_098
+2009_051
+2017_098
 2009_051
 2002_120
 2009_051
@@ -3762,19 +3795,21 @@ Quelle (ASF seit 2002)
 2009_051
 2017_098
 2009_051
-2017_098
-2006_060
-2007_135
-2017_098
 
 821.0.1
 
 Gesundheitsgesetz
 Berührtes Element
+Art. 100a
+Art. 105
+Art. 105
+Art. 105
 Art. 105
 Art. 106
 Art. 107
 Art. 107
+Art. 107 Abs. 2
+Art. 107 Abs. 4
 Abschnitt 7
 Art. 109
 Art. 110
@@ -3817,12 +3852,6 @@ Art. 128
 Art. 128
 Art. 128
 Art. 128
-Abschnitt 9a
-Art. 129
-Art. 129
-Art. 129a
-Art. 129a
-Art. 130
 
 Änderungstyp
 geändert
@@ -3834,6 +3863,12 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3871,18 +3906,18 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
 
 Beschluss
+16.11.2017
+27.06.2006
+13.12.2007
+16.11.2017
 30.03.2018
 16.11.2017
 08.05.2009
 16.11.2017
+07.02.2024
+07.02.2024
 08.05.2009
 08.05.2009
 08.05.2009
@@ -3925,20 +3960,20 @@ Beschluss
 08.05.2009
 31.05.2010
 16.11.2017
-08.05.2009
-08.05.2009
-16.11.2017
-08.05.2009
-16.11.2017
-16.11.2017
 
 55
 
 Inkrafttreten
 01.01.2018
+01.01.2007
+01.01.2008
+01.01.2018
+01.01.2018
 01.01.2018
 01.04.2010
 01.01.2018
+01.01.2025
+01.01.2025
 01.04.2010
 01.04.2010
 01.04.2010
@@ -3981,18 +4016,18 @@ Inkrafttreten
 01.04.2010
 01.01.2011
 01.01.2018
-01.04.2010
-01.04.2010
-01.01.2018
-01.04.2010
-01.01.2018
-01.01.2018
 
 Quelle (ASF seit 2002)
+2017_098
+2006_060
+2007_135
+2017_098
 2017_098a
 2017_098
 2009_051
 2017_098
+2024_055
+2024_055
 2009_051
 2009_051
 2009_051
@@ -4035,27 +4070,53 @@ Quelle (ASF seit 2002)
 2009_051
 2010_066
 2017_098
-2009_051
-2009_051
-2017_098
-2009_051
-2017_098
-2017_098
 
 821.0.1
 
 Gesundheitsgesetz
 Berührtes Element
+Abschnitt 9a
+Art. 129
+Art. 129
+Art. 129a
+Art. 129a
+Art. 130
 Art. 131
 
 Änderungstyp
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
 aufgehoben
 
 Beschluss
+08.05.2009
+08.05.2009
+16.11.2017
+08.05.2009
+16.11.2017
+16.11.2017
 16.11.2017
 
 56
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
+01.04.2010
+01.04.2010
 01.01.2018
+01.04.2010
+01.01.2018
+01.01.2018
+01.01.2018
+
+Quelle (ASF seit 2002)
+2009_051
+2009_051
+2017_098
+2009_051
+2017_098
+2017_098
 2017_098
