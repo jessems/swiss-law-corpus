@@ -3,19 +3,19 @@ jurisdiction: "BS"
 number: "772.110"
 title: "Verordnung zum Energiegesetz"
 lang: "de"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/240476/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251471/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3695"
 format: "pdf"
 ---
 
-Energieverordnung
+Energie- und Wasserversorgung
 
 772.110
 
 Verordnung zum Energiegesetz
 (Energieverordnung, EnV)
-Vom 29. August 2017 (Stand 1. Oktober 2020)
+Vom 29. August 2017 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Energiegesetz (EnG) vom 16. November 2016 1), unter Verweis auf seine Erläuterungen Nr. P171264,
 beschliesst:
@@ -90,7 +90,7 @@ SG 772.100.
 
 1
 
-Energieverordnung
+Energie- und Wasserversorgung
 
 § 3
 
@@ -152,7 +152,7 @@ m)
 
 2
 
-Energieverordnung
+Energie- und Wasserversorgung
 
 § 5
 
@@ -233,7 +233,7 @@ verwenden.
 
 3
 
-Energieverordnung
+Energie- und Wasserversorgung
 
 772.110
 
@@ -313,7 +313,7 @@ Für beheizte Traglufthallen gelten die Anforderungen gemäss Empfehlung EN-132 
 
 4
 
-Energieverordnung
+Energie- und Wasserversorgung
 
 § 15
 
@@ -379,7 +379,7 @@ werden.
 
 5
 
-Energieverordnung
+Energie- und Wasserversorgung
 
 772.110
 
@@ -420,17 +420,14 @@ Erreichung der GEAK-Klasse C (Gesamtenergie).
 1
 
 Die Berechnungsweise, die Standardlösungen sowie die Befreiungen sind in Anhang 7 geregelt.
-In Gebieten, die im Teilrichtplan Energie als Fernwärmegebiete oder Wärmeverbundgebiete bezeichnet sind, sind für den befristeten Ersatz des Wärmeerzeugers Übergangslösungen zulässig. Hierbei kann der defekte Wärmeerzeuger befristet durch einen fossilen Wärmeerzeuger ersetzt werden.
-Der Anschluss an ein Wärmenetz hat aber zwingend und unmittelbar zu erfolgen, sobald der Anschluss möglich wird. Der befristet eingesetzte fossile Wärmeerzeuger ist dann umgehend stillzulegen
-und auszubauen. Abhängig vom Zeitpunkt des Anschlusses an das Wärmenetz gelten folgende Bedingungen: *
-a)
-Bis maximal 3 Jahre nach Installation der Übergangslösung: keine Bedingungen
-b)
-Bis maximal 8 Jahre nach Installation der Übergangslösung: Umsetzung einer Massnahme gemäss Anhang 7 oder Nachweis GEAK-Klasse D (Gesamtenergie)
-c)
-Ist innerhalb von 8 Jahren nach Installation der Übergangslösung kein Anschluss an das
-Wärmenetz möglich, ist eine Standardlösungskombination gemäss Anhang 7 umzusetzen
-oder die Erreichung der GEAK-Klasse C (Gesamtenergie) nachzuweisen.
+In Gebieten, die im Teilrichtplan Energie als Fernwärmegebiete oder Wärmeverbundgebiete bezeichnet sind, ist es zulässig, einen defekten Wärmeerzeuger befristet bis zum Anschluss an das Wärmenetz durch einen fossilen Wärmeerzeuger zu ersetzen. Der Anschluss an ein Wärmenetz hat zwin gend zu erfolgen, sobald der Anschluss möglich wird. Der befristet eingesetzte fossile Wärmeerzeuger
+ist dann umgehend stillzulegen und auszubauen. *
+a) *
+…
+b) *
+…
+c) *
+…
 3
 
 3bis
@@ -439,19 +436,18 @@ Beim Ersatz von zentralen Wassererwärmern in bestehenden Wohnbauten, Schulen, R
 5
 Wassererwärmer müssen für eine Betriebstemperatur von höchstens 60°C ausgelegt werden. Ausgenommen sind Wassererwärmer, deren Temperatur aus betrieblichen oder aus hygienischen Gründen
 höher liegen muss.
+6
+Mit fossilen Brennstoffen betriebene Wärmeerzeuger mit einer Absicherungstemperatur von weniger
+als 110°C müssen die Kondensationswärme ausnützen können.
 4
 
 6
 
-Energieverordnung
-
-772.110
-
-Mit fossilen Brennstoffen betriebene Wärmeerzeuger mit einer Absicherungstemperatur von weniger
-als 110°C müssen die Kondensationswärme ausnützen können.
-6
+Energie- und Wasserversorgung
 
 § 20
+
+772.110
 
 Elektrizität
 
@@ -523,7 +519,7 @@ auszurüsten.
 
 7
 
-Energieverordnung
+Energie- und Wasserversorgung
 
 § 22
 
@@ -598,7 +594,7 @@ Für mechanisch belüftete oder klimatisierte Räume oder Raumgruppen mit unters
 
 8
 
-Energieverordnung
+Energie- und Wasserversorgung
 
 772.110
 
@@ -674,7 +670,7 @@ bis 10'000 m³/h 6 m/s;
 
 9
 
-Energieverordnung
+Energie- und Wasserversorgung
 
 e)
 7
@@ -755,7 +751,7 @@ Die IWB können Änderungen und Ergänzungen an zu errichtenden oder bestehenden
 
 10
 
-Energieverordnung
+Energie- und Wasserversorgung
 
 772.110
 
@@ -835,7 +831,7 @@ weniger als 20 kW je Gebäude;
 
 11
 
-Energieverordnung
+Energie- und Wasserversorgung
 
 c)
 
@@ -911,7 +907,7 @@ und ordnet die Behebung von Mängeln an.
 
 12
 
-Energieverordnung
+Energie- und Wasserversorgung
 
 772.110
 
@@ -991,7 +987,7 @@ Bestehenden Bauten: für Heizung sowie für Warmwasser
 
 13
 
-Energieverordnung
+Energie- und Wasserversorgung
 
 772.110
 
@@ -1074,7 +1070,7 @@ in bestehenden Gebäuden, wenn neue Verteilanlagen installiert werden.
 
 14
 
-Energieverordnung
+Energie- und Wasserversorgung
 
 772.110
 
@@ -1135,8 +1131,8 @@ Anhang 11 festgelegt.
 
 Beiträge für Gesamtsanierungen
 
-Für Altbauten, die gesamthaft saniert werden, wird ein Förderbeitrag pro m² Gebäudehüllfläche
-gewährt, wenn sie nach der Sanierung den Gebäudeenergiestandard für Neubauten erfüllen. Die För derbedingungen und die Beitragshöhe sind in Anhang 11 festgelegt.
+Für Altbauten, die gesamthaft saniert werden, wird ein Förderbeitrag pro m² Energiebezugsfläche
+gewährt, wenn sie nach der Sanierung den Gebäudeenergiestandard für Neubauten erfüllen. Die För derbedingungen und die Beitragshöhe sind in Anhang 11 festgelegt. *
 1
 
 § 59
@@ -1153,16 +1149,27 @@ Geothermie, Biogas, Wasser, Wärmepumpen)
 
 Für die Errichtung von Energieanlagen mit erneuerbaren Energieträgern werden Förderbeiträge
 gewährt. Vorbehalten bleiben die Einschränkungen nach § 25 EnG.
-2
-Für Anlagen zur thermischen Nutzung der Sonnenenergie sowie für Holzheizungen sind die Förderbedingungen und die Beitragshöhe in Anhang 11 festgelegt.
 1
 
 15
 
-Energieverordnung
+Energie- und Wasserversorgung
 
 772.110
 
+Die Förderbeiträge richten sich nach der Lage der Liegenschaft im Teilrichtplan Energie. Innerhalb
+der Gebiete F01, F02, F03 und V41 gelten besondere Beitragssätze.
+Folgende Fälle sind von dieser Regelung ausgenommen: *
+a)
+Trotz der Lage im Fernwärmegebiet wird zu einer Liegenschaft kein Anschluss verlegt
+(nachgewiesen durch eine aktuelle schriftliche Bestätigung des Wärmeversorgers).
+b)
+Für den Anschluss an das Wärmenetz werden über die Standardtarife hinaus ausserordentliche Anschlusskosten in Rechnung gestellt (nachgewiesen durch eine aktuelle
+schriftliche Offerte des Wärmeversorgers).
+1bis
+
+Für Anlagen zur thermischen Nutzung der Sonnenenergie sowie für Holzheizungen sind die Förderbedingungen und die Beitragshöhe in Anhang 11 festgelegt.
+3
 Für Sole/Wasser-, Wasser/Wasser- und Luft/Wasser-Wärmepumpenanlagen bis zu einer Wärmeleistung von 100 kW sind die Förderbedingungen und die Beitragshöhe in Anhang 11 festgelegt.
 4
 Für die übrigen Anlagen zur Nutzung erneuerbarer Energien wird der Förderbeitrag im Einzelfall ermittelt. Grundlage dafür bilden die eingesparte Primärenergie während der Lebensdauer (max. 20 Jahre) sowie die Wirtschaftlichkeit der Anlage.
@@ -1180,9 +1187,11 @@ nicht übersteigen.
 8
 Energieversorgungsunternehmen sind nur beitragsberechtigt, wenn die Förderung nachweislich vollumfänglich den Energiebezügern weitergegeben wird oder wenn übergeordnete Interessen vorliegen.
 9
-Für den Anschluss einer Liegenschaft an ein Fernwärmenetz mit einem Anteil von mindestens 20
-Prozent erneuerbarer Energie oder Abwärme können Förderbeiträge entrichtet werden. Die Beitragssätze sind in Anhang 11 geregelt.
-3
+Für den Anschluss einer Liegenschaft an ein Fernwärmenetz oder einen Wärmeverbund mit einem
+Anteil von mindestens 20 Prozent erneuerbarer Energie oder Abwärme (resp. mindestens 50 Prozent
+ab 70 kW installierter Leistung) können Förderbeiträge entrichtet werden. Die Beitragssätze sind in
+Anhang 11 geregelt. *
+2
 
 § 61
 
@@ -1212,29 +1221,30 @@ fördern, und zwar wie folgt:
 a)
 Planungswettbewerbe im Kanton Basel-Stadt mit dem Ziel, besonders energieeffiziente
 Gebäude und Anlagen zu fördern;
-b)
-Programme zur Motivation der Bevölkerung oder zur Umsetzung von Energiesparmassnahmen;
-c)
-Konzepte zur Entwicklung von Produkten, Aktionen und Anlässen zum Thema Energieeffizienz und erneuerbare Energien;
-d)
-Energierelevante Studien, welche dem Vollzug des Energiegesetzes in Basel-Stadt dienen;
-e)
-Veranstaltungen zur Motivation der Basler Bevölkerung zu energiesparendem Verhalten
-(z.B. Ausstellungen und Aktionen);
-f)
-Durchführen von Aus- und Weiterbildungskursen, Schulungen, Workshops im Energiebereich.
 1
 
-2
-
-Die Beitragshöhe richtet sich nach der Energierelevanz sowie dem Bezug zum Kanton Basel-Stadt.
 16
 
-Energieverordnung
+Energie- und Wasserversorgung
+
+b)
+c)
+d)
+e)
+f)
+2
 3
 
 772.110
 
+Programme zur Motivation der Bevölkerung oder zur Umsetzung von Energiesparmassnahmen;
+Konzepte zur Entwicklung von Produkten, Aktionen und Anlässen zum Thema Energieeffizienz und erneuerbare Energien;
+Energierelevante Studien, welche dem Vollzug des Energiegesetzes in Basel-Stadt dienen;
+Veranstaltungen zur Motivation der Basler Bevölkerung zu energiesparendem Verhalten
+(z.B. Ausstellungen und Aktionen);
+Durchführen von Aus- und Weiterbildungskursen, Schulungen, Workshops im Energiebereich.
+
+Die Beitragshöhe richtet sich nach der Energierelevanz sowie dem Bezug zum Kanton Basel-Stadt.
 Kosten und Beiträge über 200'000 Franken müssen durch den Regierungsrat bewilligt werden.
 
 § 64a *
@@ -1287,7 +1297,14 @@ rechtskräftig geworden ist und die geförderten Massnahmen ausgeführt worden s
 Für Anlagen und Energiesparprogramme werden 80 Prozent des Beitrages nach Erlass der Auszahlungsverfügung ausbezahlt. Wo nicht anders beschrieben, wird der Rest nach einem vollen Betriebs jahr und nach Erstellung einer Wirkungskontrolle ausbezahlt.
 3
 Pauschalbeiträge werden nach Vorliegen des rechtskräftigen Entscheides zu 100 Prozent ausbezahlt.
-4
+1
+
+17
+
+Energie- und Wasserversorgung
+
+772.110
+
 Der Anspruch auf Beiträge ist bei Pauschalbeiträgen auf 2'000'000 Franken pro Fall begrenzt. Das
 Amt für Umwelt und Energie kann den vollen Beitrag entrichten, wenn feststeht, dass die bewilligten
 Kredite ausreichen. Vorbehalten bleibt die Bewilligung von Zusatzkrediten im ordentlichen Verfah ren. *
@@ -1302,15 +1319,9 @@ Reichen die bewilligten Kredite nicht aus, so haben jene Gesuchstellerinnen oder
 Vorrang, deren Beitragsansprüche zuerst entstanden sind.
 8
 Werden geförderte Anlagen vor Ablauf der Lebensdauer abgebrochen, müssen die Förderbeiträge anhand der effektiven Nutzungsdauer anteilsmässig zurückerstattet werden. *
-1
-
-17
-
-Energieverordnung
+4
 
 § 67
-
-772.110
 
 Information über die Vergabe von Fördergeldern
 
@@ -1365,7 +1376,13 @@ Elektrizität aus nicht erneuerbaren Energiequellen
 Die Vergütung für Elektrizität aus nicht erneuerbaren Quellen ist in der Bundesgesetzgebung geregelt.
 1
 
+18
+
+Energie- und Wasserversorgung
+
 § 72
+
+772.110
 
 Elektrizität aus erneuerbaren Energiequellen
 
@@ -1384,16 +1401,9 @@ Anpassungen
 Die Referenzpreise werden regelmässig überprüft. Die Vergütungsansätze können angepasst werden,
 bei Änderungen des Gebührentarifs der IWB für die elektrische Energie und bei Änderungen der
 wirtschaftlichen Rahmenbedingungen für die dezentrale Energieerzeugung in Kleinkraftwerken.
-1
-
-18
-
-Energieverordnung
 2
-
-772.110
-
 Die Referenzpreise und die Vergütungsansätze werden publiziert.
+1
 
 G. Fachkommission
 § 74
@@ -1439,15 +1449,29 @@ Auf Förderungsmassnahmen, welche unter Geltung des alten Rechts begonnen und na
 des neuen Rechts beendet werden, findet das jeweils günstigere Recht Anwendung.
 1
 
+§ 76a *
+
+Übergangsbestimmung zur Änderung vom 4. Februar 2025
+
+§ 60 Abs. 1bis findet keine Anwendung auf vollständige Förderbeitragsgesuche, die bis zum
+31. Mai 2025 eingereicht werden.
+1
+
+19
+
+Energie- und Wasserversorgung
+
+772.110
+
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie tritt am 1. Oktober 2017 in Kraft. Auf den gleichen Zeitpunkt
 wird die Verordnung zum Energiegesetz (Energieverordnung, EnV) vom 9. Februar 2010 aufgehoben.
 
-19
+20
 
 772.110
 
-Energieverordnung
+Energie- und Wasserversorgung
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1930,11 +1954,11 @@ Inhalt geändert
 
 KB 23.09.2020
 
-20
+21
 
 772.110
 
-Energieverordnung
+Energie- und Wasserversorgung
 Beschluss
 
 Inkrafttreten
@@ -2025,11 +2049,105 @@ Inhalt geändert
 
 KB 23.09.2020
 
-21
+04.02.2025
+
+01.01.2025
+
+§ 19 Abs. 3
+
+geändert
+
+KB 15.03.2025
+
+04.02.2025
+
+01.01.2025
+
+§ 19 Abs. 3bis, lit. a)
+
+aufgehoben
+
+KB 15.03.2025
+
+04.02.2025
+
+01.01.2025
+
+§ 19 Abs. 3 , lit. b)
+
+aufgehoben
+
+KB 15.03.2025
+
+04.02.2025
+
+01.01.2025
+
+§ 19 Abs. 3bis, lit. c)
+
+aufgehoben
+
+KB 15.03.2025
+
+04.02.2025
+
+01.01.2025
+
+§ 58 Abs. 1
+
+geändert
+
+KB 15.03.2025
+
+04.02.2025
+
+01.01.2025
+
+§ 60 Abs. 1bis
+
+eingefügt
+
+KB 15.03.2025
+
+04.02.2025
+
+01.01.2025
+
+§ 60 Abs. 9
+
+geändert
+
+KB 15.03.2025
+
+04.02.2025
+
+01.01.2025
+
+§ 76a
+
+eingefügt
+
+KB 15.03.2025
+
+04.02.2025
+
+01.01.2025
+
+Anhang 11
+
+Inhalt geändert
+
+KB 15.03.2025
+
+bis
+
+bis
+
+22
 
 772.110
 
-Energieverordnung
+Energie- und Wasserversorgung
 
 Änderungstabelle - Nach Artikel
 Element
@@ -2121,6 +2239,46 @@ KB 23.09.2020
 eingefügt
 
 KB 23.09.2020
+
+§ 19 Abs. 3
+
+04.02.2025
+
+01.01.2025
+
+geändert
+
+KB 15.03.2025
+
+§ 19 Abs. 3bis, lit. a)
+
+04.02.2025
+
+01.01.2025
+
+aufgehoben
+
+KB 15.03.2025
+
+§ 19 Abs. 3 , lit. b)
+
+04.02.2025
+
+01.01.2025
+
+aufgehoben
+
+KB 15.03.2025
+
+§ 19 Abs. 3bis, lit. c)
+
+04.02.2025
+
+01.01.2025
+
+aufgehoben
+
+KB 15.03.2025
 
 § 20 Abs. 1
 
@@ -2382,6 +2540,30 @@ aufgehoben
 
 KB 23.09.2020
 
+§ 58 Abs. 1
+
+04.02.2025
+
+01.01.2025
+
+geändert
+
+KB 15.03.2025
+
+bis
+
+bis
+
+§ 60 Abs. 1
+
+04.02.2025
+
+01.01.2025
+
+eingefügt
+
+KB 15.03.2025
+
 § 60 Abs. 6
 
 15.09.2020
@@ -2391,6 +2573,16 @@ KB 23.09.2020
 geändert
 
 KB 23.09.2020
+
+§ 60 Abs. 9
+
+04.02.2025
+
+01.01.2025
+
+geändert
+
+KB 15.03.2025
 
 § 64a
 
@@ -2442,7 +2634,24 @@ geändert
 
 KB 16.06.2018
 
-Titel H.bis
+bis
+
+23
+
+772.110
+
+Energie- und Wasserversorgung
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Titel H.
 
 05.05.2020
 
@@ -2461,6 +2670,16 @@ KB 09.05.2020
 eingefügt
 
 KB 09.05.2020
+
+§ 76a
+
+04.02.2025
+
+01.01.2025
+
+eingefügt
+
+KB 15.03.2025
 
 Anhang 01
 
@@ -2511,21 +2730,6 @@ Anhang 05
 Inhalt geändert
 
 KB 23.09.2020
-
-22
-
-772.110
-
-Energieverordnung
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 Anhang 06
 
@@ -2587,6 +2791,16 @@ Inhalt geändert
 
 KB 23.09.2020
 
+Anhang 11
+
+04.02.2025
+
+01.01.2025
+
+Inhalt geändert
+
+KB 15.03.2025
+
 Anhang 12
 
 29.05.2018
@@ -2607,7 +2821,9 @@ Inhalt geändert
 
 KB 23.09.2020
 
-23
+bis
+
+24
 
 Anhang 1 772.110
 
@@ -3559,9 +3775,11 @@ keine alleinige Voraussetzung.
 
 1
 
-Anhang 11 772.110
-
 Energieverordnung
+
+Anhang 11
+
+772.110
 
 Anhang 11
 Pauschalbeitragssätze
@@ -3573,72 +3791,87 @@ HFM: M-01
 Förderbeitragsbedingungen
 
 Förderberechtigt sind:
-Gebäude mit Baubewilligungsjahr vor 2000
-nur bereits im Ausgangszustand beheizte Gebäudeteile
-unbeheizte Estrich- oder Kellergeschosse, die direkt unter oder direkt über im
+- Gebäude mit Baubewilligungsjahr vor 2000
+- nur bereits im Ausgangszustand beheizte Gebäudeteile
+- unbeheizte Estrich- oder Kellergeschosse, die direkt unter oder direkt über im
 Ausgangszustand beheizten Geschossen liegen
-unbeheizte Erschliessungszonen (z.B. Treppenhäuser)
+- unbeheizte Erschliessungszonen (z.B. Treppenhäuser)
 Anforderungen an förderberechtigte Bauteile:
-opake Bauteile: U ≤ 0,20 W/m2K (Ausnahme bei Wand, Boden mehr als 2 m
+- opake Bauteile: U ≤ 0,20 W/m2K (Ausnahme bei Wand, Boden mehr als 2 m
 im Erdreich, Kellerdecken oder Estrichböden gegen beheizt: U ≤ 0,25 W/m2K)
-Fenster: Ug ≤ 0,70 W/m2K, Randverbund thermisch getrennt
-die minimale U-Wert-Verbesserung geförderter Bauteile muss 0,07 W/m2K oder mehr betragen
-Anforderungen an förderberechtigte Bauteile von «geschützten» Bauten oder
-Bauteilen:
-Fenster: Ug-Wert max. 1.1 statt 0.7 W/m2K
-Dach, Wand, Boden gegen aussen: U ≤ 0.25 statt 0.20 W/m2K
-Vorlage der Bestätigung der Denkmalpflege, dass die bei nicht geschützten
+- Fenster: Ug ≤ 0,70 W/m2K, Randverbund thermisch getrennt
+- die minimale U-Wert-Verbesserung geförderter Bauteile muss 0,07 W/m2K oder mehr betragen
+Anforderungen an förderberechtigte Bauteile von geschützten Bauten oder Bauteilen:
+- Fenster: Ug-Wert max. 1.1 statt 0.7 W/m2K
+- Dach, Wand, Boden gegen aussen: U ≤ 0.25 statt 0.20 W/m2K
+- Vorlage der Bestätigung der Denkmalpflege, dass die bei nicht geschützten
 Bauten oder Bauteilen geforderten U-Werte nicht realisierbar sind
 Nicht förderberechtigt sind neue Auf- und Anbauten sowie Aufstockungen.
-Falls die Förderbeitragssumme für Massnahmen an der Gebäudehülle (Dämmungen) Fr. 10‘000 pro Objekt übersteigt, ist ein GEAK Plus mit Beratungsbericht erforderlich. Falls dies nicht möglich ist, muss eine Grobanalyse gemäss Pflichtenheft BFE erstellt werden.
+Falls die Förderbeitragssumme für Massnahmen an der Gebäudehülle (Dämmungen) Fr. 10’000 pro Objekt übersteigt, ist ein GEAK Plus mit Beratungsbericht
+erforderlich. Falls dies nicht möglich ist, muss eine Grobanalyse gemäss Pflichtenheft BFE erstellt werden.
 
 Bezugsgrösse
 
-Wärmegedämmte Bauteilfläche in m2;bei Fenstern: Mauerlichtmass in m2
+Wärmegedämmte Bauteilfläche in m2; bei Fenstern: Mauerlichtmass in m2
 
 Beitragssatz
 
 Beiträge:
-Wand / Boden gegen aussen:
-Dach:
+Dach
+Wand gegen aussen (Fassade):
+Boden gegen aussen (Untersicht):
+Wand im Erdreich (bis 2m)
+Boden im Erdreich (bis 2m)
+Wand im Erdreich (mehr als 2m im Erdreich)
+Boden im Erdreich (mehr als 2m im Erdreich)
 Fenster:
-Boden gegen Erdreich
-(bis 2m im Erdreich):
-Fenster:
-Estrichboden / Kellerdecke
-(tiefer als 2m im Erdreich):
+Decke gegen unbeheizt (Estrichboden)
+Boden gegen unbeheizt (Kellerdecke)
 
+Fr. 50/m2
 Fr. 70/m2
 Fr. 50/m2
-Fr. 50/m2
 Fr. 40/m2
+Fr. 40/m2
+Fr. 20/m2
+Fr. 20/m2
 Fr. 50/m2
 Fr. 20/m2
+Fr. 20/m2
 
-2a. Automatische Holzfeuerung bis 70 kWFL Feuerungswärmeleistung
-Förderbeitragsbedingungen
-
-HFM: M-03
-
-- Anlage muss als Hauptheizung eingesetzt werden
-- Anlage ersetzt eine Heizöl-, Erdgas- oder Elektroheizung
-- Anlage mit Qualitätssiegel Holzenergie Schweiz oder gleichwertig
-- Leistungsgarantie (zur Offerte) von Energie Schweiz
 1
 
 Energieverordnung
 
-Anhang 11 772.110
+Anhang 11
+
+2a. Automatische Holzfeuerung bis 70 kWFL Feuerungswärmeleistung
+
+772.110
+
+HFM: M-03
+
+Förderbeitragsbedingungen
+
+- Anlage ersetzt eine Heizöl-, Erdgas- oder Elektroheizung
+- Anlage kann bivalent mit einem weiteren erneuerbaren Heizsystem eingesetzt werden
+- Anlage mit Qualitätssiegel Holzenergie Schweiz oder gleichwertig
+- Leistungsgarantie (zur Offerte) von Energie Schweiz
 
 Bezugsgrösse
 
-Kessel-Nennleistung in kWth (thermische Nennleistung am Ausgang des Wärmeerzeugers)
+Kessel-Nennleistung in kWth
+(thermische Nennleistung am Ausgang des Wärmeerzeugers)
 
 Beitragssatz
 
-Neuanlagen bis 70 kWFL: Fr. 10‘000 + Fr. 200/kWth
-Dezentrale Einzelpelletfeuerungen: Fr. 1‘000 pauschal
-Zusatzbeitrag Erstinstallation Wärmeverteilsystem: Fr. 3‘000 + Fr. 200/kWth
+Ausserhalb der gemäss § 60 Abs. 1bis definierten Gebiete:
+Neuanlagen bis 70 kWFL: Fr. 10’000 + Fr. 200/kWth
+Dezentrale Einzelpelletfeuerungen: Fr. 1’000 pauschal
+Innerhalb der gemäss § 60 Abs. 1bis definierten Gebiete:
+Neuanlagen bis 70 kWFL: Fr. 5’000 + Fr. 100/kWth
+Dezentrale Einzelpelletfeuerungen: Fr. 500 pauschal
+Es gelten die in § 60 Abs. 1bis Ziffer 1 und 2 beschriebenen Ausnahmen.
 
 Nebenbedingung
 
@@ -3649,163 +3882,204 @@ m2 EBF bemessen.
 
 HFM: M-04
 
-Förderbeitrags-be- - Anlage muss als Hauptheizung eingesetzt werden
-dingungen
+Förderbeitragsbedingungen
+
 - Anlage ersetzt eine Heizöl-, Erdgas- oder Elektroheizung
+- Anlage kann bivalent mit einem weiteren erneuerbaren Heizsystem eingesetzt werden
 - Anlagen für ein Wärmenetz mit einer thermischen Nennleistung von mehr als
 300 kWth werden gemäss Punkt 18 (HFM: M-18) gefördert
 - Vollständige, termingerechte Anwendung von QM Holzheizwerke ist nachzuweisen
 - Anlagen mit Kostendeckender Einspeisevergütung KEV: Förderberechtigt ist
 ausschliesslich die Wärmeproduktion aus Anlagen mit Stromproduktion, die
 über die energetischen Mindestanforderungen der KEV hinausgeht (projektspezifisch nachzuweisen).
+
 Bezugsgrösse
 
-Kessel-Nennleistung in kWth (thermische Nennleistung am Ausgang des Wärmeerzeugers)
+Kessel-Nennleistung in kWth
+(thermische Nennleistung am Ausgang des Wärmeerzeugers)
 
 Beitragssatz
 
-Neuanlagen von 70 bis 500 kWFL: Fr. 15‘000 + Fr. 130/kWth
-Zusatzbeitrag Erstinstallation Wärmeverteilsystem: Fr. 3‘000 + Fr. 200/kWth
+Ausserhalb der gemäss § 60 Abs. 1bis definierten Gebiete:
+Neuanlagen von 70 bis 500 kWFL: Fr. 15’000 + Fr. 130/kWth
+Innerhalb der gemäss § 60 Abs. 1bis definierten Gebiete:
+Keine Förderung.
+Es gelten die in § 60 Abs. 1bis Ziffer 1 und 2 beschriebenen Ausnahmen.
 
 Nebenbedingung
 
 Der Förderbeitrag wird mit maximal 50 Wth installierter Kessel-Nennleistung pro
 m2 EBF bemessen.
+2
+
+Energieverordnung
+
+Anhang 11
 
 3. Luft/Wasser-Wärmepumpe
+
+772.110
+
+HFM: M-05 /
+IP-05
+
 Förderbeitragsbedingungen
 
-HFM: M-05
-
-- Anlage muss als Hauptheizung eingesetzt werden
 - Anlage ersetzt eine Heizöl-, Erdgas- oder Elektroheizung
+- Anlage kann bivalent mit einem weiteren erneuerbaren Heizsystem eingesetzt werden
 - Wärmepumpen-System Modul (WPSM) bis zu einer Leistung von 15 kWth
 Bei einer Leistung von mehr als 15 kWth:
 - Internationales oder nationales Wärmepumpen-Gütesiegel (falls kein WPSM)
 - Leistungsgarantie (zur Offerte) von Energie Schweiz (falls kein WPSM)
-- Ab 100 kWth: Fachgerechte Strom- und Wärmemessung vorausgesetzt
+- Ab 70 kWth: Fachgerechte Strom- und Wärmemessung vorausgesetzt
 
 Bezugsgrösse
 
-Thermische Nennleistung kWth
+Thermische Nennleistung kWth bei Betriebspunkt A-7/W34 nach EN 14825
+(bei kaskadierten Heizsystemen der gleichen Technologie gilt die kumulierte
+Leistung)
 
 Beitragssatz
 
-Fr. 8‘000 + Fr. 250/kWth
-Zusatzbeitrag Erstinstallation Wärmeverteilsystem: Fr. 3‘000 + Fr. 200/kWth
-
-2
-
-Anhang 11 772.110
-
-Energieverordnung
+Ausserhalb der gemäss § 60 Abs. 1bis definierten Gebiete:
+Fr. 8’000 + Fr. 250/kWth
+Innerhalb der gemäss § 60 Abs. 1bis definierten Gebiete:
+Neuanlagen bis 70 KWth: Fr. 4’000 + Fr. 125/kWth
+Neuanlagen über 70 KWth: Keine Förderung.
+Es gelten die in § 60 Abs. 1bis Ziffer 1 und 2 beschriebenen Ausnahmen.
 
 Nebenbedingung
 
-Der Förderbeitrag wird mit maximal 50 Wth installierter Nennleistung pro m2
-EBF bemessen.
+Der Förderbeitrag wird mit maximal 50 Wth installierter Nennleistung pro
+m2 EBF bemessen.
 
 4. Sole/Wasser-, Wasser/Wasser-Wärmepumpe
 
-HFM: M-06
+HFM: M-06 /
+IP-06
 
-Förderbeitrags-be- - Anlage ohne Wärmenetz (Leistungsbereich nicht beschränkt) oder Anlage mit
-dingungen
-Wärmenetz mit einer thermischen Nennleistung von 10 bis 200 kWth
+Förderbeitragsbedingungen
+
+- Anlage ohne Wärmenetz (Leistungsbereich nicht beschränkt) oder Anlage
+mit Wärmenetz mit einer thermischen Nennleistung von 10 bis 70 kWth
 - Anlagen für ein Wärmenetz mit einer thermischen Nennleistung von mehr als
-200 kWth werden gemäss Punkt 18 (HFM: M-18) gefördert
-- Anlage muss als Hauptheizung eingesetzt werden
+70 kWth werden gemäss Punkt 18 (HFM: M-18) gefördert
 - Anlage ersetzt eine Heizöl-, Erdgas- oder Elektroheizung
-- Anlage nutzt eine höherwertigere Wärmequelle als Aussenluft (Umweltwärme
-aus dem Untergrund, Grundwasser, Seewasser, Wärme aus Eisspeicher usw.)
+- Anlage kann bivalent mit einem weiteren erneuerbaren Heizsystem eingesetzt werden
+- Anlage nutzt eine höherwertigere Wärmequelle als Aussenluft (Umweltwärme aus dem Untergrund, Grundwasser, Seewasser, Wärme aus Eisspeicher usw.)
 - Wärmepumpen-System Modul (WPSM) bis zu einer Leistung von 15 kWth
 Bei einer Leistung von mehr als 15 kWth:
 - Internationales oder nationales Wärmepumpen-Gütesiegel (falls kein WPSM)
 - Für Erdwärmesonden: Gütesiegel für Erdwärmesonden-Bohrfirmen
 - Leistungsgarantie (zur Offerte) von Energie Schweiz (falls kein WPSM)
-- Ab 100 kWth: Fachgerechte Strom- und Wärmemessung vorausgesetzt
+- Ab 70 kWth: Fachgerechte Strom- und Wärmemessung vorausgesetzt
+
 Bezugsgrösse
 
-Thermische Nennleistung kWth
+Thermische Nennleistung kWth bei Betriebspunkt Sole/Wasser: B0/W34 und
+Wasser/Wasser: W10/W34 nach EN 14825
+(bei kaskadierten Heizsystemen der gleichen Technologie gilt die kumulierte
+Leistung)
+
+3
+
+Energieverordnung
 
 Beitragssatz
 
-Beitrag bis 10 kWth: Fr. 30‘000 pauschal
-Beitrag ab 10 kWth: Fr. 25‘500/ Anlage + Fr. 450/kWth
-Zusatzbeitrag Erstinstallation Wärmeverteilsystem: Fr. 3‘000 + Fr. 200/kWth
+Anhang 11
+
+772.110
+
+Ausserhalb der gemäss § 60 Abs. 1bis definierten Gebiete:
+Beitrag bis 10 kWth: Fr. 30’000 pauschal
+Beitrag ab 10 kWth: Fr. 25’500/ Anlage + Fr. 450/kWth
+Innerhalb der gemäss § 60 Abs. 1bis definierten Gebiete:
+Beitrag bis 10 kWth: Fr. 15’000 pauschal
+Beitrag 10 – 70 kWth: Fr. 12’250/ Anlage + Fr. 225/kWth
+Beitrag über 70 KWth: Keine Förderung.
+Es gelten die in § 60 Abs. 1bis Ziffer 1 und 2 beschriebenen Ausnahmen.
 
 Nebenbedingung
 
-Der Förderbeitrag wird mit maximal 50 Wth installierter Nennleistung pro m2
-EBF bemessen.
+Der Förderbeitrag wird mit maximal 50 Wth installierter Nennleistung pro
+m2 EBF bemessen.
 
 5. Anschluss an ein Wärmenetz
 
-HFM: M-07
+HFM: M-07 /
+IP-07
 
-Förderbeitrags-be- - Anlage ersetzt eine Heizöl-, Erdgas- oder Elektroheizung
-dingungen
-- Mindestens 20% der bezogenen Wärme muss aus erneuerbaren Energien oder
-Abwärme stammen
+Förderbeitragsbedingungen
+
+- Anlage ersetzt eine Heizöl-, Erdgas- oder Elektroheizung
+- Anlage kann bivalent mit einem weiteren erneuerbaren Heizsystem eingesetzt werden
+- Mindestens 20 % (ab 70kW: mindestens 50 %) der bezogenen Wärme muss
+aus erneuerbaren Energien oder Abwärme stammen
+
 Bezugsgrösse
 
 kW Anschlussleistung
 
 Beitragssatz
 
-Bis 500 kW: Fr. 4‘000 + Fr. 200/kW
-Über 500 kW: Fr. 54‘000 + 100/kW
+Bis 500 kW: Fr. 4’000 + Fr. 200/kW
+Über 500 kW: Fr. 54’000 + 100/kW
 Für kleine Anlagen mit einer Leistung unter 30 kW können individuelle Förderbeiträge festgelegt werden.
-Zusatzbeitrag Erstinstallation Wärmeverteilsystem: Fr. 3‘000 + Fr. 200/kW
 
 Nebenbedingung
 
-Der Förderbeitrag wird mit maximal 50 Wth installierter Nennleistung pro m2
-EBF bemessen.
-
-3
-
-Anhang 11 772.110
-
-Energieverordnung
+Der Förderbeitrag wird mit maximal 50 Wth installierter Nennleistung pro
+m2 EBF bemessen.
 
 6. Solarkollektoranlage
 
-HFM: M-08
+HFM: M-08 /
+IP-8
 
-Förderbeitrags-be- - Neuanlage oder Anlagenerweiterung (kein reiner Ersatz bestehender Solarkollektoranlage) auf bestehenden Gebäuden (Kollektoranlage nicht im Rahmen
-dingungen
-eines Neubaus installiert)
-- Förderberechtigt sind Kollektoren, die auf www.kollektorliste.ch aufgeführt
-sind (im Wesentlichen mit Label Solar Keymark, mit Prüfung EN 12975-1/-2
-oder EN 12975-1 resp. ISO 9806)
+Förderbeitragsbedingungen
+
+- Neuanlage oder Anlagenerweiterung (kein reiner Ersatz bestehender Solarkollektoranlage) auf bestehenden Gebäuden (Kollektoranlage nicht im Rahmen eines Neubaus installiert)
+- Die Kollektoren entsprechen den Anforderungen gemäss den «Erläuterungen
+zur kollektorliste.ch» 12/2021
 - Validierte Leistungsgarantie (VLG) von Swissolar/Energie Schweiz
 - Mindestens 2 kW thermische Kollektor-Nennleistung (bei Anlagenerweiterungen: mindestens 2 kW zusätzliche thermische Kollektor-Nennleistung)
 - Aktive Anlagenüberwachung gemäss Vorgaben Swissolar bei Anlagen ab
 20 kW thermische Kollektor-Nennleistung
-- Luftkollektoren, Heutrocknungs- und Schwimmbadheizungsanlagen sind nicht
-förderberechtigt
+- Luftkollektoren, Heutrocknungs- und Schwimmbadheizungsanlagen sind
+nicht förderberechtigt
+- Ab 70 kW thermischer Nennleistung:
+Anlage ist Teil einer Anlage für die Wärmeerzeugung mit erneuerbaren Energien, die eine Heizöl-, Erdgas- oder Elektroheizung ersetzt
+
 Bezugsgrösse
 
 kW thermische Nennleistung der Kollektoranlage
 
 Beitragssatz
 
-Grundbeitrag: Fr. 2'500 + Fr. 800/kW
+Grundbeitrag: Fr. 2’400 + Fr. 1’000/kW
+4
+
+Energieverordnung
+
+Anhang 11
 
 7. Wohnungslüftung mit Wärmerückgewinnung
-Förderbeitrags-bedingungen
+
+772.110
 
 HFM: M-09
 
-- Förderberechtigt sind Neuanlagen in bestehenden Gebäuden (Anlage nicht im
-Rahmen eines Neubaus installiert)
+Förderbeitragsbedingungen
+
+- Förderberechtigt sind Neuanlagen in bestehenden Gebäuden (Anlage nicht
+im Rahmen eines Neubaus installiert)
 - Nur Geräte mit Zuluft, Abluft und Wärmerückgewinnung
 - Sinnvoller Luftwechsel (z.B. 0,3 bis 0,6)
-- Rückwärmzahl von mindestens 70%
+- Rückwärmzahl von mindestens 70 %
 - Spezifische Ventilatorleistung ≤ 0.42 W/(m3/h)
 - Einhaltung der Anforderungen gemäss SIA-Merkblatt 2023
-- Investitionskosten mindestens Fr. 8‘000 pro Wohneinheit
+- Investitionskosten mindestens Fr. 8’000 pro Wohneinheit
 
 Bezugsgrösse
 
@@ -3813,62 +4087,67 @@ Anzahl Wohneinheiten
 
 Beitragssatz
 
-Pauschal Fr. 2‘400 pro Wohneinheit
+Pauschal Fr. 2’400 pro Wohneinheit
 
 8. Bonus Gebäudehülleneffizienz
 
-HFM: M-14
+IP-14
 
-Förderbeitrags-be- - Nur als Zusatzbeitrag für Gebäudesanierung mit Einzelmassnahmen gemäss
-dingungen
+Förderbeitragsbedingungen
+
+- Nur als Zusatzbeitrag für Gebäudesanierung mit Einzelmassnahmen gemäss
 Ziff. 1 dieses Anhangs.
-- Das Gebäude weist nach der Sanierung eine GEAK Effizienzklasse Gebäudehülle von B oder A auf.
+- Das Gebäude weist nach der Sanierung eine GEAK Effizienzklasse Gebäudehülle von C, B oder A auf.
 - GEAK Plus mit Beratungsbericht (falls nicht möglich: Grobanalyse mit Vorgehensempfehlung gemäss Pflichtenheft BFE).
+- Sanierungen, die während der letzten fünf Jahre vorgenommen wurden, können zur Gesamtinvestitionssumme des Projektes dazu gerechnet werden.
 
-4
-
-Anhang 11 772.110
-
-Energieverordnung
-
-- Sanierungen, die während der letzten fünf Jahre vorgenommen wurden, können
-zur Gesamtinvestitionssumme des Projektes dazu gerechnet werden.
 Bezugsgrösse
 
-m2 Gebäudehüllfläche
+m2 Energiebezugsfläche EBF
 
 Beitragssatz
 
+GEAK C:
+
+Fr. 30/m2 EBF
+
 GEAK B:
 
-Fr. 25/m2 Gebäudehüllfläche SIA
+Fr. 40/m2 EBF
 
 GEAK A:
 
-Fr. 50/m2 Gebäudehüllfläche SIA
+Fr. 50/m2 EBF
+
+Nebenbedingung
+
+Die Förderung darf gesamthaft 40 % der Gesamtinvestitionskosten nicht übersteigen. Dabei ist der Förderbeitrag der entsprechenden Basismassnahme M-01
+mitzuberücksichtigen.
 
 9. Neubau/Ersatzneubau Minergie-P®
 
 HFM: M-16
 
-Förderbeitrags-be- Standard Minergie-P® (mit oder ohne Zusatzzertifizierung Eco, mit oder ohne
-dingungen
+Förderbeitragsbedingungen
+
+Standard Minergie-P® (mit oder ohne Zusatzzertifizierung Eco, mit oder ohne
 Zusatzzertifizierung nach Minergie A)
+
 Bezugsgrösse
 
 Energiebezugsfläche EBF in m2
 
 Beitragssatz
 
-Für die ersten 1‘000 m2 EBF:
+Für die ersten 1’000 m2 EBF:
 
 Fr. 100/m2
 
-Ab 1‘000 m2 EBF:
+Ab 1’000 m2 EBF:
 
 Fr. 25/m2
 
-Zusatz ECO:
+Zusatz Eco:
 
 Fr. 5/m2
 
@@ -3876,31 +4155,42 @@ Bemerkungen
 
 Für alle Massnahmen, welche zur Erreichung des geforderten Standards nötig
 sind, werden keine zusätzlichen Förderbeiträge gewährt.
+5
+
+Energieverordnung
+
+Anhang 11
 
 10. Umfassende Gesamtsanierung mit Minergie-Zertifikat
-HFM: M-12
 (ohne Etappierung)
-Förderbeitragsbe- - Förderberechtigt sind Gebäude mit Baubewilligungsjahr vor 2000
-- Zertifikat Minergie, Minergie‐P (mit oder ohne Zusatzzertifizierung „Eco“,
-dingungen
-mit oder ohne Zusatzzertifizierung nach Minergie A)
+
+772.110
+
+HFM: M-12
+
+Förderbeitragsbedingungen
+
+- Förderberechtigt sind Gebäude mit Baubewilligungsjahr vor 2000
+- Zertifikat Minergie, Minergie‐P (mit oder ohne Zusatzzertifizierung Eco, mit
+oder ohne Zusatzzertifizierung nach Minergie A)
 - Eine Kombination mit Förderbeiträgen an Einzelbauteile (M‐01), Einzelanlagen (M‐02 bis M‐09) und Sanierung in Etappen (M‐10, M‐11) ist nicht
 möglich
+
 Bezugsgrösse
+
 Energiebezugsfläche EBF in m2
+
 Beitragssatz
 
+Erreichter Standard: Einfamilienhaus
+
 Beilagen
-
-Erreichter Standard:
-
-Einfamilienhaus
 
 Mehrfamilienhaus
 
 Nicht‐Wohnbau
 
-Minergie(‐A)
+Minergie (‐A)
 
 100 Fr./m2 EBF
 
@@ -3908,7 +4198,7 @@ Minergie(‐A)
 
 40 Fr./m2 EBF
 
-Minergie‐P(‐A)
+Minergie‐P (‐A)
 
 155 Fr./m2 EBF
 
@@ -3916,7 +4206,7 @@ Minergie‐P(‐A)
 
 65 Fr./m2 EBF
 
-Zusatzbeitrag „Eco“
+Zusatzbeitrag Eco
 
 5 Fr./m2 EBF
 
@@ -3927,8 +4217,10 @@ Zusatzbeitrag „Eco“
 Zertifikat
 
 11. Gebäudeenergieausweis GEAK-Plus
-Förderbeitrags-be- Eine förderberechtigte Massnahme aus dem Beratungsbericht umgesetzt
-dingungen
+Förderbeitragsbedingungen
+
+Eine förderberechtigte Massnahme aus dem Beratungsbericht umgesetzt
+
 Bezugsgrösse
 
 Gebäude
@@ -3937,17 +4229,11 @@ Beitragssatz
 
 EFH:
 
-Fr. 1‘000
+Fr. 1’000
 
 MFH, Verwaltung, Schule:
 
-Fr. 1‘500
-
-5
-
-Anhang 11 772.110
-
-Energieverordnung
+Fr. 1’500
 
 Beilagen
 
@@ -3967,15 +4253,29 @@ gemäss § 7 der Verordnung zum Energiegesetz besteht
 - Bei einer frühzeitigen Kündigung der Zielvereinbarung müssen erhaltene
 Beiträge rückerstattet werden
 Betriebsstätte
-40 % der jährlichen Mitgliederbeiträge, maximal Fr. 2‘000/a
+40 % der jährlichen Mitgliederbeiträge, maximal Fr. 2’000/a
 Rechnungskopie der Beitragszahlung
 
-13. Neubau/Erweiterung Wärmenetz,
+6
+
+Energieverordnung
+
+Anhang 11
+
+13. Neubau/Erweiterung Wärmenetz, Neubau/Erweiterung
+Wärmeerzeugungsanlage
+Förderbeitragsbedingungen
+
+Bezugsgrösse
+
+Beitragssatz
+
+772.110
+
 HFM: M-18
-Neubau/Erweiterung Wärmeerzeugungsanlage
-Förderbeitragsbe- - Grundvoraussetzungen für die Förderberechtigung:
-1. Aufgrund des Netzneubaus/der Netzerweiterung (Wärmenetz, Anergiedingungen
-netz) oder des Neubaus/Erweiterung von Wärmeerzeugungsanlagen
+
+- Grundvoraussetzungen für die Förderberechtigung:
+1. Aufgrund des Netzneubaus/der Netzerweiterung (Wärmenetz, Anergienetz) oder des Neubaus/Erweiterung von Wärmeerzeugungsanlagen
 (Holzheizwerk, Wärmepumpe, Solarkollektoranlage etc.) wird gegenüber
 dem Zustand vor der Umsetzung zusätzlich Wärme aus erneuerbaren
 Energien oder Abwärme verteilt (reine Ersatzanlagen ohne Erweiterung
@@ -3988,36 +4288,66 @@ und Warmwasser eingesetzt (Prozesswärme ist nicht förderberechtigt).
 ausschliesslich die Wärmeproduktion aus Anlagen mit Stromproduktion, die
 über die energetischen Mindestanforderungen der KEV hinausgeht (projektspezifisch nachzuweisen)
 - Wärmenetzbetreiber stellt dem Kanton die notwendigen Angaben zur Vermeidung von Doppelzählungen zur Verfügung
-Bezugsgrösse
 Die Bezugsgrösse in MWh/Jahr (Planungswert gemäss Anlagenauslegung) ist
 durch den Wärmenetzbetreiber zu bestimmen und nachvollziehbar zu dokumentieren:
 - Neubau/Erweiterung Wärmenetz: Wärme aus erneuerbaren Energien oder
 Abwärme, die an Bauten geliefert wird (netto, exkl. Netzverluste), in denen
-der Wärmenetzanschluss eine bestehende Öl, Gas oder Elektroheizung ersetzt
+der Wärmenetzanschluss eine bestehende Öl-, Gas- oder Elektroheizung ersetzt
 - Neubau/Erweiterung Wärmeerzeugungszentrale: Gegenüber dem Zustand
 vor Neubau/Erweiterung der Wärmeerzeugungszentrale zusätzlich an bestehende Bauten gelieferte Wärme (netto, exkl. Netzverluste) aus erneuerbaren
 Energien oder Abwärme
-Beitragssatz
 Neubau/Erweiterung Wärme- /Anergienetz:
 Fr. 40/(MWh/Jahr)
 Neubau/Erweiterung Wärmeerzeugungsanlage:
-Sole/Wasser-, Wasser/Wasser-Wärmepumpe
->200 kW:
-6
-
-Anhang 11 772.110
-
-Energieverordnung
-
+Sole/Wasser-, Wasser/Wasser-Wärmepumpe > 70 kW:
 Fr. 245 /(MWh/Jahr)
 Automatische Holzfeuerung > 300 kW:
 Fr. 80 /(MWh/Jahr)
+
 Nebenbedingung
 
 Diese Regelung gilt nicht für das Fernwärmenetz der IWB und das Netz der Wärmeverbund Riehen AG.
-Ab Beiträgen von Fr. 300‘000 kann das Amt für Umwelt und Energie individuelle Förderbeiträge festlegen.
+Ab Beiträgen von Fr. 300’000 kann das Amt für Umwelt und Energie individuelle Förderbeiträge festlegen.
 
 7
+
+Energieverordnung
+
+Anhang 11
+
+14. Ersatz von dezentralen elektrischen Widerstandsheizungen oder
+dezentralen fossilen Heizungen
+
+772.110
+
+IP-19
+
+Bezugsgrösse
+
+- Ersatz einer bestehenden, dezentralen elektrischen Widerstandsheizung oder
+dezentralen fossilen Heizung ohne hydraulisches Wärmeverteilsystem durch
+eine mit erneuerbaren Energien betriebene Hauptheizung mit einem hydraulischen Wärmeverteilsystem.
+- Die bestehende elektrische Widerstandsheizung oder dezentrale fossile Heizung war für die Bereitstellung der nötigen Heizleistung zum Erreichen der
+Standard-Raumtemperatur nach Norm SIA 384.201 unerlässlich und hat
+> 50 % des jährlichen Heizwärmebedarfs bereitgestellt (Hauptheizung).
+- Alle dezentralen elektrischen Widerstandsheizungen oder fossil betriebenen
+Heizungen im Gebäude werden ersetzt. Davon ausgenommen sind Handtuchradiatoren.
+- Ist der Ausbau einer elektrischen Fussbodenheizung nicht möglich oder unverhältnismässig, ist diese dauerhaft von der Stromversorgung zu trennen.
+m² Energiebezugsfläche EBF des neuen hydraulischen Wärmeverteilsystems
+
+Beitragssatz
+
+Der Fördersatz bis 250 m² beträgt pauschal Fr. 15’000.
+
+Förderbeitragsbedingungen
+
+Der Fördersatz ab 250 m² beträgt Fr. 60 pro m² EBF.
+Nebenbedingung
+
+Eine Zusatzförderung mit anderen Massnahmen gemäss dieser Verordnung ist
+zulässig.
+
+8
 
 Energieverordnung
 
