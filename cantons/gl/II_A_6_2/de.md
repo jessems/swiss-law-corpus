@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/6/2"
 title: "Personalverordnung"
 lang: "de"
-version: "2024-06-01"
-source: "https://www.lexfind.ch/tolv/242873/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249143/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7508"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 II A/6/2
 Personalverordnung
 (PV)
-Vom 6. Juli 2017 (Stand 1. Juni 2024)
+Vom 6. Juli 2017 (Stand 1. Januar 2025)
 
 Der Regierungsrat,
 gestützt auf das Personalgesetz1) und die Lohnverordnung2),
@@ -200,9 +200,9 @@ Art. 10
 Feriendauer
 
 Der jährliche Ferienanspruch der Angestellten beträgt:
-a.
+a. *
 bis und mit Alter 49 und für Lernende:
-25 Tage;
+26 Tage;
 b.
 ab Alter 50 bis und mit Alter 59:
 27 Tage;
@@ -3410,6 +3410,16 @@ eingefügt
 
 SBE 2024 08
 
+13.08.2024
+
+01.01.2025
+
+Art. 10 Abs. 1, a.
+
+geändert
+
+SBE 2024 30
+
 43
 
 II A/6/2
@@ -3444,6 +3454,16 @@ Art. 8 Abs. 3
 geändert
 
 SBE 2024 06
+
+Art. 10 Abs. 1, a.
+
+13.08.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 30
 
 Art. 12 Abs. 2
 
@@ -3775,16 +3795,7 @@ umbenannt
 
 SBE 2024 06
 
-20.02.2024
-
-01.03.2024
-
-umbenannt
-
-SBE 2024 06
-
 sums"
-Art. 58 Abs. 1, Tabelle, "Lohn in Prozenten des Pensums"
 
 44
 
@@ -3800,6 +3811,14 @@ Inkrafttreten
 SBE Fundstelle
 
 Art. 58 Abs. 1, Tabelle, "Lohn in Prozenten des Pen-
+
+20.02.2024
+
+01.03.2024
+
+umbenannt
+
+SBE 2024 06
 
 20.02.2024
 
@@ -4167,6 +4186,23 @@ geändert
 
 SBE 2024 06
 
+sums"
+Art. 58 Abs. 1, Tabelle, "Lohn in Prozenten des Pensums"
+Art. 58 Abs. 1, Tabelle, "Lohn in Prozenten des Pensums"
+
+45
+
+II A/6/2
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 114 Abs. 2
 
 20.02.2024
@@ -4186,22 +4222,6 @@ Titel 4a.
 eingefügt
 
 SBE 2024 06
-
-sums"
-Art. 58 Abs. 1, Tabelle, "Lohn in Prozenten des Pensums"
-
-45
-
-II A/6/2
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 114a
 
