@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordinanza 1 dell' 11 agosto 1999 sull'asilo relativa a questioni procedurali (Ordinanza 1 sull'asilo, OAsi 1)"
 short: "OAsi 1"
 lang: "it"
-version: "2024-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20240621/it/xml/fedlex-data-admin-ch-eli-cc-1999-359-20240621-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1999-359-20250101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza 1<br>sull’asilo relativa a questioni procedurali
 
 (Ordinanza 1 sull’asilo, OAsi 1)
 
-dell’11 agosto 1999 (Stato 21 giugno 2024)
+dell’11 agosto 1999 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -130,7 +130,7 @@ Se esistono indizi concreti di persecuzione di natura sessuale, o se la situazio
 
 <sup>2quater</sup> Per il richiedente l’asilo minorenne non accompagnato, dopo l’attribuzione al Cantone è designato un curatore o un tutore. Se la designazione non può essere operata subito, l’autorità cantonale competente nomina immediatamente una persona di fiducia per la durata della procedura d’asilo o d’allontanamento, ma al massimo fino alla nomina di un curatore o di un tutore oppure fino al raggiungimento della maggiore età.[^27]
 
-<sup>2quinques</sup> Se il richiedente l’asilo minorenne non accompagnato non risiede più in un centro della Confederazione e non è stato attribuito a un Cantone, la nomina della persona di fiducia è retta dal capoverso 2<sup>quater</sup>. La durata dell’attività della persona di fiducia è retta dal capoverso 2<sup>bis</sup> per la procedura Dublino e dal capoverso 2<sup>quater</sup> per la procedura celere.[^28]
+<sup>2quinquies</sup> Se il richiedente l’asilo minorenne non accompagnato non risiede più in un centro della Confederazione e non è stato attribuito a un Cantone, la nomina della persona di fiducia è retta dal capoverso 2<sup>quater</sup>. La durata dell’attività della persona di fiducia è retta dal capoverso 2<sup>bis</sup> per la procedura Dublino e dal capoverso 2<sup>quater</sup> per la procedura celere.[^28]
 
 <sup>3</sup>
 
@@ -657,9 +657,7 @@ I consultori giuridici e la SEM si scambiano regolarmente informazioni, in parti
 
 ###### Art. 53[^138] Requisiti per il gratuito patrocinio nella procedura di ricorso (art. 102m cpv. 3 LAsi)
 
-<sup>Le persone di cui all’articolo 102</sup>
-
-*<sup>m</sup>*<sup>capoverso 3 possono essere ammesse a fornire il gratuito patrocinio in particolare se:</sup>
+Le persone di cui all’articolo 102*m* capoverso 3 possono essere ammesse a fornire il gratuito patrocinio in particolare se:
 
 - a. hanno l’esercizio dei diritti civili;
 - b. non sono oggetto di attestati di carenza di beni e di condanne penali incompatibili con la rappresentanza legale;
@@ -758,11 +756,11 @@ Allegato 3
 | Argovia | 8,1 | Nidvaldo | 0,5 |
 | Appenzello Esterno | 0,6 | Obvaldo | 0,4 |
 | Appenzello Interno | 0,2 | Sciaffusa | 1,0 |
-| Basilea Campagna | 3,4 | Svitto | 1,9 |
+| Basilea Campagna | 3,3 | Svitto | 1,9 |
 | Basilea Città | 2,2 | Soletta | 3,2 |
 | Berna | 11,9 | San Gallo | 6,0 |
 | Friburgo | 3,8 | Ticino | 4,0 |
-| Ginevra | 5,8 | Turgovia | 3,3 |
+| Ginevra | 5,9 | Turgovia | 3,3 |
 | Glarona | 0,5 | Uri | 0,4 |
 | Grigioni | 2,3 | Vaud | 9,4 |
 | Giura | 0,8 | Vallese | 4,1 |
@@ -770,155 +768,155 @@ Allegato 3
 | Neuchâtel | 2,0 | Zurigo | 17,9 |
 
 [^1]: RS 142.31
-[^2]: Nuova espr. giusta il n. I 4 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421). Di detta mod. é tenuto conto in tutto il presente testo.
-[^3]: Nuovo testo giusta il n. I 4 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^4]: Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1873).
-[^5]: Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
+[^2]: Nuova espr. giusta la cifra I n. 4 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421). Di detta mod. é tenuto conto in tutto il presente testo.
+[^3]: Nuovo testo giusta la cifra I n. 4 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^4]: Nuovo testo giusta la cifra I dell’O del 12 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1873).
+[^5]: Nuovo testo giusta la cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
 [^6]: RS 210
-[^7]: Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
+[^7]: Nuovo testo giusta la dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
 [^8]: Regolamento (UE) 604/2013 del Parlamento europeo e del Consiglio, del 26 giu. 2013, che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale presentata in uno degli Stati membri da un cittadino di un Paese terzo o da un apolide (rifusione), nella versione della GU L 180 del 29.6.2013, pag. 31.
-[^9]: Introdotto dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^10]: Introdotto dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^11]: Introdotto dal n. I dell’O del 12 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1873).
+[^9]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^10]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^11]: Introdotto dalla cifra I dell’O del 12 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1873).
 [^12]: Originario art. 2.
-[^13]: Espr. introdotta dal n. I 4 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421). Di detta mod. é tenuto conto in tutto il presente testo.
-[^14]: Introdotto dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^15]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^16]: Introdotto dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^17]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^18]: Nuovo testo giusta il n. I 3 dell’O del 15 nov. 2006 sugli adeguamenti nel settore della migrazione in relazione alla L sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2006 4869).
-[^19]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^20]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
-[^21]: Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
-[^22]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^13]: Espr. introdotta dalla cifra I n. 4 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421). Di detta mod. é tenuto conto in tutto il presente testo.
+[^14]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^15]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^16]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^17]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^18]: Nuovo testo giusta la dalla cifra I n. 3 dell’O del 15 nov. 2006 sugli adeguamenti nel settore della migrazione in relazione alla L sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2006 4869).
+[^19]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^20]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
+[^21]: Nuovo testo giusta la dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
+[^22]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^23]: RS 142.20
 [^24]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
-[^25]: Introdotto dal n. I 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac (RU 2015 1849). Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^26]: Introdotto dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^27]: Introdotto dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^28]: Introdotto dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^29]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^30]: Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
+[^25]: Introdotto dalla dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac (RU 2015 1849). Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^26]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^27]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^28]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^29]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^30]: Nuovo testo giusta la dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
 [^31]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
-[^32]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5347).
-[^33]: Introdotto dal n. I 1 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti (RU 2006 4739). Abrogato dal n. I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
-[^34]: Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
-[^35]: Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
-[^36]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5347).
-[^37]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5347).
+[^32]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5347).
+[^33]: Introdotto dalla cifra I 1 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti (RU 2006 4739). Abrogato dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
+[^34]: Introdotto dalla cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
+[^35]: Introdotto dalla cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
+[^36]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5347).
+[^37]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5347).
 [^38]: RS 172.041.1
-[^39]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^40]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^41]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^42]: Abrogati dal n. I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
-[^43]: Abrogato dal n. I 4 dell’O del 22 ott. 2008 (Schengen/Dublino), con effetto dal 12 dic. 2008 (RU 2008 5421).
-[^44]: Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
-[^45]: Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
+[^39]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^40]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^41]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^42]: Abrogati dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
+[^43]: Abrogato dalla dalla cifra I n. 4 dell’O del 22 ott. 2008 (Schengen/Dublino), con effetto dal 12 dic. 2008 (RU 2008 5421).
+[^44]: Introdotto dalla cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
+[^45]: Nuovo testo giusta la dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
 [^46]: Cfr. nota a piè di pagina relativa all’art. 1a lett. e.
-[^47]: Nuovo testo giusta il n. I 4 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^48]: Introdotto dal n. I 4 dell’O del 22 ott. 2008 (Schengen/Dublino (RU 2008 5421). Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
-[^49]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
-[^50]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^51]: Introdotto dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^52]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^53]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^54]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^47]: Nuovo testo giusta la cifra I n. 4 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^48]: Introdotto dalla cifra I n. 4 dell’O del 22 ott. 2008 (Schengen/Dublino (RU 2008 5421). Nuovo testo giusta la dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
+[^49]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
+[^50]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^51]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^52]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^53]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^54]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^55]: RS 142.20
-[^56]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^57]: Introdotto dal n. I dell’O del 24 ott. 2007 (RU 2007 5577). Abrogato dal n. I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
-[^58]: Introdotti dal n. I dell’O del 4 set. 2013 (RU 2013 3065). Abrogati dal n. I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
-[^59]: Nuovo testo giusta il n. I dell’O 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 913).
-[^60]: Abrogato dal n. I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
-[^61]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
-[^62]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^63]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^64]: Abrogato dal n. I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
-[^65]: Introdotto dal n. I dell’O del 13 dic. 2013 (RU 2013 5347). Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^56]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^57]: Introdotto dalla cifra I dell’O del 24 ott. 2007 (RU 2007 5577). Abrogato dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
+[^58]: Introdotti dalla cifra I dell’O del 4 set. 2013 (RU 2013 3065). Abrogati dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
+[^59]: Nuovo testo giusta la cifra I dell’O 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 913).
+[^60]: Abrogato dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
+[^61]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
+[^62]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^63]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^64]: Abrogato dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
+[^65]: Introdotto dalla cifra I dell’O del 13 dic. 2013 (RU 2013 5347). Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^66]: RS 818.101
-[^67]: Introdotto dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^67]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^68]: Correzione del 21 giu. 2024 (RU 2024 296).
-[^69]: Introdotto dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^70]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^71]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^72]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^73]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^74]: Introdotto dal n. I dell’O del 24 ott. 2007 (RU 2007 5577). Abrogato dal n. I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
-[^75]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^76]: Abrogati dal n. I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
-[^77]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^78]: Nuovo testo giusta il n. II 4 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^79]: Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1873).
-[^80]: Introdotto dal n. I dell’O del 24 ott. 2007 (RU 2007 5577). Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 1° feb. 2014 (RU 2013 5347).
-[^81]: Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
-[^82]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5347).
-[^83]: Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 1° feb. 2014 (RU 2013 5347).
-[^84]: Introdotto dal n. I 4 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^85]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5347).
+[^69]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^70]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^71]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^72]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^73]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^74]: Introdotto dalla cifra I dell’O del 24 ott. 2007 (RU 2007 5577). Abrogato dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
+[^75]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^76]: Abrogati dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
+[^77]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^78]: Nuovo testo giusta la cifra II n. 4 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^79]: Nuovo testo giusta la cifra I dell’O del 12 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1873).
+[^80]: Introdotto dalla cifra I dell’O del 24 ott. 2007 (RU 2007 5577). Abrogato dalla cifra I dell’O del 13 dic. 2013, con effetto dal 1° feb. 2014 (RU 2013 5347).
+[^81]: Introdotto dalla cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
+[^82]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5347).
+[^83]: Abrogato dalla cifra I dell’O del 13 dic. 2013, con effetto dal 1° feb. 2014 (RU 2013 5347).
+[^84]: Introdotto dalla dalla cifra I n. 4 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^85]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5347).
 [^86]: Cfr. nota a piè di pagina relativa all’art. 1a lett. e.
-[^87]: Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
+[^87]: Nuovo testo giusta la dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
 [^88]: Regolamento (CE) 1560/2003 della Commissione, del 2 set. 2003, recante modalità di applicazione del regolamento (CE) 343/2003 del Consiglio che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda d’asilo presentata in uno degli Stati membri da un cittadino di un Paese terzo; GU L 222 del 5.9.2003, pag. 3; modificato da ultimo dal regolamento (UE) 118/2014, GU L 39 del 8.2.2014, pag. 1.
-[^89]: Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
-[^90]: Introdotto dal n. I 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
-[^91]: Introdotto dal n. I 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
+[^89]: Nuovo testo giusta la dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
+[^90]: Introdotto dalla dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
+[^91]: Introdotto dalla dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
 [^92]: Direttiva 2001/40/CE del Consiglio, del 28 mag. 2001, relativa al riconoscimento reciproco delle decisioni di allontanamento dei cittadini di paesi terzi, versione della GU L 149 del 2.6.2001, pag. 34.
 [^93]: Decisione 2004/191/CE del Consiglio, del 23 feb. 2004, che definisce i criteri e le modalità pratiche per la compensazione degli squilibri finanziari risultanti dall’applicazione della direttiva 2001/40/CE del Consiglio relativa al riconoscimento reciproco delle decisioni di allontanamento dei cittadini di paesi terzi, versione della GU L 60 del 27.2.2004, pag. 55.
 [^94]: Nuovo testo giusta l’all. n. 3 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
-[^95]: Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5577).
-[^96]: Nuovo testo giusta il n. I 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^97]: Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
-[^98]: Nuovo testo giusta il n. I 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^95]: Abrogato dalla cifra I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5577).
+[^96]: Nuovo testo giusta la cifra I n. 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^97]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
+[^98]: Nuovo testo giusta la cifra I n. 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 [^99]: RS 101
 [^100]: RS 142.20
-[^101]: Introdotta dal n. I 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^101]: Introdotta dalla dalla cifra I n. 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 [^102]: RS 311.0
 [^103]: RS 321.0
-[^104]: Introdotto dal n. I 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^105]: Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5577).
-[^106]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^104]: Introdotto dalla dalla cifra I n. 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^105]: Abrogato dalla cifra I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5577).
+[^106]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^107]: RS 142.312
 [^108]: RS 142.281
-[^109]: Introdotto dal n. I 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria (RU 2017 563). Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^110]: Introdotto dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^111]: Nuovo testo giusta il n. I 5 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
-[^112]: Nuovo testo giusta il n. I 3 dell’O del 15 nov. 2006 sugli adeguamenti nel settore della migrazione in relazione alla L sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2006 4869).
-[^113]: Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 1° feb. 2014 (RU 2013 5347).
-[^114]: Abrogato dal n. I 1 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti, con effetto dal 1° gen. 2007 (RU 2006 4739).
-[^115]: Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5577).
-[^116]: Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5577).
-[^117]: Abrogato dal n. I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
-[^118]: Nuovo testo giusta il n. I 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^119]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^109]: Introdotto dalla dalla cifra I n. 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria (RU 2017 563). Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^110]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^111]: Nuovo testo giusta la cifra I n. 5 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+[^112]: Nuovo testo giusta la dalla cifra I n. 3 dell’O del 15 nov. 2006 sugli adeguamenti nel settore della migrazione in relazione alla L sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2006 4869).
+[^113]: Abrogato dalla cifra I dell’O del 13 dic. 2013, con effetto dal 1° feb. 2014 (RU 2013 5347).
+[^114]: Abrogato dalla cifra I n. 1 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti, con effetto dal 1° gen. 2007 (RU 2006 4739).
+[^115]: Abrogato dalla cifra I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5577).
+[^116]: Abrogato dalla cifra I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5577).
+[^117]: Abrogato dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
+[^118]: Nuovo testo giusta la cifra I n. 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^119]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^120]: Nuovo testo giusta l’all. n. 3 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
 [^121]: RS 142.20
-[^122]: Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
-[^123]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^124]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^125]: Originario avanti art. 53. Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^126]: Introdotta dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^127]: Introdotta dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^128]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
+[^122]: Nuovo testo giusta la dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
+[^123]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^124]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^125]: Originario avanti art. 53. Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^126]: Introdotta dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^127]: Introdotta dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^128]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
 [^129]: Regolamento (UE) 2019/1896 del Parlamento europeo e del Consiglio, del 13 novembre 2019, relativo alla guardia di frontiera e costiera europea e che abroga i regolamenti (UE) n. 1052/2013 e (UE) 2016/1624, versione della GU L 295 del 14.11.2019, pag. 1.
 [^130]: Carta dei diritti fondamentali dell’Unione europea, GU C 326 del 26.10.2012, pag. 391.
-[^131]: Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
-[^132]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
+[^131]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
+[^132]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
 [^133]: Cfr. nota a piè di pagina relativa all’art. 52abis cpv. 2.
-[^134]: Introdotta dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^135]: Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
-[^136]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
-[^137]: Introdotta dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^138]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^139]: Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
+[^134]: Introdotta dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^135]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
+[^136]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
+[^137]: Introdotta dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^138]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^139]: Introdotto dalla cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
 [^140]: [RU 1991 1138, 1992 1618, 1995 5043, 1997 2775]
-[^141]: Introdotto dal n. I dell’O del 4 set. 2013 (RU 2013 3065). Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^141]: Introdotto dalla cifra I dell’O del 4 set. 2013 (RU 2013 3065). Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^142]: RU 2008 5421
 [^143]: Introdotto dall’all. n. 3 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
-[^144]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
-[^145]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
+[^144]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
+[^145]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
 [^146]: RU 2013 3065
-[^147]: Introdotto dal n. I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
-[^148]: Introdotto dal n. I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
+[^147]: Introdotto dalla cifra I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
+[^148]: Introdotto dalla cifra I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
 [^149]: RU 2000 64
-[^150]: Nuova espr. giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^150]: Nuova espr. giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^151]: RS 0.142.392.68
 [^152]: RS 0.362.32
 [^153]: RS 0.142.393.141
