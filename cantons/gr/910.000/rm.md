@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "910.000"
 title: "Gesetz über die Erhaltung und Förderung der Landwirtschaft"
 lang: "rm"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/245079/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249243/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7829"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha per mantegnair e promover l'agricultura
 (lescha d'agricultura)
-dals 25-09-1994 (versiun dals 01-12-2012)
+dals 25-09-1994 (versiun dals 01-01-2025)
 
 acceptada dal pievel ils 25 da settember 19941)
 
@@ -344,7 +344,7 @@ public u tar in'organisaziun privata cun cumpetenzas suveranas, po vegnir fatg r
 administrativ tar il departament cumpetent.
 2
 Cunter decisiuns e cunter disposiziuns dal departament po vegnir fatg recurs tar la
-dretgira administrativa.
+Dretgira superiura. *
 3
 Resalvadas restan disposiziuns dal dretg federal e chantunal davart meds legals
 spezials e davart proceduras.
@@ -547,6 +547,7 @@ Conclus
 16-06-2010
 16-06-2010
 25-09-2012
+14-06-2022
 
 Entrada en vigur
 01-01-1995
@@ -572,6 +573,7 @@ Entrada en vigur
 01-01-2011
 01-01-2011
 01-12-2012
+01-01-2025
 
 Element
 relasch
@@ -597,6 +599,7 @@ Art. 15
 Art. 30
 Art. 34 al. 2
 Art. 25 al. 2
+Art. 29 al. 2
 
 Modificaziun
 emprima versiun
@@ -622,6 +625,7 @@ aboliziun
 revisiun totala
 midada
 midada
+midada
 
 Publicaziun en la CUL
 2006, 3327
@@ -631,7 +635,7 @@ Publicaziun en la CUL
 2007, 2007
 2010, 2414
 2010, 2414
--
+2023-008
 
 11
 
@@ -659,6 +663,7 @@ Art. 24
 Art. 25 al. 2
 Art. 28 al. 1
 Art. 29
+Art. 29 al. 2
 Art. 29a
 Art. 30
 Art. 34 al. 2
@@ -686,6 +691,7 @@ Conclus
 25-09-2012
 31-08-2006
 31-08-2006
+14-06-2022
 31-08-2006
 16-06-2010
 16-06-2010
@@ -711,6 +717,7 @@ Entrada en vigur
 01-12-2012
 01-01-2007
 01-01-2007
+01-01-2025
 01-01-2007
 01-01-2011
 01-01-2011
@@ -736,6 +743,7 @@ revisiun totala
 midada
 midada
 revisiun totala
+midada
 integraziun
 revisiun totala
 midada
@@ -745,6 +753,7 @@ Publicaziun en la CUL
 2007, 2007
 2006, 3327
 2006, 3327
+2023-008
 2006, 3327
 2010, 2414
 2010, 2414
