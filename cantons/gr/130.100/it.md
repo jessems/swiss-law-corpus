@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "130.100"
 title: "Bürgerrechtsgesetz des Kantons Graubünden"
 lang: "it"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/242112/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249159/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9553"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 130.100
 
 Legge sulla cittadinanza del Cantone dei Grigioni (LCCit)
-del 13 giugno 2017 (stato 1 luglio 2018)
+del 13 giugno 2017 (stato 1 gennaio 2025)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visto l'art. 31 cpv. 1 della Costituzione cantonale2),
@@ -326,10 +326,10 @@ Protezione giuridica
 Le decisioni negative devono essere motivate.
 2
 Le decisioni del comune patriziale possono essere impugnate mediante ricorso al
-Tribunale amministrativo.
+Tribunale d'appello. *
 3
 Le decisioni dell'Ufficio cantonale o del Dipartimento competente possono essere
-impugnate mediante ricorso amministrativo. Le decisioni del Governo possono essere impugnate mediante ricorso al Tribunale amministrativo.
+impugnate mediante ricorso amministrativo. Le decisioni del Governo possono essere impugnate mediante ricorso al Tribunale d'appello. *
 
 5. Disposizioni finali
 Art. 27
@@ -358,24 +358,34 @@ Tabella modifiche - Secondo decisione
 Decisione
 13.06.2017
 17.10.2017
+14.06.2022
+14.06.2022
 
 8
 
 Entrata in vigore
 01.01.2018
 01.07.2018
+01.01.2025
+01.01.2025
 
 Elemento
 atto normativo
 Art. 3 cpv. 3
+Art. 26 cpv. 2
+Art. 26 cpv. 3
 
 Cambiamento
 prima versione
+modifica
+modifica
 modifica
 
 Rimando AGS
 2017-045
 2018-002
+2023-008
+2023-008
 
 130.100
 
@@ -383,21 +393,31 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 3 cpv. 3
+Art. 26 cpv. 2
+Art. 26 cpv. 3
 
 Decisione
 13.06.2017
 17.10.2017
+14.06.2022
+14.06.2022
 
 Entrata in vigore
 01.01.2018
 01.07.2018
+01.01.2025
+01.01.2025
 
 Cambiamento
 prima versione
+modifica
+modifica
 modifica
 
 Rimando AGS
 2017-045
 2018-002
+2023-008
+2023-008
 
 9
