@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.420"
 title: "Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den Kanton Basel-Stadt"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/240637/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249105/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2837"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
 
 Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den
 Kanton Basel-Stadt
-Vom 12. Dezember 1995 (Stand 1. Juli 2024)
+Vom 12. Dezember 1995 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Stadt erlässt,
 1. gestützt auf Art. 35 Abs. 2 lit. k und Art. 39 Abs. 3 des Bundesgesetzes über die Krankenversi cherung (KVG) vom 18. März 1994 1) sowie § 6 der Verordnung über die Krankenversicherung im
 Kanton Basel-Stadt (KVO) vom 7. November 1995 2), die Liste der Pflegeheime für den Kanton BaselStadt gemäss Anhang.
@@ -77,6 +77,16 @@ Name und Inhalt geändert
 
 KB 22.06.2024
 
+17.12.2024
+
+01.01.2025
+
+Anhang 1
+
+Inhalt geändert
+
+KB 21.12.2024
+
 2
 
 834.420
@@ -113,6 +123,16 @@ Anhang 1
 Name und Inhalt geändert
 
 KB 22.06.2024
+
+Anhang 1
+
+17.12.2024
+
+01.01.2025
+
+Inhalt geändert
+
+KB 21.12.2024
 
 3
 
@@ -207,7 +227,7 @@ Pflegeheim
 Plätze in Pflegewohngruppen
 
 Anhang
-Liste der Pflegeheime für den Kanton Basel-Stadt 2024 (Stand 1. Juli 2024) 1)
+Liste der Pflegeheime für den Kanton Basel-Stadt 2025 (Stand 1. Januar 2025) 1)
 
 15
 
@@ -217,7 +237,7 @@ Liste der Pflegeheime für den Kanton Basel-Stadt 2024 (Stand 1. Juli 2024) 1)
 
 2
 
-Fassung vom 18. Juni 2024, in Kraft seit 1. Juli 2024 (KB 22.06.2024)
+Fassung vom 17. Dezember 2024, in Kraft seit 1. Januar 2025 (KB 21.12.2024)
 Zusätzliche 30 Pflegeplätze sind auf der Pflegeheimliste Basel-Landschaft aufgeführt.
 
 1
@@ -270,7 +290,7 @@ Rebgasse 16
 
 65
 
-34
+35
 
 Casavita Hasenbrunnen
 
@@ -319,9 +339,7 @@ Pflegeheimliste: RRB
 
 8
 
-24
-
-7
+30
 
 4
 
@@ -354,7 +372,7 @@ Dandelion
 Sperrstrasse 100
 4057 Basel
 
-65
+63
 
 Kommunität Diakonissenhaus
 Riehen
@@ -362,9 +380,9 @@ Riehen
 Schützengasse 51
 4125 Riehen
 
-10
+12
 
-10
+12
 
 Dominikushaus
 
@@ -375,7 +393,7 @@ Immenbachstrasse 17
 
 51
 
-62
+60
 
 Entlastungsplätze
 
@@ -517,7 +535,7 @@ Marienhaus
 Horburgstrasse 54
 4057 Basel
 
-111
+107
 
 77
 
@@ -590,17 +608,17 @@ Pflegeheimliste: RRB
 
 4
 
-34
+30
 
 24
 
-72
+73
 
 25
 
 11
 
-2
+1
 
 2
 
@@ -613,9 +631,9 @@ Plätze in Demenzabteilungen
 Chrischonarain 131
 4126 Bettingen
 
-38
+37
 
-36
+35
 
 2
 
@@ -627,7 +645,7 @@ Dorfstrasse 38
 
 61
 
-50
+60
 
 Alters- und Pflegeheim
 St. Elisabethenheim
@@ -656,8 +674,6 @@ Sternengasse 27
 58
 
 58
-
-10
 
 Nichttarifplätze
 
@@ -702,34 +718,6 @@ Pflegeheimliste: RRB
 
 6
 
-Entlastungsplätze
-
-Suchtplätze
-
-Psychiatrieplätze
-
-Plätze in Demenzabteilungen
-
-psychogeriatrische Plätze
-
-Plätze in Pflegewohngruppen
-
-allgemeine Pflegeheimplätze
-
-Plätze Total
-
-Adresse
-
-Pflegeheim
-
-Nichttarifplätze
-
-Anhang 834.420
-
-Pflegeheimliste: RRB
-
-Sternenhof Laufenstrasse
-
 Laufenstrasse 46
 4053 Basel
 
@@ -756,17 +744,15 @@ Meret Oppenheim-Str.62
 
 28
 
-28
-
 Tertianum AG
 Residenz St. Jakob-Park
 
 St. Jakobs-Strasse 395
 4052 Basel
 
-29
+24
 
-29
+4
 
 Wendelin
 
@@ -775,15 +761,46 @@ Inzlingerstrasse 50
 
 84
 
+83
+
+Entlastungsplätze
+
+Suchtplätze
+
+Psychiatrieplätze
+
+Plätze in Demenzabteilungen
+
+psychogeriatrische Plätze
+
+Plätze in Pflegewohngruppen
+
+allgemeine Pflegeheimplätze
+
+Plätze Total
+
+Adresse
+
+Pflegeheim
+Sternenhof Laufenstrasse
+
+Nichttarifplätze
+
+Anhang 834.420
+
+Pflegeheimliste: RRB
+
 24
 
 20
 
 33
 
-83
-
 7
+
+28
+
+20
 
 1
 
@@ -793,14 +810,11 @@ Plätze Total
 
 allgemeine Pflegeheimplätze
 
-Plätze in Pflegewohngruppen
-
 Alterszentrum Wiesendamm
 Wiesendamm 20 / 22
 4057 Basel
-64
-57
-7
+55
+55
 
 Alterszentrum Zum Wasserturm
 Giornicostrasse 144
@@ -808,9 +822,12 @@ Giornicostrasse 144
 42
 42
 
-Total
-3021
-2221
+3002
+2235
+
+Plätze in Pflegewohngruppen
+
+psychogeriatrische Plätze
 
 Plätze in Demenzabteilungen
 
@@ -819,10 +836,7 @@ Suchtplätze
 Entlastungsplätze
 Nichttarifplätze
 
-153
-
-psychogeriatrische Plätze
-
+Total
 Adresse
 
 Pflegeheim
@@ -830,11 +844,12 @@ Pflegeheim
 Pflegeheimliste: RRB
 Anhang 834.420
 
-196
-170
+132
+202
+169
 43
 24
-37
-177
+36
+161
 
 8
