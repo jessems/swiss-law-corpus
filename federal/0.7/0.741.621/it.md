@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Accordo del 30 settembre 1957 relativo al trasporto internazionale su strada delle merci pericolose (ADR)"
 short: "ADR"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20230101-it-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20250101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -20,7 +20,7 @@ Accordo<br>relativo al trasporto internazionale su strada <br>delle merci perico
 
 Conchiuso a Ginevra, il 30 settembre 1957<br>Approvato dall’Assemblea federale il 4 dicembre 1969[^2]<br>Istrumento di ratificazione depositato il 20 giugno 1972<br>Entrata in vigore per la Svizzera il 20 luglio 1972<br>Allegati A e B emendati il 29 gennaio 1968, 26 ottobre 1970 e 30 dicembre 1971
 
-(Stato 1° gennaio 2023)
+(Stato 1° gennaio 2025)
 
 Le parti contraenti,
 
@@ -195,7 +195,7 @@ Allegati A e B
 
 Campo d’applicazione il 22 luglio 2022
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di<br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 26 gennaio | 2005 A | 26 febbraio | 2005 |
 | Andorra | 9 marzo | 2009 A | 9 aprile | 2009 |
