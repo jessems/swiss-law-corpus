@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.300"
 title: "Gesetz über die Industriellen Werke Basel"
 lang: "de"
-version: "2023-03-16"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.300/versions/5860/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.300/versions/6468/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2834"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Industriellen Werke Basel
 
 (IWB-Gesetz)
 
-Vom 11. Februar 2009 (Stand 16. März 2023)
+Vom 11. Februar 2009 (Stand 1. Januar 2025)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -438,7 +438,7 @@ beschliesst:
 
 <sup>2</sup> Die IWB sind zudem berechtigt, mit Einwilligung der betroffenen Personen Personendaten zum Zwecke der Entwicklung und Bereitstellung von Energiedienstleistungen zu bearbeiten.
 
-<sup>3</sup> Die Einzelheiten der Datenbearbeitung gemäss Abs. 1 und 2 werden in vom Verwaltungsrat zu erlassenden und vom Regierungsrat zu genehmigenden Ausführungsbestimmungen für jedes Medium (Elektrizität, Erdgas, Fernwärme und Wasser) separat geregelt. Diese Ausführungsbestimmungen zur Datenbearbeitung sind der oder dem kantonalen Datenschutzbeauftragten im Rahmen eines Vorabkontrollverfahrens vorzulegen.
+<sup>3</sup> Die Einzelheiten der Datenbearbeitung gemäss Abs. 1 und 2 werden in vom Verwaltungsrat zu erlassenden und vom Regierungsrat zu genehmigenden Ausführungsbestimmungen für jedes Medium (Elektrizität, Erdgas, Fernwärme und Wasser) separat geregelt. Diese Ausführungsbestimmungen zur Datenbearbeitung sind der oder dem kantonalen Datenschutzbeauftragten im Rahmen einer Vorabkonsultation vorzulegen. \*
 
 <sup>4</sup> Ausserhalb ihres öffentlichen Auftrags sind die IWB überdies berechtigt, über die Schnittstellen am Smart Meter Personendaten zu bearbeiten, wenn und soweit die betroffene Person sie dazu beauftragt und nach angemessener Information über den Zweck und Inhalt der Datenbearbeitung darin schriftlich eingewilligt hat. Die IWB haben ausserdem sicherzustellen, dass die erhobenen Personendaten durch angemessene technische und organisatorische Massnahmen gegen unbefugtes Bearbeiten geschützt werden.
 
@@ -560,6 +560,7 @@ KB 14.02.2009
 | 20.10.2021 | 13.12.2021 | § 1 Abs. 2<sup>bis</sup> | eingefügt | KB 23.10.2021 |
 | 20.10.2021 | 13.12.2021 | § 3 Abs. 1<sup>bis</sup> | eingefügt | KB 23.10.2021 |
 | 20.10.2021 | 13.12.2021 | § 30 Abs. 1 | geändert | KB 23.10.2021 |
+| 20.10.2022 | 01.01.2025 | § 35a Abs. 3 | geändert | KB 26.10.2022 |
 | 11.01.2023 | 16.03.2023 | § 7 Abs. 5 | eingefügt | KB 14.01.2023 |
 | 11.01.2023 | 16.03.2023 | § 7 Abs. 6 | eingefügt | KB 14.01.2023 |
 | 11.01.2023 | 16.03.2023 | § 7 Abs. 7 | eingefügt | KB 14.01.2023 |
@@ -596,6 +597,7 @@ KB 14.02.2009
 | § 30 Abs. 3 | 14.12.2017 | 26.07.2018 | geändert | KB 16.12.2017 |
 | Titel VII. 3. | 19.09.2018 | 13.12.2018 | geändert | KB 22.09.2018 |
 | § 35a | 19.09.2018 | 13.12.2018 | eingefügt | KB 22.09.2018 |
+| § 35a Abs. 3 | 20.10.2022 | 01.01.2025 | geändert | KB 26.10.2022 |
 | Titel VIII. 3. | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
 | § 37a | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
 | § 45 | 11.01.2017 | 26.02.2017 | eingefügt | KB 14.01.2017 |
