@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "778"
 title: "Verordnung über den Gebührenbezug des Strassenverkehrsamtes"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/237137/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249272/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11221"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 778
 Verordnung
 über den Gebührenbezug des
 Strassenverkehrsamtes
-vom 30. Oktober 2001 (Stand 1. April 2019)
+vom 30. Oktober 2001 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 8 des Gesetzes über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 19941, Artikel 62 des Bundesgesetzes über
@@ -193,8 +193,7 @@ Für Schiffsführerprüfungen ausserhalb der Prüfungssaison wird ein Zuschlag v
 
 Kontrollgebühren
 Die Gebühr beträgt für die Kontrolle *
-a.
-des Prüfberichts (Form. 13.20 A) aus Selbstabnahme durch Garagen
+a. * der Zulassungsunterlagen
 b.
 des Abnahmeprotokolls von Unternehmen des Bootsbaugewerbes
 1
@@ -256,8 +255,8 @@ Fr. 30.–
 2.
 Zusatztheorie pro Person
 Fr. 30.–
-3. * schriftliche Prüfung zum Erwerb des Fähigkeitsausweises für den Personenund Gütertransport pro Person
-Fr. 45.–
+3. * Prüfungen zum Erwerb des Fähigkeitsausweises für den Personen- und Gütertransport pro Person und Prüfung
+Fr. 30.–
 b.
 Einzelprüfung
 Fr. 120.–
@@ -307,13 +306,14 @@ Fr. 50.–
 d.
 den Ersatz eines Lernfahr- oder Schiffsführerausweises infolge Verlusts (Duplikat) oder Änderungen irgendwelcher Art
 Fr. 30.–
-e. * das erstmalige Ausstellen eines Führerausweises im Kreditkartenformat (FAK)
+e. * das erstmalige Ausstellen eines Führerausweises
 Fr. 45.–
-f. * den Ersatz eines Führerausweises im Kreditkartenformat (FAK) infolge Verlusts
-oder Änderungen irgendwelcher Art
+f. * den Ersatz eines Führerausweises infolge Verlusts oder Änderungen irgendwelcher Art
 Fr. 25.–
 g. * die Umschreibung eines ausländischen Führerausweises
 Fr. 95.–
+h. * das Ausstellen und den Ersatz eines Führer- oder Lernfahrausweises in elektronischer Form zu einem bestehenden physischen Ausweis
+Fr. 10.–
 2
 …*
 1
@@ -336,13 +336,13 @@ Fr. 25.–
 e.
 das Ausstellen eines internationalen Zulassungsscheins
 Fr. 20.–
-2
-…*
 1
 
 6
+2
 
 Nr. 778
+…*
 
 3
 
@@ -367,15 +367,15 @@ a.
 die Ausgabe hinterlegter Kontrollschilder
 Fr. 20.–
 b. * die Rücksendung eines Kontrollschilderpaares an den bisherigen Standortkanton
-Fr. 10.–
+Fr. 12.–
 c. * die Rücksendung eines Einzelkontrollschildes an den bisherigen Standortkanton
-Fr. 6.–
+Fr. 8.–
 d. * die Zustellung eines Kontrollschilderpaares per Post
-Fr. 10.–
+Fr. 12.–
 e. * die Zustellung eines Einzelkontrollschildes per Post
-Fr. 6.–
+Fr. 8.–
 f. * den Austausch der Kontrollschilder per Post
-Fr. 18.–
+Fr. 20.–
 3
 Die Gebühr für die Übertragung von Kontrollschildern mit weissem Grund und
 schwarzer Schrift auf einen anderen Halter oder eine andere Halterin im Rahmen von
@@ -390,23 +390,13 @@ a.
 Namensänderungen natürlicher Personen,
 b.
 Namensänderungen von Einzelunternehmen sowie von Kollektiv- und Kommanditgesellschaften ohne Änderung der Rechtsform,
-c.
-Firmenänderungen von Einzelunternehmen sowie von juristischen Personen ohne
-Änderung der Rechtsform.
+c. * Firmenänderungen von Einzelunternehmen sowie von juristischen Personen ohne
+Änderung der Rechtsform,
+d. * Erbgang auf den überlebenden Ehegatten oder die überlebende Ehegattin beziehungsweise auf den überlebenden eingetragenen Partner oder die überlebende eingetragene Partnerin.
 4
 Für die Zuteilung einer bestimmten Kontrollschildnummer mit weissem Grund und
 schwarzer Schrift für Motorwagen, Motorräder, Klein- und dreirädrige Motorfahrzeuge
 gemäss dem Wunsch des Halters oder der Halterin verlangt das Strassenverkehrsamt eine Zusatzgebühr, welche sich an der Nachfrage orientiert. *
-1
-
-§ 20 *
-
-Kollektivfahrzeugausweise und Kollektivschiffsausweise
-Nach Aufwand wird die Gebühr erhoben für
-a.
-die Bearbeitung eines Gesuchs um die erstmalige oder zusätzliche Erteilung eines
-Kollektivfahrzeugausweises oder eines Kollektivschiffsausweises in Verbindung
-mit Händlerschildern,
 1
 
 8
@@ -417,12 +407,21 @@ Nr. 778
 
 7
 
+§ 20 *
+
+Kollektivfahrzeugausweise und Kollektivschiffsausweise
+Nach Aufwand wird die Gebühr erhoben für
+a.
+die Bearbeitung eines Gesuchs um die erstmalige oder zusätzliche Erteilung eines
+Kollektivfahrzeugausweises oder eines Kollektivschiffsausweises in Verbindung
+mit Händlerschildern,
 b.
 den Entzug der Händlerschilder bei nachträglichem Fehlen der Voraussetzungen,
 c.
 die Durchführung von periodischen Inspektionen.
 2
 Der Stundenansatz beträgt 130 Franken.
+1
 
 § 21 *
 
@@ -458,9 +457,8 @@ Fr. 8.–
 i.
 das Ausstellen der internationalen Versicherungskarte
 Fr. 20.–
-j.
-den Eignungstest nach dreimaligem Prüfungsversagen
-Fr. 230.–
+j. * den Eignungstest nach dreimaligem Prüfungsversagen
+Fr. 260.–
 k.
 das Ausstellen der CE-Schiffsprüfungsprotokolle
 Fr. 40.–
@@ -469,7 +467,7 @@ das Ausstellen von ADR/SDR-Zulassungsbescheinigungen
 Fr. 40.–
 m. die Verlängerung von ADR/SDR-Zulassungsbescheinigungen
 Fr. 20.–
-n. * das Aufgebot zur periodischen Kontrolluntersuchung für Personen über 70 Jahre
+n. * das Aufgebot zur periodischen Kontrolluntersuchung für Personen über 75 Jahre
 und Inhaberinnen und Inhaber von Ausweisen berufsmässiger Kategorien (medizinische Gruppen 1 und 2)
 Fr. 25.–
 o. * das Ausstellen oder die Verlängerung einer Ärzteparkkarte
@@ -595,7 +593,7 @@ die Bewilligung zur Eröffnung einer Fahrschule (Art. 55 Abs. 2 VZV) Fr. 100.–
 g.
 die Behandlung eines Gesuchs um Steuererlass oder Steuerermässigung Fr. 50.–
 h. * die Kontrolle der Fahrschulen und des Verkehrskundeunterrichts
-Fr. 130.–
+Fr. 195.–
 i. * die Kontrolle der praktischen Grundschulung bei den Motorrädern
 Fr. 260.–
 j. * die Erteilung oder Änderung der Bewilligung zum Einbau von Fahrt- und Restwegschreibern sowie von Geschwindigkeitsbegrenzungseinrichtungen
@@ -701,9 +699,11 @@ Erlass
 § 9 Abs. 1, a.
 § 9 Abs. 1, f.
 § 10 Abs. 1
+§ 10 Abs. 1, a.
 § 12 Abs. 3
 § 14
 § 14 Abs. 1
+§ 14 Abs. 1, a., 3.
 § 14 Abs. 1, a., 3.
 § 15 Abs. 1
 § 15 Abs. 2
@@ -715,8 +715,11 @@ Erlass
 § 17 Abs. 1, a.
 § 17 Abs. 1, b.
 § 17 Abs. 1, e.
+§ 17 Abs. 1, e.
+§ 17 Abs. 1, f.
 § 17 Abs. 1, f.
 § 17 Abs. 1, g.
+§ 17 Abs. 1, h.
 § 17 Abs. 2
 § 18
 § 18 Abs. 1
@@ -729,24 +732,19 @@ Erlass
 § 19 Abs. 1, b.
 § 19 Abs. 1, d.
 § 19 Abs. 2, b.
+§ 19 Abs. 2, b.
+§ 19 Abs. 2, c.
 § 19 Abs. 2, c.
 § 19 Abs. 2, d.
+§ 19 Abs. 2, d.
 § 19 Abs. 2, e.
+§ 19 Abs. 2, e.
+§ 19 Abs. 2, f.
 § 19 Abs. 2, f.
 § 19 Abs. 3
 § 19 Abs. 3
 § 19 Abs. 3
 § 19 Abs. 3, a.
-§ 19 Abs. 3, b.
-§ 19 Abs. 3bis
-§ 19 Abs. 4
-§ 20
-§ 21
-§ 21 Abs. 1, b.
-§ 21 Abs. 1, c.
-§ 21 Abs. 1, g.
-§ 21 Abs. 1, g., 1.
-§ 21 Abs. 1, g., 2.
 
 Beschlussdatum
 30.10.2001
@@ -763,10 +761,12 @@ Beschlussdatum
 21.02.2003
 02.12.2005
 07.12.2004
+10.12.2024
 30.05.2017
 21.02.2003
 02.12.2005
 15.12.2009
+10.12.2024
 30.05.2017
 30.05.2017
 15.12.2009
@@ -777,8 +777,11 @@ Beschlussdatum
 26.11.2013
 26.11.2013
 26.11.2013
+10.12.2024
 26.11.2013
+10.12.2024
 30.05.2017
+10.12.2024
 30.05.2017
 21.02.2003
 15.12.2009
@@ -791,22 +794,17 @@ Beschlussdatum
 09.12.2015
 18.11.2014
 18.11.2014
+10.12.2024
 18.11.2014
+10.12.2024
 18.11.2014
+10.12.2024
 18.11.2014
+10.12.2024
 18.11.2014
+10.12.2024
 18.11.2014
 12.12.2017
-19.03.2019
-19.03.2019
-19.03.2019
-19.03.2019
-02.12.2005
-07.12.2004
-07.12.2004
-11.12.2007
-15.12.2009
-19.03.2019
 19.03.2019
 19.03.2019
 
@@ -825,10 +823,12 @@ Inkrafttreten
 01.04.2003
 01.01.2006
 01.01.2005
+01.01.2025
 01.07.2017
 01.04.2003
 01.01.2006
 01.01.2010
+01.01.2025
 01.07.2017
 01.07.2017
 01.01.2010
@@ -839,8 +839,11 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2025
 01.01.2014
+01.01.2025
 01.07.2017
+01.01.2025
 01.07.2017
 01.04.2003
 01.01.2010
@@ -853,22 +856,17 @@ Inkrafttreten
 01.02.2016
 01.01.2015
 01.01.2015
+01.01.2025
 01.01.2015
+01.01.2025
 01.01.2015
+01.01.2025
 01.01.2015
+01.01.2025
 01.01.2015
+01.01.2025
 01.01.2015
 01.01.2018
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.01.2006
-01.01.2005
-01.01.2005
-01.01.2008
-01.01.2010
-01.04.2019
 01.04.2019
 01.04.2019
 
@@ -887,12 +885,6 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
 geändert
 eingefügt
 geändert
@@ -900,9 +892,20 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -922,17 +925,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
 
 Fundstelle G
 G 2001 369
@@ -949,10 +947,12 @@ G 2015 365
 G 2003 27
 G 2005 481
 G 2004 583
+G 2024-097
 G 2017-061
 G 2003 27
 G 2005 481
 G 2009 464
+G 2024-097
 G 2017-061
 G 2017-061
 G 2009 464
@@ -963,8 +963,11 @@ G 2006 356
 G 2013 618
 G 2013 618
 G 2013 618
+G 2024-097
 G 2013 618
+G 2024-097
 G 2017-061
+G 2024-097
 G 2017-061
 G 2003 27
 G 2009 464
@@ -977,29 +980,38 @@ G 2015 365
 G 2015 365
 G 2014 389
 G 2014 389
+G 2024-097
 G 2014 389
+G 2024-097
 G 2014 389
+G 2024-097
 G 2014 389
+G 2024-097
 G 2014 389
+G 2024-097
 G 2014 389
 G 2017-115
-G 2019-011
-G 2019-011
-G 2019-011
-G 2019-011
-G 2005 481
-G 2004 583
-G 2004 583
-G 2007 542
-G 2009 464
-G 2019-011
 G 2019-011
 G 2019-011
 
 12
 Element
+§ 19 Abs. 3, b.
+§ 19 Abs. 3bis
+§ 19 Abs. 3bis, c.
+§ 19 Abs. 3bis, d.
+§ 19 Abs. 4
+§ 20
+§ 21
+§ 21 Abs. 1, b.
+§ 21 Abs. 1, c.
+§ 21 Abs. 1, g.
+§ 21 Abs. 1, g., 1.
+§ 21 Abs. 1, g., 2.
 § 21 Abs. 1, g., 3.
 § 21 Abs. 1, g., 4.
+§ 21 Abs. 1, j.
+§ 21 Abs. 1, n.
 § 21 Abs. 1, n.
 § 21 Abs. 1, n.
 § 21 Abs. 1, o.
@@ -1018,6 +1030,7 @@ Element
 § 25 Abs. 1, c.
 § 26 Abs. 1
 § 26 Abs. 1, h.
+§ 26 Abs. 1, h.
 § 26 Abs. 1, i.
 § 26 Abs. 1, j.
 § 26 Abs. 1, l.
@@ -1034,8 +1047,22 @@ Nr. 778
 Beschlussdatum
 19.03.2019
 19.03.2019
+10.12.2024
+10.12.2024
+02.12.2005
+07.12.2004
+07.12.2004
+11.12.2007
+15.12.2009
+19.03.2019
+19.03.2019
+19.03.2019
+19.03.2019
+19.03.2019
+10.12.2024
 06.12.2011
 30.05.2017
+10.12.2024
 06.12.2011
 02.12.2005
 28.11.2006
@@ -1052,6 +1079,7 @@ Beschlussdatum
 18.02.2011
 21.02.2003
 07.12.2004
+10.12.2024
 07.12.2004
 07.12.2004
 15.12.2009
@@ -1067,8 +1095,22 @@ Beschlussdatum
 Inkrafttreten
 01.04.2019
 01.04.2019
+01.01.2025
+01.01.2025
+01.01.2006
+01.01.2005
+01.01.2005
+01.01.2008
+01.01.2010
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.01.2025
 01.01.2012
 01.07.2017
+01.01.2025
 01.01.2012
 01.01.2006
 01.01.2007
@@ -1085,6 +1127,7 @@ Inkrafttreten
 01.03.2011
 01.04.2003
 01.01.2005
+01.01.2025
 01.01.2005
 01.01.2005
 01.01.2010
@@ -1100,7 +1143,21 @@ Inkrafttreten
 Änderung
 eingefügt
 eingefügt
+geändert
 eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 geändert
 eingefügt
 aufgehoben
@@ -1119,6 +1176,7 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
 eingefügt
@@ -1133,8 +1191,22 @@ eingefügt
 Fundstelle G
 G 2019-011
 G 2019-011
+G 2024-097
+G 2024-097
+G 2005 481
+G 2004 583
+G 2004 583
+G 2007 542
+G 2009 464
+G 2019-011
+G 2019-011
+G 2019-011
+G 2019-011
+G 2019-011
+G 2024-097
 G 2011 393
 G 2017-061
+G 2024-097
 G 2011 393
 G 2005 481
 G 2006 356
@@ -1151,6 +1223,7 @@ G 2011 87
 G 2011 87
 G 2003 27
 G 2004 583
+G 2024-097
 G 2004 583
 G 2004 583
 G 2009 464
@@ -1511,6 +1584,21 @@ Beschlussdatum
 19.03.2019
 19.03.2019
 19.03.2019
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
 
 Nr. 778
 Inkrafttreten
@@ -1545,6 +1633,21 @@ Inkrafttreten
 01.04.2019
 01.04.2019
 01.04.2019
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 § 8 Abs. 1, d.
@@ -1578,6 +1681,21 @@ Element
 § 23 Abs. 1, b.
 § 23 Abs. 3
 § 23 Abs. 4
+§ 10 Abs. 1, a.
+§ 14 Abs. 1, a., 3.
+§ 17 Abs. 1, e.
+§ 17 Abs. 1, f.
+§ 17 Abs. 1, h.
+§ 19 Abs. 2, b.
+§ 19 Abs. 2, c.
+§ 19 Abs. 2, d.
+§ 19 Abs. 2, e.
+§ 19 Abs. 2, f.
+§ 19 Abs. 3bis, c.
+§ 19 Abs. 3bis, d.
+§ 21 Abs. 1, j.
+§ 21 Abs. 1, n.
+§ 26 Abs. 1, h.
 
 Änderung
 geändert
@@ -1611,6 +1729,21 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2015 365
@@ -1644,3 +1777,18 @@ G 2019-011
 G 2019-011
 G 2019-011
 G 2019-011
+G 2024-097
+G 2024-097
+G 2024-097
+G 2024-097
+G 2024-097
+G 2024-097
+G 2024-097
+G 2024-097
+G 2024-097
+G 2024-097
+G 2024-097
+G 2024-097
+G 2024-097
+G 2024-097
+G 2024-097
