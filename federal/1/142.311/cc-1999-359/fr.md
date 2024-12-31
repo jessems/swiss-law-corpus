@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordonnance 1 du 11 août 1999 sur l'asile relative à la procédure (Ordonnance 1 sur l'asile, OA 1)"
 short: "OA 1"
 lang: "fr"
-version: "2024-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20240621/fr/xml/fedlex-data-admin-ch-eli-cc-1999-359-20240621-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-359-20250101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance 1*<br>*sur l’asile relative à la procédure
 
 (Ordonnance 1 sur l’asile, OA 1)
 
-du 11 août 1999 (État le 21 juin 2024)
+du 11 août 1999 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -664,7 +664,7 @@ Les personnes visées à l’art. 102*m*, al. 3, peuvent être habilitées à as
 - c. elles possèdent un diplôme universitaire en droit délivré par une université suisse ou un diplôme étranger équivalent;
 - d. elles conseillent et assurent la représentation juridique des requérants d’asile à titre d’activité principale depuis au moins un an.
 
-###### Art. 53a Début du délai de recours en cas de décision prise à l’égard d’un requérant d’asile mineur non accompagné
+###### Art. 53a[^134] Début du délai de recours en cas de décision prise à l’égard d’un requérant d’asile mineur non accompagné
 
 Lorsqu’un requérant d’asile mineur non accompagné ne dispose ni d’un tuteur ni d’un curateur ni même d’un représentant légal, la décision de première instance doit être notifiée à l’intéressé et à la personne de confiance. Le délai de recours commence à courir le jour suivant la notification la plus tardive de ladite décision.
 
@@ -672,33 +672,33 @@ Lorsqu’un requérant d’asile mineur non accompagné ne dispose ni d’un tut
 
 ###### Art. 54 Abrogation du droit en vigueur
 
-L’ordonnance 1 du 22 mai 1991 sur l’asile est abrogée[^134].
+L’ordonnance 1 du 22 mai 1991 sur l’asile est abrogée[^135].
 
 ###### Art. 55 Disposition transitoire
 
 Le droit actuel s’applique jusqu’à l’entrée en vigueur de l’art. 21.
 
-###### Art. 55<sup>bis</sup>[^135] Disposition transitoire de la modification du 4 septembre 2013
+###### Art. 55<sup>bis</sup>[^136] Disposition transitoire de la modification du 4 septembre 2013
 
-Pour toutes les demandes d’asile déposées auprès d’une représentation suisse à l’étranger avant le 29 septembre 2012, l’art. 10 est applicable dans sa teneur du 12 décembre 2008[^136].
+Pour toutes les demandes d’asile déposées auprès d’une représentation suisse à l’étranger avant le 29 septembre 2012, l’art. 10 est applicable dans sa teneur du 12 décembre 2008[^137].
 
-###### Art. 55<sup>ter</sup>[^137] Disposition transitoire pour la modification du 20 septembre 2019
+###### Art. 55<sup>ter</sup>[^138] Disposition transitoire pour la modification du 20 septembre 2019
 
 En dérogation à l’art. 30, al. 1, la validité des titres N établis avant le 1<sup>er</sup> juillet 2021 est limitée à six mois au maximum.
 
-###### Art. 56 Entrée en vigueur et durée de validité[^138]
+###### Art. 56 Entrée en vigueur et durée de validité[^139]
 
 <sup>1</sup> La présente ordonnance, à l’exception de l’art. 21, entre en vigueur le 1<sup>er</sup> octobre 1999.
 
 <sup>2</sup> L’art. 21 entre en vigueur le 1<sup>er</sup> janvier 2000.
 
-<sup>3</sup> La durée de validité des dispositions suivantes, limitée jusqu’ici au 28 septembre 2015[^139], est prolongée jusqu’au 28 septembre 2019: art. 7*a*, al. 2 et 3, 12, al. 2, 16*b*, 16*c*, 17, 18, 19, al. 1, 21, al. 3, 23 et 55<sup>bis</sup>.[^140]
+<sup>3</sup> La durée de validité des dispositions suivantes, limitée jusqu’ici au 28 septembre 2015[^140], est prolongée jusqu’au 28 septembre 2019: art. 7*a*, al. 2 et 3, 12, al. 2, 16*b*, 16*c*, 17, 18, 19, al. 1, 21, al. 3, 23 et 55<sup>bis</sup>.[^141]
 
-<sup>4</sup> La durée de validité de l’abrogation des art. 9, 10 et 21, al. 2, limitée jusqu’ici au 28 septembre 2015, est prolongée jusqu’au 28 septembre 2019.[^141]
+<sup>4</sup> La durée de validité de l’abrogation des art. 9, 10 et 21, al. 2, limitée jusqu’ici au 28 septembre 2015, est prolongée jusqu’au 28 septembre 2019.[^142]
 
-# Dispositions finales de la modification du 13 décembre 1999[^142]
+# Dispositions finales de la modification du 13 décembre 1999[^143]
 
-En l’an 2000, le canton de Genève se verra attribuer 5,4 % et le canton de Vaud 8,6 % des requérants d’asile qui sont enregistrés dans les centres de la Confédération[^143] ou dans les aéroports suisses.
+En l’an 2000, le canton de Genève se verra attribuer 5,4 % et le canton de Vaud 8,6 % des requérants d’asile qui sont enregistrés dans les centres de la Confédération[^144] ou dans les aéroports suisses.
 
 Annexe 1
 
@@ -708,10 +708,10 @@ Annexe 1
 
 Les accords d’association à Dublin comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre ou en Suisse (AAD)[^144];
-- b. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^145];
-- c. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^146];
-- d. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentées dans un État Membre ou en Suisse[^147].
+- a. Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre ou en Suisse (AAD)[^145];
+- b. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^146];
+- c. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^147];
+- d. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentées dans un État Membre ou en Suisse[^148].
 
 Annexe 2
 
@@ -758,11 +758,11 @@ Annexe 3
 | Argovie | 8,1 | Nidwald | 0,5 |
 | Appenzell Rhodes-Extérieures | 0,6 | Obwald | 0,4 |
 | Appenzell Rhodes-Intérieures | 0,2 | Schaffhouse | 1,0 |
-| Bâle-Campagne | 3,4 | Schwyz | 1,9 |
+| Bâle-Campagne | 3,3 | Schwyz | 1,9 |
 | Bâle-Ville | 2,2 | Soleure | 3,2 |
 | Berne | 11,9 | Saint-Gall | 6,0 |
 | Fribourg | 3,8 | Tessin | 4,0 |
-| Genève | 5,8 | Thurgovie | 3,3 |
+| Genève | 5,9 | Thurgovie | 3,3 |
 | Glaris | 0,5 | Uri | 0,4 |
 | Grisons | 2,3 | Vaud | 9,4 |
 | Jura | 0,8 | Valais | 4,1 |
@@ -902,17 +902,18 @@ Annexe 3
 [^131]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 1er sept. 2022 (RO 2022 460).
 [^132]: Introduit par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
 [^133]: Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
-[^134]: [RO 1991 1138; 1992 1618; 1995 5043; 1997 2775]
-[^135]: Introduit par le ch. I de l’O du 4 sept. 2013 (RO 2013 3065). Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
-[^136]: RO 2008 5421
-[^137]: Introduit par l’annexe ch. 3 de l’O du 20 sept. 2019, en vigueur depuis le 1er nov. 2019 (RO 2019 3041).
-[^138]: Nouvelle teneur selon le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015 (RO 2015 2049).
-[^139]: RO 2013 3065
-[^140]: Introduit par le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015 (RO 2015 2049).
+[^134]: Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5577).
+[^135]: [RO 1991 1138; 1992 1618; 1995 5043; 1997 2775]
+[^136]: Introduit par le ch. I de l’O du 4 sept. 2013 (RO 2013 3065). Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
+[^137]: RO 2008 5421
+[^138]: Introduit par l’annexe ch. 3 de l’O du 20 sept. 2019, en vigueur depuis le 1er nov. 2019 (RO 2019 3041).
+[^139]: Nouvelle teneur selon le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015 (RO 2015 2049).
+[^140]: RO 2013 3065
 [^141]: Introduit par le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015 (RO 2015 2049).
-[^142]: RO 2000 64
-[^143]: Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
-[^144]: RS 0.142.392.68
-[^145]: RS 0.362.32
-[^146]: RS 0.142.393.141
-[^147]: RS 0.142.395.141
+[^142]: Introduit par le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015 (RO 2015 2049).
+[^143]: RO 2000 64
+[^144]: Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
+[^145]: RS 0.142.392.68
+[^146]: RS 0.362.32
+[^147]: RS 0.142.393.141
+[^148]: RS 0.142.395.141
