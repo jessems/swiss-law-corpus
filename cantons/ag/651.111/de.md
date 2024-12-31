@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.111/versions/3508/show_as_json"
+version: "2025-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.111/versions/3705/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/642"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Steuergesetz
 
 (StGV)
 
-Vom 11.09.2000 (Stand 01.07.2024)
+Vom 11.09.2000 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 188 Abs. 1, 227 Abs. 2 und 276 Abs. 2 des Steuergesetzes (StG) vom 15. Dezember 1998[^1] sowie § 10 Abs. 2 des Allgemeinen Gebührengesetzes (GebührG) vom 19. September 2023[^2], \*
+gestützt auf § 276 Abs. 2 des Steuergesetzes (StG) vom 15. Dezember 1998[^1] sowie § 10 Abs. 2 des Allgemeinen Gebührengesetzes (GebührG) vom 19. September 2023[^2], \*
 
 beschliesst:
 
@@ -179,7 +179,7 @@ beschliesst:
 
 ###### § 26a \* Kinderbetreuungskosten (§ 40 lit. n StG)
 
-<sup>1</sup> Lebenshaltungskosten gelten nicht als Kinderbetreuungskosten. Sie werden pauschal mit 10 % der nachgewiesenen Kosten berücksichtigt. \*
+<sup>1</sup> … \*
 
 <sup>2</sup> Kinderbetreuungskosten sind nur abzugsfähig bei einer tatsächlichen Verhinderung, die Kinder selbst zu betreuen. Bei Ehepaaren liegt eine solche vor, wenn beide Elternteile gleichzeitig einer Erwerbstätigkeit nachgehen beziehungsweise in Ausbildung stehen oder erwerbsunfähig sind. Dies gilt sinngemäss auch für unverheiratete Personen, die mit Kindern zusammen in einem Haushalt leben (Konkubinat).
 
@@ -283,9 +283,7 @@ beschliesst:
 
 # 3. Grundstückgewinnsteuern
 
-###### § 43 Grundstückgewinnsteuer im Konkurs (§ 95 ff. StG)
-
-<sup>1</sup> Auf die Veranlagung und Erhebung einer Grundstückgewinnsteuer wird im Konkurs- und Nachlassverfahren mit Vermögensabtretung insoweit verzichtet, als die Gläubigerinnen oder Gläubiger nicht volle Deckung erhalten.
+###### § 43 \* …
 
 ###### § 44 Ersatzbeschaffung von Wohneigentum (§ 98 StG)
 
@@ -297,7 +295,7 @@ beschliesst:
 
 ###### § 45 Anrechenbare Aufwendungen (§ 104 Abs. 1 lit. c StG)
 
-<sup>1</sup> Lediglich die unmittelbar durch den Erwerb und die Veräusserung des Grundstückes bedingten ausgewiesenen Kosten wie Auslagen für die Beurkundung und den Grundbucheintrag, die üblichen Mäklerprovisionen und Inserate sowie bei unentgeltlich erworbenen Liegenschaften die darauf bezahlten Erbschafts- und Schenkungssteuern zählen zu den anrechenbaren Aufwendungen. Nicht anrechenbar sind die eigenen Kaufs- bzw. Verkaufsbemühungen und die dabei anfallenden Unkosten der steuerpflichtigen Person.
+<sup>1</sup> Lediglich die unmittelbar durch den Erwerb und die Veräusserung des Grundstückes bedingten ausgewiesenen Kosten wie Auslagen für die Beurkundung und den Grundbucheintrag sowie die üblichen Mäklerprovisionen und Inserate zählen zu den anrechenbaren Aufwendungen. Nicht anrechenbar sind die eigenen Kaufs- beziehungsweise Verkaufsbemühungen und die dabei anfallenden Unkosten der steuerpflichtigen Person. \*
 
 ###### § 46 Begriff des überbauten Grundstückes (§ 105 Abs. 1 StG)
 
@@ -337,7 +335,7 @@ beschliesst:
 
 ###### § 52 Gelegenheitsgeschenke (§ 142 Abs. 4 StG)
 
-<sup>1</sup> Als kleinere Gelegenheitsgeschenke gelten die üblichen Geschenke zu besonderen Anlässen und Ereignissen (Taufe, Heirat, Geburtstag usw.), sofern sie den Wert von Fr. 2'000.– nicht übersteigen.
+<sup>1</sup> Als kleinere Gelegenheitsgeschenke gelten die üblichen Geschenke zu besonderen Anlässen und Ereignissen (Taufe, Heirat, Geburtstag usw.), sofern sie den Wert von Fr. 5'000.– nicht übersteigen. \*
 
 ###### § 53 Vermögensstichtag bei Erbschaften und Schenkungen (§ 145 StG)
 
@@ -823,6 +821,11 @@ Pfirter
 | 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | § 65a | Titel geändert | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | § 89 Abs. 1 | geändert | 2024/04-03 |
+| 20.11.2024 | 01.01.2025 | Ingress | geändert | 2024/10-21 |
+| 20.11.2024 | 01.01.2025 | § 26a Abs. 1 | aufgehoben | 2024/10-21 |
+| 20.11.2024 | 01.01.2025 | § 43 | aufgehoben | 2024/10-21 |
+| 20.11.2024 | 01.01.2025 | § 45 Abs. 1 | geändert | 2024/10-21 |
+| 20.11.2024 | 01.01.2025 | § 52 Abs. 1 | geändert | 2024/10-21 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -831,6 +834,7 @@ Pfirter
 | Erlass | 11.09.2000 | 01.01.2001 | Erstfassung | 2000 S. 162 |
 | Ingress | 17.10.2018 | 01.01.2019 | geändert | 2018/7-10 |
 | Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| Ingress | 20.11.2024 | 01.01.2025 | geändert | 2024/10-21 |
 | § 1 Abs. 2 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
 | § 4 | 21.11.2012 | 01.01.2013 | Titel geändert | 2012/7-37 |
 | § 4 Abs. 2 | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
@@ -850,6 +854,7 @@ Pfirter
 | § 24 Abs. 4 | 06.11.2019 | 01.01.2020 | geändert | 2019/7-14 |
 | § 26a | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
 | § 26a Abs. 1 | 25.08.2021 | 01.01.2022 | geändert | 2021/12-24 |
+| § 26a Abs. 1 | 20.11.2024 | 01.01.2025 | aufgehoben | 2024/10-21 |
 | § 27 | 20.12.2006 | 01.01.2007 | totalrevidiert | 2007 S. 5 |
 | § 29 Abs. 2 | 21.11.2012 | 01.01.2014 | aufgehoben | 2012/7-37 |
 | § 30 | 20.12.2006 | 01.01.2007 | Titel geändert | 2007 S. 5 |
@@ -872,13 +877,16 @@ Pfirter
 | § 39 | 20.12.2006 | 01.01.2007 | aufgehoben | 2007 S. 5 |
 | § 41 | 06.11.2019 | 01.01.2020 | aufgehoben | 2019/7-14 |
 | § 42 | 20.12.2006 | 01.01.2007 | aufgehoben | 2007 S. 5 |
+| § 43 | 20.11.2024 | 01.01.2025 | aufgehoben | 2024/10-21 |
 | § 44a | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
 | § 44a | 06.11.2019 | 01.01.2020 | aufgehoben | 2019/7-14 |
+| § 45 Abs. 1 | 20.11.2024 | 01.01.2025 | geändert | 2024/10-21 |
 | § 50 Abs. 2 | 21.11.2012 | 01.01.2013 | geändert | 2012/7-37 |
 | § 50 Abs. 3 | 21.11.2012 | 01.01.2014 | aufgehoben | 2012/7-37 |
 | § 51 | 20.12.2006 | 01.01.2007 | totalrevidiert | 2007 S. 5 |
 | § 51 Abs. 1 | 21.11.2012 | 01.01.2014 | geändert | 2012/7-37 |
 | § 51 Abs. 1 | 11.11.2015 | 01.01.2016 | geändert | 2015/6-24 |
+| § 52 Abs. 1 | 20.11.2024 | 01.01.2025 | geändert | 2024/10-21 |
 | § 54a | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
 | § 58 Abs. 1 | 11.11.2015 | 01.01.2016 | geändert | 2015/6-24 |
 | § 58 Abs. 2 | 11.11.2015 | 01.01.2016 | geändert | 2015/6-24 |
