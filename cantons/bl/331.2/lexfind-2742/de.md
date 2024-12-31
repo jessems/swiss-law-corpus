@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.2"
 title: "Dekret über den Steuerfuss"
 lang: "de"
-version: "2024-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/331.2/versions/3838/show_as_json"
+version: "2025-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/331.2/versions/4128/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2742"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über den Steuerfuss
 
 (Steuerfussdekret BL)
 
-Vom 16.12.2021 (Stand 01.01.2024)
+Vom 16.12.2021 (Stand 01.01.2025)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -87,11 +87,15 @@ beschliesst:
 
 <sup>1</sup> Der kantonale Einkommenssteuerfuss für das Steuerjahr 2024 beträgt 100 % der normalen Staatssteuer vom Einkommen der natürlichen Personen.
 
+###### § 17 \* Steuerfuss 2025
+
+<sup>1</sup> Der kantonale Einkommenssteuerfuss für das Steuerjahr 2025 beträgt 100 % der normalen Staatssteuer vom Einkommen der natürlichen Personen.
+
 GS 2022.001
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19610)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/23133)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -102,6 +106,8 @@ GS 2022.001
 | 15.12.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.116 |
 | 14.12.2023 | 01.01.2024 | § 16 | eingefügt | GS 2023.100 |
 | 14.12.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.100 |
+| 12.12.2024 | 01.01.2025 | § 17 | eingefügt | GS 2024.081 |
+| 12.12.2024 | 01.01.2025 | Anhang 1 | Inhalt geändert | GS 2024.081 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -110,7 +116,9 @@ GS 2022.001
 | Erlass | 16.12.2021 | 01.01.2022 | Erstfassung | GS 2022.001 |
 | § 15 | 15.12.2022 | 01.01.2023 | eingefügt | GS 2022.116 |
 | § 16 | 14.12.2023 | 01.01.2024 | eingefügt | GS 2023.100 |
+| § 17 | 12.12.2024 | 01.01.2025 | eingefügt | GS 2024.081 |
 | Anhang 1 | 15.12.2022 | 01.01.2023 | Inhalt geändert | GS 2022.116 |
 | Anhang 1 | 14.12.2023 | 01.01.2024 | Inhalt geändert | GS 2023.100 |
+| Anhang 1 | 12.12.2024 | 01.01.2025 | Inhalt geändert | GS 2024.081 |
 
 [^1]: SGS 331
