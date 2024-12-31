@@ -4,8 +4,8 @@ sr: "748.131.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/328"
 title: "Verordnung vom 25. April 2012 über die Flughafengebühren"
 lang: "de"
-version: "2019-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/328/20190801/de/xml/fedlex-data-admin-ch-eli-cc-2012-328-20190801-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/328/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2012-328-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Verordnung<br>über die Flughafengebühren
 
-vom 25. April 2012 (Stand am 1. August 2019)
+vom 25. April 2012 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 39 des Luftfahrtgesetzes vom 21. Dezember 1948[^1] (LFG),<br>in Ausführung der Richtlinie 2009/12/EG[^2], der Richtlinie 96/67/EG[^3] und <br>der Verordnung (EG) Nr. 1107/2006[^4] in der für die Schweiz gemäss Anhang <br>Ziffern 1 und 7 des Abkommens vom 21. Juni 1999[^5] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr <br>jeweils verbindlichen Fassung,
+gestützt auf Artikel 39 des Luftfahrtgesetzes vom 21. Dezember 1948[^1] (LFG), <br>in Ausführung der Richtlinie 2009/12/EG[^2], der Richtlinie 96/67/EG[^3] und <br>der Verordnung (EG) Nr. 1107/2006[^4] in der für die Schweiz gemäss Anhang <br>Ziffern 1 und 7 des Abkommens vom 21. Juni 1999[^5] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr <br>jeweils verbindlichen Fassung,
 
 verordnet:
 
@@ -61,7 +61,8 @@ In dieser Verordnung bedeuten:
 - d. *zentrale Infrastruktur:*Einrichtungen und Dienste, die aufgrund ihrer Komplexität oder aus Kosten- oder Umweltschutzgründen nicht geteilt oder in mehrfacher Ausführung bereitgestellt werden können;
 - e. *Luftseite:* derjenige Teil des Flughafens, der für die Öffentlichkeit nur mit spezieller Ermächtigung zugänglich ist;
 - f. *Landseite:* derjenige Teil des Flughafens, der für die Öffentlichkeit ohne spezielle Ermächtigung zugänglich ist;
-- g. *ökonomischer Mehrwert:*Gewinn, der erwirtschaftet wird nach Abzug einer angemessenen Kapitalverzinsung (Art. 17) vom Betriebsergebnis vor Zinsen und nach Abzug der Steuern oder steuerähnlicher Abgaben.
+- g. *ökonomischer Mehrwert:*Gewinn, der erwirtschaftet wird nach Abzug einer angemessenen Kapitalverzinsung (Art. 17) vom Betriebsergebnis vor Zinsen und nach Abzug der Steuern oder steuerähnlicher Abgaben;
+- h.[^6] *Über- oder Unterdeckung:* für eine Gebührenperiode berechnete und realisierte Differenz zwischen dem Gesamtertrag im flugbetriebsrelevanten Bereich, inklusive Transferzahlung gemäss Artikel 34, und den Gesamtkosten im flugbetriebsrelevanten Bereich, inklusive angemessene Kapitalverzinsung gemäss Artikel 17.
 
 ###### Art. 3 Erhebung von Flughafengebühren
 
@@ -69,17 +70,17 @@ In dieser Verordnung bedeuten:
 
 <sup>2</sup> Er kann Dritte mit dem Inkasso der Gebühren beauftragen.
 
-###### Art. 4 Veröffentlichung der Flughafengebühren
+###### Art. 4[^7] Veröffentlichung der Flughafengebühren
 
-Der Flughafenhalter veröffentlicht die Flughafengebühren im Luftfahrthandbuch (Aeronautical Information Publication, AIP) der Schweiz.[^6]
+Der Flughafenhalter veröffentlicht die Flughafengebühren im Luftfahrthandbuch (Aeronautical Information Publication, AIP)[^8] der Schweiz.
 
 ###### Art. 5 Gebührenschuldnerin oder Gebührenschuldner
 
-<sup>1</sup> Schuldnerin oder Schuldner der Flugbetriebsgebühren ist bei Flügen, die unter einer Streckenkonzession durchgeführt werden, die Konzessionärin.[^7]
+<sup>1</sup> Schuldnerin oder Schuldner der Flugbetriebsgebühren ist bei Flügen, die unter einer Streckenkonzession durchgeführt werden, die Konzessionärin.[^9]
 
-<sup>2</sup> Kann die Konzessionärin nicht belangt werden oder wird der Flug nicht unter einer Streckenkonzession durchgeführt, so tritt der Halter des an- oder abfliegenden Luftfahrzeugs an ihre Stelle. Kann auch der Halter nicht belangt werden, so tritt der Eigentümer des an- oder abfliegenden Luftfahrzeugs an seine Stelle.[^8]
+<sup>2</sup> Kann die Konzessionärin nicht belangt werden oder wird der Flug nicht unter einer Streckenkonzession durchgeführt, so tritt der Halter des an- oder abfliegenden Luftfahrzeugs an ihre Stelle. Kann auch der Halter nicht belangt werden, so tritt der Eigentümer des an- oder abfliegenden Luftfahrzeugs an seine Stelle.[^10]
 
-<sup>2bis</sup> Bei Frachtgebühren haftet der Spediteur solidarisch.[^9]
+<sup>2bis</sup> Bei Frachtgebühren haftet der Spediteur solidarisch.[^11]
 
 <sup>3</sup> Schuldnerin oder Schuldner der Zugangsentgelte ist die juristische oder natürliche Person, die den Zugang zur Luftseite beansprucht. Personen, die nur vereinzelt Zugang beanspruchen, können vom Flughafenhalter von der Entrichtung des Zugangsentgeltes befreit werden.
 
@@ -87,7 +88,7 @@ Der Flughafenhalter veröffentlicht die Flughafengebühren im Luftfahrthandbuch 
 
 ###### Art. 6 Aufsicht
 
-Das Bundesamt für Zivilluftfahrt (BAZL) wendet im Rahmen seiner Aufsicht über die Flughafengebühren das Preisüberwachungsgesetz vom 20. Dezember 1985[^10] sinngemäss an.
+Das Bundesamt für Zivilluftfahrt (BAZL) wendet im Rahmen seiner Aufsicht über die Flughafengebühren das Preisüberwachungsgesetz vom 20. Dezember 1985[^12] sinngemäss an.
 
 ###### Art. 7 Entscheide des BAZL
 
@@ -95,7 +96,7 @@ Das Bundesamt für Zivilluftfahrt (BAZL) wendet im Rahmen seiner Aufsicht über 
 
 <sup>2</sup> Die Verfügungen werden im Bundesblatt veröffentlicht.
 
-<sup>3</sup> Sie treten frühestens 90 Tage, nachdem sie in Rechtskraft erwachsen sind, in Kraft.[^11]
+<sup>3</sup> Sie treten frühestens 90 Tage, nachdem sie in Rechtskraft erwachsen sind, in Kraft.[^13]
 
 ###### Art. 8 Entscheidfristen des BAZL
 
@@ -115,16 +116,29 @@ Der Flughafenhalter muss dem BAZL auf Anfrage Einblick in das betriebliche Rechn
 
 <sup>2</sup> Dieser Termin darf höchstens vier Jahre nach dem Inkrafttreten des Gebührenreglements liegen.
 
-###### Art. 11 Anpassung vor dem vorgesehenen Termin
+###### Art. 11 Anpassung vor dem vorgesehenen Termin am Flughafen Genf[^14]
 
 <sup>1</sup>
 
-Der Flughafenhalter kann ein Änderungsverfahren für die Flugbetriebsgebühren vor dem festgelegten Termin nur beginnen:
+Der Halter des Flughafens Genf kann ein Änderungsverfahren für die Flugbetriebsgebühren vor dem festgelegten Termin nur beginnen:
 
 - a. bei aussergewöhnlichen Umständen, die Auswirkungen auf die Kosten des Flughafenbetriebs haben;
-- b. bei Anpassungen des regulatorischen Umfeldes des Flughafens, die nicht voraussehbar waren und erhebliche Auswirkungen auf die Kosten haben.
+- b. bei Anpassungen des regulatorischen Umfeldes des Flughafens, die nicht voraussehbar waren und erhebliche Auswirkungen auf die Kosten haben.[^15]
 
 <sup>2</sup> Das BAZL kann die Durchführung eines Änderungsverfahrens oder direkt die Änderung der Gebühren jederzeit anordnen, wenn diese den Vorgaben der Gesetzgebung nicht entsprechen.
+
+###### Art. 11a[^16] Anpassung vor dem vorgesehenen Termin am Flughafen Zürich
+
+<sup>1</sup>
+
+Der Halter des Flughafens Zürich und Flughafennutzer, die im Zeitpunkt ihres Ersuchens zusammen einen Flugbetriebsgebührenanteil von mindestens zwanzig Prozent repräsentieren, können beim BAZL die vorzeitige Initiierung eines Änderungsverfahrens beantragen bei aussergewöhnlichen Umständen, die erhebliche Auswirkungen haben auf:
+
+- a. die der Gebührenberechnung zugrunde gelegten Prognosen; und
+- b. die am Ende der Gebührenperiode zu erwartende Über- oder Unterdeckung bei den Flughafengebühren.
+
+<sup>2</sup> Das BAZL entscheidet über den Antrag innerhalb von 60 Tagen nach dessen Eingang.
+
+<sup>3</sup> Wird das Gesuch bewilligt, so hat das BAZL überdies die Möglichkeit, das Vorverfahren gemäss Artikel 23 zu verkürzen. Es befindet darüber in seinem Entscheid.
 
 ###### Art. 12 Auslastungszuschläge
 
@@ -167,9 +181,13 @@ Die Flugbetriebsgebühren können entsprechend dem Umfang und der Qualität der 
 
 Die angemessene Verzinsung des auf dem Flughafen investierten Kapitals berechnet sich nach Anhang 1.
 
-###### Art. 18[^12]
+###### Art. 18[^17] Umgang mit einer Über- oder Unterdeckung bei den Flughafengebühren am Flughafen Zürich
 
-###### Art. 19[^13] Rechnungslegung
+<sup>1</sup> Wird in einer Gebührenperiode am Flughafen Zürich eine Über- oder Unterdeckung realisiert, so wird diese bei der Gebührenfestlegung für die anschliessende Gebührenperiode berücksichtigt; Absatz 2 bleibt vorbehalten.
+
+<sup>2</sup> Liegen wichtige Gründe vor, so kann im Rahmen einer einvernehmlichen Gebührenfestlegung gemäss dem 3. Abschnitt dieses Kapitels vereinbart werden, dass eine Unter- oder Überdeckung in der laufenden Gebührenperiode bei der Gebührenfestlegung für die anschliessende Gebührenperiode vorläufig nicht oder nur teilweise berücksichtigt, sondern zu einem späteren Zeitpunkt ausgeglichen wird.
+
+###### Art. 19[^18] Rechnungslegung
 
 <sup>1</sup>
 
@@ -209,30 +227,30 @@ Der Flughafenhalter führt im Anhang zu seiner Jahresrechnung eine Segmentberich
 - c. das betriebsnotwendige Vermögen gemäss Anhang 1 Ziffer 1.1;
 - d. die Rendite auf dem betriebsnotwendigen Vermögen kalkuliert auf Basis des Betriebsergebnisses nach kalkulatorischen Steuern oder steuerähnlichen Abgaben, jedoch vor Zinsen.
 
-<sup>7</sup> Die Richtigkeit der Segmentberichterstattung gemäss Absatz 6 ist durch ein staatlich beaufsichtigtes Revisionsunternehmen nach Artikel 7 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^14] zu bestätigen. Zusätzlich zu dieser vom Revisionsunternehmen durchzuführenden jährlichen Überprüfung kann das BAZL verlangen, dass der Flughafenhalter Zusatzaufträge für die Überprüfung der Segmentberichterstattung ausführen lässt.
+<sup>7</sup> Die Richtigkeit der Segmentberichterstattung gemäss Absatz 6 ist durch ein staatlich beaufsichtigtes Revisionsunternehmen nach Artikel 7 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^19] zu bestätigen. Zusätzlich zu dieser vom Revisionsunternehmen durchzuführenden jährlichen Überprüfung kann das BAZL verlangen, dass der Flughafenhalter Zusatzaufträge für die Überprüfung der Segmentberichterstattung ausführen lässt.
 
 ## 2. Abschnitt: Verfahrensablauf
 
-###### Art. 20 Grundsätze[^15]
+###### Art. 20 Grundsätze[^20]
 
 <sup>1</sup>
 
 Für die Festlegung der Flugbetriebsgebühren auf den Flughäfen Genf und Zürich gelten die folgenden Verfahrensregeln:
 
 - a. Der Flughafenhalter führt mit Flughafennutzern Verhandlungen über die Flugbetriebsgebühren; kommt eine Einigung zustande, so legt er die Gebühren basierend auf diesem Ergebnis fest (3. Abschnitt).
-- b.[^16] Kommt keine Einigung zustande oder wird das Verhandlungsergebnis vom BAZL abgelehnt (Art. 26 Abs. 5), so kann der Flughafenhalter dem BAZL einen Gebührenvorschlag zur Genehmigung unterbreiten; er berechnet die Gebühren aufgrund einer umfassenden Kostenberechnung nach dem 4. Abschnitt.
+- b.[^21] Kommt keine Einigung zustande oder wird das Verhandlungsergebnis vom BAZL abgelehnt (Art. 26 Abs. 5), so kann der Flughafenhalter dem BAZL einen Gebührenvorschlag zur Genehmigung unterbreiten; er berechnet die Gebühren aufgrund einer umfassenden Kostenberechnung nach dem 4. Abschnitt.
 
 <sup>2</sup> Der Flughafenhalter kann Verfahrensschritte wiederholen.
 
 <sup>3</sup> Ist der Flughafenhalter aufgrund dieser Verordnung oder geltender Vereinbarungen verpflichtet, die Flughafengebühren anzupassen, so darf er das Verfahren nicht abbrechen. Er darf Verfahrensschritte nicht wiederholen, mit Ausnahme der umfassenden Kostenberechnung bei Ablehnung des Gebührenvorschlags durch das BAZL.
 
-###### Art. 20a[^17] Information über das Verfahren
+###### Art. 20a[^22] Information über das Verfahren
 
 <sup>1</sup> Der Flughafenhalter gibt den in Artikel 22 Absatz 1 vorgesehenen Verhandlungsteilnehmern und dem BAZL den Verhandlungsbeginn sechs Monate im Voraus bekannt.
 
-<sup>2</sup> Der Flughafenhalter informiert 30 Tage vor dem Verhandlungsbeginn im Informationszirkular für die Luftfahrt (Aeronautical Information Circular, AIC)[^18] über die Verhandlungen.
+<sup>2</sup> Der Flughafenhalter informiert 30 Tage vor dem Verhandlungsbeginn im Informationszirkular für die Luftfahrt (Aeronautical Information Circular, AIC)[^23] über die Verhandlungen.[^24]
 
-###### Art. 20b[^19] Beteiligung weiterer Flughafennutzer am Verfahren
+###### Art. 20b[^25] Beteiligung weiterer Flughafennutzer am Verfahren
 
 Flughafennutzer und deren Verbände, die nicht direkt zu den Verhandlungen zugelassen sind, müssen sich für die Beteiligung am Verfahren gemäss Artikel 26 beziehungsweise Artikel 28*a* innerhalb von 30 Tagen beim Flughafenhalter sowie beim BAZL melden.
 
@@ -256,7 +274,7 @@ Der Flughafenhalter lädt folgende Flughafennutzer zu den Verhandlungen ein:
 
 <sup>2</sup> Das BAZL nimmt am Verhandlungsverfahren als Beobachter teil.
 
-###### Art. 23[^20] Vorverfahren
+###### Art. 23[^26] Vorverfahren
 
 <sup>1</sup> Spätestens drei Monate vor Verhandlungsbeginn informiert der Flughafenhalter über die Termine der Verhandlungen.
 
@@ -303,11 +321,12 @@ Die von den Verhandlungsparteien abgeschlossenen Vereinbarungen enthalten Bestim
 
 - a. das Gebührensystem;
 - b. die Gebührenhöhe;
-- c. die Dauer der Gebührenperiode.
+- c. die Dauer der Gebührenperiode;
+- d.[^27] die Umsetzung von Artikel 18 Absatz 2 am Flughafen Zürich.
 
 <sup>3</sup> Werden bis vier Monate nach dem Verhandlungsbeginn keine Vereinbarungen abgeschlossen, so sind die Verhandlungen gescheitert. Das BAZL kann diese Frist auf gemeinsamen Antrag aller Verhandlungsparteien einmalig um zwei Monate verlängern.
 
-###### Art. 26[^21] Überprüfung, Anpassung und Genehmigung der Vereinbarungen
+###### Art. 26[^28] Überprüfung, Anpassung und Genehmigung der Vereinbarungen
 
 <sup>1</sup> Der Flughafenhalter informiert Flughafennutzer, die sich gemäss Artikel 20*b* gemeldet haben, über das Verhandlungsergebnis. Er stellt mindestens Informationen über das Gebührensystem, die Gebührenhöhe sowie über die wesentlichen Berechnungsgrundlagen zur Verfügung.
 
@@ -324,7 +343,7 @@ Innerhalb von drei Wochen nach der Information können gegenüber dem Flughafenh
 
 <sup>5</sup> Wird beim BAZL eine Überprüfung gemäss Absatz 4 beantragt, genehmigt es die Vereinbarungen, wenn die Kriterien nach dem 1. Abschnitt dieses Kapitels und nach Artikel 21 erfüllt sind. Es informiert innerhalb von 30 Tagen über seinen voraussichtlichen Entscheid. Es fällt den Entscheid innerhalb von 60 Tagen nach Eingang des Antrages.
 
-###### Art. 27[^22] Erlass des Gebührenreglements
+###### Art. 27[^29] Erlass des Gebührenreglements
 
 Der Flughafenhalter erlässt das Gebührenreglement gemäss den Vereinbarungen. Es tritt frühestens 90 Tage nach dem Zeitpunkt in Kraft, in dem alle nach dieser Verordnung erforderlichen Verfahrensschritte definitiv abgeschlossen sind.
 
@@ -332,11 +351,11 @@ Der Flughafenhalter erlässt das Gebührenreglement gemäss den Vereinbarungen. 
 
 ###### Art. 28 Gebührenvorschlag
 
-<sup>1</sup> Unterbreitet der Flughafenhalter dem BAZL einen Gebührenvorschlag aufgrund einer umfassenden Kostenberechnung (Art. 20 Abs. 1 Bst. b), so muss er die detaillierten Berechnungsgrundlagen beilegen.[^23]
+<sup>1</sup> Unterbreitet der Flughafenhalter dem BAZL einen Gebührenvorschlag aufgrund einer umfassenden Kostenberechnung (Art. 20 Abs. 1 Bst. b), so muss er die detaillierten Berechnungsgrundlagen beilegen.[^30]
 
 <sup>2</sup> Er muss dem BAZL weitere Unterlagen einreichen, soweit diese für die Beurteilung der Gebührenhöhe erforderlich sind.
 
-###### Art. 28a[^24] Gewährung des rechtlichen Gehörs
+###### Art. 28a[^31] Gewährung des rechtlichen Gehörs
 
 <sup>1</sup> Neben dem Gebührenvorschlag gemäss Artikel 28 hat der Flughafenhalter dem BAZL eine Version des Gebührenvorschlags einzureichen, in der Geschäftsgeheimnisse geschwärzt sind. Die Schwärzungen sind gegenüber dem BAZL zu begründen.
 
@@ -344,7 +363,7 @@ Der Flughafenhalter erlässt das Gebührenreglement gemäss den Vereinbarungen. 
 
 ###### Art. 29 Berechnungsregeln
 
-<sup>1</sup> Die Berechnung der Gebühren erfolgt getrennt für die Segmente Flugverkehr, Luftsicherheit und PBEM.
+<sup>1</sup> Die Berechnung der Flugbetriebsgebühren erfolgt getrennt für die Segmente Flugverkehr, Luftsicherheit und PBEM.[^32]
 
 <sup>2</sup>
 
@@ -360,8 +379,15 @@ Grundlage für die Berechnung der Flugbetriebsgebühren bilden die folgenden Kos
 Von den Kosten in Abzug gebracht werden die folgenden Erträge:
 
 - a. Erträge, die im jeweiligen Segment aus anderen Quellen als den Flugbetriebsgebühren generiert werden;
-- b. im Segment Flugverkehr: Transferzahlungen aus dem nicht flugbetriebsrelevanten Teil gemäss Artikel 34;
+- b.[^33] im Segment Flugverkehr: Transferzahlungen aus dem nicht flugbetriebsrelevanten Teil gemäss Artikel 34; diese sind einzusetzen nach Steuern und steuerähnlichen Abgaben;
 - c. Subventionen.
+
+<sup>4</sup>
+
+Am Flughafen Zürich wird für die Berechnung der Flugbetriebsgebühren berücksichtigt:
+
+- a. eine realisierte Über- oder Unterdeckung in der laufenden Gebührenperiode bei der Gebührenfestlegung für die anschliessende Gebührenperiode (Art. 18 Abs. 1);
+- b. Vereinbarungen gemäss Artikel 18 Absatz 2 aus früheren Verfahren.[^34]
 
 ###### Art. 30 Verursacherprinzip
 
@@ -395,7 +421,7 @@ Er kann weitere Einrichtungen und Dienste dem Segment Flugverkehr zuweisen, wenn
 
 Zum Segment PBEM gehören sämtliche Einrichtungen und Dienste, die gemäss der Verordnung (EG) Nr. 1107/2006 vom Flughafenhalter bereitgestellt werden müssen.
 
-###### Art. 34[^25] Transferzahlung für das Segment Flugverkehr
+###### Art. 34[^35] Transferzahlung für das Segment Flugverkehr
 
 <sup>1</sup> 30 Prozent des ökonomischen Mehrwerts im nicht flugbetriebsrelevanten Bereich auf der Luftseite des Flughafens sowie im Bereich des Strassenfahrzeug-Parkings werden als Transferzahlungen zur Finanzierung der Kosten des Segments Flugverkehr des flugbetriebsrelevanten Bereichs verwendet.
 
@@ -405,13 +431,13 @@ Zum Segment PBEM gehören sämtliche Einrichtungen und Dienste, die gemäss der 
 
 ###### Art. 35 Entscheid des BAZL und Erlass des Gebührenreglements
 
-<sup>1</sup> Das BAZL informiert innerhalb von 30 Tagen über seinen voraussichtlichen Entscheid. Es fällt diesen innerhalb von vier Monaten nach Eingang des Gebührenvorschlags. In begründeten Ausnahmefällen kann diese Frist auf sechs Monate verlängert werden.[^26]
+<sup>1</sup> Das BAZL informiert innerhalb von 30 Tagen über seinen voraussichtlichen Entscheid. Es fällt diesen innerhalb von vier Monaten nach Eingang des Gebührenvorschlags. In begründeten Ausnahmefällen kann diese Frist auf sechs Monate verlängert werden.[^36]
 
 <sup>2</sup> Der Flughafenhalter erlässt das Gebührenreglement gemäss dem Genehmigungsentscheid.
 
 ## 5. Abschnitt: …
 
-###### Art. 36–38[^27]
+###### Art. 36–38[^37]
 
 # 3. Kapitel: Flugbetriebsgebühren der übrigen Flughäfen
 
@@ -446,9 +472,9 @@ Den betroffenen Flughafennutzern sind folgende Angaben zur geplanten Gebührenä
 
 ###### Art. 42 Veröffentlichung und Überprüfung
 
-<sup>1</sup> Der Flughafenhalter veröffentlicht die Gebührenänderungen spätestens 30 Tage vor dem Inkrafttreten im Informationszirkular für die Luftfahrt (Aeronautical Information Circular, AIC)[^28].
+<sup>1</sup> Der Flughafenhalter veröffentlicht die Gebührenänderungen spätestens 30 Tage vor dem Inkrafttreten im AIC[^38].[^39]
 
-<sup>2</sup> Jeder betroffene Flughafennutzer kann beim BAZL innerhalb von 30 Tagen nach Veröffentlichung im AIC[^29] die Überprüfung der Gebühren beantragen. Der Antrag ist zu begründen.[^30]
+<sup>2</sup> Jeder betroffene Flughafennutzer kann beim BAZL innerhalb von 30 Tagen nach Veröffentlichung im AIC[^40] die Überprüfung der Gebühren beantragen. Der Antrag ist zu begründen.[^41]
 
 <sup>3</sup> Das BAZL entscheidet über die Genehmigung des Gebührenvorschlags innerhalb von 60 Tagen nach Eingang des Antrags.
 
@@ -462,7 +488,7 @@ Den betroffenen Flughafennutzern sind folgende Angaben zur geplanten Gebührenä
 
 <sup>2</sup>
 
-Zugangsentgelte können insbesondere erhoben werden für:[^31]
+Zugangsentgelte können insbesondere erhoben werden für:[^42]
 
 - a. Zugänge für Fahrzeuge und Personen;
 - b. Zutritts- und Sicherheitskontrollen von Mitarbeiterinnen und Mitarbeitern und von Fahrzeugen.
@@ -494,13 +520,13 @@ Die Zugangs- und die Nutzungsentgelte bemessen sich nach den folgenden Kosten:
 
 <sup>3</sup> Die Bemessung der einzelnen Tarife hat auf der Grundlage verursachergerechter Kriterien zu erfolgen. Es können Pauschalbeträge festgelegt werden.
 
-<sup>4</sup> Die Kosten und die Erträge sind pro Segment transparent auszuweisen und im Anhang zur Jahresrechnung zu publizieren. Für die Flughäfen Genf und Zürich sind die Vorgaben gemäss Artikel 19 zu beachten.[^32]
+<sup>4</sup> Die Kosten und die Erträge sind pro Segment transparent auszuweisen und im Anhang zur Jahresrechnung zu publizieren. Für die Flughäfen Genf und Zürich sind die Vorgaben gemäss Artikel 19 zu beachten.[^43]
 
 ###### Art. 46 Veröffentlichung und Überprüfung
 
-<sup>1</sup> Der Flughafenhalter veröffentlicht die Zugangs- und die Nutzungsentgelte spätestens 30 Tage vor dem Inkrafttreten im AIC[^33]. Er stellt Informationen über die für die Berechnung verwendeten finanziellen und rechnerischen Grundlagen zur Verfügung.[^34]
+<sup>1</sup> Der Flughafenhalter veröffentlicht die Zugangs- und die Nutzungsentgelte spätestens 30 Tage vor dem Inkrafttreten im AIC[^44]. Er stellt Informationen über die für die Berechnung verwendeten finanziellen und rechnerischen Grundlagen zur Verfügung.[^45]
 
-<sup>2</sup> Die betroffenen Flughafennutzer können beim BAZL innerhalb von 30 Tagen nach Veröffentlichung im AIC die Überprüfung der Höhe der Zugangs- und der Nutzungsentgelte beantragen. Der Antrag ist zu begründen.[^35]
+<sup>2</sup> Die betroffenen Flughafennutzer können beim BAZL innerhalb von 30 Tagen nach Veröffentlichung im AIC die Überprüfung der Höhe der Zugangs- und der Nutzungsentgelte beantragen. Der Antrag ist zu begründen.[^46]
 
 <sup>3</sup> Das BAZL entscheidet innerhalb von 60 Tagen nach Eingang des Antrags.
 
@@ -521,7 +547,7 @@ Zu berücksichtigen sind mindestens die folgenden Emissionen:
 
 ###### Art. 48 Messgeräte und Berechnungsverfahren
 
-<sup>1</sup> Messgeräte, die zur Ermittlung der Lärmimmissionen verwendet werden, unterliegen der Messmittelverordnung vom 15. Februar 2006[^36] und den entsprechenden Ausführungsbestimmungen des Eidgenössischen Justiz- und Polizeidepartements.
+<sup>1</sup> Messgeräte, die zur Ermittlung der Lärmimmissionen verwendet werden, unterliegen der Messmittelverordnung vom 15. Februar 2006[^47] und den entsprechenden Ausführungsbestimmungen des Eidgenössischen Justiz- und Polizeidepartements.
 
 <sup>2</sup> Für die Feststellung der Schadstoffemissionen sind international anerkannte und harmonisierte Berechnungsverfahren internationaler Zivilluftfahrtorganisationen zu verwenden.
 
@@ -529,11 +555,15 @@ Zu berücksichtigen sind mindestens die folgenden Emissionen:
 
 Für Starts und Landungen während der morgendlichen und der abendlichen Randstunden können höhere Flugbetriebsgebühren festgelegt werden.
 
+###### Art. 49a[^48] Sachplan Verkehr, Teil Infrastruktur Luftfahrt
+
+Bei der Festlegung der Flugbetriebsgebühren mit Lenkungswirkung im Bereich des Umweltschutzes sind die relevanten Bestimmungen des Sachplans Verkehr, Teil Infrastruktur Luftfahrt (SIL)[^49] zu berücksichtigen.
+
 # 5. Kapitel: Schlussbestimmungen
 
 ###### Art. 50 Änderung bisherigen Rechts
 
-…[^37]
+…[^50]
 
 ###### Art. 51 Übergangsbestimmungen
 
@@ -552,17 +582,27 @@ Die Flugbetriebsgebühren müssen dieser Verordnung angepasst sein:
 
 Weist der Flughafenhalter nach, dass seine jährliche Durchschnittsrendite für den gesamten Flughafenbetrieb während der letzten zehn Jahre vor Inkrafttreten dieser Verordnung unter der für den entsprechenden Zeitraum angemessenen Kapitalverzinsung (Art. 17 und Anhang 1) liegt, so kann er beim BAZL beantragen, dass ein Teil dieser Differenz bei der Festlegung der Flughafengebühren berücksichtigt wird. Dabei gilt Folgendes:
 
-- a. Die Renditedifferenzen sind detailliert auszuweisen und durch ein staatlich beaufsichtigtes Revisionsunternehmen nach Artikel 7 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^38] zu bestätigen.
+- a. Die Renditedifferenzen sind detailliert auszuweisen und durch ein staatlich beaufsichtigtes Revisionsunternehmen nach Artikel 7 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^51] zu bestätigen.
 - b. Das BAZL kann eine Finanzierung von höchstens 50 Prozent der Renditedifferenz bewilligen.
 - c. Die Berücksichtigung der Renditedifferenz bei der Festlegung der Flughafengebühren gemäss diesem Absatz ist längstens bis zum 31. Oktober 2018 erlaubt. Das BAZL kann die Frist auf Antrag des Flughafenhalters einmalig um drei Jahre verlängern.
 
-###### Art. 51a[^39] Übergangsbestimmungen zur Änderung vom 14. Juni 2019
+###### Art. 51a[^52] Übergangsbestimmungen zur Änderung vom 14. Juni 2019
 
 <sup>1</sup> Die Flugbetriebsgebühren für die Flughäfen Genf und Zürich müssen dieser Verordnung spätestens mit Abschluss des ersten Verfahrens zur Gebührenanpassung nach Inkrafttreten dieser Verordnung angepasst sein. Verfahren, die zum Zeitpunkt des Inkrafttretens bereits laufen, werden gemäss der zu Beginn des Verfahrens geltenden Verordnung beendet. Als Beginn des Verfahrens gilt der gemäss Artikel 10 Absatz 1 vorgesehene Zeitpunkt der Eröffnung des Verfahrens durch den Flughafenhalter.
 
 <sup>2</sup> Die Flugbetriebsgebühren für die übrigen Flughäfen müssen dieser Verordnung spätestens mit der ersten Gebührenanpassung nach dem Inkrafttreten dieser Verordnung angepasst sein.
 
 <sup>3</sup> Die Zugangs- und die Nutzungsentgelte müssen mit der ersten Anpassung nach Inkrafttreten dieser Verordnung angepasst werden.
+
+###### Art. 51b[^53] Übergangsbestimmungen zur Änderung vom 13. November 2024
+
+<sup>1</sup> Die Flugbetriebsgebühren für die Flughäfen Genf und Zürich müssen mit Abschluss des ersten Verfahrens zur Gebührenanpassung nach Inkrafttreten dieser Verordnung angepasst sein. Verfahren, die zum Zeitpunkt des Inkrafttretens bereits laufen, werden gemäss der zu Beginn des Verfahrens geltenden Verordnung beendet. Als Beginn des Verfahrens gilt der gemäss Artikel 10 Absatz 1 vorgesehene Zeitpunkt der Eröffnung des Verfahrens durch den Flughafenhalter.
+
+<sup>2</sup> Die Flugbetriebsgebühren für die übrigen Flughäfen müssen mit der ersten Gebührenanpassung nach dem Inkrafttreten dieser Verordnung angepasst sein.
+
+<sup>3</sup> Die Zugangs- und die Nutzungsentgelte müssen mit der ersten Anpassung nach Inkrafttreten dieser Verordnung angepasst sein.
+
+<sup>4</sup> Die vor dem Inkrafttreten dieser Verordnung anwendbaren Gebühren bleiben gültig bis zum Inkrafttreten der neuen Gebühren.
 
 ###### Art. 52 Inkrafttreten
 
@@ -632,37 +672,51 @@ Anhang 3
 [^3]: Richtlinie 96/67/EG des Rates vom 15. Okt. 1996 über den Zugang zum Markt der Bodenabfertigungsdienste auf den Flughäfen der Gemeinschaft
 [^4]: Verordnung (EG) Nr. 1107/2006 des Europäischen Parlaments und des Rates vom 5. Juli 2006 über die Rechte von behinderten Flugreisenden und Flugreisenden mit eingeschränkter Mobilität
 [^5]: SR 0.748.127.192.68
-[^6]: Das AIP kann gegen Entgelt bezogen werden bei: Skyguide, Postfach 23, 8602 Wangen bei Dübendorf; www.skyguide.ch. Es kann gratis eingesehen werden beim Bundesamt für Zivilluftfahrt (BAZL), Mühlestrasse 2, 3063 Ittigen.
-[^7]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
-[^8]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
-[^9]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
-[^10]: SR 942.20
-[^11]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
-[^12]: Aufgehoben durch Ziff. I der V vom 14. Juni 2019, mit Wirkung seit 1. Aug. 2019 (AS 2019 2067).
+[^6]: Eingefügt durch Ziff. I der V vom 13. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 709).
+[^7]: Fassung gemäss Ziff. I der V vom 13. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 709).
+[^8]: Das AIP kann gegen Entgelt bezogen werden bei Skyguide, Postfach 23, 8602 Wangen bei Dübendorf; www.skyguide.ch. Es kann gratis eingesehen werden beim Bundesamt für Zivilluftfahrt (BAZL), Papiermühlestrasse 172, 3063 Ittigen.
+[^9]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^10]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^11]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^12]: SR 942.20
 [^13]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
-[^14]: SR 221.302
-[^15]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
-[^16]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
-[^17]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
-[^18]: Das AIC kann gegen Entgelt bezogen werden bei: Skyguide, Postfach 23, 8602 Wangen bei Dübendorf; www.skyguide.ch. Es kann gratis eingesehen werden beim Bundesamt für Zivilluftfahrt (BAZL), Mühlestrasse 2, 3063 Ittigen.
-[^19]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
-[^20]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^14]: Fassung gemäss Ziff. I der V vom 13. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 709).
+[^15]: Fassung gemäss Ziff. I der V vom 13. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 709).
+[^16]: Eingefügt durch Ziff. I der V vom 13. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 709).
+[^17]: Fassung gemäss Ziff. I der V vom 13. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 709).
+[^18]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^19]: SR 221.302
+[^20]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
 [^21]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
-[^22]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
-[^23]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
-[^24]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
-[^25]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^22]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^23]: Das AIC kann gegen Entgelt bezogen werden bei Skyguide, Postfach 23, 8602 Wangen bei Dübendorf; www.skyguide.ch. Es kann gratis eingesehen werden beim Bundesamt für Zivilluftfahrt (BAZL), Papiermühlestrasse 172, 3063 Ittigen.
+[^24]: Fassung gemäss Ziff. I der V vom 13. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 709).
+[^25]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
 [^26]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
-[^27]: Aufgehoben durch Ziff. I der V vom 14. Juni 2019, mit Wirkung seit 1. Aug. 2019 (AS 2019 2067).
-[^28]: Das AIC kann gegen Entgelt bezogen werden bei: Skyguide, Postfach 23, 8602 Wangen bei Dübendorf; www.skyguide.ch. Es kann gratis eingesehen werden beim Bundesamt für Zivilluftfahrt (BAZL), Mühlestrasse 2, 3063 Ittigen.
-[^29]: Siehe Fussnote zu Art. 20a Abs. 2.
+[^27]: Eingefügt durch Ziff. I der V vom 13. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 709).
+[^28]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^29]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
 [^30]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
-[^31]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
-[^32]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
-[^33]: Siehe Fussnote zu Art. 20a Abs. 2.
-[^34]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^31]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^32]: Fassung gemäss Ziff. I der V vom 13. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 709).
+[^33]: Fassung gemäss Ziff. I der V vom 13. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 709).
+[^34]: Eingefügt durch Ziff. I der V vom 13. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 709).
 [^35]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
-[^36]: SR 941.210
-[^37]: Die Änderung kann unter AS 2012 2753 konsultiert werden.
-[^38]: SR 221.302
-[^39]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^36]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^37]: Aufgehoben durch Ziff. I der V vom 14. Juni 2019, mit Wirkung seit 1. Aug. 2019 (AS 2019 2067).
+[^38]: Siehe Fussnote zu Art. 20a Abs. 2.
+[^39]: Fassung gemäss Ziff. I der V vom 13. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 709).
+[^40]: Siehe Fussnote zu Art. 20a Abs. 2.
+[^41]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^42]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^43]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^44]: Siehe Fussnote zu Art. 20a Abs. 2.
+[^45]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^46]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^47]: SR 941.210
+[^48]: Eingefügt durch Ziff. I der V vom 13. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 709).
+[^49]: Der SIL kann unter: www.bazl.admin.ch eingesehen werden.
+[^50]: Die Änderung kann unter AS 2012 2753 konsultiert werden.
+[^51]: SR 221.302
+[^52]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^53]: Eingefügt durch Ziff. I der V vom 13. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 709).

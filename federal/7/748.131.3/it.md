@@ -4,8 +4,8 @@ sr: "748.131.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/328"
 title: "Ordinanza del 25 aprile 2012 sulle tasse aeroportuali"
 lang: "it"
-version: "2019-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/328/20190801/it/xml/fedlex-data-admin-ch-eli-cc-2012-328-20190801-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/328/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2012-328-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sulle tasse aeroportuali
 
-del 25 aprile 2012 (Stato 1° agosto 2019)
+del 25 aprile 2012 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -61,7 +61,8 @@ Ai sensi della presente ordinanza s’intende per:
 - d. *infrastruttura centralizzata**:* infrastrutture e servizi che, a causa della loro complessità o per ragioni di costi o di protezione dell’ambiente, non è possibile predisporre divisi o in più unità;
 - e. *area lato volo*: la parte dell’aeroporto accessibile al pubblico solamente con un’autorizzazione speciale;
 - f. *area lato città*: la parte dell’aeroporto accessibile al pubblico senza autorizzazione speciale;
-- g. *plusvalore economico**:*l’utile conseguito, detratta un’adeguata rimunerazione del capitale (art. 17), sul risultato d’esercizio prima degli interessi e dopo deduzione delle imposte o dei tributi a carattere d’imposta.
+- g. *plusvalore economico**:*l’utile conseguito, detratta un’adeguata rimunerazione del capitale (art. 17), sul risultato d’esercizio prima degli interessi e dopo deduzione delle imposte o dei tributi a carattere d’imposta;
+- h.[^6] *copertura in eccesso o copertura insufficiente*: la differenza calcolata e realizzata per un periodo tariffale tra i proventi totali nel settore rilevante per le operazioni di volo, compresi i trasferimenti di cui all’articolo 34, e i costi totali nel settore rilevante per le operazioni di volo, compresa l’adeguata rimunerazione del capitale di cui all’articolo 17.
 
 ###### Art. 3 Riscossione delle tasse aeroportuali
 
@@ -71,15 +72,15 @@ Ai sensi della presente ordinanza s’intende per:
 
 ###### Art. 4 Pubblicazione delle tasse aeroportuali
 
-L’esercente dell’aeroporto pubblica le tasse aeroportuali nella Pubblicazione d’informazioni aeronautiche della Svizzera («Aeronautical Information Publication», AIP)[^6].
+L’esercente dell’aeroporto pubblica le tasse aeroportuali nella Pubblicazione d’informazioni aeronautiche della Svizzera («Aeronautical Information Publication», AIP)[^7].[^8]
 
 ###### Art. 5 Assoggettamento alle tasse
 
-<sup>1</sup> Le tasse per le operazioni di volo per i voli effettuati sulla base di una concessione di rotta sono dovute dal concessionario.[^7]
+<sup>1</sup> Le tasse per le operazioni di volo per i voli effettuati sulla base di una concessione di rotta sono dovute dal concessionario.[^9]
 
-<sup>2</sup> Se il pagamento non può essere preteso dal concessionario o se il volo non viene effettuato sulla base di una concessione di rotta, subentra l’esercente dell’aeromobile in arrivo o in partenza. Se il pagamento non può essere preteso nemmeno da quest’ultimo, subentra il proprietario dell’aeromobile in partenza o in arrivo.[^8]
+<sup>2</sup> Se il pagamento non può essere preteso dal concessionario o se il volo non viene effettuato sulla base di una concessione di rotta, subentra l’esercente dell’aeromobile in arrivo o in partenza. Se il pagamento non può essere preteso nemmeno da quest’ultimo, subentra il proprietario dell’aeromobile in partenza o in arrivo.[^10]
 
-<sup>2bis</sup> Per quanto concerne le tasse per le merci, risponde solidalmente lo spedizioniere.[^9]
+<sup>2bis</sup> Per quanto concerne le tasse per le merci, risponde solidalmente lo spedizioniere.[^11]
 
 <sup>3</sup> Le indennità di accesso sono dovute dalla persona giuridica o fisica che fa uso dell’accesso all’area lato volo. L’esercente dell’aeroporto può esentare dal pagamento delle indennità di accesso le persone che fanno uso dell’accesso soltanto occasionalmente.
 
@@ -87,7 +88,7 @@ L’esercente dell’aeroporto pubblica le tasse aeroportuali nella Pubblicazion
 
 ###### Art. 6 Sorveglianza
 
-Nel quadro della sua vigilanza sulle tasse aeroportuali, l’Ufficio federale dell’aviazione civile (UFAC) applica per analogia la legge federale del 20 dicembre 1985[^10] sulla sorveglianza dei prezzi.
+Nel quadro della sua vigilanza sulle tasse aeroportuali, l’Ufficio federale dell’aviazione civile (UFAC) applica per analogia la legge federale del 20 dicembre 1985[^12] sulla sorveglianza dei prezzi.
 
 ###### Art. 7 Decisioni dell’UFAC
 
@@ -95,7 +96,7 @@ Nel quadro della sua vigilanza sulle tasse aeroportuali, l’Ufficio federale de
 
 <sup>2</sup> Le decisioni sono pubblicate nel Foglio federale.
 
-<sup>3</sup> Entrano in vigore al più presto 90 giorni dopo essere passate in giudicato.[^11]
+<sup>3</sup> Entrano in vigore al più presto 90 giorni dopo essere passate in giudicato.[^13]
 
 ###### Art. 8 Termini di decisione dell’UFAC
 
@@ -115,16 +116,29 @@ Su richiesta dell’UFAC, l’esercente dell’aeroporto deve consentirgli di co
 
 <sup>2</sup> Tale termine può essere fissato al massimo a quattro anni dopo l’entrata in vigore del regolamento tariffale.
 
-###### Art. 11 Adeguamento prima del termine previsto
+###### Art. 11 Adeguamento prima del termine previsto all’aeroporto di Ginevra[^14]
 
 <sup>1</sup>
 
-L’esercente dell’aeroporto può avviare una procedura di modifica per le tasse per le operazioni di volo prima del termine previsto soltanto:
+L’esercente dell’aeroporto di Ginevra può avviare una procedura di modifica per le tasse per le operazioni di volo prima del termine previsto soltanto:
 
 - a. in caso di circostanze straordinarie aventi ripercussioni sui costi d’esercizio dell’aeroporto;
-- b. in caso di adeguamenti del contesto normativo dell’aeroporto che non erano prevedibili e aventi notevoli ripercussioni sui costi.
+- b. in caso di adeguamenti del contesto normativo dell’aeroporto che non erano prevedibili e aventi notevoli ripercussioni sui costi.[^15]
 
 <sup>2</sup> L’UFAC può ordinare in qualsiasi momento lo svolgimento di una procedura di adeguamento o direttamente la modifica delle tasse se esse non sono conformi alle disposizioni legali.
+
+###### Art. 11a[^16] Adeguamento prima del termine previsto all’aeroporto di Zurigo
+
+<sup>1</sup>
+
+L’esercente dell’aeroporto di Zurigo e gli utenti dell’aeroporto che al momento della richiesta rappresentano insieme una quota delle tasse per le operazioni di volo pari almeno al 20 per cento, possono chiedere all’UFAC l’avvio anticipato di una procedura di modifica in caso di circostanze straordinarie aventi ripercussioni significative:
+
+- a. sulle previsioni su cui si basa il calcolo delle tasse; e
+- b. sulla copertura in eccesso o sulla copertura insufficiente delle tasse aeroportuali attesa alla fine del periodo tariffale.
+
+<sup>2</sup> L’UFAC decide sulla richiesta entro 60 giorni dalla sua ricezione.
+
+<sup>3</sup> Se la richiesta è accolta, l’UFAC ha anche la possibilità di abbreviare la procedura preliminare di cui all’articolo 23. A questo riguardo si esprime nella sua decisione.
 
 ###### Art. 12 Supplementi per sollecitazione
 
@@ -167,9 +181,13 @@ Le tasse per le operazioni di volo possono essere determinate in modo differenzi
 
 L’adeguata rimunerazione del capitale investito nell’aeroporto si calcola secondo l’allegato 1.
 
-###### Art. 18[^12]
+###### Art. 18[^17] Gestione delle coperture in eccesso o delle coperture insufficienti delle tasse aeroportuali all’aeroporto di Zurigo
 
-###### Art. 19[^13] Rendiconto
+<sup>1</sup> Se in un periodo tariffale all’aeroporto di Zurigo si realizza una copertura in eccesso o una copertura insufficiente, se ne tiene conto nel determinare le tasse per il periodo tariffale successivo; è fatto salvo il capoverso 2.
+
+<sup>2</sup> Se vi sono ragioni importanti, nell’ambito di una determinazione di comune accordo delle tasse secondo la sezione 3 del presente capitolo, si può concordare che una copertura in eccesso o una copertura insufficiente nel periodo tariffale in corso non venga per il momento, o venga solo in parte, presa in considerazione nella determinazione delle tasse per il periodo tariffale successivo, ma venga compensata in un secondo tempo.
+
+###### Art. 19[^18] Rendiconto
 
 <sup>1</sup>
 
@@ -209,30 +227,30 @@ Nell’allegato al conto annuale l’esercente dell’aeroporto presenta un rend
 - c. i beni patrimoniali necessari all’esercizio di cui all’allegato 1 numero 1.1;
 - d. il rendimento sui beni patrimoniali necessari all’esercizio, calcolati sulla base del risultato d’esercizio dopo imposte calcolatorie o tributi a carattere d’imposta, tuttavia prima degli interessi.
 
-<sup>7</sup> L’esattezza del rendiconto sui segmenti di cui al capoverso 6 deve essere confermata da un’impresa di revisione sotto sorveglianza statale secondo l’articolo 7 della legge del 16 dicembre 2005[^14] sui revisori. In aggiunta a questa verifica annuale condotta da un’impresa di revisione l’UFAC può chiedere all’esercente dell’aeroporto di affidare incarichi supplementari per il controllo del rendiconto sui segmenti.
+<sup>7</sup> L’esattezza del rendiconto sui segmenti di cui al capoverso 6 deve essere confermata da un’impresa di revisione sotto sorveglianza statale secondo l’articolo 7 della legge del 16 dicembre 2005[^19] sui revisori. In aggiunta a questa verifica annuale condotta da un’impresa di revisione l’UFAC può chiedere all’esercente dell’aeroporto di affidare incarichi supplementari per il controllo del rendiconto sui segmenti.
 
 ## Sezione 2: Svolgimento della procedura
 
-###### Art. 20 Principi[^15]
+###### Art. 20 Principi[^20]
 
 <sup>1</sup>
 
 Per determinare le tasse per le operazioni di volo agli aeroporti di Ginevra e Zurigo, si applicano le seguenti norme procedurali:
 
 - a. l’esercente dell’aeroporto negozia le tasse per le operazioni di volo con gli utenti dell’aeroporto; se si giunge a un accordo, determina le tasse basandosi su tale risultato (sez. 3);
-- b.[^16] se non si giunge a un accordo o se il risultato del negoziato è respinto dall’UFAC (art. 26 cpv. 5), l’esercente dell’aeroporto può sottoporre a quest’ultimo per approvazione una proposta tariffale; calcola le tasse sulla base di un calcolo dei costi completo ai sensi della sezione 4.
+- b.[^21] se non si giunge a un accordo o se il risultato del negoziato è respinto dall’UFAC (art. 26 cpv. 5), l’esercente dell’aeroporto può sottoporre a quest’ultimo per approvazione una proposta tariffale; calcola le tasse sulla base di un calcolo dei costi completo ai sensi della sezione 4.
 
 <sup>2</sup> L’esercente dell’aeroporto può ripetere passi della procedura.
 
 <sup>3</sup> Se, sulla base della presente ordinanza o di convenzioni in vigore, è tenuto ad adeguare le tasse aeroportuali, l’esercente dell’aeroporto non può interrompere la procedura. Non può ripetere passi della procedura, eccezion fatta per il calcolo dei costi completo in caso di rifiuto della proposta tariffale da parte dell’UFAC.
 
-###### Art. 20a[^17] Informazione sulla procedura
+###### Art. 20a[^22] Informazione sulla procedura
 
 <sup>1</sup> L’esercente dell’aeroporto comunica ai partecipanti ai negoziati di cui all’articolo 22 capoverso 1 e all’UFAC l’inizio dei negoziati con sei mesi di anticipo.
 
-<sup>2</sup> L’esercente dell’aeroporto informa dei negoziati 30 giorni prima del loro inizio nella circolare d’informazioni aeronautiche («Aeronautical Information Circular», AIC)[^18].
+<sup>2</sup> L’esercente dell’aeroporto informa dei negoziati 30 giorni prima del loro inizio nella circolare d’informazioni aeronautiche («Aeronautical Information Circular», AIC)[^23].[^24]
 
-###### Art. 20b[^19] Partecipazione di altri utenti dell’aeroporto alla procedura
+###### Art. 20b[^25] Partecipazione di altri utenti dell’aeroporto alla procedura
 
 Gli utenti dell’aeroporto e le loro associazioni che non sono ammessi direttamente ai negoziati devono annunciarsi entro 30 giorni presso l’esercente dell’aeroporto e presso l’UFAC per poter partecipare alla procedura conformemente agli articoli 26 o 28*a*.
 
@@ -256,7 +274,7 @@ L’esercente dell’aeroporto invita i seguenti utenti dell’aeroporto ai nego
 
 <sup>2</sup> L’UFAC partecipa alla procedura negoziale in qualità di osservatore.
 
-###### Art. 23[^20] Procedura preliminare
+###### Art. 23[^26] Procedura preliminare
 
 <sup>1</sup> Al più tardi tre mesi prima dell’inizio dei negoziati l’esercente dell’aeroporto comunica le date dei negoziati.
 
@@ -303,11 +321,12 @@ Le convenzioni concluse dalle parti ai negoziati contengono disposizioni concern
 
 - a. il sistema tariffale;
 - b. l’ammontare delle tasse;
-- c. la durata del periodo tariffale.
+- c. la durata del periodo tariffale;
+- d.[^27] l’attuazione dell’articolo 18 capoverso 2 all’aeroporto di Zurigo.
 
 <sup>3</sup> Se entro quattro mesi dopo l’inizio dei negoziati non vengono concluse convenzioni, i negoziati sono falliti. Su richiesta congiunta di tutte le parti ai negoziati, l’UFAC può prorogare un’unica volta di due mesi questo termine.
 
-###### Art. 26[^21] Verifica, adeguamento e approvazione delle convenzioni
+###### Art. 26[^28] Verifica, adeguamento e approvazione delle convenzioni
 
 <sup>1</sup> L’esercente dell’aeroporto informa sul risultato dei negoziati gli utenti dell’aeroporto che si sono annunciati conformemente all’articolo 20*b*. Mette a disposizione almeno le informazioni riguardanti il sistema tariffale, l’ammontare delle tasse e le basi di calcolo essenziali.
 
@@ -324,7 +343,7 @@ Entro tre settimane dopo che l’informazione è stata diffusa, possono fare ric
 
 <sup>5</sup> Se all’UFAC viene chiesto un riesame di cui al capoverso 4, esso approva le convenzioni se i criteri di cui alla sezione 1 del presente capitolo e all’articolo 21 sono soddisfatti. Informa entro 30 giorni sulla sua presumibile decisione. Prende la decisione entro 60 giorni dalla ricezione della richiesta.
 
-###### Art. 27[^22] Emanazione del regolamento tariffale
+###### Art. 27[^29] Emanazione del regolamento tariffale
 
 L’esercente dell’aeroporto emana il regolamento tariffale conformemente alle convenzioni. Tale regolamento entra in vigore al più presto 90 giorni dopo la conclusione definitiva di tutti i passi della procedura previsti nella presente ordinanza.
 
@@ -332,11 +351,11 @@ L’esercente dell’aeroporto emana il regolamento tariffale conformemente alle
 
 ###### Art. 28 Proposta tariffale
 
-<sup>1</sup> Se sottopone all’UFAC una proposta tariffale basata su un calcolo dei costi completo (art. 20 cpv. 1 lett. b), l’esercente dell’aeroporto deve allegarvi le basi di calcolo dettagliate.[^23]
+<sup>1</sup> Se sottopone all’UFAC una proposta tariffale basata su un calcolo dei costi completo (art. 20 cpv. 1 lett. b), l’esercente dell’aeroporto deve allegarvi le basi di calcolo dettagliate.[^30]
 
 <sup>2</sup> Deve fornire all’UFAC ulteriori documenti necessari per valutare l’ammontare delle tasse.
 
-###### Art. 28a[^24] Concessione del diritto di essere sentito
+###### Art. 28a[^31] Concessione del diritto di essere sentito
 
 <sup>1</sup> Oltre alla proposta tariffale di cui all’articolo 28, l’esercente dell’aeroporto deve presentare all’UFAC una versione della stessa in cui sono stati anneriti i segreti commerciali. I passaggi anneriti devono essere motivati all’UFAC.
 
@@ -344,7 +363,7 @@ L’esercente dell’aeroporto emana il regolamento tariffale conformemente alle
 
 ###### Art. 29 Norme di calcolo
 
-<sup>1</sup> Il calcolo delle tasse avviene separatamente per i segmenti traffico aereo, sicurezza aerea e PDMR.
+<sup>1</sup> Il calcolo delle tasse per le operazioni di volo avviene separatamente per i segmenti traffico aereo, sicurezza aerea e PDMR.[^32]
 
 <sup>2</sup>
 
@@ -360,8 +379,15 @@ La base per calcolare le tasse per le operazioni di volo sono i costi seguenti:
 Sono dedotti dai costi i seguenti proventi:
 
 - a. proventi generati da fonti diverse dalle tasse aeroportuali nel rispettivo segmento;
-- b. nel segmento traffico aereo: i trasferimenti dalla parte non rilevante per le operazioni di volo conformemente all’articolo 34;
+- b.[^33] nel segmento traffico aereo: i trasferimenti dalla parte non rilevante per le operazioni di volo conformemente all’articolo 34; questi devono essere utilizzati dopo le imposte e i tributi a carattere d’imposta;
 - c. sovvenzioni.
+
+<sup>4</sup>
+
+All’aeroporto di Zurigo, per il calcolo delle tasse per le operazioni di volo si tiene conto di:
+
+- a. una copertura in eccesso o una copertura insufficiente realizzata nel periodo tariffale in corso nella determinazione delle tasse per il periodo tariffale successivo (art. 18 cpv. 1);
+- b. accordi secondo l’articolo 18 capoverso 2 risalenti a procedure precedenti.[^34]
 
 ###### Art. 30 Principio di causalità
 
@@ -395,7 +421,7 @@ Può attribuire altre infrastrutture e servizi al segmento traffico aereo se sod
 
 Al segmento PDMR appartiene l’insieme delle infrastrutture e dei servizi che, conformemente al regolamento (CE) n. 1107/2006, devono essere predisposti dall’esercente dell’aeroporto.
 
-###### Art. 34[^25] Trasferimento per il segmento traffico aereo
+###### Art. 34[^35] Trasferimento per il segmento traffico aereo
 
 <sup>1</sup> Il 30 per cento del plusvalore economico nel settore non rilevante per le operazioni di volo sull’area lato volo dell’aeroporto nonché nel settore del parcheggio per veicoli stradali è utilizzato a titolo di trasferimento per finanziare i costi del segmento traffico aereo del settore rilevante per le operazioni di volo.
 
@@ -405,13 +431,13 @@ Al segmento PDMR appartiene l’insieme delle infrastrutture e dei servizi che, 
 
 ###### Art. 35 Decisione dell’UFAC ed emanazione del regolamento tariffale
 
-<sup>1</sup> L’UFAC informa entro 30 giorni sulla sua presumibile decisione. Prende la decisione entro quattro mesi dal ricevimento della proposta tariffale. In casi eccezionali motivati questo termine può essere prolungato a sei mesi.[^26]
+<sup>1</sup> L’UFAC informa entro 30 giorni sulla sua presumibile decisione. Prende la decisione entro quattro mesi dal ricevimento della proposta tariffale. In casi eccezionali motivati questo termine può essere prolungato a sei mesi.[^36]
 
 <sup>2</sup> L’esercente dell’aeroporto emana il regolamento tariffale conformemente alla decisione di approvazione.
 
 ## Sezione 5: ...
 
-###### Art. 36 a 38[^27]
+###### Art. 36 a 38[^37]
 
 # Capitolo 3: Tasse per le operazioni di volo degli altri aeroporti
 
@@ -446,9 +472,9 @@ Agli utenti dell’aeroporto interessati sono messe a disposizione le seguenti i
 
 ###### Art. 42 Pubblicazione e verifica
 
-<sup>1</sup> L’esercente dell’aeroporto pubblica le modifiche delle tasse al più tardi 30 giorni prima dell’entrata in vigore nella circolare d’informazioni aeronautiche («Aeronautical Information Circular», AIC)[^28].
+<sup>1</sup> L’esercente dell’aeroporto pubblica le modifiche delle tasse al più tardi 30 giorni prima dell’entrata in vigore nell’AIC[^38].[^39]
 
-<sup>2</sup> Entro 30 giorni dalla pubblicazione nell’AIC[^29], ogni utente dell’aeroporto interessato può chiedere all’UFAC di verificare le tasse. La domanda deve essere motivata.[^30]
+<sup>2</sup> Entro 30 giorni dalla pubblicazione nell’AIC[^40], ogni utente dell’aeroporto interessato può chiedere all’UFAC di verificare le tasse. La domanda deve essere motivata.[^41]
 
 <sup>3</sup> L’UFAC decide sull’approvazione della proposta tariffale entro 60 giorni dalla ricezione della richiesta.
 
@@ -494,13 +520,13 @@ Le indennità di accesso e le indennità di utilizzo si calcolano in base ai cos
 
 <sup>3</sup> Il calcolo delle singole tariffe deve avvenire sulla base di criteri di conformità al principio di causalità. Possono essere stabiliti importi forfettari.
 
-<sup>4</sup> I costi e i proventi sono contabilizzati in modo trasparente per segmento e pubblicati nell’allegato al conto annuale. Per gli aeroporti di Ginevra e Zurigo devono essere considerate le disposizioni di cui all’articolo 19.[^31]
+<sup>4</sup> I costi e i proventi sono contabilizzati in modo trasparente per segmento e pubblicati nell’allegato al conto annuale. Per gli aeroporti di Ginevra e Zurigo devono essere considerate le disposizioni di cui all’articolo 19.[^42]
 
 ###### Art. 46 Pubblicazione e verifica
 
-<sup>1</sup> L’esercente dell’aeroporto pubblica le indennità di utilizzo e le indennità di accesso al più tardi 30 giorni prima dell’entrata in vigore nell’AIC[^32]. Mette a disposizione informazioni sulle basi contabili e finanziarie utilizzate per il calcolo.[^33]
+<sup>1</sup> L’esercente dell’aeroporto pubblica le indennità di utilizzo e le indennità di accesso al più tardi 30 giorni prima dell’entrata in vigore nell’AIC[^43]. Mette a disposizione informazioni sulle basi contabili e finanziarie utilizzate per il calcolo.[^44]
 
-<sup>2</sup> Entro 30 giorni dalla pubblicazione nell’AIC, gli utenti dell’aeroporto interessati possono chiedere all’UFAC di verificare l’ammontare delle indennità di utilizzo e delle indennità di accesso. La domanda deve essere motivata.[^34]
+<sup>2</sup> Entro 30 giorni dalla pubblicazione nell’AIC, gli utenti dell’aeroporto interessati possono chiedere all’UFAC di verificare l’ammontare delle indennità di utilizzo e delle indennità di accesso. La domanda deve essere motivata.[^45]
 
 <sup>3</sup> L’UFAC decide entro 60 giorni dalla ricezione della richiesta.
 
@@ -521,7 +547,7 @@ Vanno considerate almeno le emissioni seguenti:
 
 ###### Art. 48 Apparecchi di misurazione e metodi di calcolo
 
-<sup>1</sup> Gli apparecchi di misurazione utilizzati per determinare le immissioni foniche sottostanno all’ordinanza del 15 febbraio 2006[^35] sugli strumenti di misurazione e alle relative disposizioni esecutive del Dipartimento federale di giustizia e polizia.
+<sup>1</sup> Gli apparecchi di misurazione utilizzati per determinare le immissioni foniche sottostanno all’ordinanza del 15 febbraio 2006[^46] sugli strumenti di misurazione e alle relative disposizioni esecutive del Dipartimento federale di giustizia e polizia.
 
 <sup>2</sup> Per determinare le emissioni di sostanze nocive si applicano metodi di calcolo armonizzati e riconosciuti a livello internazionale di organizzazioni dell’aviazione civile internazionali.
 
@@ -529,11 +555,15 @@ Vanno considerate almeno le emissioni seguenti:
 
 Per i decolli e gli atterraggi durante gli orari marginali mattutini e serali si possono determinare tasse più elevate per le operazioni di volo.
 
+###### Art. 49a[^47] Piano settoriale dei trasporti, parte Infrastruttura aeronautica
+
+Nella determinazione delle tasse dall’effetto incentivante nel settore della protezione dell’ambiente si deve tenere conto delle disposizioni pertinenti del Piano settoriale dei trasporti, parte Infrastruttura aeronautica (PSIA)<sup>[^48]</sup> .
+
 # Capitolo 5: Disposizioni finali
 
 ###### Art. 50 Modifica del diritto vigente
 
-...*[^36]*
+...[^49]
 
 ###### Art. 51 Disposizioni transitorie
 
@@ -552,17 +582,27 @@ Le tasse per le operazioni di volo devono essere adeguate alla presente ordinanz
 
 Se l’esercente dell’aeroporto comprova che il suo rendimento medio annuo per l’intero esercizio dell’aeroporto nei dieci anni precedenti l’entrata in vigore della presente ordinanza è inferiore all’adeguata rimunerazione del capitale (art. 17 e allegato 1) per tale periodo, può chiedere all’UFAC che una parte della differenza venga considerata nel determinare le tasse aeroportuali. A tal fine vale quanto segue:
 
-- a. le differenze di rendimento sono contabilizzate in maniera dettagliata e confermate da un’impresa di revisione sotto sorveglianza statale secondo l’articolo 7 della legge del 16 dicembre 2005[^37] sui revisori;
+- a. le differenze di rendimento sono contabilizzate in maniera dettagliata e confermate da un’impresa di revisione sotto sorveglianza statale secondo l’articolo 7 della legge del 16 dicembre 2005[^50] sui revisori;
 - b. l’UFAC può approvare un finanziamento di massimo il 50 per cento della differenza di rendimento;
 - c. la considerazione della differenza di rendimento nel determinare le tasse aeroportuali conformemente al presente capoverso è autorizzata al massimo fino al 31 ottobre 2018. Su richiesta dell’esercente dell’aeroporto, l’UFAC può prorogare un’unica volta di tre anni il termine.
 
-###### Art. 51a[^38] Disposizioni transitorie della modifica del 14 giugno 2019
+###### Art. 51a[^51] Disposizioni transitorie della modifica del 14 giugno 2019
 
 <sup>1</sup> Le tasse per le operazioni di volo per gli aeroporti di Ginevra e Zurigo devono essere adeguate alla presente ordinanza al più tardi con la chiusura della prima procedura di adeguamento delle tasse successiva all’entrata in vigore della presente ordinanza. Le procedure già in corso al momento dell’entrata in vigore vengono concluse secondo l’ordinanza in vigore al momento del loro inizio. Come inizio della procedura vale il momento previsto per l’apertura della procedura da parte dell’esercente dell’aeroporto conformemente all’articolo 10 capoverso 1.
 
 <sup>2</sup> Le tasse per le operazioni di volo degli altri aeroporti devono essere adeguate alla presente ordinanza al più tardi con la prima procedura di adeguamento aperta dopo l’entrata in vigore della stessa ordinanza.
 
 <sup>3</sup> Le indennità di accesso e le indennità di utilizzo devono essere adeguate con il primo adeguamento successivo all’entrata in vigore della presente ordinanza.
+
+###### Art. 51b[^52] Disposizioni transitorie relative alla modifica del 13 novembre 2024
+
+<sup>1</sup> Le tasse per le operazioni di volo degli aeroporti di Ginevra e Zurigo devono essere adeguate con la chiusura della prima procedura di adeguamento delle tasse successiva all’entrata in vigore della presente ordinanza. Le procedure già in corso al momento dell’entrata in vigore vengono concluse secondo l’ordinanza in vigore al momento del loro inizio. Come inizio della procedura vale il momento previsto per l’apertura della procedura da parte dell’esercente dell’aeroporto conformemente all’articolo 10 capoverso 1.
+
+<sup>2</sup> Le tasse per le operazioni di volo degli altri aeroporti devono essere adeguate con la prima procedura di adeguamento successiva all’entrata in vigore della presente ordinanza.
+
+<sup>3</sup> Le indennità di accesso e le indennità di utilizzo devono essere adeguate con il primo adeguamento successivo all’entrata in vigore della presente ordinanza.
+
+<sup>4</sup> Le tasse applicabili prima dell’entrata in vigore della presente ordinanza rimangono valide fino all’entrata in vigore delle nuove tasse.
 
 ###### Art. 52 Entrata in vigore
 
@@ -632,36 +672,50 @@ Allegato 3
 [^3]: Direttiva 96/67/CE del Consiglio, del 15 ott. 1996, relativa all’accesso al mercato dei servizi dell’assistenza a terra negli aeroporti della Comunità.
 [^4]: Regolamento (CE) n. 1107/2006 del Parlamento europeo e del Consiglio, del 5 lug. 2006, relativo ai diritti delle persone con disabilità e delle persone a mobilità ridotta nel trasporto aereo.
 [^5]: RS 0.748.127.192.68
-[^6]: L’AIP può essere ottenuta dietro pagamento presso Skyguide, Casella postale 23, 8602 Wangen bei Dübendorf; www.skyguide.ch. Può essere consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), Mühlestrasse 2, 3063 Ittigen.
-[^7]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
-[^8]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
-[^9]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
-[^10]: RS 942.20
-[^11]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
-[^12]: Abrogato dal n. I dell’O del 14 giu. 2019, con effetto dal 1° ago. 2019 (RU 2019 2067).
-[^13]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
-[^14]: RS 221.302
-[^15]: Introdotta dal n. I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
-[^16]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
-[^17]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
-[^18]: L’AIC può essere ottenuta dietro pagamento presso Skyguide, Casella postale 23, 8602 Wangen bei Dübendorf; www.skyguide.ch. Può essere consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), Mühlestrasse 2, 3063 Ittigen.
-[^19]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
-[^20]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
-[^21]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
-[^22]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
-[^23]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
-[^24]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
-[^25]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
-[^26]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
-[^27]: Abrogati dal n. I dell’O del 14 giu. 2019, con effetto dal 1° ago. 2019 (RU 2019 2067).
-[^28]: L’AIC può essere ottenuta dietro pagamento presso Skyguide, Casella postale 23, 8602 Wangen bei Dübendorf; www.skyguide.ch. Può essere consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), Mühlestrasse 2, 3063 Ittigen.
-[^29]: cfr. nota all’art. 20a cpv. 2.
-[^30]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
-[^31]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
-[^32]: cfr. nota all’art. 20a cpv. 2.
-[^33]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
-[^34]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
-[^35]: RS 941.210
-[^36]: Le mod. possono essere consultate alla RU 2012 2753.
-[^37]: RS 221.302
-[^38]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^6]: Introdotta dalla cifra I dell’O del 13 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 709).
+[^7]: L’AIP può essere ottenuta dietro pagamento presso Skyguide, casella postale 23, 8602 Wangen bei Dübendorf; www.skyguide.ch. Può essere consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), Papiermühlestrasse 172, 3063 Ittigen.
+[^8]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 709).
+[^9]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^10]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^11]: Introdotto dalla cifra I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^12]: RS 942.20
+[^13]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^14]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 709).
+[^15]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 709).
+[^16]: Introdotto dalla cifra I dell’O del 13 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 709).
+[^17]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 709).
+[^18]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^19]: RS 221.302
+[^20]: Introdotta dalla cifra I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^21]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^22]: Introdotto dalla cifra I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^23]: L’AIP può essere ottenuta dietro pagamento presso Skyguide, Casella postale 23, 8602 Wangen bei Dübendorf; www.skyguide.ch. Può essere consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), Papiermühlestrasse 172, 3063 Ittigen.
+[^24]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 709).
+[^25]: Introdotto dalla cifra I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^26]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^27]: Introdotta dalla cifra I dell’O del 13 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 709).
+[^28]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^29]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^30]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^31]: Introdotto dalla cifra I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^32]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 709).
+[^33]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 709).
+[^34]: Introdotto dalla cifra I dell’O del 13 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 709).
+[^35]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^36]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^37]: Abrogati dalla cifra I dell’O del 14 giu. 2019, con effetto dal 1° ago. 2019 (RU 2019 2067).
+[^38]: Cfr. nota a piè di pagina relativa all’art. 20a cpv. 2.
+[^39]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 709).
+[^40]: cfr. nota all’art. 20a cpv. 2.
+[^41]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^42]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^43]: cfr. nota all’art. 20a cpv. 2.
+[^44]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^45]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^46]: RS 941.210
+[^47]: Introdotto dalla cifra I dell’O del 13 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 709).
+[^48]: Lo PSIA può essere consultato sul sito Internet www.ufac.admin.ch.
+[^49]: Le mod. possono essere consultate alla RU 2012 2753.
+[^50]: RS 221.302
+[^51]: Introdotto dalla cifra I dell’O del 14 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^52]: Introdotto dalla cifra I dell’O del 13 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 709).

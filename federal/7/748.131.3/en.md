@@ -4,8 +4,8 @@ sr: "748.131.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/328"
 title: "Ordinance of 25 April 2012 on Airport Charges"
 lang: "en"
-version: "2019-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/328/20190801/en/xml/fedlex-data-admin-ch-eli-cc-2012-328-20190801-en-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/328/20250101/en/xml/fedlex-data-admin-ch-eli-cc-2012-328-20250101-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 Ordinance<br>on Airport Charges
 
-of 25 April 2012 (Status as of 1 August 2019)
+of 25 April 2012 (Status as of 1 January 2025)
 
 The Swiss Federal Council,
 
@@ -61,7 +61,8 @@ In this Ordinance:
 - d. *central infrastructure*means facilities and services which cannot be provided separately or in multiple versions owing to their complexity or for cost or environmental reasons;
 - e. *airside*means that part of the airport which is accessible to the public only with special authorisation;
 - f. *landside* means that part of the airport which is accessible to the public without special authorisation;
-- g. *economic added value*means profit earned after deducting reasonable capital interest (Art. 17) from the operating result before interest and after taxes or parafiscal charges.
+- g. *economic added value*means profit earned after deducting reasonable capital interest (Art. 17) from the operating result before interest and after taxes or parafiscal charges;
+- h.[^6] *surplus or shortfall* means the calculated and realised difference during a charge period between the total revenue in the flight operations sector, including transfer payments in accordance with Article 34, and the total costs in the flight operations sector, including reasonable capital interest in accordance with Article 17.
 
 ###### Art. 3 Levying of airport charges
 
@@ -69,17 +70,17 @@ In this Ordinance:
 
 <sup>2</sup> The operator may commission third parties to collect these charges.
 
-###### Art. 4 Publication of airport charges
+###### Art. 4[^7] Publication of airport charges
 
-The airport operator publishes the airport charges in the Swiss Aeronautical Information Publication (AIP).[^6]
+The airport operator publishes the airport charges in the Swiss Aeronautical Information Publication (AIP)[^8].
 
 ###### Art. 5 Debtor for charges
 
-<sup>1</sup> The concession holder is the debtor for the flight operations charges for flights carried out in terms of a route-specific concession.[^7]
+<sup>1</sup> The concession holder is the debtor for the flight operations charges for flights carried out in terms of a route-specific concession.[^9]
 
-<sup>2</sup> If it is not possible to take legal action against the concession holder or if the flight is not carried out in terms of a route-specific concession, the operator of the arriving or departing aircraft is liable in lieu of the concession holder. If it is not possible to take legal action against the operator either, the owner of the arriving or departing aircraft is liable in lieu of the operator.[^8]
+<sup>2</sup> If it is not possible to take legal action against the concession holder or if the flight is not carried out in terms of a route-specific concession, the operator of the arriving or departing aircraft is liable in lieu of the concession holder. If it is not possible to take legal action against the operator either, the owner of the arriving or departing aircraft is liable in lieu of the operator.[^10]
 
-<sup>2bis</sup> In the case of freight charges, the freight forwarder is jointly liable.[^9].
+<sup>2bis</sup> In the case of freight charges, the freight forwarder is jointly liable.[^11].
 
 <sup>3</sup> The debtor for the access fees is the legal entity or natural person who uses the airside access. Persons who require only sporadic access may be exempted by the airport operator from the payment of access fees.
 
@@ -87,7 +88,7 @@ The airport operator publishes the airport charges in the Swiss Aeronautical Inf
 
 ###### Art. 6 Oversight
 
-The Federal Office of Civil Aviation (FOCA) applies the Price Supervision Act of 20 December 1985[^10] mutatis mutandis within the scope of its oversight of the airport charges.
+The Federal Office of Civil Aviation (FOCA) applies the Price Supervision Act of 20 December 1985[^12] mutatis mutandis within the scope of its oversight of the airport charges.
 
 ###### Art. 7 Decisions of the FOCA
 
@@ -95,7 +96,7 @@ The Federal Office of Civil Aviation (FOCA) applies the Price Supervision Act of
 
 <sup>2</sup> These rulings are published in the Federal Gazette.
 
-<sup>3</sup> They come into force at the earliest 90 days after they become legally enforceable.[^11]
+<sup>3</sup> They come into force at the earliest 90 days after they become legally enforceable.[^13]
 
 ###### Art. 8 Deadline for FOCA decisions
 
@@ -115,16 +116,29 @@ If so requested, the airport operator must allow the FOCA to examine the operati
 
 <sup>2</sup> This target date may be at most four years after the charge regulations come into force.
 
-###### Art. 11 Adjustment before the planned target date
+###### Art. 11 Adjustment before the planned target date at Geneva Airport[^14]
 
 <sup>1</sup>
 
-The airport operator may only initiate proceedings for changing the flight operations charges before the prescribed target date if:
+The operator of Geneva Airport may only initiate proceedings for changing the flight operations charges before the prescribed target date if:
 
 - a. extraordinary circumstances arise which have an effect on the cost of airport operation;
-- b. there are changes to the airport's regulatory environment which were not foreseeable and which have a substantial effect on costs.
+- b. there are changes to the airport's regulatory environment which were not foreseeable and which have a substantial effect on costs.[^15]
 
 <sup>2</sup> FOCA may order adjustment proceedings to be held or directly prescribe changes in the charges at any time if they do not comply with the requirements of law.
+
+###### Art. 11a[^16] Adjustment before the planned target date at Zurich Airport
+
+<sup>1</sup>
+
+The operator of Zurich Airport and airport users who together represent a share of at least 20 per cent of flight operations charges at the time of their application may ask the FOCA to initiate adjustment proceedings early in the event of exceptional circumstances that have a significant impact on:
+
+- a. forecasts based on the charge calculation; and
+- b. the surplus or shortfall of airport charges expected at the end of the charge period.
+
+<sup>2</sup> The FOCA shall make a decision on the application within 60 days of its submission.
+
+<sup>3</sup> If the application is approved, the FOCA also has the option of shortening the preliminary proceedings in accordance with Article 23. It will decide upon this in its ruling.
 
 ###### Art. 12 Capacity surcharges
 
@@ -167,9 +181,13 @@ Flight operations charges may be differentiated to correspond to the scope and q
 
 Reasonable interest on the capital invested in the airport is calculated according to Annex 1.
 
-###### Art. 18[^12]
+###### Art. 18[^17] Procedure for surpluses or shortfalls of airport charges at Zurich Airport
 
-###### Art. 19[^13] Accounting policies
+<sup>1</sup> If a surplus or shortfall is generated at Zurich Airport during a charge period, this surplus or shortfall shall be taken into account when setting charges for the subsequent charge period, subject to paragraph 2.
+
+<sup>2</sup> Where there is good cause, it may be agreed in the context of joint charge setting (as described in Section 3 of this chapter) that a surplus or shortfall during the ongoing charge period shall initially be partially or fully disregarded when setting charges for the subsequent charge period and shall instead be offset at a later time.
+
+###### Art. 19[^18] Accounting policies
 
 <sup>1</sup>
 
@@ -207,30 +225,30 @@ In the notes to the annual financial statements, the airport operator shall prov
 - c. the assets required for operations in accordance with Annex 1 number 1.1;
 - d. the return on the assets required for operations is calculated on the basis of the operating result after calculatory taxes and parafiscal charges but before interest.
 
-<sup>7</sup> The accuracy of the segment report in accordance with paragraph 6 must be confirmed by a government-supervised auditing company as defined in Article 7 of the Auditor Oversight Act of 16 December 2005[^14]. In addition to this annual review carried out by the audit company, the FOCA may request the airport operator to have additional work carried out to review the segment report.
+<sup>7</sup> The accuracy of the segment report in accordance with paragraph 6 must be confirmed by a government-supervised auditing company as defined in Article 7 of the Auditor Oversight Act of 16 December 2005[^19]. In addition to this annual review carried out by the audit company, the FOCA may request the airport operator to have additional work carried out to review the segment report.
 
 ## Section 2 Procedure
 
-###### Art. 20 Principles[^15]
+###### Art. 20 Principles[^20]
 
 <sup>1</sup>
 
 The following rules govern the procedure for setting flight operations charges at the Geneva and Zurich Airports:
 
 - a. The airport operator shall hold negotiations with airport users about the flight operations charges. If agreement is reached, the airport operator sets the charges based on this result (Section 3).
-- b.[^16] If no agreement is reached or if the result of the negotiations is rejected by the FOCA (Art. 26 para. 5), the airport operator may present the FOCA with a charge proposal for approval, calculating the charges on the basis of a comprehensive cost calculation in line with Section 4.
+- b.[^21] If no agreement is reached or if the result of the negotiations is rejected by the FOCA (Art. 26 para. 5), the airport operator may present the FOCA with a charge proposal for approval, calculating the charges on the basis of a comprehensive cost calculation in line with Section 4.
 
 <sup>2</sup> The airport operator may repeat steps in the procedure.
 
 <sup>3</sup> If the airport operator is obliged to adjust airport charges in accordance with this Ordinance or other binding agreements, it may not terminate the procedure. The airport operator may not repeat steps in the proceedings, with the exception of the comprehensive cost calculation in the event that the charge proposal is rejected by the FOCA.
 
-###### Art. 20a[^17] Information on the procedure
+###### Art. 20a[^22] Information on the procedure
 
 <sup>1</sup> The airport operator shall give the parties to the negotiations envisaged in Article 22 paragraph 1 and the FOCA six months’ advance notice of the start of negotiations.
 
-<sup>2</sup> The airport operator shall give notice of the negotiations 30 days before their start in the Aeronautical Information Circular, AIC[^18].
+<sup>2</sup> The airport operator shall give notice of the negotiations 30 days before their start in the Aeronautical Information Circular (AIC[^23]).[^24]
 
-###### Art. 20b[^19] Participation of other airport users in the procedure
+###### Art. 20b[^25] Participation of other airport users in the procedure
 
 Airport users and their associations that are not directly admitted to the negotiations must apply to airport operator and to FOCA within 30 days in order to participate in the procedure in accordance with Article 26 or Article 28*a*.
 
@@ -254,7 +272,7 @@ The airport operator shall invite the following airport users to the negotiation
 
 <sup>2</sup> The FOCA shall take part in the negotiations as an observer.
 
-###### Art. 23[^20] Preliminary proceedings
+###### Art. 23[^26] Preliminary proceedings
 
 <sup>1</sup> No later than three months before start of negotiations, the airport operator shall give notice of the dates for the negotiations.
 
@@ -301,11 +319,12 @@ The agreements concluded by the parties to the negotiation must contain provisio
 
 - a. the charge system;
 - b. the amount of the charges;
-- c. the length of the charge period.
+- c. the length of the charge period;
+- d.[^27] the implementation of Article 18 paragraph 2 at Zurich Airport.
 
 <sup>3</sup> If no agreements have been concluded by the end of the fourth month after the start of negotiations, the negotiations are regarded as having failed. The FOCA may extend this deadline once by two months upon receiving a joint application to do so from all parties to the negotiations.
 
-###### Art. 26[^21] Review, adjustment and approval of the agreements
+###### Art. 26[^28] Review, adjustment and approval of the agreements
 
 <sup>1</sup> The airport operator shall inform the airport users who have applied in accordance with Article 20*b* of the results of negotiations. As a minimum, the operator shall provide information about the charge system, the amount of the charges and the most important principles applied in the calculation.
 
@@ -322,7 +341,7 @@ Within three weeks of receiving this information, an application to the airport 
 
 <sup>5</sup> If application is made to the FOCA for a review in accordance with paragraph 4, the FOCA shall approve the agreements if the criteria defined in Section 1 of this Chapter and Article 21 have been fulfilled. It shall publish information on its probable decision within 30 days. It shall make a decision within 60 days of receipt of the application.
 
-###### Art. 27[^22] Issue of the charge regulations
+###### Art. 27[^29] Issue of the charge regulations
 
 The airport operator shall issue the charge regulations in accordance with the agreements. The regulation shall come into effect no earlier than 90 days after the date on which all the procedural steps in accordance with this Ordinance have been definitively concluded.
 
@@ -330,11 +349,11 @@ The airport operator shall issue the charge regulations in accordance with the a
 
 ###### Art. 28 Charge proposal
 
-<sup>1</sup> If the airport operator provides the FOCA with a charge proposal based on a comprehensive cost calculation (Art. 20 para. 1 let. b), a detailed basis for the calculation must be attached.[^23]
+<sup>1</sup> If the airport operator provides the FOCA with a charge proposal based on a comprehensive cost calculation (Art. 20 para. 1 let. b), a detailed basis for the calculation must be attached.[^30]
 
 <sup>2</sup> The operator must submit further documentation to the FOCA if this is necessary in order to evaluate the amount of the charges.
 
-###### Art. 28a[^24] Granting a hearing
+###### Art. 28a[^31] Granting a hearing
 
 <sup>1</sup> In addition to the charge proposal in accordance with Article 28, the airport operator must submit to FOCA a version of the charge proposal in which business secrets are redacted. The FOCA must be given an explanation as to why these parts have been redacted.
 
@@ -342,7 +361,7 @@ The airport operator shall issue the charge regulations in accordance with the a
 
 ###### Art. 29 Calculation rules
 
-<sup>1</sup> The charges are calculated separately for the segments air traffic, air safety and PRM.
+<sup>1</sup> The flight operations charges are calculated separately for the segments air traffic, air safety and PRM.[^32]
 
 <sup>2</sup>
 
@@ -358,12 +377,19 @@ The basis for calculating flight operations charges is:
 The following income shall be deducted from the costs:
 
 - a. earnings generated in each segment from sources other than flight operations charges;
-- b in the air traffic segment: transfer payments from the sector not relevant to flight operations in accordance with Article 34;
+- b.[^33] in the air traffic segment: transfer payments from the sector not relevant to flight operations in accordance with Article 34; these are to be applied after taxes and parafiscal charges;
 - c. subsidies.
 
-###### Art. 30 “Originator pays” principle
+<sup>4</sup>
 
-The “originator pays” principle applies to the allocation of overhead costs and the internal invoicing of services between the cost centres of the sector relevant to flight operations as well as between the sector relevant to flight operations and the sector not relevant to flight operations.
+At Zurich Airport, the calculation of flight operations charges shall include:
+
+- a. a surplus or shortfall generated during the ongoing charge period when setting charges for the subsequent charge period (Art. 18 para. 1);
+- b. agreements from earlier proceedings, as described in Article 18 paragraph 2.[^34]
+
+###### Art. 30 «Originator pays» principle
+
+The «originator pays» principle applies to the allocation of overhead costs and the internal invoicing of services between the cost centres of the sector relevant to flight operations as well as between the sector relevant to flight operations and the sector not relevant to flight operations.
 
 ###### Art. 31 Facilities and services in the air traffic segment
 
@@ -393,7 +419,7 @@ The operator may allocate further facilities and services to the air traffic seg
 
 The PRM segment includes all facilities and services which must be provided by the airport operator under Regulation (EC) No 1107/2006.
 
-###### Art. 34[^25] Transfer payments for the air traffic segment
+###### Art. 34[^35] Transfer payments for the air traffic segment
 
 <sup>1</sup> 30% of the economic added value of the sector of the airport not relevant to flight operations on the airside and in the road vehicle parking sector shall be used in the form of transfer payments to finance the costs of the segment air traffic in the sector relevant to flight operations.
 
@@ -403,13 +429,13 @@ The PRM segment includes all facilities and services which must be provided by t
 
 ###### Art. 35 Decision of the FOCA and issue of the charge regulations
 
-<sup>1</sup> The FOCA shall provide information on its probable decision within 30 days. Its decision shall be made within four months days of receipt of the charge proposal. In justified exceptional cases, this period may be extended to six months.[^26]
+<sup>1</sup> The FOCA shall provide information on its probable decision within 30 days. Its decision shall be made within four months days of receipt of the charge proposal. In justified exceptional cases, this period may be extended to six months.[^36]
 
 <sup>2</sup> The airport operator shall issue the charge regulations in accordance with the approval decision.
 
 ## Section 5 …
 
-###### Art. 36–38[^27]
+###### Art. 36–38[^37]
 
 # Chapter 3 Flight Operations Charges at Other Airports
 
@@ -444,9 +470,9 @@ The airport users concerned must be provided with the following statements on th
 
 ###### Art. 42 Publication and review
 
-<sup>1</sup> The airport operator shall publish the changes in charges in the Aeronautical Information Circular (AIC) at least 30 days before they come into force[^28].
+<sup>1</sup> The airport operator shall publish the changes in charges in the AIC[^38] at least 30 days before they come into force.[^39]
 
-<sup>2</sup> Each airport user concerned may apply to the FOCA within 30 days of publication in the AIC[^29] to request a review of the charges. The grounds for the application must be stated.[^30]
+<sup>2</sup> Each airport user concerned may apply to the FOCA within 30 days of publication in the AIC[^40] to request a review of the charges. The grounds for the application must be stated.[^41]
 
 <sup>3</sup> The FOCA shall decide on the approval of the charge proposal within 60 days after receiving the application.
 
@@ -460,7 +486,7 @@ The airport users concerned must be provided with the following statements on th
 
 <sup>2</sup>
 
-Access fees may be levied in particular for:[^31]
+Access fees may be levied in particular for:[^42]
 
 - a. access by vehicles and persons;
 - b. access and security control of employees and vehicles.
@@ -492,13 +518,13 @@ Access and usage fees are assessed according to the following costs:
 
 <sup>3</sup> The assessment of individual tariffs must take place on the basis of criteria which do justice to the «originator pays» principle. Fixed charges may be set.
 
-<sup>4</sup> The costs and income must be shown individually and transparently for each segment and be published in the notes to the annual financial statements. For Geneva and Zurich airports, the requirements of Article 19 must be met.[^32]
+<sup>4</sup> The costs and income must be shown individually and transparently for each segment and be published in the notes to the annual financial statements. For Geneva and Zurich airports, the requirements of Article 19 must be met.[^43]
 
 ###### Art. 46 Publication and review
 
-<sup>1</sup> The airport operator shall publish the access and usage fees in the AIC[^33] at least 30 days before they come into force. It shall provide information on the financial and mathematical principles used in the calculation.[^34]
+<sup>1</sup> The airport operator shall publish the access and usage fees in the AIC[^44] at least 30 days before they come into force. It shall provide information on the financial and mathematical principles used in the calculation.[^45]
 
-<sup>2</sup> The affected airport users can apply to the FOCA within 30 days of this publication to request a review of the amount of the access and usage fees. The grounds for the application must be stated.[^35]
+<sup>2</sup> The affected airport users can apply to the FOCA within 30 days of this publication to request a review of the amount of the access and usage fees. The grounds for the application must be stated.[^46]
 
 <sup>3</sup> The FOCA will make a decision within 60 days of receipt of the application.
 
@@ -519,7 +545,7 @@ At a minimum, the following emissions must be taken into account:
 
 ###### Art. 48 Measuring devices and calculation methods
 
-<sup>1</sup> Measuring devices used to determine noise emissions are subject to the Measuring Instruments Ordinance of 15 February 2006[^36] and the corresponding implementation provisions from the Federal Department of Justice and Police.
+<sup>1</sup> Measuring devices used to determine noise emissions are subject to the Measuring Instruments Ordinance of 15 February 2006[^47] and the corresponding implementation provisions from the Federal Department of Justice and Police.
 
 <sup>2</sup> Internationally recognised and harmonised calculation methods from international civil aviation organisations must be used to determine pollutant emissions.
 
@@ -527,11 +553,15 @@ At a minimum, the following emissions must be taken into account:
 
 Higher flight operations charges may be set for take-offs and landings during the first and last hours of daily flight operations.
 
+###### Art. 49a[^48] Sectoral Aviation Infrastructure Plan
+
+When setting flight operations charges with a steering effect in relation to environmental protection, the relevant provisions of the Sectoral Aviation Infrastructure Plan (SAIP)[^49] must be taken into account.
+
 # Chapter 5 Final Provisions
 
 ###### Art. 50 Amendment of current law
 
-…[^37]
+…[^50]
 
 ###### Art. 51 Transitional provisions
 
@@ -548,17 +578,27 @@ Higher flight operations charges may be set for take-offs and landings during th
 
 If the airport operator demonstrates that its annual average return for the entire airport operation over the ten years before this Ordinance comes into force is below that of reasonable capital interest for the same period (Art. 17 and Annex 1), it may apply to the FOCA for consideration of part of this difference when airport charges are set. In this case, the following applies:
 
-- a. The difference in return must be demonstrated in detail and confirmed by a government-supervised auditing company as defined in Article 7 of the Audit Supervision Act of 16 December 2005[^38].
+- a. The difference in return must be demonstrated in detail and confirmed by a government-supervised auditing company as defined in Article 7 of the Audit Supervision Act of 16 December 2005[^51].
 - b. The FOCA may approve financing of up to 50% of the difference in return.
 - c. Consideration of the difference in return when setting airport charges as defined in this paragraph is only permitted until 31 October 2018. The FOCA may extend this deadline once by three years on receiving an application to do so from the airport operator.
 
-###### Art. 51a[^39] Transitional provision of 14 June 2019
+###### Art. 51a[^52] Transitional provision of 14 June 2019
 
 <sup>1</sup> The flight operations charges for Geneva and Zurich airports must be adjusted no later than the conclusion of the first charge adjustment procedure after this Ordinance comes into force. Procedures ongoing when this Ordinance comes into force shall be terminated in accordance with the ordinance that applied at the start of the procedure. The start of the procedure is deemed to be the date in accordance with Article 10 paragraph 1 on which the airport operator began the procedure.
 
 <sup>2</sup> The flight operations charges for other airports must be adjusted in accordance with this Ordinance no later than the first charge adjustment after this Ordinance comes into force.
 
 - [tab] <sup>3</sup> The access and usage fees must be adjusted in the first adjustment after this Ordinance comes into force.
+
+###### Art. 51b[^53] Transitional provisions to the Amendment of 13 November 2024
+
+<sup>1</sup> The flight operations charges for Geneva and Zurich airports must be adjusted on conclusion of the first charge adjustment procedure after this Ordinance comes into force. Procedures ongoing when this Ordinance comes into force shall be terminated in accordance with the ordinance that applied at the start of the procedure. The start of the procedure is deemed to be the date in accordance with Article 10 paragraph 1 on which the airport operator began the procedure.
+
+<sup>2</sup> The flight operations charges for other airports must be adjusted in the first charge adjustment after this Ordinance comes into force.
+
+<sup>3</sup> The access and usage fees must be adjusted in the first adjustment after this Ordinance comes into force.
+
+<sup>4</sup> The charges applicable when this Ordinance comes into force shall remain valid until the new charges come into effect.
 
 ###### Art. 52 Commencement
 
@@ -594,7 +634,7 @@ Annex 1
 - 1.5 Capital structure (ratio of debt capital to equity): this is determined on the basis of the 5-year average of the market-value capital structures of the comparison airports used to calculate β.
 - 2 Special circumstances in the sector not relevant to flight operations may be taken into account when calculating reasonable capital interest. The airport operator may modify the calculation as follows:
 - 2.1 The operator may take account of existing special business and financing risks in the sector not relevant to flight operations.
-- 2.2 The operator may apply an additional parameter when calculating reasonable capital interest in the sector not relevant to flight operations; this parameter takes account of the demonstrably greater expectation of returns of minimally capitalised companies (i.e. “size premium”). Calculation of the size premium must be based on best practices and data from recognised service providers.
+- 2.2 The operator may apply an additional parameter when calculating reasonable capital interest in the sector not relevant to flight operations; this parameter takes account of the demonstrably greater expectation of returns of minimally capitalised companies (i.e. «size premium»). Calculation of the size premium must be based on best practices and data from recognised service providers.
 - 2.3 Reasonable capital interest in the sector not relevant to flight operations may, in derogation from 1.1.1, be calculated on the basis of the market value of the clearly allocated assets. For this purpose, the book value of the assets is multiplied by the 5-year average of the ratio between the market value and the book value of the equity of the airport concerned or of comparison airports.
 
 Annex 2
@@ -625,37 +665,51 @@ Annex 3
 [^3]: Directive 96/67/EC of the Council of 15 October 1996 on access to the ground handling market at community airports
 [^4]: Regulation (EC) no. 1107/2006 of the European Parliament and the Council of 5 July 2006 concerning the rights of disabled persons and persons with reduced mobility when travelling by air
 [^5]: SR 0.748.127.192.68
-[^6]: A paid subscription to the AIP may be obtained from: Skyguide, P.O. Box 23, 8602 Wangen bei Dübendorf, Switzerland; www.skyguide.ch. It may be viewed free of charge at the Federal Office of Civil Aviation (FOCA), Mühlestrasse 2, 3063 Ittigen, Switzerland.
-[^7]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
-[^8]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
-[^9]: Inserted by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
-[^10]: SR 942.20
-[^11]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
-[^12]: Repealed by No I of the O of 14 June 2019, with effect from 1 Aug. 2019 (AS 2019 2067).
+[^6]: Inserted by No I of the O of 13 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 709).
+[^7]: Amended by No I of the O of 13 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 709).
+[^8]: A paid subscription to the AIP may be obtained from: Skyguide, P.O. Box 23, 8602 Wangen bei Dübendorf, Switzerland; www.skyguide.ch. It may be viewed free of charge at the Federal Office of Civil Aviation (FOCA), Mühlestrasse 2, 3063 Ittigen, Switzerland.
+[^9]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
+[^10]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
+[^11]: Inserted by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
+[^12]: SR 942.20
 [^13]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
-[^14]: SR 221.302
-[^15]: Inserted by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
-[^16]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
-[^17]: Inserted by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
-[^18]: The AIC may be obtained for a fee from: Skyguide, P.O. Box 23, 8602 Wangen bei Dübendorf, Switzerland; www.skyguide.ch. It may be viewed free of charge at the Federal Office of Civil Aviation (FOCA), Mühlestrasse 2, 3063 Ittigen, Switzerland.
-[^19]: Inserted by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
-[^20]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
+[^14]: Amended by No I of the O of 13 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 709).
+[^15]: Amended by No I of the O of 13 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 709).
+[^16]: Inserted by No I of the O of 13 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 709).
+[^17]: Amended by No I of the O of 13 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 709).
+[^18]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
+[^19]: SR 221.302
+[^20]: Inserted by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
 [^21]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
-[^22]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
-[^23]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
-[^24]: Inserted by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
-[^25]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
+[^22]: Inserted by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
+[^23]: The AIC may be obtained for a fee from: Skyguide, P.O. Box 23, 8602 Wangen bei Dübendorf, Switzerland; www.skyguide.ch. It may be viewed free of charge at the Federal Office of Civil Aviation (FOCA), Mühlestrasse 2, 3063 Ittigen, Switzerland.
+[^24]: Amended by No I of the O of 13 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 709).
+[^25]: Inserted by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
 [^26]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
-[^27]: Repealed by No I of the O of 14 June 2019, with effect from 1 Aug. 2019 (AS 2019 2067).
-[^28]: A paid subscription to the AIC may be obtained from: Skyguide, P.O. Box 23, 8602 Wangen bei Dübendorf, Switzerland; www.skyguide.ch. It may be viewed free of charge at the Federal Office of Civil Aviation (FOCA), Mühlestrasse 2, 3063 Ittigen, Switzerland.
-[^29]: See footnote to Art. 20a para. 2.
+[^27]: Inserted by No I of the O of 13 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 709).
+[^28]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
+[^29]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
 [^30]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
-[^31]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
-[^32]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
-[^33]: See footnote to Art. 42 para. 1.
-[^34]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
+[^31]: Inserted by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
+[^32]: Amended by No I of the O of 13 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 709).
+[^33]: Amended by No I of the O of 13 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 709).
+[^34]: Inserted by No I of the O of 13 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 709).
 [^35]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
-[^36]: SR 941.210
-[^37]: The amendment may be consulted under AS 2012 2753.
-[^38]: SR 221.302
-[^39]: Inserted by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
+[^36]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
+[^37]: Repealed by No I of the O of 14 June 2019, with effect from 1 Aug. 2019 (AS 2019 2067).
+[^38]: See footnote to Art. 20a para. 2.
+[^39]: Amended by No I of the O of 13 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 709).
+[^40]: See footnote to Art. 20a para. 2.
+[^41]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
+[^42]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
+[^43]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
+[^44]: See footnote to Art. 42 para. 1.
+[^45]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
+[^46]: Amended by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
+[^47]: SR 941.210
+[^48]: Inserted by No I of the O of 13 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 709).
+[^49]: The SAIP can be viewed at: www.bazl.admin.ch
+[^50]: The amendment may be consulted under AS 2012 2753.
+[^51]: SR 221.302
+[^52]: Inserted by No I of the O of 14 June 2019, in force since 1 Aug. 2019 (AS 2019 2067).
+[^53]: Inserted by No I of the O of 13 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 709).
