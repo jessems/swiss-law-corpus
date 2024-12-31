@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "611.210"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2024-06-01"
-source: "https://www.lexfind.ch/tolv/239695/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/255170/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16781"
 format: "pdf-layout"
 ---
@@ -27,14 +27,14 @@ beschliesst:
 
 <sup>2</sup> Die Volksschule gliedert sich in folgende Stufen:
 
-- Primarstufe mit Kindergarten und Primarschule;
-- Sekundarstufe I.
+- a) Primarstufe mit Kindergarten und Primarschule;
+- b) Sekundarstufe I.
 
 <sup>3</sup> Die Stufen umfassen folgende Zyklen:
 
-- Zyklus 1: 1. und 2. Kindergartenjahr, 1. und 2. Primarklasse;
-- Zyklus 2: 3. bis 6. Primarklasse;
-- Zyklus 3: 1. bis 3. Klasse der Sekundarstufe I.
+- a) Zyklus 1: 1. und 2. Kindergartenjahr, 1. und 2. Primarklasse;
+- b) Zyklus 2: 3. bis 6. Primarklasse;
+- c) Zyklus 3: 1. bis 3. Klasse der Sekundarstufe I.
 
 ###### § 2[^3] Grundsatz
 
@@ -72,8 +72,8 @@ beschliesst:
 
 <sup>1</sup> Schülerinnen und Schüler treten aus der Volksschule aus, wenn sie:
 
-- den Zyklus 3 abgeschlossen haben;
-- im laufenden Schuljahr das 18. Altersjahr erfüllen.
+- a) den Zyklus 3 abgeschlossen haben;
+- b) im laufenden Schuljahr das 18. Altersjahr erfüllen.
 
 <sup>2</sup> Ein vorzeitiger Austritt ist gestattet, wenn die Schülerin oder der Schüler in eine weiterführende Schule übertritt oder zehn Schuljahre absolviert hat.
 
@@ -177,9 +177,9 @@ beschliesst:
 
 <sup>2</sup> Innerhalb der Organisationsform sind die folgenden Profile anzubieten:
 
-- Profil A (erweiterte Anforderungen);
-- Profil B (Grundansprüche);
-- Profil C (Anstreben der Grundansprüche).
+- a) Profil A (erweiterte Anforderungen);
+- b) Profil B (Grundansprüche);
+- c) Profil C (Anstreben der Grundansprüche).
 
 <sup>3</sup> Es können besondere Klassen namentlich für lernbehinderte, verhaltensauffällige oder fremdsprachige Kinder geführt werden.
 
@@ -195,9 +195,9 @@ Die kantonalen Heilpädagogischen Zentren gewährleisten die individuelle Bildun
 
 <sup>1</sup> Schülerinnen und Schüler mit besonderen Begabungen oder Hochbegabungen können namentlich durch folgende Massnahmen gefördert werden:
 
-- unterrichtliche Massnahmen in der Klasse;
-- schulorganisatorische Massnahmen wie frühzeitige Einschulung, Angebot von Förderstunden, Überspringen einer Klasse, vorzeitiger Eintritt in die Mittelschule, Dispensation von gewissen Fächern;
-- Schulung in Sonderklassen.
+- a) unterrichtliche Massnahmen in der Klasse;
+- b) schulorganisatorische Massnahmen wie frühzeitige Einschulung, Angebot von Förderstunden, Überspringen einer Klasse, vorzeitiger Eintritt in die Mittelschule, Dispensation von gewissen Fächern;
+- c) Schulung in Sonderklassen.
 
 <sup>2</sup> Die Schulträger der Sekundarstufe I können Sonderklassen für Begabte in den Bereichen Kunst und Sport führen.
 
@@ -247,11 +247,11 @@ Die kantonalen Heilpädagogischen Zentren gewährleisten die individuelle Bildun
 
 <sup>4</sup> Der Erziehungsrat kann ausnahmsweise besondere Organisationsformen für die Schulleitung bewilligen.
 
-###### § 23 Schulanlagen und Einrichtungen
+###### § 23[^27] Schulanlagen und Einrichtungen
 
 <sup>1</sup> Die Schulträger statten die Schulen mit geeigneten Räumen und Anlagen sowie mit den zur Erreichung der Bildungsziele erforderlichen Einrichtungen aus.
 
-<sup>2</sup> Der Regierungsrat erlässt nach Anhören des Erziehungsrates Vorschriften über den Bau und die Ausstattung der Schulanlagen.
+<sup>2</sup> Sie orientieren sich dabei an den Empfehlungen des Erziehungsrates bezüglich Raumprogramm und Ausstattung.
 
 ## D. Schulbetrieb
 
@@ -259,7 +259,7 @@ Die kantonalen Heilpädagogischen Zentren gewährleisten die individuelle Bildun
 
 Das Schuljahr beginnt am 1. August und endet am 31. Juli des folgenden Kalenderjahres.
 
-###### § 25[^27] Klassenzuteilung und –grösse
+###### § 25[^28] Klassenzuteilung und -grösse
 
 <sup>1</sup> Der Schulrat bestimmt die Schulhauszuteilung für die Schülerinnen und Schüler. Er kann diese Aufgabe an die hauptverantwortliche Schulleitung delegieren.
 
@@ -267,7 +267,7 @@ Das Schuljahr beginnt am 1. August und endet am 31. Juli des folgenden Kalenderj
 
 <sup>3</sup> Der Regierungsrat legt nach Anhören des Erziehungsrates Richtzahlen für die Klassengrössen in den einzelnen Schularten fest.
 
-###### § 26[^28] Blockzeiten
+###### § 26[^29] Blockzeiten
 
 <sup>1</sup> Die Blockzeiten umfassen mindestens vier Lektionen Unterricht an fünf Vormittagen für das zweite Kindergartenjahr und die Primarschule. Der Schulrat bestimmt den einheitlichen Beginn der Unterrichtszeiten und eine angemessene Unterrichtspause. Er kann diese Aufgabe an die Schulleitung delegieren.
 
@@ -279,11 +279,11 @@ Der Erziehungsrat erlässt weitere Bestimmungen zum Unterrichtsbetrieb (Lehrplan
 
 # III. Sonderpädagogisches Angebot
 
-###### § 28[^29] Trägerschaft und Zweck
+###### § 28[^30] Trägerschaft und Zweck
 
 Die Bezirke und Gemeinden sorgen für das sonderpädagogische Angebot. Dieses dient der Schulung von Schülerinnen und Schülern mit besonderem Bildungsbedarf.
 
-###### § 29[^30] Arten
+###### § 29[^31] Arten
 
 <sup>1</sup> Das sonderpädagogische Angebot umfasst integrative Förderung, Therapien und besondere Klassen.
 
@@ -295,9 +295,9 @@ Die Bezirke und Gemeinden sorgen für das sonderpädagogische Angebot. Dieses di
 
 <sup>5</sup> Der Regierungsrat regelt nach Anhören des Erziehungsrates Art und Umfang der einzelnen Angebote sowie das Zuweisungsverfahren durch Verordnung.
 
-# IV. Verstärkte sonderpädagogische Massnahmen[^31]
+# IV. Verstärkte sonderpädagogische Massnahmen[^32]
 
-###### § 30[^32] Grundsatz
+###### § 30[^33] Grundsatz
 
 <sup>1</sup> Kinder und Jugendliche mit besonderem Bildungsbedarf, deren schulische Bedürfnisse nicht durch sonderpädagogische Massnahmen gemäss § 29 abgedeckt werden können, haben für die Dauer der Schulpflicht Anspruch auf eine ihrem Bildungsbedarf entsprechende verstärkte Massnahme.
 
@@ -307,14 +307,14 @@ Die Bezirke und Gemeinden sorgen für das sonderpädagogische Angebot. Dieses di
 
 <sup>4</sup> Kinder im Vorschulalter werden bis zum Schuleintritt im Rahmen der Heilpädagogischen Früherziehung pädagogisch-therapeutisch gefördert. Der Kanton beteiligt sich an den Kosten der Frühberatungs- und Therapiestellen, soweit deren Aufwendungen nicht durch Dritte gedeckt werden. Einzelheiten regelt der Regierungsrat.
 
-###### § 31[^33] Arten und Verfahren
+###### § 31[^34] Arten und Verfahren
 
 <sup>1</sup> Verstärkte Massnahmen zeichnen sich durch einzelne oder alle der folgenden Merkmale aus:
 
-- lange Dauer;
-- hohe Intensität;
-- hoher Spezialisierungsgrad der Fachpersonen;
-- einschneidende Konsequenzen auf den Alltag, das soziale Umfeld oder den Lebenslauf des Kindes.
+- a) lange Dauer;
+- b) hohe Intensität;
+- c) hoher Spezialisierungsgrad der Fachpersonen;
+- d) einschneidende Konsequenzen auf den Alltag, das soziale Umfeld oder den Lebenslauf des Kindes.
 
 <sup>2</sup> Verstärkte Massnahmen erfolgen in kantonalen oder ausserkantonalen, öffentlichen oder privaten Institutionen, als Einzelunterricht oder als integrierte Sonderschulung im Rahmen der Volksschule.
 
@@ -322,7 +322,7 @@ Die Bezirke und Gemeinden sorgen für das sonderpädagogische Angebot. Dieses di
 
 <sup>4</sup> Der Regierungsrat regelt nach Anhören des Erziehungsrates das Verfahren und die Zuweisung zu verstärkten Massnahmen durch Verordnung.
 
-###### § 32[^34] Kostentragung
+###### § 32[^35] Kostentragung
 
 <sup>1</sup> Die Wohnsitzgemeinde leistet einen Beitrag an die verstärkten Massnahmen von Kindern aus der Gemeinde. Die Kostenbeteiligung gilt für die Primarstufenjahre sowie für die nachobligatorischen Schuljahre.
 
@@ -336,7 +336,7 @@ Die Bezirke und Gemeinden sorgen für das sonderpädagogische Angebot. Dieses di
 
 # V. Spezialdienste
 
-###### § 33[^35] Kantonale Spezialdienste
+###### § 33[^36] Kantonale Spezialdienste
 
 <sup>1</sup> Der Kanton führt folgende Abteilungen für spezielle Dienste:
 
@@ -346,7 +346,7 @@ Die Bezirke und Gemeinden sorgen für das sonderpädagogische Angebot. Dieses di
 
 <sup>2</sup> Der Regierungsrat legt die Organisation und die Aufgaben dieser Dienste fest.
 
-###### § 34[^36] Schulärztlicher und schulzahnärztlicher Dienst
+###### § 34[^37] Schulärztlicher und schulzahnärztlicher Dienst
 
 <sup>1</sup> Die Schulträger sorgen für den schulärztlichen und den schulzahnärztlichen Dienst und tragen die entsprechenden Kosten.
 
@@ -354,23 +354,23 @@ Die Bezirke und Gemeinden sorgen für das sonderpädagogische Angebot. Dieses di
 
 <sup>3</sup> Die Bereitstellung der Impfstoffe übernimmt der Kanton.
 
-###### § 34a[^37] Medizinische Daten – a) Bearbeitung
+###### § 34a[^38] Medizinische Daten – a) Bearbeitung
 
 <sup>1</sup> Der für die Untersuchungen und Behandlungen zuständige Spezialdienst ist berechtigt, Personendaten einschliesslich besonders schützenswerter Personendaten zu bearbeiten, soweit dies zur Erfüllung der ihm nach diesem Gesetz und seinen Vollzugserlassen übertragenen Aufgaben erforderlich ist. Die Daten können analog oder digital geführt werden. Sie sind regelmässig zu aktualisieren.
 
 <sup>2</sup> Es werden folgende schützenswerte Personendaten bearbeitet:
 
-- Gesundheitszustand;
-- Sozialversicherungsnummer;
-- Art und Resultat der Untersuchung oder Behandlung;
-- Impfdaten;
-- Informationen der Erziehungsberechtigten;
-- Informationen der Lehrpersonen;
-- Informationen und Aussagen des Schulkindes.
+- a) Gesundheitszustand;
+- b) Sozialversicherungsnummer;
+- c) Art und Resultat der Untersuchung oder Behandlung;
+- d) Impfdaten;
+- e) Informationen der Erziehungsberechtigten;
+- f) Informationen der Lehrpersonen;
+- g) Informationen und Aussagen des Schulkindes.
 
 <sup>3</sup> Der Zugriff auf die schützenswerten Personendaten ist auf den zuständigen Spezialdienst beschränkt. Er kann diese Daten an die von den Erziehungsberechtigten gemeldeten Medizinalpersonen und bei Schulwechsel an die neu zuständigen Dienste weitergeben. Der Datenaustausch mit anderen Spezialdiensten ist im Einzelfall zulässig.
 
-###### § 34b[^38] b) Verantwortliches Organ
+###### § 34b[^39] b) Verantwortliches Organ
 
 <sup>1</sup> Die Schulleitung bewahrt die Daten während der Schulpflicht sicher auf. Die Aufbewahrung kann an den zuständigen Dienst übertragen werden.
 
@@ -378,7 +378,7 @@ Die Bezirke und Gemeinden sorgen für das sonderpädagogische Angebot. Dieses di
 
 <sup>3</sup> Der zuständige Dienst kann Ergebnisse der Untersuchungen in anonymisierter Form für statistische Erhebungen nutzen.
 
-###### § 35[^39] Schulsozialdienst
+###### § 35[^40] Schulsozialdienst
 
 <sup>1</sup> Die Schulträger können einen Schulsozialdienst anbieten.
 
@@ -406,7 +406,7 @@ Abklärungen durch Spezialdienste bedürfen der Zustimmung der Erziehungsberecht
 
 <sup>3</sup> Sie haben Weisungen und Anordnungen von Lehrpersonen und Behörden zu befolgen.
 
-###### § 39[^40] Disziplinarordnung – a) Disziplinarmassnahmen
+###### § 39[^41] Disziplinarordnung – a) Disziplinarmassnahmen
 
 <sup>1</sup> Gegen Schülerinnen und Schüler, deren Verhalten zu Beanstandungen Anlass gibt, können folgende Disziplinarmassnahmen angeordnet werden:
 
@@ -435,7 +435,7 @@ Abklärungen durch Spezialdienste bedürfen der Zustimmung der Erziehungsberecht
 
 <sup>3</sup> Der Schulrat kann die Disziplinarmassnahme gemäss § 39 Abs. 1 Bst. j verfügen.
 
-###### § 41[^41] c) Verfahren
+###### § 41[^42] c) Verfahren
 
 <sup>1</sup> Die Lehrperson kann Disziplinarmassnahmen auch mündlich anordnen, soweit die Schriftform nicht vorgegeben ist. Die Schülerin oder der Schüler ist vorher anzuhören. Die Erziehungsberechtigten sind über angeordnete Disziplinarmassnahmen zu benachrichtigen.
 
@@ -479,7 +479,7 @@ Die Erziehungsberechtigten können sich an der Gestaltung der Schule und des sch
 
 <sup>3</sup> Die Erziehungsberechtigten können nach Absprache mit der Lehrperson oder der Schulleitung Besuche im Unterricht ihrer Kinder abhalten, soweit der Schulbetrieb dadurch nicht beeinträchtigt wird.
 
-###### § 47[^42] Verletzung der Pflichten
+###### § 47[^43] Verletzung der Pflichten
 
 Vom Schulrat verwarnt oder mit Ordnungsbusse von Fr. 300.-- bis Fr. 5000.-- bestraft wird, wer vorsätzlich oder fahrlässig:
 
@@ -493,7 +493,7 @@ Vom Schulrat verwarnt oder mit Ordnungsbusse von Fr. 300.-- bis Fr. 5000.-- best
 
 ###### § 48 Anstellung
 
-Das Anstellungsverhältnis der Lehrpersonen an der öffentlichen Volksschule wird im Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule[^43] geregelt.
+Das Anstellungsverhältnis der Lehrpersonen an der öffentlichen Volksschule wird im Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule[^44] geregelt.
 
 ###### § 49 Ausbildungsabschluss
 
@@ -501,7 +501,7 @@ Das Anstellungsverhältnis der Lehrpersonen an der öffentlichen Volksschule wir
 
 <sup>2</sup> Der Erziehungsrat bestimmt, welche Ausbildungsabschlüsse für die einzelnen Schularten und für die Schulung von Schülerinnen und Schülern mit besonderen pädagogischen Bedürfnissen vorausgesetzt sind.
 
-###### § 50[^44] Lehrbewilligung
+###### § 50[^45] Lehrbewilligung
 
 <sup>1</sup> Der Erziehungsrat kann ausnahmsweise einer Person, die über keinen anerkannten und vorausgesetzten Ausbildungsabschluss verfügt, eine dauernde oder befristete Lehrbewilligung erteilen, wenn ihre Befähigung anderswie ausgewiesen ist.
 
@@ -557,17 +557,17 @@ Die Lehrpersonen gestalten im Rahmen ihres Auftrages einen pädagogisch, fachlic
 
 Der Erziehungsrat kann ständige oder nicht ständige Kommissionen für besondere Aufgaben bestellen.
 
-###### § 58[^45] 3. Departement und Amt
+###### § 58[^46] 3. Departement und Amt
 
 <sup>1</sup> Das vom Regierungsrat bezeichnete Departement:
 
-- leitet das gesamte Volksschulwesen des Kantons;
-- nimmt für den Regierungsrat und den Erziehungsrat die Aufsicht über das Volksschulwesen wahr;
-- entscheidet über vorübergehende Schulschliessungen oder andere erforderliche Massnahmen aufgrund wichtiger Gründe oder einer besonderen Lage und trifft die erforderlichen Anordnungen.
+- a) leitet das gesamte Volksschulwesen des Kantons;
+- b) nimmt für den Regierungsrat und den Erziehungsrat die Aufsicht über das Volksschulwesen wahr;
+- c) entscheidet über vorübergehende Schulschliessungen oder andere erforderliche Massnahmen aufgrund wichtiger Gründe oder einer besonderen Lage und trifft die erforderlichen Anordnungen.
 
 <sup>2</sup> Das zuständige Amt vollzieht die Volksschulgesetzgebung, soweit dieses Gesetz oder die Vollzugsbestimmungen nichts anderes vorsehen.
 
-###### § 59[^46] 4. Schulleitung
+###### § 59[^47] 4. Schulleitung
 
 <sup>1</sup> Für Schulen, die vom Kanton geführt werden, stellt das zuständige Amt eine Schulleitung an. Es legt deren Aufgaben und Kompetenzen fest.
 
@@ -575,7 +575,7 @@ Der Erziehungsrat kann ständige oder nicht ständige Kommissionen für besonder
 
 # X. Organe der Gemeinden und Bezirke
 
-###### § 60[^47] 1. Bezirks- und Gemeinderat
+###### § 60[^48] 1. Bezirks- und Gemeinderat
 
 <sup>1</sup> Der Bezirks- bzw. Gemeinderat legt das kommunale Volksschulangebot auf Antrag des Schulrates und unter Berücksichtigung der kantonalen Vorgaben fest.
 
@@ -592,13 +592,13 @@ Der Erziehungsrat kann ständige oder nicht ständige Kommissionen für besonder
 
 Der Bezirksrat wählt für den Bezirk und der Gemeinderat wählt für die Gemeinde einen Schulrat, dem mindestens fünf Mitglieder angehören.
 
-###### § 62[^48] b) Vertretungen
+###### § 62[^49] b) Vertretungen
 
-# [^1] Die Lehrerschaft ist im Schulrat mit Sitz und Stimme vertreten.
+<sup>1</sup> Die Lehrerschaft ist im Schulrat mit Sitz und Stimme vertreten.
 
 <sup>2</sup> Die hauptverantwortliche Schulleitung hat mit beratender Stimme Einsitz im Schulrat. Sie hat das Recht, dem Schulrat in allen das Schulwesen betreffenden Angelegenheiten Antrag zu stellen.
 
-###### § 63[^49] c) Aufgaben und Kompetenzen
+###### § 63[^50] c) Aufgaben und Kompetenzen
 
 <sup>1</sup> Der Schulrat übt die unmittelbare Aufsicht über die vom Schulträger geführten Schulen aus. Er ist für die strategischen Belange der Schule zuständig und vertritt die Schule nach aussen. Ihm obliegen alle Aufgaben, die nicht einem anderen Organ des Schulträgers zugewiesen sind.
 
@@ -606,24 +606,24 @@ Der Bezirksrat wählt für den Bezirk und der Gemeinderat wählt für die Gemein
 
 <sup>3</sup> Neben den durch die Rechtsordnung übertragenen Aufgaben obliegen ihm namentlich:
 
-- Festlegung der Organisation der Schule;
-- Genehmigung des Qualitätskonzepts;
-- Genehmigung der Schulentwicklungsplanung;
-- Genehmigung des Budgetentwurfs für die Volksschule zuhanden des Bezirks- oder Gemeinderates;
-- Kontrolle über die Einhaltung der bewilligten Kredite;
-- Anstellung der weiteren Schulleitungspersonen;
-- Anstellung des Lehrpersonals gemäss Personalrecht, soweit er diese Aufgabe nicht der hauptverantwortlichen Schulleitung überträgt;
-- Anstellung des übrigen Personals im Schulumfeld;
-- Aufsicht und Beurteilung der hauptverantwortlichen Schulleitungen;
-- Schul- und Infrastrukturplanung;
-- Entscheid über Schülertransport und Schülerverpflegung sowie schulergänzende Angebote;
-- Erlass von Hausordnungen.
+- a) Festlegung der Organisation der Schule;
+- b) Genehmigung des Qualitätskonzepts;
+- c) Genehmigung der Schulentwicklungsplanung;
+- d) Genehmigung des Budgetentwurfs für die Volksschule zuhanden des Bezirks- oder Gemeinderates;
+- e) Kontrolle über die Einhaltung der bewilligten Kredite;
+- f) Anstellung der weiteren Schulleitungspersonen;
+- g) Anstellung des Lehrpersonals gemäss Personalrecht, soweit er diese Aufgabe nicht der hauptverantwortlichen Schulleitung überträgt;
+- h) Anstellung des übrigen Personals im Schulumfeld;
+- i) Aufsicht und Beurteilung der hauptverantwortlichen Schulleitungen;
+- j) Schul- und Infrastrukturplanung;
+- k) Entscheid über Schülertransport und Schülerverpflegung sowie schulergänzende Angebote;
+- l) Erlass von Hausordnungen.
 
 ###### § 64 d) Schulratspräsidium
 
 In dringenden Fällen kann das Schulratspräsidium Verfügungen und Entscheide treffen. Diese sind dem Schulrat an der nächsten Sitzung zur Genehmigung zu unterbreiten.
 
-###### § 65[^50] 3. Schulleitung – a) Hauptverantwortliche Schulleitung
+###### § 65[^51] 3. Schulleitung – a) Hauptverantwortliche Schulleitung
 
 <sup>1</sup> Die hauptverantwortliche Schulleitung ist dem Schulrat unterstellt.
 
@@ -631,30 +631,30 @@ In dringenden Fällen kann das Schulratspräsidium Verfügungen und Entscheide t
 
 <sup>3</sup> Ihr obliegen namentlich folgende Aufgaben:
 
-- Planung und Gestaltung des Angebotes der Schule;
-- Beratung des Schulrates;
-- Erstellung des Budgetentwurfs zuhanden des Schulrates und Verwaltung der zugeteilten finanziellen Mittel;
-- Information des Schulrates und innerhalb der Schule;
-- Öffentlichkeitsarbeit;
-- Anstellung des Lehrpersonals gemäss Personalrecht, soweit diese Aufgabe an sie übertragen wurde;
-- Beurteilung und Förderung der weiteren Schulleitungspersonen, der unterstellten Lehrpersonen und des übrigen Personals im Schulumfeld;
-- Koordination der Weiterbildung der Lehrpersonen;
-- Erarbeitung und Umsetzung des Qualitätskonzepts;
-- Aufsicht über die Einhaltung der Schulpflicht.
+- a) Planung und Gestaltung des Angebotes der Schule;
+- b) Beratung des Schulrates;
+- c) Erstellung des Budgetentwurfs zuhanden des Schulrates und Verwaltung der zugeteilten finanziellen Mittel;
+- d) Information des Schulrates und innerhalb der Schule;
+- e) Öffentlichkeitsarbeit;
+- f) Anstellung des Lehrpersonals gemäss Personalrecht, soweit diese Aufgabe an sie übertragen wurde;
+- g) Beurteilung und Förderung der weiteren Schulleitungspersonen, der unterstellten Lehrpersonen und des übrigen Personals im Schulumfeld;
+- h) Koordination der Weiterbildung der Lehrpersonen;
+- i) Erarbeitung und Umsetzung des Qualitätskonzepts;
+- j) Aufsicht über die Einhaltung der Schulpflicht.
 
-###### § 65a[^51] b) Weitere Schulleitungspersonen
+###### § 65a[^52] b) Weitere Schulleitungspersonen
 
 <sup>1</sup> Die weiteren Schulleitungspersonen sind der hauptverantwortlichen Schulleitung unterstellt. Unter dem Vorbehalt der Zuständigkeit der hauptverantwortlichen Schulleitung sind sie für die pädagogische, administrative und personelle Leitung und Führung einer Schuleinheit sowie für deren Schulentwicklungsplanung verantwortlich.
 
 <sup>2</sup> Den Schulleitungspersonen obliegen namentlich folgende Aufgaben innerhalb der Schuleinheit:
 
-- Planung und Gestaltung des Angebotes;
-- Umsetzung des Qualitätskonzepts;
-- Erstellung des Budgetentwurfs und Verwaltung der zugeteilten finanziellen Mittel;
-- Information;
-- Mitwirkung bei Personalgeschäften insbesondere bei der Personalauswahl;
-- Beurteilung und Förderung der unterstellten Lehrpersonen und des übrigen Personals im Schulumfeld;
-- Koordination der Weiterbildung der unterstellten Lehrpersonen.
+- a) Planung und Gestaltung des Angebotes;
+- b) Umsetzung des Qualitätskonzepts;
+- c) Erstellung des Budgetentwurfs und Verwaltung der zugeteilten finanziellen Mittel;
+- d) Information;
+- e) Mitwirkung bei Personalgeschäften insbesondere bei der Personalauswahl;
+- f) Beurteilung und Förderung der unterstellten Lehrpersonen und des übrigen Personals im Schulumfeld;
+- g) Koordination der Weiterbildung der unterstellten Lehrpersonen.
 
 <sup>3</sup> Die hauptverantwortliche Schulleitung kann weitere Aufgaben an die Schulleitungspersonen delegieren.
 
@@ -664,17 +664,15 @@ In dringenden Fällen kann das Schulratspräsidium Verfügungen und Entscheide t
 
 Kanton, Bezirke und Gemeinden tragen die Kosten der Volksschulen, des Sonderpädagogischen Angebots und der Spezialdienste, soweit sie Träger sind und die Rechtsordnung keine Ausnahmen vorsieht.
 
-###### § 67 Kantonsbeiträge
+###### § 67[^53] Kantonsbeiträge
 
 <sup>1</sup> Der Kanton richtet den Bezirken und Gemeinden für die Kosten gemäss § 66 einen Pauschalbeitrag pro Schulkind aus.
 
 <sup>2</sup> Der Pauschalbeitrag pro Schulkind wird anhand der Lohnsumme in den Bereichen Kindergarten, Primarstufe, Sekundarstufe I, sonderpädagogisches Angebot und Schulleitung auf Grund der letzten abgeschlossenen Rechnung der Gemeinden und dem sich daraus ergebenden gewichteten Durchschnittswert aller Gemeinden ermittelt.
 
-<sup>3</sup> Der Pauschalbeitrag pro Schulkind beträgt 20 Prozent des ermittelten gewichteten Durchschnittswertes aller Gemeinden. Für die Bezirke gilt die Regelung zur Berechnung des Pauschalbeitrages sinngemäss. Der Regierungsrat setzt den Pauschalbeitrag pro Schulkind jährlich fest.
+<sup>3</sup> Der Pauschalbeitrag pro Schulkind beträgt 50 Prozent des ermittelten gewichteten Durchschnittswertes aller Gemeinden. Für die Bezirke gilt die Regelung zur Berechnung des Pauschalbeitrages sinngemäss. Der Regierungsrat setzt den Pauschalbeitrag jährlich fest.
 
-<sup>4</sup> Halten die Bezirke und Gemeinden die vom Kanton erlassenen Vorgaben bei ihrer Aufgabenerfüllung nicht ein, kann der Regierungsrat den Pauschalbeitrag herabsetzen.
-
-###### § 68[^52] Beiträge der Bezirke und Gemeinden
+###### § 68[^54] Beiträge der Bezirke und Gemeinden
 
 <sup>1</sup> Die Wohnsitzgemeinden und die Bezirke leisten gemäss § 32 Beiträge an die Sonderschulung.
 
@@ -712,7 +710,7 @@ Schülerinnen und Schüler, die eine private Volksschule besuchen oder privat un
 
 ###### § 73 1. Verfahren und Rechtsschutz
 
-<sup>1</sup> Der Regierungsrat ist Beschwerdeinstanz gegen Verfügungen und Entscheide des Erziehungsrates, der in § 45 Abs. 1 Bst. b und c des Verwaltungsrechtspflegegesetzes[^53] bezeichneten Instanzen sowie der Schulräte.
+<sup>1</sup> Der Regierungsrat ist Beschwerdeinstanz gegen Verfügungen und Entscheide des Erziehungsrates, der in § 45 Abs. 1 Bst. b und c des Verwaltungsrechtspflegegesetzes[^55] bezeichneten Instanzen sowie der Schulräte.
 
 <sup>2</sup> Der Schulrat ist Beschwerdeinstanz gegen Entscheide der Schulleitung.
 
@@ -732,29 +730,29 @@ Vor Inkrafttreten dieses Erlasses bewilligte Schulversuche werden nach bisherige
 
 ###### § 76 c) Berufsvorbereitungsschule
 
-Die Bezirke führen die Berufsvorbereitungsschule, die als Schulart der Volksschule nicht mehr vorgesehen ist, solange weiter, bis ein entsprechendes Angebot auf der Sekundarstufe II vorhanden ist. Solange die Berufsvorbereitungsschule als Schulart der Volksschule geführt wird, gilt die Volksschulgesetz-gebung und der Kantonsbeitrag wird im bisherigen Rahmen geleistet.
+Die Bezirke führen die Berufsvorbereitungsschule, die als Schulart der Volksschule nicht mehr vorgesehen ist, solange weiter, bis ein entsprechendes Angebot auf der Sekundarstufe II vorhanden ist. Solange die Berufsvorbereitungsschule als Schulart der Volksschule geführt wird, gilt die Volksschulgesetzgebung und der Kantonsbeitrag wird im bisherigen Rahmen geleistet.
 
-###### § 77 d) Sonderpädagogisches Angebot (§§ 28 und 29)
+###### § 77[^56] Teilrevision 2023
 
-<sup>1</sup> Der Kanton übernimmt bis Ende Schuljahr 2009/2010 einen Teil des sonderpädagogischen Angebots für die Schulträger, indem er die Durchführung und Finanzierung der Legasthenie- und Dyskalkulietherapie im bisherigen Rahmen gewährleistet.
+<sup>1</sup> Gesuche für Baubeiträge für Schulanlagen und Einrichtungen, die zum Zeitpunkt des Inkrafttretens der Änderung vom 25. Oktober 2023[^57] hängig sind, werden nach bisherigem Recht behandelt.
 
-<sup>2</sup> Die Bezirke und Gemeinden haben ab dem Schuljahr 2010/2011 die Legasthenie- und Dyskalkulietherapie in ihr sonderpädagogisches Angebot zu integrieren.
+<sup>2</sup> Gesuche gelten als hängig, wenn eine Beitragszusicherung für den Kantonsbeitrag vorliegt.
 
 ###### § 78 3. Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Erlasses wird die Verordnung über die Volksschulen vom 25. Januar 1973[^54] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Erlasses wird die Verordnung über die Volksschulen vom 25. Januar 1973[^58] aufgehoben.
 
 <sup>2</sup> Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Verordnung über die Bibliotheken vom 20. Oktober 1983[^55]
+- a) Verordnung über die Bibliotheken vom 20. Oktober 1983[^59]
 
 § 7 wird aufgehoben.
 
-### b) Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 27. Juni 2002[^56]
+- b) Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 27. Juni 2002[^60]
 
-###### § 26 Weiterbildung – a) Grundsatz
-
-###### § 26a b) Begriffe
+| § 26 | Weiterbildung a) Grundsatz |
+|---|---|
+| § 26a | b) Begriffe |
 
 <sup>1</sup> Die Weiterbildung dient der Erweiterung der Kenntnisse und Fähigkeiten der Schulleitungen, Lehrpersonen und Schuleinheiten. Sie trägt zur Optimierung der Unterrichts- und Schulqualität bei.
 
@@ -762,7 +760,8 @@ Die Bezirke führen die Berufsvorbereitungsschule, die als Schulart der Volkssch
 
 <sup>3</sup> Der Schulträger kann Lehrkräften unter besonderen Voraussetzungen eine Intensivweiterbildung gewähren.
 
-###### § 26b c) Finanzierung
+| § 26b | c) Finanzierung |
+|---|---|
 
 <sup>1</sup> An die Kurskosten der Lehrerweiterbildung und der Intensivweiterbildung leistet der Kanton Beiträge.
 
@@ -770,7 +769,8 @@ Die Bezirke führen die Berufsvorbereitungsschule, die als Schulart der Volkssch
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 
-###### § 26c d) Auftragsurlaub
+| § 26c | d) Auftragsurlaub |
+|---|---|
 
 <sup>1</sup> Die Anstellungsbehörden können Lehrkräfte zur Ausführung bestimmter Aufträge vom Unterricht beurlauben.
 
@@ -785,19 +785,19 @@ Abs. 2 wird aufgehoben.
 
 § 48 wird aufgehoben.
 
-###### § 79[^57] 5. Referendum, Publikation, Inkrafttreten
+###### § 79[^61] 5. Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^58]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^62]
 
 ## Übergangsbestimmungen zur Änderung vom 28. Juni 2012
 
 Die Gemeinden haben spätestens ab dem Schuljahr 2017/18 den Zweijahreskindergarten gemäss § 11 Abs. 2 anzubieten.
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 21-38 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115g), vom 18. November 2009 (JV, GS 22-82ak), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14k), vom 28. Juni 2012 (GS 23-45), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 27. Mai 2020 (GS 26-15), vom 23. November 2022 (GS 26-92) vom 30. Juni 2022 (GS 26-85) und vom 27. April 2022 (KiBeG, GS 26-77b).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 21-38 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115g), vom 18. November 2009 (JV, GS 22-82ak), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14k), vom 28. Juni 2012 (GS 23-45), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 27. Mai 2020 (GS 26-15), vom 27. April 2022 (KiBeG, GS 26-77b), vom 23. November 2022 (GS 26-92) und vom 25. Oktober 2023 (Gesetz über den Finanzausgleich, GS 27-19g).
 [^2]: Abs. 1 in der Fassung vom, Abs. 2 und 3 neu eingefügt am 23. November 2022.
 [^3]: Abs. 1 und 2 in der Fassung vom 23. November 2022.
 [^4]: Abs. 2 in der Fassung vom 23. November 2022.
@@ -823,35 +823,39 @@ Die Gemeinden haben spätestens ab dem Schuljahr 2017/18 den Zweijahreskindergar
 [^24]: Abs. 3 in der Fassung vom 28. Juni 2012; Abs. 1 und 2 in der Fassung vom 23. November 2022.
 [^25]: Abs. 1 und 2 in der Fassung vom 23. November 2022.
 [^26]: Abs. 1 und 2 in der Fassung vom 23. November 2022.
-[^27]: Abs. 1 und 2 in der Fassung vom 23. November 2022.
+[^27]: Abs. 2 in der Fassung vom 25. Oktober 2023.
 [^28]: Abs. 1 und 2 in der Fassung vom 23. November 2022.
-[^29]: Abs. 1 in der Fassung vom 23. November 2022.
-[^30]: Abs. 2 in der Fassung vom 23. November 2022.
-[^31]: Haupttitel in der Fassung vom 23. November 2022.
-[^32]: Abs. 1, 2 und 4 in der Fassung vom 23. November 2022.
-[^33]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 und 4 neu eingefügt am 23. November 2022.
-[^34]: Überschrift, Abs. 1 bis 5 in der Fassung vom, Abs. 6 aufgehoben am 23. November 2022.
-[^35]: Abs. 1 in der Fassung vom 28. Juni 2012.
-[^36]: Abs. 2 in der Fassung vom 23. November 2022.
-[^37]: Neu eingefügt am 23. November 2022.
+[^29]: Abs. 1 und 2 in der Fassung vom 23. November 2022.
+[^30]: Abs. 1 in der Fassung vom 23. November 2022.
+[^31]: Abs. 2 in der Fassung vom 23. November 2022.
+[^32]: Haupttitel in der Fassung vom 23. November 2022.
+[^33]: Abs. 1, 2 und 4 in der Fassung vom 23. November 2022.
+[^34]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 und 4 neu eingefügt am 23. November 2022.
+[^35]: Überschrift, Abs. 1 bis 5 in der Fassung vom, Abs. 6 aufgehoben am 23. November 2022.
+[^36]: Abs. 1 in der Fassung vom 28. Juni 2012.
+[^37]: Abs. 2 in der Fassung vom 23. November 2022.
 [^38]: Neu eingefügt am 23. November 2022.
-[^39]: Abs. 2 in der Fassung vom 23. November 2022.
-[^40]: Abs.1 Bst. e aufgehoben am 23. November 2022.
-[^41]: Abs. 4 in der Fassung vom 18. November 2009; Abs. 3 in der Fassung vom 23. November 2022.
-[^42]: Abs. 1 in der Fassung vom 23. November 2022.
-[^43]: SRSZ 612.110.
-[^44]: Abs. 2 neu eingefügt am 23. November 2022.
-[^45]: Abs. 1 in der Fassung vom 23. November 2022.
-[^46]: Fassung vom 28. Juni 2012.
-[^47]: Abs. 2 Bst. c und d, Abs. 3 in der Fassung vom, Abs. 2 Bst. e aufgehoben am 23. November 2022.
-[^48]: Abs. 2 in der Fassung vom 23. November 2022.
-[^49]: Abs. 3 Bst. c bis j in der Fassung vom, Bst. k und l neu eingefügt am 23. November 2022.
-[^50]: Überschrift, Abs. 1 bis 3 in der Fassung vom 23. November 2022.
-[^51]: Neu eingefügt am 23. November 2022.
-[^52]: Abs. 1 in der Fassung vom 28. Juni 2012.
-[^53]: SRSZ 234.110.
-[^54]: GS 16-221.
-[^55]: SRSZ 672.110 (GS 17-743).
-[^56]: SRSZ 612.110 (GS 20-306).
-[^57]: Überschrift, Abs.1 und 2 in der Fassung vom 17. Dezember 2013.
-[^58]: 1. August 2006 (Abl 2006 1058); Änderungen vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 28. Juni 2012 am 1. Januar 2013 (Abl 2012 2124), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 27. Mai 2020 am 1. Januar 2021 (Abl 2020 2154), vom 23. November 2022 am 1. August 2023 (Abl 2023 659) und vom 27. April 2022 am 1. Juni 2024 (Abl 2023 2178) in Kraft getreten.
+[^39]: Neu eingefügt am 23. November 2022.
+[^40]: Abs. 2 in der Fassung vom 23. November 2022.
+[^41]: Abs.1 Bst. e aufgehoben am 23. November 2022.
+[^42]: Abs. 4 in der Fassung vom 18. November 2009; Abs. 3 in der Fassung vom 23. November 2022.
+[^43]: Abs. 1 in der Fassung vom 23. November 2022.
+[^44]: SRSZ 612.110.
+[^45]: Abs. 2 neu eingefügt am 23. November 2022.
+[^46]: Abs. 1 in der Fassung vom 23. November 2022.
+[^47]: Fassung vom 28. Juni 2012.
+[^48]: Abs. 2 Bst. c und d, Abs. 3 in der Fassung vom, Abs. 2 Bst. e aufgehoben am 23. November 2022.
+[^49]: Abs. 2 in der Fassung vom 23. November 2022.
+[^50]: Abs. 3 Bst. c bis j in der Fassung vom, Bst. k und l neu eingefügt am 23. November 2022.
+[^51]: Überschrift, Abs. 1 bis 3 in der Fassung vom 23. November 2022.
+[^52]: Neu eingefügt am 23. November 2022.
+[^53]: Abs. 3 in der Fassung vom 25. Oktober 2023
+[^54]: Abs. 1 in der Fassung vom 28. Juni 2012.
+[^55]: SRSZ 234.110.
+[^56]: Überschrift, Abs. 1 und 2 in der Fassung vom 25. Oktober 2023.
+[^57]: GS 27-19.
+[^58]: GS 16-221.
+[^59]: SRSZ 672.110 (GS 17-743).
+[^60]: SRSZ 612.110 (GS 20-306).
+[^61]: Überschrift, Abs.1 und 2 in der Fassung vom 17. Dezember 2013.
+[^62]: 1. August 2006 (Abl 2006 1058); Änderungen vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 28. Juni 2012 am 1. Januar 2013 (Abl 2012 2124), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 27. Mai 2020 am 1. Januar 2021 (Abl 2020 2154), vom 23. November 2022 am 1. August 2023 (Abl 2023 659), vom 27. April 2022 am 1. Juni 2024 (Abl 2023 2178) und vom 25. Oktober 2023 am 1. Januar 2025 (Abl 2024 1044) in Kraft getreten.
