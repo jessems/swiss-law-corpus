@@ -4,8 +4,8 @@ sr: "861"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
 title: "Loi fédérale du 4 octobre 2002 sur les aides financières à l'accueil extra-familial pour enfants (LAAcc)"
 lang: "fr"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20230201/fr/xml/fedlex-data-admin-ch-eli-cc-2003-31-20230201-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-31-20250101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale<br>sur les aides financières à l’accueil extra-familial<br>po
 
 (LAAcc)[^1]
 
-du 4 octobre 2002 (État le 1<sup>er</sup> février 2023)
+du 4 octobre 2002 (État le 1<sup>er</sup> janvier 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -175,6 +175,8 @@ L’OFAS octroie des aides financières au sens de la section 2 (art. 2 et 3) ju
 
 <sup>2</sup> Le délai prévu à l’art. 9*a* est prolongé jusqu’au 31 décembre 2024.[^29]
 
+<sup>3</sup> Le délai prévu à l’art. 9*a* est prolongé jusqu’au 31 décembre 2026.[^30]
+
 ###### Art. 10 Référendum, durée de validité et entrée en vigueur
 
 <sup>1</sup> La présente loi est sujette au référendum.
@@ -183,15 +185,17 @@ L’OFAS octroie des aides financières au sens de la section 2 (art. 2 et 3) ju
 
 <sup>3</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-<sup>4</sup> La durée de validité de la présente loi est prolongée pour la dernière fois jusqu’au 31 janvier 2015.[^30]
+<sup>4</sup> La durée de validité de la présente loi est prolongée pour la dernière fois jusqu’au 31 janvier 2015.[^31]
 
-<sup>5</sup> En dérogation à l’al. 4, la présente loi est prorogée jusqu’au 31 janvier 2019.[^31]
+<sup>5</sup> En dérogation à l’al. 4, la présente loi est prorogée jusqu’au 31 janvier 2019.[^32]
 
-<sup>6</sup> La durée de validité de la présente loi est prolongée de cinq ans à compter de l’entrée en vigueur de la modification du 16 juin 2017.[^32]
+<sup>6</sup> La durée de validité de la présente loi est prolongée de cinq ans à compter de l’entrée en vigueur de la modification du 16 juin 2017.[^33]
 
-<sup>7</sup> La durée de validité de la présente loi est prolongée jusqu’au 31 décembre 2024.[^33]
+<sup>7</sup> La durée de validité de la présente loi est prolongée jusqu’au 31 décembre 2024.[^34]
 
-Date de l’entrée en vigueur: 1<sup>er</sup> février 2003[^34]
+<sup>8</sup> La durée de validité de la présente loi est prolongée jusqu’au 31 décembre 2026.[^35]
+
+Date de l’entrée en vigueur: 1<sup>er</sup> février 2003[^36]
 
 [^1]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 2247; FF 2016 6161).
 [^2]: RS 101
@@ -222,8 +226,10 @@ Date de l’entrée en vigueur: 1<sup>er</sup> février 2003[^34]
 [^27]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 2247; FF 2016 6161).
 [^28]: Introduit par le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 349; FF 2018 3453 3479).
 [^29]: Introduit par le ch. I de la LF du 30 sept. 2022, en vigueur depuis le 1er fév. 2023 (RO 2023 35; FF 2022 1056, 1254).
-[^30]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 307; FF 2010 1483).
-[^31]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er fév. 2015 (RO 2015 513; FF 2014 6369 6393).
-[^32]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 2247; FF 2016 6161).
-[^33]: Introduit par le ch. I de la LF du 30 sept. 2022, en vigueur depuis le 1er fév. 2023 (RO 2023 35; FF 2022 1056, 1254).
-[^34]: ACF du 9 déc. 2002
+[^30]: Introduit par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er janv. 2025 (RO 2025 52; FF 2024 560, 1109).
+[^31]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 307; FF 2010 1483).
+[^32]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er fév. 2015 (RO 2015 513; FF 2014 6369 6393).
+[^33]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 2247; FF 2016 6161).
+[^34]: Introduit par le ch. I de la LF du 30 sept. 2022, en vigueur depuis le 1er fév. 2023 (RO 2023 35; FF 2022 1056, 1254).
+[^35]: Introduit par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er janv. 2025 (RO 2025 52; FF 2024 560, 1109).
+[^36]: ACF du 9 déc. 2002

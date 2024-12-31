@@ -4,8 +4,8 @@ sr: "861"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
 title: "Legge federale del 4 ottobre 2002 sugli aiuti finanziari per la custodia di bambini complementare alla famiglia (LACust)"
 lang: "it"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20230201/it/xml/fedlex-data-admin-ch-eli-cc-2003-31-20230201-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2003-31-20250101-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale<br>sugli aiuti finanziari per la custodia di bambini <br>compleme
 
 (LACust)[^1]
 
-del 4 ottobre 2002 (Stato 1° febbraio 2023)
+del 4 ottobre 2002 (Stato 1° gennaio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -175,6 +175,8 @@ L’UFAS concede gli aiuti finanziari di cui alla sezione 2 (art. 2 e 3) fino al
 
 <sup>2</sup> Il termine di cui all’articolo 9*a* è prorogato fino al 31 dicembre 2024.[^29]
 
+<sup>3</sup> Il termine di cui all’articolo 9*a* è prorogato fino al 31 dicembre 2026.[^30]
+
 ###### Art. 10 Referendum, durata di validità ed entrata in vigore
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
@@ -183,47 +185,51 @@ L’UFAS concede gli aiuti finanziari di cui alla sezione 2 (art. 2 e 3) fino al
 
 <sup>3</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-<sup>4</sup> La durata di validità della presente legge è prorogata per l’ultima volta sino al 31 gennaio 2015.[^30]
+<sup>4</sup> La durata di validità della presente legge è prorogata per l’ultima volta sino al 31 gennaio 2015.[^31]
 
-<sup>5</sup> In deroga al capoverso 4, la durata di validità della presente legge è prorogata sino al 31 gennaio 2019.[^31]
+<sup>5</sup> In deroga al capoverso 4, la durata di validità della presente legge è prorogata sino al 31 gennaio 2019.[^32]
 
-<sup>6</sup> La durata di validità della presente legge è prorogata di cinque anni dall’entrata in vigore della modifica del 16 giugno 2017.[^32]
+<sup>6</sup> La durata di validità della presente legge è prorogata di cinque anni dall’entrata in vigore della modifica del 16 giugno 2017.[^33]
 
-<sup>7</sup> La durata di validità della presente legge è prorogata sino al 31 dicembre 2024.[^33]
+<sup>7</sup> La durata di validità della presente legge è prorogata sino al 31 dicembre 2024.[^34]
 
-Data dell’entrata in vigore: 1° febbraio 2003[^34]
+<sup>8</sup> La durata di validità della presente legge è prorogata sino al 31 dicembre 2026.[^35]
 
-[^1]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
+Data dell’entrata in vigore: 1° febbraio 2003[^36]
+
+[^1]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
 [^2]: RS 101
 [^3]: FF 2002 3765
 [^4]: FF 2002 3808
-[^5]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
-[^6]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
-[^7]: Introdotta dal n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 (RU 2011 307; FF 2010 1445).
-[^8]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 (RU 2011 307; FF 2010 1445).
-[^9]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 (RU 2011 307; FF 2010 1445).
-[^10]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
-[^11]: Introdotta dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
-[^12]: Introdotta dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
-[^13]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
-[^14]: Abrogato dal n. I della LF del 16 giu. 2017, con effetto dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
-[^15]: Introdotto dal n. I della LF del 1° ott. 2010 (RU 2011 307; FF 2010 1445). Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
-[^16]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 al 31 gen. 2015 (RU 2011 307; FF 2010 1445).
-[^17]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
-[^18]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
+[^5]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
+[^6]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
+[^7]: Introdotta dalla cifra I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 (RU 2011 307; FF 2010 1445).
+[^8]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 (RU 2011 307; FF 2010 1445).
+[^9]: Introdotto dalla cifra I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 (RU 2011 307; FF 2010 1445).
+[^10]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
+[^11]: Introdotta dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
+[^12]: Introdotta dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
+[^13]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
+[^14]: Abrogato dalla cifra I della LF del 16 giu. 2017, con effetto dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
+[^15]: Introdotto dalla cifra I della LF del 1° ott. 2010 (RU 2011 307; FF 2010 1445). Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
+[^16]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 al 31 gen. 2015 (RU 2011 307; FF 2010 1445).
+[^17]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
+[^18]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
 [^19]: Nuovo testo giusta l’all. n. 121 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^20]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 (RU 2011 307; FF 2010 1445).
-[^21]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
-[^22]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
-[^23]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 (RU 2011 307; FF 2010 1445).
-[^24]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
-[^25]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
-[^26]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
-[^27]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
-[^28]: Introdotto dal n. I della LF del 28 set. 2018, in vigore dal 1° feb. 2019 (RU 2019 349; FF 2018 2815 2843).
-[^29]: Introdotto dal n. I della LF del 30 set. 2022, in vigore dal 1° feb. 2023 (RU 2023 35; FF 2022 1056, 1254).
-[^30]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 (RU 2011 307; FF 2010 1445).
-[^31]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° feb. 2015 al 31 gen. 2019 (RU 2015 513; FF 2014 5643 5667).
-[^32]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
-[^33]: Introdotto dal n. I della LF del 30 set. 2022, in vigore dal 1° feb. 2023 (RU 2023 35; FF 2022 1056, 1254).
-[^34]: DCF del 9 dic. 2002.
+[^20]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 (RU 2011 307; FF 2010 1445).
+[^21]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
+[^22]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
+[^23]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 (RU 2011 307; FF 2010 1445).
+[^24]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
+[^25]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
+[^26]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
+[^27]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
+[^28]: Introdotto dalla cifra I della LF del 28 set. 2018, in vigore dal 1° feb. 2019 (RU 2019 349; FF 2018 2815 2843).
+[^29]: Introdotto dalla cifra I della LF del 30 set. 2022, in vigore dal 1° feb. 2023 (RU 2023 35; FF 2022 1056, 1254).
+[^30]: Introdotto dalla cifra I della LF del 27 set. 2024, in vigore dal 1° gen. 2025 (RU 2025 52; FF 2024 560, 1109).
+[^31]: Introdotto dalla cifra I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 (RU 2011 307; FF 2010 1445).
+[^32]: Introdotto dalla cifra I della LF del 26 set. 2014, in vigore dal 1° feb. 2015 al 31 gen. 2019 (RU 2015 513; FF 2014 5643 5667).
+[^33]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753).
+[^34]: Introdotto dalla cifra I della LF del 30 set. 2022, in vigore dal 1° feb. 2023 (RU 2023 35; FF 2022 1056, 1254).
+[^35]: Introdotto dalla cifra I della LF del 27 set. 2024, in vigore dal 1° gen. 2025 (RU 2025 52; FF 2024 560, 1109).
+[^36]: DCF del 9 dic. 2002.
