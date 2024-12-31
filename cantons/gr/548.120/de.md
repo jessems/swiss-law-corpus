@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "548.120"
 title: "Ausführungsbestimmungen zum Gesetz über die Familienzulagen"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/245013/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249217/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8226"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ausführungsbestimmungen zum Gesetz über die
 Familienzulagen (ABzKFZG)
-Vom 28. Oktober 2008 (Stand 1. Januar 2023)
+Vom 28. Oktober 2008 (Stand 1. Januar 2025)
 
 Von der Regierung erlassen am 28. Oktober 2008
 
@@ -217,7 +217,7 @@ Verzugszinsen auf Beiträgen.
 2
 Die Bewertung der Aktiven und Passiven richtet sich nach den für die AHV-Ausgleichskassen geltenden Richtlinien.
 3
-Die Ausgleichsabgabe beträgt 0.12 Prozent der beitragspflichtigen Lohnsummen
+Die Ausgleichsabgabe beträgt 0.08 Prozent der beitragspflichtigen Lohnsummen
 respektive der gemäss Artikel 16 Absatz 4 FamZG plafonierten AHV-beitragspflichtigen Einkommen. *
 
 4. Rechtspflege
@@ -275,6 +275,7 @@ Beschluss
 11.10.2022
 11.10.2022
 11.10.2022
+29.10.2024
 
 6
 
@@ -298,6 +299,7 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2025
 
 Element
 Erlass
@@ -319,6 +321,7 @@ Art. 1 Abs. 1, a)
 Art. 1 Abs. 1, b)
 Art. 13 Abs. 1
 Art. 13 Abs. 2
+Art. 15 Abs. 3
 
 Änderung
 Erstfassung
@@ -340,6 +343,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 AGS Fundstelle
 2017-036
@@ -349,6 +353,7 @@ AGS Fundstelle
 2022-033
 2022-033
 2022-033
+2024-030
 
 548.120
 
@@ -368,6 +373,7 @@ Art. 13 Abs. 1
 Art. 13 Abs. 2
 Art. 13 Abs. 2
 Art. 14
+Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 15 Abs. 3
@@ -393,6 +399,7 @@ Beschluss
 24.10.2017
 12.11.2019
 27.10.2020
+29.10.2024
 18.12.2012
 
 Inkrafttreten
@@ -414,6 +421,7 @@ Inkrafttreten
 01.01.2018
 01.01.2020
 01.01.2021
+01.01.2025
 01.01.2013
 
 Änderung
@@ -435,6 +443,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 totalrevidiert
 
 AGS Fundstelle
@@ -445,6 +454,7 @@ AGS Fundstelle
 2017-036
 2019-023
 2020-045
+2024-030
 -
 
 7

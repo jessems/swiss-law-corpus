@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "548.120"
 title: "Ausführungsbestimmungen zum Gesetz über die Familienzulagen"
 lang: "it"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/245013/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249217/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8226"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposizioni esecutive della legge sugli assegni familiari (DE
 LAF)
-del 28 ottobre 2008 (stato 1 gennaio 2023)
+del 28 ottobre 2008 (stato 1 gennaio 2025)
 
 emanate dal Governo il 28 ottobre 2008
 
@@ -215,7 +215,7 @@ interessi di mora sui contributi.
 2
 La valutazione degli attivi e dei passivi si conforma alle direttive valide per le casse di compensazione AVS.
 3
-La tassa di compensazione ammonta allo 0,12 per cento delle masse salariali soggette a contributi, rispettivamente al reddito sottoposto all'AVS sino all'importo massimo conformemente all'articolo 16 capoverso 4 LAFam. *
+La tassa di compensazione ammonta allo 0,08 per cento delle masse salariali soggette a contributi, rispettivamente al reddito sottoposto all'AVS sino all'importo massimo conformemente all'articolo 16 capoverso 4 LAFam. *
 
 4. Rimedi legali
 Art. 16
@@ -273,6 +273,7 @@ Decisione
 11.10.2022
 11.10.2022
 11.10.2022
+29.10.2024
 
 6
 
@@ -296,6 +297,7 @@ Entrata in vigore
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2025
 
 Elemento
 atto normativo
@@ -317,6 +319,7 @@ Art. 1 cpv. 1, a)
 Art. 1 cpv. 1, b)
 Art. 13 cpv. 1
 Art. 13 cpv. 2
+Art. 15 cpv. 3
 
 Cambiamento
 prima versione
@@ -338,6 +341,7 @@ modifica
 modifica
 modifica
 modifica
+modifica
 
 Rimando AGS
 2017-036
@@ -347,6 +351,7 @@ Rimando AGS
 2022-033
 2022-033
 2022-033
+2024-030
 
 548.120
 
@@ -366,6 +371,7 @@ Art. 13 cpv. 1
 Art. 13 cpv. 2
 Art. 13 cpv. 2
 Art. 14
+Art. 15 cpv. 3
 Art. 15 cpv. 3
 Art. 15 cpv. 3
 Art. 15 cpv. 3
@@ -391,6 +397,7 @@ Decisione
 24.10.2017
 12.11.2019
 27.10.2020
+29.10.2024
 18.12.2012
 
 Entrata in vigore
@@ -412,6 +419,7 @@ Entrata in vigore
 01.01.2018
 01.01.2020
 01.01.2021
+01.01.2025
 01.01.2013
 
 Cambiamento
@@ -433,6 +441,7 @@ modifica
 modifica
 modifica
 modifica
+modifica
 revisione totale
 
 Rimando AGS
@@ -443,6 +452,7 @@ Rimando AGS
 2017-036
 2019-023
 2020-045
+2024-030
 -
 
 7
