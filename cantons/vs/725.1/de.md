@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "725.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/725.1/versions/2280/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/725.1/versions/3317/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18764"
 format: "lexwork"
 ---
@@ -15,15 +15,15 @@ Strassengesetz
 
 (StrG)
 
-vom 03.09.1965 (Stand 01.01.2018)
+vom 03.09.1965 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
 
-eingesehen die Artikel 6, 17, 30 und 69 der Kantonsverfassung;
+eingesehen Artikel 6, 17, 30 und 69 der Kantonsverfassung;
 
 eingesehen das Bundesgesetz über die Nationalstrassen vom 8. März 1960 (NSG);
 
-auf Antrag des Staatsrates,
+auf Antrag des Staatsrates, \*
 
 beschliesst:
 
@@ -293,9 +293,11 @@ beschliesst:
 
 ###### Art. 29 Beleuchtungen
 
-<sup>1</sup> Innerorts und, wo Ortstafeln fehlen, innerhalb geschlossener Siedlungen sind die kantonalen Verkehrswege nach Massgabe der Verkehrsbedürfnisse zu beleuchten. \*
+<sup>1</sup> Innerorts und innerhalb geschlossener Siedlungen sind die kantonalen Verkehrswege nach Massgabe der Verkehrsbedürfnisse zu beleuchten. \*
 
-<sup>2</sup> Dasselbe gilt ausserorts, insbesondere für vielbefahrene Unterführungen und Kreuzungen, wichtigere Tunnels und Galerien. \*
+<sup>1<sup>bis</sup></sup> Der Kanton erlässt Weisungen zur Reduktion der Leistung und Dauer der Beleuchtung auf das insbesondere für die Sicherheit nötige Mass. \*
+
+<sup>2</sup> Dasselbe gilt ausserorts, für vielbefahrene Unterführungen und Kreuzungen, Querungshilfen, Tunnels und Galerien von einer gewissen Bedeutung. \*
 
 ###### Art. 30 Kreuzungen - Kreisel - Einmündungen \*
 
@@ -615,7 +617,33 @@ beschliesst:
 
 ###### Art. 79 \* …
 
-### 2.1.9 Neubau und Unterhalt der Verkehrswege
+### 2.1.9 Fonds Kantonsstrassen \*
+
+###### Art. 79a \* Fonds der schweizerischen Hauptstrassen (SHS-Fonds)
+
+<sup>1</sup> Der Kanton richtet einen Fonds ein zur Finanzierung aller direkten und indirekten Investitions-, Unterhalts- und Betriebskosten für das Netz der schweizerischen Hauptstrassen, wie sie in Artikel 12 des Bundesgesetzes über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassen- und Luftverkehr zweckgebundener Mittel definiert sind.
+
+<sup>2</sup> Der Fonds wird mit einem Anfangsbeitrag ausgestattet, der dem Saldo der Zuweisungen für die schweizerischen Hauptstrassen zum Zeitpunkt der Einrichtung des Fonds entspricht.
+
+<sup>3</sup> Der Fonds wird durch die entsprechenden jährlichen Bundesbeiträge gespeist.
+
+<sup>4</sup> Die für die Kantonsstrassen zuständige Dienststelle verwaltet den Fonds.
+
+<sup>5</sup> Der Staatsrat regelt die Modalitäten der Verwaltung des Fonds.
+
+###### Art. 79b \* Fonds für das Kantonsstrassennetz (RTEC-Fonds)
+
+<sup>1</sup> Der Kanton richtet einen Fonds ein zur Finanzierung aller direkten und indirekten Investitions-, Unterhalts- und Betriebskosten für das Netz der Kantonsstrassen, wie sie in Artikel 5 definiert sind.
+
+<sup>2</sup> Der Fonds wird mit einem Anfangsbeitrag ausgestattet, der dem Saldo der Zuweisungen für die Kantonsstrassen und den Agglomerationsverkehr zum Zeitpunkt der Einrichtung des Fonds entspricht.
+
+<sup>3</sup> Der Fonds kann über nachträgliche Beiträge, die vom Staatsrat oder vom Grossen Rat beschlossen werden, gespeist werden.
+
+<sup>4</sup> Die für die Kantonsstrassen zuständige Dienststelle verwaltet den Fonds.
+
+<sup>5</sup> Der Staatsrat regelt die Modalitäten der Verwaltung des Fonds.
+
+### 2.1.10 Merkmale, Ausführung und Kosten \*
 
 ###### Art. 80 \* Nationalstrassen
 
@@ -634,6 +662,10 @@ beschliesst:
 <sup>3</sup> Ausnahmsweise kann bei zweispurigen Hauptstrassen, Bergstrassen und mit Ausweichplätzen versehenen Nebenstrassen von dieser Norm abgewichen werden.
 
 <sup>4</sup> Bestehende öffentliche Verkehrswege von ungenügender Breite sind nach Massgabe der dem Staat und den Gemeinden zur Verfügung stehenden finanziellen Mittel zu verbreitern. \*
+
+<sup>5</sup> Bestehende öffentliche Wege, welche die gewünschte Breite überschreiten, werden zum Zeitpunkt des Ausbaus verengt. \*
+
+<sup>6</sup> Bei einer Verringerung dieser Breite wird die Möglichkeit des Baus eines eigenständigen Radwegs systematisch geprüft. \*
 
 ###### Art. 82 \* …
 
@@ -661,20 +693,21 @@ beschliesst:
 
 ###### Art. 87 \* 5. Kostenverteilung a) Im Allgemeinen
 
-<sup>1</sup> Nach Abzug allfälliger Beteiligungen oder Beiträge des Bundes oder Dritter werden die Kosten für den Neubau, die Korrektion und den Ausbau der kantonalen Verkehrswege zu 70 Prozent vom Kanton und zu 30 Prozent von den Gemeinden getragen. \*
+<sup>1</sup> Die Kosten für den Neubau, die Korrektion und den Ausbau der kantonalen Verkehrswege werden zu 75 Prozent vom Kanton und zu 25 Prozent von den Gemeinden getragen. \*
 
-<sup>2</sup> Dagegen werden die Kosten für den Neubau, die Korrektion und den Ausbau in vollem Umfange vom Staat getragen:
+<sup>2</sup> Dagegen werden die Kosten für den Neubau, die Korrektion und den Ausbau in vollem Umfange vom Kanton getragen: \*
 
 - a) für die Hauptstrassen, die aus dem Kanton hinausführen, vom Ausgang der letzten Ortschaft auf Walliser Gebiet bis zur Kantonsgrenze;
 - b) für die Hauptstrassen über einen Pass im Innern des Kantons die Strecke zwischen dem Ausgang der beidseits durchfahrenen letzten Ortschaften;
-- c) für die Hauptstrassen, die durch einen Strassen- oder durch einen Eisenbahntunnel mit Verladerampe aus dem Kanton hinausführen, vom Ausgang der letzten Ortschaft vor dem Tunnel.
+- c) \* für die Hauptstrassen, die durch einen Strassen- oder durch einen Eisenbahntunnel mit Verladerampe aus dem Kanton hinausführen, vom Ausgang der letzten Ortschaft vor dem Tunnel;
+- d) \* für die Standplätze für Fahrende.
 
 ###### Art. 88 \* b) Beitragspflichtige Gemeinden
 
-<sup>1</sup> Die Gemeinden, welche sich nach den in Artikel 89 genannten Kriterien an den Kosten des Neubaus, der Korrektion und des Ausbaus der kantonalen öffentlichen Verkehrswege zu beteiligen haben, sind:
+<sup>1</sup> Die Gemeinden, die sich nach den in Artikel 89 genannten Kriterien an den Kosten des Neubaus, der Korrektion und des Ausbaus der kantonalen öffentlichen Verkehrswege zu beteiligen haben, sind: \*
 
-- a) für die Kantonsstrasse St. Gingolph - Oberwald, die interkantonalen und internationalen Strassen alle Gemeinden des Kantons;
-- b) für die übrigen Verkehrswege, die Gemeinden, welche von der gemäss Artikel 17 zuständigen Behörde gleichzeitig mit dem Baubeschluss des Werkes als interessierte bezeichnet werden.
+- a) \* für die Kantonsstrasse St. Gingolph – Oberwald, die interkantonalen, internationalen Strassen und die Kantonsstrassen ausserorts, alle Gemeinden des Kantons;
+- b) \* für die Kantonsstrassen innerorts die Gemeinden, die von der gemäss Artikel 17 zuständigen Behörde gleichzeitig mit dem Baubeschluss des Werkes als betroffene Gemeinde bezeichnet werden.
 
 ###### Art. 89 \* c) Kriterien für die Kostenverteilung
 
@@ -682,20 +715,20 @@ beschliesst:
 
 - a) 25 Prozent der Länge des Strassennetzes innerhalb der Standortgemeinde;
 - b) …
-- c) 25 Prozent der Einwohnerzahl gemäss der Statistik des Bevölkerungsstandes;
-- d) 25 Prozent des Motorfahrzeugbestandes;
+- c) \* 50 Prozent der Bevölkerungszahl gemäss der Statistik des Bevölkerungsstandes;
+- d) \* …
 - e) 25 Prozent der Anzahl der Logiernächte.
 
-<sup>2</sup> Für die übrigen Strassen im Sinne von Artikel 88 Buchstabe b wird beim Fehlen einer Einigung unter den interessierten Gemeinden die Kostenverteilung jährlich aufgrund nachfolgender Kriterien vorgenommen: \*
+<sup>2</sup> Für die übrigen Strassen im Sinne von Artikel 88 Buchstabe b wird beim Fehlen einer Einigung unter den betroffenen Gemeinden die Kostenverteilung jährlich aufgrund nachfolgender Kriterien vorgenommen: \*
 
-- a) 18 Prozent der Strassenlänge auf jedem Gemeindegebiet;
-- b) 18 Prozent der Bevölkerungszahl gemäss der Statistik des Bevölkerungsstandes;
+- a) \* 25 Prozent der Strassenlänge auf jedem Gemeindegebiet;
+- b) \* 25 Prozent der Bevölkerungszahl gemäss der Statistik des Bevölkerungsstandes;
 - c) …
-- d) 18 Prozent der Anzahl Logiernächte;
-- e) 18 Prozent des Motorfahrzeugbestandes;
-- f) 28 Prozent des Interesses, welches die betreffenden Gemeinden am Werk haben, unter Berücksichtigung folgender Kriterien:
+- d) \* 25 Prozent der Anzahl Logiernächte;
+- e) \* …
+- f) \* 25 Prozent des Interesses, das die betroffenen Gemeinden am Werk haben, unter Berücksichtigung folgender Kriterien:
   -  die Gesamtheit der dem Verkehr geöffneten Strassen,
-  -  der Erschliessungsgrad,
+  -  die Erschliessungsklasse,
   -  die Naturalleistungen der Gemeinden und Burgerschaften.
 
 <sup>3</sup> Die Verteilungsskala wird vom zuständigen Departement erstellt und jeweils zu Beginn der neuen Amtsperiode einer Überprüfung unterworfen.
@@ -703,6 +736,11 @@ beschliesst:
 <sup>4</sup> Die Verteilungsskala wird vom zuständigen Departement erstellt und den Gemeinden mit Verfügung eröffnet.
 
 <sup>5</sup> Diese Verfügung kann gemäss Artikel 233 Gegenstand einer Beschwerde an den Staatsrat bilden. Einmal in Rechtskraft erwachsen, steht sie einem vollstreckbaren Urteil im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs gleich.
+
+<sup>6</sup> Unter "Logiernächte" im Sinne dieses Gesetzes ist das potenzielle Angebot zu verstehen, das der Summe der Zahl der Zweitwohnungen und der Zahl der Hotelbetten mit einer Belegungsrate entspricht. Das Logiernächteangebot einer Gemeinde wird wie folgt berechnet: \*
+
+- a) Multiplikation der Zahl der Zweitwohnungen mit 2 Personen und einer mittleren Belegung von 30 Tagen, das heisst eine Logiernächtezahl von 60 pro Jahr und Zweitwohnung;
+- b) Multiplikation jedes Hotelbetts mit 150 Nutzungsnächten.
 
 ###### Art. 90 \* …
 
@@ -780,9 +818,9 @@ beschliesst:
 
 <sup>1</sup> Zu Beginn des Winters ist die Strasse nötigenfalls durch Pfähle oder ähnliche Signale zu kennzeichnen.
 
-###### Art. 106 Gehsteige - Zugänge \*
+###### Art. 106 d) Gehsteige – Zugänge \*
 
-<sup>1</sup> Die Reinigung der Gehsteige und die Wegschaffung der am Strassenrand durch Schneepflüge angehäuften Schneemassen innerorts gehen hälftig zu Lasten des Kantons und der Gemeinden. \*
+<sup>1</sup> Die Reinigung der Gehsteige und die Räumung der am Strassenrand durch Schneepflüge angehäuften Schneemassen innerorts gehen zu 75 Prozent zu Lasten des Kantons und zu 25 Prozent zu Lasten der Gemeinde. \*
 
 <sup>2</sup> Ausserorts haben die Anstösser für die Freihaltung ihrer Zugänge selbst zu sorgen.
 
@@ -841,13 +879,14 @@ beschliesst:
 
 ###### Art. 112 \* Ausserortsstrecken 1. Kostenverteilung
 
-<sup>1</sup> Nach Abzug allfälliger Beteiligungen oder Beiträge des Bundes oder Dritter werden die Kosten für den Unterhalt der kantonalen Verkehrswege zu 70 Prozent von Kanton und zu 30 Prozent von den Gemeinden getragen. \*
+<sup>1</sup> Nach Abzug allfälliger Beteiligungen oder Beiträge des Bundes oder Dritter werden die Kosten für den Unterhalt der kantonalen Verkehrswege zu 75 Prozent vom Kanton und zu 25 Prozent von den Gemeinden getragen. \*
 
 <sup>2</sup> Dagegen werden die Kosten für den Unterhalt in vollem Umfange vom Staat getragen:
 
 - a) \* für die Hauptstrassen, die aus dem Wallis hinausführen, vom Ausgang der letzten Ortschaft auf Walliser Gebiet bis zur Kantonsgrenze;
 - b) für die Hauptstrassen über einen Pass im Innern des Kantons die Strecke zwischen dem Ausgang der beidseits durchfahrenden letzten Ortschaften;
-- c) \* für die Hauptstrassen, die durch einen Strassen- oder Eisenbahntunnel mit Verladerampe aus dem Kanton hinausführen, vom Ausgang der letzten Ortschaft vor dem Tunnel.
+- c) \* für die Hauptstrassen, die durch einen Strassen- oder Eisenbahntunnel mit Verladerampe aus dem Kanton hinausführen, vom Ausgang der letzten Ortschaft vor dem Tunnel;
+- d) \* für die Standplätze für Fahrende.
 
 <sup>3</sup> Die Bestimmungen des Artikels 89 Absatz 1, 3, 4 und 5 sind sinngemäss anwendbar für das Verfahren betreffend die Kostenverteilung des Strassenunterhaltes. \*
 
@@ -881,11 +920,11 @@ beschliesst:
 
 <sup>2</sup> Ein Beschluss des Staatsrates legt die Bedingungen für die Benützung dieses Materials fest.
 
-###### Art. 119 Innerortsstrecken a) Pflichten der Gemeinden
+###### Art. 119 Innerortsstrecken a) Pflichten \*
 
-<sup>1</sup> Innerorts obliegt, mit Ausnahme des Winterdienstes, der Unterhalt der Fahrbahn der kantonalen Strassen zu 50 Prozent dem Staat und zu 50 Prozent der Gemeinde. Die Arbeiten selbst werden durch den Staat ausgeführt.
+<sup>1</sup> Innerorts obliegt, mit Ausnahme des Winterdienstes, der Unterhalt der Fahrbahn der kantonalen Strassen zu 75 Prozent dem Kanton und zu 25 Prozent der Gemeinde. Die Arbeiten werden durch den Kanton ausgeführt. \*
 
-<sup>2</sup> Unter Vorbehalt von Artikel 106 Absatz 1 ist der Unterhalt der übrigen Werke und Anlagen, einschliesslich der Gehsteige, der öffentlichen Kanalisationen, der Beleuchtung und aller andern Einrichtungen, sowie die Reinigung der Fahrbahn und der Gehsteige im vollen Umfang Sache der Gemeinde. \*
+<sup>2</sup> Unter Vorbehalt von Artikel 106 Absatz 1 ist der Unterhalt der übrigen Werke und Anlagen, namentlich der Gehsteige, der öffentlichen Kanalisationen, der Beleuchtung, der Leitschranken, die Reinigung der Fahrbahn und der Gehsteige im vollen Umfang Sache der Gemeinde. \*
 
 <sup>3</sup> Für den Winterdienst ist Artikel 116 anwendbar.
 
@@ -1073,6 +1112,10 @@ beschliesst:
 
 <sup>4</sup> Diese Gebühren sind für die Finanzierung der öffentlichen Verkehrswege zu verwenden.
 
+###### Art. 143a \* Gesetzliches Vorkaufsrecht
+
+<sup>1</sup> Die Gemeinden verfügen über ein gesetzliches Vorkaufsrecht gegenüber Dritten, die einen Überschuss des kantonalen öffentlichen Eigentums erwerben möchten. Vorbehalten bleiben die Bestimmungen des kantonalen Enteignungsgesetzes.
+
 ###### Art. 144 \* …
 
 ###### Art. 145 \* …
@@ -1256,7 +1299,7 @@ beschliesst:
 
 <sup>4</sup> Im Innern der mit Bauverbot belegten Zone längs der öffentlichen Verkehrswege müssen Lebhäge und Gebüsche jedes Jahr vor dem 1. Mai gestutzt werden, so dass:
 
-- a) die Zweige längs vom Strassen-, Gehsteigrand oder Rande der Radpisten abstehen, und
+- a) \* die Zweige längs von kantonalen Verkehrswegen einen Abstand von 1.20 Meter und von anderen öffentlichen Verkehrswegen von 60 Zentimetern vom Fahrbahnrand einhalten, und
 - b) ihre Höhe 1.80 Meter nicht übersteigt, wenn ihr Abstand vom Strassen-, Gehsteigrand oder vom Rande der Radpiste mindestens 2 Meter beträgt, und 1 Meter nicht übersteigt bei einem Abstand von weniger als 2 Metern vom Strassenrand. Diese Höhen bemessen sich vom Niveau des Fahrbahnrandes aus.
 
 ###### Art. 170 Besondere Fälle
@@ -1475,7 +1518,7 @@ beschliesst:
 
 <sup>1</sup> Für die Nationalstrassen wird der Baulinienabstand gemäss dem einschlägigen Bundesgesetz und den eidgenössischen und kantonalen Ausführungsbestimmungen bestimmt.
 
-<sup>2</sup> Für die kantonalen Hauptstrassen in der Ebene und die Bergstrassen, die zu dem vom Bund festgelegten Ergänzungsnetz gehören, beträgt der Abstand für zweispurige Strassen grundsätzlich 30 Meter und grundsätzlich 40 Meter für drei- oder vierspurig gebaute oder geplante Strassen. \*
+<sup>2</sup> Für die kantonalen Hauptstrassen in der Ebene und die Bergstrassen, die zu dem vom Bund festgelegten Ergänzungsnetz gehören, sowie für die Hauptstrassen in der Ebene des Kantonsstrassennetzes beträgt der Abstand für zweispurige Strassen grundsätzlich 30 Meter und für drei- oder vierspurig gebaute oder geplante Strassen grundsätzlich 40 Meter. \*
 
 <sup>3</sup> Für die andern Bergstrassen beträgt der Abstand, im Allgemeinen nicht weniger als 18 Meter, wenn sie zweispurig sind und 20 Meter, wenn sie als dreispurige Verkehrswege geplant oder ausgebaut sind. \*
 
@@ -2196,12 +2239,51 @@ CSW RO/AGS 1965, f 219, 233 | d 216, 231
 | 15.09.2011 | 01.01.2012 | Art. 112 Abs. 1 | geändert | BO/Abl. 38/2011, 52/2011 |
 | 15.12.2016 | 01.01.2018 | Art. 207 Abs. 1 | geändert | BO/Abl. 1/2017, 31/2017 |
 | 15.12.2016 | 01.01.2018 | Art. 207 Abs. 4 | eingefügt | BO/Abl. 1/2017, 31/2017 |
+| 17.03.2023 | 01.01.2025 | Ingress | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 29 Abs. 1 | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 29 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 29 Abs. 2 | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Titel 2.1.9 | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 79a | eingefügt | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 79b | eingefügt | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Titel 2.1.10 | eingefügt | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 81 Abs. 5 | eingefügt | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 81 Abs. 6 | eingefügt | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 87 Abs. 1 | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 87 Abs. 2 | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 87 Abs. 2, c) | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 87 Abs. 2, d) | eingefügt | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 88 Abs. 1 | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 88 Abs. 1, a) | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 88 Abs. 1, b) | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 89 Abs. 1, c) | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 89 Abs. 1, d) | aufgehoben | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 89 Abs. 2 | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 89 Abs. 2, a) | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 89 Abs. 2, b) | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 89 Abs. 2, d) | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 89 Abs. 2, e) | aufgehoben | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 89 Abs. 2, f) | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 89 Abs. 2, f), 2. | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 89 Abs. 6 | eingefügt | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 106 | Titel geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 106 Abs. 1 | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 112 Abs. 1 | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 112 Abs. 2, c) | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 112 Abs. 2, d) | eingefügt | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 119 | Titel geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 119 Abs. 1 | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 119 Abs. 2 | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 143a | eingefügt | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 169 Abs. 4, a) | geändert | RO/AGS 2024-060 |
+| 17.03.2023 | 01.01.2025 | Art. 200 Abs. 2 | geändert | RO/AGS 2024-060 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 03.09.1965 | 31.12.1965 | Erstfassung | RO/AGS 1965, f 219, 233 \| d 216, 231 |
+| Ingress | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
 | Art. 1 | 02.10.1991 | 01.01.1993 | totalrevidiert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 2 | 02.10.1991 | 01.01.1993 | totalrevidiert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 2a | 02.10.1991 | 01.01.1993 | eingefügt | RO/AGS 1992 f 41, 306 \| d 43, 320 |
@@ -2257,7 +2339,10 @@ CSW RO/AGS 1965, f 219, 233 | d 216, 231
 | Art. 28 Abs. 3 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 28a | 02.10.1991 | 01.01.1993 | eingefügt | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 29 Abs. 1 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
+| Art. 29 Abs. 1 | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
+| Art. 29 Abs. 1<sup>bis</sup> | 17.03.2023 | 01.01.2025 | eingefügt | RO/AGS 2024-060 |
 | Art. 29 Abs. 2 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
+| Art. 29 Abs. 2 | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
 | Art. 30 | 02.10.1991 | 01.01.1993 | Titel geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 30 Abs. 1 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 30 Abs. 2 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
@@ -2335,10 +2420,16 @@ CSW RO/AGS 1965, f 219, 233 | d 216, 231
 | Art. 77 | 15.11.1988 | 01.01.1989 | aufgehoben | RO/AGS 1988 f 94, 204 \| d 96, 214 |
 | Art. 78 | 15.11.1988 | 01.01.1989 | aufgehoben | RO/AGS 1988 f 94, 204 \| d 96, 214 |
 | Art. 79 | 15.11.1988 | 01.01.1989 | aufgehoben | RO/AGS 1988 f 94, 204 \| d 96, 214 |
+| Titel 2.1.9 | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
+| Art. 79a | 17.03.2023 | 01.01.2025 | eingefügt | RO/AGS 2024-060 |
+| Art. 79b | 17.03.2023 | 01.01.2025 | eingefügt | RO/AGS 2024-060 |
+| Titel 2.1.10 | 17.03.2023 | 01.01.2025 | eingefügt | RO/AGS 2024-060 |
 | Art. 80 | 02.10.1991 | 01.01.1993 | totalrevidiert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 80 | 16.06.2010 | 01.01.2011 | totalrevidiert | BO/Abl. 28/2010, 51/2010 |
 | Art. 81 Abs. 1 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 81 Abs. 4 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
+| Art. 81 Abs. 5 | 17.03.2023 | 01.01.2025 | eingefügt | RO/AGS 2024-060 |
+| Art. 81 Abs. 6 | 17.03.2023 | 01.01.2025 | eingefügt | RO/AGS 2024-060 |
 | Art. 82 | 02.10.1991 | 01.01.1993 | aufgehoben | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 84 Abs. 1 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 84 Abs. 2 | 02.10.1991 | 01.01.1993 | eingefügt | RO/AGS 1992 f 41, 306 \| d 43, 320 |
@@ -2350,12 +2441,29 @@ CSW RO/AGS 1965, f 219, 233 | d 216, 231
 | Art. 87 | 11.02.1998 | 01.01.1999 | totalrevidiert | RO/AGS 1998 f 17, 339 \| d 17, 367 |
 | Art. 87 Abs. 1 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010, 51/2010 |
 | Art. 87 Abs. 1 | 14.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
+| Art. 87 Abs. 1 | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
+| Art. 87 Abs. 2 | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
+| Art. 87 Abs. 2, c) | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
+| Art. 87 Abs. 2, d) | 17.03.2023 | 01.01.2025 | eingefügt | RO/AGS 2024-060 |
 | Art. 88 | 02.10.1991 | 01.01.1993 | aufgehoben | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 88 | 11.02.1998 | 01.01.1999 | wieder in Kraft | RO/AGS 1998 f 17, 339 \| d 17, 367 |
+| Art. 88 Abs. 1 | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
+| Art. 88 Abs. 1, a) | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
+| Art. 88 Abs. 1, b) | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
 | Art. 89 | 02.10.1991 | 01.01.1993 | aufgehoben | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 89 | 11.02.1998 | 01.01.1999 | wieder in Kraft | RO/AGS 1998 f 17, 339 \| d 17, 367 |
 | Art. 89 Abs. 1 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
+| Art. 89 Abs. 1, c) | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
+| Art. 89 Abs. 1, d) | 17.03.2023 | 01.01.2025 | aufgehoben | RO/AGS 2024-060 |
 | Art. 89 Abs. 2 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
+| Art. 89 Abs. 2 | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
+| Art. 89 Abs. 2, a) | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
+| Art. 89 Abs. 2, b) | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
+| Art. 89 Abs. 2, d) | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
+| Art. 89 Abs. 2, e) | 17.03.2023 | 01.01.2025 | aufgehoben | RO/AGS 2024-060 |
+| Art. 89 Abs. 2, f) | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
+| Art. 89 Abs. 2, f), 2. | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
+| Art. 89 Abs. 6 | 17.03.2023 | 01.01.2025 | eingefügt | RO/AGS 2024-060 |
 | Art. 90 | 02.10.1991 | 01.01.1993 | aufgehoben | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 91 | 02.10.1991 | 01.01.1993 | aufgehoben | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 92 | 02.10.1991 | 01.01.1993 | aufgehoben | RO/AGS 1992 f 41, 306 \| d 43, 320 |
@@ -2378,7 +2486,9 @@ CSW RO/AGS 1965, f 219, 233 | d 216, 231
 | Art. 103 Abs. 3 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 104 Abs. 1 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 106 | 11.02.1998 | 01.01.1999 | Titel geändert | RO/AGS 1998 f 17, 339 \| d 17, 367 |
+| Art. 106 | 17.03.2023 | 01.01.2025 | Titel geändert | RO/AGS 2024-060 |
 | Art. 106 Abs. 1 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
+| Art. 106 Abs. 1 | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
 | Art. 107 | 02.10.1991 | 01.01.1993 | totalrevidiert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 107 | 11.02.1998 | 01.01.1999 | totalrevidiert | RO/AGS 1998 f 17, 339 \| d 17, 367 |
 | Art. 109 Abs. 1 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
@@ -2391,8 +2501,11 @@ CSW RO/AGS 1965, f 219, 233 | d 216, 231
 | Art. 112 | 02.10.1991 | 01.01.1993 | totalrevidiert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 112 Abs. 1 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010, 51/2010 |
 | Art. 112 Abs. 1 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
+| Art. 112 Abs. 1 | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
 | Art. 112 Abs. 2, a) | 11.02.1998 | 01.01.1999 | geändert | RO/AGS 1998 f 17, 339 \| d 17, 367 |
 | Art. 112 Abs. 2, c) | 11.02.1998 | 01.01.1999 | geändert | RO/AGS 1998 f 17, 339 \| d 17, 367 |
+| Art. 112 Abs. 2, c) | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
+| Art. 112 Abs. 2, d) | 17.03.2023 | 01.01.2025 | eingefügt | RO/AGS 2024-060 |
 | Art. 112 Abs. 3 | 11.02.1998 | 01.01.1999 | eingefügt | RO/AGS 1998 f 17, 339 \| d 17, 367 |
 | Art. 113 | 02.10.1991 | 01.01.1993 | aufgehoben | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 114 | 02.10.1991 | 01.01.1993 | totalrevidiert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
@@ -2405,7 +2518,10 @@ CSW RO/AGS 1965, f 219, 233 | d 216, 231
 | Art. 117 Abs. 2 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 117 Abs. 3 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 118 Abs. 1 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
+| Art. 119 | 17.03.2023 | 01.01.2025 | Titel geändert | RO/AGS 2024-060 |
+| Art. 119 Abs. 1 | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
 | Art. 119 Abs. 2 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
+| Art. 119 Abs. 2 | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
 | Art. 120 Abs. 1 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 120 Abs. 2 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 121 Abs. 1 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
@@ -2435,6 +2551,7 @@ CSW RO/AGS 1965, f 219, 233 | d 216, 231
 | Art. 141 | 02.10.1991 | 01.01.1993 | totalrevidiert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 142 | 02.10.1991 | 01.01.1993 | totalrevidiert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 143 | 02.10.1991 | 01.01.1993 | totalrevidiert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
+| Art. 143a | 17.03.2023 | 01.01.2025 | eingefügt | RO/AGS 2024-060 |
 | Art. 144 | 02.10.1991 | 01.01.1993 | aufgehoben | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 145 | 02.10.1991 | 01.01.1993 | aufgehoben | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 146 | 02.10.1991 | 01.01.1993 | aufgehoben | RO/AGS 1992 f 41, 306 \| d 43, 320 |
@@ -2464,6 +2581,7 @@ CSW RO/AGS 1965, f 219, 233 | d 216, 231
 | Art. 167 Abs. 1 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 168 Abs. 1 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 169 | 02.10.1991 | 01.01.1993 | totalrevidiert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
+| Art. 169 Abs. 4, a) | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
 | Art. 171 Abs. 1 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 171 Abs. 2 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 172 Abs. 1 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
@@ -2501,6 +2619,7 @@ CSW RO/AGS 1965, f 219, 233 | d 216, 231
 | Art. 199 Abs. 1 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 200 Abs. 2 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 200 Abs. 2 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010, 51/2010 |
+| Art. 200 Abs. 2 | 17.03.2023 | 01.01.2025 | geändert | RO/AGS 2024-060 |
 | Art. 200 Abs. 3 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 200 Abs. 6 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 201 Abs. 1 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
