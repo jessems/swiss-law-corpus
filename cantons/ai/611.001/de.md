@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "611.001"
 title: "Standeskommissionsbeschluss über die Rechnungslegung"
 lang: "de"
-version: "2020-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/611.001/versions/1762/show_as_json"
+version: "2025-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/611.001/versions/2318/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1640"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss über die Rechnungslegung
 
-vom 22.10.2013 (Stand 01.01.2020)
+vom 22.10.2013 (Stand 01.01.2025)
 
 Die Standeskommission,
 
@@ -129,7 +129,7 @@ beschliesst:
 
 ###### Art. 11 Abschreibungen und Wertberichtigungen
 
-<sup>1</sup> Verwaltungsvermögen, das infolge der Nutzung einen Wertverzehr erfährt, ist während der voraussichtlichen Nutzungsdauer degressiv abzuschreiben. Die anzuwendenden Nutzungsdauern und Abschreibungssätze ergeben sich aus dem Anhang.
+<sup>1</sup> Verwaltungsvermögen, das infolge der Nutzung einen Wertverzehr erfährt, ist degressiv abzuschreiben. Die Abschreibungssätze ergeben sich aus dem Anhang. \*
 
 <sup>2</sup> Darüber hinausgehende zusätzliche Abschreibungen sind zulässig, aber höchstens im Umfang des Ertragsüberschusses gemäss erster Stufe der Erfolgsrechnung und soweit dieser nicht anderweitig verwendet wird. Sie sind, wie auch die sich in den Folgejahren ergebenden Minderabschreibungen, in der zweiten Stufe der Erfolgsrechnung auszuweisen (Reserveveränderungen).
 
@@ -163,34 +163,34 @@ beschliesst:
 
 <sup>1</sup> Dieser Beschluss tritt auf den 1. Januar 2015 in Kraft.
 
-# A1. Anhang 1: Nutzungsdauer und Abschreibungssätze
+# A1. Anhang 1: Abschreibungssätze \*
 
 ###### Art. A1-1
 
 <sup>1</sup>
 
-| Anlagekategorie | Nutzungsdauer | Abschreibungssatz |
+| Anlagekategorie | Nutzungsdauer \* | Abschreibungssatz |
 |---|---|---|
-| Unüberbaute Grundstücke | keine Abschreibung | 0% |
-| Wasserbau | 40 Jahre | 10% |
-| Strassen inklusive Brücken | 40 Jahre | 10% |
-| Abwasseranlagen |  |  |
-| - Kanalbauten \* | 50 Jahre | 8% |
-| - Regenbecken | 50 Jahre | 8% |
-| - Bauten Pumpwerke | 50 Jahre | 8% |
-| - Bauten Abwasseranlagen | 50 Jahre | 8% |
-| - techn. Anlagen Pumpwerk | 15 Jahre | 25% |
-| - techn. Anlagen Abwasseranlagen | 15 Jahre | 25% |
-| - genereller Entwässerungsplan | 15 Jahre | 25% |
-| Abfallanlagen | 40 Jahre | 10% |
-| Hochbauten | 25 Jahre | 15% |
-| Mobilien, Maschinen, Fahrzeuge | 4 Jahre | 60% |
-| Investitionsbeiträge | gemäss Nutzungsdauer beim Empfänger |  |
-| Anlagen im Bau | keine Abschreibung |  |
-| Immaterielle Anlagen | 5 Jahre | 50% |
-| Informatik | 3 Jahre | 60% |
-| Darlehen | keine Abschreibung | 0% |
-| Beteiligungen | keine Abschreibung | 0% |
+| Unüberbaute Grundstücke | … | 0% |
+| Wasserbau | … | 7% \* |
+| Strassen inklusive Brücken | … | 7% \* |
+| Abwasseranlagen | … |  |
+| - Kanalbauten \* | … | 7% \* |
+| - Regenbecken | … | 7% \* |
+| - Bauten Pumpwerke | … | 7% \* |
+| - Bauten Abwasseranlagen | … | 7% \* |
+| - techn. Anlagen Pumpwerk | … | 25% |
+| - techn. Anlagen Abwasseranlagen | … | 25% |
+| - genereller Entwässerungsplan | … | 15% \* |
+| Abfallanlagen | … | 10% |
+| Hochbauten | … | 8% \* |
+| Mobilien, Maschinen, Fahrzeuge | … | 35% \* |
+| Investitionsbeiträge | … | 8% \* |
+| Anlagen im Bau | … |  |
+| Immaterielle Anlagen | … | 50% |
+| Informatik | … | 60% |
+| Darlehen | … | 0% |
+| Beteiligungen | … | 0% |
 
 cGS -
 
@@ -202,6 +202,19 @@ cGS -
 | 24.03.2015 | 01.01.2015 | Art. 5 Abs. 2 | geändert | - |
 | 05.01.2016 | 05.01.2016 | Art. A1-1 Abs. 1, Tabelle, "- Kanalbauten" | geändert | - |
 | 17.12.2019 | 01.01.2020 | Art. 8a | eingefügt | 2019-54 |
+| 22.10.2024 | 01.01.2025 | Art. 11 Abs. 1 | geändert | 2024-27 |
+| 22.10.2024 | 01.01.2025 | Titel A1. | geändert | 2024-27 |
+| 22.10.2024 | 01.01.2025 | Art. A1-1 Abs. 1, Tabelle, "Nutzungsdauer" | aufgehoben | 2024-27 |
+| 22.10.2024 | 01.01.2025 | Art. A1-1 Abs. 1, Tabelle, "Wasserbau" / "Abschreibungssatz" | geändert | 2024-27 |
+| 22.10.2024 | 01.01.2025 | Art. A1-1 Abs. 1, Tabelle, "Strassen inklusive Brücken" / "Abschreibungssatz" | geändert | 2024-27 |
+| 22.10.2024 | 01.01.2025 | Art. A1-1 Abs. 1, Tabelle, "- Kanalbauten" / "Abschreibungssatz" | geändert | 2024-27 |
+| 22.10.2024 | 01.01.2025 | Art. A1-1 Abs. 1, Tabelle, "- Regenbecken" / "Abschreibungssatz" | geändert | 2024-27 |
+| 22.10.2024 | 01.01.2025 | Art. A1-1 Abs. 1, Tabelle, "- Bauten Pumpwerke" / "Abschreibungssatz" | geändert | 2024-27 |
+| 22.10.2024 | 01.01.2025 | Art. A1-1 Abs. 1, Tabelle, "- Bauten Abwasseranlagen" / "Abschreibungssatz" | geändert | 2024-27 |
+| 22.10.2024 | 01.01.2025 | Art. A1-1 Abs. 1, Tabelle, "- genereller Entwässerungsplan" / "Abschreibungssatz" | geändert | 2024-27 |
+| 22.10.2024 | 01.01.2025 | Art. A1-1 Abs. 1, Tabelle, "Hochbauten" / "Abschreibungssatz" | geändert | 2024-27 |
+| 22.10.2024 | 01.01.2025 | Art. A1-1 Abs. 1, Tabelle, "Mobilien, Maschinen, Fahrzeuge" / "Abschreibungssatz" | geändert | 2024-27 |
+| 22.10.2024 | 01.01.2025 | Art. A1-1 Abs. 1, Tabelle, "Investitionsbeiträge" / "Abschreibungssatz" | geändert | 2024-27 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -210,4 +223,17 @@ cGS -
 | Erlass | 22.10.2013 | 01.01.2015 | Erstfassung | - |
 | Art. 5 Abs. 2 | 24.03.2015 | 01.01.2015 | geändert | - |
 | Art. 8a | 17.12.2019 | 01.01.2020 | eingefügt | 2019-54 |
+| Art. 11 Abs. 1 | 22.10.2024 | 01.01.2025 | geändert | 2024-27 |
+| Titel A1. | 22.10.2024 | 01.01.2025 | geändert | 2024-27 |
+| Art. A1-1 Abs. 1, Tabelle, "Nutzungsdauer" | 22.10.2024 | 01.01.2025 | aufgehoben | 2024-27 |
+| Art. A1-1 Abs. 1, Tabelle, "Wasserbau" / "Abschreibungssatz" | 22.10.2024 | 01.01.2025 | geändert | 2024-27 |
+| Art. A1-1 Abs. 1, Tabelle, "Strassen inklusive Brücken" / "Abschreibungssatz" | 22.10.2024 | 01.01.2025 | geändert | 2024-27 |
 | Art. A1-1 Abs. 1, Tabelle, "- Kanalbauten" | 05.01.2016 | 05.01.2016 | geändert | - |
+| Art. A1-1 Abs. 1, Tabelle, "- Kanalbauten" / "Abschreibungssatz" | 22.10.2024 | 01.01.2025 | geändert | 2024-27 |
+| Art. A1-1 Abs. 1, Tabelle, "- Regenbecken" / "Abschreibungssatz" | 22.10.2024 | 01.01.2025 | geändert | 2024-27 |
+| Art. A1-1 Abs. 1, Tabelle, "- Bauten Pumpwerke" / "Abschreibungssatz" | 22.10.2024 | 01.01.2025 | geändert | 2024-27 |
+| Art. A1-1 Abs. 1, Tabelle, "- Bauten Abwasseranlagen" / "Abschreibungssatz" | 22.10.2024 | 01.01.2025 | geändert | 2024-27 |
+| Art. A1-1 Abs. 1, Tabelle, "- genereller Entwässerungsplan" / "Abschreibungssatz" | 22.10.2024 | 01.01.2025 | geändert | 2024-27 |
+| Art. A1-1 Abs. 1, Tabelle, "Hochbauten" / "Abschreibungssatz" | 22.10.2024 | 01.01.2025 | geändert | 2024-27 |
+| Art. A1-1 Abs. 1, Tabelle, "Mobilien, Maschinen, Fahrzeuge" / "Abschreibungssatz" | 22.10.2024 | 01.01.2025 | geändert | 2024-27 |
+| Art. A1-1 Abs. 1, Tabelle, "Investitionsbeiträge" / "Abschreibungssatz" | 22.10.2024 | 01.01.2025 | geändert | 2024-27 |
