@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/887"
 title: "Legge federale del 20 dicembre 2019 sulla protezione della popolazione e sulla protezione civile (LPPC)"
 short: "LPPC"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2020-887-20230901-it-xml-8.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2020-887-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla protezione della popolazione<br>e sulla protezione civil
 
 (LPPC)
 
-del 20 dicembre 2019 (Stato 1° settembre 2023)
+del 20 dicembre 2019 (Stato 1° gennaio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1132,11 +1132,13 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>1</sup> I Cantoni continuano ad approntare le sirene secondo quanto disposto dalla Confederazione (art. 9 cpv. 2) per quattro anni al massimo dall’entrata in vigore della presente legge. Durante tale periodo provvedono alla loro manutenzione e permanente prontezza d’impiego. A tal fine la Confederazione versa ai Cantoni un’indennità annua pari a 400 franchi al massimo per sirena.
 
+<sup>1bis</sup> I Cantoni continuano ad approntare le sirene secondo quanto disposto dalla Confederazione (art. 9 cpv. 2) al massimo sino al 31 dicembre 2028. Durante tale periodo provvedono alla loro manutenzione e permanente prontezza d’impiego. A tal fine la Confederazione versa ai Cantoni un’indennità annua pari a 600 franchi al massimo per sirena.[^19]
+
 <sup>2</sup> La Confederazione può prefinanziare mediante mutui senza interessi l’ammodernamento tecnico degli impianti di trasmissione del sistema di radiocomunicazione mobile di sicurezza del tipo stazione base T-BS400e (art. 18 e 23) acquistati dai Cantoni, a condizione che tale soluzione consenta di abbreviare l’esercizio parallelo e risulti complessivamente più economica. I Cantoni restituiscono il prefinanziamento entro il 2028.
 
 <sup>3</sup> I Cantoni possono disporre che, per le persone le quali all’entrata in vigore della presente legge sono già state soggette all’obbligo di prestare servizio di protezione civile per 12 anni oppure hanno già prestato 245 giorni di servizio, l’obbligo di prestare servizio sia prolungato sino alla fine dell’anno in cui compiono i 40 anni. Il prolungamento può essere disposto soltanto se necessario per mantenere l’effettivo richiesto e se la carenza di militi è una conseguenza della riduzione della durata del servizio prevista dalla presente legge. Il prolungamento è ammesso soltanto nei cinque anni successivi all’entrata in vigore della presente legge.
 
-<sup>4</sup> I Cantoni sottopongono all’UFPP la pianificazione del fabbisogno di impianti di protezione secondo l’articolo 68 entro cinque anni dall’entrata in vigore della presente legge. La Confederazione versa il contributo forfettario annuale secondo il diritto previgente (art. 71 cpv. 3 della legge federale del 4 ottobre 2002[^19] sulla protezione della popolazione e sulla protezione civile) per sei anni dall’entrata in vigore della presente legge. In questi sei anni non sono concesse autorizzazioni per la soppressione di impianti di protezione secondo l’articolo 71 della presente legge.
+<sup>4</sup> I Cantoni sottopongono all’UFPP la pianificazione del fabbisogno di impianti di protezione secondo l’articolo 68 entro cinque anni dall’entrata in vigore della presente legge. La Confederazione versa il contributo forfettario annuale secondo il diritto previgente (art. 71 cpv. 3 della legge federale del 4 ottobre 2002[^20] sulla protezione della popolazione e sulla protezione civile) per sei anni dall’entrata in vigore della presente legge. In questi sei anni non sono concesse autorizzazioni per la soppressione di impianti di protezione secondo l’articolo 71 della presente legge.
 
 ###### Art. 100 Referendum ed entrata in vigore
 
@@ -1144,7 +1146,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2021[^20]
+Data dell’entrata in vigore: 1° gennaio 2021[^21]
 
 Allegato
 
@@ -1154,13 +1156,13 @@ Allegato
 
 I
 
-La legge federale del 4 ottobre 2002[^21] sulla protezione della popolazione e sulla protezione civile è abrogata.
+La legge federale del 4 ottobre 2002[^22] sulla protezione della popolazione e sulla protezione civile è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^22]
+...[^23]
 
 [^1]: RS 101
 [^2]: FF 2019 477
@@ -1180,7 +1182,8 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^16]: Nuovo testo giusta l’all. 2 n. 3 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^17]: Abrogato dall’all. n. 17 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
 [^18]: RS 833.1
-[^19]: RU 2003 4187
-[^20]: DCF dell’11 nov. 2020.
-[^21]: [RU 2003 4187 4327, 2005 2881 n. II cpv. 1 lett. c, 2006 2197 all. n. 47, 2009 6617 all. n. 3, 2010 6015 all. n. 4, 2011 5891, 2014 3545 art. 23, 2015 187, 2016 4277 all. n. 7, 2018 5343 all. n. 7]
-[^22]: Le mod. possono essere consultate alla RU 2020 4995.
+[^19]: Introdotto dalla cifra I della LF del 20 dic. 2024, vigore il 1° gen. 2025 al 31 dic. 2028 (RU 2024 786; FF 2024 1650).
+[^20]: RU 2003 4187
+[^21]: DCF dell’11 nov. 2020.
+[^22]: [RU 2003 4187, 4327; 2005 2881 cifra II cpv. 1 lett. c; 2006 2197 all. n. 47; 2009 6617 all. n. 3; 2010 6015 all. n. 4; 2011 5891; 2014 3545 art. 23; 2015 187; 2016 4277 all. n. 7; 2018 5343 all. n. 7]
+[^23]: Le mod. possono essere consultate alla RU 2020 4995.

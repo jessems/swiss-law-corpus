@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/887"
 title: "Bundesgesetz vom 20. Dezember 2019 über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG)"
 short: "BZG"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2020-887-20230901-de-xml-8.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2020-887-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz <br>über den Bevölkerungsschutz und den Zivilschutz
 
 (Bevölkerungs- und Zivilschutzgesetz, BZG)
 
-vom 20. Dezember 2019 (Stand am 1. September 2023)
+vom 20. Dezember 2019 (Stand am 1. Januar 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 57 Absatz 2 und 61 der Bundesverfassung[^1],<br>nach Einsicht in die Botschaft des Bundesrates vom 21. November 2018[^2],
+gestützt auf die Artikel 57 Absatz 2 und 61 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 21. November 2018[^2],
 
 beschliesst:
 
@@ -1132,11 +1132,13 @@ Die Aufhebung und die Änderung anderer Erlasse sind im Anhang geregelt.
 
 <sup>1</sup> Die Kantone stellen noch bis längstens vier Jahre nach Inkrafttreten dieses Gesetzes die Sirenen nach den Vorgaben des Bundes bereit (Art. 9 Abs. 2). Sie sorgen so lange für den Unterhalt und für die ständige Betriebsbereitschaft der Sirenen. Der Bund entschädigt die Kantone dafür mit höchstens 400 Franken pro Sirene und Jahr.
 
+<sup>1bis</sup> Die Kantone stellen noch längstens bis zum 31. Dezember 2028 die Sirenen nach den Vorgaben des Bundes bereit (Art. 9 Abs. 2). Sie sorgen so lange für den Unterhalt und für die ständige Betriebsbereitschaft der Sirenen. Der Bund entschädigt die Kantone dafür mit höchstens 600 Franken pro Sirene und Jahr.[^19]
+
 <sup>2</sup> Der Bund kann den Kantonen die technische Nachrüstung ihrer beschafften Sendeanlagen des mobilen Sicherheitsfunksystems Typ Basisstation T-BS400e (Art. 18 und 23) mittels zinslosem Darlehen vorfinanzieren, sofern damit der Parallelbetrieb verkürzt werden kann und diese Lösung insgesamt wirtschaftlicher ist. Die Kantone zahlen die Vorfinanzierung bis spätestens 2028 zurück.
 
 <sup>3</sup> Die Kantone können vorsehen, dass sich für Schutzdienstpflichtige, die bei Inkrafttreten des Gesetzes bereits zwölf Jahre schutzdienstpflichtig waren oder 245 Diensttage geleistet haben, die Schutzdienstpflicht bis zum Ende des Jahres, in dem sie 40 Jahre alt werden, verlängert. Die Verlängerung der Schutzdienstpflicht darf nur vorgesehen werden, wenn sie zur Erhaltung des erforderlichen Bestandes notwendig und der Unterbestand eine Folge der Reduktion der Dienstpflichtdauer nach diesem Gesetz ist. Die Verlängerung der Schutzdienstpflicht ist bis längstens fünf Jahre nach Inkrafttreten dieses Gesetzes möglich.
 
-<sup>4</sup> Die Kantone reichen bis spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes dem BABS die Bedarfsplanung für die Schutzanlagen nach Artikel 68 ein. Der Bund richtet den jährlichen Pauschalbetrag bis sechs Jahre nach Inkrafttreten nach bisherigem Recht aus (Art. 71 Abs. 3 des Bevölkerungs- und Zivilschutzgesetzes vom 4. Oktober 2002[^19]). In diesen sechs Jahren werden keine Genehmigungen zur Aufhebung von Schutzanlagen nach Artikel 71 erteilt.
+<sup>4</sup> Die Kantone reichen bis spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes dem BABS die Bedarfsplanung für die Schutzanlagen nach Artikel 68 ein. Der Bund richtet den jährlichen Pauschalbetrag bis sechs Jahre nach Inkrafttreten nach bisherigem Recht aus (Art. 71 Abs. 3 des Bevölkerungs- und Zivilschutzgesetzes vom 4. Oktober 2002[^20]). In diesen sechs Jahren werden keine Genehmigungen zur Aufhebung von Schutzanlagen nach Artikel 71 erteilt.
 
 ###### Art. 100 Referendum und Inkrafttreten
 
@@ -1144,7 +1146,7 @@ Die Aufhebung und die Änderung anderer Erlasse sind im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2021[^20]
+Datum des Inkrafttretens: 1. Januar 2021[^21]
 
 Anhang
 
@@ -1154,13 +1156,13 @@ Anhang
 
 I
 
-Das Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 2002[^21] wird aufgehoben.
+Das Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 2002[^22] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^22]
+…[^23]
 
 [^1]: SR 101
 [^2]: BBl 2019 521
@@ -1180,7 +1182,8 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^16]: Fassung gemäss Anhang 2 Ziff. 3 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^17]: Aufgehoben durch Anhang Ziff. 17 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
 [^18]: SR 833.1
-[^19]: AS 2003 4187
-[^20]: BRB vom 11. Nov. 2020
-[^21]: [AS 2003 4187, 4327; 2005 2881 Ziff. II Abs. 1 Bst. c; 2006 2197 Anhang Ziff. 47; 2009 6617 Anhang Ziff. 3; 2010 6015 Anhang Ziff. 4; 2011 5891; 2014 3545 Art. 23; 2015 187; 2016 4277 Anhang Ziff. 7; 2018 5343 Anhang Ziff. 7]
-[^22]: Die Änderungen können unter AS 2020 4995 konsultiert werden.
+[^19]: Eingefügt durch Ziff. I des BG vom 20. Dez. 2024, in Kraft vom 1. Jan. 2025 bis zum 31. Dez. 2028 (AS 2024 786; BBl 2024 1650).
+[^20]: AS 2003 4187
+[^21]: BRB vom 11. Nov. 2020
+[^22]: [AS 2003 4187, 4327; 2005 2881 Ziff. II Abs. 1 Bst. c; 2006 2197 Anhang Ziff. 47; 2009 6617 Anhang Ziff. 3; 2010 6015 Anhang Ziff. 4; 2011 5891; 2014 3545 Art. 23; 2015 187; 2016 4277 Anhang Ziff. 7; 2018 5343 Anhang Ziff. 7]
+[^23]: Die Änderungen können unter AS 2020 4995 konsultiert werden.
