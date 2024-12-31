@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "440.1"
 title: "Kulturförderungsgesetz"
 lang: "de"
-version: "2021-04-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/440.1/versions/2880/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/440.1/versions/3433/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19167"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kulturförderungsgesetz
 
 (KFG)
 
-vom 15.11.1996 (Stand 01.04.2021)
+vom 15.11.1996 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -124,10 +124,10 @@ verordnet:
 
 ###### Art. 14 Kantonaler Kulturfonds
 
-<sup>1</sup> Der Staat errichtet einen kantonalen Kulturfonds, der finanziert wird durch:
+<sup>1</sup> Der Staat errichtet einen kantonalen Kulturfonds, der gespeist wird durch: \*
 
 - a) Vermächtnisse, Schenkungen und weitere Mittel, die ihm zugewiesen werden können;
-- b) \* eine Vermögenserträge.
+- b) \* …
 
 ###### Art. 15 Kunst am Bau \*
 
@@ -485,6 +485,8 @@ CSW RO/AGS 1997 f 43, 336 | d 46, 345
 | 15.06.2018 | 01.04.2021 | Art. 15 Abs. 2 | geändert | RO/AGS 2021-048, 2021-049 |
 | 15.06.2018 | 01.04.2021 | Art. 15 Abs. 3 | geändert | RO/AGS 2021-048, 2021-049 |
 | 15.06.2018 | 01.04.2021 | Art. 15 Abs. 4 | eingefügt | RO/AGS 2021-048, 2021-049 |
+| 14.11.2024 | 01.01.2025 | Art. 14 Abs. 1 | geändert | RO/AGS 2024-147 |
+| 14.11.2024 | 01.01.2025 | Art. 14 Abs. 1, b) | aufgehoben | RO/AGS 2024-147 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -497,8 +499,10 @@ CSW RO/AGS 1997 f 43, 336 | d 46, 345
 | Art. 1 Abs. 2, b) | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2019-006, 2019-007 |
 | Art. 3 Abs. 2 | 15.06.2018 | 01.01.2019 | geändert | RO/AGS 2019-006, 2019-007 |
 | Art. 6 Abs. 3 | 15.06.2018 | 01.01.2019 | geändert | RO/AGS 2019-006, 2019-007 |
+| Art. 14 Abs. 1 | 14.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-147 |
 | Art. 14 Abs. 1, b) | 12.03.2014 | 01.01.2015 | aufgehoben | BO/Abl. 15/2014 |
 | Art. 14 Abs. 1, b) | 10.11.2016 | 01.01.2018 | wieder in Kraft | BO/Abl. 49/2016, 34/2017 |
+| Art. 14 Abs. 1, b) | 14.11.2024 | 01.01.2025 | aufgehoben | RO/AGS 2024-147 |
 | Art. 15 | 15.06.2018 | 01.04.2021 | Titel geändert | RO/AGS 2021-048, 2021-049 |
 | Art. 15 Abs. 1 | 15.06.2018 | 01.04.2021 | geändert | RO/AGS 2021-048, 2021-049 |
 | Art. 15 Abs. 2 | 15.06.2018 | 01.04.2021 | geändert | RO/AGS 2021-048, 2021-049 |
