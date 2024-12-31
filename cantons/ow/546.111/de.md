@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "546.111"
 title: "Ausführungsbestimmungen zum Feuerwehrgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/546.111/versions/1869/show_as_json"
+version: "2025-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/546.111/versions/1880/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13425"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen<br>zum Feuerwehrgesetz
 
 (AB FeWG)
 
-vom 02.12.2008 (Stand 01.01.2019)
+vom 02.12.2008 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -187,7 +187,7 @@ beschliesst:
 
 ###### Art. 19 c. jährlicher Pauschalbeitrag (Art. 28 FeWG)
 
-<sup>1</sup> Der jährliche Gesamtbetrag beträgt Fr. 200 000.–.
+<sup>1</sup> Der jährliche Gesamtbetrag beträgt Fr. 100 000.–. \*
 
 <sup>2</sup> Die für den Verteilschlüssel massgebenden statistischen Zahlen beruhen auf dem Stand 31. Dezember 2007; sie werden alle fünf Jahre neu erhoben.
 
@@ -278,7 +278,8 @@ geändert durch
 - Nachtrag vom 13. November 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 59),
 - Nachtrag vom 14. Februar 2017, in Kraft seit 1. April 2017 (OGS 2017, 11),
 - AB zum Vollzug von Art. 23a des Gesetzes über den Wasserbau und die Wassernutzung (Wasserbaugesetz) vom 7. Mai 2018, in Kraft seit 1. Januar 2019 (OGS 2018, 12),
-- Nachtrag vom 18. Dezember 2018, in Kraft seit 1. Januar 2019 (OGS 2018, 57)
+- Nachtrag vom 18. Dezember 2018, in Kraft seit 1. Januar 2019 (OGS 2018, 57),
+- Nachtrag vom 2. Juli 2024, in Kraft seit 1. Januar 2025 (OGS 2024, 16)
 
 OGS 2008, 103
 
@@ -293,6 +294,7 @@ OGS 2008, 103
 | 07.05.2018 | 01.01.2019 | Art. 16 Abs. 1 | geändert | OGS 2018, 12 |
 | 18.12.2018 | 01.01.2019 | Art. 18 Abs. 1 | geändert | OGS 2018, 57 |
 | 18.12.2018 | 01.01.2019 | Art. 18 Abs. 3 | geändert | OGS 2018, 57 |
+| 02.07.2024 | 01.01.2025 | Art. 19 Abs. 1 | geändert | OGS 2024, 16 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -305,6 +307,7 @@ OGS 2008, 103
 | Art. 18 Abs. 1 | 18.12.2018 | 01.01.2019 | geändert | OGS 2018, 57 |
 | Art. 18 Abs. 2 | 13.11.2012 | 01.01.2013 | geändert | OGS 2012, 59 |
 | Art. 18 Abs. 3 | 18.12.2018 | 01.01.2019 | geändert | OGS 2018, 57 |
+| Art. 19 Abs. 1 | 02.07.2024 | 01.01.2025 | geändert | OGS 2024, 16 |
 
 [^1]: Die Abkürzung wurde gestützt auf Art. 11c Abs. 1 des Publikationsgesetzes im ganzen Erlass formlos angepasst
 [^2]: GDB 546.1
