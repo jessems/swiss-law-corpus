@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "143.121"
 title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Volkswirtschafts- und Gesundheitsdirektion"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/248845/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/260113/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4180"
 format: "pdf"
 ---
@@ -16,20 +16,21 @@ format: "pdf"
 Reglement über die Zuständigkeiten für
 Ausgabenbewilligungen in der Volkswirtschafts- und
 Gesundheitsdirektion
-Vom 24. Januar 2018 (Stand 1. Januar 2024)
+Vom 24. Januar 2018 (Stand 1. Januar 2025)
 Der Vorsteher der Volkswirtschafts- und Gesundheitsdirektion des Kantons Basel-Landschaft,
-gestützt auf § 48 Abs. 1 und 2 der Finanzhaushaltsverordnung vom 14. November 20171) (Vo FHG),
+gestützt auf § 48 Abs. 1 und 2 der Finanzhaushaltsverordnung (Vo FHG) vom
+14. November 20171),
 beschliesst:
 § 1
 Allgemeine Zuständigkeiten (§ 38 Abs. 1 Vo FHG)
 1
 Die Dienststellenleitenden der Volkswirtschafts- und Gesundheitsdirektion
-sind zuständig für die Bewilligung: *
+sind zuständig für die Bewilligung von: *
 a.
-von einmaligen Ausgaben bis CHF 300‘000.–;
+einmaligen Ausgaben bis CHF 300‘000.–;
 b.
-von wiederkehrenden Ausgaben bis CHF 100‘000.–;
-c. * von Ausgaben für Beratungsdienstleistungen2) bis CHF 50‘000.–.
+wiederkehrenden Ausgaben bis CHF 100‘000.–;
+c. * Ausgaben für Beratungsdienstleistungen2) bis CHF 50‘000.–.
 Ausgaben für Beratungsdienstleistungen über CHF 50'000.– werden durch
 die Dienststellenleitenden und die Direktionsvorsteherin oder den Direktionsvorsteher bewilligt.
 2
@@ -50,7 +51,7 @@ a.
 Personalausgaben;
 
 1) SGS 310.11
-2) § 8 Abs. 2 der Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion.
+2) § 8 Abs. 2 Dienstordnung VGD
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -87,8 +88,8 @@ k. *
 
 § 3
 
-Besondere Zuständigkeiten (§ 39 Abs. 2 und § 41 Abs. 1 Bst. a
-Vo FHG)
+Besondere Zuständigkeiten (§ 39 Abs. 2 und
+§ 41 Abs. 1 Bst. a Vo FHG)
 1
 Innerhalb der besonderen Zuständigkeit der Direktion gemäss § 39 Abs. 2
 Vo FHG erfolgt die Bewilligung der Ausgaben in Form der Zahlungsanweisung
@@ -145,8 +146,8 @@ GS 2018.015
 
 4
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -415,6 +416,16 @@ GS 2022.110
 eingefügt
 
 GS 2023.099
+
+19.12.2024
+
+01.01.2025
+
+Anhang I
+
+Inhalt geändert
+
+GS 2024.082
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -424,10 +435,10 @@ GS 2018.015
 
 5
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -695,13 +706,23 @@ Inhalt geändert
 
 GS 2021.016
 
+Anhang I
+
+19.12.2024
+
+01.01.2025
+
+Inhalt geändert
+
+GS 2024.082
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.015
 
 Generalsekretariat VGD
-ANHANG I zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (Ausgabenreglement VGD, SGS 143.121) vom 01.03.2019
-Erstunterschrift
+Anhang I zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (SGS 143.121) vom 01.03.2019, Stand: 01.03.2019
+Erstunterschrift 1
 CHF 20‘000 < einmalige Ausgaben
 CHF 20‘000 < wiederkehrende Ausgaben
 Ausgaben für Beratungsdienstleistungen
@@ -715,16 +736,13 @@ betreffend die Konten 30900010 bis 31580000 für die Bereiche
 400169 Informatik KIGA
 400170 Informatik AfW
 400171 Informatik AGI
-400172 Informatik LZE
-400173 Informatik ALV
+400172 Informatik Ebenrain 400173 Informatik ALV
 401973 Informatik AfG
 402098 Informatik STAFÖ
 
 1
 
-1
-
-Zweitunterschrift
+Zweitunterschrift1
 
 Generalsekretär/in
 
@@ -734,43 +752,16 @@ Ressortleitung Stab Informatik KIGA
 
 Stv. Ressortleitung Stab Informatik KIGA
 
-ANHANG I zum Reglement zur Dienstordnung der VGD (RDO VGD, SGS 143.120) vom 01.03.2019
-1
-
-Verfügungen
-
-1
-
-Erstunterschrift
-
-Zweitunterschrift
-
-Generalsekretär/in
-
--
-
-1
-
-1
-
-Erstunterschrift
-Verträge
-
-1
-
-Generalsekretär/in
-
-Zweitunterschrift
-
-Fachlich zuständige/r Mitarbeiter/in
-
 Bei Abwesenheit der /des Benannten von > 3 aufeinanderfolgenden Tagen kann der / die zuständige Stellvertreter/in unterzeichnen.
 
 1
 
 Standortförderung Baselland
-ANHANG I zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (Ausgabenreglement VGD, SGS 143.121) vom 01.03.2019
-Erstunterschrift
+Anhang I zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (SGS 143.121) vom 01.03.2019, Stand: 01.03.2019
+Erstunterschrift 1
+
+1
+
 CHF 20‘000 < einmalige Ausgaben
 
 ≤ CHF 300‘000 bzw.
@@ -783,191 +774,22 @@ Ausgaben für Beratungsdienstleistungen
 
 ≤ CHF 50‘000
 
-1
-
 Dienststellenleiter/in
 
-1
-
-Zweitunterschrift
-
-Fachlich zuständige/r Mitarbeiter/in
-
--
-
-ANHANG I zum Reglement zur Dienstordnung der VGD (RDO VGD, SGS 143.120) vom 01.03.2019
-1
-
-Verfügungen
-
-1
-
-Erstunterschrift
-
-Zweitunterschrift
-
-Dienststellenleiter/in
-
--
-
-1
-
-1
-
-Erstunterschrift
-Verträge
-
-1
-
-Dienststellenleiter/in
-
--
-
-Zweitunterschrift
-
+Zweitunterschrift1
 Fachlich zuständige/r Mitarbeiter/in
 
 Bei Abwesenheit der /des Benannten von > 3 aufeinanderfolgenden Tagen unterschreibt der / die zuständige Stellvertreter/in
-
--
-
-KIGA Handbuch
-1 Management
-1.5 Organisation, interne Kommunikation
-
-Zeichnungsbefugnisse für Rechtsakte ohne Kostenfolgen
-
-DOK 1.5.06
-
-ANHANG I zum Reglement zur Dienstordnung der VGD (RDO VGD, SGS 143.120) vom 01.03.2019
-Dokumente
-K = Kollektivunterschrift zu zweien
-E = Einzelunterschrift (mit oder ohne Festlegung einer betragsmässigen Kompetenzgrenze)
-
-Stufe / Funktion
-
-1
-
-Amtsleitung
-
-Abteilungsleitung
-(AL)
-Ressortleitung (RL)
-Mitarbeitende (MA)
-1
-
-Verträge sowie
-(Leistungs-)
-Vereinbarungen ohne
-Kostenfolge
-
-(Straf-) Anzeigen
-
-2
-
-Stellungnahmen
-zu Einsprachen
-+
-Rekursen
-
-Interne Weisungen
-(Amt/
-Abteilung)
-
-fachliche
-Stellungnahmen zu
-Themen im
-Zuständigkeitsbereich 3
-
-E
-
-E
-
-(E)
-
-E
-
-E
-
-E
-
-K mit AL
-
-K mit RL/MA
-
-K mit Amtsleitung
-
-K mit AL
-K mit AL
-
-K mit AL
-K mit AL/RL
-
-E
-K mit AL
-
-K mit AL
-
-K mit RL/AL
-
-E
-
-3a
-
-E
-
-3a
-
-Positiv- Verfügungen
-
-E
-
-4
-
-E
-
-4
-
-Negativ- Verfügungen
-(Sanktionen) 5
-
-K mit Amtsleitung
-K mit AL
-K mit RL/AL oder RAVVerfügungs-stelle
-
-Die Stufen-/Funktionszuordnung ist in den Prozessen geregelt
-
-2
-
-Hinweisdokument: Weisung Erstattung von Strafanzeigen im Falle bedrohlicher Kundensituationen.
-
-3
-
-Einzelunterschrift nach Rücksprache mit Amtsleitung. 3a vorbehältlich abteilungsspezifischer Regelung (Kollektivunterschrift mit RL/AL).
-
-4
-
-Generell Einzelunterschrift vorbehältlich abteilungsspezifischer Regelung (Kollektivunterschrift zu zweien).
-
-5
-
-Generell Kollektivunterschrift zu zweien vorbehältlich abteilungsspezifischer Regelung (Einzelunterschrift).
-
-DOK 1.5.06 Rev: 0
-
-Seite 1 / 1
 
 KIGA Handbuch
 1 Management
 1.5 Organisation, interne Kommunikation
 
 Zeichnungsbefugnisse für Rechtsakte mit Kostenfolgen DOK 1.5.03
-ANHANG I zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (Ausgabenreglement VGD, SGS 143.121) vom 01.03.2019
+Anhang I zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (SGS 143.121) vom 01.03.2019, Stand: 01.03.2019
 Dokumente
 K = Kollektivunterschrift zu zweien
 E = Einzelunterschrift (mit oder ohne Festlegung einer betragsmässigen Kompetenzgrenze)
-
-dt
 
 Stufe / Funktion 1
 
@@ -1011,18 +833,17 @@ K mit AML
 
 Die Stufen-/Funktionszuordnung ist in den Prozessen geregelt
 
-2
-
 Rechtliche Grundlagen: Reglement über die Zuständigkeit für Ausgabenbewilligungen in der VGD (§ 1 Abs. 1), Dienstordnung der VGD (SGS143.12), Gesetz über öffentliche Beschaffungen (SGS 420),
 Verordnung zum Beschaffungsgesetz (SGS 420.11),. AMM sind im Gesetz über öffentliche Beschaffungen (SGS 420), § 3, Abs. 2 explizit von dessen Gültigkeit ausgenommen. Die Unterschriftenberechtigung für AMM (Abschluss von Verträgen und Vereinbarungen mit Trägerorganisationen): Amtsleitung kollektiv mit AL Abt. EMA. Zahlungen im Vollzug der AMM: RL kollektiv mit AL, MA kollektiv mit RL.
+2
 
 DOK 1.5.03 Rev: 3
 
-Seite 1 / 1
+Seite1/1
 
 Amt für Geoinformation
-ANHANG I zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (Ausgabenreglement VGD, SGS 143.121) vom 01.03.2019
-Erstunterschrift
+Anhang I zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (SGS 143.121) vom 01.03.2019, Stand: 01.03.2019
+Erstunterschrift 1
 CHF 20‘000 < einmalige Ausgaben
 CHF 20‘000 < wiederkehrende Ausgaben
 Ausgaben für Beratungsdienstleistungen
@@ -1031,57 +852,17 @@ Ausgaben für Beratungsdienstleistungen
 ≤ CHF 100‘000
 ≤ CHF 50‘000
 
-1
-
 Dienststellenleiter/in
 
-1
-
-Zweitunterschrift
+Zweitunterschrift1
 Stv. Dienststellenleiter/in
 
 Betreffend die amtliche Vermessung:
 Stv. Kantonsgeometer/in
-ANHANG I zum Reglement zur Dienstordnung der VGD (RDO VGD, SGS 143.120) vom 01.03.2019
-1
-
-Verfügungen
-
-2
-
-Zweitunterschrift
-
-Dienststellenleiter/in
-
--
 
 1
-
-Erstunterschrift
-
-1
-2
-
-1
-
-Erstunterschrift
-
-Verträge
-
-Dienststellenleiter/in
-
-Verträge betreffend die amtliche Vermessung
-
-Dienststellenleiter/in
-
-1
-
-Zweitunterschrift
-Stv. Dienststellenleiter/in
-Stv. Kantonsgeometer/in
 
 Bei Abwesenheit der /des Benannten von > 3 aufeinanderfolgenden Tagen unterschreibt der / die zuständige Stellvertreter/in
-Z.B. Ausnahmebewilligung nach § 144 (Zerstückelungsverbot) und 145 (Erschliessung) EG ZGB (SGS 211), Mutationsbewilligung (§42 und 43 RBV SGS 400.11)
 
 1
 
@@ -1091,7 +872,8 @@ Z.B. Ausnahmebewilligung nach § 144 (Zerstückelungsverbot) und 145 (Erschliess
 Handbuch
 DOK 1.4.03
 
-Unterschriftenberechtigungen
+Unterschriftenberechtigungen (Anhang I zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (SGS 143.121) vom 01.03.2019,
+Stand: 01.03.2019)
 Dokumente
 
 Organisation
@@ -1311,10 +1093,6 @@ Seite 1/2
 1 Management
 1.4 Organisation, interne Kommunikation
 
-Handbuch
-DOK 1.4.03
-
-Unterschriftenberechtigungen
 Praktikanten/innen
 
 1)
@@ -1327,6 +1105,8 @@ er/m
 K mit
 Vorgesetzter/m
 
+Handbuch
+DOK 1.4.03
 K mit
 Vorgesetzt
 er/m
@@ -1348,15 +1128,11 @@ DOK 1.4.03 Rev. 1 17.01.2019
 
 Seite 2/2
 
-ANHANG I des Ebenrain zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (SGS 143.121 ) sowie
-ANHANG I des Ebenrain zum Reglement zur Dienstordnung der VGD (RDO VGD)
-Erstunterschrift
-
-1
+Anhang I zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (SGS 143.121) vom 01.03.2019, Stand: 01.03.2019
+Erstunterschrift 1
 
 Zweitunterschrift
 
-ANHANG I zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (Ausgabenreglement VGD, SGS 143.121) vom 01.03.2019
 CHF 50‘000 < einmalige Ausgaben
 CHF 50‘000 < wiederkehrende Ausgaben
 Ausgaben für Beratungsdienstleistungen
@@ -1385,394 +1161,19 @@ Zuständige/r Abteilungsleiter/in
 
 Zuständige/r Ressortleiter/in
 
-Bei Gewährung von Investitionshilfen gelten die Zuständigkeiten gemäss §
-46 Absatz 5 Landwirtschaftsgesetz BL und § 4 Verordnung vom 26. Januar 1999 über die Investitionshilfen an die Landwirtschaft.
-2
-Für Investitionshilfen in Kompetenz Ebenrain (Melioration und Hochbau):
+Bei Gewährung von Investitionshilfen gelten die Zuständigkeiten gemäss
+§ 46 Absatz 5 Landwirtschaftsgesetz BL und § 4 Verordnung vom 26. Januar 1999 über die Investitionshilfen an die Landwirtschaft.
+Für Investitionshilfen in Kompetenz 2 Ebenrain (Melioration und Hochbau):
 Projektgenehmigung/Beitragsverfügung (CHF 20'000 < Kantonsbeitrag ≤
 CHF 50'000)
-
-1
 
 Bei Abwesenheit der /des Benannten von > 3 aufeinanderfolgenden Tagen unterschreibt der / die Stellvertreter/in
 Kompetenz Ebenrain gemäss § 4 der Verordnung vom 26. Januar 1999 über die Investitionshilfen an die Landwirtschaft; berücksichtigt werden dort Bundes- und Kantonsbeiträge sowie Investitionskredite (IK) und Betriebshilfedarlehen (BHD). Für die Zuständigkeit der Ausgabenbewilligung (Einzel- oder Zweitunterschrift) ist nur der Kantonsbeitrag
 massgebend, da der Beitrag Bund durchlaufend ist (Beschluss durch Bund) und IK und BHD keine Ausgaben, sondern rückzahlbare Darlehen darstellen.
+1
 2
 
-ANHANG I zum Reglement zur Dienstordnung der VGD (RDO VGD, SGS 143.120) vom 01.03.2019
-3
-
-Verträge und Leistungsvereinbarungen ,
-ausgenommen nachfolgende Regelungen:
-
-Dienststellenleiter/in
-
-Zuständige/r Abteilungsleiter/in
-
-Werkverträge Waldnaturschutz/Pflege und Unterhalt NSG
-
-Zuständige/r Abteilungsleiter/in
-
-Zuständige/r Sachbearbeiter/in
-
-Verfügungen,
-ausgenommen die nachfolgend genannten Verfügungen
-Bildung und Beratung
-
-Dienststellenleiter/in
-
-Bioumstellungsbeiträge
-
-Zuständige/r Abteilungsleiter/in
-
-Ländliche Entwicklung und Ressourcen
-Boden- und Pachtrecht: sämtliche Verfügungen
-
-Stv. Dienststellenleiter
-
-Melioration:
-Projektgenehmigung/Beitragszusicherung in Kompetenz Ebenrain
-
-Zuständige/r Abteilungsleiter/in
-
-Melioration:
-Projektgenehmigung, wenn Beitrag von Investitionshilfekomm. (IHK) gesprochen
-
-Ressortleiter/in oder zuständige/r Sachbearbeiter/in
-
-Melioration:
-Handänderungs-, Zweckentfremdungs- oder Zerstückelungsbewilligungen
-
-Ressortleiter/in oder zuständige/r Sachbearbeiter/in
-
-3
-
-Beispiele:
-- Leistungsvereinbarung im Bereich Waldnaturschutz
-- Dienstleistungsvertrag (Naturschutzdienst (über CHF 50‘000)
-- Vertrag mit der Genossenschaft bäuerlicher Gemüseproduzenten
-- Leistungsauftrag mit dem Kanton AG für die Gemüsebauberatung und das Meldewesen im Kanton BL
-
-Investitionshilfen:
-Beitragsverfügungen in Kompetenz Ebenrain
-
-Zuständige/r Abteilungsleiter/in
-
-Investitionshilfen:
-Beitragsverfügung gemäss Entscheid der IHK
-
-Sachbearbeiter/in Investitionshilfen
-
-Investitionshilfen:
-Grundpfandverschreibungen der Landw. Kreditkasse
-
-Präsident/in IHK zusammen mit
-Leiter/in Landw. Kreditkasse
-
-Investitionshilfen:
-Handänderung / Löschen von Anmerkungen sowie Zweckentfremdung bei
-mit Beiträgen unterstützten Bauten
-
-Sachbearbeiter/in Investitionshilfen
-
-Agrarwirtschaft:
-Betriebs- und Gemeinschaftsanerkennungen
-Produktion, Markt und Direktzahlungen
-
-Zuständige/r Abteilungsleiter/in
-
-Direktzahlungen:
-Kürzung Direktzahlungen, Entscheid mit Rechtsmittelbelehrung
-
-Zuständige/r Abteilungsleiter/in
-
-Direktzahlungen:
-4
-Entscheid mit Rechtsmittel
-
-Zuständige/r Abteilungsleiter/in
-
-Rebbau:
-Neuanpflanzung von Reben
-
-Rebbaukommissär/in
-
-Pflanzenschutz
-Schutzmassnahmen gegen Schadorganismen
-
-Zuständige Sachbearbeiter/in
-
-4
-
-Entscheide mit Rechtsmittel werden als Verfügung nur auf Verlangen des Empfängers ausgestellt. Betroffen sind nur durchlaufende Bundesbeiträge, keine kantonalen Ausgaben.
-
-
-Erstellt:
-04.09.2018 Bd
-
-T-10-V01
-
-Unterschriftsberechtigungen Amt für Lebensmittelsicherheit und Veterinärwesen
-Freigabe:
-06.09.2018 Bd
-
-Lebensmittelsicherheit & Umweltanalytik
-
-QS-Manager:
-
-14.05.20
-
-Seite:
-1 von 4
-
-1. Unterschrift
-
-2. Unterschrift
-
-Inspektoren / Kontrolleurinnen / Kontrolleure
-Inspektoren / Kontrolleurinnen / Kontrolleure
-Inspektoren
-
-Inspektoren
-KC
-
-Inspektoren / Kontrolleurinnen / Kontrolleure
-Inspektoren
-Inspektoren
-Inspektoren / Kontrolleurinnen / Kontrolleure
-
-Inspektoren
-KC
-Inspektoren
-
-Leiter/in Mikrobiologie
-Leiter/in Mikrobiologie
-Leiter/in Mikrobiologie
-Leiter/in Mikrobiologie
-
-Inspektoren (Kontrolleure)
-KC
-
-Leiter/in Chemie
-Leiter/in Chemie
-Leiter/in Chemie
-Leiter/in Chemie
-
-KC (LMI)
-KC (LMI)
-KC
-
-Leiter/in UAN
-
--
-
-Grundsätzlich gilt, dass „schwerwiegende“ Fälle (siehe Vorlage Übersicht schwer.dot) und Strafanzeigen vor dem Versand der Amtsleitung vorzulegen (Ausnahmen: Berichte vor Ort, dringende Fälle in Abwesenheit der Amtsleitung) sind.
-Die Funktionen, die in Klammern genannt werden, unterzeichnen nur in Abwesenheit der erstgenannten Funktion.
-Die Kantonschemikerin/ der Kantonschemiker und die stellvertretende Kantonschemikerin / der stellvertretende Kantonschemiker können alle
-Berichte unterschreiben.
-Bei Abwesenheit einer Funktion gilt die Stellvertreterregelung. Die Unterschriftsberechtigungen können fallweise delegiert werden.
-Trink- , Badewasser:
-Untersuchungsberichte, Inspektionsberichte vor Ort
-Verfügungen
-Strafanzeigen
-Lebensmittelinspektionen:
-Inspektionsberichte mit Massnahmen vor Ort
-Verfügungen
-Strafanzeigen
-Deklarationen
-Mikrobiologie:
-Befund in Ordnung
-Befund nicht in Ordnung, Kostenverfügung
-Befund nicht in Ordnung, Verfügung
-Strafanzeigen
-Chemie:
-Befund in Ordnung
-Befund nicht in Ordnung, Kostenverfügung
-Befund nicht in Ordnung, Verfügung
-Strafanzeigen
-Umweltanalytik:
-Prüfberichte
-
-
-
-Unterschriftsberechtigungen Amt für Lebensmittelsicherheit und Veterinärwesen
-
-Erstellt:
-04.09.2018 Bd
-
-Freigabe:
-06.09.2018 Bd
-
-Weitere Dokumente
-Zertifikate vom Betrieb nachgefragt
-Verträge
-Ausgabenbefugnis
-Weitere Korrespondenz
-KC = Kantonschemiker/in
-
-Stv. = Stellvertreter
-
-QS-Manager:
-
-T-10-V01
-14.05.20
-
-Seite:
-2 von 4
-
-KC (KC-Stv, LMI)
-KC
-KC-Stv (Abt. leiter, Ressortleiter)
-Geregelt gemäss Finanzkompetenz für Ausgaben
-Fachliche Zuständigkeit mit Einzel- oder Kollektivunterschrift gemäss Stellenbeschreibung
-LMI = Lebensmittelinspektor/in
-
-
-
-Unterschriftsberechtigungen Amt für Lebensmittelsicherheit und Veterinärwesen
-
-Erstellt:
-04.09.2018 Bd
-
-Freigabe:
-06.09.2018 Bd
-
-Veterinärwesen
-
-QS-Manager:
-
-1. Unterschrift
-
-Kontrollberichte Korrespondenz postalisch (inkl. Ermahnungen in Kombination mit Kontrollberichten)
-Rechtliches Gehör
-Rechnungen (aufgrund von Mängelkontrollen)
-Fleischkontrollentscheide (STU/FU)
-Fleischkontrollentscheide nach Einsprache
-Entscheid Notschlachtungsbeiträge
-Exportzeugnis (Traces)
-Bienenwesen
-Kontrollberichte vor Ort (Ausstellung auf Betrieben)
-Zeugnisse
-Tierschutz/Primärproduktion
-Kontrollberichte vor Ort (Ausstellung auf Betrieben)
-Kontrollberichte Korrespondenz (inkl. Ermahnungen)
-Rechtliches Gehör
-Rechnungen (aufgrund von Mängelkontrollen)
-
-14.05.20
-
-Seite:
-3 von 4
-
-2. Unterschrift
-
-Die Unterschriftsberechtigungen können fallweise delegiert werden.
-Bei Abwesenheit einer Funktion gilt die Stellvertreterregelung. Die Unterschriftsberechtigungen können fallweise delegiert werden.
-Allgemein
-Interne Weisungen Vet Wesen
-Beantwortung von Anfragen
-Verfügungen von Massnahmen
-Korrespondenz mit Stawa, Gerichten, anderen Behörden (inkl. Strafanzeigen, Stellungnahmen)
-Bewilligungen
-Tiergesundheit
-Kontrollberichte vor Ort (Ausstellung auf Betrieben)
-
-T-10-V01
-
-KT
-Sachbearbeiter/in
-Sachbearbeiter/in
-Sachbearbeiter/in
-
-KT-Stv.
-KT
-KT
-
-Sachbearbeiter/in
-
-Vorgesetzte/r
-
-Sachbearbeiter/in (Gegenzeichnung Kontrollierte/r)
-Sachbearbeiter/in
-
--
-
-Sachbearbeiter/in
-Sachbearbeiter/in
-Amtlicher Tierarzt
-Amtlicher Tierarzt
-Amtlicher Tierarzt
-Amtlicher Tierarzt
-
-Vorgesetzte/r
-Vorgesetzte/r
-Vorgesetzte/r
-Vorgesetzte/r
--
-
-Bieneninspektor
-Bieneninspektor
-
--
-
-Sachbearbeiter/in
-Sachbearbeiter/in
-Sachbearbeiter/in
-Sachbearbeiter/in
-
-Vorgesetzte/r
-Vorgesetzte/r
-Vorgesetzte/r
-
-Vorgesetzte/r
-
-
-
-Unterschriftsberechtigungen Amt für Lebensmittelsicherheit und Veterinärwesen
-
-Erstellt:
-04.09.2018 Bd
-
-Freigabe:
-06.09.2018 Bd
-
-Medizinalwesen
-Apothekenbewilligungen
-Praxisinhaberbewilligungen
-Assistentenbewilligungen
-Weitere Dokumente
-Veterinary Certificates (Pharma Exportzertifikate)
-Vereinbarungen/Verträge
-Ausgabenbefugnis
-Weitere Korrespondenz
-KT = Kantonstierärztin/Kantonstierarzt
-
-Sachbearbeiter/in
-Sachbearbeiter/in
-Sachbearbeiter/in
-
-QS-Manager:
-
-T-10-V01
-14.05.20
-
-Seite:
-4 von 4
-
-KT
-KT
-KT
-
-KT
-KT
-Amtsleiter/in
-Geregelt gemäss Finanzkompetenz für Ausgaben
-Fachliche Zuständigkeit mit Einzel- oder Kollektivunterschrift gemäss Stellenbeschreibung
-
-Stv. = Stellvertreter
-
-ANHANG I des Amts für Lebensmittelsicherheit und Veterinärwesen
-zum Reglement über die Zuständigkeit für Ausgabenbewilligungen in der VGD (SGS 143.121)
+Anhang I zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (SGS 143.121) vom 01.03.2019, Stand: 01.01.2025
 Ausgabenkompetenz
 
 Erstunterschrift
@@ -1801,102 +1202,238 @@ Mitarbeiter
 
 ≤ CHF 20‘000
 
+Unterschriftsberechtigungen Amt für Lebensmittelsicherheit und Veterinärwesen: Lebensmittelsicherheit und Umweltanalytik
+Der Kantonschemiker, die Kantonschemikerin kann zusammen mit der Stellvertretung alle Dokumente unterschreiben.
+Dokumentenart
+
+Unterschrift
+
+1. Unterschrift
+
+2. Unterschrift
+
+Strafanzeige
+
+doppel
+
+Res L
+
+KC
+
+Einspracheentscheid
+
+doppel
+
+KC
+
+Visum: L FB LmA, L Insp
+
+Untersuchungsbericht
+
+doppel
+
+L FB LmA / ResL / LMI / TWI
+
+L FB LmA / ResL / LMI / TWI
+
+Inspektionsbericht (im ALV)
+
+doppel
+
+LMI / TWI / LMK
+
+L Insp
+
+Inspektionsbericht (vor Ort)
+
+einfach
+
+LMI / LMK
+
+---
+
+Mitteilung
+
+einfach
+
+L FB LmA / ResL / TWI
+
+---
+
+Prüfbericht
+
+einfach
+
+Visum: Prüfleiter
+
+---
+
+Verträge
+
+doppel
+
+KC
+
+KC-Stv / L FB LmA / ResL /
+LMI
+
+Zertifikate
+
+einfach
+
+KC / KC-Stv / LMI
+
+---
+
+Weitere Korrespondenz
+
+einfach
+
+Fachl. Zuständigkeit
+
+---
+
+Abkürzung Funktionen:
+KC = Kantonschemiker/in
+L Insp = Leiter/in Inspektorat
+
+Stv = Stellvertreter/in
+LMI = Lebensmittelinspektor/in
+
+ResL = Ressortleiter/in
+LMK = Lebensmittelkontrolleur/in
+
+L FB LmA = Leiter/in Lm-Analytik
+TWI = Trinkwasserinspektor/in
+
+Unterschriftsberechtigungen Amt für Lebensmittelsicherheit und Veterinärwesen: Veterinärwesen
+Die Kantonstierärztin, der Kantonstierarzt kann zusammen mit der Stellvertretung alle untenstehenden Dokumente unterschreiben.
+Dokumentenart
+
+Unterschrift
+
+1. Unterschrift
+
+2. Unterschrift
+
+Strafanzeige
+
+doppel
+
+Res L
+
+KT
+
+Stellungnahmen im Beschwerdeverfahren, Stellungnahmen an Stawa
+
+doppel
+
+KT
+
+Visum: Res L
+
+Kontrollbericht (im ALV)
+
+doppel
+
+SB, Res L
+
+KT, Res L
+
+Kontrollberichte (vor Ort)
+
+einfach
+
+SB
+
+---
+
+Rechtliches Gehör
+
+doppel
+
+SB
+
+ResL, KT
+
+Verfügungen inkl. Bewilligungen
+
+doppel
+
+SB
+
+ResL, KT
+
+Fleischkontrollentscheide (STU/FU)
+
+einfach
+
+ATA
+
+---
+
+Entscheid Notschlachtbeiträge
+
+doppel
+
+ATA
+
+ResL, KT
+
+Verträge
+
+doppel
+
+AL, KT
+
+KT, ResL
+
+Zertifikate (inkl. TRACES)
+
+einfach
+
+KT / KT-Stv / ATA
+
+---
+
+Abkürzung Funktionen:
+AL = Amtsleiter/in
+SB = Sachbearbeiter/in
+Stv = Stellvertreter/in
+
+KT = Kantonstierarzt/Kantonstierärztin
+ATA = Amtlicher Tierarzt/Tierärztin
+
+ResL = Ressortleiter/in
+Stawa = Staatsanwaltschaft
+
 Amt für Gesundheit
-ANHANG I zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (Ausgabenreglement VGD, SGS 143.121) vom 01.03.2019
-Erstunterschrift
+Anhang I zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (SGS 143.121) vom 01.03.2019, Stand: 01.03.2019
+
 CHF 20‘000 < einmalige Ausgaben
 CHF 20‘000 < wiederkehrende Ausgaben
 Ausgaben für Beratungsdienstleistungen
+
+1
+2
 
 ≤ CHF 300‘000 bzw.
 ≤ CHF 100‘000
 ≤ CHF 50‘000
 
-1
+Erstunterschrift 1
+
+Zweitunterschrift1
+
+Eineindeutiger Nummernkreis
+(Ziffern pro Jahr fortlaufend) 2
 
 Dienststellenleiter/in
 
-1
-
-Zweitunterschrift
-
-Fachlich zuständige
-Mitarbeiterin / Fachlich
-zuständiger Mitarbeiter
-
-Eineindeutiger Nummernkreis (Ziffern pro Jahr fort2
-laufend)
--
-
-ANHANG I zum Reglement zur Dienstordnung der VGD (RDO VGD, SGS 143.120) vom 01.03.2019
-1
-
-1
-
-Erstunterschrift
-Im Fachbereich Medizinische Dienste (ärztlich)
-
-Kantonsärztin /
-Kantonsarzt
+Fachlich zuständige Mitarbeiterin /
+Fachlich zuständiger Mitarbeiter
 
 -
-
-MZiffer(n)JahrJahr
-(z.B.: M12319)
-
-Im Fachbereich Medizinische Dienste (zahnärztlich)
-
-Kantonszahnärztin /
-Kantonszahnarzt
-
--
-
-ZZiffer(n)JahrJahr
-(z.B.: Z5419)
-
-Im Fachbereich Heilmittel
-
-Kantonsapothekerin /
-Kantonsapotheker
-
--
-
-HZiffer(n)JahrJahr
-(z.B.: H419)
-
-Im Fachbereich Drogentherapien
-
-Suchtbeauftragte /
-Suchtbeauftragter BL
-
-Kantonsärztin /
-Kantonsarzt
-
-DZiffer(n)JahrJahr
-(z.B.: D20419)
-
-1
-
-Verträge
-
-1
-2
-
-Zweitunterschrift
-
-1
-
-Erstunterschrift
-
-Zweitunterschrift
-
-Dienststellenleiter/in
-
-Fachlich zuständige
-Mitarbeiterin / Fachlich
-zuständiger Mitarbeiter
 
 Bei Abwesenheit der /des Benannten von > 3 aufeinanderfolgenden Tagen unterschreibt der / die Stellvertreter/in
 Die jeweiligen Erstunterzeichnenden sind verantwortlich für die korrekte „Buchhaltung“ der Verfügungsnummern und Ablage der Verfügungen
-
--
