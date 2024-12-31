@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "740.25"
 title: "RÈGLEMENT sur le transport de personnes à titre professionnel"
 lang: "fr"
-version: "2020-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/12122019-1138-2280-1234-378230968147/html"
+version: "2025-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/740.25?id=8cc5f1ce-3735-406a-b16b-15702682b466"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24393"
 format: "portal-html"
 ---
@@ -111,9 +111,9 @@ arrête
 
 ###### Art. 11 Durée de l'autorisation[^5]
 
-<sup>1</sup> L'autorisation est en principe valable 4 ans à compter de sa date d'émission.
+<sup>1</sup> L'autorisation est en principe valable 5 ans à compter de sa date d'émission.
 
-<sup>2</sup> Elle peut être d'une durée plus courte, notamment pour les personnes bénéficiant d'un permis de travail se terminant avant l'échéance des 4 ans.
+<sup>2</sup> Elle peut être d'une durée plus courte, notamment pour les personnes bénéficiant d'un permis de travail se terminant avant l'échéance des 5 ans.
 
 ###### Art. 12 Renouvellement
 
@@ -177,7 +177,7 @@ arrête
 
 ###### Art. 16 Durée de l'autorisation[^6]
 
-<sup>1</sup> L'autorisation est en principe valable 4 ans à compter de sa date d'émission.
+<sup>1</sup> L'autorisation est en principe valable 5 ans à compter de sa date d'émission.
 
 ###### Art. 17 Renouvellement
 
