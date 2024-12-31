@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Verordnung vom 10. November 1993 über die Militärversicherung (MVV)"
 short: "MVV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20240101-de-xml-5.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20250101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Militärversicherung
 
 (MVV)
 
-vom 10. November 1993 (Stand am 1. Januar 2024)
+vom 10. November 1993 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -224,7 +224,7 @@ Die Verordnung vom 3. Juli 2002[^47] über die Kostenermittlung und die Leistung
 
 ###### Art. 15 Höchstbetrag des versicherten Jahresverdienstes beim Taggeld <br>und bei der Invalidenrente
 
-<sup>1</sup> Der Höchstbetrag des versicherten Jahresverdienstes nach Artikel 28 Absatz 4 des Gesetzes für die Ermittlung des Taggeldes und nach Artikel 40 Absatz 3 des Gesetzes für die Ermittlung der Invalidenrente beträgt 159 502 Franken.[^56]
+<sup>1</sup> Der Höchstbetrag des versicherten Jahresverdienstes nach Artikel 28 Absatz 4 des Gesetzes für die Ermittlung des Taggeldes und nach Artikel 40 Absatz 3 des Gesetzes für die Ermittlung der Invalidenrente beträgt 163 722 Franken.[^56]
 
 <sup>2</sup> Der Verdienst, der den Betrag des höchstversicherten Verdienstes übersteigt, wird nicht berücksichtigt. Vorbehalten bleibt die Ermittlung des Grades der Arbeitsunfähigkeit nach Artikel 28 Absatz 3 des Gesetzes oder des Grades der Invalidität nach Artikel 16 ATSG.[^57]
 
@@ -318,7 +318,7 @@ Die Militärversicherung ist berechtigt, die kantonalen und die gemeinsamen Inva
 
 ###### Art. 26 Jahresrentenansatz und Rentenbetreffnis
 
-<sup>1</sup> Der Jahresrentenansatz für die Integritätsschadenrenten beträgt 21 378 Franken. Die Jahresrente ergibt sich aus dem Jahresrentenansatz, dem ermittelten Prozentsatz des Integritätsschadens und dem Prozentsatz der Bundeshaftung.[^74]
+<sup>1</sup> Der Jahresrentenansatz für die Integritätsschadenrenten beträgt 21 961 Franken. Die Jahresrente ergibt sich aus dem Jahresrentenansatz, dem ermittelten Prozentsatz des Integritätsschadens und dem Prozentsatz der Bundeshaftung.[^74]
 
 <sup>2</sup> Die Anpassung des Jahresrentenansatzes nach Artikel 49 Absatz 4 des Gesetzes erfolgt jeweils auf den gleichen Zeitpunkt wie die Rentenanpassung nach Artikel 43 des Gesetzes.
 
@@ -338,7 +338,7 @@ Der Barwert der Rente wird auf der Basis des Jahresrentenansatzes berechnet, der
 
 ###### Art. 28a Prämie für Leistungen bei Krankheit
 
-<sup>1</sup> Die monatliche Prämie für Leistungen bei Krankheit beträgt 430 Franken.[^80]
+<sup>1</sup> Die monatliche Prämie für Leistungen bei Krankheit beträgt 450 Franken.[^80]
 
 <sup>2</sup>
 
@@ -354,7 +354,7 @@ Bei beruflich Versicherten, deren Lohn in einer der folgenden Bandbreiten liegt,
 
 ###### Art. 28b[^82] Prämie für Leistungen bei Unfall der bei der freiwilligen Grundversicherung Versicherten
 
-Der Zuschlag zur Prämie für Leistungen bei Krankheit, der als Prämie für Leistungen bei Unfall der bei der freiwilligen Grundversicherung Versicherten (freiwillig Versicherte) vorgesehen ist, beträgt 52 Franken pro Monat.
+Der Zuschlag zur Prämie für Leistungen bei Krankheit, der als Prämie für Leistungen bei Unfall der bei der freiwilligen Grundversicherung Versicherten (freiwillig Versicherte) vorgesehen ist, beträgt 61 Franken pro Monat.
 
 ###### Art. 28c Prämienerhebung bei beruflich Versicherten
 
@@ -560,7 +560,7 @@ Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 [^53]: SR 832.10
 [^54]: Fassung gemäss Anhang Ziff. 5 der V vom 27. Juni 1995 über die Krankenversicherung, in Kraft seit 1. Jan. 1996 (AS 1995 3867).
 [^55]: Fassung gemäss Anhang Ziff. 3 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^56]: Fassung gemäss Art. 5 Abs. 2 der MV-Anpassungsverordnung vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 705).
+[^56]: Fassung gemäss Art. 5 Abs. 2 der MV-Anpassungsverordnung vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 698).
 [^57]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3937).
 [^58]: SR 836.2
 [^59]: Fassung gemäss Anhang Ziff. 3 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
@@ -578,15 +578,15 @@ Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 [^71]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3937).
 [^72]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3937).
 [^73]: Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3883).
-[^74]: Fassung gemäss Art. 5 Abs. 2 der MV-Anpassungsverordnung vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 705).
+[^74]: Fassung gemäss Art. 5 Abs. 2 der MV-Anpassungsverordnung vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 698).
 [^75]: Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
 [^76]: Fassung gemäss Anhang 2 Ziff. 7 der V vom 10. April 2002 über die Rekrutierung, in Kraft seit 1. Mai 2002 (AS 2002 723).
 [^77]: Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
 [^78]: Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
 [^79]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6345).
-[^80]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 679).
+[^80]: Fassung gemäss Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 660).
 [^81]: SR 172.220.111.3
-[^82]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 679).
+[^82]: Fassung gemäss Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 660).
 [^83]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3937).
 [^84]: Fassung gemäss Anhang Ziff. 3 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
 [^85]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3937).
