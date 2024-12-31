@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.111"
 title: "Verordnung über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/242606/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253681/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20650"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Finanz- und Lastenausgleich (FILAV)
-vom 22.08.2001 (Stand 01.03.2023)
+vom 22.08.2001 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 52 des Gesetzes vom 27. November 2000 über den Finanzund Lastenausgleich (FILAG1)),
@@ -23,13 +23,11 @@ auf Antrag der Finanzdirektion,
 beschliesst:
 
 1 Allgemeine Bestimmungen und Berechnungsgrundlagen
-Art. 1
-Gegenstand
+Art. 1 Gegenstand
 1
 Diese Verordnung enthält die Ausführungsbestimmungen zum FILAG, soweit
 nicht besondere Verordnungen bestehen.
-Art. 2
-Ordentliche Gemeindesteuern
+Art. 2 Ordentliche Gemeindesteuern
 1
 Als ordentliche Steuern gelten:
 a
@@ -59,36 +57,27 @@ BSG 631.1
 
 2
 
-Art. 3
-Liegenschaftssteuern
+Art. 3 Liegenschaftssteuern
 1
 Die harmonisierte Liegenschaftssteuer wird jährlich durch die Finanzverwaltung gestützt auf die amtlichen Werte der Gemeinden ermittelt.
-Art. 4 *
-
-…
-
-Art. 5
-Wohnbevölkerung
+Art. 4 * …
+Art. 5 Wohnbevölkerung
 1
 Die für den Vollzug massgebende Wohnbevölkerung nach dem zivilrechtlichen Wohnsitzprinzip wird jährlich durch die Finanzverwaltung bei den
 Gemeinden erhoben. Diese wird ermittelt, indem der Bevölkerungsstand am
 letzten Kalendertag jedes Monats addiert und diese Summe durch zwölf dividiert wird.
-Art. 6
-Schülerzahlen *
+Art. 6 Schülerzahlen *
 1
-Die für den Vollzug massgebenden Schülerzahlen werden durch das Amt für
-zentrale Dienste der Bildungs- und Kulturdirektion bei den Schulen erhoben. Es
+Die für den Vollzug massgebenden Schülerzahlen werden durch das Generalsekretariat der Bildungs- und Kulturdirektion bei den Schulen erhoben. Es
 erlässt Weisungen bezüglich der Erfassung. *
-Art. 7
-Verkehrsangebot
+Art. 7 Verkehrsangebot
 1
 Das Verkehrsangebot einer Gemeinde wird gemäss der Verordnung vom 23.
 August 1995 über die Beiträge der Gemeinden an die Kosten des öffentlichen
 Verkehrs (KBV)2) bestimmt.
 
 2 Finanzausgleich
-Art. 8
-Vollzug
+Art. 8 Vollzug
 1
 Der für den Vollzug des Disparitätenabbaus massgebende Satz beträgt 37
 Prozent. *
@@ -115,16 +104,14 @@ BSG 762.415
 
 3 Massnahmen für besonders belastete Gemeinden
 3.1 Gemeinden mit Zentrumsfunktionen
-Art. 9
-Festlegung
+Art. 9 Festlegung
 1
 Der Regierungsrat legt jährlich bis Ende September fest:
 a * den für den Vollzug des Finanzausgleichs nach Abzug der pauschalen
 Abgeltung massgebenden Anteil der erfassten Zentrumslasten der
 Gemeinden mit Zentrumsfunktionen und
 b * den Zuschuss an die Gemeinden Bern, Biel und Thun zur teilweisen Abgeltung der Zentrumslasten.
-Art. 10
-Berichterstattung
+Art. 10 Berichterstattung
 1
 Die Gemeinden Bern, Biel und Thun erstatten dem Regierungsrat jeweils bis
 Ende Juni des Vollzugsjahres Bericht über Leistungen, Wirkungen, Aufwendungen und Erträge des dem Vollzugsjahr vorangegangenen Jahres.
@@ -134,13 +121,11 @@ Die Berichterstattung erfolgt nach den einheitlichen Vorgaben des Regierungsrate
 Gästeinfrastruktur, Sport, soziale Sicherheit und Kultur. *
 
 3.2 Gemeinden mit übermässigen geografisch-topografischen Lasten *
-Art. 11
-Massgebende Kriterien für Zuschüsse *
+Art. 11 Massgebende Kriterien für Zuschüsse *
 1
 Massgebende Kriterien für einen Zuschuss sind eine überdurchschnittliche
 Fläche pro Einwohner und die Strassenlänge pro Einwohner einer Gemeinde. *
-Art. 12
-Zuschuss Fläche
+Art. 12 Zuschuss Fläche
 1
 Einen Zuschuss erhalten Gemeinden, deren Fläche pro Einwohner grösser ist
 als 80 Prozent des Medians aller Gemeinden. *
@@ -151,8 +136,7 @@ Bundesamtes für Statistik.
 3
 
 Die Berechnung des Zuschusses erfolgt gemäss der im Anhang wiedergegebenen Formel A.
-Art. 13
-Zuschuss Strassenlänge
+Art. 13 Zuschuss Strassenlänge
 1
 Einen Zuschuss erhalten Gemeinden, deren Strassen pro Einwohner länger
 sind als 80 Prozent des Medians aller Gemeinden. *
@@ -168,8 +152,7 @@ und 3-m-Strassen gemäss der Einstufung durch das Bundesamt für Landestopograph
 3
 
 Die Berechnung des Zuschusses erfolgt gemäss der im Anhang wiedergegebenen Formel B.
-Art. 14
-Gewichtung und Maximum der Zuschüsse *
+Art. 14 Gewichtung und Maximum der Zuschüsse *
 1
 Die Zuschüsse gemäss Artikel 12 und 13 werden je hälftig gewichtet. *
 2
@@ -181,8 +164,7 @@ Franken pro Einwohner. *
 Die Finanzverwaltung verfügt die Zuschüsse jährlich bis Ende September. *
 
 3.3 Gemeinden mit sozio-demografischen Lasten *
-Art. 15
-Festsetzung des Zuschusses
+Art. 15 Festsetzung des Zuschusses
 1
 Massgebend für einen Zuschuss sind folgende Faktoren: *
 a*
@@ -225,8 +207,7 @@ Die Finanzverwaltung verfügt die Zuschüsse jährlich bis Ende September. *
 
 4 Lastenausgleich
 4.1 Allgemeines *
-Art. 16
-Ermittlung der Gemeindeanteile
+Art. 16 Ermittlung der Gemeindeanteile
 1
 Das Amt für öffentlichen Verkehr und Verkehrskoordination, das Amt für
 zentrale Dienste der Bildungs- und Kulturdirektion, das Amt für Integration und
@@ -238,15 +219,15 @@ Die Gemeindeanteile werden berechnet *
 
 a * durch das Amt für zentrale Dienste der Bildungs- und Kulturdirektion für
 den Lastenausgleich Lehrergehälter,
-b * durch das Amt für Integration und Soziales für den Lastenausgleich Sozialhilfe,
+b * durch das Amt für Integration und Soziales für den Lastenausgleich
+Soziales,
 c * durch das Amt für öffentlichen Verkehr und Verkehrskoordination für den
 Lastenausgleich Öffentlicher Verkehr,
 d * durch die Finanzverwaltung für die Lastenausgleiche neue Aufgabenteilung, Ergänzungsleistungen und Familienzulagen für Nichterwerbstätige.
 3
 Allfällige geleistete Akontozahlungen sind bei der Abrechnung zu berücksichtigen. Restzahlungen aufgrund der Abrechnung können mit Akontozahlungen
 des laufenden Jahres verrechnet werden.
-Art. 17
-Verfügende Behörde
+Art. 17 Verfügende Behörde
 1
 Das Amt für öffentlichen Verkehr und Verkehrskoordination verfügt die
 Gemeindeanteile für den Lastenausgleich öffentlicher Verkehr bis spätestens
@@ -272,7 +253,7 @@ In Kraft am 1.8.2012
 4
 
 Das Amt für Integration und Soziales verfügt die Gemeindeanteile für den
-Lastenausgleich Sozialhilfe bis spätestens Ende Mai des Folgejahres. *
+Lastenausgleich Soziales bis spätestens Ende Mai des Folgejahres. *
 5
 
 Die Finanzverwaltung verfügt die Gemeindeanteile für den Lastenausgleich
@@ -280,7 +261,6 @@ neue Aufgabenteilung bis spätestens Ende Mai. *
 
 4.2 Lehrergehälter Kindergarten und Volksschule *
 Art. 17a *
-
 Verteilung der Aufwendungen nach Schülerzahl
 1. Berechnung
 1
@@ -306,7 +286,8 @@ Schülerzahl verteilt. *
 
 Die Berechnung erfolgt gemäss der im Anhang wiedergegebenen Formel D.
 
-Art. 17b * 2. Schullastenindex
+Art. 17b *
+2. Schullastenindex
 1
 Massgebend für den Schullastenindex sind folgende Faktoren:
 a
@@ -326,11 +307,13 @@ Die Berechnung erfolgt gemäss der im Anhang wiedergegebenen Formel E.
 
 631.111
 
-Art. 17c * 3. Schulsozialindex
+Art. 17c *
+3. Schulsozialindex
 1
 Der Schulsozialindex entspricht demjenigen nach Anhang 3 der Verordnung
 vom 19. September 2007 über die einfachen sonderpädagogischen und unterstützenden Massnahmen im Regelschulangebot (VMR)4). *
-Art. 17d * Ausnahmeregelung
+Art. 17d *
+Ausnahmeregelung
 1
 Betragen die Aufwendungen einer Gemeinde gemäss Artikel 24 Absatz 6 FILAG unter Einschluss der Gehaltskostenanteile gemäss Artikel 24b und 24e FILAG mehr als 400 Franken pro Einwohner, kann die Bildungs- und Kulturdirektion den Kantonsanteil erhöhen. *
 2
@@ -352,8 +335,7 @@ Gemeinden des Kantons liegt.
 3
 Die Erhöhung des Kantonsanteils beträgt höchstens 70 Prozent der den Wert
 gemäss Absatz 1 übersteigenden Aufwendungen.
-Art. 18
-Budgetierung und Akontozahlungen
+Art. 18 Budgetierung und Akontozahlungen
 1
 Für die Gemeindeanteile beim Lastenausgleich Lehrergehälter sind für das
 laufende Jahr monatliche Akontozahlungen zu leisten. Die Rechnungsstellung
@@ -383,8 +365,7 @@ Die Finanzverwaltung teilt den Gemeinden jeweils die für die Berechnung des
 voraussichtlichen Gemeindeanteils des Folgejahres notwendigen Angaben mit.
 
 5 Verweigerung von Zuschüssen
-Art. 19
-Verweigerung der Mindestausstattung *
+Art. 19 Verweigerung der Mindestausstattung *
 1
 Gemeinden, die sich in einer sehr guten finanziellen Situation befinden, kann
 die Mindestausstattung ganz oder teilweise verweigert werden. Ob sich eine
@@ -402,8 +383,7 @@ Die Mindestausstattung wird ab einem Wert des Kennzahlenmixes kleiner als
 4
 
 Die Berechnung der Kennzahlen, des Kennzahlenmixes und des Kürzungsfaktors erfolgt gemäss der im Anhang wiedergegebenen Formel F. *
-Art. 20
-Verweigerung des geografisch-topografischen Zuschusses *
+Art. 20 Verweigerung des geografisch-topografischen Zuschusses *
 1
 Der geografisch-topografische Zuschuss wird ab einem HEI von 140 bis zu einem HEI von 160 linear gekürzt. Bei einem HEI grösser als 160 wird der Zuschuss vollumfänglich verweigert. *
 2
@@ -418,8 +398,7 @@ Art. 21–23 *
 631.111
 
 6 Verschiedene Bestimmungen
-Art. 24
-Ausgleich bei Zusammenlegung von Gemeinden
+Art. 24 Ausgleich bei Zusammenlegung von Gemeinden
 1
 Gemeinden, die durch eine Zusammenlegung bei der Mindestausstattung
 oder bei den Massnahmen für besonders belastete Gemeinden finanzielle Einbussen erleiden, kann die Differenz während einer Übergangszeit ausgeglichen werden. *
@@ -446,8 +425,7 @@ im zehnten Jahr zu 25 Prozent.
 4
 Ein projektbezogener Zuschuss an zusammenlegungswillige Gemeinden
 kann an die Kosten der Abklärungen, der Vorbereitungsarbeiten und der Umsetzung ausgerichtet werden.
-Art. 25
-Fälligkeit und Verzugszinse
+Art. 25 Fälligkeit und Verzugszinse
 1
 Die sich aus dieser Verordnung ergebenden Verpflichtungen der Gemeinden
 und des Kantons sind innert 30 Tagen seit Eröffnung der Verfügung oder der
@@ -456,8 +434,7 @@ Abrechnung zur Zahlung fällig.
 
 Bei verspäteter Zahlung ist ein Verzugszins geschuldet. Es gilt der gleiche
 Zinssatz wie bei Verzugs- bzw. Vergütungszinsen auf Steuerbeträgen.
-Art. 26
-Gemeindefinanzstatistik
+Art. 26 Gemeindefinanzstatistik
 1
 Die Gemeinden liefern der Finanzverwaltung die Daten der Jahresrechnung
 (Laufende Rechnung, Investitionsrechnung, Bestandesrechnung) als elektronische Datei sowie eine Kopie der Original-Gemeinderechnung jeweils laufend
@@ -473,8 +450,7 @@ Ergeben sich durch die Genehmigung der Jahresrechnung Änderungen gegenüber den
 Gemeinden mitzuteilen.
 
 7 Übergangs- und Schlussbestimmungen
-Art. 27
-Steuerbelastungsverschiebung
+Art. 27 Steuerbelastungsverschiebung
 1
 Der Gemeinderat informiert das für die Festlegung des Voranschlages und
 der Steueranlage zuständige Organ über die Herleitung der neuen Steueranlage und über die neue Belastung durch Kantons- und Gemeindesteuern. Er
@@ -485,8 +461,7 @@ auf.
 Der Gemeinderat unterbreitet den Voranschlag und die Steueranlage den
 Stimmberechtigten zur Kenntnisnahme, falls er gemäss Artikel 44 Absatz 3 FILAG5) für die Festlegung zuständig ist. Er informiert die Stimmberechtigten im
 Sinne von Absatz 1.
-Art. 28
-Sonderfallregelungen
+Art. 28 Sonderfallregelungen
 1
 Die Gutschriften und Zahlungen der Sonderfallregelungen werden unter Vorbehalt von Absatz 2 von der Finanzverwaltung im ersten Jahr des Inkrafttretens
 des FILAG bis spätestens am 30. November einmalig für die gesamte Geltungsdauer festgesetzt.
@@ -515,20 +490,17 @@ BSG 631.1
 
 631.111
 
-Art. 29
-Jahressteuern infolge Übergang zur jährlichen Veranlagung
+Art. 29 Jahressteuern infolge Übergang zur jährlichen Veranlagung
 1
 Jahressteuern gemäss Artikel 273 des Steuergesetzes vom 21. Mai 2000
 (StG)6), welche sich aus dem Übergang zur jährlichen Veranlagung ergeben,
 gelten als ordentliche Gemeindesteuern im Sinne von Artikel 2.
-Art. 30
-Ermittlung der Wohnbevölkerung für das Jahr 2001
+Art. 30 Ermittlung der Wohnbevölkerung für das Jahr 2001
 1
 Für das Jahr 2001 ist die Wohnbevölkerung massgebend, wie sie auf der
 Grundlage des Bevölkerungsstands des letzten Quartals 2001 in Anwendung
 von Artikel 5 dieser Verordnung ermittelt wird.
-Art. 31
-Änderung von Erlassen
+Art. 31 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
@@ -542,13 +514,11 @@ Verordnung vom 23. August 1995 über die Beiträge der Gemeinden an
 die Kosten des öffentlichen Verkehrs9):
 Kantonale Gewässerschutzverordnung vom 24. März 199910):
 
-Art. 32
-Aufhebung eines Erlasses
+Art. 32 Aufhebung eines Erlasses
 1
 Die Verordnung vom 20. Mai 1992 über den Finanzausgleich (FAV; BSG
 631.111) wird aufgehoben.
-Art. 33
-Inkrafttreten
+Art. 33 Inkrafttreten
 1
 Die Artikel 5, 27 und 30 dieser Verordnung treten am 1. Oktober 2001, die übrigen Artikel am 1. Januar 2002 in Kraft.
 
@@ -919,8 +889,8 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.08.2012
 01.01.2012
+01.08.2012
 01.01.2012
 01.01.2012
 01.08.2012
@@ -1101,6 +1071,10 @@ Beschluss
 10.11.2021
 10.11.2021
 11.01.2023
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
 
 631.111
 Inkrafttreten
@@ -1128,6 +1102,10 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.03.2023
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 Art. T3-1
@@ -1154,6 +1132,10 @@ Art. 17a Abs. 3
 Art. 17a Abs. 4
 Art. 17c Abs. 1
 Art. 26 Abs. 1
+Art. 6 Abs. 1
+Art. 16 Abs. 2, b
+Art. 17 Abs. 4
+Anhang 1
 
 Änderung
 eingefügt
@@ -1180,6 +1162,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+Inhalt geändert
 
 BAG-Fundstelle
 16-067
@@ -1206,6 +1192,10 @@ BAG-Fundstelle
 21-114
 21-114
 23-006
+24-050
+24-050
+24-050
+24-050
 
 631.111
 
@@ -1216,6 +1206,7 @@ Element
 Erlass
 Art. 4
 Art. 6
+Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1
@@ -1254,7 +1245,6 @@ Art. 15 Abs. 6
 Art. 15 Abs. 6
 Titel 4.1
 Art. 16 Abs. 1
-Art. 16 Abs. 1
 
 Beschluss
 22.08.2001
@@ -1263,6 +1253,7 @@ Beschluss
 27.11.2002
 26.10.2011
 10.03.2021
+06.11.2024
 26.10.2011
 26.10.2011
 26.10.2011
@@ -1298,7 +1289,6 @@ Beschluss
 25.04.2012
 26.10.2011
 27.11.2002
-26.10.2011
 
 Inkrafttreten
 01.10.2001
@@ -1307,6 +1297,7 @@ Inkrafttreten
 01.01.2003
 01.08.2012
 01.05.2021
+01.01.2025
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1342,7 +1333,6 @@ Inkrafttreten
 01.08.2012
 01.01.2012
 01.01.2003
-01.01.2012
 
 Änderung
 Erstfassung
@@ -1353,19 +1343,20 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
-geändert
-geändert
-geändert
-geändert
-Titel geändert
 geändert
 geändert
 geändert
 geändert
 Titel geändert
 geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1385,7 +1376,6 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-geändert
 geändert
 
 BAG-Fundstelle
@@ -1395,6 +1385,7 @@ BAG-Fundstelle
 03-5
 11-123 | 12-12
 21-026
+24-050
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
@@ -1430,16 +1421,17 @@ BAG-Fundstelle
 12-39
 11-123 | 12-12
 03-5
-11-129
 
 17
 Element
 Art. 16 Abs. 1
 Art. 16 Abs. 1
+Art. 16 Abs. 1
 Art. 16 Abs. 2
 Art. 16 Abs. 2
 Art. 16 Abs. 2, a
 Art. 16 Abs. 2, a
+Art. 16 Abs. 2, b
 Art. 16 Abs. 2, b
 Art. 16 Abs. 2, b
 Art. 16 Abs. 2, c
@@ -1452,6 +1444,7 @@ Art. 17 Abs. 2
 Art. 17 Abs. 2
 Art. 17 Abs. 3
 Art. 17 Abs. 3
+Art. 17 Abs. 4
 Art. 17 Abs. 4
 Art. 17 Abs. 4
 Art. 17 Abs. 5
@@ -1476,12 +1469,10 @@ Art. 19 Abs. 1
 Art. 19 Abs. 1, a
 Art. 19 Abs. 1, b
 Art. 19 Abs. 1, c
-Art. 19 Abs. 1, d
-Art. 19 Abs. 2
-Art. 19 Abs. 3
 
 631.111
 Beschluss
+26.10.2011
 29.10.2014
 10.03.2021
 26.10.2011
@@ -1490,6 +1481,7 @@ Beschluss
 10.03.2021
 26.10.2011
 10.03.2021
+06.11.2024
 26.10.2011
 29.10.2014
 26.10.2011
@@ -1502,6 +1494,7 @@ Beschluss
 26.10.2011
 26.10.2011
 10.03.2021
+06.11.2024
 26.10.2011
 26.10.2011
 26.10.2011
@@ -1524,11 +1517,9 @@ Beschluss
 26.10.2011
 26.10.2011
 26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
 
 Inkrafttreten
+01.01.2012
 01.01.2015
 01.05.2021
 01.01.2012
@@ -1537,6 +1528,7 @@ Inkrafttreten
 01.05.2021
 01.01.2012
 01.05.2021
+01.01.2025
 01.01.2012
 01.01.2015
 01.01.2012
@@ -1549,6 +1541,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.05.2021
+01.01.2025
 01.01.2012
 01.01.2012
 01.08.2012
@@ -1571,23 +1564,14 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
 
 Änderung
 geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
 eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
 geändert
 eingefügt
 geändert
@@ -1595,6 +1579,15 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -1618,11 +1611,9 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
+11-129
 14-100
 21-026
 11-123 | 12-12
@@ -1631,6 +1622,7 @@ BAG-Fundstelle
 21-026
 11-123 | 12-12
 21-026
+24-050
 11-123 | 12-12
 14-100
 11-123 | 12-12
@@ -1643,6 +1635,7 @@ BAG-Fundstelle
 11-129
 11-123 | 12-12
 21-026
+24-050
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
@@ -1665,12 +1658,12 @@ BAG-Fundstelle
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
 
 631.111
 Element
+Art. 19 Abs. 1, d
+Art. 19 Abs. 2
+Art. 19 Abs. 3
 Art. 19 Abs. 4
 Art. 20
 Art. 20 Abs. 1
@@ -1695,9 +1688,13 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 18
 Beschluss
+26.10.2011
+26.10.2011
+26.10.2011
 26.10.2011
 26.10.2011
 26.10.2011
@@ -1722,8 +1719,12 @@ Beschluss
 26.10.2011
 26.10.2016
 24.10.2018
+06.11.2024
 
 Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1748,8 +1749,12 @@ Inkrafttreten
 01.08.2012
 01.01.2017
 01.01.2019
+01.01.2025
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 Titel geändert
 geändert
@@ -1774,8 +1779,12 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
+11-123 | 12-12
+11-123 | 12-12
+11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
@@ -1800,17 +1809,18 @@ BAG-Fundstelle
 11-123 | 12-12
 16-067
 18-071
+24-050
 
 1
 
 631.111-A1
 
 Anhang 1
-(Stand 01.01.2019)
+(Stand 01.01.2025)
 
 A Zuschuss Fläche (Art. 12)
 Schlüsselzahl
-SZ  [FlE  (
+SZ = [FlE − (
 
 MFlE  80
 )]  WB
@@ -1824,7 +1834,7 @@ MFlE = Median Fläche pro Einwohner aller Gemeinden
 WB = Wohnbevölkerung
 
 Masszahl
-MZ 
+MZ =
 
 SMFl
 SSZ
@@ -1835,7 +1845,7 @@ SMFl = Gesamtsumme der für den Zuschuss Fläche zur Verfügung stehenden Mittel
 SSZ = Gesamtsumme aller Schlüsselzahlen
 
 Zuschuss
-Z  SZ  MZ
+Z = SZ  MZ
 
 Wobei
 Z
@@ -1852,9 +1862,9 @@ MZ
 
 B Zuschuss Strassenlänge (Art. 13)
 Schlüsselzahl
-SZ  [StrE  (
+SZ = [StrE − (
 
-MStrE  80
+MStrE 80
 )]  WB
 100
 
@@ -1870,7 +1880,7 @@ WB
 = Wohnbevölkerung
 
 Masszahl
-MZ 
+MZ =
 
 SMStr
 SSZ
@@ -1883,7 +1893,7 @@ SSZ
 = Gesamtsumme aller Schlüsselzahlen
 
 Zuschuss
-Z  SZ  MZ
+Z = SZ  MZ
 
 Wobei
 Z
@@ -1901,7 +1911,7 @@ MZ
 C Zuschuss sozio-demografische Lasten (Art. 15)
 Regressionsgleichung zur Berechnung der abgeltungsberechtigten
 Kosten
-yg = 937 x (AAusg) + 19371 x (AArbg) + 4880 x (AELg) + 10727 x (AFlg) - 173
+yg = 183 x (AAusg) + 24081 x (AArbg) + 4219 x (AELg) + 10432 x (AFlg) - 116
 Bevg x (ỹg – ỹMin)
 Index Zg =
 N
@@ -1927,19 +1937,17 @@ Anteil EL-Bezüger der Gemeinde g
 Anteil anerkannte Flüchtlinge und vorläufig Aufgenommene der Gemeinde g
 Bevölkerung der Gemeinde g
 abgeltungsberechtigte Kosten der Gemeinde g
-Soziallastenindex (absolut) der Gemeinde g
+Soziallastenindex der Gemeinde g
 
 Zuschuss
 Zusg = (Index Zg) x ZusT
-N
- 1 Indexg
 
 Wobei
 Index Zg
 Zusg
 ZusT
 
-Soziallastenindex (absolut) der Gemeinde g
+Soziallastenindex der Gemeinde g
 Zuschuss Gemeinde g in Franken
 Gesamtbetrag (Total) Zuschuss
 
@@ -1986,12 +1994,14 @@ Schg
 SSIg
 SLIg
 
-Anzahl mit dem Schullasten- oder dem Schulsozialindex gewichteten Schüler mit gesetzlichem Wohnsitz in der Gemeinde g
+Anzahl mit dem Schullasten- oder dem Schulsozialindex gewichteten
+Schüler mit gesetzlichem Wohnsitz in der Gemeinde g
 Masszahl für den indexierten Anteil
 Summe aller Aufwendungen gemäss Art. 24 Abs. 1 FILAG
 Indexierter Teil des Kostenanteils nach Schülerzahl in %
-Gesamtsumme aller mit dem Schullasten- oder dem Schulsozialindex gewichteten Schüler mit gesetzlichem Wohnsitz in den
-Gemeinden des Kantons
+Gesamtsumme aller mit dem Schullasten- oder dem Schulsozialindex
+gewichteten Schüler mit gesetzlichem Wohnsitz in den Gemeinden
+des Kantons
 Anzahl Schüler mit gesetzlichem Wohnsitz in der Gemeinde g
 Wert des Schulsozialindex der Gemeinde g
 Wert des Schullastenindex der Gemeinde g
@@ -2278,26 +2288,22 @@ Standardisierung der Kennzahlen
 ZBVAg =
 
 (BVAg – BVA)
-S
-BVA
+SBVA
 
 ZNZBg =
 
 (NZBg – NZB)
-S
-NZB
+SNZB
 
 ZZBAg =
 
 (ZBAg – ZBA)
-S
-ZBA
+SZBA
 
 ZBSKg =
 
 (BSKg – BSK)
-S
-BSK
+SBSK
 
 Wobei
 BVAg
@@ -2307,41 +2313,36 @@ Kennzahl „Bruttoverschuldungsanteil“ der Gemeinde g
 Kennzahl „Nettozinsbelastungsanteil“ der Gemeinde g
 
 8
+
+631.111-A1
+
 ZBAg
 BSKg
 ̅̅̅̅̅̅
 BVA
 NZB
+meinden
 ZBA
 BSK
-S
-BVA
-S
-
-NZB
-
-S
-
-ZBA
-
-S
-
-BSK
+den
+SBVA
+SNZB
+SZBA
+SBSK
 
 ZBVAg
 ZNZBg
 ZZBAg
 ZBSKg
 
-631.111-A1
 Kennzahl „Zinsbelastungsanteil“ der Gemeinde g
 Kennzahl „Bilanzsituation pro Kopf“ der Gemeinde g
 Mittelwert der Kennzahlen „Bruttoverschuldungsanteil“
 der Gemeinden
-Mittelwert der Kennzahlen „Nettozinsbelastungsanteil“ der Gemeinden
+Mittelwert der Kennzahlen „Nettozinsbelastungsanteil“
+
 Mittelwert der Kennzahlen „Zinsbelastungsanteil“ der Gemeinden
-Mittelwert der Kennzahlen „Bilanzsituation pro Kopf“ der Gemeinden
-Standardabweichung der Kennzahlen „Bruttoverschuldungsanteil“
+Mittelwert der Kennzahlen „Bilanzsituation pro Kopf“ der GemeinStandardabweichung der Kennzahlen „Bruttoverschuldungsanteil“
 der Gemeinden
 Standardabweichung der Kennzahlen „Nettozinsbelastungsanteil“
 der Gemeinden
@@ -2354,7 +2355,9 @@ der Gemeinde g
 Standardisierte Kennzahl „Nettozinsbelastungsanteil“
 der Gemeinde g
 Standardisierte Kennzahl „Zinsbelastungsanteil“ der Gemeinde g
-Standardisierte Kennzahl „Bilanzsituation pro Kopf“der Gemeinde g
+Standardisierte Kennzahl „Bilanzsituation pro Kopf“ der Gemeinde
+
+g
 
 Kennzahlenmix
 KMixg =
@@ -2368,6 +2371,8 @@ ZBVAg
 ZNZBg
 ZZBAg
 ZBSKg
+
+der Ge-
 
 Kennzahlenmix der Gemeinde g
 Standardisierte Kennzahl „Bruttoverschuldungsanteil“
