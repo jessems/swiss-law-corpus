@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "732.15"
 title: "Allgemeine Bedingungen der Elektrizitätswerke des Kantons Zürich (EKZ) für Endverbraucher und Produzenten"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234820/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249577/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23379"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ als nichts Abweichendes festgesetzt oder vereinbart worden ist.
 1.5 Diese allgemeinen Bedingungen können auf der Homepage der
 EKZ, www.ekz.ch, eingesehen bzw. heruntergeladen werden.
 
-1. 4. 24 - 124
+1. 1. 25 - 127
 
 1
 
@@ -110,7 +110,7 @@ entstehen.
 4.2 Die Nichtbenützung von elektrischen Geräten oder Anlageteilen wird nicht als Abmeldung verstanden und bewirkt keine
 Beendigung des Rechtsverhältnisses.
 
-1. 4. 24 - 124
+1. 1. 25 - 127
 
 3
 
@@ -186,7 +186,7 @@ Dritte.
 EKZ reserviert. Ausnahmen bedürfen der Bewilligung durch die
 EKZ und sind entschädigungspflichtig.
 
-1. 4. 24 - 124
+1. 1. 25 - 127
 
 5
 
@@ -261,7 +261,7 @@ lassen, so hat er sich vorgängig bei den EKZ über die Lage allfälliger im Erd
 Die nötigen Planauskünfte (Katasterpläne) können auf der Internetseite www.ekz.ch heruntergeladen oder bei den entsprechenden Netzregionen der EKZ bestellt werden. Sind bei den Grabarbeiten Kabelleitungen zum Vorschein gekommen, so sind vor
 dem Zudecken die EKZ zu informieren, damit die Kabelleitungen kontrolliert, eingemessen und geschützt werden können.
 
-1. 4. 24 - 124
+1. 1. 25 - 127
 
 7
 
@@ -270,8 +270,6 @@ Art. 9
 9.111
 
 9.231
-
-9.331
 
 8
 
@@ -301,15 +299,15 @@ Interesse der übergeordneten Versorgung.
 Die EKZ werden dabei in der Regel auf die Bedürfnisse der Kunden Rücksicht nehmen. Voraussehbare längere Unterbrechungen
 und Einschränkungen werden den Kunden nach Möglichkeit im
 Voraus angezeigt.
-Die EKZ sind berechtigt, zur Aufrechterhaltung des sicheren und
-effizienten Netzbetriebes für bestimmte Apparatekategorien die
-Freigabezeiten einzuschränken oder zu verändern. Die dafür notwendigen technischen Einrichtungen gehen ab der Grenzstelle
-zulasten des Kunden.
 
 Endverbraucher und Produzenten – EKZ
 
 732.15
 
+9.331 Die EKZ sind berechtigt, zur Aufrechterhaltung des sicheren und
+effizienten Netzbetriebes für bestimmte Apparatekategorien die
+Freigabezeiten einzuschränken oder zu verändern. Die dafür notwendigen technischen Einrichtungen gehen ab der Grenzstelle
+zulasten des Kunden.
 9.421 Die Kunden haben von sich aus alle nötigen Vorkehrungen zu
 treffen, um in ihren Anlagen Schäden oder Unfälle zu verhüten,
 die durch Energieunterbruch, Wiedereinschaltung sowie aus Spannungs- oder Frequenzschwankungen und Oberschwingungen im
@@ -337,13 +335,8 @@ Anschlussbeitrag nicht nachkommt.
 eine beträchtliche Personen- oder Brandgefahr ausgeht, können
 durch Beauftragte der EKZ oder durch das Eidgenössische
 Starkstrominspektorat ohne vorherige Mahnung vom Verteilnetz abgetrennt oder plombiert werden.
-10.331 Die Einstellung der Netznutzung, Energielieferung und/oder Energieeinspeisung durch die EKZ befreit den Kunden nicht von der
-Zahlungspflicht für ausgestellte Rechnungen oder von der Erfüllung anderer Verbindlichkeiten gegenüber den EKZ. Aus der
-rechtmässigen Einstellung der Netznutzung, Energielieferung und/
-oder Energieeinspeisung durch die EKZ entsteht dem Kunden
-kein Anspruch auf Entschädigung irgendwelcher Art.
 
-1. 4. 24 - 124
+1. 1. 25 - 127
 
 9
 
@@ -351,6 +344,16 @@ kein Anspruch auf Entschädigung irgendwelcher Art.
 
 Endverbraucher und Produzenten – EKZ
 
+10.335 Die Einstellung der Netznutzung, Energielieferung und/oder
+Energieeinspeisung durch die EKZ befreit den Kunden nicht
+von der Zahlungspflicht für ausgestellte Rechnungen oder von
+der Erfüllung anderer Verbindlichkeiten gegenüber den EKZ.
+Aus der rechtmässigen Einstellung der Netznutzung, Energielieferung und/oder Energieeinspeisung durch die EKZ entsteht dem
+Kunden kein Anspruch auf Entschädigung irgendwelcher Art.
+Im Falle der Einstellung der Netznutzung, Energielieferung und/
+oder Energieeinspeisung hat der Kunde für die Plombage und
+Deplombage eine Entschädigung in der Höhe von Fr. 150 (inkl.
+MWSt) zu bezahlen.
 Art. 11 Mittel- und Niederspannungsinstallationen
 11.131 Die elektrischen Installationen sind nach der Gesetzgebung des
 Bundes und den darauf basierenden Vorschriften und Normen
@@ -374,13 +377,6 @@ ohne Leistungsmessung vorgesehen ist, kann der Kunde jederzeit
 eine Messung der Leistung verlangen. Die daraus resultierenden
 Zähler- und Umbaukosten für die Messstelle (wie z.B. Zählerwechsel, System- und Tarifänderungen) werden gemäss Aufwand verrechnet. Auf Antrag des Kunden wird die Zuteilung zu einem Tarif
 mit Leistungskomponente geprüft.
-Art. 12 Messeinrichtungen und Steuerung24
-12.131 Der Hauseigentümer bzw. Kunde erstellt auf seine Kosten die
-für den Anschluss der Messeinrichtungen notwendigen Installationen nach Anleitung der EKZ. Überdies stellt er den EKZ den
-für den Einbau der Messeinrichtungen und der Zählapparate erforderlichen Platz kostenlos zur Verfügung. Allfällige Verschalungen,
-Nischen, Aussenkästen, Schlüsselrohre usw., die zum Schutze der
-Apparate notwendig sind, werden vom Kunden auf eigene Kosten erstellt, kontrolliert und auch instand gehalten. Die Messeinrichtungen müssen jederzeit frei zugänglich sein. Die für die Messung der Energie notwendigen Mess- und Steuerapparate werden
-von den EKZ geliefert und montiert. Für Produkte mit Leistungs-
 
 10
 
@@ -388,7 +384,13 @@ Endverbraucher und Produzenten – EKZ
 
 732.15
 
-preis installieren die EKZ Messeinrichtungen zur Erfassung von
+Art. 12 Messeinrichtungen und Steuerung24
+12.131 Der Hauseigentümer bzw. Kunde erstellt auf seine Kosten die
+für den Anschluss der Messeinrichtungen notwendigen Installationen nach Anleitung der EKZ. Überdies stellt er den EKZ den
+für den Einbau der Messeinrichtungen und der Zählapparate erforderlichen Platz kostenlos zur Verfügung. Allfällige Verschalungen,
+Nischen, Aussenkästen, Schlüsselrohre usw., die zum Schutze der
+Apparate notwendig sind, werden vom Kunden auf eigene Kosten erstellt, kontrolliert und auch instand gehalten. Die Messeinrichtungen müssen jederzeit frei zugänglich sein. Die für die Messung der Energie notwendigen Mess- und Steuerapparate werden
+von den EKZ geliefert und montiert. Für Produkte mit Leistungspreis installieren die EKZ Messeinrichtungen zur Erfassung von
 Lastgangwerten von fünfzehn Minuten. Die Anschaffungskosten
 und wiederkehrenden Kosten sind im jeweiligen Netznutzungstarif einkalkuliert. Die Messeinrichtungen bleiben im Eigentum
 der EKZ und werden auf ihre Kosten instand gehalten. Die Montage- und Demontagearbeiten von Messeinrichtungen, die über
@@ -407,16 +409,9 @@ Messeinrichtungen durch ein amtlich ermächtigtes Prüforgan verlangen. In Strei
 für Metrologie METAS massgebend. Werden bei den Prüfungen
 Fehler an den Messeinrichtungen festgestellt, so tragen die EKZ
 die Kosten der Prüfungen einschliesslich der Auswechslung der
-Messeinrichtungen. Messapparate, deren Abweichungen die gesetzlichen Toleranzen nicht überschreiten, gelten als richtig gehend. Dies gilt ebenfalls für Umschaltuhren, Sperrschalter, Rundsteuerempfänger usw. mit Differenzen bis ±30 Minuten auf die
-Uhrzeit.
-12.4 Die Kunden sind verpflichtet, festgestellte Unregelmässigkeiten
-der Mess- und Schaltapparate den EKZ unverzüglich zu melden.
-12.532
-12.631 Die EKZ sind berechtigt, bei den Kunden die relevanten elektrischen Betriebsmittel gemäss jeweils geltender Werkvorschriften
-inkl. der speziellen Bestimmungen der EKZ und Tarifbestimmungen zu steuern, solange der Kunde dies nicht ausdrücklich untersagt. Nicht untersagen kann der Kunde Massnahmen zur Aufrechterhaltung des sicheren Netzbetriebes gemäss Art. 8c Abs. 3 und
-Abs. 4 StromVV8.
+Messeinrichtungen. Messapparate, deren Abweichungen die gesetzlichen Toleranzen nicht überschreiten, gelten als richtig ge-
 
-1. 4. 24 - 124
+1. 1. 25 - 127
 
 11
 
@@ -424,6 +419,14 @@ Abs. 4 StromVV8.
 
 Endverbraucher und Produzenten – EKZ
 
+hend. Dies gilt ebenfalls für Umschaltuhren, Sperrschalter, Rundsteuerempfänger usw. mit Differenzen bis ±30 Minuten auf die
+Uhrzeit.
+12.4 Die Kunden sind verpflichtet, festgestellte Unregelmässigkeiten
+der Mess- und Schaltapparate den EKZ unverzüglich zu melden.
+12.532
+12.631 Die EKZ sind berechtigt, bei den Kunden die relevanten elektrischen Betriebsmittel gemäss jeweils geltender Werkvorschriften
+inkl. der speziellen Bestimmungen der EKZ und Tarifbestimmungen zu steuern, solange der Kunde dies nicht ausdrücklich untersagt. Nicht untersagen kann der Kunde Massnahmen zur Aufrechterhaltung des sicheren Netzbetriebes gemäss Art. 8c Abs. 3 und
+Abs. 4 StromVV8.
 Art. 13 Messung des Energieverbrauches
 13.1 Für die Feststellung des Energieverbrauches sind die Angaben
 der Zähler und Messeinrichtungen massgebend. Dazu können
@@ -442,6 +445,13 @@ Dauer einwandfrei ermittelt werden, so müssen die EKZ die
 Abrechnungen für diese Dauer, jedoch höchstens für die Dauer
 von fünf Jahren ab dem Zeitpunkt der Feststellung der Fehlmessung, entsprechend anpassen. Kann der Zeitpunkt des Eintretens des Fehlers nicht festgelegt werden, so wird die Abrechnung
 für die beanstandete Ableseperiode angepasst.9
+
+12
+
+Endverbraucher und Produzenten – EKZ
+
+732.15
+
 13.4 Treten in einer Installation Verluste durch Erdschluss, Kurzschluss oder andere Ursachen auf, so hat der Kunde keinen Anspruch auf Reduktion des registrierten Energieverbrauches und
 Ersatz von defekten Geräten oder Installationen.
 Art. 13a25
@@ -451,15 +461,9 @@ Art. 14 Umfang der Lieferung elektrischer Energie
 14.1 Die EKZ liefern dem Kunden, gestützt auf diese allgemeinen
 Bedingungen, elektrische Energie im Rahmen ihrer gesetzlichen
 Versorgungspflicht.
-14.231 Die EKZ informieren den Kunden einmal jährlich über die Kennzeichnung der gelieferten elektrischen Energie nach ihrer Art und
+31
+14.2 Die EKZ informieren den Kunden einmal jährlich über die Kennzeichnung der gelieferten elektrischen Energie nach ihrer Art und
 Herkunft.
-
-12
-
-Endverbraucher und Produzenten – EKZ
-
-732.15
-
 14.321 Der Kunde darf die Energie nur zu den vertraglich vorgesehenen Zwecken bzw. gemäss den im Produktblatt aufgeführten
 Lieferbestimmungen verwenden.
 14.4 Die Abgabe von Energie an Dritte muss von den EKZ bewilligt
@@ -474,6 +478,14 @@ ein Energieliefervertrag mit den EKZ mit dem Produkt «EKZ
 Ersatzenergie» zustande. Der Kunde ist in diesem Fall zur Bezahlung der Ersatzenergie und zur Übernahme sämtlicher Aufwendungen in diesem Zusammenhang verpflichtet. Die EKZ können die Lieferung der Ersatzenergie jederzeit einschränken oder
 unterbrechen.
 
+1. 1. 25 - 127
+
+13
+
+732.15
+
+Endverbraucher und Produzenten – EKZ
+
 Teil 4: Tarife21 und Rechnungsstellung
 Art. 15 Tarife21
 15.1 . . .22
@@ -486,17 +498,7 @@ Art. 15a21 Erhebung der Abgaben und Leistungen an Gemeinwesen
 15a.1 Die EKZ setzen sich bewusst für die nachhaltige Gestaltung der
 Zukunft ein und leisten einen angemessenen Beitrag, damit ihre
 Kunden Energie sparen. Sie unterstützen den effizienten Umgang
-mit Energie durch gemeinwirtschaftliche Leistungen wie Energie-
-
-1. 4. 24 - 124
-
-13
-
-732.15
-
-Endverbraucher und Produzenten – EKZ
-
-beratungsangebote und Programme zur Förderung energieeffizienter Anwendungen. Von diesen Leistungen können grundsätzlich sämtliche Netzkunden der EKZ profitieren.
+mit Energie durch gemeinwirtschaftliche Leistungen wie Energieberatungsangebote und Programme zur Förderung energieeffizienter Anwendungen. Von diesen Leistungen können grundsätzlich sämtliche Netzkunden der EKZ profitieren.
 15a.2 Sämtliche Netzkunden der EKZ sind verpflichtet, einen zu ihrem
 Verbrauch verhältnismässigen Beitrag an die Energieberatung
 und Förderprogramme zu leisten.
@@ -508,21 +510,6 @@ erhoben. Die Abgabe wird in der Rechnung separat ausgewiesen.
 Endverbraucher, der an das Verteilnetz der EKZ in der betreffenden Gemeinde angeschlossen ist, eine Konzessionsabgabe erhoben.
 15a.5 Die Höhe der Abgaben ist dem jeweils gültigen Tarifblatt «Bundesabgaben und Abgaben und Leistung an das Gemeinwesen»
 zu entnehmen.
-Art. 16 Rechnungsstellung und Zahlung
-16.131 Die Rechnungsstellung an die Kunden erfolgt in regelmässigen,
-von den EKZ festgelegten Zeitabständen. Die EKZ können zwischen den Zählerablesungen Teilrechnungen in der Höhe des voraussichtlichen Energiebezugs stellen. Bei wiederholtem Zahlungsverzug oder wenn berechtigte Zweifel an der Zahlungsfähigkeit
-des Kunden bestehen, können die EKZ vom Kunden angemessene
-Vorauszahlung oder Sicherstellung verlangen oder Prepaidzähler
-einbauen. Zusätzlich sind die EKZ berechtigt, ihren Kunden die
-mit der Abwicklung des Zahlungsverkehrs entstandenen Kosten
-(z.B. Postschaltergebühren, Papierrechnungsgebühren) individuell
-und verursachergerecht zu verrechnen.
-16.2 Die Kosten für den Ein- und Ausbau der Prepaidzähler sowie für
-zusätzliche Aufwendungen in diesem Zusammenhang gehen
-zulasten des Kunden.
-16.331 Die Rechnungen werden vom Kunden innerhalb von 30 Tagen
-ab Rechnungsdatum oder der von den EKZ individuell vorgegebenen Zahlungsfrist ohne jeglichen Abzug beglichen. Die Kunden tragen sämtliche Kosten (inkl. Mahngebühren in Höhe von
-Fr. 15 inkl. MWSt je Mahnung), die den EKZ durch den Zahlungsverzug entstehen. Die Bezahlung der Rechnungen in Raten
 
 14
 
@@ -530,20 +517,46 @@ Endverbraucher und Produzenten – EKZ
 
 732.15
 
-ist nur nach Absprache mit den EKZ zulässig. Für die Bezahlung
-der Rechnung bietet EKZ verschiedene Zahlungsmöglichkeiten
-wie zum Beispiel Zahlung per Bank-Einzahlungsschein, Postauftrag, Pay Net, yellowbill (E-Banking) an.
-16.431 Der Kunde ist bei Abgabe von Energie an Untermieter gegenüber den EKZ für ausstehende Rechnungsbeträge haftbar.
-16.5 Fehlerhafte Rechnungsstellung kann innerhalb einer Frist von
+Art. 1635 Rechnungsstellung und Zahlung
+16.1 Die Rechnungsstellung an die Kunden erfolgt in regelmässigen,
+von den EKZ festgelegten Zeitabständen. Die EKZ können zwischen den Zählerablesungen Teilrechnungen in der Höhe des
+voraussichtlichen Energiebezugs stellen. Sie können vom Kunden
+angemessene Vorauszahlung oder Sicherstellung verlangen oder
+Prepaid-Zähler einbauen. Zusätzlich sind die EKZ berechtigt,
+ihren Kunden die mit der Abwicklung des Zahlungsverkehrs entstandenen Kosten (z.B. Postschaltergebühren, Papierrechnungsgebühren) individuell und verursachergerecht zu verrechnen.
+16.2 Die Kosten für den Ein- und Ausbau der Prepaidzähler sowie für
+zusätzliche Aufwendungen in diesem Zusammenhang gehen
+zulasten des Kunden.
+16.3 Die Rechnungen werden vom Kunden innerhalb von 30 Tagen ab
+Rechnungsdatum oder der von den EKZ individuell vorgegebenen Zahlungsfrist ohne jeglichen Abzug beglichen. Die Kunden tragen sämtliche Kosten (inkl. Mahngebühren in der Höhe
+von Fr. 20 inkl. MWSt je Mahnung), die den EKZ durch den
+Zahlungsverzug entstehen. Die EKZ sind berechtigt, dem Kunden ab der zweiten Mahnung Verzugszinsen in der Höhe von 5%
+über dem SNB-Leitzinssatz zu berechnen. Die Bezahlung der
+Rechnungen in Raten ist nur mit der Einwilligung der EKZ
+zulässig. Die EKZ können die Kosten, die durch Inkassomassnahmen durch Dritte entstehen, an den Kunden weiterverrechnen.
+16.4 Für die Bezahlung der Rechnung bieten die EKZ verschiedene
+Zahlungsmöglichkeiten wie zum Beispiel Zahlung per BankEinzahlungsschein, Postauftrag, E-Banking usw. an. Die Bezahlung der Rechnung mittels Bargelds ist nicht zulässig. Die Verrechnung der Rechnung mit Forderungen des Kunden gegenüber
+den EKZ ist ausgeschlossen.
+16.531 Der Kunde ist bei Abgabe von Energie an Untermieter gegenüber den EKZ für ausstehende Rechnungsbeträge haftbar.
+16.6 Fehlerhafte Rechnungsstellung kann innerhalb einer Frist von
 fünf Jahren berichtigt werden.
-16.6 Bei Beanstandungen der Energiemessung darf der Kunde die
+16.7 Bei Beanstandungen der Energiemessung darf der Kunde die
 Zahlung der Rechnungsbeträge und die Leistung von Akontozahlungen nicht verweigern.
-16.7 Bei vorsätzlicher Umgehung der Preisbestimmungen durch den
+
+1. 1. 25 - 127
+
+15
+
+732.15
+
+Endverbraucher und Produzenten – EKZ
+
+16.8 Bei vorsätzlicher Umgehung der Preisbestimmungen durch den
 Kunden oder seine Beauftragten sowie bei widerrechtlichem
 Energiebezug hat der Kunde die zu wenig verrechneten Beträge
 in vollem Umfang samt Zinsen und einer Entschädigung für die
 verursachten Umtriebe zu bezahlen.
-16.831 Die Rechnungsstellung erfolgt für jede Messstelle getrennt.
+16.931 Die Rechnungsstellung erfolgt für jede Messstelle getrennt.
 
 Teil 5: Besondere Bestimmungen für Produzenten17
 Art. 1717 Allgemein
@@ -561,15 +574,6 @@ der EKZ (siehe www.ekz.ch).
 die Gesetzgebung gestützten Verordnungen und den jeweils gültigen Tarifen der Elektrizitätswerke des Kantons Zürich EKZ
 (LS 732.151) die Grundlage des Rechtsverhältnisses zwischen den
 EKZ und dem Produzenten. Als Produzent gilt der Anlageneigentümer der EEA.
-
-1. 4. 24 - 124
-
-15
-
-732.15
-
-Endverbraucher und Produzenten – EKZ
-
 Art. 1831 Anschluss und Betrieb von EEA
 18.1 Der Anschluss und Betrieb von EEA unterliegt den folgenden
 Regelungen, verfügbar auf der EKZ-Homepage (www.ekz.ch):
@@ -577,6 +581,13 @@ a. Die Bedingungen genannt im Art. 7.9.
 b. Die technischen Bedingungen für den Parallelbetrieb von Energieerzeugungsanlagen (EEA) mit dem Stromversorgungsnetz
 der EKZ.
 Art. 1928
+
+16
+
+Endverbraucher und Produzenten – EKZ
+
+732.15
+
 Art. 2016 Einspeisung und Abgabestelle
 20.1 Die Energie muss in Form von Drehstrom mit einer mittleren
 Frequenz von 50 Hz und mit einer Netzspannung von 230/400 Volt
@@ -597,13 +608,6 @@ entschädigt.
 22.2 Die Entschädigung des ökologischen Mehrwerts aus Anlagen
 mit erneuerbaren Energien in Form von Herkunftsnachweisen
 ist Bestandteil einer separaten Vereinbarung, sofern in den Tarifbestimmungen nichts Abweichendes geregelt ist.
-
-16
-
-Endverbraucher und Produzenten – EKZ
-
-732.15
-
 22.334 Für die Beendigung und die Wiederaufnahme der Rücklieferung
 an die EKZ gelten, mit Ausnahme der Aufnahme einer EEA in
 das Einspeisevergütungssystem, die Bedingungen gemäss Produktblatt «Vergütung für Energie aus Rücklieferanlagen» (verfügbar
@@ -613,6 +617,14 @@ nach Massgabe der erwähnten Bedingungen bis spätestens zehn
 Arbeitstage vor Lieferbeginn per Mail an produzenten@ekz.ch
 zu benachrichtigen.
 Ab dem Zeitpunkt der Abnahme der Energie durch Dritte entfallen die Vergütungen durch die EKZ vollständig.
+1. 1. 25 - 127
+
+17
+
+732.15
+
+Endverbraucher und Produzenten – EKZ
+
 22.4 EEA, die im Fördermodell Kostendeckende Einspeisevergütung
 (KEV) sind, verpflichten sich, bei einem Austritt aus dieser die
 EKZ termingerecht zu informieren.
@@ -632,15 +644,6 @@ Art. 2416 Preise und Abrechnung
 600 Watt kann ein hiervon abweichender Abrechnungsrhythmus
 angewendet werden. Einspeisungen in das Mittelspannungsnetz
 werden monatlich abgerechnet.
-
-1. 4. 24 - 124
-
-17
-
-732.15
-
-Endverbraucher und Produzenten – EKZ
-
 24.2 Die Rechnungsstellung und Vergütung von elektrischer Energie
 erfolgt in regelmässigen, von den EKZ festgelegten Zeitabständen. Sofern nicht anders vereinbart, werden die Rechnungen bzw.
 Vergütungsanzeigen (Zeitraum, Liefermenge in kWh und Vergütungsbetrag) mittels E-Mail zugestellt.
@@ -649,6 +652,11 @@ Vergütungsanzeigen (Zeitraum, Liefermenge in kWh und Vergütungsbetrag) mittels
 vorgängige Meldung an den Produzenten zurückzubehalten.
 Art. 2516 Haftung von Produzenten und EKZ
 25.121 Der Produzent haftet gegenüber den EKZ für die durch ihn verursachten Schäden. Im Übrigen gilt Art. 5.
+18
+
+Endverbraucher und Produzenten – EKZ
+
+732.15
 
 Teil 6: Schlussbestimmungen17
 Art. 2617 Inkrafttreten
@@ -672,17 +680,7 @@ LS 732.11.
 11 Fassung gemäss B vom 1. September 2010 (OS 65, 971; ABl 2010, 2744). Berichtigung: OS 66, 59; ABl 2011, 65. In Kraft seit 1. Januar 2011.
 12 Eingefügt durch B vom 18. Juni 2012 (OS 68, 197; ABl 2013-04-12). In Kraft
 seit 1. Mai 2013.
-2
-
-18
-
-Endverbraucher und Produzenten – EKZ
-
-732.15
-
-13
-
-Fassung gemäss B vom 18. Juni 2012 (OS 68, 197; ABl 2013-04-12). In Kraft
+13 Fassung gemäss B vom 18. Juni 2012 (OS 68, 197; ABl 2013-04-12). In Kraft
 seit 1. Mai 2013.
 14 Eingefügt durch B vom 23. Juni 2014 (OS 69, 590; ABl 2014-10-31). In Kraft
 seit 1. Januar 2015.
@@ -698,7 +696,19 @@ In Kraft seit 1. Januar 2016.
 1. Januar 2017.
 20 Fassung gemäss B vom 4. Juli 2016 (OS 71, 447; ABl 2016-09-09). In Kraft seit
 1. Januar 2017.
-21 Fassung gemäss B vom 25. September 2017 (OS 72, 648; ABl 2017-11-17). In
+2
+
+1. 1. 25 - 127
+
+19
+
+732.15
+
+21
+
+Endverbraucher und Produzenten – EKZ
+
+Fassung gemäss B vom 25. September 2017 (OS 72, 648; ABl 2017-11-17). In
 Kraft seit 1. Januar 2018.
 22 Aufgehoben durch B vom 25. September 2017 (OS 72, 648; ABl 2017-11-17).
 In Kraft seit 1. Januar 2018.
@@ -726,6 +736,7 @@ seit 1. Januar 2022.
 seit 1. Januar 2023.
 34 Fassung gemäss B vom 12. Dezember 2023 (OS 79, 43; ABl 2023-12-22). In
 Kraft seit 1. Januar 2024.
-1. 4. 24 - 124
+35 Fassung gemäss B vom 1. Juli 2024 (OS 79, 399; ABl 2024-08-30). In Kraft seit
+1. Januar 2025.
 
-19
+20
