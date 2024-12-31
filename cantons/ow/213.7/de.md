@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.7"
 title: "Gesetz über die amtliche Schätzung der Grundstücke und das Grundpfandrecht"
 lang: "de"
-version: "2023-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/213.7/versions/1555/show_as_json"
+version: "2025-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/213.7/versions/1902/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12852"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die amtliche Schätzung der Grundstücke und das Grundpfandrecht
 
 (Schätzungs- und Grundpfandgesetz)
 
-vom 26.10.2006 (Stand 01.01.2023)
+vom 26.10.2006 (Stand 01.01.2025)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -103,25 +103,17 @@ beschliesst:
 
 ###### Art. 11 Einsprache
 
-<sup>1</sup> Gegen die Schätzung kann innert 30 Tagen nach der Zustellung bei der kantonalen Steuerverwaltung schriftlich Einsprache erhoben werden. Die Einsprache muss eine Begründung und einen Antrag enthalten. \*
+<sup>1</sup> Gegen den Steuerwert können die Steuerpflichtigen anlässlich jeder Veranlagungsverfügung der Einkommens- und Vermögenssteuern resp. der Gewinn- und Kapitalsteuer innert 30 Tagen nach der Zustellung bei der kantonalen Steuerverwaltung schriftlich Einsprache erheben. Die Einsprache muss eine Begründung und einen Antrag enthalten. \*
 
-<sup>2</sup> Einspracheberechtigt sind der Grundeigentümer oder die Grundeigentümerin, der Nutzniesser oder die Nutzniesserin sowie die weiteren Auftraggebenden.
+<sup>2</sup> In allen anderen Fällen kann innert 30 Tagen nach der Zustellung bei der kantonalen Steuerverwaltung schriftlich Einsprache erhoben werden. Die Einsprache muss eine Begründung und einen Antrag enthalten. Einspracheberechtigt sind der Grundeigentümer oder die Grundeigentümerin, der Nutzniesser oder die Nutzniesserin sowie die weiteren Auftraggeber oder Auftraggeberinnen. \*
 
-###### Art. 12 Einigungsverfahren
+###### Art. 12–13 \* …
 
-<sup>1</sup> Die kantonale Steuerverwaltung kann im Einspracheverfahren eine Einigungsverhandlung durchführen.
+###### Art. 14 Rechtsmittel \*
 
-<sup>2</sup> Kommt mit der einsprechenden Person eine Einigung zustande, so ist das Ergebnis schriftlich festzuhalten und von ihr zu unterzeichnen.
+<sup>1</sup> Für die in der Veranlagungsverfügung eröffneten Steuerwerte gelten die Rechtsmittel des Steuergesetzes. \*
 
-<sup>3</sup> Eine Änderung der Schätzung im Einigungsverfahren ist den übrigen betroffenen Einspracheberechtigten schriftlich mitzuteilen und wird verbindlich, wenn diese gegen die Änderung nicht innert einer Frist von 30 Tagen wiederum Einsprache erheben.
-
-###### Art. 13 Entscheid
-
-<sup>1</sup> Kommt keine Einigung zustande, so ist durch die kantonale Steuerverwaltung ein Einspracheentscheid zu treffen. Dieser ist der einsprechenden Person und allfälligen weiteren Betroffenen schriftlich mit Begründung und Rechtsmittelbelehrung zuzustellen.
-
-###### Art. 14 Beschwerde
-
-<sup>1</sup> Gegen einen Einspracheentscheid kann jede einspracheberechtigte Person innert 30 Tagen seit Eröffnung schriftlich und begründet beim Finanzdepartement Beschwerde erheben.
+<sup>2</sup> In allen anderen Fällen kann jede einspracheberechtigte Person innert 30 Tagen seit Eröffnung schriftlich und begründet beim Finanzdepartement Beschwerde erheben. \*
 
 ## 1.4. Kosten
 
@@ -129,7 +121,7 @@ beschliesst:
 
 <sup>1</sup> Die Kosten von Grundpfandschätzungen, von Schätzungen für die Feststellung des Anrechnungswertes in einer Erbteilung sowie von Schätzungen im Auftragsverhältnis für Dritte sind vom Grundeigentümer oder von der Grundeigentümerin zu tragen, soweit sie nicht von der auftraggebenden Person zu tragen sind. \*
 
-<sup>2</sup> Beantragt der Grundeigentümer oder die Grundeigentümerin eine Grundstückschätzung, so sind die Kosten durch den Grundeigentümer oder die Grundeigentümerin zu tragen. \*
+<sup>2</sup> Beantragt der Grundeigentümer, die Grundeigentümerin, der Nutzniesser oder die Nutzniesserin eine Grundstückschätzung, so sind die Kosten durch ihn oder sie zu tragen. \*
 
 <sup>3</sup> Die Kosten der von Amtes wegen vorgenommenen Steuerschätzungen werden vom Kanton getragen.
 
@@ -180,7 +172,7 @@ beschliesst:
 
 <sup>1</sup> Der Eigentümer oder die Eigentümerin eines Gebäudes ist verpflichtet, dieses bei einer in der Schweiz konzessionierten Versicherungsgesellschaft mindestens zum Zeitwert gegen Feuer- und Elementarschaden zu versichern.
 
-<sup>2</sup> Die kantonale Steuerverwaltung kann bei Schätzungen in die Versicherungspolicen Einsicht nehmen.
+<sup>2</sup> Der Versicherungswert ist der kantonalen Steuerverwaltung jährlich in der Steuererklärung bekanntzugeben. Die kantonale Steuerverwaltung kann bei Schätzungen in die Versicherungspolicen Einsicht nehmen. \*
 
 # 3. Übergangs- und Schlussbestimmungen
 
@@ -198,15 +190,21 @@ beschliesst:
 
 <sup>1</sup> Die zur Festsetzung der Steuerwerte notwendigen Informationen sind Bestandteil der Steuererklärung und sind durch die Steuerpflichtigen erstmals mit der Steuererklärung 2022 zu deklarieren.
 
-###### Art. 24 Änderung bisherigen Rechts[^16]
+###### Art. 23b \* Übergangsrecht zum Nachtrag vom 23. Mai 2024
+
+<sup>1</sup> Schätzungen, die gestützt auf dieses Gesetz gemäss Nachtrag vom 16. April 2014 vorgenommen wurden, sind mit dem Faktor 1,15 zu multiplizieren, bis eine Schätzung gemäss Nachtrag vom 23. Mai 2024 vorgenommen wird. Dieser Wert bildet die Grundlage für die Berechnung des Netto-Steuerwerts gemäss Art. 23 Abs. 2 der Vollziehungsverordnung zum Steuergesetz[^16].
+
+<sup>2</sup> Mietwerte für selbstbenutzte nichtlandwirtschaftliche Grundstücke (Eigenmietwert), die gestützt auf dieses Gesetz gemäss Nachtrag vom 16. April 2014 festgelegt wurden, gelten bis eine Schätzung des Mietwerts für selbstbenutzte nichtlandwirtschaftliche Grundstücke (Eigenmietwert) gemäss Nachtrag vom 23. Mai 2024 vorgenommen wird.
+
+###### Art. 24 Änderung bisherigen Rechts[^17]
 
 ###### Art. 25 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Schätzungs- und Grundpfandgesetz vom 8. Juni 1986[^17] wird aufgehoben.
+<sup>1</sup> Das Schätzungs- und Grundpfandgesetz vom 8. Juni 1986[^18] wird aufgehoben.
 
 ###### Art. 26 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^18] Es unterliegt dem fakultativen Referendum.
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^19] Es unterliegt dem fakultativen Referendum.
 
 **Informationen zum Erlass**
 
@@ -220,7 +218,8 @@ geändert durch:
 
 - Gesetz über die Neuregelung der Grundstückschätzungen vom 16. April 2014 (Abstimmungserläuterungen zur Volksabstimmung vom 30. November 2014, OGS 2014, 50), Botschaft und Antrag des Regierungsratsvom 3. Dezember 2013, Kantonsratsprotokolle vom 20. März und 16. April 2014 (22.13.03), Abstimmungsergebnis der Volksabstimmung vom 30. November 2014 (OGS 2014, 51), in Kraft seit 1. Januar 2017 (OGS 2015, 36),
 - Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft seit 1. Juni 2017 (OGS 2017, 26),
-- Nachtrag vom 28. Oktober 2021 (OGS 2021, 36), Botschaft und Vorlage des Regierungsrats vom 31. Mai 2021, Kantonsratssitzungen vom 9. September und 28. Oktober 2021 (22.21.02), in Kraft seit 1. Januar 2023 (Art. 23a) und 1. Januar 2025 (OGS 2021, 43)
+- Nachtrag vom 28. Oktober 2021 (OGS 2021, 36), Botschaft und Vorlage des Regierungsrats vom 31. Mai 2021, Kantonsratssitzungen vom 9. September und 28. Oktober 2021 (22.21.02), in Kraft seit 1. Januar 2023 (Art. 23a) und 1. Januar 2025 (OGS 2021, 43),
+- Nachtrag vom 23. Mai 2024 (OGS 2024 36), Botschaft und Vorlage des Regierungsrats vom 28. Januar 2024, Kantonsratssitzungen vom 14. März und 23. Mai 2024 (22.24.01), angenommen an der Volksabstimmung vom 24. November 2024 (ABl 2024, 1697), in Kraft seit 1. Januar 2025 (OGS 2024, 37)
 
 Änderung der Zuständigkeiten
 
@@ -254,7 +253,17 @@ OGS 2006, 69
 | 01.12.2016 | 01.06.2017 | Art. 20 Abs. 2 | eingefügt | OGS 2016, 79 |
 | 01.12.2016 | 01.06.2017 | Art. 20 Abs. 3 | eingefügt | OGS 2016, 79 |
 | 01.12.2016 | 01.06.2017 | Art. 20 Abs. 4 | eingefügt | OGS 2016, 79 |
+| 28.10.2021 | 01.01.2025 | Art. 11 Abs. 1 | geändert | OGS 2021, 36 |
+| 28.10.2021 | 01.01.2025 | Art. 11 Abs. 2 | geändert | OGS 2021, 36 |
+| 28.10.2021 | 01.01.2025 | Art. 12 | aufgehoben | OGS 2021, 36 |
+| 28.10.2021 | 01.01.2025 | Art. 13 | aufgehoben | OGS 2021, 36 |
+| 28.10.2021 | 01.01.2025 | Art. 14 | Titel geändert | OGS 2021, 36 |
+| 28.10.2021 | 01.01.2025 | Art. 14 Abs. 1 | geändert | OGS 2021, 36 |
+| 28.10.2021 | 01.01.2025 | Art. 14 Abs. 2 | eingefügt | OGS 2021, 36 |
+| 28.10.2021 | 01.01.2025 | Art. 15 Abs. 2 | geändert | OGS 2021, 36 |
+| 28.10.2021 | 01.01.2025 | Art. 21 Abs. 2 | geändert | OGS 2021, 36 |
 | 28.10.2021 | 01.01.2023 | Art. 23a | eingefügt | OGS 2021, 36 |
+| 23.05.2024 | 01.01.2025 | Art. 23b | eingefügt | OGS 2024, 36 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -271,8 +280,16 @@ OGS 2006, 69
 | Art. 6 Abs. 3 | 16.04.2014 | 01.01.2017 | eingefügt | OGS 2014, 50 |
 | Art. 6 Abs. 4 | 16.04.2014 | 01.01.2017 | eingefügt | OGS 2014, 50 |
 | Art. 11 Abs. 1 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
+| Art. 11 Abs. 1 | 28.10.2021 | 01.01.2025 | geändert | OGS 2021, 36 |
+| Art. 11 Abs. 2 | 28.10.2021 | 01.01.2025 | geändert | OGS 2021, 36 |
+| Art. 12 | 28.10.2021 | 01.01.2025 | aufgehoben | OGS 2021, 36 |
+| Art. 13 | 28.10.2021 | 01.01.2025 | aufgehoben | OGS 2021, 36 |
+| Art. 14 | 28.10.2021 | 01.01.2025 | Titel geändert | OGS 2021, 36 |
+| Art. 14 Abs. 1 | 28.10.2021 | 01.01.2025 | geändert | OGS 2021, 36 |
+| Art. 14 Abs. 2 | 28.10.2021 | 01.01.2025 | eingefügt | OGS 2021, 36 |
 | Art. 15 Abs. 1 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
 | Art. 15 Abs. 2 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
+| Art. 15 Abs. 2 | 28.10.2021 | 01.01.2025 | geändert | OGS 2021, 36 |
 | Art. 15 Abs. 6 | 16.04.2014 | 01.01.2017 | eingefügt | OGS 2014, 50 |
 | Art. 16 Abs. 1 | 16.04.2014 | 01.01.2017 | aufgehoben | OGS 2014, 50 |
 | Art. 17 Abs. 1 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
@@ -281,8 +298,10 @@ OGS 2006, 69
 | Art. 20 Abs. 2 | 01.12.2016 | 01.06.2017 | eingefügt | OGS 2016, 79 |
 | Art. 20 Abs. 3 | 01.12.2016 | 01.06.2017 | eingefügt | OGS 2016, 79 |
 | Art. 20 Abs. 4 | 01.12.2016 | 01.06.2017 | eingefügt | OGS 2016, 79 |
+| Art. 21 Abs. 2 | 28.10.2021 | 01.01.2025 | geändert | OGS 2021, 36 |
 | Art. 23 Abs. 2 | 16.04.2014 | 01.01.2017 | eingefügt | OGS 2014, 50 |
 | Art. 23a | 28.10.2021 | 01.01.2023 | eingefügt | OGS 2021, 36 |
+| Art. 23b | 23.05.2024 | 01.01.2025 | eingefügt | OGS 2024, 36 |
 
 [^1]: SR 210
 [^2]: GDB 101.0
@@ -299,6 +318,7 @@ OGS 2006, 69
 [^13]: SR 210
 [^14]: GDB 641.4
 [^15]: OGS 2021, 36; der Nachtrag vom 28. Oktober 2021 tritt - unter Vorbehalt von Art. 23a - am 1. Januar 2025 in Kraft (OGS 2021, 43)
-[^16]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2006, 69 konsultiert werden
-[^17]: OGS 1986, 117; OGS 2001, 83
-[^18]: Vom Regierungsrat auf 1. Januar 2007 in Kraft gesetzt (OGS 2006, 79)
+[^16]: GDB 641.41
+[^17]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2006, 69 konsultiert werden
+[^18]: OGS 1986, 117; OGS 2001, 83
+[^19]: Vom Regierungsrat auf 1. Januar 2007 in Kraft gesetzt (OGS 2006, 79)
