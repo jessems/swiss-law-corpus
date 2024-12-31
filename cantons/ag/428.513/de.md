@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.513"
 title: "Verordnung über die Schulung von Kindern und Jugendlichen mit Behinderungen sowie die besonderen Förder- und Stützmassnahmen"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/3265/show_as_json"
+version: "2025-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/3697/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1242"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schulung von Kindern und Jugendlichen mit Behinderungen 
 
 (VSBF)
 
-Vom 08.11.2006 (Stand 01.01.2023)
+Vom 08.11.2006 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -42,7 +42,7 @@ beschliesst:
 
 ###### § 2a \* Behinderung
 
-<sup>1</sup> Als Behinderung gemäss dieser Verordnung gilt bei Kindern und Jugendlichen eine stark eingeschränkte Funktionsfähigkeit ihrer Aktivitäten und Partizipation gemäss der InternationaI Classification of Function, Disability and Health (ICF, Version 2001), die ausgelöst wird durch hemmende Umweltfaktoren sowie im Regelfall zusätzlich durch ausgeprägte Beeinträchtigungen und Störungen von Körperfunktionen, wie namentlich eine \*
+<sup>1</sup> Als Behinderung gemäss dieser Verordnung gilt bei Kindern und Jugendlichen eine stark eingeschränkte Funktionsfähigkeit ihrer Aktivitäten und Partizipation gemäss der InternationaI Classification of Functioning, Disability and Health (ICF, Version 2001), die ausgelöst wird durch hemmende Umweltfaktoren sowie im Regelfall zusätzlich durch ausgeprägte Beeinträchtigungen und Störungen von Körperfunktionen, wie namentlich eine \*
 
 - a) \* …
 - b) \* …
@@ -219,7 +219,8 @@ beschliesst:
 
 - a) spezifische Abklärungen,
 - b) logopädische Therapie,
-- c) fachliche Beratung und Anleitung der Eltern.
+- c) \* fachliche Beratung und Anleitung der Eltern,
+- d) \* fachliche Beratung und Anleitung von Fachpersonen in Kindertagesstätten oder Spielgruppen sowie von Tagesfamilien.
 
 <sup>2</sup> Die Logopädie dauert in der Regel längstens bis zum Eintritt in den Kindergarten.
 
@@ -259,7 +260,7 @@ beschliesst:
 <sup>1</sup> Sprachheilunterricht für Kinder und Jugendliche mit einer Störung des Sprechens und der Sprache umfasst \*
 
 - a) Abklärungen und Kontrollen,
-- b) \* logopädische Therapie oder Legasthenietherapie,
+- b) \* logopädische Therapie oder Lese-Rechtschreibstörung-Therapie,
 - c) fachliche Beratung und Anleitung der Lehrpersonen und der Eltern.
 
 <sup>2</sup> Der Sprachheilunterricht beginnt frühestens mit dem Eintritt in den Kindergarten und endet in der Regel spätestens mit dem Austritt aus der Volksschule. \*
@@ -295,17 +296,17 @@ beschliesst:
 
 <sup>4</sup> Für Massnahmen einer vom Kanton nicht anerkannten Fachstelle entfällt jede Leistungspflicht von Kanton und Gemeinden. \*
 
-###### § 30 Sprachheilunterricht, Zuweisung und Abklärung
+###### § 30 Sprachheilunterricht, Abklärung \*
 
-<sup>1</sup> Die Zuweisung zum Sprachheilunterricht erfolgt durch den Gemeinderat am Schulort. \*
+<sup>1</sup> … \*
 
-<sup>2</sup> Die Zuweisung zur logopädischen Therapie setzt eine Abklärung durch eine Logopädin oder einen Logopäden voraus. \*
+<sup>2</sup> Die logopädische Therapie setzt eine Abklärung durch eine Logopädin oder einen Logopäden voraus. \*
 
-<sup>3</sup> Die Zuweisung zur Legasthenietherapie setzt eine Abklärung durch eine Sprachheilfachperson voraus. \*
+<sup>3</sup> Die Lese-Rechtschreibstörung-Therapie setzt eine Abklärung durch eine Logopädin oder einen Logopäden oder eine andere Fachperson voraus. \*
 
 <sup>4</sup> Bei allgemeinen Lernstörungen und bei schwerer Störung des Sprechens und der Sprache erfolgt eine zusätzliche Beurteilung durch den Schulpsychologischen Dienst. \*
 
-<sup>5</sup> Für Abklärungen, die nicht von einer zuständigen Sprachheilfachperson der Gemeinde beziehungsweise vom Schulpsychologischen Dienst durchgeführt wurden, entfällt jede Leistungspflicht von Kanton und Gemeinden. Das Gleiche gilt für Sprachtherapien, die nicht vom zuständigen Gemeinderat angeordnet wurden. \*
+<sup>5</sup> Für Abklärungen und Therapien, die nicht von einer zuständigen Fachperson der Gemeinde beziehungsweise vom Schulpsychologischen Dienst durchgeführt wurden, entfällt jede Leistungspflicht von Kanton und Gemeinden. \*
 
 ###### § 31 Durchführung des Sprachheilunterrichts
 
@@ -595,6 +596,15 @@ Dr. Grünenfelder
 | 26.10.2022 | 01.01.2023 | § 7 Abs. 1 | geändert | 2022/18-11 |
 | 26.10.2022 | 01.01.2023 | § 27 Abs. 1 | geändert | 2022/18-11 |
 | 26.10.2022 | 01.01.2023 | § 27 Abs. 1, lit. c) | geändert | 2022/18-11 |
+| 30.10.2024 | 01.01.2025 | § 2a Abs. 1 | geändert | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 22 Abs. 1, lit. c) | geändert | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 22 Abs. 1, lit. d) | eingefügt | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 26 Abs. 1, lit. b) | geändert | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 30 | Titel geändert | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 30 Abs. 1 | aufgehoben | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 30 Abs. 2 | geändert | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 30 Abs. 3 | geändert | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 30 Abs. 5 | geändert | 2024/10-14 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -614,6 +624,7 @@ Dr. Grünenfelder
 | § 2 Abs. 1, lit. c) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
 | § 2a | 27.04.2011 | 01.08.2011 | eingefügt | 2011/3-22 |
 | § 2a Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
+| § 2a Abs. 1 | 30.10.2024 | 01.01.2025 | geändert | 2024/10-14 |
 | § 2a Abs. 1, lit. a) | 25.10.2017 | 01.08.2018 | aufgehoben | 2018/4-03 |
 | § 2a Abs. 1, lit. b) | 25.10.2017 | 01.08.2018 | aufgehoben | 2018/4-03 |
 | § 2a Abs. 1, lit. 1. | 25.10.2017 | 01.08.2018 | eingefügt | 2018/4-03 |
@@ -718,6 +729,8 @@ Dr. Grünenfelder
 | § 20 Abs. 2 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 21 Abs. 2 | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 | § 22 Abs. 1 | 27.04.2011 | 01.08.2012 | geändert | 2011/3-22 |
+| § 22 Abs. 1, lit. c) | 30.10.2024 | 01.01.2025 | geändert | 2024/10-14 |
+| § 22 Abs. 1, lit. d) | 30.10.2024 | 01.01.2025 | eingefügt | 2024/10-14 |
 | § 23 Abs. 1 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 23 Abs. 1, lit. c) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 23 Abs. 1, lit. d) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
@@ -728,6 +741,7 @@ Dr. Grünenfelder
 | § 24 Abs. 2 | 07.11.2018 | 01.01.2019 | aufgehoben | 2018/7-19 |
 | § 26 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 26 Abs. 1, lit. b) | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
+| § 26 Abs. 1, lit. b) | 30.10.2024 | 01.01.2025 | geändert | 2024/10-14 |
 | § 26 Abs. 2 | 27.04.2011 | 01.08.2012 | geändert | 2011/3-22 |
 | § 27 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 27 Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
@@ -742,15 +756,20 @@ Dr. Grünenfelder
 | § 29 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 29 Abs. 3 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 29 Abs. 4 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 30 | 30.10.2024 | 01.01.2025 | Titel geändert | 2024/10-14 |
 | § 30 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
 | § 30 Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 30 Abs. 1 | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
+| § 30 Abs. 1 | 30.10.2024 | 01.01.2025 | aufgehoben | 2024/10-14 |
 | § 30 Abs. 2 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
+| § 30 Abs. 2 | 30.10.2024 | 01.01.2025 | geändert | 2024/10-14 |
 | § 30 Abs. 3 | 14.03.2007 | 01.05.2007 | geändert | 2007 S. 29 |
 | § 30 Abs. 3 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 30 Abs. 3 | 30.10.2024 | 01.01.2025 | geändert | 2024/10-14 |
 | § 30 Abs. 4 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 30 Abs. 4 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
 | § 30 Abs. 5 | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
+| § 30 Abs. 5 | 30.10.2024 | 01.01.2025 | geändert | 2024/10-14 |
 | § 31 Abs. 1 | 27.04.2011 | 01.08.2012 | geändert | 2011/3-22 |
 | § 32 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
 | § 32 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
