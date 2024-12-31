@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "814.04"
 title: "Gesetz über die Abfallbewirtschaftung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/814.04/versions/2246/show_as_json"
+version: "2025-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/814.04/versions/2861/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17442"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Abfallbewirtschaftung
 
 (Abfallgesetz)
 
-vom 04.07.2007 (Stand 01.01.2013)
+vom 04.07.2007 (Stand 01.01.2025)
 
 # 1. Allgemeine Bestimmungen
 
@@ -41,8 +41,8 @@ vom 04.07.2007 (Stand 01.01.2013)
 
 <sup>2</sup> In der Abfallplanung ist zusätzlich festzuhalten:
 
-- 1. der Stand der Abfallbewirtschaftung einschliesslich eines allfälligen Handlungsbedarfs zur Zielerreichung;
-- 2 wie die Koordination mit der Abfallplanung der Nachbarkantone sowie der Raumplanung erfolgt.
+- 1. der Stand der Abfallbewirtschaftung einschliesslich eines allfälligen Handlungsbedarfs zur Zielerreichung
+- 2 wie die Koordination mit der Abfallplanung der Nachbarkantone sowie der Raumplanung erfolgt
 
 <sup>3</sup> Die Standorte der Abfallanlagen von kantonaler Bedeutung sind in den kantonalen Richtplan aufzunehmen.
 
@@ -60,10 +60,10 @@ vom 04.07.2007 (Stand 01.01.2013)
 
 <sup>1</sup> Die Gemeinden sind zuständig für:
 
-- 1. die Bewirtschaftung von Siedlungsabfällen sowie den Bau und den Betrieb der dazu erforderlichen Abfallanlagen;
-- 2. die Bewirtschaftung von Abfällen aus dem Unterhalt der von ihnen unterhaltenen Strassen und Wege sowie aus ihren Abwasserreinigungsanlagen;
-- 3. die Sammlung und Zwischenlagerung von Sonderabfällen in kleinen Mengen aus Haushalt und Gewerbe;
-- 4. die Bewirtschaftung von Abfällen, deren Inhaber oder Inhaberin nicht ermittelt werden kann oder die Pflicht nach § 5 nicht erfüllt. Für die Kosten der Bewirtschaftung bleibt der Rückgriff auf die Pflichtigen vorbehalten.
+- 1. die Bewirtschaftung von Siedlungsabfällen sowie den Bau und den Betrieb der dazu erforderlichen Abfallanlagen
+- 2. die Bewirtschaftung von Abfällen aus dem Unterhalt der von ihnen unterhaltenen Strassen und Wege sowie aus ihren Abwasserreinigungsanlagen
+- 3. die Sammlung und Zwischenlagerung von Sonderabfällen in kleinen Mengen aus Haushalt und Gewerbe
+- 4. die Bewirtschaftung von Abfällen, deren Inhaber oder Inhaberin nicht ermittelt werden kann oder die Pflicht nach § 5 nicht erfüllt. Für die Kosten der Bewirtschaftung bleibt der Rückgriff auf die Pflichtigen vorbehalten
 
 <sup>2</sup> Die Gemeinden erlassen ein Reglement über die Abfallbewirtschaftung, welches der Genehmigung durch das zuständige Departement des Regierungsrates bedarf.
 
@@ -71,8 +71,8 @@ vom 04.07.2007 (Stand 01.01.2013)
 
 <sup>1</sup> Der Kanton ist zuständig für:
 
-- 1. die Bewirtschaftung der Sonderabfälle aus den Sammlungen oder Zwischenlagerungen der Gemeinden nach § 6 Abs. 1 Ziff. 3;
-- 2. die Bewirtschaftung von Abfällen aus dem Unterhalt der von ihm unterhaltenen Strassen und Wege.
+- 1. die Bewirtschaftung der Sonderabfälle aus den Sammlungen oder Zwischenlagerungen der Gemeinden nach § 6 Abs. 1 Ziff. 3
+- 2. die Bewirtschaftung von Abfällen aus dem Unterhalt der von ihm unterhaltenen Strassen und Wege
 
 <sup>2</sup> Er kann diese Aufgaben oder einzelne Teilbereiche geeigneten Organisationen des öffentlichen oder privaten Rechts übertragen, sofern diese Gewähr für eine vorschriftsgemässe Ausführung bieten.
 
@@ -199,7 +199,7 @@ vom 04.07.2007 (Stand 01.01.2013)
 
 <sup>1</sup> Kann der Verursacher oder die Verursacherin nach Art. 32d USG nicht ermittelt werden, ist er oder sie zahlungsunfähig oder auf Grund gesetzlicher Bestimmungen von der Kostentragung befreit, werden die Kosten unter Vorbehalt von Abs. 2 vom Kanton getragen.
 
-<sup>2</sup> Die betroffenen Gemeinden haben sich mit 50 Prozent zu beteiligen. In Härtefällen kann der Regierungsrat den Gemeindeanteil reduzieren.
+<sup>2</sup> Die betroffenen Gemeinden haben sich mit 50 % zu beteiligen. In Härtefällen kann der Regierungsrat den Gemeindeanteil reduzieren.
 
 <sup>3</sup> Der Rückgriff auf den Verursacher oder die Verursacherin bleibt vorbehalten.
 
@@ -253,19 +253,11 @@ vom 04.07.2007 (Stand 01.01.2013)
 
 <sup>2</sup> Handelt der Täter aus Gewinnsucht, ist die urteilende Behörde nicht an den Höchstbetrag der Busse gemäss Abs. 1 gebunden.
 
-<sup>3</sup> Für geringfügige Übertretungen gemäss Abs. 1 Ziff. 1 und Ziff. 2 kann der Regierungsrat Ordnungsbussen zwischen Fr. 50 und Fr. 300 festlegen. § 193 und § 194 des Gesetzes über die Strafrechtspflege vom 30. Juni 1970 / 5. November 1991[^3] sind anwendbar.
+<sup>3</sup> Für geringfügige Übertretungen gemäss Abs. 1 Ziff. 1 (Littering) kann der Regierungsrat Ordnungsbussen zwischen Fr. 150 und Fr. 300 festlegen. § 51 des Gesetzes über die Zivil- und Strafrechtspflege (ZSRG)[^3] ist anwendbar. \*
 
 <sup>4</sup> § 118 des Planungs- und Baugesetzes (PBG)[^4] ist anwendbar. \*
 
-###### § 31 …
-
-###### § 32 Aufhebung bisherigen Rechtes
-
-<sup>1</sup> Das Gesetz über die Abfallbewirtschaftung vom 10. Februar 1993 wird aufgehoben.
-
-###### § 33 Inkrafttreten
-
-<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^5].
+###### § 31–33 \* …
 
 28/2007
 
@@ -274,10 +266,12 @@ vom 04.07.2007 (Stand 01.01.2013)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 04.07.2007 | 01.01.2008 | Erstfassung | 28/2007 |
+| § 30 Abs. 3 | 14.08.2024 | 01.01.2025 | geändert | 34/2024 |
 | § 30 Abs. 4 | 21.12.2011 | 01.01.2013 | geändert | 1/2012 |
+| § 32 | 14.08.2024 | 01.01.2025 | aufgehoben | 34/2024 |
+| § 33 | 14.08.2024 | 01.01.2025 | aufgehoben | 34/2024 |
 
 [^1]: SR 814.01
 [^2]: SR 814.01
-[^3]: Heute: § 51 des Gesetzes über die Zivil- und Strafrechtspflege (ZSRG; RB 271.1)
+[^3]: RB 271.1
 [^4]: RB 700
-[^5]: In Kraft gesetzt auf den 1. Januar 2008.
