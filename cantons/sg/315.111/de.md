@@ -3,84 +3,43 @@ jurisdiction: "SG"
 number: "315.111"
 title: "Regierungsbeschluss über den Aufwandpunktwert nach der Verordnung über die Lebensmittelkontrolle"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/185335/de"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/315.111/versions/3726/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15785"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung des Kantons St.Gallen
-
 315.111
 
-Regierungsbeschluss
-über den Aufwandpunktwert nach der Verordnung über die
-Lebensmittelkontrolle
-vom 24. Juni 2008 (Stand 1. August 2008)
+Regierungsbeschluss<br>über den Aufwandpunktwert nach der Verordnung über die Lebensmittelkontrolle
+
+vom 10.12.2024 (Stand 01.01.2025)
 
 Die Regierung des Kantons St.Gallen
+
 erlässt
-gestützt auf Art. 3 Abs. 1 der Verordnung über die Lebensmittelkontrolle vom
-29. Mai 19961
-als Beschluss:2
-Art. 1
-1
 
-Aufwandpunktwert
+in Ausführung von Art. 3 Abs. 1 der Verordnung über die Lebensmittelkontrolle vom 29. Mai 1996[^1]
 
-Der Aufwandpunktwerkt beträgt Fr. 2.20.
+als Beschluss:[^2]
 
-Art. 2
+###### Art. 1 Aufwandpunktwert
 
-Aufhebung bisherigen Rechts
+<sup>1</sup> Der Aufwandpunktwert beträgt Fr. 2.30.
 
-Der Regierungsbeschluss über den Aufwandpunktwert nach der Verordnung
-über die Lebensmittelkontrolle vom 6. Dezember 20043 wird aufgehoben.
-1
+nGS 2024-067
 
-Art. 3
-1
+# \* Änderungstabelle - Nach Bestimmung
 
-1
-2
-3
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2024-067 | 10.12.2024 | 01.01.2025 |
 
-Vollzugsbeginn
+# \* Änderungstabelle - Nach Erlassdatum
 
-Dieser Erlass wird ab 1. August 2008 angewendet.
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 10.12.2024 | 01.01.2025 | Erlass | Grunderlass | 2024-067 |
 
-sGS 315.11.
-Im Amtsblatt veröffentlicht am 7. Juli 2008, ABl 2008, 2514; in Vollzug ab 1. August 2008.
-nGS 40–8 (sGS 315.111).
-
-nGS 43–128
-
-315.111
-
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-43–128
-
-Erlassdatum Vollzugsbeginn
-24.06.2008
-01.08.2008
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-24.06.2008
-01.08.2008
-Erlass
-
-2
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-43–128
+[^1]: sGS 315.11.
+[^2]: In Vollzug ab 1. Januar 2025.
