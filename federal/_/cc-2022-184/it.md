@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/184"
 title: "Ordinanza del DFI del 15 marzo 2022 sulle regioni di premio"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/184/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2022-184-20240101-it-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/184/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2022-184-20250101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza del DFI <br>sulle regioni di premio
 
-del 15 marzo 2022 (Stato 1° gennaio 2024)
+del 15 marzo 2022 (Stato 1° gennaio 2025)
 
 Il Dipartimento federale dell’interno (DFI)
 
@@ -42,8 +42,6 @@ La presente ordinanza entra in vigore il 1° gennaio 2023.
 
 Allegato 1
 
-(art. 1 e 3)
-
 # Regioni di premio
 
 ## A. Cantoni con un’unica regione di premio
@@ -54,7 +52,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 
 ### Basilea Campagna
 
-| Numero del Comune (n<sup>o</sup> UST)<sup>1</sup> | Comune | Regione di premio |
+| Numero del Comune (n. UST)<sup>1</sup> | Comune | Regione di premio |
 |---|---|---|
 | 2761 | Aesch (BL) | 1 |
 | 2762 | Allschwil | 1 |
@@ -148,7 +146,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 
 ### Friburgo
 
-| Numero del Comune (n<sup>o</sup> UST)<sup>1</sup> | Comune | Regione di premio |
+| Numero del Comune (n. UST)<sup>1</sup> | Comune | Regione di premio |
 |---|---|---|
 | 2321 | Attalens | 2 |
 | 2061 | Auboranges | 2 |
@@ -282,7 +280,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 
 ### Sciaffusa
 
-| Numero del Comune (n<sup>o</sup> UST)<sup>1</sup> | Comune | Regione di premio |
+| Numero del Comune (n. UST)<sup>1</sup> | Comune | Regione di premio |
 |---|---|---|
 | 2931 | Bargen (SH) | 2 |
 | 2951 | Beggingen | 2 |
@@ -316,7 +314,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 
 ### Ticino
 
-| Numero del Comune (n<sup>o</sup> UST)<sup>1</sup> | Comune | Regione di premio |
+| Numero del Comune (n. UST)<sup>1</sup> | Comune | Regione di premio |
 |---|---|---|
 | 5048 | Acquarossa | 2 |
 | 5141 | Agno | 1 |
@@ -430,7 +428,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 
 ### Vaud
 
-| Numero del Comune (n<sup>o</sup> UST)<sup>1</sup> | Comune | Regione di premio |
+| Numero del Comune (n. UST)<sup>1</sup> | Comune | Regione di premio |
 |---|---|---|
 | 5621 | Aclens | 1 |
 | 5742 | Agiez | 2 |
@@ -738,7 +736,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 
 ### Vallese
 
-| Numero del Comune (n<sup>o</sup> UST)<sup>1</sup> | Comune | Regione di premio |
+| Numero del Comune (n. UST)<sup>1</sup> | Comune | Regione di premio |
 |---|---|---|
 | 6101 | Agarn | 2 |
 | 6102 | Albinen | 2 |
@@ -870,7 +868,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 
 ### Berna
 
-| Numero del Comune (n<sup>o</sup> UST)<sup>1</sup> | Comune | Regione di premio |
+| Numero del Comune (n. UST)<sup>1</sup> | Comune | Regione di premio |
 |---|---|---|
 | 301 | Aarberg | 2 |
 | 321 | Aarwangen | 3 |
@@ -1096,7 +1094,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 567 | Reichenbach im Kandertal | 3 |
 | 336 | Reisiswil | 3 |
 | 441 | Renan (BE) | 2 |
-| 767 | Reutigen | 3 |
+| 767 | Reutigen | 2 |
 | 879 | Riggisberg | 2 |
 | 590 | Ringgenberg (BE) | 3 |
 | 704 | Roches (BE) | 2 |
@@ -1186,7 +1184,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 754 | Walperswil | 2 |
 | 959 | Walterswil (BE) | 3 |
 | 992 | Wangen an der Aare | 3 |
-| 993 | Wangenried | 3 |
 | 886 | Wattenwil | 2 |
 | 394 | Wengi | 2 |
 | 632 | Wichtrach | 2 |
@@ -1208,14 +1205,13 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 361 | Zollikofen | 1 |
 | 557 | Zuzwil (BE) | 2 |
 | 794 | Zweisimmen | 3 |
-| 947 | Zwieselberg | 2 |
 
 | <sup>1</sup> Numero attribuito al Comune nell’elenco ufficiale dei Comuni della Svizzera dell’Ufficio federale di statistica (UST) |
 |---|
 
 ### Grigioni
 
-| Numero del Comune (n<sup>o</sup> UST)<sup>1</sup> | Comune | Regione di premio |
+| Numero del Comune (n. UST)<sup>1</sup> | Comune | Regione di premio |
 |---|---|---|
 | 3542 | Albula/Alvra | 3 |
 | 3701 | Andeer | 3 |
@@ -1324,7 +1320,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 
 ### Lucerna
 
-| Numero del Comune (n<sup>o</sup> UST)<sup>1</sup> | Comune | Regione di premio |
+| Numero del Comune (n. UST)<sup>1</sup> | Comune | Regione di premio |
 |---|---|---|
 | 1051 | Adligenswil | 2 |
 | 1021 | Aesch (LU) | 3 |
@@ -1412,7 +1408,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 
 ### San Gallo
 
-| Numero del Comune (n<sup>o</sup> UST)<sup>1</sup> | Comune | Regione di premio |
+| Numero del Comune (n. UST)<sup>1</sup> | Comune | Regione di premio |
 |---|---|---|
 | 3251 | Altstätten | 3 |
 | 3311 | Amden | 2 |
@@ -1495,7 +1491,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 
 ### Zurigo
 
-| Numero del Comune (n<sup>o</sup> UST)<sup>1</sup> | Comune | Regione di premio |
+| Numero del Comune (n. UST)<sup>1</sup> | Comune | Regione di premio |
 |---|---|---|
 | 131 | Adliswil | 2 |
 | 241 | Aesch (ZH) | 3 |

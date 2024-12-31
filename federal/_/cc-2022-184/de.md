@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/184"
 title: "Verordnung des EDI vom 15. März 2022 über die Prämienregionen"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/184/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2022-184-20240101-de-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/184/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2022-184-20250101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des EDI <br>über die Prämienregionen
 
-vom 15. März 2022 (Stand am 1. Januar 2024)
+vom 15. März 2022 (Stand am 1. Januar 2025)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -74,7 +74,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 2782 | Brislach | 2 |
 | 2823 | Bubendorf | 1 |
 | 2843 | Buckten | 2 |
-| 2783 | Burg im <br>Leimental | 2 |
+| 2783 | Burg im Leimental | 2 |
 | 2844 | Buus | 2 |
 | 2884 | Diegten | 2 |
 | 2845 | Diepflingen | 2 |
@@ -167,7 +167,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 2125 | Bulle | 2 |
 | 2066 | Chapelle (Glâne) | 2 |
 | 2325 | Châtel-Saint-Denis | 2 |
-| 2128 | Châtel-sur-Montsalvens | 2 |
+| 2128 | Châtel-<br>sur-Montsalvens | 2 |
 | 2008 | Châtillon (FR) | 2 |
 | 2068 | Châtonnaye | 2 |
 | 2177 | Chénens | 1 |
@@ -194,7 +194,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 2197 | Givisiez | 1 |
 | 2022 | Gletterens | 2 |
 | 2134 | Grandvillard | 2 |
-| 2328 | Granges <br>(Veveyse) | 2 |
+| 2328 | Granges (Veveyse) | 2 |
 | 2198 | Granges-Paccot | 1 |
 | 2079 | Grangettes | 2 |
 | 2261 | Greng | 2 |
@@ -274,7 +274,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 2117 | Villaz | 2 |
 | 2114 | Villorsonnens | 2 |
 | 2160 | Vuadens | 2 |
-| 2113 | Vuisternens-devant-Romont | 2 |
+| 2113 | Vuisternens-<br>devant-Romont | 2 |
 | 2309 | Wünnewil-Flamatt | 2 |
 
 | <sup>1</sup> Gemeindenummer des amtlichen Gemeindeverzeichnisses der Schweiz des Bundesamts für Statistik (BFS) |
@@ -297,7 +297,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 2917 | Lohn (SH) | 2 |
 | 2903 | Löhningen | 2 |
 | 2936 | Merishausen | 2 |
-| 2937 | Neuhausen am Rheinfall | 1 |
+| 2937 | Neuhausen <br>am Rheinfall | 1 |
 | 2904 | Neunkirch | 2 |
 | 2972 | Oberhallau | 2 |
 | 2963 | Ramsen | 2 |
@@ -408,7 +408,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 5079 | Quinto | 2 |
 | 5263 | Riva San Vitale | 1 |
 | 5287 | Riviera | 2 |
-| 5125 | Ronco sopra Ascona | 1 |
+| 5125 | Ronco <br>sopra Ascona | 1 |
 | 5017 | Sant’Antonino | 1 |
 | 5221 | Savosa | 1 |
 | 5050 | Serravalle | 2 |
@@ -449,7 +449,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 5746 | Bavois | 2 |
 | 5704 | Begnins | 1 |
 | 5581 | Belmont-sur-Lausanne | 1 |
-| 5902 | Belmont-sur-Yverdon | 2 |
+| 5902 | Belmont-<br>sur-Yverdon | 2 |
 | 5512 | Bercher | 2 |
 | 5424 | Berolle | 1 |
 | 5471 | Bettens | 2 |
@@ -468,7 +468,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 5472 | Bournens | 2 |
 | 5473 | Boussens | 2 |
 | 5622 | Bremblens | 1 |
-| 5515 | Bretigny-sur-Morrens | 2 |
+| 5515 | Bretigny-<br>sur-Morrens | 2 |
 | 5748 | Bretonnières | 2 |
 | 5623 | Buchillon | 1 |
 | 5552 | Bullet | 2 |
@@ -483,12 +483,12 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 5905 | Champvent | 2 |
 | 5882 | Chardonne | 1 |
 | 5841 | Château-d’Oex | 2 |
-| 5707 | Chavannes-de-Bogis | 1 |
-| 5708 | Chavannes-des-Bois | 1 |
-| 5907 | Chavannes-le-Chêne | 2 |
-| 5475 | Chavannes-le-Veyron | 2 |
-| 5627 | Chavannes-près-Renens | 1 |
-| 5665 | Chavannes-sur-Moudon | 2 |
+| 5707 | Chavannes-<br>de-Bogis | 1 |
+| 5708 | Chavannes-<br>des-Bois | 1 |
+| 5907 | Chavannes-<br>le-Chêne | 2 |
+| 5475 | Chavannes-<br>le-Veyron | 2 |
+| 5627 | Chavannes-<br>près-Renens | 1 |
+| 5665 | Chavannes-<br>sur-Moudon | 2 |
 | 5749 | Chavornay | 2 |
 | 5908 | Chêne-Pâquier | 2 |
 | 5909 | Cheseaux-Noréaz | 2 |
@@ -537,8 +537,8 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 5635 | Écublens (VD) | 1 |
 | 5584 | Épalinges | 1 |
 | 5914 | Épendes (VD) | 2 |
-| 5856 | Essertines-sur-Rolle | 1 |
-| 5520 | Essertines-sur-Yverdon | 2 |
+| 5856 | Essertines-<br>sur-Rolle | 1 |
+| 5520 | Essertines-<br>sur-Yverdon | 2 |
 | 5521 | Étagnières | 2 |
 | 5636 | Étoy | 1 |
 | 5716 | Eysins | 1 |
@@ -547,7 +547,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 5483 | Ferreyres | 2 |
 | 5522 | Fey | 2 |
 | 5556 | Fiez | 2 |
-| 5557 | Fontaines-sur-Grandson | 2 |
+| 5557 | Fontaines-<br>sur-Grandson | 2 |
 | 5604 | Forel (Lavaux) | 1 |
 | 5717 | Founex | 1 |
 | 5523 | Froideville | 2 |
@@ -612,7 +612,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 5490 | Moiry | 2 |
 | 5431 | Mollens (VD) | 1 |
 | 5921 | Molondin | 2 |
-| 5922 | Montagny-près-Yverdon | 2 |
+| 5922 | Montagny-<br>près-Yverdon | 2 |
 | 5693 | Montanaire | 2 |
 | 5756 | Montcherand | 2 |
 | 5540 | Montilliez | 2 |
@@ -639,7 +639,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 5493 | Orny | 2 |
 | 5805 | Oron | 2 |
 | 5925 | Orzens | 2 |
-| 5529 | Oulens-sous-Echallens | 2 |
+| 5529 | Oulens-<br>sous-Echallens | 2 |
 | 5530 | Pailly | 2 |
 | 5588 | Paudex | 1 |
 | 5822 | Payerne | 2 |
@@ -664,9 +664,9 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 5609 | Rivaz | 1 |
 | 5413 | Roche (VD) | 2 |
 | 5861 | Rolle | 1 |
-| 5761 | Romainmôtier-Envy | 2 |
+| 5761 | Romainmôtier-<br>Envy | 2 |
 | 5592 | Romanel-sur-Lausanne | 1 |
-| 5645 | Romanel-sur-Morges | 1 |
+| 5645 | Romanel-<br>sur-Morges | 1 |
 | 5798 | Ropraz | 2 |
 | 5684 | Rossenges | 2 |
 | 5842 | Rossinière | 2 |
@@ -702,9 +702,9 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 5828 | Treytorrens (Payerne) | 2 |
 | 5932 | Ursins | 2 |
 | 5831 | Valbroye | 2 |
-| 5933 | Valeyres-sous-Montagny | 2 |
-| 5763 | Valeyres-sous-Rances | 2 |
-| 5934 | Valeyres-sous-Ursins | 2 |
+| 5933 | Valeyres-<br>sous-Montagny | 2 |
+| 5763 | Valeyres-<br>sous-Rances | 2 |
+| 5934 | Valeyres-<br>sous-Ursins | 2 |
 | 5764 | Vallorbe | 2 |
 | 5765 | Vaulion | 2 |
 | 5650 | Vaux-sur-Morges | 1 |
@@ -714,7 +714,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 5935 | Villars-Épeney | 2 |
 | 5690 | Villars-le-Comte | 2 |
 | 5537 | Villars-le-Terroir | 2 |
-| 5651 | Villars-Sainte-Croix | 1 |
+| 5651 | Villars-<br>Sainte-Croix | 1 |
 | 5652 | Villars-sous-Yens | 1 |
 | 5830 | Villarzel | 2 |
 | 5414 | Villeneuve (VD) | 2 |
@@ -722,8 +722,8 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 5539 | Vuarrens | 2 |
 | 5692 | Vucherens | 2 |
 | 5503 | Vufflens-la-Ville | 2 |
-| 5653 | Vufflens-le-Château | 1 |
-| 5937 | Vugelles-La Mothe | 2 |
+| 5653 | Vufflens-<br>le-Château | 1 |
+| 5937 | Vugelles-<br>La Mothe | 2 |
 | 5766 | Vuiteboeuf | 2 |
 | 5803 | Vulliens | 2 |
 | 5654 | Vullierens | 1 |
@@ -844,7 +844,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 6296 | Törbel | 2 |
 | 6142 | Trient | 1 |
 | 6156 | Troistorrents | 1 |
-| 6119 | Turtmann-Unterems | 2 |
+| 6119 | Turtmann-<br>Unterems | 2 |
 | 6201 | Unterbäch | 2 |
 | 6037 | Val de Bagnes | 1 |
 | 6157 | Val-d’Illiez | 1 |
@@ -878,7 +878,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 401 | Aefligen | 2 |
 | 731 | Aegerten | 2 |
 | 562 | Aeschi bei Spiez | 3 |
-| 951 | Affoltern im Emmental | 3 |
+| 951 | Affoltern <br>im Emmental | 3 |
 | 402 | Alchenstorf | 2 |
 | 630 | Allmendingen | 2 |
 | 921 | Amsoldingen | 2 |
@@ -905,7 +905,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 791 | Boltigen | 3 |
 | 572 | Bönigen | 3 |
 | 605 | Bowil | 2 |
-| 353 | Bremgarten bei Bern | 1 |
+| 353 | Bremgarten <br>bei Bern | 1 |
 | 606 | Brenzikofen | 2 |
 | 573 | Brienz (BE) | 3 |
 | 574 | Brienzwiler | 3 |
@@ -928,9 +928,9 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 691 | Crémines | 2 |
 | 575 | Därligen | 3 |
 | 761 | Därstetten | 3 |
-| 535 | Deisswil bei Münchenbuchsee | 2 |
+| 535 | Deisswil bei <br>Münchenbuchsee | 2 |
 | 762 | Diemtigen | 3 |
-| 385 | Diessbach bei Büren | 2 |
+| 385 | Diessbach <br>bei Büren | 2 |
 | 386 | Dotzigen | 2 |
 | 952 | Dürrenroth | 3 |
 | 901 | Eggiwil | 3 |
@@ -938,7 +938,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 953 | Eriswil | 3 |
 | 924 | Eriz | 2 |
 | 492 | Erlach | 2 |
-| 763 | Erlenbach im Simmental | 3 |
+| 763 | Erlenbach <br>im Simmental | 3 |
 | 405 | Ersigen | 2 |
 | 692 | Eschert | 2 |
 | 372 | Évilard | 1 |
@@ -969,7 +969,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 782 | Guttannen | 3 |
 | 579 | Habkern | 3 |
 | 736 | Hagneck | 2 |
-| 406 | Hasle bei Burgdorf | 2 |
+| 406 | Hasle <br>bei Burgdorf | 2 |
 | 783 | Hasliberg | 3 |
 | 609 | Häutligen | 2 |
 | 927 | Heiligenschwendi | 2 |
@@ -983,7 +983,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 929 | Hilterfingen | 2 |
 | 409 | Hindelbank | 2 |
 | 410 | Höchstetten | 2 |
-| 580 | Hofstetten bei Brienz | 3 |
+| 580 | Hofstetten <br>bei Brienz | 3 |
 | 931 | Homberg | 2 |
 | 932 | Horrenbach-Buchen | 2 |
 | 954 | Huttwil | 3 |
@@ -1019,7 +1019,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 723 | La Neuveville | 2 |
 | 613 | Landiswil | 2 |
 | 329 | Langenthal | 3 |
-| 902 | Langnau im Emmental | 3 |
+| 902 | Langnau <br>im Emmental | 3 |
 | 842 | Lauenen | 3 |
 | 667 | Laupen | 2 |
 | 903 | Lauperswil | 3 |
@@ -1096,7 +1096,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 567 | Reichenbach im Kandertal | 3 |
 | 336 | Reisiswil | 3 |
 | 441 | Renan (BE) | 2 |
-| 767 | Reutigen | 3 |
+| 767 | Reutigen | 2 |
 | 879 | Riggisberg | 2 |
 | 590 | Ringgenberg (BE) | 3 |
 | 704 | Roches (BE) | 2 |
@@ -1104,10 +1104,10 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 338 | Rohrbach | 3 |
 | 339 | Rohrbachgraben | 3 |
 | 442 | Romont (BE) | 2 |
-| 904 | Röthenbach im Emmental | 3 |
+| 904 | Röthenbach <br>im Emmental | 3 |
 | 623 | Rubigen | 2 |
 | 905 | Rüderswil | 3 |
-| 420 | Rüdtligen-Alchenflüh | 2 |
+| 420 | Rüdtligen-<br>Alchenflüh | 2 |
 | 880 | Rüeggisberg | 2 |
 | 956 | Rüegsau | 3 |
 | 421 | Rumendingen | 2 |
@@ -1129,7 +1129,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 747 | Scheuren | 2 |
 | 311 | Schüpfen | 2 |
 | 748 | Schwadernau | 2 |
-| 592 | Schwanden bei Brienz | 3 |
+| 592 | Schwanden <br>bei Brienz | 3 |
 | 855 | Schwarzenburg | 2 |
 | 341 | Schwarzhäusern | 3 |
 | 988 | Seeberg | 3 |
@@ -1139,7 +1139,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 907 | Signau | 3 |
 | 938 | Sigriswil | 2 |
 | 499 | Siselen | 2 |
-| 444 | Sonceboz-Sombeval | 2 |
+| 444 | Sonceboz-<br>Sombeval | 2 |
 | 445 | Sonvilier | 2 |
 | 711 | Sorvilier | 2 |
 | 768 | Spiez | 3 |
@@ -1181,19 +1181,18 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 946 | Wachseldorn | 2 |
 | 888 | Wald (BE) | 2 |
 | 626 | Walkringen | 2 |
-| 990 | Walliswil bei Niederbipp | 3 |
-| 991 | Walliswil bei Wangen | 3 |
+| 990 | Walliswil <br>bei Niederbipp | 3 |
+| 991 | Walliswil bei <br>Wangen | 3 |
 | 754 | Walperswil | 2 |
 | 959 | Walterswil (BE) | 3 |
-| 992 | Wangen an der Aare | 3 |
-| 993 | Wangenried | 3 |
+| 992 | Wangen <br>an der Aare | 3 |
 | 886 | Wattenwil | 2 |
 | 394 | Wengi | 2 |
 | 632 | Wichtrach | 2 |
 | 995 | Wiedlisbach | 3 |
 | 553 | Wiggiswil | 2 |
 | 594 | Wilderswil | 3 |
-| 554 | Wiler bei Utzenstorf | 2 |
+| 554 | Wiler <br>bei Utzenstorf | 2 |
 | 671 | Wileroltigen | 2 |
 | 423 | Willadingen | 2 |
 | 769 | Wimmis | 3 |
@@ -1208,7 +1207,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 361 | Zollikofen | 1 |
 | 557 | Zuzwil (BE) | 2 |
 | 794 | Zweisimmen | 3 |
-| 947 | Zwieselberg | 2 |
 
 | <sup>1</sup> Gemeindenummer des amtlichen Gemeindeverzeichnisses der Schweiz des Bundesamts für Statistik (BFS) |
 |---|
@@ -1232,10 +1230,10 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 3831 | Cama | 1 |
 | 3805 | Castaneda | 1 |
 | 3661 | Cazis | 3 |
-| 3782 | Celerina/Schlarigna | 2 |
+| 3782 | Celerina/<br>Schlarigna | 2 |
 | 3901 | Chur | 1 |
 | 3911 | Churwalden | 1 |
-| 3881 | Conters im Prättigau | 2 |
+| 3881 | Conters <br>im Prättigau | 2 |
 | 3851 | Davos | 2 |
 | 3982 | Disentis/Mustér | 3 |
 | 3722 | Domat/Ems | 2 |
@@ -1256,7 +1254,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 3952 | Jenins | 2 |
 | 3871 | Klosters | 2 |
 | 3882 | Küblis | 2 |
-| 3785 | La Punt Chamues-ch | 2 |
+| 3785 | La Punt Chamues‑ch | 2 |
 | 3575 | Laax | 3 |
 | 3955 | Landquart | 2 |
 | 3513 | Lantsch/Lenz | 3 |
@@ -1270,7 +1268,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 3983 | Medel (Lucmagn) | 3 |
 | 3822 | Mesocco | 1 |
 | 3715 | Muntogna da Schons | 3 |
-| 3988 | Obersaxen Mundaun | 3 |
+| 3988 | Obersaxen <br>Mundaun | 3 |
 | 3784 | Pontresina | 2 |
 | 3561 | Poschiavo | 2 |
 | 3723 | Rhäzüns | 2 |
@@ -1306,7 +1304,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 3734 | Trin | 2 |
 | 3987 | Trun | 3 |
 | 3669 | Tschappina | 3 |
-| 3932 | Tschiertschen-Praden | 1 |
+| 3932 | Tschiertschen-<br>Praden | 1 |
 | 3986 | Tujetsch | 3 |
 | 3946 | Untervaz | 2 |
 | 3670 | Urmein | 3 |
@@ -1346,7 +1344,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 1002 | Entlebuch | 3 |
 | 1025 | Ermensee | 3 |
 | 1026 | Eschenbach (LU) | 3 |
-| 1010 | Escholzmatt-Marbach | 3 |
+| 1010 | Escholzmatt-<br>Marbach | 3 |
 | 1128 | Ettiswil | 3 |
 | 1129 | Fischbach | 3 |
 | 1004 | Flühli | 3 |
@@ -1424,7 +1422,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 3211 | Berg (SG) | 2 |
 | 3233 | Berneck | 3 |
 | 3271 | Buchs (SG) | 2 |
-| 3395 | Bütschwil-Ganterschwil | 3 |
+| 3395 | Bütschwil-<br>Ganterschwil | 3 |
 | 3401 | Degersheim | 3 |
 | 3234 | Diepoldsau | 3 |
 | 3352 | Ebnat-Kappel | 3 |
@@ -1489,8 +1487,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 3359 | Wildhaus-Alt St. Johann | 3 |
 | 3204 | Wittenbach | 2 |
 | 3426 | Zuzwil (SG) | 1 |
-
-- [tab]
 
 | <sup>1</sup> Gemeindenummer des amtlichen Gemeindeverzeichnisses der Schweiz des Bundesamts für Statistik (BFS) |
 |---|
@@ -1596,7 +1592,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 93 | Oberweningen | 3 |
 | 10 | Obfelden | 3 |
 | 157 | Oetwil am See | 2 |
-| 246 | Oetwil an der Limmat | 3 |
+| 246 | Oetwil <br>an der Limmat | 3 |
 | 66 | Opfikon | 2 |
 | 37 | Ossingen | 3 |
 | 94 | Otelfingen | 3 |
