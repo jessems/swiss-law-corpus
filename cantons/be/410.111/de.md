@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.111"
 title: "Verordnung über die bernischen Landeskirchen"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/242797/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253850/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24145"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die bernischen Landeskirchen (LKV)
-vom 24.04.2019 (Stand 01.01.2023)
+vom 24.04.2019 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 37 des Gesetzes vom 21. März 2018 über die bernischen
@@ -31,13 +31,10 @@ Diese Verordnung enthält die Ausführungsbestimmungen zum LKG, soweit
 dieses Gesetz den Kanton für zuständig erklärt und soweit dafür nicht besondere Verordnungen bestehen.
 
 2 Aufgaben kantonaler Stellen
-Art. 2
-Spezialgesetzgebung
+Art. 2 Spezialgesetzgebung
 1
 Die Zuständigkeit kantonaler Stellen richtet sich nach der Spezialgesetzgebung.
-Art. 3
-
-Beauftragte oder Beauftragte für kirchliche und religiöse Angelegenheiten
+Art. 3 Beauftragte oder Beauftragte für kirchliche und religiöse Angelegenheiten
 1
 Die oder der Beauftragte für kirchliche und religiöse Angelegenheiten
 a
@@ -69,8 +66,7 @@ nimmt von Amtes wegen Einsitz in die theologischen Prüfungskommissionen und unt
 stellt den Landeskirchen jährlich die Statistik über ihre Konfessionszugehörigkeit, gegliedert nach Kirchgemeinden und Gesamtkirchgemeinden,
 unentgeltlich zu.
 
-Art. 4
-Amt für Gemeinden und Raumordnung
+Art. 4 Amt für Gemeinden und Raumordnung
 1
 Das Amt für Gemeinden und Raumordnung
 a
@@ -82,8 +78,7 @@ der Kirchensteuern der juristischen Personen nach Artikel 1 Absatz 1a
 KStG nach,
 ist zuständig für die Erhebung, Nachführung und Verwaltung der Kirchgemeindegrenzen.
 
-Art. 5
-Steuerverwaltung
+Art. 5 Steuerverwaltung
 1
 Die Steuerverwaltung
 a
@@ -98,13 +93,11 @@ stellt den einzelnen Kirchgemeinden und Gesamtkirchgemeinden auf deren Begehren 
 Daten zu den Veranlagungen der juristischen und der natürlichen Personen unentgeltlich zur Verfügung.
 
 3 Wahlen in die Legislativen der Landeskirchen
-Art. 6
-Grundsatz
+Art. 6 Grundsatz
 1
 Die Landeskirchen regeln die Organisation der Wahlen in ihre Legislative in
 einem Reglement und führen diese grundsätzlich selbständig durch.
-Art. 7
-Mitwirkung des Kantons
+Art. 7 Mitwirkung des Kantons
 1
 Die Landeskirchen können bis spätestens sechs Monate vor dem geplanten
 Wahldatum bei der Geschäftsleitung der Regierungsstatthalterinnen und Regierungsstatthalter einen Antrag nach Artikel 7 Absatz 3 LKG betreffend Wählbarkeit der vorgeschlagenen Kandidatinnen und Kandidaten einreichen.
@@ -128,13 +121,11 @@ Sie oder er berät die Landeskirchen und die für die Organisation und Durchfüh
 4 Register
 4.1 Einwohnerregisterführung über die Zugehörigkeit zu einer
 Landeskirche
-Art. 8
-Einwohnerregister
+Art. 8 Einwohnerregister
 1
 Die Einwohnergemeinden und die gemischten Gemeinden halten die Zugehörigkeit einer natürlichen Person zu einer Landeskirche im Einwohnerregister
 fest.
-Art. 9
-Meldepflicht bei Zuzug
+Art. 9 Meldepflicht bei Zuzug
 1
 Die Organe der Einwohnerkontrolle haben bei der Anmeldung zuziehender
 Personen deren Zugehörigkeit zu einer Landeskirche festzustellen, in den Akten festzuhalten und den entsprechenden Kirchgemeinden und Gesamtkirchgemeinden mitzuteilen.
@@ -143,13 +134,11 @@ Personen deren Zugehörigkeit zu einer Landeskirche festzustellen, in den Akten 
 Personen, die keiner Landeskirche angehören, haben dies beim Zuzug gegenüber der Einwohnerkontrolle glaubhaft zu machen. Im Zweifelsfall überprüft
 die Einwohnerkontrolle diese Angaben mit den Daten der Einwohnerkontrolle
 am früheren Wohnsitz.
-Art. 10
-Meldepflicht bei Eintritt
+Art. 10 Meldepflicht bei Eintritt
 1
 Der Kirchgemeinderat meldet den Eintritt in eine Landeskirche von Personen,
 die bereits in der Gemeinde Wohnsitz haben, innert 30 Tagen der Einwohnerkontrolle und der Steuerregisterführung.
-Art. 11
-Zugehörigkeit des Kindes
+Art. 11 Zugehörigkeit des Kindes
 1
 Die Einwohnergemeinden und die gemischten Gemeinden klären bei den Eltern die Zugehörigkeit des Kindes zu einer Landeskirche ab.
 
@@ -158,8 +147,7 @@ Die Einwohnergemeinden und die gemischten Gemeinden klären bei den Eltern die Z
 4
 
 4.2 Kirchensteuerregister
-Art. 12
-Zuständigkeit und Meldepflicht
+Art. 12 Zuständigkeit und Meldepflicht
 1
 Die Einwohnergemeinden und die gemischten Gemeinden führen die Kirchensteuerregister.
 2
@@ -168,8 +156,7 @@ Sie melden den Kirchgemeinden und den Gesamtkirchgemeinden die erforderlichen Pe
 Stimmregister monatlich oder nach Absprache mit den Kirchgemeinden und
 den Gesamtkirchgemeinden. Sie melden namentlich die Versichertennummer
 nach Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG)3)
-Art. 13
-Entschädigung für die Registerführung
+Art. 13 Entschädigung für die Registerführung
 1
 Die Kirchgemeinden und die Gesamtkirchgemeinden entschädigen die
 Einwohnergemeinden oder die gemischten Gemeinden für die Registerführung
@@ -184,8 +171,7 @@ Weitere Dienstleistungen der Einwohnergemeinden oder der gemischten
 Gemeinden auf Ersuchen der Kirchgemeinden werden zusätzlich nach Vereinbarung oder gestützt auf die Ansätze der Gebührenordnung der Einwohnergemeinden entschädigt.
 
 5 Austritt aus einer Landeskirche
-Art. 14
-Austrittserklärung
+Art. 14 Austrittserklärung
 1
 Wer aus einer Landeskirche austreten will, hat dies mit einer schriftlichen und
 handschriftlich unterzeichneten Erklärung mitzuteilen.
@@ -193,8 +179,7 @@ handschriftlich unterzeichneten Erklärung mitzuteilen.
 
 Die Austrittserklärung ist an den Kirchgemeinderat oder an eine durch diesen
 bezeichnete Stelle zu richten.
-Art. 15
-Austritt von Kindern
+Art. 15 Austritt von Kindern
 1
 Der Austritt von Kindern, die das 16. Altersjahr noch nicht vollendet haben, ist
 von den Inhaberinnen und Inhabern der elterlichen Sorge zu erklären.
@@ -207,30 +192,23 @@ SR 831.10
 
 410.111
 
-Art. 16
-Zeitpunkt
+Art. 16 Zeitpunkt
 1
 Der Austritt gilt als zu jenem Zeitpunkt vollzogen, in dem die Austrittserklärung der zuständigen Stelle (Art. 14 Abs. 2), der Schweizerischen Post oder einer schweizerischen diplomatischen oder konsularischen Vertretung übergeben wird.
-Art. 17
-
-Information der Einwohnergemeinde oder der gemischten
-Gemeinde
+Art. 17 Information der Einwohnergemeinde oder der gemischten Gemeinde
 1
 Der Kirchgemeinderat oder die von ihm bezeichnete Stelle meldet den Austritt
 innert 30 Tagen der Einwohnergemeinde oder der gemischten Gemeinde.
 
 6 Kirchgemeinden und Gesamtkirchgemeinden
 6.1 Namen und Gebiet
-Art. 18
-Namen
+Art. 18 Namen
 1
 Die Namen der Kirchgemeinden werden in den Anhängen 1 bis 3 dieser Verordnung festgelegt.
-Art. 19
-Gebiet
+Art. 19 Gebiet
 1
 Die Lage und der Verlauf der Grenzen der evangelisch-reformierten, der römisch-katholischen und der christkatholischen Kirchgemeinden werden in digitalen kantonalen Geobasisdaten rechtsverbindlich festgelegt.
-Art. 20
-Kantonale Fachstelle
+Art. 20 Kantonale Fachstelle
 1
 Das Amt für Gemeinden und Raumordnung ist die kantonale Fachstelle für
 Geobasisdaten und
@@ -243,8 +221,7 @@ gibt die entsprechenden Geodaten- und Darstellungsmodelle vor,
 sorgt für die erstmalige Erfassung und Nachführung der Geobasisdaten in
 der vorgegebenen Qualität.
 
-Art. 21
-Erfassung und Nachführen der Geobasisdaten
+Art. 21 Erfassung und Nachführen der Geobasisdaten
 1
 Die erstmalige Erfassung der Kirchgemeindegrenzen in Geobasisdaten basiert auf
 a
@@ -276,8 +253,7 @@ gebracht.
 
 Blosse Grenz- und Fehlerbereinigungen fallen in die Kompetenz des Amtes
 für Gemeinden und Raumordnung.
-Art. 22
-Beziehung zu den Einwohnergemeindegrenzen
+Art. 22 Beziehung zu den Einwohnergemeindegrenzen
 1
 Nimmt der Regierungsrat Änderungen der Gemeindegrenzen vor, hat er in
 seinem Beschluss über deren Auswirkungen auf die Grenzen der Kirchgemeinden zu entscheiden.
@@ -287,10 +263,7 @@ Blosse Grenz- und Fehlerbereinigungen bei den Gemeindegrenzen gelten ohne weiter
 
 6.2 Zugehörigkeit zu einer französisch- oder einer zweisprachigen
 Kirchgemeinde im deutschsprachigen Kantonsgebiet
-Art. 23
-
-Französischsprachige Mitglieder von evangelisch-reformierten
-Kirchgemeinden
+Art. 23 Französischsprachige Mitglieder von evangelisch-reformierten Kirchgemeinden
 1
 Die französischsprachigen Mitglieder der evangelisch-reformierten Landeskirche mit Wohnsitz im deutschsprachigen Kantonsgebiet und im Einzugsgebiet
 einer französisch- oder einer zweisprachigen Kirchgemeinde nach Anhang 1
@@ -317,9 +290,7 @@ BSG 411.41
 Wer in eine Gemeinde zuzieht und ein Wahlrecht nach Absatz 1 oder 2 hat,
 teilt der Einwohnerkontrolle mit, welcher Kirchgemeinde sie oder er angehören
 will.
-Art. 24
-
-Französischsprachige Mitglieder von römisch-katholischen Kirchgemeinden
+Art. 24 Französischsprachige Mitglieder von römisch-katholischen Kirchgemeinden
 1
 Die französischsprachigen Mitglieder der römisch-katholischen Landeskirche
 mit Wohnsitz im deutschsprachigen Kantonsgebiet und im Einzugsgebiet einer
@@ -332,8 +303,7 @@ der römisch-katholischen Landeskirche angehören.
 
 Wer in eine Gemeinde zuzieht und ein Wahlrecht nach Absatz 1 oder 2 hat,
 teilt der Einwohnergemeinde mit, welcher Kirchgemeinde sie oder er angehören will.
-Art. 25
-Übertritt
+Art. 25 Übertritt
 1
 Wünscht ein Kirchenmitglied gestützt auf Artikel 23 und Artikel 24 den Übertritt in die Kirchgemeinde der anderen Sprache, stellt es bei dieser ein Übertrittsgesuch.
 2
@@ -348,8 +318,7 @@ Der Kirchgemeinderat oder die bezeichnete Stelle meldet den Übertritt innert
 
 Das in die neue Kirchgemeinde übertretende Kirchenmitglied ist vom Tag des
 Übertritts an in der neuen Kirchgemeinde stimm- und wahlberechtigt.
-Art. 26
-Kirchensteuer
+Art. 26 Kirchensteuer
 1
 Jedes Kirchenmitglied mit Wohnsitz im deutschsprachigen Kantonsgebiet ist
 in der deutschsprachigen Kirchgemeinde seines Wohnsitzes steuerpflichtig.
@@ -386,13 +355,11 @@ und Gesamtkirchgemeinden zu den Daten der Gemeinderegistersysteme-Plattform (GER
 
 8 Beiträge des Kantons für Leistungen im
 gesamtgesellschaftlichen Interesse
-Art. 28
-Gesamtgesellschaftliche Leistungen
+Art. 28 Gesamtgesellschaftliche Leistungen
 1
 Leistungen im gesamtgesellschaftlichen Interesse im Sinne von Artikel 31
 LKG sind Tätigkeiten der Landeskirchen, die dem Gemeinwohl dienen und allen Menschen offen stehen.
-Art. 29
-Berichterstattung
+Art. 29 Berichterstattung
 1
 Die Landeskirchen erstatten der oder dem Beauftragten für kirchliche und religiöse Angelegenheiten alle sechs Jahre, jeweils bis Ende Januar des vierten
 Jahres einer Beitragsperiode Bericht über die Verwendung der kantonalen Beiträge in den Jahren eins und zwei der laufenden sowie den Jahren drei bis
@@ -409,8 +376,7 @@ BSG 152.051
 
 410.111
 
-Art. 30
-Inhalt der Berichte
+Art. 30 Inhalt der Berichte
 1
 Die Landeskirchen äussern sich in ihren Berichten insbesondere zu den folgenden Punkten:
 a
@@ -427,15 +393,11 @@ ihrer Gesamtsituation und den besonderen Herausforderungen.
 Zur Vereinheitlichung der Berichterstattung der drei Landeskirchen kann die
 Direktion für Inneres und Justiz verbindliche Vorgaben erlassen. Sie hört die
 Landeskirchen dazu vorgängig an.
-Art. 31
-Weitere Unterlagen
+Art. 31 Weitere Unterlagen
 1
 Die oder der Beauftragte für kirchliche und religiöse Angelegenheiten kann
 bei den Landeskirchen unter Ansetzung einer angemessenen Frist die Herausgabe weiterer, für die Bewertung der im gesamtgesellschaftlichen Interesse erbrachten Leistungen, nötigen Daten verlangen.
-Art. 32
-
-Beurteilung der Berichte durch die oder den Beauftragten für
-kirchliche und religiöse Angelegenheiten
+Art. 32 Beurteilung der Berichte durch die oder den Beauftragten für kirchliche und religiöse Angelegenheiten
 1
 Die oder der Beauftragte für kirchliche und religiöse Angelegenheiten prüft
 und beurteilt die von den Landeskirchen eingereichten Berichte und Daten.
@@ -453,9 +415,8 @@ für unentgeltliche und ehrenamtliche Tätigkeiten im gesamtgesellschaftlichen I
 
 10
 
-Art. 33
-
-Volumen der anerkannten Leistungen im gesamtgesellschaftlichen Interesse
+Art. 33 Volumen der anerkannten Leistungen im gesamtgesellschaftlichen
+Interesse
 1
 Die oder der Beauftragte für kirchliche und religiöse Angelegenheiten bespricht mit den Landeskirchen die von ihnen jeweils erbrachten und vom
 Kanton insgesamt anerkannten Leistungen im gesamtgesellschaftlichen Interesse, bereinigt anschliessend ihre bzw. seine Beurteilung der Berichte der
@@ -464,10 +425,7 @@ Landeskirchen und unterbreitet das Resultat der Direktion für Inneres und Justi
 
 Können sich die oder der Beauftragte für kirchliche und religiöse Angelegenheiten und die Landeskirchen darüber nicht einigen, führt die Direktion für Inneres und Justiz die Verhandlungen weiter und legt fest, in welchem Umfang und
 in welchem Verhältnis die Leistungen der Landeskirchen als gesamtgesellschaftlich im Sinne von Artikel 31 LKG anerkannt werden.
-Art. 34
-
-Festlegen der Höhe des Beitrags an die Landeskirchen für die
-nächste Beitragsperiode
+Art. 34 Festlegen der Höhe des Beitrags an die Landeskirchen für die nächste Beitragsperiode
 1
 Die oder der Beauftragte für kirchliche und religiöse Angelegenheiten verhandelt mit den Landeskirchen über die Höhe des Beitrags des Kantons nach Artikel 31 Absatz 1 LKG für die folgende Beitragsperiode und unterbreitet das Resultat der Direktion für Inneres und Justiz zur Genehmigung.
 2
@@ -481,10 +439,7 @@ ihren Antrag zur Beitragshöhe an den Regierungsrat.
 Die Landeskirchen erhalten in diesem Fall die Gelegenheit, der Direktion für
 Inneres und Justiz zuhanden des Regierungsrates dazu eine Stellungnahme
 abzugeben.
-Art. 35
-
-Antrag der Direktion für Inneres und Justiz an den Regierungsrat
-zuhanden des Grossen Rats
+Art. 35 Antrag der Direktion für Inneres und Justiz an den Regierungsrat zuhanden des Grossen Rats
 1
 Die Direktion für Inneres und Justiz unterbreitet dem Regierungsrat den Antrag zuhanden des Grossen Rates betreffend Höhe des Beitrags des Kantons
 nach Artikel 31 Absatz 1 LKG.
@@ -508,13 +463,11 @@ die Stellungnahmen der Landeskirchen nach Artikel 34 Absatz 3.
 3
 Der Regierungsrat beschliesst über den Antrag zuhanden des Grossen Rates
 betreffend die Höhe des Beitrags des Kantons nach Artikel 31 Absatz 1 LKG.
-Art. 36
-Festsetzen des Beitrages durch den Grossen Rat
+Art. 36 Festsetzen des Beitrages durch den Grossen Rat
 1
 Der Grosse Rat beschliesst jeweils spätestens in der Wintersession des fünften Jahres einer Beitragsperiode den Kredit für den Beitrag des Kantons an die
 Landeskirchen nach Artikel 31 Absatz 1 LKG.
-Art. 37
-Aufteilung des Beitrages unter den Landeskirchen
+Art. 37 Aufteilung des Beitrages unter den Landeskirchen
 1
 Die Direktion für Inneres und Justiz stellt dem Regierungsrat Antrag, wie der
 vom Grossen Rat beschlossene Beitrag im Sinne von Artikel 33 LKG unter den
@@ -527,8 +480,7 @@ Jahres einer Beitragsperiode den Anteil jeder Landeskirche fest.
 
 Er beschliesst kantonal letztinstanzlich.
 
-Art. 38
-Auszahlung
+Art. 38 Auszahlung
 1
 Der Kanton überweist den Landeskirchen die Beiträge nach Artikel 29 ff LKG
 alljährlich monatlich in zwölf gleichmässigen Tranchen.
@@ -539,9 +491,7 @@ auf ein Wochenende oder einen Feiertag, erfolgt die Zahlung am nächsten
 Arbeitstag.
 
 9 Übergangs- und Schlussbestimmungen
-Art. 39
-
-Festlegen der Beiträge nach Artikel 31 Absatz 1 LKG für die erste
+Art. 39 Festlegen der Beiträge nach Artikel 31 Absatz 1 LKG für die erste
 Beitragsperiode ab 2026
 1
 Die Landeskirchen erstatten ihren Berichte nach Artikel 30 Absatz 1 erstmals
@@ -558,8 +508,7 @@ Im Übrigen richtet sich das Verfahren nach den Artikeln 30 ff.
 
 12
 
-Art. 40
-Übergabe der Personaldaten an die Landeskirchen
+Art. 40 Übergabe der Personaldaten an die Landeskirchen
 1
 Die Landeskirchen erhalten per 1. Januar 2020 von der oder vom Beauftragten für kirchliche und religiöse Angelegenheiten die für die Personaladministration der übernommenen Geistlichen nötigen Personaldaten in elektronischer
 Form und auf Papier.
@@ -568,8 +517,7 @@ Form und auf Papier.
 Alle Personaldaten werden von der oder dem Beauftragten für kirchliche und
 religiöse Angelegenheiten aufbewahrt und fünf Jahre nach der Übergabe der
 Dienstverhältnisse von dieser oder diesem vernichtet (Art. 6 Abs. 3 Personalverordnung vom 18. Mai 2005 (PV)8).
-Art. 41
-Aufhebung von Erlassen
+Art. 41 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
@@ -587,8 +535,7 @@ Verordnung vom 24. April 2013 über das Arbeitsverhältnis der evangelisch-refor
 (Lernvikariatsanstellungsverordnung, LVAV)12);
 Verordnung vom 19. Oktober 1994 über die Entschädigung der Gemeinden für die Registerführung im Kirchenwesen13).
 
-Art. 42
-Vorläufige Weitergeltung von Erlassen
+Art. 42 Vorläufige Weitergeltung von Erlassen
 1
 Die folgenden Erlasse finden nur noch auf die gestützt auf Artikel 38 Absatz 1
 LKG weiterhin vom Kanton angestellten Geistlichen Anwendung und bleiben
@@ -623,8 +570,7 @@ c
 Verordnung vom 10. September 2008 über die Entschädigung für pfarramtliche Funktionen bei Stellvertretungen (Stellvertretungsentschädigungsverordnung, StEV)16).
 2
 Die Aufhebung der in Absatz 1 genannten Verordnungen ist öffentlich zu publizieren.
-Art. 43
-Änderung von Erlassen
+Art. 43 Änderung von Erlassen
 1
 Die folgenden Erlasse werden geändert:
 a
@@ -635,13 +581,13 @@ Verordnung vom 12. März 2008 über die Harmoniniserung amtlicher Register (RegV
 Personalverordnung vom 18. Mai 2005 (PV)18);
 Verordnung vom 5. November 1997 über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft (LKV)19).
 
-Art. 44
-Inkrafttreten
+Art. 44 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2020 in Kraft.
 
 A1 Anhang 1 zu Artikel 18 Absatz 1: Namen der evangelischreformierten Kirchgemeinden
-Art. A1-1 Verwaltungsregion Berner Jura
+Art. A1-1
+Verwaltungsregion Berner Jura
 1
 Der Verwaltungskreis Berner Jura umfasst die folgenden Kirchgemeinden:
 1
@@ -691,7 +637,8 @@ BSG 910.112
 18 * …
 19 Tramelan
 20 Villeret
-Art. A1-2 Verwaltungsregion Seeland
+Art. A1-2
+Verwaltungsregion Seeland
 1
 Der Verwaltungskreis Biel/Bienne umfasst die folgenden Kirchgemeinden:
 1 * Gesamtkirchgemeinde Biel, umfassend die deutschsprachige Kirchgemeinde Biel und die Paroisse française de Bienne
@@ -741,7 +688,7 @@ Radelfingen
 
 410.111
 
-16 * Rapperswil (BE)
+16 * Rapperswil-Wengi
 17 Rüti bei Büren
 18 Schüpfen
 19 Seedorf
@@ -749,8 +696,9 @@ Radelfingen
 21 Täuffelen
 22 Vinelz-Lüscherz
 23 Walperswil-Bühl
-24 Wengi bei Büren
-Art. A1-3 Verwaltungsregion Emmental-Oberaargau
+24 * …
+Art. A1-3
+Verwaltungsregion Emmental-Oberaargau
 1
 Der Verwaltungskreis Oberaargau umfasst die folgenden Kirchgemeinden:
 1
@@ -845,10 +793,11 @@ Utzenstorf
 Wasen im Emmental
 Wynigen
 
-Art. A1-4 Verwaltungsregion Bern-Mittelland
+Art. A1-4
+Verwaltungsregion Bern-Mittelland
 1
 Der Verwaltungskreis Bern-Mittelland umfasst die folgenden Kirchgemeinden: *
-1 * Gesamtkirchgemeinde Bern, umfassend die zwölf Kirchgemeinden Bethlehem, Bümpliz, Paroisse de l'Eglise réformée de Berne, Frieden, Heiliggeist, Johannes, Markus, Matthäus Bern und Bremgarten, Münster, Nydegg, Paulus, Petrus
+1 * Gesamtkirchgemeinde Bern, umfassend die elf Kirchgemeinden BernNord, Bethlehem, Bümpliz, Paroisse de l'Eglise réformée de Berne, Frieden, Heiliggeist, Matthäus Bern und Bremgarten, Münster, Nydegg, Paulus, Petrus
 2 * Bernisch und freiburgisch Ferenbalm
 3 * Bernisch und freiburgisch Kerzers
 4 * Belp, Belpberg und Toffen
@@ -905,7 +854,8 @@ Der Verwaltungskreis Bern-Mittelland umfasst die folgenden Kirchgemeinden: *
 
 18
 
-Art. A1-5 Verwaltungsregion Oberland
+Art. A1-5
+Verwaltungsregion Oberland
 1
 Der Verwaltungskreis Thun umfasst die folgenden Kirchgemeinden:
 1
@@ -1008,7 +958,8 @@ Ringgenberg
 Unterseen
 
 A2 Anhang 2 zu Artikel 18 Absatz 2: Namen der römischkatholischen Kirchgemeinden
-Art. A2-1 Verwaltungsregion Berner Jura
+Art. A2-1
+Verwaltungsregion Berner Jura
 1
 Der Verwaltungskreis Berner Jura umfasst die folgenden Kirchgemeinden:
 1
@@ -1025,7 +976,8 @@ Tavannes
 Tramelan
 Vallon de Saint-Imier
 
-Art. A2-2 Verwaltungsregion Seeland
+Art. A2-2
+Verwaltungsregion Seeland
 1
 Der Verwaltungskreis Biel/Bienne umfasst die folgenden Kirchgemeinden:
 1
@@ -1043,7 +995,8 @@ Seeland-Lyss
 
 20
 
-Art. A2-3 Verwaltungsregion Emmental-Oberaargau
+Art. A2-3
+Verwaltungsregion Emmental-Oberaargau
 1
 Der Verwaltungskreis Oberaargau umfasst die folgende Kirchgemeinde:
 1
@@ -1059,7 +1012,8 @@ Burgdorf
 Utzenstorf
 Langnau im Emmental
 
-Art. A2-4 Verwaltungsregion Bern-Mittelland
+Art. A2-4
+Verwaltungsregion Bern-Mittelland
 1
 Der Verwaltungskreis Bern-Mittelland umfasst die folgenden Kirchgemeinden: *
 1 * Gesamtkirchgemeinde Bern und Umgebung, umfassend die zwölf Kirchgemeinden Dreifaltigkeit, Bern; Sankt Marien, Bern; Bern-West, Bern;
@@ -1070,7 +1024,8 @@ Bruderklaus, Bern; Heiligkreuz, Bern; Guthirt, Ostermundigen; Sankt Martin, Worb
 …
 2
 …*
-Art. A2-5 Verwaltungsregion Oberland
+Art. A2-5
+Verwaltungsregion Oberland
 1
 Der Verwaltungskreis Thun umfasst die folgende Kirchgemeinde:
 1
@@ -1104,7 +1059,8 @@ Oberhasli-Brienz
 
 A3 Anhang 3 zu Artikel 18 Absatz 3: Namen der christkatholischen
 Kirchgemeinden
-Art. A3-1 Christkatholische Kirchgemeinden
+Art. A3-1
+Christkatholische Kirchgemeinden
 1
 Christkatholische Kirchgemeinden sind:
 1
@@ -1893,6 +1849,18 @@ Inkrafttreten
 
 01.01.2023
 
+11.12.2024
+
+01.01.2025
+
+11.12.2024
+
+01.01.2025
+
+11.12.2024
+
+01.01.2025
+
 Element
 Art. A2-4 Abs. 1,
 4
@@ -1922,6 +1890,12 @@ Art. A1-4 Abs. 1,
 Art. A1-4 Abs. 1,
 21
 Art. A2-4 Abs. 1,
+1
+Art. A1-2 Abs. 2,
+16
+Art. A1-2 Abs. 2,
+24
+Art. A1-4 Abs. 1,
 1
 
 Änderung
@@ -1984,6 +1958,18 @@ geändert
 
 22-108
 
+geändert
+
+24-071
+
+aufgehoben
+
+24-071
+
+geändert
+
+24-071
+
 410.111
 
 26
@@ -2016,7 +2002,13 @@ Art. A1-2 Abs. 1,
 9
 Art. A1-2 Abs. 2,
 16
+Art. A1-2 Abs. 2,
+16
+Art. A1-2 Abs. 2,
+24
 Art. A1-4 Abs. 1
+Art. A1-4 Abs. 1,
+1
 Art. A1-4 Abs. 1,
 1
 Art. A1-4 Abs. 1,
@@ -2027,12 +2019,6 @@ Art. A1-4 Abs. 1,
 4
 Art. A1-4 Abs. 1,
 5
-Art. A1-4 Abs. 1,
-6
-Art. A1-4 Abs. 1,
-7
-Art. A1-4 Abs. 1,
-8
 
 Beschluss
 24.04.2019
@@ -2142,6 +2128,22 @@ geändert
 
 19-068
 
+11.12.2024
+
+01.01.2025
+
+geändert
+
+24-071
+
+11.12.2024
+
+01.01.2025
+
+aufgehoben
+
+24-071
+
 06.11.2019
 06.11.2019
 
@@ -2154,29 +2156,13 @@ geändert
 19-068
 19-068
 
-06.11.2019
+11.12.2024
 
-01.01.2020
-
-geändert
-
-19-068
-
-06.11.2019
-
-01.01.2020
+01.01.2025
 
 geändert
 
-19-068
-
-06.11.2019
-
-01.01.2020
-
-geändert
-
-19-068
+24-071
 
 06.11.2019
 
@@ -2212,6 +2198,12 @@ geändert
 
 27
 Element
+Art. A1-4 Abs. 1,
+6
+Art. A1-4 Abs. 1,
+7
+Art. A1-4 Abs. 1,
+8
 Art. A1-4 Abs. 1,
 9
 Art. A1-4 Abs. 1,
@@ -2252,12 +2244,6 @@ Art. A1-4 Abs. 1,
 25
 Art. A1-4 Abs. 1,
 26
-Art. A1-4 Abs. 1,
-27
-Art. A1-4 Abs. 1,
-28
-Art. A1-4 Abs. 1,
-29
 
 410.111
 Beschluss
@@ -2270,6 +2256,30 @@ Inkrafttreten
 geändert
 
 BAG-Fundstelle
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
 19-068
 
 06.11.2019
@@ -2424,32 +2434,14 @@ eingefügt
 
 19-068
 
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
 410.111
 Element
+Art. A1-4 Abs. 1,
+27
+Art. A1-4 Abs. 1,
+28
+Art. A1-4 Abs. 1,
+29
 Art. A1-4 Abs. 1,
 30
 Art. A1-4 Abs. 1,
@@ -2490,13 +2482,6 @@ Art. A1-5 Abs. 1,
 Art. A1-5 Abs. 1,
 14
 Art. A1-5 Abs. 2
-Art. A1-5 Abs. 3,
-2
-Art. A1-5 Abs. 3,
-5
-Art. A2-4 Abs. 1
-Art. A2-4 Abs. 1,
-1
 
 28
 Beschluss
@@ -2640,6 +2625,30 @@ eingefügt
 19-068
 
 06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
 06.11.2019
 
 01.01.2020
@@ -2660,39 +2669,22 @@ eingefügt
 19-068
 
 06.11.2019
-06.11.2019
-
-01.01.2020
-01.01.2020
-
-aufgehoben
-geändert
-
-19-068
-19-068
-
-06.11.2019
 
 01.01.2020
 
 aufgehoben
 
-19-068
-
-06.11.2019
-06.11.2019
-
-01.01.2020
-01.01.2020
-
-geändert
-geändert
-
-19-068
 19-068
 
 29
 Element
+Art. A1-5 Abs. 3,
+2
+Art. A1-5 Abs. 3,
+5
+Art. A2-4 Abs. 1
+Art. A2-4 Abs. 1,
+1
 Art. A2-4 Abs. 1,
 1
 Art. A2-4 Abs. 1,
@@ -2724,15 +2716,43 @@ Art. A3-1 Abs. 1,
 
 410.111
 Beschluss
-23.11.2022
+06.11.2019
 
 Inkrafttreten
-01.01.2023
+01.01.2020
 
 Änderung
 geändert
 
 BAG-Fundstelle
+19-068
+
+06.11.2019
+
+01.01.2020
+
+aufgehoben
+
+19-068
+
+06.11.2019
+06.11.2019
+
+01.01.2020
+01.01.2020
+
+geändert
+geändert
+
+19-068
+19-068
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
 22-108
 
 06.11.2019
