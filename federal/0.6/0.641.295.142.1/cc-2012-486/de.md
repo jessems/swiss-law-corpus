@@ -4,8 +4,8 @@ sr: "0.641.295.142.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/486"
 title: "Vereinbarung vom 12. Juli 2012 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein zum Vertrag betreffend die Mehrwertsteuer im Fürstentum Liechtenstein (mit Anlagen)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2012-486-20220101-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2012-486-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 12. Juli 2012
 
 In Kraft getreten durch Notenaustausch am 17. August 2012
 
-(Stand am 1. Januar 2022)
+(Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung des Fürstentums Liechtenstein,
 
@@ -111,7 +111,7 @@ Dabei:
 
 <sup>(4)</sup> Die Vertragsstaaten verpflichten sich, die Übermittlung, den Empfang und die Weitergabe von Daten zu verzeichnen und die übermittelten Daten durch angemessene technische und organisatorische Massnahmen gegen unbefugtes Bearbeiten zu schützen. Die für den Datenschutz zuständigen Behörden der beiden Vertragsstaaten überprüfen die Bearbeitung der übermittelten Daten.
 
-<sup>(5)</sup> Der betroffenen Person ist auf Anfrage über die zu ihrer Person vorhandenen Daten sowie über den vorgesehenen Verwendungszweck Auskunft zu erteilen. Die Steuerverwaltungen der beiden Vertragsstaaten sowie die Eidgenössische Zollverwaltung[^11] können die Auskunft verweigern, einschränken oder aufschieben, soweit es wegen überwiegender öffentlicher Interessen erforderlich ist oder wenn die Auskunft den Zweck einer Strafuntersuchung oder eines anderen Untersuchungsverfahrens in Frage stellt. Die Auskunft wird durch die Steuerverwaltungen der beiden Vertragsstaaten sowie durch die Eidgenössische Zollverwaltung[^12] erteilt, sobald der Grund für die Verweigerung, Einschränkung oder Aufschiebung einer Auskunft weggefallen ist, ausser dies ist unmöglich oder nur mit einem unverhältnismässigen Aufwand möglich.[^13]
+<sup>(5)</sup> Der betroffenen Person ist auf Anfrage über die zu ihrer Person vorhandenen <br>Daten sowie über den vorgesehenen Verwendungszweck Auskunft zu erteilen. Die Steuerverwaltungen der beiden Vertragsstaaten sowie die Eidgenössische Zollverwaltung[^11] können die Auskunft verweigern, einschränken oder aufschieben, soweit es wegen überwiegender öffentlicher Interessen erforderlich ist oder wenn die Auskunft den Zweck einer Strafuntersuchung oder eines anderen Untersuchungsverfahrens in Frage stellt. Die Auskunft wird durch die Steuerverwaltungen der beiden Vertragsstaaten sowie durch die Eidgenössische Zollverwaltung[^12] erteilt, sobald der Grund für die Verweigerung, Einschränkung oder Aufschiebung einer Auskunft weggefallen ist, ausser dies ist unmöglich oder nur mit einem unverhältnismässigen Aufwand möglich.[^13]
 
 ###### Art. 12[^14] Rechtsprechung durch das Bundesgericht
 
@@ -152,7 +152,7 @@ Anlage I
 
 # Massgebende schweizerische Mehrwertsteuergesetzgebung
 
-Artikel 1 Absätze 1, 2 Buchstaben a und b und 3, Artikel 3, die Artikel 5–14, Artikel 15 Absätze 1, 2, 4 und 5, die Artikel 16 und 17, Artikel 18 Absätze 1 und 2 Buchstaben a, b und d–l, die Artikel 19 und 20, Artikel 21 Absatz 1, Absatz 2 Ziffern 1–24 und 26–30 sowie Absätze 3–7, die Artikel 22 und 23, Artikel 24 Absätze 1–5 und Absatz 6 Buchstaben a–c, die Artikel 24*a*–36, Artikel 37 Absätze 1, 2, 3 erster Satz, 4 und 5, die Artikel 38–49, Artikel 63, die Artikel 107 und 108, Artikel 112 Absätze 1, 2 erster Satzteil und 3, die Artikel 113–115*a* sowie Artikel 116 Absatz 2 des Bundesgesetzes vom 12. Juni 2009[^16] über die Mehrwertsteuer einschliesslich der gestützt darauf erlassenen Ausführungsverordnungen.
+Artikel 1 Absätze 1, 2 Buchstaben a und b und 3, Artikel 3, die Artikel 5–14, Artikel 15 Absätze 1, 2, 4–5, die Artikel 16 und 17, Artikel 18 Absätze 1, 2 Buchstaben a, b und d–l und 3, die Artikel 19–20*a*, Artikel 21 Absatz 1, Absatz 2 Ziffern 2–24 und 26–31 sowie Absätze 3–7, die Artikel 22 und 23, Artikel 24 Absätze 1–5 und Absatz 6 Buchstaben a–c, die Artikel 24*a*–36, Artikel 37 Absätze 1, 2, 3 erster Satz, 4 und 5, die Artikel 38–49, Artikel 63, die Artikel 107 und 108, Artikel 112 Absätze 1, 2 erster Satzteil und 3, die Artikel 113–115*b*sowie Artikel 116 Absatz 2 des Bundesgesetzes vom 12. Juni 2009[^16] über die Mehrwertsteuer einschliesslich der gestützt darauf erlassenen Ausführungsverordnungen.
 
 Anlage II
 

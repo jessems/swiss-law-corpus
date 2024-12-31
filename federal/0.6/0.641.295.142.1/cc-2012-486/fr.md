@@ -4,14 +4,14 @@ sr: "0.641.295.142.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/486"
 title: "Accord du 12 juillet 2012 entre la Confédération suisse et la Principauté de Liechtenstein concernant le Traité relatif à la taxe sur la valeur ajoutée dans la Principauté de Liechtenstein (avec appendices)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-486-20220101-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-486-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.641.295.142.1
 
-RO **2012** 4147
+<sup></sup>RO **2012** 4147
 
 Traduction
 
@@ -19,7 +19,7 @@ Accord<br>entre la Confédération suisse et la Principauté de Liechtenstein co
 
 Conclu le 12 juillet 2012<br>Entré en vigueur par échange de notes le 17 août 2012
 
-(Etat le 1<sup>er</sup> janvier 2022)
+(État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse <br>et <br>le Gouvernement de la Principauté de Liechtenstein,
 
@@ -150,7 +150,7 @@ Appendice I
 
 # Droit suisse régissant la TVA déterminant
 
-Les art. 1, al. 1, 2, let. a et b, et 3; art. 3; art. 5 à 14; art. 15, al. 1, 2, 4 et 5; art. 16 et 17; art. 18, al. 1, 2, let. a, b et d à l; art. 19 et 20; art. 21, al. 1, 2, ch. 1 à 24 et 26 à 30, et al. 3 à 7; art. 22 et 23; art. 24, al. 1 à 5, 6, let. a à c; art. 24*a* à 36; art. 37, al. 1, 2, 3, 1<sup>re</sup> phrase, 4 et 5; art. 38 à 49; art. 63; art. 107 et 108; art. 112, al. 1, 2, 1<sup>re</sup> partie de phrase, et 3; art. 113 à 115*a*; art. 116, al. 2 de la loi du 12 juin 2009 sur la TVA[^16], y compris les ordonnances d’exécution y relatives.
+Les art. 1, al. 1, 2, let. a et b, et 3; art. 3; art. 5 à 14; art. 15, al. 1, 2 et 4 à 5; art. 16 et 17; art. 18, al. 1, 2, let. a, b et d à l et al. 3; art. 19 à 20*a*; art. 21, al. 1, 2, ch. 2 à 24 et 26 à 31, et al. 3 à 7; art. 22 et 23; art. 24, al. 1 à 5, 6, let. a à c; art. 24*a* à 36; art. 37, al. 1, 2, 3, 1<sup>re</sup> phrase, 4 et 5; art. 38 à 49; art. 63; art. 107 et 108; art. 112, al. 1, 2, 1<sup>re</sup> partie de phrase, et 3; art. 113 à 115*b*; art. 116, al. 2 de la loi du 12 juin 2009 sur la TVA[^16], y compris les ordonnances d’exécution y relatives.
 
 Appendice II
 
