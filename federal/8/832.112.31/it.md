@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20240701/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20240701-it-xml-9.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sulle prestazioni dell’assicurazione obbligatoria<br>dell
 
 (Ordinanza sulle prestazioni, OPre)[^1]
 
-del 29 settembre 1995 (Stato 1° luglio 2024)
+del 29 settembre 1995 (Stato 1° gennaio 2025)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -459,7 +459,7 @@ L’assicurazione assume i costi delle prestazioni della psicoterapia praticata 
 
 <sup>3</sup> Se la psicoterapia per le prestazioni di cui al capoverso 1 lettera a deve proseguire dopo 30 sedute, si applica per analogia la procedura di cui all’articolo 3*b*. Il rapporto con la proposta di proseguire la psicoterapia è presentato dal medico prescrivente.[^101]
 
-<sup>3</sup> <sup>bis</sup> In caso di psicoterapia praticata da psicologi su prescrizione di un medico con un titolo di perfezionamento federale o estero riconosciuto in medicina interna generale o in pediatria, è necessario allegare al rapporto di cui al capoverso 3 una valutazione del caso da parte di uno specialista in possesso di un titolo di perfezionamento in psichiatria e psicoterapia o in psichiatria e psicoterapia infantile e adolescenziale.[^102]
+<sup>3bis</sup> In caso di psicoterapia praticata da psicologi su prescrizione di un medico con un titolo di perfezionamento federale o estero riconosciuto in medicina interna generale o in pediatria, è necessario allegare al rapporto di cui al capoverso 3 una valutazione del caso da parte di uno specialista in possesso di un titolo di perfezionamento in psichiatria e psicoterapia o in psichiatria e psicoterapia infantile e adolescenziale.[^102]
 
 <sup>4</sup> Per le prestazioni di cui al capoverso 1 lettera b l’assicurazione assume al massimo i costi di 10 sedute d’accertamento e di terapia.
 
@@ -528,7 +528,7 @@ L’assicurazione assume i costi delle misure di medicina preventiva seguenti (a
 | m.[^117] Vaccinazione contro la rabbia | Vaccinazione in seguito a esposizione a un animale affetto, o sospettato di essere affetto, dalla rabbia secondo il Calendario vaccinale 2024. Se effettuato per motivi professionali, i costi non sono assunti dall’assicurazione. |
 | n.[^118] Vaccinazione contro la COVID‑19 | Secondo il Calendario vaccinale 2024 e secondo la raccomandazione di vaccinazione dell’UFSP e della CFV anti-COVID‑19 del 2 ottobre 2023[^119]:– per le persone particolarmente a rischio a partire dai 16 anni; – per le persone a partire dai 65 anni; – per le donne incinte; e – per le persone a partire dai 6 mesi con immunodeficienza grave. Sono assunti unicamente i costi della vaccinazione effettuata con vaccini omologati per il relativo gruppo d’età e la relativa indicazione. |
 | o.[^120] Vaccinazione contro l’herpes zoster | Con il vaccino a subunità adiuvato. Per gruppi d’età e gruppi a rischio secondo il Calendario vaccinale 2024. |
-| p.[^121] Vaccinazione contro mpox | Per persone con un elevato rischio di esposizione secondo il documento «Quadro analitico e raccomandazioni per la vaccinazione contro il vaiolo delle scimmie» dell’UFSP e della CFV del 1° settembre 2022[^122]. Se effettuata per motivi professionali, i costi non sono assunti dall’assicurazione. Per la vaccinazione, compreso il vaccino, viene concordato un rimborso forfettario. L’assunzione dei costi è in fase di valutazione fino al 31 dicembre 2024. |
+| p.[^121] Vaccinazione contro mpox | Per persone con un elevato rischio di esposizione secondo il documento «Quadro analitico e raccomandazioni per la vaccinazione contro il vaiolo delle scimmie» dell’UFSP e della CFV del 1° settembre 2022[^122]. Se effettuata per motivi professionali, i costi non sono assunti dall’assicurazione. Per la vaccinazione, compreso il vaccino, viene concordato un rimborso forfettario. L’assunzione dei costi è in fase di valutazione fino al 31 dicembre 2025. |
 | q.[^123] Vaccinazione contro i rotavirus | Secondo il Calendario vaccinale 2024. |
 
 <sup>2</sup>
@@ -590,7 +590,7 @@ L’assicurazione assume i costi delle seguenti misure per l’individuazione pr
 | a.[^160] Screening di: fenilchetonuria, galattosemia, deficit in biotinidasi, sindrome adrenogenitale, ipotiroidismo congenito, carenza di acil-CoA deidrogenasi a catena media (MCAD), fibrosi cistica, aciduria glutarica di tipo 1, malattia delle urine a sciroppo d’acero, gravi deficienze immunitarie congenite, atrofia muscolare spinale. | Per i neonati. Analisi di laboratorio secondo l’Elenco delle analisi. |
 | b.[^161] Esame ginecologico preventivo, compreso lo striscio | I primi due esami, compreso lo striscio (in particolare test di Papanicolau per l’individuazione precoce del carcinoma della cervice, citologia in strato sottile per l’individuazione precoce del carcinoma della cervice con metodi ThinPrep oppure Autocyte Prep/SurePath), con frequenza annuale, successivamente ogni tre anni. Questa frequenza è valevole se i risultati sono normali, altrimenti frequenza degli esami secondo la valutazione clinica. Il test per il virus del papilloma umano nello screening della cervice è escluso dall’assunzione dei costi. |
 | c.[^162] Mammografia di diagnosi precoce | Dal compimento dei 50 anni, ogni due anni. Nell’ambito di un programma di diagnosi precoce del cancro del seno secondo l’ordinanza del 23 giugno 1999[^163] sulla garanzia della qualità dei programmi di diagnosi precoce del cancro del seno mediante mammografia. Per questa prestazione non è riscossa nessuna franchigia. |
-| d.[^164] Individuazione precoce del carcinoma del colon | Persone di età compresa tra i 50 e i 69 anni. Metodi d’esame:– identificazione di sangue occulto nelle feci, ogni due anni, analisi di laboratorio secondo l’elenco delle analisi (EA), colonoscopia in caso di esito positivo oppure– colonoscopia, ogni dieci anni. Se l’esame si svolge nel quadro dei programmi nei Cantoni di Basilea Campagna, Basilea Città, Berna, Friburgo, Ginevra, dei Grigioni, del Giura, di Lucerna, Neuchâtel, San Gallo, del Ticino, di Uri, Vaud o del Vallese, per la prestazione non è riscossa nessuna franchigia. |
+| d.[^164] Individuazione precoce del carcinoma del colon | Persone di età compresa tra i 50 e i 69 anni. Metodi d’esame:– identificazione di sangue occulto nelle feci, ogni due anni, analisi di laboratorio secondo l’elenco delle analisi (EA), colonoscopia in caso di esito positivo oppure– colonoscopia, ogni dieci anni. Se l’esame si svolge nel quadro dei programmi nei Cantoni di Basilea Campagna, Basilea Città, Berna, Friburgo, Ginevra, dei Grigioni, del Giura, di Lucerna, Neuchâtel, San Gallo, Soletta, del Ticino, di Uri, Vaud o del Vallese, per la prestazione non è riscossa nessuna franchigia. |
 
 ## Capitolo 4: Prestazioni specifiche di maternità
 
@@ -776,7 +776,7 @@ Sono infermità congenite ai sensi del capoverso 1:
 - 26. macroglossia e microglossia congenite, per quanto sia necessaria un’operazione della lingua;
 - 27. cisti e tumori congeniti della lingua;
 - 28.[^197] affezioni congenite delle ghiandole salivari e dei loro canali escretori (fistole, stenosi, cisti, tumori, ectasie e ipo- o aplasie di tutte le grandi ghiandole salivari importanti);
-- [tab] 28*a*.[^198]ritenzione o anchilosi congenita di denti se sono colpiti diversi molari oppure almeno due premolari o molari contigui della seconda dentizione (esclusi i denti del giudizio); l’assenza di abbozzi (esclusi i denti del giudizio) è equiparata alla ritenzione e all’anchilosi dei denti;
+- 28*a*.[^198] ritenzione o anchilosi congenita di denti se sono colpiti diversi molari oppure almeno due premolari o molari contigui della seconda dentizione (esclusi i denti del giudizio); l’assenza di abbozzi (esclusi i denti del giudizio) è equiparata alla ritenzione e all’anchilosi dei denti;
 - 29. cisti congenite del collo, fistole e fessure cervicali congenite e tumori congeniti (cartilagine di Reichert);
 - 30. emangioma cavernoso o tuberoso;
 - 31. linfangioma congenito, se è necessaria un’operazione;
@@ -918,9 +918,9 @@ Un medicamento è ammesso nell’elenco delle specialità se:[^220]
 Una domanda di ammissione nell’elenco delle specialità deve contenere in particolare:
 
 - a.[^225] per le domande di cui all’articolo 31 capoverso 1 lettere a e c, fatta eccezione per le domande di cui all’articolo 69*a* capoverso 2 OAMal, il preavviso di Swissmedic in cui si comunicano la prevista omologazione e i dati concernenti le indicazioni e i dosaggi da omologare nonché, se già disponibili, anche la decisione di omologazione e il relativo attestato di Swissmedic nonché l’informazione professionale definitiva;
-- [tab] a<sup>bis</sup>.[^226] per le domande di cui all’articolo 31 capoverso 2, la decisione di omologazione e il relativo attestato di Swissmedic nonché l’informazione professionale<sup>[^227]</sup> definitiva e l’attestato di omologazione di Swissmedic presentato in tempo utile prima dell’adeguamento dell’elenco delle specialità;
+- a<sup>bis</sup>.[^226] per le domande di cui all’articolo 31 capoverso 2, la decisione di omologazione e il relativo attestato di Swissmedic nonché l’informazione professionale<sup>[^227]</sup> definitiva e l’attestato di omologazione di Swissmedic presentato in tempo utile prima dell’adeguamento dell’elenco delle specialità;
 - b. l’informazione professionale fornita a Swissmedic;
-- [tab] b<sup>bis</sup>.[^228] in caso di preparati originali protetti da un brevetto: i numeri dei brevetti e i certificati protettivi complementari con la data di scadenza;
+- b<sup>bis</sup>.[^228] in caso di preparati originali protetti da un brevetto: i numeri dei brevetti e i certificati protettivi complementari con la data di scadenza;
 - c.[^229] se il medicamento è già omologato all’estero, le informazioni approvate all’estero;
 - d. il riassunto della documentazione clinica inoltrato a Swissmedic;
 - e. gli studi clinici più importanti;
@@ -944,7 +944,7 @@ Previa consultazione della Commissione federale dei medicamenti (CFM), l’UFSP 
 Senza consultare la CFM, l’UFSP decide in merito alle:
 
 - a.[^235] domande di ammissione di nuove forme galeniche di medicamenti che figurano già nell’elenco delle specialità, all’interno delle indicazioni esistenti;
-- [tab] a<sup>bis</sup>.[^236] domande di ammissione di nuove dimensioni della confezione[^237] o di nuovi dosaggi di medicamenti che figurano già nell’elenco delle specialità, all’interno delle indicazioni esistenti;
+- a<sup>bis</sup>.[^236] domande di ammissione di nuove dimensioni della confezione[^237] o di nuovi dosaggi di medicamenti che figurano già nell’elenco delle specialità, all’interno delle indicazioni esistenti;
 - b.[^238] domande di ammissione dei medicamenti per cui è stata presentata una domanda presso Swissmedic secondo l’articolo 12 della legge del 15 dicembre 2000[^239] sugli agenti terapeutici (LATer) e il cui preparato originale figura già nell’elenco delle specialità;
 - c. domande di ammissione di medicamenti in co-marketing il cui preparato di base figura già nell’elenco delle specialità.
 
@@ -1576,309 +1576,309 @@ Allegato 4
 
 # Elenco dei medicamenti con tariffa (EMT)[^351]
 
-[^1]: Nuovo testo giusta il n. I dellʼO del DFI del 7 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3670).
+[^1]: Nuovo testo giusta la cifra I dellʼO del DFI del 7 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3670).
 [^2]: RS 832.102
-[^3]: Nuovo testo giusta il n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^4]: Nuovo testo giusta il n. I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
-[^5]: Nuovo testo giusta il n. I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° lug. 2020 (RU 2020 529).
+[^3]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^4]: Nuovo testo giusta la cifra I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
+[^5]: Nuovo testo giusta la cifra I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° lug. 2020 (RU 2020 529).
 [^6]: www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Prestazioni mediche
-[^7]: Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
-[^8]: Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
-[^9]: Introdotto dal n. I dellʼO del DFI del 3 lug. 2006 (RU 2006 2957). Abrogato dal n. I dellʼO del DFI del 5 giu. 2009, con effetto dal 1° lug. 2009 (RU 2009 2821).
-[^10]: Introdotto dal n. I dellʼO del DFI del 3 lug. 2006 (RU 2006 2957). Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
-[^11]: Introdotto dal n. I dellʼO del DFI del 7 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2361).
-[^12]: Introdotto dal n. I dellʼO del DFI del 3 lug. 2006 (RU 2006 2957). Nuovo testo giusta il n. I dellʼO del DFI del 7 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2361 2837).
+[^7]: Nuovo testo giusta la cifra I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
+[^8]: Nuovo testo giusta la cifra I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
+[^9]: Introdotto dalla cifra I dellʼO del DFI del 3 lug. 2006 (RU 2006 2957). Abrogato dalla cifra I dellʼO del DFI del 5 giu. 2009, con effetto dal 1° lug. 2009 (RU 2009 2821).
+[^10]: Introdotto dalla cifra I dellʼO del DFI del 3 lug. 2006 (RU 2006 2957). Nuovo testo giusta la cifra I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
+[^11]: Introdotto dalla cifra I dellʼO del DFI del 7 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2361).
+[^12]: Introdotto dalla cifra I dellʼO del DFI del 3 lug. 2006 (RU 2006 2957). Nuovo testo giusta la cifra I dellʼO del DFI del 7 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2361 2837).
 [^13]: www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Prestazione mediche > Allegato 1a dell’OPre
-[^14]: Introdotto dal n. I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° lug. 2020 (RU 2020 529).
-[^15]: Introdotto dal n. I dellʼO del DFI del 3 lug. 2006 (RU 2006 2957). Abrogato dal n. I dellʼO del DFI del 5 giu. 2009, con effetto dal 1° lug. 2009 (RU 2009 2821).
-[^16]: Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
-[^17]: Nuovo testo giusta il n. I dellʼO del DFI del 17 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5283).
-[^18]: Nuovo testo giusta il n. I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
-[^19]: Nuovo testo giusta lʼall. 6 n. II 5 dellʼO del 21 set. 2018 sui medicamenti, in vigore dal 1° gen. 2019 (RU 2018 3577).
-[^20]: Nuovo testo giusta il n. I dellʼO del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1931).
-[^21]: Nuovo testo giusta il n. I dellʼO del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1931).
-[^22]: Nuova espr. giusta il n. I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^23]: Nuovo testo giusta il n. I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
-[^24]: Nuovo testo giusta il n. I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
-[^25]: Introdotta dal n. I dellʼO del DFI del 10 lug. 2000 (RU 2000 2546). Nuovo testo giusta il n. I dellʼO del DFI del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1925).
-[^26]: Introdotta dal n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
-[^27]: Introdotta dal n. I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
-[^28]: Nuovo testo giusta il n. I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
-[^29]: Introdotta dal n. I dellʼO del DFI del 16 giu. 2017, in vigore dal 1° ago. 2017 (RU 2017 3689).
-[^30]: Nuovo testo giusta il n. I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
+[^14]: Introdotto dalla cifra I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° lug. 2020 (RU 2020 529).
+[^15]: Introdotto dalla cifra I dellʼO del DFI del 3 lug. 2006 (RU 2006 2957). Abrogato dalla cifra I dellʼO del DFI del 5 giu. 2009, con effetto dal 1° lug. 2009 (RU 2009 2821).
+[^16]: Nuovo testo giusta la cifra I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
+[^17]: Nuovo testo giusta la cifra I dellʼO del DFI del 17 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5283).
+[^18]: Nuovo testo giusta la cifra I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
+[^19]: Nuovo testo giusta lʼall. 6 cifra II 5 dellʼO del 21 set. 2018 sui medicamenti, in vigore dal 1° gen. 2019 (RU 2018 3577).
+[^20]: Nuovo testo giusta la cifra I dellʼO del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1931).
+[^21]: Nuovo testo giusta la cifra I dellʼO del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1931).
+[^22]: Nuova espr. giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^23]: Nuovo testo giusta la cifra I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
+[^24]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
+[^25]: Introdotta dalla cifra I dellʼO del DFI del 10 lug. 2000 (RU 2000 2546). Nuovo testo giusta la cifra I dellʼO del DFI del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1925).
+[^26]: Introdotta dalla cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
+[^27]: Introdotta dalla cifra I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
+[^28]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
+[^29]: Introdotta dalla cifra I dellʼO del DFI del 16 giu. 2017, in vigore dal 1° ago. 2017 (RU 2017 3689).
+[^30]: Nuovo testo giusta la cifra I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
 [^31]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif (disponibile in tedesco e francese).
 [^32]: Il doc. può essere consultato allʼindirizzo: www.ufsp.admin.ch/rif (in tedesco e francese).
-[^33]: Nuovo testo giusta il n. I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
+[^33]: Nuovo testo giusta la cifra I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
 [^34]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif (disponibile in tedesco e francese).
-[^35]: Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 392).
+[^35]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 392).
 [^36]: Il doc. può essere consultato al seguente indirizzo www.ufsp.admin.ch/rif (disponibile in tedesco e francese)
 [^37]: Il doc. può essere consultato allʼindirizzo: www.ufsp.admin.ch/rif (in tedesco e francese).
-[^38]: Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
-[^39]: Nuovo testo giusta il n. I dellʼO del DFI del 1° dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 885).
-[^40]: Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
-[^41]: Introdotto dal n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
-[^42]: Introdotto dal n. I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta il n. I dellʼO del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2539).
-[^43]: Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
-[^44]: Introdotto dal n. I dellʼO del DFI del 9 dic. 2002 (RU 2002 4253). Nuovo testo giusta il n. I dellʼO del DFI del 10 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6493).
+[^38]: Nuovo testo giusta la cifra I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
+[^39]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 885).
+[^40]: Nuovo testo giusta la cifra I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
+[^41]: Introdotto dalla cifra I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
+[^42]: Introdotto dalla cifra I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta la cifra I dellʼO del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2539).
+[^43]: Nuovo testo giusta la cifra I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
+[^44]: Introdotto dalla cifra I dellʼO del DFI del 9 dic. 2002 (RU 2002 4253). Nuovo testo giusta la cifra I dellʼO del DFI del 10 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6493).
 [^45]: RS 831.20
-[^46]: Introdotto dal n. I dellʼO del DFI del 10 dic. 2008 (RU 2008 6493). Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
-[^47]: Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
-[^48]: Nuovo testo giusta il n. I dellʼO del DFI del 13 dic. 1996, in vigore dal 1° gen. 1997 (RU 1997 564).
-[^49]: Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
-[^50]: Introdotto dal n. I dellʼO del DFI del 9 dic. 2002 (RU 2002 4253). Nuovo testo giusta il n. I dellʼO del DFI del 10 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6493).
+[^46]: Introdotto dalla cifra I dellʼO del DFI del 10 dic. 2008 (RU 2008 6493). Nuovo testo giusta la cifra I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
+[^47]: Nuovo testo giusta la cifra I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
+[^48]: Nuovo testo giusta la cifra I dellʼO del DFI del 13 dic. 1996, in vigore dal 1° gen. 1997 (RU 1997 564).
+[^49]: Nuovo testo giusta la cifra I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
+[^50]: Introdotto dalla cifra I dellʼO del DFI del 9 dic. 2002 (RU 2002 4253). Nuovo testo giusta la cifra I dellʼO del DFI del 10 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6493).
 [^51]: RS 831.20
-[^52]: Introdotto dal n. I dellʼO del DFI del 10 dic. 2008 (RU 2008 6493). Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
-[^53]: Nuovo testo giusta il n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
-[^54]: Nuovo testo giusta il n. I dellʼO del DFI dell’8 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 221).
+[^52]: Introdotto dalla cifra I dellʼO del DFI del 10 dic. 2008 (RU 2008 6493). Nuovo testo giusta la cifra I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
+[^53]: Nuovo testo giusta la cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
+[^54]: Nuovo testo giusta la cifra I dellʼO del DFI dell’8 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 221).
 [^55]: RS 832.10
-[^56]: Nuovo testo giusta il n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 RU 2009 3527 6849 n. I).
-[^57]: Nuovo testo giusta il n. I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5769).
-[^58]: Nuovo testo giusta il n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
-[^59]: Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
-[^60]: Introdotto dal n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
-[^61]: Nuovo testo giusta il n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
-[^62]: Introdotto dal n. I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5769).
-[^63]: Introdotto dal n. I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5769).
-[^64]: Nuovo testo giusta il n. I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5769).
-[^65]: Introdotto dal n. I dellʼO del DFI del 20 dic. 2006 (RU 2006 5769). Nuovo testo giusta il n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
-[^66]: Introdotto dal n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
-[^67]: Introdotto dal n. I dellʼO del DFI del 3 lug. 1997 (RU 1997 2039). Nuovo testo giusta il n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
-[^68]: Introdotto dal n. I dellʼO del DFI dell’8 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 221).
-[^69]: Introdotto dal n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
-[^70]: Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
-[^71]: Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
-[^72]: Introdotto dal n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849).
+[^56]: Nuovo testo giusta la cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 RU 2009 3527 6849 n. I).
+[^57]: Nuovo testo giusta la cifra I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5769).
+[^58]: Nuovo testo giusta la cifra I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
+[^59]: Nuovo testo giusta la cifra I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
+[^60]: Introdotto dalla cifra I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
+[^61]: Nuovo testo giusta la cifra I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
+[^62]: Introdotto dalla cifra I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5769).
+[^63]: Introdotto dalla cifra I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5769).
+[^64]: Nuovo testo giusta la cifra I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5769).
+[^65]: Introdotto dalla cifra I dellʼO del DFI del 20 dic. 2006 (RU 2006 5769). Nuovo testo giusta la cifra I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
+[^66]: Introdotto dalla cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
+[^67]: Introdotto dalla cifra I dellʼO del DFI del 3 lug. 1997 (RU 1997 2039). Nuovo testo giusta la cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
+[^68]: Introdotto dalla cifra I dellʼO del DFI dell’8 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 221).
+[^69]: Introdotto dalla cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
+[^70]: Nuovo testo giusta la cifra I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
+[^71]: Nuovo testo giusta la cifra I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
+[^72]: Introdotto dalla cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849).
 [^73]: RS 832.10
-[^74]: Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
+[^74]: Nuovo testo giusta la cifra I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
 [^75]: RS 832.10
-[^76]: Nuovo testo giusta il n. I dellʼO del DFI dell’8 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 221).
-[^77]: Nuovo testo giusta il n. I dellʼO del DFI dell’8 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 221).
-[^78]: Introdotto dal n. I dellʼO del DFI del 3 lug. 1997 (RU 1997 2039). Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145). Vedi anche la disp. fin. mod. 2 lug. 2019 alla fine del presente testo.
-[^79]: Introdotto dal n. I dellʼO del DFI dell’8 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 221).
+[^76]: Nuovo testo giusta la cifra I dellʼO del DFI dell’8 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 221).
+[^77]: Nuovo testo giusta la cifra I dellʼO del DFI dell’8 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 221).
+[^78]: Introdotto dalla cifra I dellʼO del DFI del 3 lug. 1997 (RU 1997 2039). Nuovo testo giusta la cifra I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145). Vedi anche la disp. fin. mod. 2 lug. 2019 alla fine del presente testo.
+[^79]: Introdotto dalla cifra I dellʼO del DFI dell’8 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 221).
 [^80]: RS 832.10
-[^81]: Introdotto dal n. I dellʼO del DFI dell’8 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 221).
-[^82]: Introdotto dal n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
-[^83]: Introdotto dal n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
+[^81]: Introdotto dalla cifra I dellʼO del DFI dell’8 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 221).
+[^82]: Introdotto dalla cifra I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
+[^83]: Introdotto dalla cifra I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
 [^84]: RS 832.10
-[^85]: Nuovo testo giusta il n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
-[^86]: Introdotto dal n. I dellʼO del DFI del 18 set. lug. 1997 (RU 1997 2436). Abrogato dal n. I dellʼO del DFI del 24 giu. 2009, con effetto dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
-[^87]: Introdotta dal n. I dellʼO del DFI del 13 dic. 1996, in vigore dal 1° lug. 1997 (RU 1997 564).
+[^85]: Nuovo testo giusta la cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
+[^86]: Introdotto dalla cifra I dellʼO del DFI del 18 set. lug. 1997 (RU 1997 2436). Abrogato dalla cifra I dellʼO del DFI del 24 giu. 2009, con effetto dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
+[^87]: Introdotta dalla cifra I dellʼO del DFI del 13 dic. 1996, in vigore dal 1° lug. 1997 (RU 1997 564).
 [^88]: Originario art. 9a.
-[^89]: Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
-[^90]: Nuovo testo giusta il n. I dellʼO del DFI del 18 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999 528).
-[^91]: Nuovo testo giusta il n. I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807). Correzione del 24. gen. 2024 (RU 2024 36).
-[^92]: Introdotta dal n. I dellʼO del DFI del 6 dic. 2013, in vigore dal 1° gen. 2014 (RU 2013 5329).
-[^93]: Introdotta dal n. I dellʼO del DFI del 18 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999 528).
-[^94]: Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2002, in vigore dal 1° gen. 2003 (RU 2002 4253).
-[^95]: Nuovo testo giusta il n. I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 519).
-[^96]: Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
-[^97]: Nuovo testo giusta il n. I dellʼO del DFI del 20 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2537).
-[^98]: Introdotta dal n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° lug. 2017 (RU 2016 4933).
-[^99]: Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
-[^100]: Introdotto dal n. I dellʼO del DFI del 19 mar. 2021 (RU 2021 189). Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° lug. 2022 (RU 2021 440). Vedi anche la disp. trans. di detta mod. alla fine del testo.
-[^101]: Nuovo testo giusta il n. I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
-[^102]: Introdotto dal n. I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
-[^103]: Introdotta dal n. I dellʼO del DFI del 25 mag. 2021 (RU 2021 324). Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
-[^104]: Nuovo testo giusta il n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
+[^89]: Nuovo testo giusta la cifra I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
+[^90]: Nuovo testo giusta la cifra I dellʼO del DFI del 18 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999 528).
+[^91]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807). Correzione del 24. gen. 2024 (RU 2024 36).
+[^92]: Introdotta dalla cifra I dellʼO del DFI del 6 dic. 2013, in vigore dal 1° gen. 2014 (RU 2013 5329).
+[^93]: Introdotta dalla cifra I dellʼO del DFI del 18 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999 528).
+[^94]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 dic. 2002, in vigore dal 1° gen. 2003 (RU 2002 4253).
+[^95]: Nuovo testo giusta la cifra I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 519).
+[^96]: Nuovo testo giusta la cifra I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
+[^97]: Nuovo testo giusta la cifra I dellʼO del DFI del 20 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2537).
+[^98]: Introdotta dalla cifra I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° lug. 2017 (RU 2016 4933).
+[^99]: Nuovo testo giusta la cifra I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
+[^100]: Introdotto dalla cifra I dellʼO del DFI del 19 mar. 2021 (RU 2021 189). Nuovo testo giusta la cifra I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° lug. 2022 (RU 2021 440). Vedi anche la disp. trans. di detta mod. alla fine del testo.
+[^101]: Nuovo testo giusta la cifra I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
+[^102]: Introdotto dalla cifra I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
+[^103]: Introdotta dalla cifra I dellʼO del DFI del 25 mag. 2021 (RU 2021 324). Nuovo testo giusta la cifra I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
+[^104]: Nuovo testo giusta la cifra I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
 [^105]: RS 832.10
-[^106]: Introdotto dal n. I dellʼO del DFI del 21 nov. 2007 (RU 2007 6839). Nuovo testo giusta il n. I dellʼO del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2539 2829).
+[^106]: Introdotto dalla cifra I dellʼO del DFI del 21 nov. 2007 (RU 2007 6839). Nuovo testo giusta la cifra I dellʼO del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2539 2829).
 [^107]: Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-[^108]: Nuova espr. giusta il n. I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^109]: Nuovo testo giusta il n. I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303).
-[^110]: Abrogata dal n. I dell’O del DFI dell’8 giu. 2021, con effetto dal 1° lug. 2021 (RU 2021 392).
-[^111]: Nuovo testo giusta il n. I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303).
-[^112]: Nuovo testo giusta il n. I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303).
-[^113]: Nuovo testo giusta il n. I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303).
+[^108]: Nuova espr. giusta la cifra I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^109]: Nuovo testo giusta la cifra I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303).
+[^110]: Abrogata dalla cifra I dell’O del DFI dell’8 giu. 2021, con effetto dal 1° lug. 2021 (RU 2021 392).
+[^111]: Nuovo testo giusta la cifra I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303).
+[^112]: Nuovo testo giusta la cifra I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303).
+[^113]: Nuovo testo giusta la cifra I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303).
 [^114]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif.
-[^115]: Nuovo testo giusta il n. I dellʼO del DFI del 16 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 313).
-[^116]: Nuovo testo giusta il n. I dellʼO del DFI del 16 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 313).
-[^117]: Nuovo testo giusta il n. I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
-[^118]: Introdotta dal n. I dellʼO del DFI del 30 nov. 2020 (RU 2020 6327). Nuovo testo giusta il n. I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303).
+[^115]: Nuovo testo giusta la cifra I dellʼO del DFI del 16 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 313).
+[^116]: Nuovo testo giusta la cifra I dellʼO del DFI del 16 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 313).
+[^117]: Nuovo testo giusta la cifra I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
+[^118]: Introdotta dalla cifra I dellʼO del DFI del 30 nov. 2020 (RU 2020 6327). Nuovo testo giusta la cifra I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303).
 [^119]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif.
-[^120]: Introdotta dal n. I dellʼO del DFI del 1° dic. 2021 (RU 2021 885). Nuovo testo giusta il n. I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
-[^121]: Introdotta dal n. I dellʼO del DFI del 24 apr. 2023, in vigore dal 1° gen. 2024 (RU 2023 244).
+[^120]: Introdotta dalla cifra I dellʼO del DFI del 1° dic. 2021 (RU 2021 885). Nuovo testo giusta la cifra I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
+[^121]: Introdotta dalla cifra I dellʼO del DFI del 24 apr. 2023 (RU 2023 244). Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 788).
 [^122]: Il documento (disponibile soltanto in tedesco e francese) può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
-[^123]: Introdotta dal n. I dellʼO del DFI del 29 nov. 2023 (RU 2023 807). Nuovo testo giusta il n. I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303).
-[^124]: Introdotto dal n. I dellʼO del DFI del 16 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 313).
-[^125]: Introdotto dal n. I dellʼO del DFI del 16 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 313).
-[^126]: Introdotto dal n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
-[^127]: Introdotta dal n. I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta il n. I dellʼO del DFI del 20 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4393).
+[^123]: Introdotta dalla cifra I dellʼO del DFI del 29 nov. 2023 (RU 2023 807). Nuovo testo giusta la cifra I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303).
+[^124]: Introdotto dalla cifra I dellʼO del DFI del 16 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 313).
+[^125]: Introdotto dalla cifra I dellʼO del DFI del 16 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 313).
+[^126]: Introdotto dalla cifra I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
+[^127]: Introdotta dalla cifra I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta la cifra I dellʼO del DFI del 20 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4393).
 [^128]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
-[^129]: Introdotta dal n. I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta il n. I dellʼO del DFI del 31 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2669).
+[^129]: Introdotta dalla cifra I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta la cifra I dellʼO del DFI del 31 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2669).
 [^130]: I doc. possono essere consultati allʼindirizzo www.bag.admin.ch > Assicurazione malattie > Basi giuridiche e dʼesecuzione> Diritto applicabile > Documenti di riferimento.
-[^131]: Introdotta dal n. I dellʼO del DFI del 5 dic. 2011 (RU 2011 6487). Nuovo testo giusta il n. I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
+[^131]: Introdotta dalla cifra I dellʼO del DFI del 5 dic. 2011 (RU 2011 6487). Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
 [^132]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif
-[^133]: Introdotta dal n. I dell’O del DFI dell’8 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 392).
-[^134]: Introdotta dal n. I dellʼO del DFI del 2 giu. 2022 (RU 2022 369). Nuovo testo giusta il n. I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 il n. 1 con effetto fino al 31 dic. 2025 (RU 2024 303).
+[^133]: Introdotta dalla cifra I dell’O del DFI dell’8 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 392).
+[^134]: Introdotta dalla cifra I dellʼO del DFI del 2 giu. 2022 (RU 2022 369). Nuovo testo giusta la cifra I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 il n. 1 con effetto fino al 31 dic. 2025 (RU 2024 303).
 [^135]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif.
 [^136]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif.
 [^137]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif.
 [^138]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif.
 [^139]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif.
-[^140]: Introdotta dal n. I dellʼO del DFI del 2 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 369).
+[^140]: Introdotta dalla cifra I dellʼO del DFI del 2 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 369).
 [^141]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif
-[^142]: Introdotta dal n. I dellʼO del DFI del 29 nov. 2023 (RU 2023 807). Nuovo testo giusta il n. I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303).
+[^142]: Introdotta dalla cifra I dellʼO del DFI del 29 nov. 2023 (RU 2023 807). Nuovo testo giusta la cifra I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303).
 [^143]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif.
-[^144]: Introdotto dal n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
-[^145]: Nuovo testo giusta il n. I dellʼO del DFI del 25 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4639).
+[^144]: Introdotto dalla cifra I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
+[^145]: Nuovo testo giusta la cifra I dellʼO del DFI del 25 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4639).
 [^146]: Le liste possono essere consultate allʼindirizzo: www.bag.admin.ch/ref (solo in versione tedesca o francese).
-[^147]: Introdotto dal n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
-[^148]: Nuovo testo giusta il n. I dellʼO del DFI del 16 gen. 2019, in vigore dal 1° mar. 2019 (RU 2019 439).
+[^147]: Introdotto dalla cifra I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
+[^148]: Nuovo testo giusta la cifra I dellʼO del DFI del 16 gen. 2019, in vigore dal 1° mar. 2019 (RU 2019 439).
 [^149]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
-[^150]: Nuovo testo giusta il n. I dellʼO del DFI del 17 giu. 2015, in vigore dal 15 lug. 2015 (RU 2015 2197).
-[^151]: Nuovo testo giusta il n. I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
+[^150]: Nuovo testo giusta la cifra I dellʼO del DFI del 17 giu. 2015, in vigore dal 15 lug. 2015 (RU 2015 2197).
+[^151]: Nuovo testo giusta la cifra I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
 [^152]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif
 [^153]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
 [^154]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
 [^155]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
-[^156]: Nuovo testo giusta il n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
-[^157]: Introdotta dal n. I dellʼO del DFI del 20 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2537).
-[^158]: Introdotto dal n. I dellʼO del DFI del 17 giu. 2015, in vigore dal 15 lug. 2015 (RU 2015 2197).
-[^159]: Introdotto dal n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
-[^160]: Nuovo testo giusta il n. I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303).
-[^161]: Nuovo testo giusta il n. I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
-[^162]: Nuovo testo giusta il n. I dellʼO del DFI del 27 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5125).
+[^156]: Nuovo testo giusta la cifra I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
+[^157]: Introdotta dalla cifra I dellʼO del DFI del 20 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2537).
+[^158]: Introdotto dalla cifra I dellʼO del DFI del 17 giu. 2015, in vigore dal 15 lug. 2015 (RU 2015 2197).
+[^159]: Introdotto dalla cifra I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
+[^160]: Nuovo testo giusta la cifra I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303).
+[^161]: Nuovo testo giusta la cifra I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
+[^162]: Nuovo testo giusta la cifra I dellʼO del DFI del 27 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5125).
 [^163]: RS 832.102.4
-[^164]: Introdotta dal n. I dellʼO del DFI del 10 giu. 2013 (RU 2013 1925). Nuovo testo giusta il n. I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
+[^164]: Introdotta dalla cifra I dellʼO del DFI del 10 giu. 2013 (RU 2013 1925). Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 788).
 [^165]: RS 832.10
-[^166]: Nuovo testo giusta il n. I dellʼO del DFI del 1° dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 885).
+[^166]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 885).
 [^167]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif (disponibile in tedesco e francese).
 [^168]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif (disponibile in tedesco e francese).
-[^169]: Nuovo testo giusta il n. I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
+[^169]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
 [^170]: RS 810.12
 [^171]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif.
-[^172]: Nuovo testo giusta il n. I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
+[^172]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
 [^173]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif.
 [^174]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif
-[^175]: Nuovo testo giusta il n. I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
-[^176]: Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
+[^175]: Nuovo testo giusta la cifra I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
+[^176]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
 [^177]: RS 832.10
-[^178]: Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
-[^179]: Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
-[^180]: Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
-[^181]: Introdotta dal n. I dellʼO del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1931).
+[^178]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
+[^179]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
+[^180]: Nuovo testo giusta la cifra I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
+[^181]: Introdotta dalla cifra I dellʼO del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1931).
 [^182]: RS 832.10
-[^183]: Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999 (RU 1998 2923).
+[^183]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999 (RU 1998 2923).
 [^184]: RS 832.10
-[^185]: Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999 (RU 1998 2923).
-[^186]: Abrogata dal n. I dellʼO del DFI del 9 lug. 1998, con effetto dal 1° gen. 1999 (RU 1998 2923).
-[^187]: Introdotto dal n. I dellʼO del DFI del 2 lug. 2002 (RU 2002 3013). Nuovo testo giusta il n. I dellʼO del DFI del 28 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7151).
-[^188]: Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999 (RU 1998 2923).
-[^189]: Nuovo testo giusta il n. I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
+[^185]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999 (RU 1998 2923).
+[^186]: Abrogata dalla cifra I dellʼO del DFI del 9 lug. 1998, con effetto dal 1° gen. 1999 (RU 1998 2923).
+[^187]: Introdotto dalla cifra I dellʼO del DFI del 2 lug. 2002 (RU 2002 3013). Nuovo testo giusta la cifra I dellʼO del DFI del 28 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7151).
+[^188]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999 (RU 1998 2923).
+[^189]: Nuovo testo giusta la cifra I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
 [^190]: RS 832.10
-[^191]: Introdotta dal n. I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
-[^192]: Introdotto dal n. I dellʼO del DFI del 13 dic. 1996, in vigore dal 1° gen. 1997 (RU 1997 564).
-[^193]: Nuovo testo giusta il n. I dellʼO del DFI del 4 lug. 1997, in vigore dal 1° gen. 1998 (RU 1997 2697).
+[^191]: Introdotta dalla cifra I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
+[^192]: Introdotto dalla cifra I dellʼO del DFI del 13 dic. 1996, in vigore dal 1° gen. 1997 (RU 1997 564).
+[^193]: Nuovo testo giusta la cifra I dellʼO del DFI del 4 lug. 1997, in vigore dal 1° gen. 1998 (RU 1997 2697).
 [^194]: RS 832.10
-[^195]: Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 1998, in vigore retroattivamente dal 1° gen. 1998 (RU 1998 2923).
-[^196]: Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 1998, in vigore retroattivamente dal 1° gen. 1998 (RU 1998 2923).
-[^197]: Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 2001, in vigore dal 1° gen. 2001 (RU 2001 2150).
-[^198]: Introdotto dal n. I dellʼO del DFI del 9 lug. 1998 (RU 1998 2923). Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 2001, in vigore dal 1° gen. 2001 (RU 2001 2150).
-[^199]: Introdotto dal n. I dellʼO del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2539).
-[^200]: Nuovo testo giusta il n. I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
+[^195]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 lug. 1998, in vigore retroattivamente dal 1° gen. 1998 (RU 1998 2923).
+[^196]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 lug. 1998, in vigore retroattivamente dal 1° gen. 1998 (RU 1998 2923).
+[^197]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 lug. 2001, in vigore dal 1° gen. 2001 (RU 2001 2150).
+[^198]: Introdotto dalla cifra I dellʼO del DFI del 9 lug. 1998 (RU 1998 2923). Nuovo testo giusta la cifra I dellʼO del DFI del 9 lug. 2001, in vigore dal 1° gen. 2001 (RU 2001 2150).
+[^199]: Introdotto dalla cifra I dellʼO del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2539).
+[^200]: Nuovo testo giusta la cifra I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
 [^201]: RS 832.10
-[^202]: Introdotto dal n. I dellʼO del DFI del 28 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3581).
-[^203]: Nuovo testo giusta il n. I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
-[^204]: Abrogato dal n. I dellʼO del DFI del 4 giu. 2021, con effetto dal 1° ott. 2021 (RU 2021 347).
+[^202]: Introdotto dalla cifra I dellʼO del DFI del 28 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3581).
+[^203]: Nuovo testo giusta la cifra I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
+[^204]: Abrogato dalla cifra I dellʼO del DFI del 4 giu. 2021, con effetto dal 1° ott. 2021 (RU 2021 347).
 [^205]: www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco dei mezzi e degli apparecchi analisi (EMAp)
-[^206]: Nuovo testo giusta il n. I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° lug. 2020 (RU 2020 529).
-[^207]: Nuovo testo giusta il n. I dellʼO del DFI del 28 giu. 2007, in vigore dal 1° gen. 2008 (RU 2007 3581).
-[^208]: Nuovo testo giusta il n. I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
+[^206]: Nuovo testo giusta la cifra I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° lug. 2020 (RU 2020 529).
+[^207]: Nuovo testo giusta la cifra I dellʼO del DFI del 28 giu. 2007, in vigore dal 1° gen. 2008 (RU 2007 3581).
+[^208]: Nuovo testo giusta la cifra I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
 [^209]: RS 832.10
-[^210]: Nuovo testo giusta il n. I dellʼO del DFI del 3 lug. 1996, in vigore dal 1° ott. 1996 (RU 1996 2430).
+[^210]: Nuovo testo giusta la cifra I dellʼO del DFI del 3 lug. 1996, in vigore dal 1° ott. 1996 (RU 1996 2430).
 [^211]: RS 832.10
-[^212]: Nuovo testo giusta il n. I dellʼO del DFI del 10 lug. 2000, in vigore dal 1° gen. 2001 (RU 2000 2546).
+[^212]: Nuovo testo giusta la cifra I dellʼO del DFI del 10 lug. 2000, in vigore dal 1° gen. 2001 (RU 2000 2546).
 [^213]: www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco delle analisi (EA)
-[^214]: Nuovo testo giusta il n. I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° lug. 2020 (RU 2020 529).
-[^215]: Introdotto dal n. I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
-[^216]: Nuovo testo giusta il n. I dellʼO del DFI del 26 feb. 1996, in vigore dal 1° giu. 1996 (RU 1996 1232).
+[^214]: Nuovo testo giusta la cifra I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° lug. 2020 (RU 2020 529).
+[^215]: Introdotto dalla cifra I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
+[^216]: Nuovo testo giusta la cifra I dellʼO del DFI del 26 feb. 1996, in vigore dal 1° giu. 1996 (RU 1996 1232).
 [^217]: RS 832.10
 [^218]: www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Medicamenti > Elenco dei medicamenti con tariffa (EMT)
-[^219]: Nuovo testo giusta il n. I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° lug. 2020 (RU 2020 529).
-[^220]: Nuovo testo giusta il n. I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
-[^221]: Nuovo testo giusta il n. I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
-[^222]: Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002 (RU 2002 3013).
-[^223]: Abrogato dal n. II 2 dellʼO del DFI del 26 ott. 2001, con effetto dal 1° gen. 2002 (RU 2001 3397).
-[^224]: Introdotto dal n. I dellʼO del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002 (RU 2002 3013).
-[^225]: Nuovo testo giusta il n. I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
-[^226]: Introdotta dal n. I dellʼO del DFI del 1° feb. 2017 (RU 2017 633). Nuovo testo giusta il n. I dellʼO del DFI del 2 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 369).
-[^227]: Nuova espressione giusta il n. I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^228]: Introdotta dal n. I dellʼO del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006 (RU 2006 1757).
-[^229]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^230]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^231]: Abrogata dal n. I dellʼO del DFI dellʼ8 mag. 2013, con effetto dal 1° giu. 2013 (RU 2013 1357).
-[^232]: Nuovo testo giusta il n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^233]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^234]: Nuovo testo giusta il n. I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
-[^235]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^236]: Introdotta dal n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^237]: Nuova espr. giusta il n. I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571). Di detta mod. é tenuto conto in tutto il presente testo.
-[^238]: Nuovo testo giusta il n. I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^219]: Nuovo testo giusta la cifra I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° lug. 2020 (RU 2020 529).
+[^220]: Nuovo testo giusta la cifra I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
+[^221]: Nuovo testo giusta la cifra I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
+[^222]: Nuovo testo giusta la cifra I dellʼO del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002 (RU 2002 3013).
+[^223]: Abrogato dalla cifra II n. 2 dellʼO del DFI del 26 ott. 2001, con effetto dal 1° gen. 2002 (RU 2001 3397).
+[^224]: Introdotto dalla cifra I dellʼO del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002 (RU 2002 3013).
+[^225]: Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^226]: Introdotta dalla cifra I dellʼO del DFI del 1° feb. 2017 (RU 2017 633). Nuovo testo giusta la cifra I dellʼO del DFI del 2 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 369).
+[^227]: Nuova espressione giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^228]: Introdotta dalla cifra I dellʼO del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006 (RU 2006 1757).
+[^229]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^230]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^231]: Abrogata dalla cifra I dellʼO del DFI dellʼ8 mag. 2013, con effetto dal 1° giu. 2013 (RU 2013 1357).
+[^232]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^233]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^234]: Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^235]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^236]: Introdotta dalla cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^237]: Nuova espr. giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571). Di detta mod. é tenuto conto in tutto il presente testo.
+[^238]: Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
 [^239]: RS 812.21
-[^240]: Introdotto dal n. I dellʼO del DFI del 2 lug. 2002 (RU 2002 3013). Nuovo testo giusta il n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^240]: Introdotto dalla cifra I dellʼO del DFI del 2 lug. 2002 (RU 2002 3013). Nuovo testo giusta la cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
 [^241]: RS 812.212.21. Il rimando è stato adeguato in applicazione dellʼart. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
-[^242]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^243]: Introdotto dal n. I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
-[^244]: Introdotto dal n. I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^242]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^243]: Introdotto dalla cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^244]: Introdotto dalla cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
 [^245]: RS 812.21
-[^246]: Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002 (RU 2002 3013).
-[^247]: Nuovo testo giusta il n. I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
-[^248]: Nuovo testo giusta il n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^249]: Abrogato dal n. I dellʼO del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017 (RU 2017 633).
-[^250]: Introdotto dal n. I dellʼO del DFI del 21 ott. 2015 (RU 2015 4189). Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^251]: Originario art. 34a. Introdotto dal n. I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta il n. I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
-[^252]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta il n. I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^246]: Nuovo testo giusta la cifra I dellʼO del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002 (RU 2002 3013).
+[^247]: Nuovo testo giusta la cifra I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
+[^248]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^249]: Abrogato dalla cifra I dellʼO del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017 (RU 2017 633).
+[^250]: Introdotto dalla cifra I dellʼO del DFI del 21 ott. 2015 (RU 2015 4189). Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^251]: Originario art. 34a. Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^252]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
 [^253]: Vedi anche la disp. trans. della mod. del 29 nov. 2023 alla fine del testo.
-[^254]: Nuovo testo giusta il n. I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
-[^255]: Nuovo testo giusta il n. I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
-[^256]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^257]: Nuovo testo giusta il n. I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
-[^258]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. delle mod. del 29.04.2015, del 01.02.2017 e del 22.09.2023 alla fine del presente testo.
-[^259]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^260]: Abrogata dal n. I dellʼO del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017 (RU 2017 633).
-[^261]: Introdotto dal n. I dell’O del DFI dell’8 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 392).
-[^262]: Introdotto dal n. I dellʼO del DFI del 21 ott. 2015, in vigore dal 15 nov. 2015 (RU 2015 4189).
-[^263]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^264]: Introdotta dal n. I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
-[^265]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^266]: Abrogato dal n. I dellʼO del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017 (RU 2017 633).
-[^267]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^268]: Nuovo testo giusta il n. I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
-[^269]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Abrogato dal n. I dellʼO del DFI del 22 set. 2023, con ffetto dal 1° gen. 2024 (RU 2023 571).
-[^270]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^271]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^272]: Nuovo testo giusta il n. I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 al 31 dic. 2024 (RU 2023 571, 807 n. IV cpv. 5).
-[^273]: Introdotto dal n. I dellʼO del DFI del 27 nov. 2000 (RU 2000 3088). Abrogato dal n. I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
-[^274]: Introdotto dal n. I dellʼO del DFI del 2 lug. 2002 (RU 2002 3013). Abrogato dal n. I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
-[^275]: Introdotto dal n. I dellʼO del DFI del 30 giu. 2010 (RU 2010 3249). Abrogato dal n. I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
-[^276]: Nuovo testo giusta il n. I dellʼO del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006 (RU 2006 1757).
-[^277]: Nuovo testo giusta il n. I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
-[^278]: Nuovo testo giusta il n. I dellʼO del DFI dellʼ8 mag. 2013, in vigore dal 1° giu. 2013 (RU 2013 1357).
-[^279]: Nuovo testo giusta il n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^280]: Introdotto dal n. I dellʼO del DFI del 26 apr. 2006 (RU 2006 1757). Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^281]: Introdotto dal n. I dellʼO del DFI del 26 apr. 2006 (RU 2006 1757). Nuovo testo giusta il n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^282]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^283]: Introdotto dal n. I dellʼO del DFI del 26 apr. 2006 (RU 2006 1757). Abrogato dal n. I dellʼO del DFI del 24 set. 2007, con effetto dal 1° ott. 2007 (RU 2007 4443 4633).
-[^284]: Introdotto dal n. I dellʼO del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006 (RU 2006 1757).
-[^285]: Abrogato dal n. I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
-[^286]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^287]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^288]: Originario art. 35a. Introdotto dal n. I dellʼO del DFI del 27 nov. 2000 (RU 2000 3088). Nuovo testo giusta il n. I dellʼO del DFI dell’8 dic. 2023, in vigore dal 1° lug. 2024 (RU 2023 773). Vedi anche la disp. trans. di detta mod. alla fine del testo.
-[^289]: Introdotta dal n. I dellʼO del DFI del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2006 23).
-[^290]: Introdotto dal n. I dellʼO del DFI del 1° feb. 2017 (RU 2017 633). Nuovo testo giusta il n. I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
-[^291]: Nuovo testo giusta il n. I dellʼO del DFI dell’8 dic. 2023, in vigore dal 1° gen. 2024 (RU 2023 773).
-[^292]: Introdotta dal n. I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
-[^293]: Nuovo testo giusta il n. I dellʼO del DFI dell’8 dic. 2023, in vigore dal 1° gen. 2024 (RU 2023 773).
-[^294]: Abrogato dal n. I dellʼO del DFI del 2 lug. 2002, con effetto dal 1° lug. 2002 (RU 2002 3013).
-[^295]: Abrogato dal n. I dellʼO del DFI del 23 giu. 2021, con effetto dal 1° gen. 2022 (RU 2021 440).
-[^296]: Abrogato dal n. I dellʼO del DFI del 9 giu. 1999, con effetto dal 1° gen. 2000 (RU 1999 2517).
-[^297]: Nuovo testo giusta il n. I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
-[^298]: Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
-[^299]: Abrogato dal n. I dellʼO del DFI del 4 apr. 2007, con effetto dal 1° apr. 2007 (RU 2007 1367).
-[^300]: Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
-[^301]: Nuovo testo giusta il n. I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
+[^254]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
+[^255]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
+[^256]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^257]: Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^258]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. delle mod. del 29.04.2015, del 01.02.2017 e del 22.09.2023 alla fine del presente testo.
+[^259]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^260]: Abrogata dalla cifra I dellʼO del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017 (RU 2017 633).
+[^261]: Introdotto dalla cifra I dell’O del DFI dell’8 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 392).
+[^262]: Introdotto dalla cifra I dellʼO del DFI del 21 ott. 2015, in vigore dal 15 nov. 2015 (RU 2015 4189).
+[^263]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^264]: Introdotta dalla cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^265]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^266]: Abrogato dalla cifra I dellʼO del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017 (RU 2017 633).
+[^267]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^268]: Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^269]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Abrogato dalla cifra I dellʼO del DFI del 22 set. 2023, con ffetto dal 1° gen. 2024 (RU 2023 571).
+[^270]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^271]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^272]: Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 al 31 dic. 2024, prorogata sino al 31 dic. 2025 (RU 2023 571, 807 cifra IV cpv. 5; 2024 788 cifra III cpv. 2).
+[^273]: Introdotto dalla cifra I dellʼO del DFI del 27 nov. 2000 (RU 2000 3088). Abrogato dalla cifra I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
+[^274]: Introdotto dalla cifra I dellʼO del DFI del 2 lug. 2002 (RU 2002 3013). Abrogato dalla cifra I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
+[^275]: Introdotto dalla cifra I dellʼO del DFI del 30 giu. 2010 (RU 2010 3249). Abrogato dalla cifra I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
+[^276]: Nuovo testo giusta la cifra I dellʼO del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006 (RU 2006 1757).
+[^277]: Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^278]: Nuovo testo giusta la cifra I dellʼO del DFI dellʼ8 mag. 2013, in vigore dal 1° giu. 2013 (RU 2013 1357).
+[^279]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^280]: Introdotto dalla cifra I dellʼO del DFI del 26 apr. 2006 (RU 2006 1757). Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^281]: Introdotto dalla cifra I dellʼO del DFI del 26 apr. 2006 (RU 2006 1757). Nuovo testo giusta la cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^282]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^283]: Introdotto dalla cifra I dellʼO del DFI del 26 apr. 2006 (RU 2006 1757). Abrogato dalla cifra I dellʼO del DFI del 24 set. 2007, con effetto dal 1° ott. 2007 (RU 2007 4443 4633).
+[^284]: Introdotto dalla cifra I dellʼO del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006 (RU 2006 1757).
+[^285]: Abrogato dalla cifra I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
+[^286]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^287]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^288]: Originario art. 35a. Introdotto dalla cifra I dellʼO del DFI del 27 nov. 2000 (RU 2000 3088). Nuovo testo giusta la cifra I dellʼO del DFI dell’8 dic. 2023, in vigore dal 1° lug. 2024 (RU 2023 773). Vedi anche la disp. trans. di detta mod. alla fine del testo.
+[^289]: Introdotta dalla cifra I dellʼO del DFI del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2006 23).
+[^290]: Introdotto dalla cifra I dellʼO del DFI del 1° feb. 2017 (RU 2017 633). Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^291]: Nuovo testo giusta la cifra I dellʼO del DFI dell’8 dic. 2023, in vigore dal 1° gen. 2024 (RU 2023 773).
+[^292]: Introdotta dalla cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^293]: Nuovo testo giusta la cifra I dellʼO del DFI dell’8 dic. 2023, in vigore dal 1° gen. 2024 (RU 2023 773).
+[^294]: Abrogato dalla cifra I dellʼO del DFI del 2 lug. 2002, con effetto dal 1° lug. 2002 (RU 2002 3013).
+[^295]: Abrogato dalla cifra I dellʼO del DFI del 23 giu. 2021, con effetto dal 1° gen. 2022 (RU 2021 440).
+[^296]: Abrogato dalla cifra I dellʼO del DFI del 9 giu. 1999, con effetto dal 1° gen. 2000 (RU 1999 2517).
+[^297]: Nuovo testo giusta la cifra I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
+[^298]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
+[^299]: Abrogato dalla cifra I dellʼO del DFI del 4 apr. 2007, con effetto dal 1° apr. 2007 (RU 2007 1367).
+[^300]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
+[^301]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
 [^302]: RS 810.12
-[^303]: Nuovo testo giusta il n. I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
+[^303]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
 [^304]: [RU 1965 131, 1970 949, 1971 1719, 1986 1487 n. II]
 [^305]: [RU 1965 423, 1968 968, 1974 688, 1986 891]
 [^306]: [RU 1965 612, 1986 1487 n. II]
@@ -1889,17 +1889,17 @@ Allegato 4
 [^311]: [RU 1968 1463, 1986 1487]
 [^312]: [RU 1990 127, 1991 959, 1994 765]
 [^313]: [RU 1989 374; 1995 750, 3688]
-[^314]: Abrogato dal n. I dellʼO del DFI del 27 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 3088).
-[^315]: Nuovo testo giusta il n. I dellʼO del DFI del 26 feb. 1996, in vigore dal 1° giu. 1996 (RU 1996 1232).
-[^316]: Abrogato dal n. I dellʼO del DFI del 15 gen. 1996, con effetto dal 1° mag. 1996 (RU 1996 909).
-[^317]: Abrogato dal n. I dellʼO del DFI del 26 feb. 1996, con effetto dal 1° giu. 1996 (RU 1996 1232).
+[^314]: Abrogato dalla cifra I dellʼO del DFI del 27 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 3088).
+[^315]: Nuovo testo giusta la cifra I dellʼO del DFI del 26 feb. 1996, in vigore dal 1° giu. 1996 (RU 1996 1232).
+[^316]: Abrogato dalla cifra I dellʼO del DFI del 15 gen. 1996, con effetto dal 1° mag. 1996 (RU 1996 909).
+[^317]: Abrogato dalla cifra I dellʼO del DFI del 26 feb. 1996, con effetto dal 1° giu. 1996 (RU 1996 1232).
 [^318]: RU 2003 5283
 [^319]: Non pubblicato nella RU. Il regolamento può essere consultato presso lʼUfficio federale della sanità pubblica.
 [^320]: RU 2006 21
 [^321]: RU 2006 2957
 [^322]: RU 2006 23
 [^323]: In vigore dal 1° lug. 2006.
-[^324]: Abrogato dal n. I dellʼO del DFI del 5 dic. 2011, con effetto dal 1° gen. 2012 (RU 2011 6487).
+[^324]: Abrogato dalla cifra I dellʼO del DFI del 5 dic. 2011, con effetto dal 1° gen. 2012 (RU 2011 6487).
 [^325]: RU 2007 1367
 [^326]: La mod. entra in vigore il 1° apr. 2007.
 [^327]: RU 2007 4443
@@ -1907,14 +1907,14 @@ Allegato 4
 [^329]: RU 2011 657
 [^330]: Applicabili dal 1° mag. 2012 al 31 dic. 2014 (RU 2012 1769 n. III cpv. 2).
 [^331]: RU 2015 1359
-[^332]: Nuovo testo giusta il n. I dellʼO del DFI del 21 mar. 2016, in vigore dal 1° mag. 2016 (RU 2016 1177).
+[^332]: Nuovo testo giusta la cifra I dellʼO del DFI del 21 mar. 2016, in vigore dal 1° mag. 2016 (RU 2016 1177).
 [^333]: RU 2015 4189
-[^334]: Abrogato dal n. I dellʼO del DFI del 21 mar. 2016, con effetto dal 1° mag. 2016 (RU 2016 1177).
+[^334]: Abrogato dalla cifra I dellʼO del DFI del 21 mar. 2016, con effetto dal 1° mag. 2016 (RU 2016 1177).
 [^335]: RU 2015 1359
 [^336]: RU 2017 633
 [^337]: RU 2019 2145
-[^338]: Introdotto dal n. I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
-[^339]: Introdotto dal n. I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
+[^338]: Introdotto dalla cifra I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
+[^339]: Introdotto dalla cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
 [^340]: RU 2021 118, 440
 [^341]: RU 2021 440
 [^342]: RU 2023 195
@@ -1922,8 +1922,8 @@ Allegato 4
 [^344]: RU 2023 807
 [^345]: RU 2023 195
 [^346]: RU 2023 773
-[^347]: Il contenuto del presentr all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/303 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando..
-[^348]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/303 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^349]: Il contenuto del presentr all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/303 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^350]: Il contenuto del presentr all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/303 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^351]: Il contenuto del presentr all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/303 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^347]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/788 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^348]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/788 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^349]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/788 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^350]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/788 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^351]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/788 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.

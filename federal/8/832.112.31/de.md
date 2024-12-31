@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20240701/de/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20240701-de-xml-9.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über Leistungen in der obligatorischen <br>Krankenpflege
 
 (Krankenpflege-Leistungsverordnung, KLV)
 
-vom 29. September 1995 (Stand am 1. Juli 2024)
+vom 29. September 1995 (Stand am 1. Januar 2025)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -103,8 +103,7 @@ Soll die Psychotherapie nach 40 Sitzungen zu Lasten der Versicherung fortgesetzt
 Die Versicherung übernimmt die Kosten der folgenden Leistungen, soweit sie von nach Artikel 44 KVV zugelassenen Chiropraktoren und Chiropraktorinnen oder von nach Artikel 44*a*KVV zugelassenen Organisationen der Chiropraktik verordnet sind:[^17]
 
 - a.[^18] Analysen: die Analysen sind gestützt auf Artikel 62 Absatz 1 Buchstabe b KVV in der Analysenliste separat bezeichnet;
-- b.[^19] Arzneimittel:
--
+- b.[^19] Arzneimittel:<br>
   pharmazeutische Spezialitäten der folgenden therapeutischen Gruppen der Spezialitätenliste:[^20]
   - 1. 01.01.10 (antipyretische Analgetica), 01.12 (Myotonolytica: nur per os verabreichte),
   - 2.[^21] 04.99 (Gastroenterologica, Varia: nur Mittel zur Hemmung der Magensäuresekretion oder zum Schutz der Magenschleimhaut),
@@ -529,7 +528,7 @@ Die Versicherung übernimmt die Kosten für folgende Massnahmen der medizinische
 | m.[^123] Impfung gegen Tollwut | Postexpositionelle Impfung nach Exposition durch ein tollwütiges oder tollwutverdächtiges Tier gemäss Impfplan 2024. Bei beruflicher Indikation erfolgt keine Kostenübernahme durch die Versicherung. |
 | n.[^124] Impfung gegen Covid-19 | Gemäss Impfplan 2024 und gemäss der Empfehlung des BAG und der EKIF für die Covid‑19-Impfung vom 2. Oktober 2023[^125]:– bei besonders gefährdeten Personen ab 16 Jahren;– bei Personen ab 65 Jahren;– bei schwangeren Frauen; und – bei Personen ab 6 Monaten mit einer schweren Immuninsuffizienz. Die Kosten werden nur für die Impfung mit Impfstoffen übernommen, die für die betreffende Altersgruppe und Indikation über die nötige Zulassung verfügen. |
 | o.[^126] Impfung gegen Herpes Zoster | Mit dem adjuvantierten Subunit-Impfstoff. Bei den Alters- und Risikogruppen gemäss Impfplan 2024. |
-| p.[^127] Impfung gegen Mpox | Für Personen mit einem erhöhten Expositionsrisiko gemäss «Analyserahmen und Empfehlungen zur Impfung gegen Affenpocken» des BAG und der EKIF vom 1. September 2022[^128]. Bei beruflicher Indikation erfolgt keine Kostenübernahme durch die Versicherung. Für die Impfung inklusive Impfstoff wird eine pauschale Vergütung vereinbart. Die Kostenübernahme ist in Evaluation bis zum 31. Dezember 2024. |
+| p.[^127] Impfung gegen Mpox | Für Personen mit einem erhöhten Expositionsrisiko gemäss «Analyserahmen und Empfehlungen zur Impfung gegen Affenpocken» des BAG und der EKIF vom 1. September 2022[^128]. Bei beruflicher Indikation erfolgt keine Kostenübernahme durch die Versicherung. Für die Impfung inklusive Impfstoff wird eine pauschale Vergütung vereinbart. Die Kostenübernahme ist in Evaluation bis zum 31. Dezember 2025. |
 | q.[^129] Impfung gegen Rotaviren | Gemäss Impfplan 2024. |
 
 <sup>2</sup>
@@ -592,7 +591,7 @@ Die Versicherung übernimmt die Kosten für folgende Massnahmen zur frühzeitige
 | a.[^167] Screening-Untersuchung auf Phenylketonurie, Galaktosämie, <br>Biotinidasemangel, Adrenogenitales Syndrom, Kongenitale Hypothyreose, Medium-Chain-Acyl-CoA-Dehydrogenase (MCAD)-Mangel, Cystische Fibrose, Glutarazidurie Typ 1, Ahornsirupkrankheit, schwere angeborene Immundefekte, spinale Muskelatrophie. | Bei Neugeborenen. Laboranalysen gemäss Analysenliste. |
 | b.[^168] Gynäkologische Vorsorgeuntersuchung inklusive <br>Krebsabstrich | Die ersten beiden Untersuchungen inklusive Krebsabstrich (insbesondere Papanicolau-Test zur Früherkennung des Zervixkarzinoms, Dünnschicht-Zytologie zur Früherkennung des Zervixkarzinoms mit den Methoden ThinPrep oder Autocyte Prep / SurePath) im Jahresintervall und danach alle drei Jahre. Dies gilt bei normalen Befunden; sonst Untersuchungsintervall nach klinischem Ermessen. Ausgenommen von der Kostenübernahme ist der Nachweis des Humanen Papilloma Virus beim Cervix-Screening. |
 | c.[^169] Screening-Mammografie | Ab dem vollendeten 50. Lebensjahr alle zwei Jahre. Im Rahmen eines Programms zur Früherkennung des Brustkrebses gemäss der Verordnung vom 23. Juni 1999[^170] über die Qualitätssicherung bei Programmen zur Früherkennung von Brustkrebs durch Mammografie. Auf dieser Leistung wird keine Franchise erhoben. |
-| d.[^171] Früherkennung des Kolonkarzinoms | Im Alter von 50 bis 69 Jahren. Untersuchungsmethoden:– Untersuchung auf okkultes Blut im Stuhl, alle 2 Jahre, Laboranalysen gemäss Analysenliste (AL), Koloskopie im Falle eines positiven Befundes, oder– Koloskopie, alle 10 Jahre. Findet die Untersuchung im Rahmen der Früherkennungsprogramme in den Kantonen Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Genf, Graubünden, Jura, Luzern, <br><br><br><br>Neuenburg, St. Gallen, Tessin, Uri, Waadt oder Wallis statt, wird auf der Leistung keine Franchise erhoben. |
+| d.[^171] Früherkennung des Kolonkarzinoms | Im Alter von 50 bis 69 Jahren. Untersuchungsmethoden:– Untersuchung auf okkultes Blut im Stuhl, alle 2 Jahre, Laboranalysen gemäss Analysenliste (AL), Koloskopie im Falle eines positiven Befundes, oder– Koloskopie, alle 10 Jahre. Findet die Untersuchung im Rahmen der Früherkennungsprogramme in den Kantonen Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Genf, Graubünden, Jura, Luzern, <br>Neuenburg, Solothurn, St. Gallen, Tessin, Uri, Waadt oder Wallis statt, wird auf der Leistung keine Franchise erhoben. |
 
 ## 4. Kapitel: Besondere Leistungen bei Mutterschaft
 
@@ -1707,8 +1706,8 @@ Anhang 4
 [^124]: Eingefügt durch Ziff. I der V des EDI vom 30. Nov. 2020 (AS 2020 6327). Fassung gemäss Ziff. I der V des EDI vom 17. Juni 2024, in Kraft seit 1. Juli 2024 (AS 2024 303).
 [^125]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
 [^126]: Eingefügt durch Ziff. I der V des EDI vom 1. Dez. 2021 (AS 2021 885). Fassung gemäss Ziff. I der V des EDI vom 28. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 840).
-[^127]: Eingefügt durch Ziff. I der V des EDI vom 24. April 2023, in Kraft seit 1. Jan. 2024 (AS 2023 244).
-[^128]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
+[^127]: Eingefügt durch Ziff. I der V des EDI vom 24. April 2023 (AS 2023 244). Fassung gemäss Ziff. I der V des EDI vom 29. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 788).
+[^128]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
 [^129]: Eingefügt durch Ziff. I der V des EDI vom 29. Nov. 2023 (AS 2023 807). Fassung gemäss Ziff. I der V des EDI vom 17. Juni 2024, in Kraft seit 1. Juli 2024 (AS 2024 303).
 [^130]: Eingefügt durch Ziff. I der V des EDI vom 16. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 313).
 [^131]: Eingefügt durch Ziff. I der V des EDI vom 16. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 313).
@@ -1751,7 +1750,7 @@ Anhang 4
 [^168]: Fassung gemäss Ziff. I der V des EDI vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6327).
 [^169]: Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5125).
 [^170]: SR 832.102.4
-[^171]: Eingefügt durch Ziff. I der V des EDI vom 10. Juni 2013 (AS 2013 1925). Fassung gemäss Ziff. I der V des EDI vom 28. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 840).
+[^171]: Eingefügt durch Ziff. I der V des EDI vom 10. Juni 2013 (AS 2013 1925). Fassung gemäss Ziff. I der V des EDI vom 29. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 788).
 [^172]: SR 832.10
 [^173]: Fassung gemäss Ziff. I der V des EDI vom 1. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 885).
 [^174]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
@@ -1856,7 +1855,7 @@ Anhang 4
 [^273]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015 (AS 2015 1359). Aufgehoben durch Ziff. I der V des EDI vom 22. Sept. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 571).
 [^274]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
 [^275]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^276]: Fassung gemäss Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft vom 1. Jan. 2024 bis zum 31. Dez. 2024 (AS 2023 571, 807 Ziff. IV Abs. 5).
+[^276]: Fassung gemäss Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft vom 1. Jan. 2024 bis zum 31. Dez. 2024, verlängert bis zum 31. Dez. 2025 (AS 2023 571, 807 Ziff. IV Abs. 5; AS 2024 788 Ziff. III Abs. 2).
 [^277]: Eingefügt durch Ziff. I der V des EDI vom 27. Nov. 2000 (AS 2000 3088). Aufgehoben durch Ziff. I der V des EDI vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1359).
 [^278]: Eingefügt durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013). Aufgehoben durch Ziff. I der V des EDI vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1359).
 [^279]: Eingefügt durch Ziff. I der V des EDI vom 30. Juni 2010 (AS 2010 3249). Aufgehoben durch Ziff. I der V des EDI vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1359).
@@ -1929,8 +1928,8 @@ Anhang 4
 [^346]: AS 2023 807
 [^347]: AS 2023 195
 [^348]: AS 2023 773
-[^349]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2024/303 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^350]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2024/303 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^351]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2024/303 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^352]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2024/303 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^353]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2024/303 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^349]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/788 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^350]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/788 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^351]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/788 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^352]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/788 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^353]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/788 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
