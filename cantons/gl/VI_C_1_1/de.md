@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI C/1/1"
 title: "Steuergesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/243061/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249147/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7323"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VI C/1/1
 Steuergesetz *
 (StG)
-Vom 7. Mai 2000 (Stand 1. Januar 2024)
+Vom 7. Mai 2000 (Stand 1. Januar 2025)
 
 (Erlassen von der Landsgemeinde am 7. Mai 2000)
 
@@ -327,7 +327,7 @@ Die Steuer wird nach den jährlichen, in der Bemessungsperiode im In- und
 Ausland entstandenen Lebenshaltungskosten der steuerpflichtigen Person
 und der von ihr unterhaltenen Personen, mindestens aber nach dem höchsten der folgenden Beträge bemessen1): *
 1. *
-429 100 Franken;
+434 700 Franken;
 2. *
 für Steuerpflichtige mit eigenem Haushalt: dem Siebenfachen des
 jährlichen Mietzinses oder Eigenmietwerts;
@@ -344,7 +344,7 @@ Die Steuer wird nach dem ordentlichen Steuertarif berechnet. *
 
 6
 
-Betrag geändert gemäss Art. 6 der Kantonalen Verordnung über die Kalte Progression, in Kraft seit 1. Januar 2024 (SBE 2023 32).
+Betrag geändert gemäss Art. 6 der Kantonalen Verordnung über die kalte Progression vom 1. Oktober 2024 (SBE 2024 35).
 
 VI C/1/1
 Die Steuer vom Vermögen wird nach einem Vermögen bemessen, das mindestens dem zwanzigfachen massgeblichen Aufwand nach Absatz 3 dieses
@@ -733,17 +733,18 @@ oder güterrechtlicher Auseinandersetzung;
 3.
 Kapitalgewinne aus der Veräusserung von beweglichem Privatvermögen; vorbehalten bleibt Artikel 106 Absatz 1 dieses Gesetzes
 (wirtschaftliche Handänderung);
-4.
-der Vermögensanfall aus rückkaufsfähiger privater Kapitalversicherung, ausgenommen aus Freizügigkeitspolicen; Artikel 20 Absatz 1 Ziffer 1 dieses Gesetzes bleibt vorbehalten;
 1
 
 3)
 
-Beträge geändert gemäss Art. 7 der Kantonalen Verordnung über die Kalte Progression, in Kraft seit 1. Januar 2024 (SBE 2023 32).
+Beträge in Ziff. 9a und 12 geändert gemäss Art. 7 Abs. 1 und 3 der Kantonalen
+Verordnung über die kalte Progression vom 3. Oktober 2023 (SBE 2023 32); Betrag
+in Ziff. 11a geändert gemäss Art. 7 der Kantonalen Verordnung über die kalte Progression vom 1. Oktober 2024 (SBE 2024 35).
 
 15
 
 VI C/1/1
+4.
 5. *
 
 6.
@@ -765,6 +766,7 @@ VI C/1/1
 4)
 5)
 
+der Vermögensanfall aus rückkaufsfähiger privater Kapitalversicherung, ausgenommen aus Freizügigkeitspolicen; Artikel 20 Absatz 1 Ziffer 1 dieses Gesetzes bleibt vorbehalten;
 die Kapitalzahlungen, die bei Stellenwechsel vom Arbeitgeber
 oder von Einrichtungen der beruflichen Vorsorge ausgerichtet werden, wenn sie der Empfänger innert Jahresfrist zum Einkauf in eine
 Einrichtung der beruflichen Vorsorge verwendet;
@@ -785,7 +787,7 @@ die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zur A
 die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt
 werden, die nach dem Geldspielgesetz vom 29. September 2017
 (BGS)4) zugelassen sind, sofern diese Gewinne nicht aus selbstständiger Erwerbstätigkeit stammen;
-die einzelnen Gewinne bis zum Betrag von 1 056 600 Franken aus
+die einzelnen Gewinne bis zum Betrag von 1 070 400 Franken aus
 der Teilnahme an Grossspielen, die nach dem BGS zugelassen
 sind, und aus der Online-Teilnahme an Spielbankenspielen, die
 nach dem BGS zugelassen sind;
@@ -960,8 +962,11 @@ anderer familienrechtlicher Unterhalts- oder Unterstützungspflichten;
 
 6)
 
-Beträge geändert gemäss Art. 3 Abs. 1–4 der Kantonalen Verordnung über die
-Kalte Progression, in Kraft seit 1. Januar 2024 (SBE 2023 32).
+Beträge in Ziff. 7 geändert gemäss Art. 3 Abs. 1 der Kantonalen Verordnung über
+die kalte Progression vom 3. Oktober 2023 (SBE 2023 32) und Art. 3 Abs. 1 der
+Kantonalen Verordnung über die kalte Progression vom 1. Oktober 2024 (SBE
+2024 35); Beträge in Ziff. 10–12 geändert gemäss Art. 3 Abs. 2–4 der Kantonalen
+Verordnung über die kalte Progression vom 1. Oktober 2024 (SBE 2024 35).
 
 19
 
@@ -989,7 +994,7 @@ die Prämien und Beiträge für die Erwerbsersatzordnung, die
 Arbeitslosenversicherung und die obligatorische Unfallversicherung;
 die Einlagen, Prämien und Beiträge für die Lebens-, die Krankenund die nicht unter Ziffer 6 fallende Unfallversicherung sowie die
 Zinsen von Sparkapitalien des Steuerpflichtigen und der von ihm
-unterhaltenen Personen, bis zum Gesamtbetrag von 6100 Franken
+unterhaltenen Personen, bis zum Gesamtbetrag von 6200 Franken
 für in ungetrennter Ehe lebende Steuerpflichtige und von bis zu
 3100 Franken für die übrigen Steuerpflichtigen. Für Steuerpflichtige ohne Beiträge gemäss den Ziffern 4 und 5 erhöhen sich diese
 Ansätze um die Hälfte. Zudem erhöhen sich diese Abzüge um
@@ -1007,7 +1012,7 @@ im Steuerjahr 100 Franken erreichen und insgesamt 20 Prozent
 der um die Aufwendungen (Art. 26–31) verminderten Einkünfte
 nicht übersteigen. Im gleichen Umfang abzugsfähig sind entsprechende freiwillige Leistungen an Bund, Kantone, Gemeinden und
 deren Anstalten (Art. 60 Abs. 1 Ziff. 1–4).
-die nachgewiesenen Kosten, jedoch höchstens 25 500 Franken,
+die nachgewiesenen Kosten, jedoch höchstens 25 800 Franken,
 für die Drittbetreuung jedes Kindes, welches das 14. Altersjahr
 noch nicht vollendet hat und mit der steuerpflichtigen Person, die
 für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese
@@ -1017,7 +1022,7 @@ VI C/1/1
 11. *
 
 die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag
-von 10 400 Franken an politische Parteien, die:
+von 10 600 Franken an politische Parteien, die:
 a.
 im Parteienregister nach Artikel 76a des Bundesgesetzes vom 17. Dezember 1976 über die politischen Rechte
 eingetragen sind,
@@ -1029,7 +1034,7 @@ Parlaments mindestens 3 Prozent der Stimmen erreicht
 haben.
 12. *
 die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich der Umschulungskosten, bis zum Gesamtbetrag von
-12 900 Franken, sofern:
+13 000 Franken, sofern:
 a.
 ein erster Abschluss auf der Sekundarstufe II vorliegt,
 oder
@@ -1039,26 +1044,29 @@ um die Ausbildungskosten bis zum ersten Abschluss auf
 der Sekundarstufe II handelt.
 2
 Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe und erzielen
-beide ein Erwerbseinkommen, so werden vom niedrigeren Erwerbseinkommen 10 Prozent, jedoch mindestens 3600 Franken und höchstens 10 200 Franken abgezogen. Als Erwerbseinkommen gelten die steuerbaren Einkünfte aus unselbständiger oder selbständiger Erwerbstätigkeit
-abzüglich der Aufwendungen nach den Artikeln 26–29 und der allgemeinen
-Abzüge nach Absatz 1 Ziffern 4–6. Bei erheblicher Mitarbeit eines Ehegatten
-im Beruf, Geschäft oder Gewerbe des andern Ehegatten oder bei gemeinsamer selbständiger Erwerbstätigkeit wird jedem Ehegatten die Hälfte des
-gemeinsamen Erwerbseinkommens zugewiesen. Eine abweichende Aufteilung ist vom Ehepaar nachzuweisen7). *
+beide ein Erwerbseinkommen, so werden vom niedrigeren Erwerbseinkommen 10 Prozent, jedoch mindestens 3600 Franken und höchstens
+10 300 Franken abgezogen. Als Erwerbseinkommen gelten die steuerbaren
+Einkünfte aus unselbständiger oder selbständiger Erwerbstätigkeit abzüglich der Aufwendungen nach den Artikeln 26–29 und der allgemeinen Abzüge nach Absatz 1 Ziffern 4–6. Bei erheblicher Mitarbeit eines Ehegatten im
+Beruf, Geschäft oder Gewerbe des andern Ehegatten oder bei gemeinsamer
+selbständiger Erwerbstätigkeit wird jedem Ehegatten die Hälfte des gemeinsamen Erwerbseinkommens zugewiesen. Eine abweichende Aufteilung ist
+vom Ehepaar nachzuweisen7). *
 3
 Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, welche
 nicht nach Artikel 24 Ziffern 11–12 steuerfrei sind, werden 5 Prozent, jedoch
-höchstens 5300 Franken, als Einsatzkosten abgezogen. Von den einzelnen
+höchstens 5400 Franken, als Einsatzkosten abgezogen. Von den einzelnen
 Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach Artikel 24
 Ziffer 11a werden die vom Online-Spielerkonto abgebuchten Spieleinsätze
-im Steuerjahr, jedoch höchstens 26 400 Franken abgezogen8). *
+im Steuerjahr, jedoch höchstens 26 800 Franken abgezogen8). *
 
 7)
+
 8)
 
-Beträge geändert gemäss Art. 3 Abs. 5 der Kantonalen Verordnung über die Kalte
-Progression, in Kraft seit 1. Januar 2024 (SBE 2023 32).
-Beträge geändert gemäss Art. 3 Abs. 6 der Kantonalen Verordnung über die Kalte
-Progression, in Kraft seit 1. Januar 2024 (SBE 2023 32).
+Beträge geändert gemäss Art. 3 Abs. 5 der Kantonalen Verordnung über die kalte
+Progression vom 3. Oktober 2023 (SBE 2023 32) und Art. 3 Abs. 5 der Kantonalen
+Verordnung über die kalte Progression vom 1. Oktober 2024 (SBE 2024 35).
+Beträge geändert gemäss Art. 3 Abs. 6 der Kantonalen Verordnung über die kalte
+Progression vom 1. Oktober 2024 (SBE 2024 35).
 
 21
 
@@ -1093,13 +1101,13 @@ als Kinderabzug:
 a. *
 für minderjährige Kinder unter der elterlichen Sorge oder
 Obhut des Steuerpflichtigen sowie für volljährige Kinder,
-die in der schulischen oder beruflichen Ausbildung stehen und deren Unterhalt der Steuerpflichtige zur Hauptsache bestreitet, je 7100 Franken;
+die in der schulischen oder beruflichen Ausbildung stehen und deren Unterhalt der Steuerpflichtige zur Hauptsache bestreitet, je 7200 Franken;
 b. *
 für jedes unter der elterlichen Sorge oder Obhut des
 Steuerpflichtigen stehende oder volljährige Kind, das in
 der schulischen oder beruflichen Ausbildung steht und
 sich hiefür ständig am Ausbildungsort ausserhalb des
-Kantons aufhalten muss und dessen Unterhalt der Steuerpflichtige zur Hauptsache bestreitet; zusätzlich je 7100
+Kantons aufhalten muss und dessen Unterhalt der Steuerpflichtige zur Hauptsache bestreitet; zusätzlich je 7200
 Franken;
 c.
 stehen Kinder unter gemeinsamer elterlicher Sorge nicht
@@ -1111,18 +1119,18 @@ Kindes zur Hauptsache aufkommt und keinen Abzug gemäss Artikel 23 Ziffer 6 dies
 
 9)
 
-Beträge geändert gemäss Art. 4 der Kantonalen Verordnung über die Kalte Progression, in Kraft seit 1. Januar 2024 (SBE 2023 32).
+Beträge geändert gemäss Art. 4 der Kantonalen Verordnung über die kalte Progression vom 1. Oktober 2024 (SBE 2024 35).
 
 22
 
 VI C/1/1
 2. *
 
-als weiterer Abzug für allein stehende AHV/IV-Rentner soweit das
-satzbestimmende Einkommen 30 000 Franken und das satzbestimmende Vermögen 300 000 Franken nicht übersteigt 2000 Franken;
-3.
+als weiterer Abzug für alleinstehende AHV/IV-Rentner soweit das
+satzbestimmende Einkommen 30 000 Franken und das satzbestimmende Vermögen 300 000 Franken nicht übersteigt 2100 Franken;
+3. *
 als Unterstützungsabzug: für erwerbsunfähige oder beschränkt erwerbsfähige Personen, an deren Unterhalt der Steuerpflichtige
-mindestens in der Höhe des Abzuges beiträgt, je 2000 Franken;
+mindestens in der Höhe des Abzuges beiträgt, je 2100 Franken;
 4.–5. *
 …
 2
@@ -1136,7 +1144,7 @@ Steuertarife
 
 Die einfache Einkommenssteuer beträgt (Grundtarif)10): *
 a. *
-bis 10 200 Franken
+bis 10 300 Franken
 1.
 Basis
 ––.–– Franken
@@ -1144,63 +1152,63 @@ Basis
 und für je weitere 100 Franken
 8.00 Franken
 b. *
-für 20 400 Franken
+für 20 600 Franken
 1. *
 Basis
-816.00 Franken
+824.00 Franken
 2.
 und für je weitere 100 Franken
 11.00 Franken
 c. *
-für 30 500 Franken
+für 30 900 Franken
 1. *
 Basis
-1931.67 Franken
+1957.00 Franken
 2.
 und für je weitere 100 Franken
 13.00 Franken
 d. *
-für 50 900 Franken
+für 51 500 Franken
 1. *
 Basis
-4581.00 Franken
+4635.00 Franken
 2.
 und für je weitere 100 Franken
 15.00 Franken
 e. *
-für 101 800 Franken
+für 103 100 Franken
 1. *
 Basis
-12 216.00 Franken
+12 372.00 Franken
 2.
 und für je weitere 100 Franken
 16.00 Franken
 f. *
-für 152 600 Franken
+für 154 600 Franken
 1. *
 Basis
-20 346.67 Franken
+20 613.33 Franken
 2.
 und für je weitere 100 Franken
 17.50 Franken
 g. *
-für 254 400 Franken
+für 257 700 Franken
 1. *
 Basis
-38 160.00 Franken
+38 655.00 Franken
 2.
 und für je weitere 100 Franken
 19.00 Franken
 h. *
-für 407 000 Franken
+für 412 400 Franken
 1. *
 Basis
-67 155.00 Franken
+68 046.00 Franken
 1
 
 10)
 
-Beträge geändert gemäss Art. 2 der Kantonalen Verordnung über die Kalte Progression, in Kraft seit 1. Januar 2024 (SBE 2023 32).
+Beträge geändert gemäss Art. 2 der Kantonalen Verordnung über die kalte Progression vom 1. Oktober 2024 (SBE 2024 35).
 
 23
 
@@ -1208,10 +1216,10 @@ VI C/1/1
 2.
 und für je weitere 100 Franken
 21.00 Franken
-für 457 900 Franken
+für 463 900 Franken
 1. *
 Basis
-77 843.00 Franken
+78 863.00 Franken
 2.
 für höhere Einkommen beträgt der Satz einheitlich
 17 Prozent.
@@ -1407,26 +1415,26 @@ Steuerfreie Beträge
 
 Vom Reinvermögen werden für die Berechnung des steuerbaren Vermögens abgezogen12): *
 1. *
-76 300 Franken für alleinstehende Steuerpflichtige;
+77 300 Franken für alleinstehende Steuerpflichtige;
 1
 
 12)
 
-Beträge geändert gemäss Art. 5 der Kantonalen Verordnung über die Kalte Progression, in Kraft seit 1. Januar 2024 (SBE 2023 32).
+Beträge geändert gemäss Art. 5 der Kantonalen Verordnung über die kalte Progression vom 1. Oktober 2024 (SBE 2024 35).
 
 27
 
 VI C/1/1
 2. *
 
-152 600 Franken für gemeinsam steuerpflichtige Ehegatten sowie
+154 600 Franken für gemeinsam steuerpflichtige Ehegatten sowie
 verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene und ledige Steuerpflichtige, die allein mit Kindern im Sinne
 von Artikel 33 dieses Gesetzes zusammenleben;
 3. *
-25 400 Franken für jedes minderjährige, unter der elterlichen Sorge
+25 800 Franken für jedes minderjährige, unter der elterlichen Sorge
 oder Obhut des Steuerpflichtigen stehende Kind;
 4. *
-zusätzlich 25 400 Franken für Steuerpflichtige, die mindestens eine halbe Rente der eidgenössischen Invalidenversicherung beziehen.
+zusätzlich 25 800 Franken für Steuerpflichtige, die mindestens eine halbe Rente der eidgenössischen Invalidenversicherung beziehen.
 2
 Die steuerfreien Beträge bemessen sich nach den Verhältnissen am Ende
 der Steuerperiode oder der Steuerpflicht.
@@ -7146,21 +7154,21 @@ SBE 2013 17
 
 05.05.2013
 
-01.01.2014
-
-Art. 81a
-
-aufgehoben
-
-SBE 2013 17
-
-05.05.2013
-
 01.01.2013
 
 Art. 81a
 
 Sachüberschrift geänd.
+
+SBE 2013 17
+
+05.05.2013
+
+01.01.2014
+
+Art. 81a
+
+aufgehoben
 
 SBE 2013 17
 
@@ -10268,7 +10276,410 @@ geändert
 
 SBE 2023 33
 
+01.10.2024
+
+01.01.2025
+
+Art. 13 Abs. 3
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 13 Abs. 3, 1.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 24 Abs. 1
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 24 Abs. 1, 11a.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 31 Abs. 1
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 31 Abs. 1, 7.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 31 Abs. 1, 10.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 31 Abs. 1, 11.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 31 Abs. 1, 12.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 31 Abs. 2
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 31 Abs. 3
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 33 Abs. 1
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 33 Abs. 1, 1., a.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 33 Abs. 1, 1., b.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 33 Abs. 1, 2.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 33 Abs. 1, 3.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 34 Abs. 1
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 34 Abs. 1, a.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 34 Abs. 1, b.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 34 Abs. 1, b., 1.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 34 Abs. 1, c.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 34 Abs. 1, c., 1.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 34 Abs. 1, d.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 34 Abs. 1, d., 1.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 34 Abs. 1, e.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 34 Abs. 1, e., 1.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 34 Abs. 1, f.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 34 Abs. 1, f., 1.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 34 Abs. 1, g.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 34 Abs. 1, g., 1.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 34 Abs. 1, h.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 34 Abs. 1, h., 1.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 34 Abs. 1, i.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 34 Abs. 1, i., 1.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 45 Abs. 1
+
+geändert
+
+SBE 2024 36
+
 108
+
+VI C/1/1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+01.10.2024
+
+01.01.2025
+
+Art. 45 Abs. 1, 1.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 45 Abs. 1, 2.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 45 Abs. 1, 3.
+
+geändert
+
+SBE 2024 36
+
+01.10.2024
+
+01.01.2025
+
+Art. 45 Abs. 1, 4.
+
+geändert
+
+SBE 2024 36
+
+109
 
 VI C/1/1
 
@@ -10513,6 +10924,16 @@ geändert
 
 SBE 2023 33
 
+Art. 13 Abs. 3
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
+
 Art. 13 Abs. 3, 1.
 
 03.05.2015
@@ -10542,6 +10963,16 @@ Art. 13 Abs. 3, 1.
 geändert
 
 SBE 2023 33
+
+Art. 13 Abs. 3, 1.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
 
 Art. 13 Abs. 3, 2.
 
@@ -10633,6 +11064,19 @@ eingefügt
 
 SBE 2015 16
 
+110
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 15 Abs. 1
 
 04.05.2008
@@ -10652,19 +11096,6 @@ Art. 15 Abs. 1
 geändert
 
 SBE 2013 17
-
-109
-
-VI C/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 17 Abs. 1
 
@@ -10906,6 +11337,16 @@ geändert
 
 SBE 2023 33
 
+Art. 24 Abs. 1
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
+
 Art. 24 Abs. 1, 5.
 
 02.05.2004
@@ -10996,6 +11437,16 @@ geändert
 
 SBE 2023 33
 
+Art. 24 Abs. 1, 11a.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
+
 Art. 24 Abs. 1, 11b.
 
 05.05.2019
@@ -11036,6 +11487,19 @@ geändert
 
 SBE 2023 33
 
+111
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 24 Abs. 1, 13.
 
 07.05.2023
@@ -11075,19 +11539,6 @@ Art. 27 Abs. 2, 6.
 eingefügt
 
 SBE 2015 16
-
-110
-
-VI C/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 27 Abs. 2, 7.
 
@@ -11199,6 +11650,16 @@ geändert
 
 SBE 2023 33
 
+Art. 31 Abs. 1
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
+
 Art. 31 Abs. 1, 1.
 
 03.05.2009
@@ -11238,6 +11699,16 @@ Art. 31 Abs. 1, 7.
 geändert
 
 SBE 2023 33
+
+Art. 31 Abs. 1, 7.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
 
 Art. 31 Abs. 1, 8.
 
@@ -11319,6 +11790,16 @@ geändert
 
 SBE 2023 33
 
+Art. 31 Abs. 1, 10.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
+
 Art. 31 Abs. 1, 11.
 
 01.05.2011
@@ -11348,6 +11829,16 @@ Art. 31 Abs. 1, 11.
 geändert
 
 SBE 2023 33
+
+Art. 31 Abs. 1, 11.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
 
 Art. 31 Abs. 1, 12.
 
@@ -11379,6 +11870,16 @@ geändert
 
 SBE 2023 33
 
+Art. 31 Abs. 1, 12.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
+
 Art. 31 Abs. 2
 
 03.05.2009
@@ -11408,6 +11909,29 @@ Art. 31 Abs. 2
 geändert
 
 SBE 2023 33
+
+112
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 31 Abs. 2
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
 
 Art. 31 Abs. 3
 
@@ -11449,6 +11973,16 @@ geändert
 
 SBE 2023 33
 
+Art. 31 Abs. 3
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
+
 Art. 32 Abs. 1, 2.
 
 03.05.2015
@@ -11468,6 +12002,16 @@ Art. 33 Abs. 1
 geändert
 
 SBE 2023 33
+
+Art. 33 Abs. 1
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
 
 Art. 33 Abs. 1, 1.
 
@@ -11499,18 +12043,15 @@ geändert
 
 SBE 2023 33
 
-111
+Art. 33 Abs. 1, 1., a.
 
-VI C/1/1
-Element
+01.10.2024
 
-Beschluss
+01.01.2025
 
-Inkrafttreten
+geändert
 
-Änderung
-
-SBE Fundstelle
+SBE 2024 36
 
 Art. 33 Abs. 1, 1., b.
 
@@ -11521,6 +12062,16 @@ Art. 33 Abs. 1, 1., b.
 geändert
 
 SBE 2023 33
+
+Art. 33 Abs. 1, 1., b.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
 
 Art. 33 Abs. 1, 2.
 
@@ -11551,6 +12102,26 @@ Art. 33 Abs. 1, 2.
 geändert
 
 SBE X/5 276
+
+Art. 33 Abs. 1, 2.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
+
+Art. 33 Abs. 1, 3.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
 
 Art. 33 Abs. 1, 4.
 
@@ -11622,6 +12193,16 @@ geändert
 
 SBE 2023 33
 
+Art. 34 Abs. 1
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
+
 Art. 34 Abs. 1, a.
 
 03.10.2023
@@ -11631,6 +12212,16 @@ Art. 34 Abs. 1, a.
 geändert
 
 SBE 2023 33
+
+Art. 34 Abs. 1, a.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
 
 Art. 34 Abs. 1, b.
 
@@ -11642,6 +12233,16 @@ geändert
 
 SBE 2023 33
 
+Art. 34 Abs. 1, b.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
+
 Art. 34 Abs. 1, b., 1.
 
 03.10.2023
@@ -11651,6 +12252,16 @@ Art. 34 Abs. 1, b., 1.
 geändert
 
 SBE 2023 33
+
+Art. 34 Abs. 1, b., 1.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
 
 Art. 34 Abs. 1, c.
 
@@ -11662,6 +12273,16 @@ geändert
 
 SBE 2023 33
 
+Art. 34 Abs. 1, c.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
+
 Art. 34 Abs. 1, c., 1.
 
 03.10.2023
@@ -11671,6 +12292,16 @@ Art. 34 Abs. 1, c., 1.
 geändert
 
 SBE 2023 33
+
+Art. 34 Abs. 1, c., 1.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
 
 Art. 34 Abs. 1, d.
 
@@ -11682,6 +12313,16 @@ geändert
 
 SBE 2023 33
 
+Art. 34 Abs. 1, d.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
+
 Art. 34 Abs. 1, d., 1.
 
 03.10.2023
@@ -11691,6 +12332,29 @@ Art. 34 Abs. 1, d., 1.
 geändert
 
 SBE 2023 33
+
+113
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 34 Abs. 1, d., 1.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
 
 Art. 34 Abs. 1, e.
 
@@ -11702,6 +12366,16 @@ geändert
 
 SBE 2023 33
 
+Art. 34 Abs. 1, e.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
+
 Art. 34 Abs. 1, e., 1.
 
 03.10.2023
@@ -11711,6 +12385,16 @@ Art. 34 Abs. 1, e., 1.
 geändert
 
 SBE 2023 33
+
+Art. 34 Abs. 1, e., 1.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
 
 Art. 34 Abs. 1, f.
 
@@ -11722,6 +12406,16 @@ geändert
 
 SBE 2023 33
 
+Art. 34 Abs. 1, f.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
+
 Art. 34 Abs. 1, f., 1.
 
 03.10.2023
@@ -11731,6 +12425,16 @@ Art. 34 Abs. 1, f., 1.
 geändert
 
 SBE 2023 33
+
+Art. 34 Abs. 1, f., 1.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
 
 Art. 34 Abs. 1, g.
 
@@ -11742,6 +12446,16 @@ geändert
 
 SBE 2023 33
 
+Art. 34 Abs. 1, g.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
+
 Art. 34 Abs. 1, g., 1.
 
 03.10.2023
@@ -11751,6 +12465,16 @@ Art. 34 Abs. 1, g., 1.
 geändert
 
 SBE 2023 33
+
+Art. 34 Abs. 1, g., 1.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
 
 Art. 34 Abs. 1, h.
 
@@ -11762,6 +12486,16 @@ geändert
 
 SBE 2023 33
 
+Art. 34 Abs. 1, h.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
+
 Art. 34 Abs. 1, h., 1.
 
 03.10.2023
@@ -11771,6 +12505,16 @@ Art. 34 Abs. 1, h., 1.
 geändert
 
 SBE 2023 33
+
+Art. 34 Abs. 1, h., 1.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
 
 Art. 34 Abs. 1, i.
 
@@ -11782,6 +12526,16 @@ geändert
 
 SBE 2023 33
 
+Art. 34 Abs. 1, i.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
+
 Art. 34 Abs. 1, i., 1.
 
 03.10.2023
@@ -11791,6 +12545,16 @@ Art. 34 Abs. 1, i., 1.
 geändert
 
 SBE 2023 33
+
+Art. 34 Abs. 1, i., 1.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
 
 Art. 34 Abs. 2
 
@@ -11922,19 +12686,6 @@ geändert
 
 SBE XI/2 165
 
-112
-
-VI C/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
 Art. 36 Abs. 3
 
 02.05.2004
@@ -12005,6 +12756,19 @@ geändert
 
 SBE X/7 479
 
+114
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 45 Abs. 1
 
 03.10.2023
@@ -12014,6 +12778,16 @@ Art. 45 Abs. 1
 geändert
 
 SBE 2023 33
+
+Art. 45 Abs. 1
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
 
 Art. 45 Abs. 1, 1.
 
@@ -12025,6 +12799,16 @@ geändert
 
 SBE 2023 33
 
+Art. 45 Abs. 1, 1.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
+
 Art. 45 Abs. 1, 2.
 
 03.10.2023
@@ -12034,6 +12818,16 @@ Art. 45 Abs. 1, 2.
 geändert
 
 SBE 2023 33
+
+Art. 45 Abs. 1, 2.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
 
 Art. 45 Abs. 1, 3.
 
@@ -12045,6 +12839,16 @@ geändert
 
 SBE 2023 33
 
+Art. 45 Abs. 1, 3.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
+
 Art. 45 Abs. 1, 4.
 
 03.10.2023
@@ -12054,6 +12858,16 @@ Art. 45 Abs. 1, 4.
 geändert
 
 SBE 2023 33
+
+Art. 45 Abs. 1, 4.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 36
 
 Art. 47
 
@@ -12345,19 +13159,6 @@ geändert
 
 SBE 2015 16
 
-113
-
-VI C/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
 Art. 64 Abs. 1, 6.
 
 03.05.2015
@@ -12377,6 +13178,19 @@ Art. 64 Abs. 1, 6.
 geändert
 
 SBE 2023 24
+
+115
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 64 Abs. 1, 7.
 
@@ -12768,19 +13582,6 @@ geändert
 
 SBE 2019 22
 
-114
-
-VI C/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
 Art. 81a
 
 03.05.2009
@@ -12800,6 +13601,19 @@ Art. 81a
 Sachüberschrift geänd.
 
 SBE 2013 17
+
+116
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 81a
 
@@ -13191,19 +14005,6 @@ eingefügt
 
 SBE 2021 38
 
-115
-
-VI C/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
 Art. 94 Abs. 1
 
 05.09.2021
@@ -13223,6 +14024,19 @@ Art. 94 Abs. 3
 geändert
 
 SBE 2021 38
+
+117
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 94 Abs. 3, 1.
 
@@ -13614,19 +14428,6 @@ totalrevidiert
 
 SBE X/1 49
 
-116
-
-VI C/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
 Art. 135 Abs. 1
 
 07.05.2006
@@ -13646,6 +14447,19 @@ Art. 136 Abs. 2
 geändert
 
 SBE X/1 49
+
+118
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 136 Abs. 2a
 
@@ -14037,19 +14851,6 @@ aufgehoben
 
 SBE X/7 517
 
-117
-
-VI C/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
 Art. 176 Abs. 1a
 
 04.05.2008
@@ -14069,6 +14870,19 @@ Art. 176a
 eingefügt
 
 SBE XI/2 165
+
+119
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 180 Abs. 3
 
@@ -14460,19 +15274,6 @@ geändert
 
 SBE XI/2 165
 
-118
-
-VI C/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
 Art. 211 Abs. 4
 
 03.05.2009
@@ -14492,6 +15293,19 @@ Art. 213 Abs. 4
 eingefügt
 
 SBE XI/2 165
+
+120
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 214 Abs. 1
 
@@ -14883,19 +15697,6 @@ geändert
 
 SBE X/7 479
 
-119
-
-VI C/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
 Art. 242
 
 02.05.2010
@@ -14915,6 +15716,19 @@ Art. 242 Abs. 1
 geändert
 
 SBE X/5 317
+
+121
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 242 Abs. 1
 
@@ -15306,19 +16120,6 @@ geändert
 
 SBE X/1 49
 
-120
-
-VI C/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
 Art. 251 Abs. 2
 
 05.05.2002
@@ -15338,6 +16139,19 @@ Art. 252 Abs. 1
 geändert
 
 SBE X/1 49
+
+122
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 259a
 
@@ -15379,4 +16193,4 @@ eingefügt
 
 SBE 2019 22
 
-121
+123
