@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordonnance du 21 mai 2008 sur la géoinformation (OGéo)"
 short: "OGéo"
 lang: "fr"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2008-389-20240201-fr-xml-8.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-389-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la géoinformation
 
 (OGéo)
 
-du 21 mai 2008 (État le 1<sup>er</sup> février 2024)
+du 21 mai 2008 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -793,6 +793,7 @@ Annexe 1
 | Mensuration officielle | RS 211.432.2<br>art. 6 | Cantons [D+M] | X |  | A | X | 228 |
 | Projets de grandes installations photovoltaïques visées à l’art. 71*a* LEne | RS *730.01**<br>*art. 9*h* | OFEN |  |  | A | X | 229 |
 | Projets concernant des installations éoliennes visées à l’art. 71*c* LEne | RS *730.01* art. 9*k* | OFEN |  |  | A | X | 230 |
+| Installations de production qui fabriquent des combustibles et des carburants renouvelables ou de l’hydrogène | RS *730.01* <br>art. 69*b* RS *730.010.2* art. 4 | OFEN |  |  | A | X | 231 |
 
 Annexe 2
 
