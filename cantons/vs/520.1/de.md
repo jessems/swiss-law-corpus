@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "520.1"
 title: "Ausführungsgesetz zur Bundesgesetzgebung über den Zivilschutz"
 lang: "de"
-version: "2024-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/520.1/versions/3265/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/520.1/versions/3434/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19310"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsgesetz zur Bundesgesetzgebung über den Zivilschutz \*
 
 (AGZSG)
 
-vom 10.09.2010 (Stand 01.01.2024)
+vom 10.09.2010 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -304,7 +304,7 @@ verordnet:
 <sup>3</sup> Der Staatsrat bestimmt regelmässig per Beschluss:
 
 - a) die Höhe der von der Dienststelle erhobenen Gebühr zur Deckung der Inkassokosten der Ersatzbeiträge;
-- b) den jährlich gutgeschriebenen Vergütungszins.
+- b) \* …
 
 <sup>4</sup> … \*
 
@@ -641,6 +641,7 @@ CSW BO/Abl. 39/2010, 12/2011
 | 15.06.2023 | 01.01.2024 | Art. T1-2 | eingefügt | RO/AGS 2023-132 |
 | 15.06.2023 | 01.01.2024 | Art. T1-3 | eingefügt | RO/AGS 2023-132 |
 | 15.06.2023 | 01.01.2024 | Art. T1-4 | eingefügt | RO/AGS 2023-132 |
+| 14.11.2024 | 01.01.2025 | Art. 32 Abs. 3, b) | aufgehoben | RO/AGS 2024-147 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -713,6 +714,7 @@ CSW BO/Abl. 39/2010, 12/2011
 | Art. 32 | 15.06.2023 | 01.01.2024 | Titel geändert | RO/AGS 2023-132 |
 | Art. 32 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
 | Art. 32 Abs. 2 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 32 Abs. 3, b) | 14.11.2024 | 01.01.2025 | aufgehoben | RO/AGS 2024-147 |
 | Art. 32 Abs. 4 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
 | Art. 32 Abs. 5 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
 | Art. 32 Abs. 6 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
