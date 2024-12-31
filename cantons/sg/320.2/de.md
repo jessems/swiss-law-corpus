@@ -1,1048 +1,583 @@
 ---
 jurisdiction: "SG"
 number: "320.2"
-title: "Gesetz über die Spitalverbunde"
+title: "Gesetz über den Spitalverbund"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200922/de"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.2/versions/3671/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15537"
-format: "pdf"
+format: "lexwork"
 ---
-
-Gesetzessammlung des Kantons St.Gallen
 
 320.2
 
-Gesetz
-über die Spitalverbunde
-vom 22. September 2002 (Stand 1. April 2021)
+Gesetz<br>über den Spitalverbund\*
+
+(GSV)
+
+vom 22.09.2002 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons St.Gallen
-hat von der Botschaft der Regierung vom 20. November 20011 Kenntnis genommen und
+
+hat von der Botschaft der Regierung vom 20. November 2001[^1] Kenntnis genommen und
+
 erlässt
-in Anwendung von Art. 15 der Kantonsverfassung vom 10. Juni 20012
-als Gesetz:3
 
-I. Gegenstand, Stellung und Aufgaben
-Art. 1*
+in Anwendung von Art. 15 der Kantonsverfassung vom 10. Juni 2001[^2]
 
-Gegenstand
+als Gesetz:[^3]
 
-1
+# (1.) I. Gegenstand, Stellung und Aufgaben
 
-Der Kanton St.Gallen hat vier Spitalverbunde.
+###### Art. 1\* …
 
-2
+###### Art. 2\* Rechtsnatur, Sitz und Tätigkeit\*
 
-Dieses Gesetz regelt die Organisation des Spitalverbunds.
+<sup>1</sup> Der Spitalverbund ist eine selbständige öffentlich-rechtliche Anstalt des Kantons St.Gallen mit Sitz in St.Gallen. Er ist in seiner unternehmerischen Tätigkeit frei.\*
 
-Art. 2*
-1
+<sup>2</sup> …\*
 
-(1.)
+###### Art. 2<sup>bis</sup>\* Standorte
 
-Stellung
+<sup>1</sup> …\*
 
-Der Spitalverbund ist eine selbständige öffentlich-rechtliche Anstalt.
+<sup>2</sup> Der Verwaltungsrat des Spitalverbundes legt unter Vorbehalt von Abs. 3 dieser Bestimmung die Spitalstandorte fest.\*
 
-Soweit dieses Gesetz nichts anderes bestimmt, regeln Kanton und Spitalverbund
-ihr Verhältnis durch Vereinbarung.
-2
+<sup>3</sup> Über den allfälligen Verzicht auf einen der bei Vollzugsbeginn des V. Nachtrags zu diesem Erlass bestehenden Spitalstandorte, Kantonsspital St.Gallen, Spital Grabs, Spital Linth in Uznach und Spital Wil, entscheidet der Kantonsrat.\*
 
-Art. 2bis*
+###### Art. 3\* Aufgaben a) allgemein
 
-Standorte
+<sup>1</sup> Der Spitalverbund trägt insbesondere bei:\*
 
-Der Kantonsrat legt fest:*
-a)* die Spitalstandorte;
-b)* die Standorte mit einem Gesundheits- und Notfallzentrum, das über ein auf
-den regionalen Bedarf abgestimmtes Notfallversorgungsangebot verfügt.
-1
+- a) zur bedarfsgerechten Spitalversorgung;
+- b) zur Notfallversorgung bei Krankheit und Unfall;
+- c)\* zur Aus- und Weiterbildung in den Berufen des Gesundheitswesens;
+- d)\* zur universitären Lehre;
+- e)\* zur Forschung.
 
-1
-2
-3
+###### Art. 4\* …
 
-ABl 2001, 2671 ff.
-sGS 111.1.
-Abgekürzt GSV. Vom Grossen Rat erlassen am 7. Mai 2002; nach unbenützter Referendumsfrist bzw. mit dem Grossratsbeschluss über die Spitalverbunde rechtsgültig geworden am
-22. September 2002; in Vollzug ab 1. Januar 2003.
+###### Art. 4<sup>bis</sup>\* c) weitere Leistungen 1. Grundsatz
+
+<sup>1</sup> Der Spitalverbund kann zusätzlich zum Leistungsauftrag nach Art. 10 des Gesetzes über die Spitalplanung und -finanzierung vom 31. Januar 2012[^4] weitere Leistungen mit Bezug zur Gesundheitsversorgung anbieten, soweit die Erfüllung des Leistungsauftrags und die langfristige Gesundheitsversorgung nicht beeinträchtigt werden.\*
+
+<sup>1<sup>bis</sup></sup> Der Spitalverbund kann insbesondere Gesundheits- oder Notfallzentren betreiben sowie ambulante Leistungen innerhalb und ausserhalb der Spitalinfrastruktur anbieten.\*
+
+<sup>2</sup> Die mit weiteren Leistungen verbundenen Kosten und Erträge werden separat erfasst und ausgewiesen.
+
+###### Art. 4<sup>ter</sup>\* 2. Gesundheits- oder Notfallzentren\*
+
+<sup>1</sup> Der Betrieb von Gesundheits- oder Notfallzentren richtet sich nach dem Gesundheitsgesetz vom 28. Juni 1979[^5].\*
+
+###### Art. 4<sup>quater</sup>\* …
+
+# (2.) II. Organe
+
+###### Art. 5\* Verwaltungsrat a) Wahl und Zusammensetzung\*
+
+<sup>1</sup> Die Regierung wählt den Verwaltungsrat des Spitalverbundes und bestimmt den Vorsitz. Sie legt die Entschädigungen fest. Die Wahl der Mitglieder des Verwaltungsrates sowie die Festlegung des Vorsitzes unterliegen der Genehmigung durch den Kantonsrat.\*
+
+<sup>2</sup> Dem Verwaltungsrat gehören fünf bis neun nach fachlichen Kriterien gewählte Mitglieder an. Mitglieder anderer Organe des Spitalverbundes sowie Mitglieder der Regierung sind nicht wählbar.\*
+
+- a)\* …
+- b)\* …
+
+<sup>3</sup> Die Amtsdauer beträgt höchstens vier Jahre. Sie endet spätestens mit der Vollendung des 70. Altersjahres. Im Übrigen konstituiert sich der Verwaltungsrat selbst.\*
+
+<sup>4</sup> Die Regierung kann Mitglieder des Verwaltungsrates bei Vorliegen eines ausreichenden sachlichen Grundes während der Amtsdauer abwählen. Art. 21 Abs. 2 Bst. b bis e des Personalgesetzes vom 25. Januar 2011[^6] werden sachgemäss angewendet.\*
+
+###### Art. 6\* b) Aufgaben
+
+<sup>1</sup> Der Verwaltungsrat regelt Organisation und Firma des Spitalverbundes durch Statut. Dieses bedarf der Genehmigung der Regierung.\*
+
+<sup>2</sup> Der Verwaltungsrat führt die Geschäfte des Spitalverbundes, soweit er die Geschäftsführung nicht übertragen hat. Insbesondere:\*
+
+- a) hat er die Oberleitung der Anstalt und erteilt er die nötigen Weisungen;
+- b) gestaltet er das Rechnungswesen, die interne Finanzkontrolle sowie die Finanzplanung;
+- c)\* stellt er der Regierung Antrag über die Verteilung des Gewinns oder Verlusts der konsolidierten Jahresrechnung und bestimmt er über die Verwendung eines dem Spitalverbund verbleibenden Gewinnes;
+- d) erstellt er den Geschäftsbericht;
+- e) wählt er den Vorsitzenden und die übrigen Mitglieder der Geschäftsleitung;
+- f) hat er die Oberaufsicht über die mit der Geschäftsführung betrauten Personen, namentlich im Hinblick auf die Befolgung der Gesetze, des Statutes, der Reglemente und der Weisungen;
+- g)\* legt er die Tarife für die Leistungen des Spitalverbundes fest;
+- h)\* ist er verantwortlich für die Umsetzung der Eigentümerstrategie und berichtet er der Regierung wenigstens einmal je Amtsdauer über die Erreichung der Vorgaben der Eigentümerstrategie;
+- i)\* legt er unter Vorbehalt der Zuständigkeiten des Kantonsrates die Spitalstandorte fest;
+- j)\* beschliesst er über die Gründung von Gesellschaften und die Beteiligung an Unternehmen;
+- k)\* genehmigt er Beschlüsse der Spitalanlagengesellschaft nach Art. 17<sup>octies</sup> dieses Erlasses.
+
+###### Art. 7 Geschäftsleitung
+
+<sup>1</sup> Die Geschäftsleitung besorgt die Geschäftsführung nach Massgabe des Statutes und nimmt alle Aufgaben wahr, die ihr der Verwaltungsrat überträgt.
+
+###### Art. 8 Revisionsstelle
+
+<sup>1</sup> Die Regierung wählt als Revisionsstelle die kantonale Finanzkontrolle oder eine externe Revisionsstelle.\*
+
+<sup>2</sup> Die Revisionsstelle prüft Rechnungswesen und Jahresrechnung des Spitalverbundes.\*
+
+# (3.) III. Finanzhaushalt
+
+###### Art. 9\* Dotationskapital
+
+<sup>1</sup> Der Spitalverbund verfügt über ein Dotationskapital des Kantons.
+
+###### Art. 10\* …
+
+###### Art. 11\* …
+
+###### Art. 11<sup>bis</sup>\* Rechnungslegung
+
+<sup>1</sup> Die Jahresrechnung des Spitalverbunds wird nach den Fachempfehlungen zur Konzernrechnung der Stiftung für Fachempfehlungen zur Rechnungslegung konsolidiert.
+
+###### Art. 12\* Pflichtreserve
+
+<sup>1</sup> Erzielt der Spitalverbund einen Gewinn und ist ein Verlustvortrag abgetragen, wird ein Fünftel des Gewinns der Pflichtreserve zugewiesen, bis diese einen Fünftel des Dotationskapitals erreicht.
+
+<sup>2</sup> Die Pflichtreserve dient der Deckung von Verlusten und für Massnahmen, die geeignet sind, die Folgen schlechten Geschäftsganges zu mildern.
+
+###### Art. 13 Gewinn- und Verlustverteilung
+
+<sup>1</sup> Die Regierung beschliesst mit der Abnahme der konsolidierten Rechnung über die Gewinn- und Verlustverteilung.\*
+
+<sup>2</sup> Der dem Spitalverbund verbleibende Gewinn darf nur für Zwecke, die der Erfüllung des Leistungsauftrags dienen, verwendet werden.
+
+###### Art. 13<sup>bis</sup>\* Anhörung der Regierung\*
+
+<sup>1</sup> Zu folgenden Geschäften hört der Verwaltungsrat die Regierung vor der Beschlussfassung an:\*
+
+- a) der Erwerb oder die Veräusserung von Beteiligungsrechten, wenn der Preis die Betragsgrenze des allgemeinen fakultativen Finanzreferendums[^7] übersteigt;
+- b) die Gründung einer Gesellschaft mit mehr als 3 Mio. Franken Eigenkapital.
+
+<sup>2</sup> …\*
+
+# (4.) IV. Aufsicht
+
+###### Art. 14\* …
+
+###### Art. 15\* …
+
+###### Art. 16\* Geschäftsbericht
+
+<sup>1</sup> Der Spitalverbund erstattet über jedes Geschäftsjahr Bericht.
+
+<sup>2</sup> Der Geschäftsbericht umfasst Jahresrechnung und Jahresbericht nach Vorgaben der Regierung.
+
+<sup>3</sup> Die Regierung genehmigt den Geschäftsbericht. Der Kantonsrat nimmt ihn zur Kenntnis.
+
+# (5.) V. Immobilien
+
+###### Art. 17\* …
+
+###### Art. 17<sup>bis</sup>\* Spitalanlagengesellschaft a) Aufgabe und Stellung\*
+
+<sup>1</sup> Die für den Spitalverbund betrieblich notwendigen Immobilien werden durch eine Spitalanlagengesellschaft erstellt und bewirtschaftet. Der Spitalverbund kann der Spitalanlagengesellschaft die Bewirtschaftung von betriebsnotwendigen Anlagen übertragen.\*
+
+<sup>2</sup> Die Spitalanlagengesellschaft ist eine selbständige öffentlich-rechtliche Anstalt im Eigentum des Spitalverbundes.\*
+
+###### Art. 17<sup>ter</sup>\* b) Organe
+
+<sup>1</sup> Organe der Spitalanlagengesellschaft sind:
+
+- a) Verwaltungsrat;
+- b) Geschäftsleitung;
+- c) Revisionsstelle.
+
+###### Art. 17<sup>quater</sup>\* c) Verwaltungsrat 1. Zusammensetzung
+
+<sup>1</sup> Der Verwaltungsrat des Spitalverbundes wählt für die Spitalanlagengesellschaft einen Verwaltungsrat und bestimmt den Vorsitz. Er legt die Entschädigungen fest.\*
+
+<sup>2</sup> Dem Verwaltungsrat der Spitalanlagengesellschaft gehören an:
+
+- a)\* höchstens drei Mitarbeitende des Spitalverbundes;
+- b)\* höchstens zwei weitere, nach fachlichen Kriterien gewählte Mitglieder. Mitglieder des Verwaltungsrates des Spitalverbundes oder anderer Organe der Spitalanlagengesellschaft sind nicht wählbar.
+
+<sup>3</sup> Die Amtsdauer beträgt vier Jahre. Sie endet spätestens mit der Vollendung des 70. Altersjahres. Im Übrigen konstituiert sich der Verwaltungsrat selbst.
+
+###### Art. 17<sup>quinquies</sup>\* 2. Aufgaben
+
+<sup>1</sup> Der Verwaltungsrat der Spitalanlagengesellschaft:
+
+- a) erlässt das Statut der Spitalanlagengesellschaft. Dieses regelt insbesondere:
+  -  die Organisation der Spitalanlagengesellschaft;
+  -  Aufgaben und Zuständigkeit der Geschäftsleitung;
+- b) wählt die Geschäftsleitung und deren Vorsitzende oder Vorsitzenden;
+- c) beaufsichtigt die Geschäftsleitung;
+- d) stellt Qualitätssicherung und Controlling sicher;
+- e) sorgt für die Finanzplanung;
+- f) erstellt eine Investitionsplanung und passt diese jährlich an. Die Investitionsplanung enthält insbesondere die zur mittel- und langfristigen Erhaltung und Entwicklung der Immobilien notwendigen Massnahmen sowie deren Finanzierung;
+- g)\* beschliesst über den Erwerb und die Veräusserung von Grundstücken;
+  -  …
+  -  …
+- h)\* beschliesst über die Vermietung von Immobilien;
+  -  …
+  -  …
+- i) beschliesst über Budget und Jahresrechnung;
+- j) beschliesst über die Verwendung des bei der Anlagengesellschaft verbleibenden Gewinns;
+- k) schliesst Vereinbarungen mit Dritten ab, soweit nicht nach dem Statut die Geschäftsleitung zuständig ist.
+
+###### Art. 17<sup>sexies</sup>\* d) Geschäftsleitung
+
+<sup>1</sup> Die Geschäftsleitung:
+
+- a) stellt die operative Führung nach Massgabe des Statuts sicher;
+- b) erfüllt die Aufgaben, die ihr durch das Statut und ergänzende Anordnungen des Verwaltungsrats übertragen sind;
+- c) wählt die Mitarbeitenden, soweit nicht nach dem Statut der Verwaltungsrat zuständig ist;
+- d) erfüllt alle weiteren Aufgaben, die nicht dem Verwaltungsrat zugewiesen sind.
+
+###### Art. 17<sup>septies</sup>\* e) Revisionsstelle
+
+<sup>1</sup> Die Regierung wählt als Revisionsstelle die kantonale Finanzkontrolle oder eine externe Revisionsstelle.\*
+
+<sup>2</sup> Die Revisionsstelle prüft Rechnungswesen und Jahresrechnung der Spitalanlagengesellschaft.\*
+
+###### Art. 17<sup>octies</sup>\* Genehmigungspflicht und Anhörung der Regierung\*
+
+<sup>1</sup> Folgende Beschlüsse des Verwaltungsrates der Spitalanlagengesellschaft bedürfen der Genehmigung durch den Verwaltungsrat des Spitalverbundes:\*
+
+- a)\* der Erwerb oder die Veräusserung von Beteiligungsrechten;
+- b)\* die Gründung einer Gesellschaft;
+- c)\* der Erwerb oder die Veräusserung von Grundstücken, wenn der Wert die Betragsgrenze des allgemeinen fakultativen Finanzreferendums[^8] übersteigt;
+- d)\* die Vermietung von Immobilien an Dritte, wenn die vermietete Gesamtfläche 1000 m² Nutzfläche übersteigt;
+- e)\* der Erlass des Statuts der Spitalanlagengesellschaft.
+
+<sup>2</sup> …\*
+
+<sup>3</sup> Bei der Veräusserung von Grundstücken, die der Kanton bei deren Gründung an eine Spitalanlagengesellschaft übertragen hat, hört der Verwaltungsrat die Regierung vor der Beschlussfassung an, wenn der Wert die Betragsgrenze des allgemeinen fakultativen Finanzreferendums[^9] übersteigt.\*
+
+###### Art. 17<sup>novies</sup>\* Vorkaufsrecht
+
+<sup>1</sup> Dem Kanton steht bei der Veräusserung von Grundstücken, die er bei deren Gründung an eine Spitalanlagengesellschaft übertragen hat, ein Vorkaufsrecht in der Höhe des Übertragungswerts zuzüglich des Restwerts der seit der Übertragung getätigten Investitionen zu.\*
+
+###### Art. 17<sup>decies</sup>\* Grundbuchanmerkung
+
+<sup>1</sup> Als öffentlich-rechtliche Eigentumsbeschränkungen werden im Grundbuch angemerkt:
+
+- a) das Vorkaufsrecht nach Art. 17<sup>novies</sup> dieses Erlasses;
+- b)\* …
+
+###### Art. 18\* …
+
+# (6.) VI. Schlussbestimmungen
+
+###### Art. 19 [^10]
+
+###### Art. 20 [^11]
+
+###### Art. 21 Rechtsgültigkeit
+
+<sup>1</sup> Dieses Gesetz wird mit dem Grossratsbeschluss über die Schaffung von Spitalverbunden[^12] rechtsgültig.
+
+###### Art. 22 Vollzugsbeginn
+
+<sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
+
+###### Art. 23\* Übergangsbestimmung des III. Nachtrags vom 28. Juni 2016
+
+<sup>1</sup> Grundstücke, die für die Spitalverbunde betrieblich notwendig sind, sowie damit verbundene beschränkte dingliche Rechte und vor- und angemerkte Rechtsverhältnisse gehen auf die Spitalanlagengesellschaften über.
+
+<sup>2</sup> Der Kantonsrat regelt den Vollzug der Eigentumsübertragung durch Beschluss. Er:
+
+- a) legt die ins Eigentum der Spitalanlagengesellschaften übergehenden Grundstücke und deren Übertragungswert fest;
+- b) regelt die Übertragung und Finanzierung beschlossener Bauprojekte auf die Spitalanlagengesellschaften und die Kompetenzen für Projektänderungen.
+
+<sup>3</sup> Für die Übertragung von Grundstücken, beschränkten dinglichen Rechten sowie vor- und angemerkten Rechtsverhältnissen nach Abs. 1 dieser Bestimmung werden keine Abgaben, insbesondere keine Beurkundungs- und Grundbuchgebühren, sowie keine Handänderungssteuern erhoben.
+
+###### Art. 24\* Übergangsbestimmungen des V. Nachtrags vom 25. Juni 2024 a) Fusion
+
+<sup>1</sup> Der Spitalverbund entsteht durch Fusion der vier Spitalverbunde. Insbesondere übernimmt er von ihnen mit Vollzugsbeginn dieses Nachtrags sämtliche:
+
+- a) Aktiven und Passiven;
+- b) vertraglichen und ausservertraglichen Rechte und Verpflichtungen;
+- c) bestehenden und zukünftigen Haftungsverpflichtungen aus der Tätigkeit der vier Spitalverbunde.
+
+###### Art. 25\* b) Organe Spitalverbunde
+
+<sup>1</sup> Die erste Amtsdauer des Verwaltungsrates des Spitalverbundes beginnt mit Vollzugsbeginn dieses Nachtrags und endet am 31. Mai 2028.
+
+<sup>2</sup> Bis zum Amtsantritt der Geschäftsleitung des Spitalverbundes bleiben die bisherigen Geschäftsleitungen der Spitalverbunde für die Aufgaben nach Art. 7 dieses Erlasses zuständig.
+
+###### Art. 26\* c) Personal Spitalverbunde
+
+<sup>1</sup> Das Personal der vier Spitalverbunde wird auf Vollzugsbeginn dieses Nachtrags mit den bisherigen Anstellungsverhältnissen übernommen.
+
+###### Art. 27\* d) Spital Altstätten
+
+<sup>1</sup> Das Spital Altstätten wird bis zur Umwandlung in ein Gesundheits- oder Notfallzentrum als Spital mit stationärem Angebot geführt.
+
+###### Art. 28\* e) Fusion Spitalanlagengesellschaften
+
+<sup>1</sup> Die Spitalanlagengesellschaft entsteht durch Fusion der vier Spitalanlagengesellschaften. Insbesondere übernimmt sie von ihnen mit Vollzugsbeginn dieses Nachtrags sämtliche:
+
+- a) Aktiven und Passiven;
+- b) vertraglichen und ausservertraglichen Rechte und Verpflichtungen;
+- c) bestehenden und zukünftigen Haftungsverpflichtungen aus der Tätigkeit der vier Spitalanlagengesellschaften.
+
+<sup>2</sup> Das Vorkaufsrecht des Kantons nach Art. 17<sup>novies</sup> dieses Erlasses bleibt sachgemäss bestehen.
+
+###### Art. 29\* f) Organe Spitalanlagengesellschaften
+
+<sup>1</sup> Die erste Amtsdauer des Verwaltungsrates der Spitalanlagengesellschaft beginnt mit Vollzugsbeginn dieses Nachtrags und endet am 31. Mai 2028.
+
+<sup>2</sup> Bis zum Amtsantritt der Geschäftsleitung der Spitalanlagengesellschaft bleiben die bisherigen Geschäftsleitungen der vier Spitalanlagengesellschaften für die Aufgaben nach Art. 17<sup>sexies</sup> dieses Erlasses zuständig.
+
+###### Art. 30\* g) Personal Spitalanlagengesellschaften
+
+<sup>1</sup> Das Personal der vier Spitalanlagengesellschaften wird auf Vollzugsbeginn dieses Nachtrags mit den bisherigen Anstellungsverhältnissen übernommen.
+
+###### Art. 31\* h) Immobilien
+
+<sup>1</sup> Für die Übertragung von Grundstücken, beschränkten dinglichen Rechten sowie vor- und angemerkten Rechtsverhältnissen von den vier bisherigen Spitalanlagengesellschaften zur Spitalanlagengesellschaft werden keine Abgaben, insbesondere keine Beurkundungs- und Grundbuchgebühren, sowie keine Handänderungssteuern erhoben.
 
 nGS 37–84
 
-320.2
-Art. 3*
-
-Aufgaben
-a) allgemein
-
-Der Spitalverbund trägt insbesondere bei:*
-a) zur bedarfsgerechten Spitalversorgung;
-b) zur Notfallversorgung bei Krankheit und Unfall;
-c) zur Aus- und Weiterbildung in den Berufen des Gesundheitswesens.
-1
-
-Art. 4*
-
-b) Leistungsauftrag
-
-Die Regierung konkretisiert die Aufgaben des Spitalverbundes im Leistungsauftrag.
-1
-
-2
-
-Der Leistungsauftrag kann das Leistungsangebot an Spitalstandorten vorgeben.
-
-Art. 4bis*
-
-c) weitere Leistungen
-1. Grundsatz
-
-Der Spitalverbund kann weitere Leistungen mit Bezug zur Gesundheitsversorgung anbieten, soweit die Erfüllung des Leistungsauftrags und die langfristige Gesundheitsversorgung nicht beeinträchtigt werden.
-1
-
-Die mit weiteren Leistungen verbundenen Kosten und Erträge werden separat erfasst und ausgewiesen.
-2
-
-Art. 4ter*
-
-2. Gesundheits- und Notfallzentren
-
-Der Spitalverbund betreibt an den nach Art. 2bis Bst. b dieses Erlasses festgelegten
-Standorten Gesundheits- und Notfallzentren, soweit dieses Angebot nicht hinreichend durch private Leistungserbringer aufgebaut und sichergestellt wird. Er
-arbeitet soweit möglich mit privaten Leistungserbringern zusammen.
-1
-
-Art. 4quater* 3. weitere ambulante Leistungen
-Der Spitalverbund kann weitere ambulante Leistungen ausserhalb der Spitalinfrastruktur und der Gesundheits- und Notfallzentren anbieten, soweit eine bedarfsgerechte Versorgung nicht hinreichend durch private Leistungserbringer sichergestellt wird.
-1
-
-2
-
-320.2
-
-II. Organe
-Art. 5*
-
-(2.)
-
-Verwaltungsrat
-a) Wahl und Zusammensetzung*
-
-Die Regierung wählt einen Verwaltungsrat, der für die vier Spitalverbunde zuständig ist, und bestimmt den Vorsitz. Sie legt die Entschädigungen fest. Die Wahl
-der Mitglieder des Verwaltungsrates nach Abs. 2 Bst. b dieser Bestimmung sowie
-die Festlegung des Vorsitzes unterliegen der Genehmigung durch den Kantonsrat.*
-1
-
-Dem Verwaltungsrat gehören an:*
-a)* eine Vertreterin oder ein Vertreter des zuständigen Departementes, ausgenommen die Vorsteherin oder der Vorsteher;
-b)* höchstens acht weitere, nach fachlichen Kriterien gewählte Mitglieder. Mitglieder anderer Organe der Spitalverbunde sind nicht wählbar.
-2
-
-Die Amtsdauer beträgt höchstens vier Jahre. Sie endet spätestens mit der Vollendung des 70. Altersjahres. Im Übrigen konstituiert sich der Verwaltungsrat selbst.*
-3
-
-Die Regierung kann Mitglieder des Verwaltungsrates bei Vorliegen eines ausreichenden sachlichen Grundes während der Amtsdauer abwählen. Art. 21
-Abs. 2 Bst. b bis e des Personalgesetzes vom 25. Januar 20114 werden sachgemäss
-angewendet.*
-4
-
-Art. 6*
-
-b) Aufgaben
-
-Der Verwaltungsrat regelt Organisation, Sitz und Firma des Spitalverbunds
-durch Statut. Dieses bedarf der Genehmigung der Regierung.
-1
-
-Der Verwaltungsrat führt die Geschäfte des Spitalverbunds, soweit er die Geschäftsführung nicht übertragen hat. Insbesondere:
-a) hat er die Oberleitung der Anstalt und erteilt er die nötigen Weisungen;
-b) gestaltet er das Rechnungswesen, die interne Finanzkontrolle sowie die Finanzplanung;
-c)* stellt er der Regierung Antrag über die Verteilung des Gewinns oder Verlusts
-der konsolidierten Jahresrechnung und bestimmt er über die Verwendung eines dem Spitalverbund verbleibenden Gewinnes;
-d) erstellt er den Geschäftsbericht;
-e) wählt er den Vorsitzenden und die übrigen Mitglieder der Geschäftsleitung;
-f) hat er die Oberaufsicht über die mit der Geschäftsführung betrauten Personen, namentlich im Hinblick auf die Befolgung der Gesetze, des Statutes, der
-Reglemente und der Weisungen;
-g)* legt er die Tarife für die Leistungen des Spitalverbunds fest;
-2
-
-4
-
-sGS 143.1.
-
-3
-
-320.2
-h)* ist er verantwortlich für die Umsetzung der Eigentümerstrategie und berichtet
-er der Regierung wenigstens einmal je Amtsdauer über die Erreichung der
-Vorgaben der Eigentümerstrategie.
-Art. 7
-
-Geschäftsleitung
-
-Die Geschäftsleitung besorgt die Geschäftsführung nach Massgabe des Statutes
-und nimmt alle Aufgaben wahr, die ihr der Verwaltungsrat überträgt.
-1
-
-Art. 8
-
-Revisionsstelle
-
-1
-
-Die Finanzkontrolle ist Revisionsstelle.
-
-2
-
-Sie prüft Rechnungswesen und Jahresrechnung des Spitalverbunds.
-
-III. Finanzhaushalt
-Art. 9*
-1
-
-(3.)
-
-Dotationskapital
-
-Der Spitalverbund verfügt über ein Dotationskapital des Kantons.
-
-Art. 10*
-
-…
-
-Art. 11*
-
-…
-
-Art. 11bis*
-
-Rechnungslegung
-
-Die Jahresrechnung des Spitalverbunds wird nach den Fachempfehlungen zur
-Konzernrechnung der Stiftung für Fachempfehlungen zur Rechnungslegung konsolidiert.
-1
-
-Art. 12*
-
-Pflichtreserve
-
-Erzielt der Spitalverbund einen Gewinn und ist ein Verlustvortrag abgetragen,
-wird ein Fünftel des Gewinns der Pflichtreserve zugewiesen, bis diese einen Fünftel
-des Dotationskapitals erreicht.
-1
-
-Die Pflichtreserve dient der Deckung von Verlusten und für Massnahmen, die
-geeignet sind, die Folgen schlechten Geschäftsganges zu mildern.
-2
-
-Art. 13
-
-Gewinn- und Verlustverteilung
-
-Die Regierung beschliesst mit der Abnahme der konsolidierten Rechnung über
-die Gewinn- und Verlustverteilung.*
-1
-
-4
-
-320.2
-Der dem Spitalverbund verbleibende Gewinn darf nur für Zwecke, die der Erfüllung des Leistungsauftrags dienen, verwendet werden.
-2
-
-Art. 13bis*
-
-Genehmigungspflicht
-
-Folgende Beschlüsse des Verwaltungsrats bedürfen der Genehmigung durch die
-Regierung:
-a) der Erwerb oder die Veräusserung von Beteiligungsrechten, wenn der Preis
-die Betragsgrenze des allgemeinen fakultativen Finanzreferendums 5 übersteigt;
-b) die Gründung einer Gesellschaft mit mehr als 3 Mio. Franken Eigenkapital.
-1
-
-Der Genehmigung durch den Kantonsrat bedarf die Gründung einer Gesellschaft
-mit mehr als 15 Mio. Franken Eigenkapital.
-2
-
-IV. Aufsicht
-Art. 14*
-
-…
-
-Art. 15*
-
-…
-
-Art. 16*
-
-Geschäftsbericht
-
-1
-
-(4.)
-
-Der Spitalverbund erstattet über jedes Geschäftsjahr Bericht.
-
-Der Geschäftsbericht umfasst Jahresrechnung und Jahresbericht nach Vorgaben
-der Regierung.
-2
-
-Die Regierung genehmigt den Geschäftsbericht. Der Kantonsrat nimmt ihn zur
-Kenntnis.
-3
-
-V. Immobilien
-Art. 17*
-
-…
-
-Art. 17bis*
-
-Spitalanlagengesellschaften
-a) Aufgabe und Stellung
-
-(5.)
-
-Die für einen Spitalverbund betrieblich notwendigen Immobilien werden durch
-eine Spitalanlagengesellschaft erstellt und bewirtschaftet. Der Spitalverbund kann
-der Spitalanlagengesellschaft die Bewirtschaftung von betriebsnotwendigen Anlagen übertragen.
-1
-
-5
-
-Art. 7 Abs. 1 RIG, sGS 125.1.
-
-5
-
-320.2
-Die Spitalanlagengesellschaft ist eine selbständige öffentlich-rechtliche Anstalt im
-Eigentum des Spitalverbunds.
-2
-
-Art. 17ter*
-
-b) Organe
-
-Organe der Spitalanlagengesellschaft sind:
-a) Verwaltungsrat;
-b) Geschäftsleitung;
-c) Revisionsstelle.
-1
-
-Art. 17quater* c) Verwaltungsrat
-1. Zusammensetzung
-Der Verwaltungsrat der Spitalverbunde wählt für jede Spitalanlagengesellschaft
-einen Verwaltungsrat und bestimmt den Vorsitz. Er legt die Entschädigungen fest.
-1
-
-Dem Verwaltungsrat der Spitalanlagengesellschaft gehören an:
-a) höchstens drei Mitarbeitende des Spitalverbunds;
-b) höchstens zwei weitere, nach fachlichen Kriterien gewählte Mitglieder. Mitglieder des Verwaltungsrats der Spitalverbunde oder anderer Organe der
-Spitalanlagengesellschaft sind nicht wählbar.
-2
-
-Die Amtsdauer beträgt vier Jahre. Sie endet spätestens mit der Vollendung des
-70. Altersjahres. Im Übrigen konstituiert sich der Verwaltungsrat selbst.
-3
-
-Art. 17quinquies* 2. Aufgaben
-Der Verwaltungsrat der Spitalanlagengesellschaft:
-a) erlässt das Statut der Spitalanlagengesellschaft. Dieses regelt insbesondere:
-1. die Organisation der Spitalanlagengesellschaft;
-2. Aufgaben und Zuständigkeit der Geschäftsleitung;
-b) wählt die Geschäftsleitung und deren Vorsitzende oder Vorsitzenden;
-c) beaufsichtigt die Geschäftsleitung;
-d) stellt Qualitätssicherung und Controlling sicher;
-e) sorgt für die Finanzplanung;
-f) erstellt eine Investitionsplanung und passt diese jährlich an. Die Investitionsplanung enthält insbesondere die zur mittel- und langfristigen Erhaltung und
-Entwicklung der Immobilien notwendigen Massnahmen sowie deren Finanzierung;
-g) beschliesst über die Veräusserung von Grundstücken:
-1. die nicht vom Kanton an die Spitalanlagengesellschaft übertragen wurden;
-1
-
-6
-
-320.2
-2.
-
-die vom Kanton an die Spitalanlagengesellschaft übertragen wurden,
-wenn der Preis unter der Betragsgrenze des allgemeinen fakultativen Finanzreferendums6 liegt;
-h) beschliesst über die Vermietung von Immobilien:
-1. an den Spitalverbund;
-2. an Dritte, wenn die vermietete Gesamtfläche 1000 m² Nutzfläche nicht
-übersteigt;
-i) beschliesst über Budget und Jahresrechnung;
-j) beschliesst über die Verwendung des bei der Anlagengesellschaft verbleibenden Gewinns;
-k) schliesst Vereinbarungen mit Dritten ab, soweit nicht nach dem Statut die Geschäftsleitung zuständig ist.
-Art. 17sexies* d) Geschäftsleitung
-Die Geschäftsleitung:
-a) stellt die operative Führung nach Massgabe des Statuts sicher;
-b) erfüllt die Aufgaben, die ihr durch das Statut und ergänzende Anordnungen
-des Verwaltungsrats übertragen sind;
-c) wählt die Mitarbeitenden, soweit nicht nach dem Statut der Verwaltungsrat
-zuständig ist;
-d) erfüllt alle weiteren Aufgaben, die nicht dem Verwaltungsrat zugewiesen sind.
-1
-
-Art. 17septies* e) Revisionsstelle
-1
-
-Die Finanzkontrolle ist Revisionsstelle.
-
-2
-
-Sie prüft Rechnungswesen und Jahresrechnung der Spitalanlagengesellschaft.
-
-Art. 17octies* Genehmigungspflicht
-Folgende Beschlüsse des Verwaltungsrats der Spitalanlagengesellschaft bedürfen
-der Genehmigung durch die Regierung:
-a) der Erwerb oder die Veräusserung von Beteiligungsrechten, wenn der Preis
-die Betragsgrenze des allgemeinen fakultativen Finanzreferendums 7 übersteigt;
-b) die Gründung einer Gesellschaft mit mehr als 3 Mio. Franken Eigenkapital;
-c) die Veräusserung von Grundstücken, die der Kanton an die Spitalanlagengesellschaft übertragen hat, wenn der Wert die Betragsgrenze des allgemeinen
-fakultativen Finanzreferendums8 übersteigt;
-1
-
-6
-7
-8
-
-Art. 7 Abs. 1 RIG, sGS 125.1.
-Art. 7 Abs. 1 RIG, sGS 125.1.
-Art. 7 Abs. 1 RIG, sGS 125.1.
-
-7
-
-320.2
-d) die Vermietung von Immobilien an Dritte, wenn die vermietete Gesamtfläche
-1000 m² Nutzfläche übersteigt.
-Der Genehmigung durch den Kantonsrat bedarf:
-a) die Veräusserung von Grundstücken, die der Kanton an die Spitalanlagengesellschaft übertragen hat, wenn der Wert die Betragsgrenze des obligatorischen Finanzreferendums9 übersteigt;
-b) die Gründung einer Gesellschaft mit mehr als 15 Mio. Franken Eigenkapital.
-2
-
-Art. 17novies* Vorkaufsrecht
-Dem Kanton steht bei der Veräusserung von Grundstücken, die er an die Spitalanlagengesellschaft übertragen hat, ein Vorkaufsrecht in der Höhe des Übertragungswerts zuzüglich des Restwerts der seit der Übertragung getätigten Investitionen zu.
-1
-
-Art. 17decies* Grundbuchanmerkung
-Als öffentlich-rechtliche Eigentumsbeschränkungen werden im Grundbuch
-angemerkt:
-a) das Vorkaufsrecht nach Art. 17novies dieses Erlasses;
-b) die Bewilligungspflicht für Handänderungen nach Art. 17octies Abs. 1 Bst. c und
-Abs. 2 Bst. a dieses Erlasses.
-1
-
-Art. 18*
-
-…
-
-VI. Schlussbestimmungen
-Art. 19
-
-10
-
-Art. 20
-
-11
-
-Art. 21
-
-Rechtsgültigkeit
-
-(6.)
-
-Dieses Gesetz wird mit dem Grossratsbeschluss über die Schaffung von Spitalverbunden12 rechtsgültig.
-1
-
-Art. 22
-1
-
-Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
-
-9
-10
-11
-12
-
-8
-
-Vollzugsbeginn
-
-Art. 6 RIG, sGS 125.1.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-sGS 320.20.
-
-320.2
-Art. 23*
-
-Übergangsbestimmung des III. Nachtrags vom 28. Juni 2016
-
-Grundstücke, die für die Spitalverbunde betrieblich notwendig sind, sowie damit
-verbundene beschränkte dingliche Rechte und vor- und angemerkte Rechtsverhältnisse gehen auf die Spitalanlagengesellschaften über.
-1
-
-Der Kantonsrat regelt den Vollzug der Eigentumsübertragung durch Beschluss.
-Er:
-a) legt die ins Eigentum der Spitalanlagengesellschaften übergehenden Grundstücke und deren Übertragungswert fest;
-b) regelt die Übertragung und Finanzierung beschlossener Bauprojekte auf die
-Spitalanlagengesellschaften und die Kompetenzen für Projektänderungen.
-2
-
-Für die Übertragung von Grundstücken, beschränkten dinglichen Rechten sowie
-vor- und angemerkten Rechtsverhältnissen nach Abs. 1 dieser Bestimmung werden keine Abgaben, insbesondere keine Beurkundungs- und Grundbuchgebühren,
-sowie keine Handänderungssteuern erhoben.
-3
-
-9
-
-320.2
-
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
-Art. 1
-Art. 2
-Art. 2bis
-Art. 2bis, Abs. 1
-Art. 2bis, Abs. 1, a)
-Art. 2bis, Abs. 1, b)
-Art. 3
-Art. 3, Abs. 1
-Art. 4
-Art. 4bis
-Art. 4ter
-Art. 4quater
-Art. 5
-Art. 5
-Art. 5, Abs. 1
-Art. 5, Abs. 2
-Art. 5, Abs. 2, a)
-Art. 5, Abs. 2, b)
-Art. 5, Abs. 3
-Art. 5, Abs. 4
-Art. 6
-Art. 6, Abs. 2, c)
-Art. 6, Abs. 2, g)
-Art. 6, Abs. 2, h)
-Art. 9
-Art. 10
-Art. 11
-Art. 11bis
-Art. 12
-Art. 13, Abs. 1
-Art. 13bis
-Art. 14
-Art. 15
-Art. 16
-Art. 17
-Art. 17
-Art. 17bis
-Art. 17ter
-
-10
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-Artikeltitel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-
-nGS-Fundstelle
-37–84
-41–7
-41–7
-41–7
-2021-026
-2021-026
-2021-026
-47–44
-2021-026
-47–44
-2021-026
-2021-026
-2021-026
-41–7
-2016-047
-
-Erlassdatum
-22.09.2002
-22.11.2005
-22.11.2005
-22.11.2005
-02.02.2021
-02.02.2021
-02.02.2021
-31.01.2012
-02.02.2021
-31.01.2012
-02.02.2021
-02.02.2021
-02.02.2021
-22.11.2005
-04.08.2015
-
-Vollzugsbeginn
-01.01.2003
-keine Angabe
-keine Angabe
-keine Angabe
-01.04.2021
-01.04.2021
-01.04.2021
-keine Angabe
-01.04.2021
-keine Angabe
-01.04.2021
-01.04.2021
-01.04.2021
-keine Angabe
-01.06.2016
-
-2016-047
-2016-047
-2016-047
-2016-047
-2016-047
-2016-047
-41–7
-2016-077
-2016-077
-2016-077
-41–7
-47–44
-47–44
-2016-077
-47–44
-2016-077
-2016-077
-47–44
-47–44
-41–7
-41–7
-2016-077
-2016-077
-2016-077
-
-04.08.2015
-04.08.2015
-04.08.2015
-04.08.2015
-04.08.2015
-04.08.2015
-22.11.2005
-28.06.2016
-28.06.2016
-28.06.2016
-22.11.2005
-31.01.2012
-31.01.2012
-28.06.2016
-31.01.2012
-28.06.2016
-28.06.2016
-31.01.2012
-31.01.2012
-22.11.2005
-22.11.2005
-28.06.2016
-28.06.2016
-28.06.2016
-
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-keine Angabe
-01.01.2017
-01.01.2017
-01.01.2017
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2017
-keine Angabe
-01.01.2017
-01.01.2017
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2017
-28.06.2016
-28.06.2016
-
-320.2
-Bestimmung
-Art. 17quater
-Art. 17quinquies
-Art. 17sexies
-Art. 17septies
-Art. 17octies
-Art. 17novies
-Art. 17decies
-Art. 18
-Art. 18
-Art. 23
-
-Änderungstyp
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-eingefügt
-
-nGS-Fundstelle
-2016-077
-2016-077
-2016-077
-2016-077
-2016-077
-2016-077
-2016-077
-47–44
-2016-077
-2016-077
-
-Erlassdatum
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-31.01.2012
-28.06.2016
-28.06.2016
-
-Vollzugsbeginn
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-keine Angabe
-01.01.2017
-01.01.2017
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-Artikeltitel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-
-nGS-Fundstelle
-37–84
-41–7
-41–7
-41–7
-41–7
-41–7
-41–7
-41–7
-41–7
-47–44
-47–44
-47–44
-47–44
-47–44
-47–44
-47–44
-47–44
-2016-047
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum
-22.09.2002
-22.11.2005
-22.11.2005
-22.11.2005
-22.11.2005
-22.11.2005
-22.11.2005
-22.11.2005
-22.11.2005
-31.01.2012
-31.01.2012
-31.01.2012
-31.01.2012
-31.01.2012
-31.01.2012
-31.01.2012
-31.01.2012
-04.08.2015
-
-Vollzugsbeginn
-01.01.2003
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.06.2016
-
-Bestimmung
-Erlass
-Art. 1
-Art. 2
-Art. 2bis
-Art. 5
-Art. 6
-Art. 9
-Art. 16
-Art. 17
-Art. 3
-Art. 4
-Art. 10
-Art. 11
-Art. 12
-Art. 14
-Art. 15
-Art. 18
-Art. 5
-
-04.08.2015
-04.08.2015
-04.08.2015
-04.08.2015
-04.08.2015
-04.08.2015
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-
-Art. 5, Abs. 1
-Art. 5, Abs. 2
-Art. 5, Abs. 2, a)
-Art. 5, Abs. 2, b)
-Art. 5, Abs. 3
-Art. 5, Abs. 4
-Art. 6, Abs. 2, c)
-Art. 6, Abs. 2, g)
-Art. 6, Abs. 2, h)
-Art. 11bis
-
-2016-047
-2016-047
-2016-047
-2016-047
-2016-047
-2016-047
-2016-077
-2016-077
-2016-077
-2016-077
-
-11
-
-320.2
-Erlassdatum
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-02.02.2021
-02.02.2021
-02.02.2021
-02.02.2021
-02.02.2021
-02.02.2021
-02.02.2021
-
-12
-
-Vollzugsbeginn
-01.01.2017
-01.01.2017
-01.01.2017
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-01.01.2017
-01.01.2017
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-
-Bestimmung
-Art. 13, Abs. 1
-Art. 13bis
-Art. 17
-Art. 17bis
-Art. 17ter
-Art. 17quater
-Art. 17quinquies
-Art. 17sexies
-Art. 17septies
-Art. 17octies
-Art. 17novies
-Art. 17decies
-Art. 18
-Art. 23
-Art. 2bis, Abs. 1
-Art. 2bis, Abs. 1, a)
-Art. 2bis, Abs. 1, b)
-Art. 3, Abs. 1
-Art. 4bis
-Art. 4ter
-Art. 4quater
-
-Änderungstyp
-geändert
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-
-nGS-Fundstelle
-2016-077
-2016-077
-2016-077
-2016-077
-2016-077
-2016-077
-2016-077
-2016-077
-2016-077
-2016-077
-2016-077
-2016-077
-2016-077
-2016-077
-2021-026
-2021-026
-2021-026
-2021-026
-2021-026
-2021-026
-2021-026
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 37–84 | 22.09.2002 | 01.01.2003 |
+| Erlasstitel | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 1 | geändert | 41–7 | 22.11.2005 | *keine Angabe* |
+| Art. 1 | aufgehoben | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 2 | geändert | 41–7 | 22.11.2005 | *keine Angabe* |
+| Art. 2 | Artikeltitel geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 2, Abs. 1 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 2, Abs. 2 | aufgehoben | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 2<sup>bis</sup> | eingefügt | 41–7 | 22.11.2005 | *keine Angabe* |
+| Art. 2<sup>bis</sup>, Abs. 1 | geändert | 2021-026 | 02.02.2021 | 01.04.2021 |
+| Art. 2<sup>bis</sup>, Abs. 1 | aufgehoben | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 2<sup>bis</sup>, Abs. 1, a) | eingefügt | 2021-026 | 02.02.2021 | 01.04.2021 |
+| Art. 2<sup>bis</sup>, Abs. 1, b) | eingefügt | 2021-026 | 02.02.2021 | 01.04.2021 |
+| Art. 2<sup>bis</sup>, Abs. 2 | eingefügt | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 2<sup>bis</sup>, Abs. 3 | eingefügt | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 3 | geändert | 47–44 | 31.01.2012 | *keine Angabe* |
+| Art. 3, Abs. 1 | geändert | 2021-026 | 02.02.2021 | 01.04.2021 |
+| Art. 3, Abs. 1, c) | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 3, Abs. 1, d) | eingefügt | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 3, Abs. 1, e) | eingefügt | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 4 | geändert | 47–44 | 31.01.2012 | *keine Angabe* |
+| Art. 4 | aufgehoben | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 4<sup>bis</sup> | eingefügt | 2021-026 | 02.02.2021 | 01.04.2021 |
+| Art. 4<sup>bis</sup>, Abs. 1 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 4<sup>bis</sup>, Abs. 1<sup>bis</sup> | eingefügt | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 4<sup>ter</sup> | eingefügt | 2021-026 | 02.02.2021 | 01.04.2021 |
+| Art. 4<sup>ter</sup> | Artikeltitel geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 4<sup>ter</sup>, Abs. 1 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 4<sup>quater</sup> | eingefügt | 2021-026 | 02.02.2021 | 01.04.2021 |
+| Art. 4<sup>quater</sup> | aufgehoben | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 5 | geändert | 41–7 | 22.11.2005 | *keine Angabe* |
+| Art. 5 | Artikeltitel geändert | 2016-047 | 04.08.2015 | 01.06.2016 |
+| Art. 5, Abs. 1 | geändert | 2016-047 | 04.08.2015 | 01.06.2016 |
+| Art. 5, Abs. 1 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 5, Abs. 2 | geändert | 2016-047 | 04.08.2015 | 01.06.2016 |
+| Art. 5, Abs. 2 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 5, Abs. 2, a) | eingefügt | 2016-047 | 04.08.2015 | 01.06.2016 |
+| Art. 5, Abs. 2, a) | aufgehoben | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 5, Abs. 2, b) | eingefügt | 2016-047 | 04.08.2015 | 01.06.2016 |
+| Art. 5, Abs. 2, b) | aufgehoben | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 5, Abs. 3 | eingefügt | 2016-047 | 04.08.2015 | 01.06.2016 |
+| Art. 5, Abs. 4 | eingefügt | 2016-047 | 04.08.2015 | 01.06.2016 |
+| Art. 6 | geändert | 41–7 | 22.11.2005 | *keine Angabe* |
+| Art. 6, Abs. 1 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 6, Abs. 2 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 6, Abs. 2, c) | geändert | 2016-077 | 28.06.2016 | 01.01.2017 |
+| Art. 6, Abs. 2, g) | geändert | 2016-077 | 28.06.2016 | 01.01.2017 |
+| Art. 6, Abs. 2, g) | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 6, Abs. 2, h) | eingefügt | 2016-077 | 28.06.2016 | 01.01.2017 |
+| Art. 6, Abs. 2, h) | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 6, Abs. 2, i) | eingefügt | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 6, Abs. 2, j) | eingefügt | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 6, Abs. 2, k) | eingefügt | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 8, Abs. 1 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 8, Abs. 2 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 9 | geändert | 41–7 | 22.11.2005 | *keine Angabe* |
+| Art. 10 | aufgehoben | 47–44 | 31.01.2012 | *keine Angabe* |
+| Art. 11 | aufgehoben | 47–44 | 31.01.2012 | *keine Angabe* |
+| Art. 11<sup>bis</sup> | eingefügt | 2016-077 | 28.06.2016 | 01.01.2017 |
+| Art. 12 | geändert | 47–44 | 31.01.2012 | *keine Angabe* |
+| Art. 13, Abs. 1 | geändert | 2016-077 | 28.06.2016 | 01.01.2017 |
+| Art. 13<sup>bis</sup> | eingefügt | 2016-077 | 28.06.2016 | 01.01.2017 |
+| Art. 13<sup>bis</sup> | Artikeltitel geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 13<sup>bis</sup>, Abs. 1 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 13<sup>bis</sup>, Abs. 2 | aufgehoben | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 14 | aufgehoben | 47–44 | 31.01.2012 | *keine Angabe* |
+| Art. 15 | aufgehoben | 47–44 | 31.01.2012 | *keine Angabe* |
+| Art. 16 | geändert | 41–7 | 22.11.2005 | *keine Angabe* |
+| Art. 17 | geändert | 41–7 | 22.11.2005 | *keine Angabe* |
+| Art. 17 | aufgehoben | 2016-077 | 28.06.2016 | 01.01.2017 |
+| Art. 17<sup>bis</sup> | eingefügt | 2016-077 | 28.06.2016 | 28.06.2016 |
+| Art. 17<sup>bis</sup> | Artikeltitel geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>bis</sup>, Abs. 1 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>bis</sup>, Abs. 2 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>ter</sup> | eingefügt | 2016-077 | 28.06.2016 | 28.06.2016 |
+| Art. 17<sup>quater</sup> | eingefügt | 2016-077 | 28.06.2016 | 28.06.2016 |
+| Art. 17<sup>quater</sup>, Abs. 1 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>quater</sup>, Abs. 2, a) | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>quater</sup>, Abs. 2, b) | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>quinquies</sup> | eingefügt | 2016-077 | 28.06.2016 | 28.06.2016 |
+| Art. 17<sup>quinquies</sup>, Abs. 1, g) | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>quinquies</sup>, Abs. 1, g), 1. | aufgehoben | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>quinquies</sup>, Abs. 1, g), 2. | aufgehoben | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>quinquies</sup>, Abs. 1, h) | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>quinquies</sup>, Abs. 1, h), 1. | aufgehoben | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>quinquies</sup>, Abs. 1, h), 2. | aufgehoben | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>sexies</sup> | eingefügt | 2016-077 | 28.06.2016 | 28.06.2016 |
+| Art. 17<sup>septies</sup> | eingefügt | 2016-077 | 28.06.2016 | 28.06.2016 |
+| Art. 17<sup>septies</sup>, Abs. 1 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>septies</sup>, Abs. 2 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>octies</sup> | eingefügt | 2016-077 | 28.06.2016 | 28.06.2016 |
+| Art. 17<sup>octies</sup> | Artikeltitel geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>octies</sup>, Abs. 1 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>octies</sup>, Abs. 1, a) | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>octies</sup>, Abs. 1, b) | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>octies</sup>, Abs. 1, c) | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>octies</sup>, Abs. 1, d) | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>octies</sup>, Abs. 1, e) | eingefügt | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>octies</sup>, Abs. 2 | aufgehoben | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>octies</sup>, Abs. 3 | eingefügt | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>novies</sup> | eingefügt | 2016-077 | 28.06.2016 | 28.06.2016 |
+| Art. 17<sup>novies</sup>, Abs. 1 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 17<sup>decies</sup> | eingefügt | 2016-077 | 28.06.2016 | 28.06.2016 |
+| Art. 17<sup>decies</sup>, Abs. 1, b) | aufgehoben | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 18 | geändert | 47–44 | 31.01.2012 | *keine Angabe* |
+| Art. 18 | aufgehoben | 2016-077 | 28.06.2016 | 01.01.2017 |
+| Art. 23 | eingefügt | 2016-077 | 28.06.2016 | 01.01.2017 |
+| Art. 24 | eingefügt | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 25 | eingefügt | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 26 | eingefügt | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 27 | eingefügt | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 28 | eingefügt | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 29 | eingefügt | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 30 | eingefügt | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 31 | eingefügt | 2024-028 | 25.06.2024 | 01.01.2025 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 22.09.2002 | 01.01.2003 | Erlass | Grunderlass | 37–84 |
+| 22.11.2005 | *keine Angabe* | Art. 1 | geändert | 41–7 |
+| 22.11.2005 | *keine Angabe* | Art. 2 | geändert | 41–7 |
+| 22.11.2005 | *keine Angabe* | Art. 2<sup>bis</sup> | eingefügt | 41–7 |
+| 22.11.2005 | *keine Angabe* | Art. 5 | geändert | 41–7 |
+| 22.11.2005 | *keine Angabe* | Art. 6 | geändert | 41–7 |
+| 22.11.2005 | *keine Angabe* | Art. 9 | geändert | 41–7 |
+| 22.11.2005 | *keine Angabe* | Art. 16 | geändert | 41–7 |
+| 22.11.2005 | *keine Angabe* | Art. 17 | geändert | 41–7 |
+| 31.01.2012 | *keine Angabe* | Art. 3 | geändert | 47–44 |
+| 31.01.2012 | *keine Angabe* | Art. 4 | geändert | 47–44 |
+| 31.01.2012 | *keine Angabe* | Art. 10 | aufgehoben | 47–44 |
+| 31.01.2012 | *keine Angabe* | Art. 11 | aufgehoben | 47–44 |
+| 31.01.2012 | *keine Angabe* | Art. 12 | geändert | 47–44 |
+| 31.01.2012 | *keine Angabe* | Art. 14 | aufgehoben | 47–44 |
+| 31.01.2012 | *keine Angabe* | Art. 15 | aufgehoben | 47–44 |
+| 31.01.2012 | *keine Angabe* | Art. 18 | geändert | 47–44 |
+| 04.08.2015 | 01.06.2016 | Art. 5 | Artikeltitel geändert | 2016-047 |
+| 04.08.2015 | 01.06.2016 | Art. 5, Abs. 1 | geändert | 2016-047 |
+| 04.08.2015 | 01.06.2016 | Art. 5, Abs. 2 | geändert | 2016-047 |
+| 04.08.2015 | 01.06.2016 | Art. 5, Abs. 2, a) | eingefügt | 2016-047 |
+| 04.08.2015 | 01.06.2016 | Art. 5, Abs. 2, b) | eingefügt | 2016-047 |
+| 04.08.2015 | 01.06.2016 | Art. 5, Abs. 3 | eingefügt | 2016-047 |
+| 04.08.2015 | 01.06.2016 | Art. 5, Abs. 4 | eingefügt | 2016-047 |
+| 28.06.2016 | 01.01.2017 | Art. 6, Abs. 2, c) | geändert | 2016-077 |
+| 28.06.2016 | 01.01.2017 | Art. 6, Abs. 2, g) | geändert | 2016-077 |
+| 28.06.2016 | 01.01.2017 | Art. 6, Abs. 2, h) | eingefügt | 2016-077 |
+| 28.06.2016 | 01.01.2017 | Art. 11<sup>bis</sup> | eingefügt | 2016-077 |
+| 28.06.2016 | 01.01.2017 | Art. 13, Abs. 1 | geändert | 2016-077 |
+| 28.06.2016 | 01.01.2017 | Art. 13<sup>bis</sup> | eingefügt | 2016-077 |
+| 28.06.2016 | 01.01.2017 | Art. 17 | aufgehoben | 2016-077 |
+| 28.06.2016 | 28.06.2016 | Art. 17<sup>bis</sup> | eingefügt | 2016-077 |
+| 28.06.2016 | 28.06.2016 | Art. 17<sup>ter</sup> | eingefügt | 2016-077 |
+| 28.06.2016 | 28.06.2016 | Art. 17<sup>quater</sup> | eingefügt | 2016-077 |
+| 28.06.2016 | 28.06.2016 | Art. 17<sup>quinquies</sup> | eingefügt | 2016-077 |
+| 28.06.2016 | 28.06.2016 | Art. 17<sup>sexies</sup> | eingefügt | 2016-077 |
+| 28.06.2016 | 28.06.2016 | Art. 17<sup>septies</sup> | eingefügt | 2016-077 |
+| 28.06.2016 | 28.06.2016 | Art. 17<sup>octies</sup> | eingefügt | 2016-077 |
+| 28.06.2016 | 28.06.2016 | Art. 17<sup>novies</sup> | eingefügt | 2016-077 |
+| 28.06.2016 | 28.06.2016 | Art. 17<sup>decies</sup> | eingefügt | 2016-077 |
+| 28.06.2016 | 01.01.2017 | Art. 18 | aufgehoben | 2016-077 |
+| 28.06.2016 | 01.01.2017 | Art. 23 | eingefügt | 2016-077 |
+| 02.02.2021 | 01.04.2021 | Art. 2<sup>bis</sup>, Abs. 1 | geändert | 2021-026 |
+| 02.02.2021 | 01.04.2021 | Art. 2<sup>bis</sup>, Abs. 1, a) | eingefügt | 2021-026 |
+| 02.02.2021 | 01.04.2021 | Art. 2<sup>bis</sup>, Abs. 1, b) | eingefügt | 2021-026 |
+| 02.02.2021 | 01.04.2021 | Art. 3, Abs. 1 | geändert | 2021-026 |
+| 02.02.2021 | 01.04.2021 | Art. 4<sup>bis</sup> | eingefügt | 2021-026 |
+| 02.02.2021 | 01.04.2021 | Art. 4<sup>ter</sup> | eingefügt | 2021-026 |
+| 02.02.2021 | 01.04.2021 | Art. 4<sup>quater</sup> | eingefügt | 2021-026 |
+| 25.06.2024 | 01.01.2025 | Erlasstitel | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 1 | aufgehoben | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 2 | Artikeltitel geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 2, Abs. 1 | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 2, Abs. 2 | aufgehoben | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 2<sup>bis</sup>, Abs. 1 | aufgehoben | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 2<sup>bis</sup>, Abs. 2 | eingefügt | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 2<sup>bis</sup>, Abs. 3 | eingefügt | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 3, Abs. 1, c) | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 3, Abs. 1, d) | eingefügt | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 3, Abs. 1, e) | eingefügt | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 4 | aufgehoben | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 4<sup>bis</sup>, Abs. 1 | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 4<sup>bis</sup>, Abs. 1<sup>bis</sup> | eingefügt | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 4<sup>ter</sup> | Artikeltitel geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 4<sup>ter</sup>, Abs. 1 | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 4<sup>quater</sup> | aufgehoben | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 5, Abs. 1 | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 5, Abs. 2 | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 5, Abs. 2, a) | aufgehoben | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 5, Abs. 2, b) | aufgehoben | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 6, Abs. 1 | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 6, Abs. 2 | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 6, Abs. 2, g) | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 6, Abs. 2, h) | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 6, Abs. 2, i) | eingefügt | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 6, Abs. 2, j) | eingefügt | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 6, Abs. 2, k) | eingefügt | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 8, Abs. 1 | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 8, Abs. 2 | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 13<sup>bis</sup> | Artikeltitel geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 13<sup>bis</sup>, Abs. 1 | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 13<sup>bis</sup>, Abs. 2 | aufgehoben | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>bis</sup> | Artikeltitel geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>bis</sup>, Abs. 1 | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>bis</sup>, Abs. 2 | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>quater</sup>, Abs. 1 | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>quater</sup>, Abs. 2, a) | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>quater</sup>, Abs. 2, b) | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>quinquies</sup>, Abs. 1, g) | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>quinquies</sup>, Abs. 1, g), 1. | aufgehoben | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>quinquies</sup>, Abs. 1, g), 2. | aufgehoben | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>quinquies</sup>, Abs. 1, h) | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>quinquies</sup>, Abs. 1, h), 1. | aufgehoben | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>quinquies</sup>, Abs. 1, h), 2. | aufgehoben | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>septies</sup>, Abs. 1 | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>septies</sup>, Abs. 2 | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>octies</sup> | Artikeltitel geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>octies</sup>, Abs. 1 | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>octies</sup>, Abs. 1, a) | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>octies</sup>, Abs. 1, b) | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>octies</sup>, Abs. 1, c) | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>octies</sup>, Abs. 1, d) | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>octies</sup>, Abs. 1, e) | eingefügt | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>octies</sup>, Abs. 2 | aufgehoben | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>octies</sup>, Abs. 3 | eingefügt | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>novies</sup>, Abs. 1 | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 17<sup>decies</sup>, Abs. 1, b) | aufgehoben | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 24 | eingefügt | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 25 | eingefügt | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 26 | eingefügt | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 27 | eingefügt | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 28 | eingefügt | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 29 | eingefügt | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 30 | eingefügt | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 31 | eingefügt | 2024-028 |
+
+[^1]: ABl 2001, 2671 ff.
+[^2]: sGS 111.1.
+[^3]: Abgekürzt GSV. Vom Grossen Rat erlassen am 7. Mai 2002; nach unbenützter Referendumsfrist bzw. mit dem Grossratsbeschluss über die Spitalverbunde rechtsgültig geworden am 22. September 2002; in Vollzug ab 1. Januar 2003.
+[^4]: sGS 320.1.
+[^5]: sGS 311.1.
+[^6]: sGS 143.1.
+[^7]: Art. 7 Abs. 1 RIG, sGS 125.1.
+[^8]: Art. 7 Abs. 1 RIG, sGS 125.1.
+[^9]: Art. 7 Abs. 1 RIG, sGS 125.1.
+[^10]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^11]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^12]: sGS 320.20.
