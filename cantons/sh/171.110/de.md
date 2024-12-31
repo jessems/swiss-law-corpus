@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "171.110"
 title: "Geschäftsordnung des Kantonsrates Schaffhausen"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/246068/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249370/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14019"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Schaffhausen
 
 Geschäftsordnung des Kantonsrates
 Schaffhausen *
-Vom 20. Dezember 1999 (Stand 1. Mai 2022)
+Vom 20. Dezember 1999 (Stand 1. Januar 2025)
 Der Kantonsrat Schaffhausen,
 gestützt auf Art. 37 der Kantonsverfassung und Art. 44 des Gesetzes über
 den Kantonsrat vom 20. Mai 1996, *
@@ -27,40 +27,47 @@ beschliesst:
 
 Zusammensetzung
 
-Das Büro des Kantonsrates besteht aus dem Präsidenten bzw. der Präsidentin (Präsidium), dem bzw. der 1. und 2. Vizepräsidenten bzw. Vizepräsidentin (Vizepräsidium) und zwei Stimmenzählern bzw. Stimmenzählerinnen
-sowie Ersatzstimmenzählern bzw. Ersatzstimmenzählerinnen. Es setzt sich
-aus Vertretern und Vertreterinnen aller Fraktionen zusammen. Der Sekretär
-bzw. die Sekretärin des Kantonsrates nimmt an den Sitzungen mit beratender Stimme teil. *
+Das Büro des Kantonsrates besteht aus 7 Mitgliedern und vereinigt folgende Funktionen: Präsident bzw. Präsidentin (Präsidium), 1. und 2. Vizepräsident bzw. Vizepräsidentin (Vizepräsidium), zwei Stimmenzähler bzw. Stimmenzählerinnen und zwei Ersatzstimmenzähler bzw. Ersatzstimmenzählerinnen. Bei der Bestellung des Büros des Kantonsrates sind die Fraktionen
+entsprechend ihrer Mitgliederzahl zu berücksichtigen. Der Sekretär bzw. die
+Sekretärin nimmt an den Sitzungen mit beratender Stimme teil. *
 1
 
-Das Präsidium kann den Regierungspräsidenten bzw. die Regierungspräsidentin sowie den Staatsschreiber bzw. die Staatsschreiberin zu den Sitzungen des Ratsbüros einladen.
+Das Präsidium und die beiden Vizepräsidenten bzw. Vizepräsidentinnen
+(Vizepräsidium) bilden die Geschäftsleitung. *
 2
 
-Ausserdem kann das Präsidium die Fraktionsvorsitzenden mit Stimmrecht
-zu den Verhandlungen des Büros beiziehen (Präsidentenkonferenz). Das
-Recht, eine Präsidentenkonferenz einberufen zu lassen, steht zudem jedem
-und jeder Fraktionsvorsitzenden zu.
+Die Geschäftsleitung kann den Regierungspräsidenten bzw. die Regierungspräsidentin sowie den Staatsschreiber bzw. die Staatsschreiberin zu
+den Sitzungen des Ratsbüros einladen. *
 3
 
-§ 2
-
-Wahl
-
-Der Präsident bzw. die Präsidentin sowie die beiden Vizepräsidenten bzw.
-Vizepräsidentinnen werden vom Kantonsrat auf ein Jahr gewählt. Sie sind in
-die gleichen Ämter für das nächste Jahr nicht wieder wählbar. *
-1
+Ausserdem kann die Geschäftsleitung die Fraktionsvorsitzenden mit
+Stimmrecht zu den Verhandlungen des Büros beiziehen (Präsidentenkonferenz). Das Recht, eine Präsidentenkonferenz einberufen zu lassen, steht zudem jedem und jeder Fraktionsvorsitzenden zu. *
+4
 
 1
 * Änderungstabellen am Schluss des Erlasses
 
 171.110
+§ 2
 
 Kanton Schaffhausen
+Wahl
 
-Die Stimmenzähler bzw. Stimmenzählerinnen werden ebenfalls für ein Jahr
-gewählt. Sie sind wieder wählbar.
+Der Präsident bzw. die Präsidentin sowie die beiden Vizepräsidenten bzw.
+Vizepräsidentinnen werden vom Kantonsrat für ein Jahr gewählt. Sie sind in
+die gleichen Ämter für das nächste Jahr nicht wieder wählbar. Ausnahmsweise ist die Wiederwahl zulässig, wenn er oder sie noch kein ganzes Jahr
+in diesem Amt war. *
+1
+
+Die Reihenfolge der Besetzung der Präsidien richtet sich in der Regel nach
+einem Turnus, der den Durchschnitt des Wähleranteils der Fraktionen in den
+letzten drei Kantonsratswahlen berücksichtigt. *
 2
+
+Die Stimmenzähler bzw. Stimmenzählerinnen und die Ersatzstimmenzähler
+bzw. Ersatzstimmenzählerinnen werden ebenfalls für ein Jahr gewählt. Sie
+sind wieder wählbar. *
+3
 
 § 3
 1
@@ -79,7 +86,7 @@ g) *
 
 § 4
 
-vertritt den Kantonsrat nach aussen
+vertritt den Kantonsrat nach aussen, sofern die Geschäftsleitung dazu nicht in der Lage ist
 legt die proportionale Vertretung der Fraktionen in den Kommissionen
 und die Zuteilung der Kommissionsvorsitze an die Fraktionen fest
 bereitet im Rahmen der Präsidentenkonferenz die Wahlgeschäfte
@@ -99,15 +106,43 @@ Der Präsident bzw. die Präsidentin wacht über die Einhaltung der Geschäftsor
 
 2
 
+2
+
 …*
 
+Kanton Schaffhausen
 § 5
+
+171.110
 
 Vizepräsidium
 
 Das Vizepräsidium übernimmt die Aufgaben des Präsidiums, wenn dieses
 an der Ausübung des Amtes verhindert ist oder sich an den Beratungen beteiligen will.
 1
+
+§ 5a *
+
+Geschäftsleitung
+
+Die Geschäftsleitung des Kantonsrates besteht aus dem Präsidium und Vizepräsidium. Sie
+1
+
+a)
+b)
+c)
+d)
+
+vertritt den Kantonsrat nach aussen
+stellt dem Kantonsrat Antrag auf Zuweisung der Vorlagen des Regierungsrates an die Kommissionen
+setzt in Absprache mit dem Regierungsrat für jede Sitzung die Tagesordnung fest
+bespricht bei Dringlichkeit Verfahrensfragen sowie andere den
+Kantonsrat betreffende Angelegenheiten und kann allenfalls Berichte
+und Anträge für das Büro vorbereiten
+
+Die Geschäftsleitung orientiert das Büro und die Fraktionen über die sie
+betreffenden Angelegenheiten umgehend.
+2
 
 § 6
 
@@ -116,12 +151,7 @@ Stimmenzähler bzw. Stimmenzählerinnen
 Die Stimmenzähler bzw. die Stimmenzählerinnen stellen bei Abstimmungen und Wahlen das Ergebnis fest.
 1
 
-2
-
-Kanton Schaffhausen
 § 7
-
-171.110
 
 Verhandlungsordnung
 
@@ -141,12 +171,27 @@ dem Sekretariat des Kantonsrates und der Staatskanzlei schriftlich bekannt
 zu geben. *
 2
 
+3
+
+171.110
 § 9
 
+Kanton Schaffhausen
 Vertretungsrecht der Fraktionen
 
 Bei der Bestellung von Kommissionen sind die Fraktionen entsprechend ihrer Mitgliederzahl zu berücksichtigen.
 1
+
+Eine ausserordentliche Gesamterneuerungswahl von ständigen Kommissionen für den Rest der Amtsdauer findet statt, wenn: *
+2
+
+a)
+b)
+
+eine Änderung der Mitgliederzahl einer Fraktion dazu führt, dass eine
+Fraktion in der Kommission nicht mehr gemäss dem angepassten
+Verteilschlüssel vertreten ist;
+eine neue Fraktion gebildet oder eine Fraktion aufgelöst wird.
 
 1.3 Kommissionen
 § 10
@@ -158,6 +203,10 @@ Der Kantonsrat wählt für die Amtsdauer folgende ständigen Aufsichtskommission
 
 1. *
 
+2. *
+
+4
+
 die Geschäftsprüfungskommission (9 Mitglieder) für die Prüfung und
 Vorberatung der Verwaltungsberichte, der Staatsrechnung und der
 Voranschläge, des Geschäftsberichts der Kantonalbank sowie anderer Geschäfte, die ihr vom Kantonsrat zugewiesen werden. Der Regierungsrat hat die Geschäftsprüfungskommission zu konsultieren,
@@ -166,13 +215,6 @@ juristischen Personen, an denen der Kanton eine Mehrheitsbeteiligung hält, die 
 umfassend über die Projekte zur Förderung der Regional- und
 Standortentwicklung und gibt ihr Auskunft über die Empfänger, Art
 und Umfang sowie Verwendung der im Rahmen des Wirtschaftsförderungsgesetzes geförderten Projekte. Die Angaben über die Empfänger sowie über den Verwendungszweck sind vertraulich und dürfen nicht veröffentlicht werden
-3
-
-171.110
-2. *
-
-Kanton Schaffhausen
-
 die Justizkommission (5 Mitglieder) für die Prüfung und Vorberatung
 des Amtsberichts des Obergerichts und der Beschwerden über das
 Obergericht, die Vorberatung des Voranschlages des Regierungsrates und der Staatsrechnung, soweit sie die Gerichte betreffen, unter
@@ -182,6 +224,10 @@ Vorbereitung von Wahlen in der Justiz, wenn keiner andern Stelle ein
 Vorschlagsrecht zusteht, und die Behandlung weiterer Geschäfte, die
 ihr der Kantonsrat zuweist
 
+Kanton Schaffhausen
+
+171.110
+
 Daneben wählt der Kantonsrat für die Amtsdauer folgende weitere ständige
 Kommissionen:
 2
@@ -189,6 +235,7 @@ Kommissionen:
 1. *
 
 2. *
+2.1 *
 3. *
 
 die Gesundheitskommission (9 Mitglieder) für die Wahrnehmung der
@@ -197,33 +244,52 @@ Aufgaben gemäss Art. 11 Abs. 2 und 3 des Spitalgesetzes vom
 betreffen, unter Vorbehalt der Zuständigkeit der Geschäftsprüfungskommission, sowie die Vorberatung der Planungsberichte gemäss
 Art. 4 des Spitalgesetzes und anderer Geschäfte im Bereich des Gesundheitswesens, die ihr der Kantonsrat zuweist
 …
+Die Kommission für Bau, Verkehr und Energie (9 Mitglieder) für die
+Prüfung und Vorberatung der Vorlagen und Geschäfte aus dem Bau-,
+Verkehrs- und Energiebereich
 Die Kommission für grenzüberschreitende Zusammenarbeit (7 Mitglieder) für die Prüfung und die Vorberatung der in die Zuständigkeit
 des Kantonsrates fallenden internationalen und interkantonalen Verträge und zur Behandlung weiterer Geschäfte der grenzüberschreitenden Zusammenarbeit, für welche der Kantonsrat zuständig ist. Sie
 bestimmt zudem aus den drei grössten Fraktionen Mitglieder des
 Kantons Schaffhausen in der Parlamentarier-Konferenz Bodensee.
-Bevor der Regierungsrat bedeutende internationale und interkantonale Verhandlungen aufnimmt, konsultiert er die Kommission für grenzüberschreitende Zusammenarbeit. Er informiert sie auch regelmässig, frühzeitig und umfassend über wichtige Entwicklungen in den
-grenzüberschreitenden Beziehungen
+Bevor der Regierungsrat bedeutende internationale und interkantonale Verhandlungen aufnimmt, konsultiert er die Kommission für grenzüberschreitende Zusammenarbeit. Er informiert sie auch umfassend
+und bezieht sie regelmässig und frühzeitig in wichtige Entwicklungen
+in den grenzüberschreitenden Beziehungen mit ein.
 
-Ein Ratsmitglied kann gleichzeitig nur einer der ständigen Kommissionen
-und nicht länger als acht aufeinanderfolgende Jahre der gleichen ständigen
-Kommission angehören.
+Ein Ratsmitglied kann gleichzeitig nur einer ständigen Aufsichtskommission
+oder der Gesundheitskommission und nicht länger als acht aufeinanderfolgende Jahre der gleichen ständigen Kommission angehören. *
 3
 
 Eine Fraktion kann nicht länger als zwei aufeinanderfolgende Jahre das
 Kommissionspräsidium einer ständigen Kommission übernehmen. *
 4
 
-4
+5
 
-Kanton Schaffhausen
-§ 11
+Die Vertretung eines Kommissionsmitglieds richtet sich nach § 11 Abs. 3. *
+
+Ein Kommissionsmitglied kann sich mit Zustimmung des Kantonsrates
+durch eine temporäre Stellvertretung über einen Zeitraum von 3 bis maximal
+9 Monaten vertreten lassen. *
+6
+
+5
 
 171.110
+§ 10a *
+
+Kanton Schaffhausen
+Vertretung in der IPBK
+
+Der Kantonsrat wählt unter Berücksichtigung der Fraktionsstärken drei Mitglieder sowie zwei Stellvertretungen als Vertretung des Kantonsrates in die
+Internationale Parlamentarier-Konferenz Bodensee (IPBK).
+1
+
+§ 11
 
 Spezialkommissionen
 
 Zur Vorberatung einzelner Geschäfte, die nicht einer der ständigen Kommissionen zugewiesen werden, wählt der Kantonsrat Spezialkommissionen
-von 5 bis 11 Mitgliedern. *
+von 7 bis 11 Mitgliedern. *
 1
 
 Vor der ersten Sitzung einer Spezialkommission können Kommissionsmitglieder in Absprache mit dem Präsidium ersetzt werden. Der Rat ist darüber
@@ -263,7 +329,12 @@ das amtsälteste Kommissionsmitglied die Eröffnung der Sitzung und die
 Durchführung der Konstituierung. *
 2
 
+6
+
+Kanton Schaffhausen
 § 14
+
+171.110
 
 Verhandlungsordnung
 
@@ -273,12 +344,6 @@ Die Bestimmungen über die Ratsverhandlungen gelten für die Verhandlungen der K
 Die Kommissionen werden in der Regel spätestens 5 Tage vor dem Sitzungsdatum zu einer Sitzung eingeladen.
 2
 
-5
-
-171.110
-
-Kanton Schaffhausen
-
 Für Abstimmungen, auch bei Wahlvorschlägen, gilt ausschliesslich das einfache Mehr. Der Vorsitzende bzw. die Vorsitzende stimmt mit. Ist die Zahl
 der Stimmen gleich, so gilt jene Hälfte als Mehrheit, bei der sich die Stimme
 des Vorsitzenden bzw. der Vorsitzenden befindet.
@@ -287,32 +352,47 @@ des Vorsitzenden bzw. der Vorsitzenden befindet.
 Eine Kommission ist beschlussfähig, wenn die Mehrheit ihrer Mitglieder anwesend ist.
 4
 
+Eine Kommission kann externe Fachunterunterstützung beiziehen. Das
+Ratsbüro ist über die jeweilige Auftragserteilung zu informieren. Die jährliche
+Ausgabenbefugnis für direkte Auftragserteilungen beträgt für die ständigen
+Kommissionen je 10'000 Franken und für die Spezialkommissionen je 5'000
+Franken. Eine Überschreitung der Ausgabenbefugnis ist nur mit Zustimmung
+des Ratsbüros erlaubt. *
+5
+
 § 15
 
 Sekretariat von Kommissionen
 
 Das Sekretariat und die Protokollführung werden vom Sekretariat des
-Kantonsrates besorgt, sofern diese Aufgaben nicht einem Mitarbeiter bzw.
-einer Mitarbeiterin der kantonalen Verwaltung, einem Mitglied der Kommission oder einer aussenstehenden Person übertragen werden. *
+Kantonsrates besorgt. Ausnahmsweise kann diese Aufgabe einem Mitarbeiter bzw. einer Mitarbeiterin der kantonalen Verwaltung oder einer aussenstehenden Person übertragen werden. *
 1
 
 Die Kommissionsbeschlüsse sind wörtlich, die Voten zusammengefasst
-wiederzugeben. Für die Protokollierung können die Verhandlungen auf Tonband aufgenommen werden. Wenn die Kommission das Protokoll genehmigt
-hat, sind diese Aufnahmen zu löschen.
+wiederzugeben. Für die Protokollierung können die Verhandlungen mittels
+Tonaufnahme aufgenommen werden. Wenn die Kommission das Protokoll
+genehmigt hat, sind diese Aufnahmen zu löschen. *
 2
 
 § 16
 
 Berichterstattung
 
-Jede Kommission unterbreitet dem Kantonsrat über das von ihr beratene
-Geschäft schriftlich oder mündlich Bericht. *
+Die Kommission unterbreitet dem Kantonsrat über das von ihr beratene
+Geschäft schriftlich oder mündlich Bericht. Sie kann Antrag auf Beratung im
+vereinfachten Verfahren gemäss § 45 Abs. 3 stellen. *
 1
 
 Sie bezeichnet zur Begründung ihrer Anträge einen Sprecher bzw. eine
 Sprecherin, der oder die während der Dauer der Beratungen am Tisch des
 Sekretariats Platz nimmt.
 2
+
+7
+
+171.110
+
+Kanton Schaffhausen
 
 Die Minderheit einer Kommission hat das Recht, einen Sprecher bzw. eine
 Sprecherin zu bezeichnen.
@@ -330,12 +410,6 @@ Sekretariat des Kantonsrates *
 Der Kantonsrat wählt für die Amtsdauer einen Sekretär bzw. eine Sekretärin, welcher bzw. welche die Protokollführung, die Korrespondenz und die
 Ausfertigung der Beschlüsse des Kantonsrates besorgt. *
 1
-
-6
-
-Kanton Schaffhausen
-
-171.110
 
 Alle vom Kantonsrat ausgehenden Aktenstücke sind vom Präsidium und
 vom Sekretariat zu unterzeichnen. *
@@ -373,6 +447,12 @@ die Ergebnisse von Abstimmungen und Wahlen sowie die gefassten Beschlüsse entha
 betreffenden Geschäfte behandelt werden. *
 1
 
+8
+
+Kanton Schaffhausen
+
+171.110
+
 Die Protokolle werden veröffentlicht. Das Büro regelt die Art und Weise der
 Veröffentlichung und legt fest, wem die gedruckte Version des Protokolls unentgeltlich abgegeben wird. *
 2
@@ -381,12 +461,6 @@ Als technisches Hilfsmittel kann für die Protokollierung ein Aufnahmegerät
 eingesetzt werden. Nach Genehmigung des Protokolls durch das Büro wird
 die Tonaufnahme wieder gelöscht. Über die ausnahmsweise längere Aufbewahrung von Tonaufnahmen entscheidet das Büro. *
 3
-
-7
-
-171.110
-
-Kanton Schaffhausen
 
 2 Ratstätigkeit und Beziehungen zu Behörden
 § 20
@@ -423,13 +497,16 @@ Die Staatskanzlei stellt die Verbindung zwischen dem Regierungsrat und
 dem Kantonsrat sicher. *
 1
 
-Der Staatsschreiber bzw. die Staatsschreiberin besorgt die Rechtsberatung
-des Präsidiums, der Fraktionspräsidien sowie bei Bedarf der Kommissionsvorsitzenden des Kantonsrates. Er bzw. sie kann vom Präsidium des
-Kantonsrates oder vom Regierungsrat zu den Verhandlungen des Kantonsrates beigezogen werden oder daran teilnehmen. *
+Der Staatsschreiber bzw. die Staatsschreiberin sowie die juristischen Fachkräfte des Sekretariates besorgen die Rechtsberatung des Präsidiums, der
+Geschäftsleitung, der Fraktionspräsidien so-wie bei Bedarf der Kommissionsvorsitzenden des Kantonsrates. *
 2
 
+9
+
+171.110
 § 23
 
+Kanton Schaffhausen
 Sekretariat, Archiv
 
 Die Kanzlei-, Weibel-, Archiv- und die weiteren administrativen Aufgaben
@@ -438,12 +515,6 @@ für den Kantonsrat werden in gegenseitiger Absprache von der Staatskanzlei und 
 
 Während der Sitzungen des Kantonsrates ist der Weibeldienst gewährleistet. *
 2
-
-8
-
-Kanton Schaffhausen
-
-171.110
 
 Protokolle des Kantonsrates, seines Büros und seiner Kommissionen sowie alle weiteren Akten sind der Staatskanzlei zu übergeben, die für ihre
 zweckmässige Verwahrung verantwortlich ist. *
@@ -491,6 +562,12 @@ Alterspräsidenten bzw. von der Alterspräsidentin durch die Ablegung des
 Gelübdes in Pflicht genommen.
 1
 
+10
+
+Kanton Schaffhausen
+
+171.110
+
 Das Gelübde lautet: «Die Mitglieder des Kantonsrates geloben, die Ehre,
 die Wohlfahrt und den Nutzen des Kantons Schaffhausen zu fördern und ihr
 Amt der Verfassung und den Gesetzen gemäss nach bestem Wissen und
@@ -502,12 +579,8 @@ Der Alterspräsident bzw. die Alterspräsidentin sowie nach der konstituierenden
 Weise in Pflicht zu nehmen. *
 3
 
-9
-
-171.110
 § 28
 
-Kanton Schaffhausen
 Konstituierung und erste Amtshandlungen
 
 Anschliessend an die Inpflichtnahme nimmt der Kantonsrat die Wahl des
@@ -547,28 +620,26 @@ Der Kantonsrat tritt auf Einladung des Präsidenten bzw. der Präsidentin zu
 seinen Sitzungen zusammen. *
 1
 
+11
+
+171.110
 § 31
 1
+
+Kanton Schaffhausen
+Einladungsgründe
 
 Sitzungen des Kantonsrates finden statt: *
 
 a)
 b)
 c)
+§ 32
 
-10
-
-Einladungsgründe
 wenn das Präsidium es für notwendig erachtet
 auf schriftlich begründetes Begehren von mindestens einem Viertel
 der Ratsmitglieder
 auf Verlangen des Regierungsrates
-
-Kanton Schaffhausen
-§ 32
-
-171.110
-
 Geschäftsliste
 
 Die Einladung hat die Liste der verhandlungsbereiten Geschäfte sowie der
@@ -611,7 +682,12 @@ Kantonsrates zu entschuldigen. *
 Kurze, begründete Abwesenheit während einer Sitzung muss dem Präsidium mitgeteilt werden.
 2
 
+12
+
+Kanton Schaffhausen
 § 36
+
+171.110
 
 Absenzenverzeichnis
 
@@ -625,16 +701,12 @@ Beschlussfähigkeit
 Der Kantonsrat ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist. *
 1
 
-11
-
-171.110
 § 38
 
-Kanton Schaffhausen
 Sitzungszeit
 
-Die Sitzungen des Kantonsrates finden in der Regel an einem Vormittag
-statt. Sie dauern bis vier Stunden. *
+Die Sitzungen des Kantonsrates finden in der Regel alle zwei Wochen an
+einem Vormittag statt. Sie dauern bis vier Stunden. *
 1
 
 Sitzungen können auch am Nachmittag oder Abend stattfinden. Sessionen
@@ -654,8 +726,9 @@ Der Präsident bzw. die Präsidentin eröffnet die Sitzung mit der Bekanntgabe d
 
 Tagesordnung
 
-Aufgrund der Geschäftsliste setzt das Präsidium in Absprache mit dem Regierungsrat für jede Sitzung die Tagesordnung fest. Diese kann durch den
-Kantonsrat geändert werden. *
+Aufgrund der Geschäftsliste setzt die Geschäftsleitung des Kantonsrates in
+Absprache mit dem Regierungsrat für jede Sitzung die Tagesordnung fest.
+Diese kann durch den Kantonsrat geändert werden. *
 1
 
 Alle Geschäfte, deren Eingang bekannt gegeben worden sind, müssen in
@@ -667,8 +740,12 @@ werden, sofern eine Zweidrittelmehrheit der anwesenden Ratsmitglieder es
 beschliesst.
 3
 
+13
+
+171.110
 § 41
 
+Kanton Schaffhausen
 Wortbegehren, Wortergreifen
 
 Jedes Ratsmitglied, das zu einem Geschäft sprechen oder einen Antrag
@@ -682,12 +759,6 @@ Das Präsidium erteilt das Wort in der Reihenfolge der Anmeldungen.
 Sprecher und Sprecherinnen der Kommissionen und des Regierungsrates
 können das Wort jederzeit verlangen.
 3
-
-12
-
-Kanton Schaffhausen
-
-171.110
 
 Fraktionserklärungen in knapper Form sind zulässig. Sie dürfen höchstens
 drei Minuten dauern, sind vor Beginn der Sitzung dem Ratspräsidium anzumelden und in schriftlicher Form dem Ratssekretariat abzugeben. Eine Diskussion findet nicht statt. *
@@ -728,16 +799,18 @@ Auch ein Ratsmitglied hat das Recht, gegen ein anderes den Ordnungsruf
 vom Präsidium zu verlangen.
 2
 
+14
+
+Kanton Schaffhausen
+
+171.110
+
 Erhebt das betroffene Ratsmitglied Einspruch gegen den Ordnungsruf, so
 entscheidet der Kantonsrat ohne Diskussion sofort. *
 3
 
-13
-
-171.110
 § 44
 
-Kanton Schaffhausen
 Eintreten
 
 Bei der Beratung einer Vorlage findet in der Regel zuerst eine Eintretensdiskussion statt. Sie gibt Gelegenheit, eine Beurteilung der Vorlage vorzunehmen und grundsätzlich Stellung zu beziehen. Dabei haben die Sprechenden der Kommissionen und des Regierungsrates den Vorrang.
@@ -772,8 +845,18 @@ werden. *
 
 …*
 
+Der Kantonsrat stimmt ohne Beratung über eine Vorlage ab, wenn ein
+Kommissionsantrag auf Beratung im vereinfachten Verfahren gemäss § 16
+Abs. 1 vorliegt, dieser Antrag auf der Traktandenliste bei der entsprechenden Vorlage vermerkt ist und nicht mindestens fünf Mitglieder des Kantonsrates oder ein Mitglied des Regierungsrates vor der Abstimmung über die
+Vorlage durch einfaches Handerheben Widerspruch gegen die direkte Abstimmung erheben. Ein Widerspruch wird nicht begründet. Kommt er zustande, ist das Geschäft an der nächsten Sitzung des Kantonsrates zu beraten. *
+3a
+
+15
+
+171.110
 § 46
 
+Kanton Schaffhausen
 Zweite Beratung
 
 Das Ergebnis der ersten Beratung eines Geschäftes wird mit Einschluss
@@ -793,12 +876,7 @@ In besonderen Fällen kann der Kantonsrat mit einer Zweidrittelmehrheit der
 anwesenden Ratsmitglieder eine dritte Beratung eines Geschäftes beschliessen. Vorbehalten bleibt § 48 Abs. 2. *
 1
 
-14
-
-Kanton Schaffhausen
 § 48
-
-171.110
 
 Anträge
 
@@ -839,7 +917,12 @@ Verschiebung des Geschäfts
 Ordnungsanträge können jederzeit gestellt werden. Sie sind vor den materiellen Anträgen zu behandeln.
 2
 
+16
+
+Kanton Schaffhausen
 § 50
+
+171.110
 
 Schluss der Beratungen
 
@@ -861,12 +944,6 @@ Wiedererwägungsantrag, Rückkommensantrag
 Am Schluss der ersten und der zweiten Beratung kann jedes Ratsmitglied
 mit einer kurzen Begründung beantragen, auf einen bestimmt zu bezeichnenden Teil des Geschäftes zurückzukommen oder einen gefassten Beschluss in Wiedererwägung zu ziehen.
 1
-
-15
-
-171.110
-
-Kanton Schaffhausen
 
 Stimmt der Kantonsrat einem solchen Antrag zu, so findet über diesen Teil
 eines Geschäftes oder den Beschluss nochmals eine freie Beratung statt. *
@@ -905,6 +982,11 @@ c)
 Der Antrag der vorberatenden Kommission
 Anträge, welche diesen Antrag integral ersetzen wollen
 Anträge auf Streichung bzw. Ablehnung des Kommissionsantrages
+17
+
+171.110
+
+Kanton Schaffhausen
 
 Abänderungsanträge beziehen sich auf einen Hauptantrag, Unterabänderungsanträge auf einen Abänderungsantrag.
 2
@@ -925,12 +1007,6 @@ welche als Abänderungs- bzw. Unterabänderungsanträge gelten.
 Unterabänderungsanträge sind vor den Abänderungsanträgen und diese
 vor den Hauptanträgen zur Abstimmung zu bringen. In Ausnahmefällen können unbereinigte Hauptanträge in Grundsatzabstimmungen einander gegenübergestellt werden.
 2
-
-16
-
-Kanton Schaffhausen
-
-171.110
 
 Sind auf einer Stufe mehrere Anträge eingereicht worden, werden sie einander in Eventualabstimmungen gegenübergestellt. Dabei gelten folgende
 Regeln:
@@ -966,6 +1042,12 @@ Besteht ein Geschäft aus mehreren Artikeln oder Teilen, so findet am Ende
 der Beratungen eine Schlussabstimmung statt.
 1
 
+18
+
+Kanton Schaffhausen
+
+171.110
+
 Bei zwei- oder dreimaliger Beratung von Gesetzen und anderen Geschäften findet die Schlussabstimmung erst nach der zweiten oder dritten Beratung statt.
 2
 
@@ -985,13 +1067,9 @@ Zahl der Stimmen gleich, so gilt jene Hälfte als Mehrheit, bei der sich die
 Stimme des Präsidiums befindet. Hat sich bei Stimmengleichheit das Präsidium der Stimme enthalten, fällt es den Stichentscheid. *
 3
 
-17
-
-171.110
 § 59 *
 1
 
-Kanton Schaffhausen
 Stimmabgabe
 
 Die Stimmabgabe erfolgt mittels einer elektronischen Abstimmungsanlage.
@@ -1023,8 +1101,12 @@ Wahlen sind geheim durchzuführen. Wenn für Kommissionen nicht mehr
 Kandidaten bzw. Kandidatinnen vorgeschlagen werden, als Sitze zu vergeben sind, können sie ohne Wahlgang als gewählt erklärt werden.
 1
 
+19
+
+171.110
 § 62
 
+Kanton Schaffhausen
 Wahlvorschläge
 
 Wahlvorschläge können vom Ratsbüro, den Fraktionen oder Ratsmitgliedern schriftlich oder mündlich unterbreitet werden. Schriftliche Vorschläge
@@ -1045,12 +1127,7 @@ bzw. Vizepräsidentinnen und die Stimmenzählenden des Kantonsrates für
 das nächste Jahr. *
 1
 
-18
-
-Kanton Schaffhausen
 § 64 *
-
-171.110
 
 Wahlen auf Ausschreibung
 
@@ -1073,6 +1150,12 @@ Mitteilung von Wahlergebnissen
 Die Ergebnisse der Wahlen werden den Gewählten, den Behörden sowie
 andern davon Betroffenen schriftlich mitgeteilt.
 1
+
+20
+
+Kanton Schaffhausen
+
+171.110
 
 6 Vorstösse
 6.1 Motion
@@ -1104,12 +1187,8 @@ des Kantonsrates ungültig zu erklären. Der Motionär bzw. die Motionärin ist
 zuvor anzuhören. Bei Uneinigkeit entscheidet der Kantonsrat endgültig. *
 1
 
-19
-
-171.110
 § 69
 
-Kanton Schaffhausen
 Beratung der Motion
 
 Die eingegangene Motion ist auf die Tagesordnung der nächsten Sitzung
@@ -1126,8 +1205,12 @@ geändert oder bis zur Beschlussfassung des Kantonsrates in ein Postulat
 oder eine Interpellation umgewandelt werden. *
 3
 
+21
+
+171.110
 § 70
 
+Kanton Schaffhausen
 Erledigung einer Motion
 
 Die erheblich erklärte Motion wird an den Regierungsrat oder an eine Kommission gewiesen, sofern der Kantonsrat nicht mit einer Zweidrittelmehrheit
@@ -1155,12 +1238,7 @@ Die Erledigung erheblich erklärter Motionen zur Einreichung einer Standesinitia
 Ergreifung des Kantonsreferendums durch den Regierungsrat. *
 6
 
-20
-
-Kanton Schaffhausen
 § 70a *
-
-171.110
 
 Volksmotion
 
@@ -1178,6 +1256,12 @@ statt. Ebenso kann sie nach der Einreichung weder geändert noch umgewandelt wer
 
 Im Übrigen gelten für die Anforderungen an eine Volksmotion sowie für deren Beratung und Erledigung die Bestimmungen über die Motionen.
 4
+
+22
+
+Kanton Schaffhausen
+
+171.110
 
 6.1a WoV-Motion bei Dienststellen mit Globalbudget *
 § 70b–70d *
@@ -1205,12 +1289,6 @@ Postulate sind entsprechend den Vorschriften über die Motionen einzureichen und
 Für die Erledigung eines Postulats gelten die Bestimmungen über die Motionen. Der Kantonsrat kann im Einzelfall die Erledigungsfristen verkürzen. *
 2
 
-21
-
-171.110
-
-Kanton Schaffhausen
-
 6.3 … *
 § 73–74 * …
 6.4 Interpellation
@@ -1225,12 +1303,17 @@ Eine Interpellation ist dem Sekretariat des Kantonsrates schriftlich einzureiche
 kurz mit neuen Aspekten ergänzt werden darf. *
 2
 
+23
+
+171.110
 § 76
 
+Kanton Schaffhausen
 Beratung der Interpellation
 
 Die eingegangene Interpellation ist auf die Tagesordnung der nächsten Sitzung zu setzen, sofern der Kantonsrat nicht mit einer Zweidrittelmehrheit der
-anwesenden Ratsmitglieder die sofortige Beratung beschliesst. *
+anwesenden Ratsmitglieder die sofortige Beratung beschliesst. Der
+Kantonsrat hat die Interpellation innert sechs Monaten zu beraten. *
 1
 
 Nach der Begründung durch den Interpellanten bzw. die Interpellantin erfolgt die mündliche oder schriftliche Beantwortung durch den Regierungsrat.
@@ -1248,12 +1331,6 @@ Kleine Anfrage
 
 Jedes Ratsmitglied hat das Recht, durch eine Kleine Anfrage über Angelegenheiten der kantonalen Verwaltung oder von öffentlichem Interesse Auskunft vom Regierungsrat zu verlangen.
 1
-
-22
-
-Kanton Schaffhausen
-
-171.110
 
 Eine Kleine Anfrage ist dem Regierungsrat schriftlich einzureichen. Die
 Staatskanzlei stellt über das Sekretariat des Kantonsrates den Ratsmitgliedern den Wortlaut der Kleinen Anfrage zu. *
@@ -1275,6 +1352,12 @@ Eine an den Kantonsrat gerichtete Petition oder Beschwerde ist an das Büro des 
 Spezialkommission dafür wählt. *
 1
 
+24
+
+Kanton Schaffhausen
+
+171.110
+
 Begehren, für welche die Zuständigkeit des Kantonsrates fehlt, offensichtlich abwegige oder undurchführbare Vorbringen sowie blosse Auskunftsbegehren beantwortet die zuständige Kommission direkt. In den übrigen Fällen
 erstattet sie Bericht und stellt Antrag auf Beantwortung.
 2
@@ -1290,76 +1373,137 @@ sowie andern davon Betroffenen schriftlich mitgeteilt.
 7 Sitzungsgeld und Entschädigungen
 § 81
 
-Sitzungsgeld
+Entschädigung *
 
-Die Mitglieder des Kantonsrates, des Büros und der Kommissionen beziehen für jede Sitzung, an der sie teilgenommen haben, ein Sitzungsgeld. Die
-Höhe des Sitzungsgeldes wird zu Beginn jeder Amtsperiode auf Antrag des
-Büros durch den Kantonsrat festgesetzt. *
+Die Ratsmitglieder erhalten eine jährliche Grundentschädigung in Höhe
+von 6'000 Franken. Mit der Grundentschädigung werden die allgemeinen
+Aufwendungen sowie die Aufwendungen für Aktenstudium, Partei- und Öffentlichkeitsarbeit abgegolten. *
 1
 
-Ratsmitglieder, die weniger als die halbe Sitzungsdauer anwesend sind, erhalten das halbe Sitzungsgeld.
+Der Ratspräsident oder die Ratspräsidentin erhält eine pauschale Entschädigung in Höhe von 4'000 Franken. Mit dieser Entschädigung wird die Sitzungsvorbereitung und die Öffentlichkeitsarbeit abgegolten. *
 2
 
-23
+Der 1. und 2. Vizepräsident bzw. Vizepräsidentin erhalten eine pauschale
+Entschädigung in Höhe von 3'000 Franken, die übrigen Mitglieder des Ratsbüros in Höhe von 2'000 Franken. Mit dieser Entschädigung wird der Mehraufwand im Rahmen der Geschäftsleitung sowie der Sitzungen des Ratsbüros abgegolten. *
+3
+
+Die Mitglieder der Geschäftsprüfungskommission erhalten eine jährliche
+pauschale Entschädigung in Höhe von 3'000 Franken. Mit dieser Entschädigung wird der Mehraufwand im Rahmen der Sitzungen der Geschäftsprüfungskommission abgegolten. *
+4
+
+Die Mitglieder der Justizkommission erhalten eine jährliche pauschale Entschädigung in Höhe von 2'000 Franken. Mit dieser Entschädigung wird der
+Mehraufwand im Rahmen der Sitzungen der Justizkommission und der
+Wahlvorbereitungskommission abgegolten. *
+5
+
+Die Mitglieder der Gesundheitskommission erhalten eine jährliche
+pauschale Entschädigung in Höhe von 2'000 Franken. Mit dieser Entschädigung wird der Mehraufwand im Rahmen der Sitzungen der Gesundheitskommission abgegolten. *
+6
+
+25
 
 171.110
 
 Kanton Schaffhausen
 
-Präsidenten und Präsidentinnen des Kantonsrates bzw. von Kommissionen
-des Kantonsrates beziehen für jede Sitzung, die sie leiten, das doppelte Sitzungsgeld. *
-3
+Die Mitglieder der Kommission für Bau, Verkehr und Energie erhalten eine
+jährliche pauschale Entschädigung in Höhe von 2'000 Franken. Mit dieser
+Entschädigung wird der Mehraufwand im Rahmen der Sitzungen der Kommission für Bau, Verkehr und Energie abgegolten. *
+7
+
+Die Mitglieder der Kommission für grenzüberschreitende Zusammenarbeit
+erhalten eine jährliche pauschale Entschädigung in Höhe von 1'000 Franken. Mit dieser Entschädigung wird der Mehraufwand im Rahmen der Sitzungen der Kommission für grenzüberschreitende Zusammenarbeit abgegolten. *
+8
+
+Das Ratsbüro kann für Ratsmitglieder, die besondere Untersuchungen
+durchführen, umfangreiche Akten prüfen oder Berichte und Ähnliches ausarbeiten müssen, auf Antrag der auftraggebenden Kommission eine Sonderentschädigung festsetzen. *
+9
 
 § 82
 
-Entschädigungen
+Sitzungsgeld *
 
-Die Ratsmitglieder erhalten eine Reiseentschädigung nach den Beschlüssen des Ratsbüros. *
+Die Ratsmitglieder beziehen für jede Kantonsratssitzung, an der sie teilgenommen haben, ein Sitzungsgeld in Höhe von 200 Franken. *
 1
 
-Das Präsidium bezieht am Ende des Präsidialjahres für Repräsentationsverpflichtungen eine pauschale Entschädigung, deren Höhe vom Büro des
-Kantonsrates festgelegt wird. *
+Die Mitglieder des Ratsbüros und der Kommissionen beziehen für jede
+Büro- bzw. Kommissionssitzung, an der sie teilgenommen haben, ein Sitzungsgeld in Höhe von 250 Franken. Das Sitzungsgeld entschädigt eine geplante Sitzungsdauer von vier Stunden. Für Sitzungen, die für zwei Stunden
+oder weniger geplant sind, erhalten die Teilnehmenden ein halbes Sitzungsgeld. *
 2
 
-Die Besoldung des Sekretärs bzw. der Sekretärin des Kantonsrates wird
-vom Büro des Kantonsrates in Absprache mit dem Regierungsrat bestimmt. *
+Ratsmitglieder, die weniger als die halbe Sitzungsdauer anwesend sind, erhalten die Hälfte des Sitzungsgeldes. *
 3
 
-Die Entschädigung für die Protokollführung in den Kommissionen beträgt
-ein Sitzungsgeld, sofern die Protokollführenden von der kantonalen Verwaltung gestellt werden. Wenn diese Arbeit durch ein Mitglied der Kommission
-oder durch eine aussenstehende Person besorgt wird, legt das Büro die Entschädigung für die Protokollführung fest.
+Präsidenten und Präsidentinnen des Kantonsrates bzw. von Kommissionen
+des Kantonsrates beziehen für jede Sitzung, die sie leiten, das doppelte Sitzungsgeld. *
 4
 
-Den Mitgliedern der Geschäftsprüfungskommission wird zusätzlich zum Sitzungsgeld eine pauschale Vergütung ausgerichtet. Die Höhe wird zu Beginn
-jeder Amtsperiode auf Antrag des Büros durch den Kantonsrat festgesetzt. *
+Ratsmitglieder können für einzelne Kantonsrats- oder Kommissionssitzungen auf den Bezug des Sitzungsgeldes verzichten. *
 5
 
 Mitgliedern von ständigen Kommissionen werden Weiterbildungskosten
 nach Massgabe der für das kantonale Personal geltenden Regelung vergütet. Über die Höhe der Kostenbeteiligung entscheidet die zuständige Kommission. *
 6
 
+26
+
+Kanton Schaffhausen
 § 82a *
+
+171.110
+
+Spesen *
+
+Die Ratsmitglieder erhalten eine jährliche pauschale Reisentschädigung in
+Höhe eines Jahresabos 2. Klasse des für die Reise vom Wohnort nach
+Schaffhausen benötigten Zonenabos des Tarifverbunds Ostwind. *
+1
+
+Der Präsident oder die Präsidentin erhält am Ende des Präsidialjahres für
+Repräsentationsverpflichtungen und die Präsidialfeier eine pauschale Spesenentschädigung, deren Höhe vom Ratsbüro festgelegt wird. *
+2
+
+Jedem Ratsmitglied steht jährlich ein Betrag für Aus- und Weiterbildung im
+Zusammenhang mit der Ratstätigkeit in Höhe von 500 Franken zur Verfügung, der nach Vorlage der entsprechenden Nachweise beim Sekretariat
+bezogen werden kann. Mitgliedern von ständigen Kommissionen werden
+darüber hinaus Weiterbildungskosten nach Massgabe der für das kantonale
+Personal geltenden Regelungen vergütet. Über die Höhe der Kostenbeteiligung entscheidet die zuständige Kommission. *
+3
+
+Für die Abgeltung weiterer Auslagen gilt die Verordnung über die Spesenvergütungen beim Kanton Schaffhausen. *
+4
+
+§ 82b *
 
 Fraktionsentschädigung
 
 Die Fraktionen erhalten eine jährliche Fraktionsentschädigung im Umfang
-von vier Sitzungsgeldern je Fraktionsmitglied.
+von vier Kantonsratssitzungsgeldern je Fraktionsmitglied.
 1
 
 § 83
 
 Abrechnung und Auszahlung
 
-Die Sitzungsgelder und Entschädigungen werden durch das Sekretariat in
-Zusammenarbeit mit dem Personalamt semesterweise abgerechnet und
-überwiesen.
+Die Entschädigungen, Sitzungsgelder und Spesen werden durch das Sekretariat in Zusammenarbeit mit dem Personalamt semesterweise abgerechnet und ausbezahlt. *
 1
 
-24
+Bei streitigen Entschädigungsansprüchen ist die Verwaltungsgerichtsbeschwerde an das Obergericht zulässig. Das Ratsbüro versucht vorgängig zu
+vermitteln. *
+2
 
-Kanton Schaffhausen
+§ 83a *
+
+Besoldung Ratssekretariat
+
+Die Besoldung des Sekretärs oder der Sekretärin sowie der weiteren Mitarbeitenden des Sekretariates des Kantonsrates richtet sich nach dem kantonalen Personalrecht und wird vom Ratsbüro in Absprache mit dem Regierungsrat festgelegt.
+1
+
+27
 
 171.110
+
+Kanton Schaffhausen
 
 8 Schlussbestimmungen
 § 84
@@ -1393,9 +1537,9 @@ Sie ersetzt die Geschäftsordnung des Grossen Rates des Kantons Schaffhausen vom
 
 1)
 
-Amtsblatt 1999, S. 1879.
+28
 
-25
+Amtsblatt 1999, S. 1879.
 
 171.110
 
@@ -1732,11 +1876,12 @@ geändert
 
 Abl. 2004, S. 707, S. 1263
 
-26
+29
 
 171.110
 
 Kanton Schaffhausen
+
 Beschluss
 
 Inkrafttreten
@@ -2097,12 +2242,11 @@ geändert
 
 Abl. 2004, S. 707, S. 1263
 
-27
+30
 
 171.110
 
 Kanton Schaffhausen
-
 Beschluss
 
 Inkrafttreten
@@ -2463,11 +2607,12 @@ geändert
 
 Abl. 2005, S. 153
 
-28
+31
 
 171.110
 
 Kanton Schaffhausen
+
 Beschluss
 
 Inkrafttreten
@@ -2828,12 +2973,11 @@ geändert
 
 Abl. 2017, S. 1765
 
-29
+32
 
 171.110
 
 Kanton Schaffhausen
-
 Beschluss
 
 Inkrafttreten
@@ -2884,7 +3028,533 @@ eingefügt
 
 Abl. 2022, S. 726
 
-30
+27.02.2023
+
+01.01.2025
+
+§ 9 Abs. 2
+
+eingefügt
+
+Abl. 2023, S. 381
+
+06.11.2023
+
+01.01.2025
+
+§ 1 Abs. 1
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 1 Abs. 2
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 1 Abs. 3
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 1 Abs. 4
+
+eingefügt
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 2 Abs. 1
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 2 Abs. 2
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 2 Abs. 3
+
+eingefügt
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 3 Abs. 1, a)
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 5a
+
+eingefügt
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 10 Abs. 2, 2.1
+
+eingefügt
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 10 Abs. 2, 3.
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 10 Abs. 3
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 10 Abs. 5
+
+eingefügt
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 10 Abs. 6
+
+eingefügt
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 10a
+
+eingefügt
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 11 Abs. 1
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 14 Abs. 5
+
+eingefügt
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 15 Abs. 1
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 15 Abs. 2
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 16 Abs. 1
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 22 Abs. 2
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 38 Abs. 1
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 40 Abs. 1
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 45 Abs. 3a
+
+eingefügt
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 76 Abs. 1
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 81
+
+Titel geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 81 Abs. 1
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 81 Abs. 2
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 81 Abs. 3
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 81 Abs. 4
+
+eingefügt
+
+Abl. 2024, S. 9
+
+33
+
+171.110
+
+Kanton Schaffhausen
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+06.11.2023
+
+01.01.2025
+
+§ 81 Abs. 5
+
+eingefügt
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 81 Abs. 6
+
+eingefügt
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 81 Abs. 7
+
+eingefügt
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 81 Abs. 8
+
+eingefügt
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 81 Abs. 9
+
+eingefügt
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 82
+
+Titel geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 82 Abs. 1
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 82 Abs. 2
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 82 Abs. 3
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 82 Abs. 4
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 82 Abs. 5
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 82a
+
+Titel geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 82a Abs. 1
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 82a Abs. 2
+
+eingefügt
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 82a Abs. 3
+
+eingefügt
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 82a Abs. 4
+
+eingefügt
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 82b
+
+eingefügt
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 83 Abs. 1
+
+geändert
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 83 Abs. 2
+
+eingefügt
+
+Abl. 2024, S. 9
+
+06.11.2023
+
+01.01.2025
+
+§ 83a
+
+eingefügt
+
+Abl. 2024, S. 9
+
+34
 
 171.110
 
@@ -2971,7 +3641,87 @@ geändert
 
 Abl. 2004, S. 707, S. 1263
 
+§ 1 Abs. 1
+
+06.11.2023
+
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
+
+§ 1 Abs. 2
+
+06.11.2023
+
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
+
+§ 1 Abs. 3
+
+06.11.2023
+
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
+
+§ 1 Abs. 4
+
+06.11.2023
+
+01.01.2025
+
+eingefügt
+
+Abl. 2024, S. 9
+
 § 2 Abs. 1
+
+17.05.2004
+
+01.09.2004
+
+geändert
+
+Abl. 2004, S. 707, S. 1263
+
+§ 2 Abs. 1
+
+06.11.2023
+
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
+
+§ 2 Abs. 2
+
+06.11.2023
+
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
+
+§ 2 Abs. 3
+
+06.11.2023
+
+01.01.2025
+
+eingefügt
+
+Abl. 2024, S. 9
+
+§ 3 Abs. 1, a)
 
 17.05.2004
 
@@ -2983,13 +3733,13 @@ Abl. 2004, S. 707, S. 1263
 
 § 3 Abs. 1, a)
 
-17.05.2004
+06.11.2023
 
-01.09.2004
+01.01.2025
 
 geändert
 
-Abl. 2004, S. 707, S. 1263
+Abl. 2024, S. 9
 
 § 3 Abs. 1, c)
 
@@ -3061,6 +3811,16 @@ aufgehoben
 
 Abl. 2008, S. 1663
 
+§ 5a
+
+06.11.2023
+
+01.01.2025
+
+eingefügt
+
+Abl. 2024, S. 9
+
 § 8 Abs. 2
 
 17.05.2004
@@ -3070,6 +3830,16 @@ Abl. 2008, S. 1663
 geändert
 
 Abl. 2004, S. 707, S. 1263
+
+§ 9 Abs. 2
+
+27.02.2023
+
+01.01.2025
+
+eingefügt
+
+Abl. 2023, S. 381
 
 § 10 Abs. 1
 
@@ -3121,6 +3891,32 @@ aufgehoben
 
 Abl. 2008, S. 1663
 
+35
+
+171.110
+
+Kanton Schaffhausen
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 10 Abs. 2, 2.1
+
+06.11.2023
+
+01.01.2025
+
+eingefügt
+
+Abl. 2024, S. 9
+
 § 10 Abs. 2, 3.
 
 10.11.2008
@@ -3130,6 +3926,26 @@ Abl. 2008, S. 1663
 geändert
 
 Abl. 2008, S. 1663
+
+§ 10 Abs. 2, 3.
+
+06.11.2023
+
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
+
+§ 10 Abs. 3
+
+06.11.2023
+
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
 
 § 10 Abs. 4
 
@@ -3141,6 +3957,36 @@ eingefügt
 
 Abl. 2012, S. 1877
 
+§ 10 Abs. 5
+
+06.11.2023
+
+01.01.2025
+
+eingefügt
+
+Abl. 2024, S. 9
+
+§ 10 Abs. 6
+
+06.11.2023
+
+01.01.2025
+
+eingefügt
+
+Abl. 2024, S. 9
+
+§ 10a
+
+06.11.2023
+
+01.01.2025
+
+eingefügt
+
+Abl. 2024, S. 9
+
 § 11 Abs. 1
 
 10.11.2008
@@ -3150,6 +3996,16 @@ Abl. 2012, S. 1877
 geändert
 
 Abl. 2008, S. 1663
+
+§ 11 Abs. 1
+
+06.11.2023
+
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
 
 § 11 Abs. 3
 
@@ -3211,6 +4067,16 @@ eingefügt
 
 Abl. 2008, S. 1663
 
+§ 14 Abs. 5
+
+06.11.2023
+
+01.01.2025
+
+eingefügt
+
+Abl. 2024, S. 9
+
 § 15 Abs. 1
 
 17.05.2004
@@ -3221,21 +4087,25 @@ geändert
 
 Abl. 2004, S. 707, S. 1263
 
-31
+§ 15 Abs. 1
 
-171.110
+06.11.2023
 
-Kanton Schaffhausen
+01.01.2025
 
-Element
+geändert
 
-Beschluss
+Abl. 2024, S. 9
 
-Inkrafttreten
+§ 15 Abs. 2
 
-Änderung
+06.11.2023
 
-Fundstelle
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
 
 § 16 Abs. 1
 
@@ -3246,6 +4116,16 @@ Fundstelle
 geändert
 
 Abl. 2004, S. 707, S. 1263
+
+§ 16 Abs. 1
+
+06.11.2023
+
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
 
 § 17
 
@@ -3366,6 +4246,31 @@ Abl. 2004, S. 707, S. 1263
 geändert
 
 Abl. 2004, S. 707, S. 1263
+
+§ 22 Abs. 2
+
+06.11.2023
+
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
+
+36
+
+171.110
+
+Kanton Schaffhausen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
 
 § 23 Abs. 1
 
@@ -3587,20 +4492,15 @@ geändert
 
 Abl. 2004, S. 707, S. 1263
 
-32
+§ 38 Abs. 1
 
-171.110
+06.11.2023
 
-Kanton Schaffhausen
-Element
+01.01.2025
 
-Beschluss
+geändert
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
+Abl. 2024, S. 9
 
 Titel 5
 
@@ -3621,6 +4521,16 @@ Abl. 2004, S. 695
 geändert
 
 Abl. 2004, S. 707, S. 1263
+
+§ 40 Abs. 1
+
+06.11.2023
+
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
 
 § 41 Abs. 4
 
@@ -3701,6 +4611,32 @@ Abl. 2004, S. 707, S. 1263
 aufgehoben
 
 Abl. 2004, S. 695
+
+§ 45 Abs. 3a
+
+06.11.2023
+
+01.01.2025
+
+eingefügt
+
+Abl. 2024, S. 9
+
+37
+
+171.110
+
+Kanton Schaffhausen
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
 
 § 46 Abs. 1
 
@@ -3952,22 +4888,6 @@ geändert
 
 Abl. 2004, S. 707, S. 1263
 
-33
-
-171.110
-
-Kanton Schaffhausen
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 § 70 Abs. 2
 
 17.05.2004
@@ -4068,6 +4988,21 @@ aufgehoben
 
 Abl. 2017, S. 335, S. 866
 
+38
+
+171.110
+
+Kanton Schaffhausen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 70d
 
 17.08.2009
@@ -4158,6 +5093,16 @@ geändert
 
 Abl. 2004, S. 707, S. 1263
 
+§ 76 Abs. 1
+
+06.11.2023
+
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
+
 § 76 Abs. 3
 
 17.05.2004
@@ -4228,6 +5173,16 @@ totalrevidiert
 
 Abl. 2004, S. 695
 
+§ 81
+
+06.11.2023
+
+01.01.2025
+
+Titel geändert
+
+Abl. 2024, S. 9
+
 § 81 Abs. 1
 
 17.05.2004
@@ -4237,6 +5192,26 @@ Abl. 2004, S. 695
 geändert
 
 Abl. 2004, S. 707, S. 1263
+
+§ 81 Abs. 1
+
+06.11.2023
+
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
+
+§ 81 Abs. 2
+
+06.11.2023
+
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
 
 § 81 Abs. 3
 
@@ -4248,6 +5223,86 @@ geändert
 
 Abl. 2004, S. 707, S. 1263
 
+§ 81 Abs. 3
+
+06.11.2023
+
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
+
+§ 81 Abs. 4
+
+06.11.2023
+
+01.01.2025
+
+eingefügt
+
+Abl. 2024, S. 9
+
+§ 81 Abs. 5
+
+06.11.2023
+
+01.01.2025
+
+eingefügt
+
+Abl. 2024, S. 9
+
+§ 81 Abs. 6
+
+06.11.2023
+
+01.01.2025
+
+eingefügt
+
+Abl. 2024, S. 9
+
+§ 81 Abs. 7
+
+06.11.2023
+
+01.01.2025
+
+eingefügt
+
+Abl. 2024, S. 9
+
+§ 81 Abs. 8
+
+06.11.2023
+
+01.01.2025
+
+eingefügt
+
+Abl. 2024, S. 9
+
+§ 81 Abs. 9
+
+06.11.2023
+
+01.01.2025
+
+eingefügt
+
+Abl. 2024, S. 9
+
+§ 82
+
+06.11.2023
+
+01.01.2025
+
+Titel geändert
+
+Abl. 2024, S. 9
+
 § 82 Abs. 1
 
 05.12.2011
@@ -4257,6 +5312,16 @@ Abl. 2004, S. 707, S. 1263
 geändert
 
 Abl. 2011, S. 1667
+
+§ 82 Abs. 1
+
+06.11.2023
+
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
 
 § 82 Abs. 2
 
@@ -4268,6 +5333,16 @@ geändert
 
 Abl. 2004, S. 707, S. 1263
 
+§ 82 Abs. 2
+
+06.11.2023
+
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
+
 § 82 Abs. 3
 
 17.05.2004
@@ -4278,6 +5353,42 @@ geändert
 
 Abl. 2004, S. 707, S. 1263
 
+39
+
+171.110
+
+Kanton Schaffhausen
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 82 Abs. 3
+
+06.11.2023
+
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
+
+§ 82 Abs. 4
+
+06.11.2023
+
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
+
 § 82 Abs. 5
 
 24.01.2005
@@ -4287,6 +5398,16 @@ Abl. 2004, S. 707, S. 1263
 geändert
 
 Abl. 2005, S. 153
+
+§ 82 Abs. 5
+
+06.11.2023
+
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
 
 § 82 Abs. 6
 
@@ -4318,20 +5439,95 @@ totalrevidiert
 
 Abl. 2013, S. 480
 
-34
+§ 82a
 
-171.110
+06.11.2023
 
-Kanton Schaffhausen
-Element
+01.01.2025
 
-Beschluss
+Titel geändert
 
-Inkrafttreten
+Abl. 2024, S. 9
 
-Änderung
+§ 82a Abs. 1
 
-Fundstelle
+06.11.2023
+
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
+
+§ 82a Abs. 2
+
+06.11.2023
+
+01.01.2025
+
+eingefügt
+
+Abl. 2024, S. 9
+
+§ 82a Abs. 3
+
+06.11.2023
+
+01.01.2025
+
+eingefügt
+
+Abl. 2024, S. 9
+
+§ 82a Abs. 4
+
+06.11.2023
+
+01.01.2025
+
+eingefügt
+
+Abl. 2024, S. 9
+
+§ 82b
+
+06.11.2023
+
+01.01.2025
+
+eingefügt
+
+Abl. 2024, S. 9
+
+§ 83 Abs. 1
+
+06.11.2023
+
+01.01.2025
+
+geändert
+
+Abl. 2024, S. 9
+
+§ 83 Abs. 2
+
+06.11.2023
+
+01.01.2025
+
+eingefügt
+
+Abl. 2024, S. 9
+
+§ 83a
+
+06.11.2023
+
+01.01.2025
+
+eingefügt
+
+Abl. 2024, S. 9
 
 § 84 Abs. 1
 
@@ -4373,4 +5569,4 @@ geändert
 
 Abl. 2004, S. 695
 
-35
+40
