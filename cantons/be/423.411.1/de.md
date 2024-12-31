@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/242656/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253727/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 423.411.1
 
 Kantonale Kulturförderungsverordnung (KKFV)
-vom 13.11.2013 (Stand 01.01.2024)
+vom 13.11.2013 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 38 des Kantonalen Kulturförderungsgesetzes vom 12. Juni
@@ -61,8 +61,7 @@ BSG 423.11
 2
 
 2.2 Betriebsbeiträge an Kulturinstitutionen
-Art. 3
-Kulturinstitutionen von nationaler Bedeutung
+Art. 3 Kulturinstitutionen von nationaler Bedeutung
 1
 Der Kanton unterstützt die folgenden Kulturinstitutionen unabhängig von einer
 finanziellen Beteiligung der Gemeinden mit Betriebsbeiträgen:
@@ -78,8 +77,7 @@ Ballenberg - Freilichtmuseum der Schweiz,
 Alpines Museum der Schweiz,
 Schweizer Künstlerbörse.
 
-Art. 4
-Leistungsverträge
+Art. 4 Leistungsverträge
 1
 Die Leistungsverträge des Kantons mit den Kulturinstitutionen regeln mindestens
 a
@@ -103,16 +101,14 @@ Sie enthalten eine geeignete Regelung für den Fall, dass nach Ablauf der
 Vertragsdauer nicht rechtzeitig ein neuer Leistungsvertrag zustande kommt.
 
 2.3 Bibliotheken
-Art. 5
-Beiträge
+Art. 5 Beiträge
 1
 Der Kanton kann Bibliotheken mit Beiträgen unterstützen, wenn die Trägerschaft der Bibliothek politisch und konfessionell neutral ist.
 2
 
 Er richtet an Schulbibliotheken von Privatschulen nur Beiträge aus, wenn die
 Schule Staatsbeiträge erhält.
-Art. 6
-Kurse
+Art. 6 Kurse
 1
 Der Kanton bietet für das Personal von Schul- und Gemeindebibliotheken
 Grund- und Aufbaukurse an.
@@ -138,20 +134,17 @@ Gemeindegesetz vom 16. März 1998 (GG)2).
 
 3 Unterstützung der Kulturinstitutionen von regionaler Bedeutung
 3.1 Allgemeines
-Art. 8
-Grundsatz
+Art. 8 Grundsatz
 1
 Der Kanton und die Gemeinden einer Region unterstützen gemeinsam Kulturinstitutionen von mindestens regionaler Bedeutung mit jährlichen Betriebsbeiträgen.
-Art. 9
-Beitragspflichtige Gemeinden
+Art. 9 Beitragspflichtige Gemeinden
 1
 Die Gebiete der Regionen richten sich nach Anhang 1 zur Verordnung vom
 24. Oktober 2007 über die Regionalkonferenzen (RKV)3).
 2
 
 Die Unterstützung einer Kulturinstitution erfolgt durch alle Gemeinden der Region oder im Rahmen von Teilregionen.
-Art. 10
-Kulturinstitutionen, Standortgemeinde, Teilregionen
+Art. 10 Kulturinstitutionen, Standortgemeinde, Teilregionen
 1
 Der Anhang 1 bezeichnet für jede Region *
 a
@@ -195,8 +188,7 @@ oder Einwohner nach anderen geeigneten Kriterien abstufen oder auf eine Abstufun
 Sie kann besonderen Leistungen der Gemeinden im Bereich der Kulturförderung Rechnung tragen.
 
 3.3 Leistungsverträge
-Art. 12
-Mindestinhalt
+Art. 12 Mindestinhalt
 1
 Die Leistungsverträge mit den Kulturinstitutionen regeln mindestens die in Artikel 4 genannten Punkte sowie die Betriebsbeiträge der einzelnen Gemeinden
 und allfälliger weiterer verpflichteter öffentlich-rechtlicher Körperschaften.
@@ -205,8 +197,7 @@ und allfälliger weiterer verpflichteter öffentlich-rechtlicher Körperschaften
 Richtet der Kanton anstelle von Betriebsbeiträgen an die Kulturinstitutionen
 einen Beitrag an die regionale Organisation der Gemeinden aus (Art. 20
 KKFG), entfällt die Regelung der Betriebsbeiträge des Kantons.
-Art. 13
-Vorbereitung
+Art. 13 Vorbereitung
 1
 Die Federführung für die Vorbereitung der Leistungsverträge und die Verhandlungen mit der betroffenen Kulturinstitution obliegt der jeweiligen
 Standortgemeinde.
@@ -230,8 +221,7 @@ Sie bereitet Leistungsverträge, die Beiträge von mehr als einer Million Franke
 
 Die Vorbereitung der Kostenverteilung unter den Gemeinden mit Ausnahme
 der Standortgemeinde ist Sache der regionalen Organisation der Gemeinden.
-Art. 14
-Übertragung der Federführung
+Art. 14 Übertragung der Federführung
 1
 Die Standortgemeinde kann die Federführung für die Vorbereitung dem
 Kanton oder der regionalen Organisation der Gemeinden überlassen.
@@ -241,8 +231,7 @@ Artikel 13 Absatz 2 und 3 gilt sinngemäss.
 
 4 Organisation der kantonalen Kulturförderung
 4.1 Kulturförderungsfonds
-Art. 15
-Grundsatz
+Art. 15 Grundsatz
 1
 Beiträge des Kantons zur Förderung des kulturellen Wirkens mit Ausnahme
 der Betriebsbeiträge an bedeutende Kulturinstitutionen (Art. 17 und 18 KKFG)
@@ -256,8 +245,7 @@ um einen Beitrag ersucht wird.
 
 Das Amt für Kultur informiert die Kulturschaffenden, die Kulturinstitutionen
 und die kulturellen Organisationen in geeigneter Weise über das Gesuchsverfahren.
-Art. 16
-Zuständigkeiten
+Art. 16 Zuständigkeiten
 1
 Die Zuständigkeit für die Gewährung von Beiträgen und die Ablehnung von
 Beitragsgesuchen richtet sich nach dem beantragten Beitrag.
@@ -285,12 +273,10 @@ Im Übrigen ist die Gesetzgebung über das Sonderstatut des Berner Juras und
 
 Über die Gewährung von Beiträgen von mehr als 200'000 Franken entscheidet das Organ, das über die entsprechenden verfassungsmässigen Ausgabenbefugnisse verfügt. Die Bildungs- und Kulturdirektion entscheidet über die Ablehnung des Gesuchs oder leitet dieses an das für die Gewährung des Beitrags
 zuständige Organ weiter. *
-Art. 17
-Bewirtschaftung
+Art. 17 Bewirtschaftung
 1
 Für die Anlage und Verwaltung des Kulturförderungsfonds und die Verwaltungskosten gelten die Bestimmungen der Geldspielgesetzgebung sinngemäss. *
-Art. 18
-Koordination und Information
+Art. 18 Koordination und Information
 1
 Das Amt für Kultur und die Verwaltung des Lotteriefonds der Sicherheitsdirektion stellen sicher, dass Beiträge aus dem Kulturförderungsfonds und aus dem
 Lotteriefonds koordiniert ausgerichtet und unerwünschte Doppelspurigkeiten
@@ -329,8 +315,7 @@ Für nicht ständige Gremien gelten die Artikel 39 bis 45 und 47 sinngemäss,
 soweit die einsetzende Stelle nichts anderes anordnet.
 
 4.3 Vertreterinnen und Vertreter des Kantons in Kulturinstitutionen
-Art. 20
-Ernennung
+Art. 20 Ernennung
 1
 Der Regierungsrat ernennt die Vertreterinnen und Vertreter des Kantons in
 den Leitungsorganen der folgenden Trägerschaften von Kulturinstitutionen unter Berücksichtigung eines ausgewogenen Geschlechterverhältnisses:
@@ -350,8 +335,7 @@ Stiftung Schweizerisches Alpines Museum.
 2
 Die Bildungs- und Kulturdirektion ernennt die Vertreterinnen und Vertreter in
 Organen der Trägerschaften weiterer Kulturinstitutionen und von kulturellen Organisationen und berücksichtigt dabei ein ausgewogenes Geschlechterverhältnis. *
-Art. 21
-Rechtliche Stellung
+Art. 21 Rechtliche Stellung
 1
 Die Amtsdauer, die Altersgrenze und die Aufgaben der Vertreterinnen und
 Vertreter des Kantons richten sich unter Vorbehalt von Absatz 2 nach der Verordnung vom 24. August 1994 über die Kantonsvertreterinnen und Kantonsvertreter5), soweit für die Kulturinstitutionen und die kulturellen Organisationen keine anderslautenden besonderen Regelungen gelten.
@@ -370,8 +354,7 @@ BSG 153.15
 8
 
 4.4 Massnahmen zugunsten der Fahrenden
-Art. 22
-Zuständigkeiten
+Art. 22 Zuständigkeiten
 1
 Massnahmen zugunsten besonderer Bedürfnisse der Fahrenden obliegen der
 zuständigen Stelle der Direktion, in deren Aufgabenbereich das betreffende
@@ -379,8 +362,7 @@ Geschäft fällt.
 2
 
 Die Zuständigkeit für die Gewährung von Beiträgen aus dem Kulturförderungsfonds richtet sich nach Artikel 16.
-Art. 23
-Arbeitsgruppe
+Art. 23 Arbeitsgruppe
 1
 Die Direktion für Inneres und Justiz, die Sicherheitsdirektion, die Gesundheits-, Sozial- und Integrationsdirektion sowie die Bildungs- und Kulturdirektion
 setzen für die Planung und Umsetzung von Massnahmen zugunsten der Fahrenden eine gemeinsame Arbeitsgruppe ein. *
@@ -435,8 +417,7 @@ die Musikkommission,
 die Filmkommission.
 
 5.2 Aufgaben
-Art. 25
-Im Allgemeinen
+Art. 25 Im Allgemeinen
 1
 Die Kulturkommissionen beraten und unterstützen das Amt für Kultur in Fragen der Kulturförderung.
 2
@@ -462,8 +443,7 @@ besonderer Geschäfte beauftragen.
 
 Die Kommissionen haben keine Entscheidbefugnis und können Dritten keine
 entgeltlichen Aufträge erteilen.
-Art. 26
-Kommissionen für allgemeine kulturelle Fragen
+Art. 26 Kommissionen für allgemeine kulturelle Fragen
 1
 Die deutschsprachige und die französischsprachige Kommission für allgemeine kulturelle Fragen befassen sich insbesondere mit spartenübergreifenden
 und interdisziplinären kulturellen Fragen.
@@ -474,8 +454,7 @@ Sie sorgen für den kulturellen Austausch.
 3
 
 Sie koordinieren ihre Arbeit untereinander sowie mit den kantonalen Fachkommissionen und den interkantonalen Kommissionen für kulturelle Fragen.
-Art. 27
-Bibliothekskommission
+Art. 27 Bibliothekskommission
 1
 Die Bibliothekskommission berät die zuständigen Stellen der Bildungs- und
 Kulturdirektion im Hinblick auf die Unterstützung der Bibliotheken. *
@@ -499,13 +478,11 @@ die Information über die Bibliotheken.
 3
 Die zuständigen Stellen hören die Bibliothekskommission vor Beschlüssen zu
 Gegenständen nach Absatz 2 an.
-Art. 28
-Fachkommissionen
+Art. 28 Fachkommissionen
 1
 Die Fachkommissionen nehmen die Aufgaben nach Artikel 25 für die ihnen
 zugewiesene Kultursparte wahr.
-Art. 29
-Besondere Aufgaben der Kunstkommission
+Art. 29 Besondere Aufgaben der Kunstkommission
 1
 Die Kunstkommission berät die zuständigen Stellen des Kantons im Hinblick
 auf den Erwerb von Kunstwerken und in Fragen betreffend Kunst im öffentlichen Raum oder für öffentliche Bauten und Anlagen.
@@ -519,12 +496,10 @@ und Anlagen an.
 Die Bau- und Verkehrsdirektion hört die Kunstkommission vor dem Erlass von
 Regelungen betreffend Kunst im öffentlichen Raum oder für öffentliche Bauten
 und Anlagen an. *
-Art. 30
-Besondere Aufgaben der Filmkommission
+Art. 30 Besondere Aufgaben der Filmkommission
 1
 Die Filmkommission prüft insbesondere Gesuche im Bereich der Filmförderung. *
-Art. 31
-Zusammenarbeit
+Art. 31 Zusammenarbeit
 1
 Die Kulturkommissionen arbeiten mit den andern kantonalen Kulturkommissionen und mit den interkantonalen Kommissionen für kulturelle Fragen zusammen.
 2
@@ -532,8 +507,7 @@ Die Kulturkommissionen arbeiten mit den andern kantonalen Kulturkommissionen und
 Das Amt für Kultur fördert die Zusammenarbeit und den spartenübergreifenden Austausch.
 
 5.3 Organisation
-Art. 32
-Mitgliederzahl
+Art. 32 Mitgliederzahl
 1
 Die Kulturkommissionen bestehen aus fünf bis zehn Mitgliedern.
 2
@@ -545,8 +519,7 @@ Kommissionen. *
 
 423.411.1
 
-Art. 33
-Kommissionen für allgemeine kulturelle Fragen
+Art. 33 Kommissionen für allgemeine kulturelle Fragen
 1
 In der deutschsprachigen Kommission für allgemeine kulturelle Fragen sind
 die Fachkommissionen und die Organisationen, denen der Kanton im Sinn von
@@ -561,8 +534,7 @@ französischsprachigen Person vertreten.
 
 Der Bernjurassische Rat schlägt für die französischsprachige Kommission
 höchstens vier weitere Personen aus dem Berner Jura bindend vor.
-Art. 34
-Bibliothekskommission
+Art. 34 Bibliothekskommission
 1
 Die Mehrheit der Mitglieder der Bibliothekskommission muss im Kanton Bern
 wohnhaft oder überwiegend im Kanton beruflich tätig sein.
@@ -570,8 +542,7 @@ wohnhaft oder überwiegend im Kanton beruflich tätig sein.
 
 Die verschiedenen Arten von Bibliotheken, die Regionen, die französische
 Sprache und die frankofone Kultur sowie die Geschlechter müssen angemessen vertreten sein.
-Art. 35
-Fachkommissionen
+Art. 35 Fachkommissionen
 1
 Die Fachkommissionen setzen sich aus Fachpersonen der betreffenden Kultursparte zusammen.
 2
@@ -587,8 +558,7 @@ Regionen und die Geschlechter müssen angemessen vertreten sein.
 
 In der Kunstkommission, der Musikkommission und der Filmkommission müssen die französische Sprache und die frankofone Kultur angemessen vertreten
 sein.
-Art. 36
-Unvereinbarkeit
+Art. 36 Unvereinbarkeit
 1
 Niemand darf zwei Fachkommissionen gleichzeitig angehören.
 2
@@ -599,8 +569,7 @@ Wer die deutschsprachige oder die französischsprachige Kommission für allgemei
 
 12
 
-Art. 37
-Amtsdauer
+Art. 37 Amtsdauer
 1
 Die Amtsdauer der Mitglieder der Kulturkommissionen beträgt vier Jahre.
 2
@@ -612,8 +581,7 @@ Sie beginnt für jedes Mitglied individuell mit der Ernennung.
 Die Mitglieder der Bibliothekskommission können nach Ablauf der Amtsdauer
 für zwei weitere Amtsdauern, die Mitglieder der übrigen Kommissionen können
 für eine weitere Amtsdauer ernannt werden.
-Art. 38
-Ernennung
+Art. 38 Ernennung
 1
 Die Bildungs- und Kulturdirektion ernennt die Mitglieder der Kulturkommissionen und, auf Antrag der Kommission, deren Präsidentin oder Präsidenten. *
 2
@@ -631,8 +599,7 @@ Die Bildungs- und Kulturdirektion hört *
 
 a * vor der Ernennung von Bibliothekskommissionsmitgliedern aus dem Berner Jura den Bernjurassischen Rat an,
 b * vor der Ernennung von Bibliothekskommissionsmitgliedern aus dem Verwaltungskreis Biel/Bienne den Rat für französischsprachige Angelegenheiten des Verwaltungskreises Biel/Bienne an.
-Art. 39
-Beschlussfähigkeit, Beschlüsse
+Art. 39 Beschlussfähigkeit, Beschlüsse
 1
 Die Kulturkommissionen sind beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
 2
@@ -643,8 +610,7 @@ Präsident stimmt mit und gibt im Fall der Stimmengleichheit den Stichentscheid.
 
 Die Kommissionen können Beschlüsse auf dem Zirkulationsweg fassen,
 wenn alle Mitglieder mit diesem Verfahren einverstanden sind.
-Art. 40
-Ausstand
+Art. 40 Ausstand
 1
 Die Pflicht zum Ausstand richtet sich nach Artikel 59 des Personalgesetzes
 vom 16. September 2004 (PG)6).
@@ -656,8 +622,7 @@ BSG 153.01
 
 423.411.1
 
-Art. 41
-Geschäftsstelle
+Art. 41 Geschäftsstelle
 1
 Das Amt für Kultur führt die Geschäftsstelle für die Kulturkommissionen, soweit diese Verordnung nichts anderes bestimmt oder das Amt und die Kommission im Einzelfall nichts anderes vereinbaren.
 2
@@ -665,16 +630,14 @@ Das Amt für Kultur führt die Geschäftsstelle für die Kulturkommissionen, sow
 Das Amt für Grundstücke und Gebäude der Bau- und Verkehrsdirektion führt
 die Geschäftsstelle der Kunstkommission, soweit sich diese mit Aufträgen für
 Kunst im öffentlichen Raum oder für öffentliche Bauten und Anlagen befasst. *
-Art. 42
-Verhältnis zur Verwaltung
+Art. 42 Verhältnis zur Verwaltung
 1
 Die zuständige Stelle entscheidet über die Anträge der Kulturkommissionen.
 2
 
 Die für die Geschäftsstelle verantwortlichen Mitarbeiterinnen und Mitarbeiter
 des Kantons nehmen mit beratender Stimme und Antragsrecht an den Sitzungen der Kulturkommissionen teil. Die zuständige Stelle kann für bestimmte Geschäfte weitere Personen mit beratender Stimme und Antragsrecht an die Sitzungen entsenden.
-Art. 43
-Konstituierung
+Art. 43 Konstituierung
 1
 Die Kulturkommissionen konstituieren sich im Rahmen der Vorgaben dieser
 Verordnung selbst.
@@ -684,13 +647,11 @@ Sie können für ihre Organisation ein Reglement erlassen. Dieses unterliegt
 der Genehmigung durch die Bildungs- und Kulturdirektion. *
 
 5.4 Rechte und Pflichten der Kommissionsmitglieder
-Art. 44
-Personenbezogene Beiträge
+Art. 44 Personenbezogene Beiträge
 1
 Die Mitglieder der Kulturkommissionen dürfen während ihrer Amtszeit keine
 personenbezogenen Beiträge beantragen oder zugesprochen erhalten und keine anderweitigen Vorteile erlangen, die in einem Zusammenhang mit der Tätigkeit der Kommission stehen.
-Art. 45
-Taggeld und Auslagenersatz
+Art. 45 Taggeld und Auslagenersatz
 1
 Die Mitglieder der Kulturkommissionen haben Anspruch auf ein Taggeld und
 Auslagenersatz nach Massgabe der Verordnung vom 2. Juli 1980 über die
@@ -707,22 +668,19 @@ BSG 152.256
 
 14
 
-Art. 46
-Jahresentschädigungen
+Art. 46 Jahresentschädigungen
 1
 Die Präsidentinnen und Präsidenten der Kulturkommissionen erhalten für ihre
 Funktion zusätzlich zum Taggeld eine Jahresentschädigung.
 2
 
 Der Kanton kann Mitgliedern von Kulturkommissionen mit aufwendigen Aufgaben zusätzlich zum Taggeld eine Jahresentschädigung ausrichten.
-Art. 47
-Weitere Bestimmungen
+Art. 47 Weitere Bestimmungen
 1
 Für das Amtsgeheimnis, die Annahme von Geschenken, die Nebenbeschäftigung und die Haftung gelten die Bestimmungen des PG.
 
 6 Übergangs- und Schlussbestimmungen
-Art. 48
-Betriebsbeiträge, Leistungsverträge
+Art. 48 Betriebsbeiträge, Leistungsverträge
 1
 Betriebsbeiträge an die Kulturinstitutionen von nationaler Bedeutung nach Artikel 3 werden ab dem Inkrafttreten dieser Verordnung nach den Bestimmungen dieser Verordnung ausgerichtet.
 2
@@ -742,8 +700,7 @@ ihrer Geltungsdauer, längstens bis zum 31. Dezember 2016, ihre Gültigkeit.
 
 Die Artikel 4 und 11 bis 14 finden auf Leistungsverträge Anwendung, die nach
 dem Inkrafttreten dieser Verordnung abgeschlossen werden.
-Art. 49
-Amtsdauer von Kommissionsmitgliedern
+Art. 49 Amtsdauer von Kommissionsmitgliedern
 1
 Die Mitglieder der Kulturkommissionen bleiben bis zum Ablauf ihrer Amtsdauer gewählt. Die Ernennung oder Wiederernennung von Mitgliedern ist zulässig,
 soweit die Mitgliederzahl nach Artikel 32 Absatz 1 nicht überschritten wird.
@@ -755,8 +712,7 @@ Nach bisherigem Recht geleistete Amtsdauern werden für die Amtszeitbeschränkun
 
 423.411.1
 
-Art. 50
-Änderung von Erlassen
+Art. 50 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
@@ -766,8 +722,7 @@ Verordnung vom 10. Juni 1998 über die Leistungen des Kantons an
 Massnahmen und Entschädigungen im Interesse der Raumplanung (Planungsfinanzierungsverordnung, PFV)8):
 Lotterieverordnung vom 20. Oktober 2004 (LV)9):
 
-Art. 51
-Aufhebung von Erlassen
+Art. 51 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
@@ -792,8 +747,7 @@ Langenthal (VRKK Langenthal; BSG 423.415),
 Verordnung vom 16. Mai 2001 über die regionale Kulturkonferenz Thun
 (RKKV Thun; BSG 423.416).
 
-Art. 52
-Inkrafttreten
+Art. 52 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
@@ -859,7 +813,8 @@ Eintretens dem Lastenausgleich nach Artikel 29b FILAG angerechnet.
 423.411.1
 
 A1 Anhang 1: zu Artikel 10 *
-Art. A1-1 * Region Biel/Bienne-Seeland-Jura bernois *
+Art. A1-1 *
+Region Biel/Bienne-Seeland-Jura bernois *
 1
 Zur Region Biel/Bienne-Seeland-Jura bernois gehören die Gemeinden nach
 Artikel A1-1 Absatz 2 der Verordnung vom 24. Oktober 2007 über die Regionalkonferenzen (RKV)10). Sie ist unterteilt in zwei Teilregionen. *
@@ -945,7 +900,8 @@ Regionalbibliothek Moutier (Standortgemeinde Moutier),
 l
 Regionalbibliothek Tavannes (Standortgemeinde Tavannes),
 m Regionalbibliothek La Neuveville (Standortgemeinde La Neuveville).
-Art. A1-2 * Region Oberaargau
+Art. A1-2 *
+Region Oberaargau
 1
 Zur Region Oberaargau gehören die Gemeinden nach Artikel A1-2 Absatz 2
 RKV. *
@@ -965,7 +921,8 @@ d
 Kunsthaus Langenthal (Standortgemeinde Langenthal),
 e * Kulturzentrum Chrämerhuus (Standortgemeinde Langenthal),
 f * KreuzKellerBühne (Standortgemeinde Herzogenbuchsee).
-Art. A1-3 * Region Emmental
+Art. A1-3 *
+Region Emmental
 1
 Zur Region Emmental gehören die Gemeinden nach Artikel A1-3 Absatz 2
 RKV. *
@@ -993,7 +950,8 @@ Regionalmuseum Chüechlihus (Standortgemeinde Langnau),
 Museum Franz Gertsch (Standortgemeinde Burgdorf),
 Gotthelf Zentrum Emmental Lützelflüh (Standortgemeinde Lützelflüh).
 
-Art. A1-4 * Region Bern-Mittelland
+Art. A1-4 *
+Region Bern-Mittelland
 1
 Zur Region Bern-Mittelland gehören die Gemeinden nach Artikel A1-4 Absatz
 2 RKV. *
@@ -1026,8 +984,9 @@ p * Museum Schloss Jegenstorf (Standortgemeinde Jegenstorf),
 q * Bären Buchsi (Standortgemeinde Münchenbuchsee),
 r * Heitere Fahne (Standortgemeinde Bern, Köniz),
 s * Berner Puppen Theater (Standortgemeinde Bern),
-t * Kulturfabrikbiglen (Standortgemeinde Biglen, Jaberg, Konolfingen, Landiswil, Muri bei Bern, Oberdiessbach, Oberthal).
-Art. A1-5 * Region Thun Oberland-West
+t* …
+Art. A1-5 *
+Region Thun Oberland-West
 1
 Zur Region Thun Oberland-West gehören die Gemeinden nach Artikel A1-5
 Absatz 2 RKV. Sie ist unterteilt in drei Teilregionen. *
@@ -1089,7 +1048,8 @@ Gstaad Menuhin Festival (Standortgemeinde Saanen),
 Sommets musicaux de Gstaad (Standortgemeinde Saanen),
 Jazz Tage Lenk (Standortgemeinde Lenk).
 
-Art. A1-6 * Region Oberland-Ost
+Art. A1-6 *
+Region Oberland-Ost
 1
 Zur Region Oberland-Ost gehören die Gemeinden nach Artikel A1-6 Absatz 2
 RKV. *
@@ -1833,11 +1793,16 @@ Inkrafttreten
 
 01.01.2024
 
+13.11.2024
+
+01.01.2025
+
 Element
 Art. A1-5 Abs. 5,
 g
 Art. A1-6 Abs. 2,
 d
+Art. A1-4 Abs. 2, t
 
 Änderung
 eingefügt
@@ -1848,6 +1813,10 @@ BAG-Fundstelle
 geändert
 
 23-084
+
+aufgehoben
+
+24-061
 
 423.411.1
 
@@ -2346,6 +2315,7 @@ Art. A1-4 Abs. 2, r
 Art. A1-4 Abs. 2,
 s
 Art. A1-4 Abs. 2, t
+Art. A1-4 Abs. 2, t
 Art. A1-5
 Art. A1-5 Abs. 1
 Art. A1-5 Abs. 2
@@ -2490,6 +2460,7 @@ eingefügt
 22-048
 
 08.06.2022
+13.11.2024
 09.09.2015
 08.06.2022
 27.11.2019
@@ -2497,6 +2468,7 @@ eingefügt
 22.11.2023
 
 01.08.2022
+01.01.2025
 01.11.2015
 01.08.2022
 01.04.2020
@@ -2504,6 +2476,7 @@ eingefügt
 01.01.2024
 
 eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -2511,6 +2484,7 @@ geändert
 geändert
 
 22-048
+24-061
 15-63
 22-048
 20-001
