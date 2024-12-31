@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "645"
 title: "Gesetz über die Handänderungssteuer"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/645/versions/3499/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/645/versions/4351/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9766"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Handänderungssteuer
 
 (HStG)
 
-vom 28.06.1983 (Stand 01.01.2020)
+vom 28.06.1983 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -222,7 +222,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden sind dem Staat für den richtigen Bezug und die rechtzeitige Ablieferung der Steuern verantwortlich. Sie haften unmittelbar für Handlungen und Unterlassungen der damit beauftragten Gemeindeorgane.
 
-<sup>2</sup> Der Kantonsanteil ist von den Gemeinden halbjährlich der Staatskasse zu überweisen. Bei verspäteter Ablieferung wird ein vom Regierungsrat festzulegender Verzugszins erhoben.
+<sup>2</sup> Der am Monatsende bestehende Saldo der Steuerbeträge ist innert 15 Tagen an den Kanton zu überweisen. Bei verspäteter Ablieferung wird ein vom Regierungsrat festgelegter Zins erhoben. \*
 
 ###### § 25 \* Abrechnung
 
@@ -309,6 +309,7 @@ G 1983 151
 | § 22 Abs. 1, a. | 18.02.2019 | 01.01.2020 | geändert | G 2019-017 |
 | § 22 Abs. 1, b | 18.02.2019 | 01.01.2020 | geändert | G 2019-017 |
 | § 23 | 05.03.2002 | 01.01.2003 | aufgehoben | G 2002 257 |
+| § 24 Abs. 2 | 18.03.2024 | 01.01.2025 | geändert | G 2024-074 |
 | § 25 | 17.06.2013 | 01.07.2014 | geändert | G 2014 41 |
 | § 26 | 22.11.1999 | 01.01.2001 | geändert | G 2000 1 |
 | § 27 Abs. 2 | 21.06.1988 | 01.01.1989 | eingefügt | G 1988 125 |
@@ -358,6 +359,7 @@ G 1983 151
 | 12.12.2016 | 01.01.2018 | § 3 Abs. 1, 3. | geändert | G 2017-035 |
 | 18.02.2019 | 01.01.2020 | § 22 Abs. 1, a. | geändert | G 2019-017 |
 | 18.02.2019 | 01.01.2020 | § 22 Abs. 1, b | geändert | G 2019-017 |
+| 18.03.2024 | 01.01.2025 | § 24 Abs. 2 | geändert | G 2024-074 |
 
 [^1]: GR 1982 905
 [^2]: SR 210
