@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
 title: "Federal Act on Private International Law (PILA)"
 short: "PILA"
 lang: "en"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20230901/en/xml/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20230901-en-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20250101/en/xml/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20250101-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (PILA)
 
-of 18 December 1987 (Status as of 1 September 2023)
+of 18 December 1987 (Status as of 1 January 2025)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -68,22 +68,19 @@ Where this Act does not provide for any other forum in Switzerland, the action t
 
 ###### Art. 5
 
-<sup>1</sup> In matters involving an economic interest, the parties may agree on the court that will have to decide any existing or future dispute arising from a specific legal relationship. The agreement may be done in writing, by telegram, telex, telefax or any other means of communication allowing it to be evidenced by text. Unless otherwise agreed, the choice of forum is exclusive.
+<sup>1</sup> In matters involving an economic interest, the parties may agree on the court that will have to decide any existing or future dispute arising from a specific legal relationship. The agreement may be done in writing, or by any other means allowing it to be evidenced by text.[^5] Unless otherwise agreed, the choice of forum is exclusive.
+
+<sup>1bis</sup> If the parties have merely agreed that the place of jurisdiction is in Switzerland, the jurisdiction of the Swiss courts shall be determined in accordance with the provisions of this Act. If there is no such provision, the court first seised shall have jurisdiction.[^6]
 
 <sup>2</sup> The choice of forum has no effect if it results in abusively depriving a party from the protection granted to it by a forum provided by Swiss law.
 
-<sup>3</sup>
-
-The chosen court may not decline jurisdiction:
-
-- a. if a party is domiciled or has its habitual residence or an establishment in the canton of the chosen court; or
-- b. if, pursuant to this Act, Swiss law is applicable to the dispute.
+<sup>3</sup> ...[^7]
 
 ### V. Implied consent
 
-###### Art. 6
+###### Art. 6[^8]
 
-In matters involving an economic interest, the court before which the defendant proceeds on the merits without reservation has jurisdiction, unless such court declines jurisdiction to the extent permitted by Article 5 paragraph 3.
+In matters involving an economic interest, the court before which the defendant proceeds on the merits without reservation has jurisdiction.
 
 ### VI. Arbitration agreement
 
@@ -103,7 +100,7 @@ The court before which the main claim is brought also hears any counterclaim, pr
 
 ### VIII. Co-defendants and plurality of actions
 
-###### Art. 8a[^5]
+###### Art. 8a[^9]
 
 <sup>1</sup> If an action is brought against several co-defendants who may be sued in Switzerland pursuant to this Act, the Swiss court that has jurisdiction over one defendant has jurisdiction over all of them.
 
@@ -111,17 +108,17 @@ The court before which the main claim is brought also hears any counterclaim, pr
 
 ### IX. Third party action
 
-###### Art. 8b[^6]
+###### Art. 8b[^10]
 
 A Swiss court having jurisdiction for the main action also has jurisdiction for a third party action, provided a court in Switzerland has jurisdiction over such third party pursuant to this Act.
 
 ### X. Civil claims
 
-###### Art. 8c[^7]
+###### Art. 8c[^11]
 
 Where it is admissible to pursue civil claims in criminal proceedings, the Swiss court which is seized of the criminal proceedings also has jurisdiction for the civil claims, provided a court in Switzerland has jurisdiction for such claims under this Act.
 
-### XI. Lis pendens[^8]
+### XI. Lis pendens[^12]
 
 ###### Art. 9
 
@@ -131,9 +128,9 @@ Where it is admissible to pursue civil claims in criminal proceedings, the Swiss
 
 <sup>3</sup> The Swiss court shall terminate its proceedings as soon as it is presented with a foreign decision capable of being recognised in Switzerland.
 
-### XII. Interim measures[^9]
+### XII. Interim measures[^13]
 
-###### Art. 10[^10]
+###### Art. 10[^14]
 
 Jurisdiction to order interim measures lies with:
 
@@ -142,15 +139,15 @@ Jurisdiction to order interim measures lies with:
 
 ### XIII. Legal assistance
 
-### 1. Facilitation of requests[^11]
+### 1. Facilitation of requests[^15]
 
-###### Art. 11[^12]
+###### Art. 11[^16]
 
 Requests for legal assistance between Switzerland and other states are facilitated by the Federal Office of Justice.
 
 ### 2. Applicable law
 
-###### Art. 11a[^13]
+###### Art. 11a[^17]
 
 <sup>1</sup> Acts of legal assistance are carried out in Switzerland in accordance with Swiss law.
 
@@ -158,21 +155,21 @@ Requests for legal assistance between Switzerland and other states are facilitat
 
 <sup>3</sup> If a form of procedure under Swiss law is not recognised abroad and as a result a right deemed worthy of protection would not be upheld there, the Swiss courts or authorities may issue documents or take a person’s oath pursuant to the form required by the foreign law.
 
-<sup>4</sup> The Hague Convention of 1 March 1954[^14] on Civil Procedure applies to requests to and from Switzerland for service and the taking of evidence.
+<sup>4</sup> The Hague Convention of 1 March 1954[^18] on Civil Procedure applies to requests to and from Switzerland for service and the taking of evidence.
 
 ### 3. Advance of costs and security for party costs
 
-###### Art. 11b[^15]
+###### Art. 11b[^19]
 
-Advance of costs and security for party costs are governed by the Civil Procedure Code of 19 December 2008[^16] (CPC).
+Advance of costs and security for party costs are governed by the CPC[^20].
 
 ### 4. Legal aid
 
-###### Art. 11c[^17]
+###### Art. 11c[^21]
 
 Legal aid is granted to persons domiciled abroad under the same conditions as apply to persons domiciled in Switzerland.
 
-###### Art. 12[^18]
+###### Art. 12[^22]
 
 ## Section 3 Applicable Law
 
@@ -240,11 +237,11 @@ Within the meaning of this Act, a natural person:
 - b. has their habitual residence in the state where they live for a certain period of time, even if this period is of limited duration from the outset;
 - c. has their establishment in the state where the centre of their professional or commercial activities is located.
 
-<sup>2</sup> No person may have more than one domicile at the same time. If a person does not have a domicile anywhere, the habitual residence is the relevant place. The provisions of the Civil Code[^19] relating to domicile and residence do not apply.
+<sup>2</sup> No person may have more than one domicile at the same time. If a person does not have a domicile anywhere, the habitual residence is the relevant place. The provisions of the Civil Code[^23] relating to domicile and residence do not apply.
 
 ### II. Seat and establishment of companies and trusts
 
-###### Art. 21[^20]
+###### Art. 21[^24]
 
 <sup>1</sup> For companies and trusts pursuant to Article 149*a*, the seat is deemed to be the domicile.
 
@@ -274,9 +271,9 @@ The citizenship of a natural person is determined according to the law of the st
 
 ###### Art. 24
 
-<sup>1</sup> A person is considered to be stateless when they are recognised as such pursuant to the New York Convention of 28 September 1954[^21] Relating to the Status of Stateless Persons, or when such person’s relationship to their national state is severed to such an extent that their situation is equivalent to that of a stateless person.
+<sup>1</sup> A person is considered to be stateless when they are recognised as such pursuant to the New York Convention of 28 September 1954[^25] Relating to the Status of Stateless Persons, or when such person’s relationship to their national state is severed to such an extent that their situation is equivalent to that of a stateless person.
 
-<sup>2</sup> A person is deemed to be a refugee when they are recognised as such pursuant to the Asylum Act of 5 October 1979[^22].
+<sup>2</sup> A person is deemed to be a refugee when they are recognised as such pursuant to the Asylum Act of 5 October 1979[^26].
 
 <sup>3</sup> Where this Act applies to stateless persons and to refugees, domicile replaces citizenship.
 
@@ -433,7 +430,7 @@ The name is entered in the Swiss civil status registers in accordance with Swiss
 
 ## IVa. Gender
 
-###### Art. 40a[^23]
+###### Art. 40a[^27]
 
 Articles 37–40 apply by analogy to a person's gender.
 
@@ -457,37 +454,42 @@ A declaration of presumed death or of death issued abroad is recognized in Switz
 
 # Chapter 3 Marital Law
 
-## Section 1 Celebration of Marriage
+## Section 1 Solemnisation of Marriage
 
 ### I. Jurisdiction
 
 ###### Art. 43
 
-<sup>1</sup> The Swiss authorities have jurisdiction to celebrate a marriage if one of the prospective spouses is domiciled in Switzerland or has Swiss citizenship.[^24]
+<sup>1</sup> The Swiss authorities have jurisdiction to solemnise a marriage if one of the prospective spouses is domiciled in Switzerland or has Swiss citizenship.[^28]
 
-<sup>2</sup> Foreign prospective spouses without Swiss domicile may also be authorised by the competent authority to marry in Switzerland, if the marriage is recognised in the state of domicile or citizenship of both of the prospective spouses.[^25]
+<sup>2</sup> Foreign prospective spouses without Swiss domicile may also be authorised by the competent authority to marry in Switzerland, if the marriage is recognised in the state of domicile or citizenship of both of the prospective spouses.[^29]
 
 <sup>3</sup> Such authorisation may not be denied on the sole ground that a divorce granted or recognised in Switzerland is not recognised abroad.
 
 ### II. Applicable law
 
-###### Art. 44[^26]
+###### Art. 44[^30]
 
 The celebration of marriage in Switzerland is governed by Swiss law.
 
-### III. Marriage celebrated abroad
+### III. Marriage solemnised abroad
 
 ###### Art. 45
 
-<sup>1</sup> A marriage validly celebrated abroad is recognised in Switzerland.
+<sup>1</sup> A marriage validly solemnised abroad is recognised in Switzerland, subject to Article 45*a*.[^31]
 
-<sup>2</sup> If either of the prospective spouses is a Swiss citizen or if both have their domicile in Switzerland, a marriage celebrated abroad is recognised, unless it was celebrated with the manifest intent of circumventing the Swiss provisions on annulment of marriage.[^27]
+<sup>2</sup> If either of the prospective spouses is a Swiss citizen or if both have their domicile in Switzerland, a marriage celebrated abroad is recognised, unless it was solemnised with the manifest intent of circumventing the Swiss provisions on annulment of marriage.[^32]
 
-<sup>3</sup> ...[^28]
+<sup>3</sup>
+
+A marriage solemnised abroad shall not be recognised:
+
+- a. unless and until both spouses have reached the age of 16; or
+- b. if at the time the marriage was solemnised at least one spouse was domiciled in Switzerland and at least one spouse had not reached the age of 18.[^33]
 
 ### IV. Annulment of marriage
 
-###### Art. 45a[^29]
+###### Art. 45a[^34]
 
 <sup>1</sup> The Swiss courts at the domicile or, in the absence of a domicile in Switzerland, those at the place of celebration of the marriage or the place of origin of either spouse have jurisdiction to hear an action for annulment of marriage.
 
@@ -495,7 +497,7 @@ The celebration of marriage in Switzerland is governed by Swiss law.
 
 <sup>3</sup> Articles 62 to 64 apply by analogy to interim measures and to the consequences of an annulment.
 
-<sup>4</sup> Foreign decisions on annulment of marriage are recognised in Switzerland if they were rendered in the state where the marriage was celebrated. Article 65 applies by analogy if the action was brought by one of the spouses.
+<sup>4</sup> Foreign decisions on annulment of marriage are recognised in Switzerland if they were rendered in the state where the marriage was solemnised. Article 65 applies by analogy if the action was brought by one of the spouses.
 
 ## Section 2 General Effects of Marriage
 
@@ -529,16 +531,16 @@ If neither spouse has domicile or habitual residence in Switzerland, and if at l
 
 ###### Art. 49
 
-Maintenance obligations between spouses are governed by the Hague Convention of 2 October 1973[^30] on the Law applicable to Maintenance Obligations.
+Maintenance obligations between spouses are governed by the Hague Convention of 2 October 1973[^35] on the Law applicable to Maintenance Obligations.
 
 ### III. Foreign decisions or measures
 
-###### Art. 50[^31]
+###### Art. 50[^36]
 
 Foreign decisions or measures relating to the effects of marriage are recognised in Switzerland if they were rendered:
 
 - a. in the state of domicile or habitual residence of either spouse; or
-- b. in the state in which the marriage was celebrated and the action cannot or cannot reasonably be expected to be brought in either of the states mentioned in letter a.
+- b. in the state in which the marriage was solemnised and the action cannot or cannot reasonably be expected to be brought in either of the states mentioned in letter a.
 
 ## Section 3 Marital Property Law
 
@@ -548,8 +550,8 @@ Foreign decisions or measures relating to the effects of marriage are recognised
 
 The following courts or authorities have jurisdiction to hear actions and to order measures relating to marital property:
 
-- a. with respect to the liquidation of the marital property regime on the death of one of the spouses: the Swiss judicial or administrative authorities that have jurisdiction to settle the estate (Art. 86 to 89);
-- b.[^32] with respect to the liquidation of the marital property regime on divorce or separation: the Swiss judicial authorities that have jurisdiction in that respect (Art. 59, 60, 60*a*, 63, 64);
+- a. [^37] with respect to the liquidation of the marital property regime on the death of one of the spouses: the Swiss judicial or administrative authorities which, disregarding Article 88*b*, have jurisdiction to settle the estate, (Arts 86 to 89);
+- b.[^38] with respect to the liquidation of the marital property regime on divorce or separation: the Swiss judicial authorities that have jurisdiction in that respect (Art. 59, 60, 60*a*, 63, 64);
 - c. in all other cases: the Swiss judicial or administrative authorities that have jurisdiction to rule on the effects of marriage (Art. 46, 47).
 
 ### II. Applicable law
@@ -568,9 +570,9 @@ The spouses may choose:
 
 - a. the law of the state in which they are both domiciled or will be domiciled after the celebration of marriage;
 - b. the law of the place of celebration of the marriage; or
-- c. the law of a state of which either of them is a citizen.[^33]
+- c. the law of a state of which either of them is a citizen.[^39]
 
-<sup>3</sup> Article 23 paragraph 2 does not apply.[^34]
+<sup>3</sup> Article 23 paragraph 2 does not apply.[^40]
 
 ### b. Specific conditions
 
@@ -634,7 +636,7 @@ Foreign decisions relating to marital property relations are recognised in Switz
 - c. if they were rendered, or are recognised, in the state whose law applies to the marital property relations pursuant to this Act; or
 - d. to the extent that they relate to immovable property, if they were rendered, or are recognised, in the state in which the respective property is located.
 
-<sup>2</sup> The recognition of decisions relating to marital property relations rendered in the context of measures protecting the marital union, or on a death, a declaration of nullity of marriage, a divorce or a separation is governed by the provisions of this Act relating to the general effects of marriage, divorce or succession (Art. 50, 65 and 96).
+<sup>2</sup> The recognition of decisions relating to marital property relations rendered in the context of measures protecting the marital union, or on a death, a declaration of nullity of marriage, a divorce or a separation are governed by the provisions of this Act relating to the general effects of marriage, divorce or succession (Art. 50, 65 and 96), with the exception of Article 96 paragraph 1 letter c.[^41]
 
 ## Section 4 Divorce and Separation
 
@@ -657,13 +659,13 @@ If the spouses are not domiciled in Switzerland and at least one of them is a Sw
 
 #### 3. Jurisdiction at the place of celebration of marriage
 
-###### Art. 60a[^35]
+###### Art. 60a[^42]
 
 If the spouses are not domiciled in Switzerland and if neither of them is a Swiss citizen, the Swiss courts at the place of celebration of the marriage have jurisdiction to hear an action for divorce or separation, provided the action cannot or cannot reasonably be expected to be brought at the domicile of either spouse.
 
 ### II. Applicable law
 
-###### Art. 61[^36]
+###### Art. 61[^43]
 
 Divorce and separation are governed by Swiss law.
 
@@ -681,21 +683,21 @@ Divorce and separation are governed by Swiss law.
 
 ###### Art. 63
 
-<sup>1</sup> Swiss courts that have jurisdiction to hear an action for divorce or separation also have jurisdiction to rule on the subsequent effects thereof. The provisions of this Act relating to the protection of minors (Art. 85) are reserved.[^37]
+<sup>1</sup> Swiss courts that have jurisdiction to hear an action for divorce or separation also have jurisdiction to rule on the subsequent effects thereof. The provisions of this Act relating to the protection of minors (Art. 85) are reserved.[^44]
 
-<sup>1bis</sup> Swiss courts have exclusive jurisdiction to rule on claims for the division of occupational pension entitlements against a Swiss pension fund.[^38]
+<sup>1bis</sup> Swiss courts have exclusive jurisdiction to rule on claims for the division of occupational pension entitlements against a Swiss pension fund.[^45]
 
-<sup>2</sup> The subsequent effects of divorce and separation are governed by Swiss law.[^39] The provisions of this Act relating to the name (Art. 37 to 40), to maintenance obligations between spouses (Art. 49), to marital property relations (Art. 52 to 57), to the effects of a parent-child relationship (Art. 82 and 83), and to the protection of minors (Art. 85) are reserved.
+<sup>2</sup> The subsequent effects of divorce and separation are governed by Swiss law.[^46] The provisions of this Act relating to the name (Art. 37 to 40), to maintenance obligations between spouses (Art. 49), to marital property relations (Art. 52 to 57), to the effects of a parent-child relationship (Art. 82 and 83), and to the protection of minors (Art. 85) are reserved.
 
 ### V. Supplementing or amending decisions
 
 ###### Art. 64
 
-<sup>1</sup> Swiss courts have jurisdiction to hear an action to supplement or amend a decree of divorce or separation if they have issued such a decree or if they have jurisdiction pursuant to Articles 59, 60 or 60*a*.[^40] The provisions of this Act regarding the protection of minors (Art. 85) are reserved.
+<sup>1</sup> Swiss courts have jurisdiction to hear an action to supplement or amend a decree of divorce or separation if they have issued such a decree or if they have jurisdiction pursuant to Articles 59, 60 or 60*a*.[^47] The provisions of this Act regarding the protection of minors (Art. 85) are reserved.
 
-<sup>1bis</sup> Swiss courts have exclusive jurisdiction to rule on claims for the division of occupational pension entitlements against a Swiss pension fund. In the absence of jurisdiction under paragraph 1, the Swiss courts at the seat of the pension fund have jurisdiction.[^41]
+<sup>1bis</sup> Swiss courts have exclusive jurisdiction to rule on claims for the division of occupational pension entitlements against a Swiss pension fund. In the absence of jurisdiction under paragraph 1, the Swiss courts at the seat of the pension fund have jurisdiction.[^48]
 
-<sup>2</sup> Actions for supplementing or amending a divorce or a separation decree are governed by Swiss law.[^42] The provisions of this Act relating to the name (Art. 37 to 40), to maintenance obligations between spouses (Art. 49), to marital property relations (Art. 52 to 57), to the effects of a parent-child relationship (Art. 82 and 83), and to the protection of minors (Art. 85) are reserved.
+<sup>2</sup> Actions for supplementing or amending a divorce or a separation decree are governed by Swiss law.[^49] The provisions of this Act relating to the name (Art. 37 to 40), to maintenance obligations between spouses (Art. 49), to marital property relations (Art. 52 to 57), to the effects of a parent-child relationship (Art. 82 and 83), and to the protection of minors (Art. 85) are reserved.
 
 ### VI. Foreign decisions
 
@@ -707,7 +709,7 @@ A foreign decree of divorce or separation is recognised in Switzerland if:
 
 - a. it was issued in the state of domicile or habitual residence, or in the state of citizenship of either spouse;
 - b. it is recognised in any of the states indicated in letter a; or
-- c. it was issued in the state where the marriage was celebrated and the action cannot or cannot reasonably be expected to be brought in either of the states indicated in letter a.[^43]
+- c. it was issued in the state where the marriage was solemnised and the action cannot or cannot reasonably be expected to be brought in either of the states indicated in letter a.[^50]
 
 <sup>2</sup>
 
@@ -717,23 +719,23 @@ However, a decree that was issued in a state of which neither spouse or only the
 - b. if the defendant spouse submitted to the jurisdiction of the foreign court without reservation; or
 - c. if the defendant spouse expressly consents to recognition of the decree in Switzerland.
 
-# Chapter 3a[^44] Registered Partnership[^45]
+# Chapter 3a[^51] Registered Partnership[^52]
 
 ## I. Application of Chapter 3
 
-###### Art. 65a[^46]
+###### Art. 65a[^53]
 
 The provisions of Chapter 3 apply by analogy to registered partnerships.
 
-###### Art. 65b[^47]
+###### Art. 65b[^54]
 
 ## II. Applicable law
 
-###### Art. 65c[^48]
+###### Art. 65c[^55]
 
 Where the law applicable pursuant to Chapter 3 contains no provisions on registered partnerships, its marital law is applicable.
 
-###### Art. 65d[^49]
+###### Art. 65d[^56]
 
 # Chapter 4 Parent-Child Relationship
 
@@ -865,7 +867,7 @@ The Swiss judicial or administrative authorities at the place of origin have jur
 
 ###### Art. 80
 
-If neither the child nor the respondent parent have their domicile or habitual residence in Switzerland and one of them is a Swiss citizen, the courts at the place of origin have jurisdiction.
+If neither the child nor the respondent parent has their domicile or habitual residence in Switzerland and one of them is a Swiss citizen, the courts at the place of origin have jurisdiction.
 
 ### 3. Third-party claims
 
@@ -892,7 +894,7 @@ The Swiss courts referred to in Articles 79 and 80 also have jurisdiction to hea
 
 ###### Art. 83
 
-<sup>1</sup> Maintenance obligations between parents and child are governed by the Hague Convention of 2 October 1973[^50] on the Law Applicable to Maintenance Obligations.
+<sup>1</sup> Maintenance obligations between parents and child are governed by the Hague Convention of 2 October 1973[^57] on the Law Applicable to Maintenance Obligations.
 
 <sup>2</sup> To the extent that the mother’s rights to maintenance and to reimbursement of expenses occasioned by the birth are not dealt with in the said Convention, its provisions apply by analogy.
 
@@ -904,13 +906,13 @@ The Swiss courts referred to in Articles 79 and 80 also have jurisdiction to hea
 
 <sup>2</sup> The provisions of this Act relating to the name (Art. 39), the protection of minors (Art. 85) and succession (Art. 96) are reserved.
 
-# Chapter 5 Guardianship, Protection of Adults and Other Protective Measures[^51]
+# Chapter 5 Guardianship, Protection of Adults and Other Protective Measures[^58]
 
-###### Art. 85[^52]
+###### Art. 85[^59]
 
-<sup>1</sup> In respect of protection of children, the jurisdiction of the Swiss judicial or administrative authorities, the applicable law and the recognition and enforcement of foreign decisions or measures are governed by the Hague Convention of 19 October 1996[^53] on Jurisdiction, Applicable Law, Recognition, Enforcement and Co-operation in Respect of Parental Responsibility and Measures for the Protection of Children.
+<sup>1</sup> In respect of protection of children, the jurisdiction of the Swiss judicial or administrative authorities, the applicable law and the recognition and enforcement of foreign decisions or measures are governed by the Hague Convention of 19 October 1996[^60] on Jurisdiction, Applicable Law, Recognition, Enforcement and Co-operation in Respect of Parental Responsibility and Measures for the Protection of Children.
 
-<sup>2</sup> In respect of protection of adults, the jurisdiction of the Swiss judicial or administrative authorities, the applicable law and the recognition and enforcement of foreign decisions or measures are governed by the Hague Convention of 13 January 2000[^54] on the International Protection of Adults.
+<sup>2</sup> In respect of protection of adults, the jurisdiction of the Swiss judicial or administrative authorities, the applicable law and the recognition and enforcement of foreign decisions or measures are governed by the Hague Convention of 13 January 2000[^61] on the International Protection of Adults.
 
 <sup>3</sup> Moreover, the Swiss judicial or administrative authorities have jurisdiction if this is necessary for the protection of a person or of their property.
 
@@ -924,7 +926,7 @@ The Swiss courts referred to in Articles 79 and 80 also have jurisdiction to hea
 
 ###### Art. 86
 
-<sup>1</sup> The Swiss judicial or administrative authorities at the last domicile of the deceased have jurisdiction to take the measures necessary to settle the estate and to hear disputes relating thereto.
+<sup>1</sup> The Swiss judicial or administrative authorities at the last domicile of the deceased have jurisdiction to take the measures required to settle the estate and to hear disputes relating thereto.[^62]
 
 <sup>2</sup> Exclusive jurisdiction claimed by a state where immovable property is located is reserved.
 
@@ -932,41 +934,59 @@ The Swiss courts referred to in Articles 79 and 80 also have jurisdiction to hea
 
 ###### Art. 87
 
-<sup>1</sup> If the deceased was a Swiss citizen domiciled abroad, the Swiss judicial or administrative authorities at the deceased’s place of origin have jurisdiction for the estate to the extent that the foreign authorities do not deal with the estate.
+<sup>1</sup> If the deceased was a Swiss citizen domiciled abroad, the Swiss judicial or administrative authorities at the testator’s place of origin have jurisdiction for the estate to the extent that the authorities in the state of domicile do not deal with the estate. In order to avoid conflicts of jurisdiction, the Swiss judicial or administrative authorities may decline jurisdiction, to the extent that the authorities in a foreign state of which the deceased was a citizen, in the state of the deceased's last habitual residence or, where the matter relates to individual assets in the estate, the state in which the assets are located deals with the estate.[^63]
 
-<sup>2</sup> The authorities at the place of origin always have jurisdiction when a Swiss citizen having their last domicile abroad submits, in a will or a contract of succession, their entire estate or the portion thereof located in Switzerland to Swiss jurisdiction or Swiss law. Article 86 paragraph 2 is reserved.
+<sup>2</sup> The judicial or administrative authorities at the place of origin always have jurisdiction when a Swiss citizen who had their last domicile abroad submits, in a will or a contract of succession, their entire estate or assets located in Switzerland to Swiss jurisdiction or to Swiss law without reservation as to jurisdiction.[^64] Article 86 paragraph 2 is reserved.
 
 ## 3. Jurisdiction at the location of assets
 
 ###### Art. 88
 
-<sup>1</sup> If the deceased was a foreign citizen domiciled abroad, the Swiss judicial or administrative authorities have jurisdiction to deal with those parts of the estate that are located in Switzerland to the extent that the foreign authorities do not deal with them.
+<sup>1</sup> If the deceased was a foreign citizen domiciled abroad, the Swiss judicial or administrative authorities at the location have jurisdiction to deal with those parts of the estate that are located in Switzerland to the extent that the authorities at the place of domicile do not deal with them. In order to avoid conflicts of jurisdiction, the Swiss judicial or administrative authorities may decline jurisdiction, to the extent that the authorities in a foreign state of which the deceased was a citizen or in the state of the deceased's last habitual residence deal with the estate.[^65]
 
 <sup>2</sup> If there are assets located in different places, the Swiss authority before which the matter was first brought has jurisdiction.
 
+### 3a. Lis pendens
+
+###### Art. 88a[^66]
+
+Article 9 applies by analogy to the procedure for settling the estate as a whole.
+
+### 3b. Exclusion of Swiss jurisdiction
+
+###### Art. 88b[^67]
+
+<sup>1</sup> Jurisdiction in accordance with Articles 86–88 is excluded, insofar as the deceased has submitted their estate by a will or contract of succession in whole or in part to the jurisdiction of a foreign state of which they were a citizen and that state’s authorities deal with the relevant assets in the estate. The deceased must have had the relevant citizenship either at the time of making the will or contract of succession or at the time of their death.
+
+<sup>2</sup> Jurisdiction in accordance with Articles 86–88 is also excluded, insofar as the deceased has submitted immoveable property located abroad by a will or contract of succession to the jurisdiction of the state where the property is located and that state’s authorities deal with the property.
+
 ## 4. Conservatory measures
 
-###### Art. 89
+###### Art. 89[^68]
 
-If the deceased had their last domicile abroad and leaves assets in Switzerland, the Swiss authorities at the place where the assets are located shall take the measures necessary for their interim protection.
+If the deceased leaves assets in Switzerland, and if there is no jurisdiction in accordance with Articles 86–88, the Swiss authorities at the location shall take the measures necessary for their interim protection.
 
 ## II. Applicable law
 
-## 1. Last domicile in Switzerland
+### 1. Principle[^69]
 
 ###### Art. 90
 
 <sup>1</sup> The estate of a person who had their last domicile in Switzerland is governed by Swiss law.
 
-<sup>2</sup> A foreign citizen may, however, submit their estate by will or contract of succession to the law of one of their states of citizenship. Such submission lapses if, at the time of death, the deceased no longer had such citizenship or had acquired Swiss citizenship.
+<sup>2</sup> The estate of a person who had their last domicile abroad is governed by the law referred to by the private international law rules of the state of domicile. If these rules refer the matter back to Swiss private international law, the substantive succession law of the state of domicile shall apply.[^70]
 
-## 2. Last domicile abroad
+<sup>3</sup> To the extent that Swiss judicial or administrative authorities have jurisdiction pursuant to Article 87 paragraph 1, the estate is governed by Swiss law.[^71]
 
-###### Art. 91
+### 2. Choice of law
 
-<sup>1</sup> The estate of a person who had their last domicile abroad is governed by the law referred to by the private international law rules of the state of domicile.
+###### Art. 91[^72]
 
-<sup>2</sup> To the extent that Swiss judicial or administrative authorities have jurisdiction pursuant to Article 87, the estate of a Swiss deceased who had their last domicile abroad is governed by Swiss law, unless the deceased expressly provided by will or contract of succession for the application of the law of their last domicile.
+<sup>1</sup> A person may submit their estate by a will or contract of succession to the law of any one of the states of which they are a citizen. The person concerned must have the relevant citizenship either at the time of making the will or contract of succession or at the time of their death. Swiss citizens remain bound by the provisions of Swiss law on freedom of disposition.
+
+<sup>2</sup> If a Swiss citizen submits their estate in whole or in part to Swiss jurisdiction (Art. 87 para. 2), this shall, provided the person concerned does not stipulate anything to the contrary, also apply as submitting the assets concerned to Swiss law.
+
+<sup>3</sup> A partial choice of law is only permitted if assets located in Switzerland are submitted to Swiss law and this is combined with, or results in the same assets being submitted to Swiss jurisdiction (Art. 87 para. 2).
 
 ## 3. Scope of the law governing the estate and administration of the estate
 
@@ -974,33 +994,59 @@ If the deceased had their last domicile abroad and leaves assets in Switzerland,
 
 <sup>1</sup> The law applicable to the estate determines what belongs to the estate, who is entitled thereto and to what extent, who is liable for the debts of the estate, which legal remedies may be relied on, and which measures may be ordered and subject to which requirements.
 
-<sup>2</sup> The implementation of the measures is governed by the law of the state whose authority has jurisdiction. Such law governs *inter alia* conservatory measures and the administration of the estate, including the administration by an executor.
+<sup>2</sup> The implementation of the measures is governed by the law of the state whose authority has jurisdiction. Such law governs *inter alia* conservatory measures and the settlement of the estate, including the procedural aspects of administration by an executor or administrator, and the question of the executor or administrator’s entitlement to and power of disposal over the estate.[^73]
 
 ## 4. Form
 
 ###### Art. 93
 
-<sup>1</sup> The validity of wills as to form is governed by the Hague Convention of 5 October 1961[^55] on the Conflict of Laws Relating to the Form of Testamentary Dispositions.
+<sup>1</sup> The validity of wills as to form is governed by the Hague Convention of 5 October 1961[^74] on the Conflict of Laws Relating to the Form of Testamentary Dispositions.
 
-<sup>2</sup> This Convention applies by analogy to the form requirements in respect of other dispositions upon death.
+<sup>2</sup> This Convention applies by analogy to the form requirements in respect of other dispositions mortis causa.
 
-## 5. Testamentary capacity
+### 5. Wills
 
-###### Art. 94
+###### Art. 94[^75]
 
-A person is capable of disposing upon death if, at the time of making the disposition, they have the capacity to do so under the law of the state of their domicile or habitual residence, or under the law of one of the states of which they are a citizen.
+<sup>1</sup> The substantive validity, revocability and interpretation of a will, together with the effects of the provisions that it contains are governed by the law of the state of the testator’s domicile at the time the will is made.
 
-## 6. Contracts of succession and other reciprocal dispositions upon death
+<sup>2</sup> If the testator submitted their entire estate to the law of any one of the states of which they are a citizen in the will concerned or in an earlier disposition (Art. 91 para. 1), that law applies in lieu of the law designated in paragraph 1.
 
-###### Art. 95
+<sup>3</sup> The testator may submit the will to the law of any one of the states of which they are a citizen. The testator must have the relevant citizenship either at the time of making the will or at the time of their death.
 
-<sup>1</sup> Contracts of succession are governed by the law of the state in which the disposing party is domiciled at the time of their conclusion.
+### 6. Contracts of succession
 
-<sup>2</sup> If a disposing party submits, in the contract, their entire estate to the law of the state of which they are a citizen, such law applies in lieu of the law of the domicile.
+###### Art. 95[^76]
 
-<sup>3</sup> Reciprocal dispositions upon death are valid if they are consistent with the law of the domicile of each disposing party or with the law of the country of common citizenship chosen by them.
+<sup>1</sup> The substantive validity, binding effects and interpretation of a contract of succession, together with the effects of the provisions that it contains, are governed by the law of the state of the testator’s domicile at the time the contract is concluded.
 
-<sup>4</sup> The provisions of this Act regarding form requirements and testamentary capacity (Art. 93 and 94) are reserved.
+<sup>2</sup> If the testator submitted their entire estate to the law of any one of the states of which they are a citizen in the contract of succession or an earlier disposition (Art. 91 para. 1), that law applies in lieu of the law of the law designated in paragraph 1.
+
+<sup>3</sup> In the case of contracts of succession with two or more testators, the disposition of each testator is subject to the law applicable to it under paragraph 1 or 2. Contracts of succession also include wills that are based on a joint agreement between the testators with binding effect.
+
+<sup>4</sup> The contracting parties may submit the contract of succession to the law of any one of the states of which the testator or any one of the testators are a citizen or to the law at the domicile of any one of the testators at the time the contract is concluded. The testator concerned must have the relevant citizenship either at the time the contract is concluded or at the time of death of the first testator to die.
+
+### 7. Other contractual dispositions mortis causa
+
+###### Art. 95a[^77]
+
+Article 95 applies by analogy to other contractual dispositions regarding the estate.
+
+### 8. Definition of substantive effect
+
+###### Art. 95b[^78]
+
+<sup>1</sup>
+
+Substantive validity in terms of Article 94–95*a* comprises:
+
+- a. the permissibility of the will or the relevant type of contract per se;
+- b. the creation and effectiveness of the will or contract;
+- c. the testamentary capacity of the testator;
+- d. the contestability of the will or contract;
+- e. the permissibility of the provisions that it contains.
+
+<sup>2</sup> Freedom of disposition is governed by the law designated in Articles 90 and 91.
 
 ## III. Foreign decisions, measures, documents and rights
 
@@ -1008,10 +1054,12 @@ A person is capable of disposing upon death if, at the time of making the dispos
 
 <sup>1</sup>
 
-Foreign decisions, measures and documents relating to the estate, as well as rights deriving from an estate probated abroad shall be recognised in Switzerland:
+Foreign decisions, measures and documents relating to the estate, as well as rights deriving from an estate probated abroad are, subject to Article 87 paragraph 2, recognised in Switzerland:[^79]
 
-- a. if they are rendered, taken, drawn up or declared in the state of the deceased’s last domicile or in the state to the law of which the deceased submitted his or her estate, or if they are recognised in one of these states; or
-- b. if they relate to immovable property and were rendered, taken, drawn up or declared in the state in which such property is located, or if they are recognised in that state.
+- a.[^80] if they are rendered, taken, drawn up or declared in the state of the testator’s last domicile, or if they are recognised there;
+- b. if they relate to immovable property and were rendered, taken, drawn up or declared in the state in which such property is located, or if they are recognised in that state;
+- c.[^81] if they are rendered, taken, drawn up or declared in any one of the states of which the testator was a citizen and the testator had submitted their estate to the jurisdiction or to the law of the state concerned; or
+- d.[^82] if they are rendered, taken, drawn up or declared in the testator’s state of last habitual residence or any one of the states of which the testator is a citizen or, if they only relate to individual moveable assets in the estate, in the state in which these assets are located, provided the testator’s last domicile was abroad and the state concerned does not deal with the estate.
 
 <sup>2</sup> With respect to immovable property located in a state which claims exclusive jurisdiction, only the decisions, measures or documents originating from that state shall be recognised.
 
@@ -1033,13 +1081,13 @@ The courts at the place where immovable property in Switzerland is located have 
 
 <sup>1</sup> The Swiss courts at the domicile or, in the absence of a domicile, at the habitual residence of the defendant have jurisdiction to hear actions relating to rights *in rem* in movable property.
 
-<sup>2</sup> The Swiss courts at the place where the property is located also have jurisdiction.[^56]
+<sup>2</sup> The Swiss courts at the place where the property is located also have jurisdiction.[^83]
 
 ## 3. Cultural property
 
-###### Art. 98a[^57]
+###### Art. 98a[^84]
 
-The court at the domicile or at the seat of the defendant or the court at the place where the cultural property is located has jurisdiction to hear actions for repatriation in the sense of Article 9 of the Cultural Property Transfer Act of 20 June 2003[^58].
+The court at the domicile or at the seat of the defendant or the court at the place where the cultural property is located has jurisdiction to hear actions for repatriation in the sense of Article 9 of the Cultural Property Transfer Act of 20 June 2003[^85].
 
 ## II. Applicable law
 
@@ -1099,13 +1147,13 @@ The reservation of ownership of movable property intended for export is governed
 
 <sup>1</sup> The pledging of claims, securities or other rights is governed by the law chosen by the parties. This choice of law cannot be asserted against third parties.
 
-<sup>2</sup> In the absence of a choice of law, the pledging of claims is governed by the law of the state of the pledgee’s habitual residence. The same applies to the pledging of other rights, provided they are represented by an uncertificated security, a certificated security or an equivalent instrument; otherwise, the pledging of such rights is governed by the law applicable to them.[^59]
+<sup>2</sup> In the absence of a choice of law, the pledging of claims is governed by the law of the state of the pledgee’s habitual residence. The same applies to the pledging of other rights, provided they are represented by an uncertificated security, a certificated security or an equivalent instrument; otherwise, the pledging of such rights is governed by the law applicable to them.[^86]
 
 <sup>3</sup> A law other than the one governing the pledged right cannot be asserted against the debtor.
 
 ## b. Documents of title and equivalent instruments
 
-###### Art. 106[^60]
+###### Art. 106[^87]
 
 <sup>1</sup> The law designated in Article 145*a* paragraph 1 determines whether an instrument represents goods.
 
@@ -1131,15 +1179,15 @@ Foreign decisions on rights *in rem* in movable property are recognised in Switz
 
 - a. if they were rendered in the state of domicile of the defendant; or
 - b. if they were rendered in the state in which the property is located, provided the defendant had their habitual residence there.
-- c.[^61] ...
+- c.[^88] ...
 
-# Chapter 7a[^62] Intermediated securities
+# Chapter 7a[^89] Intermediated securities
 
 ## I. Definition
 
-###### Art. 108a[^63]
+###### Art. 108a[^90]
 
-Intermediated securities are securities held with an intermediary as defined in the Hague Convention of 5 July 2006[^64] on the Law Applicable to Certain Rights in Respect of Securities held with an Intermediary.
+Intermediated securities are securities held with an intermediary as defined in the Hague Convention of 5 July 2006[^91] on the Law Applicable to Certain Rights in Respect of Securities held with an Intermediary.
 
 ## II. Jurisdiction
 
@@ -1153,7 +1201,7 @@ Intermediated securities are securities held with an intermediary as defined in 
 
 ###### Art. 108c
 
-The law applicable to intermediated securities is governed by the Hague Convention of 5 July 2006[^65] on the Law Applicable to Certain Rights in Respect of Securities held with an Intermediary.
+The law applicable to intermediated securities is governed by the Hague Convention of 5 July 2006[^92] on the Law Applicable to Certain Rights in Respect of Securities held with an Intermediary.
 
 ## IV. Foreign decisions
 
@@ -1168,15 +1216,15 @@ Foreign decisions regarding intermediated securities are recognised in Switzerla
 
 ## I. Jurisdiction
 
-###### Art. 109[^66]
+###### Art. 109[^93]
 
 <sup>1</sup> The Swiss courts of the defendant’s domicile have jurisdiction to hear actions pertaining to the validity or registration in Switzerland of intellectual property rights. If a defendant does not have a domicile in Switzerland, these actions may be brought before the Swiss courts at the place of business of the representative recorded in the register or, in the absence of such representative, before the courts at the place where the authority keeping the register has its office.
 
 <sup>2</sup> Actions pertaining to the violation of intellectual property rights may be brought before the Swiss courts at the defendant’s domicile or, in the absence of a domicile, at the defendant’s habitual residence. Moreover, the Swiss courts at the place where the act or the result occurred and, in actions pertaining to the operation of an establishment in Switzerland, the courts at the place of that establishment have jurisdiction.
 
-<sup>2bis</sup> Paragraph 2 applies by analogy to actions pertaining to claims for remuneration provided for by law for the legal use of intellectual property.[^67]
+<sup>2bis</sup> Paragraph 2 applies by analogy to actions pertaining to claims for remuneration provided for by law for the legal use of intellectual property.[^94]
 
-<sup>3</sup> ...[^68]
+<sup>3</sup> ...[^95]
 
 ## II. Applicable law
 
@@ -1197,7 +1245,7 @@ Foreign decisions regarding intermediated securities are recognised in Switzerla
 Foreign decisions relating to the infringement of intellectual property rights are recognised in Switzerland:
 
 - a. if the decision was rendered in the state of the defendant’s domicile; or
-- b. if the decision was rendered at the place where the act or the result occurred and the defendant was not domiciled in Switzerland.[^69]
+- b. if the decision was rendered at the place where the act or the result occurred and the defendant was not domiciled in Switzerland.[^96]
 
 <sup>2</sup> Foreign decisions pertaining to the existence, validity or registration of intellectual property rights shall be recognised only if they were rendered in a state for the territory of which the protection of the intellectual property is sought or if such decisions are recognised there.
 
@@ -1207,7 +1255,7 @@ Foreign decisions relating to the infringement of intellectual property rights a
 
 ### I. Jurisdiction
 
-### 1. Domicile and establishment[^70]
+### 1. Domicile and establishment[^97]
 
 ###### Art. 112
 
@@ -1217,7 +1265,7 @@ Foreign decisions relating to the infringement of intellectual property rights a
 
 ### 2. Place of performance
 
-###### Art. 113[^71]
+###### Art. 113[^98]
 
 If the characteristic obligation of the contract is to be performed in Switzerland, the action may also be brought before the Swiss court at the place of performance.
 
@@ -1242,7 +1290,7 @@ An action by a consumer relating to a contract which meets the requirements stat
 
 <sup>2</sup> An action initiated by an employee may also be brought before the courts at their domicile or habitual residence in Switzerland.
 
-<sup>3</sup> Moreover, the Swiss courts at the place where an employee is posted from abroad for a limited period of time to carry out all or part of their work have jurisdiction to hear actions pertaining to the terms of employment and the salary conditions applicable to such work.[^72]
+<sup>3</sup> Moreover, the Swiss courts at the place where an employee is posted from abroad for a limited period of time to carry out all or part of their work have jurisdiction to hear actions pertaining to the terms of employment and the salary conditions applicable to such work.[^99]
 
 ### II. Applicable law
 
@@ -1282,7 +1330,7 @@ Characteristic obligation means in particular:
 
 ###### Art. 118
 
-<sup>1</sup> Sales of tangible movable property are governed by the Hague Convention of 15 June 1955[^73] on the Law Applicable to International Sales of Goods.
+<sup>1</sup> Sales of tangible movable property are governed by the Hague Convention of 15 June 1955[^100] on the Law Applicable to International Sales of Goods.
 
 <sup>2</sup> Article 120 is reserved.
 
@@ -1370,7 +1418,7 @@ Performance and inspection modalities are governed by the law of the state in wh
 
 ### I. Jurisdiction
 
-###### Art. 127[^74]
+###### Art. 127[^101]
 
 The Swiss courts at the domicile or, in the absence of a domicile, at the habitual residence of the defendant have jurisdiction to hear actions for unjust enrichment. Moreover, the courts at the place of an establishment in Switzerland have jurisdiction to hear actions pertaining to the operation of the establishment.
 
@@ -1388,27 +1436,27 @@ The Swiss courts at the domicile or, in the absence of a domicile, at the habitu
 
 ### 1. In general
 
-###### Art. 129[^75]
+###### Art. 129[^102]
 
 <sup>1</sup> The Swiss courts at the domicile or, in the absence of a domicile, at the habitual residence of the defendant have jurisdiction to hear actions in tort. Moreover, the Swiss courts at the place where the act or the result occurred and, for actions pertaining to the operation of an establishment in Switzerland, the courts at the place of the establishment have jurisdiction.
 
-<sup>2</sup> ...[^76]
+<sup>2</sup> ...[^103]
 
 #### 2. In particular:
 
 ##### a. Nuclear incidents
 
-###### Art. 130[^77]
+###### Art. 130[^104]
 
-<sup>1</sup> Jurisdiction to hear actions relating to nuclear incidents is governed by the Convention of 29 July 1960[^78] on Third Party Liability in the Field of Nuclear Energy as amended by the Additional Protocol of 28 January 1964, the Protocol of 16 November 1982 and the Protocol of 12 February 2004 (the Paris Convention).
+<sup>1</sup> Jurisdiction to hear actions relating to nuclear incidents is governed by the Convention of 29 July 1960[^105] on Third Party Liability in the Field of Nuclear Energy as amended by the Additional Protocol of 28 January 1964, the Protocol of 16 November 1982 and the Protocol of 12 February 2004 (the Paris Convention).
 
 <sup>2</sup> If the Swiss courts have jurisdiction under this Convention, the action shall be brought in the canton in whose territory the incident occurred, or, where the place of the incident lies outside the sovereign territory of the contracting parties or cannot be determined with certainty, in the canton in whose territory the nuclear installation of the operator liable is located. If several courts have jurisdiction in accordance with these rules, the action shall be brought in the canton that in accordance with Article 13 paragraph (f) number (ii) of the Convention is most closely related to the incident and is the most affected by its effects.
 
-<sup>3</sup> The rules on jurisdiction in paragraph 2 also apply by analogy to actions arising from nuclear incidents to which the Convention does not apply. If in the case of such an action, neither the place of the incident nor that of the nuclear installation lies in Switzerland, the action may also be filed in the canton in whose territory the alleged damage occurred. If damage occurred in two or more cantons, the canton that is most affected by the incident shall have jurisdiction.[^79]
+<sup>3</sup> The rules on jurisdiction in paragraph 2 also apply by analogy to actions arising from nuclear incidents to which the Convention does not apply. If in the case of such an action, neither the place of the incident nor that of the nuclear installation lies in Switzerland, the action may also be filed in the canton in whose territory the alleged damage occurred. If damage occurred in two or more cantons, the canton that is most affected by the incident shall have jurisdiction.[^106]
 
 ##### b. Right to information or access in connection with personal data
 
-###### Art. 130a[^80]
+###### Art. 130a[^107]
 
 Actions to enforce the right to information or access in connection with the processing of personal data may be brought before the courts mentioned in Article 129.
 
@@ -1444,7 +1492,7 @@ The parties may, at any time after the damaging event, agree to apply the law of
 
 ###### Art. 134
 
-Claims arising from road traffic accidents are governed by the Hague Convention of 4 May 1971[^81] on the Law Applicable to Traffic Accidents.
+Claims arising from road traffic accidents are governed by the Hague Convention of 4 May 1971[^108] on the Law Applicable to Traffic Accidents.
 
 ### b. Product liability
 
@@ -1485,13 +1533,13 @@ Claims arising out of damaging nuisances originating from immovable property are
 
 #### e<sup>bis</sup>. Nuclear<br>incidents
 
-###### Art. 138a[^82]
+###### Art. 138a[^109]
 
 <sup>1</sup> Claims arising from nuclear incidents are governed by Swiss law.
 
 <sup>2</sup>
 
-If the nuclear installation of the operator liable is located in a contracting state to the Paris Convention[^83], the law of that contracting state determines:
+If the nuclear installation of the operator liable is located in a contracting state to the Paris Convention[^110], the law of that contracting state determines:
 
 - a. whether the liability of the operator for nuclear damage extends beyond the scope specified in Article 2 paragraph (b) of the Convention;
 - b. whether and to what extent compensation is given for nuclear damage in the cases mentioned in Article 9 of the Convention.
@@ -1512,7 +1560,7 @@ Claims based on the infringement of personality rights by the media, in particul
 
 <sup>2</sup> The right of reply against media appearing periodically is exclusively governed by the law of the state in which the publication appeared or the program was broadcasted.
 
-<sup>3</sup> Paragraph 1 also applies to infringements of personality rights resulting from the processing of personal data, as well as to impairments of the right of access to personal data.[^84]
+<sup>3</sup> Paragraph 1 also applies to infringements of personality rights resulting from the processing of personal data, as well as to impairments of the right of access to personal data.[^111]
 
 ### 3. Special rules
 
@@ -1572,7 +1620,7 @@ Where a creditor is entitled to assert their claim against two or more debtors, 
 
 ### 1a. Transfer by means of an instrument
 
-###### Art. 145a[^85]
+###### Art. 145a[^112]
 
 <sup>1</sup> Whether a claim is represented by an instrument in paper or equivalent form and transferred by means of such instrument is determined by the law designated therein. If no law is designated in the instrument, the law of the state in which the issuer has its seat or, failing such, its habitual residence applies.
 
@@ -1621,20 +1669,20 @@ Foreign decisions relating to a claim under the law of obligations are recognise
 
 They are also recognised:
 
-- a.[^86] if the decision relates to a contractual obligation, was rendered in the state of performance of the characteristic obligation, and the defendant was not domiciled in Switzerland;
+- a.[^113] if the decision relates to a contractual obligation, was rendered in the state of performance of the characteristic obligation, and the defendant was not domiciled in Switzerland;
 - b. if the decision relates to a claim under a contract concluded with a consumer, was rendered at the consumer’s domicile or habitual residence, and the requirements provided in Article 120 paragraph 1 are met;
 - c. if the decision relates to a claim under an employment contract, was rendered either at the place of the establishment or at the place of work, and the employee was not domiciled in Switzerland;
 - d. if the decision relates to a claim arising out of the operation of an establishment and was rendered at the location of that establishment;
 - e. if the decision relates to unjust enrichment, was rendered at the place where the act or result occurred, and the defendant was not domiciled in Switzerland; or
-- f.[^87] if the decision relates to an obligation in tort, was rendered at the place where the act or the result occurred or, in the case of nuclear incidents, at the place where the nuclear installation of the operator liable is located, and the defendant was not domiciled in Switzerland.
+- f.[^114] if the decision relates to an obligation in tort, was rendered at the place where the act or the result occurred or, in the case of nuclear incidents, at the place where the nuclear installation of the operator liable is located, and the defendant was not domiciled in Switzerland.
 
-# Chapter 9a[^88] Trusts
+# Chapter 9a[^115] Trusts
 
 **Art. 149***a*
 
 I. Definition
 
-The term trust refers to trusts created voluntarily in the sense of the Hague Convention of 1 July 1985<sup>[^89]</sup> on the Law Applicable to Trusts and on their Recognition, irrespective of whether they are evidenced in writing pursuant to Article 3 of the Convention.
+The term trust refers to trusts created voluntarily in the sense of the Hague Convention of 1 July 1985<sup>[^116]</sup> on the Law Applicable to Trusts and on their Recognition, irrespective of whether they are evidenced in writing pursuant to Article 3 of the Convention.
 
 ## II. Jurisdiction
 
@@ -1663,7 +1711,7 @@ Where there is no valid choice of forum, or if the choice of forum is not exclus
 
 ###### Art. 149c
 
-<sup>1</sup> The law applicable to trusts is governed by the Hague Convention of 1 July 1985[^90] on the Law Applicable to Trusts and on their Recognition.
+<sup>1</sup> The law applicable to trusts is governed by the Hague Convention of 1 July 1985[^117] on the Law Applicable to Trusts and on their Recognition.
 
 <sup>2</sup> The law designated by the Convention shall also apply when the Convention does not apply pursuant to its Article 5 or when a state is not bound to recognise a trust pursuant to Article 13 of the Convention.
 
@@ -1717,7 +1765,7 @@ e. if they are recognised in the state in which the trust has its seat, provided
 
 <sup>3</sup> Disputes regarding liability arising out of the public issue of equity or debt securities may also be brought before the Swiss courts at the place of issue. This jurisdiction may not be excluded by a choice of forum.
 
-<sup>4</sup> ...[^91]
+<sup>4</sup> ...[^118]
 
 ## 2. Liability for a foreign company
 
@@ -1802,7 +1850,7 @@ If the operations of a company established under a foreign law are managed in or
 
 ## 1. Transfer of a company from abroad to Switzerland
 
-## a. In general<sup>[^92]</sup>
+## a. In general<sup>[^119]</sup>
 
 ###### Art. 161
 
@@ -1810,7 +1858,7 @@ If the operations of a company established under a foreign law are managed in or
 
 <sup>2</sup> The Federal Council may authorise a company to subject itself to Swiss law even where the requirements of its foreign law are not met, particularly if significant Swiss interests are at stake.
 
-## b. Effective date<sup>[^93]</sup>
+## b. Effective date<sup>[^120]</sup>
 
 ###### Art. 162
 
@@ -1818,23 +1866,23 @@ If the operations of a company established under a foreign law are managed in or
 
 <sup>2</sup> A company that is not required under Swiss law to register in the commercial register is governed by Swiss law as soon as its intent to be governed by Swiss law appears clearly, it has a sufficient connection with Switzerland, and it has adapted itself to one of the forms of organisation of Swiss law.
 
-<sup>3</sup> Before its registration in the commercial register, a company with a share capital must prove that its capital is covered in accordance with Swiss law by producing a report issued by a licensed audit expert within the meaning of the Auditor Oversight Act of 16 December 2005[^94].[^95]
+<sup>3</sup> Before its registration in the commercial register, a company with a share capital must prove that its capital is covered in accordance with Swiss law by producing a report issued by a licensed audit expert within the meaning of the Auditor Oversight Act of 16 December 2005[^121].[^122]
 
 ## 2. Transfer of a company from Switzerland abroad
 
-###### Art. 163[^96]
+###### Art. 163[^123]
 
 <sup>1</sup> A Swiss company may subject itself to a foreign law without being liquidated or re-established, provided it meets the requirements of Swiss law and continues to exist under the foreign law.
 
-<sup>2</sup> The creditors must be invited to file their claims by public notification announcing the forthcoming change of the legal status of the company. Article 46 of the Mergers Act of 3 October 2003[^97] applies by analogy.
+<sup>2</sup> The creditors must be invited to file their claims by public notification announcing the forthcoming change of the legal status of the company. Article 46 of the Mergers Act of 3 October 2003[^124] applies by analogy.
 
-<sup>3</sup> The provisions relating to protective measures in the event of international conflicts within the meaning of Article 61 of the National Economic Supply Act of 8 October 1982[^98] are reserved.
+<sup>3</sup> The provisions relating to protective measures in the event of international conflicts within the meaning of Article 61 of the National Economic Supply Act of 8 October 1982[^125] are reserved.
 
 ## 3. Merger
 
 ## a. Merger from abroad to Switzerland
 
-###### Art. 163a[^99]
+###### Art. 163a[^126]
 
 <sup>1</sup> A Swiss company may acquire a foreign company (absorption by immigration) or form a new Swiss company with a foreign company (combination by immigration), provided the law governing the foreign company permits such a merger and all the requirements of that law are met.
 
@@ -1842,7 +1890,7 @@ If the operations of a company established under a foreign law are managed in or
 
 ## b. Merger from Switzerland abroad
 
-###### Art. 163b[^100]
+###### Art. 163b[^127]
 
 <sup>1</sup>
 
@@ -1853,13 +1901,13 @@ A foreign company may acquire a Swiss company (absorption by emigration) or form
 
 <sup>2</sup> The Swiss company must comply with all provisions of Swiss law applicable to the transferring company.
 
-<sup>3</sup> The creditors must be invited to file their claims by public notification announcing the forthcoming merger. Article 46 of the Mergers Act of 3 October 2003[^101] applies by analogy.
+<sup>3</sup> The creditors must be invited to file their claims by public notification announcing the forthcoming merger. Article 46 of the Mergers Act of 3 October 2003[^128] applies by analogy.
 
 <sup>4</sup> All other aspects of the merger are governed by the law applicable to the foreign acquiring company.
 
 ## c. Merger agreement
 
-###### Art. 163c[^102]
+###### Art. 163c[^129]
 
 <sup>1</sup> The merger agreement must comply with the mandatory company law provisions of the laws governing the companies involved, including the provisions concerning form.
 
@@ -1867,7 +1915,7 @@ A foreign company may acquire a Swiss company (absorption by emigration) or form
 
 ## 4. Demerger and transfer of assets and liabilities
 
-###### Art. 163d[^103]
+###### Art. 163d[^130]
 
 <sup>1</sup> The provisions of this Act relating to mergers of companies apply by analogy to demergers of companies and to transfers of assets and liabilities involving a Swiss company and a foreign company. Article 163*b* paragraph 3 does not apply to the transfer of assets and liabilities.
 
@@ -1879,32 +1927,32 @@ A foreign company may acquire a Swiss company (absorption by emigration) or form
 
 ## a. Deregistration from the commercial register
 
-###### Art. 164[^104]
+###### Art. 164[^131]
 
-<sup>1</sup> The registration of a company in the Swiss commercial register may be deleted only if a report drawn up by a licensed audit expert confirms that the claims of the creditors have either been secured or satisfied in accordance with Article 46 of the Mergers Act of 3 October 2003[^105], or that the creditors have agreed to the cancellation of the registration.[^106]
+<sup>1</sup> The registration of a company in the Swiss commercial register may be deleted only if a report drawn up by a licensed audit expert confirms that the claims of the creditors have either been secured or satisfied in accordance with Article 46 of the Mergers Act of 3 October 2003[^132], or that the creditors have agreed to the cancellation of the registration.[^133]
 
 <sup>2</sup>
 
 If a foreign company acquires a Swiss company, or if it forms a new foreign company with a Swiss company, or if a Swiss company is demerged into foreign companies, the following additional requirements apply:
 
 - a. it needs to be proven that the merger or demerger has become legally valid pursuant to the law applicable to the foreign company; and
-- b.[^107] a licensed audit expert needs to confirm that the foreign company has granted the members of the Swiss company the equity or membership rights to which they are entitled, or that the company has made or secured compensatory payments in their favour.
+- b.[^134] a licensed audit expert needs to confirm that the foreign company has granted the members of the Swiss company the equity or membership rights to which they are entitled, or that the company has made or secured compensatory payments in their favour.
 
 ## b. Place of debt enforcement and place of jurisdiction
 
-###### Art. 164a[^108]
+###### Art. 164a[^135]
 
-<sup>1</sup> If a foreign company acquires a Swiss company or forms a new foreign company with a Swiss company, or if a Swiss company is demerged into foreign companies, an action requesting the examination of the equity or membership rights pursuant to Article 105 of the Mergers Act of 3 October 2003[^109] may also be brought before the courts at the Swiss seat of the transferring entity.
+<sup>1</sup> If a foreign company acquires a Swiss company or forms a new foreign company with a Swiss company, or if a Swiss company is demerged into foreign companies, an action requesting the examination of the equity or membership rights pursuant to Article 105 of the Mergers Act of 3 October 2003[^136] may also be brought before the courts at the Swiss seat of the transferring entity.
 
 <sup>2</sup> The place of debt enforcement and the place of jurisdiction in Switzerland remain valid for so long as the creditors and the shareholders have not been satisfied or their claims secured.
 
 ## c. Transfer, merger, demerger and transfer of assets and liabilities abroad
 
-###### Art. 164b[^110]
+###### Art. 164b[^137]
 
 The submission of a foreign company to another foreign law as well as a merger, a demerger or a transfer of assets and liabilities between foreign companies are recognised in Switzerland, provided it is valid pursuant to the foreign laws concerned.
 
-## VII. Foreign decisions<sup>[^111]</sup>
+## VII. Foreign decisions<sup>[^138]</sup>
 
 ###### Art. 165
 
@@ -1921,7 +1969,7 @@ Foreign decisions relating to claims concerning company law are recognised in Sw
 
 ## I. Recognition
 
-###### Art. 166[^112]
+###### Art. 166[^139]
 
 <sup>1</sup>
 
@@ -1934,7 +1982,7 @@ A foreign bankruptcy decree shall be recognised in Switzerland on application of
   - 1. in the debtor’s state of domicile, or
   - 2. in the state of the centre of the debtor’s main interests, provided the debtor was not domiciled in Switzerland when the foreign proceedings were opened.
 
-<sup>2</sup> If the debtor has a branch in Switzerland, the procedure provided for in Article 50 paragraph 1 of the Federal Act of 11 April 1889[^113] on Debt Enforcement and Bankruptcy (DEBA) is permitted until the publication of the decision on recognition in accordance with Article 169 of this Act.
+<sup>2</sup> If the debtor has a branch in Switzerland, the procedure provided for in Article 50 paragraph 1 of the Federal Act of 11 April 1889[^140] on Debt Enforcement and Bankruptcy (DEBA) is permitted until the publication of the decision on recognition in accordance with Article 169 of this Act.
 
 <sup>3</sup> Where proceedings under Article 50 paragraph 1 DEBA have already been opened and the deadline under Article 250 DEBA has not expired, these proceedings shall be abandoned following recognition of the foreign bankruptcy decree. Claims already filed shall be included in the schedule of claims for the auxiliary bankruptcy proceedings in accordance with Article 172. The accrued procedural costs are deferred to the auxiliary bankruptcy proceedings.
 
@@ -1944,9 +1992,9 @@ A foreign bankruptcy decree shall be recognised in Switzerland on application of
 
 ###### Art. 167
 
-<sup>1</sup> Where the debtor has a branch in Switzerland registered in the commercial register, the application for the recognition of a foreign bankruptcy decree must be filed in the court at the location of its seat. In all other cases, the application must be filed in the court at the location of the assets in Switzerland. Article 29 applies by analogy.[^114]
+<sup>1</sup> Where the debtor has a branch in Switzerland registered in the commercial register, the application for the recognition of a foreign bankruptcy decree must be filed in the court at the location of its seat. In all other cases, the application must be filed in the court at the location of the assets in Switzerland. Article 29 applies by analogy.[^141]
 
-<sup>2</sup> Where the debtor has two or more branches or if there are assets in more than one location, the court where an application was filed first has exclusive jurisdiction.[^115]
+<sup>2</sup> Where the debtor has two or more branches or if there are assets in more than one location, the court where an application was filed first has exclusive jurisdiction.[^142]
 
 <sup>3</sup> The claims of the bankrupt debtor are deemed to be located at the domicile of his or her debtor.
 
@@ -1954,7 +2002,7 @@ A foreign bankruptcy decree shall be recognised in Switzerland on application of
 
 ###### Art. 168
 
-As from the filing of the application for recognition of the foreign bankruptcy decree, the court may, at the request of the applicant, order conservatory measures as provided for in Articles 162 to 165 and 170 DEBA[^116]<sup>,</sup>[^117].
+As from the filing of the application for recognition of the foreign bankruptcy decree, the court may, at the request of the applicant, order conservatory measures as provided for in Articles 162 to 165 and 170 DEBA[^143]<sup>,</sup>[^144].
 
 ## 3. Publication
 
@@ -1962,7 +2010,7 @@ As from the filing of the application for recognition of the foreign bankruptcy 
 
 <sup>1</sup> The decision on the recognition of a foreign bankruptcy decree shall be published.
 
-<sup>2</sup> The decision shall be communicated to the debt enforcement and bankruptcy office, the land registry, and the commercial registry at the place where the assets are located and, where appropriate, to the Swiss Federal Institute of Intellectual Property[^118]. The same applies to decisions concluding or staying the auxiliary bankruptcy proceedings, the decision to revoke the bankruptcy, and the decision to abstain from auxiliary bankruptcy proceedings.[^119]
+<sup>2</sup> The decision shall be communicated to the debt enforcement and bankruptcy office, the land registry, and the commercial registry at the place where the assets are located and, where appropriate, to the Swiss Federal Institute of Intellectual Property[^145]. The same applies to decisions concluding or staying the auxiliary bankruptcy proceedings, the decision to revoke the bankruptcy, and the decision to abstain from auxiliary bankruptcy proceedings.[^146]
 
 ## III. Legal effects
 
@@ -1974,15 +2022,15 @@ As from the filing of the application for recognition of the foreign bankruptcy 
 
 <sup>2</sup> The limitation periods under Swiss law start to run from the publication of the decision granting recognition.
 
-<sup>3</sup> The bankruptcy shall be conducted by summary procedure unless the foreign bankruptcy administrator or a creditor in accordance with Article 172 paragraph 1 requests the bankruptcy office to conduct the ordinary procedure before the distribution of the available assets and provides sufficient security for the anticipated unrecoverable costs.[^120]
+<sup>3</sup> The bankruptcy shall be conducted by summary procedure unless the foreign bankruptcy administrator or a creditor in accordance with Article 172 paragraph 1 requests the bankruptcy office to conduct the ordinary procedure before the distribution of the available assets and provides sufficient security for the anticipated unrecoverable costs.[^147]
 
 ## 2. Avoidance claims
 
 ###### Art. 171
 
-<sup>1</sup> An avoidance claim is governed by Articles 285 to 292 DEBA[^121]. It may also be initiated by the foreign bankruptcy administrator or by a creditor entitled to bring such action.
+<sup>1</sup> An avoidance claim is governed by Articles 285 to 292 DEBA[^148]. It may also be initiated by the foreign bankruptcy administrator or by a creditor entitled to bring such action.
 
-<sup>2</sup> The deadlines provided for in Articles 285–288*a* and 292 DEBA are calculated on the basis of the date on which the foreign bankruptcy proceedings were opened.[^122]
+<sup>2</sup> The deadlines provided for in Articles 285–288*a* and 292 DEBA are calculated on the basis of the date on which the foreign bankruptcy proceedings were opened.[^149]
 
 ## 3. Schedule of claims
 
@@ -1992,11 +2040,11 @@ As from the filing of the application for recognition of the foreign bankruptcy 
 
 The schedule of claims shall only include:
 
-- a. the secured claims listed in Article 219 DEBA[^123];
+- a. the secured claims listed in Article 219 DEBA[^150];
 - b. the unsecured but privileged claims of creditors who have their domicile in Switzerland; and
-- c. the claims arising from liabilities incurred for the account of a debtor's branch registered in the commercial register.[^124]
+- c. the claims arising from liabilities incurred for the account of a debtor's branch registered in the commercial register.[^151]
 
-<sup>2</sup> Only the creditors mentioned in paragraph 1 and the foreign bankruptcy administrator may bring the action to contest the schedule of claims as provided in Article 250 DEBA.[^125]
+<sup>2</sup> Only the creditors mentioned in paragraph 1 and the foreign bankruptcy administrator may bring the action to contest the schedule of claims as provided in Article 250 DEBA.[^152]
 
 <sup>3</sup> If a creditor has already been satisfied in part in foreign proceedings connected with the bankruptcy, the amount thus obtained shall be imputed, after deduction of the costs incurred, on the dividend to be paid to such creditor in the Swiss proceedings.
 
@@ -2016,13 +2064,13 @@ The schedule of claims shall only include:
 
 ###### Art. 174
 
-<sup>1</sup> If a foreign schedule of claims is not recognised, the balance is distributed among the creditors of the third class according to Article 219 paragraph 4 DEBA[^126] provided they are domiciled in Switzerland.[^127]
+<sup>1</sup> If a foreign schedule of claims is not recognised, the balance is distributed among the creditors of the third class according to Article 219 paragraph 4 DEBA[^153] provided they are domiciled in Switzerland.[^154]
 
 <sup>2</sup> The same applies if the schedule of claims is not filed for recognition within the time-limit set by the court.
 
 ### 5. Abstention from auxiliary bankruptcy proceedings
 
-###### Art. 174a[^128]
+###### Art. 174a[^155]
 
 <sup>1</sup> At the request of the foreign bankruptcy administrator, it may be decided not to conduct auxiliary bankruptcy proceedings if no claims in the sense of Article 172 paragraph 1 have been filed.
 
@@ -2034,13 +2082,13 @@ The schedule of claims shall only include:
 
 ## III<sup>bis</sup>. Coordination
 
-###### Art. 174b[^129]
+###### Art. 174b[^156]
 
 In proceedings that have a factual connection the authorities and bodies concerned may coordinate their activities among themselves and with foreign authorities and bodies.
 
 ## III<sup>ter</sup>. Recognition of foreign decisions on avoidance claims and similar decisions
 
-###### Art. 174c[^130]
+###### Art. 174c[^157]
 
 Foreign judgments on avoidance claims or otherwise relating to acts prejudicial to creditors, which are closely connected with a bankruptcy decree recognised in Switzerland, shall be recognised in accordance with Articles 25–27 if they were rendered or are recognised in the state of origin of the bankruptcy decree and the defendant was not domiciled in Switzerland.
 
@@ -2050,7 +2098,7 @@ Foreign judgments on avoidance claims or otherwise relating to acts prejudicial 
 
 ###### Art. 175
 
-A composition or a similar procedure approved by a foreign authority shall be recognised in Switzerland. Articles 166–170 and 174*a*–174*c* apply by analogy.[^131] Creditors domiciled in Switzerland shall be heard.
+A composition or a similar procedure approved by a foreign authority shall be recognised in Switzerland. Articles 166–170 and 174*a*–174*c* apply by analogy.[^158] Creditors domiciled in Switzerland shall be heard.
 
 # Chapter 12 International Arbitration
 
@@ -2058,11 +2106,11 @@ A composition or a similar procedure approved by a foreign authority shall be re
 
 ###### Art. 176
 
-<sup>1</sup> The provisions of this Chapter apply to arbitral tribunals that have their seat in Switzerland if, at the time that the arbitration agreement was concluded, at least one of the parties thereto did not have its domicile, its habitual residence or its seat in Switzerland.[^132]
+<sup>1</sup> The provisions of this Chapter apply to arbitral tribunals that have their seat in Switzerland if, at the time that the arbitration agreement was concluded, at least one of the parties thereto did not have its domicile, its habitual residence or its seat in Switzerland.[^159]
 
-<sup>2</sup> The parties may exclude the application of this Chapter by making a declaration to this effect in the arbitration agreement or a subsequent agreement, and instead agree that the provisions of the third part of the CPC[^133] apply. The declaration must be in the form specified in Article 178 paragraph 1.[^134]
+<sup>2</sup> The parties may exclude the application of this Chapter by making a declaration to this effect in the arbitration agreement or a subsequent agreement, and instead agree that the provisions of the third part of the CPC[^160] apply. The declaration must be in the form specified in Article 178 paragraph 1.[^161]
 
-<sup>3</sup> The seat of the arbitral tribunal is determined by the parties, or the arbitration institution designated by them, or, failing both, by the arbitral tribunal[^135] itself.
+<sup>3</sup> The seat of the arbitral tribunal is determined by the parties, or the arbitration institution designated by them, or, failing both, by the arbitral tribunal[^162] itself.
 
 ## II. Arbitrability
 
@@ -2072,23 +2120,23 @@ A composition or a similar procedure approved by a foreign authority shall be re
 
 <sup>2</sup> A state, or an enterprise held by or an organisation controlled by a state, that is party to an arbitration agreement, may not invoke its own law in order to contest its capacity to arbitrate or the arbitrability of a dispute covered by the arbitration agreement.
 
-## III. Arbitration agreement and arbitration clause[^136]
+## III. Arbitration agreement and arbitration clause[^163]
 
 ###### Art. 178
 
-<sup>1</sup> The arbitration agreement must be made in writing or any other means of communication allowing it to be evidenced by text.[^137]
+<sup>1</sup> The arbitration agreement must be made in writing or any other means of communication allowing it to be evidenced by text.[^164]
 
 <sup>2</sup> As regards its substance, an arbitration agreement is valid if it conforms either to the law chosen by the parties, to the law governing the subject-matter of the dispute, in particular the law governing the main contract, or to Swiss law.
 
 <sup>3</sup> The validity of an arbitration agreement may not be contested on the grounds that the main contract is invalid or that the arbitration agreement concerns a dispute which has not yet arisen.
 
-<sup>4</sup> The provisions of this Chapter apply by analogy to an arbitration clause in a unilateral transaction or in articles of association.[^138]
+<sup>4</sup> The provisions of this Chapter apply by analogy to an arbitration clause in a unilateral transaction or in articles of association.[^165]
 
 ## IV. Members of the arbitral tribunal
 
 ## 1. Appointment and replacement
 
-###### Art. 179[^139]
+###### Art. 179[^166]
 
 <sup>1</sup> The members of the arbitral tribunal shall be appointed or replaced in accordance with the agreement between the parties. Unless the parties agree otherwise, the arbitral tribunal shall comprise three members, with the parties each appointing one member; the members shall appoint a chairperson by unanimous decision.
 
@@ -2104,25 +2152,25 @@ A composition or a similar procedure approved by a foreign authority shall be re
 
 ## 2. Challenging members of the arbitral tribunals
 
-## a. Grounds[^140]
+## a. Grounds[^167]
 
 ###### Art. 180
 
 <sup>1</sup>
 
-A member of the arbitral tribunal may be challenged:[^141]
+A member of the arbitral tribunal may be challenged:[^168]
 
 - a. if they lack the qualifications agreed by the parties;
 - b. if there is a ground for challenge in accordance with the rules of arbitration adopted by the parties; or
-- c.[^142] if circumstances exist that give rise to legitimate doubt as to his or her independence or impartiality.
+- c.[^169] if circumstances exist that give rise to legitimate doubt as to his or her independence or impartiality.
 
-<sup>2</sup> A party may challenge a member of the arbitral tribunal who has been appointed by that party or in whose appointment that party has participated only on grounds that have come to their attention after the appointment despite exercising due diligence.[^143]
+<sup>2</sup> A party may challenge a member of the arbitral tribunal who has been appointed by that party or in whose appointment that party has participated only on grounds that have come to their attention after the appointment despite exercising due diligence.[^170]
 
-<sup>3</sup> ...[^144]
+<sup>3</sup> ...[^171]
 
 ### b. Procedure
 
-###### Art. 180a[^145]
+###### Art. 180a[^172]
 
 <sup>1</sup> Unless the parties have agreed otherwise and if the arbitration proceedings have not yet been concluded, written notice of the challenge stating the grounds must be given to the challenged member of the arbitral tribunal and the other members of the arbitral tribunal within 30 days of the date on which the challenging party becomes aware of the grounds for the challenge or could have become aware thereof had it exercised due diligence.
 
@@ -2132,7 +2180,7 @@ A member of the arbitral tribunal may be challenged:[^141]
 
 ### 3. Removal
 
-###### Art. 180b[^146]
+###### Art. 180b[^173]
 
 <sup>1</sup> Any member of the arbitral tribunal may be removed with the agreement of the parties.
 
@@ -2140,7 +2188,7 @@ A member of the arbitral tribunal may be challenged:[^141]
 
 ## V. Lis pendens
 
-###### Art. 181[^147]
+###### Art. 181[^174]
 
 The arbitral proceedings become pending from the time when one of the parties submits its request to the member of the arbitral tribunal designated in the arbitration agreement or, in the absence of such designation, from the time when one of the parties initiates the procedure for constituting the arbitral tribunal.
 
@@ -2150,13 +2198,13 @@ The arbitral proceedings become pending from the time when one of the parties su
 
 ###### Art. 182
 
-<sup>1</sup> The parties may determine the arbitral procedure, either themselves or by reference to arbitration rules; they may also make the procedure subject to a procedural law of their choice.[^148]
+<sup>1</sup> The parties may determine the arbitral procedure, either themselves or by reference to arbitration rules; they may also make the procedure subject to a procedural law of their choice.[^175]
 
 <sup>2</sup> Where the parties have not determined the procedure, the arbitral tribunal shall determine it to the extent necessary, either directly or by reference to a law or to arbitration rules.
 
 <sup>3</sup> Regardless of the procedure chosen, the arbitral tribunal shall guarantee the equal treatment of the parties and their right to be heard in adversarial proceedings.
 
-<sup>4</sup> A party that continues with the arbitration proceedings without objecting immediately to a breach of the rules of procedure of which it is aware or which it would have been aware had it exercised due diligence may not invoke this breach at a later point in the proceedings.[^149]
+<sup>4</sup> A party that continues with the arbitration proceedings without objecting immediately to a breach of the rules of procedure of which it is aware or which it would have been aware had it exercised due diligence may not invoke this breach at a later point in the proceedings.[^176]
 
 ## 2. Interim and conservatory measures
 
@@ -2164,9 +2212,9 @@ The arbitral proceedings become pending from the time when one of the parties su
 
 <sup>1</sup> Unless the parties have agreed otherwise, the arbitral tribunal may, at the request of a party, order interim measures or conservatory measures.
 
-<sup>2</sup> If the party concerned does not comply voluntarily with the measure ordered, the arbitral tribunal or a party may request the assistance of the competent court. The court shall apply its own law.[^150]
+<sup>2</sup> If the party concerned does not comply voluntarily with the measure ordered, the arbitral tribunal or a party may request the assistance of the competent court. The court shall apply its own law.[^177]
 
-<sup>3</sup> The arbitral tribunal or the state court[^151] may make the interim or conservatory measures subject to the provision of appropriate security.
+<sup>3</sup> The arbitral tribunal or the state court[^178] may make the interim or conservatory measures subject to the provision of appropriate security.
 
 ## 3. Taking of evidence
 
@@ -2174,9 +2222,9 @@ The arbitral proceedings become pending from the time when one of the parties su
 
 <sup>1</sup> The arbitral tribunal takes the evidence itself.
 
-<sup>2</sup> Where state legal assistance is required for the taking of evidence, the arbitral tribunal or a party with the consent of the arbitral tribunal may request the participation of the state court at the seat of the arbitral tribunal.[^152]
+<sup>2</sup> Where state legal assistance is required for the taking of evidence, the arbitral tribunal or a party with the consent of the arbitral tribunal may request the participation of the state court at the seat of the arbitral tribunal.[^179]
 
-<sup>3</sup> The state court shall apply its own law. On request, it may apply or take account of other forms of procedure.[^153]
+<sup>3</sup> The state court shall apply its own law. On request, it may apply or take account of other forms of procedure.[^180]
 
 ## 4. Other assistance by a state court
 
@@ -2186,7 +2234,7 @@ If any further assistance by a state court is required, the court at the seat of
 
 ### 5. Participation of the state court in foreign arbitration proceedings
 
-###### Art. 185a[^154]
+###### Art. 185a[^181]
 
 <sup>1</sup> An arbitral tribunal with seat abroad or a party to foreign arbitration proceedings may request the state court at the place where the interim or conservatory measure is to be executed to participate. Article 183 paragraphs 2 and 3 apply by analogy.
 
@@ -2198,7 +2246,7 @@ If any further assistance by a state court is required, the court at the seat of
 
 <sup>1</sup> The arbitral tribunal shall decide on its own jurisdiction.
 
-<sup>1bis</sup> It shall decide on its jurisdiction without regard to any action having the same subject matter that is already pending between the same parties before a state court or another arbitral tribunal, unless there are substantial grounds for a stay in proceedings.[^155]
+<sup>1bis</sup> It shall decide on its jurisdiction without regard to any action having the same subject matter that is already pending between the same parties before a state court or another arbitral tribunal, unless there are substantial grounds for a stay in proceedings.[^182]
 
 <sup>2</sup> Any objection to its jurisdiction must be raised prior to any defence on the merits.
 
@@ -2206,11 +2254,11 @@ If any further assistance by a state court is required, the court at the seat of
 
 ## VIII. Decision on the merits
 
-## 1. Applicable law[^156]
+## 1. Applicable law[^183]
 
 ###### Art. 187
 
-<sup>1</sup> The arbitral tribunal shall decide the dispute according to the rules of law chosen by the parties or, in the absence of such a choice, according to the rules of law with which the case has the closest connection.[^157]
+<sup>1</sup> The arbitral tribunal shall decide the dispute according to the rules of law chosen by the parties or, in the absence of such a choice, according to the rules of law with which the case has the closest connection.[^184]
 
 <sup>2</sup> The parties may authorise the arbitral tribunal to decide *ex aequo et bono*.
 
@@ -2220,17 +2268,17 @@ If any further assistance by a state court is required, the court at the seat of
 
 Unless the parties have agreed otherwise, the arbitral tribunal may render partial awards.
 
-## 3. Procedure and form[^158]
+## 3. Procedure and form[^185]
 
 ###### Art. 189
 
 <sup>1</sup> The arbitral award shall be rendered in conformity with the procedure and form agreed by the parties.
 
-<sup>2</sup> In the absence of such an agreement, the award shall be made by a majority decision or, in the absence of a majority, by the chairperson[^159]. It shall be in writing, reasoned, dated and signed. The signature of the chairperson suffices.
+<sup>2</sup> In the absence of such an agreement, the award shall be made by a majority decision or, in the absence of a majority, by the chairperson[^186]. It shall be in writing, reasoned, dated and signed. The signature of the chairperson suffices.
 
 ### 4. Correcting, explaining and supplementing the award
 
-###### Art. 189a[^160]
+###### Art. 189a[^187]
 
 <sup>1</sup> Unless the parties have agreed otherwise, either party may apply to the arbitral tribunal within 30 days of the award being communicated to correct typographical and accounting errors in the award, explain specific parts of the award or issue a supplementary award in relation to claims made in the arbitration proceedings that were not considered in the award. The arbitral tribunal may itself make corrections, explanations or additions within the same deadline.
 
@@ -2238,7 +2286,7 @@ Unless the parties have agreed otherwise, the arbitral tribunal may render parti
 
 ## IX. Finality, Action to set aside, Review
 
-## 1. Action to set aside[^161]
+## 1. Action to set aside[^188]
 
 ###### Art. 190
 
@@ -2248,7 +2296,7 @@ Unless the parties have agreed otherwise, the arbitral tribunal may render parti
 
 An arbitral award may be set aside only:
 
-- a. where the sole member of the arbitral tribunal[^162] was improperly appointed or the arbitral tribunal improperly constituted;
+- a. where the sole member of the arbitral tribunal[^189] was improperly appointed or the arbitral tribunal improperly constituted;
 - b. where the arbitral tribunal wrongly accepted or declined jurisdiction;
 - c. where the arbitral tribunal ruled beyond the claims submitted to it, or failed to decide one of the claims;
 - d. where the principle of equal treatment of the parties or their right to be heard in an adversary procedure were violated;
@@ -2256,11 +2304,11 @@ An arbitral award may be set aside only:
 
 <sup>3</sup> As regards preliminary awards, setting aside proceedings may only be initiated on the grounds of the above paragraphs 2(a) and 2(b); the time-limit runs from the communication of the award.
 
-<sup>4</sup> The deadline for filing the appeal amounts to 30 days from the award being communicated.[^163]
+<sup>4</sup> The deadline for filing the appeal amounts to 30 days from the award being communicated.[^190]
 
 ### 2. Review
 
-###### Art. 190a[^164]
+###### Art. 190a[^191]
 
 <sup>1</sup>
 
@@ -2274,25 +2322,25 @@ A party may request a review of an award if:
 
 ### 3. Only appeal authority
 
-###### Art. 191[^165]
+###### Art. 191[^192]
 
-The only appeal authority is the Swiss Federal Supreme Court. The procedures are governed by Articles 77 and 119*a* of the Federal Supreme Court Act of 17 June 2005[^166].
+The only appeal authority is the Swiss Federal Supreme Court. The procedures are governed by Articles 77 and 119*a* of the Federal Supreme Court Act of 17 June 2005[^193].
 
 ## X. Exclusion agreement
 
 ###### Art. 192
 
-<sup>1</sup> If none of the parties has their domicile, habitual residence or seat in Switzerland, they may, by a declaration in the arbitration agreement or by subsequent agreement, wholly or partly exclude all appeals against arbitral awards; the right to a review under Article 190*a* paragraph 1 letter b may not be waived. The agreement requires the form specified in Article 178 paragraph 1.[^167]
+<sup>1</sup> If none of the parties has their domicile, habitual residence or seat in Switzerland, they may, by a declaration in the arbitration agreement or by subsequent agreement, wholly or partly exclude all appeals against arbitral awards; the right to a review under Article 190*a* paragraph 1 letter b may not be waived. The agreement requires the form specified in Article 178 paragraph 1.[^194]
 
-<sup>2</sup> Where the parties have excluded all setting aside proceedings and where the awards are to be enforced in Switzerland, the New York Convention of 10 June 1958[^168] on the Recognition and Enforcement of Foreign Arbitral Awards applies by analogy.
+<sup>2</sup> Where the parties have excluded all setting aside proceedings and where the awards are to be enforced in Switzerland, the New York Convention of 10 June 1958[^195] on the Recognition and Enforcement of Foreign Arbitral Awards applies by analogy.
 
-## XI. Deposit and certificate of enforceability[^169]
+## XI. Deposit and certificate of enforceability[^196]
 
 ###### Art. 193
 
-<sup>1</sup> Each party may at its own expense deposit a copy of the award with the state court at the seat of the arbitral tribunal.[^170]
+<sup>1</sup> Each party may at its own expense deposit a copy of the award with the state court at the seat of the arbitral tribunal.[^197]
 
-<sup>2</sup> At the request of a party, the state court at the seat of the arbitral tribunal shall certify the enforceability of the award.[^171]
+<sup>2</sup> At the request of a party, the state court at the seat of the arbitral tribunal shall certify the enforceability of the award.[^198]
 
 <sup>3</sup> At the request of a party, the arbitral tribunal shall certify that the award has been made in conformity with the provisions of this Act; such certificate has the same effect as the deposit of the award.
 
@@ -2300,7 +2348,7 @@ The only appeal authority is the Swiss Federal Supreme Court. The procedures are
 
 ###### Art. 194
 
-The recognition and enforcement of foreign arbitral awards is governed by the New York Convention of 10 June 1958[^172] on the Recognition and Enforcement of Foreign Arbitral Awards.
+The recognition and enforcement of foreign arbitral awards is governed by the New York Convention of 10 June 1958[^199] on the Recognition and Enforcement of Foreign Arbitral Awards.
 
 # Chapter 13 Final Provisions
 
@@ -2342,6 +2390,26 @@ This Act determines the law to be applied to actions and applications pending at
 
 Applications for the recognition or enforcement of foreign decisions pending on the commencement of this Act are governed by this Act as regards the conditions for recognition and enforcement.
 
+### III. Amendments to this Act
+
+#### 1. Principle
+
+###### Art. 199a[^200]
+
+Articles 196–199 apply by analogy to amendments to this Act.
+
+#### 2. Succession law
+
+###### Art. 199b[^201]
+
+Amendments to the provisions of Chapter 6 relating to the applicable law apply to succession cases opened after the amendments come into force. Dispositions mortis causa made before the relevant amendment comes into force that would be invalid under the provisions designated by the new law remain subject to the provisions designated by the old law. Freedom of disposition is however always determined in accordance with the provisions indicated by the new law.
+
+#### IV. Transitional provision to the Amendment of 14 June 2024
+
+###### Art. 199c[^202]
+
+Article 45 paragraph 3 letter a also applies to marriages solemnised before the Amendment of 14 June 2024 comes into force. Proceedings under Article 45*a* that are pending when the Amendment comes into force are not affected thereby.
+
 ## Section 3 Referendum and Commencement
 
 ###### Art. 200
@@ -2350,7 +2418,7 @@ Applications for the recognition or enforcement of foreign decisions pending on 
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 January 1989[^173]
+Commencement date: 1 January 1989[^203]
 
 Annex
 
@@ -2360,195 +2428,225 @@ Annex
 
 The following are repealed:
 
-- a. the Federal Act of 25 June 1891[^174] on the Civil Law Status of Immigrants and Temporary Residents;
-- b. Article 418*b* paragraph 2 of the Code of Obligations[^175];
+- a. the Federal Act of 25 June 1891[^204] on the Civil Law Status of Immigrants and Temporary Residents;
+- b. Article 418*b* paragraph 2 of the Code of Obligations[^205];
 - c. Article 14 of the Final and Transitional Provisions to the Code of Obligations;
-- d. Article 85 of the Road Traffic Act of 19 December 1958[^176];
-- e. Article 30 of the Federal Act of 26 September 1890[^177] on the Protection of Manufacturers’ and Trade Marks, Designations of Origin of Goods and Commercial Brands;
-- f. Article 14 paragraph 3 of the Federal Act of 30 March 1900[^178] on Industrial Designs and Models;
-- g. Article 41 paragraph 2 of the Federal Act of 20 March 1975[^179] on the Protection of Plant Varieties.
+- d. Article 85 of the Road Traffic Act of 19 December 1958[^206];
+- e. Article 30 of the Federal Act of 26 September 1890[^207] on the Protection of Manufacturers’ and Trade Marks, Designations of Origin of Goods and Commercial Brands;
+- f. Article 14 paragraph 3 of the Federal Act of 30 March 1900[^208] on Industrial Designs and Models;
+- g. Article 41 paragraph 2 of the Federal Act of 20 March 1975[^209] on the Protection of Plant Varieties.
 
 ## II. Amendment of Current Federal Legislation
 
-...[^180]
+...[^210]
 
 [^1]: This wording corresponds to Art. 54 para. 1 of the Federal Constitution of 18 April 1999 (SR 101).
 [^2]: [BS 1 3]. This provision corresponds to Art. 122 of the Federal Constitution of 18 April 1999 (SR 101).
 [^3]: BBl 1983 I 263
 [^4]: Amended by Annex No 1 of the FA of 8 Oct. 1999 on Workers posted to Switzerland, in force since 1 June 2004 (AS 2003 1370; BBl 1999 6128).
-[^5]: Inserted by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^6]: Inserted by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^7]: Inserted by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^8]: Amended by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^9]: Amended by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^10]: Amended by Annex 1 No II 18 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^11]: Amended by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^12]: Amended by Annex 1 No II 18 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^13]: Inserted by Annex 1 No II 18 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^14]: SR 0.274.12
-[^15]: Inserted by Annex 1 No II 18 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^16]: SR 272
-[^17]: Inserted by Annex 1 No II 18 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^18]: Repealed by Annex 1 No II 18 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^19]: SR 210
-[^20]: Amended by Art. 2 of the FD of 20 Dec. 2006 on the Approval and Implementation of the Hague Convention on the Law Applicable to Trusts and on their Recognition, in force since 1 July 2007 (AS 2007 2849; BBl 2006 551).
-[^21]: SR 0.142.40
-[^22]: [AS 1980 1718; 1986 2062; 1987 1674; 1990 938, 1587 Art. 3 para. 1; 1994 1634 No I 8.1, 2876; 1995 146 No II 1, 4356; 1997 2372, 2394; 1998 1582. AS 1999 2262 Art. 120 let. a]. Now: FA of 26 June 1998 (SR 142.31).
-[^23]: Inserted by No II of the FA of 18 Dec. 2020 (Sex Change in the Civil Register), in force since 1 Jan. 2022 (AS 2021 668; BBl 2020 799).
-[^24]: Amended by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^25]: Amended by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^26]: Amended by No I 5 of the FA of 15 June 2012 on Measures against Forced Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
-[^27]: Amended by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^28]: Inserted by Annex No 17 of the Same-Sex Partnerships Act of 18 June 2004 (AS 2005 5685; BBl 2003 1288). Repealed by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), with effect from 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^29]: Inserted by No II 2 of the FA of 7 Oct. 1994 (AS 1995 1126; BBl 1993 I 1169). Amended by No I 5 of the FA of 15 June 2012 on Measures against Forced Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
-[^30]: SR 0.211.213.01
-[^31]: Amended by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^5]: Sentence amended by Annex No 1 of the FedD of 22 Dec. 2023 on the Adoption and Implementation of the Hague Convention on Choice of Court Agreements, in force since 1 Jan. 2025 (AS 2024 561; BBl 2023 1460).
+[^6]: Inserted by Annex No 1 of the FedD of 22 Dec. 2023 on the Adoption and Implementation of the Hague Convention on Choice of Court Agreements, in force since 1 Jan. 2025 (AS 2024 561; BBl 2023 1460).
+[^7]: Repealed by Annex No 2 of the FedD of 22 Dec. 2023 on the Adoption and Implementation of the Hague Convention on Choice of Court Agreements, with effect from 1 Jan. 2025 (AS 2024 561; BBl 2023 1460).
+[^8]: Amended by Annex No 1 of the FedD of 22 Dec. 2023 on the Adoption and Implementation of the Hague Convention on Choice of Court Agreements, in force since 1 Jan. 2025 (AS 2024 561; BBl 2023 1460).
+[^9]: Inserted by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^10]: Inserted by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^11]: Inserted by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^12]: Amended by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^13]: Amended by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^14]: Amended by Annex 1 No II 18 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^15]: Amended by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^16]: Amended by Annex 1 No II 18 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^17]: Inserted by Annex 1 No II 18 of the Civil Procedure Code of 19 Dec. 2008, (AS 2010 1739; BBl 2006 7221).
+[^18]: SR 0.274.12
+[^19]: Inserted by Annex 1 No II 18 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221). Amended by No II 3 of the FA of 17 March 2023 (Improving Practices and Law Enforcement), in force since 1 Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^20]: SR 272
+[^21]: Inserted by Annex 1 No II 18 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^22]: Repealed by Annex 1 No II 18 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^23]: SR 210
+[^24]: Amended by Art. 2 of the FD of 20 Dec. 2006 on the Approval and Implementation of the Hague Convention on the Law Applicable to Trusts and on their Recognition, in force since 1 July 2007 (AS 2007 2849; BBl 2006 551).
+[^25]: SR 0.142.40
+[^26]: [AS 1980 1718; 1986 2062; 1987 1674; 1990 938, 1587 Art. 3 para. 1; 1994 1634 No I 8.1, 2876; 1995 146 No II 1, 4356; 1997 2372, 2394; 1998 1582. AS 1999 2262 Art. 120 let. a]. Now: FA of 26 June 1998 (SR 142.31).
+[^27]: Inserted by No II of the FA of 18 Dec. 2020 (Sex Change in the Civil Register), in force since 1 Jan. 2022 (AS 2021 668; BBl 2020 799).
+[^28]: Amended by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^29]: Amended by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^30]: Amended by No I 5 of the FA of 15 June 2012 on Measures against Forced Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
+[^31]: Amended by Annex No 4 of the FA of 14 June 2024 (Measures against Marriages involving Minors), in force since 1 Jan. 2025 (AS 2024 590; BBl 2023 2127).
 [^32]: Amended by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^33]: Amended by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^34]: Inserted by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^35]: Inserted by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^36]: Amended by Annex No 3 of the FA of 19 June 2015 (Equitable Pension Division on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^37]: Amended by Annex No 3 of the FA of 21 June 2013 (Parental Responsibility), in force since 1 July 2014 (AS 2014 357; BBl 2011 9077).
-[^38]: Inserted by Annex No 3 of the FA of 19 June 2015 (Equitable Pension Division on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^39]: Amended by Annex No 3 of the FA of 19 June 2015 (Equitable Pension Division on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^40]: Amended by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^41]: Inserted by Annex No 3 of the FA of 19 June 2015 (Equitable Pension Division on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^42]: Amended by Annex No 3 of the FA of 19 June 2015 (Equitable Pension Division on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^43]: Amended by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^44]: Inserted by Annex No 17 of the Same-Sex Partnerships Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^45]: Amended by No I 5 of the FA of 15 June 2012 on Measures against Forced Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
-[^46]: Amended by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^47]: Repealed by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), with effect from 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^48]: Amended by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^49]: Repealed by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), with effect from 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^50]: SR 0.211.213.01
-[^51]: Amended by Annex No 13 of the FA of 19 Dec. 2008 (Adult Protection, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^52]: Amended by Art. 15 of the FA of 21 Dec. 2007 on International Child Abduction and the Hague Conventions on the Protection of Children and Adults, in force since 1 July 2009 (AS 2009 3077; BBl 2007 2595).
-[^53]: SR 0.211.231.011
-[^54]: SR 0.211.232.1
-[^55]: SR 0.211.312.1
-[^56]: Amended by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^57]: Inserted by Art. 32 No 3 of the Cultural Property Transfer Act of 20 June 2003, in force since 1 June 2005 (AS 2005 1869; BBl 2002 535).
-[^58]: SR 444.1
-[^59]: Amended by No I 3 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
-[^60]: Amended by No I 3 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
-[^61]: Repealed by Art. 2 of the FD of 3 Oct. 2008 on the Approval and Implementation of the Convention on the Law Applicable to Certain Rights in Respect of Securities held with an Intermediary, with effect from 1 Jan. 2010 (AS 2009 6579; BBl 2006 9315).
-[^62]: Inserted by Art. 2 of the FD of 3 Oct. 2008 on the Approval and Implementation of the Convention on the Law Applicable to Certain Rights in Respect of Securities held with an Intermediary, in force since 1 Jan. 2010 (AS 2009 6579; BBl 2006 9315).
-[^63]: Amended by No I 3 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
-[^64]: SR 0.221.556.1
-[^65]: SR 0.221.556.1
-[^66]: Amended by Annex No 5 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^67]: Inserted by Annex No 2 of the FA of 27 Sept. 2019, in force since 1 April 2020 (AS 2020 1003; BBl 2018 591).
-[^68]: Repealed by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), with effect from 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^69]: Amended by Annex No 5 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^70]: Amended by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^71]: Amended by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^72]: Inserted by Annex No 1 of the FA of 8 Oct. 1999 on Workers posted to Switzerland, in force since 1 June 2004 (AS 2003 1370; BBl 1999 6128).
-[^73]: SR 0.221.211.4
-[^74]: Amended by Annex No 5 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^75]: Amended by Annex No 5 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^76]: Repealed by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), with effect from 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^77]: Amended by Annex No II 3 of the Nuclear Energy Liability Act of 13 June 2008, in force since 1 Jan. 2022, published 27 Jan. 2022 (AS 2022 43; BBl 2007 5397).
-[^78]: SR 0.732.44
-[^79]: Amended by Annex 2 No 1 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^80]: Inserted by Annex No II 3 of the Nuclear Energy Liability Act of 13 June 2008 (AS 2022 43; BBl 2007 5397). Amended by Annex 2 No 1 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^81]: SR 0.741.31
-[^82]: Inserted by Annex No II 3 of the Nuclear Energy Liability Act of 13 June 2008, in force since 1 Jan. 2022, published 27 Jan. 2022 (AS 2022 43; BBl 2007 5397).
-[^83]: SR 0.732.44
-[^84]: Inserted by Annex No 3 of the FA of 19 June 1992 on Data Protection, in force since 1 July 1993 (AS 1993 1945; BBl 1988 II 413).
-[^85]: Inserted by No I 3 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
-[^86]: Amended by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^87]: Amended by Annex No II 3 of the Nuclear Energy Liability Act of 13 June 2008, in force since 1 Jan. 2022, published 27 Jan. 2022 (AS 2022 43; BBl 2007 5397).
-[^88]: Inserted by Art. 2 of the FD of 20 Dec. 2006 on the Approval and Implementation of the Hague Convention on the Law Applicable to Trusts and on their Recognition, in force since 1 July 2007 (AS 2007 2849; BBl 2006 551).
-[^89]: SR 0.221.371
-[^90]: SR 0.221.371
-[^91]: Inserted by Annex 1 No II 18 of the Civil Procedure Code of 19 Dec. 2008 (AS 2010 1739; BBl 2006 7221). Repealed by No II 2 of the FA of 28 Sept. 2012, with effect from 1 May 2013 (AS 2013 1103; BBl 2011 6873).
-[^92]: Amended by Annex No 4 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
-[^93]: Amended by Annex No 4 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
-[^94]: SR 221.302
-[^95]: Amended by Annex No 4 of the FA of 16 Dec. 2005 (LLC law and amendments to the Laws on Companies, Cooperatives, the Commercial Register and Commercial Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^96]: Amended by Annex No 4 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
-[^97]: SR 221.301
-[^98]: [AS 1983 931; 1992 288 Annex No 24; 1995 1018, 1794; 1996 3371 Annex 2 No 1; 2001 1439; 2006 2197 Annex No 48; 2010 1881 Annex 1 No II 18; 2012 3655 No I 15. AS 2017 3097 Annex 2 No I]. Now: National Economic Supply Act of 17 June 2016 (SR 531).
-[^99]: Inserted by Annex No 4 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
-[^100]: Inserted by Annex No 4 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
-[^101]: SR 221.301
-[^102]: Inserted by Annex No 4 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
-[^103]: Inserted by Annex No 4 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
-[^104]: Amended by Annex No 4 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
-[^105]: SR 221.301
-[^106]: Amended by Annex No 4 of the FA of 16 Dec. 2005 (LLC law and amendments to the Laws on Companies, Cooperatives, the Commercial Register and Commercial Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^107]: Amended by Annex No 4 of the FA of 16 Dec. 2005 (LLC law and amendments to the Laws on Companies, Cooperatives, the Commercial Register and Commercial Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^108]: Inserted by Annex No 4 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
-[^109]: SR 221.301
-[^110]: Inserted by Annex No 4 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
-[^111]: Amended by Annex No 4 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
-[^112]: Amended by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^113]: SR 281.1
-[^114]: Amended by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^115]: Amended by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^116]: SR 281.1
-[^117]: Term in accordance with No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125). This has been amended throughout the text.
-[^118]: Name in accordance with an unpublished FCD of 19 Dec. 1997.
-[^119]: Sentence amended by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^120]: Amended by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^121]: SR 281.1
-[^122]: Inserted by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^123]: SR 281.1
-[^124]: Amended by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^125]: Amended by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^126]: SR 281.1
-[^127]: Amended by Annex No 22 of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^128]: Inserted by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^129]: Inserted by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^130]: Inserted by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^131]: Sentence amended by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^132]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^133]: SR 272
-[^134]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^135]: Term in accordance with No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^136]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^137]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^138]: Inserted by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^139]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^140]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^141]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^142]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^143]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^144]: Repealed by No 1 of the FA of 19 June 2020, with effect from 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^145]: Inserted by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^146]: Inserted by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^147]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^148]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^149]: Inserted by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^150]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^151]: Term in accordance with No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163). This amendment has been made throughout the text.
-[^152]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^153]: Inserted by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^154]: Inserted by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^155]: Inserted by No I of the FA of 6 Oct. 2006 (Arbitration, Jurisdiction), in force since 1 March 2007 (AS 2007 387; BBl 2006 4677 4691).
-[^156]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^157]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^158]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^159]: Term in accordance with No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163). This change was made in the provision mentioned in the AS.
-[^160]: Inserted by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^33]: Inserted by Annex No 17 of the Same-Sex Partnerships Act of 18 June 2004 (AS 2005 5685; BBl 2003 1288). Amended by Annex No 4 of the FA of 14 June 2024 (Measures against Marriages involving Minors), in force since 1 Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^34]: Inserted by No II 2 of the FA of 7 Oct. 1994 (AS 1995 1126; BBl 1993 I 1169). Amended by No I 5 of the FA of 15 June 2012 on Measures against Forced Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
+[^35]: SR 0.211.213.01
+[^36]: Amended by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^37]: Amended by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^38]: Amended by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^39]: Amended by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^40]: Inserted by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^41]: Amended by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^42]: Inserted by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^43]: Amended by Annex No 3 of the FA of 19 June 2015 (Equitable Pension Division on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^44]: Amended by Annex No 3 of the FA of 21 June 2013 (Parental Responsibility), in force since 1 July 2014 (AS 2014 357; BBl 2011 9077).
+[^45]: Inserted by Annex No 3 of the FA of 19 June 2015 (Equitable Pension Division on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^46]: Amended by Annex No 3 of the FA of 19 June 2015 (Equitable Pension Division on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^47]: Amended by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^48]: Inserted by Annex No 3 of the FA of 19 June 2015 (Equitable Pension Division on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^49]: Amended by Annex No 3 of the FA of 19 June 2015 (Equitable Pension Division on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^50]: Amended by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^51]: Inserted by Annex No 17 of the Same-Sex Partnerships Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^52]: Amended by No I 5 of the FA of 15 June 2012 on Measures against Forced Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
+[^53]: Amended by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^54]: Repealed by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), with effect from 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^55]: Amended by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^56]: Repealed by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), with effect from 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^57]: SR 0.211.213.01
+[^58]: Amended by Annex No 13 of the FA of 19 Dec. 2008 (Adult Protection, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^59]: Amended by Art. 15 of the FA of 21 Dec. 2007 on International Child Abduction and the Hague Conventions on the Protection of Children and Adults, in force since 1 July 2009 (AS 2009 3077; BBl 2007 2595).
+[^60]: SR 0.211.231.011
+[^61]: SR 0.211.232.1
+[^62]: Amended by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^63]: Amended by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^64]: Amended by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^65]: Amended by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^66]: Inserted by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^67]: Inserted by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^68]: Amended by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^69]: Amended by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^70]: Amended by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^71]: Inserted by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^72]: Amended by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^73]: Second sentence amended by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^74]: SR 0.211.312.1
+[^75]: Amended by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^76]: Amended by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^77]: Inserted by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^78]: Inserted by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^79]: Amended by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^80]: Amended by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^81]: Inserted by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^82]: Inserted by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^83]: Amended by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^84]: Inserted by Art. 32 No 3 of the Cultural Property Transfer Act of 20 June 2003, in force since 1 June 2005 (AS 2005 1869; BBl 2002 535).
+[^85]: SR 444.1
+[^86]: Amended by No I 3 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^87]: Amended by No I 3 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^88]: Repealed by Art. 2 of the FD of 3 Oct. 2008 on the Approval and Implementation of the Convention on the Law Applicable to Certain Rights in Respect of Securities held with an Intermediary, with effect from 1 Jan. 2010 (AS 2009 6579; BBl 2006 9315).
+[^89]: Inserted by Art. 2 of the FD of 3 Oct. 2008 on the Approval and Implementation of the Convention on the Law Applicable to Certain Rights in Respect of Securities held with an Intermediary, in force since 1 Jan. 2010 (AS 2009 6579; BBl 2006 9315).
+[^90]: Amended by No I 3 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^91]: SR 0.221.556.1
+[^92]: SR 0.221.556.1
+[^93]: Amended by Annex No 5 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^94]: Inserted by Annex No 2 of the FA of 27 Sept. 2019, in force since 1 April 2020 (AS 2020 1003; BBl 2018 591).
+[^95]: Repealed by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), with effect from 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^96]: Amended by Annex No 5 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^97]: Amended by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^98]: Amended by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^99]: Inserted by Annex No 1 of the FA of 8 Oct. 1999 on Workers posted to Switzerland, in force since 1 June 2004 (AS 2003 1370; BBl 1999 6128).
+[^100]: SR 0.221.211.4
+[^101]: Amended by Annex No 5 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^102]: Amended by Annex No 5 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^103]: Repealed by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), with effect from 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^104]: Amended by Annex No II 3 of the Nuclear Energy Liability Act of 13 June 2008, in force since 1 Jan. 2022, published 27 Jan. 2022 (AS 2022 43; BBl 2007 5397).
+[^105]: SR 0.732.44
+[^106]: Amended by Annex 2 No 1 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^107]: Inserted by Annex No II 3 of the Nuclear Energy Liability Act of 13 June 2008 (AS 2022 43; BBl 2007 5397). Amended by Annex 2 No 1 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^108]: SR 0.741.31
+[^109]: Inserted by Annex No II 3 of the Nuclear Energy Liability Act of 13 June 2008, in force since 1 Jan. 2022, published 27 Jan. 2022 (AS 2022 43; BBl 2007 5397).
+[^110]: SR 0.732.44
+[^111]: Inserted by Annex No 3 of the FA of 19 June 1992 on Data Protection, in force since 1 July 1993 (AS 1993 1945; BBl 1988 II 413).
+[^112]: Inserted by No I 3 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^113]: Amended by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^114]: Amended by Annex No II 3 of the Nuclear Energy Liability Act of 13 June 2008, in force since 1 Jan. 2022, published 27 Jan. 2022 (AS 2022 43; BBl 2007 5397).
+[^115]: Inserted by Art. 2 of the FD of 20 Dec. 2006 on the Approval and Implementation of the Hague Convention on the Law Applicable to Trusts and on their Recognition, in force since 1 July 2007 (AS 2007 2849; BBl 2006 551).
+[^116]: SR 0.221.371
+[^117]: SR 0.221.371
+[^118]: Inserted by Annex 1 No II 18 of the Civil Procedure Code of 19 Dec. 2008 (AS 2010 1739; BBl 2006 7221). Repealed by No II 2 of the FA of 28 Sept. 2012, with effect from 1 May 2013 (AS 2013 1103; BBl 2011 6873).
+[^119]: Amended by Annex No 4 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
+[^120]: Amended by Annex No 4 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
+[^121]: SR 221.302
+[^122]: Amended by Annex No 4 of the FA of 16 Dec. 2005 (LLC law and amendments to the Laws on Companies, Cooperatives, the Commercial Register and Commercial Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^123]: Amended by Annex No 4 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
+[^124]: SR 221.301
+[^125]: [AS 1983 931; 1992 288 Annex No 24; 1995 1018, 1794; 1996 3371 Annex 2 No 1; 2001 1439; 2006 2197 Annex No 48; 2010 1881 Annex 1 No II 18; 2012 3655 No I 15. AS 2017 3097 Annex 2 No I]. Now: National Economic Supply Act of 17 June 2016 (SR 531).
+[^126]: Inserted by Annex No 4 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
+[^127]: Inserted by Annex No 4 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
+[^128]: SR 221.301
+[^129]: Inserted by Annex No 4 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
+[^130]: Inserted by Annex No 4 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
+[^131]: Amended by Annex No 4 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
+[^132]: SR 221.301
+[^133]: Amended by Annex No 4 of the FA of 16 Dec. 2005 (LLC law and amendments to the Laws on Companies, Cooperatives, the Commercial Register and Commercial Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^134]: Amended by Annex No 4 of the FA of 16 Dec. 2005 (LLC law and amendments to the Laws on Companies, Cooperatives, the Commercial Register and Commercial Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^135]: Inserted by Annex No 4 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
+[^136]: SR 221.301
+[^137]: Inserted by Annex No 4 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
+[^138]: Amended by Annex No 4 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
+[^139]: Amended by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^140]: SR 281.1
+[^141]: Amended by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^142]: Amended by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^143]: SR 281.1
+[^144]: Term in accordance with No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125). This has been amended throughout the text.
+[^145]: Name in accordance with an unpublished FCD of 19 Dec. 1997.
+[^146]: Sentence amended by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^147]: Amended by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^148]: SR 281.1
+[^149]: Inserted by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^150]: SR 281.1
+[^151]: Amended by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^152]: Amended by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^153]: SR 281.1
+[^154]: Amended by Annex No 22 of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^155]: Inserted by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^156]: Inserted by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^157]: Inserted by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^158]: Sentence amended by No I of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^159]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^160]: SR 272
 [^161]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^162]: Term in accordance with No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^163]: Inserted by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^164]: Inserted by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^165]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^166]: SR 173.110
+[^163]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^164]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^165]: Inserted by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^166]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^167]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^168]: SR 0.277.12
+[^168]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^169]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^170]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^171]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^172]: SR 0.277.12
-[^173]: FCD of 27 Oct. 1988.
-[^174]: [BS 2 737; AS 1972 2819 No II 1; 1977 237 No II 1; 1986 122 No II 1]
-[^175]: SR 220
-[^176]: SR 741.01
-[^177]: [BS 2 845; AS 1951 903 Art. 1; 1971 1617; 1992 288 Annex No 8. AS 1993 274 Art. 74]
-[^178]: [BS 2 881; AS 1962 459; 1988 1776 Annex No I let. f; 1992 288 Annex No 9; 1995 1784, 5050 Annex No 3. AS 2002 1456 Annex No 1]
-[^179]: SR 232.16
-[^180]: The amendments may be consulted under AS 1988 1776.
+[^171]: Repealed by No 1 of the FA of 19 June 2020, with effect from 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^172]: Inserted by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^173]: Inserted by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^174]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^175]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^176]: Inserted by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^177]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^178]: Term in accordance with No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163). This amendment has been made throughout the text.
+[^179]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^180]: Inserted by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^181]: Inserted by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^182]: Inserted by No I of the FA of 6 Oct. 2006 (Arbitration, Jurisdiction), in force since 1 March 2007 (AS 2007 387; BBl 2006 4677 4691).
+[^183]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^184]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^185]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^186]: Term in accordance with No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163). This change was made in the provision mentioned in the AS.
+[^187]: Inserted by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^188]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^189]: Term in accordance with No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^190]: Inserted by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^191]: Inserted by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^192]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^193]: SR 173.110
+[^194]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^195]: SR 0.277.12
+[^196]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^197]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^198]: Amended by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^199]: SR 0.277.12
+[^200]: Inserted by No I of the FA of 22 Dec. 2023 (AS 2024 330; BBl 2020 3309). Amended by Annex No 4 of the FA of 14 June 2024 (Measures against Marriages involving Minors), in force since 1 Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^201]: Inserted by No I of the FA of 22 Dec. 2023, in force since 1 Jan. 2025 (AS 2024 330; BBl 2020 3309).
+[^202]: Inserted by No III of the FA of 14 June 2024 (Measures against Marriages involving Minors), in force since 1 Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^203]: FCD of 27 Oct. 1988.
+[^204]: [BS 2 737; AS 1972 2819 No II 1; 1977 237 No II 1; 1986 122 No II 1]
+[^205]: SR 220
+[^206]: SR 741.01
+[^207]: [BS 2 845; AS 1951 903 Art. 1; 1971 1617; 1992 288 Annex No 8. AS 1993 274 Art. 74]
+[^208]: [BS 2 881; AS 1962 459; 1988 1776 Annex No I let. f; 1992 288 Annex No 9; 1995 1784, 5050 Annex No 3. AS 2002 1456 Annex No 1]
+[^209]: SR 232.16
+[^210]: The amendments may be consulted under AS 1988 1776.
