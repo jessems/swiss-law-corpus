@@ -3,17 +3,19 @@ jurisdiction: "BS"
 number: "153.270"
 title: "Verordnung über die Information und den Datenschutz"
 lang: "de"
-version: "2017-07-13"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.270/versions/6145/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.270/versions/6496/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4772"
 format: "lexwork"
 ---
 
 153.270
 
-Verordnung über die Information und den Datenschutz (Informations- und Datenschutzverordnung, IDV)
+Verordnung über die Information und den Datenschutz
 
-Vom 9. August 2011 (Stand 13. Juli 2017)
+(Informations- und Datenschutzverordnung, IDV)
+
+Vom 9. August 2011 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -45,15 +47,15 @@ beschliesst:
 
 <sup>2</sup> Für die Errichtung, den Betrieb und die Organisation eines Datenpools sind rechtliche Grundlagen mindestens auf Verordnungsstufe zu schaffen.
 
-<sup>3</sup> Sie regeln insbesondere
+<sup>3</sup> Sie regeln insbesondere: \*
 
-- a) den Zweck des Datenpools,
-- b) den Inhalt des Datenpools,
-- c) das verantwortliche Organ und dessen Aufgaben (§ 6 Abs. 2 IDG),
-- d) die Rechte und Pflichten der informationenliefernden öffentlichen Organe und/oder Dritten,
-- e) die Rechte und Pflichten der informationenbeziehenden öffentlichen Organe und/oder Dritten,
-- f) den Umgang mit nicht mehr benötigten Informationen,
-- g) die Vorgaben für eine Übertragung der Bearbeitung auf Dritte (§ 7 IDG),
+- a) \* den Zweck des Datenpools;
+- b) \* den Inhalt des Datenpools;
+- c) \* das öffentliche Organ, das die Gesamtverantwortung trägt, und dessen Aufgaben (§ 6 Abs. 2 IDG);
+- d) \* die Rechte und Pflichten der informationenliefernden öffentlichen Organe oder Dritten;
+- e) \* die Rechte und Pflichten der informationenbeziehenden öffentlichen Organe oder Dritten;
+- f) \* den Umgang mit nicht mehr benötigten Informationen;
+- g) \* die Vorgaben für eine Übertragung der Bearbeitung auf Dritte (§ 7 IDG);
 - h) die Auflösung des Datenpools unter Beachtung von § 1c dieser Verordnung.
 
 ###### § 1c \* Auflösung
@@ -62,36 +64,77 @@ beschliesst:
 
 <sup>2</sup> Ist eine Rückgabe nicht möglich, sind die Informationsbestände unter Berücksichtigung der Regelung von § 16 IDG zu vernichten.
 
-## I. 2. Vorabkontrolle (§ 13 IDG)
+## I.1b. Nachweis für die Einhaltung der Datenschutzbestimmungen \*
 
-###### § 2 Pflicht zur Vorlage zur Vorabkontrolle
+###### § 1d \* Dokumentation
 
-<sup>1</sup> Das Vorhaben der Bearbeitung von Personendaten unterliegt insbesondere dann der Vorabkontrolle durch die oder den Datenschutzbeauftragen: \*
+<sup>1</sup> Der Nachweis für die Einhaltung der Datenschutzbestimmungen (§ 6 Abs. 3 IDG) wird durch eine Dokumentation erbracht und umfasst:
 
-- a) \* wenn sie ein Abrufverfahren vorsieht,
-- b) wenn sie besondere Personendaten betrifft,
-- c) wenn sie mit dem Einsatz neuer Technologie verbunden ist,
-- d) \* wenn sie eine grosse Anzahl Personen betrifft,
-- e) \* wenn ein Datenpool im Sinn von § 1a errichtet werden soll, oder
-- f) \* wenn ein Gesetz oder eine Verordnung es vorsieht.
+- a) eine Beschreibung der Bearbeitung der Personendaten;
+- b) eine Darstellung der Rechtslage;
+- c) eine Beschreibung der Risiken und Abhilfemassnahmen;
+- d) eine Beschreibung der Prozesse und Verantwortlichkeiten.
 
-<sup>2</sup> Ein Vorhaben muss nicht zur Vorabkontrolle vorgelegt werden, wenn die oder der Datenschutzbeauftragte bereits in der Projektorganisation des Vorhabens mitwirkt.
+<sup>2</sup> Die Dokumentation kann in einem strukturierten Datenschutz- oder Informationssicherheits-Managementsystem erfolgen.
 
-###### § 3 Zeitpunkt und Durchführung der Vorabkontrolle
+## I. 2. Datenschutz-Folgeabschätzung und Vorabkonsultation (§§ 12a und 13 IDG) \*
 
-<sup>1</sup> Die erste Kontaktaufnahme mit der oder dem Datenschutzbeauftragten erfolgt zu einem Zeitpunkt, welcher die Berücksichtigung ihrer oder seiner Beurteilung im Vorhaben ermöglicht.
+###### § 2 Hohes Risiko \*
 
-<sup>2</sup> Die Vorabkontrolle findet je nach Grösse des Vorhabens in einem Prüfungsschritt oder in mehreren Prüfungsschritten statt.
+<sup>1</sup> Ein hohes Risiko für die Grundrechte der betroffenen Personen im Sinn von § 12a Abs. 1 und § 13 Abs. 1 lit. b IDG liegt insbesondere vor, wenn ein Vorhaben zur Bearbeitung von Personendaten: \*
+
+- a) \* ein Abrufverfahren vorsieht;
+- b) \* besondere Personendaten oder Personendaten, die einem Berufs- oder Amtsgeheimnis unterstehen, betrifft;
+- c) \* ein Profiling umfasst;
+- d) \* eine grosse Anzahl von Personen betrifft;
+- e) \* eine Auftragsdatenbearbeitung durch Dritte im Ausland in einem Staat ohne angemessenen Datenschutz umfasst oder
+- f) \* die Errichtung eines Datenpools im Sinn von § 1a umfassen soll.
+
+<sup>2</sup> … \*
+
+###### § 3 Zeitpunkt und Durchführung der Vorabkonsultation \*
+
+<sup>1</sup> Die erste Kontaktaufnahme mit der oder dem Datenschutzbeauftragten erfolgt zu einem Zeitpunkt, welcher die Berücksichtigung ihrer oder seiner Empfehlungen aus der Vorabkonsultation im Rechtsetzungsprojekt beziehungsweise Vorhaben ermöglicht. \*
+
+<sup>2</sup> Die Vorabkonsultation findet je nach Grösse des Rechtsetzungsprojekts beziehungsweise Vorhabens in einem Prüfungsschritt oder in mehreren Prüfungsschritten statt. \*
 
 <sup>3</sup> Die oder der Datenschutzbeauftragte nimmt den jeweiligen Prüfungsschritt innert angemessener Frist vor und teilt dem öffentlichen Organ das entsprechende Prüfungsergebnis mit.
 
-###### § 4 Inhalt der vorzulegenden Dokumentation
+###### § 4 Dokumentation bei Vorhaben zur Bearbeitung von Personendaten \*
 
-<sup>1</sup> Die vom öffentlichen Organ der oder dem Datenschutzbeauftragten vorzulegende Dokumentation enthält alle für die Beurteilung relevanten Unterlagen, insbesondere:
+<sup>1</sup> Betrifft die Vorabkonsultation ein Vorhaben zur Bearbeitung von Personendaten, legt das öffentliche Organ der oder dem Datenschutzbeauftragten eine Dokumentation vor, die alle für die Beurteilung relevanten Unterlagen enthält, insbesondere: \*
 
-- a) eine Beschreibung des Vorhabens,
+- a) \* eine Beschreibung des Vorhabens;
 - b) die Darstellung der Rechtslage und
 - c) eine Übersicht über die Massnahmen zur Verhinderung von Persönlichkeitsverletzungen.
+
+## I.2a Informations- und Meldepflicht \*
+
+###### § 4a \* Umsetzung der Informationspflicht
+
+<sup>1</sup> Die Informationspflicht bei der Beschaffung gemäss § 15 Abs. 1 IDG kann insbesondere auf Erhebungsformularen und durch die Aushändigung eines Informationsblatts erfüllt werden.
+
+###### § 4b \* Ausnahmen von der Informationspflicht
+
+<sup>1</sup> Bei Bekanntgaben von Personendaten für nicht personenbezogene Zwecke, insbesondere für Statistik, Forschung und Planung, kann eine Information der betroffenen Personen unterbleiben.
+
+## I.2b. Datenschutzberatung (§ 16b IDG) \*
+
+###### § 4c \* Datenschutzberaterinnen und -berater
+
+<sup>1</sup> Folgende Bereiche, Abteilungen und Stabsstellen bezeichnen eine Datenschutzberaterin oder einen Datenschutzberater:
+
+- a) der Bereich Bevölkerungsdienste und Migration;
+- b) die Kantonspolizei;
+- c) die Staatsanwaltschaft;
+- d) das Amt für Wirtschaft und Arbeit;
+- e) die Sozialhilfe.
+
+<sup>2</sup> Folgende öffentlich-rechtlichen Anstalten bezeichnen eine Datenschutzberaterin oder einen Datenschutzberater:
+
+- a) die Industriellen Werke Basel;
+- b) die öffentlichen Spitäler;
+- c) die Universität Basel.
 
 ## I. 3. Videoüberwachung (§§ 17 und 18 IDG)
 
@@ -120,29 +163,25 @@ beschliesst:
 
 <sup>3</sup> Für die Gerichte, die Gemeinden und die selbständigen Anstalten und Körperschaften gilt die Regelung sinngemäss (§ 18 Abs. 5 IDG).
 
-###### § 6 Veröffentlichung der Reglemente
-
-<sup>1</sup> Die Reglemente werden der Öffentlichkeit leicht zugänglich gemacht.
-
-<sup>2</sup> Wenn durch die Bekanntgabe der Kamerastandorte die Zweckerreichung unmöglich wird, kann auf deren Veröffentlichung verzichtet werden.
+###### § 6 \* …
 
 ###### § 7 Erkennbarkeit der Videoüberwachung
 
 <sup>1</sup> An allen Zugängen zur überwachten Zone ist auf den Einsatz der Videoüberwachung mittels gut sichtbaren Piktogrammen und unter Angabe der verantwortlichen Stelle hinzuweisen.
 
-###### § 8 Vorabkontrolle vor der Inbetriebnahme eines Videoüberwachungssystems
+###### § 8 Vorabkonsultation vor der Inbetriebnahme eines Videoüberwachungssystems \*
 
-<sup>1</sup> Das öffentliche Organ legt der oder dem Datenschutzbeauftragten das Videoüberwachungsvorhaben zur Vorabkontrolle gemäss §§ 2 ff. dieser Verordnung vor.
+<sup>1</sup> Das öffentliche Organ legt der oder dem Datenschutzbeauftragten das Videoüberwachungsvorhaben zur Vorabkonsultation gemäss § 13 IDG sowie §§ 2 ff. dieser Verordnung vor. \*
 
 <sup>2</sup> Das öffentliche Organ legt der oder dem Datenschutzbeauftragten die notwendigen Unterlagen vor, insbesondere:
 
 - a) Ausführungen dazu, mit welchen anderen Massnahmen der Zweck bisher nicht erreicht werden konnte,
 - b) allenfalls Ausführungen dazu, weshalb die Regelaufbewahrungsdauer von einer Woche zur Erreichung des konkreten Zwecks nicht ausreicht und mit welchen technischen und organisatorischen Vorkehren das Risiko einer Persönlichkeitsverletzung minimiert wird, und
-- c) den Entwurf des Reglements, sofern dieser im Zeitpunkt der Einreichung zur Vorabkontrolle schon vorliegt.
+- c) \* den Entwurf des Reglements, sofern dieser im Zeitpunkt der Einreichung zur Vorabkonsultation schon vorliegt.
 
-###### § 9 Vorabkontrolle vor der Verlängerung eines Videoüberwachungsreglements
+###### § 9 Vorabkonsultation vor der Verlängerung eines Videoüberwachungsreglements \*
 
-<sup>1</sup> Soll ein Videoüberwachungsreglement verlängert werden, legt das öffentliche Organ das Verlängerungsvorhaben spätestens drei Monate vor Ablauf der Befristung des Reglements der oder dem Datenschutzbeauftragten zur Vorabkontrolle vor.
+<sup>1</sup> Soll ein Videoüberwachungsreglement verlängert werden, legt das öffentliche Organ das Verlängerungsvorhaben spätestens drei Monate vor Ablauf der Befristung des Reglements der oder dem Datenschutzbeauftragten zur Vorabkonsultation vor. \*
 
 <sup>2</sup> Die Vorlage enthält alle für die Evaluation der Wirksamkeit notwendigen relevanten Angaben, insbesondere zu den Fragen:
 
@@ -165,7 +204,7 @@ beschliesst:
 
 <sup>1</sup> Die Bekanntgabe von Personendaten mittels Abrufverfahren bedarf einer Autorisierung durch die Dateneignerin oder den Dateneigner, d.h. durch das verantwortliche öffentliche Organ im Sinne von § 6 IDG. \*
 
-<sup>2</sup> Die Autorisierung ist der oder dem Datenschutzbeauftragten zur Vorabkontrolle vorzulegen. \*
+<sup>2</sup> Die Autorisierung ist der oder dem Datenschutzbeauftragten zur Vorabkonsultation vorzulegen. \*
 
 <sup>3</sup> Hat das verantwortliche Organ die Personendaten, auf welche sich das Gesuch bezieht, seinerseits vollständig oder teilweise mittels Abrufverfahren bezogen, ist es nicht befugt, diese ohne Einwilligung des öffentlichen Organs, von dem es die beantragten Personendaten bezogen hat, mittels Abrufverfahren weiterzugeben. \*
 
@@ -200,7 +239,7 @@ beschliesst:
 
 ###### § 11 Grenzüberschreitende Bekanntgabe von Personendaten (§ 23 IDG)
 
-<sup>1</sup> Das öffentliche Organ kann für die Frage, ob die Gesetzgebung eines Empfängerstaates einen angemessenen Schutz im Sinne von § 23 Bst. a IDG gewährleistet, auf die vom Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten gestützt auf Art. 7 der Verordnung vom 14. Juni 1993 zum Bundesgesetz über den Datenschutz erlassene Liste abstellen.
+<sup>1</sup> Das öffentliche Organ kann für die Frage, ob die Gesetzgebung eines Empfängerstaates einen angemessenen Schutz im Sinne von § 23 lit. a IDG gewährleistet, auf die Liste der Staaten, Gebiete, spezifischen Sektoren in einem Staat und internationalen Organisationen in Anhang 1 der eidgenössischen Verordnung über den Datenschutz (Datenschutzverordnung, DSV) vom 31. August 2022[^3] über den Datenschutz abstellen. \*
 
 <sup>2</sup> Wenn bei einer Datenbekanntgabe an eine Empfängerin oder einen Empfänger in einem Staat, dessen Gesetzgebung keinen angemessenen Schutz gewährleistet, der Schutz durch vertragliche Vereinbarungen im Sinne von § 23 Bst. b IDG garantiert werden soll, hat das öffentliche Organ die oder den Datenschutzbeauftragten vorab über die vereinbarten Sicherheitsvorkehrungen zu informieren.
 
@@ -218,7 +257,7 @@ beschliesst:
 
 ###### § 13 Anspruch auf Unterlassung, Beseitigung oder Feststellung (§ 27 Abs. 1 Bst. b–d IDG)
 
-<sup>1</sup> Weist ein öffentliches Organ das Begehren auf Unterlassung eines widerrechtlichen Bearbeitens, auf Beseitigung der Folgen eines widerrechtlichen Bearbeitens oder auf Feststellung der Widerrechtlichkeit eines Bearbeitens von Personendaten ab, so teilt es das der gesuchstellenden Person mit, auf Verlangen in Form einer anfechtbaren Verfügung.
+<sup>1</sup> Weist ein öffentliches Organ das Begehren auf Unterlassung eines widerrechtlichen Bearbeitens, auf Beseitigung der Folgen eines widerrechtlichen Bearbeitens, insbesondere auf Datenlöschung, oder auf Feststellung der Widerrechtlichkeit eines Bearbeitens von Personendaten ab, so teilt es das der gesuchstellenden Person mit, auf Verlangen in Form einer anfechtbaren Verfügung. \*
 
 ###### § 14 Sperrung der Bekanntgabe von Personendaten an Private (§ 28 IDG)
 
@@ -265,12 +304,14 @@ beschliesst:
 
 ## III. 3. Klassifikation von Informationen
 
-###### § 18 Klassifizierung
+###### § 18 Klassifizierung von schutzwürdigen Informationen \*
 
-<sup>1</sup> Das öffentliche Organ, welches schutzwürdige Informationen verfasst, weist sie entsprechend dem Grad ihrer Schutzwürdigkeit einer der folgenden Klassifizierungsstufen zu:
+<sup>1</sup> Verfasst ein öffentliches Organ Berichte mit schutzwürdigen Informationen zuhanden des Regierungsrats, weist es diese entsprechend dem Grad ihrer Schutzwürdigkeit einer der folgenden Klassifizierungsstufen zu: \*
 
-- a) geheim,
+- a) \* geheim;
 - b) vertraulich.
+
+<sup>1<sup>bis</sup></sup> Andere schutzwürdige Informationen können ebenfalls klassifiziert werden. \*
 
 <sup>2</sup> Werden Informationsträger physisch zu einem Sammelwerk zusammengefasst, ist zu überprüfen, ob und inwiefern dieses klassifiziert oder einer höheren Klassifizierungsstufe zugeordnet werden muss.
 
@@ -320,7 +361,7 @@ beschliesst:
 
 ###### § 23 Einschränkungen zum Schutz überwiegender privater Interessen, Anonymisierung (§ 29 Abs. 3 und § 30 IDG)
 
-<sup>1</sup> Bei besonderen Personendaten wird vermutet, dass das private Interesse der betroffenen Person gegenüber dem Interesse einer Drittperson am Zugang überwiegt.
+<sup>1</sup> Bei besonderen Personendaten und Ergebnissen eines Profilings wird vermutet, dass das private Interesse der betroffenen Person gegenüber dem Interesse einer Drittperson am Zugang überwiegt. \*
 
 ###### § 24 Einschränkung zum Schutz des Kollegialitätsprinzips
 
@@ -396,43 +437,43 @@ beschliesst:
 
 # V. Änderung und Aufhebung bisherigen Rechts
 
-###### § 33 Änderung bisherigen Rechts[^3]
+###### § 33 Änderung bisherigen Rechts[^4]
 
 <sup>1</sup> 1. Verordnung über den Datenmarkt
 
-Die Verordnung über den Datenmarkt vom 12. Juli 2005[^4] wird wie folgt geändert:
+Die Verordnung über den Datenmarkt vom 12. Juli 2005[^5] wird wie folgt geändert:
 
 2. Verordnung zur Informatiksicherheit (ISV)
 
-Die Verordnung zur Informatiksicherheit (ISV) vom 9. April 2002[^5] wird wie folgt geändert:
+Die Verordnung zur Informatiksicherheit (ISV) vom 9. April 2002[^6] wird wie folgt geändert:
 
 3. Verordnung über die Registraturen und das Archivieren (Registratur- und Archivierungsverordnung)
 
-Die Verordnung über die Registraturen und das Archivieren (Registratur- und Archivierungsverordnung) vom 13. Oktober 1998[^6] wird wie folgt geändert:
+Die Verordnung über die Registraturen und das Archivieren (Registratur- und Archivierungsverordnung) vom 13. Oktober 1998[^7] wird wie folgt geändert:
 
 4. Verordnung über die Aufnahme von Kindern in Heimen und Pflegefamilien
 
-Die Verordnung über die Aufnahme von Kindern in Heimen und Pflegefamilien vom 9. September 1997[^7] wird wie folgt geändert:
+Die Verordnung über die Aufnahme von Kindern in Heimen und Pflegefamilien vom 9. September 1997[^8] wird wie folgt geändert:
 
 5. Verordnung über das Grundbuch (VOGB)
 
-Die Verordnung über das Grundbuch (VOGB) vom 16. Dezember 2003[^8] wird wie folgt geändert:
+Die Verordnung über das Grundbuch (VOGB) vom 16. Dezember 2003[^9] wird wie folgt geändert:
 
 6. Verordnung über den ärztlichen Dienst im Zivilschutz
 
-Die Verordnung über den ärztlichen Dienst im Zivilschutz vom 15. September 1992[^9] wird wie folgt geändert:
+Die Verordnung über den ärztlichen Dienst im Zivilschutz vom 15. September 1992[^10] wird wie folgt geändert:
 
 7. Verordnung zum Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsverordnung, TBV)
 
-Die Verordnung zum Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsverordnung, TBV) vom 25. November 2008[^10] wird wie folgt geändert:
+Die Verordnung zum Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsverordnung, TBV) vom 25. November 2008[^11] wird wie folgt geändert:
 
 8. Verordnung zur Anerkennung von Institutionen zur Förderung der Eingliederung von invaliden Erwachsenen (Anerkennungsverordnung)
 
-Die Verordnung zur Anerkennung von Institutionen zur Förderung der Eingliederung von invaliden Erwachsenen (Anerkennungsverordnung) vom 16. Oktober 2007[^11] wird wie folgt geändert:
+Die Verordnung zur Anerkennung von Institutionen zur Förderung der Eingliederung von invaliden Erwachsenen (Anerkennungsverordnung) vom 16. Oktober 2007[^12] wird wie folgt geändert:
 
 9. Verordnung über die Harmonisierung und Koordination von bedarfsabhängiggen Sozialleistungen (SoHaV)
 
-Die Verordnung über die Harmonisierung und Koordination von bedarfsabhängiggen Sozialleistungen (SoHaV) vom 25. November 2008[^12] wird wie folgt geändert:
+Die Verordnung über die Harmonisierung und Koordination von bedarfsabhängiggen Sozialleistungen (SoHaV) vom 25. November 2008[^13] wird wie folgt geändert:
 
 ###### § 34 Aufhebung bisherigen Rechts
 
@@ -444,9 +485,13 @@ Die Verordnung über die Harmonisierung und Koordination von bedarfsabhängiggen
 
 <sup>1</sup> Vorhaben zur Erweiterung von Datenbearbeitungen, die im Zeitpunkt des Wirksamwerdens des IDG bereits laufen, sind der oder dem Datenschutzbeauftragten nur zur Vorabkontrolle vorzulegen, wenn durch die Erweiterung neu eine der Voraussetzungen nach § 2 Abs. 1 dieser Verordnung erfüllt werden.
 
+###### § 35a \* Übergangsbestimmung zur Änderung vom 26. November 2024
+
+<sup>1</sup> Für bestehende Datenbearbeitungssysteme ist der Nachweis für die Einhaltung der Datenschutzbestimmungen gemäss § 6 Abs. 3 IDG sowie § 1d dieser Verordnung spätestens bis 31. Dezember 2029 zu erbringen.
+
 ###### § 36 Wirksamkeit
 
-<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird gleichzeitig mit dem Gesetz über die Information und den Datenschutz (Informations- und Datenschutzgesetz) vom 9. Juni 2010 wirksam.[^13]
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird gleichzeitig mit dem Gesetz über die Information und den Datenschutz (Informations- und Datenschutzgesetz) vom 9. Juni 2010 wirksam.[^14]
 
 KB 13.08.2011
 
@@ -478,6 +523,52 @@ KB 13.08.2011
 | 04.07.2017 | 13.07.2017 | § 9b Abs. 2 | geändert | KB 08.07.2017 |
 | 04.07.2017 | 13.07.2017 | § 9b Abs. 3 | geändert | KB 08.07.2017 |
 | 04.07.2017 | 13.07.2017 | § 9c Abs. 1 | geändert | KB 08.07.2017 |
+| 26.11.2024 | 01.01.2025 | § 1b Abs. 3 | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 1b Abs. 3, lit. a) | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 1b Abs. 3, lit. b) | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 1b Abs. 3, lit. c) | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 1b Abs. 3, lit. d) | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 1b Abs. 3, lit. e) | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 1b Abs. 3, lit. f) | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 1b Abs. 3, lit. g) | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | Titel I.1b. | eingefügt | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 1d | eingefügt | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | Titel I. 2. | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 2 | Titel geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 2 Abs. 1 | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 2 Abs. 1, lit. a) | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 2 Abs. 1, lit. b) | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 2 Abs. 1, lit. c) | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 2 Abs. 1, lit. d) | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 2 Abs. 1, lit. e) | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 2 Abs. 1, lit. f) | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 2 Abs. 2 | aufgehoben | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 3 | Titel geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 3 Abs. 1 | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 3 Abs. 2 | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 4 | Titel geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 4 Abs. 1 | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 4 Abs. 1, lit. a) | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | Titel I.2a | eingefügt | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 4a | eingefügt | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 4b | eingefügt | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | Titel I.2b. | eingefügt | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 4c | eingefügt | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 6 | aufgehoben | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 8 | Titel geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 8 Abs. 1 | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 8 Abs. 2, lit. c) | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 9 | Titel geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 9 Abs. 1 | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 9b Abs. 2 | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 11 Abs. 1 | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 13 Abs. 1 | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 18 | Titel geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 18 Abs. 1 | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 18 Abs. 1, lit. a) | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 18 Abs. 1<sup>bis</sup> | eingefügt | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 23 Abs. 1 | geändert | KB 30.11.2024 |
+| 26.11.2024 | 01.01.2025 | § 35a | eingefügt | KB 30.11.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -487,12 +578,49 @@ KB 13.08.2011
 | Titel I. 1a. | 11.02.2014 | 16.02.2014 | eingefügt | - |
 | § 1a | 11.02.2014 | 16.02.2014 | eingefügt | - |
 | § 1b | 11.02.2014 | 16.02.2014 | eingefügt | - |
+| § 1b Abs. 3 | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
+| § 1b Abs. 3, lit. a) | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
+| § 1b Abs. 3, lit. b) | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
+| § 1b Abs. 3, lit. c) | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
+| § 1b Abs. 3, lit. d) | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
+| § 1b Abs. 3, lit. e) | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
+| § 1b Abs. 3, lit. f) | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
+| § 1b Abs. 3, lit. g) | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
 | § 1c | 11.02.2014 | 16.02.2014 | eingefügt | - |
+| Titel I.1b. | 26.11.2024 | 01.01.2025 | eingefügt | KB 30.11.2024 |
+| § 1d | 26.11.2024 | 01.01.2025 | eingefügt | KB 30.11.2024 |
+| Titel I. 2. | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
+| § 2 | 26.11.2024 | 01.01.2025 | Titel geändert | KB 30.11.2024 |
 | § 2 Abs. 1 | 11.02.2014 | 16.02.2014 | geändert | - |
+| § 2 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
 | § 2 Abs. 1, lit. a) | 11.02.2014 | 16.02.2014 | geändert | - |
+| § 2 Abs. 1, lit. a) | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
+| § 2 Abs. 1, lit. b) | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
+| § 2 Abs. 1, lit. c) | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
 | § 2 Abs. 1, lit. d) | 11.02.2014 | 16.02.2014 | geändert | - |
+| § 2 Abs. 1, lit. d) | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
 | § 2 Abs. 1, lit. e) | 11.02.2014 | 16.02.2014 | geändert | - |
+| § 2 Abs. 1, lit. e) | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
 | § 2 Abs. 1, lit. f) | 11.02.2014 | 16.02.2014 | eingefügt | - |
+| § 2 Abs. 1, lit. f) | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
+| § 2 Abs. 2 | 26.11.2024 | 01.01.2025 | aufgehoben | KB 30.11.2024 |
+| § 3 | 26.11.2024 | 01.01.2025 | Titel geändert | KB 30.11.2024 |
+| § 3 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
+| § 3 Abs. 2 | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
+| § 4 | 26.11.2024 | 01.01.2025 | Titel geändert | KB 30.11.2024 |
+| § 4 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
+| § 4 Abs. 1, lit. a) | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
+| Titel I.2a | 26.11.2024 | 01.01.2025 | eingefügt | KB 30.11.2024 |
+| § 4a | 26.11.2024 | 01.01.2025 | eingefügt | KB 30.11.2024 |
+| § 4b | 26.11.2024 | 01.01.2025 | eingefügt | KB 30.11.2024 |
+| Titel I.2b. | 26.11.2024 | 01.01.2025 | eingefügt | KB 30.11.2024 |
+| § 4c | 26.11.2024 | 01.01.2025 | eingefügt | KB 30.11.2024 |
+| § 6 | 26.11.2024 | 01.01.2025 | aufgehoben | KB 30.11.2024 |
+| § 8 | 26.11.2024 | 01.01.2025 | Titel geändert | KB 30.11.2024 |
+| § 8 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
+| § 8 Abs. 2, lit. c) | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
+| § 9 | 26.11.2024 | 01.01.2025 | Titel geändert | KB 30.11.2024 |
+| § 9 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
 | Titel I. 4.1. | 11.02.2014 | 16.02.2014 | eingefügt | - |
 | § 9a | 11.02.2014 | 16.02.2014 | eingefügt | - |
 | § 9a Abs. 1 | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
@@ -503,21 +631,31 @@ KB 13.08.2011
 | § 9b | 04.07.2017 | 13.07.2017 | Titel geändert | KB 08.07.2017 |
 | § 9b Abs. 1 | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
 | § 9b Abs. 2 | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
+| § 9b Abs. 2 | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
 | § 9b Abs. 3 | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
 | § 9c | 11.02.2014 | 16.02.2014 | eingefügt | - |
 | § 9c Abs. 1 | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
 | Titel I. 4.2. | 11.02.2014 | 16.02.2014 | eingefügt | - |
+| § 11 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
+| § 13 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
+| § 18 | 26.11.2024 | 01.01.2025 | Titel geändert | KB 30.11.2024 |
+| § 18 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
+| § 18 Abs. 1, lit. a) | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
+| § 18 Abs. 1<sup>bis</sup> | 26.11.2024 | 01.01.2025 | eingefügt | KB 30.11.2024 |
+| § 23 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | KB 30.11.2024 |
+| § 35a | 26.11.2024 | 01.01.2025 | eingefügt | KB 30.11.2024 |
 
 [^1]: SG 153.260.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
-[^3]: § 33: Die Änderungen werden hier nicht abgedruckt.
-[^4]: SG 153.310.
-[^5]: SG 153.320.
-[^6]: SG 153.610.
-[^7]: SG 212.250.
-[^8]: SG 214.310.
-[^9]: SG 576.600.
-[^10]: SG 815.110.
-[^11]: SG 869.150.
-[^12]: SG 890.710.
-[^13]: Wirksam seit 1. 1. 2012.
+[^3]: SR 235.11
+[^4]: § 33: Die Änderungen werden hier nicht abgedruckt.
+[^5]: SG 153.310.
+[^6]: SG 153.320.
+[^7]: SG 153.610.
+[^8]: SG 212.250.
+[^9]: SG 214.310.
+[^10]: SG 576.600.
+[^11]: SG 815.110.
+[^12]: SG 869.150.
+[^13]: SG 890.710.
+[^14]: Wirksam seit 1. 1. 2012.
