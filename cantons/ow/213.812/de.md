@@ -1,132 +1,63 @@
 ---
 jurisdiction: "OW"
 number: "213.812"
-title: "Regierungsratsbeschluss über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2023/2024"
+title: "Regierungsratsbeschluss über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2025/2026"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/236771/de"
+version: "2025-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/213.812/versions/1897/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13392"
-format: "pdf"
+format: "lexwork"
 ---
 
 213.812
-Regierungsratsbeschluss
-über die Förderungsorte und die Verteilung der
-Bewilligungen betreffend den Erwerb von
-Grundstücken durch Personen im Ausland für die
-Jahre 2023/2024
-vom 31. Oktober 2022 (Stand 1. Januar 2023)
+
+Regierungsratsbeschluss<br>über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2025/2026
+
+vom 05.11.2024 (Stand 01.01.2025)
+
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 5 der Vollziehungsverordnung zum Bundesgesetz
-über den Erwerb von Grundstücken durch Personen im Ausland vom 2.
-Juli 19871),
+
+gestützt auf Artikel 5 der Vollziehungsverordnung zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland vom 2. Juli 1987[^1],
+
 beschliesst:
-Art. 1
 
-Förderungsorte
+###### Art. 1 Förderungsorte
 
-1
+<sup>1</sup> Als Orte, die des Erwerbs von Ferienwohnungen oder von Wohneinheiten in Apparthotels durch Personen im Ausland bedürfen, um den Fremdenverkehr zu fördern, werden im Sinne von Art. 9 Abs. 3 des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland[^2] bezeichnet:
 
-Als Orte, die des Erwerbs von Ferienwohnungen oder von Wohneinheiten in Apparthotels durch Personen im Ausland bedürfen, um den Fremdenverkehr zu fördern, werden im Sinne von Art. 9 Abs. 3 des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland 2)
-bezeichnet:
-a.
-Sarnen;
-b.
-Kerns;
-c.
-Sachseln;
-d.
-Alpnach;
-e.
-Giswil;
-f.
-Lungern;
-g.
-Engelberg.
+- a. Sarnen;
+- b. Kerns;
+- c. Sachseln;
+- d. Alpnach;
+- e. Giswil;
+- f. Lungern;
+- g. Engelberg.
 
-1)
-2)
+###### Art. 2 Kontingentsverteilung
 
-GDB 213.81
-SR 211.412.41
+<sup>1</sup> Die Verteilung der Bewilligungen aus dem kantonalen Kontingent im Sinne von Art. 11 Abs. 4 des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland[^3] wird durch die Bewilligungsbehörde in der Reihenfolge der Erledigung der Bewilligungsgesuche vorgenommen.
 
-OGS 2022, 23
+###### Art. 3 Gültigkeitsdauer
 
-213.812
-Art. 2
+<sup>1</sup> Dieser Beschluss gilt ab 1. Januar 2025 bis 31. Dezember 2026.
 
-Kontingentsverteilung
+<sup>2</sup> Er ist dem Bundesamt für Justiz zur Kenntnis zu bringen[^4].
 
-1
+OGS 2024, 29
 
-Die Verteilung der Bewilligungen aus dem kantonalen Kontingent im Sinne von Art. 11 Abs. 4 des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland3) wird durch die Bewilligungsbehörde
-in der Reihenfolge der Erledigung der Bewilligungsgesuche vorgenommen.
-Art. 3
+# Änderungstabelle - Nach Beschluss
 
-Gültigkeitsdauer
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 05.11.2024 | 01.01.2025 | Erlass | Erstfassung | OGS 2024, 29 |
 
-1
+# Änderungstabelle - Nach Artikel
 
-Dieser Beschluss gilt ab 1. Januar 2023 bis 31. Dezember 2024.
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.11.2024 | 01.01.2025 | Erstfassung | OGS 2024, 29 |
 
-2
-
-Er ist dem Bundesamt für Justiz zur Kenntnis zu bringen4).
-
-3)
-4)
-
-2
-
-SR 211.412.41
-SR 211.412.41 (Art. 36 Abs. 3)
-
-213.812
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-31.10.2022
-
-01.01.2023
-
-Erlass
-
-Erstfassung
-
-OGS 2022, 23
-
-3
-
-213.812
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-31.10.2022
-
-01.01.2023
-
-Erstfassung
-
-OGS 2022, 23
-
-4
+[^1]: GDB 213.81
+[^2]: SR 211.412.41
+[^3]: SR 211.412.41
+[^4]: Art. 36 Abs. 3 BewG; SR 211.412.41
