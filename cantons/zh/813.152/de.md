@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.152"
 title: "Personalreglement des Universitätsspitals Zürich"
 lang: "de"
-version: "2023-10-01"
-source: "https://zh.odat.ch/cc/813.152-122.html"
+version: "2025-01-01"
+source: "https://zh.odat.ch/cc/813.152-127.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23617"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -43,7 +43,7 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 - a. den Erlass einer Kompetenzordnung betreffend Anstellung, Beförderung, Versetzung und Entlassung sowie Genehmigung des Rücktritts von Angestellten,
 - b. die Genehmigung von Richtlinien der Spitaldirektion betreffend die Anstellung von Personal mittels öffentlich-rechtlichen oder privatrechtlichen Vertrags,
 - c. die Anstellung von Personal des Spitalrates,
-- d. die Ernennung der Mitglieder der Spitaldirektion,
+- d. [^6] die Ernennung der Mitglieder der Spitaldirektion, wobei er die Spitaldirektion bei der Evaluation von Kandidatinnen und Kandidaten miteinbezieht,
 - e. die Schaffung von neuen Stellen, für die das Personalrecht des Kantons Zürich keine Richtposition vorsieht, sowie von neuen Stellen ab Lohnklasse 27,
 - f. die Anerkennung von Personalverbänden als Verhandlungspartner von Gesamtarbeitsverträgen für Personal des Universitätsspitals,
 - g. den Abschluss und die Änderung von sowie den Beitritt zu Gesamtarbeitsverträgen,
@@ -51,11 +51,11 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 
 <sup>2</sup> Er ist zuständig zur Festlegung:
 
-- a. [^6] des Umfangs von zusätzlichen Mitteln für die Lohnentwicklung gemäss § 9 a,
+- a. [^7] des Umfangs von zusätzlichen Mitteln für die Lohnentwicklung gemäss § 9 a,
 - b. der Entschädigung von Nacht- und Wochenendarbeit sowie von Pikett- und Präsenzdienst gemäss § 12,
 - c. des Prämienanteils des Personals an einer allfälligen Krankentaggeldversicherung gemäss § 14,
 - d. der Beiträge an die Verpflegung und die Abonnemente des öffentlichen Verkehrs für Mitarbeitende, die an mehreren Standorten tätig sind,
-- e. [^7]
+- e. [^8]
 - f. von Sozialplänen gemäss § 27 PG[^3].
 
 ###### § 3 b. Spitaldirektion
@@ -66,7 +66,7 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 
 <sup>3</sup> Wo gemäss Personalrecht für das Staatspersonal das Einvernehmen des Personalamtes vorgesehen ist, entscheidet die Spitaldirektion in alleiniger Kompetenz.
 
-###### § 4[^8] c. Delegation
+###### § 4[^9] c. Delegation
 
 <sup>1</sup> Der Spitalrat kann:
 
@@ -94,7 +94,7 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 <sup>2</sup> Befristete Arbeitsverhältnisse sind zulässig:
 
 - a. im Rahmen von § 13 Abs. 2 PG[^3],
-- b. [^6] für Stellen, die der Aus-, Fort- und Weiterbildung sowie der Forschung dienen, insbesondere Assistenzarzt- und Oberarztstellen,
+- b. [^7] für Stellen, die der Aus-, Fort- und Weiterbildung sowie der Forschung dienen, insbesondere Assistenzarzt- und Oberarztstellen,
 - c. bei Anstellungen, bei denen der Lohn durch Drittmittel finanziert wird,
 - d. bei Anstellungen zur Nachwuchsförderung oder zur Bearbeitung von befristeten Projekten oder anderen besonderen Aufgaben, die eine Anstellung auf Zeit erfordern.
 
@@ -110,13 +110,15 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 
 ###### § 7[^4] Sachlich zureichende Kündigungsgründe – a. allgemein
 
-<sup>1</sup> Sachlich zureichende Gründe für die Auflösung des Arbeitsverhältnisses gemäss § 18 Abs. 2 PG sind insbesondere:
+<sup>1</sup> Sachlich zureichende Gründe für die Auflösung des Arbeitsverhältnisses gemäss § 18 Abs. 2 PG[^3] sind insbesondere:
 
 - a. die Auflösung der Vereinbarung über eine Drittmittelfinanzierung und der Abbruch des finanzierten Projekts,
 - b. das Auslaufen der Drittmittel, mit denen die Stelle finanziert wird,
 - c. die Auflösung des Arbeitsverhältnisses zwischen der Universität Zürich und einer Person, die auch am Universitätsspital angestellt ist.
 
 <sup>2</sup> Die ordentlichen Kündigungsfristen sind einzuhalten.
+
+<sup>3</sup> Kann sich die mangelnde Leistung oder das unbefriedigende Verhalten der Mitarbeiterin oder des Mitarbeiters auf die Sicherheit der Patientinnen und Patienten auswirken, so kann auf eine schriftliche Mahnung und die Ansetzung einer Frist zur Verbesserung gemäss § 19 PG[^3] verzichtet werden. Dieser Verzicht bedarf der Zustimmung einer dafür von der Direktion HRM bezeichneten internen Stelle.[^10]
 
 ###### § 7a[^5] b. ärztliches Kader
 
@@ -126,7 +128,7 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 - b. in der Zusammenarbeit im Team oder mit anderen Angestellten des Universitätsspitals,
 - c. in der Qualität, Dokumentation oder Abrechnung der Behandlung von Patientinnen und Patienten.
 
-<sup>2</sup> Bei erheblichen Mängeln wird in der Regel keine Bewährungsfrist gewährt.
+<sup>2</sup> Bei erheblichen Mängeln wird in der Regel keine Frist zur Verbesserung gewährt.[^6]
 
 ###### § 8[^4] Anstellung nach der ordentlichen Pensionierung
 
@@ -146,7 +148,7 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 
 <sup>3</sup> Personal, das gleichzeitig in einem Arbeitsverhältnis zum Universitätsspital und zur Universität Zürich steht, hat in der Regel einen Lohnanspruch nur gegenüber der Universität.
 
-###### § 9a[^6] b. Entwicklung
+###### § 9a[^7] b. Entwicklung
 
 <sup>1</sup> Der Spitalrat entscheidet auf Antrag der Spitaldirektion über die jährliche Lohnentwicklung und den Teuerungsausgleich.
 
@@ -172,17 +174,25 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 
 <sup>3</sup> Die Gesamtvergütung eines Mitglieds des ärztlichen Kaders beträgt höchstens 1 Mio. Franken pro Jahr. Sie umfasst insbesondere allfällige Entschädigungen der Universität Zürich und Einnahmen, die mit Gutachten, Zeugnissen und Berichten für Patientinnen und Patienten oder Dritte erzielt werden.
 
-<sup>4</sup> Der Grundlohn wird in der Regel bei der BVK Personalvorsorge des Kantons Zürich versichert. Die übrigen Vergütungsbestandteile können bei anderen Vorsorgeeinrichtungen versichert werden. Die Versicherung der Vergütung der Oberärztinnen und Oberärzte richtet sich nach § 15 Abs. 2 USZG.
+<sup>4</sup> Der Grundlohn wird in der Regel bei der BVK Personalvorsorge des Kantons Zürich versichert. Die übrigen Vergütungsbestandteile können bei anderen Vorsorgeeinrichtungen versichert werden. Die Versicherung der Vergütung der Oberärztinnen und Oberärzte richtet sich nach § 15 Abs. 2 USZG[^2].
 
 <sup>5</sup> Der Spitalrat erlässt ein Vergütungsreglement.
 
 ###### § 12[^4] Nacht- und Wochenendarbeit, Pikett- und Präsenzdienst
 
-<sup>1</sup> Der Spitalrat regelt die Entschädigung für Nacht- und Wochenendarbeit gemäss § 132 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999 (VVO)[^9] sowie für Pikett- und Präsenzdienst gemäss § 133 VVO.
+<sup>1</sup> Der Spitalrat regelt die Entschädigung für Nacht- und Wochenendarbeit gemäss § 132 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999 (VVO)[^11] sowie für Pikett- und Präsenzdienst gemäss § 133 VVO.
 
 <sup>2</sup> Die Entschädigung entspricht mindestens dem kantonalen Ansatz.
 
-###### § 13[^10]
+###### § 13[^12][^10] Arbeitszeit Assistenzärztinnen und -ärzte
+
+Unter Beachtung der Übergangsbestimmung beträgt die Wochenarbeitszeit für Assistenzärztinnen und -ärzte 46 Stunden. Sie setzt sich zusammen aus 42 Stunden klinischer Arbeitszeit und vier Stunden strukturierter Weiterbildung.
+
+###### § 13a[^10] Dokumentation der Arbeitszeit
+
+<sup>1</sup> Die Mitarbeitenden dokumentieren die geleistete Arbeitszeit.
+
+<sup>2</sup> Die Spitaldirektion bezeichnet die Funktionen, die lediglich zur Erfassung ihrer Abwesenheiten verpflichtet sind.
 
 ###### § 14[^4] Versicherungen
 
@@ -200,13 +210,20 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 
 <sup>3</sup> Die Spitaldirektion erlässt Führungsgrundsätze, die vom Spitalrat zu genehmigen sind.
 
-# D. Nebenbeschäftigungen und öffentliche Ämter[^4]
+# D. Nebenbeschäftigungen, öffentliche Ämter und Interessenbindungen[^6]
 
 ###### § 16[^4] Begriffe
 
 <sup>1</sup> Als Nebenbeschäftigung gilt jede Ausübung einer selbstständigen oder unselbstständigen Tätigkeit neben der Anstellung am Universitätsspital, insbesondere Beratungstätigkeiten, Lehrverpflichtungen oder die Wahrnehmung von Organfunktionen bei Dritten.
 
 <sup>2</sup> Als öffentliches Amt gilt die Mitgliedschaft in einem Parlament oder einer Exekutive, die Tätigkeit an einem Gericht oder in einer Kommission der Eidgenossenschaft, eines Kantons, einer Gemeinde, einer Kirchgemeinde oder einer anderen Körperschaft des öffentlichen Rechts.
+
+<sup>3</sup> Eine Interessenbindung gemäss § 15 a USZG[^2] liegt vor, wenn eine Mitarbeiterin oder ein Mitarbeiter aufgrund einer der nachfolgend aufgeführten Umstände in einen Konflikt mit den Interessen des Universitätsspitals geraten kann:[^10]
+
+- a. Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes,
+- b. Beteiligung an einem Unternehmen.
+
+<sup>4</sup> Einzelheiten regeln die Weisung über Nebenbeschäftigungen und öffentliche Ämter sowie die Weisung über den Umgang mit den Interessenkonflikten und die Offenlegung von Interessenbindungen.[^10]
 
 ###### § 17[^4] Nebenbeschäftigungen – a. Zulässigkeit
 
@@ -235,13 +252,19 @@ Vor der Übernahme einer Nebenbeschäftigung informiert die oder der Angestellte
 
 <sup>2</sup> Beanspruchen sie Infrastruktur oder Personal des Universitätsspitals, holen sie eine Bewilligung der Spitaldirektion ein. Im Übrigen sind sie vom Bewilligungserfordernis entbunden, soweit die Nebenbeschäftigungen von der Universität bewilligt worden sind.
 
-<sup>3</sup> Die Spitaldirektion kann die Bewilligungen gemäss §§ 57 der Personalverordnung der Universität Zürich vom 29. November 2014[^11] einfordern. Sie kann bei den Betroffenen und der Universität weitere Auskünfte einholen.
+<sup>3</sup> Die Spitaldirektion kann die Bewilligungen gemäss §§ 57 der Personalverordnung der Universität Zürich vom 29. November 2014[^13] einfordern. Sie kann bei den Betroffenen und der Universität weitere Auskünfte einholen.
 
 <sup>4</sup> Sie kann die Abgeltung der Infrastruktur- und Personalkosten verlangen. In Absprache mit der Universität kann sie einen Teil der erzielten Nebeneinkünfte als Abgabe einfordern und Bewilligungen nach Abs. 2 unter Auflagen erteilen.
 
 ###### § 21[^4] Öffentliche Ämter
 
 Die Ausübung öffentlicher Ämter richtet sich nach dem Personalgesetz.
+
+###### § 21a[^10] Offenlegung Interessenbindungen
+
+<sup>1</sup> Die Interessenbindungen der Mitglieder der Spitaldirektion sowie der Führungspersonen, die den Mitgliedern der Spitaldirektion direkt unterstellt sind, werden in einem öffentlich zugänglichen Register geführt. Die Unterstellungsverhältnisse ergeben sich aus dem jeweils per 1. März gültigen Organigramm.
+
+<sup>2</sup> Des Weiteren werden die Interessenbindungen der Klinik- und Institutsdirektoren, der Chefärztinnen und Chefärzte sowie der Leitenden Ärztinnen und Ärzte in einem öffentlich zugänglichen Register aufgeführt.
 
 ###### § 22 Ausführungsbestimmungen
 
@@ -261,7 +284,7 @@ Das Universitätsspital unterstützt die Entwicklung und Verwertung von Erfindun
 
 <sup>2</sup> Die Spitaldirektion kann den Angestellten die Auswertung oder das Verwendungsrecht überlassen. Angestellte, denen die Auswertung einer Erfindung von erheblicher wirtschaftlicher oder technischer Bedeutung nicht überlassen wird, haben Anspruch auf eine angemessene Vergütung. Das Obligationenrecht gilt sinngemäss.
 
-<sup>3</sup> Für Erfindungen im Bereich der universitären Forschung und Lehre gelten die Bestimmungen der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich vom 16. April 2003[^12].
+<sup>3</sup> Für Erfindungen im Bereich der universitären Forschung und Lehre gelten die Bestimmungen der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich vom 16. April 2003[^14].
 
 ###### § 25 Urheberrechtlich geschützte Werke
 
@@ -283,20 +306,36 @@ Die Spitaldirektion passt Bewilligungen, Auflagen und andere, im Zeitpunkt des I
 
 ###### § 27 Inkrafttreten
 
-Dieses Personalreglement tritt am ersten Tag des zweiten Monats nach seiner Genehmigung durch den Regierungsrat[^13] in Kraft[^14].
+Dieses Personalreglement tritt am ersten Tag des zweiten Monats nach seiner Genehmigung durch den Regierungsrat[^15] in Kraft[^16].
+
+# Übergangsbestimmungen zur Änderung vom 18. September 2024
+
+(OS 79, 465)
+
+- 1. Die klinische Arbeitszeit der Assistenzärztinnen und -ärzte wird etappenweise auf den Wert von § 13 Satz 2 reduziert. Sie beträgt:
+  - a. bis 31. Dezember 2024: 46 Stunden pro Woche,
+  - b. von 1. Januar 2025 bis 31. Dezember 2025: 45 Stunden pro Woche,
+  - c. von 1. Januar 2026 bis 31. Dezember 2026: 44 Stunden pro Woche,
+  - d. von 1. Januar 2027 bis 31. Dezember 2027: 43 Stunden pro Woche,
+  - e. ab 1. Januar 2028: 42 Stunden pro Woche.
+- 2. Die Assistenzärztinnen und -ärzte unterstützen das Universitätsspital bei der Feststellung und Umsetzung von Massnahmen, um die Reduktion der Arbeitszeit mit einer entsprechenden Effizienzsteigerung zu kompensieren.
+- 3. Bei Übertreffen der jährlichen Effizienzziele kann die Spitaldirektion auch eine raschere Reduktion der klinischen Arbeitszeit beschliessen.
 
 [^1]: OS 64, 23; Begründung siehe ABl 2009, 52.
 [^2]: LS 813.15.
 [^3]: LS 177.10.
 [^4]: Fassung gemäss B vom 9. März 2022 (OS 77, 438; ABl 2022-04-08). In Kraft seit 1. August 2022 (ABl 2022-08-19).
 [^5]: Eingefügt durch B vom 9. März 2022 (OS 77, 438; ABl 2022-04-08). In Kraft seit 1. August 2022 (ABl 2022-08-19).
-[^6]: Inkrafttreten: 1. Oktober 2023 (OS 78, 377; ABl 2023-09-15).
-[^7]: Aufgehoben durch Urteil des Verwaltungsgerichts vom 2. März 2023 (AN. 2022.00006).
-[^8]: Fassung gemäss B des Spitalrates vom 10. Februar 2010 (OS 65, 143; ABl 2010, 321). In Kraft seit 1. April 2010.
-[^9]: LS 177.111.
-[^10]: Aufgehoben durch B vom 9. März 2022 (OS 77, 438; ABl 2022-04-08). In Kraft seit 1. August 2022 (ABl 2022-08-19).
-[^11]: LS 415.21.
-[^12]: LS 415.16.
-[^13]: Vom Regierungsrat genehmigt am 3. Dezember 2008.
-[^14]: Inkrafttreten: 1. Februar 2009.
-[^15]: Obsolet.
+[^6]: Fassung gemäss B vom 18. September 2024 (OS 79, 465; ABl 2024-11-01). In Kraft seit 1. Januar 2025.
+[^7]: Inkrafttreten: 1. Oktober 2023 (OS 78, 377; ABl 2023-09-15).
+[^8]: Aufgehoben durch B vom 18. September 2024 (OS 79, 465; ABl 2024-11-01). In Kraft seit 1. Januar 2025.
+[^9]: Fassung gemäss B des Spitalrates vom 10. Februar 2010 (OS 65, 143; ABl 2010, 321). In Kraft seit 1. April 2010.
+[^10]: Eingefügt durch B vom 18. September 2024 (OS 79, 465; ABl 2024-11-01). In Kraft seit 1. Januar 2025.
+[^11]: LS 177.111.
+[^12]: Aufgehoben durch B vom 9. März 2022 (OS 77, 438; ABl 2022-04-08). In Kraft seit 1. August 2022 (ABl 2022-08-19).
+[^13]: LS 415.21.
+[^14]: LS 415.16.
+[^15]: Vom Regierungsrat genehmigt am 3. Dezember 2008.
+[^16]: Inkrafttreten: 1. Februar 2009.
+[^17]: Obsolet.
+[^18]: Aufgehoben durch Urteil des Verwaltungsgerichts vom 2. März 2023 (AN. 2022.00006).
