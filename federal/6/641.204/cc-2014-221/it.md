@@ -4,8 +4,8 @@ sr: "641.204"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/221"
 title: "Ordinanza del DFF del 2 aprile 2014 concernente l'importazione esente dall'imposta di beni in piccole quantità, di valore minimo o il cui ammontare d'imposta è irrilevante"
 lang: "it"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/221/20140701/it/xml/fedlex-data-admin-ch-eli-cc-2014-221-20140701-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/221/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2014-221-20250101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DFF<br>concernente l’importazione esente dall’imposta di beni<br>in piccole quantità, di valore minimo o il cui ammontare<br>d’imposta è irrilevante
 
-del 2 aprile 2014 (Stato 1° luglio 2014)
+del 2 aprile 2014 (Stato 1° gennaio 2025)
 
 Il Dipartimento federale delle finanze (DFF),
 
@@ -27,22 +27,22 @@ Sono esenti dall’imposta sull’importazione:
 
 - a. i regali spediti da privati domiciliati all’estero a privati domiciliati in Svizzera sino a un valore di 100 franchi per invio, esclusi i tabacchi manufatti e le bevande alcoliche;
 - b. gli oggetti d’uso personale e le provviste da viaggio esenti da dazio in virtù degli articoli 63 e 64 dell’ordinanza del 1<sup>o</sup> novembre 2006[^2] sulle dogane;
-- c. le merci del traffico turistico ai sensi dell’articolo 16 capoverso 2 della legge del 18 marzo 2005[^3] sulle dogane fino a un valore complessivo di 300 franchi per persona (limite di franchigia secondo il valore); i beni di cui alla lettera b non sono presi in considerazione per il calcolo del valore complessivo;
+- c. le merci del traffico turistico ai sensi dell’articolo 16 capoverso 2 della legge del 18 marzo 20052 sulle dogane fino a un valore complessivo di 150 franchi per persona (limite di franchigia secondo il valore); i beni di cui alla lettera b non sono presi in considerazione per il calcolo del valore complessivo;[^3]
 - d. i beni il cui ammontare d’imposta, per ogni decisione d’imposizione, non supera 5 franchi.
 
 ###### Art. 2 Concessione del limite di franchigia secondo il valore per le merci del traffico turistico
 
 <sup>1</sup> Il limite di franchigia secondo il valore previsto nell’articolo 1 lettera c è concesso solo per i beni che la persona importa per uso privato o come regali. È accordato alla stessa persona una sola volta al giorno.
 
-<sup>2</sup> Se il valore complessivo dei beni supera 300 franchi per persona, tutti i beni importati sono assoggettati all’imposta.
+<sup>2</sup> Se il valore complessivo dei beni supera 150 franchi per persona, tutti i beni importati sono assoggettati all’imposta.[^4]
 
-<sup>3</sup> Se il valore di un bene supera 300 franchi, tale bene è sempre assoggettato all’imposta.
+<sup>3</sup> Se il valore di un bene supera 150 franchi, tale bene è sempre assoggettato all’imposta.[^5]
 
-<sup>4</sup> Sono fatte salve le disposizioni dell’articolo 3 della Convenzione del 4 giugno 1954[^4] sulle agevolezze doganali a favore del turismo.
+<sup>4</sup> Sono fatte salve le disposizioni dell’articolo 3 della Convenzione del 4 giugno 1954[^6] sulle agevolezze doganali a favore del turismo.
 
 ###### Art. 3 Abrogazione di un altro atto normativo
 
-L’ordinanza del DFF dell’11 dicembre 2009[^5] concernente l’importazione esente dall’imposta di beni in piccole quantità, di valore minimo o il cui ammontare d’imposta è irrilevante è abrogata.
+L’ordinanza del DFF dell’11 dicembre 2009[^7] concernente l’importazione esente dall’imposta di beni in piccole quantità, di valore minimo o il cui ammontare d’imposta è irrilevante è abrogata.
 
 ###### Art. 4 Entrata in vigore
 
@@ -50,6 +50,8 @@ La presente ordinanza entra in vigore il 1° luglio 2014.
 
 [^1]: RS 641.20
 [^2]: RS 631.01
-[^3]: RS 631.0
-[^4]: RS 0.631.250.21
-[^5]: [RU 2009 6833]
+[^3]: Nuovo testo giusta la cifra I della O del 7 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 572).
+[^4]: Nuovo testo giusta la cifra I della O del 7 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 572).
+[^5]: Nuovo testo giusta la cifra I della O del 7 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 572).
+[^6]: RS 0.631.250.21
+[^7]: [RU 2009 6833]
