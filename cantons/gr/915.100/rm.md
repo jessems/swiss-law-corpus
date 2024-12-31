@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "915.100"
 title: "Meliorationsgesetz des Kantons Graubünden"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/245089/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249244/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7800"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 915.100
 
 Lescha da meglieraziun dal chantun Grischun
-dals 05-04-1981 (versiun dals 01-01-2016)
+dals 05-04-1981 (versiun dals 01-01-2025)
 
 acceptada dal pievel ils 5 d'avrigl 19811)
 
@@ -86,8 +86,7 @@ Analogamain èsi d'agir tar midadas dal territori cumpiglià. Tar las meglierazi
 che vegnan realisadas d'ina associaziun entra en quest cas la suprastanza da
 l'associaziun empè da la suprastanza communala.
 3
-Cunter la decisiun dal departament pon ins far recurs tar la dretgira
-administrativa. *
+Cunter la decisiun dal departament pon ins far recurs tar la Dretgira superiura. *
 Art. 7
 Instituziun responsabla
 1
@@ -114,6 +113,7 @@ In'associaziun survegn persunalitad giuridica senza inscripziun en il register d
 commerzi cun l'approvaziun dals statuts tras il departament cumpetent.
 2
 La dissoluziun da l'associaziun basegna l'approvaziun dal departament cumpetent.
+
 2
 
 915.100
@@ -240,9 +240,9 @@ Art. 18 *
 Contestaziun dal conclus e da l'ordinaziun
 1
 Il conclus da realisaziun e l'ordinaziun d'uffizi pon vegnir contestads cun in recurs
-directamain tar la dretgira administrativa. Il recurs sto sa drizzar cunter la
-vischnanca ch'è responsabla per la realisaziun u – en cas da l'ordinaziun tras la
-regenza – cunter il chantun.
+directamain tar la Dretgira superiura. Il recurs sto sa drizzar cunter la vischnanca
+ch'è responsabla per la realisaziun u – en cas da l'ordinaziun tras la Regenza – cunter
+il chantun. *
 Art. 19
 Custs da preparaziun
 1
@@ -448,8 +448,8 @@ proprietad e suenter l'inscripziun en il register funsil.
 Art. 37
 Instanzas da meds legals
 1
-Las instanzas da meds legals èn las cumissiuns da stimaziun e la dretgira
-administrativa chantunala.
+Las instanzas da meds legals èn las cumissiuns da stimaziun e la Dretgira
+superiura. *
 Art. 38
 Exposiziun publica
 1
@@ -527,8 +527,8 @@ Art. 43 *
 Recurs
 1
 Cunter las decisiuns da la cumissiun da stimaziun pon tant ils proprietaris da bains
-immobigliars pertutgads sco er ils purtaders da l'interpresa far recurs tar la dretgira
-administrativa entaifer 30 dis dapi la consegna.
+immobigliars pertutgads sco er ils purtaders da l'interpresa far recurs tar la Dretgira
+superiura entaifer 30 dis dapi la consegna. *
 Art. 44 *
 Exclusiun da la procedura da protesta e da recurs *
 1
@@ -539,7 +539,7 @@ cunter il project d'exposiziun. *
 Las protestas cunter il register dals proprietaris da bains immobigliars vegnan
 giuditgadas dal departament cumpetent.
 3
-Cunter la decisiun da protesta po vegnir fatg recurs tar la dretgira administrativa. *
+Cunter la decisiun da protesta po vegnir fatg recurs tar la Dretgira superiura. *
 4
 Las protestas cunter il project d'exposiziun sa drizzan tenor ils artitgels 44bis e ss.
 
@@ -561,9 +561,8 @@ tgi ch'è pertutgà dal project d'exposiziun e po far valair in interess degn da
 vegnir protegì per abolir u midar quel;
 b)
 la vischnanca pertutgada;
-c)
-las organisaziuns naziunalas da protecziun da l'ambient, sche ed uschenavant
-ch'ellas han er il dretg da far recurs da dretg administrativ tar il tribunal
+c) * las organisaziuns naziunalas da protecziun da l'ambient, sche ed uschenavant
+ch'ellas han er il dretg da far recurs en chaussas da dretg public tar il Tribunal
 federal.
 Art. 44quater * Tractament da las protestas ed approvaziun dal project
 1
@@ -778,6 +777,12 @@ Conclus
 18-04-2007
 18-04-2007
 18-11-2014
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
 
 Entrada en vigur
 01-07-1981
@@ -806,6 +811,12 @@ Entrada en vigur
 01-01-2008
 01-01-2008
 01-01-2016
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
 
 Element
 relasch
@@ -834,6 +845,12 @@ Art. 44quater al. 3
 Art. 49 al. 1
 Art. 50bis
 Art. 49 al. 2
+Art. 6 al. 3
+Art. 18 al. 1
+Art. 37 al. 1
+Art. 43 al. 1
+Art. 44 al. 3
+Art. 44ter al. 1, c)
 
 Modificaziun
 emprima versiun
@@ -861,6 +878,12 @@ midada
 aboliziun
 midada
 aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
 midada
 
 Publicaziun en la CUL
@@ -879,6 +902,12 @@ Publicaziun en la CUL
 2006, 3330
 2006, 3330
 2014-031
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
 
 15
 
@@ -889,22 +918,28 @@ Element
 relasch
 Art. 6
 Art. 6 al. 3
+Art. 6 al. 3
 Art. 8 al. 2
 Art. 9 al. 3
 Art. 11
 Art. 18
+Art. 18 al. 1
 Art. 36 al. 1
+Art. 37 al. 1
 Art. 38 al. 1
 Art. 38 al. 1, a)
 Art. 38 al. 1, b)
 Art. 39 al. 1
 Art. 43
+Art. 43 al. 1
 Art. 44
 Art. 44
 Art. 44 al. 1
 Art. 44 al. 3
+Art. 44 al. 3
 Art. 44bis
 Art. 44ter
+Art. 44ter al. 1, c)
 Art. 44quater
 Art. 44quater al. 3
 Art. 44quinquies
@@ -919,22 +954,28 @@ Conclus
 05-04-1981
 15-08-1995
 31-08-2006
+14-06-2022
 31-08-2006
 31-08-2006
 31-08-2006
 31-08-2006
+14-06-2022
 31-08-2006
-31-08-2006
-06-06-1993
-06-06-1993
-31-08-2006
-31-08-2006
-06-06-1993
-31-08-2006
-31-08-2006
+14-06-2022
 31-08-2006
 06-06-1993
 06-06-1993
+31-08-2006
+31-08-2006
+14-06-2022
+06-06-1993
+31-08-2006
+31-08-2006
+31-08-2006
+14-06-2022
+06-06-1993
+06-06-1993
+14-06-2022
 06-06-1993
 31-08-2006
 06-06-1993
@@ -947,22 +988,28 @@ Entrada en vigur
 01-07-1981
 01-01-1996
 01-01-2007
+01-01-2025
 01-01-2007
 01-01-2007
 01-01-2007
 01-01-2007
+01-01-2025
 01-01-2007
-01-01-2007
-01-07-1993
-01-07-1993
-01-01-2007
-01-01-2007
-01-07-1993
-01-01-2007
-01-01-2007
+01-01-2025
 01-01-2007
 01-07-1993
 01-07-1993
+01-01-2007
+01-01-2007
+01-01-2025
+01-07-1993
+01-01-2007
+01-01-2007
+01-01-2007
+01-01-2025
+01-07-1993
+01-07-1993
+01-01-2025
 01-07-1993
 01-01-2007
 01-07-1993
@@ -976,6 +1023,7 @@ emprima versiun
 revisiun totala
 midada
 midada
+midada
 integraziun
 revisiun totala
 revisiun totala
@@ -984,13 +1032,18 @@ midada
 midada
 midada
 midada
+midada
+midada
 revisiun totala
+midada
 revisiun totala
 midada dal titel
 midada
 midada
+midada
 integraziun
 integraziun
+midada
 integraziun
 aboliziun
 integraziun
@@ -1002,17 +1055,23 @@ aboliziun
 Publicaziun en la CUL
 1995, 3412
 2006, 3328
+2023-008
 2006, 3328
 2006, 3329
 2006, 3329
 2006, 3329
+2023-008
+2006, 3329
+2023-008
 2006, 3329
 2006, 3329
-2006, 3329
+2006, 3330
+2023-008
 2006, 3330
 2006, 3330
 2006, 3330
-2006, 3330
+2023-008
+2023-008
 2006, 3330
 2014-031
 -
