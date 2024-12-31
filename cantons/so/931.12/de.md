@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "931.12"
 title: "Waldverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/931.12/versions/4689/show_as_json"
+version: "2025-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/931.12/versions/5507/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15429"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Waldverordnung
 
 (WaVSO)
 
-Vom 14.11.1995 (Stand 01.01.2018)
+Vom 14.11.1995 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -426,7 +426,7 @@ beschliesst:
 
 <sup>1</sup> …\*
 
-<sup>2</sup> Das Nettoeigenkapital umfasst die Bilanzpositionen Eigenkapital (Konto Nr. 239) und Spezialfinanzierungen (Konto Nr. 228) vermindert um den aktivierten Fehlbetrag (Konto Nr. 139) und die Vorschüsse für Spezialfinanzierungen (Konto Nr. 128). Vom massgebenden Nettoeigenkapital ausgenommen ist das Nettoeigenkapital der Spezialfinanzierung Wasserversorgung.\*
+<sup>2</sup> Das Nettoeigenkapital umfasst die Bilanzpositionen Eigenkapital (Konto Nr. 29) vermindert um das Nettoeigenkapital der Spezialfinanzierung im Eigenkapital Wasserversorgung (Konto Nr. 29001) und allfälligen Vorfinanzierungen der Spezialfinanzierung Wasserversorgung (Konto Nr. 29301). Vom massgebenden Nettoeigenkapital ausgenommen ist zudem die Neubewertungs- (Konto Nr. 296) und Aufwertungsreserve (Konto Nr. 2950).\*
 
 <sup>3</sup> Die Grundlagen für die Berechnung des Nettoeigenkapitals bildet die Gemeinderechnung eines Basisjahres. Das Basisjahr liegt drei Jahre hinter dem Geltungsjahr.\*
 
@@ -613,6 +613,10 @@ beschliesst:
 
 <sup>2</sup> Betriebspläne öffentlich-rechtlicher Waldeigentümer sind innert fünfJahren seit Inkrafttretung dieser Verordnung nach neuem Recht auszugestalten.
 
+###### § 63<sup>bis</sup>\* Übergangsbestimmung zur Teilrevision vom 4. November 2024
+
+<sup>1</sup> Bei Bürgergemeinden, welche die neue Rechnungslegung als Pilotgemeinden vor dem Jahr 2022 eingeführt haben, werden bei der Berechnung nach § 49 Absatz 2 die Auflösungsbeträge der Neubewertungsreserve zeitgleich mit den anderen Bürgergemeinden rechnerisch einbezogen.
+
 ###### § 64 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung trifft am 1. Januar 1996 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates sowie die Genehmigung der §§ 24 und 28-34 der vorliegenden Verordnung durch den Bund.
@@ -697,6 +701,8 @@ GS 93, 681
 | 20.05.2008 | 01.08.2008 | § 58<sup>bis</sup> | totalrevidiert | - |
 | 20.05.2008 | 01.08.2008 | § 59 | totalrevidiert | - |
 | 26.09.2017 | 01.01.2018 | § 54 Abs. 1, b) | geändert | GS 2017, 46 |
+| 04.11.2024 | 01.01.2025 | § 49 Abs. 2 | geändert | GS 2024, 38 |
+| 04.11.2024 | 01.01.2025 | § 63<sup>bis</sup> | eingefügt | GS 2024, 38 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -748,6 +754,7 @@ GS 93, 681
 | § 49 | 04.03.2003 | 01.01.2003 | Sachüberschrift geändert | - |
 | § 49 Abs. 1 | 04.03.2003 | 01.01.2003 | aufgehoben | - |
 | § 49 Abs. 2 | 04.03.2003 | 01.01.2003 | geändert | - |
+| § 49 Abs. 2 | 04.11.2024 | 01.01.2025 | geändert | GS 2024, 38 |
 | § 49 Abs. 3 | 04.03.2003 | 01.01.2003 | geändert | - |
 | § 50 | 20.05.2008 | 01.08.2008 | Sachüberschrift geändert | - |
 | § 50 Abs. 1<sup>bis</sup> | 04.03.2003 | 01.01.2003 | eingefügt | - |
@@ -770,6 +777,7 @@ GS 93, 681
 | § 58<sup>quinquies</sup> | 04.03.2003 | 01.01.2003 | totalrevidiert | - |
 | § 58<sup>sexies</sup> | 04.03.2003 | 01.01.2003 | totalrevidiert | - |
 | § 59 | 20.05.2008 | 01.08.2008 | totalrevidiert | - |
+| § 63<sup>bis</sup> | 04.11.2024 | 01.01.2025 | eingefügt | GS 2024, 38 |
 
 [^1]: BGS 931.11.
 [^2]: SR 921.0.
