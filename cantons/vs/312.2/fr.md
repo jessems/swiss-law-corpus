@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.2"
 title: "Einführungsgesetz zum Ordnungsbussengesetz"
 lang: "fr"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/312.2/versions/2594/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/312.2/versions/3420/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19746"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application de la loi sur les amendes d'ordre
 
 (LALAO)
 
-du 13.09.2019 (état 01.01.2020)
+du 13.09.2019 (état 01.01.2025)
 
 Le Grand Conseil du canton du Valais
 
@@ -38,7 +38,7 @@ ordonne:
 
 ###### Art. 2 Organes compétents a) Procédure simplifiée
 
-<sup>1</sup> Les organes suivants sont compétents pour percevoir l'amende d'ordre et procéder aux actes prévus par la procédure dite de l'amende d'ordre:
+<sup>1</sup> Les organes suivants sont compétents pour percevoir l'amende d'ordre et procéder aux actes prévus par la procédure dite de l'amende d'ordre: \*
 
 - a) loi fédérale sur la circulation routière du 19 décembre 1958 (LCR): les autorités compétentes selon l'article 15 de la loi d'application de la loi sur la circulation routière du 30 septembre 1987 (LALCR);
 - b) loi fédérale sur les étrangers et l'intégration du 16 décembre 2005 (LEI): la police cantonale et les polices municipales;
@@ -54,7 +54,8 @@ ordonne:
 - l) loi sur les forêts du 4 octobre 1991 (LFo): les gardes forestiers;
 - m) loi sur la chasse et la protection des mammifères et oiseaux sauvages du 20 juin 1986 (LChP): la police cantonale et les polices municipales; les gardes-chasse; les gardes-pêche; les gardes forestiers;
 - n) loi fédérale sur la pêche du 21 juin 1991 (LFSP): la police cantonale et les polices municipales; les gardes-chasse; les gardes-pêche; les gardes forestiers;
-- o) loi fédérale sur le commerce itinérant du 23 mars 2001: la police cantonale et les polices municipales; l'inspecteur de la section commerce, patentes et main-d'œuvre étrangère du service de l'industrie, du commerce et du travail.
+- o) \* loi fédérale sur le commerce itinérant du 23 mars 2001: la police cantonale et les polices municipales; l'inspecteur de la section commerce, patentes et main-d'œuvre étrangère du service de l'industrie, du commerce et du travail;
+- p) \* loi fédérale sur l’interdiction de se dissimuler le visage du 29 septembre 2023 (LIDV): la police cantonale et les polices municipales.
 
 ###### Art. 3 b) Procédure pénale ordinaire
 
@@ -74,9 +75,15 @@ RCV RO/AGS 2019-090, 2019-091
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 13.09.2019 | 01.01.2020 | Acte législatif | première version | RO/AGS 2019-090, 2019-091 |
+| 12.09.2024 | 01.01.2025 | Art. 2 al. 1 | modifié | RO/AGS 2024-137 |
+| 12.09.2024 | 01.01.2025 | Art. 2 al. 1, o) | modifié | RO/AGS 2024-137 |
+| 12.09.2024 | 01.01.2025 | Art. 2 al. 1, p) | introduit | RO/AGS 2024-137 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 13.09.2019 | 01.01.2020 | première version | RO/AGS 2019-090, 2019-091 |
+| Art. 2 al. 1 | 12.09.2024 | 01.01.2025 | modifié | RO/AGS 2024-137 |
+| Art. 2 al. 1, o) | 12.09.2024 | 01.01.2025 | modifié | RO/AGS 2024-137 |
+| Art. 2 al. 1, p) | 12.09.2024 | 01.01.2025 | introduit | RO/AGS 2024-137 |
