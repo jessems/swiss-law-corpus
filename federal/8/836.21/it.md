@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/52"
 title: "Ordinanza del 31 ottobre 2007 sugli assegni familiari (OAFami)"
 short: "OAFami"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2008-52-20240101-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2008-52-20250101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli assegni familiari
 
 (OAFami)
 
-del 31 ottobre 2007 (Stato 1° gennaio 2024)
+del 31 ottobre 2007 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -65,13 +65,13 @@ L’assegno di adozione è versato se:
 
 ###### Art. 4 Figliastri (art. 4 cpv. 1 lett. b LAFam)
 
-- [tab] <sup>1</sup> Un figliastro dà diritto agli assegni familiari se vive in prevalenza nell’economia domestica del patrigno o della matrigna o vi ha vissuto fino alla maggiore età.
+<sup>1</sup> Un figliastro dà diritto agli assegni familiari se vive in prevalenza nell’economia domestica del patrigno o della matrigna o vi ha vissuto fino alla maggiore età.
 
 <sup>2</sup> Sono considerati figliastri anche i figli del partner ai sensi della legge del 18 giugno 2004[^11] sull’unione domestica registrata.
 
 ###### Art. 5 Affiliati (art. 4 cpv. 1 lett. c LAFam)
 
-- [tab] Gli affiliati danno diritto agli assegni familiari se i genitori affilianti si sono assunti gratuitamente e durevolmente le spese di mantenimento e d’educazione conformemente all’articolo 49 capoverso 1 dell’ordinanza del 31 ottobre 1947[^12] sull’assicurazione per la vecchiaia e per i superstiti.
+Gli affiliati danno diritto agli assegni familiari se i genitori affilianti si sono assunti gratuitamente e durevolmente le spese di mantenimento e d’educazione conformemente all’articolo 49 capoverso 1 dell’ordinanza del 31 ottobre 1947[^12] sull’assicurazione per la vecchiaia e per i superstiti.
 
 ###### Art. 6 Fratelli, sorelle e abiatici; assunzione della parte prevalente del mantenimento (art. 4 cpv. 1 lett. d LAFam)
 
@@ -124,24 +124,28 @@ Il diritto agli assegni familiari continua a sussistere anche senza diritto lega
 
 - a. al massimo 16 settimane, in caso di congedo di maternità;
 - b. al massimo 22 settimane complessive, in caso di prolungamento del congedo di maternità in seguito a degenza ospedaliera del neonato;
-- c. al massimo 2 settimane, in caso di congedo di paternità;
+- b<sup>bis</sup>.[^23] al massimo 16 settimane complessive, in caso di prolungamento del congedo di maternità in seguito al decesso dell’altro genitore;
+- b<sup>ter</sup>.[^24] al massimo 24 settimane complessive, in caso di prolungamento del congedo di maternità in seguito a degenza ospedaliera del neonato e al decesso dell’altro genitore;
+- c.[^25] al massimo 2 settimane, in caso di congedo per l’altro genitore;
+- c<sup>bis</sup>.[^26] al massimo 16 settimane complessive, in caso di prolungamento del congedo per l’altro genitore in seguito al decesso della madre;
+- c<sup>ter</sup>.[^27] al massimo 24 settimane complessive, in caso di prolungamento del congedo per l’altro genitore in seguito al decesso della madre e alla degenza ospedaliera del neonato;
 - d. al massimo 14 settimane, in caso di congedo per l’assistenza a un figlio con gravi problemi di salute dovuti a malattia o infortunio;
 - e. al massimo 2 settimane, in caso di congedo di adozione;
-- f. il congedo, in caso di congedo giovanile secondo l’articolo 329*e* capoverso 1 CO.[^23]
+- f. il congedo, in caso di congedo giovanile secondo l’articolo 329*e* capoverso 1 CO.[^28]
 
 <sup>3</sup> Se il salariato decede, gli assegni familiari sono versati ancora per il mese corrente e per i tre mesi successivi.
 
-###### Art. 10a[^24] Durata del diritto dei lavoratori indipendenti agli assegni familiari (art. 13 cpv. 2<sup>bis</sup> LAFam)
+###### Art. 10a[^29] Durata del diritto dei lavoratori indipendenti agli assegni familiari (art. 13 cpv. 2<sup>bis</sup> LAFam)
 
 <sup>1</sup> Il diritto dei lavoratori indipendenti agli assegni familiari nasce il primo giorno del mese in cui inizia l’attività indipendente e si estingue l’ultimo giorno del mese in cui questa cessa.
 
 <sup>2</sup> Per il diritto dei lavoratori indipendenti agli assegni familiari in caso di interruzioni dell’attività lucrativa o di decesso della persona indipendente si applica per analogia l’articolo 10.
 
-###### Art. 10b[^25] Determinazione del reddito in caso di esercizio di più attività lucrative (art. 13 cpv. 3 LAFam)
+###### Art. 10b[^30] Determinazione del reddito in caso di esercizio di più attività lucrative (art. 13 cpv. 3 LAFam)
 
 Se una persona lavora per più datori di lavoro o esercita simultaneamente un’attività lucrativa indipendente e una dipendente, il reddito determinante risulta dalla somma dei redditi.
 
-###### Art. 11 Cassa di compensazione per assegni familiari competente in caso di esercizio di più attività lucrative (art. 13 cpv. 4 lett. b LAFam)[^26]
+###### Art. 11 Cassa di compensazione per assegni familiari competente in caso di esercizio di più attività lucrative (art. 13 cpv. 4 lett. b LAFam)[^31]
 
 <sup>1</sup> Se una persona è impiegata presso più datori di lavoro, è competente la cassa di compensazione per assegni familiari del datore di lavoro che versa il salario più elevato.
 
@@ -150,9 +154,9 @@ Se una persona lavora per più datori di lavoro o esercita simultaneamente un’
 Se una persona esercita simultaneamente un’attività lucrativa indipendente e una dipendente, la cassa di compensazione per assegni familiari del suo datore di lavoro è competente a condizione che:
 
 - a. il contratto di lavoro sia stato concluso per più di sei mesi o a tempo indeterminato; e
-- b. nell’ambito di questo contratto di lavoro sia raggiunto il reddito minimo giusta l’articolo 13 capoverso 3 LAFam.[^27]
+- b. nell’ambito di questo contratto di lavoro sia raggiunto il reddito minimo giusta l’articolo 13 capoverso 3 LAFam.[^32]
 
-<sup>2</sup> L’UFAS[^28] emana direttive sulla determinazione della cassa di compensazione per assegni familiari competente per le persone che esercitano saltuariamente o per brevi periodi più attività lucrative indipendenti o dipendenti.[^29]
+<sup>2</sup> L’UFAS[^33] emana direttive sulla determinazione della cassa di compensazione per assegni familiari competente per le persone che esercitano saltuariamente o per brevi periodi più attività lucrative indipendenti o dipendenti.[^34]
 
 ###### Art. 12 Casse di compensazione per assegni familiari autorizzate (art. 14 LAFam)
 
@@ -176,7 +180,7 @@ Eccedenze derivanti dalla fusione o dallo scioglimento di casse di compensazione
 
 <sup>1</sup> La Cassa federale di compensazione (CFC) gestisce una cassa di compensazione per assegni familiari per l’Amministrazione federale, i tribunali della Confederazione e le aziende federali. Vi possono essere affiliate anche altre istituzioni sottoposte all’alta vigilanza della Confederazione o aventi stretti rapporti con essa.
 
-<sup>2</sup> La cassa di compensazione per assegni familiari della CFC è un fondo speciale della Confederazione ai sensi dell’articolo 52 della legge federale del 7 ottobre 2005[^30] sulle finanze della Confederazione.
+<sup>2</sup> La cassa di compensazione per assegni familiari della CFC è un fondo speciale della Confederazione ai sensi dell’articolo 52 della legge federale del 7 ottobre 2005[^35] sulle finanze della Confederazione.
 
 <sup>3</sup> La Confederazione mette a disposizione della cassa di compensazione per assegni familiari della CFC il personale, i locali e i mezzi d’esercizio necessari contro pagamento di indennità. L’indennizzo alla Confederazione e le altre spese amministrative sono a carico dei datori di lavoro. Questi partecipano anche alla costituzione della riserva di fluttuazione.
 
@@ -186,30 +190,30 @@ Eccedenze derivanti dalla fusione o dallo scioglimento di casse di compensazione
 
 ###### Art. 16 Persone prive di attività lucrativa (art. 19 cpv. 1 LAFam)
 
-Non sono considerati persone prive di attività lucrativa ai sensi della LAFam:[^31]
+Non sono considerati persone prive di attività lucrativa ai sensi della LAFam:[^36]
 
 - a. le persone che percepiscono una rendita di vecchiaia AVS dopo aver raggiunto l’età ordinaria di pensionamento;
-- b.[^32] le persone non separate il cui coniuge percepisce una rendita di vecchiaia AVS;
-- c. le persone i cui contributi all’AVS sono ritenuti pagati conformemente all’articolo 3 capoverso 3 LAVS<sup>[^33]</sup>;
-- d.[^34] i richiedenti l’asilo, gli stranieri ammessi a titolo provvisorio, le persone bisognose di protezione non titolari di un permesso di dimora e le persone colpite da una decisione di allontanamento che hanno diritto al soccorso d’emergenza conformemente all’articolo 82 della legge del 26 giugno 1998[^35] sull’asilo i cui contributi secondo l’articolo 14 capoverso 2<sup>bis</sup> LAVS non sono ancora stati fissati.
+- b.[^37] le persone non separate il cui coniuge percepisce una rendita di vecchiaia AVS;
+- c. le persone i cui contributi all’AVS sono ritenuti pagati conformemente all’articolo 3 capoverso 3 LAVS<sup>[^38]</sup>;
+- d.[^39] i richiedenti l’asilo, gli stranieri ammessi a titolo provvisorio, le persone bisognose di protezione non titolari di un permesso di dimora e le persone colpite da una decisione di allontanamento che hanno diritto al soccorso d’emergenza conformemente all’articolo 82 della legge del 26 giugno 1998[^40] sull’asilo i cui contributi secondo l’articolo 14 capoverso 2<sup>bis</sup> LAVS non sono ancora stati fissati.
 
-###### Art. 16a[^36] Madri disoccupate (art. 19 cpv. 1<sup>ter</sup> LAFam)
+###### Art. 16a[^41] Madri disoccupate (art. 19 cpv. 1<sup>ter</sup> LAFam)
 
-<sup>1</sup> Sono considerate madri disoccupate le donne che al momento della nascita del proprio figlio adempiono le condizioni di cui all’articolo 29 dell’ordinanza del 24 novembre 2004[^37] sulle indennità di perdita di guadagno.
+<sup>1</sup> Sono considerate madri disoccupate le donne che al momento della nascita del proprio figlio adempiono le condizioni di cui all’articolo 29 dell’ordinanza del 24 novembre 2004[^42] sulle indennità di perdita di guadagno.
 
-<sup>2</sup> È considerata indennità di maternità secondo la legge del 25 settembre 1952[^38] sulle indennità di perdita di guadagno (LIPG) anche l’indennità di maternità di durata maggiore prevista dai Cantoni conformemente all'articolo 16*h* LIPG.
+<sup>2</sup> È considerata indennità di maternità secondo la legge del 25 settembre 1952[^43] sulle indennità di perdita di guadagno (LIPG) anche l’indennità di maternità di durata maggiore prevista dai Cantoni conformemente all’articolo 16*h* LIPG.
 
 <sup>3</sup> Il diritto agli assegni familiari per il figlio inizia il primo giorno del mese della sua nascita.
 
 ###### Art. 17 Determinazione del reddito delle persone prive di attività lucrativa (art. 19 cpv. 2 LAFam)
 
-Per la determinazione del reddito delle persone prive di attività lucrativa è determinante il reddito imponibile secondo la legge federale del 14 dicembre 1990[^39] sull’imposta federale diretta.
+Per la determinazione del reddito delle persone prive di attività lucrativa è determinante il reddito imponibile secondo la legge federale del 14 dicembre 1990[^44] sull’imposta federale diretta.
 
 ###### Art. 18 Regolamentazioni cantonali più favorevoli
 
 I Cantoni possono stabilire regolamentazioni più favorevoli per gli aventi diritto.
 
-# Sezione 4a:[^40] Registro degli assegni familiari
+# Sezione 4a:[^45] Registro degli assegni familiari
 
 ###### Art. 18a Contenuto del registro degli assegni familiari
 
@@ -217,7 +221,7 @@ I Cantoni possono stabilire regolamentazioni più favorevoli per gli aventi diri
 
 Il registro degli assegni familiari contiene i seguenti dati:
 
-- a.[^41] numero AVS[^42], cognome, nome, data di nascita, sesso e Stato di domicilio del figlio che dà diritto all’assegno familiare;
+- a.[^46] numero AVS[^47], cognome, nome, data di nascita, sesso e Stato di domicilio del figlio che dà diritto all’assegno familiare;
 - b. numero AVS, cognome, nome, data di nascita e sesso dell’avente diritto;
 - c. la relazione intercorrente tra il figlio e l’avente diritto;
 - d. la situazione occupazionale dell’avente diritto;
@@ -232,13 +236,13 @@ Il registro degli assegni familiari contiene i seguenti dati:
 
 ###### Art. 18b Servizi autorizzati all’accesso
 
-I seguenti servizi sono autorizzati ad accedere al registro degli assegni familiari mediante procedura di richiamo:
+I seguenti servizi sono autorizzati ad accedere in linea al registro degli assegni familiari:[^48]
 
 - a. i servizi di cui all’articolo 21*c* LAFam;
 - b. i servizi svizzeri competenti per il coordinamento degli assegni familiari nelle relazioni internazionali;
 - c. le autorità cantonali che esercitano la vigilanza conformemente all’articolo 17 capoverso 2 LAFam;
-- d. l’UFAS, nell’esercizio delle funzioni di cui all’articolo 27 capoverso 2 LAFam e all’articolo 72 capoverso 1 primo periodo LAVS;
-- e. la Segreteria di Stato dell’economia, nell’esercizio delle funzioni di cui all’articolo 83 capoverso 1 della legge del 25 giugno 1982[^43] sull’assicurazione contro la disoccupazione.
+- d.[^49] l’UFAS, per lo svolgimento dei compiti di cui all’articolo 27 capoverso 2 LAFam e all’articolo 72*a* capoverso 2 lettera c LAVS;;
+- e. la Segreteria di Stato dell’economia, nell’esercizio delle funzioni di cui all’articolo 83 capoverso 1 della legge del 25 giugno 1982[^50] sull’assicurazione contro la disoccupazione.
 
 ###### Art. 18c Eccezioni al pubblico accesso
 
@@ -274,15 +278,15 @@ I seguenti servizi sono autorizzati ad accedere al registro degli assegni famili
 
 <sup>2</sup> In particolare possono formulare proposte di sviluppo e prendere posizione sulle proposte della Confederazione.
 
-###### Art. 18h Protezione dei dati e sicurezza delle informazioni[^44]
+###### Art. 18h Protezione dei dati e sicurezza delle informazioni[^51]
 
 <sup>1</sup>
 
-La protezione dei dati e la sicurezza delle informazioni sono rette:[^45]
+La protezione dei dati e la sicurezza delle informazioni sono rette:[^52]
 
-- a.[^46] dall’ordinanza del 31 agosto 2022<sup>[^47]</sup> sulla protezione dei dati;
-- b.[^48] dall’ordinanza dell’8 novembre 2023[^49] sulla sicurezza delle informazioni;
-- c.[^50] ...
+- a.[^53] dall’ordinanza del 31 agosto 2022<sup>[^54]</sup> sulla protezione dei dati;
+- b.[^55] dall’ordinanza dell’8 novembre 2023[^56] sulla sicurezza delle informazioni;
+- c.[^57] ...
 
 <sup>2</sup> L’Ufficio centrale di compensazione, i servizi di cui all’articolo 21*c* LAFam e i datori di lavoro adottano le misure organizzative e tecniche necessarie a garantire la sicurezza dei dati.
 
@@ -291,6 +295,27 @@ La protezione dei dati e la sicurezza delle informazioni sono rette:[^45]
 <sup>1</sup> I dati del registro degli assegni familiari sono conservati per cinque anni a decorrere dal mese in cui termina il diritto all’assegno familiare; alla scadenza del termine sono sottoposti all’Archivio federale per l’archiviazione.
 
 <sup>2</sup> I dati giudicati privi di valore archivistico dall’Archivio federale sono distrutti.
+
+###### Art. 18j[^58] Accesso al registro degli assegni familiari per altri compiti
+
+<sup>1</sup>
+
+Per lo svolgimento dei compiti relativi alla gestione del sistema d’informazione di cui all’articolo 21*a* LIPG[^59], l’Ufficio centrale di compensazione ha accesso ai seguenti dati:
+
+- a. il numero AVS e la data di nascita del figlio che dà diritto all’assegno familiare;
+- b. il numero AVS dell’avente diritto;
+- c. il tipo di assegno familiare;
+- d. l’inizio e la fine del diritto.
+
+<sup>2</sup>
+
+I servizi cantonali di cui all’articolo 21*e*<sup>bis</sup> LAFam hanno accesso ai seguenti dati:
+
+- a. il numero AVS del figlio che dà diritto all’assegno familiare;
+- b. il numero AVS dell’avente diritto;
+- c. la relazione intercorrente tra il figlio che dà diritto all’assegno familiare e l’avente diritto;
+- d. il tipo di assegno familiare;
+- e. l’inizio e la fine del diritto.
 
 # Sezione 5: Diritto di ricorso delle autorità
 
@@ -304,13 +329,13 @@ La protezione dei dati e la sicurezza delle informazioni sono rette:[^45]
 
 ###### Art. 20
 
-<sup>1</sup> Per gli assegni familiari è allestita una statistica nazionale. Sono prese in considerazione tutte le prestazioni ai sensi della LAFam in favore dei salariati, dei lavoratori indipendenti e delle persone prive di attività lucrativa.[^51]
+<sup>1</sup> Per gli assegni familiari è allestita una statistica nazionale. Sono prese in considerazione tutte le prestazioni ai sensi della LAFam in favore dei salariati, dei lavoratori indipendenti e delle persone prive di attività lucrativa.[^60]
 
 <sup>2</sup>
 
 I dati contenuti nella statistica concernono in particolare:
 
-- a.[^52] le casse di compensazione per assegni familiari, i datori di lavoro e i lavoratori indipendenti affiliati e i redditi soggetti all’obbligo di contribuzione;
+- a.[^61] le casse di compensazione per assegni familiari, i datori di lavoro e i lavoratori indipendenti affiliati e i redditi soggetti all’obbligo di contribuzione;
 - b. il finanziamento degli assegni familiari e delle spese amministrative;
 - c. l’importo delle prestazioni versate;
 - d. gli aventi diritto e i figli.
@@ -319,7 +344,7 @@ I dati contenuti nella statistica concernono in particolare:
 
 # Sezione 7: Disposizioni finali
 
-###### Art. 21[^53] Esecuzione e vigilanza
+###### Art. 21[^62] Esecuzione e vigilanza
 
 <sup>1</sup> L’UFAS ha il compito di eseguire la presente ordinanza, fatti salvi gli articoli 15 e 23 capoverso 2.
 
@@ -335,13 +360,13 @@ La modifica del diritto vigente è disciplinata nell’Allegato.
 
 <sup>2</sup> Entro tre anni dall’entrata in vigore della presente ordinanza, la cassa di compensazione per assegni familiari della CFC rimborsa alla Confederazione le spese per la propria istituzione più un interesse conforme al mercato. La cassa addossa le spese ai datori di lavoro.
 
-###### Art. 23a[^54] Disposizioni transitorie della modifica dell’8 settembre 2010
+###### Art. 23a[^63] Disposizioni transitorie della modifica dell’8 settembre 2010
 
 <sup>1</sup> Il registro degli assegni familiari entra in funzione nel corso del 2011. L’UFAS stabilisce la data d’intesa con l’Ufficio centrale di compensazione e ne informa i servizi di cui all’articolo 21*c*LAFam con almeno due mesi d’anticipo.
 
 <sup>2</sup> Entro il 15 del mese precedente l’entrata in funzione del registro degli assegni familiari i servizi di cui all’articolo 21*c*LAFam comunicano all’Ufficio centrale di compensazione i dati secondo l’articolo 18*a* capoverso 1 per tutti gli assegni familiari versati a partire dalla data d’entrata in funzione del registro.
 
-###### Art. 23b[^55] Disposizione transitoria della modifica del 19 giugno 2020
+###### Art. 23b[^64] Disposizione transitoria della modifica del 19 giugno 2020
 
 La ripartizione degli Stati di domicilio secondo l’articolo 8 capoverso 3 è effettuata la prima volta al momento dell’entrata in vigore della presente modifica.
 
@@ -357,61 +382,70 @@ Allegato
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^56]
+...[^65]
 
 [^1]: RS 836.2
-[^2]: Nuovo testo giusta il n. I dell’O dell’8 set. 2010, in vigore dal 15 ott. 2010 (RU 2010 4495).
-[^3]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
+[^2]: Nuovo testo giusta la cifra I dell’O dell’8 set. 2010, in vigore dal 15 ott. 2010 (RU 2010 4495).
+[^3]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
 [^4]: RS 831.101
 [^5]: RS 830.1
 [^6]: RS 834.11
-[^7]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
+[^7]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
 [^8]: RS 211.221.36
-[^9]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
-[^10]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
+[^9]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
+[^10]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
 [^11]: RS 211.231
 [^12]: RS 831.101
-[^13]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4951).
-[^14]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
+[^13]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4951).
+[^14]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
 [^15]: RS 831.10
-[^16]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
-[^17]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
-[^18]: Introdotto dal n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
-[^19]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2013 (RU 2011 4951).
+[^16]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
+[^17]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
+[^18]: Introdotto dalla cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
+[^19]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2013 (RU 2011 4951).
 [^20]: RS 220
-[^21]: Introdotto dal n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4951).
-[^22]: Introdotto dal n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4951).
-[^23]: Nuovo testo giusta l’all. n. 2 dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
-[^24]: Introdotto dal n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2013 (RU 2011 4951).
-[^25]: Introdotto dal n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2013 (RU 2011 4951).
-[^26]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2013 (RU 2011 4951).
-[^27]: Introdotto dal n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2013 (RU 2011 4951).
-[^28]: Nuova espr. giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779). Di detta mod. é tenuto conto in tutto il presente testo.
-[^29]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2013 (RU 2011 4951).
-[^30]: RS 611.0
-[^31]: Nuovo testo giusta il n. I dell’O del 28 ott. 2009, in vigore dall’8 nov. 2009 (RU 2009 5367).
-[^32]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2013 (RU 2011 4951).
-[^33]: RS 831.10
-[^34]: Introdotta dal n. I dell’O del 28 ott. 2009, in vigore dall’8 nov. 2009 (RU 2009 5367).
-[^35]: RS 142.31
-[^36]: Introdotto dal n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
-[^37]: RS 834.11
-[^38]: RS 834.1
-[^39]: RS 642.11
-[^40]: Introdotta dal n. I dell’O dell’8 set. 2010, in vigore dal 15 ott. 2010 (RU 2010 4495).
-[^41]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
-[^42]: Nuova espr. giusta l’all. n. II 40 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^43]: RS 837.0
-[^44]: Nuovo testo giusta l’all. 2 n. II 40 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
-[^45]: Nuovo testo giusta l’all. 2 n. II 40 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
-[^46]: Nuovo testo giusta l’all. 2 n. II 121 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^47]: RS 235.11
-[^48]: Nuovo testo giusta l’all. 2 n. II 40 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
-[^49]: RS 128.1
-[^50]: Abrogata dall’all. n. 32 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
-[^51]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2013 (RU 2011 4951).
-[^52]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2013 (RU 2011 4951).
-[^53]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
-[^54]: Introdotto dal n. I dell’O dell’8 set. 2010, in vigore dal 15 ott. 2010 (RU 2010 4495).
-[^55]: Introdotto dal n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
-[^56]: Le mod. possono essere consultate alla RU 2008 145.
+[^21]: Introdotto dalla cifra I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4951).
+[^22]: Introdotto dalla cifra I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4951).
+[^23]: Introdotta dall’all. n. 6 dell’O del 20 nov. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno: fase d’introduzione del sistema d’informazione), in vigore dal 1° gen. 2025 (RU 2024 719).
+[^24]: Introdotta dall’all. n. 6 dell’O del 20 nov. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno: fase d’introduzione del sistema d’informazione), in vigore dal 1° gen. 2025 (RU 2024 719).
+[^25]: Nuovo testo giusta l’all. n. 6 dell’O del 20 nov. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno: fase d’introduzione del sistema d’informazione), in vigore dal 1° gen. 2025 (RU 2024 719).
+[^26]: Introdotta dall’all. n. 6 dell’O del 20 nov. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno: fase d’introduzione del sistema d’informazione), in vigore dal 1° gen. 2025 (RU 2024 719).
+[^27]: Introdotta dall’all. n. 6 dell’O del 20 nov. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno: fase d’introduzione del sistema d’informazione), in vigore dal 1° gen. 2025 (RU 2024 719).
+[^28]: Nuovo testo giusta l’all. n. 2 dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^29]: Introdotto dalla cifra I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2013 (RU 2011 4951).
+[^30]: Introdotto dalla cifra I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2013 (RU 2011 4951).
+[^31]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2013 (RU 2011 4951).
+[^32]: Introdotto dalla cifra I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2013 (RU 2011 4951).
+[^33]: Nuova espr. giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779). Di detta mod. é tenuto conto in tutto il presente testo.
+[^34]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2013 (RU 2011 4951).
+[^35]: RS 611.0
+[^36]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2009, in vigore dall’8 nov. 2009 (RU 2009 5367).
+[^37]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2013 (RU 2011 4951).
+[^38]: RS 831.10
+[^39]: Introdotta dalla cifra I dell’O del 28 ott. 2009, in vigore dall’8 nov. 2009 (RU 2009 5367).
+[^40]: RS 142.31
+[^41]: Introdotto dalla cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
+[^42]: RS 834.11
+[^43]: RS 834.1
+[^44]: RS 642.11
+[^45]: Introdotta dalla cifra I dell’O dell’8 set. 2010, in vigore dal 15 ott. 2010 (RU 2010 4495).
+[^46]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
+[^47]: Nuova espr. giusta l’all. cifra II n. 40 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^48]: Nuovo testo giusta l’all. n. 6 dell’O del 20 nov. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno: fase d’introduzione del sistema d’informazione), in vigore dal 1° gen. 2025 (RU 2024 719).
+[^49]: Nuovo testo giusta l’all. n. 6 dell’O del 20 nov. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno: fase d’introduzione del sistema d’informazione), in vigore dal 1° gen. 2025 (RU 2024 719).
+[^50]: RS 837.0
+[^51]: Nuovo testo giusta l’all. 2 cifra II n. 40 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^52]: Nuovo testo giusta l’all. 2 cifra II n. 40 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^53]: Nuovo testo giusta l’all. 2 cifra II n. 121 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^54]: RS 235.11
+[^55]: Nuovo testo giusta l’all. 2 n. II 40 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^56]: RS 128.1
+[^57]: Abrogata dall’all. n. 32 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
+[^58]: Introdotto dall’all. n. 6 dell’O del 20 nov. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno: fase d’introduzione del sistema d’informazione), in vigore dal 1° gen. 2025 (RU 2024 719).
+[^59]: RS 834.1
+[^60]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2013 (RU 2011 4951).
+[^61]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2013 (RU 2011 4951).
+[^62]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
+[^63]: Introdotto dalla cifra I dell’O dell’8 set. 2010, in vigore dal 15 ott. 2010 (RU 2010 4495).
+[^64]: Introdotto dalla cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
+[^65]: Le mod. possono essere consultate alla RU 2008 145.
