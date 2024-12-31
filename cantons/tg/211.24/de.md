@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "211.24"
 title: "Kindes- und Erwachsenenschutzverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/245197/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250284/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18547"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 211.24
 
 Kindes- und Erwachsenenschutzverordnung * (KESV)
-vom 22. Oktober 2012 (Stand 1. Januar 2024)
+vom 22. Oktober 2012 (Stand 1. Januar 2025)
 
 Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a Abs. 2,
 § 16d Abs. 2, § 51 und § 83 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB)1).
@@ -577,8 +577,10 @@ Angeordnete Vertretung
 1 Die Verfahrensleitung der Kindes- und Erwachsenenschutzbehörde prüft von
 Amtes wegen, ob die betroffene Person oder das betroffene Kind im Verfahren vor
 der Behörde eine Vertreterin oder einen Vertreter benötigt.
-2 Wird von Amtes wegen eine Vertretung eingesetzt, richtet sich deren Entschädigung bei Anwältinnen oder Anwälten nach § 13 Abs. 2 der Verordnung über den
-Anwaltstarif in Zivil- und Strafsachen2), bei anderen Personen nach dem Stundenansatz für Beiständinnen und Beistände. Die vorgesehene Entschädigung ist im Ernennungsentscheid zu regeln.
+2 Wird von Amtes wegen eine Vertretung eingesetzt, richtet sich deren Entschädigung bei Anwältinnen oder Anwälten nach § 3 Abs. 1 Ziff. 2, Ziff. 5 und Ziff. 6 des
+Anwaltstarifs in Zivil- und Strafsachen (AnwT)2), bei anderen Personen nach dem
+Stundenansatz für Beiständinnen und Beistände. Die vorgesehene Entschädigung ist
+im Ernennungsentscheid zu regeln. *
 § 41
 Mitwirkungspflicht
 1 Die am Verfahren beteiligten Personen und Dritte sind nach Massgabe von
@@ -1745,6 +1747,8 @@ Element
 § 39a Abs. 1, 29.
 § 39a Abs. 1, 30.
 § 39a Abs. 1, 31.
+§ 40 Abs. 2
+§ 40 Abs. 2
 § 45 Abs. 1
 § 45 Abs. 2
 § 47 Abs. 2
@@ -1753,8 +1757,6 @@ Element
 § 47 Abs. 5
 § 48 Abs. 1
 § 48 Abs. 2
-§ 49 Abs. 3
-§ 50 Abs. 2
 
 40
 
@@ -1899,6 +1901,8 @@ eingefügt
 12.06.2023
 21.03.2023
 21.03.2023
+11.12.2024
+20.01.2025
 21.03.2023
 21.03.2023
 21.04.2016
@@ -1906,13 +1910,13 @@ eingefügt
 21.04.2016
 21.04.2016
 21.03.2023
-21.03.2023
-21.04.2016
 21.03.2023
 
 17.06.2023
 01.04.2023
 01.04.2023
+01.01.2025
+01.01.2025
 01.04.2023
 01.04.2023
 01.06.2016
@@ -1920,27 +1924,27 @@ eingefügt
 01.06.2016
 01.06.2016
 01.04.2023
-01.04.2023
-01.06.2016
 01.04.2023
 
 aufgehoben
 geändert
 eingefügt
 geändert
+geändert
+geändert
 eingefügt
 geändert
 eingefügt
 eingefügt
 eingefügt
 aufgehoben
-geändert
-eingefügt
 geändert
 
 24/2023
 14/2023
 14/2023
+1/2/2025
+4/2025
 14/2023
 14/2023
 20/2016
@@ -1948,8 +1952,6 @@ geändert
 20/2016
 20/2016
 14/2023
-14/2023
-20/2016
 14/2023
 
 211.24
@@ -1957,6 +1959,8 @@ geändert
 KESV
 
 Element
+§ 49 Abs. 3
+§ 50 Abs. 2
 § 51a
 § 52 Abs. 2, 3.
 § 53 Abs. 1
@@ -2001,8 +2005,6 @@ Titel 2.4
 § 84 Abs. 1, 1.
 § 84 Abs. 1, 2.
 § 84 Abs. 1, 3.
-§ 84 Abs. 1, 4.
-§ 84 Abs. 1, 5.
 
 Beschluss
 21.04.2016
@@ -2010,41 +2012,41 @@ Beschluss
 21.04.2016
 21.03.2023
 21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.03.2023
-21.03.2023
-21.03.2023
-26.11.2013
-26.11.2013
-26.11.2013
-26.11.2013
-26.11.2013
-26.11.2013
-26.11.2013
-26.11.2013
-21.03.2023
-21.03.2023
-21.03.2023
-21.03.2023
-21.03.2023
-26.11.2013
-21.03.2023
-21.03.2023
-21.03.2023
-21.03.2023
-21.03.2023
-26.11.2013
-21.03.2023
-21.03.2023
-21.03.2023
-21.03.2023
-21.03.2023
-21.03.2023
 21.03.2023
 21.04.2016
 21.04.2016
+21.04.2016
+21.04.2016
+21.03.2023
+21.03.2023
+21.03.2023
+26.11.2013
+26.11.2013
+26.11.2013
+26.11.2013
+26.11.2013
+26.11.2013
+26.11.2013
+26.11.2013
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+26.11.2013
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+26.11.2013
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
 21.04.2016
 21.04.2016
 21.04.2016
@@ -2058,41 +2060,41 @@ Inkrafttreten
 01.06.2016
 01.04.2023
 01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.04.2023
-01.04.2023
-01.04.2023
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.01.2014
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.01.2014
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
 01.04.2023
 01.06.2016
 01.06.2016
+01.06.2016
+01.06.2016
+01.04.2023
+01.04.2023
+01.04.2023
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.01.2014
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.01.2014
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
 01.06.2016
 01.06.2016
 01.06.2016
@@ -2103,6 +2105,8 @@ Inkrafttreten
 Änderung
 eingefügt
 geändert
+eingefügt
+geändert
 geändert
 aufgehoben
 geändert
@@ -2145,8 +2149,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
 
 Amtsblatt
 20/2016
@@ -2154,41 +2156,41 @@ Amtsblatt
 20/2016
 14/2023
 20/2016
-20/2016
-20/2016
-20/2016
-14/2023
-14/2023
-14/2023
-50/2013
-50/2013
-50/2013
-50/2013
-50/2013
-50/2013
-50/2013
-50/2013
-14/2023
-14/2023
-14/2023
-14/2023
-14/2023
-50/2013
-14/2023
-14/2023
-14/2023
-14/2023
-14/2023
-50/2013
-14/2023
-14/2023
-14/2023
-14/2023
-14/2023
-14/2023
 14/2023
 20/2016
 20/2016
+20/2016
+20/2016
+14/2023
+14/2023
+14/2023
+50/2013
+50/2013
+50/2013
+50/2013
+50/2013
+50/2013
+50/2013
+50/2013
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+50/2013
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+50/2013
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
 20/2016
 20/2016
 20/2016
@@ -2200,6 +2202,8 @@ Amtsblatt
 
 211.24
 Element
+§ 84 Abs. 1, 4.
+§ 84 Abs. 1, 5.
 § 84 Abs. 1, 6.
 § 84 Abs. 1, 7.
 § 85 Abs. 1, 3.
@@ -2240,6 +2244,8 @@ Beschluss
 21.04.2016
 21.04.2016
 21.04.2016
+21.04.2016
+21.04.2016
 26.11.2013
 26.11.2013
 26.11.2013
@@ -2272,6 +2278,8 @@ Inkrafttreten
 01.06.2016
 01.06.2016
 01.06.2016
+01.06.2016
+01.06.2016
 01.01.2014
 01.01.2014
 01.01.2014
@@ -2300,6 +2308,8 @@ Inkrafttreten
 01.04.2023
 
 Änderung
+geändert
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -2332,6 +2342,8 @@ aufgehoben
 aufgehoben
 
 Amtsblatt
+20/2016
+20/2016
 20/2016
 20/2016
 20/2016
