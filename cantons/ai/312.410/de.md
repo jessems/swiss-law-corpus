@@ -3,17 +3,19 @@ jurisdiction: "AI"
 number: "312.410"
 title: "Verordnung zum Bundesgesetz über die Opferhilfe"
 lang: "de"
-version: "2014-12-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/312.410/versions/1451/show_as_json"
+version: "2025-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/312.410/versions/2329/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1560"
 format: "lexwork"
 ---
 
 312.410
 
-Verordnung zum Bundesgesetz über die Opferhilfe
+Verordnung zum Bundesgesetz über die Opferhilfe \*
 
-vom 16.06.2008 (Stand 01.12.2014)
+(VOH)
+
+vom 16.06.2008 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -23,11 +25,11 @@ beschliesst:
 
 ###### Art. 1 Entschädigung und Genugtuung
 
-<sup>1</sup> Gesuche um Ausrichtung einer Entschädigung oder Genugtuung oder eines Vorschusses auf eine Entschädigung im Sinne von Art. 24 OHG werden von der Standeskommission auf Antrag der Staatsanwaltschaft entschieden.
+<sup>1</sup> Gesuche um Ausrichtung einer Entschädigung oder Genugtuung oder eines Vorschusses auf eine Entschädigung im Sinne von Art. 24 des Bundesgesetzes über die Hilfe an Opfer von Straftaten vom 23. März 2007 (OHG) werden von der Standeskommission auf Antrag des Justiz-, Polizei- und Militärdepartements entschieden. \*
 
 ###### Art. 2 Einreichung des Gesuches
 
-<sup>1</sup> Das Gesuch um Ausrichtung von Entschädigung oder Genugtuung ist mit einer Begründung der Staatsanwaltschaft einzureichen.
+<sup>1</sup> Das Gesuch um Ausrichtung von Entschädigung oder Genugtuung ist mit einer Begründung dem Justiz-, Polizei und Militärdepartement einzureichen. \*
 
 ###### Art. 3 Entscheidungsgrundlagen
 
@@ -59,13 +61,19 @@ cGS -
 |---|---|---|---|---|
 | 16.06.2008 | 01.01.2009 | Erlass | Erstfassung | - |
 | 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
+| 02.12.2024 | 01.01.2025 | Erlasstitel | geändert | 2025-6 |
+| 02.12.2024 | 01.01.2025 | Art. 1 Abs. 1 | geändert | 2025-6 |
+| 02.12.2024 | 01.01.2025 | Art. 2 Abs. 1 | geändert | 2025-6 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 16.06.2008 | 01.01.2009 | Erstfassung | - |
+| Erlasstitel | 02.12.2024 | 01.01.2025 | geändert | 2025-6 |
 | Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 1 Abs. 1 | 02.12.2024 | 01.01.2025 | geändert | 2025-6 |
+| Art. 2 Abs. 1 | 02.12.2024 | 01.01.2025 | geändert | 2025-6 |
 
 [^1]: Die Verwendung der männlichen Bezeichnung gilt sinngemäss für beide Geschlechter.
 [^2]: Inkrafttreten: 1. Januar 2011 (BRB vom 31. März 2010).
