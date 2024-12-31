@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "621"
 title: "Steuerverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/237063/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249258/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9794"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 Nr. 621
 Steuerverordnung
 (StV)
-vom 12. Dezember 2000 (Stand 1. Januar 2024)
+vom 12. Dezember 2000 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 6 Absatz 1e, 28 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz 2,
-145 Absatz 4, 192 Absätze 3 und 4, 193 Absatz 2, 194 Absatz 3, 201 Absatz 3, 239 Absatz 1 und 247 des Steuergesetzes (StG) vom 22. November 19991, § 21 Absatz 3 des
-Gesetzes über die Handänderungssteuer vom 28. Juni 19832 und § 31a Absatz 3 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 19613,
+gestützt auf die §§ 6 Absatz 1e, 28 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 72f Absatz 1,
+125 Absatz 2, 145 Absatz 4, 192 Absätze 3 und 4, 193 Absatz 2, 194 Absatz 3, 201 Absatz 3, 239 Absatz 1 und 247 des Steuergesetzes (StG) vom 22. November 19991, § 21
+Absatz 3 des Gesetzes über die Handänderungssteuer vom 28. Juni 19832 und § 31a Absatz 3 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 19613,
 auf Antrag des Finanzdepartementes, *
 beschliesst:
 
@@ -321,11 +321,11 @@ der Steuerperiode oder der Steuerpflicht festgesetzt.
 1
 
 Erfüllen bei getrennter Besteuerung beide Elternteile die Voraussetzungen für den
-Abzug von Kinderbetreuungskosten, kann jeder Elternteil 550 Franken für die eigene
-Betreuung abziehen; der Abzug jedes Elternteils erhöht sich auf höchstens 3050 Franken
-für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem Zusammenhang mit der Erwerbstätigkeit oder der Ausbildung des Elternteils stehen. Eine andere Aufteilung der Drittbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Drittbetreuungskosten beider Elternteile
-zusammen mehr als 5000 Franken, werden die Abzüge der Elternteile im Verhältnis der
-nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt. *
+Abzug von Kinderbetreuungskosten, kann jeder Elternteil 1000 Franken für die eigene
+Betreuung abziehen; der Abzug jedes Elternteils erhöht sich auf höchstens 10 000 Franken für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in
+direktem Zusammenhang mit der Erwerbstätigkeit oder der Ausbildung des Elternteils
+stehen. Eine andere Aufteilung der Drittbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Drittbetreuungskosten beider Elternteile zusammen mehr als 18 000 Franken, werden die Abzüge der Elternteile im Verhältnis
+der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt. *
 
 § 15
 1
@@ -437,6 +437,13 @@ Für die Bemessung des Eigenkapitals ist das Eigenkapital am Bilanzstichtag des 
 2
 
 ... *
+
+§ 24a *
+
+Zusätzlicher Abzug für Forschung und Entwicklung
+Der über den geschäftsmässig begründeten Forschungs- und Entwicklungsaufwand
+hinausgehende Abzug beträgt 0,0 Prozent.
+1
 
 Nr. 621
 
@@ -835,9 +842,55 @@ von 30 Tagen zur Vernehmlassung zuzustellen.
 
 …
 
+2a Gemeindeanteil am Ertrag der Mindestbesteuerung grosser
+Unternehmensgruppen *
+§ 51a *
+
+Zuständigkeit
+Das Departementssekretariat des Finanzdepartementes ist als Dienststelle zuständig für
+die Verteilung des Gemeindeanteils gemäss § 259h StG.
+1
+
+2
+
+Die Lustat Statistik Luzern berechnet unter Beizug von Daten der Dienststelle Steuern
+die Verteilung des Gemeindeanteils auf die Einwohnergemeinden zuhanden des Departementssekretariates des Finanzdepartementes.
+
 16
 
 Nr. 621
+
+3
+
+Die Kosten der Lustat Statistik Luzern für ihre Leistungen nach Absatz 2 werden durch
+den Kanton getragen.
+
+§ 51b * Berechnung der Verteilung des Gemeindeanteils
+1
+
+Massgebend für die Berechnung der Ertragsausfälle nach § 259h Absatz 3 StG ist die
+Differenz der individuellen Steuerbeträge je Einheit, multipliziert mit dem Steuerfuss
+des Jahres vor dem Verteiljahr.
+2
+
+Änderungen des Steuergesetzes, die zwischen dem sechsten bis vierten Jahr vor dem
+Verteiljahr und der Änderung des Steuergesetzes vom 18. März 2024 erfolgt sind, werden bei der Berechnung der Ertragsausfälle mitberücksichtigt.
+3
+
+Die Verteilung des Gemeindeanteils wird aufgrund der neusten amtlichen statistischen
+Grundlagen und Steuerdaten berechnet, die am Stichtag bei der Lustat Statistik Luzern
+verfügbar sind. Dieser Stichtag fällt
+a.
+auf den 30. Juni des Jahres vor dem Verteiljahr, soweit die Verteilung nach Ertragsausfällen und Einwohnerzahl erfolgt,
+b.
+auf den 28. Februar des Jahres vor dem Verteiljahr, soweit die Verteilung nach
+Einwohnerzahl erfolgt.
+
+§ 51c *
+
+Verfahren
+Der Regierungsrat beschliesst jährlich die errechneten Beträge an die Einwohnergemeinden. Die zuständige Behörde informiert die Einwohnergemeinden über diesen Beschluss mittels Gutschriftsanzeige.
+1
 
 3 Schlussbestimmungen
 3.1 Aufhebung und Änderung von Erlassen
@@ -854,17 +907,31 @@ Beschluss über die Milderung der kalten Progression im Steuergesetz vom
 c.
 Beschluss über die Milderung der kalten Progression im Steuergesetz vom
 22. September 199212,
-d.
+1
+
+10
+11
+12
+
+G 1986 161 (SRL Nr. 620a)
+G 1990 508 (SRL Nr. 620b)
+G 1992 298 (SRL Nr. 620c)
+
+Nr. 621
+
+17
+
 Vollzugsverordnung zum Steuergesetz vom 7. April 197513,
-e.
 Verordnung über die Gewährung besonderer Steuererleichterungen gemäss § 95
 des Steuergesetzes vom 13. Februar 196114,
-f.
 Verordnung über die Grundstückgewinnsteuer und die nachträgliche Vermögenssteuer bei der Veräusserung landwirtschaftlicher Grundstücke im Grenzgebiet
 vom 9. September 198615,
-g.
 Verordnung über den zusätzlichen Steuerrückbehalt USA vom 5. Oktober 195316.
-1
+
+d.
+e.
+f.
+g.
 
 § 53
 
@@ -877,11 +944,22 @@ b.
 Verordnung zum Stipendiengesetz vom 4. September 199219,
 c.
 Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsverordnung) vom 24. Juli 196720,
+d.
+Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die
+Erbschaftssteuern vom 22. Juli 190821,
+e.
+Verordnung zum Bundesgesetz über die direkte Bundessteuer vom 6. Dezember
+199422,
+f.
+Verordnung über die Entschädigung im Steuerwesen vom 5. Dezember 199523,
+g.
+Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 199524,
+h.
+Verordnung über die berufliche Vorsorge vom 11. Juni 199625,
+i.
+Sozialhilfeverordnung vom 13. Juli 199026.
 1
 
-10
-11
-12
 13
 14
 15
@@ -891,10 +969,13 @@ Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen
 18
 19
 20
+21
+22
+23
+24
+25
+26
 
-G 1986 161 (SRL Nr. 620a)
-G 1990 508 (SRL Nr. 620b)
-G 1992 298 (SRL Nr. 620c)
 G 1975 58 (SRL Nr. 621)
 V XVI 140 (SRL Nr. 623)
 G 1986 154 (SRL Nr. 647a)
@@ -905,45 +986,6 @@ den Erlassänderungen verzichtet.
 SRL Nr. 210
 SRL Nr. 575a
 SRL Nr. 627
-
-Nr. 621
-d.
-
-17
-
-Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die
-Erbschaftssteuern vom 22. Juli 190821,
-Verordnung zum Bundesgesetz über die direkte Bundessteuer vom 6. Dezember
-199422,
-Verordnung über die Entschädigung im Steuerwesen vom 5. Dezember 199523,
-Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 199524,
-Verordnung über die berufliche Vorsorge vom 11. Juni 199625,
-Sozialhilfeverordnung vom 13. Juli 199026.
-
-e.
-f.
-g.
-h.
-i.
-
-3.2 … *
-§ 54 *
-
-…
-
-3.3 Inkrafttreten
-§ 55
-1
-
-21
-22
-23
-24
-25
-26
-
-Die Verordnung tritt am 1. Januar 2001 in Kraft. Sie ist zu veröffentlichen.
-
 SRL Nr. 631
 SRL Nr. 665
 SRL Nr. 688
@@ -955,9 +997,25 @@ SRL Nr. 892a
 
 Nr. 621
 
+3.2 … *
+§ 54 *
+
+…
+
+3.3 Inkrafttreten
+§ 55
+1
+
+Die Verordnung tritt am 1. Januar 2001 in Kraft. Sie ist zu veröffentlichen.
+
+Nr. 621
+
+19
+
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Ingress
 Ingress
 Ingress
 § 1 Abs. 1
@@ -988,6 +1046,7 @@ Ingress
 § 14b Abs. 1
 § 14b Abs. 1
 § 14b Abs. 1
+§ 14b Abs. 1
 § 19
 § 20
 Titel 1.2.4
@@ -1000,6 +1059,7 @@ Titel 1.2.4
 § 22 Abs. 2
 § 24
 § 24 Abs. 2
+§ 24a
 § 25
 § 26 Abs. 1
 § 26 Abs. 3
@@ -1014,14 +1074,12 @@ Titel 1.2.4
 § 37 Abs. 3
 § 41
 § 41 Abs. 5
-§ 42 Abs. 1
-§ 43 Abs. 3
-§ 49 Abs. 2
 
 Beschlussdatum
 12.12.2000
 18.11.2008
 28.09.2021
+12.11.2024
 28.09.2021
 28.09.2021
 07.12.2004
@@ -1050,6 +1108,7 @@ Beschlussdatum
 14.03.2017
 02.11.2022
 05.09.2023
+12.11.2024
 03.04.2007
 03.04.2007
 07.12.2004
@@ -1062,6 +1121,7 @@ Beschlussdatum
 27.10.2009
 07.12.2004
 18.11.2008
+12.11.2024
 30.04.2013
 30.04.2013
 30.04.2013
@@ -1076,14 +1136,12 @@ Beschlussdatum
 01.12.2006
 30.04.2013
 03.03.2015
-18.12.2018
-30.04.2013
-30.04.2013
 
 Inkrafttreten
 01.01.2001
 01.01.2009
 01.01.2022
+01.01.2025
 01.01.2022
 01.01.2022
 01.01.2005
@@ -1112,6 +1170,7 @@ Inkrafttreten
 01.01.2018
 01.01.2023
 01.01.2024
+01.01.2025
 01.01.2007
 01.01.2007
 01.01.2005
@@ -1124,6 +1183,7 @@ Inkrafttreten
 01.01.2011
 01.01.2005
 01.01.2009
+01.01.2025
 01.07.2013
 01.07.2013
 01.07.2013
@@ -1138,9 +1198,6 @@ Inkrafttreten
 01.01.2007
 01.07.2013
 01.01.2016
-01.01.2019
-01.07.2013
-01.07.2013
 
 Änderung
 Erstfassung
@@ -1150,6 +1207,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -1174,6 +1232,7 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 eingefügt
@@ -1186,6 +1245,7 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -1200,14 +1260,12 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-aufgehoben
-geändert
 
 Fundstelle G
 G 2000 430
 G 2008 409
 G 2021-065
+G 2024-075
 G 2021-065
 G 2021-065
 G 2004 580
@@ -1236,6 +1294,7 @@ G 2017-051
 G 2017-051
 G 2022-062
 K 2023 2658
+G 2024-075
 G 2007 42
 G 2007 42
 G 2004 580
@@ -1248,6 +1307,7 @@ G 2021-065
 G 2009 339
 G 2004 580
 G 2008 409
+G 2024-075
 G 2013 169
 G 2013 169
 G 2013 169
@@ -1262,50 +1322,82 @@ G 2018-103
 G 2006 377
 G 2013 169
 G 2015 89
-G 2018-103
-G 2013 169
-G 2013 169
 
-Nr. 621
+20
 Element
+§ 42 Abs. 1
+§ 43 Abs. 3
+§ 49 Abs. 2
 § 50 Abs. 1
 Titel 2.2
 § 51
+Titel 2a
+§ 51a
+§ 51b
+§ 51c
 Titel 3.2
 § 54
 
-19
+Nr. 621
 Beschlussdatum
+18.12.2018
+30.04.2013
+30.04.2013
 30.04.2013
 06.05.2014
 06.05.2014
+12.11.2024
+12.11.2024
+12.11.2024
+12.11.2024
 03.04.2007
 03.04.2007
 
 Inkrafttreten
+01.01.2019
+01.07.2013
+01.07.2013
 01.07.2013
 09.02.2014
 09.02.2014
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2007
 01.01.2007
 
 Änderung
 geändert
 aufgehoben
+geändert
+geändert
 aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 
 Fundstelle G
+G 2018-103
+G 2013 169
+G 2013 169
 G 2013 169
 G 2014 249
 G 2014 249
+G 2024-075
+G 2024-075
+G 2024-075
+G 2024-075
 G 2007 42
 G 2007 42
-
-20
 
 Nr. 621
+
+21
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1618,21 +1710,35 @@ G 2021-065
 G 2021-065
 G 2021-065
 
-Nr. 621
+22
 Beschlussdatum
 02.11.2022
 02.11.2022
 02.11.2022
 02.11.2022
 05.09.2023
+12.11.2024
+12.11.2024
+12.11.2024
+12.11.2024
+12.11.2024
+12.11.2024
+12.11.2024
 
-21
+Nr. 621
 Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
 01.01.2023
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 § 10 Abs. 3
@@ -1640,6 +1746,13 @@ Element
 § 33 Abs. 2
 § 36
 § 14b Abs. 1
+Ingress
+§ 14b Abs. 1
+§ 24a
+Titel 2a
+§ 51a
+§ 51b
+§ 51c
 
 Änderung
 aufgehoben
@@ -1647,6 +1760,13 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2022-062
@@ -1654,3 +1774,10 @@ G 2022-062
 G 2022-062
 G 2022-062
 K 2023 2658
+G 2024-075
+G 2024-075
+G 2024-075
+G 2024-075
+G 2024-075
+G 2024-075
+G 2024-075
