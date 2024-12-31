@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.14"
 title: "Verordnung über das Corporate Design des Staates Freiburg"
 lang: "de"
-version: "2020-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.14/versions/6505/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.14/versions/8089/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6346"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Corporate Design des Staates Freiburg
 
 (CDV)
 
-vom 06.12.2011 (Fassung in Kraft getreten am 01.05.2020)
+vom 06.12.2011 (Fassung in Kraft getreten am 01.01.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -25,15 +25,22 @@ auf Antrag der Staatskanzlei,
 
 beschliesst:
 
+# 1 Allgemeine Bestimmungen
+
 ###### Art. 1 Gegenstand
 
 <sup>1</sup> Diese Verordnung regelt die Anwendung des Corporate Designs des Staates Freiburg. Dieses hat zum Zweck, die Verwaltungseinheiten und ihre Leistungen einheitlich darzustellen.
+
+<sup>2</sup> Sie regelt auch die Verwendung der Marken «FRIBOURG» und «FREIBURG» mit dem Ziel, das Image des Kantons zu fördern.
 
 ###### Art. 2 Anwendungsbereich – Allgemein
 
 <sup>1</sup> Diese Verordnung gilt für den Staatsrat, die Direktionen und die Staatskanzlei sowie für deren Verwaltungseinheiten.
 
-<sup>2</sup> Sie gilt entsprechend auch für den Grossen Rat und die Gerichtsbehörden, ausser wenn diese ein eigenes Logo benützen.
+<sup>2</sup> Der Grosse Rat und die Gerichtsbehörden:
+
+- a) wenden die Bestimmungen über das Corporate Design des Staates entsprechend an, ausser wenn diese ein eigenes Logo benützen;
+- b) können beschliessen, die Bestimmungen des Abschnitts 3 über die Verwendung der Marken «FRIBOURG» oder «FREIBURG» ganz oder teilweise anzuwenden.
 
 ###### Art. 3 Anwendungsbereich – Ausnahmen
 
@@ -49,9 +56,15 @@ beschliesst:
 - h) das Amt für Strassenverkehr und Schifffahrt;
 - i) die Kantonale Gebäudeversicherung;
 - j) die Nutztierversicherungsanstalt;
-- k) die Pensionskasse des Staatspersonals.
+- k) die Pensionskasse des Staatspersonals;
+- l) die Kantonale Anstalt für die aktive Bodenpolitik;
+- m) das Amt für Sport, nur im Rahmen der Aktivitäten des Campus Schwarzsee/Lac-Noir, der ihm unterstellt ist.
 
 <sup>2</sup> Diese Einheiten sind jedoch verpflichtet, bei den Gegenständen nach Artikel 4 Abs. 2 ihre Zugehörigkeit zum Staat Freiburg auszudrücken, indem sie den Ausdruck «Einheit des Staates Freiburg» oder «Staat Freiburg» in ihr Corporate Design aufnehmen; der Staatsrat kann sie von dieser Pflicht entbinden.
+
+<sup>3</sup> Diese Einheiten können beschliessen, die Bestimmungen des Abschnitts 3 über die Verwendung der Marken «FRIBOURG» und «FREIBURG» ganz oder teilweise anzuwenden. Sie kommen jedoch nicht in den Genuss des Angebots von Werbegegenständen nach Art. 9d Abs. 1.
+
+# 2 Corporate Design des Staates
 
 ###### Art. 4 Grafikcharta
 
@@ -96,6 +109,43 @@ beschliesst:
 
 <sup>1</sup> Unternehmen, die grafische Arbeiten für den Staat ausführen, müssen sich an die Grafikcharta halten. Sie haften, wenn sie gegen diese Vorschrift verstossen.
 
+# 3 Verwendung der Marken «FRIBOURG» und «FREIBURG»
+
+###### Art. 9a Imageförderung des Kantons
+
+<sup>1</sup> Um das Image des Kantons zu fördern, zu seinem Bekanntheitsgrad beizutragen und seine Attraktivität ausserhalb der Kantonsgrenzen zu verstärken, fördert der Staat die Verwendung der Marken «FRIBOURG» und «FREIBURG», die dem Verein Fribourgissima gehören, und der dazugehörigen Logos.
+
+<sup>2</sup> Die Logos der Marken «FRIBOURG» und «FREIBURG» und ihre Abwandlungen werden vom Sekretariat des Vereins Fribourgissima zur Verfügung gestellt.
+
+<sup>3</sup> Für die Umsetzung dieses Abschnitts:
+
+- a) erlässt die Konferenz der Generalsekretäre, wenn nötig, Richtlinien zur Harmonisierung der Praxis;
+- b) können die Direktionen und ihre Einheiten sowie die Dritten nach Artikel 9b die Unterstützung des Vereins Fribourgissima beantragen.
+
+###### Art. 9b Verpflichtung zur Nutzung der Marken bei staatlicher Unterstützung
+
+<sup>1</sup> Die Gewährung einer staatlichen Unterstützung für Projekte oder Aktivitäten, die ausserhalb oder innerhalb des Kantons zu dessen Ausstrahlung in den Bereichen Wirtschaft, Kultur, Sport oder Soziales beitragen, kann davon abhängig gemacht werden, dass bei diesen Projekten oder Aktivitäten die Marken «FRIBOURG» und «FREIBURG» verwendet und hervorgehoben werden.
+
+<sup>2</sup> Erfolgt die Unterstützung in Form einer Subvention, so kann deren Gewährung mit einer Auflage für die Verwendung dieser Marken einhergehen, wenn die Kriterien nach Absatz 1 erfüllt sind.
+
+<sup>3</sup> Das Organ, das über die Unterstützung entscheidet, ist dafür zuständig, zu beurteilen, ob das betreffende Projekt oder die betreffende Aktivität die Kriterien nach Absatz 1 erfüllt und ob die darin festgelegte Massnahme zweckmässig ist; die Richtlinien nach Artikel 9a Abs. 3 bleiben vorbehalten.
+
+<sup>4</sup> Die Verpflichtung, die Marken «FRIBOURG» und «FREIBURG» hervorzuheben, ersetzt für betroffene Dritte nicht den Hinweis auf die staatliche Unterstützung mit den üblichen Mitteln.
+
+###### Art. 9c Verwendung der Marken durch staatliche Organe
+
+<sup>1</sup> Die Direktionen und ihre Verwaltungseinheiten verwenden und heben die Marken «FRIBOURG» und «FREIBURG» bei ihren Aktivitäten hervor, die zur Ausstrahlung des Kantons beitragen, wie z. B. Tage der offenen Tür, Wettbewerbe, Informationsschreiben mit Werbeinhalt oder die Organisation interkantonaler Veranstaltungen.
+
+<sup>2</sup> Die Hervorhebung der Marken «FRIBOURG» und «FREIBURG» ersetzt bei diesen Tätigkeiten die Verwendung des Corporate Design des Staates nicht.
+
+###### Art. 9d Werbeartikel
+
+<sup>1</sup> Die Staatskanzlei erwirbt jedes Jahr Werbeartikel, auf denen die Marken «FRIBOURG» und «FREIBURG» abgebildet sind. Sie kann diese den Direktionen und Verwaltungseinheiten kostenlos und im Rahmen ihres Lagerbestands zur Verfügung stellen.
+
+<sup>2</sup> Die Direktionen und ihre Einheiten können aus ihrem eigenen Budget solche Artikel direkt beim Verein Fribourgissima erwerben.
+
+# 4 Schlussbestimmungen
+
 ###### Art. 10 Frist für die Anwendung
 
 <sup>1</sup> Das Corporate Design wird spätestens am 31. Dezember 2012 in allen Verwaltungseinheiten eingeführt.
@@ -118,7 +168,7 @@ beschliesst:
 
 # ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 
-- [Anhang 1: Logo (Art. 5)](https://bdlf.fr.ch/api/annex_document_dictionaries/1684)
+- [Anhang 1: Logo (Art. 5)](https://bdlf.fr.ch/api/annex_document_dictionaries/7190)
 
 # Änderungstabelle – Nach Beschlussdatum
 
@@ -127,13 +177,43 @@ beschliesst:
 | 06.12.2011 | Erlass | Grunderlass | 01.01.2012 | 2011_140 |
 | 16.06.2015 | Art. 3 | geändert | 01.07.2015 | 2015_055 |
 | 28.04.2020 | Art. 3 Abs. 1, e) | geändert | 01.05.2020 | 2020_046 |
+| 03.12.2024 | Abschnitt 1 | eingefügt | 01.01.2025 | 2024_101 |
+| 03.12.2024 | Art. 1 Abs. 2 | eingefügt | 01.01.2025 | 2024_101 |
+| 03.12.2024 | Art. 2 Abs. 2 | geändert | 01.01.2025 | 2024_101 |
+| 03.12.2024 | Art. 2 Abs. 2, a) | eingefügt | 01.01.2025 | 2024_101 |
+| 03.12.2024 | Art. 2 Abs. 2, b) | eingefügt | 01.01.2025 | 2024_101 |
+| 03.12.2024 | Art. 3 Abs. 1, l) | eingefügt | 01.01.2025 | 2024_101 |
+| 03.12.2024 | Art. 3 Abs. 1, m) | eingefügt | 01.01.2025 | 2024_101 |
+| 03.12.2024 | Art. 3 Abs. 3 | eingefügt | 01.01.2025 | 2024_101 |
+| 03.12.2024 | Abschnitt 2 | eingefügt | 01.01.2025 | 2024_101 |
+| 03.12.2024 | Abschnitt 3 | eingefügt | 01.01.2025 | 2024_101 |
+| 03.12.2024 | Art. 9a | eingefügt | 01.01.2025 | 2024_101 |
+| 03.12.2024 | Art. 9b | eingefügt | 01.01.2025 | 2024_101 |
+| 03.12.2024 | Art. 9c | eingefügt | 01.01.2025 | 2024_101 |
+| 03.12.2024 | Art. 9d | eingefügt | 01.01.2025 | 2024_101 |
+| 03.12.2024 | Abschnitt 4 | eingefügt | 01.01.2025 | 2024_101 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 06.12.2011 | 01.01.2012 | 2011_140 |
+| Abschnitt 1 | eingefügt | 03.12.2024 | 01.01.2025 | 2024_101 |
+| Art. 1 Abs. 2 | eingefügt | 03.12.2024 | 01.01.2025 | 2024_101 |
+| Art. 2 Abs. 2 | geändert | 03.12.2024 | 01.01.2025 | 2024_101 |
+| Art. 2 Abs. 2, a) | eingefügt | 03.12.2024 | 01.01.2025 | 2024_101 |
+| Art. 2 Abs. 2, b) | eingefügt | 03.12.2024 | 01.01.2025 | 2024_101 |
 | Art. 3 | geändert | 16.06.2015 | 01.07.2015 | 2015_055 |
 | Art. 3 Abs. 1, e) | geändert | 28.04.2020 | 01.05.2020 | 2020_046 |
+| Art. 3 Abs. 1, l) | eingefügt | 03.12.2024 | 01.01.2025 | 2024_101 |
+| Art. 3 Abs. 1, m) | eingefügt | 03.12.2024 | 01.01.2025 | 2024_101 |
+| Art. 3 Abs. 3 | eingefügt | 03.12.2024 | 01.01.2025 | 2024_101 |
+| Abschnitt 2 | eingefügt | 03.12.2024 | 01.01.2025 | 2024_101 |
+| Abschnitt 3 | eingefügt | 03.12.2024 | 01.01.2025 | 2024_101 |
+| Art. 9a | eingefügt | 03.12.2024 | 01.01.2025 | 2024_101 |
+| Art. 9b | eingefügt | 03.12.2024 | 01.01.2025 | 2024_101 |
+| Art. 9c | eingefügt | 03.12.2024 | 01.01.2025 | 2024_101 |
+| Art. 9d | eingefügt | 03.12.2024 | 01.01.2025 | 2024_101 |
+| Abschnitt 4 | eingefügt | 03.12.2024 | 01.01.2025 | 2024_101 |
 
 [^1]: Grafische Darstellung: siehe Anhang 1.
