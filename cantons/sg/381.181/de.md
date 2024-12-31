@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2024-10-01"
-source: "https://www.lexfind.ch/tolv/247271/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250303/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Pflegeheimliste
-vom 20. Dezember 2011 (Stand 1. Oktober 2024)
+vom 20. Dezember 2011 (Stand 1. Januar 2025)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -120,9 +120,11 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -176,6 +178,7 @@ nGS-Fundstelle
 2023-073
 2024-007
 2024-032
+2024-053
 
 Erlassdatum
 20.12.2011
@@ -204,6 +207,7 @@ Erlassdatum
 29.11.2023
 05.03.2024
 03.09.2024
+26.11.2024
 
 Vollzugsbeginn
 01.01.2012
@@ -232,10 +236,10 @@ Vollzugsbeginn
 01.01.2024
 01.04.2024
 01.10.2024
+01.01.2025
 
 Änderungstyp
 Grunderlass
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -253,7 +257,6 @@ nGS-Fundstelle
 2016-066
 2017-026
 2017-048
-2017-065
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -265,7 +268,6 @@ Erlassdatum
 05.04.2016
 10.01.2017
 20.06.2017
-12.09.2017
 
 Vollzugsbeginn
 01.01.2012
@@ -276,11 +278,9 @@ Vollzugsbeginn
 01.05.2016
 01.02.2017
 01.07.2017
-01.10.2017
 
 Bestimmung
 Erlass
-Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -293,6 +293,7 @@ Anhang 1
 
 381.181
 Erlassdatum
+12.09.2017
 12.12.2017
 06.03.2018
 14.08.2018
@@ -310,10 +311,12 @@ Erlassdatum
 29.11.2023
 05.03.2024
 03.09.2024
+26.11.2024
 
 4
 
 Vollzugsbeginn
+01.10.2017
 01.02.2018
 01.04.2018
 01.10.2018
@@ -331,8 +334,11 @@ Vollzugsbeginn
 01.01.2024
 01.04.2024
 01.10.2024
+01.01.2025
 
 Bestimmung
+Anhang 1
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -369,8 +375,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2017-065
 2018-023
 2018-035
 2018-066
@@ -388,6 +397,7 @@ nGS-Fundstelle
 2023-073
 2024-007
 2024-032
+2024-053
 
 381.181
 Anhang
@@ -883,34 +893,45 @@ Nr.
 Name der Einrichtung
 
 5 Wahlkreis Sarganserland
-5.01
+5.011
 Altersheim Allmend
-5.0210
+5.022
 Alterszentrum Kirchbünte
-5.03 1
+5.03 3
 …
-5.04 9
+5.04 4
 …
-5.053
+5.055
 Collina
-5.06
+5.061
 Altersheim Monteluna
-5.074
+5.076
 Alterszentrum Castelsriet
 5.08
 Alters- und Pflegeheim RIVA
-5.095
+5.097
 Haus am Bach, Alters- und Pflegeheim
 Vilters-Wangs
-5.10 6
+5.10 8
 …
-5.117
+5.119
 Novellas Generationenhaus
 …
-5.128
-2
+5.1210
+9
 5.13
 Tertianum Blumenaupark
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
 
 Standort
 
@@ -920,7 +941,7 @@ Bad Ragaz
 Flums
 …
 
-52
+51
 62
 …
 
@@ -930,7 +951,7 @@ Sargans
 Walenstadt
 
 120
-18
+23
 49
 60
 
@@ -946,24 +967,16 @@ Unterterzen
 …
 64
 
-1
+Geändert durch XXVIII. Nachtrag vom 26. November 2024, nGS 2024-053.
+Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 Aufgehoben durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
-2
-Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
-3
-Geändert durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
-4
-Geändert durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
-5
-Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
-6	Aufgehoben durch V. Nachtrag vom 27. Januar 2015, nGS 2015-048.
-7
-Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
-8
-Aufgehoben durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
-9
 Aufgehoben durch XXI. Nachtrag vom 13. September 2022, nGS 2022-051.
-10 Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
+Geändert durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
+Geändert durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
+Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
+Aufgehoben durch V. Nachtrag vom 27. Januar 2015, nGS 2015-048.
+Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
+Aufgehoben durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
 
 381.181
 Nr.
@@ -977,7 +990,7 @@ Alters- und Pflegeheim Aeschen
 Alters- und Pflegeheim Tschächli
 6.02 1
 6.03 2
-Pflegezentren Eschenbach «Mürtschen»
+Pflegezentrum Eschenbach
 6.043
 …
 6.054
@@ -1000,21 +1013,21 @@ RaJoVita Pflegezentrum Meienberg
 Wohn- und Pflegezentrum Kreuzstift
 6.149
 Pension Obersee
-6.154
-Pflegezentren Eschenbach «Berg»
+6.1510
+…
 6.16
 Altersheim Städtli
-6.1710
+6.1711
 …
 6.18 9
 Tertianum Wismetpark
-6.192
+6.1912
 Wohnheim St.Josef
-6.2011
+6.2013
 Tertianum Park Ramendingen
-6.2112
+6.2114
 Stiftung Balm
-6.2213
+6.2215
 Porthof AG
 
 1
@@ -1030,6 +1043,8 @@ Porthof AG
 11
 12
 13
+14
+15
 
 Standort
 
@@ -1047,7 +1062,7 @@ Rapperswil-Jona
 …
 Schänis
 Schmerikon
-St.Gallenkappel
+…
 Uznach
 …
 Weesen
@@ -1057,7 +1072,7 @@ Jona
 Rapperswil-Jona
 
 Geändert durch XXIV. Nachtrag vom 29. August 2023, nGS 2023-058.
-Geändert durch XXIII. Nachtrag vom 30. Mai 2023, nGS 2023-041.
+Geändert durch XXVIII. Nachtrag vom 26. November 2024, nGS 2024-053.
 Aufgehoben durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
 Geändert durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
@@ -1065,7 +1080,9 @@ Aufgehoben durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
 Aufgehoben durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
 Geändert durch XXVII. Nachtrag vom 3. September 2024, nGS 2024-032.
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
+Aufgehoben durch XXVIII. Nachtrag vom 26. November 2024, nGS 2024-053.
 Aufgehoben durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
+Geändert durch XXIII. Nachtrag vom 30. Mai 2023, nGS 2023-041.
 Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
 Eingefügt durch XVIII. Nachtrag vom 25. Mai 2021, nGS 2021-044.
 Eingefügt durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
@@ -1074,7 +1091,7 @@ Plätze
 
 22
 26
-45
+80
 …
 64
 28
@@ -1086,7 +1103,7 @@ Plätze
 …
 85
 57
-32
+…
 32
 …
 43
@@ -1106,32 +1123,32 @@ Name der Einrichtung
 Im Horb, Wohnen im Alter
 7.022
 Liebenau Neckertal
-7.03
+7.033
 Seniorenzentrum Solino
 7.042
 Seniorenzentrum Wier
-7.05 3
+7.05 4
 Tertianum Rosenau
 7.06
 Sonnegrund, Haus für Betagte
-7.07 4
+7.07 5
 Pflegeheim Rosengarten
-7.08 5
+7.08 6
 …
-7.09 6
+7.09 7
 Alters- und Pflegeheim Hofwis
-7.10 7
+7.10 8
 Alterszentrum Churfirsten
-7.118
+7.119
 7.12 2
 
 …
 Liebenau Dorfplatz
 
-7.139
-7.144
-7.1510
-7.1611
+7.1310
+7.145
+7.1511
+7.1612
 
 …
 Alters- und Pflegeheim Risi
@@ -1149,6 +1166,7 @@ Johanneum
 9
 10
 11
+12
 
 Standort
 
@@ -1171,6 +1189,7 @@ Neu St.Johann
 
 Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
+Geändert durch XXVIII. Nachtrag vom 26. November 2024, nGS 2024-053.
 Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
 Aufgehoben durch Nachtrag vom 22. Januar 2013, nGS 48-62.
@@ -1185,7 +1204,7 @@ Plätze
 
 35
 68
-103
+110
 118
 75
 80
@@ -1213,33 +1232,35 @@ Tertianum Steinegg und Feldegg
 Wohn- und Pflegeheim Flawil
 8.033
 Seniorenzentrum Uzwil
-8.049
+8.044
 …
-8.054
+8.055
 Betreuungs- und Pflegezentrum
 Wolfgang
-8.06 5
+8.06 6
 Tertianum Christa
-8.074
+8.075
 Alters- und Pflegeheim Rosengarten,
 Thurvita AG
 8.08 1
 Dörfli Seniorenwohnsitz AG
-8.094
+8.095
 Alterszentrum Sonnenhof, Thurvita AG
-8.104
+8.105
 Pflegezentrum Fürstenau, Thurvita AG
 8.113
 Wohnheim Eggfeld
-8.126
+8.127
 …
-8.134
+8.135
 Pflegewohnung Bergholzstrasse,
 Thurvita AG
-8.14 7
+8.14 8
 Wohn- und Pflegeheim Lindenbaum
-8.158
+8.159
 Casa Solaris
+8.1610
+Stiftung Heimstätten Wil
 
 1
 2
@@ -1250,6 +1271,7 @@ Casa Solaris
 7
 8
 9
+10
 
 Standort
 
@@ -1267,38 +1289,41 @@ Niederuzwil
 
 Oberuzwil
 Oberuzwil
-Rossrüti
 
 54
 34
-18
 
+Rossrüti
 Schwarzenbach
 Wil
 Wil
 Wil
 …
-Wil
 
+18
 30
 106
 84
 81
 …
-15
 
+Wil
 Züberwangen
 Niederuzwil
+Wil
 
+15
 46
 40
+18
 
 Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
 Geändert durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
 Geändert durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
+Aufgehoben durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Aufgehoben durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
 Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
 Eingefügt durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
-Aufgehoben durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
+Eingefügt durch XXVIII. Nachtrag vom 26. November 2024, nGS 2024-053.
