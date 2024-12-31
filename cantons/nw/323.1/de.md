@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "323.1"
 title: "Gesetz über die Aktenführung und die Archivierung"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/323.1/versions/865/show_as_json"
+version: "2025-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/323.1/versions/1323/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12772"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Aktenführung und die Archivierung \*
 
 (Archivierungsgesetz, ArchG)
 
-vom 17.12.2008 (Stand 01.01.2021)
+vom 17.12.2008 (Stand 01.01.2025)
 
 Der Landrat von Nidwalden,
 
@@ -173,9 +173,9 @@ beschliesst:
 
 ###### Art. 20 Einsichtsrecht
 
-<sup>1</sup> Das Archivgut ist nach Ablauf der Schutzfrist für die Öffentlichkeit frei zugänglich.
+<sup>1</sup> Die Organe können Archivgut, das sie oder ihre Rechtsvorgängerinnen und Rechtsvorgänger abgeliefert haben, jederzeit einsehen, wenn dies zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist oder im Interesse einer betroffenen Person liegt. \*
 
-<sup>2</sup> Die Organe können Archivgut, das sie oder ihre Rechtsvorgänger abgeliefert haben, jederzeit einsehen, wenn dies zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist oder im Interesse einer betroffenen Person liegt.
+<sup>2</sup> Die Archive machen das Archivgut und die dazugehörenden Verzeichnungsdaten nach dem Ablauf der massgebenden Schutzfrist für die Öffentlichkeit frei zugänglich. Dieser Zugang kann auch im Internet gewährt werden, wenn mit geeigneten Massnahmen der automatisierte Bezug von Personendaten verhindert wird. \*
 
 ###### Art. 21 Beschränkung des Einsichtsrechts
 
@@ -317,6 +317,8 @@ A 2008, 2545, A 2009, 355
 | 27.05.2015 | 01.01.2016 | Erlasstitel | geändert | A 2015, 881, 1338 |
 | 27.05.2015 | 01.01.2016 | Art. 31 | aufgehoben | A 2015, 881, 1338 |
 | 24.06.2020 | 01.01.2021 | Art. 29 Abs. 3, 9. | geändert | A 2020, 1384, 1846 |
+| 30.08.2023 | 01.01.2025 | Art. 20 Abs. 1 | geändert | 2024-041 |
+| 30.08.2023 | 01.01.2025 | Art. 20 Abs. 2 | geändert | 2024-041 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -324,6 +326,8 @@ A 2008, 2545, A 2009, 355
 |---|---|---|---|---|
 | Erlass | 17.12.2008 | 01.05.2009 | Erstfassung | A 2008, 2545, A 2009, 355 |
 | Erlasstitel | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
+| Art. 20 Abs. 1 | 30.08.2023 | 01.01.2025 | geändert | 2024-041 |
+| Art. 20 Abs. 2 | 30.08.2023 | 01.01.2025 | geändert | 2024-041 |
 | Art. 29 Abs. 3, 9. | 24.06.2020 | 01.01.2021 | geändert | A 2020, 1384, 1846 |
 | Art. 31 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
 
