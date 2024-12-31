@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.05"
 title: "Gesetz über die zentralen Personendatensammlungen"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/245331/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253761/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23212"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die zentralen Personendatensammlungen
 (Personendatensammlungsgesetz, PDSG)
-vom 10.03.2020 (Stand 01.04.2023)
+vom 10.03.2020 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf die Artikel 8 Absätze 2 bis 4, Artikel 10 Absatz 1, Artikel 12 Absatz
@@ -27,8 +27,7 @@ auf Antrag des Regierungsrates
 beschliesst:
 
 1 Allgemeine Bestimmungen
-Art. 1
-Zweck
+Art. 1 Zweck
 1
 Dieses Gesetz bezweckt
 a
@@ -44,8 +43,7 @@ die Harmonisierung der Personendaten.
 2
 Es dient damit als Grundlage für die elektronische Verwaltungsführung im
 Rahmen der gesetzlichen Aufgabenerfüllung der Behörden des Kantons.
-Art. 2
-Geltungsbereich
+Art. 2 Geltungsbereich
 1
 Dieses Gesetz gilt für die Behörden nach Artikel 2 Absatz 6 des Datenschutzgesetzes vom 19. Februar 1986 (KDSG)3).
 1)
@@ -62,8 +60,7 @@ BSG 152.04
 
 2
 
-Art. 3
-Gegenstand
+Art. 3 Gegenstand
 1
 Dieses Gesetz regelt
 a
@@ -73,8 +70,7 @@ die Bearbeitung der Daten von natürlichen oder juristischen Personen in
 zentralen Personendatensammlungen,
 die Umsetzung des RHG.
 
-Art. 4
-Begriffe
+Art. 4 Begriffe
 1
 In diesem Gesetz bedeuten
 a
@@ -106,8 +102,7 @@ Abrufverfahren: Datenbezug aus zentralen Personendatensammlungen
 mittels Internet-Zugriff;
 Meldeverfahren: Datenbekanntgabe mittels Meldung über die zentrale Informatik- und Kommunikationsplattform des Bundes (Sedex).
 
-Art. 5
-Grundsätze
+Art. 5 Grundsätze
 1
 Der Kanton führt zentrale Personendatensammlungen, die den Behörden zur
 Erfüllung ihrer gesetzlichen Aufgaben zur Verfügung stehen.
@@ -133,13 +128,11 @@ schützenswerte Personendaten bearbeiten. Der Anhang 1 legt die einzelnen
 Daten, Datenkategorien und Funktionalitäten fest und ordnet diese den betreffenden Gesetzen zu.
 
 2 Inhalt, Organisation und Zugriff
-Art. 6
-Inhalt
+Art. 6 Inhalt
 1
 Eine zentrale Personendatensammlung verfügt über ein Basisprofil und über
 so viele Standardprofile und Funktionalitäten wie nötig.
-Art. 7
-Organisation
+Art. 7 Organisation
 1
 Der Regierungsrat bezeichnet die zentralen Personendatensammlungen
 durch Verordnung und regelt dabei
@@ -182,8 +175,7 @@ die besonderen Anforderungen an die Informationssicherheit und den Datenschutz;
 die weiteren technischen, organisatorischen und finanziellen Einzelheiten;
 allfällige Einschränkungen für die Bearbeitung von Personendatensammlungen.
 
-Art. 8
-Berechtigungen für den Zugriff
+Art. 8 Berechtigungen für den Zugriff
 1
 Der Regierungsrat regelt durch Verordnung die Berechtigung für den Zugriff
 auf zentrale Personendatensammlungen.
@@ -202,8 +194,7 @@ dem Gesetz vom 21. März 2018 über die bernischen Landeskirchen
 (Landeskirchengesetz, LKG)6) die Zugriffsrechte ihrer unterstellten Organisationseinheiten sowie beaufsichtigten anderen Trägerinnen und Trägern
 öffentlicher Aufgaben durch Verordnung regeln.
 
-Art. 9
-Voraussetzungen für den Zugriff
+Art. 9 Voraussetzungen für den Zugriff
 1
 Wer Berechtigungsregeln nach Artikel 8 erlässt,
 a
@@ -214,8 +205,7 @@ für die Datenbearbeitung eine ausreichende gesetzliche Grundlage nach
 Massgabe der Datenschutzgesetzgebung besteht;
 stellt sicher, dass die berechtigten Behörden nur über diejenigen Personendaten, Funktionalitäten und Zugriffsrechte verfügen, die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen, und Gewähr für die Einhaltung der Informationssicherheits- und Datenschutzvorschriften bieten.
 
-Art. 10
-Zugriff auf Basisprofile
+Art. 10 Zugriff auf Basisprofile
 1
 Der Regierungsrat kann vorsehen, dass Basisprofile allen Behörden zur Verfügung stehen, die diese Personendaten zur Erfüllung der gesetzlichen Aufgaben benötigen.
 5)
@@ -228,8 +218,7 @@ BSG 410.11
 
 152.05
 
-Art. 11
-Prüfung, Anwendung und Publikation der Berechtigungsregeln
+Art. 11 Prüfung, Anwendung und Publikation der Berechtigungsregeln
 1
 Wer Berechtigungsregeln nach Artikel 8 erlässt, legt sie vorgängig der zuständigen Datenschutzaufsichtsstelle zur Stellungnahme vor (Art. 34 Abs. 1 Bst. k
 KDSG). Die Stellungnahme kann in der Form eines begründeten Antrags erfolgen (Art. 35 Abs. 3 KDSG).
@@ -252,8 +241,7 @@ Der Regierungsrat kann für den Kanton eine eigene Identifikationsnummer für
 natürliche und juristische Personen durch Verordnung vorsehen.
 
 4 Datenverantwortung, Informationssicherheit und Datenschutz
-Art. 13
-Datenverantwortung
+Art. 13 Datenverantwortung
 1
 Die Behörde, die nach der besonderen Gesetzgebung für die Erfassung und
 Aktualisierung von Personendaten zuständig ist, verantwortet die Richtigkeit
@@ -268,23 +256,20 @@ Person direkt und auf elektronischem Weg ausgeübt werden kann.
 
 6
 
-Art. 14
-Informationssicherheit und Datenschutz
+Art. 14 Informationssicherheit und Datenschutz
 1
 Jede Behörde, die eine zentrale Personendatensammlung betreibt, auf eine
 solche zugreift oder deren Personendaten in anderer Weise bearbeitet, ist in
 ihrem Herrschaftsbereich für die Informationssicherheit und den Datenschutz
 nach Massgabe der Datenschutz- und besonderen Gesetzgebung verantwortlich.
-Art. 15
-Sperren und Einschränkungen der Datenbekanntgabe
+Art. 15 Sperren und Einschränkungen der Datenbekanntgabe
 1
 Auskunfts- und Adresssperren nach Artikel 13 KDSG sowie Einschränkungen
 der Datenbekanntgabe nach Artikel 14 KDSG sind in den zentralen Personendatensammlungen umzusetzen.
 2
 
 Die betroffene Person kann Sperren oder Einschränkungen der Datenbekanntgabe bei der zuständigen Behörde vornehmen oder löschen lassen.
-Art. 16
-Datenvernichtung
+Art. 16 Datenvernichtung
 1
 Personendaten, die gemäss Feststellung der verantwortlichen Behörde nach Artikel 13 nicht mehr in den zentralen Personendatensammlungen geführt werden dürfen, sind nach den Fristen der besonderen Gesetzgebung und
 den Verordnungen des Regierungsrates zur entsprechenden zentralen Personendatensammlung zu vernichten.
@@ -308,8 +293,7 @@ die Personendaten auch kommerziell genutzt werden.
 152.05
 
 6 Registerwesen
-Art. 18
-Elektronische Registerführung
+Art. 18 Elektronische Registerführung
 1
 Der Kanton betreibt eine zentrale Personendatensammlung zur Erfüllung der
 Aufgaben gemäss dem RHG sowie dem Gesetz vom 12. September 1985 über
@@ -333,16 +317,14 @@ f
 Funktionalitäten nach Artikel 7 Absatz 1 Buchstabe h.
 3
 Sie dient den Behörden auch für ihre weitere Erfüllung gesetzlicher Aufgaben.
-Art. 19
-Einwohnerregister
+Art. 19 Einwohnerregister
 1
 Die Gemeinden führen das Einwohnerregister einschliesslich der Fremdenkontrolle sowie das Stimmregister elektronisch.
 2
 
 Der Regierungsrat kann hierfür durch Verordnung den Gemeinden Hard- und
 Software zur Verfügung stellen lassen oder vorsehen, dass sie bei der Registerführung technisch oder finanziell unterstützt werden.
-Art. 20
-Datenlieferung durch die Gemeinden
+Art. 20 Datenlieferung durch die Gemeinden
 1
 Die Gemeinden übermitteln die Personendaten ihrer Einwohnerregister laufend an die zentrale Personendatensammlung nach Artikel 18 Absatz 1.
 2
@@ -363,8 +345,7 @@ SR 312.0
 
 8
 
-Art. 21
-Datenlieferung durch den Kanton
+Art. 21 Datenlieferung durch den Kanton
 1
 Die vom Regierungsrat bezeichnete Behörde stellt sicher, dass die von der
 Bundesgesetzgebung bestimmten Personendaten an die zuständige Bundesbehörde übermittelt werden.
@@ -372,8 +353,7 @@ Bundesgesetzgebung bestimmten Personendaten an die zuständige Bundesbehörde ü
 
 Der Regierungsrat regelt die technischen, organisatorischen und finanziellen
 Einzelheiten durch Verordnung.
-Art. 22
-Meldung einer Person
+Art. 22 Meldung einer Person
 1
 Wenn eine Person bei der Einwohnerkontrolle sie betreffende Daten ändern
 lässt, muss sie diese Änderung den kantonalen Behörden, die auf die entsprechenden Personendatensammlungen zugreifen können, nicht mehr melden.
@@ -384,8 +364,7 @@ Die Einwohnerkontrolle teilt der betroffenen Person mit, welche Meldepflichten m
 3
 
 Erhalten zuständige Behörden Kenntnis von einem meldepflichtigen Sachverhalt, fordern sie die betroffene Person mit angemessener Nachfrist zur Meldung auf.
-Art. 23
-Datenvernichtung
+Art. 23 Datenvernichtung
 1
 Personendaten, die gemäss Meldung der Gemeinde nicht mehr in den von
 der Meldepflicht betroffenen Registern geführt werden müssen, werden von der
@@ -393,16 +372,14 @@ verantwortlichen Organisationseinheit spätestens fünf Jahre nach der Meldung
 der Gemeinde vernichtet.
 
 7 Übergangs- und Schlussbestimmungen
-Art. 24
-Konkurrenz- und Übergangsbestimmung
+Art. 24 Konkurrenz- und Übergangsbestimmung
 1
 Artikel 5 Absatz 4 inklusive Anhang 1 geht abweichenden Bestimmungen
 anderer Gesetze über die Bearbeitung besonders schützenswerter Personendaten in zentralen Personendatensammlungen vor.
 2
 
 Absatz 1 gilt, bis besondere Gesetze die Bearbeitung besonders schützenswerter Personendaten in ihrem Anwendungsbereich abschliessend regeln.
-Art. 25
-Änderung eines Erlasses
+Art. 25 Änderung eines Erlasses
 1
 Das Steuergesetz vom 21. Mai 2000 (StG)9) wird geändert.
 
@@ -414,12 +391,10 @@ BSG 661.11
 
 152.05
 
-Art. 26
-Aufhebung eines Erlasses
+Art. 26 Aufhebung eines Erlasses
 1
 Das Gesetz vom 28. November 2006 über die Harmonisierung amtlicher Register (RegG)10) wird aufgehoben.
-Art. 27
-Inkrafttreten
+Art. 27 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
@@ -794,10 +769,9 @@ d, f
 
 33.
 
-Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (EG ELG;
-BSG 841.31)
+... *
 
-d, f
+... *
 
 34.
 
@@ -842,16 +816,6 @@ schutz (JWG; BSG 922.11)
 Gastgewerbegesetz (GGG;
 BSG 935.11)
 
-d, e, f
-
-152.05
-
-14
-
-Nr.
-
-Gesetz
-
 41.
 
 Einführungsgesetz zum Ausc, d, e, f
@@ -859,11 +823,12 @@ länder- und Integrationsgesetz
 sowie zum Asylgesetz (EG AIG
 und AsylG; BSG 122.20)
 
+d, e, f
+
+152.05
 Bern, 10. März 2020
 
-Daten, Datenkategorien und
-Funktionalitäten (Abs. 1)
-
+14
 Im Namen des Grossen Rates
 Der Präsident: Zaugg-Graf
 Der Generalsekretär: Trees
@@ -1002,16 +967,34 @@ geändert
 23-019
 
 152.05
+
+16
+
 Beschluss
 13.09.2022
 
-16
 Inkrafttreten
 01.04.2023
+
+05.03.2024
+
+01.01.2025
+
+05.03.2024
+
+01.01.2025
 
 Element
 Art. A1-1 Abs. 2,
 Tabelle, "10." /
+"Daten, Datenkategorien und
+Funktionalitäten
+(Abs. 1)"
+Art. A1-1 Abs. 2,
+Tabelle, "33." /
+"Gesetz"
+Art. A1-1 Abs. 2,
+Tabelle, "33." /
 "Daten, Datenkategorien und
 Funktionalitäten
 (Abs. 1)"
@@ -1021,6 +1004,14 @@ geändert
 
 BAG-Fundstelle
 23-019
+
+geändert
+
+24-048
+
+geändert
+
+24-048
 
 17
 
@@ -1054,15 +1045,15 @@ Tabelle, "22." /
 Funktionalitäten
 (Abs. 1)"
 Art. A1-1 Abs. 2,
-Tabelle, "35." /
+Tabelle, "33." /
 "Gesetz"
 Art. A1-1 Abs. 2,
-Tabelle, "35." /
+Tabelle, "33." /
 "Daten, Datenkategorien und
 Funktionalitäten
 (Abs. 1)"
 Art. A1-1 Abs. 2,
-Tabelle, "37." /
+Tabelle, "35." /
 "Gesetz"
 
 Beschluss
@@ -1121,6 +1112,22 @@ geändert
 
 22-086
 
+05.03.2024
+
+01.01.2025
+
+geändert
+
+24-048
+
+05.03.2024
+
+01.01.2025
+
+geändert
+
+24-048
+
 09.03.2021
 
 01.01.2022
@@ -1129,12 +1136,33 @@ geändert
 
 21-121
 
+152.05
+Element
+Art. A1-1 Abs. 2,
+Tabelle, "35." /
+"Daten, Datenkategorien und
+Funktionalitäten
+(Abs. 1)"
+Art. A1-1 Abs. 2,
+Tabelle, "37." /
+"Gesetz"
+Art. A1-1 Abs. 2,
+Tabelle, "37." /
+"Daten, Datenkategorien und
+Funktionalitäten
+(Abs. 1)"
+
+18
+Beschluss
 09.03.2021
 
+Inkrafttreten
 01.01.2022
 
+Änderung
 geändert
 
+BAG-Fundstelle
 21-121
 
 15.06.2021
@@ -1145,23 +1173,10 @@ geändert
 
 21-100
 
-152.05
-Element
-Art. A1-1 Abs. 2,
-Tabelle, "37." /
-"Daten, Datenkategorien und
-Funktionalitäten
-(Abs. 1)"
-
-18
-Beschluss
 15.06.2021
 
-Inkrafttreten
 01.12.2021
 
-Änderung
 geändert
 
-BAG-Fundstelle
 21-100
