@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II H/5"
 title: "Verordnung über das elektronische Verwaltungsverfahren"
 lang: "de"
-version: "2024-09-01"
-source: "https://www.lexfind.ch/tolv/245491/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34760"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II H/5
 Verordnung über das elektronische
 Verwaltungsverfahren
 (EVRV)
-Vom 20. August 2024 (Stand 1. September 2024)
+Vom 20. August 2024 (Stand 1. Januar 2025)
 
 Der Regierungsrat,
 gestützt auf das Gesetz über die digitale Verwaltung (DVG)1) und das
@@ -328,6 +328,56 @@ Ablauf der zweijährigen Frist, löst dies keine neue Frist aus. Die Urkundspers
 
 6
 
+II H/5
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+29.10.2024
+
+01.01.2025
+
+Anhang 1
+
+Inhalt geändert
+
+SBE 2024 34
+
+7
+
+II H/5
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Anhang 1
+
+29.10.2024
+
+01.01.2025
+
+Inhalt geändert
+
+SBE 2024 34
+
+8
+
 Anhang 1: Vom Regierungsrat anerkannte Zustellplattformen
 Software
 
@@ -378,6 +428,13 @@ Health Info Net AG, Seidenstrasse 4, 8304 Wallisellen
 eBill
 
 SIX Group AG, Pfingstweidstrasse 110, 8005 Zürich
+Verein Swissdec, Fluhmattstrasse 1, 6004 Luzern
+
+SwissdecAdapter
+
+Dr. Tax Professional und Privat
+
+Ringler Informatik AG, Baarermattstrasse 10, 6340 Baar
 
 Anerkennungsbeschluss
 20. August 2024
@@ -401,7 +458,11 @@ Elektronische Rechnungszustellung
 
 20. August 2024
 
-20. August 2024
+Empfang von Lohnausweisen und
+Quellensteuer-Abrechnungen
+Elektronische Einreichung der Steuererklärung
+
+29. Oktober 2024
 
 20. August 2024
 
@@ -414,3 +475,7 @@ Elektronische Rechnungszustellung
 20. August 2024
 
 20. August 2024
+
+20. August 2024
+
+29. Oktober 2024
