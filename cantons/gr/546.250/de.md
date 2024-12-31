@@ -3,730 +3,399 @@ jurisdiction: "GR"
 number: "546.250"
 title: "Gesetz über die Unterstützung Bedürftiger"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/245008/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263173/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8273"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-546.250
+Gesetz über die Unterstützung Bedürftiger \* (Kantonales Unterstützungsgesetz, UG)
 
-Gesetz über die Unterstützung Bedürftiger (Kantonales
-Unterstützungsgesetz)
-Vom 3. Dezember 1978 (Stand 1. Januar 2017)
+Vom 3. Dezember 1978 (Stand 1. Januar 2025)
 
-Vom Volke angenommen am 3. Dezember 19781)
+Vom Volke angenommen am 3. Dezember 1978[^1]
 
-1. Allgemeines
-Art. 1
-Grundsatz / Begriff
-1
-Bedürftig ist, wer für seinen Lebensunterhalt und den seiner Familienangehörigen
-mit gleichem Wohnsitz nicht hinreichend oder nicht rechtzeitig aus eigenen Mitteln
-aufkommen kann.
-2
-Die Unterstützungshilfe besteht in der Ausrichtung von Geld oder Naturalien an
-den Bedürftigen und in den Massnahmen zur Vermeidung drohender oder zur Behebung eingetretener Bedürftigkeit.
-3
-Als Unterstützung gelten nicht:
-a)
-Sozialleistungen, auf die ein Rechtsanspruch besteht;
-b)
-gesetzlich oder reglementarisch geordnete Gemeindebeiträge;
-c)
-Beiträge mit Subventionscharakter;
-d)
-Beiträge aus besonderen kommunalen Hilfsfonds;
-e)
-Aufwendungen für den Vollzug von Freiheitsstrafen;
-f)
-Aufwendungen eines Gemeindewesens für die unentgeltliche Prozessführung;
-g)
-die Übernahme der Bestattungskosten;
-h)
-die Bevorschussung von Alimenten gemäss Artikel 293 Absatz 2 ZGB2).
+# 1. Allgemeines
 
-1)
-2)
+###### Art. 1 Grundsatz / Begriff
 
-B vom 12. Juni 1978, 200; GRP 1978/79, 375, 380, 422
-SR 210; siehe dazu GrV über die Bevorschussung von Unterhaltsbeiträgen für unmündige
-Kinder, BR 215.050
+<sup>1</sup> Bedürftig ist, wer für seinen Lebensunterhalt und den seiner Familienangehörigen mit gleichem Wohnsitz nicht hinreichend oder nicht rechtzeitig aus eigenen Mitteln aufkommen kann.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Die Unterstützungshilfe besteht in der Ausrichtung von Geld oder Naturalien an die Bedürftigen und in den Massnahmen zur Vermeidung drohender oder zur Behebung eingetretener Bedürftigkeit. \*
 
-1
+<sup>3</sup> Als Unterstützung gelten nicht:
 
-546.250
-Art. 2
-Unterstützung
-1
-Die zuständige Sozialbehörde bestimmt Art und Mass der Unterstützung nach dem
-ausgewiesenen Bedarf unter Würdigung der örtlichen und persönlichen Verhältnisse.
-Sie berücksichtigt dabei die gesetzlichen Familienlasten des Bedürftigen, allfällige
-Krankheitsfälle sowie berufliche Ausbildungskosten Jugendlicher, für die der Bedürftige aufzukommen hat.
-2
-Bei der Bemessung des Unterstützungsbedarfs berücksichtigt die zuständige Sozialbehörde Versicherungsleistungen, andere Sozialzuschüsse sowie Zuwendungen
-Dritter.
-3
-Für Unterstützungsbedürftige gelten in Spitälern, Heimen und anderen Fürsorgeeinrichtungen die gleichen Tarife wie für die ortsansässigen Einwohner. *
-4
-Für den Ersatz solcher Kosten durch den Heimatstaat ausländischer Unterstützten
-gelten die Regelungen in allfälligen Staatsverträgen.
-5
-Bei vorläufig aufgenommenen Ausländerinnen und Ausländern, die nach diesem
-Gesetz finanziell unterstützt werden, gelangen für die Festlegung der Unterstützungsleistungen die gleichen Grundsätze zur Anwendung wie bei der Unterstützung
-von Asylsuchenden. *
-6
-Bei Ausländerinnen und Ausländern, die ihren wirtschaftlichen, sozialen und kulturellen Integrationspflichten ohne entschuldbaren Grund nicht nachkommen, sind die
-Unterstützungsleistungen zu kürzen. In schweren Fällen können diese auf die Nothilfe reduziert werden. *
-7
-Ausländerinnen und Ausländer, die über kein Aufenthaltsrecht verfügen oder sich
-aufgrund eines bewilligungsfreien Aufenthaltes in der Schweiz befinden, ist ausschliesslich Nothilfe zu gewähren. *
-Art. 3 *
-Andere Massnahmen
-1
-Die Sozialbehörde geht den Ursachen der Bedürftigkeit nach und stellt gegebenenfalls zur Vermeidung drohender oder zur Behebung eingetretener Bedürftigkeit bei
-der Erwachsenenschutzbehörde die erforderlichen Anträge. Solche Anträge können
-auch vom kantonalen Sozialamt gestellt werden.
-Art. 4
-Pflichten des Unterstützten
-1
-Die zu unterstützende und die unterstützte Person sind verpflichtet, jede sachdienliche Auskunft zu erteilen, die nötigen Unterlagen beizubringen sowie den mit der
-Unterstützungsleistung verbundenen Auflagen der Sozialbehörden Folge zu leisten.
-Art. 4a *
-Sicherung der Beiträge
-1
-Beiträge im Sinne dieses Gesetzes sind nicht abtretbar. Jede Abtretung von Beitragsansprüchen ist nichtig.
+- a) Sozialleistungen, auf die ein Rechtsanspruch besteht;
+- b) gesetzlich oder reglementarisch geordnete Gemeindebeiträge;
+- c) Beiträge mit Subventionscharakter;
+- d) Beiträge aus besonderen kommunalen Hilfsfonds;
+- e) Aufwendungen für den Vollzug von Freiheitsstrafen;
+- f) Aufwendungen eines Gemeindewesens für die unentgeltliche Prozessführung;
+- g) die Übernahme der Bestattungskosten;
+- h) die Bevorschussung von Alimenten gemäss Artikel 293 Absatz 2 ZGB[^2].
 
-2
+###### Art. 2 Unterstützung
 
-546.250
-2. Leistungen der Wohnorts- und Bürgergemeinde
-Art. 5 *
-Zuständigkeit für die Unterstützung
-1
-Die Unterstützungspflicht obliegt der politischen Gemeinde, in welcher der Bedürftige seinen Wohnsitz hat.
-2
-Der Bedürftige hat seinen Wohnsitz in der Gemeinde, in welcher er sich mit der
-Absicht dauernden Verbleibens aufhält.
-3
-Bei blossem Aufenthalt obliegt die Unterstützungshilfe für Kantonsbürger und für
-Bürger anderer Kantone, soweit gemäss Bundesgesetz über die Zuständigkeit für die
-Unterstützung Bedürftiger3) eine Unterstützungspflicht im Kanton besteht, der
-Gemeinde, in welcher sich der Bedürftige aufhält.
-4
-Für die Unterstützung von Ausländern mit Wohnsitz oder Aufenthalt im Kanton
-gelten sinngemäss die Bestimmungen des Bundesgesetzes4).
-5
-…*
-Art. 5a *
-Unbegleitete Minderjährige
-1
-Der Kanton betreut und unterstützt unbegleitete Minderjährige bis zum Abschluss
-einer angemessenen Erstausbildung, längstens bis zum vollendeten 25. Lebensjahr.
-2
-Er übernimmt für diese Personen auch die den Wohnsitzgemeinden anfallenden
-Kosten von Massnahmen der Kindes- und Erwachsenenschutzbehörden sowie die
-durch die Führung einer Beistandschaft entstehenden Kosten.
-3
-Die durch Bundesbeiträge nicht gedeckten Kosten gemäss den Absätzen 1 und 2
-werden auf die Gemeinden im Verhältnis der ständigen Wohnbevölkerung verteilt.
-Grundlage für die jährliche Verrechnung der Nettoaufwendungen bildet die vom
-Kanton geführte Kosten- und Leistungsrechnung des Vorjahrs.
-Art. 6 *
-Wohnsitz
-1
-Begründung und Aufgabe des Wohnsitzes richten sich nach den Grundsätzen, die
-gemäss Bundesgesetz5) im interkantonalen Verhältnis gelten.
-2
-Verlegt ein Bürger eines anderen Kantons den Wohnsitz innerhalb des Kantons, so
-geht die Unterstützungspflicht mit sofortiger Wirkung auf die neue Wohngemeinde
-über.
-3
-Der Aufenthalt in einem Heim, einem Spital oder in einer anderen Einrichtung sowie behördliche oder durch die Kindes- und Erwachsenenschutzbehörde angeordnete Unterbringung in Familienpflege begründet keinen Unterstützungswohnsitz. *
-Art. 7 *
+<sup>1</sup> Die zuständige Sozialbehörde bestimmt Art und Mass der Unterstützung nach dem ausgewiesenen Bedarf unter Würdigung der örtlichen und persönlichen Verhältnisse. Sie berücksichtigt dabei die gesetzlichen Familienlasten der Bedürftigen, allfällige Krankheitsfälle sowie berufliche Ausbildungskosten Jugendlicher, für welche die bedürftige Person aufzukommen hat. \*
 
-3)
-4)
-5)
+<sup>2</sup> Bei der Bemessung des Unterstützungsbedarfs berücksichtigt die zuständige Sozialbehörde Versicherungsleistungen, andere Sozialzuschüsse sowie Zuwendungen Dritter.
 
-…
+<sup>3</sup> Für Unterstützungsbedürftige gelten in Spitälern, Heimen und anderen Fürsorgeeinrichtungen die gleichen Tarife wie für die ortsansässigen Einwohner. \*
 
-SR 851.1
-SR 851.1
-SR 851.1
+<sup>4</sup> Für den Ersatz solcher Kosten durch den Heimatstaat ausländischer Unterstützten gelten die Regelungen in allfälligen Staatsverträgen.
 
-3
+<sup>5</sup> Bei vorläufig aufgenommenen Ausländerinnen und Ausländern, die nach diesem Gesetz finanziell unterstützt werden, gelangen für die Festlegung der Unterstützungsleistungen die gleichen Grundsätze zur Anwendung wie bei der Unterstützung von Asylsuchenden. \*
 
-546.250
-Art. 8 *
+<sup>6</sup> Bei Ausländerinnen und Ausländern, die ihren wirtschaftlichen, sozialen und kulturellen Integrationspflichten ohne entschuldbaren Grund nicht nachkommen, sind die Unterstützungsleistungen zu kürzen. In schweren Fällen können diese auf die Nothilfe reduziert werden. \*
 
-…
+<sup>7</sup> Ausländerinnen und Ausländer, die über kein Aufenthaltsrecht verfügen oder sich aufgrund eines bewilligungsfreien Aufenthaltes in der Schweiz befinden, ist ausschliesslich Nothilfe zu gewähren. \*
 
-Art. 9 *
+###### Art. 3 \* Andere Massnahmen
 
-…
+<sup>1</sup> Die Sozialbehörde geht den Ursachen der Bedürftigkeit nach und stellt gegebenenfalls zur Vermeidung drohender oder zur Behebung eingetretener Bedürftigkeit bei der Erwachsenenschutzbehörde die erforderlichen Anträge. Solche Anträge können auch vom Amt für Soziales gestellt werden.
 
-Art. 10 *
+###### Art. 4 Pflichten der Unterstützten \*
 
-…
+<sup>1</sup> Die zu unterstützende und die unterstützte Person sind verpflichtet, jede sachdienliche Auskunft zu erteilen, die nötigen Unterlagen beizubringen sowie den mit der Unterstützungsleistung verbundenen Auflagen der Sozialbehörden Folge zu leisten.
 
-Art. 11
-Rückerstattungen
-1
-Beiträge, die von unterstützungspflichtigen Verwandten geleistet werden, sind zwischen dem Kanton, der Wohngemeinde und derjenigen politischen Gemeinde, in
-welcher der Betroffene sein Bürgerrecht hat, im Verhältnis der auf sie entfallenden
-Unterstützungskosten zu verteilen. *
-2
-Verbessern sich die Vermögens- oder Erwerbsverhältnisse des Unterstützten, so
-hat er die in den letzten 15 Jahren bezogene Unterstützungshilfe ohne Zins zurückzuerstatten. Die Rückerstattung hat nur soweit zu erfolgen, als dadurch keine neue
-Bedürftigkeit entsteht. *
-3
-Eine zu Unrecht bezogene Unterstützung muss mit Zinsen zurückerstattet werden.
-4
-Die unterstützende Behörde hat nach Massgabe der geleisteten Hilfe Anspruch auf
-den Nachlass des Unterstützten.
-5
-Der Rückerstattungsanspruch verjährt: *
-a) * gegenüber der unterstützten Person 15 Jahre nach der letzten Leistungszahlung;
-b) * gegenüber den Erben der unterstützten Person ein Jahr nach dem Erbschaftsantritt.
-6
-Die erstatteten Beiträge werden wie Verwandtenunterstützungen verteilt.
-7
-Unterstützungsaufwendungen für die Teilnahme an Beschäftigungsprogrammen
-oder Arbeitsangeboten des zweiten Arbeitsmarktes unterliegen nicht der Rückerstattungspflicht. *
-Art. 12
-Meldewesen
-1
-Die Meldepflicht der Wohngemeinde wird in der Vollziehungsverordnung 6) näher
-geregelt.
-2
-Die Missachtung der Meldepflicht führt zum Verlust des Ersatzanspruches.
-Art. 13
-Streitigkeiten
-1
-…*
-2
-Über Streitigkeiten, die sich aus der Anwendung des Unterstützungsgesetzes ergeben, entscheidet das Verwaltungsgericht.
+<sup>2</sup> Sie sind zudem verpflichtet, während zehn Jahren nach der letzten Leistungsausrichtung relevante Veränderungen in ihren Einkommens- und Vermögensverhältnissen der Behörde zu melden, die zuletzt unterstützt hat. \*
 
-6)
+###### Art. 4a \* Sicherung der Beiträge
 
-4
+<sup>1</sup> Beiträge im Sinne dieses Gesetzes sind nicht abtretbar. Jede Abtretung von Beitragsansprüchen ist nichtig.
 
-BR 546.260
+# 2. Leistungen der Wohnortsgemeinde \*
 
-546.250
-3
+###### Art. 5 \* Zuständigkeit für die Unterstützung
 
-Bei der Anwendung des Gesetzes gelten sinngemäss die Grundsätze des Bundesgesetzes7), soweit dieses Gesetz nicht selbst Vorschriften enthält.
+<sup>1</sup> Die Unterstützungspflicht obliegt der politischen Gemeinde, in welcher die bedürftige Person ihren Wohnsitz hat. \*
 
-3. Leistungen des Kantons
-Art. 14 *
-Aufgaben des Kantons *
-1
-Dem Kanton obliegt die Unterstützungspflicht: *
-a) * von bedürftigen Personen auf der Durchreise;
-b) * von Personen im Asylverfahren sowie vorläufig Aufgenommenen;
-c) * von Personen mit einem rechtskräftig abgewiesenen Asylgesuch oder ohne
-Aufenthaltsrecht;
-d) * in ausserordentlichen Fällen.
-2
-Der Kanton trägt die Unterstützungskosten von in anderen Kantonen oder Staaten
-wohnenden Kantonsbürgerinnen und -bürgern nach Massgabe der Bundesgesetzgebung und allfälliger Staatsverträge. *
-3
-Er besorgt den Verkehr mit ausserkantonalen Stellen. *
+<sup>2</sup> Die bedürftige Person hat ihren Wohnsitz in der Gemeinde, in welcher sie sich mit der Absicht dauernden Verbleibens aufhält. \*
 
-4. Behörden
-Art. 15
-Gemeindebehörden, Organisation
-1
-Die Organisation der Unterstützungshilfe ist Sache der politischen Gemeinden. *
-2
-Vorbehalten bleiben interne Regelungen zwischen der politischen Gemeinde und
-der entsprechenden Bürgergemeinde, sofern das Departement für Justiz, Sicherheit
-und Gesundheit dieser Bürgergemeinde auf Gesuch hin gestattet hat, diese Aufgaben
-für ihre Bürger anstelle der politischen Gemeinde wahrzunehmen. Das Gesuch ist
-innert eines Jahres seit Inkrafttreten des Gesetzes über den Lastenausgleich für bestimmte Sozialleistungen8) einzureichen.
-Art. 16
-Amtliche Veröffentlichungen
-1
-In amtlichen Veröffentlichungen dürfen die Bezüger von Unterstützungshilfen
-nicht namentlich aufgeführt werden.
-Art. 17
-Kantonale Behörden
-1
-Dem kantonalen Sozialdienst obliegt der Verkehr mit ausserkantonalen Stellen sowie mit den Gemeinden. Dieser hat auch die Abrechnungen der Gemeinden zu überprüfen. *
+<sup>3</sup> Bei blossem Aufenthalt obliegt die Unterstützungshilfe für Schweizerinnen und Schweizer, soweit gemäss Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger[^3] eine Unterstützungspflicht im Kanton besteht, der Gemeinde, in welcher sich die bedürftige Person aufhält. \*
 
-7)
-8)
+<sup>4</sup> Für die Unterstützung von Ausländerinnen und Ausländern mit Wohnsitz oder Aufenthalt im Kanton gelten sinngemäss die Bestimmungen des Bundesgesetzes[^4]. \*
 
-BG vom 24. Juni 1977 über die Unterstützung Bedürftiger, SR 851.1
-BR 546.300
+<sup>5</sup> … \*
 
-5
+###### Art. 5a \* Unbegleitete Minderjährige
 
-546.250
-2
+<sup>1</sup> Der Kanton betreut und unterstützt unbegleitete Minderjährige bis zum Abschluss einer angemessenen Erstausbildung, längstens bis zum vollendeten 25. Lebensjahr.
 
-Das zuständige Departement9) erteilt den kommunalen Sozialbehörden die erforderlichen Weisungen für den Vollzug dieses Gesetzes.
-Art. 18
-Aufsicht der Regierung
-1
-Die Regierung überwacht die Handhabung dieses Gesetzes.
-2
-Sie kann Gemeinden, welche die erlassenen Weisungen nicht befolgen, nach vorheriger Androhung die über diesem Gesetz vorgesehenen Kantonsbeiträge für eine
-angemessene Zeit ganz oder teilweise entziehen.
-Art. 19
-Beratung
-1
-Die zuständige kantonale Stelle für Unterstützung steht den Gemeindebehörden beratend zur Verfügung.
+<sup>2</sup> Er übernimmt für diese Personen auch die den Wohnsitzgemeinden anfallenden Kosten von Massnahmen der Kindes- und Erwachsenenschutzbehörden sowie die durch die Führung einer Beistandschaft entstehenden Kosten.
 
-5. Strafbestimmungen *
-Art. 19a *
-Strafbarkeit
-1
-Sofern die Tat nicht nach anderen Vorschriften mit schwererer Strafe bedroht ist,
-wird mit Busse bestraft, wer:
-a)
-öffentliche oder gemeinnützige Unterstützungshilfe missbräuchlich verwendet;
-b)
-als unterstützungsbedürftige Person die ihr gestützt auf dieses Gesetz erteilten
-Weisungen nicht befolgt.
-2
-Widerhandlungen gegen diese Bestimmungen werden durch die ordentlichen Strafbehörden beurteilt.
-3
-Das Recht zur Strafanzeige richtet sich nach der Strafprozessordnung 10) und der
-kantonalen Einführungsgesetzgebung11).
+<sup>3</sup> Die durch Bundesbeiträge nicht gedeckten Kosten gemäss den Absätzen 1 und 2 werden auf die Gemeinden im Verhältnis der ständigen Wohnbevölkerung verteilt. Grundlage für die jährliche Verrechnung der Nettoaufwendungen bildet die vom Kanton geführte Kosten- und Leistungsrechnung des Vorjahrs.
 
-6. Schlussbestimmungen *
-Art. 20
-Vollzug
-1
-Der Grosse Rat erlässt die erforderliche Vollziehungsverordnung12).
-Art. 20a *
-Übergangsbestimmung
-1
-Die Verjährung des Rückerstattungsanspruches gemäss Artikel 11 gilt auch rückwirkend für die bereits bezogene Unterstützungshilfe.
-9)
+###### Art. 6 \* Wohnsitz
 
-DVS
-SR 312.0
-11)
-BR 350.100
-12)
-BR 546.260
-10)
+<sup>1</sup> Begründung und Aufgabe des Wohnsitzes richten sich nach den Grundsätzen, die gemäss Bundesgesetz[^5] im interkantonalen Verhältnis gelten.
 
-6
+<sup>2</sup> Verlegt die bedürftige Person den Wohnsitz innerhalb des Kantons, so geht die Unterstützungspflicht mit sofortiger Wirkung auf die neue Wohngemeinde über. \*
 
-546.250
-Art. 21
-Inkrafttreten, Aufhebung und Änderung bisherigen Rechtes
-1
-Dieses Gesetz tritt auf den 1. Januar 1979 in Kraft.
-2
-Der Armenfonds ist über die Verwaltungsrechnung aufzulösen.
-3
-Auf den Zeitpunkt des Inkrafttretens des Gesetzes wird das Gesetz über die öffentliche Armenfürsorge vom 24. April 195513) aufgehoben.
-4
-Gleichzeitig wird Artikel 31bis Absatz 1 des Gesetzes über das Wandergewerbe und
-die Spiel- und Filmpolizei vom 16. Oktober 196614) wie folgt geändert:15)
+<sup>3</sup> Der Aufenthalt in einem Heim, einem Spital oder in einer anderen Einrichtung sowie behördliche oder durch die Kindes- und Erwachsenenschutzbehörde angeordnete Unterbringung in Familienpflege begründet keinen Unterstützungswohnsitz. \*
 
-13)
+###### Art. 7 \*…
 
-aRB 1431 und Revision AGS 1967, 356
-BR 935.100
-15)
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-14)
+###### Art. 8 \*…
 
-7
+###### Art. 9 \*…
 
-546.250
+###### Art. 10 \*…
+
+###### Art. 11 Rückerstattungspflicht 1. Grundsätze \*
+
+<sup>1</sup> … \*
+
+<sup>2</sup> Rechtmässig bezogene Unterstützungsleistungen sind ohne Zinsen zu erstatten, wenn sich die finanziellen Verhältnisse der unterstützten Person verbessern. Es gelten die Artikel 11a bis 11c. \*
+
+<sup>3</sup> Zu Unrecht bezogene Unterstützungsleistungen müssen mit Zinsen zurückerstattet werden. \*
+
+<sup>4</sup> Die unterstützende Behörde hat nach Massgabe der geleisteten Hilfe Anspruch auf den Nachlass der unterstützten Person. \*
+
+<sup>5</sup> Der Rückerstattungsanspruch verjährt: \*
+
+- a) \* bei rechtmässig bezogenen Unterstützungsleistungen: 10 Jahre nach der letzten Leistungsausrichtung;
+- b) \* bei zu Unrecht bezogenen Unterstützungsleistungen oder bei Verletzung der Meldepflicht gemäss Artikel 4 Absatz 2: 20 Jahre nach der letzten Leistungsausrichtung;
+- c) \* gegenüber den Erben der unterstützten Person, sofern dieser gegenüber der Anspruch noch nicht verjährt war: ein Jahr nach dem Erbgang.
+
+<sup>6</sup> Die Gemeinden und der Kanton sind berechtigt, die für die Rückerstattung notwendigen Informationen unabhängig von einer allfälligen Geheimhaltungspflicht auszutauschen. \*
+
+<sup>7</sup> … \*
+
+###### Art. 11a \* 2. Rückerstattung aus Einkommen
+
+<sup>1</sup> Verbessern sich die Einkommensverhältnisse der unterstützten Person, so ist sie rückerstattungspflichtig, soweit dadurch keine neue Bedürftigkeit entsteht.
+
+<sup>2</sup> Die Regierung legt die Berechnungsgrundlagen zur Bestimmung des für die Rückerstattung massgebenden Einkommens fest. Sie orientiert sich dabei an den Richtlinien der Schweizerischen Konferenz für Sozialhilfe (SKOS).
+
+<sup>3</sup> Die Rückerstattungspflicht beginnt ein Jahr nach Ende der Unterstützung und dauert vier Jahre.
+
+###### Art. 11b \* 3. Rückerstattung bei Vermögensanfall
+
+<sup>1</sup> Verbessern sich die Vermögensverhältnisse der unterstützten Person aufgrund eines Vermögensanfalls, so ist sie in diesem Umfang unter Berücksichtigung von Freibeträgen rückerstattungspflichtig.
+
+<sup>2</sup> Die Regierung legt die Freibeträge fest. Dabei orientiert sie sich an den Richtlinien der SKOS.
+
+<sup>3</sup> Verfügt die rückerstattungspflichtige Person über anderweitiges Vermögen, so reduziert sich der Freibetrag um dieses Vermögen.
+
+###### Art. 11c \* 4. Ausnahmen
+
+<sup>1</sup> Nicht der Rückerstattungspflicht unterliegen Unterstützungsleistungen, welche:
+
+- a) einer Person bis zum 25. Geburtstag während der Absolvierung einer Erstausbildung ausgerichtet wurden;
+- b) im Zusammenhang mit der beruflichen und sozialen Integration stehen;
+- c) aus Gründen einer Behinderung ergänzend zur Gesundheitsversorgung der materiellen Grundsicherung ausgerichtet wurden;
+- d) Prämien für die obligatorische Krankenversicherung betreffen, die nicht vollumfänglich über die individuelle Prämienverbilligung gedeckt wurden.
+
+<sup>2</sup> Die Regierung kann weitere Ausnahmen vorsehen. Sie orientiert sich dabei an den Richtlinien der SKOS.
+
+###### Art. 12 \*…
+
+###### Art. 13 Streitigkeiten
+
+<sup>1</sup> … \*
+
+<sup>2</sup> Über Streitigkeiten, die sich aus der Anwendung des Unterstützungsgesetzes ergeben, entscheidet das Obergericht. \*
+
+<sup>3</sup> Bei der Anwendung des Gesetzes gelten sinngemäss die Grundsätze des Bundesgesetzes[^6], soweit dieses Gesetz nicht selbst Vorschriften enthält.
+
+# 3. Leistungen des Kantons
+
+###### Art. 14 \* Aufgaben des Kantons \*
+
+<sup>1</sup> Dem Kanton obliegt die Unterstützungspflicht: \*
+
+- a) \* von bedürftigen Personen auf der Durchreise;
+- b) \* von Personen im Asylverfahren sowie vorläufig Aufgenommenen;
+- c) \* von Personen mit einem rechtskräftig abgewiesenen Asylgesuch oder ohne Aufenthaltsrecht;
+- d) \* in ausserordentlichen Fällen;
+- e) \* von Schweizerinnen und Schweizern mit fahrender Lebensweise, die ganzjährig oder vorübergehend einen dauerhaft bereitgestellten Durchgangs- oder Standplatz nutzen.
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Er besorgt den Verkehr mit ausserkantonalen Stellen. \*
+
+# 4. Behörden
+
+###### Art. 15 Gemeindebehörden, Organisation
+
+<sup>1</sup> Die Organisation der Unterstützungshilfe ist Sache der politischen Gemeinden. \*
+
+<sup>2</sup> Vorbehalten bleiben interne Regelungen zwischen der politischen Gemeinde und der entsprechenden Bürgergemeinde, sofern das Departement für Justiz, Sicherheit und Gesundheit dieser Bürgergemeinde auf Gesuch hin gestattet hat, diese Aufgaben für ihre Bürger anstelle der politischen Gemeinde wahrzunehmen. Das Gesuch ist innert eines Jahres seit Inkrafttreten des Gesetzes über den Lastenausgleich für bestimmte Sozialleistungen[^7] einzureichen.
+
+###### Art. 16 Amtliche Veröffentlichungen
+
+<sup>1</sup> In amtlichen Veröffentlichungen dürfen die Bezüger von Unterstützungshilfen nicht namentlich aufgeführt werden.
+
+###### Art. 17 Kantonale Behörden
+
+<sup>1</sup> Dem kantonalen Sozialdienst obliegt der Verkehr mit ausserkantonalen Stellen sowie mit den Gemeinden. Dieser hat auch die Abrechnungen der Gemeinden zu überprüfen. \*
+
+<sup>2</sup> Das zuständige Departement[^8] erteilt den kommunalen Sozialbehörden die erforderlichen Weisungen für den Vollzug dieses Gesetzes.
+
+###### Art. 18 Aufsicht der Regierung
+
+<sup>1</sup> Die Regierung überwacht die Handhabung dieses Gesetzes.
+
+<sup>2</sup> Sie kann Gemeinden, welche die erlassenen Weisungen nicht befolgen, nach vorheriger Androhung die über diesem Gesetz vorgesehenen Kantonsbeiträge für eine angemessene Zeit ganz oder teilweise entziehen.
+
+###### Art. 19 Beratung
+
+<sup>1</sup> Die zuständige kantonale Stelle für Unterstützung steht den Gemeindebehörden beratend zur Verfügung.
+
+# 5. Strafbestimmungen \*
+
+###### Art. 19a \* Strafbarkeit
+
+<sup>1</sup> Sofern die Tat nicht nach anderen Vorschriften mit schwererer Strafe bedroht ist, wird mit Busse bestraft, wer:
+
+- a) öffentliche oder gemeinnützige Unterstützungshilfe missbräuchlich verwendet;
+- b) als unterstützungsbedürftige Person die ihr gestützt auf dieses Gesetz erteilten Weisungen nicht befolgt.
+
+<sup>2</sup> Widerhandlungen gegen diese Bestimmungen werden durch die ordentlichen Strafbehörden beurteilt.
+
+<sup>3</sup> Das Recht zur Strafanzeige richtet sich nach der Strafprozessordnung[^9] und der kantonalen Einführungsgesetzgebung[^10].
+
+# 6. Schlussbestimmungen \*
+
+###### Art. 20 \*…
+
+###### Art. 20a \* Übergangsbestimmung
+
+<sup>1</sup> Die Verjährung des Rückerstattungsanspruches gemäss Artikel 11 gilt auch rückwirkend für die bereits bezogene Unterstützungshilfe.
+
+###### Art. 21 Inkrafttreten, Aufhebung und Änderung bisherigen Rechtes
+
+<sup>1</sup> Dieses Gesetz tritt auf den 1. Januar 1979 in Kraft.
+
+<sup>2</sup> Der Armenfonds ist über die Verwaltungsrechnung aufzulösen.
+
+<sup>3</sup> Auf den Zeitpunkt des Inkrafttretens des Gesetzes wird das Gesetz über die öffentliche Armenfürsorge vom 24. April 1955[^11] aufgehoben.
+
+<sup>4</sup> Gleichzeitig wird Artikel 31<sup>bis</sup> Absatz 1 des Gesetzes über das Wandergewerbe und die Spiel- und Filmpolizei vom 16. Oktober 1966[^12] wie folgt geändert:[^13]
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-03.12.1978
-12.06.1994
-12.06.1994
-12.06.1994
-12.06.1994
-12.06.1994
-12.06.1994
-12.06.1994
-12.06.1994
-12.06.1994
-10.12.2008
-10.12.2008
-10.12.2008
-16.06.2010
-16.06.2010
-16.06.2010
-07.12.2011
-07.12.2011
-07.12.2011
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-01.09.2016
 
-8
-
-Inkrafttreten
-01.01.1979
-01.10.1994
-01.10.1994
-01.10.1994
-01.10.1994
-01.10.1994
-01.10.1994
-01.10.1994
-01.10.1994
-01.10.1994
-01.08.2009
-01.08.2009
-01.08.2009
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2017
-
-Element
-Erlass
-Art. 5
-Art. 6
-Art. 7
-Art. 8
-Art. 10
-Art. 11 Abs. 1
-Art. 14
-Art. 15 Abs. 1
-Art. 17 Abs. 1
-Art. 2 Abs. 5
-Art. 2 Abs. 6
-Art. 2 Abs. 7
-Titel 5.
-Art. 19a
-Titel 6.
-Art. 2 Abs. 3
-Art. 3
-Art. 6 Abs. 3
-Art. 4a
-Art. 5 Abs. 5
-Art. 9
-Art. 10
-Art. 11 Abs. 2
-Art. 11 Abs. 5
-Art. 11 Abs. 5, a)
-Art. 11 Abs. 5, b)
-Art. 11 Abs. 7
-Art. 13 Abs. 1
-Art. 14
-Art. 14 Abs. 1
-Art. 14 Abs. 1, a)
-Art. 14 Abs. 1, b)
-Art. 14 Abs. 1, c)
-Art. 14 Abs. 1, d)
-Art. 14 Abs. 2
-Art. 14 Abs. 3
-Art. 20a
-Art. 5a
-
-Änderung
-Erstfassung
-totalrevidiert
-totalrevidiert
-aufgehoben
-aufgehoben
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-totalrevidiert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-
-AGS Fundstelle
-2010, 2406
-2010, 2406
-2010, 2406
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2016-030
-
-546.250
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 03.12.1978 | 01.01.1979 | Erlass | Erstfassung | - |
+| 12.06.1994 | 01.10.1994 | Art. 5 | totalrevidiert | - |
+| 12.06.1994 | 01.10.1994 | Art. 6 | totalrevidiert | - |
+| 12.06.1994 | 01.10.1994 | Art. 7 | aufgehoben | - |
+| 12.06.1994 | 01.10.1994 | Art. 8 | aufgehoben | - |
+| 12.06.1994 | 01.10.1994 | Art. 10 | totalrevidiert | - |
+| 12.06.1994 | 01.10.1994 | Art. 11 Abs. 1 | geändert | - |
+| 12.06.1994 | 01.10.1994 | Art. 14 | totalrevidiert | - |
+| 12.06.1994 | 01.10.1994 | Art. 15 Abs. 1 | geändert | - |
+| 12.06.1994 | 01.10.1994 | Art. 17 Abs. 1 | geändert | - |
+| 10.12.2008 | 01.08.2009 | Art. 2 Abs. 5 | eingefügt | - |
+| 10.12.2008 | 01.08.2009 | Art. 2 Abs. 6 | eingefügt | - |
+| 10.12.2008 | 01.08.2009 | Art. 2 Abs. 7 | eingefügt | - |
+| 16.06.2010 | 01.01.2011 | Titel 5. | geändert | 2010, 2406 |
+| 16.06.2010 | 01.01.2011 | Art. 19a | eingefügt | 2010, 2406 |
+| 16.06.2010 | 01.01.2011 | Titel 6. | eingefügt | 2010, 2406 |
+| 07.12.2011 | 01.01.2013 | Art. 2 Abs. 3 | geändert | - |
+| 07.12.2011 | 01.01.2013 | Art. 3 | totalrevidiert | - |
+| 07.12.2011 | 01.01.2013 | Art. 6 Abs. 3 | geändert | - |
+| 18.11.2014 | 01.01.2016 | Art. 4a | eingefügt | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 5 Abs. 5 | aufgehoben | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 9 | aufgehoben | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 10 | aufgehoben | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 11 Abs. 2 | geändert | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 11 Abs. 5 | geändert | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 11 Abs. 5, a) | eingefügt | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 11 Abs. 5, b) | eingefügt | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 11 Abs. 7 | eingefügt | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 13 Abs. 1 | aufgehoben | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 14 | Titel geändert | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 14 Abs. 1 | geändert | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 14 Abs. 1, a) | eingefügt | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 14 Abs. 1, b) | eingefügt | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 14 Abs. 1, c) | eingefügt | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 14 Abs. 1, d) | eingefügt | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 14 Abs. 2 | geändert | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 14 Abs. 3 | eingefügt | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 20a | eingefügt | 2014-031 |
+| 01.09.2016 | 01.01.2017 | Art. 5a | eingefügt | 2016-030 |
+| 14.06.2022 | 01.01.2025 | Art. 13 Abs. 2 | geändert | 2023-008 |
+| 21.10.2024 | 01.01.2025 | Erlasstitel | geändert | 2025-018 |
+| 21.10.2024 | 01.01.2025 | Art. 1 Abs. 2 | geändert | 2025-018 |
+| 21.10.2024 | 01.01.2025 | Art. 2 Abs. 1 | geändert | 2025-018 |
+| 21.10.2024 | 01.01.2025 | Art. 4 | Titel geändert | 2025-018 |
+| 21.10.2024 | 01.01.2025 | Art. 5 Abs. 1 | geändert | 2025-018 |
+| 21.10.2024 | 01.01.2025 | Art. 5 Abs. 2 | geändert | 2025-018 |
+| 21.10.2024 | 01.01.2025 | Art. 5 Abs. 3 | geändert | 2025-018 |
+| 21.10.2024 | 01.01.2025 | Art. 5 Abs. 4 | geändert | 2025-018 |
+| 21.10.2024 | 01.01.2025 | Art. 6 Abs. 2 | geändert | 2025-018 |
+| 21.10.2024 | 01.01.2025 | Art. 11 Abs. 1 | geändert | 2025-018 |
+| 21.10.2024 | 01.01.2025 | Art. 11 Abs. 2 | geändert | 2025-018 |
+| 21.10.2024 | 01.01.2025 | Art. 12 | aufgehoben | 2025-018 |
+| 21.10.2024 | 01.01.2025 | Art. 14 Abs. 1, d) | geändert | 2025-018 |
+| 21.10.2024 | 01.01.2025 | Art. 14 Abs. 1, e) | eingefügt | 2025-018 |
+| 21.10.2024 | 01.01.2025 | Art. 14 Abs. 2 | aufgehoben | 2025-018 |
+| 21.10.2024 | 01.01.2025 | Art. 20 | aufgehoben | 2025-018 |
+| 22.10.2024 | 01.01.2025 | Art. 4 Abs. 2 | eingefügt | 2025-020 |
+| 22.10.2024 | 01.01.2025 | Titel 2. | geändert | 2025-020 |
+| 22.10.2024 | 01.01.2025 | Art. 11 | Titel geändert | 2025-020 |
+| 22.10.2024 | 01.01.2025 | Art. 11 Abs. 1 | aufgehoben | 2025-020 |
+| 22.10.2024 | 01.01.2025 | Art. 11 Abs. 2 | geändert | 2025-020 |
+| 22.10.2024 | 01.01.2025 | Art. 11 Abs. 3 | geändert | 2025-020 |
+| 22.10.2024 | 01.01.2025 | Art. 11 Abs. 4 | geändert | 2025-020 |
+| 22.10.2024 | 01.01.2025 | Art. 11 Abs. 5, a) | geändert | 2025-020 |
+| 22.10.2024 | 01.01.2025 | Art. 11 Abs. 5, b) | geändert | 2025-020 |
+| 22.10.2024 | 01.01.2025 | Art. 11 Abs. 5, c) | eingefügt | 2025-020 |
+| 22.10.2024 | 01.01.2025 | Art. 11 Abs. 6 | geändert | 2025-020 |
+| 22.10.2024 | 01.01.2025 | Art. 11 Abs. 7 | aufgehoben | 2025-020 |
+| 22.10.2024 | 01.01.2025 | Art. 11a | eingefügt | 2025-020 |
+| 22.10.2024 | 01.01.2025 | Art. 11b | eingefügt | 2025-020 |
+| 22.10.2024 | 01.01.2025 | Art. 11c | eingefügt | 2025-020 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 2 Abs. 3
-Art. 2 Abs. 5
-Art. 2 Abs. 6
-Art. 2 Abs. 7
-Art. 3
-Art. 4a
-Art. 5
-Art. 5 Abs. 5
-Art. 5a
-Art. 6
-Art. 6 Abs. 3
-Art. 7
-Art. 8
-Art. 9
-Art. 10
-Art. 10
-Art. 11 Abs. 1
-Art. 11 Abs. 2
-Art. 11 Abs. 5
-Art. 11 Abs. 5, a)
-Art. 11 Abs. 5, b)
-Art. 11 Abs. 7
-Art. 13 Abs. 1
-Art. 14
-Art. 14
-Art. 14 Abs. 1
-Art. 14 Abs. 1, a)
-Art. 14 Abs. 1, b)
-Art. 14 Abs. 1, c)
-Art. 14 Abs. 1, d)
-Art. 14 Abs. 2
-Art. 14 Abs. 3
-Art. 15 Abs. 1
-Art. 17 Abs. 1
-Titel 5.
-Art. 19a
-Titel 6.
-Art. 20a
 
-Beschluss
-03.12.1978
-07.12.2011
-10.12.2008
-10.12.2008
-10.12.2008
-07.12.2011
-18.11.2014
-12.06.1994
-18.11.2014
-01.09.2016
-12.06.1994
-07.12.2011
-12.06.1994
-12.06.1994
-18.11.2014
-12.06.1994
-18.11.2014
-12.06.1994
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-12.06.1994
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-12.06.1994
-12.06.1994
-16.06.2010
-16.06.2010
-16.06.2010
-18.11.2014
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.12.1978 | 01.01.1979 | Erstfassung | - |
+| Erlasstitel | 21.10.2024 | 01.01.2025 | geändert | 2025-018 |
+| Art. 1 Abs. 2 | 21.10.2024 | 01.01.2025 | geändert | 2025-018 |
+| Art. 2 Abs. 1 | 21.10.2024 | 01.01.2025 | geändert | 2025-018 |
+| Art. 2 Abs. 3 | 07.12.2011 | 01.01.2013 | geändert | - |
+| Art. 2 Abs. 5 | 10.12.2008 | 01.08.2009 | eingefügt | - |
+| Art. 2 Abs. 6 | 10.12.2008 | 01.08.2009 | eingefügt | - |
+| Art. 2 Abs. 7 | 10.12.2008 | 01.08.2009 | eingefügt | - |
+| Art. 3 | 07.12.2011 | 01.01.2013 | totalrevidiert | - |
+| Art. 4 | 21.10.2024 | 01.01.2025 | Titel geändert | 2025-018 |
+| Art. 4 Abs. 2 | 22.10.2024 | 01.01.2025 | eingefügt | 2025-020 |
+| Art. 4a | 18.11.2014 | 01.01.2016 | eingefügt | 2014-031 |
+| Titel 2. | 22.10.2024 | 01.01.2025 | geändert | 2025-020 |
+| Art. 5 | 12.06.1994 | 01.10.1994 | totalrevidiert | - |
+| Art. 5 Abs. 1 | 21.10.2024 | 01.01.2025 | geändert | 2025-018 |
+| Art. 5 Abs. 2 | 21.10.2024 | 01.01.2025 | geändert | 2025-018 |
+| Art. 5 Abs. 3 | 21.10.2024 | 01.01.2025 | geändert | 2025-018 |
+| Art. 5 Abs. 4 | 21.10.2024 | 01.01.2025 | geändert | 2025-018 |
+| Art. 5 Abs. 5 | 18.11.2014 | 01.01.2016 | aufgehoben | 2014-031 |
+| Art. 5a | 01.09.2016 | 01.01.2017 | eingefügt | 2016-030 |
+| Art. 6 | 12.06.1994 | 01.10.1994 | totalrevidiert | - |
+| Art. 6 Abs. 2 | 21.10.2024 | 01.01.2025 | geändert | 2025-018 |
+| Art. 6 Abs. 3 | 07.12.2011 | 01.01.2013 | geändert | - |
+| Art. 7 | 12.06.1994 | 01.10.1994 | aufgehoben | - |
+| Art. 8 | 12.06.1994 | 01.10.1994 | aufgehoben | - |
+| Art. 9 | 18.11.2014 | 01.01.2016 | aufgehoben | 2014-031 |
+| Art. 10 | 12.06.1994 | 01.10.1994 | totalrevidiert | - |
+| Art. 10 | 18.11.2014 | 01.01.2016 | aufgehoben | 2014-031 |
+| Art. 11 | 22.10.2024 | 01.01.2025 | Titel geändert | 2025-020 |
+| Art. 11 Abs. 1 | 12.06.1994 | 01.10.1994 | geändert | - |
+| Art. 11 Abs. 1 | 21.10.2024 | 01.01.2025 | geändert | 2025-018 |
+| Art. 11 Abs. 1 | 22.10.2024 | 01.01.2025 | aufgehoben | 2025-020 |
+| Art. 11 Abs. 2 | 18.11.2014 | 01.01.2016 | geändert | 2014-031 |
+| Art. 11 Abs. 2 | 21.10.2024 | 01.01.2025 | geändert | 2025-018 |
+| Art. 11 Abs. 2 | 22.10.2024 | 01.01.2025 | geändert | 2025-020 |
+| Art. 11 Abs. 3 | 22.10.2024 | 01.01.2025 | geändert | 2025-020 |
+| Art. 11 Abs. 4 | 22.10.2024 | 01.01.2025 | geändert | 2025-020 |
+| Art. 11 Abs. 5 | 18.11.2014 | 01.01.2016 | geändert | 2014-031 |
+| Art. 11 Abs. 5, a) | 18.11.2014 | 01.01.2016 | eingefügt | 2014-031 |
+| Art. 11 Abs. 5, a) | 22.10.2024 | 01.01.2025 | geändert | 2025-020 |
+| Art. 11 Abs. 5, b) | 18.11.2014 | 01.01.2016 | eingefügt | 2014-031 |
+| Art. 11 Abs. 5, b) | 22.10.2024 | 01.01.2025 | geändert | 2025-020 |
+| Art. 11 Abs. 5, c) | 22.10.2024 | 01.01.2025 | eingefügt | 2025-020 |
+| Art. 11 Abs. 6 | 22.10.2024 | 01.01.2025 | geändert | 2025-020 |
+| Art. 11 Abs. 7 | 18.11.2014 | 01.01.2016 | eingefügt | 2014-031 |
+| Art. 11 Abs. 7 | 22.10.2024 | 01.01.2025 | aufgehoben | 2025-020 |
+| Art. 11a | 22.10.2024 | 01.01.2025 | eingefügt | 2025-020 |
+| Art. 11b | 22.10.2024 | 01.01.2025 | eingefügt | 2025-020 |
+| Art. 11c | 22.10.2024 | 01.01.2025 | eingefügt | 2025-020 |
+| Art. 12 | 21.10.2024 | 01.01.2025 | aufgehoben | 2025-018 |
+| Art. 13 Abs. 1 | 18.11.2014 | 01.01.2016 | aufgehoben | 2014-031 |
+| Art. 13 Abs. 2 | 14.06.2022 | 01.01.2025 | geändert | 2023-008 |
+| Art. 14 | 12.06.1994 | 01.10.1994 | totalrevidiert | - |
+| Art. 14 | 18.11.2014 | 01.01.2016 | Titel geändert | 2014-031 |
+| Art. 14 Abs. 1 | 18.11.2014 | 01.01.2016 | geändert | 2014-031 |
+| Art. 14 Abs. 1, a) | 18.11.2014 | 01.01.2016 | eingefügt | 2014-031 |
+| Art. 14 Abs. 1, b) | 18.11.2014 | 01.01.2016 | eingefügt | 2014-031 |
+| Art. 14 Abs. 1, c) | 18.11.2014 | 01.01.2016 | eingefügt | 2014-031 |
+| Art. 14 Abs. 1, d) | 18.11.2014 | 01.01.2016 | eingefügt | 2014-031 |
+| Art. 14 Abs. 1, d) | 21.10.2024 | 01.01.2025 | geändert | 2025-018 |
+| Art. 14 Abs. 1, e) | 21.10.2024 | 01.01.2025 | eingefügt | 2025-018 |
+| Art. 14 Abs. 2 | 18.11.2014 | 01.01.2016 | geändert | 2014-031 |
+| Art. 14 Abs. 2 | 21.10.2024 | 01.01.2025 | aufgehoben | 2025-018 |
+| Art. 14 Abs. 3 | 18.11.2014 | 01.01.2016 | eingefügt | 2014-031 |
+| Art. 15 Abs. 1 | 12.06.1994 | 01.10.1994 | geändert | - |
+| Art. 17 Abs. 1 | 12.06.1994 | 01.10.1994 | geändert | - |
+| Titel 5. | 16.06.2010 | 01.01.2011 | geändert | 2010, 2406 |
+| Art. 19a | 16.06.2010 | 01.01.2011 | eingefügt | 2010, 2406 |
+| Titel 6. | 16.06.2010 | 01.01.2011 | eingefügt | 2010, 2406 |
+| Art. 20 | 21.10.2024 | 01.01.2025 | aufgehoben | 2025-018 |
+| Art. 20a | 18.11.2014 | 01.01.2016 | eingefügt | 2014-031 |
 
-Inkrafttreten
-01.01.1979
-01.01.2013
-01.08.2009
-01.08.2009
-01.08.2009
-01.01.2013
-01.01.2016
-01.10.1994
-01.01.2016
-01.01.2017
-01.10.1994
-01.01.2013
-01.10.1994
-01.10.1994
-01.01.2016
-01.10.1994
-01.01.2016
-01.10.1994
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.10.1994
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.10.1994
-01.10.1994
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2016
-
-Änderung
-Erstfassung
-geändert
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-totalrevidiert
-aufgehoben
-eingefügt
-totalrevidiert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-totalrevidiert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-
-AGS Fundstelle
-2014-031
-2014-031
-2016-030
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2010, 2406
-2010, 2406
-2010, 2406
-2014-031
-
-9
+[^1]: B vom 12. Juni 1978, 200; GRP 1978/79, 375, 380, 422
+[^2]: SR 210; siehe dazu GrV über die Bevorschussung von Unterhaltsbeiträgen für unmündige Kinder, BR 215.050
+[^3]: SR 851.1
+[^4]: SR 851.1
+[^5]: SR 851.1
+[^6]: BG vom 24. Juni 1977 über die Unterstützung Bedürftiger, SR 851.1
+[^7]: BR 546.300
+[^8]: DVS
+[^9]: SR 312.0
+[^10]: BR 350.100
+[^11]: aRB 1431 und Revision AGS 1967, 356
+[^12]: BR 935.100
+[^13]: Änderungen bisherigen Rechts werden nicht aufgeführt.
