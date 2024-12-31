@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.060"
 title: "Verordnung über das Aufnahmeverfahren an den Mittelschulen"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/242176/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249198/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8882"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung über das Aufnahmeverfahren an den
 Mittelschulen (AufnahmeV)
-Vom 2. September 2008 (Stand 1. August 2024)
+Vom 2. September 2008 (Stand 1. Januar 2025)
 
 Gestützt auf Art. 45 der Kantonsverfassung1) sowie Art. 19 des Mittelschulgesetzes2)
 von der Regierung erlassen am 2. September 2008
@@ -153,7 +153,7 @@ Art. 4e *
 5. Rechtsweg
 1
 Nach Ausschöpfung des schulinternen Rechtsmittelverfahrens können Entscheide
-über nicht bestandene schriftliche Prüfungen und das nicht bestandene Aufnahmeverfahren innert zehn Tagen beim Verwaltungsgericht angefochten werden.
+über nicht bestandene schriftliche Prüfungen und das nicht bestandene Aufnahmeverfahren innert zehn Tagen beim Obergericht angefochten werden. *
 
 2. Organisation der kantonalen Aufnahmeprüfung *
 Art. 5
@@ -1106,6 +1106,7 @@ Beschluss
 25.06.2019
 25.06.2019
 25.06.2019
+04.04.2023
 29.04.2024
 29.04.2024
 29.04.2024
@@ -1150,6 +1151,7 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
+01.01.2025
 01.08.2024
 01.08.2024
 01.08.2024
@@ -1194,6 +1196,7 @@ Art. 22 Abs. 1, 3.
 Art. 23 Abs. 2
 Art. 25
 Art. 28a
+Art. 4e Abs. 1
 Art. 1 Abs. 1
 Art. 3 Abs. 1
 Art. 4 Abs. 1, 4.
@@ -1248,6 +1251,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 AGS Fundstelle
 2019-009
@@ -1282,6 +1286,7 @@ AGS Fundstelle
 2019-009
 2019-009
 2019-009
+2023-009
 2024-009
 2024-009
 2024-009
@@ -1349,6 +1354,7 @@ Art. 4b Abs. 4
 Art. 4c
 Art. 4d
 Art. 4e
+Art. 4e Abs. 1
 Titel 2.
 Art. 6 Abs. 1
 Art. 6 Abs. 1
@@ -1357,7 +1363,6 @@ Art. 6 Abs. 3
 Art. 6 Abs. 3
 Art. 6 Abs. 3
 Art. 6 Abs. 4
-Art. 7
 Art. 7
 Art. 7
 
@@ -1414,6 +1419,7 @@ Beschluss
 25.06.2019
 25.06.2019
 25.06.2019
+04.04.2023
 27.06.2017
 21.06.2011
 30.06.2015
@@ -1424,7 +1430,6 @@ Beschluss
 25.06.2019
 21.06.2011
 30.06.2015
-27.06.2017
 
 Inkrafttreten
 01.09.2008
@@ -1477,6 +1482,7 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
+01.01.2025
 01.08.2017
 01.08.2011
 01.08.2015
@@ -1487,7 +1493,6 @@ Inkrafttreten
 01.08.2019
 01.08.2011
 01.08.2015
-01.08.2017
 
 Änderung
 Erstfassung
@@ -1544,13 +1549,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
 eingefügt
 totalrevidiert
 Titel geändert
-aufgehoben
 
 AGS Fundstelle
 2015-029
@@ -1600,6 +1605,7 @@ AGS Fundstelle
 2019-009
 2019-009
 2019-009
+2023-009
 2017-027
 2015-029
 2015-029
@@ -1607,10 +1613,10 @@ AGS Fundstelle
 2017-027
 2019-009
 2015-029
-2017-027
 
 425.060
 Element
+Art. 7
 Art. 7 Abs. 1
 Art. 7 Abs. 1, 1.
 Art. 7 Abs. 1, 2.
@@ -1676,9 +1682,9 @@ Art. 17 Abs. 1
 Art. 17 Abs. 1
 Art. 17 Abs. 1
 Art. 17 Abs. 1
-Art. 17 Abs. 1, 1.
 
 Beschluss
+27.06.2017
 30.06.2015
 30.06.2015
 30.06.2015
@@ -1744,9 +1750,9 @@ Beschluss
 19.06.2018
 25.06.2019
 29.04.2024
-25.06.2019
 
 Inkrafttreten
+01.08.2017
 01.08.2015
 01.08.2015
 01.08.2015
@@ -1812,9 +1818,9 @@ Inkrafttreten
 01.08.2018
 01.08.2019
 01.08.2024
-01.08.2019
 
 Änderung
+aufgehoben
 geändert
 aufgehoben
 aufgehoben
@@ -1880,9 +1886,9 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 
 AGS Fundstelle
+2017-027
 2015-029
 2015-029
 2015-029
@@ -1941,12 +1947,12 @@ AGS Fundstelle
 2018-008
 2019-009
 2024-009
-2019-009
 
 15
 
 425.060
 Element
+Art. 17 Abs. 1, 1.
 Art. 17 Abs. 1, 2.
 Art. 17 Abs. 1, 3.
 Art. 17 Abs. 1, 4.
@@ -1998,6 +2004,7 @@ Beschluss
 25.06.2019
 25.06.2019
 25.06.2019
+25.06.2019
 27.06.2017
 30.06.2015
 12.05.2009
@@ -2037,6 +2044,7 @@ Beschluss
 25.06.2019
 
 Inkrafttreten
+01.08.2019
 01.08.2019
 01.08.2019
 01.08.2019
@@ -2086,6 +2094,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -2125,6 +2134,7 @@ eingefügt
 aufgehoben
 
 AGS Fundstelle
+2019-009
 2019-009
 2019-009
 2019-009
