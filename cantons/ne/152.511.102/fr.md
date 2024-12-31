@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.102"
 title: "Arrêté réglant les modalités de validation et de rémunération du service de piquet dans l'administration cantonale"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208779/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250234/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12252"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ réglant les modalités de validation et de rémunération du
 service de piquet dans l'administration cantonale
 
 Etat au
-25 mai 2021
+1er janvier 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -44,11 +44,9 @@ disposition.
 Champ
 d'application
 
-Art. 23) Le présent arrêté s'applique aux services et offices de l'administration
-cantonale, à l'exception des titulaires de fonctions publiques concernés par le
-règlement concernant les conditions de travail du personnel du garage de l'Etat,
-du personnel du garage du centre d'entretien routier N 5 et des cantonniers de
-l'Etat, du 14 juillet 1982.
+Art. 23) Le présent arrêté s’applique aux services et offices de l’administration
+cantonale, à l’exception du personnel d’exploitation du service des ponts et
+chaussées.
 
 Définition
 
@@ -68,8 +66,9 @@ Un service de piquet peut être organisé dès que l’indice de gravité mentio
 FO 2010 No 27
 1) RSN 152.510
 2) RSN 152.511.10
-3) Teneur selon A du 6 septembre 2011 (FO 2011 N° 36) avec effet au 1er octobre 2011 et A du
-14 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
+3) Teneur selon A du 6 septembre 2011 (FO 2011 N° 36) avec effet au 1 er octobre 2011, A du 14
+décembre 2011 (FO 2011 N° 50) avec effet au 1er janvier 2012 et A du 27 novembre 2024 (FO
+2024 N° 48) avec effet au 1er janvier 2025
 
 1
 
