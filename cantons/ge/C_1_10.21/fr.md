@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2024-08-27"
-source: "https://www.lexfind.ch/tolv/245417/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249877/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 août 2024
+Dernières modifications au 1er janvier 2025
 
 Règlement de l’enseignement
 primaire
@@ -370,7 +370,7 @@ général établi par le département.(32)
 d’adaptation à la vie scolaire et sociale, une formation appropriée, correspondant notamment à ses aptitudes.
 Ils s’efforcent en outre de placer les enfants dans des conditions les plus favorables à leur développement.
 3 A cet effet, ils sont tenus de collaborer avec l’école et, lorsque les circonstances l’exigent, avec les services
-de l’office de l'enfance et de la jeunesse et l'office médico-pédagogique.(32)
+de l’office cantonal de l'enfance et de la jeunesse et de l'office médico-pédagogique.(48)
 Art. 20(32) Présence obligatoire à l’école
 La présence à l'école est obligatoire.
 Art. 20A(18) Eloignement momentané
@@ -383,8 +383,8 @@ a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des p
 de l'établissement;
 b) et/ou, au besoin, d'un accompagnement éducatif ou d'un soutien psychologique, avec l'accord des
 parents.(32)
-4 La direction de l'établissement peut demander la contribution des services de l’office de l'enfance et de la
-jeunesse(25), de l'office médico-pédagogique ou d'autres institutions.
+4 La direction de l'établissement peut demander la contribution des services de l’office cantonal de l'enfance et
+de la jeunesse, de l'office médico-pédagogique ou d'autres institutions.(48)
 
 Section 2
 
@@ -438,7 +438,7 @@ Art. 23A(36) Elèves admis à l'enseignement primaire – Années scolaires 2017
 pour autant qu'ils aient déposé leur demande d'admission dans le délai fixé par le département :(32)
 a) les élèves genevois domiciliés hors canton;(32)
 b) les élèves habitant en France voisine dont l'un des parents au moins est assujetti à Genève à l'impôt sur
-le revenu de l'activité rémunérée qu'il exerce de manière permanente dans le canton.(24)
+le revenu de l'activité rémunérée qu'il exerce de manière permanente dans le canton. (24)
 2 Les enfants non genevois domiciliés hors canton peuvent être scolarisés très exceptionnellement à Genève,
 selon les termes fixés par la convention intercantonale réglant la fréquentation d'une école située dans un autre
 canton que celui de domicile.
@@ -477,7 +477,7 @@ déroulement de la scolarité de l’élève et/ou le bon fonctionnement de l'é
 6 Pour les élèves qui fréquentent un dispositif spécifique, des exceptions au lieu de scolarisation peuvent être
 prévues par la direction générale de l’enseignement obligatoire lorsque l'élève est inscrit en enseignement
 régulier et par la direction générale de l'office médico-pédagogique lorsque l'élève est inscrit en enseignement
-spécialisé. Ces décisions ne sont pas sujettes à recours.(44)
+spécialisé. Ces décisions ne sont pas sujettes à recours. (44)
 7 Enfin, la direction de l’établissement peut, à titre exceptionnel, accorder des dérogations, notamment en cas
 de changement de domicile, de manière à permettre à l'élève de terminer l'année scolaire dans la classe où il
 l'a commencée.
@@ -658,7 +658,7 @@ négligence, commettent une faute disciplinaire et peuvent faire l'objet d'inter
 sanction disciplinaire, selon la gravité de l'infraction.
 Art. 38A(18) Interventions pédagogiques
 1 Sont de la compétence de l'enseignant les interventions pédagogiques suivantes :(32)
-a) la notification écrite aux parents de la transgression commise par l'élève; (32)
+a) la notification écrite aux parents de la transgression commise par l'élève;(32)
 b) la demande à l'élève de réparer sa faute dans la mesure du possible et le cas échéant de présenter ses
 excuses orales ou écrites;
 c) la rédaction par l'élève d'un travail de réflexion;
@@ -680,7 +680,8 @@ n'excédant pas 3 semaines au cours de la même année scolaire, assorti d'un en
 2 Toute sanction est assortie d'un travail scolaire à effectuer par l'élève, selon les cas à l'école ou à domicile
 sous la responsabilité de ses parents.(32)
 3 Toute sanction peut au besoin être assortie d'un accompagnement éducatif ou d'un soutien psychologique de
-l'élève avec l'accord des parents. Les services de l’office de l'enfance et de la jeunesse, l'office médicopédagogique ou d'autres institutions peuvent être sollicités à cet effet. (32)
+l'élève avec l'accord des parents. Les services de l’office cantonal de l'enfance et de la jeunesse, de l'office
+médico-pédagogique ou d'autres institutions peuvent être sollicités à cet effet. (48)
 4 Les parents sont informés à l'avance de l'exécution de la sanction et du travail attendu de l'élève. (32)
 Art. 38C(18) Suspension provisoire
 1 L'élève auquel une faute disciplinaire est reprochée peut être provisoirement suspendu des cours par la
@@ -692,8 +693,8 @@ a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des p
 de l'établissement scolaire;
 b) et/ou, au besoin, d'un accompagnement éducatif ou d’un soutien psychologique avec l'accord des
 parents.(32)
-4 La direction de l'établissement scolaire peut demander la contribution des services de l’office de l'enfance et
-de la jeunesse(25), de l'office médico-pédagogique ou d'autres institutions.
+4 La direction de l'établissement scolaire peut demander la contribution des services de l’office cantonal de
+l'enfance et de la jeunesse, de l'office médico-pédagogique ou d'autres institutions.(48)
 
 Chapitre VI
 
@@ -754,7 +755,7 @@ Evaluation certificative
 des travaux exécutés en classe, des interrogations écrites ou orales, des travaux personnels ou de la
 contribution effective de l'élève à des travaux de groupe.
 2 Dans l’évaluation du travail, il peut être tenu compte de la situation particulière de l’élève, telle que la santé,
-la langue maternelle ou un contexte exceptionnel, sous la responsabilité du directeur d’établissement scolaire. (32)
+la langue maternelle ou un contexte exceptionnel, sous la responsabilité du directeur d’établissement scolaire.(32)
 3 L'évaluation concerne les disciplines suivantes :
 a) français I (compréhension de l'écrit, production de l'écrit, compréhension de l'oral, production de l'oral);
 b) français II (grammaire, conjugaison, vocabulaire, orthographe);
@@ -1003,15 +1004,14 @@ finales et de 10 jours pour les décisions incidentes.(32)
 
 Chapitre VIII
 
-(21)
+(48)
 
-Prestations des services de l’office de l'enfance et de la jeunesse et
-de l'office médico-pédagogique
-(25)
+Prestations des services de l'office cantonal de l'enfance et de la
+jeunesse et de l'office médico-pédagogique
 
-Art. 60(43) Office de l'enfance et de la jeunesse et office médico-pédagogique
-Les prestations de l'office de l'enfance et de la jeunesse et de l'office médico-pédagogique sont réglées par le
-règlement d'application de la loi sur l'enfance et la jeunesse, du 9 juin 2021.
+Art. 60(48) Office cantonal de l'enfance et de la jeunesse et office médico-pédagogique
+Les prestations de l'office cantonal de l'enfance et de la jeunesse et de l'office médico-pédagogique sont réglées
+par le règlement d'application de la loi sur l'enfance et la jeunesse, du 9 juin 2021.
 
 Chapitre IX
 
@@ -1061,7 +1061,7 @@ Chapitre X
 Dispositions finales et transitoires
 
 Art. 62(43) Directives internes(18)
-1 La direction générale de l'enseignement obligatoire(30) complète et précise le présent règlement par des
+1 La direction générale de l'enseignement obligatoire (30) complète et précise le présent règlement par des
 directives internes établies et mises à jour en liaison avec les associations représentatives du personnel, les
 Source SILGENEVE PUBLIC, 16
 
@@ -1083,7 +1083,7 @@ interruption, les conditions prévues à l'article 23A.
 Modification du 28 février 2024
 2 Pour les années scolaires 2023-2024 et 2024-2025, en dérogation à l'article 56, alinéa 1, la fête des
 promotions des communes qui en font la demande auprès du département d'ici au 31 mars de l'année scolaire
-en cours peut avoir lieu dès le samedi qui précède la dernière semaine avant les vacances d'été. (46)
+en cours peut avoir lieu dès le samedi qui précède la dernière semaine avant les vacances d'été.(46)
 
 RSG
 
@@ -1343,6 +1343,8 @@ a. : 66, 68, 69, 70, 71 (d. : 72-75 >> 6164)
 46. n. : 64/2; n.t. : 64 (note)
 47. n.t. : rectification selon 7C/1, B 2 05
 (12C/2, 12D/1)
+48. n.t. : 19/3, 20A/4, 38B/3, 38C/4,
+chap. VIII, 60
 
 20.01.2016
 
@@ -1389,5 +1391,9 @@ a. : 66, 68, 69, 70, 71 (d. : 72-75 >> 6164)
 21.08.2023
 06.03.2024
 27.08.2024
+
+18.12.2024
+
+01.01.2025
 
 Source SILGENEVE PUBLIC, 19
