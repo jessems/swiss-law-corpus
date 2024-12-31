@@ -3,179 +3,110 @@ jurisdiction: "BS"
 number: "RiE 153.500"
 title: "Reglement über die Mitwirkung der Quartierbevölkerung der Gemeinde Riehen"
 lang: "de"
-version: "2010-09-19"
-source: "https://www.lexfind.ch/tolv/240904/de"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20153.500/versions/6452/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4814"
-format: "pdf"
+format: "lexwork"
 ---
 
-Mitwirkung der Quartierbevölkerung: Reglement
-
 RiE 153.500
 
-Reglement über die Mitwirkung der Quartierbevölkerung der Gemeinde
-Riehen
-Vom 7. September 2010 (Stand 19. September 2010)
+Reglement über die Mitwirkung der Quartierbevölkerung der Gemeinde Riehen
+
+Vom 7. September 2010 (Stand 1. Januar 2025)
+
 Der Gemeinderat Riehen
-erlässt gestützt auf § 55 der Verfassung des Kantons Basel-Stadt vom 23. März 2005 1) folgendes
-Reglement:
-§ 1
 
-Gegenstand
+erlässt gestützt auf § 55 der Verfassung des Kantons Basel-Stadt vom 23. März 2005[^1] folgendes Reglement:
 
-Dieses Reglement regelt den Einbezug der Quartierbevölkerung in die behördliche Meinungs- und
-Willensbildung in Belangen, von denen sie besonders betroffen ist.
-2
-Es regelt zudem die Gewährung eines finanziellen Beitrags der Gemeinde an Aktivitäten der Quar tiervereine.
-3
-Vorbehalten bleiben formelle Mitwirkungsverfahren, welche anderweitig geregelt sind.
-1
+###### § 1 Gegenstand
 
-§ 2
+<sup>1</sup> Dieses Reglement regelt den Einbezug der Quartierbevölkerung in die behördliche Meinungs- und Willensbildung in Belangen, von denen sie besonders betroffen ist.
 
-Zweck der Mitwirkung
+<sup>2</sup> Es regelt zudem die Gewährung finanzieller Beiträge der Gemeinde an Aktivitäten und Projekte der Quartiervereine und von Gruppierungen aus den Quartieren. \*
 
-Die Mitwirkung der betroffenen Bevölkerung dient dazu, deren Ansichten und Bedürfnisse wahrzunehmen und diese mit von der Gemeinde geplanten Vorhaben abzugleichen.
-1
+<sup>3</sup> Vorbehalten bleiben formelle Mitwirkungsverfahren, welche anderweitig geregelt sind.
 
-§ 3
+###### § 2 Zweck der Mitwirkung
 
-Art des Einbezugs
+<sup>1</sup> Die Mitwirkung der betroffenen Bevölkerung dient dazu, deren Ansichten und Bedürfnisse wahrzunehmen und diese mit von der Gemeinde geplanten Vorhaben abzugleichen.
 
-Der Einbezug erfolgt in der Regel in Form einer Anhörung, verbunden mit einer möglichst frühzeitigen Information.
-2
-Fallbezogen kann von den zuständigen Stellen der Gemeinde eine weiter gehende Mitwirkung vorgesehen werden.
-1
+###### § 3 Art des Einbezugs
 
-§ 4
+<sup>1</sup> Der Einbezug erfolgt in der Regel in Form einer Anhörung, verbunden mit einer möglichst frühzeitigen Information.
 
-Kreis der einzubeziehenden Bevölkerung
+<sup>2</sup> Fallbezogen kann von den zuständigen Stellen der Gemeinde eine weiter gehende Mitwirkung vorgesehen werden.
 
-Der Kreis der zu einem Vorhaben einzubeziehenden Bevölkerung bestimmt sich nach Massgabe ihrer
-besonderen Betroffenheit.
-1
+###### § 4 Kreis der einzubeziehenden Bevölkerung
 
-§ 5
+<sup>1</sup> Der Kreis der zu einem Vorhaben einzubeziehenden Bevölkerung bestimmt sich nach Massgabe ihrer besonderen Betroffenheit.
 
-Quartiervereine
+###### § 5 Quartiervereine
 
-Will ein Quartierverein stellvertretend für die betroffene Bevölkerung in ein Vorhaben der Gemeinde
-einbezogen werden, so muss er folgende Voraussetzungen erfüllen:
-a)
-Organisation als gemeinnütziger Verein gemäss Art. 60ff des Zivilgesetzbuches,
-b)
-politische und konfessionelle Neutralität,
-c)
-Förderung der Kontakte und des gegenseitigen Austauschs im Quartier als wichtige
-Zweckbestimmung des Vereins,
-d)
-mindestens 20 eingeschriebene Aktivmitglieder, die im betreffenden Quartier wohnen
-oder Inhaber von im Quartier ansässigen Geschäften sind.
-1
+<sup>1</sup> Will ein Quartierverein stellvertretend für die betroffene Bevölkerung in ein Vorhaben der Gemeinde einbezogen werden, so muss er folgende Voraussetzungen erfüllen:
 
-Ein Quartierverein kann zwei Quartiere vertreten, sofern die Voraussetzungen gemäss Abs. 1 Bst. c
-bis d für jedes der beiden Quartiere gegeben sind.
-3
-Massgeblich ist die Quartiereinteilung des Gemeindegebiets gemäss Anhang zu diesem Reglement.
-2
+- a) Organisation als gemeinnütziger Verein gemäss Art. 60ff. des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907;
+- b) politische und konfessionelle Neutralität;
+- c) Förderung der Kontakte und des gegenseitigen Austauschs im Quartier als wichtige Zweckbestimmung des Vereins;
+- d) mindestens 20 eingeschriebene Aktivmitglieder, die im betreffenden Quartier wohnen oder Inhaber von im Quartier ansässigen Geschäften sind.
 
-§ 6
+<sup>2</sup> Ein Quartierverein kann zwei Quartiere vertreten, sofern die Voraussetzungen gemäss Abs. 1 lit. c bis d für jedes der beiden Quartiere gegeben sind.
 
-Förderung der Aktivitäten der Quartiervereine durch die Gemeinde
+<sup>3</sup> Massgeblich ist die Quartiereinteilung des Gemeindegebiets gemäss Anhang zu diesem Reglement.
 
-Die Gemeinde kann die gemäss § 5 konstituierten Quartiervereine mit einem jährlichen finanziellen
-Beitrag unterstützen.
-1
+###### § 6 Grundbeitrag an die Quartiervereine \*
 
-1)
+<sup>1</sup> Die Gemeinde kann die gemäss § 5 konstituierten Quartiervereine mit einem jährlichen finanziellen Grundbeitrag aus der Quartierförderung unterstützen. \*
 
-SG 111.100.
+<sup>2</sup> Die finanzielle Unterstützung ist an einen aktiven Beitrag des Quartiervereins an das Quartierleben geknüpft.
 
-1
+<sup>3</sup> Die in der Gemeindeverwaltung bestehende Ansprechstelle für Quartierbelange gewährleistet die Verbindung von den Quartiervereinen zu den zuständigen Fachstellen der Verwaltung und zum Gemeinderat.
 
-Mitwirkung der Quartierbevölkerung: Reglement
+###### § 6a \* Förderung von Projekten in den Quartieren
 
-RiE 153.500
+<sup>1</sup> Auf Gesuch hin kann die Gemeinde Projekte und Aktivitäten von Quartiervereinen und privaten Gruppierungen aus den Quartieren, sofern sie im Sinne von § 5 Abs. 1 lit. b und c agieren, durch einen finanziellen Beitrag oder Sachleitungen unterstützen.
 
-Die finanzielle Unterstützung ist an einen aktiven Beitrag des Quartiervereins an das Quartierleben
-geknüpft.
-3
-Die in der Gemeindeverwaltung bestehende Ansprechstelle für Quartierbelange gewährleistet die
-Verbindung von den Quartiervereinen zu den zuständigen Fachstellen der Verwaltung und zum
-Gemeinderat.
-2
+<sup>2</sup> Die Projekte und Aktivitäten müssen den Interessen eines Quartiers dienen.
 
-§ 7
-1
+<sup>3</sup> Die Beiträge erfolgen in Form:
 
-2)
+- a) einer Anschubfinanzierung eines längerfristigen Projekts;
+- b) einer Unterstützung von einmaligen Projekten und Aktivitäten;
+- c) von Sachleistungen oder finanziellen Beiträgen an Sachgegenständen.
 
-Publikation und Wirksamkeit
+<sup>4</sup> Freizeitaktivitäten von Quartiervereinen können auf Antrag auch von der Freizeitförderung der Gemeinde unterstützt werden.
 
-Dieses Reglement wird publiziert; es wird sofort wirksam. 2)
+<sup>5</sup> Die zuständige Stelle der Gemeindeverwaltung erlässt eine entsprechende Richtlinie mit den Kriterien für die unterstützungsberechtigten Aktivitäten.
 
-Wirksam seit 19. 9. 2010.
+###### § 7 Publikation und Wirksamkeit
 
-2
-
-RiE 153.500
-
-Mitwirkung der Quartierbevölkerung: Reglement
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-07.09.2010
-
-19.09.2010
-
-Erlass
-
-Erstfassung
+<sup>1</sup> Dieses Reglement wird publiziert; es wird sofort wirksam.[^2]
 
 18.09.2010
 
-3
+# Anhänge
 
-RiE 153.500
+- [Anhang 01: Quartiereinteilung der Gemeinde Riehen](https://www.gesetzessammlung.bs.ch/api/annex_document_dictionaries/15027)
 
-Mitwirkung der Quartierbevölkerung: Reglement
+# Änderungstabelle - Nach Beschluss
 
-Änderungstabelle - Nach Artikel
-Element
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 07.09.2010 | 19.09.2010 | Erlass | Erstfassung | 18.09.2010 |
+| 05.11.2024 | 01.01.2025 | § 1 Abs. 2 | geändert | KB 23.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 6 | Titel geändert | KB 23.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 6 Abs. 1 | geändert | KB 23.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 6a | eingefügt | KB 23.11.2024 |
 
-Beschluss
+# Änderungstabelle - Nach Artikel
 
-Inkrafttreten
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 07.09.2010 | 19.09.2010 | Erstfassung | 18.09.2010 |
+| § 1 Abs. 2 | 05.11.2024 | 01.01.2025 | geändert | KB 23.11.2024 |
+| § 6 | 05.11.2024 | 01.01.2025 | Titel geändert | KB 23.11.2024 |
+| § 6 Abs. 1 | 05.11.2024 | 01.01.2025 | geändert | KB 23.11.2024 |
+| § 6a | 05.11.2024 | 01.01.2025 | eingefügt | KB 23.11.2024 |
 
-Änderung
-
-Fundstelle
-
-Erlass
-
-07.09.2010
-
-19.09.2010
-
-Erstfassung
-
-18.09.2010
-
-4
-
-Mitwirkung der Quartierbevölkerung: Reglement
-
-Anhang
-
-RiE 153.500
-
-1
+[^1]: SG 111.100.
+[^2]: Wirksam seit 19. 9. 2010.
