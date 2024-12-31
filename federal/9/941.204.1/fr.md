@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/608"
 title: "Ordonnance du DFJP du 10 septembre 2012 sur les déclarations de quantité dans la vente en vrac et sur les préemballages (ODqua-DFJP)"
 short: "ODqua-DFJP"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/608/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-608-20200101-fr-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/608/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-608-20250101-fr-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFJP<br>sur les déclarations de quantité dans la vente en vrac e
 
 (ODqua-DFJP)
 
-du 10 septembre 2012 (État le 1<sup>er</sup> janvier 2020)
+du 10 septembre 2012 (État le 1<sup>er</sup> janvier 2025)
 
 Le Département fédéral de justice et police (DFJP),
 
@@ -30,8 +30,8 @@ arrête:
 
 Au lieu de la quantité nette, la quantité ci-après est déterminante dans les cas suivants:[^3]
 
-- a. pour les marchandises offertes dans la vente en vrac pesées par le consommateur (art. 5, al. 1, ODqua): le poids net plus le poids du sac ou autre emballage, pour autant que celui-ci ne dépasse pas 2 g;
-- a<sup>bis</sup>.[^4] pour les denrées alimentaires offertes dans la vente en vrac contenant des parties non comestibles pour des raisons liées à la production, qui ne peuvent pas être enlevées avant le pesage sans endommager la denrée alimentaire, telles que les agrafes de saucisses ou les pics: le poids net plus le poids de ces parties;
+- a.[^4] …
+- a<sup>bis</sup>.[^5] pour les denrées alimentaires offertes dans la vente en vrac contenant des parties non comestibles pour des raisons liées à la production, qui ne peuvent pas être enlevées avant le pesage sans endommager la denrée alimentaire, telles que les agrafes de saucisses ou les pics: le poids net plus le poids de ces parties;
 - b. pour les sucreries telles que les bonbons ou les pralinés offerts emballés dans la vente en vrac: le poids net plus le poids de l’emballage;
 - c.
   pour le fromage «Vacherin Mont-d’or»: le poids brut:
@@ -40,7 +40,7 @@ Au lieu de la quantité nette, la quantité ci-après est déterminante dans les
   - 3. si la déclaration «brut» figure en toutes lettres, est facilement lisible et se trouve à côté de la déclaration du poids;
 - d. pour le fromage entouré d’une écorce en bois: le poids net plus le poids de l’écorce;
 - e. pour les préemballages de copeaux ou de granulés de bois: le poids commercial défini à l’annexe 1;
-- f.[^5] pour les préemballages de liquides contenant des ingrédients solides, comme des herbes aromatiques, des épices, des fruits et des morceaux de fruits: le volume du liquide y compris les ingrédients.
+- f.[^6] pour les préemballages de liquides contenant des ingrédients solides, comme des herbes aromatiques, des épices, des fruits et des morceaux de fruits: le volume du liquide y compris les ingrédients.
 
 <sup>2</sup> En dérogation à la règle fixée à l’art. 3, al. 2, ODqua, pour les marchandises surgelées et congelées comme les crèmes glacées, dont la quantité est déterminée d’après le volume, la température de référence pour la détermination de la quantité doit être inférieure à 0 °C.
 
@@ -50,15 +50,15 @@ Les marchandises ci-après peuvent être offertes à la pièce dans la vente en 
 
 - a. produits de boulangerie et de pâtisserie d’un poids inférieur ou égal à 150 g;
 - b. produits de pâtisserie d’un poids supérieur à 150 g, si la vente à la pièce est conforme aux usages commerciaux;
-- c.[^6] pralinés et produits de confiserie au chocolat selon l’annexe 6, ch. 13 et 16 de l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires d’origine végétale, les champignons et le sel comestible[^7] d’un poids inférieur ou égal à 50 g la pièce;
-- d.[^8] saucisses d’un poids inférieur ou égal à 200 g;
+- c.[^7] pralinés et produits de confiserie au chocolat selon l’annexe 6, ch. 13 et 16 de l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires d’origine végétale, les champignons et le sel comestible[^8] d’un poids inférieur ou égal à 50 g la pièce;
+- d.[^9] saucisses d’un poids inférieur ou égal à 200 g;
 - e. spécialités fromagères produites en petites meules, comme les tommes, les formaggini et le fromage de chèvre dont le poids est inférieur ou égal à 150 g;
 - f. fruits et légumes cités à l’annexe 2;
 - g. marchandises autres que des denrées alimentaires, pour lesquelles le nombre de pièces peut être déclaré comme quantité nominale des préemballages selon l’art. 10, al. 3, ODqua.
 
 ###### Art. 3 Pains (art. 5, al. 2, ODqua)
 
-Les pains offerts dans la vente en vrac ne doivent pas être pesés conformément à l’art. 5, al. 1, ODqua, si entre une et huit heures après la fin de la cuisson:[^9]
+Les pains offerts dans la vente en vrac ne doivent pas être pesés conformément à l’art. 5, al. 1, ODqua, si entre une et huit heures après la fin de la cuisson:[^10]
 
 - a. ils satisfont aux prescriptions applicables à la quantité minimale mentionnées à l’art. 4, al. 3, ODqua, ou
 - b. ils satisfont par analogie aux exigences applicables au contenu des préemballages selon l’art. 19 ODqua.
@@ -82,15 +82,15 @@ Le nombre de pièces peut être déclaré comme quantité nominale en particulie
 - d. emballages portions de cubes d’allumage et d’allumes-gril;
 - e. os à mâcher pour chiens;
 - f. tablettes et sachets-portions de produit pour machines à laver et lave-vaisselle;
-- g.[^10] produits cosmétiques en petits emballages, tels que savons jusqu’à 50 g, emballages-portions de shampoing et de crèmes.
+- g.[^11] produits cosmétiques en petits emballages, tels que savons jusqu’à 50 g, emballages-portions de shampoing et de crèmes.
 
 <sup>2</sup>
 
-Le nombre de pièces peut être déclaré comme quantité nominale sur les denrées alimentaires suivantes selon l’art. 4 de la loi du 20 juin 2014 sur les denrées alimentaires[^11] et sur les produits du tabac suivants selon l’art. 2, let. d, de l’ordonnance du 27 octobre 2004 sur le tabac[^12]:[^13]
+Le nombre de pièces peut être déclaré comme quantité nominale sur les denrées alimentaires suivantes selon l’art. 4 de la loi du 20 juin 2014 sur les denrées alimentaires[^12] et sur les produits du tabac suivants selon l’art. 2, let. d, de l’ordonnance du 27 octobre 2004 sur le tabac[^13]:[^14]
 
-- a.[^14] fruits et légumes répertoriés à l’annexe 2, pour autant que le préemballage contienne au maximum trois pièces;
-- [tab] a<sup>bis</sup>.[^15] articles sucrés comme chewing-gums, bonbons à mâcher et mousses de confiserie, dont la quantité nominale est inférieure ou égale à 50 g;
-- a<sup>ter</sup>.[^16] épices dont le nombre de pièces contenu dans un préemballage est important pour le consommateur, comme les gousses de vanille, les bâtons de cannelle et les noix muscades;
+- a.[^15] fruits et légumes répertoriés à l’annexe 2, pour autant que le préemballage contienne au maximum trois pièces;
+- a<sup>bis</sup>.[^16] articles sucrés comme chewing-gums, bonbons à mâcher et mousses de confiserie, dont la quantité nominale est inférieure ou égale à 50 g;
+- a<sup>ter</sup>.[^17] épices dont le nombre de pièces contenu dans un préemballage est important pour le consommateur, comme les gousses de vanille, les bâtons de cannelle et les noix muscades;
 - b. comprimés d’édulcorants;
 - c. additifs alimentaires telles que les préparations vitaminées ou minéralisées;
 - d. cigarettes.
@@ -107,11 +107,11 @@ La procédure visant à déterminer le poids net des marchandises surgelées est
 
 La perte de poids entre le moment déterminant défini à l’art. 24, al. 1, ODqua, et le moment du contrôle officiel selon l’art. 35 ODqua est calculée selon l’annexe 5.
 
-###### Art. 9[^17]
+###### Art. 9[^18]
 
 ###### Art. 10 Abrogation du droit en vigueur
 
-L’ordonnance du 12 juin 1998 sur les prescriptions techniques concernant les déclarations de quantité figurant sur les préemballages industriels[^18] est abrogée.
+L’ordonnance du 12 juin 1998 sur les prescriptions techniques concernant les déclarations de quantité figurant sur les préemballages industriels[^19] est abrogée.
 
 ###### Art. 11 Entrée en vigueur
 
@@ -132,7 +132,7 @@ Annexe 1
 
 Le poids commercial des préemballages de granulés de bois (pellets) qui sont utilisés comme combustible, est égal:
 
-- – au poids du contenu à sec, plus un supplément d’humidité de 10 % maximum, si la norme ÖNORM M 7135[^19] est indiquée sur le préemballage;
+- – au poids du contenu à sec, plus un supplément d’humidité de 10 % maximum, si la norme ÖNORM M 7135[^20] est indiquée sur le préemballage;
 - – au poids du contenu à sec, plus un supplément d’humidité de 12 % maximum, si la norme susmentionnée n’est pas indiquée sur le préemballage.
 
 Annexe 2
@@ -145,67 +145,59 @@ Annexe 2
 
 Les fruits et légumes ci-après peuvent dans tous les cas être vendus à la pièce:
 
-Fruits exotiques
+Fruits exotiques Ananas
 
-- [tab] Ananas
-- [tab] Avocat
-- [tab] Banane
-- [tab] Poire Nashi
-- [tab] Carambole
-- [tab] Cherimoya
-- [tab] Granadilla
-- [tab] Grenade
-- [tab] Kaki
-- [tab] Figue de Barbarie (piquants)
-- [tab] Kiwi
-- [tab] Kiwi-Gold
-- [tab] Noix de coco
-- [tab] Litchi
-- [tab] Mangue
-- [tab] Papaye
-- [tab] Persimon
-- [tab] Pitahaya
-- [tab] Sharon
-- [tab] Tamarillo
+- Avocat
+- Banane
+- Poire Nashi
+- Carambole
+- Cherimoya
+- Granadilla
+- Grenade
+- Kaki
+- Figue de Barbarie (piquants)
+- Kiwi
+- Kiwi-Gold
+- Noix de coco
+- Litchi
+- Mangue
+- Papaye
+- Persimon
+- Pitahaya
+- Sharon
+- Tamarillo
 
-Agrumes
+Agrumes Grapefruit
 
-- [tab] Grapefruit
-- [tab] Limette
-- [tab] Pomelo
-- [tab] Sweetie
-- [tab] Citron
+- Limette
+- Pomelo
+- Sweetie
+- Citron
 
-Herbes aromatiques
+Herbes aromatiques Herbes en botte
 
-- [tab] Herbes en botte
-- [tab] Herbes en pot
+- Herbes en pot
 
-Légumes
+Légumes Légumes-fleurs tels qu’artichauts, choux-fleurs et brocolis
 
-- [tab] Légumes-fleurs tels qu’artichauts, choux-fleurs et brocolis
-- [tab] Carottes en botte
-- [tab] Concombre
-- [tab] Ail
-- [tab] Chou-rave
-- [tab] Poivron
-- [tab] Caldo Verde portugais
-- [tab] Grelos portugais
-- [tab] Radis en botte ou à la pièce
-- [tab] Radis tels que radis noirs, blancs, roses
-- [tab] Salades telles que batavia, feuille de chêne, iceberg, chicorée frisée, laitue pommée, laitue romaine, lollo
-- [tab] Maïs doux
-- [tab] Oignons frais en botte (3 pièces)
-- [tab] Oignon
-- [tab] Tresse d’oignons
+- Carottes en botte
+- Concombre
+- Ail
+- Chou-rave
+- Poivron
+- Caldo Verde portugais
+- Grelos portugais
+- Radis en botte ou à la pièce
+- Radis tels que radis noirs, blancs, roses
+- Salades telles que batavia, feuille de chêne, iceberg, chicorée frisée, laitue pommée, laitue romaine, lollo
+- Maïs doux
+- Oignons frais en botte (3 pièces)
+- Oignon
+- Tresse d’oignons
 
-Courges
+Courges Courges de différentes formes
 
-- [tab] Courges de différentes formes
-
-Melons
-
-- [tab] Melon et pastèque
+Melons Melon et pastèque
 
 ## 2 Fruits et légumes destinés à la consommation immédiate admis pour la vente à la pièce
 
@@ -219,7 +211,7 @@ Annexe 3
 
 ## 1 Appareillage
 
-- 1.1 Pour déterminer le poids égoutté, il convient d’utiliser un tamis d’une largeur de maille de 2,5 mm et d’une épaisseur de fil de 1,0 mm conforme à la recommandation OIML R 87 de l’Organisation internationale de métrologie légale (édition 2016)[^20].
+- 1.1 Pour déterminer le poids égoutté, il convient d’utiliser un tamis d’une largeur de maille de 2,5 mm et d’une épaisseur de fil de 1,0 mm conforme à la recommandation OIML R 87 de l’Organisation internationale de métrologie légale (édition 2016)[^21].
 - 1.2
   Le diamètre du tamis plat est de:
   - – 20 cm pour les préemballages dont la quantité nominale est inférieure ou égale à 850 ml;
@@ -243,7 +235,7 @@ Annexe 4
 
 ## 1 Appareillage
 
-Pour déterminer le poids net, il convient d’utiliser un tamis d’une largeur de maille de 2,5 mm et d’une épaisseur de fil de 1,0 mm conforme à la recommandation OIML R 87 de l’Organisation internationale de métrologie légale (édition 2016)[^21].
+Pour déterminer le poids net, il convient d’utiliser un tamis d’une largeur de maille de 2,5 mm et d’une épaisseur de fil de 1,0 mm conforme à la recommandation OIML R 87 de l’Organisation internationale de métrologie légale (édition 2016)[^22].
 
 ## 2 Procédure
 
@@ -282,11 +274,11 @@ Annexe 5
 
 [Bild]
 
-- G<sub>A</sub>: poids net théorique au moment déterminant
-- G<sub>G</sub>: poids du préemballage après n jours après le moment déterminant
-- n: temps écoulé en jours depuis le moment déterminant
-- r: perte de poids relative par jour, exprimée en pour mille
-
+-
+  - G<sub>A</sub>: poids net théorique au moment déterminant
+  - G<sub>G</sub>: poids du préemballage après n jours après le moment déterminant
+  - n: temps écoulé en jours depuis le moment déterminant
+  - r: perte de poids relative par jour, exprimée en pour mille
 - 2 La perte de poids relative (r) par jour doit être déterminée si possible de manière expérimentale, ou peut être reprise du tableau suivant:
 - *Perte de poids de la marchandise liée au nombre de jours; indication en pour mille du poids net théorique au moment déterminant*
 
@@ -323,21 +315,22 @@ Annexe 6
 [^1]: Le renvoi a l’annexe, 3, ch. 631, a été supprimé avec effet au 1er janvier 2020 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^2]: RS 941.204
 [^3]: Nouvelle teneur selon le ch. I de l’O du DFJP du 11 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4273).
-[^4]: Introduite par le ch. I de l’O du DFJP du 19 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4545).
-[^5]: Nouvelle teneur selon le ch. I de l’O du DFJP du 11 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4273).
+[^4]: Abrogée par le ch. I de l’O du DFJP du 11 nov. 2019, avec effet au 1er janv. 2025 (RO 2019 4273).
+[^5]: Introduite par le ch. I de l’O du DFJP du 19 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4545).
 [^6]: Nouvelle teneur selon le ch. I de l’O du DFJP du 11 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4273).
-[^7]: RS 817.022.17
-[^8]: Nouvelle teneur selon le ch. I de l’O du DFJP du 19 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4545).
-[^9]: Nouvelle teneur selon le ch. I de l’O du DFJP du 11 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4273).
+[^7]: Nouvelle teneur selon le ch. I de l’O du DFJP du 11 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4273).
+[^8]: RS 817.022.17
+[^9]: Nouvelle teneur selon le ch. I de l’O du DFJP du 19 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4545).
 [^10]: Nouvelle teneur selon le ch. I de l’O du DFJP du 11 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4273).
-[^11]: RS 817.0
-[^12]: RS 817.06
-[^13]: Nouvelle teneur selon le ch. I de l’O du DFJP du 11 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4273).
-[^14]: Introduite par le ch. I de l’O du DFJP du 19 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4545).
-[^15]: Anciennement let. a.
-[^16]: Introduite par le ch. I de l’O du DFJP du 11 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4273).
-[^17]: Abrogé par le ch. I de l’O du DFJP du 11 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 4273).
-[^18]: [RO 1998 1672, 2003 1762]
-[^19]: ÖNORM M 7135: 2000 11 01. Cette norme est disponible auprès de Austrian Standards, www.as-search.at, en allemand (Presslinge aus naturbelassenem Holz oder naturbelassener Rinde – Pellets und Bricketts – Anforderungen und Prüfbestimmungen) et en anglais (Compressed wood or compressed bark in natural state – Pellets and briquettes – Requirements and test specifications) ou peut être consultée auprès de l’Institut fédéral de métrologie (METAS), 3003 Berne-Wabern.
-[^20]: Les recommandations peuvent être consultées à l’adresse www.oiml.org/fr/publications/recommandations. Les informations concernant les recommandations de l’OIML peuvent être obtenues auprès de l’Institut fédéral de métrologie (METAS), 3003 Berne-Wabern.
+[^11]: Nouvelle teneur selon le ch. I de l’O du DFJP du 11 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4273).
+[^12]: RS 817.0
+[^13]: RS 817.06
+[^14]: Nouvelle teneur selon le ch. I de l’O du DFJP du 11 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4273).
+[^15]: Introduite par le ch. I de l’O du DFJP du 19 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4545).
+[^16]: Anciennement let. a.
+[^17]: Introduite par le ch. I de l’O du DFJP du 11 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4273).
+[^18]: Abrogé par le ch. I de l’O du DFJP du 11 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 4273).
+[^19]: [RO 1998 1672, 2003 1762]
+[^20]: ÖNORM M 7135: 2000 11 01. Cette norme est disponible auprès de Austrian Standards, www.as-search.at, en allemand (Presslinge aus naturbelassenem Holz oder naturbelassener Rinde – Pellets und Bricketts – Anforderungen und Prüfbestimmungen) et en anglais (Compressed wood or compressed bark in natural state – Pellets and briquettes – Requirements and test specifications) ou peut être consultée auprès de l’Institut fédéral de métrologie (METAS), 3003 Berne-Wabern.
 [^21]: Les recommandations peuvent être consultées à l’adresse www.oiml.org/fr/publications/recommandations. Les informations concernant les recommandations de l’OIML peuvent être obtenues auprès de l’Institut fédéral de métrologie (METAS), 3003 Berne-Wabern.
+[^22]: Les recommandations peuvent être consultées à l’adresse www.oiml.org/fr/publications/recommandations. Les informations concernant les recommandations de l’OIML peuvent être obtenues auprès de l’Institut fédéral de métrologie (METAS), 3003 Berne-Wabern.
