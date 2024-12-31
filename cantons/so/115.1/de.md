@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "115.1"
 title: "Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2023-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/115.1/versions/5344/show_as_json"
+version: "2025-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/115.1/versions/5497/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15829"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die wirkungsorientierte Verwaltungsführung
 
 (WoV-G)
 
-Vom 03.09.2003 (Stand 01.08.2023)
+Vom 03.09.2003 (Stand 01.01.2025)
 
 Der Kantonsrat von Solothurn
 
@@ -152,7 +152,7 @@ beschliesst:
 
 ###### § 15 Legislaturplan
 
-<sup>1</sup> Der Legislaturplan umschreibt die politischen Schwerpunkte der Amtsperiode. Er gibt insbesondere Auskunft darüber, welche politischen Ziele mit welchen Verwaltungsleistungen und Ressourcen innerhalb welcher Frist erreicht werden sollen. Er enthält eine Prioritätenordnung für die geplanten Massnahmen und die Planung der Gesetzgebung.
+<sup>1</sup> Der Legislaturplan umschreibt die politischen Schwerpunkte der Amtsperiode. Er gibt insbesondere Auskunft darüber, welche politischen Ziele mit welchen Massnahmen und in welchem Zeitrahmen erreicht werden sollen.\*
 
 <sup>2</sup> Der Regierungsrat erstellt den Legislaturplan und legt ihn dem Kantonsrat bis Ende Oktober des Wahljahres zur Kenntnisnahme vor.\*
 
@@ -975,6 +975,7 @@ GS 98, 185
 | 08.12.2021 | 01.06.2022 | § 23<sup>bis</sup> Abs. 3, b) | eingefügt | GS 2021, 62 |
 | 08.12.2021 | 01.06.2022 | § 23<sup>bis</sup> Abs. 3, c) | eingefügt | GS 2021, 62 |
 | 08.12.2021 | 01.06.2022 | § 23<sup>bis</sup> Abs. 3, d) | eingefügt | GS 2021, 62 |
+| 26.06.2024 | 01.01.2025 | § 15 Abs. 1 | geändert | GS 2024, 21 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -986,6 +987,7 @@ GS 98, 185
 | § 12 Abs. 3 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
 | § 13 Abs. 1 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
 | § 13 Abs. 2 | 22.03.2011 | 01.01.2012 | aufgehoben | GS 2011, 10 |
+| § 15 Abs. 1 | 26.06.2024 | 01.01.2025 | geändert | GS 2024, 21 |
 | § 15 Abs. 2 | 12.12.2012 | 07.05.2013 | geändert | GS 2012, 83 |
 | § 18 Abs. 1 | 12.12.2012 | 07.05.2013 | geändert | GS 2012, 83 |
 | § 18 Abs. 2 | 12.12.2012 | 07.05.2013 | geändert | GS 2012, 83 |
