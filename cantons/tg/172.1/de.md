@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "172.1"
 title: "Geschäftsreglement des Regierungsrates"
 lang: "de"
-version: "2024-06-01"
-source: "https://www.lexfind.ch/tolv/239647/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249404/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17717"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 172.1
 
 Geschäftsreglement des Regierungsrates * (GRR)
-vom 19. Dezember 1989 (Stand 1. Juni 2024)
+vom 19. Dezember 1989 (Stand 1. Januar 2025)
 
 1. Regierungsrat
 1.1. Allgemeines
@@ -470,6 +470,7 @@ Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
+Anhang 2
 
 8
 
@@ -503,6 +504,7 @@ Beschluss
 23.03.2016
 12.12.2017
 20.12.2022
+03.12.2024
 
 Inkrafttreten
 01.07.2020
@@ -532,6 +534,7 @@ Inkrafttreten
 01.06.2016
 01.01.2018
 01.01.2023
+01.01.2025
 
 Änderung
 geändert
@@ -549,6 +552,7 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -590,6 +594,7 @@ ABl. 50/2015
 ABl. 13/2016
 ABl. 50/2017
 ABl. 51/2022
+ABl. 49/2024
 
 172.1
 
@@ -642,7 +647,7 @@ Anhang 2
 Gliederung der Staatskanzlei und der Departemente
 Staatskanzlei (SK)
 Rechtsdienst; Aufsichtsstelle Datenschutz und Öffentlichkeitsprinzip; Dienststelle für
-Kommunikation; Parlamentsdienste; Regierungskanzlei; Dienststelle für Aussenbeziehungen; Dienststelle für Statistik; Büromaterial-, Lehrmittel- und Drucksachenzentrale.
+Kommunikation; Parlamentsdienste; Regierungskanzlei; Dienststelle für Aussenbeziehungen; Amt für Daten und Statistik; Büromaterial-, Lehrmittel- und Drucksachenzentrale; Finanzkontrolle.
 Die Staatskanzlei amtet auch als kantonales Wahl- und Abstimmungsbüro, führt das
 Protokoll des Grossen Rates, koordiniert und überwacht innerhalb der Verwaltung die
 Rechtsetzung und instruiert im Beschwerdeverfahren des Regierungsrates.
@@ -671,7 +676,7 @@ GRR
 Departement für Justiz und Sicherheit (DJS)
 Generalsekretariat
 Justiz: Amt für Handelsregister und Zivilstandswesen; Grundbuch- und Notariatsverwaltung; Amt für Betreibungs- und Konkurswesen; Staatsanwaltschaft; Amt für Justizvollzug; Strassenverkehrsamt; Eichamt; Migrationsamt; Jagd- und Fischereiverwaltung.
-Sicherheit: Kantonspolizei; Amt für Bevölkerungsschutz und Armee; Feuerschutzamt.
+Sicherheit: Kantonspolizei (inkl. Kantonale Notrufzentrale); Amt für Bevölkerungsschutz und Armee; Feuerschutzamt.
 Das Departement ist auch zuständig für die Justizverwaltung, das Bürgerrechts- und
 Pflegekinderwesen, Fragen betreffend Aufenthalt und Niederlassung, die Gewerbepolizei sowie den Straf- und Massnahmenvollzug. Es verkehrt mit der kantonalen Gebäudeversicherung.
 
@@ -683,11 +688,10 @@ Das Departement ist auch zuständig für Fragen der Wohnbauförderung und das ö
 
 Departement für Finanzen und Soziales (DFS)
 Generalsekretariat
-Finanzen: Personalamt; Finanzkontrolle; Finanzverwaltung; Steuerverwaltung.
+Finanzen: Personalamt; Finanzverwaltung; Steuerverwaltung.
 Soziales: Sozialamt des Kantons Thurgau; Amt für Gesundheit; Kantonales Laboratorium; Sozialversicherungszentrum Thurgau.
-Der Kantonsärztliche Dienst, der Kantonszahnarzt oder die Kantonszahnärztin, der
-Kantonsapotheker oder die Kantonsapothekerin und die Sanitätsnotrufzentrale 144
-sind Teil des Amtes für Gesundheit.
+Der Kantonsärztliche Dienst, der Kantonszahnarzt oder die Kantonszahnärztin und
+der Kantonsapotheker oder die Kantonsapothekerin sind Teil des Amtes für Gesundheit.
 Das Departement verkehrt mit der Thurgauer Kantonalbank, der Spital Thurgau AG
 und der Pensionskasse Thurgau. Es ist für das Salzregal und für die Medienpolitik
 zuständig.
