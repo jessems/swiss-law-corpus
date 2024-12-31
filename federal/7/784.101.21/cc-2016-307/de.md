@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Verordnung des BAKOM vom 26. Mai 2016 über Fernmeldeanlagen (VFAV)"
 short: "VFAV"
 lang: "de"
-version: "2024-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20240815/de/xml/fedlex-data-admin-ch-eli-cc-2016-307-20240815-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2016-307-20250101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAKOM<br>über Fernmeldeanlagen
 
 (VFAV)
 
-vom 26. Mai 2016 (Stand am 15. August 2024)
+vom 26. Mai 2016 (Stand am 1. Januar 2025)
 
 Das Bundesamt für Kommunikation (BAKOM),
 
@@ -170,7 +170,7 @@ Anhang 2
 | RIR0203 | Funkanwendungen für Programmerstellung und bei Veranstaltungen (PMSE) | 23 |
 | RIR0301 | Punkt-zu-Multipunkt-Richtfunkanlagen | 12 |
 | RIR0302 | Punkt-zu-Punkt-Richtfunkanlagen | 31 |
-| RIR0501 | Digitale zellulare Telefonie | 19 |
+| RIR0501 | Digitale zellulare Telefonie | 20 |
 | RIR0503 | Drahtlose Telefone | 9 |
 | RIR0504 | Funkanlagen für Notfalldienste | 11 |
 | RIR0506 | Personensuchanlagen (Pager) | 9 |
@@ -182,25 +182,25 @@ Anhang 2
 | RIR0702 | Wettersonden | 7 |
 | RIR0703 | Wetterradar | 8 |
 | RIR0705 | Wind-Profiler | 6 |
-| RIR0805 | Speiseverbindungen (Feeder Links) | 1 |
+| RIR0805 | Speiseverbindungen (Feeder links) | 2 |
 | RIR0806 | Terrestrische stationäre Satellitenfunkanlagen (FSS) | 18 |
 | RIR0808 | Terrestrische bewegliche Satellitenfunkanlagen (MSS) | 19 |
 | RIR0809 | Satellitennavigationssysteme (RNSS) | 4 |
 | RIR1001 | Alarmanlagen | 12 |
-| RIR1002 | Eisenbahnanwendungen | 11 |
-| RIR1003 | Suchen, Verfolgen und Erfassen von Daten | 17 |
-| RIR1004 | Funkortung | 17 |
+| RIR1002 | Eisenbahnanwendungen | 12 |
+| RIR1003 | Suchen, Verfolgen und Erfassen von Daten | 18 |
+| RIR1004 | Funkortung | 18 |
 | RIR1005 | Induktive Anwendungen | 13 |
 | RIR1006 | Drahtlose Anwendungen im Gesundheitswesen | 19 |
 | RIR1007 | Modell-Fernsteuerungen | 9 |
-| RIR1008 | Allgemeiner Kurzstreckenfunk | 22 |
+| RIR1008 | Allgemeiner Kurzstreckenfunk | 23 |
 | RIR1009 | Drahtlose Mikrofonanlagen | 26 |
 | RIR1010 | Breitband-Datenübertragungssysteme | 19 |
 | RIR1011 | Hochfrequenz-Identifikationsanlagen (RFID) | 12 |
 | RIR1012 | Transport- und Verkehrstelematik (TTT) | 16 |
 | RIR1013 | Drahtlose Audioanlagen | 17 |
 | RIR1021 | Fernsteuern, Fernmessen und Datenübertragung mit höheren Leistungen | 12 |
-| RIR1023 | Ultra-Breitband-Anwendungen (UWB) | 11 |
+| RIR1023 | Ultra-Breitband-Anwendungen (UWB) | 12 |
 | RIR1101 | Amateurfunkanlagen | 14 |
 | RIR1102 | CB-Funkanlagen | 9 |
 | RIR1108 | Funkortung (zivil) | 9 |
@@ -224,7 +224,7 @@ Anhang 4
 ## 1 Zulassungsgesuch
 
 - 1.1 Wer eine Zulassung für eine Funkanlage erhalten will, die dazu bestimmt ist, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden, muss dem BAKOM ein Gesuch mit dem entsprechenden Formular[^45] und den erforderlichen Unterlagen und Informationen einreichen.
-- 1.2 Die Prüfberichte (Art. 14 Abs. 4 Bst. h FAV) betreffend die Anforderungen an die elektromagnetische Verträglichkeit und die Nutzung des Frequenzspektrums (Art. 26 Abs. 3 FAV) müssen von einer anerkannten Prüfstelle nach Artikel 17 FAV ausgestellt werden.
+- 1.2 Die Prüfberichte (Art. 14 Abs. 4 Bst. h FAV) betreffend die Anforderungen an die elektromagnetische Verträglichkeit und die Nutzung des Frequenzspektrums (Art. 26 Abs. 3 FAV) müssen von einer anerkannten Prüfstelle nach Artikel 17 FAV ausgestellt werden. Sie können auch vom Hersteller erstellt werden, wenn dieser über das nötige Wissen und die notwendigen Messmittel verfügt.
 - 1.3 Gesuchstellerinnen und Gesuchsteller, die sich auf den Prüfbericht oder die Zulassung von Dritten stützen, müssen nachweisen, dass die Funkanlage mit der ursprünglich geprüften oder zugelassenen Funkanlage in allen Punkten übereinstimmt.
 
 ## 2 Zulassungsverfahren
@@ -272,9 +272,9 @@ Anhang 5
 | Nr. | Titel der technischen Anforderung | Ausgabe |
 |---|---|---|
 | TAV 5.1 (Art. 6) | Technische und administrative Vorschriften betreffend die leitungsgebundenen Fernmeldeanlagen mit Powerline-Communication-Technologie (PLC) | 5 |
-| TAV 5.2 (Art. 4 Abs. 2) | Technische und administrative Vorschriften betreffend die Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden: Fest installierte störende Anlagen | 4 |
-| TAV 5.3 (Art. 4 Abs. 2) | Technische und administrative Vorschriften betreffend die Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden: Mobile störende Anlagen | 4 |
-| TAV 5.4 (Art. 4 Abs. 2) | Technische und administrative Vorschriften betreffend die Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden: Ortungs- und Überwachungssysteme sowie Daten- und Sprechfunkanlagen | 3 |
+| TAV 5.2 (Art. 4 Abs. 2) | Technische und administrative Vorschriften betreffend die Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden: Fest installierte störende Anlagen | 5 |
+| TAV 5.3 (Art. 4 Abs. 2) | Technische und administrative Vorschriften betreffend die Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden: Mobile störende Anlagen | 5 |
+| TAV 5.4 (Art. 4 Abs. 2) | Technische und administrative Vorschriften betreffend die Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden: Ortungs- und Überwachungssysteme sowie Daten- und Sprechfunkanlagen | 4 |
 
 Anhang 6
 
@@ -339,8 +339,8 @@ Anhang 7
 
 | Ziff. | Kategorie | Anwendbare technische Spezifikationen |
 |---|---|---|
-| 1. | Funkanlagen, die mit Kabel aufladbar sind: | Die Funkanlagen müssen: – mit dem USB-Typ-C-Anschluss entsprechend der Norm EN IEC 62680-1-2: 2021, Schnittstellen des Universellen Seriellen Busses für Daten und Energie – Teile 1–3: Gemeinsame Bauteile – Festlegung für USB-Typ-C®-Kabel und -Steckverbinder ausgestattet sein und dieser Anschluss muss jederzeit zugänglich und betriebsbereit sein;– mit Kabel aufladbar sein, die der Norm EN IEC 62680-1-3: 2021, Schnittstellen des Universellen Seriellen Busses für Daten und Energie – Teile 1–3: Gemeinsame Bauteile – Festlegung für USB-Typ-C®-Kabel und -Steckverbinder entsprechen. |
-| 2. | Funkanlagen, die mit Kabel mit einer Spannung von mehr als 5 Volt, einer Stromstärke von mehr als 3 Ampere oder einer Leistung von mehr als 15 Watt aufladbar sind: | Die Funkanlagen müssen:– mit dem Ladeprotokoll USB Power Delivery entsprechend der Norm EN IEC 62680 1 2: 2021, Schnittstellen des Universellen Seriellen Busses für Daten und Energie – Teile 1–2: Gemeinsame Komponenten – Festlegung für die USB-Stromversorgung, ausgestattet sein;– so konzipiert sein, dass bei Ausstattung mit einem zusätzlichen Ladeprotokoll unabhängig vom verwendeten Ladenetzteil die volle Funktionalität des Ladeprotokolls USB Power Delivery sichergestellt ist. |
+| 1. | Funkanlagen, die mit Kabel aufladbar sind: | Die Funkanlagen müssen: – mit dem USB-Typ-C-Anschluss entsprechend der Norm EN IEC 62680-1-3: 2022, Schnittstellen des Universellen Seriellen Busses für Daten und Energie – Teile 1–3: Gemeinsame Bauteile – Festlegung für USB-Typ-C®-Kabel und -Steckverbinder ausgestattet sein und dieser Anschluss muss jederzeit zugänglich und betriebsbereit sein;– mit Kabel aufladbar sein, die der Norm EN IEC 62680-1-3: 2022, Schnittstellen des Universellen Seriellen Busses für Daten und Energie – Teile 1–3: Gemeinsame Bauteile – Festlegung für USB-Typ-C®-Kabel und -Steckverbinder entsprechen. |
+| 2. | Funkanlagen, die mit Kabel mit einer Spannung von mehr als 5 Volt, einer Stromstärke von mehr als 3 Ampere oder einer Leistung von mehr als 15 Watt aufladbar sind: | Die Funkanlagen müssen:– mit dem Ladeprotokoll USB Power Delivery entsprechend der Norm EN IEC 62680-1-2: 2022, Schnittstellen des Universellen Seriellen Busses für Daten und Energie – Teile 1–2: Gemeinsame Komponenten – Festlegung für die USB-Stromversorgung, ausgestattet sein;– so konzipiert sein, dass bei Ausstattung mit einem zusätzlichen Ladeprotokoll unabhängig vom verwendeten Ladenetzteil die volle Funktionalität des Ladeprotokolls USB Power Delivery sichergestellt ist. |
 
 ## 3 Angaben zu den Ladefunktionen und zu den kompatiblen Ladenetzteilen nach Artikel 19 Absatz 2 Buchstabe d FAV
 
@@ -415,9 +415,9 @@ Anhang 7
 [^40]: Siehe Fussnote zu Ziff. 8
 [^41]: Siehe Fussnote zu Ziff. 8
 [^42]: Siehe Fussnote zu Ziff. 7
-[^43]: Die anwendbaren Vorschriften für Schnittstellen können beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen werden und sind im Internet unter folgender Adresse abrufbar: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Geräte und Anlagen > Technische Schnittstellenanforderungen (RIR).
+[^43]: Die anwendbaren Vorschriften für Schnittstellen können beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, kostenlos bezogen werden und sind im Internet abrufbar unter: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Geräte und Anlagen > Technische Schnittstellenanforderungen (RIR).
 [^44]: Siehe Anhang 2.
 [^45]: Das Formular kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden.
 [^46]: Das Formular kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden.
-[^47]: Die technischen und administrativen Vorschriften können kostenlos bezogen werden beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, und sind im Internet unter folgender Adresse abrufbar: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Geräte und Anlagen > Andere Anforderungen.
+[^47]: Die technischen und administrativen Vorschriften können beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, kostenlos bezogen werden und sind im Internet abrufbar unter: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Geräte und Anlagen > Andere Anforderungen.
 [^48]: Durchführungsverordnung (EU) 2017/1354 der Kommission vom 20. Juli 2017 zur Festlegung der Aufmachung von Informationen gemäss Artikel 10 Absatz 10 der Richtlinie 2014/53/EU des Europäischen Parlaments und des Rates, Fassung gemäss ABl. L 190 vom 21.7.2017, S. 7.
