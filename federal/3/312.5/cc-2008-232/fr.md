@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/232"
 title: "Loi fédérale du 23 mars 2007 sur l'aide aux victimes d'infractions (Loi sur l'aide aux victimes, LAVI)"
 short: "LAVI"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/232/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-232-20240101-fr-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/232/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-232-20250101-fr-xml-5.xml"
 format: "akn"
 ---
 
 312.5
 
-Loi fédérale<br>sur l’aide aux victimes d’infractions<sup>[^1]∗</sup>
+Loi fédérale<br>sur l’aide aux victimes d’infractions[^1]*
 
 (Loi sur l’aide aux victimes, LAVI)
 
-du 23 mars 2007 (État le 1<sup>er</sup> janvier 2024)
+du 23 mars 2007 (État le 1<sup>er</sup> janvier 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -205,7 +205,7 @@ L’indemnisation est:
 - a. intégrale, si, au sens de l’art. 6, al. 1 et 2, les revenus déterminants de l’ayant droit ne dépassent pas le montant destiné à la couverture des besoins vitaux;
 - b. dégressive, si, au sens de l’art. 6, al. 1 et 2, les revenus déterminants de l’ayant droit se situent entre le montant destiné à la couverture des besoins vitaux et le quadruple de ce montant.[^16]
 
-<sup>3</sup> Le montant de l’indemnité est de 120 000 francs au plus; si ce montant est inférieur à 500 francs, aucune indemnité n’est versée.
+<sup>3</sup> Le montant de l’indemnité est de 130 000 francs au plus; si ce montant est inférieur à 500 francs, aucune indemnité n’est versée.[^17]
 
 <sup>4</sup> L’indemnité peut être allouée sous forme de payements échelonnés.
 
@@ -220,7 +220,7 @@ L’autorité cantonale compétente accorde une provision aux conditions suivant
 
 ###### Art. 22 Droit
 
-<sup>1</sup> La victime et ses proches ont droit à une réparation morale lorsque la gravité de l’atteinte le justifie; les art. 47 et 49 du code des obligations[^17] s’appliquent par analogie.
+<sup>1</sup> La victime et ses proches ont droit à une réparation morale lorsque la gravité de l’atteinte le justifie; les art. 47 et 49 du code des obligations[^18] s’appliquent par analogie.
 
 <sup>2</sup> Le droit à une réparation morale n’est pas transmissible par voie de succession.
 
@@ -232,8 +232,8 @@ L’autorité cantonale compétente accorde une provision aux conditions suivant
 
 Il ne peut excéder:
 
-- a. 70 000 francs, lorsque l’ayant droit est la victime;
-- b. 35 000 francs, lorsque l’ayant droit est un proche.
+- a. 76 000 francs, lorsque l’ayant droit est la victime;
+- b. 38 000 francs, lorsque l’ayant droit est un proche.[^19]
 
 <sup>3</sup> Les prestations que l’ayant droit a reçues de tiers à titre de réparation morale sont déduites.
 
@@ -251,7 +251,7 @@ Quiconque entend faire valoir son droit à une indemnité ou à une réparation 
 
 La victime peut introduire sa demande jusqu’au jour de ses 25 ans:
 
-- a. en cas d’infraction au sens des art. 97, al. 2, du code pénal[^18] et art. 55, al. 2, du code pénal militaire du 13 juin 1927[^19];
+- a. en cas d’infraction au sens des art. 97, al. 2, du code pénal[^20] et art. 55, al. 2, du code pénal militaire du 13 juin 1927[^21];
 - b. en cas de tentative d’assassinat dirigée contre un enfant de moins de seize ans.
 
 <sup>3</sup> Si la victime ou ses proches ont fait valoir des prétentions civiles dans une procédure pénale avant l’échéance du délai prévu aux al. 1 et 2, ils peuvent introduire leur demande d’indemnisation ou de réparation morale dans le délai d’un an à compter du moment où la décision relative aux conclusions civiles ou le classement sont définitifs.
@@ -318,7 +318,7 @@ Le Conseil fédéral veille à ce que l’adéquation, l’efficacité et le car
 
 # Chapitre 6 …
 
-###### Art. 34 à 44[^20]
+###### Art. 34 à 44[^22]
 
 # Chapitre 7 Dispositions finales
 
@@ -328,11 +328,11 @@ Le Conseil fédéral veille à ce que l’adéquation, l’efficacité et le car
 
 <sup>2</sup> Le Conseil fédéral édicte des dispositions sur le calcul des contributions forfaitaires prévues à l’art. 18, al. 2, et sur les relevés statistiques nécessaires à cet effet.
 
-<sup>3</sup> Le Conseil fédéral peut édicter d’autres dispositions sur les modalités des contributions aux frais pour l’aide à plus long terme fournie par un tiers, de l’indemnisation et de la réparation morale; il peut notamment instaurer des forfaits ou des tarifs pour la réparation morale. Il peut en outre déroger aux dispositions prévues par la LPC[^21] afin de prendre en compte la situation particulière de la victime et de ses proches.
+<sup>3</sup> Le Conseil fédéral peut édicter d’autres dispositions sur les modalités des contributions aux frais pour l’aide à plus long terme fournie par un tiers, de l’indemnisation et de la réparation morale; il peut notamment instaurer des forfaits ou des tarifs pour la réparation morale. Il peut en outre déroger aux dispositions prévues par la LPC[^23] afin de prendre en compte la situation particulière de la victime et de ses proches.
 
 ###### Art. 46 Abrogation du droit en vigueur
 
-La loi fédérale du 4 octobre 1991 sur l’aide aux victimes d’infractions[^22] est abrogée.
+La loi fédérale du 4 octobre 1991 sur l’aide aux victimes d’infractions[^24] est abrogée.
 
 ###### Art. 47 Modification du droit en vigueur
 
@@ -345,9 +345,9 @@ Sont régis par l’ancien droit:
 - a. le droit d’obtenir une indemnité et une réparation morale pour des faits qui se sont déroulés avant l’entrée en vigueur de la présente loi; les délais prévus à l’art. 25 sont applicables au droit d’obtenir une indemnité et une réparation morale pour des faits qui se sont déroulés moins de deux ans avant l’entrée en vigueur de la présente loi;
 - b. les demandes de contributions aux frais qui sont pendantes à l’entrée en vigueur de la présente loi.
 
-###### Art. 49 Coordination de la présente loi (nouvelle LAVI) avec la loi du 6 octobre 2006 sur les prestations complémentaires (nouvelle LPC)[^23]
+###### Art. 49 Coordination de la présente loi (nouvelle LAVI) avec la loi du 6 octobre 2006 sur les prestations complémentaires (nouvelle LPC)[^25]
 
-Quel que soit l’ordre dans lequel la nouvelle LAVI et la nouvelle LPC entrent en vigueur, à l’entrée en vigueur de la dernière des deux lois ou à leur entrée en vigueur simultanée, les dispositions ci-après de la présente loi ont la teneur suivante:[^24]
+Quel que soit l’ordre dans lequel la nouvelle LAVI et la nouvelle LPC entrent en vigueur, à l’entrée en vigueur de la dernière des deux lois ou à leur entrée en vigueur simultanée, les dispositions ci-après de la présente loi ont la teneur suivante:[^26]
 
 …
 
@@ -357,7 +357,7 @@ Quel que soit l’ordre dans lequel la nouvelle LAVI et la nouvelle LPC entrent 
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2009[^25]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2009[^27]
 
 Annexe
 
@@ -365,9 +365,9 @@ Annexe
 
 # Modification du droit en vigueur
 
-…[^26]
+…[^28]
 
-[^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2005 6683
 [^4]: Abrogée par l’annexe 1 ch. II 10 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
@@ -383,13 +383,15 @@ Annexe
 [^14]: Voir l’art. 49 (coordination avec la LPC)
 [^15]: RS 220
 [^16]: Voir l’art. 49 (coordination avec la LPC)
-[^17]: RS 220
-[^18]: RS 311.0
-[^19]: RS 321.0
-[^20]: Abrogés par l’annexe 1 ch. II 10 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^21]: RS 831.30
-[^22]: [RO 1992 2465, 1997 2952 ch. III, 2002 2997, 2005 5685 annexe ch. 20]
+[^17]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024 concernant l’adaptation au renchérissement des montants d’indemnisation et de réparation morale de la L sur l’aide aux victimes, en vigueur depuis le 1er janv. 2025 (RO 2024 163).
+[^18]: RS 220
+[^19]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024 concernant l’adaptation au renchérissement des montants d’indemnisation et de réparation morale de la loi sur l’aide aux victimes, en vigueur depuis le 1er janv. 2025 (RO 2024 163).
+[^20]: RS 311.0
+[^21]: RS 321.0
+[^22]: Abrogés par l’annexe 1 ch. II 10 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 [^23]: RS 831.30
-[^24]: La LPC est entrée en vigueur le 1er janv. 2008.
-[^25]: ACF du 27 fév. 2008
-[^26]: Les mod. peuvent être consultées au RO 2008 1607.
+[^24]: [RO 1992 2465, 1997 2952 ch. III, 2002 2997, 2005 5685 annexe ch. 20]
+[^25]: RS 831.30
+[^26]: La LPC est entrée en vigueur le 1er janv. 2008.
+[^27]: ACF du 27 fév. 2008
+[^28]: Les mod. peuvent être consultées au RO 2008 1607.
