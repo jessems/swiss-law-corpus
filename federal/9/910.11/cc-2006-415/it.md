@@ -4,8 +4,8 @@ sr: "910.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Ordinanza del 16 giugno 2006 concernente le tasse dell'Ufficio federale dell'agricoltura (Ordinanza sulle tasse UFAG)"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2006-415-20240101-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2006-415-20250101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente le tasse dell’Ufficio federale dell’agricoltura
 
 (Ordinanza sulle tasse UFAG)
 
-del 16 giugno 2006 (Stato 1° gennaio 2024)
+del 16 giugno 2006 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -79,7 +79,7 @@ Allegato 1
 
 # Tasse per prestazioni e decisioni
 
-|  |  | Franchi |
+|  |  | Franchi/<br>spese effettive |
 |---|---|---|
 | 1 | Ordinanza del 22 settembre 1997[^18] sull’agricoltura biologica |  |
 | 1.1 | Esame dell’ammissibilità della conversione per tappe (art. 9) | 200 |
@@ -89,14 +89,10 @@ Allegato 1
 | 2.1 | Decisione di non entrata nel merito su una domanda di modifica dei limiti delle zone (art. 6) | 300 |
 | 2.2 | Decisione sostanziale in merito a una domanda di modifica dei limiti delle zone (art. 6) | 600 |
 | 2.3 | Decisione sostanziale in merito a una domanda di modifica dei limiti delle zone (art. 6); più richiedenti | 1200 |
-| 3 | Ordinanza dell’UFAG del 7 dicembre 1998[^20] concernente il controllo dei mosti d’uva, dei succhi d’uva e dei vini destinati all’esportazione |  |
-| 3.1 | Analisi standard per il controllo della qualità del mosto d’uva e del succo d’uva (art. 2 cpv. 1 lett. a) | 180 |
-| 3.2 | Analisi standard per il controllo della qualità del vino e del mosto d’uva parzialmente fermentato (art. 2 cpv. 1 lett. b) | 250 |
-| 3.3 | Analisi supplementari (art. 2 cpv. 2): |  |
-|  | a. acido sorbico e natamicina (HPLC-MS) | 150 |
-|  | b. cenere totale (gravimetria) | 80 |
-|  | c. ferro e rame (fotometria) | 50 |
-|  | d. lieviti e batteri lattici (analisi microbiologica) | 80 |
+| 3 | Ordinanza dell’UFAG del 1° febbraio 2019[^20] concernente il controllo dei mosti d’uva, dei succhi d’uva e dei vini destinati all’esportazione |  |
+| 3.1 | Analisi standard per il controllo della qualità del mosto d’uva e del succo d’uva (art. 2 cpv. 1 lett. a) | spese effettive |
+| 3.2 | Analisi standard per il controllo della qualità del vino e del mosto d’uva parzialmente fermentato (art. 2 cpv. 1 lett. b) | spese effettive |
+| 3.3 | Analisi supplementari (art. 2 cpv. 2) | spese effettive |
 |  | e. metanolo (GC) | 80 |
 |  | f. cloruri e solfati (fotometria) | 50 |
 | 4 | Ordinanza del 7 dicembre 1998[^21] sul materiale di moltiplicazione |  |
@@ -203,29 +199,29 @@ Allegato 3
 |  | b. l’importazione di merci (art. 37) | 50 |
 |  | c. lo spostamento di merci in zone protette (art. 42) | 50 |
 |  | d. merci messe in commercio a scopo di ricerca e per la conservazione di risorse (art. 62) | 50 |
-| 10 | Omologazione di aziende che rilasciano passaporti fitosanitari (art. 77) | 50 |
+| 10 | Omologazione di aziende che rilasciano passaporti <br>fitosanitari (art. 77) | 50 |
 | 11 | Comunicazioni ufficiali concernenti le esigenze fitosanitarie | 50 |
 
 [^1]: RS 172.010
 [^2]: RS 910.1
-[^3]: Nuovo testo giusta il n. I 2 dell’O del 1° mag. 2019, in vigore dal 1° gen. 2020 (RU 2019 1615).
-[^4]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2315).
+[^3]: Nuovo testo giusta la cifra I n. 2 dell’O del 1° mag. 2019, in vigore dal 1° gen. 2020 (RU 2019 1615).
+[^4]: Nuovo testo giusta la cifra I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2315).
 [^5]: RS 431.01
-[^6]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 675).
-[^7]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2315).
+[^6]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 675).
+[^7]: Nuovo testo giusta la cifra I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2315).
 [^8]: RS 172.041.1
-[^9]: Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 675).
-[^10]: Introdotto dal n. I dell’O del 12 mag. 2010 (RU 2010 2315). Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4491).
+[^9]: Abrogato dalla cifra I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 675).
+[^10]: Introdotto dalla cifra I dell’O del 12 mag. 2010 (RU 2010 2315). Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4491).
 [^11]: Introdotta dall’all. dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4279).
-[^12]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2315).
+[^12]: Nuovo testo giusta la cifra I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2315).
 [^13]: RS 916.20
-[^14]: Introdotto dal n. I 2 dell’O del 1° mag. 2019, in vigore dal 1° gen. 2020 (RU 2019 1615).
-[^15]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4491).
-[^16]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2315).
-[^17]: [RU 2000 2698, 2001 1191 art. 51 n. 5, 2003 152 n. II 5319, 2005 3035 art. 69 n. 1]
+[^14]: Introdotto dalla cifra I n. 2 dell’O del 1° mag. 2019, in vigore dal 1° gen. 2020 (RU 2019 1615).
+[^15]: Introdotto dalla cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4491).
+[^16]: Introdotto dalla cifra I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2315).
+[^17]: [RU 2000 2698, 2001 1191 art. 51 n. 5, 2003 152 cifra II n. 5319, 2005 3035 art. 69 n. 1]
 [^18]: RS 910.18
 [^19]: RS 912.1
-[^20]: [RU 1999 609, 2002 1381. RU 2019 699 art. 6]. Vedi ora l’O del 1° feb. 2019 (RS 916.145.211).
+[^20]: RS 916.145.211
 [^21]: RS 916.151
 [^22]: RS 916.151.1
 [^23]: RS 916.171
