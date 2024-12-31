@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "740.111"
 title: "Verordnung über die Geoinformation im Kanton Aargau"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233168/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249003/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1559"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Geoinformation im Kanton Aargau (Kantonale
 Geoinformationsverordnung, KGeoIV)
-Vom 16. November 2011 (Stand 1. Januar 2024)
+Vom 16. November 2011 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 3 Abs. 3, 5, 7, 8 Abs. 3, 9 Abs. 3 und 4, 11 Abs. 2, 13, 16 Abs. 3,
@@ -40,7 +40,6 @@ SAR 740.100
 SAR 153.100
 
 * Änderungstabellen am Schluss des Erlasses
-2011/6-27
 
 1
 
@@ -141,7 +140,7 @@ diese Verordnung im Einzelfall keine Ausnahme vorsieht.
 2 Der Zugang zu den übrigen Geodaten richtet sich nach dem Gesetz über die Infor-
 
 mation der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom
-24. Oktober 2006 1).
+24. Oktober 2006 3).
 § 11
 Zugangsberechtigungsstufen
 1 Die Geobasisdaten des kantonalen Rechts werden folgenden Zugangsberechtigungsstufen zugewiesen:
@@ -183,7 +182,7 @@ er den Geheimhaltungsinteressen nicht widerspricht, oder
 b)
 die Geheimhaltungsinteressen durch rechtliche, organisatorische oder technische Massnahmen gewahrt werden können.
 
-1)
+3)
 
 4
 
@@ -280,7 +279,7 @@ fil Geodienste (Stand 15. Dezember 2006).
 § 20
 Art und Weise
 1 Für den erleichterten Austausch der Geobasisdaten des kantonalen Rechts und der
-übrigen Geodaten unter Behörden gelten die Art. 37–42a der Verordnung über Geoinformation (Geoinformationsverordnung, GeoIV) vom 21. Mai 2008 1) sinngemäss.
+übrigen Geodaten unter Behörden gelten die Art. 37–42a der Verordnung über Geoinformation (Geoinformationsverordnung, GeoIV) vom 21. Mai 2008 4) sinngemäss.
 2 Gegenüber Behörden anderer Kantone kommt der erleichterte Austausch zur Anwendung, soweit diese Gegenrecht gewähren.
 
 2.6 Organisation
@@ -313,7 +312,7 @@ wie Orthofotos und historische Karten,
 f)
 des Schulungsangebots.
 
-1)
+4)
 
 SR 510.620
 
@@ -449,8 +448,8 @@ gefährdet wären, entscheidet das Vermessungsamt über den Verzicht auf Grenzze
 § 35
 Archivierung und Historisierung der Auszüge
 1 Das Vermessungsamt erlässt in Zusammenarbeit mit dem Staatsarchiv Weisungen
-über Archivierung und Historisierung der Auszüge gemäss Art. 65–67 der Technischen Verordnung des VBS über die amtliche Vermessung (TVAV) vom 10. Juni
-1994 1).
+über Archivierung und Historisierung gemäss Art. 21 der Verordnung des VBS über
+die amtliche Vermessung (VAV-VBS) vom 24. August 2023 5). *
 § 36
 Übersichtsplan
 1 Das Vermessungsamt führt den Übersichtsplan als Geobasisdaten des kantonalen
@@ -459,10 +458,10 @@ Rechts weiter.
 4.2 Öffentliche Auflage, Genehmigung
 § 37
 Öffentliche Auflage
-1 Die öffentliche Auflage gemäss Art. 28 der Verordnung über die amtliche Vermessung (VAV) vom 18. November 1992 2) erfolgt bei der Gemeinde.
-
-1)
-2)
+1 Die öffentliche Auflage gemäss Art. 28 der Verordnung über die amtliche Vermessung (VAV) vom 18. November 1992 6) erfolgt bei der Gemeinde.
+2 Sie wird durch einmalige Publikation im Amtsblatt bekannt gemacht. In der Publikation wird auf die Rechte der Betroffenen gemäss Absatz 5 und 6 hingewiesen.
+5)
+6)
 
 SR 211.432.21
 SR 211.432.2
@@ -470,10 +469,8 @@ SR 211.432.2
 11
 
 740.111
-2 Sie wird durch einmalige Publikation im Amtsblatt bekannt gemacht. In der Publi-
-
-kation wird auf die Rechte der Betroffenen gemäss Absatz 5 und 6 hingewiesen.
 3 Grundeigentümerinnen und Grundeigentümer, deren Adressen bekannt sind, werden
+
 zusätzlich mit normaler Post über die Auflage und die ihnen zustehenden Rechtsmittel
 informiert.
 4 Die öffentliche Auflage erfolgt während 30 Tagen; die Frist beginnt mit der Publikation im Amtsblatt zu laufen.
@@ -509,21 +506,18 @@ die Regulierung von Gemeindegrenzen,
 f)
 die Zuteilung der Nachführungskreise der amtlichen Vermessung gemäss § 20
 Abs. 3 KGeoIG,
-g)
-den Abschluss der Leistungsvereinbarungen mit den Nachführungsgeometerinnen und Nachführungsgeometern gemäss § 20 Abs. 4 KGeoIG,
-h)
-den Abschluss von Vereinbarungen mit Bahnunternehmungen im Sinne von
-Art. 46 Abs. 3 VAV.
-
-12
-
-740.111
+g) * den Abschluss der Leistungsvereinbarungen mit den Nachführungsgeometerinnen und Nachführungsgeometern gemäss § 20 Abs. 4 KGeoIG.
+h) * …
 § 41
 Vermessungsamt
 1 Das Vermessungsamt ist dem Departement Volkswirtschaft und Inneres zugeteilt.
 Es wird von der Kantonsgeometerin oder vom Kantonsgeometer geleitet.
+12
+
+740.111
 2 Es erfüllt die Aufgabe der kantonalen Vermessungsaufsicht unabhängig.
 3 Es ist für alle Arbeiten und Entscheidungen in der amtlichen Vermessung zuständig,
+
 für die das Gesetz oder eine Verordnung nicht eine andere zuständige Behörde oder
 Stelle bezeichnet.
 § 42
@@ -531,6 +525,7 @@ Nachführungsgeometerinnen und Nachführungsgeometer
 1 Die Nachführungsgeometerinnen und Nachführungsgeometer sind in ihrem Nachführungskreis zuständig für
 a)
 die laufende Nachführung der amtlichen Vermessung, einschliesslich der Vermarkungs- und Vermessungsarbeiten,
+abis) * die Unterzeichnung von Mutationsurkunden gemäss Art. 46a VAV,
 b)
 die Nachführung und Verwaltung des originalen und massgeblichen Datenbestands gemäss Art. 43 Abs. 2 VAV,
 c)
@@ -543,8 +538,7 @@ f)
 die Datenabgabe,
 g)
 das Ausstellen von Auszügen,
-h)
-die Beglaubigung von Auszügen,
+h) * die Beglaubigung von Auszügen gemäss Art. 37 VAV,
 i) * die nachträgliche Beglaubigung,
 j) * die Nachführung des Waldgrenzenplans und die Erstellung von Plänen für Rodungsgesuche.
 2 Für die Arbeiten gemäss Absatz 1 lit. e – h bleibt das Vermessungsamt neben den
@@ -557,18 +551,15 @@ Vergabe der Nachführungskreise
 gemacht.
 2 Mit der Bekanntmachung wird eine Frist von mindestens zwei Monaten zur Einreichung von Bewerbungen angesetzt und über den Ablauf des Vergabeverfahrens informiert.
 3 Das Vermessungsamt gibt den Inhalt der Bewerbungen vor.
+4 Der Zuschlag erfolgt nach folgenden Kriterien:
+a)
+Qualifikation der Ingenieur-Geometerinnen beziehungsweise Ingenieur-Geometer: 50 %,
+b)
+Unternehmenskonzept: 50 %.
 
 13
 
 740.111
-4 Der Zuschlag erfolgt nach folgenden Kriterien:
-
-a)
-b)
-
-Qualifikation der Ingenieur-Geometerinnen beziehungsweise Ingenieur-Geometer: 50 %,
-Unternehmenskonzept: 50 %.
-
 § 44
 Leistungsvereinbarung
 1 Die öffentlich-rechtliche Leistungsvereinbarung regelt mindestens
@@ -597,8 +588,7 @@ namens des Kantons ab.
 Meldewesen
 1 Die für die Bewilligung von Bauten, Strassenbauten und Infrastruktureinrichtungen
 zuständigen Stellen des Kantons und der Gemeinden melden der zuständigen Nachführungsgeometerin beziehungsweise dem zuständigen Nachführungsgeometer innert 10 Tagen
-a)
-die rechtskräftigen Bewilligungen von Vorhaben, die zu Veränderungen in einer oder mehreren Informationsebenen der amtlichen Vermessung führen und
+a) * die rechtskräftigen Bewilligungen von Vorhaben, die zu Veränderungen in einer oder mehreren Geobasisdatensätzen der amtlichen Vermessung führen und
 b)
 die Abnahme solcher Vorhaben.
 
@@ -650,18 +640,21 @@ Prozentsatz gemäss § 21 KGeoIG
 1 Der Satz der Abgabe gemäss § 21 Abs. 3 KGeoIG beträgt 5 %.
 
 5. Schluss- und Übergangsbestimmungen
-§ 51
-Lagebezug
-1 Für die amtliche Vermessung gilt für das ganze Kantonsgebiet bis zum 31. Dezember 2015 das Lagebezugssystem CH1903 mit Lagebezugsrahmen LV03, ab dem 1. Januar 2016 das Lagebezugssystem CH1903+ mit Lagebezugsrahmen LV95.
+§ 51 *
 
-15
+…
 
-740.111
 § 52
 Übergangsbestimmungen
 1 Die Geobasisdaten des kantonalen Rechts entsprechen ab 1. Januar 2022 vollumfänglich den qualitativen und technischen Anforderungen des KGeoIG und dieser
 Verordnung. *
-2 Das AGIS-Board beschliesst innert 12 Monaten nach Inkrafttreten dieser Verordnung einen verbindlichen Umsetzungsplan. *
+
+15
+
+740.111
+2 Das AGIS-Board beschliesst innert 12 Monaten nach Inkrafttreten dieser Verord-
+
+nung einen verbindlichen Umsetzungsplan. *
 3 An die Kosten, die den Gemeinden auf der Grundlage des Umsetzungsplans wegen
 zwingender Anpassungen der IT-Infrastruktur, der Software und der Modellierungen
 an die neuen qualitativen und technischen Anforderungen entstehen, bezahlt der Kanton 20 %.
@@ -685,6 +678,7 @@ DR. GRÜNENFELDER
 740.111
 Änderungstabelle - Nach Beschluss
 Beschluss
+16.11.2011
 31.10.2012
 31.10.2012
 31.10.2012
@@ -704,6 +698,7 @@ Beschluss
 31.10.2012
 
 Inkrafttreten
+01.01.2012
 01.01.2013
 01.01.2013
 01.01.2013
@@ -723,6 +718,7 @@ Inkrafttreten
 01.01.2013
 
 Element
+Erlass
 § 21 Abs. 1, lit. b)
 § 21 Abs. 1, lit. c)
 § 21 Abs. 1, lit. d)
@@ -794,7 +790,6 @@ Anhang 01
 16.09.2020
 16.09.2020
 16.09.2020
-16.09.2020
 
 01.01.2014
 01.01.2015
@@ -834,7 +829,6 @@ Anhang 01
 01.07.2019
 01.07.2019
 01.01.2020
-01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
@@ -880,9 +874,9 @@ Anhang 01
 § 52 Abs. 1
 Anhang 01
 Anhang 02
-Anhang 03
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -942,11 +936,11 @@ aufgehoben
 eingefügt
 Inhalt geändert
 geändert
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+2011/6-27
 2012/7-27
 2012/7-27
 2012/7-27
@@ -1005,7 +999,6 @@ AGS Fundstelle
 2019/3-08
 2019/3-08
 2019/6-06
-2020/14-08
 2020/14-08
 2020/14-08
 2020/14-08
@@ -1014,6 +1007,7 @@ AGS Fundstelle
 
 740.111
 Beschluss
+16.09.2020
 01.09.2021
 01.09.2021
 18.10.2023
@@ -1025,10 +1019,20 @@ Beschluss
 18.10.2023
 18.10.2023
 18.10.2023
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
 
 18
 
 Inkrafttreten
+01.01.2021
 01.01.2022
 01.01.2022
 01.01.2024
@@ -1040,8 +1044,18 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
+Anhang 03
 Anhang 01
 Anhang 02
 § 16a
@@ -1053,8 +1067,18 @@ Anhang 02
 § 29f Abs. 2
 § 47 Abs. 1, lit. e)
 Anhang 01
+§ 35 Abs. 1
+§ 40 Abs. 1, lit. g)
+§ 40 Abs. 1, lit. h)
+§ 42 Abs. 1, lit. abis)
+§ 42 Abs. 1, lit. h)
+§ 45 Abs. 1, lit. a)
+§ 51
+Anhang 01
+Anhang 02
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
@@ -1066,8 +1090,18 @@ Titel geändert
 aufgehoben
 aufgehoben
 Inhalt geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
+2020/14-08
 2021/12-26
 2021/12-26
 2023/10-13
@@ -1079,10 +1113,20 @@ AGS Fundstelle
 2023/10-13
 2023/10-13
 2023/10-13
+2024/10-18
+2024/10-18
+2024/10-18
+2024/10-18
+2024/10-18
+2024/10-18
+2024/10-18
+2024/10-18
+2024/10-18
 
 740.111
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Ingress
 § 16a
 § 21 Abs. 1, lit. b)
@@ -1126,15 +1170,23 @@ Titel 3bis.
 § 29f
 § 29f
 § 29f Abs. 2
+§ 35 Abs. 1
+§ 40 Abs. 1, lit. g)
+§ 40 Abs. 1, lit. h)
+§ 42 Abs. 1, lit. abis)
+§ 42 Abs. 1, lit. h)
 § 42 Abs. 1, lit. i)
 § 42 Abs. 1, lit. j)
+§ 45 Abs. 1, lit. a)
 § 47 Abs. 1, lit. e)
+§ 51
 § 52 Abs. 1
 § 52 Abs. 2
 § 52 Abs. 4
 Anhang 01
 
 Beschluss
+16.11.2011
 13.09.2017
 18.10.2023
 31.10.2012
@@ -1178,15 +1230,23 @@ Beschluss
 13.09.2017
 18.10.2023
 18.10.2023
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
 22.08.2018
 22.08.2018
+13.11.2024
 18.10.2023
+13.11.2024
 16.09.2020
 31.10.2012
 31.10.2012
 31.10.2012
 
 Inkrafttreten
+01.01.2012
 01.01.2018
 01.01.2024
 01.01.2013
@@ -1230,9 +1290,16 @@ Inkrafttreten
 01.01.2018
 01.01.2024
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2019
 01.01.2019
+01.01.2025
 01.01.2024
+01.01.2025
 01.01.2021
 01.01.2013
 01.01.2013
@@ -1247,40 +1314,17 @@ Anhang 01
 Anhang 01
 Anhang 01
 Anhang 01
-Anhang 01
-Anhang 01
-Anhang 01
-Anhang 01
-Anhang 01
-Anhang 01
-Anhang 01
-Anhang 01
 
 05.11.2014
 19.10.2016
 26.10.2016
-17.05.2017
-18.10.2017
-22.08.2018
-26.09.2018
-04.09.2019
-16.09.2020
-01.09.2021
-18.10.2023
 
 01.01.2015
 01.01.2017
 01.01.2017
-01.07.2017
-01.01.2018
-01.01.2019
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2024
 
 Änderung
+Erstfassung
 geändert
 eingefügt
 geändert
@@ -1325,26 +1369,26 @@ eingefügt
 Titel geändert
 aufgehoben
 geändert
+geändert
+aufgehoben
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
 aufgehoben
 geändert
 geändert
 geändert
 Name und Inhalt geändert
 Name und Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+2011/6-27
 2017/8-05
 2023/10-13
 2012/7-27
@@ -1388,9 +1432,16 @@ AGS Fundstelle
 2017/8-05
 2023/10-13
 2023/10-13
+2024/10-18
+2024/10-18
+2024/10-18
+2024/10-18
+2024/10-18
 2018/6-05
 2018/6-05
+2024/10-18
 2023/10-13
+2024/10-18
 2020/14-08
 2012/7-27
 2012/7-27
@@ -1399,19 +1450,21 @@ AGS Fundstelle
 2014/6-16
 2016/7-24
 2016/7-35
-2017/5-30
-2017/9-18
-2018/6-05
-2018/7-08
-2019/6-06
-2020/14-08
-2021/12-26
-2023/10-13
 
 19
 
 740.111
 Element
+Anhang 01
+Anhang 01
+Anhang 01
+Anhang 01
+Anhang 01
+Anhang 01
+Anhang 01
+Anhang 01
+Anhang 01
+Anhang 02
 Anhang 02
 Anhang 02
 Anhang 02
@@ -1427,6 +1480,15 @@ Anhang 03
 20
 
 Beschluss
+17.05.2017
+18.10.2017
+22.08.2018
+26.09.2018
+04.09.2019
+16.09.2020
+01.09.2021
+18.10.2023
+13.11.2024
 31.10.2012
 05.11.2014
 19.10.2016
@@ -1434,12 +1496,22 @@ Beschluss
 26.09.2018
 16.09.2020
 01.09.2021
+13.11.2024
 31.10.2012
 06.11.2013
 19.10.2016
 16.09.2020
 
 Inkrafttreten
+01.07.2017
+01.01.2018
+01.01.2019
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
+01.01.2024
+01.01.2025
 01.01.2013
 01.01.2015
 01.01.2017
@@ -1447,6 +1519,7 @@ Inkrafttreten
 01.01.2019
 01.01.2021
 01.01.2022
+01.01.2025
 01.01.2013
 01.01.2014
 01.01.2017
@@ -1464,8 +1537,27 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
+2017/5-30
+2017/9-18
+2018/6-05
+2018/7-08
+2019/6-06
+2020/14-08
+2021/12-26
+2023/10-13
+2024/10-18
 2012/7-27
 2014/6-16
 2016/7-24
@@ -1473,13 +1565,14 @@ AGS Fundstelle
 2018/7-08
 2020/14-08
 2021/12-26
+2024/10-18
 2012/7-27
 2013/7-27
 2016/7-24
 2020/14-08
 
 740.111
-Anhang 1 1 (Stand 1. Januar 2024)
+Anhang 1 1 (Stand 1. Januar 2025)
 Katalog der Geobasisdaten nach kantonalem Recht
 
 Kanton
@@ -1582,8 +1675,6 @@ Abs. 1 und 2, 26
 
 BKS AK DP
 
-A
-
 8-AG Aufgehoben.
 9-AG Aufgehoben.
 
@@ -1593,6 +1684,12 @@ Baudenkmäler und
 Kulturobjekte
 
 2
+
+•
+
+A
+
+•
 
 740.111
 14-AG Aufgehoben.
@@ -1764,22 +1861,13 @@ A
 
 •
 
+•
+
 SAR 713.121 § 8
-SAR 713.100 § 40
+35-AG Aufgehoben.
+36-AG Aufgehoben.
 
-BVU ALG NL
-
-A
-
-•
-
-SAR 713.100 § 40
-
-[BVU ALG NL]
-
-A
-
-•
+37-AG Materialabbau
 
 SAR 713.100 § 63
 
@@ -1787,25 +1875,11 @@ BVU AfU
 
 A
 
-•
-
 SAR 713.100 § 63
 
 BVU AfB
 
 B
-
-35-AG Inventar der Natur-,
-Heimat- und
-Ortsbildschutzobjekte
-(kantonal)
-36-AG Inventar der Natur-,
-Heimat- und
-Ortsbildschutzobjekte
-(kommunal)
-37-AG Materialabbau
-
-•
 
 38-AG Aufgehoben.
 39-AG Baugesuche (kantonal)
@@ -1838,25 +1912,9 @@ A
 
 •
 
-44-AG Bauprojekte Kantonsstrassen
-
 SAR 713.100 § 95 Abs. 1
 
 BVU ATB
-
-A
-
-•
-
-45-AG Baulinien Kantonsstrassen
-(kantonale
-Nutzungsplanung)
-46-AG Gewässernetz
-
-SAR 713.100 §§ 10, 93
-Abs. 1, 111 Abs. 2
-
-BVU AVK
 
 A
 
@@ -1872,7 +1930,10 @@ A
 
 42-AG Aufgehoben.
 43-AG Aufgehoben.
-
+44-AG Strassenbauprojekte an
+Kantonsstrassen
+45-AG Aufgehoben.
+46-AG Gewässernetz
 47-AG Aufgehoben.
 48-AG Aufgehoben.
 
@@ -1889,35 +1950,20 @@ BVU ATB
 
 A
 
+A
+
 •
 
 SAR 751.200 § 2 Abs. 3
 
-51-AG Bodenbedeckung (Erweite- SAR 740.100 § 19
-rungen und Mehranforderungen gemäss DM.01-AVAG)
-(Erweiterung von 55)
-52-AG Einzelobjekte (ErweiteSAR 740.100 § 19
-rungen und Mehranforderungen gemäss DM.01-AVAG)
-(Erweiterung von 56)
+51-AG Aufgehoben.
+52-AG Aufgehoben.
 53-AG Nachführungskreise der
-SAR 740.100 § 20
 amtlichen Vermessung
 
-DVI ARP VA
-
-•
-
-A
-
-•
+SAR 740.100 § 20
 
 DVI ARP VA
-
-•
-
-A
-
-•
 
 54-AG Übersichtsplan
 
@@ -1949,15 +1995,8 @@ SAR 740.111 §§ 23, 25
 
 DFR ITAG
 
-DVI ARP VA
-
 A
 
-A
-
-7
-
-740.111
 57-AG Historische Karten und
 Pläne (kantonal)
 
@@ -1970,6 +2009,18 @@ A
 
 58-AG Konzessionen betreffend
 Fassung und Nutzung von
+
+SAR 764.100 §§ 6, 7
+
+BVU AfU
+
+B
+
+•
+
+7
+
+740.111
 Heilquellen und
 Thermalwasser
 59-AG Energieversorgungsgebiete
@@ -1980,12 +2031,14 @@ Erstellungspflicht von
 Einsatzplänen für
 Schadendienste
 61-AG Bohrkataster
+62-AG Erdwärmenutzungen
+(Bewilligungen)
+63-AG Eignungskarte
+Erdwärmenutzung
 
-SAR 764.100 §§ 6, 7
+8
 
-BVU AfU
-
-B
+•
 
 SAR 773.200 § 14 Abs. 1
 
@@ -2015,20 +2068,9 @@ BVU AfU
 
 A
 
-62-AG Erdwärmenutzungen
-(Bewilligungen)
-63-AG Eignungskarte
-Erdwärmenutzung
-
-8
-
 SAR 781.211 § 30
 
-•
-
 A
-
-•
 
 •
 
@@ -2257,7 +2299,7 @@ Erdgasversorgung
 95-AG Energieleitungen
 Wärme
 
-SAR 773.200 § 23 Abs. 3
+SAR 773.200 § 23
 
 BVU AE
 
@@ -2273,8 +2315,10 @@ Abs. 4, 23 Abs. 3
 BVU AE
 
 A
-B
 
+•
+
+B
 BVU AE
 B
 BVU AE
@@ -2298,7 +2342,7 @@ A
 •
 
 740.111
-Anhang 2 1 (Stand 1. Januar 2022)
+Anhang 2 1 (Stand 1. Januar 2025)
 Kantonale Zuständigkeiten für die Geobasisdaten nach Bundesrecht
 
 Identifikator
@@ -2381,6 +2425,12 @@ Anhang 2 zur Verordnung über die Geoinformation im Kanton Aargau (Kantonale Geo
 68
 69
 73A
+73B
+73C
+73D
+73E
+74
+75
 
 2
 
@@ -2389,26 +2439,20 @@ Amphibienlaichgebiete von
 nationaler, regionaler und lokaler
 Bedeutung
 Aufgehoben.
-Plan für das Grundbuch (amtliche
-Vermessung)
-Basisplan-AV-CH (amtliche
-Vermessung)
-Fixpunkte LFP2, HFP2, LFP3,
-HFP3 (amtliche Vermessung)
-Bodenbedeckung (amtliche
-Vermessung)
-Einzelobjekte (amtliche Vermessung)
-Höhen (amtliche Vermessung)
-Nomenklatur (amtliche Vermessung)
-Liegenschaften (amtliche Vermessung)
-Gebäudeadressen (amtliche
-Vermessung)
-Dauernde Bodenverschiebungen
-(amtliche Vermessung)
-Hoheitsgrenzen (amtliche Vermessung)
-Administrative Einteilungen
-(amtliche Vermessung)
-Rohrleitungen (amtliche Vermessung)
+Plan für das Grundbuch (Auszug
+amtliche Vermessung)
+Aufgehoben.
+Aufgehoben.
+Aufgehoben.
+Aufgehoben.
+Aufgehoben.
+Aufgehoben.
+Aufgehoben.
+Aufgehoben.
+Aufgehoben.
+Aufgehoben.
+Aufgehoben.
+Aufgehoben.
 Inventar Trinkwasserversorgung in
 Notlagen
 Velowegnetz kantonaler
@@ -2419,44 +2463,11 @@ Fruchtfolgeflächen
 Richtpläne der Kantone
 Nutzungsplanung (kantonal, Teil
 ALG)
-
-BVU ALG NL
-
-DVI ARP VA
-DVI ARP VA
-DVI ARP VA
-DVI ARP VA
-DVI ARP VA
-DVI ARP VA
-DVI ARP VA
-DVI ARP VA
-DVI ARP VA
-DVI ARP VA
-DVI ARP VA
-DVI ARP VA
-DVI ARP VA
-BVU AfU
-BVU AVK
-[BVU AVK]
-BVU ARE
-BVU ARE
-BVU ALG
-
-•
-
-740.111
-73B
-
 Nutzungsplanung (kantonal, Teil
 ARE)
 Nutzungsplanung (kommunal)
 
-BVU ARE
-
-BVU AfU
-
-74
-75
+BVU ALG NL
 
 Nutzungsplanung (kantonal, Teil
 AfU)
@@ -2465,6 +2476,28 @@ AVK)
 Stand der Erschliessung
 Aufgehoben.
 
+BVU AfU
+
+DVI ARP VA
+
+BVU AfU
+BVU AVK
+[BVU AVK]
+
+•
+
+BVU ARE
+BVU ARE
+BVU ALG
+BVU ARE
+[BVU ARE]
+
+BVU AVK
+BVU ARE
+
+•
+
+740.111
 76A
 76B
 
@@ -2512,12 +2545,17 @@ Grundwasserschutzareale
 Aufgehoben.
 Wasserqualität (weitere
 Erhebungen)
+Wasserqualität (weitere
+Erhebungen)
+Wasserqualität (weitere
+Erhebungen)
+Hydrologische Verhältnisse
+(weitere Erhebungen)
+Trinkwasserversorgung (weitere
+Erhebungen)
+Grundwasservorkommen
 
 BVU AfU
-
-73C
-73D
-73E
 
 83
 84
@@ -2535,13 +2573,11 @@ BVU AfU
 132
 134
 134A
-
-[BVU ARE]
-
-•
-
-BVU AVK
-BVU ARE
+134B
+134C
+136
+138
+139
 
 •
 •
@@ -2563,15 +2599,15 @@ BVU AfU
 •
 
 BVU AfU
+BVU ALG
+DGS AVS
+BVU ALG GN
+BVU AfU
+BVU AfU
 
 3
 
 740.111
-134B
-134C
-136
-138
-139
 140
 141
 
@@ -2592,18 +2628,16 @@ BVU AfU
 166A
 166B
 166C
+167A
+167B
+168
+172
+173
+174
+182
 
 4
 
-Wasserqualität (weitere
-Erhebungen)
-Wasserqualität (weitere
-Erhebungen)
-Hydrologische Verhältnisse
-(weitere Erhebungen)
-Trinkwasserversorgung (weitere
-Erhebungen)
-Grundwasservorkommen
 Inventar der bestehenden
 Wasserentnahmen
 Grundwasseraustritte,
@@ -2631,12 +2665,16 @@ Gefahrenkarten: Prozess
 Hochwasser
 Gefahrenkarten: Synoptische
 Karte
+Gefahrenkataster: Prozesse Sturz,
+Rutschung (Ereigniskataster)
+Gefahrenkataster: Prozess
+Hochwasser (Ereigniskataster)
+Jagdbanngebiete kantonal
+Vogelreservate kantonal
+Aufgehoben.
+Fischschongebiete
+Radondatenbank
 
-BVU ALG
-DGS AVS
-BVU ALG GN
-BVU AfU
-BVU AfU
 BVU ALG GN
 BVU AfU
 
@@ -2655,17 +2693,16 @@ BVU AW
 BVU AfU
 BVU ALG WB
 BVU ALG WB
+BVU AfU
+BVU ALG WB
+BVU AW SJF
+BVU AW SJF
+BVU AW SJF
+DGS AVS
 
 •
 
 740.111
-167A
-167B
-168
-172
-173
-174
-182
 183
 184
 185
@@ -2682,15 +2719,9 @@ BVU ALG WB
 199
 210
 
-Gefahrenkataster: Prozesse Sturz,
-Rutschung (Ereigniskataster)
-Gefahrenkataster: Prozess
-Hochwasser (Ereigniskataster)
-Jagdbanngebiete kantonal
-Vogelreservate kantonal
-Aufgehoben.
-Fischschongebiete
-Radondatenbank
+227
+228
+
 Stromversorgungssicherheit:
 Netzgebiete
 Kantonale
@@ -2715,13 +2746,10 @@ belasteten Böden
 Lage und angrenzende Bereiche
 gemäss Störfallverordnung
 (Erhebungen der Kantone)
+Landwirtschaftliche
+Infrastrukturanlagen
+Amtliche Vermessung
 
-BVU AfU
-BVU ALG WB
-BVU AW SJF
-BVU AW SJF
-BVU AW SJF
-DGS AVS
 BVU AE
 BVU AVK
 BVU AW
@@ -2739,6 +2767,9 @@ BVU ALG WB
 BVU AW
 BVU AfU
 DGS AVS
+
+DFR LWAG
+DVI ARP VA
 
 5
 
