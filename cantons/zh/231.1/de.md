@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "231.1"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2023-07-01"
-source: "https://zh.odat.ch/cc/231.1-122.html"
+version: "2025-01-01"
+source: "https://zh.odat.ch/cc/231.1-127.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22773"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -114,7 +114,7 @@ Das Gemeindeamt[^3] kann Aus- und Weiterbildungskurse für obligatorisch erklär
 - b. fachliche Unterstützung der Zivilstandsämter,
 - c. Benutzerverwaltung für Infostar und Vergabe der Benutzerrechte,
 - d. periodische Prüfung der Vorkehrungen der Gemeinden zur Datensicherung,
-- e. Mitteilungen gemäss Art. 1 Abs. 4 ZStV und Art. 1 a Abs. 2 ZStV.
+- e. Mitteilungen gemäss Art. 1 Abs. 4 ZStV und Art. 1a Abs. 2 ZStV.
 
 <sup>3</sup> Das Gemeindeamt entscheidet in eigenem Namen.
 
@@ -252,7 +252,7 @@ Seit dem 1. Juli 2022 bezahlte Gebühren für die Erklärung über die Umwandlun
 | Name: | Sitz: | Beteiligte Gemeinden: |
 |---|---|---|
 | Affoltern<sup>[^18]</sup> |  |  |
-| Bauma<sup>[^19]</sup> | Bauma | Bäretswil, Bauma, Fischenthal und Wila |
+| Bauma<sup>[^19]</sup> |  |  |
 | Bezirk Andelfingen<sup>[^20]</sup><sup>[^21]</sup> | Kleinandelfingen | Andelfingen, Benken, Berg a. I., Buch a. I., Dachsen, Dorf, Feuerthalen, Flaach, Flurlingen, Henggart, Kleinandelfingen, Laufen-Uhwiesen, Marthalen, Ossingen, Rheinau, Stammheim, Thalheim a. d. Th., Trüllikon, Truttikon und Volken |
 | Bülach | Bülach | Bachenbülach, Bülach, Eglisau, Embrach, Freienstein-Teufen, Glattfelden, Hochfelden, Höri, Hüntwangen, Lufingen, Oberembrach, Rafz, Rorbas, Wasterkingen, Wil, Winkel, Stadel und Weiach |
 | Dielsdorf | Dielsdorf | Bachs, Dielsdorf, Neerach, Niederglatt, Niederhasli, Niederweningen, Oberglatt, Oberweningen, Regensberg, Schleinikon, Schöfflisdorf und Steinmaur |
@@ -264,15 +264,15 @@ Seit dem 1. Juli 2022 bezahlte Gebühren für die Erklärung über die Umwandlun
 | Kloten | Kloten | Bassersdorf, Dietlikon, Kloten, Nürensdorf, Opfikon und Rümlang |
 | Küsnacht | Küsnacht | Erlenbach, Herrliberg, Küsnacht und Zumikon |
 | Männedorf | Männedorf | Hombrechtikon, Männedorf, Meilen, Oetwil a. S., Stäfa und Uetikon a. S. |
-| Pfäffikon | Pfäffikon | Fehraltorf, Hittnau, Pfäffikon, Russikon und Wildberg |
+| Pfäffikon<sup>[^24]</sup> | Pfäffikon | Bauma, Fehraltorf, Hittnau, Pfäffikon, Russikon, Wila und Wildberg |
 | Rüti | Rüti | Bubikon, Dürnten, Rüti und Wald |
-| Sihltal-Albis<sup>[^24]</sup> | Adliswil | Adliswil, Aeugst a. A., Affoltern a. A., Bonstetten, Hausen a. A., Hedingen, Kappel a. A., Knonau, Langnau a. A., Maschwanden, Mettmenstetten, Obfelden, Ottenbach, Rifferswil, Stallikon und Wettswil a. A. |
+| Sihltal-Albis<sup>[^25]</sup> | Adliswil | Adliswil, Aeugst a. A., Affoltern a. A., Bonstetten, Hausen a. A., Hedingen, Kappel a. A., Knonau, Langnau a. A., Maschwanden, Mettmenstetten, Obfelden, Ottenbach, Rifferswil, Stallikon und Wettswil a. A. |
 | Thalwil-Rüschlikon- Kilchberg | Thalwil | Kilchberg, Rüschlikon und Thalwil |
 | Uster | Uster | Egg, Mönchaltorf und Uster |
 | Volketswil | Volketswil | Greifensee, Schwerzenbach und Volketswil |
-| Wädenswil<sup>[^25]</sup> | Wädenswil | Richterswil und Wädenswil |
-| Wetzikon | Wetzikon | Gossau, Grüningen, Hinwil, Seegräben und Wetzikon |
-| Winterthur<sup>[^26]</sup><sup>[^27]</sup> | Winterthur | Altikon, Brütten, Dägerlen, Dättlikon, Dinhard, Elgg, Ellikon an der Thur, Elsau, Hagenbuch, Hettlingen, Neftenbach, Pfungen, Rickenbach, Schlatt, Seuzach, Turbenthal, Wiesendangen, Winterthur und Zell |
+| Wädenswil<sup>[^26]</sup> | Wädenswil | Richterswil und Wädenswil |
+| Wetzikon<sup>[^24]</sup> | Wetzikon | Bäretswil, Fischenthal, Gossau, Grüningen, Hinwil, Seegräben und Wetzikon |
+| Winterthur<sup>[^27]</sup><sup>[^28]</sup> | Winterthur | Altikon, Brütten, Dägerlen, Dättlikon, Dinhard, Elgg, Ellikon an der Thur, Elsau, Hagenbuch, Hettlingen, Neftenbach, Pfungen, Rickenbach, Schlatt, Seuzach, Turbenthal, Wiesendangen, Winterthur und Zell |
 | Zollikon | Zollikon | Zollikon |
 | Zürich | Zürich | Zürich |
 
@@ -294,15 +294,17 @@ Seit dem 1. Juli 2022 bezahlte Gebühren für die Erklärung über die Umwandlun
 [^16]: SR 172.042.110.
 [^17]: Fassung gemäss RRB vom 7. Dezember 2010 (OS 65, 1014; ABl 2010, 2965). In Kraft seit 1. Januar 2011.
 [^18]: Aufgehoben durch RRB vom 19. April 2023 (OS 78, 217; ABl 2023-04-28). In Kraft seit 1. Juli 2023.
-[^19]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
+[^19]: Aufgehoben durch RRB vom 11. Dezember 2024 (OS 79, 476; ABl 2024-12-20). In Kraft seit 1. Januar 2025.
 [^20]: Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
 [^21]: Die Gemeinden Humlikon und Adlikon wurden nach dem Zusammenschluss mit der Gemeinde Andelfingen auf 1. Januar 2023 aus der Liste entfernt.
 [^22]: Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde Horgen auf 1. Januar 2018 aus der Liste entfernt.
 [^23]: Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
-[^24]: Fassung gemäss RRB vom 19. April 2023 (OS 78, 217; ABl 2023-04-28). In Kraft seit 1. Juli 2023.
-[^25]: Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
-[^26]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
-[^27]: Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
-[^28]: Eingefügt durch RRB vom 29. November 2006 (OS 61, 485; ABl 2006, 1696). In Kraft seit 1. Januar 2008.
-[^29]: Eingefügt durch RRB vom 17. Dezember 2008 (OS 64, 220; ABl 2009, 661). In Kraft seit 1. Januar 2009.
-[^30]: Fassung gemäss RRB vom 17. Dezember 2008 (OS 64, 220; ABl 2009, 661). In Kraft seit 1. Januar 2009.
+[^24]: Fassung gemäss RRB vom 11. Dezember 2024 (OS 79, 476; ABl 2024-12-20). In Kraft seit 1. Januar 2025.
+[^25]: Fassung gemäss RRB vom 19. April 2023 (OS 78, 217; ABl 2023-04-28). In Kraft seit 1. Juli 2023.
+[^26]: Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
+[^27]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+[^28]: Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
+[^29]: Eingefügt durch RRB vom 29. November 2006 (OS 61, 485; ABl 2006, 1696). In Kraft seit 1. Januar 2008.
+[^30]: Eingefügt durch RRB vom 17. Dezember 2008 (OS 64, 220; ABl 2009, 661). In Kraft seit 1. Januar 2009.
+[^31]: Fassung gemäss RRB vom 17. Dezember 2008 (OS 64, 220; ABl 2009, 661). In Kraft seit 1. Januar 2009.
+[^32]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
