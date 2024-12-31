@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 36.03"
 title: "Règlement instituant un conseil pour le développement de l'employabilité"
 lang: "fr"
-version: "2023-03-08"
-source: "https://www.lexfind.ch/tolv/226950/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249910/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34221"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 1 36.03: Règlement instituant un conseil pour le développement de l'emp
 
 Source SILGENEVE PUBLIC
 
-Nouveau règlement
+Dernières modifications au 1er janvier 2025
 
 Règlement instituant un conseil
 pour le développement de
@@ -31,7 +31,7 @@ vu la loi en matière de chômage, du 11 novembre 1983;
 vu la loi sur la formation professionnelle, du 15 juin 2007;
 vu la loi sur la formation continue des adultes, du 18 mai 2000;
 vu la loi sur l'information et l'orientation scolaires et professionnelles, du 15 juin 2007;
-vu la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007;
+vu la loi sur l’aide sociale et la lutte contre la précarité, du 23 juin 2023; (1)
 vu la loi sur les commissions officielles, du 18 septembre 2009,
 arrête :
 Art. 1
@@ -112,7 +112,8 @@ Intitulé
 I 1 36.03 R instituant un conseil pour le
 développement de
 l'employabilité
-Modification : néant
+Modification :
+1. n.t. : 6°cons.
 
 Date
 d'adoption
@@ -123,5 +124,9 @@ vigueur
 01.03.2023
 
 08.03.2023
+
+17.04.2024
+
+01.01.2025
 
 Source SILGENEVE PUBLIC, 2
