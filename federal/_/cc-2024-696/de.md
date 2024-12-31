@@ -1,0 +1,59 @@
+---
+jurisdiction: "CH"
+eli: "https://fedlex.data.admin.ch/eli/cc/2024/696"
+title: "Verordnung des WBF vom 22. November 2024 über die Unterstellung von Berufsarten unter die Stellenmeldepflicht im Jahr 2025"
+lang: "de"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/696/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2024-696-20250101-de-xml-3.xml"
+format: "akn"
+---
+
+823.111.3
+
+Verordnung des WBF <br>über die Unterstellung von Berufsarten unter die Stellenmeldepflicht im Jahr 2025
+
+vom 22. November 2024 (Stand am 1. Januar 2025)
+
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF),
+
+gestützt auf Artikel 53*f* der Arbeitsvermittlungsverordnung vom 16. Januar 1991[^1] (AVV),
+
+verordnet:
+
+###### Art. 1 Berufsarten, für die eine Stellenmeldepflicht gilt
+
+In den folgenden Berufsarten gilt der Schwellenwert der gesamtschweizerischen Arbeitslosenquote nach Artikel 53*a* Absatz 1 AVV als erreicht oder überschritten, sodass für diese die Stellenmeldepflicht nach Artikel 21*a* Absatz 3 des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^2] gilt:
+
+| Berufsart | Schweizer Berufs-nomenklatur*<br>(CH-ISCO-19) | Anzahl <br>Arbeitslose | Anzahl <br>Erwerbstätige | Arbeitslosenquote |
+|---|---|---|---|---|
+| Führungskräfte in Vertrieb und Marketing | 1221 | 2 608 | 45 180 | 5,8 % |
+| Biologen/Biologinnen, Botaniker/-innen, Zoologen/Zoologinnen und verwandte Berufe | 21310 | 451 | 7 078 | 6,4 % |
+| Technische Verkaufskräfte (ohne Informations- und Kommunikationstechnologie), Medizin | 24332 | 123 | 1 798 | 6,8 % |
+| Soziologen/Soziologinnen, Anthropologen/Anthropologinnen und verwandte Wissenschaftler/-innen | 26320 | 83 | 1 480 | 5,6 % |
+| Schauspieler/-innen | 26550 | 170 | 1 409 | 12,1 % |
+| Konferenz- und Veranstaltungsplaner/-innen | 33320 | 303 | 4 741 | 6,4 % |
+| Kundeninformationsfachkräfte in Callzentren; Telefonisten/Telefonistinnen | 4222; 4223 | 467 | 5 116 | 9,1 % |
+| Hotelrezeptionisten/-rezeptionistinnen | 42240 | 230 | 2 705 | 8,5 % |
+| Chefs/Cheffes de Service in Restaurants | 51311 | 405 | 4 240 | 9,6 % |
+| Servicehilfskräfte in Restaurants | 51313 | 1 712 | 33 497 | 5,1 % |
+| Betonierer/-innen, Betonoberflächenfertiger/-innen und verwandte Berufe | 71140 | 452 | 4 274 | 10,6 % |
+| Baukonstruktions- und verwandte Berufe, anderweitig nicht genannt | 71190 | 315 | 4 204 | 7,5 % |
+| Gipser/-innen, Trockenbauer/-innen | 71230 | 724 | 7 378 | 9,8 % |
+| Isolierer/-innen, ohne näheren Angaben; Isolierer/-innen Gebäudehülle | 71240; 71241 | 323 | 5 830 | 5,5 % |
+| Metallpolierer/-innen, Rundschleifer/-innen und Werkzeugschärfer/-innen | 72240 | 116 | 1 997 | 5,8 % |
+| Uhrenarbeiter/-innen | 73112 | 550 | 8 166 | 6,7 % |
+| Bediener/-innen von Wäschereimaschinen | 81570 | 247 | 4 888 | 5,1 % |
+| Gabelstaplerfahrer/-innen und verwandte Berufe | 83440 | 92 | 1 491 | 6,2 % |
+| Hilfsarbeiter/-innen, ohne nähere Angaben; Hilfsarbeiter/-innen im Bergbau, im Bau (ohne Tiefbau), bei der Herstellung von Waren und im Transportwesen | 90; 93 ohne 93120 | 10 529 | 89 080 | 11,8 % |
+| Hilfsarbeiter/-innen im Gemüse- und Obstbau | 92110 | 221 | 1 298 | 17,0 % |
+| Hilfsarbeiter/-innen im Gartenbau | 92140 | 346 | 4 882 | 7,1 % |
+| Hilfsarbeiter/-innen in der Nahrungsmittelzubereitung | 94 | 1 959 | 24 200 | 8,1 % |
+| Sonstige Hilfsarbeiter/-innen | 962 | 552 | 7 851 | 7,0 % |
+| * www.bfs.admin.ch > Grundlagen > Nomenklaturen > Schweizer Berufsnomenklatur CH‑ISCO‑19 |  |  |  |  |
+
+###### Art. 2 Inkrafttreten und Geltungsdauer
+
+Diese Verordnung tritt am 1. Januar 2025 in Kraft und gilt bis zum 31. Dezember 2025.
+
+[^1]: SR 823.111
+[^2]: SR 142.20
