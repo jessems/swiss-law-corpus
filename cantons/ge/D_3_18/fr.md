@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 18"
 title: "Loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/246890/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249896/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31808"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des pers
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 1er janvier 2025
 
 Loi relative à la perception et aux
 garanties des impôts des
@@ -100,9 +100,9 @@ la base des éléments communiqués par le contribuable, que l'impôt qui sera f
 sera sensiblement supérieur ou inférieur à celui des acomptes facturés.
 Art. 6
 Echéance, délai de paiement, nombre et montant minimum des acomptes
-1 Les acomptes des personnes physiques et des personnes morales sont échus le 10 e jour de chaque mois, de
-février à novembre de l’année fiscale en ce qui concerne les personnes physiques, et le 10e jour de chaque
-mois du deuxième au onzième mois de la période fiscale en ce qui concerne les personnes morales.
+1 Les acomptes des personnes physiques et des personnes morales sont échus le dixième jour de chaque
+mois, de janvier à décembre de l’année fiscale en ce qui concerne les personnes physiques, et le dixième jour
+de chaque mois du premier au douzième mois de la période fiscale en ce qui concerne les personnes morales. (14)
 2 Ils doivent être payés dans le délai d'un mois à compter de leur échéance.
 3 Le Conseil d'Etat détermine le montant minimum des acomptes dus par les personnes physiques et les
 personnes morales.
@@ -114,7 +114,7 @@ Escompte et intérêts sur acomptes
 Art. 7
 Escompte
 1 Un escompte est bonifié sur la totalité des acomptes figurant sur la facture d’acomptes lorsque le montant
-calculé selon l’alinéa 2 est versé avant l’échéance du premier acompte.
+calculé selon l’alinéa 2 est versé avant le délai de paiement du premier acompte. (14)
 2 L’escompte est calculé sur le montant total figurant sur la facture d’acomptes et déduit de celui-ci.
 3 L’escompte exclut, à concurrence du montant total figurant sur la facture d’acomptes, l’intérêt rémunératoire
 bonifié sur les acomptes payés d’avance ou de façon excédentaire.
@@ -430,7 +430,7 @@ Intérêts lors de rappels d'impôt, de prononcés d'amendes et de décisions su
 1 En cas de rappels d'impôt relatifs à des impôts périodiques, l'intérêt visé à l'article 59, alinéa 1, de la loi de
 procédure fiscale commence à courir dès le terme général d’échéance de l’année ou de la période fiscale
 concernée, jusqu'à la notification du rappel d'impôt.
-2 Dans le cas des impôts non périodiques, il court dès le 31 e jour à compter de la notification de la décision de
+2 Dans le cas des impôts non périodiques, il court dès le 31e jour à compter de la notification de la décision de
 taxation ou, à défaut d’une décision de taxation, dès le premier jour qui suit la fin de l’année ou de la période
 fiscale.
 
@@ -578,7 +578,7 @@ appartenant, la procédure de poursuite peut être introduite sans sommation pr�
 sont assimilés à des jugements exécutoires au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes
 et la faillite, du 11 avril 1889.
 5 Les frais de sommation et de poursuite sont à la charge du débiteur.
-6 Le présent article s’applique au débiteur de la prestation imposable. (9)
+6 Le présent article s’applique au débiteur de la prestation imposable.(9)
 
 Chapitre VI
 Art. 37
@@ -700,14 +700,14 @@ qui est invité à déclarer s'il s'y oppose.
 3 S'il n'est pas fait opposition dans les 30 jours dès l'invitation, suite est donnée à la réquisition de radiation.
 4 En cas d'opposition, la radiation ne peut être opérée. L'opposition doit être retirée dès que l'impôt est acquitté,
 que des sûretés sont fournies ou qu'une décision ou un jugement entrés en force établit que la créance fiscale
-contestée n'est pas fondée. Un recours peut être interjeté à la chambre administrative de la Cour de justice (3)
+contestée n'est pas fondée. Un recours peut être interjeté à la chambre administrative de la Cour de justice(3)
 contre le refus du département de retirer son opposition, dans les 30 jours dès la notification de la décision.
 Art. 41(4) Hypothèque légale
 1 La part des impôts cantonaux et communaux sur le revenu et le bénéfice relative au bénéfice provenant de
 l'aliénation de tout ou partie d'un immeuble sis dans le canton, de même que l'impôt immobilier complémentaire
 et l'impôt sur les bénéfices et gains immobiliers, sont garantis par une hypothèque légale sans inscription au
 sens de l'article 836 du code civil suisse et dans les termes prévus par l'article 147 de la loi d'application du
-code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012. (6)
+code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.(6)
 Source SILGENEVE PUBLIC, 10
 
 rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des personnes physiques et ...
@@ -827,9 +827,14 @@ Source SILGENEVE PUBLIC, 11
 rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des personnes physiques et ...
 13. n. : 37A, 37B, 37C, 37D, 37E, 37F, 37G,
 37H
+14. n.t. : 6/1, 7/1
 
 13.10.2023
 
 01.01.2024
+
+21.06.2024
+
+01.01.2025
 
 Source SILGENEVE PUBLIC, 12
