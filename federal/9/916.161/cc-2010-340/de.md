@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/340"
 title: "Verordnung vom 12. Mai 2010 über das Inverkehrbringen von Pflanzenschutzmitteln (Pflanzenschutzmittelverordnung, PSMV)"
 short: "PSMV"
 lang: "de"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/340/20240901/de/xml/fedlex-data-admin-ch-eli-cc-2010-340-20240901-de-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/340/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2010-340-20250101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Inverkehrbringen von Pflanzenschutzmitteln
 
 (Pflanzenschutzmittelverordnung, PSMV)
 
-vom 12. Mai 2010 (Stand am 1. September 2024)
+vom 12. Mai 2010 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -1128,9 +1128,9 @@ Die Kennzeichnung muss in mindestens einer Amtssprache des Abgabeortes erfolgen.
 
 ###### Art. 62 Aufzeichnungen
 
-<sup>1</sup> Herstellerinnen, Lieferantinnen, Händlerinnen, Importeurinnen und Exporteurinnen von Pflanzenschutzmitteln und Saatgut müssen über mindestens fünf Jahre Aufzeichnungen über die Pflanzenschutzmittel und das mit Pflanzenschutzmitteln behandelte Saatgut führen, die sie herstellen, einführen, ausführen, lagern, verwenden oder in Verkehr bringen. Das Inverkehrbringen ist nach der Verordnung vom 23. Oktober 2013[^136] über Informationssysteme im Bereich der Landwirtschaft (ISLV) mitzuteilen.[^137]
+<sup>1</sup> Herstellerinnen, Lieferantinnen, Händlerinnen, Importeurinnen und Exporteurinnen von Pflanzenschutzmitteln und Saatgut müssen über mindestens fünf Jahre Aufzeichnungen über die Pflanzenschutzmittel und das mit Pflanzenschutzmitteln behandelte Saatgut führen, die sie herstellen, einführen, ausführen, lagern, verwenden oder in Verkehr bringen. Das Inverkehrbringen sowie die Einfuhr zur eigenen Verwendung von Pflanzenschutzmitteln mit Wirkstoffen nach Anhang 1 Teile A und B ist nach der Verordnung vom 23. Oktober 2013[^136] über Informationssysteme im Bereich der Landwirtschaft (ISLV) mitzuteilen. Werden Pflanzenschutzmittel von Unternehmen, Verwender oder Verwenderinnen oder anderen Personen eingeführt, so überträgt sich die Mitteilungspflicht auf die Importeurin.[^137]
 
-<sup>1bis</sup> Berufliche Verwender und Verwenderinnen von Pflanzenschutzmitteln müssen die Daten zu jeder Verwendung des Pflanzenschutzmittels mit dessen Bezeichnung, dem Zeitpunkt der Verwendung, der verwendeten Menge, der behandelten Fläche und der Nutzpflanze nach der ISLV mitteilen.[^138]
+<sup>1bis</sup> Berufliche Verwender und Verwenderinnen von Pflanzenschutzmitteln mit Wirkstoffen nach Anhang 1 Teile A und B müssen die Daten zu jeder Verwendung des Pflanzenschutzmittels, einschliesslich der Verwendung auf Flächen von Schweizer Landwirtschaftsbetrieben im Ausland, mit der Bezeichnung des Pflanzenschutzmittels, dem Zeitpunkt der Verwendung, der verwendeten Menge, der behandelten Fläche und der Nutzpflanze nach der ISLV mitteilen.[^138]
 
 <sup>2</sup> Bewilligungsinhaberinnen und Importeurinnen von Pflanzenschutzmitteln, die in der Liste nach Artikel 36 aufgeführt und zum Weiterverkauf bestimmt sind, müssen dem Bundesamt für Landwirtschaft (BLW) jährlich alle Daten über das Umsatzvolumen mit Pflanzenschutzmitteln übermitteln.[^139]
 
@@ -4197,7 +4197,7 @@ Anhang 12
 [^69]: Siehe Fussnote zu Art. 7 Abs. 1 Bst. g.
 [^70]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5563).
 [^71]: SR 814.911
-[^72]: Leitlinie PM6/2 in der Fassung gemäss OEPP/EPPO Bulletin 40, Seiten 335–344. Sie kann bei der European and Mediterranean Plant Protection Organisation unter www.eppo.org > standards > list of EPPO standards > safe use of biological controls (PM6) > «Import and release of non-indigenous biological control agents» abgerufen werden.
+[^72]: Leitlinie PM6/2 in der Fassung gemäss OEPP/EPPO Bulletin 40, Seiten 335–344. Sie kann bei der European and Mediterranean Plant Protection Organisation unter: www.eppo.org > standards > list of EPPO standards > safe use of biological controls (PM6) > «Import and release of non-indigenous biological control agents» abgerufen werden.
 [^73]: Eingefügt durch Ziff. I der V vom 23. Mai 2012, in Kraft seit 1. Dez. 2012 (AS 2012 3451).
 [^74]: SR 814.911
 [^75]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5563).
@@ -4262,8 +4262,8 @@ Anhang 12
 [^134]: Eingefügt durch Anhang der V vom 23. Febr. 2022, in Kraft seit 1. April 2023 (AS 2022 162).
 [^135]: Eingefügt durch Anhang der V vom 23. Febr. 2022, in Kraft seit 1. April 2023 (AS 2022 162).
 [^136]: SR 919.117.71
-[^137]: Fassung gemäss Anhang Ziff. 1 der V vom 13. April 2022, in Kraft seit 1. Jan. 2024 (AS 2022 265).
-[^138]: Eingefügt durch Anhang Ziff. 1 der V vom 13. April 2022, in Kraft seit 1. Jan. 2024 (AS 2022 265).
+[^137]: Fassung gemäss Anhang Ziff. 1 der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 655).
+[^138]: Eingefügt durch Anhang Ziff. 1 der V vom 13. April 2022 (AS 2022 265). Fassung gemäss Anhang Ziff. 1 der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 655).
 [^139]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
 [^140]: Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1781).
 [^141]: SR 813.11
