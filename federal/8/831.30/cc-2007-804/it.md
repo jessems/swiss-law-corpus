@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Legge federale del 6 ottobre 2006 sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (LPC)"
 short: "LPC"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2007-804-20240101-it-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2007-804-20250101-it-xml-12.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle prestazioni complementari all’assicurazione <br>per la
 
 (LPC)
 
-del 6 ottobre 2006 (Stato 1° gennaio 2024)
+del 6 ottobre 2006 (Stato 1° gennaio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -63,14 +63,14 @@ Le persone domiciliate e dimoranti abitualmente in Svizzera (art. 13 LPGA[^5]) h
 
 - a.[^6] ricevono una rendita di vecchiaia dell’assicurazione vecchiaia e superstiti (AVS);
 - a<sup>bis</sup>.[^7] hanno diritto a una rendita vedovile dell’AVS finché non hanno ancora raggiunto l’età di riferimento secondo l’articolo 21 capoverso 1 della legge federale del 20 dicembre 1946[^8] sull’assicurazione per la vecchiaia e per i superstiti (LAVS);
-- [tab] a<sup>ter</sup>.[^9] in virtù dell’articolo 24*b*LAVS, ricevono una rendita vedovile in luogo di una rendita di vecchiaia;
+- a<sup>ter</sup>.[^9] in virtù dell’articolo 24*b*LAVS, ricevono una rendita vedovile in luogo di una rendita di vecchiaia;
 - a<sup>quater</sup>.[^10] hanno diritto a una rendita per orfani dell’AVS;
 - b.[^11]
   avrebbero diritto a una rendita dell’AVS se:
-  - 1. avessero compiuto la durata di contribuzione[^12] minima previsto dall’articolo 29 capoverso 1 LAVS, o
+  - 1. avessero compiuto la durata di contribuzione[^12] minima prevista dall’articolo 29 capoverso 1 LAVS, o
   - 2.[^13] la persona deceduta avesse compiuto tale durata di contribuzione, e, quali persone vedove, non hanno ancora raggiunto l’età di riferimento secondo l’articolo 21 capoverso 1 LAVS;
 - c. hanno diritto a una rendita o a un assegno per grandi invalidi dell’assicurazione invalidità (AI) o hanno beneficiato di un’indennità giornaliera dell’AI ininterrottamente per almeno sei mesi; oppure
-- d.[^14] avrebbero diritto a una rendita dell’AI se avessero compiuto la durata di contribuzione minima previsto dall’articolo 36 capoverso 1 della legge federale del 19 giugno 1959[^15] sull’assicurazione per l’invalidità (LAI).
+- d.[^14] avrebbero diritto a una rendita dell’AI se avessero compiuto la durata di contribuzione minima prevista dall’articolo 36 capoverso 1 della legge federale del 19 giugno 1959[^15] sull’assicurazione per l’invalidità (LAI).
 
 <sup>2</sup> Hanno diritto a prestazioni complementari anche i coniugi separati e le persone divorziate con domicilio e dimora abituale in Svizzera (art. 13 LPGA) se ricevono una rendita completiva dell’AVS o dell’AI.
 
@@ -93,7 +93,7 @@ La dimora abituale in Svizzera secondo il capoverso 1 è considerata interrotta 
 
 Per gli stranieri che, in virtù di una convenzione di sicurezza sociale, avrebbero diritto a una rendita straordinaria dell’AVS o dell’AI, il termine d’attesa è di:
 
-- a. cinque anni, per chi ha diritto a una rendita dell’AI o vi avrebbe diritto se avesse compiuto la durata di contribuzione minima previsto dall’articolo 36 capoverso 1 LAI[^19];
+- a. cinque anni, per chi ha diritto a una rendita dell’AI o vi avrebbe diritto se avesse compiuto la durata di contribuzione minima prevista dall’articolo 36 capoverso 1 LAI[^19];
 - b.[^20] cinque anni, per chi non ha ancora raggiunto l’età di riferimento secondo l’articolo 21 capoverso 1 LAVS[^21] e ha diritto a una rendita per superstiti dell’AVS o vi avrebbe diritto se la persona deceduta, al momento della morte, avesse compiuto la durata di contribuzione minima prevista dall’articolo 29 capoverso 1 LAVS;
 - c.[^22] cinque anni, per chi percepisce una rendita di vecchiaia dell’AVS o ha raggiunto l’età di riferimento secondo l’articolo 21 capoverso 1 LAVS e la cui rendita di vecchiaia subentra o subentrerebbe a una rendita per superstiti dell’AVS o a una rendita dell’AI;
 - d.[^23] dieci anni, per chi percepisce una rendita di vecchiaia dell’AVS o ha raggiunto l’età di riferimento secondo l’articolo 21 capoverso 1 LAVS e la cui rendita di vecchiaia non subentra o non subentrerebbe né a una rendita per superstiti dell’AVS né a una rendita dell’AI.[^24]
@@ -164,9 +164,12 @@ Hanno diritto alle prestazioni complementari le persone la cui sostanza netta è
 - a. 100 000 franchi per le persone sole;
 - b. 200 000 franchi per le coppie sposate;
 - c. 50 000 franchi per gli orfani che hanno diritto a una rendita e per i figli che danno diritto a una rendita per figli dell’AVS o dell’AI.
-- [tab] <sup>2</sup> Gli immobili che servono quale abitazione al beneficiario di prestazioni complementari o a una persona compresa nel calcolo di queste prestazioni e di cui una di queste persone è proprietaria non sono componenti della sostanza netta di cui al capoverso 1.
-- [tab] <sup>3</sup> La sostanza cui si è rinunciato secondo l’articolo 11*a* capoversi 2–4 fa parte della sostanza netta di cui al capoverso 1.
-- [tab] <sup>4</sup> Se adegua le prestazioni di cui all’articolo 19, il Consiglio federale può adeguare in modo appropriato gli importi di cui al capoverso 1.
+
+<sup>2</sup> Gli immobili che servono quale abitazione al beneficiario di prestazioni complementari o a una persona compresa nel calcolo di queste prestazioni e di cui una di queste persone è proprietaria non sono componenti della sostanza netta di cui al capoverso 1.
+
+<sup>3</sup> La sostanza cui si è rinunciato secondo l’articolo 11*a* capoversi 2–4 fa parte della sostanza netta di cui al capoverso 1.
+
+<sup>4</sup> Se adegua le prestazioni di cui all’articolo 19, il Consiglio federale può adeguare in modo appropriato gli importi di cui al capoverso 1.
 
 ###### Art. 10 Spese riconosciute
 
@@ -176,19 +179,19 @@ Per le persone che non vivono durevolmente o per oltre tre mesi in un istituto o
 
 - a.[^36]
   importo destinato alla copertura del fabbisogno generale vitale, per anno:
-  - 1. 20 100 franchi per le persone sole,
-  - 2. 30 150 franchi per i coniugi,
-  - 3.[^37] 10 515 franchi per gli orfani che hanno diritto a una rendita e per i figli che danno diritto a una rendita per figli dell’AVS o dell’AI e hanno compiuto gli 11 anni di età; per i due primi figli si prende in considerazione la totalità dell’importo determinante, per i due figli successivi due terzi ciascuno e per ogni altro figlio un terzo,
-  - 4.[^38] 7380 franchi per gli orfani che hanno diritto a una rendita e per i figli che danno diritto a una rendita per figli dell’AVS o dell’AI e non hanno ancora compiuto gli 11 anni di età; per il primo figlio si prende in considerazione la totalità dell’importo determinante; per ogni altro figlio l’importo si riduce di un sesto dell’importo applicabile al figlio precedente; l’importo per il quinto figlio si applica anche ai figli successivi;
+  - 1. 20 670 franchi per le persone sole,
+  - 2. 31 005 franchi per i coniugi,
+  - 3.[^37] 10 815 franchi per gli orfani che hanno diritto a una rendita e per i figli che danno diritto a una rendita per figli dell’AVS o dell’AI e che hanno compiuto gli 11 anni di età; per i due primi figli si prende in considerazione la totalità dell’importo determinante, per i due figli successivi due terzi ciascuno e per ogni altro figlio un terzo,
+  - 4.[^38] 7590 franchi per gli orfani che hanno diritto a una rendita e per i figli che danno diritto a una rendita per figli dell’AVS o dell’AI e che non hanno ancora compiuto gli 11 anni di età; per il primo figlio si prende in considerazione la totalità dell’importo determinante; per ogni altro figlio l’importo si riduce di un sesto dell’importo applicabile al figlio precedente; l’importo per il quinto figlio si applica anche ai figli successivi;
 - b.[^39]
   la pigione di un appartamento e le relative spese accessorie; in caso di conguaglio per le spese accessorie, non si tiene conto né del saldo attivo né di quello passivo; l’importo massimo annuo riconosciuto è il seguente:
-  - 1. 17 580 franchi nella regione 1, 17 040 franchi nella regione 2 e 15 540 franchi nella regione 3 per le persone che vivono sole,
+  - 1. 18 900 franchi nella regione 1, 18 300 franchi nella regione 2 e 16 680 franchi nella regione 3 per le persone che vivono sole,
   - 2.
     se più persone vivono nella stessa economia domestica:
-    - – un supplemento di 3240 franchi nella regione 1, 3180 franchi nella regione 2 e 3240 franchi nella regione 3 per la seconda persona
-    - – un supplemento di 2280 franchi nella regione 1 e 1920 franchi nelle regioni 2 e 3 per la terza persona
-    - – un supplemento di 2100 franchi nella regione 1, 1980 franchi nella regione 2 e 1680 franchi nella regione 3 per la quarta persona.
-  - 3. 6420 franchi in più se è necessaria la locazione di un appartamento in cui è possibile spostarsi con una carrozzella;
+    - – un supplemento di 3420 franchi nella regione 1, 3420 franchi nella regione 2 e 3480 franchi nella regione 3 per la seconda persona
+    - – un supplemento di 2460 franchi nella regione 1 e 2040 franchi nelle regioni 2 e 3 per la terza persona
+    - – un supplemento di 2280 franchi nella regione 1, 2160 franchi nella regione 2 e 1800 franchi nella regione 3 per la quarta persona,
+  - 3. 6900 franchi in più se è necessaria la locazione di un appartamento in cui è possibile spostarsi con una carrozzella;
 - c.[^40] in luogo della pigione, il valore locativo dell’immobile nel caso di persone che abitano un immobile di cui esse stesse o un’altra persona compresa nel calcolo delle prestazioni complementari sono proprietarie, usufruttuarie o usuarie; la lettera b si applica per analogia.
 
 <sup>1bis</sup> Se più persone vivono nella stessa economia domestica l’importo massimo riconosciuto per la pigione è fissato individualmente per ogni avente diritto o per ogni persona compresa nel calcolo comune della prestazione transitoria secondo l’articolo 9 capoverso 2, dividendo la somma degli importi riconosciuti per il numero di persone che vivono nell’economia domestica. I supplementi sono concessi soltanto per la seconda, la terza e la quarta persona.[^41]
@@ -202,11 +205,11 @@ Per le persone che condividono l’alloggio e per le quali non è effettuato un 
 
 <sup>1quater</sup> Il Consiglio federale disciplina la ripartizione dei Comuni tra le tre regioni. A tal riguardo si fonda sui livelli geografici dell’Ufficio federale di statistica.[^43]
 
-<sup>1quinquies</sup> Il Dipartimento federale dell’interno stabilisce la ripartizione dei Comuni in un’ordinanza. Riesamina la ripartizione quando l’Ufficio federale di statistica modi-fica i livelli geografici sui quali essa si fonda.[^44]
+<sup>1quinquies</sup> Il Dipartimento federale dell’interno stabilisce la ripartizione dei Comuni in un’ordinanza. Riesamina la ripartizione quando l’Ufficio federale di statistica modifica i livelli geografici sui quali essa si fonda.[^44]
 
 <sup>1sexies</sup> I Cantoni possono chiedere una riduzione o un aumento fino al 10 per cento degli importi massimi in un Comune. La richiesta di riduzione è accolta se e fino a quando la pigione del 90 per cento dei beneficiari di prestazioni complementari è coperta dagli importi massimi. Il Consiglio federale disciplina la procedura.[^45]
 
-<sup>1septies</sup> Il Consiglio federale verifica almeno ogni dieci anni se e in che misura gli importi massimi coprono le pigioni effettive dei beneficiari di prestazioni comple-mentari e pubblica i risultati del suo esame. Anticipa l’esame e la pubblicazione se l’indice delle pigioni si è modificato di oltre il 10 per cento dall’ultimo esame.[^46]
+<sup>1septies</sup> Il Consiglio federale verifica almeno ogni dieci anni se e in che misura gli importi massimi coprono le pigioni effettive dei beneficiari di prestazioni complementari e pubblica i risultati del suo esame. Anticipa l’esame e la pubblicazione se l’indice delle pigioni si è modificato di oltre il 10 per cento dall’ultimo esame.[^46]
 
 <sup>2</sup>
 
@@ -232,7 +235,7 @@ Per tutte le persone sono inoltre riconosciute le spese seguenti:
 
 Sono computati come reddito:
 
-- a.[^51] due terzi dei proventi in denaro o in natura dell’esercizio di un’attività lucrativa, per quanto superino annualmente 1000 franchi per le persone sole e 1500 franchi per le coppie sposate e le persone con orfani che hanno diritto a una rendita o con figli che danno diritto a una rendita per figli dell’AVS o dell’AI; per i coniugi che non hanno diritto alle prestazioni complementari, il reddito dell’attività lucrativa è computato in ragione dell’80 per cento; per gli invalidi che hanno diritto a un’indennità giornaliera dell’AI, è computato interamente;
+- a.[^51] due terzi dei proventi in denaro o in natura dell’esercizio di un’attività lucrativa, per quanto superino annualmente 1300 franchi per le persone sole e 1950 franchi per le coppie sposate e le persone con orfani che hanno diritto a una rendita o con figli che danno diritto a una rendita per figli dell’AVS o dell’AI; per i coniugi che non hanno diritto alle prestazioni complementari, il reddito dell’attività lucrativa è computato in ragione dell’80 per cento; per gli invalidi che hanno diritto a un’indennità giornaliera dell’AI, è computato interamente;
 - b.[^52] i proventi della sostanza mobile e immobile, incluso il valore annuo di un usufrutto o di un diritto di abitazione oppure il valore locativo annuo di un immobile di cui il beneficiario delle prestazioni complementari o un’altra persona compresa nel calcolo di queste prestazioni sono proprietari e che serve quale abitazione ad almeno una di queste persone;
 - c.[^53] un quindicesimo della sostanza netta, oppure un decimo per i beneficiari di rendite di vecchiaia, per quanto superi 30 000 franchi per le persone sole, 50 000 franchi per le coppie sposate e 15 000 franchi per gli orfani che hanno diritto a una rendita e i figli che danno diritto a una rendita per figli dell’AVS o dell’AI; se il beneficiario delle prestazioni complementari o un’altra persona compresa nel calcolo di queste prestazioni sono proprietari di un immobile che serve quale abitazione ad almeno una di queste persone, soltanto il valore dell’immobile eccedente 112 500 franchi è preso in considerazione quale sostanza;
 - d. le rendite, le pensioni e le altre prestazioni periodiche, comprese le rendite dell’AVS e dell’AI;
@@ -612,99 +615,99 @@ Ai beneficiari di prestazioni complementari che al momento dell’entrata in vig
 [^11]: Nuovo testo giusta l’all. n. 3 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 [^12]: Nuova espr. giusta l’all. n. 3 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 [^13]: Nuovo testo giusta l’all. n. 3 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
-[^14]: Nuovo testo giusta il n. IV della LF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^14]: Nuovo testo giusta la cifra IV della LF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^15]: RS 831.20
-[^16]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^17]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^16]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^17]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^18]: Nuovo testo giusta l’all. n. 1 della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione), in vigore dal 1° lug. 2018 (RU 2018 733; FF 2016 2621).
 [^19]: RS 831.20
 [^20]: Nuovo testo giusta l’all. n. 3 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
 [^21]: RS 831.10
 [^22]: Nuovo testo giusta l’all. n. 3 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
 [^23]: Nuovo testo giusta l’all. n. 3 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
-[^24]: Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^24]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^25]: Nuovo testo giusta l’all. n. 3 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-[^26]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^27]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^26]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^27]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^28]: RS 830.1
-[^29]: Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^30]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^31]: Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^32]: Introdotta dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^29]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^30]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^31]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^32]: Introdotta dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^33]: RS 832.10
-[^34]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^35]: Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^36]: Importi adeguati dall’art. 1 dell’O 23 del 12 ott. 2022 sull’adeguamento delle prestazioni complementari all’AVS/AI e delle prestazioni transitorie per i disoccupati anziani, in vigore dal 1° gen. 2023 (RU 2022 608).
-[^37]: Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^38]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^39]: Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705). Importi adeguati dall’art. 2 dell’O 23 del 12 ott. 2022 sull’adeguamento delle prestazioni complementari all’AVS/AI e delle prestazioni transitorie per i disoccupati anziani, in vigore dal 1° gen. 2023 (RU 2022 608).
-[^40]: Introdotta dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^41]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705). Correzione della Commissione di redazione dell’AF del 30 giu. 2020, pubblicata il 7 lug. 2020 (RU 2020 2827).
-[^42]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC) (RU 2020 585; FF 2016 6705). Nuovo testo giusta il n. III della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4525; FF 2019 3381). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
-[^43]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC) (RU 2020 585; FF 2016 6705). Nuovo testo giusta il n. III della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4525; FF 2019 3381).
-[^44]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC) (RU 2020 585; FF 2016 6705). Nuovo testo giusta il n. III della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4525; FF 2019 3381).
-[^45]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC) (RU 2020 585; FF 2016 6705). Nuovo testo giusta il n. III della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4525; FF 2019 3381).
-[^46]: Introdotto dal n. III della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4525; FF 2019 3381).
-[^47]: Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^48]: Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^49]: Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^50]: Introdotta dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^51]: Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^52]: Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^53]: Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^54]: Introdotta dall’all. n. 3 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
+[^34]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^35]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^36]: Importi adeguati dall’art. 1 dell’O del 28 ago. 2024 sull’adeguamento delle prestazioni complementari all’AVS/AI e delle prestazioni transitorie per i disoccupati anziani dal 2025, in vigore dal 1° gen. 2025 (RU 2024 468).
+[^37]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^38]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^39]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC) (RU 2020 585; FF 2016 6705). Importi adeguati dall’art. 2 dell’O del 28 ago. 2024 sull’adeguamento delle prestazioni complementari all’AVS/AI e delle prestazioni transitorie per i disoccupati anziani dal 2025, in vigore dal 1° gen. 2025 (RU 2024 468).
+[^40]: Introdotta dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^41]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705). Correzione della Commissione di redazione dell’AF del 30 giu. 2020, pubblicata il 7 lug. 2020 (RU 2020 2827).
+[^42]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC) (RU 2020 585; FF 2016 6705). Nuovo testo giusta la cifra III della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4525; FF 2019 3381). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+[^43]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC) (RU 2020 585; FF 2016 6705). Nuovo testo giusta la cifra III della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4525; FF 2019 3381).
+[^44]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC) (RU 2020 585; FF 2016 6705). Nuovo testo giusta la cifra III della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4525; FF 2019 3381).
+[^45]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC) (RU 2020 585; FF 2016 6705). Nuovo testo giusta la cifra III della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4525; FF 2019 3381).
+[^46]: Introdotto dalla cifra III della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4525; FF 2019 3381).
+[^47]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^48]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^49]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^50]: Introdotta dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^51]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC) (RU 2020 585; FF 2016 6705). Importi adeguati dall’art. 1 dell’O del 28 ago. 2024 sull’adeguamento delle prestazioni complementari all’AVS/AI e delle prestazioni transitorie per i disoccupati anziani dal 2025, in vigore dal 1° gen. 2025 (RU 2024 468).
+[^52]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^53]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^54]: Introdotta dall’all. n. 3 cpv. 1 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
 [^55]: RS 831.10
-[^56]: Abrogata dal n. I della LF del 22 mar. 2019 (Riforma della PC), con effetto dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^57]: Introdotta dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^58]: Introdotto dal n. I 2 della LF del 13 giu. 2008 concernente il nuovo ordinamento del finanziamento delle cure (RU 2009 3517; FF 2005 1839). Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^56]: Abrogata dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), con effetto dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^57]: Introdotta dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^58]: Introdotto dalla cifra I n. 2 della LF del 13 giu. 2008 concernente il nuovo ordinamento del finanziamento delle cure (RU 2009 3517; FF 2005 1839). Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^59]: RS 831.20
 [^60]: Introdotto dall’all. n. 3 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
-[^61]: Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^61]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^62]: RS 210
 [^63]: Introdotta dall’all. n. 5 della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^64]: Introdotta dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^64]: Introdotta dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^65]: RS 832.10
 [^66]: Introdotta dall’all. n. 3 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
-[^67]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^67]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
 [^68]: RS 830.1
-[^69]: Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^69]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^70]: Nuovo testo giusta l’all. n. 3 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
-[^71]: Introdotta dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^71]: Introdotta dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^72]: RS 832.10
 [^73]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^74]: Introdotta dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+[^74]: Introdotta dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
 [^75]: RS 831.10
 [^76]: RS 831.10
-[^77]: Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^77]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^78]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 [^79]: RS 830.1
-[^80]: Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^81]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^82]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^83]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^84]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^85]: Introdotto dal n. II della LF del 19 mar. 2010 (RU 2011 3523; FF 2009 5757 5771). Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^80]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^81]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^82]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^83]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^84]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^85]: Introdotto dalla cifra II della LF del 19 mar. 2010 (RU 2011 3523; FF 2009 5757 5771). Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^86]: RS 830.1
 [^87]: Nuovo testo del per. giusta l’all. n. 4 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
 [^88]: RS 831.10
 [^89]: Nuovo testo giusta l’all. n. 4 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
-[^90]: Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^90]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^91]: RS 830.1
 [^92]: Nuovo testo del giusta l’all. n. 4 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
 [^93]: RS 831.10
-[^94]: Introdotto dall’all. n. 1 della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione) (RU 2018 733; FF 2016 2621).
+[^94]: Introdotto dall’all. n. 1 della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione), in vigore dal 1° luglio 2018 (RU 2018 733; FF 2016 2621).
 [^95]: RS 142.20
 [^96]: RS 830.1
-[^97]: Originario art. 26a. Introdotto dall’all. n. 3 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione) (RU 2011 4745; FF 2011 497). Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^97]: Originario art. 26a. Introdotto dall’all. n. 3 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione) (RU 2011 4745; FF 2011 497). Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^98]: RS 831.10
-[^99]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^99]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^100]: Abrogato dall’all. n. 3 della LF del 21 giu. 2019, con effetto dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
 [^101]: Nuovo testo del giusta l’all. n. 4 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
 [^102]: RS 831.10
-[^103]: Nuova espr. giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^103]: Nuova espr. giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^104]: RS 830.1
 [^105]: RS 311.0
-[^106]: Introdotta dal n. IV della LF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^106]: Introdotta dalla cifra IV della LF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^107]: RS 830.1
 [^108]: RS 831.10
 [^109]: Nuovo testo giusta l’all. n. 3 del DF del 17 giu. 2016 (estensione alla Croazia dell’Accordo sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
@@ -714,9 +717,9 @@ Ai beneficiari di prestazioni complementari che al momento dell’entrata in vig
 [^113]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della Convenzione AELS riveduta.
 [^114]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
 [^115]: RS 0.632.31
-[^116]: [RU 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. RU 2007 5823 n. II 9]
+[^116]: [RU 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. RU 2007 5823 cifra II n. 9]
 [^117]: RU 2007 5779
-[^118]: [RU 1965 535;1972 2314 n. III; 1974 1589; 1978 391 n. II 2; 1985 2017; 1986 699; 1996 2466 all. n. 4; 1997 2952; 2000 2687; 2002 701 n. I 6, 3371 all. n. 9, 3453; 2003 3837 all. n. 4; 2006 979 art. 2 n. 8; 2007 5259 n. IV]
+[^118]: [RU 1965 535;1972 2314 cifra III; 1974 1589; 1978 391 cifra II n. 2; 1985 2017; 1986 699;1996 2466 all. n. 4; 1997 2952; 2000 2687; 2002 701 cifra I n. 6, 3371 all. n. 9, 3453; 2003 3837 all. n. 4; 2006 979 art. 2 n. 8; 2007 5259 cifra IV]
 [^119]: DCF del 7 nov. 2007.
 [^120]: RU 2011 3523; FF 2009 5757 5771
 [^121]: RS 832.10
