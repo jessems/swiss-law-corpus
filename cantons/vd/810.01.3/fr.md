@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "810.01.3"
 title: "RÈGLEMENT précisant les conditions à remplir par les établissements sanitaires privés pour être reconnus d'intérêt public au sens de la loi du 5 décembre 1978 sur la planification et le financement des établissements sanitaires d'intérêt public"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/238386/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/255695/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24228"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2024 (Actuelle)
-Document généré le : 12.03.2024
+Entrée en vigueur dès le 01.01.2025 (Actuelle)
+Document généré le : 19.09.2025
 
 RÈGLEMENT
 810.01.3
@@ -506,7 +506,7 @@ Entrée en vigueur 1
 
 janvier 2010.
 
-Annexes 2, 3, 6
+Annexes 2, 3, 6, 7
 1. Annexe I
 2. Annexe II
 3. Annexe III
@@ -516,11 +516,13 @@ Annexes 2, 3, 6
 1
 2
 3
+7
 
 Modifié par le règlement du 06.03.2024 entré en vigueur le 01.01.2024
 Modifié par le règlement du 11.11.2009 entré en vigueur le 01.01.2010
 Modifié par le règlement du 06.03.2013 entré en vigueur le 01.01.2013
 Modifié par le règlement du 08.07.2015 entré en vigueur le 01.01.2016
+Modifié par le règlement du 15.09.2025 entré en vigueur le 01.01.2025
 
 8
 
@@ -530,7 +532,7 @@ RCLPFES : PSAC immobilières et salaires des directeurs
 
 Annexe I
 Barème de rémunération des EMS privés reconnus d'intérêt public
-(valeur au 1er janvier 2024)
+(valeur au 1er janvier 2025)
 CATÉGORIE D’EMS
 
 Salaire minimum en CHF
@@ -541,89 +543,89 @@ PETIT
 
 Jusqu’à 25 lits
 
-117'227
+117'931.-
 
-143'397
+144'258.-
 
 MOYEN
 
 26 à 65 lits
 
-129'095
+129'870.-
 
-174’346
+175'393.-
 
 66 lits
 
-129'095
+129'870.-
 
-178’806
+179'879.-
 
 67 lits
 
-129'095
+129'870.-
 
-183’267
+184'367.-
 
 68 lits
 
-129'095
+129'870.-
 
-187’727
+188'854.-
 
 69 lits
 
-129'095
+129'870.-
 
-192’187
+193'341.-
 
 70 lits
 
-129'095
+129'870.-
 
-196’647
+197'827.-
 
 71 à 120 lits
 
-153’366
+154'287.-
 
-210’028
+211'289.-
 
 121 lits
 
-153’366
+154'287.-
 
-212’654
+213'930.-
 
 122 lits
 
-153’366
+154'287.-
 
-215’279
+216'571.-
 
 123 lits
 
-153’366
+154'287.-
 
-217’903
+219'211.-
 
 124 lits
 
-153’366
+154'287.-
 
-220’528
+221'852.-
 
 125 lits
 
-153’366
+154'287.-
 
-223’154
+224'493.-
 
 126 lits et plus
 
-168’703
+169'716.-
 
-231’031
+232'418.-
 
 GRAND
 
@@ -772,8 +774,9 @@ Activité
 
 Annexe III
 
-Annexe III Barème de rémunération des directeurs d'hôpitaux privés reconnus
-d'intérêt public (valeur au XXX)
+Annexe III
+Barème de rémunération des directeurs d'hôpitaux privés reconnus d'intérêt
+public (valeur au 1er janvier 2025)
 Catégorie de directeur selon
 annexe II
 
@@ -783,27 +786,27 @@ Salaire maximum
 
 Directeur/ Directeur général 1 D1
 
-169'960.-
+170'980.-
 
-201'828.-
+203'039.-
 
 Directeur général 2 D2
 
-201'828.-
+203'039.-
 
-233'695.-
+235'097.-
 
 Directeur général 3 D3
 
-233'695.-
+235'097.-
 
-265'563.-
+267'156.-
 
 Directeur général 4 D4
 
-265'563.-
+267'156.-
 
-300'000.-
+301'800.-
 
 Annexe IV
 
