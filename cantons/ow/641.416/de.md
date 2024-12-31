@@ -3,191 +3,116 @@ jurisdiction: "OW"
 number: "641.416"
 title: "Ausführungsbestimmungen über die zeitliche Bemessung der Steuer bei natürlichen Personen"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/236836/de"
+version: "2025-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.416/versions/1911/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12752"
-format: "pdf"
+format: "lexwork"
 ---
 
 641.416
-Ausführungsbestimmungen
-über die zeitliche Bemessung der Steuer bei
-natürlichen Personen
-vom 20. März 2001 (Stand 1. Januar 2001)
+
+Ausführungsbestimmungen<br>über die zeitliche Bemessung der Steuer bei natürlichen Personen
+
+vom 20.03.2001 (Stand 01.01.2025)
+
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung des Steuergesetzes (StG) vom 30. Oktober 19941),
-gestützt auf Artikel 69 der Vollziehungsverordnung zum Steuergesetz
-(VVzumStG) vom 18. November 19942),
+
+in Ausführung des Steuergesetzes (StG) vom 30. Oktober 1994[^1],
+
+gestützt auf Artikel 69 der Vollziehungsverordnung zum Steuergesetz (StV) vom 18. November 1994[^2], \*
+
 beschliesst:
-1. Einjährige Veranlagung mit Gegenwartsbemessung
-Art. 1
 
-Bemessung des Einkommens
+# 1. Einjährige Veranlagung mit Gegenwartsbemessung
 
-1
+###### Art. 1 Bemessung des Einkommens
 
-Massgeblich für die Bemessung des steuerbaren Einkommens sind die
-in der Steuerperiode (Kalenderjahr) tatsächlich erzielten Einkünfte, auch
-wenn die Steuerpflicht nur während eines Teils der Steuerperiode bestanden hat.
-2
+<sup>1</sup> Massgeblich für die Bemessung des steuerbaren Einkommens sind die in der Steuerperiode (Kalenderjahr) tatsächlich erzielten Einkünfte, auch wenn die Steuerpflicht nur während eines Teils der Steuerperiode bestanden hat.
 
-Die Abzüge nach Art. 35 Abs. 1 Bst. g und Abs. 2 StG sowie die Sozialabzüge nach Art. 37 StG werden entsprechend der Dauer der Steuerpflicht gewährt.
-3
+<sup>2</sup> Die Abzüge nach Art. 35 Abs. 1 Bst. g und Abs. 2 StG sowie die Sozialabzüge nach Art. 37 StG werden entsprechend der Dauer der Steuerpflicht gewährt.
 
-Für die Satzbestimmung werden bei unterjähriger Steuerpflicht die regelmässig fliessenden Einkünfte auf zwölf Monate umgerechnet; die Umrechnung erfolgt nach der Dauer der Steuerpflicht. Nicht regelmässig
-fliessende Einkünfte werden für die Satzbestimmung in ihrem tatsächlichen Umfang herangezogen und dem auf zwölf Monate umgerechneten
-Einkommen hinzugezählt. Die Art. 39 und 40 StG bleiben vorbehalten.
+<sup>3</sup> Für die Satzbestimmung werden bei unterjähriger Steuerpflicht die regelmässig fliessenden Einkünfte auf zwölf Monate umgerechnet; die Umrechnung erfolgt nach der Dauer der Steuerpflicht. Nicht regelmässig fliessende Einkünfte werden für die Satzbestimmung in ihrem tatsächlichen Umfang herangezogen und dem auf zwölf Monate umgerechneten Einkommen hinzugezählt. Art. 40 StG bleibt vorbehalten. \*
 
-1)
-2)
+# 2. Wechsel des Wohnsitzes
 
-GDB 641.4
-GDB 641.41
+###### Art. 2 Wohnsitzwechsel a. innerhalb der Schweiz
 
-OGS 2001, 29
+<sup>1</sup> Bei Wechsel des Wohnsitzes innerhalb der Schweiz gelten die Regelungen im interkantonalen Verhältnis gemäss Art. 4b des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden[^3]. \*
 
-641.416
-2. Wechsel des Wohnsitzes
-Art. 2
+###### Art. 3 b. innerhalb des Kantons
 
-Wohnsitzwechsel
-a. innerhalb der Schweiz
+<sup>1</sup> Wechseln die Steuerpflichtigen den Wohnsitz zwischen Gemeinden des Kantons, so bleibt die primäre Steuerpflicht bis Ende der Steuerperiode bei derjenigen Gemeinde bestehen, in der die Steuerpflichtigen am 1. Januar der Steuerperiode Wohnsitz hatten. Im Übrigen gelten die Bestimmungen gemäss Art. 4b des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden. \*
 
-1
+<sup>2</sup> Kapitalleistungen nach Art. 40 StG sind jedoch in der Gemeinde steuerbar, in der die steuerpflichtige Person im Zeitpunkt der Fälligkeit der Leistung ihren Wohnsitz hat. \*
 
-Bei Wechsel des Wohnsitzes innerhalb der Schweiz gelten die Regelungen im interkantonalen Verhältnis gemäss Art. 68 des Bundesgesetzes
-über die Harmonisierung der direkten Steuern der Kantone und Gemeinden3).
-Art. 3
+###### Art. 4 Zuzug aus dem Ausland
 
-b. innerhalb des Kantons
+<sup>1</sup> Der Zuzug aus dem Ausland gilt als Eintritt in die Steuerpflicht. Die Veranlagung erfolgt nach der Bestimmung von Art. 60 Abs. 3 StG.
 
-1
+###### Art. 5 Wegzug ins Ausland
 
-Wechseln die Steuerpflichtigen den Wohnsitz zwischen Gemeinden des
-Kantons, so bleibt die primäre Steuerpflicht bis Ende der Steuerperiode
-bei derjenigen Gemeinde bestehen, in der die Steuerpflichtigen am 1. Januar der Steuerperiode Wohnsitz hatten. Im Übrigen gelten die Bestimmungen gemäss Art. 68 des Bundesgesetzes über die Harmonisierung
-der direkten Steuern der Kantone und Gemeinden.
-Art. 4
+<sup>1</sup> Beim Wegzug ins Ausland gilt die Steuerpflicht als beendet.
 
-Zuzug aus dem Ausland
+# 3. Provisorische Rechnungsstellung
 
-1
+###### Art. 6 Provisorischer Bezug
 
-Der Zuzug aus dem Ausland gilt als Eintritt in die Steuerpflicht. Die Veranlagung erfolgt nach der Bestimmung von Art. 60 Abs. 3 StG.
-Art. 5
-1
+<sup>1</sup> Im Steuerjahr werden die Steuern provisorisch bezogen (Art. 246 Abs. 1 StG). Bei nicht periodischen Steuern (Art. 247 Abs. 3 StG) können die Steuerpflichtigen eine provisorische Rechnungsstellung verlangen. Diese erfolgt auf Grund ihrer Angaben. Nicht periodische Steuern unterliegen nicht der Ausgleichszinspflicht. \*
 
-Wegzug ins Ausland
+###### Art. 7 Einsprache
 
-Beim Wegzug ins Ausland gilt die Steuerpflicht als beendet.
+<sup>1</sup> Die Einsprache gegen die provisorische Rechnung (Art. 246 Abs. 4 und 5 StG) ist an die kantonale Steuerverwaltung zu richten.
 
-3. Provisorische Rechnungsstellung
-Art. 6
-1
+# 4. Schluss- und Übergangsbestimmungen
 
-Provisorischer Bezug
+###### Art. 8 Übergangsbestimmung für den Wechsel zur einjährigen Gegenwartsbemessung
 
-Im Steuerjahr werden die Steuern provisorisch bezogen (Art. 246 Abs. 1
-StG). Bei nicht periodischen Steuern (Art. 247 Abs. 3 StG) können die
-Steuerpflichtigen eine provisorische Rechnungsstellung verlangen. Diese
-erfolgt auf Grund ihrer Angaben und unterliegt der Ausgleichszinspflicht.
+<sup>1</sup> Die ausserordentlichen Einkünfte und Aufwendungen nach Art. 306 StG werden mittels Steuererklärung 2001A, die im Januar 2001 versandt wird, ermittelt. Darin sind Einkünfte und Ausgaben der Kalenderjahre 1999 und 2000 vollständig zu deklarieren.
 
-3)
+<sup>2</sup> Ausserordentliche Einkünfte der Jahre 1999 und 2000 werden, sofern im Zeitpunkt der Fälligkeit Wohnsitz im Kanton bestand, gesondert mit einer Jahressteuer besteuert.
 
-2
+<sup>3</sup> Ausserordentliche Aufwendungen werden, sofern per 1. Januar 2001 eine Steuerpflicht im Kanton bestand, mittels Revision der Veranlagung 1999/2000 geltend gemacht.
 
-SR 642.14
+<sup>4</sup> Für die Einreichung der Steuererklärung 2001A (Art. 307 StG) gelten die Verfahrensvorschriften von Art. 190 ff. StG.
 
-641.416
-Art. 7
+###### Art. 9 Inkrafttreten
 
-Einsprache
+<sup>1</sup> Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar 2001 in Kraft.
 
-1
+**Informationen zum Erlass**
 
-Die Einsprache gegen die provisorische Rechnung (Art. 246 Abs. 4
-und 5 StG) ist an die kantonale Steuerverwaltung zu richten.
-4. Schluss- und Übergangsbestimmungen
-Art. 8
+Ursprüngliche Fundstelle: OGS 2001, 29
 
-Übergangsbestimmung für den Wechsel zur einjährigen Gegenwartsbemessung
+geändert durch
 
-1
-
-Die ausserordentlichen Einkünfte und Aufwendungen nach Art. 306 StG
-werden mittels Steuererklärung 2001A, die im Januar 2001 versandt wird,
-ermittelt. Darin sind Einkünfte und Ausgaben der Kalenderjahre 1999 und
-2000 vollständig zu deklarieren.
-2
-
-Ausserordentliche Einkünfte der Jahre 1999 und 2000 werden, sofern im
-Zeitpunkt der Fälligkeit Wohnsitz im Kanton bestand, gesondert mit einer
-Jahressteuer besteuert.
-3
-
-Ausserordentliche Aufwendungen werden, sofern per 1. Januar 2001 eine Steuerpflicht im Kanton bestand, mittels Revision der Veranlagung
-1999/2000 geltend gemacht.
-4
-
-Für die Einreichung der Steuererklärung 2001A (Art. 307 StG) gelten die
-Verfahrensvorschriften von Art. 190 ff. StG.
-Art. 9
-
-Inkrafttreten
-
-1
-
-Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar
-2001 in Kraft.
-
-3
-
-641.416
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-20.03.2001
-
-01.01.2001
-
-Erlass
-
-Erstfassung
+- Mantelerlass über die Anpassung von Ausführungsbestimmungen im Steuerbereich vom 26. November 2024, in Kraft seit 1. Januar 2025 (OGS 2024, 38)
 
 OGS 2001, 29
 
-4
+# Änderungstabelle - Nach Beschluss
 
-641.416
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 20.03.2001 | 01.01.2001 | Erlass | Erstfassung | OGS 2001, 29 |
+| 26.11.2024 | 01.01.2025 | Ingress | geändert | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 1 Abs. 3 | geändert | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 2 Abs. 1 | geändert | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 3 Abs. 1 | geändert | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 3 Abs. 2 | eingefügt | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 6 Abs. 1 | geändert | OGS 2024, 38 |
 
-Änderungstabelle - Nach Artikel
-Element
+# Änderungstabelle - Nach Artikel
 
-Beschluss
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.03.2001 | 01.01.2001 | Erstfassung | OGS 2001, 29 |
+| Ingress | 26.11.2024 | 01.01.2025 | geändert | OGS 2024, 38 |
+| Art. 1 Abs. 3 | 26.11.2024 | 01.01.2025 | geändert | OGS 2024, 38 |
+| Art. 2 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | OGS 2024, 38 |
+| Art. 3 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | OGS 2024, 38 |
+| Art. 3 Abs. 2 | 26.11.2024 | 01.01.2025 | eingefügt | OGS 2024, 38 |
+| Art. 6 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | OGS 2024, 38 |
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-20.03.2001
-
-01.01.2001
-
-Erstfassung
-
-OGS 2001, 29
-
-5
+[^1]: GDB 641.4
+[^2]: GDB 641.41
+[^3]: SR 642.14
