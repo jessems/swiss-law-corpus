@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "832.720"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/240632/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250191/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4658"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ bei den Ergänzungsleistungen
 (KBV)
 1)
 
-Vom 18. Dezember 2007 (Stand 1. Januar 2024)
+Vom 18. Dezember 2007 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 6 des Gesetzes über die Einführung des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen (EG/ELG) vom 11. November 1987 2),
 beschliesst:
@@ -242,10 +242,20 @@ Institutionen für Wohnungen mit Serviceangebot für Betagte *
 Beim Bezug von notwendigen Leistungen durch eine anerkannte Institution gemäss § 27 des Gesetzes über die Behindertenhilfe (BHG) vom 14. September 2016 werden bei Personen mit Behinderung
 im Sinne von § 4 BHG die Kosten für die nicht personalen Leistungen vergütet, bei allen übrigen Personen die Kosten für die personalen und die nicht personalen Leistungen. Die Höchstbeträge gemäss
 Art. 14 Abs. 3 lit. a. ELG werden in diesen Fällen auf 60’000 Franken für Einzelpersonen und Voll waisen bzw. 120’000 Franken für Ehepaare erhöht. *
-2
+1bis
+Die Berücksichtigung der Kosten für die personalen und die nicht personalen Leistungen nach
+Abs. 1 wird durch die Abteilung Langzeitpflege des Gesundheitsdepartements bewilligt, falls die
+betroffene Person: *
+a)
+das Referenzalter gemäss dem Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946 erreicht hat und
+b)
+auf Veranlassung der Abteilung Langzeitpflege des Gesundheitsdepartements einen mittels des Instruments des Individuellen Hilfeplans (IHP) gemäss § 5 der Verordnung über
+die Behindertenhilfe (BHV) vom 29. November 2016 festgestellten behinderungsbedingten Bedarf nachweist.
+1
+
 Bei Personen, die notwendige Leistungen durch eine anerkannte Einrichtung gemäss kantonaler Liste
 der anerkannten Institutionen für Wohnungen mit Serviceangebot für Betagte beziehen, werden höchstens die in der Leistungsvereinbarung festgelegten Tarife vergütet. *
-1
+2
 
 § 13b *
 
@@ -288,7 +298,13 @@ KVG, soweit dieser von der versicherten Person zu tragen ist. *
 …*
 2
 
+4
+
+Krankheits- und Behinderungskosten: Verordnung
+
 § 14a *
+
+832.720
 
 Kosten für Pflege in einem Heim gemäss IFEG
 
@@ -301,13 +317,7 @@ Vergütet wird nur der Eigenbeitrag nach Art. 25a Abs. 5 KVG, soweit dieser von 
 Person zu tragen ist.
 1
 
-4
-
-Krankheits- und Behinderungskosten: Verordnung
-
 § 15
-
-832.720
 
 Kosten für direkt angestelltes Pflegepersonal
 
@@ -359,7 +369,13 @@ wenn dies zur Deckung der Kosten des mittels des Instrumentes Individueller Hilf
 ELG wird in diesen Fällen auf 12'000 Franken erhöht. *
 1
 
+5
+
+Krankheits- und Behinderungskosten: Verordnung
+
 § 18
+
+832.720
 
 Transportkosten
 
@@ -374,12 +390,6 @@ Personenwagen: höchstens 65 Rappen pro km;
 c)
 Taxi: Tatsächliche Auslagen.
 1
-
-5
-
-Krankheits- und Behinderungskosten: Verordnung
-
-832.720
 
 Tages- und Nachtstrukturen nach § 17 sind den medizinischen Behandlungsorten im Sinne von
 Abs. 2 gleichgestellt. *
@@ -432,6 +442,12 @@ von der Invalidenversicherung für die Begutachtung von Hörmitteln anerkannten 
 Die Kosten für die Abklärungen gelten als Kosten im Sinne von Art. 14 Abs. 1 lit. f ELG.
 1
 
+6
+
+Krankheits- und Behinderungskosten: Verordnung
+
+832.720
+
 IV. Schlussbestimmungen
 § 21
 
@@ -446,7 +462,7 @@ Einführung des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hint
 
 Wirksam seit 1. 1. 2008.
 
-6
+7
 
 832.720
 
@@ -803,7 +819,17 @@ geändert
 
 KB 01.06.2024
 
-7
+05.11.2024
+
+01.01.2025
+
+§ 13a Abs. 1bis
+
+eingefügt
+
+KB 11.12.2024
+
+8
 
 832.720
 
@@ -979,6 +1005,16 @@ KB 27.06.2020
 geändert
 
 KB 27.06.2020
+
+§ 13a Abs. 1
+
+05.11.2024
+
+01.01.2025
+
+eingefügt
+
+KB 11.12.2024
 
 § 13a Abs. 2
 
@@ -1160,7 +1196,9 @@ Inhalt geändert
 
 KB 19.12.2020
 
-8
+bis
+
+9
 
 Krankheits- und Behindertenkosten: Verordnung
 
