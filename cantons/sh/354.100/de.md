@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "354.100"
 title: "Polizeigesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/354.100/versions/1907/show_as_json"
+version: "2025-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/354.100/versions/1909/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14212"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Polizeigesetz \*
 
-Vom 21.02.2000 (Stand 01.01.2024)
+Vom 21.02.2000 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Schaffhausen,
 
@@ -44,6 +44,30 @@ beschliesst:
 <sup>2</sup> Angehörige der Polizei haben auch ausser Dienst einzugreifen, soweit es ihnen zumutbar und zum Schutze bedeutender Rechtsgüter wie Leib, Leben und Freiheit geboten ist. \*
 
 <sup>3</sup> Die Polizei schützt private Rechte, wenn deren Bestand glaubhaft gemacht wird, wenn gerichtlicher Schutz nicht rechtzeitig zu erlangen ist und wenn ohne polizeiliche Hilfe die Ausübung des Rechts vereitelt oder wesentlich erschwert würde.
+
+###### Art. 3<sup>bis</sup> \* Fachstelle Bedrohungsmanagement
+
+<sup>1</sup> Die Polizei betreibt eine Fachstelle Bedrohungsmanagement.
+
+<sup>2</sup> Die Fachstelle bezweckt die Früherkennung und Verhinderung von Straftaten durch gefährdende Personen, deren Verhalten oder Äusserungen auf eine Neigung zu Gewalt gegen Dritte hindeuten und die mutmasslich imstande sind, die physische, psychische oder sexuelle Integrität von anderen Personen schwer zu beeinträchtigen.
+
+<sup>3</sup> Die Fachstelle koordiniert hierfür präventive Massnahmen nach Art. 25a ff. Sie prüft dabei belastende und entlastende Umstände mit gleicher Sorgfalt.
+
+###### Art. 3<sup>ter</sup> \* Koordinationsgruppe Bedrohungsmanagement
+
+<sup>1</sup> Der Regierungsrat setzt zur Unterstützung bei der Risikoeinschätzung und der Massnahmenplanung nach Art. 25d Abs. 6 eine Koordinationsgruppe Bedrohungsmanagement ein. Er ernennt ihre Fachpersonen auf Amtsdauer, soweit sie nicht der Fachstelle angehören.
+
+<sup>2</sup> Der Koordinationsgruppe gehören an:
+
+- a) die Fachstelle
+- b) die Schaffhauser Staatsanwaltschaft
+- c) die Spitäler Schaffhausen (Psychiatriezentrum)
+- d) die Kindes- und Erwachsenenschutzbehörde des Kantons Schaffhausen
+- e) die zuständige Opferhilfe Beratungsstelle
+
+<sup>3</sup> Sofern erforderlich kann die Fachstelle weitere Fachpersonen als Teil der Koordinationsgruppe beiziehen.
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten.
 
 ###### Art. 4 Kriminalpolizeiliche Aufgaben
 
@@ -356,6 +380,76 @@ beschliesst:
 
 <sup>4</sup> Die Polizei hat einer durch Waffengebrauch verletzten Person Hilfe und Beistand zu leisten.
 
+# 7a Bedrohungsmanagement \*
+
+###### Art. 25a \* Melderecht
+
+<sup>1</sup> Auch wer eine gesetzliche oder vertragliche Schweigepflicht zu beachten hat, ist befugt, Personen, von denen nach Einschätzung der Informierenden oder des Informierenden eine Gefahr im Sinne von Art. 3bis Abs. 2 ausgeht, der Fachstelle Bedrohungsmanagement zu melden und diese zu informieren.
+
+<sup>2</sup> Das Amts- oder Berufsgeheimnis nach Art. 320 oder Art. 321 des Schweizerischen Strafgesetzbuches (311.0) steht einer Meldung und Auskunft nicht entgegen.
+
+<sup>3</sup> Vom Melderecht nach Abs. 1 ausgenommen sind Rechtsanwältinnen und Rechtsanwälte, welche dem Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000 (935.61) unterstehen.
+
+###### Art. 25b \* Zweck der Datenbearbeitung, Datenaustausch und Auskunftsrecht
+
+<sup>1</sup> Die Fachstelle kann besonders schützenswerte Personendaten zur Abwehr von Gefahren und Verhütung von Straftaten im Sinne von Art. 3bis nach Art. 2 lit. a, d und e des Gesetzes über den Schutz von Personendaten vom 7. März 1994 (DSG) (SHR 174.100) bearbeiten und insbesondere verknüpfen, wenn und soweit dies zur Erfüllung ihrer Aufgabe zwingend ist.
+
+<sup>2</sup> Sie prüft eingehende Auskünfte und Meldungen und legt das weitere Vorgehen fest. Kommt sie zum Schluss, dass von der gemeldeten Person eine Gefahr im Sinne von Art. 3bis Abs. 2 ausgeht, trifft sie weitere Abklärungen.
+
+<sup>3</sup> Sie kann zur Erfüllung ihrer Aufgabe besonders schützenswerte Personendaten insbesondere an folgende Behörden, Institutionen sowie Personen im In- und Ausland bekanntgeben und von ihnen Auskünfte einholen:
+
+- a) kommunale, kantonale, interkantonale und eidgenössische Ämter und Behörden sowie Gerichte
+- b) Organisationen der Opferhilfe
+- c) Personen, die einen Gesundheitsberuf ausüben
+- d) juristische Personen des Privatrechts, sofern diese Aufgaben im Bereich eines gesetzlichen Obligatoriums haben oder Finanzdienstleistungen erbringen
+- e) Organisationen mit sozialem, präventivem oder unterstützen-dem Zweck oder Kirchen und Religions- oder Glaubensgemeinschaften
+- f) Personen, denen gemäss Art. 25a ein Melderecht zusteht
+
+<sup>4</sup> Sie kann im sozialen Umfeld der gefährdenden Person Dritte, insbesondere Angehörige, Nachbarn, Personen aus dem Arbeitsumfeld oder andere Bezugspersonen um Auskunft ersuchen, wenn und soweit dies zur Erfüllung ihrer Aufgabe zwingend ist.
+
+<sup>5</sup> Sie kann im sozialen Umfeld der gefährdeten Person Auskünfte einholen, wenn deren Einverständnis vorliegt.
+
+<sup>6</sup> Sie weist Institutionen sowie Personen, bei denen sie Auskünfte einholt, auf die Freiwilligkeit der Auskunftserteilung sowie die datenschutzrechtlichen Bestimmungen hin und wahrt soweit als möglich die Persönlichkeitsrechte der gefährdenden Person. Ämter und Behörden des Kantons Schaffhausen sowie der Schaffhauser Gemeinden trifft eine Auskunftspflicht, wobei das Amts- oder Berufsgeheimnis gemäss Art. 320 und Art. 321 StGB1 nicht entgegensteht.
+
+<sup>7</sup> Der Regierungsrat regelt die Einzelheiten.
+
+###### Art. 25c \* Massnahmen und Auskunft gegenüber der gefährdeten Person
+
+<sup>1</sup> Die Fachstelle kann:
+
+- a) die gefährdete Person auf die Gefährdungslage ansprechen und auf Beratungsangebote hinweisen
+- b) der gefährdeten Person Auskunft über die gefährdende Person erteilen, wenn dies für die Abwendung oder Verhütung einer Gefahr im Sinne von Art. 3bis Abs. 2 erforderlich ist
+
+###### Art. 25d \* Massnahmen gegenüber der gefährdenden Person
+
+<sup>1</sup> Die Fachstelle kann die gefährdende Person auf ihr Verhalten ansprechen, auf Beratungsangebote hinweisen und sie über die Folgen der Missachtung gesetzeskonformen Verhaltens orientieren.
+
+<sup>2</sup> Die gefährdende Person ist bei der Vorladung für die Ansprache darauf hinzuweisen, dass sie eine Vertrauensperson beiziehen kann.
+
+<sup>3</sup> Die Fachstelle orientiert zu Beginn der Ansprache die gefährdende Person, dass ihre Daten von der Fachstelle gemäss Art. 25b bearbeitet werden, sie über die Teilnahme hinaus keine Mitwirkungspflichten hat und allfällige Aussagen unter Umständen den Strafverfolgungsbehörden oder anderen Behörden soweit erforderlich zugänglich gemacht werden müssen.
+
+<sup>4</sup> Sie übergibt die Verfügung in der Regel anlässlich der Ansprache oder stellt sie der gefährdenden Person schriftlich zu. Gleichzeitig orientiert sie über den Rechtsschutz gemäss dem Gesetz über den Rechtsschutz in Verwaltungssachen vom 20. September 1971 (SHR 172.200).
+
+<sup>5</sup> Sie kann die gefährdende Person für die Ansprache vorladen oder die Ansprache an ihrem Aufenthaltsort durchführen, wenn es für die Einschätzung des Risikopotentials erforderlich ist, namentlich zur Einschätzung der Lebensumstände, der Familienverhältnisse oder der Beziehungsdynamik.
+
+<sup>6</sup> Leistet eine Person einer Vorladung ohne hinreichenden Grund keine Folge, kann die Polizei sie vorführen. In diesem Falle muss vorgängig schriftlich auf die Möglichkeit der Vorführung hingewiesen worden sein.
+
+<sup>7</sup> Die Fachstelle trifft mit Mitgliedern der Koordinationsgruppe eine Einschätzung betreffend Risiko, arbeitet bei der Prüfung allfällig zu treffender Massnahmen anderer Behörden, Institutionen und Fachpersonen mit diesen zusammen und koordiniert die zu ergreifenden Massnahmen. Der Regierungsrat regelt die Einzelheiten.
+
+###### Art. 25e \* Auskunft gegenüber der gefährdenden Person
+
+<sup>1</sup> Die gefährdende Person hat Anspruch auf Einsicht in die Akten, soweit nicht überwiegende öffentliche oder schutzwürdige private Interessen entgegenstehen.
+
+###### Art. 25f \* Auskunft an Dritte
+
+<sup>1</sup> Die Fachstelle kann den meldenden Personen, Behörden und Institutionen Auskunft über die Art der Erledigung ihrer Meldung erteilen.
+
+###### Art. 25g \* Löschung von Daten
+
+<sup>1</sup> Die Fachstelle löscht die Daten zu einer Person nach zehn Jahren. Massgebend für den Beginn des Fristenlaufs ist der letzte auf eine Gefährdung gemäss Art. 3bis Abs. 2 hinweisende Datenzuwachs.
+
+<sup>2</sup> Sie muss die Daten zu einer Person nach drei Monaten von Amtes wegen löschen, wenn sie feststellt, dass von der gemeldeten Person keine Gefahr im Sinne von Art. 3bis Abs. 2 ausgeht.
+
 # 8 Gefahrenabwehr durch Private
 
 ###### Art. 26 Ordnungs- und Sicherheitsdienst bei privaten Grossveranstaltungen
@@ -534,6 +628,16 @@ Abl. 2000, S. 1355
 | 04.07.2022 | 01.11.2022 | Art. 24i | eingefügt | Abl. 2022, S. 1266, S. 1933 |
 | 25.09.2023 | 01.01.2024 | Art. 29 | totalrevidiert | Abl. 2023, S. 1687, Abl. 12.01.2024, S. 12 |
 | 25.09.2023 | 01.01.2024 | Titel A1 | aufgehoben | Abl. 2023, S. 1687, Abl. 12.01.2024, S. 12 |
+| 20.08.2024 | 01.01.2025 | Art. 3<sup>bis</sup> | eingefügt | Abl. 08.03.2024, S.9, Abl. 23.08.2024, S. 11 |
+| 20.08.2024 | 01.01.2025 | Art. 3<sup>ter</sup> | eingefügt | Abl. 08.03.2024, S.9, Abl. 23.08.2024, S. 11 |
+| 20.08.2024 | 01.01.2025 | Titel 7a | eingefügt | Abl. 08.03.2024, S.9, Abl. 23.08.2024, S. 11 |
+| 20.08.2024 | 01.01.2025 | Art. 25a | eingefügt | Abl. 08.03.2024, S.9, Abl. 23.08.2024, S. 11 |
+| 20.08.2024 | 01.01.2025 | Art. 25b | eingefügt | Abl. 08.03.2024, S.9, Abl. 23.08.2024, S. 11 |
+| 20.08.2024 | 01.01.2025 | Art. 25c | eingefügt | Abl. 08.03.2024, S.9, Abl. 23.08.2024, S. 11 |
+| 20.08.2024 | 01.01.2025 | Art. 25d | eingefügt | Abl. 08.03.2024, S.9, Abl. 23.08.2024, S. 11 |
+| 20.08.2024 | 01.01.2025 | Art. 25e | eingefügt | Abl. 08.03.2024, S.9, Abl. 23.08.2024, S. 11 |
+| 20.08.2024 | 01.01.2025 | Art. 25f | eingefügt | Abl. 08.03.2024, S.9, Abl. 23.08.2024, S. 11 |
+| 20.08.2024 | 01.01.2025 | Art. 25g | eingefügt | Abl. 08.03.2024, S.9, Abl. 23.08.2024, S. 11 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -543,6 +647,8 @@ Abl. 2000, S. 1355
 | Erlasstitel | 02.04.2012 | 01.11.2012 | geändert | Abl. 2012, S. 493, S. 1580 |
 | Art. 2 Abs. 1 | 02.04.2012 | 01.11.2012 | geändert | Abl. 2012, S. 493, S. 1580 |
 | Art. 3 Abs. 2 | 03.05.2004 | 01.01.2005 | geändert | Abl. 2004, S. 1825, S. 1875 |
+| Art. 3<sup>bis</sup> | 20.08.2024 | 01.01.2025 | eingefügt | Abl. 08.03.2024, S.9, Abl. 23.08.2024, S. 11 |
+| Art. 3<sup>ter</sup> | 20.08.2024 | 01.01.2025 | eingefügt | Abl. 08.03.2024, S.9, Abl. 23.08.2024, S. 11 |
 | Art. 7 | 22.08.2016 | 01.01.2017 | totalrevidiert | Abl. 2016, S. 1307, S. 1899 |
 | Art. 13 Abs. 1 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
 | Art. 16 Abs. 2, c) | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
@@ -566,6 +672,14 @@ Abl. 2000, S. 1355
 | Art. 24g | 04.07.2022 | 01.11.2022 | totalrevidiert | Abl. 2022, S. 1266, S. 1933 |
 | Art. 24h | 04.07.2022 | 01.11.2022 | eingefügt | Abl. 2022, S. 1266, S. 1933 |
 | Art. 24i | 04.07.2022 | 01.11.2022 | eingefügt | Abl. 2022, S. 1266, S. 1933 |
+| Titel 7a | 20.08.2024 | 01.01.2025 | eingefügt | Abl. 08.03.2024, S.9, Abl. 23.08.2024, S. 11 |
+| Art. 25a | 20.08.2024 | 01.01.2025 | eingefügt | Abl. 08.03.2024, S.9, Abl. 23.08.2024, S. 11 |
+| Art. 25b | 20.08.2024 | 01.01.2025 | eingefügt | Abl. 08.03.2024, S.9, Abl. 23.08.2024, S. 11 |
+| Art. 25c | 20.08.2024 | 01.01.2025 | eingefügt | Abl. 08.03.2024, S.9, Abl. 23.08.2024, S. 11 |
+| Art. 25d | 20.08.2024 | 01.01.2025 | eingefügt | Abl. 08.03.2024, S.9, Abl. 23.08.2024, S. 11 |
+| Art. 25e | 20.08.2024 | 01.01.2025 | eingefügt | Abl. 08.03.2024, S.9, Abl. 23.08.2024, S. 11 |
+| Art. 25f | 20.08.2024 | 01.01.2025 | eingefügt | Abl. 08.03.2024, S.9, Abl. 23.08.2024, S. 11 |
+| Art. 25g | 20.08.2024 | 01.01.2025 | eingefügt | Abl. 08.03.2024, S.9, Abl. 23.08.2024, S. 11 |
 | Art. 27 | 02.04.2012 | 01.11.2012 | totalrevidiert | Abl. 2012, S. 493, S. 1580 |
 | Art. 27a | 02.04.2012 | 01.11.2012 | eingefügt | Abl. 2012, S. 493, S. 1580 |
 | Titel 9 | 02.04.2012 | 01.11.2012 | geändert | Abl. 2012, S. 493, S. 1580 |
