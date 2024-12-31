@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "295.200"
 title: "Beurkundungs- und Beglaubigungsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/295.200/versions/3626/show_as_json"
+version: "2025-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/295.200/versions/3686/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1616"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Beurkundungs- und Beglaubigungsgesetz
 
 (BeurG)
 
-Vom 30.08.2011 (Stand 01.01.2013)
+Vom 30.08.2011 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -74,7 +74,7 @@ beschliesst:
 
 ###### § 5 Anerkennung fremder öffentlicher Urkunden
 
-<sup>1</sup> Öffentliche Urkunden, die eine zuständige schweizerische Urkundsperson ausserhalb des Kantons gültig errichtet hat, werden anerkannt. Ausgenommen sind Rechtsgeschäfte über im Kanton gelegene Grundstücke.
+<sup>1</sup> Öffentliche Urkunden, die in der Schweiz ausserhalb des Kantons gültig errichtet wurden, werden anerkannt. Ausgenommen sind Rechtsgeschäfte über im Kanton gelegene Grundstücke. \*
 
 ## 2.2. Urkundspersonen
 
@@ -104,12 +104,12 @@ beschliesst:
 - c) der gewerbsmässige Handel im Grundstückverkehr und die Vermittlung von Grundstücken gegen Provision,
 - d) jede Tätigkeit, die mit einer unabhängigen und einwandfreien Beurkundungstätigkeit oder mit dem Ansehen des Notariats nicht vereinbar ist. Die Urkundsperson darf eine solche Tätigkeit auch nicht durch Dritte ausüben lassen.
 
-<sup>2</sup> Die Urkundsperson darf gleichzeitig den Anwaltsberuf ausüben, wenn sie im Anwaltsregister des Kantons eingetragen ist.
+<sup>2</sup> Die Urkundsperson darf gleichzeitig den Anwaltsberuf ausüben, wenn sie im Anwaltsregister eines Kantons eingetragen ist. \*
 
 <sup>3</sup> Wenn ihre Unabhängigkeit gemäss § 22 gewährleistet ist, kann die Urkundsperson die Beurkundungstätigkeit im Anstellungsverhältnis ausüben bei einer
 
-- a) aargauischen Urkundsperson oder einer entsprechenden Personengesellschaft,
-- b) Kapitalgesellschaft, die von aargauischen Urkundspersonen oder im Anwaltsregister des Kantons eingetragenen Anwältinnen oder Anwälten beherrscht ist. Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+- a) \* aargauischen Urkundsperson,
+- b) \* Kapital- oder Personengesellschaft, die von aargauischen Urkundspersonen oder im Anwaltsregister eines Kantons eingetragenen Anwältinnen oder Anwälten beherrscht ist. Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 
 ###### § 8 Berufliche Befähigung
 
@@ -118,8 +118,8 @@ beschliesst:
 <sup>2</sup> Der ausserkantonale Fähigkeitsausweis als Notarin oder Notar wird von der Notariatskommission anerkannt, wenn
 
 - a) ihm gleichwertige Voraussetzungen für die Erteilung zugrunde liegen,
-- b) die Gesuchstellerin oder der Gesuchsteller die deutsche Sprache beherrscht,
-- c) der andere Kanton Gegenrecht hält.
+- b) \* die Gesuchstellerin oder der Gesuchsteller die deutsche Sprache beherrscht.
+- c) \* …
 
 ###### § 9 Fähigkeitsausweis als Notarin oder Notar
 
@@ -130,7 +130,7 @@ beschliesst:
 <sup>1</sup> Die Notariatsprüfungskommission lässt Kandidatinnen und Kandidaten zur Notariatsprüfung zu, die
 
 - a) handlungsfähig sind,
-- b) über ein juristisches Masterdiplom oder ein juristisches Lizentiat einer schweizerischen Universität oder ein Masterdiplom einer schweizerischen Fachhochschule mit Fachrichtung Notariat verfügen,
+- b) \* über ein juristisches Masterdiplom oder ein juristisches Lizentiat einer schweizerischen Universität verfügen oder gemäss Art. 5 des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) vom 23. Juni 2000[^3] in einem kantonalen Anwaltsregister eingetragen sind,
 - c) daran anschliessend das Notariatspraktikum absolviert haben.
 
 <sup>2</sup> Sie führt die Notariatsprüfung durch. Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil.
@@ -194,7 +194,7 @@ beschliesst:
 
 ###### § 16 Register
 
-<sup>1</sup> Die Notariatskommission führt ein Register der Urkunds- und Beglaubigungspersonen sowie der Notarinnen und Notare.
+<sup>1</sup> Die Notariatskommission führt ein Register der Urkunds- und Beglaubigungspersonen. \*
 
 <sup>2</sup> Das Register enthält
 
@@ -266,8 +266,8 @@ beschliesst:
 - a) sie nicht zuständig ist,
 - b) der Inhalt der Beurkundung rechtlich unmöglich, rechts- oder sittenwidrig ist,
 - c) bei der Beurkundung eine Person mitwirken soll, welche die erforderlichen Eigenschaften nicht aufweist,
-- d) eine Urkundspartei die erforderliche Mitwirkung verweigert oder [^3]
-- e) ein Ausstandsgrund vorliegt.[^4]
+- d) eine Urkundspartei die erforderliche Mitwirkung verweigert oder [^4]
+- e) ein Ausstandsgrund vorliegt.[^5]
 
 <sup>2</sup> Lassen sich in zeitlich dringenden Fällen Zweifel über die erforderlichen Eigenschaften von Parteien, Urkundsparteien oder Nebenpersonen nicht ausräumen, nimmt die Urkundsperson die Beurkundung ausnahmsweise vor, hält ihre Bedenken jedoch in der Urkunde fest.
 
@@ -281,7 +281,7 @@ beschliesst:
 
 <sup>1</sup> Die Urkundsperson muss die Beurkundung ablehnen, wenn an der Beurkundung beteiligt oder unmittelbar interessiert sind:
 
-- a) sie selbst als Urkundspartei oder Nebenperson,
+- a) \* sie selbst,
 - b) eine Person, als deren Vertreterin sie handelt,
 - c) ihre Ehegattin oder ihr Ehegatte, ihre eingetragene Partnerin oder ihr eingetragener Partner oder eine mit ihr in gemeinsamem Haushalt lebende Person, ihre Verwandten in gerader Linie, ihre Geschwister, Stiefeltern und Pflegeeltern sowie deren Ehegattinnen und Ehegatten oder eingetragene Partnerinnen und Partner,
 - d) eine Kollektiv- oder Kommanditgesellschaft, der eine in diesem Absatz genannte Person als unbeschränkt haftende Gesellschafterin oder als Kommanditärin angehört,
@@ -383,10 +383,13 @@ beschliesst:
 
 <sup>2</sup> Folgende Akten sind während mindestens 30 Jahren aufzubewahren:
 
-- a) Ein Exemplar, eine Kopie oder eine Abschrift der öffentlichen Urkunden, die nicht dauernd bei einer Behörde oder einer Amtsstelle bleiben,
+- a) \* Ein Exemplar oder eine beglaubigte Kopie der öffentlichen Urkunden, die nicht dauernd bei einer Behörde oder einer Amtsstelle bleiben,
+- a<sup>bis</sup>) \* Ein Exemplar der öffentlichen Urkunden, die als elektronische Ausfertigung nicht dauernd bei einer Behörde oder einer Amtsstelle bleiben,
 - b) Vollmachten, Zustimmungserklärungen von Ehegatten oder eingetragenen Partnerinnen und Partnern sowie weitere Dokumente, auf die in einer öffentlichen Urkunde Bezug genommen wird und die nicht bei einer Behörde oder einer Amtsstelle aufbewahrt werden.
 
 <sup>3</sup> Die übrigen Akten sind während zehn Jahren aufzubewahren.
+
+<sup>3<sup>bis</sup></sup> Die Aufbewahrung elektronischer Originale öffentlicher Urkunden erfolgt nach den bundesrechtlichen Vorschriften. \*
 
 <sup>4</sup> Der Regierungsrat regelt Einzelheiten und Ausnahmen von der Aufbewahrungspflicht durch Verordnung.
 
@@ -395,6 +398,8 @@ beschliesst:
 <sup>1</sup> Endet die Beurkundungsbefugnis dauernd, hat die Urkundsperson die Akten der Notariatskommission abzuliefern.
 
 <sup>2</sup> Die Akten können auch einer Nachfolgerin oder einem Nachfolger zur Aufbewahrung übergeben werden. Die Notariatskommission ist zu informieren.
+
+<sup>3</sup> Endet die Beurkundungsbefugnis durch den Tod der Urkundsperson, sind die Erben der Urkundsperson verpflichtet, deren Akten der Notariatskommission herauszugeben. Die Aussonderung durch die Notariatskommission, eines ihrer Mitglieder oder eine von ihr bestimmte Person erfolgt kostenpflichtig zulasten des Nachlasses. \*
 
 ## 3.4. Verantwortlichkeit
 
@@ -413,13 +418,15 @@ beschliesst:
 
 <sup>4</sup> Nach dem dauernden Entzug der Beurkundungs- oder Beglaubigungsbefugnis kann diese frühestens nach Ablauf von drei Jahren wieder erteilt werden.
 
+<sup>5</sup> Besteht ein öffentliches Interesse, ist das Aussprechen einer Disziplinarmassnahme auch nach dem Ende der Beurkundungs- oder Beglaubigungsbefugnis möglich. \*
+
 ###### § 40 Verjährung
 
-<sup>1</sup> Die disziplinarische Verfolgung der Urkunds- oder Beglaubigungsperson verjährt ein Jahr, nachdem die Notariatskommission vom beanstandeten Vorfall Kenntnis erhalten hat.
+<sup>1</sup> … \*
 
-<sup>2</sup> Die Frist wird durch jede Untersuchungs- oder Prozesshandlung über den beanstandeten Vorfall unterbrochen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die disziplinarische Verfolgung verjährt in jedem Fall zehn Jahre nach dem beanstandeten Vorfall.
+<sup>3</sup> Die disziplinarische Verfolgung der Urkunds- oder Beglaubigungsperson verjährt zehn Jahre nach dem beanstandeten Vorfall. \*
 
 <sup>4</sup> Stellt die Verletzung der Berufspflicht eine strafbare Handlung dar, gilt die vom Strafrecht vorgesehene längere Verjährungsfrist.
 
@@ -440,7 +447,7 @@ beschliesst:
 
 <sup>1</sup> Die Urkundsperson haftet für Schaden, den sie in Ausübung der beruflichen Tätigkeit widerrechtlich sowie vorsätzlich oder fahrlässig verursacht.
 
-<sup>2</sup> Die Artikel 97 ff. des Schweizerischen Obligationenrechts (OR) vom 30. März 1911[^5] finden als ergänzendes kantonales Recht Anwendung.
+<sup>2</sup> Die Artikel 97 ff. des Schweizerischen Obligationenrechts (OR) vom 30. März 1911[^6] finden als ergänzendes kantonales Recht Anwendung.
 
 <sup>3</sup> Schadenersatzansprüche aus der beruflichen Tätigkeit der Urkundsperson werden durch die Zivilgerichte beurteilt.
 
@@ -487,19 +494,23 @@ beschliesst:
 
 <sup>3</sup> Wird eine Urkunde gesiegelt, muss der Stempel der Urkundsperson nur auf der letzten Seite der Urkunde angebracht werden.
 
-###### § 48 Kopien
+###### § 48 Ausfertigungen und Kopien \*
 
 <sup>1</sup> Von der öffentlichen Urkunde stellt die Urkundsperson beglaubigte Kopien in der erforderlichen Anzahl her.
 
-<sup>2</sup> Die Urkundsperson kann von einer selbst errichteten öffentlichen Urkunde elektronisch beglaubigte Kopien herstellen.
+<sup>2</sup> Die Urkundsperson kann von öffentlichen Urkunden elektronisch beglaubigte Kopien herstellen. \*
+
+<sup>3</sup> Die Urkundsperson kann von selbst errichteten öffentlichen Urkunden elektronische Ausfertigungen herstellen. \*
 
 ###### § 49 Änderungen und Korrekturen
 
-<sup>1</sup> Inhaltliche Änderungen der Urkunde sind nur während der Beurkundung und nur mit unterschriftlicher Zustimmung aller Urkundsparteien und mit Bescheinigung der Urkundsperson zulässig.
+<sup>1</sup> Inhaltliche Änderungen der Urkunde sind nur während der Beurkundung zulässig. \*
 
-<sup>2</sup> Auf der Urkunde darf nicht radiert werden.
+<sup>1<sup>bis</sup></sup> Inhaltliche Änderungen nach der Beurkundung sind mittels Nachbeurkundung vorzunehmen. \*
 
-<sup>3</sup> Der Regierungsrat regelt das Verfahren und das Vorgehen bei Korrekturen formeller Art durch Verordnung.
+<sup>2</sup> … \*
+
+<sup>3</sup> Der Regierungsrat regelt das Verfahren bei inhaltlichen Änderungen gemäss den Absätzen 1 und 1<sup>bis</sup> sowie bei Korrekturen formeller Art durch Verordnung. \*
 
 ###### § 50 Weitere Vorkehren
 
@@ -549,6 +560,8 @@ beschliesst:
 
 <sup>3</sup> Sie darf die Urkunde nachträglich verfassen und unterzeichnen beziehungsweise unterzeichnen lassen.
 
+<sup>4</sup> Erfolgt eine virtuelle Generalversammlung, muss sich die Urkundsperson bei der Teilnahme an derselben sowie bei der nachträglichen Unterzeichnung und Beurkundung des Protokolls im Kanton Aargau befinden. \*
+
 ###### § 54 Gesellschaftsrechtliche Feststellungen
 
 <sup>1</sup> Die öffentliche Urkunde über gesellschaftsrechtliche Feststellungen besteht in der Bescheinigung der Urkundsperson, dass die vom Bundesrecht verlangten Anforderungen nach ihren Feststellungen oder nach den unterbreiteten Unterlagen erfüllt sind.
@@ -557,7 +570,7 @@ beschliesst:
 
 <sup>1</sup> Die Urkundsperson kann Rechtsgeschäfte unter Lebenden auch gemäss den bundesrechtlichen Vorschriften über die öffentliche Beurkundung von Rechtsgeschäften von Todes wegen beurkunden.
 
-<sup>2</sup> Für die Folgen einer mangelhaften Beurkundung gelten die Bestimmungen dieses Gesetzes.
+<sup>2</sup> Die Ausstandsgründe sowie die Folgen einer mangelhaften Beurkundung richten sich nach dem kantonalen Recht. \*
 
 ###### § 56 Ziehungen, Auslosungen und Wettbewerbe
 
@@ -604,7 +617,7 @@ beschliesst:
 
 ###### § 60 Elektronische Signaturen
 
-<sup>1</sup> Die Beglaubigung einer qualifizierten elektronischen Signatur gemäss Bundesgesetz über Zertifizierungsdienste im Bereich der elektronischen Signatur (Bundesgesetz über die elektronische Signatur, ZertES) vom 19. Dezember 2003[^6] besteht in der Bescheinigung der Urkunds- oder Beglaubigungsperson, dass die Signatur von der berechtigten Person verwendet worden ist.
+<sup>1</sup> Die Beglaubigung einer qualifizierten elektronischen Signatur gemäss Bundesgesetz über Zertifizierungsdienste im Bereich der elektronischen Signatur (Bundesgesetz über die elektronische Signatur, ZertES) vom 19. Dezember 2003[^7] besteht in der Bescheinigung der Urkunds- oder Beglaubigungsperson, dass die Signatur von der berechtigten Person verwendet worden ist.
 
 <sup>2</sup> Die Bescheinigung kann elektronisch erstellt werden.
 
@@ -624,7 +637,7 @@ beschliesst:
 
 <sup>3</sup> Wenn die Urkunds- oder Beglaubigungsperson mit der fremden Sprache nicht genügend vertraut ist oder wenn die Urkundspartei dies wünscht, zieht die Urkunds- oder Beglaubigungsperson eine Übersetzerin oder einen Übersetzer bei.
 
-<sup>4</sup> Die Übersetzerin oder der Übersetzer erklärt unterschriftlich, den ursprünglichen Text nach bestem Wissen und Gewissen übersetzt zu haben. Die Urkunds- oder Beglaubigungsperson bescheinigt die Erklärung und die ihr glaubhaft gemachte fachliche Qualifikation der Übersetzerin oder des Übersetzers.
+<sup>4</sup> Die Übersetzerin oder der Übersetzer erklärt unterschriftlich, dass die Übersetzung richtig ist. Die Urkunds- oder Beglaubigungsperson bescheinigt die Erklärung und die ihr glaubhaft gemachte fachliche Qualifikation der Übersetzerin oder des Übersetzers. \*
 
 ## 4.5. Ausserordentliche Beurkundungsverfahren
 
@@ -640,9 +653,9 @@ beschliesst:
 
 <sup>1</sup> Ist die Urkundsperson mit einer verwendeten Sprache nicht genügend vertraut oder verlangt es eine Urkundspartei, wird für die Abfassung der Urkunde und für den Beurkundungsakt eine Übersetzerin oder ein Übersetzer beigezogen.
 
-<sup>2</sup> Die Übersetzerin oder der Übersetzer muss bei der Beurkundung anwesend sein. Sie oder er erklärt unterschriftlich auf der Urkunde, deren Inhalt nach bestem Wissen und Gewissen übersetzt zu haben.
+<sup>2</sup> Eine Übersetzerin oder ein Übersetzer muss bei der Beurkundung anwesend sein. Sie oder er erklärt unterschriftlich auf der Urkunde, dass sie oder er alle Äusserungen der Urkundsperson und der Urkundsparteien nach bestem Wissen und Gewissen übersetzt hat und die schriftliche Übersetzung der Urkunde richtig ist. \*
 
-<sup>3</sup> Die Urkundsperson bescheinigt die ihr glaubhaft gemachte fachliche Qualifikation der Übersetzerin oder des Übersetzers. Sie bescheinigt ferner, dass die Übersetzerin oder der Übersetzer bei der Beurkundung anwesend gewesen ist und dass diese oder dieser erklärt hat, den Inhalt der Urkunde nach bestem Wissen und Gewissen übersetzt zu haben.
+<sup>3</sup> Die Urkundsperson bescheinigt die ihr glaubhaft gemachte fachliche Qualifikation der Übersetzerin oder des Übersetzers. Sie bescheinigt ferner, dass eine Übersetzerin oder ein Übersetzer bei der Beurkundung anwesend gewesen ist und dass diese oder dieser erklärt hat, dass sie oder er alle Äusserungen der Urkundsperson und der Urkundsparteien nach bestem Wissen und Gewissen übersetzt hat und die schriftliche Übersetzung der Urkunde richtig ist. \*
 
 ###### § 65 Leseunfähige Urkundspartei
 
@@ -726,11 +739,11 @@ beschliesst:
 
 ###### § 74 Klageverfahren über streitige Gebühren und Auslagen
 
-<sup>1</sup> Streitigkeiten über Bestand und Höhe der Gebühr und der Auslagen sowie damit zusammenhängende Einreden und Einwendungen entscheidet das Verwaltungsgericht im Klageverfahren gemäss den §§ 60 ff. des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^7].
+<sup>1</sup> Streitigkeiten über Bestand und Höhe der Gebühr und der Auslagen sowie damit zusammenhängende Einreden und Einwendungen entscheidet das Verwaltungsgericht im Klageverfahren gemäss den §§ 60 ff. des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^8].
 
 ###### § 75 Inspektionen
 
-<sup>1</sup> Die Notariatskommission kann in den Büroräumlichkeiten der Urkundsperson auf Anzeige hin oder von Amtes wegen jederzeit, auch ohne Voranmeldung, überprüfen die
+<sup>1</sup> Die Notariatskommission kann auf Anzeige hin oder von Amtes wegen jederzeit, auch ohne Voranmeldung, in den Büroräumlichkeiten der Urkundsperson oder gestützt auf die Kopien von einverlangten Unterlagen der Urkundsperson, Folgendes überprüfen: \*
 
 - a) Geschäftsführung der Urkundsperson,
 - b) Rechnungsstellung,
@@ -763,9 +776,9 @@ beschliesst:
 
 ###### § 79 Zusammensetzung, Wahl und Beschlussfähigkeit
 
-<sup>1</sup> Die Notariatsprüfungskommission setzt sich aus fünf Mitgliedern und zwei Ersatzmitgliedern zusammen, die fachlich geeignet sind und nicht der Notariatskommission angehören. Mindestens ein Mitglied muss eine Urkundsperson sein. Ein weiteres Mitglied vertritt das zuständige Departement.
+<sup>1</sup> Die Notariatsprüfungskommission setzt sich aus fünf Mitgliedern und fünf Ersatzmitgliedern zusammen, die fachlich geeignet sind und nicht der Notariatskommission angehören. Mindestens ein Mitglied muss eine Urkundsperson sein. \*
 
-<sup>2</sup> Mitglieder und Ersatzmitglieder werden von der Notariatskommission auf eine Amtsdauer von vier Jahren gewählt. Die Notariatskommission bestimmt das Präsidium und dessen Stellvertretung.
+<sup>2</sup> Mitglieder und Ersatzmitglieder werden von der Notariatskommission auf eine Amtsdauer von vier Jahren gewählt. Die Notariatskommission bestimmt das Präsidium. \*
 
 <sup>3</sup> Die Notariatsprüfungskommission ist beschlussfähig, wenn fünf Mitglieder oder Ersatzmitglieder anwesend sind.
 
@@ -805,7 +818,7 @@ beschliesst:
 
 ###### § 85 Kautionen
 
-<sup>1</sup> Das Departement Finanzen und Ressourcen erlässt einen Rechnungsruf, wonach Ansprüche auf Kaution gemäss § 16 der Notariatsordnung vom 28. Dezember 1911[^8] innert sechs Monaten bei ihm einzugeben sind.
+<sup>1</sup> Das Departement Finanzen und Ressourcen erlässt einen Rechnungsruf, wonach Ansprüche auf Kaution gemäss § 16 der Notariatsordnung vom 28. Dezember 1911[^9] innert sechs Monaten bei ihm einzugeben sind.
 
 <sup>2</sup> Kautionen von Urkundspersonen, gegen die keine Ansprüche angemeldet wurden, gibt das Departement frühestens neun Monate nach Inkrafttreten dieses Gesetzes frei.
 
@@ -854,18 +867,83 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 30.08.2011 | 01.01.2013 | Erlass | Erstfassung | 2012/4-01 |
+| 02.07.2024 | 01.01.2025 | § 5 Abs. 1 | geändert | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 7 Abs. 2 | geändert | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 7 Abs. 3, lit. a) | geändert | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 7 Abs. 3, lit. b) | geändert | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 8 Abs. 2, lit. b) | geändert | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 8 Abs. 2, lit. c) | aufgehoben | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 10 Abs. 1, lit. b) | geändert | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 16 Abs. 1 | geändert | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 25 Abs. 1, lit. a) | geändert | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 37 Abs. 2, lit. a) | geändert | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 37 Abs. 2, lit. a<sup>bis</sup>) | eingefügt | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 37 Abs. 3<sup>bis</sup> | eingefügt | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 38 Abs. 3 | eingefügt | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 39 Abs. 5 | eingefügt | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 40 Abs. 1 | aufgehoben | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 40 Abs. 2 | aufgehoben | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 40 Abs. 3 | geändert | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 48 | Titel geändert | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 48 Abs. 2 | geändert | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 48 Abs. 3 | eingefügt | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 49 Abs. 1 | geändert | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 49 Abs. 1<sup>bis</sup> | eingefügt | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 49 Abs. 2 | aufgehoben | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 49 Abs. 3 | geändert | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 53 Abs. 4 | eingefügt | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 55 Abs. 2 | geändert | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 62 Abs. 4 | geändert | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 64 Abs. 2 | geändert | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 64 Abs. 3 | geändert | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 75 Abs. 1 | geändert | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 79 Abs. 1 | geändert | 2024/10-06 |
+| 02.07.2024 | 01.01.2025 | § 79 Abs. 2 | geändert | 2024/10-06 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.08.2011 | 01.01.2013 | Erstfassung | 2012/4-01 |
+| § 5 Abs. 1 | 02.07.2024 | 01.01.2025 | geändert | 2024/10-06 |
+| § 7 Abs. 2 | 02.07.2024 | 01.01.2025 | geändert | 2024/10-06 |
+| § 7 Abs. 3, lit. a) | 02.07.2024 | 01.01.2025 | geändert | 2024/10-06 |
+| § 7 Abs. 3, lit. b) | 02.07.2024 | 01.01.2025 | geändert | 2024/10-06 |
+| § 8 Abs. 2, lit. b) | 02.07.2024 | 01.01.2025 | geändert | 2024/10-06 |
+| § 8 Abs. 2, lit. c) | 02.07.2024 | 01.01.2025 | aufgehoben | 2024/10-06 |
+| § 10 Abs. 1, lit. b) | 02.07.2024 | 01.01.2025 | geändert | 2024/10-06 |
+| § 16 Abs. 1 | 02.07.2024 | 01.01.2025 | geändert | 2024/10-06 |
+| § 25 Abs. 1, lit. a) | 02.07.2024 | 01.01.2025 | geändert | 2024/10-06 |
+| § 37 Abs. 2, lit. a) | 02.07.2024 | 01.01.2025 | geändert | 2024/10-06 |
+| § 37 Abs. 2, lit. a<sup>bis</sup>) | 02.07.2024 | 01.01.2025 | eingefügt | 2024/10-06 |
+| § 37 Abs. 3<sup>bis</sup> | 02.07.2024 | 01.01.2025 | eingefügt | 2024/10-06 |
+| § 38 Abs. 3 | 02.07.2024 | 01.01.2025 | eingefügt | 2024/10-06 |
+| § 39 Abs. 5 | 02.07.2024 | 01.01.2025 | eingefügt | 2024/10-06 |
+| § 40 Abs. 1 | 02.07.2024 | 01.01.2025 | aufgehoben | 2024/10-06 |
+| § 40 Abs. 2 | 02.07.2024 | 01.01.2025 | aufgehoben | 2024/10-06 |
+| § 40 Abs. 3 | 02.07.2024 | 01.01.2025 | geändert | 2024/10-06 |
+| § 48 | 02.07.2024 | 01.01.2025 | Titel geändert | 2024/10-06 |
+| § 48 Abs. 2 | 02.07.2024 | 01.01.2025 | geändert | 2024/10-06 |
+| § 48 Abs. 3 | 02.07.2024 | 01.01.2025 | eingefügt | 2024/10-06 |
+| § 49 Abs. 1 | 02.07.2024 | 01.01.2025 | geändert | 2024/10-06 |
+| § 49 Abs. 1<sup>bis</sup> | 02.07.2024 | 01.01.2025 | eingefügt | 2024/10-06 |
+| § 49 Abs. 2 | 02.07.2024 | 01.01.2025 | aufgehoben | 2024/10-06 |
+| § 49 Abs. 3 | 02.07.2024 | 01.01.2025 | geändert | 2024/10-06 |
+| § 53 Abs. 4 | 02.07.2024 | 01.01.2025 | eingefügt | 2024/10-06 |
+| § 55 Abs. 2 | 02.07.2024 | 01.01.2025 | geändert | 2024/10-06 |
+| § 62 Abs. 4 | 02.07.2024 | 01.01.2025 | geändert | 2024/10-06 |
+| § 64 Abs. 2 | 02.07.2024 | 01.01.2025 | geändert | 2024/10-06 |
+| § 64 Abs. 3 | 02.07.2024 | 01.01.2025 | geändert | 2024/10-06 |
+| § 75 Abs. 1 | 02.07.2024 | 01.01.2025 | geändert | 2024/10-06 |
+| § 79 Abs. 1 | 02.07.2024 | 01.01.2025 | geändert | 2024/10-06 |
+| § 79 Abs. 2 | 02.07.2024 | 01.01.2025 | geändert | 2024/10-06 |
 
 [^1]: SR 210
 [^2]: SR 291
-[^3]: Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
+[^3]: SR 935.61
 [^4]: Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
-[^5]: SR 220
-[^6]: SR 943.03
-[^7]: SAR 271.200
-[^8]: SAR 295.110
+[^5]: Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
+[^6]: SR 220
+[^7]: SR 943.03
+[^8]: SAR 271.200
+[^9]: SAR 295.110
