@@ -3,601 +3,221 @@ jurisdiction: "GR"
 number: "170.450"
 title: "Gesetz über die Pensionskasse Graubünden"
 lang: "rm"
-version: "2022-10-01"
-source: "https://www.lexfind.ch/tolv/242125/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263055/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9395"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-170.450
-
 Lescha davart la cassa da pensiun dal Grischun (LCPG)
-dals 23-04-2013 (versiun dals 01-10-2022)
 
-Il cussegl grond dal chantun Grischun1),
-sa basond sin l'art. 31 da la constituziun chantunala2),
-suenter avair gì invista da la missiva da la regenza dals 15 da schaner 20133),
+dals 23-04-2013 (versiun dals 01-01-2025)
+
+Il cussegl grond dal chantun Grischun[^1],
+
+sa basond sin l'art. 31 da la constituziun chantunala[^2],
+
+suenter avair gì invista da la missiva da la regenza dals 15 da schaner 2013[^3],
+
 concluda:
 
-1. Chaussas generalas ed organisaziun
-Art. 1
-Num, furma giuridica, intent
-1
-La cassa da pensiun dal Grischun (cassa da pensiun) è in institut autonom da dretg
-public dal chantun Grischun cun sedia a Cuira. Ella è inscritta en il register da
-commerzi dal chantun Grischun.
-2
-A sias persunas assicuradas sco er a lur surviventas e survivents porscha ella
-protecziun cunter las consequenzas economicas da la vegliadetgna, da l'invaliditad e
-da la mort.
-Art. 2
-Surveglianza, cussegl grond
-1
-La cassa da pensiun è suttamessa a la surveglianza da l'autoritad designada dal
-chantun.
-2
-Al cussegl grond ston vegnir suttamess mintga onn il quint annual ed il rapport da
-gestiun per laschar prender enconuschientscha.
+# 1. Chaussas generalas ed organisaziun
 
-1)
-2)
-3)
+###### Art. 1 Num, furma giuridica, intent
 
-PCG 2012/2013, 832
-DG 110.100
-pagina 893
+<sup>1</sup> La cassa da pensiun dal Grischun (cassa da pensiun) è in institut autonom da dretg public dal chantun Grischun cun sedia a Cuira. Ella è inscritta en il register da commerzi dal chantun Grischun.
 
-* tabellas da las modificaziuns a la fin dal relasch
+<sup>2</sup> A sias persunas assicuradas sco er a lur surviventas e survivents porscha ella protecziun cunter las consequenzas economicas da la vegliadetgna, da l'invaliditad e da la mort.
 
-1
+###### Art. 2 Surveglianza, cussegl grond
 
-170.450
-Art. 3
-Cumissiun administrativa
-1
-L'organ suprem da la cassa da pensiun è la cumissiun administrativa. Ella consista
-da diesch commembras e commembers. Las tschintg represchentantas e
-represchentants da las patrunas e dals patruns vegnan nominads da la regenza; las
-vischnancas han il dretg d'almain in sez. Las tschintg represchentantas e
-represchentants da las lavurantas e dals lavurants vegnan elegids da las lavurantas e
-dals lavurants.
-2
-La cumissiun administrativa è responsabla per la direcziun generala da la cassa da
-pensiun, procura per l'adempliment da las incumbensas legalas, fixescha las
-finamiras ed ils princips strategics da la cassa da pensiun sco er ils meds finanzials
-per ademplir quai. Ella fixescha l'organisaziun da la cassa da pensiun, procura per
-sia stabilitad finanziala e surveglia la gestiun.
-3
-La cumissiun administrativa sa constituescha sezza resguardond las prescripziuns
-dal dretg federal davart la paritad.
-Art. 4
-Direcziun
-1
-La gestiun operativa da la cassa da pensiun è chaussa da la direcziun. Sias
-incumbensas sa drizzan tenor las prescripziuns da la cumissiun administrativa.
+<sup>1</sup> La cassa da pensiun è suttamessa a la surveglianza da l'autoritad designada dal chantun.
 
-2. Princips e finanziaziun da las prestaziuns
-Art. 5
-Princips
-1
-Per la cassa da pensiun vala il princip da la chapitalisaziun cumpletta.
-2
-Las prestaziuns da vegliadetgna vegnan calculadas tenor il primat da contribuziun.
-Las prestaziuns temporaras d'invaliditad e las prestaziuns per surviventas e
-survivents vegnan fixadas en pertschients dal salari assicurà. *
-Art. 6
-Patrunas e patruns associads
-1
-Il chantun Grischun e ses instituts autonoms da dretg public assicureschan
-obligatoricamain lur collavuraturas e collavuraturs tar la cassa da pensiun.
-2
-La Banca chantunala grischuna, las vischnancas, las corporaziuns da vischnancas
-ed autras instituziuns che adempleschan oravant tut incumbensas publicas pon
-vegnir associadas sin basa da contracts. *
-3
-…*
-4
-La cumissiun administrativa decida tge lavurantas e lavurants che vegnan
-assicurads. *
+<sup>2</sup> Al cussegl grond ston vegnir suttamess mintga onn il quint annual ed il rapport da gestiun per laschar prender enconuschientscha.
 
-2
+###### Art. 3 Cumissiun administrativa
 
-170.450
-Art. 7
-Salari assicurà
-1
-Assicurà vegn il salari annual suttamess a la AVS minus ina deducziun da
-coordinaziun. La deducziun da coordinaziun importa 25 pertschient dal salari annual
-suttamess a la AVS, dentant maximalmain set otgavels da la renta da vegliadetgna
-annuala maximala da la AVS. La deducziun maximala vegn reducida tut tenor il
-grad d'occupaziun. La sava d'entrada correspunda al salari minimal tenor la LPP. *
-2
-Il salari annual ch'è decisiv per determinar il salari assicurà correspunda al salari
-fundamental annual probabel inclusiv il 13. salari mensil. Cumponentas dal salari
-che resultan occasiunalmain, supplements socials, supplements variabels u
-temporars na vegnan betg assicurads. *
-3
-Il salari maximal assicurabel correspunda al salari annual maximal tenor la scala
-chantunala da salarisaziun minus la deducziun da coordinaziun. Per persunas
-assicuradas che lavuran a temp parzial vegn reducì il maximum dal salari assicurà
-tut tenor il grad d'occupaziun. *
-Art. 8
-Contribuziuns
-1
-Las contribuziuns da spargn èn graduadas tenor la vegliadetgna ed importan en il
-plan da contribuziuns da standard, en pertschients dal salari assicurà: *
-vegliadetgna
+<sup>1</sup> L'organ suprem da la cassa da pensiun è la cumissiun administrativa. Ella consista da diesch commembras e commembers. Las tschintg represchentantas e represchentants da las patrunas e dals patruns vegnan nominads da la regenza; las vischnancas han il dretg d'almain in sez. Las tschintg represchentantas e represchentants da las lavurantas e dals lavurants vegnan elegids da las lavurantas e dals lavurants.
 
-contribuziuns da spargn
+<sup>2</sup> La cumissiun administrativa è responsabla per la direcziun generala da la cassa da pensiun, procura per l'adempliment da las incumbensas legalas, fixescha las finamiras ed ils princips strategics da la cassa da pensiun sco er ils meds finanzials per ademplir quai. Ella fixescha l'organisaziun da la cassa da pensiun, procura per sia stabilitad finanziala e surveglia la gestiun.
 
-20–24
+<sup>3</sup> La cumissiun administrativa sa constituescha sezza resguardond las prescripziuns dal dretg federal davart la paritad.
 
-14,0 *
+###### Art. 4 Direcziun
 
-25–29
+<sup>1</sup> La gestiun operativa da la cassa da pensiun è chaussa da la direcziun. Sias incumbensas sa drizzan tenor las prescripziuns da la cumissiun administrativa.
 
-15,0 *
+# 2. Princips e finanziaziun da las prestaziuns
 
-30–34
+###### Art. 5 Princips
 
-17,0 *
+<sup>1</sup> Per la cassa da pensiun vala il princip da la chapitalisaziun cumpletta.
 
-35–39
+<sup>2</sup> Las prestaziuns da vegliadetgna vegnan calculadas tenor il primat da contribuziun. Las prestaziuns temporaras d'invaliditad e las prestaziuns per surviventas e survivents vegnan fixadas en pertschients dal salari assicurà. \*
 
-19,0 *
+###### Art. 6 Patrunas e patruns associads
 
-40–44
+<sup>1</sup> Il chantun Grischun e ses instituts autonoms da dretg public assicureschan obligatoricamain lur collavuraturas e collavuraturs tar la cassa da pensiun.
 
-22,0 *
+<sup>2</sup> La Banca chantunala grischuna, las vischnancas, las corporaziuns da vischnancas ed autras instituziuns che adempleschan oravant tut incumbensas publicas pon vegnir associadas sin basa da contracts. \*
 
-45–49
+<sup>3</sup> … \*
 
-25,0 *
+<sup>4</sup> La cumissiun administrativa decida tge lavurantas e lavurants che vegnan assicurads. \*
 
-50 e dapli *
+###### Art. 7 Salari assicurà
 
-27,5 *
+<sup>1</sup> Assicurà vegn il salari annual suttamess a la AVS minus ina deducziun da coordinaziun. La deducziun da coordinaziun importa 25 pertschient dal salari annual suttamess a la AVS, dentant maximalmain set otgavels da la renta da vegliadetgna annuala maximala da la AVS. La deducziun maximala vegn reducida tut tenor il grad d'occupaziun. La sava d'entrada correspunda al salari minimal tenor la LPP. \*
 
-... *
+<sup>2</sup> Il salari annual ch'è decisiv per determinar il salari assicurà correspunda al salari fundamental annual probabel inclusiv il 13. salari mensil. Cumponentas dal salari che resultan occasiunalmain, supplements socials, supplements variabels u temporars na vegnan betg assicurads. \*
 
-…
+<sup>3</sup> Il salari maximal assicurabel correspunda al salari annual maximal tenor la scala chantunala da salarisaziun minus la deducziun da coordinaziun. Per persunas assicuradas che lavuran a temp parzial vegn reducì il maximum dal salari assicurà tut tenor il grad d'occupaziun. \*
 
-2
+###### Art. 8 Contribuziuns
 
-La cumissiun administrativa fixescha las contribuziuns da ristga tenor las basas
-tecnicas renconuschidas.
-3
-Las patrunas ed ils patruns ston surpigliar almain la mesadad da las contribuziuns.
-Art. 9
-Prestaziuns
-1
-Las prestaziuns d'assicuranza vegnan fixadas da la cumissiun administrativa.
-Art. 10 *
+<sup>1</sup> Las contribuziuns da spargn èn graduadas tenor la vegliadetgna ed importan en il plan da contribuziuns da standard, en pertschients dal salari assicurà: \*
 
-…
+| vegliadetgna | contribuziuns da spargn |
+|---|---|
+| 20–24 | 14,0 \* |
+| 25–29 | 15,0 \* |
+| 30–34 | 17,0 \* |
+| 35–39 | 19,0 \* |
+| 40–44 | 22,0 \* |
+| 45–49 | 25,0 \* |
+| 50 e dapli \* | 27,5 \* |
+| ... \* | … |
 
-3
+<sup>2</sup> La cumissiun administrativa fixescha las contribuziuns da ristga tenor las basas tecnicas renconuschidas.
 
-170.450
-Art. 11
-Ulteriurs plans
-1
-La cumissiun administrativa po relaschar novs plans da prevenziun.
-Art. 12
-Mesiras en cas da sutgaranzia
-1
-La cumissiun administrativa concluda mesiras en cas da sutgaranzia. Las mesiras
-ston correspunder al grad da la sutgaranzia e far part d'in concept general equilibrà.
-Ellas ston esser realisablas a temp util ed esser bunas d'eliminar la sutgaranzia
-entaifer in termin adequat.
-2
-En spezial pon vegnir incassadas contribuziuns da sanaziun da las patrunas e dals
-patruns affiliads sco er da las persunas assicuradas, e per tschainsir ils dabuns da
-spargn po vegnir sutpassà il tschains minimal tenor la LPP4).
-3
-Las patrunas ed ils patruns ston surpigliar almain la mesadad da las contribuziuns
-da sanaziun. Las contribuziuns da sanaziun na quintan betg tar il dabun da spargn.
-Art. 12a *
-Garanzia per rentas currentas
-1
-Il chantun garantescha senza limitaziun da temp tut las rentas currentas dals 31 da
-december 2021. L'effectiv da persunas pensiunadas ch'è avant maun quel mument
-vegn manà en ina instituziun da provediment serrada. Per segirar ils pajaments da las
-rentas currentas conceda il chantun a la Cassa da pensiun, per l'instituziun da
-provediment serrada, emprests senza tschains ch'èn restituibels sut tschertas
-cundiziuns. Emprests concedids ston vegnir restituids uschenavant ch'il grad da
-cuvrida surpassa 100 pertschient.
-2
-La Regenza regla ils detagls en in contract cun la Cassa da pensiun.
-Art. 13
-Acquisiziuns publicas *
-1
-La cassa da pensiun n'è betg suttamessa a las acquisiziuns publicas. *
-Art. 14
-Meds legals
-1
-La via da las instanzas sa drizza tenor la lescha davart la giurisdicziun
-administrativa5).
+<sup>3</sup> Las patrunas ed ils patruns ston surpigliar almain la mesadad da las contribuziuns.
 
-3. Disposiziuns finalas
-Art. 15
-Aboliziun dal dretg vertent
-1
-Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart la cassa da
-pensiun chantunala dal Grischun (LCPG) dals 16 da zercladur 2005.
+###### Art. 9 Prestaziuns
 
-4)
-5)
+<sup>1</sup> Las prestaziuns d'assicuranza vegnan fixadas da la cumissiun administrativa.
 
-4
+###### Art. 10 \*…
 
-CS 831.40
-DG 370.100
+###### Art. 11 Ulteriurs plans
 
-170.450
-Art. 16
-Referendum ed entrada en vigur
-1
-Questa lescha è suttamessa al referendum facultativ6).
-2
-La regenza fixescha il termin da l'entrada en vigur7) da questa lescha.
+<sup>1</sup> La cumissiun administrativa po relaschar novs plans da prevenziun.
 
-6)
+###### Art. 11a \* Commembras e commembers da las autoritads giudizialas
 
-7)
+<sup>1</sup> Las commembras ed ils commembers da las autoritads giudizialas èn assicurads tar la Cassa da pensiun fin a la cumplenida dal 65. onn da vegliadetgna per il provediment professiunal.
 
-Il termin da referendum è scadì ils 31 da fanadur 2013. Entaifer quest termin n'èn vegnids
-inoltrads nagins referendums.
-messa en vigur cun CR dals 15 d'october 2013 per il 1. da schaner 2014
+<sup>2</sup> Suenter la cumplenida dal 65. onn da vegliadetgna po il provediment da vegliadetgna vegnir cuntinuà, sin dumonda d'ina commembra u d'in commember d'ina autoritad giudiziala, fin al pensiunament tenor lescha.
 
-5
+<sup>3</sup> Las contribuziuns da spargn annualas da las commembras e dals commembers da la Dretgira superiura vegnan mintgamai auzadas la fin da l'onn per 25 pertschient sin donn e cust dal chantun. L'augment è limità a las contribuziuns maximalas dal plan da provediment. En cas d'ina extrada durant l'onn u en in cas da provediment vegn l'augment concedì proporziunalmain.
 
-170.450
+<sup>4</sup> Apports facultativs en il rom dal plan da provediment dal chantun cun l'import da cumpra il pli aut vegnan auzads 5 onns suenter il pajament per 10 pertschient a favur da la commembra u dal commember en uffizi sin donn e cust dal chantun.
+
+###### Art. 12 Mesiras en cas da sutgaranzia
+
+<sup>1</sup> La cumissiun administrativa concluda mesiras en cas da sutgaranzia. Las mesiras ston correspunder al grad da la sutgaranzia e far part d'in concept general equilibrà. Ellas ston esser realisablas a temp util ed esser bunas d'eliminar la sutgaranzia entaifer in termin adequat.
+
+<sup>2</sup> En spezial pon vegnir incassadas contribuziuns da sanaziun da las patrunas e dals patruns affiliads sco er da las persunas assicuradas, e per tschainsir ils dabuns da spargn po vegnir sutpassà il tschains minimal tenor la LPP[^4].
+
+<sup>3</sup> Las patrunas ed ils patruns ston surpigliar almain la mesadad da las contribuziuns da sanaziun. Las contribuziuns da sanaziun na quintan betg tar il dabun da spargn.
+
+###### Art. 12a \* Garanzia per rentas currentas
+
+<sup>1</sup> Il chantun garantescha senza limitaziun da temp tut las rentas currentas dals 31 da december 2021. L'effectiv da persunas pensiunadas ch'è avant maun quel mument vegn manà en ina instituziun da provediment serrada. Per segirar ils pajaments da las rentas currentas conceda il chantun a la Cassa da pensiun, per l'instituziun da provediment serrada, emprests senza tschains ch'èn restituibels sut tschertas cundiziuns. Emprests concedids ston vegnir restituids uschenavant ch'il grad da cuvrida surpassa 100 pertschient.
+
+<sup>2</sup> La Regenza regla ils detagls en in contract cun la Cassa da pensiun.
+
+###### Art. 13 Acquisiziuns publicas \*
+
+<sup>1</sup> La cassa da pensiun n'è betg suttamessa a las acquisiziuns publicas. \*
+
+###### Art. 14 Meds legals
+
+<sup>1</sup> La via da las instanzas sa drizza tenor la lescha davart la giurisdicziun administrativa[^5].
+
+# 3. Disposiziuns finalas
+
+###### Art. 15 Aboliziun dal dretg vertent
+
+<sup>1</sup> Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart la cassa da pensiun chantunala dal Grischun (LCPG) dals 16 da zercladur 2005.
+
+###### Art. 15a \* Disposiziuns transitoricas per las commembras ed ils commembers da las autoritads giudizialas
+
+<sup>1</sup> Las prestaziuns resultadas tenor il dretg vegl per il 1. da schaner 2007 na vegnan betg midadas. Sch'ils chapitals da spargn individuals ch'èn vegnids accumulads na bastan betg per finanziar questas prestaziuns, surpiglia il chantun lur finanziaziun en la procedura da repartiziun.
+
+<sup>2</sup> Ils chapitals da spargn individuals ch'èn vegnids accumulads da las commembras e dals commembers da la Dretgira chantunala e da la Dretgira administrativa en uffizi cumplain tenor l'Ordinaziun davart la prevenziun professiunala dals commembers en uffizi cumplain da las dretgiras chantunalas dals 2 d'october 2000, vegnan transferids a la Cassa da pensiun a favur da mintga commembra e commember sco prestaziun da libra circulaziun. Il possess actual areguard l'import da lur renta da vegliadetgna vegn garantì. Ils augments dal dabun da spargn ch'èn necessaris per garantir il possess actual van sin donn e cust dal chantun.
+
+<sup>3</sup> Fin a l'entrada en vigur dal dretg nov pon las commembras ed ils commembers ordinaris da la Dretgira chantunala e da la Dretgira administrativa decider, sch'ellas ed els vulan far diever da las prestaziuns spezialas dal dretg davart il provediment professiunal tenor l'artitgel 5 u l'artitgel 6 da la Lescha davart ils salaris e davart la prevenziun professiunala da las commembras e dals commembers da la Dretgira chantunala e da la Dretgira administrativa ubain da las prestaziuns spezialas tenor l'artitgel 11a alinea 2 ed alinea 3. Sch'ellas ed els na fan nagina decleraziun da tscherna u tschernan la nova regulaziun, vegn il dabun da spargn auzà sin donn e cust dal chantun fin a l'entrada en vigur dal dretg nov. Per mintga onn d'uffizi cumplenì sco commembra u commember ordinari da la Dretgira chantunala u da la Dretgira administrativa importa l'augment 2,5 pertschient, maximalmain dentant 15 pertschient.
+
+###### Art. 16 Referendum ed entrada en vigur
+
+<sup>1</sup> Questa lescha è suttamessa al referendum facultativ[^6].
+
+<sup>2</sup> La regenza fixescha il termin da l'entrada en vigur[^7] da questa lescha.
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-23-04-2013
-12-06-2014
-26-08-2021
-26-08-2021
-26-08-2021
-26-08-2021
-26-08-2021
-26-08-2021
-26-08-2021
-26-08-2021
-26-08-2021
 
-Entrada en vigur
-01-01-2014
-01-01-2015
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2022
-
-26-08-2021
-
-01-01-2022
-
-26-08-2021
-
-01-01-2022
-
-26-08-2021
-
-01-01-2022
-
-26-08-2021
-
-01-01-2022
-
-26-08-2021
-
-01-01-2022
-
-26-08-2021
-
-01-01-2022
-
-26-08-2021
-
-01-01-2022
-
-26-08-2021
-26-08-2021
-26-08-2021
-07-12-2021
-07-12-2021
-
-01-01-2022
-01-01-2022
-31-12-2021
-01-10-2022
-01-10-2022
-
-6
-
-Element
-relasch
-Art. 8 al. 1
-Art. 5 al. 2
-Art. 6 al. 2
-Art. 6 al. 3
-Art. 6 al. 4
-Art. 7 al. 1
-Art. 7 al. 2
-Art. 7 al. 3
-Art. 8 al. 1
-Art. 8 al. 1, tabella, "20–
-24" / "contribuziuns da
-spargn"
-Art. 8 al. 1, tabella, "25–
-29" / "contribuziuns da
-spargn"
-Art. 8 al. 1, tabella, "30–
-34" / "contribuziuns da
-spargn"
-Art. 8 al. 1, tabella, "35–
-39" / "contribuziuns da
-spargn"
-Art. 8 al. 1, tabella, "40–
-44" / "contribuziuns da
-spargn"
-Art. 8 al. 1, tabella, "45–
-49" / "contribuziuns da
-spargn"
-Art. 8 al. 1, tabella, "50 e
-dapli"
-Art. 8 al. 1, tabella, "50 e
-dapli" / "contribuziuns
-da spargn"
-Art. 8 al. 1, tabella, "..."
-Art. 10
-Art. 12a
-Art. 13
-Art. 13 al. 1
-
-Modificaziun
-emprima versiun
-midada
-midada
-midada
-aboliziun
-midada
-midada
-midada
-midada
-midada
-midada
-
-Publicaziun en la CUL
-2021-045
-2021-045
-2021-045
-2021-045
-2021-045
-2021-045
-2021-045
-2021-045
-2021-045
-
-midada
-
-2021-045
-
-midada
-
-2021-045
-
-midada
-
-2021-045
-
-midada
-
-2021-045
-
-midada
-
-2021-045
-
-nova denominaziun
-
-2021-045
-
-midada
-
-2021-045
-
-aboliziun
-aboliziun
-integraziun
-midada dal titel
-midada
-
-2021-045
-2021-045
-2021-045
-2022-029
-2022-029
-
-170.450
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 23-04-2013 | 01-01-2014 | relasch | emprima versiun | - |
+| 12-06-2014 | 01-01-2015 | Art. 8 al. 1 | midada | - |
+| 26-08-2021 | 01-01-2022 | Art. 5 al. 2 | midada | 2021-045 |
+| 26-08-2021 | 01-01-2022 | Art. 6 al. 2 | midada | 2021-045 |
+| 26-08-2021 | 01-01-2022 | Art. 6 al. 3 | aboliziun | 2021-045 |
+| 26-08-2021 | 01-01-2022 | Art. 6 al. 4 | midada | 2021-045 |
+| 26-08-2021 | 01-01-2022 | Art. 7 al. 1 | midada | 2021-045 |
+| 26-08-2021 | 01-01-2022 | Art. 7 al. 2 | midada | 2021-045 |
+| 26-08-2021 | 01-01-2022 | Art. 7 al. 3 | midada | 2021-045 |
+| 26-08-2021 | 01-01-2022 | Art. 8 al. 1 | midada | 2021-045 |
+| 26-08-2021 | 01-01-2022 | Art. 8 al. 1, tabella, "20–24" / "contribuziuns da spargn" | midada | 2021-045 |
+| 26-08-2021 | 01-01-2022 | Art. 8 al. 1, tabella, "25–29" / "contribuziuns da spargn" | midada | 2021-045 |
+| 26-08-2021 | 01-01-2022 | Art. 8 al. 1, tabella, "30–34" / "contribuziuns da spargn" | midada | 2021-045 |
+| 26-08-2021 | 01-01-2022 | Art. 8 al. 1, tabella, "35–39" / "contribuziuns da spargn" | midada | 2021-045 |
+| 26-08-2021 | 01-01-2022 | Art. 8 al. 1, tabella, "40–44" / "contribuziuns da spargn" | midada | 2021-045 |
+| 26-08-2021 | 01-01-2022 | Art. 8 al. 1, tabella, "45–49" / "contribuziuns da spargn" | midada | 2021-045 |
+| 26-08-2021 | 01-01-2022 | Art. 8 al. 1, tabella, "50 e dapli" | nova denominaziun | 2021-045 |
+| 26-08-2021 | 01-01-2022 | Art. 8 al. 1, tabella, "50 e dapli" / "contribuziuns da spargn" | midada | 2021-045 |
+| 26-08-2021 | 01-01-2022 | Art. 8 al. 1, tabella, "..." | aboliziun | 2021-045 |
+| 26-08-2021 | 01-01-2022 | Art. 10 | aboliziun | 2021-045 |
+| 26-08-2021 | 31-12-2021 | Art. 12a | integraziun | 2021-045 |
+| 07-12-2021 | 01-10-2022 | Art. 13 | midada dal titel | 2022-029 |
+| 07-12-2021 | 01-10-2022 | Art. 13 al. 1 | midada | 2022-029 |
+| 14-06-2022 | 01-01-2025 | Art. 11a | integraziun | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 15a | integraziun | 2023-008 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-Art. 5 al. 2
-Art. 6 al. 2
-Art. 6 al. 3
-Art. 6 al. 4
-Art. 7 al. 1
-Art. 7 al. 2
-Art. 7 al. 3
-Art. 8 al. 1
-Art. 8 al. 1
-Art. 8 al. 1, tabella, "20–
-24" / "contribuziuns da
-spargn"
-Art. 8 al. 1, tabella, "25–
-29" / "contribuziuns da
-spargn"
-Art. 8 al. 1, tabella, "30–
-34" / "contribuziuns da
-spargn"
-Art. 8 al. 1, tabella, "35–
-39" / "contribuziuns da
-spargn"
-Art. 8 al. 1, tabella, "40–
-44" / "contribuziuns da
-spargn"
-Art. 8 al. 1, tabella, "45–
-49" / "contribuziuns da
-spargn"
-Art. 8 al. 1, tabella, "50 e
-dapli"
-Art. 8 al. 1, tabella, "50 e
-dapli" / "contribuziuns
-da spargn"
-Art. 8 al. 1, tabella, "..."
-Art. 10
-Art. 12a
-Art. 13
-Art. 13 al. 1
 
-Conclus
-23-04-2013
-26-08-2021
-26-08-2021
-26-08-2021
-26-08-2021
-26-08-2021
-26-08-2021
-26-08-2021
-12-06-2014
-26-08-2021
-26-08-2021
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 23-04-2013 | 01-01-2014 | emprima versiun | - |
+| Art. 5 al. 2 | 26-08-2021 | 01-01-2022 | midada | 2021-045 |
+| Art. 6 al. 2 | 26-08-2021 | 01-01-2022 | midada | 2021-045 |
+| Art. 6 al. 3 | 26-08-2021 | 01-01-2022 | aboliziun | 2021-045 |
+| Art. 6 al. 4 | 26-08-2021 | 01-01-2022 | midada | 2021-045 |
+| Art. 7 al. 1 | 26-08-2021 | 01-01-2022 | midada | 2021-045 |
+| Art. 7 al. 2 | 26-08-2021 | 01-01-2022 | midada | 2021-045 |
+| Art. 7 al. 3 | 26-08-2021 | 01-01-2022 | midada | 2021-045 |
+| Art. 8 al. 1 | 12-06-2014 | 01-01-2015 | midada | - |
+| Art. 8 al. 1 | 26-08-2021 | 01-01-2022 | midada | 2021-045 |
+| Art. 8 al. 1, tabella, "20–24" / "contribuziuns da spargn" | 26-08-2021 | 01-01-2022 | midada | 2021-045 |
+| Art. 8 al. 1, tabella, "25–29" / "contribuziuns da spargn" | 26-08-2021 | 01-01-2022 | midada | 2021-045 |
+| Art. 8 al. 1, tabella, "30–34" / "contribuziuns da spargn" | 26-08-2021 | 01-01-2022 | midada | 2021-045 |
+| Art. 8 al. 1, tabella, "35–39" / "contribuziuns da spargn" | 26-08-2021 | 01-01-2022 | midada | 2021-045 |
+| Art. 8 al. 1, tabella, "40–44" / "contribuziuns da spargn" | 26-08-2021 | 01-01-2022 | midada | 2021-045 |
+| Art. 8 al. 1, tabella, "45–49" / "contribuziuns da spargn" | 26-08-2021 | 01-01-2022 | midada | 2021-045 |
+| Art. 8 al. 1, tabella, "50 e dapli" | 26-08-2021 | 01-01-2022 | nova denominaziun | 2021-045 |
+| Art. 8 al. 1, tabella, "50 e dapli" / "contribuziuns da spargn" | 26-08-2021 | 01-01-2022 | midada | 2021-045 |
+| Art. 8 al. 1, tabella, "..." | 26-08-2021 | 01-01-2022 | aboliziun | 2021-045 |
+| Art. 10 | 26-08-2021 | 01-01-2022 | aboliziun | 2021-045 |
+| Art. 11a | 14-06-2022 | 01-01-2025 | integraziun | 2023-008 |
+| Art. 12a | 26-08-2021 | 31-12-2021 | integraziun | 2021-045 |
+| Art. 13 | 07-12-2021 | 01-10-2022 | midada dal titel | 2022-029 |
+| Art. 13 al. 1 | 07-12-2021 | 01-10-2022 | midada | 2022-029 |
+| Art. 15a | 14-06-2022 | 01-01-2025 | integraziun | 2023-008 |
 
-Entrada en vigur
-01-01-2014
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2015
-01-01-2022
-01-01-2022
-
-Modificaziun
-emprima versiun
-midada
-midada
-aboliziun
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-
-Publicaziun en la CUL
-2021-045
-2021-045
-2021-045
-2021-045
-2021-045
-2021-045
-2021-045
-2021-045
-2021-045
-
-26-08-2021
-
-01-01-2022
-
-midada
-
-2021-045
-
-26-08-2021
-
-01-01-2022
-
-midada
-
-2021-045
-
-26-08-2021
-
-01-01-2022
-
-midada
-
-2021-045
-
-26-08-2021
-
-01-01-2022
-
-midada
-
-2021-045
-
-26-08-2021
-
-01-01-2022
-
-midada
-
-2021-045
-
-26-08-2021
-
-01-01-2022
-
-nova denominaziun
-
-2021-045
-
-26-08-2021
-
-01-01-2022
-
-midada
-
-2021-045
-
-26-08-2021
-26-08-2021
-26-08-2021
-07-12-2021
-07-12-2021
-
-01-01-2022
-01-01-2022
-31-12-2021
-01-10-2022
-01-10-2022
-
-aboliziun
-aboliziun
-integraziun
-midada dal titel
-midada
-
-2021-045
-2021-045
-2021-045
-2022-029
-2022-029
-
-7
+[^1]: PCG 2012/2013, 832
+[^2]: DG 110.100
+[^3]: pagina 893
+[^4]: CS 831.40
+[^5]: DG 370.100
+[^6]: Il termin da referendum è scadì ils 31 da fanadur 2013. Entaifer quest termin n'èn vegnids inoltrads nagins referendums.
+[^7]: messa en vigur cun CR dals 15 d'october 2013 per il 1. da schaner 2014
