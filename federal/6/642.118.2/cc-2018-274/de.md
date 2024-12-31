@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/274"
 title: "Verordnung des EFD vom 11. April 2018 über die Quellensteuer bei der direkten Bundessteuer (Quellensteuerverordnung, QStV)"
 short: "QStV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/274/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2018-274-20240101-de-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/274/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2018-274-20250101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EFD <br>über die Quellensteuer bei der direkten Bundessteuer
 
 (Quellensteuerverordnung, QStV)
 
-vom 11. April 2018 (Stand am 1. Januar 2024)
+vom 11. April 2018 (Stand am 1. Januar 2025)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -87,6 +87,18 @@ Sie wird jedoch in der Schweiz an der Quelle besteuert, wenn:
 
 <sup>3</sup> Die Arbeitnehmerinnen und Arbeitnehmer müssen dem Arbeitgeber Änderungen von Sachverhalten melden, die für die Erhebung der Quellensteuer massgebend sind. Der Arbeitgeber meldet die Änderungen innerhalb der Fristen nach den Absätzen 1 und 2 der zuständigen Steuerbehörde.
 
+###### Art. 5a[^14] Bescheinigung bei unterjähriger Beendigung des Arbeitsverhältnisses für in Frankreich wohnhafte Arbeitnehmerinnen und Arbeitnehmer
+
+Der bisherige Arbeitgeber muss der in Frankreich wohnhaften Arbeitnehmerin oder dem in Frankreich wohnhaften Arbeitnehmer bei unterjähriger Beendigung des Arbeitsverhältnisses auf deren oder dessen Verlangen eine Bescheinigung nach Artikel 127 Absatz 3 DBG ausstellen. Die Bescheinigung muss folgende Angaben enthalten:
+
+- a. Name, Vorname und Adresse der Arbeitnehmerin oder des Arbeitnehmers zum Zeitpunkt des Austritts;
+- b. Zeitraum der beschränkten Steuerpflicht während der Anstellung im Kalenderjahr;
+- c. durchschnittlicher Beschäftigungsgrad in Prozent im Zeitraum nach Buchstabe b;
+- d. Anzahl Arbeitstage in Form temporärer Einsätze im Ansässigkeitsstaat im Zeitraum nach Buchstabe b;
+- e. Anzahl Arbeitstage in Form temporärer Einsätze in Drittstaaten im Zeitraum nach Buchstabe b;
+- f. Anzahl Telearbeitstage oder Telearbeitsquote in Prozent im Ansässigkeitsstaat im Zeitraum nach Buchstabe b, ohne Berücksichtigung der temporären Einsätze nach den Buchstaben d und e;
+- g. Anzahl Übernachtungen in der Schweiz für Arbeitnehmerinnen und Arbeitnehmer, die der Vereinbarung vom 11. April 1983[^15] zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Besteuerung der Erwerbseinkünfte von Grenzgängern unterliegen.
+
 ###### Art. 6 Bezugsprovision
 
 <sup>1</sup> Die Kantone legen den Ansatz und die Modalitäten der Bezugsprovision fest. Sie können die Bezugsprovision nach Art und Höhe der steuerbaren Einkünfte sowie nach dem vom Schuldner der steuerbaren Leistung gewählten Abrechnungsverfahren abstufen.
@@ -154,7 +166,7 @@ Eine bisher an der Quelle besteuerte Person wird für die ganze Steuerperiode im
 
 <sup>2</sup> Die Steuerbehörde prüft im Veranlagungsverfahren, ob die quellensteuerpflichtige Person im Steuerjahr die Voraussetzungen der Quasi-Ansässigkeit erfüllt. Dazu ermittelt sie nach den Artikeln 16–18 und 20–23 DBG zuerst die weltweiten Bruttoeinkünfte und danach den Anteil der in der Schweiz steuerbaren Bruttoeinkünfte.
 
-<sup>3</sup> Für Grenzgängerinnen und Grenzgänger nach Artikel 2 Buchstabe b des Grenzgängerabkommens CH-IT darf keine nachträgliche ordentliche Veranlagung bei Quasi-Ansässigkeit durchgeführt werden.[^14]
+<sup>3</sup> Für Grenzgängerinnen und Grenzgänger nach Artikel 2 Buchstabe b des Grenzgängerabkommens CH-IT darf keine nachträgliche ordentliche Veranlagung bei Quasi-Ansässigkeit durchgeführt werden.[^16]
 
 ###### Art. 15 Nachträgliche ordentliche Veranlagung von Amtes wegen
 
@@ -162,7 +174,7 @@ Eine bisher an der Quelle besteuerte Person wird für die ganze Steuerperiode im
 
 <sup>2</sup> Für die Einleitung einer nachträglichen ordentlichen Veranlagung von Amtes wegen gilt Artikel 120 DBG über die Veranlagungsverjährung.
 
-<sup>3</sup> Für Grenzgängerinnen und Grenzgänger nach Artikel 2 Buchstabe b des Grenzgängerabkommens CH-IT darf keine nachträgliche ordentliche Veranlagung von Amtes wegen durchgeführt werden.[^15]
+<sup>3</sup> Für Grenzgängerinnen und Grenzgänger nach Artikel 2 Buchstabe b des Grenzgängerabkommens CH-IT darf keine nachträgliche ordentliche Veranlagung von Amtes wegen durchgeführt werden.[^17]
 
 ###### Art. 16 Künstlerinnen und Künstler, Sportlerinnen und Sportler, Referentinnen und Referenten
 
@@ -217,7 +229,7 @@ Die Steuer wird auf der Grundlage des vom Arbeitgeber der AHV-Ausgleichskasse ge
 
 ###### Art. 23 Ablieferung der Quellensteuer durch den Arbeitgeber
 
-<sup>1</sup> Für die Abrechnung und die Ablieferung der Quellensteuer an die zuständige AHV-Ausgleichskasse gelten die Bestimmungen der Verordnung vom 31. Oktober 1947[^16] über die Alters- und Hinterlassenenversicherung über das vereinfachte Abrechnungsverfahren sinngemäss.
+<sup>1</sup> Für die Abrechnung und die Ablieferung der Quellensteuer an die zuständige AHV-Ausgleichskasse gelten die Bestimmungen der Verordnung vom 31. Oktober 1947[^18] über die Alters- und Hinterlassenenversicherung über das vereinfachte Abrechnungsverfahren sinngemäss.
 
 <sup>2</sup> Wird die Steuer auf Mahnung der AHV-Ausgleichskasse hin nicht abgeliefert, so erstattet diese der Steuerbehörde des Kantons Meldung, in dem der Arbeitgeber seinen Sitz oder Wohnsitz hat. Die Steuerbehörde bezieht die Steuer nach den Vorschriften der Steuergesetzgebung.
 
@@ -229,11 +241,11 @@ Die AHV-Ausgleichskasse überweist die einkassierten Steuerzahlungen nach Abzug 
 
 ###### Art. 25 Aufhebung eines anderen Erlasses
 
-Die Quellensteuerverordnung vom 19. Oktober 1993[^17] wird aufgehoben.
+Die Quellensteuerverordnung vom 19. Oktober 1993[^19] wird aufgehoben.
 
 ###### Art. 26 Änderung eines anderen Erlasses
 
-…[^18]
+…[^20]
 
 ###### Art. 27 Inkrafttreten
 
@@ -250,13 +262,13 @@ Anhang
 
 |  | Franken |
 |---|---|
-| bis 18 000 Franken jährliche Bruttoeinkünfte undfür je weitere 100 Franken jährliche Bruttoeinkünfte | 0.00<br> 0.80; |
+| bis 18 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 0.00<br> 0.80; |
 | für 36 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 144.00<br> 2.35 mehr; |
-| für 60 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 708.00<br> 4.25 mehr; |
-| für 90 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 1 983.00<br> 7.45 mehr; |
-| für 120 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 4 218.00<br> 10.30 mehr; |
-| für 180 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 10 398.00<br> 13.05 mehr; |
-| für 780 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 88 698.00<br> 11.50 mehr. |
+| für 60 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 708.00<br> 4.20 mehr; |
+| für 90 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 1 968.00<br> 7.35 mehr; |
+| für 120 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 4 173.00<br> 10.20 mehr; |
+| für 180 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 10 293.00<br> 12.85 mehr; |
+| für 780 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 87 393.00<br> 11.50 mehr. |
 
 - 3. a. Die Quellensteuer auf dem Bruttobetrag der Kapitalleistungen nach Artikel 19 Absatz 1 beträgt für alleinstehende Personen:
 
@@ -264,7 +276,7 @@ Anhang
 |---|---|---|
 | – auf dem Betrag über 25 000 bis | 50 000 Franken | 0,35 % |
 | – auf dem Betrag über 50 000 bis | 75 000 Franken | 0,55 % |
-| – auf dem Betrag über 75 000 bis | 100 000 Franken | 1,30 % |
+| – auf dem Betrag über 75 000 bis | 100 000 Franken | 1,25 % |
 | – auf dem Betrag über 100 000 bis | 125 000 Franken | 1,60 % |
 | – auf dem Betrag über 125 000 bis | 150 000 Franken | 1,95 % |
 | – auf dem Betrag über 150 000 bis | 750 000 Franken | 2,60 % |
@@ -276,8 +288,8 @@ Anhang
 |---|---|---|
 | – auf dem Betrag über 25 000 bis | 50 000 Franken | 0,15 % |
 | – auf dem Betrag über 50 000 bis | 75 000 Franken | 0,50 % |
-| – auf dem Betrag über 75 000 bis | 100 000 Franken | 0,85 % |
-| – auf dem Betrag über 100 000 bis | 125 000 Franken | 1,20 % |
+| – auf dem Betrag über 75 000 bis | 100 000 Franken | 0,80 % |
+| – auf dem Betrag über 100 000 bis | 125 000 Franken | 1,15 % |
 | – auf dem Betrag über 125 000 bis | 150 000 Franken | 1,75 % |
 | – auf dem Betrag über 150 000 bis | 900 000 Franken | 2,60 % |
 | – auf dem Betrag über | 900 000 Franken | 2,30 % |
@@ -303,8 +315,10 @@ Anhang
 [^11]: Eingefügt durch Ziff. I der V des EFD vom 31. Okt. 2022, mit Wirkung seit 1. Jan. 2024 (AS 2023 398).
 [^12]: Eingefügt durch Ziff. I der V des EFD vom 31. Okt. 2022, mit Wirkung seit 1. Jan. 2024 (AS 2023 398).
 [^13]: SR 823.11
-[^14]: Eingefügt durch Ziff. I der V des EFD vom 31. Okt. 2022, mit Wirkung seit 1. Jan. 2024 (AS 2023 398).
-[^15]: Eingefügt durch Ziff. I der V des EFD vom 31. Okt. 2022, mit Wirkung seit 1. Jan. 2024 (AS 2023 398).
-[^16]: SR 831.101
-[^17]: [AS 1993 3324; 1994 1788; 2001 1055; 2007 373 Anhang Ziff. 1; 2010 4481; 2011 4329; 2013 783]
-[^18]: Die Änderung kann unter AS 2018 1829 konsultiert werden.
+[^14]: Eingefügt durch Ziff. I der V des EFD vom 16. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 586).
+[^15]: BBl 1983 II 535
+[^16]: Eingefügt durch Ziff. I der V des EFD vom 31. Okt. 2022, mit Wirkung seit 1. Jan. 2024 (AS 2023 398).
+[^17]: Eingefügt durch Ziff. I der V des EFD vom 31. Okt. 2022, mit Wirkung seit 1. Jan. 2024 (AS 2023 398).
+[^18]: SR 831.101
+[^19]: [AS 1993 3324; 1994 1788; 2001 1055; 2007 373 Anhang Ziff. 1; 2010 4481; 2011 4329; 2013 783]
+[^20]: Die Änderung kann unter AS 2018 1829 konsultiert werden.
