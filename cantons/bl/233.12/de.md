@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "233.12"
 title: "Verordnung über den Online-Zugriff auf die Protokolle und Register der Betreibungs- und Konkursämter"
 lang: "de"
-version: "2019-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/233.12/versions/2247/show_as_json"
+version: "2025-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/233.12/versions/4121/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2826"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Online-Zugriff auf die Protokolle und Register der Betreibungs- und Konkursämter
 
-Vom 06.12.2005 (Stand 01.01.2019)
+Vom 06.12.2005 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -37,7 +37,7 @@ beschliesst:
 
 <sup>1</sup> Einen Online-Zugriff erhalten:
 
-- a. \* das Amt für Migration und Bürgerrecht;
+- a. \* das Amt für Migration, Integration und Bürgerrecht;
 - b. das Amt für Militär und Bevölkerungsschutz: Wehrpflichtersatz;
 - c. \* …
 - d. \* die Zivilkreisgerichte: Inkasso;
@@ -104,6 +104,7 @@ GS 35.0883
 | 28.10.2014 | 01.01.2015 | § 2 Abs. 1, Bst. d. | geändert | GS 2014.107 |
 | 05.06.2018 | 01.01.2019 | § 2 Abs. 1, Bst. a. | geändert | GS 2018.040 |
 | 05.06.2018 | 01.01.2019 | § 2 Abs. 1, Bst. e. | geändert | GS 2018.040 |
+| 17.12.2024 | 01.01.2025 | § 2 Abs. 1, Bst. a. | geändert | GS 2024.076 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -112,6 +113,7 @@ GS 35.0883
 | Erlass | 06.12.2005 | 01.02.2006 | Erstfassung | GS 35.0883 |
 | § 2 | 05.09.2006 | 01.11.2006 | totalrevidiert | GS 35.987 |
 | § 2 Abs. 1, Bst. a. | 05.06.2018 | 01.01.2019 | geändert | GS 2018.040 |
+| § 2 Abs. 1, Bst. a. | 17.12.2024 | 01.01.2025 | geändert | GS 2024.076 |
 | § 2 Abs. 1, Bst. c. | 28.10.2014 | 01.01.2015 | aufgehoben | GS 2014.107 |
 | § 2 Abs. 1, Bst. d. | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 2 Abs. 1, Bst. e. | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
