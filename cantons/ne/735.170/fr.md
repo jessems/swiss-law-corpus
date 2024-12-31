@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "735.170"
 title: "Règlement d’exécution de la loi sur l’entretien des routes nationales"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/235058/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251409/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12086"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’exécution de la loi sur l’entretien des routes nationales
 (ReLERN)
 
 État au
-1er janvier 2024
+1er janvier 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur l’entretien des routes nationales (LERN), du 26 mai 20201) ;
@@ -64,6 +64,31 @@ Elle peut leur déléguer ses attributions légales ou réglementaires.
 Toute directive de NEVIA doit être écrite et accessible au personnel concerné.
 Les représentants du personnel sont consultés lors de l’élaboration des
 directives qui concernent les conditions de travail.
+Organe de révision Art. 3a5)
+
+1
+
+Le Contrôle cantonal des finances (CCFI) est l'organe de révision de
+NEVIA pour les exercices comptables 2024 à 2027.
+
+FO 2023 No 39
+1) RSN 735.17
+2) RSN 152.510
+3) RS 822.11
+4) RSN 152.511.10
+5) Introduit par A du 12 février 2025 (FO 2025 N° 7) avec effet rétroactif au 1 er janvier 2025
+
+1
+
+735.170
+2
+
+Le CCFI est en charge de la révision ordinaire annuelle de NEVIA au sens de
+la loi fédérale sur l’agrément et la surveillance des réviseurs, du 16 décembre
+20056).
+Le CCFI vérifie annuellement les comptes de NEVIA au sens de l’article 22
+LERN.
+3
 
 CHAPITRE 2
 Rapports de travail
@@ -75,15 +100,6 @@ Art. 4
 
 Le statut du personnel de NEVIA relève du droit public.
 
-FO 2023 No 39
-1) RSN 735.17
-2) RSN 152.510
-3) RS 822.11
-4) RSN 152.511.10
-
-1
-
-735.170
 2
 
 Les dispositions suivantes de la loi sur le statut de la fonction publiques (LSt),
@@ -129,6 +145,13 @@ Elle s’inspire des règles de l’État, en tenant compte des spécificités m
 des formations propres à NEVIA.
 2
 
+6)
+
+2
+
+RS 221.302
+
+735.170
 Engagement
 provisoire
 
@@ -147,9 +170,6 @@ NEVIA s’occupe de la publication.
 
 2
 
-2
-
-735.170
 CHAPITRE 3
 Droits et devoirs
 Domiciliation
@@ -218,10 +238,13 @@ Il peut obliger un membre du personnel à suivre une formation continue en lien
 direct avec sa fonction.
 Lorsqu’un membre du personnel souhaite parfaire sa formation, NEVIA peut le
 soutenir financièrement ou mettre du temps à sa disposition, pour autant que la
-formation ait un lien direct avec la fonction. Le soutien apporté et les conditions,
-fixées par l’autorité de nomination, font l’objet d’une convention écrite.
 4
 
+3
+
+735.170
+formation ait un lien direct avec la fonction. Le soutien apporté et les conditions,
+fixées par l’autorité de nomination, font l’objet d’une convention écrite.
 5
 
 La direction définit cas échéant le temps consacré au perfectionnement
@@ -233,9 +256,6 @@ Temps de travail - repos – congés
 Durée du temps
 de travail
 
-3
-
-735.170
 Art. 14 1La durée de travail est basée sur un horaire hebdomadaire moyen de
 41 heures. Ce qui correspond en principe à 2′132 heures par année civile pour
 un emploi à plein temps.
@@ -301,6 +321,10 @@ durée, mais en tout cas reprises avant la cessation des rapports de services.
 En cas de travail de nuit ou du dimanche le personnel ne pourra pas effectuer
 des heures supplémentaires au-delà de la limite de 50 heures hebdomadaires
 durant la semaine concernée (les heures au-delà de cette limite correspondent
+
+4
+
+735.170
 à du travail supplémentaire), sauf en raison d’une ou de plusieurs interventions
 urgentes ou imprévues exécutées dans le cadre du service de piquet.
 Congé-horaire
@@ -314,12 +338,8 @@ solde positif du décompte dépasse un seuil défini par voie de directive.
 Repos
 compensatoire
 
-4
-
 Art. 20 1Le repos compensatoire pour le travail de nuit est pris dans le délai
 d’une année.
-
-735.170
 2
 
 Le repos compensatoire pour le travail du dimanche et des jours fériés de 5
@@ -372,6 +392,10 @@ attendu et les responsabilités du poste considéré.
 Elle peut fixer un traitement initial inférieur de 10% au minimum de la classe de
 traitement pour une période de 2 ans maximum, tant que la personne engagée
 ne remplit pas encore toutes les exigences inhérentes à sa fonction.
+
+5
+
+735.170
 Versement du
 traitement et
 adaptation
@@ -394,9 +418,6 @@ consommation sur la base de cet indice au 31 mai précédent. Lorsque la
 situation économique et la situation financière de NEVIA l’exigent ou lorsque le
 taux d’inflation est élevé, la direction peut, après consultation des représentants
 du personnel, ne compenser que partiellement le renchérissement pour une
-5
-
-735.170
 durée de deux ans au maximum. Elle peut renoncer totalement ou partiellement,
 à adapter l’allocation de renchérissement à une baisse de l’indice.
 Évolution du
@@ -456,6 +477,9 @@ La direction fixe les montants de l’indemnité par voie de directive.
 
 3
 
+6
+
+735.170
 Conversion en
 salaire
 
@@ -469,12 +493,9 @@ rémunérées, le salaire horaire correspond au traitement brut annuel divisé p
 le nombre d’heures défini à l’article 14, alinéa 2 ci-dessus.
 Autres indemnités
 
-6
-
 Art. 31 La direction fixe par voie de directive les autres indemnités spécifiques
 relatives à l’exécution du travail.
 
-735.170
 CHAPITRE 6
 Cessation des rapports de service
 Cessation des
@@ -531,6 +552,10 @@ chef d’équipe, la cantonnière ou le cantonnier, la cantonnière-chauffeuse o
 cantonnier-chauffeur sont au bénéfice d’un plan de prévoyance particulier au
 sens du règlement d’assurance de la caisse de pensions de la fonction publique
 du Canton de Neuchâtel (RAss).
+
+7
+
+735.170
 Le personnel au bénéfice d’un plan de prévoyance particulier est mis à la
 retraite au premier jour du mois qui suit celui au cours duquel il atteint l’âge de
 61 ans.
@@ -551,13 +576,10 @@ renouvelée jusqu’à l’âge de la retraite fixé par la législation fédér
 l’assurance-vieillesse et survivants.
 6
 
-7
-
-735.170
 Invalidité
 
 Art. 37 1L’octroi d’une rente totale ou partielle d’invalidité au sens de la
-législation sur l’assurance-invalidité (LAI)5) à un membre du personnel met fin
+législation sur l’assurance-invalidité (LAI)7) à un membre du personnel met fin
 aux rapports de service dans la mesure de l’invalidité reconnue.
 Lorsque l’invalidité est partielle, la direction propose dans la mesure du possible
 au membre du personnel qui n’est plus à même d’exercer son activité antérieure,
@@ -605,6 +627,14 @@ Sans amélioration ou si celle-ci est insuffisante, ou lorsque les aptitudes de 
 personne concernée ne correspondent plus aux exigences de la fonction, la
 direction peut, après l’avoir entendue, prononcer la résiliation ordinaire des
 rapports de service, en observant un délai de trois mois pour la fin d’un mois.
+
+7)
+
+8
+
+RS 831.20
+
+735.170
 Dans tous les cas, la résiliation ne doit pas être abusive au sens de l’article 336
 du code des obligations.
 4
@@ -627,13 +657,6 @@ Art. 41 Lorsqu’un membre du personnel ne réunit plus durablement les
 conditions d’accès à sa fonction, la direction peut, après l’avoir entendu, résilier
 l’engagement sans avertissement, dans les trois mois pour la fin d’un mois.
 
-5)
-
-8
-
-RS 831.20
-
-735.170
 Prescription
 
 Art. 42 1La direction ne peut prendre une mesure au sens de l’article 39 plus
@@ -675,7 +698,7 @@ moratoires.
 4
 
 La direction peut retirer l’effet suspensif d’un recours aux conditions prévues
-par la loi sur la procédure et la juridiction administrative (LPJA), du 27 juin 19796).
+par la loi sur la procédure et la juridiction administrative (LPJA), du 27 juin 19798).
 5
 
 Libération de
@@ -692,9 +715,17 @@ Le traitement est dû jusqu’à la cessation des rapports de service.
 
 Jusqu’à concurrence de leur nombre effectif, les éventuels soldes d’heures et
 de vacances sont réputés compensés durant la libération de l’obligation de
+3
+
+8)
+
+RSN 152.130
+
+9
+
+735.170
 travailler et ne donnent plus lieu à rétribution. Cette compensation ne peut pas
 être la cause même de la libération.
-3
 
 CHAPITRE 7
 Autres droits du personnel
@@ -707,13 +738,6 @@ D’autres associations du personnel peuvent être consultées si elles sont
 mandatées à cet effet.
 2
 
-6)
-
-RSN 152.130
-
-9
-
-735.170
 Assistance
 juridique et
 psychologique
@@ -753,10 +777,13 @@ Redevance pour l’État
 Redevance pour
 l’État
 
+10
+
 Art. 48 Conformément aux exigences de la Confédération, la redevance
 s’entend par une distribution de fonds calculée sur la base des capitaux propres
 non affectés. Cette opération n’intervient qu’au niveau des comptes de bilan.
 
+735.170
 CHAPITRE 9
 Dispositions transitoires et finales
 Dispositions
@@ -771,15 +798,8 @@ règlement concernant les traitements de la fonction publique (RTFP), du 9 mars
 Abrogation
 
 Art. 50 Le règlement d’exécution de la loi concernant l'entretien des routes
-nationales (ReLERN), du 21 décembre 20207), est abrogé.
+nationales (ReLERN), du 21 décembre 20209), est abrogé.
 
-7)
-
-10
-
-FO 2020 N° 52
-
-735.170
 Entrée en vigueur
 et publication
 
@@ -793,5 +813,9 @@ Le présent règlement entre en vigueur le 1er janvier 2024.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+9)
+
+FO 2020 N° 52
 
 11
