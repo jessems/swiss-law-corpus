@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "221.2"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/221.2/versions/4648/show_as_json"
+version: "2025-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/221.2/versions/5488/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16432"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Zivilprozessordnung
 
 (EG ZPO)
 
-Vom 10.03.2010 (Stand 01.01.2018)
+Vom 10.03.2010 (Stand 01.01.2025)
 
 Der Kantonsrat von Solothurn
 
@@ -84,18 +84,18 @@ beschliesst:
   -  Losbildung bei der Erbteilung (Art. 611 Abs. 2);
   -  Anordnung der Art der Versteigerung von Erbschaftssachen (Art. 612 Abs. 3);
   -  Anordnung der Inventaraufnahme bei der Nutzniessung (Art. 763);
-  -  Hinterlegung von geschuldeten Beträgen durch den Grundpfandschuldner (Art. 861 Abs. 2);
+  -  Hinterlegung von geschuldeten Beträgen durch den Grundpfandschuldner (Art. 851 Abs. 2);
   -  …
   -  Berichtigung von Grundbucheintragungen (Art. 977).
 - b) Obligationenrecht (OR)[^9]:
-  -  Sicherheitsleistung bei der Schuldübernahme (Art. 175 Abs. 3);
+  -  …
   -  Anordnung der Untersuchung des Tieres bei Gewährsmängeln (Art. 202 Abs. 1);
   -  Feststellung des Tatbestandes und Anordnung betreffend den Verkauf bei Bemängelung übersandter Sachen (Art. 204 Abs. 2 und 3);
-  -  Ermächtigung eines Ehegatten oder eines Partners bzw. einer Partnerin zur Wohnungskündigung (Art. 266m Abs. 2 und 3);
+  -  …
   -  Anordnung betreffend Feststellung des Tatbestandes und den Verkauf von Kommissionsgütern (Art. 427 Abs. 1 und 3);
   -  Anordnung betreffend die Versteigerung von Kommissionsgütern (Art. 435);
   -  Anordnung betreffend Festsetzung des Tatbestandes, den Verkauf und die Hinterlegung von Frachtgütern (Art. 444 Abs. 2, 445 und 453 Abs. 1);
-  -  Kraftloserklärung von Wertpapieren (Art. 971, 972, 977, 982 bis 988, 1072 bis 1080, 1098, 1143 Ziff. 19).
+  -  …
 
 ###### § 7 4. Instruktionsrichter und Instruktionsrichterinnen
 
@@ -191,7 +191,7 @@ beschliesst:
 
 ###### § 21 6. Rechtshilfe
 
-<sup>1</sup> Rechtshilfehandlungen auf Ersuchen ausländischer Gerichte richten nach Artikel 11 des Bundesgesetzes über das Internationale Privatrecht (IPRG)[^12].
+<sup>1</sup> Rechtshilfehandlungen auf Ersuchen ausländischer Gerichte richten sich nach Artikel 11 des Bundesgesetzes über das Internationale Privatrecht (IPRG) vom 18. Dezember 1987[^12].\*
 
 <sup>2</sup> Die Besorgung der Rechtshilfegesuche kann der Gerichtspräsident oder die Gerichtspräsidentin unter seiner bzw. ihrer Verantwortung dem Gerichtsschreiber, der Gerichtsschreiberin oder einem Mitarbeiter oder einer Mitarbeiterin mit entsprechender Ausbildung übertragen. Ergeben sich Nachteile aus der Übertragung, so kann das Obergericht diese aufheben oder einschränken.
 
@@ -264,6 +264,11 @@ GS 105, 61
 | 12.11.2014 | 01.03.2015 | § 22 Abs. 1 | geändert | GS 2014, 63 |
 | 12.11.2014 | 01.03.2015 | § 22 Abs. 2 | geändert | GS 2014, 63 |
 | 05.07.2017 | 01.01.2018 | § 5<sup>bis</sup> | eingefügt | GS 2017, 36 |
+| 25.06.2024 | 01.01.2025 | § 6 Abs. 1, a), 4. | geändert | GS 2024, 19 |
+| 25.06.2024 | 01.01.2025 | § 6 Abs. 1, b), 1. | aufgehoben | GS 2024, 19 |
+| 25.06.2024 | 01.01.2025 | § 6 Abs. 1, b), 4. | aufgehoben | GS 2024, 19 |
+| 25.06.2024 | 01.01.2025 | § 6 Abs. 1, b), 8. | aufgehoben | GS 2024, 19 |
+| 25.06.2024 | 01.01.2025 | § 21 Abs. 1 | geändert | GS 2024, 19 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -271,7 +276,12 @@ GS 105, 61
 |---|---|---|---|---|
 | Erlass | 10.03.2010 | 01.01.2011 | Erstfassung | GS 105, 61 |
 | § 5<sup>bis</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 36 |
+| § 6 Abs. 1, a), 4. | 25.06.2024 | 01.01.2025 | geändert | GS 2024, 19 |
 | § 6 Abs. 1, a), 5. | 27.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 19 |
+| § 6 Abs. 1, b), 1. | 25.06.2024 | 01.01.2025 | aufgehoben | GS 2024, 19 |
+| § 6 Abs. 1, b), 4. | 25.06.2024 | 01.01.2025 | aufgehoben | GS 2024, 19 |
+| § 6 Abs. 1, b), 8. | 25.06.2024 | 01.01.2025 | aufgehoben | GS 2024, 19 |
+| § 21 Abs. 1 | 25.06.2024 | 01.01.2025 | geändert | GS 2024, 19 |
 | § 22 | 12.11.2014 | 01.03.2015 | Sachüberschrift geändert | GS 2014, 63 |
 | § 22 Abs. 1 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
 | § 22 Abs. 2 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
