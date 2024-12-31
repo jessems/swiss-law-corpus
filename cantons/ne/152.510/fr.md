@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.510"
 title: "Loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/226012/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250221/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11530"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur le statut de la fonction publique (LSt)
 
 Etat au
-1er mai 2022
+1er janvier 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 3 mai 1995,
@@ -83,8 +83,12 @@ FO 1995 No 51
 1
 
 152.510
-Art. 41) 1Seules les dispositions de la présente loi relatives au traitement (art.
-52 à 59) s'appliquent aux conseillers d'Etat.
+Art. 41)
+
+1
+
+Abrogé.
+
 2
 
 Les conditions d'engagement des stagiaires et des apprentis sont déterminées
@@ -151,11 +155,13 @@ publiques
 a) ont l'exercice des droits civils;
 
 1)
+
 2)
 
 2
 
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011 et L du 1er
+octobre 2024 (RSN 152.100; FO 2024 N° 43) avec effet au 1er janvier 2025
 Teneur selon L du 22 février 2022 (FO 2022 N° 10) avec effet au 1er mai 2022
 
 152.510
@@ -240,11 +246,11 @@ cours duquel s'éteint la protection.
 5)
 6)
 
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
 Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 er janvier 2015 et L du
 22 février 2022 (FO 2022 N° 10) avec effet au 1er mai 2022
 RS 220
-Introduit par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1er janvier 2015
+Introduit par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 er janvier 2015
 
 3
 
@@ -1132,7 +1138,7 @@ Art. 6530)
 
 27)
 
-Teneur selon L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1er octobre 2015
+Teneur selon L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
 RSN 152.550
 29) RS 832.20
 30) Abrogé par L du 15 décembre 2016 (FO 2016 N° 51) avec effet au 1 er août 2017
@@ -1220,7 +1226,7 @@ Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
 Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1er octobre 2015
 33) Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
 34) Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
-35) Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1er octobre 2015
+35) Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
 32)
 
 15
@@ -1466,7 +1472,7 @@ Teneur selon L du 5 novembre 2008 (FO 2008 N° 52), L du 27 janvier 2010 (FO 201
 avec effet au 1er janvier 2011 et L du 22 février 2022 (FO 2022 N° 10) avec effet au 1 er mai
 2022
 44) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-45) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+45) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 46) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 47) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 
@@ -1514,7 +1520,7 @@ l'entrée en vigueur des articles 34, 40, 52 à 55, 67 et 87 (FO 1996 N° 97).
 48)
 
 Introduit par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
 50) RLN VII 984
 49)
 
@@ -1528,7 +1534,7 @@ aux titulaires de fonctions publiques
 Traitements annuels de base au 1er janvier 2013
 (en francs, indice des prix à la consommation de référence 99.8, de mai
 2012, selon base 100 de décembre 2010).
-1. Conseillère ou conseiller d'Etat ........................
+1. Abrogé .............................................................
 2. Fonctionnaires ................................................
 3. Membres d'une direction d'école .....................
 4. Personnel enseignant .....................................
@@ -1539,14 +1545,14 @@ Traitements annuels de base au 1er janvier 2013
 
 20
 
-242.781.–
 50.642.– 193.361.–
 116.019.– 179.315.–
 61.182.– 138.897.–
 147.673.– 193.361.–
 jusqu'à 35.171.–
 
-Teneur selon L du 4 décembre 2012 (FO 2012 N° 50) avec effet au 1 er janvier 2013
+Teneur selon L du 4 décembre 2012 (FO 2012 N° 50) avec effet au 1 er janvier 2013 et L du 1er
+octobre 2024 (RSN 152.100; FO 2024 N° 43) avec effet au 1er janvier 2025
 
 152.510
 Loi sur le statut de la fonction publique
