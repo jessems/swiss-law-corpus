@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.411.21"
 title: "Arrêté fixant la classification des fonctions et des tâches particulières du personnel de l’Etat"
 lang: "fr"
-version: "2024-05-01"
-source: "https://www.lexfind.ch/tolv/239256/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250056/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9707"
 format: "pdf"
 ---
@@ -490,13 +490,13 @@ Agent-e d’exploitation bâtiment IV
 
 3.07.0123)
 
-Inspecteur-trice technique I
+Expert-e technique I
 
 10
 
 3.07.0223)
 
-Inspecteur-trice technique II
+Expert-e technique II
 
 12
 
@@ -994,6 +994,12 @@ Sous-officier-ère supérieur-e PJ
 
 17
 
+5.12.0125)
+
+Intervenant-e socio-judiciaire
+
+16
+
 6.
 
 ENSEIGNEMENT, FORMATION, ORIENTATION
@@ -1082,15 +1088,15 @@ Formateur-trice
 
 12
 
+10
+
+173.411.21
 6.06.0212)
 
 Encadrant-e
 
 9
 
-10
-
-173.411.21
 6.07.01
 
 Conseiller-ère pédagogique
@@ -1231,8 +1237,11 @@ vigueur depuis le 1er septembre 2019
 21) Nouvelle teneur selon le ch. I de l'arrêté du 29 novembre 2022, en vigueur depuis le
 1er janvier 2023
 22) Introduit par le ch. I de l'arrêté du 29 novembre 2022, en vigueur depuis le 1 er janvier 2023
-23) Nouvelle teneur selon le ch. I de l'arrêté du 19 mars 2024, en vigueur depuis le 1 er mai 2024
+23) Nouvelle teneur selon le ch. I de l'arrêté du 19 mars 2024, en vigueur depuis le 1 er mai 2024.
+Nouvelle teneur selon le ch. I de l'arrêté du 5 novembre 2024, en vigueur depuis le
+1er janvier 2025
 24) Abrogé par le ch. I de l'arrêté du 19 mars 2024, en vigueur depuis le 1 er mai 2024
+25) Introduit par le ch. I de l'arrêté du 5 novembre 2024, en vigueur depuis le 1 er janvier 2025
 2)
 
 13
