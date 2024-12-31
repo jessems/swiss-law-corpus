@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/371_385_384"
 title: "Loi fédérale du 13 octobre 1965 sur l'impôt anticipé (LIA)"
 short: "LIA"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20240101-fr-xml-9.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20250101-fr-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’impôt anticipé
 
 (LIA<sup>[^1]</sup>)
 
-du 13 octobre 1965 (État le 1<sup>er</sup> janvier 2024)
+du 13 octobre 1965 (État le 1<sup>er</sup> janvier 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -305,23 +305,25 @@ La créance fiscale qui a pris naissance à la suite de la revalorisation de dro
 
 <sup>2</sup> Si l’impôt anticipé que l’assureur doit payer par suite de l’opposition dépasse le montant de la prestation qui doit encore être versé, l’opposition à la déclaration n’est valable que si l’opposant rembourse la différence à l’assureur.
 
-<sup>3</sup> Les déclarations doivent être adressées par écrit à l’AFC dans les trente jours qui suivent l’expiration de chaque mois, pour les prestations exécutées pendant ce mois.
+<sup>3</sup> L’assureur est tenu d’annoncer les prestations à l’AFC dans les trente jours qui suivent la fin du mois au cours duquel elles ont été exécutées.[^66]
+
+<sup>4</sup> Il est tenu d’annoncer à l’AFC les prestations périodiques des assurances de rentes viagères qui sont soumises à la loi fédérale du 2 avril 1908 sur le contrat d’assurance[^67] dans les trente jours qui suivent la fin de l’année durant laquelle elles ont été exécutées.[^68]
 
 #### 2. Pour les revenus de capitaux mobiliers
 
-###### Art. 20[^66]
+###### Art. 20[^69]
 
 <sup>1</sup> S’il apparaît que le paiement de l’impôt sur les revenus de capitaux mobiliers entraînerait des complications inutiles ou des rigueurs manifestes, le contribuable peut être autorisé à exécuter son obligation fiscale par une déclaration de la prestation imposable.
 
 <sup>2</sup> Le Conseil fédéral définit les cas dans lesquels la procédure de déclaration est admise. La procédure de déclaration doit être admise en particulier pour les dividendes et les prestations appréciables en argent versés au sein d’un groupe suisse ou international.
 
-<sup>3</sup> Dans les cas visés à l’art. 16, al. 2<sup>bis</sup>, let. a et b, la procédure de déclaration est admise même si la déclaration de la prestation imposable, la demande d’autorisation du recours à la procédure de déclaration ou la demande d’application de la procédure de déclaration n’est pas déposée dans le délai imparti.[^67]
+<sup>3</sup> Dans les cas visés à l’art. 16, al. 2<sup>bis</sup>, let. a et b, la procédure de déclaration est admise même si la déclaration de la prestation imposable, la demande d’autorisation du recours à la procédure de déclaration ou la demande d’application de la procédure de déclaration n’est pas déposée dans le délai imparti.[^70]
 
 #### 3. Pour les gains en nature provenant de jeux d’argent ainsi que de jeux d’adresse ou de loteries destinés à promouvoir les ventes
 
-###### Art. 20a[^68]
+###### Art. 20a[^71]
 
-<sup>1</sup> Pour les gains en nature provenant de jeux d’argent qui ne sont pas exonérés de l’impôt en vertu de l’art. 24, let. i à i<sup>ter</sup>, LIFD[^69] et pour les gains en nature provenant de jeux d’adresse ou de loteries destinés à promouvoir les ventes qui ne sont pas exonérés de l’impôt en vertu de l’art. 24, let. j, LIFD, il incombe à l’organisateur d’exécuter l’obligation fiscale par une déclaration de la prestation imposable.
+<sup>1</sup> Pour les gains en nature provenant de jeux d’argent qui ne sont pas exonérés de l’impôt en vertu de l’art. 24, let. i à i<sup>ter</sup>, LIFD[^72] et pour les gains en nature provenant de jeux d’adresse ou de loteries destinés à promouvoir les ventes qui ne sont pas exonérés de l’impôt en vertu de l’art. 24, let. j, LIFD, il incombe à l’organisateur d’exécuter l’obligation fiscale par une déclaration de la prestation imposable.
 
 <sup>2</sup> La déclaration doit être adressée par écrit à l’AFC dans les nonante jours qui suivent l’échéance du gain. Elle doit être accompagnée d’une attestation de domicile du gagnant.
 
@@ -331,7 +333,7 @@ La créance fiscale qui a pris naissance à la suite de la revalorisation de dro
 
 # Chapitre 2 Remboursement de l’impôt anticipé
 
-## A. Remboursement de l’impôt sur les revenus de capitaux mobiliers, les gains provenant de jeux d’argent et les gains provenant de de jeux d’adresse ou de loteries destinés à promouvoir les ventes[^70]
+## A. Remboursement de l’impôt sur les revenus de capitaux mobiliers, les gains provenant de jeux d’argent et les gains provenant de de jeux d’adresse ou de loteries destinés à promouvoir les ventes[^73]
 
 ### I. Conditions générales du droit au remboursement
 
@@ -342,7 +344,7 @@ La créance fiscale qui a pris naissance à la suite de la revalorisation de dro
 L’ayant droit au sens des art. 22 à 28 peut demander le remboursement de l’impôt anticipé retenu à sa charge par le débiteur:
 
 - a. pour l’impôt sur les revenus de capitaux mobiliers: s’il avait au moment de l’échéance de la prestation imposable le droit de jouissance sur les valeurs qui ont produit le rendement soumis à l’impôt;
-- b.[^71] pour les gains provenant de jeux d’argent qui ne sont pas exonérés de l’impôt selon l’art. 24, let. i à i<sup>ter</sup>, LIFD[^72] et les gains provenant de jeux d’adresse ou de loteries destinés à promouvoir les ventes qui ne sont pas exonérés de l’impôt selon l’art. 24, let. j, LIFD: s’il était propriétaire du billet de loterie au moment du tirage ou s’il est le participant en droit de percevoir le gain.
+- b.[^74] pour les gains provenant de jeux d’argent qui ne sont pas exonérés de l’impôt selon l’art. 24, let. i à i<sup>ter</sup>, LIFD[^75] et les gains provenant de jeux d’adresse ou de loteries destinés à promouvoir les ventes qui ne sont pas exonérés de l’impôt selon l’art. 24, let. j, LIFD: s’il était propriétaire du billet de loterie au moment du tirage ou s’il est le participant en droit de percevoir le gain.
 
 <sup>2</sup> Le remboursement est inadmissible dans tous les cas où il pourrait permettre d’éluder un impôt.
 
@@ -362,7 +364,7 @@ L’ayant droit au sens des art. 22 à 28 peut demander le remboursement de l’
 
 ##### b. Déchéance <br>du droit
 
-###### Art. 23[^73]
+###### Art. 23[^76]
 
 <sup>1</sup> Celui qui, contrairement aux prescriptions légales, ne déclare pas aux autorités fiscales compétentes un revenu grevé de l’impôt anticipé ou la fortune d’où provient ce revenu perd le droit au remboursement de l’impôt anticipé déduit de ce revenu.
 
@@ -387,7 +389,7 @@ Il n’y a pas de déchéance du droit si l’omission du revenu ou de la fortun
 
 <sup>4</sup> Les collectivités et institutions établies à l’étranger qui n’ont pas une activité lucrative ont droit au remboursement de l’impôt anticipé qui a été déduit du revenu de la fortune exclusivement affectée au culte, à l’instruction ou à d’autres oeuvres d’utilité publique en faveur des Suisses résidant à l’étranger.
 
-<sup>5</sup> L’ordonnance règle le droit au remboursement des communautés de copropriétaires par étages ainsi que d’autres groupements de personnes et masses de biens qui n’ont pas la personnalité juridique, mais qui possèdent leur propre organisation et exercent leur activité en Suisse ou y sont administrés.[^74]
+<sup>5</sup> L’ordonnance règle le droit au remboursement des communautés de copropriétaires par étages ainsi que d’autres groupements de personnes et masses de biens qui n’ont pas la personnalité juridique, mais qui possèdent leur propre organisation et exercent leur activité en Suisse ou y sont administrés.[^77]
 
 ##### b. Déchéance du droit
 
@@ -399,15 +401,15 @@ Il n’y a pas de déchéance du droit si l’omission du revenu ou de la fortun
 
 #### 3. Placements collectifs de capitaux
 
-###### Art. 26[^75]
+###### Art. 26[^78]
 
-Le placement collectif qui acquitte l’impôt anticipé sur les rendements de parts d’un placement collectif au sens de la LPCC[^76] (art. 10, al. 2) a droit, pour son compte, au remboursement de l’impôt anticipé retenu à la charge de ce placement; l’art. 25 est applicable par analogie.
+Le placement collectif qui acquitte l’impôt anticipé sur les rendements de parts d’un placement collectif au sens de la LPCC[^79] (art. 10, al. 2) a droit, pour son compte, au remboursement de l’impôt anticipé retenu à la charge de ce placement; l’art. 25 est applicable par analogie.
 
 #### 4. Porteurs étrangers de parts de placements collectifs de capitaux
 
-###### Art. 27[^77]
+###### Art. 27[^80]
 
-Les porteurs de parts d’un placement collectif au sens de la LPCC[^78] qui sont domiciliés à l’étranger ont droit au remboursement de l’impôt anticipé déduit du rendement de ces parts, à condition qu’au moins 80 % de ce rendement provienne de sources étrangères.
+Les porteurs de parts d’un placement collectif au sens de la LPCC[^81] qui sont domiciliés à l’étranger ont droit au remboursement de l’impôt anticipé déduit du rendement de ces parts, à condition qu’au moins 80 % de ce rendement provienne de sources étrangères.
 
 #### 5. États étrangers, organisations internatio, diploma, etc.
 
@@ -415,7 +417,7 @@ Les porteurs de parts d’un placement collectif au sens de la LPCC[^78] qui son
 
 <sup>1</sup> Les États étrangers ont droit au remboursement de l’impôt anticipé en tant qu’il a été déduit des intérêts d’avoirs placés par eux dans des banques suisses à l’usage exclusif de leurs représentations diplomatiques et consulaires.
 
-<sup>2</sup> Les bénéficiaires d’exemptions fiscales en vertu de la loi du 22 juin 2007 sur l’État hôte[^79] ont droit au remboursement de l’impôt anticipé si, à l’échéance de la prestation imposable, les dispositions légales, les conventions ou l’usage les exonèrent du paiement d’impôts cantonaux sur les titres et avoirs en banque et sur le rendement de ces valeurs.[^80]
+<sup>2</sup> Les bénéficiaires d’exemptions fiscales en vertu de la loi du 22 juin 2007 sur l’État hôte[^82] ont droit au remboursement de l’impôt anticipé si, à l’échéance de la prestation imposable, les dispositions légales, les conventions ou l’usage les exonèrent du paiement d’impôts cantonaux sur les titres et avoirs en banque et sur le rendement de ces valeurs.[^83]
 
 <sup>3</sup> Si un État étranger n’accorde pas la réciprocité, le remboursement lui est refusé, ainsi qu’aux membres de ses représentations diplomatiques et consulaires.
 
@@ -429,15 +431,15 @@ Les porteurs de parts d’un placement collectif au sens de la LPCC[^78] qui son
 
 <sup>2</sup> La demande peut être présentée au plus tôt après l’expiration de l’année civile au cours de laquelle la prestation imposable est échue.
 
-<sup>3</sup> La demande peut être présentée auparavant lorsqu’il existe de justes motifs (fin de l’assujettissement, dissolution d’une personne morale, faillite, etc.) ou que des conséquences particulièrement rigoureuses le justifient.[^81]
+<sup>3</sup> La demande peut être présentée auparavant lorsqu’il existe de justes motifs (fin de l’assujettissement, dissolution d’une personne morale, faillite, etc.) ou que des conséquences particulièrement rigoureuses le justifient.[^84]
 
-<sup>4</sup> …[^82]
+<sup>4</sup> …[^85]
 
 #### 2. Autorités compétentes
 
 ###### Art. 30
 
-<sup>1</sup> Les personnes physiques doivent faire valoir leur demande en remboursement auprès des autorités fiscales du canton où elles étaient domiciliées à l’expiration de l’année civile au cours de laquelle la prestation imposable est échue.[^83]
+<sup>1</sup> Les personnes physiques doivent faire valoir leur demande en remboursement auprès des autorités fiscales du canton où elles étaient domiciliées à l’expiration de l’année civile au cours de laquelle la prestation imposable est échue.[^86]
 
 <sup>2</sup> Les personnes morales, les sociétés commerciales sans personnalité juridique et tous les autres ayants droit qui ne sont pas mentionnées à l’al. 1 doivent présenter leur demande à l’AFC.
 
@@ -489,7 +491,7 @@ Les porteurs de parts d’un placement collectif au sens de la LPCC[^78] qui son
 
 #### 1a. Procédures électroniques
 
-###### Art. 34a[^84]
+###### Art. 34a[^87]
 
 <sup>1</sup> Le Conseil fédéral peut prescrire l’exécution par voie électronique des procédures prévues par la présente loi. Il arrête les modalités de cette exécution.
 
@@ -507,11 +509,11 @@ Les porteurs de parts d’un placement collectif au sens de la LPCC[^78] qui son
 
 <sup>3</sup> Les cantons déterminent, dans leurs dispositions d’exécution, les offices auxquels incombe le remboursement de l’impôt anticipé (offices cantonaux de l’impôt anticipé).
 
-<sup>4</sup> Les dispositions cantonales d’exécution de la présente loi doivent être soumises à l’approbation de la Confédération[^85].
+<sup>4</sup> Les dispositions cantonales d’exécution de la présente loi doivent être soumises à l’approbation de la Confédération[^88].
 
 #### 2a. Procédures électroniques <br>prévues par les cantons
 
-###### Art. 35a[^86]
+###### Art. 35a[^89]
 
 <sup>1</sup> Les cantons prévoient la possibilité de recourir à des procédures électroniques. Dans ce cadre, ils assurent conformément au droit cantonal l’authenticité et l’intégrité des données transmises.
 
@@ -527,17 +529,17 @@ Les porteurs de parts d’un placement collectif au sens de la LPCC[^78] qui son
 
 <sup>2</sup> Les autorités administratives de la Confédération, ainsi que les autorités des cantons, districts, cercles et communes autres que celles qui sont mentionnées à l’al. 1 ont l’obligation de renseigner l’AFC, si les renseignements demandés peuvent être importants pour l’exécution de la présente loi. Un renseignement ne peut être refusé que si des intérêts publics importants s’y opposent, en particulier la sécurité intérieure ou extérieure de la Confédération ou des cantons, ou si le renseignement devait gêner notablement l’autorité sollicitée dans l’accomplissement de sa tâche. Le secret des postes, téléphones et télégraphes doit être sauvegardé.
 
-<sup>3</sup> Les différends portant sur l’obligation des autorités administratives fédérales en matière de renseignements sont jugés par le Conseil fédéral; les différends relatifs à l’obligation des autorités des cantons, districts, cercles et communes en matière de renseignements sont jugés par le Tribunal fédéral, si le gouvernement cantonal a rejeté la demande de renseignements (art. 110 ss de l’Organisation judiciaire du 16 déc. 1943[^87]).
+<sup>3</sup> Les différends portant sur l’obligation des autorités administratives fédérales en matière de renseignements sont jugés par le Conseil fédéral; les différends relatifs à l’obligation des autorités des cantons, districts, cercles et communes en matière de renseignements sont jugés par le Tribunal fédéral, si le gouvernement cantonal a rejeté la demande de renseignements (art. 110 ss de l’Organisation judiciaire du 16 déc. 1943[^90]).
 
 <sup>4</sup> Les organisations auxquelles ont été confiées des tâches relevant de l’administration publique sont, dans les limites de ces tâches, astreintes en matière de renseignements aux mêmes obligations que les autorités. L’al. 3 est applicable par analogie.
 
 ### IIa. Traitement des données
 
-###### Art. 36a[^88]
+###### Art. 36a[^91]
 
 <sup>1</sup> L’AFC gère, pour l’accomplissement des tâches qui lui incombent en vertu de la présente loi, un système d’information. Celui-ci peut contenir des données sensibles portant sur des sanctions administratives ou pénales importantes en matière fiscale.
 
-<sup>2</sup> L’AFC et les autorités citées à l’art. 36, al. 1, échangent les données qui peuvent être utiles à l’accomplissement de leurs tâches. Les autorités citées à l’art. 36, al. 2 et 4, communiquent à l’AFC les données qui peuvent être importantes pour l’exécution de la présente loi. …[^89]
+<sup>2</sup> L’AFC et les autorités citées à l’art. 36, al. 1, échangent les données qui peuvent être utiles à l’accomplissement de leurs tâches. Les autorités citées à l’art. 36, al. 2 et 4, communiquent à l’AFC les données qui peuvent être importantes pour l’exécution de la présente loi. …[^92]
 
 <sup>3</sup> Les données sont communiquées dans des cas d’espèce ou sous forme de listes ou encore sur des supports de données électroniques. Elles peuvent également être rendues accessibles au moyen d’une procédure d’appel. Cette assistance administrative est gratuite.
 
@@ -556,7 +558,7 @@ Les porteurs de parts d’un placement collectif au sens de la LPCC[^78] qui son
 L’obligation du secret n’existe pas:
 
 - a. s’il s’agit de prêter l’assistance prévue à l’art. 36, al. 1, ou de satisfaire à l’obligation de dénoncer des actes punissables;
-- b. à l’égard des organes judiciaires ou administratifs qui ont été autorisés, par le Conseil fédéral d’une manière générale ou par le Département fédéral des finances[^90] dans un cas particulier, à demander des renseignements officiels aux autorités chargées de l’exécution de la présente loi.
+- b. à l’égard des organes judiciaires ou administratifs qui ont été autorisés, par le Conseil fédéral d’une manière générale ou par le Département fédéral des finances[^93] dans un cas particulier, à demander des renseignements officiels aux autorités chargées de l’exécution de la présente loi.
 
 ## B. Procédure
 
@@ -570,11 +572,11 @@ L’obligation du secret n’existe pas:
 
 <sup>2</sup> Le contribuable doit, à l’échéance de l’impôt (art. 16), remettre à l’AFC, sans attendre d’y être invité, le relevé prescrit accompagné des pièces justificatives, et en même temps payer l’impôt ou faire la déclaration remplaçant le paiement (art. 19 et 20).
 
-<sup>3</sup> La procédure de déclaration au sens de l’art. 20*a*, al. 1, s’effectue dans les nonante jours qui suivent l’échéance de la prestation imposable et la déclaration doit être accompagnée des pièces justificatives et d’une attestation de domicile du gagnant.[^91]
+<sup>3</sup> La procédure de déclaration au sens de l’art. 20*a*, al. 1, s’effectue dans les nonante jours qui suivent l’échéance de la prestation imposable et la déclaration doit être accompagnée des pièces justificatives et d’une attestation de domicile du gagnant.[^94]
 
-<sup>4</sup> Toute déclaration au sens de l’art. 19 de prestations d’assurances servies à des personnes physiques domiciliées en Suisse doit mentionner le numéro AVS de ces dernières.[^92]
+<sup>4</sup> Toute déclaration au sens de l’art. 19 de prestations d’assurances servies à des personnes physiques domiciliées en Suisse doit mentionner le numéro AVS de ces dernières.[^95]
 
-<sup>5</sup> Les personnes physiques domiciliées en Suisse qui ont droit à des prestations d’assurances au sens de l’art. 7 doivent communiquer leur numéro AVS à la personne soumise à l’obligation de déclarer au sens de l’art. 19. Si ce numéro n’est pas fourni, les effets légaux ou contractuels de la demeure sont suspendus pour la personne soumise à l’obligation de déclarer jusqu’à ce que cette personne l’ait reçu. L’art. 19, al. 3, est réservé.[^93]
+<sup>5</sup> Les personnes physiques domiciliées en Suisse qui ont droit à des prestations d’assurances au sens de l’art. 7 doivent communiquer leur numéro AVS à la personne soumise à l’obligation de déclarer au sens de l’art. 19. Si ce numéro n’est pas fourni, les effets légaux ou contractuels de la demeure sont suspendus pour la personne soumise à l’obligation de déclarer jusqu’à ce que cette personne l’ait reçu. L’art. 19, al. 3, est réservé.[^96]
 
 #### 2. Obligation de donner des renseignements
 
@@ -589,7 +591,7 @@ Le contribuable doit renseigner en conscience l’AFC sur tous les faits qui peu
 
 <sup>2</sup> La contestation de l’obligation de payer l’impôt anticipé ou de faire la déclaration remplaçant le paiement ne libère pas de l’obligation de donner des renseignements.
 
-<sup>3</sup> Si l’obligation de donner des renseignements est contestée, l’AFC rend une décision.[^94]
+<sup>3</sup> Si l’obligation de donner des renseignements est contestée, l’AFC rend une décision.[^97]
 
 #### 3. Contrôle
 
@@ -603,7 +605,7 @@ Le contribuable doit renseigner en conscience l’AFC sur tous les faits qui peu
 
 <sup>4</sup> Si le différend ne peut être vidé, l’AFC rend une décision.
 
-<sup>5</sup> Les constatations faites à l’occasion d’un contrôle selon l’al. 1 ou l’al. 2 auprès d’une banque ou d’une caisse d’épargne au sens de la Loi sur les banques[^95], auprès de la Banque nationale suisse ou auprès d’une centrale des lettres de gage ne doivent être utilisées que pour l’application de l’impôt anticipé. Le secret bancaire doit être respecté.[^96]
+<sup>5</sup> Les constatations faites à l’occasion d’un contrôle selon l’al. 1 ou l’al. 2 auprès d’une banque ou d’une caisse d’épargne au sens de la Loi sur les banques[^98], auprès de la Banque nationale suisse ou auprès d’une centrale des lettres de gage ne doivent être utilisées que pour l’application de l’impôt anticipé. Le secret bancaire doit être respecté.[^99]
 
 #### 4. Décisions de l’AFC
 
@@ -615,7 +617,7 @@ L’AFC rend toutes les décisions qui sont nécessaires pour la perception de l
 - b. lorsque, dans un cas déterminé, il lui est demandé, à titre provisionnel, de fixer officiellement l’assujettissement, les bases du calcul de l’impôt, la responsabilité solidaire ou l’obligation du transfert;
 - c. lorsque le contribuable ou la personne solidairement responsable ne paie pas l’impôt dû selon le relevé.
 
-#### 5. Réclamation<sup>[^97]</sup>
+#### 5. Réclamation<sup>[^100]</sup>
 
 ###### Art. 42
 
@@ -629,9 +631,9 @@ L’AFC rend toutes les décisions qui sont nécessaires pour la perception de l
 
 <sup>5</sup> La décision sur réclamation doit être motivée et indiquer la voie de recours.
 
-###### Art. 42a[^98]
+###### Art. 42a[^101]
 
-###### Art. 43[^99]
+###### Art. 43[^102]
 
 #### 6. Frais
 
@@ -651,13 +653,13 @@ L’AFC rend toutes les décisions qui sont nécessaires pour la perception de l
 
 <sup>2</sup> Si la créance fiscale n’est pas encore fixée par une décision passée en force et qu’elle soit contestée, sa collocation définitive n’a pas lieu tant qu’une décision passée en force fait défaut.
 
-##### b. Transfert des droits de recours<sup>[^100]</sup>
+##### b. Transfert des droits de recours<sup>[^103]</sup>
 
 ###### Art. 46
 
 <sup>1</sup> Si un contribuable qui n’a pas encore exécuté son obligation de mettre l’impôt à la charge du bénéficiaire est déclaré en faillite ou si, dans une poursuite engagée contre lui, la saisie est requise, ses droits de recours passent à la Confédération jusqu’à concurrence de l’impôt non encore payé.
 
-<sup>2</sup> …[^101]
+<sup>2</sup> …[^104]
 
 ##### c. Sûretés
 
@@ -671,13 +673,13 @@ L’AFC peut demander des sûretés pour les impôts, intérêts et frais, même
 - b. lorsque le débiteur de l’impôt n’a pas de domicile en Suisse, ou qu’il prend des dispositions pour abandonner son domicile en Suisse ou se faire radier du registre du commerce;
 - c. lorsque le débiteur de l’impôt est en demeure ou qu’il a été en demeure à plusieurs reprises pour le paiement.
 
-<sup>2</sup> La demande de sûretés doit indiquer le motif juridique de la garantie, le montant à garantir, ainsi que l’office qui reçoit les sûretés. Si la demande de sûretés se fonde sur l’al. 1, let. a ou b, elle vaut ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^102]; l’opposition à l’ordonnance de séquestre est exclue.[^103]
+<sup>2</sup> La demande de sûretés doit indiquer le motif juridique de la garantie, le montant à garantir, ainsi que l’office qui reçoit les sûretés. Si la demande de sûretés se fonde sur l’al. 1, let. a ou b, elle vaut ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^105]; l’opposition à l’ordonnance de séquestre est exclue.[^106]
 
-<sup>3</sup> Les demandes de sûretés de l’AFC peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.[^104]
+<sup>3</sup> Les demandes de sûretés de l’AFC peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.[^107]
 
-<sup>4</sup> Le recours contre de telles décisions n’a pas d’effet suspensif.[^105]
+<sup>4</sup> Le recours contre de telles décisions n’a pas d’effet suspensif.[^108]
 
-<sup>5</sup> …[^106]
+<sup>5</sup> …[^109]
 
 ### II. Remboursement de l’impôt
 
@@ -776,7 +778,7 @@ Les cantons peuvent, dans leurs dispositions d’exécution, prescrire que la pr
 
 ##### e. Recours au Tribunal fédéral
 
-###### Art. 56[^107]
+###### Art. 56[^110]
 
 La décision de la commission cantonale de recours peut faire l’objet d’un recours devant le Tribunal fédéral.
 
@@ -804,25 +806,25 @@ La décision de la commission cantonale de recours peut faire l’objet d’un r
 
 <sup>3</sup> La réduction provisoire devient caduque si la décision sur recours dénie l’obligation de restituer; si elle l’admet en totalité ou en partie, la réduction devient définitive dans la même mesure.
 
-<sup>4</sup> Lorsque, sans le consentement de l’AFC, l’office cantonal de l’impôt anticipé ne demande pas la restitution, ou lorsque, dans sa décision entrée en force, il ne l’a pas demandée pour la totalité du montant, la réduction provisoire devient définitive, à moins que le canton n’intente une action devant le Tribunal fédéral dans les neuf mois qui suivent sa notification (art. 120 de la loi du 17 juin 2005 sur le Tribunal fédéral[^108]).[^109]
+<sup>4</sup> Lorsque, sans le consentement de l’AFC, l’office cantonal de l’impôt anticipé ne demande pas la restitution, ou lorsque, dans sa décision entrée en force, il ne l’a pas demandée pour la totalité du montant, la réduction provisoire devient définitive, à moins que le canton n’intente une action devant le Tribunal fédéral dans les neuf mois qui suivent sa notification (art. 120 de la loi du 17 juin 2005 sur le Tribunal fédéral[^111]).[^112]
 
-<sup>5</sup> La décision de restitution rendue par l’office cantonal de l’impôt anticipé ou la commission cantonale de recours est assimilée à un jugement exécutoire au sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^110].
+<sup>5</sup> La décision de restitution rendue par l’office cantonal de l’impôt anticipé ou la commission cantonale de recours est assimilée à un jugement exécutoire au sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^113].
 
-## D. Revision et interprétation de décisions<sup>[^111]</sup>
+## D. Revision et interprétation de décisions<sup>[^114]</sup>
 
 ###### Art. 59
 
-<sup>1</sup> Les art. 66 à 69 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^112] sont applicables par analogie à la revision et à l’interprétation des décisions de l’AFC et des autorités cantonales.[^113]
+<sup>1</sup> Les art. 66 à 69 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^115] sont applicables par analogie à la revision et à l’interprétation des décisions de l’AFC et des autorités cantonales.[^116]
 
-<sup>2</sup> …[^114]
+<sup>2</sup> …[^117]
 
-<sup>3</sup> …[^115]
+<sup>3</sup> …[^118]
 
-## E. Rectification des relevés cantonaux<sup>[^116]</sup>
+## E. Rectification des relevés cantonaux<sup>[^119]</sup>
 
 ###### Art. 60
 
-<sup>1</sup> Les erreurs de calcul et d’écriture dans les relevés des cantons selon l’art. 57 peuvent être corrigées dans les trois ans depuis l’envoi du relevé.[^117]
+<sup>1</sup> Les erreurs de calcul et d’écriture dans les relevés des cantons selon l’art. 57 peuvent être corrigées dans les trois ans depuis l’envoi du relevé.[^120]
 
 <sup>2</sup> Si le différend ne peut être vidé, l’autorité compétente rend une décision qui peut être attaquée par la voie de la réclamation et du recours.
 
@@ -832,7 +834,7 @@ La décision de la commission cantonale de recours peut faire l’objet d’un r
 
 ### I. Soustraction d’impôt
 
-###### Art. 61[^118]
+###### Art. 61[^121]
 
 Celui qui, intentionnellement ou par négligence, à son propre avantage ou à celui d’un tiers:
 
@@ -840,7 +842,7 @@ Celui qui, intentionnellement ou par négligence, à son propre avantage ou à c
 - b. ne satisfait pas à l’obligation de déclarer une prestation imposable (art. 19 et 20) ou fait une fausse déclaration;
 - c. obtient un remboursement injustifié de l’impôt anticipé, ou quelque autre avantage fiscal illicite,
 
-encourt, pour soustraction d’impôt, une amende jusqu’à concurrence de 30 000 francs ou, s’il en résulte un montant supérieur, jusqu’au triple de l’impôt soustrait, à moins que l’art. 14 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^119] ne soit applicable.
+encourt, pour soustraction d’impôt, une amende jusqu’à concurrence de 30 000 francs ou, s’il en résulte un montant supérieur, jusqu’au triple de l’impôt soustrait, à moins que l’art. 14 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^122] ne soit applicable.
 
 ### II. Mise en péril de l’impôt
 
@@ -853,14 +855,14 @@ Celui qui, intentionnellement ou par négligence, aura mis en péril l’exécut
 - a. en ne satisfaisant pas, dans la procédure de perception de l’impôt, à l’obligation de s’annoncer comme contribuable, de remettre des déclarations, états et relevés, de donner des renseignements et de produire des livres et pièces justificatives;
 - b. en remettant, comme contribuable ou à la place du contribuable, une attestation inexacte sur la déduction de l’impôt (art. 14, al. 2);
 - c. en donnant des indications inexactes ou en celant des faits importants dans un état ou relevé, dans une déclaration ou un affidavit (art. 11), dans une demande de remboursement, de remise ou d’exonération d’impôt, ou en présentant des pièces justificatives inexactes à l’appui de faits importants;
-- d.[^120] en donnant des renseignements inexacts en qualité de contribuable, de requérant ou de tiers astreint à donner des renseignements;
+- d.[^123] en donnant des renseignements inexacts en qualité de contribuable, de requérant ou de tiers astreint à donner des renseignements;
 - e. en faisant valoir un droit au remboursement qui ne lui appartient pas ou qui a déjà été satisfait;
 - f. en contrevenant à l’obligation de tenir régulièrement et de conserver des livres, registres et pièces justificatives, ou
 - g. en rendant plus difficile, en empêchant ou en rendant impossible l’exécution régulière d’un examen des livres ou d’autres contrôles officiels,
 
-encourt une amende pouvant aller jusqu’à 20 000 francs, à moins que l’une des dispositions pénales des art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^121] ne soit applicable.[^122]
+encourt une amende pouvant aller jusqu’à 20 000 francs, à moins que l’une des dispositions pénales des art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^124] ne soit applicable.[^125]
 
-<sup>2</sup> Lorsqu’il s’agit d’une infraction au sens de l’al. 1, let. g, la poursuite pénale selon l’art. 285 du code pénal suisse[^123] est réservée.
+<sup>2</sup> Lorsqu’il s’agit d’une infraction au sens de l’al. 1, let. g, la poursuite pénale selon l’art. 285 du code pénal suisse[^126] est réservée.
 
 ### III. Violation de l’obligation du transfert
 
@@ -879,17 +881,17 @@ Est puni d’une amende de 5000 francs au plus quiconque:
 - a. n’observe pas une condition de laquelle dépend une autorisation particulière;
 - b. contrevient à une prescription de la présente loi ou d’une ordonnance d’exécution, aux instructions générales arrêtées sur la base de telles prescriptions, ou à une décision à lui signifiée sous la menace de la peine prévue au présent article;
 - c. ne respecte pas les délais prévus pour les actes mentionnés à l’art. 20, al. 3, fixés dans les dispositions d’exécution qui s’y rapportent;
-- d. ne respecte pas le délai visé à l’art. 20*a*, al. 2.[^124]
+- d. ne respecte pas le délai visé à l’art. 20*a*, al. 2.[^127]
 
-<sup>2</sup> L’infraction par négligence est également punissable.[^125]
+<sup>2</sup> L’infraction par négligence est également punissable.[^128]
 
-###### Art. 65 et 66[^126]
+###### Art. 65 et 66[^129]
 
-## B. Rapport avec la loi sur le droit pénal administratif; particularités pour les infractions dans la procédure cantonale<sup>[^127]</sup>
+## B. Rapport avec la loi sur le droit pénal administratif; particularités pour les infractions dans la procédure cantonale<sup>[^130]</sup>
 
 ###### Art. 67
 
-<sup>1</sup> La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^128] est applicable; l’AFC est l’autorité administrative compétente pour poursuivre et juger.[^129]
+<sup>1</sup> La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^131] est applicable; l’AFC est l’autorité administrative compétente pour poursuivre et juger.[^132]
 
 <sup>2</sup> Si l’infraction a été commise dans une procédure ouverte devant une autorité cantonale, cette dernière est tenue de dénoncer l’infraction à l’AFC.
 
@@ -901,7 +903,7 @@ Est puni d’une amende de 5000 francs au plus quiconque:
 
 ###### Art. 68
 
-…[^130]
+…[^133]
 
 ## B. Droit transitoire
 
@@ -911,27 +913,27 @@ Est puni d’une amende de 5000 francs au plus quiconque:
 
 <sup>1</sup> Les porteurs, domiciliés à l’étranger, d’obligations émises avant le 10 octobre 1921 par une collectivité de droit public suisse, avec la promesse que les intérêts en seront versés sans aucune déduction d’impôt, ont droit au remboursement de l’impôt anticipé déduit de ces intérêts.
 
-<sup>2</sup> … [^131]
+<sup>2</sup> … [^134]
 
 ### II. …
 
-###### Art. 70[^132]
+###### Art. 70[^135]
 
-### III. Disposition transitoire relative à la modification du 10 octobre 1997<sup>[^133]</sup>
+### III. Disposition transitoire relative à la modification du 10 octobre 1997<sup>[^136]</sup>
 
-###### Art. 70a[^134]
+###### Art. 70a[^137]
 
 Les art. 4*a*, 12, al. 1<sup>bis</sup> et 16, al. 2, sont aussi applicables aux faits qui se sont produits avant l’entrée en vigueur de ces dispositions, sous réserve de prescription ou d’une imposition définitive.
 
-### IV. Disposition transitoire relative à la modification du 15 décembre 2000[^135]
+### IV. Disposition transitoire relative à la modification du 15 décembre 2000[^138]
 
-###### Art. 70b[^136]
+###### Art. 70b[^139]
 
 Les personnes physiques doivent faire valoir leur demande en remboursement de l’impôt anticipé sur les prestations imposables échues avant le l<sup>er</sup> janvier 2001 auprès des autorités fiscales du canton où elles étaient domiciliées au début de l’année civile suivant l’échéance de la prestation imposable.
 
 ### V. Dispositions transitoires de la modification du 30 septembre 2016
 
-###### Art. 70c[^137]
+###### Art. 70c[^140]
 
 <sup>1</sup> Les art. 16, al. 2<sup>bis</sup>, et 20 sont aussi applicables aux faits qui se sont produits avant l’entrée en vigueur de la modification du 30 septembre 2016, à moins que les créances fiscales ou les créances d’intérêts moratoires ne soient prescrites ou qu’elles ne soient entrées en force avant le 1<sup>er</sup> janvier 2011.
 
@@ -941,7 +943,7 @@ Les personnes physiques doivent faire valoir leur demande en remboursement de l�
 
 ### VI. Disposition transitoire relative à la modification du 28 septembre 2018
 
-###### Art. 70d[^138]
+###### Art. 70d[^141]
 
 L’art. 23, al. 2, s’applique aux prétentions nées à partir du 1<sup>er</sup> janvier 2014 pour autant que le droit au remboursement de l’impôt anticipé n’ait pas encore fait l’objet d’une décision entrée en force.
 
@@ -955,7 +957,7 @@ L’art. 23, al. 2, s’applique aux prétentions nées à partir du 1<sup>er</s
 
 <sup>3</sup> Si le droit sur les coupons de titres étrangers a été acquitté par un paiement global unique, aucun montant proportionnel n’est remboursé pour les coupons échus après l’entrée en vigueur de la présente loi.
 
-<sup>4</sup> Les coupons au sens de la loi fédérale du 25 juin 1921 concernant le droit de timbre sur les coupons[^139] et les documents qui leur sont assimilés d’après la législation fédérale sur les droits de timbre ne peuvent être frappés par les cantons d’un droit de timbre ou d’enregistrement.
+<sup>4</sup> Les coupons au sens de la loi fédérale du 25 juin 1921 concernant le droit de timbre sur les coupons[^142] et les documents qui leur sont assimilés d’après la législation fédérale sur les droits de timbre ne peuvent être frappés par les cantons d’un droit de timbre ou d’enregistrement.
 
 ## D. Abrogation du droit ancien
 
@@ -965,11 +967,11 @@ L’art. 23, al. 2, s’applique aux prétentions nées à partir du 1<sup>er</s
 
 Sont abrogés, dès l’entrée en vigueur de la présente loi:
 
-- a. l’arrêté du Conseil fédéral du 1<sup>er</sup> septembre 1943 instituant un impôt anticipé[^140];
-- b. l’arrêté du Conseil fédéral du 13 février 1945 tendant à garantir les droits du fisc en matière d’assurances[^141];
-- c. les art. 34 à 40 et 48 de l’arrêté fédéral du 22 décembre 1938 assurant l’application du régime transitoire des finances fédérales[^142].
+- a. l’arrêté du Conseil fédéral du 1<sup>er</sup> septembre 1943 instituant un impôt anticipé[^143];
+- b. l’arrêté du Conseil fédéral du 13 février 1945 tendant à garantir les droits du fisc en matière d’assurances[^144];
+- c. les art. 34 à 40 et 48 de l’arrêté fédéral du 22 décembre 1938 assurant l’application du régime transitoire des finances fédérales[^145].
 
-<sup>2</sup> Les art. 35 à 40 et 48 de l’arrêté fédéral du 22 décembre 1938 assurant l’application du régime transitoire des finances fédérales[^143] restent applicables à tous les faits qui se sont produits pendant la durée de validité de ces dispositions.
+<sup>2</sup> Les art. 35 à 40 et 48 de l’arrêté fédéral du 22 décembre 1938 assurant l’application du régime transitoire des finances fédérales[^146] restent applicables à tous les faits qui se sont produits pendant la durée de validité de ces dispositions.
 
 ## E. Exécution
 
@@ -985,7 +987,7 @@ Sont abrogés, dès l’entrée en vigueur de la présente loi:
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1967[^144]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1967[^147]
 
 [^1]: Abréviation introduite par le ch. I 4 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669; FF 1997 II 1058).
 [^2]: [RS 1 3; RO 1958 371; 1985 1026]. Aux disp. mentionnées correspondent actuellement les art. 132, al. 2, et 134 de la Cst. du 18 avr. 1999 (RS 101).
@@ -1052,82 +1054,85 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1967[^144]
 [^63]: Nouvelle teneur selon le ch. I 4 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669; FF 1997 II 1058).
 [^64]: Introduite par le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 433; FF 2018 2379).
 [^65]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 15 fév. 2017 (RO 2017 497; FF 2015 4879 4913).
-[^66]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 15 fév. 2017 (RO 2017 497; FF 2015 4879 4913).
-[^67]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 433; FF 2018 2379).
-[^68]: Introduit par le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 433; FF 2018 2379).
-[^69]: RS 642.11
-[^70]: Nouvelle teneur selon l’annexe ch. II 7 de la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
-[^71]: Nouvelle teneur selon l’annexe ch. II 7 de la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
+[^66]: Nouvelle teneur selon le ch. I 3 de la LF du 17 juin 2022 sur l’imposition des rentes viagères et des formes de prévoyance similaires, en vigueur depuis le 1er janv. 2025 (RO 2023 38; FF 2021 3028).
+[^67]: RS 221.229.1
+[^68]: Introduit par le ch. I 3 de la LF du 17 juin 2022 sur l’imposition des rentes viagères et des formes de prévoyance similaires, en vigueur depuis le 1er janv. 2025 (RO 2023 38; FF 2021 3028).
+[^69]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 15 fév. 2017 (RO 2017 497; FF 2015 4879 4913).
+[^70]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 433; FF 2018 2379).
+[^71]: Introduit par le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 433; FF 2018 2379).
 [^72]: RS 642.11
-[^73]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 433; FF 2018 2379).
-[^74]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2741; FF 2000 576 4535). Cette mod. s’applique au remboursement de l’impôt anticipé sur les prestations imposables échues après le 31 déc. 2000 (ch. II de ladite mod.).
-[^75]: Nouvelle teneur selon l’annexe ch. II 8 de la L du 23 juin 2006 sur les placements collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
-[^76]: RS 951.31
-[^77]: Nouvelle teneur selon l’annexe ch. II 8 de la L du 23 juin 2006 sur les placements collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
-[^78]: RS 951.31
-[^79]: RS 192.12
-[^80]: Nouvelle teneur selon l’annexe ch. II 9 de la L du 22 juin 2007 sur l’État hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
-[^81]: Nouvelle teneur selon le ch. I 3 de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 2397; FF 2011 3381).
-[^82]: Abrogé par le ch. I 3 de la LF du 22 mars 2013 sur la mise à jour formelle du calcul dans le temps de l’impôt direct dû par les personnes physiques, avec effet au 1er janv. 2014 (RO 2013 2397; FF 2011 3381).
-[^83]: Nouvelle teneur selon le ch. I 3 de la LF du 15 déc. 2000 sur la coordination et la simplification des procédures de taxation des impôts directs dans les rapports intercantonaux, en vigueur depuis le 1er janv. 2001 (RO 2001 1050; FF 2000 3587).
-[^84]: Introduit par le ch. I 5 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^85]: Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
-[^86]: Introduit par le ch. I 5 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2024 (RO 2021 673; FF 2020 4579).
-[^87]: [RS 3 521; RO 1948 473 art. 86; 1955 893 art. 118; 1959 931; 1969 757 art. 80 let. b, 787; 1977 237 ch. II 3, 862 art. 52 ch. 2, 1323 ch. III; 1978 688 art. 88 ch. 3, 1450; 1979 42; 1980 31 ch. IV, 1718 art. 52 ch. 2, 1819 art. 12 al. 1; 1982 1676 annexe ch. 13; 1983 1886 art. 36 ch. 1; 1986 926 art. 59 ch. 1; 1987 226 ch. II 1, 1665 ch. II; 1988 1776 annexe ch. II 1; 1989 504 art. 33 let. a; 1990 938 ch. III al. 5; 1992 288; 1993 274 art. 75 ch. 1, 1945 annexe ch. 1; 1995 1227 annexe ch. 3, 4093 annexe ch. 4; 1996 508 art. 36, 750 art. 17, 1445 annexe ch. 2, 1498 annexe ch. 2; 1997 1155 annexe ch. 6, 2465 app. ch. 5; 1998 2847 annexe ch. 3, 3033 annexe ch. 2; 1999 1118 annexe ch. 1, 3071 ch. I 2; 2000 273 annexe ch. 6, 416 ch. I 2, 505 ch. I 1, 2355 annexe ch. 1, 2719; 2001 114 ch. I, 4 894 art. 40 ch. 3, 1029 art. 11 al. 2; 2002 863 art. 35, 1904 art. 36 ch. 1, 2767 ch. II 3988 annexe ch. 1; 2003 2133 annexe ch. 7, 3543 annexe ch. II 4 let. a, 4557 annexe ch. II 1; 2004 1985 annexe ch. II 1, 4719 annexe ch. II 1; 2005 5685 annexe ch. 7; 2006 2003 ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la LF du 17 juin 2005 sur le TF (RS 173.110).
-[^88]: Introduit par le ch. VI 2 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381)
-[^89]: Phrase sans objet (RO 2021 673 ch. II; FF 2020 4579).
-[^90]: Nouvelle dénomination selon l’art. 1 de l’ACF du 23 avr. 1980 concernant l’adaptation des dispositions du droit fédéral aux nouvelles dénominations des départements et des offices (non publié). Il a été tenu compte de cette mod. dans tout le texte.
-[^91]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 433; FF 2018 2379).
-[^92]: Introduit par le ch. I 5 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er fév. 2023 (RO 2021 673; FF 2020 4579).
-[^93]: Introduit par le ch. I 5 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er sept. 2022 (RO 2021 673; FF 2020 4579).
-[^94]: Nouvelle teneur selon l’annexe ch. 60 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^95]: RS 952.0
-[^96]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 433; FF 2018 2379).
+[^73]: Nouvelle teneur selon l’annexe ch. II 7 de la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
+[^74]: Nouvelle teneur selon l’annexe ch. II 7 de la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
+[^75]: RS 642.11
+[^76]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 433; FF 2018 2379).
+[^77]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2741; FF 2000 576 4535). Cette mod. s’applique au remboursement de l’impôt anticipé sur les prestations imposables échues après le 31 déc. 2000 (ch. II de ladite mod.).
+[^78]: Nouvelle teneur selon l’annexe ch. II 8 de la L du 23 juin 2006 sur les placements collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
+[^79]: RS 951.31
+[^80]: Nouvelle teneur selon l’annexe ch. II 8 de la L du 23 juin 2006 sur les placements collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
+[^81]: RS 951.31
+[^82]: RS 192.12
+[^83]: Nouvelle teneur selon l’annexe ch. II 9 de la L du 22 juin 2007 sur l’État hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
+[^84]: Nouvelle teneur selon le ch. I 3 de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 2397; FF 2011 3381).
+[^85]: Abrogé par le ch. I 3 de la LF du 22 mars 2013 sur la mise à jour formelle du calcul dans le temps de l’impôt direct dû par les personnes physiques, avec effet au 1er janv. 2014 (RO 2013 2397; FF 2011 3381).
+[^86]: Nouvelle teneur selon le ch. I 3 de la LF du 15 déc. 2000 sur la coordination et la simplification des procédures de taxation des impôts directs dans les rapports intercantonaux, en vigueur depuis le 1er janv. 2001 (RO 2001 1050; FF 2000 3587).
+[^87]: Introduit par le ch. I 5 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^88]: Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
+[^89]: Introduit par le ch. I 5 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2024 (RO 2021 673; FF 2020 4579).
+[^90]: [RS 3 521; RO 1948 473 art. 86; 1955 893 art. 118; 1959 931; 1969 757 art. 80 let. b, 787; 1977 237 ch. II 3, 862 art. 52 ch. 2, 1323 ch. III; 1978 688 art. 88 ch. 3, 1450; 1979 42; 1980 31 ch. IV, 1718 art. 52 ch. 2, 1819 art. 12 al. 1; 1982 1676 annexe ch. 13; 1983 1886 art. 36 ch. 1; 1986 926 art. 59 ch. 1; 1987 226 ch. II 1, 1665 ch. II; 1988 1776 annexe ch. II 1; 1989 504 art. 33 let. a; 1990 938 ch. III al. 5; 1992 288; 1993 274 art. 75 ch. 1, 1945 annexe ch. 1; 1995 1227 annexe ch. 3, 4093 annexe ch. 4; 1996 508 art. 36, 750 art. 17, 1445 annexe ch. 2, 1498 annexe ch. 2; 1997 1155 annexe ch. 6, 2465 app. ch. 5; 1998 2847 annexe ch. 3, 3033 annexe ch. 2; 1999 1118 annexe ch. 1, 3071 ch. I 2; 2000 273 annexe ch. 6, 416 ch. I 2, 505 ch. I 1, 2355 annexe ch. 1, 2719; 2001 114 ch. I, 4 894 art. 40 ch. 3, 1029 art. 11 al. 2; 2002 863 art. 35, 1904 art. 36 ch. 1, 2767 ch. II 3988 annexe ch. 1; 2003 2133 annexe ch. 7, 3543 annexe ch. II 4 let. a, 4557 annexe ch. II 1; 2004 1985 annexe ch. II 1, 4719 annexe ch. II 1; 2005 5685 annexe ch. 7; 2006 2003 ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la LF du 17 juin 2005 sur le TF (RS 173.110).
+[^91]: Introduit par le ch. VI 2 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381)
+[^92]: Phrase sans objet (RO 2021 673 ch. II; FF 2020 4579).
+[^93]: Nouvelle dénomination selon l’art. 1 de l’ACF du 23 avr. 1980 concernant l’adaptation des dispositions du droit fédéral aux nouvelles dénominations des départements et des offices (non publié). Il a été tenu compte de cette mod. dans tout le texte.
+[^94]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 433; FF 2018 2379).
+[^95]: Introduit par le ch. I 5 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er fév. 2023 (RO 2021 673; FF 2020 4579).
+[^96]: Introduit par le ch. I 5 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er sept. 2022 (RO 2021 673; FF 2020 4579).
 [^97]: Nouvelle teneur selon l’annexe ch. 60 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^98]: Introduit par l’annexe ch. 28 de la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461). Abrogé par l’annexe ch. 60 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^99]: Abrogé par l’annexe ch. 60 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^100]: Nouvelle teneur selon l’annexe ch. 12 de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^101]: Abrogé par l’annexe ch. 12 de la LF du 16 déc. 1994, avec effet au 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^102]: RS 281.1
+[^98]: RS 952.0
+[^99]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 433; FF 2018 2379).
+[^100]: Nouvelle teneur selon l’annexe ch. 60 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^101]: Introduit par l’annexe ch. 28 de la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461). Abrogé par l’annexe ch. 60 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^102]: Abrogé par l’annexe ch. 60 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^103]: Nouvelle teneur selon l’annexe ch. 12 de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^104]: Nouvelle teneur selon l’annexe ch. 60 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^105]: Introduit par l’annexe ch. 28 de la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461). Nouvelle teneur selon l’annexe ch. 60 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^106]: Introduit par l’annexe ch. 28 de la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461). Abrogé par l’annexe ch. 60 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^104]: Abrogé par l’annexe ch. 12 de la LF du 16 déc. 1994, avec effet au 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^105]: RS 281.1
+[^106]: Nouvelle teneur selon l’annexe ch. 12 de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^107]: Nouvelle teneur selon l’annexe ch. 60 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^108]: RS 173.110
-[^109]: Nouvelle teneur selon l’annexe ch. 60 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^110]: RS 281.1
-[^111]: Nouvelle teneur selon l’art. 52 de la LF du 27 juin 1973 sur les droits de timbre, en vigueur depuis le 1er juil. 1974 (RO 1974 11; FF 1972 II 1275).
-[^112]: RS 172.021
-[^113]: Nouvelle teneur selon l’art. 52 de la LF du 27 juin 1973 sur les droits de timbre, en vigueur depuis le 1er juil. 1974 (RO 1974 11; FF 1972 II 1275).
-[^114]: Abrogé par l’art. 52 de la LF du 27 juin 1973 sur les droits de timbre, avec effet au 1er juil. 1974 (RO 1974 11; FF 1972 II 1275).
-[^115]: Abrogé par l’annexe ch. 60 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^108]: Introduit par l’annexe ch. 28 de la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461). Nouvelle teneur selon l’annexe ch. 60 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^109]: Introduit par l’annexe ch. 28 de la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461). Abrogé par l’annexe ch. 60 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^110]: Nouvelle teneur selon l’annexe ch. 60 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^111]: RS 173.110
+[^112]: Nouvelle teneur selon l’annexe ch. 60 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^113]: RS 281.1
+[^114]: Nouvelle teneur selon l’art. 52 de la LF du 27 juin 1973 sur les droits de timbre, en vigueur depuis le 1er juil. 1974 (RO 1974 11; FF 1972 II 1275).
+[^115]: RS 172.021
 [^116]: Nouvelle teneur selon l’art. 52 de la LF du 27 juin 1973 sur les droits de timbre, en vigueur depuis le 1er juil. 1974 (RO 1974 11; FF 1972 II 1275).
-[^117]: Nouvelle teneur selon l’art. 52 de la LF du 27 juin 1973 sur les droits de timbre, en vigueur depuis le 1er juil. 1974 (RO 1974 11; FF 1972 II 1275).
-[^118]: Nouvelle teneur selon l’annexe ch. 10 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-[^119]: RS 313.0
-[^120]: Nouvelle teneur selon l’annexe ch. 10 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-[^121]: RS 313.0
-[^122]: Nouvelle teneur de la dernière phrase selon l’annexe ch. 10 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-[^123]: RS 311.0
-[^124]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 433; FF 2018 2379).
-[^125]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 433; FF 2018 2379).
-[^126]: Abrogés par l’annexe ch. 10 du DPA, avec effet au 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-[^127]: Nouvelle teneur selon l’annexe ch. 10 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-[^128]: RS 313.0
-[^129]: Nouvelle teneur selon l’annexe ch. 10 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-[^130]: Les mod. peuvent être consultées au RO 1966 385.
-[^131]: Abrogé par l’annexe ch. II 8 de la L du 23 juin 2006 sur les placements collectifs, avec effet au 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
-[^132]: Abrogé par l’annexe ch. II 8 de la L du 23 juin 2006 sur les placements collectifs, avec effet au 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
-[^133]: RO 1998 669
-[^134]: Introduit par le ch. I 4 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669; FF 1997 II 1058).
-[^135]: RO 2001 1050
-[^136]: Introduit par le ch. I 3 de la LF du 15 déc. 2000 sur la coordination et la simplification des procédures de taxation des impôts directs dans les rapports intercantonaux, en vigueur depuis le 1er janv. 2001 (RO 2001 1050; FF 2000 3587).
-[^137]: Introduite par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 15 fév. 2017 (RO 2017 497; FF 2015 4879 4913).
-[^138]: Introduit par le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 433; FF 2018 2379).
-[^139]: [RS 6 129]
-[^140]: [RS 6 329, 1 3 disp. trans. art. 8 al. 1 let. b, dans la teneur du 11 mai 1958; RO 1958 371; RO 1949 II 1913 art. 1 let. B. ch 1 let. d; 1950 II 1507 art. 2 ad art. 2; 1954 1347 art. 2]
-[^141]: [RS 6 347; RO 1949 II 1913 art. 1 let. B ch. 1 let. e; 1950 II 1507 art. 2 ad art. 2; 1954 1347 art. 2]
-[^142]: [RS 6 39 50; RO 1949 II 1913 art. 1 let. A; 1950 II 1507 art. 2 ad art. 1; 1954 1347 art. 2]
-[^143]: [RS 6 39 50; RO 1949 II 1913 art. 1 let. A; 1950 II 1507 art. 2 ad art. 1; 1954 1347 art. 2]
-[^144]: ACF du 28 janv. 1966
+[^117]: Abrogé par l’art. 52 de la LF du 27 juin 1973 sur les droits de timbre, avec effet au 1er juil. 1974 (RO 1974 11; FF 1972 II 1275).
+[^118]: Abrogé par l’annexe ch. 60 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^119]: Nouvelle teneur selon l’art. 52 de la LF du 27 juin 1973 sur les droits de timbre, en vigueur depuis le 1er juil. 1974 (RO 1974 11; FF 1972 II 1275).
+[^120]: Nouvelle teneur selon l’art. 52 de la LF du 27 juin 1973 sur les droits de timbre, en vigueur depuis le 1er juil. 1974 (RO 1974 11; FF 1972 II 1275).
+[^121]: Nouvelle teneur selon l’annexe ch. 10 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^122]: RS 313.0
+[^123]: Nouvelle teneur selon l’annexe ch. 10 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^124]: RS 313.0
+[^125]: Nouvelle teneur de la dernière phrase selon l’annexe ch. 10 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^126]: RS 311.0
+[^127]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 433; FF 2018 2379).
+[^128]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 433; FF 2018 2379).
+[^129]: Abrogés par l’annexe ch. 10 du DPA, avec effet au 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^130]: Nouvelle teneur selon l’annexe ch. 10 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^131]: RS 313.0
+[^132]: Nouvelle teneur selon l’annexe ch. 10 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^133]: Les mod. peuvent être consultées au RO 1966 385.
+[^134]: Abrogé par l’annexe ch. II 8 de la L du 23 juin 2006 sur les placements collectifs, avec effet au 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
+[^135]: Abrogé par l’annexe ch. II 8 de la L du 23 juin 2006 sur les placements collectifs, avec effet au 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
+[^136]: RO 1998 669
+[^137]: Introduit par le ch. I 4 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669; FF 1997 II 1058).
+[^138]: RO 2001 1050
+[^139]: Introduit par le ch. I 3 de la LF du 15 déc. 2000 sur la coordination et la simplification des procédures de taxation des impôts directs dans les rapports intercantonaux, en vigueur depuis le 1er janv. 2001 (RO 2001 1050; FF 2000 3587).
+[^140]: Introduite par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 15 fév. 2017 (RO 2017 497; FF 2015 4879 4913).
+[^141]: Introduit par le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 433; FF 2018 2379).
+[^142]: [RS 6 129]
+[^143]: [RS 6 329, 1 3 disp. trans. art. 8 al. 1 let. b, dans la teneur du 11 mai 1958; RO 1958 371; RO 1949 II 1913 art. 1 let. B. ch 1 let. d; 1950 II 1507 art. 2 ad art. 2; 1954 1347 art. 2]
+[^144]: [RS 6 347; RO 1949 II 1913 art. 1 let. B ch. 1 let. e; 1950 II 1507 art. 2 ad art. 2; 1954 1347 art. 2]
+[^145]: [RS 6 39 50; RO 1949 II 1913 art. 1 let. A; 1950 II 1507 art. 2 ad art. 1; 1954 1347 art. 2]
+[^146]: [RS 6 39 50; RO 1949 II 1913 art. 1 let. A; 1950 II 1507 art. 2 ad art. 1; 1954 1347 art. 2]
+[^147]: ACF du 28 janv. 1966
