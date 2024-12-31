@@ -4,8 +4,8 @@ sr: "0.916.051.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/874"
 title: "Accordo del 28 settembre 2020 tra la Svizzera e il Liechtenstein relativo al disciplinamento della partecipazione del Liechtenstein alle misure di sostegno del mercato e dei prezzi della politica agricola svizzera (con all.)"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/874/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2020-874-20230101-it-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/874/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2020-874-20250101-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo<br>tra la Svizzera e il Liechtenstein relativo al disciplinamento della 
 
 Concluso il 28 settembre 2020<br>Entrato retroattivamente in vigore il 1° gennaio 2020
 
-(Stato 1° gennaio 2023)
+(Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero <br>e <br>il Governo del Principato del Liechtenstein,
 
@@ -181,7 +181,7 @@ Fatto a Berna, il 28 settembre 2020, in due esemplari originali in lingua tedesc
 
 Appendice
 
-Atti normativi federali che costituiscono la base giuridica per includere i produttori, i trasformatori e i commercianti liechtensteinensi nelle misure della politica agricola svizzera. [^4]
+# Atti normativi federali che costituiscono la base giuridica per includere i produttori, i trasformatori e i commercianti liechtensteinensi nelle misure della politica agricola svizzera. [^4]
 
 Allegato 1
 
@@ -298,7 +298,7 @@ Il pagamento di eventuali contributi ai richiedenti liechtensteinensi può esser
 [^1]: RS 0.631.112.514
 [^2]: LF del 29 apr. 1998 sull’agricoltura (Legge sull’agricoltura, LAgr – RS 910.1).
 [^3]: [RU 2004 905 903, 2011 6541, 2019 1041]
-[^4]: Il contenuto della presente appendice non è pubblicato nella RU. Può essere consultata sul sito Internet www.gesetz.li: LR-Nr. 0.631.112.3.
+[^4]: L’appendice non è pubblicata nella RU. Può essere consultata sul sito Internet www.gesetze.li: LR‑Nr 0631.112.3.
 [^5]: Dal 2021; nel 2020 i supplementi per il latte commerciale e per i cereali sono contabilizzati sul conto 805.367.00 «Indennità mercato agricolo comune con la Svizzera».
 [^6]: O del 25 giu. 2008 sul sostegno del prezzo del latte (RS 916.350.2).
 [^7]: O del 23 ottobre 2013 sui contributi per singole colture (RS 910.17).

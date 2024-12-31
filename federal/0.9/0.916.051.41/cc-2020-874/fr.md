@@ -4,8 +4,8 @@ sr: "0.916.051.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/874"
 title: "Arrangement du 28 septembre 2020 entre la Suisse et le Liechtenstein concernant les modalités de la participation du Liechtenstein aux mesures de soutien du marché et des prix prises dans le cadre de la politique agricole suisse (avec annexes)"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/874/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-874-20230101-fr-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/874/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-874-20250101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Conclu le 28 septembre 2020
 
 Entré en vigueur avec effet rétroactif le 1<sup>er</sup> janvier 2020
 
-(État le 1<sup>er</sup> janvier 2023)
+(État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse <br>et <br>le Gouvernement de la Principauté de Liechtenstein,
 
@@ -183,7 +183,7 @@ Fait à Berne, le 28 septembre 2020, en deux exemplaires originaux rédigés en 
 
 Appendice
 
-Prescriptions fédérales, sur lesquelles se fonde l’association des producteurs, trans-formateurs et commerçants liechtensteinois aux mesures de la politique agricole suisse.[^4]
+# Prescriptions fédérales, sur lesquelles se fonde l’association des producteurs, transformateurs et commerçants liechtensteinois aux mesures de la politique agricole suisse[^4]
 
 Annexe 1
 
