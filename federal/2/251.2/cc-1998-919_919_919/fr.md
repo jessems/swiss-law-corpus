@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/919_919_919"
 title: "Ordonnance du 25 février 1998 relative aux émoluments prévus par la loi sur les cartels (Ordonnance sur les émoluments LCart, OEmol-LCart)"
 short: "OEmol-LCart"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/919_919_919/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-919_919_919-20130101-fr-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/919_919_919/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-919_919_919-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Ordonnance<br>relative aux émoluments prévus par la loi sur les cartels<br>(Ordonnance sur les émoluments LCart, OEmol-LCart)[^1]
 
-du 25 février 1998 (État le 1<sup>er</sup> janvier 2013)
+du 25 février 1998 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -63,7 +63,7 @@ N’ont en outre pas à verser d’émoluments:
 
 <sup>2</sup> Il varie entre 100 et 400 francs l’heure. Le montant est fixé notamment en fonction de l’urgence de l’affaire et de la classe de salaire de l’employé qui effectue la prestation.[^12]
 
-<sup>3</sup> Le secrétariat perçoit un émolument forfaitaire de 5000 francs au lieu d’un émolument «prorata temporis» pour l’examen préalable visé à l’art. 32 LCart.[^13]
+<sup>3</sup> …[^13]
 
 <sup>4</sup> Les frais de port, de téléphone et de copie sont compris autant dans l’émolument «prorata temporis» que dans l’émolument forfaitaire.[^14]
 
@@ -99,7 +99,7 @@ Si des procédures administratives et des prestations de services sont encore en
 [^10]: Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2637).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2004, en vigueur depuis le 1er avr. 2004 (RO 2004 1391 2339).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2004, en vigueur depuis le 1er avr. 2004 (RO 2004 1391).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2004, en vigueur depuis le 1er avr. 2004 (RO 2004 1391).
+[^13]: Abrogé par le ch. I de l’O du 6 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 677).
 [^14]: Introduit par le ch. I de l’O du 12 mars 2004, en vigueur depuis le 1er avr. 2004 (RO 2004 1391).
 [^15]: Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2637).
 [^16]: RS 172.041.1
