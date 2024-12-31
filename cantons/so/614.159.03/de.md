@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.03"
 title: "Steuerverordnung Nr. 3: Erhebung der Quellensteuer"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/237840/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251879/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15468"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 614.159.03
 Steuerverordnung Nr. 3: Erhebung der
 Quellensteuer
-Vom 27. September 1994 (Stand 1. Januar 2021)
+Vom 27. September 1994 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 115quinquies Absatz 2, 115sexies Absatz 2, 118 Absatz 2, 152,
@@ -360,14 +360,23 @@ Anspruchsberechtigt ist jene Einwohnergemeinde, in welcher die steuerpflichtige 
 Anspruchsberechtigt ist die Kirchgemeinde, in deren Gebiet die steuerpflichtige Person ihren Wohnsitz oder Aufenthalt hat, und jener Kirche, zu
 deren Glauben sie sich bekennt.
 5
-Die Quellensteuer der ordentlich veranlagten Steuerpflichtigen (§§ 5, 6
-und 7) wird nach dem gewogenen Mittel der Steuern des Staates und der
-Gemeinden auf den Staat und die steuerberechtigte Einwohnergemeinde
-(inkl. Anteil Kirchgemeinde und Feuerwehrersatzabgabe) aufgeteilt. Der
-Anteil des Bundes wird effektiv abgerechnet.*
+Die aufgrund der nachträglichen ordentlichen Veranlagung (§§ 5, 6 und
+7) erhobenen Steuern werden nach Massgabe der in der Steuerperiode
+geltenden Steuerfüsse auf den Staat und die steuerberechtigten Gemeinden aufgeteilt. Der Anteil des Bundes wird effektiv abgerechnet. Die Veranlagungs- und Bezugsprovision gemäss Absatz 2 wird den Gemeinden zurückerstattet. Für den Bezug der nachträglichen ordentlichen Veranlagung
+haben die Gemeinden eine Entschädigung gemäss § 18 Absatz 2 der Steuerverordnung Nr. 23: Einheitsbezug vom 1. September 2022 zu entrichten2).*
 6
 Das Kantonale Steueramt überweist den berechtigten Gemeinden ihren
 Anteil an den vollständig ausgeglichenen Quellensteuerrechnungen jeweils bis zum Ende des nachfolgenden Quartals.*
+
+1)
+2)
+
+BGS 614.159.10.
+BGS 614.159.23.
+
+7
+
+614.159.03
 § 18
 
 7. Rückerstattung der Kirchensteuer und der Feuerwehrersatzabgabe und Neuberechnung der Quellensteuer; §§ 155 und 156 Abs.
@@ -375,14 +384,7 @@ Anteil an den vollständig ausgeglichenen Quellensteuerrechnungen jeweils bis zu
 1
 Steuerpflichtigen, von denen mit der Quellensteuer die Kirchensteuer erhoben wurde, obwohl sie keiner Landeskirche angehören, erstattet das
 Kantonale Steueramt auf Antrag den Anteil der Kirchensteuer zinslos zurück.
-
-1)
-
-BGS 614.159.10.
-
-7
-
-614.159.03
+2
 Steuerpflichtigen, die nicht oder nur teilweise feuerwehrersatzabgabepflichtig sind, erstattet das Kantonale Steueramt auf Antrag die Feuerwehrersatzabgabe aufgrund einer entsprechenden Bescheinigung der anspruchsberechtigten Einwohnergemeinde zinslos zurück.
 3
 Das Rückerstattungsbegehren ist unter Beilage der entsprechenden Beweismittel bis spätestens Ende März des folgenden Jahres beim Kantonalen Steueramt einzureichen.
@@ -401,7 +403,6 @@ falsche Tarifanwendung.
 6
 Das Kantonale Steueramt kann von Amtes wegen eine Neuberechnung
 der Quellensteuer oder anstelle der Neuberechnung der Quellensteuer eine nachträgliche ordentliche Veranlagung durchführen.*
-2
 
 4. Schlussbestimmungen
 § 19
@@ -983,12 +984,17 @@ Element
 
 01.01.2021
 
+25.02.2025
+
+01.01.2025
+
 § 18 Abs. 5
 § 18 Abs. 6
 Anhang
 614.159.031
 Anhang
 614.159.031(1)
+§ 17 Abs. 5
 
 Änderung
 geändert
@@ -1012,6 +1018,10 @@ GS 2020, 63
 eingefügt
 
 GS 2020, 92
+
+geändert
+
+GS 2025, 6
 
 GS 2020, 63
 GS 2020, 63
@@ -1544,6 +1554,7 @@ Element
 § 17 Abs. 1
 § 17 Abs. 5
 § 17 Abs. 5
+§ 17 Abs. 5
 § 17 Abs. 6
 § 17 Abs. 6
 § 18
@@ -1552,6 +1563,7 @@ Beschluss
 23.09.2003
 12.09.2000
 27.10.2020
+25.02.2025
 12.09.2000
 29.10.2019
 27.10.2020
@@ -1560,6 +1572,7 @@ Inkrafttreten
 01.01.2004
 01.01.2001
 01.01.2021
+01.01.2025
 01.01.2001
 01.01.2020
 01.01.2021
@@ -1582,6 +1595,7 @@ Anhang
 
 GS Fundstelle
 GS 2020, 63
+GS 2025, 6
 GS 2019, 40
 GS 2020, 63
 
@@ -1591,6 +1605,7 @@ GS 2020, 63
 01.01.2021
 
 Änderung
+geändert
 geändert
 geändert
 geändert
