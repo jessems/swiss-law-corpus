@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "921.01"
 title: "LOI forestière"
 lang: "fr"
-version: "2023-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/3edb7346-d6a5-4dda-bcd3-06da2acf962b/html"
+version: "2025-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/cd39dcce-bbee-4b4e-8cd4-2ef60480abfc/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22601"
 format: "portal-html"
 ---
@@ -321,9 +321,11 @@ décrète
 
 ###### Art. 33 Feux (LFo, art. 27)[^11]
 
-<sup>1</sup> Il est interdit de faire du feu en forêt et à moins de dix mètres des lisières. Le département règle les exceptions par voie de directive.
+<sup>1</sup> Il est interdit de faire du feu en forêt et à moins de dix mètres des lisières, sauf aux endroits prévus à cet effet et s'il n'en résulte aucun risque.
 
-<sup>2</sup> En cas de sécheresse ou de concentration excessive de poussières fines, le département peut décréter l'interdiction de tous feux.
+<sup>2</sup> En cas de sécheresse ou de concentration excessive de poussières fines, le département peut décréter l'interdiction de certains ou tous feux.
+
+<sup>3</sup> Celui qui allume un feu en forêt est tenu d'en rester maître et de prendre les précautions nécessaires pour éviter tout dommage. Il ne doit pas quitter les lieux avant l'extinction complète du feu.
 
 ###### Art. 34 Dépôts (LFo, art. 27)
 
@@ -643,6 +645,16 @@ décrète
 
 <sup>3</sup> Lorsque des bois ne sont pas écorcés, leurs propriétaires sont tenus de prendre les mesures propres à éviter la propagation des parasites.
 
+###### Art. 69b Prévention et lutte contre les incendies de forêt[^13]
+
+<sup>1</sup> Tout propriétaire est tenu de prendre les mesures propres à empêcher le développement des incendies de forêt. Ces mesures sont subventionnées par le service.
+
+<sup>2</sup> Le département prend toute mesure de prévention et de lutte contre les incendies de forêt ainsi que de remise en état et de réparation des dégâts en suite d'un incendie de forêt.
+
+<sup>3</sup> Les communes sur le territoire desquelles sont situées des forêts objets de mesures de prévention peuvent être tenues de participer aux coûts de ces mesures, à hauteur de 30% au maximum.
+
+<sup>4</sup> Pour le surplus les dispositions de la loi du 2 mars 2010 sur le service de défense contre l'incendie et de secours (LSDIS) sont applicables.
+
 ###### Art. 70 Gibier (LFo, art. 27 ; OFo, art. 31)
 
 <sup>1</sup> Le département assure l'équilibre entre les peuplements forestiers et les populations de gibier. La conservation des forêts, en particulier leur régénération naturelle par des essences adaptées à la station, doit être garantie sans qu'il soit nécessaire de prendre des mesures pour protéger les arbres.
@@ -659,7 +671,7 @@ décrète
 
 ###### Art. 72 Ecole professionnelle (LFo, art. 29 et 30 ; OFo, art. 33)
 
-<sup>1</sup> Le Centre de formation professionnelle forestière est une école professionnelle au sens de la législation cantonale sur la formation professionnelle[^13].
+<sup>1</sup> Le Centre de formation professionnelle forestière est une école professionnelle au sens de la législation cantonale sur la formation professionnelle[^14].
 
 <sup>2</sup> Il gère la formation professionnelle initiale, la formation continue et le perfectionnement.
 
@@ -695,7 +707,7 @@ décrète
 
 ## Section I Promotion de l'économie forestière et du bois
 
-###### Art. 77 Promotion de l'économie forestière et du bois[^14]
+###### Art. 77 Promotion de l'économie forestière et du bois[^15]
 
 <sup>1</sup> Le Conseil d'Etat édicte les dispositions d'exécution nécessaires à la promotion d'une économie forestière durable et à l'encouragement de l'utilisation du bois en tant que matériau de construction écologique et source d'énergie renouvelable.
 
@@ -745,7 +757,7 @@ décrète
 
 <sup>2</sup> En cas de changement d'affectation du bien subventionné, le service peut exiger la restitution totale ou partielle de la subvention.
 
-<sup>3</sup> Pour les autres cas, les dispositions de la loi sur les subventions[^15] sont applicables.
+<sup>3</sup> Pour les autres cas, les dispositions de la loi sur les subventions[^16] sont applicables.
 
 ###### Art. 82 Modes et critères d'attribution des subventions
 
@@ -753,7 +765,7 @@ décrète
 
 <sup>2</sup> Le montant minimal et maximal des subventions est fixé à l'avance pour chaque demande par le service. Le montant des subventions ne peut pas dépasser le montant calculé avec le taux maximal.
 
-###### Art. 83 Calcul des subventions[^16]
+###### Art. 83 Calcul des subventions[^17]
 
 <sup>1</sup> Les taux maximaux des subventions ainsi que les critères permettant d'arrêter le montant de la subvention sont fixés par une directive du département en charge des forêts[^4] .
 
@@ -768,7 +780,7 @@ décrète
 
 ###### Art. 84 Obligation de renseigner
 
-<sup>1</sup> Les prescriptions relatives à l'obligation de renseigner et de collaborer prévues par la loi sur les subventions[^15] sont applicables.
+<sup>1</sup> Les prescriptions relatives à l'obligation de renseigner et de collaborer prévues par la loi sur les subventions[^16] sont applicables.
 
 ###### Art. 85 Contrôle et suivi
 
@@ -779,17 +791,17 @@ décrète
 - a. vérifier l'utilisation de la subvention ;
 - b. s'assurer du respect des charges et conditions ;
 - c. identifier les risques financiers pour l'Etat et, le cas échéant, mettre en place une procédure de gestion des risques ;
-- d. disposer des données nécessaires à l'examen périodique des subventions prévu par la loi sur les subventions[^15].
+- d. disposer des données nécessaires à l'examen périodique des subventions prévu par la loi sur les subventions[^16].
 
 <sup>3</sup> Le bénéficiaire de subventions cantonales dont le montant est égal ou supérieur à CHF 100'000.– fournit les informations sur la base de la formule de rapport financier. Le service édicte les directives relatives à la formule de rapport financier.
 
-<sup>4</sup> Les prescriptions prévues par la loi sur les subventions[^15] sont réservées.
+<sup>4</sup> Les prescriptions prévues par la loi sur les subventions[^16] sont réservées.
 
 ###### Art. 86 Charges et conditions
 
 <sup>1</sup> L'octroi d'une subvention directe ou indirecte peut être assorti de charges et de conditions (exigence de garanties financières, mesures favorisant la viabilité économique du projet, non distribution de dividendes, regroupements ou réorganisations de structures, etc).
 
-<sup>2</sup> Le bénéficiaire de subventions cantonales dont le montant est égal ou supérieur à CHF 100'000.– est tenu de soumettre ses comptes au contrôle restreint d'un organe de révision selon les prescriptions du Code des obligations[^17] .
+<sup>2</sup> Le bénéficiaire de subventions cantonales dont le montant est égal ou supérieur à CHF 100'000.– est tenu de soumettre ses comptes au contrôle restreint d'un organe de révision selon les prescriptions du Code des obligations[^18] .
 
 <sup>3</sup> Le service détermine les mesures de conservation et d'entretien des forêts, ouvrages et installations subventionnés.
 
@@ -797,13 +809,13 @@ décrète
 
 <sup>1</sup> L'inobservation des conditions fixées entraîne l'obligation pour le bénéficiaire de rembourser tout ou partie des subventions perçues. En principe, pour les aspects fonciers, cette obligation a une durée de vingt-cinq ans ; dans les autres cas, le service décide.
 
-<sup>2</sup> L'obligation de rembourser tout ou partie des subventions peut être garantie par une charge foncière de droit public privilégiée conformément aux dispositions du code de droit privé judiciaire vaudois[^18] , ou tout autre moyen de garantie. L'inscription se fait sur réquisition du service.
+<sup>2</sup> L'obligation de rembourser tout ou partie des subventions peut être garantie par une charge foncière de droit public privilégiée conformément aux dispositions du code de droit privé judiciaire vaudois[^19] , ou tout autre moyen de garantie. L'inscription se fait sur réquisition du service.
 
 ###### Art. 88 Fonds d'investissement forestier (LFo, art. 40 ; OFo, art. 60-64)
 
 <sup>1</sup> Le service gère un Fonds d'investissement forestier (FIF). Ce Fonds est alimenté par les versements de la Confédération.
 
-<sup>2</sup> L'Etat garantit le remboursement à la Confédération des sommes prêtées. En cas de force majeure, la durée de cette garantie peut excéder les cinq ans prévus par la loi sur les subventions[^15] .
+<sup>2</sup> L'Etat garantit le remboursement à la Confédération des sommes prêtées. En cas de force majeure, la durée de cette garantie peut excéder les cinq ans prévus par la loi sur les subventions[^16] .
 
 <sup>3</sup> Les dispositions de la législation fédérale sur les forêts[^1] concernant les crédits d'investissement sont applicables par analogie aux conditions d'octroi et de fonctionnement du fonds.
 
@@ -830,7 +842,7 @@ décrète
 - c. les mesures techniques ;
 - d. les mesures organisationnelles.
 
-###### Art. 91 Prévention et réparation des dégâts aux forêts[^19]
+###### Art. 91 Prévention et réparation des dégâts aux forêts[^20]
 
 <sup>1</sup> En cas de catastrophe, l'Etat peut allouer des indemnités pour la reconstitution de toutes les forêts, quelle que soit leur fonction, ainsi que pour la réparation des installations endommagées.
 
@@ -898,7 +910,7 @@ décrète
 
 <sup>2</sup> Dans les autres cas, le service délivre à l'attention de l'autorité compétente un préavis ou l'autorisation spéciale requise.
 
-###### Art. 99 Infractions (LFo, art. 42 à 45)[^20]
+###### Art. 99 Infractions (LFo, art. 42 à 45)[^21]
 
 <sup>1</sup> Celui qui intentionnellement ou par négligence contrevient à la présente loi ou à ses dispositions d'application sera puni de l'amende, sans préjudice de l'obligation de réparer le dommage causé.
 
@@ -908,11 +920,11 @@ décrète
 
 <sup>4</sup> La poursuite se déroule selon la procédure prévue par la loi sur les contraventions, sous réserve de la procédure d'amendes d'ordre prévue par la présente loi.
 
-###### Art. 99a Amendes d'ordre - procédure[^21]
+###### Art. 99a Amendes d'ordre - procédure[^22]
 
 <sup>1</sup> La procédure d'amendes d'ordre prévue par la loi fédérale du 18 mars 2016 sur les amendes d'ordre (LAO; RS 314.1) est directement applicable aux contraventions au droit cantonal.
 
-###### Art. 99b Amendes d'ordre - définition et montants[^22]
+###### Art. 99b Amendes d'ordre - définition et montants[^23]
 
 <sup>1</sup> Le Conseil d'Etat définit les contraventions cantonales qui peuvent être sanctionnées par des amendes d'ordre et détermine le montant forfaitaire de ces dernières.
 
@@ -922,17 +934,17 @@ décrète
 
 <sup>2</sup> Ces frais sont arrêtés par le service.
 
-<sup>3</sup> Une fois définitive, la décision sur les frais vaut titre exécutoire au sens de la loi fédérale sur la poursuite pour dettes et la faillite[^23] .
+<sup>3</sup> Une fois définitive, la décision sur les frais vaut titre exécutoire au sens de la loi fédérale sur la poursuite pour dettes et la faillite[^24] .
 
 ###### Art. 101 Hypothèque légale (LFo, art. 50)
 
-<sup>1</sup> La créance de l'Etat ou de la Commune pour les frais d'exécution par substitution d'une décision d'application de la présente loi est garantie par une hypothèque légale, conformément aux dispositions du code de droit privé judiciaire vaudois[^18] .
+<sup>1</sup> La créance de l'Etat ou de la Commune pour les frais d'exécution par substitution d'une décision d'application de la présente loi est garantie par une hypothèque légale, conformément aux dispositions du code de droit privé judiciaire vaudois[^19] .
 
 <sup>2</sup> L'hypothèque d'un montant supérieur à mille francs est inscrite au Registre foncier sur réquisition de l'autorité compétente ; elle indique le nom du débiteur, les immeubles grevés et la durée de la garantie. La réquisition est accompagnée d'une copie de l'avis du montant à percevoir certifiée conforme à l'original ainsi que, cas échéant, d'une copie des décisions prises par l'autorité de recours.
 
 ###### Art. 102 Charge foncière (LFo, art. 50)
 
-<sup>1</sup> L'obligation de démolir des constructions illicites situées dans l'aire forestière peut être garantie par une charge foncière de droit public privilégiée, conformément aux dispositions du code de droit privé judiciaire vaudois[^18] .
+<sup>1</sup> L'obligation de démolir des constructions illicites situées dans l'aire forestière peut être garantie par une charge foncière de droit public privilégiée, conformément aux dispositions du code de droit privé judiciaire vaudois[^19] .
 
 <sup>2</sup> Il en va de même des mesures ordonnées pour rétablir une situation conforme au droit.
 
@@ -940,7 +952,7 @@ décrète
 
 ###### Art. 103 Voies de recours (LFo, art. 46)
 
-<sup>1</sup> La loi sur la procédure administrative[^24] est applicable aux recours contre les décisions prises en application de la présente loi.
+<sup>1</sup> La loi sur la procédure administrative[^25] est applicable aux recours contre les décisions prises en application de la présente loi.
 
 # Chapitre VIII Dispositions finales
 
@@ -962,22 +974,23 @@ décrète
 [^8]: Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
 [^9]: Historique: Modif. 4 du 13.09.2022 (Introduction Al. 1, d; entrée en vigueur au 01.01.2023)
 [^10]: Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
-[^11]: Historique: Modif. 5 du 01.10.2024 (Modification Al. 1-2; entrée en vigueur au 01.01.2025; Introduction Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 69b; entrée en vigueur au 01.01.2025)
+[^11]: Historique: Modif. 5 du 01.10.2024 (Modification Al. 1-2; entrée en vigueur au 01.01.2025; Introduction Al. 3; entrée en vigueur au 01.01.2025)
 [^12]: Règlement du 02.03.2005 concernant la protection de la flore (BLV 453.11.1)
-[^13]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
-[^14]: Historique: Modif. 3 du 14.12.2021 (Modification Al. 2; entrée en vigueur au 01.03.2022; Introduction Al. 2bis; entrée en vigueur au 01.03.2022)
-[^15]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
-[^16]: Historique: Modif. 6 du 17.12.2025 (Introduction Al. 3; entrée en vigueur au 01.03.2026)
-[^17]: Code des obligations du 30 mars 1911, RS 220
-[^18]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^19]: Historique: Modif. 2 du 11.12.2019 (Modification Al. 2; entrée en vigueur au 01.03.2020)
-[^20]: Historique: Modif. 4 du 13.09.2022 (Modification Al. 4; entrée en vigueur au 01.01.2023)
-[^21]: Historique: Modif. 4 du 13.09.2022 (Introduction Art. 99a; entrée en vigueur au 01.01.2023)
-[^22]: Historique: Modif. 4 du 13.09.2022 (Introduction Art. 99b; entrée en vigueur au 01.01.2023)
-[^23]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^24]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^25]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^26]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^27]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^28]: Service de l'agriculture
-[^29]: Direction générale de l'environnement
+[^13]: Historique: Modif. 5 du 01.10.2024 (Introduction tArt; entrée en vigueur au 01.01.2025; Introduction Al. 1-4; entrée en vigueur au 01.01.2025; Introduction Art. 69b; entrée en vigueur au 01.01.2025)
+[^14]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
+[^15]: Historique: Modif. 3 du 14.12.2021 (Modification Al. 2; entrée en vigueur au 01.03.2022; Introduction Al. 2bis; entrée en vigueur au 01.03.2022)
+[^16]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^17]: Historique: Modif. 6 du 17.12.2025 (Introduction Al. 3; entrée en vigueur au 01.03.2026)
+[^18]: Code des obligations du 30 mars 1911, RS 220
+[^19]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^20]: Historique: Modif. 2 du 11.12.2019 (Modification Al. 2; entrée en vigueur au 01.03.2020)
+[^21]: Historique: Modif. 4 du 13.09.2022 (Modification Al. 4; entrée en vigueur au 01.01.2023)
+[^22]: Historique: Modif. 4 du 13.09.2022 (Introduction Art. 99a; entrée en vigueur au 01.01.2023)
+[^23]: Historique: Modif. 4 du 13.09.2022 (Introduction Art. 99b; entrée en vigueur au 01.01.2023)
+[^24]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^25]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^26]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^27]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^28]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^29]: Service de l'agriculture
+[^30]: Direction générale de l'environnement
