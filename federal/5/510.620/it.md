@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
 short: "OGI"
 lang: "it"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2008-389-20240201-it-xml-8.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2008-389-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla geoinformazione
 
 (OGI)
 
-del 21 maggio 2008 (Stato 1° febbraio 2024)
+del 21 maggio 2008 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -794,6 +794,7 @@ Allegato 1
 | Misurazione ufficiale | RS *211.432.2* <br>art. 6 | Cantoni [D+M] | X |  | A | X | 228 |
 | Progetti di grandi impianti fotovoltaici di cui all’articolo 71*a* LEne | RS *730.01* art. 9*h* | UFE |  |  | A | X | 229 |
 | Progetti di impianti eolici di cui all’articolo 71*c* LEne | RS *730.01* art. 9*k* | UFE |  |  | A | X | 230 |
+| Impianti di produzione di combustibili e carburanti rinnovabili nonché idrogeno | RS *730.01* <br>art. 69*b* RS 730.010.2 art. 4 | UFE |  |  | A | X | 231 |
 
 Allegato 2
 
@@ -807,35 +808,35 @@ Le seguenti ordinanze sono modificate come segue:
 
 [^1]: RS 510.62
 [^2]: Nuovo testo giusta l’all. n. 3 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
-[^3]: Nuovo testo giusta il n. I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
-[^4]: Introdotta dal n. I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
-[^5]: Introdotto dall’all. 2 n. II 62 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^3]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
+[^4]: Introdotta dalla cifra I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
+[^5]: Introdotto dall’all. 2 cifra II 62 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^6]: RS 152.1
 [^7]: RS 152.1
 [^8]: rs 231.1
-[^9]: Introdotto dal n. I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
-[^10]: Introdotta dall’all. 2 n. II 2 dell’O del 9 giu. 2017 sul Registro federale degli edifici e delle abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
-[^11]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-[^12]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-[^13]: Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6653).
-[^14]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+[^9]: Introdotto dalla cifra I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
+[^10]: Introdotta dall’all. 2 cifra II 2 dell’O del 9 giu. 2017 sul Registro federale degli edifici e delle abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
+[^11]: Introdotto dalla cifra I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+[^12]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+[^13]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6653).
+[^14]: Introdotto dalla cifra I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
 [^15]: RS 172.041.1
-[^16]: Nuovo testo giusta il n. I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
-[^17]: Introdotto dal n. I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
-[^18]: Nuovo testo giusta il n. I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
-[^19]: Introdotti dal n. I dell’O del 18 nov. 2009 (RU 2009 6189). Abrogati dal n. I dell’O del 3 apr. 2020, con effetto dal 1° mar. 2021 (RU 2021 37).
-[^20]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-[^21]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-[^22]: Nuovo testo giusta il n. I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
-[^23]: Abrogate dal n. I dell’O del 3 apr. 2020, con effetto dal 1° mar. 2021 (RU 2021 37).
-[^24]: Nuovo testo giusta il n. I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
-[^25]: Abrogato dal n. I dell’O del 3 apr. 2020, con effetto dal 1° mar. 2021 (RU 2021 37).
-[^26]: Introdotto dal n. I dell’O del 18 nov. 2009 (RU 2009 6189). Nuovo testo giusta il n. I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
-[^27]: Abrogato dal n. I dell’O del 3 apr. 2020, con effetto dal 1° mar. 2021 (RU 2021 37).
+[^16]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
+[^17]: Introdotto dalla cifra I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
+[^18]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
+[^19]: Introdotti dalla cifra I dell’O del 18 nov. 2009 (RU 2009 6189). Abrogati dal n. I dell’O del 3 apr. 2020, con effetto dal 1° mar. 2021 (RU 2021 37).
+[^20]: Introdotto dalla cifra I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+[^21]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+[^22]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
+[^23]: Abrogate dalla cifra I dell’O del 3 apr. 2020, con effetto dal 1° mar. 2021 (RU 2021 37).
+[^24]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
+[^25]: Abrogato dalla cifra I dell’O del 3 apr. 2020, con effetto dal 1° mar. 2021 (RU 2021 37).
+[^26]: Introdotto dalla cifra I dell’O del 18 nov. 2009 (RU 2009 6189). Nuovo testo giusta la cifra I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
+[^27]: Abrogato dalla cifra I dell’O del 3 apr. 2020, con effetto dal 1° mar. 2021 (RU 2021 37).
 [^28]: RS 172.010
 [^29]: RS 510.622.4
 [^30]: Introdotto dall’all. n. 2 dell’O del 2 set. 2009 sul Catasto delle restrizioni di diritto pubblico della proprietà, in vigore dal 1° ott. 2009 (RU 2009 4723).
-[^31]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+[^31]: Introdotto dalla cifra I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
 [^32]: I rimandi sono stati adeguati in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2024.
 [^33]: [RU 1999 689, 2009 5981 art. 26 lett. c].
 [^34]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2018.
