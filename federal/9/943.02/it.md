@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1738_1738_1738"
 title: "Legge federale del 6 ottobre 1995 sul mercato interno (LMI)"
 short: "LMI"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1738_1738_1738/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1996-1738_1738_1738-20210101-it-xml-5.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1738_1738_1738/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1996-1738_1738_1738-20250101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sul mercato interno
 
 (LMI)
 
-del 6 ottobre 1995 (Stato 1° gennaio 2021)
+del 6 ottobre 1995 (Stato 1° gennaio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -57,9 +57,9 @@ Essa ha in particolare lo scopo di:
 
 <sup>6</sup> Se, riguardo a una merce, a un servizio o a una prestazione lavorativa, un’autorità esecutiva cantonale competente ha riconosciuto conforme al diritto federale o autorizzato l’accesso al mercato, questa sua decisione vale in tutta la Svizzera. L’autorità federale competente per l’esecuzione uniforme della legge è legittimata al ricorso. Essa può esigere che l’autorità cantonale le comunichi tali decisioni.[^8]
 
-<sup>7</sup> Il trasferimento a privati di attività rientranti in monopoli cantonali o comunali si svolge su concorso e non deve discriminare le persone con domicilio o sede in Svizzera.[^9]
+<sup>7</sup> Il trasferimento a privati di attività rientranti in monopoli cantonali o comunali si svolge su concorso e non deve discriminare le persone con domicilio o sede in Svizzera.[^9] Sono fatte salve le disposizioni previste da leggi speciali.[^10]
 
-###### Art. 3[^10] Restrizioni del libero accesso al mercato
+###### Art. 3[^11] Restrizioni del libero accesso al mercato
 
 <sup>1</sup>
 
@@ -86,17 +86,17 @@ Le restrizioni non sono conformi al principio di proporzionalità in particolare
 
 <sup>1</sup> I certificati di capacità cantonali o riconosciuti dai Cantoni per l’esercizio di un’attività lucrativa sono validi su tutto il territorio della Confederazione, a condizione che non siano oggetto di restrizioni secondo l’articolo 3.
 
-<sup>2</sup> ...[^11]
+<sup>2</sup> ...[^12]
 
 <sup>3</sup> Se il certificato di capacità adempie solo in parte le condizioni richieste nel luogo di destinazione, l’interessato può provare di aver acquisito le conoscenze necessarie nel quadro di una formazione o di un periodo di pratica svolti altrove.
 
-<sup>3bis</sup> Il riconoscimento di certificati di capacità per attività lucrative che rientrano nel campo di applicazione dell’Accordo del 21 giugno 1999[^12] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone è operato conformemente a tale Accordo.[^13]
+<sup>3bis</sup> Il riconoscimento di certificati di capacità per attività lucrative che rientrano nel campo di applicazione dell’Accordo del 21 giugno 1999[^13] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone è operato conformemente a tale Accordo.[^14]
 
 <sup>4</sup> Se i Cantoni prevedono il riconoscimento reciproco di certificati di capacità in un accordo intercantonale, le disposizioni di quest’ultimo sono poziori alla presente legge.
 
 ###### Art. 5 Appalti pubblici
 
-<sup>1</sup> Gli appalti pubblici dei Cantoni, dei Comuni e degli altri enti preposti a compiti cantonali o comunali sono retti dal diritto cantonale o intercantonale. Tali prescrizioni e le decisioni fondate sulle stesse non devono discriminare in modo contrario all’articolo 3 coloro che hanno il proprio domicilio o la propria sede in Svizzera. Se un appalto pubblico o il trasferimento di un’attività rientrante in un monopolio si basa sul Concordato intercantonale concluso dai Cantoni in base al Protocollo del 30 marzo 2012[^14] che modifica l’Accordo sugli appalti pubblici[^15], si presume che i requisiti della presente legge siano soddisfatti.[^16]
+<sup>1</sup> Gli appalti pubblici dei Cantoni, dei Comuni e degli altri enti preposti a compiti cantonali o comunali sono retti dal diritto cantonale o intercantonale. Tali prescrizioni e le decisioni fondate sulle stesse non devono discriminare in modo contrario all’articolo 3 coloro che hanno il proprio domicilio o la propria sede in Svizzera. Se un appalto pubblico o il trasferimento di un’attività rientrante in un monopolio si basa sul Concordato intercantonale concluso dai Cantoni in base al Protocollo del 30 marzo 2012[^15] che modifica l’Accordo sugli appalti pubblici[^16], si presume che i requisiti della presente legge siano soddisfatti.[^17]
 
 <sup>2</sup> I Cantoni, i Comuni, come pure gli altri enti preposti a compiti cantonali e comunali vegliano affinché i progetti relativi ad acquisti pubblici di considerevole importanza a prestazioni di servizi e a lavori di costruzione, come pure i criteri di partecipazione e di aggiudicazione dell’appalto, siano pubblicati su un organo ufficiale. Tengono conto degli obblighi internazionali della Confederazione.
 
@@ -110,7 +110,7 @@ Le restrizioni non sono conformi al principio di proporzionalità in particolare
 
 # Sezione 3: ...
 
-###### Art. 7[^17]
+###### Art. 7[^18]
 
 # Sezione 4: Raccomandazioni e rimedi giuridici
 
@@ -122,25 +122,25 @@ Le restrizioni non sono conformi al principio di proporzionalità in particolare
 
 <sup>3</sup> Può svolgere indagini e sottoporre raccomandazioni alle autorità interessate.
 
-<sup>4</sup> Assicura, in collaborazione con i Cantoni e i servizi federali interessati, l’esecuzione dell’articolo 4 capoverso 3<sup>bis</sup> e a tal fine può emanare raccomandazioni.[^18]
+<sup>4</sup> Assicura, in collaborazione con i Cantoni e i servizi federali interessati, l’esecuzione dell’articolo 4 capoverso 3<sup>bis</sup> e a tal fine può emanare raccomandazioni.[^19]
 
-###### Art. 8a[^19] Assistenza amministrativa
+###### Art. 8a[^20] Assistenza amministrativa
 
 Su domanda, i servizi della Confederazione, dei Cantoni e dei Comuni collaborano agli accertamenti della Commissione della concorrenza e le mettono a disposizione i documenti necessari.
 
-###### Art. 8b[^20] Obbligo di informare
+###### Art. 8b[^21] Obbligo di informare
 
 Le persone interessate sono tenute a fornire alla Commissione della concorrenza tutte le informazioni occorrenti per i suoi accertamenti e a metterle a disposizione i documenti necessari.
 
-###### Art. 8c[^21] Violazione dell’obbligo di informare
+###### Art. 8c[^22] Violazione dell’obbligo di informare
 
-<sup>1</sup> Chi non adempie o non adempie correttamente all’obbligo di informare di cui all’articolo 8*b* è punito con la multa.[^22]
+<sup>1</sup> Chi non adempie o non adempie correttamente all’obbligo di informare di cui all’articolo 8*b* è punito con la multa.[^23]
 
-<sup>2</sup> La Commissione della concorrenza persegue e giudica le violazioni dell’obbligo di informare secondo le disposizioni procedurali della legge federale del 22 marzo 1974[^23] sul diritto penale amministrativo.
+<sup>2</sup> La Commissione della concorrenza persegue e giudica le violazioni dell’obbligo di informare secondo le disposizioni procedurali della legge federale del 22 marzo 1974[^24] sul diritto penale amministrativo.
 
 ###### Art. 9 Rimedi giuridici
 
-<sup>1</sup> Le restrizioni del libero accesso al mercato devono rivestire la forma di decisioni.[^24]
+<sup>1</sup> Le restrizioni del libero accesso al mercato devono rivestire la forma di decisioni.[^25]
 
 <sup>2</sup>
 
@@ -148,11 +148,11 @@ Il diritto cantonale prevede almeno un rimedio giuridico presso un’autorità i
 
 - a. se il valore della commessa è uguale o superiore al valore soglia determinante per la procedura mediante invito secondo il diritto cantonale o intercantonale in materia di appalti pubblici;
 - b. in caso d’iscrizione di un offerente in un elenco e di sua radiazione, nonché d’inflizione di una sanzione;
-- c. se si fa valere il fatto che la commessa debba essere messa a pubblico concorso secondo le prescrizioni applicabili in materia.[^25]
+- c. se si fa valere il fatto che la commessa debba essere messa a pubblico concorso secondo le prescrizioni applicabili in materia.[^26]
 
-<sup>2bis</sup> La Commissione della concorrenza può interporre ricorso per far accertare che una decisione limita in modo inammissibile l’accesso al mercato.[^26]
+<sup>2bis</sup> La Commissione della concorrenza può interporre ricorso per far accertare che una decisione limita in modo inammissibile l’accesso al mercato.[^27]
 
-<sup>3</sup> Se un rimedio giuridico nell’ambito di un appalto pubblico appare fondato ed è già stato stipulato un contratto con l’offerente, l’autorità adita si limita ad accertare in che misura la decisione impugnata violi le normative applicabili in materia.[^27]
+<sup>3</sup> Se un rimedio giuridico nell’ambito di un appalto pubblico appare fondato ed è già stato stipulato un contratto con l’offerente, l’autorità adita si limita ad accertare in che misura la decisione impugnata violi le normative applicabili in materia.[^28]
 
 <sup>4</sup> Per le decisioni degli organi della Confederazione sono applicabili le disposizioni generali della procedura amministrativa federale.
 
@@ -162,7 +162,7 @@ Il diritto cantonale prevede almeno un rimedio giuridico presso un’autorità i
 
 <sup>2</sup> Può essere sentita nel procedimento davanti al Tribunale federale.
 
-###### Art. 10a[^28] Pubblicazione di raccomandazioni, perizie, decisioni e sentenze
+###### Art. 10a[^29] Pubblicazione di raccomandazioni, perizie, decisioni e sentenze
 
 <sup>1</sup> La Commissione della concorrenza può pubblicare le sue raccomandazioni e perizie.
 
@@ -182,34 +182,35 @@ Il diritto cantonale prevede almeno un rimedio giuridico presso un’autorità i
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: [^29]<br>Art. 9 cpv. 1: 1° luglio 1998<br>rimanenti disposizioni: 1° luglio 1996
+Data dell’entrata in vigore: [^30]<br>Art. 9 cpv. 1: 1° luglio 1998<br>rimanenti disposizioni: 1° luglio 1996
 
 [^1]: I cpv. 1 e 2 secondo per. di questa disp. corrispondono agli art. 31bis cpv. 2 e 33 cpv. 2 della Cost. federale del 29 mag. 1874 [CS 1 3].
 [^2]: RS 101
-[^3]: Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
+[^3]: Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363, 2366; FF 2005 409).
 [^4]: FF 1995 I 1025
-[^5]: Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
-[^6]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
-[^7]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
-[^8]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
-[^9]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
-[^10]: Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
-[^11]: Abrogato dal n. I della LF del 16 dic. 2005, con effetto dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
-[^12]: RS 0.142.112.681
-[^13]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
-[^14]: FF 2017 1901
-[^15]: RS 0.632.231.422
-[^16]: Nuovo testo giusta l’all. 7 n. II 7 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
-[^17]: Abrogato dal n. I della LF del 16 dic. 2005, con effetto dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
-[^18]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
-[^19]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
-[^20]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
-[^21]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
-[^22]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-[^23]: RS 313.0
-[^24]: Nuovo testo giusta l’all. 7 n. II 7 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
+[^5]: Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363, 2366; FF 2005 409).
+[^6]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363, 2366; FF 2005 409).
+[^7]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363, 2366; FF 2005 409).
+[^8]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363, 2366; FF 2005 409).
+[^9]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363, 2366; FF 2005 409).
+[^10]: Secondo per. introdotto dall’all. n. 5 della LF del 15 mar. 2024, in vigore dal 1° gen. 2025 (RU 2024 376; FF 2022 2651).
+[^11]: Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363, 2366; FF 2005 409).
+[^12]: Abrogato dal n. I della LF del 16 dic. 2005, con effetto dal 1° lug. 2006 (RU 2006 2363, 2366; FF 2005 409).
+[^13]: RS 0.142.112.681
+[^14]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363, 2366; FF 2005 409).
+[^15]: FF 2017 1901
+[^16]: RS 0.632.231.422
+[^17]: Nuovo testo giusta l’all. 7 n. II 7 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
+[^18]: Abrogato dal n. I della LF del 16 dic. 2005, con effetto dal 1° lug. 2006 (RU 2006 2363, 2366; FF 2005 409).
+[^19]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363, 2366; FF 2005 409).
+[^20]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363, 2366; FF 2005 409).
+[^21]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363, 2366; FF 2005 409).
+[^22]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363, 2366; FF 2005 409).
+[^23]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^24]: RS 313.0
 [^25]: Nuovo testo giusta l’all. 7 n. II 7 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
-[^26]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
-[^27]: Nuovo testo giusta l’all. n. 138 della LF del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^28]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
-[^29]: DCF del 17 giu. 1996.
+[^26]: Nuovo testo giusta l’all. 7 n. II 7 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
+[^27]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363, 2366; FF 2005 409).
+[^28]: Nuovo testo giusta l’all. n. 138 della LF del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197, 1069; FF 2001 3764).
+[^29]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363, 2366; FF 2005 409).
+[^30]: DCF del 17 giu. 1996.

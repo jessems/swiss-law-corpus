@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1738_1738_1738"
 title: "Loi fédérale du 6 octobre 1995 sur le marché intérieur (LMI)"
 short: "LMI"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1738_1738_1738/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-1738_1738_1738-20210101-fr-xml-5.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1738_1738_1738/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-1738_1738_1738-20250101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur le marché intérieur
 
 (LMI)
 
-du 6 octobre 1995 (État le 1<sup>er</sup> janvier 2021)
+du 6 octobre 1995 (État le 1<sup>er</sup> janvier 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -57,9 +57,9 @@ Elle vise en particulier à:
 
 <sup>6</sup> Lorsqu’une autorité d’exécution cantonale a constaté que l’accès au marché d’une marchandise, d’un service ou d’une prestation est conforme au droit fédéral ou en a autorisé l’accès au marché, sa décision est applicable dans toute la Suisse. L’autorité fédérale chargée de veiller à l’application uniforme du droit a qualité pour recourir. Elle peut exiger de l’autorité cantonale que la décision lui soit communiquée.[^8]
 
-<sup>7</sup> La transmission de l’exploitation d’un monopole cantonal ou communal à des entreprises privées doit faire l’objet d’un appel d’offres et ne peut discriminer des personnes ayant leur établissement ou leur siège en Suisse.[^9]
+<sup>7</sup> La transmission de l’exploitation d’un monopole cantonal ou communal à des entreprises privées doit faire l’objet d’un appel d’offres et ne peut discriminer des personnes ayant leur établissement ou leur siège en Suisse.[^9] Les dispositions légales spéciales priment.[^10]
 
-###### Art.3[^10] Restrictions à la liberté d’accès au marché
+###### Art.3[^11] Restrictions à la liberté d’accès au marché
 
 <sup>1</sup>
 
@@ -86,17 +86,17 @@ Les restrictions ne répondent pas au principe de la proportionnalité lorsque:
 
 <sup>1</sup> Les certificats de capacité cantonaux ou reconnus au niveau cantonal et permettant d’exercer une activité lucrative sont valables sur tout le territoire suisse pour autant qu’ils ne fassent pas l’objet de restrictions au sens de l’art. 3.
 
-<sup>2</sup> ...[^11]
+<sup>2</sup> …[^12]
 
 <sup>3</sup> Si le certificat de capacité ne répond que partiellement aux exigences en vigueur au lieu de destination, l’intéressé peut apporter la preuve qu’il a acquis les connaissances requises d’une autre manière dans le cadre d’une formation ou d’une activité pratique.
 
-<sup>3bis</sup> La reconnaissance de certificats de capacité pour les activités lucratives couvertes par l’accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^12] est régie par cet accord.[^13]
+<sup>3bis</sup> La reconnaissance de certificats de capacité pour les activités lucratives couvertes par l’accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^13] est régie par cet accord.[^14]
 
 <sup>4</sup> Lorsque les cantons prévoient la reconnaissance mutuelle des certificats de capacité dans un accord intercantonal, les dispositions de ce dernier l’emportent sur la présente loi.
 
 ###### Art. 5 Marchés publics
 
-<sup>1</sup> Les marchés publics des cantons, des communes et des autres organes assumant des tâches cantonales ou communales sont régis par le droit cantonal ou intercantonal. Ces prescriptions, et les décisions fondées sur elles, ne doivent pas discriminer les personnes ayant leur siège ou leur établissement en Suisse d’une manière contraire à l’art. 3. Lorsque l’adjudication d’un marché ou l’octroi d’une concession de monopole sont fondés sur l’accord intercantonal sur les marchés publics conclu sur la base du Protocole du 30 mars 2012[^14] portant amendement de l’Accord sur les marchés publics[^15], les dispositions de la présente loi sont présumées respectées.[^16]
+<sup>1</sup> Les marchés publics des cantons, des communes et des autres organes assumant des tâches cantonales ou communales sont régis par le droit cantonal ou intercantonal. Ces prescriptions, et les décisions fondées sur elles, ne doivent pas discriminer les personnes ayant leur siège ou leur établissement en Suisse d’une manière contraire à l’art. 3. Lorsque l’adjudication d’un marché ou l’octroi d’une concession de monopole sont fondés sur l’accord intercantonal sur les marchés publics conclu sur la base du Protocole du 30 mars 2012[^15] portant amendement de l’Accord sur les marchés publics[^16], les dispositions de la présente loi sont présumées respectées.[^17]
 
 <sup>2</sup> Les cantons, les communes et les autres organes assumant des tâches cantonales et communales veillent à ce que les projets de marchés publics de grande importance portant sur des fournitures, des services ou des travaux, de même que les critères de participation et d’attribution du marché, soient publiés dans un organe officiel. Ils tiennent compte à cet égard des engagements internationaux pris par la Confédération.
 
@@ -108,9 +108,9 @@ Les restrictions ne répondent pas au principe de la proportionnalité lorsque:
 
 <sup>3</sup> L’al. 2 s’applique par analogie aux accords intercantonaux.
 
-# Section 3[^17] ...
+# Section 3 …
 
-###### Art. 7
+###### Art. 7[^18]
 
 # Section 4 Recommandations et voies de droit
 
@@ -122,25 +122,25 @@ Les restrictions ne répondent pas au principe de la proportionnalité lorsque:
 
 <sup>3</sup> Elle peut effectuer des enquêtes et adresser des recommandations aux autorités concernées.
 
-<sup>4</sup> Elle garantit, en collaboration avec les cantons et les services fédéraux concernés, la bonne exécution de l’art. 4, al. 3<sup>bis</sup>, et peut formuler des recommandations à cet effet.[^18]
+<sup>4</sup> Elle garantit, en collaboration avec les cantons et les services fédéraux concernés, la bonne exécution de l’art. 4, al. 3<sup>bis</sup>, et peut formuler des recommandations à cet effet.[^19]
 
-###### Art. 8a[^19] Entraide administrative
+###### Art. 8a[^20] Entraide administrative
 
 Sur demande, les services de la Confédération, des cantons et des communes collaborent aux recherches de la Commission de la concurrence et mettent à sa disposition les pièces nécessaires.
 
-###### Art. 8b[^20] Obligation de renseigner
+###### Art. 8b[^21] Obligation de renseigner
 
 Les personnes concernées sont tenues de fournir à la Commission de la concurrence tous les renseignements utiles et de produire toutes les pièces nécessaires.
 
-###### Art. 8c[^21] Violation de l’obligation de renseigner
+###### Art. 8c[^22] Violation de l’obligation de renseigner
 
-<sup>1</sup> Quiconque ne remplit pas son obligation de renseigner aux termes de l’art. 8*b* ou ne le fait qu’en partie est puni de l’amende.[^22]
+<sup>1</sup> Quiconque ne remplit pas son obligation de renseigner aux termes de l’art. 8*b* ou ne le fait qu’en partie est puni de l’amende.[^23]
 
-<sup>2</sup> La Commission de la concurrence poursuit et juge les violations de l’obligation de renseigner conformément aux procédures prévues par la loi fédérale du 22 mars 1974[^23] sur le droit pénal administratif.
+<sup>2</sup> La Commission de la concurrence poursuit et juge les violations de l’obligation de renseigner conformément aux procédures prévues par la loi fédérale du 22 mars 1974[^24] sur le droit pénal administratif.
 
 ###### Art. 9 Voies de droit
 
-<sup>1</sup> Les restrictions à la liberté d’accès au marché doivent faire l’objet de décisions.[^24]
+<sup>1</sup> Les restrictions à la liberté d’accès au marché doivent faire l’objet de décisions.[^25]
 
 <sup>2</sup>
 
@@ -148,11 +148,11 @@ Le droit cantonal prévoit au moins une voie de recours devant une autorité ind
 
 - a. pour les marchés dont la valeur est égale ou supérieure à la valeur seuil qui, selon le droit cantonal ou intercantonal, est applicable à la procédure sur invitation;
 - b. pour la décision d’inscrire un soumissionnaire sur une liste ou de l’en radier et pour le prononcé d’une sanction;
-- c. lorsqu’il est fait grief que, selon les dispositions applicables, le marché doit faire l’objet d’un appel d’offres public.[^25]
+- c. lorsqu’il est fait grief que, selon les dispositions applicables, le marché doit faire l’objet d’un appel d’offres public.[^26]
 
-<sup>2bis</sup> La Commission de la concurrence peut, pour faire constater qu’une décision restreint indûment l’accès au marché, déposer un recours.[^26]
+<sup>2bis</sup> La Commission de la concurrence peut, pour faire constater qu’une décision restreint indûment l’accès au marché, déposer un recours.[^27]
 
-<sup>3</sup> Si, en matière de marchés publics, un recours est fondé et qu’un contrat a déjà été passé avec le soumissionnaire, l’instance de recours se borne à constater dans quelle mesure la décision contestée viole le droit déterminant.[^27]
+<sup>3</sup> Si, en matière de marchés publics, un recours est fondé et qu’un contrat a déjà été passé avec le soumissionnaire, l’instance de recours se borne à constater dans quelle mesure la décision contestée viole le droit déterminant.[^28]
 
 <sup>4</sup> Pour les décisions rendues par des organes de la Confédération, les dispositions générales de la procédure administrative fédérale sont applicables.
 
@@ -162,7 +162,7 @@ Le droit cantonal prévoit au moins une voie de recours devant une autorité ind
 
 <sup>2</sup> Elle peut être entendue dans la procédure devant le Tribunal fédéral.
 
-###### Art. 10a[^28] Publication de recommandations, d’expertises, de décisions et de jugements
+###### Art. 10a[^29] Publication de recommandations, d’expertises, de décisions et de jugements
 
 <sup>1</sup> La Commission de la concurrence peut publier ses recommandations et expertises.
 
@@ -182,7 +182,7 @@ Le droit cantonal prévoit au moins une voie de recours devant une autorité ind
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:[^29]
+Date de l’entrée en vigueur:[^30]
 
 Art. 9, al. 1: 1<sup>er</sup> juillet 1998
 
@@ -197,23 +197,24 @@ Autres dispositions: 1<sup>er</sup> juillet 1996
 [^7]: Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006 (RO 2006 2363 2366; FF 2005 421).
 [^8]: Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006 (RO 2006 2363 2366; FF 2005 421).
 [^9]: Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006 (RO 2006 2363 2366; FF 2005 421).
-[^10]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006 (RO 2006 2363 2366; FF 2005 421).
-[^11]: Abrogé par le ch. I de la LF du 16 déc. 2005, avec effet au 1er juil. 2006 (RO 2006 2363 2366; FF 2005 421).
-[^12]: RS 0.142.112.681
-[^13]: Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006 (RO 2006 2363 2366; FF 2005 421).
-[^14]: FF 2017 2013
-[^15]: RS 0.632.231.422
-[^16]: Introduite par l’annexe 7 ch. II 7 de la LF du 21 juin 2019 sur les marchés financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
-[^17]: Abrogée par le ch. I de la LF du 16 déc. 2005, avec effet au 1er juil. 2006 (RO 2006 2363 2366; FF 2005 421).
-[^18]: Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006 (RO 2006 2363 2366; FF 2005 421).
+[^10]: Phrase introduite par l’annexe ch. 5 de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 376; FF 2022 2651).
+[^11]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006 (RO 2006 2363 2366; FF 2005 421).
+[^12]: Abrogé par le ch. I de la LF du 16 déc. 2005, avec effet au 1er juil. 2006 (RO 2006 2363 2366; FF 2005 421).
+[^13]: RS 0.142.112.681
+[^14]: Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006 (RO 2006 2363 2366; FF 2005 421).
+[^15]: FF 2017 2013
+[^16]: RS 0.632.231.422
+[^17]: Phrase introduite par l’annexe 7 ch. II 7 de la LF du 21 juin 2019 sur les marchés publics, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
+[^18]: Abrogé par le ch. I de la LF du 16 déc. 2005, avec effet au 1er juil. 2006 (RO 2006 2363 2366; FF 2005 421).
 [^19]: Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006 (RO 2006 2363 2366; FF 2005 421).
 [^20]: Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006 (RO 2006 2363 2366; FF 2005 421).
 [^21]: Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006 (RO 2006 2363 2366; FF 2005 421).
-[^22]: Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^23]: RS 313.0
-[^24]: Nouvelle teneur selon l’annexe 7 ch. II 7 de la LF du 21 juin 2019 sur les marchés financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
-[^25]: Nouvelle teneur selon l’annexe 7 ch. II 7 de la LF du 21 juin 2019 sur les marchés financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
-[^26]: Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006 (RO 2006 2363 2366; FF 2005 421).
-[^27]: Nouvelle teneur selon le ch. 138 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^28]: Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006 (RO 2006 2363 2366; FF 2005 421).
-[^29]: ACF du 17 juin 1996.
+[^22]: Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006 (RO 2006 2363 2366; FF 2005 421).
+[^23]: Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^24]: RS 313.0
+[^25]: Nouvelle teneur selon l’annexe 7 ch. II 7 de la LF du 21 juin 2019 sur les marchés publics, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
+[^26]: Nouvelle teneur selon l’annexe 7 ch. II 7 de la LF du 21 juin 2019 sur les marchés publics, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
+[^27]: Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006 (RO 2006 2363 2366; FF 2005 421).
+[^28]: Nouvelle teneur selon l’annexe ch. 138 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^29]: Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006 (RO 2006 2363 2366; FF 2005 421).
+[^30]: ACF du 17 juin 1996.
