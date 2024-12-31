@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "843"
 title: "Kantonale Lebensmittelverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/843/versions/3202/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/843/versions/4350/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11086"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Lebensmittelverordnung \*
 
 (KLMV)
 
-vom 05.12.1995 (Stand 01.01.2018)
+vom 05.12.1995 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -53,7 +53,7 @@ beschliesst:
 
 <sup>2</sup> Für besondere Kontrollen kann der Kantonschemiker oder die Kantonschemikerin weitere Kontrollorgane einsetzen.
 
-<sup>3</sup> Als Kontrollorgane können nur Personen eingesetzt werden, welche die Voraussetzungen gemäss der eidgenössischen Verordnung über den Vollzug der Lebensmittelgesetzgebung (LMVV) vom 16. Dezember 2016[^10] erfüllen. \*
+<sup>3</sup> Als Kontrollorgane können nur Personen eingesetzt werden, welche die Voraussetzungen gemäss der eidgenössischen Verordnung über den Vollzug der Lebensmittelgesetzgebung (LMVV) vom 27. Mai 2020[^10] erfüllen. \*
 
 ###### § 5 Dienststelle Lebensmittelkontrolle und Verbraucherschutz[^11]
 
@@ -103,25 +103,26 @@ beschliesst:
 - b. \* …
 - c. \* …
 
-<sup>2</sup> Für Kontrollen, die zu Beanstandungen führen, gilt der Gebührenrahmen nach Artikel 113 LMVV. \*
+<sup>2</sup> Für Kontrollen, die zu Beanstandungen führen, gilt der Gebührenrahmen nach Artikel 112 Absatz 2 LMVV[^14]. \*
 
-<sup>3</sup> Für besondere Dienstleistungen und Kontrollen, die nicht von Amtes wegen durchgeführt werden, wie beispielsweise Etiketten- und Planbeurteilungen, sowie für besondere Aufwendungen bei Inspektionen, wie beispielsweise Fotografien und erweiterte Abklärungen, beträgt der Stundenansatz 80 bis 170 Franken. \*
+<sup>3</sup> Für Kontrollen, die zu Beanstandungen führen, für besondere Dienstleistungen und Kontrollen, die nicht von Amtes wegen durchgeführt werden, wie beispielsweise Etiketten- und Planbeurteilungen, sowie für besondere Aufwendungen bei Kontrollen, wie beispielsweise Fotografien und erweiterte Abklärungen, beträgt der Stundenansatz 40 bis 85 Aufwandpunkte. Der Wert eines Aufwandpunktes beträgt Fr. 2.30. \*
 
-<sup>4</sup> Die Gebührenhöhe für Laboruntersuchungen bemisst sich nach dem vom Verband der Kantonschemiker der Schweiz erarbeiteten Gebührentarif. Der Wert eines Aufwandpunktes beträgt Fr. 2.20. \*
+<sup>4</sup> Die Gebührenhöhe für Laboruntersuchungen bemisst sich nach dem vom Verband der Kantonschemiker der Schweiz erarbeiteten Gebührentarif. Der Wert eines Aufwandpunktes bemisst sich nach Absatz 3. \*
 
 <sup>5</sup> Daneben können folgende Gebühren anfallen:
 
-- a. Wegpauschale bei Probenerhebungen und Inspektionen
-- b. erster beanstandeter Sachverhalt bei Inspektionen
-- c. jeder weitere beanstandete Sachverhalt
+- a. \* Wegpauschale bei Probenerhebungen und Kontrollen
+- b. \* erster beanstandeter Sachverhalt bei Kontrollen
+- c. \* jeder weitere beanstandete Sachverhalt
+- d. \* Administration (pro Stunde)
 
-<sup>6</sup> Im Übrigen gelten der Gebührentarif und die Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^14].
+<sup>6</sup> Im Übrigen gelten der Gebührentarif und die Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^15].
 
 # 4 Rechtsschutz
 
 ###### § 13 \* Rechtsmittel
 
-<sup>1</sup> Gegen Verfügungen der Kontrollorgane der Lebensmittelkontrolle sowie der Prüfungskommission für Lebensmittelkontrolleure und -kontrolleurinnen kann innerhalb von fünf Tagen schriftlich und begründet Einsprache bei der Dienststelle Lebensmittelkontrolle und Verbraucherschutz erhoben werden. Das Rechtsmittelverfahren gegen den Einspracheentscheid bestimmt sich nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^15], soweit das eidgenössische Recht nichts anderes vorsieht.
+<sup>1</sup> Gegen Verfügungen der Kontrollorgane der Lebensmittelkontrolle sowie der Prüfungskommission für Lebensmittelkontrolleure und -kontrolleurinnen kann innerhalb von zehn Tagen schriftlich und begründet Einsprache bei der Dienststelle Lebensmittelkontrolle und Verbraucherschutz erhoben werden. Das Rechtsmittelverfahren gegen den Einspracheentscheid bestimmt sich nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^16], soweit das eidgenössische Recht nichts anderes vorsieht. \*
 
 ###### § 14 Aufschiebende Wirkung
 
@@ -129,17 +130,17 @@ beschliesst:
 
 ###### § 15 Verfahren
 
-<sup>1</sup> Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^16].
+<sup>1</sup> Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^17].
 
 ###### § 16 Haftung
 
-<sup>1</sup> Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des kantonalen Haftungsgesetzes vom 13. September 1988[^17].
+<sup>1</sup> Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des kantonalen Haftungsgesetzes vom 13. September 1988[^18].
 
 # 5 Schlussbestimmungen
 
 ###### § 17 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Vollziehungsverordnung zum Bundesgesetz betreffend den Verkehr mit Lebensmitteln und Gebrauchsgegenständen vom 26. Juli 1968[^18] wird aufgehoben.
+<sup>1</sup> Die Vollziehungsverordnung zum Bundesgesetz betreffend den Verkehr mit Lebensmitteln und Gebrauchsgegenständen vom 26. Juli 1968[^19] wird aufgehoben.
 
 ###### § 18 Inkrafttreten
 
@@ -161,6 +162,7 @@ G 1995 477
 | § 4 Abs. 3 | 24.04.2007 | 01.01.2008 | geändert | G 2007 48 |
 | § 4 Abs. 3 | 10.11.2015 | 01.01.2016 | geändert | G 2015 317 |
 | § 4 Abs. 3 | 19.12.2017 | 01.01.2018 | geändert | G 2017-117 |
+| § 4 Abs. 3 | 10.12.2024 | 01.01.2025 | geändert | G 2024-093 |
 | § 5 Abs. 4 | 21.03.2000 | 01.04.2000 | eingefügt | G 2000 166 |
 | § 5 Abs. 4 | 19.12.2017 | 01.01.2018 | geändert | G 2017-117 |
 | § 6 Abs. 1 | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
@@ -183,9 +185,17 @@ G 1995 477
 | § 12 Abs. 1, b. | 19.12.2017 | 01.01.2018 | aufgehoben | G 2017-117 |
 | § 12 Abs. 1, c. | 19.12.2017 | 01.01.2018 | aufgehoben | G 2017-117 |
 | § 12 Abs. 2 | 19.12.2017 | 01.01.2018 | geändert | G 2017-117 |
+| § 12 Abs. 2 | 10.12.2024 | 01.01.2025 | geändert | G 2024-093 |
 | § 12 Abs. 3 | 19.12.2017 | 01.01.2018 | geändert | G 2017-117 |
+| § 12 Abs. 3 | 10.12.2024 | 01.01.2025 | geändert | G 2024-093 |
 | § 12 Abs. 4 | 10.11.2015 | 01.01.2016 | geändert | G 2015 317 |
+| § 12 Abs. 4 | 10.12.2024 | 01.01.2025 | geändert | G 2024-093 |
+| § 12 Abs. 5, a. | 10.12.2024 | 01.01.2025 | geändert | G 2024-093 |
+| § 12 Abs. 5, b. | 10.12.2024 | 01.01.2025 | geändert | G 2024-093 |
+| § 12 Abs. 5, c. | 10.12.2024 | 01.01.2025 | geändert | G 2024-093 |
+| § 12 Abs. 5, d. | 10.12.2024 | 01.01.2025 | eingefügt | G 2024-093 |
 | § 13 | 24.04.2007 | 01.01.2008 | geändert | G 2007 48 |
+| § 13 Abs. 1 | 10.12.2024 | 01.01.2025 | geändert | G 2024-093 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -226,6 +236,15 @@ G 1995 477
 | 19.12.2017 | 01.01.2018 | § 12 Abs. 1, c. | aufgehoben | G 2017-117 |
 | 19.12.2017 | 01.01.2018 | § 12 Abs. 2 | geändert | G 2017-117 |
 | 19.12.2017 | 01.01.2018 | § 12 Abs. 3 | geändert | G 2017-117 |
+| 10.12.2024 | 01.01.2025 | § 4 Abs. 3 | geändert | G 2024-093 |
+| 10.12.2024 | 01.01.2025 | § 12 Abs. 2 | geändert | G 2024-093 |
+| 10.12.2024 | 01.01.2025 | § 12 Abs. 3 | geändert | G 2024-093 |
+| 10.12.2024 | 01.01.2025 | § 12 Abs. 4 | geändert | G 2024-093 |
+| 10.12.2024 | 01.01.2025 | § 12 Abs. 5, a. | geändert | G 2024-093 |
+| 10.12.2024 | 01.01.2025 | § 12 Abs. 5, b. | geändert | G 2024-093 |
+| 10.12.2024 | 01.01.2025 | § 12 Abs. 5, c. | geändert | G 2024-093 |
+| 10.12.2024 | 01.01.2025 | § 12 Abs. 5, d. | eingefügt | G 2024-093 |
+| 10.12.2024 | 01.01.2025 | § 13 Abs. 1 | geändert | G 2024-093 |
 
 [^1]: SR 817.0
 [^2]: SR 910.12
@@ -240,8 +259,9 @@ G 1995 477
 [^11]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in den §§ 5, 8, 11 und 13 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
 [^12]: SR 916.51
 [^13]: SR 817.0
-[^14]: SRL Nr. 681
-[^15]: SRL Nr. 40
+[^14]: SR 817.042
+[^15]: SRL Nr. 681
 [^16]: SRL Nr. 40
-[^17]: SRL Nr. 23
-[^18]: V XVII 549 (SRL Nr. 843)
+[^17]: SRL Nr. 40
+[^18]: SRL Nr. 23
+[^19]: V XVII 549 (SRL Nr. 843)
