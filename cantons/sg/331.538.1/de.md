@@ -1,19 +1,19 @@
 ---
 jurisdiction: "SG"
 number: "331.538.1"
-title: "Regierungsbeschluss über die Prämienverbilligung 2024 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat"
+title: "Regierungsbeschluss über die Prämienverbilligung 2025 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat, in Island, Norwegen und im Vereinigten Königreich"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.538.1/versions/3569/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.538.1/versions/3725/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16110"
 format: "lexwork"
 ---
 
 331.538.1
 
-Regierungsbeschluss<br>über die Prämienverbilligung 2024 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat
+Regierungsbeschluss<br>über die Prämienverbilligung 2025 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat, in Island, Norwegen und im Vereinigten Königreich
 
-vom 05.12.2023 (Stand 01.01.2024)
+vom 10.12.2024 (Stand 01.01.2025)
 
 Die Regierung des Kantons St.Gallen
 
@@ -38,17 +38,17 @@ als Beschluss:[^2]
 <sup>1</sup> Die regionalen Referenzprämien betragen:
 
 - a) für eine erwachsene Person ab dem 26. Altersjahr:
-  -  Region 1: Fr. 5'692.80
-  -  Region 2: Fr. 5'274.–
-  -  Region 3: Fr. 5'021.40
+  -  Region 1: Fr. 6'054.60
+  -  Region 2: Fr. 5'659.20
+  -  Region 3: Fr. 5'448.–
 - b) für eine erwachsene Person bis zum vollendeten 25. Altersjahr:
-  -  Region 1: Fr. 4'148.40
-  -  Region 2: Fr. 3'877.20
-  -  Region 3: Fr. 3'711.60
+  -  Region 1: Fr. 4'345.20
+  -  Region 2: Fr. 4'070.40
+  -  Region 3: Fr. 3'932.40
 - c) für ein Kind:
-  -  Region 1: Fr. 1'334.40
-  -  Region 2: Fr. 1'237.20
-  -  Region 3: Fr. 1'180.80
+  -  Region 1: Fr. 1'408.80
+  -  Region 2: Fr. 1'305.60
+  -  Region 3: Fr. 1'260.–
 
 # (2.) II. Belastungsgrenzen
 
@@ -58,18 +58,18 @@ als Beschluss:[^2]
 
 ###### Art. 5 Höhe
 
-<sup>1</sup> Für erwerbstätige Personen mit einem massgebenden Einkommen bis Fr. 17'500.– beträgt die Belastungsgrenze: 10,40 Prozent. Diese erhöht sich für das gesamte massgebende Einkommen um je 0,0002 Prozentpunkte für jeden Franken, um den es Fr. 17'500.– übersteigt.
+<sup>1</sup> Für erwerbstätige Personen mit einem massgebenden Einkommen bis Fr. 18'700.– beträgt die Belastungsgrenze: 12,55 Prozent. Diese erhöht sich für das gesamte massgebende Einkommen um je 0,0002 Prozentpunkte für jeden Franken, um den es Fr. 18'700.– übersteigt.
 
-<sup>2</sup> Für erwerbstätige Personen und mitversicherte Ehepartnerinnen oder -partner mit einem massgebenden Einkommen bis Fr. 26'250.– beträgt die Belastungsgrenze: 10,40 Prozent. Diese erhöht sich für das gesamte massgebende Einkommen um je 0,0003 Prozentpunkte für jeden Franken, um den es Fr. 26'250.– übersteigt.
+<sup>2</sup> Für erwerbstätige Personen und mitversicherte Ehepartnerinnen oder -partner mit einem massgebenden Einkommen bis Fr. 28'050.– beträgt die Belastungsgrenze: 12,55 Prozent. Diese erhöht sich für das gesamte massgebende Einkommen um je 0,0003 Prozentpunkte für jeden Franken, um den es Fr. 28'050.– übersteigt.
 
 <sup>3</sup> Für erwerbstätige Personen und mitversicherte Kinder gilt Folgendes:
 
-- a) Bis zu einem massgebenden Einkommen von Fr. 17'500.–, zuzüglich Fr. 8'750.– für jede weitere erwachsene Person bis zum vollendeten 25. Altersjahr und zuzüglich Fr. 5'250.– für jedes Kind beträgt die Belastungsgrenze: 9,20 Prozent.
+- a) Bis zu einem massgebenden Einkommen von Fr. 18'700.–, zuzüglich Fr. 9'350.– für jede weitere erwachsene Person bis zum vollendeten 25. Altersjahr und zuzüglich Fr. 5'610.– für jedes Kind beträgt die Belastungsgrenze: 11,35 Prozent.
 - b) Für jeden Franken, den das massgebende Einkommen den Betrag nach Bst. a dieser Bestimmung übersteigt, erhöht sich die Belastungsgrenze für das gesamte massgebende Einkommen um 0,0002 Prozentpunkte für die erwerbstätige Person, zuzüglich 0,00005 Prozentpunkte für jede weitere erwachsene Person bis zum vollendeten 25. Altersjahr und zuzüglich 0,00003 Prozentpunkte für jedes Kind. Die maximale Erhöhung der Belastungsgrenze beträgt 0,0003 Prozentpunkte.
 
 <sup>4</sup> Für erwerbstätige Personen und mitversicherte Ehepartnerinnen oder -partner sowie mitversicherte Kinder gilt Folgendes:
 
-- a) Bis zu einem massgebenden Einkommen von Fr. 26'250.–, zuzüglich Fr. 8'750.– für jede weitere erwachsene Person bis zum vollendeten 25. Altersjahr und zuzüglich Fr. 5'250.– für jedes Kind beträgt die Belastungsgrenze: 10,65 Prozent.
+- a) Bis zu einem massgebenden Einkommen von Fr. 28'050.–, zuzüglich Fr. 9'350.– für jede weitere erwachsene Person bis zum vollendeten 25. Altersjahr und zuzüglich Fr. 5'610.– für jedes Kind beträgt die Belastungsgrenze: 12,80 Prozent.
 - b) Für jeden Franken, den das massgebende Einkommen den Betrag nach Bst. a dieser Bestimmung übersteigt, erhöht sich die Belastungsgrenze für das gesamte massgebende Einkommen um 0,00025 Prozentpunkte für die erwerbstätige Person und die mitversicherte Ehepartnerin oder den mitversicherten Ehepartner, zuzüglich 0,00005 Prozentpunkte für jede weitere erwachsene Person bis zum vollendeten 25. Altersjahr und zuzüglich 0,00003 Prozentpunkte für jedes Kind. Die maximale Erhöhung der Belastungsgrenze beträgt 0,00035 Prozentpunkte.
 
 # (3.) III. Obergrenze des Einkommens
@@ -78,18 +78,18 @@ als Beschluss:[^2]
 
 <sup>1</sup> Die massgebende Obergrenze des Bruttoeinkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^4] beträgt:
 
-- a) für Alleinstehende ohne Kinder Fr. 52'300.–
-- b) für Alleinstehende mit einem Kind Fr. 82'300.–
-- c) für Alleinstehende mit zwei Kindern Fr. 82'300.–
-- d) für Alleinstehende mit drei Kindern Fr. 89'000.–
-- e) für Alleinstehende mit vier Kindern Fr. 95'700.–
-- f) für Alleinstehende mit fünf und mehr Kindern Fr. 102'300.–
-- g) für Verheiratete ohne Kinder Fr. 78'500.–
-- h) für Verheiratete mit einem Kind Fr. 108'500.–
-- i) für Verheiratete mit zwei Kindern Fr. 108'500.–
-- j) für Verheiratete mit drei Kindern Fr. 115'200.–
-- k) für Verheiratete mit vier Kindern Fr. 121'800.–
-- l) für Verheiratete mit fünf und mehr Kindern Fr. 128'500.–
+- a) für Alleinstehende ohne Kinder Fr. 53'800.–
+- b) für Alleinstehende mit einem Kind Fr. 84'700.–
+- c) für Alleinstehende mit zwei Kindern Fr. 84'700.–
+- d) für Alleinstehende mit drei Kindern Fr. 91'300.–
+- e) für Alleinstehende mit vier Kindern Fr. 98'000.–
+- f) für Alleinstehende mit fünf und mehr Kindern Fr. 104'700.–
+- g) für Verheiratete ohne Kinder Fr. 80'700.–
+- h) für Verheiratete mit einem Kind Fr. 111'600.–
+- i) für Verheiratete mit zwei Kindern Fr. 111'600.–
+- j) für Verheiratete mit drei Kindern Fr. 118'200.–
+- k) für Verheiratete mit vier Kindern Fr. 124'900.–
+- l) für Verheiratete mit fünf und mehr Kindern Fr. 131'600.–
 
 <sup>2</sup> Art. 12 Abs. 3 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^5] wird sachgemäss angewendet.
 
@@ -97,24 +97,24 @@ als Beschluss:[^2]
 
 ###### Art. 7 Umrechnung in die Kaufkraft im Wohnsitzstaat
 
-<sup>1</sup> Für die Umrechnung des für Prämienverbilligungen nach Art. 65 Abs. 1 und 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^6] anrechenbaren Einkommens in die Kaufkraft im Wohnsitzstaat der anspruchsberechtigten Person werden die Umrechnungsfaktoren nach Art. 1 der Verordnung des Eidgenössischen Departementes des Innern über die Preisniveauindizes und die Durchschnittsprämien 2024 für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen[^7] angewendet.
+<sup>1</sup> Für die Umrechnung des für Prämienverbilligungen nach Art. 65 Abs. 1 und 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^6] anrechenbaren Einkommens in die Kaufkraft im Wohnsitzstaat der anspruchsberechtigten Person werden die Umrechnungsfaktoren nach Art. 1 der Verordnung des Eidgenössischen Departementes des Innern über die Preisniveauindizes und die Durchschnittsprämien 2025 für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island, in Norwegen und im Vereinigten Königreich[^7] angewendet.
 
-nGS 2023-084
+nGS 2024-066
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 2023-084 | 05.12.2023 | 01.01.2024 |
+| Erlass | Grunderlass | 2024-066 | 10.12.2024 | 01.01.2025 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 05.12.2023 | 01.01.2024 | Erlass | Grunderlass | 2023-084 |
+| 10.12.2024 | 01.01.2025 | Erlass | Grunderlass | 2024-066 |
 
 [^1]: sGS 331.111.
-[^2]: In Vollzug ab 1. Januar 2024.
+[^2]: In Vollzug ab 1. Januar 2025.
 [^3]: sGS 331.111.
 [^4]: SR 832.10.
 [^5]: sGS 331.111.
