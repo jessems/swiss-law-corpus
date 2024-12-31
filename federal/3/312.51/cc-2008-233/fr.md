@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/233"
 title: "Ordonnance du 27 février 2008 sur l'aide aux victimes d'infractions (Ordonnance sur l'aide aux victimes, OAVI)"
 short: "OAVI"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/233/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-233-20200101-fr-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/233/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-233-20250101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur l’aide aux victimes d’infractions
 
 (Ordonnance sur l’aide aux victimes, OAVI)
 
-du 27 février 2008 (État le 1<sup>er</sup> janvier 2020)
+du 27 février 2008 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -72,7 +72,7 @@ En l’absence de réglementation entre deux cantons, le canton qui a accordé d
 
 <sup>2</sup>
 
-La contribution forfaitaire s’élève à 1069 francs.[^5] Le Département fédéral de justice et police (DFJP) adapte le montant de la contribution tous les cinq ans.[^6] Sont déterminants:
+La contribution forfaitaire s’élève à 1267 francs.[^5] Le Département fédéral de justice et police (DFJP) adapte le montant de la contribution tous les cinq ans.[^6] Sont déterminants:
 
 - a. le nombre de dossiers établis par les centres de consultation selon la dernière statistique de l’aide aux victimes, et
 - b. les dépenses des cantons relatives aux coûts d’exploitation des centres de consultation et aux coûts de l’aide immédiate et de l’aide à plus long terme, pour l’année précédente.
@@ -145,7 +145,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2009.
 [^2]: RS 831.30
 [^3]: RS 831.30
 [^4]: RS 831.30
-[^5]: Nouvelle teneur selon le ch. I de l’O du DFJP du 14 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4109).
+[^5]: Nouvelle teneur selon le ch. I de l’O du DFJP du 10 sept. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 537).
 [^6]: Nouvelle teneur de la phrase selon le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2775).
 [^7]: RS 831.30
 [^8]: RS 0.312.5
