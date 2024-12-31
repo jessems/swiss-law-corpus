@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "788b"
 title: "Verordnung zum Gesetz über die Schiffssteuer"
 lang: "de"
-version: "2003-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/788b/versions/2505/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/788b/versions/4319/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11207"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die Schiffssteuer
 
-vom 10.03.1998 (Stand 01.07.2003)
+vom 10.03.1998 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -73,7 +73,9 @@ beschliesst:
 
 ###### § 10 Zahlungsverzug
 
-<sup>1</sup> Steuerpflichtigen, welche die Steuerrechnung nicht innert 30 Tagen seit Fälligkeit begleichen, werden nach erfolgloser Mahnung der Schiffsausweis und die Kontrollschilder entzogen oder verweigert.
+<sup>1</sup> Bei Nichteinhaltung der Zahlungsfrist wird die steuerpflichtige Person gemahnt. Nach erfolgloser Mahnung erlässt das Strassenverkehrsamt eine Zahlungsverfügung; die Bearbeitungsgebühr beträgt 50 Franken. \*
+
+<sup>2</sup> Wird die Steuer nach Zustellung der Zahlungsverfügung nicht entrichtet, werden der Schiffsausweis und die Kontrollschilder entzogen oder verweigert. \*
 
 ###### § 11 Verjährung
 
@@ -120,12 +122,16 @@ G 1998 83
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 10.03.1998 | 01.04.1998 | Erstfassung | G 1998 83 |
+| § 10 Abs. 1 | 10.12.2024 | 01.01.2025 | geändert | G 2024-097 |
+| § 10 Abs. 2 | 10.12.2024 | 01.01.2025 | eingefügt | G 2024-097 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 10.03.1998 | 01.04.1998 | Erlass | Erstfassung | G 1998 83 |
+| 10.12.2024 | 01.01.2025 | § 10 Abs. 1 | geändert | G 2024-097 |
+| 10.12.2024 | 01.01.2025 | § 10 Abs. 2 | eingefügt | G 2024-097 |
 
 [^1]: SRL Nr. 788a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: Departementsbezeichnung in den §§ 15 und 16 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
