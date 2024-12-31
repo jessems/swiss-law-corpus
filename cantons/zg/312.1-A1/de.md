@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "312.1-A1"
 title: "Übertretungsstrafgesetz (Anhang: Bussenkatalog gemäss § 15 ÜStG)"
 lang: "de"
-version: "2023-07-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/312.1-A1/versions/2425/show_as_json"
+version: "2025-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/312.1-A1/versions/2642/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21553"
 format: "lexwork"
 ---
@@ -15,11 +15,15 @@ format: "lexwork"
 
 (ÜStG)
 
-Vom 23. Mai 2013 (Stand 1. Juli 2023)
+Vom 23. Mai 2013 (Stand 1. Januar 2025)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf Art. 335 des Schweizerischen Strafgesetzbuchs (StGB) vom 21. Dezember 1937[^1] und auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^2], \*
+gestützt auf
+
+• Art. 335 des Schweizerischen Strafgesetzbuchs (StGB) vom 21. Dezember 1937[^1]
+
+• § 41 Abs. 1 Bst. b der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^2], \*
 
 beschliesst:
 
@@ -111,10 +115,17 @@ beschliesst:
 
 <sup>1</sup> Busse in Franken
 
-- 7.1 Vorsätzlicher oder fahrlässiger Verstoss gegen eingeschränkte oder verbotene störende Tätigkeiten im Wald (§ 9 Abs. 3 in Verbindung mit § 33 EG Waldgesetz[^12]): 100.–
-- 7.2 Vorsätzliches oder fahrlässiges Missachten der Melde- und Bewilligungspflicht für Veranstaltungen im Wald (§ 11 in Verbindung mit § 33 EG Waldgesetz): 200.–
+- 7.1 \* Verstoss gegen eingeschränkte oder verbotene störende Tätigkeiten im Wald (§ 9 Abs. 3 in Verbindung mit § 33 EG Waldgesetz[^12]): 100.–
+- 7.2 \* Missachten der Melde- und Bewilligungspflicht für Veranstaltungen im Wald (§ 11 in Verbindung mit § 33 EG Waldgesetz): 200.–
 - 7.3 \* …
-- 7.4 Vorsätzliche oder fahrlässige nachteilige Nutzung des Waldes ohne Ausnahmebewilligung (§ 11a in Verbindung mit 33 EG Waldgesetz): 100.–
+- 7.4 \* Nachteilige Nutzung des Waldes ohne Ausnahmebewilligung (§ 11a in Verbindung mit 33 EG Waldgesetz): 100.–
+- 7.5 \* Laufenlassen von Hunden ausser Sichtdistanz im Wald und am Waldrand (§ 9 Abs. 4 in Verbindung mit § 33 EG Waldgesetz): 100.–
+- 7.6 \* Verstoss gegen die Hundeleinenpflicht im Wald und am Waldrand vom 1. April bis 31. Juli (§ 9 Abs. 4 in Verbindung mit § 33 EG Waldgesetz): 100.–
+- 7.7 \* Nicht jederzeit abrufbare Hunde im Wald und am Waldrand (§ 9 Abs. 4 in Verbindung mit § 33 EG Waldgesetz): 100.–
+- 7.8 \* Missachten des Verbots, Feuer zu entfachen (§ 16 Abs. 4 in Verbindung mit § 33 EG Waldgesetz): 200.–
+- 7.9 \* Fliegenlassen von Drohnen im Wald bis 50 Meter über Boden (§ 9 Abs. 5 in Verbindung mit § 33 EG Waldgesetz): 100.–
+
+<sup>2</sup> Die Tatbestände von Abs. 1 sind erfüllt, wenn sie vorsätzlich oder fahrlässig begangen werden. \*
 
 GS 2013/052
 
@@ -154,6 +165,16 @@ GS 2013/052
 | 27.01.2022 | 01.05.2022 | Ziff. 5 Abs. 1, 5.3 | aufgehoben | GS 2022/024 |
 | 27.01.2022 | 01.05.2022 | Ziff. 7 Abs. 1, 7.3 | aufgehoben | GS 2022/024 |
 | 26.01.2023 | 01.07.2023 | Ziff. 1 Abs. 1, 1.13 | aufgehoben | GS 2023/019 |
+| 25.01.2024 | 01.01.2025 | Ingress | geändert | GS 2024/066 |
+| 25.01.2024 | 01.01.2025 | Ziff. 7 Abs. 1, 7.1 | geändert | GS 2024/066 |
+| 25.01.2024 | 01.01.2025 | Ziff. 7 Abs. 1, 7.2 | geändert | GS 2024/066 |
+| 25.01.2024 | 01.01.2025 | Ziff. 7 Abs. 1, 7.4 | geändert | GS 2024/066 |
+| 25.01.2024 | 01.01.2025 | Ziff. 7 Abs. 1, 7.5 | eingefügt | GS 2024/066 |
+| 25.01.2024 | 01.01.2025 | Ziff. 7 Abs. 1, 7.6 | eingefügt | GS 2024/066 |
+| 25.01.2024 | 01.01.2025 | Ziff. 7 Abs. 1, 7.7 | eingefügt | GS 2024/066 |
+| 25.01.2024 | 01.01.2025 | Ziff. 7 Abs. 1, 7.8 | eingefügt | GS 2024/066 |
+| 25.01.2024 | 01.01.2025 | Ziff. 7 Abs. 1, 7.9 | eingefügt | GS 2024/066 |
+| 25.01.2024 | 01.01.2025 | Ziff. 7 Abs. 2 | eingefügt | GS 2024/066 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -161,6 +182,7 @@ GS 2013/052
 |---|---|---|---|---|
 | Erlass | 23.05.2013 | 01.10.2013 | Erstfassung | GS 2013/052 |
 | Ingress | 27.01.2022 | 01.05.2022 | geändert | GS 2022/024 |
+| Ingress | 25.01.2024 | 01.01.2025 | geändert | GS 2024/066 |
 | Ziff. 1 Abs. 1, 1.13 | 26.01.2023 | 01.07.2023 | aufgehoben | GS 2023/019 |
 | Ziff. 1 Abs. 1, 1.14 | 10.12.2015 | 27.02.2016 | eingefügt | GS 2016/008 |
 | Ziff. 3 Abs. 1, 3.2 | 27.01.2022 | 01.05.2022 | aufgehoben | GS 2022/024 |
@@ -190,7 +212,16 @@ GS 2013/052
 | Ziff. 5 Abs. 1, 5.1 | 27.01.2022 | 01.05.2022 | aufgehoben | GS 2022/024 |
 | Ziff. 5 Abs. 1, 5.2 | 27.01.2022 | 01.05.2022 | aufgehoben | GS 2022/024 |
 | Ziff. 5 Abs. 1, 5.3 | 27.01.2022 | 01.05.2022 | aufgehoben | GS 2022/024 |
+| Ziff. 7 Abs. 1, 7.1 | 25.01.2024 | 01.01.2025 | geändert | GS 2024/066 |
+| Ziff. 7 Abs. 1, 7.2 | 25.01.2024 | 01.01.2025 | geändert | GS 2024/066 |
 | Ziff. 7 Abs. 1, 7.3 | 27.01.2022 | 01.05.2022 | aufgehoben | GS 2022/024 |
+| Ziff. 7 Abs. 1, 7.4 | 25.01.2024 | 01.01.2025 | geändert | GS 2024/066 |
+| Ziff. 7 Abs. 1, 7.5 | 25.01.2024 | 01.01.2025 | eingefügt | GS 2024/066 |
+| Ziff. 7 Abs. 1, 7.6 | 25.01.2024 | 01.01.2025 | eingefügt | GS 2024/066 |
+| Ziff. 7 Abs. 1, 7.7 | 25.01.2024 | 01.01.2025 | eingefügt | GS 2024/066 |
+| Ziff. 7 Abs. 1, 7.8 | 25.01.2024 | 01.01.2025 | eingefügt | GS 2024/066 |
+| Ziff. 7 Abs. 1, 7.9 | 25.01.2024 | 01.01.2025 | eingefügt | GS 2024/066 |
+| Ziff. 7 Abs. 2 | 25.01.2024 | 01.01.2025 | eingefügt | GS 2024/066 |
 
 [^1]: SR 311.0
 [^2]: BGS 111.1
