@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "311.12"
 title: "Verordnung über den Schutz vor Passivrauchen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.12/versions/1349/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.12/versions/3693/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16939"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Schutz vor Passivrauchen
 
 (VSP)
 
-vom 16.02.2010 (Stand 01.01.2014)
+vom 16.02.2010 (Stand 01.01.2025)
 
 Die Regierung des Kantons St.Gallen
 
@@ -115,6 +115,12 @@ als Verordnung:[^3]
 
 <sup>1</sup> Die zuständigen kantonalen Stellen und die zuständige Gemeindebehörde können allgemein zugängliche Räume und Rauchzimmer während den Öffnungszeiten unangemeldet auf die Einhaltung der Bestimmungen der Gesetzgebung über den Schutz vor dem Passivrauchen überprüfen.
 
+# (2<sup>bis</sup>.) II<sup>bis</sup>. Testkäufe\*
+
+###### Art. 10a\* Zuständige Behörde des Kantons
+
+<sup>1</sup> Das Amt für Gesundheitsvorsorge ist zuständige kantonale Behörde für Testkäufe nach Art. 24 des Bundesgesetzes über Tabakprodukte und elektronische Zigaretten vom 1. Oktober 2021[^24].
+
 # (3.) III. Strafbestimmung
 
 ###### Art. 11 Busse
@@ -123,7 +129,7 @@ als Verordnung:[^3]
 
 # (4.) IV. Schlussbestimmungen
 
-###### Art. 12 [^24]
+###### Art. 12 [^25]
 
 ###### Art. 13 Übergangsbestimmungen a) bauliche und betriebliche Anforderungen an bestehende Rauchzimmer
 
@@ -159,6 +165,8 @@ nGS 45–45
 | Art. 6, Abs. 1 | geändert | 2014-012 | 19.11.2013 | 01.01.2014 |
 | Art. 6, Abs. 1, a) | aufgehoben | 2014-012 | 19.11.2013 | 01.01.2014 |
 | Art. 6, Abs. 1, b) | aufgehoben | 2014-012 | 19.11.2013 | 01.01.2014 |
+| Gliederungstitel 2<sup>bis</sup>. | eingefügt | 2024-046 | 19.11.2024 | 01.01.2025 |
+| Art. 10a | eingefügt | 2024-046 | 19.11.2024 | 01.01.2025 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -174,6 +182,8 @@ nGS 45–45
 | 19.11.2013 | 01.01.2014 | Art. 6, Abs. 1 | geändert | 2014-012 |
 | 19.11.2013 | 01.01.2014 | Art. 6, Abs. 1, a) | aufgehoben | 2014-012 |
 | 19.11.2013 | 01.01.2014 | Art. 6, Abs. 1, b) | aufgehoben | 2014-012 |
+| 19.11.2024 | 01.01.2025 | Gliederungstitel 2<sup>bis</sup>. | eingefügt | 2024-046 |
+| 19.11.2024 | 01.01.2025 | Art. 10a | eingefügt | 2024-046 |
 
 [^1]: sGS 311.1.
 [^2]: Bundesgesetz zum Schutz vor Passivrauchen (PaRG) [SR 818.31, AS 2009, 6285]; eidg Verordnung zum Schutz vor Passivrauchen (PaRV) [SR 831.311, AS 2009, 6289].
@@ -198,4 +208,5 @@ nGS 45–45
 [^21]: Art. 6 Abs. 1 PaRV, SR 818.311.
 [^22]: SR 822.11.
 [^23]: SR 935.52.
-[^24]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^24]: SR 818.32.
+[^25]: Änderungen bisherigen Rechts werden nicht aufgeführt.
