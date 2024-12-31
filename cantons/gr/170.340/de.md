@@ -3,170 +3,86 @@ jurisdiction: "GR"
 number: "170.340"
 title: "Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente und Dienststellen"
 lang: "de"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/242121/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263050/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9456"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-170.340
+Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente und Dienststellen
 
-Verordnung betreffend die Übertragung von Befugnissen
-der Regierung auf die Departemente und Dienststellen
-Vom 17. September 2019 (Stand 1. Oktober 2019)
+Vom 17. September 2019 (Stand 1. Januar 2025)
 
-Gestützt auf Art. 22 des Regierungs- und Verwaltungsorganisationsgesetzes
-(RVOG)1)
+Gestützt auf Art. 22 des Regierungs- und Verwaltungsorganisationsgesetzes (RVOG)[^1]
+
 von der Regierung erlassen am 17. September 2019
-Art. 1
-Befugnisse gemäss EGzZGB
-1
-Folgende Befugnisse gemäss Artikel 15 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch2) werden an das Amt für Migration und Zivilrecht delegiert:
-a)
-Bewilligung von Namensänderungen (Art. 30 Abs. 1 ZGB);
-b)
-Klage auf Ungültigerklärung der Ehe (Art. 106 Abs. 1 ZGB);
-c)
-Klage auf Ungültigkeit der eingetragenen Partnerschaft (Art. 9 Abs. 2 PartG);
-d)
-Bewilligung zur Eheschliessung von Ausländern (Art. 43 Abs. 2 und 3 IPRG).
-Art. 2
-Wahl Fleischinspektor
-1
-Die Befugnis zur Wahl des Fleischinspektors gemäss Artikel 5 Absatz 1 der Kantonalen Fleischhygieneverordnung3) wird an das Departement delegiert.
-Art. 3
-Hilfeleistung in besonderen Fällen
-1
-Die Befugnis zur Bewilligung von Beiträgen bis 50 000 Franken im Einzelfall für
-ausserordentliche Hilfeleistungen gemäss Artikel 3 der Vollziehungsverordnung
-zum kantonalen Unterstützungsgesetz4) wird an das Departement delegiert.
 
-1)
-2)
-3)
-4)
+###### Art. 1 Befugnisse gemäss EGzZGB
 
-BR 170.300
-BR 210.100
-BR 507.400
-BR 546.260
+<sup>1</sup> Folgende Befugnisse gemäss Artikel 15 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^2] werden an das Amt für Migration und Zivilrecht delegiert:
 
-* Änderungstabellen am Schluss des Erlasses
+- a) Bewilligung von Namensänderungen (Art. 30 Abs. 1 ZGB);
+- b) Klage auf Ungültigerklärung der Ehe (Art. 106 Abs. 1 ZGB);
+- c) Klage auf Ungültigkeit der eingetragenen Partnerschaft (Art. 9 Abs. 2 PartG);
+- d) Bewilligung zur Eheschliessung von Ausländern (Art. 43 Abs. 2 und 3 IPRG).
 
-1
+###### Art. 2 Wahl Fleischinspektor
 
-170.340
-Art. 4
-Private Schwangerschaftsberatungsstellen
-1
-Die Befugnis zur Anerkennung privater Schwangerschaftsberatungsstellen und
-zum Abschluss entsprechender Vereinbarungen gemäss Artikel 2 Absatz 1 der Vollziehungsverordnung zum Bundesgesetz über die Schwangerschaftsberatungsstellen5)
-wird an das Departement delegiert.
-2
-Die Befugnis gemäss Artikel 2 Absatz 4 der Vollziehungsverordnung zum Bundesgesetz über die Schwangerschaftsberatungsstellen6), die Anerkennung unter Ansetzung einer angemessenen Frist zu entziehen, sofern die Voraussetzungen zur Anerkennung nicht mehr gegeben sind, wird an das Departement delegiert.
-Art. 5
-Förderung von Gemeindezusammenschlüssen
-1
-Die Befugnis gemäss Artikel 14 Absatz 2 und 3 des Gesetzes über den Finanzausgleich im Kanton Graubünden7), Beiträge an Projekte und Studien auszurichten, wird
-an das Departement delegiert.
-Art. 6
-Zuständigkeit gewässerschutzrechtliche Bewilligungen
-1
-Die Befugnis zur Bewilligung von Wasserentnahmen gemäss Artikel 5 Absatz 1 Litera a der Kantonalen Gewässerschutzverordnung8) und Artikel 113 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch 9) wird an das Amt für Natur
-und Umwelt delegiert.
-2
-Die Befugnis zur Bewilligung von Ausnahmen vom Gebot gemäss Artikel 5 Absatz 1 Litera b der Kantonalen Gewässerschutzverordnung10), Verbauungen und Korrektionen von Fliessgewässern in überbauten Gebieten naturnah zu gestalten, wird
-an das Amt für Natur und Umwelt delegiert.
-Art. 7
+<sup>1</sup> Die Befugnis zur Wahl des Fleischinspektors gemäss Artikel 5 Absatz 1 der Kantonalen Fleischhygieneverordnung[^3] wird an das Departement delegiert.
 
-Veterinärwesen
-1. Regionale Sammelstellen
-1
-Die Befugnis zur Bestimmung der Standorte der regionalen Sammelstellen, der
-Sammelregionen und der Zugehörigkeit der Gemeinden zu den Regionen gemäss
-Artikel 26 Absatz 1 des Kantonalen Veterinärgesetzes11) wird dem Departement
-übertragen.
+###### Art. 3 Hilfeleistung in besonderen Fällen
 
-5)
+<sup>1</sup> Die Befugnis zur Bewilligung von Beiträgen bis 50 000 Franken im Einzelfall für ausserordentliche Hilfeleistungen gemäss Artikel 3 der Vollziehungsverordnung zum kantonalen Unterstützungsgesetz[^4] wird an das Departement delegiert.
 
-BR 546.500
-BR 546.500
-7)
-BR 730.200
-8)
-BR 815.200
-9)
-BR 210.100
-10)
-BR 815.200
-11)
-BR 914.000
-6)
+###### Art. 4 Private Schwangerschaftsberatungsstellen
 
-2
+<sup>1</sup> Die Befugnis zur Anerkennung privater Schwangerschaftsberatungsstellen und zum Abschluss entsprechender Vereinbarungen gemäss Artikel 2 Absatz 1 der Vollziehungsverordnung zum Bundesgesetz über die Schwangerschaftsberatungsstellen[^5] wird an das Departement delegiert.
 
-170.340
-Art. 8
-2. Wahl der amtlichen Tierärztinnen und Tierärzte
-1
-Die Zuständigkeit für die Wahl der amtlichen Tierärztinnen und Tierärzte gemäss
-Artikel 3 Absatz 2 Litera b des Kantonalen Veterinärgesetzes12) wird dem Departement übertragen.
-Art. 9
+<sup>2</sup> Die Befugnis gemäss Artikel 2 Absatz 4 der Vollziehungsverordnung zum Bundesgesetz über die Schwangerschaftsberatungsstellen[^6], die Anerkennung unter Ansetzung einer angemessenen Frist zu entziehen, sofern die Voraussetzungen zur Anerkennung nicht mehr gegeben sind, wird an das Departement delegiert.
 
-3. Wahl der Stellvertretung der Kantonstierärztin oder des Kantonstierarztes
-1
-Die Zuständigkeit für die Wahl der Stellvertretung der Kantonstierärztin oder des
-Kantonstierarztes gemäss Artikel 3 Absatz 2 Litera a des Kantonalen Veterinärgesetzes13) wird dem Departement übertragen.
-Art. 10
-Humanitäre Hilfe
-1
-Die Standeskanzlei entscheidet über die Gewährung von humanitärer Hilfe bis zu
-einem Betrag von 50 000 Franken.
+###### Art. 5 Förderung von Gemeindezusammenschlüssen
 
-12)
-13)
+<sup>1</sup> Die Befugnis gemäss Artikel 14 Absatz 2 und 3 des Gesetzes über den Finanzausgleich im Kanton Graubünden[^7], Beiträge an Projekte und Studien auszurichten, wird an das Departement delegiert.
 
-BR 914.000
-BR 914.000
+###### Art. 6 \*…
 
-3
+###### Art. 7 Veterinärwesen 1. Regionale Sammelstellen
 
-170.340
+<sup>1</sup> Die Befugnis zur Bestimmung der Standorte der regionalen Sammelstellen, der Sammelregionen und der Zugehörigkeit der Gemeinden zu den Regionen gemäss Artikel 26 Absatz 1 des Kantonalen Veterinärgesetzes[^8] wird dem Departement übertragen.
+
+###### Art. 8 2. Wahl der amtlichen Tierärztinnen und Tierärzte
+
+<sup>1</sup> Die Zuständigkeit für die Wahl der amtlichen Tierärztinnen und Tierärzte gemäss Artikel 3 Absatz 2 Litera b des Kantonalen Veterinärgesetzes[^9] wird dem Departement übertragen.
+
+###### Art. 9 3. Wahl der Stellvertretung der Kantonstierärztin oder des Kantonstierarztes
+
+<sup>1</sup> Die Zuständigkeit für die Wahl der Stellvertretung der Kantonstierärztin oder des Kantonstierarztes gemäss Artikel 3 Absatz 2 Litera a des Kantonalen Veterinärgesetzes[^10] wird dem Departement übertragen.
+
+###### Art. 10 Humanitäre Hilfe
+
+<sup>1</sup> Die Standeskanzlei entscheidet über die Gewährung von humanitärer Hilfe bis zu einem Betrag von 50 000 Franken.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-17.09.2019
 
-4
-
-Inkrafttreten
-01.10.2019
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-AGS Fundstelle
-2019-021
-
-170.340
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 17.09.2019 | 01.10.2019 | Erlass | Erstfassung | 2019-021 |
+| 17.12.2024 | 01.01.2025 | Art. 6 | aufgehoben | 2024-050 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
 
-Beschluss
-17.09.2019
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.09.2019 | 01.10.2019 | Erstfassung | 2019-021 |
+| Art. 6 | 17.12.2024 | 01.01.2025 | aufgehoben | 2024-050 |
 
-Inkrafttreten
-01.10.2019
-
-Änderung
-Erstfassung
-
-AGS Fundstelle
-2019-021
-
-5
+[^1]: BR 170.300
+[^2]: BR 210.100
+[^3]: BR 507.400
+[^4]: BR 546.260
+[^5]: BR 546.500
+[^6]: BR 546.500
+[^7]: BR 730.200
+[^8]: BR 914.000
+[^9]: BR 914.000
+[^10]: BR 914.000
