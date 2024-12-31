@@ -1,21 +1,21 @@
 ---
 jurisdiction: "TG"
 number: "412.212"
-title: "Verordnung des Regierungsrates über die berufliche Grundbildung"
+title: "Verordnung über die berufliche Grundbildung"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.212/versions/2513/show_as_json"
+version: "2025-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.212/versions/2837/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17970"
 format: "lexwork"
 ---
 
 412.212
 
-Verordnung des Regierungsrates über die berufliche Grundbildung
+Verordnung über die berufliche Grundbildung \*
 
 (BbG)
 
-vom 25.11.2014 (Stand 01.08.2022)
+vom 25.11.2014 (Stand 01.01.2025)
 
 # 1. Unterricht an den Berufsfachschulen
 
@@ -178,17 +178,21 @@ vom 25.11.2014 (Stand 01.08.2022)
 
 ###### § 18a \* Prüfungskommission Thurgau
 
-<sup>1</sup> Die Prüfungskommission Thurgau setzt sich aus den Präsidien der einzelnen Kommissionen gemäss § 19a, einer Vertretung des Gewerbeverbandes Thurgau und der Industrie- und Handelskammer Thurgau, dem Amtschef oder der Amtschefin sowie einer weiteren Person des Amtes zusammen.
+<sup>1</sup> Die Prüfungskommission Thurgau setzt sich aus 9 bis 11 Vertreterinnen und Vertretern der verschiedenen Branchen zusammen. \*
 
-<sup>2</sup> Die Leitung obliegt dem Amtschef oder der Amtschefin. Die Administration erfolgt durch das Amt.
+<sup>1<sup>bis</sup></sup> Als Beisitzende wirken die Prüfungsleitung und ein Schulleitungsmitglied einer Berufsfachschule mit. \*
+
+<sup>2</sup> Die Leitung der Kommission obliegt dem Präsidenten oder der Präsidentin. Die Administration erfolgt durch das Amt. \*
 
 <sup>3</sup> Die Mitglieder werden vom Departement gewählt.
 
 ###### § 18b \* Aufgaben
 
-<sup>1</sup> Die Prüfungskommission Thurgau übt die Oberaufsicht über das gesamte Qualifikationsverfahren aus.
+<sup>1</sup> Die Prüfungskommission Thurgau übt die Aufsicht über das gesamte Qualifikationsverfahren aus. \*
 
-<sup>2</sup> Sie wählt die Chefexperten und Chefexpertinnen und schlägt die Mitglieder der einzelnen Kommissionen gemäss § 19a vor.
+<sup>2</sup> Sie wählt die Chefexperten und Chefexpertinnen sowie die Prüfungsexperten und Prüfungsexpertinnen. \*
+
+<sup>2<sup>bis</sup></sup> Sie erlässt unter Einbezug der Chefexperten und Chefexpertinnen Prüfungsentscheide und behandelt dagegen erhobene Einsprachen. \*
 
 <sup>3</sup> Sie regelt ihre Organisation in einer Geschäftsordnung, die der Genehmigung des Departements bedarf.
 
@@ -200,29 +204,7 @@ vom 25.11.2014 (Stand 01.08.2022)
 
 <sup>3</sup> Sie stellt den Austausch zwischen den Kantonen sicher. \*
 
-###### § 19a \* Kommissionen
-
-<sup>1</sup> Es werden drei Kommissionen gebildet, die sich aus der folgenden Anzahl von Vertreterinnen und Vertretern der entsprechenden Branchen zusammensetzen:
-
-- 1. Kommission Gewerbe, Industrie, Gesundheit und Soziales (Kommission GIGS):
-- 2. Kommission Kaufmännische Berufe (Kommission KB):
-- 3. Kommission Detailhandel (Kommission DH):
-
-<sup>2</sup> Als Beisitzende wirken die Prüfungsleitung und ein Schulleitungsmitglied einer Berufsfachschule mit.
-
-<sup>3</sup> Die Leitung der Kommissionen obliegt dem Präsidenten oder der Präsidentin. Die Administration erfolgt durch das Amt.
-
-<sup>4</sup> Die Mitglieder werden vom Departement gewählt.
-
-###### § 19b \* Aufgaben
-
-<sup>1</sup> Die Kommissionen üben die Aufsicht über die Durchführung des Qualifikationsverfahrens in den ihnen zugeteilten Berufen aus.
-
-<sup>2</sup> Sie wählen die Prüfungsexperten und Prüfungsexpertinnen und schlagen die Chefexperten und Chefexpertinnen vor und sorgen für deren Schulung.
-
-<sup>3</sup> Sie erlassen unter Einbezug der Chefexperten und Chefexpertinnen Prüfungsentscheide und behandeln dagegen erhobene Einsprachen.
-
-<sup>4</sup> Sie geben sich eine Geschäftsordnung, die der Genehmigung des Amtes bedarf.
+###### § 19a–19b \* …
 
 ###### § 20 Chefexperten und Chefexpertinnen \*
 
@@ -365,6 +347,7 @@ vom 25.11.2014 (Stand 01.08.2022)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 25.11.2014 | 01.01.2015 | Erstfassung | 48/2014 |
+| Erlasstitel | 22.10.2024 | 01.01.2025 | geändert | 43/2024​ |
 | § 6 Abs. 3 | 08.08.2016 | 01.08.2016 | geändert | 32/2016 |
 | § 10 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
 | § 10 Abs. 1, 1. | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
@@ -379,13 +362,21 @@ vom 25.11.2014 (Stand 01.08.2022)
 | § 10 Abs. 2, 3. | 05.12.2017 | 01.01.2018 | aufgehoben | 49/2017 |
 | § 18 | 30.06.2020 | 01.08.2020 | aufgehoben | 27/2020 |
 | § 18a | 30.06.2020 | 01.08.2020 | eingefügt | 27/2020 |
+| § 18a Abs. 1 | 22.10.2024 | 01.01.2025 | geändert | 43/2024​ |
+| § 18a Abs. 1<sup>bis</sup> | 22.10.2024 | 01.01.2025 | eingefügt | 43/2024​ |
+| § 18a Abs. 2 | 22.10.2024 | 01.01.2025 | geändert | 43/2024​ |
 | § 18b | 30.06.2020 | 01.08.2020 | eingefügt | 27/2020 |
+| § 18b Abs. 1 | 22.10.2024 | 01.01.2025 | geändert | 43/2024​ |
+| § 18b Abs. 2 | 22.10.2024 | 01.01.2025 | geändert | 43/2024​ |
+| § 18b Abs. 2<sup>bis</sup> | 22.10.2024 | 01.01.2025 | eingefügt | 43/2024​ |
 | § 19 | 30.06.2020 | 01.08.2020 | Titel geändert | 27/2020 |
 | § 19 Abs. 1 | 30.06.2020 | 01.08.2020 | geändert | 27/2020 |
 | § 19 Abs. 2 | 30.06.2020 | 01.08.2020 | geändert | 27/2020 |
 | § 19 Abs. 3 | 30.06.2020 | 01.08.2020 | eingefügt | 27/2020 |
 | § 19a | 30.06.2020 | 01.08.2020 | eingefügt | 27/2020 |
+| § 19a | 22.10.2024 | 01.01.2025 | aufgehoben | 43/2024​ |
 | § 19b | 30.06.2020 | 01.08.2020 | eingefügt | 27/2020 |
+| § 19b | 22.10.2024 | 01.01.2025 | aufgehoben | 43/2024​ |
 | § 20 | 30.06.2020 | 01.08.2020 | Titel geändert | 27/2020 |
 | § 20 Abs. 1 | 30.06.2020 | 01.08.2020 | geändert | 27/2020 |
 | § 20 Abs. 2 | 30.06.2020 | 01.08.2020 | eingefügt | 27/2020 |
