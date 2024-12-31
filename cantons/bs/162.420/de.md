@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.420"
 title: "Verordnung über den Schwangerschafts- und Mutterschaftsurlaub"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/240280/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249084/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4409"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Schwangerschafts- und Mutterschaftsurlaub: Verordnung
 
 Verordnung über den Schwangerschafts- und Mutterschaftsurlaub *
 (SMUV)
-Vom 13. Oktober 1987 (Stand 1. Juli 2021)
+Vom 13. Oktober 1987 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf den § 13 Abs. 2 des Personalgesetzes vom 17. November 1999 1), *
 beschliesst:
@@ -39,9 +39,11 @@ Bei befristeten Arbeitsverhältnissen endet der Lohnanspruch mit Ablauf der Befr
 
 Dauer
 
-Der Mitarbeiterin wird auf die Niederkunft hin ein bezahlter Schwangerschafts- und Mutterschaftsurlaub von 16 Wochen gewährt. Der Schwangerschaftsurlaub beginnt frühestens zwei Wochen vor der
-voraussichtlichen Niederkunft. Der Mutterschaftsurlaub dauert mindestens 14 Wochen. Er kann – unter Verzicht auf einen Schwangerschaftsurlaub – höchstens 16 Wochen nach der Niederkunft und bei
-einer Verlängerung gemäss § 2a höchstens 24 Wochen dauern. *
+Der Mitarbeiterin wird vor der Niederkunft ein bezahlter Schwangerschaftsurlaub von maximal drei
+Wochen gewährt. Dieser kann frühestens drei Wochen vor dem ärztlich errechneten Geburtstermin
+angetreten werden. *
+1bis
+Der Mitarbeiterin wird unter Vorbehalt von Abs. 6 nach der Niederkunft ein bezahlter Mutter schaftsurlaub von 16 Wochen gewährt. *
 2
 Die individuelle Regelung des Schwangerschafts- und/oder Mutterschaftsurlaubs ist spätestens vier
 Monate vor der voraussichtlichen Niederkunft mit der Vorgesetzten bzw. dem Vorgesetzten und der
@@ -49,25 +51,25 @@ Personalchefin bzw. dem Personalchef schriftlich zu vereinbaren. Über den vorau
 der Niederkunft ist ein Arztzeugnis vorzulegen. *
 3
 Der Anspruch auf bezahlten Mutterschaftsurlaub entsteht: *
-a)
-wenn das Kind lebensfähig geboren wird; oder
+a) *
+wenn das Kind lebensfähig geboren wird oder
 b)
 wenn die Schwangerschaft mindestens 23 Wochen gedauert hat.
 1
 
-Eine verspätete Geburt zieht keine Kürzung des vereinbarten Mutterschaftsurlaubs nach sich.
-4
-Krankheit oder Unfall nach Antritt des Mutterschaftsurlaubs verlängert den Urlaub nicht. *
+Krankheit oder Unfall nach Antritt des Schwangerschafts- oder Mutterschaftsurlaubs verlängert den
+Urlaub nicht. *
 5
-Mitarbeiterinnen, die sich für einen Schwangerschaftsurlaub entscheiden und krank werden oder verunfallen, haben Anspruch auf Verlängerung des Mutterschaftsurlaubs im Ausmass der ärztlich bescheinigten Absenz in den letzten zwei Wochen vor der Niederkunft. *
+…*
 6
 Wird das Arbeitsverhältnis von der Mitarbeiterin auf den Niederkunftstermin hin aufgelöst bzw. auf
-deren Wunsch nach dem Mutterschaftsurlaub nicht für mindestens zwölf Wochen fortgesetzt, wird ein
-bezahlter Urlaub von insgesamt vierzehn Wochen gewährt. Dieser beginnt am Tag der Niederkunft.
-Der Anspruch auf bezahlten Schwangerschaftsurlaub entfällt. *
+deren Wunsch nach dem Mutterschaftsurlaub nicht für mindestens zwölf Wochen fortgesetzt, beträgt
+dieser 14 Wochen. *
 7
 Die Gewährung von bezahltem Schwangerschafts- und Mutterschaftsurlaub hat keine Kürzung des
 Ferienanspruchs zur Folge.
+4
+
 1)
 
 SG 162.100
@@ -699,7 +701,93 @@ aufgehoben
 
 KB 26.06.2021
 
+28.05.2024
+
+01.01.2025
+
+§ 2 Abs. 1
+
+geändert
+
+KB 29.06.2024
+
 4
+
+162.420
+
+Schwangerschafts- und Mutterschaftsurlaub: Verordnung
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+28.05.2024
+
+01.01.2025
+
+§ 2 Abs. 1
+
+28.05.2024
+
+01.01.2025
+
+§ 2 Abs. 3
+
+eingefügt
+
+KB 29.06.2024
+
+geändert
+
+KB 29.06.2024
+
+28.05.2024
+
+01.01.2025
+
+28.05.2024
+
+01.01.2025
+
+§ 2 Abs. 3, lit. a)
+
+geändert
+
+KB 29.06.2024
+
+§ 2 Abs. 4
+
+geändert
+
+KB 29.06.2024
+
+28.05.2024
+28.05.2024
+
+01.01.2025
+
+§ 2 Abs. 5
+
+aufgehoben
+
+KB 29.06.2024
+
+01.01.2025
+
+§ 2 Abs. 6
+
+geändert
+
+KB 29.06.2024
+
+bis
+
+5
 
 162.420
 
@@ -806,6 +894,26 @@ geändert
 
 KB 26.06.2021
 
+§ 2 Abs. 1
+
+28.05.2024
+
+01.01.2025
+
+geändert
+
+KB 29.06.2024
+
+§ 2 Abs. 1
+
+28.05.2024
+
+01.01.2025
+
+eingefügt
+
+KB 29.06.2024
+
 § 2 Abs. 2
 
 23.07.1991
@@ -846,6 +954,26 @@ geändert
 
 KB 26.06.2021
 
+§ 2 Abs. 3
+
+28.05.2024
+
+01.01.2025
+
+geändert
+
+KB 29.06.2024
+
+§ 2 Abs. 3, lit. a)
+
+28.05.2024
+
+01.01.2025
+
+geändert
+
+KB 29.06.2024
+
 § 2 Abs. 4
 
 05.07.2011
@@ -855,6 +983,16 @@ KB 26.06.2021
 geändert
 
 -
+
+§ 2 Abs. 4
+
+28.05.2024
+
+01.01.2025
+
+geändert
+
+KB 29.06.2024
 
 § 2 Abs. 5
 
@@ -866,6 +1004,16 @@ geändert
 
 -
 
+§ 2 Abs. 5
+
+28.05.2024
+
+01.01.2025
+
+aufgehoben
+
+KB 29.06.2024
+
 § 2 Abs. 6
 
 03.01.2006
@@ -875,6 +1023,16 @@ geändert
 geändert
 
 -
+
+§ 2 Abs. 6
+
+28.05.2024
+
+01.01.2025
+
+geändert
+
+KB 29.06.2024
 
 § 2a
 
@@ -1116,6 +1274,23 @@ eingefügt
 
 KB 24.10.2015
 
+bis
+
+6
+
+162.420
+
+Schwangerschafts- und Mutterschaftsurlaub: Verordnung
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 7a Abs. 4
 
 20.10.2015
@@ -1176,4 +1351,4 @@ totalrevidiert
 
 -
 
-5
+7
