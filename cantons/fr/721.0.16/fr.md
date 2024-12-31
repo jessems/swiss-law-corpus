@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.0.16"
 title: "Verordnung über die Gebühren des Amts für Wald und Natur"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.0.16/versions/7264/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.0.16/versions/8116/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6635"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance fixant les émoluments du Service des forêts et de la nature
 
-du 31.01.2022 (version entrée en vigueur le 01.02.2022)
+du 31.01.2022 (version entrée en vigueur le 01.01.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -41,7 +41,9 @@ Arrête:
 - f) les autorisations et dérogations en application des dispositions fédérales ou cantonales en matière de protection de la nature et du paysage;
 - g) les autorisations et décisions en application des dispositions fédérales ou cantonales en matière de pêche;
 - h) les autorisations et décisions en application des dispositions fédérales ou cantonales en matière de faune terrestre et chasse;
-- i) les travaux dans le cadre du rétablissement de l'état conforme au droit au sens de la loi sur la protection de la nature et du paysage.
+- i) les travaux dans le cadre du rétablissement de l'état conforme au droit au sens de la loi sur la protection de la nature et du paysage;
+- j) les interventions à la suite d'une pollution des eaux;
+- k) les autres prestations fournies principalement dans l'intérêt des particuliers.
 
 <sup>2</sup> Les prestations effectuées lors d'une demande de renseignements sont exemptées de tout émolument. Pour les dossiers faisant l'objet d'une demande ou d'un examen préalable, l'émolument de base est facturé une seule fois, lors de l'examen final, les frais de personnel et autres frais étant additionnés.
 
@@ -52,7 +54,8 @@ Arrête:
 - a) d'un émolument de base;
 - b) des frais de personnel selon un coût horaire moyen;
 - c) des frais d'inspection des lieux;
-- d) des frais d'établissement de documents particuliers.
+- d) des frais d'établissement de documents particuliers;
+- e) des frais de matériel.
 
 ###### Art. 3 Emolument de base – Composition
 
@@ -103,9 +106,17 @@ Arrête:
 
 <sup>1</sup> Les frais de personnel sont calculés selon le temps de travail effectif pour toutes les prestations non couvertes par l'émolument de base.
 
-<sup>2</sup> Le coût horaire est fixé à 80 francs.
+<sup>2</sup> Le coût horaire est fixé à 85 francs.
 
-<sup>3</sup> Les frais d'inspection des lieux sont fixés à 100 francs par collaborateur ou collaboratrice et par visite.
+<sup>3</sup> Les frais d'inspection des lieux sont fixés à 150 francs par collaborateur ou collaboratrice et par visite.
+
+###### Art. 7a Frais de matériel
+
+<sup>1</sup> Le matériel utilisé par le SFN est facturé au prix coutant, sous réserve du forfait prévu à l'alinéa 2 ci-après.
+
+<sup>2</sup> Pour le matériel utilisé par le SFN lors des tirs de gestion, il est perçu:
+
+- a) flèche pour fusil hypodermique, par tir réussi
 
 ###### Art. 8 Débours
 
@@ -131,9 +142,21 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 31.01.2022 | Acte | acte de base | 01.02.2022 | 2022_007 |
+| 10.12.2024 | Art. 1 al. 1, j) | introduit | 01.01.2025 | 2024_104 |
+| 10.12.2024 | Art. 1 al. 1, k) | introduit | 01.01.2025 | 2024_104 |
+| 10.12.2024 | Art. 2 al. 1, e) | introduit | 01.01.2025 | 2024_104 |
+| 10.12.2024 | Art. 7 al. 2 | modifié | 01.01.2025 | 2024_104 |
+| 10.12.2024 | Art. 7 al. 3 | modifié | 01.01.2025 | 2024_104 |
+| 10.12.2024 | Art. 7a | introduit | 01.01.2025 | 2024_104 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 31.01.2022 | 01.02.2022 | 2022_007 |
+| Art. 1 al. 1, j) | introduit | 10.12.2024 | 01.01.2025 | 2024_104 |
+| Art. 1 al. 1, k) | introduit | 10.12.2024 | 01.01.2025 | 2024_104 |
+| Art. 2 al. 1, e) | introduit | 10.12.2024 | 01.01.2025 | 2024_104 |
+| Art. 7 al. 2 | modifié | 10.12.2024 | 01.01.2025 | 2024_104 |
+| Art. 7 al. 3 | modifié | 10.12.2024 | 01.01.2025 | 2024_104 |
+| Art. 7a | introduit | 10.12.2024 | 01.01.2025 | 2024_104 |
