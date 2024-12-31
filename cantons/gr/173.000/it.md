@@ -1,423 +1,820 @@
 ---
 jurisdiction: "GR"
 number: "173.000"
-title: "Gerichtsorganisationsgesetz - Achtung von der Justizreform 3 betroffen; siehe AGS 2023-008 und AGS 2024-003"
+title: "Gerichtsorganisationsgesetz"
 lang: "it"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/242132/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249169/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9702"
 format: "pdf"
 ---
 
 173.000
 
-Legge sull'organizzazione giudiziaria - Attenzione,
-interessato dalla riforma della giustizia 3; vedi AGS 2023008 e AGS 2024-003 (LOG)
-del 16 giugno 2010 (stato 1 luglio 2021)
+Legge sull'organizzazione giudiziaria1) (LOG)
+del 14 giugno 2022 (stato 1 gennaio 2025)
 
-Il Gran Consiglio del Cantone dei Grigioni1),
-visto l'art. 31 della Costituzione cantonale2), visto il messaggio del Governo del
-23 marzo 20103),
+Il Gran Consiglio del Cantone dei Grigioni2),
+visto l'art. 31 cpv. 1 della Costituzione cantonale3),
+visto il messaggio del Governo del 22 febbraio 20224),
 decide:
 
 1. Introduzione
 Art. 1
-Campo d'applicazione
+Oggetto
 1
-La presente legge disciplina l'organizzazione delle autorità giudiziarie e delle autorità di conciliazione.
+La presente legge disciplina l'organizzazione dei tribunali e delle autorità di conciliazione nonché la posizione dei membri delle autorità giudiziarie per quanto riguarda le norme relative all'impiego.
 2
-Le competenze dei tribunali e delle autorità di conciliazione, la procedura, la capacità di stare in giudizio e la rappresentanza legale, nonché le disposizioni complementari alla presente legge sono oggetto della legislazione sulla giustizia civile, penale e amministrativa.
-Art. 2
-Conflitti di competenza
-1
-L'autorità di conflitto decide in caso di conflitti di competenza tra organi giudiziari,
-per la cui soluzione la legge non prevede altre norme.
-2
-Essa è composta:
-a)
-dal direttore del Dipartimento competente in materia di giustizia (presidenza)
-e
-b)
-dai presidenti del Tribunale cantonale e del Tribunale amministrativo.
+Per la commissione di espropriazione e per le autorità di conciliazione per controversie inerenti le assicurazioni sociali essa vale soltanto se il diritto speciale non prevede nulla di diverso.
+3
+Le competenze dei tribunali e delle autorità di conciliazione, le procedure, la capacità di stare in giudizio e la rappresentanza legale nonché disposizioni complementari alla presente legge sono oggetto della legislazione sulla giustizia civile, penale e
+amministrativa.
+
 1)
+
 2)
 3)
+4)
 
-PGC 2009/2010, 853
+Il Governo ha posto in vigore a tappe la legge sull'organizzazione giudiziaria (vedi AGS
+2023-008 e AGS 2024-003).
+PGC 2021/2022, 1045
 CSC 110.100
-Pagina 795
+Pagina 867
 
 * Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 173.000
-3
-
-Ad essa si appella un organo giudiziario in caso di accordo circa l'esistenza di un
-conflitto di competenza.
-
 2. Disposizioni comuni
 2.1. ORGANIZZAZIONE GENERALE
-Art. 3
+Art. 2
 Sede
 1
-Il Tribunale cantonale, il Tribunale amministrativo, il giudice dei provvedimenti
-coercitivi e l'autorità di conciliazione in materia di parità dei sessi hanno la propria
-sede a Coira.
+Il Tribunale d'appello, l'ufficio cantonale del giudice dei provvedimenti coercitivi e
+l'autorità di conciliazione in materia di parità dei sessi hanno la propria sede a Coira.
 2
 I tribunali regionali, le giudicature di pace e le autorità di conciliazione in materia
 di locazione hanno la propria sede di regola nel capoluogo di regione o nel luogo
-stabilito dalla commissione amministrativa del tribunale regionale. *
+stabilito dalla commissione amministrativa del tribunale regionale.
+3
+Se le circostanze lo giustificano, le autorità giudiziarie possono svolgere le udienze
+in un luogo diverso dalla loro sede.
+Art. 3
+Costituzione e decisione
+1
+Fatti salvi i poteri dell'organo di elezione, i tribunali si costituiscono da sé.
+2
+Gli organi direttivi dei Tribunali procedono a votazioni ed elezioni a scrutinio aperto. Se un membro richiede una votazione o un'elezione a scrutinio segreto, la sua richiesta deve essere accolta. In caso di parità di voti, la decisione spetta al presidente;
+in caso di elezioni decide la sorte.
+3
+I membri degli organi direttivi dei tribunali possono partecipare per via elettronica
+alle votazioni e alle elezioni. Il Tribunale d'appello disciplina i dettagli in un'ordinanza dopo aver sentito i tribunali regionali.
 Art. 4
-Esclusione
-1
-I coniugi, i partner registrati, le persone che vivono in una convivenza di fatto e i
-fidanzati, nonché i parenti e gli affini fino al terzo grado non possono far parte con temporaneamente di un tribunale o di un'autorità di conciliazione in qualità di giudici, membri o attuari.
-2
-Fa stato l'ordine di precedenza risultante dall'elezione.
-3
-L'esclusione continua a sussistere dopo lo scioglimento del matrimonio, del fidanzamento, dell'unione domestica registrata o della convivenza di fatto.
-Art. 5
-Costituzione
-1
-Fatte salve le competenze dell'organo di elezione, i tribunali si costituiscono da sé.
-2
-Essi assegnano in particolare i giudici alle singole camere, delle quali designano i
-presidenti.
-Art. 6
-Giuramento e promessa solenne
-1
-Prima della loro entrata in carica, i giudici, i membri delle autorità di conciliazione
-e gli attuari giurano o promettono solennemente di adempiere in modo coscienzioso
-gli obblighi assunti.
-2
-Prestano giuramento o promessa solenne:
-a)
-i presidenti del Tribunale cantonale e del Tribunale amministrativo dinanzi al
-Gran Consiglio;
-b)
-i membri del Tribunale cantonale e del Tribunale amministrativo dinanzi al
-presidente del rispettivo Tribunale;
-c) * i presidenti dei tribunali regionali dinanzi al Tribunale cantonale (Corte plenaria);
-2
-
-173.000
-d) * i membri del tribunale regionale dinanzi al presidente del tribunale regionale;
-e) * i membri delle autorità di conciliazione e i loro supplenti dinanzi al presidente
-del tribunale regionale;
-f)
-gli attuari dinanzi al presidente del tribunale.
-3
-Il giuramento e la promessa solenne hanno la seguente formula: "Lei, eletta/-o quale Presidente (giudice, membro, attuaria/o) del (Tribunale cantonale, Tribunale amministrativo, tribunale regionale o dell'autorità di conciliazione), giura innanzi a Dio
-(promette) di adempiere a tutti i doveri del suo ufficio secondo scienza e coscienza."
-"Lo giuro (prometto)." *
-Art. 7
-Destituzione
-1
-L'autorità di vigilanza può destituire un giudice o un membro di un'autorità di conciliazione prima della scadenza del suo mandato se:
-a)
-intenzionalmente o per negligenza grave, ha violato in modo grave i suoi doveri d'ufficio;
-b)
-ha durevolmente perso la capacità di esercitare il suo ufficio;
-c)
-è stato condannato con sentenza definitiva a causa di un crimine o
-d)
-per altri motivi gravi non sembra più credibile quale membro di un tribunale o
-di un'autorità di conciliazione.
-2
-Il Gran Consiglio decide a una maggioranza di tre quarti dei membri.
-3
-La procedura si conforma per analogia alle disposizioni sulla destituzione di membri del Gran Consiglio o del Governo.
-Art. 8
-Direzione
-1
-Il presidente dirige il tribunale, sorveglia l'intera attività del tribunale e rappresenta
-il tribunale verso l'esterno.
-2
-La cancelleria controlla gli affari ed esegue i lavori generali di cancelleria.
-Art. 8a *
-Creazione e classificazione di posti
-1
-Il Tribunale cantonale e il Tribunale amministrativo presentano al Gran Consiglio
-proposte per la creazione di posti.
-2
-Il Tribunale cantonale determina per ogni tribunale regionale il volume d'impiego
-per l'attuariato e il personale di cancelleria sulla base del rispettivo carico di lavoro e
-dopo aver sentito i tribunali regionali.
-3
-Il Tribunale cantonale classifica i posti dei membri e dei collaboratori dei tribunali
-regionali, nonché dei giudici di pace nelle classi di stipendio secondo il diritto cantonale sul personale, sulla base di corrispondenti proposte dell'Ufficio cantonale del
-personale e dopo aver sentito i tribunali regionali, oppure prevede per i giudici di pace una retribuzione sulla base di indennità giornaliere. Esso disciplina le competenze, la procedura e altri dettagli in un'ordinanza.
-
-3
-
-173.000
-Art. 8b *
-Posizione, retribuzione e previdenza professionale
-1
-La retribuzione, i costi accessori per il personale e la previdenza professionale dei
-giudici del Tribunale cantonale e del Tribunale amministrativo si conformano alla
-legislazione speciale.
-2
-La retribuzione, i costi accessori per il personale e la previdenza professionale dei
-membri a tempo pieno e a titolo principale dei tribunali regionali si conformano al
-diritto cantonale sul personale e al diritto cantonale sulla Cassa pensioni. Per quanto
-riguarda il rapporto di servizio fanno stato le medesime disposizioni valide per i giudici del Tribunale cantonale e del Tribunale amministrativo.
-3
-Gli indennizzi dei membri a titolo accessorio dei tribunali regionali e degli attuari a
-titolo accessorio vengono stabiliti dai tribunali regionali nei limiti fissati dal diritto
-cantonale. La posizione e la retribuzione dei membri delle autorità di conciliazione
-in materia di locazione e in materia di parità dei sessi si conformano alle disposizioni per i membri a titolo accessorio dei tribunali regionali. Il Tribunale cantonale disciplina in un'ordinanza i dettagli relativi alle autorità di conciliazione.
-4
-Le condizioni d'impiego, la retribuzione e la previdenza professionale dei giudici di
-pace e dei collaboratori dei tribunali e delle autorità di conciliazione si conformano
-alle disposizioni del diritto cantonale sul personale e del diritto cantonale sulla Cassa
-pensioni. Sono fatte salve disposizioni derogatorie contenute nella presente legge.
-Art. 8c *
 Accesso al registro centrale delle persone e degli oggetti
 1
-I tribunali, le giudicature di pace e le autorità di conciliazione possono accedere ai
-dati di cui necessitano per adempiere i compiti loro attribuiti dalla legge.
+Le autorità giudiziarie possono accedere ai dati di cui necessitano per adempiere i
+compiti loro attribuiti dalla legge.
 2
 L'accesso ai dati può avvenire tramite una procedura di richiamo.
 3
-Per il resto si applicano le disposizioni della legge sui registri degli abitanti e su al tri registri delle persone e degli oggetti4).
-
-2.2. UDIENZA
-Art. 9
-Direzione della procedura
+Per il resto si applicano le disposizioni della legge sui registri degli abitanti e su al tri registri delle persone e degli oggetti5).
+Art. 5
+Spese procedurali, pene pecuniarie e multe
 1
-I presidenti delle camere o i giudici da essi designati dirigono in qualità di giudici
-dell'istruzione le procedure fino alla decisione e adottano se necessario decisioni
-provvisionali.
+Per il loro lavoro, le autorità giudiziarie riscuotono spese procedurali dalle parti in
+conformità alle norme procedurali determinanti e ai regolamenti tariffari.
 2
-Essi stralciano la procedura perché considerata evasa, se nel corso della procedura
-viene meno l'interesse giuridicamente rilevante a una decisione, in particolare in seguito al ritiro, al riconoscimento o a una transazione.
-3
-Essi firmano gli esemplari della sentenza e delle decisioni.
+Le pene pecuniarie e le multe inflitte dai tribunali spettano alla cassa del tribunale
+competente di prima istanza.
 
-4)
+5)
 
-4
+2
 
 CSC 171.200
 
 173.000
-Art. 10
-Numero legale
+Art. 6
+Finanze e contabilità
 1
-I tribunali e le autorità di conciliazione possono dibattere e deliberare validamente
-solo se siedono al completo.
+Ogni tribunale gestisce le finanze e la contabilità secondo i principi del diritto cantonale sulla gestione finanziaria.
 2
-Solo in caso di assenza o ritiro imprevisto di singoli giudici, salvo che una parte
-chieda il completamento del tribunale, un collegio di cinque giudici può giudicare
-validamente se siedono almeno tre giudici e un collegio di tre giudici può giudicare
-validamente se siedono almeno due giudici.
-Art. 11
-Consegna del voto
-1
-Ogni giudice e ogni membro dell'autorità di conciliazione è obbligato a pronunciarsi per le sentenze.
-2
-Il tribunale e l'autorità di conciliazione procedono con scrutinio aperto alle votazioni.
+Il preventivo e il conto annuale del Tribunale d'appello e dei tribunali regionali
+comprendono anche le entrate e le uscite delle autorità di conciliazione loro annesse.
 3
-In caso di parità di voti, il voto del presidente della camera competente conta doppio.
-Art. 12
-Lingue ufficiali
+Il Tribunale d'appello disciplina in un'ordinanza la competenza decisionale relativa
+ai crediti e altri dettagli relativi alle finanze e alla contabilità dei tribunali regionali e
+delle autorità di conciliazione. Il Dipartimento competente per le finanze, il Controllo delle finanze, i tribunali regionali e le autorità di conciliazione devono essere previamente sentiti.
+4
+In accordo con il Dipartimento competente per le finanze, il Tribunale d'appello
+può, dietro indennizzo, delegare compiti del settore finanze e contabilità all'Amministrazione delle finanze.
+Art. 7
+Collaboratori delle autorità giudiziarie
 1
-La determinazione delle lingue ufficiali si conforma alla legge cantonale sulle lingue5).
-Art. 13
-Segreto d'ufficio
-1
-I giudici, i membri delle autorità di conciliazione, gli attuari e il personale di cancelleria sono obbligati al segreto.
+Le autorità giudiziarie dispongono dei collaboratori di cui necessitano per sbrigare
+le pratiche garantendo elevata qualità e celerità.
 2
-Il segreto d'ufficio vale anche per esperti, interpreti e altre persone coinvolte. Essi
-devono essere resi attenti dal presidente della camera competente all'obbligo di serbare il segreto e alle conseguenze di diritto penale in caso di violazione dello stesso.
+Il Tribunale d'appello chiede al Gran Consiglio i mezzi necessari per i collaboratori
+del Tribunale d'appello, del Tribunale della magistratura e delle altre autorità giudiziarie. Esso sente previamente le autorità interessate.
 3
-Il Tribunale cantonale rispettivamente il Tribunale amministrativo decide sullo
-scioglimento dal segreto d'ufficio per la deposizione dinanzi a un tribunale o nella
-procedura penale, nonché per l'edizione di atti. *
-Art. 14
-Attuariato
+Il Tribunale d'appello classifica gli impieghi dei collaboratori del Tribunale
+d'appello, del Tribunale della magistratura e delle altre autorità giudiziarie in classi
+di funzione secondo il diritto cantonale del personale. Prima di classificare gli impieghi, esso chiede la presa di posizione dell'Ufficio cantonale del personale e sente le
+autorità interessate.
+4
+L'assunzione e il licenziamento dei collaboratori nonché l'esercizio dei diritti e dei
+doveri derivanti dal contratto di lavoro di diritto pubblico competono all'autorità giudiziaria per la quale i collaboratori sono attivi.
+
+2.2. PROCEDIMENTI
+Art. 8
+Lingua processuale
 1
-Gli attuari redigono il verbale dei dibattimenti del tribunale e le sentenze, nonché
-firmano gli esemplari della sentenza.
-2
-Su incarico del presidente della camera competente essi possono collaborare alla
-preparazione dei casi e a procedure con giudice unico, nonché avere voto consultivo
-nei dibattimenti del tribunale.
-3
-Il tribunale può assegnare loro in particolare i seguenti altri compiti:
-a)
-interrogatorio di testimoni e persone informate sui fatti in casi di minore importanza;
-5)
+Le lingue processuali delle autorità giudiziarie si conformano alla legge sulle lingue del Cantone dei Grigioni6).
+Art. 9
+Direzione della procedura
+1
+I presidenti o i giudici da essi designati dirigono le procedure in qualità di giudici
+dell'istruzione fino alla decisione finale e se necessario adottano decisioni provvisionali.
+6)
 
 CSC 492.100
 
-5
+3
 
 173.000
-b)
-c)
-
-interrogatori su rogatoria o dopo richiesta di assistenza giudiziaria;
-apposizione di sigilli su eredità e inventari.
-
-2.3. PUBBLICITÀ
-Art. 15
-Udienza in tribunale
-1
-Il momento e l'oggetto delle udienze in tribunale vanno resi accessibili al pubblico
-in forma adeguata.
 2
-Fatta eccezione per le deliberazioni relative alle sentenze, le udienze sono pubbliche.
+
+Essi stralciano il procedimento perché considerato evaso se nel corso del procedimento viene meno l'interesse giuridicamente rilevante a una decisione, in particolare
+in seguito al ritiro, al riconoscimento o a una transazione.
+Art. 10
+Numero legale
+1
+Le autorità giudiziarie possono deliberare e decidere validamente solo se sono al
+completo.
+Art. 11
+Consegna del voto
+1
+Ogni membro dell'autorità giudiziaria è obbligato a pronunciarsi per la decisione.
+2
+Le autorità giudiziarie procedono con scrutinio aperto alle votazioni.
+3
+In caso di parità di voti decide il presidente.
+Art. 12
+Decisioni per circolazione degli atti
+1
+I tribunali possono decidere per circolazione degli atti.
+2
+Le decisioni per circolazione degli atti richiedono l'unanimità. Ogni giudice può richiedere che si proceda a una deliberazione a voce.
+Art. 13
+Compilazione delle decisioni
+1
+Le decisioni delle autorità di conciliazione sono firmate dal presidente.
+2
+Le decisioni dei tribunali sono firmate dal presidente e dall'attuario. Nel rispetto
+delle direttive di diritto federale, il regolamento interno può prevedere una regolamentazione relativa alle firme diversa.
+Art. 14
+Attuariato
+1
+Gli attuari partecipano a procedimenti giudiziari in conformità alle istruzioni impartite dal presidente. Essi hanno voto consultivo nel processo decisionale.
+2
+Le autorità giudiziarie possono delegare ulteriori compiti agli attuari.
+Art. 15
+Segreto d'ufficio
+1
+I fatti di cui i membri delle autorità giudiziarie nonché i loro collaboratori vengono
+a conoscenza nel quadro di un procedimento giudiziario o di conciliazione devono
+essere tenuti segreti.
+2
+Il segreto d'ufficio vale anche per periti, interpreti nonché altre persone chiamate a
+consulto dalle autorità giudiziarie per procedimenti giudiziari o di conciliazione. Il
+presidente deve richiamare l'attenzione di queste persone riguardo all'obbligo di serbare il segreto e alle conseguenze in caso di violazione dello stesso.
+
+4
+
+173.000
+3
+
+Le persone di cui al capoverso 1 e al capoverso 2 possono esprimersi in merito a
+fatti dei quali sono venuti a conoscenza nel corso di un procedimento giudiziario o
+di conciliazione oppure consegnare atti relativi a un tale procedimento soltanto se il
+Tribunale d'appello li ha liberati dal segreto d'ufficio. Sono fatti salvi obblighi di de nuncia, di avviso e di collaborare dell'autorità nonché diritti di denuncia, di avviso e
+di collaborare dell'autorità.
+
+2.3. CARATTERE PUBBLICO
+Art. 16
+Udienze in tribunale
+1
+Le tempistiche e l'oggetto delle udienze in tribunale devono essere resi accessibili
+al pubblico in forma adeguata.
+2
+Fatta eccezione per le deliberazioni, le udienze sono pubbliche.
 3
 Il presidente esclude del tutto o in parte il pubblico dalle udienze se:
 a)
-vigono norme legislative divergenti;
+vigono disposizioni di legge divergenti;
 b)
 ciò è necessario per motivi importanti, segnatamente a tutela dell'ordine e della morale pubblici oppure di un interesse degno di essere tutelato di una persona coinvolta.
 4
-Sono vietate riprese e registrazioni delle udienze.
+Sono vietate riprese in immagini e registrazioni audio delle udienze.
 5
 Le parti e i rappresentanti legali devono presentarsi alle udienze in abbigliamento
-corretto, che rispetti la dignità del Tribunale. *
-Art. 16
+corretto, che rispetti la dignità del Tribunale.
+Art. 17
 Decisioni giudiziarie
 1
-Il tribunale rende le sue decisioni accessibili al pubblico in forma adeguata.
+I tribunali rendono le loro decisioni accessibili al pubblico in forma adeguata.
 2
-Il Tribunale cantonale e il Tribunale amministrativo pubblicano sentenze importanti.
-
-3. Autorità giudiziarie
-3.1. TRIBUNALE CANTONALE E TRIBUNALE
-AMMINISTRATIVO
-3.1.1. Organizzazione generale
-Art. 17
-Camere
-1
-La Corte plenaria costituisce le camere per un periodo di carica e rende pubblica la
-sua composizione.
-2
-Per motivi importanti, la composizione di una camera può essere modificata prima
-della scadenza del periodo di carica. La modifica deve essere resa pubblica.
+Di norma il Tribunale d'appello pubblica le proprie decisioni. Se in merito a questioni giuridiche di importanza fondamentale la decisione non è stata presa all'unanimità, un giudice del Tribunale d'appello che prende parte alla decisione può richiedere che l'opinione minoritaria motivata venga inserita nell'allegato di una decisione.
 3
-Nella ripartizione delle camere occorre badare a una ripartizione la più equa possibile dei lavori.
+I tribunali regionali pubblicano le decisioni di interesse pubblico.
+Art. 18
+Attività informativa
+1
+Il Tribunale d'appello disciplina in un'ordinanza l'attività informativa delle autorità
+giudiziarie rivolta al pubblico.
+2
+All'interno di questa ordinanza può disciplinare l'ammissione nonché i diritti e i doveri dei cronisti giudiziari e prevedere sanzioni in caso di infrazioni.
+
+5
+
+173.000
+2.4. POSIZIONE DEI MEMBRI DELLE AUTORITÀ
+GIUDIZIARIE PER QUANTO RIGUARDA LE NORME
+RELATIVE ALL'IMPIEGO
+Art. 19
+Membri di autorità giudiziarie
+1
+L'attività giudiziaria viene svolta dai membri a titolo principale e dai membri a titolo accessorio delle autorità giudiziarie.
+2
+Sono membri a titolo principale delle autorità giudiziarie:
+a)
+i giudici d'appello ordinari e straordinari;
+b)
+i giudici regionali ordinari e straordinari attivi con una percentuale di impiego
+a tempo parziale o pieno definita in precedenza;
+c)
+i giudici di pace.
+3
+Sono membri a titolo accessorio delle autorità giudiziarie:
+a)
+il presidente nonché altri giudici del Tribunale della magistratura e i rispettivi
+supplenti;
+b)
+i giudici regionali attivi con una percentuale di impiego a tempo parziale dipendente dalla mole di lavoro;
+c)
+i supplenti dei giudici di pace;
+d)
+gli altri membri delle autorità di conciliazione in materia di locazione e i loro
+supplenti;
+e)
+i membri delle autorità di conciliazione in materia di parità dei sessi e i loro
+supplenti.
+Art. 20
+Giuramento o promessa solenne
+1
+Prima di assumere la loro carica, i membri delle autorità giudiziarie giurano o pro mettono solennemente di adempiere in modo coscienzioso ai loro doveri.
+2
+Prestano giuramento o promessa solenne:
+a)
+il presidente del Tribunale d'appello, il vicepresidente del Tribunale d'appello
+e gli altri giudici del Tribunale d'appello dinanzi al Gran Consiglio;
+b)
+il presidente del Tribunale della magistratura, gli altri giudici del Tribunale
+della magistratura nonché i due supplenti dinanzi al Gran Consiglio;
+c)
+i presidenti dei tribunali regionali dinanzi al Tribunale d'appello (corte plenaria);
+d)
+i giudici dei tribunali regionali dinanzi al presidente del rispettivo tribunale regionale;
+e)
+i membri delle autorità di conciliazione in materia di parità dei sessi nonché i
+loro supplenti dinanzi al presidente del Tribunale d'appello;
+f)
+i membri delle giudicature di pace e delle autorità di conciliazione in materia
+di locazione nonché i loro supplenti dinanzi al presidente del tribunale regionale al quale sono annesse.
+
 6
 
 173.000
-Art. 18
+3
+
+Il giuramento e la promessa solenne hanno la seguente formula: "Lei, quale presidente (giudice, membro) eletto/a del (Tribunale d'appello, Tribunale della magistratura, tribunale regionale / autorità di conciliazione), giura innanzi a Dio (promette)
+di adempiere a tutti i doveri del suo ufficio secondo scienza e coscienza." "Lo giuro
+(prometto)."
+Art. 21
+
+Retribuzione
+1. Giudici d'appello
+1
+In caso di impiego a tempo pieno, lo stipendio annuo, inclusa la tredicesima mensilità, ammonta:
+a)
+per il presidente al Tribunale d'appello al 107 per cento del massimo della
+classe di stipendio più elevata prevista dal diritto cantonale del personale;
+b)
+per il vicepresidente e per gli altri membri della commissione amministrativa
+al 105 per cento del massimo della classe di stipendio più elevata prevista dal
+diritto cantonale del personale;
+c)
+per i rimanenti giudici d'appello al 103 per cento del massimo della classe di
+stipendio più elevata prevista dal diritto cantonale del personale.
+2
+Se un giudice d'appello è attivo a tempo parziale, lo stipendio viene versato in proporzione al grado di occupazione.
+Art. 22
+2. Altri membri a titolo principale di autorità giudiziarie
+1
+Il Tribunale d'appello classifica gli impieghi degli altri membri a titolo principale
+delle autorità giudiziarie in classi di funzione secondo il diritto cantonale del personale. Prima di classificare gli impieghi, esso chiede la presa di posizione dell'Ufficio
+cantonale del personale.
+2
+Lo stipendio degli altri membri a titolo principale delle autorità giudiziarie corrisponde al massimo della classe di funzione determinante.
+3
+Se gli altri membri a titolo principale delle autorità giudiziarie sono attivi a tempo
+parziale, lo stipendio viene versato in proporzione al grado di occupazione.
+Art. 23
+3. Membri a titolo accessorio di autorità giudiziarie
+1
+I membri a titolo accessorio delle autorità giudiziarie vengono retribuiti per la loro
+attività giudiziaria sotto forma di:
+a)
+un'indennità giornaliera o una rimunerazione di partecipazione se sono coinvolti in una decisione per circolazione degli atti;
+b)
+un supplemento, se dirigono il procedimento.
+2
+Il diritto a retribuzione insorge con l'assegnazione di una pratica. Se una pratica
+viene meno o se un membro a titolo accessorio di un'autorità giudiziaria non può
+partecipare per ragioni personali, la retribuzione va ridotta.
+
+7
+
+173.000
+3
+
+Il Tribunale d'appello stabilisce in un'ordinanza l'ammontare dell'indennità giornaliera, della rimunerazione di partecipazione e dei supplementi nonché gli ulteriori
+dettagli della retribuzione dei membri a titolo accessorio delle autorità giudiziarie.
+Esso può prevedere deroghe agli importi previsti dall'articolo 70 della legge sul rapporto di lavoro dei collaboratori del Cantone dei Grigioni7).
+Art. 24
+Vacanze
+1
+I membri a titolo principale delle autorità giudiziarie ricevono ogni anno lo stesso
+numero di giorni di vacanza dei collaboratori cantonali dello stesso gruppo d'età.
+2
+È permesso riportare all'anno civile seguente al massimo dieci giorni di vacanza.
+3
+Una compensazione finanziaria per giorni di vacanza di cui non si è usufruito è
+esclusa.
+Art. 25
+Dimissioni
+1
+I membri delle autorità giudiziarie possono dimettersi per iscritto dalla carica di
+giudice per la fine di ogni mese, nel rispetto di un termine di disdetta di sei mesi. Dimissioni parziali sono ammesse soltanto alle condizioni previste dalla presente legge.
+2
+La dichiarazione di dimissioni deve essere indirizzata:
+a)
+dai giudici del Tribunale d'appello nonché del Tribunale della magistratura alla commissione del Gran Consiglio competente per la giustizia;
+b)
+dai giudici dei tribunali regionali e dai membri delle autorità di conciliazione
+in materia di parità dei sessi al Tribunale d'appello;
+c)
+dai membri delle giudicature di pace e delle autorità di conciliazione in mate ria di locazione al rispettivo tribunale regionale.
+Art. 26
+Idoneità
+1
+I membri delle autorità giudiziarie sono idonei a ricoprire la carica di giudice.
+2
+I giudici a titolo principale sono in possesso di una formazione conclusa in diritto e
+di norma della patente di avvocato, i giudici di pace di una formazione conclusa in
+diritto e di norma hanno completato una formazione quali mediatori.
+3
+In sede di elezione dei membri delle autorità giudiziarie occorre tenere debitamente
+conto delle lingue dei procedimenti della rispettiva autorità giudiziaria.
+4
+Il Tribunale d'appello può emanare le necessarie disposizioni esecutive.
+
+7)
+
+8
+
+CSC 170.400
+
+173.000
+Art. 27
+Perdita dell'idoneità
+1
+Se nel corso del periodo di carica, a seguito di un danno alla salute fisica, mentale
+o psichica un membro di un'autorità giudiziaria perde del tutto o in parte la capacità
+di esercitare la carica di giudice, quest'ultima cessa:
+a)
+in caso di incapacità legata al posto di lavoro, se per questa ragione il membro
+interessato non ha esercitato l'attività giudiziaria per dodici mesi complessivi;
+b)
+negli altri casi, se il membro di un'autorità giudiziaria può rivendicare una rendita d'invalidità conformemente alla legge federale sull'assicurazione per
+l'invalidità8) che ha fatto valere tempestivamente, al più tardi tuttavia 24 mesi
+dopo l'inizio dell'inabilità totale o parziale al lavoro.
+Art. 28
+
+Incompatibilità
+1. Attività accessorie
+1
+I membri delle autorità giudiziarie non sono autorizzati a esercitare alcuna attività
+accessoria che potrebbe pregiudicare l'esercizio dell'ufficio, l'indipendenza o la reputazione dell'autorità giudiziaria di cui fanno parte.
+2
+I membri delle autorità giudiziarie non sono autorizzati in particolare:
+a)
+a rappresentare persone dinanzi all'autorità giudiziaria di cui fanno parte;
+b)
+a rappresentare persone in procedimenti che in caso di impugnazione devono
+essere giudicati dall'autorità giudiziaria di cui fanno parte;
+c)
+a essere attivi per un'autorità le cui azioni o decisioni, in caso di controversia,
+devono essere giudicate dall'autorità giudiziaria di cui fanno parte. La legge
+può prevedere eccezioni.
+3
+Inoltre i membri a titolo principale delle autorità giudiziarie non sono autorizzati in
+particolare:
+a)
+a ricoprire un'altra carica o a esercitare un'altra attività lucrativa, se esercitano
+l'attività giudiziaria a tempo pieno. La legge può prevedere o autorizzare eccezioni;
+b)
+a ricoprire un'altra carica o a esercitare un'altra attività lucrativa che sommata
+all'attività giudiziaria esercitata a tempo parziale supera un impiego a tempo
+pieno. La legge può prevedere o autorizzare eccezioni.
+4
+Le attività accessorie sono soggette ad autorizzazione se:
+a)
+celano la possibilità di un'incompatibilità;
+b)
+si tratta di un'altra carica o di un'altra attività lucrativa che sommata alla carica
+di giudice supera un impiego a tempo pieno;
+c)
+a tale scopo è necessario occupare del tempo lavorativo.
+5
+Il Tribunale d'appello disciplina in un'ordinanza i dettagli relativi alle attività accessorie vietate e a quelle soggette ad autorizzazione nonché i dettagli relativi alla
+procedura di autorizzazione.
+
+8)
+
+RS 831.20
+
+9
+
+173.000
+Art. 29
+2. Personale
+1
+Non possono fare parte contemporaneamente quali membri della stessa autorità
+giudiziaria:
+a)
+persone sposate tra loro;
+b)
+parenti in linea diretta o fino al terzo grado di parentela in linea laterale;
+c)
+affini in linea diretta o fino al terzo grado di affinità in linea laterale.
+2
+I motivi di esclusione validi per i coniugati si applicano per analogia alle unioni
+domestiche registrate e alle convivenze di fatto.
+3
+I motivi di esclusione conformemente al capoverso 1 lettera c cessano di sussistere
+dopo lo scioglimento del matrimonio, dell'unione domestica registrata o della convivenza di fatto.
+4
+L'elezione è valida per la persona finora in carica o, in caso di nuova elezione contemporanea, per la persona che ha ottenuto il maggior numero di voti. In caso di ele zione tacita, è la sorte a decidere in merito alla precedenza.
+Art. 30
+
+Durata del lavoro
+1. Membri a titolo principale di autorità giudiziarie
+1
+La durata del lavoro settimanale per i membri a titolo principale delle autorità giudiziarie ammonta in media annua a 42 ore in caso di impiego a tempo pieno.
+2
+Se i membri a titolo principale delle autorità giudiziarie sono attivi a tempo parziale, la durata del lavoro si riduce in proporzione al grado di occupazione.
+3
+I membri a titolo principale delle autorità giudiziarie sono esentati dalla registrazione del tempo di lavoro.
+Art. 31
+2. Membri a titolo accessorio di autorità giudiziarie
+1
+La durata del lavoro dei membri a titolo accessorio delle autorità giudiziarie si con forma alla mole di lavoro.
+2
+Essi sono tenuti a registrare il tempo di lavoro, se ciò è necessario per la retribuzione.
+Art. 32
+
+Obbligo di informare
+1. Relazioni d'interesse
+1
+Al momento di assumere il mandato i membri delle autorità giudiziarie informano
+il Tribunale d'appello in merito:
+a)
+ad attività lucrative a titolo principale e accessorio;
+b)
+ad attività in seno a organi direttivi e di vigilanza di corporazioni, istituti e
+fondazioni di diritto privato e pubblico;
+c)
+a funzioni direttive e consultive permanenti di persone e gruppi di interesse;
+d)
+alla partecipazione a commissioni e ad altri organi della Confederazione, dei
+Cantoni e dei comuni.
+
+10
+
+173.000
+2
+
+All'inizio dell'anno di carica i membri delle autorità giudiziarie comunicano al Tribunale d'appello eventuali cambiamenti della loro situazione in relazione a una o più
+delle attività menzionate nel capoverso 1.
+3
+Il Tribunale d'appello provvede al rispetto degli obblighi di comunicazione. Esso
+allestisce un registro dei legami di interesse e lo pubblica. È fatto salvo il segreto
+professionale.
+Art. 33
+2. Procedimenti penali
+1
+I membri delle autorità giudiziarie sono tenuti a informare senza indugio l'autorità
+di vigilanza in merito a procedimenti penali avviati nei loro confronti nel corso del
+periodo di carica e che potrebbero comportare un'iscrizione nel casellario giudiziale
+risultante nell'estratto per privati.
+Art. 34
+Domicilio
+1
+I membri delle autorità giudiziarie prendono domicilio nel Cantone al più tardi al
+momento in cui assumono la carica.
+Art. 35
+Limite di età
+1
+I membri a titolo principale delle autorità giudiziarie possono esercitare la carica di
+giudice al massimo fino alla fine dell'anno in cui compiono 68 anni.
+2
+I membri a titolo accessorio delle autorità giudiziarie possono esercitare la carica di
+giudice al massimo fino alla fine dell'anno in cui compiono 70 anni.
+Art. 36
+Regolamentazioni complementari
+1
+In assenza di disposizioni divergenti e se ciò è compatibile con l'indipendenza dei
+giudici, per il rapporto di impiego dei membri delle autorità giudiziarie fanno stato
+per analogia le regolamentazioni del diritto cantonale del personale.
+
+3. Autorità giudiziarie
+3.1. TRIBUNALE D'APPELLO
+3.1.1. Organizzazione generale
+Art. 37
+Sezioni
+1
+La Corte plenaria costituisce sezioni per l'attività giudiziaria. Essa può suddividerle
+in camere.
+2
+La composizione delle sezioni e di eventuali camere deve essere resa nota pubblicamente.
+11
+
+173.000
+Art. 38
 Composizione
 1
-Le camere giudicano di regola nella composizione di tre giudici.
+Il Tribunale d'appello decide di regola nella composizione di tre giudici.
 2
-In merito a questioni giuridiche di importanza fondamentale o su ordine del presidente della camera competente esse giudicano nella composizione di cinque giudici.
+In merito a questioni giuridiche di importanza fondamentale il Tribunale d'appello
+decide nella composizione di cinque giudici.
 3
-Qualora un rimedio giuridico sia evidentemente inammissibile o evidentemente
-fondato o infondato, il presidente della camera competente decide in qualità di giudice unico.
+Qualora un rimedio giuridico sia palesemente inammissibile o palesemente fondato
+o infondato, decide il presidente della camera con competenza di giudice unico.
 4
-In determinati ambiti la legge può prevedere una composizione di cinque giudici o
+Su disposizione del presidente il Tribunale d'appello decide nella composizione di
+tre giudici in merito a questioni per le quali è prevista la competenza di giudice unico nonché nella composizione di cinque giudici in merito a questioni per le quali è
+prevista la composizione di tre giudici.
+5
+Per determinati settori la legge può prevedere una composizione di cinque giudici o
 una competenza di giudice unico.
-Art. 19
+Art. 39
 Supplenza
 1
-I giudici sono obbligati a sostituire i giudici in altre camere.
+I giudici sono obbligati a sostituire i giudici in altre sezioni.
 2
-Se il Tribunale cantonale o il Tribunale amministrativo non possono sedere al completo per motivi d'impedimento o di ricusazione, subentrano i membri dell'altro tribunale.
-3
-Su decisione della commissione del Gran Consiglio competente per la giustizia
-possono, se necessario, subentrare quali giudici supplenti anche i presidenti dei tribunali regionali. *
-Art. 20
-Corte plenaria
+Se a seguito di motivi di impedimento o di ricusa il Tribunale d'appello non può
+riunirsi al completo, la commissione del Gran Consiglio competente per la giustizia
+designa i supplenti tra i giudici a titolo principale dei tribunali regionali che condu cono procedimenti nelle stesse lingue del giudice da sostituire.
+Art. 40
+
+Amministrazione del tribunale
+1. Corte plenaria
 1
-La Corte plenaria è composta dai membri ordinari. Essa si riunisce sotto la direzio ne del presidente. *
+La Corte plenaria è composta dai giudici ordinari.
 2
 Le competono:
 a)
 l'emanazione di ordinanze giudiziarie;
 b)
-la regolamentazione dei dettagli dell'organizzazione e dell'amministrazione
-del tribunale;
+l'approvazione del preventivo, del conto annuale e del rapporto di gestione del
+Tribunale d'appello nonché delle autorità giudiziarie che si trovano sotto la
+sua vigilanza a destinazione del Gran Consiglio;
 c)
-la composizione delle camere;
+il varo di richieste a destinazione del Gran Consiglio con le quali si intende incaricare il Governo di elaborare progetti legislativi o costituzionali concernenti l'amministrazione della giustizia;
 d)
-la nomina dei presidenti delle camere e la regolamentazione della supplenza;
+la costituzione delle sezioni e di eventuali camere;
 e)
-l'assunzione e il licenziamento di personale assunto a tempo indeterminato;
+la nomina dei presidenti delle sezioni e di eventuali camere nonché dei supplenti;
 f)
-la decisione sulla destituzione e la sospensione temporanea dalle funzioni;
+la nomina degli altri membri della commissione amministrativa e delle altre
+persone che devono essere nominate dal Tribunale d'appello;
 g)
+il coordinamento della giurisprudenza tra le sezioni;
+h)
+la richiesta di destituzione di giudici del Tribunale d'appello;
+i)
+l'assunzione e il licenziamento dei collaboratori con impiego fisso;
+j)
+l'emanazione di prese di posizione;
+k)
 altri compiti assegnatile per legge o ordinanza.
-3
-Essa procede con scrutinio aperto alle votazioni ed elezioni. Se però un membro
-del tribunale richiede lo scrutinio segreto, la sua richiesta deve essere accolta. In caso di parità di voti, la decisione spetta al presidente; in caso di elezioni decide la sorte. *
 
-3.1.2. Giudici
-Art. 21
-Effettivo e volume d'impiego
-1
-Il Tribunale cantonale si compone di sei giudici a tempo pieno. *
-
-7
+12
 
 173.000
-1bis
-
-Il Tribunale amministrativo si compone di cinque giudici a tempo pieno. *
-D'intesa con i titolari del posto, il Tribunale può modificare durante il periodo di
-carica il volume d'impiego.
-2
-
-Art. 22
-Procedura di elezione
-1
-La commissione del Gran Consiglio competente per la giustizia mette a pubblico
-concorso i posti che divengono vacanti.
-2
-Essa esamina le competenze professionali e l'idoneità personale dei candidati; nel
-fare ciò può coinvolgere il rispettivo Tribunale o altri organi. Essa fornisce una raccomandazione a destinazione del Gran Consiglio.
 3
-Il Gran Consiglio elegge in scrutini separati il presidente, il vicepresidente e gli altri membri del rispettivo Tribunale.
+
+Le decisioni della Corte plenaria sono valide se alla seduta o alla procedura per circolazione degli atti partecipano almeno due terzi dei membri della Corte plenaria.
+Art. 41
+2. Commissione amministrativa
+1
+La commissione amministrativa è composta dal presidente, dal vicepresidente e al
+massimo da tre altri giudici del Tribunale d'appello. Le lingue cantonali devono essere adeguatamente considerate all'atto della composizione della commissione amministrativa.
+2
+Gli altri membri della commissione amministrativa sono nominati per la durata di
+quattro anni ogni volta dopo le elezioni per il rinnovo tra i giudici ordinari. La nomina può essere riconfermata una volta.
+3
+La commissione amministrativa svolge tutti i compiti di amministrazione della giustizia che non sono attribuiti a un altro organo. Le competono in particolare:
+a)
+l'adozione di decisioni di vigilanza gerarchica nei confronti di giudici del Tribunale d'appello, se non è competente il Gran Consiglio;
+b)
+la vigilanza e l'alta vigilanza sulle autorità giudiziarie nonché sui suoi membri,
+se non è competente la Corte plenaria e se nel regolamento interno questi
+compiti non sono delegati a un altro organo o alla presidenza;
+c)
+l'adozione di decisioni relative al personale, se non è competente la Corte plenaria;
+d)
+il diritto di contrarre impegni nel quadro del preventivo approvato, se nel regolamento interno questa competenza di spesa non è delegata alla presidenza
+o al segretario generale.
 4
-Nell'elezione dei giudici del Tribunale cantonale e del Tribunale amministrativo si
-deve tenere debitamente conto delle tre lingue ufficiali del Cantone. *
-Art. 23
-Requisiti di eleggibilità
+Le decisioni della commissione amministrativa sono valide se alla seduta o alla
+procedura per circolazione degli atti partecipano almeno due terzi dei membri della
+commissione amministrativa.
+Art. 42
+3. Presidenza
 1
-I giudici dispongono della necessaria idoneità personale e delle necessarie competenze professionali, nonché di regola di una patente d'avvocato.
+Il presidente:
+a)
+rappresenta il Tribunale d'appello verso l'esterno;
+b)
+detiene la presidenza in seno alla Corte plenaria e alla commissione amministrativa;
+c)
+prepara le pratiche per la Corte plenaria e la commissione amministrativa;
+d)
+attua le decisioni degli organi direttivi dei tribunali;
+e)
+adempie altri compiti assegnatigli per legge o per ordinanza.
 2
-Essi prendono domicilio nel Cantone al più tardi al momento dell'assunzione della
-funzione.
-Art. 24 *
+In caso di impedimento del presidente, quest'ultimo viene rappresentato dal vicepresidente. A esso competono i compiti e le competenze del presidente.
+Art. 43
+Regolamento interno
+1
+Il Tribunale d'appello disciplina la propria organizzazione e gestione in un regolamento interno.
 
-…
-
-Art. 25
-Attività accessorie
-1
-I giudici non possono esercitare un'attività accessoria. In caso di dubbio la commissione del Gran Consiglio competente per la giustizia decide se si tratta di un'attività
-accessoria.
-Art. 26
-Abbandono della carica
-1
-I giudici devono comunicare le loro dimissioni almeno sei mesi in anticipo alla
-commissione del Gran Consiglio competente per la giustizia.
-2
-Essi abbandonano la loro carica al più tardi alla fine dell'anno nel quale compiono
-il 68° anno di età.
-Art. 27
-Non rielezione
-1
-Se la commissione competente per la giustizia non vuole proporre un giudice per la
-rielezione, essa lo deve comunicare alla persona interessata prima della scadenza del
-periodo di carica e dare a questa e al Tribunale interessato la possibilità di prendere
-posizione.
-2
-La commissione trasmette le prese di posizione al Gran Consiglio per conoscenza.
-8
+13
 
 173.000
-Art. 27a *
+3.1.2. Giudici
+Art. 44
+Organico
+1
+Il Tribunale d'appello si compone di un presidente, di un vicepresidente e degli altri
+giudici a titolo principale necessari per evadere le pratiche garantendo elevata qualità e celerità. Il volume di impiego complessivo ammonta ad almeno undici equivalenti a tempo pieno.
+2
+Prima di ogni elezione per il rinnovo, il Gran Consiglio stabilisce il volume di impiego complessivo. Esso non è vincolato al grado di occupazione minimo del 50 per
+cento.
+3
+Se il Tribunale d'appello non è in grado di far fronte alla mole di lavoro ordinaria
+con il volume di impiego complessivo stabilito in occasione delle elezioni per il rinnovo, il Gran Consiglio aumenta la dotazione nella misura necessaria.
+4
+Se un giudice d'appello si ritira o non si ripresenta per una rielezione, il Gran Con siglio verifica se sia possibile rinunciare del tutto o in parte a una nuova occupazione
+della carica.
+Art. 45
+Numero e grado di occupazione
+1
+Prima dell'elezione, su proposta del Tribunale d'appello il Gran Consiglio stabilisce
+il numero di giudici d'appello e il loro grado di occupazione.
+2
+Possono essere elette a presidente e a vicepresidente soltanto persone che esercitano la carica di giudice con un grado di occupazione pari almeno all'80 per cento. Gli
+altri giudici d'appello sono attivi con un grado di occupazione pari almeno al 50 per
+cento, per quanto la legge non preveda altrimenti.
+3
+Dopo aver sentito il Tribunale d'appello, il Gran Consiglio può suddividere i posti
+per i quali non si ripresenta alcun giudice in carica in posti a tempo parziale con un
+grado di occupazione pari almeno al 50 per cento. La procedura vale per analogia
+per le elezioni complementari e sostitutive nonché per le dimissioni parziali.
+Art. 46
+
+Modifica del grado di occupazione a seguito di una nascita o di
+un'adozione
+1
+I giudici del Tribunale d'appello che diventano genitori a seguito di una nascita o di
+un'adozione hanno diritto di ridurre il grado di occupazione in misura di al massimo
+il 20 per cento. Il grado di occupazione non può scendere al di sotto del 50 per cento.
+2
+Il diritto alla riduzione deve essere fatto valere al più tardi entro sei mesi dalla costituzione del rapporto di filiazione.
+3
+Se un giudice riduce il grado di occupazione, il Tribunale d'appello può aumentare
+in misura corrispondente il grado di occupazione di uno o più altri giudici, con il loro consenso.
+4
+Se la percentuale di impiego che si libera a seguito della modifica del grado di oc cupazione non può essere coperta internamente al tribunale, il Gran Consiglio crea
+un nuovo posto di giudice e lo occupa.
+14
+
+173.000
+5
+
+L'impiego in misura ridotta può essere iniziato appena un altro giudice ha esteso la
+propria attività o assunto la propria carica in misura corrispondente alla riduzione,
+tuttavia al più tardi il 1° giorno del mese successivo alla scadenza di un anno dalla
+costituzione del rapporto di filiazione.
+Art. 47
+Modifica del grado di occupazione durante il periodo di carica
+1
+Durante il periodo di carica, con il consenso della persona interessata il Tribunale
+d'appello può modificare il grado di occupazione dei giudici d'appello al massimo fino al termine del periodo di carica. Il volume di impiego complessivo non può essere superato.
+2
+Il Tribunale d'appello deve chiedere un'elezione complementare se a seguito della
+modifica del grado di occupazione di uno o più giudici si libera un posto con un grado di occupazione pari almeno al 50 per cento. La richiesta del Tribunale d'appello
+contiene le dichiarazioni di dimissioni parziali necessarie per la modifica dei gradi di
+occupazione.
+3
+Se a seguito delle modifiche dei gradi di occupazione il volume di impiego complessivo cala in misura inferiore al 50 per cento, il Tribunale d'appello adotta le misure necessarie per poter continuare a garantire un'evasione delle pratiche di elevata
+qualità e celere. I costi per queste misure non possono essere superiori ai risparmi
+conseguiti dal Tribunale d'appello a seguito della modifica del grado di occupazione
+di uno o più giudici.
+Art. 48
+
+Procedura di elezione
+1. Principio
+1
+Il Gran Consiglio elegge il presidente, il vicepresidente nonché gli altri giudici del
+Tribunale d'appello in turni elettorali separati.
+2
+È esclusa:
+a)
+la rielezione diretta quale presidente, se egli ha esercitato questa funzione già
+per l'intero periodo di carica precedente;
+b)
+l'elezione a vicepresidente del presidente in carica;
+c)
+la rielezione diretta quale vicepresidente, se egli ha esercitato questa funzione
+già per l'intero periodo di carica precedente.
+3
+La maggioranza da raggiungere per un'elezione viene calcolata secondo la legge
+sui diritti politici nel Cantone dei Grigioni 9). Per il resto la procedura di elezione si
+conforma al Regolamento organico del Gran Consiglio 10), nella misura in cui la presente legge non preveda nulla di diverso.
+
+9)
+10)
+
+CSC 150.100
+CSC 170.140
+
+15
+
+173.000
+Art. 49
+2. Esame d'idoneità
+1
+La commissione del Gran Consiglio competente per la giustizia esamina l'idoneità
+personale e professionale dei candidati. Essa può coinvolgere il Tribunale d'appello
+o altri organi. Essa può far dipendere l'esame d'idoneità dal fatto che la candidatura
+sia stata inoltrata entro un determinato momento.
+2
+La commissione del Gran Consiglio competente per la giustizia può verificare
+l'idoneità personale e professionale dei giudici del Tribunale d'appello che si presentano per la rielezione. Se essa intende classificare come inidoneo un giudice del Tribunale d'appello che si presenta per la rielezione, lo deve comunicare alla persona
+interessata tempestivamente prima della scadenza del periodo di carica e dare al Tribunale d'appello la possibilità di prendere posizione.
+3
+Se la commissione ritiene che una persona sia inidonea, comunica questo fatto al
+Gran Consiglio. Essa trasmette al Gran Consiglio le prese di posizione della persona
+interessata e del Tribunale d'appello per conoscenza.
+Art. 50
+3. Elezione complementare e sostitutiva
+1
+Se occorre occupare un nuovo posto o se non tutti i giudici in carica del Tribunale
+d'appello si presentano per la rielezione, la commissione del Gran Consiglio competente per la giustizia pubblica il posto.
+2
+Nella pubblicazione viene indicata la frazione che dal punto di vista aritmetico può
+rivendicare il posto da occupare.
+Art. 51
+4. Rielezione
+1
+I giudici del Tribunale d'appello comunicano alla commissione del Gran Consiglio
+competente per la giustizia e al Tribunale d'appello il loro desiderio di modificare il
+proprio grado di occupazione in occasione di una rielezione un anno e mezzo prima
+della scadenza del periodo di carica.
+2
+Il Tribunale d'appello informa la commissione del Gran Consiglio competente per
+la giustizia in merito ai procedimenti di vigilanza gerarchica che ha svolto o avviato
+nei confronti di giudici del Tribunale d'appello durante il periodo di carica.
+3
+Le frazioni possono interrogare i giudici che si presentano per una rielezione in
+merito a questioni di amministrazione della giustizia, purché riguardino la loro idoneità.
+Art. 52
 
 Elezione di giudici straordinari
 1. Circostanze straordinarie
@@ -425,171 +822,422 @@ Elezione di giudici straordinari
 Giudici straordinari possono essere eletti:
 a)
 per la durata dell'impedimento, se a seguito di un danno alla salute fisica,
-mentale o psichica oppure per altri motivi personali un giudice è impossibilitato a esercitare la propria carica presumibilmente per diversi mesi;
+mentale o psichica oppure per altri motivi un giudice è impossibilitato a esercitare la propria carica presumibilmente per diversi mesi;
+
+16
+
+173.000
 b)
-per al massimo due anni, se a seguito di un volume delle pratiche straordinariamente elevato un tribunale non è più in grado di evadere controversie giuridiche entro un termine ragionevole o se una tale situazione è suscettibile di
-verificarsi a seguito di un aumento straordinario del volume delle pratiche.
-Art. 27b *
-2. Requisiti di eleggibilità e attività accessorie
+
+per al massimo due anni, se a seguito di un volume delle pratiche straordinariamente elevato il Tribunale d'appello non è più in grado di evadere controversie giuridiche entro un termine adeguato oppure se una tale situazione è incombente a seguito di un aumento straordinario del volume delle pratiche.
+
+Art. 53
+2. Presupposti personali e professionali
 1
-Ai giudici straordinari non si applicano né il limite d'età, né la composizione proporzionale secondo la consistenza numerica delle frazioni.
+Per i giudici straordinari non valgono le regolamentazioni relative all'obbligo di domicilio, al limite d'età e alla composizione proporzionale secondo la consistenza numerica delle frazioni.
 2
-Gli attuari sono eleggibili quali giudici straordinari.
+I giudici dei tribunali regionali e delle autorità di conciliazione nonché gli attuari
+sono eleggibili a giudici straordinari.
 3
-I giudici straordinari a titolo principale possono esercitare attività accessorie alle
-stesse condizioni valide per i membri a titolo principale dei tribunali regionali.
-4
-Per il resto, ai giudici straordinari si applicano le medesime regolamentazioni valide per i giudici ordinari.
-Art. 27c *
-Competenza e procedura
+Per il resto, per i giudici straordinari valgono gli stessi presupposti personali e professionali validi per i giudici ordinari.
+Art. 54
+3. Competenza e procedura
 1
-La Commissione del Gran Consiglio competente per la giustizia è responsabile in
+La commissione del Gran Consiglio competente per la giustizia è responsabile in
 via definitiva dell'elezione di giudici straordinari.
 2
 Con l'elezione supplementare essa stabilisce il numero di giudici straordinari, il loro tasso di occupazione e la durata del rapporto di lavoro. Non è necessario un credito suppletivo.
 3
-La procedura di elezione supplementare può essere avviata:
-a)
-su richiesta del Tribunale cantonale o del Tribunale amministrativo;
-b)
-d'ufficio.
+La procedura di elezione supplementare può essere avviata su richiesta del Tribunale d'appello oppure d'ufficio.
 4
-In caso di urgenza è possibile rinunciare a un bando di concorso pubblico se è garantito che il posto venga assegnato a una persona in possesso delle qualità necessarie.
+In caso di urgenza è possibile rinunciare a un bando di concorso pubblico se è garantito che il posto venga occupato da una persona in possesso delle qualità necessarie.
 5
-Per il resto l'articolo 22 fa stato per analogia per la procedura di elezione supplementare.
+Per il resto alla procedura di elezione supplementare si applicano per analogia
+l'articolo 48 capoverso 3 e l'articolo 50.
 
 3.1.3. Attuariato
-Art. 28
+Art. 55
 Effettivo e requisiti per l'assunzione
 1
-Il Tribunale assume il numero necessario di attuari secondo le disposizioni cantonali in materia di diritto del personale. Esso stabilisce il volume di lavoro.
-9
-
-173.000
+Il Tribunale d'appello assume il numero necessario di attuari secondo le disposizioni cantonali di diritto del personale. Esso stabilisce il volume di lavoro.
 2
-
 Può essere assunto come attuario chi dispone di una formazione conclusa in diritto
 e di regola di una patente d'avvocato.
-Art. 29 *
-
-…
-
-Art. 30
+Art. 56
 Attività accessorie
 1
 Gli attuari non possono esercitare un'attività accessoria che potrebbe pregiudicare
-l'esercizio della funzione o l'indipendenza e la reputazione del Tribunale.
+l'esercizio della funzione, l'indipendenza o la reputazione del Tribunale d'appello.
+
+17
+
+173.000
 2
-Sono vietate segnatamente:
+
+In particolare non sono autorizzati:
 a)
-la rappresentanza di parti nei contenziosi dinanzi al rispettivo Tribunale;
+a rappresentare parti in procedimenti che devono essere giudicati da una sezione del Tribunale d'appello alla quale sono assegnati;
 b)
-l'attività nel medesimo campo specifico nell'amministrazione competente per
-il rispettivo Tribunale;
+a rappresentare parti in procedimenti che in caso di impugnazione devono essere giudicati da una sezione del Tribunale d'appello alla quale sono assegnati;
 c)
-agli attuari del Tribunale amministrativo l'attività presso un'autorità cantonale
-o comunale, le cui decisioni vengono giudicate dal Tribunale amministrativo
-in caso di controversie.
+a essere attivi per un'autorità le cui azioni o decisioni, in caso di controversia,
+devono essere giudicate da una sezione del Tribunale d'appello alla quale sono
+assegnati.
 3
-Le attività lucrative indipendenti e dipendenti necessitano dell'autorizzazione del
-rispettivo Tribunale.
+Le attività lucrative indipendenti e dipendenti necessitano di un'autorizzazione del
+Tribunale d'appello.
 4
-Le attività accessorie non retribuite devono essere notificate al rispettivo Tribunale.
-Art. 31
+Le attività accessorie non retribuite devono essere notificate al Tribunale d'appello.
+Art. 57
 Attuari ad hoc
 1
-Il presidente del Tribunale e i presidenti delle camere decidono se fare capo ad attuari ad hoc.
+Il presidente del Tribunale e i presidenti delle sezioni decidono se fare capo ad attuari ad hoc.
 2
-Qualora il loro volume d'impiego presso il Tribunale superi il 40 per cento, per
-quanto riguarda le attività accessorie per loro fanno stato le medesime disposizioni
-valide per gli attuari a tempo pieno e a titolo principale.
+Qualora il loro volume di impiego presso il Tribunale d'appello superi il 40 per
+cento, per quanto riguarda le attività accessorie per loro fanno stato le medesime disposizioni valide per gli attuari ordinari.
 
-3.1.4. Cancelleria del Tribunale
-Art. 32
-Effettivo *
+3.1.4. Segreteria generale
+Art. 58
+Compiti
 1
-La cancelleria si compone di un capo cancelleria e dell'altro personale necessario.
+Il segretario generale è a capo dell'amministrazione del Tribunale d'appello. Esso è
+competente per le questioni relative al personale, alle finanze e alla contabilità nonché per l'infrastruttura del Tribunale d'appello.
 2
-…*
+Il segretario generale prende parte con voto consultivo alle sedute della corte plenaria e della commissione amministrativa. Sotto la direzione del presidente, prepara
+le pratiche della corte plenaria e della commissione amministrativa e le attua insieme
+al presidente.
 
-3.2. GIUDICE CANTONALE DEI PROVVEDIMENTI
-COERCITIVI
-Art. 33
+3.2. UFFICIO CANTONALE DEL GIUDICE DEI
+PROVVEDIMENTI COERCITIVI
+Art. 59
 Composizione e posizione
 1
-La carica di giudice cantonale dei provvedimenti coercitivi è assunta da un giudice
-unico e da due supplenti.
+L'ufficio cantonale del giudice dei provvedimenti coercitivi è composto da un giudice unico nonché da due supplenti.
+2
+L'ufficio del giudice dei provvedimenti coercitivi è indipendente nella giurisprudenza e vincolato unicamente al diritto.
 
-10
+18
 
 173.000
-2
-
-Se il giudice unico non può essere sostituito da un supplente, il Tribunale cantonale
-designa un supplente straordinario.
 3
-Il giudice cantonale dei provvedimenti coercitivi è indipendente nella sua attività
-professionale. Dal profilo amministrativo e per quanto riguarda l'attuariato è annesso
-al tribunale regionale. *
-Art. 34
-Nomina
+
+Dal profilo amministrativo esso è annesso al tribunale regionale. Lì esso dispone di
+un indirizzo di recapito, può utilizzare l'infrastruttura del tribunale regionale designato e fare capo ai collaboratori di quest'ultimo.
+Art. 60
+Designazione
 1
-Il Gran Consiglio nomina, per la durata di quattro anni, chi funge da giudice cantonale dei provvedimenti coercitivi su proposta del Tribunale cantonale scegliendo tra
-i membri a tempo pieno e a titolo principale dei tribunali regionali. *
+Il Gran Consiglio designa, per la durata di quattro anni, l'ufficio cantonale del giu dice dei provvedimenti coercitivi su proposta del Tribunale d'appello scegliendo tra i
+giudici a titolo principale dei tribunali regionali.
 2
-Il nome di chi funge da giudice cantonale dei provvedimenti coercitivi va notificato
-all'autorità di vigilanza e reso pubblico.
-3
-Nella determinazione delle risorse di personale per il rispettivo tribunale regionale
-viene considerato l'onere per il giudice dei provvedimenti coercitivi. *
-
-3.3. TRIBUNALI REGIONALI *
-Art. 35 *
-
-…
-
-Art. 36
-Effettivo
+La composizione dell'ufficio cantonale del giudice dei provvedimenti coercitivi va
+notificata all'autorità di vigilanza e resa nota pubblicamente.
+Art. 61
+Supplenza
 1
-I tribunali regionali si compongono di un presidente a tempo pieno, di un vicepresidente a titolo principale, nonché di otto giudici a titolo accessorio. *
+Se a seguito di motivi di impedimento o di ricusa il giudice unico non può essere
+sostituito da un supplente, il Tribunale d'appello designa il supplente tra i giudici a
+titolo principale dei tribunali regionali che sono a capo di una camera penale e che
+non fanno parte dell'ufficio cantonale del giudice dei provvedimenti coercitivi.
+
+3.3. TRIBUNALE DELLA MAGISTRATURA
+Art. 62
+Composizione e posizione
+1
+Il Tribunale della magistratura è composto da un presidente, da altri due giudici
+nonché da due supplenti.
 2
-I tribunali regionali Albula, Engiadina Bassa/Val Müstair e Moesa si compongono
-ognuno di un presidente a tempo pieno e di otto giudici a titolo accessorio. *
+Il Tribunale della magistratura è indipendente nella giurisprudenza e vincolato unicamente al diritto.
 3
-Il tribunale regionale Bernina si compone di un presidente a titolo principale e di
-otto giudici a titolo accessorio. *
+Esso può costituire una segreteria e un attuariato.
 4
-Il tribunale regionale Plessur si compone di un presidente e di un vicepresidente a
-tempo pieno, di un giudice a titolo principale, nonché di otto giudici a titolo accessorio. *
+Il Tribunale della magistratura stabilisce la propria sede nel regolamento interno.
+La sede deve trovarsi nel Cantone dei Grigioni.
 5
-Il Tribunale cantonale stabilisce per ogni tribunale il volume d'impiego:
+La sede e la composizione del Tribunale della magistratura devono essere rese note
+pubblicamente.
+Art. 63
+Presupposti personali e professionali
+1
+I giudici del Tribunale della magistratura:
 a)
-del presidente e del vicepresidente, per quanto essi non siano attivi a tempo
-pieno;
+non possono fare parte di un'altra autorità giudiziaria del Cantone dei Grigioni;
 b)
-dei giudici a titolo principale.
-6
-Se l'onere per il giudice cantonale dei provvedimenti coercitivi lo richiede, il Tribunale cantonale può convertire una carica a titolo principale in una carica a tempo
-pieno.
-Art. 37
+non possono esercitare quali avvocati nel Cantone dei Grigioni.
+2
+Per il resto per i giudici del Tribunale della magistratura valgono gli stessi presupposti personali e professionali validi per i giudici straordinari del Tribunale d'appello.
+
+19
+
+173.000
+Art. 64
 Elezione
 1
-Gli aventi diritto di voto eleggono con scrutinio separato:
-a)
-il presidente;
-11
+Il Gran Consiglio elegge il presidente, gli altri giudici e i supplenti del Tribunale
+della magistratura in turni elettorali separati.
+2
+È possibile procedere a elezioni sostitutive durante il periodo di carica.
+3
+Per la procedura di elezione si applicano per analogia l'articolo 48 fino all'articolo 51.
+Art. 65
+Composizione
+1
+Il Tribunale della magistratura decide di regola nella composizione di tre giudici.
+2
+Qualora un rimedio giuridico sia palesemente inammissibile o palesemente fondato
+o infondato, decide il presidente della camera con competenza di giudice unico.
+Art. 66
+Supplenza
+1
+Se a seguito di motivi di impedimento o di ricusa il Tribunale della magistratura
+non può essere completato da un supplente eletto, la commissione del Gran Consiglio competente per la giustizia designa un supplente fino al passaggio in giudicato
+del corrispondente procedimento o fino al momento della prevista decadenza del
+motivo di impedimento.
+2
+Il supplente deve soddisfare gli stessi presupposti personali e professionali del giudice da sostituire.
+Art. 67
+Amministrazione del tribunale
+1
+Il presidente dirige il tribunale, ne controlla l'attività e rappresenta il tribunale verso
+l'esterno.
+2
+Egli sottopone per approvazione al Gran Consiglio il preventivo nonché il conto
+annuale e il rapporto di gestione.
+3
+In Gran Consiglio è il presidente del Tribunale d'appello a rispondere a domande
+relative al preventivo nonché al conto annuale e al rapporto di gestione del Tribunale
+della magistratura.
+Art. 68
+Regolamento interno
+1
+Il Tribunale della magistratura disciplina la propria organizzazione e gestione in un
+regolamento interno.
+
+20
 
 173.000
+3.4. TRIBUNALI REGIONALI
+3.4.1. Organizzazione generale
+Art. 69
+Camere
+1
+Ogni tribunale regionale costituisce una camera civile e una camera penale e rende
+pubblica la loro composizione.
+Art. 70
+Composizione
+1
+I tribunali regionali decidono di regola nella composizione di tre giudici.
+2
+In merito a questioni giuridiche di importanza fondamentale decidono nella composizione di cinque giudici.
+3
+Qualora un'istanza sia palesemente inammissibile o palesemente infondata, decide
+il presidente della camera con competenza di giudice unico.
+4
+Su disposizione del presidente i tribunali regionali decidono nella composizione di
+tre giudici in merito a questioni per le quali è prevista la competenza di giudice unico e nella composizione di cinque giudici in merito a questioni per le quali è prevista
+la composizione di tre giudici.
+5
+Per determinati settori la legge può prevedere una composizione di cinque giudici o
+una competenza di giudice unico.
+Art. 71
+Supplenza
+1
+I giudici sono tenuti a fungere da supplenti dei giudici dell'altra camera.
+2
+Se a seguito di motivi di impedimento o di ricusa un tribunale regionale non può
+riunirsi al completo, il Tribunale d'appello può completarlo con giudici di un altro
+tribunale regionale oppure dichiarare competente un altro tribunale regionale.
+Art. 72
+
+Amministrazione del tribunale
+1. Corte plenaria
+1
+La Corte plenaria del corrispondente tribunale regionale è composta dai giudici ordinari.
+2
+Le competono:
+a)
+la costituzione delle camere;
 b)
-il vicepresidente a tempo pieno o a titolo principale;
+la nomina dei presidenti delle camere e dei supplenti;
+c)
+la nomina dei vicepresidenti a titolo accessorio;
+d)
+la nomina dell'altro membro della commissione amministrativa.
+3
+Le decisioni della Corte plenaria sono valide se alla seduta o alla procedura per circolazione degli atti partecipano almeno due terzi dei membri della Corte plenaria.
+
+21
+
+173.000
+Art. 73
+2. Commissione amministrativa
+1
+La commissione amministrativa è composta dal presidente, dal vicepresidente e da
+un altro membro.
+2
+L'altro membro è nominato per la durata di quattro anni ogni volta dopo le elezioni
+per il rinnovo tra i giudici ordinari del corrispondente tribunale regionale. Sono possibili nomine sostitutive.
+3
+Alla commissione amministrativa spettano:
+a)
+l'emanazione del regolamento interno;
+b)
+l'approvazione del preventivo e del conto annuale a destinazione del Tribunale
+d'appello;
+c)
+il coordinamento della giurisprudenza tra le camere;
+d)
+l'adozione di decisioni di vigilanza gerarchica nei confronti di giudici del tribunale regionale, per quanto non sia competente il Gran Consiglio;
+e)
+la vigilanza sulla giudicatura di pace e sulle autorità di conciliazione in materia di locazione nonché sui loro membri, se nel regolamento interno questo
+compito non è stato delegato alla presidenza;
+f)
+la nomina delle persone da nominare dal tribunale regionale, per quanto non
+sia competente la Corte plenaria;
+g)
+l'assunzione e il licenziamento dei collaboratori con impiego fisso;
+h)
+altri compiti assegnatile per legge od ordinanza.
+4
+Le decisioni della commissione amministrativa sono valide se alla seduta o alla
+procedura per circolazione degli atti partecipano almeno due membri della commissione amministrativa.
+Art. 74
+3. Presidenza
+1
+Il presidente svolge tutti i compiti di amministrazione della giustizia che non sono
+attribuiti a un altro organo.
+2
+Al presidente competono in particolare:
+a)
+la rappresentanza del tribunale regionale verso l'esterno;
+b)
+la presidenza della commissione amministrativa;
+c)
+la preparazione delle pratiche per la commissione amministrativa;
+d)
+l'adozione di decisioni di diritto del personale, se non è competente la commissione amministrativa;
+e)
+il diritto di contrarre impegni nel quadro del preventivo approvato;
+f)
+l'attuazione di disposizioni di diritto di vigilanza del Tribunale d'appello;
+g)
+l'attuazione delle decisioni della Corte plenaria, della commissione amministrativa nonché della presidenza.
+3
+In caso di impedimento del presidente, quest'ultimo viene rappresentato dal vicepresidente. A esso competono i compiti e le competenze del presidente.
+
+22
+
+173.000
+Art. 75
+Attuariato
+1
+Agli attuari è fatto divieto di fungere contemporaneamente da giudici a titolo accessorio presso lo stesso tribunale.
+2
+Qualora il loro volume di impiego presso un tribunale regionale superi il 40 per
+cento, per quanto riguarda le attività accessorie per essi fanno stato le medesime disposizioni valide per gli attuari ordinari del Tribunale d'appello.
+3
+Il presidente decide se fare capo ad attuari ad hoc.
+Art. 76
+Regolamento interno
+1
+Ogni tribunale regionale disciplina in un regolamento interno la distribuzione delle
+pratiche tra le camere e la formazione dei collegi giudicanti.
+2
+Il regolamento interno può contenere ulteriori norme relative all'organizzazione e
+alla gestione.
+3
+Il regolamento interno deve essere approvato dal Tribunale d'appello.
+
+3.4.2. Giudici
+Art. 77
+Organico
+1
+I tribunali regionali sono composti dai giudici a titolo principale e a titolo accessorio necessari per evadere le pratiche garantendo elevata qualità e celerità.
+2
+Di norma fanno parte di un tribunale regionale un presidente a titolo principale, un
+vicepresidente a titolo principale nonché otto giudici a titolo accessorio. Un tribunale regionale è composto almeno da un presidente a titolo principale, da un vicepresidente a titolo accessorio e da sette altri giudici a titolo accessorio.
+3
+Prima di ogni elezione per il rinnovo, il Gran Consiglio stabilisce su richiesta del
+Tribunale d'appello il volume di impiego complessivo per ogni tribunale regionale.
+4
+Se un tribunale regionale non è in grado di far fronte alla mole di lavoro ordinaria
+con il volume di impiego complessivo stabilito in occasione delle elezioni per il rinnovo, il Gran Consiglio aumenta la dotazione nella misura necessaria su richiesta del
+Tribunale d'appello.
+5
+Se un giudice regionale a titolo principale si ritira o non si presenta per una rielezione, il Gran Consiglio verifica su richiesta del Tribunale d'appello se sia possibile
+rinunciare del tutto o in parte a una nuova occupazione della carica.
+Art. 78
+Numero e grado di occupazione
+1
+Prima dell'elezione, su proposta del Tribunale d'appello il Gran Consiglio stabilisce
+il numero di giudici regionali a titolo principale e il loro grado di occupazione.
+
+23
+
+173.000
+2
+
+Di norma possono essere elette a presidente del tribunale regionale soltanto persone che esercitano la carica di giudice con un grado di occupazione pari almeno
+all'80 per cento. Questo grado di occupazione minimo non vale per il presidente del
+tribunale regionale Bernina.
+3
+Dopo aver sentito il Tribunale d'appello, il Gran Consiglio può suddividere i posti
+per i quali non si ripresenta alcun giudice in carica in posti a tempo parziale con un
+grado di occupazione pari almeno al 50 per cento. La procedura vale per analogia
+per le elezioni complementari e sostitutive nonché per le dimissioni parziali.
+Art. 79
+
+Modifica del grado di occupazione a seguito di una nascita o di
+un'adozione
+1
+I giudici a titolo principale dei tribunali regionali che diventano genitori a seguito
+di una nascita o di un'adozione hanno diritto di ridurre il grado di occupazione in misura di al massimo il 20 per cento. Il grado di occupazione non può scendere al di
+sotto del 50 per cento.
+2
+Il diritto alla riduzione deve essere fatto valere al più tardi entro sei mesi dalla costituzione del rapporto di filiazione.
+3
+Se un giudice a titolo principale riduce il grado di occupazione, il tribunale regionale interessato può aumentare in misura corrispondente il grado di occupazione di
+uno o più dei suoi altri giudici a titolo principale, con il loro consenso.
+4
+Se la percentuale di impiego che si libera a seguito della modifica del grado di oc cupazione non può essere coperta internamente al tribunale, il Gran Consiglio crea
+un nuovo posto di giudice e lo occupa.
+5
+L'impiego in misura ridotta può essere iniziato appena un altro giudice ha esteso la
+propria attività o assunto la propria carica in misura corrispondente alla riduzione,
+tuttavia al più tardi il 1° giorno del mese successivo alla scadenza di un anno dalla
+costituzione del rapporto di filiazione.
+Art. 80
+Modifica del grado di occupazione durante il periodo di carica
+1
+Durante il periodo di carica, con il consenso della persona interessata i tribunali re gionali possono modificare il grado di occupazione dei giudici a titolo principale al
+massimo fino al termine del periodo di carica. Il volume di impiego complessivo
+non può essere modificato.
+Art. 81
+Procedura di elezione
+1
+I giudici a titolo principale dei tribunali regionali comunicano al Tribunale d'appello e al tribunale regionale di cui fanno parte il loro desiderio di modificare il proprio
+grado di occupazione in occasione di una rielezione un anno e mezzo prima della
+scadenza del periodo di carica.
+2
+Il Tribunale d'appello verifica l'idoneità dei candidati. Se ritiene inidonei i candidati ammessi all'elezione, lo comunica pubblicamente.
+
+24
+
+173.000
+3
+
+Gli aventi diritto di voto della corrispondente regione eleggono in turni elettorali
+separati:
+a)
+il presidente a titolo principale;
+b)
+il vicepresidente a titolo principale;
 c)
 i giudici a titolo principale;
 d)
 gli altri giudici.
-2
-I tribunali regionali eleggono i vicepresidenti a titolo accessorio dalla cerchia dei
-giudici a titolo accessorio. *
-Art. 37a *
+4
+I tribunali regionali nominano i vicepresidenti a titolo accessorio tra i giudici a titolo accessorio per la durata di quattro anni. Sono possibili nomine sostitutive.
+Art. 82
 
 Elezione di giudici straordinari
 1. Circostanze straordinarie
@@ -597,1264 +1245,630 @@ Elezione di giudici straordinari
 Giudici straordinari possono essere eletti:
 a)
 per la durata dell'impedimento, se sussiste una situazione eccezionale ai sensi
-dell'articolo 27a capoverso 1 lettera a che un tribunale regionale non è in grado di gestire con i giudici a titolo principale e con i giudici a titolo accessorio;
+dell'articolo 52 capoverso 1 lettera a che un tribunale regionale non è in grado
+di gestire con i giudici a titolo principale e con i giudici a titolo accessorio;
 b)
 per al massimo due anni, se sussiste una situazione eccezionale ai sensi
-dell'articolo 27a capoverso 1 lettera b che un tribunale regionale non è in grado di gestire con i giudici a titolo principale e con i giudici a titolo accessorio.
-Art. 37b *
-2. Requisiti di eleggibilità e attività accessorie
+dell'articolo 52 capoverso 1 lettera b che un tribunale regionale non è in grado
+di gestire con i giudici a titolo principale e con i giudici a titolo accessorio.
+Art. 83
+2. Presupposti personali e professionali
 1
-Ai giudici straordinari non si applica il limite d'età.
+Per i giudici straordinari non valgono le regolamentazioni relative all'obbligo di domicilio e al limite d'età.
 2
-Gli attuari sono eleggibili quali giudici straordinari.
+I giudici del Tribunale d'appello, di altri tribunali regionali, i membri delle autorità
+di conciliazione nonché gli attuari sono eleggibili a giudici straordinari.
 3
-Per il resto, ai giudici straordinari si applicano le medesime regolamentazioni valide per i giudici regionali a tempo pieno e a titolo principale.
-Art. 37c *
+Per il resto per i giudici straordinari valgono gli stessi presupposti personali e professionali validi per i giudici a titolo principale dei tribunali regionali.
+Art. 84
 3. Competenza e procedura
 1
-La Commissione del Gran Consiglio competente per la giustizia è responsabile in
-via definitiva dell'elezione supplementare.
+La commissione del Gran Consiglio competente per la giustizia è responsabile in
+via definitiva dell'elezione di giudici straordinari.
 2
 Con l'elezione supplementare essa stabilisce il numero di giudici straordinari, il loro tasso di occupazione e la durata del rapporto di lavoro. Non è necessario un credito suppletivo.
 3
-La procedura di elezione supplementare può essere avviata:
-a)
-su richiesta del Tribunale cantonale;
-b)
-d'ufficio.
+La procedura di elezione supplementare può essere avviata su richiesta del Tribunale d'appello oppure d'ufficio.
 4
-In caso di urgenza è possibile rinunciare a un bando di concorso pubblico se è garantito che il posto venga assegnato a una persona in possesso delle qualità necessarie.
+In caso di urgenza è possibile rinunciare a un bando di concorso pubblico se è garantito che il posto venga occupato da una persona in possesso delle qualità necessarie.
 5
-Per il resto l'articolo 22 fa stato per analogia per la procedura di elezione supplementare.
-Art. 38
-Attività accessorie
-1
-Ai membri a tempo pieno dei tribunali regionali si applicano le disposizioni sulle
-attività accessorie per i giudici del Tribunale cantonale e del Tribunale amministrativo. *
-12
+Per il resto alla procedura di elezione supplementare si applicano per analogia
+l'articolo 48 capoverso 3, l'articolo 49 capoverso 1 e l'articolo 50.
+
+25
 
 173.000
-2
-
-I membri a titolo principale dei tribunali regionali non possono esercitare un'attività
-accessoria che potrebbe pregiudicare l'esercizio della funzione o l'indipendenza,
-nonché la reputazione del Tribunale. Attività lucrative indipendenti e dipendenti
-vanno notificate all'autorità di vigilanza. *
-Art. 39
-Camere e composizione
-1
-Ogni tribunale regionale costituisce una camera civile e una camera penale e rende
-pubblica la sua composizione. *
-2
-Le camere giudicano di regola nella composizione di tre giudici.
-3
-In merito a questioni giuridiche di importanza fondamentale o su ordine del presidente della camera competente esse giudicano nella composizione di cinque giudici.
-4
-In determinati ambiti la legge può prevedere una composizione di cinque giudici o
-una competenza di giudice unico.
-Art. 40
-Supplenza
-1
-I giudici sono obbligati a sostituire i giudici nell'altra camera. Il tribunale disciplina
-la supplenza.
-2
-Qualora un tribunale regionale non possa sedere al completo con i propri giudici, il
-Tribunale cantonale lo può completare con giudici del tribunale di una regione con finante o può dichiarare competente un altro tribunale. *
-Art. 41
-Compiti presidenziali
-1
-Il presidente dirige tutte le sedute, per quanto la presidenza di una camera non venga delegata a un vicepresidente o a un altro giudice.
-Art. 42
-Amministrazione della giustizia
-1
-Ogni tribunale regionale costituisce una commissione amministrativa composta da
-cinque membri ordinari che, fatte salve disposizioni derogatorie, è competente per
-elezioni, per questioni in materia di personale e per altri affari dell'amministrazione
-della giustizia. *
-2
-Per questioni di importanza secondaria, dopo aver sentito i tribunali regionali il
-Tribunale cantonale può prevedere in un'ordinanza competenze individuali del presidente del tribunale regionale. *
-Art. 43
-Attuariato
-1
-Gli attuari non possono essere giudici a titolo accessorio presso il medesimo tribunale.
-2
-Qualora il loro volume d'impiego presso il tribunale superi il 40 per cento, per
-quanto riguarda le attività accessorie per essi fanno stato le medesime disposizioni
-valide per gli attuari a tempo pieno e a titolo principale del Tribunale cantonale e del
-Tribunale amministrativo.
-13
-
-173.000
-3
-
-Il presidente decide se fare capo ad attuari ad hoc.
-
-Art. 44 *
-
-…
-
 4. Autorità di conciliazione
 4.1. GIUDICATURA DI PACE
-Art. 45
+Art. 85
 Numero e posizione
 1
-Ogni regione dispone di una giudicatura di pace quale autorità di conciliazione. *
+Ogni regione dispone di una giudicatura di pace quale autorità di conciliazione.
 2
-La giudicatura di pace è indipendente nella sua attività professionale. Dal profilo
-amministrativo essa è annessa al tribunale regionale. La giudicatura di pace e il tribunale regionale disciplinano i dettagli in una convenzione. *
-Art. 46
-Composizione ed elezione
+La giudicatura di pace è composta da un giudice di pace e da un supplente. I mem bri delle giudicature di pace possono essere attivi in diverse regioni.
+3
+La giudicatura di pace è autonoma nella sua attività professionale, indipendente
+nella giurisprudenza e vincolata unicamente al diritto.
+4
+Dal punto di vista amministrativo è annessa al tribunale regionale della rispettiva
+regione.
+5
+Il Tribunale d'appello disciplina l'organizzazione e la gestione delle giudicature di
+pace in un'ordinanza.
+Art. 86
+Nomina
 1
 Il tribunale regionale nomina un giudice di pace e un suo supplente per la durata di
-quattro anni. *
+quattro anni.
 2
-Durante il periodo di carica sono possibili nomine sostitutive.
+È possibile procedere a nomine sostitutive durante il periodo di carica.
 3
-Il tribunale regionale pubblica i posti vacanti. *
+Il tribunale regionale pubblica i posti vacanti per quanto non si ripresentino membri in carica.
 4
-La composizione della giudicatura di pace va notificata all'autorità di vigilanza e
-resa pubblica.
-Art. 47
-Requisiti di eleggibilità e attività accessorie
-1
-I giudici di pace dispongono della necessaria idoneità personale.
-2
-In regioni plurilingui si deve prestare attenzione a un'adeguata conoscenza o rappresentanza delle lingue ufficiali. *
-3
-I giudici di pace non possono esercitare attività che potrebbero compromettere
-l'indipendenza dell'autorità di conciliazione.
-Art. 48
+La composizione della giudicatura di pace deve essere resa nota pubblicamente.
+Art. 87
 Supplenza
 1
-Quando il giudice di pace non può essere sostituito dal supplente, il tribunale regionale designa un supplente straordinario. *
-Art. 49 *
-
-…
-
-Art. 50
-Attuariato e cancelleria
-1
-Il tribunale regionale decide in merito alla struttura organizzativa fondamentale
-dell'attuariato e della cancelleria dopo aver sentito la giudicatura di pace. *
-14
-
-173.000
+Se a seguito di motivi di ricusa il giudice di pace non può essere sostituito dal sup plente, il tribunale regionale designa il supplente tra i membri di un'altra giudicatura
+di pace.
 2
-
-Per quanto i lavori di attuariato e di cancelleria non competano agli impiegati del
-tribunale regionale, la competenza per la nomina spetta alla giudicatura di pace. *
-3
-…*
+Se a seguito di motivi di impedimento il giudice di pace non può essere sostituito
+dal supplente, il tribunale regionale designa un altro supplente fino al momento della
+prevista decadenza del motivo di impedimento. L'articolo 35 non è applicabile. Per il
+resto per il supplente fanno stato le medesime regolamentazioni valide per il mem bro da sostituire.
 
 4.2. AUTORITÀ DI CONCILIAZIONE IN MATERIA DI
 LOCAZIONE
-Art. 51
+Art. 88
 Numero e posizione
 1
-Per controversie dal diritto di locazione e di affitto di locali d'abitazione e commerciali esiste in ogni regione un'autorità di conciliazione. *
-2
-L'autorità di conciliazione in materia di locazione è indipendente nella sua attività
-professionale. Dal profilo amministrativo essa è annessa al tribunale regionale. *
-Art. 52
-Composizione
-1
-L'autorità di conciliazione in materia di locazione è composta:
-a)
-dal giudice di pace (presidente);
-b)
-da un rappresentante ciascuno dei conduttori e dei locatori;
-c)
-da un supplente ciascuno.
-Art. 53
-Nomina
-1
-Il tribunale regionale nomina il rappresentante dei conduttori e quello dei locatori,
-nonché i loro supplenti per la durata di quattro anni. *
-2
-Durante il periodo di carica sono possibili nomine sostitutive.
-3
-Le organizzazioni di locatari e di locatori presentano proposte per la nomina del
-proprio rappresentante.
-4
-La composizione dell'autorità di conciliazione va notificata all'autorità di vigilanza
-e resa pubblica.
-Art. 54
-Supplenza
-1
-Qualora l'autorità di conciliazione in materia di locazione non possa essere completata da un supplente eletto, il tribunale regionale designa un supplente straordinario. *
-Art. 55 *
-
-…
-
-Art. 56
-Attuariato e cancelleria
-1
-Il tribunale regionale decide in merito alla struttura organizzativa fondamentale
-dell'attuariato e della cancelleria. *
-
-15
+Per controversie relative alla locazione e all'affitto di locali abitativi e commerciali
+vi è un'autorità di conciliazione in ogni regione.
+26
 
 173.000
 2
 
-Per quanto i lavori di attuariato e di cancelleria non competano agli impiegati del
-tribunale regionale, la competenza per l'elezione spetta all'autorità di conciliazione
-in materia di locazione. Essa disciplina l'organizzazione della consulenza giuridica
-conformemente al diritto federale. *
+L'autorità di conciliazione in materia di locazione è composta:
+a)
+dal giudice di pace della rispettiva regione (presidente);
+b)
+da un rappresentante ciascuno dei conduttori e dei locatori;
+c)
+da un supplente ciascuno del rappresentante dei conduttori e del rappresentante dei locatori.
 3
-…*
+L'autorità di conciliazione in materia di locazione è autonoma nella sua attività professionale, indipendente nella giurisprudenza ed è vincolata unicamente al diritto.
+4
+Dal punto di vista amministrativo è annessa al tribunale regionale della rispettiva
+regione.
+5
+Il Tribunale d'appello disciplina l'organizzazione e la gestione delle autorità di conciliazione in materia di locazione in un'ordinanza.
+Art. 89
+Nomina
+1
+Il tribunale regionale nomina il rappresentante dei conduttori e quello dei locatori
+nonché i loro supplenti per la durata di quattro anni.
+2
+È possibile procedere a nomine sostitutive durante il periodo di carica.
+3
+Le organizzazioni di conduttori e di locatori presentano al tribunale regionale proposte per la nomina del proprio rappresentante. Se entro il termine stabilito non pre sentano proposte, il tribunale regionale designa le rappresentanze paritetiche.
+4
+La composizione dell'autorità di conciliazione in materia di locazione deve essere
+resa nota pubblicamente.
+Art. 90
+Supplenza
+1
+Se a seguito di motivi di ricusa l'autorità di conciliazione in materia di locazione
+non può essere completata da un supplente nominato, il tribunale regionale designa
+il supplente tra i membri di un'altra autorità di conciliazione in materia di locazione.
+2
+Se a seguito di motivi di impedimento l'autorità di conciliazione in materia di locazione non può essere completata da un supplente nominato, il tribunale regionale nomina un supplente fino al momento della prevista decadenza del motivo di impedimento e gli fa prestare giuramento. L'articolo 35 non è applicabile. Per il resto per il
+supplente fanno stato le medesime regolamentazioni valide per il membro da sostituire.
+Art. 91
+Servizio di consulenza
+1
+L'autorità di conciliazione in materia di locazione delega l'attività di consulenza
+conformemente all'articolo 201 capoverso 2 del Codice di diritto processuale civile
+svizzero11) al presidente di un'altra autorità di conciliazione in materia di locazione.
+2
+Se nessuna delle persone di cui al capoverso 1 è disposta a rilevare questo compito,
+l'autorità di conciliazione in materia di locazione può delegare l'attività di consulenza a terzi oppure assumere qualcuno a tale scopo.
+11)
 
+RS 272
+
+27
+
+173.000
 4.3. AUTORITÀ DI CONCILIAZIONE IN MATERIA DI PARITÀ
 DEI SESSI
-Art. 57
+Art. 92
 Numero e posizione
 1
 Per controversie secondo la legge sulla parità dei sessi esiste un'autorità cantonale
 di conciliazione.
 2
-L'autorità di conciliazione in materia di parità dei sessi è indipendente nella sua attività professionale. Dal profilo amministrativo essa è annessa al tribunale regionale
-Plessur. *
-Art. 58
-Composizione
-1
 L'autorità di conciliazione in materia di parità dei sessi è composta:
 a)
 da un presidente;
 b)
 da un rappresentante ciascuno dei datori di lavoro e dei lavoratori;
 c)
-da un supplente ciascuno.
-2
-Vanno osservate le prescrizioni del diritto federale in materia di parità.
-Art. 59
+da un supplente ciascuno del rappresentante dei datori di lavoro e del rappresentante dei lavoratori.
+3
+L'autorità di conciliazione in materia di parità dei sessi è autonoma nella sua attività professionale, indipendente nella giurisprudenza ed è vincolata unicamente al diritto.
+4
+Per le udienze di conciliazione l'autorità di conciliazione in materia di parità dei
+sessi può utilizzare i locali che sono a disposizione per le udienze di conciliazione
+delle giudicature di pace.
+5
+Dal punto di vista amministrativo l'autorità di conciliazione in materia di parità dei
+sessi è annessa al Tribunale d'appello. Lì dispone di un indirizzo di recapito.
+Art. 93
 Nomina
 1
-Il Gran Consiglio nomina i membri dell'Autorità di conciliazione in materia di parità dei sessi per la durata di quattro anni su proposta della Commissione del Gran
-Consiglio competente per la giustizia.
+Il Tribunale d'appello nomina i membri dell'autorità di conciliazione in materia di
+parità dei sessi per la durata di quattro anni.
 2
-Le organizzazioni dei datori di lavoro e dei lavoratori presentano proposte per la
-nomina del proprio rappresentante.
+Le organizzazioni dei datori di lavoro e dei lavoratori presentano al Tribunale
+d'appello proposte per la nomina del proprio rappresentante. Se entro il termine non
+presentano proposte, il Tribunale d'appello designa le rappresentanze paritetiche.
 3
-La composizione dell'autorità di conciliazione va notificata all'autorità di vigilanza
-e resa pubblica.
-Art. 60
+La composizione dell'autorità di conciliazione in materia di parità dei sessi deve essere resa nota pubblicamente.
+Art. 94
 Supplenza
 1
-Qualora l'autorità di conciliazione in materia di parità dei sessi non possa essere
-completata da un supplente eletto, il Tribunale cantonale designa un supplente
-straordinario.
-Art. 61 *
+Se a seguito di motivi di impedimento o di ricusa l'autorità di conciliazione in materia di parità dei sessi non può essere completata da un supplente nominato, il Tri bunale d'appello designa un supplente fino al passaggio in giudicato del corrispondente procedimento o fino al momento della prevista decadenza del motivo di impedimento e gli fa prestare giuramento.
+2
+Il supplente deve soddisfare gli stessi presupposti personali e professionali del giudice da sostituire.
 
-16
-
-…
+28
 
 173.000
+Art. 95
+Servizio di consulenza
+1
+L'autorità di conciliazione in materia di parità dei sessi delega l'attività di consulenza conformemente all'articolo 201 capoverso 2 del Codice di diritto processuale civile svizzero12) a terzi oppure assume qualcuno a tale scopo.
+
 5. Vigilanza e alta vigilanza
 5.1. DISPOSIZIONI GENERALI
-Art. 62
-Principio
+Art. 96
+Oggetto della vigilanza
 1
-La vigilanza e l'alta vigilanza sui tribunali e sulle autorità di conciliazione si limitano unicamente alla gestione e all'amministrazione della giustizia.
+La vigilanza sulle autorità giudiziarie si riferisce esclusivamente all'amministrazione della giustizia. Non è lecito dettare norme o dare istruzioni alle autorità giudiziarie in questioni relative alla giurisprudenza.
 2
-In questioni di giurisprudenza non possono essere dettate norme o date istruzioni ai
-tribunali e alle autorità di conciliazione né da autorità giudiziarie superiori né da autorità amministrative. Fanno eccezione le decisioni di rinvio in procedure di ricorso.
-Art. 63
-Competenze
+La vigilanza assicura che le autorità giudiziarie agiscano in modo legittimo, opportuno ed economico nel settore dell'amministrazione della giustizia. Essa interviene
+d'ufficio o su ricorso in caso di situazioni irregolari.
+Art. 97
+Ricorso di vigilanza
 1
-L'autorità di vigilanza procede d'ufficio o su ricorso contro irregolarità.
+Chiunque può presentare ricorso di vigilanza all'autorità di vigilanza per violazioni
+dei doveri d'ufficio commesse da autorità giudiziarie o da loro membri, purché
+l'asserita violazione del diritto riguardi il settore dell'amministrazione della giustizia
+e non possa essere fatta valere mediante un rimedio giuridico.
 2
-Essa può segnatamente:
-a)
-intimare alle autorità inadempienti di fare il loro dovere, se necessario fissando un termine;
-b)
-in caso di ripetuta trasgressione dei doveri o di insubordinazione, incaricare un
-altro membro del tribunale o dell'autorità di conciliazione oppure un'altra autorità giudiziaria o un'altra autorità di conciliazione dell'adempimento del loro
-dovere;
-c)
-ordinare sanzioni disciplinari contro gli organi responsabili in caso di violazione colposa dei loro doveri.
-Art. 64
-Sanzioni disciplinari
+La procedura si conforma alla legge sulla giustizia amministrativa13).
+Art. 98
+Obblighi di collaborazione
 1
-Esperite le indagini e udita la persona interessata, l'autorità di vigilanza competente
-può infliggere le seguenti sanzioni disciplinari a seconda della gravità della colpa:
+Le autorità giudiziarie sono tenute a rilasciare le informazioni necessarie all'autorità di vigilanza e allo specialista indipendente da essa incaricato, a concedere loro la
+presa in visione degli atti e l'accesso ai locali, se ciò è necessario per l'adempimento
+del loro compito.
+2
+I membri delle autorità giudiziarie sono tenuti a collaborare all'accertamento della
+fattispecie. L'obbligo di collaborare decade se collaborando un membro si esporrebbe ad addebiti penali.
+
+12)
+13)
+
+RS 272
+CSC 370.100
+
+29
+
+173.000
+5.2. VIGILANZA GERARCHICA
+5.2.1. Strumenti di vigilanza gerarchica
+Art. 99
+
+Responsabilità disciplinare
+1. Provvedimenti disciplinari
+1
+Nei confronti di membri delle autorità giudiziarie i quali hanno violato per colpa
+propria il proprio dovere di servizio può essere adottato uno dei seguenti provvedimenti disciplinari:
 a)
 ammonimento;
 b)
 multa fino a 10 000 franchi;
 c)
-sospensione dalle funzioni fino a sei mesi;
-d)
 destituzione.
 2
-È fatta salva la responsabilità civile e penale.
-
-5.2. VIGILANZA DEL TRIBUNALE CANTONALE
-Art. 65
-Principio
+I provvedimenti disciplinari si conformano in particolare alla gravità della violazione dei doveri d'ufficio, alla colpa, ai motivi, al comportamento tenuto in precedenza
+nonché alla posizione e alla responsabilità del membro dell'autorità giudiziaria.
+3
+Una destituzione può essere disposta soltanto se nel corso del periodo di carica un
+membro di un'autorità giudiziaria:
+a)
+intenzionalmente o per negligenza grave, ha violato in modo grave i suoi doveri d'ufficio;
+b)
+è stato condannato con sentenza definitiva per un crimine alla base del quale
+si trova un'azione incompatibile con l'attività giudiziaria.
+Art. 100
+2. Prescrizione
 1
-Il Tribunale cantonale chiede a tutti i rami dell'amministrazione della giustizia civile e penale di stendere un rapporto annuale sulla loro attività.
+Il perseguimento disciplinare si prescrive entro due anni dal momento in cui l'auto rità di vigilanza ha avuto conoscenza dell'episodio da sanzionare in via disciplinare,
+in ogni caso tuttavia entro cinque anni da quando si è verificato il fatto da punire in
+via disciplinare.
 2
-Esso esercita in maniera opportuna la vigilanza sul loro funzionamento e può impartire loro istruzioni generali.
-
-17
+Se a seguito della fattispecie che si trova alla base del procedimento disciplinare
+viene avviato un procedimento penale, la prescrizione inizia a decorrere a partire dal
+passaggio in giudicato della decisione penale.
+3
+Se una decisione di vigilanza gerarchica di prima istanza è stata pronunciata prima
+della scadenza della prescrizione dell'azione disciplinare, la prescrizione non interviene più.
+Art. 101
+Uscita dalla carica
+1
+In caso di controversia, l'autorità di vigilanza accerta che un membro di un'autorità
+giudiziaria è uscito per legge dalla carica se:
+a)
+si è dimesso in modo legalmente valido;
+b)
+non è stato rieletto;
+c)
+ha perso la capacità di esercitare la carica di giudice;
+d)
+non ha più il diritto di voto;
+30
 
 173.000
-Art. 66
-Ricorso di vigilanza
-1
-I ricorsi di vigilanza contro un tribunale regionale, un'autorità di conciliazione, i loro membri, nonché contro il giudice cantonale dei provvedimenti coercitivi devono
-essere inoltrati al Tribunale cantonale. *
-2
-Per il resto, per la procedura di ricorso fanno stato le disposizioni della legge sulla
-giustizia amministrativa6).
-Art. 67
-Competenza
-1
-La Corte plenaria è competente per decisioni con le quali i membri dei tribunali regionali e delle autorità di conciliazione possono venire sospesi temporaneamente
-dalle loro funzioni o destituiti. *
-2
-Mediante ordinanza il Tribunale può affidare gli altri affari della vigilanza sulla
-giustizia ad un altro organo interno al Tribunale.
+e)
+f)
+g)
 
-5.3. VIGILANZA E ALTA VIGILANZA DEL GRAN CONSIGLIO
-Art. 68
-Principio
+ha eletto domicilio in un altro Cantone, purché il domicilio all'interno del Cantone costituisca un presupposto di eleggibilità;
+ha raggiunto il limite d'età fino al quale può essere esercitata la carica di giudice;
+assume una carica incompatibile con la carica di giudice, se questo atto è da
+considerarsi come rinuncia alla carica di giudice.
+
+5.2.2. Competenza e procedura
+Art. 102
+
+Competenza
+1. Gran Consiglio
 1
-Il Gran Consiglio esercita la vigilanza sul Tribunale cantonale e sul Tribunale amministrativo, come pure l'alta vigilanza sugli altri settori della giustizia.
+Il Gran Consiglio decide in merito alla destituzione di un giudice di un tribunale e
+in caso di controversia in merito all'uscita dalla carica per legge di un giudice di un
+tribunale.
 2
-Il Tribunale cantonale e il Tribunale amministrativo gli presentano ogni anno rapporto sulla loro attività.
+Nel quadro dei procedimenti di cui al capoverso 1 può disporre anche altri provvedimenti disciplinari nonché decidere in merito al momento della cessazione del rapporto di impiego e in merito ad altre pretese derivanti dalle norme relative all'impiego.
+Art. 103
+2. Tribunale d'appello
+1
+Se non è competente il Gran Consiglio, il Tribunale d'appello decide in merito a
+questioni di vigilanza gerarchica nei confronti:
+a)
+dei propri giudici;
+b)
+dei giudici dei Tribunali regionali;
+c)
+dei membri dell'autorità di conciliazione in materia di parità dei sessi.
+Art. 104
+3. Tribunale della magistratura
+1
+Se non è competente il Gran Consiglio, il Tribunale della magistratura decide in
+merito a questioni di vigilanza gerarchica nei confronti dei propri giudici.
+Art. 105
+4. Tribunali regionali
+1
+Se non è competente il Gran Consiglio, i tribunali regionali decidono in merito a
+questioni di vigilanza gerarchica nei confronti:
+a)
+dei propri giudici;
+b)
+dei membri delle autorità di conciliazione soggetti alla loro vigilanza.
+2
+Essi comunicano le proprie decisioni di vigilanza gerarchica al Tribunale d'appello.
+
+31
+
+173.000
+Art. 106
+
+Procedimenti
+1. Procedimenti di vigilanza gerarchica dinanzi al Gran Consiglio
+1
+I procedimenti di vigilanza gerarchica che devono essere condotti dal Gran Consiglio possono essere avviati:
+a)
+su richiesta del Tribunale d'appello;
+b)
+su richiesta di un giudice di un tribunale il quale ha l'intento di liberarsi
+dall'accusa di aver commesso una violazione dei doveri d'ufficio che può comportare una destituzione;
+c)
+d'ufficio, in presenza di indizi fondati relativi alla violazione di doveri d'ufficio che potrebbe comportare una destituzione oppure se l'uscita dalla carica
+per legge è controversa.
+2
+Per il resto ai procedimenti di vigilanza gerarchica che devono essere condotti dal
+Gran Consiglio si applicano per analogia le disposizioni concernenti la destituzione
+di membri del Gran Consiglio o del Governo.
+Art. 107
+2. Altri procedimenti di vigilanza gerarchica
+1
+Gli altri procedimenti di vigilanza gerarchica possono essere avviati:
+a)
+su richiesta della commissione del Gran Consiglio competente per la giustizia;
+b)
+su richiesta dell'autorità giudiziaria di cui fa parte la persona interessata;
+c)
+su richiesta di un membro di un'autorità giudiziaria il quale ha l'intento di liberarsi dall'accusa di aver commesso una violazione dei doveri d'ufficio;
+d)
+d'ufficio, in presenza di indizi fondati relativi alla violazione di un dovere
+d'ufficio.
+2
+L'inchiesta disciplinare può essere affidata a specialisti indipendenti.
 3
-Il rapporto del Tribunale cantonale tratta anche dell'attività degli altri organi giudiziari soggetti alla sua vigilanza.
+Se la violazione di doveri d'ufficio è stata resa credibile e il funzionamento
+dell'autorità giudiziaria in questione è minacciato possono essere disposti provvedimenti cautelari.
 4
-I diritti d'informazione speciali si conformano alla legislazione sul Gran Consiglio.
-Art. 69
-Competenza
-1
-Il Gran Consiglio è competente per sanzioni disciplinari con le quali i giudici del
-Tribunale cantonale e del Tribunale amministrativo possono venire sospesi temporaneamente nelle loro funzioni o destituiti. *
-2
-Le ulteriori sanzioni disciplinari possono essere pronunciate dalla commissione del
-Gran Consiglio competente per la giustizia.
-Art. 70
-Ricorso di vigilanza
-1
-I ricorsi di vigilanza contro il Tribunale cantonale o il Tribunale amministrativo devono essere inoltrati al Gran Consiglio.
+Se le autorità giudiziarie stesse non dispongono di competenze decisionali, nel procedimento che le interessa spetta loro qualità di parte.
+5
+Se nei confronti di un membro di un'autorità giudiziaria è stato avviato un procedimento penale a seguito della fattispecie che si trova alla base del procedimento di vigilanza gerarchica, quest'ultimo deve essere sospeso. In casi eccezionali si può prescindere da una sospensione.
+6
+I membri delle autorità giudiziarie possono essere obbligati a sottoporsi a una visita
+di un medico di fiducia.
+7
+I procedimenti di vigilanza gerarchica sono gratuiti. In caso di temerarietà possono
+essere riscosse spese procedurali.
+8
+Per il resto la procedura di vigilanza gerarchica e la successiva procedura di ricorso
+si conformano alla legge sulla giustizia amministrativa14).
 
-6)
+14)
 
-18
+32
 
 CSC 370.100
 
 173.000
-6. Contabilità
-Art. 71
+Art. 108
+3. Mediazione
+1
+L'autorità di vigilanza può ricorrere a uno specialista neutrale in qualità di mediatore con l'obiettivo di giungere a un accordo.
+2
+Il mediatore può assumere prove. Delle perizie possono essere richieste soltanto
+con il consenso dell'autorità di vigilanza.
+3
+L'autorità di vigilanza inserisce l'accordo nella sua decisione, se esso è legittimo.
+
+5.3. VIGILANZA ORGANICA
+5.3.1. Strumenti della vigilanza organica
+Art. 109
+Controllo degli affari
+1
+Le autorità giudiziarie procedono a un controllo continuo di tutti i procedimenti
+giudiziari avviati e delle loro modalità di evasione.
+Art. 110
+Obbligo di presentare rapporto
+1
+Ogni anno le autorità giudiziarie presentano rapporto all'autorità di vigilanza in merito alla loro attività.
+2
+Il rapporto di gestione dei tribunali regionali fa riferimento anche all'attività delle
+autorità di conciliazione soggette alla loro vigilanza. Il rapporto di gestione del Tribunale d'appello comprende tutte le autorità giudiziarie.
+3
+I rapporti di gestione forniscono informazioni almeno in merito alla giurisprudenza
+e alla statistica dei casi.
+Art. 111
 Finanze e contabilità
 1
-Ogni tribunale gestisce le finanze e la contabilità secondo i principi del diritto cantonale sulla gestione finanziaria.
+Il Tribunale d'appello esamina e approva il preventivo e il conto annuale dei tribu nali regionali.
 2
-Il Tribunale cantonale esamina e approva il preventivo e il conto annuale dei tribunali regionali. *
-2bis
-In seguito, il Controllo cantonale delle finanze esamina i preventivi e i conti annuali dei tribunali regionali, del Tribunale cantonale e del Tribunale amministrativo
-a destinazione della Commissione della gestione del Gran Consiglio. *
+Il Controllo cantonale delle finanze esamina a destinazione del Gran Consiglio il
+preventivo e il conto annuale del Tribunale d'appello nonché i preventivi e i conti
+annuali approvati dei tribunali regionali.
+Art. 112
+Ordini ed esecuzione sostitutiva
+1
+L'autorità di vigilanza può dare ordine all'autorità giudiziaria soggetta a vigilanza
+di adempiere un compito.
+2
+Se tale ordine viene disatteso, l'autorità di vigilanza può incaricare un'altra autorità
+giudiziaria o un terzo di adempiere il compito.
 3
-Il Tribunale cantonale disciplina in un'ordinanza i dettagli relativi alle finanze e alla contabilità dei tribunali regionali e delle autorità di conciliazione. Il Dipartimento
-competente per le finanze, il Controllo delle finanze e i tribunali regionali e le autorità di conciliazione devono essere sentiti preventivamente. *
-4
-In accordo con il Dipartimento competente per le finanze, il Tribunale cantonale e
-il Tribunale amministrativo possono, dietro indennizzo, delegare all'Amministrazione delle finanze compiti del settore finanze e contabilità. *
-Art. 72
-Spese giudiziarie
-1
-Per il loro lavoro, i tribunali e le autorità di conciliazione riscuotono dalle parti spese giudiziarie secondo le relative norme procedurali e i regolamenti tariffari.
-2
-Le spese vengono addebitate nelle sentenze e nelle decisioni.
-3
-Le pene pecuniarie e le multe inflitte dalle autorità giudiziarie e di conciliazione
-spettano alla cassa del tribunale competente di prima istanza.
-Art. 73 *
+Se non vi è pericolo nel ritardo, può comminare l'esecuzione sostitutiva all'autorità
+giudiziaria, concedendo un termine adeguato.
 
-…
-
-7. Disposizioni finali
-Art. 74
-Abrogazioni
-1
-Con l'entrata in vigore della presente legge viene abrogata la legge sull'organizzazione giudiziaria del 31 agosto 20067).
-2
-Se atti normativi vigenti rinviano a disposizioni che vengono sostituite dalla presente legge, vengono applicate le prescrizioni corrispondenti della presente legge.
-Art. 75
-Modifica di atti normativi
-1
-La modifica di leggi è disciplinata nell'appendice8).
-7)
-8)
-
-AGS 2006, FUC 2006, 4618 e AGS 2007, FUC 2007, 1040; CSC 173.000
-L'appendice non è contenuta nella CSC, vedi FUC 2010, 2598 segg.
-
-19
+33
 
 173.000
-Art. 76 *
+4
 
-…
+L'autorità giudiziaria inadempiente si fa carico delle spese risultanti all'autorità di
+vigilanza dall'esecuzione sostitutiva.
+Art. 113
+Inchiesta amministrativa
+1
+Con lo strumento dell'inchiesta amministrativa l'autorità di vigilanza può dare incarico a uno specialista indipendente di chiarire questioni relative all'amministrazione
+della giustizia che richiedono un intervento d'ufficio.
+2
+La persona incaricata è vincolata soltanto alla legge e all'incarico.
+3
+Essa può assumere prove. Può richiedere perizie soltanto con il consenso dell'autorità di vigilanza. Le assunzioni di prove si conformano alla legge sulla giustizia amministrativa15).
+4
+La persona incarica riassume i risultati dell'inchiesta in un rapporto e formula pro poste relative all'ulteriore procedura. Essa trasmette il rapporto corredato degli atti
+d'inchiesta all'autorità di vigilanza.
 
-Art. 76a *
+5.3.2. Enti responsabili della vigilanza e dell'alta vigilanza
+Art. 114
+Gran Consiglio
+1
+Il Gran Consiglio esercita la vigilanza sul Tribunale d'appello e sul Tribunale della
+magistratura nonché l'alta vigilanza sulle altre autorità giudiziarie.
+Art. 115
+Tribunale d'appello
+1
+Il Tribunale d'appello è l'organo di direzione e di condotta supremo interno alla
+giustizia.
+2
+Esso esercita la vigilanza sui tribunali regionali, sull'ufficio cantonale del giudice
+dei provvedimenti coercitivi e sull'autorità di conciliazione in materia di parità dei
+sessi nonché l'alta vigilanza sulle autorità di conciliazione soggette alla vigilanza dei
+tribunali regionali.
+Art. 116
+
+Commissione amministrativa ampliata del Tribunale d'appello
+1. Compiti
+1
+La commissione amministrativa ampliata serve a favorire lo scambio di informazioni tra le autorità giudiziarie e a garantire un coinvolgimento sufficiente delle autorità giudiziarie sottoposte a vigilanza in questioni relative alla vigilanza sulla giustizia.
+
+15)
+
+34
+
+CSC 370.100
+
+173.000
+2
+
+Prima della decisione, il Tribunale d'appello deve presentare per deliberazione alla
+commissione amministrativa ampliata almeno le questioni di vigilanza sulla giustizia
+seguenti:
+a)
+ordinanze del Tribunale d'appello concernenti questioni di vigilanza sulla giustizia;
+b)
+strategie concernenti la vigilanza e il controlling;
+c)
+istruzioni destinate a tutte o a determinate categorie di autorità giudiziarie;
+d)
+misure di garanzia della qualità;
+e)
+misure di perfezionamento professionale.
+3
+La commissione amministrativa ampliata può licenziare prese di posizione a destinazione del Tribunale d'appello in merito alle questioni che le sono state sottoposte.
+Art. 117
+2. Composizione e decisione
+1
+Fanno parte della commissione amministrativa ampliata i membri della commissione amministrativa del Tribunale d'appello e cinque giudici dei tribunali regionali.
+2
+Dopo ogni elezione per il rinnovo dei tribunali regionali, i relativi presidenti nominano i cinque membri della commissione amministrativa ampliata per la durata di
+quattro anni tra i giudici ordinari a titolo principale dei tribunali regionali. Nel fare
+questo devono prestare attenzione a una rappresentanza adeguata dei tribunali regionali di piccole, medie e grandi dimensioni nonché alle peculiarità linguistiche e regionali. Sono possibili nomine sostitutive.
+3
+La commissione amministrativa ampliata è presieduta dal presidente del Tribunale
+d'appello.
+4
+Ogni membro della commissione amministrativa ampliata può chiedere al presidente la convocazione di una seduta o l'inserimento all'ordine del giorno di questioni
+di vigilanza sulla giustizia.
+5
+La commissione amministrativa ampliata si riunisce almeno due volte all'anno.
+6
+Le decisioni della commissione amministrativa ampliata sono valide se a una seduta partecipa almeno la maggioranza dei suoi membri.
+Art. 118
+3. Segretario generale
+1
+Il segretario generale prende parte con voto consultivo alle sedute della commissione amministrativa ampliata.
+2
+Egli prepara le pratiche della commissione amministrativa ampliata sotto la direzione del presidente.
+Art. 119
+Tribunali regionali
+1
+I tribunali regionali esercitano la vigilanza sulle autorità di conciliazione loro annesse.
+
+35
+
+173.000
+6. Disposizioni finali
+Art. 120
+Prima elezione dei giudici d'appello
+1
+Il Gran Consiglio elegge per la prima volta il presidente, il vicepresidente nonché
+gli altri giudici del Tribunale d'appello in turni elettorali separati entro dicembre 2023. La carica viene assunta il 1° gennaio 2025.
+2
+Per l'occupazione dei posti di giudice del Tribunale d'appello per i quali si presentano giudici in carica del Tribunale cantonale o del Tribunale amministrativo fanno
+stato per analogia l'articolo 49 capoverso 2 e capoverso 3 nonché l'articolo 51.
+3
+Per l'occupazione dei posti di giudice del Tribunale d'appello per i quali non si presenta alcun giudice in carica del Tribunale cantonale o del Tribunale amministrativo
+fanno stato l'articolo 49 capoverso 1 e capoverso 3 nonché l'articolo 50.
+4
+La maggioranza da raggiungere per un'elezione viene calcolata secondo la legge
+sui diritti politici nel Cantone dei Grigioni16). Per il resto la procedura di elezione si
+conforma al Regolamento organico del Gran Consiglio 17), nella misura in cui la presente legge non preveda nulla di diverso.
+Art. 121
+Prima elezione dei giudici della magistratura
+1
+Il Gran Consiglio elegge per la prima volta i giudici del Tribunale della magistratura entro giugno 2024. La carica viene assunta il 1° gennaio 2025.
+Art. 122
 Disposizioni transitorie
 1
-Fatto salvo il capoverso 2, i valori patrimoniali e gli impegni esistenti al momento
-dello scioglimento dei tribunali distrettuali passano senza indennizzo al Cantone.
+I contratti di lavoro tra il Tribunale cantonale o il Tribunale amministrativo e i loro
+collaboratori in essere al momento dell'entrata in vigore della presente legge vanno
+rettificati entro sei mesi indicando il Tribunale d'appello quale nuovo datore di lavoro.
 2
-Con l'entrata in vigore della presente legge, i fondi di proprietà dei distretti e delle
-corporazioni regionali, nonché i diritti reali limitati che servono ai tribunali regionali
-per l'adempimento dei loro compiti passano al Cantone dietro l'assunzione degli impegni e dietro adeguato indennizzo. L'iscrizione nel registro fondiario avviene senza
-la riscossione di tasse su notificazione da parte del Cantone.
+I rimanenti poteri, i beni e le obbligazioni del Tribunale cantonale e del Tribunale
+amministrativo passano senza indennizzo alcuno al Tribunale d'appello al momento
+dell'entrata in vigore della presente legge.
 3
-I contratti di lavoro tra i tribunali distrettuali o le autorità di conciliazione e i loro
-collaboratori esistenti al momento dell'entrata in vigore della presente legge vanno
-riformulati entro tre mesi con l'indicazione del nuovo datore di lavoro.
+L'idoneità dei membri delle autorità giudiziarie che si ripresentano per la rielezione
+si conforma alle regole vigenti al momento dell'ultima elezione prima dell'entrata in
+vigore della presente legge. Le rimanenti regolamentazioni concernenti la posizione
+dei membri delle autorità giudiziarie per quanto riguarda le norme relative all'impiego valgono a partire dall'entrata in vigore della presente legge.
 4
-Con l'entrata in vigore della presente legge, tutte le competenze dei tribunali distrettuali passano ai tribunali regionali.
+Se il termine di sei mesi per fare valere il diritto di ridurre il grado di occupazione a
+seguito di una nascita o di un'adozione non è già scaduto prima dell'entrata in vigore
+della presente legge, tale diritto può essere fatto valere al più tardi entro sei mesi
+dall'entrata in vigore della presente legge.
+
+16)
+17)
+
+36
+
+CSC 150.100
+CSC 170.140
+
+173.000
 5
-Per procedure pendenti dinanzi a un'autorità di conciliazione al momento
-dell'entrata in vigore della presente legge, dopo la chiusura della procedura di conciliazione la competenza risulta dal nuovo diritto.
-6
-Per procedure pendenti dinanzi a un tribunale al momento dell'entrata in vigore
-della presente legge, la competenza rimane invariata fino all'evasione definitiva.
-Art. 77
-Referendum ed entrata in vigore
-1
-La presente legge è soggetta a referendum facoltativo9).
-2
-Il Governo stabilisce la data dell'entrata in vigore10).
 
-9)
-10)
+I procedimenti che al momento dell'entrata in vigore della presente legge sono pendenti dinanzi al Tribunale cantonale o al Tribunale amministrativo vengono trasferiti
+al Tribunale d'appello con l'entrata in vigore della presente legge.
 
-20
-
-l termine di referendum è scaduto inutilizzato il 29 settembre 2009
-Posta in vigore il 1° gennaio 2011 con DG del 21 dicembre 2010
+37
 
 173.000
 
 Tabella modifiche - Secondo decisione
 Decisione
-16.06.2010
-04.12.2012
-04.12.2012
-15.12.2015
-15.12.2015
-15.12.2015
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
+14.06.2022
+
+38
 
 Entrata in vigore
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
+01.01.2025
 
 Elemento
 atto normativo
-Art. 36 cpv. 2
-Art. 36 cpv. 3
-Art. 20 cpv. 3
-Art. 21 cpv. 1
-Art. 21 cpv. 1bis
-Art. 3 cpv. 2
-Art. 6 cpv. 2, c)
-Art. 6 cpv. 2, d)
-Art. 6 cpv. 2, e)
-Art. 6 cpv. 3
-Art. 8a
-Art. 8b
-Art. 8c
-Art. 13 cpv. 3
-Art. 15 cpv. 5
-Art. 19 cpv. 3
-Art. 22 cpv. 4
-Art. 24
-Art. 29
-Art. 32
-Art. 32 cpv. 2
-Art. 33 cpv. 3
-Art. 34 cpv. 1
-Art. 34 cpv. 3
-Titolo 3.3.
-Art. 35
-Art. 36 cpv. 1
-Art. 36 cpv. 2
-Art. 36 cpv. 3
-Art. 36 cpv. 4
-Art. 37 cpv. 2
-Art. 38 cpv. 1
-Art. 38 cpv. 2
-Art. 39 cpv. 1
-Art. 40 cpv. 2
-Art. 42 cpv. 1
-Art. 42 cpv. 2
-Art. 44
-Art. 45 cpv. 1
-Art. 45 cpv. 2
-Art. 46 cpv. 1
-Art. 46 cpv. 3
-Art. 47 cpv. 2
-Art. 48 cpv. 1
-Art. 49
-Art. 50 cpv. 1
-Art. 50 cpv. 2
-Art. 50 cpv. 3
-Art. 51 cpv. 1
-Art. 51 cpv. 2
-Art. 53 cpv. 1
-Art. 54 cpv. 1
-Art. 55
-Art. 56 cpv. 1
-Art. 56 cpv. 2
-Art. 56 cpv. 3
-Art. 57 cpv. 2
-Art. 61
-Art. 66 cpv. 1
-Art. 67 cpv. 1
 
 Cambiamento
 prima versione
-modifica
-modifica
-modifica
-modifica
-introduzione
-modifica
-modifica
-modifica
-modifica
-modifica
-introduzione
-introduzione
-introduzione
-modifica
-introduzione
-modifica
-modifica
-abrogazione
-abrogazione
-modifica titolo
-abrogazione
-modifica
-modifica
-modifica
-modifica
-abrogazione
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-abrogazione
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-abrogazione
-modifica
-modifica
-abrogazione
-modifica
-modifica
-modifica
-modifica
-abrogazione
-modifica
-modifica
-abrogazione
-modifica
-abrogazione
-modifica
-modifica
 
 Rimando AGS
-2015-051
-2015-051
-2015-051
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-
-21
-
-173.000
-Decisione
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-16.02.2021
-16.02.2021
-16.02.2021
-16.02.2021
-16.02.2021
-16.02.2021
-16.02.2021
-16.02.2021
-
-22
-
-Entrata in vigore
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-
-Elemento
-Art. 69 cpv. 1
-Art. 71 cpv. 2
-Art. 71 cpv. 2bis
-Art. 71 cpv. 3
-Art. 71 cpv. 4
-Art. 73
-Art. 76
-Art. 76a
-Art. 20 cpv. 1
-Art. 27a
-Art. 27b
-Art. 27c
-Art. 37a
-Art. 37b
-Art. 37c
-Art. 42 cpv. 1
-
-Cambiamento
-modifica
-modifica
-introduzione
-modifica
-introduzione
-abrogazione
-abrogazione
-introduzione
-modifica
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-modifica
-
-Rimando AGS
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2021-020
-2021-020
-2021-020
-2021-020
-2021-020
-2021-020
-2021-020
-2021-020
+2023-008
 
 173.000
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
-Art. 3 cpv. 2
-Art. 6 cpv. 2, c)
-Art. 6 cpv. 2, d)
-Art. 6 cpv. 2, e)
-Art. 6 cpv. 3
-Art. 8a
-Art. 8b
-Art. 8c
-Art. 13 cpv. 3
-Art. 15 cpv. 5
-Art. 19 cpv. 3
-Art. 20 cpv. 1
-Art. 20 cpv. 3
-Art. 21 cpv. 1
-Art. 21 cpv. 1bis
-Art. 22 cpv. 4
-Art. 24
-Art. 27a
-Art. 27b
-Art. 27c
-Art. 29
-Art. 32
-Art. 32 cpv. 2
-Art. 33 cpv. 3
-Art. 34 cpv. 1
-Art. 34 cpv. 3
-Titolo 3.3.
-Art. 35
-Art. 36 cpv. 1
-Art. 36 cpv. 2
-Art. 36 cpv. 2
-Art. 36 cpv. 3
-Art. 36 cpv. 3
-Art. 36 cpv. 4
-Art. 37 cpv. 2
-Art. 37a
-Art. 37b
-Art. 37c
-Art. 38 cpv. 1
-Art. 38 cpv. 2
-Art. 39 cpv. 1
-Art. 40 cpv. 2
-Art. 42 cpv. 1
-Art. 42 cpv. 1
-Art. 42 cpv. 2
-Art. 44
-Art. 45 cpv. 1
-Art. 45 cpv. 2
-Art. 46 cpv. 1
-Art. 46 cpv. 3
-Art. 47 cpv. 2
-Art. 48 cpv. 1
-Art. 49
-Art. 50 cpv. 1
-Art. 50 cpv. 2
-Art. 50 cpv. 3
-Art. 51 cpv. 1
-Art. 51 cpv. 2
-Art. 53 cpv. 1
-Art. 54 cpv. 1
 
 Decisione
-16.06.2010
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-16.02.2021
-15.12.2015
-15.12.2015
-15.12.2015
-02.02.2016
-02.02.2016
-16.02.2021
-16.02.2021
-16.02.2021
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-04.12.2012
-02.02.2016
-04.12.2012
-02.02.2016
-02.02.2016
-02.02.2016
-16.02.2021
-16.02.2021
-16.02.2021
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-16.02.2021
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
+14.06.2022
 
 Entrata in vigore
-01.01.2011
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.07.2021
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2017
-01.01.2017
-01.07.2021
-01.07.2021
-01.07.2021
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2013
-01.01.2017
-01.01.2013
-01.01.2017
-01.01.2017
-01.01.2017
-01.07.2021
-01.07.2021
-01.07.2021
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.07.2021
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
+01.01.2025
 
 Cambiamento
 prima versione
-modifica
-modifica
-modifica
-modifica
-modifica
-introduzione
-introduzione
-introduzione
-modifica
-introduzione
-modifica
-modifica
-modifica
-modifica
-introduzione
-modifica
-abrogazione
-introduzione
-introduzione
-introduzione
-abrogazione
-modifica titolo
-abrogazione
-modifica
-modifica
-modifica
-modifica
-abrogazione
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-introduzione
-introduzione
-introduzione
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-abrogazione
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-abrogazione
-modifica
-modifica
-abrogazione
-modifica
-modifica
-modifica
-modifica
 
 Rimando AGS
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2021-020
-2015-051
-2015-051
-2015-051
-2016-001
-2016-001
-2021-020
-2021-020
-2021-020
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2021-020
-2021-020
-2021-020
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2021-020
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
+2023-008
 
-23
-
-173.000
-Elemento
-Art. 55
-Art. 56 cpv. 1
-Art. 56 cpv. 2
-Art. 56 cpv. 3
-Art. 57 cpv. 2
-Art. 61
-Art. 66 cpv. 1
-Art. 67 cpv. 1
-Art. 69 cpv. 1
-Art. 71 cpv. 2
-Art. 71 cpv. 2bis
-Art. 71 cpv. 3
-Art. 71 cpv. 4
-Art. 73
-Art. 76
-Art. 76a
-
-24
-
-Decisione
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-02.02.2016
-
-Entrata in vigore
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-
-Cambiamento
-abrogazione
-modifica
-modifica
-abrogazione
-modifica
-abrogazione
-modifica
-modifica
-modifica
-modifica
-introduzione
-modifica
-introduzione
-abrogazione
-abrogazione
-introduzione
-
-Rimando AGS
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
+39
