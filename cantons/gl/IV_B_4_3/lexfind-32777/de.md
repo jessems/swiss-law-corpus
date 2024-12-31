@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/4/3"
 title: "Reglement über den Bildungsgang Fachmittelschule der Kantonsschule Glarus"
 lang: "de"
-version: "2020-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/3/versions/2178/show_as_json"
+version: "2025-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/3/versions/2523/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32777"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über den Bildungsgang Fachmittelschule der Kantonsschule Glarus
 
 (Reglement Fachmittelschule, RFMS)
 
-Vom 12.06.2020 (Stand 01.08.2020)
+Vom 12.06.2020 (Stand 01.01.2025)
 
 Der Kantonsschulrat,
 
@@ -47,7 +47,7 @@ erlässt:
 
 <sup>1</sup> Für die Aufnahme ist eine Aufnahmeprüfung zu bestehen.
 
-<sup>2</sup> Für das Bestehen der Aufnahmeprüfung sind die Prüfungsnoten in Deutsch, Mathematik und dem Prüfungsgespräch sowie die Beurteilung der Fachleistung, des Arbeitsverhaltens und der Persönlichkeit der Lernenden durch die abgebende Schule ausschlaggebend.
+<sup>2</sup> Für das Bestehen der Aufnahmeprüfung sind die Prüfungsnoten in Deutsch, Mathematik und dem Prüfungsgespräch sowie die Beurteilung der Fachleistung und der personalen und sozialen Kompetenzen durch die abgebende Schule ausschlaggebend. \*
 
 <sup>3</sup> Die Aufnahme erfolgt nach bestandener Aufnahmeprüfung definitiv.
 
@@ -131,7 +131,7 @@ erlässt:
   -  Musik;
   -  Sport.
 - b. Berufsfeld Gesundheit / Naturwissenschaften:
-  -  Naturwissenschaften mit Praktika;
+  -  Naturwissenschaftliche Praktika;
   -  Humanbiologie;
   -  Psychologie;
   -  Informatik;
@@ -140,19 +140,20 @@ erlässt:
   -  Gestalten;
   -  Psychologie;
   -  Informatik;
+  -  Musik;
   -  Projektunterricht.
 - d. Berufsfeld Kommunikation und Information:
-  -  Medienkunde;
+  -  Medien und Kommunikation;
   -  Informatik;
-  -  Anwendung der Informatik;
-  -  Visuelle Gestaltung;
+  -  Informationstechnologie;
+  -  Visuelle Kommunikation;
   -  Projektunterricht.
 
 ###### Art. 12 Beurteilungsblatt
 
-<sup>1</sup> Jeweils auf Semesterende, ausgenommen zweites Semester der dritten Klasse, erhalten die Lernenden ein Beurteilungsblatt, das über das Arbeits- und Sozialverhalten Auskunft gibt.
+<sup>1</sup> Jeweils auf Semesterende der ersten und zweiten Klasse erhalten die Lernenden ein Beurteilungsblatt, das über das Arbeits- und Sozialverhalten Auskunft gibt. \*
 
-<sup>2</sup> Das Arbeitsverhalten wird in den einzelnen Fächern und das Sozialverhalten gesamthaft mit den Ausdrücken gut, genügend und ungenügend bewertet.
+<sup>2</sup> Das Arbeitsverhalten wird in den einzelnen Fächern und das Sozialverhalten gesamthaft mit den Ausdrücken sehr gut, gut, genügend und ungenügend bewertet. \*
 
 ###### Art. 13 Promotionsbedingungen
 
@@ -195,17 +196,66 @@ erlässt:
 
 <sup>2</sup> Nach der ersten Klasse erfolgt ein Wechsel des Berufsfeldes nur noch, wenn sich dieser aufgrund einer Repetition zwingend ergibt.
 
-<sup>3</sup> Soll nach Erlangen des Fachmittelschulausweises die Fachmaturität in einem anderen, an der Fachmittelschule angebotenen Berufsfeld absolviert werden, kann die Schulleitung dies auf Antrag genehmigen und die dafür geltenden Bedingungen festlegen.
+<sup>3</sup> Soll nach Erlangen des Fachmittelschulausweises die Fachmaturität in einem anderen, an der Fachmittelschule angebotenen Berufsfeld absolviert werden, kann die Schulleitung dies auf Antrag genehmigen. \*
 
-# 6. Fachmittelschulabschluss und Fachmaturität
+<sup>4</sup> Für die weitere Ausbildung vorausgesetzte, fehlende Kompetenzen sind bei einem Berufsfeldwechsel in jedem Fall zu kompensieren beziehungsweise zu erwerben. Die Schulleitung legt die dazu nötigen Leistungen im Einzelfall fest. \*
 
-###### Art. 18 Abschluss
+<sup>5</sup> In der zweiten Klasse muss ein dreiwöchiges Praktikum in einer Institution des Berufsfeldes absolviert werden. \*
 
-<sup>1</sup> Zur Abschlussprüfung der Fachmittelschule werden Lernende zugelassen, welche mindestens den Unterricht des dritten von drei Schuljahren regelmässig besucht haben.
+# 6. Fachmittelschulabschluss \*
 
-<sup>2</sup> Zur Fachmaturität zugelassen wird, wer einen erfolgreichen Fachmittelschulabschluss vorweisen kann.
+###### Art. 18 Zulassung \*
 
-<sup>3</sup> Über Ausnahmen bezüglich der Zulassung entscheidet die Schulleitung.
+<sup>1</sup> Zur Abschlussprüfung der Fachmittelschule werden Lernende zugelassen, welche: \*
+
+- a. \* eine bewertete selbstständige Arbeit verfasst und präsentiert haben;
+- b. \* das dreiwöchige Berufspraktikum und ein dreiwöchiges Sprachpraktikum absolviert haben; sowie
+- c. \* mindestens den Unterricht des dritten von drei Schuljahren regelmässig besucht haben.
+
+<sup>2</sup> Über Ausnahmen bezüglich der Zulassung entscheidet die Schulleitung. \*
+
+<sup>3</sup> Die Schulleitung erlässt eine vom Kantonsschulrat zu genehmigende Weisung zur Abschlussprüfung, in welcher sie insbesondere das Weitere zur Zulassung, den Fächern für die Fachnoten und zur Durchführung der Prüfung regelt. \*
+
+###### Art. 19 \* Bestehen
+
+<sup>1</sup> Der Fachmittelschulausweis wird erteilt, wenn:
+
+- a. der Durchschnitt aus allen Fachnoten mindestens 4 beträgt;
+- b. höchstens drei Fachnoten ungenügend sind; sowie
+- c. die Summe der Notenabweichungen von 4 nach unten nicht mehr als 2,0 Punkte beträgt.
+
+<sup>2</sup> Als Fachnoten zählen die Note der selbstständigen Arbeit mit Präsentation, bei Fächern mit Abschlussprüfung der Durchschnitt aus Erfahrungsnote und Abschlussprüfung und bei Fächern ohne Abschlussprüfung die Erfahrungsnote.
+
+# 7. Fachmaturität \*
+
+###### Art. 20 \* Dauer
+
+<sup>1</sup> Der Erwerb des Fachmaturitätszeugnisses erfolgt in der Regel unmittelbar nach Erhalt des Fachmittelschulausweises. In begründeten Fällen kann von der Schulleitung ein zeitlicher Unterbruch von maximal drei Jahren nach Erhalt des Fachmittelschulausweises akzeptiert werden.
+
+###### Art. 21 \* Zulassung
+
+<sup>1</sup> Zur Fachmaturität zugelassen wird, wer:
+
+- a. einen erfolgreichen Fachmittelschulabschluss im gewählten Berufsfeld vorweisen kann;
+- b. im Berufsfeld Gesundheit / Naturwissenschaften einen fachspezifischen, mindestens drei Wochen umfassenden Kurs besucht hat;
+- c. im Berufsfeld Kommunikation und Information anerkannte B2-Sprachzertifikate in Englisch und Französisch sowie einen mehrwöchigen Sprachaufenthalt vorweisen kann; sowie
+- d. nach Abschluss der Fachmittelschule ein mindestens 24 Wochen dauerndes, anerkanntes und validiertes Praktikum in einer Institution des gewählten Berufsfeldes absolviert hat sowie mindestens acht Wochen für die Vorbereitung, Begleitung und Auswertung des Praktikums sowie zum Verfassen der Fachmaturitätsarbeit eingesetzt hat.
+
+<sup>2</sup> Die Begleitung und Validierung der Zulassungsvoraussetzungen obliegt der Schulleitung in Zusammenarbeit mit den für die zusätzlichen Leistungen zuständigen Institutionen.
+
+<sup>3</sup> Die Schulleitung erlässt eine vom Kantonsschulrat zu genehmigende Weisung, in welcher sie insbesondere die Bedingungen für Praktika, Fachmaturitätsarbeit mit Präsentation, Kurse und Sprachdiplome für das Fachmaturitätsjahr regelt.
+
+###### Art. 22 \* Bestehen
+
+<sup>1</sup> Die Fachmaturität ist bestanden, wenn eine eigenständige, berufsfeldspezifische, in Bezug zum 24-wöchigen Praktikum stehende, schriftliche Fachmaturitätsarbeit mit mündlicher Präsentation als mindestens genügend bewertet wurde sowie die Zulassungsvoraussetzungen gemäss Artikel 21 erfüllt sind.
+
+# 8. Übergangsbestimmungen \*
+
+###### Art. 23 \* Übergangsbestimmungen
+
+<sup>1</sup> Für Lernende der ersten Klasse im Schuljahr 2024/2025 gelten die Änderungen vom 11. November 2024 umgehend.
+
+<sup>2</sup> Für die übrigen Lernenden gelten die Änderungen vom 11. November 2024 ab dem 1. August 2025.
 
 SBE 2020 27
 
@@ -214,11 +264,63 @@ SBE 2020 27
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 12.06.2020 | 01.08.2020 | Erlass | Erstfassung | SBE 2020 27 |
+| 11.11.2024 | 01.01.2025 | Art. 4 Abs. 2 | geändert | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Art. 11 Abs. 1, b., 1. | geändert | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Art. 11 Abs. 1, c., 3a. | eingefügt | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Art. 11 Abs. 1, d., 1. | geändert | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Art. 11 Abs. 1, d., 3. | geändert | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Art. 11 Abs. 1, d., 4. | geändert | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Art. 12 Abs. 1 | geändert | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Art. 12 Abs. 2 | geändert | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Art. 17 Abs. 3 | geändert | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Art. 17 Abs. 4 | eingefügt | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Art. 17 Abs. 5 | eingefügt | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Titel 6. | geändert | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Art. 18 | Sachüberschrift geänd. | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Art. 18 Abs. 1 | geändert | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Art. 18 Abs. 1, a. | eingefügt | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Art. 18 Abs. 1, b. | eingefügt | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Art. 18 Abs. 1, c. | eingefügt | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Art. 18 Abs. 2 | geändert | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Art. 18 Abs. 3 | geändert | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Art. 19 | eingefügt | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Titel 7. | eingefügt | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Art. 20 | eingefügt | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Art. 21 | eingefügt | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Art. 22 | eingefügt | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Titel 8. | eingefügt | SBE 2024 43 |
+| 11.11.2024 | 01.01.2025 | Art. 23 | eingefügt | SBE 2024 43 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.06.2020 | 01.08.2020 | Erstfassung | SBE 2020 27 |
+| Art. 4 Abs. 2 | 11.11.2024 | 01.01.2025 | geändert | SBE 2024 43 |
+| Art. 11 Abs. 1, b., 1. | 11.11.2024 | 01.01.2025 | geändert | SBE 2024 43 |
+| Art. 11 Abs. 1, c., 3a. | 11.11.2024 | 01.01.2025 | eingefügt | SBE 2024 43 |
+| Art. 11 Abs. 1, d., 1. | 11.11.2024 | 01.01.2025 | geändert | SBE 2024 43 |
+| Art. 11 Abs. 1, d., 3. | 11.11.2024 | 01.01.2025 | geändert | SBE 2024 43 |
+| Art. 11 Abs. 1, d., 4. | 11.11.2024 | 01.01.2025 | geändert | SBE 2024 43 |
+| Art. 12 Abs. 1 | 11.11.2024 | 01.01.2025 | geändert | SBE 2024 43 |
+| Art. 12 Abs. 2 | 11.11.2024 | 01.01.2025 | geändert | SBE 2024 43 |
+| Art. 17 Abs. 3 | 11.11.2024 | 01.01.2025 | geändert | SBE 2024 43 |
+| Art. 17 Abs. 4 | 11.11.2024 | 01.01.2025 | eingefügt | SBE 2024 43 |
+| Art. 17 Abs. 5 | 11.11.2024 | 01.01.2025 | eingefügt | SBE 2024 43 |
+| Titel 6. | 11.11.2024 | 01.01.2025 | geändert | SBE 2024 43 |
+| Art. 18 | 11.11.2024 | 01.01.2025 | Sachüberschrift geänd. | SBE 2024 43 |
+| Art. 18 Abs. 1 | 11.11.2024 | 01.01.2025 | geändert | SBE 2024 43 |
+| Art. 18 Abs. 1, a. | 11.11.2024 | 01.01.2025 | eingefügt | SBE 2024 43 |
+| Art. 18 Abs. 1, b. | 11.11.2024 | 01.01.2025 | eingefügt | SBE 2024 43 |
+| Art. 18 Abs. 1, c. | 11.11.2024 | 01.01.2025 | eingefügt | SBE 2024 43 |
+| Art. 18 Abs. 2 | 11.11.2024 | 01.01.2025 | geändert | SBE 2024 43 |
+| Art. 18 Abs. 3 | 11.11.2024 | 01.01.2025 | geändert | SBE 2024 43 |
+| Art. 19 | 11.11.2024 | 01.01.2025 | eingefügt | SBE 2024 43 |
+| Titel 7. | 11.11.2024 | 01.01.2025 | eingefügt | SBE 2024 43 |
+| Art. 20 | 11.11.2024 | 01.01.2025 | eingefügt | SBE 2024 43 |
+| Art. 21 | 11.11.2024 | 01.01.2025 | eingefügt | SBE 2024 43 |
+| Art. 22 | 11.11.2024 | 01.01.2025 | eingefügt | SBE 2024 43 |
+| Titel 8. | 11.11.2024 | 01.01.2025 | eingefügt | SBE 2024 43 |
+| Art. 23 | 11.11.2024 | 01.01.2025 | eingefügt | SBE 2024 43 |
 
 [^1]: GS IV B/1/4
