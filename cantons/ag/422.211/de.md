@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.211"
 title: "Verordnung über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2024-10-01"
-source: "https://www.lexfind.ch/tolv/245877/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/248994/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1326"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Berufs- und Weiterbildung (VBW)
-Vom 7. November 2007 (Stand 1. Oktober 2024)
+Vom 7. November 2007 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 3, 5 Abs. 3, 5a Abs. 2, 5b Abs. 2, 9 Abs. 3, 10 Abs. 1, 11
@@ -831,7 +831,8 @@ a)
 der Integration in die Gesellschaft, in die Arbeitswelt oder dem Erhalt der Arbeitsmarktfähigkeit dienen, und
 b)
 von längerfristigem Nutzen sind und nachhaltige Wirkung entfalten.
-2 Namentlich fördert der Kanton Angebote zum Erwerb und den Erhalt von Grundkompetenzen Erwachsener gemäss dem Bundesgesetz über die Weiterbildung (WeBiG) vom 20. Juni 2014 12). *
+2 Namentlich fördert der Kanton Angebote zum Erwerb und den Erhalt von Grundkompetenzen Erwachsener gemäss dem Bundesgesetz über die Weiterbildung
+(WeBiG) vom 20. Juni 2014 12). *
 3…*
 § 80a * Beiträge
 1 Beitragsgesuche sind an die Abteilung Berufsbildung und Mittelschule zu richten
@@ -848,13 +849,14 @@ SR 419.1
 
 422.211
 § 80b * Bildungsgutscheine
-1 Teilnehmende an Kursen zum Erwerb und den Erhalt von Grundkompetenzen Erwachsener können bei akkreditierten Bildungsanbietenden Bildungsgutscheine einlösen, wenn sie
+a) Voraussetzungen zur Einlösung und Auftrag an Dritte *
+1 Teilnehmende an Kursen zum Erwerb und den Erhalt von Grundkompetenzen Erwachsener können bei akkreditierten Bildungsanbietenden im Kanton Aargau oder
+benachbarten Kantonen Bildungsgutscheine einlösen, wenn sie *
 a)
 zwischen 18 und 65 Jahre alt sind,
 b)
 zivilrechtlichen Wohnsitz im Kanton Aargau haben,
-c)
-in Deutsch mindestens das Sprachniveau A2 gemäss dem Gemeinsamen Europäischen Referenzrahmen für Sprachen (GER) aufweisen,
+c) * in Deutsch mindestens das Sprachniveau A1 gemäss dem Gemeinsamen Europäischen Referenzrahmen für Sprachen (GER) oder das geforderte Sprachniveau des Kursbeschriebs aufweisen,
 d)
 nicht gleichzeitig eine Ausbildung auf der Sekundarstufe II absolvieren,
 e)
@@ -864,7 +866,7 @@ mindestens 60 % des Grundkompetenzkurses besucht haben.
 2 Pro Kalenderjahr kann ein Bildungsgutschein eingelöst werden. Nach Abschluss eines Grundkompetenzkurses kann ein zweiter Bildungsgutschein im gleichen Kalenderjahr eingelöst werden.
 3 Die Abteilung Berufsbildung und Mittelschule kann Dritte mittels Leistungsvertrag
 mit der Konzeption und Umsetzung des Bildungsgutscheinsystems betrauen.
-§ 80c * Akkreditierung von Bildungsanbietenden
+§ 80c * b) Akkreditierung von Bildungsanbietenden *
 1 Die Abteilung Berufsbildung und Mittelschule akkreditiert Bildungsanbietende,
 wenn sie
 a)
@@ -880,21 +882,30 @@ Erwachsenenbildung einsetzen,
 e)
 über geeignete Räumlichkeiten verfügen, die mit öffentlichen Verkehrsmitteln
 gut erreichbar sind, und
-f)
-bereit sind, insbesondere für die Kursadministration und die Berichterstattung
-mit Dritten gemäss § 80b Abs. 3 zusammen zu arbeiten.
+f) * bereit sind, insbesondere für die Kursbewilligung und -administration sowie die
+Berichterstattung mit Dritten gemäss § 80b Abs. 3 zusammen zu arbeiten.
 2 Die Gesuchsunterlagen zur Akkreditierung richten sich nach den Vorgaben der Abteilung Berufsbildung und Mittelschule.
+
+22
+
+422.211
+§ 80d * Aufsicht
+1 Die Abteilung Berufsbildung und Mittelschule beaufsichtigt die kantonal finanzierten Weiterbildungsangebote. Sie kann insbesondere:
+a)
+Auskünfte und Unterlagen verlangen,
+b)
+Besuche zur Qualitätsprüfung durchführen oder externe Evaluationen anordnen,
+c)
+Beiträge ganz oder teilweise zurückfordern, wenn Leistungen nicht oder ungenügend erbracht oder im Gesuch unwahre Angaben gemacht wurden,
+d)
+bei akkreditierten Bildungsanbietenden die Akkreditierung mit Auflagen oder
+Bedingungen versehen oder bei schwerwiegenden Mängeln entziehen.
 
 4.6. Weitere Aufgaben
 § 81
 Kantonsbeiträge für Projekte und besondere Leistungen
 1 Der Kanton unterstützt Projekte und besondere Leistungen, wenn sie volkswirtschaftlich oder gesellschaftlich sinnvoll und zukunftsgerichtet sind.
-
-22
-
-422.211
 2 Das Gesuch an die Abteilung Berufsbildung und Mittelschule soll Zweck, Inhalt,
-
 Methoden und Organisation darstellen, die Anwendung eines Projektmanagements
 nachweisen und einen Vorschlag über die Ausgaben und die Kostendeckung enthalten.
 3 Die Abteilung Berufsbildung und Mittelschule entscheidet über die Ausrichtung von
@@ -905,7 +916,7 @@ Beiträgen. *
 Publikation und Inkrafttreten
 1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt mit Ausnahme von § 18 Abs. 2 am 1. Januar 2008 in Kraft.
 2 § 18 Abs. 2 tritt am 1. August 2010 in Kraft. Bis dahin gilt das bisherige Recht.
-3 Die §§ 80b und 80c sind befristet bis 31. Dezember 2024. *
+3 Die §§ 80b und 80c sind befristet bis 31. Dezember 2028. *
 
 Aarau, 7. November 2007
 
@@ -1005,8 +1016,8 @@ Inkrafttreten
 01.08.2010
 01.08.2010
 01.08.2010
-01.08.2015
 01.08.2012
+01.08.2015
 01.08.2012
 01.01.2013
 01.01.2013
@@ -1620,6 +1631,13 @@ Beschluss
 03.07.2024
 03.07.2024
 03.07.2024
+11.09.2024
+11.09.2024
+11.09.2024
+11.09.2024
+11.09.2024
+11.09.2024
+11.09.2024
 
 26
 
@@ -1643,6 +1661,13 @@ Inkrafttreten
 01.10.2024
 01.10.2024
 01.10.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 § 53
@@ -1664,6 +1689,13 @@ Ingress
 § 64 Abs. 1, lit. a)
 § 69
 § 69 Abs. 1
+§ 80b
+§ 80b Abs. 1
+§ 80b Abs. 1, lit. c)
+§ 80c
+§ 80c Abs. 1, lit. f)
+§ 80d
+§ 82 Abs. 3
 
 Änderung
 aufgehoben
@@ -1684,6 +1716,13 @@ aufgehoben
 aufgehoben
 geändert
 Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
 geändert
 
 AGS Fundstelle
@@ -1706,6 +1745,13 @@ AGS Fundstelle
 2024/07-05
 2024/07-05
 2024/07-05
+2024/08-08
+2024/08-08
+2024/08-08
+2024/08-08
+2024/08-08
+2024/08-08
+2024/08-08
 
 422.211
 Änderungstabelle - Nach Paragraph
@@ -2407,8 +2453,15 @@ Element
 § 80 Abs. 3
 § 80a
 § 80b
+§ 80b
+§ 80b Abs. 1
+§ 80b Abs. 1, lit. c)
 § 80c
+§ 80c
+§ 80c Abs. 1, lit. f)
+§ 80d
 § 81 Abs. 3
+§ 82 Abs. 3
 § 82 Abs. 3
 
 Beschluss
@@ -2428,9 +2481,16 @@ Beschluss
 21.09.2022
 21.09.2022
 21.09.2022
+11.09.2024
+11.09.2024
+11.09.2024
 21.09.2022
+11.09.2024
+11.09.2024
+11.09.2024
 18.03.2020
 21.09.2022
+11.09.2024
 
 Inkrafttreten
 01.08.2016
@@ -2449,9 +2509,16 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2023
+01.01.2025
+01.01.2025
+01.01.2025
 01.08.2020
 01.01.2023
+01.01.2025
 
 Änderung
 eingefügt
@@ -2470,9 +2537,16 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
 eingefügt
 geändert
 eingefügt
+geändert
 
 AGS Fundstelle
 2016/3-24
@@ -2491,9 +2565,16 @@ AGS Fundstelle
 2022/15-09
 2022/15-09
 2022/15-09
+2024/08-08
+2024/08-08
+2024/08-08
 2022/15-09
+2024/08-08
+2024/08-08
+2024/08-08
 2020/5-09
 2022/15-09
+2024/08-08
 
 29
 
