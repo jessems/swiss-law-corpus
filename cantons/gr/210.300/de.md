@@ -3,1388 +3,698 @@ jurisdiction: "GR"
 number: "210.300"
 title: "Notariatsgesetz"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/242142/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263071/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9281"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-210.300
+Notariatsgesetz \* (NotG)
 
-Notariatsgesetz * (NotG)
-Vom 18. Oktober 2004 (Stand 1. April 2023)
+Vom 18. Oktober 2004 (Stand 1. Januar 2025)
 
 Der Grosse Rat des Kantons Graubünden,
-gestützt auf Art. 31 der Kantonsverfassung1),
-nach Einsicht in die Botschaft der Regierung vom 18. Mai 20042),
+
+gestützt auf Art. 31 der Kantonsverfassung[^1],
+
+nach Einsicht in die Botschaft der Regierung vom 18. Mai 2004[^2],
+
 beschliesst:
 
-1. Allgemeine Bestimmungen
-Art. 1
-Notariatspersonen
-1
-Als Notariatspersonen im Sinne dieses Gesetzes gelten: *
-a)
-patentierte Notarinnen und patentierte Notare;
-b) * Regionalnotarinnen und Regionalnotare;
-c)
-Grundbuchverwalterinnen und Grundbuchverwalter sowie ihre Stellvertreterinnen und Stellvertreter.
-2
-Den Titel "Notarin" beziehungsweise "Notar" darf nur eine patentierte Notariatsperson und den Titel "Regionalnotarin" beziehungsweise "Regionalnotar" nur eine
-von der Regierung gewählte und amtierende Notariatsperson führen. *
-Art. 2
-Zuständigkeit für Beurkundungen
-1
-Patentierte Notarinnen und Notare sind für alle öffentlichen Beurkundungen zuständig. Sie üben ihre Tätigkeit auf dem ganzen Kantonsgebiet aus.
+# 1. Allgemeine Bestimmungen
 
-1)
-2)
+###### Art. 1 Notariatspersonen
 
-BR 110.100
-Seite 671
+<sup>1</sup> Als Notariatspersonen im Sinne dieses Gesetzes gelten: \*
 
-* Änderungstabellen am Schluss des Erlasses
+- a) patentierte Notarinnen und patentierte Notare;
+- b) \* Regionalnotarinnen und Regionalnotare;
+- c) Grundbuchverwalterinnen und Grundbuchverwalter sowie ihre Stellvertreterinnen und Stellvertreter.
 
-1
+<sup>2</sup> Den Titel "Notarin" beziehungsweise "Notar" darf nur eine patentierte Notariatsperson und den Titel "Regionalnotarin" beziehungsweise "Regionalnotar" nur eine von der Regierung gewählte und amtierende Notariatsperson führen. \*
 
-210.300
-2
+###### Art. 2 Zuständigkeit für Beurkundungen
 
-Regionalnotarinnen und Regionalnotare sind für die in ihrem örtlichen Zuständigkeitsbereich anfallenden Beurkundungen zuständig, das heisst für Rechtsgeschäfte
-über Grundstücke, die ganz oder teilweise in ihrem Zuständigkeitsbereich liegen,
-und für andere Geschäfte, sofern mindestens eine Urkundspartei im Zuständigkeitsbereich wohnhaft ist oder ihren Sitz hat. Sie üben ihre Funktionen in ihrem Zuständigkeitsbereich aus. Der örtliche Zuständigkeitsbereich ergibt sich aus dem Wahlbeschluss der Regierung. *
-3
-Grundbuchverwalterinnen und Grundbuchverwalter sind zuständig für Beurkundungen von Rechtsgeschäften betreffend Grundstücke in ihrem Grundbuchkreis.
-Sind diese Geschäfte mit solchen aus dem Personen-, Ehe-, Familien-, eingetragenen
-Partnerschafts-, Erb-, Gesellschaftsrecht oder mit einem Verpfründungsvertrag verbunden, entfällt ihre Zuständigkeit, ausser bei Verträgen über Abtretung auf Rechnung künftiger Erbschaft und über die Einbringung von Grundstücken in Personengesellschaften. *
-4
-Erstreckt sich ein Grundstück über mehrere Grundbuchkreise, ist die Grundbuchverwalterin oder der Grundbuchverwalter des Kreises zuständig, in welchem der
-grösste Teil des Grundstückes liegt.
-Art. 3
-Zuständigkeit für Beglaubigungen
-1
-Patentierte Notarinnen und Notare sind für alle Beglaubigungen im ganzen
-Kantonsgebiet zuständig.
-2
-Regionalnotarinnen und Regionalnotare sind für alle Beglaubigungen in ihrem Zuständigkeitsbereich zuständig. *
-3
-Grundbuchverwalterinnen und Grundbuchverwalter sind für alle Beglaubigungen
-in ihrem Grundbuchkreis zuständig. Vorbehalten sind amtliche Identitätsbescheinigungen nach Bundesrecht.
-4
-Gemeindeschreiberinnen und Gemeindeschreiber sind für alle Beglaubigungen in
-ihrer Kanzlei zuständig und haben dabei die Artikel 26 ff. sinngemäss anzuwenden.
-Art. 4
+<sup>1</sup> Patentierte Notarinnen und Notare sind für alle öffentlichen Beurkundungen zuständig. Sie üben ihre Tätigkeit auf dem ganzen Kantonsgebiet aus.
 
-Notariatskommission
-1. Wahl, Zusammensetzung, Entschädigung
-1
-Kantonsgericht und Verwaltungsgericht wählen gemeinsam für eine Amtsdauer
-von vier Jahren eine Notariatskommission von fünf Mitgliedern und drei Stellvertretenden.
-2
-Der Notariatskommission gehören in der Regel an: *
-a) * eine patentierte Notarin oder ein patentierter Notar, eine Regionalnotarin oder
-ein Regionalnotar und eine patentierte Grundbuchverwalterin oder ein patentierter Grundbuchverwalter;
-b)
-drei Inhaberinnen oder Inhaber des Bündner Fähigkeitsausweises für Notariatspersonen;
-c) * ein Mitglied des Kantons- oder Verwaltungsgerichts.
+<sup>2</sup> Regionalnotarinnen und Regionalnotare sind für die in ihrem örtlichen Zuständigkeitsbereich anfallenden Beurkundungen zuständig, das heisst für Rechtsgeschäfte über Grundstücke, die ganz oder teilweise in ihrem Zuständigkeitsbereich liegen, und für andere Geschäfte, sofern mindestens eine Urkundspartei im Zuständigkeitsbereich wohnhaft ist oder ihren Sitz hat. Sie üben ihre Funktionen in ihrem Zuständigkeitsbereich aus. Der örtliche Zuständigkeitsbereich ergibt sich aus dem Wahlbeschluss der Regierung. \*
 
-2
+<sup>3</sup> Grundbuchverwalterinnen und Grundbuchverwalter sind zuständig für Beurkundungen von Rechtsgeschäften betreffend Grundstücke in ihrem Grundbuchkreis. Sind diese Geschäfte mit solchen aus dem Personen-, Ehe-, Familien-, eingetragenen Partnerschafts-, Erb-, Gesellschaftsrecht oder mit einem Verpfründungsvertrag verbunden, entfällt ihre Zuständigkeit, ausser bei Verträgen über Abtretung auf Rechnung künftiger Erbschaft und über die Einbringung von Grundstücken in Personengesellschaften. \*
 
-210.300
-3
+<sup>4</sup> Erstreckt sich ein Grundstück über mehrere Grundbuchkreise, ist die Grundbuchverwalterin oder der Grundbuchverwalter des Kreises zuständig, in welchem der grösste Teil des Grundstückes liegt.
 
-Die Notariatskommission konstituiert sich selbst. Sie kann ein Sekretariat und eine
-Aktuarin oder einen Aktuar bestellen.
-4
-Die Regierung legt die Arbeitsentschädigungen und Spesenvergütungen der Mitglieder der Notariatskommission fest.
-Art. 5
-2. Aufgaben
-1
-Die Notariatskommission ist Aufsichtsbehörde über das gesamte Notariatswesen.
-2
-Ihr obliegt insbesondere:
-a)
-die Durchführung der Prüfung, die Erteilung des Fähigkeitsausweises und die
-Vereidigung patentierter Notarinnen und Notare;
-b)
-die Anordnung von Inspektionen;
-c)
-die Befreiung vom Berufsgeheimnis;
-d)
-der Entscheid in Unvereinbarkeits- und Ausstandssachen;
-e)
-die Behandlung von Beschwerden gegen Gebührenverfügungen der Notariatspersonen;
-f)
-die Behandlung von Anzeigen und Beschwerden gegen Notariatspersonen;
-g)
-die Eröffnung und Durchführung von Disziplinaruntersuchungen sowie die
-Anordnung von Disziplinarmassnahmen;
-h) * die Mitteilung von Empfehlungen und die Erteilung von Auskünften über notariatsrechtliche Belange von allgemeiner Bedeutung;
-i) * die Erledigung der Aufgaben betreffend die elektronische Beglaubigung und
-die elektronische Beurkundung, die keiner anderen Behörde zugewiesen wurden.
-3
-Die Notariatskommission erstattet dem Grossen Rat jährlich Bericht.
-Art. 6
-Inspektionen
-1
-Die Notariatskommission bestimmt eine oder mehrere Notariatsinspektorinnen
-oder einen oder mehrere Notariatsinspektoren und ordnet periodische Inspektionen
-der Amtsführung von Notariatspersonen an.
-2
-Die Amtsführung der Grundbuchverwalterinnen und Grundbuchverwalter wird in
-der Regel vom kantonalen Grundbuchinspektorat inspiziert.
-3
-Die Notariatspersonen sind verpflichtet, der inspizierenden Person über ihre Amtsführung alle gewünschten Auskünfte zu erteilen und alle gewünschten Dokumente
-vorzulegen.
-4
-Die inspizierenden Personen erstatten der Notariatskommission Bericht.
-Art. 7
-Verschwiegenheit
-1
-Die Notariatspersonen und ihre Hilfskräfte, die Notariatskommission und die mit
-Inspektionen betrauten Personen haben über ihre Tätigkeiten und Wahrnehmungen
-bei Ausübung ihres Amtes Verschwiegenheit zu bewahren.
-2
-Allgemein bekannte oder in öffentlichen Registern einsehbare Tatsachen fallen
-nicht unter die Verschwiegenheitspflicht.
-3
+###### Art. 3 Zuständigkeit für Beglaubigungen
 
-210.300
-Art. 8
-Unvereinbarkeit
-1
-Nicht als Notariatsperson amten darf, wer:
-a) * vollamtlich oder hauptamtlich im Dienst des Bundes, des Kantons, einer Region oder einer Gemeinde steht;
-b)
-bei einer dem schweizerischen Bankengesetz unterstellten Unternehmung
-angestellt oder daran massgebend beteiligt ist.
-2
-Keine Unvereinbarkeiten gemäss Absatz 1 Litera a bestehen bei den Grundbuchverwalterinnen und den Grundbuchverwaltern.
-3
-Die Notariatskommission kann im Einzelfall Ausnahmen gestatten.
-Art. 9 *
-Verfahren, Rechtsmittel
-1
-Soweit dieses Gesetz keine besonderen Bestimmungen enthält, gilt für alle Verfahren vor der Notariatskommission das Gesetz über die Verwaltungsrechtspflege3). *
-2
-Entscheide der Notariatskommission, ausser diejenigen gemäss Artikel 10 Absatz 2, können mit Beschwerde an das Verwaltungsgericht weitergezogen werden.
-3
-Die Notariatskommission kann Entscheide über die Notariatsprüfung im Dispositiv
-erlassen. Die betroffenen Personen können bei der Notariatskommission innert zehn
-Tagen seit der Mitteilung schriftlich einen begründeten Entscheid verlangen. Artikel 48 des Gesetzes über die Verwaltungsrechtspflege gilt sinngemäss. *
+<sup>1</sup> Patentierte Notarinnen und Notare sind für alle Beglaubigungen im ganzen Kantonsgebiet zuständig.
 
-2. Patentierte Notarinnen und Notare
-Art. 10
-Prüfung
-1
-Zur Notariatsprüfung zugelassen wird, wer den Fähigkeitsausweis für Rechtsanwältinnen und Rechtsanwälte besitzt.
-2
-Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil. Sie wird
-von drei Mitgliedern der Notariatskommission, die über den Fähigkeitsausweis für
-Notariatspersonen verfügen müssen, durchgeführt und beurteilt.
-3
-Wer die Prüfung zum dritten Mal nicht besteht, kann nicht mehr zu einer weiteren
-Prüfung zugelassen werden.
-4
-Nach dem Beginn können Prüfungen nur aus wichtigem Grund abgebrochen werden. Wird eine Prüfung ohne ausreichenden Grund abgebrochen, gilt sie als nicht
-bestanden. *
-5
-Handelt eine Person bei der Prüfung unehrlich, kann die Notariatskommission die
-Prüfung für nicht bestanden erklären. *
-Art. 11
-Fähigkeitsausweis
-1
-Wer die Prüfung bestanden hat, erhält von der Notariatskommission den Bündner
-Fähigkeitsausweis für Notariatspersonen in Form eines Diploms.
-3)
+<sup>2</sup> Regionalnotarinnen und Regionalnotare sind für alle Beglaubigungen in ihrem Zuständigkeitsbereich zuständig. \*
 
-4
+<sup>3</sup> Grundbuchverwalterinnen und Grundbuchverwalter sind für alle Beglaubigungen in ihrem Grundbuchkreis zuständig. Vorbehalten sind amtliche Identitätsbescheinigungen nach Bundesrecht.
 
-BR 370.100
+<sup>4</sup> Gemeindeschreiberinnen und Gemeindeschreiber sind für alle Beglaubigungen in ihrer Kanzlei zuständig und haben dabei die Artikel 26 ff. sinngemäss anzuwenden.
 
-210.300
-Art. 12
-Patenterteilung
-1
-Das kantonale Notariatspatent wird von der Notariatskommission auf Gesuch hin
-einer Person erteilt, welche:
-a)
-über den Bündner Fähigkeitsausweis für Notariatspersonen verfügt;
-b)
-das Schweizer Bürgerrecht oder eine Niederlassungsbewilligung besitzt;
-c)
-in einer Bündner Gemeinde Wohnsitz hat;
-d)
-gut beleumundet ist und Gewähr für eine gewissenhafte Amtsführung bietet;
-e)
-keinen Unvereinbarkeitsgrund aufweist.
-Art. 13
-Amtsantritt
-1
-Der Präsident oder die Präsidentin der Notariatskommission nimmt mit folgender
-Formel den Eid (oder das Handgelübde) ab:
-„Sie als patentierte Notarin / patentierter Notar schwören zu Gott (geloben), dass Sie
-alle Pflichten Ihres Amtes nach bestem Wissen und Gewissen erfüllen werden.“
+###### Art. 4 Notariatskommission 1. Wahl, Zusammensetzung, Entschädigung
+
+<sup>1</sup> Das Obergericht wählt die fünf Mitglieder der Notariatskommission und die drei Stellvertretenden für eine Dauer von vier Jahren. Ersatzwahlen während der Amtsdauer sind möglich. \*
+
+<sup>2</sup> Die Notariatskommission besteht in der Regel aus: \*
+
+- a) \* patentierten Notarinnen oder patentierten Notaren;
+- b) \* zumindest einer patentierten Grundbuchverwalterin oder einem patentierten Grundbuchverwalter;
+- c) \* drei Stellvertretenden, die entweder patentierte Notarinnen beziehungsweise patentierte Notare oder patentierte Grundbuchverwalterinnen beziehungsweise patentierte Grundbuchverwalter sind.
+
+<sup>3</sup> Die Notariatskommission konstituiert sich selbst. Sie bestellt ein Sekretariat und ein Aktuariat. Die Präsidentin oder der Präsident bezeichnet die Zustelladresse für die Notariatskommission und gibt diese öffentlich bekannt. \*
+
+<sup>3bis</sup> Administrativ ist die Notariatskommission dem Obergericht angegliedert. \*
+
+<sup>4</sup> Die Regierung legt die Arbeitsentschädigungen und Spesenvergütungen für die Mitglieder der Notariatskommission fest. \*
+
+###### Art. 5 2. Aufgaben
+
+<sup>1</sup> Die Notariatskommission ist Aufsichtsbehörde über das gesamte Notariatswesen.
+
+<sup>2</sup> Ihr obliegt insbesondere:
+
+- a) die Durchführung der Prüfung, die Erteilung des Fähigkeitsausweises und die Vereidigung patentierter Notarinnen und Notare;
+- b) die Anordnung von Inspektionen;
+- c) die Befreiung vom Berufsgeheimnis;
+- d) der Entscheid in Unvereinbarkeits- und Ausstandssachen;
+- e) die Behandlung von Beschwerden gegen Gebührenverfügungen der Notariatspersonen;
+- f) die Behandlung von Anzeigen und Beschwerden gegen Notariatspersonen;
+- g) die Eröffnung und Durchführung von Disziplinaruntersuchungen sowie die Anordnung von Disziplinarmassnahmen;
+- h) \* die Mitteilung von Empfehlungen und die Erteilung von Auskünften über notariatsrechtliche Belange von allgemeiner Bedeutung;
+- i) \* die Erledigung der Aufgaben betreffend die elektronische Beglaubigung und die elektronische Beurkundung, die keiner anderen Behörde zugewiesen wurden.
+
+<sup>3</sup> … \*
+
+###### Art. 5a \* 3. Aufsicht
+
+<sup>1</sup> Das Obergericht übt die Aufsicht über die Notariatskommission aus.
+
+<sup>2</sup> Es verfügt gegenüber der Notariatskommission und deren Mitgliedern über dieselben Aufsichtsmittel und Hilfsmittel wie gegenüber den richterlichen Behörden und deren Mitgliedern, die seiner direkten Aufsicht unterstehen. Die Bestimmungen des Gerichtsorganisationsgesetzes[^3] über die Justizaufsicht finden sinngemäss Anwendung.
+
+<sup>3</sup> Das Obergericht entscheidet über die Entbindung der Kommissionsmitglieder vom Amtsgeheimnis für Aussagen vor anderen Behörden und für die Aktenedition.
+
+###### Art. 6 Inspektionen
+
+<sup>1</sup> Die Notariatskommission bestimmt eine oder mehrere Notariatsinspektorinnen oder einen oder mehrere Notariatsinspektoren und ordnet periodische Inspektionen der Amtsführung von Notariatspersonen an.
+
+<sup>2</sup> Die Amtsführung der Grundbuchverwalterinnen und Grundbuchverwalter wird in der Regel vom Amt für Grundbuch und Handelsregister inspiziert.
+
+<sup>3</sup> Die Notariatspersonen sind verpflichtet, der inspizierenden Person über ihre Amtsführung alle gewünschten Auskünfte zu erteilen und alle gewünschten Dokumente vorzulegen.
+
+<sup>4</sup> Die inspizierenden Personen erstatten der Notariatskommission Bericht.
+
+<sup>5</sup> Die Regierung legt die Arbeitsentschädigungen und Spesenvergütungen für die inspizierenden Personen fest. Sie kann von den in Artikel 70 des Gesetzes über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden[^4] vorgesehenen Ansätzen abweichen. \*
+
+###### Art. 7 Verschwiegenheit
+
+<sup>1</sup> Die Notariatspersonen und ihre Hilfskräfte, die Notariatskommission und die mit Inspektionen betrauten Personen haben über ihre Tätigkeiten und Wahrnehmungen bei Ausübung ihres Amtes Verschwiegenheit zu bewahren.
+
+<sup>2</sup> Allgemein bekannte oder in öffentlichen Registern einsehbare Tatsachen fallen nicht unter die Verschwiegenheitspflicht.
+
+###### Art. 8 Unvereinbarkeit
+
+<sup>1</sup> Nicht als Notariatsperson amten darf, wer:
+
+- a) \* vollamtlich oder hauptamtlich im Dienst des Bundes, des Kantons, einer Region oder einer Gemeinde steht;
+- b) bei einer dem schweizerischen Bankengesetz unterstellten Unternehmung angestellt oder daran massgebend beteiligt ist.
+
+<sup>2</sup> Keine Unvereinbarkeiten gemäss Absatz 1 Litera a bestehen bei den Grundbuchverwalterinnen und den Grundbuchverwaltern.
+
+<sup>3</sup> Die Notariatskommission kann im Einzelfall Ausnahmen gestatten.
+
+###### Art. 9 \* Verfahren, Rechtsmittel
+
+<sup>1</sup> Soweit dieses Gesetz keine besonderen Bestimmungen enthält, gilt für alle Verfahren vor der Notariatskommission das Gesetz über die Verwaltungsrechtspflege[^5]. \*
+
+<sup>2</sup> Entscheide der Notariatskommission können innert 30 Tagen seit der begründeten Mitteilung mit Beschwerde an das Obergericht weitergezogen werden. \*
+
+<sup>3</sup> Die Notariatskommission kann Entscheide über die Notariatsprüfung im Dispositiv erlassen. Die betroffenen Personen können bei der Notariatskommission innert zehn Tagen seit der Mitteilung schriftlich einen begründeten Entscheid verlangen. Artikel 48 des Gesetzes über die Verwaltungsrechtspflege gilt sinngemäss. \*
+
+# 2. Patentierte Notarinnen und Notare
+
+###### Art. 10 Prüfung
+
+<sup>1</sup> Zur Notariatsprüfung zugelassen wird, wer den Fähigkeitsausweis für Rechtsanwältinnen und Rechtsanwälte besitzt.
+
+<sup>2</sup> Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil. Sie wird von drei Mitgliedern der Notariatskommission, die über den Fähigkeitsausweis für Notariatspersonen verfügen müssen, durchgeführt und beurteilt.
+
+<sup>3</sup> Wer die Prüfung zum dritten Mal nicht besteht, kann nicht mehr zu einer weiteren Prüfung zugelassen werden.
+
+<sup>4</sup> Nach dem Beginn können Prüfungen nur aus wichtigem Grund abgebrochen werden. Wird eine Prüfung ohne ausreichenden Grund abgebrochen, gilt sie als nicht bestanden. \*
+
+<sup>5</sup> Handelt eine Person bei der Prüfung unehrlich, kann die Notariatskommission die Prüfung für nicht bestanden erklären. \*
+
+###### Art. 11 Fähigkeitsausweis
+
+<sup>1</sup> Wer die Prüfung bestanden hat, erhält von der Notariatskommission den Bündner Fähigkeitsausweis für Notariatspersonen in Form eines Diploms.
+
+###### Art. 12 Patenterteilung
+
+<sup>1</sup> Das kantonale Notariatspatent wird von der Notariatskommission auf Gesuch hin einer Person erteilt, welche:
+
+- a) über den Bündner Fähigkeitsausweis für Notariatspersonen verfügt;
+- b) das Schweizer Bürgerrecht oder eine Niederlassungsbewilligung besitzt;
+- c) in einer Bündner Gemeinde Wohnsitz hat;
+- d) gut beleumundet ist und Gewähr für eine gewissenhafte Amtsführung bietet;
+- e) keinen Unvereinbarkeitsgrund aufweist.
+
+###### Art. 13 Amtsantritt
+
+<sup>1</sup> Der Präsident oder die Präsidentin der Notariatskommission nimmt mit folgender Formel den Eid (oder das Handgelübde) ab:
+
+„Sie als patentierte Notarin / patentierter Notar schwören zu Gott (geloben), dass Sie alle Pflichten Ihres Amtes nach bestem Wissen und Gewissen erfüllen werden.“
+
 „Ich schwöre (gelobe) es.“
-2
-Nach der Vereidigung übergibt der Präsident oder die Präsidentin der Notariatskommission Patentierungsbeschluss, Stempel und Siegel.
-Art. 14
-Erlöschen des Patentes
-1
-Das Notariatspatent erlischt durch Verzicht, Tod der Inhaberin oder des Inhabers
-sowie durch Entzug.
-2
-Patentierte Notarinnen oder Notare, welche eine der in Artikel 12 genannten Voraussetzungen nicht mehr erfüllen, müssen sofort der Notariatskommission Mitteilung erstatten.
-Art. 15
-Entzug des Patentes
-1
-Das Notariatspatent kann entzogen werden:
-a)
-durch richterliche Anordnung gemäss Schweizerischem Strafgesetzbuch4);
-b)
-durch administrative Anordnung der Notariatskommission, wenn ein Fall von
-Artikel 14 Absatz 2 eintritt und die Notariatsperson nicht auf ihr Patent verzichten will;
-c)
-durch disziplinarische Massnahme der Notariatskommission gemäss Artikel 46 Absatz 1.
 
-4)
+<sup>2</sup> Nach der Vereidigung übergibt der Präsident oder die Präsidentin der Notariatskommission Patentierungsbeschluss, Stempel und Siegel.
 
-SR 311.0
+###### Art. 14 Erlöschen des Patentes
 
-5
+<sup>1</sup> Das Notariatspatent erlischt durch Verzicht, Tod der Inhaberin oder des Inhabers sowie durch Entzug.
 
-210.300
-3. Regionalnotarinnen und Regionalnotare *
-Art. 16
-Antrag *
-1
-Der Regionalausschuss kann einen Antrag an die Regierung für die Wahl einer Regionalnotarin oder eines Regionalnotars für einen örtlich bestimmten Zuständigkeitsbereich stellen. *
-2
-Der örtliche Zuständigkeitsbereich ist im Antrag genau zu umschreiben. *
-3
-Der Regionalausschuss hat nachzuweisen, dass die vorgeschlagene Person fachlich
-und persönlich geeignet ist. *
-4
-Wählbar sind nur Personen, welche die Voraussetzungen nach Artikel 12 Litera b
-bis e erfüllen und die Amtssprache im betreffenden Zuständigkeitsbereich beherrschen. *
-Art. 16a *
-Wahl
-1
-Die Regierung wählt je nach Bedarf ein bis drei Regionalnotarinnen oder Regionalnotare für einen örtlich bestimmten Zuständigkeitsbereich innerhalb einer Region.
-2
-Die Wahl erfolgt für eine Amtsdauer von vier Jahren. Im Falle einer Vakanz erfolgt die Wahl für die Restdauer der laufenden Amtsperiode.
-3
-Die Regierung teilt ihren Beschluss dem Regionalausschuss und der Notariatskommission schriftlich mit. Der Beschluss ist zudem angemessen zu veröffentlichen.
-Art. 16b *
-Entschädigung
-1
-Die Entschädigung der Regionalnotarinnen und Regionalnotare erfolgt über die
-Gebühren gemäss der Verordnung über die Notariatsgebühren.
-2
-Ist die Regionalnotarin oder der Regionalnotar zugleich als Grundbuchverwalterin
-oder Grundbuchverwalter gewählt, erfolgt die Entschädigung über die Grundbuchkreise. Die Gebühren für die Amtsverrichtungen der Regionalnotarinnen und Regionalnotare fallen den Grundbuchkreisen zu.
-Art. 17
-Amtsantritt und Pflichten
-1
-Die Regionalnotarin oder der Regionalnotar wird von der Präsidentin oder dem
-Präsidenten der Notariatskommission vereidigt. Artikel 13 Absatz 1 ist sinngemäss
-anwendbar. *
-2
-Nach der Vereidigung übergibt die Präsidentin oder der Präsident der Notariatskommission Patentierungsbeschluss, Stempel und Siegel. *
-3
-Die Notariatskommission führt periodische Ausbildungskurse für Regionalnotarinnen und Regionalnotare durch. Der Besuch dieser Kurse ist für alle Regionalnotarinnen und Regionalnotare, welche nicht patentierte Notarinnen oder patentierte Notare
-sind, obligatorisch. *
+<sup>2</sup> Patentierte Notarinnen oder Notare, welche eine der in Artikel 12 genannten Voraussetzungen nicht mehr erfüllen, müssen sofort der Notariatskommission Mitteilung erstatten.
 
-6
+###### Art. 15 Entzug des Patentes
 
-210.300
-Art. 18
-Beendigung des Amtes
-1
-Das Amt der Regionalnotarin oder des Regionalnotars endet: *
-a)
-durch Verzicht oder Tod der Inhaberin oder des Inhabers;
-b)
-mit Ablauf der Amtsperiode;
-c)
-durch Entzug der Notariatsberechtigung in sinngemässer Anwendung von Artikel 15.
-2
-Das Departement teilt Fälle von Absatz 1 Litera a und b der Notariatskommission
-schriftlich mit. *
-3
-In Fällen von Absatz 1 Litera c teilt die Notariatskommission ihre Einleitungsbeschlüsse und Entscheide der Regierung und der betreffenden Region mit. *
-4
-Bei Beendigung des Amtes sind die Akten der betreffenden Region abzuliefern. *
+<sup>1</sup> Das Notariatspatent kann entzogen werden:
 
-4. Grundbuchverwalterinnen und Grundbuchverwalter
-Art. 19
-Amtsantritt
-1
-Wer als Grundbuchverwalterin oder Grundbuchverwalter die Amtstätigkeit aufnimmt, ist Notariatsperson im Sinne von Artikel 1 Absätze 1 und 2.
-2
-Die Grundbuchverwalterin oder der Grundbuchverwalter wird als Notariatsperson
-vom kantonalen Grundbuchinspektor vereidigt. Artikel 13 Absatz 1 ist sinngemäss
-anwendbar.
-3
-Das kantonale Grundbuchinspektorat meldet die Wahl der Notariatskommission.
-Art. 20
-Beendigung des Amtes
-1
-Das Amt der Grundbuchverwalterin oder des Grundbuchverwalters als Notariatsperson endet:
-a)
-mit dem Ausscheiden aus dem Amt;
-b)
-durch den Entzug der Notariatsberechtigung in sinngemässer Anwendung von
-Artikel 15. Im Übrigen gelten Artikel 18 Absätze 3 und 4 sinngemäss.
+- a) durch richterliche Anordnung gemäss Schweizerischem Strafgesetzbuch[^6];
+- b) durch administrative Anordnung der Notariatskommission, wenn ein Fall von Artikel 14 Absatz 2 eintritt und die Notariatsperson nicht auf ihr Patent verzichten will;
+- c) durch disziplinarische Massnahme der Notariatskommission gemäss Artikel 46 Absatz 1.
 
-5. Amtspflichten der Notariatsperson
-Art. 21
-Tätigwerden
-1
-Die Notariatsperson hat bei jedem Amtsgeschäft ihre Zuständigkeit zu prüfen. Sie
-ist verpflichtet, ein in ihre Zuständigkeit fallendes Amtsgeschäft zu übernehmen.
-2
-Die Notariatsperson muss ein Amtsgeschäft ablehnen, wenn:
-a)
-ein Ausstandsgrund von Artikel 22 vorliegt;
-b)
-ein widerrechtliches, sittenwidriges oder unmögliches Geschäft vorgenommen
-werden soll.
+# 3. Regionalnotarinnen und Regionalnotare \*
 
-7
+###### Art. 16 Antrag \*
 
-210.300
-3
+<sup>1</sup> Der Regionalausschuss kann einen Antrag an die Regierung für die Wahl einer Regionalnotarin oder eines Regionalnotars für einen örtlich bestimmten Zuständigkeitsbereich stellen. \*
 
-Die Notariatsperson kann ein Amtsgeschäft ablehnen, wenn:
-a)
-eine rechtzeitige Ausführung für sie erschwert ist und anderweitig gesichert
-werden kann;
-b)
-ein von ihr verlangter und gerechtfertigter Kostenvorschuss nicht geleistet
-wird.
-Art. 22
-Ausstand
-1
-Die Notariatsperson hat sich der Mitwirkung bei einer öffentlichen Urkunde zu enthalten, wenn sie aktiv oder passiv beteiligt ist, insbesondere wenn:
-a) * sie selber, ihr Ehegatte, ihre Ehegattin, ihr eingetragener Partner, ihre eingetragene Partnerin oder eine Person, mit der sie eine faktische Lebensgemeinschaft führt, ihre Verwandten in gerader Linie, ihre Geschwister oder Ehegatten und eingetragene Partner oder Partnerinnen dieser Personen direkt oder als
-Vertreterin oder Vertreter beteiligt sind oder wenn eine Verfügung zu ihren
-oder deren Gunsten getroffen wird;
-b)
-eine Kollektiv- oder Kommanditgesellschaft, welcher sie als Mitglied angehört, beteiligt ist oder wenn eine Verfügung zu ihren Gunsten getroffen wird;
-c)
-eine Körperschaft oder Anstalt des privaten oder öffentlichen Rechts, deren
-Organen sie angehört, beteiligt ist;
-d)
-sie mit einer Partei verfeindet ist oder sonstwie wegen eines Mitgliedschaftsoder Abhängigkeitsverhältnisses interessiert ist;
-e)
-andere Umstände vorliegen, die ein mittelbares oder unmittelbares Interesse
-der Notariatsperson am Beurkundungsgeschäft begründen oder eine objektive
-Amtsführung nicht mehr gewährleisten.
-2
-Für die Anrufung oder Bestreitung eines Ausstandsgrundes gelten sinngemäss die
-Verfahrensbestimmungen des Gerichtsorganisationsgesetzes5). *
-Art. 23
-Unmittelbarkeit
-1
-Die Notariatsperson darf nur Tatsachen oder Vorgänge festhalten, welche sie selber
-wahrgenommen hat. Sie muss Beglaubigungsformeln und öffentliche Urkunden gemäss ihren Wahrnehmungen unmissverständlich abfassen.
-2
-Die Notariatsperson kann den Wechsel- oder Checkprotest durch eine Hilfskraft
-entgegennehmen lassen.
-Art. 24
-Sorgfalt, Interessenwahrung und Rechtsbelehrung
-1
-Die Notariatsperson hat ihre Amtsgeschäfte sorgfältig vorzubereiten und auszuführen. Sie darf zu keinen Vorgängen Hand bieten, welche mit Recht oder guter Sitte
-nicht vereinbar sind.
-2
-Sie hat die Interessen der Beteiligten gleichmässig und objektiv zu wahren. Sie
-sorgt für die Einhaltung von Treu und Glauben.
-5)
+<sup>2</sup> Der örtliche Zuständigkeitsbereich ist im Antrag genau zu umschreiben. \*
 
-8
+<sup>3</sup> Der Regionalausschuss hat nachzuweisen, dass die vorgeschlagene Person fachlich und persönlich geeignet ist. \*
 
-BR 173.000
+<sup>4</sup> Wählbar sind nur Personen, welche die Voraussetzungen nach Artikel 12 Litera b bis e erfüllen und die Amtssprache im betreffenden Zuständigkeitsbereich beherrschen. \*
 
-210.300
-3
+###### Art. 16a \* Wahl
 
-Sie hat die Vorstellungen und Absichten der Beteiligten zu ermitteln, sie über Inhalt und erkennbare Tragweite des Geschäftes zu belehren sowie auf Beseitigung
-von Widersprüchen oder Unklarheiten hinzuwirken. Sie darf die freie Entscheidung
-der Beteiligten nicht beeinflussen.
-Art. 25
-Registrierung und Aktenaufbewahrung
-1
-Jede Notariatsperson führt Register, in welche fortlaufend alle ihre Beglaubigungen und Beurkundungen einzutragen sind.
-2
-Sie muss von jeder öffentlichen Urkunde ein original unterschriebenes Exemplar
-sowie die dazu gehörenden Beilagen und Belege aufbewahren.
+<sup>1</sup> Die Regierung wählt je nach Bedarf ein bis drei Regionalnotarinnen oder Regionalnotare für einen örtlich bestimmten Zuständigkeitsbereich innerhalb einer Region.
 
-6. Beglaubigungen
-Art. 26
-Form der Beglaubigung *
-1
-Die Beglaubigungsformel ist auf demjenigen Dokument anzubringen, welchem sie
-dient. Die Notariatsperson kann auch ein Beiblatt erstellen und dieses mit dem
-betreffenden Dokument auf geeignete Weise verbinden.
-2
-Die Notariatsperson setzt jeder Beglaubigungsformel Ortsangabe, Datum, ihre Unterschrift und ihre Stempel bei.
-3
-Die Beglaubigungsformel ist in jeder Sprache zulässig, welche die Notariatsperson
-ausreichend beherrscht.
-4
-Die Notariatsperson kann nach den Vorgaben des Bundesrechts elektronische Beglaubigungen erstellen. *
-Art. 27
-Unterschrift, Handzeichen
-1
-Mit der Beglaubigung bescheinigt die Notariatsperson, dass eine Unterschrift oder
-ein Handzeichen von der betreffenden Person in ihrer Gegenwart gesetzt oder anerkannt wird oder dass deren Echtheit für sie auf andere Weise eindeutig gegeben ist.
-2
-Die Notariatsperson hält in der Beglaubigungsformel fest, dass die betreffende Person ihr entweder bereits bekannt ist oder ihre Identität nachgewiesen hat.
-3
-Beim Handzeichen hält die Notariatsperson in der Beglaubigungsformel auch fest,
-aus welchem Grund die betreffende Person nicht unterschreiben kann.
-Art. 28
-Kopie, Abschrift, Auszug
-1
-Mit der Beglaubigung bescheinigt die Notariatsperson, dass eine Kopie oder eine
-Abschrift oder eine bestimmte Textstelle den Inhalt eines ihr vorgelegten Dokumentes vollständig und richtig wiedergibt.
-2
-Abschrift und Auszug müssen die im vorgelegten Dokument enthaltenen Schreibfehler, Streichungen, Einfügungen und dergleichen wiedergeben.
+<sup>2</sup> Die Wahl erfolgt für eine Amtsdauer von vier Jahren. Im Falle einer Vakanz erfolgt die Wahl für die Restdauer der laufenden Amtsperiode.
 
-9
+<sup>3</sup> Die Regierung teilt ihren Beschluss dem Regionalausschuss und der Notariatskommission schriftlich mit. Der Beschluss ist zudem angemessen zu veröffentlichen.
 
-210.300
-3
+###### Art. 16b \* Entschädigung
 
-Die Notariatsperson hält in der Beglaubigungsformel fest, ob das vorgelegte Dokument ein Original ist oder nicht.
-Art. 29
-Datumssicherung
-1
-Mit der Beglaubigung bescheinigt die Notariatsperson, wann und durch wen ihr ein
-Dokument vorgelegt wird.
-2
-Im Übrigen gelten Artikel 27 Absatz 2 und Artikel 28 Absatz 3.
+<sup>1</sup> Die Entschädigung der Regionalnotarinnen und Regionalnotare erfolgt über die Gebühren gemäss der Verordnung über die Notariatsgebühren.
 
-7. Beurkundungen
-Art. 30
-Stellvertretung einer Partei
-1
-Ist Stellvertretung nach Bundesrecht zulässig, muss die Vertreterin oder der Vertreter eine gehörige schriftliche Vollmacht vorlegen. Über die Gültigkeit der Vollmacht
-entscheidet die Notariatsperson.
-2
-Die Notariatsperson hat die Stellvertretung in der Beurkundungsformel festzuhalten und die Vollmacht als Beleg zu nehmen.
-Art. 31
-Grundpfandgläubigerin oder Grundpandgläubiger als Partei
-1
-Die Gläubigerin oder der Gläubiger kann bei allen grundpfandrechtlichen Geschäften, welche sie oder ihn nicht verpflichten, vorweg mit einfacher Schriftlichkeit erklären, dass sie oder er dem Inhalt der öffentlichen Urkunde zustimmt.
-Art. 32
-Identität und Wille der Parteien
-1
-Die Notariatsperson hat sich über die Identität der erscheinenden Parteien zu vergewissern und das Ergebnis in der Beurkundungsformel festzuhalten.
-2
-Hält die Notariatsperson eine Person, welche eine rechtserhebliche Erklärung abgeben soll, als nicht urteilsfähig, hat sie ihre weitere Mitwirkung zu verweigern. Im
-Zweifelsfall kann sie die Beurkundung vornehmen und in deren Formel einen Vorbehalt zu ihren Wahrnehmungen und Einschätzungen anbringen.
-Art. 33
+<sup>2</sup> Ist die Regionalnotarin oder der Regionalnotar zugleich als Grundbuchverwalterin oder Grundbuchverwalter gewählt, erfolgt die Entschädigung über die Grundbuchkreise. Die Gebühren für die Amtsverrichtungen der Regionalnotarinnen und Regionalnotare fallen den Grundbuchkreisen zu.
 
-Beurkundung von Willenserklärungen
-1. Einheit des Aktes, Lesen und Unterzeichnen *
-1
-Während der Beurkundung von Willenserklärungen müssen alle mitwirkenden Personen anwesend sein. Das Verfahren ist ohne wesentliche Unterbrechung durchzuführen. *
-2
-Die mitwirkenden Personen müssen die öffentliche Urkunde entweder selber lesen
-oder sich von der Notariatsperson vorlesen lassen, hierauf ausdrücklich genehmigen
-und dann eigenhändig unterzeichnen. *
-3
-Vorbehalten bleiben besondere Beurkundungsformen nach Bundesrecht und nach
-anderen Bestimmungen dieses Gesetzes.
-10
+###### Art. 17 Amtsantritt und Pflichten
 
-210.300
-Art. 34
-2. Beurkundungsformel *
-1
-Die Beurkundungsformel besteht darin, dass die Notariatsperson am Schluss der
-öffentlichen Urkunde förmlich bestätigt, diese sei den Parteien zur Kenntnis gebracht worden, enthalte den der Notariatsperson mitgeteilten Willen der Parteien und
-sei von diesen unterzeichnet worden. Die Notariatsperson setzt dieser Bestätigung
-die Ortsangabe, das Datum, ihre Unterschrift und ihren Stempel bei. *
-2
-…*
-Art. 35
+<sup>1</sup> Die Regionalnotarin oder der Regionalnotar wird von der Präsidentin oder dem Präsidenten der Notariatskommission vereidigt. Artikel 13 Absatz 1 ist sinngemäss anwendbar. \*
 
-Sachbeurkundung
-1. Beurkundung von Beschlüssen von Versammlungen oder Sitzungen *
-1
-Die Notariatsperson beurkundet Beschlüsse von Versammlungen oder Sitzungen,
-indem sie ein Protokoll als öffentliche Urkunde erstellt. Sie hat an den beurkundeten
-Versammlungen oder Sitzungen teilzunehmen. *
-1bis
-Auf schriftlichem Weg oder unter Verwendung elektronischer Mittel gefasste Beschlüsse von Versammlungen oder Sitzungen kann die Notariatsperson beurkunden,
-wenn ihre Teilnahme sichergestellt ist und das Bundesrecht diese Form der Beschlussfassung zulässt. *
-2
-Das Protokoll muss mindestens die von Bundesrechts wegen erforderlichen Angaben sowie die Feststellungen der oder des Vorsitzenden über Einberufung, Teilnahme und Beschlussfähigkeit sowie allfällige Einwendungen gegen die Durchführung
-enthalten. *
-a) * …
-b) * …
-c) * …
-d) * …
-3
-Die Notariatsperson setzt diesem Protokoll Ortsangabe, Datum, ihre Unterschrift
-und ihren Stempel bei.
-4
-Sie ist berechtigt, die öffentliche Urkunde erst nach der Versammlung oder Sitzung
-zu erstellen und zu unterzeichnen.
-Art. 36
-2. Andere Sachbeurkundungen *
-1
-Die Notariatsperson hat den zu beurkundenden Vorgang oder Zustand möglichst
-genau in einem Protokoll als öffentliche Urkunde festzustellen.
-2
-Das Protokoll muss mindestens enthalten:
-a)
-Nennung von Auftraggeberin oder Auftraggeber und Amtsgeschäft;
-b)
-Angabe von Ort und Datum;
-c)
-Beschreibung des Vorganges oder Zustandes.
-3
-Im Übrigen gelten Artikel 35 Absätze 3 und 4.
+<sup>2</sup> Nach der Vereidigung übergibt die Präsidentin oder der Präsident der Notariatskommission Patentierungsbeschluss, Stempel und Siegel. \*
 
-11
+<sup>3</sup> Die Notariatskommission führt periodische Ausbildungskurse für Regionalnotarinnen und Regionalnotare durch. Der Besuch dieser Kurse ist für alle Regionalnotarinnen und Regionalnotare, welche nicht patentierte Notarinnen oder patentierte Notare sind, obligatorisch. \*
 
-210.300
-Art. 37
-Äussere Form
-1
-Die Parteien können das zu beurkundende Schriftstück der Notariatsperson entweder abgefasst vorlegen oder zur Abfassung übertragen.
-2
-Jede öffentliche Urkunde ist in sauberer Art und mit leicht lesbarer Schrift zu erstellen. Verwendetes Papier und eingesetzter Schreibstoff müssen von guter und
-dauerhafter Qualität sein. Radierungen oder Ausschnitte sind untersagt.
-3
-Dokumente, welche zu integrierenden Bestandteilen einer öffentlichen Urkunde erklärt werden (Pläne, Verzeichnisse, Aufstellungen usw.), sind mit dieser in geeigneter Weise zu verbinden, an ihrem Ende zu datieren, von den Parteien zu visieren sowie mit Unterschrift und Stempel der Notariatsperson zu versehen.
-Art. 38
-Sprache
-1
-Die öffentliche Urkunde ist in jeder Sprache zulässig, welche die Notariatsperson
-ausreichend beherrscht.
-2
-Die Notariatsperson zieht auf Kosten der betreffenden Partei einen zuverlässigen
-Übersetzer bei, wenn die Partei die in der öffentlichen Urkunde verwendete Sprache
-ungenügend versteht oder die Urkunde in einer fremden oder in einer im Kanton
-nicht üblichen Sprache errichtet wird und die Notariatsperson selber nicht ausreichend übersetzen kann.
-3
-Die Übersetzerin oder der Übersetzer hat auf der öffentlichen Urkunde unterschriftlich zu bestätigen, dass die Übersetzungen vollständig und nach bestem Wissen vorgenommen wurden. Für Übersetzerin und Übersetzer gelten die gleichen
-Ausstandsgründe wie für die Notariatspersonen.
-4
-Die Notariatsperson hat die Übersetzerin oder den Übersetzer und die Vornahme
-der Übersetzungen in der Beurkundungsformel festzuhalten.
-Art. 39
-Behinderte Parteien
-1
-Erklärt eine Partei, dass sie weder mit ihrem Namen unterschreiben noch ein Handzeichen setzen könne, hat die Notariatsperson den Grund in der Beurkundungsformel festzuhalten.
-2
-Ist eine Partei taub, muss sie die öffentliche Urkunde selber lesen.
-3
-Ist eine Partei stumm, muss sie auf der öffentlichen Urkunde unterschriftlich bestätigen, dass diese ihrem Willen entspreche.
-4
-Ist eine Person taubstumm, gelten die Absätze 2 und 3 kumulativ.
-5
-Ist eine Partei blind, muss sie vor ihrer Unterzeichnung der Notariatsperson ausdrücklich erklären, dass sie den Inhalt der ihr vorgelesenen öffentlichen Urkunde genau verstanden habe.
-6
-Hat eine Partei mehrere vorerwähnte Behinderungen, muss die Notariatsperson auf
-geeignete Weise vorgehen und bei Bedarf zuverlässige Sachverständige beiziehen.
-Für solche Sachverständige gelten sinngemäss Artikel 38 Absätze 3 und 4.
+###### Art. 18 Beendigung des Amtes
 
-12
+<sup>1</sup> Das Amt der Regionalnotarin oder des Regionalnotars endet: \*
 
-210.300
-Art. 40
-Nichtigkeitsmängel
-1
-Keine öffentliche Urkunde entsteht, wenn:
-a)
-die Notariatsperson für die Beurkundung nicht zuständig ist;
-b)
-die Notariatsperson ihre Ausstandspflicht gemäss Artikel 22 Absatz 1 Litera a
-bis c verletzt;
-c)
-die Notariatsperson die beurkundeten Willenserklärungen, Vorgänge oder Zustände nicht selber wahrgenommen hat;
-d)
-eine Partei nicht in vorgeschriebener Weise von ihr Kenntnis erhalten oder ihr
-zugestimmt hat;
-e)
-in der Beurkundungsformel die Ortsangabe, das Datum oder die Unterschrift
-der Notariatsperson fehlt.
-2
-Vorbehalten bleiben bundesrechtliche Vorschriften.
-Art. 41
-Änderungen an Urkunden
-1
-Änderungen, welche die Urkundsparteien während der Beurkundung begehren,
-sind von der Notariatsperson sogleich vorzunehmen, mit ihrem Stempel zu versehen,
-zu datieren und zu unterzeichnen.
-2
-Sind nach durchgeführter Beurkundung registertechnische Angaben aufzunehmen
-oder zu ändern, kann die Notariatsperson ohne Beizug der Parteien nach Absatz 1
-vorgehen.
-3
-Sind nach durchgeführter Beurkundung andere nicht beurkundungspflichtige Angaben aufzunehmen oder zu ändern, bedarf es einer schriftlichen Zustimmungserklärung der betroffenen Partei und deren Mitteilung an alle Urkundsparteien.
+- a) durch Verzicht oder Tod der Inhaberin oder des Inhabers;
+- b) mit Ablauf der Amtsperiode;
+- c) durch Entzug der Notariatsberechtigung in sinngemässer Anwendung von Artikel 15.
 
-8. Verantwortlichkeit
-Art. 42
-Strafrecht
-1
-Die strafrechtliche Verantwortlichkeit der Notariatsperson richtet sich nach den
-Vorschriften des Schweizerischen Strafgesetzbuches6).
-Art. 43
-Schadenersatz
-1
-Für Schäden, die im Rahmen einer notariellen Tätigkeit widerrechtlich verursacht
-worden sind, haftet: *
-1.
-der Kanton bei patentierten Notariatspersonen sowie bei Grundbuchverwalterinnen und Grundbuchverwaltern;
-2. * der Kanton bei Regionalnotarinnen und Regionalnotaren;
-3.
-die Gemeinde bei Gemeindeschreiberinnen und Gemeindeschreibern.
-2
-Im Übrigen richtet sich die vermögensrechtliche Verantwortlichkeit nach den Bestimmungen des kantonalen Staatshaftungsgesetzes. *
-6)
+<sup>2</sup> Das Departement teilt Fälle von Absatz 1 Litera a und b der Notariatskommission schriftlich mit. \*
 
-SR 311.0
+<sup>3</sup> In Fällen von Absatz 1 Litera c teilt die Notariatskommission ihre Einleitungsbeschlüsse und Entscheide der Regierung und der betreffenden Region mit. \*
 
-13
+<sup>4</sup> Bei Beendigung des Amtes sind die Akten der betreffenden Region abzuliefern. \*
 
-210.300
-3
+# 4. Grundbuchverwalterinnen und Grundbuchverwalter
 
-Der Kanton versichert sich gegen Schadenersatzansprüche, die wegen der notariellen Tätigkeit von Notariatspersonen gegen ihn erhoben werden. Die persönliche
-Haftpflicht der Notariatspersonen wird mitversichert. *
-4
-Die Regierung setzt in der Ausführungsverordnung 7) die für alle Notariatspersonen
-massgeblichen Mindestanforderungen für die Versicherung fest.
-Art. 44
-Anzeige
-1
-Jedermann ist berechtigt, der Notariatskommission Amtspflichtverletzungen von
-Notariatspersonen mitzuteilen.
-Art. 45
-Disziplinarische Verantwortlichkeit
-1
-Wer als Notariatsperson schuldhaft Amtspflichten verletzt oder gegen das Ansehen
-des Notariatsstandes verstösst, wird disziplinarisch bestraft.
-Art. 46
-Disziplinarmassnahmen
-1
-Disziplinarmassnahmen sind:
-a)
-Verweis;
-b)
-Busse bis 20 000 Franken;
-c)
-Patententzug oder Amtseinstellung bis vier Jahre;
-d)
-Dauernder Patententzug oder Amtsenthebung.
-2
-Einzelne Disziplinarmassnahmen können miteinander verbunden werden.
-3
-Die Notariatskommission berücksichtigt insbesondere die Schwere der Amtspflichtverletzung und die dadurch begründete Gefährdung sowie das Verschulden
-und die bisherige Amtsführung der Notariatsperson.
-Art. 47
-Verjährung
-1
-Die disziplinarische Verfolgung verjährt ein Jahr, nachdem die Aufsichtsbehörde
-vom beanstandeten Vorfall Kenntnis erlangte.
-2
-Die Frist wird durch jede Untersuchungshandlung der Aufsichtsbehörde unterbrochen.
-3
-Die disziplinarische Verfolgung verjährt in jedem Fall fünf Jahre nach dem beanstandeten Vorfall.
-4
-Stellt die Verletzung der Amtspflicht eine strafbare Handlung dar, gilt die vom
-Strafrecht vorgesehene längere Verjährungsfrist.
+###### Art. 19 Amtsantritt
 
-7)
+<sup>1</sup> Wer als Grundbuchverwalterin oder Grundbuchverwalter die Amtstätigkeit aufnimmt, ist Notariatsperson im Sinne von Artikel 1 Absätze 1 und 2.
 
-14
+<sup>2</sup> Die Grundbuchverwalterin oder der Grundbuchverwalter wird als Notariatsperson von der Grundbuchinspektorin oder vom Grundbuchinspektor vereidigt. Artikel 13 Absatz 1 ist sinngemäss anwendbar.
 
-BR 210.350
+<sup>3</sup> Das Amt für Grundbuch und Handelsregister meldet die Wahl der Notariatskommission.
 
-210.300
-Art. 48
+###### Art. 20 Beendigung des Amtes
 
-Unbefugtes Verwenden des Titels und Ausüben der Notariatstätigkeit
-1
-Wer unbefugterweise den Titel "Notarin" beziehungsweise "Notar" oder "Regionalnotarin" beziehungsweise "Regionalnotar" verwendet oder eine Notariatstätigkeit
-ausübt, wird von der Notariatskommission mit Busse bis 5000 Franken bestraft. *
+<sup>1</sup> Das Amt der Grundbuchverwalterin oder des Grundbuchverwalters als Notariatsperson endet:
 
-9. Schlussbestimmungen
-Art. 49
-Gebühren
-1
-Die Regierung setzt die Gebühren für Amtshandlungen, Inspektionen und Verfügungen fest, die gestützt auf die Notariatsgesetzgebung erbracht oder angeordnet
-werden. Sie betragen im Einzelfall maximal 30 000 Franken, bemessen sich nach
-Aufwand und Schwierigkeit der Sache und sind von den Leistungsempfängerinnen
-oder Leistungsempfängern oder den Betroffenen zu tragen.
-Art. 50
-Ausführungserlasse
-1
-Die Regierung erlässt die notwendigen Ausführungsbestimmungen und auf Antrag
-der Notariatskommission ein Prüfungsreglement.
-Art. 51
+- a) mit dem Ausscheiden aus dem Amt;
+- b) durch den Entzug der Notariatsberechtigung in sinngemässer Anwendung von Artikel 15. Im Übrigen gelten Artikel 18 Absätze 3 und 4 sinngemäss.
 
-Änderung bisherigen Rechts8)
+# 5. Amtspflichten der Notariatsperson
 
-Art. 51a *
-Übergangsbestimmungen
-1
-Mit Aufhebung des Kreisnotariats haben die Kreisnotarinnen und Kreisnotare alle
-aufbewahrungspflichtigen Sachen in Anwesenheit eines Mitgliedes der Notariatskommission bei der betreffenden Region zu hinterlegen.
-2
-Davon kann abgesehen werden, wenn eine Regionalnotarin oder ein Regionalnotar
-alle hinterlegungspflichtigen Sachen zur eigenen Aufbewahrung übernimmt.
-3
-In jedem Fall ist ein Übergabeprotokoll zu erstellen und der Notariatskommission
-auszuhändigen.
-Art. 52
-Referendum, In-Kraft-Treten, Übergangsrecht
-1
-Dieses Gesetz untersteht dem fakultativen Referendum.
-2
-Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens9) dieses Gesetzes.
-3
-Auf hängige Verfahren vor der Notariatskommission ist neues Recht anzuwenden.
-Davon ausgenommen sind Disziplinarverfahren, soweit das alte Recht für die
-Betroffenen günstiger ist.
-8)
-9)
+###### Art. 21 Tätigwerden
 
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Die Referendumsfrist ist am 26. Januar 2005 unbenutzt abgelaufen. Mit RB vom 26. April
-2005 auf den 1. Mai 2005 in Kraft gesetzt.
+<sup>1</sup> Die Notariatsperson hat bei jedem Amtsgeschäft ihre Zuständigkeit zu prüfen. Sie ist verpflichtet, ein in ihre Zuständigkeit fallendes Amtsgeschäft zu übernehmen.
 
-15
+<sup>2</sup> Die Notariatsperson muss ein Amtsgeschäft ablehnen, wenn:
 
-210.300
+- a) ein Ausstandsgrund von Artikel 22 vorliegt;
+- b) ein widerrechtliches, sittenwidriges oder unmögliches Geschäft vorgenommen werden soll.
+
+<sup>3</sup> Die Notariatsperson kann ein Amtsgeschäft ablehnen, wenn:
+
+- a) eine rechtzeitige Ausführung für sie erschwert ist und anderweitig gesichert werden kann;
+- b) ein von ihr verlangter und gerechtfertigter Kostenvorschuss nicht geleistet wird.
+
+###### Art. 22 Ausstand
+
+<sup>1</sup> Die Notariatsperson hat sich der Mitwirkung bei einer öffentlichen Urkunde zu enthalten, wenn sie aktiv oder passiv beteiligt ist, insbesondere wenn:
+
+- a) \* sie selber, ihr Ehegatte, ihre Ehegattin, ihr eingetragener Partner, ihre eingetragene Partnerin oder eine Person, mit der sie eine faktische Lebensgemeinschaft führt, ihre Verwandten in gerader Linie, ihre Geschwister oder Ehegatten und eingetragene Partner oder Partnerinnen dieser Personen direkt oder als Vertreterin oder Vertreter beteiligt sind oder wenn eine Verfügung zu ihren oder deren Gunsten getroffen wird;
+- b) eine Kollektiv- oder Kommanditgesellschaft, welcher sie als Mitglied angehört, beteiligt ist oder wenn eine Verfügung zu ihren Gunsten getroffen wird;
+- c) eine Körperschaft oder Anstalt des privaten oder öffentlichen Rechts, deren Organen sie angehört, beteiligt ist;
+- d) sie mit einer Partei verfeindet ist oder sonstwie wegen eines Mitgliedschafts- oder Abhängigkeitsverhältnisses interessiert ist;
+- e) andere Umstände vorliegen, die ein mittelbares oder unmittelbares Interesse der Notariatsperson am Beurkundungsgeschäft begründen oder eine objektive Amtsführung nicht mehr gewährleisten.
+
+<sup>2</sup> Für die Anrufung oder Bestreitung eines Ausstandsgrundes gelten sinngemäss die Verfahrensbestimmungen des Gerichtsorganisationsgesetzes[^7]. \*
+
+###### Art. 23 Unmittelbarkeit
+
+<sup>1</sup> Die Notariatsperson darf nur Tatsachen oder Vorgänge festhalten, welche sie selber wahrgenommen hat. Sie muss Beglaubigungsformeln und öffentliche Urkunden gemäss ihren Wahrnehmungen unmissverständlich abfassen.
+
+<sup>2</sup> Die Notariatsperson kann den Wechsel- oder Checkprotest durch eine Hilfskraft entgegennehmen lassen.
+
+###### Art. 24 Sorgfalt, Interessenwahrung und Rechtsbelehrung
+
+<sup>1</sup> Die Notariatsperson hat ihre Amtsgeschäfte sorgfältig vorzubereiten und auszuführen. Sie darf zu keinen Vorgängen Hand bieten, welche mit Recht oder guter Sitte nicht vereinbar sind.
+
+<sup>2</sup> Sie hat die Interessen der Beteiligten gleichmässig und objektiv zu wahren. Sie sorgt für die Einhaltung von Treu und Glauben.
+
+<sup>3</sup> Sie hat die Vorstellungen und Absichten der Beteiligten zu ermitteln, sie über Inhalt und erkennbare Tragweite des Geschäftes zu belehren sowie auf Beseitigung von Widersprüchen oder Unklarheiten hinzuwirken. Sie darf die freie Entscheidung der Beteiligten nicht beeinflussen.
+
+###### Art. 25 Registrierung und Aktenaufbewahrung
+
+<sup>1</sup> Jede Notariatsperson führt Register, in welche fortlaufend alle ihre Beglaubigungen und Beurkundungen einzutragen sind.
+
+<sup>2</sup> Sie muss von jeder öffentlichen Urkunde ein original unterschriebenes Exemplar sowie die dazu gehörenden Beilagen und Belege aufbewahren.
+
+# 6. Beglaubigungen
+
+###### Art. 26 Form der Beglaubigung \*
+
+<sup>1</sup> Die Beglaubigungsformel ist auf demjenigen Dokument anzubringen, welchem sie dient. Die Notariatsperson kann auch ein Beiblatt erstellen und dieses mit dem betreffenden Dokument auf geeignete Weise verbinden.
+
+<sup>2</sup> Die Notariatsperson setzt jeder Beglaubigungsformel Ortsangabe, Datum, ihre Unterschrift und ihre Stempel bei.
+
+<sup>3</sup> Die Beglaubigungsformel ist in jeder Sprache zulässig, welche die Notariatsperson ausreichend beherrscht.
+
+<sup>4</sup> Die Notariatsperson kann nach den Vorgaben des Bundesrechts elektronische Beglaubigungen erstellen. \*
+
+###### Art. 27 Unterschrift, Handzeichen
+
+<sup>1</sup> Mit der Beglaubigung bescheinigt die Notariatsperson, dass eine Unterschrift oder ein Handzeichen von der betreffenden Person in ihrer Gegenwart gesetzt oder anerkannt wird oder dass deren Echtheit für sie auf andere Weise eindeutig gegeben ist.
+
+<sup>2</sup> Die Notariatsperson hält in der Beglaubigungsformel fest, dass die betreffende Person ihr entweder bereits bekannt ist oder ihre Identität nachgewiesen hat.
+
+<sup>3</sup> Beim Handzeichen hält die Notariatsperson in der Beglaubigungsformel auch fest, aus welchem Grund die betreffende Person nicht unterschreiben kann.
+
+###### Art. 28 Kopie, Abschrift, Auszug
+
+<sup>1</sup> Mit der Beglaubigung bescheinigt die Notariatsperson, dass eine Kopie oder eine Abschrift oder eine bestimmte Textstelle den Inhalt eines ihr vorgelegten Dokumentes vollständig und richtig wiedergibt.
+
+<sup>2</sup> Abschrift und Auszug müssen die im vorgelegten Dokument enthaltenen Schreibfehler, Streichungen, Einfügungen und dergleichen wiedergeben.
+
+<sup>3</sup> Die Notariatsperson hält in der Beglaubigungsformel fest, ob das vorgelegte Dokument ein Original ist oder nicht.
+
+###### Art. 29 Datumssicherung
+
+<sup>1</sup> Mit der Beglaubigung bescheinigt die Notariatsperson, wann und durch wen ihr ein Dokument vorgelegt wird.
+
+<sup>2</sup> Im Übrigen gelten Artikel 27 Absatz 2 und Artikel 28 Absatz 3.
+
+# 7. Beurkundungen
+
+###### Art. 30 Stellvertretung einer Partei
+
+<sup>1</sup> Ist Stellvertretung nach Bundesrecht zulässig, muss die Vertreterin oder der Vertreter eine gehörige schriftliche Vollmacht vorlegen. Über die Gültigkeit der Vollmacht entscheidet die Notariatsperson.
+
+<sup>2</sup> Die Notariatsperson hat die Stellvertretung in der Beurkundungsformel festzuhalten und die Vollmacht als Beleg zu nehmen.
+
+###### Art. 31 Grundpfandgläubigerin oder Grundpandgläubiger als Partei
+
+<sup>1</sup> Die Gläubigerin oder der Gläubiger kann bei allen grundpfandrechtlichen Geschäften, welche sie oder ihn nicht verpflichten, vorweg mit einfacher Schriftlichkeit erklären, dass sie oder er dem Inhalt der öffentlichen Urkunde zustimmt.
+
+###### Art. 32 Identität und Wille der Parteien
+
+<sup>1</sup> Die Notariatsperson hat sich über die Identität der erscheinenden Parteien zu vergewissern und das Ergebnis in der Beurkundungsformel festzuhalten.
+
+<sup>2</sup> Hält die Notariatsperson eine Person, welche eine rechtserhebliche Erklärung abgeben soll, als nicht urteilsfähig, hat sie ihre weitere Mitwirkung zu verweigern. Im Zweifelsfall kann sie die Beurkundung vornehmen und in deren Formel einen Vorbehalt zu ihren Wahrnehmungen und Einschätzungen anbringen.
+
+###### Art. 33 Beurkundung von Willenserklärungen 1. Einheit des Aktes, Lesen und Unterzeichnen \*
+
+<sup>1</sup> Während der Beurkundung von Willenserklärungen müssen alle mitwirkenden Personen anwesend sein. Das Verfahren ist ohne wesentliche Unterbrechung durchzuführen. \*
+
+<sup>2</sup> Die mitwirkenden Personen müssen die öffentliche Urkunde entweder selber lesen oder sich von der Notariatsperson vorlesen lassen, hierauf ausdrücklich genehmigen und dann eigenhändig unterzeichnen. \*
+
+<sup>3</sup> Vorbehalten bleiben besondere Beurkundungsformen nach Bundesrecht und nach anderen Bestimmungen dieses Gesetzes.
+
+###### Art. 34 2. Beurkundungsformel \*
+
+<sup>1</sup> Die Beurkundungsformel besteht darin, dass die Notariatsperson am Schluss der öffentlichen Urkunde förmlich bestätigt, diese sei den Parteien zur Kenntnis gebracht worden, enthalte den der Notariatsperson mitgeteilten Willen der Parteien und sei von diesen unterzeichnet worden. Die Notariatsperson setzt dieser Bestätigung die Ortsangabe, das Datum, ihre Unterschrift und ihren Stempel bei. \*
+
+<sup>2</sup> … \*
+
+###### Art. 35 Sachbeurkundung 1. Beurkundung von Beschlüssen von Versammlungen oder Sitzungen \*
+
+<sup>1</sup> Die Notariatsperson beurkundet Beschlüsse von Versammlungen oder Sitzungen, indem sie ein Protokoll als öffentliche Urkunde erstellt. Sie hat an den beurkundeten Versammlungen oder Sitzungen teilzunehmen. \*
+
+<sup>1bis</sup> Auf schriftlichem Weg oder unter Verwendung elektronischer Mittel gefasste Beschlüsse von Versammlungen oder Sitzungen kann die Notariatsperson beurkunden, wenn ihre Teilnahme sichergestellt ist und das Bundesrecht diese Form der Beschlussfassung zulässt. \*
+
+<sup>2</sup> Das Protokoll muss mindestens die von Bundesrechts wegen erforderlichen Angaben sowie die Feststellungen der oder des Vorsitzenden über Einberufung, Teilnahme und Beschlussfähigkeit sowie allfällige Einwendungen gegen die Durchführung enthalten. \*
+
+- a) \*…
+- b) \*…
+- c) \*…
+- d) \*…
+
+<sup>3</sup> Die Notariatsperson setzt diesem Protokoll Ortsangabe, Datum, ihre Unterschrift und ihren Stempel bei.
+
+<sup>4</sup> Sie ist berechtigt, die öffentliche Urkunde erst nach der Versammlung oder Sitzung zu erstellen und zu unterzeichnen.
+
+###### Art. 36 2. Andere Sachbeurkundungen \*
+
+<sup>1</sup> Die Notariatsperson hat den zu beurkundenden Vorgang oder Zustand möglichst genau in einem Protokoll als öffentliche Urkunde festzustellen.
+
+<sup>2</sup> Das Protokoll muss mindestens enthalten:
+
+- a) Nennung von Auftraggeberin oder Auftraggeber und Amtsgeschäft;
+- b) Angabe von Ort und Datum;
+- c) Beschreibung des Vorganges oder Zustandes.
+
+<sup>3</sup> Im Übrigen gelten Artikel 35 Absätze 3 und 4.
+
+###### Art. 37 Äussere Form
+
+<sup>1</sup> Die Parteien können das zu beurkundende Schriftstück der Notariatsperson entweder abgefasst vorlegen oder zur Abfassung übertragen.
+
+<sup>2</sup> Jede öffentliche Urkunde ist in sauberer Art und mit leicht lesbarer Schrift zu erstellen. Verwendetes Papier und eingesetzter Schreibstoff müssen von guter und dauerhafter Qualität sein. Radierungen oder Ausschnitte sind untersagt.
+
+<sup>3</sup> Dokumente, welche zu integrierenden Bestandteilen einer öffentlichen Urkunde erklärt werden (Pläne, Verzeichnisse, Aufstellungen usw.), sind mit dieser in geeigneter Weise zu verbinden, an ihrem Ende zu datieren, von den Parteien zu visieren sowie mit Unterschrift und Stempel der Notariatsperson zu versehen.
+
+###### Art. 38 Sprache
+
+<sup>1</sup> Die öffentliche Urkunde ist in jeder Sprache zulässig, welche die Notariatsperson ausreichend beherrscht.
+
+<sup>2</sup> Die Notariatsperson zieht auf Kosten der betreffenden Partei einen zuverlässigen Übersetzer bei, wenn die Partei die in der öffentlichen Urkunde verwendete Sprache ungenügend versteht oder die Urkunde in einer fremden oder in einer im Kanton nicht üblichen Sprache errichtet wird und die Notariatsperson selber nicht ausreichend übersetzen kann.
+
+<sup>3</sup> Die Übersetzerin oder der Übersetzer hat auf der öffentlichen Urkunde unterschriftlich zu bestätigen, dass die Übersetzungen vollständig und nach bestem Wissen vorgenommen wurden. Für Übersetzerin und Übersetzer gelten die gleichen Ausstandsgründe wie für die Notariatspersonen.
+
+<sup>4</sup> Die Notariatsperson hat die Übersetzerin oder den Übersetzer und die Vornahme der Übersetzungen in der Beurkundungsformel festzuhalten.
+
+###### Art. 39 Behinderte Parteien
+
+<sup>1</sup> Erklärt eine Partei, dass sie weder mit ihrem Namen unterschreiben noch ein Handzeichen setzen könne, hat die Notariatsperson den Grund in der Beurkundungsformel festzuhalten.
+
+<sup>2</sup> Ist eine Partei taub, muss sie die öffentliche Urkunde selber lesen.
+
+<sup>3</sup> Ist eine Partei stumm, muss sie auf der öffentlichen Urkunde unterschriftlich bestätigen, dass diese ihrem Willen entspreche.
+
+<sup>4</sup> Ist eine Person taubstumm, gelten die Absätze 2 und 3 kumulativ.
+
+<sup>5</sup> Ist eine Partei blind, muss sie vor ihrer Unterzeichnung der Notariatsperson ausdrücklich erklären, dass sie den Inhalt der ihr vorgelesenen öffentlichen Urkunde genau verstanden habe.
+
+<sup>6</sup> Hat eine Partei mehrere vorerwähnte Behinderungen, muss die Notariatsperson auf geeignete Weise vorgehen und bei Bedarf zuverlässige Sachverständige beiziehen. Für solche Sachverständige gelten sinngemäss Artikel 38 Absätze 3 und 4.
+
+###### Art. 40 Nichtigkeitsmängel
+
+<sup>1</sup> Keine öffentliche Urkunde entsteht, wenn:
+
+- a) die Notariatsperson für die Beurkundung nicht zuständig ist;
+- b) die Notariatsperson ihre Ausstandspflicht gemäss Artikel 22 Absatz 1 Litera a bis c verletzt;
+- c) die Notariatsperson die beurkundeten Willenserklärungen, Vorgänge oder Zustände nicht selber wahrgenommen hat;
+- d) eine Partei nicht in vorgeschriebener Weise von ihr Kenntnis erhalten oder ihr zugestimmt hat;
+- e) in der Beurkundungsformel die Ortsangabe, das Datum oder die Unterschrift der Notariatsperson fehlt.
+
+<sup>2</sup> Vorbehalten bleiben bundesrechtliche Vorschriften.
+
+###### Art. 41 Änderungen an Urkunden
+
+<sup>1</sup> Änderungen, welche die Urkundsparteien während der Beurkundung begehren, sind von der Notariatsperson sogleich vorzunehmen, mit ihrem Stempel zu versehen, zu datieren und zu unterzeichnen.
+
+<sup>2</sup> Sind nach durchgeführter Beurkundung registertechnische Angaben aufzunehmen oder zu ändern, kann die Notariatsperson ohne Beizug der Parteien nach Absatz 1 vorgehen.
+
+<sup>3</sup> Sind nach durchgeführter Beurkundung andere nicht beurkundungspflichtige Angaben aufzunehmen oder zu ändern, bedarf es einer schriftlichen Zustimmungserklärung der betroffenen Partei und deren Mitteilung an alle Urkundsparteien.
+
+# 8. Verantwortlichkeit
+
+###### Art. 42 Strafrecht
+
+<sup>1</sup> Die strafrechtliche Verantwortlichkeit der Notariatsperson richtet sich nach den Vorschriften des Schweizerischen Strafgesetzbuches[^8].
+
+###### Art. 43 Schadenersatz
+
+<sup>1</sup> Für Schäden, die im Rahmen einer notariellen Tätigkeit widerrechtlich verursacht worden sind, haftet: \*
+
+- 1. der Kanton bei patentierten Notariatspersonen sowie bei Grundbuchverwalterinnen und Grundbuchverwaltern;
+- 2. \* der Kanton bei Regionalnotarinnen und Regionalnotaren;
+- 3. die Gemeinde bei Gemeindeschreiberinnen und Gemeindeschreibern.
+
+<sup>2</sup> Im Übrigen richtet sich die vermögensrechtliche Verantwortlichkeit nach den Bestimmungen des kantonalen Staatshaftungsgesetzes. \*
+
+<sup>3</sup> Der Kanton versichert sich gegen Schadenersatzansprüche, die wegen der notariellen Tätigkeit von Notariatspersonen gegen ihn erhoben werden. Die persönliche Haftpflicht der Notariatspersonen wird mitversichert. \*
+
+<sup>4</sup> Die Regierung setzt in der Ausführungsverordnung[^9] die für alle Notariatspersonen massgeblichen Mindestanforderungen für die Versicherung fest.
+
+###### Art. 44 Anzeige
+
+<sup>1</sup> Jedermann ist berechtigt, der Notariatskommission Amtspflichtverletzungen von Notariatspersonen mitzuteilen.
+
+###### Art. 45 Disziplinarische Verantwortlichkeit
+
+<sup>1</sup> Wer als Notariatsperson schuldhaft Amtspflichten verletzt oder gegen das Ansehen des Notariatsstandes verstösst, wird disziplinarisch bestraft.
+
+###### Art. 46 Disziplinarmassnahmen
+
+<sup>1</sup> Disziplinarmassnahmen sind:
+
+- a) Verweis;
+- b) Busse bis 20 000 Franken;
+- c) Patententzug oder Amtseinstellung bis vier Jahre;
+- d) Dauernder Patententzug oder Amtsenthebung.
+
+<sup>2</sup> Einzelne Disziplinarmassnahmen können miteinander verbunden werden.
+
+<sup>3</sup> Die Notariatskommission berücksichtigt insbesondere die Schwere der Amtspflichtverletzung und die dadurch begründete Gefährdung sowie das Verschulden und die bisherige Amtsführung der Notariatsperson.
+
+###### Art. 47 Verjährung
+
+<sup>1</sup> Die disziplinarische Verfolgung verjährt ein Jahr, nachdem die Aufsichtsbehörde vom beanstandeten Vorfall Kenntnis erlangte.
+
+<sup>2</sup> Die Frist wird durch jede Untersuchungshandlung der Aufsichtsbehörde unterbrochen.
+
+<sup>3</sup> Die disziplinarische Verfolgung verjährt in jedem Fall fünf Jahre nach dem beanstandeten Vorfall.
+
+<sup>4</sup> Stellt die Verletzung der Amtspflicht eine strafbare Handlung dar, gilt die vom Strafrecht vorgesehene längere Verjährungsfrist.
+
+###### Art. 48 Unbefugtes Verwenden des Titels und Ausüben der Notariatstätigkeit
+
+<sup>1</sup> Wer unbefugterweise den Titel "Notarin" beziehungsweise "Notar" oder "Regionalnotarin" beziehungsweise "Regionalnotar" verwendet oder eine Notariatstätigkeit ausübt, wird von der Notariatskommission mit Busse bis 5000 Franken bestraft. \*
+
+# 9. Schlussbestimmungen
+
+###### Art. 49 Gebühren
+
+<sup>1</sup> Die Regierung setzt die Gebühren für Amtshandlungen, Inspektionen und Verfügungen fest, die gestützt auf die Notariatsgesetzgebung erbracht oder angeordnet werden. Sie betragen im Einzelfall maximal 30 000 Franken, bemessen sich nach Aufwand und Schwierigkeit der Sache und sind von den Leistungsempfängerinnen oder Leistungsempfängern oder den Betroffenen zu tragen.
+
+###### Art. 50 Ausführungserlasse
+
+<sup>1</sup> Die Regierung erlässt die notwendigen Ausführungsbestimmungen und auf Antrag der Notariatskommission eine Verordnung über die Notariatsprüfung. \*
+
+###### Art. 51 Änderung bisherigen Rechts[^10]
+
+###### Art. 51a \* Übergangsbestimmungen
+
+<sup>1</sup> Mit Aufhebung des Kreisnotariats haben die Kreisnotarinnen und Kreisnotare alle aufbewahrungspflichtigen Sachen in Anwesenheit eines Mitgliedes der Notariatskommission bei der betreffenden Region zu hinterlegen.
+
+<sup>2</sup> Davon kann abgesehen werden, wenn eine Regionalnotarin oder ein Regionalnotar alle hinterlegungspflichtigen Sachen zur eigenen Aufbewahrung übernimmt.
+
+<sup>3</sup> In jedem Fall ist ein Übergabeprotokoll zu erstellen und der Notariatskommission auszuhändigen.
+
+<sup>4</sup> Die neuen finanzaufsichtsrechtlichen Regelungen gelten vom ersten Rechnungsjahr an, das nach dem Inkrafttreten der Änderung dieses Gesetzes beginnt. \*
+
+###### Art. 52 Referendum, In-Kraft-Treten, Übergangsrecht
+
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
+
+<sup>2</sup> Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens[^11] dieses Gesetzes.
+
+<sup>3</sup> Auf hängige Verfahren vor der Notariatskommission ist neues Recht anzuwenden. Davon ausgenommen sind Disziplinarverfahren, soweit das alte Recht für die Betroffenen günstiger ist.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-18.10.2004
-31.08.2006
-31.08.2006
-05.12.2006
-05.12.2006
-05.12.2006
-06.12.2006
-06.12.2006
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-02.02.2016
-02.02.2016
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
 
-16
-
-Inkrafttreten
-01.01.2005
-01.01.2007
-01.01.2008
-01.05.2007
-01.05.2007
-01.05.2007
-01.04.2007
-01.04.2007
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2017
-01.01.2017
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-
-Element
-Erlass
-Art. 9
-Art. 22 Abs. 2
-Art. 43 Abs. 1
-Art. 43 Abs. 2
-Art. 43 Abs. 3
-Art. 2 Abs. 3
-Art. 22 Abs. 1, a)
-Art. 1 Abs. 1
-Art. 1 Abs. 1, b)
-Art. 1 Abs. 2
-Art. 2 Abs. 2
-Art. 3 Abs. 2
-Art. 4 Abs. 2
-Art. 4 Abs. 2, a)
-Art. 8 Abs. 1, a)
-Titel 3.
-Art. 16
-Art. 16 Abs. 1
-Art. 16 Abs. 2
-Art. 16 Abs. 3
-Art. 16 Abs. 4
-Art. 16a
-Art. 16b
-Art. 17 Abs. 1
-Art. 17 Abs. 2
-Art. 17 Abs. 3
-Art. 18 Abs. 1
-Art. 18 Abs. 2
-Art. 18 Abs. 3
-Art. 18 Abs. 4
-Art. 43 Abs. 1, 2.
-Art. 43 Abs. 3
-Art. 48 Abs. 1
-Art. 51a
-Erlasstitel
-Art. 4 Abs. 2, c)
-Art. 5 Abs. 2, h)
-Art. 5 Abs. 2, i)
-Art. 9 Abs. 1
-Art. 9 Abs. 3
-Art. 10 Abs. 4
-Art. 10 Abs. 5
-Art. 26
-Art. 26 Abs. 4
-Art. 33
-Art. 33 Abs. 1
-Art. 33 Abs. 2
-Art. 34
-Art. 34 Abs. 1
-Art. 34 Abs. 2
-Art. 35
-Art. 35 Abs. 1
-Art. 35 Abs. 1bis
-Art. 35 Abs. 2
-Art. 35 Abs. 2, a)
-Art. 35 Abs. 2, b)
-Art. 35 Abs. 2, c)
-Art. 35 Abs. 2, d)
-Art. 36
-
-Änderung
-Erstfassung
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-
-AGS Fundstelle
-2006, 3312
-2006, 4572
-2006, 4885
-2006, 4885
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2016-001
-2016-001
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-
-210.300
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 18.10.2004 | 01.01.2005 | Erlass | Erstfassung | - |
+| 31.08.2006 | 01.01.2007 | Art. 9 | totalrevidiert | 2006, 3312 |
+| 31.08.2006 | 01.01.2008 | Art. 22 Abs. 2 | geändert | 2006, 4572 |
+| 05.12.2006 | 01.05.2007 | Art. 43 Abs. 1 | geändert | - |
+| 05.12.2006 | 01.05.2007 | Art. 43 Abs. 2 | geändert | - |
+| 05.12.2006 | 01.05.2007 | Art. 43 Abs. 3 | geändert | - |
+| 06.12.2006 | 01.04.2007 | Art. 2 Abs. 3 | geändert | 2006, 4885 |
+| 06.12.2006 | 01.04.2007 | Art. 22 Abs. 1, a) | geändert | 2006, 4885 |
+| 13.01.2015 | 01.01.2016 | Art. 1 Abs. 1 | geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 1 Abs. 1, b) | geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 1 Abs. 2 | geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 2 Abs. 2 | geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 3 Abs. 2 | geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 4 Abs. 2 | geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 4 Abs. 2, a) | geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 8 Abs. 1, a) | geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Titel 3. | geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 16 | Titel geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 16 Abs. 1 | geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 16 Abs. 2 | geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 16 Abs. 3 | geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 16 Abs. 4 | eingefügt | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 16a | eingefügt | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 16b | eingefügt | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 17 Abs. 1 | geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 17 Abs. 2 | geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 17 Abs. 3 | geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 18 Abs. 1 | geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 18 Abs. 2 | geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 18 Abs. 3 | geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 18 Abs. 4 | geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 43 Abs. 1, 2. | geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 43 Abs. 3 | geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 48 Abs. 1 | geändert | 2015-006 |
+| 13.01.2015 | 01.01.2016 | Art. 51a | eingefügt | 2015-006 |
+| 02.02.2016 | 01.01.2017 | Erlasstitel | geändert | 2016-001 |
+| 02.02.2016 | 01.01.2017 | Art. 4 Abs. 2, c) | geändert | 2016-001 |
+| 14.06.2022 | 01.01.2025 | Art. 4 Abs. 1 | geändert | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 4 Abs. 2 | geändert | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 4 Abs. 2, a) | geändert | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 4 Abs. 2, b) | geändert | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 4 Abs. 2, c) | geändert | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 4 Abs. 3 | geändert | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 4 Abs. 3<sup>bis</sup> | eingefügt | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 4 Abs. 4 | geändert | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 5 Abs. 2, h) | geändert | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 5 Abs. 2, i) | eingefügt | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 5 Abs. 3 | aufgehoben | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 5a | eingefügt | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 6 Abs. 5 | eingefügt | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 9 Abs. 1 | geändert | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 9 Abs. 2 | geändert | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 9 Abs. 3 | eingefügt | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 10 Abs. 4 | eingefügt | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 10 Abs. 5 | eingefügt | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 26 | Titel geändert | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 26 Abs. 4 | eingefügt | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 33 | Titel geändert | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 33 Abs. 1 | geändert | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 33 Abs. 2 | geändert | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 34 | Titel geändert | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 34 Abs. 1 | geändert | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 34 Abs. 2 | aufgehoben | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 35 | Titel geändert | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 35 Abs. 1 | geändert | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 35 Abs. 1<sup>bis</sup> | eingefügt | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 35 Abs. 2 | geändert | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 35 Abs. 2, a) | aufgehoben | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 35 Abs. 2, b) | aufgehoben | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 35 Abs. 2, c) | aufgehoben | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 35 Abs. 2, d) | aufgehoben | 2023-008 |
+| 14.06.2022 | 01.04.2023 | Art. 36 | Titel geändert | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 50 Abs. 1 | geändert | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 51a Abs. 4 | eingefügt | 2023-008 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Erlasstitel
-Art. 1 Abs. 1
-Art. 1 Abs. 1, b)
-Art. 1 Abs. 2
-Art. 2 Abs. 2
-Art. 2 Abs. 3
-Art. 3 Abs. 2
-Art. 4 Abs. 2
-Art. 4 Abs. 2, a)
-Art. 4 Abs. 2, c)
-Art. 5 Abs. 2, h)
-Art. 5 Abs. 2, i)
-Art. 8 Abs. 1, a)
-Art. 9
-Art. 9 Abs. 1
-Art. 9 Abs. 3
-Art. 10 Abs. 4
-Art. 10 Abs. 5
-Titel 3.
-Art. 16
-Art. 16 Abs. 1
-Art. 16 Abs. 2
-Art. 16 Abs. 3
-Art. 16 Abs. 4
-Art. 16a
-Art. 16b
-Art. 17 Abs. 1
-Art. 17 Abs. 2
-Art. 17 Abs. 3
-Art. 18 Abs. 1
-Art. 18 Abs. 2
-Art. 18 Abs. 3
-Art. 18 Abs. 4
-Art. 22 Abs. 1, a)
-Art. 22 Abs. 2
-Art. 26
-Art. 26 Abs. 4
-Art. 33
-Art. 33 Abs. 1
-Art. 33 Abs. 2
-Art. 34
-Art. 34 Abs. 1
-Art. 34 Abs. 2
-Art. 35
-Art. 35 Abs. 1
-Art. 35 Abs. 1bis
-Art. 35 Abs. 2
-Art. 35 Abs. 2, a)
-Art. 35 Abs. 2, b)
-Art. 35 Abs. 2, c)
-Art. 35 Abs. 2, d)
-Art. 36
-Art. 43 Abs. 1
-Art. 43 Abs. 1, 2.
-Art. 43 Abs. 2
-Art. 43 Abs. 3
-Art. 43 Abs. 3
-Art. 48 Abs. 1
-Art. 51a
 
-Beschluss
-18.10.2004
-02.02.2016
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-06.12.2006
-13.01.2015
-13.01.2015
-13.01.2015
-02.02.2016
-14.06.2022
-14.06.2022
-13.01.2015
-31.08.2006
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-06.12.2006
-31.08.2006
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
-05.12.2006
-13.01.2015
-05.12.2006
-05.12.2006
-13.01.2015
-13.01.2015
-13.01.2015
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.10.2004 | 01.01.2005 | Erstfassung | - |
+| Erlasstitel | 02.02.2016 | 01.01.2017 | geändert | 2016-001 |
+| Art. 1 Abs. 1 | 13.01.2015 | 01.01.2016 | geändert | 2015-006 |
+| Art. 1 Abs. 1, b) | 13.01.2015 | 01.01.2016 | geändert | 2015-006 |
+| Art. 1 Abs. 2 | 13.01.2015 | 01.01.2016 | geändert | 2015-006 |
+| Art. 2 Abs. 2 | 13.01.2015 | 01.01.2016 | geändert | 2015-006 |
+| Art. 2 Abs. 3 | 06.12.2006 | 01.04.2007 | geändert | 2006, 4885 |
+| Art. 3 Abs. 2 | 13.01.2015 | 01.01.2016 | geändert | 2015-006 |
+| Art. 4 Abs. 1 | 14.06.2022 | 01.01.2025 | geändert | 2023-008 |
+| Art. 4 Abs. 2 | 13.01.2015 | 01.01.2016 | geändert | 2015-006 |
+| Art. 4 Abs. 2 | 14.06.2022 | 01.01.2025 | geändert | 2023-008 |
+| Art. 4 Abs. 2, a) | 13.01.2015 | 01.01.2016 | geändert | 2015-006 |
+| Art. 4 Abs. 2, a) | 14.06.2022 | 01.01.2025 | geändert | 2023-008 |
+| Art. 4 Abs. 2, b) | 14.06.2022 | 01.01.2025 | geändert | 2023-008 |
+| Art. 4 Abs. 2, c) | 02.02.2016 | 01.01.2017 | geändert | 2016-001 |
+| Art. 4 Abs. 2, c) | 14.06.2022 | 01.01.2025 | geändert | 2023-008 |
+| Art. 4 Abs. 3 | 14.06.2022 | 01.01.2025 | geändert | 2023-008 |
+| Art. 4 Abs. 3<sup>bis</sup> | 14.06.2022 | 01.01.2025 | eingefügt | 2023-008 |
+| Art. 4 Abs. 4 | 14.06.2022 | 01.01.2025 | geändert | 2023-008 |
+| Art. 5 Abs. 2, h) | 14.06.2022 | 01.04.2023 | geändert | 2023-008 |
+| Art. 5 Abs. 2, i) | 14.06.2022 | 01.04.2023 | eingefügt | 2023-008 |
+| Art. 5 Abs. 3 | 14.06.2022 | 01.01.2025 | aufgehoben | 2023-008 |
+| Art. 5a | 14.06.2022 | 01.01.2025 | eingefügt | 2023-008 |
+| Art. 6 Abs. 5 | 14.06.2022 | 01.01.2025 | eingefügt | 2023-008 |
+| Art. 8 Abs. 1, a) | 13.01.2015 | 01.01.2016 | geändert | 2015-006 |
+| Art. 9 | 31.08.2006 | 01.01.2007 | totalrevidiert | 2006, 3312 |
+| Art. 9 Abs. 1 | 14.06.2022 | 01.04.2023 | geändert | 2023-008 |
+| Art. 9 Abs. 2 | 14.06.2022 | 01.01.2025 | geändert | 2023-008 |
+| Art. 9 Abs. 3 | 14.06.2022 | 01.04.2023 | eingefügt | 2023-008 |
+| Art. 10 Abs. 4 | 14.06.2022 | 01.04.2023 | eingefügt | 2023-008 |
+| Art. 10 Abs. 5 | 14.06.2022 | 01.04.2023 | eingefügt | 2023-008 |
+| Titel 3. | 13.01.2015 | 01.01.2016 | geändert | 2015-006 |
+| Art. 16 | 13.01.2015 | 01.01.2016 | Titel geändert | 2015-006 |
+| Art. 16 Abs. 1 | 13.01.2015 | 01.01.2016 | geändert | 2015-006 |
+| Art. 16 Abs. 2 | 13.01.2015 | 01.01.2016 | geändert | 2015-006 |
+| Art. 16 Abs. 3 | 13.01.2015 | 01.01.2016 | geändert | 2015-006 |
+| Art. 16 Abs. 4 | 13.01.2015 | 01.01.2016 | eingefügt | 2015-006 |
+| Art. 16a | 13.01.2015 | 01.01.2016 | eingefügt | 2015-006 |
+| Art. 16b | 13.01.2015 | 01.01.2016 | eingefügt | 2015-006 |
+| Art. 17 Abs. 1 | 13.01.2015 | 01.01.2016 | geändert | 2015-006 |
+| Art. 17 Abs. 2 | 13.01.2015 | 01.01.2016 | geändert | 2015-006 |
+| Art. 17 Abs. 3 | 13.01.2015 | 01.01.2016 | geändert | 2015-006 |
+| Art. 18 Abs. 1 | 13.01.2015 | 01.01.2016 | geändert | 2015-006 |
+| Art. 18 Abs. 2 | 13.01.2015 | 01.01.2016 | geändert | 2015-006 |
+| Art. 18 Abs. 3 | 13.01.2015 | 01.01.2016 | geändert | 2015-006 |
+| Art. 18 Abs. 4 | 13.01.2015 | 01.01.2016 | geändert | 2015-006 |
+| Art. 22 Abs. 1, a) | 06.12.2006 | 01.04.2007 | geändert | 2006, 4885 |
+| Art. 22 Abs. 2 | 31.08.2006 | 01.01.2008 | geändert | 2006, 4572 |
+| Art. 26 | 14.06.2022 | 01.04.2023 | Titel geändert | 2023-008 |
+| Art. 26 Abs. 4 | 14.06.2022 | 01.04.2023 | eingefügt | 2023-008 |
+| Art. 33 | 14.06.2022 | 01.04.2023 | Titel geändert | 2023-008 |
+| Art. 33 Abs. 1 | 14.06.2022 | 01.04.2023 | geändert | 2023-008 |
+| Art. 33 Abs. 2 | 14.06.2022 | 01.04.2023 | geändert | 2023-008 |
+| Art. 34 | 14.06.2022 | 01.04.2023 | Titel geändert | 2023-008 |
+| Art. 34 Abs. 1 | 14.06.2022 | 01.04.2023 | geändert | 2023-008 |
+| Art. 34 Abs. 2 | 14.06.2022 | 01.04.2023 | aufgehoben | 2023-008 |
+| Art. 35 | 14.06.2022 | 01.04.2023 | Titel geändert | 2023-008 |
+| Art. 35 Abs. 1 | 14.06.2022 | 01.04.2023 | geändert | 2023-008 |
+| Art. 35 Abs. 1<sup>bis</sup> | 14.06.2022 | 01.04.2023 | eingefügt | 2023-008 |
+| Art. 35 Abs. 2 | 14.06.2022 | 01.04.2023 | geändert | 2023-008 |
+| Art. 35 Abs. 2, a) | 14.06.2022 | 01.04.2023 | aufgehoben | 2023-008 |
+| Art. 35 Abs. 2, b) | 14.06.2022 | 01.04.2023 | aufgehoben | 2023-008 |
+| Art. 35 Abs. 2, c) | 14.06.2022 | 01.04.2023 | aufgehoben | 2023-008 |
+| Art. 35 Abs. 2, d) | 14.06.2022 | 01.04.2023 | aufgehoben | 2023-008 |
+| Art. 36 | 14.06.2022 | 01.04.2023 | Titel geändert | 2023-008 |
+| Art. 43 Abs. 1 | 05.12.2006 | 01.05.2007 | geändert | - |
+| Art. 43 Abs. 1, 2. | 13.01.2015 | 01.01.2016 | geändert | 2015-006 |
+| Art. 43 Abs. 2 | 05.12.2006 | 01.05.2007 | geändert | - |
+| Art. 43 Abs. 3 | 05.12.2006 | 01.05.2007 | geändert | - |
+| Art. 43 Abs. 3 | 13.01.2015 | 01.01.2016 | geändert | 2015-006 |
+| Art. 48 Abs. 1 | 13.01.2015 | 01.01.2016 | geändert | 2015-006 |
+| Art. 50 Abs. 1 | 14.06.2022 | 01.01.2025 | geändert | 2023-008 |
+| Art. 51a | 13.01.2015 | 01.01.2016 | eingefügt | 2015-006 |
+| Art. 51a Abs. 4 | 14.06.2022 | 01.01.2025 | eingefügt | 2023-008 |
 
-Inkrafttreten
-01.01.2005
-01.01.2017
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.04.2007
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2017
-01.04.2023
-01.04.2023
-01.01.2016
-01.01.2007
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.04.2007
-01.01.2008
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.05.2007
-01.01.2016
-01.05.2007
-01.05.2007
-01.01.2016
-01.01.2016
-01.01.2016
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-AGS Fundstelle
-2016-001
-2015-006
-2015-006
-2015-006
-2015-006
-2006, 4885
-2015-006
-2015-006
-2015-006
-2016-001
-2023-008
-2023-008
-2015-006
-2006, 3312
-2023-008
-2023-008
-2023-008
-2023-008
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2015-006
-2006, 4885
-2006, 4572
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2023-008
-2015-006
-2015-006
-2015-006
-2015-006
-
-17
-
-210.300
-
-18
+[^1]: BR 110.100
+[^2]: Seite 671
+[^3]: BR 173.000
+[^4]: BR 170.400
+[^5]: BR 370.100
+[^6]: SR 311.0
+[^7]: BR 173.000
+[^8]: SR 311.0
+[^9]: BR 210.350
+[^10]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^11]: Die Referendumsfrist ist am 26. Januar 2005 unbenutzt abgelaufen. Mit RB vom 26. April 2005 auf den 1. Mai 2005 in Kraft gesetzt.
