@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.34"
 title: "Règlement relatif au service de l'accueil du degré secondaire II"
 lang: "fr"
-version: "2024-08-27"
-source: "https://www.lexfind.ch/tolv/245390/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249880/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32013"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.34: Règlement relatif au service de l'accueil du degré secondaire 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 août 2024
+Dernières modifications au 1er janvier 2025
 
 Règlement relatif au service de
 l'accueil du degré secondaire II
@@ -115,7 +115,7 @@ g) l'Institut fédéral des hautes études en formation professionnelle;
 h) la direction générale de l’enseignement obligatoire;
 i) l’office médico-pédagogique;
 j) le service de santé de l'enfance et de la jeunesse;
-k) l’office de l’enfance et de la jeunesse;
+k) l’office cantonal de l’enfance et de la jeunesse;(4)
 l) le service de protection des mineurs.
 
 Chapitre IV
@@ -202,6 +202,7 @@ Modifications :
 2. n.t. : 10
 3. n.t. : rectification selon 7C/1, B 2 05
 (intitulé du règlement, 1 (note), 1, 8/f)
+4. n.t. : 8/k
 
 Date
 d'adoption
@@ -220,5 +221,9 @@ vigueur
 02.09.2020
 21.04.2021
 27.08.2024
+
+18.12.2024
+
+01.01.2025
 
 Source SILGENEVE PUBLIC, 3
