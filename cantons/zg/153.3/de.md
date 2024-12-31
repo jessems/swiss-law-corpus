@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2024-12-20"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/2653/show_as_json"
+version: "2025-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/2657/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Delegationsverordnung
 
 (DelV)
 
-Vom 28. November 2017 (Stand 20. Dezember 2024)
+Vom 28. November 2017 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -94,61 +94,61 @@ beschliesst:
 - 1. Beistandspflicht gegenüber den Gemeinden (§ 35 Abs. 1 des Gesetzes über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz, GG) vom 4. September 1980[^12]);
 - 2. Erlass von Vorschriften über die Jagdprüfung, Abschluss von Vereinbarungen mit anderen Kantonen über die gegenseitige Anerkennung der Jagdprüfungen und Anordnungen von Massnahmen zur Verhütung und Bekämpfung von Wildkrankheiten (§ 6 Abs. 1 und 2 sowie § 26 Abs. 1 des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober 1990[^13]);
 - 3. \* Beschluss über die Genehmigung von vertraglichen Unterschutzstellungen von nicht kantonseigenen Denkmälern sowie die Ausrichtung von kantonalen Beiträgen an die Restaurierung; diese Zuständigkeit betrifft nur Denkmäler, bei denen der erstmalige mutmassliche Kantonsbeitrag an die Restaurierung infolge der Unterschutzstellung den Betrag von Fr. 375'000.– nicht übersteigen wird und die Standortgemeinde damit einverstanden ist (§ 11 Abs. 5 Bst. a und d sowie § 24a Abs. 2 des Gesetzes über Denkmalpflege, Archäologie und Kulturgüterschutz (Denkmalschutzgesetz, DMSG) vom 26. April 1990[^14]);
-- 4. Kantonsbeiträge an bauliche Massnahmen zum Schutz von Menschen oder erheblichen Sachwerten vor Naturereignissen, sofern der Kantonsbeitrag den Betrag von Fr. 200'000.– nicht übersteigt (§ 28 Abs. 1 Bst. d des Einführungsgesetzes zum Bundesgesetz über den Wald (EG Waldgesetz) vom 17. Dezember 1998[^15]);
-- 5. Kantonsbeiträge an den Neubau oder den wesentlichen Ausbau von Waldstrassen, sofern der Kantonsbeitrag den Betrag von Fr. 200'000.– nicht übersteigt (§ 28 Abs. 1 Bst. e des Einführungsgesetzes zum Bundesgesetz über den Wald (EG Waldgesetz) vom 17. Dezember 1998[^16]);
-- 6. Kantonsbeiträge an Massnahmen zur Verbesserung der Bewirtschaftungsstrukturen und an Selbsthilfemassnahmen der Wald- und der Holzwirtschaft, sofern der Kantonsbeitrag den Betrag von Fr. 200'000.– nicht übersteigt (§ 28 Abs. 1 Bst. f des Einführungsgesetzes zum Bundesgesetz über den Wald (EG Waldgesetz) vom 17. Dezember 1998[^17]);
-- 7. Beschränkung der Zahl der Jagdpatente (§ 7 Abs. 1 des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober 1990[^18]);
-- 8. Jagdzeitanpassungen zur Regulierung von Überbeständen (§ 13 Abs. 2 des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober 1990[^19]);
+- 4. \* …
+- 5. \* …
+- 6. \* …
+- 7. Beschränkung der Zahl der Jagdpatente (§ 7 Abs. 1 des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober 1990[^15]);
+- 8. Jagdzeitanpassungen zur Regulierung von Überbeständen (§ 13 Abs. 2 des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober 1990[^16]);
 - 9. Genehmigung von Rechtshandlungen altrechtlicher Fideikommisse. Das Geschäft ist dem Regierungsrat vorzulegen, sofern die Direktion erwägt, das Geschäft ganz oder teilweise nicht zu genehmigen oder die Genehmigung mit Auflagen zu verbinden;
 - 10. \* …
-- 11. \* Tätigkeit als Zentrale Behörde für das Haager Kindesschutzübereinkommen (HKsÜ) vom 19. Oktober 1996[^20], das Haager Erwachsenenschutzübereinkommen (HEsÜ) vom 13. Januar 2000[^21], das Haager Adoptionsübereinkommen (HAÜ) vom 29. Mai 1993[^22], das Bundesgesetz zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen (BG-HAÜ) vom 22. Juni 2001[^23] sowie als Vollzugsbehörde für Rückführungen bei Kindesentführungen (Art. 2 und 12 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen [BG-KKE] vom 21. Dezember 2007[^24]);
-- 12. Beiträge an die ausgewiesenen Aufwändungen von Institutionen, die sich der Förderung geschützter Tierarten im Sinne von Art. 7 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG) vom 20. Juni 1986[^25] widmen, sofern die Beiträge im Einzelfall Fr. 10'000.– und insgesamt pro Jahr Fr. 200'000.– nicht übersteigen (§ 18 Abs. 1 des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober 1990[^26]);
-- 13. Genehmigung von gemeindlichen Einbürgerungsreglementen, sofern diese vorbehaltlos erfolgen können (§ 15 Abs. 2 des Gesetzes betreffend Erwerb und Verlust des Gemeinde- und des Kantonsbürgerrechts (Bürgerrechtsgesetz) vom 3. September 1992[^27]);
-- 14. Entscheid über den Antrag zur Sperrung der Veröffentlichung von Personenangaben im Internet und Vollzug der Sperrung gemäss § 149a Abs. 2 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug (EG ZGB) vom 17. August 1911[^28];
-- 15. Ausrichtung von Bundesbeiträgen, die dem Kanton im Rahmen einer Programmvereinbarung mit dem Bund an die Restaurierung von Denkmälern sowie an archäologische Grabungen und Bauuntersuchungen zur Verfügung gestellt werden. Diese Zuständigkeit betrifft Denkmäler sowie alle archäologischen Grabungen und Bauuntersuchungen, bei denen der mutmassliche Bundesbeitrag an die Restaurierung den Betrag von Fr. 200'000.– nicht übersteigen wird (§ 10 Abs. 2 des Gesetzes über Denkmalpflege, Archäologie und Kulturgüterschutz (Denkmalschutzgesetz) vom 26. April 1990[^29]);
-- 16. \* Ausrichtung von Beiträgen aus einer Programmvereinbarung mit dem Bund betreffend Umsetzung der spezifischen Integrationsförderung im Kanton (KIP); Art. 53 und Art. 58 und die Integrationdes Bundesgesetzes über die Ausländerinnen und Ausländer (Ausländer und Integrationsgesetz, AIG) vom 16. Dezember 2005[^30] sowie Art. 14 der Verordnung über die Integration von Ausländerinnen und Ausländern (VIntA) vom 15. August 2018[^31]. Davon ausgenommen sind die Themenbereiche «Zugang Arbeitsmarkt für Frauen» sowie «Angebot IBA 20+»;
-- 17. \* Ernennung der Grundbuchverwalterin oder des Grundbuchverwalters (§ 6 Abs. 1 des Gesetzes über die öffentliche Beurkundung und die Beglaubigung in Zivilsachen (Beurkundungsgesetz; BeurkG) vom 3. Juni 1946[^32]; § 2 Abs. 1 der Verordnung über die Bereinigung der dinglichen Rechte und die Anlage des Grundbuches vom 29. Juni 1940[^33]);
+- 11. \* Tätigkeit als Zentrale Behörde für das Haager Kindesschutzübereinkommen (HKsÜ) vom 19. Oktober 1996[^17], das Haager Erwachsenenschutzübereinkommen (HEsÜ) vom 13. Januar 2000[^18], das Haager Adoptionsübereinkommen (HAÜ) vom 29. Mai 1993[^19], das Bundesgesetz zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen (BG-HAÜ) vom 22. Juni 2001[^20] sowie als Vollzugsbehörde für Rückführungen bei Kindesentführungen (Art. 2 und 12 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen [BG-KKE] vom 21. Dezember 2007[^21]);
+- 12. Beiträge an die ausgewiesenen Aufwändungen von Institutionen, die sich der Förderung geschützter Tierarten im Sinne von Art. 7 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG) vom 20. Juni 1986[^22] widmen, sofern die Beiträge im Einzelfall Fr. 10'000.– und insgesamt pro Jahr Fr. 200'000.– nicht übersteigen (§ 18 Abs. 1 des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober 1990[^23]);
+- 13. Genehmigung von gemeindlichen Einbürgerungsreglementen, sofern diese vorbehaltlos erfolgen können (§ 15 Abs. 2 des Gesetzes betreffend Erwerb und Verlust des Gemeinde- und des Kantonsbürgerrechts (Bürgerrechtsgesetz) vom 3. September 1992[^24]);
+- 14. Entscheid über den Antrag zur Sperrung der Veröffentlichung von Personenangaben im Internet und Vollzug der Sperrung gemäss § 149a Abs. 2 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug (EG ZGB) vom 17. August 1911[^25];
+- 15. Ausrichtung von Bundesbeiträgen, die dem Kanton im Rahmen einer Programmvereinbarung mit dem Bund an die Restaurierung von Denkmälern sowie an archäologische Grabungen und Bauuntersuchungen zur Verfügung gestellt werden. Diese Zuständigkeit betrifft Denkmäler sowie alle archäologischen Grabungen und Bauuntersuchungen, bei denen der mutmassliche Bundesbeitrag an die Restaurierung den Betrag von Fr. 200'000.– nicht übersteigen wird (§ 10 Abs. 2 des Gesetzes über Denkmalpflege, Archäologie und Kulturgüterschutz (Denkmalschutzgesetz) vom 26. April 1990[^26]);
+- 16. \* Ausrichtung von Beiträgen aus einer Programmvereinbarung mit dem Bund betreffend Umsetzung der spezifischen Integrationsförderung im Kanton (KIP); Art. 53 und Art. 58 und die Integrationdes Bundesgesetzes über die Ausländerinnen und Ausländer (Ausländer und Integrationsgesetz, AIG) vom 16. Dezember 2005[^27] sowie Art. 14 der Verordnung über die Integration von Ausländerinnen und Ausländern (VIntA) vom 15. August 2018[^28]. Davon ausgenommen sind die Themenbereiche «Zugang Arbeitsmarkt für Frauen» sowie «Angebot IBA 20+»;
+- 17. \* Ernennung der Grundbuchverwalterin oder des Grundbuchverwalters (§ 6 Abs. 1 des Gesetzes über die öffentliche Beurkundung und die Beglaubigung in Zivilsachen (Beurkundungsgesetz; BeurkG) vom 3. Juni 1946[^29]; § 2 Abs. 1 der Verordnung über die Bereinigung der dinglichen Rechte und die Anlage des Grundbuches vom 29. Juni 1940[^30]);
 - 18. \* Genehmigung und Unterzeichnung von Programmvereinbarungen mit dem Bund für Verbundaufgaben im Bereich des Katasterwesens;
-- 19. \* Abschluss von Vereinbarungen und Ausrichtung von Beiträgen an sonstige Angebote gemäss § 33 des Gesetzes über Leistungen für Menschen mit Behinderung und Betreuungsbedarf (LBBG) vom 6. Juli 2023[^34] bis zu einer Summe von Fr. 50'000.–.
+- 19. \* Abschluss von Vereinbarungen und Ausrichtung von Beiträgen an sonstige Angebote gemäss § 33 des Gesetzes über Leistungen für Menschen mit Behinderung und Betreuungsbedarf (LBBG) vom 6. Juli 2023[^31] bis zu einer Summe von Fr. 50'000.–.
 
 ###### § 5 Direktion für Bildung und Kultur
 
 <sup>1</sup> Die Direktion für Bildung und Kultur entscheidet über folgende Geschäfte: \*
 
-- 1. Reduktion oder Verzicht auf Schulgeldbeiträge für ausserkantonale Schülerinnen und Schüler in besonderen Fällen (§ 9 Abs. 2 des Gesetzes über die kantonalen Schulen vom 27. September 1990[^35]);
+- 1. Reduktion oder Verzicht auf Schulgeldbeiträge für ausserkantonale Schülerinnen und Schüler in besonderen Fällen (§ 9 Abs. 2 des Gesetzes über die kantonalen Schulen vom 27. September 1990[^32]);
 - 2. \* …
-- 3. Entscheid über Beiträge an Zuger Studierende einer weiterführenden Schule oder einer Fachschule (§ 64 Abs. 2 Bst. l und § 72 Abs. 1 des Schulgesetzes (SchulG) vom 27. September 1990[^36]).
+- 3. Entscheid über Beiträge an Zuger Studierende einer weiterführenden Schule oder einer Fachschule (§ 64 Abs. 2 Bst. l und § 72 Abs. 1 des Schulgesetzes (SchulG) vom 27. September 1990[^33]).
 
 ###### § 6 Volkswirtschaftsdirektion
 
 <sup>1</sup> Die Volkswirtschaftsdirektion entscheidet über folgende Geschäfte: \*
 
-- 1. Anpassung der Mutterschaftsbeiträge an die Preisentwicklung (§ 8 Abs. 1 des Gesetzes über die Ausrichtung kantonaler Mutterschaftsbeiträge vom 1. September 1988[^37]);
-- 2. Änderung von Normalarbeitsverträgen Landwirtschaft und Privathaushalt (§ 5 Abs. 2 Bst. d des Einführungsgesetzes zum Schweizerischen Obligationenrecht (EG OR) vom 28. August 2003[^38] und § 2 Abs. 1 Bst. e des Einführungsgesetzes zu den Bundesgesetzen über die Landwirtschaft, die landwirtschaftliche Pacht und das bäuerliche Bodenrecht (EG Landwirtschaft) vom 29. Juni 2000[^39]);
-- 3. Erlass und Änderung der Schulreglemente der Berufsfachschulen, Brückenangebote, Höheren Fachschulen und Fachhochschulinstitute (§ 2 Abs. 1 Bst. f des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^40]);
-- 4. Genehmigung von Budget und Rechnung des Vereins für Arbeitsmarktmassnahmen (§ 6 Abs. 3 des Einführungsgesetzes zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 29. August 1996[^41]);
-- 5. Genehmigung der Rechnung der Zuger Techniker- und Informatikschule (§ 2 Abs. 1 Bst. f des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^42]);
+- 1. Anpassung der Mutterschaftsbeiträge an die Preisentwicklung (§ 8 Abs. 1 des Gesetzes über die Ausrichtung kantonaler Mutterschaftsbeiträge vom 1. September 1988[^34]);
+- 2. Änderung von Normalarbeitsverträgen Landwirtschaft und Privathaushalt (§ 5 Abs. 2 Bst. d des Einführungsgesetzes zum Schweizerischen Obligationenrecht (EG OR) vom 28. August 2003[^35] und § 2 Abs. 1 Bst. e des Einführungsgesetzes zu den Bundesgesetzen über die Landwirtschaft, die landwirtschaftliche Pacht und das bäuerliche Bodenrecht (EG Landwirtschaft) vom 29. Juni 2000[^36]);
+- 3. Erlass und Änderung der Schulreglemente der Berufsfachschulen, Brückenangebote, Höheren Fachschulen und Fachhochschulinstitute (§ 2 Abs. 1 Bst. f des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^37]);
+- 4. Genehmigung von Budget und Rechnung des Vereins für Arbeitsmarktmassnahmen (§ 6 Abs. 3 des Einführungsgesetzes zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 29. August 1996[^38]);
+- 5. Genehmigung der Rechnung der Zuger Techniker- und Informatikschule (§ 2 Abs. 1 Bst. f des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^39]);
 - 6. \* …
 - 7. \* …
-- 8. Unterzeichnung der Vereinbarungen mit dem Staatssekretariat für Wirtschaft für den Vollzug der Arbeitslosenversicherungsgesetzgebung (§ 24 Abs. 1 des Einführungsgesetzes zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 29. August 1996[^43]);
-- 9. Ausdehnung des Geltungsbereichs des EG Berufsbildung auf Berufe, die der Bundesgesetzgebung nicht unterstellt sind (§ 2 Abs. 1 Bst. c des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^44]);
-- 10. Entscheid über die Angebotsbereiche und die Rahmenbedingungen der vom Kanton geführten oder unterstützten Berufsschulen, Brückenangebote, Höheren Fachschulen und Fachhochschulinstitute (§ 2 Abs. 1 Bst. f des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^45]);
-- 11. Entscheid über die Delegation der Angebotsplanung von Höheren Fachschulen und Fachhochschulinstituten im Kanton Zug an Dritte, soweit keine wesentlichen Zusatzkosten entstehen (§ 2 Abs. 1 Bst. g des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^46]);
-- 12. Vergabe von Leistungsaufträgen aus der beruflichen Grundausbildung, der tertiären Bildung und der berufsorientierten Weiterbildung an private Bildungsanbietende (§ 2 Abs. 1 Bst. h des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^47]);
-- 13. Gewährung von Beiträgen an Lernende für den ausserkantonalen Schulbesuch (§ 2 Abs. 1 Bst. i, zweiter Satzteil des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^48]);
-- 14. Gewährung von Betriebsbeiträgen an Einrichtungen der Berufsbildung bis Fr. 50'000.– pro Jahr (§ 2 Abs. 1 Bst. i, erster Satzteil des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^49]);
-- 15. Abhängigmachung von staatlichen Beiträgen an Weiterbildungsanbietende oder der Zusammenarbeit mit diesen von einer Akkreditierung bzw. Zertifizierung (§ 2 Abs. 1 Bst. j des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^50]);
-- 16. Genehmigung der Statuten von Bodenverbesserungsgenossenschaften und Regelung des Verfahrens von Bodenverbesserungsunternehmen (§ 2 Abs. 1 Bst. d des Einführungsgesetzes zu den Bundesgesetzen über die Landwirtschaft, die landwirtschaftliche Pacht und das bäuerliche Bodenrecht (EG Landwirtschaft) vom 29. Juni 2000[^51]);
-- 17. Stellungnahmen bei Anhörungen vor der Konzessionserteilung oder vor Konzessionsänderungen mit medienpolitischer Tragweite sowie vor der Bestimmung der Versorgungsgebiete und vor bedeutenden Änderungen gemäss Art. 25 Abs. 2 und Art. 39 Abs. 5 des Bundesgesetzes über Radio und Fernsehen (RTVG) vom 24. März 2006[^52]);
-- 18. Vollzug des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) vom 13. März 1964[^53] (gemäss Art. 41 Abs. 1);
-- 19. Bezeichnung des Kontrollorgans und Erstellung des entsprechenden Pflichtenhefts gemäss Art. 4 Abs. 1 des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit (Bundesgesetz gegen die Schwarzarbeit (BGSA) vom 17. Juni 2005[^54]); Aussprechen von Sanktionen gemäss Art. 13 Abs. 1 BGSA sowie Delegation von Kontrolltätigkeiten an Dritte gemäss Art. 3 Abs. 1 der Verordnung über Massnahmen zur Bekämpfung der Schwarzarbeit (VOSA) vom 6. September 2006[^55];
+- 8. Unterzeichnung der Vereinbarungen mit dem Staatssekretariat für Wirtschaft für den Vollzug der Arbeitslosenversicherungsgesetzgebung (§ 24 Abs. 1 des Einführungsgesetzes zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 29. August 1996[^40]);
+- 9. Ausdehnung des Geltungsbereichs des EG Berufsbildung auf Berufe, die der Bundesgesetzgebung nicht unterstellt sind (§ 2 Abs. 1 Bst. c des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^41]);
+- 10. Entscheid über die Angebotsbereiche und die Rahmenbedingungen der vom Kanton geführten oder unterstützten Berufsschulen, Brückenangebote, Höheren Fachschulen und Fachhochschulinstitute (§ 2 Abs. 1 Bst. f des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^42]);
+- 11. Entscheid über die Delegation der Angebotsplanung von Höheren Fachschulen und Fachhochschulinstituten im Kanton Zug an Dritte, soweit keine wesentlichen Zusatzkosten entstehen (§ 2 Abs. 1 Bst. g des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^43]);
+- 12. Vergabe von Leistungsaufträgen aus der beruflichen Grundausbildung, der tertiären Bildung und der berufsorientierten Weiterbildung an private Bildungsanbietende (§ 2 Abs. 1 Bst. h des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^44]);
+- 13. Gewährung von Beiträgen an Lernende für den ausserkantonalen Schulbesuch (§ 2 Abs. 1 Bst. i, zweiter Satzteil des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^45]);
+- 14. Gewährung von Betriebsbeiträgen an Einrichtungen der Berufsbildung bis Fr. 50'000.– pro Jahr (§ 2 Abs. 1 Bst. i, erster Satzteil des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^46]);
+- 15. Abhängigmachung von staatlichen Beiträgen an Weiterbildungsanbietende oder der Zusammenarbeit mit diesen von einer Akkreditierung bzw. Zertifizierung (§ 2 Abs. 1 Bst. j des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^47]);
+- 16. Genehmigung der Statuten von Bodenverbesserungsgenossenschaften und Regelung des Verfahrens von Bodenverbesserungsunternehmen (§ 2 Abs. 1 Bst. d des Einführungsgesetzes zu den Bundesgesetzen über die Landwirtschaft, die landwirtschaftliche Pacht und das bäuerliche Bodenrecht (EG Landwirtschaft) vom 29. Juni 2000[^48]);
+- 17. Stellungnahmen bei Anhörungen vor der Konzessionserteilung oder vor Konzessionsänderungen mit medienpolitischer Tragweite sowie vor der Bestimmung der Versorgungsgebiete und vor bedeutenden Änderungen gemäss Art. 25 Abs. 2 und Art. 39 Abs. 5 des Bundesgesetzes über Radio und Fernsehen (RTVG) vom 24. März 2006[^49]);
+- 18. Vollzug des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) vom 13. März 1964[^50] (gemäss Art. 41 Abs. 1);
+- 19. Bezeichnung des Kontrollorgans und Erstellung des entsprechenden Pflichtenhefts gemäss Art. 4 Abs. 1 des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit (Bundesgesetz gegen die Schwarzarbeit (BGSA) vom 17. Juni 2005[^51]); Aussprechen von Sanktionen gemäss Art. 13 Abs. 1 BGSA sowie Delegation von Kontrolltätigkeiten an Dritte gemäss Art. 3 Abs. 1 der Verordnung über Massnahmen zur Bekämpfung der Schwarzarbeit (VOSA) vom 6. September 2006[^52];
 - 20. \* …
-- 21. Wahl der Mitglieder der Jury Zuger Innovationspreis (§ 1 Abs. 2 des Kantonsratsbeschlusses betreffend Vergabe von Innovationspreisen im Wirtschaftsbereich vom 23. März 2000[^56]);
-- 22. Abschluss von Leistungsvereinbarungen gemäss Art. 7a Abs. 3 des Bundesgesetzes über die flankierenden Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und über die Kontrolle der in Normalarbeitsverträgen vorgesehenen Mindestlöhne (Entsendegesetz, EntsG) vom 8. Oktober 1999[^57]);
+- 21. Wahl der Mitglieder der Jury Zuger Innovationspreis (§ 1 Abs. 2 des Kantonsratsbeschlusses betreffend Vergabe von Innovationspreisen im Wirtschaftsbereich vom 23. März 2000[^53]);
+- 22. Abschluss von Leistungsvereinbarungen gemäss Art. 7a Abs. 3 des Bundesgesetzes über die flankierenden Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und über die Kontrolle der in Normalarbeitsverträgen vorgesehenen Mindestlöhne (Entsendegesetz, EntsG) vom 8. Oktober 1999[^54]);
 - 23. \* …
-- 24. Vollzug des Bundesgesetzes über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten vom 17. Dezember 2010[^58] gemäss Art. 18 Abs. 1;
-- 25. Entscheid über die Ausrichtung von Beiträgen aus einer Programmvereinbarung mit dem Bund betreffend Umsetzung der spezifischen Integrationsförderung im Kanton (KIP) gemäss Art. 55 Abs. 1 des Bundesgesetzes über die Ausländerinnen und Ausländer (Ausländergesetz, AuG) vom 16. Dezember 2005[^59] sowie Art. 17a Abs. 5 der Verordnung über die Integration von Ausländerinnen und Ausländern (VIntA) vom 24. Oktober 2007[^60] soweit die Themenbereiche «Zugang Arbeitsmarkt für Frauen» sowie «Angebot IBA 20+» betroffen sind.
-- 26. \* Genehmigung der Leistungsvereinbarung nach Bundesrecht mit dem Verein Switzerland Global Enterprise (S-GE) über die nationale Standortpromotion im Ausland gemäss §§ 1 und 2 Abs. 3 des Kantonsratsbeschlusses betreffend Beitritt des Kantons Zug zur Stiftung Greater Zurich Area vom 28. Mai 2009[^61].
+- 24. Vollzug des Bundesgesetzes über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten vom 17. Dezember 2010[^55] gemäss Art. 18 Abs. 1;
+- 25. Entscheid über die Ausrichtung von Beiträgen aus einer Programmvereinbarung mit dem Bund betreffend Umsetzung der spezifischen Integrationsförderung im Kanton (KIP) gemäss Art. 55 Abs. 1 des Bundesgesetzes über die Ausländerinnen und Ausländer (Ausländergesetz, AuG) vom 16. Dezember 2005[^56] sowie Art. 17a Abs. 5 der Verordnung über die Integration von Ausländerinnen und Ausländern (VIntA) vom 24. Oktober 2007[^57] soweit die Themenbereiche «Zugang Arbeitsmarkt für Frauen» sowie «Angebot IBA 20+» betroffen sind.
+- 26. \* Genehmigung der Leistungsvereinbarung nach Bundesrecht mit dem Verein Switzerland Global Enterprise (S-GE) über die nationale Standortpromotion im Ausland gemäss §§ 1 und 2 Abs. 3 des Kantonsratsbeschlusses betreffend Beitritt des Kantons Zug zur Stiftung Greater Zurich Area vom 28. Mai 2009[^58].
 
 ###### § 7 Baudirektion
 
@@ -156,66 +156,66 @@ beschliesst:
 
 - 1. \* …
 - 2. \* …
-- 3. Erwerb, Tausch und Veräusserung von Grundstücken sowie entsprechende Dienstbarkeitsgeschäfte, die nicht dauernd der Nutzung für öffentliche Zwecke dienen (Finanzvermögen) bis zum Betrag von Fr. 500'000.– (§ 35 Abs. 2 Bst. b des Gesetzes über den Finanzhaushalt des Kantons und der Gemeinden (Finanzhaushaltgesetz, FHG) vom 31. August 2006[^62]);
-- 4. Erwerb und Veräusserung von Grundstücken sowie entsprechende Dienstbarkeitsgeschäfte, die dauernd der Nutzung für öffentliche Zwecke dienen (Verwaltungsvermögen) gestützt auf einen Ausgabenbeschluss des Kantonsrats bis zum Betrag von Fr. 500'000.– (§ 35 Abs. 3 des Gesetzes über den Finanzhaushalt des Kantons und der Gemeinden (Finanzhaushaltgesetz, FHG) vom 31. August 2006[^63]);
-- 5. Entscheid über die Öffentlichkeit von kantonalen Strassen und Wegen (§ 4 Abs. 2 des Gesetzes über Strassen und Wege (GSW) vom 30. Mai 1996[^64]);
-- 6. Gewährung von Beiträgen aus Förderprogrammen oder von Einzelbeiträgen bis zu einem Betrag von Fr. 200'000.– (§ 5 Abs. 1 des Energiegesetzes vom 1. Juli 2004[^65]);
-- 7. Nachführung der Anhänge 1, 2 und 3 mit den Verzeichnissen der Kantonsstrassen, der Radstrecken und der Wanderwege (§ 43 Abs. 1 des Gesetzes über Strassen und Wege (GSW) vom 30. Mai 1996[^66]);
-- 8. Vollzug des Konkordats über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte vom 12. Mai 1966[^67] (§ 2 Abs. 2 des Kantonsratsbeschlusses über den Beitritt zum Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte vom 12. Mai 1966[^68]);
-- 9. Festlegung der Einzugsgebiete von Abfallanlagen auch für andere Abfälle (§ 17 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz (EG USG) vom 29. Januar 1998[^69]);
-- 10. Öffentlicherklärung von Gewässern und die Nachführung des Verzeichnisses über die öffentlichen Oberflächengewässer im Anhang 1 des Gesetzes über die Gewässer (GewG) (§ 7 Abs. 2 und 4 des Gesetzes über die Gewässer (GewG) vom 25. November 1999[^70]);
-- 11. \* Kreditfreigabe und Zeichnungsberechtigung für Verträge bis 3,0 Millionen Franken (inkl. MWST) (§ 4 Abs. 2 des Kantonsratsbeschlusses über das Strassenbauprogramm 2023–2030 vom 30. März 2023[^71]);
-- 12. \* Erlass von Belegungsvorschriften (§ 7 Abs. 4 des Gesetzes über die Förderung von preisgünstigem Wohnraum (Wohnraumförderungsgesetz, WFG) vom 30. Januar 2003[^72]);
-- 13. \* Erlass der Grundsätze im Verbundtarif (§ 4 Abs. 2 Bst. e des Gesetzes über den öffentlichen Verkehr vom 22. Februar 2007[^73]);
-- 14. \* Kreditfreigabe bis 500'000 Franken (§ 2 Abs. 2 des Kantonsratsbeschlusses betreffend Rahmenkredite Planung und Projektierung Bahnprojekte und Bahnbau vom 31. März 2011[^74]).
+- 3. Erwerb, Tausch und Veräusserung von Grundstücken sowie entsprechende Dienstbarkeitsgeschäfte, die nicht dauernd der Nutzung für öffentliche Zwecke dienen (Finanzvermögen) bis zum Betrag von Fr. 500'000.– (§ 35 Abs. 2 Bst. b des Gesetzes über den Finanzhaushalt des Kantons und der Gemeinden (Finanzhaushaltgesetz, FHG) vom 31. August 2006[^59]);
+- 4. Erwerb und Veräusserung von Grundstücken sowie entsprechende Dienstbarkeitsgeschäfte, die dauernd der Nutzung für öffentliche Zwecke dienen (Verwaltungsvermögen) gestützt auf einen Ausgabenbeschluss des Kantonsrats bis zum Betrag von Fr. 500'000.– (§ 35 Abs. 3 des Gesetzes über den Finanzhaushalt des Kantons und der Gemeinden (Finanzhaushaltgesetz, FHG) vom 31. August 2006[^60]);
+- 5. Entscheid über die Öffentlichkeit von kantonalen Strassen und Wegen (§ 4 Abs. 2 des Gesetzes über Strassen und Wege (GSW) vom 30. Mai 1996[^61]);
+- 6. Gewährung von Beiträgen aus Förderprogrammen oder von Einzelbeiträgen bis zu einem Betrag von Fr. 200'000.– (§ 5 Abs. 1 des Energiegesetzes vom 1. Juli 2004[^62]);
+- 7. Nachführung der Anhänge 1, 2 und 3 mit den Verzeichnissen der Kantonsstrassen, der Radstrecken und der Wanderwege (§ 43 Abs. 1 des Gesetzes über Strassen und Wege (GSW) vom 30. Mai 1996[^63]);
+- 8. Vollzug des Konkordats über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte vom 12. Mai 1966[^64] (§ 2 Abs. 2 des Kantonsratsbeschlusses über den Beitritt zum Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte vom 12. Mai 1966[^65]);
+- 9. Festlegung der Einzugsgebiete von Abfallanlagen auch für andere Abfälle (§ 17 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz (EG USG) vom 29. Januar 1998[^66]);
+- 10. Öffentlicherklärung von Gewässern und die Nachführung des Verzeichnisses über die öffentlichen Oberflächengewässer im Anhang 1 des Gesetzes über die Gewässer (GewG) (§ 7 Abs. 2 und 4 des Gesetzes über die Gewässer (GewG) vom 25. November 1999[^67]);
+- 11. \* Kreditfreigabe und Zeichnungsberechtigung für Verträge bis 3,0 Millionen Franken (inkl. MWST) (§ 4 Abs. 2 des Kantonsratsbeschlusses über das Strassenbauprogramm 2023–2030 vom 30. März 2023[^68]);
+- 12. \* Erlass von Belegungsvorschriften (§ 7 Abs. 4 des Gesetzes über die Förderung von preisgünstigem Wohnraum (Wohnraumförderungsgesetz, WFG) vom 30. Januar 2003[^69]);
+- 13. \* Erlass der Grundsätze im Verbundtarif (§ 4 Abs. 2 Bst. e des Gesetzes über den öffentlichen Verkehr vom 22. Februar 2007[^70]);
+- 14. \* Kreditfreigabe bis 500'000 Franken (§ 2 Abs. 2 des Kantonsratsbeschlusses betreffend Rahmenkredite Planung und Projektierung Bahnprojekte und Bahnbau vom 31. März 2011[^71]).
 
 ###### § 8 Sicherheitsdirektion
 
 <sup>1</sup> Die Sicherheitsdirektion entscheidet über folgende Geschäfte: \*
 
 - 1. \* …
-- 2. Vertretung des Kantons Zug in Zivilverfahren (§§ 18 Abs. 1 und 2 sowie 21 des Gesetzes über die Verantwortlichkeit der Gemeinwesen, Behördemitglieder und Beamten (Verantwortlichkeitsgesetz) vom 1. Februar 1979[^75]);
-- 3. Anträge für einen IKAPOL-Einsatz an das Konkordat gestützt auf Art. 9 Abs. 1 der Vereinbarung über die interkantonalen Polizeieinsätze (IKAPOL) vom 6. April 2006[^76];
-- 4. Vereinbarungen zur Übertragung von Aufgaben (Leistungskauf) im nicht-hoheitlichen Bereich gemäss Art. 15 Abs. 1 des Konkordats über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz (Polizeikonkordat Zentralschweiz) vom 6. November 2009[^77] sowie § 2 Abs. 3 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 1998[^78].
+- 2. Vertretung des Kantons Zug in Zivilverfahren (§§ 18 Abs. 1 und 2 sowie 21 des Gesetzes über die Verantwortlichkeit der Gemeinwesen, Behördemitglieder und Beamten (Verantwortlichkeitsgesetz) vom 1. Februar 1979[^72]);
+- 3. Anträge für einen IKAPOL-Einsatz an das Konkordat gestützt auf Art. 9 Abs. 1 der Vereinbarung über die interkantonalen Polizeieinsätze (IKAPOL) vom 6. April 2006[^73];
+- 4. Vereinbarungen zur Übertragung von Aufgaben (Leistungskauf) im nicht-hoheitlichen Bereich gemäss Art. 15 Abs. 1 des Konkordats über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz (Polizeikonkordat Zentralschweiz) vom 6. November 2009[^74] sowie § 2 Abs. 3 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 1998[^75].
 
 ###### § 9 Gesundheitsdirektion
 
 <sup>1</sup> Die Gesundheitsdirektion entscheidet über folgende Geschäfte: \*
 
-- 1. \* Beschluss betreffend Verwendung der Mittel aus dem Alkoholzehntel (Art. 131 Abs. 3 der Bundesverfassung der Schweizerischen Eidgenossenschaft (BV) vom 18. April 1999[^79] und Art. 45 Abs. 2 des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz; AlkG) vom 21. Juni 1932[^80]);
-- 2. \* Genehmigung der die Durchführung der Ergänzungsleistungen betreffenden Verwaltungskosten (§ 15 des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (EG ELG) vom 8. Mai 2008[^81] sowie Veranlassung ihrer Vergütung an die Ausgleichskasse Zug;
+- 1. \* Beschluss betreffend Verwendung der Mittel aus dem Alkoholzehntel (Art. 131 Abs. 3 der Bundesverfassung der Schweizerischen Eidgenossenschaft (BV) vom 18. April 1999[^76] und Art. 45 Abs. 2 des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz; AlkG) vom 21. Juni 1932[^77]);
+- 2. \* Genehmigung der die Durchführung der Ergänzungsleistungen betreffenden Verwaltungskosten (§ 15 des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (EG ELG) vom 8. Mai 2008[^78] sowie Veranlassung ihrer Vergütung an die Ausgleichskasse Zug;
 - 3. \* Kenntnisnahme der Jahresrechnungen
-  -  der Ausgleichskasse und der IV-Stelle (§ 3 Abs. 2 Bst. a des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung vom 28. Januar 1993[^82];
-  -  der Familienausgleichskasse (§ 5 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über die Familienzulagen (FamZG) vom 30. April 2009[^83].
-- 4. \* Vorsorgliche Massnahmen im Rahmen von Tariffestsetzungsverfahren (Art. 47 Bundesgesetz über die Krankenversicherung [KVG] vom 18. März 1994[^84]), sofern die Tarifhöhe von den Parteien übereinstimmend beantragt wird.
+  -  der Ausgleichskasse und der IV-Stelle (§ 3 Abs. 2 Bst. a des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung vom 28. Januar 1993[^79];
+  -  der Familienausgleichskasse (§ 5 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über die Familienzulagen (FamZG) vom 30. April 2009[^80].
+- 4. \* Vorsorgliche Massnahmen im Rahmen von Tariffestsetzungsverfahren (Art. 47 Bundesgesetz über die Krankenversicherung [KVG] vom 18. März 1994[^81]), sofern die Tarifhöhe von den Parteien übereinstimmend beantragt wird.
 
 ###### § 10 Finanzdirektion
 
 <sup>1</sup> Die Finanzdirektion entscheidet über folgende Geschäfte: \*
 
-- 1. Gewährung von Darlehen bis 500 000 Franken an gemeinnützige Organisationen mit Leistungsvereinbarung, mit einer Laufzeit von maximal zwölf Monaten, Verlängerungsmöglichkeit um maximal sechs Monate und einem Zinssatz von 1 % über dem Festgeldsatz der Zuger Kantonalbank für die entsprechende Laufzeit (§ 35 Abs. 2 Bst. d und Abs. 3 des Gesetzes über den Finanzhaushalt des Kantons und der Gemeinden (Finanzhaushaltgesetz, FHG) vom 31. August 2006[^85]).
+- 1. Gewährung von Darlehen bis 500 000 Franken an gemeinnützige Organisationen mit Leistungsvereinbarung, mit einer Laufzeit von maximal zwölf Monaten, Verlängerungsmöglichkeit um maximal sechs Monate und einem Zinssatz von 1 % über dem Festgeldsatz der Zuger Kantonalbank für die entsprechende Laufzeit (§ 35 Abs. 2 Bst. d und Abs. 3 des Gesetzes über den Finanzhaushalt des Kantons und der Gemeinden (Finanzhaushaltgesetz, FHG) vom 31. August 2006[^82]).
 
 ###### § 11 Staatskanzlei
 
-<sup>1</sup> Die Staatskanzlei entscheidet über die Gratisabgabe der Amtlichen Sammlung, der Bereinigten Gesetzessammlung und des Amtsblattes an Behörden, Amts- und weitere Stellen (§ 12 Abs. 1 des Gesetzes über die Veröffentlichung der Gesetze und das Amtsblatt des Kantons Zug (Publikationsgesetz) vom 29. Januar 1981[^86]). \*
+<sup>1</sup> Die Staatskanzlei entscheidet über die Gratisabgabe der Amtlichen Sammlung, der Bereinigten Gesetzessammlung und des Amtsblattes an Behörden, Amts- und weitere Stellen (§ 12 Abs. 1 des Gesetzes über die Veröffentlichung der Gesetze und das Amtsblatt des Kantons Zug (Publikationsgesetz) vom 29. Januar 1981[^83]). \*
 
 ###### § 12 Wahl von Kommissionen
 
 <sup>1</sup> Die Direktionen wählen folgende Kommissionen selber:
 
 - 1. Direktion des Innern:
-  -  Kommission für die Prüfung der Gemeindeschreiberinnen und Gemeindeschreiber und deren Stellvertreterinnen und Stellvertreter im Beurkundungsrecht (§§ 4 Abs. 1 und 5 Abs. 2 des Gesetzes über die öffentliche Beurkundung und die Beglaubigung in Zivilsachen (Beurkundungsgesetz; BeurkG) vom 3. Juni 1946[^87]);
-  -  Jagdkommission (§ 35 Abs. 1 des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober 1990[^88]);
-  -  Prüfungskommission für Jägerinnen und Jäger (§ 6 Abs. 1 des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober 1990[^89]);
-  -  Fischereikommission (§ 19 Abs. 1 des Gesetzes über die Fischerei vom 26. Januar 1995[^90]).
+  -  Kommission für die Prüfung der Gemeindeschreiberinnen und Gemeindeschreiber und deren Stellvertreterinnen und Stellvertreter im Beurkundungsrecht (§§ 4 Abs. 1 und 5 Abs. 2 des Gesetzes über die öffentliche Beurkundung und die Beglaubigung in Zivilsachen (Beurkundungsgesetz; BeurkG) vom 3. Juni 1946[^84]);
+  -  Jagdkommission (§ 35 Abs. 1 des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober 1990[^85]);
+  -  Prüfungskommission für Jägerinnen und Jäger (§ 6 Abs. 1 des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober 1990[^86]);
+  -  Fischereikommission (§ 19 Abs. 1 des Gesetzes über die Fischerei vom 26. Januar 1995[^87]).
 - 2. \* …
 - 3. Volkswirtschaftsdirektion:
   -  …
 - 4. Gesundheitsdirektion:
-  -  Stiftungsrat Wohnheim Eichholz, Ernennung der kantonalen Vertretung im Stiftungsrat (§ 1 Abs. 2 des Kantonsratsbeschlusses betreffend Beteiligung des Kantons an der «Stiftung Männerheim Zug» vom 29. August 1968[^91]);
-  -  Viehschätzungskommission (§ 5 Abs. 2 der Verordnung über den Entschädigungsfonds für Tierverluste vom 22. September 1998[^92]);
+  -  Stiftungsrat Wohnheim Eichholz, Ernennung der kantonalen Vertretung im Stiftungsrat (§ 1 Abs. 2 des Kantonsratsbeschlusses betreffend Beteiligung des Kantons an der «Stiftung Männerheim Zug» vom 29. August 1968[^88]);
+  -  Viehschätzungskommission (§ 5 Abs. 2 der Verordnung über den Entschädigungsfonds für Tierverluste vom 22. September 1998[^89]);
   -  …
-  -  Sportkommission (§ 11 Abs. 1 des Sportgesetzes vom 29. August 2002[^93]).
+  -  Sportkommission (§ 11 Abs. 1 des Sportgesetzes vom 29. August 2002[^90]).
 
 ###### § 13 Organisationshandbuch
 
@@ -313,6 +313,9 @@ GS 2017/075
 | 10.12.2024 | 20.12.2024 | § 3 Abs. 5 | geändert | GS 2024/079 |
 | 10.12.2024 | 20.12.2024 | § 3 Abs. 6 | geändert | GS 2024/079 |
 | 10.12.2024 | 20.12.2024 | § 3 Abs. 8 | geändert | GS 2024/079 |
+| 17.12.2024 | 01.01.2025 | § 4 Abs. 1, 4. | aufgehoben | GS 2024/080 |
+| 17.12.2024 | 01.01.2025 | § 4 Abs. 1, 5. | aufgehoben | GS 2024/080 |
+| 17.12.2024 | 01.01.2025 | § 4 Abs. 1, 6. | aufgehoben | GS 2024/080 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -360,6 +363,9 @@ GS 2017/075
 | § 3 Abs. 8 | 10.12.2024 | 20.12.2024 | geändert | GS 2024/079 |
 | § 4 Abs. 1 | 19.10.2021 | 23.10.2021 | geändert | GS 2021/050 |
 | § 4 Abs. 1, 3. | 10.12.2019 | 14.12.2019 | geändert | GS 2019/086 |
+| § 4 Abs. 1, 4. | 17.12.2024 | 01.01.2025 | aufgehoben | GS 2024/080 |
+| § 4 Abs. 1, 5. | 17.12.2024 | 01.01.2025 | aufgehoben | GS 2024/080 |
+| § 4 Abs. 1, 6. | 17.12.2024 | 01.01.2025 | aufgehoben | GS 2024/080 |
 | § 4 Abs. 1, 10. | 12.03.2019 | 23.03.2019 | geändert | GS 2019/020 |
 | § 4 Abs. 1, 10. | 09.05.2023 | 01.07.2023 | aufgehoben | GS 2023/020 |
 | § 4 Abs. 1, 11. | 28.05.2024 | 31.05.2024 | geändert | GS 2024/035 |
@@ -415,82 +421,79 @@ GS 2017/075
 [^12]: BGS 171.1
 [^13]: BGS 932.1
 [^14]: BGS 423.11
-[^15]: BGS 931.1
-[^16]: BGS 931.1
-[^17]: BGS 931.1
-[^18]: BGS 932.1
-[^19]: BGS 932.1
-[^20]: SR 0.211.231.011
-[^21]: SR 0.211.232.1
-[^22]: SR 0.211.221.311
-[^23]: SR 211.221.31
-[^24]: SR 211.222.32
-[^25]: SR 922.0
-[^26]: BGS 932.1
-[^27]: BGS 121.3
-[^28]: BGS 211.1
-[^29]: BGS 423.11
-[^30]: SR 142.20
-[^31]: SR 142.205
-[^32]: BGS 223.1
-[^33]: BGS 215.32
-[^34]: BGS 861.5
-[^35]: BGS 414.11
-[^36]: BGS 412.11
-[^37]: BGS 826.25
-[^38]: BGS 216.1
-[^39]: BGS 921.1
-[^40]: BGS 413.11
-[^41]: BGS 845.5
+[^15]: BGS 932.1
+[^16]: BGS 932.1
+[^17]: SR 0.211.231.011
+[^18]: SR 0.211.232.1
+[^19]: SR 0.211.221.311
+[^20]: SR 211.221.31
+[^21]: SR 211.222.32
+[^22]: SR 922.0
+[^23]: BGS 932.1
+[^24]: BGS 121.3
+[^25]: BGS 211.1
+[^26]: BGS 423.11
+[^27]: SR 142.20
+[^28]: SR 142.205
+[^29]: BGS 223.1
+[^30]: BGS 215.32
+[^31]: BGS 861.5
+[^32]: BGS 414.11
+[^33]: BGS 412.11
+[^34]: BGS 826.25
+[^35]: BGS 216.1
+[^36]: BGS 921.1
+[^37]: BGS 413.11
+[^38]: BGS 845.5
+[^39]: BGS 413.11
+[^40]: BGS 845.5
+[^41]: BGS 413.11
 [^42]: BGS 413.11
-[^43]: BGS 845.5
+[^43]: BGS 413.11
 [^44]: BGS 413.11
 [^45]: BGS 413.11
 [^46]: BGS 413.11
 [^47]: BGS 413.11
-[^48]: BGS 413.11
-[^49]: BGS 413.11
-[^50]: BGS 413.11
-[^51]: BGS 921.1
-[^52]: SR 784.40
-[^53]: SR 822.11
-[^54]: SR 822.41
-[^55]: SR 822.411
-[^56]: BGS 913.1
-[^57]: SR 823.20
-[^58]: SR 935.91
-[^59]: SR 142.20
-[^60]: SR 142.205
-[^61]: BGS 916.22
-[^62]: BGS 611.1
-[^63]: BGS 611.1
-[^64]: BGS 751.14
-[^65]: BGS 740.1
-[^66]: BGS 751.14
-[^67]: BGS 752.5
-[^68]: BGS 752.5-A1
-[^69]: BGS 811.1
-[^70]: BGS 731.1
-[^71]: BGS 751.xx
-[^72]: BGS 851.211
-[^73]: BGS 751.31
-[^74]: GS 31, 139
-[^75]: BGS 154.11
-[^76]: BGS 511.61
-[^77]: BGS 511.1
-[^78]: BGS 153.1
-[^79]: SR 101
-[^80]: SR 680
-[^81]: BGS 841.7
-[^82]: BGS 841.1
-[^83]: BGS 844.4
-[^84]: SR 832.10
-[^85]: BGS 611.1
-[^86]: BGS 152.3
-[^87]: BGS 223.1
-[^88]: BGS 932.1
-[^89]: BGS 932.1
-[^90]: BGS 933.21
-[^91]: BGS 868.7
-[^92]: BGS 925.161
-[^93]: BGS 417.1
+[^48]: BGS 921.1
+[^49]: SR 784.40
+[^50]: SR 822.11
+[^51]: SR 822.41
+[^52]: SR 822.411
+[^53]: BGS 913.1
+[^54]: SR 823.20
+[^55]: SR 935.91
+[^56]: SR 142.20
+[^57]: SR 142.205
+[^58]: BGS 916.22
+[^59]: BGS 611.1
+[^60]: BGS 611.1
+[^61]: BGS 751.14
+[^62]: BGS 740.1
+[^63]: BGS 751.14
+[^64]: BGS 752.5
+[^65]: BGS 752.5-A1
+[^66]: BGS 811.1
+[^67]: BGS 731.1
+[^68]: BGS 751.xx
+[^69]: BGS 851.211
+[^70]: BGS 751.31
+[^71]: GS 31, 139
+[^72]: BGS 154.11
+[^73]: BGS 511.61
+[^74]: BGS 511.1
+[^75]: BGS 153.1
+[^76]: SR 101
+[^77]: SR 680
+[^78]: BGS 841.7
+[^79]: BGS 841.1
+[^80]: BGS 844.4
+[^81]: SR 832.10
+[^82]: BGS 611.1
+[^83]: BGS 152.3
+[^84]: BGS 223.1
+[^85]: BGS 932.1
+[^86]: BGS 932.1
+[^87]: BGS 933.21
+[^88]: BGS 868.7
+[^89]: BGS 925.161
+[^90]: BGS 417.1
