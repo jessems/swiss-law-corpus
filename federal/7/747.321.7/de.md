@@ -4,8 +4,8 @@ sr: "747.321.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/327_331_331"
 title: "Verordnung vom 15. März 1971 über die schweizerischen Jachten zur See (Jachtenverordnung)"
 lang: "de"
-version: "2021-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/327_331_331/20210315/de/xml/fedlex-data-admin-ch-eli-cc-1971-327_331_331-20210315-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/327_331_331/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1971-327_331_331-20250101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 Verordnung <br>über die schweizerischen Jachten zur See
 
-(Jachtenverordnung)**[^1]**
+(Jachtenverordnung)[^1]
 
-vom 15. März 1971 (Stand am 15. März 2021)
+vom 15. März 1971 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 35 Absätze 2 und 3 des Seeschifffahrtsgesetzes<br>vom 23. September 1953<sup>[^2]</sup><sup>,</sup><sup>[^3]</sup>
+gestützt auf Artikel 35 Absätze 2 und 3 des Seeschifffahrtsgesetzes <br>vom 23. September 1953<sup>[^2]</sup>,<sup>[^3]</sup>
 
 verordnet:
 
@@ -53,10 +53,10 @@ verordnet:
 
 Auf dem Registerblatt werden eingetragen:
 
-- a. Name, Vorname, Geburtsdatum, Heimatort und Wohnsitz des Eigentümers und bei Vereinen Name und Sitz des Vereins;
+- a.[^5] Name, Vorname, Geburtsdatum und Wohnsitz des Eigentümers oder bei juristischen Personen Firma oder Name und Sitz der juristischen Person;
 - b. Name der Jacht;
 - c. Zeit und Ort des Baues und Name des Erbauers der Jacht;
-- d.[^5] Länge, Breite, Tiefgang oder Seitenhöhe und Verdrängung der Jacht;
+- d.[^6] Länge, Breite, Tiefgang oder Seitenhöhe und Verdrängung der Jacht;
 - e. Gattung und Baustoff der Jacht;
 - f. bei Segeljachten die Segelfläche am Wind und die Anzahl der Masten, bei Jachten mit mechanischer Antriebskraft Anzahl, Art und Leistung der Motoren;
 - g. bei Jachten, die mit Radiotelephonie ausgerüstet sind, das Rufzeichen.
@@ -65,7 +65,7 @@ Auf dem Registerblatt werden eingetragen:
 
 ###### Art. 4 Wirkung der Eintragung
 
-<sup>1</sup> Für eingetragene Jachten gelten die Bestimmungen der Artikel 1, 4, 7, 14 Absätze 2 und 3, 15 und 16 und die weiteren in dieser Verordnung anwendbar erklärten Bestimmungen des Seeschifffahrtsgesetzes und der Seeschifffahrtsverordnung vom 20. November 1956[^6] für diese Anwendung sind schweizerische Jachten den schweizerischen Seeschiffen gleichgestellt.
+<sup>1</sup> Für eingetragene Jachten gelten die Bestimmungen der Artikel 1, 4, 7, 14 Absätze 2 und 3, 15 und 16 und die weiteren in dieser Verordnung anwendbar erklärten Bestimmungen des Seeschifffahrtsgesetzes und der Seeschifffahrtsverordnung vom 20. November 1956[^7]; für die Anwendung dieser Bestimmungen sind schweizerische Jachten den schweizerischen Seeschiffen gleichgestellt.[^8]
 
 <sup>2</sup> Die Eintragung einer Jacht im Schweizerischen Jachtregister berührt nur ihre Staatsangehörigkeit und ist ohne Einfluss auf das Eigentum und andere dingliche Rechte an der Jacht.
 
@@ -78,32 +78,37 @@ Auf dem Registerblatt werden eingetragen:
 In das Schweizerische Jachtregister können nur Sport- und Vergnügungsschiffe eingetragen werden:
 
 - a. die nach ihrer Grösse, Bauart und Ausrüstung für Fahrten auf See verwendet werden können;
-- b. für welche die Bedingungen dieser Verordnung hinsichtlich Staatsangehörigkeit des Eigentümers, Haftpflichtversicherung, Namengebung und Verfahren erfüllt sind;
+- b.[^9] für welche die Bedingungen dieser Verordnung hinsichtlich Eigentümerschaft, Haftpflichtversicherung, Namengebung und Verfahren erfüllt sind;
 - c. die in keinem ausländischen öffentlichen Register eingetragen sind.
 
-<sup>2</sup> …[^7]
+<sup>2</sup> …[^10]
 
-<sup>3–5</sup> …[^8]
+<sup>3–5</sup> …[^11]
 
-###### Art. 6 Staatsangehörigkeit
+###### Art. 6[^12] Eigentümerschaft
 
-<sup>1</sup> Die Eigentümer einer schweizerischen Jacht müssen Schweizerbürger sein oder ein schweizerischer Verein, der die Förderung der Sport- und Vergnügungsschifffahrt bezweckt. Ist der Eigentümer Doppelbürger, so kann er seine Jacht nicht eintragen lassen, sofern er im Staat seines andern Bürgerrechts Wohnsitz hat.
+<sup>1</sup> Eigentümer einer schweizerischen Jacht müssen natürliche Personen mit Schweizer Bürgerrecht oder Wohnsitz in der Schweiz oder juristische Personen mit Sitz in der Schweiz sein.
 
-<sup>2</sup> Ein Verein ist schweizerisch im Sinne dieser Verordnung, wenn er nach den Artikeln 60 und 61 des Zivilgesetzbuches[^9] gegründet und im schweizerischen Handelsregister eingetragen ist und wenn mindestens zwei Drittel seiner Mitglieder in der Schweiz wohnhafte Schweizerbürger sowie alle Mitglieder des Vorstands oder anderer Vereinsorgane in der Schweiz wohnhafte Schweizerbürger sind und wenn ferner keine Gefahr besteht, dass der massgebliche Einfluss auf den Verein von ausländischen Mitgliedern ausgeübt werden kann.
+<sup>2</sup> Juristische Personen müssen zudem ihre tatsächliche Verwaltung in der Schweiz haben und im Handelsregister eingetragen sein.
 
 <sup>3</sup> Das Schweizerische Seeschifffahrtsamt kann verlangen, dass sich die Eigentümer über die Art der Finanzierung des Erwerbs und des Betriebs der Jacht ausweisen.
-
-<sup>4</sup> Der Eigentümer hat schriftlich zu erklären, dass er keinen ausländischen Einfluss auf die Jacht verdeckt oder verheimlicht.
 
 ###### Art. 7 Seetüchtigkeit
 
 <sup>1</sup> Die Jacht muss für die Fahrt auf See geeignet, entsprechend gebaut und ausgerüstet sein. Das Schweizerische Seeschifffahrtsamt kann eine Bescheinigung über die Seetüchtigkeit durch eine Behörde oder anerkannte Organisation verlangen. Es erlässt, nach Anhören der beteiligten Kreise, Richtlinien für die Ausrüstung der Jachten, die mindestens den Anforderungen entsprechen müssen, die für Sport- und Vergnügungsschiffe auf schweizerischen Binnengewässern vorgeschrieben sind.
 
-<sup>2</sup> Für das Erstellen und Betreiben von Fernmeldeanlagen gelten die Vorschriften des Fernmelderechts.[^10]
+<sup>2</sup> Für das Erstellen und Betreiben von Fernmeldeanlagen gelten die Vorschriften des Fernmelderechts.[^13]
 
 ###### Art. 8 Haftpflichtversicherung
 
-<sup>1</sup> Der Eigentümer einer schweizerischen Jacht hat bei einer vom Bundesrat zum Geschäftsbetrieb in der Schweiz ermächtigten Versicherungsgesellschaft eine Haftpflichtversicherung für seine Jacht abzuschliessen und aufrechtzuerhalten, welche seine Haftung aus der Führung und dem Betrieb der Jacht deckt.
+<sup>1</sup> Der Eigentümer einer schweizerischen Jacht hat bei einer von der Eidgenössischen Finanzmarktaufsicht zum Geschäftsbetrieb in der Schweiz zugelassenen Versicherungsgesellschaft eine Haftpflichtversicherung für seine Jacht abzuschliessen und aufrechtzuerhalten, die seine Haftung aus der Führung und dem Betrieb der Jacht deckt.[^14]
+
+<sup>1bis</sup>
+
+Er kann beantragen, dass der Versicherungsschutz durch eine Versicherungsgesellschaft mit Sitz im Ausland ausnahmsweise vom Schweizerischen Seeschifffahrtsamt als gleichwertig anerkannt wird, wenn:
+
+- a. die von der Eidgenössischen Finanzmarktaufsicht zum Geschäftsbetrieb in der Schweiz zugelassenen Versicherungsgesellschaften den erforderlichen Schutz nicht anbieten;
+- b. für die Jacht bereits ein genügender Versicherungsschutz in einem der Anrainerstaaten an ein Grenzgewässer besteht (Bodensee, Langensee, Genfersee).[^15]
 
 <sup>2</sup> Die Versicherung hat die Haftpflicht des Eigentümers und des Schiffsführers sowie der Personen, für die der Eigentümer verantwortlich ist, zu decken.
 
@@ -119,7 +124,7 @@ Von der Versicherung können ausgeschlossen werden:
 Die Versicherung muss die Ersatzrechte der Geschädigten mindestens bis zu folgenden Beträgen decken:
 
 - a. soweit eine gesetzliche Begrenzung der Haftung besteht, bis zu dieser Haftungsgrenze;
-- b.[^11] in den übrigen Fällen: 5 Millionen Franken je Unfallereignis für Personen- und Sachschäden zusammen.
+- b.[^16] in den übrigen Fällen: 5 Millionen Franken je Unfallereignis für Personen- und Sachschäden zusammen.
 
 ###### Art. 9 Name der Jacht
 
@@ -140,13 +145,13 @@ Die Versicherung muss die Ersatzrechte der Geschädigten mindestens bis zu folge
 Der Anmeldung sind beizulegen:
 
 - a. für natürliche Personen: der Heimatschein oder Reisepass des Eigentümers;
-- b. für Vereine: die Statuten, der Handelsregisterauszug, das Mitgliederverzeichnis mit Angabe von Staatsangehörigkeit und Wohnsitz, das Verzeichnis der Vereinsorgane mit Angabe von Heimatort und Wohnsitz;
+- b.[^17] für juristische Personen: der Handelsregisterauszug;
 - c. der Eigentumsnachweis;
 - d. der Nachweis, dass die Jacht, falls sie bereits in einem ausländischen öffentlichen Register eingetragen war, dort gestrichen ist oder dass die Streichung im Zeitpunkt der Eintragung in das Schweizerische Jachtregister erfolgen wird;
 - e. die schriftliche Erklärung des Eigentümers, dass er die Eintragung der Jacht in einem ausländischen öffentlichen Register weder beantragt hat noch beantragen wird;
 - f. die schriftliche Erklärung des Eigentümers, dass er die Jacht gemäss Artikel 7 dieser Verordnung ausgerüstet hat und dass diese Ausrüstung in tadellosem Zustand erhalten bleibt;
 - g. die Bescheinigung der Versicherungsgesellschaft über den Abschluss der erforderlichen Haftpflichtversicherung;
-- h. die Erklärung gemäss Artikel 6 Absatz 4 dieser Verordnung.
+- h.[^18] …
 
 ## Schweizerischer Flaggenschein
 
@@ -160,15 +165,15 @@ Der Anmeldung sind beizulegen:
 
 ###### Art. 12 Gültigkeitsdauer
 
-<sup>1</sup> Die Gültigkeitsdauer des Flaggenscheines beträgt drei Jahre.
+<sup>1</sup> Die Gültigkeitsdauer des Flaggenscheines beträgt fünf Jahre.[^19]
 
 <sup>2</sup> Solange die Bedingungen für die Eintragung einer Jacht im Schweizerischen Jachtregister erfüllt sind, wird der Flaggenschein je nach den Umständen verlängert, geändert oder ersetzt. Die Bestimmungen der Absätze 2, 3 (Satz 1) und 4 des Artikels 43 des Seeschifffahrtsgesetzes finden entsprechende Anwendung.
 
 <sup>3</sup> Der Flaggenschein verliert seine Gültigkeit und ist unverzüglich dem Schweizerischen Seeschifffahrtsamt oder dem nächsten schweizerischen Konsulat zurückzugeben, wenn die Jacht im Schweizerischen Jachtregister gestrichen wird. Artikel 147 des Seeschifffahrtsgesetzes findet Anwendung.
 
-## Schweizerische Flaggenbestätigung[^12]
+## Schweizerische Flaggenbestätigung[^20]
 
-###### Art. 12a[^13]
+###### Art. 12a[^21]
 
 <sup>1</sup> Die Schweizerische Flaggenbestätigung beurkundet, dass ein nicht seetüchtiges Boot zur Führung der Schweizer Flagge berechtigt und verpflichtet ist.
 
@@ -180,7 +185,7 @@ Das Schweizerische Seeschifffahrtsamt stellt auf Antrag des Bootseigentümers ei
 - b. das Boot die Voraussetzungen für die Eintragung ins Schweizerische Jachtregister nicht erfüllt; und
 - c.
   das Boot:
-  - 1. nach den Vorschriften des Bundesgesetzes vom 3. Oktober 1975[^14] über die Binnenschifffahrt in einem Register in der Schweiz eingetragen ist und einen gültigen Schiffsausweis besitzt, oder
+  - 1. nach den Vorschriften des Bundesgesetzes vom 3. Oktober 1975[^22] über die Binnenschifffahrt in einem Register in der Schweiz eingetragen ist und einen gültigen Schiffsausweis besitzt, oder
   - 2. sich dauernd im Ausland befindet und ein geeignetes Sicherheitszeugnis besitzt.
 
 <sup>3</sup> Die Vorschriften über die Jachten sind auf die Boote mit Flaggenbestätigung sinngemäss anwendbar.
@@ -189,22 +194,26 @@ Das Schweizerische Seeschifffahrtsamt stellt auf Antrag des Bootseigentümers ei
 
 ###### Art. 13 Im Einzelfalle
 
-<sup>1</sup> Die Jacht wird auf Antrag des Eigentümers im Schweizerischen Jachtregister gestrichen. Der Eigentümer hat die Streichung unverzüglich zu beantragen und den Flaggenschein zurückzugeben, wenn er die Jacht veräussert, wenn sie seiner Verfügungsgewalt dauernd entzogen wird oder wenn sie dauernd seeuntüchtig wird.[^15]
+<sup>1</sup> Die Jacht wird auf Antrag des Eigentümers im Schweizerischen Jachtregister gestrichen. Der Eigentümer hat die Streichung unverzüglich zu beantragen und den Flaggenschein zurückzugeben, wenn er die Jacht veräussert, wenn sie seiner Verfügungsgewalt dauernd entzogen wird oder wenn sie dauernd seeuntüchtig wird.[^23]
 
-<sup>2</sup> Das Schweizerische Seeschifffahrtsamt verfügt die Streichung einer Jacht im Schweizerischen Jachtregister, wenn
+<sup>2</sup>
+
+Das Schweizerische Seeschifffahrtsamt verfügt die Streichung einer Jacht im Schweizerischen Jachtregister, wenn:
 
 - a. die Voraussetzungen für die Eintragung nicht mehr gegeben sind;
 - b. es sich herausstellt, dass der Eigentümer unwahre Angaben gemacht oder wesentliche Tatsachen verschwiegen hat;
 - c. der Eigentümer die Streichung in den Fällen von Absatz 1 nicht beantragt hat.
 
-<sup>3</sup> Es kann ferner die Streichung verfügen, wenn
+<sup>3</sup>
+
+Es kann ferner die Streichung verfügen, wenn:
 
 - a. die Änderung einer meldepflichtigen Tatsache nicht gemeldet worden ist;
-- b. der Eigentümer oder der Schiffsführer Vorschriften dieser Verordnung oder der als anwendbar erklärten Bestimmungen des Seeschifffahrtsgesetzes oder der Seeschifffahrtsverordnung vom 20. November 1956[^16] wiederholt oder gröblich verletzt hat oder wenn eine Handlung, die das schweizerische Landesinteresse verletzt, begangen worden ist.
+- b. der Eigentümer oder der Schiffsführer Vorschriften dieser Verordnung oder der als anwendbar erklärten Bestimmungen des Seeschifffahrtsgesetzes oder der Seeschifffahrtsverordnung vom 20. November 1956[^24] wiederholt oder gröblich verletzt hat oder wenn eine Handlung, die das schweizerische Landesinteresse verletzt, begangen worden ist.
 
 ###### Art. 14 Infolge ausserordentlicher Massnahmen
 
-Die Artikel 6 Absatz 1 Buchstabe *a* und 145 Absatz 2 des Seeschifffahrtsgesetzes finden auf schweizerische Jachten Anwendung. Abgesehen von Massnahmen im Sinne von Artikel 6 Absatz 2 kann der Bundesrat auch das Schweizerische Jachtregister schliessen und die Streichung der eingetragenen Jachten anordnen.
+Die Artikel 6 Absatz 1[^25] und 145 Absatz 2 des Seeschifffahrtsgesetzes finden auf schweizerische Jachten Anwendung. Abgesehen von Massnahmen im Sinne von Artikel 6 Absatz 2 kann der Bundesrat auch das Schweizerische Jachtregister schliessen und die Streichung der eingetragenen Jachten anordnen.
 
 # Der Betrieb schweizerischer Jachten zur See
 
@@ -214,7 +223,7 @@ Die Artikel 6 Absatz 1 Buchstabe *a* und 145 Absatz 2 des Seeschifffahrtsgesetze
 
 <sup>1</sup> Der Eigentümer einer schweizerischen Jacht ist gleichzeitig ihr Reeder im Sinne des Seeschifffahrtsgesetzes, und wo die anwendbar erklärten Bestimmungen des Seeschifffahrtsgesetzes vom Reeder sprechen, gelten sie auch sinngemäss für den Eigentümer einer Jacht.
 
-<sup>2</sup> Der Eigentümer einer schweizerischen Jacht haftet gemäss den Bestimmungen der Artikel 48, 49 und 121 des Seeschifffahrtsgesetzes und den Artikeln 41 ff. des Obligationenrechts[^17], jedoch ist für die Berechnung des Höchstbetrages seiner Haftung in jedem Fall ein Raumgehalt von mindestens 300 Bruttoregistertonnen zugrundezulegen. Für das Verfahren zur Beschränkung der Haftung finden die Artikel 45–62 und 70–72 der Seeschifffahrtsverordnung vom 20. November 1956[^18] Anwendung.
+<sup>2</sup> Der Eigentümer einer schweizerischen Jacht haftet gemäss den Bestimmungen der Artikel 48, 49 und 121 des Seeschifffahrtsgesetzes und den Artikeln 41 ff. des Obligationenrechts[^26], jedoch ist für die Berechnung des Höchstbetrages seiner Haftung in jedem Fall ein Raumgehalt von mindestens 300 Bruttoregistertonnen zugrundezulegen. Für das Verfahren zur Beschränkung der Haftung finden die Artikel 45–62 und 70–72 der Seeschifffahrtsverordnung vom 20. November 1956[^27] Anwendung.
 
 ###### Art. 16 Betrieb und Führung des Schiffes
 
@@ -224,13 +233,15 @@ Die Artikel 6 Absatz 1 Buchstabe *a* und 145 Absatz 2 des Seeschifffahrtsgesetze
 
 <sup>3</sup> Die Bestimmungen der von der Schweiz ratifizierten oder als anwendbar erklärten internationalen Übereinkommen, Regeln und Gebräuche der Seeschifffahrt gelten für die Führung und den Betrieb einer schweizerischen Jacht, soweit sie auch auf solche Schiffe Anwendung finden.
 
+<sup>4</sup> Die Artikel 9–11*c* der Seeschifffahrtsverordnung vom 20. November 1956[^28] gelten auch für die Führung und den Betrieb einer schweizerischen Jacht; für die Anwendung dieser Bestimmungen sind schweizerische Jachten den schweizerischen Seeschiffen gleichgestellt.[^29]
+
 ###### Art. 17 Beförderung gegen Entgelt
 
 Der gewerbsmässige Transport von Personen oder Gütern auf schweizerischen Jachten ist untersagt.
 
-###### Art. 18 Benützung durch Dritte[^19]
+###### Art. 18 Benützung durch Dritte[^30]
 
-<sup>1</sup> Eine schweizerische Jacht kann Dritten ausnahmsweise zur Benützung überlassen werden, sofern dies keiner Umgehung der Vorschriften über die Staatsangehörigkeit des Eigentümers gleichkommt. Das gewerbsmässige Überlassen ist verboten.[^20]
+<sup>1</sup> Eine schweizerische Jacht kann Dritten ausnahmsweise zur Benützung überlassen werden, sofern dies keiner Umgehung der Vorschriften über die Staatsangehörigkeit des Eigentümers gleichkommt. Das gewerbsmässige Überlassen ist verboten.[^31]
 
 <sup>2</sup> Der Eigentümer bleibt für den Betrieb der Jacht verantwortlich. Er haftet nach den Bestimmungen des Seeschifffahrtsgesetzes und dieser Verordnung.
 
@@ -240,17 +251,17 @@ Der gewerbsmässige Transport von Personen oder Gütern auf schweizerischen Jach
 
 <sup>1</sup> Jeder Schiffsführer einer schweizerischen Jacht bedarf für deren Führung eines Fähigkeitsausweises.
 
-<sup>2</sup> Die Prüfung muss vor einer vom Schweizerischen Seeschifffahrtsamt als Prüfungsstelle anerkannten nautischen Vereinigung oder Seefahrtsschule abgelegt werden.[^21]
+<sup>2</sup> Die Prüfung muss vor einer vom Schweizerischen Seeschifffahrtsamt als Prüfungsstelle anerkannten nautischen Vereinigung oder Seefahrtsschule abgelegt werden.[^32]
 
-<sup>3</sup> Das Schweizerische Seeschifffahrtsamt regelt die Prüfung der Schiffsführer sowie die Anerkennung der Prüfungsstellen.[^22]
+<sup>3</sup> Das Schweizerische Seeschifffahrtsamt regelt die Prüfung der Schiffsführer sowie die Anerkennung der Prüfungsstellen.[^33]
 
-<sup>4</sup> Die Ausstellung des Fähigkeitsausweises erfolgt nach bestandener Prüfung durch die Prüfungsstelle. Eine Prüfungsstelle hat die Prüfungen für Mitglieder und Nichtmitglieder ohne Unterschied durchzuführen.[^23]
+<sup>4</sup> Die Ausstellung des Fähigkeitsausweises erfolgt nach bestandener Prüfung durch die Prüfungsstelle. Eine Prüfungsstelle hat die Prüfungen für Mitglieder und Nichtmitglieder ohne Unterschied durchzuführen.[^34]
 
 ## Rechte und Pflichten des Schiffsführers
 
 ###### Art. 20 Anwendbare Bestimmungen
 
-<sup>1</sup> Die Bestimmungen der Artikel 51 Absätze 1 und 2, 52, 53, 54 Absatz 1, 55 Absätze 1 und 3, 58, 71, 119 Absatz 1, 124*a* und 151*a* des Seeschifffahrtsgesetzes finden entsprechende Anwendung auf den Schiffsführer einer schweizerischen Jacht.[^24]
+<sup>1</sup> Die Bestimmungen der Artikel 51 Absätze 1 und 2, 52, 53, 54 Absatz 1, 55 Absätze 1 und 3, 58, 71, 119 Absatz 1, 124*a* und 151*a* des Seeschifffahrtsgesetzes finden entsprechende Anwendung auf den Schiffsführer einer schweizerischen Jacht.[^35]
 
 <sup>2</sup> Das Schweizerische Seeschifffahrtsamt bestimmt entsprechend der Art, Grösse und Bauart einer Jacht die Schiffspapiere, die ausser dem Flaggenschein an Bord mitzuführen sind und deren Führung der Schiffsführer zu besorgen hat.
 
@@ -258,13 +269,11 @@ Der gewerbsmässige Transport von Personen oder Gütern auf schweizerischen Jach
 
 ###### Art. 21
 
-<sup>1</sup> Wenn der Eigentümer einer schweizerischen Jacht für deren Führung einen Schiffsführer, Schiffsoffiziere oder Seeleute anheuert, die in einem Dienstverhältnis zu ihm stehen, so finden die Bestimmungen der Artikel 82–86 und 162 des Seeschifffahrtsgesetzes und die Artikel 16, 33, 34, 41 Absatz 1, 42 Absatz 2 und 43 der Seeschifffahrtsverordnung vom 20. November 1956[^25] entsprechende Anwendung. Im übrigen sind die Bestimmungen des Obligationenrechts[^26] über den Arbeitsvertrag entsprechend anzuwenden.
+<sup>1</sup> Wenn der Eigentümer einer schweizerischen Jacht für deren Führung einen Schiffsführer, Schiffsoffiziere oder Seeleute anheuert, die in einem Dienstverhältnis zu ihm stehen, so finden die Bestimmungen der Artikel 82–86 und 162 des Seeschifffahrtsgesetzes und die Artikel 16, 33, 34, 41 Absatz 1, 42 Absatz 2 und 43 der Seeschifffahrtsverordnung vom 20. November 1956[^36] entsprechende Anwendung. Im übrigen sind die Bestimmungen des Obligationenrechts[^37] über den Arbeitsvertrag entsprechend anzuwenden.
 
 <sup>2</sup> Für Jachten mit 300 oder mehr Bruttoregistertonnen gelten sämtliche arbeitsrechtlichen Bestimmungen des Seeschifffahrtsgesetzes und der Seeschifffahrtsverordnung vom 20. November 1956.
 
-###### Art. 22[^27]
-
-###### Art. 23[^28]
+###### Art. 22 und 23[^38]
 
 # Schlussbestimmung
 
@@ -278,27 +287,37 @@ Der gewerbsmässige Transport von Personen oder Gütern auf schweizerischen Jach
 [^2]: SR 747.30
 [^3]: Fassung gemäss Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
 [^4]: Fassung gemäss Ziff. II 75 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^5]: Fassung gemäss Ziff. I der V vom 20. Sept. 1976, in Kraft seit 15. Okt. 1976 (AS 1976 1893).
-[^6]: SR 747.301
-[^7]: Aufgehoben durch Ziff. I der V vom 20. Mai 2009, mit Wirkung seit 1. Juli 2009 (AS 2009 2567).
-[^8]: Eingefügt durch Ziff. I der V vom 19. Okt. 1983 (AS 1983 1385). Aufgehoben durch Ziff. I der V vom 20. Mai 2009, mit Wirkung seit 1. Juli 2009 (AS 2009 2567).
-[^9]: SR 210
-[^10]: Fassung gemäss Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
-[^11]: Fassung gemäss Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
-[^12]: Eingefügt durch Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
-[^13]: Eingefügt durch Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
-[^14]: SR 747.201
-[^15]: Fassung gemäss Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
-[^16]: SR 747.301
-[^17]: SR 220
-[^18]: SR 747.301
-[^19]: Eingefügt durch Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
-[^20]: Zweiter Satz eingefügt durch Ziff. I der V vom 12. Mai 1993, in Kraft seit 1. Juli 1993 (AS 1993 1892).
-[^21]: Fassung gemäss Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
-[^22]: Fassung gemäss Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
-[^23]: Eingefügt durch Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
-[^24]: Fassung gemäss Ziff. I der V vom 3. Febr. 2021, in Kraft seit 15. März 2021 (AS 2021 69).
-[^25]: SR 747.301
+[^5]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 567).
+[^6]: Fassung gemäss Ziff. I der V vom 20. Sept. 1976, in Kraft seit 15. Okt. 1976 (AS 1976 1893).
+[^7]: SR 747.301
+[^8]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 567).
+[^9]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 567).
+[^10]: Aufgehoben durch Ziff. I der V vom 20. Mai 2009, mit Wirkung seit 1. Juli 2009 (AS 2009 2567).
+[^11]: Eingefügt durch Ziff. I der V vom 19. Okt. 1983 (AS 1983 1385). Aufgehoben durch Ziff. I der V vom 20. Mai 2009, mit Wirkung seit 1. Juli 2009 (AS 2009 2567).
+[^12]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 567).
+[^13]: Fassung gemäss Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
+[^14]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 567).
+[^15]: Eingefügt durch Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 567).
+[^16]: Fassung gemäss Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
+[^17]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 567).
+[^18]: Diese Bst. ist seit dem Inkrafttreten von der Änderung vom 9. Okt. 2024 am 1. Jan. 2025 gegenstandslos (siehe AS 2024 567).
+[^19]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 567).
+[^20]: Eingefügt durch Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
+[^21]: Eingefügt durch Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
+[^22]: SR 747.201
+[^23]: Fassung gemäss Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
+[^24]: SR 747.301
+[^25]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juni 2017 angepasst.
 [^26]: SR 220
-[^27]: Aufgehoben durch Ziff. I der V vom 20. Mai 2009, mit Wirkung seit 1. Juli 2009 (AS 2009 2567).
-[^28]: Aufgehoben durch Ziff. I der V vom 20. Mai 2009, mit Wirkung seit 1. Juli 2009 (AS 2009 2567).
+[^27]: SR 747.301
+[^28]: SR 747.301
+[^29]: Eingefügt durch Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 567).
+[^30]: Eingefügt durch Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
+[^31]: Zweiter Satz eingefügt durch Ziff. I der V vom 12. Mai 1993, in Kraft seit 1. Juli 1993 (AS 1993 1892).
+[^32]: Fassung gemäss Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
+[^33]: Fassung gemäss Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
+[^34]: Eingefügt durch Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
+[^35]: Fassung gemäss Ziff. I der V vom 3. Febr. 2021, in Kraft seit 15. März 2021 (AS 2021 69).
+[^36]: SR 747.301
+[^37]: SR 220
+[^38]: Aufgehoben durch Ziff. I der V vom 20. Mai 2009, mit Wirkung seit 1. Juli 2009 (AS 2009 2567).
