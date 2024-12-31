@@ -3,317 +3,184 @@ jurisdiction: "VS"
 number: "818.400"
 title: "Verordnung über die Todesfeststellung und den Umgang mit Leichen"
 lang: "de"
-version: "2014-09-05"
-source: "https://www.lexfind.ch/tolv/244069/de"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/818.400/versions/3462/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19209"
-format: "pdf"
+format: "lexwork"
 ---
 
 818.400
 
-Verordnung
-über die Todesfeststellung und den Umgang
-mit Leichen
-vom 27.08.2014 (Stand 05.09.2014)
+Verordnung<br>über die Todesfeststellung und den Umgang mit Leichen \*
+
+(VTF)
+
+vom 27.08.2014 (Stand 01.01.2025)
 
 Der Staatsrat des Kantons Wallis
-eingesehen die Artikel 52, 58, 59, 129, 133 bis 137 des Gesundheitsgesetzes vom 14. Februar 2008;
-auf Antrag des Departements für Gesundheit, Soziales und Kultur,
+
+eingesehen die Artikel 103, 108, 109, 133, 154 bis 159 des Gesundheitsgesetzes vom 12. März 2020 (GG);
+
+auf Antrag des für die Gesundheit zuständigen Departements, \*
+
 verordnet:
 
-1 Todesfeststellung
-Art. 1
+# 1 Todesfeststellung
 
-Todesbescheinigung
-a) Natürlicher Todesfall
+###### Art. 1 Todesbescheinigung a) Natürlicher Todesfall
 
-Bei einem natürlichen Todesfall stellt der Arzt die Todesbescheinigung aus
-und übermittelt sie an die zuständige Behörde.
-1
+<sup>1</sup> Bei einem natürlichen Todesfall stellt der Arzt die Todesbescheinigung aus und übermittelt sie an die zuständige Behörde.
 
-2
+<sup>2</sup> Im Übrigen gelten die vom Kantonsarzt erlassenen Richtlinien.
 
-Im Übrigen gelten die vom Kantonsarzt erlassenen Richtlinien.
+###### Art. 2 b) Aussergewöhnlicher Todesfall
 
-Art. 2
+<sup>1</sup> Bestehen Anzeichen für einen aussergewöhnlichen oder gewaltsamen Tod (unnatürlicher Tod) oder einen Tod unbekannten Ursprungs (unklare Todesart) und kann nach der Legalinspektion nicht eindeutig auf einen natürlichen Todesfall geschlossen werden, muss der Arzt beziehungsweise die Ärztin den Todesfall gemäss Artikel 253 der Strafprozessordnung unverzüglich der Polizei und den zuständigen Behörden melden. \*
 
-b) Aussergewöhnlicher Todesfall
+<sup>2</sup> Der Arzt oder die Ärztin folgt den Anordnungen der Strafverfolgungsbehörden und hält sich im Übrigen an die Richtlinien des Kantonsarztes.
 
-Bestehen Anzeichen für einen unnatürlichen Tod (gewaltsamer Tod oder
-Tod unbekannten Ursprungs) und kann nach der Legalinspektion nicht eindeutig auf einen natürlichen Todesfall geschlossen werden, muss der Arzt
-beziehungsweisedie Ärztin den Todesfall gemäss Artikel 253 der Strafprozessordnung unverzüglich der Polizei und den weiteren zuständigen Behörden melden.
-1
+<sup>3</sup> Bestehen Zweifel am eindeutigen Tod der Person, muss unverzüglich die Notrufzentrale 144 kontaktiert werden, welche über einen allfälligen Notfalleinsatz entscheidet \*
 
-Der Arzt oder die Ärztin folgt den Anordnungen der Strafverfolgungsbehörden und hält sich im Übrigen an die Richtlinien des Kantonsarztes.
-2
+# 2 Erdbestattung
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 3 Bundesrechtliche Vorgaben
 
-1
+<sup>1</sup> Die bundesrechtlichen Vorgaben zur Erdbestattung müssen eingehalten werden.
 
-818.400
-2 Erdbestattung
-Art. 3
+###### Art. 4 Beerdigungsbewilligung
 
-Bundesrechtliche Vorgaben
+<sup>1</sup> Bei einem natürlichen Todesfall kann die Beerdigung nach Ausstellung der Sterbeurkunde durch das Zivilstandsamt erfolgen.
 
-Die bundesrechtlichen Vorgaben zur Erdbestattung müssen eingehalten
-werden.
-1
+<sup>2</sup> Bei einem aussergewöhnlichen Todesfall bedarf es zudem der Einwilligung durch die Strafbehörden.
 
-Art. 4
+###### Art. 5 Bestattungsfrist
 
-Beerdigungsbewilligung
+<sup>1</sup> Eine Bestattung darf frühestens 36 Stunden und muss spätestens 120 Stunden nach dem Tod erfolgen.
 
-Bei einem natürlichen Todesfall kann die Beerdigung nach Ausstellung der
-Sterbeurkunde durch das Zivilstandsamt erfolgen.
-1
+<sup>2</sup> In Absprache mit dem Kantonsarzt kann die Abteilung für Rechtsmedizin in begründeten Fällen Ausnahmen gewähren. Die Bewilligung kann mit besonderen Auflagen verbunden werden \*
 
-Bei einem aussergewöhnlichen Todesfall bedarf es zudem der Einwilligung
-durch die Strafbehörden.
-2
+###### Art. 6 Beerdigungsort
 
-Art. 5
+<sup>1</sup> Die Beerdigung muss auf einem Gemeindefriedhof erfolgen.
 
-Bestattungsfrist
+<sup>2</sup> Der Kantonsarzt oder in Vertretung der Bezirksarzt oder der Rechtsmediziner können in begründeten Fällen Ausnahmen gewähren.
 
-Eine Bestattung darf frühestens 36 Stunden und muss spätestens 120
-Stunden nach dem Tod erfolgen.
-1
+# 3 Feuerbestattung
 
-Der Kantonsarzt oder in Vertretung der Bezirksarzt oder der vom Kanton
-beauftragte Rechtsmediziner (nachfolgend: der Rechtsmediziner) können in
-begründeten Fällen Ausnahmen gewähren. Die Bewilligung kann mit besonderen Auflagen verbunden werden.
-2
+###### Art. 7 Grundsatz
 
-Art. 6
-1
+<sup>1</sup> Auf Wunsch der verstorbenen Person oder ihrer Familie kann ein Leichnam eingeäschert werden.
 
-Beerdigungsort
+<sup>2</sup> Die Einäscherung kann verweigert werden, wenn sich die verstorbene Person zu Lebzeiten dagegen ausgesprochen hat.
 
-Die Beerdigung muss auf einem Gemeindefriedhof erfolgen.
+###### Art. 8 Bewilligung
 
-Der Kantonsarzt oder in Vertretung der Bezirksarzt oder der Rechtsmediziner können in begründeten Fällen Ausnahmen gewähren.
-2
+<sup>1</sup> Die Bestimmungen aus Artikel 4 der vorliegenden Verordnung gelten ebenfalls für Feuerbestattungen.
 
-3 Feuerbestattung
-Art. 7
+# 4 Exhumierung und Leichentransport
 
-Grundsatz
+###### Art. 9 Exhumierung
 
-Auf Wunsch der verstorbenen Person oder ihrer Familie kann ein Leichnam eingeäschert werden.
-1
+<sup>1</sup> Die Exhumierung vor Ablauf der Mindestgrabesruhe bedarf der Bewilligung durch den Kantonsarzt; vorbehalten bleiben Exhumierungen, die von Justiz- oder Strafbehörden angeordnet werden. Die Mindestgrabesruhe wird im Gemeindereglement festgelegt.
 
-Die Einäscherung kann verweigert werden, wenn sich die verstorbene Person zu Lebzeiten dagegen ausgesprochen hat.
-2
+<sup>2</sup> Falls erforderlich wohnt der Kantonsarzt oder der Bezirksarzt der Exhumierung bei und erstellt einen Bericht zuhanden des Kantonsarztes.
 
-2
+###### Art. 10 Leichentransport
 
-818.400
-Art. 8
+<sup>1</sup> Der Transport von Leichen, die eine Ansteckungsgefahr aufweisen, bedarf einer vorgängigen Bewilligung durch den Kantonsarzt oder in seiner Vertretung eines Rechtsmediziners.
 
-Bewilligung
+<sup>2</sup> Beim Leichentransport muss ausserdem Artikel 8 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen vom 18. Dezember 1970 eingehalten werden.
 
-Die Bestimmungen aus Artikel 4 der vorliegenden Verordnung gelten ebenfalls für Feuerbestattungen.
-1
+# 5 Autopsien
 
-4 Exhumierung und Leichentransport
-Art. 9
+###### Art. 11 Grundsätze
 
-Exhumierung
+<sup>1</sup> Auf Gesuch oder mit Einwilligung der verstorbenen Person oder ihrer Angehörigen kann eine Autopsie durchgeführt werden.
 
-Die Exhumierung vor Ablauf der Mindestgrabesruhe bedarf der Bewilligung
-durch den Kantonsarzt; vorbehalten bleiben Exhumierungen, die von Justizoder Strafbehörden angeordnet werden. Die Mindestgrabesruhe wird im
-Gemeindereglement festgelegt.
-1
+<sup>2</sup> Der Kantonsarzt kann eine Autopsie aus Gründen der öffentlichen Gesundheit anordnen.
 
-Falls erforderlich wohnt der Kantonsarzt oder der Bezirksarzt der Exhumierung bei und erstellt einen Bericht zuhanden des Kantonsarztes.
-2
+<sup>3</sup> Strafrechtliche Bestimmungen bleiben vorbehalten.
 
-Art. 10
+<sup>4</sup> Die Angehörigen können die Ergebnisse der Autopsie anfordern, sofern sich die verstorbene Person nicht dagegen ausgesprochen hat.
 
-Leichentransport
+###### Art. 12 Kosten
 
-Der Transport von Leichen, die eine Ansteckungsgefahr aufweisen, bedarf
-einer vorgängigen Bewilligung durch den Kantonsarzt oder in seiner Vertretung eines Rechtsmediziners.
-1
+<sup>1</sup> Die Kosten für eine Autopsie und die damit verbundenen Transportkosten übernimmt:
 
-Beim Leichentransport muss ausserdem Artikel 8 des Bundesgesetzes
-über die Bekämpfung übertragbarer Krankheiten des Menschen vom 18. Dezember 1970 eingehalten werden.
-2
+- a) die anordnende Strafbehörde;
+- b) das anordnende Departement, wenn es sich um Gründe der öffentlichen Gesundheit handelt;
+- c) in allen übrigen Fällen der Gesuchsteller.
 
-5 Autopsien
-Art. 11
+# 6 Entnahme und Transplantation von Organen und Geweben
 
-Grundsätze
+###### Art. 13 Grundsätze
 
-Auf Gesuch oder mit Einwilligung der verstorbenen Person oder ihrer
-Angehörigen kann eine Autopsie durchgeführt werden.
-1
+<sup>1</sup> Die Entnahme und die Transplantation von Organen und Geweben erfolgt gemäss dem Bundesgesetz über die Forschung am Menschen vom 30. September 2011 (Humanforschungsgesetz, HFG) und der Verordnung über die Transplantation von menschlichen Organen, Geweben und Zellen vom 16. März 2007.
 
-Der Kantonsarzt kann eine Autopsie aus Gründen der öffentlichen Gesundheit anordnen.
-2
+# 7 Friedhöfe
 
-3
+###### Art. 14 Friedhöfe
 
-Strafrechtliche Bestimmungen bleiben vorbehalten.
+<sup>1</sup> Friedhöfe sind Eigentum der Gemeinden. Zuständige Aufsichtsbehörde ist die Polizei und die Gemeindebehörden.
 
-Die Angehörigen können die Ergebnisse der Autopsie anfordern, sofern
-sich die verstorbene Person nicht dagegen ausgesprochen hat.
-4
+<sup>2</sup> Die Gemeinden erlassen ein entsprechendes Reglement.
 
-3
+<sup>3</sup> Die Gemeindereglemente werden dem Staatsrat zur Genehmigung unterbreitet.
 
-818.400
-Art. 12
+<sup>4</sup> Das Departement kann aus Gründen der öffentlichen Gesundheit Richtlinien zu den Friedhöfen erlassen.
 
-Kosten
+# 8 Bestattungsinstitute und weitere Unternehmen
 
-Die Kosten für eine Autopsie und die damit verbundenen Transportkosten
-übernimmt:
-1
+###### Art. 15 Bestattungsinstitute und weitere Unternehmen
 
-a)
-b)
-c)
+<sup>1</sup> Wer einen Bestattungsdienst, ein Bestattungszentrum, ein Krematorium oder ein anderes Unternehmen im Umgang mit Leichen betreiben will (nachfolgend: Unternehmen) ist verpflichtet, sich bei der Dienststelle für Gesundheitswesen zu melden.
 
-die anordnende Strafbehörde;
-das anordnende Departement, wenn es sich um Gründe der öffentlichen Gesundheit handelt;
-in allen übrigen Fällen der Gesuchsteller.
+<sup>2</sup> Die Dienststelle führt ein Unternehmensregister, das öffentlich ist.
 
-6 Entnahme und Transplantation von Organen und Geweben
-Art. 13
+<sup>3</sup> Nach Anhörung von Experten und Berufsverbänden (nachfolgend: Verband) kann die Dienststelle für solche Unternehmen Richtlinien erlassen über die Personalausbildung, die Räumlichkeiten und die Einrichtung für den Transport, die Aufbahrung und den weiteren Umgang mit Leichen.
 
-Grundsätze
+<sup>4</sup> Die Dienststelle kann den Verband mit den Modalitäten und der Kontrolle über die Einhaltung der Richtlinien beauftragen.
 
-Die Entnahme und die Transplantation von Organen und Geweben erfolgt
-gemäss dem Bundesgesetz über die Forschung am Menschen vom 30.
-September 2011 (Humanforschungsgesetz, HFG) und der Verordnung über
-die Transplantation von menschlichen Organen, Geweben und Zellen vom
-16. März 2007.
-1
+<sup>5</sup> Bei Nichteinhaltung der Richtlinien kommen die im 11. Kapitel des Gesundheitsgesetzes vorgesehenen Verwaltungsmassnahmen und Strafbestimmungen zur Anwendung.
 
-7 Friedhöfe
-Art. 14
+<sup>6</sup> Justiz- und Polizeibehörden können nur Dienste von Unternehmen in Anspruch nehmen, die im Register der Dienststelle aufgeführt sind und gegen die keinerlei Strafen oder Massnahmen vorliegen.
 
-Friedhöfe
+# 9 Schlussbestimmungen
 
-Friedhöfe sind Eigentum der Gemeinden. Zuständige Aufsichtsbehörde ist
-die Polizei und die Gemeindebehörden.
-1
+###### Art. 16 Aufhebung bisherigen Rechts
 
-2
+<sup>1</sup> Aufgehoben werden sämtliche vorliegender Verordnung widersprechende Bestimmungen, namentlich die Verordnung über die Todesfeststellung und die Eingriffe an Leichen vom 17. März 1999.
 
-Die Gemeinden erlassen ein entsprechendes Reglement.
+###### Art. 17 Vollzug
 
-Die Gemeindereglemente werden dem Staatsrat zur Genehmigung unterbreitet.
-3
+<sup>1</sup> Für den Vollzug der vorliegenden Verordnung ist das Departement zuständig. Es erlässt gegebenenfalls die notwendigen Richtlinien für den Bereich der öffentlichen Gesundheit.
 
-Das Departement kann aus Gründen der öffentlichen Gesundheit Richtlinien zu den Friedhöfen erlassen.
-4
+<sup>2</sup> Bei Nichteinhaltung der Bestimmungen der vorliegenden Verordnung kommen die im 11. Titel des Gesundheitsgesetzes vom 14. Februar 2008 vorgesehenen Verwaltungsmassnahmen und Strafbestimmungen zur Anwendung.
 
-4
+###### Art. 18 Inkrafttreten
 
-818.400
-8 Bestattungsinstitute und weitere Unternehmen
-Art. 15
+<sup>1</sup> Die vorliegende Verordnung tritt mit der Veröffentlichung im Amtsblatt in Kraft.
 
-Bestattungsinstitute und weitere Unternehmen
+CSW BO/Abl. 36/2014
 
-Wer einen Bestattungsdienst, ein Bestattungszentrum, ein Krematorium
-oder ein anderes Unternehmen im Umgang mit Leichen betreiben will (nachfolgend: Unternehmen) ist verpflichtet, sich bei der Dienststelle für Gesundheitswesen zu melden.
-1
+# Änderungstabelle - Nach Beschluss
 
-2
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 27.08.2014 | 05.09.2014 | Erlass | Erstfassung | BO/Abl. 36/2014 |
+| 15.01.2025 | 01.01.2025 | Erlasstitel | geändert | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Ingress | geändert | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Art. 2 Abs. 1 | geändert | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Art. 2 Abs. 3 | eingefügt | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Art. 5 Abs. 2 | geändert | RO/AGS 2025-006 |
 
-Die Dienststelle führt ein Unternehmensregister, das öffentlich ist.
+# Änderungstabelle - Nach Artikel
 
-Nach Anhörung von Experten und Berufsverbänden (nachfolgend: Verband) kann die Dienststelle für solche Unternehmen Richtlinien erlassen
-über die Personalausbildung, die Räumlichkeiten und die Einrichtung für den
-Transport, die Aufbahrung und den weiteren Umgang mit Leichen.
-3
-
-Die Dienststelle kann den Verband mit den Modalitäten und der Kontrolle
-über die Einhaltung der Richtlinien beauftragen.
-4
-
-Bei Nichteinhaltung der Richtlinien kommen die im 11. Kapitel des Gesundheitsgesetzes vorgesehenen Verwaltungsmassnahmen und Strafbestimmungen zur Anwendung.
-5
-
-Justiz- und Polizeibehörden können nur Dienste von Unternehmen in Anspruch nehmen, die im Register der Dienststelle aufgeführt sind und gegen
-die keinerlei Strafen oder Massnahmen vorliegen.
-6
-
-9 Schlussbestimmungen
-Art. 16
-
-Aufhebung bisherigen Rechts
-
-Aufgehoben werden sämtliche vorliegender Verordnung widersprechende
-Bestimmungen, namentlich die Verordnung über die Todesfeststellung und
-die Eingriffe an Leichen vom 17. März 1999.
-1
-
-Art. 17
-
-Vollzug
-
-Für den Vollzug der vorliegenden Verordnung ist das Departement zuständig. Es erlässt gegebenenfalls die notwendigen Richtlinien für den Bereich
-der öffentlichen Gesundheit.
-1
-
-5
-
-818.400
-Bei Nichteinhaltung der Bestimmungen der vorliegenden Verordnung kommen die im 11. Titel des Gesundheitsgesetzes vom 14. Februar 2008 vorgesehenen Verwaltungsmassnahmen und Strafbestimmungen zur Anwendung.
-2
-
-Art. 18
-
-Inkrafttreten
-
-Die vorliegende Verordnung tritt mit der Veröffentlichung im Amtsblatt in
-Kraft.
-1
-
-6
-
-818.400
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-27.08.2014
-
-Inkrafttreten
-05.09.2014
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 36/2014
-
-7
-
-818.400
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-8
-
-Beschluss
-27.08.2014
-
-Inkrafttreten
-05.09.2014
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 36/2014
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 27.08.2014 | 05.09.2014 | Erstfassung | BO/Abl. 36/2014 |
+| Erlasstitel | 15.01.2025 | 01.01.2025 | geändert | RO/AGS 2025-006 |
+| Ingress | 15.01.2025 | 01.01.2025 | geändert | RO/AGS 2025-006 |
+| Art. 2 Abs. 1 | 15.01.2025 | 01.01.2025 | geändert | RO/AGS 2025-006 |
+| Art. 2 Abs. 3 | 15.01.2025 | 01.01.2025 | eingefügt | RO/AGS 2025-006 |
+| Art. 5 Abs. 2 | 15.01.2025 | 01.01.2025 | geändert | RO/AGS 2025-006 |
