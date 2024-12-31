@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "427.150"
 title: "Interkantonale Vereinbarung über den schweizerischen Hochschulbereich"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/244082/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/255890/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1716"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Interkantonale Vereinbarung
 über den schweizerischen Hochschulbereich
 (Hochschulkonkordat)
-Vom 20. Juni 2013 (Stand 1. Januar 2017)
+Vom 20. Juni 2013 (Stand 1. Januar 2025)
 
 Die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK),
 gestützt auf Artikel 63a Absätze 3 und 4 der Schweizerischen Bundesverfassung
@@ -258,22 +258,27 @@ Beitritt erklärt.
 Beschluss
 20.06.2013
 23.06.2016
+25.10.2024
 
 Inkrafttreten
 01.01.2015
 01.01.2017
+01.01.2025
 
 Element
 Erlass
+Anhang 1
 Anhang 1
 
 Änderung
 Erstfassung
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2015/1-02
 2017/4-02
+2025/06-04
 
 7
 
@@ -283,126 +288,263 @@ AGS Fundstelle
 Element
 Erlass
 Anhang 1
+Anhang 1
 
 8
 
 Beschluss
 20.06.2013
 23.06.2016
+25.10.2024
 
 Inkrafttreten
 01.01.2015
 01.01.2017
+01.01.2025
 
 Änderung
 Erstfassung
+Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
 2015/1-02
 2017/4-02
+2025/06-04
 
 427.150
-Anhang 1 (Stand 1. Januar 2017)
-Vertretung im Hochschulrat gemäss Artikel 6 und Zuordnung von Punkten bei der
-Gewichtung der Stimmen bei Beschlüssen des Hochschulrats gemäss Artikel 7
-Die Berechnung der Punkte erfolgt alle zwei Jahre aufgrund der Durchschnittswerte
-der vorangehenden Jahre. Die Konferenz der Vereinbarungskantone veröffentlicht
-die jeweils aktuelle Zuteilung in diesem Anhang zur Vereinbarung. Die nachstehend
-aufgelisteten Punkte basieren auf dem Durchschnitt der Studierendenzahlen
-2014/2015 und 2015/2016 (Quelle: Bundesamt für Statistik) sowie auf den Angaben
-der Kantone.
-Vertretung im Hochschulrat und Punkteverteilung
-1. Vertretung der Universitätskantone im Hochschulrat
-Zürich: Universität Zürich, Zürcher Fachhochschule, Pädagogische
-Hochschule Zürich, Interkantonale Hochschule für Heilpädagogik
+Anhang 1 1 (Stand 1. Januar 2025)
+I. Vertretung im Hochschulrat gemäss Artikel 6 2
+Vertretung der Universitätskantone im Hochschulrat
+Zürich: Universität Zürich, Zürcher Fachhochschule,
+Interkantonale Hochschule für Heilpädagogik
 Bern: Universität Bern, Berner Fachhochschule, Pädagogische
-Hochschule Bern, Standorte der Haute école pédagogique BEJUNE im
-Kanton Bern
-Waadt: Universität Lausanne, Haute école pédagogique du canton de
-Vaud, Standorte der Haute école spécialisée de Suisse occidentale im
-Kanton Waadt
-Genf: Universität Genf, Standorte der Haute école spécialisée de Suisse
-occidentale im Kanton Genf
+Hochschule Bern, Standorte der Haute école pédagogique
+BEJUNE und der Haute école spécialisée de Suisse occidentale
+im Kanton Bern
+Waadt: Universität Lausanne, Haute école pédagogique du
+canton de Vaud, Standorte der Haute école spécialisée de
+Suisse occidentale im Kanton Waadt
+Genf: Universität Genf, Standorte der Haute école spécialisée
+de Suisse occidentale im Kanton Genf, IHEID Genf
 Basel-Stadt: Universität Basel, Standorte der Fachhochschule
 Nordwestschweiz im Kanton Basel-Stadt
-Freiburg: Universität Freiburg, Pädagogische Hochschule Freiburg,
-Standorte der Haute école spécialisée de Suisse occidentale im Kanton
-Freiburg
-St. Gallen: Universität St. Gallen, Pädagogische Hochschule St. Gallen,
-Schweizer Hochschule für Logopädie Rorschach, Standorte der
-Fachhochschule Ostschweiz im Kanton St. Gallen
+St. Gallen: Universität St. Gallen, Pädagogische Hochschule
+St. Gallen, Schweizer Hochschule für Logopädie Rorschach,
+Standorte der Ostschweizer Fachhochschule im Kanton
+St. Gallen
+Freiburg: Universität Freiburg, Pädagogische Hochschule
+Freiburg, Standorte der Haute école spécialisée de Suisse
+occidentale im Kanton Freiburg
 Luzern: Universität Luzern, Standorte der Fachhochschule
-Zentralschweiz (Hochschule Luzern) im Kanton Luzern, Pädagogische
-Hochschule Luzern
+Zentralschweiz im Kanton Luzern (Hochschule Luzern),
+Pädagogische Hochschule Luzern
+Tessin: Universität der italienischen Schweiz, Scuola
+universitaria professionale della Svizzera italiana
+Neuenburg: Universität Neuenburg, Standorte der Haute école
+spécialisée de Suisse occidentale und der Haute école
+pédagogique BEJUNE im Kanton Neuenburg
 
 1
 
 2
 
-Punkte 2
-45
-24
+Anzahl
+Studierende
+50'577.00
+27'515.50
 
-22
+26'920.50
+23'564.50
+15'271.50
+14'837.00
 
-20
-16
-13
+12'929.00
+12'421.50
+10'279.50
+5'928.00
 
-13
-
-11
-
-Anhang zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich
+Anhang 1 zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich
 (Hochschulkonkordat) vom 20. Juni 2013 (SAR 427.150)
-Beschluss der Konferenz der Vereinbarungskantone vom 23. Juni 2016; Inkrafttreten am
-1. Januar 2017
+Beschluss der Konferenz der Vereinbarungskantone vom 25. Oktober 2024; Inkrafttreten am
+1. Januar 2025.
 
 1
 
 427.150
-Tessin: Universität der italienischen Schweiz, Scuola universitaria
-professionale della Svizzera italiana
-Neuenburg: Universität Neuenburg, Standorte der Haute école
-spécialisée de Suisse occidentale im Kanton Neuenburg, Standorte der
-Haute école pédagogique BEJUNE im Kanton Neuenburg
+Weitere Vertretungen im Hochschulrat gemäss Art. 6
+Abs. 3 Hochschulkonkordat
+Aargau: Standorte der Fachhochschule Nordwestschweiz im
+Kanton Aargau
+Graubünden: Pädagogische Hochschule Graubünden,
+Fachhochschule Graubünden
+Zug: Pädagogische Hochschule Zug, Standorte der
+Fachhochschule Zentralschweiz im Kanton Zug (Hochschule
+Luzern)
+Jura: Standorte der Haute école spécialisée de Suisse
+occidentale und der Haute école pédagogique BEJUNE im
+Kanton Jura
+
+Anzahl
+Studierende
+3'353.00
+
+Nicht im Hochschulrat vertretene Kantone
+
+Anzahl
+Studierende
+5'008.50
+
+Wallis: Pädagogische Hochschule Wallis, Standorte der Haute
+école spécialisée de Suisse occidentale im Kanton Wallis,
+Universitäre Fernstudien Schweiz
+Basel-Landschaft: Standorte der Fachhochschule
+Nordwestschweiz im Kanton Basel-Landschaft
+Solothurn: Standorte der Fachhochschule Nordwestschweiz
+im Kanton Solothurn
+Thurgau: Pädagogische Hochschule Thurgau
+Schwyz: Pädagogische Hochschule Schwyz
+Schaffhausen: Pädagogische Hochschule Schaffhausen
+Nidwalden
+Obwalden
+Uri
+Appenzell-Ausserrhoden
+Appenzell-Innerrhoden
+Glarus
+
+2'296.50
+2'177.50
+443.50
+
+4'112.00
+3'680.00
+715.50
+342.00
+168.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+II. Zuordnung von Punkten bei der Gewichtung der Stimmen bei Beschlüssen
+des Hochschulrats gemäss Artikel 7
+Die Berechnung der Punkte erfolgt alle zwei Jahre aufgrund der Durchschnittswerte
+der Studierendenzahlen der vorangehenden Jahre. Die Konferenz der
+Vereinbarungskantone veröffentlicht die jeweils aktuelle Zuteilung in diesem Anhang
+zur Vereinbarung. Die nachstehend aufgelisteten Punkte basieren auf dem
+Durchschnitt der Studierendenzahlen 2022/2023 und 2023/2024 (Quelle: Bundesamt
+für Statistik) sowie auf den Angaben der Kantone.
+Gemäss Kommentar zum Hochschulkonkordat (Art. 7) werden die Punkte für die
+Gewichtung der Stimmen bei Beschlüssen des Hochschulrats proportional zur Anzahl
+Studierender, die durch den jeweiligen Kanton repräsentiert wird, verteilt. Die
+2
+
+427.150
+Trägerschaften erhalten pro 1'000 Studierende einen Punkt, wobei die
+Studierendenzahlen auf 1'000 ab- bzw. aufgerundet werden (Werte ≤ 499 werden
+abgerundet, Werte ≥ 500 werden aufgerundet). Trägerschaften mit weniger als 500
+Studierenden, die im Hochschulrat vertreten sind, erhalten gemäss Art. 7 Hochschulkonkordat jedoch einen Punkt.
+Gemäss Beschluss der Konferenz der Vereinbarungskantone des Hochschulkonkordats vom 26. Februar 2015 überlassen Hochschulträgerkantone, die nicht im
+Hochschulrat vertreten sind, die ihnen zustehenden Punkte für die Stimmengewichtung für jeweils vier Jahre einem Mitglied des Hochschulrats, das Mitträger
+derjenigen interkantonalen Hochschule ist, an deren Trägerschaft beide Kantone
+beteiligt sind. Entsprechend dem Beschluss vom 28. Oktober 2022 haben vier
+Kantone, die über Punkte verfügen, aber nicht im Hochschulrat vertreten sind, diese
+einem Mitglied des Hochschulrats überlassen:
+Kanton Basel-Landschaft:
+Kanton Solothurn:
+Kanton Thurgau:
+Kanton Wallis:
+
+4 Punkte an den Kanton Basel-Stadt
+4 Punkte an den Kanton Aargau
+1 Punkt an den Kanton St. Gallen
+5 Punkte an den Kanton Jura
+
+Somit resultiert für die Periode 2025/2026 folgende Verteilung der Punkte für die
+Gewichtung der Stimmen bei Beschlüssen des Hochschulrats:
+Vertretung der Universitätskantone
+im Hochschulrat
+Zürich
+Bern
+Waadt
+Genf
+Basel-Stadt
+St. Gallen
+Freiburg
+Luzern
+Tessin
+Neuenburg
+
+3
+
+Punkte
+51
+28
+27
+24
+15
+15
+13
+12
+10
+6
+
+Zugeteilte
+Punkte
+
+4 (BL)
+1 (TG)
+
+Total
+Punkte 3
+51
+28
+27
+24
+19
+16
+13
+12
+10
+6
+
+Beschluss der Konferenz der Vereinbarungskantone vom 25. Oktober 2024; Inkrafttreten am
+1. Januar 2025.
+
+3
+
+427.150
+
+4
+
+Weitere Vertretungen im Hochschulrat
+gemäss Art. 6 Abs. 3
+Hochschulkonkordat
+Aargau
+Jura
+Graubünden
+Zug
+
+3
+1
+2
+2
+
+4 (SO)
+5 (VS)
 
 7
 6
-
-2. Weitere Vertretungen im Hochschulrat gemäss Artikel 6 Absatz 3
-Gemäss Artikel 6 Absatz 3 wählt die Konferenz der Vereinbarungskantone jeweils
-auf vier Jahre jene vier weiteren Trägerkantone, die im Hochschulrat Einsitz
-nehmen. Basierend auf dieser Bestimmung können die Mitträgerkantone der unter
-Punkt 1 genannten Hochschulen und die Trägerkantone folgender Hochschulen in
-den Hochschulrat gewählt werden:
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-
-Pädagogische Hochschule Wallis
-Pädagogische Hochschule Graubünden
-Pädagogische Hochschule Thurgau
-Pädagogische Hochschule Schaffhausen
-Pädagogische Hochschule Schwyz
-Pädagogische Hochschule Zug
-Standorte der Haute école pédagogique BEJUNE im Kanton Jura
-Standorte der Fachhochschule Nordwestschweiz in den Kantonen Aargau,
-Basel-Landschaft, Solothurn
-Standorte der Haute école spécialisée de Suisse occidentale in den Kantonen
-Wallis und Jura
-Standorte der Fachhochschule Ostschweiz im Kanton Graubünden
-
-Die Zahl der Studierenden sämtlicher Hochschulen entspricht einem Total von
-193 Punkten. Davon entfallen 16 Punkte auf die unter Ziffer 2 des Anhangs
-aufgeführten Hochschulen.
-
 2
+2
+
+Punktetotal
+Total
+
+209
+
+14
+
+223
