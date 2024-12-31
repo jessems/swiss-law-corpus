@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.215.1.1"
 title: "ARRÊTÉ sur la composition des départements et les noms des services de l'administration"
 lang: "fr"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/248930/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/252117/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22358"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2023 jusqu'au 31.12.2024 (Actuelle)
-Document généré le : 24.12.2024
+Entrée en vigueur dès le 01.01.2025 jusqu'au 31.05.2025 (Actuelle)
+Document généré le : 13.05.2025
 
 ARRÊTÉ
 172.215.1.1
@@ -167,7 +167,7 @@ hommes.
 
 Art. 6
 
-1
+1, 3
 
 1 Le Département de la culture, des infrastructures et des ressources humaines comprend les services
 
@@ -178,7 +178,7 @@ Secrétariat général.
 
 b.
 
-Service des affaires culturelles.
+Direction générale de la culture.
 
 c.
 
@@ -196,9 +196,13 @@ f.
 
 Direction générale des ressources humaines.
 
-2 Ce département comprend les entités stratégiques suivantes : l'Office de l'accueil de jour des enfants
+g.
 
-et l'Unité de conseil et d'appui en management des organisations.
+Service cantonal de l'accueil de jour des enfants.
+
+2 Ce département comprend l'entité stratégique suivante : l'Office de la transformation numérique et de
+
+l'appui à l'administration.
 
 Art. 7
 
@@ -238,9 +242,11 @@ Art. 9
 2022.
 
 1
+3
 2
 
 Modifié par le arrêté du 21.12.2022 entré en vigueur le 01.01.2023
+Modifié par le arrêté du 18.12.2024 entré en vigueur le 01.01.2025
 Modifié par le arrêté du 21.06.2023 entré en vigueur le 01.07.2023
 
 3
