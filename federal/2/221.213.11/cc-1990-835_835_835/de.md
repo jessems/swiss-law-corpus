@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/835_835_835"
 title: "Verordnung vom 9. Mai 1990 über die Miete und Pacht von Wohn- und Geschäftsräumen (VMWG)"
 short: "VMWG"
 lang: "de"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/835_835_835/20200601/de/xml/fedlex-data-admin-ch-eli-cc-1990-835_835_835-20200601-de-xml-7.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/835_835_835/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1990-835_835_835-20250101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Miete und Pacht von Wohn- <br>und Geschäftsräumen
 
 (VMWG)
 
-vom 9. Mai 1990 (Stand am 1. Juni 2020)
+vom 9. Mai 1990 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -79,9 +79,9 @@ Bezieht der Vermieter Heizenergie oder Warmwasser aus einer nicht zur Liegenscha
 
 ###### Art. 6b[^5] Bezug von Elektrizität im Rahmen eines Zusammenschlusses zum Eigenverbrauch
 
-Der Vermieter kann im Rahmen eines Zusammenschlusses gemäss Artikel 17 EnG die Kosten nach Artikel 16 EnV als Nebenkosten in Rechnung stellen.
+Der Vermieter kann im Rahmen eines Zusammenschlusses gemäss Artikel 17 des Energiegesetzes vom 30. September 2016[^6] die Kosten nach Artikel 16*a* und 16*b* der Energieverordnung vom 1. November 2017[^7] als Nebenkosten in Rechnung stellen.
 
-###### Art. 6c[^6] Energiespar-Contracting
+###### Art. 6c[^8] Energiespar-Contracting
 
 <sup>1</sup> Ein Energiespar-Contracting liegt vor, wenn ein Dienstleister sich gegen Vergütung verpflichtet, den Energieverbrauch einer Liegenschaft durch geeignete Energiesparmassnahmen zu senken.
 
@@ -150,15 +150,15 @@ Als offensichtlich übersetzt im Sinne von Artikel 269 OR gilt ein Kaufpreis, de
 
 ###### Art. 12 Kostensteigerungen (Art. 269a Bst. b OR)
 
-<sup>1</sup> Als Kostensteigerungen im Sinne von Artikel 269*a* Buchstabe b OR gelten insbesondere Erhöhungen des Hypothekarzinssatzes, der Gebühren, Objektsteuern, Baurechtszinse, Versicherungsprämien sowie Erhöhungen der Unterhaltskosten.[^7]
+<sup>1</sup> Als Kostensteigerungen im Sinne von Artikel 269*a* Buchstabe b OR gelten insbesondere Erhöhungen des Hypothekarzinssatzes, der Gebühren, Objektsteuern, Baurechtszinse, Versicherungsprämien sowie Erhöhungen der Unterhaltskosten.[^9]
 
 <sup>2</sup> Aus Handänderungen sich ergebende Kosten gelten als Teil der Erwerbskosten und nicht als Kostensteigerungen.
 
-###### Art. 12a[^8] Referenzzinssatz für Hypotheken
+###### Art. 12a[^10] Referenzzinssatz für Hypotheken
 
-<sup>1</sup> Für Mietzinsanpassungen aufgrund von Änderungen des Hypothekarzinssatzes gilt ein Referenzzinssatz. Dieser stützt sich auf den vierteljährlich erhobenen, volumengewichteten Durchschnittszinssatz für inländische Hypothekarforderungen und wird durch kaufmännische Rundung in Viertelprozenten festgesetzt.[^9]
+<sup>1</sup> Für Mietzinsanpassungen aufgrund von Änderungen des Hypothekarzinssatzes gilt ein Referenzzinssatz. Dieser stützt sich auf den vierteljährlich erhobenen, volumengewichteten Durchschnittszinssatz für inländische Hypothekarforderungen und wird durch kaufmännische Rundung in Viertelprozenten festgesetzt.[^11]
 
-<sup>2</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^10] gibt den Referenzzinssatz vierteljährlich bekannt.[^11]
+<sup>2</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^12] gibt den Referenzzinssatz vierteljährlich bekannt.[^13]
 
 <sup>3</sup> Das WBF kann für den technischen Vollzug der Datenerhebung und die Berechnung des Durchschnittszinssatzes für inländische Hypothekarforderungen Dritte beiziehen.
 
@@ -182,7 +182,7 @@ Bei Hypothekarzinssenkungen sind die Mietzinse entsprechend herabzusetzen oder d
 
 <sup>4</sup> Bei Mietzinsanpassungen infolge von Hypothekarzinsänderungen ist im Übrigen zu berücksichtigen, ob und inwieweit frühere Hypothekarzinsänderungen zu Mietzinsanpassungen geführt haben.
 
-###### Art. 14[^12] Mehrleistungen des Vermieters (Art. 269a Bst. b OR)
+###### Art. 14[^14] Mehrleistungen des Vermieters (Art. 269a Bst. b OR)
 
 <sup>1</sup> Als Mehrleistungen im Sinne von Artikel 269*a* Buchstabe b OR gelten Investitionen für wertvermehrende Verbesserungen, die Vergrösserung der Mietsache sowie zusätzliche Nebenleistungen. Die Kosten umfassender Überholungen gelten in der Regel zu 50–70 Prozent als wertvermehrende Investitionen.
 
@@ -198,7 +198,7 @@ Als Mehrleistungen gelten auch die folgenden energetischen Verbesserungen:
 
 <sup>3</sup> Als Mehrleistung kann nur der Teil der Kosten geltend gemacht werden, der die Kosten zur Wiederherstellung oder Erhaltung des ursprünglichen Zustandes übersteigt.
 
-<sup>3bis</sup> Förderbeiträge, die für wertvermehrende Verbesserungen gewährt werden, sind vom Betrag der Mehrleistungen abzuziehen.[^13]
+<sup>3bis</sup> Förderbeiträge, die für wertvermehrende Verbesserungen gewährt werden, sind vom Betrag der Mehrleistungen abzuziehen.[^15]
 
 <sup>4</sup> Mietzinserhöhungen wegen wertvermehrender Investitionen und energetischer Verbesserungen sind nicht missbräuchlich, wenn sie den angemessenen Satz für Verzinsung, Amortisation und Unterhalt der Investition nicht überschreiten.
 
@@ -214,15 +214,15 @@ Als Mehrleistungen gelten auch die folgenden energetischen Verbesserungen:
 
 Zum Ausgleich der Teuerung auf dem risikotragenden Kapital im Sinne von Artikel 269*a* Buchstabe e OR darf der Mietzins um höchstens 40 Prozent der Steigerung des Landesindexes der Konsumentenpreise erhöht werden.
 
-###### Art. 17 Indexierte Mietzinse[^14] (Art. 269b OR)
+###### Art. 17 Indexierte Mietzinse[^16] (Art. 269b OR)
 
-<sup>1</sup> Haben die Parteien für die Miete einer Wohnung einen indexierten Mietzins vereinbart, darf die jeweilige Mietzinserhöhung die Zunahme des Landesindexes der Konsumentenpreise nicht übersteigen.[^15]
+<sup>1</sup> Haben die Parteien für die Miete einer Wohnung einen indexierten Mietzins vereinbart, darf die jeweilige Mietzinserhöhung die Zunahme des Landesindexes der Konsumentenpreise nicht übersteigen.[^17]
 
 <sup>2</sup> Bei einer Senkung des Landesindexes ist der Mietzins entsprechend anzupassen.
 
-<sup>3</sup> Mietzinserhöhungen gestützt auf den Landesindex der Konsumentenpreise können unter Einhaltung einer Frist von mindestens 30 Tagen auf ein Monatsende angekündigt werden.[^16]
+<sup>3</sup> Mietzinserhöhungen gestützt auf den Landesindex der Konsumentenpreise können unter Einhaltung einer Frist von mindestens 30 Tagen auf ein Monatsende angekündigt werden.[^18]
 
-<sup>4</sup> Ein Mietvertrag ist im Sinne von Artikel 269*b* OR für fünf Jahre abgeschlossen, wenn der Vertrag durch den Vermieter für die Dauer von mindestens fünf Jahren nicht gekündigt werden kann.[^17]
+<sup>4</sup> Ein Mietvertrag ist im Sinne von Artikel 269*b* OR für fünf Jahre abgeschlossen, wenn der Vertrag durch den Vermieter für die Dauer von mindestens fünf Jahren nicht gekündigt werden kann.[^19]
 
 ###### Art. 18 Unvollständige Mietzinsanpassung
 
@@ -234,13 +234,13 @@ Macht der Vermieter die ihm zustehende Mietzinsanpassung nicht vollständig gelt
 
 Das Formular für die Mitteilung von Mietzinserhöhungen und anderen einseitigen Vertragsänderungen im Sinne von Artikel 269*d* OR muss enthalten:
 
-- a.[^18]
+- a.[^20]
   Für Mietzinserhöhungen:
   - 1. den bisherigen Mietzins und die bisherige Belastung des Mieters für Nebenkosten;
   - 2. den neuen Mietzins und die neue Belastung des Mieters für Nebenkosten;
   - 3. den Zeitpunkt, auf den die Erhöhung in Kraft tritt;
   - 4. die klare Begründung der Erhöhung. Werden mehrere Erhöhungsgründe geltend gemacht, so sind diese je in Einzelbeträgen auszuweisen;
-  - 5[^19]. bei Mehrleistungen die Angabe, ob der Vermieter Förderbeiträge für wertvermehrende Verbesserungen erhält.
+  - 5[^21]. bei Mehrleistungen die Angabe, ob der Vermieter Förderbeiträge für wertvermehrende Verbesserungen erhält.
 - b.
   Für andere einseitige Vertragsänderungen:
   - 1. die Umschreibung dieser Forderung;
@@ -251,11 +251,11 @@ Das Formular für die Mitteilung von Mietzinserhöhungen und anderen einseitigen
   - 1. die gesetzlichen Voraussetzungen der Anfechtung;
   - 2. das Verzeichnis der Schlichtungsbehörden und ihre örtliche Zuständigkeit.
 
-<sup>1bis</sup> Erfolgt die Begründung in einem Begleitschreiben, so hat der Vermieter im Formular ausdrücklich darauf hinzuweisen.[^20]
+<sup>1bis</sup> Erfolgt die Begründung in einem Begleitschreiben, so hat der Vermieter im Formular ausdrücklich darauf hinzuweisen.[^22]
 
-<sup>2</sup> Die Absätze 1 und 1<sup>bis</sup> gelten ferner sinngemäss, wenn der Vermieter den Mietzins einem vereinbarten Index anpasst oder ihn aufgrund der vereinbarten Staffelung erhöht. Bei indexgebundenen Mietverhältnissen darf die Mitteilung frühestens nach der öffentlichen Bekanntgabe des neuen Indexstandes erfolgen. Bei gestaffelten Mietzinsen darf die Mitteilung frühestens vier Monate vor Eintritt jeder Mietzinserhöhung erfolgen. Die Kantone können als rechtsgenügendes Formular in diesem Fall die Kopie der Mietzinsvereinbarung bezeichnen.[^21]
+<sup>2</sup> Die Absätze 1 und 1<sup>bis</sup> gelten ferner sinngemäss, wenn der Vermieter den Mietzins einem vereinbarten Index anpasst oder ihn aufgrund der vereinbarten Staffelung erhöht. Bei indexgebundenen Mietverhältnissen darf die Mitteilung frühestens nach der öffentlichen Bekanntgabe des neuen Indexstandes erfolgen. Bei gestaffelten Mietzinsen darf die Mitteilung frühestens vier Monate vor Eintritt jeder Mietzinserhöhung erfolgen. Die Kantone können als rechtsgenügendes Formular in diesem Fall die Kopie der Mietzinsvereinbarung bezeichnen.[^23]
 
-<sup>3</sup> Die Absätze 1 und 1<sup>bis</sup> sind sinngemäss anzuwenden, wenn die Kantone im Sinne von Artikel 270 Absatz 2 OR die Verwendung des Formulars beim Abschluss eines neuen Mietvertrags obligatorisch erklären.[^22]
+<sup>3</sup> Die Absätze 1 und 1<sup>bis</sup> sind sinngemäss anzuwenden, wenn die Kantone im Sinne von Artikel 270 Absatz 2 OR die Verwendung des Formulars beim Abschluss eines neuen Mietvertrags obligatorisch erklären.[^24]
 
 <sup>4</sup> Die Kantone sorgen dafür, dass in den Gemeinden Formulare in genügender Zahl zur Verfügung stehen. Sie können zu diesem Zweck eigene Formulare in den Gemeindekanzleien auflegen.
 
@@ -265,15 +265,15 @@ Das Formular für die Mitteilung von Mietzinserhöhungen und anderen einseitigen
 
 <sup>2</sup> Im Schlichtungsverfahren kann der Mieter verlangen, dass für alle geltend gemachten Gründe der Mietzinserhöhung die sachdienlichen Belege vorgelegt werden.
 
-###### Art. 21 Aufgaben der Schlichtungsbehörden (Art. 201 und 208 ZPO<sup>[^23]</sup>)<sup>[^24]</sup>
+###### Art. 21 Aufgaben der Schlichtungsbehörden (Art. 201 und 208 ZPO<sup>[^25]</sup>)<sup>[^26]</sup>
 
-<sup>1</sup> Die Schlichtungsbehörden haben im Schlichtungsverfahren eine Einigung der Parteien anzustreben, die sich auf das gesamte Mietverhältnis (Höhe des Mietzinses, Dauer des Vertrags, Kündigungsfrist usw.) erstreckt.[^25]
+<sup>1</sup> Die Schlichtungsbehörden haben im Schlichtungsverfahren eine Einigung der Parteien anzustreben, die sich auf das gesamte Mietverhältnis (Höhe des Mietzinses, Dauer des Vertrags, Kündigungsfrist usw.) erstreckt.[^27]
 
 <sup>2</sup> Die Schlichtungsbehörden sind verpflichtet, Mieter und Vermieter ausserhalb eines Anfechtungsverfahrens, insbesondere vor Abschluss eines Mietvertrags, zu beraten. Sie haben namentlich Mietern und Vermietern behilflich zu sein, sich selbst ein Urteil darüber zu bilden, ob ein Mietzins missbräuchlich ist.
 
 <sup>3</sup> Die Schlichtungsbehörden können einzelne Mitglieder oder das Sekretariat mit der Beratung betrauen.
 
-###### Art. 22[^26] Zusammensetzung der Schlichtungsbehörden (Art. 200 Abs. 1 ZPO<sup>[^27]</sup>)<sup>[^28]</sup>
+###### Art. 22[^28] Zusammensetzung der Schlichtungsbehörden (Art. 200 Abs. 1 ZPO<sup>[^29]</sup>)<sup>[^30]</sup>
 
 Die Kantone sind verpflichtet, die Zusammensetzung der Schlichtungsbehörden und deren Zuständigkeit periodisch zu veröffentlichen.
 
@@ -291,7 +291,7 @@ Das WBF ist mit dem Vollzug beauftragt.
 
 ###### Art. 25 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 10. Juli 1972[^29] über Massnahmen gegen Missbräuche im Mietwesen wird aufgehoben.
+Die Verordnung vom 10. Juli 1972[^31] über Massnahmen gegen Missbräuche im Mietwesen wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen
 
@@ -307,11 +307,11 @@ Die Verordnung vom 10. Juli 1972[^29] über Massnahmen gegen Missbräuche im Mie
 
 Diese Verordnung tritt am 1. Juli 1990 in Kraft.
 
-# Schlussbestimmung der Änderung vom 26. Juni 1996<sup>[^30]</sup>
+# Schlussbestimmung der Änderung vom 26. Juni 1996<sup>[^32]</sup>
 
 Die Vereinbarung einer vollen Indexierung nach Artikel 17 Absatz 1 vor dem Inkrafttreten dieser Verordnungsänderung ist möglich, soweit sie erst nach dem Inkrafttreten wirksam wird.
 
-# Übergangsbestimmungen der Änderung vom 28. November 2007<sup>[^31]</sup>
+# Übergangsbestimmungen der Änderung vom 28. November 2007<sup>[^33]</sup>
 
 <sup>1</sup> Bis zur erstmaligen Veröffentlichung des hypothekarischen Referenzzinssatzes gilt für Mietzinsanpassungen aufgrund von Veränderungen des Hypothekarzinssatzes das bisherige Recht.
 
@@ -321,30 +321,32 @@ Die Vereinbarung einer vollen Indexierung nach Artikel 17 Absatz 1 vor dem Inkra
 [^2]: Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
 [^3]: Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2120).
 [^4]: Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2120).
-[^5]: Eingefügt durch Anhang 7 Ziff. II 1 der Energieverordnung vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6889).
-[^6]: Eingefügt durch Ziff. I der V vom 29. April 2020, in Kraft seit 1. Juni 2020 (AS 2020 1511).
-[^7]: Fassung gemäss Ziff. I der V vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 7021).
-[^8]: Eingefügt durch Ziff. I der V vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 7021).
-[^9]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 4907).
-[^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^5]: Eingefügt durch Anhang 7 Ziff. II 1 der Energieverordnung vom 1. Nov. 2017 (AS 2017 6889). Fassung gemäss Anhang Ziff. 1 der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^6]: SR 730.0
+[^7]: SR 730.01
+[^8]: Eingefügt durch Ziff. I der V vom 29. April 2020, in Kraft seit 1. Juni 2020 (AS 2020 1511).
+[^9]: Fassung gemäss Ziff. I der V vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 7021).
+[^10]: Eingefügt durch Ziff. I der V vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 7021).
 [^11]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 4907).
-[^12]: Fassung gemäss Ziff. I der V vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 7021).
-[^13]: Eingefügt durch Ziff. I der V vom 15. Jan. 2014, in Kraft seit 1. Juli 2014 (AS 2014 417).
+[^12]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^13]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 4907).
 [^14]: Fassung gemäss Ziff. I der V vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 7021).
-[^15]: Fassung gemäss Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2120). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-[^16]: Eingefügt durch Ziff. I der V vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 7021).
-[^17]: Eingefügt durch Ziff. I der V vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 7021).
-[^18]: Fassung gemäss Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2120).
-[^19]: Eingefügt durch Ziff. I der V vom 15. Jan. 2014, in Kraft seit 1. Juli 2014 (AS 2014 417).
-[^20]: Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2120).
-[^21]: Fassung gemäss Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2120).
-[^22]: Fassung gemäss Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2120).
-[^23]: Zivilprozessordnung vom 19. Dez. 2008 (SR 272).
-[^24]: Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
-[^25]: Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
-[^26]: Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
-[^27]: SR 272
-[^28]: Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
-[^29]: [AS 1972 1559; 1975 173; 1977 2233; 1978 74 1965; 1983 256; 1989 1856]
-[^30]: AS 1996 2120
-[^31]: AS 2007 7021
+[^15]: Eingefügt durch Ziff. I der V vom 15. Jan. 2014, in Kraft seit 1. Juli 2014 (AS 2014 417).
+[^16]: Fassung gemäss Ziff. I der V vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 7021).
+[^17]: Fassung gemäss Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2120). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+[^18]: Eingefügt durch Ziff. I der V vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 7021).
+[^19]: Eingefügt durch Ziff. I der V vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 7021).
+[^20]: Fassung gemäss Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2120).
+[^21]: Eingefügt durch Ziff. I der V vom 15. Jan. 2014, in Kraft seit 1. Juli 2014 (AS 2014 417).
+[^22]: Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2120).
+[^23]: Fassung gemäss Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2120).
+[^24]: Fassung gemäss Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2120).
+[^25]: Zivilprozessordnung vom 19. Dez. 2008 (SR 272).
+[^26]: Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
+[^27]: Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
+[^28]: Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
+[^29]: SR 272
+[^30]: Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
+[^31]: [AS 1972 1559; 1975 173; 1977 2233; 1978 74 1965; 1983 256; 1989 1856]
+[^32]: AS 1996 2120
+[^33]: AS 2007 7021

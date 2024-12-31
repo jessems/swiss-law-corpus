@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/835_835_835"
 title: "Ordonnance du 9 mai 1990 sur le bail à loyer et le bail à ferme d'habitations et de locaux commerciaux (OBLF)"
 short: "OBLF"
 lang: "fr"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/835_835_835/20200601/fr/xml/fedlex-data-admin-ch-eli-cc-1990-835_835_835-20200601-fr-xml-7.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/835_835_835/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1990-835_835_835-20250101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le bail à loyer et le bail à ferme d’habitations et de loc
 
 (OBLF)
 
-du 9 mai 1990 (État le 1<sup>er</sup> juin 2020)
+du 9 mai 1990 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -79,9 +79,9 @@ Peuvent entrer en ligne de compte les dépenses effectives lorsque le bailleur s
 
 ###### Art. 6b[^5] Achat d’électricité dans le cadre d’un regroupement à des fins de consommation propre
 
-Dans le cadre d’un regroupement au sens de l’art. 17 LEne, le bailleur peut facturer les coûts visés à l’art. 16 OEne en tant que coûts accessoires.
+Dans le cadre d’un regroupement au sens de l’art. 17 de la loi du 30 septembre 2016 sur l’énergie<sup>[^6]</sup>, le bailleur peut facturer les coûts visés aux art. 16*a* et 16*b* de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’énergie<sup>[^7]</sup> en tant que coûts accessoires
 
-###### Art. 6c[^6] Contrat de performance énergétique
+###### Art. 6c[^8] Contrat de performance énergétique
 
 <sup>1</sup> Il y a contrat de performance énergétique lorsqu’un prestataire s’engage, contre rémunération, à réduire la consommation d’énergie d’un immeuble par des mesures d’économie d’énergie appropriées.
 
@@ -132,7 +132,7 @@ La formule destinée à notifier au locataire le congé au sens de l’art. 266*
 - d. les conditions légales dans lesquelles le locataire peut contester le congé et demander la prolongation du bail (art. 271 à 273 CO);
 - e. la liste des autorités de conciliation et leur compétence à raison du lieu.
 
-<sup>2</sup> Les cantons veillent à ce qu’un nombre suffisant de formules soit disponible dans les communes. A cette fin, ils peuvent déposer les formules établies par leurs soins auprès des secrétariats communaux.
+<sup>2</sup> Les cantons veillent à ce qu’un nombre suffisant de formules soit disponible dans les communes. À cette fin, ils peuvent déposer les formules établies par leurs soins auprès des secrétariats communaux.
 
 ###### Art. 10 Prix d’achat manifestement exagéré (art. 269 CO)
 
@@ -150,15 +150,15 @@ Un prix d’achat est manifestement exagéré au sens de l’art. 269 CO lorsqu�
 
 ###### Art. 12 Hausse de coûts (art. 269a, let. b, CO)
 
-<sup>1</sup> Sont réputées hausses de coûts au sens de l’art. 269*a*, let. b, CO les augmentations du taux hypothécaire, des taxes, des impôts sur les immeubles, des rentes de droits de superficie, des primes d’assurance ainsi que des frais d’entretien.[^7]
+<sup>1</sup> Sont réputées hausses de coûts au sens de l’art. 269*a*, let. b, CO les augmentations du taux hypothécaire, des taxes, des impôts sur les immeubles, des rentes de droits de superficie, des primes d’assurance ainsi que des frais d’entretien.[^9]
 
 <sup>2</sup> Les coûts résultant de l’aliénation de l’immeuble sont réputés faire partie des frais d’acquisition et ne sont pas considérés comme des hausses de coûts.
 
-###### Art. 12a[^8] Taux hypothécaire de référence
+###### Art. 12a[^10] Taux hypothécaire de référence
 
-<sup>1</sup> Un taux de référence est établi pour les adaptations de loyer fondées sur une modification du taux hypothécaire. Il est basé sur le taux d’intérêt moyen pondéré des créances hypothécaires en Suisse établi trimestriellement et il est arrondi selon les règles commerciales au quart de pour-cent.[^9]
+<sup>1</sup> Un taux de référence est établi pour les adaptations de loyer fondées sur une modification du taux hypothécaire. Il est basé sur le taux d’intérêt moyen pondéré des créances hypothécaires en Suisse établi trimestriellement et il est arrondi selon les règles commerciales au quart de pour-cent.[^11]
 
-<sup>2</sup> Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^10] publie le taux de référence chaque trimestre.[^11]
+<sup>2</sup> Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^12] publie le taux de référence chaque trimestre.[^13]
 
 <sup>3</sup> Le DEFR peut faire appel à des tiers pour l’exécution technique du relevé des données et pour le calcul du taux d’intérêt moyen des créances hypothécaires en Suisse.
 
@@ -182,7 +182,7 @@ S’il se produit une baisse du taux hypothécaire, le loyer doit être réduit 
 
 <sup>4</sup> Lors d’une modification du loyer faisant suite à une variation du taux hypothécaire, il y a lieu de voir en outre si et dans quelle mesure les variations antérieures ont entraîné une modification du loyer.
 
-###### Art. 14[^12] Prestations supplémentaires du bailleur (art. 269a, let. b, CO)
+###### Art. 14[^14] Prestations supplémentaires du bailleur (art. 269a, let. b, CO)
 
 <sup>1</sup> Sont réputés prestations supplémentaires du bailleur au sens de l’art. 269*a*, let. b, CO les investissements qui aboutissent à des améliorations créant des plus-values, l’agrandissement de la chose louée ainsi que les prestations accessoires supplémentaires. En règle générale, les frais causés par d’importantes réparations sont considérés, à raison de 50 à 70 %, comme des investissements créant des plus-values.
 
@@ -198,7 +198,7 @@ Sont aussi réputées prestations supplémentaires les améliorations énergéti
 
 <sup>3</sup> Est considérée comme prestation supplémentaire uniquement la part des coûts d’investissement qui excède les coûts de rétablissement ou de maintien de l’état initial de la chose louée.
 
-<sup>3bis</sup> Les aides octroyées pour des améliorations créant des plus-values doivent être déduites du montant de la prestation supplémentaire.[^13]
+<sup>3bis</sup> Les aides octroyées pour des améliorations créant des plus-values doivent être déduites du montant de la prestation supplémentaire.[^15]
 
 <sup>4</sup> Les hausses de loyer fondées sur des investissements créant des plus-values et sur des améliorations énergétiques sont réputées non abusives lorsqu’elles ne servent qu’à couvrir équitablement les frais d’intérêts, d’amortissement et d’entretien résultant de l’investissement.
 
@@ -214,15 +214,15 @@ Sont aussi réputées prestations supplémentaires les améliorations énergéti
 
 L’augmentation de loyer visant à compenser le renchérissement pour le capital exposé aux risques au sens de l’art. 269*a*, let. e, CO ne peut dépasser 40 % de la hausse de l’indice suisse des prix à la consommation.
 
-###### Art. 17 Loyers indexés[^14] (art. 269b CO)
+###### Art. 17 Loyers indexés[^16] (art. 269b CO)
 
-<sup>1</sup> Si les parties ont conclu, pour un bail d’habitation, une convention prévoyant l’indexation du loyer, l’augmentation de ce dernier ne pourra dépasser la hausse de l’indice suisse des prix à la consommation.[^15]
+<sup>1</sup> Si les parties ont conclu, pour un bail d’habitation, une convention prévoyant l’indexation du loyer, l’augmentation de ce dernier ne pourra dépasser la hausse de l’indice suisse des prix à la consommation.[^17]
 
 <sup>2</sup> En cas de baisse de l’indice, les loyers doivent être adaptés en proportion.
 
-<sup>3</sup> Les hausses de loyer basées sur l’indice suisse des prix à la consommation peuvent être notifiées pour la fin d’un mois moyennant un préavis minimum de 30 jours.[^16]
+<sup>3</sup> Les hausses de loyer basées sur l’indice suisse des prix à la consommation peuvent être notifiées pour la fin d’un mois moyennant un préavis minimum de 30 jours.[^18]
 
-<sup>4</sup> Un bail est conclu pour cinq ans au sens de l’art. 269*b* CO si le bailleur ne peut donner le congé pour une durée minimale de cinq ans.[^17]
+<sup>4</sup> Un bail est conclu pour cinq ans au sens de l’art. 269*b* CO si le bailleur ne peut donner le congé pour une durée minimale de cinq ans.[^19]
 
 ###### Art. 18 Adaptation partielle
 
@@ -234,13 +234,13 @@ Lorsque le bailleur n’adapte que partiellement le loyer, il doit indiquer, en 
 
 La formule destinée à communiquer au locataire les hausses de loyer et autres modifications unilatérales du contrat au sens de l’art. 269*d* CO doit contenir:
 
-- a.[^18]
+- a.[^20]
   pour les hausses de loyer:
   - 1. le montant de l’ancien loyer et l’ancien état des charges,
   - 2. le montant du nouveau loyer et le nouvel état des charges,
   - 3. la date d’entrée en vigueur de la hausse,
   - 4. les motifs précis de la hausse. Lorsque la hausse repose sur plusieurs motifs, les montants correspondant à chacun d’entre eux sont à détailler,
-  - 5.[^19] en cas de prestations supplémentaires, l’indication que le bailleur reçoit des aides pour des améliorations créant des plus-values;
+  - 5.[^21] en cas de prestations supplémentaires, l’indication que le bailleur reçoit des aides pour des améliorations créant des plus-values;
 - b.
   pour les autres modifications unilatérales du contrat:
   - 1. la désignation des prétentions,
@@ -251,13 +251,13 @@ La formule destinée à communiquer au locataire les hausses de loyer et autres 
   - 1. les conditions légales dans lesquelles le locataire peut contester le bien-fondé de la prétention,
   - 2. la liste des autorités de conciliation existant dans le canton et leur compétence à raison du lieu.
 
-<sup>1bis</sup> Si le motif figure dans une lettre d’accompagnement, le bailleur doit se référer expressément à cette lettre dans la formule officielle.[^20]
+<sup>1bis</sup> Si le motif figure dans une lettre d’accompagnement, le bailleur doit se référer expressément à cette lettre dans la formule officielle.[^22]
 
-<sup>2</sup> En outre, les al. 1 et 1<sup>bis</sup> s’appliquent par analogie lorsque le bailleur augmente le loyer selon un indice ou un échelonnement convenus. Lorsque le loyer est indexé, la hausse ne peut être notifiée qu’à partir du moment où le nouvel indice est publié officiellement. Lorsque la hausse est fixée selon un échelonnement convenu, chaque augmentation sera communiquée au plus tôt quatre mois avant son entrée en vigueur. Les cantons peuvent décréter dans ce cas que la copie de la convention est admise comme formule au sens du présent article.[^21]
+<sup>2</sup> En outre, les al. 1 et 1<sup>bis</sup> s’appliquent par analogie lorsque le bailleur augmente le loyer selon un indice ou un échelonnement convenus. Lorsque le loyer est indexé, la hausse ne peut être notifiée qu’à partir du moment où le nouvel indice est publié officiellement. Lorsque la hausse est fixée selon un échelonnement convenu, chaque augmentation sera communiquée au plus tôt quatre mois avant son entrée en vigueur. Les cantons peuvent décréter dans ce cas que la copie de la convention est admise comme formule au sens du présent article.[^23]
 
-<sup>3</sup> Les al. 1 et 1<sup>bis</sup> sont applicables par analogie lorsque les cantons rendent obligatoire, au sens de l’art. 270, al. 2, CO, l’utilisation de la formule lors de la conclusion d’un nouveau contrat de bail.[^22]
+<sup>3</sup> Les al. 1 et 1<sup>bis</sup> sont applicables par analogie lorsque les cantons rendent obligatoire, au sens de l’art. 270, al. 2, CO, l’utilisation de la formule lors de la conclusion d’un nouveau contrat de bail.[^24]
 
-<sup>4</sup> Les cantons veillent à ce qu’un nombre suffisant de formules soit disponible dans les communes. A cette fin, ils peuvent déposer les formules établies par leurs soins auprès des secrétariats communaux.
+<sup>4</sup> Les cantons veillent à ce qu’un nombre suffisant de formules soit disponible dans les communes. À cette fin, ils peuvent déposer les formules établies par leurs soins auprès des secrétariats communaux.
 
 ###### Art. 20 Obligation du bailleur de motiver les hausses (art. 269d, al. 2 et 3, CO)
 
@@ -265,15 +265,15 @@ La formule destinée à communiquer au locataire les hausses de loyer et autres 
 
 <sup>2</sup> Au cours de la procédure de conciliation, le locataire peut exiger la présentation des pièces justificatives pour tous les motifs que le bailleur fait valoir.
 
-###### Art. 21 Tâches des autorités de conciliation (art. 201 et 208 CPC<sup>[^23]</sup>)<sup>[^24]</sup>
+###### Art. 21 Tâches des autorités de conciliation (art. 201 et 208 CPC<sup>[^25]</sup>)<sup>[^26]</sup>
 
-<sup>1</sup> Au cours de la procédure de conciliation, l’autorité de conciliation doit s’efforcer d’amener les parties à un accord sur l’ensemble des questions réglées dans le bail (montant du loyer, durée du contrat, congé, etc.).[^25]
+<sup>1</sup> Au cours de la procédure de conciliation, l’autorité de conciliation doit s’efforcer d’amener les parties à un accord sur l’ensemble des questions réglées dans le bail (montant du loyer, durée du contrat, congé, etc.).[^27]
 
 <sup>2</sup> L’autorité de conciliation a l’obligation de conseiller locataires et bailleurs, même indépendamment d’une procédure de contestation, en particulier avant la conclusion d’un contrat de bail. Elle doit notamment aider locataires et bailleurs à déterminer si un loyer est abusif.
 
 <sup>3</sup> Elle peut confier le soin de donner ces conseils à ses membres ou à son secrétariat.
 
-###### Art. 22[^26] Composition des autorités de conciliation (art. 200, al. 1, CPC<sup>[^27]</sup>)
+###### Art. 22[^28] Composition des autorités de conciliation (art. 200, al. 1, CPC<sup>[^29]</sup>)
 
 Les cantons ont l’obligation de rendre publiques, périodiquement, la composition des autorités de conciliation et la compétence de ces dernières à raison du lieu.
 
@@ -291,7 +291,7 @@ Le DEFR est chargé de l’exécution.
 
 ###### Art. 25 Abrogation de l’ancien droit
 
-L’ordonnance du 10 juillet 1972 concernant des mesures contre les abus dans le secteur locatif[^28] est abrogée.
+L’ordonnance du 10 juillet 1972 concernant des mesures contre les abus dans le secteur locatif[^30] est abrogée.
 
 ###### Art. 26 Dispositions transitoires
 
@@ -307,11 +307,11 @@ L’ordonnance du 10 juillet 1972 concernant des mesures contre les abus dans le
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 1990.
 
-# Disposition finale de la modification du 26 juin 1996[^29]
+# Disposition finale de la modification du 26 juin 1996[^31]
 
 Il est possible de convenir d’une indexation intégrale au sens de l’art. 17, al. 1, avant l’entrée en vigueur de la présente modification dans la mesure où elle ne prend effet qu’après la date de l’entrée en vigueur.
 
-# Dispositions transitoires de la modification du 28 novembre 2007[^30]
+# Dispositions transitoires de la modification du 28 novembre 2007[^32]
 
 <sup>1</sup> Jusqu’à la première publication du taux d’intérêt de référence, le droit en vigueur s’applique aux adaptations de loyer basées sur des modifications du taux hypothécaire.
 
@@ -321,29 +321,31 @@ Il est possible de convenir d’une indexation intégrale au sens de l’art. 17
 [^2]: Nouvelle teneur selon le ch. II 4 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
 [^3]: Introduit par le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996 (RO 1996 2120).
 [^4]: Introduit par le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996 (RO 1996 2120).
-[^5]: Introduit par l’annexe 7 ch. II 1 de l’O du 1er nov. 2017 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6889).
-[^6]: Introduit par le ch. I de l’O du 29 avr. 2020, en vigueur depuis le 1er juin 2020 (RO 2020 1511).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 7021).
-[^8]: Introduit par le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 7021).
-[^9]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 4907).
-[^10]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^5]: Introduit par l’annexe 7 ch. II 1 de l’O du 1er nov. 2017 sur l’énergie (RO 2017 6889). Nouvelle teneur selon l’annexe ch. 1 de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 702).
+[^6]: RS 730.0
+[^7]: RS 730.01
+[^8]: Introduit par le ch. I de l’O du 29 avr. 2020, en vigueur depuis le 1er juin 2020 (RO 2020 1511).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 7021).
+[^10]: Introduit par le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 7021).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 4907).
-[^12]: Nouvelle teneur selon le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 7021).
-[^13]: Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 417).
+[^12]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^13]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 4907).
 [^14]: Nouvelle teneur selon le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 7021).
-[^15]: Nouvelle teneur selon le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 7021).
-[^16]: Introduit par le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 7021).
-[^17]: Introduit par le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 7021).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996 (RO 1996 2120).
-[^19]: Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 417).
-[^20]: Introduit par le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996 (RO 1996 2120).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996 (RO 1996 2120).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996 (RO 1996 2120).
-[^23]: CPC du 19 déc. 2008 (RS 272).
-[^24]: Nouvelle teneur selon le ch. II 4 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
-[^25]: Nouvelle teneur selon le ch. II 4 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
+[^15]: Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 417).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 7021).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 7021).
+[^18]: Introduit par le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 7021).
+[^19]: Introduit par le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 7021).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996 (RO 1996 2120).
+[^21]: Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 417).
+[^22]: Introduit par le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996 (RO 1996 2120).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996 (RO 1996 2120).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996 (RO 1996 2120).
+[^25]: CPC du 19 déc. 2008 (RS 272).
 [^26]: Nouvelle teneur selon le ch. II 4 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
-[^27]: RS 272
-[^28]: [RO 1972 1590, 1975 173, 1977 2233, 1978 73 1965, 1983 256, 1989 1856]
-[^29]: RO 1996 2120
-[^30]: RO 2007 7021
+[^27]: Nouvelle teneur selon le ch. II 4 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
+[^28]: Nouvelle teneur selon le ch. II 4 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
+[^29]: RS 272
+[^30]: [RO 1972 1590, 1975 173, 1977 2233, 1978 73 1965, 1983 256, 1989 1856]
+[^31]: RO 1996 2120
+[^32]: RO 2007 7021
