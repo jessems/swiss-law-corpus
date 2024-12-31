@@ -3,169 +3,113 @@ jurisdiction: "NE"
 number: "323.0"
 title: "Loi d'introduction de la loi fédérale sur la procédure pénale applicable aux mineurs"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/225920/fr"
+version: "2025-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/323.0.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11101"
-format: "pdf"
+format: "portal-html"
 ---
 
-323.0
-2
-novembre
-2010
+2 novembre 2010
 
-Loi
-d'introduction de la loi fédérale sur la procédure pénale
-applicable aux mineurs (LI-PPMin)
+Loi d'introduction de la loi fédérale sur la procédure pénale applicable aux mineurs (LI-PPMin)
 
-Etat au
-1er janvier 2019
+[^1]
+
+Etat au 1<sup>er</sup> janvier 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la procédure pénale applicable aux mineurs (Procédure
-pénale applicable aux mineurs, PPMin), du 20 mars 20091);
-vu le code de procédure pénale (code de procédure pénale, CPP), du 5
-octobre 20072);
-vu le concordat sur l'exécution de la détention pénale des personnes mineures
-des cantons romands (et partiellement du Tessin), du 24 mars 2005;
+
+vu la loi fédérale sur la procédure pénale applicable aux mineurs (Procédure pénale applicable aux mineurs, PPMin), du 20 mars 2009[^2];
+
+vu le code de procédure pénale (code de procédure pénale, CPP), du 5 octobre 2007[^3];
+
+vu le concordat sur l'exécution de la détention pénale des personnes mineures des cantons romands (et partiellement du Tessin), du 24 mars 2005;
+
 sur la proposition du Conseil d'Etat, du 30 août 2010,
+
 décrète:
 
-Champ
-d'application
-1. Général
+###### Article premier Champ d'application – 1. Général
 
-Article premier 1La présente loi contient les dispositions nécessaires à
-l'exécution de la loi fédérale sur la procédure pénale applicable aux mineurs
-(Procédure pénale applicable aux mineurs, PPMin), du 20 mars 20093).
-2
+<sup>1</sup> La présente loi contient les dispositions nécessaires à l'exécution de la loi fédérale sur la procédure pénale applicable aux mineurs (Procédure pénale applicable aux mineurs, PPMin), du 20 mars 2009[^4].
 
-L'organisation des autorités judiciaires est réglée dans la loi d'organisation
-judiciaire neuchâteloise (OJN), du 27 janvier 20104).
-2. Droit pénal
-cantonal
+<sup>2</sup> L'organisation des autorités judiciaires est réglée dans la loi d'organisation judiciaire neuchâteloise (OJN), du 27 janvier 2010[^5].
 
-Art. 2 Les dispositions de la procédure pénale applicable aux mineurs et de
-la présente loi régissent les procédures relevant du droit pénal cantonal.
+###### Art. 2 2. Droit pénal cantonal
 
-Droit supplétif
+Les dispositions de la procédure pénale applicable aux mineurs et de la présente loi régissent les procédures relevant du droit pénal cantonal.
 
-Art. 3 Sauf dispositions contraires de la présente loi, les dispositions de la loi
-d'introduction du code de procédure pénale suisse (LI-CPP), du 27 janvier
-20105), sont applicables à titre de droit supplétif.
+###### Art. 3 Droit supplétif
 
-Assesseurs du
-Tribunal pénal des
-mineurs (art. 7 al.
-2 PPMin)
-1. Election
+Sauf dispositions contraires de la présente loi, les dispositions de la loi d'introduction du code de procédure pénale suisse (LI-CPP), du 27 janvier 2010[^6], sont applicables à titre de droit supplétif.
 
-Art. 4 Au début de chaque période de fonction des autorités judiciaires, le
-Grand Conseil élit deux assesseurs du Tribunal des mineurs et deux
-suppléants.
+###### Art. 4 Assesseurs du Tribunal pénal des mineurs (art. 7 al. 2 PPMin) – 1. Election
 
-2. Conditions
+Au début de chaque période de fonction des autorités judiciaires, le Grand Conseil élit deux assesseurs du Tribunal des mineurs et deux suppléants.
 
-Art. 56) 1Sont éligibles en qualité d'assesseur du Tribunal pénal des mineurs
-ou de suppléant les personnes:
-a) de nationalité suisse ou qui sont au bénéficie d'une autorisation
-d'établissement;
-b) âgées de moins de 70 ans et ayant l'exercice des droits civils, et;
-FO 2010 No 43
-1) RS 312.1
-2) RS 312.0
-3) RS 312.1
-4) RSN 161.1
-5) RSN 322.0
-6) Teneur selon L du 5 décembre 2018 (RSN 323.11; FO 2018 N o 50) avec effet au 1er janvier
-2019
+###### Art. 5[^7] 2. Conditions
 
-1
+<sup>1</sup> Sont éligibles en qualité d'assesseur du Tribunal pénal des mineurs ou de suppléant les personnes:
 
-323.0
-c) domiciliées dans le canton depuis au moins une année ou, pour les
-personnes au bénéfice d'une autorisation d'établissement, depuis au moins
-cinq ans;
-d) possédant une formation ou une expérience suffisante dans le domaine
-social, médical, paramédical ou éducatif.
-2
+- a) de nationalité suisse ou qui sont au bénéficie d'une autorisation d'établissement;
+- b) âgées de moins de 70 ans et ayant l'exercice des droits civils, et;
+- c) domiciliées dans le canton depuis au moins une année ou, pour les personnes au bénéfice d'une autorisation d'établissement, depuis au moins cinq ans;
+- d) possédant une formation ou une expérience suffisante dans le domaine social, médical, paramédical ou éducatif.
 
-Elles sont réputées démissionnaires lorsqu'elles ne remplissent plus les
-conditions de leur élection.
-3
+<sup>2</sup> Elles sont réputées démissionnaires lorsqu'elles ne remplissent plus les conditions de leur élection.
 
-Le juge veille à la formation des assesseur-euse-s.
+  <sup>3</sup>Le juge veille à la formation des assesseur-euse-s.
 
-3. Période de
-fonction
+###### Art. 6 3. Période de fonction
 
-Art. 6 Les assesseurs du Tribunal pénal des mineurs et leurs suppléants sont
-élus pour la période de fonction des autorités judiciaires.
+Les assesseurs du Tribunal pénal des mineurs et leurs suppléants sont élus pour la période de fonction des autorités judiciaires.
 
-4. Assermentation
+###### Art. 7 4. Assermentation
 
-Art. 7 1Lors de leur entrée en fonction, les assesseurs du Tribunal pénal des
-mineurs et leurs suppléants prêtent le serment suivant devant le Conseil de la
-magistrature:
-"Je promets d'observer strictement la Constitution et les lois et de remplir
-fidèlement et consciencieusement les devoirs de ma fonction."
-2
+<sup>1</sup> Lors de leur entrée en fonction, les assesseurs du Tribunal pénal des mineurs et leurs suppléants prêtent le serment suivant devant le Conseil de la magistrature:
 
-A l'appel de son nom, chaque assesseur et chaque suppléant lève la main et
-dit:
-"Je le promets" ou "Je le jure" ou "Je le jure devant Dieu".
-5. Indemnisation
+"Je promets d'observer strictement la Constitution et les lois et de remplir fidèlement et consciencieusement les devoirs de ma fonction."
 
-Art. 8 Le Conseil d'Etat arrête l'indemnisation des assesseurs du Tribunal
-pénal des mineurs et de leurs suppléants selon les principes applicables en
-matière de rémunération des membres des commissions administratives.
+<sup>2</sup> A l'appel de son nom, chaque assesseur et chaque suppléant lève la main et dit:<br>"Je le promets" ou "Je le jure" ou "Je le jure devant Dieu".
 
-Ministère public
-des mineurs (art.
-21 PPMin)
-Défenseur d'office
-(art. 25 al. 2
-PPMin)
+###### Art. 8 5. Indemnisation
 
-Art. 9 Le ministère public des mineurs est exercé par le ministère public.
-Art. 10 Les articles 15 à 24 LI-CPP sont applicables à l'indemnisation du
-défenseur d'office.
+Le Conseil d'Etat arrête l'indemnisation des assesseurs du Tribunal pénal des mineurs et de leurs suppléants selon les principes applicables en matière de rémunération des membres des commissions administratives.
 
-Frais de procédure Art. 11
-(art. 44 PPMin)
+###### Art. 9 Ministère public des mineurs (art. 21 PPMin)
 
-1
+Le ministère public des mineurs est exercé par le ministère public.
 
-Le Grand Conseil fixe le tarif des frais de procédure et des
-émoluments, sur proposition du Conseil d'Etat.
-2
+###### Art. 10 Défenseur d'office (art. 25 al. 2 PPMin)
 
-Ce tarif est établi par décret.
+Les articles 15 à 24 LI-CPP sont applicables à l'indemnisation du défenseur d'office.
 
-Médiation (art. 17
-PPMin)
+###### Art. 11 Frais de procédure (art. 44 PPMin)
 
-Art. 12 Le Conseil d'Etat est compétent pour édicter les dispositions
-complémentaires relatives à la procédure de médiation.
-Art. 13 et 147)
+<sup>1</sup> Le Grand Conseil fixe le tarif des frais de procédure et des émoluments, sur proposition du Conseil d'Etat.
 
-Abrogation du droit Art. 15 La loi sur la procédure pénale applicable aux mineurs (LPMin), du 31
-en vigueur
-octobre 20068), est abrogée.
+<sup>2</sup> Ce tarif est établi par décret.
 
-Entrée en vigueur: 1er janvier 20119).
-7)
-8)
-9)
+###### Art. 12[^8]
 
-2
+###### Art. 13 et 14[^9]
 
-Abrogés par L du 21 février 2017 (FO 2017 N° 16) avec effet au 1 er janvier 2018
-FO 2006 N° 85
-Chiffre III de la L portant adaptation (deuxième partie) de la législation cantonale à la réforme
-de la justice fédérale, du 2 novembre 2010 (FO 2010 N° 45).
+###### Art. 15 Abrogation du droit en vigueur
 
-323.0
+La loi sur la procédure pénale applicable aux mineurs (LPMin), du 31 octobre 2006[^10], est abrogée.
+
+Entrée en vigueur: 1<sup>er</sup> janvier 2011[^11].
+
 Loi promulguée par le Conseil d'Etat le 15 décembre 2010.
 
-3
+[^1]: FO 2010 No 43
+[^2]: RS 312.1
+[^3]: RS 312.0
+[^4]: RS 312.1
+[^5]: RSN 161.1
+[^6]: RSN 322.0
+[^7]: Teneur selon L du 5 décembre 2018 (RSN 323.11; FO 2018 N<sup>o</sup> 50) avec effet au 1<sup>er</sup> janvier 2019
+[^8]: Abrogé par L du 24 mai 2023 (RSN 161.3; FO 2023 N° 23) avec effet au 1<sup>er</sup> janvier 2025
+[^9]: Abrogés par L du 21 février 2017 (FO 2017 N° 16) avec effet au 1<sup>er</sup> janvier 2018
+[^10]: FO 2006 N° 85
+[^11]: Chiffre III de la L portant adaptation (deuxième partie) de la législation cantonale à la réforme de la justice fédérale, du 2 novembre 2010 (FO 2010 N° 45).
