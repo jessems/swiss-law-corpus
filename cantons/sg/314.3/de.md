@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "314.3"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2021-02-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/314.3/versions/3106/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/314.3/versions/3691/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15679"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Heilmittelverordnung
 
-vom 21.06.2011 (Stand 01.02.2021)
+vom 21.06.2011 (Stand 01.01.2025)
 
 Die Regierung des Kantons St.Gallen
 
@@ -341,7 +341,8 @@ als Verordnung:[^3]
 - a) Hebamme oder Entbindungspfleger;
 - b) Dentalhygienikerin oder Dentalhygieniker;
 - c) Chiropraktorin oder Chiropraktor;
-- d) Rettungssanitäterin oder Rettungssanitäter.
+- d)\* Rettungssanitäterin oder Rettungssanitäter;
+- e)\* Optometristin oder Optometrist.
 
 <sup>2</sup> Die anwendungsberechtigte Person hält die Bestimmungen dieses Erlasses über den Detailhandel ein.
 
@@ -429,6 +430,8 @@ nGS 46–93
 | Art. 18b, Abs. 1, d) | eingefügt | 2021-008 | 19.01.2021 | 01.02.2021 |
 | Art. 18b, Abs. 1, e) | eingefügt | 2021-008 | 19.01.2021 | 01.02.2021 |
 | Art. 18b, Abs. 1<sup>bis</sup> | eingefügt | 2021-008 | 19.01.2021 | 01.02.2021 |
+| Art. 32, Abs. 1, d) | geändert | 2024-045 | 19.11.2024 | 01.01.2025 |
+| Art. 32, Abs. 1, e) | eingefügt | 2024-045 | 19.11.2024 | 01.01.2025 |
 | Art. 33 | aufgehoben | 2016-046 | 30.06.2015 | 01.06.2016 |
 | Art. 33, Abs. 2 | geändert | 2014-013 | 01.01.2014 | 01.01.2014 |
 | Art. 34 | aufgehoben | 2016-046 | 30.06.2015 | 01.06.2016 |
@@ -475,6 +478,8 @@ nGS 46–93
 | 19.01.2021 | 01.02.2021 | Art. 18b, Abs. 1, d) | eingefügt | 2021-008 |
 | 19.01.2021 | 01.02.2021 | Art. 18b, Abs. 1, e) | eingefügt | 2021-008 |
 | 19.01.2021 | 01.02.2021 | Art. 18b, Abs. 1<sup>bis</sup> | eingefügt | 2021-008 |
+| 19.11.2024 | 01.01.2025 | Art. 32, Abs. 1, d) | geändert | 2024-045 |
+| 19.11.2024 | 01.01.2025 | Art. 32, Abs. 1, e) | eingefügt | 2024-045 |
 
 [^1]: SR 812.21.
 [^2]: sGS 311.1.
