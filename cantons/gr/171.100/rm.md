@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "171.100"
 title: "Kantonales Datenschutzgesetz"
 lang: "rm"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/242130/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249168/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9382"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 171.100
 
 Lescha chantunala davart la protecziun da datas (LCPD)
-dals 10-06-2001 (versiun dals 01-01-2019)
+dals 10-06-2001 (versiun dals 01-01-2025)
 
 acceptada dal pievel ils 10 da zercladur 20011)
 Art. 1
@@ -179,8 +179,8 @@ vegnir fatg recurs tar l'instanza incumbensanta.
 3
 Decisiuns dals departaments, da las autoritads communalas e regiunalas, da las
 colliaziuns da vischnancas sco er dals instituts autonoms e da las corporaziuns
-autonomas da dretg public pon vegnir contestadas cun recurs tar la dretgira
-administrativa. *
+autonomas da dretg public pon vegnir contestadas cun recurs tar la Dretgira
+superiura. *
 4
 Er il post da surveglianza ha il dretg da far recurs. *
 
@@ -310,6 +310,7 @@ Conclus
 31-08-2018
 31-08-2018
 31-08-2018
+14-06-2022
 
 6
 
@@ -330,6 +331,7 @@ Entrada en vigur
 01-01-2019
 01-01-2019
 01-01-2019
+01-01-2025
 
 Element
 relasch
@@ -348,6 +350,7 @@ Art. 6 al. 3
 Art. 3a
 Art. 3b
 Art. 12 al. 3
+Art. 6 al. 3
 
 Modificaziun
 emprima versiun
@@ -366,6 +369,7 @@ midada
 integraziun
 integraziun
 integraziun
+midada
 
 Publicaziun en la CUL
 2015-005
@@ -378,6 +382,7 @@ Publicaziun en la CUL
 2018-023
 2018-023
 2018-023
+2023-008
 
 171.100
 
@@ -393,6 +398,7 @@ Art. 3a
 Art. 3b
 Art. 5 al. 2
 Art. 5 al. 3
+Art. 6 al. 3
 Art. 6 al. 3
 Art. 6 al. 3
 Art. 6 al. 3
@@ -414,6 +420,7 @@ Conclus
 31-08-2006
 13-01-2015
 02-02-2016
+14-06-2022
 31-08-2006
 31-08-2006
 31-08-2018
@@ -432,6 +439,7 @@ Entrada en vigur
 01-10-2008
 01-01-2016
 01-01-2017
+01-01-2025
 01-10-2008
 01-10-2008
 01-01-2019
@@ -450,6 +458,7 @@ integraziun
 midada
 midada
 midada
+midada
 integraziun
 integraziun
 integraziun
@@ -464,6 +473,7 @@ Publicaziun en la CUL
 2018-023
 2015-005
 2016-001
+2023-008
 2018-023
 
 7

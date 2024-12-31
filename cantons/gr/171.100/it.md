@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "171.100"
 title: "Kantonales Datenschutzgesetz"
 lang: "it"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/242130/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249168/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9382"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 171.100
 
 Legge cantonale sulla protezione dei dati (LCPD)
-del 10 giugno 2001 (stato 1 gennaio 2019)
+del 10 giugno 2001 (stato 1 gennaio 2025)
 
 accettata dal Popolo il 10 giugno 20011)
 Art. 1
@@ -149,7 +149,7 @@ Le decisioni di autorità ed uffici dell'Amministrazione e di istituti autonomi 
 Contro le decisioni di privati, che assolvono compiti pubblici, è aperta la via del ricorso all'autorità mandataria.
 3
 Le decisioni dei dipartimenti, delle autorità comunali e regionali, delle unioni di
-comuni, nonché degli istituti ed enti autonomi di diritto pubblico possono essere impugnate con ricorso al Tribunale amministrativo. *
+comuni, nonché degli istituti ed enti autonomi di diritto pubblico possono essere impugnate con ricorso al Tribunale d'appello. *
 4
 Il diritto di ricorso spetta anche all'organo di sorveglianza. *
 Art. 7
@@ -269,6 +269,7 @@ Decisione
 31.08.2018
 31.08.2018
 31.08.2018
+14.06.2022
 
 6
 
@@ -289,6 +290,7 @@ Entrata in vigore
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2025
 
 Elemento
 atto normativo
@@ -307,6 +309,7 @@ Art. 6 cpv. 3
 Art. 3a
 Art. 3b
 Art. 12 cpv. 3
+Art. 6 cpv. 3
 
 Cambiamento
 prima versione
@@ -325,6 +328,7 @@ modifica
 introduzione
 introduzione
 introduzione
+modifica
 
 Rimando AGS
 2015-005
@@ -337,6 +341,7 @@ Rimando AGS
 2018-023
 2018-023
 2018-023
+2023-008
 
 171.100
 
@@ -352,6 +357,7 @@ Art. 3a
 Art. 3b
 Art. 5 cpv. 2
 Art. 5 cpv. 3
+Art. 6 cpv. 3
 Art. 6 cpv. 3
 Art. 6 cpv. 3
 Art. 6 cpv. 3
@@ -373,6 +379,7 @@ Decisione
 31.08.2006
 13.01.2015
 02.02.2016
+14.06.2022
 31.08.2006
 31.08.2006
 31.08.2018
@@ -391,6 +398,7 @@ Entrata in vigore
 01.10.2008
 01.01.2016
 01.01.2017
+01.01.2025
 01.10.2008
 01.10.2008
 01.01.2019
@@ -409,6 +417,7 @@ introduzione
 modifica
 modifica
 modifica
+modifica
 introduzione
 introduzione
 introduzione
@@ -423,6 +432,7 @@ Rimando AGS
 2018-023
 2015-005
 2016-001
+2023-008
 2018-023
 
 7
