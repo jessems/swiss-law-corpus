@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "131.11"
 title: "Geschäftsreglement des Kantonsrates"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/3520/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/3707/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15413"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsreglement des Kantonsrates\*
 
 (GeschKR)
 
-vom 24.10.1979 (Stand 01.07.2023)
+vom 24.10.1979 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -52,7 +52,7 @@ als Reglement:[^7]
   -  Gültigkeit der Kantonsratswahlen,
   -  Stellungnahme zu Berichten der Regierung, der selbständigen Anstalten und der obersten kantonalen Gerichte sowie zu Plänen der Staatstätigkeit,
   -  Aufträge, wie Motionen und Postulate;
-- i) Entscheide, insbesondere über Einsprachen von Mitgliedern des Kantonsrates, über Gesuche und Petitionen sowie in Disziplinar-, Straf- und Verantwortlichkeitssachen;
+- i)\* Entscheide, insbesondere über Einsprachen von Mitgliedern des Kantonsrates, über Ersuchen sowie in Disziplinar-, Straf- und Verantwortlichkeitssachen;
 - k) Entgegennahme von Antworten, insbesondere auf Interpellationen und Einfache Anfragen.
 
 ## (1.2.) 2. Präsidium
@@ -178,10 +178,15 @@ als Reglement:[^7]
 - a) die Gültigkeit der Wahl der Mitglieder des Kantonsrates;
 - b) die Geschäftsberichte der kantonalen Gerichte;
 - c) die Wahlvorschläge der Fraktionen für die kantonalen Gerichte;
-- d) Berichte und Anträge aus Administrativuntersuchungen, Disziplinarfällen sowie Straf- und Verantwortlichkeitsklagen betreffend oberste kantonale Behörden;
-- e) an den Kantonsrat gerichtete Petitionen.
+- d)\* Berichte und Anträge aus Administrativuntersuchungen, Disziplinarfälle sowie Verantwortlichkeitsklagen betreffend oberste kantonale Behörden;
+- e)\* …
 
-<sup>1<sup>ter</sup></sup> Sie behandelt an den Kantonsrat gerichtete Eingaben, soweit sie diese nicht einer anderen ständigen Kommission überweist.\*
+<sup>1<sup>ter</sup></sup> Sie behandelt folgende Ersuchen:\*
+
+- a)\* an den Kantonsrat gerichtete Eingaben, soweit sie diese nicht einer anderen ständigen Kommission überweist;
+- b)\* an den Kantonsrat gerichtete Petitionen;
+- c)\* Ermächtigung zur Eröffnung eines Strafverfahrens nach Art. 23 Abs. 2 des Einführungsgesetzes zur Schweizerischen Straf- und Jugendprozessordnung vom 3. August 2010[^10];
+- d)\* Bewilligung einer Nebenbeschäftigung der hauptamtlichen Richterinnen und Richter sowie Mitteilungen der teilamtlichen Richterinnen und Richter des Kantonsgerichtes, des Verwaltungsgerichtes und des Versicherungsgerichtes nach Art. 40 Abs. 3 des Gerichtsgesetzes vom 2. April 1987[^11].
 
 <sup>2</sup> …\*
 
@@ -296,7 +301,7 @@ als Reglement:[^7]
 
 ###### Art. 21<sup>ter</sup>\* b) unaufschiebbarer Regelungsbedarf
 
-<sup>1</sup> Das Präsidium kann bei unaufschiebbarem Regelungsbedarf im Sinn von Art. 75 der Kantonsverfassung vom 10. Juni 2001[^10] eine besondere Kommission bestellen.
+<sup>1</sup> Das Präsidium kann bei unaufschiebbarem Regelungsbedarf im Sinn von Art. 75 der Kantonsverfassung vom 10. Juni 2001[^12] eine besondere Kommission bestellen.
 
 <sup>2</sup> Die Regierung informiert Präsidium und besondere Kommission vorgängig über die Massnahmen zur Bewältigung der Situation, insbesondere über den Erlass dringlichen Verordnungsrechts.
 
@@ -312,13 +317,13 @@ als Reglement:[^7]
 
 <sup>1</sup> Die Kommission kann im Rahmen ihres Auftrags:
 
-- a) die das Geschäft betreffenden Akten einsehen; in Akten, die unter das Amtsgeheimnis[^11] fallen, nimmt die Kommission durch eine Abordnung Einblick;
+- a) die das Geschäft betreffenden Akten einsehen; in Akten, die unter das Amtsgeheimnis[^13] fallen, nimmt die Kommission durch eine Abordnung Einblick;
 - b)\* Mitarbeitende des Staates und seiner Anstalten über Sachverhalte befragen;
 - c) Besichtigungen durchführen;
 - d) sachverständige Dritte befragen und Gutachten einholen;
 - e)\* Interessenvertreterinnen und Interessenvertreter anhören.
 
-<sup>2</sup> Handelt es sich um ein Strafverfahren, ein Disziplinarverfahren oder eine Verantwortlichkeitsklage,[^12] kann die Kommission Auskunftspersonen einvernehmen.\*
+<sup>2</sup> Handelt es sich um ein Strafverfahren, ein Disziplinarverfahren oder eine Verantwortlichkeitsklage,[^14] kann die Kommission Auskunftspersonen einvernehmen.\*
 
 <sup>3</sup> Ergeben sich in derselben Sache aus Vorladungen Kosten von mehr als Fr. 3000.– und aus Gutachten Kosten von mehr als Fr. 4500.–, ist die Zustimmung des Präsidiums einzuholen.\*
 
@@ -446,7 +451,7 @@ als Reglement:[^7]
 
 ###### Art. 36\* Verantwortlichkeit
 
-<sup>1</sup> Die Mitglieder sind für die Ansichten, die sie im Kantonsrat und in seinen Kommissionen äussern, nur dem Kantonsrat selbst verantwortlich. Die Immunität der Mitglieder richtet sich nach der Kantonsverfassung.[^13]\*
+<sup>1</sup> Die Mitglieder sind für die Ansichten, die sie im Kantonsrat und in seinen Kommissionen äussern, nur dem Kantonsrat selbst verantwortlich. Die Immunität der Mitglieder richtet sich nach der Kantonsverfassung.[^15]\*
 
 <sup>2</sup> Die Präsidentin oder der Präsident mahnt mündlich oder schriftlich Mitglieder zur Ordnung, die:\*
 
@@ -516,7 +521,7 @@ als Reglement:[^7]
 - a<sup>bis</sup>)\* steht der Präsidentin oder dem Präsidenten in der Amtsführung zur Seite;
 - b)\* sorgt für die Protokollführung im Kantonsrat und im Präsidium;
 - c)\* führt die Geschäfte des Präsidiums und nimmt an den Sitzungen mit beratender Stimme teil;
-- d)\* führt die Verfahren nach dem Öffentlichkeitsgesetz vom 18. November 2014[^14], die den Kantonsrat und seine Organe betreffen. Die Generalsekretärin oder der Generalsekretär des Kantonsrates informiert das Präsidium regelmässig über die Entscheide über Informations- und Einsichtsgesuche.
+- d)\* führt die Verfahren nach dem Öffentlichkeitsgesetz vom 18. November 2014[^16], die den Kantonsrat und seine Organe betreffen. Die Generalsekretärin oder der Generalsekretär des Kantonsrates informiert das Präsidium regelmässig über die Entscheide über Informations- und Einsichtsgesuche.
 
 <sup>3</sup> Das Präsidium regelt die Stellvertretung.
 
@@ -659,7 +664,7 @@ als Reglement:[^7]
 
 <sup>2</sup> Nicht bekannt gegeben werden dürfen:\*
 
-- a) dem Amtsgeheimnis[^15] unterstehende Gegenstände der Kommissionsberatungen;
+- a) dem Amtsgeheimnis[^17] unterstehende Gegenstände der Kommissionsberatungen;
 - b)\* die Urheberinnen und Urheber einzelner Meinungsäusserungen.
 
 ## (2.3.) 3. Anträge und Berichte an den Kantonsrat\*
@@ -988,7 +993,7 @@ als Reglement:[^7]
 
 ###### Art. 98\* Zweimalige Beratung a) Voraussetzungen
 
-<sup>1</sup> Erlasse, die dem Referendum zu unterstellen sind, werden in zwei Lesungen beraten. Dies gilt auch, wenn ein Erlass nach Art. 68 der Kantonsverfassung vom 10. Juni 2001[^16] dringlich in Vollzug gesetzt wird.\*
+<sup>1</sup> Erlasse, die dem Referendum zu unterstellen sind, werden in zwei Lesungen beraten. Dies gilt auch, wenn ein Erlass nach Art. 68 der Kantonsverfassung vom 10. Juni 2001[^18] dringlich in Vollzug gesetzt wird.\*
 
 <sup>2</sup> Die zweite Lesung findet frühestens vier Wochen nach der ersten statt. Der Rat kann Ausnahmen beschliessen, darf aber die zweite Lesung nicht am gleichen Tag wie die erste vornehmen.
 
@@ -1088,7 +1093,7 @@ als Reglement:[^7]
 
 ###### Art. 111\* Motion und Postulat a) Motion
 
-<sup>1</sup> Mit der Motion erhält die Regierung den Auftrag, innerhalb von drei Jahren den Entwurf einer Verfassungsrevision, eines Gesetzes oder eines Kantonsratsbeschlusses vorzulegen. Der Auftrag kann Richtlinien über den Inhalt des Entwurfs umfassen.\*
+<sup>1</sup> Mit der Motion erhält die Regierung den Auftrag, innerhalb von drei Jahren den Entwurf einer Verfassungsrevision, eines Gesetzes oder eines Kantonsratsbeschlusses vorzulegen. In begründeten Ausnahmefällen kann der Kantonsrat beschliessen, dass der Auftrag innerhalb eines Jahres erfüllt werden muss. Der Auftrag kann Richtlinien über den Inhalt des Entwurfs umfassen.\*
 
 <sup>2</sup> Die Motion kann mit einer kurzen schriftlichen Begründung versehen werden.
 
@@ -1123,13 +1128,13 @@ als Reglement:[^7]
 
 <sup>1</sup> Wird Eintreten auf die Motion oder auf das Postulat beschlossen, so folgt die Spezialdiskussion.
 
-<sup>2</sup> Es können Anträge auf Änderung gestellt werden. Hierauf entscheidet der Rat über die Gutheissung der Motion oder des Postulats.
+<sup>2</sup> Es können Anträge auf Änderung des Wortlauts der Motion oder des Postulats und auf Erfüllung des Auftrags der Motion innerhalb eines Jahres gestellt werden. Im Anschluss entscheidet der Rat über die Gutheissung der Motion oder des Postulats.\*
 
 ###### Art. 117\* …
 
 ###### Art. 118\* h) Weiterbehandlung
 
-<sup>1</sup> Die Regierung erstattet dem Kantonsrat jährlich Bericht über die gutgeheissenen Motionen und Postulate. Sie kann darin einen begründeten Antrag auf Verlängerung der Frist von drei Jahren für die Bearbeitung von einzelnen gutgeheissenen Motionen und Postulaten stellen.\*
+<sup>1</sup> Die Regierung erstattet dem Kantonsrat jährlich Bericht über die gutgeheissenen Motionen und Postulate. Sie kann darin einen begründeten Antrag auf Verlängerung der Frist für die Bearbeitung von einzelnen gutgeheissenen Motionen und Postulaten stellen.\*
 
 <sup>2</sup> Die Regierung kann dem Kantonsrat beantragen, eine gutgeheissene Motion abzuschreiben, wenn:\*
 
@@ -1146,7 +1151,7 @@ als Reglement:[^7]
 
 ###### Art. 118<sup>bis</sup>\* i) unaufschiebbarer Regelungsbedarf
 
-<sup>1</sup> Bei unaufschiebbarem Regelungsbedarf im Sinn von Art. 75 der Kantonsverfassung vom 10. Juni 2001[^17] kann der Kantonsrat die Regierung mit einer Motion beauftragen, dem Kantonsrat ohne Verzug eine Vorlage zu unterbreiten, so dass die Vorlage an der nächsten Session des Kantonsrates behandelt werden kann. Eine spätere Unterbreitung bedarf der Zustimmung des Präsidiums.
+<sup>1</sup> Bei unaufschiebbarem Regelungsbedarf im Sinn von Art. 75 der Kantonsverfassung vom 10. Juni 2001[^19] kann der Kantonsrat die Regierung mit einer Motion beauftragen, dem Kantonsrat ohne Verzug eine Vorlage zu unterbreiten, so dass die Vorlage an der nächsten Session des Kantonsrates behandelt werden kann. Eine spätere Unterbreitung bedarf der Zustimmung des Präsidiums.
 
 ###### Art. 119 Interpellation a) Einreichung
 
@@ -1158,7 +1163,7 @@ als Reglement:[^7]
 
 ###### Art. 120\* b) Antwort
 
-<sup>1</sup> Die Regierung antwortet schriftlich.\*
+<sup>1</sup> Die Regierung antwortet in der Regel auf die nächste Session schriftlich.\*
 
 <sup>2</sup> …\*
 
@@ -1176,7 +1181,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Die Einfache Anfrage enthält Fragen über einen Gegenstand der Staatstätigkeit. Sie wird nur von der Fragestellerin oder vom Fragesteller unterzeichnet.\*
 
-<sup>2</sup> Die Regierung antwortet schriftlich. Die Antwort soll knapp sein und wird dem Kantonsrat elektronisch zur Verfügung gestellt.\*
+<sup>2</sup> Die Regierung antwortet in der Regel innerhalb von drei Monaten schriftlich. Die Antwort soll knapp sein und wird dem Kantonsrat elektronisch zur Verfügung gestellt.\*
 
 ###### Art. 124 Zuständigkeit von Präsidium und Kommissionen
 
@@ -1204,27 +1209,34 @@ als Reglement:[^7]
 
 ###### Art. 126\* …
 
-### (3.2.5.) e) Eingaben
+### (3.2.5.) e) Ersuchen zuhanden des Kantonsrates\*
 
 ###### Art. 127\* Überweisung
 
-<sup>1</sup> An den Kantonsrat gerichtete Eingaben werden der Rechtspflegekommission überwiesen. Diese kann sie einer anderen ständigen Kommission überweisen.
+<sup>1</sup> An den Kantonsrat gerichtete Ersuchen werden der Rechtspflegekommission überwiesen. Diese kann sie einer anderen ständigen Kommission überweisen.\*
 
 <sup>2</sup> Das Präsidium kann die Regierung einladen, dem Kantonsrat einen Bericht zu unterbreiten.
 
 ###### Art. 127<sup>bis</sup>\* Rückweisung
 
-<sup>1</sup> Die Kommissionspräsidentin oder der Kommissionspräsident weist weitschweifige oder Sitte und Anstand verletzende Eingaben zur Behebung der Mängel zurück.\*
+<sup>1</sup> Die Kommissionspräsidentin oder der Kommissionspräsident weist unklare, weitschweifige oder Sitte und Anstand verletzende Ersuchen zur Behebung der Mängel zurück.\*
 
 <sup>2</sup> Sie oder er kann die Nichtbehandlung für den Fall androhen, dass die Mängel nicht innert gesetzter Frist behoben werden.\*
 
-###### Art. 127<sup>ter</sup>\* Nichteintreten
+###### Art. 127<sup>ter</sup>\* Behandlung\*
 
-<sup>1</sup> Die ständige Kommission kann Eingaben, die offensichtlich unhaltbar sind oder ausserhalb der Zuständigkeit des Kantonsrates liegen, durch Nichteintreten erledigen, wenn der Beschluss ohne Gegenstimme zustande kommt. Andernfalls entscheidet der Kantonsrat.
+<sup>1</sup> Die ständige Kommission kann, wenn der Beschluss ohne Gegenstimme zustande kommt:\*
+
+- a)\* Ersuchen nach Art. 14 Abs. 1<sup>ter</sup> dieses Reglements gutheissen, abweisen oder zur Kenntnis nehmen;
+- b)\* Ersuchen, die offensichtlich unhaltbar sind oder ausserhalb der Zuständigkeit des Kantonsrates liegen, durch Nichteintreten erledigen.
+
+<sup>2</sup> Andernfalls entscheidet der Kantonsrat.\*
+
+<sup>3</sup> Die Beschlüsse der ständigen Kommission und des Kantonsrates sind endgültig.\*
 
 ###### Art. 128\* Berichterstattung
 
-<sup>1</sup> Die ständige Kommission erstattet dem Kantonsrat über die ihr überwiesenen Eingaben mündlich Bericht, soweit sie diese nicht von sich aus erledigen konnte.
+<sup>1</sup> Die ständige Kommission erstattet dem Kantonsrat über jene Ersuchen, die sie nicht von sich aus erledigen konnte, mündlich Bericht.\*
 
 <sup>2</sup> In besonderen Fällen unterbreitet sie dem Kantonsrat schriftlich Bericht und Antrag.
 
@@ -1280,7 +1292,7 @@ als Reglement:[^7]
 
 <sup>2</sup> Das Präsidium kann Richtlinien erlassen.
 
-<sup>3</sup> Vorbehalten bleiben die Bestimmungen über die Abstimmung ohne elektronische Abstimmungsanlage.[^18]
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen über die Abstimmung ohne elektronische Abstimmungsanlage.[^20]
 
 ###### Art. 133<sup>ter</sup>\* Bekanntgabe des Ergebnisses a) Anzeige
 
@@ -1389,7 +1401,7 @@ als Reglement:[^7]
 
 ###### Art. 144\* Kurzprotokoll
 
-<sup>1</sup> Die Parlamentsdienste veröffentlichen nach Sessionsschluss im Amtsblatt[^19] ein Kurzprotokoll über die Verhandlungen des Kantonsrates.\*
+<sup>1</sup> Die Parlamentsdienste veröffentlichen nach Sessionsschluss im Amtsblatt[^21] ein Kurzprotokoll über die Verhandlungen des Kantonsrates.\*
 
 <sup>2</sup> Für Beschlüsse, die nicht in der Gesetzessammlung veröffentlicht werden, ist das Kurzprotokoll massgebend.
 
@@ -1451,7 +1463,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Die Mitglieder des Kantonsrates erhalten für jede Sitzung des Kantonsrates, des Präsidiums und der Kommissionen, an der sie teilnehmen, ein Taggeld.\*
 
-<sup>2</sup> Wer am gleichen Tag an wenigstens zwei Sitzungen von jeweils zwei Stunden Dauer oder mehr teilnimmt, erhält ein erhöhtes Taggeld.\*
+<sup>2</sup> Wer am gleichen Tag an zwei oder mehr Sitzungen von insgesamt wenigstens vier Stunden Dauer teilnimmt, erhält ein erhöhtes Taggeld.\*
 
 <sup>3</sup> …\*
 
@@ -1463,7 +1475,9 @@ als Reglement:[^7]
 
 <sup>1</sup> Mitglieder des Kantonsrates, die im Auftrag des Präsidiums oder einer Kommission Besichtigungen, Befragungen und Besprechungen durchführen, erhalten Taggeld und Entfernungszuschlag oder Fahrtentschädigung wie für Sitzungen.\*
 
-<sup>2</sup> Mitglieder des Präsidiums, die keine Funktionsentschädigung erhalten, erhalten Taggeld und Entfernungszuschlag oder Fahrtentschädigung, wenn sie den Kantonsrat an einem Anlass vertreten.\*
+<sup>2</sup> Mitglieder des Kantonsrates, die keine Funktionsentschädigung erhalten, erhalten Taggeld und Entfernungszuschlag oder Fahrtentschädigung, wenn sie den Kantonsrat im Auftrag des Präsidiums an einem Anlass vertreten.\*
+
+<sup>3</sup> Mitglieder des Präsidiums erhalten für die Teilnahme an funktionsbezogenen Weiterbildungen eine Entschädigung nach den Bestimmungen von Art. 150 und Art. 153 Abs. 2 dieses Reglements.\*
 
 ###### Art. 152\* Kontrolle
 
@@ -1487,7 +1501,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Die Mitglieder des Kantonsrates werden für ihre Tätigkeit in Vertretungen entschädigt.
 
-<sup>2</sup> Die Entschädigung richtet sich nach den Bestimmungen von Art. 150 dieses Reglementes.\*
+<sup>2</sup> Die Entschädigung richtet sich nach den Bestimmungen von Art. 150 und 153 dieses Reglements.\*
 
 ## (4.2.) 2. Präsidentinnen und Präsidenten sowie Berichterstatterinnen und Berichterstatter\*
 
@@ -1542,7 +1556,7 @@ als Reglement:[^7]
 
 ### (4.3.2.) b) übrige Fraktionstätigkeit
 
-###### Art. 159 Fraktionsvergütung[^20]
+###### Art. 159 Fraktionsvergütung[^22]
 
 <sup>1</sup> Die Fraktion erhält vom Staat eine jährliche Vergütung für die Vorbereitung der Ratsgeschäfte.
 
@@ -1556,11 +1570,17 @@ als Reglement:[^7]
 
 ###### Art. 161\* …
 
+## (4.4.) 4. Berufliche Vorsorge\*
+
+###### Art. 161<sup>bis</sup>\* Grundsatz
+
+<sup>1</sup> Der Kanton richtet den Mitgliedern des Kantonsrates einen jährlichen Vorsorgebeitrag aus.
+
 # (5.) V. Schlussbestimmungen
 
 ###### Art. 162 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Reglement des Grossen Rates vom 5. Mai 1953[^21] wird aufgehoben.
+<sup>1</sup> Das Reglement des Grossen Rates vom 5. Mai 1953[^23] wird aufgehoben.
 
 ###### Art. 163 Vollzugsbeginn
 
@@ -1584,6 +1604,7 @@ nGS 14–85
 | Art. 2, Abs. 1, a) | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 2, Abs. 1, f) | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 2, Abs. 1, g) | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
+| Art. 2, Abs. 1, i) | geändert | 2024-059 | 04.12.2024 | 01.01.2025 |
 | Art. 3 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 3, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 3, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
@@ -1653,7 +1674,14 @@ nGS 14–85
 | Art. 14, Abs. 1, d) | aufgehoben | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 14, Abs. 1, e) | aufgehoben | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 14, Abs. 1<sup>bis</sup> | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 14, Abs. 1<sup>bis</sup>, d) | geändert | 2024-059 | 04.12.2024 | 01.01.2025 |
+| Art. 14, Abs. 1<sup>bis</sup>, e) | aufgehoben | 2024-059 | 04.12.2024 | 01.01.2025 |
 | Art. 14, Abs. 1<sup>ter</sup> | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 14, Abs. 1<sup>ter</sup> | geändert | 2024-059 | 04.12.2024 | 01.01.2025 |
+| Art. 14, Abs. 1<sup>ter</sup>, a) | eingefügt | 2024-059 | 04.12.2024 | 01.01.2025 |
+| Art. 14, Abs. 1<sup>ter</sup>, b) | eingefügt | 2024-059 | 04.12.2024 | 01.01.2025 |
+| Art. 14, Abs. 1<sup>ter</sup>, c) | eingefügt | 2024-059 | 04.12.2024 | 01.01.2025 |
+| Art. 14, Abs. 1<sup>ter</sup>, d) | eingefügt | 2024-059 | 04.12.2024 | 01.01.2025 |
 | Art. 14, Abs. 2 | aufgehoben | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 14<sup>bis</sup> | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 14<sup>bis</sup>, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
@@ -2016,6 +2044,7 @@ nGS 14–85
 | Art. 110, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 111 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 111, Abs. 1 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
+| Art. 111, Abs. 1 | geändert | 2024-057 | 04.12.2024 | 01.01.2025 |
 | Art. 112 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 112, Abs. 1 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 113, Abs. 2 | geändert | 30–2 | 01.12.1994 | *keine Angabe* |
@@ -2030,10 +2059,12 @@ nGS 14–85
 | Art. 115, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 115, Abs. 3 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 115, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 116, Abs. 2 | geändert | 2024-057 | 04.12.2024 | 01.01.2025 |
 | Art. 117 | aufgehoben | 30–2 | 01.12.1994 | *keine Angabe* |
 | Art. 118 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
 | Art. 118, Abs. 1 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 118, Abs. 1 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 118, Abs. 1 | geändert | 2024-057 | 04.12.2024 | 01.01.2025 |
 | Art. 118, Abs. 2 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 118, Abs. 3 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 118<sup>bis</sup> | eingefügt | 2023-038 | 14.06.2023 | 01.07.2023 |
@@ -2044,6 +2075,7 @@ nGS 14–85
 | Art. 120 | geändert | 26–30 | 20.02.1991 | *keine Angabe* |
 | Art. 120, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 120, Abs. 1 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 120, Abs. 1 | geändert | 2024-057 | 04.12.2024 | 01.01.2025 |
 | Art. 120, Abs. 2 | aufgehoben | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 120, Abs. 3 | aufgehoben | 30–2 | 01.12.1994 | *keine Angabe* |
 | Art. 121 | aufgehoben | 26–30 | 20.02.1991 | *keine Angabe* |
@@ -2054,6 +2086,7 @@ nGS 14–85
 | Art. 123, Abs. 1 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 123, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 123, Abs. 2 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 123, Abs. 2 | geändert | 2024-057 | 04.12.2024 | 01.01.2025 |
 | Art. 124, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 124<sup>bis</sup> | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
 | Art. 124<sup>bis</sup>, Abs. 3 | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
@@ -2061,12 +2094,22 @@ nGS 14–85
 | Art. 124<sup>ter</sup>, Abs. 2 | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 125 | aufgehoben | 26–30 | 20.02.1991 | *keine Angabe* |
 | Art. 126 | aufgehoben | 26–30 | 20.02.1991 | *keine Angabe* |
+| Gliederungstitel 3.2.5. | geändert | 2024-059 | 04.12.2024 | 01.01.2025 |
 | Art. 127 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 127, Abs. 1 | geändert | 2024-059 | 04.12.2024 | 01.01.2025 |
 | Art. 127<sup>bis</sup> | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 127<sup>bis</sup>, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 127<sup>bis</sup>, Abs. 1 | geändert | 2024-059 | 04.12.2024 | 01.01.2025 |
 | Art. 127<sup>bis</sup>, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 127<sup>ter</sup> | eingefügt | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 127<sup>ter</sup> | Artikeltitel geändert | 2024-059 | 04.12.2024 | 01.01.2025 |
+| Art. 127<sup>ter</sup>, Abs. 1 | geändert | 2024-059 | 04.12.2024 | 01.01.2025 |
+| Art. 127<sup>ter</sup>, Abs. 1, a) | eingefügt | 2024-059 | 04.12.2024 | 01.01.2025 |
+| Art. 127<sup>ter</sup>, Abs. 1, b) | eingefügt | 2024-059 | 04.12.2024 | 01.01.2025 |
+| Art. 127<sup>ter</sup>, Abs. 2 | eingefügt | 2024-059 | 04.12.2024 | 01.01.2025 |
+| Art. 127<sup>ter</sup>, Abs. 3 | eingefügt | 2024-059 | 04.12.2024 | 01.01.2025 |
 | Art. 128 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 128, Abs. 1 | geändert | 2024-059 | 04.12.2024 | 01.01.2025 |
 | Gliederungstitel 3.3.1. | eingefügt | 37–1 | 29.11.2001 | *keine Angabe* |
 | Art. 129, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 130, Abs. 2 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
@@ -2141,6 +2184,7 @@ nGS 14–85
 | Art. 150 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 150, Abs. 1 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
 | Art. 150, Abs. 2 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
+| Art. 150, Abs. 2 | geändert | 2024-058 | 04.12.2024 | 01.01.2025 |
 | Art. 150, Abs. 3 | aufgehoben | 2020-038 | 19.02.2020 | 01.06.2020 |
 | Art. 150, Abs. 4 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
 | Art. 150<sup>bis</sup> | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
@@ -2150,6 +2194,8 @@ nGS 14–85
 | Art. 151, Abs. 1 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
 | Art. 151, Abs. 2 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
 | Art. 151, Abs. 2 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 151, Abs. 2 | geändert | 2024-058 | 04.12.2024 | 01.01.2025 |
+| Art. 151, Abs. 3 | eingefügt | 2024-058 | 04.12.2024 | 01.01.2025 |
 | Art. 152 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 152, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 152, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
@@ -2161,6 +2207,7 @@ nGS 14–85
 | Art. 154, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 154<sup>bis</sup> | geändert | 39–98 | 21.09.2004 | *keine Angabe* |
 | Art. 154<sup>bis</sup>, Abs. 2 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
+| Art. 154<sup>bis</sup>, Abs. 2 | geändert | 2024-058 | 04.12.2024 | 01.01.2025 |
 | Gliederungstitel 4.2. | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 155 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 155, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
@@ -2186,6 +2233,8 @@ nGS 14–85
 | Art. 158<sup>ter</sup>, Abs. 4 | eingefügt | 2020-038 | 19.02.2020 | 01.06.2020 |
 | Art. 160 | geändert | 37–76 | 26.09.2002 | *keine Angabe* |
 | Art. 161 | aufgehoben | 22–1 | 27.11.1986 | *keine Angabe* |
+| Gliederungstitel 4.4. | eingefügt | 2024-058 | 04.12.2024 | 01.01.2025 |
+| Art. 161<sup>bis</sup> | eingefügt | 2024-058 | 04.12.2024 | 01.01.2025 |
 | Art. 164 | eingefügt | 2016-054 | 26.04.2016 | 01.06.2016 |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -2803,6 +2852,35 @@ nGS 14–85
 | 14.06.2023 | 01.07.2023 | Art. 158<sup>bis</sup>, Abs. 1 | geändert | 2023-039 |
 | 14.06.2023 | 01.07.2023 | Art. 158<sup>bis</sup>, Abs. 2 | geändert | 2023-038 |
 | 14.06.2023 | 01.07.2023 | Art. 158<sup>bis</sup>, Abs. 3 | geändert | 2023-038 |
+| 04.12.2024 | 01.01.2025 | Art. 2, Abs. 1, i) | geändert | 2024-059 |
+| 04.12.2024 | 01.01.2025 | Art. 14, Abs. 1<sup>bis</sup>, d) | geändert | 2024-059 |
+| 04.12.2024 | 01.01.2025 | Art. 14, Abs. 1<sup>bis</sup>, e) | aufgehoben | 2024-059 |
+| 04.12.2024 | 01.01.2025 | Art. 14, Abs. 1<sup>ter</sup> | geändert | 2024-059 |
+| 04.12.2024 | 01.01.2025 | Art. 14, Abs. 1<sup>ter</sup>, a) | eingefügt | 2024-059 |
+| 04.12.2024 | 01.01.2025 | Art. 14, Abs. 1<sup>ter</sup>, b) | eingefügt | 2024-059 |
+| 04.12.2024 | 01.01.2025 | Art. 14, Abs. 1<sup>ter</sup>, c) | eingefügt | 2024-059 |
+| 04.12.2024 | 01.01.2025 | Art. 14, Abs. 1<sup>ter</sup>, d) | eingefügt | 2024-059 |
+| 04.12.2024 | 01.01.2025 | Art. 111, Abs. 1 | geändert | 2024-057 |
+| 04.12.2024 | 01.01.2025 | Art. 116, Abs. 2 | geändert | 2024-057 |
+| 04.12.2024 | 01.01.2025 | Art. 118, Abs. 1 | geändert | 2024-057 |
+| 04.12.2024 | 01.01.2025 | Art. 120, Abs. 1 | geändert | 2024-057 |
+| 04.12.2024 | 01.01.2025 | Art. 123, Abs. 2 | geändert | 2024-057 |
+| 04.12.2024 | 01.01.2025 | Gliederungstitel 3.2.5. | geändert | 2024-059 |
+| 04.12.2024 | 01.01.2025 | Art. 127, Abs. 1 | geändert | 2024-059 |
+| 04.12.2024 | 01.01.2025 | Art. 127<sup>bis</sup>, Abs. 1 | geändert | 2024-059 |
+| 04.12.2024 | 01.01.2025 | Art. 127<sup>ter</sup> | Artikeltitel geändert | 2024-059 |
+| 04.12.2024 | 01.01.2025 | Art. 127<sup>ter</sup>, Abs. 1 | geändert | 2024-059 |
+| 04.12.2024 | 01.01.2025 | Art. 127<sup>ter</sup>, Abs. 1, a) | eingefügt | 2024-059 |
+| 04.12.2024 | 01.01.2025 | Art. 127<sup>ter</sup>, Abs. 1, b) | eingefügt | 2024-059 |
+| 04.12.2024 | 01.01.2025 | Art. 127<sup>ter</sup>, Abs. 2 | eingefügt | 2024-059 |
+| 04.12.2024 | 01.01.2025 | Art. 127<sup>ter</sup>, Abs. 3 | eingefügt | 2024-059 |
+| 04.12.2024 | 01.01.2025 | Art. 128, Abs. 1 | geändert | 2024-059 |
+| 04.12.2024 | 01.01.2025 | Art. 150, Abs. 2 | geändert | 2024-058 |
+| 04.12.2024 | 01.01.2025 | Art. 151, Abs. 2 | geändert | 2024-058 |
+| 04.12.2024 | 01.01.2025 | Art. 151, Abs. 3 | eingefügt | 2024-058 |
+| 04.12.2024 | 01.01.2025 | Art. 154<sup>bis</sup>, Abs. 2 | geändert | 2024-058 |
+| 04.12.2024 | 01.01.2025 | Gliederungstitel 4.4. | eingefügt | 2024-058 |
+| 04.12.2024 | 01.01.2025 | Art. 161<sup>bis</sup> | eingefügt | 2024-058 |
 
 [^1]: Nunmehr als Präsidium bezeichnet.
 [^2]: Vgl. Schriftenreihe «Der Kanton St.Gallen heute und morgen» Nr. 6: «Parlamentsreform?», Staatskanzlei St.Gallen 1977.
@@ -2813,15 +2891,17 @@ nGS 14–85
 [^7]: Abgekürzt GeschKR. nGS 14–85; nGS 22–2; nGS 26–31; nGS 31–28; nGS 34–2; nGS 38–1; nGS 41–36; nGS 41–66; nGS 42–37; nGS 43–83; nGS 45–84; nGS 46–51. In Vollzug ab 1. Mai 1980.
 [^8]: Art. 116 Abs. 4 des BG über die Bundesversammlung vom 13. Dezember 2002, SR 171.10.
 [^9]: sGS 140.2.
-[^10]: sGS 111.1.
-[^11]: Art. 68 f. StVG, sGS 140.1; Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
-[^12]: Siehe auch Art. 12 Abs. 2 Bst. a DG, sGS 161.3; Art. 23 Abs. 2 EG-StPO; Art. 10 Abs. 2 VG, sGS 161.1.
-[^13]: Art. 61 KV.
-[^14]: sGS 140.2.
-[^15]: Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
-[^16]: sGS 111.1.
-[^17]: sGS 111.1.
-[^18]: Siehe Art. 133<sup>quinquies</sup> ff. dieses Erlasses.
-[^19]: Art. 7 GGA, sGS 0.1.
-[^20]: Siehe Ziff. 2 des KRB über die Entschädigung der Mitglieder und der Fraktionen des Kantonsrates, sGS 131.12.
-[^21]: nGS 11–11 (sGS 131.11).
+[^10]: sGS 962.1.
+[^11]: sGS 941.1.
+[^12]: sGS 111.1.
+[^13]: Art. 68 f. StVG, sGS 140.1; Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
+[^14]: Siehe auch Art. 12 Abs. 2 Bst. a DG, sGS 161.3; Art. 23 Abs. 2 EG-StPO; Art. 10 Abs. 2 VG, sGS 161.1.
+[^15]: Art. 61 KV.
+[^16]: sGS 140.2.
+[^17]: Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
+[^18]: sGS 111.1.
+[^19]: sGS 111.1.
+[^20]: Siehe Art. 133<sup>quinquies</sup> ff. dieses Erlasses.
+[^21]: Art. 7 GGA, sGS 0.1.
+[^22]: Siehe Ziff. 2 des KRB über die Entschädigung der Mitglieder und der Fraktionen des Kantonsrates, sGS 131.12.
+[^23]: nGS 11–11 (sGS 131.11).
