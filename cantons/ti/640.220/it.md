@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TI"
 number: "640.220"
-title: "Decreto esecutivo concernente l’imposizione delle persone fisiche valido per il periodo fiscale 2023"
+title: "Decreto esecutivo concernente l’imposizione delle persone fisiche valido per il periodo fiscale 2025"
 lang: "it"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/234730/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249445/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22895"
 format: "pdf"
 ---
@@ -12,20 +12,23 @@ format: "pdf"
 640.220
 Decreto esecutivo
 concernente l’imposizione delle persone fisiche valido per il periodo fiscale
-2023
-del 7 dicembre 2022 (stato 1° gennaio 2023)
+2025
+del 6 novembre 2024 (stato 1° gennaio 2025)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-vista la legge tributaria del 21 giugno 1994 (LT), in particolare l'articolo 322,
+vista la legge tributaria del 21 giugno 1994 (LT), in particolare l'articolo 322;
+visto l’articolo 39 LT concernente la compensazione degli effetti della progressione a freddo,
 decreta:
-Reddito da sostanza immobiliare; valore locativo (art. 20 LT)
+Reddito da sostanza immobiliare; valore locativo
+(art. 20 LT)
 1Il valore locativo corrisponde al valore di mercato della pigione per immobili dello stesso
 Art. 1
 genere nella medesima posizione.
-2Il valore locativo delle abitazioni primarie corrisponde mediamente al 60-70% del valore di mercato
+2Il valore locativo delle abitazioni primarie corrisponde mediamente al 60–70% del valore di mercato
 della pigione; in mancanza di altri elementi utili al suo calcolo, esso corrisponde, di regola, al 90%
 del valore di reddito determinato dall'Ufficio di stima nella decisione di stima.
-Deduzione delle spese professionali per attività lucrativa dipendente (art. 25 LT)
+Deduzione delle spese professionali per attività lucrativa dipendente
+(art. 25 LT)
 a) principio
 1Il contribuente con attività lucrativa dipendente può dedurre le spese necessarie al
 Art. 2
@@ -65,13 +68,12 @@ casa: 15 franchi il giorno o 3'200 franchi l'anno se i pasti a mezzogiorno sono 
 regolarmente fuori casa;
 b) se il contribuente soggiorna al luogo di lavoro durante i giorni lavorativi ma rientra regolarmente
 al proprio domicilio fiscale il fine settimana, per ogni pasto consumato fuori casa: 15 franchi,
-vale a dire 30 franchi il giorno o 6'400 franchi l'anno se le medesime circostanze sussistono
-tutto l'anno.
 1
 
 640.220
+vale a dire 30 franchi il giorno o 6'400 franchi l'anno se le medesime circostanze sussistono
+tutto l'anno.
 3Se il costo dei pasti è ridotto poiché consumati in parte o totalmente nella mensa del datore di
-
 lavoro oppure se quest'ultimo versa un contributo per ridurne il prezzo, le deduzioni previste dal
 capoverso 2 sono ammesse solo nella misura della metà (7.50 franchi il giorno o 1'600 franchi
 l'anno, rispettivamente 22.50 franchi il giorno o 4'800 franchi l'anno); se la riduzione di prezzo è tale
@@ -108,8 +110,8 @@ professione che sono sopportate dal contribuente per l'acquisto di attrezzi e st
 (compresi hardware e software), di riviste e libri specializzati, per l'uso di una camera privata a scopi
 professionali, per abiti di lavoro, per l'usura particolare delle scarpe e degli abiti di lavoro, per lavori
 pesanti ecc.
-2La relativa deduzione è ammessa nella misura complessiva di 2'500 franchi l'anno oppure delle
-spese effettive; in quest'ultimo caso devono essere giustificate la totalità delle spese e la loro
+2La relativa deduzione è ammessa nella misura complessiva di 3’000 franchi l’anno oppure delle
+spese effettive; in quest’ultimo caso devono essere giustificate la totalità delle spese e la loro
 necessità professionale.
 3La deduzione complessiva del capoverso 2 è dimezzata se l'attività lucrativa dipendente è
 esercitata per meno di 6 mesi all'anno o con un grado di occupazione inferiore al 50%.
@@ -117,51 +119,55 @@ g) attività accessoria
 1Per l'esercizio di un'attività lucrativa accessoria occasionale dipendente e in
 Art. 8
 sostituzione delle spese professionali ammesse dagli articoli precedenti è accordata una deduzione
-complessiva di 800 franchi l'anno.
+complessiva di 800 franchi l’anno.
 2Se, in luogo della deduzione complessiva del capoverso 1, il contribuente fa valere spese più
 elevate, la totalità delle spese effettive e la loro necessità professionale devono essere giustificate.
-Deduzione delle spese professionali per attività lucrativa indipendente (art. 26 LT)
+Deduzione delle spese professionali per attività lucrativa indipendente
+(art. 26 LT)
 Art. 9
 Le spese di formazione a fini professionali che non sono considerate come spese
 aziendali e professionali giustificate possono, se ne adempiono le condizioni, rientrare nelle
 deduzioni generali ai sensi dell’articolo 32 capoverso 1 lettera n LT.
-Spese di formazione a fini professionali (art. 32 cpv. 1 lett. n LT)
+Spese di formazione a fini professionali
+(art. 32 cpv. 1 lett. n LT)
+
+2
+
+640.220
 Art. 10
 Per spese di formazione a fini professionali si intendono le spese che permettono al
 contribuente di mantenere il suo posto di lavoro, di avanzare professionalmente o che sfociano in
 una qualifica professionale che permette di esercitare una nuova attività lucrativa dipendente o
 indipendente oppure di riprenderne una già esercitata precedentemente. Le spese di formazione a
-
-2
-
-640.220
 fini professionali includono le spese di formazione e di formazione continua, nonché le spese di
 riqualificazione riguardanti l’attività professionale.
-Deduzione per figli agli studi (art. 34 LT)
+Deduzione per figli agli studi
+(art. 34 LT)
 1Per ogni figlio fino al 28.mo anno di età, al cui sostentamento il contribuente provvede
 Art. 11
 e che, senza beneficiare di assegni o borse di studio, frequenta una scuola o corsi di formazione,
 oltre al periodo dell'obbligo, sono riconosciute le seguenti deduzioni:
-1. 1'200 franchi se il figlio frequenta scuole post-obbligatorie o corsi di perfezionamento
+1. 1'300 franchi se il figlio frequenta scuole post-obbligatorie o corsi di perfezionamento
 professionale e il luogo di domicilio corrisponde con quello di sede della scuola o del luogo di
 formazione;
-2. 1'900 franchi se il figlio frequenta scuole post-obbligatorie o corsi di perfezionamento in Ticino
+2. 2’000 franchi se il figlio frequenta scuole post-obbligatorie o corsi di perfezionamento in Ticino
 ma luogo di domicilio (ove egli rientra giornalmente) e quello di sede della scuola o del luogo
 di formazione non corrispondono;
-3. 4'600 franchi se il figlio frequenta scuole post-obbligatorie o corsi di perfezionamento in Ticino
+3. 4'800 franchi se il figlio frequenta scuole post-obbligatorie o corsi di perfezionamento in Ticino
 ma luogo di domicilio (ove egli non rientra giornalmente) e quello di sede della scuola o del
 luogo di formazione non corrispondono;
-4. 6'400 franchi se il figlio frequenta scuole post-obbligatorie o corsi di perfezionamento fuori
+4. 6'600 franchi se il figlio frequenta scuole post-obbligatorie o corsi di perfezionamento fuori
 Cantone o frequenta studi d'ordine accademico in Ticino o fuori Cantone rientrando
 giornalmente a domicilio;
-5. 13'400 franchi se il figlio frequenta studi accademici senza rientrare giornalmente al domicilio.
+5. 13'900 franchi se il figlio frequenta studi accademici senza rientrare giornalmente al domicilio.
 2In tutti i casi, deve trattarsi di scuole, studi o corsi a tempo pieno, estesi per la durata di almeno
-due semestri, senza retribuzione né indennità agli studenti e che rilasciano un titolo o preparano ad
-un esame riconosciuto.
+due semestri, senza retribuzione né indennità agli studenti e che rilasciano un titolo o preparano
+ad un esame riconosciuto.
 3Gli assegni o borse di studio fino a 1'000 franchi l'anno danno diritto all'intera deduzione del
 capoverso 1; per importi superiori le deduzioni sono computate parzialmente, ma solo fino a
 concorrenza del risparmio di imposta ottenibile in caso di concessione dell'intera deduzione.
-Calcolo delle aliquote dell'imposta alla fonte (art. 106, 107 e 111 LT)
+Calcolo delle aliquote dell'imposta alla fonte
+(art. 106, 107 e 111 LT)
 1La Divisione delle contribuzioni elabora le tabelle delle aliquote per le imposte alla fonte
 Art. 12
 conformemente agli articoli 106, 107 e 111 LT e alle ordinanze e direttive federali in materia.
@@ -174,56 +180,54 @@ fr. 148'200.- (massimo fr. 1'630.20)
 3. Contributi AINP
 1% del salario lordo (massimo fr. 1'482.-)
 4. Contributi alla previdenza
-5.50% del salario lordo (massimo fr. 48'510.-)
+4.50% del salario lordo (massimo fr. 40'824.-)
 professionale
 (2° pilastro)
 5. Deduzione per premi
-2.50% del salario lordo per le persone sole
+1.50% del salario lordo per le persone sole
 assicurativi e interessi
-(massimo fr. 5'200.-)
+(massimo fr. 5'500.-)
 sui capitali a risparmio
-3% del salario lordo per i coniugi
-(esclusi i frontalieri con
-(massimo fr. 10'500.-)
-rientro giornaliero)
-3.25% del salario lordo per i coniugi con 1 figlio
-(massimo fr. 10'500.-)
-3.50% del salario lordo per i coniugi con 2 figli o
-più (massimo fr. 10'500.-)
+2% del salario lordo per i coniugi
+(massimo fr. 10'900.-)
+2.25% del salario lordo per i coniugi con 1 figlio
+(massimo fr. 10'900.-)
+2.50% del salario lordo per i coniugi con 2 figli o
+più (massimo fr. 10'900.-)
 6. Deduzione per spese
-fr. 5'800.- per frontalieri con rientro giornaliero con
+fr. 4'600.- per i contribuenti con un solo reddito
 professionali (spese di
-un solo reddito
+fr. 8'200.- per i contribuenti coniugati con doppio
 trasporto, per pasti fuori
-fr.10'600.- per frontalieri con rientro giornaliero
-coniugati con doppio reddito
+reddito
 domicilio e per le altre spese
-necessarie alla professione) fr. 4'600.- per gli altri contribuenti con un solo reddito
-fr. 8'200.- per gli altri contribuenti coniugati con
-doppio reddito
+necessarie alla professione)
 7. Deduzione per coniugi con
-fr. 7'700.doppio reddito
+fr. 8'100.doppio reddito
 8. Deduzione per figli
-fr.11'100.- per figlio
-3Il moltiplicatore medio comunale per gli altri contribuenti è del 79%.
+fr.11'500.- per figlio
+3Il moltiplicatore medio comunale è del 79%.
+3
+
+640.220
 Persone che esercitano la prostituzione
 1Le persone che esercitano la prostituzione ai sensi della legge sull’esercizio della
 Art. 13
 prostituzione del 22 gennaio 2018 (LProst) devono versare un’imposta forfetaria di 25 franchi al
-3
-
-640.220
 giorno direttamente al gerente del locale erotico. Se gli elementi imponibili non possono essere
 accertati esattamente per mancanza di documenti attendibili, l’imposta diventa definitiva.
 2Le persone attive in un appartamento dispensato dall’obbligo autorizzativo conformemente
 all’articolo 14 capoverso 1 LProst versano il citato importo direttamente all’autorità fiscale negli
 stessi termini previsti per il gerente.
-3Il gerente del locale erotico ha l’obbligo di trattenere e versare detti importi all’autorità fiscale,
+3ll gerente del locale erotico ha l’obbligo di trattenere e versare detti importi all’autorità fiscale,
 conformemente a quanto previsto dalla LProst e dalle direttive emanate dalla Divisione delle
 contribuzioni.
-Entrata in vigore
+Modifica di atti normativi
 Art. 14
-Il presente decreto esecutivo entra in vigore il 1° gennaio 2023.
-Pubblicato nel BU 2022, 312.
+La modifica di atti normativi è disciplinata nell’allegato.
+Entrata in vigore
+Art. 15
+Il presente decreto esecutivo entra in vigore il 1° gennaio 2025.
+Pubblicato nel BU 2024, 268.
 
 4
