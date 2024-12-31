@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "145.2"
 title: "Verordnung über die Höhe, Ausrichtung und Ablieferung von Vergütungen im Zusammenhang mit der Einsitznahme in Organe von Organisationen mit kantonaler Beteiligung"
 lang: "de"
-version: "2024-06-01"
-source: "https://www.lexfind.ch/tolv/239673/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249337/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17278"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Verordnung
 im Zusammenhang mit der Einsitznahme in Organe von
 Organisationen mit kantonaler Beteiligung
 (Vergütungsverordnung)*
-vom 6. Oktober 2015 (Stand 1. Juni 2024)
+vom 6. Oktober 2015 (Stand 1. Januar 2025)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -38,7 +38,7 @@ Abschnitt II dieses Erlasses gelten für Mitglieder oberster Leitungsorgane der 
 Die Bestimmungen über die Ablieferungspflicht von Vergütungen nach
 Abschnitt III dieses Erlasses gelten für Mitglieder der Organe von Organisationen
 mit kantonaler Beteiligung, die:*
-a)* nach Art. 2 des Personalgesetzes vom 25. Januar 2011 2 dem kantonalen Personalrecht unterstehen und eine Vergütung erhalten und
+a)* nach Art. 2 des Personalgesetzes vom 25. Januar 20112 dem kantonalen Personalrecht unterstehen und eine Vergütung erhalten und
 b)* gewählt oder mandatiert werden:
 1. vom Kantonsrat oder
 2. von der Regierung oder
@@ -529,6 +529,7 @@ Art. 15, Abs. 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 geändert
@@ -538,6 +539,7 @@ geändert
 geändert
 Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
@@ -568,16 +570,18 @@ Vollzugsbeginn
 01.08.2019
 
 2023-022
+2024-044
 
 21.03.2023
+19.11.2024
 
 01.06.2024
+01.01.2025
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 06.10.2015
 02.04.2019
-02.07.2019
 02.07.2019
 02.07.2019
 02.07.2019
@@ -638,7 +642,6 @@ Vollzugsbeginn
 01.08.2019
 01.08.2019
 01.08.2019
-01.08.2019
 
 Bestimmung
 Erlass
@@ -670,7 +673,6 @@ Art. 8, Abs. 3
 Art. 9, Abs. 1
 Art. 11, Abs. 1
 Art. 11, Abs. 2
-Art. 11, Abs. 2, a)
 
 Änderungstyp
 Grunderlass
@@ -702,12 +704,10 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 
 nGS-Fundstelle
 2016-040
 2019-076
-2019-051
 2019-051
 2019-051
 2019-051
@@ -752,6 +752,7 @@ Erlassdatum
 02.07.2019
 02.07.2019
 02.07.2019
+02.07.2019
 
 Vollzugsbeginn
 01.08.2019
@@ -768,8 +769,10 @@ Vollzugsbeginn
 01.08.2019
 01.08.2019
 01.08.2019
+01.08.2019
 
 Bestimmung
+Art. 11, Abs. 2, a)
 Art. 11, Abs. 2, b)
 Art. 12, Abs. 1
 Art. 12, Abs. 2
@@ -789,18 +792,22 @@ Anhang 1
 21.03.2023
 21.03.2023
 21.03.2023
+19.11.2024
 
 01.06.2024
 01.06.2024
 01.06.2024
 01.06.2024
+01.01.2025
 
 Art. 1, Abs. 2
 Art. 1, Abs. 2, a)
 Art. 1, Abs. 2, b)
 Anhang 1
+Anhang 1
 
 Änderungstyp
+eingefügt
 eingefügt
 geändert
 geändert
@@ -819,6 +826,7 @@ geändert
 eingefügt
 eingefügt
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2019-051
@@ -835,10 +843,12 @@ nGS-Fundstelle
 2019-051
 2019-051
 2019-051
+2019-051
 2023-022
 2023-022
 2023-022
 2023-022
+2024-044
 
 9
 
@@ -943,7 +953,7 @@ Fr. 10 000.–
 Fr. 5 000.–
 Fr. 3 500.–
 
-Spitalverbunde
+Spitalverbund 3
 Funktion
 Präsidentin oder Präsident
 Mitglied
@@ -968,6 +978,8 @@ Fr. 60 000.–
 Fr. 20 000.–
 Fr. 5 000.–
 Fr. 3 500.–
+
+3	Geändert durch Abschnitt II des XVIII. Nachtrags zur Personalverordnung vom 19. November 2024, nGS 2024-044 (sGS 143.11).
 
 145.2
 Zentrum für Labormedizin
