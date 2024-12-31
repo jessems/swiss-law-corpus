@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "143.23"
-title: "Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2024"
+title: "Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2025"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233509/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249336/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15676"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ Gesetzessammlung des Kantons St.Gallen
 143.23
 
 Verordnung
-über die Bemessung des Lohns des Staatspersonals im Jahr 2024
-vom 12. Dezember 2023 (Stand 1. Januar 2024)
+über die Bemessung des Lohns des Staatspersonals im Jahr 2025
+vom 17. Dezember 2024 (Stand 1. Januar 2025)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -25,16 +25,16 @@ Art. 1
 
 Lohn
 
-Der Lohn des Staatspersonals bemisst sich im Jahr 2024 nach den Ansätzen gemäss Anhang zu diesem Erlass.
+Der Lohn des Staatspersonals bemisst sich im Jahr 2025 nach den Ansätzen gemäss Anhang zu diesem Erlass.
 1
 
 1
 2
 
 sGS 143.1.
-In Vollzug ab 1. Januar 2024.
+In Vollzug ab 1. Januar 2025.
 
-nGS 2023-086
+nGS 2024-069
 
 143.23
 
@@ -46,16 +46,16 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2023-086
+2024-069
 
 Erlassdatum Vollzugsbeginn
-12.12.2023
-01.01.2024
+17.12.2024
+01.01.2025
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
-12.12.2023
-01.01.2024
+17.12.2024
+01.01.2025
 Erlass
 
 2
@@ -64,101 +64,101 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2023-086
+2024-069
 
 143.23
 Anhang
 
-Lohntabelle für das Jahr 20241
+Lohntabelle für das Jahr 20251
 
-nach Art. 35 Bst. a des Personalgesetzes 2 sowie in Anwendung der Verordnung über
-die Bemessung des Lohns des Staatspersonals im Jahr 2024.
+nach Art. 35 Bst. a des Personalgesetzes2 sowie in Anwendung der Verordnung über
+die Bemessung des Lohns des Staatspersonals im Jahr 2025.
 Ansätze der Lohnklassen
 Klasse
 
-Jahreslohn mit
-13. Monatslohn von
-Fr.
+Jahreslohn in Fr.
+mit 13. Monatslohn
+von
 
-Jahreslohn mit
-13. Monatslohn bis
-Fr.
+Jahreslohn in Fr.
+mit 13. Monatslohn
+bis
 
-33'828.60
-36'305.10
-38'785.50
-41'199.60
-43'615.00
-46'321.60
-49'037.30
-51'753.00
-54'464.80
-57'527.60
-60'889.40
-63'956.10
-66'961.70
-69'399.20
-72'426.90
-75'450.70
-79'073.80
-82'994.60
-86'932.30
-90'860.90
-95'087.20
-99'320.00
-103'857.00
-108'386.20
-112'920.60
-118'053.00
-123'498.70
-129'243.40
-134'975.10
-141'021.40
-147'066.40
-192'034.70
-203'183.50
-214'337.50
-225'487.60
-236'631.20
-247'787.80
+34'032.70
+36'524.80
+39'019.50
+41'447.90
+43'877.60
+46'601.10
+49'332.40
+52'065.00
+54'792.40
+57'873.40
+61'256.00
+64'340.90
+67'364.70
+69'816.50
+72'862.40
+75'904.40
+79'549.60
+83'493.80
+87'454.90
+91'406.90
+95'659.20
+99'916.70
+104'481.00
+109'037.50
+113'599.20
+118'762.80
+124'241.00
+130'019.50
+135'786.30
+141'869.00
+147'950.40
+193'187.80
+204'404.20
+215'624.50
+226'842.20
+238'052.10
+249'276.30
 
-41'602.60
-44'652.40
-47'702.20
-50'674.00
-53'645.80
-56'973.80
-60'317.40
-63'654.50
-66'982.50
-70'757.70
-74'890.40
-78'665.60
-82'364.10
-85'359.30
-89'082.50
-92'799.20
-97'260.80
-102'082.50
-106'923.70
-111'757.10
-116'955.80
-122'161.00
-127'738.00
-133'311.10
-138'889.40
-145'204.80
-151'897.20
-158'969.20
-166'020.40
-173'453.80
-180'888.50
-192'034.70
-203'183.50
-214'337.50
-225'487.60
-236'631.20
-247'787.80
+41'853.50
+44'921.50
+47'989.50
+50'979.50
+53'969.50
+57'317.00
+60'680.10
+64'038.00
+67'385.50
+71'184.10
+75'341.50
+79'138.80
+82'859.40
+85'872.80
+89'618.10
+93'356.90
+97'845.80
+102'696.10
+107'565.90
+112'429.20
+117'659.10
+122'895.50
+128'506.30
+134'111.90
+139'724.00
+146'077.10
+152'809.80
+159'924.70
+167'017.50
+174'496.40
+181'975.30
+193'187.80
+204'404.20
+215'624.50
+226'842.20
+238'052.10
+249'276.30
 
 1
 2
@@ -239,5 +239,5 @@ Fr.
 1
 2
 
-Ansätze gegenüber 2023 verändert.
+Ansätze gegenüber 2024 verändert.
 sGS 143.1.
