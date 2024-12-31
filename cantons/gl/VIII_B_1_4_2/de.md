@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII B/1/4/2"
 title: "Verordnung über die Meldung und Bekämpfung invasiver gebietsfremder Organismen"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/243592/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249156/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33958"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ VIII B/1/4/2
 Verordnung über die Meldung und Bekämpfung
 invasiver gebietsfremder Organismen
 (Neobiotaverordnung, NBV)
-Vom 14. Juni 2022 (Stand 1. Juli 2022)
+Vom 14. Juni 2022 (Stand 1. Januar 2025)
 
 Der Regierungsrat,
 gestützt auf Artikel 20a–20d der Umweltschutzverordnung1) und Artikel 52
@@ -173,14 +173,14 @@ Kantonsbeiträge
 An die Kosten der Bekämpfungsmassnahmen von bekämpfungspflichtigen
 Vorkommen invasiver gebietsfremder Organismen gemäss Anhang 1 richtet
 der Kanton folgende Beiträge aus:
-a.
-30 Franken pro Arbeitsstunde bei Arbeiten, die von Angestellten
+a. *
+20 Franken pro Arbeitsstunde bei Arbeiten, die von Angestellten
 von Gemeinden, öffentlichen Werken, Korporationen oder beauftragten Unternehmungen ausgeführt werden;
 b.
 10 Franken pro Arbeitsstunde bei Arbeiten, die im Rahmen von
 Freiwilligeneinsätzen oder von Privaten geleistet werden;
-c.
-30 Franken pro Arbeitstag bei Arbeiten, die von anderen Personen
+c. *
+20 Franken pro Arbeitstag bei Arbeiten, die von anderen Personen
 (z. B. Asylsuchenden) ausgeführt werden.
 1
 
@@ -502,3 +502,73 @@ insbesondere Obama nungara und Caenoplana variegata
 15)
 
 9
+
+VIII B/1/4/2
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+01.10.2024
+
+01.01.2025
+
+Art. 10 Abs. 1, a.
+
+geändert
+
+SBE 2024 28
+
+01.10.2024
+
+01.01.2025
+
+Art. 10 Abs. 1, c.
+
+geändert
+
+SBE 2024 28
+
+10
+
+VIII B/1/4/2
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 10 Abs. 1, a.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 28
+
+Art. 10 Abs. 1, c.
+
+01.10.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 28
+
+11
