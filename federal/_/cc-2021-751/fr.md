@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/751"
 title: "Ordonnance du 3 novembre 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux (OId-BDTA)"
 short: "OId-BDTA"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/751/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-751-20240101-fr-xml-10.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/751/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-751-20250101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>relative à Identitas SA et à la banque de données<br>sur le tra
 
 (OId-BDTA)
 
-du 3 novembre 2021 (État le 1<sup>er</sup> janvier 2024)
+du 3 novembre 2021 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -64,7 +64,9 @@ Identitas SA exploite:
 - b. le calculateur UGB;
 - c. l’e-Transit.
 
-<sup>2</sup> Elle fournit l’infrastructure et les services informatiques pour:
+<sup>2</sup>
+
+Elle fournit l’infrastructure et les services informatiques pour:
 
 - a.[^5] le système d’information pour les résultats du contrôle des animaux avant l’abattage et du contrôle des viandes (Fleko) visé dans l’ordonnance du 27 avril 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire (O-SICAL)[^6];
 - b. le système d’information pour le contrôle des bovins à l’abattoir (Ribes).
@@ -83,15 +85,13 @@ En outre, elle accomplit les tâches suivantes:
 - d. elle verse les contributions aux frais d’élimination des sous-produits animaux;
 - e. elle encaisse la taxe perçue à l’abattage.
 
-###### Art. 4 Matériel informatique, logiciel, ensembles de données[^8]
+###### Art. 4[^8] Rapport avec la Confédération
 
-<sup>1</sup> Identitas SA est propriétaire de l’infrastructure nécessaire à l’accomplissement de ses tâches selon l’art. 3, y compris le matériel informatique et le logiciel. L’al. 2 demeure réservé.
+<sup>1</sup> La Confédération est responsable des ensembles de données résultant de l’accomplissement des tâches visées à l’art. 3.
 
 <sup>2</sup> L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) est propriétaire du logiciel nécessaire à l’accomplissement des tâches visées à l’art. 3, al. 2.
 
-<sup>3</sup> Si Identitas SA n’accomplit plus une tâche, elle devra transmettre à la Confédération le logiciel correspondant et la documentation qui s’y rapporte.
-
-<sup>4</sup> La Confédération est responsable des ensembles de données qui sont établis lors de l’accomplissement des tâches visées à l’art. 3.[^9]
+<sup>3</sup> Si Identitas SA ne remplit plus l’une des tâches visées à l’art. 3, elle doit céder à la Confédération la documentation qui s’y rapporte.
 
 ###### Art. 5 Acquisitions
 
@@ -135,7 +135,7 @@ La BDTA contient les données concernant:
 - b. les animaux et le trafic des animaux visés aux art. 15 à 20;
 - c. les données sur l’états de santé des animaux et des unités d’élevage, ainsi que les données relatives à l’utilisation d’antibiotiques selon l’art. 12;
 - d. les demandes de contributions aux frais d’élimination des sous-produits animaux;
-- e. les demandes de parts de contingent de viande et de produits à base de viande visées à l’art. 24 de l’ordonnance du 26 novembre 2003 sur le bétail de boucheire (OBB)[^10];
+- e. les demandes de parts de contingent de viande et de produits à base de viande visées à l’art. 24 de l’ordonnance du 26 novembre 2003 sur le bétail de boucheire (OBB)[^9];
 - f. la taxation neutre de la qualité des animaux abattus visée à l’art. 3 OBB;
 - g. les résultats du contrôle des animaux avant l’abattage et du contrôle des viandes qui concernent la salubrité de la viande.
 
@@ -169,20 +169,20 @@ Les informations détaillées comprennent les données suivantes relatives à un
 - b. le numéro d’identification de la mère et, s’il est connu, du père de l’animal;
 - c. si elles sont connues, les naissances multiples;
 - d. concernant les bovins, les buffles d’Asie et les bisons ainsi que les ovins et les caprins: le type d’utilisation;
-- e. concernant les équidés: numéro de la puce électronique, signalement verbal rudimentaire et utilisation prévue conformément à l’art. 15 de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires (OMédV)[^11].
+- e. concernant les équidés: numéro de la puce électronique, signalement verbal rudimentaire et utilisation prévue conformément à l’art. 15 de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires (OMédV)[^10].
 
 ###### Art. 12 Données tirées d’autres systèmes d’information
 
 La BDTA peut reprendre les données d’autres systèmes d’information:
 
-- a. du système d’information pour les données sur les exploitations, les structures et les contributions visé aux art. 2 à 5 de l’ OSIAgr [^12]: les données sur les unités d’élevage et les détenteurs d’animaux visées aux art. 7 et 18*a* OFE[^13];
+- a. du système d’information pour les données sur les exploitations, les structures et les contributions visé aux art. 2 à 5 de l’ OSIAgr [^11]: les données sur les unités d’élevage et les détenteurs d’animaux visées aux art. 7 et 18*a* OFE[^12];
 - b.
-  du système d’information pour les données d’exécution du service vétérinaire public (ASAN) visé dans l’O-SICAL[^14]:[^15]
+  du système d’information pour les données d’exécution du service vétérinaire public (ASAN) visé dans l’O-SICAL[^13]:[^14]
   - 1. concernant les bovins, les buffles ainsi que les unités d’élevage comprenant de tels animaux: le statut relatif à la diarrhée virale bovine (statut BVD) des animaux et des unités d’élevage,
   - 2. concernant les unités d’élevage comprenant des ovins: le statut piétin d’une unité d’élevage,
-  - 3. l’information indiquant si les exigences fixées à l’art. 36, al. 2, de l’ordonnance du 25 mai 2011 concernant les sous-produits animaux[^16] ont été remplies;
-- c. du système d’information sur les antibiotiques en médecine vétérinaire (SI ABV) visé dans l’ordonnance du 31 octobre 2018 concernant le système d’information sur les antibiotiques en médecine vétérinaire (O-SI ABV)[^17]: les données sur l’utilisation par les détenteurs d’animaux visées à l’art. 2, al. 1, let. b, ch. 1, O-SI ABV;
-- d.[^18] de Fleko visé dans l’O-SICAL: les résultats du contrôle des animaux avant l’abattage et ceux du contrôle des viandes qui concernent la salubrité;
+  - 3. l’information indiquant si les exigences fixées à l’art. 36, al. 2, de l’ordonnance du 25 mai 2011 concernant les sous-produits animaux[^15] ont été remplies;
+- c. du système d’information sur les antibiotiques en médecine vétérinaire (SI ABV) visé dans l’ordonnance du 31 octobre 2018 concernant le système d’information sur les antibiotiques en médecine vétérinaire (O-SI ABV)[^16]: les données sur l’utilisation par les détenteurs d’animaux visées à l’art. 2, al. 1, let. b, ch. 1, O-SI ABV;
+- d.[^17] de Fleko visé dans l’O-SICAL: les résultats du contrôle des animaux avant l’abattage et ceux du contrôle des viandes qui concernent la salubrité;
 - e. de eTransit: informations sur les documents d’accompagnement établis électroniquement;
 - f. du système IAM: les données sur les utilisateurs de la BDTA.
 
@@ -192,7 +192,7 @@ La BDTA peut reprendre les données d’autres systèmes d’information:
 
 <sup>1</sup>
 
-Les détenteurs de bovins, de buffles, de bisons, d’ovins, de caprins et de porcins, ainsi que les détenteurs d’animaux des unités d’élevage de volailles domestiques de plus de 250 places pour des animaux d’élevage, de plus de 1000 places pour les poules pondeuses, ayant une surface de base du poulailler de plus de 333 m<sup>2</sup> pour les poulets à l’engrais ou de plus de 200 m<sup>2</sup> pour les dindes à l’engrais,doivent transmettre à la BDTA les données suivantes:
+Les détenteurs de bovins, de buffles, de bisons, d’ovins, de caprins et de porcins, les détenteurs d’animaux des unités d’élevage de volailles domestiques de plus de 250 places pour des animaux d’élevage, de plus de 1000 places pour les poules pondeuses, ayant une surface de base du poulailler de plus de 333 m<sup>2</sup> pour les poulets à l’engrais ou de plus de 200 m<sup>2</sup> pour les dindes à l’engrais, ainsi que les abattoirs, doivent transmettre à la BDTA les données suivantes:[^18]
 
 - a. le numéro de téléphone et la langue de correspondance;
 - b. les coordonnées postales ou bancaires.
@@ -282,21 +282,21 @@ Les données visées aux art. 13 et 16 à 21 doivent être transmises par voie �
 
 <sup>4</sup> Les mandats sont valables individuellement pour chaque espèce animale.
 
-###### Art. 24 Vérification des données
+###### Art. 24[^23] Vérification des données
 
-Identitas SA vérifie l’exhaustivité et la plausibilité des données visées aux art. 16 à 21. En cas de données incomplètes ou non plausibles, elle en informe la personne qui a fourni les données et lui donne la possibilité de compléter ou corriger les données.
+Identitas SA vérifie l’exhaustivité et la plausibilité des données visées aux art. 13 et 16 à 21. En cas de données incomplètes ou non plausibles, elle en informe la personne qui a fourni les données et lui donne la possibilité de compléter ou corriger les données.
 
 ###### Art. 25 Rectification des données
 
-<sup>1</sup> Les personnes soumises au devoir de notification et les mandataires peuvent effacer ou modifier en ligne, dans un délai de dix jours, les données qu’elles ont transmises, à l’exception de la notification du changement de l’utilisation prévue chez les équidés conformément à l’annexe 1, ch. 4, let. f.[^23]
+<sup>1</sup> Les personnes soumises au devoir de notification et les mandataires peuvent effacer ou modifier en ligne, dans un délai de dix jours, les données qu’elles ont transmises, à l’exception de la notification du changement de l’utilisation prévue chez les équidés conformément à l’annexe 1, ch. 4, let. f.[^24]
 
 <sup>2</sup> L’abattoir peut modifier en ligne le numéro BDTA du requérant visé à l’annexe 1, ch. 1, let. e, ch. 7, ch. 2, let. e, ch. 7 et ch. 4, let. j, ch. 5, jusqu’à 30 jours après l’abattage.
 
-<sup>3</sup> Les personnes soumises au devoir de notification et les mandataires peuvent demander à Identitas SA, par écrit ou par téléphone, la rectification des données qu’elles ont transmises.[^24]
+<sup>3</sup> Les personnes soumises au devoir de notification et les mandataires peuvent demander à Identitas SA, par écrit ou par téléphone, la rectification des données qu’elles ont transmises.[^25]
 
-<sup>4</sup> Les tiers ne peuvent demander une rectification à Identitas SA que pour les données concernant la sortie d’un animal visées à l’annexe 1, ch. 1, let. d, et 2, let. d. Pour ce faire, ils doivent lui remettre le document d’accompagnement prévu à l’art. 12 OFE[^25].[^26]
+<sup>4</sup> Les tiers ne peuvent demander une rectification à Identitas SA que pour les données concernant la sortie d’un animal visées à l’annexe 1, ch. 1, let. d, et 2, let. d. Pour ce faire, ils doivent lui remettre le document d’accompagnement prévu à l’art. 12 OFE[^26].[^27]
 
-<sup>5</sup> Les services cantonaux compétents pour l’exécution de la législation sur les épizooties peuvent demander, par écrit ou par téléphone, à Identitas SA la rectification des données visées à l’annexe 1.[^27]
+<sup>5</sup> Les services cantonaux compétents pour l’exécution de la législation sur les épizooties peuvent demander, par écrit ou par téléphone, à Identitas SA la rectification des données visées à l’annexe 1.[^28]
 
 ###### Art. 26 Mise à jour du statut de l’historique de l’animal pour les animaux à onglons
 
@@ -304,7 +304,7 @@ Identitas SA actualise le statut de l’historique de l’animal après chaque n
 
 ###### Art. 27 Attribution de l’UELN, confirmation d’enregistrement et transmission des données dans le domaine des équidés
 
-<sup>1</sup> Identitas SA attribue à chaque équidé un UELN sur la base de la notification de naissance. Les exceptions relatives aux organisations étrangères reconnues sont réglées à l’art. 15*f* OFE[^28].
+<sup>1</sup> Identitas SA attribue à chaque équidé un UELN sur la base de la notification de naissance. Les exceptions relatives aux organisations étrangères reconnues sont réglées à l’art. 15*f* OFE[^29].
 
 <sup>2</sup>
 
@@ -313,7 +313,7 @@ Elle transmet au propriétaire et au détenteur de l’animal, suite à la notif
 - a. l’UELN attribué à l’animal;
 - b. les données saisies, conformément à l’annexe 1, ch. 4, let. a;
 - c. une indication sur la suite de la procédure en matière d’identification (art. 15*a*, al. 1, OFE) et l’établissement du passeport (art. 15*c*, al. 1, OFE);
-- d. une section réservée au devoir de communication en cas de changement du détenteur de l’animal, conformément à l’art. 23 OMédV[^29] et à la déclaration sanitaire, conformément à l’art. 24 de l’ordonnance du 16 décembre 2016 concernant l’abattage d’animaux et le contrôle des viandes[^30].
+- d. une section réservée au devoir de communication en cas de changement du détenteur de l’animal, conformément à l’art. 23 OMédV[^30] et à la déclaration sanitaire, conformément à l’art. 24 de l’ordonnance du 16 décembre 2016 concernant l’abattage d’animaux et le contrôle des viandes[^31].
 
 <sup>3</sup>
 
@@ -322,14 +322,14 @@ Elle transmet à l’Organisation du monde du travail Métiers liés au cheval l
 - a. le numéro BDTA de l’unité d’élevage;
 - b. le nom, l’adresse, l’adresse de courrier électronique et le numéro de téléphone du détenteur de l’animal;
 - c. le nombre d’équidés qui séjournent dans l’unité d’élevage;
-- d.[^31] le nombre d’équidés âgés de plus de 3 ans qui séjournent dans l’unité d’élevage;
+- d.[^32] le nombre d’équidés âgés de plus de 3 ans qui séjournent dans l’unité d’élevage;
 - e. le nombre d’équidés dont le changement d’unité d’élevage n’a pas été notifié par le propriétaire.
 
 ###### Art. 28 Établissement des passeports et des passeports de base pour équidés, livraison de l’autocollant pour équidés
 
 <sup>1</sup> Identitas SA établit les passeports des bovins, des buffles et des bisons destinés à l’exportation.
 
-<sup>2</sup> Elle établit les passeports de base pour équidés et les met sur demande à la disposition des services émetteurs de passeports visés à l’art. 15*d*<sup>bis</sup>, al. 2, OFE[^32].
+<sup>2</sup> Elle établit les passeports de base pour équidés et les met sur demande à la disposition des services émetteurs de passeports visés à l’art. 15*d*<sup>bis</sup>, al. 2, OFE[^33].
 
 <sup>3</sup> En cas de changement de l’utilisation prévue d’un équidé, soit d’animal de rente à animal de compagnie, elle met à la disposition du propriétaire l’autocollant correspondant à coller dans le passeport équin.
 
@@ -337,20 +337,20 @@ Elle transmet à l’Organisation du monde du travail Métiers liés au cheval l
 
 ###### Art. 29 Garantie du dépôt des demandes
 
-Identitas SA garantit que les demandes de parts de contingent selon l’art. 24*b* OBB[^33] puissent être déposées dans la BDTA.
+Identitas SA garantit que les demandes de parts de contingent selon l’art. 24*b* OBB[^34] puissent être déposées dans la BDTA.
 
 ###### Art. 30 Transmission des données pour l’attribution du contingent
 
 Identitas SA établit pour chaque période de référence, par requérant, les données suivantes et les transmet à l’OFAG au plus tard le 7 septembre précédant la période contingentaire:
 
-- a. le nombre de bovins, d’ovins, de caprins et d’équidés selon l’art. 24*a* OBB[^34];
-- b. les numéros du permis général d’importation de la personne autorisée, le cas échéant, à utiliser la part du contingent au sens de l’art. 14, al. 1 et 2, de l’ordonnance du 26 octobre 2011 sur les importations agricoles[^35].
+- a. le nombre de bovins, d’ovins, de caprins et d’équidés selon l’art. 24*a* OBB[^35];
+- b. les numéros du permis général d’importation de la personne autorisée, le cas échéant, à utiliser la part du contingent au sens de l’art. 14, al. 1 et 2, de l’ordonnance du 26 octobre 2011 sur les importations agricoles[^36].
 
 ## Section 4 Résultats de la taxation neutre de la qualité des animaux abattus
 
 ###### Art. 31
 
-<sup>1</sup> Identitas SA traite les résultats la taxation neutre de la qualité des animaux abattus visée à l’art. 3, al. 3, OBB[^36].
+<sup>1</sup> Identitas SA traite les résultats la taxation neutre de la qualité des animaux abattus visée à l’art. 3, al. 3, OBB[^37].
 
 <sup>2</sup> Elle met à la disposition de l’organisation chargée de la taxation neutre de la qualité visée à l’art. 3 OBB le résultat de cette taxation.
 
@@ -362,7 +362,7 @@ Identitas SA publie les évaluations anonymisées des données collectées. Les 
 
 ## Section 6 Droits d’accès et interfaces avec d’autres systèmes d’information
 
-###### Art. 33[^37] Accès à ses propres données
+###### Art. 33[^38] Accès à ses propres données
 
 Toute personne peut consulter et utiliser les données suivantes la concernant:
 
@@ -381,7 +381,7 @@ L’OFAG, l’OSAV, l’Office fédéral de la statistique, l’Office fédéral
 
 Les organisations d’élevage, de producteurs, de production sous label et les services sanitaires peuvent consulter et utiliser les données suivantes de leurs membres dans la BDTA:
 
-- a. le numéro BDTA, l’adresse de l’emplacement et les coordonnées des unités d’élevage, le numéro de la commune ainsi que le type d’unité d’élevage selon l’art. 6, let. o, OFE[^38];
+- a. le numéro BDTA, l’adresse de l’emplacement et les coordonnées des unités d’élevage, le numéro de la commune ainsi que le type d’unité d’élevage selon l’art. 6, let. o, OFE[^39];
 - b. la liste des numéros d’identification des animaux qui séjournent dans les unités d’élevage ou qui y ont séjourné;
 - c. le nom, l’adresse et le numéro d’identification cantonal des détenteurs d’animaux;
 - d. les numéros d’identification sur les marques auriculaires qui ont été fournis par Identitas SA aux membres des organisations concernées;
@@ -398,11 +398,11 @@ Les organisations d’élevage, de producteurs, de production sous label et les 
 Le détenteur de l’animal peut consulter les données ci-après dans la BDTA et les utiliser:
 
 - a. les données relatives à sa propre unité d’élevage;
-- b.[^39] la liste des numéros d’identification des animaux qui séjournent ou ont séjourné dans sa propre unité d’élevage.
+- b.[^40] la liste des numéros d’identification des animaux qui séjournent ou ont séjourné dans sa propre unité d’élevage.
 
 <sup>2</sup>
 
-Les détenteurs d’animaux chez lesquels un animal a séjourné et, le cas échéant, le bénéficiaire du transfert d’un droit à une part de contingent selon l’art. 24, al. 3, OBB[^40] peuvent consulter les données ci-après dans la BDTA et les utiliser:
+Les détenteurs d’animaux chez lesquels un animal a séjourné et, le cas échéant, le bénéficiaire du transfert d’un droit à une part de contingent selon l’art. 24, al. 3, OBB[^41] peuvent consulter les données ci-après dans la BDTA et les utiliser:
 
 - a. les résultats de la taxation neutre de la qualité au sens de l’art. 3, al. 1, OBB;
 - b. la valeur L*;
@@ -416,15 +416,15 @@ Les propriétaires d’équidés peuvent consulter et utiliser les données rela
 
 Les personnes mandatées visées à l’art. 23 peuvent consulter et utiliser les mêmes données de la BDTA que leurs mandants.
 
-###### Art. 38a[^41]
+###### Art. 38a[^42]
 
-###### Art. 38b[^42] Accès via le numéro BDTA, le numéro d’identification ou le numéro de la puce électronique
+###### Art. 38b[^43] Accès via le numéro BDTA, le numéro d’identification ou le numéro de la puce électronique
 
 <sup>1</sup>
 
 Quiconque dispose du numéro BDTA d’une unité d’élevage peut, sans l’accord de la personne concernée, consulter et utiliser les données suivantes relatives à cette unité d’élevage:
 
-- a. concernant les unités d’élevage agricoles au sens de l’art. 11 de l’ordonnance du 7 décembre 1998 sur la terminologie agricole (OTerm)[^43]: la région d’appartenance;
+- a. concernant les unités d’élevage agricoles au sens de l’art. 11 de l’ordonnance du 7 décembre 1998 sur la terminologie agricole (OTerm)[^44]: la région d’appartenance;
 - b. concernant les unités d’élevage comprenant des bovins, des buffles ou des bisons: le statut BVD;
 - c. concernant les unités d’élevage comprenant des ovins: le statut piétin.
 
@@ -436,11 +436,11 @@ Quiconque dispose du numéro d’identification ou du numéro de la puce électr
 - b. informations détaillées sur l’animal;
 - c. concernant les bovins, les buffles et les bisons: le statut BVD, le statut de l’historique de l’animal et la date de naissance;
 - d. concernant les ovins et les caprins: le statut de l’historique de l’animal et la date de naissance;
-- e. concernant les équidés: l’utilisation prévue au sens de l’art. 15 de l’OMédV[^44].
+- e. concernant les équidés: l’utilisation prévue au sens de l’art. 15 de l’OMédV[^45].
 
 <sup>3</sup> Les personnes qui veulent consulter et utiliser les données se procurent elles-mêmes les numéros BDTA des unités d’élevage ainsi que les numéros d’identification et les numéros de la puce électronique des animaux.
 
-###### Art. 39[^45] Accès sur demande à des fins zootechniques ou de recherches scientifiques
+###### Art. 39[^46] Accès sur demande à des fins zootechniques ou de recherches scientifiques
 
 <sup>1</sup> Sur demande, Identitas SA peut autoriser des tiers à consulter et à utiliser l’ensemble des données de la BDTA, à des fins zootechniques ou de recherches scientifiques, sans l’autorisation des personnes concernées. Elle prend sa décision avec l’accord de l’OFAG.
 
@@ -454,10 +454,10 @@ Quiconque dispose du numéro d’identification ou du numéro de la puce électr
 
 <sup>3</sup>
 
-Les systèmes d’information suivants peuvent tirer les données de la BDTA via des interfaces:[^46]
+Les systèmes d’information suivants peuvent tirer les données de la BDTA via des interfaces:[^47]
 
 - a. le système ASAN;
-- b.[^47] le système d’information pour les résultats de contrôles et d’analyses visé dans l’O-SICAL[^48];
+- b.[^48] le système d’information pour les résultats de contrôles et d’analyses visé dans l’O-SICAL[^49];
 - c. le système d’information sur les antibiotiques utilisés en médecine vétérinaire;
 - d. le système d’information pour les données de contrôle;
 - e. le système d’évaluation et d’analyse pour les denrées alimentaires et la santé vétérinaire (ALVPH);
@@ -485,9 +485,9 @@ Le calculateur UGB peut reprendre les données suivantes issues d’autres syst�
 
 <sup>1</sup>
 
-Identitas SA calcule ou détermine chaque année les données visées aux art. 36 et 37 de l’ordonnance du 23 octobre 2013 sur les paiements directs (OPD)[^49] pour les bovins, buffles, bisons et équidés, selon la catégorie d’animaux et par unité d’élevage:
+Identitas SA calcule ou détermine chaque année les données visées aux art. 36 et 37 de l’ordonnance du 23 octobre 2013 sur les paiements directs (OPD)[^50] pour les bovins, buffles, bisons et équidés, selon la catégorie d’animaux et par unité d’élevage:
 
-- a. dans les exploitations à l’année selon l’art. 6 OTerm[^50]: l’effectif déterminant et l’effectif au 1<sup>er</sup> janvier, y compris la liste de tous les animaux;
+- a. dans les exploitations à l’année selon l’art. 6 OTerm[^51]: l’effectif déterminant et l’effectif au 1<sup>er</sup> janvier, y compris la liste de tous les animaux;
 - b. dans les exploitations d’estivage et les exploitations de pâturages communautaires selon les art. 8 et 9 OTerm, sans les bisons: l’effectif déterminant et l’effectif au 25 juillet, y compris la liste de tous les animaux;
 - c. l’évolution des effectifs dans les exploitations à l’année, les exploitations d’estivage et les exploitations de pâturages communautaires, durant les périodes de références visées à l’art. 36 OPD.
 
@@ -497,21 +497,21 @@ Identitas SA calcule ou détermine chaque année les données visées aux art. 3
 
 <sup>4</sup> L’OFAG édicte les dispositions relatives au mode de calcul et à la forme de mise à disposition des données.
 
-###### Art. 43a[^51] Calcul du nombre de vaches abattues et de leurs vêlages
+###### Art. 43a[^52] Calcul du nombre de vaches abattues et de leurs vêlages
 
-<sup>1</sup> Identitas SA calcule chaque année le nombre de vaches laitières abattues et de leurs vêlages ainsi que le nombre d’autres vaches abattues et de leurs vêlages selon les art. 36, al. 1<sup>bis</sup>, et 37, al. 7 et 8, OPD[^52].
+<sup>1</sup> Identitas SA calcule chaque année le nombre de vaches laitières abattues et de leurs vêlages ainsi que le nombre d’autres vaches abattues et de leurs vêlages selon les art. 36, al. 1<sup>bis</sup>, et 37, al. 7 et 8, OPD[^53].
 
 <sup>2</sup> Elle enregistre les données visées à l’al. 1 dans de calculateur UGB.
 
 <sup>3</sup> Elle met les données à la disposition des services cantonaux compétents, de l’OFAG et de l’Office fédéral de la statistique.
 
-###### Art. 44[^53] Calcul des valeurs UGB pour les ovins et les caprins
+###### Art. 44[^54] Calcul des valeurs UGB pour les ovins et les caprins
 
 <sup>1</sup>
 
-Identitas SA calcule ou détermine chaque année les données visées aux art. 36 et 37 OPD[^54] pour les ovins et caprins selon la catégorie d’animaux et par unité d’élevage:
+Identitas SA calcule ou détermine chaque année les données visées aux art. 36 et 37 OPD[^55] pour les ovins et caprins selon la catégorie d’animaux et par unité d’élevage:
 
-- a. dans les exploitations à l’année selon l’art. 6 OTerm[^55]: l’effectif déterminant et l’effectif au 1<sup>er</sup> janvier, y compris la liste de tous les animaux;
+- a. dans les exploitations à l’année selon l’art. 6 OTerm[^56]: l’effectif déterminant et l’effectif au 1<sup>er</sup> janvier, y compris la liste de tous les animaux;
 - b. dans les exploitations d’estivage et les exploitations de pâturages communautaires selon les art. 8 et 9 OTerm: l’effectif déterminant et l’effectif au 25 juillet, y compris la liste de tous les animaux;
 - c. l’évolution des effectifs dans les exploitations à l’année, les exploitations d’estivage et les exploitations de pâturages communautaires, durant les périodes de références visées à l’art. 36 OPD.
 
@@ -525,19 +525,19 @@ Identitas SA calcule ou détermine chaque année les données visées aux art. 3
 
 ###### Art. 45 Établissement de la liste UGB pour les bovins, buffles d’Asie, bisons et équidés
 
-Au plus tard 15 jours après l’échéance des périodes de référence visées à l’art. 36 OPD[^56], Identitas SA met à la disposition du détenteur d’animaux, par voie électronique, une liste de ses bovins, buffles d’Asie, bisons et équidés. Cette liste comprend:
+Au plus tard 15 jours après l’échéance des périodes de référence visées à l’art. 36 OPD[^57], Identitas SA met à la disposition du détenteur d’animaux, par voie électronique, une liste de ses bovins, buffles d’Asie, bisons et équidés. Cette liste comprend:
 
 - a. les indications visés à l’art. 43, al. 1;
 - b. pour les bovins, les buffles d’Asie et les bisons, les données portant sur le type d’utilisation au sens de l’annexe 1, ch. 1, let. h, ch. 3;
-- c. pour les équidés, les données sur l’utilisation prévue au sens de l’art. 15 OMédV[^57].
+- c. pour les équidés, les données sur l’utilisation prévue au sens de l’art. 15 OMédV[^58].
 
-###### Art. 45a[^58] Établissement de la liste des vaches abattues et de leurs vêlages
+###### Art. 45a[^59] Établissement de la liste des vaches abattues et de leurs vêlages
 
-Au plus tard 15 jours après l’échéance des périodes de référence visées à l’art. 36 OPD[^59], Identitas SA met à la disposition du détenteur d’animaux, par voie électronique, une liste comprenant les indications visées à l’art. 43*a*.
+Au plus tard 15 jours après l’échéance des périodes de référence visées à l’art. 36 OPD[^60], Identitas SA met à la disposition du détenteur d’animaux, par voie électronique, une liste comprenant les indications visées à l’art. 43*a*.
 
-###### Art. 46[^60] Établissement de la liste UGB pour les ovins et les caprins
+###### Art. 46[^61] Établissement de la liste UGB pour les ovins et les caprins
 
-Au plus tard 15 jours après l’échéance des périodes de référence visées à l’art. 36 OPD[^61], Identitas SA met à la disposition du détenteur d’animaux, par voie électronique, une liste de ses ovins et caprins. Cette liste comprend les indications visés à l’art. 44, al. 1, ainsi que les données portant sur le type d’utilisation au sens de l’annexe 1, ch. 2, let. h, ch. 3.
+Au plus tard 15 jours après l’échéance des périodes de référence visées à l’art. 36 OPD[^62], Identitas SA met à la disposition du détenteur d’animaux, par voie électronique, une liste de ses ovins et caprins. Cette liste comprend les indications visés à l’art. 44, al. 1, ainsi que les données portant sur le type d’utilisation au sens de l’annexe 1, ch. 2, let. h, ch. 3.
 
 ###### Art. 47 Mise à disposition d’un instrument de calcul pour les bovins, les buffles d’Asie, les bisons et les équidés
 
@@ -546,7 +546,7 @@ Identitas SA met à la disposition des détenteurs d’animaux ainsi que des ser
 - a. l’effectif des bovins, des buffles d’Asie, des bisons et des équidés, en unités de gros bétail par catégorie d’animaux;
 - b. concernant la mise à l’alpage et l’estivage, l’effectif des bovins, des buffles d’Asie et des équidés, en pâquiers normaux par catégorie d’animaux.
 
-###### Art. 48[^62] Calcul des valeurs UGB pour les ovins et les caprins
+###### Art. 48[^63] Calcul des valeurs UGB pour les ovins et les caprins
 
 Identitas SA met à la disposition des détenteurs d’animaux ainsi que des services administratifs et des entreprises, organisations et organes de contrôle mandatés visés à l’art. 34 un instrument permettant de convertir pour une période de leur choix, d’un an au plus:
 
@@ -565,9 +565,9 @@ Identitas SA met à la disposition des détenteurs d’animaux ainsi que des ser
 
 ###### Art. 50 But et contenu d’e-Transit
 
-<sup>1</sup> Le système d’information E-Transit sert à établir et à traiter les documents d’accompagnement pour les animaux à onglons au sens de l’art. 12 OFE[^63].
+<sup>1</sup> Le système d’information E-Transit sert à établir et à traiter les documents d’accompagnement pour les animaux à onglons au sens de l’art. 12 OFE[^64].
 
-<sup>2</sup> Il contient les données visées à l’art. 12, al. 2, OFE et à l’art. 152, al. 1, let. e, de l’ordonnance du 23 avril 2008 sur la protection des animaux[^64].
+<sup>2</sup> Il contient les données visées à l’art. 12, al. 2, OFE et à l’art. 152, al. 1, let. e, de l’ordonnance du 23 avril 2008 sur la protection des animaux[^65].
 
 ###### Art. 51 Attribution du numéro d’identification
 
@@ -590,15 +590,15 @@ Le système e-Transit peut tirer les données suivantes d’autres systèmes d�
 
 <sup>1</sup> Les détenteurs d’animaux visés à l’art. 2, let. a, peuvent établir les documents d’accompagnement électroniques dans e-Transit.
 
-<sup>2</sup> Les détenteurs d’animaux, les transporteurs et les entreprises de commerce d’animaux peuvent consulter les documents d’accompagnement électroniques, les utiliser et, pendant la durée de validité du document d’accompagnement visée à l’art. 12*a* OFE, les compléter.[^65]
+<sup>2</sup> Les détenteurs d’animaux, les transporteurs et les entreprises de commerce d’animaux peuvent consulter les documents d’accompagnement électroniques, les utiliser et, pendant la durée de validité du document d’accompagnement visée à l’art. 12*a* OFE, les compléter.[^66]
 
-<sup>3</sup> …[^66]
+<sup>3</sup> …[^67]
 
 <sup>4</sup> Les organes de police et les organes de contrôle qui contrôlent les transports d’animaux sur mandat de tiers peuvent demander à l’OFAG l’accès à e-Transit. Après l’approbation de la demande, ils peuvent consulter et utiliser les documents d’accompagnement électroniques d’E-Transit.
 
 <sup>5</sup> Le numéro d’identification visé à l’art. 51 sert de code d’accès pour consulter le document d’accompagnement électronique dans e-Transit. L’utilisateur se procure lui-même ce code d’accès.
 
-<sup>6</sup> Pour accomplir leurs tâches, l’OFAG, l’OSAV et les services cantonaux compétents pour l’exécution de la législation sur les épizooties, sur l’agriculture, sur la protection des animaux, sur les denrées alimentaires et sur les produits thérapeutiques peuvent consulter les documents d’accompagnement électroniques, les utiliser et, pendant leur durée de validité respective au sens de l’art. 12*a* OFE, les compléter.[^67]
+<sup>6</sup> Pour accomplir leurs tâches, l’OFAG, l’OSAV et les services cantonaux compétents pour l’exécution de la législation sur les épizooties, sur l’agriculture, sur la protection des animaux, sur les denrées alimentaires et sur les produits thérapeutiques peuvent consulter les documents d’accompagnement électroniques, les utiliser et, pendant leur durée de validité respective au sens de l’art. 12*a* OFE, les compléter.[^68]
 
 ###### Art. 55 Interfaces avec d’autres systèmes
 
@@ -626,11 +626,11 @@ Le système e-Transit peut tirer les données suivantes d’autres systèmes d�
 
 ###### Art. 58 Versement des contributions aux frais d’élimination des sous-produits animaux
 
-Identitas SA verser les contributions au sens de l’ordonnance du 10 novembre 2004 concernant l’allocation de contributions pour payer les frais d’élimination des sous-produits animaux[^68].
+Identitas SA verser les contributions au sens de l’ordonnance du 10 novembre 2004 concernant l’allocation de contributions pour payer les frais d’élimination des sous-produits animaux[^69].
 
 ###### Art. 59 Taxe à l’abattage
 
-Identitas SA encaisse la taxe à l’abattage visée à l’art. 38*a* OFE[^69] et la verse à l’OSAV.
+Identitas SA encaisse la taxe à l’abattage visée à l’art. 38*a* OFE[^70] et la verse à l’OSAV.
 
 ###### Art. 60 Conservation et archivage des données
 
@@ -638,7 +638,7 @@ Identitas SA encaisse la taxe à l’abattage visée à l’art. 38*a* OFE[^69] 
 
 <sup>2</sup> Identitas SA doit conserver pendant trois ans les données d’e-Transit concernant les documents d’accompagnement électroniques.
 
-<sup>3</sup> L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur l’archivage[^70].
+<sup>3</sup> L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur l’archivage[^71].
 
 <sup>4</sup> Dès qu’Identitas SA n’accomplit plus une tâche pour la Confédération, elle met les données à la disposition des Archives fédérales.
 
@@ -679,7 +679,7 @@ Les émoluments visés à l’art. 45*b*, al. 3, LFE servent uniquements au fina
 
 <sup>3</sup> Si l’annexe 2 ne fixe pas de tarif, les émoluments sont calculés en fonction du temps consacré. Le tarif horaire est de 75 à 200 francs selon les connaissances requises de la part du personnel exécutant.
 
-<sup>4</sup> L’ordonnance générale du 8 septembre 2004 sur les émoluments[^71] s’applique, sauf disposition contraire prévue par la présente ordonnance.
+<sup>4</sup> L’ordonnance générale du 8 septembre 2004 sur les émoluments[^72] s’applique, sauf disposition contraire prévue par la présente ordonnance.
 
 ###### Art. 63 Facturation et décision fixant le montant des émoluments
 
@@ -786,7 +786,7 @@ Pour ce qui est des bovins, des buffles et des bisons, les données suivantes do
   - 3. le numéro d’identification de l’animal,
   - 4. la date de l’abattage,
   - 5. la date de la notification,
-  - 6. le résultat de la taxation neutre de la qualité selon l’art. 3, al. 1, OBB[^72]; pour autant qu’il soit connu,
+  - 6. le résultat de la taxation neutre de la qualité selon l’art. 3, al. 1, OBB[^73]; pour autant qu’il soit connu,
   - 7. le numéro BDTA du requérant dans la mesure où l’abattage doit être imputé dans le cadre d’une demande de parts de contingent conformément à l’art. 24*b* OBB;
 - f.
   au moment de la mort d’un animal:
@@ -966,7 +966,7 @@ Pour ce qui est des équidés, les données suivantes doivent être notifiées:
   - 7. si c’est le cas, la castration, conformément au passeport équin,
   - 8. la date d’importation,
   - 9.
-    l’utilisation prévue conformément à l’art. 15 OMédV[^73]:
+    l’utilisation prévue conformément à l’art. 15 OMédV[^74]:
     - – animal de rente
     - – animal domestique, conformément au passeport équin,
   - 10.
@@ -1114,8 +1114,9 @@ Annexe 2
 | Liste des numéros d’identification des animaux qui séjournent dans une unité d’élevage: forfait par année civile, unité d’élevage et genre animal; les émoluments inférieurs à 20 francs par année civile ne sont pas facturés | 3.– |
 | 6 Saisie de nouvelles organisations |  |
 | Saisie d’une nouvelle organisation d’élevage, de producteurs ou de production sous label, ou d’un nouveau service sanitaire | 250.– |
-| 7 Frais de rappel |  |
-| Frais de rappel par paiement dû | 30.– |
+| 7 Émoluments pour rappels |  |
+| 7.1 Rappel pour retard de paiement | 30.– |
+| 7.2 Rappel pour coordonnées postales ou bancaires inexactes | 20.– |
 
 Annexe 3
 
@@ -1127,14 +1128,14 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 26 octobre 2011 sur la BDTA[^74]
-- 2. l’ordonnance du 28 octobre 2015 relative aux émoluments liés au trafic des animaux[^75]
+- 1. l’ordonnance du 26 octobre 2011 sur la BDTA[^75]
+- 2. l’ordonnance du 28 octobre 2015 relative aux émoluments liés au trafic des animaux[^76]
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^76]
+…[^77]
 
 [^1]: RS 916.40
 [^2]: RS 910.1
@@ -1143,72 +1144,73 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^5]: Nouvelle teneur selon l’annexe 4 ch. II 9 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
 [^6]: RS 916.408
 [^7]: RS 919.117.71
-[^8]: Nouvelle teneur selon l’annexe 2 ch. II 128 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^9]: Nouvelle teneur selon l’annexe 2 ch. II 128 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^10]: RS 916.341
-[^11]: RS 812.212.27
-[^12]: RS 919.117.71
-[^13]: RS 916.401
-[^14]: RS 916.408
-[^15]: Nouvelle teneur selon l’annexe 4 ch. II 9 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
-[^16]: RS 916.441.22
-[^17]: RS 812.214.4
-[^18]: Nouvelle teneur selon l’annexe 4 ch. II 9 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 642).
+[^9]: RS 916.341
+[^10]: RS 812.212.27
+[^11]: RS 919.117.71
+[^12]: RS 916.401
+[^13]: RS 916.408
+[^14]: Nouvelle teneur selon l’annexe 4 ch. II 9 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
+[^15]: RS 916.441.22
+[^16]: RS 812.214.4
+[^17]: Nouvelle teneur selon l’annexe 4 ch. II 9 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 642).
 [^19]: RS 916.401
 [^20]: RS 910.341
 [^21]: RS 916.401
 [^22]: RS 916.401
-[^23]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 760).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 706).
-[^25]: RS 916.401
-[^26]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 706).
-[^27]: Introduit par le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 760).
-[^28]: RS 916.401
-[^29]: RS 812.212.27
-[^30]: RS 817.190
-[^31]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 760).
-[^32]: RS 916.401
-[^33]: RS 916.341
+[^23]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 642).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 760).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 706).
+[^26]: RS 916.401
+[^27]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 706).
+[^28]: Introduit par le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 760).
+[^29]: RS 916.401
+[^30]: RS 812.212.27
+[^31]: RS 817.190
+[^32]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 760).
+[^33]: RS 916.401
 [^34]: RS 916.341
-[^35]: RS 916.01
-[^36]: RS 916.341
-[^37]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 706).
-[^38]: RS 916.401
-[^39]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 706).
-[^40]: RS 916.341
-[^41]: En vigueur le 1er janv. 2026.
-[^42]: Introduit par le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 706).
-[^43]: RS 910.91
-[^44]: RS 812.212.27
-[^45]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 706).
-[^46]: Nouvelle teneur selon l’annexe 4 ch. II 9 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
+[^35]: RS 916.341
+[^36]: RS 916.01
+[^37]: RS 916.341
+[^38]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 706).
+[^39]: RS 916.401
+[^40]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 706).
+[^41]: RS 916.341
+[^42]: En vigueur le 1er janv. 2026.
+[^43]: Introduit par le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 706).
+[^44]: RS 910.91
+[^45]: RS 812.212.27
+[^46]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 706).
 [^47]: Nouvelle teneur selon l’annexe 4 ch. II 9 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
-[^48]: RS 916.408
-[^49]: RS 910.13
-[^50]: RS 910.91
-[^51]: Introduit par l’annexe ch. 4 de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2024 (RO 2022 264).
-[^52]: RS 910.13
-[^53]: En vigueur depuis le 1er janv. 2024 (art. 69, al. 2).
-[^54]: RS 910.13
-[^55]: RS 910.91
-[^56]: RS 910.13
-[^57]: RS 812.212.27
-[^58]: Introduit par l’annexe ch. 4 de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2024 (RO 2022 264).
-[^59]: RS 910.13
-[^60]: En vigueur depuis le 1er janv. 2024 (art. 69, al. 2).
-[^61]: RS 910.13
-[^62]: En vigueur depuis le 1er janv. 2024 (art. 69, al. 2).
-[^63]: RS 916.401
-[^64]: RS 455.1
-[^65]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 706).
-[^66]: Abrogé par le ch. I de l’O du 2 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 760).
-[^67]: Introduit par le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 760).
-[^68]: RS 916.407
-[^69]: RS 916.401
-[^70]: RS 152.1
-[^71]: RS 172.041.1
-[^72]: RS 916.341
-[^73]: RS 812.212.27
-[^74]: [RO 2011 5453; 2012 6859 annexe ch. 1; 2013 1753, 3041 ch. I 13, 3999; 2014 1389, 2243 annexe ch. 2; 2015 4255 annexe ch. 2, 4573; 2016 3401; 2017 6145; 2018 2085, 4275, 4353 art. 20 ch. 2, 4543 annexe ch. 2; 2019 3673; 2020 2441 annexe 4 ch. 9; 2020 2521 ch. II 1; 2021 219 annexe ch. 1]
-[^75]: [RO 2015 4577; 2017 6153; 2018 2091, 4697; 2019 3673 ch. II; 2020 5757]
-[^76]: Les mod. peuvent être consultées au RO 2021 751.
+[^48]: Nouvelle teneur selon l’annexe 4 ch. II 9 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
+[^49]: RS 916.408
+[^50]: RS 910.13
+[^51]: RS 910.91
+[^52]: Introduit par l’annexe ch. 4 de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2024 (RO 2022 264).
+[^53]: RS 910.13
+[^54]: En vigueur depuis le 1er janv. 2024 (art. 69, al. 2).
+[^55]: RS 910.13
+[^56]: RS 910.91
+[^57]: RS 910.13
+[^58]: RS 812.212.27
+[^59]: Introduit par l’annexe ch. 4 de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2024 (RO 2022 264).
+[^60]: RS 910.13
+[^61]: En vigueur depuis le 1er janv. 2024 (art. 69, al. 2).
+[^62]: RS 910.13
+[^63]: En vigueur depuis le 1er janv. 2024 (art. 69, al. 2).
+[^64]: RS 916.401
+[^65]: RS 455.1
+[^66]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 706).
+[^67]: Abrogé par le ch. I de l’O du 2 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 760).
+[^68]: Introduit par le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 760).
+[^69]: RS 916.407
+[^70]: RS 916.401
+[^71]: RS 152.1
+[^72]: RS 172.041.1
+[^73]: RS 916.341
+[^74]: RS 812.212.27
+[^75]: [RO 2011 5453; 2012 6859 annexe ch. 1; 2013 1753, 3041 ch. I 13, 3999; 2014 1389, 2243 annexe ch. 2; 2015 4255 annexe ch. 2, 4573; 2016 3401; 2017 6145; 2018 2085, 4275, 4353 art. 20 ch. 2, 4543 annexe ch. 2; 2019 3673; 2020 2441 annexe 4 ch. 9; 2020 2521 ch. II 1; 2021 219 annexe ch. 1]
+[^76]: [RO 2015 4577; 2017 6153; 2018 2091, 4697; 2019 3673 ch. II; 2020 5757]
+[^77]: Les mod. peuvent être consultées au RO 2021 751.
