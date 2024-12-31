@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.21"
 title: "Verordnung über die Errichtung eines kantonalen Sozialfonds"
 lang: "fr"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.21/versions/6694/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.21/versions/8020/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6255"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la création d'un Fonds cantonal de l'action sociale
 
-du 05.12.2006 (version entrée en vigueur le 01.01.2021)
+du 05.12.2006 (version entrée en vigueur le 01.01.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -49,7 +49,7 @@ Arrête:
 
 <sup>1</sup> Le Fonds est alimenté par:
 
-- a) la part des bénéfices nets de la Société de la Loterie de la Suisse romande visée par l'ordonnance concernant la répartition des bénéfices nets de la Société de la Loterie de la Suisse romande, soit 500'000 francs annuellement;
+- a) la part des bénéfices nets de la Société de la Loterie de la Suisse romande visée par l'ordonnance concernant la répartition des bénéfices nets de la Société de la Loterie de la Suisse romande;
 - b) les legs et dons consentis en sa faveur;
 - c) le produit de la fortune du Fonds;
 - d) toutes les autres ressources qui peuvent lui être affectées.
@@ -122,6 +122,7 @@ Arrête:
 | 09.12.2020 | Art. 4 al. 1 | modifié | 01.01.2021 | 2020_179 |
 | 09.12.2020 | Art. 6 al. 1 | modifié | 01.01.2021 | 2020_179 |
 | 09.12.2020 | Art. 6 al. 2 | modifié | 01.01.2021 | 2020_179 |
+| 04.06.2024 | Art. 3 al. 1, a) | modifié | 01.01.2025 | 2024_041 |
 
 # Tableau des modifications – Par article
 
@@ -129,6 +130,7 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 05.12.2006 | 01.01.2007 | 2006_158 |
 | Art. 3 al. 1, a) | modifié | 09.12.2020 | 01.01.2021 | 2020_179 |
+| Art. 3 al. 1, a) | modifié | 04.06.2024 | 01.01.2025 | 2024_041 |
 | Art. 4 | modifié | 27.04.2010 | 01.05.2010 | 2010_054 |
 | Art. 4 al. 1 | modifié | 09.12.2020 | 01.01.2021 | 2020_179 |
 | Art. 6 al. 1 | modifié | 09.12.2020 | 01.01.2021 | 2020_179 |

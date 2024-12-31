@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.21"
 title: "Verordnung über die Errichtung eines kantonalen Sozialfonds"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.21/versions/6694/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.21/versions/8020/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6255"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Errichtung eines kantonalen Sozialfonds
 
-vom 05.12.2006 (Fassung in Kraft getreten am 01.01.2021)
+vom 05.12.2006 (Fassung in Kraft getreten am 01.01.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>1</sup> Der Fonds wird gespeist durch:
 
-- a) den Anteil an den Nettogewinnen der Gesellschaft der Loterie Romande gemäss der Verordnung über die Verteilung der Nettogewinne der Gesellschaft der Loterie Romande, das heisst jährlich 500 000 Franken;
+- a) den Anteil an den Nettogewinnen der Gesellschaft der Loterie Romande gemäss der Verordnung über die Verteilung der Nettogewinne der Gesellschaft der Loterie Romande;
 - b) Legate und Schenkungen;
 - c) den Ertrag aus dem Vermögen des Fonds;
 - d) weitere Mittel, die ihm zugeteilt werden können.
@@ -122,6 +122,7 @@ beschliesst:
 | 09.12.2020 | Art. 4 Abs. 1 | geändert | 01.01.2021 | 2020_179 |
 | 09.12.2020 | Art. 6 Abs. 1 | geändert | 01.01.2021 | 2020_179 |
 | 09.12.2020 | Art. 6 Abs. 2 | geändert | 01.01.2021 | 2020_179 |
+| 04.06.2024 | Art. 3 Abs. 1, a) | geändert | 01.01.2025 | 2024_041 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -129,6 +130,7 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 05.12.2006 | 01.01.2007 | 2006_158 |
 | Art. 3 Abs. 1, a) | geändert | 09.12.2020 | 01.01.2021 | 2020_179 |
+| Art. 3 Abs. 1, a) | geändert | 04.06.2024 | 01.01.2025 | 2024_041 |
 | Art. 4 | geändert | 27.04.2010 | 01.05.2010 | 2010_054 |
 | Art. 4 Abs. 1 | geändert | 09.12.2020 | 01.01.2021 | 2020_179 |
 | Art. 6 Abs. 1 | geändert | 09.12.2020 | 01.01.2021 | 2020_179 |
