@@ -3,330 +3,75 @@ jurisdiction: "NW"
 number: "431.11"
 title: "Vollzugsverordnung zum Kantonalen Landesversorgungsgesetz"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/229365/de"
+version: "2025-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/431.11/versions/1311/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12721"
-format: "pdf"
+format: "lexwork"
 ---
 
 431.11
-Vollzugsverordnung
-zum Kantonalen Landesversorgungsgesetz
-(Landesversorgungsverordnung)
-vom 22. Juni 2004 (Stand 1. Juli 2020)
+
+Vollzugsverordnung<br>zum Kantonalen Landesversorgungsgesetz
+
+(Landesversorgungsverordnung, kLVV)
+
+vom 29.10.2024 (Stand 01.01.2025)
 
 Der Regierungsrat von Nidwalden,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 10
-des Einführungsgesetzes vom 17. März 2004 zur Bundesgesetzgebung
-über die wirtschaftliche Landesversorgung (Kantonales Landesversorgungsgesetz)1),
+
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 2 und 6 des Einführungsgesetzes vom ... zum Bundesgesetz über die wirtschaftliche Landesversorgung (Kantonales Landesversorgungsgesetz, kLVG)[^1],
+
 beschliesst:
-1 Organisation
-§ 1
 
-Zuständige Direktion
+###### § 1 Organe
 
-Die Justiz- und Sicherheitsdirektion ist zuständig für alle Aufgaben der
-wirtschaftlichen Landesversorgung, soweit sie nicht anderen Organen
-übertragen sind. *
-1
+<sup>1</sup> Organe der wirtschaftlichen Landesversorgung sind:
 
-Sie erlässt das Organigramm sowie die Pflichtenhefte für die Kantonale Fachstelle für wirtschaftliche Landesversorgung (KFWL) und genehmigt die Pflichtenhefte der Gemeindestellen für wirtschaftliche Landesversorgung (GWL).
-2
+- 1. der Regierungsrat;
+- 2. die Direktion;
+- 3. die kantonale oder der kantonale Delegierte für die wirtschaftliche Landesversorgung (KDWL);
+- 4. die Stabsschefinnen und Stabschefs der Gemeindeführungsstäbe (SC GFS).
 
-§ 2
+###### § 2 Regierungsrat
 
-Kantonale Fachstelle für wirtschaftliche Landesversorgung
+<sup>1</sup> Der Regierungsrat übt die Aufsicht über die wirtschaftliche Landesversorgung aus.
 
-Der Regierungsrat ernennt die Fachleiterin oder den Fachleiter der
-KFWL und deren Stellvertretung.
-1
+<sup>2</sup> Er kann die kantonalen Angestellten zur Mitarbeit verpflichten.
 
-Die Justiz- und Sicherheitsdirektion bezeichnet im Einvernehmen mit
-den übrigen Direktionen die Mitarbeiterinnen und Mitarbeiter der
-KFWL. *
-2
+###### § 3 Direktion
 
-1)
+<sup>1</sup> Die Direktion ist zuständig für alle Aufgaben der wirtschaftlichen Landesversorgung, soweit sie nicht anderen Organen übertragen sind.
 
-NG 431.1
+<sup>2</sup> Sie erlässt das Pflichtenheft für die Delegierte oder den Delegierten.
 
-* Änderungstabellen am Schluss des Erlasses
+###### § 4 Delegierte oder Delegierter für wirtschaftliche Landesversorgung
 
-1
+<sup>1</sup> Die Aufgaben der oder des Delegierten werden durch die Leitung der Koordinationsstelle Notorganisation wahrgenommen.
 
-431.11
-Für die Anstellung des weiteren Personals ist die Personalgesetzgebung2) massgebend.
-3
+<sup>2</sup> Die Aufgaben sind:
 
-§ 3
+- 1. die Planung, Vorbereitung, Anordnung und Durchführung sämtlicher Massnahmen in allen Bereichen der wirtschaftlichen Landesversorgung gemäss den Vorgaben des Bundes und dem Pflichtenheft;
+- 2. die Ausbildung und die Koordination der Tätigkeit der Organe der wirtschaftlichen Landesversorgung mit Weisungsrecht;
+- 3. die Koordination der Aufgabenerfüllung mit dem Kantonalen Führungsstab.
 
-Gemeindestelle für wirtschaftliche Landesversorgung
+###### § 5 Stabschefinnen und Stabschefs der Gemeindeführungsstäbe
 
-Die Organisation der GWL ist Sache der Gemeinden. Sie melden die
-Organisation sowie allfällige Änderungen periodisch der KFWL.
-1
+<sup>1</sup> Die Stabschefinnen und Stabschefs sind auf kommunaler Stufe für die Aufgaben der wirtschaftlichen Landesversorgung zuständig.
 
-Der Gemeinderat ernennt die Leiterin oder den Leiter der GWL und
-deren Stellvertretung. Er meldet Mutationen umgehend der KFWL.
-2
+<sup>2</sup> Sie erfüllen ihre Aufgaben gemäss den Weisungen und sinngemäss nach dem Pflichtenheft der oder des Delegierten.
 
-§ 4
+2024-032
 
-Zusammenarbeit
+# Änderungstabelle - Nach Beschluss
 
-Die KFWL arbeitet im Bereich der wirtschaftlichen Landesversorgung
-direkt mit den eidgenössischen, kommunalen und militärischen Stellen
-zusammen.
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 29.10.2024 | 01.01.2025 | Erlass | Erstfassung | 2024-032 |
 
-Sie informiert den Regierungsrat bei Inkraftsetzung von Massnahmen
-infolge zunehmender Bedrohung oder schwerer Mangellagen über die
-direkt an die Gemeinden gerichteten Weisungen und Anordnungen.
-2
+# Änderungstabelle - Nach Artikel
 
-§ 5
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.10.2024 | 01.01.2025 | Erstfassung | 2024-032 |
 
-Aufsicht des Kantons
-
-Für den Vollzug der ihnen übertragenen Aufgaben auf dem Gebiet der
-wirtschaftlichen Landesversorgung unterstehen die Gemeinden der Aufsicht des Kantons.
-1
-
-2 Einsatz
-§ 6
-
-Einsatz
-
-Als Einsatz gelten:
-1.
-alle Arbeiten im Zusammenhang mit Vorbereitungsmassnahmen;
-2.
-die Teilnahme an Ausbildungsveranstaltungen im Rahmen der
-wirtschaftlichen Landesversorgung und der übrigen Gesamtverteidigung;
-3.
-die Dienstleistungen in ausserordentlichen Lagen, in wirtschaftlichen Mangellagen und bei kriegerischen Ereignissen.
-1
-
-Eine für gewisse Einsätze erforderliche Freistellung vom Militärdienst
-oder von der Schutzdienstpflicht im Zivilschutz darf nur im Einverständnis mit den Betroffenen beantragt werden.
-2
-
-2)
-
-2
-
-NG 165
-
-431.11
-§ 7
-
-Einsatzdauer
-
-Die Einsatzdauer der Bereichsleiterinnen und Bereichsleiter gemäss
-Organigramm richtet sich nach den jeweiligen Bedürfnissen.
-1
-
-Die Einsatzdauer für das übrige Personal soll in der Regel, sofern keine ausserordentlichen Lagen, wirtschaftlichen Mangellagen oder kriegerische Ereignisse vorliegen, pro Jahr fünf Tage nicht überschreiten.
-2
-
-Vorbehalten bleibt die Übertragung von besonderen Aufgaben im Einverständnis mit der betroffenen Person und deren Arbeitgeberin oder
-Arbeitgeber.
-3
-
-§ 8
-
-Befugnis zur Anordnung von Einsätzen
-
-Einsätze können innerhalb ihres Zuständigkeitsbereichs angeordnet
-werden durch:
-1.
-den Regierungsrat;
-2.
-die KFWL;
-3.
-den Gemeinderat oder die zuständige Gemeindebehörde.
-1
-
-§ 9
-
-Vorsorgliche Massnahmen
-
-Die KFWL ist befugt, je nach Bedrohungslage alle erforderlichen
-Massnahmen zu treffen.
-1
-
-Sie kann insbesondere die vorsorgliche Bereitschaft einzelner oder aller Teile der wirtschaftlichen Landesversorgung anordnen und hierfür
-das notwendige Kader und Personal aufbieten.
-2
-
-§ 10
-
-Aufgebot
-
-Für Vorbereitungsmassnahmen ist kein besonderes Aufgebot erforderlich.
-1
-
-In Notfällen genügt ein telefonisches oder mündliches Aufgebot, das
-anschliessend schriftlich bestätigt wird.
-2
-
-Alle übrigen Einsätze sind den Betroffenen mindestens einen Monat im
-Voraus schriftlich bekannt zu geben.
-3
-
-§ 11
-
-Dispensation
-
-Wer aus wichtigen Gründen dem Aufgebot nicht Folge leisten kann,
-meldet dies unverzüglich der aufbietenden Stelle.
-1
-
-Das Gesuch um Dispensation von der Dienstleistung ist schriftlich und
-begründet einzureichen.
-2
-
-3
-
-431.11
-Bei gesundheitlichen Gründen ist eine ärztliche Bescheinigung über
-die Unfähigkeit zur Dienstleistung beizulegen; die aufbietende Stelle
-kann vor dem Dispensationsentscheid eine Vertrauensärztin oder einen
-Vertrauensarzt beiziehen.
-3
-
-3 Entschädigungen
-§ 12
-
-Personal und Beauftragte des Kantons
-
-Der Einsatz des Personals der Kantonsverwaltung für die wirtschaftliche Landesversorgung gilt als mit dem Lohn abgegolten.
-1
-
-Beauftragte des Kantons haben Anspruch auf eine Entschädigung, die
-vom Regierungsrat festgelegt wird.
-2
-
-3
-
-Auslagen werden nach der Personalgesetzgebung3) entschädigt.
-
-§ 13
-
-Personal und Beauftragte der Gemeinde
-
-Die Entschädigung für den Einsatz des Personals und der Beauftragten der Gemeinde bestimmt sich nach deren Vorschriften.
-1
-
-§ 14
-
-Unfallversicherung
-
-Kanton und Gemeinden haben ihre Beauftragten gegen Unfälle gemäss dem Bundesgesetz über die Unfallversicherung (UVG) 4) zu versichern.
-1
-
-4 Schlussbestimmung
-§ 15
-
-Inkrafttreten
-
-1
-
-Diese Verordnung tritt am 1. Juli 2004 in Kraft.
-
-3)
-
-NG 165
-SR 832.20
-
-4)
-
-4
-
-431.11
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-22.06.2004
-
-01.07.2004
-
-Erlass
-
-Erstfassung
-
-A 2004, 1107
-
-02.06.2020
-
-01.07.2020
-
-§ 1 Abs. 1
-
-geändert
-
-A 2020, 1279
-
-02.06.2020
-
-01.07.2020
-
-§ 2 Abs. 2
-
-geändert
-
-A 2020, 1279
-
-5
-
-431.11
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-22.06.2004
-
-01.07.2004
-
-Erstfassung
-
-A 2004, 1107
-
-§ 1 Abs. 1
-
-02.06.2020
-
-01.07.2020
-
-geändert
-
-A 2020, 1279
-
-§ 2 Abs. 2
-
-02.06.2020
-
-01.07.2020
-
-geändert
-
-A 2020, 1279
-
-6
+[^1]: NG 431.1
