@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "831.301"
 title: "Ordonnance sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225563/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250053/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9306"
 format: "pdf"
 ---
@@ -86,9 +86,8 @@ dans un établissement avec lequel le canton du Jura a conclu une convention.
 b) Dépenses
 personnelles
 
-Art. 410)17) Le montant laissé à la disposition des pensionnaires des homes
-ou des hôpitaux, pour les dépenses personnelles, est fixé à 246 francs par
-mois.
+Art. 417) Le montant laissé à la disposition des pensionnaires des homes ou
+des hôpitaux, pour les dépenses personnelles, est fixé à 248 francs par mois.
 CHAPITRE III : Revenus déterminants
 
 Fortune
@@ -530,6 +529,8 @@ La modification du 3 novembre 2020 a été approuvée par le Département
 fédéral de l'intérieur le 1er décembre 2020
 La modification du 29 novembre 2022 a été approuvée par le Département
 fédéral de l'intérieur le 31 janvier 2023
+La modification du 25 juin 2024 a été approuvée par le Département fédéral
+de l'intérieur le 12 août 2024
 
 10
 
@@ -688,7 +689,8 @@ le 1er janvier 2021
 16) Introduit par le ch. I de l'ordonnance du 3 novembre 2020, en vigueur depuis le
 1er janvier 2021
 17) Nouvelle teneur selon le ch. I de l'ordonnance du 29 novembre 2022, en vigueur depuis
-le 1er janvier 2023
+le 1er janvier 2023. Nouvelle teneur selon le ch. I de l'ordonnance du 25 juin 2024, en
+vigueur depuis le 1er janvier 2025
 
 13
 
