@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.111"
 title: "Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen"
 lang: "de"
-version: "2023-08-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.111/versions/2231/show_as_json"
+version: "2025-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.111/versions/2364/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1250"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen
 
 (StKB Dep)
 
-vom 03.04.2001 (Stand 01.08.2023)
+vom 03.04.2001 (Stand 01.01.2025)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -227,7 +227,7 @@ beschliesst:
 - a) Landwasserversorgung
 - b) Wildkirchli-Stiftung
 - c) \* …
-- d) Bieneninspektorat
+- d) \* …
 - e) Sanierung der Wohnverhältnisse im Berggebiet
 
 ###### Art. 8 \* Volkswirtschaftsdepartement
@@ -251,8 +251,10 @@ beschliesst:
 - c) Grenzkommission
 - d) Schlichtungsstelle Gleichstellung von Frau und Mann
 - e) Tripartite Kommission
-- f) Erbschaftsbehörden
+- f) \* …
 - g) \* Lenkungsgruppe Neue Regionalpolitik
+
+<sup>3</sup> Für das Grundbuchwesen ist das Grundbuch- und Erbschaftsamt, Abteilung Grundbuch, zuständig, für das Erbschaftswesen das Grundbuch- und Erbschaftsamt, Abteilung Erbschaft, für das Betreibungs- und Konkurswesen das Betreibungs- und Konkursamt. \*
 
 ###### Art. 9 \* Ratskanzlei
 
@@ -374,6 +376,9 @@ cGS -
 | 04.07.2023 | 01.08.2023 | Art. 6 Abs. 1, j) | geändert | 2023-13 |
 | 04.07.2023 | 01.08.2023 | Art. 9 Abs. 1, g) | geändert | 2023-13 |
 | 04.07.2023 | 01.08.2023 | Art. 9 Abs. 3, a) | geändert | 2023-13 |
+| 26.09.2023 | 01.06.2024 | Art. 8 Abs. 2, f) | aufgehoben | 2025-16 |
+| 26.09.2023 | 01.06.2024 | Art. 8 Abs. 3 | eingefügt | 2025-16 |
+| 04.02.2025 | 01.01.2025 | Art. 7 Abs. 3, d) | aufgehoben | 2025-7 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -450,10 +455,13 @@ cGS -
 | Art. 7 Abs. 1, d) | 23.06.2020 | 01.07.2020 | geändert | 2020-17 |
 | Art. 7 Abs. 2, f) | 23.06.2020 | 01.07.2020 | eingefügt | 2020-17 |
 | Art. 7 Abs. 3, c) | 23.06.2020 | 01.07.2020 | aufgehoben | 2020-17 |
+| Art. 7 Abs. 3, d) | 04.02.2025 | 01.01.2025 | aufgehoben | 2025-7 |
 | Art. 8 | 03.05.2011 | 03.05.2011 | geändert | - |
 | Art. 8 Abs. 1, h) | 01.09.2020 | 01.04.2021 | geändert | 2021-7 |
 | Art. 8 Abs. 1, i) | 01.09.2020 | 01.04.2021 | geändert | 2021-7 |
+| Art. 8 Abs. 2, f) | 26.09.2023 | 01.06.2024 | aufgehoben | 2025-16 |
 | Art. 8 Abs. 2, g) | 23.06.2020 | 01.07.2020 | eingefügt | 2020-17 |
+| Art. 8 Abs. 3 | 26.09.2023 | 01.06.2024 | eingefügt | 2025-16 |
 | Art. 9 | 03.05.2011 | 03.05.2011 | geändert | - |
 | Art. 9 Abs. 1 | 18.08.2014 | 18.08.2014 | geändert | - |
 | Art. 9 Abs. 1, c) | 23.06.2020 | 01.07.2020 | geändert | 2020-17 |
