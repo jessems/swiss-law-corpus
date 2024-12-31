@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "771.113"
 title: "Ausführungsbestimmungen über die Parkgebühren auf dem Areal des Kantonsspitals"
 lang: "de"
-version: "2009-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/771.113/versions/751/show_as_json"
+version: "2025-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/771.113/versions/1923/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13512"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Parkgebühren auf dem Areal des Kantonsspitals
 
-vom 02.12.2008 (Stand 01.01.2009)
+vom 02.12.2008 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -32,9 +32,9 @@ beschliesst:
 <sup>1</sup> Die Parkgebühr beträgt von Montag bis Sonntag (Beträge in Fr.):
 
 - a. bis 30 Minuten
-- b. bis 60 Minuten
-- c. bis 1,5 Stunden
-- d. bis 2 Stunden
+- b. \* bis 60 Minuten
+- c. \* bis 1,5 Stunden
+- d. \* bis 2 Stunden
 - e. jede weitere Stunde
 
 <sup>2</sup> Keine Parkgebühren werden in der Zeit von 19.00 Uhr bis 07.00 Uhr erhoben.
@@ -47,6 +47,16 @@ beschliesst:
 
 <sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Januar 2009 in Kraft.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2008, 120
+
+Ursprüngliches Inkrafttreten: 1. Januar 2009
+
+Geändert durch:
+
+- Nachtrag vom 17. Dezember 2024, in Kraft seit 1. Januar 2025
+
 OGS 2008, 120
 
 # Änderungstabelle - Nach Beschluss
@@ -54,11 +64,17 @@ OGS 2008, 120
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 02.12.2008 | 01.01.2009 | Erlass | Erstfassung | OGS 2008, 120 |
+| 17.12.2024 | 01.01.2025 | Art. 2 Abs. 1, b. | geändert | OGS 2024, 42 |
+| 17.12.2024 | 01.01.2025 | Art. 2 Abs. 1, c. | geändert | OGS 2024, 42 |
+| 17.12.2024 | 01.01.2025 | Art. 2 Abs. 1, d. | geändert | OGS 2024, 42 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.12.2008 | 01.01.2009 | Erstfassung | OGS 2008, 120 |
+| Art. 2 Abs. 1, b. | 17.12.2024 | 01.01.2025 | geändert | OGS 2024, 42 |
+| Art. 2 Abs. 1, c. | 17.12.2024 | 01.01.2025 | geändert | OGS 2024, 42 |
+| Art. 2 Abs. 1, d. | 17.12.2024 | 01.01.2025 | geändert | OGS 2024, 42 |
 
 [^1]: GDB 720.11
