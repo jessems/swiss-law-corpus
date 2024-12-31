@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/841"
 title: "Verordnung vom 22. Dezember 2023 über die Mindestbesteuerung grosser Unternehmensgruppen (Mindestbesteuerungsverordnung, MindStV)"
 short: "MindStV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/841/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2023-841-20240101-de-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/841/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2023-841-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Mindestbesteuerung grosser Unternehmensgruppen
 
 (Mindestbesteuerungsverordnung, MindStV)
 
-vom 22. Dezember 2023 (Stand am 1. Januar 2024)
+vom 22. Dezember 2023 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -409,13 +409,13 @@ Die veranlagenden Kantone können pro Veranlagungsverfügung eine Entschädigung
 
 <sup>1</sup> Diese Verordnung findet unter Vorbehalt von Absatz 2 Anwendung auf Geschäftsjahre nach Artikel 10.1 der GloBE-Mustervorschriften, die ab dem Tag ihres Inkrafttretens beginnen.
 
-<sup>2</sup> Die Bestimmungen über die internationale Ergänzungssteuer finden zu einem späteren Zeitpunkt Anwendung. Für die Feststellung der ergänzungssteuerpflichtigen Geschäftseinheit nach Artikel 5 finden jedoch die Artikel 2.1–2.3 der GloBE-Mustervorschriften über die IIR bereits ab Inkrafttreten dieser Verordnung Anwendung.
+<sup>2</sup> Die Bestimmungen über die internationale Ergänzungssteuer finden, mit Ausnahme von Artikel 10 Absatz 3, Anwendung auf Geschäftsjahre nach Artikel 10.1 der GloBE-Mustervorschriften, die ab dem 1. Januar 2025 beginnen. Artikel 10 Absatz 3 findet zu einem späteren Zeitpunkt Anwendung.[^22]
 
 <sup>3</sup> Bei fahrlässiger Verletzung von Verfahrenspflichten oder fahrlässiger Steuerhinterziehung entfällt die Strafbarkeit nach den Artikeln 29 und 30 für alle Geschäftsjahre nach Artikel 10.1 der GloBE-Mustervorschriften, die bis am 31. Dezember 2026 beginnen und bis am 30. Juni 2028 enden.
 
 ###### Art. 41 Änderung eines anderen Erlasses
 
-…[^22]
+…[^23]
 
 ###### Art. 42 Inkrafttreten
 
@@ -442,4 +442,5 @@ Diese Verordnung tritt am 1. Januar 2024 in Kraft.
 [^19]: SR 642.11
 [^20]: SR 642.11
 [^21]: SR 642.11
-[^22]: Die Änderung kann unter AS 2023 841 konsultiert werden.
+[^22]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 692).
+[^23]: Die Änderung kann unter AS 2023 841 konsultiert werden.
