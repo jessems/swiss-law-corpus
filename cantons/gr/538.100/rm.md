@@ -3,397 +3,190 @@ jurisdiction: "GR"
 number: "538.100"
 title: "Gesetz über die Beilegung von kollektiven Arbeitsstreitigkeiten"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/244993/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263125/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8371"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-538.100
+Lescha davart l'appaschentaziun da dispitas collectivas da lavur
 
-Lescha davart l'appaschentaziun da dispitas collectivas da
-lavur
-dals 07-04-1957 (versiun dals 01-01-2011)
+dals 07-04-1957 (versiun dals 01-01-2025)
 
-acceptada dal pievel ils 7 d'avrigl 19571)
+acceptada dal pievel ils 7 d'avrigl 1957[^1]
 
-1. Incumbensa e cumpetenza da l'uffizi chantunal da mediaziun
-Art. 1
-Incumbensa
-1
-Dispitas collectivas da lavur ha l'uffizi da mediaziun d'appaschentar tras mediaziun
-(procedura da reconciliaziun) u tras sentenzia da cumpromiss (procedura da
-cumpromiss).
-Art. 2
-Noziun da la dispita collectiva da lavur
-1
-Sco dispita collectiva da lavur en il senn da questa lescha vala mintga dispita
-davart la relaziun da lavur tranter ina u pliras patrunas respectivamain tranter in u
-plirs patruns d'ina vart e d'ina part considerabla da lavurantas respectivamain da
-lavurants d'in manaschi, d'ina partiziun da manaschi u d'ina gruppa professiunala da
-l'autra vart.
-Art. 3
-Cumpetenza
-1
-Sche las patrunas respectivamain ils patruns e las lavurantas respectivamain ils
-lavurants u lur federaziuns han previs tenor contract in post da reconciliaziun u da
-cumpromiss neutral u paritetic, è quel cumpetent per l'appaschentaziun en il cas
-singul.
-2
-Sch'i na dat betg in tal post contractual da reconciliaziun u da cumpromiss, sch'el
-na daventa betg activ malgrà la dumonda d'ina partida u sche sias stentas da
-mediaziun èn stadas senza success, è l'appaschentaziun chaussa da l'uffizi da
-mediaziun.
-3
-L'uffizi da mediaziun entra per regla en funcziun sco post da mediaziun mo sin
-dumonda motivada d'ina partida. D'uffizi daventa el mo activ en cas, tar ils quals il
-mantegniment da la pasch da lavur è en l'interess public.
-1)
+# 1. Incumbensa e cumpetenza da l'uffizi chantunal da mediaziun
 
-M dals 8 d'october 1956, 339; PCG 1956, 427
+###### Art. 1 Incumbensa
 
-* tabellas da las modificaziuns a la fin dal relasch
+<sup>1</sup> Dispitas collectivas da lavur ha l'uffizi da mediaziun d'appaschentar tras mediaziun (procedura da reconciliaziun) u tras sentenzia da cumpromiss (procedura da cumpromiss).
 
-1
+###### Art. 2 Noziun da la dispita collectiva da lavur
 
-538.100
-4
+<sup>1</sup> Sco dispita collectiva da lavur en il senn da questa lescha vala mintga dispita davart la relaziun da lavur tranter ina u pliras patrunas respectivamain tranter in u plirs patruns d'ina vart e d'ina part considerabla da lavurantas respectivamain da lavurants d'in manaschi, d'ina partiziun da manaschi u d'ina gruppa professiunala da l'autra vart.
 
-La funcziun da l'uffizi da mediaziun sco dretgira da cumpromiss premetta ina
-dumonda en scrit correspundenta da domaduas partidas, en la quala ellas decleran
-expressivamain d'acceptar la sentenzia da cumpromiss.
+###### Art. 3 Cumpetenza
 
-2. Organisaziun da l'uffizi da mediaziun
-Art. 4
-Cumposiziun, elecziun
-1
-L'uffizi da mediaziun consista d'ina parsura respectivamain d'in parsura neutral,
-mintgamai d'ina assessura respectivamain d'in assessur da las patrunas
-respectivamain dals patruns e da las lavurantas respectivamain dals lavurants e da
-l'actuara respectivamain da l'actuar.
-2
-La regenza elegia la parsura respectivamain il parsura ed ina substituta
-respectivamain in substitut.
-3
-La regenza elegia mintgamai trais assessuras respectivamain assessurs da las
-patrunas respectivamain dals patruns e da las lavurantas respectivamain dals
-lavurants. Las federaziuns professiunalas survegnan la pussaivladad d'inoltrar
-propostas respectivas.
-4
-La perioda d'uffizi importa quatter onns.
-5
-La parsura respectivamain il parsura numna en il cas singul las assessuras
-respectivamain ils assessurs.
-6
-L'actuariat vegn fatg d'ina uffizianta respectivamain d'in uffiziant da
-l'administraziun chantunala. Quella respectivamain quel n'ha nagin dretg da votar.
-Art. 5
-Surveglianza
-1
-L'uffizi da mediaziun è suttamess a la surveglianza da la regenza.
-2
-La parsura respectivamain il parsura rapportescha annualmain a la regenza davart
-l'activitad da l'uffizi da mediaziun.
+<sup>1</sup> Sche las patrunas respectivamain ils patruns e las lavurantas respectivamain ils lavurants u lur federaziuns han previs tenor contract in post da reconciliaziun u da cumpromiss neutral u paritetic, è quel cumpetent per l'appaschentaziun en il cas singul.
 
-3. Procedura da reconciliaziun
-Art. 6
-Introducziun
-1
-La parsura respectivamain il parsura introducescha la procedura da reconciliaziun
-sin dumonda en scrit d'ina partida u eventualmain da sasez. Ella respectivamain el
-examinescha l'emprim la cumpetenza da l'uffizi da mediaziun. Cunter sia decisiun en
-quel reguard po vegnir fatg recurs administrativ tar la regenza. La decisiun da la
-regenza è definitiva. *
-2
-La parsura respectivamain il parsura emprova l'emprim da sasez d'appaschentar la
-dispita a la buna.
+<sup>2</sup> Sch'i na dat betg in tal post contractual da reconciliaziun u da cumpromiss, sch'el na daventa betg activ malgrà la dumonda d'ina partida u sche sias stentas da mediaziun èn stadas senza success, è l'appaschentaziun chaussa da l'uffizi da mediaziun.
 
-2
+<sup>3</sup> L'uffizi da mediaziun entra per regla en funcziun sco post da mediaziun mo sin dumonda motivada d'ina partida. D'uffizi daventa el mo activ en cas, tar ils quals il mantegniment da la pasch da lavur è en l'interess public.
 
-538.100
-3
+<sup>4</sup> La funcziun da l'uffizi da mediaziun sco dretgira da cumpromiss premetta ina dumonda en scrit correspundenta da domaduas partidas, en la quala ellas decleran expressivamain d'acceptar la sentenzia da cumpromiss.
 
-Sche l'emprova fa naufragi, suttametta ella respectivamain el immediatamain il cas
-a l'uffizi da mediaziun che po tschertgar anc ina giada dad arrivar ad ina conciliaziun
-a la buna.
-Art. 7
-Recusaziun e protestas
-1
-Las prescripziuns da la procedura civila davart la recusaziun valan confurm al
-senn2).
-2
-Protestas cunter la cooperaziun d'ina commembra respectivamain d'in commember
-da l'uffizi da mediaziun decida la regenza.
-Art. 8
-Plainpudair, legitimaziun da la represchentanza d'ina partida
-1
-Las represchentantas respectivamain ils represchentants da las partidas han da
-preschentar in plainpudair en scrit da las lavurantas respectivamain dals lavurants e
-da las patrunas respectivamain dals patruns participads a la dispita.
-2
-Sco represchentantas respectivamain represchentants d'ina partida èn admess
-advocatas respectivamain advocats sco er persunas ch'èn participadas directamain a
-la dispita u che han ina funcziun directiva en ina federaziun participada.
-3
-L'uffizi da mediaziun decida definitivamain davart protestas concernent la
-legitimaziun da represchentantas respectivamain da represchentants d'ina partida.
-Art. 9
-Obligaziuns da las persunas citadas
-1
-Las partidas e las persunas che vegnan citadas da l'uffizi da mediaziun èn obligadas
-da cumparair, da contractar, da dar infurmaziuns e da prender cun sai ils documents
-giavischads.
-2
-Sin dumonda motivada d'ina partida po l'invista da las actas vegnir restrenschida a
-la parsura respectivamain al parsura che dat las infurmaziuns necessarias a las
-assessuras respectivamain als assessurs. La parsura respectivamain il parsura decida,
-quantas persunas che duain vegnir admessas a las tractativas.
-3
-Sch'ina partida na cumpara betg a las tractativas, e quai senza ina stgisa suffizienta,
-po l'uffizi da mediaziun – suenter avair tadlà la partida preschenta e sin basa da las
-actas – tuttina cuntinuar cun sia activitad.
-Art. 10
-Eruir il causal
-1
-Per sclerir ils fatgs è l'uffizi da mediaziun autorisà da pretender documents,
-d'interrogar perditgas, da consultar expertas respectivamain experts e d'ordinar
-inspecziuns ocularas.
-2
-En quest connex valan las prescripziuns da la procedura civila ) confurm al senn.
+# 2. Organisaziun da l'uffizi da mediaziun
 
-2)
+###### Art. 4 Cumposiziun, elecziun
 
-art. 10 ss. PC, DG 320.000
+<sup>1</sup> L'uffizi da mediaziun consista d'ina parsura respectivamain d'in parsura neutral, mintgamai d'ina assessura respectivamain d'in assessur da las patrunas respectivamain dals patruns e da las lavurantas respectivamain dals lavurants e da l'actuara respectivamain da l'actuar.
 
-3
+<sup>2</sup> La regenza elegia la parsura respectivamain il parsura ed ina substituta respectivamain in substitut.
 
-538.100
-Art. 11
-Furma e custs
-1
-Las dumondas da las partidas ston vegnir fatgas en scrit. La procedura sco tala
-vegn fatga a bucca.
-2
-Las tractativas n'èn betg publicas. L'actuara respectivamain l'actuar fa il protocol.
-3
-Ils custs da la procedura vegnan surpigliads dal chantun. L'uffizi da mediaziun po
-però adossar ils custs dal tuttafatg u parzialmain ad ina partida, sch'ella ha chaschunà
-da levsenn la procedura u sch'ella ha engrevgià tala da medema maniera. Decisiuns
-da custs èn exequiblas sco sentenzias giudizialas.
-Art. 12
-Proposta da mediaziun
-1
-Sch'ina conciliaziun directa na reussescha betg, elavura l'uffizi da mediaziun ina
-proposta da mediaziun, e quai cun exclusiun da las partidas. Quella vegn
-communitgada a bucca a las partidas a la fin da las tractativas ed alura tramessa a
-talas en scrit. En la communicaziun en scrit vegn fixà in termin, entaifer il qual las
-partidas han da declerar en scrit, sch'ellas acceptan u refusan la proposta da
-mediaziun. In'acceptanza parziala vala sco refusa.
-2
-L'uffizi da mediaziun infurmescha per regla la publicitad en ina moda e maniera
-che al para cunvegnenta davart la finiziun da la mediaziun senza success, sche la
-proposta da mediaziun na vegn betg acceptada da domaduas partidas e sche las
-partidas na sa decleran er betg prontas en scrit da manar tras ina procedura da
-cumpromiss, per la quala ellas ston vegnir interrogadas. La decleraziun per mauns
-dal protocol avant l'uffizi da mediaziun ha la medema valur sco la decleraziun en
-scrit.
-Art. 13
-Obligaziun da discreziun
-1
-La parsura respectivamain il parsura, las assessuras respectivamain ils assessurs e
-l'actuara respectivamain l'actuar sco er las expertas respectivamain ils experts han da
-mantegnair discreziun davart las percepziuns – che ston vegnir tractadas en moda
-discreta segund lur natira – ch'ellas respectivamain ch'els han fatg exequind lur
-obligaziuns.
-Art. 14 *
-Meds legals
-1
-Cunter il cuntegn da la proposta da mediaziun na poi betg vegnir recurrì. Cunter
-disposiziuns da l'uffizi da mediaziun sco instanza d'intermediaziun poi, sch'ina
-violaziun da la lescha vegn fatga valair, vegnir recurrì tar la dretgira chantunala, e
-quai cun recurs tenor il cudesch da procedura civila3).
+<sup>3</sup> La regenza elegia mintgamai trais assessuras respectivamain assessurs da las patrunas respectivamain dals patruns e da las lavurantas respectivamain dals lavurants. Las federaziuns professiunalas survegnan la pussaivladad d'inoltrar propostas respectivas.
 
-3)
+<sup>4</sup> La perioda d'uffizi importa quatter onns.
 
-4
+<sup>5</sup> La parsura respectivamain il parsura numna en il cas singul las assessuras respectivamain ils assessurs.
 
-CS 272
+<sup>6</sup> L'actuariat vegn fatg d'ina uffizianta respectivamain d'in uffiziant da l'administraziun chantunala. Quella respectivamain quel n'ha nagin dretg da votar.
 
-538.100
-4. Procedura da cumpromiss
-Art. 15 *
-Renviaments da procedura
-1
-Las prescripziuns davart la procedura da reconciliaziun valan confurm al senn er
-per la procedura da cumpromiss. Applitgablas en moda subsidiara èn las normas dal
-cudesch da procedura civila.
-Art. 16
-Sentenzia da cumpromiss
-1
-Empè d'ina procedura da reconciliaziun u suenter in'emprova da mediaziun senza
-success pronunzia l'uffizi da mediaziun, sco dretgira da cumpromiss, cun il
-consentiment da domaduas partidas, ed en il rom da sias cumpetenzas ina sentenzia
-da cumpromiss lianta.
-2
-La sentenzia da cumpromiss motivada vegn communitgada a las partidas en scrit
-ed è – cun resalva dal recurs tenor il cudesch da procedura civila4) – definitiva. *
+###### Art. 5 Surveglianza
 
-5. Obligaziun da mantegnair la pasch
-Art. 17
-Princip e durada
-1
-Durant la procedura da reconciliaziun u da cumpromiss han las partidas da princip
-da mantegnair la pasch da lavur.
-2
-La parsura respectivamain il parsura è autorisà – suenter avair tadlà las partidas –
-da relaschar las ordinaziuns che la respectivamain al paran bunas per mantegnair la
-pasch da lavur.
-3
-L'obligaziun da mantegnair la pasch cumenza cun l'introducziun da la procedura da
-reconciliaziun e dura 30 dis. Cun conclus unanim po l'uffizi da mediaziun prolungar
-quella durada per maximalmain 30 dis.
-Art. 18
-Sancziuns en cas da violaziun
-1
-Sche l'obligaziun da mantegnair la pasch vegn violada, appellescha l'uffizi da
-mediaziun a las culpaivlas respectivamain als culpaivels da desister immediatamain
-da lur cumportament. Sche quellas respectivamain quels na suondan betg l'appel
-entaifer in temp util, infurmescha l'uffizi da mediaziun en moda cunvegnenta la
-publicitad davart ils fatgs.
-2
-L'obligaziun da mantegnair la pasch sin basa da questa lescha vala
-independentamain d'ina obligaziun da mantegnair la pasch ch'è eventualmain
-vegnida fixada en in contract. Er restan resalvadas las consequenzas da dretg civil,
-sche l'obligaziun legala e contractuala da mantegnair la pasch vegn violada.
+<sup>1</sup> L'uffizi da mediaziun è suttamess a la surveglianza da la regenza.
 
-4)
+<sup>2</sup> La parsura respectivamain il parsura rapportescha annualmain a la regenza davart l'activitad da l'uffizi da mediaziun.
 
-CS 272
+# 3. Procedura da reconciliaziun
 
-5
+###### Art. 6 Introducziun
 
-538.100
-6. Disposiziuns finalas *
-Art. 19 *
+<sup>1</sup> La parsura respectivamain il parsura introducescha la procedura da reconciliaziun sin dumonda en scrit d'ina partida u eventualmain da sasez. Ella respectivamain el examinescha l'emprim la cumpetenza da l'uffizi da mediaziun. Cunter sia decisiun en quel reguard po vegnir fatg recurs administrativ tar la regenza. La decisiun da la regenza è definitiva. \*
 
-…
+<sup>2</sup> La parsura respectivamain il parsura emprova l'emprim da sasez d'appaschentar la dispita a la buna.
 
-Art. 20
-Entrada en vigur
-1
-La regenza fixescha il termin da l'entrada en vigur5) da questa lescha.
-Art. 21
-Dretg abolì
-1
-La lescha dals 27 da matg 1908 davart la procedura da reconciliaziun e davart
-mesiras cunter acts da violenza en cas da dispitas collectivas tranter patruns e
-lavurants6) sco er l'ordinaziun dals 27 da november 1922 davart l'uffizi chantunal da
-mediaziun7) vegnan abolidas cun l'entrada en vigur da questa lescha.
+<sup>3</sup> Sche l'emprova fa naufragi, suttametta ella respectivamain el immediatamain il cas a l'uffizi da mediaziun che po tschertgar anc ina giada dad arrivar ad ina conciliaziun a la buna.
 
-5)
-6)
-7)
+###### Art. 7 Recusaziun e protestas
 
-6
+<sup>1</sup> Las prescripziuns da la procedura civila davart la recusaziun valan confurm al senn[^2].
 
-messa en vigur cun CR dal 1. da november 1957 per il 1. da schaner 1958
-CUL VI, 695
-CUL VII, 30
+<sup>2</sup> Protestas cunter la cooperaziun d'ina commembra respectivamain d'in commember da l'uffizi da mediaziun decida la regenza.
 
-538.100
+###### Art. 8 Plainpudair, legitimaziun da la represchentanza d'ina partida
+
+<sup>1</sup> Las represchentantas respectivamain ils represchentants da las partidas han da preschentar in plainpudair en scrit da las lavurantas respectivamain dals lavurants e da las patrunas respectivamain dals patruns participads a la dispita.
+
+<sup>2</sup> Sco represchentantas respectivamain represchentants d'ina partida èn admess advocatas respectivamain advocats sco er persunas ch'èn participadas directamain a la dispita u che han ina funcziun directiva en ina federaziun participada.
+
+<sup>3</sup> L'uffizi da mediaziun decida definitivamain davart protestas concernent la legitimaziun da represchentantas respectivamain da represchentants d'ina partida.
+
+###### Art. 9 Obligaziuns da las persunas citadas
+
+<sup>1</sup> Las partidas e las persunas che vegnan citadas da l'uffizi da mediaziun èn obligadas da cumparair, da contractar, da dar infurmaziuns e da prender cun sai ils documents giavischads.
+
+<sup>2</sup> Sin dumonda motivada d'ina partida po l'invista da las actas vegnir restrenschida a la parsura respectivamain al parsura che dat las infurmaziuns necessarias a las assessuras respectivamain als assessurs. La parsura respectivamain il parsura decida, quantas persunas che duain vegnir admessas a las tractativas.
+
+<sup>3</sup> Sch'ina partida na cumpara betg a las tractativas, e quai senza ina stgisa suffizienta, po l'uffizi da mediaziun – suenter avair tadlà la partida preschenta e sin basa da las actas – tuttina cuntinuar cun sia activitad.
+
+###### Art. 10 Eruir il causal
+
+<sup>1</sup> Per sclerir ils fatgs è l'uffizi da mediaziun autorisà da pretender documents, d'interrogar perditgas, da consultar expertas respectivamain experts e d'ordinar inspecziuns ocularas.
+
+<sup>2</sup> En quest connex valan las prescripziuns da la procedura civila ) confurm al senn.
+
+###### Art. 11 Furma e custs
+
+<sup>1</sup> Las dumondas da las partidas ston vegnir fatgas en scrit. La procedura sco tala vegn fatga a bucca.
+
+<sup>2</sup> Las tractativas n'èn betg publicas. L'actuara respectivamain l'actuar fa il protocol.
+
+<sup>3</sup> Ils custs da la procedura vegnan surpigliads dal chantun. L'uffizi da mediaziun po però adossar ils custs dal tuttafatg u parzialmain ad ina partida, sch'ella ha chaschunà da levsenn la procedura u sch'ella ha engrevgià tala da medema maniera. Decisiuns da custs èn exequiblas sco sentenzias giudizialas.
+
+###### Art. 12 Proposta da mediaziun
+
+<sup>1</sup> Sch'ina conciliaziun directa na reussescha betg, elavura l'uffizi da mediaziun ina proposta da mediaziun, e quai cun exclusiun da las partidas. Quella vegn communitgada a bucca a las partidas a la fin da las tractativas ed alura tramessa a talas en scrit. En la communicaziun en scrit vegn fixà in termin, entaifer il qual las partidas han da declerar en scrit, sch'ellas acceptan u refusan la proposta da mediaziun. In'acceptanza parziala vala sco refusa.
+
+<sup>2</sup> L'uffizi da mediaziun infurmescha per regla la publicitad en ina moda e maniera che al para cunvegnenta davart la finiziun da la mediaziun senza success, sche la proposta da mediaziun na vegn betg acceptada da domaduas partidas e sche las partidas na sa decleran er betg prontas en scrit da manar tras ina procedura da cumpromiss, per la quala ellas ston vegnir interrogadas. La decleraziun per mauns dal protocol avant l'uffizi da mediaziun ha la medema valur sco la decleraziun en scrit.
+
+###### Art. 13 Obligaziun da discreziun
+
+<sup>1</sup> La parsura respectivamain il parsura, las assessuras respectivamain ils assessurs e l'actuara respectivamain l'actuar sco er las expertas respectivamain ils experts han da mantegnair discreziun davart las percepziuns – che ston vegnir tractadas en moda discreta segund lur natira – ch'ellas respectivamain ch'els han fatg exequind lur obligaziuns.
+
+###### Art. 14 \* Meds legals
+
+<sup>1</sup> Cunter il cuntegn da la proposta da mediaziun na poi betg vegnir recurrì. Cunter disposiziuns da l'Uffizi da mediaziun sco instanza d'intermediaziun poi, sch'ina violaziun da la lescha vegn fatga valair, vegnir recurrì tar la Dretgira superiura, e quai cun recurs tenor il Cudesch da procedura civila[^3]. \*
+
+# 4. Procedura da cumpromiss
+
+###### Art. 15 \* Renviaments da procedura
+
+<sup>1</sup> Las prescripziuns davart la procedura da reconciliaziun valan confurm al senn er per la procedura da cumpromiss. Applitgablas en moda subsidiara èn las normas dal cudesch da procedura civila.
+
+###### Art. 16 Sentenzia da cumpromiss
+
+<sup>1</sup> Empè d'ina procedura da reconciliaziun u suenter in'emprova da mediaziun senza success pronunzia l'uffizi da mediaziun, sco dretgira da cumpromiss, cun il consentiment da domaduas partidas, ed en il rom da sias cumpetenzas ina sentenzia da cumpromiss lianta.
+
+<sup>2</sup> La sentenzia da cumpromiss motivada vegn communitgada a las partidas en scrit ed è – cun resalva dal recurs tenor il cudesch da procedura civila[^4] – definitiva. \*
+
+# 5. Obligaziun da mantegnair la pasch
+
+###### Art. 17 Princip e durada
+
+<sup>1</sup> Durant la procedura da reconciliaziun u da cumpromiss han las partidas da princip da mantegnair la pasch da lavur.
+
+<sup>2</sup> La parsura respectivamain il parsura è autorisà – suenter avair tadlà las partidas – da relaschar las ordinaziuns che la respectivamain al paran bunas per mantegnair la pasch da lavur.
+
+<sup>3</sup> L'obligaziun da mantegnair la pasch cumenza cun l'introducziun da la procedura da reconciliaziun e dura 30 dis. Cun conclus unanim po l'uffizi da mediaziun prolungar quella durada per maximalmain 30 dis.
+
+###### Art. 18 Sancziuns en cas da violaziun
+
+<sup>1</sup> Sche l'obligaziun da mantegnair la pasch vegn violada, appellescha l'uffizi da mediaziun a las culpaivlas respectivamain als culpaivels da desister immediatamain da lur cumportament. Sche quellas respectivamain quels na suondan betg l'appel entaifer in temp util, infurmescha l'uffizi da mediaziun en moda cunvegnenta la publicitad davart ils fatgs.
+
+<sup>2</sup> L'obligaziun da mantegnair la pasch sin basa da questa lescha vala independentamain d'ina obligaziun da mantegnair la pasch ch'è eventualmain vegnida fixada en in contract. Er restan resalvadas las consequenzas da dretg civil, sche l'obligaziun legala e contractuala da mantegnair la pasch vegn violada.
+
+# 6. Disposiziuns finalas \*
+
+###### Art. 19 \*…
+
+###### Art. 20 Entrada en vigur
+
+<sup>1</sup> La regenza fixescha il termin da l'entrada en vigur[^5] da questa lescha.
+
+###### Art. 21 Dretg abolì
+
+<sup>1</sup> La lescha dals 27 da matg 1908 davart la procedura da reconciliaziun e davart mesiras cunter acts da violenza en cas da dispitas collectivas tranter patruns e lavurants[^6] sco er l'ordinaziun dals 27 da november 1922 davart l'uffizi chantunal da mediaziun[^7] vegnan abolidas cun l'entrada en vigur da questa lescha.
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-07-04-1957
-31-08-2006
-16-06-2010
-16-06-2010
-16-06-2010
-16-06-2010
-16-06-2010
 
-Entrada en vigur
-01-01-1958
-01-01-2007
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-
-Element
-relasch
-Art. 6 al. 1
-Art. 14
-Art. 15
-Art. 16 al. 2
-Titel 6.
-Art. 19
-
-Modificaziun
-emprima versiun
-midada
-revisiun totala
-revisiun totala
-midada
-midada
-aboliziun
-
-Publicaziun en la CUL
-2006, 3317
-2010, 2491
-2010, 2491
-2010, 2491
-2010, 2406
-2010, 2406
-
-7
-
-538.100
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 07-04-1957 | 01-01-1958 | relasch | emprima versiun | - |
+| 31-08-2006 | 01-01-2007 | Art. 6 al. 1 | midada | 2006, 3317 |
+| 16-06-2010 | 01-01-2011 | Art. 14 | revisiun totala | 2010, 2491 |
+| 16-06-2010 | 01-01-2011 | Art. 15 | revisiun totala | 2010, 2491 |
+| 16-06-2010 | 01-01-2011 | Art. 16 al. 2 | midada | 2010, 2491 |
+| 16-06-2010 | 01-01-2011 | Titel 6. | midada | 2010, 2406 |
+| 16-06-2010 | 01-01-2011 | Art. 19 | aboliziun | 2010, 2406 |
+| 14-06-2022 | 01-01-2025 | Art. 14 al. 1 | midada | 2023-008 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-Art. 6 al. 1
-Art. 14
-Art. 15
-Art. 16 al. 2
-Titel 6.
-Art. 19
 
-8
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 07-04-1957 | 01-01-1958 | emprima versiun | - |
+| Art. 6 al. 1 | 31-08-2006 | 01-01-2007 | midada | 2006, 3317 |
+| Art. 14 | 16-06-2010 | 01-01-2011 | revisiun totala | 2010, 2491 |
+| Art. 14 al. 1 | 14-06-2022 | 01-01-2025 | midada | 2023-008 |
+| Art. 15 | 16-06-2010 | 01-01-2011 | revisiun totala | 2010, 2491 |
+| Art. 16 al. 2 | 16-06-2010 | 01-01-2011 | midada | 2010, 2491 |
+| Titel 6. | 16-06-2010 | 01-01-2011 | midada | 2010, 2406 |
+| Art. 19 | 16-06-2010 | 01-01-2011 | aboliziun | 2010, 2406 |
 
-Conclus
-07-04-1957
-31-08-2006
-16-06-2010
-16-06-2010
-16-06-2010
-16-06-2010
-16-06-2010
-
-Entrada en vigur
-01-01-1958
-01-01-2007
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-
-Modificaziun
-emprima versiun
-midada
-revisiun totala
-revisiun totala
-midada
-midada
-aboliziun
-
-Publicaziun en la CUL
-2006, 3317
-2010, 2491
-2010, 2491
-2010, 2491
-2010, 2406
-2010, 2406
+[^1]: M dals 8 d'october 1956, 339; PCG 1956, 427
+[^2]: art. 10 ss. PC, DG 320.000
+[^3]: CS 272
+[^4]: CS 272
+[^5]: messa en vigur cun CR dal 1. da november 1957 per il 1. da schaner 1958
+[^6]: CUL VI, 695
+[^7]: CUL VII, 30
