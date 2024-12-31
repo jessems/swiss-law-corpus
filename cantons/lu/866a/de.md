@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "866a"
 title: "Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/237179/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249279/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11015"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 zum Gesetz über die Verbilligung von Prämien der
 Krankenversicherung
 (Prämienverbilligungsverordnung)
-vom 12. Dezember 1995 (Stand 1. Januar 2024)
+vom 12. Dezember 1995 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 2, 6, 7 Absatz 3, 17 Absatz 3 und 20 Absätze 2 und 4 des Prämienverbilligungsgesetzes vom 24. Januar 19951,
@@ -44,8 +44,8 @@ Nr. 866a
 2 Anspruch auf Prämienverbilligung *
 § 2*
 
-Genereller Anspruch für das Jahr 2024 *
-Ein Anspruch auf Prämienverbilligung nach § 7 Absatz 1 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 besteht für das Jahr 2024, soweit die anrechenbaren Prämien das massgebende Einkommen um einen bestimmten Prozentsatz übersteigen. Dieser Prozentsatz beträgt für das Jahr 2024 mindestens 10 Prozent. Für jeden Franken des massgebenden
+Genereller Anspruch für das Jahr 2025 *
+Ein Anspruch auf Prämienverbilligung nach § 7 Absatz 1 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 besteht für das Jahr 2025, soweit die anrechenbaren Prämien das massgebende Einkommen um einen bestimmten Prozentsatz übersteigen. Dieser Prozentsatz beträgt für das Jahr 2025 mindestens 10 Prozent. Für jeden Franken des massgebenden
 Einkommens steigt er um 0,00006 Prozentpunkte an. *
 a. * …
 b. * …
@@ -60,28 +60,28 @@ b. * …
 § 2a *
 
 Anspruch auf Prämienverbilligung für Kinder und junge Erwachsene für
-das Jahr 2024 *
+das Jahr 2025 *
 1
 Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr
-leben, haben für das Jahr 2024 Anspruch auf die Verbilligung der anrechenbaren Prämien für Kinder um 80 Prozent, sofern die persönlichen Voraussetzungen gemäss § 5 des
+leben, haben für das Jahr 2025 Anspruch auf die Verbilligung der anrechenbaren Prämien für Kinder um 80 Prozent, sofern die persönlichen Voraussetzungen gemäss § 5 des
 Prämienverbilligungsgesetzes erfüllt sind und ihr massgebendes Einkommen im Sinn
-von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes eine bestimmte Einkommensgrenze nicht überschreitet. Diese Einkommensgrenze beträgt für das Jahr 2024 *
+von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes eine bestimmte Einkommensgrenze nicht überschreitet. Diese Einkommensgrenze beträgt für das Jahr 2025 *
 a. * bei Eltern
-Fr. 89 346.–
+Fr. 90 688.–
 b. * bei einem Elternteil
-Fr. 71 477.–
+Fr. 72 550.–
 2
 Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden für
-das Jahr 2024 um die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen
+das Jahr 2025 um die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen
 gemäss § 5 des Prämienverbilligungsgesetzes erfüllen und eine mindestens sechs Monate dauernde Ausbildung absolvieren, welche einen Anspruch auf eine Ausbildungszulage gemäss dem Bundesgesetz über die Familienzulagen vom 24. März 20062 begründet.
 Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern oder
 einem unterhaltspflichtigen Elternteil wohnen, besteht der Anspruch auf eine hälftige
-Verbilligung der anrechenbaren Prämien für das Jahr 2024 zudem nur, wenn das
-gemeinsame massgebende Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes eine bestimmte Einkommensgrenze nicht überschreitet. Diese Einkommensgrenze beträgt für das Jahr 2024 *
+Verbilligung der anrechenbaren Prämien für das Jahr 2025 zudem nur, wenn das
+gemeinsame massgebende Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes eine bestimmte Einkommensgrenze nicht überschreitet. Diese Einkommensgrenze beträgt für das Jahr 2025 *
 a. * bei Eltern
-Fr. 89 346.–
+Fr. 90 688.–
 b. * bei einem Elternteil
-Fr. 71 477.–
+Fr. 72 550.–
 2bis
 …*
 2ter
@@ -113,32 +113,32 @@ Prämienverbilligungen gemäss § 2a sind von den Leistungen, die gemäss § 2 f
 § 3*
 
 Anrechenbare Prämien
-Zur Berechnung des Anspruchs auf Prämienverbilligung für das Jahr 2024 gelten in
+Zur Berechnung des Anspruchs auf Prämienverbilligung für das Jahr 2025 gelten in
 den einzelnen Prämienregionen die folgenden Richtprämien pro Jahr in Franken: *
 a.
 Prämienregion 1:
 1. * Erwachsene
-5160.–
+5436.–
 2. * junge Erwachsene
-3852.–
+4056.–
 3. * Kinder
-1200.–
+1260.–
 b.
 Prämienregion 2:
 1. * Erwachsene
-4824.–
+5112.–
 2. * junge Erwachsene
-3588.–
+3804.–
 3. * Kinder
-1116.–
+1164.–
 c.
 Prämienregion 3:
 1. * Erwachsene
-4620.–
+4932.–
 2. * junge Erwachsene
-3444.–
+3672.–
 3. * Kinder
-1068.–
+1128.–
 2
 Für Personen, die Ergänzungsleistungen zur AHV/IV beziehen, gelten die vom Bund
 für die Berechnung der Ergänzungsleistungen festgelegten Durchschnittsprämien für die
@@ -378,6 +378,7 @@ Titel geändert
 §2
 §2
 §2
+§2
 § 2 Abs. 1
 § 2 Abs. 1
 § 2 Abs. 1
@@ -389,6 +390,7 @@ Titel geändert
 09.11.2021
 08.11.2022
 07.11.2023
+05.11.2024
 15.12.2015
 07.02.2017
 12.09.2017
@@ -400,6 +402,7 @@ Titel geändert
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 01.01.2016
 01.01.2017
 01.01.2017
@@ -411,10 +414,12 @@ Titel geändert
 Titel geändert
 Titel geändert
 Titel geändert
+Titel geändert
 geändert
 geändert
 geändert
 
+§ 2 Abs. 1
 § 2 Abs. 1
 § 2 Abs. 1
 § 2 Abs. 1
@@ -436,6 +441,7 @@ geändert
 09.11.2021
 08.11.2022
 07.11.2023
+05.11.2024
 07.02.2017
 19.12.2017
 07.02.2017
@@ -450,6 +456,7 @@ geändert
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 01.01.2017
 01.01.2018
 01.01.2017
@@ -457,6 +464,7 @@ geändert
 01.01.2017
 01.01.2017
 
+geändert
 geändert
 geändert
 geändert
@@ -510,6 +518,7 @@ Titel geändert
 § 2a
 § 2a
 § 2a
+§ 2a
 § 2a Abs. 1
 § 2a Abs. 1
 § 2a Abs. 1
@@ -521,6 +530,7 @@ Titel geändert
 09.11.2021
 08.11.2022
 07.11.2023
+05.11.2024
 15.12.2015
 07.02.2017
 12.09.2017
@@ -532,6 +542,7 @@ Titel geändert
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 01.01.2016
 01.01.2017
 01.01.2017
@@ -543,13 +554,11 @@ Titel geändert
 Titel geändert
 Titel geändert
 Titel geändert
+Titel geändert
 geändert
 geändert
 geändert
 
-§ 2a Abs. 1
-§ 2a Abs. 1
-§ 2a Abs. 1
 § 2a Abs. 1
 § 2a Abs. 1
 § 2a Abs. 1
@@ -561,22 +570,13 @@ geändert
 05.02.2019
 19.11.2019
 17.11.2020
-09.11.2021
-08.11.2022
-07.11.2023
 
 01.01.2018
 01.01.2019
 01.01.2019
 01.01.2020
 01.01.2021
-01.01.2022
-01.01.2023
-01.01.2024
 
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -598,6 +598,7 @@ G 2020-090
 G 2021-077
 G 2022-065
 G 2023-088
+G 2024-070
 G 2015 373
 K 2017 393 | G 2017-016
 K 2017 2559 | G 2017093
@@ -608,6 +609,7 @@ G 2020-090
 G 2021-077
 G 2022-065
 G 2023-088
+G 2024-070
 K 2017 393 | G 2017-016
 G 2017-118
 K 2017 393 | G 2017-016
@@ -627,6 +629,7 @@ G 2020-090
 G 2021-077
 G 2022-065
 G 2023-088
+G 2024-070
 G 2015 373
 K 2017 393 | G 2017-016
 K 2017 2559 | G 2017093
@@ -635,18 +638,21 @@ G 2018-074
 G 2019-007
 G 2019-055
 G 2020-090
-G 2021-077
-G 2022-065
-G 2023-088
 
 8
 
 Nr. 866a
 
 Element
+§ 2a Abs. 1
+§ 2a Abs. 1
+§ 2a Abs. 1
+§ 2a Abs. 1
 § 2a Abs. 1, a.
 § 2a Abs. 1, a.
 § 2a Abs. 1, a.
+§ 2a Abs. 1, a.
+§ 2a Abs. 1, b.
 § 2a Abs. 1, b.
 § 2a Abs. 1, b.
 § 2a Abs. 1, b.
@@ -655,32 +661,50 @@ Element
 § 2a Abs. 2
 
 Beschlussdatum
+09.11.2021
+08.11.2022
+07.11.2023
+05.11.2024
 19.11.2019
 17.11.2020
 08.11.2022
+05.11.2024
 19.11.2019
 17.11.2020
 08.11.2022
+05.11.2024
 15.12.2015
 07.02.2017
 12.09.2017
 
 Inkrafttreten
+01.01.2022
+01.01.2023
+01.01.2024
+01.01.2025
 01.01.2020
 01.01.2021
 01.01.2023
+01.01.2025
 01.01.2020
 01.01.2021
 01.01.2023
+01.01.2025
 01.01.2016
 01.01.2017
 01.01.2017
 
 Änderung
-eingefügt
+geändert
+geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -695,9 +719,12 @@ geändert
 § 2a Abs. 2
 § 2a Abs. 2
 § 2a Abs. 2
+§ 2a Abs. 2
 § 2a Abs. 2, a.
 § 2a Abs. 2, a.
 § 2a Abs. 2, a.
+§ 2a Abs. 2, a.
+§ 2a Abs. 2, b.
 § 2a Abs. 2, b.
 § 2a Abs. 2, b.
 § 2a Abs. 2, b.
@@ -716,12 +743,15 @@ geändert
 09.11.2021
 08.11.2022
 07.11.2023
+05.11.2024
 19.11.2019
 17.11.2020
 08.11.2022
+05.11.2024
 19.11.2019
 17.11.2020
 08.11.2022
+05.11.2024
 05.02.2019
 19.11.2019
 05.02.2019
@@ -737,12 +767,15 @@ geändert
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 01.01.2020
 01.01.2021
 01.01.2023
+01.01.2025
 01.01.2020
 01.01.2021
 01.01.2023
+01.01.2025
 01.01.2019
 01.01.2020
 01.01.2019
@@ -758,10 +791,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -796,6 +832,7 @@ geändert
 § 3 Abs. 1
 § 3 Abs. 1
 § 3 Abs. 1
+§ 3 Abs. 1
 § 3 Abs. 1, a., 1.
 § 3 Abs. 1, a., 1.
 § 3 Abs. 1, a., 1.
@@ -804,16 +841,6 @@ geändert
 § 3 Abs. 1, a., 1.
 § 3 Abs. 1, a., 1.
 § 3 Abs. 1, a., 1.
-§ 3 Abs. 1, a., 1.
-§ 3 Abs. 1, a., 2.
-§ 3 Abs. 1, a., 2.
-§ 3 Abs. 1, a., 2.
-§ 3 Abs. 1, a., 2.
-§ 3 Abs. 1, a., 2.
-§ 3 Abs. 1, a., 2.
-§ 3 Abs. 1, a., 2.
-§ 3 Abs. 1, a., 2.
-§ 3 Abs. 1, a., 2.
 
 19.12.2017
 28.11.2006
@@ -828,6 +855,7 @@ geändert
 09.11.2021
 08.11.2022
 07.11.2023
+05.11.2024
 15.12.2015
 15.11.2016
 07.11.2017
@@ -836,16 +864,6 @@ geändert
 17.11.2020
 09.11.2021
 08.11.2022
-07.11.2023
-15.12.2015
-15.11.2016
-07.11.2017
-20.11.2018
-19.11.2019
-17.11.2020
-09.11.2021
-08.11.2022
-07.11.2023
 
 01.01.2018
 01.01.2007
@@ -860,6 +878,7 @@ geändert
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 01.01.2016
 01.01.2017
 01.01.2018
@@ -868,16 +887,6 @@ geändert
 01.01.2021
 01.01.2022
 01.01.2023
-01.01.2024
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2023
-01.01.2024
 
 aufgehoben
 eingefügt
@@ -901,23 +910,20 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 Fundstelle G
+G 2021-077
+G 2022-065
+G 2023-088
+G 2024-070
 G 2019-055
 G 2020-090
 G 2022-065
+G 2024-070
 G 2019-055
 G 2020-090
 G 2022-065
+G 2024-070
 G 2015 373
 K 2017 393 | G 2017-016
 K 2017 2559 | G 2017093
@@ -929,12 +935,15 @@ G 2020-090
 G 2021-077
 G 2022-065
 G 2023-088
+G 2024-070
 G 2019-055
 G 2020-090
 G 2022-065
+G 2024-070
 G 2019-055
 G 2020-090
 G 2022-065
+G 2024-070
 G 2019-007
 G 2019-055
 G 2019-007
@@ -956,6 +965,7 @@ G 2020-090
 G 2021-077
 G 2022-065
 G 2023-088
+G 2024-070
 G 2015 373
 G 2016-52
 G 2017-099
@@ -964,19 +974,21 @@ G 2019-055
 G 2020-090
 G 2021-077
 G 2022-065
-G 2023-088
-G 2015 373
-G 2016-52
-G 2017-099
-G 2018-074
-G 2019-055
-G 2020-090
-G 2021-077
-G 2022-065
-G 2023-088
 
 Nr. 866a
 Element
+§ 3 Abs. 1, a., 1.
+§ 3 Abs. 1, a., 1.
+§ 3 Abs. 1, a., 2.
+§ 3 Abs. 1, a., 2.
+§ 3 Abs. 1, a., 2.
+§ 3 Abs. 1, a., 2.
+§ 3 Abs. 1, a., 2.
+§ 3 Abs. 1, a., 2.
+§ 3 Abs. 1, a., 2.
+§ 3 Abs. 1, a., 2.
+§ 3 Abs. 1, a., 2.
+§ 3 Abs. 1, a., 2.
 § 3 Abs. 1, a., 3.
 § 3 Abs. 1, a., 3.
 § 3 Abs. 1, a., 3.
@@ -985,6 +997,7 @@ Element
 § 3 Abs. 1, a., 3.
 § 3 Abs. 1, a., 3.
 § 3 Abs. 1, a., 3.
+§ 3 Abs. 1, a., 3.
 § 3 Abs. 1, b., 1.
 § 3 Abs. 1, b., 1.
 § 3 Abs. 1, b., 1.
@@ -994,6 +1007,8 @@ Element
 § 3 Abs. 1, b., 1.
 § 3 Abs. 1, b., 1.
 § 3 Abs. 1, b., 1.
+§ 3 Abs. 1, b., 1.
+§ 3 Abs. 1, b., 2.
 § 3 Abs. 1, b., 2.
 § 3 Abs. 1, b., 2.
 § 3 Abs. 1, b., 2.
@@ -1011,6 +1026,8 @@ Element
 § 3 Abs. 1, b., 3.
 § 3 Abs. 1, b., 3.
 § 3 Abs. 1, b., 3.
+§ 3 Abs. 1, b., 3.
+§ 3 Abs. 1, c., 1.
 § 3 Abs. 1, c., 1.
 § 3 Abs. 1, c., 1.
 § 3 Abs. 1, c., 1.
@@ -1025,34 +1042,11 @@ Element
 § 3 Abs. 1, c., 2.
 § 3 Abs. 1, c., 2.
 § 3 Abs. 1, c., 2.
-§ 3 Abs. 1, c., 2.
-§ 3 Abs. 1, c., 2.
-§ 3 Abs. 1, c., 2.
-§ 3 Abs. 1, c., 2.
-§ 3 Abs. 1, c., 3.
-§ 3 Abs. 1, c., 3.
-§ 3 Abs. 1, c., 3.
-§ 3 Abs. 1, c., 3.
-§ 3 Abs. 1, c., 3.
-§ 3 Abs. 1, c., 3.
-§ 3 Abs. 1, c., 3.
-§ 3 Abs. 1, c., 3.
-§ 3a
-§ 3b
-§4
-§ 4 Abs. 1
-§ 4 Abs. 1
 
 9
 Beschlussdatum
-15.12.2015
-15.11.2016
-07.11.2017
-20.11.2018
-17.11.2020
-09.11.2021
-08.11.2022
 07.11.2023
+05.11.2024
 15.12.2015
 15.11.2016
 07.11.2017
@@ -1062,6 +1056,16 @@ Beschlussdatum
 09.11.2021
 08.11.2022
 07.11.2023
+05.11.2024
+15.12.2015
+15.11.2016
+07.11.2017
+20.11.2018
+17.11.2020
+09.11.2021
+08.11.2022
+07.11.2023
+05.11.2024
 15.12.2015
 15.11.2016
 07.11.2017
@@ -1071,14 +1075,7 @@ Beschlussdatum
 09.11.2021
 08.11.2022
 07.11.2023
-15.12.2015
-15.11.2016
-07.11.2017
-20.11.2018
-17.11.2020
-09.11.2021
-08.11.2022
-07.11.2023
+05.11.2024
 15.12.2015
 15.11.2016
 07.11.2017
@@ -1088,6 +1085,16 @@ Beschlussdatum
 09.11.2021
 08.11.2022
 07.11.2023
+05.11.2024
+15.12.2015
+15.11.2016
+07.11.2017
+20.11.2018
+17.11.2020
+09.11.2021
+08.11.2022
+07.11.2023
+05.11.2024
 15.12.2015
 15.11.2016
 07.11.2017
@@ -1097,29 +1104,16 @@ Beschlussdatum
 09.11.2021
 08.11.2022
 07.11.2023
+05.11.2024
 15.12.2015
 15.11.2016
 07.11.2017
 20.11.2018
-17.11.2020
-09.11.2021
-08.11.2022
-07.11.2023
-11.06.2013
-11.06.2013
-12.12.2000
-11.06.2013
-20.11.2018
+19.11.2019
 
 Inkrafttreten
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2021
-01.01.2022
-01.01.2023
 01.01.2024
+01.01.2025
 01.01.2016
 01.01.2017
 01.01.2018
@@ -1129,6 +1123,16 @@ Inkrafttreten
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2024
+01.01.2025
 01.01.2016
 01.01.2017
 01.01.2018
@@ -1138,14 +1142,7 @@ Inkrafttreten
 01.01.2022
 01.01.2023
 01.01.2024
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2021
-01.01.2022
-01.01.2023
-01.01.2024
+01.01.2025
 01.01.2016
 01.01.2017
 01.01.2018
@@ -1155,6 +1152,16 @@ Inkrafttreten
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2024
+01.01.2025
 01.01.2016
 01.01.2017
 01.01.2018
@@ -1164,19 +1171,12 @@ Inkrafttreten
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
-01.01.2021
-01.01.2022
-01.01.2023
-01.01.2024
-01.07.2013
-01.07.2013
-01.01.2001
-01.07.2013
-01.01.2019
+01.01.2020
 
 Änderung
 geändert
@@ -1239,21 +1239,15 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-Titel geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 
 Fundstelle G
-G 2015 373
-G 2016-52
-G 2017-099
-G 2018-074
-G 2020-090
-G 2021-077
-G 2022-065
 G 2023-088
+G 2024-070
 G 2015 373
 G 2016-52
 G 2017-099
@@ -1263,6 +1257,16 @@ G 2020-090
 G 2021-077
 G 2022-065
 G 2023-088
+G 2024-070
+G 2015 373
+G 2016-52
+G 2017-099
+G 2018-074
+G 2020-090
+G 2021-077
+G 2022-065
+G 2023-088
+G 2024-070
 G 2015 373
 G 2016-52
 G 2017-099
@@ -1272,14 +1276,7 @@ G 2020-090
 G 2021-077
 G 2022-065
 G 2023-088
-G 2015 373
-G 2016-52
-G 2017-099
-G 2018-074
-G 2020-090
-G 2021-077
-G 2022-065
-G 2023-088
+G 2024-070
 G 2015 373
 G 2016-52
 G 2017-099
@@ -1289,6 +1286,16 @@ G 2020-090
 G 2021-077
 G 2022-065
 G 2023-088
+G 2024-070
+G 2015 373
+G 2016-52
+G 2017-099
+G 2018-074
+G 2020-090
+G 2021-077
+G 2022-065
+G 2023-088
+G 2024-070
 G 2015 373
 G 2016-52
 G 2017-099
@@ -1298,22 +1305,34 @@ G 2020-090
 G 2021-077
 G 2022-065
 G 2023-088
+G 2024-070
 G 2015 373
 G 2016-52
 G 2017-099
 G 2018-074
-G 2020-090
-G 2021-077
-G 2022-065
-G 2023-088
-G 2013 276
-G 2013 276
-G 2000 430
-G 2013 276
-G 2018-089
+G 2019-055
 
 10
 Element
+§ 3 Abs. 1, c., 2.
+§ 3 Abs. 1, c., 2.
+§ 3 Abs. 1, c., 2.
+§ 3 Abs. 1, c., 2.
+§ 3 Abs. 1, c., 2.
+§ 3 Abs. 1, c., 3.
+§ 3 Abs. 1, c., 3.
+§ 3 Abs. 1, c., 3.
+§ 3 Abs. 1, c., 3.
+§ 3 Abs. 1, c., 3.
+§ 3 Abs. 1, c., 3.
+§ 3 Abs. 1, c., 3.
+§ 3 Abs. 1, c., 3.
+§ 3 Abs. 1, c., 3.
+§ 3a
+§ 3b
+§4
+§ 4 Abs. 1
+§ 4 Abs. 1
 § 4 Abs. 3
 §5
 § 5 Abs. 1
@@ -1342,6 +1361,25 @@ Titel 4
 
 Nr. 866a
 Beschlussdatum
+17.11.2020
+09.11.2021
+08.11.2022
+07.11.2023
+05.11.2024
+15.12.2015
+15.11.2016
+07.11.2017
+20.11.2018
+17.11.2020
+09.11.2021
+08.11.2022
+07.11.2023
+05.11.2024
+11.06.2013
+11.06.2013
+12.12.2000
+11.06.2013
+20.11.2018
 20.11.2018
 19.11.1996
 12.12.2000
@@ -1369,6 +1407,25 @@ Beschlussdatum
 20.11.2018
 
 Inkrafttreten
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2024
+01.01.2025
+01.07.2013
+01.07.2013
+01.01.2001
+01.07.2013
+01.01.2019
 01.01.2019
 01.01.1997
 01.01.2001
@@ -1408,6 +1465,25 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 aufgehoben
@@ -1423,6 +1499,25 @@ eingefügt
 geändert
 
 Fundstelle G
+G 2020-090
+G 2021-077
+G 2022-065
+G 2023-088
+G 2024-070
+G 2015 373
+G 2016-52
+G 2017-099
+G 2018-074
+G 2020-090
+G 2021-077
+G 2022-065
+G 2023-088
+G 2024-070
+G 2013 276
+G 2013 276
+G 2000 430
+G 2013 276
+G 2018-089
 G 2018-089
 G 1996 301
 G 2000 430
@@ -2462,6 +2557,25 @@ Beschlussdatum
 07.11.2023
 07.11.2023
 07.11.2023
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
 
 Nr. 866a
 Inkrafttreten
@@ -2489,6 +2603,25 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 § 3 Abs. 1, a., 1.
@@ -2515,6 +2648,25 @@ Element
 § 3 Abs. 1, c., 1.
 § 3 Abs. 1, c., 2.
 § 3 Abs. 1, c., 3.
+§2
+§ 2 Abs. 1
+§ 2a
+§ 2a Abs. 1
+§ 2a Abs. 1, a.
+§ 2a Abs. 1, b.
+§ 2a Abs. 2
+§ 2a Abs. 2, a.
+§ 2a Abs. 2, b.
+§ 3 Abs. 1
+§ 3 Abs. 1, a., 1.
+§ 3 Abs. 1, a., 2.
+§ 3 Abs. 1, a., 3.
+§ 3 Abs. 1, b., 1.
+§ 3 Abs. 1, b., 2.
+§ 3 Abs. 1, b., 3.
+§ 3 Abs. 1, c., 1.
+§ 3 Abs. 1, c., 2.
+§ 3 Abs. 1, c., 3.
 
 Änderung
 geändert
@@ -2529,6 +2681,25 @@ geändert
 Titel geändert
 geändert
 Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2567,3 +2738,22 @@ G 2023-088
 G 2023-088
 G 2023-088
 G 2023-088
+G 2024-070
+G 2024-070
+G 2024-070
+G 2024-070
+G 2024-070
+G 2024-070
+G 2024-070
+G 2024-070
+G 2024-070
+G 2024-070
+G 2024-070
+G 2024-070
+G 2024-070
+G 2024-070
+G 2024-070
+G 2024-070
+G 2024-070
+G 2024-070
+G 2024-070
