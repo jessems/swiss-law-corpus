@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/762"
 title: "Energiegesetz vom 30. September 2016 (EnG)"
 short: "EnG"
 lang: "de"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20240201-de-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20250101-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Energiegesetz
 
 (EnG)
 
-vom 30. September 2016 (Stand am 1. Februar 2024)
+vom 30. September 2016 (Stand am 1. Januar 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -26,7 +26,7 @@ nach Einsicht in die Botschaft des Bundesrates vom 4. September 2013[^2],
 
 beschliesst:
 
-# 1. Kapitel: Zweck, Richtwerte und Grundsätze
+# 1. Kapitel: Zweck, Ziele und Grundsätze[^3]
 
 ###### Art. 1 Zweck
 
@@ -40,19 +40,25 @@ Es bezweckt:
 - b. die sparsame und effiziente Energienutzung;
 - c. den Übergang hin zu einer Energieversorgung, die stärker auf der Nutzung erneuerbarer Energien, insbesondere einheimischer erneuerbarer Energien, gründet.
 
-###### Art. 2 Richtwerte für den Ausbau der Elektrizität aus erneuerbaren Energien
+###### Art. 2[^4] Ziele für den Ausbau der Produktion von Elektrizität aus erneuerbaren Energien
 
-<sup>1</sup> Bei der Produktion von Elektrizität aus erneuerbaren Energien, ausgenommen aus Wasserkraft, ist ein Ausbau anzustreben, mit dem die durchschnittliche inländische Produktion im Jahr 2020 bei mindestens 4400 GWh und im Jahr 2035 bei mindestens 11 400 GWh liegt.
+<sup>1</sup> Die Produktion von Elektrizität aus erneuerbaren Energien, ausgenommen aus Wasserkraft, hat im Jahr 2035 mindestens 35 000 GWh und im Jahr 2050 mindestens 45 000 GWh zu betragen.
 
-<sup>2</sup> Bei der Produktion von Elektrizität aus Wasserkraft ist ein Ausbau anzustreben, mit dem die durchschnittliche inländische Produktion im Jahr 2035 bei mindestens 37 400 GWh liegt. Bei Pumpspeicherkraftwerken ist nur die Produktion aufgrund von natürlichen Zuflüssen in diesen Richtwerten enthalten.
+<sup>2</sup> Die Nettoproduktion von Elektrizität aus Wasserkraft hat im Jahr 2035 mindestens 37 900 GWh und im Jahr 2050 mindestens 39 200 GWh zu betragen. Bei Pumpspeicherkraftwerken wird nur die Produktion aufgrund von natürlichen Zuflüssen angerechnet.
 
-<sup>3</sup> Der Bundesrat kann gesamthaft oder für einzelne Technologien weitere Zwischenrichtwerte festlegen.
+<sup>3</sup> Der Import von Elektrizität im Winterhalbjahr (1. Oktober−31. März) soll netto den Richtwert von 5 TWh nicht überschreiten.
 
-###### Art. 3 Verbrauchsrichtwerte
+<sup>4</sup> Der Bundesrat legt gesamthaft und für einzelne Technologien alle fünf Jahre Zwischenziele fest, erstmals ein Jahr nach Inkrafttreten der Änderung vom 29. September 2023. Er überwacht die Zielerreichung und ergreift rechtzeitig entsprechende Massnahmen.
 
-<sup>1</sup> Beim durchschnittlichen Energieverbrauch pro Person und Jahr ist gegenüber dem Stand im Jahr 2000 eine Senkung um 16 Prozent bis zum Jahr 2020 und eine Senkung um 43 Prozent bis zum Jahr 2035 anzustreben.
+###### Art. 2a[^5] Befristete Erhöhung der Stromproduktion durch eine Senkung der Restwassermengen
 
-<sup>2</sup> Beim durchschnittlichen Elektrizitätsverbrauch pro Person und Jahr ist gegenüber dem Stand im Jahr 2000 eine Senkung um 3 Prozent bis zum Jahr 2020 und eine Senkung um 13 Prozent bis zum Jahr 2035 anzustreben.
+Der Bundesrat kann bei einer drohenden Mangellage die Betreiber von Wasserkraftwerken, bei denen die Restwassermenge gestützt auf die Artikel 31 Absatz 2 und 33 des Gewässerschutzgesetzes vom 24. Januar 1991[^6] (GSchG) erhöht wurde, verpflichten, unter Einhaltung der minimalen Restwassermengen nach Artikel 31 Absatz 1 GSchG ihre Stromproduktion befristet zu erhöhen, sofern dies technisch machbar ist.
+
+###### Art. 3[^7] Verbrauchsziele
+
+<sup>1</sup> Der durchschnittliche Energieverbrauch pro Person und Jahr ist gegenüber dem Stand im Jahr 2000 bis zum Jahr 2035 um 43 Prozent und bis zum Jahr 2050 um 53 Prozent zu senken.
+
+<sup>2</sup> Der durchschnittliche Elektrizitätsverbrauch pro Person und Jahr ist gegenüber dem Stand im Jahr 2000 bis zum Jahr 2035 um 13 Prozent und bis zum Jahr 2050 um 5 Prozent zu senken.
 
 ###### Art. 4 Zusammenarbeit mit den Kantonen und der Wirtschaft
 
@@ -123,7 +129,11 @@ Wer Endverbraucherinnen und Endverbraucher beliefert, muss:
 
 ###### Art. 10 Richtpläne der Kantone und Nutzungspläne
 
-<sup>1</sup> Die Kantone sorgen dafür, dass insbesondere die für die Nutzung der Wasser- und Windkraft geeigneten Gebiete und Gewässerstrecken im Richtplan festgelegt werden (Art. 8*b* Raumplanungsgesetz vom 22. Juni 1979[^3]). Sie schliessen bereits genutzte Standorte mit ein und können auch Gebiete und Gewässerstrecken bezeichnen, die grundsätzlich freizuhalten sind.
+<sup>1</sup> Die Kantone sorgen dafür, dass insbesondere die für die Nutzung der Wasser- und Windkraft geeigneten Gebiete und Gewässerstrecken sowie die für Solaranlagen von nationalem Interesse nach Artikel 12 Absatz 2 geeigneten Gebiete im Richtplan festgelegt werden (Art. 8*b* Raumplanungsgesetz vom 22. Juni 1979[^8]).[^9]
+
+<sup>1bis</sup> Sie schliessen bereits genutzte Standorte mit ein und können auch Gebiete und Gewässerstrecken bezeichnen, die grundsätzlich freizuhalten sind.[^10]
+
+<sup>1ter</sup> Bei der Festlegung der Gebiete für Solar- und Windkraftanlagen müssen die Kantone die Interessen des Landschaft- und Biotopschutzes und der Walderhaltung sowie die Interessen der Landwirtschaft, insbesondere des Kulturlandschutzes und des Schutzes der Fruchtfolgeflächen, berücksichtigen.[^11]
 
 <sup>2</sup> Soweit nötig, sorgen sie dafür, dass Nutzungspläne erstellt oder bestehende Nutzungspläne angepasst werden.
 
@@ -137,24 +147,36 @@ Wer Endverbraucherinnen und Endverbraucher beliefert, muss:
 
 <sup>1</sup> Die Nutzung erneuerbarer Energien und ihr Ausbau sind von nationalem Interesse.
 
-<sup>2</sup> Einzelne Anlagen zur Nutzung erneuerbarer Energien, namentlich auch Speicherkraftwerke, sowie Pumpspeicherkraftwerke sind ab einer bestimmten Grösse und Bedeutung von einem nationalen Interesse, das insbesondere demjenigen nach Artikel 6 Absatz 2 des Bundesgesetzes vom 1. Juli 1966[^4] über den Natur- und Heimatschutz (NHG) entspricht. In Biotopen von nationaler Bedeutung nach Artikel 18*a* NHG und in Wasser- und Zugvogelreservaten nach Artikel 11 des Jagdgesetzes vom 20. Juni 1986[^5] sind neue Anlagen zur Nutzung erneuerbarer Energien ausgeschlossen.
+<sup>2</sup> Einzelne Anlagen zur Nutzung erneuerbarer Energien, namentlich Speicher- und Laufwasserkraftwerke, Pumpspeicherkraftwerke, Solaranlagen und Windkraftanlagen sowie Elektrolyseure und Methanisierungsanlagen, sind ab einer bestimmten Grösse und Bedeutung von nationalem Interesse, das insbesondere demjenigen nach Artikel 6 Absatz 2 des Bundesgesetzes vom 1. Juli 1966[^12] über den Natur- und Heimatschutz (NHG) entspricht.[^13]
 
-<sup>3</sup> Hat eine Behörde über die Bewilligung des Baus, der Erweiterung oder Erneuerung oder über die Konzessionierung einer Anlage oder eines Pumpspeicherkraftwerks nach Absatz 2 zu entscheiden, so ist das nationale Interesse an der Realisierung dieser Vorhaben bei der Interessenabwägung als gleichrangig zu betrachten mit anderen nationalen Interessen. Betrifft das Vorhaben ein Objekt, das in einem Inventar nach Artikel 5 NHG aufgeführt ist, so darf ein Abweichen von der ungeschmälerten Erhaltung in Erwägung gezogen werden.
+<sup>2bis</sup>
 
-<sup>4</sup> Der Bundesrat legt für die Wasser- und für die Windkraftanlagen die erforderliche Grösse und Bedeutung fest. Er tut dies sowohl für neue Anlagen als auch für Erweiterungen und Erneuerungen bestehender Anlagen. Er kann nötigenfalls auch für die anderen Technologien und für Pumpspeicherkraftwerke die erforderliche Grösse und Bedeutung festlegen.
+In Biotopen von nationaler Bedeutung nach Artikel 18*a* NHG und in Wasser- und Zugvogelreservaten nach Artikel 11 des Jagdgesetzes vom 20. Juni 1986[^14] sind neue Anlagen zur Nutzung erneuerbarer Energien ausgeschlossen; dieser Ausschluss gilt nicht:
 
-<sup>5</sup> Er berücksichtigt bei der Festlegung nach Absatz 4 Kriterien wie Leistung oder Produktion sowie die Fähigkeit, zeitlich flexibel und marktorientiert zu produzieren.
+- a. für Auengebiete, bei denen es sich um Gletschervorfelder oder alpine Schwemmebenen handelt und die der Bundesrat nach dem 1. Januar 2023 gestützt auf Artikel 18*a* Absatz 1 NHG in das Bundesinventar der Auengebiete von nationaler Bedeutung aufgenommen hat;
+- b. bei Schwall-Ausleitkraftwerken zur ökologischen Sanierung nach Artikel 39*a* GschG[^15], wenn wesentliche Beeinträchtigungen der Schutzziele des betroffenen Objekts beseitigt werden können;
+- c. in Fällen, in denen lediglich die Restwasserstrecke im Schutzobjekt zu liegen kommt.[^16]
+
+<sup>3</sup> Hat eine Behörde über die Bewilligung des Baus, der Erweiterung oder Erneuerung oder über die Konzessionierung einer Anlage oder eines Pumpspeicherkraftwerks nach Absatz 2 zu entscheiden, so ist das nationale Interesse an der Realisierung dieser Vorhaben bei der Interessenabwägung als gleichrangig zu betrachten mit anderen nationalen Interessen. Das nationale Interesse geht entgegenstehenden Interessen von kantonaler, regionaler oder lokaler Bedeutung vor.[^17]
+
+<sup>3bis</sup> Betrifft das Vorhaben ein Objekt, das in einem Inventar nach Artikel 5 NHG aufgeführt ist, so darf ein Abweichen von der ungeschmälerten Erhaltung in Erwägung gezogen werden. Dabei kann auf Schutz-, Wiederherstellungs-, Ersatz- oder Ausgleichsmassnahmen verzichtet werden.[^18]
+
+<sup>4</sup> Der Bundesrat legt für die Wasser-, die Solar- und die Windkraftanlagen die erforderliche Grösse und Bedeutung fest.[^19] Er tut dies sowohl für neue Anlagen als auch für Erweiterungen und Erneuerungen bestehender Anlagen. Er kann nötigenfalls auch für die anderen Technologien und für Pumpspeicherkraftwerke die erforderliche Grösse und Bedeutung festlegen.
+
+<sup>5</sup> Er berücksichtigt bei der Festlegung nach Absatz 4 Kriterien wie Leistung, Produktion oder Produktion im Winter sowie die Fähigkeit, zeitlich flexibel und marktorientiert zu produzieren.[^20]
 
 ###### Art. 13 Zuerkennung des nationalen Interesses in weiteren Fällen
 
 <sup>1</sup>
 
-Der Bundesrat kann einer Anlage zur Nutzung erneuerbarer Energien oder einem Pumpspeicherkraftwerk trotz Nichterreichens der erforderlichen Grösse und Bedeutung ausnahmsweise ein nationales Interesse im Sinne von Artikel 12 zuerkennen, wenn:
+Solange die Ziele für den Ausbau der Produktion von Elektrizität aus erneuerbaren Energien nicht erreicht sind, erkennt der Bundesrat einer Anlage zur Nutzung erneuerbarer Energien oder einem Pumpspeicherkraftwerk trotz Nichterreichens der erforderlichen Grösse und Bedeutung ein nationales Interesse im Sinne von Artikel 12 zu, wenn:[^21]
 
-- a. sie oder es einen zentralen Beitrag zur Erreichung der Ausbaurichtwerte leistet; und
+- a.[^22] sie oder es einen zentralen Beitrag zur Erreichung der Ausbauziele leistet; und
 - b. der Standortkanton einen entsprechenden Antrag stellt.
 
-<sup>2</sup> Bei der Beurteilung des Antrags berücksichtigt der Bundesrat, ob, wie viele und welche Alternativstandorte es gibt.
+<sup>2</sup> …[^23]
+
+<sup>3</sup> Erkennt der Bundesrat einer Anlage ein nationales Interesse im Sinne von Artikel 12 zu, so kann der Bundesrat zudem beschliessen, dass die notwendigen Bewilligungen in einem konzentrierten und abgekürzten Verfahren erteilt werden.[^24]
 
 ###### Art. 14 Bewilligungsverfahren und Begutachtungsfrist
 
@@ -162,7 +184,7 @@ Der Bundesrat kann einer Anlage zur Nutzung erneuerbarer Energien oder einem Pum
 
 <sup>2</sup> Der Bundesrat kann vorsehen, dass Bauten und Anlagen, die vorübergehend und zur Prüfung der Standorteignung von Vorhaben nach Absatz 1 gebaut werden sollen, ohne Baubewilligung errichtet oder geändert werden dürfen.
 
-<sup>3</sup> Die Kommissionen und Fachstellen nach Artikel 25 NHG[^6] reichen ihre Gutachten innert dreier Monate nach der Aufforderung der Bewilligungsbehörde bei dieser ein. Wird innerhalb der gesetzten Fristen kein Gutachten eingereicht, so entscheidet die Bewilligungsbehörde aufgrund der Akten.
+<sup>3</sup> Die Kommissionen und Fachstellen nach Artikel 25 NHG[^25] reichen ihre Gutachten innert dreier Monate nach der Aufforderung der Bewilligungsbehörde bei dieser ein. Wird innerhalb der gesetzten Fristen kein Gutachten eingereicht, so entscheidet die Bewilligungsbehörde aufgrund der Akten.
 
 <sup>4</sup> Für andere Stellungnahmen und Bewilligungen, für die der Bund zuständig ist, bezeichnet der Bundesrat eine Verwaltungseinheit, die für die Koordination dieser Stellungnahmen und der Bewilligungsverfahren sorgt. Er gibt Ordnungsfristen vor, innert welchen die Stellungnahmen an die Koordinationsstelle einzureichen und die Bewilligungsverfahren abzuschliessen sind.
 
@@ -187,27 +209,27 @@ Können sich Netzbetreiber und Produzent über die Vergütung nicht einigen, so 
 - b. Für Elektrizität aus fossil und teilweise fossil befeuerten Wärme-Kraft-Kopplungsanlagen richtet sie sich nach dem Marktpreis im Zeitpunkt der Einspeisung.
 - c. Bei Biogas orientiert sie sich am Preis, den der Netzbetreiber für den Kauf bei einem Dritten zu bezahlen hätte.
 
-<sup>4</sup> Die Absätze 1–3 gelten nicht, solange die Produzenten am Einspeisevergütungssystem (Art. 19) teilnehmen.[^7]
+<sup>4</sup> Die Absätze 1–3 gelten nicht, solange die Produzenten am Einspeisevergütungssystem (Art. 19) teilnehmen.[^26]
 
 ###### Art. 16 Eigenverbrauch
 
-<sup>1</sup> Die Betreiber von Anlagen dürfen die selbst produzierte Energie am Ort der Produktion ganz oder teilweise selber verbrauchen. Sie dürfen die selbst produzierte Energie auch zum Verbrauch am Ort der Produktion ganz oder teilweise veräussern. Beides gilt als Eigenverbrauch. Der Bundesrat erlässt Bestimmungen zur Definition und Eingrenzung des Orts der Produktion.
+<sup>1</sup> Die Betreiber von Anlagen dürfen die selbst produzierte Energie am Ort der Produktion ganz oder teilweise selber verbrauchen. Sie dürfen die selbst produzierte Energie auch zum Verbrauch am Ort der Produktion ganz oder teilweise veräussern. Beides gilt als Eigenverbrauch. Der Bundesrat erlässt Bestimmungen zur Definition und Eingrenzung des Orts der Produktion; er kann die Nutzung von Anschlussleitungen erlauben.[^27]
 
-<sup>2</sup> Absatz 1 gilt auch für Betreiber von Anlagen, die am Einspeisevergütungssystem (Art. 19) teilnehmen oder einen Investitionsbeitrag nach dem 5. Kapitel oder einen Betriebskostenbeitrag (Art. 33*a*) in Anspruch nehmen.[^8]
+<sup>2</sup> Absatz 1 gilt auch für Betreiber von Anlagen, die am Einspeisevergütungssystem (Art. 19) teilnehmen oder einen Investitionsbeitrag nach dem 5. Kapitel oder einen Betriebskostenbeitrag (Art. 33*a*) in Anspruch nehmen.[^28]
 
 ###### Art. 17 Zusammenschluss zum Eigenverbrauch
 
-<sup>1</sup> Sind am Ort der Produktion mehrere Grundeigentümerinnen und Grundeigentümer Endverbraucherinnen und Endverbraucher, so können sie sich zum gemeinsamen Eigenverbrauch zusammenschliessen, sofern die gesamte Produktionsleistung im Verhältnis zur Anschlussleistung am Messpunkt (Art. 18 Abs. 1) erheblich ist. Dazu treffen sie mit dem Anlagebetreiber und unter sich eine Vereinbarung.
+<sup>1</sup> Sind am Ort der Produktion mehrere Grundeigentümerinnen und Grundeigentümer Endverbraucherinnen und Endverbraucher, so können sie sich zum gemeinsamen Eigenverbrauch zusammenschliessen, sofern die gesamte Produktionsleistung im Verhältnis zur Anschlussleistung des Zusammenschlusses erheblich ist.[^29] Dazu treffen sie mit dem Anlagebetreiber und unter sich eine Vereinbarung.
 
-<sup>2</sup> Grundeigentümerinnen und Grundeigentümer können einen gemeinsamen Eigenverbrauch am Ort der Produktion auch für Endverbraucherinnen und Endverbraucher vorsehen, die zu ihnen in einem Miet- oder Pachtverhältnis stehen. Sie sind für die Versorgung der am Zusammenschluss Beteiligten verantwortlich. Artikel 6 oder 7 des Stromversorgungsgesetzes vom 23. März 2007[^9] (StromVG) gilt sinngemäss. Der Bundesrat kann in Bezug auf die Rechte und Pflichten nach den Artikeln 6 und 7 StromVG Ausnahmen vorsehen.
+<sup>2</sup> Grundeigentümerinnen und Grundeigentümer können einen gemeinsamen Eigenverbrauch am Ort der Produktion auch für Endverbraucherinnen und Endverbraucher vorsehen, die zu ihnen in einem Miet- oder Pachtverhältnis stehen. Sie sind für die Versorgung der am Zusammenschluss Beteiligten verantwortlich. Artikel 6 oder 7 StromVG[^30] gilt sinngemäss.[^31] Der Bundesrat kann in Bezug auf die Rechte und Pflichten nach den Artikeln 6 und 7 StromVG Ausnahmen vorsehen.
 
 <sup>3</sup> Mieterinnen oder Mieter oder Pächterinnen oder Pächter haben bei der Einführung des gemeinsamen Eigenverbrauchs durch die Grundeigentümerin oder den Grundeigentümer die Möglichkeit, sich für die Grundversorgung durch den Netzbetreiber nach Artikel 6 oder 7 StromVG zu entscheiden. Sie können diesen Anspruch zu einem späteren Zeitpunkt nur noch geltend machen, wenn die Grundeigentümerin oder der Grundeigentümer den Pflichten nach Absatz 2 nicht nachkommt. Sie behalten grundsätzlich ihren Anspruch auf Netzzugang nach Artikel 13 StromVG.
 
-<sup>4</sup> Die Grundeigentümerinnen und Grundeigentümer haben die mit der Einführung des gemeinsamen Eigenverbrauchs verbundenen Kosten selber zu tragen, soweit sie nicht durch das Netznutzungsentgelt gedeckt sind (Art. 14 StromVG). Sie dürfen diese Kosten nicht auf Mieterinnen und Mieter oder Pächterinnen und Pächter überwälzen.
+<sup>4</sup> Die Grundeigentümerinnen und Grundeigentümer haben die mit der Einführung des gemeinsamen Eigenverbrauchs verbundenen Kosten selber zu tragen, soweit sie nicht durch das Netznutzungsentgelt gedeckt sind (Art. 14 StromVG). Sie dürfen diese Kosten nicht unmittelbar auf Mieterinnen und Mieter oder Pächterinnen und Pächter überwälzen.[^32]
 
-###### Art. 18 Verhältnis zum Netzbetreiber und weitere Einzelheiten
+###### Art. 18 Aussenverhältnis und weitere Einzelheiten[^33]
 
-<sup>1</sup> Nach dem Zusammenschluss verfügen die Endverbraucherinnen und die Endverbraucher gegenüber dem Netzbetreiber gemeinsam über einen einzigen Messpunkt wie eine Endverbraucherin oder ein Endverbraucher. Sie sind gemeinsam, auch in Bezug auf die Messeinrichtung, die Messung oder den Anspruch auf Netzzugang nach den Artikeln 6 und 13 StromVG[^10], wie eine einzige Endverbraucherin oder ein einziger Endverbraucher zu behandeln.
+<sup>1</sup> Nach dem Zusammenschluss sind die Endverbraucherinnen und die Endverbraucher hinsichtlich des Elektrizitätsbezugs aus dem Netz gemeinsam wie eine einzige Endverbraucherin oder ein einziger Endverbraucher zu behandeln.[^34]
 
 <sup>2</sup>
 
@@ -216,6 +238,14 @@ Der Bundesrat kann Bestimmungen erlassen, insbesondere:
 - a. zur Prävention von Missbräuchen gegenüber Mieterinnen und Mietern sowie Pächterinnen und Pächtern;
 - b. zu den Bedingungen, unter denen Mieterinnen und Mieter sowie Pächterinnen und Pächter Ansprüche, die sie aufgrund des StromVG haben, geltend machen können;
 - c. zu den Bedingungen und dem Messverfahren beim Einsatz von Elektrizitätsspeichern im Rahmen des Eigenverbrauchs.
+
+###### Art. 18a[^35] Energieeinspeisung durch den Bund
+
+<sup>1</sup> Der Bund darf Elektrizität und andere netzgebundene Energien, die er zur Deckung des Energiebedarfs seiner Verwaltungseinheiten produziert, zu Marktpreisen verkaufen, wenn er diese Energien nicht selbst verwenden kann.
+
+<sup>2</sup> Das UVEK schränkt solche Verkäufe ein, falls sie die Marktpreise wesentlich beeinflussen würden.
+
+<sup>3</sup> Der Bundesrat regelt die Verwendung der für die Energieproduktion ausgestellten Herkunftsnachweise und der Erträge, die aus dem Verkauf der Energie erzielt werden.
 
 # 4. Kapitel: Vergütung der Einspeisung von Elektrizität aus erneuerbaren Energien (Einspeisevergütungssystem)
 
@@ -247,12 +277,12 @@ Nicht am Einspeisevergütungssystem teilnehmen können die Betreiber von:
 
 <sup>5</sup>
 
-Die Betreiber von Wasserkraftanlagen, die mit Trinkwasserversorgungs- oder Abwasseranlagen verbunden sind, können auch am Einspeisevergütungssystem[^11] teilnehmen, wenn die Leistung der Anlage kleiner ist als 1 MW. Der Bundesrat kann für weitere Wasserkraftanlagen Ausnahmen von dieser Untergrenze vorsehen, sofern sie:
+Die Betreiber von Wasserkraftanlagen, die mit Trinkwasserversorgungs- oder Abwasseranlagen verbunden sind, können auch am Einspeisevergütungssystem[^36] teilnehmen, wenn die Leistung der Anlage kleiner ist als 1 MW. Der Bundesrat kann für weitere Wasserkraftanlagen Ausnahmen von dieser Untergrenze vorsehen, sofern sie:
 
 - a. innerhalb von bereits genutzten Gewässerstrecken liegen; oder
 - b. mit keinen neuen Eingriffen in natürliche Gewässer verbunden sind.
 
-<sup>6</sup> Der Bundesrat kann die Leistungsgrenze nach Absatz 4 Buchstabe b erhöhen. Gibt es eine Überschneidung mit der Einmalvergütung, so können die Anlagebetreiber zwischen Einspeisevergütung und Einmalvergütung wählen.[^12]
+<sup>6</sup> Der Bundesrat kann die Leistungsgrenze nach Absatz 4 Buchstabe b erhöhen. Gibt es eine Überschneidung mit der Einmalvergütung, so können die Anlagebetreiber zwischen Einspeisevergütung und Einmalvergütung wählen.[^37]
 
 <sup>7</sup>
 
@@ -306,13 +336,15 @@ Der Bundesrat erlässt Ausführungsbestimmungen, insbesondere über:
 
 <sup>2</sup> Der Bundesrat regelt die Festlegung des Referenz-Marktpreises für die einzelnen Anlagetypen. Der für die Mittelung massgebliche Zeitraum soll umso länger sein, je besser die Produktion zeitlich steuerbar ist.
 
-# 5. Kapitel: Investitionsbeitrag für Photovoltaik-, Wasserkraft-, Biomasse-, Windenergie- und Geothermieanlagen[^13]
+# 5. Kapitel: Investitionsbeitrag für Photovoltaik-, Wasserkraft-, Biomasse-, Windenergie- und Geothermieanlagen[^38]
 
-###### Art. 24[^14] Grundsätze
+###### Art. 24[^39] Grundsätze
 
-Für Anlagen zur Erzeugung von Elektrizität aus erneuerbaren Energien kann, soweit die Mittel reichen (Art. 35 und 36), gestützt auf die Bestimmungen dieses Kapitels ein Investitionsbeitrag in Anspruch genommen werden.
+<sup>1</sup> Für Anlagen zur Erzeugung von Elektrizität aus erneuerbaren Energien kann, soweit die Mittel reichen (Art. 35 und 36), gestützt auf die Bestimmungen dieses Kapitels ein Investitionsbeitrag in Anspruch genommen werden.
 
-###### Art. 25[^15] Investitionsbeitrag für Photovoltaikanlagen
+<sup>2</sup> Beiträge nach den Artikeln 26 Absatz 3<sup>bis</sup>, 27*a* Absatz 3 und 27*b* Absatz 3 können in Anspruch genommen werden für Projektierungsleistungen, die ab dem 3. April 2020 vorgenommen werden.[^40]
+
+###### Art. 25[^41] Investitionsbeitrag für Photovoltaikanlagen
 
 <sup>1</sup> Für die Erstellung neuer Photovoltaikanlagen und die erhebliche Erweiterung von Photovoltaikanlagen kann ein Investitionsbeitrag (Einmalvergütung) in Anspruch genommen werden.
 
@@ -320,7 +352,7 @@ Für Anlagen zur Erzeugung von Elektrizität aus erneuerbaren Energien kann, sow
 
 <sup>3</sup> Für Anlagen, die die gesamte produzierte Elektrizität einspeisen, kann die Einmalvergütung in Abweichung von Absatz 2 bis zu 60 Prozent der bei der Inbetriebnahme massgeblichen Investitionskosten von Referenzanlagen betragen.
 
-###### Art. 25a[^16] Auktionen für die Einmalvergütung
+###### Art. 25a[^42] Auktionen für die Einmalvergütung
 
 <sup>1</sup> Für die Erstellung neuer Photovoltaikanlagen ohne Eigenverbrauch ab einer Leistung von 150 kW kann der Bundesrat vorsehen, dass die Höhe der Einmalvergütung durch Auktionen bestimmt wird. Sie darf die Investitionsbeiträge nach Artikel 25 nicht übersteigen.
 
@@ -336,7 +368,7 @@ Er kann Sanktionen von bis zu 10 Prozent dessen vorsehen, was die Einmalvergütu
 - b. die im Angebot, für das die Auktionsteilnehmerin oder der Auktionsteilnehmer den Zuschlag erhalten hat, zugesicherten Ziele nicht oder nur teilweise erreicht;
 - c. die im Angebot, für das die Auktionsteilnehmerin oder der Auktionsteilnehmer den Zuschlag erhalten hat, zugesicherten Eigenschaften nicht oder nur teilweise aufweist.
 
-###### Art. 26[^17] Investitionsbeitrag für Wasserkraftanlagen
+###### Art. 26[^43] Investitionsbeitrag für Wasserkraftanlagen
 
 <sup>1</sup>
 
@@ -355,6 +387,8 @@ Der Investitionsbeitrag beträgt:
 - a. höchstens 60 Prozent der anrechenbaren Investitionskosten: für Anlagen nach Absatz 1 Buchstaben a und b;
 - b. höchstens 40 Prozent der anrechenbaren Investitionskosten: für Anlagen nach Absatz 1 Buchstabe c.
 
+<sup>3bis</sup> Für die Projektierung neuer Wasserkraftanlagen oder erheblicher Erweiterungen von Wasserkraftanlagen kann ein Beitrag in Anspruch genommen werden, wenn die Anforderungen nach Absatz 1 Buchstaben a und b erfüllt sind. Er beträgt höchstens 40 Prozent der anrechenbaren Projektierungskosten und wird von einem allfälligen Investitionsbeitrag nach Absatz 1 in Abzug gebracht.[^44]
+
 <sup>4</sup> Die Leistungsuntergrenzen nach Absatz 1 gelten nicht für Nebennutzungsanlagen.
 
 <sup>5</sup>
@@ -364,7 +398,7 @@ Der Bundesrat kann weitere Wasserkraftanlagen von den Leistungsuntergrenzen nach
 - a. innerhalb von bereits genutzten Gewässerstrecken liegen; oder
 - b. mit keinen neuen Eingriffen in natürliche oder ökologisch wertvolle Gewässer verbunden sind.
 
-###### Art. 27[^18] Investitionsbeitrag für Biomasseanlagen
+###### Art. 27[^45] Investitionsbeitrag für Biomasseanlagen
 
 <sup>1</sup> Für die Erstellung neuer Biomasseanlagen und erhebliche Erweiterungen oder Erneuerungen von Biomasseanlagen kann ein Investitionsbeitrag in Anspruch genommen werden.
 
@@ -372,13 +406,15 @@ Der Bundesrat kann weitere Wasserkraftanlagen von den Leistungsuntergrenzen nach
 
 <sup>3</sup> Für Anlagen, die teilweise fossile Brenn- oder Treibstoffe nutzen, kann kein Investitionsbeitrag in Anspruch genommen werden.
 
-###### Art. 27a[^19] Investitionsbeitrag für Windenergieanlagen
+###### Art. 27a[^46] Investitionsbeitrag für Windenergieanlagen
 
 <sup>1</sup> Für die Erstellung neuer Windenergieanlagen mit einer Leistung von mindestens 2 MW kann ein Investitionsbeitrag in Anspruch genommen werden.
 
 <sup>2</sup> Er beträgt höchstens 60 Prozent der anrechenbaren Investitionskosten.
 
-###### Art. 27b[^20] Investitionsbeiträge für Geothermieanlagen
+<sup>3</sup> Für die Projektierung neuer Windenergieanlagen kann ein Beitrag in Anspruch genommen werden. Er beträgt höchstens 40 Prozent der anrechenbaren Projektierungskosten und wird von einem allfälligen Investitionsbeitrag nach Absatz 1 in Abzug gebracht.[^47]
+
+###### Art. 27b[^48] Investitionsbeiträge für Geothermieanlagen
 
 <sup>1</sup>
 
@@ -390,19 +426,21 @@ Ein Investitionsbeitrag kann in Anspruch genommen werden für:
 
 <sup>2</sup> Jeder Beitrag beträgt höchstens 60 Prozent der anrechenbaren Investitionskosten.
 
+<sup>3</sup> Für die Projektierung neuer Geothermieanlagen kann ein Beitrag in Anspruch genommen werden. Er beträgt höchstens 40 Prozent der anrechenbaren Projektierungskosten und wird von einem allfälligen Investitionsbeitrag nach Absatz 1 Buchstabe c in Abzug gebracht.[^49]
+
 ###### Art. 28 Baubeginn
 
-<sup>1</sup> Wer beabsichtigt, einen Investitionsbeitrag nach den Artikeln 26–27*b* in Anspruch zu nehmen, darf mit den Bau-, Erweiterungs- oder Erneuerungsarbeiten erst beginnen, nachdem das BFE eine Zusicherung abgegeben hat. Das BFE kann einen früheren Baubeginn bewilligen.[^21]
+<sup>1</sup> Wer beabsichtigt, einen Investitionsbeitrag nach den Artikeln 26–27*b* in Anspruch zu nehmen, darf mit den Bau-, Erweiterungs- oder Erneuerungsarbeiten erst beginnen, nachdem das BFE eine Zusicherung abgegeben hat. Das BFE kann einen früheren Baubeginn bewilligen.[^50]
 
-<sup>2</sup> Wer ohne Zusicherung und ohne Bewilligung eines früheren Baubeginns mit den Bau-, Erweiterungs- oder Erneuerungsarbeiten einer Anlage beginnt, erhält keinen solchen Investitionsbeitrag.[^22]
+<sup>2</sup> Wer ohne Zusicherung und ohne Bewilligung eines früheren Baubeginns mit den Bau-, Erweiterungs- oder Erneuerungsarbeiten einer Anlage beginnt, erhält keinen solchen Investitionsbeitrag.[^51]
 
 <sup>3</sup> Der Bundesrat kann diese Regeln auf die Einmalvergütung für Photovoltaikanlagen ab einer bestimmten Leistung ausdehnen.
 
-###### Art. 29 Einzelheiten[^23]
+###### Art. 29 Einzelheiten[^52]
 
 <sup>1</sup>
 
-Der Bundesrat regelt die Einzelheiten für die Investitionsbeiträge nach diesem Kapitel, insbesondere:[^24]
+Der Bundesrat regelt die Einzelheiten für die Investitionsbeiträge nach diesem Kapitel, insbesondere:[^53]
 
 - a. das Antragsverfahren;
 - b. die Ansätze für die Einmalvergütung und für die Investitionsbeiträge, einschliesslich der anrechenbaren Kosten, wobei er für die verschiedenen Technologien unterschiedliche Berechnungsmethoden vorsehen kann;
@@ -410,23 +448,100 @@ Der Bundesrat regelt die Einzelheiten für die Investitionsbeiträge nach diesem
 - d. die Kriterien, anhand derer beurteilt wird, ob eine Erweiterung oder Erneuerung einer Anlage erheblich ist;
 - e. die Kriterien, anhand derer Neuanlagen von erheblichen Erweiterungen oder Erneuerungen unterschieden werden.
 
-<sup>2</sup> Bei der Festlegung der Ansätze orientiert sich der Bundesrat an den ungedeckten Kosten für die Erstellung neuer Anlagen oder die Erweiterung oder Erneuerung bestehender Anlagen.[^25]
+<sup>2</sup> Bei der Festlegung der Ansätze orientiert sich der Bundesrat an den ungedeckten Kosten für die Erstellung neuer Anlagen oder die Erweiterung oder Erneuerung bestehender Anlagen.[^54]
 
 <sup>3</sup>
 
-Der Bundesrat kann zudem insbesondere vorsehen:[^26]
+Der Bundesrat kann zudem insbesondere vorsehen:[^55]
 
 - a. energetische, ökologische und andere Mindestanforderungen;
 - b. die Anforderungen an den Betrieb und die Betriebstüchtigkeit der Anlagen;
-- b<sup>bis</sup>.[^27] eine konkrete Prüfung und Beurteilung einzelner Gesuche, wenn Anhaltspunkte vorliegen, dass bei einer Anlage keine ungedeckten Kosten vorliegen;
+- b<sup>bis</sup>.[^56] eine konkrete Prüfung und Beurteilung einzelner Gesuche, wenn Anhaltspunkte vorliegen, dass bei einer Anlage keine ungedeckten Kosten vorliegen;
 - c. eine Rückforderung der Einmalvergütung oder der Investitionsbeiträge, namentlich wenn die Bedingungen des Energiemarktes zu einer übermässigen Rentabilität führen;
 - d. die für eine Einmalvergütung nötige Mindestgrösse einer Anlage;
 - e. Höchstbeiträge;
 - f. einen Ausschluss oder eine Kürzung der Einmalvergütung oder der Investitionsbeiträge, wenn anderweitig eine Finanzhilfe ausgerichtet wurde;
 - g. eine Mindestdauer, während der ein Betreiber für eine Anlage, für die er schon eine Einmalvergütung oder einen Investitionsbeitrag erhalten hat, nicht erneut eine solche oder einen solchen in Anspruch nehmen kann;
-- h.[^28] unterschiedliche Kategorien innerhalb der einzelnen Technologien;
-- i.[^29] Ansätze nach dem Referenzanlagenprinzip für Investitionsbeiträge nach den Artikeln 26–27*b* bei bestimmten Leistungsklassen;
-- j.[^30] die Pflicht für Projektanten, die einen Investitionsbeitrag nach diesem Kapitel erhalten, dem Bund Daten und Informationen, die im öffentlichen Interesse stehen, zur Verfügung zu stellen.
+- h.[^57] unterschiedliche Kategorien innerhalb der einzelnen Technologien;
+- i.[^58] Ansätze nach dem Referenzanlagenprinzip für Investitionsbeiträge nach den Artikeln 26–27*b* bei bestimmten Leistungsklassen;
+- j.[^59] die Pflicht für Projektanten, die einen Investitionsbeitrag nach diesem Kapitel erhalten, dem Bund Daten und Informationen, die im öffentlichen Interesse stehen, zur Verfügung zu stellen.
+
+# 5a. Kapitel:[^60] Gleitende Marktprämie für die Einspeisung von Elektrizität aus erneuerbaren Energien
+
+###### Art. 29a Teilnahme am System der gleitenden Marktprämie
+
+<sup>1</sup>
+
+Für die Erstellung neuer Anlagen und die erhebliche Erweiterung oder Erneuerung von Anlagen zur Erzeugung von Elektrizität aus erneuerbaren Energien kann, soweit die Mittel reichen (Art. 35 und 36), gestützt auf die Bestimmungen dieses Kapitels eine gleitende Marktprämie in Anspruch genommen werden; diese Bestimmung gilt für die folgenden Anlagen:
+
+- a. neue Wasserkraftanlagen mit einer Leistung ab 1 MW;
+- b. erhebliche Erweiterungen und Erneuerungen von Wasserkraftanlagen, wenn diese nach der Erweiterung oder Erneuerung eine Leistung von mindestens 300 kW aufweisen;
+- c. Photovoltaikanlagen ohne Eigenverbrauch mit einer Leistung ab 150 kW;
+- d. Windenergieanlagen;
+- e. Biomasseanlagen.
+
+<sup>2</sup> Als neue Anlagen gelten Anlagen, die nach dem Inkrafttreten der Änderung vom 29. September 2023 in Betrieb genommen werden.
+
+<sup>3</sup>
+
+Kein Anspruch auf eine gleitende Marktprämie besteht für:
+
+- a. Verbrennungsanlagen für Siedlungsabfälle (Kehrichtverbrennungsanlagen);
+- b. Schlammverbrennungs-, Klärgas- und Deponiegasanlagen;
+- c. Anlagen, die teilweise fossile Brenn- oder Treibstoffe nutzen;
+- d. Wasserkraftanlagen, die überwiegend dem Umwälzbetrieb dienen; der Bundesrat kann Ausnahmen vorsehen, wenn ein ausgewiesener Bedarf an zusätzlichen Speicherkapazitäten besteht, um erneuerbare Energien integrieren zu können.
+
+<sup>4</sup> Für Ausnahmen von der Untergrenze bei Wasserkraftanlagen (Abs. 1 Bst. a und b) gilt Artikel 26 Absätze 4 und 5.
+
+<sup>5</sup>
+
+Der Bundesrat regelt die weiteren Einzelheiten, insbesondere:
+
+- a. das Antragsverfahren;
+- b. die Vergütungsdauer;
+- c. energetische, ökologische und andere Mindestanforderungen für Biomasseanlagen;
+- d. das vorzeitige Erlöschen des Anspruchs auf die gleitende Marktprämie;
+- e. den Austritt aus dem System der gleitenden Marktprämie;
+- f. die rechnerische Weiterverteilung der eingespeisten Elektrizität durch die als Mess- und Abrechnungseinheiten tätigen Bilanzgruppen;
+- g. weitere Aufgaben der Bilanzgruppen und der Netzbetreiber, insbesondere eine Pflicht zur Abnahme und Vergütung im Rahmen von Artikel 21 sowie eine allfällige damit zusammenhängende Vorleistungspflicht.
+
+###### Art. 29b Wahl zwischen der gleitenden Marktprämie und einem Investitionsbeitrag
+
+<sup>1</sup> Betreiber von Anlagen, die sowohl Anspruch auf die Teilnahme am System der gleitenden Marktprämie als auch auf einen Investitionsbeitrag haben, können wählen, welchen Anspruch sie geltend machen wollen.
+
+<sup>2</sup> Entscheiden sie sich für die Teilnahme am System der gleitenden Marktprämie, so stehen die bereits in Anspruch genommenen Investitionsbeiträge (Art. 24) dem Netzzuschlagsfonds (Art. 37) zu.
+
+###### Art. 29c Teilweise Teilnahme und Referenz-Marktpreis
+
+<sup>1</sup> Die Bestimmungen zur teilweisen Teilnahme (Art. 20) am Einspeisevergütungssystem und die Bestimmungen zum Referenz-Marktpreis (Art. 23) im Einspeisevergütungssystem gelten sinngemäss auch für das System der gleitenden Marktprämie.
+
+<sup>2</sup> Bei der Festlegung des Referenz-Marktpreises kann der Bundesrat mögliche Zusatzerlöse mitberücksichtigen.
+
+###### Art. 29d Direktvermarktung
+
+<sup>1</sup> Für den Verkauf der Elektrizität im System der gleitenden Marktprämie gilt Artikel 21 Absätze 1–4 sinngemäss.
+
+<sup>2</sup> Übersteigt der Referenz-Marktpreis den Vergütungssatz, so steht der übersteigende Teil dem Netzzuschlagsfonds (Art. 37) zu.
+
+<sup>3</sup> In den Monaten Dezember bis März kann der Betreiber 10 bis 40 Prozent des übersteigenden Teils einbehalten. Der Bundesrat setzt den dem Betreiber zustehenden Teil fest.
+
+###### Art. 29e Vergütungssatz
+
+<sup>1</sup> Der Vergütungssatz orientiert sich an den Gestehungskosten, die bei der Inbetriebnahme einer Anlage massgeblich und angemessen sind.
+
+<sup>2</sup> Für einzelne Technologien oder Anlagetypen kann der Bundesrat vorsehen, dass sich der Vergütungssatz an den bei der Inbetriebnahme einer Anlage massgeblichen Gestehungskosten von Referenzanlagen orientiert. Die Referenzanlagen entsprechen der jeweils effizientesten Technologie; diese muss langfristig wirtschaftlich sein.
+
+<sup>3</sup> Für Photovoltaikanlagen ab einer bestimmen Leistung kann der Vergütungssatz mittels Auktionen festgesetzt werden. Für verschiedene Kategorien können je separate Auktionen durchgeführt werden.
+
+<sup>4</sup> Der Vergütungssatz bleibt während der ganzen Vergütungsdauer gleich.
+
+<sup>5</sup>
+
+Der Bundesrat erlässt Ausführungsbestimmungen, insbesondere über:
+
+- a. die Festsetzung der Vergütungssätze je Erzeugungstechnologie, Kategorie und Leistungsklasse;
+- b. die Vergütungssätze für Technologien oder Anlagetypen, die sich an den Gestehungskosten von Referenzanlagen orientieren;
+- c. Ausnahmen vom Grundsatz nach Absatz 4, insbesondere über die Anpassung der Vergütungssätze für bereits am System der gleitenden Marktprämie teilnehmende Anlagen, wenn bei der jeweiligen Anlage oder Referenzanlage übermässige Gewinne oder übermässige Verluste erzielt werden.
 
 # 6. Kapitel: Besondere Unterstützungsmassnahmen
 
@@ -446,16 +561,16 @@ Der Bundesrat regelt die Einzelheiten, insbesondere:
 - b. eine allfällige Berücksichtigung weiterer relevanter Erlöse;
 - c. die anrechenbaren Kosten und deren Ermittlung;
 - d. eine allfällige Delegation an das BFE zur näheren Bestimmung der gesamten Erlöse und Kosten, einschliesslich der Kapitalkosten;
-- e.[^31] die Abgrenzung zum Investitionsbeitrag für erhebliche Erweiterungen (Art. 26 Abs. 1 Bst. b);
+- e.[^61] die Abgrenzung zum Investitionsbeitrag für erhebliche Erweiterungen (Art. 26 Abs. 1 Bst. b);
 - f. das Verfahren, einschliesslich der einzureichenden Unterlagen, die Auszahlungsmodalitäten und die Zusammenarbeit zwischen dem BFE und der Eidgenössischen Elektrizitätskommission (ElCom);
 - g. Offenlegungspflichten von nicht selber anspruchsberechtigten Betreibern und Eignern;
 - h. die spätere ganze oder teilweise Rückforderung der Marktprämie, insbesondere wegen unrichtiger oder unvollständiger Angaben.
 
-<sup>5</sup> …[^32]
+<sup>5</sup> …[^62]
 
 ###### Art. 31 Marktprämie und Grundversorgung
 
-<sup>1</sup> Berechtigte, die mit der Grundversorgung nach Artikel 6 StromVG[^33] betraut sind, müssen für die Bestimmung der zur Marktprämie berechtigenden Menge Elektrizität rechnerisch diejenige Menge abziehen, die sie in der Grundversorgung maximal verkaufen könnten.
+<sup>1</sup> Berechtigte, die mit der Grundversorgung nach Artikel 6 StromVG[^63] betraut sind, müssen für die Bestimmung der zur Marktprämie berechtigenden Menge Elektrizität rechnerisch diejenige Menge abziehen, die sie in der Grundversorgung maximal verkaufen könnten.
 
 <sup>2</sup> Die abzuziehende Menge reduziert sich im Umfang anderer Elektrizität aus erneuerbaren Energien in der Grundversorgung.
 
@@ -465,13 +580,17 @@ Der Bundesrat regelt die Einzelheiten, insbesondere:
 
 ###### Art. 32 Wettbewerbliche Ausschreibungen für Effizienzmassnahmen
 
+<sup>1</sup>
+
 Der Bundesrat sieht wettbewerbliche Ausschreibungen für Effizienzmassnahmen vor, insbesondere für Massnahmen:
 
 - a. zur Förderung des sparsamen und effizienten Umgangs mit Elektrizität in Gebäuden, Anlagen, Unternehmen und Fahrzeugen;
 - b. zur Reduktion von Umwandlungsverlusten bei elektrischen Anlagen zur Elektrizitätsproduktion und -verteilung;
 - c. zur Nutzung nicht anders nutzbarer Abwärme für die Elektrizitätsproduktion.
 
-###### Art. 33[^34] Geothermie-Garantien
+<sup>2</sup> Er kann in Ergänzung zu Absatz 1 schweizweite Programme für die direkte Ausschreibung von Massnahmen nach Absatz 1 Buchstabe a vorsehen.[^64]
+
+###### Art. 33[^65] Geothermie-Garantien
 
 <sup>1</sup> Zur Risikoabsicherung von Investitionen im Rahmen der Prospektion und der Erschliessung von geothermischen Ressourcen sowie der Errichtung von Geothermieanlagen zur Produktion von Elektrizität können Garantien geleistet werden. Ihre Höhe beträgt höchstens 60 Prozent der anrechenbaren Investitionskosten.
 
@@ -479,7 +598,7 @@ Der Bundesrat sieht wettbewerbliche Ausschreibungen für Effizienzmassnahmen vor
 
 <sup>3</sup> Der Bundesrat regelt die Einzelheiten, insbesondere die anrechenbaren Investitionskosten und das Verfahren.
 
-###### Art. 33a[^35] Betriebskostenbeitrag für Biomasseanlagen
+###### Art. 33a[^66] Betriebskostenbeitrag für Biomasseanlagen
 
 <sup>1</sup> Für Biomasseanlagen kann, soweit die Mittel reichen (Art. 35 und 36), ein Beitrag für die Betriebskosten in Anspruch genommen werden.
 
@@ -503,9 +622,9 @@ Kein Betriebskostenbeitrag kann in Anspruch genommen werden für:
 - b. Schlammverbrennungs-, Klärgas- und Deponiegasanlagen;
 - c. Anlagen, die teilweise fossile Brenn- oder Treibstoffe nutzen.
 
-###### Art. 34 Entschädigung nach Gewässerschutz- und Fischereigesetzgebung
+###### Art. 34[^67] Entschädigung nach Gewässerschutz- und Fischereigesetzgebung
 
-Dem Inhaber einer Wasserkraftanlage (Wasserkraftwerk im Sinne der Gewässerschutzgesetzgebung) sind die vollständigen Kosten für die Massnahmen nach Artikel 83*a* des Gewässerschutzgesetzes vom 24. Januar 1991[^36] oder nach Artikel 10 des Bundesgesetzes vom 21. Juni 1991[^37] über die Fischerei zu erstatten.
+Dem Inhaber einer Wasserkraftanlage (Wasserkraftwerk im Sinne der Gewässerschutzgesetzgebung) sind die vollständigen Kosten für die Massnahmen nach Artikel 83*a* GschG[^68] oder nach Artikel 10 des Bundesgesetzes vom 21. Juni 1991[^69] über die Fischerei zu erstatten.
 
 # 7. Kapitel: Netzzuschlag
 
@@ -522,19 +641,20 @@ Mit dem Netzzuschlag werden finanziert:
 - a. die Einspeiseprämie nach Artikel 21 im Einspeisevergütungssystem und die damit verbundenen Abwicklungskosten;
 - b. die nicht durch Marktpreise gedeckten Kosten für Einspeisevergütungen nach bisherigem Recht;
 - c. die nicht durch Marktpreise gedeckten Kosten für die Mehrkosten-Vergütungen nach Artikel 73 Absatz 4;
-- d.[^38] die Investitionsbeiträge nach dem 5. Kapitel;
-- d<sup>bis</sup>.[^39] die Einmalvergütung nach Artikel 71*a* Absatz 4;
+- d.[^70] die Investitionsbeiträge nach dem 5. Kapitel;
+- d<sup>bis</sup>.[^71] die Einmalvergütung nach Artikel 71*a* Absatz 4;
+- d<sup>ter</sup>.[^72] die gleitende Marktprämie nach dem 5*a*. Kapitel;
 - e. die Marktprämie für Elektrizität aus Grosswasserkraftanlagen nach Artikel 30;
 - f. die Kosten der wettbewerblichen Ausschreibungen nach Artikel 32;
-- g.[^40] die Verluste aus Geothermie-Garantien nach Artikel 33;
+- g.[^73] die Verluste aus Geothermie-Garantien nach Artikel 33;
 - h. die Entschädigung nach Artikel 34;
-- h<sup>bis</sup>.[^41] die Betriebskostenbeiträge nach Artikel 33*a*;
+- h<sup>bis</sup>.[^74] die Betriebskostenbeiträge nach Artikel 33*a*;
 - i. die jeweiligen Vollzugskosten, insbesondere die notwendigen Kosten der Vollzugsstelle;
 - j. die Kosten des BFE, die diesem aus seinen Aufgaben gegenüber der Vollzugsstelle entstehen.
 
 <sup>3</sup> Der Netzzuschlag beträgt höchstens 2,3 Rappen/kWh. Der Bundesrat legt ihn bedarfsgerecht fest.
 
-###### Art. 36[^42] Begrenzung für einzelne Verwendungen und Warteliste
+###### Art. 36[^75] Begrenzung für einzelne Verwendungen[^76]
 
 <sup>1</sup>
 
@@ -550,23 +670,35 @@ Beim Einsatz der Mittel für die einzelnen Verwendungen sind die folgenden <br>H
 
 <sup>2</sup> Das BFE legt jährlich die Mittel fest, die für Photovoltaikanlagen eingesetzt werden (Photovoltaik-Kontingent). Es kann auch für die übrigen Technologien Kontingente festlegen. Es strebt dabei einen kontinuierlichen Zubau an und trägt der Kostenentwicklung Rechnung.
 
-<sup>3</sup> Der Bundesrat regelt die Folgen der Begrenzungen nach diesem Artikel. Er kann für die Investitionsbeiträge nach dem 5. Kapitel Wartelisten vorsehen. Für deren Abbau kann er auch andere Kriterien als das Anmeldedatum vorsehen.
+<sup>3</sup> Der Bundesrat regelt die Folgen der Begrenzungen nach diesem Artikel.[^77]
 
 <sup>4</sup> Nicht beanspruchte Mittel aus Absatz 1 Buchstabe c werden im Folgejahr unter Berücksichtigung der Höchstanteile in Absatz 1 für andere Verwendungen nach Artikel 26 Absatz 1 Buchstaben b und c oder Artikel 34 eingesetzt.
 
 ###### Art. 37 Netzzuschlagsfonds
 
-<sup>1</sup> Der Bundesrat errichtet für den Netzzuschlag einen Spezialfonds nach Artikel 52 des Finanzhaushaltsgesetzes vom 7. Oktober 2005[^43] (Netzzuschlagsfonds).
+<sup>1</sup> Für den Netzzuschlag wird ein Spezialfonds nach Artikel 52 des Finanzhaushaltsgesetzes vom 7. Oktober 2005[^78] geführt (Netzzuschlagsfonds).[^79]
 
 <sup>2</sup> Der Netzzuschlagsfonds wird im UVEK verwaltet. Die zuständigen Bundesämter und die Vollzugsstelle sind so mit Mitteln zu versorgen, dass sie in ihrem Vollzugszuständigkeitsbereich (Art. 62) die nötigen Zahlungen leisten können.
 
 <sup>3</sup> Die Eidgenössische Finanzverwaltung legt die Mittel des Netzzuschlagsfonds an. Sie werden in der Jahresrechnung des Bundes unter dem Fremdkapital bilanziert.
 
-<sup>4</sup> Der Netzzuschlagsfonds darf sich nicht verschulden. Seine Mittel sind zu verzinsen.
+<sup>4</sup> Der Netzzuschlagsfonds darf sich nach Artikel 37*a* verschulden. Seine Mittel sind zu verzinsen.[^80]
 
 <sup>5</sup> Die Eidgenössische Finanzkontrolle prüft jährlich die Rechnung des Netzzuschlagsfonds.
 
 <sup>6</sup> Über die Einlagen und Entnahmen sowie den Stand des Fondsvermögens ist jährlich ein Bericht zu erstellen.
+
+###### Art. 37a[^81] Tresoreriedarlehen
+
+<sup>1</sup> Die Eidgenössische Finanzverwaltung kann dem Netzzuschlagsfonds Tresoreriedarlehen gewähren, um Finanzierungsspitzen zu überbrücken.
+
+<sup>2</sup> Die Darlehen dürfen höchstens das Zweifache der über fünf Jahre gemittelten Jahreseinnahme aus dem Netzzuschlag betragen.
+
+<sup>3</sup> Die Darlehen sind innerhalb von sieben Jahren aus den Erträgen des Netzzuschlags zurückzuzahlen. Ab Erhalt eines Darlehens wird jährlich 1/7 des Anfangsbetrags von den jährlichen Erträgen des Netzzuschlags für die Rückzahlung eingesetzt.
+
+<sup>4</sup> Der Kredit ist zu einem marktüblichen Zins zu verzinsen.
+
+<sup>5</sup> Der Bundesrat regelt die Einzelheiten.
 
 ###### Art. 38 Auslaufen der Unterstützungen
 
@@ -576,15 +708,16 @@ Neue Verpflichtungen werden nicht mehr eingegangen spätestens ab dem 1. Januar:
 
 - a. des sechsten Jahres nach Inkrafttreten dieses Gesetzes: im Einspeisevergütungssystem;
 - b.
-  des Jahres 2031 für:
-  - 1.[^44] Einmalvergütungen nach den Artikeln 25 und 25*a*,
-  - 2.[^45] Investitionsbeiträge nach den Artikeln 26–27*b*,
+  des Jahres 2036 für:[^82]
+  - 1.[^83] Einmalvergütungen nach den Artikeln 25 und 25*a*,
+  - 2.[^84] Investitionsbeiträge nach den Artikeln 26–27*b*,
   - 3. wettbewerbliche Ausschreibungen nach Artikel 32,
-  - 4.[^46] Geothermie-Garantien nach Artikel 33.
+  - 4.[^85] Geothermie-Garantien nach Artikel 33,
+  - 5.[^86] gleitende Marktprämien nach Artikel 29*a*.
 
-<sup>2</sup> Die Marktprämie nach Artikel 30 wird letztmals für das Jahr 2030 ausgerichtet.[^47]
+<sup>2</sup> Die Marktprämie nach Artikel 30 wird letztmals für das Jahr 2030 ausgerichtet.[^87]
 
-<sup>3</sup> Die Betriebskostenbeiträge nach Artikel 33*a* werden bis zum 31. Dezember 2030 gewährt.[^48]
+<sup>3</sup> …[^88]
 
 ## 2. Abschnitt: Rückerstattung
 
@@ -637,21 +770,22 @@ Der Bundesrat regelt das Verfahren; insbesondere legt er die Frist fest, innert 
 
 <sup>1</sup>
 
-Zur Reduktion des Energieverbrauchs erlässt der Bundesrat für serienmässig hergestellte Anlagen, Fahrzeuge, Geräte und für deren serienmässig hergestellte Bestandteile Vorschriften über:
+Zur Reduktion des Energieverbrauchs erlässt der Bundesrat für serienmässig hergestellte Anlagen, Fahrzeuge, Geräte und für deren serienmässig hergestellte Bestandteile, die auf dem Schweizer Markt bereitgestellt werden, Vorschriften über:
 
-- a. einheitliche und vergleichbare Angaben des spezifischen Energieverbrauchs, der Energieeffizienz sowie der energieverbrauchsrelevanten Eigenschaften;
+- a. einheitliche und vergleichbare Angaben des spezifischen Energieverbrauchs, der Energieeffizienz, der Emissionen sowie der im Gebrauch und über den ganzen Lebenszyklus betrachteten energieverbrauchsrelevanten Eigenschaften;
 - b. das energietechnische Prüfverfahren;
-- c. die Anforderungen an das Inverkehrbringen, bei Elektrogeräten einschliesslich des Standby-Verbrauchs.
+- c. die Anforderungen an die Bereitstellung auf dem Markt;
+- d. Angaben zu finanz-, verbrauchs- und emissionsrelevanten Einsparungen oder Mehraufwendungen gegenüber anderen Anlagen, Fahrzeugen, Geräten und deren serienmässig hergestellten Bestandteilen.[^89]
 
-<sup>2</sup> Statt Vorschriften über die Anforderungen an das Inverkehrbringen zu erlassen, kann der Bundesrat marktwirtschaftliche Instrumente einführen.
+<sup>2</sup> Statt Vorschriften über die Anforderungen an das Bereitstellen auf dem Markt zu erlassen, kann der Bundesrat marktwirtschaftliche Instrumente einführen.[^90]
 
 <sup>3</sup> Sofern für bestimmte Produkte keine Vorschriften gemäss Absatz 1 bestehen, kann das BFE mit Herstellern und Importeuren entsprechende Vereinbarungen treffen.
 
-<sup>4</sup> Der Bundesrat und das BFE orientieren sich an der Wirtschaftlichkeit und an den besten verfügbaren Technologien und berücksichtigen internationale Normen und Empfehlungen anerkannter Fachorganisationen. Die Anforderungen an das Inverkehrbringen und die Ziele marktwirtschaftlicher Instrumente sind dem Stand der Technik und den internationalen Entwicklungen anzupassen.
+<sup>4</sup> Der Bundesrat und das BFE orientieren sich an der Wirtschaftlichkeit und an den besten verfügbaren Technologien und berücksichtigen internationale Normen und Empfehlungen anerkannter Fachorganisationen. Die Anforderungen an das Bereitstellen auf dem Markt und die Ziele marktwirtschaftlicher Instrumente sind dem Stand der Technik und den internationalen Entwicklungen anzupassen.[^91]
 
-<sup>5</sup> Der Bundesrat kann die Vorschriften über die Anforderungen an das Inverkehrbringen auch für den Eigengebrauch anwendbar erklären.
+<sup>5</sup> Der Bundesrat kann die Vorschriften über die Anforderungen an das Bereitstellen auf dem Markt auch für den Eigengebrauch anwendbar erklären.[^92]
 
-<sup>6</sup> Werden serienmässig hergestellte Anlagen, Geräte oder deren serienmässig hergestellte Bestandteile von einer harmonisierten Norm nach dem Bauproduktegesetz vom 21. März 2014[^49] (BauPG) erfasst oder ist für diese eine Europäische Technische Bewertung nach dem BauPG ausgestellt worden, so treten an die Stelle der Absätze 1–5 die Vorschriften über die Verwendung, Inbetriebnahme, Anwendung oder Installation.
+<sup>6</sup> Werden serienmässig hergestellte Anlagen, Geräte oder deren serienmässig hergestellte Bestandteile von einer harmonisierten Norm nach dem Bauproduktegesetz vom 21. März 2014[^93] (BauPG) erfasst oder ist für diese eine Europäische Technische Bewertung nach dem BauPG ausgestellt worden, so treten an die Stelle der Absätze 1–5 die Vorschriften über die Verwendung, Inbetriebnahme, Anwendung oder Installation.
 
 ###### Art. 45 Gebäude
 
@@ -666,13 +800,14 @@ Sie erlassen insbesondere Vorschriften über:
 - a. den maximal zulässigen Anteil nicht erneuerbarer Energien zur Deckung des Wärmebedarfs für Heizung und Warmwasser; beim erneuerbaren Anteil kann Abwärme angerechnet werden;
 - b. die Neuinstallation und über den Ersatz von ortsfesten elektrischen Widerstandsheizungen;
 - c. die verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung bei Neubauten und bei wesentlichen Erneuerungen bestehender Gebäude;
-- d. die Produktion erneuerbarer Energien und über die Energieeffizienz.
+- d. die Produktion erneuerbarer Energien und über die Energieeffizienz;
+- e.[^94] die Grenzwerte für die graue Energie bei Neubauten und bei wesentlichen Erneuerungen bestehender Gebäude.
 
-<sup>4</sup> Beim Erlass der Vorschriften nach Absatz 3 Buchstabe d beachten sie, dass bei beheizten Gebäuden, die mindestens den Minergie-, den MuKEn-Standard oder einen vergleichbaren Baustandard erreichen, eine durch die Wärmedämmung oder durch Anlagen zur besseren Nutzung einheimischer erneuerbarer Energien verursachte Überschreitung von maximal 20 cm bei der Berechnung insbesondere der Gebäudehöhe, der Gebäude-, Grenz-, Gewässer-, Strassen- oder Parkplatzabstände und bei Baulinien nicht mitgezählt wird.
+<sup>4</sup> Beim Erlass der Vorschriften nach Absatz 3 Buchstabe d beachten sie, dass bei beheizten Gebäuden, die mindestens den Minergiestandard, den Standard der Mustervorschriften der Kantone im Energiebereich (MuKEn) oder einen vergleichbaren Baustandard erreichen, eine durch die Wärmedämmung oder durch Anlagen zur besseren Nutzung einheimischer erneuerbarer Energien verursachte Überschreitung von maximal 20 cm bei der Berechnung insbesondere der Gebäudehöhe, der Gebäude-, Grenz-, Gewässer-, Strassen- oder Parkplatzabstände und bei Baulinien nicht mitgezählt wird.[^95]
 
 <sup>5</sup> Sie erlassen einheitliche Vorschriften über die Angabe des Energieverbrauchs von Gebäuden (Gebäudeenergieausweis). Sie können für ihr Kantonsgebiet festlegen, dass der Energieausweis obligatorisch ist; sehen sie ein Obligatorium vor, so legen sie fest, in welchen Fällen der Ausweis obligatorisch ist.
 
-###### Art. 45a[^50] Pflicht zur Nutzung der Sonnenenergie bei Gebäuden
+###### Art. 45a[^96] Pflicht zur Nutzung der Sonnenenergie bei Gebäuden
 
 <sup>1</sup> Beim Bau neuer Gebäude mit einer anrechenbaren Gebäudefläche von mehr als 300 m<sup>2</sup> ist auf den Dächern oder an den Fassaden eine Solaranlage, beispielsweise eine Photovoltaik- oder eine Solarthermieanlage, zu erstellen. Die Kantone können diese Pflicht auch bei Gebäuden mit einer anrechenbaren Gebäudefläche von 300 m<sup>2</sup> oder weniger vorsehen.
 
@@ -688,11 +823,17 @@ Die Kantone regeln die Ausnahmen, insbesondere wenn das Erstellen einer Solaranl
 
 <sup>4</sup> Kantone, welche Anforderungen zur Eigenstromerzeugung bei Neubauten gemäss MuKEn 2014 Teil E oder weitergehend bis am 1. Januar 2023 eingeführt haben, sind von der Umsetzung der Absätze 1−3 befreit.
 
-###### Art. 45b[^51] Nutzung der Sonnenenergie bei Infrastrukturen des Bundes
+###### Art. 45b[^97] Nutzung der Sonnenenergie bei Infrastrukturen des Bundes
 
-<sup>1</sup> Die Sonnenergie ist auf den dafür geeigneten Infrastrukturoberflächen des Bundes bestmöglich zu nutzen. Geeignete Flächen sind bis 2030 solaraktiv auszurüsten.
+<sup>1</sup> An den Infrastrukturen der Bundesverwaltung und der bundesnahen Betriebe sind geeignete Flächen solaraktiv auszurüsten. Infrastrukturoberflächen, die nicht genutzt werden, sind privaten Organisationen, Unternehmen oder Personen zur Nutzung zur Verfügung zu stellen.
 
-<sup>2</sup> Der Bundesrat regelt die Rahmenbedingungen und die Einzelheiten.
+<sup>2</sup>
+
+Der Bundesrat regelt die Ausnahmen, insbesondere wenn das Erstellen einer Solaranlage:
+
+- a. anderen öffentlich-rechtlichen Vorschriften widerspricht;
+- b. technisch nicht möglich ist; oder
+- c. wirtschaftlich unverhältnismässig ist.
 
 ###### Art. 46 Energieverbrauch in Unternehmen
 
@@ -701,6 +842,35 @@ Die Kantone regeln die Ausnahmen, insbesondere wenn das Erstellen einer Solaranl
 <sup>2</sup> Der Bund kann zu diesem Zweck Vereinbarungen mit Unternehmen über Ziele zur Steigerung der Energieeffizienz abschliessen. Diese Zielvereinbarungen müssen wirtschaftlich tragbar sein. Der Bund setzt sich im Weiteren ein für die Verbreitung und die Akzeptanz der Zielvereinbarungen und der damit verbundenen Massnahmen. Er sorgt für ein koordiniertes Vorgehen mit den Kantonen.
 
 <sup>3</sup> Die Kantone erlassen Vorschriften über den Abschluss von Vereinbarungen zwischen ihnen und Grossverbrauchern über Ziele zur Steigerung der Energieeffizienz und sehen Vorteile bei Abschluss und Einhaltung dieser Zielvereinbarungen vor. Sie harmonisieren ihre Vorschriften mit denjenigen des Bundes über Zielvereinbarungen. Diese Zielvereinbarungen müssen wirtschaftlich tragbar sein.
+
+###### Art. 46a[^98] Vorbildfunktion von Bund und Kantonen in Bezug auf die Energieeffizienz
+
+<sup>1</sup> Bund und Kantone nehmen in Bezug auf die Energieeffizienz eine Vorbildfunktion wahr.
+
+<sup>2</sup> Der Energieverbrauch der zentralen Bundesverwaltung pro Jahr ist gegenüber dem Stand im Jahr 2000 bis zum Jahr 2040 um 53 Prozent zu senken. Der Bundesrat kann Ausnahmen im Zusammenhang mit der Landessicherheit und dem Bevölkerungsschutz vorsehen.
+
+<sup>3</sup> Der Bundesrat legt die notwendigen Massnahmen für die zentrale Bundesverwaltung und die bundesnahen Betriebe fest.
+
+###### Art. 46b[^99] Effizienzsteigerungen durch Elektrizitätslieferanten
+
+<sup>1</sup> Zur Erreichung des Ziels gemäss Artikel 9*a*<sup>bis</sup> Absatz 1 StromVG[^100] legt der Bundesrat jährliche Zielvorgaben für Effizienzsteigerungen fest. Die Zielvorgaben enthalten keine Beschränkung der Menge an Elektrizität, welche Elektrizitätslieferanten absetzen dürfen.
+
+<sup>2</sup> Elektrizitätslieferanten müssen die Zielvorgaben durch Massnahmen für Effizienz-steigerungen an bestehenden elektrisch betriebenen Geräten, Anlagen und Fahrzeugen bei schweizerischen Endverbraucherinnen und Endverbrauchern erfüllen. Soweit sie ihre Zielvorgabe nicht selber erfüllen, erwerben sie andere gemäss diesem Artikel erbrachte Nachweise von Massnahmen zur Effizienzsteigerung in der Schweiz.
+
+<sup>3</sup> Die Effizienzsteigerungen sind mittels standardisierter oder nicht standardisierter Massnahmen zu erreichen. Das BFE bezeichnet die einzelnen standardisierten Massnahmen und passt sie bei Bedarf an. Die nicht standardisierten Massnahmen sind dem BFE zur Zulassung vorzulegen.
+
+<sup>4</sup> Die Zielvorgabe eines Elektrizitätslieferanten entspricht einem bestimmten Anteil seines Absatzes des Vorjahres bei Endverbraucherinnen und Endverbrauchern im Inland. Soweit die Elektrizitätslieferanten das Ziel verfehlt haben, müssen sie den fehlenden Teil in den folgenden drei Jahren zusätzlich erfüllen.
+
+<sup>5</sup>
+
+Der Bundesrat regelt die Einzelheiten, insbesondere:
+
+- a. den Anteil des Absatzes der Unternehmen, der für die Zielvorgabe massgeblich ist;
+- b. die Befreiung einzelner Kategorien von Elektrizitätslieferanten von Zielvorgaben;
+- c. die Anforderungen an den Nachweis von Effizienzsteigerungen;
+- d. die Anrechenbarkeit kantonaler und kommunaler Massnahmen.
+
+<sup>6</sup> Der Bundesrat kann Ausnahmen oder Erleichterungen bei der Zielvorgabe für Elektrizitätslieferanten vorsehen, sofern diese stromintensive Unternehmen beliefern.
 
 # 9. Kapitel: Förderung
 
@@ -741,6 +911,18 @@ Der Bund kann im Bereich der Energie- und Abwärmenutzung Massnahmen unterstütz
 - b. Nutzung erneuerbarer Energien;
 - c. Nutzung der Abwärme, insbesondere von Kraftwerken, von Abfallverbrennungs-, Abwasserreinigungs-, Dienstleistungs- und von Industrieanlagen, sowie zur Verteilung der Abwärme in Nah- und Fernwärmenetzen.
 
+###### Art. 50a[^101] Impulsprogramm für den Ersatz von Wärmeerzeugungsanlagen und Massnahmen im Bereich der Energieeffizienz
+
+<sup>1</sup> Der Bund fördert im Rahmen eines Impulsprogramms mit einem Betrag von 200 Millionen Franken pro Jahr und befristet auf zehn Jahre den Ersatz fossil betriebener Heizungen und ortsfester elektrischer Widerstandsheizungen durch eine Wärmeerzeugung aus erneuerbaren Energien und Massnahmen im Bereich der Energieeffizienz.
+
+<sup>2</sup> Der Vollzug erfolgt durch die Kantone im Rahmen der bestehenden Strukturen nach Artikel 34 des CO<sub>2</sub>-Gesetzes vom 23. Dezember 2011[^102].
+
+<sup>3</sup> Die Mittel werden den Kantonen in einem Sockelbeitrag pro Einwohnerin und Einwohner ausgerichtet. Der Bundesrat kann bei der Ausrichtung der Mittel die bisherigen Anstrengungen der Kantone im Gebäudebereich berücksichtigen.
+
+<sup>4</sup> Der Bundesrat regelt die Einzelheiten, insbesondere die Höhe der Förderbeiträge unter Berücksichtigung fehlender Wärmeverteilsysteme. Er unterstützt beim Ersatz fossil betriebener Heizungen insbesondere Anlagen im mittleren und höheren Leistungsbereich und legt die minimalen Anforderungen an das Impulsprogramm fest.
+
+<sup>5</sup> Die Bundesversammlung bewilligt mit einfachem Bundesbeschluss einen zehnjährigen Verpflichtungskredit.
+
 ## 2. Abschnitt: Finanzierung
 
 ###### Art. 51 Grundsätze
@@ -752,9 +934,9 @@ Der Bund kann die Massnahmen nach den Artikeln 47, 48 und 50 entweder in der For
 - a. das Einzelprojekt von exemplarischer Bedeutung ist; oder
 - b. das Einzelprojekt Teil eines Programms des Bundes ist, mit dem die Markteinführung neuer Technologien gefördert werden soll.
 
-<sup>2</sup> Massnahmen nach den Artikeln 47, 48 und 50 können im Rahmen von Globalbeiträgen nach Artikel 34 des CO<sub>2</sub>-Gesetzes vom 23. Dezember 2011[^52] finanziert werden, sofern die dort genannten Voraussetzungen erfüllt sind.
+<sup>2</sup> Massnahmen nach den Artikeln 47, 48 und 50 können im Rahmen von Globalbeiträgen nach Artikel 34 des CO<sub>2</sub>-Gesetzes vom 23. Dezember 2011[^103] finanziert werden, sofern die dort genannten Voraussetzungen erfüllt sind.
 
-<sup>3</sup> Die Förderung nach Artikel 49 Absatz 1 richtet sich auch für Einzelprojekte nach dem Bundesgesetz vom 14. Dezember 2012[^53] über die Förderung der Forschung und der Innovation.
+<sup>3</sup> Die Förderung nach Artikel 49 Absatz 1 richtet sich auch für Einzelprojekte nach dem Bundesgesetz vom 14. Dezember 2012[^104] über die Förderung der Forschung und der Innovation.
 
 <sup>4</sup> Die Unterstützung nach Artikel 49 Absatz 2 erfolgt in der Form von Finanzhilfen nach Artikel 53.
 
@@ -776,15 +958,15 @@ Der Bund kann die Massnahmen nach den Artikeln 47, 48 und 50 entweder in der For
 
 <sup>1</sup> Finanzhilfen an Einzelprojekte werden in der Regel in Form von nicht rückzahlbaren Geldleistungen gewährt. Betriebsbeiträge werden nur ausnahmsweise gewährt. Die rückwirkende Unterstützung ist ausgeschlossen.
 
-<sup>2</sup> Die Finanzhilfen nach den Artikeln 47, 48 und 50 dürfen 40 Prozent der anrechenbaren Kosten nicht übersteigen.[^54] Ausnahmsweise können die Finanzhilfen auf 60 Prozent der anrechenbaren Kosten erhöht werden. Massgeblich für die Ausnahme sind die Qualität des Projektes, das besondere Interesse des Bundes und die finanzielle Situation der Finanzhilfeempfängerin oder des Finanzhilfeempfängers.
+<sup>2</sup> Die Finanzhilfen nach den Artikeln 47, 48 und 50 dürfen 40 Prozent der anrechenbaren Kosten nicht übersteigen.[^105] Ausnahmsweise können die Finanzhilfen auf 60 Prozent der anrechenbaren Kosten erhöht werden. Massgeblich für die Ausnahme sind die Qualität des Projektes, das besondere Interesse des Bundes und die finanzielle Situation der Finanzhilfeempfängerin oder des Finanzhilfeempfängers.
 
-<sup>2bis</sup> Die Finanzhilfen nach Artikel 49 Absatz 2 dürfen 50 Prozent der anrechenbaren Kosten nicht übersteigen. Ausnahmsweise können die Finanzhilfen für Pilotanlagen und -projekte mit niedriger Technologiereife und hohem finanziellem Risiko bis auf 70 Prozent der anrechenbaren Kosten erhöht werden. Massgebend für die Ausnahme sind das besondere Interesse des Bundes sowie das Verhältnis zwischen Kosten und Nutzen.[^55]
+<sup>2bis</sup> Die Finanzhilfen nach Artikel 49 Absatz 2 dürfen 50 Prozent der anrechenbaren Kosten nicht übersteigen. Ausnahmsweise können die Finanzhilfen für Pilotanlagen und -projekte mit niedriger Technologiereife und hohem finanziellem Risiko bis auf 70 Prozent der anrechenbaren Kosten erhöht werden. Massgebend für die Ausnahme sind das besondere Interesse des Bundes sowie das Verhältnis zwischen Kosten und Nutzen.[^106]
 
 <sup>3</sup>
 
 Als anrechenbare Kosten gelten:
 
-- a.[^56] bei den Finanzhilfen nach Artikel 49 Absatz 2: die nicht amortisierbaren Anteile der Kosten, die direkt im Zusammenhang mit der Entwicklung und Erprobung der innovativen Aspekte des Projektes stehen;
+- a.[^107] bei den Finanzhilfen nach Artikel 49 Absatz 2: die nicht amortisierbaren Anteile der Kosten, die direkt im Zusammenhang mit der Entwicklung und Erprobung der innovativen Aspekte des Projektes stehen;
 - b. bei den Finanzhilfen nach Artikel 50: die Mehrinvestitionen gegenüber den Kosten für konventionelle Techniken;
 - c. bei den übrigen Finanzhilfen: die Aufwendungen, die tatsächlich entstanden und für die effiziente Erfüllung der Aufgabe unbedingt erforderlich sind.
 
@@ -804,17 +986,17 @@ Als anrechenbare Kosten gelten:
 
 ###### Art. 55 Monitoring
 
-<sup>1</sup> Das BFE untersucht regelmässig, wie weit die Massnahmen dieses Gesetzes zur Erreichung der Richtwerte nach den Artikeln 2 und 3 beigetragen haben, und erstellt in Zusammenarbeit mit dem Staatssekretariat für Wirtschaft und weiteren Bundesstellen ein detailliertes Monitoring.
+<sup>1</sup> Das BFE untersucht regelmässig, wie weit die Massnahmen dieses Gesetzes zur Erreichung der Ziele nach den Artikeln 2 und 3 beigetragen haben, und erstellt in Zusammenarbeit mit dem Staatssekretariat für Wirtschaft und weiteren Bundesstellen ein detailliertes Monitoring.[^108]
 
 <sup>2</sup> Die Ergebnisse der Untersuchungen sind zu veröffentlichen.
 
-<sup>3</sup> Der Bundesrat beurteilt alle fünf Jahre die Auswirkungen und die Wirksamkeit der Massnahmen nach diesem Gesetz und erstattet der Bundesversammlung Bericht über die Ergebnisse sowie über den Stand der Erreichung der Richtwerte nach den Artikeln 2 und 3. Zeichnet sich ab, dass die Richtwerte nicht erreicht werden können, so beantragt er gleichzeitig die zusätzlich notwendigen Massnahmen.
+<sup>3</sup> Der Bundesrat beurteilt alle fünf Jahre die Auswirkungen und die Wirksamkeit der Massnahmen nach diesem Gesetz und erstattet der Bundesversammlung Bericht über die Ergebnisse sowie über den Stand der Erreichung der Ziele nach den Artikeln 2 und 3. Zeichnet sich ab, dass diese nicht erreicht werden können, so beantragt er die zusätzlich notwendigen Massnahmen.[^109]
 
 ###### Art. 56 Bereitstellung von Daten
 
 <sup>1</sup>
 
-Die für die Untersuchungen und das Monitoring nach Artikel 55 sowie für statistische Auswertungen benötigten Informationen und Personendaten sowie Daten juristischer Personen sind dem BFE auf Anfrage hin zu liefern durch:[^57]
+Die für die Untersuchungen und das Monitoring nach Artikel 55 sowie für statistische Auswertungen benötigten Informationen und Personendaten sowie Daten juristischer Personen sind dem BFE auf Anfrage hin zu liefern durch:[^110]
 
 - a. das Bundesamt für Umwelt (BAFU);
 - b. das Bundesamt für Verkehr;
@@ -822,7 +1004,7 @@ Die für die Untersuchungen und das Monitoring nach Artikel 55 sowie für statis
 - d. das Bundesamt für Raumentwicklung;
 - e. das Bundesamt für Zivilluftfahrt;
 - f. die ElCom;
-- g. die nationale Netzgesellschaft (Art. 18 StromVG[^58]);
+- g. die nationale Netzgesellschaft (Art. 18 StromVG[^111]);
 - h. die Vollzugsstelle;
 - i. die Unternehmen der Energieversorgung;
 - j. die Kantone und Gemeinden.
@@ -831,23 +1013,23 @@ Die für die Untersuchungen und das Monitoring nach Artikel 55 sowie für statis
 
 ###### Art. 57 Auskunftspflicht
 
-<sup>1</sup> Wer energieverbrauchende Anlagen, Fahrzeuge und Geräte herstellt, einführt, in Verkehr bringt oder betreibt, muss den Bundesbehörden die Auskünfte erteilen, die sie für die Vorbereitung, die Durchführung und die Untersuchung der Wirksamkeit der Massnahmen benötigen.
+<sup>1</sup> Wer energieverbrauchende Anlagen, Fahrzeuge und Geräte herstellt, einführt, auf dem Markt bereitstellt oder betreibt, muss den Bundesbehörden die Auskünfte erteilen, die sie für die Vorbereitung, die Durchführung und die Untersuchung der Wirksamkeit der Massnahmen benötigen.[^112]
 
 <sup>2</sup> Den Behörden sind die notwendigen Unterlagen zur Verfügung zu stellen, und es ist ihnen während der üblichen Arbeitszeit der Zutritt zu den Einrichtungen zu ermöglichen.
 
-###### Art. 58 Bearbeitungen von Personendaten und von Daten juristischer Personen[^59]
+###### Art. 58 Bearbeitungen von Personendaten und von Daten juristischer Personen[^113]
 
-<sup>1</sup> Die zuständigen Bundesbehörden und die Vollzugsstelle nach Artikel 64 können im Rahmen der Zweckbestimmung dieses Gesetzes Personendaten und Daten juristischer Personen, einschliesslich besonders schützenswerter Daten über Sanktionen und die entsprechenden Verfahren, bearbeiten.[^60]
+<sup>1</sup> Die zuständigen Bundesbehörden und die Vollzugsstelle nach Artikel 64 können im Rahmen der Zweckbestimmung dieses Gesetzes Personendaten und Daten juristischer Personen, einschliesslich besonders schützenswerter Daten über Sanktionen und die entsprechenden Verfahren, bearbeiten.[^114]
 
 <sup>2</sup> Sie können diese Daten elektronisch aufbewahren.
 
-<sup>3</sup> Der Bundesrat legt fest, welche Personendaten und Daten juristischer Personen bearbeitet werden dürfen und wie lange sie aufzubewahren sind.[^61]
+<sup>3</sup> Der Bundesrat legt fest, welche Personendaten und Daten juristischer Personen bearbeitet werden dürfen und wie lange sie aufzubewahren sind.[^115]
 
-###### Art. 59 Bekanntgabe von Personendaten und von Daten juristischer Personen[^62]
+###### Art. 59 Bekanntgabe von Personendaten und von Daten juristischer Personen[^116]
 
 <sup>1</sup>
 
-Der Bundesrat kann aus Gründen der Transparenz und der Information der Endverbraucherinnen und -verbraucher die Unternehmen der Energiewirtschaft verpflichten, Personendaten und Daten juristischer Personen in anonymisierter Form zu veröffentlichen oder den zuständigen Bundesbehörden weiterzugeben. Sie können insbesondere dazu verpflichtet werden, folgende Angaben zu veröffentlichen oder weiterzugeben:[^63]
+Der Bundesrat kann aus Gründen der Transparenz und der Information der Endverbraucherinnen und -verbraucher die Unternehmen der Energiewirtschaft verpflichten, Personendaten und Daten juristischer Personen in anonymisierter Form zu veröffentlichen oder den zuständigen Bundesbehörden weiterzugeben. Sie können insbesondere dazu verpflichtet werden, folgende Angaben zu veröffentlichen oder weiterzugeben:[^117]
 
 - a. Stromverbrauch und Wärmekonsum der Gesamtheit der Kundinnen und Kunden oder einzelner Kundengruppen;
 - b. Angebote im Bereich der erneuerbaren Energien und der sparsamen und effizienten Energienutzung;
@@ -855,7 +1037,7 @@ Der Bundesrat kann aus Gründen der Transparenz und der Information der Endverbr
 
 <sup>2</sup>
 
-Die zuständigen Bundesbehörden können die anonymisierten Daten nach Absatz 1 in geeigneter Form veröffentlichen, wenn:[^64]
+Die zuständigen Bundesbehörden können die anonymisierten Daten nach Absatz 1 in geeigneter Form veröffentlichen, wenn:[^118]
 
 - a. dies einem öffentlichen Interesse entspricht; und
 - b. die Daten weder Geschäfts- noch Fabrikationsgeheimnisse enthalten.
@@ -874,7 +1056,7 @@ Die zuständigen Bundesbehörden können die anonymisierten Daten nach Absatz 1 
 
 ###### Art. 61 Gebühren
 
-<sup>1</sup> Die Erhebung von Gebühren richtet sich nach Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^65]. Der Bundesrat sieht namentlich Gebühren vor für Dienstleistungen, die im Zusammenhang mit der Rückerstattung des Netzzuschlags nach den Artikeln 39–43 des vorliegenden Gesetzes stehen.
+<sup>1</sup> Die Erhebung von Gebühren richtet sich nach Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^119]. Der Bundesrat sieht namentlich Gebühren vor für Dienstleistungen, die im Zusammenhang mit der Rückerstattung des Netzzuschlags nach den Artikeln 39–43 des vorliegenden Gesetzes stehen.
 
 <sup>2</sup> Er kann zudem Gebühren vorsehen für Untersuchungen und Kontrollen.
 
@@ -884,7 +1066,7 @@ Die zuständigen Bundesbehörden können die anonymisierten Daten nach Absatz 1 
 
 <sup>1</sup> Das BFE trifft die Massnahmen und Verfügungen nach diesem Gesetz, soweit der Bund zuständig ist und dieses Gesetz die Zuständigkeit keiner anderen Behörde zuweist.
 
-<sup>2</sup> Das BAFU entscheidet im Einvernehmen mit dem betroffenen Kanton über die Entschädigung nach Artikel 34 in der Regel innert 6 Monaten nach Gesuchseingang.[^66]
+<sup>2</sup> Das BAFU entscheidet im Einvernehmen mit dem betroffenen Kanton über die Entschädigung nach Artikel 34 in der Regel innert 6 Monaten nach Gesuchseingang.[^120]
 
 <sup>3</sup> Die ElCom entscheidet, vorbehältlich Absatz 4, bei Streitigkeiten aufgrund der Artikel 15, 16–18 und 73 Absätze 4 und 5.
 
@@ -916,7 +1098,7 @@ Für den Vollzug in den folgenden Bereichen ist die Vollzugsstelle gemäss Artik
 
 <sup>1</sup> Die Vollzugsstelle ist eine Tochtergesellschaft der nationalen Netzgesellschaft, an der diese sämtliche Anteile hält. Sie hat die Rechtsform einer privatrechtlichen Aktiengesellschaft mit Sitz in der Schweiz, eine eigene Firma und schlanke Strukturen.
 
-<sup>2</sup> Die Mitglieder von Verwaltungsrat und Geschäftsleitung müssen von der Elektrizitätswirtschaft unabhängig sein, dürfen aber, wenn sie dieses Unabhängigkeitserfordernis erfüllen, auch für die nationale Netzgesellschaft tätig sein. Die Vollzugsstelle darf keine Anteile an anderen Gesellschaften halten und richtet keine Dividenden und vergleichbare geldwerte Leistungen an die nationale Netzgesellschaft aus. Sie darf diese und deren Aktionärinnen und Aktionäre bei ihrer Vollzugstätigkeit gegenüber anderen Gesuchstellerinnen und Gesuchstellern nicht bevorzugt behandeln.
+<sup>2</sup> Die Mitglieder von Verwaltungsrat und Geschäftsleitung müssen von der Energiewirtschaft unabhängig sein, dürfen aber, wenn sie dieses Unabhängigkeitserfordernis erfüllen, auch für die nationale Netzgesellschaft tätig sein.[^121] Die Vollzugsstelle darf keine Anteile an anderen Gesellschaften halten und richtet keine Dividenden und vergleichbare geldwerte Leistungen an die nationale Netzgesellschaft aus. Sie darf diese und deren Aktionärinnen und Aktionäre bei ihrer Vollzugstätigkeit gegenüber anderen Gesuchstellerinnen und Gesuchstellern nicht bevorzugt behandeln.
 
 <sup>3</sup> Das BFE genehmigt die Statuten der Vollzugsstelle und übt die Aufsicht über diese aus. Es genehmigt ausserdem das Budget und die Abrechnung über die Vollzugsausgaben.
 
@@ -976,7 +1158,7 @@ Alle Personen, die mit dem Vollzug dieses Gesetzes betraut sind, unterliegen dem
 
 <sup>1</sup> Für das Erstellen von Anlagen, die der Gewinnung von Geothermie und Kohlenwasserstoffen, der Speicherung von Energie oder der Nutzung und Verteilung von Abwärme dienen und im öffentlichen Interesse liegen, können die Kantone enteignen oder dieses Recht an Dritte übertragen.
 
-<sup>2</sup> Die Kantone können in ihren Vorschriften das Bundesgesetz vom 20. Juni 1930[^67] über die Enteignung für anwendbar erklären. …[^68]
+<sup>2</sup> Die Kantone können in ihren Vorschriften das Bundesgesetz vom 20. Juni 1930[^122] über die Enteignung für anwendbar erklären. …[^123]
 
 <sup>3</sup> Für Anlagen nach Absatz 1, die auf dem Gebiet mehrerer Kantone liegen, kann das Enteignungsrecht nach dem Bundesgesetz vom 20. Juni 1930 über die Enteignung beansprucht werden.
 
@@ -989,7 +1171,7 @@ Alle Personen, die mit dem Vollzug dieses Gesetzes betraut sind, unterliegen dem
 Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
 
 - a. Vorschriften über den Herkunftsnachweis, die Elektrizitätsbuchhaltung und die Kennzeichnung von Elektrizität verletzt (Art. 9);
-- b.[^69] im Rahmen des Einspeisevergütungssystems (Art. 19) oder der Investitionsbeiträge (Art. 25–27*b*) unrichtige oder unvollständige Angaben macht;
+- b.[^124] im Rahmen des Einspeisevergütungssystems (Art. 19) oder der Investitionsbeiträge (Art. 25–27*b*) unrichtige oder unvollständige Angaben macht;
 - c. im Zusammenhang mit der Marktprämie für Elektrizität aus Grosswasserkraftanlagen (Art. 30 und 31) unrichtige oder unvollständige Angaben macht;
 - d. im Rahmen der Erhebung des Netzzuschlags (Art. 35) oder der Rückerstattung des Netzzuschlags (Art. 39–43) oder im Zusammenhang mit der für die Rückerstattung des Netzzuschlags abgeschlossenen Zielvereinbarung (Art. 40 Bst. a und 41) unrichtige oder unvollständige Angaben macht;
 - e. Vorschriften über serienmässig hergestellte Anlagen, Fahrzeuge und Geräte verletzt (Art. 44);
@@ -1000,27 +1182,27 @@ Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
 
 ###### Art. 71 Verfolgung und Beurteilung
 
-<sup>1</sup> Die Verfolgung und Beurteilung von Widerhandlungen gegen dieses Gesetz richtet sich nach dem Bundesgesetz vom 22. März 1974[^70] über das Verwaltungsstrafrecht (VStrR). Zuständige Behörde ist das BFE.
+<sup>1</sup> Die Verfolgung und Beurteilung von Widerhandlungen gegen dieses Gesetz richtet sich nach dem Bundesgesetz vom 22. März 1974[^125] über das Verwaltungsstrafrecht (VStrR). Zuständige Behörde ist das BFE.
 
 <sup>2</sup> Fällt eine Busse von höchstens 20 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.
 
 # 14. Kapitel: Schlussbestimmungen
 
-###### Art. 71a[^71] Übergangsbestimmungen zur Änderung vom 30. September 2022 (Produktion von zusätzlicher Elektrizität aus Photovoltaik-Grossanlagen)
+###### Art. 71a[^126] Übergangsbestimmungen zur Änderung vom 30. September 2022 (Produktion von zusätzlicher Elektrizität aus Photovoltaik-Grossanlagen)
 
 <sup>1</sup>
 
 Bis die Erstellung von Photovoltaik-Grossanlagen nach Absatz 2 schweizweit eine jährliche Gesamtproduktion von maximal 2 TWh erlaubt, gilt für solche Anlagen, sowie für ihre Anschlussleitungen, dass:
 
 - a. ihr Bedarf ausgewiesen ist;
-- b. sie von nationalem Interesse und standortgebunden sind; bei Anlagen in Objekten nach Artikel 5 NHG[^72] bleibt bei einer Abweichung von der ungeschmälerten Erhaltung die Pflicht zur grösstmöglichen Schonung unter Einbezug von Wiederherstellungs- oder Ersatzmassnahmen bestehen;
+- b. sie von nationalem Interesse und standortgebunden sind; bei Anlagen in Objekten nach Artikel 5 NHG[^127] bleibt bei einer Abweichung von der ungeschmälerten Erhaltung die Pflicht zur grösstmöglichen Schonung unter Einbezug von Wiederherstellungs- oder Ersatzmassnahmen bestehen;
 - c. für sie keine Planungspflicht besteht;
 - d. das Interesse an ihrer Realisierung anderen nationalen, regionalen und lokalen Interessen grundsätzlich vorgeht;
 - e.
   sie ausgeschlossen sind in:
   - 1. Mooren und Moorlandschaften nach Artikel 78 Absatz 5 der Bundesverfassung,
   - 2. Biotopen von nationaler Bedeutung nach Artikel 18*a* NHG, und
-  - 3. Wasser- und Zugvogelreservaten nach Artikel 11 des Jagdgesetzes vom 20. Juni 1986[^73].
+  - 3. Wasser- und Zugvogelreservaten nach Artikel 11 des Jagdgesetzes vom 20. Juni 1986[^128].
 
 <sup>2</sup>
 
@@ -1037,7 +1219,7 @@ Die Photovoltaik-Grossanlagen müssen folgende Voraussetzungen erfüllen:
 
 <sup>6</sup> Dieser Artikel bleibt auf Gesuche, die bis am 31. Dezember 2025 öffentlich aufgelegt werden, sowie bei allfälligen Beschwerdeverfahren anwendbar.
 
-###### Art. 71b[^74] Übergangsbestimmungen zur Änderung vom 30. September 2022 (Produktion von zusätzlicher Elektrizität aus Speicherwasserkraftwerken)
+###### Art. 71b[^129] Übergangsbestimmungen zur Änderung vom 30. September 2022 (Produktion von zusätzlicher Elektrizität aus Speicherwasserkraftwerken)
 
 <sup>1</sup>
 
@@ -1051,14 +1233,14 @@ Für die Erweiterung des Speicherwasserkraftwerks nach Absatz 2 gilt, dass:
 
 <sup>3</sup> Dieser Artikel bleibt auf Gesuche, die bis am 31. Dezember 2025 öffentlich aufgelegt werden, sowie bei allfälligen Beschwerdeverfahren anwendbar.
 
-###### Art. 71c[^75] Übergangsbestimmungen vom 16. Juni 2023 (Produktion von zusätzlicher Elektrizität aus Windenergieanlagen)
+###### Art. 71c[^130] Übergangsbestimmungen vom 16. Juni 2023 (Produktion von zusätzlicher Elektrizität aus Windenergieanlagen)
 
 <sup>1</sup>
 
 Für Windenergieanlagen von nationalem Interesse, die über einen rechtskräftigen Nutzungsplan verfügen, der von der Gemeinde beschlossen wurde, gilt bis zu einer schweizweit zusätzlich installierten Leistung solcher Anlagen von 600 MW im Vergleich zum Jahr 2021:
 
 - a. der Kanton ist zuständig für die Erteilung der Baubewilligung und der damit notwendigerweise zusammenhängenden in der Kompetenz der Kantone liegenden Bewilligungen;
-- b. gegen Entscheide über die Baubewilligung und die anderen Bewilligungen nach Buchstabe a ist nur die Beschwerde an das obere kantonale Gericht nach Artikel 86 Absatz 2 des Bundesgerichtsgesetzes vom 17. Juni 2005[^76] zulässig;
+- b. gegen Entscheide über die Baubewilligung und die anderen Bewilligungen nach Buchstabe a ist nur die Beschwerde an das obere kantonale Gericht nach Artikel 86 Absatz 2 des Bundesgerichtsgesetzes vom 17. Juni 2005[^131] zulässig;
 - c. gegen diese Entscheide ist die Beschwerde an das Bundesgericht nur zulässig, wenn sich eine Rechtsfrage von grundsätzlicher Bedeutung stellt;
 - d. die Rechtsmittelinstanzen entscheiden so weit möglich in der Sache selbst und innert angemessener Frist.
 
@@ -1075,7 +1257,7 @@ Diese Regeln kommen auch bei einem rechtskräftigen Nutzungsplan, der vom Kanton
 
 ###### Art. 72 Übergangsbestimmungen zum Einspeisevergütungssystem und zum Netzzuschlag
 
-<sup>1</sup> Betreibern von Anlagen, die beim Inkrafttreten dieses Gesetzes bereits eine Vergütung nach bisherigem Recht (Art. 7*a* Energiegesetz vom 26. Juni 1998[^77]) erhalten, steht diese weiterhin zu. Für den laufenden Betrieb gilt das neue Recht; der Bundesrat kann abweichende Regelungen vorsehen, soweit dies aufgrund von schützenswerten Interessen der Betreiber angezeigt ist.
+<sup>1</sup> Betreibern von Anlagen, die beim Inkrafttreten dieses Gesetzes bereits eine Vergütung nach bisherigem Recht (Art. 7*a* Energiegesetz vom 26. Juni 1998[^132]) erhalten, steht diese weiterhin zu. Für den laufenden Betrieb gilt das neue Recht; der Bundesrat kann abweichende Regelungen vorsehen, soweit dies aufgrund von schützenswerten Interessen der Betreiber angezeigt ist.
 
 <sup>2</sup>
 
@@ -1099,13 +1281,13 @@ Für Betreiber, denen die Vergütung vor dem Inkrafttreten dieses Gesetzes zuges
 
 ###### Art. 73 Übergangsbestimmungen zu anderen Netzzuschlags-Verwendungen
 
-<sup>1 und 2</sup> …[^78]
+<sup>1</sup> und<sup>2</sup> …[^133]
 
 <sup>3</sup> Wer zwischen dem 1. August 2013 und dem Inkrafttreten dieses Gesetzes einen verbindlichen Grundsatzbescheid betreffend Gewährung einer Bürgschaft zur Risikoabsicherung von Geothermie-Anlagen in der Höhe von 50 Prozent der Investitionskosten erhalten hat, kann beim BFE bis sechs Monate nach Inkrafttreten dieses Gesetzes eine Neubeurteilung des Grundsatzbescheids nach neuem Recht beantragen. Es besteht kein Rechtsanspruch auf Erhöhung der Garantie.
 
 <sup>4</sup>
 
-Für bestehende Verträge zwischen Netzbetreibern und unabhängigen Produzenten für die Abnahme von Elektrizität aus Anlagen, die erneuerbare Energien nutzen (Mehrkostenfinanzierung), gelten die Anschlussbedingungen nach Artikel 7 des bisherigen Rechts in der Fassung vom 26. Juni 1998[^79]:
+Für bestehende Verträge zwischen Netzbetreibern und unabhängigen Produzenten für die Abnahme von Elektrizität aus Anlagen, die erneuerbare Energien nutzen (Mehrkostenfinanzierung), gelten die Anschlussbedingungen nach Artikel 7 des bisherigen Rechts in der Fassung vom 26. Juni 1998[^134]:
 
 - a. für Wasserkraftanlagen bis zum 31. Dezember 2035;
 - b. für alle übrigen Anlagen bis zum 31. Dezember 2025.
@@ -1128,17 +1310,21 @@ Für bestehende Verträge zwischen Netzbetreibern und unabhängigen Produzenten 
 
 Für Endverbraucherinnen und Endverbraucher, die eine Zielvereinbarung nach bisherigem Recht eingegangen sind, entfällt für die Rückerstattungsperioden nach Inkrafttreten dieses Gesetzes die Pflicht zur Einsetzung von mindestens 20 Prozent des Rückerstattungsbetrages für Energieeffizienzmassnahmen.
 
-###### Art. 75a[^80] Übergangsbestimmungen zu den Investitionsbeiträgen sowie den Geothermie-Erkundungsbeiträgen und -garantien
+###### Art. 75a[^135] Übergangsbestimmungen zu den Investitionsbeiträgen sowie den Geothermie-Erkundungsbeiträgen und -garantien
 
-<sup>1</sup> Wurde dem Betreiber einer Photovoltaikanlage die Einmalvergütung oder dem Betreiber einer Wasserkraft- oder Biomasseanlage der Investitionsbeitrag vor dem Inkrafttreten der Änderung vom 1. Oktober 2021 dem Grundsatz nach zugesichert, so steht ihm diese weiterhin zu. Es gelten die Bestimmungen des 5. Kapitels des bisherigen Rechts in der Fassung vom 30. September 2016[^81].
+<sup>1</sup> Wurde dem Betreiber einer Photovoltaikanlage die Einmalvergütung oder dem Betreiber einer Wasserkraft- oder Biomasseanlage der Investitionsbeitrag vor dem Inkrafttreten der Änderung vom 1. Oktober 2021 dem Grundsatz nach zugesichert, so steht ihm diese weiterhin zu. Es gelten die Bestimmungen des 5. Kapitels des bisherigen Rechts in der Fassung vom 30. September 2016[^136].
 
 <sup>2</sup> Die bis zum letzten Stichtag vor Inkrafttreten der Änderung vom 1. Oktober 2021 eingereichten vollständigen Gesuche um Investitionsbeiträge für Wasserkraftanlagen mit einer Leistung von mehr als 10 MW werden nach den Bestimmungen des 5. Kapitels des bisherigen Rechts in der Fassung vom 30. September 2016 beurteilt.
 
 <sup>3</sup> Wer vor Inkrafttreten der Änderung vom 1. Oktober 2021 ein Gesuch für einen Geothermie-Erkundungsbeitrag oder für eine Geothermie-Garantie nach Artikel 33 des bisherigen Rechts in der Fassung vom 30. September 2016 eingereicht oder bereits einen entsprechenden Vertrag abgeschlossen hat, kann beim BFE bis sechs Monate nach Inkrafttreten dieser Änderung anstelle des Geothermie-Erkundungsbeitrags oder der Geothermie-Garantie einen Investitionsbeitrag nach Artikel 27*b* Absatz 1 Buchstabe b beantragen.
 
-###### Art. 75b[^82] Übergangsbestimmung zur Änderung vom 30. September 2022 (Pflicht zur Nutzung der Sonnenenergie bei Gebäuden)
+###### Art. 75b[^137] Übergangsbestimmung zur Änderung vom 30. September 2022 (Pflicht zur Nutzung der Sonnenenergie bei Gebäuden)
 
 Die Kantone erlassen die Ausnahmebestimmungen gemäss Artikel 45*a* Absatz 2 bis zum 1. Januar 2023. Gesuche, die vor diesem Zeitpunkt eingereicht werden, unterstehen der Pflicht gemäss Artikel 45*a* Absatz 1 nicht.
+
+###### Art. 75c[^138] Übergangsbestimmung zu Artikel 46b
+
+Der Bundesrat regelt die Anrechenbarkeit kantonaler und kommunaler Massnahmen, die vor Inkrafttreten der Änderung vom 29. September 2023 umgesetzt worden sind.
 
 ###### Art. 76 Aufhebung und Änderung anderer Erlasse
 
@@ -1150,7 +1336,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2018[^83]
+Datum des Inkrafttretens: 1. Januar 2018[^139]
 
 Anhang
 
@@ -1160,96 +1346,152 @@ Anhang
 
 I
 
-Das Energiegesetz vom 26. Juni 1998[^84] wird aufgehoben.
+Das Energiegesetz vom 26. Juni 1998[^140] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^85]
+…[^141]
 
 [^1]: SR 101
 [^2]: BBl 2013 7561
-[^3]: SR 700
-[^4]: SR 451
-[^5]: SR 922.0
-[^6]: SR 451
-[^7]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^8]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^9]: SR 734.7
-[^10]: SR 734.7
-[^11]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
-[^12]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^13]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^14]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^15]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^16]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^17]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^18]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^19]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^20]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^21]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^22]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^23]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^24]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^25]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^3]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^4]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^5]: Eingefügt durch Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^6]: SR 814.20
+[^7]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^8]: SR 700
+[^9]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^10]: Eingefügt durch Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^11]: Eingefügt durch Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^12]: SR 451
+[^13]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^14]: SR 922.0
+[^15]: SR 814.20
+[^16]: Eingefügt durch Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^17]: Fassung des zweiten Satzes gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^18]: Eingefügt durch Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^19]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^20]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^21]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^22]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^23]: Aufgehoben durch Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, mit Wirkung seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^24]: Eingefügt durch Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^25]: SR 451
 [^26]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^27]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^28]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^29]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^30]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^31]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^32]: Aufgehoben durch Ziff. I des BG vom 1. Okt. 2021, mit Wirkung seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^33]: SR 734.7
-[^34]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^35]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^36]: SR 814.20
-[^37]: SR 923.0
+[^27]: Fassung des vierten Satzes gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^28]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^29]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^30]: SR 734.7
+[^31]: Fassung des dritten Satzes gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^32]: Fassung des zweiten Satzes gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^33]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^34]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^35]: Eingefügt durch Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^36]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+[^37]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
 [^38]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^39]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2022 (Dringliche Massnahmen zur kurzfristigen Bereitstellung einer sicheren Stromversorgung im Winter), in Kraft vom 1. Okt. 2022 bis zum 31. Dez. 2025 (AS 2022 543; BBl 2022 1536, 1540).
-[^40]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^41]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^42]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^43]: SR 611.0
-[^44]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^39]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^40]: Eingefügt durch Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^41]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^42]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^43]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^44]: Eingefügt durch Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
 [^45]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^46]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^47]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^46]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^47]: Eingefügt durch Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
 [^48]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^49]: SR 933.0
-[^50]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2022 (Dringliche Massnahmen zur kurzfristigen Bereitstellung einer sicheren Stromversorgung im Winter), in Kraft vom 1. Okt. 2022 bis zum 31. Dez. 2025 (AS 2022 543; BBl 2022 1536, 1540).
-[^51]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2022 (Dringliche Massnahmen zur kurzfristigen Bereitstellung einer sicheren Stromversorgung im Winter), in Kraft vom 1. Okt. 2022 bis zum 31. Dez. 2025 (AS 2022 543; BBl 2022 1536, 1540).
-[^52]: SR 641.71
-[^53]: SR 420.1
-[^54]: Fassung gemäss Anhang des BG vom 30. Sept. 2022 über die Ziele im Klimaschutz, die Innovation und die Stärkung der Energiesicherheit, in Kraft seit 1. Jan. 2024 (AS 2023 655; BBl 2022 1536, 1540).
-[^55]: Eingefügt durch Anhang des BG vom 30. Sept. 2022 über die Ziele im Klimaschutz, die Innovation und die Stärkung der Energiesicherheit, in Kraft seit 1. Jan. 2024 (AS 2023 655; BBl 2022 1536, 1540).
-[^56]: Fassung gemäss Anhang des BG vom 30. Sept. 2022 über die Ziele im Klimaschutz, die Innovation und die Stärkung der Energiesicherheit, in Kraft seit 1. Jan. 2024 (AS 2023 655; BBl 2022 1536, 1540).
-[^57]: Fassung gemäss Anhang 1 Ziff. II 56 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^58]: SR 734.7
-[^59]: Fassung gemäss Anhang 1 Ziff. II 56 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^60]: Fassung gemäss Anhang 1 Ziff. II 56 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^61]: Fassung gemäss Anhang 1 Ziff. II 56 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^62]: Fassung gemäss Anhang 1 Ziff. II 56 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^63]: Fassung gemäss Anhang 1 Ziff. II 56 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^64]: Fassung gemäss Anhang 1 Ziff. II 56 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^65]: SR 172.010
-[^66]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^67]: SR 711
-[^68]: Aufgehoben durch Anhang Ziff. 10 des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
-[^69]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^70]: SR 313.0
+[^49]: Eingefügt durch Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^50]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^51]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^52]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^53]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^54]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^55]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^56]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^57]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^58]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^59]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^60]: Eingefügt durch Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^61]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^62]: Aufgehoben durch Ziff. I des BG vom 1. Okt. 2021, mit Wirkung seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^63]: SR 734.7
+[^64]: Eingefügt durch Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^65]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^66]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^67]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^68]: SR 814.20
+[^69]: SR 923.0
+[^70]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
 [^71]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2022 (Dringliche Massnahmen zur kurzfristigen Bereitstellung einer sicheren Stromversorgung im Winter), in Kraft vom 1. Okt. 2022 bis zum 31. Dez. 2025 (AS 2022 543; BBl 2022 1536, 1540).
-[^72]: SR 451
-[^73]: SR 922.0
-[^74]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2022 (Dringliche Massnahmen zur kurzfristigen Bereitstellung einer sicheren Stromversorgung im Winter), in Kraft vom 1. Okt. 2022 bis zum 31. Dez. 2025 (AS 2022 543; BBl 2022 1536, 1540).
-[^75]: Eingefügt durch Ziff. I 1 des BG vom 16. Juni 2023 über die Beschleunigung der Bewilligungsverfahren für Windenergieanlagen, in Kraft seit 1. Febr. 2024 (AS 2023 804; BBl 2023 344, 588).
-[^76]: SR 173.110
-[^77]: AS 2007 3425
-[^78]: Aufgehoben durch Ziff. I des BG vom 1. Okt. 2021, mit Wirkung seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^79]: AS 1999 197
-[^80]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^81]: AS 2017 6839
-[^82]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2022 (Dringliche Massnahmen zur kurzfristigen Bereitstellung einer sicheren Stromversorgung im Winter), in Kraft vom 1. Okt. 2022 bis zum 31. Dez. 2025 (AS 2022 543, dort Art. 75a; BBl 2022 1536, 1540).
-[^83]: BRB vom 1. Nov. 2017
-[^84]: [AS 1999 197; 2004 4719 Anhang Ziff. II 6; 2006 2197 Anhang Ziff. 69; 2007 3425 Anhang Ziff. 2; 2010 4285 Ziff. II 2, 5061 Ziff. I 2, 5065; 2012 3231; 2013 4505; 2014 899 Ziff. II]
-[^85]: Die Änderungen können unter AS 2017 6839 konsultiert werden.
+[^72]: Eingefügt durch Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^73]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^74]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^75]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^76]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^77]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^78]: SR 611.0
+[^79]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^80]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^81]: Eingefügt durch Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^82]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^83]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^84]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^85]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^86]: Eingefügt durch Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^87]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^88]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021 (AS 2022 729; BBl 2021 1314, 1316). Aufgehoben durch Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, mit Wirkung seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^89]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^90]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^91]: Fassung des zweiten Satzes gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^92]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^93]: SR 933.0
+[^94]: Eingefügt durch Ziff. II 2 des BG vom 15. März 2024, in Kraft seit 1. Jan. 2025 (AS 2024 648; BBl 2023 13, 437).
+[^95]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^96]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2022 (Dringliche Massnahmen zur kurzfristigen Bereitstellung einer sicheren Stromversorgung im Winter) (AS 2022 543; BBl 2022 1536, 1540). Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^97]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2022 (Dringliche Massnahmen zur kurzfristigen Bereitstellung einer sicheren Stromversorgung im Winter) (AS 2022 543; BBl 2022 1536, 1540). Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^98]: Eingefügt durch Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^99]: Eingefügt durch Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^100]: SR 734.7
+[^101]: Eingefügt durch Anhang des BG vom 30. Sept. 2022 über die Ziele im Klimaschutz, die Innovation und die Stärkung der Energiesicherheit, in Kraft seit 1. Jan. 2025 (AS 2023 655; 2024 771; BBl 2022 1536, 1540).
+[^102]: SR 641.71
+[^103]: SR 641.71
+[^104]: SR 420.1
+[^105]: Fassung gemäss Anhang des BG vom 30. Sept. 2022 über die Ziele im Klimaschutz, die Innovation und die Stärkung der Energiesicherheit, in Kraft seit 1. Jan. 2024 (AS 2023 655; BBl 2022 1536, 1540).
+[^106]: Eingefügt durch Anhang des BG vom 30. Sept. 2022 über die Ziele im Klimaschutz, die Innovation und die Stärkung der Energiesicherheit, in Kraft seit 1. Jan. 2024 (AS 2023 655; BBl 2022 1536, 1540).
+[^107]: Fassung gemäss Anhang des BG vom 30. Sept. 2022 über die Ziele im Klimaschutz, die Innovation und die Stärkung der Energiesicherheit, in Kraft seit 1. Jan. 2024 (AS 2023 655; BBl 2022 1536, 1540).
+[^108]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^109]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^110]: Fassung gemäss Anhang 1 Ziff. II 56 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^111]: SR 734.7
+[^112]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^113]: Fassung gemäss Anhang 1 Ziff. II 56 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^114]: Fassung gemäss Anhang 1 Ziff. II 56 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^115]: Fassung gemäss Anhang 1 Ziff. II 56 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^116]: Fassung gemäss Anhang 1 Ziff. II 56 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^117]: Fassung gemäss Anhang 1 Ziff. II 56 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^118]: Fassung gemäss Anhang 1 Ziff. II 56 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^119]: SR 172.010
+[^120]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^121]: Fassung gemäss Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^122]: SR 711
+[^123]: Aufgehoben durch Anhang Ziff. 10 des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^124]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^125]: SR 313.0
+[^126]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2022 (Dringliche Massnahmen zur kurzfristigen Bereitstellung einer sicheren Stromversorgung im Winter), in Kraft vom 1. Okt. 2022 bis zum 31. Dez. 2025 (AS 2022 543; BBl 2022 1536, 1540).
+[^127]: SR 451
+[^128]: SR 922.0
+[^129]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2022 (Dringliche Massnahmen zur kurzfristigen Bereitstellung einer sicheren Stromversorgung im Winter), in Kraft vom 1. Okt. 2022 bis zum 31. Dez. 2025 (AS 2022 543; BBl 2022 1536, 1540).
+[^130]: Eingefügt durch Ziff. I 1 des BG vom 16. Juni 2023 über die Beschleunigung der Bewilligungsverfahren für Windenergieanlagen, in Kraft seit 1. Febr. 2024 (AS 2023 804; BBl 2023 344, 588).
+[^131]: SR 173.110
+[^132]: AS 2007 3425
+[^133]: Aufgehoben durch Ziff. I des BG vom 1. Okt. 2021, mit Wirkung seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^134]: AS 1999 197
+[^135]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^136]: AS 2017 6839
+[^137]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2022 (Dringliche Massnahmen zur kurzfristigen Bereitstellung einer sicheren Stromversorgung im Winter), in Kraft vom 1. Okt. 2022 bis zum 31. Dez. 2025 (AS 2022 543, dort Art. 75a; BBl 2022 1536, 1540).
+[^138]: Eingefügt durch Ziff. I 1 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^139]: BRB vom 1. Nov. 2017
+[^140]: [AS 1999 197; 2004 4719 Anhang Ziff. II 6; 2006 2197 Anhang Ziff. 69; 2007 3425 Anhang Ziff. 2; 2010 4285 Ziff. II 2, 5061 Ziff. I 2, 5065; 2012 3231; 2013 4505; 2014 899 Ziff. II]
+[^141]: Die Änderungen können unter AS 2017 6839 konsultiert werden.
