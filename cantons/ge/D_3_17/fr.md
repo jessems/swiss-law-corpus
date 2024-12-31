@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/235877/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249895/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 1er janvier 2025
 
 Loi de procédure fiscale
 (LPFisc)
@@ -53,7 +53,7 @@ Autorités de surveillance et d’exécution
 Art. 4
 Département et autorités subordonnées
 1 Toutes les opérations qui incombent au département des finances, des ressources humaines et des affaires
-extérieures(42) (ci-après : département), en vertu de la législation fiscale, sont assurées, sous la direction du
+extérieures(43) (ci-après : département), en vertu de la législation fiscale, sont assurées, sous la direction du
 conseiller d’Etat chargé du département, par l’administration fiscale cantonale et sous la signature de son
 directeur ou d’un remplaçant autorisé.
 2 Le département détermine la forme et le contenu des formulaires à employer, conformément à l’article 71,
@@ -78,7 +78,7 @@ rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 
 le Tribunal administratif de première instance(21).
 2 La chambre administrative de la Cour de justice (21) est l'autorité de seconde instance compétente pour
-connaître des recours contre les décisions du Tribunal administratif de première instance (21).
+connaître des recours contre les décisions du Tribunal administratif de première instance(21).
 Art. 8
 Autorité en matière d’inventaire au décès
 L’inventaire est établi et les scellés apposés par l’autorité compétente mentionnée à l’article 8 du règlement
@@ -136,33 +136,33 @@ Art. 12(2)
 
 Exceptions au secret fiscal
 En faveur des autorités cantonales
-1 Le département est autorisé à communiquer les renseignements nécessaires à l'application de la loi sur les
-bourses et prêts d'études, du 17 décembre 2009; de la loi sur la formation continue des adultes, du 18 mai
-2000; de la loi d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997; de la loi générale sur le
+1 Le département est autorisé à communiquer les renseignements nécessaires à l’application de la loi sur les
+bourses et prêts d’études, du 17 décembre 2009; de la loi sur la formation continue des adultes, du 18 mai
+2000; de la loi d’application de la loi fédérale sur l’assurance-maladie, du 29 mai 1997; de la loi générale sur le
 logement et la protection des locataires, du 4 décembre 1977 (chapitre III); de la loi générale sur les
-contributions publiques, du 9 novembre 1887; de la loi d'application du code civil suisse et d’autres lois fédérales
-en matière civile, du 11 octobre 2012; de la loi sur la statistique publique cantonale, du 24 janvier 2014 (29); du
-règlement d'application de diverses dispositions fiscales fédérales, du 30 décembre 1958; de la présente loi;
-de la loi sur l'insertion et l'aide sociale individuelle, du 22 mars 2007; de la loi sur les allocations familiales, du
-1er mars 1996; de la loi sur l’administration des communes, du 13 avril 1984(34); de la loi sur le service de l'emploi
-et la location de services, du 18 septembre 1992; de la loi sur les prestations fédérales complémentaires à
+contributions publiques, du 9 novembre 1887; de la loi d’application du code civil suisse et d’autres lois fédérales
+en matière civile, du 11 octobre 2012; de la loi sur la statistique publique cantonale, du 24 janvier 2014; du
+règlement d’application de diverses dispositions fiscales fédérales, du 30 décembre 1958; de la présente loi;
+de la loi sur l’aide sociale et la lutte contre la précarité, du 23 juin 2023; de la loi sur les allocations familiales,
+du 1er mars 1996; de la loi sur l’administration des communes, du 13 avril 1984; de la loi sur le service de
+l’emploi et la location de services, du 18 septembre 1992; de la loi sur les prestations fédérales complémentaires
 Source SILGENEVE PUBLIC, 2
 
 rsGE D 3 17: Loi de procédure fiscale (LPFisc)
-l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 14 octobre 1965; de la loi sur les prestations
-complémentaires cantonales, du 25 octobre 1968; de la loi relative à l'office cantonal des assurances sociales,
+à l’assurance-vieillesse et survivants et à l’assurance-invalidité, du 14 octobre 1965; de la loi sur les prestations
+complémentaires cantonales, du 25 octobre 1968; de la loi relative à l’office cantonal des assurances sociales,
 du 20 septembre 2002; de la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses ordonnances
-d'exécution; de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'avance et le recouvrement des pensions
-alimentaires, du 22 avril 1977; du règlement sur l'assistance juridique et l'indemnisation des conseils juridiques
-et défenseurs d'office en matière civile, administrative et pénale, du 28 juillet 2010; de la loi sur l’organisation
-du réseau de soins en vue du maintien à domicile, du 28 janvier 2021(39); de la loi sur le revenu déterminant
-unifié, du 19 mai 2005(31); de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir,
-du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006; de la loi fédérale sur l'harmonisation
-des registres des habitants et d'autres registres officiels de personnes, du 23 juin 2006, respectivement :(27)
+d’exécution; de la loi sur l’énergie, du 18 septembre 1986; de la loi sur l’avance et le recouvrement des pensions
+alimentaires, du 22 avril 1977; du règlement sur l’assistance juridique et l’indemnisation des conseils juridiques
+et défenseurs d’office en matière civile, administrative et pénale, du 28 juillet 2010; de la loi sur l’organisation
+du réseau de soins en vue du maintien à domicile, du 28 janvier 2021; de la loi sur le revenu déterminant unifié,
+du 19 mai 2005; de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin
+2005, et son ordonnance d’application, du 6 septembre 2006; de la loi fédérale sur l’harmonisation des registres
+des habitants et d’autres registres officiels de personnes, du 23 juin 2006, respectivement :(42)
 a) au personnel du service des bourses et prêts d'études;(16)
 b) au personnel du service de l’assurance-maladie;
 c) à la commission des allocations spéciales, à la chambre des assurances sociales et à la chambre
-administrative de la Cour de justice pour l'instruction des cas dont ils sont saisis;(20)
+administrative de la Cour de justice pour l'instruction des cas dont ils sont saisis; (20)
 d) au personnel du service du logement et du service de la surtaxe chargé du contrôle des conditions relatives
 aux locataires et de la perception des surtaxes;
 e)(41)
@@ -171,8 +171,8 @@ g) au personnel de l’office cantonal de la statistique chargé de l’élabora
 matière fiscale et en matière de revenus;(29)
 h) au Tribunal administratif de première instance(21) pour l'instruction des cas en matière fiscale dont il est
 saisi;(12)
-i) au personnel de l'Hospice général chargé de l'application de la loi sur l’insertion et l'aide sociale individuelle,
-du 22 mars 2007;(22)
+i) au personnel de l’Hospice général chargé de l’application de la loi sur l’aide sociale et la lutte contre la
+précarité, du 23 juin 2023;(42)
 j) au personnel des caisses d’allocations familiales;
 k) aux magistrats communaux qui ont accès au rôle des contribuables et sont informés sur demande du
 montant des centimes additionnels communaux dus par chaque contribuable de leur commune pour une
@@ -201,7 +201,7 @@ v) au personnel de l’office cantonal de la population et des migrations.(31)
 En cas de poursuite pénale
 3 Le département fournit au Ministère public (21) tous les renseignements utiles à la constatation d’infractions et à
 la recherche de leurs auteurs dans le cadre d’une poursuite pénale.
-4 Les demandes de renseignements sont adressées par écrit au département.(14) Elles précisent la nature des
+4 Les demandes de renseignements sont adressées par écrit au département. (14) Elles précisent la nature des
 renseignements demandés.
 5 Tout document qui s’avère inutile est restitué immédiatement au département.
 En faveur de tiers
@@ -437,7 +437,7 @@ a) les comptes annuels signés (bilan, compte de résultats et, le cas échéant
 concernée; ou
 b) en cas de tenue d’une comptabilité simplifiée en vertu de l’article 957, alinéa 2, du code des obligations :
 un relevé des recettes et des dépenses, de l’état de la fortune ainsi que des prélèvements et apports privés
-concernant la période fiscale.(43)
+concernant la période fiscale.(44)
 3 Pour la taxation de l’impôt sur le bénéfice, les sociétés de capitaux et les sociétés coopératives doivent en
 outre indiquer, à la fin de la période fiscale ou de l’assujettissement, le montant de leur capital propre. Ce capital
 propre comprend le capital-actions ou le capital social libéré, les réserves issues d’apports de capital au sens
@@ -465,7 +465,7 @@ livres comptables, les pièces justificatives et autres attestations ainsi que l
 d’affaires.
 3 Les personnes physiques qui exercent une activité lucrative indépendante et les personnes morales doivent
 conserver pendant 10 ans les documents et pièces justificatives en relation avec leur activité. Le mode de tenue
-et de conservation de ces documents est régi par les articles 957 à 958f du code des obligations.(43)
+et de conservation de ces documents est régi par les articles 957 à 958f du code des obligations.(44)
 
 Chapitre III
 
@@ -762,7 +762,7 @@ Procédure
 Art. 49
 Conditions du recours
 1 Le contribuable peut s'opposer à la décision sur réclamation du département en s'adressant, dans les 30 jours
-à compter de la notification de la décision attaquée, au Tribunal administratif de première instance (21).
+à compter de la notification de la décision attaquée, au Tribunal administratif de première instance(21).
 2 Il doit indiquer dans l’acte de recours ses conclusions et les faits sur lesquels elles sont fondées, ainsi que les
 moyens de preuve dont il entend se prévaloir. Les documents servant de preuve doivent être joints à l’acte ou
 décrits avec précision. Lorsque le recours est incomplet, un délai équitable est imparti au contribuable pour y
@@ -786,7 +786,7 @@ modifier la taxation au désavantage de ce dernier.(12)
 2 La décision est motivée et notifiée par écrit au contribuable ainsi qu’au département, partie à la procédure.
 Art. 52
 Frais
-1 Les frais de la procédure devant le Tribunal administratif de première instance (21) sont mis à la charge de la
+1 Les frais de la procédure devant le Tribunal administratif de première instance(21) sont mis à la charge de la
 partie qui succombe; lorsque le recours est partiellement admis, ils sont répartis proportionnellement. (12)
 2 Tout ou partie des frais sont mis à la charge du recourant qui obtient gain de cause, lorsqu'en se conformant
 aux obligations qui lui incombaient, il aurait pu obtenir satisfaction dans la procédure de taxation ou de
@@ -802,7 +802,7 @@ Chambre administrative de la Cour de justice
 (21)
 
 Art. 53(12) Recours à la chambre administrative de la Cour de justice(21)
-En cas de recours du contribuable ou du département à la chambre administrative de la Cour de justice (21), si le
+En cas de recours du contribuable ou du département à la chambre administrative de la Cour de justice(21), si le
 contribuable n'a pas encore acquitté la somme qu'il reconnaît devoir, l'Etat peut, à la première audience, obtenir
 par provision jugement pour la somme reconnue. Ce jugement est immédiatement exécutoire.
 Art. 54(12) Pouvoir de décision de la chambre administrative de la Cour de justice(21)
@@ -1182,9 +1182,8 @@ a) en cas de violation des obligations de procédure par 3 ans et en cas de tent
 par 6 ans à compter de la clôture définitive de la procédure au cours de laquelle la violation des obligations
 de procédure ou la tentative de soustraction a été commise;
 b) en cas de soustraction d’impôt consommée, par 10 ans :
-1° à compter de la fin de la période fiscale pour laquelle la taxation n’a pas été effectuée ou l’a été de
-façon incomplète ou pour laquelle l’impôt à la source n’a pas été perçu conformément à la loi (art. 69,
-al. 1),
+1° à compter de la fin de la période fiscale pour laquelle la taxation n’a pas été effectuée ou l’a été de façon
+incomplète ou pour laquelle l’impôt à la source n’a pas été perçu conformément à la loi (art. 69, al. 1),
 2° à compter de la fin de l’année civile au cours de laquelle une restitution d’impôt illégale ou une remise
 d’impôt injustifiée a été obtenue (art. 69, al. 1), ou des biens successoraux ont été dissimulés ou distraits
 dans la procédure d’inventaire (art. 72, al. 1 à 3).
@@ -1234,10 +1233,11 @@ prescription.
 Titre III
 
 Dispositions générales du code pénal suisse
+
+Art. 82
 Source SILGENEVE PUBLIC, 18
 
 rsGE D 3 17: Loi de procédure fiscale (LPFisc)
-Art. 82
 Les dispositions générales du code pénal suisse, du 21 décembre 1937, sont applicables à la troisième partie
 de la présente loi, sous réserve des prescriptions légales contraires.
 
@@ -1264,9 +1264,7 @@ Art. 87
 Voies de droit
 Les possibilités de recours et leurs modalités se déterminent en fonction des règles applicables à l’échéance
 du délai de 30 jours à partir de la notification de la décision attaquable.
-Art. 88(18)
-
-Dispositions transitoires
+Art. 88(18) Dispositions transitoires
 Modification du 23 septembre 2010
 Les dispositions de l’article 61A s’appliquent aux successions ouvertes après le 31 décembre 2009.
 
@@ -1298,6 +1296,7 @@ a. : 45, 46, 47, 48, 52/4
 15. n.: (d. : 10/1c-d >> 10/1d-e) 10/1c, 16A;
 n.t. : 1/a, 10/1b, chap. IV du titre I de la
 2e partie
+16. n.t. : 12/1 phr. 1, 12/1a
 
 Date
 d'adoption
@@ -1347,10 +1346,12 @@ vigueur
 24.11.2009
 01.01.2010
 
+17.12.2009
+
+01.06.2012
 Source SILGENEVE PUBLIC, 19
 
 rsGE D 3 17: Loi de procédure fiscale (LPFisc)
-16. n.t. : 12/1 phr. 1, 12/1a
 17. n.t. : rectification selon 7C/1, B 2 05
 (12/1a)
 18. n.: (d. : 60/2-3 >> 60/3-4) 60/2, 61A,
@@ -1409,11 +1410,10 @@ du 30.10.2017, confirmé par Arrêt TF
 2C_1023/2017, du 21.12.2018)
 36. n.t. : rectification selon 7C/1, B 2 05 (4/1,
 12/1f)
+37. n. : 29/3; n.t. : 39/1
 
-17.12.2009
 18.05.2010
 
-01.06.2012
 18.05.2010
 
 23.09.2010
@@ -1475,10 +1475,13 @@ du 30.10.2017, confirmé par Arrêt TF
 18.02.2019
 
 18.02.2019
+
+19.05.2019
+
+01.01.2020
 Source SILGENEVE PUBLIC, 20
 
 rsGE D 3 17: Loi de procédure fiscale (LPFisc)
-37. n. : 29/3; n.t. : 39/1
 38. n. : 1/d, titre IIIA de la 2e partie, 38A,
 38B, 38C, 38D, 38E, 38F, 38G, 38H, 38I,
 38J, 38K, 79A;
@@ -1486,24 +1489,25 @@ n.t. : 69/1
 39. n.t. : 12/1 phr. 1, 12/1u
 40. n.t. : 77, 79/1, 81, 84
 41. a.: 12/1e
-42. n.t. : rectification selon 7C/1, B 2 05 (4/1)
-43. n.t. : 29/2, 31/3
+42. n.t. : 12/1 phr. 1, 12/1i
+43. n.t. : rectification selon 7C/1, B 2 05 (4/1)
+44. n.t. : 29/2, 31/3
 
-19.05.2019
 16.01.2020
 
-01.01.2020
 01.01.2021
 
 28.01.2021
 23.06.2023
 11.05.2023
+23.06.2023
 29.08.2023
 13.10.2023
 
 27.03.2021
 16.09.2023
 01.01.2024
+01.01.2025
 29.08.2023
 01.01.2024
 
