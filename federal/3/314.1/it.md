@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/725"
 title: "Legge del 18 marzo 2016 sulle multe disciplinari (LMD)"
 short: "LMD"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2017-725-20240101-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2017-725-20250101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge<br>sulle multe disciplinari
 
 (LMD)
 
-del 18 marzo 2016 (Stato 1° gennaio 2024)
+del 18 marzo 2016 (Stato 1° gennaio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -49,12 +49,13 @@ decreta:
   - 14. legge forestale del 4 ottobre 1991[^17],
   - 15. legge del 20 giugno 1986[^18] sulla caccia,
   - 16. legge federale del 21 giugno 1991[^19] sulla pesca,
-  - 17. legge federale del 23 marzo 2001[^20] sul commercio ambulante; o
-- b. in un’ordinanza emanata in virtù di una legge di cui alla lettera a numeri 1–9 e 11–17; .... .[^21]
+  - 17. legge federale del 23 marzo 2001[^20] sul commercio ambulante,
+  - 18.[^21] legge federale del 29 settembre 2023[^22] sul divieto di dissimulare il viso; o
+- b. in un’ordinanza emanata in virtù di una legge di cui alla lettera a numeri 1–9 e 11–17; ... .[^23]
 
 <sup>2</sup> La procedura della multa disciplinare si applica soltanto alle fattispecie contravvenzionali che figurano in un elenco di cui all’articolo 15.
 
-<sup>3</sup> Non si applica alle contravvenzioni perseguite e giudicate secondo la legge federale del 22 marzo 1974[^22] sul diritto penale amministrativo.
+<sup>3</sup> Non si applica alle contravvenzioni perseguite e giudicate secondo la legge federale del 22 marzo 1974[^24] sul diritto penale amministrativo.
 
 <sup>4</sup> La multa disciplinare ammonta al massimo a 300 franchi.
 
@@ -64,7 +65,7 @@ decreta:
 
 <sup>1</sup> Le multe disciplinari sono riscosse dagli organi di polizia e dalle autorità competenti per l’esecuzione delle leggi di cui all’articolo 1 capoverso 1 lettera a e delle ordinanze emanate in virtù delle stesse. I Cantoni designano gli organi competenti per la riscossione delle multe disciplinari.
 
-<sup>2</sup> Nella misura in cui il diritto federale gli conferisce competenze di controllo nei settori di cui all’articolo 1 capoverso 1 lettera a, l’Ufficio federale della dogana e della sicurezza dei confini (UDSC) è autorizzato a riscuotere multe disciplinari in caso di infrazioni. Se la multa disciplinare non è pagata immediatamente, l’UDSC trasmette il caso alla competente autorità di perseguimento penale.[^23]
+<sup>2</sup> Nella misura in cui il diritto federale gli conferisce competenze di controllo nei settori di cui all’articolo 1 capoverso 1 lettera a, l’Ufficio federale della dogana e della sicurezza dei confini (UDSC) è autorizzato a riscuotere multe disciplinari in caso di infrazioni. Se la multa disciplinare non è pagata immediatamente, l’UDSC trasmette il caso alla competente autorità di perseguimento penale.[^25]
 
 <sup>3</sup> Il rappresentante dell’organo competente deve legittimarsi come tale dinanzi all’imputato.
 
@@ -72,13 +73,13 @@ decreta:
 
 <sup>1</sup> La procedura della multa disciplinare si applica alle infrazioni accertate direttamente dal rappresentante dell’organo competente.
 
-<sup>2</sup> Si applica parimenti alle infrazioni alla LCStr[^24] e alle ordinanze emanate in virtù della stessa accertate da un impianto di sorveglianza automatico che soddisfa i requisiti della legge federale del 17 giugno 2011[^25] sulla metrologia.
+<sup>2</sup> Si applica parimenti alle infrazioni alla LCStr[^26] e alle ordinanze emanate in virtù della stessa accertate da un impianto di sorveglianza automatico che soddisfa i requisiti della legge federale del 17 giugno 2011[^27] sulla metrologia.
 
 ###### Art. 4 Eccezioni
 
 <sup>1</sup> La presente legge non si applica alle infrazioni commesse da persone che, al momento del fatto, non avevano ancora compiuto i 15 anni; è fatto salvo il capoverso 2.
 
-<sup>2</sup> Le infrazioni alla LStup[^26] non sono punite nella procedura della multa disciplinare se sono state commesse da persone che, al momento del fatto, non avevano ancora compiuto i 18 anni.
+<sup>2</sup> Le infrazioni alla LStup[^28] non sono punite nella procedura della multa disciplinare se sono state commesse da persone che, al momento del fatto, non avevano ancora compiuto i 18 anni.
 
 <sup>3</sup>
 
@@ -87,7 +88,7 @@ Le infrazioni non sono neppure punite nella procedura della multa disciplinare s
 - a. nel commettere l’infrazione, l’imputato ha messo in pericolo o ferito persone o causato danni;
 - b. all’imputato è contestata anche un’altra infrazione che non figura in un elenco di cui all’articolo 15;
 - c. l’imputato si oppone alla procedura della multa disciplinare per una o più infrazioni imputategli;
-- d. il Codice di procedura penale[^27] richiede atti procedurali che non sono menzionati nella presente legge.
+- d. il Codice di procedura penale[^29] richiede atti procedurali che non sono menzionati nella presente legge.
 
 ###### Art. 5 Concorso di infrazioni
 
@@ -111,7 +112,7 @@ Le infrazioni non sono neppure punite nella procedura della multa disciplinare s
 
 ###### Art. 7 Responsabilità del detentore del veicolo
 
-<sup>1</sup> Se il conducente di un veicolo non viene sorpreso o fermato al momento dell’in-frazione alla LCStr[^28], alle ordinanze emanate in virtù della stessa oppure alla LUSN[^29], la multa è inflitta alla persona fisica o giuridica indicata nella licenza di circolazione come detentore del veicolo.[^30]
+<sup>1</sup> Se il conducente di un veicolo non viene sorpreso o fermato al momento dell’in-frazione alla LCStr[^30], alle ordinanze emanate in virtù della stessa oppure alla LUSN[^31], la multa è inflitta alla persona fisica o giuridica indicata nella licenza di circolazione come detentore del veicolo.[^32]
 
 <sup>2</sup> La multa è comunicata per scritto al detentore indicato nella licenza di circolazione. Questi può pagarla entro 30 giorni.
 
@@ -123,7 +124,7 @@ Le infrazioni non sono neppure punite nella procedura della multa disciplinare s
 
 ###### Art. 8 Messa al sicuro e confisca
 
-<sup>1</sup> Con la riscossione della multa disciplinare sono messi al sicuro oggetti e valori patrimoniali che vanno confiscati secondo gli articoli 69 e 70 del Codice penale[^31].
+<sup>1</sup> Con la riscossione della multa disciplinare sono messi al sicuro oggetti e valori patrimoniali che vanno confiscati secondo gli articoli 69 e 70 del Codice penale[^33].
 
 <sup>2</sup> Gli oggetti e i valori patrimoniali messi al sicuro sono considerati confiscati con il pagamento della multa.
 
@@ -139,7 +140,7 @@ La ricevuta per la multa disciplinare contiene le indicazioni seguenti:
 - d. l’importo della multa;
 - e. la descrizione degli oggetti e dei valori patrimoniali eventualmente confiscati;
 - f. il luogo e la data dell’emissione;
-- g.[^32] le informazioni che permettono di stabilire chi rilascia la ricevuta.
+- g.[^34] le informazioni che permettono di stabilire chi rilascia la ricevuta.
 
 <sup>2</sup>
 
@@ -155,7 +156,7 @@ Il modulo concernente il termine di riflessione contiene le indicazioni seguenti
 - h. l’importo della multa;
 - i. la descrizione degli oggetti e dei valori patrimoniali eventualmente messi al sicuro;
 - j. il luogo e la data dell’emissione;
-- k.[^33] le informazioni che permettono di stabilire chi rilascia il modulo.
+- k.[^35] le informazioni che permettono di stabilire chi rilascia il modulo.
 
 <sup>3</sup> Nei casi di cui all’articolo 7, il modulo concernente il termine di riflessione può essere apposto sul parabrezza. Al posto dei dati personali secondo il capoverso 2 lettera a è indicata la targa del veicolo.
 
@@ -177,7 +178,7 @@ Nella procedura della multa disciplinare non sono riscosse spese.
 
 <sup>1</sup> Il rappresentante dell’organo competente comunica all’imputato che egli può opporsi alla procedura della multa disciplinare.
 
-<sup>2</sup> Se l’imputato si oppone alla procedura, è avviato un procedimento penale ordinario; è fatto salvo l’articolo 15 capoverso 3 LUSN[^34].
+<sup>2</sup> Se l’imputato si oppone alla procedura, è avviato un procedimento penale ordinario; è fatto salvo l’articolo 15 capoverso 3 LUSN[^36].
 
 ###### Art. 14 Multa disciplinare nella procedura penale ordinaria
 
@@ -193,11 +194,11 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 ###### Art. 17 Coordinamento
 
-All’entrata in vigore della legge del 20 giugno 2014[^35] sulle derrate alimentari la disposizione qui appresso della presente legge avrà il seguente tenore:
+All’entrata in vigore della legge del 20 giugno 2014[^37] sulle derrate alimentari la disposizione qui appresso della presente legge avrà il seguente tenore:
 
 Art. 1 cpv. 1 lett. a n. 12
 
-... [^36]
+... [^38]
 
 ###### Art. 18 Referendum ed entrata in vigore
 
@@ -205,7 +206,7 @@ Art. 1 cpv. 1 lett. a n. 12
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2020[^37]
+Data dell’entrata in vigore: 1° gennaio 2020[^39]
 
 Allegato
 
@@ -215,15 +216,15 @@ Allegato
 
 I
 
-La legge del 24 giugno 1970[^38] sulle multe disciplinari è abrogata.
+La legge del 24 giugno 1970[^40] sulle multe disciplinari è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^39]
+...[^41]
 
-[^1]: RS 101
+[^1]: RU 2017 6559 RS 101
 [^2]: FF 2015 869
 [^3]: RS 142.20
 [^4]: RS 142.31
@@ -243,22 +244,24 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^18]: RS 922.0
 [^19]: RS 923.0
 [^20]: RS 943.1
-[^21]: Seconda parte del per. introdotta dal n. II 1 della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
-[^22]: RS 313.0
-[^23]: Nuovo testo giusta il n. I 7 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^24]: RS 741.01
-[^25]: RS 941.20
-[^26]: RS 812.121
-[^27]: RS 312.0
-[^28]: RS 741.01
-[^29]: RS 741.71
-[^30]: Nuovo testo giusta l’all. 1 n. II 1 della LF del 17 mar. 2023, in vigore dal 1° ott. 2023 (RU 2023 453; FF 2021 3026).
-[^31]: RS 311.0
-[^32]: Nuovo testo giusta l’all. 1 n. 8 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
-[^33]: Nuovo testo giusta l’all. 1 n. 8 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
-[^34]: RS 741.71
-[^35]: RS 817.0
-[^36]: Testo inserito qui avanti.
-[^37]: O del 16 gen. 2019 (RU 2019 527).
-[^38]: [RU 1972 666, 1996 1075, 2006 3545 art. 44 n. 4, 2012 6291]
-[^39]: Le mod. possono essere consultate alla RU 2017 6559.
+[^21]: Introdotto dall’art. 4 della LF del 29 set. 2023 sul divieto di dissimulare il viso, in vigore dal 1° gen 2025 (RU 2024 620; FF 2022 2668).
+[^22]: RS 311.6
+[^23]: Seconda parte del per. introdotta dal n. II 1 della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
+[^24]: RS 313.0
+[^25]: Nuovo testo giusta il n. I 7 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^26]: RS 741.01
+[^27]: RS 941.20
+[^28]: RS 812.121
+[^29]: RS 312.0
+[^30]: RS 741.01
+[^31]: RS 741.71
+[^32]: Nuovo testo giusta l’all. 1 n. II 1 della LF del 17 mar. 2023, in vigore dal 1° ott. 2023 (RU 2023 453; FF 2021 3026).
+[^33]: RS 311.0
+[^34]: Nuovo testo giusta l’all. 1 n. 8 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
+[^35]: Nuovo testo giusta l’all. 1 n. 8 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
+[^36]: RS 741.71
+[^37]: RS 817.0
+[^38]: Testo inserito qui avanti.
+[^39]: O del 16 gen. 2019 (RU 2019 527).
+[^40]: [RU 1972 666, 1996 1075, 2006 3545 art. 44 n. 4, 2012 6291]
+[^41]: Le mod. possono essere consultate alla RU 2017 6559.
