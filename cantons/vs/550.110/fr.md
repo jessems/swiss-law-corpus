@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.110"
 title: "Verordnung über Besoldung, Auslagen und Spesen der Mitglieder des Korps der Kantonspolizei"
 lang: "fr"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.110/versions/3099/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.110/versions/3470/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19259"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>concernant le traitement, les frais et indemnités des membres du 
 
 (OTraPol)
 
-du 20.12.2017 (état 01.01.2023)
+du 20.12.2017 (état 01.01.2025)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -77,9 +77,9 @@ ordonne:[^1]
 
 <sup>2</sup> Le commandant fixe dans les instructions de service les modalités d'utilisation des véhicules de service et des véhicules privés.
 
-<sup>3</sup> Les déplacements de service à l'étranger doivent être autorisés par le commandant.
+<sup>3</sup> Les déplacements de service à l'étranger, y compris le transit, doivent être autorisés par le commandant. \*
 
-<sup>4</sup> Dans le cadre de missions particulières ordonnées par le commandant et fixées dans les instructions de service, le remboursement des frais de déplacements en train peut être effectué sur la base des montants effectivement avancés.
+<sup>4</sup> En dérogation de l’article 7 alinéa 2 du règlement sur les indemnités de déplacements, dans le cadre de missions opérationnelles particulières imposant le déplacement en train, le remboursement des frais peut être effectué sur la base des montants effectivement avancés. \*
 
 <sup>5</sup> Les dispositions contenues dans le règlement sur les indemnités de déplacements du 24 juin 2010 et son annexe (repas et hébergement) sont applicables.
 
@@ -139,13 +139,19 @@ ordonne:[^1]
 
 ###### Art. 14 Indemnité de logement
 
-<sup>1</sup> Les agents dont le lieu de résidence est imposé peuvent demander une indemnité annuelle de logement. Le calcul de cette indemnité correspond à la différence entre le 13 pour-cent du salaire brut de l'année précédente et le montant du loyer moyen d'un appartement correspondant à la situation privée du collaborateur concerné.
+<sup>1</sup> Les agents dont le lieu de résidence est imposé peuvent demander une indemnité de logement de 700 francs par mois. \*
 
-<sup>2</sup> Dans tous les cas, seul le commandant est compétent pour l'octroi de cette indemnité.
+<sup>2</sup> Dans tous les cas, seul le commandant est compétent pour l'octroi de cette indemnité dont les modalités sont définies dans une instruction de service. \*
 
 ###### Art. 14a \* Indemnité pour les chiens de police
 
-<sup>1</sup> L'Etat verse au conducteur de chien de police, dès l'acquisition de son animal et jusqu'à la retraite de ce dernier, un montant trimestriel forfaitaire de 700 francs pour l'alimentation de son animal.
+<sup>1</sup> L'Etat verse au conducteur de chien de police, dès l'acquisition de son animal et jusqu'à la retraite de ce dernier, un montant trimestriel forfaitaire de 1'000 francs. Ce montant est octroyé pour l'alimentation de son animal ainsi que pour l'achat et l'entretien des niches et cages nécessaires pour le transport à titre privé. \*
+
+###### Art. 14b \* Indemnité d’habillement pour les missions de protection rapprochée
+
+<sup>1</sup> Les agents qui sont appelés à effectuer des missions de protection rapprochée et qui doivent s’équiper à titre personnel de pièces d’habillement spécifiques reçoivent une indemnité annuelle maximale de 300 francs.
+
+<sup>2</sup> Dans tous les cas, seul le commandant est compétent pour l'octroi de cette indemnité dont les modalités sont définies dans une instruction de service.
 
 ###### Art. 15 Décomptes et contrôles
 
@@ -172,6 +178,12 @@ RCV BO/Abl. 52/2017
 | 30.11.2022 | 01.01.2023 | Art. 4 | abrogé | RO/AGS 2022-090 |
 | 30.11.2022 | 01.01.2023 | Art. 5 | abrogé | RO/AGS 2022-090 |
 | 30.11.2022 | 01.01.2023 | Art. 6 | abrogé | RO/AGS 2022-090 |
+| 12.03.2025 | 01.01.2025 | Art. 8 al. 3 | modifié | RO/AGS 2025-036 |
+| 12.03.2025 | 01.01.2025 | Art. 8 al. 4 | modifié | RO/AGS 2025-036 |
+| 12.03.2025 | 01.01.2025 | Art. 14 al. 1 | modifié | RO/AGS 2025-036 |
+| 12.03.2025 | 01.01.2025 | Art. 14 al. 2 | modifié | RO/AGS 2025-036 |
+| 12.03.2025 | 01.01.2025 | Art. 14a al. 1 | modifié | RO/AGS 2025-036 |
+| 12.03.2025 | 01.01.2025 | Art. 14b | introduit | RO/AGS 2025-036 |
 
 # Tableau des modifications par disposition
 
@@ -181,6 +193,12 @@ RCV BO/Abl. 52/2017
 | Art. 4 | 30.11.2022 | 01.01.2023 | abrogé | RO/AGS 2022-090 |
 | Art. 5 | 30.11.2022 | 01.01.2023 | abrogé | RO/AGS 2022-090 |
 | Art. 6 | 30.11.2022 | 01.01.2023 | abrogé | RO/AGS 2022-090 |
+| Art. 8 al. 3 | 12.03.2025 | 01.01.2025 | modifié | RO/AGS 2025-036 |
+| Art. 8 al. 4 | 12.03.2025 | 01.01.2025 | modifié | RO/AGS 2025-036 |
+| Art. 14 al. 1 | 12.03.2025 | 01.01.2025 | modifié | RO/AGS 2025-036 |
+| Art. 14 al. 2 | 12.03.2025 | 01.01.2025 | modifié | RO/AGS 2025-036 |
 | Art. 14a | 02.09.2020 | 01.10.2019 | introduit | RO/AGS 2020-063 |
+| Art. 14a al. 1 | 12.03.2025 | 01.01.2025 | modifié | RO/AGS 2025-036 |
+| Art. 14b | 12.03.2025 | 01.01.2025 | introduit | RO/AGS 2025-036 |
 
 [^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
