@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "295.250"
 title: "Dekret über den Notariatstarif"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/295.250/versions/3628/show_as_json"
+version: "2025-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/295.250/versions/3687/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1595"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dekret<br>über den Notariatstarif
 
-Vom 30.08.2011 (Stand 01.01.2013)
+Vom 30.08.2011 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -39,6 +39,8 @@ beschliesst:
 - 2. plus 2 ‰ von Fr. 600'001.– bis Fr. 3'000'000.–,
 - 3. plus 1‰ ab Fr. 3'000'001.–, höchstens Fr. 20'000.–.
 
+<sup>2</sup> Wird kein Vertragswert genannt oder liegt dieser wesentlich unter dem Wert der Sache, ist der massgebliche Wert gemäss § 8 Abs. 2 des Gesetzes über die Grundbuchabgaben vom 7. Mai 1980[^2] zu berechnen. \*
+
 ###### § 3 Verträge auf Errichtung und Erhöhung von Grundpfandrechten
 
 <sup>1</sup> Die Gebühr für die Errichtung und Erhöhung von Grundpfandrechten richtet sich nach der Pfandsumme und beträgt zwei Drittel der Ansätze von § 2, aber höchstens Fr. 7'500.–.
@@ -61,7 +63,9 @@ beschliesst:
 
 - a) Beglaubigung einer Unterschrift oder einer Übersetzung: Fr. 20.–,
 - b) Beglaubigung von Kopien, welche der Urkundsperson vorgelegt werden: Fr. 10.– für die erste und Fr. 5.– für jede weitere Seite,
-- c) Beglaubigungen von Kopien, welche die Urkundsperson selbst hergestellt hat: Fr. 1.– für jede Seite.
+- c) \* Beglaubigungen von Kopien, welche die Urkundsperson selbst hergestellt hat: Fr. 10.– für die erste und Fr. 1.– für jede weitere Seite.
+
+<sup>2</sup> Die Urkundsperson darf beglaubigte Kopien von selbst hergestellten Urkunden, welche sie anlässlich einer Beurkundung für Parteien oder sich erstellt, nicht zusätzlich in Rechnung stellen. \*
 
 # 4. Gemeinsame Bestimmungen
 
@@ -81,7 +85,7 @@ beschliesst:
 
 <sup>2</sup> Die Entschädigung für eine kopierte Seite beträgt Fr. –.50.
 
-<sup>3</sup> Die Entschädigung für jeden gefahrenen Kilometer wird gemäss Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen vom 31. Januar 2001[^2] verrechnet.
+<sup>3</sup> Die Entschädigung für jeden gefahrenen Kilometer wird gemäss Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen vom 31. Januar 2001[^3] verrechnet.
 
 # 6. Rechnungsstellung
 
@@ -126,12 +130,19 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 30.08.2011 | 01.01.2013 | Erlass | Erstfassung | 2012/7-02 |
+| 02.07.2024 | 01.01.2025 | § 2 Abs. 2 | eingefügt | 2024/10-07 |
+| 02.07.2024 | 01.01.2025 | § 6 Abs. 1, lit. c) | geändert | 2024/10-07 |
+| 02.07.2024 | 01.01.2025 | § 6 Abs. 2 | eingefügt | 2024/10-07 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.08.2011 | 01.01.2013 | Erstfassung | 2012/7-02 |
+| § 2 Abs. 2 | 02.07.2024 | 01.01.2025 | eingefügt | 2024/10-07 |
+| § 6 Abs. 1, lit. c) | 02.07.2024 | 01.01.2025 | geändert | 2024/10-07 |
+| § 6 Abs. 2 | 02.07.2024 | 01.01.2025 | eingefügt | 2024/10-07 |
 
 [^1]: SAR 295.200
-[^2]: SAR 165.171
+[^2]: SAR 725.100
+[^3]: SAR 165.171
