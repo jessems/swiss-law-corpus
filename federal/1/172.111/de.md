@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/812"
 title: "Organisationsverordnung für den Bundesrat vom 29. November 2013 (OV-BR)"
 short: "OV-BR"
 lang: "de"
-version: "2024-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/812/20240110/de/xml/fedlex-data-admin-ch-eli-cc-2013-812-20240110-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/812/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2013-812-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Organisationsverordnung<br>für den Bundesrat
 
 (OV-BR)
 
-vom 29. November 2013 (Stand am 10. Januar 2024)
+vom 29. November 2013 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -116,7 +116,12 @@ Dokumente, die im Namen des Bundesrates verfasst werden, werden auf eine der fol
 
 <sup>1</sup> Die Mitglieder des Bundesrates und die Bundeskanzlerin oder der Bundeskanzler dürfen im Rahmen ihrer Funktion als Magistratspersonen weder für sich noch für andere Geschenke oder sonstige Vorteile beanspruchen, annehmen oder sich versprechen lassen.
 
-<sup>2</sup> Die Annahme von geringfügigen und sozial üblichen Vorteilen gilt nicht als Geschenkannahme im Sinne von Absatz 1.
+<sup>2</sup>
+
+Erlaubt ist die Annahme von:
+
+- a. geringfügigen und sozial üblichen Vorteilen;
+- b. Vorteilen, die überwiegend zu dienstlichen Zwecken genutzt werden, sofern der Bundesrat ausdrücklich vorsieht, dass die entsprechenden Vorteile angenommen werden dürfen.[^5]
 
 <sup>3</sup> Können Mitglieder des Bundesrates oder die Bundeskanzlerin oder der Bundeskanzler Geschenke aus Höflichkeitsgründen im Gesamtinteresse des Bundes nicht ablehnen, so nehmen sie diese als Geschenke für den Bund an.
 
@@ -170,10 +175,11 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^5]
+…[^6]
 
 [^1]: SR 172.010
 [^2]: Eingefügt durch Ziff. I der V vom 17. Mai 2017, in Kraft seit 1. Juli 2017 (AS 2017 3277).
 [^3]: SR 943.03
 [^4]: Fassung gemäss Ziff. I der V vom 8. Dez. 2023, in Kraft seit 10. Jan. 2024 (AS 2023 810).
-[^5]: Die Änderungen können unter AS 2013 4561 konsultiert werden.
+[^5]: Fassung gemäss Ziff. I der V vom 13. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 650).
+[^6]: Die Änderungen können unter AS 2013 4561 konsultiert werden.

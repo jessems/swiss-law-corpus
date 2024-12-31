@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/812"
 title: "Ordonnance sur l'organisation du Conseil fédéral du 29 novembre 2013 (Org CF)"
 short: "Org CF"
 lang: "fr"
-version: "2024-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/812/20240110/fr/xml/fedlex-data-admin-ch-eli-cc-2013-812-20240110-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/812/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-812-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du Conseil fédéral
 
 (Org CF)
 
-du 29 novembre 2013 (État le 10 janvier 2024)
+du 29 novembre 2013 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -116,7 +116,12 @@ Les documents rédigés au nom du Conseil fédéral sont signés de l’une des 
 
 <sup>1</sup> Les membres du Conseil fédéral et le chancelier de la Confédération ne doivent, dans le cadre de leur fonction de magistrat, ni accepter, ni solliciter ou se faire promettre des dons ou autres avantages pour eux-mêmes ou pour d’autres personnes.
 
-<sup>2</sup> L’acceptation d’avantages de faible importance conformes aux usages sociaux n’est pas considérée comme une acceptation de dons au sens de l’al. 1.
+<sup>2</sup>
+
+Peuvent être acceptés:
+
+- a. des avantages de faible importance conformes aux usages sociaux;
+- b. des avantages qui servent de manière prépondérante à des fins professionnelles, à condition que le Conseil fédéral ait expressément prévu leur acceptabilité.[^5]
 
 <sup>3</sup> Si un membre du Conseil fédéral ou le chancelier de la Confédération ne peut pas, dans l’intérêt général de la Confédération, refuser un don pour des raisons de politesse, il l’accepte en tant que don en faveur de la Confédération.
 
@@ -168,10 +173,11 @@ Annexe
 
 # Modification d’autres actes
 
-…[^5]
+…[^6]
 
 [^1]: RS 172.010
 [^2]: Introduit par le ch. I de l’O du 17 mai 2017, en vigueur depuis le 1er juil. 2017 (RO 2017 3277).
 [^3]: RS 943.03
 [^4]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 10 janv. 2024 (RO 2023 810).
-[^5]: Les mod. peuvent être consultées au RO 2013 4561.
+[^5]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 650).
+[^6]: Les mod. peuvent être consultées au RO 2013 4561.
