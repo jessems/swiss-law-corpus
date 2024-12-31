@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/676"
 title: "Ordinanza del DFI del 18 ottobre 2011 concernente le riserve nell'assicurazione sociale malattie (ORAMal-DFI)"
 short: "ORAMal-DFI"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2011-676-20210101-it-xml-5.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2011-676-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>concernente le riserve nell’assicurazione sociale malatti
 
 (ORAMal-DFI)
 
-del 18 ottobre 2011 (Stato 1° gennaio 2021)
+del 18 ottobre 2011 (Stato 1° gennaio 2025)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -54,11 +54,19 @@ Se non esistono attivi equivalenti deve essere determinato un valore conforme al
 
 <sup>1</sup> Il rischio attuariale è quantificato su un anno normale.
 
-<sup>2</sup> È determinato separatamente per l’assicurazione obbligatoria delle cure medico-sanitarie, per l’indennità giornaliera (assicurazione individuale e collettiva) e per la riassicurazione secondo l’articolo 28 della legge del 26 settembre 2014[^4] sulla vigilanza sull’assicurazione malattie (LVAMal)[^5].
+<sup>2</sup>
 
-<sup>3</sup> La ripartizione del risultato attuariale possibile è approssimata sulla base di una distribuzione normale, il cui valore medio corrisponde al risultato previsto dall’assicuratore all’inizio dell’anno. La varianza è calcolata per ogni singolo ramo assicurativo di cui al capoverso 2 considerando il rischio di fluttuazioni casuali delle prestazioni e di evoluzioni inattese delle prestazioni e della compensazione dei rischi.
+È determinato separatamente per:
 
-<sup>4</sup> Se l’assicuratore ha riassicurato prestazioni ai sensi dell’articolo 28 LVAMal[^6], è presa in considerazione la conseguente riduzione del rischio.
+- a. l’assicurazione obbligatoria delle cure medico-sanitarie per la Svizzera;
+- b. l’assicurazione obbligatoria delle cure medico-sanitarie per l’Unione europea, l’Islanda, la Norvegia e il Regno Unito;
+- c. l’assicurazione individuale d’indennità giornaliera;
+- d. l’assicurazione collettiva d’indennità giornaliera;
+- e. la riassicurazione secondo l’articolo 28 della legge del 26 settembre 2014[^4] sulla vigilanza sull’assicurazione malattie (LVAMal).[^5]
+
+<sup>3</sup> La ripartizione del risultato attuariale possibile è approssimata sulla base di una distribuzione normale, il cui valore medio corrisponde al risultato previsto dall’assicuratore all’inizio dell’anno. Questo risultato è reso plausibile impiegando un metodo comparativo. La varianza è calcolata per ogni singolo ramo assicurativo di cui al capoverso 2 considerando il rischio di fluttuazioni casuali delle prestazioni e di evoluzioni inattese delle prestazioni e della compensazione dei rischi.[^6]
+
+<sup>4</sup> Se l’assicuratore ha riassicurato prestazioni ai sensi dell’articolo 28 LVAMal[^7], è presa in considerazione la conseguente riduzione del rischio.
 
 ###### Art. 4 Rischio di mercato
 
@@ -86,7 +94,7 @@ Il rischio di credito comprende i rischi di solvibilità e d’inadempimento che
 
 <sup>3</sup> Dalle riserve disponibili all’inizio dell’anno risulta la ripartizione delle possibili riserve alla fine dell’anno, tenuto conto della ripartizione dei rischi aggregata secondo i capoversi 1 e 2 e dedotto un importo per la copertura del rischio di credito.
 
-###### Art. 8[^7] Modulo elettronico
+###### Art. 8[^8] Modulo elettronico
 
 I dettagli del modello per la determinazione delle riserve minime sono definiti in un modulo elettronico. Esso è previsto nell’allegato.
 
@@ -110,13 +118,14 @@ Allegato
 
 (art. 8)
 
-# Modulo elettronico per la determinazione delle riserve minime<sup>[^8]</sup>
+# Modulo elettronico per la determinazione delle riserve minime<sup>[^9]</sup>
 
 [^1]: RS 832.121
 [^2]: Nuovo testo giusta l’art. 3 dell’O del DFI del 25 nov. 2015 sulle regioni di premio, in vigore dal 1° gen. 2016 (RU 2015 5099).
 [^3]: Rinvio adattato in applicazione dell’art. 12 cpv. 2 dell’O del 18 giu. 2004 sulle pubblicazioni (RS 170.512).
 [^4]: RS 832.12
-[^5]: Rinvio adattato in applicazione dell’art. 12 cpv. 2 dell’O del 18 giu. 2004 sulle pubblicazioni (RS 170.512).
-[^6]: Rinvio adattato in applicazione dell’art. 12 cpv. 2 dell’O del 18 giu. 2004 sulle pubblicazioni (RS 170.512).
-[^7]: Nuovo testo giusta il n. I dell’O del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6257).
-[^8]: Conformemente all’art. 5 cpv. 1 lett. c della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), il modulo elettronico non è pubblicato nella RU. Questo può essere consultato all’indirizzo www.ufsp.admin.ch nella rubrica Temi > Assicurazioni > Assicurazione malattie > Assicuratori e vigilanza > Rendicontazione > Test di solvibilità LAMal. Fa stato la versione del 6 nov. 2020.
+[^5]: Nuovo testo giusta la cifra I dell'O del DFI del 17 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 593)
+[^6]: Nuovo testo giusta la cifra I dell'O del DFI del 17 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 593)
+[^7]: Rinvio adattato in applicazione dell’art. 12 cpv. 2 dell’O del 18 giu. 2004 sulle pubblicazioni (RS 170.512).
+[^8]: Nuovo testo giusta la cifra I dell’O del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6257).
+[^9]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2024/593 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.

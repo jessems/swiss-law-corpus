@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/676"
 title: "Verordnung des EDI vom 18. Oktober 2011 über die Reserven in der sozialen Krankenversicherung (ResV-EDI)"
 short: "ResV-EDI"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2011-676-20210101-de-xml-5.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2011-676-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über die Reserven in der sozialen Krankenversicherung
 
 (ResV-EDI)
 
-vom 18. Oktober 2011 (Stand am 1. Januar 2021)
+vom 18. Oktober 2011 (Stand am 1. Januar 2025)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -54,11 +54,19 @@ Existieren keine vergleichbaren Aktiven, so ist ein marktnaher Wert durch ein Mo
 
 <sup>1</sup> Das versicherungstechnische Risiko wird für ein Normaljahr quantifiziert.
 
-<sup>2</sup> Es wird für die obligatorische Krankenpflegeversicherung, für die Taggeldversicherung (Einzel- und Kollektivversicherung) sowie für die Rückversicherung nach Artikel 28 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014[^4] (KVAG)[^5] separat ermittelt.
+<sup>2</sup>
 
-<sup>3</sup> Die Verteilung des möglichen versicherungstechnischen Erfolgs wird durch eine Normalverteilung approximiert. Deren Mittelwert entspricht dem vom Versicherer am Anfang des Jahres erwarteten Erfolg. Die Varianz wird für die einzelnen Versicherungszweige nach Absatz 2 errechnet; dabei werden das Risiko zufälliger Schwankungen der Leistungen sowie eine unerwartete Entwicklung von Leistungen und Risikoausgleich berücksichtigt.
+Es wird separat ermittelt für:
 
-<sup>4</sup> Hat der Versicherer Leistungen nach Artikel 28 KVAG[^6] rückversichern lassen, so wird dem dadurch verminderten Risiko Rechnung getragen.
+- a. die obligatorische Krankenpflegeversicherung für die Schweiz;
+- b. die obligatorische Krankenpflegeversicherung für die Europäische Union, Island, Norwegen und das Vereinigte Königreich;
+- c. die Einzeltaggeldversicherung;
+- d. die kollektive Taggeldversicherung;
+- e. die Rückversicherung nach Artikel 28 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014[^4] (KVAG).[^5]
+
+<sup>3</sup> Die Verteilung des möglichen versicherungstechnischen Erfolgs wird durch eine Normalverteilung approximiert. Deren Mittelwert entspricht dem vom Versicherer am Anfang des Jahres erwarteten Erfolg; dieser wird anhand einer Vergleichsmethode plausibilisiert. Die Varianz wird für die einzelnen Versicherungszweige nach Absatz 2 errechnet; dabei werden das Risiko zufälliger Schwankungen der Leistungen sowie eine unerwartete Entwicklung von Leistungen und Risikoausgleich berücksichtigt.[^6]
+
+<sup>4</sup> Hat der Versicherer Leistungen nach Artikel 28 KVAG[^7] rückversichern lassen, so wird dem dadurch verminderten Risiko Rechnung getragen.
 
 ###### Art. 4 Marktrisiko
 
@@ -86,7 +94,7 @@ Das Kreditrisiko umfasst die Bonitäts- und die Ausfallrisiken, die sich für de
 
 <sup>3</sup> Ausgehend von den verfügbaren Reserven zu Beginn des Jahres ergibt sich die Verteilung der möglichen Reservebestände am Jahresende unter Berücksichtigung der nach den Absätzen 1 und 2 aggregierten Risikoverteilung und abzüglich eines Betrags zur Deckung des Kreditrisikos.
 
-###### Art. 8[^7] Elektronisches Formular
+###### Art. 8[^8] Elektronisches Formular
 
 Die Einzelheiten des Modells zur Ermittlung der Mindesthöhe der Reserven sind in einem elektronischen Formular festgehalten. Das Formular wird im Anhang festgelegt.
 
@@ -110,13 +118,14 @@ Anhang
 
 (Art. 8)
 
-# Elektronisches Formular zur Ermittlung der Mindesthöhe der Reserven<sup>[^8]</sup>
+# Elektronisches Formular zur Ermittlung der Mindesthöhe der Reserven<sup>[^9]</sup>
 
 [^1]: SR 832.121
 [^2]: Fassung gemäss Art. 3 der V des EDI vom 25. Nov. 2015 über die Prämienregionen, in Kraft seit 1. Jan. 2016 (AS 2015 5099).
 [^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2016 angepasst.
 [^4]: SR 832.12
-[^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2016 angepasst.
-[^6]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2016 angepasst.
-[^7]: Fassung gemäss Ziff. I der V des EDI vom 5. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6257).
-[^8]: Das elektronische Formular wird nach Art. 5 Abs. 1 Bst. c des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Es kann unter www.bag.admin.ch > Versicherungen > Krankenversicherung > Versicherer und Aufsicht > Reporting > KVG-Solvenztest eingesehen werden. Es gilt die Fassung vom 6. November 2020.
+[^5]: Fassung gemäss Ziff. I der V des EDI vom 17. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 593).
+[^6]: Fassung gemäss Ziff. I der V des EDI vom 17. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 593).
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2016 angepasst.
+[^8]: Fassung gemäss Ziff. I der V des EDI vom 5. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6257).
+[^9]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/593 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
