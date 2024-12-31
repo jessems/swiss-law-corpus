@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/764"
 title: "Ordonnance du DETEC du 1<sup>er</sup> novembre 2017 sur la garantie d'origine et le marquage de l'électricité (OGOM)"
 short: "OGOM"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/764/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-764-20220101-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/764/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-764-20250101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DETEC<br>sur la garantie d’origine et le marquage de l’électr
 
 (OGOM)
 
-du 1<sup>er</sup> novembre 2017 (Etat le 1<sup>er</sup> janvier 2022)
+du 1<sup>er</sup> novembre 2017 (État le 1<sup>er</sup> janvier 2025)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC),
 
@@ -88,9 +88,9 @@ Les installations suivantes ne peuvent pas être enregistrées:
 
 ###### Art. 5 Transmission des données de production
 
-<sup>1</sup> Les données de production doivent être transmises à l’organe d’exécution sur demande du producteur par un procédé automatisé directement depuis la station de mesure. Les installations visées à l’art. 8*a*, al. 3, de l’ordonnance du 14 mars 2008 sur l’approvisionnement en électricité[^11] ne sont pas concernées par la transmission automatique.[^12]
+<sup>1</sup> Les données de production doivent être transmises à l’organe d’exécution sur demande du producteur par un procédé automatisé directement depuis la station de mesure. Les installations visées à l’art. 8*a*<sup>sexies</sup>, al. 5[^11], de l’ordonnance du 14 mars 2008 sur l’approvisionnement en électricité[^12] ne sont pas concernées par la transmission automatique.[^13]
 
-<sup>2</sup> Si pour une installation dont la puissance nominale côté courant alternatif est inférieure ou égale à 30 kVA la transmission automatique n’est pas possible, les données peuvent être transmises par l’exploitant de la station de mesure, à condition qu’il soit juridiquement distinct du producteur, ou par l’auditeur via le portail de garantie d’origine de l’organe d’exécution.[^13]
+<sup>2</sup> Si pour une installation dont la puissance nominale côté courant alternatif est inférieure ou égale à 30 kVA la transmission automatique n’est pas possible, les données peuvent être transmises par l’exploitant de la station de mesure, à condition qu’il soit juridiquement distinct du producteur, ou par l’auditeur via le portail de garantie d’origine de l’organe d’exécution.[^14]
 
 <sup>3</sup> Pour les installations qui utilisent différents agents énergétiques pour produire de l’électricité (installations hybrides), la part des différents agents énergétiques doit elle aussi être transmise.
 
@@ -130,12 +130,13 @@ Les données de production doivent être transmises à l’organe d’exécution
 
 <sup>1</sup>
 
-Le marquage de l’électricité prévu par l’art. 9, al. 3, let. b LEne[^14] doit figurer au moins une fois par année civile sur la facture d’électricité ou en annexe de celle-ci, et comporter les indications suivantes:
+Le marquage de l’électricité prévu par l’art. 9, al. 3, let. b, LEne doit figurer au moins une fois par année civile sur la facture d’électricité ou en annexe de celle-ci. Il doit comprendre une comparaison graphique du produit livré et du mix du fournisseur de l’entreprise assujettie au marquage de l’électricité et comporter les indications suivantes:
 
 - a. pourcentage des agents énergétiques utilisés pour produire l’électricité fournie;
 - b. pourcentage d’électricité produite en Suisse et à l’étranger;
-- c. année de référence;
-- d. nom et adresse de l’entreprise soumise à l’obligation de marquage.
+- c. indications concernant les émissions de CO<sub>2</sub> provenant directement de la production d’électricité et la quantité de déchets radioactifs produits selon la garantie d’origine;
+- d. année de référence;
+- e. nom et adresse de l’entreprise soumise à l’obligation de marquage.[^15]
 
 <sup>2</sup> L’entreprise soumise à l’obligation de marquage est également tenue d’informer les consommateurs finaux lorsque la facture d’électricité est transmise par une autre entreprise.
 
@@ -147,13 +148,17 @@ Le marquage de l’électricité prévu par l’art. 9, al. 3, let. b LEne[^14] 
 
 L’abrogation et la modification d’autres actessont réglementées à l’annexe 2.
 
-###### Art. 9a[^15] Disposition transitoire relative à la modification du 20 février 2019[^16]
+###### Art. 9a[^16] Disposition transitoire relative à la modification du 20 février 2019[^17]
 
 Les directives de l’annexe 1 s’appliquent pour la première fois à l’année de livraison 2019.
 
-###### Art. 9b[^17] Disposition transitoire relative à la modification du 24 novembre 2021
+###### Art. 9b[^18] Disposition transitoire relative à la modification du 24 novembre 2021
 
-Le renouvellement du certificat de conformité relatif aux indications visées à l’art. 1, al. 2, let. c à g, qui concernent une installation pour laquelle il existe un contrat de financement des frais supplémentaires au sens de l’art. 73, al. 4, LEne[^18] peut être effectué tant par un auditeur que par une personne visée à l’art. 2, al. 2<sup>bis</sup>.
+Le renouvellement du certificat de conformité relatif aux indications visées à l’art. 1, al. 2, let. c à g, qui concernent une installation pour laquelle il existe un contrat de financement des frais supplémentaires au sens de l’art. 73, al. 4, LEne[^19] peut être effectué tant par un auditeur que par une personne visée à l’art. 2, al. 2<sup>bis</sup>.
+
+###### Art. 9c[^20] Disposition transitoire relative à la modification du 20 novembre 2024
+
+Les directives de l’art. 8, al. 1, et de l’annexe 1 de la présente ordonnance dans sa version du 20 novembre 2024 s’appliquent pour la première fois à l’année de livraison 2025.
 
 ###### Art. 10 Entrée en vigueur
 
@@ -191,8 +196,8 @@ Annexe 1
 | <sup>d</sup> Part des déchets fossiles dans les usines d’incinération des ordures ménagères |  |
 
 - 1.2 Si des agents énergétiques doivent être comptabilisés dans les catégories principales «Autres énergies renouvelables» et «Agents énergétiques fossiles», toutes les sous-catégories afférentes dont la valeur est supérieure à zéro doivent être mentionnées.
-- 1.3 L’affectation à une catégorie se fonde sur la garantie d’origine selon l’art. 1 ou une garantie d’origine européenne selon l’art. 19 de la directive (UE) 2018/2001[^19]. En l’absence de garantie d’origine européenne pour la production de courant non renouvelable dans un pays européen, l’organe d’exécution peut enregistrer des garanties de remplacement correspondantes. À cet effet, une confirmation du producteur qui atteste que l’origine de la quantité d’électricité concernée n’est affectée à personne d’autre doit être transmise à l’organe d’exécution.
-- 1.4 La quantité d’électricité visée à l’art. 19 LEne[^20] est affectée à la catégorie principale «Courant au bénéfice de mesures d’encouragement» au sein de la catégorie principale «Énergies renouvelables». La part respective des agents énergétiques dont cette électricité est issue doit être indiquée dans une note.
+- 1.3 L’affectation à une catégorie se fonde sur la garantie d’origine selon l’art. 1 ou une garantie d’origine européenne selon l’art. 19 de la directive (UE) 2018/2001[^21]. En l’absence de garantie d’origine européenne pour la production de courant non renouvelable dans un pays européen, l’organe d’exécution peut enregistrer des garanties de remplacement correspondantes. À cet effet, une confirmation du producteur qui atteste que l’origine de la quantité d’électricité concernée n’est affectée à personne d’autre doit être transmise à l’organe d’exécution.
+- 1.4 La quantité d’électricité visée à l’art. 19 LEne[^22] est affectée à la catégorie principale «Courant au bénéfice de mesures d’encouragement» au sein de la catégorie principale «Énergies renouvelables». La part respective des agents énergétiques dont cette électricité est issue doit être indiquée dans une note.
 - 1.5 La part d’électricité produite en Suisse et à l’étranger est mentionnée pour chaque catégorie.
 - 1.6 L’électricité que l’entreprise ne fournit pas directement à ses propres consommateurs finaux doit être déduite du calcul du mix du fournisseur ou du mix du produit visés à l’art. 4, al. 2, OEne. Cette disposition s’applique notamment aux livraisons d’électricité convenues par contrat, concernant une ou plusieurs catégories d’agents énergétiques, à des revendeurs suisses ou étrangers ou encore à des consommateurs finaux étrangers.
 
@@ -201,55 +206,6 @@ Annexe 1
 - 2.1 Pour la livraison durant une année civile donnée, seules les garanties d’origine portant sur une période de production correspondant à cette même année civile sont acceptées.
 - 2.2 Le marquage doit faire référence aux données de l’année civile précédente.
 - 2.3 Le marquage se base sur les garanties d’origine ou de remplacement visées au ch. 1.3 qui ont été établies pour l’électricité produite durant l’année civile précédente.
-- 2.4 Le marquage se fait au moyen d’un tableau (exemple: fig. 1 ou 2). Sa taille doit être de 10 × 7 cm minimum.
-- 2.5 Si le tableau indique le mix du produit visé à l’art. 4, al. 2, OEne (exemple: fig. 2), il convient aussi de mentionner le lieu de publication commune visé à l’art. 4, al. 3, OEne.
-- Exemple d’un tableau de marquage de l’électricité répondant aux exigences minimales pour l’indication du mix du fournisseur:
-
-Figure 1
-
-| Marquage de l’électricité |  |  |
-|---|---|---|
-| Votre fournisseur de courant: | EAE ABC | (ex.) |
-| Contact: | www.evu-abc.ch, (ex.), tél. 099 999 99 99 |  |
-| Année de référence: | 2019 |  |
-| L’ensemble du courant fourni à nos clients a été produit à partir de: |  |  |
-| en % | **Total** | **En Suisse** |
-| Énergies renouvelables | **58,0 %** | **48,0 %** |
-| Énergie hydraulique | 50,0 % | 40,0 % |
-| Autres énergies renouvelables | 1,0 % | 1,0 % |
-| BiomasseDéchets urbains | 0,5 % 0,5 % | 0,5 % 0,5 % |
-| Courant au bénéfice de mesures d’encouragement<sup>1</sup> | 7,0 % | 7,0 % |
-| **Énergies non renouvelables** | **42,0 %** | **27,0 %** |
-| Énergie nucléaire | 41,0 % | 26,0 % |
-| Énergies fossiles | 1,0 % | 1,0 % |
-| Déchets urbains | 1,0 % | 1,0 % |
-| **Total** | **100,0 %** | **75,0 %** |
-| <sup>1</sup> **Courant au bénéfice de mesures d’encouragement: 40 % d’énergie hydraulique, 20 % d’énergie solaire, 7 % d’énergie éolienne, 29 % de biomasse, 1 % de déchets urbains (part renouvelable), 3 % de géothermie** |  |  |
-
-- Exemple d’un tableau de marquage de l’électricité répondant aux exigences minimales pour l’indication du mix du produit:
-
-Figure 2
-
-| Marquage de l’électricité |  |  |
-|---|---|---|
-| Votre fournisseur de courant: | EAE ABC | (ex.) |
-| Contact: | www.evu-abc.ch (ex.), tél. 099 999 99 99 |  |
-| Année de référence: | 2019 |  |
-| Le courant que nous vous avons fourni (produit XYZ) a été produit à partir de: |  |  |
-| en % | **Total** | **En Suisse** |
-| Énergies renouvelables | **99,0 %** | **97,0 %** |
-| Énergie hydraulique | 88,0 % | 88,0 % |
-| Autres énergies renouvelables | 4,0 % | 2,0 % |
-| Énergie solaire | 0,5 % | 0,5 % |
-| Énergie éolienne | 2,0 % | 0,0 % |
-| Biomasse Déchets urbains | 1,0 % 0,5 % | 1,0 % 0,5 % |
-| Courant au bénéfice de mesures d’encouragement<sup>1</sup> | 7,0 % | 7,0 % |
-| **Énergies non renouvelables** | **1,0 %** | **1,0** **%** |
-| Énergie nucléaire | 0,0 % | 0,0 % |
-| Énergies fossiles | 1,0 % | 1,0 % |
-| Déchets urbains | 1,0 % | 1,0 % |
-| **Total** | **100,0 %** | **98,0 %** |
-| <sup>1</sup> **Courant au bénéfice de mesures d’encouragement: 40 % d’énergie hydraulique, 20 % d’énergie solaire, 7 % d’énergie éolienne**, **29 % de biomasse, 1 % de déchets urbains (part renouvelable), 3 % de géothermie** |  |  |
 
 Annexe 2
 
@@ -259,15 +215,15 @@ Annexe 2
 
 I
 
-<sup>1</sup> L’ordonnance du DETEC du 24 novembre 2006 sur l’attestation du type de production et de l’origine de l’électricité [^21] est abrogée.
+<sup>1</sup> L’ordonnance du DETEC du 24 novembre 2006 sur l’attestation du type de production et de l’origine de l’électricité [^23] est abrogée.
 
-<sup>2</sup> L’ordonnance du DETEC du 15 avril 2003 sur la procédure d’expertise énergétique des chauffe-eau, des réservoirs d’eau chaude et des accumulateurs de chaleur[^22] est abrogée.
+<sup>2</sup> L’ordonnance du DETEC du 15 avril 2003 sur la procédure d’expertise énergétique des chauffe-eau, des réservoirs d’eau chaude et des accumulateurs de chaleur[^24] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^23]
+…[^25]
 
 [^1]: RS 730.01
 [^2]: Nouvelle expression selon le ch. I de l’O du DETEC du 20 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 917). Il a été tenu compte de cette mod. dans tout le texte.
@@ -279,16 +235,18 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^8]: Introduit par le ch. I de l’O du DETEC du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 829).
 [^9]: Nouvelle teneur selon le ch. I de l’O du DETEC du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 829).
 [^10]: Nouvelle teneur selon le ch. I de l’O du DETEC du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 829).
-[^11]: RS 734.71
-[^12]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 917).
+[^11]: Le renvoi a été adapté au 1er janv. 2025 en application de l’art. 12, al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^12]: RS 734.71
 [^13]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 917).
-[^14]: RS 730.0
-[^15]: Introduit par le ch. I de l’O du DETEC du 20 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 917). Erratum du 2 avr. 2019 (RO 2019 1081).
-[^16]: Nouvelle teneur selon le ch. I de l’O du DETEC du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 829).
-[^17]: Introduit par le ch. I de l’O du DETEC du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 829).
-[^18]: RS 730.0
-[^19]: Directive (UE) 2018/2001 du Parlement européen et du Conseil du 11 décembre 2018 relative à la promotion de l’utilisation de l’énergie produite à partir de sources renouvelables, version du JO L 328 du 21.12.2018, p. 82.
-[^20]: RS 730.0
-[^21]: [RO 2006 5361, 2008 1221, 2011 4103, 2012 5825, 2013 3657]
-[^22]: [RO 1999 207]
-[^23]: Les mod. peuvent être consultées au RO 2017 6939.
+[^14]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 917).
+[^15]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 702).
+[^16]: Introduit par le ch. I de l’O du DETEC du 20 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 917). Erratum du 2 avr. 2019 (RO 2019 1081).
+[^17]: Nouvelle teneur selon le ch. I de l’O du DETEC du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 829).
+[^18]: Introduit par le ch. I de l’O du DETEC du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 829).
+[^19]: RS 730.0
+[^20]: Introduit par l’annexe ch. 5 de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 702).
+[^21]: Directive (UE) 2018/2001 du Parlement européen et du Conseil du 11 décembre 2018 relative à la promotion de l’utilisation de l’énergie produite à partir de sources renouvelables, version du JO L 328 du 21.12.2018, p. 82.
+[^22]: RS 730.0
+[^23]: [RO 2006 5361; 2008 1221; 2011 4103; 2012 5825; 2013 3657]
+[^24]: [RO 1999 207]
+[^25]: Les mod. peuvent être consultées au RO 2017 6939.

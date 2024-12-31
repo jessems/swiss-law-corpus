@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/764"
 title: "Verordnung des UVEK vom 1. November 2017 über den Herkunftsnachweis und die Stromkennzeichnung (HKSV)"
 short: "HKSV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/764/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-764-20220101-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/764/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2017-764-20250101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des UVEK<br>über den Herkunftsnachweis und die Stromkennzeichnung
 
 (HKSV)
 
-vom 1. November 2017 (Stand am 1. Januar 2022)
+vom 1. November 2017 (Stand am 1. Januar 2025)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK),
 
@@ -88,9 +88,9 @@ Nicht registriert werden können Anlagen mit:
 
 ###### Art. 5 Übermittlung der Produktionsdaten
 
-<sup>1</sup> Die Produktionsdaten müssen der Vollzugsstelle im Auftrag des Produzenten über ein automatisiertes Verfahren unmittelbar von der Messstelle aus übermittelt werden. Von der automatisierten Übermittlung ausgenommen sind Anlagen nach Artikel 8*a* Absatz 3 der Stromversorgungsverordnung vom 14. März 2008[^11].[^12]
+<sup>1</sup> Die Produktionsdaten müssen der Vollzugsstelle im Auftrag des Produzenten über ein automatisiertes Verfahren unmittelbar von der Messstelle aus übermittelt werden. Von der automatisierten Übermittlung ausgenommen sind Anlagen nach Artikel<br>8*a*<sup>sexies</sup> Absatz 5[^11] der Stromversorgungsverordnung vom 14. März 2008[^12].[^13]
 
-<sup>2</sup> Ist bei Anlagen mit einer wechselstromseitigen Nennleistung von 30 oder weniger kVA eine automatisierte Übermittlung nicht möglich, so können die Daten durch die Betreiberin der Messstelle, sofern diese vom Produzenten rechtlich entflochten ist, oder durch die Auditorin über das Herkunftsnachweis-Portal der Vollzugsstelle übermittelt werden.[^13]
+<sup>2</sup> Ist bei Anlagen mit einer wechselstromseitigen Nennleistung von 30 oder weniger kVA eine automatisierte Übermittlung nicht möglich, so können die Daten durch die Betreiberin der Messstelle, sofern diese vom Produzenten rechtlich entflochten ist, oder durch die Auditorin über das Herkunftsnachweis-Portal der Vollzugsstelle übermittelt werden.[^14]
 
 <sup>3</sup> Bei Anlagen, in denen zur Produktion von Elektrizität verschiedene Energieträger eingesetzt werden (Hybridanlagen), müssen zusätzlich die Anteile der verschiedenen Energieträger übermittelt werden.
 
@@ -130,12 +130,13 @@ Die Produktionsdaten müssen der Vollzugsstelle spätestens übermittelt werden:
 
 <sup>1</sup>
 
-Die Stromkennzeichnung nach Artikel 9 Absatz 3 Buchstabe b EnG[^14] muss mindestens einmal pro Kalenderjahr auf der Elektrizitätsrechnung oder zusammen mit dieser erfolgen und folgende Angaben enthalten:
+Die Stromkennzeichnung nach Artikel 9 Absatz 3 Buchstabe b EnG muss mindestens einmal pro Kalenderjahr auf der Elektrizitätsrechnung oder zusammen mit dieser erfolgen. Sie muss eine grafische Gegenüberstellung des gelieferten Produkts mit dem Lieferantenmix des stromkennzeichnungspflichtigen Unternehmens mit den folgenden Angaben enthalten:
 
-- a. die prozentualen Anteile der eingesetzten Energieträger an der gelieferten Elektrizität;
-- b. die prozentualen Anteile der Elektrizität, die im Inland und im Ausland produziert wurden;
-- c. das Bezugsjahr;
-- d. den Namen und die Kontaktstelle des kennzeichnungspflichtigen Unternehmens.
+- a. den prozentualen Anteilen der eingesetzten Energieträger an der gelieferten Elektrizität;
+- b. den prozentualen Anteilen der Elektrizität, die im Inland und im Ausland produziert wurden;
+- c. den Angaben zu den durch die Stromproduktion direkt verursachten Emissionen an CO<sub>2</sub> sowie zu der Menge anfallender radioaktiver Abfälle gemäss dem Herkunftsnachweis;
+- d. dem Bezugsjahr;
+- e. dem Namen und der Kontaktstelle des kennzeichnungspflichtigen Unternehmens.[^15]
 
 <sup>2</sup> Das kennzeichnungspflichtige Unternehmen ist auch dann für die Information der Endverbraucherinnen und Endverbraucher verantwortlich, wenn die Elektrizitätsrechnung von einem anderen Unternehmen zugestellt wird.
 
@@ -147,13 +148,17 @@ Die Stromkennzeichnung nach Artikel 9 Absatz 3 Buchstabe b EnG[^14] muss mindest
 
 Die Aufhebung und die Änderung anderer Erlasse werden in Anhang 2 geregelt.
 
-###### Art. 9a[^15] Übergangsbestimmung zur Änderung vom 20. Februar 2019[^16]
+###### Art. 9a[^16] Übergangsbestimmung zur Änderung vom 20. Februar 2019[^17]
 
 Die Vorgaben in Anhang 1 gelten erstmals für das Lieferjahr 2019.
 
-###### Art. 9b[^17] Übergangsbestimmung zur Änderung vom 24. November 2021
+###### Art. 9b[^18] Übergangsbestimmung zur Änderung vom 24. November 2021
 
-Muss die Beglaubigung der Angaben nach Artikel 1 Absatz 2 Buchstaben c–g bei einer Anlage erneuert werden, für die ein Vertrag zur Mehrkostenfinanzierung nach Artikel 73 Absatz 4 EnG[^18] besteht, so kann diese Erneuerung sowohl von einer Auditorin als auch von einer Person nach Artikel 2 Absatz 2<sup>bis</sup> vorgenommen werden.
+Muss die Beglaubigung der Angaben nach Artikel 1 Absatz 2 Buchstaben c–g bei einer Anlage erneuert werden, für die ein Vertrag zur Mehrkostenfinanzierung nach Artikel 73 Absatz 4 EnG[^19] besteht, so kann diese Erneuerung sowohl von einer Auditorin als auch von einer Person nach Artikel 2 Absatz 2<sup>bis</sup> vorgenommen werden.
+
+###### Art. 9c[^20] Übergangsbestimmung zur Änderung vom 20. November 2024
+
+Die Vorgaben nach Artikel 8 Absatz 1 und Anhang 1 dieser Verordnung in der Fassung vom 20. November 2024 gelten erstmals für das Lieferjahr 2025.
 
 ###### Art. 10 Inkrafttreten
 
@@ -191,8 +196,8 @@ Anhang 1
 | <sup>d</sup> Fossile Anteile der Siedlungsabfälle in Kehrichtverbrennungsanlagen |  |
 
 - 1.2 Sind in den Hauptkategorien «übrige erneuerbare Energien» und «fossile Energieträger» Anteile zu verbuchen, so müssen diejenigen dazugehörenden Unterkategorien aufgeführt werden, bei denen der Wert grösser als Null ist.
-- 1.3 Als Basis für die Zuteilung zu einer Kategorie dient der Herkunftsnachweis nach Artikel 1 oder ein europäischer Herkunftsnachweis nach Artikel 19 der Richtlinie (EU) 2018/2001[^19]. Werden für die Stromproduktion aus nicht erneuerbaren Energien in einem europäischen Land keine europäischen Herkunftsnachweise ausgestellt, so kann die Vollzugsstelle entsprechende Ersatznachweise erfassen. Dazu muss bei der Vollzugsstelle eine Bestätigung des Produzenten eingereicht werden, wonach die Herkunft der entsprechenden Elektrizitätsmenge niemand anderem zugeteilt wird.
-- 1.4 Die nach Artikel 19 EnG[^20] ausgewiesene Elektrizitätsmenge wird der Hauptkategorie «geförderter Strom» in der Hauptkategorie «erneuerbare Energien» zugeschlagen. Die Aufteilung der Energieträger muss in einer Fussnote aufgeführt werden.
+- 1.3 Als Basis für die Zuteilung zu einer Kategorie dient der Herkunftsnachweis nach Artikel 1 oder ein europäischer Herkunftsnachweis nach Artikel 19 der Richtlinie (EU) 2018/2001[^21]. Werden für die Stromproduktion aus nicht erneuerbaren Energien in einem europäischen Land keine europäischen Herkunftsnachweise ausgestellt, so kann die Vollzugsstelle entsprechende Ersatznachweise erfassen. Dazu muss bei der Vollzugsstelle eine Bestätigung des Produzenten eingereicht werden, wonach die Herkunft der entsprechenden Elektrizitätsmenge niemand anderem zugeteilt wird.
+- 1.4 Die nach Artikel 19 EnG[^22] ausgewiesene Elektrizitätsmenge wird der Hauptkategorie «geförderter Strom» in der Hauptkategorie «erneuerbare Energien» zugeschlagen. Die Aufteilung der Energieträger muss in einer Fussnote aufgeführt werden.
 - 1.5 Jede Kategorie enthält die Angabe der Anteile der im Inland bzw. im Ausland produzierten Elektrizität.
 - 1.6 Nicht direkt an die eigenen Endverbraucherinnen und Endverbraucher gelieferte Elektrizität muss für die Berechnung des Lieferanten- oder des Produktemixes nach Artikel 4 Absatz 2 EnV in Abzug gebracht werden. Dies gilt insbesondere für vertraglich vereinbarte Lieferungen von Elektrizität einer oder mehrerer Energieträger-Kategorien an in- oder ausländische Wiederverkäufer oder an ausländische Endverbraucherinnen und Endverbraucher.
 
@@ -201,55 +206,6 @@ Anhang 1
 - 2.1 Für die Lieferung in einem bestimmten Kalenderjahr sind nur Herkunftsnachweise mit einem Produktionszeitraum aus diesem Kalenderjahr zulässig.
 - 2.2 Die Kennzeichnung muss sich auf die Daten des vorangegangenen Kalenderjahrs beziehen.
 - 2.3 Grundlage für die Kennzeichnung bilden die Herkunfts- oder Ersatznachweise gemäss Ziffer 1.3, die für die im vergangenen Kalenderjahr produzierte Elektrizität ausgestellt wurden.
-- 2.4 Die Kennzeichnung erfolgt mittels Tabelle, entsprechend dem Beispiel in Figur 1 oder Figur 2. Deren Masse müssen mindestens 10 × 7 cm betragen.
-- 2.5 Wird in der Tabelle der Produktemix nach Artikel 4 Absatz 2 EnV angegeben (Beispiel: Figur 2), so ist auch auf den Fundort der gemeinsamen Veröffentlichung nach Artikel 4 Absatz 3 hinzuweisen.
-- Beispiel einer Tabelle zur Kennzeichnung von Elektrizität nach den Mindestanforderungen für die Angabe des Lieferantenmixes:
-
-Figur 1
-
-| Stromkennzeichnung |  |  |
-|---|---|---|
-| Ihr Stromlieferant: | EVU ABC | (Bsp.) |
-| Kontakt: | www.evu-abc.ch, (Bsp.), Tel. 099 999 99 99 |  |
-| Bezugsjahr: | 2019 |  |
-| Der gesamthaft unseren Kundinnen und Kunden gelieferte Strom wurde produziert aus: |  |  |
-| in % | **Total** | **aus der Schweiz** |
-| erneuerbaren Energien | **58,0 %** | **48,0 %** |
-| Wasserkraft | 50,0 % | 40,0 % |
-| übrige erneuerbare Energien | 1,0 % | 1,0 % |
-| BiomasseSiedlungsabfälle | 0,5 % 0,5 % | 0,5 % 0,5 % |
-| geförderter Strom<sup>1</sup> | 7,0 % | 7,0 % |
-| **nicht erneuerbaren Energien** | **42,0 %** | **27,0 %** |
-| Kernenergie | 41,0 % | 26,0 % |
-| fossile Energieträger | 1,0 % | 1,0 % |
-| Siedlungsabfälle | 1,0 % | 1,0 % |
-| **Total** | **100,0 %** | **75,0 %** |
-| <sup>1</sup> **Geförderter Strom: 40 % Wasserkraft, 20 % Sonnenenergie, 7 % Windener****gie, 29 % Biomasse, 1 % Siedlungsabfälle (erneuerbarer Anteil), 3 % Geothermie** |  |  |
-
-- Beispiel einer Tabelle zur Kennzeichnung von Elektrizität nach den Mindestanforderungen für die Angabe des Produktemixes:
-
-Figur 2
-
-| Stromkennzeichnung |  |  |
-|---|---|---|
-| Ihr Stromlieferant: | EVU ABC | (Bsp.) |
-| Kontakt: | www.evu-abc.ch (Bsp.), Tel. 099 999 99 99 |  |
-| Bezugsjahr: | 2019 |  |
-| Der Ihnen gelieferte Strom (Stromprodukt XYZ) wurde produziert aus: |  |  |
-| in % | **Total** | **aus der Schweiz** |
-| erneuerbaren Energien | **99,0 %** | **97,0 %** |
-| Wasserkraft | 88,0 % | 88,0 % |
-| übrige erneuerbare Energien | 4,0 % | 2,0 % |
-| Sonnenenergie | 0,5 % | 0,5 % |
-| Windenergie | 2,0 % | 0,0 % |
-| BiomasseSiedlungsabfälle | 1,0 % 0,5 % | 1,0 % 0,5 % |
-| geförderter Strom<sup>1</sup> | 7,0 % | 7,0 % |
-| **nicht erneuerbaren Energien** | **1,0 %** | **1,0** **%** |
-| Kernenergie | 0,0 % | 0,0 % |
-| fossile Energieträger | 1,0 % | 1,0 % |
-| Siedlungsabfälle | 1,0 % | 1,0 % |
-| **Total** | **100,0 %** | **98,0 %** |
-| <sup>1</sup> **Geförderter Strom: 40 % Wasserkraft, 20 % Sonnenenergie, 7 % Windenergie, 29 % Biomasse, 1 % Siedlungsabfälle (erneuerbarer Anteil), 3 % Geothermie** |  |  |
 
 Anhang 2
 
@@ -259,15 +215,15 @@ Anhang 2
 
 I
 
-<sup>1</sup>Die Herkunftsnachweis-Verordnung vom 24. November 2006[^21] wird aufgehoben.
+<sup>1</sup>Die Herkunftsnachweis-Verordnung vom 24. November 2006[^23] wird aufgehoben.
 
-<sup>2</sup> Die Verordnung des UVEK vom 15. April 2003[^22] über das energietechnische Prüfverfahren für Wasserwärmer, Warmwasser- und Wärmespeicher wird aufgehoben.
+<sup>2</sup> Die Verordnung des UVEK vom 15. April 2003[^24] über das energietechnische Prüfverfahren für Wasserwärmer, Warmwasser- und Wärmespeicher wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^23]
+…[^25]
 
 [^1]: SR 730.01
 [^2]: Ausdruck gemäss Ziff. I der V des UVEK vom 20. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 917). Diese Änd. wurde im ganzen Erlass berücksichtigt.
@@ -279,16 +235,18 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^8]: Eingefügt durch Ziff. I der V des UVEK vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 829).
 [^9]: Fassung gemäss Ziff. I der V des UVEK vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 829).
 [^10]: Fassung gemäss Ziff. I der V des UVEK vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 829).
-[^11]: SR 734.71
-[^12]: Fassung gemäss Ziff. I der V des UVEK vom 20. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 917).
+[^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Januar 2025 angepasst.
+[^12]: SR 734.71
 [^13]: Fassung gemäss Ziff. I der V des UVEK vom 20. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 917).
-[^14]: SR 730.0
-[^15]: Eingefügt durch Ziff. I der V des UVEK vom 20. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 917). Berichtigung vom 2. April 2019 (AS 2019 1081).
-[^16]: Fassung gemäss Ziff. I der V des UVEK vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 829).
-[^17]: Eingefügt durch Ziff. I der V des UVEK vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 829).
-[^18]: SR 730.0
-[^19]: Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, Fassung gemäss ABl. L 328 vom 21.12.2018, S. 82.
-[^20]: SR 730.0
-[^21]: [AS 2006 5361; 2008 1221; 2011 4103; 2012 5825; 2013 3657]
-[^22]: [AS 2003 769]
-[^23]: Die Änderungen können unter AS 2017 6939 konsultiert werden.
+[^14]: Fassung gemäss Ziff. I der V des UVEK vom 20. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 917).
+[^15]: Fassung gemäss Anhang Ziff. 5 der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^16]: Eingefügt durch Ziff. I der V des UVEK vom 20. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 917). Berichtigung vom 2. April 2019 (AS 2019 1081).
+[^17]: Fassung gemäss Ziff. I der V des UVEK vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 829).
+[^18]: Eingefügt durch Ziff. I der V des UVEK vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 829).
+[^19]: SR 730.0
+[^20]: Eingefügt durch Anhang Ziff. 5 der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^21]: Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, Fassung gemäss ABl. L 328 vom 21.12.2018, S. 82.
+[^22]: SR 730.0
+[^23]: [AS 2006 5361; 2008 1221; 2011 4103; 2012 5825; 2013 3657]
+[^24]: [AS 2003 769]
+[^25]: Die Änderungen können unter AS 2017 6939 konsultiert werden.
