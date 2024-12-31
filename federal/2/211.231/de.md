@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/782"
 title: "Bundesgesetz vom 18. Juni 2004 über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz, PartG)"
 short: "PartG"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2005-782-20230101-de-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2005-782-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die eingetragene Partnerschaft <br>gleichgeschlechtlicher 
 
 (Partnerschaftsgesetz, PartG)
 
-vom 18. Juni 2004 (Stand am 1. Januar 2023)
+vom 18. Juni 2004 (Stand am 1. Januar 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -46,22 +46,36 @@ Aufgehoben
 
 ## 3. Abschnitt: Ungültigkeit
 
-###### Art. 9 Unbefristete Ungültigkeit
+###### Art. 9[^7] Absolute Ungültigkeitsgründe: Allgemeine Gründe
 
-<sup>1</sup>
+Die eingetragene Partnerschaft wird für ungültig erklärt, wenn:
 
-Jede Person, die ein Interesse hat, kann jederzeit beim Gericht auf Ungültigkeit der eingetragenen Partnerschaft klagen, wenn:
+- a. zur Zeit der Eintragung eine der Partnerinnen oder einer der Partner in eingetragener Partnerschaft lebte oder verheiratet war und die frühere eingetragene Partnerschaft oder Ehe nicht aufgelöst worden ist;
+- b. zur Zeit der Eintragung der Partnerschaft eine der Partnerinnen oder einer der Partner nicht urteilsfähig war und seither nicht wieder urteilsfähig geworden ist;
+- c. die Partnerinnen oder Partner Verwandte in gerader Linie, Geschwister oder Halbgeschwister sind;
+- d. eine der Partnerinnen oder einer der Partner nicht eine Lebensgemeinschaft begründen, sondern die Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und Ausländern umgehen will;
+- e. eine der Partnerinnen oder einer der Partner der Eintragung der Partnerschaft nicht aus freiem Willen zugestimmt hat.
 
-- a. zur Zeit der Eintragung der Partnerschaft eine der Partnerinnen oder einer der Partner nicht urteilsfähig war und seither nicht wieder urteilsfähig geworden ist;
-- b.[^7] die Partnerinnen oder Partner Verwandte in gerader Linie, Geschwister oder Halbgeschwister sind;
-- b<sup>bis</sup>.[^8] zur Zeit der Eintragung eine der Partnerinnen oder einer der Partner bereits in eingetragener Partnerschaft lebte oder verheiratet war und die frühere eingetragene Partnerschaft oder Ehe nicht aufgelöst worden ist;
-- c.[^9] eine der Partnerinnen oder einer der Partner nicht eine Lebensgemeinschaft begründen, sondern die Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und Ausländern umgehen will;
-- d.[^10] eine der Partnerinnen oder einer der Partner der Eintragung der Partnerschaft nicht aus freiem Willen zugestimmt hat;
-- e.[^11] eine der Partnerinnen oder einer der Partner minderjährig ist, es sei denn, die Aufrechterhaltung der Eintragung entspricht den überwiegenden Interessen dieser Partnerin oder dieses Partners.
+###### Art. 9a[^8] Absolute Ungültigkeitsgründe: Eingetragene Partnerschaften mit Minderjährigen
 
-<sup>2</sup> Während des Bestehens einer eingetragenen Partnerschaft wird die Klage von der zuständigen Behörde am Wohnsitz der Partnerinnen oder Partner von Amtes wegen erhoben. Soweit dies mit ihren Aufgaben vereinbar ist, melden die Behörden des Bundes und der Kantone der für die Klage zuständigen Behörde, wenn sie Anlass zur Annahme haben, dass ein Ungültigkeitsgrund vorliegt.[^12]
+<sup>1</sup> Die eingetragene Partnerschaft wird vom Gericht für ungültig erklärt, wenn eine der Partnerinnen oder einer der Partner zur Zeit der Eintragung der Partnerschaft minderjährig war und sie oder er im Zeitpunkt der Einreichung der Ungültigkeitsklage das 25. Altersjahr noch nicht vollendet hat.
 
-###### Art. 10 Befristete Ungültigkeit
+<sup>2</sup>
+
+Die eingetragene Partnerschaft bleibt jedoch gültig, wenn die betreffende Partnerin oder der betreffende Partner:
+
+- a. noch minderjährig ist und das Gericht ausnahmsweise zum Schluss kommt, dass die Aufrechterhaltung der Partnerschaft ihren oder seinen überwiegenden Interessen und ihrem oder seinem freien Willen entspricht; oder
+- b. volljährig geworden ist und das Gericht zum Schluss kommt, dass sie oder er aus freiem Willen erklärt, an der Partnerschaft festhalten zu wollen.
+
+###### Art. 9b[^9] Absolute Ungültigkeitsgründe: Klage
+
+<sup>1</sup> Die Klage auf Ungültigkeit der eingetragenen Partnerschaft ist von der zuständigen kantonalen Behörde am Wohnsitz der Partnerinnen oder Partner von Amtes wegen zu erheben; überdies kann jede Person klagen, die ein Interesse hat. Soweit dies mit ihren Aufgaben vereinbar ist, melden die Behörden des Bundes und der Kantone der für die Klage zuständigen Behörde, wenn sie Anlass zur Annahme haben, dass ein Ungültigkeitsgrund vorliegt.
+
+<sup>2</sup> Nach Auflösung der Partnerschaft wird deren Ungültigkeit nicht mehr von Amtes wegen verfolgt; es kann aber jede Person, die ein Interesse hat, die Ungültigerklärung verlangen.
+
+<sup>3</sup> Die Klage kann jederzeit eingereicht werden. Auf Ungültigkeit wegen Minderjährigkeit einer Partnerin oder eines Partners zur Zeit der Eintragung der Partnerschaft kann jedoch nur geklagt werden, bevor die betreffende Partnerin oder der betreffende Partner das 25. Altersjahr vollendet hat.
+
+###### Art. 10 Relative Ungültigkeitsgründe[^10]
 
 <sup>1</sup> Eine Partnerin oder ein Partner kann beim Gericht auf Ungültigkeit der eingetragenen Partnerschaft wegen Willensmängeln klagen.
 
@@ -83,7 +97,7 @@ Jede Person, die ein Interesse hat, kann jederzeit beim Gericht auf Ungültigkei
 
 Die beiden Partnerinnen oder Partner leisten einander Beistand und nehmen aufeinander Rücksicht.
 
-###### Art. 12a[^13] Name
+###### Art. 12a[^11] Name
 
 <sup>1</sup> Die Partnerinnen oder Partner behalten ihren Namen.
 
@@ -91,7 +105,7 @@ Die beiden Partnerinnen oder Partner leisten einander Beistand und nehmen aufein
 
 ###### Art. 13 Unterhalt
 
-<sup>1</sup> Die beiden Partnerinnen oder Partner sorgen gemeinsam nach ihren Kräften für den gebührenden Unterhalt ihrer Gemeinschaft. Im Übrigen gelten die Artikel 163–165 des Zivilgesetzbuches (ZGB)<sup>[^14]</sup> sinngemäss.[^15]
+<sup>1</sup> Die beiden Partnerinnen oder Partner sorgen gemeinsam nach ihren Kräften für den gebührenden Unterhalt ihrer Gemeinschaft. Im Übrigen gelten die Artikel 163–165 des Zivilgesetzbuches (ZGB)<sup>[^12]</sup> sinngemäss.[^13]
 
 <sup>2</sup> Können sie sich nicht verständigen, so setzt das Gericht auf Antrag die Geldbeiträge an den Unterhalt fest. Diese können für die Zukunft und für das Jahr vor Einreichung des Begehrens gefordert werden.
 
@@ -139,7 +153,7 @@ Auf Antrag muss das Gericht:
 
 <sup>3</sup> Eine Partnerin oder ein Partner kann den Antrag auch stellen, wenn die oder der andere das Zusammenleben grundlos ablehnt.
 
-<sup>3bis</sup> Hat eine Partnerin oder ein Partner das minderjährige Kind der oder des anderen adoptiert, so trifft das Gericht nach den Artikeln 270–327*c* ZGB[^16] die nötigen Massnahmen.[^17]
+<sup>3bis</sup> Hat eine Partnerin oder ein Partner das minderjährige Kind der oder des anderen adoptiert, so trifft das Gericht nach den Artikeln 270–327*c* ZGB[^14] die nötigen Massnahmen.[^15]
 
 <sup>4</sup> Verändern sich die Verhältnisse, so passt das Gericht auf Antrag die Massnahmen an oder hebt sie auf.
 
@@ -185,9 +199,9 @@ Steht ein Vermögenswert im Miteigentum der beiden Partnerinnen oder Partner und
 
 ###### Art. 25 Vermögensvertrag
 
-<sup>1</sup> Die beiden Partnerinnen oder Partner können in einem Vermögensvertrag eine besondere Regelung vereinbaren für den Fall, dass die eingetragene Partnerschaft aufgelöst wird. Namentlich können sie vereinbaren, dass das Vermögen nach den Artikeln 196–219 ZGB[^18] geteilt wird.[^19]
+<sup>1</sup> Die beiden Partnerinnen oder Partner können in einem Vermögensvertrag eine besondere Regelung vereinbaren für den Fall, dass die eingetragene Partnerschaft aufgelöst wird. Namentlich können sie vereinbaren, dass das Vermögen nach den Artikeln 196–219 ZGB[^16] geteilt wird.[^17]
 
-<sup>2</sup> …[^20]
+<sup>2</sup> …[^18]
 
 <sup>3</sup> Der Vermögensvertrag muss öffentlich beurkundet und von den vertragsschliessenden Personen sowie gegebenenfalls vom gesetzlichen Vertreter unterzeichnet werden.
 
@@ -195,19 +209,19 @@ Steht ein Vermögenswert im Miteigentum der beiden Partnerinnen oder Partner und
 
 ## 3. Abschnitt: Besondere Wirkungen
 
-###### Art. 26[^21]
+###### Art. 26[^19]
 
 ###### Art. 27 Kinder der Partnerin oder des Partners
 
 <sup>1</sup> Hat eine Person Kinder, so steht ihre Partnerin oder ihr Partner ihr in der Erfüllung der Unterhaltspflicht und in der Ausübung der elterlichen Sorge in angemessener Weise bei und vertritt sie, wenn die Umstände es erfordern. Elternrechte bleiben jedoch in allen Fällen gewahrt.
 
-<sup>2</sup> Die Vormundschaftsbehörde kann unter den Voraussetzungen von Artikel 274*a* ZGB[^22] bei Aufhebung des Zusammenlebens und bei Auflösung der eingetragenen Partnerschaft einen Anspruch auf persönlichen Verkehr einräumen.
+<sup>2</sup> Die Vormundschaftsbehörde kann unter den Voraussetzungen von Artikel 274*a* ZGB[^20] bei Aufhebung des Zusammenlebens und bei Auflösung der eingetragenen Partnerschaft einen Anspruch auf persönlichen Verkehr einräumen.
 
-###### Art. 27a[^23] Stiefkindadoption
+###### Art. 27a[^21] Stiefkindadoption
 
-Hat eine Person das minderjährige Kind ihrer Partnerin oder ihres Partners adoptiert, so sind die Artikel 270–327*c* ZGB[^24] sinngemäss anwendbar.
+Hat eine Person das minderjährige Kind ihrer Partnerin oder ihres Partners adoptiert, so sind die Artikel 270–327*c* ZGB[^22] sinngemäss anwendbar.
 
-###### Art. 28[^25] Adoption und Fortpflanzungsmedizin
+###### Art. 28[^23] Adoption und Fortpflanzungsmedizin
 
 Personen, die in eingetragener Partnerschaft leben, sind weder zur gemeinschaftlichen Adoption noch zu fortpflanzungsmedizinischen Verfahren zugelassen.
 
@@ -229,7 +243,7 @@ Jede Partnerin oder jeder Partner kann die Auflösung der eingetragenen Partners
 
 ## 2. Abschnitt: Folgen
 
-###### Art. 30a[^26] Name
+###### Art. 30a[^24] Name
 
 Die Person, die ihren Namen bei der Eintragung der Partnerschaft geändert hat, behält diesen Namen nach der Auflösung; sie kann aber jederzeit gegenüber der Zivil- standsbeamtin oder dem Zivilstandsbeamten erklären, dass sie wieder ihren Ledignamen tragen will.
 
@@ -242,7 +256,7 @@ Die Person, die ihren Namen bei der Eintragung der Partnerschaft geändert hat, 
 Unter Vorbehalt einer abweichenden Anordnung kann die Partnerin oder der Partner keine Ansprüche aus Verfügungen von Todes wegen erheben:
 
 - 1. nach der gerichtlichen Auflösung der Partnerschaft;
-- 2. nach dem Tod der Erblasserin oder des Erblassers während eines Auflösungsverfahrens, das den Verlust des Pflichtteilsanspruchs der überlebenden Partnerin oder des überlebenden Partners bewirkt.[^27]
+- 2. nach dem Tod der Erblasserin oder des Erblassers während eines Auflösungsverfahrens, das den Verlust des Pflichtteilsanspruchs der überlebenden Partnerin oder des überlebenden Partners bewirkt.[^25]
 
 ###### Art. 32 Zuteilung der gemeinsamen Wohnung
 
@@ -264,11 +278,11 @@ Die während der Dauer der eingetragenen Partnerschaft erworbenen Austrittsleist
 
 <sup>3</sup> Ferner kann eine Person angemessene Unterhaltsbeiträge verlangen, wenn sie durch die Auflösung der eingetragenen Partnerschaft in Bedürftigkeit gerät und der Partnerin oder dem Partner die Bezahlung von Unterhaltsbeiträgen nach den gesamten Umständen zugemutet werden kann.
 
-<sup>4</sup> Im Übrigen sind die Artikel 125 Absätze 2 und 3 sowie 126–134 ZGB[^28] sinngemäss anwendbar.[^29]
+<sup>4</sup> Im Übrigen sind die Artikel 125 Absätze 2 und 3 sowie 126–134 ZGB[^26] sinngemäss anwendbar.[^27]
 
-# 4a. Kapitel: Umwandlung der eingetragenen Partnerschaft in eine Ehe[^30]
+# 4a. Kapitel: Umwandlung der eingetragenen Partnerschaft in eine Ehe[^28]
 
-###### Art. 35[^31] Umwandlungserklärung
+###### Art. 35[^29] Umwandlungserklärung
 
 <sup>1</sup> Eingetragene Partnerinnen oder Partner können jederzeit gemeinsam vor jeder Zivilstandsbeamtin oder jedem Zivilstandsbeamten erklären, dass sie ihre eingetragene Partnerschaft in eine Ehe umwandeln wollen.
 
@@ -278,7 +292,7 @@ Die während der Dauer der eingetragenen Partnerschaft erworbenen Austrittsleist
 
 <sup>4</sup> Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-###### Art. 35a[^32] Wirkungen der Umwandlungserklärung
+###### Art. 35a[^30] Wirkungen der Umwandlungserklärung
 
 <sup>1</sup> Sobald die Umwandlungserklärung vorliegt, gelten die bisherigen eingetragenen Partnerinnen oder Partner als verheiratet.
 
@@ -296,11 +310,17 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 ###### Art. 37 Koordination mit Änderungen anderer Erlasse
 
-### …[^33]
+### …[^31]
 
-###### Art. 37a[^34] Übergangsbestimmung zur Änderung vom 30. September 2011
+###### Art. 37a[^32] Übergangsbestimmung zur Änderung vom 30. September 2011
 
 Wurde die Partnerschaft vor dem Inkrafttreten der Änderung vom 30. September 2011 des Zivilgesetzbuches eingetragen, so können die Partnerinnen oder Partner binnen Jahresfrist seit dem Inkrafttreten dieser Änderung gegenüber der Zivilstandsbeamtin oder dem Zivilstandsbeamten erklären, dass sie den Ledignamen der einen Partnerin oder des einen Partners als gemeinsamen Namen tragen wollen.
+
+###### Art. 37b[^33] Übergangsbestimmungen zur Änderung vom 14. Juni 2024
+
+<sup>1</sup> Für die Ungültigkeit von Partnerschaften mit Minderjährigen, die vor dem Inkrafttreten der Änderung vom 14. Juni 2024 eingetragen wurden, gilt das neue Recht.
+
+<sup>2</sup> Haben beide Partnerinnen oder beide Partner im Zeitpunkt des Inkrafttretens dieser Änderung das 18. Altersjahr vollendet, so kann der Ungültigkeitsgrund nur von der Partnerin oder dem Partner geltend gemacht werden, die oder der zur Zeit der Eintragung minderjährig war und im Zeitpunkt der Einreichung der Ungültigkeitsklage das 25. Altersjahr noch nicht vollendet hat.
 
 ###### Art. 38 Referendum und Inkrafttreten
 
@@ -308,7 +328,7 @@ Wurde die Partnerschaft vor dem Inkrafttreten der Änderung vom 30. September 20
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2007[^35]
+Datum des Inkrafttretens: 1. Januar 2007[^34]
 
 Anhang
 
@@ -318,7 +338,7 @@ Anhang
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^36]
+…[^35]
 
 [^1]: SR 101
 [^2]: BBl 2003 1288
@@ -326,33 +346,32 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^4]: AS 2021 747
 [^5]: Aufgehoben durch Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), mit Wirkung seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
 [^6]: Aufgehoben durch Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), mit Wirkung seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^7]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^8]: Eingefügt durch Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^9]: Eingefügt durch Anhang Ziff. II 5 des BG vom 16. Dez. 2005 über Ausländerinnen und Ausländer, in Kraft seit 1. Jan. 2008 (AS 2007 5437; BBl 2002 3709).
-[^10]: Eingefügt durch Ziff. I 4 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangs- heiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
-[^11]: Eingefügt durch Ziff. I 4 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangs- heiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
-[^12]: Letzter Satz eingefügt durch Ziff. I 4 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
-[^13]: Eingefügt durch Ziff. II 2 des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^7]: Fassung gemäss Anhang Ziff. 3 des BG vom 14. Juni 2024 (Massnahmen gegen Minderjährigenheiraten), in Kraft seit 1. Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^8]: Eingefügt durch Anhang Ziff. 3 des BG vom 14. Juni 2024 (Massnahmen gegen Minderjährigenheiraten), in Kraft seit 1. Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^9]: Eingefügt durch Anhang Ziff. 3 des BG vom 14. Juni 2024 (Massnahmen gegen Minderjährigenheiraten), in Kraft seit 1. Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^10]: Fassung gemäss Anhang Ziff. 3 des BG vom 14. Juni 2024 (Massnahmen gegen Minderjährigenheiraten), in Kraft seit 1. Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^11]: Eingefügt durch Ziff. II 2 des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^12]: SR 210
+[^13]: Zweiter Satz eingefügt durch Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 [^14]: SR 210
-[^15]: Zweiter Satz eingefügt durch Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^15]: Eingefügt durch Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 [^16]: SR 210
-[^17]: Eingefügt durch Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^18]: SR 210
-[^19]: Fassung des zweiten Satzes gemäss Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^20]: Aufgehoben durch Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Erbrecht), mit Wirkung seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
-[^21]: Aufgehoben durch Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), mit Wirkung seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^17]: Fassung des zweiten Satzes gemäss Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^18]: Aufgehoben durch Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Erbrecht), mit Wirkung seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
+[^19]: Aufgehoben durch Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), mit Wirkung seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^20]: SR 210
+[^21]: Eingefügt durch Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 [^22]: SR 210
-[^23]: Eingefügt durch Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^24]: SR 210
-[^25]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^26]: Eingefügt durch Ziff. II 2 des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^27]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
-[^28]: SR 210
-[^29]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^23]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^24]: Eingefügt durch Ziff. II 2 des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^25]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
+[^26]: SR 210
+[^27]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^28]: Eingefügt durch Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^29]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
 [^30]: Eingefügt durch Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^31]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^32]: Eingefügt durch Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^33]: Die Koordinationsbestimmungen können unter AS 2005 5685 konsultiert werden.
-[^34]: Eingefügt durch Ziff. II 2 des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^35]: BRB vom 9. Dez. 2005
-[^36]: Die Änderungen können unter AS 2005 5685 konsultiert werden.
+[^31]: Die Koordinationsbestimmungen können unter AS 2005 5685 konsultiert werden.
+[^32]: Eingefügt durch Ziff. II 2 des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^33]: Eingefügt durch Anhang Ziff. 3 des BG vom 14. Juni 2024 (Massnahmen gegen Minderjährigenheiraten), in Kraft seit 1. Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^34]: BRB vom 9. Dez. 2005
+[^35]: Die Änderungen können unter AS 2005 5685 konsultiert werden.
