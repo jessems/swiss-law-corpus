@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Accord européen du 26 mai 2000 relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN) (avec R)"
 short: "ADN"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-153-20230101-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-153-20250101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -28,7 +28,7 @@ Instrument d’adhésion déposé par la Suisse le 8 février 2011
 
 Entré en vigueur pour la Suisse le 8 mars 2011
 
-(État le 1<sup>er</sup> janvier 2023)
+(État le 1<sup>er</sup> janvier 2025)
 
 Les Parties Contractantes,
 
@@ -285,7 +285,7 @@ Le Secrétaire général de la Commission centrale pour la navigation du Rhin es
 
 Champ d’application le 12 juillet 2016
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne<sup>*</sup> | 31 janvier | 2008 | 29 février | 2008 |
 | Autriche<sup>*</sup> | 9 novembre | 2004 A | 29 février | 2008 |
@@ -305,7 +305,7 @@ Champ d’application le 12 juillet 2016
 | Slovaquie | 20 octobre | 2009 | 20 novembre | 2009 |
 | Suisse<sup>*</sup> | 8 février | 2011 A | 8 mars | 2011 |
 | Ukraine<sup>*</sup> | 28 janvier | 2010 A | 28 février | 2010 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org , ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Déclarations
 
@@ -323,7 +323,7 @@ Art. 14, par. 3, let. b
 La Suisse déclare que l’application dudit accord sur le Rhin en aval du pont «Mittlere Rheinbrücke» à Bâle est subordonnée à l’accomplissement des procédures prévues par le statut de la Commission Centrale pour la Navigation du Rhin. Par conséquent, les dispositions de l’Accord et de ses annexes ainsi que les modifications ad hoc doivent être mises en oeuvre conformément à la Convention révisée pour la navigation du Rhin, signée à Mannheim le 17 octobre 1868, entre le Grand-Duché de Bade, la Bavière, la France, le Grand-Duché de Hesse, les Pays-Bas et la Prusse[^6].
 
 [^1]: Art. 1 al. 1 de l’AF du 1er oct. 2010 (RO 2011 1013)
-[^2]: Le texte de ce R n’est pas publié au RO. En application de l’art. 20 de l’ADN, il a été modifié par les D du Secrétaire général de l’ONU du 2 oct. 2012 (RO 2012 7483), du 2oct. 2014 (RO 2014 4709), du 7 oct. 2016 (RO 2016 3865), du 15 oct. 2018 (RO 2018 5393) et du 7 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2024 278). La Suisse, l’Allemagne et les Pays-Bas sont convenues de dérogations applicables du 19 août 2016 au 31 déc. 2019 (RO 2016 3097) et du 10 nov. 2016 au 31 déc. 2021 (RO 2016 5303). La Suisse, l’Allemagne, le Luxembourg et les Pays-Bas sont convenues de dérogations appliquables du 1er juin 2017 au 31 déc. 2018 (RO 2017 3537). Le texte du présent R peut être consulté gratuitement à l’Office fédéral des transports, Mühlestrasse 6, 3063 Ittigen, ou téléchargé sur le site www.bav.admin.ch > Droit > Autres bases légales et prescriptions > Conventions internationales > Accord européen du 26 mai 2000 relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN 2023) ou www.ccr-zkr.org > Documents > Conventions, accords et Règlement intérieur > Autres conventions intéressant la CCNR > Accord européen relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN) [2023].
+[^2]: Le texte de ce R n’est pas publié au RO. En application de l’art. 20 de l’ADN, il a été modifié par les D du Secrétaire général de l’ONU du 2 oct. 2012 (RO 2012 7483), du 2oct. 2014 (RO 2014 4709), du 7 oct. 2016 (RO 2016 3865), du 15 oct. 2018 (RO 2018 5393), du 7 déc. 2022 (RO 2024 278) et du 11 déc. 2024, en vigueur depuis le 1er janv. 2025 (RO 2025 381). La Suisse, l’Allemagne et les Pays-Bas sont convenues de dérogations applicables du 19 août 2016 au 31 déc. 2019 (RO 2016 3097) et du 10 nov. 2016 au 31 déc. 2021 (RO 2016 5303). La Suisse, l’Allemagne, le Luxembourg et les Pays-Bas sont convenues de dérogations appliquables du 1er juin 2017 au 31 déc. 2018 (RO 2017 3537). Le texte du présent R peut être consulté gratuitement à l’Office fédéral des transports, Mühlestrasse 6, 3063 Ittigen, ou téléchargé sur le site www.bav.admin.ch > Droit > Conventions internationales > Accord européen relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN 2025) ou www.ccr-zkr.org > Documents > Conventions, accords et Règlement intérieur > Autres conventions intéressant la CCNR > Accord européen relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN) [2025] ou https://unece.org/ > our work > programmes > transport > dangerous goods > legal instruments and recommendations > ADN > ADN 2025.
 [^3]: Voir note à l’art. 2 al. 1.
 [^4]: RS 0.747.207
 [^5]: Art. 1 al. 3 de l’AF du 1er oct. 2010 (RO 2011 1013)

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Europäisches Übereinkommen vom 26. Mai 2000 über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen (ADN) (mit V)"
 short: "ADN"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2011-153-20230101-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2011-153-20250101-de-xml.xml"
 format: "akn"
 ---
 
@@ -24,7 +24,7 @@ Abgeschlossen in Genf am 26. Mai 2000 <br>Von der Bundesversammlung genehmigt am
 
 In Kraft getreten für die Schweiz am 8. März 2011
 
-(Stand am 1. Januar 2023)
+(Stand am 1. Januar 2025)
 
 Die Vertragsparteien,
 
@@ -303,7 +303,7 @@ Geltungsbereich am 12. Juli 2016
 | Tschechische Republik | 21. September | 2011 | 21. Oktober | 2011 |
 | Ukraine<sup>*</sup> | 28. Januar | 2010 B | 28. Februar | 2010 |
 | Ungarn | 4. Mai | 2004 B | 29. Februar | 2008 |
-| <sup>*</sup> Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>*</sup> Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org / eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Erklärungen
 
@@ -316,13 +316,13 @@ Die Schweiz erklärt, dass dieses Übereinkommen nicht gilt:
 - a. für den Rhein oberhalb der Strassenbrücke Rheinfelden;
 - b. für den Boden-, Genfer-, Langen- und Luganersee.
 
-###### Art. 14 Abs. 3 Bst. b
+Art. 14 Abs. 3 Bst. b
 
 Die Schweiz erklärt, dass die Anwendung dieses Übereinkommens auf dem Rhein unterhalb der Mittleren Rheinbrücke in Basel der Übereinstimmung mit den Verfahren nach den Statuten der Zentralkommission für die Rheinschifffahrt unterliegt. Infolgedessen sind die Bestimmungen des Übereinkommens und seiner Anlagen sowie deren Änderungen gemäss der Revidierten Rheinschifffahrtsakte vom 17. Oktober 1868[^6] zwischen Baden, Bayern, Frankreich, Hessen, den Niederlanden und Preussen umzusetzen.
 
 [^1]: Art. 1 Abs. 1 des BB vom 1. Okt. 2010 (AS 2011 1013)
-[^2]: Der Text dieser Verordnung wird nicht in der AS veröffentlicht. Er wurde zusammen mit seinen Änd. vom Generalsekretär der Vereinten Nationen in Anwendung von Artikel 20 am 2. Okt. 2012 (AS 2012 7483), am 2. Okt. 2014 (AS 2014 4709), am 7. Okt. 2016 (AS 2016 3865), am 15. Okt. 2018 (AS 2018 5393) und am 7. Dez. 2022 auf den 1. Jan. 2023 in Kraft gesetzt (AS 2024 278). Die Schweiz, Deutschland und die Niederlande haben Abweichungen beschlossen, welche vom 19. Aug. 2016 bis zum 31. Dez. 2019 (AS 2016 3097) und vom 10. Nov. 2016 bis zum 31. Dez. 2021 (AS 2016 5303) anwendbar sind. Die Schweiz, Deutschland, Luxemburg und die Niederlande haben Abweichungen beschlossen, welche vom 1. Juni 2017 bis zum 31. Dez. 2018 anwendbar sind (AS 2017 3537). Der Text dieser Verordnung kann beim Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen, gratis eingesehen oder im Internet unter: www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Internationale Vereinbarungen > Europäisches Übereinkommen vom 26. Mai 2000 über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen (ADN 2023) oder: www.ccr-zkr.org > Dokumente > Übereinkommen, Vereinbarungen und Geschäftsordnung > Übereinkommen und Vereinbarungen > Andere die ZKR betreffende Übereinkommen > Europäisches Übereinkommen über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstraßen (ADN) [2023] abgerufen werden.
-[^3]: Der Text kann beim Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder im Internet unter: www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Internationale Vereinbarungen > Europäisches Übereinkommen über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen (ADN 2015) sowie: www.unece.org > Transport > Dangerous Goods > Legal Instruments and Recommendations (in französischer, englischer und russischer Sprache) abgerufen werden. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.admin.ch) erhältlich.
+[^2]: Der Text dieser Verordnung wird nicht in der AS veröffentlicht. Er wurde zusammen mit seinen Änd. vom Generalsekretär der Vereinten Nationen in Anwendung von Artikel 20 am 2. Okt. 2012 (AS 2012 7483), am 2. Okt. 2014 (AS 2014 4709), am 7. Okt. 2016 (AS 2016 3865), am 15. Okt. 2018 (AS 2018 5393), am 7. Dez. 2022 (AS 2024 278) und am 11. Dez. 2024 auf den 1. Jan. 2025 in Kraft gesetzt (AS 2025 281). Die Schweiz, Deutschland und die Niederlande haben Abweichungen beschlossen, welche vom 19. Aug. 2016 bis zum 31. Dez. 2019 (AS 2016 3097) und vom 10. Nov. 2016 bis zum 31. Dez. 2021 (AS 2016 5303) anwendbar sind. Die Schweiz, Deutschland, Luxemburg und die Niederlande haben Abweichungen beschlossen, welche vom 1. Juni 2017 bis zum 31. Dez. 2018 anwendbar sind (AS 2017 3537). Der Text dieser Verordnung wird nicht in der AS veröffentlicht. Er kann beim Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder im Internet unter www.bav.admin.ch > Rechtliches > Internationale Vereinbarungen > Europäisches Übereinkommen über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen (ADN 2025) oder: www.ccr-zkr.org > Dokumente > Übereinkommen, Vereinbarungen und Geschäftsordnung > Übereinkommen und Vereinbarungen > Andere die ZKR betreffende Übereinkommen > Europäisches Übereinkommen über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstraßen (ADN) [2025] oder: https://unece.org/ > our work > programmes > transport > dangerous goods > legal instruments and recomendations > ADN > ADN 2025 abgerufen werden.
+[^3]: Der Text kann beim Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder im Internet unter: www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Internationale Vereinbarungen > Europäisches Übereinkommen über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen (ADN 2015) sowie: www.unece.org > Transport > Dangerous Goods > Legal Instruments and Recommendations (in französischer, englischer und russischer Sprache) abgerufen werden. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern ( www.bundespublikationen.admin.ch ) erhältlich.
 [^4]: SR 0.747.207
 [^5]: Art. 1 Abs. 3 des BB vom 1. Okt. 2010 (AS 2011 1013)
 [^6]: SR 0.747.224.101
