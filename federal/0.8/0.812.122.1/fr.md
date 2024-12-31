@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convention du 16 novembre 1989 contre le dopage (avec annexe)"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20240101-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20250101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 5 novembre 1992
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 1993
 
-(État le 1<sup>er</sup> janvier 2024)
+(État le 1<sup>er</sup> janvier 2025)
 
 *Préambule*
 
@@ -260,7 +260,7 @@ Fait à Strasbourg, le 16 novembre 1989, en français et en anglais, les deux te
 
 Annexe
 
-# La liste des interdictions 2024/Code mondial antidopage: substances et méthodes interdites en permanence (en et hors compétition)[^4]
+# La liste des interdictions 2025/Code mondial antidopage: substances et méthodes interdites en permanence (en et hors compétition)[^4]
 
 Champ d’application le 30 novembre 2017
 
@@ -327,4 +327,4 @@ Champ d’application le 30 novembre 2017
 [^1]: RO 1993 1237
 [^2]: RS 0.440.1
 [^3]: RS 0.192.030
-[^4]: Le texte de la présente annexe n’est pas publié au RO. La «liste des interdictions 2024/Code mondial antidopage: substances et méthodes interdites en permanence (en et hors compétition)» peut être gratuitement consultée en français et en allemand sur le site de l’Antidoping Suisse: www.antidoping.ch, autorité compétente pour les mesures de lutte contre le dopage, conformément à l’art. 19 de la loi du 17 juin 2011 sur l’encouragement du sport (RS 415.0).
+[^4]: Le texte de la présente annexe n’est pas publié au RO. la «liste des interdictions 2025 / Code mondial antidopage: substances et méthodes interdites en permanence (en et hors compétition)» peut être gratuitement consultée en français et en allemand sur le site de l’Antidoping Suisse: www.antidoping.ch, autorité compétente pour les mesures de lutte contre le dopage, conformément à l’art. 19 de la loi du 17 juin 2011 sur l’encouragement du sport (RS 415.0).
