@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/785"
 title: "Verordnung vom 31. Oktober 2012 über die Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen (RSD)"
 short: "RSD"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2012-785-20230101-de-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2012-785-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Beförderung gefährlicher Güter <br>mit Eisenbahnen u
 
 (RSD)
 
-vom 31. Oktober 2012 (Stand am 1. Januar 2023)
+vom 31. Oktober 2012 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -118,7 +118,7 @@ Anhang 1
 
 # Gültige Fassung des RID
 
-Es gelten die Vorschriften des RID 2023[^8].
+Es gelten die Vorschriften des RID der Ausgabe 2025[^8].
 
 Anhang
 
@@ -190,7 +190,7 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^5]: SR 0.742.403.1
 [^6]: SR 0.742.403.12
 [^7]: SR 930.111.4
-[^8]: Der Inhalt des RID 2023 (Anlage von Anhang C des Übereinkommens über den internationalen Eisenbahnverkehr in der Fassung des Änderungsprotokolls vom 3. Juni 1999; COTIF; SR 0.742.403.12) wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann auf der Internetseite der Zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr (OTIF) unter www.otif.org > Referenztexte > RID 2023 abgerufen werden.
+[^8]: Der Inhalt des RID 2025 (Anlage von Anhang C des Übereinkommens über den internationalen Eisenbahnverkehr in der Fassung des Änderungsprotokolls vom 3. Juni 1999; COTIF; SR 0.742.403.12) wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann auf der Internetseite der Zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr (OTIF) unter: www.otif.org > Referenztexte > RID 2025 abgerufen werden.
 [^9]: SR 741.621
 [^10]: SR 941.411
 [^11]: SR 0.741.621
