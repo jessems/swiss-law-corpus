@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "832.501"
 title: "Standeskommissionsbeschluss über die individuelle Prämienverbilligung in der Krankenversicherung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/244248/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1412"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Standeskommissionsbeschluss über die
 individuelle Prämienverbilligung in der
 Krankenversicherung *
 (StKB IPV)
-vom 2. April 1996 (Stand 1. Januar 2024)
+vom 2. April 1996 (Stand 1. Januar 2025)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf das Bundesgesetz über die Krankenversicherung vom 18. März
 1994 (KVG) und die Verordnung zum Bundesgesetz über die Krankenversicherung vom 30. Oktober 1995 (VKVG) sowie den Landsgemeindebeschluss über die Prämienverbilligung zur Krankenpflegegrundversicherung
@@ -221,7 +221,7 @@ Sonderfälle
 
 Für die Berechnung des Anspruchs von Personen, die an der Quelle besteuert werden, ist das der Quellensteuer zugrundeliegende auf ein Jahr
 umgerechnete Einkommen massgebend. Bei quellenbesteuerten Personen
-mit einem ergänzend ordentlichen oder nachträglich ordentlichen Steuerverfahren gelten zusätzlich die Einkommens- und Vermögensverhältnisse gemäss entsprechender Steuerveranlagung.
+mit einem nachträglich ordentlichen Steuerverfahren gelten die Einkommens- und Vermögensverhältnisse gemäss entsprechender Steuerveranlagung. *
 1
 
 Bezüger von Ergänzungsleistungen haben keinen Anspruch auf Prämienverbilligung nach diesem Standeskommissionsbeschluss. Die von der
@@ -447,19 +447,19 @@ A1. Anhang
 Art. A1-1 *
 1
 
-Für die Ermittlung des Prämienverbilligungsanspruchs im Jahr 2024 gilt: *
+Für die Ermittlung des Prämienverbilligungsanspruchs im Jahr 2025 gilt: *
 
 1. *
 
 2.
 
-Die Richtprämien betragen für das Jahr 2024:
+Die Richtprämien betragen für das Jahr 2025:
 a) *
-für Kinder (Jahrgang 2006 und jünger) Fr. 957.--;
+für Kinder (Jahrgang 2007 und jünger) Fr. 1'004.--;
 b) *
-für junge Erwachsene (Jahrgang 1999 bis 2005) Fr. 3'168.--;
+für junge Erwachsene (Jahrgang 2000 bis 2006) Fr. 3'248.--;
 c) *
-für Erwachsene (Jahrgang 1998 und älter) Fr. 4'182.--.
+für Erwachsene (Jahrgang 1999 und älter) Fr. 4'197.--.
 Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird wie
 folgt festgelegt:
 a) *
@@ -2025,7 +2025,83 @@ geändert
 
 2023-22
 
+03.12.2024
+
+01.01.2025
+
+Art. 6 Abs. 1
+
+geändert
+
+2025-4
+
+03.12.2024
+
+01.01.2025
+
+Art. A1-1 Abs. 1
+
+geändert
+
+2025-4
+
+03.12.2024
+
+01.01.2025
+
+Art. A1-1 Abs. 1, 1. geändert
+
+2025-4
+
 14
+
+832.501
+
+Kanton Appenzell Innerrhoden
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+03.12.2024
+
+01.01.2025
+
+Art. A1-1 Abs. 1,
+1., a)
+
+geändert
+
+2025-4
+
+03.12.2024
+
+01.01.2025
+
+Art. A1-1 Abs. 1,
+1., b)
+
+geändert
+
+2025-4
+
+03.12.2024
+
+01.01.2025
+
+Art. A1-1 Abs. 1,
+1., c)
+
+geändert
+
+2025-4
+
+15
 
 832.501
 
@@ -2352,12 +2428,11 @@ geändert
 
 --
 
-15
+16
 
 832.501
 
 Kanton Appenzell Innerrhoden
-
 Element
 
 Beschluss
@@ -2558,6 +2633,16 @@ geändert
 
 -
 
+Art. 6 Abs. 1
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+2025-4
+
 Art. 6 Abs. 2
 
 17.11.2020
@@ -2698,21 +2783,12 @@ eingefügt
 
 -
 
-Art. 6a Abs. 4
-
-30.08.2005
-
-30.08.2005
-
-geändert
-
--
-
-16
+17
 
 832.501
 
 Kanton Appenzell Innerrhoden
+
 Element
 
 Beschluss
@@ -2722,6 +2798,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 6a Abs. 4
+
+30.08.2005
+
+30.08.2005
+
+geändert
+
+-
 
 Art. 8 Abs. 4
 
@@ -3053,22 +3139,11 @@ geändert
 
 -
 
-Art. A1-1
-
-16.11.2010
-
-16.11.2010
-
-geändert
-
--
-
-17
+18
 
 832.501
 
 Kanton Appenzell Innerrhoden
-
 Element
 
 Beschluss
@@ -3078,6 +3153,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. A1-1
+
+16.11.2010
+
+16.11.2010
+
+geändert
+
+-
 
 Art. A1-1
 
@@ -3229,6 +3314,16 @@ geändert
 
 2023-22
 
+Art. A1-1 Abs. 1
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+2025-4
+
 Art. A1-1 Abs. 1, 1. 04.12.2018
 
 01.01.2019
@@ -3277,6 +3372,14 @@ geändert
 
 2023-22
 
+Art. A1-1 Abs. 1, 1. 03.12.2024
+
+01.01.2025
+
+geändert
+
+2025-4
+
 Art. A1-1 Abs. 1,
 1., a)
 
@@ -3343,6 +3446,33 @@ geändert
 
 2023-22
 
+19
+
+832.501
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Art. A1-1 Abs. 1,
+1., a)
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+2025-4
+
 Art. A1-1 Abs. 1,
 1., b)
 
@@ -3365,7 +3495,194 @@ geändert
 
 2019-42
 
-18
+Art. A1-1 Abs. 1,
+1., b)
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-45
+
+Art. A1-1 Abs. 1,
+1., b)
+
+23.11.2021
+
+01.01.2022
+
+geändert
+
+2021-38
+
+Art. A1-1 Abs. 1,
+1., b)
+
+08.11.2022
+
+01.01.2023
+
+geändert
+
+2022-39
+
+Art. A1-1 Abs. 1,
+1., b)
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+2023-22
+
+Art. A1-1 Abs. 1,
+1., b)
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+2025-4
+
+Art. A1-1 Abs. 1,
+1., c)
+
+04.12.2018
+
+01.01.2019
+
+geändert
+
+--
+
+Art. A1-1 Abs. 1,
+1., c)
+
+05.11.2019
+
+01.01.2020
+
+geändert
+
+2019-42
+
+Art. A1-1 Abs. 1,
+1., c)
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-45
+
+Art. A1-1 Abs. 1,
+1., c)
+
+23.11.2021
+
+01.01.2022
+
+geändert
+
+2021-38
+
+Art. A1-1 Abs. 1,
+1., c)
+
+08.11.2022
+
+01.01.2023
+
+geändert
+
+2022-39
+
+Art. A1-1 Abs. 1,
+1., c)
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+2023-22
+
+Art. A1-1 Abs. 1,
+1., c)
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+2025-4
+
+Art. A1-1 Abs. 1,
+2., a)
+
+04.12.2018
+
+01.01.2019
+
+geändert
+
+--
+
+Art. A1-1 Abs. 1,
+2., a)
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-45
+
+Art. A1-1 Abs. 1,
+2., a)
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+2023-22
+
+Art. A1-1 Abs. 1,
+2., b)
+
+04.12.2018
+
+01.01.2019
+
+geändert
+
+--
+
+Art. A1-1 Abs. 1,
+2., b)
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-45
+
+20
 
 832.501
 
@@ -3381,171 +3698,6 @@ Inkrafttreten
 cGS Publikation
 
 Art. A1-1 Abs. 1,
-1., b)
-
-17.11.2020
-
-01.01.2021
-
-geändert
-
-2020-45
-
-Art. A1-1 Abs. 1,
-1., b)
-
-23.11.2021
-
-01.01.2022
-
-geändert
-
-2021-38
-
-Art. A1-1 Abs. 1,
-1., b)
-
-08.11.2022
-
-01.01.2023
-
-geändert
-
-2022-39
-
-Art. A1-1 Abs. 1,
-1., b)
-
-05.12.2023
-
-01.01.2024
-
-geändert
-
-2023-22
-
-Art. A1-1 Abs. 1,
-1., c)
-
-04.12.2018
-
-01.01.2019
-
-geändert
-
---
-
-Art. A1-1 Abs. 1,
-1., c)
-
-05.11.2019
-
-01.01.2020
-
-geändert
-
-2019-42
-
-Art. A1-1 Abs. 1,
-1., c)
-
-17.11.2020
-
-01.01.2021
-
-geändert
-
-2020-45
-
-Art. A1-1 Abs. 1,
-1., c)
-
-23.11.2021
-
-01.01.2022
-
-geändert
-
-2021-38
-
-Art. A1-1 Abs. 1,
-1., c)
-
-08.11.2022
-
-01.01.2023
-
-geändert
-
-2022-39
-
-Art. A1-1 Abs. 1,
-1., c)
-
-05.12.2023
-
-01.01.2024
-
-geändert
-
-2023-22
-
-Art. A1-1 Abs. 1,
-2., a)
-
-04.12.2018
-
-01.01.2019
-
-geändert
-
---
-
-Art. A1-1 Abs. 1,
-2., a)
-
-17.11.2020
-
-01.01.2021
-
-geändert
-
-2020-45
-
-Art. A1-1 Abs. 1,
-2., a)
-
-05.12.2023
-
-01.01.2024
-
-geändert
-
-2023-22
-
-Art. A1-1 Abs. 1,
-2., b)
-
-04.12.2018
-
-01.01.2019
-
-geändert
-
---
-
-Art. A1-1 Abs. 1,
-2., b)
-
-17.11.2020
-
-01.01.2021
-
-geändert
-
-2020-45
-
-Art. A1-1 Abs. 1,
 2., b)
 
 05.12.2023
@@ -3578,4 +3730,4 @@ geändert
 
 2020-45
 
-19
+21
