@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "390.211"
 title: "Verordnung zum Einführungsgesetz zum Tierseuchengesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/245792/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249002/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1405"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 390.211
 
 Verordnung
-zum Einführungsgesetz zum Tierseuchengesetz (V EG
-TSG)
-Vom 19. November 2008 (Stand 1. Januar 2022)
+zum Einführungsgesetz zum Tierseuchengesetz
+(V EG TSG)
+Vom 19. November 2008 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 2 Abs. 2 und 3, 3 Abs. 3, 5 Abs. 4, 11 Abs. 3 und 18 des Einführungsgesetzes zum Tierseuchengesetz (EG TSG) vom 6. Mai 2008 1) und § 50 Abs. 2
@@ -203,8 +203,8 @@ für Nutzgeflügel
 b)
 für Nutzkaninchen
 
-Fr. 5.–
-Fr. 1.–
+Fr. 9.–
+Fr. 3.–
 Fr. 2.–
 
 100 Stück
@@ -342,6 +342,8 @@ Beschluss
 22.09.2021
 22.09.2021
 22.09.2021
+03.07.2024
+03.07.2024
 
 8
 
@@ -386,6 +388,8 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2025
+01.01.2025
 
 Element
 Erlass
@@ -428,6 +432,8 @@ Anhang 1
 § 15 Abs. 2
 Anhang 1
 Anhang 2
+§ 11 Abs. 1, lit. a)
+§ 11 Abs. 1, lit. b)
 
 Änderung
 Erstfassung
@@ -470,6 +476,8 @@ geändert
 geändert
 Inhalt geändert
 Inhalt geändert
+geändert
+geändert
 
 AGS Fundstelle
 2008 S. 539
@@ -512,6 +520,8 @@ AGS Fundstelle
 2021/18-12
 2021/18-12
 2021/18-12
+2024/08-04
+2024/08-04
 
 390.211
 Änderungstabelle - Nach Paragraph
@@ -543,6 +553,8 @@ Erlass
 § 11 Abs. 1, lit. a)
 § 11 Abs. 1, lit. a)
 § 11 Abs. 1, lit. a)
+§ 11 Abs. 1, lit. a)
+§ 11 Abs. 1, lit. b)
 § 11 Abs. 1, lit. b)
 § 11 Abs. 2
 § 11 Abs. 3
@@ -585,7 +597,9 @@ Beschluss
 29.02.2012
 09.11.2016
 22.09.2021
+03.07.2024
 29.02.2012
+03.07.2024
 22.09.2021
 29.02.2012
 22.09.2021
@@ -627,7 +641,9 @@ Inkrafttreten
 01.05.2012
 01.01.2017
 01.01.2022
+01.01.2025
 01.01.2013
+01.01.2025
 01.01.2022
 01.01.2013
 01.01.2022
@@ -666,6 +682,8 @@ aufgehoben
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -711,7 +729,9 @@ AGS Fundstelle
 2012/2-03
 2016/7-42
 2021/18-12
+2024/08-04
 2012/2-03
+2024/08-04
 2021/18-12
 2012/2-03
 2021/18-12
