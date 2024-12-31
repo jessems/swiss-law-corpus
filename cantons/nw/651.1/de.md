@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "651.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/229417/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249296/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12530"
 format: "pdf"
 ---
@@ -13,16 +13,17 @@ format: "pdf"
 Einführungsgesetz
 zur Bundesgesetzgebung über den Strassenverkehr *
 (Kantonales Strassenverkehrsgesetz, kSVG)
-vom 22. Oktober 2008 (Stand 1. Januar 2016)
+vom 22. Oktober 2008 (Stand 1. Januar 2025)
 
 Der Landrat von Nidwalden,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des
+gestützt auf Art. 60 Abs. 1 der Kantonsverfassung, in Ausführung des
 Strassenverkehrsgesetzes vom 19. Dezember 1958 (SVG)1), des Ordnungsbussengesetzes vom 24. Juni 1970 (OBG)2), des Bundesgesetzes
 vom 19. Dezember 1997 über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabegesetz, SVAG)3), der Verordnung
 vom 6. März 2000 über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabeverordnung, SVAV)4), der Verordnung vom
-26. Oktober 1994 über die Abgabe für die Benützung von Nationalstrassen (Nationalstrassenabgabe-Verordnung, NSAV) 5) sowie der Vereinbarung vom 29. Januar 2002 über ein Verkehrssicherheitszentrum der
-Kantone Obwalden und Nidwalden (Vereinbarung VSZ) 6),
+26. Oktober 1994 über die Abgabe für die Benützung von Nationalstrassen (Nationalstrassenabgabe-Verordnung, NSAV)5) sowie der Vereinbarung vom 29. Januar 2002 über ein Verkehrssicherheitszentrum der
+Kantone Obwalden und Nidwalden (Vereinbarung VSZ)6), *
 beschliesst:
+
 1 Allgemeine Bestimmungen
 Art. 1
 
@@ -53,9 +54,10 @@ NG 651.2
 Art. 2
 
 Verwendung von Motorfahrzeugen ausserhalb
-öffentlicher Strassen
+öffentlicher Verkehrsflächen *
 
-Die Verwendung von Motorfahrzeugen im Sinne des Strassenverkehrsgesetzes7) ist ausserhalb öffentlicher Strassen grundsätzlich verboten.
+Die Verwendung von Motorfahrzeugen im Sinne des Strassenverkehrsgesetzes7) ist ausserhalb öffentlicher Verkehrsflächen gemäss Art.
+1 Abs. 1 und 2 der Verkehrsregelnverordnung8) verboten. *
 1
 
 Ausgenommen sind Motorfahrzeuge, die verwendet werden für:
@@ -84,7 +86,7 @@ Art. 3
 
 Regierungsrat
 
-Der Regierungsrat beschliesst das Anbringen von Ortschaftstafeln 8).
+Der Regierungsrat beschliesst das Anbringen von Ortschaftstafeln9).
 
 Art. 4
 
@@ -97,15 +99,17 @@ andere Instanz bezeichnet ist oder Dritte damit beauftragt sind.
 Die Direktion:
 1.
 verfügt Fahrverbote, Verkehrsbeschränkungen und Anordnungen
-zur Regelung des Verkehrs, ordnet mit Ausnahme der Ortschaftstafeln das Anbringen und Entfernen der übrigen Signale und Markierungen an9) und führt die Aufsicht über die Strassensignalisation10);
+zur Regelung des Verkehrs, ordnet mit Ausnahme der Ortschaftstafeln das Anbringen und Entfernen der übrigen Signale und Markierungen an10) und führt die Aufsicht über die Strassensignalisation11);
 2
 
-SR 741.01
-§ 3 Strassenverordnung (NG 622.11)
+SR SR 741.01
+SR 741.11
 9)
+§ 3 Strassenverordnung (NG 622.11)
+10)
 Art. 3 Abs. 2–5 SVG (SR 741.01), Art. 104 Abs. 1, 107, 108 sowie 110 Abs. 2 SSV (SR
 741.21)
-10)
+11)
 Art. 105 SSV (SR 741.21)
 7)
 8)
@@ -113,25 +117,24 @@ Art. 105 SSV (SR 741.21)
 2
 
 651.1
-2.
+2. *
 3.
 Art. 5
 
 bewilligt nach Anhörung der betroffenen Gemeinde motor- und
-radsportliche Veranstaltungen auf öffentlichen Strassen und kann
-Ausnahmen von den Verkehrsvorschriften gestatten11);
+radsportliche Veranstaltungen auf öffentlichen Verkehrsflächen
+und kann Ausnahmen von den Verkehrsvorschriften gestatten12);
 bewilligt Versuchsfahrten nach Anhörung der betroffenen
-Gemeinde und ordnet die nötigen Sicherheitsmassnahmen an 12).
+Gemeinde und ordnet die nötigen Sicherheitsmassnahmen an13).
 Baudirektion
 
 Die Baudirektion:
-1.
-beschafft, bringt an und entfernt Markierungen und Signale im
-Bereich der Strassen des Kantons nach Absprache mit der Direktion;
+1. * beschafft, bringt an und entfernt Markierungen und Signale im
+Bereich der öffentlichen Verkehrsflächen des Kantons nach Absprache mit der Direktion;
 2.
 ermittelt die für Ausnahmefahrzeuge und Ausnahmetransporte
 auf Durchgangsstrassen höchstzulässigen Masse und Gewichte
-der Fahrzeuge13).
+der Fahrzeuge14).
 1
 
 Art. 6
@@ -141,36 +144,36 @@ Verkehrssicherheitszentrum Obwalden und Nidwalden
 Das Verkehrssicherheitszentrum Obwalden und Nidwalden (VSZ) ist
 die Strassenverkehrsbehörde. Das VSZ:
 1.
-vollzieht die den Kantonen obliegenden Aufgaben der Verkehrszulassung14), mit Ausnahme der polizeilichen Aufgaben. Es entscheidet insbesondere über die Zulassung von Personen und
+vollzieht die den Kantonen obliegenden Aufgaben der Verkehrszulassung15), mit Ausnahme der polizeilichen Aufgaben. Es entscheidet insbesondere über die Zulassung von Personen und
 Fahrzeugen zum Strassenverkehr, den Entzug von Lernfahr- und
 Führerausweisen sowie von Fahrlehrerbewilligungen, mit Einschluss der Androhung des Entzugs (Verwarnung) und die Sicherstellung gemäss Art. 10;
 2.
 organisiert die Ausbildung und Prüfung der Fahrzeugführerinnen
 und -führer, welche Transporte mit gefährlichen Gütern ausführen, und führt die vorgeschriebenen Kontrollen der Fahrzeuge
-durch15);
+durch16);
 3.
 vollzieht die dem Kanton zufallenden Aufgaben auf dem Gebiet
-der Schwerverkehrsabgaben, ausgenommen die Strafverfolgung16);
+der Schwerverkehrsabgaben, ausgenommen die Strafverfolgung17);
 4.
 vollzieht die dem Kanton zufallenden Aufgaben auf dem Gebiet
 der Nationalstrassenabgabe, ausgenommen die Kontrollen und
-die Strafverfolgung17);
+die Strafverfolgung18);
 1
 
 Art. 52 Abs. 2 und 4 SVG (SR 741.01)
 Art. 53 SVG (SR 741.01)
-13)
-Art. 110 Abs. 4 SSV (SR 741.21)
 14)
-VZV (SR 741.51)
+Art. 110 Abs. 4 SSV (SR 741.21)
 15)
-Art. 8 Abs. 1 und Art. 25 Abs. 4 SDR (SR 741.621)
+VZV (SR 741.51)
 16)
-Art. 5 Bst. b SVAV (SR 641.811)
+Art. 8 Abs. 1 und Art. 25 Abs. 4 SDR (SR 741.621)
 17)
+Art. 5 Bst. b SVAV (SR 641.811)
+18)
 NSAV (SR 741.72)
-11)
 12)
+13)
 
 3
 
@@ -178,60 +181,60 @@ NSAV (SR 741.72)
 5.
 6.
 7.
-8.
+8. *
 9.
 Art. 7
 
 kann mit Vereinbarung oder durch Ermächtigung Dritte mit der
 Durchführung von Fahrzeugprüfungen beauftragen;
 vollzieht die dem Kanton zufallenden Aufgaben auf dem Gebiet
-der Verkehrsversicherung18), ausgenommen die Antragstellung an
-den Bundesrat19);
+der Verkehrsversicherung19), ausgenommen die Antragstellung an
+den Bundesrat20);
 kann das Verzeichnis der Namen der Fahrzeughalterinnen und
--halter veröffentlichen oder die Daten zur Veröffentlichung frei geben20);
-bewilligt die Verwendung von Motorfahrzeugen ausserhalb öffentlicher Strassen nach Art. 2 Abs. 3;
+-halter veröffentlichen oder die Daten zur Veröffentlichung frei geben21);
+bewilligt die Verwendung von Motorfahrzeugen ausserhalb öffentlicher Verkehrsflächen gemäss Art. 2 Abs. 3;
 führt im Auftrag der Strafverfolgungsbehörden technische Fahrzeugexpertisen durch.
 Kantonspolizei
 
 Die Kantonspolizei:
 1.
-überwacht den ruhenden und rollenden Strassenverkehr, insbesondere den Schwerverkehr21);
+überwacht den ruhenden und rollenden Strassenverkehr, insbesondere den Schwerverkehr22);
 2.
-vollzieht und überwacht die Vorschriften über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführerinnen und -führer22);
+vollzieht und überwacht die Vorschriften über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführerinnen und -führer23);
 3.
-vollzieht und überwacht die Vorschriften über die Beförderung gefährlicher Güter auf der Strasse 23), ausgenommen die Ausbildung
-und Prüfung der Fahrzeugführerinnen und -führer24) und die jährlichen Kontrollen für Fahrzeuge25);
+vollzieht und überwacht die Vorschriften über die Beförderung gefährlicher Güter auf der Strasse24), ausgenommen die Ausbildung
+und Prüfung der Fahrzeugführerinnen und -führer25) und die jährlichen Kontrollen für Fahrzeuge26);
 4.
 vollzieht sämtliche Vorschriften, für die das Bundesrecht die Polizeiorgane (Polizei, Verkehrspolizei usw.) als zuständig erklärt;
 5.
-erhebt die Ordnungsbussen gemäss dem Ordnungsbussengesetz26)
+erhebt die Ordnungsbussen gemäss dem Ordnungsbussengesetz27)
 6.
 fördert sicheres Fahren und Sensibilisierungskampagnen und
-andere präventiv wirksame Aktivitäten27);
+andere präventiv wirksame Aktivitäten28);
 7.
 sorgt in Zusammenarbeit mit Dritten für eine zweckmässige aktuelle Verkehrsinformation;
 1
 
 VVV (SR 741.31)
 Art. 30 Abs. 2 VVV (SR 741.31)
-20)
-Art. 104 Abs. 5 SVG (SR 741.01)
 21)
-Art. 53a SVG (SR 741.01)
+Art. 104 Abs. 5 SVG (SR 741.01)
 22)
-ARV 1 (SR 822.221) und ARV 2 (SR 822.222)
+Art. 53a SVG (SR 741.01)
 23)
-SDR (SR 741.621)
+ARV 1 (SR 822.221) und ARV 2 (SR 822.222)
 24)
-Art. 8 Abs. 2 SDR (SR 741.621)
+SDR (SR 741.621)
 25)
-Art. 25 Abs. 4 SDR (SR 741.621)
+Art. 8 Abs. 2 SDR (SR 741.621)
 26)
-Art. 4 OBG (SR 741.03)
+Art. 25 Abs. 4 SDR (SR 741.621)
 27)
+Art. 4 OBG (SR 741.03)
+28)
 Art. 2a Abs. 2 SVG (SR 741.01)
-18)
 19)
+20)
 
 4
 
@@ -244,7 +247,7 @@ Art. 2a Abs. 2 SVG (SR 741.01)
 
 Art. 8
 
-erstattet dem Bund die Meldung der Strassenverkehrsunfälle (Unfallstatistik)28);
+erstattet dem Bund die Meldung der Strassenverkehrsunfälle (Unfallstatistik)29);
 entfernt vorschriftswidrig aufgestellte Fahrzeuge, die den Verkehr
 behindern oder gefährden, auf Kosten und Gefahr der Fahrzeughalterin oder des -halters, sofern diese oder dieser nicht erreichbar ist oder sich weigert, das Fahrzeug selber wegzustellen;
 zieht herumstehende Fahrzeuge und Anhänger ein, die Anlass
@@ -255,11 +258,18 @@ VSZ zuführen.
 Gemeinden
 
 Die politischen Gemeinden:
-1.
-beschaffen, bringen an und entfernen Markierungen und Signale
-im Bereich der Gemeindestrassen und öffentlichen Strassen privater Eigentümer nach Absprache mit der Direktion;
-2.
-nehmen Stellung zu Bewilligungsgesuchen für motor- und radsportliche Veranstaltungen sowie Versuchsfahrten, bei denen öffentliche Strassen und Plätze benützt werden;
+1. * beschaffen, bringen an und entfernen Markierungen und Signale
+im Bereich öffentlichen Verkehrsflächen der Gemeinden sowie
+privater Eigentümerinnen und Eigentümer nach Absprache mit
+der Direktion;
+2. * nehmen Stellung zu Bewilligungsgesuchen für motor- und radsportliche Veranstaltungen sowie Versuchsfahrten, bei denen öffentliche Verkehrsflächen einschliesslich Plätze benützt werden;
+2a. * beantragen Fahrverbote, Verkehrsbeschränkungen und Anordnungen, soweit:
+a)
+öffentliche Verkehrsflächen der Gemeinden oder privater
+Eigentümerinnen und Eigentümer betroffen sind; und
+b)
+die Verfügung nicht von Amtes wegen durch die Direktion
+erfolgt.
 3.
 werden vor dem Erlass von Fahrverboten, Verkehrsbeschränkungen und -anordnungen angehört.
 1
@@ -273,6 +283,13 @@ Die Kontrollschilder werden für die Dauer der Gültigkeit der Fahrzeugausweise 
 bleiben Eigentum des VSZ.
 1
 
+29)
+
+Art. 128 Abs. 3 VZV (SR 741.51)
+
+5
+
+651.1
 Die Abgabe von Kontrollschildern mit besonderen Ziffern-Kombinationen ist auch auf dem Weg einer Versteigerung oder nach Entrichtung
 einer Zusatzzahlung zulässig.
 2
@@ -281,13 +298,6 @@ Beschädigte, nicht mehr gut lesbare sowie verlorene Kontrollschilder
 sind auf Kosten der Fahrzeughalterin beziehungsweise des Fahrzeughalters zu ersetzen.
 3
 
-28)
-
-Art. 128 Abs. 3 VZV (SR 741.51)
-
-5
-
-651.1
 Art. 10
 
 Sicherstellung von Gegenständen
@@ -331,43 +341,35 @@ der Halterin oder dem Halter zu tragen.
 Die Herausgabe der Sache kann von der Zahlung der Kosten abhängig gemacht werden.
 2
 
+6
+
+651.1
 Art. 13
 
 Signale und Markierungen
 1. Verfahren
 
-Örtliche Verkehrsanordnungen29), die durch Vorschrifts- oder Vortrittssignale oder durch andere Signale mit Vorschriftscharakter 30) angezeigt
+Örtliche Verkehrsanordnungen30), die durch Vorschrifts- oder Vortrittssignale oder durch andere Signale mit Vorschriftscharakter31) angezeigt
 werden, sind nach Anhörung des betroffenen Gemeinderats und der
 Strasseneigentümerin oder des Strasseneigentümers zu verfügen und
 im Amtsblatt mit Rechtsmittelbelehrung zu veröffentlichen.
 1
 
-29)
-30)
-
-6
-
-Art. 3 Abs. 3 und 4, Art. 5 Abs. 1 SVG (SR 741.01)
-Art. 107 Abs. 1 SSV (SR 741.21)
-
-651.1
 Alle übrigen Signale und Markierungen werden auf Anordnung der Direktion ohne Veröffentlichung im Amtsblatt angebracht oder entfernt.
 2
 
 3
 
-Im Übrigen gelten die bundesrechtlichen Bestimmungen 31).
+Im Übrigen gelten die bundesrechtlichen Bestimmungen32).
 
 Art. 14
 
 2. Kosten
 
 Die Kosten der Signalisation sind wie folgt zu tragen:
-1.
-vom Kanton: für die Strassen des Kantons;
-2.
-von den Gemeinden: für die Gemeindestrassen und öffentlichen
-Strassen privater Eigentümerinnen und Eigentümer;
+1. * vom Kanton: für die öffentlichen Verkehrsflächen des Kantons;
+2. * von den Gemeinden: für die öffentlichen Verkehrsflächen der
+Gemeinden sowie privater Eigentümerinnen und Eigentümer;
 3.
 von der Strasseneigentümerschaft: für die Privatstrassen.
 1
@@ -394,6 +396,16 @@ das Ausmass und die Dauer der Beanspruchung;
 der Sondervorteil für die Parkierenden und die allfälligen Nachteile für das Gemeinwesen.
 2
 
+Art. 3 Abs. 3 und 4, Art. 5 Abs. 1 SVG (SR 741.01)
+Art. 107 Abs. 1 SSV (SR 741.21)
+32)
+Art. 101 ff. SSV (SR 741.21)
+30)
+31)
+
+7
+
+651.1
 Der Regierungsrat kann die Gebühren für das Parkieren auf kantonseigenen oder dem Kanton zur Verfügung gestellten Grundstücken durch
 Verordnung festlegen.
 3
@@ -402,19 +414,12 @@ Die politischen Gemeinden legen die Gebühren für das Parkieren auf
 kommunalen oder der Gemeinde zur Verfügung gestellten Grundstücken in einem Reglement fest.
 4
 
-31)
-
-Art. 101 ff. SSV (SR 741.21)
-
-7
-
-651.1
 Art. 16
 1
 
 Dauerparkieren
 
-Das Dauerparkieren richtet sich nach der Strassengesetzgebung 32).
+Das Dauerparkieren richtet sich nach der Strassengesetzgebung33).
 
 5 Ordnungsbussen
 Art. 17
@@ -454,25 +459,30 @@ Die durch die Gemeinden erhobenen Ordnungsbussen fallen in die
 Gemeindekasse.
 2
 
-6 Übergangs- und Schlussbestimmungen
-Art. 20 *
-
-Rechtsmittel
-
-Die Rechtsmittel richten sich nach dem Verwaltungsrechtspflegegesetz33).
-1
-
-32)
 33)
 
 8
 
 Art. 65 Abs. 3 Strassengesetz; NG 622.1; § 31 Strassenverordnung, NG 622.11
-NG 265.1
 
 651.1
-Die Rechtsmittelverfahren gemäss Art. 12 der Vereinbarung VSZ34),
-Art. 24 SVG35) sowie Art. 23 SVAG36) bleiben vorbehalten.
+6 Übergangs- und Schlussbestimmungen
+Art. 20 *
+
+Rechtsmittel
+
+Gegen Verfügungen der Direktion gemäss Art. 4 Abs. 2 und Art. 13
+Abs. 1 kann innert 20 Tagen nach erfolgter Veröffentlichung beziehungsweise Zustellung Einsprache erhoben werden. *
+1
+
+Im Weiteren richten sich die Rechtsmittel nach dem Verwaltungsrechtspflegegesetz34). *
+1a
+
+Die politische Gemeinde hat im Einsprache- und Rechtsmittelverfahren Parteistellung. *
+1b
+
+Die Rechtsmittelverfahren gemäss Art. 12 der Vereinbarung VSZ35),
+Art. 24 SVG36) sowie Art. 23 SVAG37) bleiben vorbehalten.
 2
 
 Art. 21
@@ -487,7 +497,7 @@ Art. 22
 
 Vollzug
 
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen weiteren Bestimmungen.
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen in einer Verordnung. *
 1
 
 Art. 23
@@ -497,19 +507,40 @@ Aufhebung bisherigen Rechts
 Folgende Bestimmungen und Erlasse werden aufgehoben:
 1.
 Art. 1 und 5a des Einführungsgesetzes vom 30. April 1967 zur
-Bundesgesetzgebung über den Strassenverkehr37);
+Bundesgesetzgebung über den Strassenverkehr38);
 2.
-§ 1–4, § 5–29, § 49–52 und der Anhang 2 der Vollziehungsverordnung vom 21. Oktober 1967 zum Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr38);
+§ 1–4, § 5–29, § 49–52 und der Anhang 2 der Vollziehungsverordnung vom 21. Oktober 1967 zum Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr39);
 3.
-die Einführungsverordnung vom 29. Januar 1973 zur Bundesgesetzgebung über Ordnungsbussen im Strassenverkehr39);
+die Einführungsverordnung vom 29. Januar 1973 zur Bundesgesetzgebung über Ordnungsbussen im Strassenverkehr40);
 4.
 das Reglement vom 18. April 1983 über die Nachprüfung der
-Motorfahrräder40);
-5.
-die Verordnung vom 7. Februar 1972 über die Verwendung von
-Motorfahrzeugen ausserhalb der öffentlichen Strassen und
-Wege41).
+Motorfahrräder41);
 1
+
+NG 265.1
+NG 651.2
+36)
+SR 741.01
+37)
+SR 641.81
+38)
+A 1967, 593; NG 651.1
+39)
+A 1967, 1148; NG 651.11
+40)
+A 1973, 143
+41)
+A 1983, 406
+34)
+35)
+
+9
+
+651.1
+5.
+
+die Verordnung vom 7. Februar 1972 über die Verwendung von
+Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege42).
 
 Art. 24
 
@@ -521,30 +552,18 @@ Dieses Gesetz untersteht dem fakultativen Referendum.
 
 2
 
-Der Regierungsrat legt den Zeitpunkt des Inkrafttretens42) fest.
+Der Regierungsrat legt den Zeitpunkt des Inkrafttretens43) fest.
 
-NG 651.2
-SR 741.01
-36)
-SR 641.81
-37)
-A 1967, 593; NG 651.1
-38)
-A 1967, 1148; NG 651.11
-39)
-A 1973, 143
-40)
-A 1983, 406
-41)
-A 1972, 125
 42)
-Datum des Inkrafttretens: 1. Januar 2009
-34)
-35)
+43)
 
-9
+A 1972, 125
+Datum des Inkrafttretens: 1. Januar 2009
+
+10
 
 651.1
+
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -596,9 +615,160 @@ totalrevidiert
 
 A 2015, 881, 1338
 
-10
+25.09.2024
+
+01.01.2025
+
+Ingress
+
+geändert
+
+2024-048
+
+25.09.2024
+
+01.01.2025
+
+Art. 2
+
+Titel geändert
+
+2024-048
+
+25.09.2024
+
+01.01.2025
+
+Art. 2 Abs. 1
+
+geändert
+
+2024-048
+
+25.09.2024
+
+01.01.2025
+
+Art. 4 Abs. 2, 2.
+
+geändert
+
+2024-048
+
+25.09.2024
+
+01.01.2025
+
+Art. 5 Abs. 1, 1.
+
+geändert
+
+2024-048
+
+25.09.2024
+
+01.01.2025
+
+Art. 6 Abs. 1, 8.
+
+geändert
+
+2024-048
+
+25.09.2024
+
+01.01.2025
+
+Art. 8 Abs. 1, 1.
+
+geändert
+
+2024-048
+
+25.09.2024
+
+01.01.2025
+
+Art. 8 Abs. 1, 2.
+
+geändert
+
+2024-048
+
+25.09.2024
+
+01.01.2025
+
+Art. 8 Abs. 1, 2a.
+
+eingefügt
+
+2024-048
+
+25.09.2024
+
+01.01.2025
+
+Art. 14 Abs. 1, 1.
+
+geändert
+
+2024-048
+
+25.09.2024
+
+01.01.2025
+
+Art. 14 Abs. 1, 2.
+
+geändert
+
+2024-048
+
+25.09.2024
+
+01.01.2025
+
+Art. 20 Abs. 1
+
+geändert
+
+2024-048
+
+25.09.2024
+
+01.01.2025
+
+Art. 20 Abs. 1a
+
+eingefügt
+
+2024-048
+
+25.09.2024
+
+01.01.2025
+
+Art. 20 Abs. 1b
+
+eingefügt
+
+2024-048
+
+25.09.2024
+
+01.01.2025
+
+Art. 22 Abs. 1
+
+geändert
+
+2024-048
+
+11
 
 651.1
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -630,6 +800,116 @@ geändert
 
 A 2015, 881, 1338
 
+Ingress
+
+25.09.2024
+
+01.01.2025
+
+geändert
+
+2024-048
+
+Art. 2
+
+25.09.2024
+
+01.01.2025
+
+Titel geändert
+
+2024-048
+
+Art. 2 Abs. 1
+
+25.09.2024
+
+01.01.2025
+
+geändert
+
+2024-048
+
+Art. 4 Abs. 2, 2.
+
+25.09.2024
+
+01.01.2025
+
+geändert
+
+2024-048
+
+Art. 5 Abs. 1, 1.
+
+25.09.2024
+
+01.01.2025
+
+geändert
+
+2024-048
+
+Art. 6 Abs. 1, 8.
+
+25.09.2024
+
+01.01.2025
+
+geändert
+
+2024-048
+
+Art. 8 Abs. 1, 1.
+
+25.09.2024
+
+01.01.2025
+
+geändert
+
+2024-048
+
+Art. 8 Abs. 1, 2.
+
+25.09.2024
+
+01.01.2025
+
+geändert
+
+2024-048
+
+Art. 8 Abs. 1, 2a.
+
+25.09.2024
+
+01.01.2025
+
+eingefügt
+
+2024-048
+
+Art. 14 Abs. 1, 1.
+
+25.09.2024
+
+01.01.2025
+
+geändert
+
+2024-048
+
+Art. 14 Abs. 1, 2.
+
+25.09.2024
+
+01.01.2025
+
+geändert
+
+2024-048
+
 Art. 18
 
 11.06.2014
@@ -650,4 +930,44 @@ totalrevidiert
 
 A 2015, 881, 1338
 
-11
+Art. 20 Abs. 1
+
+25.09.2024
+
+01.01.2025
+
+geändert
+
+2024-048
+
+Art. 20 Abs. 1a
+
+25.09.2024
+
+01.01.2025
+
+eingefügt
+
+2024-048
+
+Art. 20 Abs. 1b
+
+25.09.2024
+
+01.01.2025
+
+eingefügt
+
+2024-048
+
+Art. 22 Abs. 1
+
+25.09.2024
+
+01.01.2025
+
+geändert
+
+2024-048
+
+12
