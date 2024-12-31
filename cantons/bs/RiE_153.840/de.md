@@ -1,130 +1,319 @@
 ---
 jurisdiction: "BS"
 number: "RiE 153.840"
-title: "Reglement betreffend die Erhebung von Kanzleigebühren"
+title: "Reglement betreffend die Erhebung von Gebühren der Einwohnerdienste der Gemeinde Riehen"
 lang: "de"
-version: "1994-11-13"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20153.840/versions/3134/show_as_json"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249080/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4897"
-format: "lexwork"
+format: "pdf"
 ---
+
+Gemeinderat und Gemeindeverwaltung / Verwaltungsgebühren
 
 RiE 153.840
 
-Reglement betreffend die Erhebung von Kanzleigebühren
+Reglement betreffend die Erhebung von Gebühren der Einwohnerdienste
+der Gemeinde Riehen
+(Gebührenreglement Einwohnerdienste)
+Vom 15. Oktober 2024 (Stand 1. Januar 2025)
+Der Gemeinderat Riehen,
+gestützt auf § 1 Abs. 1 des Gesetzes über die Verwaltungsgebühren vom 9. März 1972 1),
+§ 15 Abs. 3 des Gesetzes über Niederlassung und Aufenthalt (NAG) vom 11. Januar 2017 2) und § 24
+Abs. 3 lit. e der Gemeindeordnung der Einwohnergemeinde Riehen vom 27. Februar 2002 3),
+beschliesst:
 
-Vom 1. November 1994 (Stand 13. November 1994)
+1. Allgemeines
+§ 1
 
-Der Gemeinderat Riehen erlässt, gestützt auf § 49 der Gemeindeordnung der Einwohnergemeinde Riehen vom 23. Oktober 1985[^1], nachstehendes Reglement:
+Geltungsbereich
 
-Die Gemeindekanzlei erhebt folgende Gebühren:
+Dieses Reglement regelt die Erhebung von Gebühren für verschiedene Dienstleistungen der
+Einwohnerdienste der Gemeinde Riehen.
+1
 
-###### Ziff. 1 [^2]
+§ 2
 
-<sup>1</sup> Für das Ausstellen einer Identitätskarte Fr. 25.-
+Definition und Höhe der Gebühren
 
-- a) Für Kinder bis zum vollendeten 15. Altersjahr (für jeden bezahlten Antrag, der aufgrund unrichtiger Angaben nicht zu einer Kartenausstellung führt, werden Fr. 14.– zurückerstattet).
-- b) Für Erwachsene (für jeden bezahlten Antrag, der aufgrund unrichtiger Angaben nicht zu einer Kartenausstellung führt, werden Fr. 17.– zurückerstattet).
-- c) Für das Ausstellen eines kurzbefristeten Notausweises für Erwachsene und Kinder
+Die Gebühren sind das Entgelt für Verwaltungshandlungen der Gemeinde und alle damit notwendig
+zusammenhängenden Tätigkeiten.
+2
+Die Gebühren bemessen sich grundsätzlich nach dem gesamten mittelbaren und unmittelbaren Ver waltungsaufwand und sollen kostendeckend sein. Im Übrigen sind die Grundsätze des Gesetzes über
+die Verwaltungsgebühren massgeblich.
+3
+Für ausserordentlichen Verwaltungsaufwand kann die Gebühr um das Doppelte erhöht werden.
+1
 
-###### Ziff. 2
+2. Gebühren
+§ 3
+1
 
-<sup>1</sup>
+Allgemeine Gebühren
 
-- a) Für das Ausstellen eines Handlungsfähigkeitszeugnisses, einer Wohnsitz- oder Personalienbescheinigung
-- b) Für Bescheinigungen in einer Fremdsprache werden zusätzlich erhoben
-- c) Personalienbescheinigung auf Schüler- oder Lehrlingsausweisen sind kostenlos.
+Es werden folgende Gebühren erhoben:
+a)
+Für das Erstellen von Fotokopien / A4, pro Kopie
+b)
+Für das Erstellen von Fotokopien / A3, pro Kopie
+c)
+Für Porti
 
-###### Ziff. 3
+§ 4
 
-<sup>1</sup>
+CHF 0.50
+CHF 1.00
+gemäss Aufwand
 
-- a) Für das Ausstellen einer Lebensbescheinigung
-- b) Mit auswärtiger Vitalitätsprüfung in Riehen
-- c) Das Ausstellen einer Altersbescheinigung für Jugendliche ist kostenlos.
+Zahlungsfristen und Mahngebühren
 
-###### Ziff. 4
+Die Zahlungsfrist von Gebühren beträgt 30 Tage.
+Nach Ablauf der Zahlungsfrist kann ein Verzugszins von 5 % erhoben werden.
+3
+Für nicht rechtzeitig bezahlte Gebühren können Mahn- und Umtriebsgebühren für Inkassomassnahmen erhoben werden. Diese betragen:
+a)
+erste Mahnung
+kostenlos
+b)
+Mahngebühren ab zweiter Mahnung
+je CHF 40
+c)
+Umtriebsgebühr für Inkassomassnahmen
+CHF 50
+1
+2
 
-<sup>1</sup>
+Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
+4
 
-- a) Für das Ausstellen eines Heimatausweises
-- b) Für Verlängerung und Ortswechselumschreibung insgesamt
+1)
+2)
+3)
 
-###### Ziff. 5
+SG 153.800
+SG 122.200
+RiE 111.100
 
-<sup>1</sup> Für das Ausstellen eines Leumundszeugnisses Fr. 15.-
+1
 
-###### Ziff. 6
+Gemeinderat und Gemeindeverwaltung / Verwaltungsgebühren
 
-<sup>1</sup> Für mündliche Katasterauskünfte je Parzelle am Schalter Fr. 3.-
+§ 5
 
-###### Ziff. 7
+RiE 153.840
 
-<sup>1</sup>
+Gebühren der Einwohnerdienste
 
-- a) Für eine schriftliche Personendatenauskunft aus Einwohnerregister bei vorliegendem Interessennachweis
-- b) Für eine einfache, schriftliche Personendatenauskunft
-- c) Gemeinnützigen Institutionen wird für Auskünfte gemäss 7 a) und b) Rabatt gewährt.
-- d) Öffentlich-rechtliche Körperschaften und Anstalten entrichten keine Gebühren.
-- e) Mündliche Personendatenauskünfte aus dem Einwohnerregister am Schalter sind kostenlos.
-- f) Ab 3 Personendatenauskünften, pro Personendatenauskunft
-- g) Für Auszüge aus dem Einwohnerregister je nach Aufwand bis
-- h) Personendatenauskünfte aus dem Einwohnerregister für Klassenzusammenkünfte sind kostenlos.
+Die Gemeindeverwaltung erhebt für Beglaubigungen, Bescheinigungen und weitere Dienstleistungen
+der Einwohnerdienste Gebühren gemäss Anhang.
+2
+Für die Ausstellung von Identitätskarten werden die Gebühren gemäss Vorgaben des Bundes erhoben.
+1
 
-###### Ziff. 8
+Schlussbestimmung
+Dieses Reglement ist zu publizieren; es tritt am 1. Januar 2025 in Kraft. Auf den gleichen Zeitpunkt
+wird das Reglement betreffend die Erhebung von Kanzleigebühren vom 1. November 1994 aufgehoben.
 
-<sup>1</sup> Für die Beglaubigung
+2
 
-- a) einer Unterschrift
-- b) von Unterschriften eines Ehepaares
-- c) von Unterschriften auf Verlangen der Gemeinde werden keine Gebühren erhoben.
+RiE 153.840
 
-###### Ziff. 9
+Gemeinderat und Gemeindeverwaltung / Verwaltungsgebühren
 
-<sup>1</sup>
+Änderungstabelle - Nach Beschluss
+Beschluss
 
-- a) Für das Anfertigen einer Photokopie auf Verlangen
-- b) Für alle weiteren Kopien je Stück
+Inkrafttreten
 
-###### Ziff. 10
+Element
 
-<sup>1</sup> Für das Zustellen amtlicher Papiere oder Drucksachen an Firmen oder Privatpersonen Fr. 2.- und Porto
+Änderung
 
-###### Ziff. 11
+Fundstelle
 
-<sup>1</sup> Für eine Holzsammelbewilligung Fr. 2.-
+15.10.2024
 
-###### Ziff. 12
+01.01.2025
 
-<sup>1</sup> Zuschläge zu den ordentlichen Gebühren:
+Erlass
 
-- a) Für Dienstleistungen, die ausserhalb der ordentlichen Bürozeiten zu erbringen sind
-- b) Für Dienstleistungen, die das gewöhnliche Mass an Abklärungen übersteigen
+Erstfassung
 
-###### Ziff. 13
+KB 23.11.2024
 
-<sup>1</sup>
+3
 
-- a) Für Anmeldegebühren für Kantonszuzüger je Haushalt
-- b) Für Ortsbürger ist die Anmeldung kostenlos.
-- c) Für die Wiederanmeldung nach amtlicher Streichung
+RiE 153.840
 
-Dieses Reglement ersetzt das Reglement betreffend die Erhebung von Kanzleigebühren vom 5. Juni 1990. Es ist zu publizieren und wird sofort wirksam.[^3]
+Gemeinderat und Gemeindeverwaltung / Verwaltungsgebühren
 
-KB 12.11.1994
+Änderungstabelle - Nach Artikel
+Element
 
-# Änderungstabelle - Nach Beschluss
+Beschluss
 
-| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
-|---|---|---|---|---|
-| 01.11.1994 | 13.11.1994 | Erlass | Erstfassung | KB 12.11.1994 |
+Inkrafttreten
 
-# Änderungstabelle - Nach Artikel
+Änderung
 
-| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
-|---|---|---|---|---|
-| Erlass | 01.11.1994 | 13.11.1994 | Erstfassung | KB 12.11.1994 |
+Fundstelle
 
-[^1]: Diese Ordnung ist aufgehoben. Massgebend ist jetzt § 34 Abs. 2 der Gemeindeordnung der Einwohnergemeinde Riehen vom 27. 2. 2002 (wirksam seit 1. 1. 2003, RiE 111.100).
-[^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und -buchstaben.
-[^3]: Wirksam seit 13. 11. 1994.
+Erlass
+
+15.10.2024
+
+01.01.2025
+
+Erstfassung
+
+KB 23.11.2024
+
+4
+
+Gemeinderat und Gemeindeverwaltung / Verwaltungsgebühren
+
+Anhang RiE 153.840
+
+Anhang
+Gebührentarif Einwohnerdienste
+1.
+
+Abmeldung Wohnsitz pro Person
+
+CHF 20
+
+2.
+
+Abmeldung pro Haushalt
+
+CHF 40
+
+3.
+
+Adressauskunft Einzelanfrage
+
+CHF 10
+
+4.
+
+Adressauskunft Vereine, Klassenzusammenkünfte
+
+kostenlos
+
+5.
+
+Adressauskunft mit Einholen einer schriftlichen Stellungnahme
+
+CHF 20
+
+6.
+
+Anmeldung Wohnsitz pro Person (inkl. Anmeldung Grenzgängerinnen und
+Grenzgänger bzw. Wochenaufenthalterinnen und Wochenaufenthalter)
+
+CHF 25
+
+7.
+
+Beglaubigung Fotokopie Auszug Dokument, Abschrift (Grundgebühr inkl. eine
+Kopie/Seite)
+
+CHF 15
+
+8.
+
+Beglaubigung Fotokopie Auszug Dokument, Abschrift (pro zusätzliche Kopie/Seite)
+
+CHF 4
+
+9.
+
+Beglaubigung Unterschrift
+
+CHF 15
+
+10.
+
+Heimatausweis neu
+
+CHF 25
+
+11.
+
+Heimatausweis Verlängerung
+
+CHF 15
+
+12.
+
+Identitätskarte Verlustschein Kinder (Bearbeitungsgebühr)
+
+CHF 20
+
+13.
+
+Identitätskarte Verlustschein Erwachsene (Bearbeitungsgebühr)
+
+CHF 20
+
+14.
+
+Kostenerlasszeugnis
+
+CHF 20
+
+15.
+
+Lebensbescheinigung
+
+CHF 10
+
+16.
+
+Lebensbescheinigung Extern oder mit erhöhtem Aufwand (zusätzlich)
+
+CHF 25
+
+17.
+
+Umzug innerhalb der Gemeinde und Kanton BS
+
+kostenlos
+
+18.
+
+Wiederanmeldung nach amtlicher Streichung
+
+CHF 40
+
+19.
+
+Wohnsitzbescheinigung (Niederlassungsausweis)
+
+CHF 20
+
+20.
+
+Wohnsitzbescheinigung Erweitert
+
+CHF 30
+
+21.
+
+Wohnsitzbescheinigung für GA SBB (pro Haushalt)
+
+CHF 20
+
+22.
+
+Wohnsitzbescheinigung Familie
+
+CHF 50
+
+23.
+
+Vorladung wegen versäumter Meldung von Zuzug, Umzug, Wegzug
+
+CHF 40
+
+1
