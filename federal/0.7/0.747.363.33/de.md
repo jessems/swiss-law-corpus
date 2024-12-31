@@ -4,8 +4,8 @@ sr: "0.747.363.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/128_128_128"
 title: "Internationales Übereinkommen vom 1. November 1974 zum Schutz des menschlichen Lebens auf See"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20240701/de/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20240701-de-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20250101-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Übereinkommen von 1974 <br>zum Schutz des menschlichen Lebens a
 
 Abgeschlossen in London am 1. November 1974 <br>Von der Bundesversammlung genehmigt am 9. Juni 1981[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 1. Oktober 1981 <br>In Kraft getreten für die Schweiz am 1. Januar 1982
 
-(Stand am 1. Juli 2024)
+(Stand am 1. Januar 2025)
 
 Die Vertragsregierungen
 
@@ -65,7 +65,7 @@ c) Hat eine Vertragsregierung eine solche Erlaubnis erteilt, so teilt sie dies d
 
 a) Das am 17. Juni 1960 in London unterzeichnete Internationale Übereinkommen zum Schutz des menschlichen Lebens auf See wird durch dieses Übereinkommen zwischen den Vertragsregierungen abgelöst und aufgehoben.
 
-b) Alle anderen Verträge, Übereinkommen und Vereinbarungen über den Schutz des menschlichen Lebens auf See oder damit zusammenhängende Fragen, die gegenwärtig zwischen den Vertragsregierungen des vorliegenden Übereinkommens in Kraft sind, bleiben während ihrer jeweiligen Geltungsdauer unbeschränkt wirksam für
+b) Alle anderen Verträge, Übereinkommen und Vereinbarungen über den Schutz des menschlichen Lebens auf See oder damit zusammenhängende Fragen, die gegenwärtig zwischen den Vertragsregierungen des vorliegenden Übereinkommens in Kraft sind, bleiben während ihrer jeweiligen Geltungsdauer unbeschränkt wirksam für:
 
 - i) Schiffe, auf die dieses Übereinkommen nicht anwendbar ist;
 - ii) Schiffe, auf die dieses Übereinkommen anwendbar ist, soweit es sich um Angelegenheiten handelt, die nicht ausdrücklich in diesem Übereinkommen geregelt sind.
@@ -113,7 +113,7 @@ g) Der Generalsekretär der Organisation unterrichtet alle Vertragsregierungen v
 
 ###### Art. IX Unterzeichnung, Ratifikation, Annahme, Genehmigung und Beitritt
 
-a) Dieses Übereinkommen liegt vom 1. November 1974 bis zum 1. Juli 1975 am Sitz der Organisation zur Unterzeichnung und danach zum Beitritt auf. Staaten können Vertragsparteien dieses Übereinkommens werden,
+a) Dieses Übereinkommen liegt vom 1. November 1974 bis zum 1. Juli 1975 am Sitz der Organisation zur Unterzeichnung und danach zum Beitritt auf. Staaten können Vertragsparteien dieses Übereinkommens werden:
 
 - i) indem sie es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung unterzeichnen;
 - ii) indem sie es vorbehaltlich der Ratifikation, Annahme oder Genehmigung unterzeichnen und später ratifizieren, annehmen oder genehmigen oder
