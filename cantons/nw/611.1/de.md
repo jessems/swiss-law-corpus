@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2024-09-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/611.1/versions/1298/show_as_json"
+version: "2025-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/611.1/versions/1324/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12656"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Raumplanung und das öffentliche Baurecht[^1]
 
 (Planungs- und Baugesetz, PBG)
 
-vom 21.05.2014 (Stand 01.09.2024)
+vom 21.05.2014 (Stand 01.01.2025)
 
 Der Landrat von Nidwalden,
 
@@ -1576,6 +1576,8 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat regelt in der Verordnung die Anforderungen an das Baugesuch.
 
+<sup>2</sup> Er kann in einer Verordnung Regelungen zur elektronischen Einreichung des Baugesuchs und zur Publikation der Baugesuchsunterlagen während der öffentlichen Auflage auf einer Online-Plattform erlassen. \*
+
 ###### Art. 144 Überprüfung des Baugesuchs, Mängelbehebung 1. Grundsatz
 
 <sup>1</sup> Der Gemeinderat überprüft das Baugesuch mit den Beilagen auf Vollständigkeit und Richtigkeit.
@@ -2160,6 +2162,7 @@ A 2014, 874, 2227, 2228
 | 28.09.2022 | 01.01.2023 | Art. 177 Abs. 4 | eingefügt | 2022-030 |
 | 28.09.2022 | 01.01.2023 | Art. 177 Abs. 5 | eingefügt | 2022-030 |
 | 28.09.2022 | 01.01.2023 | Art. 207 Abs. 2 | geändert | 2022-030 |
+| 30.08.2023 | 01.01.2025 | Art. 143 Abs. 2 | eingefügt | 2024-041 |
 | 29.05.2024 | 01.09.2024 | Art. 69 Abs. 3 | geändert | 2024-023 |
 | 29.05.2024 | 01.09.2024 | Art. 69a | aufgehoben | 2024-023 |
 | 29.05.2024 | 01.09.2024 | Art. 69c Abs. 4 | geändert | 2024-023 |
@@ -2262,6 +2265,7 @@ A 2014, 874, 2227, 2228
 | Art. 139 | 13.06.2018 | *keine Angabe* | totalrevidiert | A 2018, 1109, 1623 |
 | Titel 7.2.1 | 13.06.2018 | 01.10.2018 | geändert | A 2018, 1109, 1623 |
 | Art. 142 | 13.06.2018 | 01.10.2018 | totalrevidiert | A 2018, 1109, 1623 |
+| Art. 143 Abs. 2 | 30.08.2023 | 01.01.2025 | eingefügt | 2024-041 |
 | Art. 150 | 28.02.2018 | 01.06.2018 | totalrevidiert | A 2018, 427, 981 |
 | Art. 154 | 13.06.2018 | 01.10.2018 | totalrevidiert | A 2018, 1109, 1623 |
 | Art. 166 Abs. 1 | 13.06.2018 | 01.10.2018 | geändert | A 2018, 1109, 1623 |
