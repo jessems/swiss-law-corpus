@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "270.11.5"
 title: "TARIF des frais judiciaires civils"
 lang: "fr"
-version: "2024-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/99683d79-6c00-432a-93c5-77cd1d6c663f/html"
+version: "2025-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/270.11.5?id=5848c893-424d-4a98-8f8d-a613dcd497b9"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20131"
 format: "portal-html"
 ---
@@ -735,6 +735,8 @@ arrête
 
 <sup>3</sup> Pour les litiges portant sur un contrat de travail ou relevant de la loi du 6 octobre 1989 sur le service de l'emploi et la location de services[^7] lorsque la valeur litigieuse n'excède pas 100'000 francs, l'émolument est réduit de moitié.
 
+<sup>4</sup> Si la motivation de la décision n'est pas demandée, l'émolument est réduit d'un tiers.
+
 ###### Art. 68 Appel privé d'objet
 
 <sup>1</sup> Il n'est pas perçu d'émolument de décision pour l'appel joint lorsque celui-ci perd son objet en raison de la décision prise sur l'appel principal.
@@ -819,6 +821,8 @@ arrête
 <sup>4</sup> L'article 107 alinéa 2 CPC[^1] est réservé.
 
 <sup>5</sup> Pour les litiges portant sur un contrat de travail ou relevant de la loi du 6 octobre 1989 sur le service de l'emploi et la location de services[^7] lorsque la valeur litigieuse n'excède pas 100'000 francs, l'émolument est réduit de moitié.
+
+<sup>6</sup> Si la motivation de la décision n'est pas demandée, l'émolument est réduit d'un tiers.
 
 ###### Art. 77 Recours privé d'objet
 
@@ -1031,11 +1035,11 @@ arrête
 [^30]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 50o; entrée en vigueur au 01.01.2013)
 [^31]: Historique: Modif. 1 du 11.09.2012 (Modification Al. 3; entrée en vigueur au 01.01.2013; Introduction Al. 4; entrée en vigueur au 01.01.2013)
 [^32]: Historique: Modif. 3 du 09.12.2014 (Modification Al. 1; entrée en vigueur au 01.01.2015)
-[^33]: Historique: Modif. 8 du 11.10.2024 (Introduction Al. 4; entrée en vigueur au 01.01.2025; Introduction Art. 76, Al. 6; entrée en vigueur au 01.01.2025)
+[^33]: Historique: Modif. 8 du 11.10.2024 (Introduction Al. 4; entrée en vigueur au 01.01.2025)
 [^34]: Historique: Modif. 1 du 11.09.2012 (Introduction Al. 3; entrée en vigueur au 01.01.2013)
 [^35]: Historique: Modif. 1 du 11.09.2012 (Introduction Al. 4; entrée en vigueur au 01.01.2013)
 [^36]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 74a; entrée en vigueur au 01.01.2013)
-[^37]: Historique: Modif. 8 du 11.10.2024 (Introduction Art. 67, Al. 4; entrée en vigueur au 01.01.2025; Introduction Al. 6; entrée en vigueur au 01.01.2025)
+[^37]: Historique: Modif. 8 du 11.10.2024 (Introduction Al. 6; entrée en vigueur au 01.01.2025)
 [^38]: Historique: Modif. 1 du 11.09.2012 (Introduction Al. 3; entrée en vigueur au 01.01.2013)
 [^39]: Historique: Modif. 5 du 25.06.2019 (Introduction tArt; entrée en vigueur au 01.09.2019; Introduction Al. 1; entrée en vigueur au 01.09.2019; Introduction Art. 87a; entrée en vigueur au 01.09.2019)
 [^40]: Historique: Modif. 4 du 19.03.2019 (Modification Al. 1-2; entrée en vigueur au 01.09.2019; Abrogation Al. 3; entrée en vigueur au 01.09.2019)
