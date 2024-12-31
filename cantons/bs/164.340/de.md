@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.340"
 title: "Verordnung über die Ausrichtung von Unterhaltszulagen an die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/240298/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249089/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3005"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Lohn und Entschädigungen
 
 Verordnung über die Ausrichtung von Unterhaltszulagen an die
 Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt
-Vom 11. November 2008 (Stand 1. Januar 2024)
+Vom 11. November 2008 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 17 Abs. 3 (in der Fassung des Grossratsbeschlusses vom 4. Juni 2008) des Lohngesetzes vom 18. Januar 1995 1),
 beschliesst:
@@ -221,6 +221,16 @@ Inhalt geändert
 
 KB 16.12.2023
 
+10.12.2024
+
+01.01.2025
+
+Anhang 164.340
+
+Inhalt geändert
+
+KB 21.12.2024
+
 4
 
 164.340
@@ -288,6 +298,16 @@ Inhalt geändert
 
 KB 16.12.2023
 
+Anhang 164.340
+
+10.12.2024
+
+01.01.2025
+
+Inhalt geändert
+
+KB 21.12.2024
+
 5
 
 Anhang 164.340
@@ -305,31 +325,33 @@ pro Jahr
 
 Bei einer Familienzulage bzw. zu unterstützenden verwandten Person
 
-Fr. 438.50
+Fr. 440.75
 
-Fr. 5'262
+Fr. 5'289
 
 Bei zwei Familienzulagen bzw. zu unterstützenden verwandten Personen
 
-Fr. 536.00
+Fr. 538.75
 
-Fr. 6'432
+Fr. 6'465
 
 Bei drei Familienzulagen bzw. zu unterstützenden verwandten Personen
 
-Fr. 573.75
+Fr. 576.50
 
-Fr. 6'885
+Fr. 6'918
 
 Bei vier und mehr Familienzulagen
 bzw. zu unterstützenden verwandten
 Personen
 
-Fr. 603.75
+Fr. 606.75
 
-Fr. 7'245
+Fr. 7'281
 
 Wegfall des Anspruchs auf eine Unterhaltszulage, wenn das jährliche Einkommen bzw. der Erwerbsersatz (z.B. Waisenrente) des Kindes höher ist als die maximale volle Altersrente der AHV
-(§ 2 Abs. 4 / Fr. 29'400).
+(§ 2 Abs. 4 / Fr. 30'240).
 
-1) Fassung vom 12. Dezember 2023, in Kraft seit 1. Januar 2024 (KB 16.12.2023)
+1)
+
+Fassung vom 10. Dezember 2024, in Kraft seit 1. Januar 2025 (KB 21.12.2024)
