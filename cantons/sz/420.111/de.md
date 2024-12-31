@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "420.111"
 title: "Energieverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/245255/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/255164/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17204"
 format: "pdf-layout"
 ---
@@ -29,13 +29,18 @@ beschliesst:
 
 - a) die Gesuche um Globalbeiträge beim Bundesamt einreicht;
 - b) dem Regierungsrat und dem Bundesamt jährlich Bericht über die Verwendung der Fördergelder und der vom Bund zur Verfügung gestellten Globalbeiträge erstattet;
-- c) die kantonale Koordinationsstelle für die Tätigkeiten im Zusammenhang mit dem Gebäude- und Wohnungsregister (GWR) bei der Erhebung von energierelevanten Daten unterstützt.
+- c) die kantonale Koordinationsstelle für die Tätigkeiten im Zusammenhang mit dem Gebäude- und Wohnungsregister (GWR) bei der Erhebung von energierelevanten Daten unterstützt;
+- d) Beiträge an die Prospektion für Tiefengeothermieprojekte gewährt.
 
 ###### § 1a[^4] Amt und Energiefachstelle
 
-<sup>1</sup> Das Amt für Umwelt und Energie führt die Energiefachstelle gemäss § 4 des Gesetzes.
+<sup>1</sup> Das Amt für Umwelt und Energie vollzieht die Energiegesetzgebung, soweit weder das Bundesrecht noch kantonales Recht ein anderes Organ als zuständig erklären.
 
-<sup>2</sup> Das Amt ist für die periodische Erhebung von energierelevanten Daten für die Energieplanung zuständig.
+<sup>2</sup> Es nimmt namentlich folgende Aufgaben wahr:
+
+- a) es führt die Energiefachstelle gemäss § 4 des Gesetzes;
+- b) es ist für die periodische Erhebung von energierelevanten Daten für die Energieplanung zuständig;
+- c) es prüft die Gesuche um Beiträge an die Prospektion für Tiefengeothermieprojekte.
 
 # II. Allgemeine Bestimmungen
 
@@ -110,13 +115,13 @@ In dieser Verordnung bedeuten:
 | b) gegen Aussenklima: 20°C |
 | c) gegen Erdreich oder unbeheizte Räume: 10°C |
 
-<sup>2</sup> Die Anforderungen gemäss Absatz 1 gelten nicht für Kühlräume mit weniger als 30 m<sup>3</sup> Nutzvolumen, deren umschliessende Bauteile einen mittleren U-Wert von höchstens 0,15 W/m<sup>2</sup>K einhalten.
+<sup>2</sup> Die Anforderungen gemäss Absatz 1 gelten nicht für Kühlräume mit weniger als 30 m<sup>3</sup> Nutzvolumen, deren umschliessende Bauteile einen mittleren U-Wert von höchstens 0.15 W/m<sup>2</sup>K einhalten.
 
 ###### § 13[^13] Gewächshäuser und beheizte Traglufthallen
 
-<sup>1</sup> Für Gewächshäuser, in denen für die Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene Wachstumsbedingungen aufrechterhalten werden müssen, gelten die Anforderungen gemäss Empfehlung EN-131 «Beheizte Gewächshäuser», Ausgabe 2017, der Energiefachstellenkonferenz.
+<sup>1</sup> Für Gewächshäuser, in denen für die Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene Wachstumsbedingungen aufrechterhalten werden müssen, gelten die Anforderungen gemäss Empfehlung EN-131 «Beheizte Gewächshäuser» der Energiefachstellenkonferenz.
 
-<sup>2</sup> Für beheizte Traglufthallen gelten die Anforderungen gemäss Empfehlung EN-132 «Beheizte Traglufthallen», Ausgabe 2017, der Energiefachstellenkonferenz.
+<sup>2</sup> Für beheizte Traglufthallen gelten die Anforderungen gemäss Empfehlung EN-132 «Beheizte Traglufthallen» der Energiefachstellenkonferenz.
 
 ###### § 14 Befreiungen und Erleichterungen – a) winterlicher Wärmeschutz
 
@@ -341,9 +346,7 @@ Ausgenommen sind Erweiterungen von bestehenden Gebäuden, wenn die neu geschaffe
 
 ###### § 24h[^36] Grenzwerte für den Elektrizitätsbedarf Beleuchtung
 
-<sup>1</sup> Bei Neubauten, Umbauten und Umnutzungen mit einer Energiebezugsfläche von mehr als 1000 m<sup>2</sup> muss die Einhaltung der Grenzwerte für den jährlichen Elektrizitätsbedarf für Beleuchtung gemäss SIA 387/4 «Elektrizität in Gebäuden
-
-- – Beleuchtung: Berechnung und Anforderungen» nachgewiesen werden. Davon ausgenommen sind Wohnbauten oder Teile davon.
+<sup>1</sup> Bei Neubauten, Umbauten und Umnutzungen mit einer Energiebezugsfläche von mehr als 1000 m<sup>2</sup> muss die Einhaltung der Grenzwerte für den jährlichen Elektrizitätsbedarf für Beleuchtung gemäss SIA 387/4 «Elektrizität in Gebäuden – Beleuchtung: Berechnung und Anforderungen» nachgewiesen werden. Davon ausgenommen sind Wohnbauten oder Teile davon.
 
 <sup>2</sup> Die Anforderung gemäss Absatz 1 gilt ebenfalls als erfüllt, wenn mit dem Hilfsprogramm «Beleuchtung» der Konferenz Kantonaler Energiefachstellen (EnFK) nachgewiesen wird, dass die Vorgabe an die spezifische Leistung pL bestimmt aus Grenz- und Zielwert gemäss Tabelle 13 der Norm SIA 387/4 eingehalten wird.
 
@@ -381,41 +384,53 @@ Grossverbraucher, die Zielvereinbarungen gemäss § 9 des Gesetzes abschliessen 
 
 ###### § 29a[^44] Vorbildfunktion der öffentlichen Hand
 
-Der Regierungsrat erlässt ein Leitbild zum nachhaltigen Bauen, welches die Anforderungen festlegt und regelmässig aktualisiert wird.
+<sup>1</sup> Der Regierungsrat erlässt ein Leitbild zum nachhaltigen Bauen, welches die Anforderungen festlegt und regelmässig aktualisiert wird.
+
+<sup>2</sup> Öffentliche Bauten von Bund und Kanton sind nicht förderbeitragsberechtigt.
 
 ###### § 30[^45] Grundsatz
 
 <sup>1</sup> Auf Förderbeiträge nach dieser Verordnung besteht kein Rechtsanspruch.
 
-<sup>2</sup> Es werden nur solange Förderbeiträge bezahlt, wie dem Kanton Mittel aus der Teilzweckbindung der CO[^2]-Abgabe und ergänzende kantonale Beiträge zur Verfügung stehen.
+<sup>2</sup> Es werden nur solange Förderbeiträge bezahlt, wie dem Kanton Mittel aus der Teilzweckbindung der CO[^2]-Abgabe, dem Impulsprogramm des Bundesgesetzes über die Ziele im Klimaschutz, die Innovation und die Stärkung der Energiesicherheit vom 30. September 2022 (KlG)[^46] und ergänzende kantonale Beiträge zur Verfügung stehen.
 
-<sup>3</sup> Die Förderbedingungen basieren auf dem harmonisierten Fördermodell (HFM 2015) der Kantone.
+<sup>3</sup> Die Förderbedingungen basieren auf der Energieverordnung (EnV)[^47], dem Impulsprogramm (IP) sowie dem harmonisierten Fördermodell (HFM 2015) der Kantone. Sie werden wie folgt finanziert:
 
-<sup>4</sup> Öffentliche Bauten von Bund und Kanton sind nicht förderbeitragsberechtigt.
+- a) Einzelmassnahmen nach EnV, Impulsprogramm, IP-04 bis IP-08 über 70 kWth Leistung sowie IP-14 und IP-19 mit Mitteln aus dem KlG;
+- b) Einzelmassnahmen nach HFM 2015, M-01 und M-02 bis M-08 bis 70 kWth Leistung und M-12 mit Mitteln aus der Teilzweckbindung der CO[^2]-Abgabe.
 
-###### § 31[^46] Beitragsgesuch
+<sup>4</sup> Die Mittel aus der Teilzweckbindung und dem Impulsprogramm sind separat abzurechnen.
+
+<sup>5</sup> Bei fehlenden Mitteln können Wartelisten geführt werden.
+
+###### § 31[^48] Beitragsgesuch
 
 <sup>1</sup> Gesuche sind vor Baubeginn eines Vorhabens zusammen mit den notwendigen Unterlagen der Energiefachstelle einzureichen. Auf Gesuche, welche erst später eingereicht werden, wird nicht eingetreten.
 
-<sup>2</sup> Der Kanton ist berechtigt, zusätzliche Unterlagen einzufordern oder eine Kontrolle vor Ort durchzuführen. Sollte der Förderbeitrag aufgrund falscher Angaben gewährt worden sein, kann der Kanton den Beitrag zurückfordern (inklusive Verrechnung eines angemessenen Aufwands).
+<sup>2</sup> Es werden nur solange Förderbeiträge bezahlt, wie dem Kanton Mittel aus der Teilzweckbindung der CO[^2]-Abgabe, dem Impulsprogramm des Bundesgesetzes über die Ziele im Klimaschutz, die Innovation und die Stärkung der Energiesicherheit vom 30. September 2022 (KlG)[^49] und ergänzende kantonale Beiträge zur Verfügung stehen.
 
-<sup>3</sup> Die Energiefachstelle teilt dem Gesuchsteller das Resultat der Prüfung schriftlich mit. Der Gesuchsteller kann innert 30 Tagen eine anfechtbare Verfügung verlangen.
+<sup>3</sup> Die Förderbedingungen basieren auf der Energieverordnung (EnV)[^50], dem Impulsprogramm (IP) sowie dem harmonisierten Fördermodell (HFM 2015) der Kantone. Sie werden wie folgt finanziert:
 
-<sup>4</sup> Das zuständige Departement kann die Gesuchsprüfung Dritten übertragen.
+- a) Einzelmassnahmen nach EnV, Impulsprogramm, IP-04 bis IP-08 über 70 kWth Leistung sowie IP-14 und IP-19 mit Mitteln aus dem KlG;
+- b) Einzelmassnahmen nach HFM 2015, M-01 und M-02 bis M-08 bis 70 kWth Leistung und M-12 mit Mitteln aus der Teilzweckbindung der CO[^2]-Abgabe.
 
-###### § 32[^47] Beitragsberechtigung – a) Gebäudehülle und erneuerbare Energien
+<sup>4</sup> Die Mittel aus der Teilzweckbindung und dem Impulsprogramm sind separat abzurechnen.
 
-<sup>1</sup> Beitragsberechtigt sind Sanierungen mit Einzelmassnahmen (HFM 2015, M-01 bis M-08) sowie umfassende Gesamtsanierungen ohne Etappierung (HFM 2015, M-12) gemäss Anhang 11.
+<sup>5</sup> Bei fehlenden Mitteln können Wartelisten geführt werden.
+
+###### § 32[^51] Beitragsberechtigung – a) Gebäudehülle und erneuerbare Energien
+
+<sup>1</sup> Beitragsberechtigt sind Sanierungen mit Einzelmassnahmen (HFM 2015, M01 bis M-08 und EnV, IP-04 bis IP-08 und IP-19) sowie umfassende Gesamtsanierungen ohne Etappierung (HFM 2015, M-12 und EnV, IP-14) gemäss Anhang 11.
 
 <sup>2</sup> Für Sanierungen mit Einzelmassnahmen (HFM 2015, M-02 bis M-08) stehen für ein einzelnes Modul jeweils höchstens 30% der jährlichen Mittel zur Verfügung. Der Regierungsrat kann diese Quote bei Bedarf jeweils im vierten Quartal anpassen.
 
 <sup>3</sup> Der maximale Beitrag für ein Fördergesuch beträgt Fr. 300 000.--.
 
-###### § 33[^48] b) Energieberatung
+###### § 33[^52] b) Energieberatung
 
 Der Kanton fördert die energetische Gebäudeanalyse (Vor-Ort-Energieberatung) mit einem Pauschalbeitrag gemäss Anhang 12.
 
-###### § 34[^49] Beitragsbedingungen
+###### § 34[^53] Beitragsbedingungen
 
 <sup>1</sup> Eine Sanierung der Gebäudehülle (HFM 2015, M-01) ist nur beitragsberechtigt, wenn das Gebäude vor dem 1. Januar 2000 rechtskräftig bewilligt worden ist.
 
@@ -423,9 +438,51 @@ Der Kanton fördert die energetische Gebäudeanalyse (Vor-Ort-Energieberatung) m
 
 <sup>3</sup> Vermieter sind zur Weitergabe der durch die Förderbeiträge erzielten Reduktion der Liegenschaftskosten infolge Ermässigung der Investitionskosten an die Mieterschaft verpflichtet.
 
-# XI. Schlussbestimmungen[^50]
+# XI. Prospektion von Tiefengeothermieprojekten[^54]
 
-###### § 35[^51] Private Kontrolle
+###### § 34a[^55] Beitragsgesuch
+
+<sup>1</sup> Gesuche für einen Kantonsbeitrag an die Prospektion von Tiefengeothermieprojekten sind frühzeitig vor Beginn der Prospektion beim Amt für Umwelt und Energie einzureichen.
+
+<sup>2</sup> Dem Gesuch sind der mit dem Bundesamt für Energie (BFE) abgeschlossene Vertrag über die Gewährung von Investitionsbeiträgen sowie sämtliche Gesuchsunterlagen, die dem BFE hierfür eingereicht wurden, beizulegen.
+
+<sup>3</sup> Das Amt kann zur Prüfung der Gesuche unabhängige Fachpersonen beiziehen.
+
+###### § 34b[^56] Anrechenbare Investitionskosten
+
+<sup>1</sup> Zur Berechnung der Investitionsbeiträge für die Prospektion sind nur die Investitionskosten anrechenbar, die tatsächlich entstanden und unmittelbar für die wirtschaftliche und zweckmässige Ausführung des Projekts erforderlich sind.
+
+<sup>2</sup> Die Anforderungen richten sich nach Anhang 12 der Verordnung über die Reduktion der CO[^2]-Emissionen vom 30. November 2012 (CO[^2]-Verordnung)[^57] für reine Wärmenutzungen sowie nach Anhang 2.5 der Verordnung über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien vom 1. November 2017 (Energieförderungsverordnung, EnFV)[^58] für Anlagen mit Stromproduktion.
+
+###### § 34c[^59] Beitragszusicherung
+
+<sup>1</sup> Das Umweltdepartement sichert die Beiträge an die Prospektion von Tiefengeothermieprojekten zu und kann Auflagen und Bedingungen vorsehen.
+
+<sup>2</sup> Es legt in der Zusicherung insbesondere fest:
+
+- a) die Höhe des Kantonsbeitrags in Prozent der anrechenbaren Investitionskosten gemäss § 15 Abs. 4 kEnG;
+- b) den Höchstbetrag, den der Kantonsbeitrag nicht überschreiten darf;
+- c) bis wann spätestens mit der Prospektion zu beginnen ist;
+
+### d) die Pflicht der gesuchstellenden Person zur unentgeltlichen Abgabe der Geodaten bis spätestens sechs Monate nach deren Erhebung.
+
+###### § 34d[^60] Beitragsgewährung
+
+<sup>1</sup> Nach Abschluss und Auswertung der Prospektion ist dem Amt eine detaillierte Baukostenabrechnung, eine Auflistung der anrechenbaren und nicht anrechenbaren Investitionskosten sowie der dazugehörige Entscheid des BFE über die anrechenbaren Kosten einzureichen.
+
+<sup>2</sup> Auf dieser Grundlage wird der effektive Kantonsbeitrag gewährt.
+
+<sup>3</sup> Die Auszahlung kann in Teilbeträgen erfolgen und richtet sich nach den verfügbaren Voranschlagskrediten.
+
+###### § 34e[^61] Geodaten
+
+<sup>1</sup> Der Gesuchssteller stellt dem Amt jeweils spätestens sechs Monate nach Erhebung die jeweiligen Geodaten nach den technischen Vorgaben des Bundesamtes für Landestopografie (swisstopo) unentgeltlich zur Verfügung.
+
+<sup>2</sup> Der Kanton stellt die primären und die prozessierten primären Geodaten innert 24 Monaten nach Abschluss der Prospektion der Öffentlichkeit zur Verfügung.
+
+# XII. Schlussbestimmungen[^62]
+
+###### § 35[^63] Private Kontrolle
 
 <sup>1</sup> Für den Beizug von Privaten zur Kontrolle der baulichen Anforderungen an eine sparsame und rationelle Energienutzung gilt die Interkantonale Vereinbarung vom 16. Februar 2010 über den Vollzug der privaten Kontrolle im Energiebereich.
 
@@ -437,15 +494,15 @@ Bewilligungspflichtige Bauvorhaben, welche von der Teilrevision betroffen sind u
 
 ###### § 37 Aufhebung bisherigen Rechts
 
-Die Vollzugsverordnung zur Verordnung über das Energiesparen bei Bauten und Anlagen vom 1. April 2003[^52] wird aufgehoben.
+Die Vollzugsverordnung zur Verordnung über das Energiesparen bei Bauten und Anlagen vom 1. April 2003[^64] wird aufgehoben.
 
 ###### § 38 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird mit den Anhängen im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. April 2010 in Kraft.[^53]
+<sup>2</sup> Sie tritt am 1. April 2010 in Kraft.[^65]
 
-# Anhang 1[^54]
+# Anhang 1[^66]
 
 ## Stand der Technik gemäss § 6
 
@@ -453,40 +510,39 @@ Als massgebender Stand der Technik gelten:
 
 | SIA-Norm 180 Wärme-, Feuchteschutz und Raumklima in Gebäuden | Ausgabe 2014 |
 |---|---|
-| SIA-Norm 380 Grundlagen für die energetische Berechnungen von Gebäuden | Ausgabe 2015 |
-| SIA-Norm 380/1 Heizwärmebedarf | Ausgabe 2016 |
-| SIA-Norm 382/1 Lüftungs- und Klimaanlagen – Allgemeine | Ausgabe 2014 |
-| Grundlagen und Anforderungen SIA-Norm 384/1 Heizungsanlagen in Gebäuden – | Ausgabe 2009 |
+| SIA-Norm 380 Grundlagen für die energetische | Ausgabe 2015 |
+| Berechnungen von Gebäuden SIA-Norm 380/1 Heizwärmebedarf | Ausgabe 2016 |
+| SIA-Norm 382/1 Lüftungs- und Klimaanlagen – Allge - meine Grundlagen und Anforderungen | Ausgabe 2014 |
+| SIA-Norm 384/1 Heizungsanlagen in Gebäuden – | Ausgabe 2009 |
 | Grundlagen und Anforderungen SIA-Norm 384/2 Heizungsanlagen in Gebäuden – | Ausgabe 2020 |
 | Leistungsbedarf SIA-Norm 387/4 Elektrizität in Gebäuden – Beleuchtung: | Ausgabe 2017 |
 | Berechnung und Anforderungen SIA-Merkblatt 2024 Standard-Nutzungsbedingungen für | Ausgabe 2015 |
 | Energie- und Gebäudetechnik SIA-Merkblatt 2028 Klimadaten für Bauphysik, Energie- und Gebäudetechnik | Ausgabe 2010 |
-| SIA-Merkblatt 2060 Infrastruktur für Elektrofahrzeuge in | Ausgabe 2020 |
-| Gebäuden Vollzugshilfen Vollzugshilfen der EnDK / EnFK | jeweils aktuelle Ausgabe |
+| SIA-Merkblatt 2060 Infrastruktur für Elektrofahrzeuge in Gebäuden | Ausgabe 2020 |
+| Vollzugshilfen Vollzugshilfen der EnDK / EnFK | jeweils aktuelle Ausgabe |
 
-# Anhang 2[^55]
+# Anhang 2[^67]
 
-## U-Wert-Grenzwerte bei Neubauten und für neue Teile bei Umbauten gemäss § 7 Abs. 3
+## U-Wert-Grenzwerte bei Neubauten und für neue Teile bei Umbauten gemäss § 7
 
 Grenzwerte Uli in W/(m<sup>2</sup>K) mit Wärmebrückennachweis
 
-| Bauteil gegen Bauteil Aussenklima oder | unbeheizte Räume weniger als 2 m im oder mehr als 2 m im |
+| Bauteil gegen Bauteil Aussenklima oder | unbeheizte Räume |
 |---|---|
-| Erdreich opake Bauteile | Erdreich |
+| weniger als 2 m im | oder mehr als 2 m |
+| Erdreich opake Bauteile | im Erdreich |
 | 0,17 | 0,25 |
 | Dach, Decke, Wand, Boden Fenster, Fenstertüren 1,00 | 1,30 |
 | Türen 1,20 | 1,50 |
 | Tore (gemäss SIA Norm 343) 1,70 | 2,00 |
 | Storenkasten 0,50 | 0,50 |
-| Längenbezogener Wärmedurchgangskoeffizient y | Grenzwerte W/(m K) |
+| Längenbezogener Wärmedurchgangskoeffizient ψ | Grenzwerte W/(mK) |
 | Typ 1: Auskragungen in Form von Platten oder Riegel | 0,30 |
 | Typ 2: Unterbrechung der Wärmedämmschicht durch | 0,20 |
 | Wände, Böden oder Decken Typ 3: Unterbrechung der Wärmedämmschicht an horizontalen oder vertikalen Gebäudekanten | 0,20 |
 | Typ 5: Fensteranschlag | 0,15 |
-| Punktbezogener Wärmedurchgangskoeffizient c | Grenzwerte W/K |
-| Punktuelle Durchdringung der Wärmedämmung | 0,30 |
 
-# Anhang 3[^56]
+# Anhang 3[^68]
 
 ## U-Wert-Grenzwerte bei Umbauten und Umnutzungen gemäss § 7 Abs. 3
 
@@ -499,32 +555,32 @@ Grenzwerte Uli in W/(m<sup>2</sup>K)
 | Tore (gemäss SIA Norm 343) | 1,70 | 2,00 |
 | Storenkasten | 0,50 | 0,50 |
 
-# Anhang 4[^57]
+# Anhang 4[^69]
 
 ## Grenzwerte für den Heizwärmebedarf pro Jahr von Neubauten, Umbauten und Umnutzungen gemäss § 7 Abs. 4
 
 Grenzwerte für den Heizwärmebedarf pro Jahr (bei 9,4°C Jahresmitteltemperatur) und die spezifische Heizleistung (bei –8°C Auslegungstemperatur)
 
-|  | Gebäudekategorie | Grenzwerte für Neubauten QH,li0 DQH,li PH,li kWh/m<sup>2</sup> kWh/m<sup>2</sup> W/m<sup>2</sup> | Grenzwerte für Umbauten und Umnutzungen QH,li_Umbauten/Umnutzungen kWh/m<sup>2</sup> |
-|---|---|---|---|
-| I | Wohnen MFH | 13 15 20 |  |
-| II | Wohnen EFH | 16 15 25 |  |
-| III | Verwaltung | 13 15 25 |  |
-| IV | Schulen | 14 15 20 |  |
-| V | Verkauf | 7 14 – |  |
-| VI | Restaurants | 16 15 – | 1,50 \* QH,li_Neubauten |
-| VII | Versammlungslokale | 18 15 – |  |
-| VIII | Spitäler | 18 17 – |  |
-| IX | Industrie | 10 14 – |  |
-| X | Lager | 14 14 – |  |
-| XI | Sportbauten | 16 14 – |  |
-| XII | Hallenbäder | 15 18 – |  |
+|  | Gebäudekategorie | Grenzwerte für Neubauten QH,li0 ΔQH,li kWh/m<sup>2</sup> kWh/m<sup>2</sup> | PH,li W/m<sup>2</sup> | Grenzwerte für Umbauten und Umnutzungen QH,li_Umbauten/Umnutzungen kWh/m<sup>2</sup> |
+|---|---|---|---|---|
+| I | Wohnen MFH | 13 15 | 20 |  |
+| II | Wohnen EFH | 16 15 | 25 |  |
+| III | Verwaltung | 13 15 | 25 |  |
+| IV | Schulen | 14 15 | 20 |  |
+| V | Verkauf | 7 14 | – |  |
+| VI | Restaurants | 16 15 | – | 1,50 \* QH,li_Neubauten |
+| VII | Versammlungslokale | 18 15 | – |  |
+| VIII | Spitäler | 18 17 | – |  |
+| IX | Industrie | 10 14 | – |  |
+| X | Lager | 14 14 | – |  |
+| XI | Sportbauten | 16 14 | – |  |
+| XII | Hallenbäder | 15 18 | – |  |
 
 Auf eine Klimakorrektur der Grenzwerte bei den Einzelanforderungen wird verzichtet. Beim Systemnachweis gilt der mit den obigen Werten errechnete Grenzwert QH,li für eine Jahresmitteltemperatur von 9,4°C. Er wird um 6% pro K höhere oder tiefere Jahresmitteltemperatur der Klimastation reduziert bzw. erhöht. Die Anpassung des Grenzwerts PH,li erfolgt entsprechend der Abweichung der Auslegungstemperatur zu –8°C.
 
 Der Systemnachweis für Umbauten und Umnutzungen hat alle Räume zu umfassen, die Bauteile aufweisen, die vom Umbau oder von der Umnutzung betroffen werden. Die vom Umbau oder der Umnutzung nicht betroffenen Räume können ebenfalls in den Systemnachweis einbezogen werden. Der Heizwärmebedarf darf dabei den in früher erteilten Baubewilligungen, direkt oder indirekt über Einzelanforderungen, geforderten Grenzwert nicht überschreiten.
 
-# Anhang 5[^58]
+# Anhang 5[^70]
 
 ## Nachweis mittels Standardlösungskombinationen gemäss § 24c
 
@@ -533,24 +589,22 @@ Für die Gebäudekategorien I (Wohnen MFH) und II (Wohnen EFH) gilt die Anforder
 | Standardlösungskombinationen Wärmeerzeugung Gebäudehülle |  | A | B | C | D | E | F | G |
 |---|---|---|---|---|---|---|---|---|
 |  | Anforderungen: | Elektr. Wärmepumpe Erdsonde oder Wasser | Automatische Holzfeuerung | Fernwärme aus KVA, ARA oder ern. Energien | Elektr. Wärmepumpe Aussenluft | Stückholzfeuerung | Gasbetriebene Wärmepumpe | Fossiler Wärmeerzeuger |
-| 1 | 0pake Bauteile gegen aussen 0,17 W/(m<sup>2</sup>·K) Fenster 1,00 W/(m<sup>2</sup>·K) Kontrollierte Wohnungslüftung (KWL) | □x | □x | □x | □x | – | – | – |
-| 2 | 0pake Bauteile gegen aussen 0,17 W/(m<sup>2</sup>·K) Fenster 1,00 W/(m<sup>2</sup>·K) Th. Solaranlage für WW mit mind. 2% der EBF | (□x ) | (□x ) | (□x ) | (□x ) | □x | – | – |
-| 3 | 0pake Bauteile gegen aussen 0,15 W/(m<sup>2</sup>,K) Fenster 1,00 W/(m<sup>2</sup>,K) | □x | □x | □x | – | – | – | – |
-| 4 | 0pake Bauteile gegen aussen 0,15 W/(m<sup>2</sup>,K) Fenster 0,80 W/(m<sup>2</sup>,K) | (□x ) | (□x ) | (□x ) | □x | – | – | – |
-| 5 | 0pake Bauteile gegen aussen 0,15 W/(m<sup>2</sup>,K) Fenster 1,00 W/(m<sup>2</sup>-K) Kontrollierte Wohnungslüftung (KWL) Th. Solaranlage für WW mit mind. 2% der EBF | (□x ) | (□x ) | (□x ) | (□x ) | (□x ) | □x | – |
-| 6 | 0pake Bauteile gegen aussen 0,15 W/(m<sup>2</sup>,K) Fenster 0,80 W/(m<sup>2</sup>,K) Kontrollierte Wohnungslüftung (KWL) Th. Solaranlage für H+WW mit mind. 7% der EBF | (□x ) | (□x ) | (□x ) | (□x ) | (□x ) | (□x ) | □x |
+| 1 | 0pake Bauteile gegen aussen 0,17 W/(m<sup>2</sup>·K) Fenster 1,00 W/(m<sup>2</sup>·K) Kontrollierte Wohnungslüftung (KWL) | ◻x | ◻x | ◻x | ◻x | – | – | – |
+| 2 | 0pake Bauteile gegen aussen 0,17 W/(m<sup>2</sup>·K) Fenster 1,00 W/(m<sup>2</sup>·K) Th. Solaranlage für WW mit mind. 2% der EBF | (◻x) | (◻x) | (◻x) | (◻x) | ◻x | – | – |
+| 3 | 0pake Bauteile gegen aussen 0,15 W/(m<sup>2</sup>,K) Fenster 1,00 W/(m<sup>2</sup>,K) | ◻x | ◻x | ◻x | – | – | – | – |
+| 4 | 0pake Bauteile gegen aussen 0,15 W/(m<sup>2</sup>,K) Fenster 0,80 W/(m<sup>2</sup>,K) | (◻x) | (◻x) | (◻x) | ◻x | – | – | – |
+| 5 | 0pake Bauteile gegen aussen 0,15 W/(m<sup>2</sup>,K) Fenster 1,00 W/(m<sup>2</sup>-K) Kontrollierte Wohnungslüftung (KWL) Th. Solaranlage für WW mit mind. 2% der EBF | (◻x) | (◻x) | (◻x) | (◻x) | (◻x) | ◻x | – |
+| 6 | 0pake Bauteile gegen aussen 0,15 W/(m<sup>2</sup>,K) Fenster 0,80 W/(m<sup>2</sup>,K) Kontrollierte Wohnungslüftung (KWL) Th. Solaranlage für H+WW mit mind. 7% der EBF | (◻x) | (◻x) | (◻x) | (◻x) | (◻x) | (◻x) | ◻x |
 
-□x Standardlösungskombination ist möglich (Beispiel: «1A») (□x ) Standardlösungskombination ist möglich, aber bereits durch andere abgedeckt (Beispiel: «2A»)
-
-Randbedingungen:
+◻x Standardlösungskombination ist möglich (Beispiel: «1A») (◻x) Standardlösungskombination ist möglich, aber bereits durch andere abgedeckt (Beispiel: «2A») Randbedingungen:
 
 - – Die JAZ für gasbetriebene Wärmepumpen muss mindestens 1,4 betragen.
 - – Der Wirkungsgrad der Wärmerückgewinnung bei KWL muss mindestens 80% betragen.
 - – Fernwärme: Anschluss an ein Netz mit Wärme aus KVA, ARA oder erneuerbaren Energien, sofern fossiler Anteil <= 30%.
 
-# Anhang 6[^59]
+# Anhang 6[^71]
 
-## Standardlösungen gemäss § 24f
+## Nachweis der Nutzung von erneuerbaren Brennstoffen gemäss § 24g
 
 Die Anforderung gemäss § 24f gilt als erfüllt, wenn eine der folgenden Standardlösungen (SL) fachgerecht ausgeführt wird:
 
@@ -560,7 +614,7 @@ SL 1 Thermische Sonnenkollektoren für die Wassererwärmung Solaranlage: Mindest
 
 Die Anzahl der einzureichenden Zertifikate (Z) wird wie folgt berechnet: Z = Energiebezugsfläche x 100 kWh/m2a x Anzahl (z. B. 20) Jahre x 0,2.
 
-# Anhang 7[^60]
+# Anhang 7[^72]
 
 # Anhang 8
 
@@ -568,17 +622,17 @@ Die Anzahl der einzureichenden Zertifikate (Z) wird wie folgt berechnet: Z = Ene
 
 In begründeten Fällen wie z.B. bei Kreuzungen, Wand- und Deckendurchbrüchen, bei maximalen Vorlauftemperaturen von 30°C und bei Armaturen, Pumpen usw. können die Dämmstärken reduziert werden.
 
-Die angegebenen Werte gelten für Betriebstemperaturen bis 90°C, bei höheren Betriebstemperaturen sind die Dämmstärken angemessen zu erhöhen.
+Die angegebenen Werte gelten für Betriebstemperaturen bis 90°C, bei höheren Betriebstemperaturen sind die Dämmstärken angemessen zu erhöhen. Wärmedämmschicht
 
-| Rohrnennweite |  | Wärmedämmschicht Wärmedämmschicht |
-|---|---|---|
-| DN | Zoll | bei l > 0,03 W/mK bei l ≤ 0,03 W/mK bis l ≤ 0,05 W/mK |
-| 10 – 15 | 3/8" – 1/2" | 40 mm 30 mm |
-| 20 – 32 | 3/4" – 5/4" | 50 mm 40 mm |
-| 40 – 50 | 1,5" – 2" | 60 mm 50 mm |
-| 65 – 80 | 2,5" – 3" | 80 mm 60 mm |
-| 100 – 150 | 4" – 6" | 100 mm 80 mm |
-| 175 – 200 | 7" – 8" | 120 mm 80 mm |
+| Rohrnennweite | Zoll |  | bei λ > 0,03 W/mK | Wärmedämmschicht |
+|---|---|---|---|---|
+| DN |  |  | bis λ ≤ 0,05 W/mK | bei λ ≤ 0,03 W/mK |
+| 10 – 15 | 3/8" – 1/2" |  | 40 mm | 30 mm |
+| 20 – 32 | 3/4" – 5/4" |  | 50 mm | 40 mm |
+| 40 – 50 | 1,5" – 2" |  | 60 mm | 50 mm |
+| 65 – 80 | 2,5" – 3" |  | 80 mm | 60 mm |
+| 100 – 150 | 4" – 6" |  | 100 mm | 80 mm |
+| 175 – 200 | 7" – 8" |  | 120 mm | 80 mm |
 
 # Anhang 9
 
@@ -592,44 +646,52 @@ Für starre Rohre [W/mK] 0,14 0,17 0,18 0,21 0,22 0,25 0,27 0,28 0,31 0,34 0,36 
 
 Für flexible Rohre sowie Doppelrohre [W/mK] 0,16 0,18 0,18 0,24 0,27 0,27 0,28 0,31 0,34 0,36 0,38 0,40
 
-# Anhang 10[^61]
+# Anhang 10[^73]
 
-# Anhang 11[^62]
+# Anhang 11[^74]
 
 ## Förderbeiträge an Gebäude- und Gebäudetechniksanierungen mit Einzelmassnahmen sowie umfassende Gesamtsanierungen ohne Etappierung gemäss § 32
 
 M-01: Wärmedämmung Fassade, Dach, Wand und Boden gegen Erdreich, Fr. 60.-- pro m<sup>2</sup> Dämmfläche
 
-M-02: Stückholzfeuerung, Pelletfeuerung mit Tagesbehälter Fr. 5000.-- pauschal
+M-02: Stückholzfeuerung, Pelletfeuerung mit Tagesbehälter bis 70 kWth Fr. 5000.-- pauschal
 
-M-03: Automatische Holzfeuerung bis 70 kWFL Feuerwärmeleistung Fr. 4000.-- + Fr. 200.-- pro kW Leistung
+M-03: Automatische Holzfeuerung bis 70 kWth Fr. 360.-- pro kW Leistung
 
-M-04: Automatische Holzfeuerung über 70 kWFL Feuerwärmeleistung Fr. 5000.-- + Fr. 200.-- pro kW Leistung
+M-05: Luft/Wasser-Wärmepumpen bis 70 kWth Fr. 3200.-- + Fr. 120.-- pro kW Leistung
 
-M-05: Luft/Wasser-Wärmepumpe Fr. 4000.-- + Fr. 200.-- pro kW Leistung M-06: Sole/Wasser-, Wasser/Wasser-Wärmepumpe Fr. 8000.-- + Fr. 200.-- pro kW Leistung
+M-06: Sole/Wasser- Wasser/Wasser-Wärmepumpe bis 70 kWth Fr. 4800.-- + Fr. 360.-- pro kW Leistung
 
-M-07: Anschluss an ein Wärmenetz Fr. 4000.-- + Fr. 200.-- pro kW Leistung
+M-07: Anschluss an ein Wärmenetz bis 70 kWth Fr. 4000.-- + Fr. 200.-- pro kW Leistung
 
-M-08: Solarkollektoranlage Fr. 3000.-- + Fr. 500.-- pro kW Leistung
+M-08: Solarkollektoranlage bis 70 kWth Fr. 2400.-- + Fr. 1000.-- pro kW Leistung
 
 M-12: Umfassende Gesamtsanierung mit Minergie-Zertifikat (ohne Etappierung) Fr. 100.-- pro m<sup>2</sup> Energiebezugsfläche für EFH Fr. 60.-- pro m<sup>2</sup> Energiebezugsfläche für MFH Fr. 40.-- pro m<sup>2</sup> Energiebezugsfläche für nicht Wohnbauten
 
-Zusatzbeitrag Erstinstallation Wärmeverteilsystem für die Module M-02 bis M-07: Fr. 3000.-- pauschal
+IP-04: Automatische Holzfeuerung über 70 kWth Fr. 360.-- pro kW Leistung bis 500 kWth Fr. 80 000.-- + Fr. 200.-- pro kW Leistung ab 500 kWth
 
-# Anhang 12[^63]
+IP-05: Luft/Wasser-Wärmepumpen über 70 kWth Fr. 3200.-- + Fr. 120.-- pro kW Leistung
+
+IP-06: Sole/Wasser- Wasser/Wasser-Wärmepumpe über 70 kWth Fr. 4800.-- + Fr. 360.-- pro kW Leistung bis 500 kWth Fr. 84 800.-- + Fr. 200.-- pro kW Leistung ab 500 kWth
+
+IP-07: Anschluss an ein Wärmenetz über 70 kWth Fr. 4000.-- + Fr. 200.-- pro kW Leistung
+
+IP-08: Solarkollektoranlage über 70 kWth Fr. 2400.-- + Fr. 1000.-- pro kW Leistung
+
+IP-14: Bonus Gesamtsanierung (mind. 90% der Fassaden- und Dachflächen) Fr. 40.-- pro m<sup>2</sup> Dämmfläche
+
+IP-19: Ersatz von dezentralen elektrischen Widerstandsheizungsanlagen oder dezentralen fossilen Heizungen Fr. 15 000.-- pauschal bis 250 m<sup>2</sup> Energiebezugsfläche Fr. 60.-- pro m<sup>2</sup> ab 250 m<sup>2</sup> Energiebezugsfläche
+
+# Anhang 12[^75]
 
 ## Förderbeitrag Energieberatung gemäss § 33
 
 IM-07: Beratungsbericht GEAK-Plus und Begehung vor Ort Für Ein- und Doppeleinfamilienhäuser Fr. 1000.-- Für alle anderen Gebäudekategorien Fr. 1500.--
 
-IM-17: Impulsberatung EFH oder kleines MFH bis 6 Wohneinheiten «erneuerbar heizen» Fr. 500.--
-
-IM-18: Impulsberatung grosses MFH ab 7 Wohneinheiten «erneuerbar heizen» Fr. 800.--
-
-[^1]: GS 22-94 mit Änderung vom 7. Dezember 2010 (GS 22-128), vom 20. Dezember 2016 (GS 24-94), vom 12. Dezember 2017 (GS 25-14), vom 3. Juli 2018 (GS 25-27), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7j), vom 22. Dezember 2020 (GS 26-36), vom 14. Dezember 2021 (GS 26-63), vom 22. März 2022 (GS 26-73) und vom 28. November 2023 (GS 27-24).
+[^1]: GS 22-94 mit Änderung vom 7. Dezember 2010 (GS 22-128), vom 20. Dezember 2016 (GS 24-94), vom 12. Dezember 2017 (GS 25-14), vom 3. Juli 2018 (GS 25-27), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7j), vom 22. Dezember 2020 (GS 26-36), vom 14. Dezember 2021 (GS 26-63), vom 22. März 2022 (GS 26-73), vom 28. November 2023 (GS 27-24) und vom 10. Dezember 2024 (GS 27-54).
 [^2]: SRSZ 420.100.
-[^3]: Abs. 1 in der Fassung vom 3. Juni 2020; Überschrift und Abs. 2 in der Fassung vom, Abs. 3 aufgehoben am 22. März 2022.
-[^4]: Neu eingefügt am 22. März 2022.
+[^3]: Abs. 1 in der Fassung vom 3. Juni 2020; Überschrift und Abs. 2 in der Fassung vom, Abs. 3 aufgehoben am 22. März 2022; Abs. 2 Bst. d neu eingefügt am 10. Dezember 2024.
+[^4]: Neu eingefügt am 22. März 2022; Abs. 1 und 2 in der Fassung vom 10. Dezember 2024.
 [^5]: Abs. 1 Bst. c und d in der Fassung vom 22. März 2022.
 [^6]: Abs. 2 in der Fassung vom 22. März 2022.
 [^7]: Bst. a in der Fassung vom 22. März 2022.
@@ -638,7 +700,7 @@ IM-18: Impulsberatung grosses MFH ab 7 Wohneinheiten «erneuerbar heizen» Fr. 8
 [^10]: Aufgehoben am 22. März 2022.
 [^11]: Aufgehoben am 22. März 2022.
 [^12]: Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 22. März 2022.
-[^13]: Abs. 1 und 2 in der Fassung vom 22. März 2022.
+[^13]: Abs. 1 und 2 in der Fassung vom 10. Dezember 2024.
 [^14]: Neu eingefügt am 22. März 2022.
 [^15]: Neu eingefügt am 22. März 2022.
 [^16]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 aufgehoben am 22. März 2022.
@@ -668,24 +730,36 @@ IM-18: Impulsberatung grosses MFH ab 7 Wohneinheiten «erneuerbar heizen» Fr. 8
 [^40]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 und 4 aufgehoben am 22. März 2022.
 [^41]: Überschrift und Abs. 1 in der Fassung vom 22. März 2022.
 [^42]: Abs. 2 neu eingefügt am 22. März 2022.
-[^43]: Haupttitel in der Fassung vom 22. März 2022.
-[^44]: Neu eingefügt am 22. März 2022.
-[^45]: Abs. 3 in der Fassung vom und Abs. 5 aufgehoben am 20. Dezember 2016; Abs. 2 in der Fassung vom 22. Dezember 2020; Abs. 4 in der Fassung vom 22. März 2022.
-[^46]: Überschrift, Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 20. Dezember 2016, bisheriger Abs. 3 wird zu Abs. 4.
-[^47]: Überschrift und Abs. 1 in der Fassung vom 12. Dezember 2017; Abs. 2 und 3 neu eingefügt am 22. Dezember 2020; Abs. 3 in der Fassung vom 28. November 2023.
-[^48]: Fassung vom 20. Dezember 2016.
-[^49]: Abs. 3 in der Fassung vom 20. Dezember 2016; Abs. 1 und 2 in der Fassung vom 22. Dezember 2020.
-[^50]: Haupttitel in der Fassung vom 22. März 2022.
-[^51]: Abs. 2 in der Fassung vom 3. Juni 2020.
-[^52]: SRSZ 420.111.
-[^53]: Abl 2010 443; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2720), vom 20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3011), vom 12. Dezember 2017 am 1. Januar 2018 (Abl 2017 2852), vom 3. Juli 2018 am 1. August 2018 (Abl 2018 1619), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 22. Dezember 2020 am 1. Januar 2021 (Abl 2021 4), vom 14. Dezember 2021 am 1. Januar 2022 (Abl 2021 3396), vom 22. März 2022 am 1. Mai 2022 (Abl 2022 831) und vom 28. November 2023 am 1. Januar 2024 (Abl 2023 2840) in Kraft getreten.
-[^54]: Fassung vom 22. März 2022.
-[^55]: Fassung vom 22. März 2022.
-[^56]: Fassung vom 22. März 2022.
-[^57]: Fassung vom 22. März 2022.
-[^58]: Fassung vom 22. März 2022.
-[^59]: Fassung vom 22. März 2022.
-[^60]: Aufgehoben am 22. März 2022.
-[^61]: Aufgehoben am 22. März 2022.
-[^62]: Fassung vom 28. November 2023.
-[^63]: Fassung vom 14. Dezember 2021.
+[^43]: Haupttitel in der Fassung vom 22. März 2022; Abs. 2 neu eingefügt am 10. Dezember 2024.
+[^44]: Überschrift und Abs. 1 neu eingefügt am 22. März 2022; Abs. 2 neu eingefügt am 10. Dezember 2024.
+[^45]: Abs. 2 bis 4 in der Fassung vom und Abs. 5 neu eingefügt am 10. Dezember 2024.
+[^46]: AS 2023.655.
+[^47]: SR 730.01.
+[^48]: Überschrift, Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 20. Dezember 2016, bisheriger Abs. 3 wird zu Abs. 4; Abs. 2 bis 4 in der Fassung vom und Abs. 5 neu eingefügt am 10. Dezember 2024.
+[^49]: AS 2023.655.
+[^50]: SR 730.01.
+[^51]: Überschrift in der Fassung vom 12. Dezember 2017; Abs. 2 und 3 neu eingefügt am 22. Dezember 2020; Abs. 3 in der Fassung vom 28. November 2023; Abs. 1 in der Fassung vom 10. Dezember 2024.
+[^52]: Fassung vom 20. Dezember 2016.
+[^53]: Abs. 3 in der Fassung vom 20. Dezember 2016; Abs. 1 und 2 in der Fassung vom 22. Dezember 2020.
+[^54]: Haupttitel in der Fassung vom 10. Dezember 2024.
+[^55]: Neu eingefügt am 10. Dezember 2024.
+[^56]: Neu eingefügt am 10. Dezember 2024.
+[^57]: SR 641.711.
+[^58]: SR 730.03.
+[^59]: Neu eingefügt am 10. Dezember 2024.
+[^60]: Neu eingefügt am 10. Dezember 2024.
+[^61]: Neu eingefügt am 10. Dezember 2024.
+[^62]: Haupttitel neu eingefügt am 10. Dezember 2024.
+[^63]: Abs. 2 in der Fassung vom 3. Juni 2020.
+[^64]: SRSZ 420.111.
+[^65]: Abl 2010 443; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2720), vom 20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3011), vom 12. Dezember 2017 am 1. Januar 2018 (Abl 2017 2852), vom 3. Juli 2018 am 1. August 2018 (Abl 2018 1619), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 22. Dezember 2020 am 1. Januar 2021 (Abl 2021 4), vom 14. Dezember 2021 am 1. Januar 2022 (Abl 2021 3396), vom 22. März 2022 am 1. Mai 2022 (Abl 2022 831), vom 28. November 2023 am 1. Januar 2024 (Abl 2023 2840) und vom 10. Dezember 2024 am 1. Januar 2025 (Abl 2024 3115) in Kraft getreten.
+[^66]: Fassung vom 22. März 2022.
+[^67]: Fassung vom 10. Dezember 2024.
+[^68]: Fassung vom 22. März 2022.
+[^69]: Fassung vom 10. Dezember 2024.
+[^70]: Fassung vom 22. März 2022.
+[^71]: Fassung vom 10. Dezember 2024.
+[^72]: Aufgehoben am 22. März 2022.
+[^73]: Aufgehoben am 22. März 2022.
+[^74]: Fassung vom 10. Dezember 2024.
+[^75]: Fassung vom 10. Dezember 2024.
