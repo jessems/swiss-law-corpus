@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.300"
 title: "Gesetz über die Finanzaufsicht"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/245149/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249225/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8137"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.300
 
 Gesetz über die Finanzaufsicht (GFA)
-Vom 19. Oktober 2011 (Stand 1. Januar 2017)
+Vom 19. Oktober 2011 (Stand 1. Januar 2025)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 Abs. 1 der Kantonsverfassung2),
@@ -24,22 +24,19 @@ Art. 1
 Aufgabe und Organisation
 1
 Oberstes Fachorgan der Finanzaufsicht des Kantons ist die Finanzkontrolle. Sie unterstützt:
-a)
-den Grossen Rat und seine Geschäftsprüfungskommission bei der Ausübung
-der verfassungsmässigen Finanzaufsicht über die Verwaltung, das Kantonsund das Verwaltungsgericht und die selbstständigen öffentlich-rechtlichen
-Anstalten;
+a) * den Grossen Rat und seine Geschäftsprüfungskommission bei der Ausübung
+der verfassungsmässigen Finanzaufsicht über die Verwaltung, das Obergericht, das Justizgericht und die selbstständigen öffentlich-rechtlichen Anstalten;
 b)
 die Regierung und die Departemente bei der Ausübung der Finanzaufsicht
 über die Verwaltung;
-c)
-das Kantons- und das Verwaltungsgericht bei den finanziellen Aspekten der
-Justizaufsicht.
+c) * das Obergericht bei den finanziellen Aspekten der Justizaufsicht.
 2
 Die Finanzkontrolle ist fachlich unabhängig und selbstständig. Sie ist in ihrer Prüfungstätigkeit nur Verfassung und Gesetz verpflichtet. Sie legt jährlich ihr Prüfprogramm fest und bringt dieses der Geschäftsprüfungskommission, der Regierung und
-auszugsweise dem Kantons- und dem Verwaltungsgericht zur Kenntnis.
+auszugsweise dem Obergericht und dem Justizgericht zur Kenntnis. *
 3
 Die Regierung und die Geschäftsprüfungskommission schliessen mit der Finanzkontrolle eine Ziel- und Leistungsvereinbarung ab.
-
+4
+Administrativ ist die Finanzkontrolle dem Departement für Finanzen und Gemeinden zugeordnet.
 1)
 2)
 3)
@@ -53,9 +50,6 @@ Seite 533
 1
 
 710.300
-4
-
-Administrativ ist die Finanzkontrolle dem Departement für Finanzen und Gemeinden zugeordnet.
 Art. 2
 Aufsichtsbereich
 1
@@ -97,15 +91,15 @@ Budgets eine abweichende Regelung trifft.
 Die Leiterin oder der Leiter der Finanzkontrolle ist im Rahmen des genehmigten
 Budgets für alle Personalgeschäfte der Finanzkontrolle zuständig, insbesondere auch
 für Anstellungen, Beförderungen und Kündigungen.
-
-2
-
-710.300
 Art. 5
 Zusammenarbeit mit Dritten
 1
 Die Finanzkontrolle kann Sachverständige beiziehen, sofern die Durchführung ihrer Aufgaben besondere Fachkenntnisse erfordert oder mit ihrem ordentlichen Personal nicht gewährleistet werden kann.
 2
+
+710.300
+2
+
 Sie kann zur Lösung ihrer Aufgaben mit privaten oder öffentlichen Institutionen
 zusammenarbeiten.
 Art. 6
@@ -127,23 +121,26 @@ Geschäftsverkehr
 1
 Die Finanzkontrolle verkehrt direkt mit jenen Stellen, die ihrer Aufsicht unterstehen.
 2
-Sie verkehrt direkt mit der Geschäftsprüfungskommission, der Regierung und dem
-Kantons- und dem Verwaltungsgericht. Diese laden die Leiterin oder den Leiter der
-Finanzkontrolle periodisch zu einer Aussprache ein.
+Sie verkehrt direkt mit der Geschäftsprüfungskommission, der Regierung, dem
+Obergericht und dem Justizgericht. Diese laden die Leiterin oder den Leiter der Finanzkontrolle periodisch zu einer Aussprache ein. *
 Art. 9
 Unterstützung und Information der Geschäftsprüfungskommission
 1
 Die Finanzkontrolle unterstützt die Aufsichtstätigkeit der Geschäftsprüfungskommission im Rahmen ihrer Möglichkeiten und nach Massgabe des dieser Kommission
 übertragenen Auftrages.
 2
-Sie erteilt der Geschäftsprüfungskommission jede Auskunft, welche für die Ausübung der Oberaufsicht dienlich ist. Sie stellt ihr auf Verlagen alle Beschlüsse der
-Regierung, der Departemente und des Kantons- und des Verwaltungsgerichts, welche die Überwachung der Budgetkredite und den Finanzhaushalt betreffen, zur Verfügung. Ferner unterbreitet sie der Geschäftsprüfungskommission alle Prüfungsberichte und die dazugehörige Korrespondenz, und leitet ihr die Entscheide über die
-Erledigung von Beanstandungen und Anträgen zu.
+Sie erteilt der Geschäftsprüfungskommission jede Auskunft, welche für die Ausübung der Oberaufsicht dienlich ist. Sie stellt ihr auf Verlangen alle Beschlüsse der
+Regierung, der Departemente, des Obergerichts und des Justizgerichts, welche die
+Überwachung der Budgetkredite und den Finanzhaushalt betreffen, zur Verfügung.
+Ferner unterbreitet sie der Geschäftsprüfungskommission alle Prüfungsberichte und
+die dazugehörige Korrespondenz, und leitet ihr die Entscheide über die Erledigung
+von Beanstandungen und Anträgen zu. *
 3
 Sie legt der Geschäftsprüfungskommission jeweils ein Verzeichnis über sämtliche
 erstellte Prüfungsberichte und die dazugehörige Korrespondenz vor. Über länger
 dauernde Revisionen ist die Geschäftsprüfungskommission durch Zwischenberichte
 zu orientieren.
+
 3
 
 710.300
@@ -183,7 +180,8 @@ Die Finanzkontrolle hat keine Vollzugsaufgaben.
 Art. 13
 Besondere Aufträge und Beratung
 1
-Parlamentarische Untersuchungskommissionen, die Geschäftsprüfungskommission, die Regierung, die Departemente sowie das Kantons- und das Verwaltungsgericht können der Finanzkontrolle besondere Prüfungsaufträge erteilen und sie als beratendes Organ in Fragen der Finanzaufsicht beiziehen.
+Parlamentarische Untersuchungskommissionen, die Geschäftsprüfungskommission, die Regierung, die Departemente sowie das Obergericht können der Finanzkontrolle besondere Prüfungsaufträge erteilen und sie als beratendes Organ in Fragen
+der Finanzaufsicht beiziehen. *
 2
 Die Berichterstattung in diesen Fällen erfolgt nur an das auftraggebende Organ,
 welches nach allgemeinen Grundsätzen über das Informieren weiterer Stellen entscheidet.
@@ -201,8 +199,7 @@ bekannt. Über die Ergebnisse von Dienststellen-Revisionen und übrigen wichtige
 Prüfungen sowie bei Beanstandungen von erheblicher Bedeutung erstattet sie in jedem Fall schriftlichen Bericht.
 2
 Der Bericht, der mit Anträgen verbunden werden kann, geht an die zuständige
-kantonale Dienststelle, das zuständige Regionalgericht, die zuständige Schlichtungsbehörde, das zuständige Departement, die Standeskanzlei, das Kantons- oder das
-Verwaltungsgericht und an das Departement für Finanzen und Gemeinden. Bei Revisionsstellenmandaten richtet sich der Bericht an das zuständige Organ. *
+kantonale Dienststelle, das zuständige Regionalgericht, die zuständige Schlichtungsbehörde, das zuständige Departement, die Standeskanzlei, das Obergericht, das Justizgericht und an das Departement für Finanzen und Gemeinden. Bei Revisionsstellenmandaten richtet sich der Bericht an das zuständige Organ. *
 3
 Die Berichte der Finanzkontrolle und die dazugehörigen Unterlagen sind nicht öffentlich zugänglich im Sinne des Gesetzes über das Öffentlichkeitsprinzip. *
 Art. 15
@@ -214,8 +211,9 @@ der Finanzkontrolle beanstandet werden.
 2
 Nimmt die Finanzkontrolle bei der Ausübung ihrer Aufsichtstätigkeit Mängel der
 Organisation, der Arbeitsweise oder des Arbeitseinsatzes wahr, welche nicht direkt
-das Finanz- und Rechnungswesen betreffen, so gibt sie dem vorgesetzten Departement, der Standeskanzlei, dem Kantons- oder dem Verwaltungsgericht sowie dem
-Departement für Finanzen und Gemeinden davon schriftlich Kenntnis. Sie kann Verbesserungsmassnahmen empfehlen.
+das Finanz- und Rechnungswesen betreffen, so gibt sie dem vorgesetzten Departement, der Standeskanzlei, dem Obergericht sowie dem Departement für Finanzen
+und Gemeinden davon schriftlich Kenntnis. Sie kann Verbesserungsmassnahmen
+empfehlen. *
 Art. 16
 Erledigung und Entscheid
 1
@@ -228,10 +226,9 @@ erledigen, oder sind die Beanstandungen und Anträge bestritten, so unterbreitet
 Finanzkontrolle die Angelegenheit zum endgültigen Entscheid:
 a)
 der Regierung in Fällen, die nicht die Gerichte betreffen;
-b)
-der zuständigen Aufsichtskommission zuhanden des Grossen Rates in Fällen,
-die das Kantons- oder das Verwaltungsgericht betreffen;
-c) * dem Kantonsgericht in Fällen, die ein Regionalgericht oder eine Schlichtungsbehörde betreffen.
+b) * der zuständigen Aufsichtskommission zuhanden des Grossen Rates in Fällen,
+die das Obergericht oder das Justizgericht betreffen;
+c) * dem Obergericht in Fällen, die ein Regionalgericht oder eine Schlichtungsbehörde betreffen.
 3
 Bis zur endgültigen Erledigung einer Beanstandung oder eines Antrages der Finanzkontrolle dürfen weder Zahlungen geleistet noch Verpflichtungen eingegangen
 werden, welche Gegenstand des Verfahrens bilden.
@@ -253,8 +250,9 @@ Art. 18
 Strafbare Handlungen
 1
 Ergeben sich Hinweise auf eine strafbare Handlung, meldet die Finanzkontrolle
-dies dem zuständigen Departement, der Standeskanzlei, dem Kantons- oder dem
-Verwaltungsgericht. Die informierten Instanzen sorgen unverzüglich für die gebotenen Massnahmen.
+dies dem zuständigen Departement, der Standeskanzlei, dem Obergericht oder dem
+Justizgericht. Die informierten Instanzen sorgen unverzüglich für die gebotenen
+Massnahmen. *
 2
 Über die Einreichung einer Strafanzeige werden die Regierung und die Geschäftsprüfungskommission informiert.
 3
@@ -335,6 +333,17 @@ Beschluss
 20.10.2015
 20.10.2015
 19.04.2016
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 
 8
 
@@ -352,6 +361,17 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.11.2016
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 Erlass
@@ -367,6 +387,17 @@ Art. 19 Abs. 1
 Art. 20 Abs. 1
 Art. 20 Abs. 3
 Art. 14 Abs. 3
+Art. 1 Abs. 1, a)
+Art. 1 Abs. 1, c)
+Art. 1 Abs. 2
+Art. 8 Abs. 2
+Art. 9 Abs. 2
+Art. 13 Abs. 1
+Art. 14 Abs. 2
+Art. 15 Abs. 2
+Art. 16 Abs. 2, b)
+Art. 16 Abs. 2, c)
+Art. 18 Abs. 1
 
 Änderung
 Erstfassung
@@ -382,6 +413,17 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2016-001
@@ -396,57 +438,108 @@ AGS Fundstelle
 2016-001
 2016-001
 2016-019
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
 
 710.300
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1, a)
+Art. 1 Abs. 1, c)
+Art. 1 Abs. 2
 Art. 2 Abs. 1, c)
 Art. 7 Abs. 1
+Art. 8 Abs. 2
+Art. 9 Abs. 2
 Art. 12 Abs. 1
 Art. 12 Abs. 1, a)
+Art. 13 Abs. 1
+Art. 14 Abs. 2
 Art. 14 Abs. 2
 Art. 14 Abs. 3
+Art. 15 Abs. 2
 Art. 16 Abs. 1
+Art. 16 Abs. 2, b)
+Art. 16 Abs. 2, c)
 Art. 16 Abs. 2, c)
 Art. 17 Abs. 2
+Art. 18 Abs. 1
 Art. 19 Abs. 1
 Art. 20 Abs. 1
 Art. 20 Abs. 3
 
 Beschluss
 19.10.2011
+14.06.2022
+14.06.2022
+14.06.2022
 20.10.2015
 20.10.2015
+14.06.2022
+14.06.2022
 20.10.2015
 20.10.2015
+14.06.2022
 20.10.2015
+14.06.2022
 19.04.2016
+14.06.2022
 20.10.2015
+14.06.2022
 20.10.2015
+14.06.2022
 20.10.2015
+14.06.2022
 20.10.2015
 20.10.2015
 20.10.2015
 
 Inkrafttreten
 01.03.2012
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2017
 01.01.2017
+01.01.2025
+01.01.2025
 01.01.2017
 01.01.2017
+01.01.2025
 01.01.2017
+01.01.2025
 01.11.2016
+01.01.2025
 01.01.2017
+01.01.2025
 01.01.2017
+01.01.2025
 01.01.2017
+01.01.2025
 01.01.2017
 01.01.2017
 01.01.2017
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -459,17 +552,32 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
+2023-008
+2023-008
+2023-008
 2016-001
 2016-001
+2023-008
+2023-008
 2016-001
 2016-001
+2023-008
 2016-001
+2023-008
 2016-019
+2023-008
 2016-001
+2023-008
 2016-001
+2023-008
 2016-001
+2023-008
 2016-001
 2016-001
 2016-001
