@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601"
 title: "Loi sur les finances de l'Etat et des communes"
 lang: "fr"
-version: "2024-09-01"
-source: "https://www.lexfind.ch/tolv/245596/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250222/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11630"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur les finances de l'Etat et des communes (LFinEC)
 
 Etat au
-1er septembre 2024
+1er janvier 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 28 août 2013,
@@ -52,7 +52,7 @@ publics.
 Champ
 d'application
 
-Art. 2
+Art. 21)
 
 1
 
@@ -72,25 +72,28 @@ règles de gestion de la présente loi, en particulier les articles 5 à 12, 23 
 cantonal ou communal qui disposent de la personnalité juridique.
 3
 
-La présente loi ne s'applique pas à la Banque cantonale neuchâteloise (BCN),
+La présente loi ne s’applique pas à la Banque cantonale neuchâteloise (BCN),
 à la Caisse de pensions de la fonction publique du canton de Neuchâtel, à la
-Caisse cantonale d'assurance populaire (CCAP) et à l'Établissement cantonal
-d'assurance et de prévention (ECAP).
+Caisse cantonale d’assurance populaire (CCAP), à l’Établissement cantonal
+d’assurance et de prévention (ECAP) et au Bureau de contrôle des ouvrages en
+métaux précieux (BCMP).
+
+FO 2014 No 26
+1) Teneur selon L du 3 septembre 2024 (RSN 941.2 ; FO 2024 N° 37) avec effet au 1er janvier
+2025
+
+1
+
+601
 4
 
 L'exécutif peut exclure du champ d'application de la présente loi d'autres
 établissements lorsque celle-ci n'est manifestement pas compatible avec leur
 activité.
-
-FO 2014 No 26
-
-1
-
-601
 Institutions
 subventionnées
 
-Art. 31) 1L'exécutif veille à ce que les institutions subventionnées, autres que
+Art. 32) 1L'exécutif veille à ce que les institutions subventionnées, autres que
 celles mentionnées à l'article 2, alinéa 2, adoptent une gestion financière
 conforme aux principes de la présente loi, en particulier qu'elles fassent un
 usage économique des fonds et appliquent des normes comptables reconnues.
@@ -117,7 +120,7 @@ administratif et
 patrimoine
 financier
 
-Art. 52) 1Le patrimoine administratif est constitué par l’ensemble des biens
+Art. 53) 1Le patrimoine administratif est constitué par l’ensemble des biens
 immobiliers et mobiliers affectés aux tâches publiques. Il peut se composer de
 biens d’investissement, de prêts, de subventions aux investissements, ainsi que
 de participations permanentes ou de dotations.
@@ -158,13 +161,9 @@ Les recettes sont des paiements de tiers qui:
 a) augmentent le patrimoine (recettes du compte de résultats);
 b) sont effectués en rapport avec le patrimoine administratif (recettes du compte
 des investissements).
-4
 
-Un placement est une opération financière à laquelle correspond une contrevaleur librement réalisable et qui a pour seul effet une redistribution à l'intérieur
-du patrimoine financier.
-
-1)
 2)
+3)
 
 2
 
@@ -172,6 +171,11 @@ Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
 Teneur selon L du 7 novembre 2018 (FO 2018 N° 47) avec effet au 1 er janvier 2019
 
 601
+4
+
+Un placement est une opération financière à laquelle correspond une contrevaleur librement réalisable et qui a pour seul effet une redistribution à l'intérieur
+du patrimoine financier.
+
 Dépenses
 nouvelles et liées
 
@@ -228,7 +232,7 @@ pics conjoncturels
 importants de
 revenus
 
-Art. 11a3) 1Afin d’atténuer leurs effets négatifs sur la politique budgétaire, les
+Art. 11a4) 1Afin d’atténuer leurs effets négatifs sur la politique budgétaire, les
 pics conjoncturels importants auxquels sont soumis les revenus cantonaux de
 l’impôt des personnes morales ainsi que de l’impôt fédéral direct peuvent faire
 l’objet d’un correctif correspondant à la différence entre les revenus budgétés
@@ -240,14 +244,8 @@ Le Conseil d'État règle les modalités. Il définit notamment le filtre statis
 son application. La commission des finances est consultée et émet un préavis à
 l’attention du Conseil d’État sur la définition des modalités du filtre statistique
 conformément à l'article 11a, alinéa 2, et sur toute modification ultérieure.
-La commission des finances se prononce au moment de l’examen du budget
-sur les données introduites dans le modèle statistique pour lesquelles le Conseil
-d’État dispose d’un pouvoir d’appréciation. Elle émet en particulier une
-appréciation formelle à l’attention du Grand Conseil sur les données du plan
-financier et des tâches prises en considération par le Conseil d’État si le correctif
-3
 
-3)
+4)
 
 Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique
 pas aux comptes de l’exercice 2019)
@@ -255,11 +253,18 @@ pas aux comptes de l’exercice 2019)
 3
 
 601
+La commission des finances se prononce au moment de l’examen du budget
+sur les données introduites dans le modèle statistique pour lesquelles le Conseil
+d’État dispose d’un pouvoir d’appréciation. Elle émet en particulier une
+appréciation formelle à l’attention du Grand Conseil sur les données du plan
+financier et des tâches prises en considération par le Conseil d’État si le correctif
 découlant de l’application du filtre est supérieur à 10% du montant des revenus
 budgétés concernés.
+3
+
 Rapport
 
-Art. 124) 1Tout projet de loi, de décret ou d'arrêté doit être accompagné d'un
+Art. 125) 1Tout projet de loi, de décret ou d'arrêté doit être accompagné d'un
 rapport intégrant une analyse de ses répercussions sur les finances, l'état du
 personnel et les coûts administratifs, et indiquer si les montants figurent ou non
 dans le budget ainsi que dans le plan financier et des tâches.
@@ -301,7 +306,7 @@ pour y remédier.
 
 Structure
 
-Art. 155) 1L’Etat présente le plan financier et des tâches selon la classification
+Art. 156) 1L’Etat présente le plan financier et des tâches selon la classification
 fonctionnelle.
 2
 
@@ -314,21 +319,20 @@ a) les données pertinentes de référence de la politique budgétaire et
 économique et l’évolution des indicateurs financiers de la collectivité;
 b) les objectifs stratégiques et l’évolution prévisionnelle des tâches et des
 prestations;
-c) les charges et revenus planifiés;
-d) les résultats prévisionnels par groupe de prestations des unités gérées par
-mandat de prestations et enveloppe budgétaire;
-
-4)
-
 5)
+
+6)
 
 4
 
 Teneur selon L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne
 s’applique pas aux comptes de l’exercice 2019)
-Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
+Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
 
 601
+c) les charges et revenus planifiés;
+d) les résultats prévisionnels par groupe de prestations des unités gérées par
+mandat de prestations et enveloppe budgétaire;
 e) les recettes et dépenses d’investissement planifiées;
 f) l'évolution de la fortune et de l'endettement;
 g) les risques éventuels ayant des incidences financières importantes.
@@ -356,7 +360,7 @@ Compétences et
 procédures
 a) généralités
 
-Art. 196) 1L'exécutif élabore chaque année un projet de budget qu’il présente
+Art. 197) 1L'exécutif élabore chaque année un projet de budget qu’il présente
 au législatif.
 Le législatif arrête le budget avant le 31 décembre de l’année qui précède le
 nouvel exercice.
@@ -374,7 +378,7 @@ Abrogé.
 b) absence de
 budget
 
-Art. 19a7) 1En l’absence de budget au 1er janvier, le Conseil communal n'est
+Art. 19a8) 1En l’absence de budget au 1er janvier, le Conseil communal n'est
 autorisé à engager que les dépenses absolument nécessaires à la marche de
 la collectivité.
 En l’absence de budget au 1er janvier et aussi longtemps qu’aucun budget n’a
@@ -391,11 +395,9 @@ déjà engagés;
 c) les dépenses motivées par des impératifs de santé, de sécurité et d'ordre
 publics à caractère d’urgence. Le Conseil d’État en informe immédiatement
 la commission des finances.
-Structure
-
-6)
-
 7)
+
+8)
 
 Teneur selon L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne
 s’applique pas aux comptes de l’exercice 2019)
@@ -405,6 +407,8 @@ pas aux comptes de l’exercice 2019)
 5
 
 601
+Structure
+
 Art. 20 1Le budget suit le plan comptable du modèle comptable harmonisé
 pour les cantons et les communes (ci-après: MCH2). Il est présenté selon la
 classification institutionnelle ou la classification fonctionnelle.
@@ -483,7 +487,7 @@ Contenu
 6
 
 601
-Art. 248)
+Art. 249)
 
 1
 
@@ -561,9 +565,9 @@ Le tableau de flux de trésorerie présente par tranche détaillée le flux de
 trésorerie provenant des activités d’exploitation (compte de résultats), le flux de
 trésorerie provenant de l’activité d’investissement (compte des investissements)
 et le flux de trésorerie provenant de l’activité de financement.
-8)
+9)
 
-Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
+Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
 
 7
 
@@ -597,7 +601,7 @@ sur les documents mentionnés aux lettres c) à h) de l'alinéa 1.
 CHAPITRE 5
 Equilibre financier pour l’Etat
 Règles de
-Art. 309)
+Art. 3010)
 politique financière
 
 1
@@ -628,7 +632,7 @@ b) les investissements nets pris en compte correspondent au montant net total
 porté au budget, déduction faite d’un écart statistique représentant 1% des
 revenus déterminants;
 
-9)
+10)
 
 8
 
@@ -676,13 +680,13 @@ du débat consacré au budget deviennent caducs.
 Circonstances
 extraordinaires
 
-Art. 3110) Le Grand Conseil peut dans le cadre du vote du budget et à la
+Art. 3111) Le Grand Conseil peut dans le cadre du vote du budget et à la
 majorité des trois cinquièmes de ses membres, déroger en tout ou partie aux
 dispositions de l’article 30, alinéas 1, 2, 4bis et 4ter, pour une durée de deux
 années consécutives au plus si l’une des circonstances visées à l’article 50,
 alinéas 3 et 4 survient.
 
-Augmentation du Art. 31a11) 1Si les mesures visées à l’article 30, alinéa 5 ne suffisent pas et que
+Augmentation du Art. 31a12) 1Si les mesures visées à l’article 30, alinéa 5 ne suffisent pas et que
 coefficient fiscal en les conditions permettant une dérogation au sens de l'article 31 ne sont pas
 raison d'un budget
 réunies, le Conseil d’Etat propose un relèvement pour une année du coefficient
@@ -703,11 +707,11 @@ Art. 32
 
 Les communes veillent à une gestion saine de leurs finances.
 
-10)
+11)
 
 Teneur selon L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne
 s’applique pas aux comptes de l’exercice 2019)
-11) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1 er septembre 2019 (ne s’applique
+12) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1 er septembre 2019 (ne s’applique
 pas aux comptes de l’exercice 2019)
 
 9
@@ -803,14 +807,14 @@ Crédit d’engagement et crédit complémentaire
 Crédit
 d’engagement
 
-Art. 3712) Le crédit d'engagement est l'autorisation de prendre des
+Art. 3713) Le crédit d'engagement est l'autorisation de prendre des
 engagements financiers fermes pouvant aller au-delà de l'exercice budgétaire
 dans un but déterminé.
 
 Champ
 d'application
 
-Art. 3813)
+Art. 3814)
 
 1
 
@@ -867,11 +871,11 @@ complémentaire
 Art. 41 Si un crédit d'engagement se révèle insuffisant et que l'exécutif n'est
 pas compétent pour l'augmenter lui-même, il ne peut être dépassé aussi
 longtemps qu'un crédit complémentaire n'a pas été accordé par le législatif.
-12)
 13)
+14)
 
-Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
 Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
+Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
 
 11
 
@@ -898,7 +902,7 @@ demande le crédit d'engagement au législatif, qui l'adopte sous la forme d'un
 décret du Grand Conseil, respectivement d’un arrêté du Conseil général.
 Expiration
 
-Art. 4314)
+Art. 4315)
 
 1
 
@@ -916,7 +920,7 @@ CHAPITRE 3
 Crédit budgétaire et crédit supplémentaire
 Crédit budgétaire
 
-Art. 4415) 1Le crédit budgétaire est l'autorisation d'engager des dépenses
+Art. 4416) 1Le crédit budgétaire est l'autorisation d'engager des dépenses
 d'investissement ou des charges pour un but déterminé jusqu'à concurrence du
 plafond fixé.
 2
@@ -946,7 +950,7 @@ supplémentaire n'a pas été accordé par le législatif.
 Dépassement de
 crédit
 
-Art. 4616) 1Les dépassements de crédits peuvent être autorisés par le Conseil
+Art. 4617) 1Les dépassements de crédits peuvent être autorisés par le Conseil
 d'Etat jusqu'à un montant de 700’000 francs par crédit budgétaire.
 2
 
@@ -955,13 +959,13 @@ dépassements de crédits peuvent en outre être autorisés par le Conseil d'Eta
 pour des montants supérieurs à 700.000 francs lorsqu'ils sont intégralement
 compensés par:
 
-14)
+15)
 
 Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
 Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
-16) Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017 et L du 29
+17) Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017 et L du 29
 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
-15)
+16)
 
 12
 
@@ -1034,7 +1038,7 @@ spécial
 13
 
 601
-Art. 4817) 1Un financement spécial ou un fonds est une affectation obligatoire
+Art. 4818) 1Un financement spécial ou un fonds est une affectation obligatoire
 de moyens à la réalisation d'une tâche publique définie. Il requiert une base
 légale. Les impôts généraux ne doivent pas être affectés.
 2
@@ -1090,7 +1094,7 @@ politique
 conjoncturelle
 1. Etat
 
-Art. 5018) 1Le Conseil d'Etat attribue à la réserve de politique conjoncturelle par
+Art. 5019) 1Le Conseil d'Etat attribue à la réserve de politique conjoncturelle par
 le biais du compte de résultats extraordinaire:
 a) l’entier des plus-values réalisées lors de ventes du patrimoine financier;
 b) au moins la moitié des revenus extraordinaires de la Banque nationale suisse
@@ -1108,11 +1112,11 @@ Les attributions conformément aux alinéas 1 et 1bis ne peuvent intervenir que
 jusqu’à concurrence d’une dotation de la réserve ne dépassant pas 5% des
 charges brutes du dernier exercice clos.
 
-17)
+18)
 
 Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017 et L du 29
 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
-18) Teneur selon L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne
+19) Teneur selon L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne
 s’applique pas aux comptes de l’exercice 2019) et L du 29 mars 2022 (FO 2022 N° 17) avec
 effet au 1er juin 2022
 
@@ -1157,7 +1161,7 @@ Abrogé.
 
 2. Communes
 
-Art. 50a19) 1Le Conseil général peut prévoir la création d’une réserve de
+Art. 50a20) 1Le Conseil général peut prévoir la création d’une réserve de
 politique conjoncturelle.
 L’exécutif communal peut décider, lors de la clôture des comptes, d’une
 attribution à cette réserve.
@@ -1183,7 +1187,7 @@ L’article 50, alinéas 4 à 7, est applicable par analogie aux communes.
 Réserve de
 lissage de revenus
 
-19)
+20)
 
 Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique
 pas aux comptes de l’exercice 2019) et modifié par L du 30 mars 2022 (FO 2022 N° 17) avec
@@ -1192,7 +1196,7 @@ effet au 1er juin 2022
 15
 
 601
-Art. 50b20) 1La différence entre les revenus budgétés ou comptabilisés et les
+Art. 50b21) 1La différence entre les revenus budgétés ou comptabilisés et les
 revenus tendanciels selon l’article 11a est débitée ou créditée à la réserve de
 lissage de revenus par le biais du compte de résultat extraordinaire.
 Les attributions et prélèvements à la réserve doivent s’équilibrer dans la durée.
@@ -1200,7 +1204,7 @@ Les attributions et prélèvements à la réserve doivent s’équilibrer dans l
 2
 
 Réserve pour
-Art. 50c21) 1Les charges annuelles d’amortissements supplémentaires du
+Art. 50c22) 1Les charges annuelles d’amortissements supplémentaires du
 amortissements du patrimoine administratif découlant de la réévaluation des immobilisations dans
 patrimoine
 le cadre du MCH2 peuvent être compensées par des prélèvements de mêmes
@@ -1222,7 +1226,7 @@ patrimoine
 financier
 communal
 
-Art. 50d22) 1Les communes peuvent créer une réserve d’entretien des
+Art. 50d23) 1Les communes peuvent créer une réserve d’entretien des
 immobilisations du patrimoine financier alimentée initialement par le solde de la
 réserve de retraitement du patrimoine financier puis par une dotation annuelle
 provenant d’une part des loyers perçus sur les immeubles du patrimoine
@@ -1270,12 +1274,12 @@ Principes
 Art. 53 La présentation des comptes repose sur le principe du produit brut, de
 la comptabilité d'exercice, de la continuité, de l'importance, de la clarté, de la
 fiabilité, de la comparabilité et de la permanence des méthodes comptables.
-20)
-
-Teneur selon L du 30 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
-Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
-22) Introduit par L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
 21)
+
+Teneur selon L du 30 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
+Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
+23) Introduit par L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
+22)
 
 16
 
@@ -1304,7 +1308,7 @@ Des provisions sont constituées en vue de couvrir des engagements existants
 dont la date d'exécution ou le montant des sorties de fonds qu'ils entraîneront
 sont incertains.
 Evaluation des
-Art. 5523) 1Les capitaux de tiers et du patrimoine financier sont évalués à la
+Art. 5524) 1Les capitaux de tiers et du patrimoine financier sont évalués à la
 capitaux de tiers et valeur nominale.
 du patrimoine
 2
@@ -1325,7 +1329,7 @@ amortissement du
 patrimoine
 administratif
 
-Art. 5624) 1Les immobilisations dans le patrimoine administratif sont inscrites
+Art. 5625) 1Les immobilisations dans le patrimoine administratif sont inscrites
 au bilan au coût d'acquisition ou de production. En l’absence de coûts ou si
 aucun prix n’a été payé, la valeur vénale est portée au bilan à titre de coût
 d'acquisition. Les participations détenues dans les institutions visées par l'article
@@ -1347,10 +1351,10 @@ Les amortissements supplémentaires sont prohibés.
 Si une diminution durable de la valeur est prévisible sur un poste du patrimoine
 administratif, sa valeur au bilan sera ajustée.
 
-23)
 24)
+25)
 
-Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
+Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
 Teneur selon L du 6 novembre 2018 (FO 2018 N° 47) avec effet au 1er janvier 2019 et L du 29
 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
 
@@ -1362,7 +1366,7 @@ Consolidation
 Périmètre de
 consolidation
 
-Art. 5725) 1L’Etat et les communes doivent présenter en annexe de leurs
+Art. 5726) 1L’Etat et les communes doivent présenter en annexe de leurs
 comptes les bilans et comptes de résultats condensés des institutions
 indépendantes ainsi que des autres autorités ou organismes (ci-après:
 organisations) dans lesquelles ils détiennent au moins 20% du capital.
@@ -1383,7 +1387,7 @@ Abrogé.
 
 Abrogé.
 
-Art. 5826)
+Art. 5827)
 
 TITRE V
 Règles de gestion
@@ -1416,7 +1420,7 @@ L'exécutif règle les modalités.
 Système de
 contrôle interne
 
-Art. 6027) 1Le système de contrôle interne (ci-après: SCI) recouvre l'ensemble
+Art. 6028) 1Le système de contrôle interne (ci-après: SCI) recouvre l'ensemble
 des activités, méthodes et mesures qui servent à garantir un déroulement
 conforme et efficace de l'activité des unités administratives.
 2
@@ -1429,12 +1433,12 @@ en bonne et due forme et que les rapports sont fiables.
 
 Il tient compte des risques encourus et du rapport coût-utilité.
 
-25)
+26)
 
 Teneur selon L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
 Abrogé par L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
-27) Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
-26)
+28) Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
+27)
 
 18
 
@@ -1484,7 +1488,7 @@ comptabilité analytique. Celle-ci doit être adaptée à leurs besoins.
 
 Le Conseil d'Etat prend les mesures nécessaires pour favoriser une
 harmonisation des comptabilités analytiques.
-Facturation interne Art. 6628)
+Facturation interne Art. 6629)
 
 1
 
@@ -1514,7 +1518,7 @@ prestations et par prestation.
 
 Le contrôle de gestion est obligatoire pour les unités administratives GEM.
 
-28)
+29)
 
 Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
 
@@ -1669,7 +1673,7 @@ statistique financière.
 Départements ou
 dicastères
 
-Art. 7429) 1Les départements et dicastères de l'administration tout comme les
+Art. 7430) 1Les départements et dicastères de l'administration tout comme les
 secrétariats généraux des autorités législatives et judiciaires planifient, dirigent,
 coordonnent, contrôlent et valident la gestion financière de leurs domaines
 respectifs, selon leurs compétences, en émettant au besoin des directives
@@ -1705,7 +1709,7 @@ les biens qui leur sont confiés;
 d) respecter les règles relatives au contrôle des crédits d'engagement, à la
 tenue des livres et des inventaires;
 
-29)
+30)
 
 22
 
@@ -1726,7 +1730,7 @@ dans les limites des crédits qui leur sont ouverts.
 Recouvrement de
 créances
 
-Art. 7630) 1L'organe cantonal compétent peut procéder au recouvrement, y
+Art. 7631) 1L'organe cantonal compétent peut procéder au recouvrement, y
 compris par la voie de l'exécution forcée ou de la compensation de créance,
 pour les personnes physiques et morales:
 a) des impôts communaux, cantonal et fédéral direct;
@@ -1742,7 +1746,7 @@ données administratives, y compris les données fiscales, dans la mesure où
 celles-ci sont nécessaires à l'accomplissement des tâches précitées. Les
 données fiscales portées à sa connaissance sont protégées par le secret de
 fonction selon l'article 20 de la loi sur le statut de la fonction publique, du 28 juin
-199531).
+199532).
 3
 
 Le Conseil d'Etat édicte pour le surplus les règles concernant les procédures
@@ -1764,7 +1768,7 @@ clôture des
 comptes selon
 l’ancien régime
 
-Art. 7732) 1Les données des états financiers sont établies, présentées et
+Art. 7733) 1Les données des états financiers sont établies, présentées et
 évaluées selon les nouvelles dispositions et les normes du MCH2 au plus tard
 avec l'exercice 2018.
 2
@@ -1773,17 +1777,17 @@ Dans l'intervalle sont appliquées les normes du MCH1, dans le respect du
 principe de continuité.
 Retraitement du
 bilan
-30)
+31)
 
 Teneur selon L du 25 juin 2024 (FO 2024 N° 28) avec effet au 1 er septembre 2024
 RSN 152.510
-32) Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
-31)
+33) Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
+32)
 
 23
 
 601
-Art. 7833) 1Un retraitement du patrimoine financier, du patrimoine administratif,
+Art. 7834) 1Un retraitement du patrimoine financier, du patrimoine administratif,
 des provisions et des comptes de régularisation est effectué selon les
 dispositions de la présente loi et les normes MCH2, au plus tard avec état au 1er
 janvier 2018.
@@ -1827,13 +1831,13 @@ d'un déficit
 constaté dans les
 comptes de l'Etat
 
-Art. 79a34) L'article 30, alinéa 4bis, n'est applicable qu'aux déficits constatés
+Art. 79a35) L'article 30, alinéa 4bis, n'est applicable qu'aux déficits constatés
 dans les comptes des exercices 2020 et suivants.
 
 Report du volume
 d’investissements
 
-Art. 79b35) L’article 30, alinéa 3, lettre c, ne s’applique pas au volume net
+Art. 79b36) L’article 30, alinéa 3, lettre c, ne s’applique pas au volume net
 d’investissements comptabilisés avant les comptes 2020.
 
 Equilibre
@@ -1841,7 +1845,7 @@ budgétaire et
 degré
 d'autofinancement
 
-Art. 8036) 1Pour les exercices budgétaires 2016 à 2019 et en dérogation à
+Art. 8037) 1Pour les exercices budgétaires 2016 à 2019 et en dérogation à
 l'article 30, alinéas 1, 3 et 4, le budget d'une année ne peut présenter un
 excédent de charges supérieur à 1% des revenus hors subventions à
 redistribuer et imputations internes; il ne peut pas non plus présenter un degré
@@ -1855,16 +1859,16 @@ passage aux normes du MCH2, selon l'article 77. En cas de découvert important
 d'une commune, le Conseil d'Etat peut autoriser de l'amortir à un taux inférieur,
 mais de 10% au moins.
 
-33)
+34)
 
 Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017 et L du 25
 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes
 de l’exercice 2019) et L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
-34) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique
+35) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique
 pas aux comptes de l’exercice 2019)
-35) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1 er septembre 2019 (ne s’applique
+36) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1 er septembre 2019 (ne s’applique
 pas aux comptes de l’exercice 2019)
-36) Teneur selon L du 4 décembre 2018 (FO 2018 N° 50) avec effet au 1er janvier 2019
+37) Teneur selon L du 4 décembre 2018 (FO 2018 N° 50) avec effet au 1 er janvier 2019
 
 24
 
@@ -1874,8 +1878,8 @@ augmentations du découvert résultant des déficits antérieurs liés au non-re
 du mécanisme du frein à l’endettement ne sont pas amorties.
 2
 
-Art. 8137)
-Autres dispositions Art. 8238) Le Conseil d'Etat, sur préavis de la commission des finances, peut
+Art. 8138)
+Autres dispositions Art. 8239) Le Conseil d'Etat, sur préavis de la commission des finances, peut
 pouvant être
 reporter au plus tard au 1er janvier 2018 l'application d'autres dispositions, pour
 différées
@@ -1886,7 +1890,7 @@ Mise en œuvre du
 mécanisme de
 lissage
 
-Art. 82a39) Cinq ans après l'entrée en vigueur du mécanisme de correction des
+Art. 82a40) Cinq ans après l'entrée en vigueur du mécanisme de correction des
 pics conjoncturels par lissage statistique, le Conseil d’Etat adresse au Grand
 Conseil un rapport dans lequel il dresse un bilan de la mise en œuvre de ce
 mécanisme.
@@ -1895,7 +1899,7 @@ Réserve en faveur
 du développement
 durable
 
-Art. 82b40) 1Jusqu’en 2032, le Conseil d’Etat attribue à une réserve en faveur
+Art. 82b41) 1Jusqu’en 2032, le Conseil d’Etat attribue à une réserve en faveur
 du développement durable, lors de la clôture des comptes d’une année, en
 principe la moitié des revenus extraordinaires de la BNS, excédant la part
 ordinaire du bénéfice allouée au canton selon convention conclue entre le
@@ -1917,24 +1921,24 @@ Pour les exercices 2022 et 2023, la part des revenus de la BNS qui ne peut pas
 être attribuée à la réserve de politique conjoncturelle en raison de l’atteinte de
 la limite fixée à l’article 50, alinéa 2, est attribuée, le cas échéant, à la réserve
 en faveur du développement durable.
-Art. 82c41) Pour les exercices 2020 et 2021, en dérogation à l’article 50,
+Art. 82c42) Pour les exercices 2020 et 2021, en dérogation à l’article 50,
 alinéa1, lettre b, et à l’article 82a, alinéa1, les revenus extraordinaires de la
 Banque nationale suisse (BNS), excédant la part ordinaire du bénéfice allouée
 au canton selon convention conclue entre le Département fédéral des finances
 et la BNS, ne sont attribués à aucune réserve.
 
-37)
+38)
 
 Abrogé par L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
-Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
-39) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique
+Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
+40) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1 er septembre 2019 (ne s’applique
 pas aux comptes de l’exercice 2019)
-40) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique
+41) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique
 pas aux comptes de l’exercice 2019) et modifié par L du 7 décembre 2022 (FO 2022 N° 51)
 avec effet au 1er janvier 2023
-41) Introduit par L du 1er décembre 2020 (FO 2020 N° 51) avec effet rétroactif au 31 décembre
+42) Introduit par L du 1er décembre 2020 (FO 2020 N° 51) avec effet rétroactif au 31 décembre
 2020
-38)
+39)
 
 25
 
@@ -1946,11 +1950,11 @@ en vigueur
 
 Les actes législatifs suivants sont abrogés:
 
-a) loi sur les finances, du 21 octobre 198042);
+a) loi sur les finances, du 21 octobre 198043);
 b) loi concernant l'affectation des crédits inscrits au budget des investissements,
-du 8 décembre 201043);
+du 8 décembre 201044);
 c) décret concernant l'amortissement des différents postes de l'actif des bilans
-de l'Etat et des communes, du 23 mars 197144).
+de l'Etat et des communes, du 23 mars 197145).
 
 Modification du
 droit en vigueur
@@ -1976,7 +1980,7 @@ Le Conseil d’Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécu
 
 Loi promulguée par le Conseil d'Etat le 20 août 2014.
 
-Modification temporaire du 26 mai 202045)
+Modification temporaire du 26 mai 202046)
 En vue de mettre en œuvre au niveau cantonal les mesures prises par la
 Confédération dans le cadre de la gestion de la crise liée au Covid-19, il est
 dérogé à l’article 35, alinéa 2, de la manière suivante. Le Conseil d’État soumet
@@ -1984,26 +1988,26 @@ les dépenses engagées selon l’alinéa 1, entre le 26 mai 2020 à 13h30 et le
 août 2020 à l’accord du Grand Conseil, au cours de la session des 29 et 30
 septembre 2020.
 
-Modification temporaire du 29 septembre 202046)
+Modification temporaire du 29 septembre 202047)
 En vue de mettre en œuvre des mesures urgentes dans le cadre de la gestion
 de la crise liée au Covid-19, il est dérogé à l’article 35, alinéa 2, de la manière
 suivante. Le Conseil d’Etat soumet les dépenses engagées selon l’alinéa 1,
 entre le 11 août 2020 et le 15 novembre 2020, à l’accord du Grand Conseil, dans
 le cadre d’un rapport financier Covid-19 en décembre 2020.
 
-Modification temporaire du 7 décembre 202147)
+Modification temporaire du 7 décembre 202148)
 
-42)
+43)
 
 RLN VII 843
 FO 2010 N° 50
-44) RLN IV 567
-45) Teneur selon L du 26 mai 2020 (FO 2020 N° 24) avec effet immédiat et jusqu’au 30 septembre
+45) RLN IV 567
+46) Teneur selon L du 26 mai 2020 (FO 2020 N° 24) avec effet immédiat et jusqu’au 30 septembre
 2020
-46) Teneur selon L du 29 septembre 2020 (FO 2020 N° 43) avec effet immédiat et jusqu’au 31
+47) Teneur selon L du 29 septembre 2020 (FO 2020 N° 43) avec effet immédiat et jusqu’au 31
 décembre 2020
-47) Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
-43)
+48) Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
+44)
 
 26
 
@@ -2022,26 +2026,25 @@ ANNEXE
 Les actes législatifs suivants sont modifiés comme suit:
 1. Loi d'organisation du Grand Conseil (OGC), du 30 octobre 2012 (RSN
 151.10)
-Art. 105, let. d48)
-Art. 112, al. 1 et 349)
-Art. 113, al. 1 à 350)
-Art. 114, al. 1 et 251)
-Art. 11552)
+Art. 105, let. d49)
+Art. 112, al. 1 et 350)
+Art. 113, al. 1 à 351)
+Art. 114, al. 1 et 252)
+Art. 11553)
 2. Loi instituant une Caisse de pensions unique pour la fonction publique
 du canton de Neuchâtel (LCPFPub), du 24 juin 2008 (RSN 152.550)
-Art. 9, al. 353)
+Art. 9, al. 354)
 3. Loi sur les communes (LCo), du 21 décembre 1964 (RSN 171.1)
-Art. 13, al. 154)
-Art. 25, ch. 5, let. g55)
-Art. 3556)
-Art. 42 à 4857)
-Chapitre 4 (art. 57 et 58) 58)
-Chapitre 5 (art. 59 et 60) 59)
-48)
+Art. 13, al. 155)
+Art. 25, ch. 5, let. g56)
+Art. 3557)
+Art. 42 à 4858)
+Chapitre 4 (art. 57 et 58) 59)
+Chapitre 5 (art. 59 et 60) 60)
+49)
 
 Texte inséré dans ladite loi
 Texte inséré dans ladite loi
-50) Texte inséré dans ladite loi
 51) Texte inséré dans ladite loi
 52) Texte inséré dans ladite loi
 53) Texte inséré dans ladite loi
@@ -2051,34 +2054,35 @@ Texte inséré dans ladite loi
 57) Texte inséré dans ladite loi
 58) Texte inséré dans ladite loi
 59) Texte inséré dans ladite loi
-49)
+60) Texte inséré dans ladite loi
+50)
 
 28
 
 601
-Art. 8260)
+Art. 8261)
 4. Loi sur le contrôle des finances (LCCF), du 3 octobre 2006 (RSN 601.3)
-Art. 13, al. 1, let. a61)
+Art. 13, al. 1, let. a62)
 Rapports de
 contrôle d'audit
 interne
 
-Art. 21, note marginale62)
+Art. 21, note marginale63)
 
 Rapport d'audit sur
 les comptes
 annuels de l'Etat
 
-Art. 21a (nouveau) 63)
-Art. 24, al. 164)
+Art. 21a (nouveau) 64)
+Art. 24, al. 165)
 
-60)
+61)
 
 Texte inséré dans ladite loi
 Texte inséré dans ladite loi
-62) Texte inséré dans ladite loi
 63) Texte inséré dans ladite loi
 64) Texte inséré dans ladite loi
-61)
+65) Texte inséré dans ladite loi
+62)
 
 29
