@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.112"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.112/versions/3673/show_as_json"
+version: "2025-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.112/versions/3711/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1811"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schuldienste
 
 (V Schuldienste)
 
-Vom 03.05.2017 (Stand 01.07.2024)
+Vom 03.05.2017 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -331,7 +331,7 @@ beschliesst:
 
 <sup>1</sup> Die §§ 1–18 und 37 dieser Verordnung treten am 1. Januar 2018 in Kraft, die §§ 19–36 am 1. August 2018.
 
-<sup>2</sup> Die Geltungsdauer von § 10 Abs. 1 lit. b<sup>bis</sup> wird bis 31. Dezember 2024 verlängert. \*
+<sup>2</sup> Die Geltungsdauer von § 10 Abs. 1 lit. b<sup>bis</sup> wird bis 31. Dezember 2025 verlängert. \*
 
 Aarau, 3. Mai 2017
 
@@ -364,6 +364,7 @@ Trivigno
 | 13.03.2024 | 01.07.2024 | § 11 | aufgehoben | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | § 17 Abs. 1 | aufgehoben | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | § 17 Abs. 2 | geändert | 2024/04-03 |
+| 11.12.2024 | 01.01.2025 | § 37 Abs. 2 | geändert | 2024/10-28 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -384,6 +385,7 @@ Trivigno
 | § 17 Abs. 2 | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 24 Abs. 2, lit. a) | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 | § 37 Abs. 2 | 07.09.2022 | 01.01.2023 | eingefügt | 2022/15-07 |
+| § 37 Abs. 2 | 11.12.2024 | 01.01.2025 | geändert | 2024/10-28 |
 
 [^1]: SAR 401.100
 [^2]: SAR 150.700
