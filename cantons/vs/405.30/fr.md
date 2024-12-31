@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.30"
 title: "Verordnung über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "fr"
-version: "2024-09-01"
-source: "https://www.lexfind.ch/tolv/245479/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249497/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32194"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ scolarité obligatoire et de l'enseignement
 secondaire du deuxième degré général et
 professionnel
 (OTSO)
-du 20.06.2012 (état 01.09.2024)
+du 20.06.2012 (état 01.01.2025)
 
 Le Conseil d'Etat du canton du Valais
 vu l’article 57 de la Constitution du canton du Valais;
@@ -222,17 +222,16 @@ Le délai pour le calcul du traitement à servir en cas de maladie ou d'accident
 celle-ci se produit pendant les vacances ou les congés.
 1
 
-L'enseignant qui, après avoir épuisé son droit au traitement en cas de maladie ou d'accident, est empêché de reprendre son activité en raison des vacances d'été, continue à recevoir son traitement jusqu'à la fin de celles-ci.
 2
+
+…*
 
 Art. 13
 
 Traitement en cas de maladie
 
-Pour le personnel engagé pour une durée indéterminée ainsi que pour le
-personnel engagé pour une durée déterminée supérieure à une année, le
-droit au traitement en cas de maladie est arrêté conformément à l'article 12
-de la loi fixant le traitement du personnel de l'Etat du Valais comme suit:
+Pour le personnel engagé pour une durée indéterminée ou pour une durée
+déterminée, le droit au traitement en cas de maladie est arrêté conformément à l'article 12 de la loi fixant le traitement du personnel de l'Etat du Valais (LTrait) comme suit: *
 1
 
 Année d'activité
@@ -241,23 +240,63 @@ Durée de traitement en cas de maladie
 
 pendant la 1 année
 
-six mois
+six mois, soit 180 jours *
 
 pendant la 2e année
 
-huit mois
+huit mois, soit 240 jours *
 
-pendant la 3e année
+pendant la 3 année
 
-douze mois
+douze mois, soit 360 jours *
 
 à partir de la 4 année
 
-13 1/2 mois
+treize mois et demi, soit 405 jours *
 
 re
 
 e
+
+e
+
+Pour les enseignants engagés pour une durée déterminée, le traitement
+prévu à l’alinéa 1 se termine au plus tard à l’échéance de l’engagement. *
+2
+
+La notion de mois correspond à une durée de 30 jours, peu importe le
+nombre effectif de jours compris dans le mois concerné. *
+3
+
+Le traitement en cas de maladie est déterminé sur la base de la situation
+de l’enseignant au jour de son incapacité de travail. *
+4
+
+L'épuisement du droit au traitement se détermine par l’addition des jours
+d’incapacité de travail causés par une maladie ou un accident non professionnel jusqu’à concurrence du nombre de jours prévus à l’alinéa 1 du présent article, calculés indépendamment de la cause et du taux de l’incapacité
+de travail, compris dans un délai-cadre de 585 jours, calculé avec des jours
+consécutifs et rétroactivement à partir de chaque nouveau jour d'incapacité. *
+5
+
+5
+
+405.30
+A l’extinction du droit au traitement, une décision de résiliation totale des
+rapports de service est prononcée. Un réengagement immédiat ou ultérieur
+peut, cas échéant, éventuellement être effectué au taux de capacité résiduelle conformément à l’article 59 alinéa 2 LcPers dans la fonction précédemment occupée ou, avec l’accord de la personne concernée, dans une
+autre fonction plus adaptée. Un éventuel réengagement correspond à un
+nouvel engagement en ce qui concerne le droit au traitement en cas de maladie. *
+6
+
+Un nouveau délai-cadre de 585 jours débute au premier jour de l’incapacité
+de travail suivant la date du réengagement et un nouveau droit au traitement
+pour incapacité de travail débute selon les durées prévues aux articles 12 et
+13 LTrait. *
+7
+
+En cas de réengagement total ou partiel ultérieur, les principes définis aux
+alinéas 6 et 7 s’appliquent par analogie. *
+8
 
 Art. 14
 
@@ -267,7 +306,7 @@ Lorsque le personnel bénéficie d’une rente de l’assurance invalidité féd
 1
 
 En cas d’attribution des rentes de l’AI avec effet rétroactif, l’Etat du Valais
-peut exiger le versement de ces rentes dans la mesure où il a servi un traitement durant la période concernée.
+peut exiger le versement de ces rentes dans la mesure où il a servi un traite ment durant la période concernée.
 2
 
 Art. 15
@@ -275,24 +314,29 @@ Art. 15
 Traitement en cas de maternité
 
 En cas d’interruption de travail pour cause de maternité, le traitement est
-servi durant 16 semaines pour autant que l’enseignement se poursuive pendant six mois au moins, vacances comprises, après l’accouchement.
+servi durant 16 semaines pour autant que les rapports de service se poursuivent pendant six mois au moins après l’accouchement. *
 1
 
-5
-
-405.30
-En cas de prolongation de l'allocation de maternité au sens de l'article
-16c alinéa 3 LAPG, le salaire continue d'être versé à 100 pour cent pendant
-42 jours au maximum, sur la base de l'article 6 alinéa 2 LcPers et de l'article
-329f alinéa 2 CO. *
+Lors de l’hospitalisation prolongée du nouveau-né, le traitement est prolongé conformément à la durée prévue à l’article 16c alinéa 3 LAPG, pour
+autant que les conditions soient remplies. *
 1bis
 
-Si la reprise du travail n'intervient pas dans les six mois qui suivent l'accouchement, le droit au traitement court pendant huit semaines. *
+En cas de cessation des rapports de service pendant la période durant laquelle un traitement en cas de maternité est versé, le droit au traitement est
+de huit semaines. *
 2
 
-Si après l'accouchement le temps de travail est inférieur à six mois, le droit
-au traitement est réduit prorata temporis. *
+Si les rapports de service cessent entre la fin du traitement maternité et les
+six mois qui suivent l’accouchement, le droit au traitement est réduit prorata
+temporis. *
 3
+
+6
+
+405.30
+Si l’enseignante a bénéficié d’un traitement pour cause de maternité plus
+important que celui auquel elle a droit en vertu du présent article, elle doit
+restituer le surplus, les éventuelles allocations maternité lui restant acquises. *
+3bis
 
 Si, pour des raisons médicales attestées par le médecin, l'absence doit durer plus de 16 semaines, les dispositions relatives à la maladie sont applicables dès le premier jour de l'absence.
 4
@@ -308,6 +352,10 @@ Le personnel qui bénéficie d'un droit au traitement en cas de maternité de
 16 semaines peut demander une anticipation jusqu'à deux semaines au
 maximum du versement du traitement en cas de congé maternité. *
 7
+
+Si le père de l'enfant ou l’épouse de la mère décède au cours des six mois
+qui suivent la naissance de l’enfant, la mère a droit à un congé supplémentaire équivalent au congé de l’autre parent de l’article 20 de la présente ordonnance. *
+8
 
 Art. 16
 
@@ -333,7 +381,7 @@ Si l'enseignante désire allaiter son enfant pendant sa première année de
 vie, l'horaire est aménagé de manière à ne pas perturber l'organisation scolaire. L'allaitement doit se faire à heures les plus régulières possible, l'enseignante devant mettre tout en œuvre pour assurer cette régularité.
 1
 
-6
+7
 
 405.30
 Les mêmes modalités s'appliquent lorsque l'enseignante a recours à un
@@ -388,7 +436,7 @@ traitement des employés de l'Etat du Valais est assurée par l'entité chargée
 du versement des traitements. *
 2
 
-7
+8
 
 405.30
 Art. 19
@@ -435,40 +483,54 @@ L’accueil simultané de plusieurs enfants fait naître le droit à une seule a
 
 Art. 20
 
-Congé de parentalité *
+Congé de l’autre parent *
 
-Un congé de parentalité d’une durée équivalente à deux fois l’horaire hebdomadaire à plein temps - prorata temporis à son taux d’engagement - est
-accordé sur présentation de la copie de l'extrait de naissance ou de la reconnaissance de parentalité, à prendre dans les six mois qui suivent la date
-de l’accouchement ou le retour de l’enfant au domicile familial en cas d’hos pitalisation prolongée de celui-ci. *
+Un congé de l’autre parent d’une durée équivalente à deux fois l’horaire
+hebdomadaire à plein temps - prorata temporis à son taux d’engagement est accordé sur présentation de la copie de l'extrait de naissance ou de la
+reconnaissance de parentalité, à prendre dans les six mois qui suivent la
+date de l’accouchement ou le retour de l’enfant au domicile familial en cas
+d’hospitalisation prolongée de celui-ci. *
 1
 
 Ces jours peuvent se prendre sous forme de semaines ou par jours isolés
 en tenant compte dans la mesure du possible de l’organisation scolaire. *
 2
 
+9
+
+405.30
+Si la mère décède dans les 14 semaines qui suivent la naissance de l’enfant, le père de l'enfant ou l’épouse de la mère a droit à un congé supplémentaire de 14 semaines, en plus du congé prévu par le présent article. *
+2bis
+
+Ce congé doit être pris à compter du jour qui suit le décès et de manière
+ininterrompue. *
+2ter
+
+Si l’enfant est hospitalisé dès sa naissance, l’article 15 alinéa 1bis de la
+présente ordonnance s’applique par analogie. *
+2quater
+
+Le délai-cadre de six mois prévu à l’alinéa 1 est suspendu pendant la
+période où le droit au congé visé aux alinéas 2bis à 2quater est exercé. *
+2quinquies
+
 L’indemnité de la caisse de compensation appartient à l’employeur qui
 poursuit le versement du traitement dans sa totalité. *
 3
 
-8
-
-405.30
 Art. 21
 
 Congés non payés
 
-En vue de favoriser la conciliation entre la vie professionnelle et la vie familiale, le personnel a le droit de bénéficier d’un congé non payé (pro rata temporis), après, notamment, un congé maternité, d’adoption ou de parentalité.
-Pour ces types de congé non payé, l’employeur prend à sa charge les cotisations ordinaires liées à la prévoyance professionnelle (parts employé et
-employeur) pour la durée du congé non payé, mais au maximum pendant
-trois mois. Lors de la demande d’un congé non payé faisant suite à un
-congé maternité ou d’adoption, le personnel est rendu attentif au fait que le
-droit au traitement du congé précité sera réduit s’il ne reprend pas son activité dans les six mois suivant l’accouchement ou l’adoption. *
+En vue de favoriser la conciliation entre la vie professionnelle et la vie familiale, le personnel a le droit de bénéficier d’un congé non payé (prorata temporis), après, notamment, un congé maternité, d’adoption ou de l’autre parent. Pour ces types de congé non payé, l’employeur prend à sa charge les
+cotisations ordinaires liées à la prévoyance professionnelle (parts employé
+et employeur) pour la durée du congé non payé, mais au maximum pendant
+trois mois. Le délai de six mois prévu à l’article 15 alinéa 3 de la présente or donnance est suspendu pendant la durée de ce congé non payé. *
 1
 
-L'application au requérant des articles 2 et suivants de la loi fixant le traitement du personnel du 14 septembre 2011 est suspendu pendant la durée
-du congé non payé. Sont de même suspendues, pendant ce laps de temps,
-les dispositions de la loi sur la responsabilité des collectivités publiques et
-de leurs agents. *
+L'application au requérant des articles 2 et suivants de la loi fixant le traitement du personnel est suspendu pendant la durée du congé non payé. Sont
+de même suspendues, pendant ce laps de temps, les dispositions de la loi
+sur la responsabilité des collectivités publiques et de leurs agents. *
 2
 
 Le personnel doit entreprendre toutes les démarches nécessaires relatives
@@ -489,6 +551,9 @@ temps, contre les risques d'accidents au sens de la loi sur l'assurance-accident
 Demeure réservée la situation du personnel enseignant des écoles privées, reconnues et liées à l'Etat par convention.
 2
 
+10
+
+405.30
 4 Dispositions communes
 Art. 23
 
@@ -502,9 +567,6 @@ Le taux d’activité et sa rémunération ne peuvent dépasser les 100 pour
 cent, à l’exception de l’application d’une moyenne pluriannuelle.
 2
 
-9
-
-405.30
 Le personnel qui commence ou qui cesse son activité en cours d'année
 scolaire reçoit un traitement proportionnel à la durée de son activité.
 3
@@ -543,6 +605,9 @@ l’enseignant peut obtenir une autorisation d’enseigner dans le degré visé 
 droits salariaux que ceux du personnel enseignant diplômé. *
 3
 
+11
+
+405.30
 Art. 25 *
 
 …
@@ -555,9 +620,6 @@ Les enseignants retraités peuvent être autorisés par le Département à effec
 lorsque les circonstances le justifient. *
 1
 
-10
-
-405.30
 Le nombre maximal de périodes admissibles rémunérées pendant une année scolaire est l’équivalent de l’horaire de 8 semaines effectives (à plein
 temps). *
 2
@@ -590,6 +652,9 @@ mai de l’année administrative au cours de laquelle le personnel atteint l’�
 légal AVS. *
 3
 
+12
+
+405.30
 La prolongation est d’une année administrative. Sur demande motivée du
 personnel, d’autres prolongations d’une durée d’une année administrative
 des rapports de service peuvent être prévues. *
@@ -604,9 +669,6 @@ exercé son activité pendant 19 semaines effectives au moins au cours d'une
 même année scolaire.
 1
 
-11
-
-405.30
 En cas d'insuffisance d'un enseignant, le Département peut, sur rapport
 motivé de la direction d’école ou de l'inspecteur, réduire ou supprimer l'évolution des parts d'expérience.
 2
@@ -646,6 +708,10 @@ tard jusqu’à l’âge légal AVS, pour autant qu’il remplisse les condition
 1
 
 a) * avoir un taux d’activité d’au moins 50 pour cent au moment de sa demande, et
+
+13
+
+405.30
 b) * avoir un taux d’activité moyen de 50 pour cent durant les cinq années
 administratives précédant la mise en application de la réduction.
 Cette réduction s’applique sur une période définie par année scolaire.
@@ -659,11 +725,8 @@ réduite proportionnellement au taux d'activité. *
 
 3
 
-12
-
 …*
 
-405.30
 La réduction d'activité entraîne une réduction correspondante du traitement. *
 4
 
@@ -700,13 +763,13 @@ Les dispositions d’application de cette mesure sont de la compétence du
 Département.
 5
 
+14
+
+405.30
 Cette mesure peut être cumulée avec celles prévues aux articles 29 et 29b
 de la présente ordonnance.
 6
 
-13
-
-405.30
 Art. 29b * Renoncement à une fonction avec reprise d’un poste de niveau
 inférieur
 Dans le cadre de la mobilité professionnelle, le personnel occupant une
@@ -740,15 +803,15 @@ Indemnité en capital
 Afin de compenser partiellement les diminutions des prestations règlementaires de la CPVAL, il peut être versé au personnel qui prend une retraite anticipée une indemnité en capital, lors de son départ.
 1
 
+15
+
+405.30
 Celle-ci est calculée à raison d'un montant allant de 20'000 à 35'000 francs
 pour une anticipation d'au moins une année sur l'âge de référence. Le principe et le montant sont arrêtés par le Conseil d'Etat principalement selon la
 situation du marché du travail et l'orientation de la politique du personnel.
 Une fraction d'année est prise en compte pro rata temporis. *
 2
 
-14
-
-405.30
 Si, durant les cinq dernières années, le taux d'activité n'a pas été en permanence de 100 pour cent, ce montant est réduit proportionnellement au
 taux d'activité moyen durant cette période. Une réduction d'activité au sens
 des articles 17 et 18 de la loi sur le traitement du personnel de la scolarité
@@ -785,6 +848,8 @@ c)
 
 d)
 
+16
+
 pour la participation en qualité de participant aux modules de formation
 de base et de formation continue de moniteurs Jeunesse et Sport (ciaprès J+S) organisé par J+S. Si un même cours a lieu durant les vacances scolaires, ce dernier doit être suivi en priorité par l'enseignant.
 L'allocation pour perte de gain revient à l'employeur;
@@ -798,13 +863,11 @@ jours ouvrables. Les frais de déplacement sont versés à l'intéressé;
 pour la fonction de coach ou de moniteur des offres J+S, seulement
 dans des cas exceptionnels.
 
+405.30
 La demande de congé payé relative aux lettres a, b, et c doit être présentée à la direction d’école, au moins trois mois à l’avance, et préciser le lieu,
 la nature, la date et la durée du cours.
 2
 
-15
-
-405.30
 En cas de désaccord, la demande de congé Jeunesse et Sport peut être
 transmise au chef du Département pour décision. *
 3
@@ -856,13 +919,13 @@ dans une école suisse, le congé non payé peut être prolongé d’une année,
 sous réserve de l’article 51 de la loi sur le personnel du 14 septembre 2011.
 3
 
+17
+
+405.30
 Le congé non payé de longue durée ne peut être cumulé avec les autres
 congés définis dans la présente ordonnance.
 4
 
-16
-
-405.30
 L'application au requérant des articles 2 et suivants de la loi sur le traitement du personnel de la scolarité obligatoire et de l’enseignement secondaire du deuxième degré général et professionnel est suspendu pendant la
 durée du congé non payé. Sont de même suspendues, pendant ce laps de
 temps, les dispositions de la loi sur la responsabilité des collectivités publiques et de leurs agents du 10 mai 1978.
@@ -908,7 +971,7 @@ Le requérant dépose sa demande au Département une année au moins
 avant la date présumée du congé.
 2
 
-17
+18
 
 405.30
 3
@@ -967,7 +1030,7 @@ suivants: son propre mariage civil. Ces jours peuvent être répartis au maximum
 degré inclus à condition que la cérémonie ait lieu un jour de travail;
 3. * …
 cbis) * adoption de l'enfant du conjoint ou du partenaire: un jour;
-18
+19
 
 405.30
 d) * déménagement de la résidence principale au maximum une fois par
@@ -1018,7 +1081,7 @@ Le congé peut être pris en une fois ou sous la forme de journées en tenant
 compte dans la mesure du possible de l’organisation scolaire.
 4
 
-19
+20
 
 405.30
 L’indemnité de la caisse de compensation appartient à l’employeur qui
@@ -1071,38 +1134,49 @@ L’enseignant qui, pendant une année scolaire, assure 19 semaines et plus
 de remplacements mais qui ne remplit pas la condition de l’unité de remplacement bénéficie d'une part d'expérience l'année suivante. Il est responsable de déposer une requête de reconnaissance.
 4
 
-20
+21
 
 405.30
 Art. 40
 
-Traitement des remplaçants en cas de maladie, d'accident ou
-de service militaire obligatoire
+Traitement des remplaçants en cas de maladie ou d'accident *
 
 Dans la mesure où les rapports de travail durant l'année scolaire ont duré
-plus de neuf semaines effectives, les remplaçants empêchés de travailler,
-sans faute de leur part, pour cause de maladie, d'accident ou de service militaire obligatoire ont droit aux prestations suivantes:
+plus de neuf semaines effectives, les remplaçants qui répondent aux conditions pour être assurés et qui sont empêchés de travailler, sans faute de leur
+part, pour cause de maladie ou d'accident non professionnel ont droit aux
+prestations suivantes: *
 1
 
-Durée de l'emploi
+Nombre de semaines effectives de rem- Durée du droit au traitement
+placement
+Supérieures à 9 semaines et inférieures à
+19 semaines *
 
-Durée du droit au traitement
+4 semaines maximum *
 
-jusqu'à 19 semaines effectives *
+Supérieures ou égales à 19 semaines et
+inférieures à 38 semaines *
 
-trois semaines
+8 semaines maximum *
 
-jusqu'à 28 semaines effectives *
+*
 
-quatre semaines
+*
 
-jusqu'à 38 semaines effectives *
+Le traitement prévu à l’alinéa 1 est versé durant les semaines effectives
+d’enseignement prévues dans le plan de scolarité, au plus tard jusqu’à la fin
+du remplacement prévu au moment de l’empêchement de travailler mais au
+maximum jusqu’à la fin de l’année scolaire en cours. *
+1bis
 
-huit semaines
+Lorsque le droit au traitement est épuisé et en cas de versement d’une indemnité journalière conformément à l’ordonnance relative à l’indemnité perte
+de gain, celle-ci est perçue directement par le remplaçant. *
+1ter
 
-En cas d'accident, lorsque le remplaçant est assuré obligatoirement contre
-les accidents, le traitement ne lui est pas versé, mais il perçoit directement
-les prestations de l'assurance.
+Lorsque le remplaçant ne répond pas aux conditions pour être rétribué par
+l’employeur en cas d’accident, le traitement ne lui est pas versé mais il perçoit directement les prestations de l’assurance de l’employeur, pour autant
+qu’il soit assuré obligatoirement contre les accidents, ou de son assurance
+privée. *
 2
 
 Art. 41
@@ -1120,6 +1194,9 @@ En cas d’adoption conjointe ou par une personne seule, dans la mesure où
 le remplacement durant l'année scolaire a duré plus de neuf semaines effectives, les remplaçants ont droit aux prestations suivantes: *
 2
 
+22
+
+405.30
 Durée de l'emploi
 
 Durée du droit au traitement
@@ -1142,9 +1219,6 @@ scolaire a duré plus de neuf semaines effectives, les remplaçants ont droit
 aux prestations suivantes: *
 3
 
-21
-
-405.30
 Durée de l'emploi
 
 Durée du droit au traitement
@@ -1176,17 +1250,19 @@ cas d’adoption conjointe ou par une personne seule est perçu directement
 par le remplaçant.
 2
 
-Art. 42b * Allocation de paternité pour les remplaçants
-L'allocation de paternité prévue par le droit fédéral (art. 16i ss de la loi fédérale sur les allocations pour perte de gain) revient à l'Etat pendant que celui-ci verse le traitement.
-1
-
-Lorsque le traitement n'est plus versé, le solde éventuel de l'allocation de
-paternité est perçu directement par le remplaçant.
-2
-
-22
+23
 
 405.30
+Art. 42b * Allocation à l’autre parent pour les remplaçants *
+L'allocation à l’autre parent prévue par le droit fédéral (art. 16i ss de la loi
+fédérale sur les allocations pour perte de gain) revient à l'Etat pendant que
+celui-ci verse le traitement. *
+1
+
+Lorsque le traitement n'est plus versé, le solde éventuel de l'allocation à
+l’autre parent est perçu directement par le remplaçant. *
+2
+
 Art. 43
 
 Réduction du temps d'enseignement pour tâches spéciales
@@ -1224,6 +1300,9 @@ L’ordonnance concernant les directions d’école (scolarité obligatoire et
 postobligatoire) arrête, au regard de critères, la répartition des périodes.
 5
 
+24
+
+405.30
 Art. 44
 
 Réduction du temps d'enseignement pour les enseignants en
@@ -1242,9 +1321,6 @@ Les indemnités allouées sont calculées selon le barème figurant dans le
 Règlement sur les indemnités de déplacement.
 3
 
-23
-
-405.30
 5 Temps de travail
 Art. 45
 
@@ -1269,6 +1345,9 @@ Le cahier des charges, spécifique à chaque degré d’enseignement, détaille
 les tâches diverses et incompressibles.
 4
 
+25
+
+405.30
 Art. 46
 
 Durée du travail pour les conseillers pédagogiques et les inspecteurs
@@ -1296,11 +1375,8 @@ Le maître de l'enseignement primaire ou secondaire, ainsi que les directeurs av
 
 2
 
-24
-
 Les cas particuliers sont du ressort du Département.
 
-405.30
 Art. 48
 
 Traitement du chargé de cours par période *
@@ -1320,10 +1396,13 @@ n’est pas de 23 périodes, le tarif horaire est calculé proportionnellement. 
 Art. 49
 1
 
-Remplaçants
+26
 
 …*
 
+Remplaçants
+
+405.30
 S'il dispose des titres et diplômes requis pour l’enseignement qu’il dispense, le remplaçant perçoit un traitement correspondant aux 90 pour cent
 de la classe de traitement usuelle (y compris la part du 13 e salaire, parts
 d'expérience et droit aux vacances) attribuée à un enseignant diplômé engagé à l'année. Dans le cas contraire, le traitement d'un remplaçant non diplô mé correspond aux 60 pour cent de la classe de traitement usuelle attribuée
@@ -1341,9 +1420,6 @@ correspondant aux 80 pour cent de la classe de traitement usuelle attribuée
 à un enseignant diplômé dans le primaire engagé à l’année. *
 2ter
 
-25
-
-405.30
 Degré scolaire/Titre
 
 Titre reconnu pour l’enseignement
@@ -1399,6 +1475,9 @@ Art. 50 *
 
 …
 
+27
+
+405.30
 7 Enseignement secondaire du premier degré
 Art. 51
 1
@@ -1416,9 +1495,6 @@ d'expérience et droit aux vacances) attribuée à un enseignant diplômé engag
 Le traitement des remplaçants pour les situations qui ne sont pas mentionnées dans l’alinéa 2 est défini dans le tableau ci-dessous. *
 2bis
 
-26
-
-405.30
 Degré
 scolaire/
 Titre
@@ -1489,12 +1565,15 @@ classe de
 traitement
 usuelle
 
+28
+
 80 pour
 cent de la
 classe de
 traitement
 usuelle
 
+405.30
 En principe, les décharges (titulaires, activités parascolaires et culturelles,
 etc.) accordées aux maîtres remplacés ne sont pas payées aux remplaçants. Dans les cas particuliers, à la demande de la direction, le Service
 compétent décide si ces périodes de décharge leur sont partiellement ou totalement rétribuées.
@@ -1509,9 +1588,6 @@ par semaine, ils ne reçoivent aucune rémunération pour les trois premières
 périodes effectuées au cours d'un semestre.
 4
 
-27
-
-405.30
 Si la durée du même remplacement en cours d'année scolaire est égale ou
 supérieure à 19 semaines effectives, le remplaçant reçoit le traitement fixé
 par la loi sur le traitement du personnel de la scolarité obligatoire et de l’enseignement secondaire du deuxième degré général et professionnel du 14
@@ -1542,6 +1618,9 @@ exigences de formation. En fonction de situations particulières ce délai peut
 être réexaminé par l’autorité de nomination.
 2
 
+29
+
+405.30
 Les enseignants diplômés du secondaire II général intervenant dans le secondaire II professionnel ne sont pas soumis à la classe d'attente prévue à
 l'alinéa précédent. Le délai de deux ans pour répondre aux exigences de la
 formation professionnelle est prévu.
@@ -1562,12 +1641,12 @@ part du 13e salaire, parts d'expérience et droit aux vacances) attribuée à un
 enseignant diplômé engagé à l'année.
 2
 
-28
-
-405.30
 Le traitement des remplaçants pour les situations qui ne sont pas mentionnées dans l’alinéa 2 est défini dans le tableau ci-dessous. *
 2bis
 
+30
+
+405.30
 Degré
 scolaire/
 Titre
@@ -1653,7 +1732,7 @@ En principe, les décharges accordées aux maîtres remplacés ne sont pas
 payées aux remplaçants. Dans les cas particuliers, à la demande de la direction, le Service de l'enseignement ou le Service de la formation professionnelle décide si ces périodes de décharge sont partiellement ou totalement rétribuées. *
 3
 
-29
+31
 
 405.30
 Les enseignants des écoles secondaires du deuxième degré engagés pour
@@ -1701,7 +1780,7 @@ pas l'objet d'ordonnances, de règlements ou de décisions spécifiques, sont
 applicables par analogie les dispositions de la loi sur le traitement du personnel de l’Etat du Valais du 12 novembre 1982 et l’ordonnance y relative.
 1
 
-30
+32
 
 405.30
 Art. 59
@@ -1728,7 +1807,26 @@ des écoles primaires, du cycle d’orientation et des écoles secondaires du
 deuxième degré du 30 septembre 1983.
 2
 
-31
+Art. T1-1 * Dispositions transitoires de la modification du 20 novembre
+2024
+Le personnel enseignant au bénéfice d’un engagement d'une durée indéterminée ou d'une durée déterminée lors de l'entrée en vigueur des modifications du 20 novembre 2024 de la présente ordonnance est soumis de jure
+au nouveau droit. *
+1
+
+Pour le personnel enseignant en incapacité de travail au 31 décembre
+2024, un nouveau délai-cadre (rétroactif) de 585 jours s’ouvre au 1 er janvier
+2025 et porte en compte les absences pour cause d’incapacité de travail
+liées à une maladie ou un accident non professionnel durant cette période.
+Dans les autres cas, un nouveau délai-cadre de 585 jours s’ouvre dès la
+première incapacité du personnel enseignant survenant après l’entrée en vigueur des modifications du 20 novembre 2024.
+2
+
+Les modalités du calcul en lien avec le délai-cadre de trois ans telles
+qu’appliquées jusqu’au 31 décembre 2024 subsistent après l’entrée en vigueur de l’Ordonnance sur l’indemnisation de la perte de gain en cas de maladie et d’accident non professionnel du personnel de l’Etat du Valais (OIPG)
+tant que celles-ci sont plus favorables pour le personnel enseignant.
+3
+
+33
 
 405.30
 
@@ -1835,7 +1933,7 @@ Art. 27 al. 2, b)
 
 Art. 27 al. 2, c)
 
-32
+34
 
 Modification
 
@@ -2093,7 +2191,7 @@ RO/AGS 2020011
 RO/AGS 2020011
 RO/AGS 2020011
 
-33
+35
 
 405.30
 Adoption
@@ -2264,7 +2362,7 @@ Art. 15 al. 1bis
 
 introduit
 
-34
+36
 
 Source
 publication
@@ -2452,17 +2550,10 @@ modifié
 30.11.2022 01.01.2023
 
 Art. 40 al. 1, Tableau,
-"jusqu'à 19 semaines
-effectives"
-Art. 40 al. 1, Tableau,
-"jusqu'à 28 semaines
-effectives"
-
 renommé
-
-30.11.2022 01.01.2023
-
-renommé
+"Supérieures à 9
+semaines et inférieures
+à 19 semaines"
 
 Source
 publication
@@ -2491,9 +2582,8 @@ RO/AGS 2022090
 RO/AGS 2022090
 RO/AGS 2022090
 RO/AGS 2022090
-RO/AGS 2022090
 
-35
+37
 
 405.30
 Adoption
@@ -2503,14 +2593,20 @@ Entrée en vigueur Elément
 30.11.2022 01.01.2023
 
 Modification
-renommé
 
 30.11.2022 01.01.2023
 
 Art. 40 al. 1, Tableau,
-"jusqu'à 38 semaines
-effectives"
+renommé
+"Supérieures ou égales
+à 19 semaines et
+inférieures à 38
+semaines"
+Art. 40 al. 1, Tableau,
+renommé
+""
 Art. 41
+titre modifié
 
 30.11.2022 01.01.2023
 
@@ -2569,27 +2665,21 @@ introduit
 
 Art. 48
 
-titre modifié
-
 08.05.2024 01.09.2024
 
-Art. 48 al. 2bis
-
-introduit
+Art. 48 al. 2
 
 08.05.2024 01.09.2024
 
 Art. 49 al. 1
 
-abrogé
-
 08.05.2024 01.09.2024
 
 30.11.2022 01.01.2023
+
+30.11.2022 01.01.2023
 30.11.2022 01.01.2023
 
-titre modifié
-
 RO/AGS 2022090
 
 introduit
@@ -2614,8 +2704,13 @@ RO/AGS 2024054
 RO/AGS 2024054
 RO/AGS 2024054
 RO/AGS 2024054
+
+introduit
+abrogé
 
 Art. 49 al. 2
+
+bis
 
 introduit
 
@@ -2639,23 +2734,17 @@ Art. 51 al. 2
 
 Art. 54 al. 1
 
+abrogé
+
 08.05.2024 01.09.2024
 
-abrogé
-introduit
-abrogé
-
-Art. 54 al. 2
-
-bis
+Art. 54 al. 2bis
 
 introduit
 
 08.05.2024 01.09.2024
 
-Art. 54 al. 2
-
-ter
+Art. 54 al. 2ter
 
 introduit
 
@@ -2663,8 +2752,14 @@ introduit
 
 Art. 54 al. 3
 
-36
+modifié
 
+38
+
+abrogé
+bis
+
+RO/AGS 2022090
 RO/AGS 2022090
 RO/AGS 2022090
 RO/AGS 2022090
@@ -2672,15 +2767,399 @@ RO/AGS 2022090
 
 introduit
 
-bis
-
+titre modifié
 bis
 
 Source
 publication
 RO/AGS 2022090
 
+introduit
+
+405.30
+Adoption
+
+Entrée en vigueur Elément
+
+Modification
+
+20.11.2024 01.01.2025
+
+Art. 12 al. 2
+
+abrogé
+
+20.11.2024 01.01.2025
+
+Art. 13 al. 1
+
 modifié
+
+20.11.2024 01.01.2025
+
+modifié
+
+20.11.2024 01.01.2025
+
+Art. 13 al. 1, Tableau,
+"pendant la 1 année" /
+"Durée de traitement
+en cas de maladie"
+Art. 13 al. 1, Tableau,
+"pendant la 2 année" /
+"Durée de traitement
+en cas de maladie"
+Art. 13 al. 1, Tableau,
+"pendant la 3 année" /
+"Durée de traitement
+en cas de maladie"
+Art. 13 al. 1, Tableau,
+"à partir de la 4
+année" / "Durée de
+traitement en cas de
+maladie"
+Art. 13 al. 2
+
+20.11.2024 01.01.2025
+
+Art. 13 al. 3
+
+introduit
+
+20.11.2024 01.01.2025
+
+Art. 13 al. 4
+
+introduit
+
+20.11.2024 01.01.2025
+
+Art. 13 al. 5
+
+introduit
+
+20.11.2024 01.01.2025
+
+Art. 13 al. 6
+
+introduit
+
+20.11.2024 01.01.2025
+
+Art. 13 al. 7
+
+introduit
+
+20.11.2024 01.01.2025
+
+Art. 13 al. 8
+
+introduit
+
+20.11.2024 01.01.2025
+
+Art. 40
+
+titre modifié
+
+20.11.2024 01.01.2025
+
+Art. 40 al. 1
+
+modifié
+
+20.11.2024 01.01.2025
+
+Art. 40 al. 1, Tableau,
+renommé
+"Supérieures à 9
+semaines et inférieures
+à 19 semaines"
+Art. 40 al. 1, Tableau,
+modifié
+"Supérieures à 9
+semaines et inférieures
+à 19 semaines" /
+"Durée du droit au
+traitement"
+Art. 40 al. 1, Tableau,
+renommé
+"Supérieures ou égales
+à 19 semaines et
+inférieures à 38
+semaines"
+
+20.11.2024 01.01.2025
+
+20.11.2024 01.01.2025
+
+20.11.2024 01.01.2025
+
+20.11.2024 01.01.2025
+
+20.11.2024 01.01.2025
+
+Source
+publication
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2024132
+
+modifié
+
+RO/AGS 2024132
+
+modifié
+
+RO/AGS 2024132
+
+modifié
+
+RO/AGS 2024132
+
+introduit
+
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2024132
+
+RO/AGS 2024132
+
+39
+
+405.30
+Adoption
+
+Entrée en vigueur Elément
+
+20.11.2024 01.01.2025
+
+Modification
+modifié
+
+20.11.2024 01.01.2025
+
+Art. 40 al. 1, Tableau,
+"Supérieures ou égales
+à 19 semaines et
+inférieures à 38
+semaines" / "Durée du
+droit au traitement"
+Art. 40 al. 1, Tableau,
+""
+Art. 40 al. 1, Tableau,
+"" / "Durée du droit au
+traitement"
+Art. 40 al. 1bis
+
+20.11.2024 01.01.2025
+
+Art. 40 al. 1
+
+introduit
+
+20.11.2024 01.01.2025
+
+Art. 40 al. 2
+
+modifié
+
+20.11.2024 01.01.2025
+
+Art. T1-1
+
+introduit
+
+20.11.2024 01.01.2025
+
+Art. 15 al. 1
+
+20.11.2024 01.01.2025
+
+Art. 15 al. 1
+
+20.11.2024 01.01.2025
+
+Art. 15 al. 2
+
+modifié
+
+20.11.2024 01.01.2025
+
+Art. 15 al. 3
+
+modifié
+
+20.11.2024 01.01.2025
+
+Art. 15 al. 3bis
+
+introduit
+
+20.11.2024 01.01.2025
+
+Art. 15 al. 6
+
+modifié
+
+20.11.2024 01.01.2025
+
+Art. 15 al. 8
+
+introduit
+
+20.11.2024 01.01.2025
+
+Art. 20
+
+titre modifié
+
+20.11.2024 01.01.2025
+
+Art. 20 al. 1
+
+20.11.2024 01.01.2025
+
+20.11.2024 01.01.2025
+20.11.2024 01.01.2025
+
+ter
+
+renommé
+modifié
+introduit
+
+modifié
+bis
+
+modifié
+
+modifié
+
+Art. 20 al. 2
+
+bis
+
+introduit
+
+20.11.2024 01.01.2025
+
+Art. 20 al. 2
+
+ter
+
+introduit
+
+20.11.2024 01.01.2025
+
+Art. 20 al. 2
+
+quater
+
+introduit
+
+20.11.2024 01.01.2025
+
+Art. 20 al. 2
+
+quinquies
+
+introduit
+
+20.11.2024 01.01.2025
+
+Art. 21 al. 1
+
+modifié
+
+20.11.2024 01.01.2025
+
+Art. 21 al. 2
+
+modifié
+
+20.11.2024 01.01.2025
+
+Art. 21 al. 3
+
+modifié
+
+20.11.2024 01.01.2025
+
+Art. 42b
+
+titre modifié
+
+20.11.2024 01.01.2025
+
+Art. 42b al. 1
+
+modifié
+
+40
+
+Source
+publication
+RO/AGS 2024132
+
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2024133
+RO/AGS 2024133
+RO/AGS 2024133
+RO/AGS 2024133
+RO/AGS 2024133
+RO/AGS 2024133
+RO/AGS 2024133
+RO/AGS 2024133
+RO/AGS 2024133
+RO/AGS 2024133
+RO/AGS 2024133
+RO/AGS 2024133
+RO/AGS 2024133
+RO/AGS 2024133
+RO/AGS 2024133
+RO/AGS 2024133
+RO/AGS 2024133
+RO/AGS 2024133
+
+405.30
+Adoption
+
+Entrée en vigueur Elément
+
+Modification
+
+20.11.2024 01.01.2025
+
+Art. 42b al. 2
+
+modifié
+
+20.11.2024 01.01.2025
+
+Art. T1-1 al. 1
+
+modifié
+
+Source
+publication
+RO/AGS 2024133
+RO/AGS 2024133
+
+41
 
 405.30
 
@@ -2705,89 +3184,35 @@ Art. 8 al. 1
 
 18.12.2019 01.01.2020
 
-Art. 14 al. 1
+Art. 12 al. 2
 
-18.12.2019 01.01.2020
+20.11.2024 01.01.2025
 
-Art. 15 al. 1bis
+Art. 13 al. 1
 
-30.11.2022 01.01.2023
+20.11.2024 01.01.2025
 
-Art. 15 al. 2
+Art. 13 al. 1, Tableau,
+"pendant la 1 année" /
+"Durée de traitement en
+cas de maladie"
+Art. 13 al. 1, Tableau,
+"pendant la 2 année" /
+"Durée de traitement en
+cas de maladie"
+Art. 13 al. 1, Tableau,
+"pendant la 3 année" /
+"Durée de traitement en
+cas de maladie"
+Art. 13 al. 1, Tableau, "à
+partir de la 4 année" /
+"Durée de traitement en
+cas de maladie"
+Art. 13 al. 2
 
-30.11.2022 01.01.2023
+20.11.2024 01.01.2025
 
-Art. 15 al. 3
-
-30.11.2022 01.01.2023
-
-Art. 15 al. 6
-
-18.12.2019 01.01.2020
-
-Art. 15 al. 7
-
-18.12.2019 01.01.2020
-
-Art. 16 al. 2
-
-18.12.2019 01.01.2020
-
-Art. 17a
-
-30.11.2022 01.01.2023
-
-Art. 18 al. 1
-
-18.12.2019 01.01.2020
-
-Art. 18 al. 2
-
-18.12.2019 01.01.2020
-
-Art. 19
-
-30.11.2022 01.01.2023
-
-Art. 19 al. 3
-
-30.11.2022 01.01.2023
-
-Art. 19 al. 5
-
-30.11.2022 01.01.2023
-
-Art. 19 al. 7
-
-30.11.2022 01.01.2023
-
-Art. 19 al. 8
-
-30.11.2022 01.01.2023
-
-Art. 20
-
-30.11.2022 01.01.2023
-
-Art. 20 al. 1
-
-23.12.2020 01.01.2021
-
-Art. 20 al. 1
-
-30.11.2022 01.01.2023
-
-Art. 20 al. 2
-
-23.12.2020 01.01.2021
-
-Art. 20 al. 3
-
-23.12.2020 01.01.2021
-
-Art. 21 al. 1
-
-18.12.2019 01.01.2020
+Art. 13 al. 3
 
 Modification
 
@@ -2800,61 +3225,348 @@ modifié
 RO/AGS 2020011
 modifié
 RO/AGS 2020011
+abrogé
+RO/AGS 2024132
 modifié
-RO/AGS 2020011
-introduit
-RO/AGS 2022090
+RO/AGS 2024132
 modifié
-RO/AGS 2022090
-modifié
-RO/AGS 2022090
-modifié
-RO/AGS 2020011
-modifié
-RO/AGS 2020011
-modifié
-RO/AGS 2020011
-introduit
-RO/AGS 2022090
-modifié
-RO/AGS 2020011
-modifié
-RO/AGS 2020011
-titre modifié
-RO/AGS 2022090
-modifié
-RO/AGS 2022090
-modifié
-RO/AGS 2022090
-introduit
-RO/AGS 2022090
-introduit
-RO/AGS 2022090
-titre modifié
-RO/AGS 2022090
-modifié
-RO/AGS 2020129
-modifié
-RO/AGS 2022090
-introduit
-RO/AGS 2020129
-introduit
-RO/AGS 2020129
-modifié
-RO/AGS 2020011
+RO/AGS 2024132
 
-37
+20.11.2024 01.01.2025
+
+modifié
+
+RO/AGS 2024132
+
+20.11.2024 01.01.2025
+
+modifié
+
+RO/AGS 2024132
+
+20.11.2024 01.01.2025
+
+modifié
+
+RO/AGS 2024132
+
+20.11.2024 01.01.2025
+
+introduit
+
+20.11.2024 01.01.2025
+
+introduit
+
+Art. 13 al. 4
+
+20.11.2024 01.01.2025
+
+introduit
+
+Art. 13 al. 5
+
+20.11.2024 01.01.2025
+
+introduit
+
+Art. 13 al. 6
+
+20.11.2024 01.01.2025
+
+introduit
+
+Art. 13 al. 7
+
+20.11.2024 01.01.2025
+
+introduit
+
+Art. 13 al. 8
+
+20.11.2024 01.01.2025
+
+introduit
+
+Art. 14 al. 1
+
+18.12.2019 01.01.2020
+
+modifié
+
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2020011
+RO/AGS 2024133
+RO/AGS 2022090
+RO/AGS 2024133
+
+Art. 15 al. 1
+
+20.11.2024 01.01.2025
+
+modifié
+
+Art. 15 al. 1
+
+bis
+
+30.11.2022 01.01.2023
+
+introduit
+
+Art. 15 al. 1
+
+bis
+
+20.11.2024 01.01.2025
+
+modifié
+
+42
 
 405.30
 Elément
 
+Adoption
+
 Modification
 
-Art. 21 al. 1
+Art. 15 al. 2
 
 Entrée en
 vigueur
 30.11.2022 01.01.2023
+
+Art. 15 al. 2
+
+20.11.2024 01.01.2025
+
+modifié
+
+Art. 15 al. 3
+
+30.11.2022 01.01.2023
+
+modifié
+
+Art. 15 al. 3
+
+20.11.2024 01.01.2025
+
+modifié
+
+Art. 15 al. 3bis
+
+20.11.2024 01.01.2025
+
+introduit
+
+Art. 15 al. 6
+
+18.12.2019 01.01.2020
+
+modifié
+
+Art. 15 al. 6
+
+20.11.2024 01.01.2025
+
+modifié
+
+Art. 15 al. 7
+
+18.12.2019 01.01.2020
+
+modifié
+
+Art. 15 al. 8
+
+20.11.2024 01.01.2025
+
+introduit
+
+Art. 16 al. 2
+
+18.12.2019 01.01.2020
+
+modifié
+
+Art. 17a
+
+30.11.2022 01.01.2023
+
+introduit
+
+Art. 18 al. 1
+
+18.12.2019 01.01.2020
+
+modifié
+
+Art. 18 al. 2
+
+18.12.2019 01.01.2020
+
+modifié
+
+Art. 19
+
+30.11.2022 01.01.2023
+
+titre modifié
+
+Art. 19 al. 3
+
+30.11.2022 01.01.2023
+
+modifié
+
+Art. 19 al. 5
+
+30.11.2022 01.01.2023
+
+modifié
+
+Art. 19 al. 7
+
+30.11.2022 01.01.2023
+
+introduit
+
+Art. 19 al. 8
+
+30.11.2022 01.01.2023
+
+introduit
+
+Art. 20
+
+30.11.2022 01.01.2023
+
+titre modifié
+
+Art. 20
+
+20.11.2024 01.01.2025
+
+titre modifié
+
+Art. 20 al. 1
+
+23.12.2020 01.01.2021
+
+modifié
+
+Art. 20 al. 1
+
+30.11.2022 01.01.2023
+
+modifié
+
+Art. 20 al. 1
+
+20.11.2024 01.01.2025
+
+modifié
+
+Art. 20 al. 2
+
+modifié
+
+23.12.2020 01.01.2021
+
+introduit
+
+bis
+
+20.11.2024 01.01.2025
+
+introduit
+
+Art. 20 al. 2ter
+
+20.11.2024 01.01.2025
+
+introduit
+
+Art. 20 al. 2quater
+
+20.11.2024 01.01.2025
+
+introduit
+
+Art. 20 al. 2
+
+Source
+publication
+RO/AGS 2022090
+RO/AGS 2024133
+RO/AGS 2022090
+RO/AGS 2024133
+RO/AGS 2024133
+RO/AGS 2020011
+RO/AGS 2024133
+RO/AGS 2020011
+RO/AGS 2024133
+RO/AGS 2020011
+RO/AGS 2022090
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2024133
+RO/AGS 2020129
+RO/AGS 2022090
+RO/AGS 2024133
+RO/AGS 2020129
+RO/AGS 2024133
+RO/AGS 2024133
+RO/AGS 2024133
+
+43
+
+405.30
+Elément
+
+Entrée en
+vigueur
+20.11.2024 01.01.2025
+
+Modification
+
+Art. 20 al. 3
+
+23.12.2020 01.01.2021
+
+introduit
+
+Art. 21 al. 1
+
+18.12.2019 01.01.2020
+
+modifié
+
+Art. 21 al. 1
+
+30.11.2022 01.01.2023
+
+modifié
+
+Art. 21 al. 1
+
+20.11.2024 01.01.2025
+
+modifié
 
 Art. 21 al. 2
 
@@ -2862,9 +3574,21 @@ Art. 21 al. 2
 
 modifié
 
+Art. 21 al. 2
+
+20.11.2024 01.01.2025
+
+modifié
+
 Art. 21 al. 3
 
 18.12.2019 01.01.2020
+
+modifié
+
+Art. 21 al. 3
+
+20.11.2024 01.01.2025
 
 modifié
 
@@ -2976,13 +3700,61 @@ Art. 29 al. 1, a)
 
 introduit
 
-Art. 29 al. 1, b)
+Art. 20 al. 2
 
-18.12.2019 01.01.2020
+44
+
+Adoption
+quinquies
 
 introduit
 
+Source
+publication
+RO/AGS 2024133
+RO/AGS 2020129
+RO/AGS 2020011
+RO/AGS 2022090
+RO/AGS 2024133
+RO/AGS 2022090
+RO/AGS 2024133
+RO/AGS 2020011
+RO/AGS 2024133
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+
+405.30
+Elément
+
+Adoption
+
+Modification
+
+Art. 29 al. 1, b)
+
+Entrée en
+vigueur
+18.12.2019 01.01.2020
+
 Art. 29 al. 1
+
+introduit
 
 18.12.2019 01.01.2020
 
@@ -3012,56 +3784,11 @@ Art. 29 al. 5
 
 modifié
 
-38
-
-Adoption
-
-bis
-
-modifié
-
-Source
-publication
-RO/AGS 2022090
-RO/AGS 2022090
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-
-405.30
-Elément
-
-Adoption
-
-Modification
-
 Art. 29 al. 6
 
-Entrée en
-vigueur
 18.12.2019 01.01.2020
+
+introduit
 
 Art. 29 al. 7
 
@@ -3183,11 +3910,50 @@ Art. 36 al. 1, a), 1.
 
 modifié
 
+bis
+
+Source
+publication
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2022090
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020129
+RO/AGS 2022090
+
+45
+
+405.30
+Elément
+
+Modification
+
 Art. 36 al. 1, b)
 
+Entrée en
+vigueur
 23.12.2020 01.01.2021
-
-modifié
 
 Art. 36 al. 1, b), 1.
 
@@ -3219,50 +3985,11 @@ Art. 36 al. 1, c), 1.
 
 modifié
 
-introduit
-
-Source
-publication
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2022090
-RO/AGS 2022090
-RO/AGS 2022090
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2022090
-RO/AGS 2020011
-RO/AGS 2020011
-RO/AGS 2020129
-RO/AGS 2022090
-RO/AGS 2020129
-RO/AGS 2020129
-RO/AGS 2020129
-RO/AGS 2022090
-RO/AGS 2020129
-RO/AGS 2022090
-
-39
-
-405.30
-Elément
-
-Modification
-
 Art. 36 al. 1, c), 2.
 
-Entrée en
-vigueur
 23.12.2020 01.01.2021
+
+modifié
 
 Art. 36 al. 1, c), 2.
 
@@ -3276,7 +4003,9 @@ Art. 36 al. 1, c), 3.
 
 abrogé
 
-Art. 36 al. 1, cbis)
+bis
+
+Art. 36 al. 1, c )
 
 30.11.2022 01.01.2023
 
@@ -3336,32 +4065,140 @@ Art. 36b
 
 introduit
 
+Art. 40
+
+20.11.2024 01.01.2025
+
+titre modifié
+
+Art. 40 al. 1
+
+20.11.2024 01.01.2025
+
+modifié
+
 Art. 40 al. 1, Tableau,
-"jusqu'à 19 semaines
-effectives"
+"Supérieures à 9
+semaines et inférieures
+à 19 semaines"
 Art. 40 al. 1, Tableau,
-"jusqu'à 28 semaines
-effectives"
+"Supérieures à 9
+semaines et inférieures
+à 19 semaines"
 Art. 40 al. 1, Tableau,
-"jusqu'à 38 semaines
-effectives"
+"Supérieures à 9
+semaines et inférieures
+à 19 semaines" / "Durée
+du droit au traitement"
+
+30.11.2022 01.01.2023
+
+renommé
+
+20.11.2024 01.01.2025
+
+renommé
+
+RO/AGS 2024132
+
+20.11.2024 01.01.2025
+
+modifié
+
+RO/AGS 2024132
+
+46
+
+Adoption
+
+modifié
+
+Source
+publication
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2022090
+RO/AGS 2020129
+RO/AGS 2022090
+RO/AGS 2020129
+RO/AGS 2022090
+RO/AGS 2020129
+RO/AGS 2022090
+RO/AGS 2020129
+RO/AGS 2022090
+RO/AGS 2020129
+RO/AGS 2022090
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2022090
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2022090
+
+405.30
+Elément
+
+Entrée en
+vigueur
+30.11.2022 01.01.2023
+
+Modification
+
+20.11.2024 01.01.2025
+
+renommé
+
+RO/AGS 2024132
+
+20.11.2024 01.01.2025
+
+modifié
+
+RO/AGS 2024132
+
+30.11.2022 01.01.2023
+
+renommé
+
+Art. 40 al. 1, Tableau, ""
+
+20.11.2024 01.01.2025
+
+renommé
+
+Art. 40 al. 1, Tableau,
+"" / "Durée du droit au
+traitement"
+Art. 40 al. 1bis
+
+20.11.2024 01.01.2025
+
+modifié
+
+RO/AGS 2022090
+RO/AGS 2024132
+RO/AGS 2024132
+
+20.11.2024 01.01.2025
+
+introduit
+
+Art. 40 al. 1ter
+
+20.11.2024 01.01.2025
+
+introduit
+
+Art. 40 al. 2
+
+20.11.2024 01.01.2025
+
+modifié
+
 Art. 41
-
-30.11.2022 01.01.2023
-
-renommé
-
-30.11.2022 01.01.2023
-
-renommé
-
-RO/AGS 2022090
-
-30.11.2022 01.01.2023
-
-renommé
-
-RO/AGS 2022090
 
 30.11.2022 01.01.2023
 
@@ -3394,11 +4231,6 @@ Art. 41 al. 3
 
 introduit
 
-RO/AGS 2022090
-RO/AGS 2022090
-RO/AGS 2022090
-RO/AGS 2022090
-
 30.11.2022 01.01.2023
 
 introduit
@@ -3421,44 +4253,11 @@ Art. 42
 
 titre modifié
 
-RO/AGS 2022090
-RO/AGS 2022090
-
-40
-
-Adoption
-
-modifié
-
-Source
-publication
-RO/AGS 2020129
-RO/AGS 2022090
-RO/AGS 2020129
-RO/AGS 2022090
-RO/AGS 2020129
-RO/AGS 2022090
-RO/AGS 2020129
-RO/AGS 2022090
-RO/AGS 2020129
-RO/AGS 2020129
-RO/AGS 2022090
-RO/AGS 2020129
-RO/AGS 2020129
-RO/AGS 2022090
-
-405.30
-Elément
-
-Adoption
-
-Modification
-
 Art. 42 al. 2
 
-Entrée en
-vigueur
 30.11.2022 01.01.2023
+
+modifié
 
 Art. 42a
 
@@ -3471,6 +4270,73 @@ Art. 42b
 30.11.2022 01.01.2023
 
 introduit
+
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+
+Art. 40 al. 1, Tableau,
+"Supérieures ou égales
+à 19 semaines et
+inférieures à 38
+semaines"
+Art. 40 al. 1, Tableau,
+"Supérieures ou égales
+à 19 semaines et
+inférieures à 38
+semaines"
+Art. 40 al. 1, Tableau,
+"Supérieures ou égales
+à 19 semaines et
+inférieures à 38
+semaines" / "Durée du
+droit au traitement"
+Art. 40 al. 1, Tableau, ""
+
+Adoption
+
+renommé
+
+Source
+publication
+RO/AGS 2022090
+
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2024132
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+
+47
+
+405.30
+Elément
+
+Adoption
+
+Modification
+
+Art. 42b
+
+Entrée en
+vigueur
+20.11.2024 01.01.2025
+
+Art. 42b al. 1
+
+20.11.2024 01.01.2025
+
+modifié
+
+Art. 42b al. 2
+
+20.11.2024 01.01.2025
+
+modifié
 
 Art. 45 al. 1
 
@@ -3511,7 +4377,7 @@ bis
 
 Art. 49 al. 1
 
-modifié
+titre modifié
 
 08.05.2024 01.09.2024
 
@@ -3615,11 +4481,25 @@ Art. 59 al. 1
 
 modifié
 
+Art. T1-1
+
+20.11.2024 01.01.2025
+
+introduit
+
+Art. T1-1 al. 1
+
+20.11.2024 01.01.2025
+
+modifié
+
+48
+
 Source
 publication
-RO/AGS 2022090
-RO/AGS 2022090
-RO/AGS 2022090
+RO/AGS 2024133
+RO/AGS 2024133
+RO/AGS 2024133
 RO/AGS 2020011
 RO/AGS 2020011
 RO/AGS 2020011
@@ -3643,5 +4523,9 @@ RO/AGS 2020011
 RO/AGS 2020011
 RO/AGS 2020011
 RO/AGS 2020129
+RO/AGS 2024132
+RO/AGS 2024133
 
-41
+405.30
+
+49
