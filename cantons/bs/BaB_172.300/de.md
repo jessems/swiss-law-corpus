@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 172.300"
 title: "Reglement für die Christoph Merian Stiftung"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20172.300/versions/4241/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20172.300/versions/6427/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5053"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BaB 172.300
 
 Reglement für die Christoph Merian Stiftung
 
-Vom 27. Juni 2017 (Stand 1. Oktober 2017)
+Vom 27. Juni 2017 (Stand 1. Januar 2025)
 
 Der Bürgerrat der Stadt Basel,
 
@@ -69,7 +69,7 @@ beschliesst:
 <sup>1</sup> Die Pflichten des Aufsichtsorgans beinhalten:
 
 - a) die jährliche Kontrolle der Rechenschaftsablage (Jahresbericht, von der Stiftungskommission genehmigte Jahresrechnung und Anhang sowie Revisionsstellenbericht);
-- b) die Genehmigung der Mittelentnahmen aus dem Landerwerbs- und Baufonds.
+- b) \* …
 
 ###### § 6 Massnahmen des Aufsichtsorgans
 
@@ -123,7 +123,7 @@ beschliesst:
 - h) genehmigt die Bestimmungen der Direktion über die Organisation und die Zuständigkeiten;
 - i) nimmt die in der Gemeindeordnung der Bürgergemeinde genannten Zuständigkeiten wahr;
 - j) bereitet die Geschäfte zuhanden des Bürgerrats und des Bürgergemeinderats vor;
-- k) unterbreitet dem Bürgerrat die Mittelentnahmen aus dem Landerwerbs- und Baufonds zur Genehmigung;
+- k) \* …
 - l) bringt dem Bürgerrat die von ihr aus den Mitteln der Ertragsverwendung beschlossenen Projekte zur Kenntnis.
 
 <sup>2</sup> Das Präsidium vertritt die Geschäfte der Stiftung im Bürgerrat.
@@ -229,11 +229,15 @@ KB 23.09.2017
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 27.06.2017 | 01.10.2017 | Erlass | Erstfassung | KB 23.09.2017 |
+| 24.09.2024 | 01.01.2025 | § 5 Abs. 1, lit. b) | aufgehoben | KB 28.09.2024 |
+| 24.09.2024 | 01.01.2025 | § 10 Abs. 1, lit. k) | aufgehoben | KB 28.09.2024 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.06.2017 | 01.10.2017 | Erstfassung | KB 23.09.2017 |
+| § 5 Abs. 1, lit. b) | 24.09.2024 | 01.01.2025 | aufgehoben | KB 28.09.2024 |
+| § 10 Abs. 1, lit. k) | 24.09.2024 | 01.01.2025 | aufgehoben | KB 28.09.2024 |
 
 [^1]: BaB 111.100.
