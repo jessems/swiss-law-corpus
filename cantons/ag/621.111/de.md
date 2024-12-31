@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "621.111"
 title: "Verordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/243921/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zum Bundesgesetz über die direkte Bundessteuer
-Vom 7. Dezember 1994 (Stand 1. Juli 2024)
+Vom 7. Dezember 1994 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Aargau,
 in Ausführung des Bundesgesetzes über die direkte Bundessteuer (DBG) vom
@@ -67,7 +67,8 @@ veranlagt.
 § 4
 Veranlagung der juristischen Personen
 1
-Die juristischen Personen, die Anlagefonds und die ausländischen Personengesamtheiten ohne juristische Persönlichkeit werden vom Kantonalen Steueramt veranlagt.
+Die juristischen Personen, die kollektiven Kapitalanlagen mit direktem Grundbesitz und die ausländischen Personengesamtheiten ohne juristische Persönlichkeit
+werden vom Kantonalen Steueramt veranlagt. *
 § 5
 Einspracheverfahren
 1
@@ -128,11 +129,7 @@ Die direkte Bundessteuer wird vom Kantonalen Steueramt bezogen.
 Steuerbezug
 1
 Die Steuern der natürlichen und juristischen Personen werden jährlich bezogen.
-§ 15
-Fälligkeit
-1
-Das Kantonale Steueramt gibt die allgemeinen Fälligkeits- und Zahlungstermine
-durch Publikation im Amtsblatt und in aargauischen Tageszeitungen bekannt.
+
 2)
 
 SAR 662.110
@@ -140,19 +137,23 @@ SAR 662.110
 3
 
 621.111
+§ 15
+Fälligkeit
+1
+Das Kantonale Steueramt gibt die allgemeinen Fälligkeits- und Zahlungstermine
+durch Publikation im Amtsblatt und auf der Website des Kantonalen Steueramts bekannt. *
 § 16
 Einzahlungsstellen
 1
 Kantonale Einzahlungsstellen sind sämtliche Poststellen.
-§ 17
-Vertretung in der Eidgenössischen Erlasskommission
-1
-Das Kantonale Steueramt bezeichnet den Vertreter oder die Vertreterin des
-Kantons in der Eidgenössischen Erlasskommission von Fall zu Fall.
+§ 17 *
+
+…
+
 § 18
 Kantonale Erlassbehörde
 1
-Für die Behandlung von Erlassgesuchen für Steuern bis zu der vom Eidgenössischen Finanzdepartement festgelegten Höhe ist das Kantonale Steueramt zuständig.
+Für die Behandlung von Erlassgesuchen ist das Kantonale Steueramt zuständig. *
 § 18a * Beschwerdeverfahren
 1
 Soweit das Bundesrecht keine abweichenden Vorschriften kennt, richtet sich der
@@ -180,7 +181,6 @@ Die freiwillige Sicherstellung hat in einer gemäss Art. 169 Abs. 2 DBG vorgeseh
 Haftungsverfügungen
 1
 Haftungsverfügungen sind von der für die Veranlagung zuständigen Behörde zu erlassen.
-
 3)
 
 4
@@ -194,9 +194,7 @@ Amtshilfe
 Alle Behörden, denen bekannt wird, dass Steuerpflichtige wegziehen oder dass eine Gefährdung der Forderung besteht, haben dies unverzüglich dem Kantonalen
 Steueramt anzuzeigen.
 2
-Die Fremdenpolizeiorgane haben vor Herausgabe der Ausweisschriften an Ausländer und Ausländerinnen festzustellen, ob die Bezahlung der direkten Bundessteuer
-erfolgt ist. Trifft dies nicht zu, so ist der Fall dem Kantonalen Steueramt zu melden,
-das für die Entrichtung der Abgabe vor Aushändigung der Schriften zu sorgen hat.
+…*
 
 7. Inventar und Siegelung
 § 23
@@ -261,6 +259,11 @@ Beschluss
 13.03.2024
 13.03.2024
 13.03.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
 
 Inkrafttreten
 01.01.1995
@@ -280,6 +283,11 @@ Inkrafttreten
 01.07.2024
 01.07.2024
 01.07.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 Erlass
@@ -299,6 +307,11 @@ Ingress
 § 9 Abs. 1
 § 20a
 § 26
+§ 4 Abs. 1
+§ 15 Abs. 1
+§ 17
+§ 18 Abs. 1
+§ 22 Abs. 2
 
 Änderung
 Erstfassung
@@ -317,6 +330,11 @@ geändert
 geändert
 geändert
 aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
 aufgehoben
 
 AGS Fundstelle
@@ -337,6 +355,11 @@ Bd. 14 S. 721
 2024/04-03
 2024/04-03
 2024/04-03
+2024/10-20
+2024/10-20
+2024/10-20
+2024/10-20
+2024/10-20
 
 7
 
@@ -349,6 +372,7 @@ Ingress
 Ingress
 § 2 Abs. 1, lit. c)
 § 2a
+§ 4 Abs. 1
 § 5 Abs. 2
 §6
 § 6 Abs. 1
@@ -356,9 +380,13 @@ Ingress
 § 7 Abs. 1
 § 9 Abs. 1
 § 9 Abs. 1
+§ 15 Abs. 1
+§ 17
+§ 18 Abs. 1
 § 18a
 § 20a
 § 20a
+§ 22 Abs. 2
 § 25 Abs. 1
 § 26
 
@@ -370,6 +398,7 @@ Beschluss
 13.03.2024
 27.06.2012
 28.06.2000
+20.11.2024
 27.06.2012
 27.06.2012
 27.06.2012
@@ -377,9 +406,13 @@ Beschluss
 27.06.2012
 27.06.2012
 13.03.2024
+20.11.2024
+20.11.2024
+20.11.2024
 12.11.2008
 18.11.1998
 13.03.2024
+20.11.2024
 23.06.2010
 13.03.2024
 
@@ -389,6 +422,7 @@ Inkrafttreten
 01.07.2024
 01.01.2013
 01.01.2001
+01.01.2025
 01.01.2013
 01.01.2013
 01.01.2013
@@ -396,9 +430,13 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.07.2024
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2009
 01.01.1999
 01.07.2024
+01.01.2025
 01.01.2011
 01.07.2024
 
@@ -409,14 +447,19 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 Titel geändert
 geändert
 totalrevidiert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+geändert
 eingefügt
 eingefügt
+aufgehoben
 aufgehoben
 geändert
 aufgehoben
@@ -427,6 +470,7 @@ Bd. 14 S. 721
 2024/04-03
 2012/5-09
 2000 S.157
+2024/10-20
 2012/5-09
 2012/5-09
 2012/5-09
@@ -434,8 +478,12 @@ Bd. 14 S. 721
 2012/5-09
 2012/5-09
 2024/04-03
+2024/10-20
+2024/10-20
+2024/10-20
 2008 S. 515
 1998 S. 315
 2024/04-03
+2024/10-20
 2010/5-12
 2024/04-03
