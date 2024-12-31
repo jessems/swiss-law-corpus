@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/914"
 title: "Verordnung des BAKOM vom 18. November 2020 über die Nutzung des Funkfrequenzspektrums (VVNF)"
 short: "VVNF"
 lang: "de"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20240601/de/xml/fedlex-data-admin-ch-eli-cc-2020-914-20240601-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2020-914-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAKOM<br>über die Nutzung des Funkfrequenzspektrums
 
 (VVNF)
 
-vom 18. November 2020 (Stand am 1. Juni 2024)
+vom 18. November 2020 (Stand am 1. Januar 2025)
 
 Das Bundesamt für Kommunikation (BAKOM),
 
@@ -142,7 +142,7 @@ Anhang 1
 
 # Frequenznutzungen, für die keine Konzession, keine vorgängige Meldung und kein Fähigkeitszeugnis nach Artikel 8 Absatz 2 Buchstaben a, b und d VNF erforderlich sind<sup>[^9]</sup>
 
-Fassung 6 vom 6. November 2023
+Fassung 7 vom 12. November 2024
 
 Anhang 2
 
@@ -154,7 +154,7 @@ Anhang 2
 |---|---|---|
 | HF-COM | 2 – 30 MHz | RIR0101-05 |
 | VHF-COM | 118 – 137 MHz | RIR0101-01/02/03/04 |
-| VHF-NAV °°VOR °°ILS LOC °°GP °°MARKER | 108 – 118 MHz 108 – 112 MHz 329 – 335 MHz 74,8 – 75,2 MHz | RIR0102-02/04 RIR0102-06 |
+| VHF-NAV VOR ILS LOC GP MARKER GBAS | 108 – 118 MHz 108 – 112 MHz 329 – 335 MHz 74,8 – 75,2 MHz 108 – 118 MHz | RIR0102-02 RIR0102-04 RIR0102-04 RIR0102-06 RIR0102-07 |
 | SAT NAV (GPS) | According to provider |  |
 | ADF | 300 – 527 kHz | RIR0102-01 |
 | DME Interrogator | 960 – 1215 MHz | RIR0102-03 |
@@ -276,5 +276,5 @@ Anhang 5
 [^6]: Fassung gemäss Ziff. I der V des BAKOM vom 18. April 2024, in Kraft seit 1. Juni 2024 (AS 2024 179).
 [^7]: Fassung gemäss Ziff. I der V des BAKOM vom 18. April 2024, in Kraft seit 1. Juni 2024 (AS 2024 179).
 [^8]: [AS 2007 1023, 7087; 2009 1089, 4231; 2011 5267; 2012 6573; 2015 2775, 4979; 2016 1685; 2017 3203, 7145; 2018 2689; 2019 989, 2573, 4247; 2020 1223, 3565]
-[^9]: Der Inhalt des Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/666 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis. Separatdrucke können gegen Bezahlung bezogen werden beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.admin.ch).
-[^10]: Der Text der Prüfungsvorschriften kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, oder unter www.bakom.admin.ch > Frequenzen und Antennen > Funkerprüfungen bezogen werden.
+[^9]: Der Inhalt des Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/695 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.admin.ch), gegen Bezahlung bezogen werden.
+[^10]: Der Text der Prüfungsvorschriften kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, oder unter: www.bakom.admin.ch > Frequenzen und Antennen > Funkerprüfungen bezogen werden.

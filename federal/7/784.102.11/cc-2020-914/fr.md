@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/914"
 title: "Ordonnance de l'OFCOM du 18 novembre 2020 sur l'utilisation du spectre des fréquences de radiocommunication (OOUS)"
 short: "OOUS"
 lang: "fr"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20240601/fr/xml/fedlex-data-admin-ch-eli-cc-2020-914-20240601-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-914-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFCOM <br>sur l’utilisation du spectre des fréquences <br>d
 
 (OOUS)
 
-du 18 novembre 2020 (État le 1<sup>er</sup> juin 2024)
+du 18 novembre 2020 (État le 1<sup>er</sup> janvier 2025)
 
 L’Office fédéral de la communication (OFCOM),
 
@@ -140,9 +140,9 @@ Annexe 1
 
 (art. 1, al. 1)
 
-# Utilisations de fréquences qui, en vertu de l’art. 8, al. 2, let. a, b et d, OUS, ne requièrent aucune concession, ni annonce préalable, ni certificat de capacité<sup>[^9]</sup>
+# Utilisations de fréquences qui, en vertu de l’art. 8, al. 2, let. a, b et d, OUS, ne requièrent aucune concession, ni annonce préalable, ni certificat de capacité[^9]
 
-Version 6 du 6 novembre 2023
+Version 7 du 12 novembre 2024
 
 Annexe 2
 
@@ -154,14 +154,14 @@ Annexe 2
 |---|---|---|
 | HF-COM | 2 – 30 MHz | RIR0101-05 |
 | VHF-COM | 118 – 137 MHz | RIR0101-01/02/03/04 |
-| VHF-NAV VOR ILS LOC GP MARKER | 108 – 118 MHz 108 – 112 MHz 329 – 335 MHz 74,8 – 75,2 MHz | RIR0102-02/04 RIR0102-06 |
+| VHF-NAV VOR ILS LOC GP MARKER GBAS | 108 – 118 MHz 108 – 112 MHz 329 – 335 MHz 74,8 – 75,2 MHz 108 – 118 MHz | RIR0102-02 RIR0102-04 RIR0102-04 RIR0102-06 RIR0102-07 |
 | SAT NAV (GPS) | According to provider |  |
 | ADF | 300 – 527 kHz | RIR0102-01 |
 | DME Interrogator | 960 – 1215 MHz | RIR0102-03 |
 | ATC Transponder | 1030 / 1090 MHz | RIR0103-05 |
 | Weather Radar | 9300 – 9500 MHz | RIR0102-08 |
 | Radio Altimeter | 4200 – 4400 MHz | RIR0102-09 |
-| Emergency Locating Transmitter | 406 / 121.5 / 243.0 MHz | RIR0104-01 |
+| Emergency Locator Transmitter | 406 / 121.5 / 243.0 MHz | RIR0104-01 |
 | Satcom | According to provider | Various |
 | TCAS | 1030 / 1090 MHz | RIR0103-05 |
 
@@ -276,5 +276,5 @@ Annexe 5
 [^6]: Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 18 avr. 2024, en vigueur depuis le 1er juin 2024 (RO 2024 179).
 [^7]: Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 18 avr. 2024, en vigueur depuis le 1er juin 2024 (RO 2024 179).
 [^8]: [RO 2007 1023, 7087; 2009 1089, 4231; 2011 5267; 2012 6573; 2015 2775, 4979; 2016 1685; 2017 3203, 7145; 2018 2689; 2019 989, 2573, 4247; 2020 1223, 3565]
-[^9]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/666 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi. Des tirés à part peuvent être obtenus contre paiement auprès de l’OFCL, Vente des publications fédérales, 3003 Berne (www.publicationsfederales.admin.ch).
+[^9]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/695 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi. Des tirés à part peuvent être obtenus contre paiement auprès de l’OFCL, Vente des publications fédérales, 3003 Berne (www.bundespublikationen.admin.ch).
 [^10]: Le texte des prescriptions d’examen peut être obtenu auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou à l’adresse Internet www.ofcom.admin.ch > Fréquences et antennes > Examens de radiocommunication.
