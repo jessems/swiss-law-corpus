@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NW"
 number: "741.32"
-title: "Verordnung zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich der Ergänzungsleistungen für das Jahr 2024"
+title: "Verordnung zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich der Ergänzungsleistungen für das Jahr 2025"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/235233/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250330/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13504"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 741.32
 Verordnung
 zur Begrenzung der anrechenbaren Pflegeheimkosten
-im Bereich der Ergänzungsleistungen für das Jahr 2024
-vom 5. Dezember 2023 (Stand 1. Januar 2024)
+im Bereich der Ergänzungsleistungen für das Jahr 2025
+vom 19. November 2024 (Stand 1. Januar 2025)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. der Kantonsverfassung, in Anwendung
@@ -40,6 +40,7 @@ SR 831.30
 1
 
 741.32
+
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -51,19 +52,20 @@ Element
 
 Fundstelle
 
-05.12.2023
+19.11.2024
 
-01.01.2024
+01.01.2025
 
 Erlass
 
 Erstfassung
 
-2024-003
+2025-004
 
 2
 
 741.32
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -77,12 +79,12 @@ Fundstelle
 
 Erlass
 
-05.12.2023
+19.11.2024
 
-01.01.2024
+01.01.2025
 
 Erstfassung
 
-2024-003
+2025-004
 
 3
