@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1950/471_491_479"
 title: "Loi fédérale du 21 décembre 1948 sur l'aviation (LA)"
 short: "LA"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20230901-fr-xml-12.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20250101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’aviation
 
 (LA)[^1] [^2]
 
-du 21 décembre 1948 (État le 1<sup>er</sup> septembre 2023)
+du 21 décembre 1948 (État le 1<sup>er</sup> janvier 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -93,11 +93,12 @@ Le Conseil fédéral peut conclure des accords internationaux:
 - b.[^15] sur la sécurité technique dans l’aviation (sécurité de l’aviation);
 - c. sur le service de la navigation aérienne;
 - c<sup>bis</sup>.[^16] sur la prévention des actes illicites dirigés contre l’aviation (sûreté de l’aviation);
-- d. sur l’échange de données aéronautiques.
+- d. sur l’échange de données aéronautiques;
+- e.[^17] sur la lutte et la réduction des effets nuisibles ou incommodants du transport aérien sur l’environnement.
 
 <sup>2</sup>
 
-Les accords sur la sécurité de l’aviation, sur le service de la navigation aérienne et sur la sûreté de l’aviation peuvent comprendre notamment:[^17]
+Les accords sur la sécurité de l’aviation, sur le service de la navigation aérienne et sur la sûreté de l’aviation peuvent comprendre notamment:[^18]
 
 - a. des dispositions sur la surveillance, qui peuvent être assorties de sanctions;
 - b. des dispositions sur la délégation de certains domaines ou de certaines compétences de surveillance à des organismes internationaux.
@@ -106,58 +107,58 @@ Les accords sur la sécurité de l’aviation, sur le service de la navigation a
 
 Les accords sur le service de la navigation aérienne peuvent:
 
-- a. comprendre des dispositions sur la responsabilité en cas de dommages résultant de la fourniture de services de navigation aérienne; ces dispositions peuvent déroger à la loi du 14 mars 1958 sur la responsabilité[^18];
+- a. comprendre des dispositions sur la responsabilité en cas de dommages résultant de la fourniture de services de navigation aérienne; ces dispositions peuvent déroger à la loi du 14 mars 1958 sur la responsabilité[^19];
 - b. prévoir que le service de la navigation aérienne peut couvrir des espaces transfrontaliers;
-- c.[^19] prévoir la délégation de la fourniture de services de navigation aérienne à d’autres prestataires de services de navigation aé-rienne; l’interdiction en matière de délégation visée à l’art. 40*b*, al. 4, doit être respectée.
+- c.[^20] prévoir la délégation de la fourniture de services de navigation aérienne à d’autres prestataires de services de navigation aé-rienne; l’interdiction en matière de délégation visée à l’art. 40*b*, al. 4, doit être respectée.
 
 <sup>4</sup> Si la Confédération est tenue, en vertu d’un accord sur le service de la navigation aérienne, de verser des indemnités pour un dommage qu’un prestataire suisse de services de navigation aérienne a causé d’une manière illicite, elle peut intenter une action récursoire contre celui-ci.
 
-##### 1b. Collaboration avec des autorités étrangères<sup>[^20]</sup>
+##### 1b. Collaboration avec des autorités étrangères<sup>[^21]</sup>
 
-###### Art. 3b[^21] [^22]
+###### Art. 3b[^22] [^23]
 
-L’OFAC peut conclure des accords de collaboration administrative et technique avec des autorités aéronautiques étrangères ou des organismes internationaux, notamment dans les domaines suivants:[^23]
+L’OFAC peut conclure des accords de collaboration administrative et technique avec des autorités aéronautiques étrangères ou des organismes internationaux, notamment dans les domaines suivants:[^24]
 
-- a. surveillance des entreprises de l’aviation[^24];
-- b. service de la navigation aérienne[^25];
+- a. surveillance des entreprises de l’aviation[^25];
+- b. service de la navigation aérienne[^26];
 - c. recherches et sauvetage;
-- d.[^26] surveillance de la production, de la navigabilité et de l’entretien des aéronefs;
-- e.[^27] délégation de certaines compétences de surveillance;
-- f.[^28] simulateurs et autres entraîneurs électroniques de vol;
-- g.[^29] formation, admission et surveillance du personnel aéronautique;
-- h.[^30] traitement des données aéronautiques, y compris leur échange.
+- d.[^27] surveillance de la production, de la navigabilité et de l’entretien des aéronefs;
+- e.[^28] délégation de certaines compétences de surveillance;
+- f.[^29] simulateurs et autres entraîneurs électroniques de vol;
+- g.[^30] formation, admission et surveillance du personnel aéronautique;
+- h.[^31] traitement des données aéronautiques, y compris leur échange.
 
 ##### 2. Délégation de la surveillance
 
-###### Art. 4[^31]
+###### Art. 4[^32]
 
-<sup>1</sup> L’OFAC peut déléguer certains domaines ou certaines compétences de surveillance aux directions des aérodromes et, moyennant leur accord, aux cantons, aux communes ou à des organisations et personnes appropriées.[^32]
+<sup>1</sup> L’OFAC peut déléguer certains domaines ou certaines compétences de surveillance aux directions des aérodromes et, moyennant leur accord, aux cantons, aux communes ou à des organisations et personnes appropriées.[^33]
 
 <sup>2</sup> Les gouvernements des cantons concernés sont entendus avant toute délégation aux autorités communales.
 
 ##### 3. …
 
-###### Art. 5[^33]
+###### Art. 5[^34]
 
 ##### 4. Recours
 
-###### Art. 6[^34]
+###### Art. 6[^35]
 
-<sup>1</sup> Les décisions fondées sur la présente loi et sur ses dispositions d’exécution sont sujettes à recours conformément aux dispositions générales de la procédure fédérale.[^35]
+<sup>1</sup> Les décisions fondées sur la présente loi et sur ses dispositions d’exécution sont sujettes à recours conformément aux dispositions générales de la procédure fédérale.[^36]
 
-<sup>2</sup> …[^36]
+<sup>2</sup> …[^37]
 
 ##### 5. Annexes à la Convention de Chicago et coopération européenne
 
-###### Art. 6a[^37]
+###### Art. 6a[^38]
 
-<sup>1</sup> Le Conseil fédéral peut exceptionnellement déclarer directement applicables certaines annexes, y compris les prescriptions techniques qui s’y rapportent, de la Convention du 7 décembre 1944 relative à l’aviation civile internationale[^38]; il peut prescrire, pour ces dispositions, un mode de publication particulier et décider que des annexes ou des parties d’annexes ne seront pas traduites.
+<sup>1</sup> Le Conseil fédéral peut exceptionnellement déclarer directement applicables certaines annexes, y compris les prescriptions techniques qui s’y rapportent, de la Convention du 7 décembre 1944 relative à l’aviation civile internationale[^39]; il peut prescrire, pour ces dispositions, un mode de publication particulier et décider que des annexes ou des parties d’annexes ne seront pas traduites.
 
 <sup>2</sup> Le Conseil fédéral peut également appliquer cette réglementation aux prescriptions techniques qui sont arrêtées dans le cadre de la coopération entre autorités aéronautiques européennes.
 
 ##### 6. émoluments
 
-###### Art. 6b[^39]
+###### Art. 6b[^40]
 
 <sup>1</sup> L’OFAC perçoit des émoluments pour ses décisions et ses prestations.
 
@@ -171,32 +172,32 @@ L’OFAC peut conclure des accords de collaboration administrative et technique 
 
 Dans l’intérêt de l’ordre et de la sécurité publics ou pour des raisons militaires, le Conseil fédéral peut interdire ou restreindre d’une façon temporaire ou permanente l’usage de l’espace aérien suisse ou le survol de certaines zones.
 
-##### 2. Obligation d’utiliser un aérodrome, atterrissages en campagne<sup>[^40]</sup>
+##### 2. Obligation d’utiliser un aérodrome, atterrissages en campagne<sup>[^41]</sup>
 
-###### Art. 8[^41]
+###### Art. 8[^42]
 
-<sup>1</sup> Les aéronefs ne peuvent décoller ou atterrir que sur des aérodromes.[^42]
+<sup>1</sup> Les aéronefs ne peuvent décoller ou atterrir que sur des aérodromes.[^43]
 
 <sup>2</sup>
 
 Le Conseil fédéral règle:
 
 - a. les conditions auxquelles les aéronefs sont autorisés à décoller ou à atterrir hors des aérodromes (atterrissage en campagne);
-- b. les constructions et les installations admises pour permettre ou faciliter l’atterrissage en campagne; le droit de l’aménagement du territoire et le droit de la construction doivent être respectés.[^43]
+- b. les constructions et les installations admises pour permettre ou faciliter l’atterrissage en campagne; le droit de l’aménagement du territoire et le droit de la construction doivent être respectés.[^44]
 
-<sup>3</sup> Des atterrissages en montagne en vue de la formation et de l’entraî­nement des pilotes et pour le transport de personnes à des fins touris­tiques ne peuvent avoir lieu que sur des places d’atterrissage désignées par le DETEC, avec l’accord du DDPS et des autorités cantonales compétentes.[^44]
+<sup>3</sup> Des atterrissages en montagne en vue de la formation et de l’entraî­nement des pilotes et pour le transport de personnes à des fins touris­tiques ne peuvent avoir lieu que sur des places d’atterrissage désignées par le DETEC, avec l’accord du DDPS et des autorités cantonales compétentes.[^45]
 
 <sup>4</sup> Le nombre de ces places d’atterrissage sera restreint et des zones de silence seront aménagées.
 
-<sup>5</sup> En dérogation à l’al. 3, l’OFAC peut, pour des raisons importantes et d’entente avec les autorités cantonales et communales compétentes, autoriser des exceptions de brève durée.[^45]
+<sup>5</sup> En dérogation à l’al. 3, l’OFAC peut, pour des raisons importantes et d’entente avec les autorités cantonales et communales compétentes, autoriser des exceptions de brève durée.[^46]
 
 <sup>6</sup> Le Conseil fédéral édicte des prescriptions spéciales sur les atterrissages en montagne destinés à parfaire la formation des personnes qui sont au service d’organisations suisses de sauvetage.
 
-<sup>7</sup> L’OFAC peut prescrire des espaces aériens ou des routes aériennes pour les atterrissages en montagne. Il consulte au préalable les gouvernements des cantons intéressés.[^46]
+<sup>7</sup> L’OFAC peut prescrire des espaces aériens ou des routes aériennes pour les atterrissages en montagne. Il consulte au préalable les gouvernements des cantons intéressés.[^47]
 
 ##### 2a. Structure de l’espace aérien
 
-###### Art. 8a[^47]
+###### Art. 8a[^48]
 
 <sup>1</sup> L’OFAC établit la structure de l’espace aérien.
 
@@ -218,17 +219,17 @@ L’OFAC peut fixer, d’entente avec la Direction générale des douanes, les p
 
 #### IIIa. Langue <br>utilisée en <br>radiotéléphonie
 
-###### Art. 10a<sup>[^48]</sup>
+###### Art. 10a<sup>[^49]</sup>
 
 <sup>1</sup> Les communications radiotéléphoniques avec le service de la navi-gation aérienne s’effectuent en principe en anglais dans l’espace aérien suisse.
 
-<sup>2</sup> Dans le cadre de vols à vue non commerciaux, les communications radiotéléphoniques avec le service de la navigation aérienne peuvent s’effectuer, en plus de l’anglais, dans la langue officielle de la Confédération parlée localement, sauf dans le cas de l’aéroport de Zurich.[^49]
+<sup>2</sup> Dans le cadre de vols à vue non commerciaux, les communications radiotéléphoniques avec le service de la navigation aérienne peuvent s’effectuer, en plus de l’anglais, dans la langue officielle de la Confédération parlée localement, sauf dans le cas de l’aéroport de Zurich.[^50]
 
-<sup>3</sup> Le Conseil fédéral règle les détails; il peut prévoir des exceptions supplémentaires à l’al. 1 si la sécurité de l’aviation le permet.[^50]
+<sup>3</sup> Le Conseil fédéral règle les détails; il peut prévoir des exceptions supplémentaires à l’al. 1 si la sécurité de l’aviation le permet.[^51]
 
 #### IV. Applicabilité des lois quant au lieu
 
-###### Art. 11[^51]
+###### Art. 11[^52]
 
 <sup>1</sup> L’espace aérien au-dessus de la Suisse est soumis au droit suisse.
 
@@ -238,13 +239,13 @@ L’OFAC peut fixer, d’entente avec la Direction générale des douanes, les p
 
 <sup>4</sup> Les dispositions des conventions internationales, les règles reconnues du droit international et les dispositions de la présente loi sur l’applicabilité des dispositions pénales quant au lieu, sont réservées dans tous les cas.
 
-### Chapitre II: Usage de l’espace aérien et mesures de sûreté[^52]
+### Chapitre II: Usage de l’espace aérien et mesures de sûreté[^53]
 
 #### I. Utilisation abusive d’aéronefs
 
-###### Art. 11a[^53]
+###### Art. 11a[^54]
 
-<sup>1</sup> Toute utilisation de l’espace aérien suisse qui est incompatible avec les objectifs de la Convention du 7 décembre 1944 relative à l’aviation civile internationale[^54] est interdite.
+<sup>1</sup> Toute utilisation de l’espace aérien suisse qui est incompatible avec les objectifs de la Convention du 7 décembre 1944 relative à l’aviation civile internationale[^55] est interdite.
 
 <sup>2</sup>
 
@@ -257,7 +258,7 @@ Cette disposition s’applique aussi par analogie à l’utilisation à l’étr
 
 ##### 1. Compétence
 
-###### Art. 12[^55]
+###### Art. 12[^56]
 
 <sup>1</sup> Le Conseil fédéral édicte des prescriptions de police, notamment pour garantir la sécurité de l’aviation, pour prévenir des attentats, pour combattre le bruit, la pollution de l’air et d’autres atteintes nuisibles ou incommodantes causées par l’exploitation d’aéronefs.
 
@@ -273,7 +274,7 @@ Le Conseil fédéral peut faire dépendre d’une autorisation de l’OFAC en pa
 
 ##### 3. Interdictions
 
-###### Art. 14[^56]
+###### Art. 14[^57]
 
 <sup>1</sup> Les vols supersoniques sont interdits dans l’espace aérien suisse.
 
@@ -283,9 +284,9 @@ Le Conseil fédéral peut faire dépendre d’une autorisation de l’OFAC en pa
 
 ##### 4. Mesures spéciales
 
-###### Art. 15[^57]
+###### Art. 15[^58]
 
-Des mesures spéciales de police, en particulier pour garantir la sécurité de l’aviation[^58] et combattre le bruit des avions, sont prises par l’OFAC au moment où il accorde une autorisation ou par une décision particulière.
+Des mesures spéciales de police, en particulier pour garantir la sécurité de l’aviation[^59] et combattre le bruit des avions, sont prises par l’OFAC au moment où il accorde une autorisation ou par une décision particulière.
 
 ##### 5. Inspection
 
@@ -295,13 +296,13 @@ Les organes de surveillance ont en tout temps le droit d’inspecter les aérone
 
 ##### 6. Atterrissages forcés
 
-###### Art. 17[^59]
+###### Art. 17[^60]
 
 <sup>1</sup> Si un aéronef en détresse doit atterrir hors d’un aérodrome autorisé, le commandant demandera, après l’atterrissage, les instructions de l’autorité de police aérienne par l’entremise des autorités locales.
 
 <sup>2</sup> Jusqu’à l’arrivée de ces instructions, l’aéronef, ses occupants et son contenu, restent sous la surveillance des autorités locales.
 
-#### III. Obligation d’atterrir<sup>[^60]</sup>
+#### III. Obligation d’atterrir<sup>[^61]</sup>
 
 ###### Art. 18
 
@@ -311,7 +312,7 @@ Les organes de surveillance ont en tout temps le droit d’inspecter les aérone
 
 #### IV. Vols à l’étranger
 
-###### Art. 19[^61]
+###### Art. 19[^62]
 
 <sup>1</sup> L’OFAC peut restreindre ou interdire des vols d’aéronefs suisses à l’étranger lorsque la sécurité de l’exploitation l’exige; cette disposition s’applique aux vols effectués par des aéronefs étrangers dont l’exploitant a son siège principal ou sa résidence permanente en Suisse.
 
@@ -319,35 +320,35 @@ Les organes de surveillance ont en tout temps le droit d’inspecter les aérone
 
 #### V. Formation de personnel navigant étranger et entretien d’appareils étrangers
 
-###### Art. 19a[^62]
+###### Art. 19a[^63]
 
 L’OFAC peut, avec l’accord des directions compétentes du Département fédéral des affaires étrangères, interdire la formation de personnel navigant étranger ainsi que l’entretien et la remise en état d’appareils volants étrangers, lorsque des considérations impérieuses de politique étrangère l’exigent.
 
 #### VI. Système de comptes rendus d’événements particuliers
 
-###### Art. 20[^63]
+###### Art. 20[^64]
 
-<sup>1</sup> Afin d’améliorer la sécurité de l’aviation, le Conseil fédéral instaure un système de comptes rendus d’événements particuliers. L’art. 23, al. 1, s’applique aux accidents d’aviation et incidents graves.[^64]
+<sup>1</sup> Afin d’améliorer la sécurité de l’aviation, le Conseil fédéral instaure un système de comptes rendus d’événements particuliers. L’art. 23, al. 1, s’applique aux accidents d’aviation et incidents graves.[^65]
 
-<sup>2</sup> Le Conseil fédéral établit le système de comptes rendus en s’inspirant du droit de l’Union européenne.[^65]
+<sup>2</sup> Le Conseil fédéral établit le système de comptes rendus en s’inspirant du droit de l’Union européenne.[^66]
 
 <sup>3</sup> Le Conseil fédéral peut prévoir de renoncer à l’ouverture d’une procédure pénale à l’encontre des auteurs des comptes rendus.
 
 #### VII. Police aérienne
 
-##### 1. Compétences et attributions[^66]
+##### 1. Compétences et attributions[^67]
 
 ###### Art. 21
 
 <sup>1</sup> L’exercice de la police aérienne ressortit aux organes désignés par le Conseil fédéral.
 
-<sup>1bis</sup> …[^67]
+<sup>1bis</sup> …[^68]
 
 <sup>2</sup> Sont réservées les attributions générales de police de la Confédération et des cantons sur les aérodromes et sur les autres parcelles du territoire mises au service de l’aviation.
 
 ##### 2. Gardes de sûreté dans l’aviation
 
-###### Art. 21a[^68]
+###### Art. 21a[^69]
 
 <sup>1</sup> Des gardes de sûreté peuvent être affectés à bord des aéronefs suisses utilisés dans le trafic aérien commercial international et sur les aérodromes étrangers afin de prévenir des actes illicites de nature à compromettre la sûreté à bord.
 
@@ -361,7 +362,7 @@ Peuvent être employées les personnes suivantes formées à cet effet par l’O
 - d. des membres de fedpol;
 - e. des membres de la police des transports.
 
-<sup>3</sup> Les gardes de sûreté à bord d’aéronefs peuvent, si leur mandat l’exige et dans la mesure où les intérêts à protéger le justifient, faire usage de la contrainte et de mesures policières. La loi du 20 mars 2008 sur l’usage de la contrainte[^69] est applicable.
+<sup>3</sup> Les gardes de sûreté à bord d’aéronefs peuvent, si leur mandat l’exige et dans la mesure où les intérêts à protéger le justifient, faire usage de la contrainte et de mesures policières. La loi du 20 mars 2008 sur l’usage de la contrainte[^70] est applicable.
 
 <sup>4</sup> En cas de recours à du personnel cantonal ou communal, la Confédération acquitte les frais correspondants.
 
@@ -369,29 +370,29 @@ Peuvent être employées les personnes suivantes formées à cet effet par l’O
 
 ##### a. But
 
-###### Art. 21b[^70]
+###### Art. 21b[^71]
 
 Fedpol traite dans un système d’information les données nécessaires en vue d’établir les analyses des risques et des menaces et de planifier les affectations des gardes de sûreté.
 
 ##### b. Catégories de données
 
-###### Art. 21c[^71]
+###### Art. 21c[^72]
 
 <sup>1</sup>
 
 Les données suivantes relatives à des événements liés à la sûreté et aux individus potentiellement dangereux impliqués dans ces événements sont traitées dans le système d’information:
 
 - a. données personnelles concernant l’identité et les coordonnées publiquement accessibles, notamment les données provenant des réseaux sociaux;
-- b.[^72] données personnelles nécessaires pour évaluer la menace pesant sur le trafic aérien commercial international, y compris les données sensibles, comme des informations sur l’état de santé, les condamnations ou les procédures pénales ou administratives en cours et sur l’appartenance à des groupes criminels ou terroristes;
+- b.[^73] données personnelles nécessaires pour évaluer la menace pesant sur le trafic aérien commercial international, y compris les données sensibles, comme des informations sur l’état de santé, les condamnations ou les procédures pénales ou administratives en cours et sur l’appartenance à des groupes criminels ou terroristes;
 - c. enregistrements visuels ou sonores.
 
-<sup>1bis</sup> Fedpol est habilité à faire du profilage, y compris du profilage à risque élevé, au sens de la loi fédérale du 25 septembre 2020 sur la protection des données[^73] pour évaluer la menace que représentent les personnes visées à l’al. 1.[^74]
+<sup>1bis</sup> Fedpol est habilité à faire du profilage, y compris du profilage à risque élevé, au sens de la loi fédérale du 25 septembre 2020 sur la protection des données[^74] pour évaluer la menace que représentent les personnes visées à l’al. 1.[^75]
 
 <sup>2</sup> De plus, les données personnelles concernant l’identité des gardes de sûreté susceptibles d’être affectés sont traitées dans le système d’information.
 
 ##### c. Droits d’accès et communication de données
 
-###### Art. 21d[^75]
+###### Art. 21d[^76]
 
 <sup>1</sup>
 
@@ -411,17 +412,17 @@ Les données contenues dans le système d’information peuvent être communiqu�
 
 ##### d. Destruction des données
 
-###### Art. 21e[^76]
+###### Art. 21e[^77]
 
 <sup>1</sup> Fedpol détruit les données d’individus potentiellement dangereux au plus tard cinq ans après que la menace pour la sûreté de l’aviation émanant de la personne en question a disparu.
 
 <sup>2</sup> Il détruit les données des gardes de sûreté au plus tard deux ans après leur dernière affectation.
 
-<sup>3</sup> Avant leur destruction, les données sont proposées aux Archives fédérales conformément à l’art. 6 de la loi fédérale du 26 juin 1998 sur l’archivage[^77].
+<sup>3</sup> Avant leur destruction, les données sont proposées aux Archives fédérales conformément à l’art. 6 de la loi fédérale du 26 juin 1998 sur l’archivage[^78].
 
 ##### 4. Listes de passagers
 
-###### Art. 21f[^78]
+###### Art. 21f[^79]
 
 <sup>1</sup>
 
@@ -440,7 +441,7 @@ Afin de prévenir ou de poursuivre des crimes ou des délits, les entreprises de
 
 #### VIII. Accidents d’aviation et incidents graves
 
-##### 1. Service de sauvetage et d’enlèvement des aéronefs<sup>[^79]</sup>
+##### 1. Service de sauvetage et d’enlèvement des aéronefs<sup>[^80]</sup>
 
 ###### Art. 22
 
@@ -448,9 +449,9 @@ L’OFAC peut arrêter des prescriptions sur l’organisation du service de sauv
 
 ##### 2. Premières mesures
 
-###### Art. 23[^80]
+###### Art. 23[^81]
 
-<sup>1</sup> Les membres du personnel aéronautique, les organes de la police aérienne et les autorités locales qui sont impliquées dans un accident ou un incident grave doivent l’annoncer immédiatement au DETEC ou au DDPS selon qu’il concerne l’aviation civile ou l’aviation militaire.[^81]
+<sup>1</sup> Les membres du personnel aéronautique, les organes de la police aérienne et les autorités locales qui sont impliquées dans un accident ou un incident grave doivent l’annoncer immédiatement au DETEC ou au DDPS selon qu’il concerne l’aviation civile ou l’aviation militaire.[^82]
 
 <sup>2</sup> Les autorités locales veillent à ce que, sauf les mesures nécessaires de sauvetage, aucun changement de nature à entraver l’enquête ne soit apporté sur les lieux de l’accident.
 
@@ -458,27 +459,27 @@ L’OFAC peut arrêter des prescriptions sur l’organisation du service de sauv
 
 ##### a. Généralités
 
-###### Art. 24[^82]
+###### Art. 24[^83]
 
 <sup>1</sup> Une enquête est ouverte pour élucider les circonstances, le déroulement et les causes de tout accident d’aviation ou incident grave.
 
 <sup>2</sup> L’enquête vise à prévenir les accidents analogues. Elle n’a pas pour but d’établir une faute ou une responsabilité.
 
-##### b. Commission d’enquête pour l’aviation civile[^83]
+##### b. Commission d’enquête pour l’aviation civile[^84]
 
-###### Art. 25[^84]
+###### Art. 25[^85]
 
-<sup>1</sup> Le Conseil fédéral institue une commission extraparlementaire au sens des art. 57*a* à 57*g* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^85] pour mener les enquêtes concernant l’aviation civile.[^86]
+<sup>1</sup> Le Conseil fédéral institue une commission extraparlementaire au sens des art. 57*a* à 57*g* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^86] pour mener les enquêtes concernant l’aviation civile.[^87]
 
 <sup>2</sup> La commission se compose de trois à cinq experts indépendants.
 
 <sup>3</sup> Elle est indépendante des autorités administratives et dispose de son propre secrétariat. Elle est rattachée administrativement au DETEC.
 
-<sup>4</sup> Le Conseil fédéral règle l’organisation de la commission. Il peut regrouper cet organe avec la commission visée à l’art. 15*a* de la loi fédérale du 20 décembre 1957 sur les chemins de fer[^87].
+<sup>4</sup> Le Conseil fédéral règle l’organisation de la commission. Il peut regrouper cet organe avec la commission visée à l’art. 15*a* de la loi fédérale du 20 décembre 1957 sur les chemins de fer[^88].
 
 ##### c. Procédure
 
-###### Art. 26[^88]
+###### Art. 26[^89]
 
 <sup>1</sup> La commission établit un rapport pour chaque enquête. Ce rapport ne constitue pas une décision et ne peut faire l’objet d’un recours.
 
@@ -494,7 +495,7 @@ Afin d’élucider les faits, le secrétariat peut ordonner les mesures suivante
 - f. exploitation des données recueillies par des appareils d’enregistrement;
 - g. réalisation d’expertises.
 
-<sup>3</sup> S’il porte atteinte à des droits ou à des obligations, le secrétariat rend une décision. Sous réserve de dispositions contraires de la présente loi, la loi fédérale du 20 décembre 1968 sur la procédure administrative[^89] est applicable.
+<sup>3</sup> S’il porte atteinte à des droits ou à des obligations, le secrétariat rend une décision. Sous réserve de dispositions contraires de la présente loi, la loi fédérale du 20 décembre 1968 sur la procédure administrative[^90] est applicable.
 
 <sup>4</sup> Les décisions rendues par le secrétariat dans le cadre de l’enquête peuvent faire l’objet d’une opposition devant la commission dans les dix jours.
 
@@ -504,9 +505,9 @@ Afin d’élucider les faits, le secrétariat peut ordonner les mesures suivante
 
 ##### d. Frais
 
-###### Art. 26a[^90]
+###### Art. 26a[^91]
 
-<sup>1</sup> Lorsqu’une autre autorité constate dans une décision exécutoire qu’une personne a causé l’événement intentionnellement ou par négligence grave, la commission peut mettre une partie des frais de l’enquête à la charge de cette personne. Le Conseil fédéral règle le calcul des frais en question. Il tient compte à cet égard de la gravité de la faute.[^91]
+<sup>1</sup> Lorsqu’une autre autorité constate dans une décision exécutoire qu’une personne a causé l’événement intentionnellement ou par négligence grave, la commission peut mettre une partie des frais de l’enquête à la charge de cette personne. Le Conseil fédéral règle le calcul des frais en question. Il tient compte à cet égard de la gravité de la faute.[^92]
 
 <sup>2</sup> Les frais d’enlèvement sont à la charge de l’exploitant de l’aéronef, même lorsque l’enlèvement a été ordonné pour les besoins de l’enquête.
 
@@ -514,7 +515,7 @@ Afin d’élucider les faits, le secrétariat peut ordonner les mesures suivante
 
 ##### e. Service <br>d’enquête pour l’aviation <br>militaire
 
-###### Art. 26b[^92]
+###### Art. 26b[^93]
 
 <sup>1</sup> Un service de la MAA est chargé de mener les enquêtes concernant l’aviation militaire.
 
@@ -522,7 +523,7 @@ Afin d’élucider les faits, le secrétariat peut ordonner les mesures suivante
 
 <sup>3</sup> Le Conseil fédéral règle l’organisation du service, les modalités de la procédure et les mesures de contrainte.
 
-###### Art. 26c[^93]
+###### Art. 26c[^94]
 
 #### IX. Transports aériens commerciaux
 
@@ -530,7 +531,7 @@ Afin d’élucider les faits, le secrétariat peut ordonner les mesures suivante
 
 ##### a. Autorisation d’exploitation
 
-###### Art. 27[^94]
+###### Art. 27[^95]
 
 <sup>1</sup> Les entreprises sises en Suisse qui transportent des personnes ou des marchandises par aéronef à des fins commerciales doivent être titulaires d’une autorisation d’exploitation de l’OFAC. Le Conseil fédéral décide dans quelle mesure ces entreprises doivent appartenir à des Suisses et être contrôlées par des Suisses.
 
@@ -538,23 +539,23 @@ Afin d’élucider les faits, le secrétariat peut ordonner les mesures suivante
 
 L’autorisation est délivrée si, pour le genre d’exploitation prévu, l’entreprise remplit les conditions suivantes:
 
-- a.[^95] disposer des aéronefs nécessaires, inscrits dans le registre matricule suisse, ainsi que des droits d’usage nécessaires sur l’aérodrome prévu comme base pour l’exploitation des vols;
+- a.[^96] disposer des aéronefs nécessaires, inscrits dans le registre matricule suisse, ainsi que des droits d’usage nécessaires sur l’aérodrome prévu comme base pour l’exploitation des vols;
 - b. disposer des qualifications professionnelles et d’une organisation garantissant la sécurité et une exploitation aussi écologique que possible des aéronefs;
 - c. avoir la capacité économique nécessaire et présenter une gestion financière et une comptabilité fiables;
 - d. être suffisamment assurée;
 - e. utiliser des aéronefs conformes aux normes techniques actuelles ainsi qu’aux normes internationales minimales convenues en matière de protection contre le bruit et d’émission de substances nocives.
 
-<sup>3</sup> L’autorisation peut être modifiée ou annulée.[^96]
+<sup>3</sup> L’autorisation peut être modifiée ou annulée.[^97]
 
 <sup>4</sup> Le Conseil fédéral fixe le genre d’exploitation et les conditions qui y sont rattachées. Dans les cas dûment motivés, il peut prévoir des dérogations aux conditions énumérées à l’al. 2, let. a.
 
 ##### b. Concession de routes
 
-###### Art. 28[^97]
+###### Art. 28[^98]
 
 <sup>1</sup> Les entreprises sises en Suisse qui transportent régulièrement des personnes ou des marchandises sur des lignes aériennes doivent être titulaires d’une concession de routes. La concession est octroyée uniquement aux entreprises déjà titulaires de l’autorisation d’exploitation prévue à l’art. 27.
 
-<sup>2</sup> Avant d’accorder une concession, l’OFAC examine notamment si les vols sont d’intérêt public et tient compte de la desserte des aéroports nationaux.[^98]
+<sup>2</sup> Avant d’accorder une concession, l’OFAC examine notamment si les vols sont d’intérêt public et tient compte de la desserte des aéroports nationaux.[^99]
 
 <sup>3</sup> La concession peut être délivrée pour l’exploitation d’une ou de plusieurs lignes. Sa durée de validité est limitée. La concession peut être renouvelée, modifiée ou annulée.
 
@@ -568,11 +569,11 @@ L’autorisation est délivrée si, pour le genre d’exploitation prévu, l’e
 
 ##### a. Autorisation d’exploitation
 
-###### Art. 29[^99]
+###### Art. 29[^100]
 
 <sup>1</sup> Les entreprises sises à l’étranger qui transportent des personnes ou des marchandises par aéronef à des fins commerciales doivent être titulaires d’une autorisation de l’OFAC, à moins que des traités internationaux n’en disposent autrement.
 
-<sup>1bis</sup> L’OFAC peut déléguer à l’exploitant de l’aérodrome, moyennant son accord, la compétence de délivrer certaines autorisations en cas d’urgence.[^100]
+<sup>1bis</sup> L’OFAC peut déléguer à l’exploitant de l’aérodrome, moyennant son accord, la compétence de délivrer certaines autorisations en cas d’urgence.[^101]
 
 <sup>2</sup>
 
@@ -584,17 +585,17 @@ L’autorisation est délivrée aux conditions suivantes:
 
 <sup>3</sup> L’autorisation peut être refusée si l’État concerné n’autorise pas les entreprises suisses à transporter à des conditions équivalentes des personnes ou des marchandises à des fins commerciales.
 
-<sup>4</sup> L’autorisation peut être modifiée ou annulée.[^101]
+<sup>4</sup> L’autorisation peut être modifiée ou annulée.[^102]
 
 ##### b. Concession de routes
 
-###### Art. 30[^102]
+###### Art. 30[^103]
 
 <sup>1</sup> Les entreprises sises à l’étranger qui transportent régulièrement des personnes ou des marchandises sur des lignes aériennes doivent être titulaires d’une concession de routes. La concession est octroyée uniquement aux entreprises déjà titulaires de l’autorisation d’exploitation prévue à l’art. 29.
 
 <sup>2</sup> L’OFAC octroie la concession si les conditions fixées dans les traités internationaux sont remplies.
 
-<sup>3</sup> Le Conseil fédéral fixe les conditions qui permettent au DETEC[^103] d’octroyer des droits de trafic à des entreprises étrangères en cas d’absence de réglementation internationale. Lors de l’octroi de ces droits, il convient notamment de veiller à ce que la réciprocité soit garantie.
+<sup>3</sup> Le Conseil fédéral fixe les conditions qui permettent au DETEC[^104] d’octroyer des droits de trafic à des entreprises étrangères en cas d’absence de réglementation internationale. Lors de l’octroi de ces droits, il convient notamment de veiller à ce que la réciprocité soit garantie.
 
 <sup>4</sup> Pour la conclusion d’accords bilatéraux et multilatéraux, la Confédération veille à l’emploi de «multiple désignations».
 
@@ -602,19 +603,19 @@ L’autorisation est délivrée aux conditions suivantes:
 
 ##### a. Délimitation du trafic de lignes
 
-###### Art. 31[^104]
+###### Art. 31[^105]
 
 Le Conseil fédéral délimite le trafic de lignes par rapport au trafic commercial restant.
 
 ##### b. Cabotage
 
-###### Art. 32[^105]
+###### Art. 32[^106]
 
 Le transport commercial de personnes ou de marchandises entre deux points du territoire suisse est en principe réservé aux entreprises suisses à moins que les traités internationaux n’en disposent autrement.
 
 ##### 4. écoles
 
-###### Art. 33[^106]
+###### Art. 33[^107]
 
 <sup>1</sup> Les entreprises qui instruisent le personnel aéronautique doivent être titulaires d’une autorisation délivrée par l’OFAC.
 
@@ -622,9 +623,9 @@ Le transport commercial de personnes ou de marchandises entre deux points du ter
 
 <sup>3</sup> Le Conseil fédéral règle les modalités et la procédure d’octroi des autorisations.
 
-###### Art. 34[^107]
+###### Art. 34[^108]
 
-###### Art. 35[^108]
+###### Art. 35[^109]
 
 ### Chapitre III: L’infrastructure
 
@@ -632,7 +633,7 @@ Le transport commercial de personnes ou de marchandises entre deux points du ter
 
 ##### 1. Compétence, hydro-aérodromes
 
-###### Art. 36[^109]
+###### Art. 36[^110]
 
 <sup>1</sup> Le Conseil fédéral arrête les prescriptions de détail sur la construction et l’exploitation des aérodromes.
 
@@ -642,7 +643,7 @@ Le transport commercial de personnes ou de marchandises entre deux points du ter
 
 ##### a. Concession d’exploitation
 
-###### Art. 36a[^110]
+###### Art. 36a[^111]
 
 <sup>1</sup> Une concession est requise pour l’exploitation de tout aérodrome ouvert à l’aviation publique (aéroport). Cette concession est octroyée par le DETEC.
 
@@ -654,7 +655,7 @@ Le transport commercial de personnes ou de marchandises entre deux points du ter
 
 ##### b. Autorisation d’exploitation
 
-###### Art. 36b[^111]
+###### Art. 36b[^112]
 
 <sup>1</sup> Pour l’exploitation des autres aérodromes (champs d’aviation), une autorisation d’exploitation est requise. Cette dernière est délivrée par l’OFAC.
 
@@ -662,7 +663,7 @@ Le transport commercial de personnes ou de marchandises entre deux points du ter
 
 ##### c. Règlement d’exploitation
 
-###### Art. 36c[^112]
+###### Art. 36c[^113]
 
 <sup>1</sup> L’exploitant doit édicter un règlement d’exploitation.
 
@@ -679,23 +680,23 @@ Le règlement d’exploitation fixe les modalités concrètes de l’exploitatio
 
 ##### d. Modifications importantes du règlement d’exploitation
 
-###### Art. 36d[^113]
+###### Art. 36d[^114]
 
-<sup>1</sup> L’OFAC transmet aux cantons concernés les demandes de modification du règlement d’exploitation qui ont des répercussions importantes sur l’exposition des riverains au bruit et invite ces cantons à se prononcer dans les trois mois. Si la situation le justifie, il peut exceptionnellement raccourcir ou prolonger ce délai.[^114]
+<sup>1</sup> L’OFAC transmet aux cantons concernés les demandes de modification du règlement d’exploitation qui ont des répercussions importantes sur l’exposition des riverains au bruit et invite ces cantons à se prononcer dans les trois mois. Si la situation le justifie, il peut exceptionnellement raccourcir ou prolonger ce délai.[^115]
 
 <sup>2</sup> La demande doit être publiée dans les organes officiels des cantons et des communes concernés et mise à l’enquête pendant 30 jours.
 
-<sup>3</sup> La procédure d’élimination des divergences au sein de l’administration fédérale est régie par l’art. 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^115].
+<sup>3</sup> La procédure d’élimination des divergences au sein de l’administration fédérale est régie par l’art. 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^116].
 
-<sup>4</sup> Quiconque a qualité de partie en vertu de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^116] peut faire opposition auprès de l’OFAC pendant le délai de mise à l’enquête. Toute personne qui n’a pas fait opposition est exclue de la suite de la procédure.
+<sup>4</sup> Quiconque a qualité de partie en vertu de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^117] peut faire opposition auprès de l’OFAC pendant le délai de mise à l’enquête. Toute personne qui n’a pas fait opposition est exclue de la suite de la procédure.
 
 <sup>5</sup> Les communes font valoir leurs droits par voie d’opposition.
 
 ##### 2a. Indemnité en raison de nuisances sonores excessives dues à l’exploitation des aéroports
 
-###### Art. 36e[^117]
+###### Art. 36e[^118]
 
-<sup>1</sup> Les demandes d’indemnisation à l’encontre de l’exploitant de l’aéroport en raison de nuisances sonores excessives qui doivent être tolérées en vertu d’un règlement d’exploitation approuvé sont évaluées conformément à la loi fédérale du 20 juin 1930 sur l’expropriation (LEx)[^118]. Les art. 27 à 44 LEx ne sont pas applicables.
+<sup>1</sup> Les demandes d’indemnisation à l’encontre de l’exploitant de l’aéroport en raison de nuisances sonores excessives qui doivent être tolérées en vertu d’un règlement d’exploitation approuvé sont évaluées conformément à la loi fédérale du 20 juin 1930 sur l’expropriation (LEx)[^119]. Les art. 27 à 44 LEx ne sont pas applicables.
 
 <sup>2</sup> Les demandes d’indemnisation doivent être adressées au président de la commission d’estimation compétente. La participation préalable à la procédure d’approbation du règlement d’exploitation n’est pas requise.
 
@@ -705,11 +706,11 @@ Le règlement d’exploitation fixe les modalités concrètes de l’exploitatio
 
 ##### a. Principe
 
-###### Art. 37[^119]
+###### Art. 37[^120]
 
 <sup>1</sup> Les constructions et installations servant exclusivement ou principalement à l’exploitation d’un aérodrome (installations d’aérodrome) ne peuvent être mises en place ou modifiées que si les plans du projet ont été approuvés par l’autorité compétente. Sont également considérés comme installations d’aérodrome les chantiers et les installations nécessaires à la desserte des chantiers en rapport avec l’aménagement et l’exploitation d’un aérodrome.
 
-<sup>1bis</sup> Le Conseil fédéral peut fixer les conditions permettant de soustraire des projets de construction d’importance mineure à l’obligation de faire approuver les plans.[^120]
+<sup>1bis</sup> Le Conseil fédéral peut fixer les conditions permettant de soustraire des projets de construction d’importance mineure à l’obligation de faire approuver les plans.[^121]
 
 <sup>2</sup>
 
@@ -722,25 +723,25 @@ L’autorité chargée de l’approbation des plans est:
 
 <sup>4</sup> Aucune autorisation ni aucun plan relevant du droit cantonal ne sont requis. Le droit cantonal est pris en compte dans la mesure où il n’entrave pas de manière disproportionnée la construction et l’exploitation de l’aérodrome.
 
-<sup>5</sup> En règle générale, l’approbation des plans des projets ayant des effets considérables sur l’aménagement du territoire et sur l’environnement présuppose qu’un plan sectoriel conforme à la loi du 22 juin 1979 sur l’aménagement du territoire[^121] ait été établi.
+<sup>5</sup> En règle générale, l’approbation des plans des projets ayant des effets considérables sur l’aménagement du territoire et sur l’environnement présuppose qu’un plan sectoriel conforme à la loi du 22 juin 1979 sur l’aménagement du territoire[^122] ait été établi.
 
 ##### b. Droit applicable
 
-###### Art. 37a[^122]
+###### Art. 37a[^123]
 
-<sup>1</sup> La procédure d’approbation des plans est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^123], pour autant que la présente loi n’en dispose pas autrement.
+<sup>1</sup> La procédure d’approbation des plans est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^124], pour autant que la présente loi n’en dispose pas autrement.
 
-<sup>2</sup> Si une expropriation en faveur d’un aéroport est nécessaire, la LEx[^124] s’applique au surplus.
+<sup>2</sup> Si une expropriation en faveur d’un aéroport est nécessaire, la LEx[^125] s’applique au surplus.
 
 ##### c. Procédure ordinaire; ouverture
 
-###### Art. 37b[^125]
+###### Art. 37b[^126]
 
 La demande d’approbation des plans doit être adressée avec les documents requis à l’autorité compétente. Cette dernière vérifie si le dossier est complet et, au besoin, le fait compléter.
 
 ##### d. Piquetage
 
-###### Art. 37c[^126]
+###### Art. 37c[^127]
 
 <sup>1</sup> Avant la mise à l’enquête de la demande, l’entreprise requérante doit marquer sur le terrain par un piquetage, et pour les bâtiments par des gabarits, les modifications requises par l’ouvrage projeté.
 
@@ -748,39 +749,39 @@ La demande d’approbation des plans doit être adressée avec les documents req
 
 <sup>3</sup> Les objections émises contre le piquetage ou la pose de gabarits doivent être adressées sans retard à l’autorité chargée de l’approbation des plans, mais au plus tard à l’expiration du délai de mise à l’enquête.
 
-##### e. Invitation à se prononcer, publication et mise à l’enquête<sup>[^127]</sup>
+##### e. Invitation à se prononcer, publication et mise à l’enquête<sup>[^128]</sup>
 
-###### Art. 37d[^128]
+###### Art. 37d[^129]
 
-<sup>1</sup> L’autorité chargée d’approuver les plans transmet la demande aux cantons concernés et les invite à se prononcer dans les trois mois. Si la situation le justifie, elle peut exceptionnellement raccourcir ou prolonger ce délai.[^129]
+<sup>1</sup> L’autorité chargée d’approuver les plans transmet la demande aux cantons concernés et les invite à se prononcer dans les trois mois. Si la situation le justifie, elle peut exceptionnellement raccourcir ou prolonger ce délai.[^130]
 
 <sup>2</sup> La demande doit être publiée dans les organes officiels des cantons et des communes concernés et mise à l’enquête pendant 30 jours.
 
-<sup>3</sup> …[^130]
+<sup>3</sup> …[^131]
 
 ##### f. …
 
-###### Art. 37e[^131]
+###### Art. 37e[^132]
 
 ##### g. Opposition
 
-###### Art. 37f[^132]
+###### Art. 37f[^133]
 
-<sup>1</sup> Quiconque a qualité de partie en vertu de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^133] peut faire opposition auprès de l’autorité chargée de l’approbation des plans pendant le délai de mise à l’enquête.[^134] Toute personne qui n’a pas fait opposition est exclue de la suite de la procédure.
+<sup>1</sup> Quiconque a qualité de partie en vertu de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^134] peut faire opposition auprès de l’autorité chargée de l’approbation des plans pendant le délai de mise à l’enquête.[^135] Toute personne qui n’a pas fait opposition est exclue de la suite de la procédure.
 
-<sup>2</sup> Quiconque a qualité de partie pour les installations d’aéroport en vertu de la LEx[^135] peut faire valoir toutes les demandes visées à l’art. 33 LEx pendant le délai de mise à l’enquête.[^136]
+<sup>2</sup> Quiconque a qualité de partie pour les installations d’aéroport en vertu de la LEx[^136] peut faire valoir toutes les demandes visées à l’art. 33 LEx pendant le délai de mise à l’enquête.[^137]
 
 <sup>3</sup> Les communes font valoir leurs droits par voie d’opposition.
 
 ##### h. Élimination des divergences au sein de l’administration fédérale
 
-###### Art. 37g[^137]
+###### Art. 37g[^138]
 
-La procédure d’élimination des divergences au sein de l’administration fédérale est régie par l’art. 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^138].
+La procédure d’élimination des divergences au sein de l’administration fédérale est régie par l’art. 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^139].
 
 ##### 4. Décision d’approbation des plans; durée de validité
 
-###### Art. 37h[^139]
+###### Art. 37h[^140]
 
 <sup>1</sup> Lorsqu’il approuve les plans de l’installation d’aéroport, le DETEC statue également sur les oppositions en matière d’expropriation.
 
@@ -790,7 +791,7 @@ La procédure d’élimination des divergences au sein de l’administration fé
 
 ##### 5. Procédure simplifiée
 
-###### Art. 37i[^140]
+###### Art. 37i[^141]
 
 <sup>1</sup>
 
@@ -806,19 +807,19 @@ La procédure simplifiée d’approbation des plans d’installations d’aérod
 
 <sup>4</sup> Au surplus, la procédure ordinaire est applicable. En cas de doute, cette dernière est appliquée.
 
-##### 6. Procédures de conciliation et d’estimation; envoi en possession anticipé<sup>[^141]</sup>
+##### 6. Procédures de conciliation et d’estimation; envoi en possession anticipé<sup>[^142]</sup>
 
-###### Art. 37k[^142]
+###### Art. 37k[^143]
 
-<sup>1</sup> Après clôture de la procédure d’approbation des plans pour les installations d’aéroport, des procédures de conciliation et d’estimation sont ouvertes, au besoin, devant la commission fédérale d’estimation (commission d’estimation), conformément à la LEx[^143].[^144]
+<sup>1</sup> Après clôture de la procédure d’approbation des plans pour les installations d’aéroport, des procédures de conciliation et d’estimation sont ouvertes, au besoin, devant la commission fédérale d’estimation (commission d’estimation), conformément à la LEx[^144].[^145]
 
-<sup>2</sup> …[^145]
+<sup>2</sup> …[^146]
 
 <sup>3</sup> Le président de la commission d’estimation peut autoriser l’envoi en possession anticipé lorsque l’approbation des plans est exécutoire. L’expropriant est présumé subir un préjudice sérieux s’il ne bénéficie pas de l’entrée en possession anticipée. Au surplus, l’art. 76 LEx est applicable.
 
 ##### 7. Remembrement; compétence
 
-###### Art. 37l[^146]
+###### Art. 37l[^147]
 
 <sup>1</sup> Si les droits réels nécessaires à la réalisation d’un projet concernant une installation d’aéroport peuvent être obtenus par un remembrement mais que le canton n’y procède pas de son propre chef, le DETEC lui demande de l’ordonner dans un délai fixé par lui en vertu du droit cantonal. Si ce délai n’est pas respecté, la procédure ordinaire, qui comprend l’expropriation, est appliquée.
 
@@ -840,7 +841,7 @@ Les mesures suivantes peuvent être prises lors de la procédure de remembrement
 
 ##### 8. Installations annexes
 
-###### Art. 37m[^147]
+###### Art. 37m[^148]
 
 <sup>1</sup> La mise en place et la modification de constructions ou d’installations ne servant pas exclusivement ou principalement à l’exploitation de l’installation d’aérodrome (installations annexes) sont régies par le droit cantonal.
 
@@ -856,7 +857,7 @@ Les mesures suivantes peuvent être prises lors de la procédure de remembrement
 
 ##### a. Détermination
 
-###### Art. 37n[^148]
+###### Art. 37n[^149]
 
 <sup>1</sup> En vue d’assurer la libre disposition des terrains nécessaires à des installations d’aéroport, l’OFAC peut, d’office ou sur requête de l’exploitant de l’aérodrome, du canton ou de la commune déterminer des zones réservées dont le périmètre est bien délimité. Les services fédéraux, les cantons et les communes, ainsi que les propriétaires fonciers concernés doivent être consultés. La consultation des communes et des propriétaires fonciers incombe aux cantons.
 
@@ -864,13 +865,13 @@ Les mesures suivantes peuvent être prises lors de la procédure de remembrement
 
 ##### b. Effet
 
-###### Art. 37o[^149]
+###### Art. 37o[^150]
 
 Dans les zones réservées, les constructions ne peuvent être transformées d’une manière contraire à l’affectation de la zone. Font exception à cette règle les mesures destinées à assurer l’entretien ou à prévenir des dangers ou des effets dommageables. Exceptionnellement, des mesures supplémentaires peuvent être autorisées si le propriétaire renonce à toute indemnisation future pour la plus-value qui en résulte.
 
 ##### c. Suppression
 
-###### Art. 37p[^150]
+###### Art. 37p[^151]
 
 <sup>1</sup> La décision définissant une zone réservée est caduque dès l’entrée en force de la décision fixant les alignements, mais au plus tard après cinq ans; ce délai peut être prolongé de trois ans au plus. La caducité d’une zone réservée n’empêche pas la création d’une nouvelle zone couvrant en tout ou en partie le périmètre de l’ancienne.
 
@@ -882,7 +883,7 @@ Dans les zones réservées, les constructions ne peuvent être transformées d�
 
 ##### a. Détermination
 
-###### Art. 37q[^151]
+###### Art. 37q[^152]
 
 <sup>1</sup> L’OFAC peut déterminer des alignements en vue d’assurer la libre disposition des terrains nécessaires à des installations d’aéroports existantes ou futures. Les autorités fédérales, les cantons et les communes, ainsi que les propriétaires fonciers concernés doivent être consultés. La consultation des communes et des propriétaires fonciers incombe aux cantons. Les alignements doivent satisfaire aux exigences de l’exécution finale prévisible de ces travaux et tenir compte des impératifs de l’aménagement du territoire et de la protection de l’environnement. Ils peuvent être limités en hauteur.
 
@@ -892,35 +893,35 @@ Dans les zones réservées, les constructions ne peuvent être transformées d�
 
 ##### b. Effets
 
-###### Art. 37r[^152]
+###### Art. 37r[^153]
 
 À l’intérieur des alignements, toute transformation d’une construction et toute autre mesure contraire au but de l’alignement sont interdites. Font exception à cette règle les mesures destinées à assurer l’entretien ou à prévenir des dangers ou des effets dommageables. Exceptionnellement, des mesures supplémentaires peuvent être autorisées si le propriétaire renonce à toute indemnisation future pour la plus-value qui en résulte.
 
 ##### c. Suppression
 
-###### Art. 37s[^153]
+###### Art. 37s[^154]
 
 <sup>1</sup> L’OFAC supprime, d’office ou sur requête de l’exploitant de l’aéroport, du canton ou de la commune, les alignements devenus sans objet.
 
 <sup>2</sup> Les décisions portant sur la suppression des alignements sont publiées dans les communes concernées, avec indication du délai de recours.
 
-<sup>3</sup> Les dispositions relatives à l’enrichissement illégitime s’appliquent par analogie si une indemnité a été versée. En cas de transfert de propriété, c’est le nouveau propriétaire qui est tenu à restitution. Les litiges sont tranchés par la commission d’estimation. …[^154]
+<sup>3</sup> Les dispositions relatives à l’enrichissement illégitime s’appliquent par analogie si une indemnité a été versée. En cas de transfert de propriété, c’est le nouveau propriétaire qui est tenu à restitution. Les litiges sont tranchés par la commission d’estimation. …[^155]
 
 ##### C. Actes préparatoires
 
-###### Art. 37t[^155]
+###### Art. 37t[^156]
 
-À l’intérieur des alignements et des zones réservées dont l’emplacement a déjà été défini ou est en cours de définition, des actes préparatoires peuvent être entrepris. L’art. 15 LEx[^156] s’applique par analogie.
+À l’intérieur des alignements et des zones réservées dont l’emplacement a déjà été défini ou est en cours de définition, des actes préparatoires peuvent être entrepris. L’art. 15 LEx[^157] s’applique par analogie.
 
-##### 9a. Maintien des aéroports nationaux dans leur état<sup>[^157]</sup>
+##### 9a. Maintien des aéroports nationaux dans leur état<sup>[^158]</sup>
 
-###### Art. 37u[^158]
+###### Art. 37u[^159]
 
 <sup>1</sup> L’utilisation des aéroports nationaux comme plaque tournante du trafic aérien international et comme partie du système global des transports relève d’un intérêt national.
 
 <sup>2</sup> Le maintien des aéroports nationaux de Zurich et Genève en leur état actuel, est, de par la fonction qui leur est attribuée dans le cadre des plans sectoriels de la Confédération, garanti. Les organes chargés d’édicter le droit et les organes chargés de son application prennent en considération, dans toute la mesure nécessaire, la garantie des droits acquis, notamment dans le cadre des prescriptions sur la protection des marais et des sites marécageux et de leur exécution.
 
-##### 10.<sup>[^159]</sup> Droit d’usage
+##### 10.<sup>[^160]</sup> Droit d’usage
 
 ###### Art. 38
 
@@ -930,17 +931,17 @@ Dans la mesure où les intérêts militaires le permettent, les aérodromes qui 
 
 - a. les autres conditions relatives à la co-utilisation;
 - b. les dispositions régissant l’aviation civile qui, pour des motifs liés à la sécurité de l’aviation, sont également applicables à ces aérodromes ainsi que l’intensité d’utilisation à partir de laquelle ces dispositions s’appliquent;
-- c. les compétences.[^160]
+- c. les compétences.[^161]
 
-<sup>2</sup> Les aéronefs au service de l’armée, de l’Office fédéral de la douane et de la sécurité des frontières et de la police peuvent user gratuitement des aérodromes civils subventionnés par la Confédération s’il n’en résulte pas de perturbations pour l’aviation civile.[^161]
+<sup>2</sup> Les aéronefs au service de l’armée, de l’Office fédéral de la douane et de la sécurité des frontières et de la police peuvent user gratuitement des aérodromes civils subventionnés par la Confédération s’il n’en résulte pas de perturbations pour l’aviation civile.[^162]
 
 <sup>3</sup> Les arrangements spéciaux réglant l’usage des droits statués aux al. 1 et 2 sont réservés.
 
-##### 11.<sup>[^162]</sup> Redevances aéroportuaires
+##### 11.<sup>[^163]</sup> Redevances aéroportuaires
 
-###### Art. 39[^163]
+###### Art. 39[^164]
 
-<sup>1</sup> L’exploitant de l’aéroport peut percevoir des redevances pour l’utilisation des installations aéroportuaires servant à assurer les vols, y compris pour les contrôles de sûreté spécifiques à l’exploitation des aéronefs, et pour l’accès à ces installations.[^164]
+<sup>1</sup> L’exploitant de l’aéroport peut percevoir des redevances pour l’utilisation des installations aéroportuaires servant à assurer les vols, y compris pour les contrôles de sûreté spécifiques à l’exploitation des aéronefs, et pour l’accès à ces installations.[^165]
 
 <sup>2</sup> Il statue par voie de décision lorsque le calcul des redevances est contesté.
 
@@ -948,22 +949,22 @@ Dans la mesure où les intérêts militaires le permettent, les aérodromes qui 
 
 Les catégories de redevances sont notamment les suivantes:
 
-- [tab] a. redevances passagers;
-- [tab] b. redevances de sûreté;
-- [tab] c. redevances d’atterrissage;
-- [tab] d. redevances de stationnement;
-- [tab] e. redevances liées au bruit et à l’émission de substances nocives;
-- [tab] f. redevances d’utilisation des infrastructures centralisées;
-- [tab] g. redevances d’accès aux installations aéroportuaires.
+- a. redevances passagers;
+- b. redevances de sûreté;
+- c. redevances d’atterrissage;
+- d. redevances de stationnement;
+- e. redevances liées au bruit et à l’émission de substances nocives;
+- f. redevances d’utilisation des infrastructures centralisées;
+- g. redevances d’accès aux installations aéroportuaires.
 
 <sup>4</sup>
 
 L’exploitant de l’aéroport fixe le montant des redevances en sefondant notamment sur les critères suivants:
 
-- [tab] a. masse maximale au décollage de l’aéronef;
-- [tab] b. nombre de passagers;
-- [tab] c. émission de bruit;
-- [tab] d. émission de substances nocives.
+- a. masse maximale au décollage de l’aéronef;
+- b. nombre de passagers;
+- c. émission de bruit;
+- d. émission de substances nocives.
 
 <sup>5</sup> Le produit des redevances ne doit pas excéder les frais attestés et une rémunération raisonnable du capital investi.
 
@@ -975,7 +976,7 @@ L’exploitant de l’aéroport fixe le montant des redevances en sefondant nota
 
 ##### 12. Coordination des créneaux horaires
 
-###### Art. 39a[^165]
+###### Art. 39a[^166]
 
 <sup>1</sup> Le Conseil fédéral règle la coordination des créneaux horaires sur les aéroports. Il se fonde à cet effet sur les prescriptions internationales qui sont contraignantes pour la Suisse.
 
@@ -985,25 +986,25 @@ L’exploitant de l’aéroport fixe le montant des redevances en sefondant nota
 
 ##### 1. Généralités
 
-###### Art. 40[^166]
+###### Art. 40[^167]
 
-<sup>1</sup> Le Conseil fédéral règle les services civil et militaire de la navigation aérienne.[^167]
+<sup>1</sup> Le Conseil fédéral règle les services civil et militaire de la navigation aérienne.[^168]
 
 <sup>2</sup> Le territoire sur lequel s’étend le service de la navigation aérienne ne se limite pas aux frontières nationales.
 
 ##### 1a. Données aéronautiques
 
-###### Art. 40a[^168]
+###### Art. 40a[^169]
 
 <sup>1</sup> Le Conseil fédéral règle l’élaboration, la mise à disposition, la gestion, la transmission et la diffusion des données aéronautiques nécessaires pour mettre à disposition des informations aéronautiques et pour fournir des services de navigation aérienne.
 
 <sup>2</sup> Il veille à la mise en place et à l’exploitation d’une interface nationale d’enregistrement de toutes les données aéronautiques visées à l’al. 1. Il peut déléguer cette tâche à une personne morale de droit privé. Celle-ci est soumise à la surveillance de l’OFAC.
 
-<sup>3</sup> et <sup>4</sup>…[^169]
+<sup>3</sup> et <sup>4</sup>…[^170]
 
 ##### 2. Délégation des services de navigation aérienne à une société
 
-###### Art. 40a<sup>bis</sup>[^170]
+###### Art. 40a<sup>bis</sup>[^171]
 
 <sup>1</sup> Le Conseil fédéral peut confier le service civil et le service militaire de la navigation aérienne, en tout ou en partie, à une société anonyme (société).
 
@@ -1018,11 +1019,11 @@ La société doit remplir les conditions suivantes:
 
 <sup>3</sup> Elle doit coordonner les services civil et militaire de la navigation aérienne.
 
-<sup>4</sup> Le service civil de la navigation aérienne est placé sous la surveillance de l’OFAC. Le service militaire de la navigation aérienne est placé sous la surveillance de la MAA.[^171]
+<sup>4</sup> Le service civil de la navigation aérienne est placé sous la surveillance de l’OFAC. Le service militaire de la navigation aérienne est placé sous la surveillance de la MAA.[^172]
 
 ##### 3. Collaboration avec d’autres entreprises
 
-###### Art. 40b[^172]
+###### Art. 40b[^173]
 
 <sup>1</sup>
 
@@ -1042,7 +1043,7 @@ La société peut, avec l’autorisation de l’OFAC:
 
 ##### 3a. Délégation de la fourniture de services locaux de navigation aérienne
 
-###### Art. 40b<sup>bis</sup>[^173]
+###### Art. 40b<sup>bis</sup>[^174]
 
 <sup>1</sup> Le Conseil fédéral peut déléguer la fourniture de services locaux de navigation aérienne à l’exploitant d’un aérodrome.
 
@@ -1052,7 +1053,7 @@ La société peut, avec l’autorisation de l’OFAC:
 
 ##### 4. Définition des objectifs stratégiques de la société et rapport
 
-###### Art. 40c[^174]
+###### Art. 40c[^175]
 
 <sup>1</sup> Le Conseil fédéral fixe pour quatre ans les objectifs stratégiques de la société.
 
@@ -1060,7 +1061,7 @@ La société peut, avec l’autorisation de l’OFAC:
 
 ##### 5. Dotation en capital de la société
 
-###### Art. 40d[^175]
+###### Art. 40d[^176]
 
 <sup>1</sup> La Confédération veille à ce que la société soit dotée d’un capital suffisant. Si la société réalise un bénéfice, elle peut l’utiliser pour constituer des réserves destinées à financer des investissements ou à couvrir des pertes.
 
@@ -1072,7 +1073,7 @@ La société peut, avec l’autorisation de l’OFAC:
 
 ##### 6. Exemption d’impôt de la société
 
-###### Art. 40e[^176]
+###### Art. 40e[^177]
 
 La société est exemptée de toute imposition fédérale, cantonale et communale, sous réserve des impôts fédéraux suivants:
 
@@ -1081,7 +1082,7 @@ La société est exemptée de toute imposition fédérale, cantonale et communal
 
 ##### 7. Installations de navigation aérienne
 
-###### Art. 40f[^177]
+###### Art. 40f[^178]
 
 <sup>1</sup> Une installation de navigation aérienne ne peut être construite ou modifiée notablement que si les plans du projet ont été approuvés par l’OFAC.
 
@@ -1091,7 +1092,7 @@ La société est exemptée de toute imposition fédérale, cantonale et communal
 
 ##### 8. Usage de la propriété de tiers
 
-###### Art. 40g[^178]
+###### Art. 40g[^179]
 
 La Confédération et la société ont le droit d’user de la propriété publique ou privée pour y placer des installations de navigation aérienne.
 
@@ -1099,7 +1100,7 @@ La Confédération et la société ont le droit d’user de la propriété publi
 
 ##### 1. Principes
 
-###### Art. 41[^179]
+###### Art. 41[^180]
 
 <sup>1</sup> La mise en place ou la modification d’obstacles à la navigation aérienne est soumise à autorisation de l’OFAC. Celui-ci délivre l’autorisation si les mesures de sécurité requises sont prises.
 
@@ -1111,13 +1112,13 @@ La Confédération et la société ont le droit d’user de la propriété publi
 
 ##### 2. Levé
 
-###### Art. 41a[^180]
+###### Art. 41a[^181]
 
 Le levé d’obstacles à la navigation aérienne ainsi que la transmission des données de levé à l’interface nationale d’enregistrement des données relèvent de la responsabilité des propriétaires d’obstacles à la navigation aérienne. Le Conseil fédéral peut prévoir des exceptions dans les cas où les exigences en matière de qualité des données peuvent être remplies sans levé.
 
 ##### 3. Expropriation
 
-###### Art. 41b[^181]
+###### Art. 41b[^182]
 
 La législation fédérale sur l’expropriation est applicable à la suppression totale ou partielle d’obstacles à la navigation aérienne.
 
@@ -1125,7 +1126,7 @@ La législation fédérale sur l’expropriation est applicable à la suppressio
 
 ##### a. En général
 
-###### Art. 42[^182]
+###### Art. 42[^183]
 
 <sup>1</sup> Le Conseil fédéral peut prescrire que des bâtiments ou autres obstacles ne peuvent être élevés dans un rayon déterminé autour d’aéroports ou d’installations de navigation aérienne ou à une distance déterminée de routes aériennes que s’ils ne compromettent pas la sécurité de l’aviation (zones de sécurité).
 
@@ -1134,7 +1135,7 @@ La législation fédérale sur l’expropriation est applicable à la suppressio
 Dans les zones de sécurité, il peut:
 
 - a. restreindre l’utilisation de l’espace aérien par des engins balistiques;
-- b. restreindre les activités qui peuvent avoir un effet aveuglant ou éblouissant.[^183]
+- b. restreindre les activités qui peuvent avoir un effet aveuglant ou éblouissant.[^184]
 
 <sup>2</sup> Il peut prescrire que des zones de sécurité doivent être établies sur le territoire suisse pour des aéroports, des installations de navigation aérienne ou des routes aériennes sis à l’étranger.
 
@@ -1144,40 +1145,40 @@ Dans les zones de sécurité, il peut:
 
 ##### b. Procédure
 
-###### Art. 43[^184]
+###### Art. 43[^185]
 
-<sup>1</sup> Le plan des zones de sécurité est déposé dans les communes par l’exploitant de l’aéroport s’il est établi en faveur d’un aéroport sis en Suisse et par l’OFAC dans le cas d’un aéroport sis à l’étranger, d’une installation de navigation aérienne ou d’une route aérienne; il est mis à l’enquête publique et le délai d’opposition est de 30 jours. À compter du dépôt, aucune décision touchant un bien-fonds soumis à restriction qui serait en opposition avec le plan ne doit plus être prise sans l’autorisation du déposant.[^185]
+<sup>1</sup> Le plan des zones de sécurité est déposé dans les communes par l’exploitant de l’aéroport s’il est établi en faveur d’un aéroport sis en Suisse et par l’OFAC dans le cas d’un aéroport sis à l’étranger, d’une installation de navigation aérienne ou d’une route aérienne; il est mis à l’enquête publique et le délai d’opposition est de 30 jours. À compter du dépôt, aucune décision touchant un bien-fonds soumis à restriction qui serait en opposition avec le plan ne doit plus être prise sans l’autorisation du déposant.[^186]
 
 <sup>2</sup> S’il est formé opposition et qu’aucune entente ne soit possible, l’autorité cantonale compétente transmet l’opposition à l’OFAC.
 
-<sup>3</sup> Le DETEC statue sur les oppositions et approuve le plan des zones de sécurité soumis par l’exploitant de l’aéroport ou par l’OFAC.[^186]
+<sup>3</sup> Le DETEC statue sur les oppositions et approuve le plan des zones de sécurité soumis par l’exploitant de l’aéroport ou par l’OFAC.[^187]
 
-<sup>4</sup> Après avoir été approuvé, le plan des zones de sécurité acquiert force obligatoire par sa publication dans la feuille officielle cantonale.[^187]
+<sup>4</sup> Après avoir été approuvé, le plan des zones de sécurité acquiert force obligatoire par sa publication dans la feuille officielle cantonale.[^188]
 
 ##### c. Indemnités
 
-###### Art. 44[^188] [^189]
+###### Art. 44[^189] [^190]
 
-<sup>1</sup> La restriction de la propriété foncière prévue par le plan des zones de sécurité donne droit à une indemnité si elle équivaut dans ses effets à une expropriation.[^190]
+<sup>1</sup> La restriction de la propriété foncière prévue par le plan des zones de sécurité donne droit à une indemnité si elle équivaut dans ses effets à une expropriation.[^191]
 
-<sup>2</sup> La naissance du droit et le calcul de l’indemnité sont déterminés par les conditions existant lors de la publication du plan dans la feuille officielle cantonale.[^191]
+<sup>2</sup> La naissance du droit et le calcul de l’indemnité sont déterminés par les conditions existant lors de la publication du plan dans la feuille officielle cantonale.[^192]
 
 <sup>3</sup>
 
 L’intéressé doit faire valoir ses prétentions dans les cinq ans qui suivent la publication du plan:
 
 - a. auprès de l’exploitant de l’aéroport, lorsque le plan est établi en faveur d’un aéroport sis en Suisse;
-- b. auprès de l’OFAC, lorsque le plan est établi en faveur d’un aéroport sis à l’étranger, d’une installation de navigation aérienne ou d’une route aérienne.[^192]
+- b. auprès de l’OFAC, lorsque le plan est établi en faveur d’un aéroport sis à l’étranger, d’une installation de navigation aérienne ou d’une route aérienne.[^193]
 
-<sup>4</sup> Lorsque l’existence ou l’étendue des prétentions sont contestées, la procédure est régie par la LEx[^193].[^194]
+<sup>4</sup> Lorsque l’existence ou l’étendue des prétentions sont contestées, la procédure est régie par la LEx[^194].[^195]
 
 ##### d. …
 
-###### Art. 44a[^195]
+###### Art. 44a[^196]
 
 ##### e. Aérodromes privés
 
-###### Art. 44b[^196] [^197]
+###### Art. 44b[^197] [^198]
 
 <sup>1</sup> Les art. 42 à 44 et 47 ne s’appliquent pas aux aérodromes ne servant pas au trafic public.
 
@@ -1189,7 +1190,7 @@ L’intéressé doit faire valoir ses prétentions dans les cinq ans qui suivent
 
 ##### 1. Exploitant d’aérodrome
 
-###### Art. 45[^198]
+###### Art. 45[^199]
 
 <sup>1</sup> L’exploitant d’un aérodrome supporte les frais de création, d’exploitation et d’entretien de l’aérodrome.
 
@@ -1198,17 +1199,17 @@ L’intéressé doit faire valoir ses prétentions dans les cinq ans qui suivent
 Sont en outre à sa charge:
 
 - a. les frais de suppressions ou d’adaptation des obstacles à la navigation aérienne qui entravent l’utilisation d’un aérodrome sis en Suisse;
-- b. les indemnités dues selon l’art. 44, al. 1, lorsque l’aérodrome est situé en Suisse.[^199]
+- b. les indemnités dues selon l’art. 44, al. 1, lorsque l’aérodrome est situé en Suisse.[^200]
 
-<sup>3</sup> …[^200]
+<sup>3</sup> …[^201]
 
 ##### 2. …
 
-###### Art. 46[^201]
+###### Art. 46[^202]
 
 ##### 3. Tiers
 
-###### Art. 47[^202]
+###### Art. 47[^203]
 
 <sup>1</sup> Si des tiers construisent subséquemment des installations, ils supportent seuls les dépenses auxquelles ils doivent consentir pour adapter ces installations aux nécessités de la sécurité de l’aviation.
 
@@ -1216,7 +1217,7 @@ Sont en outre à sa charge:
 
 ##### 4. Confédération
 
-###### Art. 48[^203]
+###### Art. 48[^204]
 
 <sup>1</sup>
 
@@ -1229,7 +1230,7 @@ La Confédération supporte les dépenses suivantes:
 
 #### VI. Coût du service de la navigation aérienne
 
-###### Art. 49[^204]
+###### Art. 49[^205]
 
 <sup>1</sup>
 
@@ -1237,7 +1238,8 @@ Les prestataires de services de navigation aérienne perçoivent des redevances 
 
 - a. le contrôle en route;
 - b. le contrôle des approches et des départs sur les aérodromes.
-- [tab] <sup>2</sup> Le produit des redevances ne doit pas excéder les frais attestés et une rémunération raisonnable du capital investi.
+
+<sup>2</sup> Le produit des redevances ne doit pas excéder les frais attestés et une rémunération raisonnable du capital investi.
 
 <sup>3</sup> Le Conseil fédéral peut classer les aérodromes par catégorie. Il fixe, pour chaque catégorie d’aérodrome, les principes déterminant l’établissement des redevances d’approche et de départ et définit les moyens supplémentaires nécessaires pour couvrir les frais du contrôle des approches et des départs. Il tient compte à cet égard des possibilités de financement offertes par les cantons ou les communes aéroportuaires ou par des organismes privés.
 
@@ -1255,7 +1257,7 @@ Le Conseil fédéral détermine:
 - b. les frais du service de la navigation aérienne supportés par la Confédération;
 - c. les conditions auxquelles l’exploitant d’un aérodrome est autorisé à établir et à percevoir des redevances de navigation aérienne sans fournir directement de services de navigation aérienne.
 
-###### Art. 50[^205]
+###### Art. 50[^206]
 
 ## Titre deuxième: Aéronefs et personnel aéronautique
 
@@ -1263,7 +1265,7 @@ Le Conseil fédéral détermine:
 
 #### I. Classement
 
-###### Art. 51[^206]
+###### Art. 51[^207]
 
 <sup>1</sup> Le Conseil fédéral arrête les prescriptions sur le classement des aéronefs par catégorie.
 
@@ -1280,7 +1282,7 @@ Il définit en particulier:
 
 ##### 1. En général
 
-###### Art. 52[^207]
+###### Art. 52[^208]
 
 <sup>1</sup> L’OFAC tient le registre matricule suisse.
 
@@ -1290,7 +1292,7 @@ Un aéronef n’est immatriculé dans le registre matricule suisse que:
 
 - a. s’il n’est pas immatriculé dans le registre matricule d’un autre État;
 - b. s’il remplit les conditions d’admission aux examens prescrits;
-- c.[^208] si, sous l’aspect des rapports de propriété, il satisfait aux conditions fixées par le Conseil fédéral. En ce qui concerne les ressortissants d’États étrangers, le Conseil fédéral peut, pour autant qu’aucune obligation internationale ne s’y oppose, faire dépendre les conditions de la réciprocité que ces États accordent à la Suisse. Pour ce faire, il peut conclure des accords avec les États étrangers.
+- c.[^209] si, sous l’aspect des rapports de propriété, il satisfait aux conditions fixées par le Conseil fédéral. En ce qui concerne les ressortissants d’États étrangers, le Conseil fédéral peut, pour autant qu’aucune obligation internationale ne s’y oppose, faire dépendre les conditions de la réciprocité que ces États accordent à la Suisse. Pour ce faire, il peut conclure des accords avec les États étrangers.
 
 <sup>3</sup> Outre le propriétaire, un exploitant peut aussi être inscrit dans le registre matricule s’il remplit les conditions requises, indépendamment de la propriété.
 
@@ -1298,7 +1300,7 @@ Un aéronef n’est immatriculé dans le registre matricule suisse que:
 
 ##### 2. et 3. …
 
-###### Art. 53 et 54[^209]
+###### Art. 53 et 54[^210]
 
 ##### 4. Conséquences juridiques
 
@@ -1306,9 +1308,9 @@ Un aéronef n’est immatriculé dans le registre matricule suisse que:
 
 Les aéronefs immatriculés dans le registre matricule suisse sont réputés suisses.
 
-##### IIa. Registre <br>matricule <br>pour aéronefs <br>militaires
+#### IIa. Registre <br>matricule <br>pour aéronefs <br>militaires
 
-###### Art. 55a[^210]
+###### Art. 55a[^211]
 
 <sup>1</sup> La MAA tient un registre distinct pour les aéronefs militaires.
 
@@ -1316,7 +1318,7 @@ Les aéronefs immatriculés dans le registre matricule suisse sont réputés sui
 
 #### III. Attestations
 
-###### Art. 56[^211]
+###### Art. 56[^212]
 
 <sup>1</sup>
 
@@ -1330,21 +1332,21 @@ L’OFAC atteste, pour les aéronefs immatriculés au registre matricule suisse:
 
 #### IV. Construction et exploitation des aéronefs
 
-###### Art. 57[^212]
+###### Art. 57[^213]
 
-<sup>1</sup> Le DETEC édicte, notamment dans le but de garantir la sécurité de l’aviation, des prescriptions sur la production, l’exploitation, l’entretien et l’équipement des aéronefs, ainsi que sur les papiers de bord dont ils doivent être munis.[^213]
+<sup>1</sup> Le DETEC édicte, notamment dans le but de garantir la sécurité de l’aviation, des prescriptions sur la production, l’exploitation, l’entretien et l’équipement des aéronefs, ainsi que sur les papiers de bord dont ils doivent être munis.[^214]
 
 <sup>2</sup> Le DETEC peut édicter des prescriptions sur la construction de certaines parties d’aéronefs.
 
-<sup>3</sup> Les organismes de production et les organismes de maintenance d’aéronefs sont soumis à une autorisation de l’OFAC.[^214]
+<sup>3</sup> Les organismes de production et les organismes de maintenance d’aéronefs sont soumis à une autorisation de l’OFAC.[^215]
 
 #### V. Examen des aéronefs et des appareils aéronautiques
 
-###### Art. 58[^215]
+###### Art. 58[^216]
 
-<sup>1</sup> La navigabilité des aéronefs immatriculés au registre matricule ainsi que l’émission de bruit et de substances nocives des aéronefs à moteur doivent être contrôlées.[^216]
+<sup>1</sup> La navigabilité des aéronefs immatriculés au registre matricule ainsi que l’émission de bruit et de substances nocives des aéronefs à moteur doivent être contrôlées.[^217]
 
-<sup>2</sup> Le DETEC édicte des prescriptions sur les exigences de navigabilité et sur la limitation des émissions sonores et polluantes des aéronefs à moteur.[^217]
+<sup>2</sup> Le DETEC édicte des prescriptions sur les exigences de navigabilité et sur la limitation des émissions sonores et polluantes des aéronefs à moteur.[^218]
 
 <sup>3</sup> L’OFAC édicte un règlement concernant l’examen des aéronefs. Il désigne les appareils autres que des aéronefs qui sont soumis à un examen.
 
@@ -1366,14 +1368,14 @@ L’OFAC atteste, pour les aéronefs immatriculés au registre matricule suisse:
 
 <sup>1</sup>
 
-Les personnes ci-après doivent obtenir une licence auprès de l’OFAC pour exercer leur activité dans l’aviation civile et auprès de la MAA pour exercer leur activité dans l’aviation militaire:[^218]
+Les personnes ci-après doivent obtenir une licence auprès de l’OFAC pour exercer leur activité dans l’aviation civile et auprès de la MAA pour exercer leur activité dans l’aviation militaire:[^219]
 
 - a. les pilotes d’aéronefs;
 - b. le personnel auxiliaire indispensable pour la conduite d’un aéronef, notamment les navigateurs, les radiotélégraphistes de bord et les mécaniciens de bord;
 - c. les personnes qui forment du personnel aéronautique;
-- d. le personnel du service de la navigation aérienne.[^219]
+- d. le personnel du service de la navigation aérienne.[^220]
 
-<sup>1bis</sup> La licence est de durée limitée.[^220]
+<sup>1bis</sup> La licence est de durée limitée.[^221]
 
 <sup>2</sup> Le Conseil fédéral détermine les autres catégories du personnel aéronautique pour qui la possession d’une licence est exigée.
 
@@ -1381,7 +1383,7 @@ Les personnes ci-après doivent obtenir une licence auprès de l’OFAC pour exe
 
 #### II. …
 
-###### Art. 61[^221]
+###### Art. 61[^222]
 
 #### III. Certificats étrangers
 
@@ -1432,13 +1434,13 @@ En cas de dommage causé à la surface par deux ou plusieurs aéronefs entrés e
 
 ### II. …
 
-###### Art. 67[^222]
+###### Art. 67[^223]
 
 ### III. Prescription
 
-###### Art. 68[^223]
+###### Art. 68[^224]
 
-Le droit à la réparation des dommages se prescrit conformément aux dispositions du code des obligations[^224] sur les actes illicites.
+Le droit à la réparation des dommages se prescrit conformément aux dispositions du code des obligations[^225] sur les actes illicites.
 
 ### IV. Réserve du droit contractuel
 
@@ -1452,7 +1454,7 @@ Les dispositions du présent titre ne s’appliquent pas aux dommages causés à
 
 ###### Art. 70
 
-<sup>1</sup> Tout exploitant d’un aéronef immatriculé dans le registre matricule suisse est tenu de s’assurer contre les suites de sa responsabilité civile en tant qu’exploitant d’aéronef. Le présent alinéa est applicable sous réserve de l’art. 71.[^225]
+<sup>1</sup> Tout exploitant d’un aéronef immatriculé dans le registre matricule suisse est tenu de s’assurer contre les suites de sa responsabilité civile en tant qu’exploitant d’aéronef. Le présent alinéa est applicable sous réserve de l’art. 71.[^226]
 
 <sup>2</sup> L’assurance doit aussi couvrir la responsabilité des personnes chargées par l’exploitant de la conduite de l’aéronef ou d’autres services à bord pour les dommages causés à des tiers dans l’exercice de leur activité professionnelle au service de l’exploitant.
 
@@ -1478,7 +1480,7 @@ L’obligation de fournir une garantie pour les aéronefs étrangers est régie 
 
 #### 5. Autres prescriptions
 
-###### Art. 74[^226]
+###### Art. 74[^227]
 
 <sup>1</sup> Le Conseil fédéral édicte des prescriptions sur l’obligation de fournir des garanties, en particulier sur leur montant et sur la délivrance d’attestations officielles relatives au genre, au montant et à la durée de validité des garanties fournies.
 
@@ -1490,9 +1492,9 @@ L’obligation de fournir une garantie pour les aéronefs étrangers est régie 
 
 ### I. Généralités
 
-###### Art. 75[^227]
+###### Art. 75[^228]
 
-<sup>1</sup> Le Conseil fédéral édicte des prescriptions sur le transport des personnes, des bagages, des biens et des animaux, sur la responsabilité civile du transporteur à l’égard des voyageurs et des expéditeurs et sur l’obligation d’assurance. Il se fonde à cet effet sur les prescriptions internationales qui sont contraignantes pour la Suisse.[^228]
+<sup>1</sup> Le Conseil fédéral édicte des prescriptions sur le transport des personnes, des bagages, des biens et des animaux, sur la responsabilité civile du transporteur à l’égard des voyageurs et des expéditeurs et sur l’obligation d’assurance. Il se fonde à cet effet sur les prescriptions internationales qui sont contraignantes pour la Suisse.[^229]
 
 <sup>2</sup> Pour le trafic interne, le Conseil fédéral pourra simplifier les formalités d’expédition.
 
@@ -1500,7 +1502,7 @@ L’obligation de fournir une garantie pour les aéronefs étrangers est régie 
 
 <sup>4</sup> Lorsqu’aux termes des conventions applicables, un relèvement contractuel des limites de responsabilité est réservé, le Conseil fédéral peut édicter des prescriptions selon lesquelles l’octroi de concessions et d’autorisations à des entreprises suisses du trafic aérien commercial doit être subordonné à la charge qu’elles offrent aux passagers un montant plus élevé au titre de la responsabilité civile.
 
-<sup>5</sup> …[^229]
+<sup>5</sup> …[^230]
 
 ### II. Réserve de la législation postale
 
@@ -1510,7 +1512,7 @@ Les dispositions spéciales de la législation postale sont réservées pour le 
 
 ### III. Couverture
 
-###### Art. 76a[^230]
+###### Art. 76a[^231]
 
 <sup>1</sup> Les entreprises suisses de trafic aérien commercial sont tenues de s’assurer contre les suites de leur responsabilité civile en tant que transporteur aérien jusqu’à concurrence du montant à fixer par le Conseil fédéral.
 
@@ -1522,7 +1524,7 @@ Les dispositions spéciales de la législation postale sont réservées pour le 
 
 ###### Art. 77
 
-<sup>1</sup> Les droits découlant de la présente loi sont garantis aux lésés qui sont assurés conformément à la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^231]. Les assureurs sont subrogés aux droits des assurés, conformément aux art. 72 à 75 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales[^232].[^233]
+<sup>1</sup> Les droits découlant de la présente loi sont garantis aux lésés qui sont assurés conformément à la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^232]. Les assureurs sont subrogés aux droits des assurés, conformément aux art. 72 à 75 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales[^233].[^234]
 
 <sup>2</sup> Tous droits plus étendus de la victime ou de ses survivants provenant d’un accident causé par un aéronef restent acquis.
 
@@ -1536,7 +1538,7 @@ Si une personne couverte par l’assurance militaire est victime d’un accident
 
 ###### Art. 79
 
-En tant que les art. 64 à 78 de même que les prescriptions édictées par le Conseil fédéral pour leur exécution n’en disposent pas autrement, les dispositions du code des obligations[^234] sont applicables.
+En tant que les art. 64 à 78 de même que les prescriptions édictées par le Conseil fédéral pour leur exécution n’en disposent pas autrement, les dispositions du code des obligations[^235] sont applicables.
 
 ## Titre quatrième: La saisie conservatoire des aéronefs
 
@@ -1562,7 +1564,7 @@ Sont exempts de saisie conservatoire:
 
 ### III. à V. …
 
-###### Art. 82 à 84[^235]
+###### Art. 82 à 84[^236]
 
 ### VI. Réserves
 
@@ -1590,7 +1592,7 @@ Les accords internationaux sur la protection de la propriété industrielle sont
 
 ##### 1. Violation d’une interdiction de circuler
 
-###### Art. 88[^236]
+###### Art. 88[^237]
 
 <sup>1</sup> Quiconque, violant une interdiction de circuler décrétée en vertu de l’art. 7, pénètre intentionnellement par la voie aérienne dans l’espace aérien suisse, décolle de Suisse par cette voie ou survole une zone interdite est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.
 
@@ -1600,19 +1602,19 @@ Les accords internationaux sur la protection de la propriété industrielle sont
 
 ##### 2. Pilotage d’un aéronef portant de fausses marques
 
-###### Art. 89[^237]
+###### Art. 89[^238]
 
 <sup>1</sup> Quiconque, intentionnellement, pilote ou fait piloter un aéronef portant des marques fausses ou falsifiées, ou ne portant pas les marques prescrites à l’art. 59, est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
 <sup>2</sup> Quiconque agit par négligence est puni d’une peine pécuniaire de 180 jours-amende au plus.
 
-<sup>3</sup> Est aussi punissable quiconque pilote ou fait piloter en dehors de la Suisse un aéronef portant sans droit des marques suisses. L’art. 4, al. 2, du code pénal[^238] est applicable.
+<sup>3</sup> Est aussi punissable quiconque pilote ou fait piloter en dehors de la Suisse un aéronef portant sans droit des marques suisses. L’art. 4, al. 2, du code pénal[^239] est applicable.
 
 ##### 2a. Inobservation des instructions d’un aéronef intercepteur
 
-###### Art. 89a[^239]
+###### Art. 89a[^240]
 
-<sup>1</sup> Quiconque, en qualité de commandant de bord d’un aéronef, contrevient intentionnellement aux instructions d’un aéronef intercepteur, données selon les règles de l’air, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^240]
+<sup>1</sup> Quiconque, en qualité de commandant de bord d’un aéronef, contrevient intentionnellement aux instructions d’un aéronef intercepteur, données selon les règles de l’air, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^241]
 
 <sup>2</sup>
 
@@ -1621,28 +1623,28 @@ L’acte est également punissable s’il a été commis à l’étranger à bor
 - a. d’un aéronef suisse;
 - b. d’un aéronef étranger utilisé par un exploitant dont le siège de l’entreprise se trouve en Suisse ou qui y a sa résidence permanente.
 
-<sup>3</sup> L’art. 4, al. 2, du code pénal[^241] est applicable.
+<sup>3</sup> L’art. 4, al. 2, du code pénal[^242] est applicable.
 
 ##### 3. Mise en danger par l’aviation
 
-###### Art. 90[^242]
+###### Art. 90[^243]
 
-<sup>1</sup> Quiconque, pendant un vol, comme commandant d’un aéronef, membre de l’équipage ou passager viole intentionnellement les prescriptions légales ou des règles de l’air et met ainsi sciemment en danger la vie ou l’intégrité corporelle des personnes, ou des biens de grande valeur appartenant à des tiers, à la surface est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.[^243]
+<sup>1</sup> Quiconque, pendant un vol, comme commandant d’un aéronef, membre de l’équipage ou passager viole intentionnellement les prescriptions légales ou des règles de l’air et met ainsi sciemment en danger la vie ou l’intégrité corporelle des personnes, ou des biens de grande valeur appartenant à des tiers, à la surface est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.[^244]
 
 <sup>2</sup> Quiconque agit par négligence est puni d’une peine pécuniaire de 180 jours-amende au plus.
 
-##### 4. Diminution des facultés de l’équipage[^244]
+##### 4. Diminution des facultés de l’équipage[^245]
 
-###### Art 90<sup>bis</sup> [^245]
+###### Art 90<sup>bis</sup> [^246]
 
 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque:
 
-- a.[^246] assure les fonctions de membre d’équipage alors qu’il est pris de boisson ou qu’il se trouve sous l’influence de narcotiques ou de substances psychotropes;
+- a.[^247] assure les fonctions de membre d’équipage alors qu’il est pris de boisson ou qu’il se trouve sous l’influence de narcotiques ou de substances psychotropes;
 - b. s’oppose ou se dérobe intentionnellement à une prise de sang ordonnée par l’autorité ou à un examen médical complémentaire, ou fait en sorte que ces mesures ne puissent atteindre leur but.
 
 #### II. Contraventions
 
-###### Art. 91[^247]
+###### Art. 91[^248]
 
 <sup>1</sup>
 
@@ -1667,8 +1669,8 @@ Est puni d’une amende de 20 000 francs au plus quiconque, intentionnellement:
 
 - a. ne se conforme pas à une décision qui lui a été signifiée sous la menace de la peine prévue au présent alinéa;
 - b. ne respecte pas une obligation fixée dans une concession ou une autorisation;
-- c.[^248] pénètre dans la zone de sûreté à accès réglementé d’un aérodrome sans y être autorisé ou en contournant ou en déjouant les contrôles de sûreté; la tentative est punissable;
-- d.[^249] introduit sans autorisation des armes ou des objets dangereux au sens de l’art. 4, al. 1 ou 6, de la loi du 20 juin 1997 sur les armes[^250] dans la zone de sûreté à accès réglementé d’un aérodrome; la tentative est punissable.
+- c.[^249] pénètre dans la zone de sûreté à accès réglementé d’un aérodrome sans y être autorisé ou en contournant ou en déjouant les contrôles de sûreté; la tentative est punissable;
+- d.[^250] introduit sans autorisation des armes ou des objets dangereux au sens de l’art. 4, al. 1 ou 6, de la loi du 20 juin 1997 sur les armes[^251] dans la zone de sûreté à accès réglementé d’un aérodrome; la tentative est punissable.
 
 <sup>3</sup> Les infractions graves selon les al. 1, let. a à e et i, et 2 sont punies d’une amende de 40 000 francs au plus.
 
@@ -1676,9 +1678,9 @@ Est puni d’une amende de 20 000 francs au plus quiconque, intentionnellement:
 
 #### IIa. Autres dispositions pénales
 
-###### Art. 91<sup>bis</sup> [^251]
+###### Art. 91<sup>bis</sup> [^252]
 
-Les dispositions spéciales de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^252] (art. 14 à 18) sont applicables.
+Les dispositions spéciales de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^253] (art. 14 à 18) sont applicables.
 
 #### III. Mesures administratives
 
@@ -1695,11 +1697,11 @@ S’il y a eu violation des dispositions de la présente loi ou des ordonnances 
 
 ###### Art. 93
 
-Une concession accordée en vertu des art. 28, 30 ou 37[^253] peut être retirée en tout temps sans indemnité en cas d’infraction grave ou répétée aux obligations du concessionnaire.
+Une concession accordée en vertu des art. 28, 30 ou 37[^254] peut être retirée en tout temps sans indemnité en cas d’infraction grave ou répétée aux obligations du concessionnaire.
 
-###### Art. 94[^254]
+###### Art. 94[^255]
 
-###### Art. 95[^255]
+###### Art. 95[^256]
 
 ### Chapitre II: Champ d’application et poursuite pénale
 
@@ -1707,51 +1709,51 @@ Une concession accordée en vertu des art. 28, 30 ou 37[^253] peut être retiré
 
 ##### 1. Principe
 
-###### Art. 96[^256]
+###### Art. 96[^257]
 
-À moins que les art. 89, al. 3, 89*a*, al. 3, et 97 de la présente loi ou les art. 4 à 7 du code pénal[^257] n’en disposent autrement, les dispositions pénales ne s’appliquent qu’à celui qui a commis une infraction en Suisse.
+À moins que les art. 89, al. 3, 89*a*, al. 3, et 97 de la présente loi ou les art. 4 à 7 du code pénal[^258] n’en disposent autrement, les dispositions pénales ne s’appliquent qu’à celui qui a commis une infraction en Suisse.
 
-##### 2. Actes punissables commis à bord d’aéronefs suisses ou à bord d’aéronefs étrangers atterrissant en Suisse[^258]
+##### 2. Actes punissables commis à bord d’aéronefs suisses ou à bord d’aéronefs étrangers atterrissant en Suisse[^259]
 
-###### Art. 97[^259]
+###### Art. 97[^260]
 
 <sup>1</sup> Le droit pénal suisse s’applique également aux actes commis en dehors de la Suisse, à bord d’un aéronef suisse.
 
-<sup>1bis</sup> Il s’applique également aux crimes et aux délits ainsi qu’aux contraventions visées à l’art. 91, al. 1, let. g, commis à bord d’un aéronef étranger en dehors de la Suisse lorsque l’aéronef atterrit en Suisse et que l’auteur est toujours à bord.[^260]
+<sup>1bis</sup> Il s’applique également aux crimes et aux délits ainsi qu’aux contraventions visées à l’art. 91, al. 1, let. g, commis à bord d’un aéronef étranger en dehors de la Suisse lorsque l’aéronef atterrit en Suisse et que l’auteur est toujours à bord.[^261]
 
 <sup>2</sup> De plus, les membres de l’équipage d’un aéronef suisse sont soumis au droit pénal suisse s’ils ont commis l’acte hors de l’aéronef dans l’exercice de leurs fonctions professionnelles.
 
 <sup>3</sup> Un jugement ne peut être prononcé que si l’auteur se trouve en Suisse et n’en est pas extradé ou s’il y a été extradé en raison de cet acte.
 
-<sup>4</sup> L’art. 6, al. 3 et 4, du code pénal[^261] est applicable.[^262]
+<sup>4</sup> L’art. 6, al. 3 et 4, du code pénal[^262] est applicable.[^263]
 
 #### II. Juridiction
 
 ###### Art. 98
 
-<sup>1</sup> Sous réserve de l’al. 2, les infractions commises à bord d’un aéronef relèvent de la juridiction pénale fédérale.[^263]
+<sup>1</sup> Sous réserve de l’al. 2, les infractions commises à bord d’un aéronef relèvent de la juridiction pénale fédérale.[^264]
 
-<sup>2</sup> L’OFAC est l’autorité administrative compétente pour poursuivre et juger, selon la procédure prévue par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^264], les contraventions réprimées par l’art. 91.[^265]
+<sup>2</sup> L’OFAC est l’autorité administrative compétente pour poursuivre et juger, selon la procédure prévue par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^265], les contraventions réprimées par l’art. 91.[^266]
 
-<sup>3</sup> L’autorité suisse compétente pourra s’abstenir de poursuivre lorsqu’une infraction aura été commise à bord d’un aéronef étranger dans l’espace aérien suisse ou à bord d’un aéronef suisse hors de ce même espace aérien.[^266]
+<sup>3</sup> L’autorité suisse compétente pourra s’abstenir de poursuivre lorsqu’une infraction aura été commise à bord d’un aéronef étranger dans l’espace aérien suisse ou à bord d’un aéronef suisse hors de ce même espace aérien.[^267]
 
 #### III. Attributions du commandant
 
 ###### Art. 99
 
-<sup>1</sup> Si une infraction est commise à bord d’un aéronef suisse, le commandant doit prendre toutes les mesures requises pour la conservation des preuves.[^267]
+<sup>1</sup> Si une infraction est commise à bord d’un aéronef suisse, le commandant doit prendre toutes les mesures requises pour la conservation des preuves.[^268]
 
-<sup>2</sup> Jusqu’à l’intervention de l’autorité compétente, il procède aux actes d’instruction qui ne souffrent aucun délai.[^268]
+<sup>2</sup> Jusqu’à l’intervention de l’autorité compétente, il procède aux actes d’instruction qui ne souffrent aucun délai.[^269]
 
-<sup>3</sup> Il est autorisé à fouiller les passagers et les membres de l’équipage ainsi qu’à séquestrer les objets pouvant servir de moyens de preuve.[^269]
+<sup>3</sup> Il est autorisé à fouiller les passagers et les membres de l’équipage ainsi qu’à séquestrer les objets pouvant servir de moyens de preuve.[^270]
 
-<sup>4</sup> S’il y a péril en la demeure, le commandant est en droit d’arrêter provisoirement les suspects.[^270]
+<sup>4</sup> S’il y a péril en la demeure, le commandant est en droit d’arrêter provisoirement les suspects.[^271]
 
-<sup>5</sup> Les art. 39, 40 et 45 à 52 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^271] qui concernent l’interrogatoire de l’inculpé, la réunion d’informations, l’exécution de mesures de contrainte, le séquestre, la perquisition et l’arrestation provisoires sont applicables.[^272]
+<sup>5</sup> Les art. 39, 40 et 45 à 52 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^272] qui concernent l’interrogatoire de l’inculpé, la réunion d’informations, l’exécution de mesures de contrainte, le séquestre, la perquisition et l’arrestation provisoires sont applicables.[^273]<br>
 
-#### IV. Devoir <br>d’information, consultation et droit d’annoncer[^273]
+#### IV. Devoir <br>d’information, consultation et droit d’annoncer[^274]
 
-###### Art. 100[^274]
+###### Art. 100[^275]
 
 <sup>1</sup> Les ministères publics et les tribunaux communiquent à l’OFAC toute infraction qui pourrait entraîner le retrait d’autorisations, licences et certificats conformément à l’art. 92, let. a.
 
@@ -1759,77 +1761,77 @@ Une concession accordée en vertu des art. 28, 30 ou 37[^253] peut être retiré
 
 Pour autant que la procédure pénale n’en soit pas entravée, ils communiquent à l’OFAC les condamnations et procédures pénales en cours frappant les personnes actives dans la zone de sûreté à accès réglementé d’un aéroport concernant:
 
-- a. des activités terroristes au sens de l’art. 13*a*, al. 1, let. b, ch. 1,[^275] de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^276];
-- b. les infractions visées aux art. 111 à 113, 122, 134, 139, 140, 156, 183, 185, 221 et 223 à 226<sup>ter</sup> du code pénal[^277];
-- c. les infractions visées à l’art. 19, al. 2, de la loi du 3 octobre 1951 sur les stupéfiants[^278];
-- d. les infractions visées à l’art. 37 de la loi du 25 mars 1977 sur les explosifs[^279];
-- e. les infractions visées à l’art. 33 de la loi du 20 juin 1997 sur les armes[^280].
+- a. des activités terroristes au sens de l’art. 13*a*, al. 1, let. b, ch. 1,[^276] de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^277];
+- b. les infractions visées aux art. 111 à 113, 122, 134, 139, 140, 156, 183, 185, 221 et 223 à 226<sup>ter</sup> du code pénal[^278];
+- c. les infractions visées à l’art. 19, al. 2, de la loi du 3 octobre 1951 sur les stupéfiants[^279];
+- d. les infractions visées à l’art. 37 de la loi du 25 mars 1977 sur les explosifs[^280];
+- e. les infractions visées à l’art. 33 de la loi du 20 juin 1997 sur les armes[^281].
 
 <sup>3</sup> L’OFAC peut solliciter l’avis du Service de renseignement de la Confédération dans le but de vérifier les autorisations, licences et certificats des personnes actives dans la zone de sûreté à accès réglementé d’un aéroport.
 
-<sup>4</sup> Les médecins et psychologues peuvent annoncer à l’OFAC les cas de membres d’équipage ou de contrôleurs de la circulation aérienne dont ils doutent de l’aptitude à exercer leurs activités en raison d’une maladie physique ou mentale, d’une infirmité ou d’une situation de dépendance qu’ils ont constatée.[^281]
+<sup>4</sup> Les médecins et psychologues peuvent annoncer à l’OFAC les cas de membres d’équipage ou de contrôleurs de la circulation aérienne dont ils doutent de l’aptitude à exercer leurs activités en raison d’une maladie physique ou mentale, d’une infirmité ou d’une situation de dépendance qu’ils ont constatée.[^282]
 
 #### V. Mesures de prévention des attentats
 
-###### Art. 100<sup>bis</sup> [^282]
+###### Art. 100<sup>bis</sup> [^283]
 
 <sup>1</sup> Lorsqu’il existe des soupçons qu’un attentat pourrait être commis sur un aéronef décollant de Suisse, le commandant de police compétent pour l’aérodrome est en droit d’ordonner un contrôle et, au besoin, la fouille de l’aéronef. Sur demande de la police cantonale, l’équipage et le personnel de l’infrastructure sont tenus d’aider les organes de la police à appliquer ces mesures.
 
-<sup>2</sup> Lorsqu’il existe des soupçons qu’un tel attentat pourrait être commis au moyen d’envois postaux ou de fret aériens, le commandant de police mentionné à l’al. 1 est en droit d’ordonner un contrôle et, au besoin, la fouille des envois postaux et du fret en cause. Les prestataires de services postaux et leurs agents sont tenus de remettre les envois postaux suspects à la police cantonale.[^283] [^284]
+<sup>2</sup> Lorsqu’il existe des soupçons qu’un tel attentat pourrait être commis au moyen d’envois postaux ou de fret aériens, le commandant de police mentionné à l’al. 1 est en droit d’ordonner un contrôle et, au besoin, la fouille des envois postaux et du fret en cause. Les prestataires de services postaux et leurs agents sont tenus de remettre les envois postaux suspects à la police cantonale.[^284] [^285]
 
 <sup>3</sup> Lorsqu’il existe des soupçons qu’un attentat pourrait être commis à bord d’un aéronef en vol, le commandant de police mentionné à l’al. 1 est en droit d’ordonner la fouille des passagers et des bagages à main, pour détecter les armes et les explosifs. Le passager qui s’y oppose peut être exclu du vol sans indemnité.
 
 <sup>4</sup> Lors des contrôles et fouilles prévus aux al. 1 à 3, il y a lieu de sauvegarder au maximum le secret privé. Dans la mesure du possible, les intérêts du trafic aérien seront aussi pris en considération. Le traitement douanier doit être assuré.
 
-<sup>5</sup> La responsabilité des dommages survenant lors des opérations de contrôle est réglée par les dispositions de la loi fédérale du 14 mars 1958 sur la responsabilité de la Confédération, des membres de ses autorités et de ses fonctionnaires[^285].
+<sup>5</sup> La responsabilité des dommages survenant lors des opérations de contrôle est réglée par les dispositions de la loi fédérale du 14 mars 1958 sur la responsabilité de la Confédération, des membres de ses autorités et de ses fonctionnaires[^286].
 
 #### VI. Constatation de l’ébriété et d’états analogues
 
-###### Art. 100<sup>ter</sup> [^286]
+###### Art. 100<sup>ter</sup> [^287]
 
-<sup>1</sup> Les membres d’équipage sont soumis à un examen approprié lorsque des indices permettent de conclure qu’ils sont pris de boisson ou qu’ils se trouvent sous l’influence de narcotiques ou de substances psychotropes.[^287]
+<sup>1</sup> Les membres d’équipage sont soumis à un examen approprié lorsque des indices permettent de conclure qu’ils sont pris de boisson ou qu’ils se trouvent sous l’influence de narcotiques ou de substances psychotropes.[^288]
 
 <sup>2</sup> Les chefs d’aérodrome et les organes de la police compétente sont habilités à ordonner les mesures requises. Lorsque les chefs d’aérodrome interviennent, ils doivent immédiatement faire appel à la police si une première enquête confirme les soupçons énoncés à l’al. 1.
 
-<sup>3</sup> Dans le cadre d’inspections au sol d’aéronefs et de leur équipage, l’OFAC peut en tout temps ordonner que les membres d’équipage soient soumis à un test d’alcoolémie. Les mesures requises sont exécutées par la police cantonale compétente.[^288]
+<sup>3</sup> Dans le cadre d’inspections au sol d’aéronefs et de leur équipage, l’OFAC peut en tout temps ordonner que les membres d’équipage soient soumis à un test d’alcoolémie. Les mesures requises sont exécutées par la police cantonale compétente.[^289]
 
-<sup>4</sup> Les personnes et services compétents visés aux al. 2 et 3 peuvent ordonner une prise de sang.[^289]
+<sup>4</sup> Les personnes et services compétents visés aux al. 2 et 3 peuvent ordonner une prise de sang.[^290]
 
-<sup>5</sup> Le Conseil fédéral règle l’exécution des enquêtes et mesures visées aux al. 1, 3 et 4. Il tient compte à cet effet des dispositions de l’Union européenne relatives à l’ébriété applicables en vertu de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien[^290]. Il s’appuie à titre complémentaire sur les prescriptions relatives au contrôle de l’alcoolémie et les autres mesures à prendre à l’endroit des usagers de la route.[^291]
+<sup>5</sup> Le Conseil fédéral règle l’exécution des enquêtes et mesures visées aux al. 1, 3 et 4. Il tient compte à cet effet des dispositions de l’Union européenne relatives à l’ébriété applicables en vertu de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien[^291]. Il s’appuie à titre complémentaire sur les prescriptions relatives au contrôle de l’alcoolémie et les autres mesures à prendre à l’endroit des usagers de la route.[^292]
 
 # Troisième partie: Développement de l’aviation
 
 ## I. Prestations de la Confédération
 
-### 1. Aux entreprises de ligne<sup>[^292]</sup>
+### 1. Aux entreprises de ligne<sup>[^293]</sup>
 
-###### Art. 101[^293]
+###### Art. 101[^294]
 
-<sup>1</sup> La Confédération peut allouer des subventions ou des prêts à l’aviation pour l’exploitation des lignes aériennes régulières.[^294]
+<sup>1</sup> La Confédération peut allouer des subventions ou des prêts à l’aviation pour l’exploitation des lignes aériennes régulières.[^295]
 
 <sup>2</sup> Dans tous les cas, il sera tenu compte de la situation financière du bénéficiaire.
 
 ### 2. …
 
-###### Art. 101a[^295]
+###### Art. 101a[^296]
 
 ### 3. Aux prestataires de services de navigation aérienne
 
-###### Art. 101b[^296]
+###### Art. 101b[^297]
 
 <sup>1</sup> La Confédération peut temporairement supporter les pertes de recettes subies par un prestataire de services de navigation aérienne sur les prestations fournies à l’étranger, jusqu’à la conclusion d’un accord d’indemnisation avec l’État concerné.
 
-<sup>2</sup> Le Conseil fédéral réexamine tous les trois ans si et dans quelle mesure la Confédération doit continuer de supporter ces pertes de recettes.[^297]
+<sup>2</sup> Le Conseil fédéral réexamine tous les trois ans si et dans quelle mesure la Confédération doit continuer de supporter ces pertes de recettes.[^298]
 
 ## II. Participations
 
-###### Art. 102[^298]
+###### Art. 102[^299]
 
 La Confédération peut participer à des entreprises exploitant des aérodromes et à des entreprises de transport aériens lorsque l’intérêt général le justifie.
 
 ## IIa. Aides financières de la Confédération pour cause de pandémie de COVID-19
 
-###### Art. 102a [^299]
+###### Art. 102a [^300]
 
 <sup>1</sup>
 
@@ -1845,13 +1847,13 @@ Si, pour cause de pandémie de COVID-19, l’exploitation continue et ordonnée 
 
 ## III. Examen de la compatibilité des aides d’État
 
-###### Art. 103[^300]
+###### Art. 103[^301]
 
 <sup>1</sup>
 
-La Commission de la concurrence examine la compatibilité avec l’art. 13 de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien[^301]:
+La Commission de la concurrence examine la compatibilité avec l’art. 13 de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien[^302]:
 
-- a.[^302] des projets de décisions du Conseil fédéral favorisant certaines entreprises ou la production de certains produits entrant dans le champ d’application de l’accord, notamment des prestations, des participations et des aides financières prévues aux art. 101, 102 et 102*a* de la présente loi;
+- a.[^303] des projets de décisions du Conseil fédéral favorisant certaines entreprises ou la production de certains produits entrant dans le champ d’application de l’accord, notamment des prestations, des participations et des aides financières prévues aux art. 101, 102 et 102*a* de la présente loi;
 - b. des mesures similaires de soutien des cantons et des communes, ainsi que d’autres corporations ou établissements suisses d’économie mixte ou de droit public;
 - c. des mesures similaires de soutien de la Communauté européenne ou de ses États membres.
 
@@ -1859,11 +1861,11 @@ La Commission de la concurrence examine la compatibilité avec l’art. 13 de l�
 
 <sup>3</sup> Les autorités chargées de prendre une décision tiennent compte du résultat de l’examen.
 
-## IV. Formation et formation continue aéronautiques[^303]
+## IV. Formation et formation continue aéronautiques[^304]
 
-###### Art. 103a[^304]
+###### Art. 103a[^305]
 
-<sup>1</sup> La Confédération soutient la formation et la formation continue des candidats aptes à devenir pilotes militaires, pilotes professionnels, instructeurs de vol ou éclaireurs.[^305]
+<sup>1</sup> La Confédération soutient la formation et la formation continue des candidats aptes à devenir pilotes militaires, pilotes professionnels, instructeurs de vol ou éclaireurs.[^306]
 
 <sup>2</sup> La formation s’effectue principalement dans des écoles privées.
 
@@ -1871,11 +1873,26 @@ La Commission de la concurrence examine la compatibilité avec l’art. 13 de l�
 
 <sup>4</sup> Le Conseil fédéral règle la surveillance et crée un organe chargé de concilier les intérêts des services concernés.
 
-## V. Formation et formation continue, recherche et développement[^306]
+## V. Formation et formation continue, recherche et développement
 
 ###### Art. 103b[^307]
 
-La Confédération encourage la formation et la formation continue ainsi que la recherche et le développement de nouvelles technologies dans les différents domaines de l’aviation.
+<sup>1</sup> La Confédération peut encourager la formation et la formation continue ainsi que la recherche et le développement de nouvelles technologies dans les différents domaines de l’aviation.
+
+<sup>2</sup> Elle peut encourager en particulier les mesures visant à réduire les émissions de gaz à effet de serre générées par le trafic aérien, notamment le développement et la production de carburants d’aviation synthétiques renouvelables.
+
+<sup>3</sup>
+
+Peuvent être encouragés notamment les mesures et les projets réalisés en Suisse et à l’étranger:
+
+- a. qui permettent durablement une réduction aussi élevée que possible des émissions de gaz à effet de serre générées par le trafic aérien;
+- b. qui présentent durablement un rapport coût-efficacité avantageux;
+- c. qui présentent un potentiel d’application et de succès important;
+- d. qui créent de la valeur en Suisse;
+- e. qui peuvent démontrer qu’ils disposent de partenaires tout au long de la chaîne de création de valeur, ou
+- f. qui contribuent au maintien et au développement des connaissances.
+
+<sup>4</sup> Le Conseil fédéral règle les conditions d’octroi et le calcul des aides financières.
 
 ###### Art. 103c et 103d[^308]
 
@@ -1895,11 +1912,11 @@ Les dispositions de la législation sur les télécommunications sont réservée
 
 <sup>2</sup> Les exploitants d’aérodromes sont tenus de mettre à disposition les locaux nécessaires aux formalités douanières.
 
+## III. Aviation <br>militaire
+
 ### 1. Application à l’aviation militaire des dispositions régissant <br>l’aviation civile[^310]
 
 ###### Art. 106
-
-III. Aviation <br>militaire
 
 <sup>1</sup> La Confédération ne répond que selon les art. 64 à 74 et 77 à 79 des dommages qui sont causés par un aéronef militaire suisse à des personnes et à des biens qui se trouvent à la surface.
 
@@ -2111,136 +2128,136 @@ IV et V[^334]
 [^14]: Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
 [^15]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
 [^16]: Introduite par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^17]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^18]: RS 170.32
-[^19]: Introduite par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2019 (RO 2017 5607, 2018 3841; FF 2016 6913).
-[^20]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
-[^21]: Anciennement art. 3bis.
-[^22]: Introduit par le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
-[^23]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^24]: Nouvelle désignation selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587). Il a été tenu compte de cette mod. dans tout le texte.
-[^25]: Nouvelle désignation selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
-[^26]: Introduite par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^17]: Introduite par l’annexe ch. 3 de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 376; FF 2022 2651).
+[^18]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^19]: RS 170.32
+[^20]: Introduite par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2019 (RO 2017 5607, 2018 3841; FF 2016 6913).
+[^21]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
+[^22]: Anciennement art. 3bis.
+[^23]: Introduit par le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
+[^24]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^25]: Nouvelle désignation selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587). Il a été tenu compte de cette mod. dans tout le texte.
+[^26]: Nouvelle désignation selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
 [^27]: Introduite par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
 [^28]: Introduite par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
 [^29]: Introduite par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
 [^30]: Introduite par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^31]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
-[^32]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^33]: Abrogé par le ch. I de la LF du 1er oct. 2010, avec effet au 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^34]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
-[^35]: Nouvelle teneur selon l’annexe ch. 82 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^36]: Abrogé par le ch. I de la LF du 1er oct. 2010, avec effet au 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^37]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
-[^38]: RS 0.748.0
-[^39]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^40]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^41]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
-[^42]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er sept. 2014 (RO 2011 1119, 2014 1337; FF 2009 4405).
+[^31]: Introduite par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^32]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
+[^33]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^34]: Abrogé par le ch. I de la LF du 1er oct. 2010, avec effet au 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^35]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
+[^36]: Nouvelle teneur selon l’annexe ch. 82 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^37]: Abrogé par le ch. I de la LF du 1er oct. 2010, avec effet au 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^38]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
+[^39]: RS 0.748.0
+[^40]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^41]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^42]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
 [^43]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er sept. 2014 (RO 2011 1119, 2014 1337; FF 2009 4405).
-[^44]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2022, en vigueur depuis le 1er août 2023 (RO 2022 725; FF 2021 2198).
-[^45]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^44]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er sept. 2014 (RO 2011 1119, 2014 1337; FF 2009 4405).
+[^45]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2022, en vigueur depuis le 1er août 2023 (RO 2022 725; FF 2021 2198).
 [^46]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^47]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^48]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2019 (RO 2017 5607, 2018 3841; FF 2016 6913).
-[^49]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mai 2022 (RO 2022 229; FF 2021 626).
-[^50]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mai 2022 (RO 2022 229; FF 2021 626).
-[^51]: Nouvelle teneur selon le ch. I de la LF du 14 juin 1963, en vigueur depuis le 1er mai 1964 (RO 1964 317; FF 1962 II 713).
-[^52]: Nouvelle teneur selon le ch. I de la LF du 24 juin 1977, en vigueur depuis le 1er janv. 1978 (RO 1977 2110; FF 1976 III 1267).
-[^53]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
-[^54]: RS 0.748.0
-[^55]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
-[^56]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
-[^57]: Nouvelle teneur selon le ch. I de la LF du 14 juin 1963, en vigueur depuis le 1er mai 1964 (RO 1964 317; FF 1962 II 713).
-[^58]: Nouvelle désignation selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587). Il a été tenu compte de cette mod. dans tout le texte.
-[^59]: Nouvelle teneur selon le ch. I de la LF du 14 juin 1963, en vigueur depuis le 1er mai 1964 (RO 1964 317; FF 1962 II 713).
-[^60]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
+[^47]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^48]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^49]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2019 (RO 2017 5607, 2018 3841; FF 2016 6913).
+[^50]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mai 2022 (RO 2022 229; FF 2021 626).
+[^51]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mai 2022 (RO 2022 229; FF 2021 626).
+[^52]: Nouvelle teneur selon le ch. I de la LF du 14 juin 1963, en vigueur depuis le 1er mai 1964 (RO 1964 317; FF 1962 II 713).
+[^53]: Nouvelle teneur selon le ch. I de la LF du 24 juin 1977, en vigueur depuis le 1er janv. 1978 (RO 1977 2110; FF 1976 III 1267).
+[^54]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
+[^55]: RS 0.748.0
+[^56]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
+[^57]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
+[^58]: Nouvelle teneur selon le ch. I de la LF du 14 juin 1963, en vigueur depuis le 1er mai 1964 (RO 1964 317; FF 1962 II 713).
+[^59]: Nouvelle désignation selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587). Il a été tenu compte de cette mod. dans tout le texte.
+[^60]: Nouvelle teneur selon le ch. I de la LF du 14 juin 1963, en vigueur depuis le 1er mai 1964 (RO 1964 317; FF 1962 II 713).
 [^61]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
-[^62]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
-[^63]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er avr. 2007 (RO 2006 1989, 2007 915; FF 2005 3651).
-[^64]: Nouvelle teneur de la phrase selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^65]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^62]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
+[^63]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
+[^64]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er avr. 2007 (RO 2006 1989, 2007 915; FF 2005 3651).
+[^65]: Nouvelle teneur de la phrase selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
 [^66]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^67]: Introduit par l’annexe ch. 6 de la L du 20 mars 2008 sur l’usage de la contrainte (RO 2008 5463; FF 2006 2429). Abrogé par le ch. I de la LF du 16 juin 2017, avec effet au 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^68]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^69]: RS 364
-[^70]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^67]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^68]: Introduit par l’annexe ch. 6 de la L du 20 mars 2008 sur l’usage de la contrainte (RO 2008 5463; FF 2006 2429). Abrogé par le ch. I de la LF du 16 juin 2017, avec effet au 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^69]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^70]: RS 364
 [^71]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^72]: Nouvelle teneur selon l’annexe 1 ch. II 65 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^73]: RS 235.1
-[^74]: Introduit par l’annexe 1 ch. II 65 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^75]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^72]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^73]: Nouvelle teneur selon l’annexe 1 ch. II 65 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^74]: RS 235.1
+[^75]: Introduit par l’annexe 1 ch. II 65 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^76]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^77]: RS 152.1
-[^78]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^79]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^80]: Nouvelle teneur selon le ch. I de la LF du 2 oct. 1959, en vigueur depuis le 1er mai 1960 (RO 1960 385; FF 1959 I 1372).
-[^81]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2022, en vigueur depuis le 1er août 2023 (RO 2022 725; FF 2021 2198).
-[^82]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er nov. 2011 (RO 2011 1119 4573; FF 2009 4405).
-[^83]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2022, en vigueur depuis le 1er août 2023 (RO 2022 725; FF 2021 2198).
-[^84]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^85]: RS 172.010
-[^86]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2022, en vigueur depuis le 1er août 2023 (RO 2022 725; FF 2021 2198).
-[^87]: RS 742.101
-[^88]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^89]: RS 172.021
-[^90]: Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er nov. 2011 (RO 2011 1119 4573; FF 2009 4405).
-[^91]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^92]: Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2022, en vigueur depuis le 1er août 2023 (RO 2022 725; FF 2021 2198).
-[^93]: Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Abrogé par le ch. I de la LF du 1er oct. 2010, avec effet au 1er nov. 2011 (RO 2011 1119 4573; FF 2009 4405).
-[^94]: Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 15 nov. 1998 (RO 1998 2566; FF 1997 III 1058).
-[^95]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^77]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^78]: RS 152.1
+[^79]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^80]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^81]: Nouvelle teneur selon le ch. I de la LF du 2 oct. 1959, en vigueur depuis le 1er mai 1960 (RO 1960 385; FF 1959 I 1372).
+[^82]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2022, en vigueur depuis le 1er août 2023 (RO 2022 725; FF 2021 2198).
+[^83]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er nov. 2011 (RO 2011 1119 4573; FF 2009 4405).
+[^84]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2022, en vigueur depuis le 1er août 2023 (RO 2022 725; FF 2021 2198).
+[^85]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^86]: RS 172.010
+[^87]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2022, en vigueur depuis le 1er août 2023 (RO 2022 725; FF 2021 2198).
+[^88]: RS 742.101
+[^89]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^90]: RS 172.021
+[^91]: Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er nov. 2011 (RO 2011 1119 4573; FF 2009 4405).
+[^92]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^93]: Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2022, en vigueur depuis le 1er août 2023 (RO 2022 725; FF 2021 2198).
+[^94]: Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Abrogé par le ch. I de la LF du 1er oct. 2010, avec effet au 1er nov. 2011 (RO 2011 1119 4573; FF 2009 4405).
+[^95]: Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 15 nov. 1998 (RO 1998 2566; FF 1997 III 1058).
 [^96]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^97]: Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 15 nov. 1998 (RO 1998 2566; FF 1997 III 1058).
-[^98]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er avr. 2007 (RO 2006 1989, 2007 915; FF 2005 3651).
-[^99]: Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 15 nov. 1998 (RO 1998 2566; FF 1997 III 1058).
-[^100]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^101]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^102]: Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 15 nov. 1998 (RO 1998 2566; FF 1997 III 1058).
-[^103]: Nouvelle expression selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405). Il a été tenu compte de cette mod. dans tout le texte.
-[^104]: Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 15 nov. 1998 (RO 1998 2566; FF 1997 III 1058).
+[^97]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^98]: Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 15 nov. 1998 (RO 1998 2566; FF 1997 III 1058).
+[^99]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er avr. 2007 (RO 2006 1989, 2007 915; FF 2005 3651).
+[^100]: Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 15 nov. 1998 (RO 1998 2566; FF 1997 III 1058).
+[^101]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^102]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^103]: Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 15 nov. 1998 (RO 1998 2566; FF 1997 III 1058).
+[^104]: Nouvelle expression selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405). Il a été tenu compte de cette mod. dans tout le texte.
 [^105]: Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 15 nov. 1998 (RO 1998 2566; FF 1997 III 1058).
 [^106]: Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 15 nov. 1998 (RO 1998 2566; FF 1997 III 1058).
-[^107]: Abrogé par le ch. I de la LF du 18 juin 1993, avec effet au 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
-[^108]: Abrogé par le ch. I de la LF du 26 juin 1998, avec effet au 15 nov. 1998 (RO 1998 2566; FF 1997 III 1058).
-[^109]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2001 (RO 2001 1678; FF 1998 4898).
-[^110]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^107]: Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 15 nov. 1998 (RO 1998 2566; FF 1997 III 1058).
+[^108]: Abrogé par le ch. I de la LF du 18 juin 1993, avec effet au 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
+[^109]: Abrogé par le ch. I de la LF du 26 juin 1998, avec effet au 15 nov. 1998 (RO 1998 2566; FF 1997 III 1058).
+[^110]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2001 (RO 2001 1678; FF 1998 4898).
 [^111]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
 [^112]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
 [^113]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^114]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^115]: RS 172.010
-[^116]: RS 172.021
-[^117]: Introduit par le ch. I de la LF du 16 juin 2017 (RO 2017 5607; FF 2016 6913). Nouvelle teneur selon l’annexe ch. 16 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^118]: RS 711
-[^119]: Nouvelle teneur selon le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^120]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^121]: RS 700
-[^122]: Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Nouvelle teneur selon l’annexe ch. 16 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^123]: RS 172.021
-[^124]: RS 711
-[^125]: Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Nouvelle teneur selon le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^126]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^127]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^128]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^129]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^130]: Abrogé par l’annexe ch. 16 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^131]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision (RO 1999 3071; FF 1998 2221). Abrogé par l’annexe ch. 16 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^132]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^133]: RS 172.021
-[^134]: Nouvelle teneur selon l’annexe ch. 16 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^135]: RS 711
-[^136]: Nouvelle teneur selon l’annexe ch. 16 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^137]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^138]: RS 172.010
-[^139]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^114]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^115]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^116]: RS 172.010
+[^117]: RS 172.021
+[^118]: Introduit par le ch. I de la LF du 16 juin 2017 (RO 2017 5607; FF 2016 6913). Nouvelle teneur selon l’annexe ch. 16 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^119]: RS 711
+[^120]: Nouvelle teneur selon le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^121]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^122]: RS 700
+[^123]: Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Nouvelle teneur selon l’annexe ch. 16 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^124]: RS 172.021
+[^125]: RS 711
+[^126]: Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Nouvelle teneur selon le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^127]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^128]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^129]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^130]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^131]: Abrogé par l’annexe ch. 16 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^132]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision (RO 1999 3071; FF 1998 2221). Abrogé par l’annexe ch. 16 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^133]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^134]: RS 172.021
+[^135]: Nouvelle teneur selon l’annexe ch. 16 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^136]: RS 711
+[^137]: Nouvelle teneur selon l’annexe ch. 16 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^138]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^139]: RS 172.010
 [^140]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^141]: Nouvelle teneur selon l’annexe ch. 16 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^142]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^143]: RS 711
-[^144]: Nouvelle teneur selon l’annexe ch. 16 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^145]: Abrogé par l’annexe ch. 16 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^146]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^141]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^142]: Nouvelle teneur selon l’annexe ch. 16 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^143]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^144]: RS 711
+[^145]: Nouvelle teneur selon l’annexe ch. 16 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^146]: Abrogé par l’annexe ch. 16 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
 [^147]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
 [^148]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
 [^149]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
@@ -2248,160 +2265,160 @@ IV et V[^334]
 [^151]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
 [^152]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
 [^153]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^154]: Phrase abrogée par l’annexe ch. 82 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^155]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^156]: RS 711
-[^157]: Nouvelle teneur selon l’annexe ch. 16 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^158]: Anciennement art. 36e. Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^159]: Anciennement ch. 3.
-[^160]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2019 (RO 2017 5607, 2018 3841; FF 2016 6913).
-[^161]: Nouvelle teneur selon le ch. I 29 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^162]: Anciennement ch. 4.
-[^163]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er juin 2012 (RO 2011 1119, 2012 2751; FF 2009 4405).
-[^164]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^165]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^166]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^167]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2022, en vigueur depuis le 1er août 2023 (RO 2022 725; FF 2021 2198).
-[^168]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2019 (RO 2017 5607, 2018 3841; FF 2016 6913).
-[^169]: Pas encore en vigueur.
-[^170]: Anciennement art. 40a. Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^171]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2022, en vigueur depuis le 1er août 2023 (RO 2022 725; FF 2021 2198).
-[^172]: Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2019 (RO 2017 5607, 2018 3841; FF 2016 6913).
-[^173]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2019 (RO 2017 5607, 2018 3841; FF 2016 6913).
-[^174]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^154]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^155]: Phrase abrogée par l’annexe ch. 82 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^156]: Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^157]: RS 711
+[^158]: Nouvelle teneur selon l’annexe ch. 16 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^159]: Anciennement art. 36e. Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^160]: Anciennement ch. 3.
+[^161]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2019 (RO 2017 5607, 2018 3841; FF 2016 6913).
+[^162]: Nouvelle teneur selon le ch. I 29 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^163]: Anciennement ch. 4.
+[^164]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er juin 2012 (RO 2011 1119, 2012 2751; FF 2009 4405).
+[^165]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^166]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^167]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^168]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2022, en vigueur depuis le 1er août 2023 (RO 2022 725; FF 2021 2198).
+[^169]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2019 (RO 2017 5607, 2018 3841; FF 2016 6913).
+[^170]: Pas encore en vigueur.
+[^171]: Anciennement art. 40a. Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^172]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2022, en vigueur depuis le 1er août 2023 (RO 2022 725; FF 2021 2198).
+[^173]: Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2019 (RO 2017 5607, 2018 3841; FF 2016 6913).
+[^174]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2019 (RO 2017 5607, 2018 3841; FF 2016 6913).
 [^175]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
 [^176]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
 [^177]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
 [^178]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^179]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2019 (RO 2017 5607, 2018 3841; FF 2016 6913).
-[^180]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2019 (RO 2017 5607, 2018 3841; FF 2016 6913).
+[^179]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^180]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2019 (RO 2017 5607, 2018 3841; FF 2016 6913).
 [^181]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2019 (RO 2017 5607, 2018 3841; FF 2016 6913).
-[^182]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^183]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2019 (RO 2017 5607, 2018 3841; FF 2016 6913).
-[^184]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
-[^185]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^182]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2019 (RO 2017 5607, 2018 3841; FF 2016 6913).
+[^183]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^184]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2019 (RO 2017 5607, 2018 3841; FF 2016 6913).
+[^185]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
 [^186]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
 [^187]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^188]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
-[^189]: Voir aussi le ch. III des disp. fin. mod. du 17 déc. 1971 à la fin du texte.
-[^190]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^188]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^189]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
+[^190]: Voir aussi le ch. III des disp. fin. mod. du 17 déc. 1971 à la fin du texte.
 [^191]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
 [^192]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^193]: RS 711
-[^194]: Nouvelle teneur selon l’annexe ch. 16 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^195]: Anciennement art. 44bis.
-[^196]: Anciennement art. 44ter.
-[^197]: Introduit par le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
-[^198]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
-[^199]: Nouvelle teneur selon le ch. I de la LF du 24 juin 1977, en vigueur depuis le 1er janv. 1978 (RO 1977 2110; FF 1976 III 1267).
-[^200]: Abrogé par le ch. I 62 de la LF du 14 déc. 1984 relative aux mesures d’économie 1984 (RO 1985 660; FF 1984 I 1281).
-[^201]: Abrogé par le ch. I de la LF du 1er oct. 2010, avec effet au 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^202]: Nouvelle teneur selon le ch. I 62 de la LF du 14 déc. 1984 relative aux mesures d’économie 1984, en vigueur depuis le 1er janv. 1986 (RO 1985 660; FF 1984 I 1281). Voir aussi la disp. trans. à la fin de ladite loi.
-[^203]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^204]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405), sauf les al. 3 à 5, en vigueur depuis le 1er août 2011 (RO 2011 1119 ch. V al. 2 3567).
-[^205]: Abrogé par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et simplification des procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^206]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
-[^207]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
-[^208]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er avr. 1994 (RO 1994 733; FF 1993 I 757).
-[^209]: Abrogés par le ch. I de la LF du 18 juin 1993, avec effet au 1er avr. 1994 (RO 1994 733; FF 1993 I 757).
-[^210]: Introduit par l’annexe ch. 5 de la LF du 18 mars 2022, en vigueur depuis le 1er août 2023 (RO 2022 725; FF 2021 2198).
-[^211]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^212]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
-[^213]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^193]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^194]: RS 711
+[^195]: Nouvelle teneur selon l’annexe ch. 16 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^196]: Anciennement art. 44bis.
+[^197]: Anciennement art. 44ter.
+[^198]: Introduit par le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
+[^199]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
+[^200]: Nouvelle teneur selon le ch. I de la LF du 24 juin 1977, en vigueur depuis le 1er janv. 1978 (RO 1977 2110; FF 1976 III 1267).
+[^201]: Abrogé par le ch. I 62 de la LF du 14 déc. 1984 relative aux mesures d’économie 1984 (RO 1985 660; FF 1984 I 1281).
+[^202]: Abrogé par le ch. I de la LF du 1er oct. 2010, avec effet au 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^203]: Nouvelle teneur selon le ch. I 62 de la LF du 14 déc. 1984 relative aux mesures d’économie 1984, en vigueur depuis le 1er janv. 1986 (RO 1985 660; FF 1984 I 1281). Voir aussi la disp. trans. à la fin de ladite loi.
+[^204]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^205]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405), sauf les al. 3 à 5, en vigueur depuis le 1er août 2011 (RO 2011 1119 ch. V al. 2 3567).
+[^206]: Abrogé par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et simplification des procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^207]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
+[^208]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
+[^209]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er avr. 1994 (RO 1994 733; FF 1993 I 757).
+[^210]: Abrogés par le ch. I de la LF du 18 juin 1993, avec effet au 1er avr. 1994 (RO 1994 733; FF 1993 I 757).
+[^211]: Introduit par l’annexe ch. 5 de la LF du 18 mars 2022, en vigueur depuis le 1er août 2023 (RO 2022 725; FF 2021 2198).
+[^212]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^213]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
 [^214]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^215]: Nouvelle teneur selon le ch I. de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
-[^216]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
-[^217]: Nouvelle teneur selon l’annexe ch. II 8 de la LF du 22 mars 2002 sur l’adaptation des disp. du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003 (RO 2003 187; FF 2001 3657).
-[^218]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2022, en vigueur depuis le 1er août 2023 (RO 2022 725; FF 2021 2198).
-[^219]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^220]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^221]: Abrogé par le ch. I de la LF du 1er oct. 2010, avec effet au 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^222]: Abrogé par l’annexe 1 ch. II 25 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^223]: Nouvelle teneur selon l’annexe ch. 16 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^224]: RS 220
-[^225]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^226]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
-[^227]: Nouvelle teneur selon le ch. I de la LF du 24 juin 1977, en vigueur depuis le 1er janv. 1978 (RO 1977 2110; FF 1976 III 1267).
-[^228]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^229]: Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Abrogé par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^230]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
-[^231]: RS 832.20
-[^232]: RS 830.1
-[^233]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^234]: RS 220
-[^235]: Abrogés par l’annexe 1 ch. II 25 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^236]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^215]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^216]: Nouvelle teneur selon le ch I. de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
+[^217]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
+[^218]: Nouvelle teneur selon l’annexe ch. II 8 de la LF du 22 mars 2002 sur l’adaptation des disp. du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003 (RO 2003 187; FF 2001 3657).
+[^219]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2022, en vigueur depuis le 1er août 2023 (RO 2022 725; FF 2021 2198).
+[^220]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^221]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^222]: Abrogé par le ch. I de la LF du 1er oct. 2010, avec effet au 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^223]: Abrogé par l’annexe 1 ch. II 25 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^224]: Nouvelle teneur selon l’annexe ch. 16 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^225]: RS 220
+[^226]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^227]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
+[^228]: Nouvelle teneur selon le ch. I de la LF du 24 juin 1977, en vigueur depuis le 1er janv. 1978 (RO 1977 2110; FF 1976 III 1267).
+[^229]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^230]: Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Abrogé par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^231]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
+[^232]: RS 832.20
+[^233]: RS 830.1
+[^234]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^235]: RS 220
+[^236]: Abrogés par l’annexe 1 ch. II 25 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 [^237]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^238]: RS 311.0
-[^239]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
-[^240]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^241]: RS 311.0
-[^242]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^243]: Nouvelle teneur selon le ch. I 25 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^244]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mai 2022 (RO 2022 229; FF 2021 626).
-[^245]: Introduit par le ch. I de la LF du 17 déc. 1971 (RO 1973 1738; FF 1971 I 287). Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^246]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mai 2022 (RO 2022 229; FF 2021 626).
-[^247]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^248]: Introduite par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^238]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^239]: RS 311.0
+[^240]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
+[^241]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^242]: RS 311.0
+[^243]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^244]: Nouvelle teneur selon le ch. I 25 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^245]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mai 2022 (RO 2022 229; FF 2021 626).
+[^246]: Introduit par le ch. I de la LF du 17 déc. 1971 (RO 1973 1738; FF 1971 I 287). Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^247]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mai 2022 (RO 2022 229; FF 2021 626).
+[^248]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
 [^249]: Introduite par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^250]: RS 514.54
-[^251]: Introduit par l’annexe ch. 15 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 1017).
-[^252]: RS 313.0
-[^253]: Nouvelle teneur du renvoi selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 15 nov. 1998 (RO 1998 2566; FF 1997 III 1058).
-[^254]: Abrogé par l’annexe ch. 15 du DPA, avec effet au 1er janv. 1975 (RO 1974 1857; FF 1971 1017).
-[^255]: Abrogé par le ch. I de la LF du 16 juin 2017, avec effet au 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^256]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^257]: RS 311.0
-[^258]: Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2020 portant approbation et mise en œuvre du protocole portant amendement de la convention de Tokyo, en vigueur depuis le 1er août 2021 (RO 2021 468; FF 2020 4981).
-[^259]: Nouvelle teneur selon le ch. I de la LF du 24 juin 1977, en vigueur depuis le 1er janv. 1978 (RO 1977 2110; FF 1976 III 1267).
-[^260]: Introduit par l’annexe de l’AF du 18 déc. 2020 portant approbation et mise en œuvre du protocole portant amendement de la convention de Tokyo, en vigueur depuis le 1er août 2021 (RO 2021 468; FF 2020 4981).
-[^261]: RS 311.0
-[^262]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^263]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
-[^264]: RS 313.0
-[^265]: Nouvelle teneur selon l’annexe ch. 15 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 1017).
+[^250]: Introduite par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^251]: RS 514.54
+[^252]: Introduit par l’annexe ch. 15 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 1017).
+[^253]: RS 313.0
+[^254]: Nouvelle teneur du renvoi selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 15 nov. 1998 (RO 1998 2566; FF 1997 III 1058).
+[^255]: Abrogé par l’annexe ch. 15 du DPA, avec effet au 1er janv. 1975 (RO 1974 1857; FF 1971 1017).
+[^256]: Abrogé par le ch. I de la LF du 16 juin 2017, avec effet au 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^257]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^258]: RS 311.0
+[^259]: Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2020 portant approbation et mise en œuvre du protocole portant amendement de la convention de Tokyo, en vigueur depuis le 1er août 2021 (RO 2021 468; FF 2020 4981).
+[^260]: Nouvelle teneur selon le ch. I de la LF du 24 juin 1977, en vigueur depuis le 1er janv. 1978 (RO 1977 2110; FF 1976 III 1267).
+[^261]: Introduit par l’annexe de l’AF du 18 déc. 2020 portant approbation et mise en œuvre du protocole portant amendement de la convention de Tokyo, en vigueur depuis le 1er août 2021 (RO 2021 468; FF 2020 4981).
+[^262]: RS 311.0
+[^263]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^264]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
+[^265]: RS 313.0
 [^266]: Nouvelle teneur selon l’annexe ch. 15 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 1017).
-[^267]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
-[^268]: Nouvelle teneur selon l’annexe ch. 15 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 1017).
+[^267]: Nouvelle teneur selon l’annexe ch. 15 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 1017).
+[^268]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
 [^269]: Nouvelle teneur selon l’annexe ch. 15 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 1017).
 [^270]: Nouvelle teneur selon l’annexe ch. 15 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 1017).
-[^271]: RS 313.0
-[^272]: Introduit par l’annexe ch. 15 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 1017).
-[^273]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mai 2022 (RO 2022 229; FF 2021 626).
-[^274]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^275]: V. actuellement l’art. 19, al. 2, let. a, de la LF sur le renseignement (RS 121).
-[^276]: RS 120
-[^277]: RS 311.0
-[^278]: RS 812.121
-[^279]: RS 941.41
-[^280]: RS 514.54
-[^281]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mai 2022 (RO 2022 229; FF 2021 626).
-[^282]: Introduit par le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
-[^283]: Nouvelle teneur de la 2e phrase selon l’annexe ch. II 4 de la LF du 17 déc. 2010 sur la poste, en vigueur depuis le 1er oct. 2012 (RO 2012 4993; FF 2009 4649).
-[^284]: Nouvelle teneur selon l’appendice ch. 18 de la L du 30 avr. 1997 sur l’organisation de la poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
-[^285]: RS 170.32
-[^286]: Introduit par le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
-[^287]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mai 2022 (RO 2022 229; FF 2021 626).
+[^271]: Nouvelle teneur selon l’annexe ch. 15 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 1017).
+[^272]: RS 313.0
+[^273]: Introduit par l’annexe ch. 15 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 1017).
+[^274]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mai 2022 (RO 2022 229; FF 2021 626).
+[^275]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^276]: V. actuellement l’art. 19, al. 2, let. a, de la LF sur le renseignement (RS 121).
+[^277]: RS 120
+[^278]: RS 311.0
+[^279]: RS 812.121
+[^280]: RS 941.41
+[^281]: RS 514.54
+[^282]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mai 2022 (RO 2022 229; FF 2021 626).
+[^283]: Introduit par le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
+[^284]: Nouvelle teneur de la 2e phrase selon l’annexe ch. II 4 de la LF du 17 déc. 2010 sur la poste, en vigueur depuis le 1er oct. 2012 (RO 2012 4993; FF 2009 4649).
+[^285]: Nouvelle teneur selon l’appendice ch. 18 de la L du 30 avr. 1997 sur l’organisation de la poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
+[^286]: RS 170.32
+[^287]: Introduit par le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
 [^288]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mai 2022 (RO 2022 229; FF 2021 626).
-[^289]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mai 2022 (RO 2022 229; FF 2021 626).
-[^290]: RS 0.748.127.192.68
-[^291]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mai 2022 (RO 2022 229; FF 2021 626).
-[^292]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
-[^293]: Nouvelle teneur selon le ch. I 62 de la LF du 14 déc. 1984 relative aux mesures d’économie 1984, en vigueur depuis le 1er janv. 1986 (RO 1985 660; FF 1984 I 1281). Voir aussi la disp. trans. à la fin de ladite loi.
-[^294]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
-[^295]: Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Abrogé par le ch. II 21 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^296]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
-[^297]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2019 (RO 2017 5607, 2018 3841; FF 2016 6913).
-[^298]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
-[^299]: Introduit par le ch. I de la LF du 6 mai 2020, en vigueur du 7 mai 2020 au 31 déc. 2025 (RO 2020 1493; FF 2020 3563).
-[^300]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2004, en vigueur depuis le 1er sept. 2004 (RO 2004 3867; FF 2003 5688).
-[^301]: RS 0.748.127.192.68
-[^302]: Nouvelle teneur selon le ch. I de la LF du 6 mai 2020, en vigueur du 7 mai 2020 au 31 déc. 2025 (RO 2020 1493; FF 2020 3563).
-[^303]: Nouvelle teneur selon l’annexe ch. 27 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
-[^304]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
-[^305]: Nouvelle teneur selon l’annexe ch. 27 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
-[^306]: Nouvelle teneur selon l’annexe ch. 25 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
-[^307]: Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Nouvelle teneur selon l’annexe ch. 27 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
+[^289]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mai 2022 (RO 2022 229; FF 2021 626).
+[^290]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mai 2022 (RO 2022 229; FF 2021 626).
+[^291]: RS 0.748.127.192.68
+[^292]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mai 2022 (RO 2022 229; FF 2021 626).
+[^293]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
+[^294]: Nouvelle teneur selon le ch. I 62 de la LF du 14 déc. 1984 relative aux mesures d’économie 1984, en vigueur depuis le 1er janv. 1986 (RO 1985 660; FF 1984 I 1281). Voir aussi la disp. trans. à la fin de ladite loi.
+[^295]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
+[^296]: Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Abrogé par le ch. II 21 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^297]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
+[^298]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2019 (RO 2017 5607, 2018 3841; FF 2016 6913).
+[^299]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974 (RO 1973 1738; FF 1971 I 287).
+[^300]: Introduit par le ch. I de la LF du 6 mai 2020, en vigueur du 7 mai 2020 au 31 déc. 2025 (RO 2020 1493; FF 2020 3563).
+[^301]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2004, en vigueur depuis le 1er sept. 2004 (RO 2004 3867; FF 2003 5688).
+[^302]: RS 0.748.127.192.68
+[^303]: Nouvelle teneur selon le ch. I de la LF du 6 mai 2020, en vigueur du 7 mai 2020 au 31 déc. 2025 (RO 2020 1493; FF 2020 3563).
+[^304]: Nouvelle teneur selon l’annexe ch. 27 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
+[^305]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
+[^306]: Nouvelle teneur selon l’annexe ch. 27 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
+[^307]: Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 376; FF 2022 2651).
 [^308]: Introduits par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Abrogés par le ch. I de la LF du 1er oct. 2010, avec effet au 1er avr. 2011 (RO 2011 1119; FF 2009 4405).
 [^309]: Nouvelle teneur selon l’appendice ch. 18 de la L du 30 avr. 1997 sur l’organisation de la Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
 [^310]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2022, en vigueur depuis le 1er août 2023 (RO 2022 725; FF 2021 2198).
