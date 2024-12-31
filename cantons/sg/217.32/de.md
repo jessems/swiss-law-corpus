@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.32"
 title: "Personalreglement der Universität St.Gallen (HSG)"
 lang: "de"
-version: "2023-09-20"
-source: "https://www.lexfind.ch/tolv/241409/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250684/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17330"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 217.32
 
 Personalreglement der Universität St.Gallen (HSG)
-vom 5. Mai 2014 (Stand 20. September 2023)
+vom 5. Mai 2014 (Stand 1. Januar 2025)
 
 Der Universitätsrat der Universität St.Gallen
 erlässt
@@ -885,6 +885,7 @@ Art. 35
 Art. 35a
 Art. 53
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
@@ -903,6 +904,7 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
+Inhalt geändert
 
 nGS-Fundstelle
 --2024-015
@@ -915,6 +917,7 @@ nGS-Fundstelle
 2022-021
 --------2024-015
 2024-015
+–
 
 Erlassdatum
 05.05.2014
@@ -933,6 +936,7 @@ Erlassdatum
 15.06.2018
 01.03.2024
 01.03.2024
+17.12.2024
 
 Vollzugsbeginn
 01.10.2014
@@ -951,6 +955,7 @@ Vollzugsbeginn
 01.01.2019
 20.09.2023
 20.09.2023
+01.01.2025
 
 Änderungstyp
 Grunderlass
@@ -969,6 +974,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+Inhalt geändert
 
 nGS-Fundstelle
 ----------2022-021
@@ -981,6 +987,7 @@ nGS-Fundstelle
 2024-015
 2024-015
 2024-015
+–
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1000,6 +1007,7 @@ Erlassdatum
 01.03.2024
 01.03.2024
 01.03.2024
+17.12.2024
 
 16
 
@@ -1020,6 +1028,7 @@ Vollzugsbeginn
 20.09.2023
 20.09.2023
 20.09.2023
+01.01.2025
 
 Bestimmung
 Erlass
@@ -1038,8 +1047,9 @@ Art. 15, Abs. 1sexies
 Art. 15a
 Art. 53
 Anhang 1
+Anhang 1
 
-217.32
+217.32
 Anhang 1: Lohn, Zulagen und weitere Entschädigungen (Art. 15 Abs. 1)1
 A Dozierende
 1. Klasse F 1 – Ordentliche Professuren (nur mit Wahlprotokoll)
@@ -1063,31 +1073,31 @@ Monatslohn (× 13)
 10
 11
 
-191'009.00
-194'779.00
-198'549.00
-202'326.80
-206'089.00
-209'861.60
-213'638.10
-217'408.10
-221'156.00
-224'855.80
-228'553.00
-234'243.10
+192'156.90
+195'949.00
+199'741.10
+203'542.30
+207'326.60
+211'122.60
+214'921.20
+218'713.30
+222'484.60
+226'206.50
+229'925.80
+235'649.70
 
-14'693.00
-14'983.00
-15'273.00
-15'563.60
-15'853.00
-16'143.20
-16'433.70
-16'723.70
-17'012.00
-17'296.60
-17'581.00
-18'018.70
+14'781.30
+15'073.00
+15'364.70
+15'657.10
+15'948.20
+16'240.20
+16'532.40
+16'824.10
+17'114.20
+17'400.50
+17'686.60
+18'126.90
 
 2.	Klasse F 5 – Maximum zur Gewinnung oder Erhaltung vorzüglicher
 ordentlicher Professorinnen oder ordentlicher Professoren mit Beschluss
@@ -1104,13 +1114,13 @@ Monatslohn (× 13)
 
 1
 
-261'938.30
+263'511.30
 
-20'149.10
+20'270.10
 
-Stand: 1. Januar 2024.
+Stand: 1. Januar 2025; nachgeführt nach Art. 15 Abs. 1bis dieses Erlasses.
 
-217.32
+217.32
 3. Klasse F 1a – Assoziierte Professuren (nur mit Wahlprotokoll)
 Stufe
 
@@ -1132,31 +1142,31 @@ Monatslohn (× 13)
 10
 11
 
-148'651.10
-151'691.80
-154'731.20
-157'771.90
-160'812.60
-163'853.30
-166'894.00
-169'933.40
-172'974.10
-176'014.80
-179'055.50
-182'096.20
+149'544.20
+152'603.10
+155'660.70
+158'719.60
+161'778.50
+164'837.40
+167'896.30
+170'953.90
+174'012.80
+177'071.70
+180'130.60
+183'189.50
 
-11'434.70
-11'668.60
-11'902.40
-12'136.30
-12'370.20
-12'604.10
-12'838.00
-13'071.80
-13'305.70
-13'539.60
-13'773.50
-14'007.40
+11'503.40
+11'738.70
+11'973.90
+12'209.20
+12'444.50
+12'679.80
+12'915.10
+13'150.30
+13'385.60
+13'620.90
+13'856.20
+14'091.50
 
 4. Klasse F 13 – Ständige Dozenturen II (nur mit Wahlprotokoll)
 Stufe
@@ -1173,24 +1183,24 @@ Monatslohn (× 13)
 4
 5
 
-161'995.60
-166'020.40
-169'552.50
-172'580.20
-176'602.40
-180'469.90
+162'969.30
+167'017.50
+170'571.70
+173'616.30
+177'663.20
+181'554.10
 
-12'461.20
-12'770.80
-13'042.50
-13'275.40
-13'584.80
-13'882.30
+12'536.10
+12'847.50
+13'120.90
+13'355.10
+13'666.40
+13'965.70
 
 Die Zulage für Privatdozierende (PD-Zulage) ist bei den Tarifklassen F1, F5, F1a
 und F13 bereits miteingerechnet.
 
-217.32
+217.32
 5.	Klasse F 2 – Assistenzprofessuren und ständige Dozenturen I
 (nur mit Wahlprotokoll)
 Stufe
@@ -1213,44 +1223,45 @@ Monatslohn (× 13)
 10
 11
 
-124'655.70
-127'700.30
-130'741.00
-133'783.00
-136'823.70
-139'873.50
-142'923.30
-145'971.80
-149'009.90
-152'057.10
-155'117.30
-158'969.20
+125'404.50
+128'467.30
+131'526.20
+134'586.40
+137'645.30
+140'714.60
+143'782.60
+146'849.30
+149'905.60
+152'971.00
+156'049.40
+159'924.70
 
-9'588.90
-9'823.10
-10'057.00
-10'291.00
-10'524.90
-10'759.50
-10'994.10
-11'228.60
-11'462.30
-11'696.70
-11'932.10
-12'228.40
+9'646.50
+9'882.10
+10'117.40
+10'352.80
+10'588.10
+10'824.20
+11'060.20
+11'296.10
+11'531.20
+11'767.00
+12'003.80
+12'301.90
 
 Jahreslohn 100 %
 inkl. 13. Monatslohn
 
 Monatslohn (× 13)
 
-10'583.30
+10'647.00
 
-814.10
+819.00
 
 PD-Zulage
+Stufe
 
-217.32
+217.32
 B	Doktorierende, Assistierende sowie wissenschaftliche Mitarbeiterinnen und
 Mitarbeiter
 1.	Klasse F 4.1 – Doktorierende (mit wenigstens 40 % Forschungszeit
@@ -1268,17 +1279,17 @@ Monatslohn (× 13)
 4
 5
 
-60'599.50
-61'843.60
-63'083.80
-64'329.20
-65'572.00
+60'964.80
+62'215.40
+63'463.40
+64'716.60
+65'967.20
 
-4'661.50
-4'757.20
-4'852.60
-4'948.40
-5'044.00
+4'689.60
+4'785.80
+4'881.80
+4'978.20
+5'074.40
 
 2.	Klasse F 4.2 – Doktorierende (Lehraufträge integriert – Leitung technische
 Übungsgruppen; mit wenigstens 40 % Forschungszeit proportional zum
@@ -1296,19 +1307,19 @@ Monatslohn (× 13)
 4
 5
 
-74'999.50
-76'243.60
-77'483.80
-78'729.20
-79'972.00
+75'450.70
+76'702.60
+77'949.30
+79'202.50
+80'453.10
 
-5'769.20
-5'864.90
-5'960.30
-6'056.10
-6'151.70
+5'803.90
+5'900.20
+5'996.10
+6'092.50
+6'188.70
 
-217.32
+217.32
 3.	Klasse F 4.3 – Assistierende mit Masterabschluss – keine Doktorierende
 Stufe
 
@@ -1325,42 +1336,42 @@ Monatslohn
 4
 5
 
-86'572.20
-88'348.00
-90'121.20
-91'899.60
-93'675.40
+87'093.50
+88'879.70
+90'663.30
+92'452.10
+94'238.30
 
-6'659.40
-6'796.00
-6'932.40
-7'069.20
-7'205.80
+6'699.50
+6'836.90
+6'974.10
+7'111.70
+7'249.10
 
 Stundenlohn*
 Stundenlohn
 Grundbesoldung
 (12 Monatslöhne)
 
-36.50
-37.25
-38.00
-38.75
-39.50
+36.70
+37.45
+38.20
+38.95
+39.70
 
-42.50
-43.40
-44.30
-45.15
-46.05
+42.75
+43.65
+44.50
+45.40
+46.25
 
 Stundenlohn**
 
-46.05
-47.00
-48.00
-48.90
-49.90
+46.30
+47.30
+48.20
+49.20
+50.10
 
 4. Klasse F 6 – Assistierende mit Bachelorabschluss
 Stufe
@@ -1376,32 +1387,32 @@ Monatslohn
 2
 3
 
-64'884.30
-67'414.10
-70'041.40
+65'274.30
+67'819.70
+70'462.60
 
-4'991.10
-5'185.70
-5'387.80
+5'021.10
+5'216.90
+5'420.20
 
 Stundenlohn*
 Stundenlohn
 Grundbesoldung
 (12 Monatslöhne)
 
-27.35
-28.40
-29.50
+27.50
+28.60
+29.70
 
-31.85
-33.10
-34.40
+32.05
+33.30
+34.60
 
 Stundenlohn**
 
-34.50
-35.85
-37.25
+34.70
+36.10
+37.50
 
 5. Klasse F 7 – Assistierende Assessmentstufe/Bachelorstufe
 Stufe
@@ -1418,43 +1429,43 @@ Monatslohn
 3
 4
 
-50'300.90
-53'206.40
-56'106.70
-59'007.00
+50'603.80
+53'527.50
+56'444.70
+59'361.90
 
-3'869.30
-4'092.80
-4'315.90
-4'539.00
+3'892.60
+4'117.50
+4'341.90
+4'566.30
 
 Stundenlohn*
 Stundenlohn
 Grundbesoldung
 (12 Monatslöhne)
 
-21.20
-22.45
-23.65
-24.85
+21.35
+22.55
+23.80
+25.00
 
-24.70
-26.15
-27.60
-28.95
+24.85
+26.25
+27.75
+29.15
 
 Stundenlohn**
 
-26.75
-28.35
-29.90
-31.35
+26.90
+28.45
+30.05
+31.60
 
 Stundenlohn:
 *	Stundenlohn ohne 13. Monatslohn, inkl. pauschaler Abgeltung von Ferien, Feierund Ruhetagen sowie Kurzabsenzen (pauschale Abgeltung auf Basis 23 Ferientage nach Anhang 2 der Personalverordnung vom 13. Dezember 2011, sGS 143.11).
 **	Stundenlohn mit 13. Monatslohn, inkl. pauschaler Abgeltung von Ferien, Feierund Ruhetagen sowie Kurzabsenzen (pauschale Abgeltung auf Basis 23 Ferientage nach Anhang 2 der Personalverordnung vom 13. Dezember 2011, sGS 143.11).
 
-217.32
+217.32
 6.	Klasse F 8 – Wissenschaftliche Mitarbeiterinnen und Mitarbeiter mit
 Doktorat
 Stufe
@@ -1475,27 +1486,27 @@ Monatslohn (× 13)
 9
 10
 
-98'391.80
-102'963.90
-105'280.50
-107'604.90
-109'922.80
-112'240.70
-114'569.00
-116'893.40
-119'203.50
-122'161.00
+98'983.30
+103'582.70
+105'913.60
+108'252.30
+110'583.20
+112'915.40
+115'258.00
+117'595.40
+119'919.80
+122'895.50
 
-7'568.60
-7'920.30
-8'098.50
-8'277.30
-8'455.60
-8'633.90
-8'813.00
-8'991.80
-9'169.50
-9'397.00
+7'614.10
+7'967.90
+8'147.20
+8'327.10
+8'506.40
+8'685.80
+8'866.00
+9'045.80
+9'224.60
+9'453.50
 
 7. Klasse F 9 – Wissenschaftliche Projektleitende
 Stufe
@@ -1518,33 +1529,33 @@ Monatslohn (× 13)
 10
 11
 
-124'655.70
-127'700.30
-130'741.00
-133'783.00
-136'823.70
-139'873.50
-142'923.30
-145'971.80
-149'009.90
-152'057.10
-155'117.30
-158'969.20
+125'404.50
+128'467.30
+131'526.20
+134'586.40
+137'645.30
+140'714.60
+143'782.60
+146'849.30
+149'905.60
+152'971.00
+156'049.40
+159'924.70
 
-9'588.90
-9'823.10
-10'057.00
-10'291.00
-10'524.90
-10'759.50
-10'994.10
-11'228.60
-11'462.30
-11'696.70
-11'932.10
-12'228.40
+9'646.50
+9'882.10
+10'117.40
+10'352.80
+10'588.10
+10'824.20
+11'060.20
+11'296.10
+11'531.20
+11'767.00
+12'003.80
+12'301.90
 
-217.32
+217.32
 C	SNF-finanzierte Mitarbeiterinnen und Mitarbeiter
 1. Klasse F 11 – SNF-Assistierende mit Masterabschluss
 Stufe
@@ -1560,20 +1571,20 @@ Monatslohn (× 13)
 4
 5
 
-78'434.20
-81'370.90
-84'299.80
-88'637.90
-91'910.00
+78'906.10
+81'861.00
+84'806.80
+89'170.90
+92'462.50
 
-6'033.40
-6'259.30
-6'484.60
-6'818.30
-7'070.00
+6'069.70
+6'297.00
+6'523.60
+6'859.30
+7'112.50
 
 2.	Klasse F 10 – SNF-Doktorierende, die ihre Dissertation ausarbeiten
-(bei 100-Prozent-Pensum)
+(bei 100 %-Pensum)
 Stufe
 
 Jahreslohn 100 %
@@ -1585,19 +1596,19 @@ Monatslohn (× 12)
 2
 3
 
-47'748.00
-49'272.00
-50'790.60
+48'036.00
+49'568.40
+51'096.00
 
-3'979.00
-4'106.00
-4'232.55
+4'003.00
+4'130.70
+4'258.00
 
-217.32
-D Ansätze für Lehraufträge ab Frühjahrssemester 2024
+217.32
+D Ansätze für Lehraufträge ab Frühjahrssemester 2025
 Die Auszahlung der Entschädigung erfolgt am Ende jeden Semesters (Herbstsemester [HS] = 31. Januar, Frühjahrssemester [FS] = 31. Juli).
-Die nachfolgend aufgeführten Ansätze weisen die Brutto-Entschädigungen inkl.
-Zuschlägen aus. Davon abgezogen werden die gesetzlichen Sozialabgaben und allfällige Versicherungsleistungen.
+Die nachfolgend aufgeführten Ansätze weisen die Bruttoentschädigungen inkl. Zuschlägen aus. Davon abgezogen werden die gesetzlichen Sozialabgaben und allfällige
+Versicherungsleistungen.
 1.	Ord. Professur im Ruhestand (OR), a. o. Professur im Ruhestand (AOR),
 Professur an einer anderen Univ. (PAH), Honorarprofessur (HP), Honorarprofessur im Ruhestand (HPR), Titularprofessur (TP), Titularprofessur im
 Ruhestand (TPR) sowie Ständige Gastprofessur (SGP)
@@ -1613,11 +1624,11 @@ Sprachveranstaltung
 Bruttoentschädigung
 je Semesterwochenstunde (SWS) in Fr.
 
-4'300.00
-4'300.00
-3'200.00
-2'500.00
-2'900.00
+4'326.00
+4'326.00
+3'219.00
+2'515.00
+2'917.00
 
 ***	Wer im Zeitraum FS 2020 bis HS 2022 wenigstens einmal eine Übungsgruppe
 an der Universität St.Gallen unterrichtete und durch die neue Typisierung der
@@ -1627,7 +1638,7 @@ ist befristet und wird bis zum Vollzugsbeginn des basierend auf der Revision
 des Universitätsgesetzes zu revidierenden Personalreglements der Universität
 St.Gallen (HSG) angewendet.
 
-217.32
+217.32
 2. Privatdozentur (PD)
 Veranstaltungstyp
 
@@ -1641,11 +1652,11 @@ Sprachveranstaltung
 Bruttoentschädigung
 je Semesterwochenstunde (SWS) in Fr.
 
-4'050.00
-4'050.00
-3'000.00
-2'500.00
-2'900.00
+4'074.00
+4'074.00
+3'018.00
+2'515.00
+2'917.00
 
 ***	Wer im Zeitraum FS 2020 bis HS 2022 wenigstens einmal eine Übungsgruppe
 an der Universität St.Gallen unterrichtete und durch die neue Typisierung der
@@ -1668,11 +1679,11 @@ Sprachveranstaltung
 Bruttoentschädigung
 je Semesterwochenstunde (SWS) in Fr.
 
-3'800.00
-3'800.00
-2'850.00
-2'300.00
-2'900.00
+3'823.00
+3'823.00
+2'867.00
+2'314.00
+2'917.00
 
 ***	Wer im Zeitraum FS 2020 bis HS 2022 wenigstens einmal eine Übungsgruppe
 an der Universität St.Gallen unterrichtete und durch die neue Typisierung der
@@ -1682,7 +1693,7 @@ ist befristet und wird bis zum Vollzugsbeginn des basierend auf der Revision
 des Universitätsgesetzes zu revidierenden Personalreglements der Universität
 St.Gallen (HSG) angewendet.
 
-217.32
+217.32
 4.	Lehrbeauftragte/Lehrbeauftragter ohne Promotion oder gleichwertige
 fachspezifische Zusatzausbildung
 Veranstaltungstyp
@@ -1697,12 +1708,12 @@ Unterrichtsassistenz
 Sprachveranstaltung
 Tutorium
 
-3'600.00
-3'600.00
-2'100.00
-2'100.00
-2'700.00
-900.00
+3'622.00
+3'622.00
+2'113.00
+2'113.00
+2'716.00
+905.00
 
 E Alte Gehaltsklassen
 Die folgenden Gehaltsklassen sind für bestehende Anstellungen noch gültig, werden für neue Anstellungen aber nicht mehr verwendet.
@@ -1713,7 +1724,7 @@ Stufe
 Jahreslohn 100 %
 inkl. 13. Monatslohn
 
-Monatslohn (x 13)
+Monatslohn (× 13)
 
 0
 1
@@ -1728,40 +1739,40 @@ Monatslohn (x 13)
 10
 11
 
-130'451.10
-133'603.60
-136'762.60
-139'909.90
-143'066.30
-146'225.30
-149'380.40
-152'532.90
-155'690.60
-158'844.40
-161'995.60
-166'020.40
+131'235.00
+134'407.00
+137'584.20
+140'751.00
+143'925.60
+147'104.10
+150'277.40
+153'449.40
+156'626.60
+159'798.60
+162'969.30
+167'017.50
 
-10'034.70
-10'277.20
-10'520.20
-10'762.30
-11'005.10
-11'248.10
-11'490.80
-11'733.30
-11'976.20
-12'218.80
-12'461.20
-12'770.80
+10'095.00
+10'339.00
+10'583.40
+10'827.00
+11'071.20
+11'315.70
+11'559.80
+11'803.80
+12'048.20
+12'292.20
+12'536.10
+12'847.50
 
-217.32
+217.32
 2. Klasse F 25
 Stufe
 
 Jahreslohn 100 %
 inkl. 13. Monatslohn
 
-Monatslohn (x 13)
+Monatslohn (× 13)
 
 1
 2
@@ -1775,36 +1786,36 @@ Monatslohn (x 13)
 10
 11
 
-94'040.70
-94'794.70
-95'546.10
-96'302.70
-97'056.70
-97'810.70
-98'564.70
-99'320.00
-100'074.00
-100'828.00
-101'578.10
+94'606.20
+95'364.10
+96'120.70
+96'881.20
+97'640.40
+98'398.30
+99'157.50
+99'916.70
+100'675.90
+101'433.80
+102'189.10
 
-7'233.90
-7'291.90
-7'349.70
-7'407.90
-7'465.90
-7'523.90
-7'581.90
-7'640.00
-7'698.00
-7'756.00
-7'813.70
+7'277.40
+7'335.70
+7'393.90
+7'452.40
+7'510.80
+7'569.10
+7'627.50
+7'685.90
+7'744.30
+7'802.60
+7'860.70
 
 Stufe
 
 Jahreslohn 100 %
 inkl. 13. Monatslohn
 
-Monatslohn (x 13)
+Monatslohn (× 13)
 
 1
 2
@@ -1818,40 +1829,40 @@ Monatslohn (x 13)
 10
 11
 
-101'578.10
-102'401.00
-103'214.80
-104'031.20
-104'848.90
-105'664.00
-106'480.40
-107'299.40
-108'118.40
-108'934.80
-109'749.90
+102'189.10
+103'017.20
+103'834.90
+104'656.50
+105'479.40
+106'299.70
+107'120.00
+107'944.20
+108'768.40
+109'590.00
+110'409.00
 
-7'813.70
-7'877.00
-7'939.60
-8'002.40
-8'065.30
-8'128.00
-8'190.80
-8'253.80
-8'316.80
-8'379.60
-8'442.30
+7'860.70
+7'924.40
+7'987.30
+8'050.50
+8'113.80
+8'176.90
+8'240.00
+8'303.40
+8'366.80
+8'430.00
+8'493.00
 
 3. Klasse F 26
 
-217.32
+217.32
 4. Klasse F 27
 Stufe
 
 Jahreslohn 100 %
 inkl. 13. Monatslohn
 
-Monatslohn (x 13)
+Monatslohn (× 13)
 
 1
 2
@@ -1865,36 +1876,36 @@ Monatslohn (x 13)
 10
 11
 
-110'376.50
-111'259.20
-112'139.30
-113'015.50
-113'898.20
-114'773.10
-115'658.40
-116'537.20
-117'416.00
-118'296.10
-119'177.50
+111'039.50
+111'927.40
+112'814.00
+113'695.40
+114'583.30
+115'463.40
+116'353.90
+117'237.90
+118'121.90
+119'007.20
+119'893.80
 
-8'490.50
-8'558.40
-8'626.10
-8'693.50
-8'761.40
-8'828.70
-8'896.80
-8'964.40
-9'032.00
-9'099.70
-9'167.50
+8'541.50
+8'609.80
+8'678.00
+8'745.80
+8'814.10
+8'881.80
+8'950.30
+9'018.30
+9'086.30
+9'154.40
+9'222.60
 
 Stufe
 
 Jahreslohn 100 %
 inkl. 13. Monatslohn
 
-Monatslohn (x 13)
+Monatslohn (× 13)
 
 1
 2
@@ -1908,39 +1919,39 @@ Monatslohn (x 13)
 10
 11
 
-119'177.50
-120'120.00
-121'061.20
-122'005.00
-122'944.90
-123'886.10
-124'833.80
-125'775.00
-126'717.50
-127'658.70
-128'598.60
+119'893.80
+120'841.50
+121'789.20
+122'738.20
+123'683.30
+124'631.00
+125'583.90
+126'530.30
+127'479.30
+128'425.70
+129'370.80
 
-9'167.50
-9'240.00
-9'312.40
-9'385.00
-9'457.30
-9'529.70
-9'602.60
-9'675.00
-9'747.50
-9'819.90
-9'892.20
+9'222.60
+9'295.50
+9'368.40
+9'441.40
+9'514.10
+9'587.00
+9'660.30
+9'733.10
+9'806.10
+9'878.90
+9'951.60
 
 5. Klasse F 28
 
-217.32
+217.32
 F Ansätze für Lehraufträge Frühjahrssemester 2020 bis Herbstsemester 2022
-Noch gültig für Personen, die aufgrund einer Besitzstandswahrung eine Auszahlung nach dem alten System wählen dürfen (vgl. Abschnitt D «Ansätze für Lehraufträge ab Frühjahrssemester 2024» dieses Anhangs). Die untenstehenden, an die
-Teuerung angepassten Sätze gelten ab dem Frühjahrssemester 2024.
+Noch gültig für Personen, die aufgrund einer Besitzstandswahrung eine Auszahlung nach dem alten System wählen dürfen (vgl. Abschnitt D «Ansätze für Lehraufträge ab Frühjahrssemester 2025» dieses Anhangs). Die untenstehenden, an die
+Teuerung angepassten Sätze gelten ab dem Frühjahrssemester 2025.
 Die Auszahlung der Entschädigung erfolgt am Ende jeden Semesters (Herbstsemester [HS] = 31. Januar, Frühjahrssemester [FS] = 31. Juli).
-Die nachfolgend aufgeführten Ansätze weisen die Brutto-Entschädigungen inkl.
-Zuschlägen aus. Davon abgezogen werden die gesetzlichen Sozialabgaben und allfällige Versicherungsleistungen.
+Die nachfolgend aufgeführten Ansätze weisen die Bruttoentschädigungen inkl. Zuschlägen aus. Davon abgezogen werden die gesetzlichen Sozialabgaben und allfällige
+Versicherungsleistungen.
 1.	Ord. Professur im Ruhestand (OR), a. o. Professur im Ruhestand (AOR),
 Professur an einer anderen Univ. (PAH), Honorarprofessur (HP), Honorarprofessur im Ruhestand (HPR), Titularprofessur (TP), Titularprofessur im
 Ruhestand (TPR)
@@ -1954,10 +1965,10 @@ Veranstaltungstyp
 Bruttoentschädigung
 je Semesterwochenstunde (SWS) in Fr.
 
-4'325.00
-4'125.00
-4'125.00
-4'125.00
+4'351.00
+4'150.00
+4'150.00
+4'150.00
 
 2.	Privatdozentur (PD)
 Veranstaltungstyp
@@ -1970,10 +1981,10 @@ Veranstaltungstyp
 Bruttoentschädigung
 je Semesterwochenstunde (SWS) in Fr.
 
-4'100.00
-3'875.00
-3'875.00
-2'950.00
+4'125.00
+3'898.00
+3'898.00
+2'968.00
 
 3. Lehrbeauftragte (LA)
 Veranstaltungstyp
@@ -1986,12 +1997,12 @@ Veranstaltungstyp
 Bruttoentschädigung
 je Semesterwochenstunde (SWS) in Fr.
 
-3'625.00
-3'450.00
-3'450.00
-2'950.00
+3'647.00
+3'471.00
+3'471.00
+2'968.00
 
-217.32
+217.32
 4. Unterrichtsassistenz (UA)
 Veranstaltungstyp
 
@@ -2003,7 +2014,7 @@ Veranstaltungstyp
 Bruttoentschädigung
 je Semesterwochenstunde (SWS) in Fr.
 
-2'100.00
-2'025.00
-900.00
-2'725.00
+2'113.00
+2'037.00
+905.00
+2'741.00
