@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "540.1"
 title: "Gesetz zum Schutz gegen Feuer und Naturelemente"
 lang: "fr"
-version: "2018-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/540.1/versions/2427/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/540.1/versions/3435/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18702"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur la protection contre l'incendie et les éléments naturels
 
 (LPIEN)
 
-du 18.11.1977 (état 01.05.2018)
+du 18.11.1977 (état 01.01.2025)
 
 Le Grand Conseil du canton du Valais
 
@@ -417,7 +417,7 @@ ordonne:
 
 ###### Art. 39 Contributions des compagnies d'assurances contre l'incendie
 
-<sup>1</sup> Les compagnies d'assurances contre l'incendie contribuent aux frais de protection contre le feu par le versement d'une taxe annuelle à un fonds cantonal géré par le département des finances et de l'économie. Ce fonds porte intérêt. \*
+<sup>1</sup> Les compagnies d'assurances contre l'incendie contribuent aux frais de protection contre le feu par le versement d'une taxe annuelle à un fonds cantonal géré par le département des finances et de l'économie. \*
 
 <sup>2</sup> Le Conseil d'Etat détermine cette taxe sur la base des statistiques annuelles fournies par les compagnies et après les avoir entendues. \*
 
@@ -671,6 +671,7 @@ RCV RO/AGS 1978 f 103, d 85, 1979 f 103 | d 103
 | 14.12.2017 | 01.05.2018 | Art. 6 al. 4 | modifié | BO/Abl. 2/2018, 16/2018 |
 | 14.12.2017 | 01.05.2018 | Art. 22 al. 1 | modifié | BO/Abl. 2/2018, 16/2018 |
 | 14.12.2017 | 01.05.2018 | Art. 42 al. 1 | modifié | BO/Abl. 2/2018, 16/2018 |
+| 14.11.2024 | 01.01.2025 | Art. 39 al. 1 | modifié | RO/AGS 2024-147 |
 
 # Tableau des modifications par disposition
 
@@ -789,6 +790,7 @@ RCV RO/AGS 1978 f 103, d 85, 1979 f 103 | d 103
 | Art. 39 al. 1 | 19.05.1999 | 01.01.2000 | modifié | BO/Abl. 27/1999 |
 | Art. 39 al. 1 | 12.03.2014 | 01.01.2015 | modifié | BO/Abl. 15/2014 |
 | Art. 39 al. 1 | 10.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 34/2017 |
+| Art. 39 al. 1 | 14.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-147 |
 | Art. 39 al. 2 | 19.05.1999 | 01.01.2000 | modifié | BO/Abl. 27/1999 |
 | Art. 39 al. 3 | 19.05.1999 | 01.01.2000 | introduit | BO/Abl. 27/1999 |
 | Art. 41 al. 1 | 19.05.1999 | 01.01.2000 | modifié | BO/Abl. 27/1999 |
