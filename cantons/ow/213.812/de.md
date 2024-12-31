@@ -1,19 +1,19 @@
 ---
 jurisdiction: "OW"
 number: "213.812"
-title: "Regierungsratsbeschluss über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2023/2024"
+title: "Regierungsratsbeschluss über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2025/2026"
 lang: "de"
-version: "2023-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/213.812/versions/1748/show_as_json"
+version: "2025-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/213.812/versions/1897/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13392"
 format: "lexwork"
 ---
 
 213.812
 
-Regierungsratsbeschluss<br>über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2023/2024
+Regierungsratsbeschluss<br>über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2025/2026
 
-vom 31.10.2022 (Stand 01.01.2023)
+vom 05.11.2024 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -39,25 +39,25 @@ beschliesst:
 
 ###### Art. 3 Gültigkeitsdauer
 
-<sup>1</sup> Dieser Beschluss gilt ab 1. Januar 2023 bis 31. Dezember 2024.
+<sup>1</sup> Dieser Beschluss gilt ab 1. Januar 2025 bis 31. Dezember 2026.
 
 <sup>2</sup> Er ist dem Bundesamt für Justiz zur Kenntnis zu bringen[^4].
 
-OGS 2022, 23
+OGS 2024, 29
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 31.10.2022 | 01.01.2023 | Erlass | Erstfassung | OGS 2022, 23 |
+| 05.11.2024 | 01.01.2025 | Erlass | Erstfassung | OGS 2024, 29 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 31.10.2022 | 01.01.2023 | Erstfassung | OGS 2022, 23 |
+| Erlass | 05.11.2024 | 01.01.2025 | Erstfassung | OGS 2024, 29 |
 
 [^1]: GDB 213.81
 [^2]: SR 211.412.41
 [^3]: SR 211.412.41
-[^4]: SR 211.412.41 (Art. 36 Abs. 3)
+[^4]: Art. 36 Abs. 3 BewG; SR 211.412.41
