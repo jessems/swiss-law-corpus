@@ -4,16 +4,16 @@ sr: "747.301"
 eli: "https://fedlex.data.admin.ch/eli/cc/1956/1369_1458_1473"
 title: "Ordonnance du 20 novembre 1956 sur la navigation maritime"
 lang: "fr"
-version: "2013-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1369_1458_1473/20130820/fr/xml/fedlex-data-admin-ch-eli-cc-1956-1369_1458_1473-20130820-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1369_1458_1473/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1956-1369_1458_1473-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
 747.301
 
-Ordonnance <br>sur la navigation maritime**<sup>[^1]</sup>**
+Ordonnance <br>sur la navigation maritime<sup>[^1]</sup>
 
-du 20 novembre 1956 (Etat le 20 août 2013)
+du 20 novembre 1956 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -59,104 +59,82 @@ Le Département fédéral de justice et police édicte les instructions nécessa
 
 ###### Art. 5[^12]
 
-Un navire n’est enregistré dans le registre des navires suisses que si toutes les conditions prévues par la loi et par la présente ordonnance sont remplies.
+<sup>1</sup> Les navires des entreprises telles que définies à l’art. 19 de la loi ne sont enregistrés dans le registre des navires suisses que si toutes les conditions prévues par la loi et par la présente ordonnance sont remplies.
 
-### 2.[^13] Domicile ou siège
+<sup>2</sup> Sauf dispositions contraires de la loi ou de la présente ordonnance, les dispositions du code des obligations[^13] relatives à la représentation des entreprises telles que définies à l’art. 19 de la loi s’appliquent.
 
-###### Art. 5a
+### 2. …
 
-Doivent avoir leur domicile ou leur siège en Suisse:
+###### Art. 5a[^14]
 
-- a. le propriétaire d’une entreprise individuelle;
-- b. les trois quarts au moins des associés ou des autres bénéficiaires de parts d’une société en nom collectif, en commandite ou à responsabilité limitée, qui disposent des trois quarts au moins de l’actif social, de la commandite ou du capital social;
-- c. les actionnaires d’une société anonyme ou d’une société en commandite par actions, qui disposent de la majorité, au moins, du capital-actions et d’au moins deux tiers des voix;
-- d. les deux tiers au moins des associés d’une société coopérative, qui disposent en même temps d’au moins deux tiers des parts du capital social.
+### 3. …
 
-### 3.[^14] Nationalité et contrôle
+###### Art. 5b[^15]
 
-###### Art. 5b
-
-<sup>1</sup> Les personnes physiques mentionnées à l’art. 5*a* doivent être des ressortissants suisses.
-
-<sup>2</sup> Si une société commerciale ou une personne morale a des intérêts dans l’entreprise du propriétaire suisse du navire à titre d’associé, de commanditaire, d’actionnaire ou de porteur de parts ou si elle a des droits sur ladite entreprise en qualité d’usufruitier ou à un autre titre, elle doit avoir un caractère indubitablement suisse par ses associés, commanditaires, actionnaires, porteurs de parts ou membres, par les personnes chargées de l’administration, de même que par ses moyens financiers.
-
-<sup>3</sup> Si le maintien du caractère suisse de l’entreprise l’exige, l’Office suisse de la navigation maritime peut exiger que les actionnaires ou les associés qui apportent les fonds propres nécessaires de l’entreprise en vertu de l’art. 24 de la loi, soient des ressortissants suisses domiciliés en Suisse ou des sociétés commerciales ou des personnes morales en mains suisses au sens de l’al. 2.
-
-### 4.[^15] Administration et direction
+### 4.[^16] Administration
 
 ###### Art. 5c
 
-<sup>1</sup> Les deux tiers au moins des membres des organes d’administration et de direction d’une société anonyme, en commandite par actions, à responsabilité limitée ou coopérative doivent être des ressortissants suisses.
+Les entreprises telles que définies à l’art. 19 de la loi doivent avoir leur administration effective en Suisse.
 
-<sup>2</sup> Lorsqu’une seule personne est chargée de l’administration ou de la direction, elle doit avoir son domicile en Suisse. Si l’un de ces organes comprend plusieurs membres, la majorité des membres de chacun d’eux doivent avoir leur domicile en Suisse.
+### 5.[^17] Moyens financiers
 
-<sup>3</sup> Si le maintien du caractère suisse de l’entreprise l’exige, l’Office suisse de la navigation maritime peut exiger que d’autres personnalités dirigeantes d’une société soient des ressortissants suisses domiciliés en Suisse.
-
-### 5.[^16] Moyens financiers
-
-###### Art. 5d
+###### Art. 5d[^18]
 
 <sup>1</sup> Le propriétaire du navire doit disposer de fonds propres représentant au moins 20 % de la valeur comptable des navires enregistrés à son nom. Pour chaque navire dont l’enregistrement est requis, le prix d’achat est considéré comme première valeur comptable.
 
-<sup>2</sup> Si les fonds propres diminuent par suite de pertes, ils ne devront jamais être inférieurs à 8 % de la valeur comptable pendant les cinq exercices annuels suivant la survenance des pertes; si des circonstances exceptionnelles le justifient, l’Office suisse de la navigation maritime peut prolonger ce délai de deux ans au plus.
+<sup>2</sup> Si les fonds propres diminuent par suite de pertes, ils ne devront jamais être inférieurs à 5 % de la valeur comptable pendant les huit exercices annuels suivant la survenance des pertes; si des circonstances exceptionnelles le justifient, l’Office suisse de la navigation maritime peut prolonger ce délai de deux ans au plus.
 
-<sup>3</sup> L’Office suisse de la navigation maritime peut, pour l’acquisition de navires, autoriser que les fonds propres restent inférieurs aux exigences de l’al. 1 s’il y a tout lieu d’espérer que dans le cadre du courant normal des affaires, les fonds propres atteindront à nouveau 20 % de la valeur comptable au cours des cinq prochaines années. Toutefois, les fonds propres ne devront jamais rester inférieurs à huit pour cent de la valeur comptable.
+<sup>3</sup> L’Office suisse de la navigation maritime peut, pour l’acquisition de navires, autoriser que les fonds propres restent inférieurs aux exigences de l’al. 1 s’il y a tout lieu d’espérer que dans le cadre du courant normal des affaires, les fonds propres atteindront à nouveau 20 % de la valeur comptable au cours des huit prochaines années. Toutefois, les fonds propres ne doivent pas être inférieurs à cinq pour cent de la valeur comptable.
 
-<sup>4</sup>
+<sup>4</sup> L’Office suisse de la navigation maritime peut exiger que le propriétaire justifie, en fournissant un certificat de financement complet, l’origine des capitaux engagés dans son navire.
 
-Le propriétaire doit justifier, en fournissant un certificat de financement complet, l’origine des capitaux engagés dans son navire. Sous réserve des dispositions du présent article, le financement intégral d’un navire suisse par des fonds étrangers est possible à la condition:
-
-- a. Qu’il ne soit pas ainsi porté atteinte à l’influence suisse qui doit pouvoir s’exercer sur l’entreprise et la conduite du navire, et
-- b. Que les créanciers étrangers soient obligés d’accepter le remboursement imédiat de leurs fonds à la demande de l’Office suisse de la navigation maritime.
-
-<sup>5</sup> Le propriétaire doit déclarer par écrit que son entreprise ne recouvre ni dissimule aucune influence étrangère.
-
-### 6.[^17] Livres
+### 6.[^19] Livres
 
 ###### Art. 5e
 
-<sup>1</sup> Les capitaux engagés dans l’entreprise du propriétaire ou de l’armateur d’un navire suisse et grâce auxquels il exerce la navigation maritime sous pavillon suisse doivent être spécialement désignés dans le bilan et dans les livres; ils ne peuvent être passés parmi les engagements courants.
+<sup>1</sup> Les capitaux engagés dans l’entreprise du propriétaire suisse d’un navire qui sont utilisés pour le financement d’un navire doivent être spécialement désignés dans le bilan et dans les livres; ils ne peuvent être passés parmi les engagements courants.[^20]
 
-<sup>2</sup> Le registre des actions, s’il s’agit d’une société anonyme, ou le registre des parts sociales, s’il s’agit d’une société coopérative, doivent indiquer le nom des actionnaires ou associés, leur domicile, leur nationalité ainsi que la nature et l’importance de leur participation.
+<sup>2</sup> …[^21]
 
 <sup>3</sup>
 
 Sont considérés comme fonds propres au sens de l’art. 24, al. 1, de la loi:
 
-- a. Dans les sociétés anonymes, les sociétés en commandite par actions, les sociétés à responsabilité limitée et les sociétés coopératives;
+- a. dans les sociétés anonymes, les sociétés en commandite par actions, les sociétés à responsabilité limitée et les sociétés coopératives;
   - 1. le capital libéré (capital-actions, capital social);
   - 2. le capital-participation et les avoirs de chaque actionnaire, associé ou porteur de parts, jusqu’à concurrence du capital non libéré;
-- b. Dans les sociétés en nom collectif et en commandite: les apports de capitaux et les avoirs des associés dont la responsabilité est illimitée, ainsi que les commandites versées;
-- c. Dans les entreprises à raison individuelle: les fonds propres du propriétaire, engagés dans l’entreprise;
+- b. dans les sociétés en nom collectif et en commandite: les apports de capitaux et les avoirs des associés dont la responsabilité est illimitée, ainsi que les commandites versées;
+- c.[^22] dans les entreprises individuelles: les fonds propres du propriétaire de l’entreprise;
 - d. Dans toutes les entreprises: les réserves ouvertes, y compris le report des bénéfices et les provisions qui ne sont pas destinées à couvrir des frais de l’exercice courant.
 
 <sup>4</sup> Un éventuel report des pertes est à déduire des fonds propres.
 
-### 7.[^18] Organe de révision
+### 7.[^23] Organe de révision
 
-###### Art. 5f[^19]
+###### Art. 5f[^24]
 
-<sup>1</sup> Sont reconnues comme organes de révision au sens de l’art. 26 de la loi les entreprises de révision agréées en tant qu’experts-réviseurs conformément à la loi du 16 décembre 2005 sur la surveillance de la révision[^20].
+<sup>1</sup> Sont reconnues comme organes de révision au sens de l’art. 26 de la loi les entreprises de révision agréées en tant qu’experts-réviseurs conformément à la loi du 16 décembre 2005 sur la surveillance de la révision[^25].
 
-<sup>2</sup> Les tâches de l’organe de révision découlent de l’art. 728*a* du code des obligations[^21]. L’organe de révision examine en outre si l’entreprise recouvre ou dissimule une influence étrangère.
+<sup>2</sup> Les tâches de l’organe de révision découlent de l’art. 728*a* du code des obligations[^26]. L’organe de révision examine en outre si l’entreprise recouvre ou dissimule une influence étrangère.
 
 <sup>3</sup> Au demeurant, les dispositions du code des obligations sur la révision applicables aux sociétés anonymes s’appliquent par analogie.
 
 <sup>4</sup> Le Département fédéral des affaires étrangères peut exclure du contrôle de certaines ou de toutes les entreprises de navigation suisses une entreprise de révision qui contrevient aux prescriptions de la présente ordonnance.
 
-### 7a.[^22] Réserve relative à des modifications ultérieures
+### 7a.[^27] Réserve relative à des modifications ultérieures
 
 ###### Art. 5g
 
 Si le propriétaire d’un navire ne remplit plus les conditions d’enregistrement des navires suisses suite à une modification des dispositions de la présente ordonnance, les dispositions des art. 27 à 29 de la loi s’appliquent.
 
-### 8. Armateur non propriétaire[^23]
+### 8. Armateur non propriétaire[^28]
 
-###### Art. 6
+###### Art. 6[^29]
 
-Si l’armateur n’est pas propriétaire du navire, l’Office suisse de la navigation maritime vérifie s’il remplit les conditions légales prévues pour l’armateur suisse. Toutefois, l’armateur peut, comme le propriétaire, déposer pour chaque exercice un rapport de revision d’une institution de revision reconnue, auquel cas il n’y a pas lieu à examen par l’office.
+Si l’armateur n’est pas propriétaire d’un navire, l’Office suisse de la navigation maritime vérifie s’il remplit les conditions légales prévues pour l’armateur suisse.
 
-### 9.[^24] Requête d’enregistrement
+### 9.[^30] Requête d’enregistrement
 
 ###### Art. 7
 
@@ -172,87 +150,108 @@ La requête d’enregistrement d’un navire dans le registre des navires suisse
 
 <sup>2</sup>
 
-A l’appui de sa requête, le propriétaire doit:
+À l’appui de sa requête, le propriétaire doit:
 
 - a. Produire la déclaration d’état conforme, l’admission à la navigation et l’approbation du nom, délivrées pour le navire à enregistrer par l’Office suisse de la navigation maritime, ainsi que le titre de propriété;
-- b. Etablir que le navire, s’il avait été enregistré précédemment dans un autre Etat, a été radié du registre de cet Etat ou que la radiation interviendra au moment de l’enregistrement en Suisse;
-- c. Déclarer par écrit qu’il n’a pas requis et ne se propose pas de requérir l’enregistrement du navire dans le registre d’un autre Etat;
-- d. Etablir que le navire n’est grevé d’aucun droit de gage conventionnel ou, s’il en est grevé, que le créancier gagiste consent à ce que sa créance soit inscrite dans le registre des navires suisses, en francs suisses, et soumise au droit suisse et, s’il est étranger, prouver que la constitution de son droit de gage est admise conformément à l’art. 5d, al. 4.
+- b. Établir que le navire, s’il avait été enregistré précédemment dans un autre État, a été radié du registre de cet État ou que la radiation interviendra au moment de l’enregistrement en Suisse;
+- c. Déclarer par écrit qu’il n’a pas requis et ne se propose pas de requérir l’enregistrement du navire dans le registre d’un autre État;
+- d. Établir que le navire n’est grevé d’aucun droit de gage conventionnel ou, s’il en est grevé, que le créancier gagiste consent à ce que sa créance soit inscrite dans le registre des navires suisses, en francs suisses, et soumise au droit suisse et, s’il est étranger, prouver que la constitution de son droit de gage est admise conformément à l’art. 5d, al. 4.
 
 <sup>3</sup> Le propriétaire est tenu de porter, sans délai, toute modification des faits énumérés ci-dessus à la connaissance de l’Office du registre des navires suisses, lequel en informera l’Office suisse de la navigation maritime.
 
-## II. Classification des navires[^25]
+## II. Classification des navires[^31]
 
 ###### Art. 8
 
-<sup>1</sup> Les navires suisses doivent avoir la cote la plus élevée d’une société de classification reconnue par l’Office suisse de la navigation maritime.
+<sup>1</sup> Les navires suisses doivent avoir la classe commerciale d’une société de classification reconnue par l’Office suisse de la navigation maritime.[^32]
 
 <sup>2</sup> Sont réservés les certificats de navigabilité établis pour des voyages isolés.
 
-## III. Armement des navires et prescriptions de sécurité[^26]
+## III. Conventions internationales[^33]
 
-### 1. Application de conventions internationales
+### 1. Application[^34]
 
-###### Art. 9[^27]
+###### Art. 9[^35]
 
 <sup>1</sup>
 
-Les conventions internationales ci-après s’appliquent dans leur teneur la plus récente aux navires suisses, à leur armement et à leur sécurité, à la sauvegarde de la vie humaine en mer et à la protection des eaux de la mer, ainsi qu’à la formation des gens de mer:
+Les conventions internationales ci-après s’appliquent dans leur teneur la plus récente aux navires suisses, à leur armement et à leur sécurité, à la sauvegarde de la vie humaine en mer et à la protection des eaux de la mer, aux conditions de travail sur les navires suisses ainsi qu’à la formation des gens de mer:[^36]
 
-- a. Convention internationale du 5 avril 1966[^28] sur les lignes de charge;
-- b. Convention internationale du 1<sup>er</sup> novembre 1974[^29] et protocole du 17 février 1978[^30] pour la sauvegarde de la vie humaine en mer;
-- c. Convention du 20 octobre 1972[^31] sur le règlement international pour prévenir les abordages en mer;
-- d. Règlement des radiocommunications annexé à la Convention internationale des télécommunications du 6 novembre 1982[^32];
-- e. Convention internationale du 2 novembre 1973 pour la prévention de la pollution par les navires au sens du protocole du 17 février 1978[^33];
-- f. Convention internationale du 7 juillet 1978[^34] sur les normes de formation des gens de mer, de délivrance des brevets et de veille;
-- g.[^35] Convention internationale du 30 novembre 1990[^36] sur la préparation, la lutte et la coopération en matière de pollution par les hydrocarbures;
-- h.[^37] Convention du travail maritime du 23 février 2006 sur les conditions d’emploi dans la navigation en haute mer[^38].[^39]
+- a. Convention internationale du 5 avril 1966[^37] sur les lignes de charge;
+- b. Convention internationale du 1<sup>er</sup> novembre 1974[^38] et protocole du 17 février 1978[^39] pour la sauvegarde de la vie humaine en mer;
+- c. Convention du 20 octobre 1972[^40] sur le règlement international pour prévenir les abordages en mer;
+- d.[^41] …
+- e.[^42] Protocole du 17 février 1978 relatif à la Convention internationale de 1973 pour la prévention de la pollution par les navires[^43] et protocole du 26 septembre 1997 modifiant la Convention internationale de 1973 pour la prévention de la pollution par les navires, telle que modifiée par le protocole de 1978 y relatif[^44];
+- f. Convention internationale du 7 juillet 1978[^45] sur les normes de formation des gens de mer, de délivrance des brevets et de veille;
+- g.[^46] Convention internationale du 30 novembre 1990[^47] sur la préparation, la lutte et la coopération en matière de pollution par les hydrocarbures;
+- h.[^48] Convention du travail maritime du 23 février 2006 sur les conditions d’emploi dans la navigation en haute mer[^49];
+- i.[^50] Convention internationale du 23 juin 1969 sur le jaugeage des navires[^51].[^52]
 
 <sup>2</sup> Les dispositions des conventions internationales mentionnées à l’al. 1 s’appliquent également aux navires suisses jaugeant moins de 500 t brutes; toutefois, l’Office suisse de la navigation maritime peut, dans des cas particuliers, accorder à ces navires des dérogations en tant que la sécurité nécessaire et la sauvegarde de la vie humaine en mer sont assurées.
 
-<sup>3</sup> Il n’est pas permis d’immerger à la mer des déchets radioactifs du bord des navires suisses.
-
-<sup>4</sup> Sont réservées les prescriptions de l’Entreprise des PTT[^40] relatives à l’installation et à l’exploitation d’appareils de radiotélégraphie et radiotéléphonie à bord des navires en conformité avec la convention internationale du 1<sup>er</sup> novembre 1974 et du protocole du 17 février 1978 pour la sauvegarde de la vie humaine en mer.[^41]
+<sup>3</sup> et <sup>4</sup> …[^53]
 
 ### 2. Autorité compétente et contrôle
 
 ###### Art. 10
 
-<sup>1</sup> Lorsqu’une convention internationale déclarée applicable renvoie à la compétence ou aux attributions du gouvernement ou de l’administration de l’Etat dans les registres duquel le navire est enregistré, l’autorité compétente pour le navire suisse est l’Office suisse de la navigation maritime. Sont réservées les attributions de l’Entreprise des PTT relativement aux installations de radiotélégraphie et de radiotéléphonie.
+<sup>1</sup> Lorsqu’une convention internationale déclarée applicable renvoie à la compétence ou aux attributions du gouvernement ou de l’administration de l’État dans les registres duquel le navire est enregistré, l’autorité compétente pour le navire suisse est l’Office suisse de la navigation maritime. Sont réservées les attributions de l’Office fédéral de la communication (OFCOM) relativement aux installations de radiotélégraphie et de radiotéléphonie.[^54]
 
-<sup>2</sup> Lorsqu’une convention internationale déclarée applicable exige la possession de certificats, il y a lieu de vérifier la régularité de leur contenu dans les délais prescrits.[^42]
+<sup>2</sup> Lorsqu’une convention internationale déclarée applicable exige la possession de certificats, il y a lieu de vérifier la régularité de leur contenu dans les délais prescrits.[^55]
 
-### 3. Moyens de chargement
+### 3. Prescriptions relatives aux moyens de chargement, y compris les inspections et les révisions[^56]
 
-###### Art. 11[^43]
+###### Art. 11[^57]
 
-<sup>1</sup> Les moyens de chargement d’un navire suisse doivent répondre aux prescriptions d’une organisation de contrôle reconnue à cet effet en matière de navigation maritime et qui tiennent compte des dispositions de la convention n<sup>o</sup> 32 de l’organisation internationale du travail concernant la protection des travailleurs occupés au chargement et au déchargement des bateaux contre les accidents (revisée en 1932)[^44].
+<sup>1</sup> Les moyens de chargement d’un navire suisse doivent répondre aux prescriptions d’une organisation de contrôle reconnue à cet effet en matière de navigation maritime et qui tiennent compte des dispositions de la convention n<sup>o</sup> 32 de l’organisation internationale du travail concernant la protection des travailleurs occupés au chargement et au déchargement des bateaux contre les accidents (revisée en 1932)[^58].
 
 <sup>2</sup> Les inspections périodiques des moyens de chargement doivent être effectuées conformément aux prescriptions de l’organisation de contrôle reconnue et en tenant compte des dispositions de la convention précitée. Le capitaine du navire suisse doit en outre faire procéder une fois par an au moins à la revision et à la mise en état de l’ensemble des moyens de chargement.
 
 <sup>3</sup> Le résultat des inspections et revisions doit être consigné dans un livre spécialement ouvert pour ces contrôles. Les certificats et le livre de contrôle doivent toujours se trouver à bord.
 
-## IV. Composition de l’équipage[^45]
+### 3a.[^59] Élimination des déchets
+
+###### Art. 11a
+
+<sup>1</sup> Il est interdit de rejeter à la mer des déchets ou d’autres substances du bord des navires suisses.
+
+<sup>2</sup> Est réservée l’élimination de déchets liée à l’exploitation des navires conformément au Protocole du 17 février 1978 relatif à la Convention internationale de 1973 pour la prévention de la pollution par les navires[^60].
+
+### 3b.[^61] Incinération des déchets
+
+###### Art. 11b
+
+<sup>1</sup> Il est interdit d’incinérer des déchets ou d’autres substances à bord des navires suisses en mer.
+
+<sup>2</sup> Est réservée l’incinération de déchets liée à l’exploitation des navires conformément au Protocole du 17 février 1978 relatif à la Convention internationale de 1973 pour la prévention de la pollution par les navires[^62].
+
+### 3c .[^63] Systèmes antisalissure
+
+###### Art. 11c
+
+Il est interdit d’appliquer, de réappliquer ou d’utiliser sur les navires suisses les systèmes antisalissure mentionnés à l’annexe 1 de la Convention internationale du 5 octobre 2001 sur le contrôle des systèmes antisalissure nuisibles sur les navires[^64].
+
+## IV. Composition de l’équipage[^65]
 
 ###### Art. 12
 
 <sup>1</sup> L’effectif de l’équipage d’un navire suisse doit, par le nombre et par les qualifications, et compte tenu des usages en vigueur dans la navigation maritime, être suffisant pour que la sécurité du navire et de la navigation ainsi que la sauvegarde de la vie humaine en mer soient assurées, pour que le service du navire puisse se faire de façon bien ordonnée, que les prescriptions sur la durée du travail puissent être respectées, et que tout surmenage de l’équipage par des heures de travail supplémentaires puisse dans toute la mesure du possible être évité.
 
-2 L’Office suisse de la navigation maritime, en exécution des résolutions de l’Organisation internationale de la navigation maritime et après avoir entendu les milieux intéressés, décide de l’effectif minimum de l’équipage et délivre ensuite un certificat.[^46]
+<sup>2</sup> L’Office suisse de la navigation maritime, en exécution des résolutions de l’Organisation internationale de la navigation maritime et après avoir entendu les milieux intéressés, décide de l’effectif minimum de l’équipage et délivre ensuite un certificat.[^66]
 
-## V. Logement de l’équipage[^47]
+## V. Logement de l’équipage[^67]
 
 ### 1. Application de conventions internationales
 
-###### Art. 13[^48]
+###### Art. 13[^68]
 
 ### 2. Attributions de l’autorité
 
 ###### Art. 14
 
-S’agissant des navires construits et achevés avant l’année 1953, mais déjà enregistrés, de même que des navires jaugeant moins de 500 t brutes, l’Office suisse de la navigation maritime peut dans chaque cas particulier, après avoir entendu les milieux intéressés et compte tenu des circonstances, ordonner les modifications qui paraissent raisonnables et praticables ainsi que l’adaptation du navire aux exigences de la convention internationale du 18 juin 1949[^49] concernant le logement de l’équipage à bord.
+S’agissant des navires construits et achevés avant l’année 1953, mais déjà enregistrés, de même que des navires jaugeant moins de 500 t brutes, l’Office suisse de la navigation maritime peut dans chaque cas particulier, après avoir entendu les milieux intéressés et compte tenu des circonstances, ordonner les modifications qui paraissent raisonnables et praticables ainsi que l’adaptation du navire aux exigences de la convention internationale du 18 juin 1949[^69] concernant le logement de l’équipage à bord.
 
-# Chapitre III. De la mention et de l’annotation de la location <br>du navire et de l’affrètement[^50]
+# Chapitre III. De la mention et de l’annotation de la location <br>du navire et de l’affrètement[^70]
 
 ###### Art. 15
 
@@ -262,7 +261,7 @@ S’agissant des navires construits et achevés avant l’année 1953, mais déj
 
 <sup>3</sup> La mention est radiée sur requête écrite du propriétaire et du locataire. Si le contrat de location est venu à expiration, le locataire et le propriétaire peuvent chacun exiger de l’autre que celui-ci consente à la radiation de la mention. Le locataire a de même ce droit lorsque le propriétaire a renoncé à la mention.
 
-<sup>4</sup> Les art. 81 et 82 de l’ordonnance du 23 septembre 2011 sur le registre foncier[^51] s’appliquent par analogie à l’annotation d’un contrat de location conformément à l’art. 92, al. 4, et d’un affrètement conformément à l’art. 94, al. 3, de la loi.[^52]
+<sup>4</sup> Les art. 81 et 82 de l’ordonnance du 23 septembre 2011 sur le registre foncier[^71] s’appliquent par analogie à l’annotation d’un contrat de location conformément à l’art. 92, al. 5, et d’un affrètement conformément à l’art. 94, al. 3, de la loi.[^72]
 
 # Chapitre IV. Réglementation du travail en mer
 
@@ -272,9 +271,9 @@ S’agissant des navires construits et achevés avant l’année 1953, mais déj
 
 <sup>1</sup> Le capitaine doit, en inscrivant les marins de moins de 18 ans sur le rôle d’équipage, y signaler particulièrement leur date de naissance.
 
-<sup>2</sup> Les personnes de moins de 16 ans ne peuvent pas être employées à bord d’un navire suisse.[^53]
+<sup>2</sup> Les personnes de moins de 16 ans ne peuvent pas être employées à bord d’un navire suisse.[^73]
 
-<sup>3</sup> …[^54]
+<sup>3</sup> …[^74]
 
 ## II. Examen médical
 
@@ -282,9 +281,9 @@ S’agissant des navires construits et achevés avant l’année 1953, mais déj
 
 ###### Art. 17
 
-<sup>1</sup> Nul ne peut être engagé à bord d’un navire suisse s’il ne présente un certificat médical attestant qu’il est apte au travail qui lui incombera et qu’il est exempt de toute maladie pouvant mettre en danger les autres personnes qui se trouvent à bord. Le certificat doit être établi par un médecin indépendant et reconnu dans le pays où l’examen a lieu.[^55]
+<sup>1</sup> Nul ne peut être engagé à bord d’un navire suisse s’il ne présente un certificat médical attestant qu’il est apte au travail qui lui incombera et qu’il est exempt de toute maladie pouvant mettre en danger les autres personnes qui se trouvent à bord. Le certificat doit être établi par un médecin indépendant et reconnu dans le pays où l’examen a lieu.[^75]
 
-<sup>2</sup> Les modalités de l’examen médical doivent répondre aux prescriptions de la formule de certificat d’aptitude physique, éditée par l’Office suisse de la navigation maritime. L’Office de la navigation maritime peut exceptionnellement permettre des dérogations à certaines exigences minimales prévues dans le certificat d’aptitude physique, lorsqu’il n’est pas indispensable d’y satisfaire pour exercer une fonction à bord.[^56]
+<sup>2</sup> Les modalités de l’examen médical doivent répondre aux prescriptions de la formule de certificat d’aptitude physique, éditée par l’Office suisse de la navigation maritime. L’Office de la navigation maritime peut exceptionnellement permettre des dérogations à certaines exigences minimales prévues dans le certificat d’aptitude physique, lorsqu’il n’est pas indispensable d’y satisfaire pour exercer une fonction à bord.[^76]
 
 <sup>3</sup> Le premier examen médical doit avoir lieu avant le premier enrôlement à bord d’un navire suisse.
 
@@ -292,9 +291,9 @@ S’agissant des navires construits et achevés avant l’année 1953, mais déj
 
 ###### Art. 18
 
-<sup>1</sup> Chaque marin doit subir un nouvel examen médical tous les deux ans au moins. Les jeunes gens de moins de 18 ans doivent subir cet examen chaque année.[^57]
+<sup>1</sup> Chaque marin doit subir un nouvel examen médical tous les deux ans au moins. Les jeunes gens de moins de 18 ans doivent subir cet examen chaque année.[^77]
 
-<sup>2</sup> …[^58]
+<sup>2</sup> …[^78]
 
 <sup>3</sup> En outre, un nouvel examen médical répondant aux circonstances doit avoir lieu lorsqu’un marin a subi une grave maladie ou un grave accident, ou bien lorsque son comportement à bord donne lieu de supposer que ses capacités visuelles, auditives ou de distinction des couleurs ont baissé.
 
@@ -304,7 +303,7 @@ S’agissant des navires construits et achevés avant l’année 1953, mais déj
 
 <sup>1</sup> En cas d’urgence, le consulat de Suisse ou, si celui-ci n’est pas accessible, l’autorité locale compétente peut autoriser l’enrôlement d’un marin sans examen médical préalable à la réserve que celui-ci soit demandé au premier port où le navire fera escale.
 
-<sup>2</sup> Si, après examen médical, le certificat d’aptitude physique est refusé au marin, celui-ci peut demander à se soumettre à ses frais à un nouvel examen effectué par un ou plusieurs médecins indépendants.[^59]
+<sup>2</sup> Si, après examen médical, le certificat d’aptitude physique est refusé au marin, celui-ci peut demander à se soumettre à ses frais à un nouvel examen effectué par un ou plusieurs médecins indépendants.[^79]
 
 ## III. Certificats de capacité
 
@@ -312,21 +311,21 @@ S’agissant des navires construits et achevés avant l’année 1953, mais déj
 
 ###### Art. 20
 
-<sup>1</sup> Lorsque les conditions prévues sont remplies, l’Office suisse de la navigation maritime délivre des certificats de capacité aux capitaines et aux officiers du pont et aux officiers mécaniciens, aux personnes fonctionnant dans l’équipe d’exploitation des embarcations et radeaux de sauvetage ainsi qu’à celles effectuant le service de quart; l’Entreprise des PTT fait de même pour les radiotélégraphistes du bord.[^60]
+<sup>1</sup> Lorsque les conditions prévues sont remplies, l’Office suisse de la navigation maritime délivre des certificats de capacité aux capitaines, aux officiers du pont, aux officiers mécaniciens, aux personnes fonctionnant dans l’équipe d’exploitation des embarcations et radeaux de sauvetage et à à celles effectuant le service de quart; l’OFCOM fait de même pour les radiotélégraphistes du bord.[^80]
 
-<sup>2</sup> Des certificats de capacité suisses peuvent également être délivrés à des ressortissants étrangers employés à bord d’un navire suisse, lorsqu’ils doivent posséder de tels documents pour l’exercice de leur activité à bord.[^61]
+<sup>2</sup> Des certificats de capacité suisses peuvent également être délivrés à des ressortissants étrangers employés à bord d’un navire suisse, lorsqu’ils doivent posséder de tels documents pour l’exercice de leur activité à bord.[^81]
 
 <sup>3</sup> Celui qui veut obtenir un certificat de capacité suisse doit établir qu’il a atteint l’âge maximum fixé, qu’il a réussi l’examen prévu et qu’il a servi à bord d’un navire pendant la durée de navigation prescrite. Les exigences posées ne valent que pour l’aventure au long cours. Pour des trajets plus limités, l’Office suisse de la navigation maritime fixe dans chaque cas, compte tenu des dispositions en vigueur dans le pays de la formation professionnelle, les exigences moins sévères qui doivent être remplies.
 
-<sup>4</sup> Dans des cas motivés, l’Office suisse de la navigation maritime peut délivrer un certificat de capacité provisoire d’une durée de validité limitée. Ce faisant, il tient compte des dispositions des conventions internationales applicables.[^62]
+<sup>4</sup> Dans des cas motivés, l’Office suisse de la navigation maritime peut délivrer un certificat de capacité provisoire d’une durée de validité limitée. Ce faisant, il tient compte des dispositions des conventions internationales applicables.[^82]
 
-### 2. Age minimum et examen
+### 2. Âge minimum et examen
 
 ###### Art. 21
 
-<sup>1</sup> L’âge minimum est de 23 ans pour le capitaine et le premier officier mécanicien, de 21 ans pour le premier officier du pont et le deuxième officier mécanicien et de 20 ans pour tous les autres officiers des services du pont et des machines, ainsi que pour les radiotélégraphistes.[^63]
+<sup>1</sup> L’âge minimum est de 23 ans pour le capitaine et le premier officier mécanicien, de 21 ans pour le premier officier du pont et le deuxième officier mécanicien et de 20 ans pour tous les autres officiers des services du pont et des machines, ainsi que pour les radiotélégraphistes.[^83]
 
-<sup>2</sup> L’examen pour chaque grade doit être passé à une école de navigation maritime reconnue par l’Office suisse de la navigation maritime, les prescriptions de cette école relatives à cet examen étant alors déterminantes. Pour les radiotélégraphistes et leurs assistants, l’examen est toutefois passé auprès de l’Entreprise des PTT.
+<sup>2</sup> L’examen pour chaque grade doit être passé à une école de navigation maritime reconnue par l’Office suisse de la navigation maritime, les prescriptions de cette école relatives à cet examen étant alors déterminantes. Pour les radiotélégraphistes et leurs assistants, l’examen est toutefois passé auprès de l’OFCOM.[^84]
 
 <sup>3</sup>
 
@@ -334,7 +333,7 @@ Le troisième et le quatrième officiers mécaniciens ne sont pas tenus de passe
 
 - a. De l’accomplissement à terre d’un apprentissage approprié;
 - b. D’une recommandation de l’armateur quant à leurs aptitudes;
-- c. De la participation à un cours pratique agréé de lutte contre l’incendie.[^64]
+- c. De la participation à un cours pratique agréé de lutte contre l’incendie.[^85]
 
 ### 3. Durée de navigation prescrite
 
@@ -347,7 +346,7 @@ La navigation à bord d’un navire de mer exigée pour l’obtention d’un cer
 - – pour le certificat de capacité de capitaine: un an à titre de premier officier du pont ou deux ans à titre de deuxième officier;
 - – pour le certificat de capacité de premier officier du pont: un an à titre de troisième officier du pont faisant le service de quart;
 - – pour le certificat de capacité de deuxième officier du pont: quatre ans dans le personnel du pont, dont un an au moins à titre de matelot qualifié, ou un an et demi de service sur le pont à titre d’aspirant officier ou de troisième officier;
-- – pour le certificat de capacité de troisième officier du pont: deux ans et demi de service dans le personnel du pont dont un an à titre de matelot qualifié ou un an de service sur le pont à titre d’aspirant officier.[^65]
+- – pour le certificat de capacité de troisième officier du pont: deux ans et demi de service dans le personnel du pont dont un an à titre de matelot qualifié ou un an de service sur le pont à titre d’aspirant officier.[^86]
 
 <sup>2</sup> Pour les officiers mécaniciens, les prescriptions du pays de la formation professionnelle ou de l’examen sont applicables au service d’atelier et à la navigation requise. Toutefois, le troisième officier doit avoir fonctionné au moins une année à titre de quatrième officier et celui-ci au moins une année à titre d’aide-mécanicien à bord d’un navire.
 
@@ -359,15 +358,15 @@ La navigation à bord d’un navire de mer exigée pour l’obtention d’un cer
 
 ###### Art. 23
 
-<sup>1</sup> La durée normale du travail des officiers et des marins du service du pont, du service des machines et du service radiotélégraphique qui sont de quart est de huit heures par jour en mer ainsi que les jours de départ et d’arrivée, dimanches et jours fériés compris. Le jour de l’An, Vendredi Saint, le Lundi de Pâques, l’Ascension, le Lundi de Pentecôte, le jour de Noël et le lendemain de Noël sont considérés comme des jours fériés légaux en mer et dans les ports.[^66]
+<sup>1</sup> La durée normale du travail des officiers et des marins du service du pont, du service des machines et du service radiotélégraphique qui sont de quart est de huit heures par jour en mer ainsi que les jours de départ et d’arrivée, dimanches et jours fériés compris. Le jour de l’An, Vendredi Saint, le Lundi de Pâques, l’Ascension, le Lundi de Pentecôte, le jour de Noël et le lendemain de Noël sont considérés comme des jours fériés légaux en mer et dans les ports.[^87]
 
 <sup>2</sup> Les journées de travail accomplies en mer le dimanche ou des jours fériés légaux doivent être compensées par autant de journées de congé dans un port, au gré du capitaine. Si cette compensation est impossible faute de temps ou pour d’autres raisons impérieuses, chaque journée de congé non accordée doit être remplacée par une indemnité au montant d’un trentième du salaire de base mensuel convenu, allocation de logement et de nourriture exclue.
 
 <sup>3</sup> Au port et en rade, la durée normale du travail des officiers et des marins du service de pont, du service des machines et du service radiotélégraphique est de huit heures par jour du lundi au vendredi et de cinq heures le samedi.
 
-<sup>4</sup> Les services de piquet au port et en rade du dimanche et des jours fériés légaux, ainsi que durant la nuit, doivent être compensés par des congés de même durée ou par le paiement d’une indemnité fixée dans le contrat d’engagement.[^67]
+<sup>4</sup> Les services de piquet au port et en rade du dimanche et des jours fériés légaux, ainsi que durant la nuit, doivent être compensés par des congés de même durée ou par le paiement d’une indemnité fixée dans le contrat d’engagement.[^88]
 
-<sup>5</sup> Au port et en rade, le service de garde du dimanche et des jours fériés légaux doit être compensé par le paiement d’heures supplémentaires; est également réputé heures supplémentaires le service de garde la nuit dépassant la durée normale du travail selon l’al. 3.[^68]
+<sup>5</sup> Au port et en rade, le service de garde du dimanche et des jours fériés légaux doit être compensé par le paiement d’heures supplémentaires; est également réputé heures supplémentaires le service de garde la nuit dépassant la durée normale du travail selon l’al. 3.[^89]
 
 #### b. Marins qui ne sont pas de quart
 
@@ -379,7 +378,7 @@ La navigation à bord d’un navire de mer exigée pour l’obtention d’un cer
 
 <sup>3</sup> Au port et en rade, la durée normale du travail est de huit heures par jour du lundi au vendredi et de cinq heures le samedi.
 
-<sup>4</sup> Les services de piquet ou de garde au port et en rade du dimanche et des jours fériés légaux, ainsi que durant la nuit, sont réglés par les dispositions de l’art. 23, al. 4 et 5.[^69]
+<sup>4</sup> Les services de piquet ou de garde au port et en rade du dimanche et des jours fériés légaux, ainsi que durant la nuit, sont réglés par les dispositions de l’art. 23, al. 4 et 5.[^90]
 
 #### c. Marins des services généraux
 
@@ -387,7 +386,7 @@ La navigation à bord d’un navire de mer exigée pour l’obtention d’un cer
 
 <sup>1</sup> La durée normale du travail dans les services généraux est de neuf heures par jour tant les jours ouvrables que le dimanche et les jours fériés, et tant si le navire est en mer que s’il est au port ou en rade. Toutefois, le dimanche et les jours fériés légaux, le travail nécessaire doit, en règle générale, être limité au service et à l’alimentation de l’équipage et des passagers éventuels.
 
-<sup>2</sup> Pour le travail fourni les dimanches, le marin des services généraux a droit au moins à deux journées de congé par mois. Il a, en outre, droit à un jour de congé pour le travail fourni chaque jour férié légal.[^70]
+<sup>2</sup> Pour le travail fourni les dimanches, le marin des services généraux a droit au moins à deux journées de congé par mois. Il a, en outre, droit à un jour de congé pour le travail fourni chaque jour férié légal.[^91]
 
 <sup>3</sup> Les jours de congé sont accordés dans un port au gré du capitaine. Si ces congés sont impossibles faute de temps ou pour d’autres raisons impérieuses, chaque journée de congé non accordée doit être remplacée par une indemnité au montant d’un trentième du salaire de base mensuel convenu, allocation de logement et de nourriture exclue.
 
@@ -399,11 +398,11 @@ La navigation à bord d’un navire de mer exigée pour l’obtention d’un cer
 
 <sup>1</sup> Le service des officiers et des marins du service de pont et des machines est, en mer et au long cours, réparti chaque jour en trois quarts.
 
-<sup>2</sup> Dans le grand cabotage, à bord des navires ne jaugeant pas plus de 1000 t brutes où le peu de place ne permet pas de loger trois équipes de quart, le service peut être réparti en deux quarts seulement. Sur tous les navires dans le grand cabotage ainsi que sur les navires ne jaugeant pas plus de 4000 t brutes, indépendamment des voyages le capitaine peut être incorporé au service de quart. Sont réputés grand cabotage la navigation entre tous les ports de l’Europe, ceux de la Méditerranée et de la mer Noire, ainsi que les trajets de même genre dans les parages d’outre-mer.[^71]
+<sup>2</sup> Dans le grand cabotage, à bord des navires ne jaugeant pas plus de 1000 t brutes où le peu de place ne permet pas de loger trois équipes de quart, le service peut être réparti en deux quarts seulement. Sur tous les navires dans le grand cabotage ainsi que sur les navires ne jaugeant pas plus de 4000 t brutes, indépendamment des voyages le capitaine peut être incorporé au service de quart. Sont réputés grand cabotage la navigation entre tous les ports de l’Europe, ceux de la Méditerranée et de la mer Noire, ainsi que les trajets de même genre dans les parages d’outre-mer.[^92]
 
 <sup>3</sup> Les marins qui ne sont pas répartis en quarts ainsi que les marins des services généraux fournissent en mer leurs heures de travail dans les limites d’un laps de temps de treize heures consécutives.
 
-<sup>4</sup> Les radiotélégraphistes font on mer des services quotidiens de huit heures conformément au règlement des radiocommunications annexé à la convention internationale des télécommunications du 6 novembre 1982[^72]. L’Office suisse de la navigation maritime peut, après avoir entendu les milieux intéressés, les libérer du service de quart lorsque le navire est équipé d’appareils télégraphiques automatiques supplémentaires. Une fois terminés les travaux éventuels d’entretien ou de réparation des appareils électroniques, ils peuvent être affectés par le capitaine à des travaux d’écriture ou à d’autres travaux administratifs.[^73]
+<sup>4</sup> Les radiotélégraphistes font en mer des services quotidiens de huit heures conformément au Règlement des radiocommunications du 17 novembre 1995[^93] annexé à la Constitution du 22 décembre 1992 de l’Union internationale des télécommunications[^94] et à la Convention du 22 décembre 1992 de l’Union internationale des télécommunications[^95]. L’Office suisse de la navigation maritime peut, après avoir entendu les milieux intéressés, les libérer du service de quart lorsque le navire est équipé d’appareils télégraphiques automatiques supplémentaires. Une fois terminés les travaux éventuels d’entretien ou de réparation des appareils électroniques, ils peuvent être affectés par le capitaine à des travaux d’écriture ou à d’autres travaux administratifs.[^96]
 
 #### b. Au port et en rade
 
@@ -415,7 +414,7 @@ La navigation à bord d’un navire de mer exigée pour l’obtention d’un cer
 
 #### c. Travail des jeunes gens
 
-###### Art. 28[^74]
+###### Art. 28[^97]
 
 Les personnes de moins de 18 ans ne peuvent être affectées au travail de nuit, la nuit courant de 9 heures du soir à 6 heures du matin.
 
@@ -433,7 +432,7 @@ Lorsque la présente ordonnance ne fournit pas la règle à suivre, le capitaine
 
 <sup>1</sup> Dans certains cas, en particulier lorsque l’intérêt du navire, de la cargaison ou des personnes se trouvant à bord l’exige, le capitaine peut prolonger la durée du travail. Les officiers et les marins ont le devoir de fournir le travail supplémentaire réclamé d’eux par le capitaine.
 
-<sup>2</sup> Le travail supplémentaire doit être évité dans toute la mesure du possible et ne doit, en règle générale, pas dépasser quatre heures par jour; chaque marin doit disposer de dix heures de repos, dont six heures d’affilée, par période de vingt-quatre heures.[^75]
+<sup>2</sup> Le travail supplémentaire doit être évité dans toute la mesure du possible et ne doit, en règle générale, pas dépasser quatre heures par jour; chaque marin doit disposer de dix heures de repos, dont six heures d’affilée, par période de vingt-quatre heures.[^98]
 
 #### b. Obligation d’indemniser
 
@@ -453,9 +452,9 @@ Même ordonnés par le capitaine en dehors de la durée normale du travail, les 
 - – le temps nécessaire à la relève normale des quarts;
 - – les travaux personnels de chaque marin pour l’entretien et les soins de son logement, de ses vêtements et de ses propres effets.
 
-<sup>3</sup> Pour tous les marins, le contrat d’engagement peut prévoir une indemnité forfaitaire pour le travail supplémentaire.[^76] Le surcroît de travail au sens de l’art. 75, al. 1, de la loi ne tombe pas sous cette disposition.[^77]
+<sup>3</sup> Pour tous les marins, le contrat d’engagement peut prévoir une indemnité forfaitaire pour le travail supplémentaire.[^99] Le surcroît de travail au sens de l’art. 75, al. 1, de la loi ne tombe pas sous cette disposition.[^100]
 
-<sup>4</sup> Le salaire qui est réparti au sens de l’art. 75, al. 1, de la loi, ou qui sert pour le calcul des rémunérations pour actes d’assistance et de sauvetage au sens de l’art. 75, al. 2, est le salaire de base à l’exclusion de toute autre indemnité.[^78]
+<sup>4</sup> Le salaire qui est réparti au sens de l’art. 75, al. 1, de la loi, ou qui sert pour le calcul des rémunérations pour actes d’assistance et de sauvetage au sens de l’art. 75, al. 2, est le salaire de base à l’exclusion de toute autre indemnité.[^101]
 
 ## V. Nourriture des marins à bord
 
@@ -491,13 +490,13 @@ L’armateur et le capitaine sont tenus, pour la sauvegarde et la santé et du b
 
 <sup>1</sup> Le cuisinier du navire ou un autre marin désigné par le capitaine doit chaque jour établir aux fins de contrôle un relevé du genre et de la composition des repas ainsi que de l’alimentation supplémentaire éventuelle.
 
-<sup>2</sup> Le capitaine ou un autre marin par lui désigné tient un relevé qualitatif et quantitatif des différentes denrées alimentaires offertes au cours de chaque mois ou de chaque voyage aux membres de l’équipage. Ce relevé doit être signé par le capitaine ainsi que par le marin qui l’a établi.[^79]
+<sup>2</sup> Le capitaine ou un autre marin par lui désigné tient un relevé qualitatif et quantitatif des différentes denrées alimentaires offertes au cours de chaque mois ou de chaque voyage aux membres de l’équipage. Ce relevé doit être signé par le capitaine ainsi que par le marin qui l’a établi.[^102]
 
 <sup>3</sup> Les relevés ainsi établis seront, sur sa demande, soumis à l’inspection de l’Office suisse de la navigation maritime.
 
 <sup>4</sup> Le capitaine a l’obligation, une fois par semaine au moins, d’inspecter l’état de la cuisine, des magasins et des locaux réfrigérés ainsi que des installations et du matériel destinés à l’alimentation de l’équipage; il doit de même surveiller la préparation des aliments. Tout défaut devra immédiatement être corrigé. Si le capitaine n’est pas à même de le faire, il doit immédiatement informer l’armateur, lequel devra aussitôt prendre les mesures nécessaires.
 
-### 5. Evénements extraordinaires
+### 5. Événements extraordinaires
 
 ###### Art. 36
 
@@ -511,17 +510,17 @@ L’armateur et le capitaine sont tenus, pour la sauvegarde et la santé et du b
 
 <sup>1</sup> Les plaintes des marins relatives aux insuffisances des logements et de la nourriture, à l’inobservation des prescriptions sur l’âge minimum, sur l’examen médical, sur la distribution du travail, la durée de celui-ci et le travail supplémentaire, doivent être remises par écrit au capitaine. Le capitaine doit signaler sur le livre de bord toute plainte déposée auprès de lui et indiquer quelles mesures d’enquête ou de redressement il a prises.
 
-<sup>2</sup> Le marin peut en outre adresser sa plainte directement à l’Office suisse de la navigation maritime, notamment s’il estime que ni le capitaine, ni l’armateur n’ont pris les mesures de redressement nécessaires.[^80]
+<sup>2</sup> Le marin peut en outre adresser sa plainte directement à l’Office suisse de la navigation maritime, notamment s’il estime que ni le capitaine, ni l’armateur n’ont pris les mesures de redressement nécessaires.[^103]
 
-<sup>3</sup> En cas de violation des dispositions de la Convention du travail maritime du 23 février 2006 sur les conditions d’emploi dans la navigation en haute mer[^81], le marin peut déposer plainte directement auprès du fonctionnaire compétent de l’autorité du port où le navire a fait escale. En pareil cas, les organisations d’employés et d’employeurs concernées peuvent solliciter l’entraide judiciaire visée à l’art. 59, al. 3, de la loi fédérale du 23 septembre 1953 sur la navigation maritime sous pavillon suisse[^82].[^83]
+<sup>3</sup> En cas de violation des dispositions de la Convention du travail maritime du 23 février 2006 sur les conditions d’emploi dans la navigation en haute mer[^104], le marin peut déposer plainte directement auprès du fonctionnaire compétent de l’autorité du port où le navire a fait escale. En pareil cas, les organisations d’employés et d’employeurs concernées peuvent solliciter l’entraide judiciaire visée à l’art. 59, al. 3, de la loi fédérale du 23 septembre 1953 sur la navigation maritime sous pavillon suisse[^105].[^106]
 
 ## VII. Droit des marins aux vacances
 
-### 1. Etendue du droit aux vacances
+### 1. Étendue du droit aux vacances
 
-###### Art. 38[^84]
+###### Art. 38[^107]
 
-Le droit minimum à des vacances payées se détermine d’après l’art. 329*a* du code des obligations[^85].
+Le droit minimum à des vacances payées se détermine d’après l’art. 329*a* du code des obligations[^108].
 
 ### 2. Exécution
 
@@ -543,23 +542,23 @@ Le droit minimum à des vacances payées se détermine d’après l’art. 329*a
 
 <sup>2</sup> S’il n’en est pas autrement disposé dans le contrat d’engagement, l’indemnité de nourriture journalière est équivalente au montant prévu par jour de subsistance, pour le calcul du revenu en nature, tel qu’il est fixé pour les cotisations versées à l’assurance-vieillesse et survivants suisse par les personnes rangées dans la catégorie des métiers non agricoles. L’indemnité de nourriture doit être payée avant le commencement des vacances.
 
-<sup>3</sup> Le droit aux vacances accumulé au moment de la perte du navire ensuite de naufrage ne peut être décompté contre la période de chômage effective pendant laquelle l’équipage a droit à une indemnité de chômage, selon l’art. 86 de la loi. L’indemnité de chômage ensuite de naufrage, prévue à l’art. 86 de la loi, est équivalente au salaire de base augmenté de l’indemnité de nourriture.[^86]
+<sup>3</sup> Le droit aux vacances accumulé au moment de la perte du navire ensuite de naufrage ne peut être décompté contre la période de chômage effective pendant laquelle l’équipage a droit à une indemnité de chômage, selon l’art. 86 de la loi. L’indemnité de chômage ensuite de naufrage, prévue à l’art. 86 de la loi, est équivalente au salaire de base augmenté de l’indemnité de nourriture.[^109]
 
 ## VIII. Assurance-maladie et accidents
 
 ### 1. Assureurs
 
-###### Art. 41
+###### Art. 41[^110]
 
-<sup>1</sup> L’assurance contre la maladie et les accidents professionnels doit être conclue auprès d’une compagnie d’assurances autorisée par le Département fédéral de justice et police à opérer en Suisse. Si l’armateur d’un navire suisse a institué, pour son personnel, sa propre caisse-maladie et que cette caisse a été reconnue conformément à la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^87], cette caisse doit être admise à pratiquer l’assurance prévue par la présente ordonnance.[^88]
+<sup>1</sup> L’assurance contre la maladie et les accidents professionnels doit être conclue auprès d’une compagnie d’assurances admise par l’Autorité fédérale de surveillance des marchés financiers à opérer en Suisse ou d’une compagnie d’assurance admise à opérer à l’étranger. Si l’armateur d’un navire suisse a institué, pour son personnel, sa propre caisse-maladie et que cette caisse a été reconnue conformément à la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^111], cette caisse doit être admise à pratiquer l’assurance prévue par la présente ordonnance.
 
-<sup>2</sup> Tout armateur d’un navire suisse doit adresser une copie du contrat d’assurance à l’Office suisse de la navigation maritime. Avant de donner son approbation, cet office consultera l’Autorité fédérale de surveillance des marchés financiers[^89] ou, le cas échéant, l’Office fédéral de la santé publique[^90]. Les compagnies d’assurance sont tenues d’informer l’Office suisse de la navigation maritime, par lettre recommandée, de la dénonciation ou de l’expiration du contrat.
+<sup>2</sup> Tout armateur d’un navire suisse doit adresser une copie du contrat d’assurance à l’Office suisse de la navigation maritime. Les compagnies d’assurance sont tenues d’informer l’Office suisse de la navigation maritime, par lettre recommandée, de la dénonciation ou de l’expiration du contrat.
 
 ### 2. Prestations minimums; contrat type
 
-###### Art. 42
+###### Art. 42[^112]
 
-<sup>1</sup> Le Conseil fédéral fixera dans un contrat type, après avoir pris l’avis des milieux intéressés, les prestations minimums et les prescriptions de détail auxquelles le contrat d’assurance doit se conformer pour que l’armateur satisfasse à l’obligation d’assurance prévue à l’art. 84, al. 3, de la loi; le contrat type est annexé à l’ordonnance et réputé partie intégrante de celle-ci.[^91]
+<sup>1</sup> Le Conseil fédéral fixera dans un contrat-type, après avoir pris l’avis des milieux intéressés, les prestations minimales et les prescriptions de détail auxquelles le contrat d’assurance d’une compagnie d’assurance suisse doit se conformer pour que l’armateur satisfasse à l’obligation d’assurance prévue à l’art. 84, al. 3, de la loi; le contrat-type est annexé à l’ordonnance et réputé partie intégrante de celle-ci[^113]. Les contrats des compagnies d’assurance étrangères doivent être équivalents et couvrir la responsabilité de l’armateur concernant les conditions de travail à bord des navires de haute mer conformément à la convention du travail maritime du 23 février 2006[^114].
 
 <sup>2</sup> Les prestations d’assurance seront imputées sur celles que le preneur d’assurance est éventuellement tenu de verser.
 
@@ -569,13 +568,13 @@ Le droit minimum à des vacances payées se détermine d’après l’art. 329*a
 
 Sont réputés accidents professionnels tous les accidents subis par l’assuré pendant l’exécution de son service. Les accidents survenus à bord du navire, ou lors du trafic par bateau d’un navire à l’autre ou du navire à la terre et retour, sont réputés dans tous les cas accidents professionnels.
 
-### 4. …[^92]
+### 4. …[^115]
 
-# Chapitre V.[^93] Montants de responsabilité
+# Chapitre V.[^116] Montants de responsabilité
 
 ## I. Limitation de la responsabilité du transporteur
 
-###### Art. 44[^94]
+###### Art. 44[^117]
 
 <sup>1</sup>
 
@@ -590,17 +589,17 @@ En vertu de l’art. 105, al. 3, de la loi, la responsabilité du transporteur e
 
 ## II. …
 
-###### Art. 44a[^95]
+###### Art. 44a[^118]
 
-# Chapitre VI.[^96] Dispositions de procédure
+# Chapitre VI.[^119] Dispositions de procédure
 
-# Section I. De la limitation de la responsabilité moyennant constitution <br>d’un fonds de limitation[^97]
+## Section I. De la limitation de la responsabilité moyennant constitution <br>d’un fonds de limitation[^120]
 
-## I. Ouverture de la procédure
+### I. Ouverture de la procédure
 
-### 1. Requête et ordonnance du juge
+#### 1. Requête et ordonnance du juge
 
-###### Art. 45[^98]
+###### Art. 45[^121]
 
 <sup>1</sup> L’armateur d’un navire de mer ou d’un bateau de la navigation intérieure qui, en vertu de l’art. 49, al. 1, ou 126, al. 2, de la loi, entend limiter sa responsabilité moyennant constitution d’un ou de plusieurs fonds de limitation, demande au juge l’ouverture de la procédure et lui communique le montant des fonds de limitation à constituer, ainsi que les créanciers à l’égard desquels il entend se prévaloir de la limitation de sa responsabilité; il indique la cause et le montant de leurs créances.
 
@@ -610,7 +609,7 @@ En vertu de l’art. 105, al. 3, de la loi, la responsabilité du transporteur e
 
 <sup>4</sup> L’armateur supporte les frais de la procédure, y compris ceux afférents au commissaire.
 
-### 2. Effets de l’ouverture de la procédure
+#### 2. Effets de l’ouverture de la procédure
 
 ###### Art. 46
 
@@ -618,19 +617,19 @@ En vertu de l’art. 105, al. 3, de la loi, la responsabilité du transporteur e
 
 <sup>2</sup> Les délais de prescription et de péremption sont de même suspendus jusqu’à la clôture ou à l’arrêt de la procédure.
 
-<sup>3</sup> Une fois constitués les fonds de limitation et avancés les frais de procédure, les séquestres et saisies opérés en raison de créances englobées dans la procédure se trouvent levés d’office pour autant qu’aucune réalisation n’ait encore eu lieu.[^99]
+<sup>3</sup> Une fois constitués les fonds de limitation et avancés les frais de procédure, les séquestres et saisies opérés en raison de créances englobées dans la procédure se trouvent levés d’office pour autant qu’aucune réalisation n’ait encore eu lieu.[^122]
 
-### 3. Du commissaire
+#### 3. Du commissaire
 
 ###### Art. 47
 
-<sup>1</sup> Le commissaire adresse aux créanciers les communications et sommations nécessaires, dresse pour chaque fonds de limitation l’état de collocation et le tableau de distribution et répartit les montants de la responsabilité entre les créanciers.[^100]
+<sup>1</sup> Le commissaire adresse aux créanciers les communications et sommations nécessaires, dresse pour chaque fonds de limitation l’état de collocation et le tableau de distribution et répartit les montants de la responsabilité entre les créanciers.[^123]
 
-<sup>2</sup> Les décisions du commissaire peuvent être l’objet d’une plainte auprès de l’autorité de surveillance dans les dix jours dès celui où le plaignant en a eu connaissance; les art. 17 et suivants de la loi fédérale sur la poursuite pour dettes et la faillite[^101] sont applicables.
+<sup>2</sup> Les décisions du commissaire peuvent être l’objet d’une plainte auprès de l’autorité de surveillance dans les dix jours dès celui où le plaignant en a eu connaissance; les art. 17 et suivants de la loi fédérale sur la poursuite pour dettes et la faillite[^124] sont applicables.
 
 <sup>3</sup> Les communications et sommations adressées par le commissaire aux créanciers se font par lettre recommandée. Si le domicile d’un créancier n’est pas connu ou s’il ne peut être atteint par la poste, une notification est faite par la *Feuille officielle suisse du commerce* ainsi que, le cas échéant, par des organes de publication étrangers. Si un créancier réside à l’étranger à une adresse inconnue, le commissaire porte la notification publiée à la connaissance de la représentation diplomatique ou consulaire du pays intéressé.
 
-### 4. Communications aux créanciers
+#### 4. Communications aux créanciers
 
 ###### Art. 48
 
@@ -641,49 +640,49 @@ En vertu de l’art. 105, al. 3, de la loi, la responsabilité du transporteur e
 La communication ou la notification publique du commissaire doit contenir:
 
 - a. Le nom et le domicile de l’armateur, ainsi que le nom, la nationalité et le lieu d’enregistrement du navire;
-- b.[^102] Le chiffre et le mode de calcul des fonds de limitation, ainsi que la date et la modalité de leur constitution;
+- b.[^125] Le chiffre et le mode de calcul des fonds de limitation, ainsi que la date et la modalité de leur constitution;
 - c. L’événement ou le voyage auquel se rapportent les prétentions des créanciers;
 - d. Le montant de la créance de chaque créancier d’après la requête de l’armateur;
-- e.[^103] L’indication que chaque créancier peut, dans les soixante jours dès la remise de la communication à la poste ou dès la publication de la notification dans la *Feuille officielle suisse du commerce,* introduire contre l’armateur une demande tendant à obtenir de celui-ci des fonds de limitation plus élevés, demande à défaut de laquelle les fonds de limitation constitués par l’armateur seront réputés acceptés;
+- e.[^126] L’indication que chaque créancier peut, dans les soixante jours dès la remise de la communication à la poste ou dès la publication de la notification dans la *Feuille officielle suisse du commerce,* introduire contre l’armateur une demande tendant à obtenir de celui-ci des fonds de limitation plus élevés, demande à défaut de laquelle les fonds de limitation constitués par l’armateur seront réputés acceptés;
 - f. La sommation aux créanciers d’avoir, dans le même délai, à s’exprimer sur celles de leurs créances que l’armateur a englobées dans la procédure, à défaut de quoi le montant indiqué par l’armateur sera soumis à la procédure;
 - g. Le rappel des règles de péremption contenues aux art. 49 et 52 de la présente ordonnance;
 - h. Le nom et l’adresse du commissaire.
 
-<sup>3</sup> A la demande de l’armateur, le commissaire doit également, dans une notification publique, indiquer aux créanciers inconnus de l’armateur ou non désignés par lui, que celles de leurs créances qui sont censées être satisfaites sur un fonds de limitation doivent être annoncées dans le délai prévu à l’al. 2, let. e, et accompagnées des moyens de preuves.[^104]
+<sup>3</sup> À la demande de l’armateur, le commissaire doit également, dans une notification publique, indiquer aux créanciers inconnus de l’armateur ou non désignés par lui, que celles de leurs créances qui sont censées être satisfaites sur un fonds de limitation doivent être annoncées dans le délai prévu à l’al. 2, let. e, et accompagnées des moyens de preuves.[^127]
 
-## II. Fixation des fonds de limitation[^105]
+### II. Fixation des fonds de limitation[^128]
 
-### 1. Fixation par le juge à la demande du créancier
+#### 1. Fixation par le juge à la demande du créancier
 
-###### Art. 49[^106]
+###### Art. 49[^129]
 
-<sup>1</sup> Dans un délai de soixante jours dès la remise à la poste de la communication du commissaire annonçant l’ouverture de la procédure ou, si aucune communication personnelle n’a été faite, dès la publication de la notification dans la *Feuille offi**cielle suisse du commerce,* le créancier dont la créance est englobée dans la procédure peut demander au juge de fixer des fonds de limitation plus élevés que les fonds constitués par l’armateur, à défaut de quoi, ces fonds seront réputés acceptés.[^107]
+<sup>1</sup> Dans un délai de soixante jours dès la remise à la poste de la communication du commissaire annonçant l’ouverture de la procédure ou, si aucune communication personnelle n’a été faite, dès la publication de la notification dans la *Feuille offi**cielle suisse du commerce,* le créancier dont la créance est englobée dans la procédure peut demander au juge de fixer des fonds de limitation plus élevés que les fonds constitués par l’armateur, à défaut de quoi, ces fonds seront réputés acceptés.[^130]
 
-<sup>2</sup> Si le créancier qui a intenté cette action obtient gain de cause, le montant supplémentaire du fonds de limitation lui profite jusqu’à concurrence de sa créance augmentée de ses frais de procès.[^108] Le surplus éventuel profite aux autres créanciers. Si plusieurs créanciers ont intenté l’action conjointement, le supplément obtenu est réparti, sauf convention contraire, proportionnellement aux créances annoncées.
+<sup>2</sup> Si le créancier qui a intenté cette action obtient gain de cause, le montant supplémentaire du fonds de limitation lui profite jusqu’à concurrence de sa créance augmentée de ses frais de procès.[^131] Le surplus éventuel profite aux autres créanciers. Si plusieurs créanciers ont intenté l’action conjointement, le supplément obtenu est réparti, sauf convention contraire, proportionnellement aux créances annoncées.
 
-<sup>3</sup> Si le juge fixe un fonds de limitation plus élevé, il indique en même temps le mode et le délai de sa constitution.[^109]
+<sup>3</sup> Si le juge fixe un fonds de limitation plus élevé, il indique en même temps le mode et le délai de sa constitution.[^132]
 
-### 2. Mode de la constitution et du calcul des fonds de limitation[^110]
+#### 2. Mode de la constitution et du calcul des fonds de limitation[^133]
 
 ###### Art. 50
 
-<sup>1</sup> Celui qui entend constituer un fonds de limitation doit en consigner le montant auprès de l’organe cantonal de dépôt désigné par l’ordonnance du juge, de manière à ce qu’il porte intérêts. Au lieu d’un dépôt en espèces, le juge peut ordonner, en faveur du tribunal, la garantie irrévocable d’une banque suisse ou d’une société d’assurances. Le montant de la garantie est alors augmenté de l’intérêt qui pourrait être obtenu dans le cas d’un dépôt. Le juge peut, pour de justes motifs, proroger le délai de la constitution d’un fonds de limitation.[^111]
+<sup>1</sup> Celui qui entend constituer un fonds de limitation doit en consigner le montant auprès de l’organe cantonal de dépôt désigné par l’ordonnance du juge, de manière à ce qu’il porte intérêts. Au lieu d’un dépôt en espèces, le juge peut ordonner, en faveur du tribunal, la garantie irrévocable d’une banque suisse ou d’une société d’assurances. Le montant de la garantie est alors augmenté de l’intérêt qui pourrait être obtenu dans le cas d’un dépôt. Le juge peut, pour de justes motifs, proroger le délai de la constitution d’un fonds de limitation.[^134]
 
-<sup>2</sup> Si un fonds de limitation est fixé en franc or, en unités de compte spéciales ou en monnaie étrangère, il est converti en francs suisses au cours du jour de la constitution du fonds.[^112]
+<sup>2</sup> Si un fonds de limitation est fixé en franc or, en unités de compte spéciales ou en monnaie étrangère, il est converti en francs suisses au cours du jour de la constitution du fonds.[^135]
 
 <sup>3</sup> Si les normes du droit étranger applicable limitent la responsabilité de l’armateur à la valeur du navire ou bien au navire lui-même, la valeur du navire doit être déterminée en vue de la procédure en Suisse et son montant doit être déposé.
 
-### 3. Droit aux fonds de limitation[^113]
+#### 3. Droit aux fonds de limitation[^136]
 
-###### Art. 51[^114]
+###### Art. 51[^137]
 
 <sup>1</sup> Un fonds de limitation constitué par l’armateur ne peut pas être saisi ou séquestré en raison d’autres créances qui ne doivent pas être satisfaites sur ce fonds.
 
 <sup>2</sup> Le fait que l’armateur tombe en faillite après constitution d’un fonds de limitation, ou qu’il introduit une procédure concordataire, ne change rien au déroulement de la procédure de limitation de responsabilité.
 
-## III. Vérification des créances
+### III. Vérification des créances
 
-### 1. Déclaration des créanciers
+#### 1. Déclaration des créanciers
 
 ###### Art. 52
 
@@ -691,39 +690,39 @@ La communication ou la notification publique du commissaire doit contenir:
 
 <sup>2</sup> Si le créancier ne fait pas de déclaration écrite dans ce délai, la créance est soumise à la procédure pour le montant indiqué par l’armateur.
 
-<sup>3</sup> Les créances annoncées par les créanciers en vertu de l’art. 48, al. 3, sont soumises à la même procédure que celles annoncées par l’armateur, dans la mesure où ce dernier ne fait pas opposition dans les 30 jours à compter de la communication du commissaire.[^115]
+<sup>3</sup> Les créances annoncées par les créanciers en vertu de l’art. 48, al. 3, sont soumises à la même procédure que celles annoncées par l’armateur, dans la mesure où ce dernier ne fait pas opposition dans les 30 jours à compter de la communication du commissaire.[^138]
 
-<sup>4</sup> Le créancier dont la créance est soumise à la procédure n’est pas privé par là du droit de faire valoir la responsabilité non limitée qu’encourt l’armateur en cas de faute propre.[^116] [^117]
+<sup>4</sup> Le créancier dont la créance est soumise à la procédure n’est pas privé par là du droit de faire valoir la responsabilité non limitée qu’encourt l’armateur en cas de faute propre.[^139] [^140]
 
-### 2. Exigibilité et calcul des créances
+#### 2. Exigibilité et calcul des créances
 
 ###### Art. 53
 
-<sup>1</sup> Les créances à satisfaire sur chaque fonds de limitation deviennent exigibles au jour de leur constitution. Les intérêts cessent de courir dès cette date.[^118]
+<sup>1</sup> Les créances à satisfaire sur chaque fonds de limitation deviennent exigibles au jour de leur constitution. Les intérêts cessent de courir dès cette date.[^141]
 
 <sup>2</sup> Les créances libellées en monnaie étrangère sont converties en francs suisses au cours du jour de l’ouverture de la procédure.
 
-### 3. Collocation des créances
+#### 3. Collocation des créances
 
 ###### Art. 54
 
-<sup>1</sup> Pour chaque fonds de limitation, ne sont admises dans l’état de collocation que les créances à satisfaire sur le fonds, conformément à la procédure prévue à l’art. 52. Les créances sont colloquées selon les dispositions des conventions internationales applicables auxquelles renvoie l’art. 49 de la loi.[^119]
+<sup>1</sup> Pour chaque fonds de limitation, ne sont admises dans l’état de collocation que les créances à satisfaire sur le fonds, conformément à la procédure prévue à l’art. 52. Les créances sont colloquées selon les dispositions des conventions internationales applicables auxquelles renvoie l’art. 49 de la loi.[^142]
 
 <sup>2</sup> L’état de collocation doit être déposé pendant soixante jours auprès du tribunal, où il peut être consulté. Le commissaire annonce ce dépôt par une publication dans la *Feuille officielle suisse du commerce;* il communique copie de l’état de collocation à chaque créancier en lui indiquant la date de son dépôt auprès du tribunal.
 
-### 4. Oppositions
+#### 4. Oppositions
 
 ###### Art. 55
 
 <sup>1</sup> Le créancier qui entend faire écarter la créance d’un autre créancier ou s’oppose à sa participation à l’état de collocation, doit intenter son action contre cet autre créancier dans les soixante jours dès le dépôt de l’état de collocation.
 
-<sup>2</sup> Si le demandeur obtient gain de cause, le montant dont se trouve réduit le dividende du défenseur sur un fonds sert à satisfaire le demandeur jusqu’à concurrence du total de sa créance augmentée de ses frais de procès.[^120] Le surplus éventuel profite aux autres créanciers. Si plusieurs créanciers ont intenté l’action conjointement, l’art. 49, al. 2, 2<sup>e</sup> phrase, est applicable par analogie.[^121]
+<sup>2</sup> Si le demandeur obtient gain de cause, le montant dont se trouve réduit le dividende du défenseur sur un fonds sert à satisfaire le demandeur jusqu’à concurrence du total de sa créance augmentée de ses frais de procès.[^143] Le surplus éventuel profite aux autres créanciers. Si plusieurs créanciers ont intenté l’action conjointement, l’art. 49, al. 2, 2<sup>e</sup> phrase, est applicable par analogie.[^144]
 
-<sup>3</sup> Si le créancier prétend établir que la créance attaquée n’est pas sujette à la limitation de la responsabilité ou bien ne peut être colloquée sur les mêmes fonds de limitation, l’armateur peut intervenir dans la cause.[^122]
+<sup>3</sup> Si le créancier prétend établir que la créance attaquée n’est pas sujette à la limitation de la responsabilité ou bien ne peut être colloquée sur les mêmes fonds de limitation, l’armateur peut intervenir dans la cause.[^145]
 
 <sup>4</sup> Le jugement obtenu lie l’armateur ainsi que tous les créanciers englobés dans la procédure de limitation.
 
-### 5. Créances retirées ou non annoncées
+#### 5. Créances retirées ou non annoncées
 
 ###### Art. 56
 
@@ -731,29 +730,29 @@ La communication ou la notification publique du commissaire doit contenir:
 
 <sup>2</sup> Les créances que l’armateur n’a pas englobées dans la procédure ne sont touchées par la limitation de sa responsabilité que si leur cause réside dans quelque autre événement à l’égard duquel une procédure distincte est possible.
 
-### 6. Compensation avec les créances de l’armateur
+#### 6. Compensation avec les créances de l’armateur
 
-###### Art. 57[^123]
+###### Art. 57[^146]
 
-<sup>1</sup> Les dispositions des conventions internationales applicables auxquelles renvoie l’art. 49 de la loi s’appliquent à la compensation des créances réciproques nées du même événement et à l’extinction, par compensation, d’autres créances avant l’ouverture de la procédure.[^124]
+<sup>1</sup> Les dispositions des conventions internationales applicables auxquelles renvoie l’art. 49 de la loi s’appliquent à la compensation des créances réciproques nées du même événement et à l’extinction, par compensation, d’autres créances avant l’ouverture de la procédure.[^147]
 
-<sup>2</sup> Une créance englobée dans la procédure de limitation ne pourra, après l’ouverture de cette procédure, être compensée par une créance de l’armateur, qui n’est pas née du même événement, que jusqu’à concurrence du dividende qui lui sera attribué sur les fonds de limitation. Dans la mesure où une telle compensation a eu lieu, le dividende afférent à cette créance revient à l’armateur.[^125]
+<sup>2</sup> Une créance englobée dans la procédure de limitation ne pourra, après l’ouverture de cette procédure, être compensée par une créance de l’armateur, qui n’est pas née du même événement, que jusqu’à concurrence du dividende qui lui sera attribué sur les fonds de limitation. Dans la mesure où une telle compensation a eu lieu, le dividende afférent à cette créance revient à l’armateur.[^148]
 
 <sup>3</sup> Si le créancier affecté par une compensation s’oppose aux droits de l’armateur, le commissaire doit consigner en justice, à l’intention de l’ayant droit, le dividende litigieux.
 
-## IV. Distribution des fonds de limitation[^126]
+### IV. Distribution des fonds de limitation[^149]
 
-### 1. Tableau de distribution
+#### 1. Tableau de distribution
 
 ###### Art. 58
 
-<sup>1</sup> Lorsqu’un fonds de limitation a été fixé et que l’état de collocation des créances admises est devenu définitif, le commissaire dresse le tableau de distribution pour chaque fonds de limitation.[^127]
+<sup>1</sup> Lorsqu’un fonds de limitation a été fixé et que l’état de collocation des créances admises est devenu définitif, le commissaire dresse le tableau de distribution pour chaque fonds de limitation.[^150]
 
 <sup>2</sup> Le tableau de distribution doit être déposé pendant trente jours auprès du tribunal, où il peut être consulté. Le commissaire informe chaque créancier de ce dépôt et lui adresse un extrait concernant son dividende.
 
 <sup>3</sup> S’il y a plainte contre le tableau de distribution, elle doit être formée durant son dépôt.
 
-### 2. Paiements aux créanciers
+#### 2. Paiements aux créanciers
 
 ###### Art. 59
 
@@ -761,39 +760,39 @@ La communication ou la notification publique du commissaire doit contenir:
 
 <sup>2</sup> Le commissaire peut, auparavant déjà, verser aux créanciers des acomptes proportionnels à leurs dividendes.
 
-### 3. Extinction des créances
+#### 3. Extinction des créances
 
-###### Art. 60[^128]
+###### Art. 60[^151]
 
-<sup>1</sup> Le paiement à chaque créancier du dividende qui lui revient sur les fonds de limitation fait éteindre sa créance. Est réservée la responsabilité non limitée selon les dispositions des conventions internationales applicables auxquelles renvoie l’art. 49 de la loi.[^129]
+<sup>1</sup> Le paiement à chaque créancier du dividende qui lui revient sur les fonds de limitation fait éteindre sa créance. Est réservée la responsabilité non limitée selon les dispositions des conventions internationales applicables auxquelles renvoie l’art. 49 de la loi.[^152]
 
-<sup>2</sup> L’armateur pourra également invoquer la limitation légale d’une créance hors de la présente procédure, mais il ne profitera pas des avantages spéciaux résultant de la constitution des fonds de limitation.[^130]
+<sup>2</sup> L’armateur pourra également invoquer la limitation légale d’une créance hors de la présente procédure, mais il ne profitera pas des avantages spéciaux résultant de la constitution des fonds de limitation.[^153]
 
-## V. Clôture ou arrêt de la procédure
+### V. Clôture ou arrêt de la procédure
 
-###### Art. 61[^131]
+###### Art. 61[^154]
 
-<sup>1</sup> Après la distribution des fonds de limitation, le commissaire présente un rapport final au juge.[^132] Celui-ci prononce la clôture après avoir constaté que la procédure est terminée.
+<sup>1</sup> Après la distribution des fonds de limitation, le commissaire présente un rapport final au juge.[^155] Celui-ci prononce la clôture après avoir constaté que la procédure est terminée.
 
-<sup>2</sup> Si l’armateur, dans le délai prescrit, ne constitue pas les fonds de limitation proposés par lui ou fixés par le juge et n’avance pas les frais, le juge arrête la procédure. Le commissaire notifie cet arrêt aux créanciers déjà informés de la procédure. Si un fonds avait déjà été constitué en partie, ce qu’il en reste après déduction des frais encourus revient à l’armateur.[^133]
+<sup>2</sup> Si l’armateur, dans le délai prescrit, ne constitue pas les fonds de limitation proposés par lui ou fixés par le juge et n’avance pas les frais, le juge arrête la procédure. Le commissaire notifie cet arrêt aux créanciers déjà informés de la procédure. Si un fonds avait déjà été constitué en partie, ce qu’il en reste après déduction des frais encourus revient à l’armateur.[^156]
 
-## VI. Poursuites simultanées à l’étranger
+### VI. Poursuites simultanées à l’étranger
 
-###### Art. 62[^134]
+###### Art. 62[^157]
 
-Si, pour des créances englobées dans une procédure ouverte en Suisse, l’armateur se trouve également poursuivi à l’étranger, le juge doit, à la requête de l’armateur, prendre les mesures et les dispositions permettant de procéder à la limitation de sa responsabilité et de satisfaire les créanciers d’une manière uniforme. Le juge peut en particulier abaisser un fonds de limitation ou bien attribuer à l’armateur le dividende revenant à un créancier, pour autant que ce créancier obtienne satisfaction à l’étranger.[^135]
+Si, pour des créances englobées dans une procédure ouverte en Suisse, l’armateur se trouve également poursuivi à l’étranger, le juge doit, à la requête de l’armateur, prendre les mesures et les dispositions permettant de procéder à la limitation de sa responsabilité et de satisfaire les créanciers d’une manière uniforme. Le juge peut en particulier abaisser un fonds de limitation ou bien attribuer à l’armateur le dividende revenant à un créancier, pour autant que ce créancier obtienne satisfaction à l’étranger.[^158]
 
-# Section II: De l’homologation judiciaire des dispaches
+## Section II: De l’homologation judiciaire des dispaches
 
-## I.[^136] Droit applicable
+### I.[^159] Droit applicable
 
 ###### Art. 63
 
-Les règles de York et d’Anvers, dans la teneur de l’annexe IV[^137] à la présente ordonnance, régissent l’avarie commune.
+Les règles de York et d’Anvers, dans la teneur de l’annexe IV[^160] à la présente ordonnance, régissent l’avarie commune.
 
-## II. Etablissement de la dispache[^138]
+### II. Établissement de la dispache[^161]
 
-###### Art. 63a[^139]
+###### Art. 63a[^162]
 
 <sup>1</sup> En cas d’avarie commune d’un navire de mer ou d’un bateau de la navigation intérieure, la dispache est établie par un expert (dispacheur). Celui-ci peut être nommé soit par l’autorité compétente du lieu où la dispache doit être établie, soit par l’armateur ou le capitaine, soit d’entente entre ceux qui sont intéressés au règlement de l’avarie commune.
 
@@ -803,9 +802,9 @@ Les règles de York et d’Anvers, dans la teneur de l’annexe IV[^137] à la p
 
 <sup>4</sup> Si la désignation du dispacheur ou si l’établissement de la dispache en Suisse sont indûment retardés, tout intéressé peut demander au juge la désignation d’un dispacheur ou la révocation du dispacheur en retard.
 
-## III. Homologation de la dispache[^140]
+### III. Homologation de la dispache[^163]
 
-### 1. Requête des intéressés
+#### 1. Requête des intéressés
 
 ###### Art. 64
 
@@ -815,9 +814,9 @@ Les règles de York et d’Anvers, dans la teneur de l’annexe IV[^137] à la p
 
 <sup>3</sup> La convocation doit indiquer que, si l’intéressé convoqué manque de paraître au débat ou de faire préalablement opposition par écrit auprès du juge, il sera réputé avoir donné son accord à la dispache.
 
-<sup>4</sup> Les autorités suisses sont compétentes pour homologuer une dispache si celle-ci a été établie en Suisse ou si l’intéressé au règlement de l’avarie commune en tant que requérant ou défendeur a son domicile en Suisse.[^141]
+<sup>4</sup> Les autorités suisses sont compétentes pour homologuer une dispache si celle-ci a été établie en Suisse ou si l’intéressé au règlement de l’avarie commune en tant que requérant ou défendeur a son domicile en Suisse.[^164]
 
-### 2. Résolution amiable des oppositions
+#### 2. Résolution amiable des oppositions
 
 ###### Art. 65
 
@@ -827,7 +826,7 @@ Les règles de York et d’Anvers, dans la teneur de l’annexe IV[^137] à la p
 
 <sup>3</sup> Si l’opposition touche aux droits d’un intéressé demeuré absent, ce dernier est réputé ne pas la reconnaître.
 
-### 3. Résolution judiciaire des oppositions
+#### 3. Résolution judiciaire des oppositions
 
 ###### Art. 66
 
@@ -837,7 +836,7 @@ Les règles de York et d’Anvers, dans la teneur de l’annexe IV[^137] à la p
 
 <sup>3</sup> Une fois entrées en force les décisions rendues sur les oppositions, la dispache doit être amendée selon les indications contenues dans ces décisions et homologuée par le juge sans autre procédure.
 
-### 4. Droits de l’opposant
+#### 4. Droits de l’opposant
 
 ###### Art. 67
 
@@ -845,7 +844,7 @@ Les règles de York et d’Anvers, dans la teneur de l’annexe IV[^137] à la p
 
 <sup>2</sup> L’action sera intentée conjointement contre tous les intéressés touchés dans leurs droits par l’opposition. Si plusieurs intéressés intentent action, le juge doit joindre les causes.
 
-### 5. Effets du jugement
+#### 5. Effets du jugement
 
 ###### Art. 68
 
@@ -853,7 +852,7 @@ Les règles de York et d’Anvers, dans la teneur de l’annexe IV[^137] à la p
 
 <sup>2</sup> Si, à la suite de la demande d’un opposant, le juge constate qu’il n’y a pas eu avarie commune et qu’aucune obligation de contribuer n’existe, le jugement reste sans effet à l’égard des autres intéressés qui avaient admis la dispache.
 
-### 6. Frais
+#### 6. Frais
 
 ###### Art. 69
 
@@ -861,25 +860,25 @@ Les règles de York et d’Anvers, dans la teneur de l’annexe IV[^137] à la p
 
 <sup>2</sup> Lorsque les oppositions sont résolues au cours du débat ou à la suite d’un jugement, le juge, tenant compte de la solution intervenue, décide de la répartition équitable des frais de la procédure d’homologation.
 
-# Section III. Dispositions communes
+## Section III. Dispositions communes
 
-## I. Dispositions complémentaires
+### I. Dispositions complémentaires
 
 ###### Art. 70
 
-<sup>1</sup> Les dispositions de la loi fédérale du 11 avril 1889[^142] sur la poursuite pour dettes et la faillite ainsi que celles des ordonnances et instructions qui la complètent sont applicables dans la mesure où ni la loi ni la présente ordonnance ne prévoient des règles particulières de procédure.
+<sup>1</sup> Les dispositions de la loi fédérale du 11 avril 1889[^165] sur la poursuite pour dettes et la faillite ainsi que celles des ordonnances et instructions qui la complètent sont applicables dans la mesure où ni la loi ni la présente ordonnance ne prévoient des règles particulières de procédure.
 
-<sup>2</sup> L’expression d’armateur employée pour la procédure relative à la limite de la responsabilité moyennant constitution de fonds de limitation est applicable par analogie à toute personne qui, conformément aux art. 49 et 126, al. 2, de la loi et aux conventions internationales auxquelles il y est fait référence, pourra invoquer la limitation de la responsabilité.[^143]
+<sup>2</sup> L’expression d’armateur employée pour la procédure relative à la limite de la responsabilité moyennant constitution de fonds de limitation est applicable par analogie à toute personne qui, conformément aux art. 49 et 126, al. 2, de la loi et aux conventions internationales auxquelles il y est fait référence, pourra invoquer la limitation de la responsabilité.[^166]
 
-## II. Autorités judiciaires
+### II. Autorités judiciaires
 
 ###### Art. 71
 
 <sup>1</sup> Le canton de Bâle-Ville désigne les autorités judiciaires qui sont compétentes pour prendre les décisions et rendre les ordonnances que la présente ordonnance confie au juge. Il arrête les dispositions de procédure nécessaires ainsi que le tarif des émoluments.
 
-<sup>2</sup> Il peut être porté plainte, en conformité des art. 17 et suivants de la loi fédérale du 11 avril 1889[^144] sur la poursuite pour dettes et la faillite, contre toute violation, au cours d’une procédure de poursuite, des dispositions des art. 46 et 51.
+<sup>2</sup> Il peut être porté plainte, en conformité des art. 17 et suivants de la loi fédérale du 11 avril 1889[^167] sur la poursuite pour dettes et la faillite, contre toute violation, au cours d’une procédure de poursuite, des dispositions des art. 46 et 51.
 
-## III. Arbitrage
+### III. Arbitrage
 
 ###### Art. 72
 
@@ -887,7 +886,7 @@ Les règles de York et d’Anvers, dans la teneur de l’annexe IV[^137] à la p
 
 <sup>2</sup> Les délais de procédure sont respectés si le compromis d’arbitrage a été signé dans le délai pour intenter action, si le demandeur a nommé son arbitre et si le défenseur a été invité à nommer le sien ou bien a demandé la désignation d’un arbitre unique. Un nouveau délai de trente jours, au cours duquel la demande doit être soumise au tribunal arbitral, commence alors à courir, à l’expiration duquel le délai utile pour agir est réputé expiré.
 
-# Chapitre VII.[^145] Dispositions finales
+# Chapitre VII.[^168] Dispositions finales
 
 ## Entrée en vigueur
 
@@ -897,17 +896,17 @@ La présente ordonnance entre en vigueur, à la même date que la loi fédérale
 
 Annexe I
 
-(Art. 9, al. 1)
+(art. 9, al. 1)
 
-# Règles pour prévenir les abordages en mer[^146]
+# Règles pour prévenir les abordages en mer[^169]
 
 Annexe II
 
 Annexe III
 
-(Art. 42)
+(art. 42)
 
-# Contrat-type pour l’assurance de l’équipage de navires de mer[^147]
+# Contrat-type pour l’assurance de l’équipage de navires de mer[^170]
 
 Approuvé par le Conseil fédéral le 23 novembre 1965
 
@@ -915,51 +914,139 @@ Approuvé par le Conseil fédéral le 23 novembre 1965
 
 ### I. Cercle des personnes assurées
 
-Art. 11 Conformément à l’art. 84 de la loi fédérale du 23 novembre 1953[^148] sur la navigation maritime sous pavillon suisse et l’art. 42 de l’ordonnance du 20 novembre 1956, tout l’équipage du navire de mer est assuré contre la maladie et les accidents professionnels.2 Appartiennent à l’équipage le capitaine et les autres marins qui ont un emploi à bord et sont inscrits sur le rôle d’équipage.
+###### Art. 1
 
-### II. Etendue de l’assurance
+<sup>1</sup> Conformément à l’art. 84 de la loi fédérale du 23 novembre 1953[^171] sur la navigation maritime sous pavillon suisse et l’art. 42 de l’ordonnance du 20 novembre 1956, tout l’équipage du navire de mer est assuré contre la maladie et les accidents professionnels.
 
-Art. 21 L’assurance s’étend aux suites d’accidents professionnels et de maladies.2 L’assurance contre la maladie est subordonnée à une visite médicale d’entrée.Art. 31. Assurance-accidents1 Sont réputés accidents professionnels:– tous les accidents subis par l’assuré pendant l’exécution de son service;– les accidents survenus à bord du navire ou lors du trafic par bateau d’un navire à l’autre ou du navire à la terre et retour;– les accidents survenus lors du voyage en direct qu’accomplit l’assuré de son domicile au port d’embarquement pour prendre son travail, ou, inversement, lors du voyage direct qu’il accomplit du port à son domicile après avoir quitté son travail; sont exclus les accidents survenus dans la maison même où habite l’assuré ou dans les environs immédiats.2 Sont déterminantes pour définir l’accident les dispositions de détail sur l’assurance-accidents obligatoire et la pratique de la Caisse nationale suisse d’assurance en cas d’accidents (Caisse nationale). L’assurance des accidents professionnels s’étend aussi aux maladies professionnelles et maladies produites par le travail reconnues par la Caisse nationale comme donnant droit aux prestations.Art. 42. Assurance-maladie1 Toutes les maladies sont couvertes, à l’exception des cas mentionnés à l’alinéa suivant.2 Ne sont pas couvertes:– les maladies, les états maladifs et leurs suites qui existaient déjà au moment de la conclusion du contrat d’engagement et qui ont été tus sciemment par l’assuré;– les maladies qui se déclarent après la fin de la couverture d’assurance, à moins que l’assuré ne prouve qu’il a été atteint de la maladie alors qu’il était couvert par l’assurance;– les maladies causées par l’absorption régulière de stupéfiants ou de calmants, celles qui sont dues à l’abus habituel de tabac ou d’alcool, ou à des actes punissables commis par l’assuré.
+<sup>2</sup> Appartiennent à l’équipage le capitaine et les autres marins qui ont un emploi à bord et sont inscrits sur le rôle d’équipage.
+
+### II. Étendue de l’assurance
+
+###### Art. 2
+
+<sup>1</sup> L’assurance s’étend aux suites d’accidents professionnels et de maladies.
+
+<sup>2</sup> L’assurance contre la maladie est subordonnée à une visite médicale d’entrée.
+
+###### Art. 3 1. Assurance-accidents
+
+<sup>1</sup>
+
+Sont réputés accidents professionnels:
+
+- – tous les accidents subis par l’assuré pendant l’exécution de son service;
+- – les accidents survenus à bord du navire ou lors du trafic par bateau d’un navire à l’autre ou du navire à la terre et retour;
+- – les accidents survenus lors du voyage en direct qu’accomplit l’assuré de son domicile au port d’embarquement pour prendre son travail, ou, inversement, lors du voyage direct qu’il accomplit du port à son domicile après avoir quitté son travail; sont exclus les accidents survenus dans la maison même où habite l’assuré ou dans les environs immédiats.
+
+<sup>2</sup> Sont déterminantes pour définir l’accident les dispositions de détail sur l’assurance-accidents obligatoire et la pratique de la Caisse nationale suisse d’assurance en cas d’accidents (Caisse nationale). L’assurance des accidents professionnels s’étend aussi aux maladies professionnelles et maladies produites par le travail reconnues par la Caisse nationale comme donnant droit aux prestations.
+
+###### Art. 4 2. Assurance-maladie
+
+<sup>1</sup> Toutes les maladies sont couvertes, à l’exception des cas mentionnés à l’alinéa suivant.
+
+<sup>2</sup>
+
+Ne sont pas couvertes:
+
+- – les maladies, les états maladifs et leurs suites qui existaient déjà au moment de la conclusion du contrat d’engagement et qui ont été tus sciemment par l’assuré;
+- – les maladies qui se déclarent après la fin de la couverture d’assurance, à moins que l’assuré ne prouve qu’il a été atteint de la maladie alors qu’il était couvert par l’assurance;
+- – les maladies causées par l’absorption régulière de stupéfiants ou de calmants, celles qui sont dues à l’abus habituel de tabac ou d’alcool, ou à des actes punissables commis par l’assuré.
 
 ### III. Début et durée de l’assurance
 
-Art. 51 L’assurance prend effet pour l’assuré dés le premier jour pour lequel il a son salaire, mais au plus tard le jour de son embarquement, et prend fin lors de son licenciement, ainsi que 48 heures après qu’il a été fait prisonnier, a été interné ou a été débarqué par une puissance étrangère.2 Pour les membres de l’équipage qui ne sont pas engagés au port d’embarquement, l’assurance-accidents prend effet au moment où il montent, à leur lieu de domicile, dans le moyen de transport qui doit les conduire audit port.3 Pour les membres de l’équipage qui, après leur licenciement, entreprennent immédiatement leur voyage de retour à leur domicile, l’assurance-accidents cesse à la sortie du moyen de transport utilisé pour ce voyage, à moins qu’elle n’ait déjà cessé au préalable parce que l’assuré a été fait prisonnier, a été interné ou a été débarque.4 En outre, l’assurance prend fin automatiquement dès l’instant où la Suisse se trouverait impliquée dans une guerre, avec la restriction toutefois que l’assurance continue à déployer ses effets pour le navire se trouvant en mer, jusqu’à la fin du voyage commencé, soit jusqu’à son entrée dans le port de destination, ou dans un port de secours, auquel cas le port de secours est considéré comme port de destination.
+###### Art. 5
+
+<sup>1</sup> L’assurance prend effet pour l’assuré dés le premier jour pour lequel il a son salaire, mais au plus tard le jour de son embarquement, et prend fin lors de son licenciement, ainsi que 48 heures après qu’il a été fait prisonnier, a été interné ou a été débarqué par une puissance étrangère.
+
+<sup>2</sup> Pour les membres de l’équipage qui ne sont pas engagés au port d’embarquement, l’assurance-accidents prend effet au moment où il montent, à leur lieu de domicile, dans le moyen de transport qui doit les conduire audit port.
+
+<sup>3</sup> Pour les membres de l’équipage qui, après leur licenciement, entreprennent immédiatement leur voyage de retour à leur domicile, l’assurance-accidents cesse à la sortie du moyen de transport utilisé pour ce voyage, à moins qu’elle n’ait déjà cessé au préalable parce que l’assuré a été fait prisonnier, a été interné ou a été débarque.
+
+<sup>4</sup> En outre, l’assurance prend fin automatiquement dès l’instant où la Suisse se trouverait impliquée dans une guerre, avec la restriction toutefois que l’assurance continue à déployer ses effets pour le navire se trouvant en mer, jusqu’à la fin du voyage commencé, soit jusqu’à son entrée dans le port de destination, ou dans un port de secours, auquel cas le port de secours est considéré comme port de destination.
 
 ## B. Prestations
 
 ### I. Assurance-accidents
 
-Art. 61 Le montant des prestations d’assurance est déterminé uniquement par les dispositions de la loi fédérale du 13 juin 1911[^149] sur l’assurance en cas de maladie et d’accidents, sous réserve de l’al. 2 ci-dessous. Dans les cas qui ne sont pas réglés nettement par la loi, la pratique de la Caisse nationale est déterminante.2 En dérogation:a. A l’art. 74 de la loi susmentionnée[^150], l’indemnité journalière est égale à 100 % cent du salaire pris en considération conformément à la lettre d;b. A l’art. 77 de la loi susmentionnée[^151], la rente d’invalidité est égale, en cas d’incapacité totale de travail, à 100 % du salaire pris en considération conformément à la lettre d. En cas d’incapacité partielle de travail, la rente subit une réduction proportionnelle;c. Aux art. 84 et 87 de la loi susmentionnée[^152], la rente de veuve ou de veuf s’élève à 40 %, la rente d’orphelin simple à 20 %, la rente d’orphelin double à 35 % et les rentes d’ascendants et de frères et soeurs ensemble à 25 % du salaire pris en considération conformément à la lettre d. Les rentes de survivants ne peuvent, au total, excéder 90 % dudit salaire;d. Aux art. 74, al. 2, et 78 de la loi susmentionnée[^153] est réputé salaire pris en considération uniquement le salaire de base avec adjonction des montants à déclarer à l’assurance-vieillesse et survivants pour l’entretien et le logement, jusqu’à concurrence du montant maximal du gain annuel valable pour l’assurance-accidents obligatoire.
+###### Art. 6
+
+<sup>1</sup> Le montant des prestations d’assurance est déterminé uniquement par les dispositions de la loi fédérale du 13 juin 1911[^172] sur l’assurance en cas de maladie et d’accidents, sous réserve de l’al. 2 ci-dessous. Dans les cas qui ne sont pas réglés nettement par la loi, la pratique de la Caisse nationale est déterminante.
+
+<sup>2</sup>
+
+En dérogation:
+
+- a. À l’art. 74 de la loi susmentionnée[^173], l’indemnité journalière est égale à 100 % cent du salaire pris en considération conformément à la lettre d;
+- b. À l’art. 77 de la loi susmentionnée[^174], la rente d’invalidité est égale, en cas d’incapacité totale de travail, à 100 % du salaire pris en considération conformément à la lettre d. En cas d’incapacité partielle de travail, la rente subit une réduction proportionnelle;
+- c. Aux art. 84 et 87 de la loi susmentionnée[^175], la rente de veuve ou de veuf s’élève à 40 %, la rente d’orphelin simple à 20 %, la rente d’orphelin double à 35 % et les rentes d’ascendants et de frères et soeurs ensemble à 25 % du salaire pris en considération conformément à la lettre d. Les rentes de survivants ne peuvent, au total, excéder 90 % dudit salaire;
+- d. Aux art. 74, al. 2, et 78 de la loi susmentionnée[^176] est réputé salaire pris en considération uniquement le salaire de base avec adjonction des montants à déclarer à l’assurance-vieillesse et survivants pour l’entretien et le logement, jusqu’à concurrence du montant maximal du gain annuel valable pour l’assurance-accidents obligatoire.
 
 ### II. Assurance-maladie
 
-| Art. 7*[^154]* | Les prestations sont les suivantes: |
-|---|---|
+###### Art. 7[^177]
+
+Les prestations sont les suivantes:
+
 | En cas de décès: | Remboursement des frais funéraires jusqu’à concurrence de 600 francs. Cette somme est due à l’armateur dans la mesure où il a pris en charge les frais funéraires. |
+|---|---|
 | En cas d’incapacité temporaire de travail: | Une indemnité journalière égale à 100 % du gain journalier pris en considération conformément à l’art. 6, al. 2, let. d, et cela pendant 180 jours au maximum. |
 | En outre: | Bonification de 80 % des frais de traitement jusqu’à <br>concurrence de 8000 francs par cas, la participation d’un membre de l’équipage ne devant toutefois pas, dans ces <br>limites, dépasser la moitié de son salaire de base mensuel. |
 
-Art. 81 L’assuré qui se trouve à bord du navire a droit à une indemnité journalière pendant la durée de son incapacité de travail, et en proportion de cette incapacité.2 Si l’assuré est à terre, il a droit à la pleine indemnité journalière également pendant la durée d’une incapacité partielle de travail, à moins qu’il n’accomplisse un travail contre paiement. Dans ce cas, l’indemnité journalière est réduite proportionnellement au degré d’incapacité constaté par le médecin.3 La durée et le degré de l’incapacité de travail sont fixés d’après une attestation établie par le capitaine, le médecin traitant ou le médecin de la compagnie.4 L’indemnité journalière n’est versée pour des cures de convalescence que si le médecin de la compagnie estime la cure nécessaire pour la guérison des suites de la maladie.
+###### Art. 8
 
-Art. 91 Sont considérés comme frais de traitement les frais nécessaires de médecin, de médicaments, d’hôpital ou d’autres traitements jusqu’à concurrence du montant maximum prévu à l’art. 7, et pendant une année à partir du début de la maladie. Il en va de même des frais de remplacement artificiel d’un membre (frais de prothèse).2 En cas d’hospitalisation, l’assuré a le droit d’être logé et entretenu aux frais de la compagnie, d’une manière correspondant à son grade; durant son séjour à l’hôpital, l’indemnité journalière sera réduite de 80 % des montants à déclarer à l’assurance-vieillesse et survivants pour l’entretien et le logement.3 Au titre des traitements dentaires, seules les extractions de dents sont prises en charge.
+<sup>1</sup> L’assuré qui se trouve à bord du navire a droit à une indemnité journalière pendant la durée de son incapacité de travail, et en proportion de cette incapacité.
+
+<sup>2</sup> Si l’assuré est à terre, il a droit à la pleine indemnité journalière également pendant la durée d’une incapacité partielle de travail, à moins qu’il n’accomplisse un travail contre paiement. Dans ce cas, l’indemnité journalière est réduite proportionnellement au degré d’incapacité constaté par le médecin.
+
+<sup>3</sup> La durée et le degré de l’incapacité de travail sont fixés d’après une attestation établie par le capitaine, le médecin traitant ou le médecin de la compagnie.
+
+<sup>4</sup> L’indemnité journalière n’est versée pour des cures de convalescence que si le médecin de la compagnie estime la cure nécessaire pour la guérison des suites de la maladie.
+
+###### Art. 9
+
+<sup>1</sup> Sont considérés comme frais de traitement les frais nécessaires de médecin, de médicaments, d’hôpital ou d’autres traitements jusqu’à concurrence du montant maximum prévu à l’art. 7, et pendant une année à partir du début de la maladie. Il en va de même des frais de remplacement artificiel d’un membre (frais de prothèse).
+
+<sup>2</sup> En cas d’hospitalisation, l’assuré a le droit d’être logé et entretenu aux frais de la compagnie, d’une manière correspondant à son grade; durant son séjour à l’hôpital, l’indemnité journalière sera réduite de 80 % des montants à déclarer à l’assurance-vieillesse et survivants pour l’entretien et le logement.
+
+<sup>3</sup> Au titre des traitements dentaires, seules les extractions de dents sont prises en charge.
 
 ## C. Obligations en cas de sinistre
 
-Art. 101 Dans le cas d’un accident qui entraînera vraisemblablement la mort de l’assuré ou une invalidité permanente, le capitaine est tenu d’adresser immédiatement, sous forme de procès-verbal, un rapport sur les faits au consulat suisse pouvant être atteint le plus rapidement ou, si cela n’est pas possible, aux autorités du port qui peut être atteint le plus rapidement, en faisant si possible appel à des témoins de l’accident. Ce rapport devra fournir des renseignements conformes à la vérité sur la cause et les circonstances, sur l’endroit et le moment de l’accident, la nature et les suites présumées des blessures, l’activité de l’assuré au moment de l’accident et le nom des personnes qui pourraient encore être citées comme témoins. Une copie certifiée conforme de ce rapport devra être envoyée immédiatement à la compagnie.2 En cas de mort consécutive à un accident, qu’elle survienne immédiatement ou dans la suite, la compagnie doit être prévenue immédiatement par télégramme. Lorsque le capitaine a connaissance de la mort de l’assuré, c’est à lui qu’il incombe d’en aviser la compagnie télégraphiquement. Lorsque les survivants refusent ou empêchent soit l’autopsie désirée par la compagnie, soit l’assistance d’un médecin-conseil, la compagnie est en droit de décliner toute prestation si, du point de vue médical, d’autres causes de mort, étrangères à l’accident, ou l’influence de maladies ou d’infirmités entrent en ligne de compte.3 Pour les accidents n’entraînant qu’une incapacité temporaire de travail, de même que pour les maladies, le capitaine devra remplir la formule de déclaration de sinistre délivrée par la compagnie en donnant des renseignements sur les faits (procès-verbal signé par le capitaine ou extrait du journal de bord) et l’expédier à la compagnie dès l’arrivée au prochain port.
+###### Art. 10
 
-Art. 11L’assuré est tenu, sous peine de déchéance en cas d’omission ou de refus, de fournir à la compagnie, dans un délai de quatorze jours, sur demande formulée par écrit et indiquant les conséquences du retard, tout renseignement sur le sinistre, l’évolution des suites de l’accident ou de la maladie, et l’état de santé actuel et antérieur; il est aussi tenu de se soumettre à l’examen du médecin de la compagnie et, si une période d’observation est nécessaire, d’entrer dans un établissement hospitalier. Il doit, en outre, autoriser tous les médecins qui lui ont donné des soins à l’occasion du sinistre, ou d’autres accidents ou maladies, ou lors de la visite médicale d’entrée, à fournir tous les renseignements désirés par la compagnie sur ces cas.
+<sup>1</sup> Dans le cas d’un accident qui entraînera vraisemblablement la mort de l’assuré ou une invalidité permanente, le capitaine est tenu d’adresser immédiatement, sous forme de procès-verbal, un rapport sur les faits au consulat suisse pouvant être atteint le plus rapidement ou, si cela n’est pas possible, aux autorités du port qui peut être atteint le plus rapidement, en faisant si possible appel à des témoins de l’accident. Ce rapport devra fournir des renseignements conformes à la vérité sur la cause et les circonstances, sur l’endroit et le moment de l’accident, la nature et les suites présumées des blessures, l’activité de l’assuré au moment de l’accident et le nom des personnes qui pourraient encore être citées comme témoins. Une copie certifiée conforme de ce rapport devra être envoyée immédiatement à la compagnie.
 
-Art. 121 Si l’assuré ou, à sa place, le capitaine ou son remplaçant sont empêchés de remplir les obligations susmentionnées, celles-ci incombent aux personnes qui font valoir des droits aux prestations de l’assurance.2 Toutes les communications à la compagnie, mentionnées ci-dessus, peuvent également être faites au preneur d’assurance, qui s’engage à les faire suivre immédiatement à la compagnie.
+<sup>2</sup> En cas de mort consécutive à un accident, qu’elle survienne immédiatement ou dans la suite, la compagnie doit être prévenue immédiatement par télégramme. Lorsque le capitaine a connaissance de la mort de l’assuré, c’est à lui qu’il incombe d’en aviser la compagnie télégraphiquement. Lorsque les survivants refusent ou empêchent soit l’autopsie désirée par la compagnie, soit l’assistance d’un médecin-conseil, la compagnie est en droit de décliner toute prestation si, du point de vue médical, d’autres causes de mort, étrangères à l’accident, ou l’influence de maladies ou d’infirmités entrent en ligne de compte.
+
+<sup>3</sup> Pour les accidents n’entraînant qu’une incapacité temporaire de travail, de même que pour les maladies, le capitaine devra remplir la formule de déclaration de sinistre délivrée par la compagnie en donnant des renseignements sur les faits (procès-verbal signé par le capitaine ou extrait du journal de bord) et l’expédier à la compagnie dès l’arrivée au prochain port.
+
+###### Art. 11
+
+L’assuré est tenu, sous peine de déchéance en cas d’omission ou de refus, de fournir à la compagnie, dans un délai de quatorze jours, sur demande formulée par écrit et indiquant les conséquences du retard, tout renseignement sur le sinistre, l’évolution des suites de l’accident ou de la maladie, et l’état de santé actuel et antérieur; il est aussi tenu de se soumettre à l’examen du médecin de la compagnie et, si une période d’observation est nécessaire, d’entrer dans un établissement hospitalier. Il doit, en outre, autoriser tous les médecins qui lui ont donné des soins à l’occasion du sinistre, ou d’autres accidents ou maladies, ou lors de la visite médicale d’entrée, à fournir tous les renseignements désirés par la compagnie sur ces cas.
+
+###### Art. 12
+
+<sup>1</sup> Si l’assuré ou, à sa place, le capitaine ou son remplaçant sont empêchés de remplir les obligations susmentionnées, celles-ci incombent aux personnes qui font valoir des droits aux prestations de l’assurance.
+
+<sup>2</sup> Toutes les communications à la compagnie, mentionnées ci-dessus, peuvent également être faites au preneur d’assurance, qui s’engage à les faire suivre immédiatement à la compagnie.
 
 ## D. Dispositions finales
 
-Art. 13Si la compagnie résilie le contrat en se fondant sur l’art. 42 de la loi fédérale du 2 avril 1908 sur le contrat d’assurance[^155], sa responsabilité cesse 14 jours après qu’elle a notifié la résiliation au preneur d’assurance. Si le navire se trouve encore en mer, le contrat reste en tout cas valable jusqu’à la fin du voyage commencé, c’est-à-dire jusqu’à l’entrée dans le port de destination ou dans un port de secours, auquel cas le port de secours est considéré comme port de destination.
+###### Art. 13
 
-Art. 14Les communications de la compagnie aux assurés ou aux ayants droit sont légalement valables si elles sont envoyées à la dernière adresse qui lui est connue.
+*Si la compagnie* résilie le contrat en se fondant sur l’art. 42 de la loi fédérale du 2 avril 1908 sur le contrat d’assurance[^178], sa responsabilité cesse 14 jours après qu’elle a notifié la résiliation au preneur d’assurance. Si le navire se trouve encore en mer, le contrat reste en tout cas valable jusqu’à la fin du voyage commencé, c’est-à-dire jusqu’à l’entrée dans le port de destination ou dans un port de secours, auquel cas le port de secours est considéré comme port de destination.
 
-Art. 15En cas de litige découlant du présent contrat, seuls les tribunaux suisses sont compétents. En principe, le for de la compagnie est au siège principal de celle-ci en Suisse; en outre, la compagnie reconnaît la compétence des tribunaux du domicile suisse de l’assuré ou des ayants droit, ainsi que du domicile suisse du preneur d’assurance.
+###### Art. 14
 
-Art. 16Au surplus, le présent contrat est régi par la loi fédérale du 2 avril 1908 sur le contrat d’assurance[^156].
+Les communications de la compagnie aux assurés ou aux ayants droit sont légalement valables si elles sont envoyées à la dernière adresse qui lui est connue.
+
+###### Art. 15
+
+En cas de litige découlant du présent contrat, seuls les tribunaux suisses sont compétents. En principe, le for de la compagnie est au siège principal de celle-ci en Suisse; en outre, la compagnie reconnaît la compétence des tribunaux du domicile suisse de l’assuré ou des ayants droit, ainsi que du domicile suisse du preneur d’assurance.
+
+###### Art. 16
+
+Au surplus, le présent contrat est régi par la loi fédérale du 2 avril 1908 sur le contrat d’assurance[^179].
 
 Annexe IV
 
@@ -969,214 +1056,65 @@ Annexe IV
 
 Adoptées par le Comité maritime international (Conférence de Hambourg 1974)
 
-Règle d’interprétation
+Règle d’interprétationDans le règlement d’avaries communes, les Règles suivantes précédées de lettres et de numéros doivent s’appliquer à l’exclusion de toute loi et pratique incompatibles avec elles.À l’exception de ce qui est prévu par les Règles numérotées, l’avarie commune doit être réglée conformément aux Règles précédées de lettres.
 
-Dans le règlement d’avaries communes, les Règles suivantes précédées de lettres et de numéros doivent s’appliquer à l’exclusion de toute loi et pratique incompatibles avec elles.
+Règle AIl y a d’acte d’avarie commune quand, et seulement quand, intentionnellement et raisonnablement, un sacrifice extraordinaire est fait ou une dépense extraordinaire encourue pour le salut commun, dans le but de préserver d’un péril les propriétés engagées dans une aventure maritime commune.
 
-A l’exception de ce qui est prévu par les Règles numérotées, l’avarie commune doit être réglée conformément aux Règles précédées de lettres.
+Règle BLes sacrifices et dépenses d’avarie commune seront supportés par les divers intérêts appelés à contribuer sur les bases déterminées ci-après.
 
-## Règle A
+Règle CSeuls les dommages, pertes ou dépenses qui sont la conséquence directe de l’acte d’avarie commune, seront admis en avarie commune.Les pertes ou dommages subis par le navire ou la cargaison, par suite de retard, soit au cours de voyage, soit postérieurement, tels que le chômage, et toute perte indirecte quelconque telle que la différence de cours, ne seront pas admis en avarie commune.
 
-Il y a d’acte d’avarie commune quand, et seulement quand, intentionnellement et raisonnablement, un sacrifice extraordinaire est fait ou une dépense extraordinaire encourue pour le salut commun, dans le but de préserver d’un péril les propriétés engagées dans une aventure maritime commune.
+Règle DLorsque l’événement qui a donné lieu au sacrifice ou à la dépense aura été la conséquence d’une faute commise par l’une des parties engagées dans l’aventure, il n’y aura pas moins lieu à contribution, mais sans préjudice des recours ou des défenses pouvant concerner cette partie à raison d’une telle faute.
 
-## Règle B
+Règle ELa preuve qu’une perte ou une dépense doit effectivement être admise en avarie commune incombe à celui qui réclame cette admission.
 
-Les sacrifices et dépenses d’avarie commune seront supportés par les divers intérêts appelés à contribuer sur les bases déterminées ci-après.
+Règle FToute dépense supplémentaire encourue en substitution d’une autre dépense qui aurait été admissible en avarie commune sera réputée elle-même avarie commune et admise à ce titre, sans égard à l’économie éventuellement réalisée par d’autres intérêts, mais seulement jusqu’à concurrence du montant de la dépense d’avarie commune ainsi évitée.
 
-## Règle C
+Règle GLe règlement des avaries communes doit être établi, tant pour l’estimation des pertes que pour la contribution, sur la base des valeurs au moment et au lieu où se termine l’aventure.Cette règle est sans influence sur la détermination du lieu où le règlement doit être établi.
 
-Seuls les dommages, pertes ou dépenses qui sont la conséquence directe de l’acte d’avarie commune, seront admis en avarie commune.
+Règle I Jet de cargaisonAucun jet de cargaison ne sera admis en avarie commune à moins que cette cargaison n’ait été transportée conformément aux usages reconnus du commerce.
 
-Les pertes ou dommages subis par le navire ou la cargaison, par suite de retard, soit au cours de voyage, soit postérieurement, tels que le chômage, et toute perte indirecte quelconque telle que la différence de cours, ne seront pas admis en avarie commune.
+Règle II Dommage causé par jet et sacrifice pour le salut communSera admis en avarie commune le dommage causé au navire et à la cargaison, ou à l’un d’eux, par un sacrifice ou en conséquence d’un sacrifice fait pour le salut commun, et par l’eau qui pénètre dans la cale par les écoutilles ouvertes ou par toute autre ouverture pratiquée en vue d’opérer un jet pour le salut commun.
 
-## Règle D
+Règle III Extinction d’incendie à bordSera admis en avarie commune le dommage causé au navire et à la cargaison, ou à l’un d’eux, par l’eau ou autrement, y compris le dommage causé en submergeant ou en sabordant un navire en feu, en vue d’éteindre un incendie à bord; toutefois, aucune bonification ne sera faite pour dommage causé par la fumée ou la chaleur quelle qu’en soit la cause.
 
-Lorsque l’événement qui a donné lieu au sacrifice ou à la dépense aura été la conséquence d’une faute commise par l’une des parties engagées dans l’aventure, il n’y aura pas moins lieu à contribution, mais sans préjudice des recours ou des défenses pouvant concerner cette partie à raison d’une telle faute.
+Règle IV Coupement de débrisLa perte ou le dommage éprouvé en coupant des débris ou des parties du navire qui ont été enlevés ou sont effectivement perdus par accident, ne sera pas bonifié en avarie commune.
 
-## Règle E
+Règle V Échouement volontaireQuand un navire est intentionnellement mis à la côte pour le salut commun, qu’il dût ou non y être drossé, les pertes ou dommages en résultant seront admis en avarie commune.
 
-La preuve qu’une perte ou une dépense doit effectivement être admise en avarie commune incombe à celui qui réclame cette admission.
+Règle VI[^180] Assistancea) Les dépenses encourues par les parties engagées dans l’aventure et ayant le caractère d’assistance, soit en vertu d’un contrat soit autrement, seront admises en avarie commune, pourvu que les opérations d’assistance aient été effectuées dans le but de préserver du péril les propriétés engagées dans l’aventure maritime commune.Les dépenses admises en avarie commune comprendront toute rémunération d’assistance dans la fixation de laquelle l’habileté et les efforts des assistants pour prévenir ou limiter les dommages à l’environnement, tels qu’ils sont énoncés à l’art. 13, al. 1, let. b, de la Convention Internationale de 1989 sur l’assistance, ont été pris en compte.b) L’indemnité spéciale payable à l’assistant par l’armateur sous l’empire de l’art. 14 de la dite Convention, dans les conditions indiquées par le par. 4 de cet article, ou de toute autre disposition de portée semblable, ne sera pas admise en avarie commune.
 
-## Règle F
+Règle VII Dommage aux machines et aux chaudièresLe dommage causé à toute machine et chaudière d’un navire échoué dans une position périlleuse par les efforts faits pour le renflouer, sera admis en avarie commune, lorsqu’il sera établi qu’il procède de l’intention réelle de renflouer le navire pour le salut commun au risque d’un tel dommage; mais lorsqu’un navire est à flot, aucune perte ou avarie causée par le fonctionnement de l’appareil de propulsion et des chaudières ne sera en aucune circonstance admise en avarie commune.
 
-Toute dépense supplémentaire encourue en substitution d’une autre dépense qui aurait été admissible en avarie commune sera réputée elle-même avarie commune et admise à ce titre, sans égard à l’économie éventuellement réalisée par d’autres intérêts, mais seulement jusqu’à concurrence du montant de la dépense d’avarie commune ainsi évitée.
+Règle VIII Dépenses pour alléger un navire échoué et dommage résultant <br>de cette mesureLorsqu’un navire est échoué et que la cargaison, ainsi que le combustible et les approvisionnements du navire, ou l’un d’eux, sont déchargés dans des circonstances telles que cette mesure constitue un acte d’avarie commune, les dépenses supplémentaires d’allégement, de location des allégés et, le cas échéant, celles de réembarquement ainsi que la perte ou le dommage en résultant, seront admises en avarie commune.
 
-## Règle G
+Règle IX Objets du navire et approvisionnements brûlés comme combustiblesLes objets et approvisionnements du navire, ou l’un d’eux, qu’il aura été nécessaire de brûler comme combustible pour le salut commun en cas de péril, seront admis en avarie commune quand, et seulement quand, le navire aura été pourvu d’un ample approvisionnement de combustible. Mais la quantité estimative de combustible qui aurait été consommée, calculée au prix courant au dernier port de départ du navire et à la date de ce départ, sera portée au crédit de l’avarie commune.
 
-Le règlement des avaries communes doit être établi, tant pour l’estimation des pertes que pour la contribution, sur la base des valeurs au moment et au lieu où se termine l’aventure.
+Règle X Dépenses au port de refuge, etc.a) Quand un navire sera entré dans un port ou lieu de refuge ou qu’il sera retourné à son port ou lieu de chargement par suite d’accident, de sacrifice ou d’autres circonstances extraordinaires qui auront rendu cette mesure nécessaire pour le salut commun, les dépenses encourues pour entrer dans ce port ou lieu seront admises en avarie commune; et, quand il en sera reparti avec tout ou partie de sa cargaison primitive, les dépenses correspondantes pour quitter ce port ou lieu qui auront été la conséquence de cette entrée ou de ce retour seront de même admises en avarie commune.Quand un navire est dans un port ou lieu de refuge quelconque et qu’il est nécessairement déplacé vers un autre port ou lieu parce que les répartitions ne peuvent être effectuées au premier port ou lieu, les dispositions de cette Règle s’appliqueront au deuxième port ou lieu, comme s’il était un port ou lieu de refuge, et le coût du déplacement, y compris les réparations provisoires et le remorquage, sera admis en avarie commune.Les dispositions de la Règle XI s’appliqueront à la prolongation du voyage occasionnée par ce déplacement.b) Les frais pour manutentionner à bord ou pour décharger la cargaison, le combustible ou les approvisionnements, soit à un port, soit à un lieu de chargement, d’escale ou de refuge, seront admis en avarie commune si la manutention ou le déchargement était nécessaire pour le salut commun ou pour permettre de réparer les avaries au navire causées par sacrifice ou par accident si ces réparations étaient nécessaires pour permettre de continuer le voyage en sécurité, excepté si les avaries au navire sont découvertes dans un port ou lieu de chargement ou d’escale sans qu’aucun accident ou autre circonstance extraordinaire en rapport avec ces avaries ne se soit produit au cours du voyage.Les frais pour manutentionner à bord ou pour décharger la cargaison, le combustible ou les approvisionnements ne seront pas admis en avarie commune s’ils ont été encourus à seule fin de remédier à un désarrimage survenu au cours du voyage, à moins qu’une telle mesure soit nécessaire pour le salut commun.c) Toutes les fois que les frais de manutention ou de déchargement de la cargaison, du combustible ou des approvisionnements seront admissibles en avarie commune, les frais de leur magasinage, y compris l’assurance si elle a été raisonnablement conclue, de leur rechargement et de leur arrimage seront également admis en avarie commune.Mais si le navire est condamné ou ne continue pas son voyage primitif, les frais de magasinage ne seront admis en avarie commune que jusqu’à la date de condamnation du navire ou de l’abandon du voyage ou bien jusqu’à la date de l’achèvement du déchargement de la cargaison en cas de condamnation du navire ou d’abandon du voyage avant cette date.
 
-Cette règle est sans influence sur la détermination du lieu où le règlement doit être établi.
+Règle XI Salaires et entretien de l’équipage et autres dépenses <br>pour se rendre au port de refuge, et dans ce port, etc.a) Les salaires et frais d’entretien du capitaine, des officiers et de l’équipage raisonnablement encourus ainsi que le combustible et les approvisionnements consommés durant la prolongation de voyage occasionnée par l’entrée du navire dans un port de refuge, ou par son retour au port ou lieu de chargement, doivent être admis en avarie commune quand les dépenses pour entrer en ce port ou lieu sont admissibles en avarie commune par application de la Règle X, (a).b) Quand un navire sera entré ou aura été retenu dans un port ou lieu par suite d’un accident, sacrifice ou autres circonstances extraordinaires qui ont rendu cela nécessaire pour le salut commun, ou pour permettre la répartition des avaries causées au navire par sacrifice ou accident quand la réparation est nécessaire à la poursuite du voyage en sécurité, les salaires et frais d’entretien des capitaine, officiers et équipage raisonnablement encourus pendant la période supplémentaire d’immobilisation en ce port ou lieu jusqu’à ce que le navire soit ou aurait dû être mis en état de poursuivre son voyage, seront admis en avarie commune.Cependant, si des avaries au navire sont découvertes dans un port ou lieu de chargement ou d’escale sans qu’aucun accident ou autre circonstance extraordinaire en rapport avec ces avaries se soit produit au cours du voyage, alors les salaires et frais d’entretien des capitaine, officiers et équipage, ni le combustible et les approvisionnements consommés pendant l’immobilisation supplémentaire pour les besoins de la réparation des avaries ainsi découvertes, ne seront admis en avarie commune même si la réparation est nécessaire à la poursuite du voyage en sécurité.Quand le navire est condamné ou ne poursuit pas son voyage primitif, les salaires et frais d’entretien des capitaine, officiers et équipage et le combustible et les approvisionnements consommés ne seront admis en avarie commune que jusqu’à la date de la condamnation du navire ou de l’abandon du voyage ou jusqu’à la date d’achèvement du déchargement de la cargaison en cas de condamnation du navire ou d’abandon du voyage avant cette date.Le combustible et les approvisionnements consommés pendant la période supplémentaire d’immobilisation seront admis en avarie commune à l’exception du combustible et des approvisionnements consommés en effectuant des réparations non admissibles en avarie commune.Les frais de port encourus durant cette période supplémentaire d’immobilisation seront de même admis en avarie commune, à l’exception des frais qui ne sont encourus qu’à raison de réparation, non admissibles en avarie commune.c) Pour l’application de la présente règle ainsi que des autres règles, les salaires comprennent les paiements faits aux capitaine, officiers et équipage ou à leur profit, que ces paiements soient imposés aux armateurs par la loi ou qu’ils résultent des conditions et clauses des contrats de travail.d) Quand des heures supplémentaires sont payées aux capitaine, officiers ou équipage pour l’entretien du navire ou pour des réparations dont le coût n’est pas admissible en avarie commune, ces heures supplémentaires ne seront admises en avarie commune que jusqu’à concurrence de la dépense qui a été évitée et qui eût été encourue et admise en avarie commune si la dépense de ces heures supplémentaires n’avait pas été exposée.
 
-| Règle I | Jet de cargaison |
-|---|---|
+Règle XII Dommage causé à la cargaison en la déchargeant, etc.Le dommage ou la perte subis par la cargaison, le combustible ou les approvisionnements dans les opérations de manutention, déchargement, emmagasinage, rechargement et arrimage seront admis en avarie commune lorsque le coût respectif de ces opérations sera admis en avarie commune et dans ce cas seulement.
 
-Aucun jet de cargaison ne sera admis en avarie commune à moins que cette cargaison n’ait été transportée conformément aux usages reconnus du commerce.
+Règle XIII Déduction du coût des réparationsLes réparations à admettre en avarie commune ne seront pas sujettes à des déductions pour différence du «neuf au vieux» quand du vieux matériel sera, en totalité ou en partie, remplacé par du neuf, à moins que le navire ait plus de quinze ans; en pareil cas, la déduction sera de un tiers.Les déductions seront fixées d’après l’âge du navire depuis le 31 décembre de l’année d’achèvement de la construction jusqu’à la date de l’acte d’avarie commune, excepté pour les isolants, canots de sauvetage et similaires, appareils et équipements de communications et de navigation, machines et chaudières, pour lesquels les déductions seront fixées d’après l’âge des différentes parties auxquelles elles s’appliquent.Les déductions seront effectuées seulement sur le coût du matériel nouveau, ou de ses parties, au moment où il sera usiné et prêt à être mis en place dans le navire.Aucune déduction ne sera faite sur les approvisionnements, matières consommables, ancres et chaînes.Les frais de cale sèche, de slip et de déplacement du navire seront admis en entier.Les frais de nettoyage, de peinture ou d’enduit de la coque ne seront pas admis en avarie commune à moins que la coque ait été peinte ou enduite dans les douze mois qui ont précédé la date de l’acte d’avarie commune; en pareil cas, ces frais seront admis pour moitié.
 
-| Règle II | Dommage causé par jet et sacrifice pour le salut commun |
-|---|---|
+Règle XIV Réparations provisoiresLorsque les réparations provisoires sont effectuées à un navire, dans un port de chargement, d’escale ou de refuge, pour le salut commun ou pour des avaries causées par un sacrifice d’avarie commune, le coût de ces réparations sera bonifié en avarie commune.Lorsque les réparations provisoires d’un dommage fortuit sont effectuées afin de permettre l’achèvement du voyage, le coût de ces réparations sera admis en avarie commune, sans égard à l’économie éventuellement réalisée par d’autres intérêts, mais seulement jusqu’à concurrence de l’économie sur les dépenses qui auraient été encourues et admises en avarie commune, si ces réparations n’avaient pas été effectuées en ce lieu.Aucune déduction pour différence du «neuf au vieux» ne sera faite du coût des réparations provisoires admissibles en avarie commune.
 
-Sera admis en avarie commune le dommage causé au navire et à la cargaison, ou à l’un d’eux, par un sacrifice ou en conséquence d’un sacrifice fait pour le salut commun, et par l’eau qui pénètre dans la cale par les écoutilles ouvertes ou par toute autre ouverture pratiquée en vue d’opérer un jet pour le salut commun.
+Règle XV Perte de fretLa perte de fret résultant d’une perte ou d’un dommage subi par la cargaison sera admise en avarie commune, tant si elle est causée par un acte d’avarie commune que si cette perte ou ce dommage est ainsi admis.Devront être déduites du montant du fret brut perdu, les dépenses que le propriétaire de ce fait aurait encourues pour le gagner, mais qu’il n’a pas exposées par suite du sacrifice.
 
-| Règle III | Extinction d’incendie à bord |
-|---|---|
+Règle XVI Valeur à admettre pour la cargaison perdue ou avariée par sacrificeLe montant à admettre en avarie commune pour dommage ou perte de cargaison sacrifiée sera le montant de la perte éprouvée de ce fait en prenant pour base le prix au moment du déchargement vérifié d’après la facture commerciale remise au réceptionnaire ou, à défaut d’une telle facture, d’après la valeur embarquée. Le prix au moment du déchargement inclura le coût de l’assurance et le fret, sauf si ce fret n’est pas au risque de la cargaison.Quand une marchandise ainsi avariée est vendue et que le montant du dommage n’a pas été autrement convenu, la perte à admettre en avarie commune sera la différence entre le produit net de la vente et la valeur nette à l’état sain, telle qu’elle est calculée dans le premier paragraphe de cette Règle.
 
-Sera admis en avarie commune le dommage causé au navire et à la cargaison, ou à l’un d’eux, par l’eau ou autrement, y compris le dommage causé en submergeant ou en sabordant un navire en feu, en vue d’éteindre un incendie à bord; toutefois, aucune bonification ne sera faite pour dommage causé par la fumée ou la chaleur quelle qu’en soit la cause.
+Règle XVII Valeurs contributivesLa contribution à l’avarie commune sera établie sur les valeurs nettes réelles des propriétés à la fin du voyage sauf que la valeur de la cargaison sera le prix au moment du déchargement vérifié d’après la facture commerciale remise au réceptionnaire ou, à défaut d’une telle facture, d’après la valeur embarquée. La valeur de la cargaison comprendra le coût de l’assurance et le fret sauf si ce fret n’est pas au risque de la cargaison, et sous déduction des pertes ou avaries subies par la cargaison avant ou pendant le déchargement. La valeur du navire sera estimée sans tenir compte de la plus ou moins value résultant de l’affrètement coque nue ou à temps sous lequel il peut se trouver.À ces valeurs sera ajouté le montant admis en avarie commune des propriétés sacrifiées, s’il n’y est pas déjà compris. Du fret et du prix de passage en risque seront déduits les frais et les gages de l’équipage qui n’auraient pas été encourus pour gagner le fret si le navire et la cargaison s’étaient totalement perdus au moment de l’acte d’avarie commune et qui n’ont pas été admis en avarie commune. De la valeur des propriétés seront également déduits tous les frais supplémentaires y relatifs, postérieurs à l’événement qui donne ouverture à l’avarie commune mais pour autant seulement qu’ils n’auront pas été admis en avarie commune.Quand une cargaison est vendue en cours de voyage, elle contribue sur le produit net de vente augmenté du montant admis en avarie commune.Les bagages des passagers et les effets personnels pour lesquels il n’est pas établi de connaissance ne contribueront pas à l’avarie commune.
 
-| Règle IV | Coupement de débris |
-|---|---|
+Règle XVIII Avaries au navireLe montant à admettre en avarie commune pour dommage ou perte subis par le navire, ses machines et/ou ses apparaux, du fait d’un acte d’avarie commune, sera le suivant:a) en cas de réparation ou de remplacement, le coût réel et raisonnable de la réparation ou du remplacement du dommage ou de la perte sous réserve des déductions à opérer en vertu de la Règle XIII;b) dans le cas contraire, la dépréciation raisonnable résultant d’un tel dommage ou d’une telle perte jusqu’à concurrence du coût estimatif des réparations.Mais lorsqu’il y a perte totale ou que le coût des réparations du dommage dépasserait la valeur du navire une fois réparé, le montant à admettre en avarie commune sera la différence entre la valeur estimative du navire à l’état sain sous déduction du coût estimatif des réparations du dommage n’ayant pas le caractère d’avarie commune, et la valeur du navire en son état d’avarie, cette valeur pouvant être déterminée par le produit net de vente, le cas échéant.
 
-La perte ou le dommage éprouvé en coupant des débris ou des parties du navire qui ont été enlevés ou sont effectivement perdus par accident, ne sera pas bonifié en avarie commune.
+Règle XIX Marchandises non déclarées ou faussement déclaréesLa perte ou le dommage causé aux marchandises chargées à l’insu de l’armateur ou de son agent, ou à celles qui ont fait l’objet d’une désignation volontairement fausse au moment de l’embarquement, ne sera pas admis en avarie commune, mais ces marchandises resteront tenues de contribuer si elles sont sauvées.La perte ou le dommage causé aux marchandises qui ont été faussement déclarées à l’embarquement pour une valeur moindre que leur valeur réelle sera admis sur la base de la valeur déclarée, mais ces marchandises devront contribuer sur leur valeur réelle.
 
-| Règle V | Echouement volontaire |
-|---|---|
+Règle XX Avances de fondsUne commission de deux pour cent sur les débours d’avarie commune autres que les salaires et frais d’entretien du capitaine, des officiers et de l’équipage et le combustible et les approvisionnements qui n’ont pas été remplacés durant le voyage, sera admise en avarie commune, mais lorsque les fonds n’auront pas été fournis par l’un des intérêts appelés à contribuer, les frais encourus exposés pour obtenir les fonds nécessaires, au moyen d’un prêt à la grosse ou autrement, de même que la perte subie par les propriétaires des marchandises vendues dans ce but seront admis en avarie commune.Les frais d’assurance de l’argent avancé pour payer les dépenses d’avarie commune seront également admis en avarie commune.
 
-Quand un navire est intentionnellement mis à la côte pour le salut commun, qu’il dût ou non y être drossé, les pertes ou dommages en résultant seront admis en avarie commune.
+Règle XXI Intérêts sur les pertes admises en avarie communeUn intérêt sera alloué sur les dépenses, sacrifices et bonifications classées en avarie commune, au taux de sept pour cent par an, jusqu’à la date du règlement d’avarie commune, en tenant compte toutefois des remboursements qui ont été faits dans l’intervalle par ceux qui sont appelés à contribuer ou prélevés sur le fonds des dépôts d’avarie commune.
 
-| Règle VI*[^157]* | Assistance |
-|---|---|
-
-- a) Les dépenses encourues par les parties engagées dans l’aventure et ayant le caractère d’assistance, soit en vertu d’un contrat soit autrement, seront admises en avarie commune, pourvu que les opérations d’assistance aient été effectuées dans le but de préserver du péril les propriétés engagées dans l’aventure maritime commune.
-
-Les dépenses admises en avarie commune comprendront toute rémunération d’assistance dans la fixation de laquelle l’habileté et les efforts des assistants pour prévenir ou limiter les dommages à l’environnement, tels qu’ils sont énoncés à l’art. 13, al. 1, let. b, de la Convention Internationale de 1989 sur l’assistance, ont été pris en compte.
-
-- b) L’indemnité spéciale payable à l’assistant par l’armateur sous l’empire de l’art. 14 de la dite Convention, dans les conditions indiquées par le par. 4 de cet article, ou de toute autre disposition de portée semblable, ne sera pas admise en avarie commune.
-
-| Règle VII | Dommage aux machines et aux chaudières |
-|---|---|
-
-Le dommage causé à toute machine et chaudière d’un navire échoué dans une position périlleuse par les efforts faits pour le renflouer, sera admis en avarie commune, lorsqu’il sera établi qu’il procède de l’intention réelle de renflouer le navire pour le salut commun au risque d’un tel dommage; mais lorsqu’un navire est à flot, aucune perte ou avarie causée par le fonctionnement de l’appareil de propulsion et des chaudières ne sera en aucune circonstance admise en avarie commune.
-
-| Règle VIII | Dépenses pour alléger un navire échoué et dommage résultant <br>de cette mesure |
-|---|---|
-
-Lorsqu’un navire est échoué et que la cargaison, ainsi que le combustible et les approvisionnements du navire, ou l’un d’eux, sont déchargés dans des circonstances telles que cette mesure constitue un acte d’avarie commune, les dépenses supplémentaires d’allégement, de location des allégés et, le cas échéant, celles de réembarquement ainsi que la perte ou le dommage en résultant, seront admises en avarie commune.
-
-| Règle IX | Objets du navire et approvisionnements brûlés comme combustibles |
-|---|---|
-
-Les objets et approvisionnements du navire, ou l’un d’eux, qu’il aura été nécessaire de brûler comme combustible pour le salut commun en cas de péril, seront admis en avarie commune quand, et seulement quand, le navire aura été pourvu d’un ample approvisionnement de combustible. Mais la quantité estimative de combustible qui aurait été consommée, calculée au prix courant au dernier port de départ du navire et à la date de ce départ, sera portée au crédit de l’avarie commune.
-
-| Règle X | Dépenses au port de refuge, etc. |
-|---|---|
-
-- a) Quand un navire sera entré dans un port ou lieu de refuge ou qu’il sera retourné à son port ou lieu de chargement par suite d’accident, de sacrifice ou d’autres circonstances extraordinaires qui auront rendu cette mesure nécessaire pour le salut commun, les dépenses encourues pour entrer dans ce port ou lieu seront admises en avarie commune; et, quand il en sera reparti avec tout ou partie de sa cargaison primitive, les dépenses correspondantes pour quitter ce port ou lieu qui auront été la conséquence de cette entrée ou de ce retour seront de même admises en avarie commune.
-
-Quand un navire est dans un port ou lieu de refuge quelconque et qu’il est nécessairement déplacé vers un autre port ou lieu parce que les répartitions ne peuvent être effectuées au premier port ou lieu, les dispositions de cette Règle s’appliqueront au deuxième port ou lieu, comme s’il était un port ou lieu de refuge, et le coût du déplacement, y compris les réparations provisoires et le remorquage, sera admis en avarie commune.
-
-Les dispositions de la Règle XI s’appliqueront à la prolongation du voyage occasionnée par ce déplacement.
-
-- b) Les frais pour manutentionner à bord ou pour décharger la cargaison, le combustible ou les approvisionnements, soit à un port, soit à un lieu de chargement, d’escale ou de refuge, seront admis en avarie commune si la manutention ou le déchargement était nécessaire pour le salut commun ou pour permettre de réparer les avaries au navire causées par sacrifice ou par accident si ces réparations étaient nécessaires pour permettre de continuer le voyage en sécurité, excepté si les avaries au navire sont découvertes dans un port ou lieu de chargement ou d’escale sans qu’aucun accident ou autre circonstance extraordinaire en rapport avec ces avaries ne se soit produit au cours du voyage.
-
-Les frais pour manutentionner à bord ou pour décharger la cargaison, le combustible ou les approvisionnements ne seront pas admis en avarie commune s’ils ont été encourus à seule fin de remédier à un désarrimage survenu au cours du voyage, à moins qu’une telle mesure soit nécessaire pour le salut commun.
-
-- c) Toutes les fois que les frais de manutention ou de déchargement de la cargaison, du combustible ou des approvisionnements seront admissibles en avarie commune, les frais de leur magasinage, y compris l’assurance si elle a été raisonnablement conclue, de leur rechargement et de leur arrimage seront également admis en avarie commune.
-
-Mais si le navire est condamné ou ne continue pas son voyage primitif, les frais de magasinage ne seront admis en avarie commune que jusqu’à la date de condamnation du navire ou de l’abandon du voyage ou bien jusqu’à la date de l’achèvement du déchargement de la cargaison en cas de condamnation du navire ou d’abandon du voyage avant cette date.
-
-| Règle XI | Salaires et entretien de l’équipage et autres dépenses <br>pour se rendre au port de refuge, et dans ce port, etc. |
-|---|---|
-
-- a) Les salaires et frais d’entretien du capitaine, des officiers et de l’équipage raisonnablement encourus ainsi que le combustible et les approvisionnements consommés durant la prolongation de voyage occasionnée par l’entrée du navire dans un port de refuge, ou par son retour au port ou lieu de chargement, doivent être admis en avarie commune quand les dépenses pour entrer en ce port ou lieu sont admissibles en avarie commune par application de la Règle X, (a).
-- b) Quand un navire sera entré ou aura été retenu dans un port ou lieu par suite d’un accident, sacrifice ou autres circonstances extraordinaires qui ont rendu cela nécessaire pour le salut commun, ou pour permettre la répartition des avaries causées au navire par sacrifice ou accident quand la réparation est nécessaire à la poursuite du voyage en sécurité, les salaires et frais d’entretien des capitaine, officiers et équipage raisonnablement encourus pendant la période supplémentaire d’immobilisation en ce port ou lieu jusqu’à ce que le navire soit ou aurait dû être mis en état de poursuivre son voyage, seront admis en avarie commune.
-
-Cependant, si des avaries au navire sont découvertes dans un port ou lieu de chargement ou d’escale sans qu’aucun accident ou autre circonstance extraordinaire en rapport avec ces avaries se soit produit au cours du voyage, alors les salaires et frais d’entretien des capitaine, officiers et équipage, ni le combustible et les approvisionnements consommés pendant l’immobilisation supplémentaire pour les besoins de la réparation des avaries ainsi découvertes, ne seront admis en avarie commune même si la réparation est nécessaire à la poursuite du voyage en sécurité.
-
-Quand le navire est condamné ou ne poursuit pas son voyage primitif, les salaires et frais d’entretien des capitaine, officiers et équipage et le combustible et les approvisionnements consommés ne seront admis en avarie commune que jusqu’à la date de la condamnation du navire ou de l’abandon du voyage ou jusqu’à la date d’achèvement du déchargement de la cargaison en cas de condamnation du navire ou d’abandon du voyage avant cette date.
-
-Le combustible et les approvisionnements consommés pendant la période supplémentaire d’immobilisation seront admis en avarie commune à l’exception du combustible et des approvisionnements consommés en effectuant des réparations non admissibles en avarie commune.
-
-Les frais de port encourus durant cette période supplémentaire d’immobilisation seront de même admis en avarie commune, à l’exception des frais qui ne sont encourus qu’à raison de réparation, non admissibles en avarie commune.
-
-- c) Pour l’application de la présente règle ainsi que des autres règles, les salaires comprennent les paiements faits aux capitaine, officiers et équipage ou à leur profit, que ces paiements soient imposés aux armateurs par la loi ou qu’ils résultent des conditions et clauses des contrats de travail.
-- d) Quand des heures supplémentaires sont payées aux capitaine, officiers ou équipage pour l’entretien du navire ou pour des réparations dont le coût n’est pas admissible en avarie commune, ces heures supplémentaires ne seront admises en avarie commune que jusqu’à concurrence de la dépense qui a été évitée et qui eût été encourue et admise en avarie commune si la dépense de ces heures supplémentaires n’avait pas été exposée.
-
-| Règle XII | Dommage causé à la cargaison en la déchargeant, etc. |
-|---|---|
-
-Le dommage ou la perte subis par la cargaison, le combustible ou les approvisionnements dans les opérations de manutention, déchargement, emmagasinage, rechargement et arrimage seront admis en avarie commune lorsque le coût respectif de ces opérations sera admis en avarie commune et dans ce cas seulement.
-
-| Règle XIII | Déduction du coût des réparations |
-|---|---|
-
-Les réparations à admettre en avarie commune ne seront pas sujettes à des déductions pour différence du «neuf au vieux» quand du vieux matériel sera, en totalité ou en partie, remplacé par du neuf, à moins que le navire ait plus de quinze ans; en pareil cas, la déduction sera de un tiers.
-
-Les déductions seront fixées d’après l’âge du navire depuis le 31 décembre de l’année d’achèvement de la construction jusqu’à la date de l’acte d’avarie commune, excepté pour les isolants, canots de sauvetage et similaires, appareils et équipements de communications et de navigation, machines et chaudières, pour lesquels les déductions seront fixées d’après l’âge des différentes parties auxquelles elles s’appliquent.
-
-Les déductions seront effectuées seulement sur le coût du matériel nouveau, ou de ses parties, au moment où il sera usiné et prêt à être mis en place dans le navire.
-
-Aucune déduction ne sera faite sur les approvisionnements, matières consommables, ancres et chaînes.
-
-Les frais de cale sèche, de slip et de déplacement du navire seront admis en entier.
-
-Les frais de nettoyage, de peinture ou d’enduit de la coque ne seront pas admis en avarie commune à moins que la coque ait été peinte ou enduite dans les douze mois qui ont précédé la date de l’acte d’avarie commune; en pareil cas, ces frais seront admis pour moitié.
-
-| Règle XIV | Réparations provisoires |
-|---|---|
-
-Lorsque les réparations provisoires sont effectuées à un navire, dans un port de chargement, d’escale ou de refuge, pour le salut commun ou pour des avaries causées par un sacrifice d’avarie commune, le coût de ces réparations sera bonifié en avarie commune.
-
-Lorsque les réparations provisoires d’un dommage fortuit sont effectuées afin de permettre l’achèvement du voyage, le coût de ces réparations sera admis en avarie commune, sans égard à l’économie éventuellement réalisée par d’autres intérêts, mais seulement jusqu’à concurrence de l’économie sur les dépenses qui auraient été encourues et admises en avarie commune, si ces réparations n’avaient pas été effectuées en ce lieu.
-
-Aucune déduction pour différence du «neuf au vieux» ne sera faite du coût des réparations provisoires admissibles en avarie commune.
-
-| Règle XV | Perte de fret |
-|---|---|
-
-La perte de fret résultant d’une perte ou d’un dommage subi par la cargaison sera admise en avarie commune, tant si elle est causée par un acte d’avarie commune que si cette perte ou ce dommage est ainsi admis.
-
-Devront être déduites du montant du fret brut perdu, les dépenses que le propriétaire de ce fait aurait encourues pour le gagner, mais qu’il n’a pas exposées par suite du sacrifice.
-
-| Règle XVI | Valeur à admettre pour la cargaison perdue ou avariée par sacrifice |
-|---|---|
-
-Le montant à admettre en avarie commune pour dommage ou perte de cargaison sacrifiée sera le montant de la perte éprouvée de ce fait en prenant pour base le prix au moment du déchargement vérifié d’après la facture commerciale remise au réceptionnaire ou, à défaut d’une telle facture, d’après la valeur embarquée. Le prix au moment du déchargement inclura le coût de l’assurance et le fret, sauf si ce fret n’est pas au risque de la cargaison.
-
-Quand une marchandise ainsi avariée est vendue et que le montant du dommage n’a pas été autrement convenu, la perte à admettre en avarie commune sera la différence entre le produit net de la vente et la valeur nette à l’état sain, telle qu’elle est calculée dans le premier paragraphe de cette Règle.
-
-| Règle XVII | Valeurs contributives |
-|---|---|
-
-La contribution à l’avarie commune sera établie sur les valeurs nettes réelles des propriétés à la fin du voyage sauf que la valeur de la cargaison sera le prix au moment du déchargement vérifié d’après la facture commerciale remise au réceptionnaire ou, à défaut d’une telle facture, d’après la valeur embarquée. La valeur de la cargaison comprendra le coût de l’assurance et le fret sauf si ce fret n’est pas au risque de la cargaison, et sous déduction des pertes ou avaries subies par la cargaison avant ou pendant le déchargement. La valeur du navire sera estimée sans tenir compte de la plus ou moins value résultant de l’affrètement coque nue ou à temps sous lequel il peut se trouver.
-
-A ces valeurs sera ajouté le montant admis en avarie commune des propriétés sacrifiées, s’il n’y est pas déjà compris. Du fret et du prix de passage en risque seront déduits les frais et les gages de l’équipage qui n’auraient pas été encourus pour gagner le fret si le navire et la cargaison s’étaient totalement perdus au moment de l’acte d’avarie commune et qui n’ont pas été admis en avarie commune. De la valeur des propriétés seront également déduits tous les frais supplémentaires y relatifs, postérieurs à l’événement qui donne ouverture à l’avarie commune mais pour autant seulement qu’ils n’auront pas été admis en avarie commune.
-
-Quand une cargaison est vendue en cours de voyage, elle contribue sur le produit net de vente augmenté du montant admis en avarie commune.
-
-Les bagages des passagers et les effets personnels pour lesquels il n’est pas établi de connaissance ne contribueront pas à l’avarie commune.
-
-| Règle XVIII | Avaries au navire |
-|---|---|
-
-Le montant à admettre en avarie commune pour dommage ou perte subis par le navire, ses machines et/ou ses apparaux, du fait d’un acte d’avarie commune, sera le suivant:
-
-- a) en cas de réparation ou de remplacement, le coût réel et raisonnable de la réparation ou du remplacement du dommage ou de la perte sous réserve des déductions à opérer en vertu de la Règle XIII;
-- b) dans le cas contraire, la dépréciation raisonnable résultant d’un tel dommage ou d’une telle perte jusqu’à concurrence du coût estimatif des réparations.
-
-Mais lorsqu’il y a perte totale ou que le coût des réparations du dommage dépasserait la valeur du navire une fois réparé, le montant à admettre en avarie commune sera la différence entre la valeur estimative du navire à l’état sain sous déduction du coût estimatif des réparations du dommage n’ayant pas le caractère d’avarie commune, et la valeur du navire en son état d’avarie, cette valeur pouvant être déterminée par le produit net de vente, le cas échéant.
-
-| Règle XIX | Marchandises non déclarées ou faussement déclarées |
-|---|---|
-
-La perte ou le dommage causé aux marchandises chargées à l’insu de l’armateur ou de son agent, ou à celles qui ont fait l’objet d’une désignation volontairement fausse au moment de l’embarquement, ne sera pas admis en avarie commune, mais ces marchandises resteront tenues de contribuer si elles sont sauvées.
-
-La perte ou le dommage causé aux marchandises qui ont été faussement déclarées à l’embarquement pour une valeur moindre que leur valeur réelle sera admis sur la base de la valeur déclarée, mais ces marchandises devront contribuer sur leur valeur réelle.
-
-| Règle XX | Avances de fonds |
-|---|---|
-
-Une commission de deux pour cent sur les débours d’avarie commune autres que les salaires et frais d’entretien du capitaine, des officiers et de l’équipage et le combustible et les approvisionnements qui n’ont pas été remplacés durant le voyage, sera admise en avarie commune, mais lorsque les fonds n’auront pas été fournis par l’un des intérêts appelés à contribuer, les frais encourus exposés pour obtenir les fonds nécessaires, au moyen d’un prêt à la grosse ou autrement, de même que la perte subie par les propriétaires des marchandises vendues dans ce but seront admis en avarie commune.
-
-Les frais d’assurance de l’argent avancé pour payer les dépenses d’avarie commune seront également admis en avarie commune.
-
-| Règle XXI | Intérêts sur les pertes admises en avarie commune |
-|---|---|
-
-Un intérêt sera alloué sur les dépenses, sacrifices et bonifications classées en avarie commune, au taux de sept pour cent par an, jusqu’à la date du règlement d’avarie commune, en tenant compte toutefois des remboursements qui ont été faits dans l’intervalle par ceux qui sont appelés à contribuer ou prélevés sur le fonds des dépôts d’avarie commune.
-
-| Règle XXII | Traitement des dépôts en espèces |
-|---|---|
-
-Lorsque des dépôts en espèces auront été encaissés en garantie de la contribution de la cargaison à l’avarie commune, aux frais de sauvetage ou frais spéciaux, ces dépôts devront être versés, sans aucun délai, à un compte joint spécial aux noms d’un représentant désigné pour l’armateur et d’un représentant désigné pour les déposants dans une banque agréée par eux deux. La somme ainsi déposée augmentée, s’il y a lieu, des intérêts, sera conservée à titre de garantie pour le paiement aux ayants droit en raison de l’avarie commune, des frais de sauvetage ou des frais spéciaux payables par la cargaison et en vue desquels les dépôts ont été effectués. Des paiements en acompte ou des remboursements de dépôts peuvent être faits avec l’autorisation écrite du dispacheur. Ces dépôts, paiements ou remboursements, seront effectués sans préjudice des obligations définitives des parties.
+Règle XXII Traitement des dépôts en espècesLorsque des dépôts en espèces auront été encaissés en garantie de la contribution de la cargaison à l’avarie commune, aux frais de sauvetage ou frais spéciaux, ces dépôts devront être versés, sans aucun délai, à un compte joint spécial aux noms d’un représentant désigné pour l’armateur et d’un représentant désigné pour les déposants dans une banque agréée par eux deux. La somme ainsi déposée augmentée, s’il y a lieu, des intérêts, sera conservée à titre de garantie pour le paiement aux ayants droit en raison de l’avarie commune, des frais de sauvetage ou des frais spéciaux payables par la cargaison et en vue desquels les dépôts ont été effectués. Des paiements en acompte ou des remboursements de dépôts peuvent être faits avec l’autorisation écrite du dispacheur. Ces dépôts, paiements ou remboursements, seront effectués sans préjudice des obligations définitives des parties.
 
 [^1]: Nouvelle teneur du titre selon le ch. I de l’O du 29 juin 1977, en vigueur depuis le 1er août 1977 (RO 1977 1338).
 [^2]: RS 747.30
@@ -1189,149 +1127,172 @@ Lorsque des dépôts en espèces auront été encaissés en garantie de la contr
 [^9]: Nouvelle teneur selon le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
 [^10]: Nouvelle teneur selon le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
-[^12]: Nouvelle teneur selon le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
-[^13]: Introduit par le ch. I de l’O du 5 mai 1993 (RO 1993 1710). Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 15 nov. 1995 (RO 1995 4867).
-[^14]: Introduit par le ch. I de l’O du 5 mai 1993 (RO 1993 1710). Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 15 nov. 1995 (RO 1995 4867).
-[^15]: Introduit par le ch. I de l’O du 5 mai 1993 (RO 1993 1710). Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 15 nov. 1995 (RO 1995 4867).
-[^16]: Introduit par le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
+[^13]: RS 220
+[^14]: Introduit par le ch. I de l’O du 5 mai 1993 (RO 1993 1710). Abrogé par le ch. I de l’O du 9 oct. 2024, avec effet au 1er janv. 2025 (RO 2024 574).
+[^15]: Introduit par le ch. I de l’O du 5 mai 1993 (RO 1993 1710). Abrogé par le ch. I de l’O du 9 oct. 2024, avec effet au 1er janv. 2025 (RO 2024 574).
+[^16]: Introduit par le ch. I de l’O du 5 mai 1993 (RO 1993 1710). Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
 [^17]: Introduit par le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
-[^18]: Introduit par le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
-[^19]: Nouvelle teneur selon le ch. II 6 de l’annexe à l’O du 22 août 2007 sur la surveillance de la révision, en vigueur depuis le 1er sept. 2007 (RO 2007 3989).
-[^20]: RS 221.302
-[^21]: RS 220
-[^22]: Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 15 nov. 1995 (RO 1995 4867).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
-[^27]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1966 (RO 1966 1525).
-[^28]: RS 0.747.305.411
-[^29]: RS 0.747.363.33
-[^30]: RS 0.747.363.331
-[^31]: RS 0.747.363.321
-[^32]: RS 0.784.16. Seuls les ch. 422 par. 1 et 725 par. 1 du R des radiocommunications ont été publiés au RO (RS 0.784.403.1).
-[^33]: RS 0.814.288.2
-[^34]: RS 0.747.341.2
-[^35]: Introduite par le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 151).
-[^36]: FF 1995 IV 270
-[^37]: Introduite par le ch. I de l’O du 20 fév. 2013, en vigueur depuis le 20 août 2013 (RO 2013 813).
-[^38]: RS 0.822.81
-[^39]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^40]: Nouvelle dénomination selon le ch. 1 de l’appendice à la loi du 21 juin 1991 sur les télécommunications, en vigueur depuis le 1er mai 1992 (RO 1992 581). Il a été tenu compte de cette mod. dans tout le texte.
-[^41]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^42]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^43]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
-[^44]: Cette conv. n’a pas été ratifiée par la Suisse.
-[^45]: Nouvelle teneur selon le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
-[^46]: Nouvelle teneur selon le ch. I. de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
-[^48]: Abrogé par le ch. I de l’O du 20 fév. 2013, avec effet au 20 août 2013 (RO 2013 813).
-[^49]: Annexe II de la présente ordonnance.
-[^50]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
-[^51]: RS 211.432.1
-[^52]: Introduit par le ch. I de l’ACF du 4 nov. 1966 (RO 1966 1525). Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 1911 4659).
-[^53]: Nouvelle teneur selon le ch. I de l’O du 20 fév. 2013, en vigueur depuis le 20 août 2013 (RO 2013 813).
-[^54]: Abrogé par le ch. I de l’O du 22 déc. 1988, avec effet au 1er fév. 1989 (RO 1989 220).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 20 fév. 2013, en vigueur depuis le 20 août 2013 (RO 2013 813).
-[^56]: Nouvelle teneur selon le ch. I de l’O du 29 juin 1977, en vigueur depuis le 1er août 1977 (RO 1977 1338).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^58]: Abrogé par le ch. I de l’O du 22 déc. 1988, avec effet au 1er fév. 1989 (RO 1989 220).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 20 fév. 2013, en vigueur depuis le 20 août 2013 (RO 2013 813).
-[^60]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^61]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^62]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^63]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
-[^64]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^65]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
-[^66]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^67]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
-[^68]: Introduit par le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
-[^69]: Introduit par le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
+[^19]: Introduit par le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
+[^21]: Abrogé par le ch. I de l’O du 9 oct. 2024, avec effet au 1er janv. 2025 (RO 2024 574).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
+[^23]: Introduit par le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
+[^24]: Nouvelle teneur selon l’annexe ch. II 6 de l’O du 22 août 2007 sur la surveillance de la révision, en vigueur depuis le 1er sept. 2007 (RO 2007 3989).
+[^25]: RS 221.302
+[^26]: RS 220
+[^27]: Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 15 nov. 1995 (RO 1995 4867).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
+[^35]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1966 (RO 1966 1525).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
+[^37]: RS 0.747.305.411
+[^38]: RS 0.747.363.33
+[^39]: RS 0.747.363.331
+[^40]: RS 0.747.363.321
+[^41]: Abrogée par le ch. I de l’O du 9 oct. 2024, avec effet au 1er janv. 2025 (RO 2024 574).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
+[^43]: RS 0.814.288.2
+[^44]: RO 2013 5525
+[^45]: RS 0.747.341.2
+[^46]: Introduite par le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 151).
+[^47]: FF 1995 IV 270
+[^48]: Introduite par le ch. I de l’O du 20 fév. 2013, en vigueur depuis le 20 août 2013 (RO 2013 813).
+[^49]: RS 0.822.81
+[^50]: Introduite par le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
+[^51]: RS 0.747.305.412
+[^52]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^53]: Abrogés par le ch. I de l’O du 9 oct. 2024, avec effet au 1er janv. 2025 (RO 2024 574).
+[^54]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
+[^57]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
+[^58]: Cette conv. n’a pas été ratifiée par la Suisse.
+[^59]: Introduit par le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
+[^60]: RS 0.814.288.2
+[^61]: Introduit par le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
+[^62]: RS 0.814.288.2
+[^63]: Introduit par le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
+[^64]: RS 0.814.295
+[^65]: Nouvelle teneur selon le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
+[^66]: Nouvelle teneur selon le ch. I. de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^67]: Nouvelle teneur selon le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
+[^68]: Abrogé par le ch. I de l’O du 20 fév. 2013, avec effet au 20 août 2013 (RO 2013 813).
+[^69]: Annexe II de la présente ordonnance.
 [^70]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
-[^71]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^72]: RS 0.784.16. Seuls les ch. 422 par. 1 et 725 par. 1 du R des radiocommunications ont été publiés au RO (RS 0.784.403.1).
-[^73]: Nouvelle teneur selon le ch. I. de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^74]: Nouvelle teneur selon le ch. I de l’O du 20 fév. 2013, en vigueur depuis le 20 août 2013 (RO 2013 813).
+[^71]: RS 211.432.1
+[^72]: Introduit par le ch. I de l’ACF du 4 nov. 1966 (RO 1966 1525). Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
+[^73]: Nouvelle teneur selon le ch. I de l’O du 20 fév. 2013, en vigueur depuis le 20 août 2013 (RO 2013 813).
+[^74]: Abrogé par le ch. I de l’O du 22 déc. 1988, avec effet au 1er fév. 1989 (RO 1989 220).
 [^75]: Nouvelle teneur selon le ch. I de l’O du 20 fév. 2013, en vigueur depuis le 20 août 2013 (RO 2013 813).
-[^76]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^77]: Introduit par le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
-[^78]: Introduit par le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
-[^79]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
-[^80]: Nouvelle teneur selon le ch. I de l’O du 20 fév. 2013, en vigueur depuis le 20 août 2013 (RO 2013 813).
-[^81]: RS 0.822.81
-[^82]: RS 747.30
-[^83]: Introduit par le ch. I de l’O du 20 fév. 2013, en vigueur depuis le 20 août 2013 (RO 2013 813).
-[^84]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^85]: RS 220
-[^86]: Introduit par le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
-[^87]: RS 832.10
-[^88]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^89]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^90]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^91]: Annexe III de la présente ordonnance.
-[^92]: Tit. abrogé par le ch. I de l’O du 22 déc. 1988, avec effet au 1er fév. 1989 (RO 1989 220).
-[^93]: Introduit par le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^94]: Anciennement précédant le chap. V.
-[^95]: Abrogé par le ch. I de l’O du 3 sept. 1997, avec effet au 1er nov. 1997 (RO 1997 2186).
-[^96]: Anciennement ch. V.
-[^97]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
-[^98]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^76]: Nouvelle teneur selon le ch. I de l’O du 29 juin 1977, en vigueur depuis le 1er août 1977 (RO 1977 1338).
+[^77]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^78]: Abrogé par le ch. I de l’O du 22 déc. 1988, avec effet au 1er fév. 1989 (RO 1989 220).
+[^79]: Nouvelle teneur selon le ch. I de l’O du 20 fév. 2013, en vigueur depuis le 20 août 2013 (RO 2013 813).
+[^80]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
+[^81]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^82]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^83]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
+[^84]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
+[^85]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^86]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
+[^87]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^88]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
+[^89]: Introduit par le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
+[^90]: Introduit par le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
+[^91]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
+[^92]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^93]: RS 0.784.403.1
+[^94]: RS 0.784.01
+[^95]: RS 0.784.02
+[^96]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
+[^97]: Nouvelle teneur selon le ch. I de l’O du 20 fév. 2013, en vigueur depuis le 20 août 2013 (RO 2013 813).
+[^98]: Nouvelle teneur selon le ch. I de l’O du 20 fév. 2013, en vigueur depuis le 20 août 2013 (RO 2013 813).
 [^99]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^100]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^101]: RS 281.1
-[^102]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^103]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^104]: Introduit par le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^105]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^106]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
+[^100]: Introduit par le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
+[^101]: Introduit par le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
+[^102]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
+[^103]: Nouvelle teneur selon le ch. I de l’O du 20 fév. 2013, en vigueur depuis le 20 août 2013 (RO 2013 813).
+[^104]: RS 0.822.81
+[^105]: RS 747.30
+[^106]: Introduit par le ch. I de l’O du 20 fév. 2013, en vigueur depuis le 20 août 2013 (RO 2013 813).
 [^107]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^108]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^109]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^110]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^111]: Nouvelle teneur selon le ch. I. de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^112]: Nouvelle teneur selon le ch. I. de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^113]: Nouvelle teneur selon le ch. I. de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^114]: Nouvelle teneur selon le ch. I. de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^115]: Introduit par le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^116]: Anciennement al. 3.
-[^117]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1966 (RO 1966 1525).
-[^118]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^119]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^120]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^121]: Introduit par le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^108]: RS 220
+[^109]: Introduit par le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
+[^110]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
+[^111]: RS 832.10
+[^112]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 574).
+[^113]: Annexe III de la présente ordonnance.
+[^114]: RS 0.822.81
+[^115]: Abrogé par le ch. I de l’O du 22 déc. 1988, avec effet au 1er fév. 1989 (RO 1989 220).
+[^116]: Introduit par le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^117]: Anciennement précédant le chap. V.
+[^118]: Abrogé par le ch. I de l’O du 3 sept. 1997, avec effet au 1er nov. 1997 (RO 1997 2186).
+[^119]: Anciennement ch. V.
+[^120]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
+[^121]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
 [^122]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^123]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
-[^124]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^123]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^124]: RS 281.1
 [^125]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
 [^126]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^127]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^128]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
-[^129]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^130]: Nouvelle teneur de la dernière partie de la phrase selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^131]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
+[^127]: Introduit par le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^128]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^129]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
+[^130]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^131]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
 [^132]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
 [^133]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^134]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
-[^135]: Nouvelle teneur de la dernière phrase selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
-[^136]: Introduit par le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
-[^137]: RO 1993 2284
-[^138]: Nouvelle teneur selon le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
-[^139]: Anciennement art. 63.
-[^140]: Nouvelle teneur selon le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
-[^141]: Introduit par le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
-[^142]: RS 281.1
-[^143]: Nouvelle teneur selon le ch. I de l’O du 3 sept. 1997, en vigueur depuis le 1er nov. 1997 (RO 1997 2186).
-[^144]: RS 281.1
-[^145]: Anciennement chap. VI.
-[^146]: RS 0.747.363.321
-[^147]: RO 1965 1027
-[^148]: RS 747.30
-[^149]: [RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1461 ch. II art. 6 ch. 2 disp. fin. et trans. tit. X, 1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114, 1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511. RO 1995 1328 annexe ch. 1]. Voir actuellement la LF du 20 mars 1981 sur l’assurance-accidents (RS 832.20).
-[^150]: Actuellement «Aux art. 16 et 17 de la LF du 20 mars 1981 sur l’assurance-accidents» (RS 832.20).
-[^151]: Actuellement «A l’art. 20 de la LF du 20 mars 1981 sur l’assurance-accidents» (RS 832.20).
-[^152]: Actuellement «Aux art. 28 à 33 de la LF du 20 mars 1981 sur l’assurance-accidents» (RS 832.20).
-[^153]: Actuellement «Aux art. 15 et 17 de la LF du 20 mars 1981 sur l’assurance-accidents» (RS 832.20).
-[^154]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 1973, en vigueur depuis le 1er janv. 1974 (RO 1974 73).
-[^155]: RS 221.229.1
-[^156]: RS 221.229.1
-[^157]: Modifiée par le Comité maritime international (Conférence de Paris 1990).
+[^134]: Nouvelle teneur selon le ch. I. de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^135]: Nouvelle teneur selon le ch. I. de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^136]: Nouvelle teneur selon le ch. I. de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^137]: Nouvelle teneur selon le ch. I. de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^138]: Introduit par le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^139]: Anciennement al. 3.
+[^140]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1966 (RO 1966 1525).
+[^141]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^142]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^143]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^144]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^145]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^146]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
+[^147]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^148]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^149]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^150]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^151]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
+[^152]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^153]: Nouvelle teneur de la dernière partie de la phrase selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^154]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
+[^155]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^156]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^157]: Nouvelle teneur selon le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
+[^158]: Nouvelle teneur de la dernière phrase selon le ch. I de l’O du 22 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 220).
+[^159]: Introduit par le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
+[^160]: RO 1993 2284
+[^161]: Nouvelle teneur selon le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
+[^162]: Anciennement art. 63.
+[^163]: Nouvelle teneur selon le ch. I de l’O du 5 mai 1993, en vigueur depuis le 1er juin 1993 (RO 1993 1710).
+[^164]: Introduit par le ch. I de l’ACF du 4 nov. 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1525).
+[^165]: RS 281.1
+[^166]: Nouvelle teneur selon le ch. I de l’O du 3 sept. 1997, en vigueur depuis le 1er nov. 1997 (RO 1997 2186).
+[^167]: RS 281.1
+[^168]: Anciennement chap. VI.
+[^169]: RS 0.747.363.321
+[^170]: RO 1965 1027
+[^171]: RS 747.30
+[^172]: [RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1461 ch. II art. 6 ch. 2 disp. fin. et trans. tit. X, 1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114, 1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511. RO 1995 1328 annexe ch. 1]. Voir actuellement la LF du 20 mars 1981 sur l’assurance-accidents (RS 832.20).
+[^173]: Actuellement «Aux art. 16 et 17 de la LF du 20 mars 1981 sur l’assurance-accidents» (RS 832.20).
+[^174]: Actuellement «À l’art. 20 de la LF du 20 mars 1981 sur l’assurance-accidents» (RS 832.20).
+[^175]: Actuellement «Aux art. 28 à 33 de la LF du 20 mars 1981 sur l’assurance-accidents» (RS 832.20).
+[^176]: Actuellement «Aux art. 15 et 17 de la LF du 20 mars 1981 sur l’assurance-accidents» (RS 832.20).
+[^177]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 1973, en vigueur depuis le 1er janv. 1974 (RO 1974 73).
+[^178]: RS 221.229.1
+[^179]: RS 221.229.1
+[^180]: Modifiée par le Comité maritime international (Conférence de Paris 1990).
