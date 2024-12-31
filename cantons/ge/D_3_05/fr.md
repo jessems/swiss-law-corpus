@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 lang: "fr"
-version: "2024-12-13"
-source: "https://www.lexfind.ch/tolv/248181/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249889/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30988"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 13 décembre 2024
+Dernières modifications au 1er janvier 2025
 
 Loi générale sur les contributions
 publiques
@@ -110,14 +110,16 @@ la lettre e de cet article et sans défalcation d'aucune dette.(231)
 fortune immobilière ne dépasse pas 25 000 francs.
 4 Il est également réduit à ½‰ pour les terrains improductifs dont le maintien constitue un élément de prospérité
 pour le canton ou peut être considéré d’intérêt général.
+5 Il est également réduit à 0,2‰ pour les immeubles détenus par les personnes physiques et affectés à leur
+résidence principale.(257)
 Débiteur de l’impôt
-5 L'impôt est dû par la personne inscrite comme propriétaire ou usufruitier à l’office du registre foncier (251) à la
+6 L'impôt est dû par la personne inscrite comme propriétaire ou usufruitier à l’office du registre foncier (251) à la
 date du 31 décembre de la période fiscale. Sont réservés les cas prévus par l'article 656, alinéa 2, du code civil
-suisse.(225)
+suisse.(257)
 Valeur déterminante
-6 L’impôt est calculé au 31 décembre de la période fiscale sur la valeur des immeubles à cette date. (203)
-7 Pour les immeubles locatifs, en l’absence d’un état locatif annuel produit au 31 décembre de la période fiscale,
-le dernier état locatif annuel connu sera retenu.(203)
+7 L’impôt est calculé au 31 décembre de la période fiscale sur la valeur des immeubles à cette date. (257)
+8 Pour les immeubles locatifs, en l’absence d’un état locatif annuel produit au 31 décembre de la période fiscale,
+le dernier état locatif annuel connu sera retenu.(257)
 Art. 77
 Immeubles appartenant à des personnes morales
 1 Pour les immeubles appartenant à des personnes morales ayant leur siège dans le canton ou hors du canton,
@@ -129,13 +131,12 @@ b) 2‰ pour les sociétés exclusivement immobilières;
 c) 2‰ pour les personnes morales qui poursuivent un but lucratif.
 2 Si une partie seulement d’un immeuble est utilisée par la personne morale pour son exploitation, le taux de
 1‰ est appliqué sur une somme égale à la capitalisation au taux de 5% du loyer des locaux utilisés par le
-propriétaire, évalué par comparaison avec des locaux analogues; le taux de 1½‰ ou de 2‰ est appliqué au
-surplus de la valeur de l’immeuble.
 Source SILGENEVE PUBLIC, 2
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+propriétaire, évalué par comparaison avec des locaux analogues; le taux de 1½‰ ou de 2‰ est appliqué au
+surplus de la valeur de l’immeuble.
 3 Pour les immeubles situés dans le canton appartenant à des contribuables domiciliés ou établis dans un autre
-
 canton, cet impôt n’est perçu que dans la mesure où il n’en résulte pas une double imposition contraire au droit
 fédéral.
 Art. 78(232) Exonération
@@ -192,21 +193,22 @@ c) en cas de succession ou de partage successoral.
 4 L’alinéa 3, lettre a, de la présente disposition ne s’applique pas lors de l’aliénation d’un immeuble intervenant
 dans le cadre d’une poursuite en réalisation de gage intentée contre une personne morale.(199)
 Art. 82(187) Calcul du bénéfice
-1 Le bénéfice ou gain imposable est constitué par la différence entre la valeur d’aliénation et la valeur
-d’acquisition.
-Valeur d’acquisition
 Source SILGENEVE PUBLIC, 3
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-2 La valeur d’acquisition est égale au prix payé pour l’acquisition du bien, augmentée des impenses, ou, à défaut
+1 Le
 
+bénéfice ou gain imposable est constitué par la différence entre la valeur d’aliénation et la valeur
+d’acquisition.
+Valeur d’acquisition
+2 La valeur d’acquisition est égale au prix payé pour l’acquisition du bien, augmentée des impenses, ou, à défaut
 de prix, à sa valeur vénale.
 3 Lors de l’aliénation d’un immeuble acquis par un transfert justifiant la prorogation de l’imposition, le prix
 d’acquisition est celui de la dernière aliénation soumise à l’impôt qui est aussi déterminante pour fixer la durée
 de possession.
 4 Lorsque le bien a été acquis par dévolution pour cause de mort ou à la suite d’une déclaration d’absence, la
 valeur d’acquisition est égale à la valeur fixée par le département des finances, des ressources humaines et
-des affaires extérieures(258) (ci-après : département) pour la perception des droits de succession ou
+des affaires extérieures(260) (ci-après : département) pour la perception des droits de succession ou
 d’enregistrement, augmentée du montant desdits droits.
 5 Lorsque l'acquisition est intervenue plus de 10 ans avant l'aliénation, le contribuable peut demander que soit
 considérée comme valeur d'acquisition la valeur fiscale 5 ans avant l'aliénation s'il s'agit d'un immeuble locatif
@@ -249,16 +251,17 @@ c) 30% lorsqu’il l’a été pendant 4 ans au moins, mais moins de 6 ans;
 d) 20% lorsqu’il l’a été pendant 6 ans au moins, mais moins de 8 ans;
 e) 15% lorsqu’il l’a été pendant 8 ans au moins, mais moins de 10 ans;
 f) 10% lorsqu’il l’a été pendant 10 ans au moins, mais moins de 25 ans;
-g) 0% lorsqu’il l’a été pendant 25 ans et plus.
+g) 2% lorsqu’il l’a été pendant 25 ans et plus.(257)
 2 Lorsque, postérieurement à l’acquisition d’un immeuble, des travaux lui ont apporté une plus-value d’une
 certaine importance, le gain est déterminé et imposé séparément pour les divers éléments selon la durée de
 propriété de chacun d’eux; si la répartition du bénéfice entre les divers éléments ne peut être déterminée, elle
 est fixée par estimation.
-Art. 85(187) Remploi
-1 L’impôt est remboursé en cas de remploi du bénéfice résultant de l’aliénation :
 Source SILGENEVE PUBLIC, 4
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+
+Art. 85(187) Remploi
+1 L’impôt est remboursé en cas de remploi du bénéfice résultant de l’aliénation :
 a) d’un logement (villa ou appartement) occupé par le propriétaire qui aliène;
 b) d’une propriété exclusivement agricole exploitée par le propriétaire qui aliène, son conjoint ou un membre
 en ligne directe de sa famille;
@@ -311,7 +314,12 @@ Il n'est pas perçu de centimes additionnels.
 
 Titre III
 
+(248)
+
 Droits de succession et d’enregistrement
+Source SILGENEVE PUBLIC, 5
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 
 Chapitre I
 
@@ -320,12 +328,6 @@ Droits de succession et d’enregistrement
 Section 1
 
 Fixation des droits
-
-(248)
-
-Source SILGENEVE PUBLIC, 5
-
-rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 
 Sous-section 1 Actes soumis à l’enregistrement
 § 1 Dispositions préliminaires
@@ -403,13 +405,11 @@ de 80 à 84 ans
 2
 »
 dès 85 ans et au-dessus.
-Art. 98
-
-Déclaration estimative
-
 Source SILGENEVE PUBLIC, 6
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+Art. 98
+Déclaration estimative
 Lorsque, dans un acte ou jugement soumis au droit proportionnel, les sommes et valeurs ne sont pas
 déterminées, les parties doivent y suppléer, avant l’enregistrement, par une déclaration estimative signée et
 mise à la suite de l’acte ou du jugement.
@@ -461,12 +461,15 @@ amende égale.
 que dans les cas et dans la mesure où elle est imposée par les principes du droit fédéral en matière de double
 imposition.
 Exemption des rentes
-4 Les rentes, pensions et indemnités payables à des veuves ou à d’autres membres de la famille de
-fonctionnaires, employés ou ouvriers et qui deviennent exigibles par suite du décès de celui qui était titulaire
-d’une fonction ou d’un emploi, ne sont soumises à aucun droit de succession.
+
 Source SILGENEVE PUBLIC, 7
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+4 Les
+
+rentes, pensions et indemnités payables à des veuves ou à d’autres membres de la famille de
+fonctionnaires, employés ou ouvriers et qui deviennent exigibles par suite du décès de celui qui était titulaire
+d’une fonction ou d’un emploi, ne sont soumises à aucun droit de succession.
 Art. 106 Avances d’hoirie
 Les droits de mutation sont dus sur tous les biens et sommes donnés de son vivant, à titre gratuit, à ses héritiers,
 par la personne décédée, lorsque ces donations peuvent être considérées comme des avancement d’hoirie ou
@@ -578,13 +581,13 @@ assimilés aux parents du sang, mais le droit est doublé.
 3 Le droit est perçu sur les parts nettes ou legs.
 4 Les parts nettes ou legs supérieurs à 2 000 francs bénéficient du taux des catégories inférieures pour la part
 afférente à ces dernières.
-5 Ainsi qu’il est dit à l’article 110, les legs et les parts héréditaires d’une valeur n’excédant pas 500 francs sont
-exempts de tous droits.
 Source SILGENEVE PUBLIC, 8
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-6 Il n’est perçu, au profit exclusif de l’Etat, aucun centime additionnel sur les droits de succession en ligne
+5 Ainsi qu’il est dit à l’article 110, les legs et les parts héréditaires d’une valeur n’excédant pas 500 francs sont
 
+exempts de tous droits.
+6 Il n’est perçu, au profit exclusif de l’Etat, aucun centime additionnel sur les droits de succession en ligne
 directe.
 Art. 108 Biens grevés d’usufruit
 1 Lorsque la transmission a pour objet des biens grevés d’usufruit, l’usufruitier paie :
@@ -608,7 +611,7 @@ c) les legs et parts héréditaires d’une valeur n’excédant pas 500 francs;
 d) le legs fait par un maître à son domestique, à concurrence de 1 000 francs.
 Art. 110A(19) Exonération de certaines successions d’étrangers
 1 Les successions des étrangers à la Suisse, qui n’y sont pas nés, n’y exercent pas et n’y ont jamais exercé
-d’activité lucrative, ouvertes dans le canton dès le 1 er janvier 1937, sont exonérées de tous droits de mutation
+d’activité lucrative, ouvertes dans le canton dès le 1er janvier 1937, sont exonérées de tous droits de mutation
 pour les successibles de la première et de la seconde catégorie (héritiers en ligne directe et époux sans
 enfants).
 2 L’exonération n’est accordée que pour autant que le conjoint réalise lui-même les conditions prévues par
@@ -633,11 +636,13 @@ donations antérieures pour le calcul des droits sur la part héréditaire ou le
 déduction des charges qui peuvent avoir été antérieurement imposées au donataire.
 4 Toutefois, dans les cas prévus par les deux alinéas précédents, il n’est pas tenu compte des donations
 antérieures pour le calcul des droits, quand il s’est écoulé un délai de plus de 10 ans depuis la dernière donation.
-Art. 114 Donation par contrat de mariage
-Dans toute donation faite par contrat de mariage aux futurs époux ou à l’un d’eux, il n’est dû que le demi-droit.
+Art. 114
+
+Donation par contrat de mariage
 Source SILGENEVE PUBLIC, 9
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+Dans toute donation faite par contrat de mariage aux futurs époux ou à l’un d’eux, il n’est dû que le demi-droit.
 Art. 115 Donation en cas de survie
 Dans toute donation faite en cas de survie du donataire, le droit n’est exigible qu’après le décès du donateur et
 conformément aux règles établies pour les mutations par décès.
@@ -685,10 +690,10 @@ le terme fixé par le contrat et autorisé par la loi.
 Art. 126 Rescision de vente
 Dans le cas de rescision d’une vente pour cause de nullité ou de lésion, les droits perçus sur l’acte primitif sont
 restitués lorsque le jugement qui l’a prononcée a acquis l’autorité de la chose jugée.
-Art. 127(244)
 Source SILGENEVE PUBLIC, 10
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+Art. 127(244)
 Art. 128 Exemption de centimes additionnels
 1 Il ne peut être perçu au profit de l’Etat ou des communes aucun centime additionnel sur les droits de vente
 immobilière.
@@ -735,12 +740,14 @@ d’une amende égale au double des droits éludés; dans tous les cas, l’amen
 Art. 135 Ventes
 Il est perçu un droit de 1% sur les adjudications, ventes, apports et tous autres actes civils et judiciaires,
 translatifs à titre onéreux de la propriété ou de l’usufruit de biens meubles.
-Art. 136 Apports
-Il n’est perçu aucun droit sur les apports de biens meubles ou mise de fonds des commerçants qui forment une
-société commerciale.
+Art. 136
+
+Apports
 Source SILGENEVE PUBLIC, 11
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+Il n’est perçu aucun droit sur les apports de biens meubles ou mise de fonds des commerçants qui forment une
+société commerciale.
 3. Dispositions communes aux ventes
 Art. 137 Ventes communes de biens mobiliers et immobiliers
 Lorsqu’un acte translatif de propriété ou d’usufruit comprend des meubles et des immeubles, le droit
@@ -788,11 +795,11 @@ Il n’est perçu qu’un droit fixe de 5 francs si l’échange ne porte que su
 Art. 147 Echange de biens mobiliers
 Tout échange de biens meubles fait par acte authentique ou sous seing privé, est assujetti au droit de ½% sur
 la totalité de la valeur des meubles échangés.
-
-§ 7 Baux
 Source SILGENEVE PUBLIC, 12
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+
+§ 7 Baux
 Art. 148 Taux : immeubles
 Les baux et sous-baux de biens immeubles situés dans le canton sont soumis à un droit de 2‰.
 Art. 149 Taux : autres baux
@@ -838,16 +845,18 @@ a) de l’acquéreur d’un immeuble qui emploie le prix de son acquisition au p
 cet immeuble était hypothéqué;
 b) de celui qui, étant tenu avec d’autres et pour d’autres au paiement de la dette, avait intérêt de l’acquitter;
 c) de l’héritier bénéficiaire qui a payé de ses deniers les dettes de la succession.
-Art. 158 Transfert de valeurs mobilières
-1 Les actes faits dans le canton, portant cession ou transfert de fonds publics, actions, obligations et autres
-valeurs industrielles ou commerciales, sont soumis au droit de 1‰ de la somme formant le prix desdits
-transferts.
-Transports de créances sur immeubles hors du canton
+Art. 158
+
+Transfert de valeurs mobilières
 Source SILGENEVE PUBLIC, 13
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-2 Les transports de créances exclusivement hypothéquées sur des immeubles situés hors du canton ne sont
+1 Les actes faits dans le canton, portant cession ou transfert de fonds publics, actions, obligations et autres
 
+valeurs industrielles ou commerciales, sont soumis au droit de 1‰ de la somme formant le prix desdits
+transferts.
+Transports de créances sur immeubles hors du canton
+2 Les transports de créances exclusivement hypothéquées sur des immeubles situés hors du canton ne sont
 soumis qu’au même droit de 1‰.
 
 § 10 Constitutions de rentes
@@ -893,16 +902,15 @@ Art. 169 Délégation sans libération
 La délégation pure et simple, qui ne décharge pas le débiteur primitif, est soumis au droit de 1‰ sur le capital
 délégué. Si l’acte contient une reconnaissance de devoir, il est perçu le droit d’obligation et un droit fixe de
 1 franc pour la délégation.
+Source SILGENEVE PUBLIC, 14
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 
 § 14 Nantissements et constitutions d’hypothèques
 Art. 170 Principe
 1 Tout acte de constitution de nantissement est soumis au droit fixe de 1 franc.
-Source SILGENEVE PUBLIC, 14
-
-rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 Gage immobilier
 2 Les actes en vertu desquels il est constitué un gage immobilier emportant une nouvelle inscription au registre
-
 foncier sont soumis au droit de 1‰ de la somme à inscrire.
 3 Si la créance en garantie de laquelle ce gage est constitué ne résulte pas d’un titre déjà enregistré, le droit
 prévu par la présente loi, pour cette créance, est exigible en sus des droits ci-dessus.
@@ -949,15 +957,15 @@ Tout jugement qui adjuge une demande est soumis :
 a) au droit proportionnel résultant de la nature du contrat, s’il s’agit de l’un des contrats mentionnés dans les
 paragraphes précédents;
 b) au droit proportionnel de ¾%, s’il s’agit de toute autre condamnation en paiement de sommes (art. 195).
-Art. 177 Jugement rendu sur titre enregistré
-Si le jugement est rendu sur un titre enregistré qui ait été soumis à un droit inférieur à ¾%, il n’est perçu que le
-complément de ce droit proportionnel.
-Art. 178
+Art. 177
 
-Autres jugements
+Jugement rendu sur titre enregistré
 Source SILGENEVE PUBLIC, 15
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+Si le jugement est rendu sur un titre enregistré qui ait été soumis à un droit inférieur à ¾%, il n’est perçu que le
+complément de ce droit proportionnel.
+Art. 178 Autres jugements
 Les jugements non compris dans les dispositions des deux articles précédents ne sont soumis qu’à un droit
 fixe, savoir :
 a) à un droit de 50 centimes :
@@ -1004,16 +1012,17 @@ Art. 186 Résolution de vente
 En cas de résolution de la vente pour cause de non-paiement du prix, le tribunal peut ordonner, s’il y a collusion
 entre les parties, que le jugement en vertu duquel l’immeuble rentre entre les mains du premier propriétaire est
 soumis au droit de mutation.
-Art. 187 Perception complémentaire
-Lorsque le droit proportionnel a été acquitté sur un jugement rendu par défaut ou en première instance, il n’est
-perçu, sur le jugement contradictoire ou sur celui rendu en appel, de droit proportionnel qu’à raison de
-l’extension donnée à la première condamnation.
-Art. 188
+Art. 187
 
-Droit fixe
+Perception complémentaire
+
 Source SILGENEVE PUBLIC, 16
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+Lorsque le droit proportionnel a été acquitté sur un jugement rendu par défaut ou en première instance, il n’est
+perçu, sur le jugement contradictoire ou sur celui rendu en appel, de droit proportionnel qu’à raison de
+l’extension donnée à la première condamnation.
+Art. 188 Droit fixe
 Lorsque l’expédition d’un jugement sur défaut rendu en première instance ou en appel a été soumis à un droit
 fixe d’enregistrement, le jugement contradictoire qui intervient dans l’espèce, par voie d’opposition, est
 enregistré au droit de 1 franc.
@@ -1061,13 +1070,12 @@ est inférieur à 1 000 francs;(241)
 i) les actes mentionnés sous lettres b, c, d, f, g, i, j et k de l’article 198, lorsque leur enregistrement est requis.
 
 Sous-section 3 Actes exemptés de l’enregistrement
-Art. 198 Cas
-Sont exemptés de la formalité de l’enregistrement, les actes, titres et pièces dont l’énoncé suit :
-a) les sommations faites par les juges de paix, tant en matière civile qu’en matière pénale;
-
 Source SILGENEVE PUBLIC, 17
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+Art. 198 Cas
+Sont exemptés de la formalité de l’enregistrement, les actes, titres et pièces dont l’énoncé suit :
+a) les sommations faites par les juges de paix, tant en matière civile qu’en matière pénale;
 b) les actes, les procès-verbaux et les citations autres que celles mentionnées à la lettre b de l’article 197,
 ainsi que les jugements et copies de pièces délivrées au Ministère public, en matière criminelle et de police,
 et toutes pièces concernant la poursuite des crimes et délits;
@@ -1092,7 +1100,7 @@ o) les procès-verbaux de non-conciliation délivrés par les juges;
 p) les reconnaissances et les quittances délivrées par la caisse des consignations;
 q) les cautionnements pour mise en liberté provisoire de prévenus;
 r) les procès-verbaux d'apposition d'affiches mentionnés à l'article 218, alinéa 2, de la loi d'application du
-code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012; (241)
+code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012;(241)
 s) les certificats délivrés par les greffiers constatant le dépôt au greffe d’actes, extraits d’actes ou autres
 pièces dans les cas prévus par la loi;
 t) les pièces officielles concernant la poursuite pour dettes et la faillite;
@@ -1123,12 +1131,12 @@ En général
 Les actes civils, judiciaires et extrajudiciaires, ainsi que les ordonnances rendues sur requête par les tribunaux,
 sont enregistrés sur les minutes, les brevets et les originaux.
 Art. 204
-Toutefois, les droits proportionnels ou fixes, dus sur les jugements, les ordonnances, les procès-verbaux et tous
-autres actes des tribunaux, des présidents, des juges, des arbitres, des greffiers et du conservateur du registre
-foncier sont perçus, savoir :
 Source SILGENEVE PUBLIC, 18
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+Toutefois, les droits proportionnels ou fixes, dus sur les jugements, les ordonnances, les procès-verbaux et tous
+autres actes des tribunaux, des présidents, des juges, des arbitres, des greffiers et du conservateur du registre
+foncier sont perçus, savoir :
 Sur minute
 a) sur la minute, s’il s’agit de jugements, d’ordonnances ou d’actes soumis à l’inscription au registre foncier
 ou emportant transmission de la propriété ou de l’usufruit de biens immobiliers;
@@ -1180,13 +1188,13 @@ faites par le représentant du département. L'Etat peut toujours faire complét
 5 L’inventaire doit être clos dans le mois du décès; ce délai peut être prolongé par le juge de paix.
 6 Les dispositions ci-dessus sont applicables aux successions de personnes ayant leur domicile à Genève qui
 décèdent à l’étranger.
-7 Au cas où le défunt est notoirement sans fortune, le département peut renoncer à l’inventaire; dans ce cas, il
-en avise le juge de paix.
-8 Le Conseil d’Etat édicte par un règlement toute mesure d’exécution.
 Source SILGENEVE PUBLIC, 19
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+7 Au cas où le défunt est notoirement sans fortune, le département peut renoncer à l’inventaire; dans ce cas, il
 
+en avise le juge de paix.
+8 Le Conseil d’Etat édicte par un règlement toute mesure d’exécution.
 Art. 213 Formules de déclarations
 1 Les déclarations de succession sont remises au directeur de l’enregistrement. Elles sont faites sur des
 formules fournies au déclarant et doivent comprendre l’énumération et l’estimation des valeurs mobilières et
@@ -1223,7 +1231,7 @@ sans déduction des droits dont ils peuvent être grevés à quelque titre que c
 faillites(251), les ayants droit qui entrent en possession de l’actif sont solidairement débiteurs des droits, à
 concurrence toutefois du solde actif de la liquidation, seul taxable (art. 573, al. 2, du code civil).
 5 Le préposé à l’office cantonal des faillites (251) est tenu de communiquer immédiatement à l’administration de
-l’enregistrement le montant du solde actif revenant aux ayants droit.(248)
+l’enregistrement le montant du solde actif revenant aux ayants droit. (248)
 Art. 218 Poursuites
 1 En cas de contravention aux trois articles précédents, le directeur de l’enregistrement fait poursuivre les
 contrevenants d’après les moyens autorisés pour la rentrée des contributions publiques.
@@ -1235,13 +1243,16 @@ exécutoire conformément à l’article 80 de cette loi.
 Intérêts
 4 Les intérêts de retard, au taux de 5%, sont calculés sur le montant resté impayé et courent dès l’expiration du
 délai fixé par la loi pour le paiement des droits.
-Art. 219 Taxation d’office
-1 L’administration de l’enregistrement peut procéder à la taxation d’office de la succession si l’ayant droit ou son
-mandataire, après avoir reçu la demande par avis recommandé, ne remet pas sa déclaration dans le délai
-imparti.(248)
+Art. 219
+
+Taxation d’office
 Source SILGENEVE PUBLIC, 20
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+1 L’administration de l’enregistrement peut procéder à la taxation d’office de la succession si l’ayant droit ou son
+
+mandataire, après avoir reçu la demande par avis recommandé, ne remet pas sa déclaration dans le délai
+imparti.(248)
 2 (226)
 3 L’administration de l’enregistrement procède à la taxation d’office d’après les renseignements et indications
 
@@ -1289,12 +1300,14 @@ d’enfants et curateurs, administrateurs d’office et liquidateurs officiels p
 eu lieu, en sont personnellement responsables.(241)
 2 Ils ne peuvent, en aucun cas, exercer de recours pour les peines qu’ils ont encourues en vertu des articles
 précédents.
-Art. 228 Prolongation des délais
-Dans les cas extraordinaires, le département est autorisé à prolonger les délais fixés pour la remise des
-déclarations et le paiement des droits.
+Art. 228
+
+Prolongation des délais
 Source SILGENEVE PUBLIC, 21
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+Dans les cas extraordinaires, le département est autorisé à prolonger les délais fixés pour la remise des
+déclarations et le paiement des droits.
 
 Sous-section 2 Personnes qui doivent acquitter les droits d’enregistrement
 Art. 229 Date de paiement des droits et débiteurs en général
@@ -1343,15 +1356,13 @@ montant du droit.
 Art. 237 Nullité d’acte d’huissiers
 Les exploits et les procès-verbaux d’huissiers qui n’ont pas été enregistrés dans les délais peuvent être déclarés
 nuls et les contrevenants responsables de cette nullité envers les parties.
-Art. 238 Cas particuliers
-1 Sont exemptés néanmoins des dispositions des articles 229 et 231, les jugements soumis à l’enregistrement
-sur minute, lorsque les partie n’ont pas remis aux greffiers, dans les délais prescrits, le montant des droits.
 Source SILGENEVE PUBLIC, 22
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-2 Dans
-
-ce cas, le recouvrement est poursuivi, par le directeur de l’enregistrement, contre les parties qui
+Art. 238 Cas particuliers
+1 Sont exemptés néanmoins des dispositions des articles 229 et 231, les jugements soumis à l’enregistrement
+sur minute, lorsque les partie n’ont pas remis aux greffiers, dans les délais prescrits, le montant des droits.
+2 Dans ce cas, le recouvrement est poursuivi, par le directeur de l’enregistrement, contre les parties qui
 supportent en outre une amende égale au demi-droit.
 Art. 239 Communication à l’enregistrement
 A cet effet, les greffiers doivent fournir au directeur de l’enregistrement, dans la huitaine qui suit l’expiration du
@@ -1399,12 +1410,14 @@ Elle est faite aussi sur les secondes et les subséquentes expéditions, délivr
 jugements non soumis à l’enregistrement sur les minutes.
 Art. 247 Contraventions
 Chaque contravention à l’un des deux articles précédents est soumise à une amende de 10 francs.
-Art. 248 Condamnation rendue sur acte enregistré
-Lorsqu’une condamnation est rendue sur un acte enregistré, le jugement doit énoncer la date de
-l’enregistrement.
+Art. 248
+
+Condamnation rendue sur acte enregistré
 Source SILGENEVE PUBLIC, 23
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+Lorsqu’une condamnation est rendue sur un acte enregistré, le jugement doit énoncer la date de
+l’enregistrement.
 Art. 249 Répertoires
 1 Les notaires, greffiers et huissiers doivent tenir des répertoires à colonnes, sur lesquels ils sont tenus d’inscrire
 chaque jour, sans blanc ni interligne et par numéro d’ordre :
@@ -1455,12 +1468,11 @@ Art. 257 Mention de l’enregistrement
 ou le numéro attribué à l’acte; elle énonce le droit particulier perçu pour chaque disposition lorsque l’acte en
 renferme plusieurs.
 2 Elle mentionne en outre les renvois, interlignes et ratures, ou exprime qu’il n’en existe point.
-Art. 258
-
-Restrictions dans la délivrance d’extraits
 Source SILGENEVE PUBLIC, 24
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+
+Art. 258 Restrictions dans la délivrance d’extraits
 Le receveur de l’enregistrement ne peut délivrer des extraits de ses registres à d’autres qu’aux parties
 contractantes ou à leurs ayants cause, à moins qu’il n’y soit autorisé par une ordonnance du président du
 Tribunal de première instance ou des présidents des autres tribunaux pour les causes portées devant eux.
@@ -1514,20 +1526,22 @@ b) dès l’enregistrement de l’acte ou dès la notification du bordereau pour
 cas où l’administration est appelée à en établir.
 2 La réclamation est adressée au département par écrit, sur papier libre, avec indication des motifs et, s’il y a
 lieu, dépôt des pièces justificatives.
-Art. 265 Recours
-Le débiteur des droits de succession et d’enregistrement peut recourir au Tribunal administratif de première
-instance(239) contre la décision du département dans le délai de 30 jours dès la notification qui lui en est faite par
-lettre ordinaire.
+Art. 265
+
+Recours
 Source SILGENEVE PUBLIC, 25
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+Le débiteur des droits de succession et d’enregistrement peut recourir au Tribunal administratif de première
+instance(239) contre la décision du département dans le délai de 30 jours dès la notification qui lui en est faite par
+lettre ordinaire.
 
 Section 4
 
 Avances et recouvrement des frais de justice et des amendes
 
 Art. 266 Avance des frais
-Le département des institutions et du numérique(258) fait l’avance des frais de justice en matière criminelle,
+Le département des institutions et du numérique(260) fait l’avance des frais de justice en matière criminelle,
 correctionnelle et de police.
 Art. 267 Recouvrement
 Il est chargé du recouvrement de ces mêmes frais, ainsi que de celui des confiscations et des amendes
@@ -1576,7 +1590,7 @@ Titre I
 
 Dispositions générales
 
-Art. 291(257) Droit fiscal des communes
+Art. 291(258) Droit fiscal des communes
 Lorsque les recettes d’une commune, provenant de ses propres biens, des allocations ou des répartitions qui
 lui sont faites par l’Etat sur des taxes ou impôts, ou de ses autres ressources, ne lui permettent pas de subvenir
 à ses dépenses, elle est autorisée à percevoir un impôt communal, sous forme de centimes additionnels
@@ -1584,20 +1598,22 @@ applicables en supplément :
 a) aux impôts cantonaux sur le revenu et la fortune des personnes physiques et sur le bénéfice net et le
 capital des personnes morales;
 b) aux taxes cantonales mentionnées à l’article 293, lettre C.
-Art. 292 Durée
-1 Ces impôts sont perçus en vertu de délibérations des conseils municipaux, qui sont soumises au référendum
-municipal à l’approbation du Conseil d’Etat.
-2 L’imposition de centimes additionnels sur les impôts cantonaux et leur taux peuvent être votés pour une durée
-indéterminée dans les communes de Genève, Carouge, Lancy, Chêne-Bougeries, Vernier et Chêne-Bourg.
+Art. 292
+
+Durée
 Source SILGENEVE PUBLIC, 26
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-3 Dans les autres communes, l’imposition de centimes additionnels doit être décidée et le taux en être fixé
+1 Ces impôts sont perçus en vertu de délibérations des conseils municipaux, qui sont soumises au référendum
 
+municipal à l’approbation du Conseil d’Etat.
+2 L’imposition de centimes additionnels sur les impôts cantonaux et leur taux peuvent être votés pour une durée
+indéterminée dans les communes de Genève, Carouge, Lancy, Chêne-Bougeries, Vernier et Chêne-Bourg.
+3 Dans les autres communes, l’imposition de centimes additionnels doit être décidée et le taux en être fixé
 chaque année, lors de l’établissement du budget communal et suivant les besoins de la commune.
 4 Les centimes additionnels complémentaires sur l’impôt sur le bénéfice des personnes morales au sens du
 titre III de la 2e partie de la présente loi ne sont pas soumis à la délibération des communes et perçus sans
-limitation de durée.(257)
+limitation de durée.(258)
 
 Titre II
 
@@ -1648,12 +1664,12 @@ pondérée, arrondie au demi-centime inférieur, de l’ensemble des centimes ad
 perçus par les communes l’année précédente.
 4 Le Conseil d’Etat répartit chaque année la recette du fonds entre les communes, compte tenu des charges
 qu’elles doivent assumer et de leur capacité financière.
-Art. 295A(101) Répartition intercommunale
-1 Lorsqu’un contribuable possède des immeubles ou exploite un commerce, une industrie ou une entreprise,
-ou a son domicile professionnel dans une autre commune que celle où il est domicilié, les impôts cantonaux
 Source SILGENEVE PUBLIC, 27
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+Art. 295A(101) Répartition intercommunale
+1 Lorsqu’un contribuable possède des immeubles ou exploite un commerce, une industrie ou une entreprise,
+ou a son domicile professionnel dans une autre commune que celle où il est domicilié, les impôts cantonaux
 servant de base à l’application des centimes additionnels communaux sont fractionnés de la manière indiquée
 à l’alinéa 2.
 2 Une part (part privilégiée) égale à 20% au moins et à 80% au plus de chacun des impôts cantonaux sur le
@@ -1705,30 +1721,29 @@ des impôts cantonaux auxquels ils sont afférents.
 2 Le département doit verser mensuellement à chaque commune le montant des centimes additionnels lui
 revenant.
 Art. 300A(168) Informations
-Le département transmet chaque année aux communes des informations nécessaires à l’élaboration de leur
-budget prévisionnel, notamment la production de l’impôt par tranches de revenus.
-
 Source SILGENEVE PUBLIC, 28
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+Le département transmet chaque année aux communes des informations nécessaires à l’élaboration de leur
+budget prévisionnel, notamment la production de l’impôt par tranches de revenus.
 
 Titre III
 
-(257)
+(258)
 
 Centimes additionnels complémentaires sur l’impôt sur le bénéfice
 des personnes morales
 
-Art. 301(257) Fonds de compensation
+Art. 301(258) Fonds de compensation
 1 Il est constitué un fonds de compensation géré par le département, distinct du fonds de péréquation
 intercommunale institué par l’article 295.
 2 Ce fonds est alimenté par les centimes additionnels complémentaires perçus en vertu de l’article 302.
 3 Ce fonds est réparti entre les communes conformément aux articles 303 et 459, alinéas 3 et 4.
-Art. 302(257) Centimes additionnels complémentaires
+Art. 302(258) Centimes additionnels complémentaires
 En sus des centimes additionnels communaux afférents aux impôts sur les personnes morales, au sens du titre
 II de la 2e partie de la présente loi, sont perçus 28,5 centimes additionnels complémentaires, par franc et fraction
 de franc, sur le montant de l’impôt cantonal sur le bénéfice des personnes morales.
-Art. 303(257) Répartition entre communes
+Art. 303(258) Répartition entre communes
 1 Au débit du fonds, le département répartit entre les communes le montant, afférent à chaque exercice, des
 centimes additionnels complémentaires perçus.
 2 La répartition est effectuée proportionnellement au nombre de places de travail en équivalent temps plein
@@ -1754,29 +1769,31 @@ pour la deuxième année précédant l’exercice fiscal considéré (N-2) sont 
 les centimes additionnels complémentaires versés ultérieurement au fonds au terme des opérations de taxation
 et perception afférentes aux impôts dus pour ce même exercice. Elle s’applique également aux charges liées à
 la perception des centimes additionnels complémentaires (frais de perception, remises et irrécouvrables).
-Art. 303A(257)
-Art. 304(257) Modalités de perception et de répartition
+Art. 303A(258)
+Art. 304(258) Modalités de perception et de répartition
 Le département perçoit et répartit les centimes additionnels complémentaires en suivant les mêmes modalités
 que celle prévues pour les centimes additionnels communaux afférents aux impôts sur les personnes morales,
 au sens du titre II de la 2e partie de la présente loi.
 [Art. 305, 306, 307, 307A, 307B, 308, 308A, 308B, 308C, 309, 310,
-310A, 310B, 310C, 310D, 311](257)
+310A, 310B, 310C, 310D, 311](258)
 Art. 312(245)
-[Art. 313, 314, 315, 316, 317, 318, 318A, 318B, 318C] (257)
+[Art. 313, 314, 315, 316, 317, 318, 318A, 318B, 318C] (258)
 
 Partie III
-Titre I
 
 Perception des impôts
 
 (210)
 
-(210)
-
-[Art. 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329,
 Source SILGENEVE PUBLIC, 29
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+
+Titre I
+
+(210)
+
+[Art. 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329,
 330, 331](210)
 
 Titre II
@@ -1804,7 +1821,7 @@ Titre V
 
 (210)
 
-[Art. 351, 352, 353, 354, 355, 356, 357, 358, 359] (210)
+[Art. 351, 352, 353, 354, 355, 356, 357, 358, 359](210)
 
 Titre VI
 
@@ -1822,7 +1839,7 @@ année.(108)
 3 En dérogation à l'alinéa 2, les communes participent aux frais de perception, pour la période du 1 er janvier
 2008 au 31 décembre 2009, à concurrence de 4,5% du montant perçu chaque année. Durant la même période,
 le tiers des revenus découlant de cette participation des communes est versé par l'Etat au fonds d'équipement
-communal; ce dernier en est crédité une fois l'an, au bouclement annuel des comptes de l'Etat.(221)
+communal; ce dernier en est crédité une fois l'an, au bouclement annuel des comptes de l'Etat. (221)
 [Art. 371, 371A, 371B](225)
 
 Titre VII
@@ -1835,7 +1852,7 @@ vertu des lois en vigueur, est poursuivi contre la partie d’après le mode fix
 contributions directes.
 2 Les frais faits d'office par les communes pour l'entretien ou la correction des chemins privés sont privilégiés
 sur l'immeuble et recouvrés conformément à l'article 36 de la loi relative à la perception et aux garanties des
-impôts des personnes physiques et des personnes morales, du 26 juin 2008.(225)
+impôts des personnes physiques et des personnes morales, du 26 juin 2008. (225)
 
 Titre VIII
 
@@ -1847,11 +1864,11 @@ a) la loi du 23 septembre 1885, modifiant l’article 199 de la loi générale d
 publiques ainsi que les articles 15 et 16 de la loi du 9 juillet 1857, sur la Bourse de Genève;
 b) la loi du 29 décembre 1855, autorisant le Conseil d’Etat à exempter des droits de mutation les acquisitions
 d’immeubles faites, par les communes ou par les fondations autorisées, dans un but d’utilité publique;
-c) le titre I (Droits d’enregistrement, de transcription et de timbre) de la loi générale sur les contributions
-publiques, du 9 novembre 1887, collationnée suivant arrêté législatif du 13 mai 1908, à l’exception des
 Source SILGENEVE PUBLIC, 30
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+c) le titre I (Droits d’enregistrement, de transcription et de timbre) de la loi générale sur les contributions
+publiques, du 9 novembre 1887, collationnée suivant arrêté législatif du 13 mai 1908, à l’exception des
 articles 215 à 228 et de la loi du 17 juin 1941, lesquels sont maintenus sous réserve de la loi fédérale sur
 les droits de timbre, du 4 octobre 1917;
 d) la loi du 15 juin 1891, modifiant la loi générale du 9 novembre 1887 sur les contributions publiques;
@@ -1905,17 +1922,17 @@ c) le contribuable sans fortune auquel s’applique le barème de l’article 41
 des personnes physiques, du 27 septembre 2009, et dont le revenu ne dépasse pas 3 400 francs, et celui
 auquel s’appliquent les dispositions de l’article 41, alinéas 2 ou 3, de la loi précitée et dont le revenu ne
 dépasse pas 5 000 francs, ainsi que celui auquel s’applique l’article 41, alinéa 4, de la loi précitée et dont
-le revenu ne dépasse pas 4 500 francs;(259)
+le revenu ne dépasse pas 4 500 francs;(261)
 d) les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur
-l’insertion et l'aide sociale individuelle, du 22 mars 2007(239);
+l’aide sociale et la lutte contre la précarité, du 23 juin 2023;(259)
 e) (103)
 f) les personnes âgées de plus de 60 ans et les invalides, qui sont à la charge de leurs parents;
 h) les catégories de chômeurs désignées par le Conseil d’Etat.
-Art. 378(213) Recouvrement
-La taxe est recouvrée par l'administration fiscale.
 Source SILGENEVE PUBLIC, 31
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+Art. 378(213) Recouvrement
+La taxe est recouvrée par l'administration fiscale.
 
 Titre II
 
@@ -1976,20 +1993,20 @@ visée à l'article 34 de la loi sur les chiens, du 18 mars 2011.
 3 Les départements concernés se communiquent toute information nécessaire à la mise à jour du fichier
 mentionné à l'alinéa 2 et au prélèvement correct de l'impôt.
 Art. 396(237) Autres dispositions applicables
-Les articles 11, 17 à 22, 24, 39 à 57, 59 à 61, 69, 75, 77 et 78 de la loi de procédure fiscale, du 4 octobre 2001,
-et les articles 21 à 30, 32 et 33, 36, 38 et 39, 42 et 43 de la loi relative à la perception et aux garanties des
 Source SILGENEVE PUBLIC, 32
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+Les articles 11, 17 à 22, 24, 39 à 57, 59 à 61, 69, 75, 77 et 78 de la loi de procédure fiscale, du 4 octobre 2001,
+et les articles 21 à 30, 32 et 33, 36, 38 et 39, 42 et 43 de la loi relative à la perception et aux garanties des
 impôts des personnes physiques et des personnes morales, du 26 juin 2008, sont applicables directement ou
 par analogie à l'impôt sur les chiens, sauf dérogations prévues par le présent titre.
 [Art. 397, 398, 399](237)
 
 Titre V
 
-(59)
-
 Impôts sur les cyclomoteurs
+
+(59)
 
 (166)
 
@@ -2001,7 +2018,7 @@ L’impôt est dû par le détenteur du cyclomoteur.
 Art. 403 Exclusion des centimes additionnels
 Il n’est perçu aucun centime additionnel sur l’impôt prévu par le présent titre.
 Art. 404(166) Perception
-L’impôt est perçu par le département de la santé et des mobilités (258) à l’occasion de la délivrance du signe
+L’impôt est perçu par le département de la santé et des mobilités (260) à l’occasion de la délivrance du signe
 distinctif. Il peut déléguer cette compétence.
 Art. 405(166) Montant
 Le montant de l’impôt est de 10 francs.
@@ -2037,65 +2054,73 @@ Art. 411(228) Assiette
 Il est perçu un impôt annuel sur les véhicules à moteur et sur leurs remorques qui sont immatriculés ou auraient
 dû être immatriculés dans le canton de Genève.
 Art. 412(166)
-Art. 413 Débiteur
-L’impôt est dû par le détenteur du véhicule à moteur ou de la remorque.
-Art. 414(209) Perception
+Art. 413
+
+Débiteur
 Source SILGENEVE PUBLIC, 33
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+L’impôt est dû par le détenteur du véhicule à moteur ou de la remorque.
+Art. 414(209) Perception
 Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 
 Chapitre II
 
 Tarif
 
-Art. 415(209) Voitures de tourisme
-1 Les véhicules automobiles destinés au transport de personnes et comportant 9 places au plus (y compris celle
-du conducteur) sont taxés d'après la puissance effective de leur moteur calculée en kilowatts (kW) et d'après
-leurs émissions de CO2 exprimées en grammes par kilomètre (g/km).(230)
-2 Le barème est le suivant :
-a) jusqu’à 31 kW
-165 fr.
-b) en sus, par tranche ou fraction de tranche de
-5 kW, jusqu’à 76 kW
-5 fr.
-c) en sus, par tranche ou fraction de tranche de
-20 fr.
-5 kW, jusqu’à 106 kW
-d) en sus, par tranche ou fraction de tranche de
-5 kW, jusqu’à 141 kW
-30 fr.
-e) en sus, par tranche ou fraction de tranche de 5 kW
-40 fr.
-3 Pour les voitures de tourisme dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un
-coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener la preuve
-de la puissance inférieure de son véhicule, cas échéant.
-4 Au montant calculé selon le barème susmentionné s'applique – pour les voitures dont la date de première
-mise en circulation est postérieure à l'entrée en vigueur du présent alinéa – un coefficient multiplicateur selon
+Art. 415(262) Voitures de tourisme
+1 Les véhicules automobiles destinés au transport de personnes comportant 9 places au plus (y compris celle
+du conducteur) sont taxés d’un impôt annuel de base de 120 francs.
+2 En sus, pour les voitures 100% électriques ou à hydrogène, une surtaxe sur le poids à vide est calculée selon
 le barème suivant :
-émissions de CO2
-coefficientbonus/malus
-multiplicateur
-a)
-b)
-
-≤ 120 g/km
-0,5
-bonus de 50%
-> 120 g/km et ≤ 200
-1
-bonus de 0%
-g/km
-c)
-> 200 g/km
-1,5
-malus de 50%
-Le bonus décrit sous la lettre a n'est pas accordé aux voitures diesel non équipées d'un filtre à particules ou ne
-répondant pas aux normes EURO 05 et suivantes.(230)
-5 Pour les voitures de tourisme dont les émissions de CO ne sont pas répertoriées, le système de coefficient
+Voitures dont le poids à vide est
+a) de 1 401 à 1 650 kg
+50 fr.
+b) de 1 651 à 1 750 kg
+100 fr.
+c) de 1 751 à 1 900 kg
+200 fr.
+d) de 1 901 à 2 100 kg
+400 fr.
+e) de 2 101 à 2 300 kg
+600 fr.
+f) de 2 301 à 2 400 kg
+800 fr.
+g) de 2 401 à 2 500 kg
+1 100 fr.
+h) de 2 501 à 2 600 kg
+1 200 fr.
+i) > 2 600 kg
+1 400 fr.
+3 En sus, pour les voitures thermiques (y compris les hybrides), une surtaxe sur les émissions de CO est
 2
-multiplicateur de l'alinéa 4 ne s'applique pas.(230)
-Art. 415A(261)
+calculée selon le barème suivant :
+Emissions de CO2
+par g/km de CO2
+a) ≤ 120 g/km
+0,25 fr.
+b) de 121 à 135 g/km
+0,75 fr.
+c) de 136 à 155 g/km
+1,25 fr.
+d) de 156 à 175 g/km
+2,25 fr.
+e) de 176 à 200 g/km
+3,50 fr.
+f) de 201 à 250 g/km
+4,50 fr.
+g) de 251 à 300 g/km
+8,00 fr.
+h) > 300 g/km
+12,00 fr.
+4 Pour les voitures thermiques (y compris les hybrides) dont le CO n’est pas répertorié, la surtaxe se monte
+2
+forfaitairement à 500 francs. Il appartient au détenteur de la voiture d’amener la preuve de l’émission de CO 2,
+cas échéant.
+5 En sus, les voitures thermiques (y compris les hybrides) dont la norme d’émission est antérieure à EURO 03
+sont soumises à une surtaxe forfaitaire de 200 francs.
+6 Les véhicules vétérans ne sont pas soumis aux surtaxes prévues à l’article 415, alinéas 4 et 5.
+Art. 415A(264)
 1 Les corbillards, véhicules cellulaires et véhicules d’habitation sont exclus du champ d'application de l'article
 415. Ils sont taxés selon l'article 416.
 2 Les véhicules vétérans ne sont pas soumis aux surtaxes prévues à l’article 415, alinéas 2 et 3.
@@ -2117,32 +2142,37 @@ de 3 001 à 3 500 kg
 340 fr.
 g) de 3 501 à 4 000 kg
 631 fr.
-h) en sus, par tranche ou fraction de tranche de
+Source SILGENEVE PUBLIC, 34
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+h)
+
+en sus, par tranche ou fraction de tranche de
 63 fr.(222)
 500 kg
 3 Toutefois, l'impôt ne peut pas excéder 1 780 francs.(222)
+4 Au montant calculé selon le barème susmentionné s’applique – pour les véhicules 100% électriques ou à
+hydrogène – un coefficient multiplicateur de 0,5 (bonus de 50%).(262)
 Art. 417(95) Autocars
 Les véhicules automobiles destinés au transport des personnes et comportant 10 places et plus (y compris
 celle du conducteur) sont frappés d’un impôt de 28 francs par place (non compris celle du conducteur).
 Art. 418(209) Motocyclettes, tricycles, quadricycles
-Source SILGENEVE PUBLIC, 34
-
-rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 1 Les motocycles, tricycles et quadricycles sont taxés d’après la puissance effective de leur moteur calculée en
-
 kW.
 2 Le barème est le suivant :
 a) jusqu’à 2 kW
 25 fr.
 b) en sus, par tranche ou fraction de tranche de
-1 kW, jusqu’à 20 kW
 4 fr.
+1 kW, jusqu’à 20 kW
 c) en sus, par tranche ou fraction de tranche de
 4 fr.
 5 kW
 3 Pour les motocycles, tricycles et quadricycles dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat
 établit un coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener
 la preuve de la puissance inférieure de son véhicule, cas échéant.
+4 Au montant calculé selon le barème susmentionné s’applique – pour les véhicules 100% électriques ou à
+hydrogène – un coefficient multiplicateur de 0,5 (bonus de 50%).(262)
 Art. 419(209) Tracteurs
 1 L’impôt sur les tracteurs et les véhicules automobiles agricoles ainsi que les monoaxes est de 96 francs.
 2 L’impôt sur les tracteurs industriels et les tracteurs à sellette est de :
@@ -2177,25 +2207,22 @@ Chapitre III
 Dispositions communes
 
 Art. 423(209) Paiement de l’impôt
-1 L’impôt est payable en une fois par période annuelle, avant le 1er janvier.
-2 Pour l'année civile 2025, l'impôt peut être payé en une fois ou réparti sur plusieurs mois. La totalité de l'impôt
-est payable avant le 1er juillet 2025.(260)
-3 Pour l'année civile 2026, l'impôt peut être payé en une fois ou réparti sur plusieurs mois. La totalité de l'impôt
-est payable avant le 1er juillet 2026.(260)
-4 Si les plaques de contrôle ou le permis de circulation sont délivrés en cours d’année, l’impôt est dû dès le jour
-de la délivrance et calculé jusqu’au 31 décembre.(260)
-Art. 424 Dégrèvement
-Dès que les plaques de contrôle sont déposées en mains de l’office cantonal des véhicules(250), l’impôt cesse
-d’être dû et le montant correspondant à la période non courue est restitué au détenteur.
-Art. 425
-
-Divisibilité
-
+1 L’impôt est payable en une fois par période annuelle, avant le 1 er janvier.
 Source SILGENEVE PUBLIC, 35
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
-1 L'impôt est divisible à raison de 1/365 par jour. (228) Toutefois, en cas de dégrèvement par suite de dépôt des
+2 Pour l'année civile 2025, l'impôt peut être payé en une fois ou réparti sur plusieurs mois. La totalité de l'impôt
 
+est payable avant le 1er juillet 2025.(263)
+3 Pour l'année civile 2026, l'impôt peut être payé en une fois ou réparti sur plusieurs mois. La totalité de l'impôt
+est payable avant le 1er juillet 2026.(263)
+4 Si les plaques de contrôle ou le permis de circulation sont délivrés en cours d’année, l’impôt est dû dès le jour
+de la délivrance et calculé jusqu’au 31 décembre.(263)
+Art. 424 Dégrèvement
+Dès que les plaques de contrôle sont déposées en mains de l’office cantonal des véhicules (250), l’impôt cesse
+d’être dû et le montant correspondant à la période non courue est restitué au détenteur.
+Art. 425 Divisibilité
+1 L'impôt est divisible à raison de 1/365 par jour. (228) Toutefois, en cas de dégrèvement par suite de dépôt des
 plaques de contrôle, l’impôt effectivement perçu ne peut être inférieur au montant afférent à 30 jours. De même,
 il n’est pas accordé de dégrèvement d’un montant inférieur à celui de l’impôt dû pour 30 jours.
 2 (228)
@@ -2207,11 +2234,10 @@ Art. 426(209) Exonération
 a) les véhicules spécialement aménagés de personnes infirmes dépourvues de ressources financières
 suffisantes;
 b) les véhicules des forains;
-c) les véhicules de faible consommation ou peu polluants, pour une durée maximum de 3 ans depuis leur
-première immatriculation;
+c) (262)
 d) les véhicules spécialement aménagés pour le transport professionnel de personnes en situation de
 handicap utilisés pour exercer les activités régies par la loi sur les taxis et les voitures de transport avec
-chauffeur, du 28 janvier 2022, pour une durée correspondant aux frais de transformation engagés.(256)
+chauffeur, du 28 janvier 2022, pour une durée correspondant aux frais de transformation engagés. (256)
 Art. 427 Plaques interchangeables
 Lorsqu’un jeu de plaques de contrôle interchangeables est délivré pour plusieurs véhicules qui n’utilisent jamais
 simultanément la voie publique, l’impôt n’est perçu que sur celui de ces véhicules qui est le plus fortement taxé.
@@ -2229,7 +2255,7 @@ Art. 430(209) Réclamation – Recours
 1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation,
 dans les 30 jours qui suivent sa notification.
 2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les
-30 jours à compter de la notification de la décision attaquée, au Tribunal administratif de première instance(236).
+30 jours à compter de la notification de la décision attaquée, au Tribunal administratif de première instance (236).
 Art. 430A(209) Prescription
 La perception et le remboursement d’impôt se prescrivent dans un délai de 5 ans, non compris l’année courante.
 Art. 431 Dispositions d’exécution
@@ -2238,9 +2264,12 @@ Art. 431 Dispositions d’exécution
 
 Titre VII
 
-Impôt sur les bateaux
-
 (115)
+
+Impôt sur les bateaux
+Source SILGENEVE PUBLIC, 36
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 
 Chapitre I
 
@@ -2255,11 +2284,7 @@ Art. 433(115) Débiteur
 L’impôt est dû par le détenteur du bateau.
 Art. 433A(115) Paiement de l’impôt
 1 L’impôt est payable en une fois par période annuelle, avant le 31 mars. (228)
-Source SILGENEVE PUBLIC, 36
-
-rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 2 Si le permis de navigation est délivré en cours d’année fiscale, l’impôt est dû dès le premier jour du mois où
-
 l’immatriculation a lieu et est calculé jusqu’au 31 mars de l’année suivante.(228)
 3 Lorsque le permis de navigation est remis à l’autorité émettrice, l’impôt cesse d’être dû et le montant
 correspondant à la période non courue est restitué au détenteur. Le montant remboursé est calculé dès le
@@ -2321,7 +2346,11 @@ fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel d
 2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des véhicules (250) prononce le retrait
 du permis de navigation et, au besoin, le fait saisir par la police, sans préjudice des sanctions pénales prévues
 par la loi.
+Source SILGENEVE PUBLIC, 37
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens
+
 de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 Art. 437(228)
 Art. 437A(209) Réclamation – Recours
@@ -2330,9 +2359,6 @@ dans les 30 jours qui suivent sa notification.
 2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les
 30 jours à compter de la notification de la décision attaquée, au Tribunal administratif de première instance (236).
 Art. 437B(209) Prescription
-Source SILGENEVE PUBLIC, 37
-
-rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 La perception et le remboursement d’impôt se prescrivent dans un délai de 5 ans, non compris l’année courante.
 Art. 437C(209) Dispositions d’exécution
 Le Conseil d’Etat édicte les prescriptions nécessaires à l’exécution du présent titre.
@@ -2376,6 +2402,9 @@ a) 40% aux caisses de secours des sapeurs-pompiers du canton, au prorata du nomb
 b) 55% au groupement SIS institué par les articles 14 et suivants de la loi sur la prévention des sinistres,
 l’organisation et l’intervention des sapeurs-pompiers, du 30 octobre 2020;
 c) 5% au canton.
+Source SILGENEVE PUBLIC, 38
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 
 Titre XI
 
@@ -2391,9 +2420,6 @@ est due.
 3 L’adaptation ne peut dépasser en quotité le rapport entre le dernier indice genevois des prix à la consommation
 et celui du mois de janvier 1991, ou du mois de l’entrée en vigueur de la dernière augmentation légale ultérieure
 du montant de la contribution en cause.
-Source SILGENEVE PUBLIC, 38
-
-rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 
 Partie V
 
@@ -2416,10 +2442,10 @@ Modification du 11 mai 2023
 aux communes au sens de l’article 303 s’effectue sur la base d’une combinaison évolutive entre, d’une part, la
 clé de répartition définie par l’article 303 et, d’autre part, la production moyenne comptabilisée par chacune des
 communes au titre de la taxe professionnelle communale, au sens du titre III de la 2 e partie (ancienne teneur)
-de la présente loi, sur les exercices 2020, 2021 et 2022.(257)
+de la présente loi, sur les exercices 2020, 2021 et 2022.(258)
 4 Lors de la première année de cette période transitoire, la répartition en proportion de la production moyenne
 de la taxe professionnelle communale compte pour 90% et la répartition selon l’article 303 pour 10%; pour
-chaque année subséquente, ces pourcentages diminuent, respectivement augmentent de 10%. (257)
+chaque année subséquente, ces pourcentages diminuent, respectivement augmentent de 10%. (258)
 5 Lors des 6 premières années de cette période transitoire, les montants suivants sont versés aux communes
 de Bellevue, Meyrin et Versoix par le fonds intercommunal institué par la loi sur le renforcement de la
 péréquation financière intercommunale et le développement de l’intercommunalité, du 3 avril 2009, sans
@@ -2430,9 +2456,9 @@ quatrième, 200 000 francs, la cinquième, 200 000 francs, et la sixième, 100 0
 b) Meyrin : la première année, 500 000 francs, la deuxième, 1 000 000 francs, la troisième, 1 500 000 francs,
 la quatrième, 2 000 000 francs, la cinquième, 2 000 000 francs, et la sixième, 1 000 000 francs;
 c) Versoix : la première année, 40 000 francs, la deuxième, 80 000 francs, la troisième, 120 000 francs, la
-quatrième, 170 000 francs, la cinquième, 170 000 francs, et la sixième, 85 000 francs.(257)
+quatrième, 170 000 francs, la cinquième, 170 000 francs, et la sixième, 85 000 francs.(258)
 Modification du 13 décembre 2024
-6 L'article 415A est applicable à partir de la période annuelle débutant au 1 er janvier 2025.(261)
+6 L'article 415A est applicable à partir de la période annuelle débutant au 1 er janvier 2025.(264)
 7 Pendant les périodes annuelles débutant le 1 er janvier 2025, le 1er janvier 2026 et le 1er janvier 2027, l’impôt
 annuel sur les voitures de tourisme (art. 415) immatriculées pour la dernière fois avant le 1er janvier 2025 ne
 peut excéder au total 200% de la charge fiscale qui aurait résulté d’un impôt calculé de la manière suivante :
@@ -2449,6 +2475,9 @@ jusqu’à 106 kW
 4° en sus, par tranche ou fraction de tranche de 5 kW,
 jusqu’à 141 kW
 33 fr.
+Source SILGENEVE PUBLIC, 39
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 5° en sus, par tranche ou fraction de tranche de 5 kW
 44 fr.
 b) pour les voitures de tourisme dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un
@@ -2468,13 +2497,13 @@ bonus de 0%
 3° > 200 g/km
 1,5
 malus de 50%
-Source SILGENEVE PUBLIC, 39
-
-rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 Le bonus décrit sous le chiffre 1 ne serait pas accordé aux voitures diesel non équipées d’un filtre à
 particules ou ne répondant pas aux normes EURO 05 et suivantes;
 d) pour les voitures de tourisme dont les émissions de CO2 ne sont pas répertoriées, le système de coefficient
-multiplicateur de la lettre c ne s’appliquerait pas.(261)
+multiplicateur de la lettre c ne s’appliquerait pas.(264)
+Modification du 3 mars 2024
+8 La surtaxe prévue à l’article 415, alinéa 5, n’est prélevée qu’à partir de la 3 e année qui suit l’entrée en vigueur
+de la loi 12888.(262)
 
 Extrait des dispositions transitoires de la modification du 16 octobre 1986
 Art. 4 Dispositions transitoires
@@ -2512,22 +2541,6 @@ n.t. : 2, 4, 16, 21, 27-29, 31-32, 33, 37,
 331-332, 335, 344, 349-350, 351-352,
 357;
 a. : 30, 38;
-d. : 351 >> 353;
-(les articles 331-357 ne correspondent
-pas aux mêmes articles de l’annexe
-1958)
-5. n.t. : 415-421, 427, 431
-(articles de l’annexe 1958 correspondant
-à ceux du ROLG 1926)
-6. Collationnement et coordination de la loi
-générale sur les contributions publiques
-avec les autres lois d’impôts et de taxes
-7. n.t. : 266-268
-8. n.t. : 54 phr. 3, 58/2, 58/4, titre I-VI de la
-troisième partie (319-371)
-(articles de l’annexe 1958 correspondant
-à ceux du ROLG 1928)
-9. n.t. : 292/2
 
 Date
 d'adoption
@@ -2553,26 +2566,25 @@ vigueur
 
 01.01.1925
 
-29.05.1926
-
-11.07.1926
-
-20.10.1928
-
-28.11.1928
-
-17.11.1928
-01.12.1928
-
-01.01.1929
-12.01.1929
-
-22.03.1930
-
-19.05.1930
 Source SILGENEVE PUBLIC, 40
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+d. : 351 >> 353;
+(les articles 331-357 ne correspondent
+pas aux mêmes articles de l’annexe
+1958)
+5. n.t. : 415-421, 427, 431
+(articles de l’annexe 1958 correspondant
+à ceux du ROLG 1926)
+6. Collationnement et coordination de la loi
+générale sur les contributions publiques
+avec les autres lois d’impôts et de taxes
+7. n.t. : 266-268
+8. n.t. : 54 phr. 3, 58/2, 58/4, titre I-VI de la
+troisième partie (319-371)
+(articles de l’annexe 1958 correspondant
+à ceux du ROLG 1928)
+9. n.t. : 292/2
 10. n.t. : titre IX de la quatrième partie (443454)
 (articles de l’annexe 1958 correspondant
 à ceux du ROLG 1930)
@@ -2614,25 +2626,25 @@ celui du ROLG 1941)
 26. n.t. : 400/2, 406/a
 (articles de l’annexe 1958 correspondant
 à ceux du ROLG 1943)
-27. n.t. : 457
-(article de l’annexe 1958 correspondant à
-celui du ROLG 1945)
-28. n.t. : 443/1
-(article de l’annexe 1958 correspondant à
-celui du ROLG 1946)
-29. n.t. : 35/6°, 39, 47, 97
-30. n. : 21/10°, 21bis;
-n.t. : 21/8°, 31, 33/2, 377
-(l’article 377 de l’annexe 1958
-correspond à celui du ROLG 1948)
-31. n.t. : 421, 423
-(articles de l’annexe 1958 correspondant
-à ceux du ROLG 1948)
-32. n.t. : 112, 214, 217-219, 221, 224, 227,
-261, 263-265, 285
 
+29.05.1926
+
+11.07.1926
+
+20.10.1928
+
+28.11.1928
+
+17.11.1928
+01.12.1928
+
+01.01.1929
+12.01.1929
+
+22.03.1930
 28.06.1930
 
+19.05.1930
 15.09.1930
 
 29.12.1932
@@ -2687,31 +2699,25 @@ correspond à celui du ROLG 1948)
 05.01.1944
 05.12.1943
 
-03.02.1945
-
-01.01.1945
-
-11.09.1946
-
-01.11.1946
-
-08.11.1947
-14.01.1948
-
-17.12.1947
-01.01.1948
-
-06.11.1948
-
-14.12.1948
-
-10.06.1950
-
-01.08.1950
-
 Source SILGENEVE PUBLIC, 41
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+27. n.t. : 457
+(article de l’annexe 1958 correspondant à
+celui du ROLG 1945)
+28. n.t. : 443/1
+(article de l’annexe 1958 correspondant à
+celui du ROLG 1946)
+29. n.t. : 35/6°, 39, 47, 97
+30. n. : 21/10°, 21bis;
+n.t. : 21/8°, 31, 33/2, 377
+(l’article 377 de l’annexe 1958
+correspond à celui du ROLG 1948)
+31. n.t. : 421, 423
+(articles de l’annexe 1958 correspondant
+à ceux du ROLG 1948)
+32. n.t. : 112, 214, 217-219, 221, 224, 227,
+261, 263-265, 285
 33. n. : 21/11°-13°, 32bis, 66bis;
 n.t. : 11, 21/8°, 31-32, 33, 50
 34. n.t. : 33
@@ -2752,24 +2758,28 @@ celui du ROLG 1958)
 47. n.t. : 386 in fine
 (article de l’annexe 1958 correspondant à
 celui du ROLG 1958)
-48. n. : (d. : 355/2 >> 355/3) 355/2, 372;
-n.t. : 111/1d
-Création du rs/GE
-49. n. : 424; n.t. : 423/1
-(articles de l’annexe 1958 correspondant
-à ceux du ROLG 1958)
-50. n. : 21/16°
-51. n. : titre IV de la première partie, chap. II
-du titre VI de la quatrième partie, chap. III
-du titre VI de la quatrième partie, section
-9 du chap. II du titre VI de la quatrième
-partie;
-n.t. : 7, 56, 75/1b, 111/1g, 111/1h, 129,
-130, 131, 133, 134, 143/4, 289, 302bis,
-309/1, 355/2, quatrième partie, titre V de
-la quatrième partie, chap. III du titre V de
-la quatrième partie, chap. IV du titre VI
-de la quatrième partie, 430
+
+03.02.1945
+
+01.01.1945
+
+11.09.1946
+
+01.11.1946
+
+08.11.1947
+14.01.1948
+
+17.12.1947
+01.01.1948
+
+06.11.1948
+
+14.12.1948
+
+10.06.1950
+
+01.08.1950
 
 18.10.1952
 
@@ -2817,23 +2827,27 @@ de la quatrième partie, 430
 
 28.12.1958
 
-15.11.1958
-
-01.04.1959
-
-23.12.1958
-
-01.01.1959
-
-18.02.1959
-18.02.1959
-
-01.01.1959
-01.04.1959
-
 Source SILGENEVE PUBLIC, 42
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+48. n. : (d. : 355/2 >> 355/3) 355/2, 372;
+n.t. : 111/1d
+Création du rs/GE
+49. n. : 424; n.t. : 423/1
+(articles de l’annexe 1958 correspondant
+à ceux du ROLG 1958)
+50. n. : 21/16°
+51. n. : titre IV de la première partie, chap. II
+du titre VI de la quatrième partie, chap. III
+du titre VI de la quatrième partie, section
+9 du chap. II du titre VI de la quatrième
+partie;
+n.t. : 7, 56, 75/1b, 111/1g, 111/1h, 129,
+130, 131, 133, 134, 143/4, 289, 302bis,
+309/1, 355/2, quatrième partie, titre V de
+la quatrième partie, chap. III du titre V de
+la quatrième partie, chap. IV du titre VI
+de la quatrième partie, 430
 52. n. : 74/2, 75/1f;
 a. : 75/1c in fine, 75/1e in fine
 53. n. : 406/a 3°;
@@ -2873,25 +2887,20 @@ n.t. : 7/3, 9/2, 14/2, 16/2e, 19/3, 21/f,
 a. : 4/1 (d. : 4/2-4 >> 4/1-3)
 72. n. : 21/r, 21/s
 73. n.t. : 19/3
-74. n. : 56/6;
-n.t. : 57/2, 58;
-n. : (d. : 18 >> 18A) 18;
-n.t. : 48/c, 48/d, 76/2
-75. n.t. : 316/2
-76. n.t. : 386
-77. n.t. : 321
-78. n. : 331A, 332/2, 332/3, 341A, 345A;
-n.t. : 326/1, 333/2, 335, 340/3, 341, 342
-79. n.t. : 347/1
-80. n. : chap. I du titre VIII de la quatrième
-partie, 440A, chap. II du titre VIII de la
-quatrième partie, 442A, 442B, 442C,
-chap. III du titre VIII de la quatrième
-partie, 442D, 442E, 442F, 442G, 442H,
-chap. IV du titre VIII de la quatrième
-partie, 442I, 442J, chap. V du titre VIII de
-la quatrième partie, 442K, chap. VI du
-titre VIII de la quatrième partie, 442L;
+
+15.11.1958
+
+01.04.1959
+
+23.12.1958
+
+01.01.1959
+
+18.02.1959
+18.02.1959
+
+01.01.1959
+01.04.1959
 
 06.03.1959
 
@@ -2949,32 +2958,31 @@ titre VIII de la quatrième partie, 442L;
 
 16.11.1963
 03.04.1964
-24.04.1964
 
 01.01.1964
 15.05.1964
-01.01.1964
-01.01.1965
-
-22.05.1964
-19.06.1964
-12.12.1964
-11.09.1965
-
-03.07.1964
-31.07.1964
-22.01.1965
-23.10.1965
-
-24.09.1965
-10.09.1966
-
-06.11.1965
-01.01.1967
-
 Source SILGENEVE PUBLIC, 43
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+74. n. : 56/6;
+n.t. : 57/2, 58;
+n. : (d. : 18 >> 18A) 18;
+n.t. : 48/c, 48/d, 76/2
+75. n.t. : 316/2
+76. n.t. : 386
+77. n.t. : 321
+78. n. : 331A, 332/2, 332/3, 341A, 345A;
+n.t. : 326/1, 333/2, 335, 340/3, 341, 342
+79. n.t. : 347/1
+80. n. : chap. I du titre VIII de la quatrième
+partie, 440A, chap. II du titre VIII de la
+quatrième partie, 442A, 442B, 442C,
+chap. III du titre VIII de la quatrième
+partie, 442D, 442E, 442F, 442G, 442H,
+chap. IV du titre VIII de la quatrième
+partie, 442I, 442J, chap. V du titre VIII de
+la quatrième partie, 442K, chap. VI du
+titre VIII de la quatrième partie, 442L;
 n.t. : titre VIII de la quatrième partie,
 438, 439, 440, 441, 442
 81. n.t. : 457
@@ -3014,24 +3022,27 @@ n.t. : 10A, 21/h, 21/k, 21/n, 21/o, 21/p,
 416/2, 417, 418/2, 418/3, 418/5, 419,
 420/2, 421, 422;
 a. : 414
-96. n. : 83/3, 86A;
-n.t. : 56/2, 81/1a, 85/1e, 87/1;
-a. : 85/2 (d. : 85/3 >> 85/2)
-97. n. : (d. : 30 >> 30A) 30;
-n.t. : 21/n, 21/o, 21/p, 21/t, 30A, 31/1,
-32/2;
-a. : 426
-b. ad titre III de la première partie : les
-articles 92 à 265 et 285 ne s’appliquent
-ni aux droits de succession selon l’article
-74 de la loi sur les droits de succession
-(D 3 25), ni aux droits d’enregistrement
-selon l’article 186 de la loi sur les droits
-d’enregistrement (D 3 30)
-97A. n.t. : 308/3; a. : 302/3
-98. a. : 111/h
-99. n.t. : 21A/a, 347/2
-100. n. : 332A, 342A
+
+24.04.1964
+
+01.01.1964
+01.01.1965
+
+22.05.1964
+19.06.1964
+12.12.1964
+11.09.1965
+
+03.07.1964
+31.07.1964
+22.01.1965
+23.10.1965
+
+24.09.1965
+10.09.1966
+
+06.11.1965
+01.01.1967
 
 10.09.1966
 07.10.1966
@@ -3081,27 +3092,27 @@ d’enregistrement (D 3 30)
 
 01.01.1972
 
-04.02.1972
-
-15.03.1972
-
-04.02.1972
-
-01.01.1973
-
-25.02.1972
-01.12.1972
-25.05.1973
-21.09.1973
-
-01.01.1972
-01.01.1973
-01.09.1973
-03.11.1973
-
 Source SILGENEVE PUBLIC, 44
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+96. n. : 83/3, 86A;
+n.t. : 56/2, 81/1a, 85/1e, 87/1;
+a. : 85/2 (d. : 85/3 >> 85/2)
+97. n. : (d. : 30 >> 30A) 30;
+n.t. : 21/n, 21/o, 21/p, 21/t, 30A, 31/1,
+32/2;
+a. : 426
+b. ad titre III de la première partie : les
+articles 92 à 265 et 285 ne s’appliquent
+ni aux droits de succession selon l’article
+74 de la loi sur les droits de succession
+(D 3 25), ni aux droits d’enregistrement
+selon l’article 186 de la loi sur les droits
+d’enregistrement (D 3 30)
+97A. n.t. : 308/3; a. : 302/3
+98. a. : 111/h
+99. n.t. : 21A/a, 347/2
+100. n. : 332A, 342A
 101. n. : (d. : 295 >> 295A) 295;
 n.t. : 293/B phr. 1, 295A, 296;
 d.t. : 293/B phr. 1, 295/2
@@ -3142,26 +3153,25 @@ titre VII de la quatrième partie, 434,
 118. n.t. : 23/a
 119. n. : (d. : 89/5 >> 89/6) 89/5
 120. n. : 12/4
-121. n.t. : 21/e
-122. n.t. : 111/1d
-123. n. : 348/3
-124. n.t. : 352/2, 362/2, 362/3, 364;
-a. : 86/2, 91/3, 352/3
-125. n. : 14A, 65A
-126. n.t. : 371/1
-127. n. : 10/4, 32C, 32D, 33A, 51A;
-n.t. : 1/a, 21/h 2° phr. 1, 21/k 1°,
-21/k 2°, 21/t, 31/1, 32/1, 32A/1, 32B,
-65;
-a. : 30
-128. n.t. : 401/1b, 408/2
-129. n. : 347/2e;
-n.t. : 347/2 premier paragraphe, 347/3
-130. n.t. : 443/1a; a. : 443/1c
-131. n.t. : 2A
 
+04.02.1972
+
+15.03.1972
+
+04.02.1972
+
+01.01.1973
+
+25.02.1972
+01.12.1972
+25.05.1973
+21.09.1973
 15.02.1974
 
+01.01.1972
+01.01.1973
+01.09.1973
+03.11.1973
 01.01.1974
 
 25.10.1974
@@ -3213,42 +3223,31 @@ n.t. : 347/2 premier paragraphe, 347/3
 18.09.1980
 18.09.1980
 18.09.1980
-18.09.1980
-19.09.1980
-13.11.1980
-18.12.1980
 
 01.01.1981
 01.01.1981
 01.01.1981
 01.01.1981
-01.01.1981
-01.01.1981
-01.01.1981
-01.01.1981
-
-12.02.1981
-07.05.1981
-09.04.1981
-
-01.04.1981
-01.01.1982
-01.01.1982
-
-17.12.1981
-22.01.1982
-
-30.01.1982
-13.03.1982
-
-18.03.1982
-14.05.1982
-
-01.01.1982
-10.07.1982
 Source SILGENEVE PUBLIC, 45
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+121. n.t. : 21/e
+122. n.t. : 111/1d
+123. n. : 348/3
+124. n.t. : 352/2, 362/2, 362/3, 364;
+a. : 86/2, 91/3, 352/3
+125. n. : 14A, 65A
+126. n.t. : 371/1
+127. n. : 10/4, 32C, 32D, 33A, 51A;
+n.t. : 1/a, 21/h 2° phr. 1, 21/k 1°,
+21/k 2°, 21/t, 31/1, 32/1, 32A/1, 32B,
+65;
+a. : 30
+128. n.t. : 401/1b, 408/2
+129. n. : 347/2e;
+n.t. : 347/2 premier paragraphe, 347/3
+130. n.t. : 443/1a; a. : 443/1c
+131. n.t. : 2A
 132. n.t. : 271, 272, 273, 274, 275, 283
 133. n.t. : 295A/3
 134. n.t. : 374, 378
@@ -3288,26 +3287,33 @@ d.t. : 21A/e
 n.t. : titre II de la première partie, 53/1,
 80, 81, 82, 83, 84, 85, 86, 86A, 87
 156. n.t. : 18/b, 76/2, 399/4
-157. n.t. : 198/r, 220/1, 359/3
-158. n. : 32/2; n.t. : 31/2, 31/3a, 31/3b,
-31/3d, 33A
-159. n. : 409;
-n.t. : 293C, 377/d, 401/1, 404, 405/1,
-405/4, 408, 444/3, 446/4, 447, 448,
-449, 450/1, 452;
-a. : titre II de la quatrième partie, 379,
-380, 381, 382, 383, 384, 385, titre III de
-la quatrième partie, chap. I du titre III de
-la quatrième partie, 386, 387, 388,
-chap. II du titre III de la quatrième
-partie, 389, 390, titre VIII de la
-quatrième partie, chap. I du titre VIII de
-la quatrième partie, 438, 439, 440, 441,
-chap. II du titre VIII de la quatrième
-partie, 442, 442A, 442B, 442C, chap. III
-du titre VIII de la quatrième partie,
-442D, 442E, 442F, 442G, 442H,
 
+18.09.1980
+19.09.1980
+13.11.1980
+18.12.1980
+
+01.01.1981
+01.01.1981
+01.01.1981
+01.01.1981
+
+12.02.1981
+07.05.1981
+09.04.1981
+
+01.04.1981
+01.01.1982
+01.01.1982
+
+17.12.1981
+22.01.1982
+
+30.01.1982
+13.03.1982
+
+18.03.1982
+14.05.1982
 23.06.1983
 15.09.1983
 16.09.1983
@@ -3328,6 +3334,8 @@ du titre VIII de la quatrième partie,
 21.06.1985
 21.06.1985
 
+01.01.1982
+10.07.1982
 01.09.1983
 01.01.1984
 01.01.1984
@@ -3366,20 +3374,30 @@ du titre VIII de la quatrième partie,
 01.01.1987
 
 10.04.1987
-10.04.1987
-05.06.1987
 
 13.06.1987
-01.08.1987
-01.01.1988
-
-12.11.1987
-
-01.01.1988
-
 Source SILGENEVE PUBLIC, 46
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+157. n.t. : 198/r, 220/1, 359/3
+158. n. : 32/2; n.t. : 31/2, 31/3a, 31/3b,
+31/3d, 33A
+159. n. : 409;
+n.t. : 293C, 377/d, 401/1, 404, 405/1,
+405/4, 408, 444/3, 446/4, 447, 448,
+449, 450/1, 452;
+a. : titre II de la quatrième partie, 379,
+380, 381, 382, 383, 384, 385, titre III de
+la quatrième partie, chap. I du titre III de
+la quatrième partie, 386, 387, 388,
+chap. II du titre III de la quatrième
+partie, 389, 390, titre VIII de la
+quatrième partie, chap. I du titre VIII de
+la quatrième partie, 438, 439, 440, 441,
+chap. II du titre VIII de la quatrième
+partie, 442, 442A, 442B, 442C, chap. III
+du titre VIII de la quatrième partie,
+442D, 442E, 442F, 442G, 442H,
 chap. IV du titre VIII de la quatrième
 partie, 442I, 442J, chap. V du titre VIII
 de la quatrième partie, 442K, chap. VI
@@ -3418,25 +3436,16 @@ a. : 401, 412
 179. n.t. : 20, 48/c, 48/e phr. 1, 55/1
 180. n.t. : 75/1f; a. : 73/5, 75/1e
 181. n. : (d. : 313/2-3 >> 313/3-4) 313/2
-182. n.t. : 32/1, 32A/1, 32B/1, 33/2, 33/3;
-a. : 33A
-183. n.t. : 32/1, 32A/1, 32B/1 (ACE)
-184. n.t. : dénomination du département
-(21 phr. 1, 266, 347/2c, 392/1, 395/4,
-396/2, 404, 437A/2, 444/3, 446/4,
-448/1, 448/2, 449, 450/1, 452, 456)
-185. n. : 347A
-186. n. : section 2 du chap. II du titre I de la
-première partie, 74
-187. n. : 33A;
-n.t. : 74, titre II de la première partie,
-80, 81, 82, 83, 84, 85, 86, 86A, 86B,
-371;
-d.t. : 85/4 in fine
-188. a. : chap. II du titre I de la première
-partie, 60, 61, 62, 63, 64, 65, 66, 67,
-68, 69, 70, 71, 72, 73, 74, 75
-189. n.t. : 31C; a. : 2A
+
+10.04.1987
+05.06.1987
+
+01.08.1987
+01.01.1988
+
+12.11.1987
+
+01.01.1988
 
 17.03.1988
 06.05.1988
@@ -3491,39 +3500,32 @@ partie, 60, 61, 62, 63, 64, 65, 66, 67,
 29.04.1993
 24.06.1993
 24.06.1993
-16.09.1993
 
 01.01.1994
 01.01.1994
 01.01.1994
-01.01.1994
-
-17.11.1993
-28.04.1994
-
-01.01.1994
-25.06.1994
-
-17.06.1994
-23.06.1994
-
-06.08.1994
-01.01.1995
-
-23.06.1994
-
-01.01.1995
-
-23.09.1994
-
-01.01.1995
-
-23.09.1994
-
-01.01.1995
 Source SILGENEVE PUBLIC, 47
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+182. n.t. : 32/1, 32A/1, 32B/1, 33/2, 33/3;
+a. : 33A
+183. n.t. : 32/1, 32A/1, 32B/1 (ACE)
+184. n.t. : dénomination du département
+(21 phr. 1, 266, 347/2c, 392/1, 395/4,
+396/2, 404, 437A/2, 444/3, 446/4,
+448/1, 448/2, 449, 450/1, 452, 456)
+185. n. : 347A
+186. n. : section 2 du chap. II du titre I de la
+première partie, 74
+187. n. : 33A;
+n.t. : 74, titre II de la première partie,
+80, 81, 82, 83, 84, 85, 86, 86A, 86B,
+371;
+d.t. : 85/4 in fine
+188. a. : chap. II du titre I de la première
+partie, 60, 61, 62, 63, 64, 65, 66, 67,
+68, 69, 70, 71, 72, 73, 74, 75
+189. n.t. : 31C; a. : 2A
 190. n. : 363A, 367A, 371A, 371B;
 n.t. : 320, 360, 361, 362, 363, 364, 365,
 366, 367, 368 (note), 369/1, 371
@@ -3561,31 +3563,35 @@ a. : 10/1, 10A, 10B, 12, 17, 21/k, 21/l,
 31C, 32, 32A, 32B, 32C, 33, 33A, 33B,
 33C, 43/3, 52, 57, 59, 88, 89, 90, 91,
 91A
-208. n. : 444/4, 444/5;
-n.t. : 444/1, 445, 448/1;
-a. : 446, 447, 454
-209. n. : 414, 426, 430A, 433B, 437B, 437C;
-n.t. : 415, 416 (note), 416/1, 418 (note),
-418/1, 418/2, 418/3, 419/1, 419/2, 420
-(note), 420/1, 422/1, 422/2, 422/3,
-422/5, 422/6, 423, 429, 430, 434, 436,
-437A;
-a. : 418/4, 418/5, 418/6, 424/2
-210. n. : 350/4, 367/5;
-n.t. : 310B, 310D/2, 315/1, 316, 318C,
-troisième partie, titre IV de la troisième
-partie, 409;
-a. : 10/2, 10/3, 10/4, 10/5, 10/6, 10/7,
-titre I de la troisième partie, 319, 320,
-321, 322, 323, 324, 325, 326, 327, 328,
-329, 330, 331, 331A, titre II de la
-troisième partie, 332, 333, 334, 335,
-336, 337, 338, 339, titre III de la
-troisième partie, 340, 341, 342, 343,
-344, 345, 345A, 346, 347, 348, 349,
+
+16.09.1993
+
+01.01.1994
+
+17.11.1993
+28.04.1994
+
+01.01.1994
+25.06.1994
+
+17.06.1994
+23.06.1994
+
+06.08.1994
+01.01.1995
+
+23.06.1994
+
+01.01.1995
 
 23.09.1994
 
+01.01.1995
+
+23.09.1994
+23.09.1994
+
+01.01.1995
 01.01.1995
 
 23.09.1994
@@ -3642,21 +3648,31 @@ troisième partie, 340, 341, 342, 343,
 
 01.01.2001
 
-26.11.2000
-
-15.12.2000
-
-29.06.2001
-
-01.01.2002
-
-04.10.2001
-
-01.01.2002
-
 Source SILGENEVE PUBLIC, 48
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+208. n. : 444/4, 444/5;
+n.t. : 444/1, 445, 448/1;
+a. : 446, 447, 454
+209. n. : 414, 426, 430A, 433B, 437B, 437C;
+n.t. : 415, 416 (note), 416/1, 418 (note),
+418/1, 418/2, 418/3, 419/1, 419/2, 420
+(note), 420/1, 422/1, 422/2, 422/3,
+422/5, 422/6, 423, 429, 430, 434, 436,
+437A;
+a. : 418/4, 418/5, 418/6, 424/2
+210. n. : 350/4, 367/5;
+n.t. : 310B, 310D/2, 315/1, 316, 318C,
+troisième partie, titre IV de la troisième
+partie, 409;
+a. : 10/2, 10/3, 10/4, 10/5, 10/6, 10/7,
+titre I de la troisième partie, 319, 320,
+321, 322, 323, 324, 325, 326, 327, 328,
+329, 330, 331, 331A, titre II de la
+troisième partie, 332, 333, 334, 335,
+336, 337, 338, 339, titre III de la
+troisième partie, 340, 341, 342, 343,
+344, 345, 345A, 346, 347, 348, 349,
 titre V de la troisième partie, 351, 352,
 353, 354, 355, 356, 357, 358, 359, 368,
 369
@@ -3692,28 +3708,18 @@ a. : 219/2
 a. : 425/2, 437
 229. n.t. : 293/B phr. 1, 295/2
 230. n. : 415/4, 415/5; n.t. : 415/1
-231. n. : 80A;
-n.t. : 76/2, 82/5, 310C phr. 1, 374/2,
-377/c
-232. n.t. : 78
-233. n.t. : rectification selon 7C/1, B 2 05
-(266, 395/4, 404, 444/3, 448/1, 448/2,
-450/1, 452)
-234. n. : 5e partie, 459;
-n.t. : 312/6
-235. n.t. : 175/b, 198/r, 212/3, 220/1, 276/h;
-a. : 189
-236. n.t. : rectification selon 7C/1, B 2 05
-(303/2, 315 (note), 315/1, 315/2, 315/3,
-316 (note), 316, 430/2, 437A/2)
-237. n.t. : titre IV de la 4e partie, 391, 392,
-393, 394, 395, 396;
-a. : chap. I du titre IV de la 4e partie,
-397, chap. II du titre IV de la 4e partie,
-398, 399
-238. n.t. : 304/3b;
-a. : titre IX de la 4e partie, 443, 444,
-445, 448, 450, 452
+
+26.11.2000
+
+15.12.2000
+
+29.06.2001
+
+01.01.2002
+
+04.10.2001
+
+01.01.2002
 
 27.06.2003
 01.10.2003
@@ -3765,41 +3771,35 @@ a. : titre IX de la 4e partie, 443, 444,
 
 27.09.2009
 27.09.2009
-27.09.2009
 
 01.01.2009
 01.01.2010
-01.01.2010
-
-07.03.2010
-18.05.2010
-
-05.08.2010
-18.05.2010
-
-02.07.2010
-
-31.08.2010
-
-28.11.2010
-
-01.01.2011
-
-01.01.2011
-
-01.01.2011
-
-27.11.2011
-
-01.01.2012
-
-27.11.2011
-
-01.01.2013
 
 Source SILGENEVE PUBLIC, 49
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+231. n. : 80A;
+n.t. : 76/2, 82/5, 310C phr. 1, 374/2,
+377/c
+232. n.t. : 78
+233. n.t. : rectification selon 7C/1, B 2 05
+(266, 395/4, 404, 444/3, 448/1, 448/2,
+450/1, 452)
+234. n. : 5e partie, 459;
+n.t. : 312/6
+235. n.t. : 175/b, 198/r, 212/3, 220/1, 276/h;
+a. : 189
+236. n.t. : rectification selon 7C/1, B 2 05
+(303/2, 315 (note), 315/1, 315/2, 315/3,
+316 (note), 316, 430/2, 437A/2)
+237. n.t. : titre IV de la 4e partie, 391, 392,
+393, 394, 395, 396;
+a. : chap. I du titre IV de la 4e partie,
+397, chap. II du titre IV de la 4e partie,
+398, 399
+238. n.t. : 304/3b;
+a. : titre IX de la 4e partie, 443, 444,
+445, 448, 450, 452
 239. n.t. : rectification selon 7C/1, B 2 05
 (265, 377/d)
 240. n.t. : rectification selon 7C/1, B 2 05
@@ -3836,22 +3836,36 @@ section 2 du chap. I du titre III de la
 n.t. : 293/B phr. 1, 295/2
 253. n.t. : 289 (note), 289/1
 254. n.t. : 457
-255. n.t. : rectification selon 7C/1, B 2 05
-(266)
-256. n. : 426/2d
-257. n. : 459/3, 459/4, 459/5;
-n.t. : 291, 292/4, titre III de la 2e partie,
-301, 302, 303, 304;
-a. : 303A, 305, 306, 307, 307A, 307B,
-308, 308A, 308B, 308C, 309, 310,
-310A, 310B, 310C, 310D, 311, 313,
-314, 315, 316, 317, 318, 318A, 318B,
-318C
-258. n.t. : rectification selon 7C/1, B 2 05
-(82/4, 266, 404)
-259. n.t. : 377/c
-260. n. : (d. : 423/2 >> 423/4) 423/2, 423/3
-261. n. : 415A, 459/6, 459/7
+
+27.09.2009
+
+01.01.2010
+
+07.03.2010
+18.05.2010
+
+05.08.2010
+18.05.2010
+
+02.07.2010
+
+31.08.2010
+
+28.11.2010
+
+01.01.2011
+
+01.01.2011
+
+01.01.2011
+
+27.11.2011
+
+01.01.2012
+
+27.11.2011
+
+01.01.2013
 
 21.02.2012
 
@@ -3905,28 +3919,65 @@ a. : 303A, 305, 306, 307, 307A, 307B,
 
 13.09.2019
 30.10.2020
-31.08.2021
 
 09.11.2019
 01.01.2021
+Source SILGENEVE PUBLIC, 50
+
+rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
+255. n.t. : rectification selon 7C/1, B 2 05
+(266)
+256. n. : 426/2d
+257. n. : (d. : 76/5-7 >> 76/6-8) 76/5;
+n.t. : 84/1g
+258. n. : 459/3, 459/4, 459/5;
+n.t. : 291, 292/4, titre III de la 2e partie,
+301, 302, 303, 304;
+a. : 303A, 305, 306, 307, 307A, 307B,
+308, 308A, 308B, 308C, 309, 310,
+310A, 310B, 310C, 310D, 311, 313,
+314, 315, 316, 317, 318, 318A, 318B,
+318C
+259. n.t. : 377/d
+260. n.t. : rectification selon 7C/1, B 2 05
+(82/4, 266, 404)
+261. n.t. : 377/c
+262. n. : 416/4, 418/4, 459/8;
+n.t. : 415;
+a. : 426/2c
+263. n. : (d. : 423/2 >> 423/4) 423/2, 423/3
+264. n. : 415A, 459/6, 459/7
+
+31.08.2021
+
 31.08.2021
 
 28.01.2022
-11.05.2023
+04.11.2022
 
 01.11.2022
+01.01.2025
+
+11.05.2023
+
 01.01.2024
 
+23.06.2023
 29.08.2023
 
+01.01.2025
 29.08.2023
 
 01.09.2023
-21.11.2024
-13.12.2024
+03.03.2024
 
 01.01.2024
+01.01.2025
+
 21.11.2024
 13.12.2024
 
-Source SILGENEVE PUBLIC, 50
+21.11.2024
+13.12.2024
+
+Source SILGENEVE PUBLIC, 51
