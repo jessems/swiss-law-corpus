@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/344"
 title: "Ordonnance du 14 juin 1999 sur l'organisation du Département fédéral de l'économie, de la formation et de la recherche (Org DEFR)"
 short: "Org DEFR"
 lang: "fr"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-1999-344-20241001-fr-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-344-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordonnance sur l’organisation<br>du Département fédéral de l’économie, de la formation et de la recherche
 
-(Org DEFR)[^1]
+(Org DEFR)<sup>[^1]</sup>
 
-du 14 juin 1999 (État le 1<sup>er</sup> octobre 2024)
+du 14 juin 1999 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -144,7 +144,7 @@ Il poursuit notamment les objectifs suivants:
 - a. promouvoir dans le domaine économique intérieur et extérieur une agriculture multifonctionnelle appelée à apporter une contribution essentielle à la sécurité de l’approvisionnement de la population en denrées alimentaires, à la conservation des ressources naturelles, à l’entretien du paysage rural et à l’occupation décentralisée du territoire;
 - b.[^23] créer et garantir des conditions-cadre favorables permettant la production et l’écoulement de denrées agricoles en Suisse et à l’étranger, des prestations écologiques de l’agriculture au moyen d’une exploitation compatible avec l’environnement, un développement de l’agriculture acceptable du point de vue social, ainsi qu’une propriété foncière rurale.
 
-<sup>3</sup> Agroscope est subordonné à l’OFAG. Il est le centre de compétence de la Confédération dans le domaine de la recherche agronomique et agroalimentaire. Il soutient les efforts de l’agriculture pour la production de denrées alimentaires de haute qualité et compétitives qui répondent aux exigences du développement durable. Son organisation et ses tâches sont régies par les art. 114 et 115 de la loi du 29 avril 1998 sur l’agriculture[^24] et par l’ordonnance du 23 mai 2012 sur la recherche agronomique[^25].[^26]
+<sup>3</sup> La station de recherche agronomique Agroscope est subordonnée à l’OFAG. Agroscope est le centre de compétences de la Confédération dans le domaine de la recherche agronomique et agroalimentaire. Il soutient les efforts de l’agriculture pour la production de denrées alimentaires de haute qualité et compétitives qui répondent aux exigences du développement durable. Son organisation et ses tâches sont régies par les art. 114 et 115 de la loi du 29 avril 1998 sur l’agriculture[^24] et par l’ordonnance du 6 novembre 2024 sur la recherche agronomique[^25].[^26]
 
 <sup>4</sup> … [^27]
 
@@ -279,9 +279,7 @@ L’organisation et les tâches de la Société suisse de crédit hôtelier (SCH
 
 ###### Art. 15i[^61] SIFEM SA
 
-<sup>1</sup> SIFEM SA est une société anonyme de la Confédération régie par le droit privé. Société financière de développement, elle investit dans des fonds locaux ou régionaux œuvrant en faveur des PME dans les pays en développement ou les pays émergents.
-
-<sup>2</sup> Les tâches et l’organisation de SIFEM SA sont régies par l’ordonnance du 12 décembre 1977 concernant la coopération au développement et l’aide humanitaire internationales[^62].
+Les tâches et l’organisation de SIFEM SA sont régies par la loi SIFEM du 14 juin 2024[^62].
 
 # Chapitre 4 Dispositions finales
 
@@ -329,7 +327,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 1999.
 [^23]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5391).
 [^24]: RS 910.1
 [^25]: RS 915.7
-[^26]: Nouvelle teneur selon l’art. 14, al. 2, de l’O du 23 mai 2012 sur la recherche agronomique, en vigueur depuis le 1er janv. 2013 (RO 2012 3431).
+[^26]: Nouvelle teneur selon l’art. 17 de l’O du 6 nov. 2024 sur la recherche agronomique, en vigueur depuis le 1er janv. 2025 (RO 2024 652).
 [^27]: Abrogé par l’annexe 3 ch. 5 de l’O du 30 juin 2010, avec effet au 1er août 2010 (RO 2010 3175).
 [^28]: RS 232.16
 [^29]: Abrogé par le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), avec effet au 1er janv. 2013 (RO 2012 3631).
@@ -364,8 +362,8 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 1999.
 [^58]: RS 935.21
 [^59]: Anciennement art. 15e. Introduit par l’annexe 3 ch. 5 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
 [^60]: RS 935.12
-[^61]: Introduit par le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
-[^62]: RS 974.01
+[^61]: Introduit par le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements) (RO 2012 3631). Nouvelle teneur selon le ch. II de l’O du 27 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 737).
+[^62]: RS 974.4
 [^63]: [RS 1 397; RO 1948 115]
 [^64]: [RO 1992 1506]
 [^65]: Les mod. peuvent être consultées au RO 1999 2179.
