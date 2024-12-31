@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "701"
 title: "Umweltschutzverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/237078/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249263/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11558"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 Nr. 701
 Umweltschutzverordnung
 (USV)
-vom 15. Dezember 1998 (Stand 1. Januar 2020)
+vom 15. Dezember 1998 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz
-vom 30. März 19981,
-auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
+gestützt auf Artikel 8 des Bundesgesetzes über den Schutz vor Gefährdungen durch
+nichtionisierende Strahlung und Schall vom 16. Juni 20171 und § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 19982,
+auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes, *
 beschliesst:
 
 1 Allgemeine Zuständigkeitsordnung
@@ -25,7 +25,7 @@ beschliesst:
 
 Kantonale Umweltschutzfachstelle
 
-Die Dienststelle Umwelt und Energie2 nimmt die Aufgaben der kantonalen Umweltschutzfachstelle gemäss Bundesrecht wahr und vollzieht den Umweltschutz, soweit
+Die Dienststelle Umwelt und Energie3 nimmt die Aufgaben der kantonalen Umweltschutzfachstelle gemäss Bundesrecht wahr und vollzieht den Umweltschutz, soweit
 nicht ausdrücklich etwas anderes geregelt ist.
 1
 
@@ -41,9 +41,11 @@ Jede Behörde ist befugt, in ihrem Zuständigkeitsbereich Branchenabkommen abzus
 
 1
 2
+3
 
 *
 
+SR 814.71
 SRL Nr. 700
 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und
 der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April
@@ -83,7 +85,7 @@ Die Ergebnisse der Beobachtungen sind öffentlich.
 § 5
 
 Förderung
-Die Gesuche um Unterstützung gemäss § 7 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998 (EGUSG)3 sind der Dienststelle Umwelt und Energie einzureichen.
+Die Gesuche um Unterstützung gemäss § 7 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998 (EGUSG)4 sind der Dienststelle Umwelt und Energie einzureichen.
 1
 
 2
@@ -105,7 +107,7 @@ oder der Gemeinde geregelt. *
 
 Alle umweltrelevanten Daten stehen kantonalen und kommunalen Behörden zur Verfügung.
 
-3
+4
 
 SRL Nr. 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -129,7 +131,7 @@ c.
 Anlagen mit Öl- oder Gasfeuerungen von mehr als 350 kW Feuerungswärmeleistung,
 d.
 Industrie- und Gewerbeanlagen mit einem Schadstoffausstoss über der Mindestgrösse beim Massenstrom (Bagatellgrenze) nach der Luftreinhalte-Verordnung
-(LRV) vom 16. Dezember 19854 und
+(LRV) vom 16. Dezember 19855 und
 e.
 Anlagen, von denen eine Geruchsbelästigung zu erwarten ist.
 2
@@ -157,7 +159,7 @@ Bei allen andern Feuerungsanlagen ist für Messung, Kontrolle und Sanierung die
 Dienststelle Umwelt und Energie zuständig.
 1
 
-4
+5
 
 SR 814.318.142.1. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
@@ -262,7 +264,7 @@ Die beteiligten Betriebe reichen der Dienststelle Umwelt und Energie jährlich g
 
 Lenkungsabgaben
 Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenössischen Verordnung über die Lenkungsabgabe auf flüchtigen organischen Verbindungen
-(VOCV) vom 12. November 19975.
+(VOCV) vom 12. November 19976.
 1
 
 § 17a *
@@ -276,7 +278,7 @@ Lagen bis 1200 m ü. M. vom 1. November bis 31. März nicht gestattet.
 
 In höheren Lagen sowie in der restlichen Zeit gelten die Bestimmungen des Bundesrechts.
 
-5
+6
 
 SR 814.018
 
@@ -284,16 +286,16 @@ SR 814.018
 
 Nr. 701
 
-4 Lärmschutz
+4 Lärm- und Strahlenschutz *
 § 18
 
 Publikumsveranstaltungen mit Schall und Laser
-Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenössischen Verordnung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen vom 24. Januar 19966.
+Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenössischen Verordnung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen vom 24. Januar 19967.
 1
 
 2
 
-Es kann für Lärmmessungen und andere Kontrollen die Luzerner Polizei7 beiziehen.
+Es kann für Lärmmessungen und andere Kontrollen die Luzerner Polizei8 beiziehen.
 
 § 19 *
 
@@ -311,6 +313,36 @@ Lärmsanierung der Eisenbahnen
 Die Dienststelle Umwelt und Energie vollzieht die Schallschutzmassnahmen an bestehenden Gebäuden im Rahmen der Lärmsanierung der Eisenbahnen. *
 1
 
+§ 19b * Solarien
+1
+
+Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz ist zuständig für
+Kontrollen betreffend den Schutz vor Gefährdungen durch nichtionisierende Strahlung
+bei der Verwendung von Solarien gemäss Artikel 1 der Verordnung zum Bundesgesetz
+über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall (VNISSG) vom 27. Februar 20199.
+2
+
+Wer ein Solarium betreibt, hat dies der Dienststelle Lebensmittelkontrolle und Verbraucherschutz zu melden.
+3
+
+Gegen Verfügungen der Dienststelle Lebensmittelkontrolle und Verbraucherschutz
+kann innerhalb von zehn Tagen schriftlich und begründet Einsprache erhoben werden.
+Der Einsprache kann die aufschiebende Wirkung entzogen werden.
+
+7
+8
+
+9
+
+SR 814.49
+Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde
+in den §§ 18, 39 und 45 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+SR 814.711
+
+Nr. 701
+
+7
+
 5 Abfallbewirtschaftung
 5.1 Allgemeine Bestimmungen
 § 20
@@ -327,38 +359,28 @@ Departementen, Dienststellen, Verbänden sowie den Betreibern grosser Abfallanla
 die Möglichkeit, sich zu äussern.
 3
 
-6
-7
-
 Es legt dem Regierungsrat die Abfallplanung zum Beschluss vor.
-
-SR 814.49
-Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde
-in den §§ 18, 39 und 45 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-
-Nr. 701
 
 § 21 *
 
-7
 Getränkeverpackungen
 
-Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz8 vollzieht die Bestimmungen nach der eidgenössischen Verordnung über Getränkeverpackungen vom 5. Juli
-20009.
+Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz10 vollzieht die Bestimmungen nach der eidgenössischen Verordnung über Getränkeverpackungen vom 5. Juli
+200011.
 1
 
 § 22
 
 Elektrische und elektronische Geräte
 Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenössischen Verordnung über die Rückgabe, die Rücknahme und die Entsorgung elektrischer
-und elektronischer Geräte vom 14. Januar 199810.
+und elektronischer Geräte vom 14. Januar 199812.
 1
 
 § 23 *
 
 Projektbewilligungsverfahren für Deponien und Abfallanlagen
 Die Vorschriften in den §§ 188 und 191–195 des Planungs- und Baugesetzes vom
-7. März 198911 zum Baubewilligungsverfahren finden auf Projektbewilligungsverfahren
+7. März 198913 zum Baubewilligungsverfahren finden auf Projektbewilligungsverfahren
 für Deponien und Abfallanlagen sinngemäss Anwendung.
 1
 
@@ -371,10 +393,26 @@ Das Projektbewilligungsgesuch ist auch im Kantonsblatt öffentlich bekannt zu ma
 Nach Ablauf der Einsprachefrist gibt die Gemeinde zum Projekt und zu allfälligen Einsprachen ihre Stellungnahme ab, soweit der Regierungsrat für die Bewilligung zuständig
 ist.
 
+10
+
+11
+12
+13
+
+Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in
+den §§ 21, 25, 35, 38 und 41a die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
+SR 814.621
+SR 814.620
+SRL Nr. 735
+
+8
+
+Nr. 701
+
 § 24
 
 Deponienachsorge
-Als Deponienachsorge gilt gemäss Artikel 32b des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz, USG) vom 7. Oktober 198312 der Abschluss, die Nachsorge und die Sanierung der Deponie.
+Als Deponienachsorge gilt gemäss Artikel 32b des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz, USG) vom 7. Oktober 198314 der Abschluss, die Nachsorge und die Sanierung der Deponie.
 1
 
 5.2 Sonderabfälle
@@ -383,25 +421,6 @@ Als Deponienachsorge gilt gemäss Artikel 32b des Bundesgesetzes über den Umwel
 
 Die Dienststelle Umwelt und Energie vollzieht die Vorschriften über den Verkehr mit
 Sonderabfällen.
-
-8
-
-9
-10
-11
-12
-
-Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in
-den §§ 21, 25, 35, 38 und 41a die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
-SR 814.621
-SR 814.620
-SRL Nr. 735
-SR 814.01. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-8
-
-Nr. 701
-
 2
 
 Es entsorgt insbesondere
@@ -424,7 +443,17 @@ Ausgediente Strassenfahrzeuge, Baumaschinen und dergleichen sowie Bestandteile d
 2
 
 Bei Sammelplätzen sind die Bestimmungen der technischen Verordnung über Abfälle
-(TVA) vom 10. Dezember 199013 sinngemäss anzuwenden.
+(TVA) vom 10. Dezember 199015 sinngemäss anzuwenden.
+
+14
+15
+
+SR 814.01. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SR 814.600
+
+Nr. 701
+
+9
 
 § 27
 
@@ -443,14 +472,6 @@ Die bautechnische Ausführung der Verkehrswege und des Betriebsareals ist den ö
 4
 
 Die zur weiteren Verwendung vorgesehenen Karosserien und Bestandteile sind in einem Gebäude zu lagern.
-
-13
-
-SR 814.600
-
-Nr. 701
-
-9
 
 § 28
 
@@ -489,6 +510,10 @@ Die Dienststelle Umwelt und Energie ordnet die Untersuchungen an und entscheidet
 über den Sanierungsbedarf.
 1
 
+10
+
+Nr. 701
+
 § 31
 1
 2
@@ -509,10 +534,6 @@ den Kosten für Untersuchung, Überwachung und Sanierung gemäss Artikel 32dbis 
 
 Beiträge an die Sanierungskosten
 Über die Beiträge an die Sanierungskosten entscheidet der Regierungsrat.
-
-10
-
-Nr. 701
 
 2
 
@@ -541,11 +562,21 @@ Gemeinden als Verursacherinnen zu tragen haben, beträgt pro abgabepflichtige Pe
 2
 
 Abgabepflichtig sind die unbeschränkt steuerpflichtigen natürlichen und juristischen
-Personen. Als abgabepflichtige natürliche Personen gelten Personen, die eine Personalsteuer nach § 230 des Steuergesetzes (StG) vom 22. November 199914 zu entrichten haben. Bei Ehegatten und eingetragenen Partnern ist die Sonderabgabe von beiden Partnern zu entrichten. Von der Abgabepflicht ausgenommen sind: *
+Personen. Als abgabepflichtige natürliche Personen gelten Personen, die eine Personalsteuer nach § 230 des Steuergesetzes (StG) vom 22. November 199916 zu entrichten haben. Bei Ehegatten und eingetragenen Partnern ist die Sonderabgabe von beiden Partnern zu entrichten. Von der Abgabepflicht ausgenommen sind: *
 a. * quellensteuerpflichtige Personen nach den §§ 101 ff. StG,
 b. * Vereine, Stiftungen und die übrigen juristischen Personen nach § 63 Absatz 1b
 StG.
+
+16
+
+SRL Nr. 620
+
+Nr. 701
+
+11
+
 3
+
 Die Dienststelle Finanzen stellt den Gemeinden jeweils zu Beginn eines Jahres 11
 Franken pro abgabepflichtige Person in ihrer Gemeinde gemäss dem von der Dienststelle Steuern gemeldeten Registerbestand per Ende des Vorjahres in Rechnung und leitet
 die Einnahmen auf ein dafür eingerichtetes Konto weiter, das vom Kanton treuhänderisch verwaltet wird. 1 Franken der Sonderabgabe gemäss Absatz 1 verbleibt den
@@ -559,14 +590,6 @@ dafür reservierten Mittel gestützt auf einen Kostentragungsentscheid der zust�
 Stelle des Kantons. Sofern nicht genügend reservierte Mittel für die Rückerstattung an
 die Gemeinde vorhanden sind, erfolgt später eine Nachzahlung des noch offenen Betrags. *
 
-14
-
-SRL Nr. 620
-
-Nr. 701
-
-11
-
 6 Bodenschutz
 § 33
 
@@ -575,7 +598,7 @@ Die Dienststelle Umwelt und Energie vollzieht die Massnahmen gemäss Artikel 33 
 Umweltschutzgesetzes, soweit keine anderen Zuständigkeiten festgelegt sind.
 1
 
-Das Bau-, Umwelt- und Wirtschaftsdepartement15 entscheidet über weiter gehende
+Das Bau-, Umwelt- und Wirtschaftsdepartement17 entscheidet über weiter gehende
 Massnahmen, Nutzungseinschränkungen und Sanierungen nach Artikel 34 des Umweltschutzgesetzes.
 2
 
@@ -594,12 +617,22 @@ Gewachsener Boden kann auf geeigneten Standorten zwischengelagert werden.
 
 Die Dienststelle Umwelt und Energie berät Interessierte bei der Einrichtung von Bodenbörsen.
 
+17
+
+Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
+(G 2003 89), wurde in den §§ 33, 36 und 41 die Bezeichnung «Bau- und Verkehrsdepartement»
+durch «Bau-, Umwelt- und Wirtschaftsdepartement» ersetzt.
+
+12
+
+Nr. 701
+
 7 Umweltgefährdende Stoffe
 § 35
 
 Zuständigkeit der Dienststelle Lebensmittelkontrolle und Verbraucherschutz
 Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz vollzieht die Bestimmungen nach der Verordnung zur Reduktion von Risiken beim Umgang mit bestimmten
-besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung) vom 18. Mai 200516. *
+besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung) vom 18. Mai 200518. *
 1
 
 2
@@ -617,19 +650,6 @@ Besondere Zuständigkeiten
 Das Bau-, Umwelt- und Wirtschaftsdepartement nimmt die Aufgaben im Zusammenhang mit der Verwendung umweltgefährdender Stoffe (Pflanzenbehandlungsmittel)
 an National- und Kantonsstrassen wahr.
 1
-
-15
-
-16
-
-Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
-(G 2003 89), wurde in den §§ 33, 36 und 41 die Bezeichnung «Bau- und Verkehrsdepartement»
-durch «Bau-, Umwelt- und Wirtschaftsdepartement» ersetzt.
-SR 814.81. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-
-12
-
-Nr. 701
 
 2
 
@@ -654,7 +674,14 @@ Dienststellen fallen und in dieser Verordnung keine anderslautenden Bestimmungen
 
 2
 
+18
+
 Sie unterhält einen Pikettdienst für ABC-Ereignisse. *
+SR 814.81. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+
+Nr. 701
+
+13
 
 § 38
 
@@ -679,10 +706,6 @@ Aufgebot und Koordination der Dienste für den Katastrophenschutz
 Die Einsatzzentrale bietet die Dienste gemäss den Alarmplänen auf, die Einsatzleitzentrale ergreift die nötigen Sofortmassnahmen und koordiniert den Einsatz.
 1
 
-Nr. 701
-
-13
-
 § 41
 
 Alarmierung und Information der Bevölkerung
@@ -696,7 +719,7 @@ Gefahrengutbeauftragtenverordnung
 Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz vollzieht im Bereich der
 Strasse die Verordnung über Gefahrengutbeauftragte für die Beförderung gefährlicher
 Güter auf Strasse, Schiene und Gewässern (Gefahrengutbeauftragtenverordnung) vom
-15. Juni 200117.
+15. Juni 200119.
 1
 
 8.2 ABC-Wehren (Strahlen-, Bio-, Chemie- und Ölwehr) *
@@ -714,9 +737,16 @@ Chemiewehrstützpunkt (B,C) führt die Feuerwehr Emmen und einen Ölwehrstützpu
 Emmen, Hochdorf, Sursee, Wolhusen, Willisau, Schüpfheim.
 3
 
-Das kantonale Feuerwehrinspektorat teilt den Feuerwehren die Einsatzgebiete zu.
+19
 
-Das Justiz- und Sicherheitsdepartement18 kann mit ausserkantonalen Stützpunkten Absprachen über Gebietszuteilungen treffen. *
+Das kantonale Feuerwehrinspektorat teilt den Feuerwehren die Einsatzgebiete zu.
+SR 741.622
+
+14
+
+Nr. 701
+
+Das Justiz- und Sicherheitsdepartement20 kann mit ausserkantonalen Stützpunkten Absprachen über Gebietszuteilungen treffen. *
 4
 
 § 43
@@ -732,19 +762,7 @@ unterstellt. *
 Ihre Aufgaben werden in einem Pflichtenheft festgelegt, das vom Justiz- und Sicherheitsdepartement genehmigt werden muss. *
 3
 
-17
-18
-
 Der Regierungsrat legt die Entschädigung im Einzelfall fest.
-
-SR 741.622
-Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
-(G 2003 89), wurde in den §§ 42–44 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und
-Sicherheitsdepartement» ersetzt.
-
-14
-
-Nr. 701
 
 § 44
 
@@ -784,6 +802,15 @@ Die Rechnung für die Stützpunkte führt die Dienststelle Umwelt und Energie.
 
 Die Dienststelle Umwelt und Energie kann die Aufgaben gemäss den Absätzen 2 und 3
 im Rahmen einer Leistungsvereinbarung an das kantonale Feuerwehrinspektorat delegieren. *
+20
+
+Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
+(G 2003 89), wurde in den §§ 42–44 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und
+Sicherheitsdepartement» ersetzt.
+
+Nr. 701
+
+15
 
 9 Umweltverträglichkeitsprüfung
 § 47
@@ -804,10 +831,6 @@ Verfahrensvorschriften
 Projekte, die der Umweltverträglichkeitsprüfung unterliegen, müssen gemäss den Bestimmungen des massgeblichen Verfahrens öffentlich aufgelegt werden.
 1
 
-Nr. 701
-
-15
-
 2
 
 Die Umweltschutzfachstelle nimmt zu Voruntersuchung und Pflichtenheft innert einem
@@ -825,7 +848,7 @@ Regel innert einem Monat. *
 Bei Anfragen und ähnlichen Eingaben sind 90 Prozent der Fälle im Jahr innert 10
 Arbeitstagen zu erledigen. Bei Gesuchen sind 90 Prozent der Fälle im Jahr innert 30
 Arbeitstagen mit Entscheid zu erledigen.
-Bei Baubewilligungsverfahren gelten die in § 68 der Planungs- und Bauverordnung19
+Bei Baubewilligungsverfahren gelten die in § 68 der Planungs- und Bauverordnung21
 genannten Fristen.
 2
 
@@ -837,12 +860,20 @@ Sistierungen nicht mitzurechnen.
 
 Werden die in Absatz 1 vorgegebenen Erreichungsgrade unterschritten, sind organisatorische Massnahmen vorzusehen.
 
+21
+
+SRL Nr. 736
+
+16
+
+Nr. 701
+
 11 Übergangs- und Schlussbestimmungen
 § 50
 
 Übergangsbestimmung
 Die Rückstellungen gemäss § 60 der Umweltschutzverordnung vom 29. September
-198920 werden von der Dienststelle Umwelt und Energie verwaltet und zur Anschaffung
+198922 werden von der Dienststelle Umwelt und Energie verwaltet und zur Anschaffung
 von Ausrüstungen für die Ölwehr weiterverwendet.
 1
 
@@ -853,30 +884,22 @@ Ausrüstungsgegenstände der ehemaligen Ölwehrstützpunkte werden auf die verbl
 § 51
 1
 
-19
-20
-21
-
-Aufhebung eines Erlasses
-
-Die Umweltschutzverordnung vom 29. September 198921 wird aufgehoben.
-SRL Nr. 736
-K 1989 1865 und G 1990 1 (SRL Nr. 701)
-K 1989 1865 und G 1990 1 (SRL Nr. 701)
-
-16
-
-Nr. 701
-
 § 52
 1
 
 22
+23
+24
 
+Aufhebung eines Erlasses
+
+Die Umweltschutzverordnung vom 29. September 198923 wird aufgehoben.
 Inkrafttreten
 
-Die Verordnung tritt am 1. Januar 1999 in Kraft22. Sie ist zu veröffentlichen.
+Die Verordnung tritt am 1. Januar 1999 in Kraft24. Sie ist zu veröffentlichen.
 
+K 1989 1865 und G 1990 1 (SRL Nr. 701)
+K 1989 1865 und G 1990 1 (SRL Nr. 701)
 Vom Bund genehmigt am 24. Februar 1999.
 
 Nr. 701
@@ -886,16 +909,19 @@ Nr. 701
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Ingress
 § 6 Abs. 1
 § 9 Abs. 1
 § 10 Abs. 4
 § 11 Abs. 3
 § 17a
+Titel 4
 § 19
 § 19
 § 19 Abs. 1
 § 19a
 § 19a Abs. 1
+§ 19b
 § 21
 § 23
 § 25 Abs. 3
@@ -935,16 +961,19 @@ Anhang 1
 
 Beschlussdatum
 15.12.1998
+15.10.2024
 11.12.2007
 08.09.2006
 11.12.2007
 23.03.2004
 03.02.2009
+15.10.2024
 30.11.2007
 17.11.2009
 26.09.2017
 17.11.2009
 26.09.2017
+15.10.2024
 23.03.2004
 23.03.2004
 29.01.2016
@@ -984,16 +1013,19 @@ Beschlussdatum
 
 Inkrafttreten
 01.01.1999
+01.01.2025
 01.01.2008
 01.01.2007
 01.01.2008
 01.04.2004
 01.03.2009
+01.01.2025
 01.01.2008
 01.12.2009
 01.01.2018
 01.12.2009
 01.01.2018
+01.01.2025
 01.04.2004
 01.04.2004
 01.03.2016
@@ -1037,12 +1069,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
 geändert
 Titel geändert
 geändert
 eingefügt
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1082,16 +1117,19 @@ Inhalt geändert
 
 Fundstelle G
 G 1998 553
+G 2024-062
 G 2007 445
 G 2006 242
 G 2007 445
 G 2004 166
 G 2009 42
+G 2024-062
 G 2007 411
 G 2009 380
 G 2017-097
 G 2009 380
 G 2017-097
+G 2024-062
 G 2004 166
 G 2004 166
 G 2016 3
@@ -1182,6 +1220,9 @@ Beschlussdatum
 09.01.2018
 20.11.2018
 15.10.2019
+15.10.2024
+15.10.2024
+15.10.2024
 
 Inkrafttreten
 01.01.1999
@@ -1231,6 +1272,9 @@ Inkrafttreten
 01.02.2018
 01.01.2019
 01.01.2020
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 Erlass
@@ -1280,6 +1324,9 @@ Titel 8.2
 § 46 Abs. 4
 § 38 Abs. 2
 Anhang 1
+Ingress
+Titel 4
+§ 19b
 
 Änderung
 Erstfassung
@@ -1329,6 +1376,9 @@ geändert
 eingefügt
 geändert
 Inhalt geändert
+geändert
+geändert
+eingefügt
 
 Fundstelle G
 G 1998 553
@@ -1378,6 +1428,9 @@ G 2018-006
 G 2018-006
 G 2018-077
 G 2019-044
+G 2024-062
+G 2024-062
+G 2024-062
 
 Anhang 1
 (Stand 01.01.2020)
