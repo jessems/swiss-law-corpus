@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.110"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.110/versions/5291/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.110/versions/6576/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3437"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Personalgesetz \*
 
 (VPG)
 
-Vom 27. Juni 2000 (Stand 1. Juli 2021)
+Vom 27. Juni 2000 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Basel Stadt,
 
@@ -123,6 +123,20 @@ erlässt folgende Verordnung:
 <sup>3</sup> Die Reinigung und Instandhaltung der Arbeitskleidung erfolgt grundsätzlich durch die Mitarbeitenden.
 
 <sup>4</sup> Die Dienststellen können für ihre Bereiche ergänzende Regelungen erlassen. Diese unterliegen der Genehmigung durch die Departementsvorsteherin oder den Departementsvorsteher.
+
+###### § 8b<sup>bis</sup> \* Umkleidezeit, Anrechnung von Arbeitszeit
+
+<sup>1</sup> Ist von der Anstellungsbehörde die Umkleidung am Arbeitsort angeordnet, gilt diese Umkleidezeit als Arbeitszeit. Die Anordnung erfolgt aus betrieblichen Gründen oder zum Schutz der Persönlichkeit der Mitarbeitenden.
+
+<sup>2</sup> Die Anstellungsbehörde kann angemessene Zeitpauschalen festsetzen.
+
+<sup>3</sup> Die Departementsvorsteherin oder der Departementsvorsteher genehmigt die Anordnung und die Zeitpauschalen.
+
+###### § 8b<sup>ter</sup> \* Umkleidezeit, Geldpauschale
+
+<sup>1</sup> Die Anstellungsbehörde kann aus sachlichen Gründen anstelle der Anrechnung von Arbeitszeit gemäss § 8b<sup>bis</sup> Abs. 1 für von ihr bezeichnete Funktionen eine Geldpauschale auszahlen, die von der Departementsvorsteherin oder dem Departementsvorsteher zu genehmigen ist. Sie beträgt Fr. 80 und wird zwölf Mal jährlich mit dem Lohn ausbezahlt.
+
+<sup>2</sup> Die Geldpauschale kann dem Beschäftigungsgrad entsprechend und bei unbezahlten Abwesenheiten reduziert werden.
 
 ###### § 8c \* Kostenvorschuss für Anwaltskosten
 
@@ -315,6 +329,8 @@ KB 08.07.2000
 | 30.03.2021 | 01.04.2021 | Titel E<sup>bis</sup>. | eingefügt | KB 03.04.2021 |
 | 30.03.2021 | 01.04.2021 | § 15a | eingefügt | KB 03.04.2021 |
 | 30.03.2021 | 01.04.2021 | § 21 Abs. 1 | geändert | KB 03.04.2021 |
+| 25.02.2025 | 01.01.2025 | § 8b<sup>bis</sup> | eingefügt | KB 01.03.2025 |
+| 25.02.2025 | 01.01.2025 | § 8b<sup>ter</sup> | eingefügt | KB 01.03.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -335,6 +351,8 @@ KB 08.07.2000
 | Titel C<sup>bis</sup> | 24.11.2020 | 01.07.2021 | eingefügt | KB 28.11.2020 |
 | § 8a | 24.11.2020 | 01.07.2021 | eingefügt | KB 28.11.2020 |
 | § 8b | 30.03.2021 | 01.04.2021 | eingefügt | KB 03.04.2021 |
+| § 8b<sup>bis</sup> | 25.02.2025 | 01.01.2025 | eingefügt | KB 01.03.2025 |
+| § 8b<sup>ter</sup> | 25.02.2025 | 01.01.2025 | eingefügt | KB 01.03.2025 |
 | § 8c | 30.03.2021 | 01.04.2021 | eingefügt | KB 03.04.2021 |
 | § 9 | 11.12.2007 | 16.12.2007 | totalrevidiert | - |
 | § 13 Abs. 5 | 11.12.2007 | 16.12.2007 | eingefügt | - |
