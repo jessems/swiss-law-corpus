@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.0.16"
 title: "Verordnung über die Gebühren des Amts für Wald und Natur"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/214546/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250141/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6635"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 721.0.16
 Ordonnance fixant les émoluments du Service des forêts et
 de la nature
-du 31.01.2022 (version entrée en vigueur le 01.02.2022)
+du 31.01.2022 (version entrée en vigueur le 01.01.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 9 février 1924 concernant le tarif des émoluments de chancellerie;
@@ -52,7 +52,10 @@ h) les autorisations et décisions en application des dispositions fédérales
 ou cantonales en matière de faune terrestre et chasse;
 i)
 les travaux dans le cadre du rétablissement de l'état conforme au droit
-au sens de la loi sur la protection de la nature et du paysage.
+au sens de la loi sur la protection de la nature et du paysage;
+j)
+les interventions à la suite d'une pollution des eaux;
+k) les autres prestations fournies principalement dans l'intérêt des particuliers.
 2
 Les prestations effectuées lors d'une demande de renseignements sont
 exemptées de tout émolument. Pour les dossiers faisant l'objet d'une demande
@@ -65,7 +68,8 @@ Les émoluments administratifs perçus se composent:
 a) d'un émolument de base;
 b) des frais de personnel selon un coût horaire moyen;
 c) des frais d'inspection des lieux;
-d) des frais d'établissement de documents particuliers.
+d) des frais d'établissement de documents particuliers;
+e) des frais de matériel.
 Art. 3
 Emolument de base – Composition
 1
@@ -80,8 +84,14 @@ d'exploiter, de planification ou pour une dérogation à
 la distance
 b) pour une manifestation
 
+2
+
 Fr. 150
 Fr. 80
+
+Service des forêts et de la nature, émoluments – O
+
+721.0.16
 
 Art. 5
 Emolument de base – Décisions et autorisations
@@ -92,21 +102,11 @@ a) décision de défrichement
 Fr. 100-500
 b) décision de constat de nature forestière
 Fr. 250
-2
-
-Service des forêts et de la nature, émoluments – O
-
-721.0.16
-
-c)
-d)
-e)
-
-autorisation d'exploitation préjudiciable
+c) autorisation d'exploitation préjudiciable
 Fr. 100
-décision pour construction LAF
+d) décision pour construction LAF
 Fr. 100
-approbation de plans d'aménagement de forêts publiques ou privées
+e) approbation de plans d'aménagement de forêts publiques ou privées
 Fr. 100-200
 2
 L'émolument de base pour les décisions et les autorisations en matière de
@@ -148,17 +148,26 @@ Frais de personnel
 Les frais de personnel sont calculés selon le temps de travail effectif pour
 toutes les prestations non couvertes par l'émolument de base.
 2
-Le coût horaire est fixé à 80 francs.
-3
-Les frais d'inspection des lieux sont fixés à 100 francs par collaborateur ou
-collaboratrice et par visite.
-
+Le coût horaire est fixé à 85 francs.
 3
 
 Service des forêts et de la nature, émoluments – O
 
 721.0.16
 
+Les frais d'inspection des lieux sont fixés à 150 francs par collaborateur ou
+collaboratrice et par visite.
+3
+
+Art. 7a
+Frais de matériel
+1
+Le matériel utilisé par le SFN est facturé au prix coutant, sous réserve du
+forfait prévu à l'alinéa 2 ci-après.
+2
+Pour le matériel utilisé par le SFN lors des tirs de gestion, il est perçu:
+a) flèche pour fusil hypodermique, par tir réussi
+Fr. 80
 Art. 8
 Débours
 1
@@ -194,38 +203,98 @@ Adoption
 Elément touché
 
 31.01.2022
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
 
 Acte
+Art. 1 al. 1, j)
+Art. 1 al. 1, k)
+Art. 2 al. 1, e)
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 7a
 
 Type de
 modification
 acte de base
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
 
 Entrée en
 vigueur
 01.02.2022
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.02.2022
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Source (ROF depuis 2002)
 
 2022_007
+2024_104
+2024_104
+2024_104
+2024_104
+2024_104
+2024_104
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 1 al. 1, j)
+Art. 1 al. 1, k)
+Art. 2 al. 1, e)
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 7a
 
 Type de
 modification
 acte de base
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
 
 Adoption
 31.01.2022
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
 
 5
 
 2022_007
+2024_104
+2024_104
+2024_104
+2024_104
+2024_104
+2024_104

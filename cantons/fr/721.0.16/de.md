@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.0.16"
 title: "Verordnung über die Gebühren des Amts für Wald und Natur"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/214546/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6635"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 721.0.16
 Verordnung über die Gebühren des Amts für Wald und
 Natur
-vom 31.01.2022 (Fassung in Kraft getreten am 01.02.2022)
+vom 31.01.2022 (Fassung in Kraft getreten am 01.01.2025)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 9. Februar 1924 betreffend den Tarif der Kanzleigebühren;
@@ -52,7 +52,10 @@ die Bewilligungen und Entscheide bei der Anwendung der eidgenössischen und kant
 h) die Bewilligungen und Entscheide bei der Anwendung der eidgenössischen und kantonalen Bestimmungen im Bereich der terrestrischen Fauna und der Jagd;
 i)
 die Arbeiten im Rahmen einer Wiederherstellung des rechtmässigen
-Zustands im Sinne des Gesetzes über den Natur- und Landschaftsschutz.
+Zustands im Sinne des Gesetzes über den Natur- und Landschaftsschutz;
+j)
+die Interventionen aufgrund einer Gewässerverschmutzung;
+k) die übrigen Dienstleistungen, die hauptsächlich im Interesse von Privatpersonen erbracht werden.
 2
 Für Leistungen infolge eines Auskunftsbegehrens wird keine Gebühr erhoben. Bei Dossiers mit einem Vorgesuch oder einer Vorprüfung wird die
 Grundgebühr lediglich einmal, bei der Schlussprüfung, erhoben. Personalkosten und andere Kosten werden zusammengerechnet.
@@ -63,7 +66,8 @@ Die Verwaltungsgebühren setzen sich zusammen aus:
 a) einer Grundgebühr;
 b) den Personalkosten gemäss einem durchschnittlichen Stundentarif;
 c) den Kosten für Ortsbesichtigungen;
-d) den Kosten für die Ausarbeitung besonderer Dokumente.
+d) den Kosten für die Ausarbeitung besonderer Dokumente;
+e) den Materialkosten.
 Art. 3
 Grundgebühr – Zusammensetzung
 1
@@ -75,7 +79,6 @@ Die Grundgebühr für Gutachten wird wie folgt festgelegt:
 a) in einem Baubewilligungsverfahren, Abbruchbewilligungsverfahren, Standortbewilligungsverfahren, Meliorationsverfahren, Abbaubewilligungsverfahren,
 Planungsverfahren oder für eine Ausnahmebewilligung bei Abständen
 b) für eine Veranstaltung
-
 2
 
 Fr. 150
@@ -140,17 +143,25 @@ Personalkosten
 1
 Die Personalkosten werden nach dem tatsächlichen Zeitaufwand für sämtliche Leistungen berechnet, die nicht in der Grundgebühr enthalten sind.
 2
-Der Stundentarif beträgt 80 Franken.
+Der Stundentarif beträgt 85 Franken.
 3
 
 721.0.16
 
 Amt für Wald und Natur, Gebühren – V
 
-Die Kosten einer Ortsbesichtigung betragen 100 Franken pro Mitarbeiter/in
+Die Kosten einer Ortsbesichtigung betragen 150 Franken pro Mitarbeiter/in
 und Ortsbesichtigung.
 3
 
+Art. 7a
+Materialkosten
+1
+Das vom WNA verwendete Material wird zum Selbstkostenpreis in Rechnung gestellt; die Pauschale nach Absatz 2 bleibt vorbehalten.
+2
+Für Material, welches das WNA bei Abschüssen im Rahmen des Wildtiermanagements verwendet, wird Folgendes verrechnet:
+a) Spritzen-Pfeil für Betäubungsgewehr, pro erfolgreichen Schuss
+Fr. 80
 Art. 8
 Auslagen
 1
@@ -180,29 +191,93 @@ Amt für Wald und Natur, Gebühren – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 31.01.2022
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
 
 Berührtes Element
 Erlass
+Art. 1 Abs. 1, j)
+Art. 1 Abs. 1, k)
+Art. 2 Abs. 1, e)
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 7a
 
 Änderungstyp
 Grunderlass
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.02.2022
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+
+Quelle (ASF seit 2002)
 2022_007
+2024_104
+2024_104
+2024_104
+2024_104
+2024_104
+2024_104
+
+Inkrafttreten
+01.02.2022
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+
+Quelle (ASF seit 2002)
+2022_007
+2024_104
+2024_104
+2024_104
+2024_104
+2024_104
+2024_104
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 1 Abs. 1, j)
+Art. 1 Abs. 1, k)
+Art. 2 Abs. 1, e)
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 7a
 
 Änderungstyp
 Grunderlass
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
 
 Beschluss
 31.01.2022
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
 
 5
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.02.2022
-2022_007
