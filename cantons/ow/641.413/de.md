@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.413"
 title: "Ausführungsbestimmungen über den steuerlichen Abzug der Kosten von Liegenschaften des Privatvermögens"
 lang: "de"
-version: "2011-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/641.413/versions/198/show_as_json"
+version: "2025-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.413/versions/1909/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13341"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über den steuerlichen Abzug der Kosten von Liegenschaften des Privatvermögens
 
-vom 03.01.1995 (Stand 01.01.2011)
+vom 03.01.1995 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -49,7 +49,15 @@ beschliesst:
 
 ###### Art. 3 Pauschalabzug
 
-<sup>1</sup> Anstelle der tatsächlichen Kosten und Prämien sowie der den Unterhaltskosten gleichgestellten energiesparenden Investitionen (Art. 6 ff. dieser Ausführungsbestimmungen) kann der Steuerpflichtige einen Pauschalabzug geltend machen (Art. 34 Abs. 4 StG).
+<sup>1</sup> Die steuerpflichtige Person kann anstelle der tatsächlichen Kosten einen Pauschalabzug geltend machen für: \*
+
+- a. \* den Unterhalt;
+- b. \* die Instandstellung von neu erworbenen Liegenschaften;
+- c. \* die Verwaltung durch Dritte;
+- d. \* Investitionen, die dem Energiesparen und dem Umweltschutz dienen;
+- e. \* Rückbaukosten im Hinblick auf den Ersatzneubau;
+- f. \* den Vortrag von Investitions- und Rückbaukosten, wodurch der Vortrag verfällt;
+- g. \* Versicherungsprämien.
 
 <sup>2</sup> Dieser Pauschalabzug beträgt: \*
 
@@ -64,7 +72,7 @@ beschliesst:
 
 <sup>1</sup> Ein Pauschalabzug kommt nicht in Betracht für Liegenschaften, die von Dritten vorwiegend geschäftlich genutzt werden.
 
-# 2. Energiesparende und dem Umweltschutz dienende Investitionen
+# 2. Dem Energiesparen und dem Umweltschutz dienende Investitionen \*
 
 ###### Art. 6 Begriff der Investitionen
 
@@ -74,7 +82,7 @@ beschliesst:
 
 <sup>1</sup> Werden die in Art. 6 dieser Ausführungsbestimmungen erwähnten Massnahmen durch öffentliche Gemeinwesen subventioniert, so kann der Abzug nur auf dem Teil geltend gemacht werden, der vom Steuerpflichtigen selbst zu tragen ist.
 
-###### Art. 8 Festlegung der Investitionen im einzelnen
+###### Art. 8 Massnahmen im Einzelnen \*
 
 <sup>1</sup> Massnahmen zur rationellen Energieverwendung und zur Nutzung erneuerbarer Energien sind insbesondere:
 
@@ -83,12 +91,38 @@ beschliesst:
   -  Ersatz von Fenstern durch energetisch bessere Fenster als vorbestehend,
   -  Anbringen von Fugendichtungen,
   -  Einrichten von unbeheizten Windfängen,
-  -  Ersatz von Jalousieläden, Rollläden;
+  -  Austausch durch energetisch bessere Jalousieläden, Rollläden;
 - b. Massnahmen zur rationellen Energienutzung bei haustechnischen Anlagen, wie zum Beispiel:
   -  Ersatz des Wärmeerzeugers,
-  -  Ersatz von Wassererwärmern, ausgenommen der Ersatz von Durchlauferhitzern durch zentrale Wassererwärmer,
+  -  Ersatz von Wassererwärmern,
   -  Anschluss an eine Fernwärmeversorgung,
   -  Einbau von Wärmepumpen, Wärme-Kraft-Kopplungsanlagen und Anlagen zur Nutzung erneuerbarer Energien. Als zu fördernde erneuerbare Energien gelten: Sonnenenergie, Geothermie, mit oder ohne Wärmepumpen nutzbare Umgebungswärme, Windenergie und Biomasse (eingeschlossen Holz oder Biogas).
+
+###### Art. 8a \* Rückbaukosten im Hinblick auf den Ersatzneubau
+
+<sup>1</sup> Als abziehbare Rückbaukosten im Hinblick auf den Ersatzneubau gelten die Kosten der Demontage von Installationen, des Abbruchs des vorbestehenden Gebäudes sowie des Abtransports und der Entsorgung des Bauabfalls.
+
+<sup>2</sup> Nicht abziehbar sind insbesondere die Kosten von Altlastensanierungen des Bodens und von Geländeverschiebungen, Rodungen, Planierungsarbeiten sowie Aushubarbeiten im Hinblick auf den Ersatzneubau.
+
+<sup>3</sup> Die steuerpflichtige Person hat der zuständigen Steuerbehörde die abziehbaren Kosten, gegliedert nach Demontage-, Abbruch-, Abtransport- und Entsorgungskosten, in einer separaten Abrechnung auszuweisen.
+
+<sup>4</sup> Rückbaukosten sind nur insoweit abziehbar, als der Ersatzneubau durch dieselbe steuerpflichtige Person vorgenommen wird.
+
+###### Art. 8b \* Ersatzneubau
+
+<sup>1</sup> Als Ersatzneubau gilt ein Bau, der nach Abschluss des Rückbaus eines Wohngebäudes oder eines gemischt genutzten Gebäudes innert angemessener Frist auf dem gleichen Grundstück errichtet wird und eine gleichartige Nutzung aufweist.
+
+###### Art. 8c \* Auf die beiden nachfolgenden Steuerperioden übertragbare Kosten
+
+<sup>1</sup> Können die dem Energiesparen und dem Umweltschutz dienenden Investitionskosten oder die Rückbaukosten im Hinblick auf den Ersatzneubau im Jahr der angefallenen Aufwendungen nicht vollständig steuerlich berücksichtigt werden, so können die verbleibenden Kosten auf die folgende Steuerperiode übertragen werden.
+
+<sup>2</sup> Können die übertragenen Kosten auch in dieser Steuerperiode nicht vollständig steuerlich berücksichtigt werden, so können die verbleibenden Kosten auf die folgende Steuerperiode übertragen werden.
+
+<sup>3</sup> Der Übertrag erfolgt, sofern das Reineinkommen negativ ist.
+
+<sup>4</sup> Werden Kosten auf eine folgende Steuerperiode übertragen, so kann auch in dieser Steuerperiode kein Pauschalabzug geltend gemacht werden.
+
+<sup>5</sup> Erfolgt nach Vornahme des Ersatzneubaus ein Wohnsitzwechsel innerhalb der Schweiz oder eine Eigentumsübertragung der Liegenschaft, so behält die steuerpflichtige Person das Recht, die verbleibenden übertragbaren Kosten abzuziehen. Dies gilt auch bei Wegzug ins Ausland, wenn die Liegenschaft im Eigentum der steuerpflichtigen Person verbleibt.
 
 ###### Art. 9 \* …
 
@@ -106,7 +140,8 @@ geändert durch:
 
 - Nachtrag vom 20. März 2001, in Kraft rückwirkend seit 1. Januar 2001 (OGS 2001, 32),
 - Nachtrag vom 5. Dezember 2006, in Kraft seit 1. Januar 2007 (OGS 2006, 86),
-- Nachtrag vom 18. Oktober 2011, in Kraft rückwirkend ab 1. Januar 2011 (OGS 2011, 55)
+- Nachtrag vom 18. Oktober 2011, in Kraft rückwirkend ab 1. Januar 2011 (OGS 2011, 55),
+- Mantelerlass über die Anpassung von Ausführungsbestimmungen im Steuerbereich vom 26. November 2024, in Kraft seit 1. Januar 2025 (OGS 2024, 38)
 
 OGS 1995, 58
 
@@ -120,6 +155,21 @@ OGS 1995, 58
 | 18.10.2011 | 01.01.2011 | Art. 1 Abs. 1 | geändert | OGS 2011, 55 |
 | 18.10.2011 | 01.01.2011 | Art. 2 Abs. 2, a. | aufgehoben | OGS 2011, 55 |
 | 18.10.2011 | 01.01.2011 | Art. 9 | aufgehoben | OGS 2011, 55 |
+| 26.11.2024 | 01.01.2025 | Art. 3 Abs. 1 | geändert | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 3 Abs. 1, a. | eingefügt | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 3 Abs. 1, b. | eingefügt | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 3 Abs. 1, c. | eingefügt | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 3 Abs. 1, d. | eingefügt | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 3 Abs. 1, e. | eingefügt | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 3 Abs. 1, f. | eingefügt | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 3 Abs. 1, g. | eingefügt | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Titel 2. | geändert | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 8 | Titel geändert | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 8 Abs. 1, a., 5. | geändert | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 8 Abs. 1, b., 2. | geändert | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 8a | eingefügt | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 8b | eingefügt | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 8c | eingefügt | OGS 2024, 38 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -129,7 +179,22 @@ OGS 1995, 58
 | Art. 1 Abs. 1 | 18.10.2011 | 01.01.2011 | geändert | OGS 2011, 55 |
 | Art. 2 Abs. 1, a., 3. | 05.12.2006 | 01.01.2007 | geändert | OGS 2006, 86 |
 | Art. 2 Abs. 2, a. | 18.10.2011 | 01.01.2011 | aufgehoben | OGS 2011, 55 |
+| Art. 3 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | OGS 2024, 38 |
+| Art. 3 Abs. 1, a. | 26.11.2024 | 01.01.2025 | eingefügt | OGS 2024, 38 |
+| Art. 3 Abs. 1, b. | 26.11.2024 | 01.01.2025 | eingefügt | OGS 2024, 38 |
+| Art. 3 Abs. 1, c. | 26.11.2024 | 01.01.2025 | eingefügt | OGS 2024, 38 |
+| Art. 3 Abs. 1, d. | 26.11.2024 | 01.01.2025 | eingefügt | OGS 2024, 38 |
+| Art. 3 Abs. 1, e. | 26.11.2024 | 01.01.2025 | eingefügt | OGS 2024, 38 |
+| Art. 3 Abs. 1, f. | 26.11.2024 | 01.01.2025 | eingefügt | OGS 2024, 38 |
+| Art. 3 Abs. 1, g. | 26.11.2024 | 01.01.2025 | eingefügt | OGS 2024, 38 |
 | Art. 3 Abs. 2 | 20.03.2001 | 01.01.2001 | geändert | OGS 2001, 32 |
+| Titel 2. | 26.11.2024 | 01.01.2025 | geändert | OGS 2024, 38 |
+| Art. 8 | 26.11.2024 | 01.01.2025 | Titel geändert | OGS 2024, 38 |
+| Art. 8 Abs. 1, a., 5. | 26.11.2024 | 01.01.2025 | geändert | OGS 2024, 38 |
+| Art. 8 Abs. 1, b., 2. | 26.11.2024 | 01.01.2025 | geändert | OGS 2024, 38 |
+| Art. 8a | 26.11.2024 | 01.01.2025 | eingefügt | OGS 2024, 38 |
+| Art. 8b | 26.11.2024 | 01.01.2025 | eingefügt | OGS 2024, 38 |
+| Art. 8c | 26.11.2024 | 01.01.2025 | eingefügt | OGS 2024, 38 |
 | Art. 9 | 18.10.2011 | 01.01.2011 | aufgehoben | OGS 2011, 55 |
 
 [^1]: GDB 641.41
