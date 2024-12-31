@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "910.1"
 title: "Gesetz über die Landwirtschaft und die Entwicklung des ländlichen Raumes"
 lang: "de"
-version: "2024-04-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/910.1/versions/3307/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/910.1/versions/3450/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18971"
 format: "lexwork"
 ---
@@ -15,19 +15,19 @@ Gesetz<br>über die Landwirtschaft und die Entwicklung des ländlichen Raumes
 
 (Landwirtschaftsgesetz, kLwG)
 
-vom 08.02.2007 (Stand 01.04.2024)
+vom 08.02.2007 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
 
-eingesehen den Artikel 104 der Schweizerischen Bundesverfassung;
+eingesehen Artikel 104 der Bundesverfassung;
 
-eingesehen den Artikel 178 des Bundesgesetzes über die Landwirtschaft vom 29. April 1998;
+eingesehen Artikel 178 des Bundesgesetzes über die Landwirtschaft vom 29. April 1998 (Landwirtschaftsgesetz, LwG);
 
-gestützt auf die Artikel 702 und 703 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907;
+gestützt auf die Artikel 702 und 703 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB);
 
-eingesehen die Artikel 31 Absatz 1 Buchstabe a und 42 Absatz 1 der Kantonsverfassung;
+eingesehen die Artikel 15 Absatz 1 Buchstabe a, 31 Absatz 1 Buchstabe a und 42 Absatz 1 der Kantonsverfassung;
 
-auf Antrag des Staatsrates,
+auf Antrag des Staatsrates, \*
 
 verordnet:
 
@@ -533,6 +533,20 @@ verordnet:
 
 <sup>3</sup> Nur die Gemeinden, deren bestehende Rebbausektoren nachgeprüft, verfeinert und homologiert wurden, dürfen aus der Bezeichnung Grand Cru Nutzen ziehen.
 
+## 4.6 Modernisierung, Anpassung und Aufwertung des Rebbergs \*
+
+###### Art. 44a \* Grundsatz und Finanzierung
+
+<sup>1</sup> Der Staatsrat führt ein Projekt zur schrittweisen Umsetzung von nützlichen Massnahmen zur Modernisierung, Anpassung und Aufwertung des Walliser Rebbergs durch.
+
+<sup>1<sup>bis</sup></sup> Das Aufweisen einer Bewirtschaftungseinheit von mindestens 3'000 Quadratmetern ist Voraussetzung für den Erhalt der A-fonds-perdu-Hilfen pro Bewirtschaftungseinheit.
+
+<sup>1<sup>ter</sup></sup> Lassen die topografischen und strukturellen Bedingungen die Schaffung von Bewirtschaftungseinheiten mit mindestens 3'000 Quadratmetern objektiv nicht zu, können auf begründeten Antrag des Gesuchstellers für Bewirtschaftungseinheiten unter 3'000 Quadratmetern, aber mit mindestens 1'000 Quadratmetern, ausnahmsweise Massnahmen bewilligt werden.
+
+<sup>1<sup>quater</sup></sup> Der Staatsrat kann auf dem Verordnungsweg weitere Ausnahmen festlegen.
+
+<sup>2</sup> Der Staatsrat legt, auf dem Verordnungsweg, die Einzelheiten und Voraussetzungen für deren Gewährung sowie die besonderen Rechtsnormen fest.
+
 # 5 Aufsicht, Kulturpflege und Schutzperimeter
 
 ###### Art. 45 Schadorganismen \*
@@ -576,6 +590,20 @@ verordnet:
 ###### Art. 50 Anbringen eines Banns
 
 <sup>1</sup> Die Gemeinden können durch einen im Amtsblatt veröffentlichten Entscheid gewisse Teile ihres Gebietes für eine bestimmte Dauer unter Bann stellen.
+
+###### Art. 50a \* Baulinien
+
+<sup>1</sup> Um Nutzungskonflikte zwischen der Bauzone und der für den Reb-, Obst-, Gemüse- oder Ackerbau genutzten Landwirtschaftszone zu begrenzen, werden auf jeder dieser Zonen Baulinien festgelegt, sofern die Bauzone unmittelbar an die landwirtschaftliche Zone angrenzt.
+
+<sup>2</sup> Im Rahmen des Möglichen werden diese Baulinien gleichmässig in jeder der Zonen eingerichtet.
+
+<sup>3</sup> Im Falle besonderer topografischer Bedingungen (starkes Gefälle, Mauer usw.) ist eine Abweichung von diesen Baulinien möglich.
+
+<sup>4</sup> Die Gemeinden übertragen diese Baulinien in jeden neuen Nutzungsplan oder bei der teilweisen oder vollständigen Revision des Nutzungsplans.
+
+<sup>5</sup> Für bestehende Bauten und feste Anlagen innerhalb dieser Baulinien gelten die erworbenen Rechte.
+
+<sup>6</sup> Ein Reglement des Staatsrates legt die Breite dieser Baulinien sowie die Beschränkungen für die Gestaltung und den landwirtschaftlichen Anbau fest.
 
 # 6 Strukturverbesserungen
 
@@ -1149,12 +1177,17 @@ CSW BO/Abl. 10/2007, 26/2007
 | 16.11.2023 | 01.04.2024 | Art. 20e | eingefügt | RO/AGS 2024-048 |
 | 16.11.2023 | 01.04.2024 | Art. 20f | eingefügt | RO/AGS 2024-048 |
 | 16.11.2023 | 01.04.2024 | Art. 20g | eingefügt | RO/AGS 2024-048 |
+| 15.05.2024 | 01.01.2025 | Ingress | geändert | RO/AGS 2025-008 |
+| 15.05.2024 | 01.01.2025 | Titel 4.6 | eingefügt | RO/AGS 2025-008 |
+| 15.05.2024 | 01.01.2025 | Art. 44a | eingefügt | RO/AGS 2025-008 |
+| 15.05.2024 | 01.01.2025 | Art. 50a | eingefügt | RO/AGS 2025-008 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 08.02.2007 | 01.07.2007 | Erstfassung | BO/Abl. 10/2007, 26/2007 |
+| Ingress | 15.05.2024 | 01.01.2025 | geändert | RO/AGS 2025-008 |
 | Titel 3.1 | 16.11.2023 | 01.04.2024 | eingefügt | RO/AGS 2024-048 |
 | Titel 3.2 | 16.11.2023 | 01.04.2024 | eingefügt | RO/AGS 2024-048 |
 | Art. 15 Abs. 5 | 08.06.2017 | 01.11.2017 | geändert | BO/Abl. 26/2017, 43/2017 |
@@ -1169,6 +1202,8 @@ CSW BO/Abl. 10/2007, 26/2007
 | Art. 20g | 16.11.2023 | 01.04.2024 | eingefügt | RO/AGS 2024-048 |
 | Art. 25 Abs. 2 | 08.06.2017 | 01.11.2017 | geändert | BO/Abl. 26/2017, 43/2017 |
 | Art. 31 Abs. 4 | 12.05.2016 | 01.06.2016 | geändert | BO/Abl. 24/2016 |
+| Titel 4.6 | 15.05.2024 | 01.01.2025 | eingefügt | RO/AGS 2025-008 |
+| Art. 44a | 15.05.2024 | 01.01.2025 | eingefügt | RO/AGS 2025-008 |
 | Art. 45 | 08.06.2017 | 01.11.2017 | Titel geändert | BO/Abl. 26/2017, 43/2017 |
 | Art. 45 Abs. 1 | 08.06.2017 | 01.11.2017 | geändert | BO/Abl. 26/2017, 43/2017 |
 | Art. 45 Abs. 2 | 08.06.2017 | 01.11.2017 | eingefügt | BO/Abl. 26/2017, 43/2017 |
@@ -1178,6 +1213,7 @@ CSW BO/Abl. 10/2007, 26/2007
 | Art. 45 Abs. 6 | 08.06.2017 | 01.11.2017 | eingefügt | BO/Abl. 26/2017, 43/2017 |
 | Art. 46 | 08.06.2017 | 01.11.2017 | aufgehoben | BO/Abl. 26/2017, 43/2017 |
 | Art. 48 Abs. 1<sup>bis</sup> | 08.06.2017 | 01.11.2017 | eingefügt | BO/Abl. 26/2017, 43/2017 |
+| Art. 50a | 15.05.2024 | 01.01.2025 | eingefügt | RO/AGS 2025-008 |
 | Art. 55 Abs. 1 | 08.06.2017 | 01.11.2017 | geändert | BO/Abl. 26/2017, 43/2017 |
 | Art. 66 Abs. 1, b) | 08.06.2017 | 01.11.2017 | geändert | BO/Abl. 26/2017, 43/2017 |
 | Art. 72 | 08.06.2017 | 01.11.2017 | Titel geändert | BO/Abl. 26/2017, 43/2017 |
