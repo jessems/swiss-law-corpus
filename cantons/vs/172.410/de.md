@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.410"
 title: "Verordnung über die Besoldung der Angestellten des Staates Wallis"
 lang: "de"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.410/versions/3097/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.410/versions/3418/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32190"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verordnung<br>über die Besoldung der Angestellten des Staates Wallis \*
 
-vom 10.07.1997 (Stand 01.01.2023)
+(VBes)
+
+vom 10.07.1997 (Stand 01.01.2025)
 
 Der Staatsrat des Kantons Wallis
 
@@ -31,7 +33,7 @@ verordnet:
 
 <sup>1</sup> Die vorliegende Verordnung regelt den Bereich der Besoldung der Angestellten der kantonalen Verwaltung, der staatlichen Anstalten und der Gerichte (Verwaltungspersonal). \*
 
-<sup>2</sup> Die besonderen Bestimmungen über die Lehrlinge und die Reisespesen bleiben vorbehalten.
+<sup>2</sup> Die besonderen Bestimmungen über die Lernenden und die Reisespesen bleiben vorbehalten. \*
 
 ###### Art. 2 Gleichstellung von Mann und Frau
 
@@ -90,7 +92,7 @@ verordnet:
 - d) \* die Beurteilung der Leistungen und des Verhaltens sowie der Abweichungen;
 - e) \* die Zufriedenheit des Angestellten.
 
-<sup>4</sup> Bei Versetzungen und Beförderungen ist der Dienstchef zum Zeitpunkt der Beurteilung für dieselbe zuständig. \*
+<sup>4</sup> Bei Versetzungen und Beförderungen ist zum Zeitpunkt der Beurteilung der neue direkte Vorgesetzte für dieselbe zuständig, in Zusammenarbeit mit dem bisherigen direkten Vorgesetzten. \*
 
 <sup>5</sup> Der Angestellte, der gleichzeitig in mehreren Dienststellen arbeitet, wird in jeder Dienststelle beurteilt. Die Beurteilungen werden entsprechend dem jeweiligen Beschäftigungsgrad berücksichtigt. \*
 
@@ -262,11 +264,13 @@ verordnet:
 
 ###### Art. 25 Besoldung bei Mutterschaft
 
-<sup>1</sup> Wird die Arbeit innerhalb von sechs Monaten nach der Niederkunft nicht wieder aufgenommen wird, besteht ein Besoldungsanspruch während acht Wochen.
+<sup>1</sup> Bei Auflösung des Dienstverhältnisses während des Zeitraums, in dem eine Besoldung bei Mutterschaft entrichtet wird, beträgt der Besoldungsanspruch acht Wochen. \*
 
-<sup>1<sup>bis</sup></sup> Bei Verlängerung der Mutterschaftsentschädigung gemäss Artikel 16c Absatz 3 EOG, wird der Lohn gestützt auf Artikel 6 Absatz 2 kGPers und Artikel 329f Absatz 2 OR während maximal 42 Tagen zu 100 Prozent weiterbezahlt. \*
+<sup>1<sup>bis</sup></sup> Bei einem längeren Spitalaufenthalt des Neugeborenen wird die Besoldung entsprechend der in Artikel 16c Absatz 3 EOG vorgesehenen Dauer verlängert, sofern die Voraussetzungen erfüllt sind. \*
 
-<sup>2</sup> Endet das Arbeitsverhältnis vor sechs Monaten nach der Niederkunft, wird der Besoldungsanspruch prorata temporis gekürzt.
+<sup>2</sup> Wird das Dienstverhältnis zwischen dem Ende der Besoldung bei Mutterschaft und den sechs Monaten nach der Niederkunft aufgelöst, wird der Besoldungsanspruch prorata temporis gekürzt. \*
+
+<sup>2<sup>bis</sup></sup> Hat die Angestellte eine höhere Besoldung bei Mutterschaft erhalten, als ihr nach vorliegendem Artikel zusteht, so muss sie den Überschuss zurückerstatten, wobei ihr eine allfällige Mutterschaftsentschädigung verbleibt. \*
 
 <sup>3</sup> … \*
 
@@ -274,9 +278,11 @@ verordnet:
 
 <sup>5</sup> Die Besoldung bei Mutterschaft wird nicht ausgerichtet, wenn das Dienstverhältnis im Zeitpunkt der Niederkunft nicht mehr besteht oder suspendiert ist. \*
 
-<sup>6</sup> Falls eine Angestellte für eine befristete Dauer angestellt ist und die Geburt vor dem Ende des Arbeitsverhältnisses stattfindet, wird die Besoldung bei Mutterschaft bis Ende des Arbeitsverhältnisses ausgerichtet. \*
+<sup>6</sup> Falls eine Angestellte für eine befristete Dauer angestellt ist und die Niederkunft vor dem Ende des Dienstverhältnisses stattfindet, wird die Besoldung bei Mutterschaft bis Ende des Dienstverhältnisses ausgerichtet. \*
 
 <sup>7</sup> Die Angestellte, die einen Besoldungsanspruch bei Mutterschaft von 16 Wochen hat, kann eine Vorleistung der Besoldung bei Mutterschaft bis zu höchstens zwei Wochen verlangen. \*
+
+<sup>8</sup> Stirbt der Vater des Kindes oder die Ehefrau der Mutter innerhalb von sechs Monaten nach der Geburt des Kindes, so hat die Mutter Anspruch auf einen zusätzlichen Urlaub, der dem Urlaub des anderen Elternteils gemäss Artikel 25f der vorliegenden Verordnung entspricht. \*
 
 ###### Art. 25a \* Mutterschaftsentschädigung
 
@@ -318,11 +324,19 @@ verordnet:
 
 <sup>8</sup> Werden gleichzeitig mehrere Kinder aufgenommen, so entsteht nur ein Anspruch. \*
 
-###### Art. 25f \* Elternschaftsurlaub \*
+###### Art. 25f \* Urlaub des anderen Elternteils \*
 
-<sup>1</sup> Gegen Vorweisung der Kopie der Geburtsurkunde oder der Elternschaftsurkunde wird ein Elternschaftsurlaub von zehn Arbeitstagen gewährt, wobei der Urlaub spätestens in den sechs auf das Datum der Niederkunft folgenden Monaten oder der Rückkehr des Kindes bei verlängertem Spitalaufenthalt desselben an den Familienwohnsitz zu beziehen ist. \*
+<sup>1</sup> Gegen Vorweisung der Kopie der Geburtsurkunde oder der Elternschaftsurkunde wird ein Urlaub des anderen Elternteils von zehn Arbeitstagen gewährt, wobei der Urlaub spätestens in den sechs auf das Datum der Niederkunft folgenden Monaten oder der Rückkehr des Kindes bei verlängertem Spitalaufenthalt desselben an den Familienwohnsitz zu beziehen ist. \*
 
 <sup>2</sup> Diese Tage können als Wochen oder als einzelne Tage bezogen werden, wobei die Organisation der Einheit so weit wie möglich zu berücksichtigen ist. \*
+
+<sup>2<sup>bis</sup></sup> Wenn die Mutter innerhalb von 14 Wochen nach der Geburt des Kindes stirbt, hat der Vater des Kindes oder die Ehefrau der Mutter Anspruch auf einen zusätzlichen Urlaub von 14 Wochen neben dem im vorliegenden Artikel vorgesehenen Urlaub. \*
+
+<sup>2<sup>ter</sup></sup> Dieser Urlaub muss ab dem Folgetag des Todes am Stück bezogen werden. \*
+
+<sup>2<sup>quater</sup></sup> Wenn das Kind nach der Geburt im Spital bleiben muss, gilt Artikel 25 Absatz 1<sup>bis</sup> der vorliegenden Verordnung sinngemäss. \*
+
+<sup>2<sup>quinquies</sup></sup> Die in Absatz 1 vorgesehene sechsmonatige Rahmenfrist steht während der Zeit still, in der der Urlaubsanspruch nach den Absätzen 2<sup>bis</sup> bis 2<sup>quater</sup> ausgeübt wird. \*
 
 <sup>3</sup> Die Entschädigung der Ausgleichskasse gehört dem Arbeitgeber, welcher weiterhin den vollen Lohn auszahlt. \*
 
@@ -543,7 +557,7 @@ verordnet:
 
 - a) eine Angestellte wegen Schwangerschaft bis zu zwei Monaten an der Arbeitsleistung verhindert ist;
 - b) eine Angestellte einen Mutterschaftsurlaub bezogen hat;
-- c) \* ein Angestellter einen Elternschaftsurlaub bezogen hat;
+- c) \* ein Angestellter einen Urlaub des anderen Elternteils bezogen hat;
 - c<sup>bis</sup>) \* ein Angestellter einen Adoptionsurlaub bezogen hat, oder
 - d) ein Angestellter einen Betreuungsurlaub nach Artikel 37b bezogen hat.
 
@@ -661,13 +675,13 @@ verordnet:
 
 <sup>1</sup> Der Staatsrat unterstützt die Gewährung von unbezahlten Urlauben. \*
 
-<sup>2</sup> Um die Vereinbarkeit von Berufs- und Privatleben zu fördern, werden die Angestellten berechtigt, nach einem Mutterschafts-, Adoptions- oder Elternschaftsurlaub einen unbezahlten Urlaub (pro rata temporis) zu beziehen. Für diese Arten von unbezahltem Urlaub übernimmt der Arbeitgeber die Bezahlung der ordentlichen Beiträge an die berufliche Vorsorge (Arbeitgeber- und Arbeitnehmerbeiträge) für die Dauer des unbezahlten Urlaubs, aber im Maximum während drei Monaten. Bei einem Antrag für einen unbezahlten Urlaub nach einem Schwangerschaftsurlaub oder einer Adoption wird die Angestellte darauf aufmerksam gemacht, dass ihr Recht auf den Lohnanspruch während dem oben erwähnten Urlaub vermindert wird, sofern sie ihre Tätigkeit nicht innerhalb von sechs Monaten nach der Geburt oder Adoption wieder aufnimmt. Die Dauer dieser unbezahlten Urlaube wird im Einverständnis mit dem Dienstchef festgelegt. \*
+<sup>2</sup> Um die Vereinbarkeit von Berufs- und Privatleben zu fördern, werden die Angestellten berechtigt, nach einem Mutterschafts-, Adoptions oder Urlaub des anderen Elternteils einen unbezahlten Urlaub (prorata temporis) zu beziehen. Für diese Arten von unbezahltem Urlaub übernimmt der Staat Wallis die Bezahlung der ordentlichen Beiträge an die berufliche Vorsorge (Arbeitgeber- und Arbeitnehmerbeiträge) für die Dauer des unbezahlten Urlaubs, aber im Maximum während drei Monaten. Die sechsmonatige Frist in Artikel 25 Absatz 2 der vorliegenden Verordnung steht für die Dauer dieses unbezahlten Urlaubs still. \*
 
 <sup>3</sup> Der Dienstchef kann einem Angestellten auf begründetes Gesuch hin und nach Einholung der Vormeinung der DPM unbezahlten Urlaub von maximal sechs Monaten gewähren (prorata temporis), sofern dadurch die Tätigkeit der Dienststelle nicht merklich beeinträchtigt wird. Länger dauernde unbezahlte Urlaube fallen in die Entscheidkompetenz des Departementsvorstehers. \*
 
-<sup>4</sup> Für den Antragssteller sind die Artikel 2 fortfolgende des Gesetzes betreffend die Besoldung der Angestellten des Staates Wallis während des unbezahlten Urlaubs nicht anwendbar. Nicht anwendbar sind ausserdem während diesem Zeitraum die Bestimmungen des Gesetzes über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger. \*
+<sup>4</sup> Für den Antragsteller sind die Artikel 2 fortfolgende des Gesetzes betreffend die Besoldung der Angestellten des Staates Wallis während des unbezahlten Urlaubs nicht anwendbar. Nicht anwendbar sind ausserdem während dieses Zeitraums die Bestimmungen des Gesetzes über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger. \*
 
-<sup>5</sup> Während seines unbezahlten Urlaubs muss der Angestellte alle notwendigen Schritte zur Deckung der Sozialversicherungen unternehmen (Unfallversicherung, ev. Berufsvorsorgeversicherung, usw.). \*
+<sup>5</sup> Während seines unbezahlten Urlaubs muss der Angestellte alle notwendigen Schritte zur Deckung der Sozialversicherungen unternehmen (Unfallversicherung, evtl. berufliche Vorsorge, usw.). \*
 
 ###### Art. 41a \* Unbezahlter Elternurlaub \*
 
@@ -689,16 +703,32 @@ verordnet:
 
 ###### Art. 42b \* Besoldung bei Krankheit
 
-<sup>1</sup> Für Angestellte, welche für eine unbefristete Dauer angestellt sind sowie für Angestellte, welche für eine befristete Dauer, jedoch länger als ein Jahr angestellt sind, ist die Besoldung bei Krankheit gemäss Artikel 12 des Gesetzes betreffend die Besoldung der Angestellten des Staates Wallis wie folgt geregelt:
+<sup>1</sup> Für Angestellte, welche für eine unbefristete Dauer angestellt sind sowie für Angestellte, welche für eine befristete Dauer angestellt sind, ist die Besoldung bei Krankheit gemäss Artikel 12 des Gesetzes betreffend die Besoldung der Angestellten des Staates Wallis wie folgt geregelt: \*
 
 | Anstellungsjahr | Dauer der Besoldung bei Krankheit |
 |---|---|
-| während dem 1. Jahr | 6 Monate |
-| während dem 2. Jahr | 8 Monate |
-| während dem 3. Jahr | 12 Monate |
-| ab dem 4. Jahr | 13 1/2 Monate |
+| während dem 1. Jahr \* | sechs Monate, bzw. 180 Tage \* |
+| während dem 2. Jahr | acht Monate, bzw. 240 Tage \* |
+| während dem 3. Jahr | zwölf Monate, bzw. 360 Tage \* |
+| ab dem 4. Jahr | dreizehneinhalb Monate, bzw. 405 Tage \* |
 
-<sup>2</sup> Für Angestellte, welche für eine befristete Dauer von einem Jahr oder weniger angestellt sind, entspricht die Besoldung bei Krankheit der Hälfte der gesamten Anstellungsdauer gemäss Anstellungsentscheid.
+<sup>2</sup> Für Angestellte, welche für eine befristete Dauer angestellt sind, endet die Besoldung bei Krankheit wie in Absatz 1 vorgesehen spätestens am Ende der Anstellungsdauer. \*
+
+<sup>3</sup> Ein Monat ist ein Zeitraum von 30 Tagen, unabhängig von der tatsächlichen Anzahl der Tage in diesem Monat. \*
+
+<sup>4</sup> Die Besoldung im Krankheitsfall wird auf der Grundlage der Situation des Angestellten am Tag der Arbeitsunfähigkeit festgelegt. \*
+
+<sup>5</sup> Die Ausschöpfung des Anspruchs auf Besoldung wird durch die Addition der Tage der durch eine Krankheit oder einen Nichtberufsunfall verursachten Arbeitsunfähigkeit bis zu der in Absatz 1 dieses Artikels vorgesehenen Anzahl von Tagen bestimmt, die unabhängig von der Ursache und dem Grad der Arbeitsunfähigkeit mit aufeinanderfolgenden Tagen und rückwirkend ab jedem neuen Tag der Arbeitsunfähigkeit innerhalb einer Rahmenfrist von 585 Tagen berechnet werden. \*
+
+<sup>6</sup> Bei Erlöschen des Anspruchs auf Besoldung wird ein Entscheid über die vollständige Auflösung des Dienstverhältnisses erlassen. Eine sofortige oder spätere Wiedereinstellung kann gegebenenfalls zum verbleibenden Grad der Arbeitsfähigkeit gemäss Artikel 59 Absatz 2 kGPers in der zuvor ausgeübten Funktion oder, mit Zustimmung der betroffenen Person, in einer anderen, geeigneteren Funktion erfolgen. Eine eventuelle Wiedereinstellung entspricht einer Neuanstellung in Bezug auf das Recht auf Besoldung im Krankheitsfall. Bei Erlöschen des Anspruchs auf Besoldung wird ein Entscheid über die vollständige Auflösung des Dienstverhältnisses erlassen. Eine sofortige oder spätere Wiedereinstellung kann gegebenenfalls zum verbleibenden Grad der Arbeitsfähigkeit gemäss Artikel 59 Absatz 2 kGPers in der zuvor ausgeübten Funktion oder, mit Zustimmung der betroffenen Person, in einer anderen, geeigneteren Funktion erfolgen. Eine eventuelle Wiedereinstellung entspricht einer Neuanstellung in Bezug auf das Recht auf Besoldung im Krankheitsfall. \*
+
+<sup>7</sup> Eine neue Rahmenfrist von 585 Tagen beginnt am ersten Tag der Arbeitsunfähigkeit nach dem Datum der Wiedereinstellung und ein neuer Anspruch auf Besoldung wegen Arbeitsunfähigkeit beginnt entsprechend der in Artikel 12 und 13 GBes vorgesehenen Dauer. \*
+
+<sup>8</sup> Bei einer späteren vollständigen oder teilweisen Wiedereinstellung gelten die in den Absätzen 6 und 7 festgelegten Grundsätze entsprechend. \*
+
+###### Art. 42b<sup>bis</sup> \*
+
+<sup>1</sup> Im Falle einer Entlöhnung im Stundenlohn wird die Grundbesoldung auf der Grundlage des Durchschnitts der sechs Monate vor der Arbeitsunfähigkeit oder auf der Grundlage der tatsächlichen Arbeitszeit, wenn diese weniger als sechs Monate beträgt, berechnet.
 
 ###### Art. 42c \* Verhältnis zu IV-Renten
 
@@ -760,6 +790,12 @@ verordnet:
 <sup>1</sup> Für Personal, das vor weniger als einem Jahr neu angestellt, befördert oder neu eingestuft wurde und das gemäss seinem individuellen Entscheid einer vorgesehenen Warteklasse unterliegt, wird die Warteklasse von Amtes wegen aufgehoben und ab dem 1. Januar 2023 die normale Funktionsklasse angewendet.
 
 <sup>2</sup> In Funktionsketten, die eine Warteklasse und einen automatischen Übergang in die normale Funktionsklasse nach frühestens einem Jahr vorsehen, wird die Warteklasse ab dem 1. Januar 2023 aufgehoben.
+
+###### Art. T1-2 \* Übergangsbestimmungen der Änderung vom 20. November 2024
+
+<sup>1</sup> Angestellte, die bei Inkrafttreten der Änderungen dieser Verordnung vom 20. November 2024 in einem unbefristeten oder befristeten Arbeitsverhältnis stehen, unterstehen de jure dem neuen Recht.
+
+<sup>2</sup> Für Angestellte, die am 31. Dezember 2024 arbeitsunfähig sind, beginnt am 1. Januar 2025 eine neue (rückwirkende) Rahmenfrist von 585 Tagen während welcher alle Abwesenheiten infolge Krankheit und Nichtberufsunfall berücksichtigt werden. In allen anderen Fällen beginnt eine neue Rahmenfrist von 585 Tagen ab der ersten Arbeitsunfähigkeit der Angestellten, die nach dem Inkrafttreten der Änderungen vom 20. November 2024 auftritt.
 
 CSW RO/AGS 1997 f 166 | d 166
 
@@ -1050,6 +1086,40 @@ CSW RO/AGS 1997 f 166 | d 166
 | 30.11.2022 | 01.01.2023 | Art. 41 Abs. 2 | geändert | RO/AGS 2022-090 |
 | 30.11.2022 | 01.01.2023 | Art. 41a | Titel geändert | RO/AGS 2022-090 |
 | 30.11.2022 | 01.01.2023 | Art. T1-1 | eingefügt | RO/AGS 2022-090 |
+| 20.11.2024 | 01.01.2025 | Erlasstitel | geändert | RO/AGS 2024-132 |
+| 20.11.2024 | 01.01.2025 | Art. 42b Abs. 1 | geändert | RO/AGS 2024-132 |
+| 20.11.2024 | 01.01.2025 | Art. 42b Abs. 1, Tabelle, "während dem 1. Jahr" | umbenannt | RO/AGS 2024-132 |
+| 20.11.2024 | 01.01.2025 | Art. 42b Abs. 1, Tabelle, "während dem 1. Jahr" / "Dauer der Besoldung bei Krankheit" | geändert | RO/AGS 2024-132 |
+| 20.11.2024 | 01.01.2025 | Art. 42b Abs. 1, Tabelle, "während dem 2. Jahr" / "Dauer der Besoldung bei Krankheit" | geändert | RO/AGS 2024-132 |
+| 20.11.2024 | 01.01.2025 | Art. 42b Abs. 1, Tabelle, "während dem 3. Jahr" / "Dauer der Besoldung bei Krankheit" | geändert | RO/AGS 2024-132 |
+| 20.11.2024 | 01.01.2025 | Art. 42b Abs. 1, Tabelle, "ab dem 4. Jahr" / "Dauer der Besoldung bei Krankheit" | geändert | RO/AGS 2024-132 |
+| 20.11.2024 | 01.01.2025 | Art. 42b Abs. 2 | geändert | RO/AGS 2024-132 |
+| 20.11.2024 | 01.01.2025 | Art. 42b Abs. 3 | eingefügt | RO/AGS 2024-132 |
+| 20.11.2024 | 01.01.2025 | Art. 42b Abs. 4 | eingefügt | RO/AGS 2024-132 |
+| 20.11.2024 | 01.01.2025 | Art. 42b Abs. 5 | eingefügt | RO/AGS 2024-132 |
+| 20.11.2024 | 01.01.2025 | Art. 42b Abs. 6 | eingefügt | RO/AGS 2024-132 |
+| 20.11.2024 | 01.01.2025 | Art. 42b Abs. 7 | eingefügt | RO/AGS 2024-132 |
+| 20.11.2024 | 01.01.2025 | Art. 42b Abs. 8 | eingefügt | RO/AGS 2024-132 |
+| 20.11.2024 | 01.01.2025 | Art. 42b<sup>bis</sup> | eingefügt | RO/AGS 2024-132 |
+| 20.11.2024 | 01.01.2025 | Art. T1-2 | eingefügt | RO/AGS 2024-132 |
+| 20.11.2024 | 01.01.2025 | Art. 1 Abs. 2 | geändert | RO/AGS 2024-133 |
+| 20.11.2024 | 01.01.2025 | Art. 8 Abs. 4 | geändert | RO/AGS 2024-133 |
+| 20.11.2024 | 01.01.2025 | Art. 25 Abs. 1 | geändert | RO/AGS 2024-133 |
+| 20.11.2024 | 01.01.2025 | Art. 25 Abs. 1<sup>bis</sup> | geändert | RO/AGS 2024-133 |
+| 20.11.2024 | 01.01.2025 | Art. 25 Abs. 2 | geändert | RO/AGS 2024-133 |
+| 20.11.2024 | 01.01.2025 | Art. 25 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2024-133 |
+| 20.11.2024 | 01.01.2025 | Art. 25 Abs. 6 | geändert | RO/AGS 2024-133 |
+| 20.11.2024 | 01.01.2025 | Art. 25 Abs. 8 | eingefügt | RO/AGS 2024-133 |
+| 20.11.2024 | 01.01.2025 | Art. 25f | Titel geändert | RO/AGS 2024-133 |
+| 20.11.2024 | 01.01.2025 | Art. 25f Abs. 1 | geändert | RO/AGS 2024-133 |
+| 20.11.2024 | 01.01.2025 | Art. 25f Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2024-133 |
+| 20.11.2024 | 01.01.2025 | Art. 25f Abs. 2<sup>ter</sup> | eingefügt | RO/AGS 2024-133 |
+| 20.11.2024 | 01.01.2025 | Art. 25f Abs. 2<sup>quater</sup> | eingefügt | RO/AGS 2024-133 |
+| 20.11.2024 | 01.01.2025 | Art. 25f Abs. 2<sup>quinquies</sup> | eingefügt | RO/AGS 2024-133 |
+| 20.11.2024 | 01.01.2025 | Art. 36a Abs. 6, c) | geändert | RO/AGS 2024-133 |
+| 20.11.2024 | 01.01.2025 | Art. 41 Abs. 2 | geändert | RO/AGS 2024-133 |
+| 20.11.2024 | 01.01.2025 | Art. 41 Abs. 4 | geändert | RO/AGS 2024-133 |
+| 20.11.2024 | 01.01.2025 | Art. 41 Abs. 5 | geändert | RO/AGS 2024-133 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1057,7 +1127,9 @@ CSW RO/AGS 1997 f 166 | d 166
 |---|---|---|---|---|
 | Erlass | 10.07.1997 | 01.01.1998 | Erstfassung | RO/AGS 1997 f 166 \| d 166 |
 | Erlasstitel | 22.06.2011 | 01.07.2011 | geändert | BO/Abl. 26/2011 |
+| Erlasstitel | 20.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-132 |
 | Art. 1 Abs. 1 | 22.06.2011 | 01.07.2011 | geändert | BO/Abl. 26/2011 |
+| Art. 1 Abs. 2 | 20.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-133 |
 | Art. 4 | 22.06.2011 | 01.07.2011 | Titel geändert | BO/Abl. 26/2011 |
 | Art. 4 Abs. 1 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
 | Art. 4 Abs. 2 | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
@@ -1086,6 +1158,7 @@ CSW RO/AGS 1997 f 166 | d 166
 | Art. 8 Abs. 3, e) | 06.09.2006 | 01.01.2007 | eingefügt | BO/Abl. 49/2006 |
 | Art. 8 Abs. 3, e) | 22.06.2011 | 01.07.2011 | geändert | BO/Abl. 26/2011 |
 | Art. 8 Abs. 4 | 22.06.2011 | 01.07.2011 | geändert | BO/Abl. 26/2011 |
+| Art. 8 Abs. 4 | 20.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-133 |
 | Art. 8 Abs. 5 | 22.06.2011 | 01.07.2011 | geändert | BO/Abl. 26/2011 |
 | Art. 8 Abs. 6 | 22.06.2011 | 01.07.2011 | geändert | BO/Abl. 26/2011 |
 | Art. 8 Abs. 7 | 06.09.2006 | 01.01.2007 | geändert | BO/Abl. 49/2006 |
@@ -1142,15 +1215,21 @@ CSW RO/AGS 1997 f 166 | d 166
 | Art. 24 Abs. 3 | 22.06.2011 | 01.07.2011 | geändert | BO/Abl. 26/2011 |
 | Art. 24 Abs. 5 | 22.06.2011 | 01.07.2011 | geändert | BO/Abl. 26/2011 |
 | Art. 24 Abs. 6 | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
+| Art. 25 Abs. 1 | 20.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-133 |
 | Art. 25 Abs. 1<sup>bis</sup> | 30.11.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-090 |
+| Art. 25 Abs. 1<sup>bis</sup> | 20.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-133 |
+| Art. 25 Abs. 2 | 20.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-133 |
+| Art. 25 Abs. 2<sup>bis</sup> | 20.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-133 |
 | Art. 25 Abs. 3 | 29.06.2005 | 01.07.2005 | geändert | BO/Abl. 28/2005 |
 | Art. 25 Abs. 3 | 22.06.2011 | 01.07.2011 | aufgehoben | BO/Abl. 26/2011 |
 | Art. 25 Abs. 5 | 29.06.2005 | 01.07.2005 | eingefügt | BO/Abl. 28/2005 |
 | Art. 25 Abs. 6 | 29.06.2005 | 01.07.2005 | eingefügt | BO/Abl. 28/2005 |
 | Art. 25 Abs. 6 | 29.01.2008 | 01.05.2008 | geändert | BO/Abl. 17/2008 |
 | Art. 25 Abs. 6 | 22.06.2011 | 01.07.2011 | geändert | BO/Abl. 26/2011 |
+| Art. 25 Abs. 6 | 20.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-133 |
 | Art. 25 Abs. 7 | 29.01.2008 | 01.05.2008 | eingefügt | BO/Abl. 17/2008 |
 | Art. 25 Abs. 7 | 22.06.2011 | 01.07.2011 | geändert | BO/Abl. 26/2011 |
+| Art. 25 Abs. 8 | 20.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-133 |
 | Art. 25a | 29.06.2005 | 01.07.2005 | eingefügt | BO/Abl. 28/2005 |
 | Art. 25a Abs. 2 | 22.06.2011 | 01.07.2011 | geändert | BO/Abl. 26/2011 |
 | Art. 25b | 29.06.2005 | 01.07.2005 | eingefügt | BO/Abl. 28/2005 |
@@ -1167,9 +1246,15 @@ CSW RO/AGS 1997 f 166 | d 166
 | Art. 25e Abs. 8 | 30.11.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-090 |
 | Art. 25f | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
 | Art. 25f | 30.11.2022 | 01.01.2023 | Titel geändert | RO/AGS 2022-090 |
+| Art. 25f | 20.11.2024 | 01.01.2025 | Titel geändert | RO/AGS 2024-133 |
 | Art. 25f Abs. 1 | 23.12.2020 | 01.01.2021 | geändert | RO/AGS 2020-129 |
 | Art. 25f Abs. 1 | 30.11.2022 | 01.01.2023 | geändert | RO/AGS 2022-090 |
+| Art. 25f Abs. 1 | 20.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-133 |
 | Art. 25f Abs. 2 | 23.12.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-129 |
+| Art. 25f Abs. 2<sup>bis</sup> | 20.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-133 |
+| Art. 25f Abs. 2<sup>ter</sup> | 20.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-133 |
+| Art. 25f Abs. 2<sup>quater</sup> | 20.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-133 |
+| Art. 25f Abs. 2<sup>quinquies</sup> | 20.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-133 |
 | Art. 25f Abs. 3 | 23.12.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-129 |
 | Art. 26 | 18.12.2019 | 01.01.2020 | Titel geändert | RO/AGS 2020-011 |
 | Art. 26 Abs. 1 | 22.06.2011 | 01.07.2011 | geändert | BO/Abl. 26/2011 |
@@ -1263,6 +1348,7 @@ CSW RO/AGS 1997 f 166 | d 166
 | Art. 36a | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
 | Art. 36a Abs. 6 | 23.12.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-129 |
 | Art. 36a Abs. 6, c) | 30.11.2022 | 01.01.2023 | geändert | RO/AGS 2022-090 |
+| Art. 36a Abs. 6, c) | 20.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-133 |
 | Art. 36a Abs. 6, c<sup>bis</sup>) | 30.11.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-090 |
 | Art. 36b | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
 | Art. 36b Abs. 2 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
@@ -1320,10 +1406,13 @@ CSW RO/AGS 1997 f 166 | d 166
 | Art. 41 Abs. 2 | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
 | Art. 41 Abs. 2 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
 | Art. 41 Abs. 2 | 30.11.2022 | 01.01.2023 | geändert | RO/AGS 2022-090 |
+| Art. 41 Abs. 2 | 20.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-133 |
 | Art. 41 Abs. 3 | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
 | Art. 41 Abs. 4 | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
 | Art. 41 Abs. 4 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
+| Art. 41 Abs. 4 | 20.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-133 |
 | Art. 41 Abs. 5 | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
+| Art. 41 Abs. 5 | 20.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-133 |
 | Art. 41a | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
 | Art. 41a | 30.11.2022 | 01.01.2023 | Titel geändert | RO/AGS 2022-090 |
 | Art. 41a Abs. 2 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
@@ -1333,8 +1422,23 @@ CSW RO/AGS 1997 f 166 | d 166
 | Art. 42 Abs. 3 | 22.06.2011 | 01.07.2011 | aufgehoben | BO/Abl. 26/2011 |
 | Art. 42a | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
 | Art. 42b | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
+| Art. 42b Abs. 1 | 20.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-132 |
+| Art. 42b Abs. 1, Tabelle, "während dem 1. Jahr" | 20.11.2024 | 01.01.2025 | umbenannt | RO/AGS 2024-132 |
+| Art. 42b Abs. 1, Tabelle, "während dem 1. Jahr" / "Dauer der Besoldung bei Krankheit" | 20.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-132 |
+| Art. 42b Abs. 1, Tabelle, "während dem 2. Jahr" / "Dauer der Besoldung bei Krankheit" | 20.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-132 |
+| Art. 42b Abs. 1, Tabelle, "während dem 3. Jahr" / "Dauer der Besoldung bei Krankheit" | 20.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-132 |
+| Art. 42b Abs. 1, Tabelle, "ab dem 4. Jahr" / "Dauer der Besoldung bei Krankheit" | 20.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-132 |
+| Art. 42b Abs. 2 | 20.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-132 |
+| Art. 42b Abs. 3 | 20.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-132 |
+| Art. 42b Abs. 4 | 20.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-132 |
+| Art. 42b Abs. 5 | 20.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-132 |
+| Art. 42b Abs. 6 | 20.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-132 |
+| Art. 42b Abs. 7 | 20.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-132 |
+| Art. 42b Abs. 8 | 20.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-132 |
+| Art. 42b<sup>bis</sup> | 20.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-132 |
 | Art. 42c | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
 | Art. 42e | 18.12.2019 | 01.09.2020 | eingefügt | RO/AGS 2020-011 |
 | Art. 42d | 18.12.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-011 |
 | Art. 43 Abs. 4 | 06.09.2006 | 01.01.2008 | aufgehoben | BO/Abl. 49/2006 |
 | Art. T1-1 | 30.11.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-090 |
+| Art. T1-2 | 20.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-132 |
