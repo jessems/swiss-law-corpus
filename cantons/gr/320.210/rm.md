@@ -3,359 +3,171 @@ jurisdiction: "GR"
 number: "320.210"
 title: "Verordnung über die Gerichtsgebühren in Zivilverfahren"
 lang: "rm"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/245135/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263300/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9833"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-320.210
+Ordinaziun davart las taxas da dretgira en proceduras civilas (OTDPC)
 
-Ordinaziun davart las taxas da dretgira en proceduras
-civilas (OTDPC)
-dals 14-12-2010 (versiun dals 01-01-2017)
+dals 02-01-2025 (versiun dals 01-01-2025)
 
-sa basond sin l'art. 51a al. 3 da la constituziun chantunala1) sco er sin l'art. 15 al. 4 e
-sin l'art. 16 al. 2 da la lescha introductiva tar il cudesch da procedura civila svizzer2)
-relaschada da la dretgira chantunala ils 14 da december 2010
+Sa basond sin l'art. 51a al. 3 da la Constituziun chantunala[^1] sco er sin l'art. 15 al. 4 e l'art. 16 al. 2 da la Lescha introductiva tar il Cudesch da procedura civila svizzer[^2]
 
-1. Custs da dretgira
-Art. 1
-En general
-1
-Il diever da l'autoritad da mediaziun u da la dretgira inclusiv da l'actuariat e da la
-chanzlia vegn indemnisà tras ina pauschala tenor questa ordinaziun.
-2
-Ulteriuras taxas u supplements per la valur en dispita n'èn betg admissibels.
-Resalvads restan – tenor il dretg federal – ils custs per la retschertga da las
-cumprovas, per la translaziun u per la represchentanza da l'uffant.
-3
-L'obligaziun da surpigliar ils custs da translaziuns tranter pliras linguas uffizialas
-d'ina autoritad da mediaziun u d'ina dretgira sa drizza tenor las disposiziuns da la
-lescha da linguas.
-4
-Il dretg federal fixescha, en tge proceduras ch'i na dastgan vegnir pronunziadas
-naginas taxas da dretgira.
+relaschada da la Dretgira superiura ils 2 da schaner 2025
 
-1.1. PROCEDURA DAVANT LAS AUTORITADS DA
-MEDIAZIUN
-Art. 2
-Mediaziun, decisiuns
-1
-En la procedura da mediaziun importa la taxa 100 fin 500 francs.
+# 1. Custs da dretgira
 
-1)
-2)
+###### Art. 1 Chaussas generalas
 
-DG 110.100
-DG 320.100
+<sup>1</sup> Il diever da l'autoritad giudiziala vegn indemnisà cun ina pauschala tenor questa ordinaziun. Vitiers vegnan ils custs per l'administraziun da las cumprovas, per translaziuns e per la represchentanza da l'uffant.
 
-* tabellas da las modificaziuns a la fin dal relasch
+<sup>2</sup> En proceduras che chaschunan fitg pauca lavur spezialmain simplas pon las autoritads giudizialas incassar ina taxa reducida u desister d'incassar ina taxa.
 
-1
+<sup>3</sup> L'obligaziun da surpigliar ils custs per translaziuns tranter pliras linguas uffizialas d'ina autoritad giudiziala sa drizza tenor las disposiziuns da la Lescha da linguas dal chantun Grischun[^3].
 
-320.210
-2
+<sup>4</sup> Per custs che resultan suenter la terminaziun da la procedura vala l'artitgel 12 da l'Ordinaziun davart ils custs en proceduras administrativas[^4].
 
-Sche l'autoritad da mediaziun sto prender ina decisiun tenor l'artitgel 212 CPC 3) u
-sch'ina proposta per la sentenzia vegn acceptada en ina dispita da dretg patrimonial
-tenor l'artitgel 210 alinea 1 litera c CPC, importa la taxa 300 fin 3000 francs.
-3
-En proceduras cun custs spezialmain gronds po la taxa vegnir augmentada fin al
-dubel da la taxa maximala. *
+## 1.1. PROCEDURA DAVANT LAS AUTORITADS DA MEDIAZIUN
 
-1.2. PROCEDURA DAVANT LA DRETGIRA REGIUNALA *
-Art. 3
-Procedura ordinaria
-1
-En chaussas da dretg patrimonial e da dretg betg patrimonial che vegnan
-giuditgadas da la dretgira colleghiala en la procedura ordinaria 4), incassescha la
-dretgira taxas da decisiun da 3000 fin 30 000 francs.
-2
-En proceduras che chaschunan custs spezialmain gronds dastga vegnir incassada
-ina taxa da decisiun fin 100 000 francs.
-Art. 4
-Procedura simplifitgada
-1
-Per chaussas da dretg patrimonial che vegnan giuditgadas da la dretgira colleghiala
-en la procedura simplifitgada5) vala ina taxa da decisiun da 1500 fin 8000 francs.
-2
-Sche la derschadra singula u il derschader singul è cumpetent en la procedura
-simplifitgada, importa la taxa da decisiun 1000 fin 3000 francs.
-3
-En proceduras cun custs spezialmain gronds po la taxa da decisiun vegnir
-augmentada fin al dubel da la taxa maximala.
-Art. 5
-Procedura summarica
-1
-En proceduras summaricas6) davant la derschadra singula u il derschader singul da
-la dretgira regiunala importa la taxa da decisiun 100 fin 5000 francs. *
-2
-En proceduras cun custs spezialmain gronds po la taxa vegnir augmentada fin al
-dubel da la taxa maximala. *
-3
-Resalvadas restan las disposiziuns da l'ordinaziun da taxas tar la lescha federala
-davart la scussiun ed il concurs7). *
+###### Art. 2 Procedura da mediaziun
 
-3)
-4)
-5)
-6)
-7)
+<sup>1</sup> En ina procedura da mediaziun importa la taxa 100 fin 500 francs.
 
-2
+<sup>2</sup> Sche l'autoritad da mediaziun prenda ina decisiun tenor l'artitgel 212 dal Cudesch da procedura civila[^5] u sch'ella fa ina proposta en dispitas da dretg patrimonial tenor l'artitgel 210 alinea 1 litera c dal Cudesch da procedura civila, importa la taxa 300 fin 3000 francs.
 
-CS 272
-art. 219 ss. CPC, CS 272
-art. 243 ss. CPC, CS 272
-art. 248 ss. CPC, CS 272
-CS 281.35
+<sup>3</sup> En proceduras che chaschunan fitg blera lavur po la taxa vegnir auzada fin al dubel da la taxa maximala.
 
-320.210
-Art. 6
-Proceduras spezialas
-1
-En proceduras da divorzi, da separaziun da la lètg e da schliaziun dal partenadi
-registrà sin dumonda communabla en cas d'ina reconciliaziun cumpletta incassescha
-la derschadra singula u il derschader singul da la dretgira regiunala ina taxa da
-decisiun da 1500 fin 5000 francs. *
-2
-…*
-3
-…*
-4
-Per pronunziar multas pervia da cuntravenziuns cunter scumonds giudizials 8)
-importa la taxa da decisiun 100 fin 500 francs.
-Art. 7
-Procedura senza decisiun u senza motivaziun da la decisiun
-1
-Sch'ina procedura vegn terminada tras in'enclegientscha, tras la renconuschientscha
-dal plant u tras la retratga dal plant u sche la procedura daventa obsoleta 9), vegn
-incassada ina taxa da decisiun reducida.
-2
-La taxa da decisiun vegn reducida per maximalmain la mesadad, sche las partidas
-desistan d'ina motivaziun suenter la communicaziun da la decisiun en il dispositiv10).
+## 1.2. PROCEDURAS DAVANT LA DRETGIRA REGIUNALA
 
-1.3. PROCEDURA DAVANT LA DRETGIRA CHANTUNALA
-Art. 8
-Sco suletta instanza chantunala
-1
-En chaussas che la dretgira chantunala giuditgescha sco suletta instanza
-chantunala, importa la taxa da decisiun 1000 fin 30 000 francs.
-Art. 9
-Sco instanza d'appellaziun
-1
-En la procedura d'appellaziun incassescha la dretgira chantunala in taxa da decisiun
-da 1000 fin 30 000 francs.
-Art. 10
-Sco instanza da recurs
-1
-En proceduras da recurs da dretg civil importa la taxa da decisiun 500 fin
-8000 francs.
-2
-Resalvadas restan las disposiziuns da l'ordinaziun da taxas tar la lescha federala
-davart la scussiun ed il concurs11).
-Art. 11
-Proceduras cun custs spezialmain gronds
-1
-En proceduras che chaschunan custs spezialmain gronds dastga vegnir incassada
-ina taxa da decisiun fin 100 000 francs.
-8)
+###### Art. 3 Procedura ordinaria
 
-art. 258 CPC, CS 272
-art. 241 CPC, CS 272
-10)
-art. 239 CPC, CS 272
-11)
-CS 281.35
-9)
+<sup>1</sup> En fatschentas che vegnan giuditgadas en ina procedura ordinaria, incassescha la dretgira ina taxa da decisiun da 3000 fin 30 000 francs.
 
-3
+<sup>2</sup> En proceduras che chaschunan fitg blera lavur po vegnir incassada ina taxa da decisiun fin 100 000 francs.
 
-320.210
-Art. 12
-Proceduras senza decisiun
-1
-Sch'ina procedura vegn terminada tras in'enclegientscha, tras la renconuschientscha
-dal plant u tras la retratga dal plant u sche la procedura daventa obsoleta, vegn
-incassada ina taxa da decisiun reducida.
-Art. 13
-Liquidaziun en cas clers
-1
-Sch'il cas vegn liquidà en la procedura tenor l'artitgel 18 alinea 3 LOG12), po la taxa
-da decisiun vegnir reducida tenor l'appreziar da la dretgira.
-Art. 13a *
-Decisiuns spezialas en proceduras currentas
-1
-Per disposiziuns processualdirectivas e per mesiras preventivas cun adossament
-dals custs importa la taxa da decisiun 100 fin 5000 francs.
+###### Art. 4 Procedura simplifitgada
 
-1.4. PROCEDURA DA REVISIUN SCO ER INTERPRETAZIUN E
-RECTIFICAZIUN
-Art. 14
-Revisiun
-1
-En la procedura da revisiun vegnan incassadas taxas da decisiun entaifer il rom che
-vala per la decisiun che sto vegnir revedida.
-Art. 15
-Interpretaziun / rectificaziun
-1
-La taxa da decisiun per tractar dumondas d'interpretaziun e da rectificaziun
-nunmotivadas importa 300 fin 2000 francs.
+<sup>1</sup> En fatschentas che vegnan giuditgadas da la derschadra singula u dal derschader singul en ina procedura simplifitgada, importa la taxa da decisiun 1000 fin 8000 francs.
 
-2. Indemnisaziun da perditgas
-Art. 16
-Indemnisaziun da perditgas
-1
-Per lur interrogaziun, inclusiv lur custs per vegnir e per turnar, vegnan las perditgas
-indemnisadas cun 30 francs per ura.
-2
-Sche la perditga fa valair ina perdita da gudogn pli gronda, sto ella cumprovar quai.
-L'indemnisaziun importa maximalmain 500 francs per di.
-3
-Las medemas tariffas valan per infurmaziuns en scrit da persunas privatas tenor
-l'artitgel 190 CPC13).
+<sup>2</sup> Sche fatschentas da la procedura simplifitgada vegnan giuditgadas da la dretgira colleghiala, importa la taxa da decisiun 3000 fin 8000 francs.
 
-12)
-13)
+<sup>3</sup> En proceduras che chaschunan fitg blera lavur po la taxa da decisiun vegnir auzada fin al dubel da la taxa maximala.
 
-4
+###### Art. 5 Procedura summarica
 
-DG 173.000
-CS 272
+<sup>1</sup> En proceduras summaricas davant la derschadra singula u il derschader singul importa la taxa da decisiun 100 fin 5000 francs.
 
-320.210
-Art. 17
-Spesas
-1
-A las perditgas vegnan pajadas sin dumonda las spesas tenor il dretg chantunal da
-persunal14).
+<sup>2</sup> En proceduras che chaschunan fitg blera lavur po la taxa vegnir auzada fin al dubel da la taxa maximala.
 
-3. Disposiziun finala
-Art. 18
-Entrada en vigur
-1
-Questa ordinaziun entra en vigur il 1. da schaner 2011.
+<sup>3</sup> Resalvadas restan las disposiziuns da l'Ordinaziun da taxas tar la Lescha federala davart la scussiun ed il concurs[^6].
 
-14)
+###### Art. 6 Proceduras spezialas
 
-cf. art. 34 LP (DG 170.400), art. 25 ss. OP (DG 170.410)
+<sup>1</sup> Per proceduras spezialas dal dretg matrimonial, per interess dals uffants en fatschentas dal dretg da famiglia e per proceduras en cas d'in partenadi registrà incassescha la derschadra singula u il derschader singul ina taxa da decisiun da 1000 fin 5000 francs. Exceptadas da quai èn las proceduras summaricas.
 
-5
+<sup>2</sup> Sche la chaussa vegn giuditgada da la dretgira colleghiala, importa la taxa da decisiun 3000 fin 8000 francs.
 
-320.210
+<sup>3</sup> En proceduras che chaschunan fitg blera lavur po la taxa vegnir auzada fin al dubel da la taxa maximala.
+
+<sup>4</sup> En proceduras pervia da cuntravenziuns cunter scumonds giudizials importa la taxa da decisiun 100 fin 1000 francs.
+
+###### Art. 7 Procedura senza decisiun materiala u senza motivaziun da la decisiun
+
+<sup>1</sup> Sch'ina procedura vegn terminada tras in'enclegientscha, tras ina renconuschientscha u tras ina retratga u sche la procedura daventa obsoleta per auters motivs, vegn incassada ina taxa da decisiun reducida.
+
+<sup>2</sup> La taxa da decisiun vegn reducida per maximalmain la mesadad, sche las partidas desistan d'ina motivaziun suenter la communicaziun dal dispositiv da la decisiun.
+
+###### Art. 8 Liquidaziun en cas evidents
+
+<sup>1</sup> En cas d'ina liquidaziun tenor l'artitgel 70 alinea 3 da la Lescha davart l'organisaziun giudiziala[^7] po la taxa da decisiun vegnir reducida.
+
+###### Art. 9 Decisiuns spezialas en proceduras currentas
+
+<sup>1</sup> Per disposiziuns processualdirectivas e per mesiras preventivas cun adossament dals custs importa la taxa da decisiun 100 fin 5000 francs.
+
+## 1.3. PROCEDURAS DAVANT LA DRETGIRA SUPERIURA
+
+###### Art. 10 Sco suletta instanza chantunala
+
+<sup>1</sup> En chaussas che la Dretgira superiura giuditgescha sco suletta instanza chantunala, importa la taxa da decisiun 1000 fin 30 000 francs.
+
+<sup>2</sup> En cas che vegnan decidids en cumpetenza da derschadra singula u da derschader singul importa la taxa da decisiun 1000 fin 15 000 francs.
+
+###### Art. 11 Sco instanza d'appellaziun
+
+<sup>1</sup> Sche la Dretgira superiura decida sco dretgira colleghiala en proceduras d'appellaziun, incassescha ella ina taxa da decisiun da 1000 fin 30 000 francs.
+
+<sup>2</sup> En cas che vegnan decidids en cumpetenza da derschadra singula u da derschader singul importa la taxa da decisiun 1000 fin 15 000 francs.
+
+###### Art. 12 Sco instanza da recurs
+
+<sup>1</sup> Sche la Dretgira superiura decida sco dretgira colleghiala en proceduras da recurs, importa la taxa da decisiun da 500 fin 8000 francs.
+
+<sup>2</sup> En cas che vegnan decidids en cumpetenza da derschadra singula u da derschader singul importa la taxa da decisiun 500 fin 4000 francs.
+
+<sup>3</sup> Resalvadas restan las disposiziuns da l'Ordinaziun da taxas tar la Lescha federala davart la scussiun ed il concurs[^8].
+
+###### Art. 13 Proceduras che chaschunan fitg blera lavur
+
+<sup>1</sup> En proceduras che chaschunan fitg blera lavur po vegnir incassada ina taxa da decisiun fin 100 000 francs.
+
+###### Art. 14 Procedura senza decisiun materiala u senza motivaziun da la decisiun
+
+<sup>1</sup> Sch'ina procedura vegn terminada tras in'enclegientscha, tras ina renconuschientscha u tras ina retratga u sche la procedura daventa obsoleta per auters motivs, vegn incassada ina taxa da decisiun reducida.
+
+<sup>2</sup> La taxa da decisiun vegn reducida per maximalmain la mesadad, sche las partidas desistan d'ina motivaziun suenter la communicaziun dal dispositiv da la decisiun.
+
+###### Art. 15 Liquidaziun en cas evidents
+
+<sup>1</sup> Sch'il cas vegn liquidà en ina procedura tenor l'artitgel 38 alinea 3 da la Lescha davart l'organisaziun giudiziala[^9], po la taxa da decisiun vegnir reducida.
+
+###### Art. 16 Decisiuns spezialas en proceduras currentas
+
+<sup>1</sup> Per disposiziuns processualdirectivas e per mesiras preventivas cun adossament dals custs importa la taxa da decisiun 100 fin 5000 francs.
+
+## 1.4. PROCEDURA DA REVISIUN SCO ER EXPLICAZIUN E RECTIFICAZIUN
+
+###### Art. 17 Revisiun
+
+<sup>1</sup> En ina procedura da revisiun vegnan incassadas taxas da decisiun entaifer il rom che vala per la decisiun che vegn revedida.
+
+###### Art. 18 Explicaziun e rectificaziun
+
+<sup>1</sup> Per tractar dumondas d'explicaziun e da rectificaziun betg motivadas importa la taxa da decisiun 300 fin 2000 francs.
+
+# 2. Indemnisaziun per dar perditga e per infurmaziuns en scrit
+
+###### Art. 19 Indemnisaziun e spesas
+
+<sup>1</sup> Per lur interrogaziun, inclusiv lur custs per vegnir e per turnar, vegnan las perditgas indemnisadas cun 30 francs per ura.
+
+<sup>2</sup> Sch'ina perditga fa valair ina perdita da gudogn pli gronda, sto ella cumprovar quai. L'indemnisaziun importa maximalmain 500 francs per di.
+
+<sup>3</sup> Las medemas tariffas valan per infurmaziuns en scrit da persunas privatas tenor l'artitgel 190 dal Cudesch da procedura civila[^10].
+
+<sup>4</sup> Sin dumonda vegnan pajadas a las perditgas spesas tenor il dretg chantunal da persunal.
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-14-12-2010
-17-12-2012
-17-12-2012
-17-12-2012
-17-12-2012
-17-12-2012
-17-12-2012
-01-12-2016
-01-12-2016
-01-12-2016
 
-6
-
-Entrada en vigur
-01-01-2011
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2017
-01-01-2017
-01-01-2017
-
-Element
-relasch
-Art. 2 al. 3
-Art. 5 al. 2
-Art. 5 al. 3
-Art. 6 al. 2
-Art. 6 al. 3
-Art. 13a
-Titel 1.2.
-Art. 5 al. 1
-Art. 6 al. 1
-
-Modificaziun
-emprima versiun
-integraziun
-midada
-integraziun
-aboliziun
-aboliziun
-integraziun
-midada
-midada
-midada
-
-Publicaziun en la CUL
-2016-033
-2016-033
-2016-033
-
-320.210
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 02-01-2025 | 01-01-2025 | relasch | emprima versiun | 2025-001 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-Art. 2 al. 3
-Titel 1.2.
-Art. 5 al. 1
-Art. 5 al. 2
-Art. 5 al. 3
-Art. 6 al. 1
-Art. 6 al. 2
-Art. 6 al. 3
-Art. 13a
 
-Conclus
-14-12-2010
-17-12-2012
-01-12-2016
-01-12-2016
-17-12-2012
-17-12-2012
-01-12-2016
-17-12-2012
-17-12-2012
-17-12-2012
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 02-01-2025 | 01-01-2025 | emprima versiun | 2025-001 |
 
-Entrada en vigur
-01-01-2011
-01-01-2013
-01-01-2017
-01-01-2017
-01-01-2013
-01-01-2013
-01-01-2017
-01-01-2013
-01-01-2013
-01-01-2013
-
-Modificaziun
-emprima versiun
-integraziun
-midada
-midada
-midada
-integraziun
-midada
-aboliziun
-aboliziun
-integraziun
-
-Publicaziun en la CUL
-2016-033
-2016-033
-2016-033
--
-
-7
+[^1]: DG 110.100
+[^2]: DG 320.100
+[^3]: DG 492.100
+[^4]: DG 370.120
+[^5]: CS 272
+[^6]: CS 281.35
+[^7]: DG 173.000
+[^8]: CS 281.35
+[^9]: DG 173.000
+[^10]: CS 272
