@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/780"
 title: "Verordnung vom 14. November 2018 über den Notfallschutz in der Umgebung von Kernanlagen (Notfallschutzverordnung, NFSV)"
 short: "NFSV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/780/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2018-780-20240101-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/780/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2018-780-20250101-de-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Notfallschutz in der Umgebung von Kernanlagen
 
 (Notfallschutzverordnung, NFSV)
 
-vom 14. November 2018 (Stand am 1. Januar 2024)
+vom 14. November 2018 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -310,7 +310,7 @@ Bezeichnungen der Kernkraftwerke:
 - G – Gösgen
 - M – Mühleberg
 
-| Gemeinde | Bezirk | Kanton | KKW | Zone 1 | Zone 2 Gefahrensektoren |  |  |  |  |  |
+| Gemeinde | Bezirk | Kanton | KKW | Zone 1 | Zone 2 <br>Gefahrensektoren |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|
 |  |  |  |  |  | 1 | 2 | 3 | 4 | 5 | 6 |
 | Aarau | Aarau | AG | G |  | X | X |  |  |  | X |
@@ -325,7 +325,7 @@ Bezeichnungen der Kernkraftwerke:
 | Auenstein | Brugg | AG | G |  | X | X |  |  |  |  |
 | Avenches | La Broye-Vully | VD | M |  |  |  | X | X |  |  |
 | Bachs | Dielsdorf | ZH | B/L |  | X | X |  |  |  |  |
-| Baden[^12] | Baden | AG | B/L |  |  | X | X |  |  |  |
+| Baden | Baden | AG | B/L |  |  | X | X |  |  |  |
 | Bargen (BE) | Seeland | BE | M |  |  |  |  | X | X | X |
 | Belfaux (nur Cutterwil) | La Sarine | FR | M |  |  |  | X | X |  |  |
 | Bellmund | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
@@ -354,7 +354,7 @@ Bezeichnungen der Kernkraftwerke:
 | Böztal | Laufenburg | AG | G |  | X |  |  |  |  | X |
 | Bremgarten bei Bern | Bern-Mittelland | BE | M |  | X | X |  |  |  | X |
 | Brittnau | Zofingen | AG | G |  |  | X | X | X |  |  |
-| Brugg[^13] | Brugg | AG | B/L |  |  | X | X | X |  |  |
+| Brugg[^12] | Brugg | AG | B/L |  |  | X | X | X |  |  |
 | Brugg (nur ehem. Gde. Schinznach-Bad) | Brugg | AG | G |  | X |  |  |  |  | X |
 | Brügg | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
 | Brunegg | Lenzburg | AG | B/L |  |  | X | X | X |  |  |
@@ -488,7 +488,7 @@ Bezeichnungen der Kernkraftwerke:
 | Küttigen | Aarau | AG | G |  | X | X |  |  |  | X |
 | La Neuveville | Berner Jura | BE | M |  |  |  |  | X | X |  |
 | La Sonnaz | La Sarine | FR | M |  |  |  | X | X |  |  |
-| La Tène | Littoral | NE | M |  |  |  |  | X | X |  |
+| Laténa[^13] (nur ehem. Gde. La Tène) | Littoral | NE | M |  |  |  |  | X | X |  |
 | Lampenberg | Waldenburg | BL | G |  |  |  |  | X | X |  |
 | Langenbruck | Waldenburg | BL | G |  |  |  |  | X | X |  |
 | Langenthal (nur ehem. Gde. Untersteckholz) | Oberaargau | BE | G |  |  |  | X | X |  |  |
@@ -727,7 +727,7 @@ Bezeichnungen der Kernkraftwerke:
 ## 2. Spezielle Gefährdungszone PSI/ZWILAG (Zone 1)[^17]
 
 - 2.1 Die spezielle Gefährdungszone PSI/ZWILAG umfasst die Gemeinden Döttingen Gebiet südlich der Surb, Böttstein ohne Ortsteile Kleindöttingen und Burlen, Untersiggenthal Gebiet Siggenthal Station, Villigen und Würenlingen.
-- 2.2 Die Gebiete werden gemäss der Geoinformationsverordnung vom 21. Mai 2008[^18] vom ENSI erhoben, nachgeführt und verwaltet.
+- 2.2 Die Gebiete werden gemäss der Geoinformationsverordnung vom 21. Mai 2008<sup>[^18]</sup> vom ENSI erhoben, nachgeführt und verwaltet.
 
 Anhang 4
 
@@ -764,13 +764,13 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^8]: SR 520.17
 [^9]: SR 520.12
 [^10]: Fassung gemäss Anhang 3 Ziff. II 6 der Bevölkerungsschutzverordnung vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5087).
-[^11]: Die Zuordnung der Gemeinden zu den Zonen ist einsehbar unter www.ensi.ch/de > Notfallschutz > Notfallschutz und Zonenpläne.
-[^12]: Fusion der Gemeinden Baden und Turgi.
-[^13]: Die ehemalige Gemeinde Schinznach-Bad ist nur den Sektoren 3 und 4 zugeordnet.
+[^11]: Die Zuordnung der Gemeinden zu den Zonen ist einsehbar unter: www.ensi.ch/de > Notfallschutz > Notfallschutz und Zonenpläne.
+[^12]: Die ehemalige Gemeinde Schinznach-Bad ist nur den Sektoren 3 und 4 zugeordnet.
+[^13]: Fusion der Gemeinden Enges, Hauterive, La Tène und Saint-Blaise.
 [^14]: Nur Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher.
 [^15]: Ohne Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher.
 [^16]: Die ehemaligen Gemeinden Kaiserstuhl, Rekingen, Rümikon und Wislikofen sind nur den Sektoren 1 und 2 zugeordnet.
-[^17]: Die spezielle Gefährdungszone PSI/ZWILAG ist einsehbar unter www.ensi.ch/de > Notfallschutz > Notfallschutz und Zonenpläne.
+[^17]: Die spezielle Gefährdungszone PSI/ZWILAG ist einsehbar unter: www.ensi.ch/de > Notfallschutz > Vorsorge > Notfallschutzzonen
 [^18]: SR 510.620
 [^19]: 30 SR 814.52
 [^20]: SR 520.12
