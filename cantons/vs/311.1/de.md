@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "de"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/244721/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/256330/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Strafgesetzbuch
 (EGStGB)
-vom 12.05.2016 (Stand 01.03.2024)
+vom 12.05.2016 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 333, 335, 372 und folgende, 381 und folgende und
@@ -486,10 +486,7 @@ Das Departement, in dessen Aufgabenbereich das öffentliche Gesundheitswesen fä
 Schwangerschaftsabbrüche gemeldet werden.
 1
 
-Art. 24a
-
-e) Datenschutz- und Öffentlichkeitsbeauftragter
-
+Art. 24a * e) Datenschutz- und Öffentlichkeitsbeauftragter
 Im Bereich des Schutzes von Personendaten und wenn die für die Bearbeitung zuständige Behörde kantonal ist, ist der kantonale Datenschutz- und
 Öffentlichkeitsbeauftragte (kantonaler Beauftragter) anstelle des eidgenössischen Beauftragten zuständig.
 1
@@ -1818,6 +1815,65 @@ bei einem Richter des Kantonsgerichts angefochten werden. Die Artikel 379
 bis 397 StPO gelten sinngemäss.
 3
 
+5.4 Bundesgesetz über das Verbot der Verhüllung des Gesichts
+(BVVG) *
+Art. 86b * Bewilligung
+Das Gesuch um Bewilligung zur Gesichtsverhüllung im Sinne von Artikel 2
+Absatz 3 BVVG ist vor der Durchführung der Veranstaltung oder Aktivität an
+den Gemeinderat der Gemeinde zu richten, in der die Veranstaltung oder
+Aktivität stattfindet.
+1
+
+2
+
+Das Gesuch enthält insbesondere folgende Angaben:
+
+a)
+
+b)
+c)
+
+Angaben zur gesuchstellenden Person:
+1.
+Name, Vorname, Wohnadresse, Geburtsdatum und Telefonnummer, wenn es sich um eine natürliche Person handelt,
+2.
+Firmenname, Sitz, Postadresse und Telefonnummer sowie Name und Vorname der Kontaktperson, wenn es sich um eine juristische Person handelt;
+eine Beschreibung der Veranstaltung oder Aktivität, auf die sich das
+Gesuch bezieht, sowie Datum, Zeit und Ort;
+eine Begründung des Gesuchs.
+
+Die gesuchstellende Person muss alle Dokumente und Auskünfte vorlegen, die der Gemeinderat im Rahmen der Behandlung des Gesuchs benötigt, einschliesslich Informationen zur Feststellung der Identität.
+3
+
+Der Gemeinderat kann von Amtes wegen oder auf Gesuch hin eine generelle, für alle an der Veranstaltung oder Aktivität teilnehmenden Personen
+gültige Bewilligung zur Gesichtsverhüllung erteilen, wenn mit dem Bewilligungsgesuch beabsichtigt wird, eine bildliche Meinungsäusserung im Sinne
+von Artikel 2 Absatz 3 Buchstabe b BVVG darzustellen.
+4
+
+Art. 86c * Widerruf der Bewilligung
+Der Gemeinderat kann die erteilte Bewilligung zur Gesichtsverhüllung widerrufen, wenn zu erwarten ist, dass der Berechtigte im Schutze der Anonymität eine Straftat begeht.
+1
+
+34
+
+311.1
+Verstösse gegen die öffentliche Ordnung und Sicherheit, die von einer Person mit einer Bewilligung im Schutze der Anonymität begangen werden, führen zum Widerruf der Bewilligung.
+2
+
+Art. 86d * Verwaltungszusammenarbeit
+Die Kantonsverwaltung und der Gemeinderat sind zur Zusammenarbeit
+verpflichtet, insbesondere bei der Beurteilung der angegebenen Gründe und
+des Risikos für die öffentliche Sicherheit und Ordnung sowie bei Entscheiden, die sich auf das BVVG stützen.
+1
+
+Art. 86e * Übertretungen des Bundesrechts
+Die strafrechtliche Verfolgung und Beurteilung von Übertretungen des
+BVVG obliegt der Kantonspolizei, unter Vorbehalt der Zuständigkeit des Jugendgerichts.
+1
+
+Ordnungsbussen werden von der Kantonspolizei und den Gemeindepolizeien eingezogen.
+2
+
 6 Schlussbestimmung
 Art. 87
 Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen zum vorliegenden Rechtserlass.
@@ -1832,12 +1888,15 @@ Das vorliegende Gesetz findet auf die bei seinem Inkrafttreten hängigen
 Strafsachen und Verfahren Anwendung.
 1
 
+35
+
+311.1
 T2 Übergangsbestimmung der Änderung von 13.09.2019 *
 Art. T2-1 *
 Der vorliegende Rechtserlass findet auf die bei seinem Inkrafttreten hängigen Strafsachen und Verfahren Anwendung.
 1
 
-34
+36
 
 311.1
 
@@ -1850,7 +1909,13 @@ Beschluss
 13.09.2019
 08.06.2021
 08.06.2021
+16.03.2023
 15.06.2023
+12.09.2024
+12.09.2024
+12.09.2024
+12.09.2024
+12.09.2024
 
 Inkrafttreten
 01.01.2018
@@ -1860,7 +1925,13 @@ Inkrafttreten
 01.01.2020
 01.09.2021
 01.09.2021
+01.01.2024
 01.03.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 Erlass
@@ -1870,12 +1941,24 @@ Titel T2
 Art. T2-1
 Titel 5.3
 Art. 86a
+Art. 24a
 Art. 26 Abs. 1bis
+Titel 5.4
+Art. 86b
+Art. 86c
+Art. 86d
+Art. 86e
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1890,50 +1973,80 @@ RO/AGS 2020-014, 2020-015
 RO/AGS 2020-014, 2020-015
 RO/AGS 2021-101, 2021-102
 RO/AGS 2021-101, 2021-102
+RO/AGS 2023-089
 RO/AGS 2024-021
+RO/AGS 2024-137
+RO/AGS 2024-137
+RO/AGS 2024-137
+RO/AGS 2024-137
+RO/AGS 2024-137
 
-35
+37
 
 311.1
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 24a
 Art. 26 Abs. 1bis
 Art. 28 Abs. 3
 Art. 28 Abs. 4
 Titel 5.3
 Art. 86a
+Titel 5.4
+Art. 86b
+Art. 86c
+Art. 86d
+Art. 86e
 Titel T2
 Art. T2-1
 
-36
+38
 
 Beschluss
 12.05.2016
+16.03.2023
 15.06.2023
 13.09.2019
 13.09.2019
 08.06.2021
 08.06.2021
+12.09.2024
+12.09.2024
+12.09.2024
+12.09.2024
+12.09.2024
 13.09.2019
 13.09.2019
 
 Inkrafttreten
 01.01.2018
+01.01.2024
 01.03.2024
 01.01.2020
 01.01.2020
 01.09.2021
 01.09.2021
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2020
 01.01.2020
 
 Änderung
 Erstfassung
 eingefügt
+eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1941,10 +2054,16 @@ eingefügt
 
 Quelle Publikation
 BO/Abl. 24/2016, 40/2017
+RO/AGS 2023-089
 RO/AGS 2024-021
 RO/AGS 2020-014, 2020-015
 RO/AGS 2020-014, 2020-015
 RO/AGS 2021-101, 2021-102
 RO/AGS 2021-101, 2021-102
+RO/AGS 2024-137
+RO/AGS 2024-137
+RO/AGS 2024-137
+RO/AGS 2024-137
+RO/AGS 2024-137
 RO/AGS 2020-014, 2020-015
 RO/AGS 2020-014, 2020-015
