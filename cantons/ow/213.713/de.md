@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.713"
 title: "Ausführungsbestimmungen über die Gewährung eines Einschlags auf dem Eigenmietwert in Härtefällen"
 lang: "de"
-version: "2017-01-02"
-source: "https://www.lexfind.ch/tolv/227643/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249308/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13950"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 über die Gewährung eines Einschlags auf dem
 Eigenmietwert in Härtefällen
-vom 27. September 2016 (Stand 2. Januar 2017)
+vom 27. September 2016 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 23 Absatz 3 und Artikel 45 Absatz 2 des Steuergesetzes vom 30. Oktober 19941),
 beschliesst:
@@ -21,22 +21,23 @@ Art. 1
 
 Grundsatz
 
-Eigentümerinnen und Eigentümern bei am Wohnsitz selbst bewohnten
-Einfamilienhäusern, Stockwerkeigentum oder Wohnungen in Mehrfamilienhäusern wird ein angemessener Einschlag gewährt, wenn der Eigenmietwert2) zu den Einkommens- und Vermögensverhältnissen der steuerpflichtigen Person in einem offensichtlichen Missverhältnis steht. *
 1
 
+Eigentümerinnen und Eigentümern bei am Wohnsitz selbst bewohnten
+Einfamilienhäusern, Stockwerkeigentum oder Wohnungen in Mehrfamilienhäusern wird ein angemessener Einschlag gewährt, wenn der Eigenmietwert2) zu den Einkommens- und Vermögensverhältnissen der steuerpflichtigen Person in einem offensichtlichen Missverhältnis steht. *
 Art. 2
 
 Berechnung des Einschlags
 a. Einkünfte
 
-Ein Einschlag wird gewährt, wenn der nach den Vorschriften der Ausfüh rungsbestimmungen ermittelte Eigenmietwert höher ist als ein Drittel der
+1
+
+Ein Einschlag wird gewährt, wenn der nach den Vorschriften der Ausführungsbestimmungen ermittelte Eigenmietwert höher ist als ein Drittel der
 Einkünfte, welche der steuerpflichtigen Person und den zu ihrem Haushalt
 gehörenden selbstständig steuerpflichtigen Personen (volljährige Kinder,
 Konkubinatspaare) zur Deckung der Lebensunterhaltungskosten zur Verfügung stehen und wenn die steuerpflichtige Person zur Deckung ihrer
 Lebenshaltungskosten anhaltend ihre Vermögenswerte heranziehen
 müsste.
-1
 
 1)
 2)
@@ -51,31 +52,33 @@ Art. 3
 
 b. Vermögen
 
-Die Gewährung des Einschlags entfällt, sofern das steuerbare Vermögen bei Alleinstehenden Fr. 100 000.– und bei den übrigen Steuerpflichtigen Fr. 150 000.– übersteigt, ausser wenn der Steuerwert des am Wohnsitz dauernd selbstgenutzten Wohneigentums 75 Prozent des Steuerwerts aller Vermögenswerte (Aktiven vor Abzug der Schulden) gemäss
-Steuerveranlagung übersteigt.3)
 1
 
+Die Gewährung des Einschlags entfällt, sofern das steuerbare Vermögen bei Alleinstehenden Fr. 100 000.– und bei den übrigen Steuerpflichtigen Fr. 150 000.– übersteigt, ausser wenn der Steuerwert des am Wohnsitz dauernd selbstgenutzten Wohneigentums 75 Prozent des Steuerwerts aller Vermögenswerte (Aktiven vor Abzug der Schulden) gemäss
+Steuerveranlagung übersteigt.3)
 Art. 4
 
 Massgebende Einkünfte
 
-Massgebend sind alle steuerbaren Einkünfte der steuerpflichtigen Person und der zu ihrem Haushalt gehörenden selbstständig steuerpflichtigen Personen.
 1
+
+Massgebend sind alle steuerbaren Einkünfte der steuerpflichtigen Person und der zu ihrem Haushalt gehörenden selbstständig steuerpflichtigen Personen.
+2
 
 Soweit die Einkünfte nur teilweise der Steuerpflicht unterliegen, werden
 sie voll angerechnet.
-2
+3
 
 Der Eigenmiet- bzw. Mietwert der selbstgenutzten Liegenschaft wird den
 Einkünften nicht zugerechnet.
-3
-
 Art. 5
 
 Abzüge
 
-Von den Einkünften können die Krankheits-, Unfall- und Invaliditätskosten abgezogen werden, soweit sie den Selbstbehalt von 5 Prozent übersteigen und der steuerpflichtigen Person somit ein Abzug zusteht.
 1
+
+Von den Einkünften können die Krankheits-, Unfall- und Invaliditätskosten abgezogen werden, soweit sie den Selbstbehalt von 5 Prozent übersteigen und der steuerpflichtigen Person somit ein Abzug zusteht.
+2
 
 Nicht abzugsberechtigt sind:
 a.
@@ -84,14 +87,13 @@ b.
 alle weiteren steuerlich zulässigen Abzüge mit oder ohne Gewinnungskostencharakter (Berufskosten, Schuldzinsen, Sonderabzug
 bei Erwerbstätigkeit beider Ehegatten, Versicherungsprämien und
 Zinsen von Sparkapitalien, gemeinnützige Zuwendungen, u.a.).
-2
-
 Art. 6
 
 Unterhaltspauschale
 
-Steht der steuerpflichtigen Person gemäss diesen Ausführungsbestimmungen ein Einschlag auf dem Eigenmietwert zu, wird die Unterhaltspauschale ungeachtet dieses Einschlags auf dem vollen Eigenmietwert berechnet.
 1
+
+Steht der steuerpflichtigen Person gemäss diesen Ausführungsbestimmungen ein Einschlag auf dem Eigenmietwert zu, wird die Unterhaltspauschale ungeachtet dieses Einschlags auf dem vollen Eigenmietwert berechnet.
 
 3)
 
@@ -100,22 +102,34 @@ Steht der steuerpflichtigen Person gemäss diesen Ausführungsbestimmungen ein E
 Siehe Anwendungsbeispiele im Anhang 1 und 2
 
 213.713
+Art. 6a *
+
+Beschränkung des Einschlags
+
+1
+
+Der zu besteuernde Eigenmietwert muss nach Abzug des Einschlags in
+Härtefällen mindestens 60 Prozent des Mietwerts (100 Prozent) betragen.
 Art. 7 *
 
 Geltendmachung
 
-Der Einschlag auf dem Eigenmietwert ist von der steuerpflichtigen Person geltend zu machen.
 1
 
-Die Steuerverwaltung kann die Steuerpflichtigen auf den Einschlag aufmerksam machen.
+Der Einschlag auf dem Eigenmietwert ist von der steuerpflichtigen Person geltend zu machen.
 2
+
+Die Steuerverwaltung kann die Steuerpflichtigen auf den Einschlag aufmerksam machen.
 
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2016, 55
 Ursprüngliches Inkrafttreten: 1. Januar 2017
 Geändert durch:
 - Nachtrag vom 14. Februar 2017, in Kraft rückwirkend seit 1. Januar
-2017 (OGS 2017, 9; die im Amtsblatt publizierten Anhänge 1 und 2 wurden gegenüber der ursprünglichen Fassung nicht geändert). Aus technischen Gründen wurde in der GDB als Inkrafttretensdatum der 2. Januar 2017 verwendet.
+2017 (OGS 2017, 9; die im Amtsblatt publizierten Anhänge 1 und 2 wurden gegenüber der ursprünglichen Fassung nicht geändert). Aus technischen Gründen wurde in der GDB als Inkrafttretensdatum der 2. Januar 2017 verwendet.,
+- Mantelerlass über die Anpassung von Ausführungsbestimmungen im
+Steuerbereich vom 26. November 2024, in Kraft seit 1. Januar 2025
+(OGS 2024, 38)
 
 3
 
@@ -135,22 +149,27 @@ Fundstelle
 27.09.2016
 14.02.2017
 14.02.2017
+26.11.2024
 
 01.01.2017
 02.01.2017
 02.01.2017
+01.01.2025
 
 Erlass
 Art. 1 Abs. 1
 Art. 7
+Art. 6a
 
 Erstfassung
 geändert
+eingefügt
 eingefügt
 
 OGS 2016, 55
 OGS 2017, 9
 OGS 2017, 9
+OGS 2024, 38
 
 4
 
@@ -169,22 +188,27 @@ Fundstelle
 
 Erlass
 Art. 1 Abs. 1
+Art. 6a
 Art. 7
 
 27.09.2016
 14.02.2017
+26.11.2024
 14.02.2017
 
 01.01.2017
 02.01.2017
+01.01.2025
 02.01.2017
 
 Erstfassung
 geändert
 eingefügt
+eingefügt
 
 OGS 2016, 55
 OGS 2017, 9
+OGS 2024, 38
 OGS 2017, 9
 
 5
