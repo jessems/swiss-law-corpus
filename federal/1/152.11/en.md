@@ -4,8 +4,8 @@ sr: "152.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Ordinance of 8 September 1999 to the Federal Act on Archiving (Archiving Ordinance)"
 lang: "en"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20240101/en/xml/fedlex-data-admin-ch-eli-cc-1999-371-20240101-en-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20250101/en/xml/fedlex-data-admin-ch-eli-cc-1999-371-20250101-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance <br>to the Federal Act on Archiving
 
 (Archiving Ordinance)
 
-of 8 September 1999 (Status as of 1 January 2024)
+of 8 September 1999 (Status as of 1 January 2025)
 
 The Swiss Federal Council,
 
@@ -387,10 +387,11 @@ Annex 3
 
 (Art. 12 para. 1 ArchA)
 
-- – Archive records subject to a 50-year retention period in accordance with Article 12 paragraph 1 ArchA and Article 14 paragraph 5 ArchO.
-- – The list may be amended or extended by the Federal Department of Home Affairs. The up-to-date list shall be held by the Federal Archives and is accessible to the public. The updated Annex shall be published annually in the Official Compilation.
+| – Archive records subject to a 50-year retention period in accordance with Article 12 paragraph 1 ArchA and Article 14 paragraph 5 ArchO. |
+|---|
+| – The list may be amended or extended by the Federal Department of Home Affairs. The up-to-date list shall be held by the Federal Archives and is accessible to the public. The updated Annex shall be published annually in the Official Compilation. |
 
-**The current list is not translated. For further information, please consult the list in the Swiss language versions of the ArchO.**
+**The current list is not translated. For further information, please consult the list in the Swiss language versions of the ArchO**
 
 [^1]: SR 152.1
 [^2]: Repealed by Art. 20 No 2 of the GEVER Ordinance of 3 April 2019, with effect from 1 April 2020 (AS 2019 1311).
