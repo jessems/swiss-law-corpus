@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "732.22"
 title: "Reglement über die Abfallbewirtschaftung des Zeba"
 lang: "de"
-version: "2023-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/732.22/versions/2395/show_as_json"
+version: "2025-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/732.22/versions/2634/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20713"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Abfallbewirtschaftung des Zeba \*
 
-Vom 19. Mai 2005 (Stand 1. Januar 2023)
+Vom 19. Mai 2005 (Stand 1. Januar 2025)
 
 Die Delegiertenversammlung des Zweckverbandes für die Bewirtschaftung der Abfälle,
 
@@ -45,7 +45,7 @@ beschliesst:
 
 <sup>1</sup> Die Delegiertenversammlung regelt die Mengengebühren in einem Gebührenreglement[^8]. Sie legt die massgebenden Grundlagen und Zahlen für die Gebührenhöhe und deren Ausgestaltung offen. \*
 
-<sup>2</sup> Die Delegiertenversammlung regelt in einem separaten Anhang die Begriffe, die Gebindevorschriften sowie die Rahmenbedingungen für Unterflur- und Halbunterfluranlagen. \*
+<sup>2</sup> Die Delegiertenversammlung regelt in einem separaten Anhang die Begriffe, die Gebindevorschriften sowie die Rahmenbedingungen für Unterfluranlagen und Oberflurcontainer. \*
 
 # 3. Aufgaben
 
@@ -63,7 +63,7 @@ beschliesst:
 
 <sup>1</sup> Die Verbandsgemeinde
 
-- a) \* erfüllt die erforderlichen Rahmenbedingungen für eine sichere, ökologische und wirtschaftliche Durchführung der Hauskehricht- und der Separatsammlungen;
+- a) \* erfüllt die erforderlichen Rahmenbedingungen für eine sichere, ökologische und wirtschaftliche Durchführung der Kehricht- und der Separatsammlungen;
 - b) kann mit Dritten, anderen Gemeinden oder öffentlichen Körperschaften im Rahmen dieses Reglements Verträge abschliessen;
 - c) sorgt für den Betrieb eines Ökihofs;
 - d) \* sorgt für das Aufstellen und die regelmässige Leerung von Abfallbehältern auf öffentlichem Grund.
@@ -135,21 +135,21 @@ beschliesst:
 
 <sup>1</sup> Der Einsatz von Kehrichtpressen, Kehrichtshreddern und dergleichen bedarf der schriftlichen Bewilligung des Zeba. Für die Bewilligung sind die geltenden Gesetze und Vorschriften zu befolgen. \*
 
-###### § 16a \* Unterflur- und Halbunterfluranlagen
+###### § 16a \* Unterfluranlagen und Oberflurcontainer \*
 
-<sup>1</sup> Für geplante Wohnsiedlungen ab 30 Wohneinheiten und bei logistischem Bedarf für bestehende Wohnsiedlungen sowie für einzelne oder mehrere Strassenzüge kann die Verbandsgemeinde die Errichtung einer Unterflur- oder einer Halbunterfluranlage anordnen. \*
+<sup>1</sup> Für geplante Wohnsiedlungen ab 30 Wohneinheiten und bei logistischem Bedarf für bestehende Wohnsiedlungen sowie für einzelne oder mehrere Strassenzüge kann die Verbandsgemeinde die Errichtung einer Unterfluranlage oder das Platzieren eines Oberflurcontainers anordnen. \*
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Die baulichen Anforderungen an die Errichtung von Unterflur- und Halbunterfluranlagen und die Anforderungen an den Betrieb von Unterflur- und Halbunterfluranlagen richten sich nach § 20 Abs. 1 des Anhangs[^10] dieses Reglements. \*
+<sup>3</sup> Die baulichen Anforderungen an die Errichtung von Unterfluranlagen und die Anforderungen an den Betrieb von Unterfluranlagen richten sich nach § 20 Abs. 1 des Anhangs[^10] dieses Reglements. \*
 
-###### § 16b \* Standort von Unterflur- und Halbunterfluranlagen
+###### § 16b \* Standort von Unterfluranlagen und Oberflurcontainern \*
 
-<sup>1</sup> Die Verbandsgemeinde legt nach Anhörung des Zeba den Standort sowie das Einzugsgebiet der Sammelanlage fest. \*
+<sup>1</sup> Die Verbandsgemeinde legt nach Anhörung des Zeba den Standort sowie das Einzugsgebiet der Sammelanlage/-container fest. \*
 
 <sup>2</sup> Der Standort soll eine sichere, ökologische und wirtschaftliche Durchführung der Abfallentsorgung gewährleisten. Bei der Standortwahl sind die Ausführungsvorschriften gemäss § 19 Abs. 1 des Anhangs[^11] dieses Reglements zu beachten. \*
 
-<sup>3</sup> Die Verbandsgemeinde legt das Einzugsgebiet so fest, dass für den Abfallinhaber die Distanz zur Sammelstelle nicht mehr als 350 Meter ab Liegenschaftszugang beträgt. \*
+<sup>3</sup> Die Verbandsgemeinde legt das Einzugsgebiet im Siedlungsgebiet so fest, dass für den Abfallinhaber die Distanz zur Sammelstelle nicht mehr als 350 Meter ab Liegenschaftszugang beträgt. \*
 
 <sup>4</sup> Unter den Voraussetzungen des 8. Abschnittes des Planungs- und Baugesetzes vom 26. November 1998 (PBG)[^12] kommt der Verbandsgemeinde bei der Standortfestsetzung das Enteignungsrecht zu. \*
 
@@ -157,15 +157,19 @@ beschliesst:
 
 ###### § 16c \* Erstellungs- und Betriebskosten
 
-<sup>1</sup> Die Unterflur- und Halbunterfluranlagen für Haus- und Betriebskehricht werden vom Zeba beschafft, finanziert, franko Baustelle geliefert, in die Baugrube gesetzt und in Betrieb genommen. \*
+<sup>1</sup> Die Unterfluranlagen für Hauskehricht werden vom Zeba beschafft, finanziert, franko Baustelle geliefert, in die Baugrube gesetzt und in Betrieb genommen. \*
 
-<sup>2</sup> Die Eigentümer derjenigen Liegenschaften, denen die Sammelanlage dient, erbringen die bauseitigen Vorleistungen für die Erstellung der Unterflur- oder Halbunterfluranlage und tragen sämtliche damit zusammenhängenden Kosten (namentlich Baubewilligung, Aushub, Anschlüsse, Leitungsverlegung, Verankerung, Kanalisation, Denkmal- und Ortsbildauflagen, Umgebungsgestaltung). Die Verbandsgemeinde kann zu diesem Zweck ein Perimeterverfahren durchführen.
+<sup>1a</sup> Unterfluranlagen und Oberflurcontainer für Betriebskehricht werden vom Grundstücksbesitzer resp. vom Abfallinhaber finanziert. Für die Finanzierung von Oberflurcontainern kann der Verband Ausnahmen definieren. \*
 
-<sup>2a</sup> An die Baukosten der Unterflur-Sammelanlagen für Haus- und Betriebskehricht entrichtet der Zeba einen Beitrag in der Höhe von maximal 10'000 Franken pro Säule. Die Baukosten beinhalten Aushub, Hinterfüllung, Umgebungsarbeiten, Oberflächenbelege, Anschlüsse, Leitungsverlegungen, Kanalisation sowie weitere Nebenkosten inklusive Anteil Bauleitungskosten. \*
+<sup>2</sup> Die Eigentümer derjenigen Liegenschaften, denen die Sammelanlage dient, erbringen die bauseitigen Vorleistungen für die Erstellung der Unterfluranlage und tragen sämtliche damit zusammenhängenden Kosten (namentlich Baubewilligung, Aushub, Anschlüsse, Leitungsverlegung, Verankerung, Kanalisation, Denkmal- und Ortsbildauflagen, Umgebungsgestaltung). Die Verbandsgemeinde kann zu diesem Zweck ein Perimeterverfahren durchführen. \*
 
-<sup>2b</sup> Der Baukostenbeitrag gemäss Bst. 2a wird an die Teuerung angepasst (Zürcher Index der Wohnbaupreise: Basis April 2018). \*
+<sup>2a</sup> An die Baukosten der Unterflur-Sammelanlagen für Hauskehricht entrichtet der Zeba einen Beitrag in der Höhe von maximal 10'000 Franken pro Säule. Die Baukosten beinhalten Aushub, Hinterfüllung, Umgebungsarbeiten, Oberflächenbelege, Anschlüsse, Leitungsverlegungen, Kanalisation sowie weitere Nebenkosten inklusive Anteil Bauleitungskosten. \*
 
-<sup>3</sup> Der Zeba übernimmt die Kosten des Betriebes, der Reinigung, der Wartung, der Reparatur sowie des Ersatzes und der Entsorgung der Unterflur- und Halbunterfluranlagen für Haus- und Betriebskehricht. Der Zeba in Absprache mit der Verbandsgemeinde übernimmt die Entsorgungs- und Rückbaukosten der ausser Betrieb genommenen Unterflur- und Halbunterfluranlagen für Haus- und Betriebskehricht. \*
+<sup>2b</sup> … \*
+
+<sup>3</sup> Der Zeba übernimmt die Kosten des Betriebes, der Reinigung, der Wartung, der Reparatur sowie des Ersatzes und der Entsorgung der Unterfluranlagen für Hauskehricht. Der Zeba in Absprache mit der Verbandsgemeinde übernimmt die Entsorgungs- und Rückbaukosten der ausser Betrieb genommenen Unterfluranlagen für Hauskehricht. \*
+
+<sup>3a</sup> Die Besitzer von Unterfluranlagen oder Oberflurcontainern für Betriebskehricht können den Zeba mit der Reinigung und Wartung beauftragen, wobei die Kosten zu Lasten des Besitzers der Anlage gehen. Die Kosten für den Ersatz und die Entsorgung der Unterfluranlage resp. des Oberflurcontainers für Betriebskehricht trägt der Besitzer der Anlage resp. des Containers. \*
 
 <sup>4</sup> Die Eigentümer derjenigen Liegenschaften, denen die Sammelanlage dient, tragen die Kosten des Umgebungsunterhaltes und besorgen den Winterdienst. Die Verbandsgemeinde kann zu diesem Zweck ein Perimeterverfahren durchführen.
 
@@ -272,6 +276,21 @@ GS 28, 603
 | 18.05.2022 | 01.01.2023 | § 21 Abs. 1 | geändert | GS 2022/065 |
 | 18.05.2022 | 01.01.2023 | § 24 Abs. 1 | geändert | GS 2022/065 |
 | 18.05.2022 | 01.01.2023 | § 25 | aufgehoben | GS 2022/065 |
+| 22.08.2024 | 01.01.2025 | § 4 Abs. 2 | geändert | GS 2024/061 |
+| 22.08.2024 | 01.01.2025 | § 6 Abs. 1, a) | geändert | GS 2024/061 |
+| 22.08.2024 | 01.01.2025 | § 16a | Titel geändert | GS 2024/061 |
+| 22.08.2024 | 01.01.2025 | § 16a Abs. 1 | geändert | GS 2024/061 |
+| 22.08.2024 | 01.01.2025 | § 16a Abs. 3 | geändert | GS 2024/061 |
+| 22.08.2024 | 01.01.2025 | § 16b | Titel geändert | GS 2024/061 |
+| 22.08.2024 | 01.01.2025 | § 16b Abs. 1 | geändert | GS 2024/061 |
+| 22.08.2024 | 01.01.2025 | § 16b Abs. 3 | geändert | GS 2024/061 |
+| 22.08.2024 | 01.01.2025 | § 16c Abs. 1 | geändert | GS 2024/061 |
+| 22.08.2024 | 01.01.2025 | § 16c Abs. 1a | eingefügt | GS 2024/061 |
+| 22.08.2024 | 01.01.2025 | § 16c Abs. 2 | geändert | GS 2024/061 |
+| 22.08.2024 | 01.01.2025 | § 16c Abs. 2a | geändert | GS 2024/061 |
+| 22.08.2024 | 01.01.2025 | § 16c Abs. 2b | aufgehoben | GS 2024/061 |
+| 22.08.2024 | 01.01.2025 | § 16c Abs. 3 | geändert | GS 2024/061 |
+| 22.08.2024 | 01.01.2025 | § 16c Abs. 3a | eingefügt | GS 2024/061 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -286,11 +305,13 @@ GS 28, 603
 | § 4 | 05.11.2018 | 01.01.2019 | Titel geändert | GS 2018/036 |
 | § 4 Abs. 1 | 05.11.2018 | 01.01.2019 | geändert | GS 2018/036 |
 | § 4 Abs. 2 | 05.11.2018 | 01.01.2019 | eingefügt | GS 2018/036 |
+| § 4 Abs. 2 | 22.08.2024 | 01.01.2025 | geändert | GS 2024/061 |
 | § 5 | 18.05.2022 | 01.01.2023 | Titel geändert | GS 2022/065 |
 | § 5 Abs. 1 | 18.05.2022 | 01.01.2023 | geändert | GS 2022/065 |
 | § 5 Abs. 1, d) | 18.05.2022 | 01.01.2023 | geändert | GS 2022/065 |
 | § 5 Abs. 1, e) | 18.05.2022 | 01.01.2023 | eingefügt | GS 2022/065 |
 | § 6 Abs. 1, a) | 01.09.2011 | 01.01.2012 | geändert | GS 31, 501 |
+| § 6 Abs. 1, a) | 22.08.2024 | 01.01.2025 | geändert | GS 2024/061 |
 | § 6 Abs. 1, d) | 18.05.2022 | 01.01.2023 | geändert | GS 2022/065 |
 | § 6 Abs. 1, e) | 18.05.2022 | 01.01.2023 | aufgehoben | GS 2022/065 |
 | § 8 Abs. 3 | 18.05.2022 | 01.01.2023 | geändert | GS 2022/065 |
@@ -298,24 +319,37 @@ GS 28, 603
 | § 14 Abs. 3 | 18.05.2022 | 01.01.2023 | geändert | GS 2022/065 |
 | § 16 Abs. 1 | 18.05.2022 | 01.01.2023 | geändert | GS 2022/065 |
 | § 16a | 01.09.2011 | 01.01.2012 | eingefügt | GS 31, 501 |
+| § 16a | 22.08.2024 | 01.01.2025 | Titel geändert | GS 2024/061 |
 | § 16a Abs. 1 | 05.11.2018 | 01.01.2019 | geändert | GS 2018/036 |
 | § 16a Abs. 1 | 18.05.2022 | 01.01.2023 | geändert | GS 2022/065 |
+| § 16a Abs. 1 | 22.08.2024 | 01.01.2025 | geändert | GS 2024/061 |
 | § 16a Abs. 2 | 05.11.2018 | 01.01.2019 | aufgehoben | GS 2018/036 |
 | § 16a Abs. 3 | 05.11.2018 | 01.01.2019 | geändert | GS 2018/036 |
+| § 16a Abs. 3 | 22.08.2024 | 01.01.2025 | geändert | GS 2024/061 |
 | § 16b | 01.09.2011 | 01.01.2012 | eingefügt | GS 31, 501 |
+| § 16b | 22.08.2024 | 01.01.2025 | Titel geändert | GS 2024/061 |
 | § 16b Abs. 1 | 18.05.2022 | 01.01.2023 | geändert | GS 2022/065 |
+| § 16b Abs. 1 | 22.08.2024 | 01.01.2025 | geändert | GS 2024/061 |
 | § 16b Abs. 2 | 05.11.2018 | 01.01.2019 | geändert | GS 2018/036 |
 | § 16b Abs. 3 | 05.11.2018 | 01.01.2019 | geändert | GS 2018/036 |
+| § 16b Abs. 3 | 22.08.2024 | 01.01.2025 | geändert | GS 2024/061 |
 | § 16b Abs. 4 | 05.11.2018 | 01.01.2019 | geändert | GS 2018/036 |
 | § 16b Abs. 5 | 18.05.2022 | 01.01.2023 | geändert | GS 2022/065 |
 | § 16c | 01.09.2011 | 01.01.2012 | eingefügt | GS 31, 501 |
 | § 16c Abs. 1 | 05.11.2018 | 01.01.2019 | geändert | GS 2018/036 |
 | § 16c Abs. 1 | 18.05.2022 | 01.01.2023 | geändert | GS 2022/065 |
+| § 16c Abs. 1 | 22.08.2024 | 01.01.2025 | geändert | GS 2024/061 |
+| § 16c Abs. 1a | 22.08.2024 | 01.01.2025 | eingefügt | GS 2024/061 |
+| § 16c Abs. 2 | 22.08.2024 | 01.01.2025 | geändert | GS 2024/061 |
 | § 16c Abs. 2a | 05.11.2018 | 01.01.2019 | eingefügt | GS 2018/036 |
 | § 16c Abs. 2a | 18.05.2022 | 01.01.2023 | geändert | GS 2022/065 |
+| § 16c Abs. 2a | 22.08.2024 | 01.01.2025 | geändert | GS 2024/061 |
 | § 16c Abs. 2b | 05.11.2018 | 01.01.2019 | eingefügt | GS 2018/036 |
+| § 16c Abs. 2b | 22.08.2024 | 01.01.2025 | aufgehoben | GS 2024/061 |
 | § 16c Abs. 3 | 05.11.2018 | 01.01.2019 | geändert | GS 2018/036 |
 | § 16c Abs. 3 | 18.05.2022 | 01.01.2023 | geändert | GS 2022/065 |
+| § 16c Abs. 3 | 22.08.2024 | 01.01.2025 | geändert | GS 2024/061 |
+| § 16c Abs. 3a | 22.08.2024 | 01.01.2025 | eingefügt | GS 2024/061 |
 | § 16c Abs. 5 | 05.11.2018 | 01.01.2019 | geändert | GS 2018/036 |
 | § 16c Abs. 5 | 18.05.2022 | 01.01.2023 | geändert | GS 2022/065 |
 | § 17 Abs. 1 | 18.05.2022 | 01.01.2023 | geändert | GS 2022/065 |
