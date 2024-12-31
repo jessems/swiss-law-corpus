@@ -4,8 +4,8 @@ sr: "131.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga"
 title: "Constitution du canton de Soleure, du 8 juin 1986"
 lang: "fr"
-version: "2023-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20230306/fr/xml/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20230306-fr-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20250101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduction[^1]
 
 Constitution <br>du canton de Soleure
 
-du 8 juin 1986 (État le 6 mars 2023)[^2]
+du 8 juin 1986 (État le 1<sup>er</sup> janvier 2025)[^2]
 
 Le peuple du canton de Soleure,
 
@@ -854,6 +854,8 @@ Le canton et les communes peuvent:
 
 <sup>3</sup> Les bâtiments doivent être assurés contre les dommages causés par le feu et par les éléments auprès de l’Assurance immobilière soleuroise. Le canton peut, par voie légale, déclarer obligatoires d’autres assurances de choses.
 
+<sup>4</sup> L’Assurance immobilière soleuroise peut être autorisée par la loi à adopter des règlements instituant des règles de droit si celles-ci ont un caractère technique ou sont soumises à des circonstances changeant rapidement. Elle fixe dans le cadre de la loi les primes et cotisations qu’elle prélève. L’art. 79, al. 3, s’applique par analogie.[^64]
+
 ## III. Santé
 
 ###### Art. 100 Santé publique
@@ -894,11 +896,11 @@ Le canton peut édicter une loi sur les médias qui doit promouvoir les particul
 
 ###### Art. 105 Écoles publiques
 
-<sup>1</sup> Les communes politiques créent et gèrent les écoles primaires; les écoles enfantines font partie des écoles primaires.[^64] Le canton participe aux coûts.[^65]
+<sup>1</sup> Les communes politiques créent et gèrent les écoles primaires; les écoles enfantines font partie des écoles primaires.[^65] Le canton participe aux coûts.[^66]
 
-<sup>2</sup> Le canton crée et gère les écoles de pédagogie curative. Il peut gérer d’autre offres au niveau des écoles primaires. La loi règle les détails.[^66]
+<sup>2</sup> Le canton crée et gère les écoles de pédagogie curative. Il peut gérer d’autre offres au niveau des écoles primaires. La loi règle les détails.[^67]
 
-<sup>2bis</sup> Le canton crée et gère les autres écoles publiques. La loi règle leurs tâches et leur organisation.[^67]
+<sup>2bis</sup> Le canton crée et gère les autres écoles publiques. La loi règle leurs tâches et leur organisation.[^68]
 
 <sup>3</sup> Le canton exerce la surveillance sur toutes les écoles publiques.
 
@@ -932,7 +934,7 @@ Le canton supprime ou réduit les barrières d’ordre économique, géographiqu
 
 Le canton accorde des subsides de formation.
 
-###### Art. 111[^68]
+###### Art. 111[^69]
 
 ###### Art. 112 Instruction civique
 
@@ -962,7 +964,7 @@ Le canton et les communes protègent et conservent l’espace vital de la faune 
 
 Le canton et les communes assurent un approvisionnement en eau qui satisfasse les besoins régionaux.
 
-###### Art. 117[^69] Approvisionnement en énergie
+###### Art. 117[^70] Approvisionnement en énergie
 
 <sup>1</sup> Le canton et les communes peuvent prendre des mesures pour assurer un approvisionnement énergétique propre à promouvoir l’économie, respectueux de l’environnement, sûr et géré selon des principes économiques.
 
@@ -998,7 +1000,7 @@ Le canton réglemente les constructions en vue de protéger l’homme et l’env
 
 <sup>4</sup> Le canton aligne celles de ses activités qui ont une importance économique sur les buts de la politique économique et sociale cantonale.
 
-<sup>5</sup> Le canton prend des mesures pour limiter autant que possible la densité de la réglementation et la charge administrative auxquelles sont soumises les entreprises, en particulier les petites et moyennes entreprises (PME).[^70]
+<sup>5</sup> Le canton prend des mesures pour limiter autant que possible la densité de la réglementation et la charge administrative auxquelles sont soumises les entreprises, en particulier les petites et moyennes entreprises (PME).[^71]
 
 ###### Art. 122 Agriculture
 
@@ -1028,7 +1030,7 @@ Le canton exerce la souveraineté sur les choses publiques. Il établit en parti
 
 <sup>2</sup> Les régales assurent au canton le droit exclusif à l’activité et à l’exploitation économiques. Il peut exercer lui-même ces droits ou les transférer à des tiers.
 
-###### Art. 127[^71]
+###### Art. 127[^72]
 
 ###### Art. 128 Prescriptions de police économique
 
@@ -1081,7 +1083,7 @@ Le canton peut percevoir les impôts suivants:
 - i. la taxe sur les bateaux;
 - k. l’impôt sur les donations;
 - l. la taxe sur les chiens;
-- m.[^72] l’impôt sur la restauration classique, rapide et à emporter, sur l’hôtellerie, sur la vente d’alcool et sur le commerce du sexe.
+- m.[^73] l’impôt sur la restauration classique, rapide et à emporter, sur l’hôtellerie, sur la vente d’alcool et sur le commerce du sexe.
 
 <sup>2</sup> Les impôts affectés à des dépenses déterminées ne peuvent être prélevés qu’aussi longtemps qu’ils sont nécessaires.
 
@@ -1089,9 +1091,9 @@ Le canton peut percevoir les impôts suivants:
 
 ###### Art. 133 Principes régissant la perception des impôts
 
-<sup>1</sup> Tous les contribuables sont tenus de participer aux dépenses du canton en proportion de leurs moyens. Les revenus extraordinaires et non périodiques peuvent être imposés séparément.[^73] Il convient de préserver la volonté d’entreprendre chez l’individu et le dynamisme de l’économie.
+<sup>1</sup> Tous les contribuables sont tenus de participer aux dépenses du canton en proportion de leurs moyens. Les revenus extraordinaires et non périodiques peuvent être imposés séparément.[^74] Il convient de préserver la volonté d’entreprendre chez l’individu et le dynamisme de l’économie.
 
-<sup>2</sup> Les impôts des personnes physiques doivent être calculés de façon à qu’aucune charge supplémentaire importante ne soit entraînée par le mariage; les allégements fiscaux selon l’art. 134 sont réservés.[^74]
+<sup>2</sup> Les impôts des personnes physiques doivent être calculés de façon à qu’aucune charge supplémentaire importante ne soit entraînée par le mariage; les allégements fiscaux selon l’art. 134 sont réservés.[^75]
 
 <sup>3</sup> Le principe de la progressivité doit être équitablement appliqué lors de l’imposition du revenu et de la fortune. Ce principe peut aussi être appliqué à d’autres formes d’impôt. La progression à froid doit être périodiquement compensée.
 
@@ -1158,7 +1160,7 @@ La présente Constitution entre en vigueur le 1<sup>er</sup> janvier 1988.
 
 ###### Art. 141 Abrogation de dispositions en vigueur
 
-<sup>1</sup> La Constitution du canton de Soleure, du 23 octobre 1887[^75], est abrogée. Ses art. 24, 26, 27 et 28 demeurent toutefois en vigueur jusqu’au renouvellement complet du Grand Conseil, soit au plus tard jusqu’en 1993.
+<sup>1</sup> La Constitution du canton de Soleure, du 23 octobre 1887[^76], est abrogée. Ses art. 24, 26, 27 et 28 demeurent toutefois en vigueur jusqu’au renouvellement complet du Grand Conseil, soit au plus tard jusqu’en 1993.
 
 <sup>2</sup> Les dispositions du droit en vigueur dont le contenu est contraire à la présente Constitution sont abrogées.
 
@@ -1201,7 +1203,7 @@ Jusqu’à l’adaptation de la loi sur l’organisation judiciaire, ne peuvent 
 - a. les personnes parentes par le sang ou alliées, en ligne directe ou collatérale, jusqu’au troisième degré y compris;
 - b. les époux, ainsi que les conjoints des frères et sœurs.
 
-###### Art. 149[^76] Privatisation de la Banque cantonale
+###### Art. 149[^77] Privatisation de la Banque cantonale
 
 <sup>1</sup> La Banque cantonale soleuroise est transformée en une société anonyme de droit privé, dont le canton ne peut être qu’un actionnaire minoritaire. Le Conseil d’État prend toutes les décisions nécessaires; celles-ci sont définitives.
 
@@ -1242,7 +1244,7 @@ Les chiffres renvoient aux articles et divisions d’articles de la constitution
 
 **Assistance médicales** 100<sup>2</sup>
 
-**Assurance immobilière soleuroise** 99<sup>3</sup>
+**Assurance immobilière soleuroise** 99<sup>3, 4</sup>
 
 **Assurance-maladie et accidents** 99<sup>2</sup>
 
@@ -1970,7 +1972,7 @@ Tribunaux
 **Vote**, droit de 25
 
 [^1]: Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent recueil.
-[^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
+[^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale.
 [^3]: Accepté en votation populaire du 2 déc. 2001, en vigueur depuis le 24 oct. 2002. Garantie de l’Ass. féd. du 23 sept. 2002 (FF 2002 6133 art. 1 ch. 4, 3304).
 [^4]: Accepté en votation populaire du 16 mai 2004, en vigueur depuis le 8 mars 2005. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
 [^5]: Accepté en votation populaire du 2 juin 1991, en vigueur depuis le 3 oct. 1991. Garantie de l’Ass. féd. du 3 oct. 1991 (FF 1991 IV 196 art. 1 ch. 2, III 1113).
@@ -2032,16 +2034,17 @@ Tribunaux
 [^61]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 5 4149).
 [^62]: Abrogée en votation populaire du 28 nov. 2004, avec effet au 1er août 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 2 2715).
 [^63]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 2 2715).
-[^64]: Acceptée en votation populaire du 15 mai 2022, en vigueur depuis le 1er août 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 3; 2022 2963).
-[^65]: Accepté en votation populaire du 14 avr. 2013, en vigueur depuis le 1er janv. 2014. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 4 3573).
-[^66]: Accepté en votation populaire du 15 mai 2022, en vigueur depuis le 1er août 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 3; 2022 2963).
+[^64]: Accepté en votation populaire du 22 sept. 2024, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 3, 1707).
+[^65]: Acceptée en votation populaire du 15 mai 2022, en vigueur depuis le 1er août 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 3; 2022 2963).
+[^66]: Accepté en votation populaire du 14 avr. 2013, en vigueur depuis le 1er janv. 2014. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 4 3573).
 [^67]: Accepté en votation populaire du 15 mai 2022, en vigueur depuis le 1er août 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 3; 2022 2963).
-[^68]: Abrogé en votation populaire du 26 sept. 2010, avec effet au 1er août 2012. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 5 4149).
-[^69]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juil. 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 3, 2014 8899).
-[^70]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 11 mars 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 1 193).
-[^71]: Abrogé en votation populaire du 4 déc. 1994, avec effet au 16 déc. 1994. Garantie de l’Ass. féd. du 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 5, 1995 III 1349).
-[^72]: Cette lettre n’est pas encore en vigueur. Acceptée en votation populaire du 8 mars 2015. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 4, 2015 6959).
-[^73]: Nouvelle teneur de la phrase acceptée en votation populaire du 12 juin 1994, en vigueur depuis le 12 mai 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 2 I 957).
-[^74]: Accepté en votation populaire du 25 sept. 1988, en vigueur depuis le 21 juin 1989. Garantie de l’Ass. féd. du 21 juin 1989 (FF 1989 II 882 art. 1 ch. 4 I 545).
-[^75]: Recueil officiel des lois et ordonnances du canton de Soleure [GS 60 47]
-[^76]: Accepté en votation populaire du 4 déc. 1994, en vigueur depuis le 14 mars 1996. Garantie de l’Ass. féd. du 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 5, 1995 III 1349).
+[^68]: Accepté en votation populaire du 15 mai 2022, en vigueur depuis le 1er août 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 3; 2022 2963).
+[^69]: Abrogé en votation populaire du 26 sept. 2010, avec effet au 1er août 2012. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 5 4149).
+[^70]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juil. 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 3, 2014 8899).
+[^71]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 11 mars 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 1 193).
+[^72]: Abrogé en votation populaire du 4 déc. 1994, avec effet au 16 déc. 1994. Garantie de l’Ass. féd. du 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 5, 1995 III 1349).
+[^73]: Cette lettre n’est pas encore en vigueur. Acceptée en votation populaire du 8 mars 2015. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 4, 2015 6959).
+[^74]: Nouvelle teneur de la phrase acceptée en votation populaire du 12 juin 1994, en vigueur depuis le 12 mai 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 2 I 957).
+[^75]: Accepté en votation populaire du 25 sept. 1988, en vigueur depuis le 21 juin 1989. Garantie de l’Ass. féd. du 21 juin 1989 (FF 1989 II 882 art. 1 ch. 4 I 545).
+[^76]: Recueil officiel des lois et ordonnances du canton de Soleure [GS 60 47]
+[^77]: Accepté en votation populaire du 4 déc. 1994, en vigueur depuis le 14 mars 1996. Garantie de l’Ass. féd. du 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 5, 1995 III 1349).
