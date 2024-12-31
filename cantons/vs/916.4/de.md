@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "916.4"
 title: "Ausführungsgesetz zum eidgenössischen Tierseuchengesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/916.4/versions/2204/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/916.4/versions/3437/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19400"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsgesetz zum eidgenössischen Tierseuchengesetz
 
-vom 13.11.2008 (Stand 01.01.2009)
+vom 13.11.2008 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -216,7 +216,7 @@ verordnet:
 - a) den im Staatsvoranschlag vorgesehenen Beiträgen;
 - b) eventuellen Beiträgen der Tiereigentümer;
 - c) den Einnahmen von Viehhändlerpatenten;
-- d) den Kapitalzinsen;
+- d) \* …
 - e) den Bussen der Tierseuchenpolizei und des Viehhandels;
 - f) eventuellen Schenkungen.
 
@@ -271,9 +271,11 @@ CSW RO/AGS 2008 f 115, 483 | d 123, 505
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 13.11.2008 | 01.01.2009 | Erlass | Erstfassung | RO/AGS 2008 f 115, 483 \| d 123, 505 |
+| 14.11.2024 | 01.01.2025 | Art. 27 Abs. 2, d) | aufgehoben | RO/AGS 2024-147 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 13.11.2008 | 01.01.2009 | Erstfassung | RO/AGS 2008 f 115, 483 \| d 123, 505 |
+| Art. 27 Abs. 2, d) | 14.11.2024 | 01.01.2025 | aufgehoben | RO/AGS 2024-147 |
