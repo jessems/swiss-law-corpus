@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII E/1/3/1"
 title: "Verordnung über den Vollzug der Verordnung über den Energiefonds"
 lang: "de"
-version: "2023-05-01"
-source: "https://www.lexfind.ch/tolv/243451/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249155/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7592"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ VII E/1/3/1
 Verordnung über den Vollzug der Verordnung über den
 Energiefonds
 (Energiefondsvollzugsverordnung, VV Enf)
-Vom 6. März 2018 (Stand 1. Mai 2023)
+Vom 6. März 2018 (Stand 1. Januar 2025)
 
 Der Regierungsrat,
 gestützt auf die Artikel 7–9 der Verordnung über den Energiefonds1),
@@ -51,15 +51,18 @@ der fehlenden Unterlagen gewährt. Als Stichtag für die Einreichung gilt der
 Zeitpunkt der vollständig eingereichten Unterlagen.
 4
 Die detaillierten Förderbedingungen sind den spezifischen Gesuchsformularen zu entnehmen. Die modulspezifischen Bestimmungen des durch die
-Konferenz der kantonalen Energiedirektoren am 21. August 2015 verabschiedeten harmonisierten Fördermodells (HFM 2015) sind verbindlich.
+Konferenz der kantonalen Energiedirektoren am 21. August 2015 verabschiedeten harmonisierten Fördermodells (HFM 2015) sowie von Artikel 54a
+und Anhang 6a der Energieverordnung2) sind verbindlich. *
 5
 Für einzelne Förderbereiche (z.B. Fotovoltaik) kann in begründeten Fällen
 ein vereinfachtes, einstufiges Verfahren gewählt werden. *
 1
 
 1)
+2)
 
 GS VII E/1/3
+SR 730.01
 
 SBE 2018 04
 
@@ -107,6 +110,14 @@ Art. 7 *
 
 …
 
+Art. 7a *
+
+Gesamtsanierung
+
+Für die Gesamtsanierung (mehr als 90 % aller Aussenflächen Dach und
+Fassaden) wird ein Bonusbeitrag ausbezahlt.
+1
+
 Art. 8
 
 Ersatzneubauten
@@ -119,6 +130,9 @@ Gebäudes) gewährt.
 Bei Bauvorhaben mit drei und mehr Abbruchobjekten wird der Förderbeitrag im Einzelfall pauschal festgelegt.
 1
 
+2
+
+VII E/1/3/1
 Art. 9
 
 Sanierung nach einem Niedrigenergiestandard
@@ -128,9 +142,6 @@ werden, wird ein Förderbeitrag entsprechend dem gewählten Standard pro
 Quadratmeter Energiebezugsfläche gewährt.
 1
 
-2
-
-VII E/1/3/1
 Art. 10
 
 Neubauten nach einem Niedrigenergiestandard
@@ -143,11 +154,13 @@ Art. 11
 
 Ersatz von Heizöl-, Erdgas- oder Elektroheizungen
 
-Für den Ersatz von dezentralen Elektrospeichern durch Wärmepumpen,
-Holzfeuerungen oder Anschluss an ein Fernwärmenetz wird ein Förderbeitrag gewährt. *
+Für den Ersatz von dezentralen elektrischen Widerstandsheizungen durch
+Wärmepumpen, Holzfeuerungen oder Anschluss an ein Fernwärmenetz wird
+ein Förderbeitrag gewährt. *
 2
-Beim Ersatz von dezentralen Elektro-Einzelspeichern durch Wärmepumpen, Holzzentralheizungen oder Anschluss an ein Fernwärmenetz wird an
-den Einbau des Wärmeverteilsystems ein Förderbeitrag gewährt. *
+Beim Ersatz einer bestehenden dezentralen Heizöl-, Erdgas- oder elektrischen Widerstandsheizung ohne hydraulisches Wärmeverteilsystem durch
+eine mit erneuerbaren Energien betriebene Hauptheizung mit einem hydraulischen Wärmeverteilsystem wird an den Einbau des Wärmeverteilsystems
+ein Förderbeitrag gewährt. *
 3
 Für den Ersatz von Heizöl-, Erdgas- oder zentralen Elektroheizungen im
 Nicht-Wohnbereich durch Wärmepumpen, Holzfeuerungen oder Anschluss
@@ -155,7 +168,7 @@ an ein Fernwärmenetz wird ein Förderbeitrag gewährt. *
 4
 Für den Ersatz von Heizöl-, Erdgas- oder zentralen Elektroheizungen in Gebäuden mit überwiegender Wohnnutzung durch Wärmepumpen, Holzfeuerungen oder Anschluss an ein Fernwärmenetz wird ein Förderbeitrag
 gewährt. Der Fördersatz wird ab dem 1. Januar 2028 reduziert. Massgeblich
-ist der Zeitpunkt der Eingabe des Baugesuchs. *
+ist der Zeitpunkt der Eingabe des vollständigen Fördergesuchs. *
 1
 
 Art. 12 *
@@ -173,6 +186,9 @@ Art. 13a * Fotovoltaikanlagen
 Für Fotovoltaikanlagen mit einem erhöhten Winterstromanteil wird ein Förderbeitrag gewährt (Neigungswinkelbonus).
 1
 
+3
+
+VII E/1/3/1
 Art. 14
 
 Anschluss an Wärmenetze
@@ -192,9 +208,6 @@ b.
 Wärmeerzeugungsanlagen.
 1
 
-3
-
-VII E/1/3/1
 Art. 16
 
 Förderung im Einzelfall
@@ -246,6 +259,9 @@ Für den Ersatz der Beleuchtung in Industrie, Gewerbe, Bürobauten und
 Verkaufslokalen wird ein Förderbeitrag gewährt.
 1
 
+4
+
+VII E/1/3/1
 Art. 19
 
 Energieeffizienz Gebäudetechnik
@@ -258,7 +274,7 @@ Der Beitrag wird pro Quadratmeter Energiebezugsfläche in den in der
 Norm bezeichneten sieben Gewerken festgelegt und gilt pro Gewerk.
 1
 
-4
+5
 
 VII E/1/3/1
 
@@ -543,7 +559,77 @@ Inhalt geändert
 
 SBE 2023 13
 
-5
+17.12.2024
+
+01.01.2025
+
+Art. 3 Abs. 4
+
+geändert
+
+SBE 2024 44
+
+17.12.2024
+
+01.01.2025
+
+Art. 7a
+
+eingefügt
+
+SBE 2024 44
+
+17.12.2024
+
+01.01.2025
+
+Art. 11 Abs. 1
+
+geändert
+
+SBE 2024 44
+
+17.12.2024
+
+01.01.2025
+
+Art. 11 Abs. 2
+
+geändert
+
+SBE 2024 44
+
+17.12.2024
+
+01.01.2025
+
+Art. 11 Abs. 4
+
+geändert
+
+SBE 2024 44
+
+17.12.2024
+
+01.01.2025
+
+Anhang A1
+
+Inhalt geändert
+
+SBE 2024 44
+
+17.12.2024
+
+01.01.2025
+
+Anhang A2
+
+Inhalt geändert
+
+SBE 2024 44
+
+6
 
 VII E/1/3/1
 
@@ -557,6 +643,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 3 Abs. 4
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 44
 
 Art. 3 Abs. 5
 
@@ -598,7 +694,37 @@ aufgehoben
 
 SBE 2022 02
 
+Art. 7a
+
+17.12.2024
+
+01.01.2025
+
+eingefügt
+
+SBE 2024 44
+
 Art. 11 Abs. 1
+
+04.04.2023
+
+01.05.2023
+
+geändert
+
+SBE 2023 13
+
+Art. 11 Abs. 1
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 44
+
+Art. 11 Abs. 2
 
 04.04.2023
 
@@ -610,13 +736,13 @@ SBE 2023 13
 
 Art. 11 Abs. 2
 
-04.04.2023
+17.12.2024
 
-01.05.2023
+01.01.2025
 
 geändert
 
-SBE 2023 13
+SBE 2024 44
 
 Art. 11 Abs. 3
 
@@ -637,6 +763,16 @@ Art. 11 Abs. 4
 eingefügt
 
 SBE 2023 13
+
+Art. 11 Abs. 4
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 44
 
 Art. 12
 
@@ -758,6 +894,16 @@ Inhalt geändert
 
 SBE 2023 13
 
+Anhang A1
+
+17.12.2024
+
+01.01.2025
+
+Inhalt geändert
+
+SBE 2024 44
+
 Anhang A2
 
 17.12.2019
@@ -787,6 +933,16 @@ Anhang A2
 Inhalt geändert
 
 SBE 2023 13
+
+Anhang A2
+
+17.12.2024
+
+01.01.2025
+
+Inhalt geändert
+
+SBE 2024 44
 
 Anhang A3
 
@@ -828,7 +984,7 @@ Inhalt geändert
 
 SBE 2023 13
 
-6
+7
 
 A1. Anhang: Förderbereich Gebäudehülle
 Sanierung von
@@ -842,9 +998,9 @@ U - Wert
 
 Flächenbeitrag
 
-[W / m2K]
+[W/m2K]
 
-[ Fr. / m2]
+[Fr./m2]
 
 Dach
 
@@ -901,11 +1057,20 @@ Zusatzbestimmungen
 obligatorisch.
 - Der Maximalbeitrag pro Objekt liegt bei 100 000 Franken.
 - Für Sanierungen, die bis zum 31.12.2027 abgeschlossen sind,
-werden die Beiträge um 10 Fr/m2 bzw. 5 Fr/m2 (Decke, Wand
+werden die Beiträge um 10 Fr./m2 bzw. 5 Fr./m2 (Decke, Wand
 und Boden gegen unbeheizt) erhöht.
 - Vorhaben in der Gemeinde Glarus Süd erhalten um 25 Prozent
 erhöhte Beiträge.
+Gesamtsanierungsbonus
+Bei einer Gesamtsanierung von mehr als 90 Prozent der Aussenhüllfläche (Fassade und Dach exkl. Fenster, exkl. Wand und
+Boden gegen Erdreich) unter Einhaltung der
+Einzelbauteilanforderungen besteht Anspruch auf einen
+Gesamtsanierungsbonus.
 
+Beitragsbemessung: Die Flächenbeiträge der Einzelanforderungen
+für Fassade (ohne Fenster), Dach sowie Wand und Boden gegen
+Erdreich werden um 30 Fr./m2 erhöht.
+Maximalbeitrag pro Objekt (nur Bonus): 100 000 Fr.
 Ersatzneubauten
 
 Anforderungen
@@ -919,7 +1084,7 @@ Maximalbeitrag
 
 10 000 Fr. / Objekt
 100 Fr./m2 EBF (bestehendes Objekt)
-30 000 Fr
+30 000 Fr.
 
 Zusatzbestimmungen
 - Werden bei Überbauungen mehr als drei Gebäude
@@ -930,7 +1095,7 @@ festgelegt.
 werden.
 - Die einzureichenden Unterlagen sind im Fördergesuch
 aufgeführt.
-- Die Beiträge für den Neubau nach Minergie -P oder -A können
+- Die Beiträge für den Neubau nach Minergie-P oder -A können
 zusätzlich beantragt werden.
 
 Sanierung nach
@@ -960,7 +1125,7 @@ nicht Wohnbau
 85
 
 Zusatzbestimmungen
-- Der Zusatz "Eco" wird pauschal mit 10 Franken pro
+- Der Zusatz «Eco» wird pauschal mit 10 Franken pro
 Quadratmeter Energiebezugsfläche gefördert.
 - Maximalbeitrag pro Objekt 64 000 Franken.
 - Die einzureichenden Unterlagen sind im entsprechenden
@@ -974,7 +1139,7 @@ Anforderungen
 Für Neubauten von Einfamilienhäusern, Mehrfamilienhäusern und
 Nicht-Wohnbauten in einem der Minergie Standards -P oder -A
 werden folgende Ansätze gewährt.
-Beitragsbemessung (Fr. / m2 EBF)
+Beitragsbemessung (Fr./m2 EBF)
 EFH
 Minergie-P
 Minergie-A
@@ -986,20 +1151,20 @@ MFH
 80
 150
 80
-64 000 Fr
+64 000 Fr.
 
 nicht Wohnbau
 60
 60
 
 Zusatzbestimmungen
-- Der Zusatz "Eco" wird pauschal mit 10 Franken pro
+- Der Zusatz «Eco» wird pauschal mit 10 Franken pro
 Quadratmeter Energiebezugsfläche gefördert.
 - Die einzureichenden Unterlagen sind im Fördergesuch
 aufgeführt.
 
 A2. Anhang: Förderbereich erneuerbare Energie und Haustechnik
-Ersatz von Heizöl,
+Ersatz von Heizöl-,
 Erdgas- oder
 Elektroheizungen
 
@@ -1010,9 +1175,7 @@ Ansätze gewährt.
 Beitragsbemessung
 System
 
-Beitragssatz
-
-max.
+kleiner 70 kW th
 
 Stückholz-/Pellets
 Autom. Holzheizung
@@ -1025,84 +1188,79 @@ Sole/Wasser WP
 4000 Fr.
 6000 Fr. + 250 Fr./kW th
 6000 Fr. + 250 Fr./kW th
+70 bis 500 kW th
 
-50 000 Fr.
-50 000 Fr.
-50 000 Fr.
+Autom. Holzheizung
+Luft/Wasser WP
+Wasser/Wasser WP
+Sole/Wasser WP
 
-Kombinationsförderung
-Wärmeverteilsystem *
-2000 Fr. + 100 Fr./kW th
-Fenster **
-4000 Fr.
-* Einbau Wärmeverteilsystem
-An die Erstinstallation des Wärmeverteilsystems beim Ersatz von
-Elektro-Einzelspeicher durch Wärmepumpen oder
-Holzzentralheizungen sowie beim Anschluss an ein bestehendes
-oder neues Wärmenetz, wird ein Zusatzbeitrag bezahlt.
-** Ersatz Fenster
-Die Kombination ist nur möglich mit den Fördermassnahmen M-02,
-M-03, M-04, M-05, M-06 und M-07. Die Fenster müssen
-gleichzeitig ersetzt werden wie die Heizung. Die Fenster müssen
-einen Ug-Wert von ≤ 0.7 W/m2K erreichen.
-Zusatzbestimmungen
-- Die Bedingungen des Wärmepumpen-System-Moduls (WPSM)
-sind bis 15 Kilowatt thermisch einzuhalten. Bei Leistungen über
-15 Kilowatt thermisch ist ein internationales oder nationales
-Wärmepumpen - Gütesiegel vorzuweisen.
-- Holzfeuerungen mit Qualitätssiegel der Holzenergie Schweiz
-oder gleichwertig.
-- Der Einbau einer Wärme und Stromzählung zur
-Effizienzüberwachung von Wärmepumpenanlagen wird einmalig
-pauschal mit 750 Franken gefördert.
-- Die einzureichenden Unterlagen sind im Fördergesuch
-aufgeführt.
-
-Automatische
-Holzfeuerungen
-grösser 70kW
-
-Anforderungen
-Die Anlage ersetzt eine Heizöl-, Erdgas- oder Elektroheizung. Die
-Anlage muss als Hauptheizung eingesetzt werden.
-Beitragsbemessung
-System
-
-kleiner 500 kW th
-
+360 Fr./kW th
+3200 Fr. + 120 Fr./kW th
+4800 Fr. + 360 Fr./kW th
+4800 Fr. + 360 Fr./kW th
 grösser 500 kW th
 
-ohne Wärmenetz
+Autom. Holzheizung
+Luft/Wasser WP
+Wasser/Wasser WP
+Sole/Wasser WP
 
-180 Fr./kW th
+80 000 Fr. + 200 Fr./kW th
+3200 Fr. + 120 Fr./kW th
+84 800 Fr. + 200 Fr./kW th
+84 800 Fr. + 200 Fr./kW th
 
-40 000 Fr./kW th
-+ 100 Fr./kW th
-
-mit Wärmenetz
-
-kleiner 300 kW FL
-180 Fr./kW th
-
-grösser 300 kW FL
-Förderung gem.
-Neubau/Erw.
-Wärmenetz
-
-Maximalbeitrag
-
-150 000 Fr.
-
-150 000 Fr.
-
+Maximalbeitrag: 200 000 Fr.
+Kombinationsförderung
+Fenster *
+4000 Fr.
+* Ersatz Fenster
+Die Kombination ist nur möglich mit den Fördermassnahmen M-02,
+M-03, M-04, M-05, M-06 und M-07 (Anlagen kleiner 70 kW th). Die
+Fenster müssen gleichzeitig ersetzt werden wie die Heizung. Die
+Fenster müssen einen Ug-Wert von ≤ 0.7 W/m2K erreichen.
 Zusatzbestimmungen
-- Die vollständige, termingerechte Anwendung von QM
-Holzheizwerke ist nachzuweisen.
+Allgemein:
+- Die Anlage kann bivalent mit einem weiteren erneuerbaren
+Heizsystem eingesetzt werden.
+- Maximal erlaubte fossile Spitzenlastabdeckung der
+Gesamtanlage: bis 100 kWth 0 Prozent, ab 100 kWth 10 Prozent
+des jährlichen Gesamtwärmebedarfs für Heizung und
+Warmwasser.
+
+- Fachgerechte Strom- und Wärmemessung ist über 70 kW th
+vorausgesetzt.
+- Der Förderbeitrag wird mit maximal 50 W th installierte thermische
+Nennleistung pro m2 Energiebezugsfläche (vor Sanierung)
+bemessen.
+- Bei kaskadierenden Heizsystemen der gleichen Technologie gilt
+die kumulierte Leistung.
 - Die einzureichenden Unterlagen sind im Fördergesuch
 aufgeführt.
+Wärmepumpen:
+- Förderberechtigt sind ausschliesslich ElektromotorWärmepumpen.
+- Die Bedingungen des Wärmepumpen-System-Moduls (WPSM)
+sind bis 15 kW th einzuhalten.
+- Bis 70 kW th: Der Einbau einer Wärme- und Stromzählung zur
+Effizienzüberwachung von Wärmepumpenanlagen wird einmalig
+pauschal mit 750 Franken gefördert.
+- Thermische Nennleistung über 70 kW th bei Betriebspunkt
+Luft/Wasser: A-7/W34, Sole/Wasser: B0/W34 und
+Wasser/Wasser: W10/W34 nach EN 14825.
+Holzfeuerungen:
+- grösser 70 kW th: Die vollständige, termingerechte Anwendung
+des Qualitäts-Management-Standard für Holzheizwerke ist
+nachzuweisen.
+- Anlagen mit kostendeckender Einspeisevergütung KEV:
+Förderberechtigt ist ausschliesslich die Wärmeproduktion aus
+Anlagen mit Stromproduktion, die über die energetischen
+Mindestanforderungen der KEV hinausgeht (projektspezifisch
+nachzuweisen).
 
 Thermische
-Solarnutzung
+Solarnutzung bis
+70 kWth
 (Solarkollektoren)
 
 Anforderungen
@@ -1126,14 +1284,47 @@ Die Kombination ist nur bei gleichzeitiger Realisierung wie die
 Massnahme M-08 möglich. Mindestleistung für eine
 Kombinationsförderung sind 2 kWp.
 Zusatzbestimmungen
-- Förderberechtigt sind Kollektoren mit Prüfung EN 12975-1/-2
-(Solar Keymark).
+- Die Kollektoren entsprechen den Anforderungen gemäss den
+«Erläuterungen zur Kollektorenliste.ch 12/2021» (insbesondere
+mit Label Solar Keymark, mit Prüfung EN 12975-1/-2 oder
+EN 12975-1 resp. ISO 9806).
 - Mindestens 2 Kilowatt thermische Kollektor-Nennleistung
 (Neuanlagen resp. Anlagenerweiterung).
+- Der Einbau einer Wärmemengenzählung zur Effizienzüberwachung von Solaranlagen wird einmalig pauschal mit
+500 Franken gefördert.
+- Ab 20 kW th ist eine aktive Anlagenüberwachung gemäss
+Vorgaben Swissolar zu installieren.
+- Luftkollektoren, Heutrocknungs- und Schwimmbadheizungsanlagen sind nicht förderberechtigt.
+Thermische
+Solarnutzung ab
+70 kWth
+(Solarkollektoren)
 
-- Der Einbau einer Wärmemengenzählung zur
-Effizienzüberwachung von Solaranlagen wird einmalig pauschal
-mit 500 Franken gefördert.
+Anforderungen
+Finanziell unterstützt werden Anlagen für die Wärmeerzeugung die
+eine Heizöl-, Erdgas- oder Elektroheizung ersetzen.
+Beitragsbemessung
+Beitrag
+Max. Beitrag
+
+2400 Fr. + 1000 Fr./kW
+200 000 Fr.
+
+Zusatzbestimmungen
+- Maximal erlaubte fossile Spitzenlastabdeckung der
+Gesamtanlagen: bis 100 kW 0 Prozent, ab 100 kW 10 Prozent
+des jährlichen Gesamtwärmebedarfs für Heizung und
+Warmwasser.
+- Gefördert werden Neuanlagen und Anlagenerweiterungen (kein
+reiner Ersatz bestehender Solarkollektoren).
+- Die Kollektoren entsprechen den Anforderungen gemäss den
+«Erläuterungen zur Kollektorenliste.ch 12/2021».
+- Luftkollektoren, Heutrocknungs- und Schwimmbadheizungsanlagen sind nicht förderberechtigt.
+
+- Eine aktive Anlagenüberwachung gemäss Vorgaben Swissolar
+ist zu installieren.
+- Die einzureichenden Unterlagen sind im Fördergesuch
+aufgeführt.
 Fotovoltaik mit
 erhöhter
 Winterstromproduktion
@@ -1151,7 +1342,7 @@ Die Inbetriebnahme der Anlage muss nach dem 28.02.2023 erfolgt
 sein.
 Der Beitrag darf zusammen mit anderen Beiträgen der öffentlichen
 Hand oder aus nationalen Förderprogrammen 50 Prozent der
-Investitionskosten für das einzelne Projekt nicht übersteigen
+Investitionskosten für das einzelne Projekt nicht übersteigen.
 Beitragsbemessung
 Beitrag
 Max. Beitrag pro Objekt
@@ -1159,7 +1350,7 @@ Max. Beitrag pro Objekt
 Anschluss an
 Wärmenetze
 
-250 Fr/kWp
+250 Fr./kWp
 15 000 Fr.
 
 Anforderungen
@@ -1168,26 +1359,35 @@ den Anschluss an ein neues oder bestehendes Wärmenetz werden
 folgende Ansätze gewährt.
 Beitragsbemessung
 Kategorie
-kleiner 500 kW th
+bis 70 kW th
+70 bis 500 kW th
 grösser 500 kW th
-* Wärmeverteilung
-Maximalbeitrag pro Objekt
 
 Beitragssatz
 6000 Fr. + 20 Fr./kW th
-9000 Fr. + 10 Fr./kW th
-1600 Fr. + 40 Fr./kW th
-100 000 Fr.
+8000 Fr. + 40 Fr./kW th
+18 000 Fr. + 20 Fr./kW th
 
-* Zusatz (Einbau hydraulisches Wärmeverteilsystem)
-An die Erstinstallation des Wärmeverteilsystems beim Ersatz von
-Elektro-Einzelspeicherheizungen, wird ein Zusatzbeitrag bezahlt.
+Maximalbeitrag pro Objekt
+
+200 000 Fr.
+
 Zusatzbestimmungen
-- Diese Beiträge werden auch bei Neubauten ausbezahlt.
-- Das Wärmenetz muss im Jahresmittel zu mehr als 75 Prozent mit
-Wärme aus erneuerbaren Energien betrieben werden (Abwärme
-aus KVA mindestens zu 50 Prozent mit erneuerbarer Energie).
+- Beiträge werden auch bei Neubauten ausbezahlt. Hier gilt für
+alle Kategorien ein Fördersatz von 6000 Fr. + 20 Fr./kW th.
+- Das Wärmenetz muss im Jahresmittel zu mehr als 75 Prozent
+mit Wärme aus erneuerbaren Energien betrieben werden
+(Abwärme aus KVA mindestens zu 50 Prozent mit erneuerbarer
+Energie).
+- Bezugsgrösse ist die Anschlussleistung in kW th.
+- Die Anlage kann bivalent mit einem weiteren erneuerbaren
+Heizsystem eingesetzt werden.
 
+- Der Förderbeitrag wird mit maximal 50 W th installierte
+thermische Nennleistung pro m2 Energiebezugsfläche (vor
+Sanierung) bemessen.
+- Die einzureichenden Unterlagen sind im Fördergesuch
+aufgeführt.
 Mehrfachanschluss
 an ein Wärmenetz mit
 einem
@@ -1197,27 +1397,26 @@ Beitragsbemessung (Reihenfamilienhäuser mit mehreren
 Hauseigentümern)
 Pauschale für Mehrfachanschluss
 Pro weitere Partei
-* Wärmeverteilung
-Maximalbeitrag
 
 6000 Fr.
 4000 Fr. + 20 Fr./kW th
-1600 Fr. + 40 Fr./kW th
+
+Maximalbeitrag
+
 100 000 Fr.
 
-* Zusatz (Einbau Wärmeverteilsystem)
-An die Erstinstallation des Wärmeverteilsystems beim Ersatz von
-Elektro- Einzelspeicherheizungen wird ein Zusatzbeitrag bezahlt.
 Zusatzbestimmungen
 - Diese Beiträge werden auch bei Neubauten ausbezahlt.
-- Das Wärmenetz muss im Jahresmittel zu mehr als 75 Prozent mit
-Wärme aus erneuerbaren Energien betrieben werden (Abwärme
-aus KVA mindestens zu 50 Prozent mit erneuerbarer Energie).
+- Das Wärmenetz muss im Jahresmittel zu mehr als 75 Prozent
+mit Wärme aus erneuerbaren Energien betrieben werden
+(Abwärme aus KVA mindestens zu 50 Prozent mit erneuerbarer
+Energie).
 - Die Kapazität und die Abgänge der Übergabestation sind beim
 erstmaligen Anschluss für die gesamte Siedlung auszulegen.
 Nachträgliche Anschlüsse werden nicht gefördert.
 - Für die Gesuchsabwicklung ist eine Partei zu bestimmen. Die
 Aufteilung der Fördersumme ist Sache der Hauseigentümer.
+
 Neubau / Erweiterung
 Wärmenetz
 Neubau / Erweiterung
@@ -1242,14 +1441,53 @@ Zusatzbestimmungen
 Holzheizwerke ist nachzuweisen.
 - Die Wärmelieferung erfolgt an bestehende Bauten und an
 Neubauten.
-- Das Wärmenetz muss im Jahresmittel zu mehr als 75 Prozent mit
-Wärme aus erneuerbaren Energien betrieben werden (Abwärme
-aus KVA mindestens zu 50 Prozent mit erneuerbarer Energie).
+- Zulässige fossile Spitzenlastabdeckung: bis 100 kW 0 Prozent,
+ab 100 kW maximal 10 Prozent des jährlichen
+Gesamtwärmebedarfs für Heizung und Warmwasser.
 - Der Wärmenetzbetreiber stellt dem Kanton die notwendigen
 Angaben zur Vermeidung von Doppelzählungen zur Verfügung.
 - Die einzureichenden Unterlagen sind im Fördergesuch
 aufgeführt.
 
+Dezentrale
+elektrische oder
+fossile Heizungen
+(Wärmeverteilsystem)
+
+Anforderungen
+Ersatz einer bestehenden dezentralen elektrischen
+Widerstandsheizung oder dezentralen fossilen Heizung ohne
+hydraulisches Wärmeverteilsystem durch eine mit erneuerbaren
+Energien betriebene Hauptheizung mit einem hydraulischen
+Wärmeverteilsystem.
+Beitragsbemessung
+Bis 250 m2 Energiebezugsfläche:
+Über 250 m2 Energiebezugsfläche:
+Maximalbeitrag:
+
+15 000 Fr.
+60 Fr./m2 EBF
+100 000 Fr.
+
+Zusatzbestimmungen
+- Die zu ersetzende Heizung war für die Bereitstellung der nötigen
+Heizleistung zum Erreichen der Standard-Raumtemperatur (Norm
+SIA 384.201) unerlässlich.
+- Die zu ersetzende Heizung wurden zur Deckung von über
+50 Prozent des jährlichen Heizwärmebedarfs des Gebäudes
+eingesetzt (Hauptheizung).
+- Es werden alle dezentralen Heizungen im Gebäude ersetzt.
+Ausnahmen: Handtuchradiatoren.
+- Ist der Ausbau einer elektrischen Fussbodenheizung nicht
+möglich oder unverhältnismässig, so ist diese elektrisch dauerhaft
+von der Stromversorgung zu trennen.
+- Massgebliche für die Beitragsfestsetzung ist die mit dem neuen
+hydraulischen Wärmeverteilsystem beheizte
+Energiebezugsfläche.
+- Eine Kombination mit anderen Massnahmen zum Heizungsersatz
+ist zulässig.
+- Die einzureichenden Unterlagen sind im Fördergesuch
+aufgeführt.
 Einzelfall Förderung
 
 Anforderungen
