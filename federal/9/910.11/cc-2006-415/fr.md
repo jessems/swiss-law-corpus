@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Ordonnance du 16 juin 2006 relative aux émoluments perçus par l'Office fédéral de l'agriculture (OEmol-OFAG)"
 short: "OEmol-OFAG"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-415-20240101-fr-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-415-20250101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative aux émoluments perçus<br>par l’Office fédéral de l�
 
 (OEmol-OFAG)
 
-du 16 juin 2006 (État le 1<sup>er</sup> janvier 2024)
+du 16 juin 2006 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -78,7 +78,9 @@ Annexe 1
 
 (art. 4, al. 1)
 
-|  | Francs |
+# Émoluments pour prestations et décisions
+
+|  | Francs / <br>Dépenses effectives |
 |---|---|
 | 1 Ordonnance du 22 septembre 1997 sur l’agriculture biologique[^18] |  |
 | 1.1 Examen relatif à l’autorisation d’une reconversion par étapes (art. 9) | 200 |
@@ -88,16 +90,10 @@ Annexe 1
 | 2.1 Décision de non-entrée en matière sur une demande<br>de modification des limites de zones (art. 6) | 300 |
 | 2.2 Décision matérielle sur une demande de modification<br>des limites de zones (art. 6); demande individuelle | 600 |
 | 2.3 Décision matérielle sur une demande de modification<br>des limites de zones (art. 6); plusieurs requérants | 1200 |
-| 3 Ordonnance de l’OFAG du 7 décembre 1998 concernant le contrôle des moûts de raisin, jus de raisin et vins destinés à l’exportation[^20] |  |
-| 3.1 Analyse standard pour le contrôle de la qualité de moûts et jus de raisin (art. 2, al. 1, let. a) | 180 |
-| 3.2 Analyse standard pour le contrôle de la qualité de vins et moûts de raisin partiellement fermentés (art. 2, al. 1, let. b) | 250 |
-| 3.3 Analyses supplémentaires (art. 2, al. 2): |  |
-| a. acide sorbique et natamycine (CLHP-SM) | 150 |
-| b. cendres, gravimétrie | 80 |
-| c. fer et cuivre (photométrie) | 50 |
-| d. levures et bactéries lactiques (détermination microbiologique) | 80 |
-| e. méthanol (GC) | 80 |
-| f. chlorures et sulfates (photométrie) | 50 |
+| 3 Ordonnance de l’OFAG du 1<sup>er</sup> février 2019 concernant le contrôle des moûts de raisin, jus de raisin et vins destinés à l’exportation[^20] |  |
+| 3.1 Analyse standard pour le contrôle de la qualité de moûts et jus de raisin (art. 2, al. 1, let. a) | Dépenses effectives |
+| 3.2 Analyse standard pour le contrôle de la qualité de vins et moûts de raisin partiellement fermentés (art. 2, al. 1, let. b) | Dépenses effectives |
+| 3.3 Analyses supplémentaires (art. 2, al. 2) | Dépenses effectives |
 | 4 Ordonnance du 7 décembre 1998 sur le matériel de multiplication[^21] |  |
 | 4.1 Traitement d’une demande d’inscription au catalogue national des variétés ou dans la liste des variétés (art. 4 et 9) | 150 |
 | 4.2 Contrôle des semences et des plants (art. 22, al. 4): |  |
@@ -149,14 +145,14 @@ Annexe 2
 |  | Francs<br>y compris la TVA |
 |---|---|
 | 1 Données laitières des exploitations individuelles |  |
-| 1.1 Données portant sur la production laitière des exploitations | [tab] |
+| 1.1 Données portant sur la production laitière des exploitations |  |
 | a. Livraisons mensuelles et adresse <br>(nom; prénom; rue; no; NPA; lieu) | 0.20 par producteur de lait |
 | b. Données disponibles en complément de a:– canton d’appartenance;– exploitation à l’année ou d’estivage;– région selon le cadastre de la production <br>(montagne ou plaine);– nombre de vaches laitières;– mode de production (bio ou traditionnel) | Données laitières des exploitations individuelles (a et b) 0.25 par producteur de lait |
 | c. Données disponibles en complément de a ou de a et b:– commune d’appartenance;– zone selon le cadastre de la production;– nombre d’UGB;– surface agricole utile (SAU) | Données laitières des exploitations individuelles (a et c) 0.25; (a, b et c) 0.30 par producteur de lait |
 | d. Éventuellement, données supplémentaires disponibles sur demande | au maximum 0.30 par producteur de lait |
-| 1.2 Données des exploitations portant sur la mise en valeur <br>du lait | [tab] |
+| 1.2 Données des exploitations portant sur la mise en valeur <br>du lait |  |
 | e. Quantités transformées mensuellement, par produit et <br>par utilisateur, y compris les données suivantes:– commune d’appartenance;– canton d’appartenance;– exploitation à l’année ou d’estivage;– vente directe ou non;– mise en valeur de lait bio ou non;– mise en valeur de lait produit sans ensilage ou non | 0.50 par produit transformé selon la liste des produits TSM et par utilisateur de lait; au maximum 5 par utilisateur de lait |
-| 1.3 Aucun émolument n’est prélevé | [tab] |
+| 1.3 Aucun émolument n’est prélevé |  |
 | a. de personnes soumises à annonce qui acquièrent les données annoncées par elles; |  |
 | b. pour l’acquisition de données laitières selon les annexes 1 et 2 de l’ordonnance du 30 octobre 2002 sur les interprofessions et les organisations de producteurs[^27]. |  |
 | 2 Évaluations standard |  |
@@ -223,7 +219,7 @@ Annexe 3
 [^17]: [RO 2000 2698, 2001 1191 art. 51 ch. 5, 2003 152 ch. II 5319, 2005 3035 art. 69 ch. 1]
 [^18]: RS 910.18
 [^19]: RS 912.1
-[^20]: [RO 1999 609, 2002 1381. RO 2019 669 art. 6]. Voir actuellement l’O de l’OFAG du 1er fév. 2019 (RS 916.145.211).
+[^20]: RS 916.145.211
 [^21]: RS 916.151
 [^22]: RS 916.151.1
 [^23]: RS 916.171
