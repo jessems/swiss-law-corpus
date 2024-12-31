@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/754"
 title: "Ordinanza del 2 novembre 2022 sui miglioramenti strutturali nell’agricoltura (Ordinanza sui miglioramenti strutturali, OMSt)"
 short: "OMSt"
 lang: "it"
-version: "2023-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/754/20230130/it/xml/fedlex-data-admin-ch-eli-cc-2022-754-20230130-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/754/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2022-754-20250101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sui miglioramenti strutturali nell’agricoltura
 
 (Ordinanza sui miglioramenti strutturali, OMSt)
 
-del 2 novembre 2022 (Stato 30 gennaio 2023)
+del 2 novembre 2022 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -91,7 +91,7 @@ Gli affittuari di aziende possono beneficiare di aiuti finanziari a condizione c
 - a. provvedimenti di cui all’articolo 1 capoverso 1 lettere a e c;
 - b. provvedimenti per i quali vengono concessi esclusivamente crediti di investimento.
 
-<sup>3</sup> Se vengono concessi contributi ad affittuari, deve essere concluso un contratto d’affitto di almeno 20 anni. Il contratto d’affitto va annotato nel registro fondiario se non è parte integrante del contratto di diritto di superficie.
+<sup>3</sup> Se vengono concessi contributi ad affittuari, deve essere concluso un contratto d’affitto di almeno 20 anni. Per i provvedimenti di cui all’articolo 1 capoverso 1 lettera c numero 1 deve essere concluso un contratto d’affitto con una durata residua di 10 anni. Il contratto d’affitto va annotato nel registro fondiario se non è parte integrante del contratto di diritto di superficie.[^2]
 
 <sup>4</sup> Se è concesso soltanto un credito di investimento, la durata del contratto d’affitto e del pegno immobiliare è fissata in base al termine di rimborso del credito di investimento.
 
@@ -116,11 +116,11 @@ Nei seguenti casi sono sufficienti dimensioni dell’azienda di almeno 0,60 USM:
 - b. per provvedimenti nelle zone di montagna III e IV tesi a garantire la gestione;
 - c. per provvedimenti in aree della regione di montagna e di quella collinare tesi a garantire una sufficiente densità d’insediamento.
 
-<sup>3</sup> Nel caso di provvedimenti collettivi, almeno due aziende agricole o due aziende dell’ortoflorovivaismo esercitato a titolo professionale devono comprovare dimensioni dell’azienda di 0,60 USM ciascuna.
+<sup>3</sup> Nel caso di provvedimenti collettivi che non rientrano nel capoverso 2, almeno due aziende agricole o due aziende dell’ortoflorovivaismo esercitato a titolo professionale devono comprovare dimensioni dell’azienda di 1,00 USM ciascuna.[^3]
 
 <sup>4</sup> I criteri per valutare se la densità d’insediamento di cui al capoverso 2 lettera c è a rischio sono stabiliti nell’allegato 1.
 
-<sup>5</sup> Per determinare le dimensioni dell’azienda, oltre ai coefficienti USM di cui all’articolo 3 dell’ordinanza del 7 dicembre 1998[^2] sulla terminologia agricola si applicano anche i coefficienti USM di cui all’articolo 2*a* dell’ordinanza del 4 ottobre 1993[^3] sul diritto fondiario rurale.
+<sup>5</sup> Per determinare le dimensioni dell’azienda, oltre ai coefficienti USM di cui all’articolo 3 dell’ordinanza del 7 dicembre 1998[^4] sulla terminologia agricola si applicano anche i coefficienti USM di cui all’articolo 2*a* dell’ordinanza del 4 ottobre 1993[^5] sul diritto fondiario rurale.
 
 ###### Art. 7 Autofinanziamento
 
@@ -155,7 +155,7 @@ Il Cantone può far computare nel contributo cantonale i seguenti contributi:
 
 <sup>1</sup>
 
-Per i seguenti provvedimenti sono concessi aiuti finanziari soltanto se, al momento della pubblicazione della domanda, nessuna azienda artigianale direttamente interessata nella zona d’attività determinante sul piano economico è disposta ed è in grado di adempiere in modo equivalente il compito previsto:
+Per i seguenti provvedimenti sono concessi aiuti finanziari soltanto se, al momento della pubblicazione della domanda, nessuna piccola azienda direttamente interessata nella zona d’attività determinante sul piano economico è disposta ed è in grado di adempiere in modo equivalente il compito previsto:[^6]
 
 - a. PSR;
 - b. edifici e impianti per la trasformazione, lo stoccaggio e la commercializzazione di prodotti agricoli regionali;
@@ -167,7 +167,7 @@ Per i seguenti provvedimenti sono concessi aiuti finanziari soltanto se, al mome
 
 <sup>2</sup> Prima dell’approvazione del progetto il Cantone pubblica le domande relative a provvedimenti di cui al capoverso 1 nell’organo di pubblicazione del Cantone.
 
-<sup>3</sup> Le aziende artigianali direttamente interessate nella zona d’attività determinante sul piano economico possono fare opposizione contro il cofinanziamento statale presso il servizio cantonale competente.
+<sup>3</sup> Le piccole aziende direttamente interessate nella zona d’attività determinante sul piano economico possono fare opposizione contro il cofinanziamento statale presso il servizio cantonale competente.[^7]
 
 <sup>4</sup> La determinazione della neutralità concorrenziale si fonda sul diritto cantonale.
 
@@ -223,7 +223,7 @@ I crediti di investimento sono concessi per:
 
 <sup>4</sup> Un credito di costruzione deve essere rimborsato entro tre anni. Per provvedimenti realizzati a tappe il termine di rimborso decorre dall’inizio dell’ultima tappa.
 
-<sup>5</sup> Il Cantone può computare i rimborsi annui nei contributi di cui alla presente ordinanza e all’ordinanza del 23 ottobre 2013[^4] sui pagamenti diretti (OPD).
+<sup>5</sup> Il Cantone può computare i rimborsi annui nei contributi di cui alla presente ordinanza e all’ordinanza del 23 ottobre 2013[^8] sui pagamenti diretti (OPD).
 
 # Capitolo 3: Provvedimenti del genio rurale
 
@@ -238,7 +238,7 @@ Sono concessi aiuti finanziari per i seguenti provvedimenti:
 - a. migliorie fondiarie: migliorie integrali, ricomposizioni particellari, raggruppamento di terreni in affitto e altri provvedimenti tesi a migliorare la struttura della gestione;
 - b. infrastrutture di trasporto utili per l’agricoltura: impianti di collegamento, come strade agricole, impianti a fune e impianti di trasporto analoghi;
 - c. impianti e provvedimenti nel settore del suolo e del bilancio idrico, come irrigazioni, evacuazione delle acque e miglioramenti della struttura e della composizione del suolo;
-- d. infrastrutture di base nello spazio rurale, come approvvigionamento idrico ed elettrico, collegamenti del servizio universale in luoghi non serviti da una tecnica di telecomunicazione.
+- d.[^9] infrastrutture di base nello spazio rurale: approvvigionamento idrico ed elettrico nonché collegamenti del servizio universale in luoghi non serviti da una tecnica di telecomunicazione.
 
 <sup>2</sup> I provvedimenti di cui al capoverso 1 lettera a sono esclusivamente collettivi. I provvedimenti di cui al capoverso 1 lettere b–d possono essere individuali o collettivi.
 
@@ -261,7 +261,7 @@ Sono considerati provvedimenti collettivi di ampia portata quelli collettivi che
 
 Ad accompagnamento dei provvedimenti di cui all’articolo 14 sono concessi aiuti finanziari per:
 
-- a. provvedimenti di ripristino o di sostituzione in caso di pregiudizio a biotopi degni di protezione secondo l’articolo 18 capoverso 1<sup>ter</sup> della legge del 1° luglio 1966[^5] sulla protezione della natura e del paesaggio nonché provvedimenti di sostituzione di cui all’articolo 7 della legge del 4 ottobre 1985[^6] sui percorsi pedonali e i sentieri;
+- a. provvedimenti di ripristino o di sostituzione in caso di pregiudizio a biotopi degni di protezione secondo l’articolo 18 capoverso 1<sup>ter</sup> della legge del 1° luglio 1966[^10] sulla protezione della natura e del paesaggio nonché provvedimenti di sostituzione di cui all’articolo 7 della legge del 4 ottobre 1985[^11] sui percorsi pedonali e i sentieri;
 - b. altri provvedimenti per la valorizzazione della natura e del paesaggio o per l’adempimento di altre esigenze della legislazione sulla protezione dell’ambiente, sulla protezione della natura e del paesaggio nonché sulla caccia, in particolare la promozione della biodiversità, della qualità del paesaggio e della gestione dei grandi predatori.
 
 ###### Art. 16 Aiuti finanziari per studi di base e accertamenti preliminari
@@ -296,7 +296,7 @@ Il ripristino periodico di cui al capoverso 1 lettera c comprende:
 
 ###### Art. 18 Condizioni generali
 
-<sup>1</sup> I provvedimenti sono sostenuti se vanno a beneficio di aziende agricole, aziende d’estivazione, aziende produttrici di funghi, germogli e prodotti simili, aziende dell’ortoflorovivaismo esercitato a titolo professionale oppure aziende dedite alla pesca o alla piscicoltura.
+<sup>1</sup> I provvedimenti sono sostenuti se vanno a beneficio di aziende agricole, aziende d’estivazione, aziende produttrici di funghi, germogli e prodotti simili, aziende dell’ortoflorovivaismo esercitato a titolo professionale, aziende dedite alla pesca professionale o aziende di acquacoltura.[^12]
 
 <sup>2</sup> Il finanziamento e la sopportabilità degli investimenti previsti devono essere comprovati. Come valore indicativo per la valutazione della sopportabilità si applica l’onere dei costi residui di cui all’allegato 2.
 
@@ -304,11 +304,11 @@ Il ripristino periodico di cui al capoverso 1 lettera c comprende:
 
 <sup>4</sup> Mediante crediti di investimento sono sostenuti soltanto provvedimenti collettivi.
 
-<sup>5</sup> Occorre applicare la norma SIA 406 del 1° dicembre 1991[^7] «Contenuto e presentazione dei progetti di migliorie fondiarie».
+<sup>5</sup> Occorre applicare la norma SIA 406:2024 «Contenuto e svolgimento dei miglioramenti strutturali nel settore del genio rurale»[^13].[^14]
 
 ###### Art. 19 Condizioni per provvedimenti individuali
 
-Nel caso di provvedimenti individuali, sono concessi contributi se sono adempiute le condizioni per ricevere pagamenti diretti ai sensi dell’OPD[^8].
+Nel caso di provvedimenti individuali, sono concessi contributi se sono adempiute le condizioni per ricevere pagamenti diretti ai sensi dell’OPD[^15].
 
 ###### Art. 20 Condizioni per provvedimenti collettivi
 
@@ -347,7 +347,8 @@ Oltre ai costi di cui all’articolo 10 sono computabili:
 
 - a. i costi per l’acquisto di terreni in relazione a provvedimenti di accompagnamento di cui all’articolo 15 fino a un massimo di otto volte il valore di reddito agricolo;
 - b. i costi per lavori geometrici nel caso di ricomposizioni particellari, comprese la picchettazione e la terminazione, purché tali lavori soddisfino le esigenze minime della Confederazione e siano necessari per identificare e gestire le nuove particelle;
-- c. un’indennità unica fino a un massimo di 1200 franchi per ettaro ai locatori che concedono a un’organizzazione che gestisce terreni in affitto il diritto di affittarli a terzi, a condizione che i terreni siano messi a disposizione per almeno 12 anni.
+- c. un’indennità unica fino a un massimo di 1200 franchi per ettaro ai locatori che concedono a un’organizzazione che gestisce terreni in affitto il diritto di affittarli a terzi, a condizione che i terreni siano messi a disposizione per almeno 12 anni;
+- d.[^16] i premi di assicurazioni di responsabilità civile del committente e per i lavori di costruzione.
 
 <sup>2</sup>
 
@@ -358,10 +359,10 @@ Non sono computabili in particolare:
 - c. i costi per l’acquisto di terreni che non rientrano nel capoverso 1 lettera a;
 - d. le indennità ai partecipanti per diritti di condotta e di sorgente, diritti di passo e simili nonché le indennità di coltura e per inconvenienti;
 - e. i costi per l’acquisto di pertinenze mobili e di impianti interni nonché d’esercizio e di manutenzione;
-- f. le spese amministrative, i gettoni di presenza, i premi d’assicurazione e gli interessi;
+- f.[^17] le spese amministrative, i gettoni di presenza, i premi d’assicurazione, tranne quelli di cui al capoverso 1 lettera d, e gli interessi;
 - g. nel caso di impianti di approvvigionamento elettrico, il contributo per i costi di rete per l’allacciamento alla rete di distribuzione a monte.
 
-<sup>3</sup> Nel caso di collegamenti del servizio universale nel settore delle telecomunicazioni in luoghi non serviti da una tecnica di telecomunicazione, sono computabili soltanto i costi che si deve assumere il cliente secondo l’articolo 18 capoverso 2 dell’ordinanza del 9 marzo 2007[^9] sui servizi di telecomunicazione.
+<sup>3</sup> Nel caso di collegamenti del servizio universale nel settore delle telecomunicazioni in luoghi non serviti da una tecnica di telecomunicazione, sono computabili soltanto i costi che si deve assumere il cliente secondo l’articolo 18 capoverso 2 dell’ordinanza del 9 marzo 2007[^18] sui servizi di telecomunicazione.
 
 <sup>4</sup> Nel caso di impianti per l’evacuazione delle acque e di miglioramento della struttura e della composizione del suolo, è computabile al massimo otto volte il valore di reddito agricolo del fondo.
 
@@ -467,7 +468,7 @@ Le aliquote di contributo, su richiesta del Cantone, possono essere aumentate al
 
 ###### Art. 29 Provvedimenti individuali
 
-<sup>1</sup> Sono considerati provvedimenti individuali quelli che sono realizzati da almeno un’azienda agricola o da una piccola azienda artigianale e che servono per la produzione nonché la valorizzazione di prodotti della produzione vegetale e della detenzione di animali da reddito.
+<sup>1</sup> Sono considerati provvedimenti individuali quelli che sono realizzati da almeno un’azienda agricola e che servono per la produzione nonché la valorizzazione di prodotti della produzione vegetale e della detenzione di animali da reddito.[^19]
 
 <sup>2</sup>
 
@@ -476,13 +477,15 @@ Sono concessi aiuti finanziari per provvedimenti individuali ai gestori di azien
 - a. la costruzione o l’acquisto sul libero mercato di edifici, impianti o installazioni nell’azienda di produzione per la trasformazione, lo stoccaggio o la commercializzazione di prodotti agricoli di produzione propria e regionali;
 - b. la costruzione o l’acquisto sul libero mercato di edifici di economia rurale e di edifici abitativi;
 - c. la realizzazione di impianti per migliorare la produzione di colture speciali nonché il rinnovo di colture perenni;
-- d. provvedimenti edilizi o installazioni per l’attività nei settori affini all’agricoltura.
+- d. provvedimenti edilizi o installazioni per l’attività nei settori affini all’agricoltura;
+- e.[^20] provvedimenti edilizi o installazioni per la produzione di prodotti dell’acquacoltura, alghe, insetti e altri organismi viventi che non sono prodotti valorizzabili dell’agricoltura e che servono per l’alimentazione umana o animale;
+- f.[^21] la costruzione o l’acquisto sul libero mercato di edifici e impianti per la valorizzazione della biomassa.
 
-<sup>3</sup> Ai gestori a titolo principale di un’azienda dedita alla pesca o alla piscicoltura sono concessi aiuti finanziari a favore di provvedimenti individuali per provvedimenti edilizi o installazioni per una produzione conforme alle prescrizioni determinanti della legislazione sulla protezione degli animali, nonché per la trasformazione e la commercializzazione dei prodotti della pesca indigena.
+<sup>3</sup> Ai pescatori professionisti e alle aziende di acquacoltura sono concessi aiuti finanziari quali provvedimenti individuali per provvedimenti edilizi o installazioni per una detenzione rispettosa delle esigenze degli animali, nonché per la trasformazione, lo stoccaggio e la commercializzazione dei propri prodotti.[^22]
 
 ###### Art. 30 Provvedimenti collettivi
 
-<sup>1</sup> Sono considerati provvedimenti collettivi quelli realizzati da più aziende e che non servono per la produzione di prodotti della produzione vegetale e della detenzione di animali da reddito. I progetti nelle aziende d’estivazione sono considerati provvedimenti collettivi.
+<sup>1</sup> Sono considerati provvedimenti collettivi quelli realizzati da più aziende e che non servono per la produzione di prodotti della produzione vegetale e della detenzione di animali da reddito. I progetti di aziende d’estivazione e piccole aziende artigianali sono considerati provvedimenti collettivi.[^23]
 
 <sup>2</sup>
 
@@ -490,10 +493,12 @@ Sono concessi aiuti finanziari per provvedimenti collettivi ai gestori di almeno
 
 - a. la costruzione o l’acquisto sul libero mercato di edifici, impianti o installazioni per la trasformazione, lo stoccaggio o la commercializzazione di prodotti agricoli regionali;
 - b. la costruzione o l’acquisto sul libero mercato di edifici e installazioni nonché di capanne mobili per i pastori per le aziende d’estivazione;
-- c. la costruzione o l’acquisto sul libero mercato di impianti per la produzione di energia rinnovabile a partire dalla biomassa;
+- c.[^24] la costruzione o l’acquisto sul libero mercato di edifici e impianti per la valorizzazione della biomassa;
 - d. studi di base per chiarire la fattibilità e preparare provvedimenti concreti.
 
 <sup>3</sup> Alle aziende d’estivazione sono concessi solamente aiuti finanziari per provvedimenti di cui al capoverso 2 lettere b e d.
+
+<sup>4</sup> Alle piccole aziende artigianali sono concessi solamente aiuti finanziari per provvedimenti di cui al capoverso 2 lettere a e d.[^25]
 
 ## Sezione 2: Condizioni
 
@@ -511,7 +516,7 @@ Sono concessi aiuti finanziari per provvedimenti collettivi ai gestori di almeno
 
 Il gestore di un’azienda agricola deve possedere una delle seguenti qualifiche:
 
-- a. una formazione professionale di base come agricoltore con attestato federale di capacità conformemente all’articolo 38 della legge del 13 dicembre 2002[^10] sulla formazione professionale (LFPr);
+- a. una formazione professionale di base come agricoltore con attestato federale di capacità conformemente all’articolo 38 della legge del 13 dicembre 2002[^26] sulla formazione professionale (LFPr);
 - b. una formazione professionale come contadina/responsabile d’economia domestica rurale con un attestato professionale conformemente all’articolo 43 LFPr; o
 - c. una qualifica equivalente in una professione agricola speciale.
 
@@ -521,11 +526,11 @@ Il gestore di un’azienda agricola deve possedere una delle seguenti qualifiche
 
 <sup>8</sup> L’UFAG stabilisce i contenuti e i criteri di valutazione per la gestione efficace dell’azienda.
 
-###### Art. 32 Onere sopportabile
+###### Art. 32[^27] Sopportabilità dell’investimento e redditività dell’azienda nel caso di provvedimenti individuali
 
-<sup>1</sup> Il finanziamento e la sopportabilità dell’investimento previsto devono essere dimostrati prima della concessione dell’aiuto finanziario.
+<sup>1</sup> Nel caso di provvedimenti individuali ai sensi dell’articolo 29 capoversi 1 e 2 il finanziamento e la sopportabilità dell’investimento previsto nonché la redditività dell’azienda devono essere dimostrati prima della concessione dell’aiuto finanziario.
 
-<sup>2</sup> Nel caso di investimenti superiori a 100 000 franchi, il richiedente deve comprovare, con strumenti di pianificazione adatti, per un periodo di almeno cinque anni dopo la concessione degli aiuti finanziari, che la sopportabilità è data anche con future condizioni quadro economiche. Va eseguita anche una valutazione del rischio.
+<sup>2</sup> Nel caso di investimenti di cui al capoverso 1 superiori a 500 000 franchi, il richiedente deve comprovare, con strumenti di pianificazione adatti, per un periodo di almeno cinque anni dopo la concessione degli aiuti finanziari, che la sopportabilità dell’investimento e la redditività dell’azienda sono date anche con future condizioni quadro economiche. Va eseguita anche una valutazione del rischio.
 
 ###### Art. 33 Esigenze in materia di protezione della natura, delle acque e degli animali
 
@@ -533,7 +538,7 @@ Sono concessi aiuti finanziari se dopo l’investimento sono adempiute le prescr
 
 ###### Art. 34 Condizioni supplementari per edifici di economia rurale
 
-<sup>1</sup> Gli aiuti finanziari per edifici di economia rurale sono concessi soltanto per le poste di animali da reddito agricoli la cui produzione di sostanze nutritive, ovvero azoto e fosforo, è utilizzabile per coprire il fabbisogno della propria produzione vegetale. La prova va fornita con il metodo «Suisse-Bilanz». È applicabile la versione della Guida «Suisse-Bilanz»[^11] dell’UFAG in vigore al momento dell’inoltro della richiesta. È determinante la sostanza nutritiva per la quale si raggiunge prima il limite.
+<sup>1</sup> Gli aiuti finanziari per edifici di economia rurale sono concessi soltanto per le poste di animali da reddito agricoli la cui produzione di sostanze nutritive, ovvero azoto e fosforo, è utilizzabile per coprire il fabbisogno della propria produzione vegetale. La prova va fornita con il metodo «Suisse-Bilanz». È applicabile la versione della Guida «Suisse-Bilanz»[^28] dell’UFAG in vigore al momento dell’inoltro della richiesta. È determinante la sostanza nutritiva per la quale si raggiunge prima il limite.
 
 <sup>2</sup> L’assenza di animali da reddito estivati va presa in considerazione nel calcolo della produzione di sostanze nutritive.
 
@@ -548,14 +553,21 @@ Due o più aziende che realizzano congiuntamente un edificio di economia rurale 
 - a. la comunità è riconosciuta dal servizio cantonale competente;
 - b. viene concluso un contratto di collaborazione la cui durata minima in caso di sostegno con contributi è di 15 anni e in caso di sostegno esclusivamente con crediti di investimento corrisponde alla durata del credito di investimento.
 
-###### Art. 35 Condizioni supplementari per le piccole aziende artigianali
+###### Art. 35[^29] Condizioni supplementari per la trasformazione, lo stoccaggio o la commercializzazione di prodotti agricoli regionali
 
-Alle piccole aziende artigianali sono concessi aiuti finanziari per provvedimenti di cui all’articolo 29 capoverso 2 lettera a se adempiono in via suppletiva le seguenti condizioni:
+<sup>1</sup>
 
-- a. si tratta di imprese economicamente indipendenti o di rapporti società madre-filiale a livello unico, fermo restando che l’intero gruppo deve soddisfare le condizioni del presente articolo e il proprietario dell’immobile deve essere il beneficiario dell’aiuto finanziario;
-- b. la loro attività comprende almeno il primo livello di trasformazione di materie prime agricole;
-- c. prima dell’investimento, i collaboratori non superano un tasso di occupazione complessivo del 2000 per cento o la cifra d’affari complessiva non è superiore a 10 milioni di franchi;
-- d. la cifra d’affari proviene principalmente dalla trasformazione di materie prime agricole prodotte a livello regionale o dalla loro vendita.
+Alle organizzazioni di produttori agricoli e alle piccole aziende artigianali sono concessi aiuti finanziari per provvedimenti di cui all’articolo 30 capoverso 2 lettera a se adempiono in via suppletiva le seguenti condizioni:
+
+- a. l’organizzazione o l’azienda è un’impresa economicamente indipendente o un rapporto società madre-filiale a livello unico, fermo restando che tale rapporto, nel suo insieme, deve soddisfare le condizioni del presente articolo e che la società risultante dal rapporto beneficiaria del sostegno deve essere la proprietaria dell’immobile;
+- b. i collaboratori dell’organizzazione o dell’azienda non superano un tasso di occupazione complessivo del 2000 per cento o la cifra d’affari complessiva non è superiore a 10 milioni di franchi;
+- c. la cifra d’affari dell’organizzazione o dell’azienda proviene principalmente dalla trasformazione di materie prime agricole prodotte a livello regionale o dalla loro vendita.
+
+<sup>2</sup> Nell’ambito della loro attività le piccole aziende artigianali devono comprendere il primo livello di trasformazione di materie prime agricole.
+
+<sup>3</sup> Le organizzazioni di produttori agricoli che, tramite affittuari, trasformano, stoccano o commercializzano materie prime agricole di produzione propria in impianti propri possono beneficiare di un sostegno se l’organizzazione di produttori e l’affittuario adempiono le condizioni del presente articolo.
+
+<sup>4</sup> Una materia prima agricola è considerata regionale se è stata prodotta nel bacino d’impiego rilevante per l’azienda secondo la classificazione dei bacini d’impiego 2018[^30] dell’Ufficio federale di statistica. Nel caso dei PSR il bacino è stabilito nella convenzione.
 
 ## Sezione 3: Importo dei contributi e dei crediti di investimento
 
@@ -565,11 +577,13 @@ Oltre ai costi di cui all’articolo 10 sono computabili i costi per le inchiest
 
 ###### Art. 37 Importo dei contributi e disposizioni specifiche sui provvedimenti
 
-<sup>1</sup> Le aliquote dei contributi e le disposizioni specifiche sui provvedimenti sono stabilite nell’allegato 5. Nel caso di rincaro dei costi di costruzione o per contribuire al raggiungimento degli obiettivi ambientali per l’agricoltura 2008[^12], l’UFAG può aumentare le aliquote dell’allegato 5 nella misura del 10 per cento al massimo.
+<sup>1</sup> Le aliquote dei contributi e le disposizioni specifiche sui provvedimenti sono stabilite nell’allegato 5. Nel caso di rincaro dei costi di costruzione o per contribuire al raggiungimento degli obiettivi ambientali per l’agricoltura 2008[^31], l’UFAG può aumentare le aliquote dell’allegato 5 nella misura del 10 per cento al massimo.
 
-<sup>2</sup> Nel caso di sostegno di edifici esistenti mediante aliquote forfettarie di cui all’allegato 5, i contributi forfettari sono ridotti in modo adeguato. Nel caso di edifici già sostenuti in precedenza, dai contributi massimi viene dedotto almeno il contributo federale *pro rata temporis* di cui all’articolo 67 capoverso 5 lettera c.
+<sup>2</sup> Nel caso di sostegno di edifici esistenti mediante aliquote forfettarie di cui all’allegato 5, i contributi forfettari sono ridotti in modo adeguato. Nel caso di edifici già sostenuti in precedenza, dai contributi massimi viene dedotto almeno il contributo federale *pro rata temporis* di cui all’articolo 67 capoverso 5 lettera b.[^32]
 
 <sup>3</sup> Per edifici di economia rurale per animali che consumano foraggio grezzo ed edifici alpestri sono concessi contributi per i costi suppletivi dovuti a condizioni particolarmente difficili. Questi non sono considerati nel calcolo del contributo cantonale. Per condizioni particolarmente difficili s’intendono costi di trasporto straordinari, problemi dell’area edificabile, configurazione particolare del terreno, pericoli naturali e particolarità climatiche.
+
+<sup>4</sup> Non vengono concessi contributi inferiori a 5000 franchi.[^33]
 
 ###### Art. 38 Riduzione di contributi in base alla sostanza nel caso di provvedimenti individuali
 
@@ -577,11 +591,11 @@ Oltre ai costi di cui all’articolo 10 sono computabili i costi per le inchiest
 
 <sup>2</sup> Nel caso di persone giuridiche, di società di persone e di richiedenti coniugati o in unione domestica registrata, è determinante la media aritmetica della sostanza imponibile tassata delle persone fisiche partecipanti.
 
-<sup>3</sup> I contributi per le piccole aziende artigianali non vengono ridotti in base alla sostanza.
+<sup>3</sup> ...[^34]
 
 ###### Art. 39 Importo dei crediti di investimento e disposizioni specifiche sui provvedimenti
 
-<sup>1</sup> Le aliquote dei crediti di investimento e le disposizioni specifiche sui provvedimenti sono stabilite nell’allegato 5. Nel caso di rincaro dei costi di costruzione o per contribuire al raggiungimento degli obiettivi ambientali per l’agricoltura 2008[^13], l’UFAG può aumentare le aliquote dell’allegato 5 nella misura del 10 per cento al massimo.
+<sup>1</sup> Le aliquote dei crediti di investimento e le disposizioni specifiche sui provvedimenti sono stabilite nell’allegato 5. Nel caso di rincaro dei costi di costruzione o per contribuire al raggiungimento degli obiettivi ambientali per l’agricoltura 2008[^35], l’UFAG può aumentare le aliquote dell’allegato 5 nella misura del 10 per cento al massimo.
 
 <sup>2</sup> Per il calcolo del credito di investimento, dai costi computabili vengono dedotti i contributi pubblici.
 
@@ -602,15 +616,15 @@ Oltre ai costi di cui all’articolo 10 sono computabili i costi per le inchiest
 Sono concessi aiuti finanziari per provvedimenti individuali ai gestori di aziende agricole, aziende dedite all’ortoflorovivaismo esercitato a titolo professionale e aziende produttrici di funghi, germogli e prodotti simili, per:
 
 - a. un aiuto iniziale unico per promuovere l’acquisto di aziende agricole e fondi agricoli;
-- b. l’acquisto di aziende agricole sul libero mercato da parte degli affittuari per promuovere l’acquisto di aziende agricole e fondi agricoli;
+- b.[^36] l’acquisto di superfici agricole utili sul libero mercato per promuovere l’acquisto di aziende agricole e fondi agricoli;
 - c.
-  la costruzione o l’acquisto sul libero mercato di edifici e installazioni nonché la piantagione di alberi e arbusti per promuovere la salute degli animali e una produzione particolarmente rispettosa dell’ambiente e degli animali attraverso:
+  la costruzione o l’acquisto sul libero mercato di edifici, installazioni, macchine e veicoli, nonché la piantagione di alberi da frutta e vite per promuovere la salute degli animali e una produzione particolarmente rispettosa dell’ambiente e degli animali attraverso:[^37]
   - 1. la riduzione delle emissioni di ammoniaca,
   - 2. la riduzione del carico di sostanze nocive,
   - 3. provvedimenti per la protezione del patrimonio culturale e del paesaggio,
   - 4. provvedimenti per la protezione del clima.
 
-<sup>3</sup> Ai gestori a titolo principale di un’azienda dedita alla pesca o alla piscicoltura sono concessi aiuti finanziari per il provvedimento di cui al capoverso 2 lettera a.
+<sup>3</sup> Ai pescatori professionisti sono concessi aiuti finanziari per il provvedimento di cui al capoverso 2 lettera a.[^38]
 
 <sup>4</sup> Alle aziende d’estivazione sono concessi aiuti finanziari per provvedimenti di cui al capoverso 2 lettera c.
 
@@ -647,7 +661,7 @@ Oltre ai costi di cui all’articolo 10 sono computabili:
 
 ###### Art. 45 Importo dei contributi e disposizioni specifiche sui provvedimenti
 
-<sup>1</sup> Le aliquote dei contributi e le disposizioni specifiche sui provvedimenti sono stabilite nell’allegato 6. Nel caso di rincaro dei costi di costruzione o per contribuire al raggiungimento degli obiettivi ambientali dell’agricoltura 2008[^14], l’UFAG può aumentare le aliquote dell’allegato 6 nella misura del 10 per cento al massimo.
+<sup>1</sup> Le aliquote dei contributi e le disposizioni specifiche sui provvedimenti sono stabilite nell’allegato 6. Nel caso di rincaro dei costi di costruzione o per contribuire al raggiungimento degli obiettivi ambientali dell’agricoltura 2008[^39], l’UFAG può aumentare le aliquote dell’allegato 6 nella misura del 10 per cento al massimo.
 
 <sup>2</sup> Nel caso di sostegno di edifici esistenti mediante aliquote forfettarie di cui all’allegato 6, i contributi forfettari sono ridotti in modo adeguato. Nel caso di edifici già sostenuti in precedenza, dai contributi massimi viene dedotto almeno il contributo federale *pro rata temporis* di cui all’articolo 67 capoverso 5 lettera c.
 
@@ -659,7 +673,7 @@ Oltre ai costi di cui all’articolo 10 sono computabili:
 
 ###### Art. 46 Importo dei crediti di investimento e disposizioni specifiche sui provvedimenti
 
-<sup>1</sup> Le aliquote dei crediti di investimento e le disposizioni specifiche sui provvedimenti sono stabilite nell’allegato 6. Nel caso di rincaro dei costi di costruzione o per contribuire al raggiungimento degli obiettivi ambientali dell’agricoltura 2008[^15], l’UFAG può aumentare le aliquote dell’allegato 6 nella misura del 10 per cento al massimo.
+<sup>1</sup> Le aliquote dei crediti di investimento e le disposizioni specifiche sui provvedimenti sono stabilite nell’allegato 6. Nel caso di rincaro dei costi di costruzione o per contribuire al raggiungimento degli obiettivi ambientali dell’agricoltura 2008[^40], l’UFAG può aumentare le aliquote dell’allegato 6 nella misura del 10 per cento al massimo.
 
 <sup>2</sup> Per il calcolo del credito di investimento, dai costi computabili vengono dedotti i contributi pubblici.
 
@@ -684,7 +698,7 @@ Nell’ambito dei PSR vengono sostenuti i seguenti provvedimenti:
 
 - a. i provvedimenti del genio rurale secondo il capitolo 3, quelli edilizi secondo il capitolo 4 e i provvedimenti supplementari nell’ambito dei miglioramenti strutturali secondo il capitolo 5 della presente ordinanza;
 - b. la creazione e lo sviluppo di un’attività affine all’agricoltura;
-- c. edifici e impianti per la trasformazione, lo stoccaggio e la commercializzazione di prodotti agricoli regionali;
+- c.[^41] ...
 - d. gli investimenti collettivi nell’interesse del PSR;
 - e. altri provvedimenti nell’interesse del PSR.
 
@@ -699,9 +713,9 @@ Nell’ambito dei PSR vengono sostenuti i seguenti provvedimenti:
 Vengono concessi aiuti finanziari per PSR se sono adempiute le seguenti condizioni:
 
 - a. il progetto contribuisce alla creazione di valore aggiunto nell’agricoltura e al potenziamento della collaborazione regionale;
-- b. il progetto è composto da almeno tre provvedimenti, ciascuno dei quali con la propria contabilità e il proprio ente promotore nonché un diverso indirizzo;
+- b.[^42] il progetto è composto da almeno tre provvedimenti, ciascuno dei quali con la propria contabilità e il proprio ente promotore, nonché da almeno due diversi indirizzi;
 - c. i provvedimenti si fondano su un piano globale dal punto di vista del contenuto e sono coordinati con lo sviluppo regionale, i parchi d’importanza nazionale e la pianificazione del territorio;
-- d. i membri dell’ente promotore del progetto sono per la maggior parte gestori aventi diritto ai pagamenti diretti in virtù dell’OPD[^16]; questi detengono la maggioranza dei voti.
+- d. i membri dell’ente promotore del progetto sono per la maggior parte gestori aventi diritto ai pagamenti diretti in virtù dell’OPD[^43]; questi detengono la maggioranza dei voti.
 
 <sup>2</sup> Il finanziamento e la sopportabilità dell’investimento previsto devono essere dimostrati prima della concessione dell’aiuto finanziario. La sopportabilità deve essere comprovata con strumenti di pianificazione adeguati per un periodo di almeno sette anni dopo la concessione degli aiuti finanziari.
 
@@ -723,12 +737,7 @@ Oltre ai costi di cui all’articolo 10 sono computabili:
 
 ###### Art. 50 Aliquote di contributo
 
-<sup>1</sup>
-
-Se nel quadro di un PSR vengono attuati provvedimenti del genio rurale secondo il capitolo 3, provvedimenti edilizi secondo il capitolo 4 o provvedimenti supplementari nell’ambito dei miglioramenti strutturali secondo il capitolo 5 della presente ordinanza, le aliquote di contributo per i singoli provvedimenti sono aumentate come segue:
-
-- a. per progetti di cui all’articolo 47 capoverso 1 lettera a: del 20 per cento;
-- b. per progetti di cui all’articolo 47 capoverso 1 lettera b: del 10 per cento.
+<sup>1</sup> Se nel quadro di un PSR vengono attuati provvedimenti del genio rurale secondo il capitolo 3, provvedimenti edilizi secondo il capitolo 4 o provvedimenti supplementari nell’ambito dei miglioramenti strutturali secondo il capitolo 5 della presente ordinanza, le aliquote di contributo per i singoli provvedimenti vengono aumentate del 50 per cento.[^44]
 
 <sup>2</sup> Per i costi computabili in virtù dell’articolo 49 lettere b–g, si applicano le seguenti aliquote di contributo:
 
@@ -738,14 +747,7 @@ Se nel quadro di un PSR vengono attuati provvedimenti del genio rurale secondo i
 | b. zona collinare e zona di montagna I | 37 |
 | c. zone di montagna II–IV e regione d’estivazione | 40 |
 
-<sup>3</sup>
-
-I costi computabili di cui al capoverso 2 sono ridotti nei casi seguenti:
-
-- a. creazione e sviluppo di un’attività affine all’agricoltura;
-- b. trasformazione, stoccaggio e commercializzazione di prodotti agricoli regionali;
-- c. altri provvedimenti nell’interesse del progetto globale;
-- d. provvedimenti integrati durante la fase di attuazione.
+<sup>3</sup> I costi computabili di cui al capoverso 2 vengono ridotti per provvedimenti di cui all’articolo 47 capoverso 2 lettere b ed e.[^45]
 
 <sup>4</sup> La riduzione in termini percentuali dei costi computabili è stabilita nell’allegato 7.
 
@@ -769,9 +771,9 @@ L’UFAG esprime un parere ai sensi dell’articolo 97 capoverso 2 LAgr sotto fo
 
 - a. informazione, se esiste unicamente uno studio preliminare con una stima approssimativa dei costi o se non si può stabilire quando verrà realizzato il progetto;
 - b. preavviso con l’indicazione degli oneri e delle condizioni nonché degli aiuti finanziari previsti, se esiste un progetto di massima con una stima dei costi;
-- c. corapporto vincolante, se viene effettuata una procedura di esame dell’impatto sull’ambiente ai sensi dell’articolo 22 dell’ordinanza del 19 ottobre 1988[^17] concernente l’esame dell’impatto sull’ambiente.
+- c. corapporto vincolante, se viene effettuata una procedura di esame dell’impatto sull’ambiente ai sensi dell’articolo 22 dell’ordinanza del 19 ottobre 1988[^46] concernente l’esame dell’impatto sull’ambiente.
 
-<sup>2</sup> Il Cantone trasmette all’UFAG la richiesta di parere corredata dei documenti necessari e dei dati pertinenti tramite il sistema d’informazione sui miglioramenti strutturali.
+<sup>2</sup> Il Cantone trasmette all’UFAG la richiesta di parere corredata dei documenti necessari e dei dati pertinenti tramite il sistema d’informazione secondo l’articolo 17 dell’ordinanza del 23 ottobre 2013[^47] sui sistemi d’informazione nel campo dell’agricoltura (OSIAgr).[^48]
 
 <sup>3</sup>
 
@@ -788,7 +790,7 @@ Un parere dell’UFAG non è necessario se:
 
 ###### Art. 54 Richiesta del Cantone all’UFAG
 
-<sup>1</sup> La richiesta del Cantone all’UFAG per contributi e crediti di investimento superiori a 500 000 franchi deve essere presentata tramite il sistema d’informazione sui miglioramenti strutturali.
+<sup>1</sup> La richiesta del Cantone all’UFAG per contributi e crediti di investimento superiori a 500 000 franchi deve essere presentata tramite il sistema d’informazione secondo l’articolo 17 OSIAgr[^49] [^50].
 
 <sup>2</sup>
 
@@ -804,7 +806,7 @@ Deve contenere tutta la documentazione e le informazioni utili, tuttavia almeno 
 
 <sup>4</sup> Se vengono chiesti contributi ed è necessaria un’autorizzazione edilizia secondo la legislazione sulla pianificazione del territorio, le richieste devono contenere la prova della pubblicazione nell’organo di pubblicazione del Cantone ai sensi dell’articolo 97 LAgr.
 
-<sup>5</sup> Il saldo di precedenti crediti di investimento e mutui a titolo di aiuto per la conduzione aziendale è preso in considerazione nel caso del capoverso 1.
+<sup>5</sup> ...[^51]
 
 ###### Art. 55 Procedura di approvazione
 
@@ -844,13 +846,13 @@ La convenzione disciplina in particolare:
 
 ###### Art. 57 Inizio dei lavori e acquisti
 
-<sup>1</sup> È possibile iniziare i lavori ed effettuare acquisti soltanto se l’aiuto finanziario di cui all’articolo 55 capoversi 2 e 3 è stato stabilito mediante una decisione passata in giudicato o se è stata conclusa una convenzione ai sensi dell’articolo 55. I progetti che sono eseguiti a tappe possono iniziare soltanto se la decisione di contribuzione delle singole tappe è passata in giudicato.
+<sup>1</sup> È possibile iniziare i provvedimenti pianificatori e i lavori nonché effettuare acquisti soltanto se l’aiuto finanziario di cui all’articolo 55 capoversi 2 e 3 è stato stabilito mediante una decisione passata in giudicato o se è stata conclusa una convenzione ai sensi dell’articolo 56. I progetti che sono eseguiti a tappe possono iniziare soltanto se la decisione di contribuzione delle singole tappe è passata in giudicato.[^52]
 
 <sup>2</sup> L’autorità cantonale competente può autorizzare un inizio anticipato dei lavori o un acquisto anticipato se l’attesa del passaggio in giudicato della decisione o della conclusione della convenzione recherebbe grave pregiudizio. Ciò non tange la decisione sulla concessione del contributo o sull’approvazione del credito di investimento.
 
-<sup>3</sup> Per i provvedimenti sostenuti mediante contributi, l’autorità cantonale competente può autorizzare un inizio anticipato dei lavori o un acquisto anticipato soltanto previa approvazione dell’UFAG.
+<sup>3</sup> Per i provvedimenti sostenuti mediante contributi, l’autorità cantonale competente può autorizzare un inizio anticipato dei lavori o un acquisto anticipato soltanto previa approvazione dell’UFAG. L’autorizzazione deve essere rilasciata per iscritto. L’autorità cantonale competente può autorizzare senza l’approvazione dell’UFAG l’acquisto anticipato di beni generici, macchine, veicoli e fondi agricoli fino a 500 000 franchi.[^53]
 
-<sup>4</sup> I costi per provvedimenti non edilizi che sorgono già durante l’elaborazione dei documenti nonché per prestazioni pianificatorie possono essere computati in un secondo tempo a condizione che il progetto venga attuato.
+<sup>4</sup> I costi per provvedimenti non edilizi necessari già durante l’elaborazione dei documenti per la presentazione del progetto possono essere computati nel progetto in un secondo tempo. Per provvedimenti di più ampia portata deve essere richiesto un inizio anticipato dei lavori.[^54]
 
 <sup>5</sup> In caso di inizio anticipato dei lavori o di acquisti anticipati senza autorizzazione scritta preliminare non è concesso alcun aiuto finanziario.
 
@@ -872,7 +874,7 @@ Le modifiche progettuali sostanziali necessitano dell’approvazione preliminare
 
 ###### Art. 59 Versamento dei contributi
 
-<sup>1</sup> Per ogni progetto il Cantone può richiedere pagamenti parziali in funzione dell’avanzamento dei lavori tramite il sistema d’informazione sui miglioramenti strutturali dell’UFAG.
+<sup>1</sup> Per ogni progetto il Cantone può richiedere pagamenti parziali in funzione dell’avanzamento dei lavori tramite il sistema d’informazione secondo l’articolo 17 OSIAgr[^55].
 
 <sup>2</sup> È versato sotto forma di pagamenti parziali al massimo l’80 per cento del contributo totale approvato.
 
@@ -903,10 +905,11 @@ Si può rinunciare alla menzione nel registro fondiario se:
 - c. si attuano provvedimenti del genio rurale non vincolati alle superfici, segnatamente approvvigionamento idrico ed elettrico;
 - d. si attuano provvedimenti tesi a promuovere la salute degli animali e una produzione particolarmente rispettosa dell’ambiente e degli animali;
 - e. si attuano ripristini periodici;
+- e<sup>bis</sup>.[^56] si attuano ripristini dopo danni causati dagli elementi naturali;
 - f. si attuano iniziative collettive tese a ridurre i costi di produzione;
 - g. si acquistano installazioni, macchine o veicoli.
 
-<sup>3</sup> Nei casi menzionati nel capoverso 2 lettere a–d, invece della menzione nel registro fondiario subentra una dichiarazione del proprietario dell’opera, con la quale questi si impegna a rispettare il divieto di modificare la destinazione, l’obbligo di gestione e di manutenzione, l’obbligo di restituzione e altri eventuali condizioni e oneri.
+<sup>3</sup> Nei casi menzionati nel capoverso 2 lettere a–d ed e<sup>bis</sup>, invece della menzione nel registro fondiario subentra una dichiarazione del proprietario, con la quale questi si impegna a rispettare il divieto di modificare la destinazione, l’obbligo di gestione e di manutenzione, l’obbligo di restituzione e altri eventuali condizioni e oneri.[^57]
 
 <sup>4</sup> La prova della menzione nel registro fondiario o la dichiarazione di cui al capoverso 3 devono essere presentate all’UFAG al più tardi con la domanda di pagamento finale o, per progetti eseguiti a tappe, con la prima domanda di pagamento finale di una tappa.
 
@@ -934,7 +937,7 @@ Nel caso di modifica della destinazione o di frazionamento, il Cantone richiede 
 
 Ogni anno, entro il 30 aprile, i Cantoni effettuano con la Confederazione il conteggio dei contributi di cui è stata richiesta la restituzione nell’anno precedente. Il conteggio include:
 
-- a. il numero del caso di sostegno secondo il sistema d’informazione sui miglioramenti strutturali dell’UFAG;
+- a. il numero del caso di sostegno secondo sistema d’informazione secondo l’articolo 17 OSIAgr[^58];
 - b. l’importo del contributo di cui è stata richiesta la restituzione;
 - c. una copia delle decisioni concernenti la richiesta di restituzione.
 
@@ -943,7 +946,7 @@ Ogni anno, entro il 30 aprile, i Cantoni effettuano con la Confederazione il con
 Possono essere autorizzate eccezioni al divieto di modificare la destinazione per i motivi seguenti:
 
 - a. azzonamento passato in giudicato di fondi in zone edificabili, zone di protezione delle acque S1, zone di protezione contro le piene o in altre zone protette e di utilizzazione non agricole;
-- b. autorizzazioni eccezionali passate in giudicato ai sensi dell’articolo 24 della legge del 22 giugno 1979[^18] sulla pianificazione del territorio (LPT);
+- b. autorizzazioni eccezionali passate in giudicato ai sensi dell’articolo 24 della legge del 22 giugno 1979[^59] sulla pianificazione del territorio (LPT);
 - c. riconversioni della produzione, purché il pagamento finale risalga a oltre dieci anni;
 - d. assenza del fabbisogno agricolo o costi sproporzionati come motivo della rinuncia al ripristino di edifici e impianti agricoli o di superfici agricole utili distrutti da incendi o dalla furia degli elementi;
 - e. fabbisogno in edifici e impianti nell’interesse pubblico della Confederazione, del Cantone o del Comune, nonché per le Ferrovie federali o per le strade nazionali.
@@ -969,7 +972,8 @@ Sono determinanti per l’importo di cui è richiesta la restituzione:
 | a. per i provvedimenti del genio rurale | 40 anni |
 |---|---|
 | b. per gli edifici e gli impianti a fune | 20 anni |
-| c. per le installazioni, le macchine e i veicoli nonché per i provvedimenti tesi a promuovere la salute degli animali e una produzione particolarmente rispettosa dell’ambiente e degli animali | 10 anni |
+| c.[^60] per le installazioni e i provvedimenti tesi a promuovere la salute degli animali e una produzione particolarmente rispettosa dell’ambiente e degli animali | 10 anni |
+| d.[^61] per le macchine e i veicoli | 5 anni |
 
 ###### Art. 68 Eccezioni aldivieto di frazionare
 
@@ -977,7 +981,7 @@ Possono essere autorizzate eccezioni al divieto di frazionare per i motivi segue
 
 - a. azzonamenti passati in giudicato in zone di protezione delle acque S1, zone di protezione contro le piene e in zone di protezione della natura nonché delimitazione dello spazio riservato alle acque;
 - b. azzonamenti passati in giudicato in zone edificabili o in altre zone nelle quali un’utilizzazione agricola non è più consentita;
-- c. autorizzazioni eccezionali passate in giudicato ai sensi degli articoli 24, 24*c* e 24*d* LPT[^19], anche con il necessario terreno circostante gli edifici;
+- c.[^62] autorizzazioni eccezionali passate in giudicato ai sensi degli articoli 24, 24*a,*24*c* e 24*d* LPT[^63], anche con il necessario terreno circostante gli edifici;
 - d. delimitazione lungo i margini del bosco;
 - e. permuta di porzioni di fondi di un’azienda agricola con terreni, edifici o impianti ubicati in una posizione più favorevole o più idonea per la gestione dell’azienda;
 - f. trasferimento di un edificio agricolo non più necessario, con il relativo terreno circostante, al proprietario di un’azienda agricola o di un fondo agricolo adiacente per un uso conforme alla zona, se in tal modo è possibile evitare la realizzazione di un edificio;
@@ -999,7 +1003,7 @@ Possono essere autorizzate eccezioni al divieto di frazionare per i motivi segue
 
 <sup>5</sup> Sono determinanti per l’importo di cui è richiesta la restituzione la superficie frazionata e il rapporto tra la durata di utilizzazione effettiva e quella conforme di 40 anni.
 
-<sup>6</sup> L’autorità cantonale competente ad accordare l’autorizzazione secondo la legge del 4 ottobre 1991[^20] sul diritto fondiario rurale (LDFR) può autorizzare eccezioni al divieto di frazionare ai sensi dell’articolo 60 LDFR soltanto se esiste una decisione passata in giudicato ai sensi della presente ordinanza.
+<sup>6</sup> L’autorità cantonale competente ad accordare l’autorizzazione secondo la legge del 4 ottobre 1991[^64] sul diritto fondiario rurale (LDFR) può autorizzare eccezioni al divieto di frazionare ai sensi dell’articolo 60 LDFR soltanto se esiste una decisione passata in giudicato ai sensi della presente ordinanza.
 
 ###### Art. 70 Richiesta di restituzione dei contributi e revoca dei crediti di investimento per motivi diversi dalla modifica della destinazione e dal frazionamento
 
@@ -1024,7 +1028,7 @@ Il Cantone richiede la restituzione del contributo o revoca il credito di invest
 
 <sup>3</sup> In caso di richiesta di restituzione dei contributi e di revoca dei crediti di investimento ai sensi del capoverso 1 lettera e, l’importo di cui è richiesta la restituzione o la revoca equivale all’utile da alienazione. Quest’ultimo si calcola in base alla differenza tra il prezzo d’alienazione e il valore d’imputazione. È consentito dedurre compensi in natura, imposte e tasse di diritto pubblico. I valori d’imputazione sono stabiliti nell’allegato 8. L’UFAG può modificare i valori d’imputazione dell’allegato 8.
 
-<sup>4</sup> La richiesta di restituzione di un contributo ai sensi del capoverso 1 lettere a–d può essere calcolata in base al rapporto tra la durata di utilizzazione effettiva e quella conforme di cui all’articolo 67 capoverso 5.
+<sup>4</sup> La richiesta di restituzione di un contributo ai sensi del capoverso 1 lettere a–e è calcolata in base al rapporto tra la durata di utilizzazione effettiva e quella conforme di cui all’articolo 67 capoverso 5.[^65]
 
 <sup>5</sup> La richiesta di restituzione di un contributo ai sensi del capoverso 1 lettere f–l non può essere ridotta.
 
@@ -1034,24 +1038,24 @@ Il Cantone richiede la restituzione del contributo o revoca il credito di invest
 
 ###### Art. 71 Gestione del fondo di rotazione
 
-<sup>1</sup> Il Cantone presenta all’UFAG la richiesta di fondi federali in funzione del fabbisogno tramite il sistema d’informazione sui miglioramenti strutturali.
+<sup>1</sup> Il Cantone presenta all’UFAG la richiesta di fondi federali in funzione del fabbisogno tramite il sistema d’informazione secondo l’articolo 17 OSIAgr[^66].
 
 <sup>2</sup> L’UFAG esamina la richiesta di ciascun Cantone e gli versa i fondi federali rimborsabili nell’ambito dei crediti autorizzati.
 
 <sup>3</sup>
 
-Il Cantone notifica all’UFAG entro il 10 gennaio, tramite il sistema d’informazione sui miglioramenti strutturali, i seguenti saldi al 31 dicembre dell’esercizio contabile precedente:
+Il Cantone notifica all’UFAG entro il 10 gennaio, tramite il sistema d’informazione secondo l’articolo 17 OSIAgr, i seguenti saldi al 31 dicembre dell’esercizio contabile precedente corredati di tutti i documenti pertinenti:[^67]
 
 - a. il saldo totale dei fondi federali;
 - b. gli interessi maturati;
 - c. la liquidità;
 - d. la somma dei crediti di investimento concessi ma non ancora versati.
 
-<sup>4</sup> Il Cantone gestisce mediante contabilità separata i fondi messi a disposizione dalla Confederazione ed entro fine aprile presenta il consuntivo annuale all’UFAG tramite il sistema d’informazione sui miglioramenti strutturali.
+<sup>4</sup> Il Cantone gestisce mediante contabilità separata i fondi messi a disposizione dalla Confederazione ed entro fine aprile presenta il consuntivo annuale all’UFAG tramite il sistema d’informazione secondo l’articolo 17 OSIAgr.[^68]
 
 <sup>5</sup>
 
-Notifica all’UFAG entro il 15 luglio, tramite il sistema d’informazione sui miglioramenti strutturali, i seguenti saldi al 30 giugno:
+Notifica all’UFAG entro il 15 luglio, tramite il sistema d’informazione secondo l’articolo 17 OSIAgr, i seguenti saldi al 30 giugno:[^69]
 
 - a. la liquidità;
 - b. la somma dei crediti di investimento concessi ma non ancora versati.
@@ -1087,11 +1091,19 @@ Dopo aver sentito il Cantone, l’UFAG può richiedere la restituzione dei fondi
 
 ###### Art. 75 Abrogazione di un altro atto normativo
 
-L’ordinanza del 7 dicembre 1998[^21] sui miglioramenti strutturali è abrogata.
+L’ordinanza del 7 dicembre 1998[^70] sui miglioramenti strutturali è abrogata.
 
 ###### Art. 76 Modifica di altri atti normativi
 
 La modifica di altri atti normativi è disciplinata nell’allegato 9.
+
+###### Art. 76a[^71] Disposizioni transitorie della modifica del 6 novembre 2024
+
+<sup>1</sup> Per i progetti per i quali è stato emesso un preavviso ai sensi dell’articolo 52 capoverso 1 lettera b prima dell’entrata in vigore della modifica del 6 novembre 2024, durante la durata di validità del preavviso si applicano l’allegato 5 numero 5 e l’allegato 7 in virtù del diritto anteriore.
+
+<sup>2</sup> L’allegato 6 numero 3.2.1 non è applicabile ai robot per i campi acquistati prima dell’entrata in vigore della modifica del 6 novembre 2024.
+
+<sup>3</sup> L’allegato 6 numero 3.4.1 non è applicabile ai trattori acquistati prima dell’entrata in vigore della modifica del 6 novembre 2024.
 
 ###### Art. 77 Entrata in vigore
 
@@ -1187,8 +1199,9 @@ Allegato 4
 | b. Protezione del suolo o garanzia della qualità delle superfici per l’avvicendamento delle colture | Superficie interessata: 10–33 % del comprensorio | Superficie interessata: 34–66 % del comprensorio | Superficie interessata: 67–100 % del comprensorio | Adeguamento di provvedimenti di gestione, siepi, strisce inerbite, realizzazione del progetto generale di evacuazione delle acque PGEA, ecc. oppure:<br>provvedimenti per la garanzia della qualità delle superfici per l’avvicendamento delle colture SAC (p. es. rinnovo di drenaggi su SAC, ripristino di SAC, miglioramento della fertilità del suolo) |
 | c. Provvedimenti ecologici particolari | Elementi ecologici<br>locali fissi* | Elementi ecologici estesi fissi* | Elementi ecologici estesi fissi* con interconnessione | Impianto/protezione di biotopi, habitat, alberi da frutto ad alto fusto, alberi nei campi o muri a secco, realizzazione di margini boschivi stratificati al di fuori della superficie agricola utile, ecc. |
 | d. Paesaggi rurali o edifici d’importanza storico-culturale | Salvaguardia e valorizzazione isolata di elementi paesaggistici caratteristici | Piccoli ripristini di edifici tradizionali o valorizzazione locale di elementi paesaggistici caratteristici | Grandi ripristini di edifici tradizionali o valorizzazione estesa di elementi paesaggistici caratteristici | Edifici caratteristici per il paesaggio e meritevoli di essere salvaguardati, vie storiche, paesaggi terrazzati, paesaggi con siepi, selve castanili, foresta-pascolo, siti dell’Inventario federale dei paesaggi, siti e monumenti naturali, ecc. |
-| e. Produzione di energie rinnovabili | Copertura > 50 % del fabbisogno in elettricità o calore del settore agricolo nel comprensorio | Copertura > 75 % del fabbisogno in elettricità o calore del settore agricolo nel comprensorio | Copertura > 100 % del fabbisogno in elettricità o calore del settore agricolo nel comprensorio | Elettricità prodotta da impianti quali collettori solari, centrali idroelettriche, pale eoliche, impianti di biogas, impianti termici alimentati a legna, ecc. Sostegno dei costi dell’impianto giusta gli art. 106 cpv. 1 lett. c, cpv. 2 lett. d e 107 cpv. 1 lett. b LAgr. |
-| f. Impiego di tecnologie rispettose delle risorse | Superficie interessata: 10–33 % del comprensorio | Superficie interessata: 34–66 % del comprensorio | Superficie interessata: 67–100 % del comprensorio | Tecnologie rispettose delle risorse con tecnica a basso consumo di energia o acqua, p. es. irrigazione a goccia, pompa solare, impianti regolati in funzione del fabbisogno |
+| e. Produzione di energie rinnovabili | Copertura > 50 % del fabbisogno in elettricità o calore del settore agricolo nel comprensorio | Copertura > 75 % del fabbisogno in elettricità o calore del settore agricolo nel comprensorio | Copertura > 100 % del fabbisogno in elettricità o calore del settore agricolo nel comprensorio | Elettricità prodotta da impianti quali collettori solari, centrali idroelettriche, pale eoliche, impianti di biogas, impianti termici alimentati a legna ecc. |
+| o |  |  |  |  |
+| Impiego di tecnologie rispettose delle risorse | Superficie interessata: 10–33 % del comprensorio | Superficie interessata: 34–66 % del comprensorio | Superficie interessata: 67–100 % del comprensorio | Tecnologie rispettose delle risorse con tecnica a basso consumo di energia o acqua, p. es. irrigazione a goccia, pompa solare, impianti regolati in funzione del fabbisogno |
 
 *fisso = garantito a lungo termine, p. es. mediante menzione nel registro fondiario o delimitazione nel piano d’utilizzazione
 
@@ -1198,15 +1211,15 @@ locale: provvedimenti in una parte del comprensorio
 
 esteso: provvedimenti distribuiti sull’intero comprensorio
 
-## 2. Graduazione dei contributi supplementari per i ripristini
+## 2. Graduazione dei contributi supplementari per i ripristini e la messa in sicurezza
 
 Criterio per l’aumento è l’implicazione (portata/ripartizione) in riferimento al territorio comunale.
 
 | Volume | Contributo supplementare |
 |---|---|
-| Ripristini isolati | + 2 % |
-| Ripristini locali | + 4 % |
-| Ripristini estesi | + 6 % |
+| Ripristini e messa in sicurezza isolati | + 2 % |
+| Ripristini e messa in sicurezza locali | + 4 % |
+| Ripristini e messa in sicurezza estesi | + 6 % |
 
 ## 3. Graduazione dei contributi supplementari per condizioni particolarmente difficili
 
@@ -1239,22 +1252,23 @@ Allegato 5
 
 ### 1.1 Aliquote
 
-| Provvedimento | Indicazione in | Contributo |  | Credito di investimento |
+| Provvedimento | Indicazione in | Contributo | Credito <br>di investimento |  |
 |---|---|---|---|---|
-|  |  | Zona collinare e zona di montagna I | Zone di montagna II–IV | Tutte le zone |
-| Contributi massimi per azienda | fr. | 155 000 | 215 000 | – |
-| Stalla per UBG | fr. | 1 700 | 2 700 | 6 000 |
-| Magazzini per foraggio e paglia per m<sup>3</sup> | fr. | 15 | 20 | 90 |
-| Impianto per il deposito di concimi aziendali per m<sup>3</sup> | fr. | 22,50 | 30 | 110 |
-| Rimessa per m<sup>2</sup> | fr. | 25 | 35 | 190 |
+|  |  | Zona collinare <br>e zona di montagna I | Zone di <br>montagna II–IV | Tutte le zone |
+| Contributi massimi per azienda | fr. | 183 000 | 254 000 | – |
+| Stalla per UBG | fr. | 2 000 | 3 190 | 7 080 |
+| Magazzini per foraggio e paglia per m<sup>3</sup> | fr. | 18 | 24 | 106 |
+| Impianto per il deposito di concimi aziendali per m<sup>3</sup> | fr. | 26 | 35 | 130 |
+| Rimessa per m<sup>2</sup> | fr. | 29 | 41 | 224 |
 | Costi suppletivi a causa di condizioni particolarmente difficili | % | 40 | 50 | – |
 
 ### 1.2 Disposizioni specifiche
 
 - 1.2.1 Se la superficie agricola utile computabile è situata in diverse zone, per il calcolo degli aiuti finanziari si applica l’aliquota della zona nella quale sono situati più di due terzi della superficie agricola utile oppure, se la superficie agricola utile non è situata per più di due terzi in una zona, il valore medio delle aliquote delle zone maggiormente interessate.
-- 1.2.2 I costi suppletivi dovuti a condizioni particolarmente difficili non sono considerati per i contributi massimi per azienda.
+- 1.2.2 I costi suppletivi dovuti a condizioni particolarmente difficili non sono considerati per i contributi massimi per azienda. I costi suppletivi per difficoltà riscontrate soltanto durante i lavori di costruzione possono essere reclamati anche dopo l’inizio dei lavori.
 - 1.2.3 Le rimesse e i magazzini per foraggio e paglia sono sostenuti anche nelle aziende senza animali che consumano foraggio grezzo.
 - 1.2.4 Le conigliere sono sostenute con le stesse aliquote applicate agli edifici di economia rurale per animali che consumano foraggio grezzo.
+- 1.2.5 Per le comunità aziendali i contributi massimi si applicano a ciascuna azienda interessata.
 
 ## 2. Aiuti finanziari per edifici alpestri
 
@@ -1275,6 +1289,8 @@ Allegato 5
 
 - 2.2.1 Per sostenere finanziariamente locali e installazioni per la fabbricazione e lo stoccaggio di formaggio devono essere trasformati almeno 800 kg di latte per UBG animali munti.
 - 2.2.2 Per UBG animali munti è sostenuta finanziariamente al massimo una posta di suini da ingrasso.
+- 2.2.3 Se non vengono concessi contributi per edifici alpestri, viene versato il doppio dell’aliquota dei crediti di investimento.
+- 2.2.4 I costi suppletivi per difficoltà riscontrate soltanto durante i lavori di costruzione possono essere reclamati anche dopo l’inizio dei lavori.
 
 ## 3. Aliquote per crediti di investimento per edifici di economia rurale particolarmente rispettosi degli animali per suini e pollame
 
@@ -1287,35 +1303,39 @@ Allegato 5
 
 ## 4. Crediti di investimento per edifici abitativi
 
-### 4.1 Aliquote
+### 4.1 Aliquote e disposizioni specifiche
 
-| Provvedimento | Credito di <br>investimento in fr. |
-|---|---|
-| Nuova abitazione del capoazienda con alloggio per anziani | 200 000 |
-| Nuova abitazione del capoazienda | 160 000 |
-| Nuovo alloggio per anziani | 120 000 |
+- 4.1.1 Il credito di investimento per l’abitazione del capoazienda ammonta al massimo al 50 per cento dei costi computabili, tuttavia al massimo a 200 000 franchi.
+- 4.1.2 Il sostegno finanziario è limitato a un’abitazione del capoazienda per azienda. Nel caso delle comunità aziendali il sostegno finanziario è limitato a un’abitazione del capoazienda per azienda interessata.
 
 ### 4.2 Disposizioni specifiche
 
 - 4.2.1 Il credito di investimento ammonta al massimo al 50 per cento dei costi computabili, tuttavia al massimo all’importo forfettario in caso di nuova costruzione.
 - 4.2.2 Il sostegno finanziario è limitato al massimo a due abitazioni per azienda (abitazione del capoazienda e alloggio per anziani).
 
-## 5. Aliquote per aiuti finanziari per la trasformazione, lo stoccaggio o la commercializzazione
+## 5. Aiuti finanziari per la trasformazione, lo stoccaggio o la commercializzazione
 
-| Provvedimento | Indicazione in | Contributo |  | Credito di investimento |
-|---|---|---|---|---|
-|  |  | Zona di <br>montagna I | Zone di <br>montagna II–IV<br>e regione <br>d’estivazione | Tutte le zone |
-| Trasformazione, stoccaggio o commercializzazione di prodotti agricoli di produzione propria e regionali (provvedimento individuale) | % | 28 | 31 | 50 |
-| Trasformazione, stoccaggio o commercializzazione di prodotti agricoli regionali (provvedimento collettivo) | % | 30 | 33 | 50 |
+### 5.1 Aliquote
+
+| Provvedimento | Indicazione in | Contributo |  |  | Credito <br>di investimento |
+|---|---|---|---|---|---|
+|  |  | Zona <br>di pianura <br>e collinare | Zona di <br>montagna I | Zone di <br>montagna II–IV<br>e regione d’estivazione | Tutte le zone |
+| Provvedimenti individuali e collettivi | % | 10 | 23 | 26 | 50 |
+
+### 5.2 Disposizioni specifiche
+
+- 5.2.1 Vengono sostenuti solo edifici e impianti dai costi contenuti riguardanti prodotti che servono per l’alimentazione o per altri scopi umani.
+- 5.2.2 Nel quadro di un PSR si può derogare alla disposizione specifica di cui al numero 5.2.1 se ciò è nell’interesse del progetto globale.
 
 ## 6. Aliquote per crediti di investimento per altri provvedimenti edilizi
 
 Il credito di investimento per i seguenti provvedimenti ammonta al massimo al 50 per cento dei costi computabili per investimenti:
 
-- a. nella produzione di colture speciali, nonché in aziende produttrici di funghi, germogli e prodotti simili;
-- b. in aziende dedite alla pesca e alla piscicoltura;
+- a. nella produzione di colture speciali, in aziende dell’ortoflorovivaismo esercitato a titolo professionale e in aziende produttrici di funghi, germogli e prodotti simili;
+- b. nella produzione, nella trasformazione, nello stoccaggio e nella commercializzazione di prodotti di aziende dedite alla pesca professionale e di acquacoltura;
 - c. nell’attività in settori affini all’agricoltura;
-- d. nella produzione collettiva di energie rinnovabili a partire dalla biomassa.
+- d. nella valorizzazione della biomassa;
+- e. nella produzione di prodotti dell’acquacoltura, alghe e insetti nonché altri organismi viventi.
 
 ## 7. Aliquote per aiuti finanziari per studi di base
 
@@ -1334,13 +1354,13 @@ Allegato 6
 
 - 1.1 L’importo del credito di investimento per l’aiuto iniziale è graduato in base alle dimensioni dell’azienda. Per le aziende con 1 USM, l’importo forfettario ammonta a 125 000 franchi e aumenta di 25 000 franchi per ogni 0,5 USM supplementare.
 - 1.2 Nelle aree di cui all’articolo 6 capoverso 2 lettere b e c, anche le aziende con meno di 1 USM ricevono un credito di investimento per l’aiuto iniziale di 100 000 franchi.
-- 1.3 I gestori a titolo principale di un’azienda dedita alla pesca o alla piscicoltura ricevono un credito di investimento per l’aiuto iniziale di 110 000 franchi.
+- 1.3 I pescatori professionisti e i gestori di un’azienda di acquacoltura ricevono un credito di investimento per l’aiuto iniziale di 110 000 franchi.
 
 ## 2. Aliquote per crediti di investimento per provvedimenti per promuovere l’acquisto di aziende agricole e fondi agricoli (art. 40 cpv. 2 lett. b)
 
-| Provvedimento | Credito di <br>investimento in % |
+| Provvedimento | Credito di investimento in % |
 |---|---|
-| Acquisto di aziende agricole sul libero mercato da parte degli affittuari | 50 |
+| Acquisto di superfici agricole utili sul libero mercato | 50 |
 
 ## 3. Aiuti finanziari per provvedimenti tesi a promuovere la salute degli animali e una produzione particolarmente rispettosa dell’ambiente e degli animali (art. 40 cpv. 2 lett. c)
 
@@ -1369,7 +1389,7 @@ Gli impianti di depurazione dell’aria di scarico e per l’acidificazione del 
 
 #### 3.2.1 Aliquote
 
-| Provvedimento | Indicazione <br>in | Contributo | Credito di investimento | Supplemento a tempo determinato |  |
+| Provvedimento | Indicazione in | Contributo | Credito <br>di investimento | Supplemento <br>a tempo determinato |  |
 |---|---|---|---|---|---|
 |  |  |  |  | Contributo | Scadenza a fine |
 | Area di riempimento e piazzale di lavaggio di irroratrici e nebulizzatori per m<sup>2</sup> | fr. | 75 | 75 | – | – |
@@ -1379,18 +1399,22 @@ Gli impianti di depurazione dell’aria di scarico e per l’acidificazione del 
 | Impianto di varietà robuste di frutta a nocciolo e a granelli per ha | fr. | 7 000 | 7 000 | 7 000 | 2030 |
 | Impianto di varietà robuste di vite per ha | fr. | 10 000 | 10 000 | 10 000 | 2030 |
 | Bonifica di edifici di economia rurale contaminati da policlorobifenili (PCB) | % | 25 | 50 | 25 | 2026 |
+| Nuovi robot per i campi | % | 10 | – | – | – |
 
 #### 3.2.2 Disposizioni specifiche
 
 - a. La superficie computabile per un’area di riempimento e un piazzale di lavaggio ammonta al massimo a 80 m<sup>2</sup>.
 - b. La superficie computabile per la copertura corrisponde al massimo alla superficie coperta dell’area di riempimento e del piazzale di lavaggio.
-- c. Il contributo federale per lo stoccaggio e l’evaporazione dell’acqua di lavaggio ammonta al massimo a 5 000 franchi.
+- c. Il contributo federale per lo stoccaggio e l’evaporazione dell’acqua di lavaggio ammonta al massimo a 5000 franchi per provvedimento.
 - d. Se, anziché essere fatta evaporare, l’acqua di lavaggio viene filtrata, il contributo forfettario per l’impianto di filtraggio ammonta al massimo a 5 000 franchi.
 - e. Le esigenze per la realizzazione tecnico-edilizia e per la gestione dell’area di riempimento e del piazzale di lavaggio vanno applicate secondo le indicazioni del servizio fitosanitario cantonale o del servizio cantonale della protezione delle acque.
 - f. L’UFAG determina le varietà che danno diritto agli aiuti finanziari, le pubblica e ne tiene costantemente aggiornata la lista secondo le nuove conoscenze nel campo della ricerca.
-- g. L’impianto di varietà di frutta a nocciolo e a granelli è sostenuto soltanto se si tratta di frutteti ai sensi dell’articolo 22 capoverso 2 dell’ordinanza del 7 dicembre 1998[^22] sulla terminologia agricola.
+- g. L’impianto di varietà di frutta a nocciolo e a granelli è sostenuto soltanto se si tratta di frutteti ai sensi dell’articolo 22 capoverso 2 dell’ordinanza del 7 dicembre 1998[^72] sulla terminologia agricola.
 - h. La superficie minima per l’impianto è di 25 are.
 - i. Per la bonifica di edifici di economia rurale contaminati da PCB sono computabili i costi del campionamento delle sostanze nocive, dei lavori per gli interventi edilizi di bonifica e dello smaltimento.
+- j. I provvedimenti riguardanti le aree di riempimento e i piazzali di lavaggio sono promossi sino a fine 2028.
+- k. Le varietà robuste sono promosse sino a fine 2034.
+- l. I robot per i campi sono promossi sino a fine 2030.
 
 ### 3.3 Provvedimenti per la protezione del patrimonio culturale e del paesaggio
 
@@ -1403,43 +1427,49 @@ Gli impianti di depurazione dell’aria di scarico e per l’acidificazione del 
 
 #### 3.3.2 Disposizioni specifiche
 
-I costi suppletivi per l’integrazione ideale degli edifici nel paesaggio devono essere comprovati in base a un confronto dei costi. Gli interessi della protezione del paesaggio al di fuori di un inventario federale sono presi in considerazione a condizione che esista una strategia cantonale corrispondente.
+- a. I costi suppletivi sul piano edilizio per l’integrazione ideale degli edifici agricoli nel paesaggio e per esigenze nel campo della conservazione dei monumenti sono sostenuti solo all’interno di inventari federali. Devono essere comprovati in base a un confronto dei costi.
+- b. La demolizione è promossa sino a fine 2025.
 
 ### 3.4 Provvedimenti per la protezione del clima
 
 #### 3.4.1 Aliquote
 
-| Provvedimento | Contributo <br>in % | Credito di investimento in % |
-|---|---|---|
-| Edifici, impianti e installazioni per la produzione o lo stoccaggio di energia sostenibile prevalentemente per l’autoapprovvigionamento | 25 | 50 |
+| Provvedimento | Indica-zione in | Contributo | Credito <br>di investimento |
+|---|---|---|---|
+| Edifici, impianti e installazioni per la produzione o lo stoccaggio di energia sostenibile prevalentemente per l’autoapprovvigionamento, per kW (produzione) o per kWh (stoccaggio) | fr. | 100 | 100 |
+| Nuovi trattori agricoli a motore elettrico a partire da 30 kW, per kW | fr. | 100 | – |
 
 #### 3.4.2 Disposizioni specifiche
 
-I contributi sono versati solo per edifici, impianti e installazioni che non sono sostenuti mediante altri programmi di promozione della Confederazione, come la rimunerazione per l’immissione di elettricità orientata ai costi.
+- a. I contributi sono versati solo per edifici, impianti o installazioni che non sono sostenuti mediante altri programmi di promozione della Confederazione, come la rimunerazione unica.
+- b. Edifici, impianti e installazioni per la produzione o lo stoccaggio di energia sostenibile sono promossi sino a fine 2026.
+- c. I trattori sono promossi sino a fine 2028.
 
-## 4. Aliquote per aiuti finanziari per provvedimenti di promozione della collaborazione interaziendale (art. 41 cpv. 2)
+## 4. Aiuti finanziari per provvedimenti di promozione della collaborazione interaziendale (art. 41 cpv. 2)
 
-| Provvedimento | Indicazione <br>in | Contributo |  |  | Credito di investimento |
+### 4.1 Aliquote
+
+| Provvedimento | Indicazione in | Contributo | Credito <br>di investimento |  |  |
 |---|---|---|---|---|---|
-|  |  | Zona <br>di pianura | Zona collinare e zona di montagna I | Zone di montagna II–IV<br>e regione d’estivazione | Tutte le zone |
+|  |  | Zona <br>di pianura | Zona collinare <br>e zona di <br>montagna I | Zone di <br>montagna II–IV<br>e regione d’estivazione | Tutte le zone |
 | Iniziative collettive tese a ridurre i costi di produzione | % | 27 | 30 | 33 | – |
-| Costituzione di organizzazioni di solidarietà attive nell’agricoltura e nell’ortoflorovivaismo nell’ambito della produzione e della gestione aziendale agricola o ortoflorovivaistica conforme al mercato o l’estensione della loro attività | % | – | – | – | 50 |
+| Organizzazioni di solidarietà attive nell’agricoltura e nell’ortoflorovivaismo | % | – | – | – | 50 |
 | Acquisto congiunto di macchine e veicoli | % | – | – | – | 50 |
+
+### 4.2 Disposizioni specifiche
+
+I provvedimenti possono essere attuati anche nel caso di comunità aziendali.
 
 Allegato 7
 
 (art. 50 cpv. 4)
 
-# Costi computabili determinanti per progetti di sviluppo regionale
+# Riduzione in termini percentuali dei costi computabili per progetti di sviluppo regionale
 
-Riduzione in termini percentuali dei costi computabili per provvedimento
-
-| Provvedimento | Riduzione dei costi computabili in per cento |
+| Provvedimento | Riduzione dei costi <br>computabili in per cento |
 |---|---|
-| Creazione e sviluppo di un’attività affine all’agricoltura | 20 |
-| Trasformazione, stoccaggio e commercializzazione di prodotti agricoli regionali | 33 |
-| Altri provvedimenti nell’interesse del progetto globale | min. 50 |
-| Provvedimenti integrati durante la fase di attuazione | min. 5 |
+| Creazione e sviluppo di un’attività affine all’agricoltura (art. 47 cpv. 2 lett. b) | 20 |
+| Altri provvedimenti nell’interesse del PSR (art. 47 cpv. 2 lett. e) | min. 50 |
 
 Allegato 8
 
@@ -1467,28 +1497,78 @@ Allegato 9
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^23]
+...[^73]
 
 [^1]: RS 910.1
-[^2]: RS 910.91
-[^3]: RS 211.412.110
-[^4]: RS 910.13
-[^5]: RS 451
-[^6]: RS 704
-[^7]: La norma può essere richiesta a pagamento alla Società svizzera degli ingegneri e degli architetti, www.sia.ch > Servizi > SIA-norm. È consultabile gratuitamente presso l’Ufficio federale dell’agricoltura, Schwarzenburgstrasse 165, 3003 Berna.
+[^2]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^3]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^4]: RS 910.91
+[^5]: RS 211.412.110
+[^6]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^7]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
 [^8]: RS 910.13
-[^9]: RS 784.101.1
-[^10]: RS 412.10
-[^11]: Le rispettive versioni della guida in vigore sono consultabili su: www.blw.admin.ch > Strumenti > Pagamenti diretti > Prova che le esigenze ecologiche sono rispettate > Bilancio di concimazione equilibrato e analisi del suolo (art. 13 OPD).
-[^12]: Gli obiettivi ambientali per l’agricoltura sono consultabili su: www. bafu.admin.ch > Temi > Biodiversità > Pubblicazioni e studi > Ricerca «UW-0820-D».
-[^13]: Gli obiettivi ambientali per l’agricoltura sono consultabili su: www. bafu.admin.ch > Temi > Biodiversità > Pubblicazioni e studi > Ricerca «UW-0820-D».
-[^14]: Gli obiettivi ambientali per l’agricoltura sono consultabili su: www. bafu.admin.ch > Temi > Biodiversità > Pubblicazioni e studi > Ricerca «UW-0820-D».
-[^15]: Gli obiettivi ambientali per l’agricoltura sono consultabili su: www. bafu.admin.ch > Temi > Biodiversità > Pubblicazioni e studi > Ricerca «UW-0820-D».
-[^16]: RS 910.13
-[^17]: RS 814.011
-[^18]: RS 700
-[^19]: RS 700
-[^20]: RS 211.412.11
-[^21]: [RU 1998 3092; 2000 382: 2003 5369; 2006 4839; 2007 6187; 2008 3651; 2011 2385; 2013 3909, 4545; 2015 1755, 4529; 2017 6097; 2020 5495]
-[^22]: RS 910.91
-[^23]: Le mod. possono essere consultate alla RU 2022 754.
+[^9]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^10]: RS 451
+[^11]: RS 704
+[^12]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^13]: La norma può essere richiesta a pagamento alla Società svizzera degli ingegneri e degli architetti, www.sia.ch > Servizi > SIA‑norm. È consultabile gratuitamente presso l’Ufficio federale dell’agricoltura, Schwarzenburgstrasse 165, 3003 Berna.
+[^14]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^15]: RS 910.13
+[^16]: Introdotta dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^17]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^18]: RS 784.101.1
+[^19]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^20]: Introdotta dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^21]: Introdotta dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^22]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^23]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^24]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^25]: Introdotto dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^26]: RS 412.10
+[^27]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^28]: Le rispettive versioni della guida in vigore sono consultabili su: www.blw.admin.ch > Strumenti > Pagamenti diretti > Prova che le esigenze ecologiche sono rispettate > Bilancio di concimazione equilibrato e analisi del suolo (art. 13 OPD).
+[^29]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^30]: Consultabile su: www.bfs.admin.ch > Statistiche > Temi trasversali > Analisi territoriali > Livelli geografici > Regioni di analisi > Bacini d’impiego e grandi bacini d’impiego > Bacini d’impiego 2018.
+[^31]: Gli obiettivi ambientali per l’agricoltura sono consultabili su: www. bafu.admin.ch > Temi > Biodiversità > Pubblicazioni e studi > Ricerca «UW-0820-D».
+[^32]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^33]: Introdotta dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^34]: Abrogato dalla cifra I dell’O del 6 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 672).
+[^35]: Gli obiettivi ambientali per l’agricoltura sono consultabili su: www. bafu.admin.ch > Temi > Biodiversità > Pubblicazioni e studi > Ricerca «UW-0820-D».
+[^36]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^37]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^38]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^39]: Gli obiettivi ambientali per l’agricoltura sono consultabili su: www. bafu.admin.ch > Temi > Biodiversità > Pubblicazioni e studi > Ricerca «UW-0820-D».
+[^40]: Gli obiettivi ambientali per l’agricoltura sono consultabili su: www. bafu.admin.ch > Temi > Biodiversità > Pubblicazioni e studi > Ricerca «UW-0820-D».
+[^41]: Abrogata dalla cifra I dell’O del 6 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 672).
+[^42]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^43]: RS 910.13
+[^44]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^45]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^46]: RS 814.011
+[^47]: RS 919.117.71
+[^48]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^49]: RS 919.117.71
+[^50]: Nuova espr. giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672). Di detta mod. é tenuto conto in tutto il presente testo.
+[^51]: Abrogato dalla cifra I dell’O del 6 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 672).
+[^52]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^53]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^54]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^55]: RS 919.117.71
+[^56]: Introdotta dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^57]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^58]: RS 919.117.71
+[^59]: RS 700
+[^60]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^61]: Introdotta dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^62]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^63]: RS 700
+[^64]: RS 211.412.11
+[^65]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^66]: RS 919.117.71
+[^67]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^68]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^69]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^70]: [RU 1998 3092; 2000 382; 2003 5369; 2006 4839; 2007 6187; 2008 3651; 2011 2385; 2013 3909, 4545; 2015 1755, 4529; 2017 6097; 2020 5495]
+[^71]: Introdotta dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^72]: RS 910.91
+[^73]: Le mod. possono essere consultate alla RU 2022 754.
