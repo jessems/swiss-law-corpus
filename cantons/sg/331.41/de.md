@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.41"
 title: "Regierungsbeschluss über die Spitalliste Akutsomatik"
 lang: "de"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/245361/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250742/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17284"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Spitalliste Akutsomatik
-vom 5. März 2024 (Stand 1. April 2024)
+vom 5. März 2024 (Stand 1. Januar 2025)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -50,36 +50,40 @@ nGS 2024-008
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Anhang 1
 
-Änderungstyp
+Änderungstyp nGS-Fundstelle
 Grunderlass
-
-nGS-Fundstelle
 2024-008
+Inhalt geändert 2024-072
 
 Erlassdatum Vollzugsbeginn
 05.03.2024
 01.04.2024
+17.12.2024
+01.01.2025
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
 05.03.2024
 01.04.2024
 Erlass
+17.12.2024
+01.01.2025
+Anhang 1
 
 2
 
-Änderungstyp
+Änderungstyp nGS-Fundstelle
 Grunderlass
-
-nGS-Fundstelle
 2024-008
-
-
+Inhalt geändert 2024-072
 
 331.41
 
-Anhang 1
+
+
+Anhang 11
 Spitalliste Akutsomatik für den Kanton St.Gallen
 
 Die vorliegende Spitalliste steht im Bereich der hochspezialisierten Medizin unter dem
@@ -89,6 +93,10 @@ die IVHSM-Leistungsaufträge gelten spezifische Qualitätsauflagen. Die IVHSM-En
 direktorinnen und -direktoren (GDK) aufgeschaltet:
 https://www.gdk-cds.ch/de/hochspezialisierte-medizin/spitalliste.
 
+1
+
+Geändert durch Nachtrag vom 17. Dezember 2024, nGS 2024-072.
+
 Hals-NasenOhren
 
 Dermatologie
@@ -97,7 +105,7 @@ Basispaket
 
 Leistungsbereich
 
-SVAR Spital Herisau
+Spital Altstätten
 
 Ostschweizer Kinderspital
 
@@ -111,6 +119,8 @@ Spital Linth
 Spital Walenstadt
 
 Spital Grabs
+
+SVAR Spital Herisau
 
 Kantonsspital St.Gallen
 
@@ -136,7 +146,6 @@ HNO 1 . 2 Erweiterte Nasenchirurgie mit Nebenhöhlen
 HNO 1 . 1 . 1 Komplexe Halseingriffe (interdisziplinäre
 Tumorchirurgie)
 
-q)
 p)
 
 p)
@@ -167,8 +176,6 @@ s)
 
 j)
 
-q)
-
 Berit Klinik Wattwil
 
 k)
@@ -176,10 +183,6 @@ k)
 Rosenklinik AG
 
 p)
-
-q)
-
-Spital Altstätten
 
 p)
 
@@ -221,8 +224,7 @@ Klinik Hirslanden Zürich AG
 
 Kantonsspital Graubünden
 
-Geburtshaus St.Gallen
-GmbH
+Geburtshaus St.Gallen AG
 
 Neurologie
 
@@ -230,8 +232,7 @@ Neurochirurgie
 
 Leistungsbereich
 
-NEU 4 . 2 Epileptologie: Prächirurgische Epilepsiediagnostik
-(beschränkt auf nicht-invasive Diagnostik, Rest IVHSM)
+NEU 4 . 2 Prächirurgische Epilepsiediagnostik (Phase I)
 
 NEU 4 . 1 Epileptologie: Komplex-Behandlung
 
@@ -249,19 +250,21 @@ NEU 1 Neurologie
 
 NCH 3 Periphere Neurochirurgie
 
-NCH 2 . 1 Seltene Rückenmarkstumore (IVHSM)
+NCH 2 . 1 Behandlung von seltenen Rückenmarkstumoren
+(IVHSM)
 
 NCH 2 Spinale Neurochirurgie
 
 NCH 1 . 1 . 3 Chirurgische Behandlung der refraktären Epilepsie
 beim Erwachsenen (IVHSM)
 
-NCH 1 . 1 . 2 Stereotaktische Chirurgie der anormalen/ungewollten Bewegungen und tiefe Hirnstimulation (IVHSM)
+NCH 1 . 1 . 2 Funktionelle Neurochirurgie (IVHSM)
 
-NCH 1 . 1 . 1 . 1 Neurochirurgische Behandlung von komplexen
-vaskulären Anomalien des zentralen Nervensystems (IVHSM)
-
-NCH 1 . 1 . 1 Vaskuläre Erkrankungen des zentralen Nervensystems ohne die komplexen vaskulären Anomalien (IVHSM)
+NCH 1 . 1 . 1 Behandlungen von vaskulären Erkrankungen des
+zentralen Nervensystems ohne die komplexen vaskulären
+Anomalien (IVHSM)
+NCH 1 . 1 . 1 . 1 Behandlung von komplexen vaskulären Anomalien
+des zentralen Nervensystems (IVHSM)
 
 NCH 1 . 1 Spezialisierte Neurochirurgie
 
@@ -272,10 +275,6 @@ Leistungsgruppe
 SVAR Spital Herisau
 
 i)
-
-q)
-
-q)
 
 Spital Walenstadt
 
@@ -288,19 +287,6 @@ i)
 Spital Wil
 
 i)
-
-Hirslanden Klinik
-Stephanshorn
-
-q)
-
-q)
-
-Rosenklinik AG
-
-q)
-
-q)
 
 Thurklinik AG
 
@@ -325,8 +311,9 @@ Klinik Hirslanden Zürich AG
 
 Kantonsspital Graubünden
 
-Geburtshaus St.Gallen
-GmbH
+Geburtshaus St.Gallen AG
+
+Rosenklinik AG
 
 Hirslanden Klinik
 Am Rosenberg
@@ -339,6 +326,9 @@ Geriatrische Klinik
 St.Gallen h)
 
 Ostschweizer Kinderspital
+
+Hirslanden Klinik
+Stephanshorn
 
 Spital Grabs
 
@@ -354,19 +344,22 @@ Endokrinologie
 
 Ophthalmologie
 
-Leistungsbereich
+NEU4.2.1 Prächirurgische Epilepsiediagnostik (Phase II)
+(IVHSM)
 
-VIS 1 . 5 Tiefe Rektumresektion (IVHSM)
+Neurologie
+
+VIS 1 . 5 Tiefe Rektumresektion bei Erwachsenen (IVHSM)
 
 VIS 1 . 4 . 1 Komplexe bariatrische Chirurgie (IVHSM)
 
 VIS 1 . 4 Bariatrische Chirurgie
 
-VIS 1 . 3 Oesophagusresektion (IVHSM)
+VIS 1 . 3 Oesophagusresektion bei Erwachsenen (IVHSM)
 
-VIS 1 . 2 Leberresektion (IVHSM)
+VIS 1 . 2 Leberresektion bei Erwachsenen (IVHSM)
 
-VIS 1 . 1 Pankreasresektion (IVHSM)
+VIS 1 . 1 Pankreasresektion bei Erwachsenen (IVHSM)
 
 VIS 1 Viszeralchirurgie
 
@@ -376,63 +369,37 @@ GAE 1 Gastroenterologie
 
 END 1 Endokrinologie
 
-p)
-
-a)
-
-a)
-
-j)
-
-q)
-
-Kantonsspital St.Gallen
-
 AUG 1 . 5 Glaskörper/Netzhautprobleme
-
-SVAR Spital Herisau
-
-q)
-
-Spital Altstätten
 
 AUG 1 . 4 Katarakt
 
-Spital Grabs
-
-q)
-
-Spital Walenstadt
-
 AUG 1 . 3 Spezialisierte Vordersegmentchirurgie
-
-Spital Linth
-
-q)
-
-Spital Wil
 
 AUG 1 . 2 Orbita, Lider, Tränenwege
 
-Hirslanden Klinik
-Stephanshorn
-
-q)
-
-Ostschweizer Kinderspital
-
 AUG 1 . 1 Strabologie
-
-Geriatrische Klinik
-St.Gallen h)
-
-q)
-
-Berit Klinik Speicher
 
 AUG 1 Ophthalmologie
 
 Leistungsgruppe
+
+Leistungsbereich
+
+Spital Altstätten
+
+p)
+
+Spital Walenstadt
+
+a)
+
+Spital Linth
+
+a)
+
+Ostschweizer Kinderspital
+
+j)
 
 Hôpitaux Universitaires
 de Genève
@@ -452,8 +419,7 @@ Klinik Hirslanden Zürich AG
 
 Kantonsspital Graubünden
 
-Geburtshaus St.Gallen
-GmbH
+Geburtshaus St.Gallen AG
 
 Thurklinik AG
 
@@ -464,47 +430,52 @@ Am Rosenberg
 
 Berit Klinik Wattwil
 
+Berit Klinik Speicher
+
+Geriatrische Klinik
+St.Gallen h)
+
+Hirslanden Klinik
+Stephanshorn
+
+Spital Wil
+
+Spital Grabs
+
+SVAR Spital Herisau
+
+Kantonsspital St.Gallen
+
 Gefässe
 
 Hämatologie
 
 Leistungsbereich
 
-SVAR Spital Herisau
-
-e)
-
 e)
 
 Spital Linth
-Spital Wil
 
-RAD 2 Komplexe interventionelle Radiologie
+Spital Walenstadt
+
+RAD 2 Interventionelle Radiologie EBIR
 
 RAD 1 Interventionelle Radiologie
 
 j)
 
-q)
-
-j)
-
-j)
+Spital Wil
 
 ANG 3 Interventionen Carotis und extrakranielle Gefässe
-
-Spital Walenstadt
-
-j)
 
 Hirslanden Klinik
 Stephanshorn
 
-q)
+j)
 
-q) q)
+j)
 
-q)
+j)
 
 j)
 
@@ -515,17 +486,19 @@ GEF 3 Gefässchirurgie Carotis
 GEFA Interventionen und Gefässchirurgie intraabdominale
 Gefässe
 
-ANG 1 Interventionen periphere Gefässe (arteriell)
+e)
 
 Kantonsspital St.Gallen
+
+ANG 1 Interventionen periphere Gefässe (arteriell)
+
+SVAR Spital Herisau
 
 e)
 
 Spital Altstätten
 
 e)
-
-q)
 
 Spital Grabs
 
@@ -536,7 +509,7 @@ beim Erwachsenen (IVHSM)
 
 HAE 4 Autologe Blutstammzelltransplantation
 
-HAE 3 Myeloproliferative Erkrankungen und Myelodysplastische Syndrome
+HAE 3 Myelodysplastische Syndrome
 
 HAE 2 Indolente Lymphome und chronische Leukämien
 
@@ -564,8 +537,7 @@ Klinik Hirslanden Zürich AG
 
 Kantonsspital Graubünden
 
-Geburtshaus St.Gallen
-GmbH
+Geburtshaus St.Gallen AG
 
 Thurklinik AG
 
@@ -587,86 +559,79 @@ Herz
 
 Leistungsbereich
 
-Spital Walenstadt
-Spital Linth
-Spital Wil
-
-Geriatrische Klinik
-St.Gallen h)
-
-Hirslanden Klinik
-Stephanshorn
-
-Spital Grabs
-
 Spital Altstätten
 
 SVAR Spital Herisau
 
 Kantonsspital St.Gallen
 
-NEP 1 Nephrologie (akute Nierenversagen wie auch chronisch
-terminales Nierenversagen)
+NEP 1 Nephrologie (Nierenversagen)
 
-KAR 3 . 1 . 1 Komplexe interventionelle Kardiologie (strukturelle
-Eingriffe)
+KAR 3 . 1 . 1 Komplexe interventionelle Kardiologie, Strukturelle
+Eingriffe
 
-a)
-
-a)
-
-q)
+KAR 3 . 1 Interventionelle Kardiologie, Strukturelle Eingriffe
 
 KAR 3 Interventionelle Kardiologie (Koronareingriffe)
-
-KAR 3 . 1 Interventionelle Kardiologie (strukturelle Eingriffe)
-
-q)
 
 KAR 2 Elektrophysiologie und CRT
 
 KAR 1 Kardiologie und Devices
 
-q)
-
-l)
-
-l, r)
-
-HER 1 . 1 . 5 Offene Eingriffe an der Mitralklappe
-
 HER 1 . 1 . 6 Herzunterstützungssysteme beim Erwachsenen
 (IVHSM)
 
+a)
+
+a)
+
+a)
+
+a)
+
+a)
+
 l)
+
+l)
+
+Spital Grabs
 
 l, r)
 
-l)
+Spital Walenstadt
+
+HER 1 . 1 . 5 Offene Eingriffe an der Mitralklappe
+
+Spital Linth
 
 l)
+
+Spital Wil
+
+l, r)
+
+Hirslanden Klinik
+Stephanshorn
 
 HER 1 . 1 . 4 Offene Eingriffe an der Aortenklappe
 
-a)
+Geriatrische Klinik
+St.Gallen h)
+
+l)
+
+Ostschweizer Kinderspital
+
+o)
 
 Berit Klinik Speicher
 
 l, r)
 
-a)
-
 Berit Klinik Wattwil
 
 HER 1 . 1 . 3 Chirurgie und Interventionen an der thorakalen Aorta
-
-HER 1 . 1 . 2 Komplexe kongenitale Herzchirurgie
-
-a)
-
-Ostschweizer Kinderspital
-
-o)
 
 Hirslanden Klinik
 Am Rosenberg
@@ -681,8 +646,7 @@ Thurklinik AG
 
 HER 1 . 1 . 1 Koronarchirurgie (CABG)
 
-Geburtshaus St.Gallen
-GmbH
+Geburtshaus St.Gallen AG
 
 l)
 
@@ -700,7 +664,7 @@ HER 1 Einfache Herzchirurgie
 
 Stadtspital Zürich Triemli
 
-HER 1 . 1 Herzchirurgie und Gefässeingriffe mit Herzlungenmaschine (ohne Koronarchirurgie)
+HER 1 . 1 Herzchirurgie und Gefässeingriffe mit Herzlungenmaschine
 
 Leistungsgruppe
 
@@ -759,12 +723,6 @@ PNE 1 . 1 Pneumologie mit spez. Beatmungstherapie
 
 PNE 1 Pneumologie
 
-q)
-
-q)
-
-q)
-
 j)
 
 j)
@@ -787,9 +745,10 @@ URO 1 . 1 . 7 Implantation eines künstlichen Harnblasensphinkters
 
 URO 1 . 1 . 4 Isolierte Adrenalektomie
 
-URO 1 . 1 . 3 Komplexe Chirurgie der Niere
+URO 1 . 1 . 3 Komplexe Chirurgie der Niere (Tumornephrektomie
+und Nierenteilsektion)
 
-URO 1 . 1 . 2 Radikale Zystektomie (IVHSM)
+URO 1 . 1 . 2 Radikale und einfache Zystektomie (IVHSM)
 
 URO 1 . 1 . 1 Radikale Prostatektomie
 
@@ -840,8 +799,7 @@ Klinik Hirslanden Zürich AG
 
 Kantonsspital Graubünden
 
-Geburtshaus St.Gallen
-GmbH
+Geburtshaus St.Gallen AG
 
 Bewegungsapparat
 chirurgisch
@@ -852,22 +810,18 @@ Thoraxchirurgie
 
 Leistungsbereich
 
-SVAR Spital Herisau
-
-Spital Wil
-
 s)
 s)
-s)
-
-p)
-p)
 
 BEW 6 Rekonstruktion obere Extremität
 
 Kantonsspital St.Gallen
 
-BEW 5 Arthroskopie des Knies
+p)
+
+SVAR Spital Herisau
+
+s)
 
 Spital Altstätten
 
@@ -875,18 +829,26 @@ p)
 
 Spital Grabs
 
-BEW 4 Arthroskopie der Schulter und des Ellbogens
+BEW 5 Arthroskopie des Knies
 
 Spital Walenstadt
 
-s)
+p)
 
 Spital Linth
 
-p)
+BEW 4 Arthroskopie der Schulter und des Ellbogens
+
+Spital Wil
+
+s)
 
 Hirslanden Klinik
 Stephanshorn
+
+p)
+
+Ostschweizer Kinderspital
 
 BEW 3 Handchirurgie
 
@@ -908,17 +870,9 @@ Am Rosenberg
 
 s)
 
-q)
-
-Ostschweizer Kinderspital
-
-q)
-
 Rosenklinik AG
 
 p)
-
-q)
 
 Thurklinik AG
 
@@ -965,8 +919,7 @@ Klinik Hirslanden Zürich AG
 
 Kantonsspital Graubünden
 
-Geburtshaus St.Gallen
-GmbH
+Geburtshaus St.Gallen AG
 
 Gynäkologie
 
@@ -1003,9 +956,9 @@ BEW 11 Replantationen
 
 BEW 10 Plexuschirurgie
 
-BEW 9 Maligne Knochentumore
+BEW 9 Tumore am Bewegungsapparat
 
-BEW 8 . 1 . 1 Komplexe Wirbelsäulenchirurgie
+BEW 8 . 1 . 1 Hochkomplexe Wirbelsäulenchirurgie
 
 BEW 8 . 1 Spezialisierte Wirbelsäulenchirurgie
 
@@ -1050,8 +1003,7 @@ Klinik Hirslanden Zürich AG
 
 Kantonsspital Graubünden
 
-Geburtshaus St.Gallen
-GmbH
+Geburtshaus St.Gallen AG
 
 Rosenklinik AG
 
@@ -1122,7 +1074,8 @@ m)
 NEO 1 . 1 . 1 . 1 Hochspezialisierte Neonatologie
 (< 32 0/7 SSW und GG < 1500 g)
 
-UNF 2 Schwere Verbrennungen (IVHSM)
+UNF 2 Behandlung von schweren Verbrennungen bei
+Erwachsenen (IVHSM)
 
 UNF 1 . 1 Behandlung von Schwerverletzten (IVHSM)
 
@@ -1164,8 +1117,7 @@ Thurklinik AG
 
 GEB 1 . 1 Geburtshilfe (≥ 32 0/7 SSW und GG 1250 g)
 
-Geburtshaus St.Gallen
-GmbH
+Geburtshaus St.Gallen AG
 
 m)
 
@@ -1195,6 +1147,107 @@ Stadtspital Zürich Triemli
 Klinik Lengg AG
 
 Klinik Hirslanden Zürich AG
+
+Hochspezialisierte
+Pädiatrie
+und Kinderchirurgie
+
+Invasive
+kongenitale
+und
+pädiatrische
+Kardiologie
+und
+Herzchirurgie
+
+Leistungsbereich
+
+KUNF 2 Schwere Verbrennungen bei Kindern (IVHSM)
+
+KUNF 1 Schweres Trauma und Polytrauma, inkl. Schädelhirntrauma
+(IVHSM)
+
+KTPL 5 Nierentransplantationen bei Kindern (IVHSM)
+
+KTPL 3 Lebertransplantationen bei Kindern (IVHSM)
+
+KTPL 2 Lungentransplantationen bei Kindern (IVHSM)
+
+KSTO 1 Komplexe Diagnostik und Therapie angeborener Stoffwechselstörungen (IVHSM)
+
+KOS 1 Komplexe Diagnostik und Therapie genetischer Knochen- und
+Bindegewebskrankheiten (IVHSM)
+
+KVIS 1 Elektive, komplexe Pankreas-, Leber- und Gallengangschirurgie
+(IVHSM)
+
+KTHO 1 Elektive, komplexe Atemwegschirurgie (IVHSM)
+
+KNEO 1 Früh- und Termingeborenenintensivpflege (IVHSM)
+
+KIMM 1 Primäre (genetische) Immundefizienz: Spezielle Therapien
+(IVHSM)
+
+KHER 2 Komplexe invasive Kardiologie und Herzchirurgie bei
+Erwachsenen mit angeborenen Herzfehlern (IVHSM)
+
+KHER 1 . 1 Pädiatrische Herztransplantation (IVHSM)
+
+KHER 1 Invasive pädiatrische Kardiologie und Herzchirurgie (IVHSM)
+
+Leistungsgruppe
+
+Hôpitaux Universitaires
+de Genève
+
+GZO AG Spital Wetzikon
+
+Universitätsspital Zürich
+
+Universitäts-Kinderspital
+Zürich
+
+Stadtspital Zürich Triemli
+Klinik Lengg AG
+
+Klinik Hirslanden Zürich AG
+
+Kantonsspital Graubünden
+
+Geburtshaus St.Gallen AG
+
+Thurklinik AG
+
+Rosenklinik AG
+
+Hirslanden Klinik
+Am Rosenberg
+
+Berit Klinik Wattwil
+
+Berit Klinik Speicher
+
+Geriatrische Klinik
+St.Gallen h)
+
+Ostschweizer Kinderspital
+
+Hirslanden Klinik
+Stephanshorn
+
+Spital Wil
+
+Spital Linth
+
+Spital Walenstadt
+
+Spital Grabs
+
+Spital Altstätten
+
+SVAR Spital Herisau
+
+Kantonsspital St.Gallen
 
 Querschnittsbereiche
 
@@ -1282,8 +1335,7 @@ Rosenklinik AG
 s)
 
 Thurklinik AG
-Geburtshaus St.Gallen
-GmbH
+Geburtshaus St.Gallen AG
 Kantonsspital Graubünden
 Klinik Hirslanden Zürich AG
 Klinik Lengg AG
@@ -1296,6 +1348,8 @@ Hôpitaux Universitaires
 de Genève
 
 331.41
+
+
 Legende zur Tabelle
 Leistungsauftrag gültig bis Ende 2024
 Leistungsauftrag gültig bis Ende 2025
@@ -1307,11 +1361,12 @@ muss gewährleistet werden können.
 b) Leistungsauftrag beschränkt auf die Behandlung von Kindern ab 3 Jahren
 c) Leistungsauftrag beschränkt auf die Behandlung von Kindern ab 6 Jahren
 d) Leistungsauftrag beschränkt auf die Behandlung von Kindern ab 12 Jahren
+
 e)	Erweitert um elektive Eingriffe an infrarenalen Gefässen unter Vorbehalt der Einhaltung der Mindestfallzahl
 von 20 einschliesslich Zusatz zu GEF 1/ANG 1
 f) Beschränkt auf Kinder und Jugendliche aus dem Wahlkreis See-Gaster
-Beschränkt auf Kinder und Jugendliche aus dem Wahlkreis Sarganserland (einschliesslich Gemeinden Wartau
 g)	
+Beschränkt auf Kinder und Jugendliche aus dem Wahlkreis Sarganserland (einschliesslich Gemeinden Wartau
 und Sevelen). Weiterverweisungen sind zwingend ans Ostschweizer Kinderspital vorzunehmen, es sei denn,
 es handle sich um eine Leistungsgruppe, die dem Universitäts-Kinderspital Zürich zugeteilt wurde.
 h)	Die Geriatrische Klinik ist zugelassen für die internmedizinische und geriatrische Behandlung in Akutund (Früh-)Rehabilitationsphase von betagten, zumeist multimorbiden Patientinnen und Patienten in allen
@@ -1330,16 +1385,9 @@ o)	Beschränkt auf den Eingriff «38.84.31 Ligatur des Ductus arteriosus apertu
 Universitäts-Kinderspital Zürich
 p)	Operative stationäre Eingriffe in diesen Leistungsgruppen werden am Spital Grabs oder an einem Drittspital
 durchgeführt. Ein Aufenthalt im Spital Altstätten erfolgt ausschliesslich postoperativ.
-q)	Abrechnung zu Lasten der obligatorischen Krankenpflegeversicherung und des Kantons nur für Behand­
-lungen bis 30. September 2024 möglich
 r)	Für die Dauer der laufenden Beschwerdeverfahren ist die Zulassung zur stationären Tätigkeit zu Lasten
 der obligatorischen Krankenpflegeversicherung (OKP) für nachfolgende Leistungsgruppen nicht gegeben:
 HER1, HER1.1, HER1.1.1, HER1.1.3, HER1.1.4, HER1.1.5.
-
-
-
-331.41
-
 s)	
 Für die Dauer des laufenden Beschwerdeverfahrens gilt gemäss Zwischenverfügung des Bundesverwaltungsgerichts vom 29. Mai 2024 die Zulassung zur stationären Tätigkeit zu Lasten der obligatorischen Kranken­
 pflegeversicherung (OKP) für nachfolgende Leistungsgruppen über das Jahr 2024 hinaus: BPE, HNO1, HNO1.1,
