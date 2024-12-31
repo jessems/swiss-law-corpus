@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Ordinanza del 26 maggio 1961 concernente l'assicurazione facoltativa per la vecchiaia, i superstiti e l'invalidità (OAF)"
 short: "OAF"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20240101-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20250101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’assicurazione facoltativa <br>per la vecchiaia, i s
 
 (OAF)[^1]
 
-del 26 maggio 1961 (Stato 1° gennaio 2024)
+del 26 maggio 1961 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -116,16 +116,16 @@ Sono reputati aver pagato contributi propri, a condizione che il coniuge abbia v
 
 ###### Art. 13b[^28] Aliquota di contribuzione per l’AVS/AI
 
-<sup>1</sup> I contributi degli assicurati che esercitano un’attività lucrativa ammontano al 10,1 per cento del reddito determinante. Gli assicurati devono versare almeno il contributo minimo di 980 franchi annui.
+<sup>1</sup> I contributi degli assicurati che esercitano un’attività lucrativa ammontano al 10,1 per cento del reddito determinante. Gli assicurati devono versare almeno il contributo minimo di 1010 franchi annui.
 
-<sup>2</sup> Gli assicurati che non esercitano un’attività lucrativa pagano un contributo, compreso tra 980 e 24 500 franchi annui, sulla base della loro sostanza e del reddito conseguito in forma di rendita. Il contributo è calcolato come segue:
+<sup>2</sup> Gli assicurati che non esercitano un’attività lucrativa pagano un contributo, compreso tra 1010 e 25 250 franchi annui, sulla base della loro sostanza e del reddito conseguito in forma di rendita. Il contributo è calcolato come segue:
 
-| Sostanza o reddito annuo conseguito in forma di rendita moltiplicato per 20 Franchi |  | Contributo annuo (AVS+AI) Franchi | Supplemento per ogni 50 000 franchi ulteriori di sostanza o di reddito conseguito in forma di rendita moltiplicato per 20 Franchi |
+| Sostanza o reddito annuo conseguito <br>in forma di rendita moltiplicato per 20<br> Franchi |  | Contributo annuo <br>(AVS + AI)<br> Franchi | Supplemento per ogni 50 000 franchi <br>ulteriori di sostanza o di reddito conseguito<br>in forma di rendita moltiplicato per 20 Franchi |
 |---|---|---|---|
-| fino a | 590 000 | 980 | – |
-| a partire da | 590 000 | 1 090.80 | 101 |
-| a partire da | 1 740 000 | 3 413.80 | 151.50 |
-| a partire da | 8 740 000 | 24 500 | – |
+| fino a | 600 000 | 1010 | – |
+| a partire da | 600 000 | 1111 | 101 |
+| a partire da | 1 750 000 | 3434 | 151.50 |
+| a partire da | 8 950 000 | 25 250 | – |
 
 ###### Art. 14[^29] Base di calcolo dei contributi, anno contributivo
 
@@ -139,7 +139,7 @@ Sono reputati aver pagato contributi propri, a condizione che il coniuge abbia v
 
 Durante l’anno contributivo gli assicurati possono versare periodicamente acconti.
 
-###### Art. 14b[^32] Fissazione dei contributi(S (Stato 1° gennaio 2024), compensazione e taermine di pagamento
+###### Art. 14b[^32] Fissazione dei contributi(S (Stato 1° gennaio 2025), compensazione e taermine di pagamento
 
 <sup>1</sup> Gli assicurati devono fornire alla Cassa di compensazione i dati necessari alla fissazione dei contributi entro il 31 marzo dell’anno successivo all’anno contributivo.[^33]
 
@@ -247,9 +247,11 @@ Allegato
 
 Gli articoli 3, 4, 5, 13 capoverso 1, 16 capoverso 2, 20 capoverso 1 e 21 capoverso 2 (stato 17 ottobre 2006), menzionati nelle disposizioni transitorie della modifica del 16 marzo 2007, hanno il tenore seguente:
 
-Art. 3 Competenze delle rappresentanze svizzere[^61]
+###### Art. 3 Competenze delle rappresentanze svizzere[^61]
 
-<sup>1</sup> Le rappresentanze svizzere trattano gli affari concernenti le persone della loro circoscrizione consolare e corrispondono, a tal fine, direttamente con la Cassa di compensazione; i loro compiti sono in particolare:[^62]
+<sup>1</sup>
+
+Le rappresentanze svizzere trattano gli affari concernenti le persone della loro circoscrizione consolare e corrispondono, a tal fine, direttamente con la Cassa di compensazione; i loro compiti sono in particolare:[^62]
 
 - a. il ricevimento delle dichiarazioni di partecipazione all’assicurazione facoltativa e la verificazione delle indicazioni in esse contenute;
 - b. la tenuta di un registro delle persone assicurate facoltativamente;
@@ -261,7 +263,7 @@ Art. 3 Competenze delle rappresentanze svizzere[^61]
 
 <sup>2</sup> I compiti menzionati nel capoverso 1 possono essere affidati anche a un servizio centrale, competente per più rappresentanze svizzere (di seguito detto «servizio AVS/AI»).[^66]
 
-Art. 4 Rimborso delle spese e rapporti d’ispezione
+###### Art. 4 Rimborso delle spese e rapporti d’ispezione
 
 <sup>1</sup> Le spese supplementari delle rappresentanze svizzere (per il personale e per il materiale) derivanti al Dipartimento federale degli affari esteri dall’esecuzione dei compiti indicati nell’articolo 3 capoverso 1 gli saranno rimborsate in blocco dalla Cassa di compensazione.[^67]
 
@@ -271,84 +273,84 @@ Art. 4 Rimborso delle spese e rapporti d’ispezione
 
 <sup>2bis</sup> L’ispezione dei servizi AVS/AI è affidata alla Cassa di compensazione.[^70]
 
-Art. 5[^71] Obbligo di fornire informazioni
+###### Art. 5[^71] Obbligo di fornire informazioni
 
 Gli assicurati sono tenuti a fornire alla rappresentanza svizzera, al servizio AVS/AI, alla Cassa di compensazione e all’Ufficio AI per gli assicurati residenti all’estero tutte le informazioni necessarie all’applicazione dell’assicurazione facoltativa e, a richiesta, a comprovarne l’esattezza mediante documenti giustificativi.
 
-Art. 13 cpv. 1
+###### Art. 13 cpv. 1
 
 <sup>1</sup> Gli assicurati che non versano interamente contributi annui entro il 31 dicembre dell’anno civile successivo sono esclusi dall’assicurazione. Lo stesso vale per gli assicurati che non inoltrano entro il 31 dicembre dell’anno successivo alla rappresentanza all’estero, al servizio AVS/AI o alla Cassa di compensazione i documenti giustificativi richiesti.[^72]
 
-Art. 16 cpv. 2
+###### Art. 16 cpv. 2
 
 <sup>2</sup> I contributi sono pagati in Svizzera in franchi svizzeri. Con il consenso della Cassa di compensazione, possono essere pagati alla rappresentanza svizzera o al servizio AVS/AI nella valuta dello Stato di residenza oppure, eccezionalmente, in un’altra valuta.[^73]
 
-Art. 20 cpv. 1
+###### Art. 20 cpv. 1
 
 <sup>1</sup> Le rendite e le indennità giornaliere spettanti agli aventi diritto all’estero sono pagate direttamente dalla Cassa di compensazione, dalla rappresentanza svizzera o dal servizio AVS/AI nella valuta del Paese di domicilio.[^74] A richiesta, sono pagate dalla Cassa di compensazione in franchi svizzeri ad un rappresentante designato in Svizzera. Se ciò appare sufficientemente sicuro, la Cassa di compensazione può autorizzare il pagamento su un conto postale o bancario, in Svizzera o nel Paese di residenza dell’avente diritto.[^75]
 
-Art. 21 cpv. 2
+###### Art. 21 cpv. 2
 
 <sup>2</sup> I certificati devono essere di regola attestati dalle competenti autorità del Paese di domicilio. Su richiesta dell’avente diritto o della Cassa di compensazione, sono attestati dalla rappresentanza svizzera o dal servizio AVS/AI.[^76]
 
-[^1]: Nuovo testo del tit. giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2828).
+[^1]: Nuovo testo del tit. giusta la cifra I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2828).
 [^2]: RS 830.1
 [^3]: RS 831.10
 [^4]: RS 831.20
-[^5]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3716).
-[^6]: Abrogato dal n. I dell’O del 18 ott. 2000, con effetto dal 1° apr. 2001 (RU 2000 2828).
-[^7]: Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2828).
-[^8]: Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359). Vedi tuttavia le disp. fin di detta mod. alla fine del presente testo.
-[^9]: Abrogato dal n. I dell’O del 16 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 1359). Vedi tuttavia le disp. fin di detta mod. alla fine del presente testo.
-[^10]: Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359). Vedi tuttavia le disp. fin di detta mod. alla fine del presente testo.
-[^11]: Abrogato dal n. III dell’O dell’11 ott. 1972, con effetto dal 1° gen. 1973 (RU 1972 2338).
-[^12]: Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° apr. 2001 (RU 2000 2828).
-[^13]: Introdotto dal n. I dell’O del 7 apr. 2004 (RU 2004 2027). Abrogato dal n. II 1 dell’O del 2 nov. 2005, con effetto dal 1° apr. 2006 (RU 2006 923).
-[^14]: Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° apr. 2001 (RU 2000 2828).
-[^15]: Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359).
-[^16]: Abrogato dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 686).
-[^17]: Abrogato dal n. I dell’O del 18 ott. 2000, con effetto dal 1° apr. 2001 (RU 2000 2828).
-[^18]: Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2828).
-[^19]: Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2828).
-[^20]: Nuovo testo giusta il n. I del DCF del 3 apr. 1964, in vigore dal 1° gen. 1964 (RU 1964 329).
-[^21]: Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359). Vedi tuttavia le disp. fin di detta mod. alla fine del presente testo.
-[^22]: Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2828).
-[^23]: Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359).
-[^24]: Introdotto dal n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2828).
-[^25]: Introdotto dal n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2828).
+[^5]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3716).
+[^6]: Abrogato dalla cifra I dell’O del 18 ott. 2000, con effetto dal 1° apr. 2001 (RU 2000 2828).
+[^7]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2828).
+[^8]: Nuovo testo giusta la cifra I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359). Vedi tuttavia le disp. fin di detta mod. alla fine del presente testo.
+[^9]: Abrogato dalla cifra I dell’O del 16 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 1359). Vedi tuttavia le disp. fin di detta mod. alla fine del presente testo.
+[^10]: Nuovo testo giusta la cifra I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359). Vedi tuttavia le disp. fin di detta mod. alla fine del presente testo.
+[^11]: Abrogato dalla cifra III dell’O dell’11 ott. 1972, con effetto dal 1° gen. 1973 (RU 1972 2338).
+[^12]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2000, in vigore dal 1° apr. 2001 (RU 2000 2828).
+[^13]: Introdotto dalla cifra I dell’O del 7 apr. 2004 (RU 2004 2027). Abrogato dalla cifra II n. 1 dell’O del 2 nov. 2005, con effetto dal 1° apr. 2006 (RU 2006 923).
+[^14]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2000, in vigore dal 1° apr. 2001 (RU 2000 2828).
+[^15]: Nuovo testo giusta la cifra I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359).
+[^16]: Abrogato dalla cifra I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 686).
+[^17]: Abrogato dalla cifra I dell’O del 18 ott. 2000, con effetto dal 1° apr. 2001 (RU 2000 2828).
+[^18]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2828).
+[^19]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2828).
+[^20]: Nuovo testo giusta la cifra I del DCF del 3 apr. 1964, in vigore dal 1° gen. 1964 (RU 1964 329).
+[^21]: Nuovo testo giusta la cifra I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359). Vedi tuttavia le disp. fin di detta mod. alla fine del presente testo.
+[^22]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2828).
+[^23]: Nuovo testo giusta la cifra I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359).
+[^24]: Introdotto dalla cifra I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2828).
+[^25]: Introdotto dalla cifra I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2828).
 [^26]: Nuovo testo giusta l’all. n. 2 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^27]: Nuovo testo giusta l’all. n. 2 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^28]: Introdotto dal n. I dell’O del 18 ott. 2000 (RU 2000 2828). Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 605).
-[^29]: Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359).
+[^28]: Introdotto dalla cifra I dell’O del 18 ott. 2000 (RU 2000 2828). Nuovo testo giusta la cifra I dell’O del 28 ago. 2024, in vigore dal 1° gen. 2025 (RU 2024 464).
+[^29]: Nuovo testo giusta la cifra I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359).
 [^30]: RS 831.101
-[^31]: Introdotto dal n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359).
-[^32]: Introdotto dal n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359).
-[^33]: Nuovo testo giusta il n. I dell’O del 14 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4613).
-[^34]: Nuovo testo giusta il n. I dell’O del 14 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4613).
-[^35]: Introdotto dal n. I del DCF del 3 apr. 1964 (RU 1964 329). Abrogato dal n. I dell’O del 18 ott. 2000, con effetto dal 1° gen. 2001 (RU 2000 2828).
-[^36]: Introdotto dal n. II 3 dell’O del 5 apr. 1978 (RU 1978 420). Abrogato dal n. I dell’O del 18 ott. 2000, con effetto dal 1° gen. 2001 (RU 2000 2828).
-[^37]: Abrogato dal n. I dell’O del 16 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 1359).
-[^38]: Nuovo testo giusta il n. I dell’O del 15 ott. 1975, in vigore dal 1° gen. 1976 (RU 1975 1878).
-[^39]: Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359). Vedi tuttavia le disp. fin di detta mod. alla fine del presente testo.
-[^40]: Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359).
-[^41]: Abrogato dal n. I dell’O del 7 lug. 1982, con effetto dal 1° gen. 1983 (RU 1982 1282).
-[^42]: Nuovo testo giusta il n. I del DCF del 3 apr. 1964, in vigore dal 1° gen. 1964 (RU 1964 329).
-[^43]: Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359).
-[^44]: Introdotto dal n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2828).
+[^31]: Introdotto dalla cifra I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359).
+[^32]: Introdotto dalla cifra I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359).
+[^33]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4613).
+[^34]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4613).
+[^35]: Introdotto dalla cifra I del DCF del 3 apr. 1964 (RU 1964 329). Abrogato dalla cifra I dell’O del 18 ott. 2000, con effetto dal 1° gen. 2001 (RU 2000 2828).
+[^36]: Introdotto dalla cifra II n. 3 dell’O del 5 apr. 1978 (RU 1978 420). Abrogato dalla cifra I dell’O del 18 ott. 2000, con effetto dal 1° gen. 2001 (RU 2000 2828).
+[^37]: Abrogato dalla cifra I dell’O del 16 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 1359).
+[^38]: Nuovo testo giusta la cifra I dell’O del 15 ott. 1975, in vigore dal 1° gen. 1976 (RU 1975 1878).
+[^39]: Nuovo testo giusta la cifra I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359). Vedi tuttavia le disp. fin di detta mod. alla fine del presente testo.
+[^40]: Nuovo testo giusta la cifra I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359).
+[^41]: Abrogato dalla cifra I dell’O del 7 lug. 1982, con effetto dal 1° gen. 1983 (RU 1982 1282).
+[^42]: Nuovo testo giusta la cifra I del DCF del 3 apr. 1964, in vigore dal 1° gen. 1964 (RU 1964 329).
+[^43]: Nuovo testo giusta la cifra I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359).
+[^44]: Introdotto dalla cifra I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2828).
 [^45]: [RU 1972 2290. RU 2009 5333 art. 2]. Vedi ora: l’O del DFI del 19 ott. 2011 (RS 831.143.41).
-[^46]: Nuovo testo giusta il n. IV del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
-[^47]: Nuovo testo giusta il n. IV del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
-[^48]: Introdotto dal n. I del DCF del 3 apr. 1964 (RU 1964 329). Nuovo testo giusta il n. I dell’O del 7 lug. 1982, in vigore dal 1° gen. 1983 (RU 1982 1282).
-[^49]: Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359). Vedi tuttavia le disp. fin di detta mod. alla fine del presente testo.
-[^50]: Nuovo testo giusta il n. I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986 (RU 1985 922).
-[^51]: Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359). Vedi tuttavia le disp. fin di detta mod. alla fine del presente testo.
-[^52]: Abrogato dal n. I dell’O del 18 ott. 2000, con effetto dal 1° gen. 2001 (RU 2000 2828).
-[^53]: Abrogati dal n. I dell’O del 18 ott. 2000, con effetto dal 1° gen. 2001 (RU 2000 2828).
+[^46]: Nuovo testo giusta la cifra IV del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
+[^47]: Nuovo testo giusta la cifra IV del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
+[^48]: Introdotto dalla cifra I del DCF del 3 apr. 1964 (RU 1964 329). Nuovo testo giusta la cifra I dell’O del 7 lug. 1982, in vigore dal 1° gen. 1983 (RU 1982 1282).
+[^49]: Nuovo testo giusta la cifra I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359). Vedi tuttavia le disp. fin di detta mod. alla fine del presente testo.
+[^50]: Nuovo testo giusta la cifra I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986 (RU 1985 922).
+[^51]: Nuovo testo giusta la cifra I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359). Vedi tuttavia le disp. fin di detta mod. alla fine del presente testo.
+[^52]: Abrogato dalla cifra I dell’O del 18 ott. 2000, con effetto dal 1° gen. 2001 (RU 2000 2828).
+[^53]: Abrogati dalla cifra I dell’O del 18 ott. 2000, con effetto dal 1° gen. 2001 (RU 2000 2828).
 [^54]: Nuovo testo giusta il n. 1 dell’O del 15 ott. 1975, in vigore dal 1° gen. 1976 (RU 1975 1878).
 [^55]: RS 831.101
 [^56]: RS 831.201
 [^57]: [RU 1954 424]
-[^58]: RU 1996 686. Abrogate dal n. IV 43 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^58]: RU 1996 686. Abrogate dalla cifra IV n. 43 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 [^59]: RU 2000 2828
 [^60]: RU 2007 1359. Vedi anche all.
 [^61]: RU 1972 2338
