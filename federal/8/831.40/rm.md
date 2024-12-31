@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Lescha federala dals 25 da zercladur 1982 davart il provediment professiunal per vegls, survivents ed invaliditad (LPP)"
 short: "LPP"
 lang: "rm"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20240701/rm/xml/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20240701-rm-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20250101/rm/xml/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20250101-rm-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala <br>davart il provediment professiunal per vegls, survivents ed 
 
 (LPP)
 
-dals 25 da zercladur 1982 (versiun dal 1. da fanadur 2024)
+dals 25 da zercladur 1982 (versiun dal 1. da schaner 2025)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -38,7 +38,7 @@ concluda:
 
 ###### Art. 2[^5] Assicuranza obligatorica dals lavurants e dals dischoccupads
 
-<sup>1</sup> Lavurants ch’èn pli vegls che 17 onns e che retiran d’in patrun in salari annual da passa 22 050 francs[^6] (art. 7), èn suttamess a l’assicuranza obligatorica.
+<sup>1</sup> Lavurants ch’èn pli vegls che 17 onns e che retiran d’in patrun in salari annual da passa 22 680 francs[^6] (art. 7), èn suttamess a l’assicuranza obligatorica.
 
 <sup>2</sup> Sch’il lavurant è occupà durant main che 1 onn tar in patrun, vala sco salari annual il salari ch’el survegniss, sch’el fiss occupà durant l’entir onn.
 
@@ -78,15 +78,15 @@ La segunda part da questa lescha cuntegna prescripziuns minimalas.
 
 ###### Art. 7 Salari minimal e vegliadetgna
 
-<sup>1</sup> Lavurants che retiran d’in patrun in salari annual da passa 22 050 francs[^12] èn suttamess a partir dal 1. da schaner suenter la cumplenida dal 17. onn da vegliadetgna a l’assicuranza obligatorica per las ristgas mort ed invaliditad, a partir dal 1. da schaner suenter la cumplenida dal 24. onn da vegliadetgna er per la vegliadetgna.[^13]
+<sup>1</sup> Lavurants che retiran d’in patrun in salari annual da passa 22 680 francs[^12] èn suttamess a partir dal 1. da schaner suenter la cumplenida dal 17. onn da vegliadetgna a l’assicuranza obligatorica per las ristgas mort ed invaliditad, a partir dal 1. da schaner suenter la cumplenida dal 24. onn da vegliadetgna er per la vegliadetgna.[^13]
 
 <sup>2</sup> Quest salari correspunda al salari decisiv tenor la Lescha federala dals 20 da december 1946[^14] davart l’assicuranza per vegls e survivents (LAVS). Il Cussegl federal po permetter divergenzas.
 
 ###### Art. 8 Salari coordinà
 
-<sup>1</sup> D’assicurar è la part dal salari annual da 25 725 fin e cun 88 200 francs[^15]. Questa part vegn numnada salari coordinà.[^16]
+<sup>1</sup> D’assicurar è la part dal salari annual da 26 460 fin e cun 90 720 francs[^15]. Questa part vegn numnada salari coordinà.[^16]
 
-<sup>2</sup> Sch’il salari coordinà importa main che 3675 francs[^17] per onn, sto el vegnir arrundà sin questa summa.[^18]
+<sup>2</sup> Sch’il salari coordinà importa main che 3780 francs[^17] per onn, sto el vegnir arrundà sin questa summa.[^18]
 
 <sup>3</sup> Sch’il salari annual sa reducescha temporarmain pervia da malsogna, accident, dischoccupaziun, geniturialitad, adopziun u per motivs sumegliants, resta il salari coordinà vertent en vigur almain uschè ditg, sco quai ch’il patrun fiss obligà da pajar il salari tenor l’artitgel 324*a* dal Dretg d’obligaziuns (DO)[^19] u almain per la durada d’in congedi da maternitad tenor l’artitgel 329*f* DO, d’in congedi da l’auter genitur tenor ils artitgels 329*g* e 329*g*<sup>bis</sup> DO, d’in congedi per tgirar in uffant tenor l’artitgel 329*i* DO u d’in congedi d’adopziun tenor l’artitgel 329*j* DO.[^20] La persuna assicurada po dentant pretender ch’il salari coordinà vegnia reducì.[^21]
 
@@ -649,7 +649,7 @@ Sche las persunas cun activitad da gudogn independenta èn assicuradas obligator
 
 ###### Art. 46 Activitad da gudogn en servetsch da plirs patruns
 
-<sup>1</sup> Sch’in lavurant che stat en servetsch da plirs patruns e che ha in salari annual total da passa 22 050 francs[^140] n’è betg assicurà obligatoricamain, po el sa laschar assicurar facultativamain tar l’instituziun auxiliara ubain tar l’instituziun da provediment, a la quala in da ses patruns è affilià, premess che las disposiziuns reglamentaras da questa instituziun prevesian quai.[^141]
+<sup>1</sup> Sch’in lavurant che stat en servetsch da plirs patruns e che ha in salari annual total da passa 22 680 francs[^140] n’è betg assicurà obligatoricamain, po el sa laschar assicurar facultativamain tar l’instituziun auxiliara ubain tar l’instituziun da provediment, a la quala in da ses patruns è affilià, premess che las disposiziuns reglamentaras da questa instituziun prevesian quai.[^141]
 
 <sup>2</sup> Sch’il lavurant è gia assicurà obligatoricamain tar ina instituziun da provediment, po el far tar quella, uschenavant che sias disposiziuns reglamentaras n’excludan betg quai, u tar l’instituziun auxiliara in’assicuranza supplementara per il salari ch’el survegn dals auters patruns.
 
@@ -776,7 +776,7 @@ L’instituziun da provediment sto garantir l’execuziun correcta da l’admini
 
 <sup>5</sup> ...[^178]
 
-<sup>6</sup> e <sup>7</sup> ...[^179]
+<sup>6 e <sup>7</sup></sup> ...[^179]
 
 ###### Art. 51a[^180] Incumbensas da l’organ suprem da l’instituziun da provediment
 
@@ -2069,18 +2069,18 @@ Agiunta
 [^3]: BBl 1976 I 149
 [^4]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2006 (AS 2004 1677; BBl 2000 2637).
 [^5]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
-[^6]: Import tenor l’art. 5 da l’O dals 18 d’avr. 1984 davart il provediment professiunal per vegls, survivents ed invaliditad en la versiun da la midada dals 12 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 609).
+[^6]: Import tenor l’art. 5 da l’O dals 18 d’avr. 1984 davart il provediment professiunal per vegls, survivents ed invaliditad en la versiun da la midada dals 28 d’avust 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 469).
 [^7]: Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
 [^8]: Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
 [^9]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
 [^10]: SR 831.42
 [^11]: Versiun tenor la cifra 5 da l’agiunta da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^12]: Import tenor l’art. 5 da l’O dals 18 d’avr. 1984 davart il provediment professiunal per vegls, survivents ed invaliditad en la versiun da la midada dals 12 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 609).
+[^12]: Import tenor l’art. 5 da l’O dals 18 d’avr. 1984 davart il provediment professiunal per vegls, survivents ed invaliditad en la versiun da la midada dals 28 d’avust 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 469).
 [^13]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
 [^14]: SR 831.10
-[^15]: Import tenor l’art. 5 da l’O dals 18 d’avr. 1984 davart il provediment professiunal per vegls, survivents ed invaliditad en la versiun da la midada dals 12 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 609).
+[^15]: Import tenor l’art. 5 da l’O dals 18 d’avr. 1984 davart il provediment professiunal per vegls, survivents ed invaliditad en la versiun da la midada dals 28 d’avust 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 469).
 [^16]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
-[^17]: Import tenor l’art. 5 da l’O dals 18 d’avr. 1984 davart il provediment professiunal per vegls, survivents ed invaliditad en la versiun da la midada dals 12 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 609).
+[^17]: Import tenor l’art. 5 da l’O dals 18 d’avr. 1984 davart il provediment professiunal per vegls, survivents ed invaliditad en la versiun da la midada dals 28 d’avust 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 469).
 [^18]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
 [^19]: SR 220
 [^20]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 17 da mars 2023 (diarias per il genitur survivent), en vigur dapi il 1. da schan. 2024 (AS 2023 680; BBl 2022 2515, 2742).
@@ -2203,7 +2203,7 @@ Agiunta
 [^137]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
 [^138]: SR 220
 [^139]: SR 831.425
-[^140]: Import tenor l’art. 5 da l’O dals 18 d’avr. 1984 davart il provediment professiunal per vegls, survivents ed invaliditad en la versiun da la midada dals 12 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 609).
+[^140]: Import tenor l’art. 5 da l’O dals 18 d’avr. 1984 davart il provediment professiunal per vegls, survivents ed invaliditad en la versiun da la midada dals 28 d’avust 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 469).
 [^141]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
 [^142]: Versiun tenor l’art. 117a da la LF dals 25 da zer. 1982 davart l’assicuranza cunter la dischoccupaziun, en vigur dapi il 1. da fan. 1997 (AS 1982 2184; BBl 1980 III 489).
 [^143]: Versiun tenor la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
