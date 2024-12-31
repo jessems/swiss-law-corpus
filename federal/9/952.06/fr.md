@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/883"
 title: "Ordonnance du 30 novembre 2012 sur les liquidités des banques et des maisons de titres (Ordonnance sur les liquidités, OLiq)"
 short: "OLiq"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-883-20230101-fr-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-883-20250101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les liquidités des banques et des maisons de titres
 
 (Ordonnance sur les liquidités, OLiq)<sup>[^1]</sup>
 
-du 30 novembre 2012 (État le 1<sup>er</sup> janvier 2023)
+du 30 novembre 2012 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -32,15 +32,21 @@ arrête:
 
 <sup>2</sup> La FINMA édicte les dispositions d’exécution techniques.
 
+###### Art. 1a[^6] Normes minimales de Bâle
+
+<sup>1</sup> Par normes minimales de Bâle au sens de la présente ordonnance, on entend les documents du Comité de Bâle sur le contrôle bancaire que la présente ordonnance déclare déterminants, en particulier pour le calcul des fonds propres nécessaires.
+
+<sup>2</sup> La version déterminante des normes minimales de Bâle est mentionnée à l’annexe 1 et à l’annexe 1 de l’ordonnance du 1<sup>er</sup> juin 2012 sur les fonds propres (OFR)[^7].
+
 ###### Art. 2 Principes
 
 <sup>1</sup> Chaque banque doit disposer en tout temps de liquidités suffisantes pour être en mesure de remplir ses obligations de paiement, y compris en situation de crise.
 
-<sup>2</sup> Elle garde en permanence une réserve suffisante de liquidités pour pouvoir faire face à toute détérioration soudaine de ses liquidités et s’assure de la viabilité à moyen et long terme de son financement.[^6]
+<sup>2</sup> Elle garde en permanence une réserve suffisante de liquidités pour pouvoir faire face à toute détérioration soudaine de ses liquidités et s’assure de la viabilité à moyen et long terme de son financement.[^8]
 
 # Chapitre 2 …
 
-###### Art. 3 et 4[^7]
+###### Art. 3 et 4[^9]
 
 # Chapitre 3 Exigences en matière de liquidités
 
@@ -60,7 +66,7 @@ Les banques gèrent les risques de liquidité de manière appropriée, en foncti
 
 ###### Art. 7 Systèmes de mesure et de pilotage des risques
 
-<sup>1</sup> Les banques adoptent des processus appropriés d’identification, d’évaluation, de pilotage et de surveillance des risques de liquidité. Elles doivent, en particulier, établir une vue d’ensemble de leurs liquidités sur des périodes de différentes longueurs, incluant une comparaison des entrées et des sorties de trésorerie prévues pour les positions au bilan et hors bilan.[^8]
+<sup>1</sup> Les banques adoptent des processus appropriés d’identification, d’évaluation, de pilotage et de surveillance des risques de liquidité. Elles doivent, en particulier, établir une vue d’ensemble de leurs liquidités sur des périodes de différentes longueurs, incluant une comparaison des entrées et des sorties de trésorerie prévues pour les positions au bilan et hors bilan.[^10]
 
 <sup>2</sup> Elles identifient, pilotent et surveillent les risques de liquidité et les besoins de financement du groupe financier ainsi que des entités juridiques, segments d’activité et monnaies importants pour le risque de liquidité. Ce faisant, elles tiennent compte pour la transmissibilité des liquidités des restrictions légales, réglementaires ou opérationnelles.
 
@@ -76,7 +82,7 @@ Les banques prennent des mesures visant à réduire les risques de liquidité. E
 
 <sup>1</sup> Chaque banque doit élaborer divers scénarios de crise axés sur les risques de liquidité et réaliser sur la base de ces scénarios des tests de résistance concernant la situation en matière de liquidités. Ce faisant, elle doit tenir compte des flux de paiements issus de positions hors bilan et d’autres engagements conditionnels, y compris ceux provenant d’entités ad hoc de titrisation et d’autres entités ad hoc auxquelles elle fournit des liquidités ou qu’elle doit soutenir matériellement par des liquidités pour des raisons contractuelles ou de réputation.
 
-<sup>1bis</sup> Pour les tests de résistance, les banques des catégories 4 et 5 selon l’annexe 3 de l’OB[^9] ne doivent prendre en compte que le scénario de crise visé à l’art. 12, al. 1.[^10]
+<sup>1bis</sup> Pour les tests de résistance, les banques des catégories 4 et 5 selon l’annexe 3 de l’OB[^11] ne doivent prendre en compte que le scénario de crise visé à l’art. 12, al. 1.[^12]
 
 <sup>2</sup>
 
@@ -86,7 +92,7 @@ Le choix des scénarios de crise doit tenir compte des éléments suivants:
 - b. différents horizons de temps;
 - c. divers degrés de gravité des événements de crise, y compris le scénario d’une perte du financement non garanti et d’une limitation du financement garanti.
 
-<sup>3</sup> Les hypothèses relatives aux scénarios concernant notamment les entrées et les sorties de trésorerie ainsi que la valeur de liquidité des actifs en cas d’événement de crise doivent être régulièrement vérifiées, en particulier après un événement de crise.[^11]
+<sup>3</sup> Les hypothèses relatives aux scénarios concernant notamment les entrées et les sorties de trésorerie ainsi que la valeur de liquidité des actifs en cas d’événement de crise doivent être régulièrement vérifiées, en particulier après un événement de crise.[^13]
 
 <sup>4</sup> L’analyse des tests de résistance comporte un examen des répercussions sur le compte de résultats.
 
@@ -96,9 +102,9 @@ Le choix des scénarios de crise doit tenir compte des éléments suivants:
 
 <sup>2</sup> Le plan d’urgence doit tenir compte en particulier des scénarios de crise selon l’art. 9, al. 1, ainsi que des résultats des tests de résistance.
 
-###### Art. 11[^12]
+###### Art. 11[^14]
 
-## Section 2[^13] Exigences quantitatives: ratio de liquidités à court terme[^14]
+## Section 2[^15] Exigences quantitatives: ratio de liquidités à court terme[^16]
 
 ###### Art. 12 Ratio de liquidités à court terme
 
@@ -106,7 +112,7 @@ Le choix des scénarios de crise doit tenir compte des éléments suivants:
 
 <sup>2</sup> Le respect du LCR ne dispense pas les banques de l’obligation de détenir des réserves suffisantes de liquidités au sens de l’art. 2, al. 2, et de prendre ainsi en compte les résultats des tests de résistance au sens de l’art. 9, al. 1.
 
-###### Art. 13 Calcul du LCR[^15]
+###### Art. 13 Calcul du LCR[^17]
 
 Le LCR correspond au quotient de:
 
@@ -121,7 +127,7 @@ Le LCR correspond au quotient de:
 
 Le LCR doit être respecté séparément, au niveau tant du groupe financier que de l’établissement individuel, pour:
 
-- a.[^16] l’ensemble des positions au sens des art. 15*a*, 15*b* et 16 et dans toutes les devises, converties en francs suisses, et
+- a.[^18] l’ensemble des positions au sens des art. 15*a*, 15*b* et 16 et dans toutes les devises, converties en francs suisses, et
 - b. l’ensemble des positions au sens des art. 15*a,*15*b* et 16 en francs suisses, eu égard à l’art. 17.
 
 <sup>3</sup>
@@ -130,16 +136,16 @@ La FINMA règle:
 
 - a. dans quelle mesure les sociétés holding ayant une banque comme filiale peuvent être libérées des exigences relatives au LCR, s’il n’est pas indiqué sous l’angle du droit de la surveillance d’y astreindre la société holding;
 - b. dans quelle mesure, dans les groupes financiers dotés d’une structure de holding, la société mère en tant qu’établissement individuel peut être libérée des exigences relatives au LCR;
-- c.[^17] dans quelle mesure des allégements en matière de justificatif du respect du LCR peuvent être prévus pour les banques des catégories 4 et 5 au sens de l’annexe 3 de l’ordonnance du 30 avril 2014 sur les banques (OB)[^18].
+- c.[^19] dans quelle mesure des allégements en matière de justificatif du respect du LCR peuvent être prévus pour les banques des catégories 4 et 5 au sens de l’annexe 3 de l’ordonnance du 30 avril 2014 sur les banques (OB)[^20].
 
 <sup>4</sup>
 
 Dans des cas particuliers, elle peut:
 
-- a.[^19] prononcer des mesures dérogeant à l’obligation de consolidation en matière de droit de la surveillance, au sens de l’art. 7 de l’ordonnance du 1<sup>er</sup> juin 2012 sur les fonds propres (OFR)[^20], si ceci est nécessaire pour enregistrer des participations supplémentaires importantes sous l’angle des risques de liquidité;
+- a.[^21] prononcer des mesures dérogeant à l’obligation de consolidation en matière de droit de la surveillance, au sens de l’art. 7 de l’ordonnance du 1<sup>er</sup> juin 2012 sur les fonds propres (OFR)[^22], si ceci est nécessaire pour enregistrer des participations supplémentaires importantes sous l’angle des risques de liquidité;
 - b. soumettre une banque à des exigences plus élevées relatives au LCR, dans la mesure où cela s’impose en raison des activités de cette dernière, des risques de liquidité pris, de la stratégie d’affaires, de la qualité de la gestion du risque de liquidité ou du niveau de développement des techniques utilisées.
 
-<sup>5</sup> Si un établissement individuel se finance dans une mesure importante auprès de succursales à l’étranger, la FINMA peut exiger de cet établissement de calculer le LCR sans prendre en compte les entrées attendues provenant de ces succursales. Se fondant sur son évaluation des risques, elle peut alors fixer des exigences supplémentaires relatives au respect du LCR.[^21]
+<sup>5</sup> Si un établissement individuel se finance dans une mesure importante auprès de succursales à l’étranger, la FINMA peut exiger de cet établissement de calculer le LCR sans prendre en compte les entrées attendues provenant de ces succursales. Se fondant sur son évaluation des risques, elle peut alors fixer des exigences supplémentaires relatives au respect du LCR.[^23]
 
 <sup>6</sup> La FINMA peut, sur demande de la banque, libérer des exigences relatives au LCR les succursales étrangères en Suisse dont la société mère est soumise à l’étranger à des exigences prudentielles et juridiques comparables à celles en vigueur en Suisse, à condition que des informations comparables au LCR soient publiées sur une base consolidée.
 
@@ -178,16 +184,16 @@ Les actifs de la catégorie 1 comprennent les actifs suivants:
   - 7. l’Union européenne,
   - 8. des banques multilatérales de développement;
 - c<sup>bis</sup>. titres négociables garantis par des institutions selon liste sous let. c;
-- d. titres négociables ayant valeur de créances sur un gouvernement central ou une banque centrale, émis en monnaie locale par le gouvernement central ou la banque centrale dans le pays où est pris le risque de liquidité ou dans le pays d’origine de la banque, pour un gouvernement central ayant une pondération de risque supérieure à 0 % selon le par. 53 de l’approche standard de Bâle II[^22];
-- e. titres négociables ayant valeur de créances sur la Confédération ou la Banque nationale suisse (BNS), émis en devises, jusqu’à concurrence de la sortie nette de trésorerie attendue en cas de crise dans la devise dans laquelle le risque de liquidité est pris; cela vaut même si la Suisse a une pondération de risque supérieure à 0 % selon le par. 53 de l’approche standard de Bâle II.
+- d.[^24] titres négociables ayant valeur de créances sur un gouvernement central ou une banque centrale, émis en monnaie locale par le gouvernement central ou la banque centrale dans le pays où est pris le risque de liquidité ou dans le pays d’origine de la banque, pour un gouvernement central ayant une pondération en fonction des risques supérieure à 0 % selon l’annexe 2, ch. 1.1, OFR[^25];
+- e.[^26] titres négociables ayant valeur de créances sur la Confédération ou la Banque nationale suisse (BNS), émis en devises, jusqu’à concurrence de la sortie nette de trésorerie attendue en cas de crise dans la devise dans laquelle le risque de liquidité est pris; cela vaut même si la Suisse a une pondération en fonction des risques supérieure à 0 % selon l’annexe 2, ch. 1.1, OFR.
 
 <sup>2</sup>
 
 Les titres négociables au sens de l’al. 1, let. c et c<sup>bis</sup>, ne peuvent être pris en compte dans la catégorie 1 que s’ils remplissent les conditions suivantes:
 
-- a. ils sont assortis d’une pondération de risque de 0 % selon le par. 53 de l’approche standard de Bâle II;
+- a.[^27] ils sont assortis d’une pondération en fonction des risques de 0 % selon l’annexe 2, ch. 1 ou 3.2, OFR;
 - b. en cas de créances garanties, il existe soit une garantie expresse, irrévocable et inconditionnelle d’un gouvernement central ou d’une collectivité territoriale subordonnée, soit la responsabilité solidaire de plusieurs collectivités territoriales;
-- c. il ne s’agit pas d’engagements d’un établissement financier au sens de l’annexe 1, ni d’une société liée à un établissement financier. Font exception les emprunts émis par des établissements financiers qui ont été créés par un gouvernement central ou par le gouvernement d’une collectivité territoriale subordonnée et ont pour but d’accorder, sur mandat de l’État, des prêts incitatifs sur une base non concurrentielle et à des fins non lucratives.
+- c. il ne s’agit pas d’engagements d’un établissement financier au sens de l’annexe 1*a*[^28], ni d’une société liée à un établissement financier. Font exception les emprunts émis par des établissements financiers qui ont été créés par un gouvernement central ou par le gouvernement d’une collectivité territoriale subordonnée et ont pour but d’accorder, sur mandat de l’État, des prêts incitatifs sur une base non concurrentielle et à des fins non lucratives.
 
 <sup>3</sup> Les actifs de la catégorie 1 sont évalués à la valeur actuelle de marché.
 
@@ -202,27 +208,27 @@ Les actifs de la catégorie 2a comprennent les actifs suivants:
   - 1. un gouvernement central,
   - 2. une banque centrale,
   - 3. une collectivité territoriale subordonnée ou une autre corporation de droit public,
-  - 4. et 5.[^23] …
+  - 4. et 5.[^29] …
   - 6. des banques multilatérales de développement;
 - a<sup>bis</sup>. titres négociables garantis par des institutions selon liste sous let. a;
-- b. emprunts d’entreprises négociables, y compris les papiers monétaires, à condition qu’ils aient été émis par des sociétés ne constituant pas, seules ou comme entités liées, un établissement financier au sens de l’annexe 1;
-- c.[^24] titres de créance couverts et négociables de droit spécial qui n'ont pas été émis par la banque elle-même, ni par un autre établissement financier au sens de l’annexe 1 qui lui est lié; les lettres de gage émises par les centrales d’émission en vertu de la loi du 25 juin 1930 sur l’émission des lettres de gages (LLG)[^25] peuvent être prises en compte.
+- b. emprunts d’entreprises négociables, y compris les papiers monétaires, à condition qu’ils aient été émis par des sociétés ne constituant pas, seules ou comme entités liées, un établissement financier au sens de l’annexe 1*a*;
+- c.[^30] titres de créance couverts et négociables de droit spécial qui n’ont pas été émis par la banque elle-même, ni par un autre établissement financier au sens de l’annexe 1*a* qui lui est lié; les lettres de gage émises par les centrales d’émission en vertu de la loi du 25 juin 1930 sur l’émission des lettres de gages (LLG)[^31] peuvent être prises en compte.
 
 <sup>2</sup>
 
 Les titres négociables au sens de l’al. 1, let. a et a<sup>bis</sup>, ne peuvent être pris en compte dans la catégorie 2a que s’ils remplissent les conditions suivantes:
 
-- a. ils sont assortis d’une pondération de risque de 20 % au plus selon le par. 53 de l’approche standard de Bâle II;
-- b. il ne s’agit pas d’engagements d’un établissement financier au sens de l’annexe 1, ni d’une société liée à un établissement financier. Font exception les emprunts émis par des établissements financiers qui ont été créés par un gouvernement central ou par le gouvernement d’une collectivité territoriale subordonnée et ont pour but d’accorder, sur mandat de l’État, des prêts incitatifs sur une base non concurrentielle et à des fins non lucratives.
+- a.[^32] ils sont assortis d’une pondération en fonction des risques de 20 % au maximum selon l’annexe 2, ch. 1 à 3, OFR[^33];
+- b. il ne s’agit pas d’engagements d’un établissement financier au sens de l’annexe 1*a*, ni d’une société liée à un établissement financier. Font exception les emprunts émis par des établissements financiers qui ont été créés par un gouvernement central ou par le gouvernement d’une collectivité territoriale subordonnée et ont pour but d’accorder, sur mandat de l’État, des prêts incitatifs sur une base non concurrentielle et à des fins non lucratives.
 
 <sup>3</sup>
 
 Les emprunts d’entreprises au sens de l’al. 1, let. b, et les titres de créance couverts au sens de l’al. 1, let. c, peuvent être pris en compte dans la catégorie 2a:
 
-- a. s’ils bénéficient d’une notation à long terme des classes de notation 1 ou 2 selon l’annexe 2 de l’OFR[^26];
-- b. s’ils bénéficient, en l’absence d’une telle notation, d’une notation à court terme de qualité équivalente attribuée par une agence de notation reconnue par la FINMA;
+- a. s’ils bénéficient d’une notation à long terme des classes de notation 1 ou 2 selon l’annexe 2 de l’OFR[^34];
+- b.[^35] s’ils bénéficient d’une notation à court terme de la classe de notation 1 selon l’art. 64*a*, al. 2, OFR;
 - c. s’ils servent à couvrir des sorties de trésorerie à l’étranger et bénéficient d’une notation de qualité équivalente aux exigences des let. a ou b attribuée par une agence de notation reconnue par l’autorité de surveillance nationale concernée, ou
-- d. si, sans bénéficier d’une notation au sens des let. a à c, ils ont fait l’objet d’une évaluation interne ayant établi que leur probabilité de défaillance est équivalente à celle résultant d’une notation des classes de notation 1 ou 2 selon l’annexe 2 de l’OFR.[^27]
+- d. si, sans bénéficier d’une notation au sens des let. a à c, ils ont fait l’objet d’une évaluation interne ayant établi que leur probabilité de défaillance est équivalente à celle résultant d’une notation des classes de notation 1 ou 2 selon l’annexe 2 de l’OFR.[^36]
 
 <sup>4</sup> Les actifs de la catégorie 2a sont évalués à la valeur actuelle de marché avec une décote de 15 %.
 
@@ -231,7 +237,7 @@ Les emprunts d’entreprises au sens de l’al. 1, let. b, et les titres de cré
 La FINMA peut désigner d’autres actifs de la catégorie 2 (actifs de la catégorie 2b), à condition qu’ils:
 
 - a. aient fait la preuve qu’ils constituent une source fiable de liquidités sur les marchés repo ou au comptant, même en période de tensions, et qu’ils
-- b. n’aient pas été émis par un établissement financier au sens de l’annexe 1, ni par une société liée à un établissement financier.
+- b. n’aient pas été émis par un établissement financier au sens de l’annexe 1*a*, ni par une société liée à un établissement financier.
 
 <sup>6</sup> Les actifs de la catégorie 2b sont évalués à la valeur actuelle de marché avec une décote d’au moins 50 %.
 
@@ -266,13 +272,13 @@ Avant de calculer le plafond selon l’al. 1, let. b et c, il faut:
 Les actifs des catégories 1 et 2 qui ont valeur de titres, d’emprunts ou de titres de créance émis à l’étranger ne peuvent être pris en compte en tant que HQLA que:
 
 - a. s’ils respectent les exigences de qualité pour les HQLA au sens des réglementations étrangères correspondantes, ou
-- b. si la BNS les considère comme pouvant être pris en pension.[^28]
+- b. si la BNS les considère comme pouvant être pris en pension.[^37]
 
 <sup>6</sup> Sont déterminants pour le respect du LCR les HQLA détenus le premier jour de la période de 30 jours prévue dans le scénario de crise, quelle que soit leur durée résiduelle. Les HQLA d’opérations devant être dénouées conformément à l’art. 15*e* ne sont pas pris en considération.
 
 <sup>7</sup> Les actifs peuvent être imputés sur les HQLA pendant encore 30 jours à compter du moment où ils cessent d’être considérés comme des HQLA.
 
-<sup>8</sup> Ne sont pas pris en compte par rapport à l’encours des HQLA de la banque les HQLA qu’une succursale ou une entité consolidée détient pour respecter les exigences locales en matière de liquidités et qui dépassent la contribution de cette succursale ou entité à la sortie nette de trésorerie de la banque visée à l’art. 16.[^29]
+<sup>8</sup> Ne sont pas pris en compte par rapport à l’encours des HQLA de la banque les HQLA qu’une succursale ou une entité consolidée détient pour respecter les exigences locales en matière de liquidités et qui dépassent la contribution de cette succursale ou entité à la sortie nette de trésorerie de la banque visée à l’art. 16.[^38]
 
 ###### Art. 15d HQLA: exigences supplémentaires
 
@@ -280,13 +286,13 @@ La FINMA précise:
 
 - a. les caractéristiques des HQLA déterminantes pour qu’un approvisionnement fiable en liquidités reste possible pendant la période de 30 jours prévue dans le scénario de crise;
 - b. les exigences opérationnelles auxquelles la gestion des HQLA doit satisfaire pour qu’un approvisionnement fiable en liquidités reste possible pendant la période de 30 jours prévue dans le scénario de crise;
-- c.[^30] les règles visant une diversification appropriée des HQLA.
+- c.[^39] les règles visant une diversification appropriée des HQLA.
 
 ###### Art. 15e HQLA: dénouement
 
 <sup>1</sup> Les opérations de financement garanties sont dénouées si elles incluent l’échange de HQLA et arrivent à échéance dans les 30 jours.
 
-<sup>2</sup> Sont réputés être des opérations de financement garanties les swaps de sûretés et les financements de titres tels que les opérations de pension, les prêts de titres et les crédits garantis par des titres.[^31]
+<sup>2</sup> Sont réputés être des opérations de financement garanties les swaps de sûretés et les financements de titres tels que les opérations de pension, les prêts de titres et les crédits garantis par des titres.[^40]
 
 <sup>3</sup> Les opérations diminuant la liquidité effectuées par la BNS sont dénouées, quel que soit le type de garantie, si elles arrivent à échéance dans les 30 jours. Les opérations augmentant la liquidité effectuées par la BNS ne sont dénouées que si elles sont garanties par des HQLA et arrivent à échéance dans les 30 jours.
 
@@ -294,13 +300,13 @@ La FINMA précise:
 
 <sup>5</sup> Dans le cas des opérations assorties d’une possibilité contractuelle de résiliation menées avec la BNS, le délai de résiliation est déterminant pour calculer la durée résiduelle.
 
-<sup>6</sup> La FINMA édicte des dispositions d’exécution techniques pour les opérations de financement garanties effectuées dans des devises dans lesquelles la banque ne détient aucun compte auprès de la banque centrale concernée.[^32]
+<sup>6</sup> La FINMA édicte des dispositions d’exécution techniques pour les opérations de financement garanties effectuées dans des devises dans lesquelles la banque ne détient aucun compte auprès de la banque centrale concernée.[^41]
 
 ###### Art. 16 Sortie nette de trésorerie
 
 <sup>1</sup> La sortie nette de trésorerie est calculée en soustrayant au total des sorties de trésorerie attendues pendant la période de 30 jours prévue dans le scénario de crise le total des entrées de trésorerie attendues durant la même période.
 
-<sup>2</sup> Lors de ce calcul, le total des entrées de trésorerie attendues est soumis à un plafond global de 75 % des sorties de trésorerie attendues. Sur demande, la FINMA peut dispenser les maisons de titres non titulaires d’un compte auprès d’une banque centrale du respect de cette limite.[^33]
+<sup>2</sup> Lors de ce calcul, le total des entrées de trésorerie attendues est soumis à un plafond global de 75 % des sorties de trésorerie attendues. Sur demande, la FINMA peut dispenser les maisons de titres non titulaires d’un compte auprès d’une banque centrale du respect de cette limite.[^42]
 
 <sup>3</sup> Les sorties de trésorerie sont calculées en pondérant les positions au bilan et les positions hors bilan, selon la catégorie de sorties, aux taux déterminants selon l’annexe 2.
 
@@ -358,11 +364,11 @@ La FINMA règle:
 
 <sup>5</sup> Elle peut imposer aux banques ne satisfaisant pas aux exigences du LCR de lui annoncer de manière rapide ce qu’il en est plusieurs fois par mois, et définir des annonces supplémentaires sur la situation des liquidités, en fonction de la durée et de l’ampleur du non-respect des exigences du LCR.
 
-###### Art. 17c[^34] Justificatif de liquidité
+###### Art. 17c[^43] Justificatif de liquidité
 
-<sup>1</sup> La FINMA détermine la forme et le contenu des formulaires servant à justifier le respect du LCR (justificatif de liquidité). Elle peut prévoir des allégements pour les banques des catégories 4 et 5 au sens de l’annexe 3 de l’OB[^35].
+<sup>1</sup> La FINMA détermine la forme et le contenu des formulaires servant à justifier le respect du LCR (justificatif de liquidité). Elle peut prévoir des allégements pour les banques des catégories 4 et 5 au sens de l’annexe 3 de l’OB[^44].
 
-<sup>2</sup> Les banques se fondent, pour l'évaluation des positions indiquées dans le justificatif de liquidité, sur la clôture établie selon les prescriptions comptables.
+<sup>2</sup> Les banques se fondent, pour l’évaluation des positions indiquées dans le justificatif de liquidité, sur la clôture établie selon les prescriptions comptables.
 
 <sup>3</sup> Les banques qui ne sont pas d’importance systémique remettent le justificatif de liquidité à la BNS mensuellement, dans les 20 jours suivant le dernier jour du mois. La FINMA peut fixer à la demande d’une banque, dans des cas justifiés, une moindre fréquence des annonces.
 
@@ -373,7 +379,7 @@ La FINMA règle:
 La FINMA fixe des obligations d’annoncer spéciales pour les banques qui:
 
 - a. détiennent des positions dans des devises significatives au sens de l’art. 17*a*, al. 1;
-- b. se financent dans une mesure importante auprès de succursales à l'étranger, conformément à l’art. 14, al. 5.
+- b. se financent dans une mesure importante auprès de succursales à l’étranger, conformément à l’art. 14, al. 5.
 
 <sup>6</sup> Elle peut exiger, dans le justificatif de liquidité, des annonces supplémentaires concernant des actifs ayant une incidence sur les liquidités qui ne sont pas des HQLA.
 
@@ -383,7 +389,7 @@ La FINMA peut fixer, pour les sorties et entrées de trésorerie entre une soci�
 
 ###### Art. 17e Publication
 
-<sup>1</sup> Les banques informent régulièrement et de manière adéquate le public de leur situation en matière de liquidités et de leur LCR.[^36]
+<sup>1</sup> Les banques informent régulièrement et de manière adéquate le public de leur situation en matière de liquidités et de leur LCR.[^45]
 
 <sup>2</sup> Les banques d’importance systémique publient leur LCR en tant que moyenne journalière des 90 derniers jours. Si l’obligation de publication n’est que semestrielle, c’est la moyenne journalière des 180 derniers jours qui fait foi.
 
@@ -391,22 +397,22 @@ La FINMA peut fixer, pour les sorties et entrées de trésorerie entre une soci�
 
 <sup>4</sup> La FINMA règle les modalités de publication. Elle définit en particulier quelles informations concernant le LCR doivent être publiées en sus de ce dernier.
 
-# Section 2a Exigences quantitatives: ratio de financement[^37]
+## Section 2a Exigences quantitatives: ratio de financement[^46]
 
-###### Art. 17f[^38] Ratio de financement
+###### Art. 17f[^47] Ratio de financement
 
 <sup>1</sup> Le ratio de financement *(Net Stable Funding Ratio*, NSFR) doit garantir que la stabilité du financement d’une banque à l’horizon d’un an est assurée en permanence.
 
 <sup>2</sup> Le financement est stable lorsque les actifs et les positions hors bilan au sens de l’annexe 5, ch. 8, 9.1 et 9.2, sont financés durablement et de manière viable.
 
-###### Art. 17g[^39] Calcul du NSFR
+###### Art. 17g[^48] Calcul du NSFR
 
 Le NSFR correspond au quotient:
 
 - a. du financement stable disponible *(Available Stable Funding,*ASF) au numérateur, et
 - b. du financement stable exigé *(Required Stable Funding*, RSF) au dénominateur.
 
-###### Art. 17h[^40] Respect des exigences du NSFR
+###### Art. 17h[^49] Respect des exigences du NSFR
 
 <sup>1</sup> La banque respecte les exigences du NSFR lorsque le quotient au sens de l’art. 17*g* est égal ou supérieur à 1.
 
@@ -425,7 +431,7 @@ S’agissant des établissements individuels faisant partie de groupes financier
 
 <sup>6</sup> L’art. 14, al. 3 à 6, s’applique par analogie.
 
-###### Art. 17i[^41] Calcul des opérations de financement garanties
+###### Art. 17i[^50] Calcul des opérations de financement garanties
 
 <sup>1</sup> Les titres que la banque reçoit dans le cadre d’opérations de pension et de swaps de sûretés ne sont pris en compte comme actifs que si la banque devient détentrice des droits liés aux titres et supporte le risque de marché de ces titres.
 
@@ -436,7 +442,7 @@ S’agissant des établissements individuels faisant partie de groupes financier
 Les créances et les engagements ne peuvent être compensés entre eux que:
 
 - a. si l’opération de financement garantie est conclue avec une seule et même contrepartie, et
-- b. si les conditions énoncées au par. 33(i) du dispositif de Bâle régissant le ratio d’endettement maximal *(leverage ratio)*[^42] sont remplies.
+- b.[^51] si les conditions énoncées au ch. 30.37 des normes minimales de Bâle relatives au ratio d’endettement maximal (*leverage ratio*, LEV) dans leur teneur selon l’annexe 1, ch. 7, OFR[^52], sont remplies.
 
 <sup>4</sup>
 
@@ -446,19 +452,19 @@ La FINMA édicte des dispositions d’exécution pour le calcul:
 - b. des opérations de financement partiellement garanties;
 - c. des opérations de financement garanties sans limitation de durée.
 
-###### Art. 17j[^43] Calcul des engagements et créances découlant d’opérations <br>sur dérivés
+###### Art. 17j[^53] Calcul des engagements et créances découlant d’opérations <br>sur dérivés
 
 <sup>1</sup> Les engagements découlant d’opérations sur dérivés se calculent à l’aide des valeurs de remplacement négatives des contrats en cours au prix du marché.
 
 <sup>2</sup> Les créances découlant d’opérations sur dérivés se calculent à l’aide des valeurs de remplacement positives des contrats en cours au prix du marché.
 
-<sup>3</sup> S’il existe entre la banque et sa contrepartie des accords de compensation qui remplissent les conditions énoncées aux par. 8 et 9 de l’annexe du dispositif de Bâle régissant le *leverage ratio*[^44], les valeurs de remplacement nettes sont déterminantes pour les opérations sur dérivés couvertes par ces accords.
+<sup>3</sup> S’il existe entre la banque et sa contrepartie des accords de compensation qui remplissent les conditions énoncées au ch. 30 LEV dans leur teneur selon l’annexe 1, ch. 7, OFR[^54], les valeurs de remplacement nettes sont déterminantes pour les opérations sur dérivés couvertes par ces accords.[^55]
 
 <sup>4</sup> Lors du calcul des engagements découlant d’opérations sur dérivés, les garanties déposées sous la forme de marges variables doivent être déduites du montant de la valeur de remplacement négative, quel que soit le type de garantie.
 
-<sup>5</sup> Lors du calcul des créances découlant d’opérations sur dérivés, les garanties reçues ne peuvent pas être déduites du montant de la valeur de remplacement positive, à moins que la banque ait reçu des garanties provenant de marges variables sous la forme d’actifs de la catégorie 1 au sens de l’art. 15*a* et que les autres conditions énoncées au par. 25 du dispositif de Bâle régissant le *leverage ratio*soient remplies.
+<sup>5</sup> Lors du calcul des créances découlant d’opérations sur dérivés, les garanties reçues ne peuvent pas être déduites du montant de la valeur de remplacement positive, à moins que la banque ait reçu des garanties provenant de marges variables sous la forme d’actifs de la catégorie 1 au sens de l’art. 15*a* et que les autres conditions énoncées au ch. 30 LEV dans leur teneur selon l’annexe 1, ch. 7, OFR soient remplies.[^56]
 
-###### Art. 17k[^45] Calcul de l’ASF
+###### Art. 17k[^57] Calcul de l’ASF
 
 <sup>1</sup>
 
@@ -467,9 +473,9 @@ Le montant de l’ASF se calcule:
 - a. en affectant les valeurs comptables des engagements et des fonds propres aux catégories ASF prévues à l’annexe 4 et en les pondérant en les multipliant par le coefficient ASF correspondant, et
 - b. en additionnant les valeurs comptables pondérées selon la let. a pour toutes les catégories ASF.
 
-<sup>2</sup> La valeur comptable des instruments de fonds propres et des engagements qui peuvent être pris en compte comme fonds propres selon les art. 21 à 30 OFR[^46] est déterminée selon la valeur enregistrée avant l’application des corrections visées aux art. 31 à 40 OFR.
+<sup>2</sup> La valeur comptable des instruments de fonds propres et des engagements qui peuvent être pris en compte comme fonds propres selon les art. 21 à 30 OFR[^58] est déterminée selon la valeur enregistrée avant l’application des corrections visées aux art. 31 à 40 OFR.
 
-###### Art. 17l[^47] Détermination de la durée résiduelle des instruments <br>de fonds propres et des engagements
+###### Art. 17l[^59] Détermination de la durée résiduelle des instruments <br>de fonds propres et des engagements
 
 <sup>1</sup> Si les investisseurs ou les créanciers bénéficient d’options de résiliation, de rachat anticipé ou de liquidation pour les instruments de fonds propres et pour les engagements, on considère que les options seront exercées à la première date possible pour déterminer la valeur résiduelle.
 
@@ -481,7 +487,7 @@ Le montant de l’ASF se calcule:
 
 <sup>5</sup> Si un instrument de fonds propres ou un engagement peut être affecté à plusieurs catégories ASF, la catégorie présentant le coefficient ASF le plus bas est déterminante.
 
-###### Art. 17m[^48] Calcul du RSF
+###### Art. 17m[^60] Calcul du RSF
 
 <sup>1</sup>
 
@@ -490,9 +496,9 @@ Le montant du RSF se calcule:
 - a. en affectant les valeurs comptables des actifs et des positions hors bilan aux catégories RSF prévues à l’annexe 5 et en les pondérant en les multipliant par le coefficient RSF correspondant, et
 - b. en additionnant les valeurs comptables pondérées selon la let. a pour toutes les catégories RSF.
 
-<sup>2</sup> La valeur comptable des actifs et des positions hors bilan est calculée selon la valeur indiquée dans les comptes. Il faut tenir compte des corrections de valeur selon le par. 52 de l’approche standard de Bâle II et le par. 12 du dispositif de Bâle régissant le *leverage ratio*[^49].
+<sup>2</sup> La valeur comptable des actifs et des positions hors bilan est calculée selon la valeur indiquée dans les comptes. Il est tenu compte des corrections de valeur selon le ch. 20.1 des normes minimales de Bâle relatives au calcul des positions pondérées en fonction des risques de crédit (*calculation of RWA for credit risk*, CRE) dans la teneur de l’annexe 1, ch. 4, OFR[^61] et selon le ch. 30 LEV dans la teneur de l’annexe 1, ch. 7, OFR.[^62]
 
-<sup>3</sup> Lors du calcul de la valeur comptable des créances hypothécaires non grevées sur l’objet d’habitation selon l’annexe 5, ch. 5.1, la totalité des actifs mis en gage à titre de sûretés pour les prêts sur lettre de gage au sens de la LLG[^50] doit être déduite.
+<sup>3</sup> Lors du calcul de la valeur comptable des créances hypothécaires non grevées sur l’objet d’habitation selon l’annexe 5, ch. 5.1 et 5.1*a*, la totalité des actifs mis en gage à titre de sûretés pour les prêts sur lettre de gage au sens de la LLG[^63] doit être déduite.[^64]
 
 <sup>4</sup> Le calcul de la valeur comptable des créances hypothécaires grevées et de la durée pour laquelle elles sont grevées se fonde sur la valeur comptable et la durée résiduelle des prêts à couvrir.
 
@@ -500,7 +506,7 @@ Le montant du RSF se calcule:
 
 <sup>6</sup> À la demande de la BNS, elle peut réduire temporairement les coefficients RSF de certaines opérations si cela permet d’éviter une entrave sérieuse à la mise en œuvre de la politique monétaire.
 
-###### Art. 17n[^51] Détermination de la durée résiduelle des actifs <br>et des positions hors bilan
+###### Art. 17n[^65] Détermination de la durée résiduelle des actifs <br>et des positions hors bilan
 
 <sup>1</sup> Pour déterminer la durée résiduelle des actifs et des positions hors bilan, la durée résiduelle contractuelle est déterminante.
 
@@ -514,7 +520,7 @@ Le montant du RSF se calcule:
 
 <sup>6</sup> Si un actif ou une position hors bilan peut être affecté à plusieurs catégories RSF, la catégorie présentant le coefficient RSF le plus élevé est déterminante.
 
-###### Art. 17o[^52] Calcul de la date de référence
+###### Art. 17o[^66] Calcul de la date de référence
 
 <sup>1</sup> La date de référence pour le calcul du NSFR découle des prescriptions comptables applicables à la banque concernée.
 
@@ -522,7 +528,7 @@ Le montant du RSF se calcule:
 
 <sup>3</sup> Les coefficients ASF et RSF applicables respectivement aux engagements et aux créances résultant du principe de la date de transaction sont déterminés selon l’annexe 4, ch. 6.4, pour l’ASF et selon l’annexe 5, ch. 1.4, pour le RSF.
 
-###### Art. 17p[^53] Détermination des engagements et créances interdépendants
+###### Art. 17p[^67] Détermination des engagements et créances interdépendants
 
 <sup>1</sup> La FINMA détermine les engagements et créances interdépendants qui peuvent se voir appliquer un coefficient ASF et RSF de 0 %. Ce faisant, elle tient compte des développements internationaux.
 
@@ -535,9 +541,9 @@ L’application d’un coefficient ASF et RSF de 0 % n’est admissible que si:
 - c. l’engagement découlant du financement reçu correspond à la créance qui en dépend, et que
 - d. la contrepartie de la créance n’est pas identique à celle de l’engagement.
 
-###### Art. 17q[^54] Justificatif de financement
+###### Art. 17q[^68] Justificatif de financement
 
-<sup>1</sup> La FINMA détermine la forme et le contenu des formulaires servant à justifier le respect du NSFR (justificatif de financement). Elle peut accorder des allégements aux banques des catégories 4 et 5 au sens de l’annexe 3 de l’OB[^55].
+<sup>1</sup> La FINMA détermine la forme et le contenu des formulaires servant à justifier le respect du NSFR (justificatif de financement). Elle peut accorder des allégements aux banques des catégories 4 et 5 au sens de l’annexe 3 de l’OB[^69].
 
 <sup>2</sup> Les banques se fondent, pour l’évaluation des positions indiquées dans le justificatif de financement, sur la clôture établie selon les prescriptions comptables.
 
@@ -547,7 +553,7 @@ L’application d’un coefficient ASF et RSF de 0 % n’est admissible que si:
 
 <sup>5</sup> La FINMA peut fixer des obligations d’annoncer spéciales pour les banques qui se financent dans une mesure importante auprès de succursales à l’étranger, conformément à l’art. 14, al. 5.
 
-###### Art. 17r[^56] Financements intragroupe
+###### Art. 17r[^70] Financements intragroupe
 
 La FINMA peut déterminer des coefficients ASF et RSF différents de ceux prévus aux annexes 4 et 5 pour les financements intragroupe, notamment dans les cas suivants:
 
@@ -555,43 +561,43 @@ La FINMA peut déterminer des coefficients ASF et RSF différents de ceux prévu
 - b. les effets négatifs de financements intragroupe sont de ce fait compensés par le traitement asymétrique de transactions d’une durée inférieure ou égale à six mois;
 - c. il s’agit d’engagements conditionnels internes au groupe découlant de garanties selon l’annexe 5, ch. 9.2.
 
-###### Art. 17s[^57] Publication
+###### Art. 17s[^71] Publication
 
 <sup>1</sup> Les banques informent régulièrement et de manière adéquate le public de leur situation de financement et de leur NSFR.
 
 <sup>2</sup> La FINMA règle les modalités de publication. Elle définit en particulier quelles informations concernant le NSFR doivent être publiées en sus de ce dernier.
 
-## Section 2b[^58] Simplification pour les banques particulièrement liquides <br>et bien capitalisées des catégories 4 et 5
+## Section 2b[^72] Simplification pour les banques particulièrement liquides <br>et bien capitalisées des catégories 4 et 5
 
 ###### Art. 17t
 
-Les banques des catégories 4 et 5 au sens de l’annexe 3 de l’OB[^59] qui, en vertu de l’art. 47*a* OFR[^60], sont dispensées du respect des dispositions concernant les fonds propres nécessaires sont également exemptées du respect des dispositions relatives au ratio de financement énoncées aux art. 17*f* à 17*s*.
+Les banques des catégories 4 et 5 au sens de l’annexe 3 de l’OB[^73] qui, en vertu de l’art. 47*a* OFR[^74], sont dispensées du respect des dispositions concernant les fonds propres nécessaires sont également exemptées du respect des dispositions relatives au ratio de financement énoncées aux art. 17*f* à 17*s*.
 
 ## Section 3 Exigences quantitatives applicables aux dépôts privilégiés
 
-###### Art. 18[^61]
+###### Art. 18[^75]
 
 <sup>1</sup>
 
 Les banques communiquent à la FINMA, dans le cadre du système d’annonce général, la somme:
 
-- a.[^62] des dépôts inscrits aux positions du bilan à la clôture de l’exercice selon l’annexe 1, ch. 2.3 et 2.7, de l’OB[^63];
+- a.[^76] des dépôts inscrits aux positions du bilan à la clôture de l’exercice selon l’annexe 1, ch. 2.3 et 2.7, de l’OB[^77];
 - b. des dépôts selon la let. a qui sont privilégiés selon l’art. 37*a* LB;
 - c. des dépôts selon la let. b qui sont garantis par l’art. 37*h* LB.
 
-<sup>2</sup> La FINMA calcule, sur la base des données communiquées selon l’al. 1, let. c, les contributions auxquelles chacune des banques est tenue pour assurer la garantie prévue à l’art. 37*h*, al. 3, let. b, LB et les communique à chaque banque.[^64]
+<sup>2</sup> La FINMA calcule, sur la base des données communiquées selon l’al. 1, let. c, les contributions auxquelles chacune des banques est tenue pour assurer la garantie prévue à l’art. 37*h*, al. 3, let. b, LB et les communique à chaque banque.[^78]
 
-<sup>3</sup> Pour le calcul du LCR, les banques prennent en compte les contributions auxquelles elles sont tenues à titre «d’engagement de versement irrévocable envers l’organisme de garantie aux fins de la levée de fonds» selon l’annexe 2, ch. 8.1.5.[^65]
+<sup>3</sup> Pour le calcul du LCR, les banques prennent en compte les contributions auxquelles elles sont tenues à titre «d’engagement de versement irrévocable envers l’organisme de garantie aux fins de la levée de fonds» selon l’annexe 2, ch. 8.1.5.[^79]
 
 <sup>4</sup> La FINMA peut exceptionnellement exiger d’une banque qu’elle publie de manière appropriée le montant à annoncer selon l’al. 1, let. c, si cela paraît nécessaire à la protection des créanciers non privilégiés.
 
-## Section 4[^66] Paramètres d’observation
+## Section 4[^80] Paramètres d’observation
 
 ###### Art. 18a
 
 La FINMA peut collecter, parallèlement aux données concernant le LCR et le NSFR, des données concernant d’autres paramètres d’observation, au niveau tant du groupe financier que de l’établissement individuel, en tenant compte de la taille de la banque ainsi que de la nature, de l’ampleur, de la complexité et du degré de risque de ses activités, pour autant que ces données soient nécessaires à la mise en œuvre de la présente ordonnance.
 
-## Section 5[^67] Tâches de la société d’audit
+## Section 5[^81] Tâches de la société d’audit
 
 ###### Art. 18b
 
@@ -608,7 +614,7 @@ La société d’audit vérifie, conformément aux prescriptions du système d�
 
 ## Section 1 Généralités
 
-###### Art. 19[^68] Exigences particulières en matière de liquidités
+###### Art. 19[^82] Exigences particulières en matière de liquidités
 
 <sup>1</sup> Outre les exigences arrêtées dans le chapitre 3, les banques d’importance systémique doivent remplir des exigences particulières en matière de liquidités pour couvrir les risques de liquidité qui ne sont pas ou pas assez couverts par le LCR.
 
@@ -619,7 +625,7 @@ Les exigences particulières en matière de liquidités englobent:
 - a. les exigences de base;
 - b. les exigences supplémentaires de la FINMA qui sont spécifiques à l’établissement.
 
-###### Art. 20[^69] Périmètre de consolidation
+###### Art. 20[^83] Périmètre de consolidation
 
 <sup>1</sup>
 
@@ -632,7 +638,7 @@ Les exigences particulières en matière de liquidités doivent être satisfaite
 
 <sup>2</sup> La FINMA peut, au cas par cas, accorder des dérogations aux entités dont la part directe aux fonctions d’importance systémique du groupe financier au niveau national ne dépasse pas 5 % au total ou dont l’importance pour le maintien des fonctions d’importance systémique du groupe financier au niveau national est de toute autre manière négligeable.
 
-###### Art. 20a[^70] Actifs pris en compte
+###### Art. 20a[^84] Actifs pris en compte
 
 <sup>1</sup>
 
@@ -647,7 +653,7 @@ Sont pris en compte au titre des exigences particulières en matière de liquidi
 
 Une garantie explicite du canton (garantie étatique) ou un mécanisme similaire peut être pris en compte lorsque cette garantie ou ce mécanisme:
 
-- a.[^71] est pris en compte en vertu de l’art. 132*b* OFR[^72] au titre des exigences de fonds supplémentaires destinés à absorber les pertes, et
+- a.[^85] est pris en compte en vertu de l’art. 132*b* OFR[^86] au titre des exigences de fonds supplémentaires destinés à absorber les pertes, et
 - b. est utilisé en cas de crise et se traduit à court terme par une entrée de liquidités pouvant être prise en compte; la FINMA décide au cas par cas si cette condition est remplie.
 
 <sup>4</sup>
@@ -656,13 +662,13 @@ Sur le total du calcul ci-après, 30 % peuvent être pris en compte en tant qu�
 
 - a. créances hypothécaires que la banque tient à disposition en tant que sûretés pour recourir à une aide extraordinaire fournie par la BNS sous forme de liquidités et qui répondent aux exigences de la BNS concernant les sûretés de ce type;
 - b. moins les décotes fixées par la BNS pour les créances hypothécaires visées à la let. a;
-- c. moins 5 % de l’engagement total de la banque selon l’art. 46, al. 2, OFR.
+- c.[^87] moins 5 % de l’engagement total de la banque selon l’art. 42*a* OFR.
 
 <sup>5</sup> Les HQLA qui ne sont pas pris en compte selon l’art. 15*c*, al. 8, et les autres HQLA visés aux al. 1 et 2 du présent article qu’une succursale ou une entité consolidée détient pour respecter les exigences locales en matière de liquidités peuvent être comptabilisés dans l’encours des actifs de la banque qui peuvent être pris en compte, pour autant que cette succursale ou entité consolidée contribue au besoin de liquidités de la banque résultant des exigences particulières en matière de liquidités.
 
 <sup>6</sup> Les actifs pris en compte ne peuvent pas être comptabilisés simultanément comme entrées de trésorerie.
 
-###### Art. 20b[^73] Respect des exigences particulières en matière de liquidités
+###### Art. 20b[^88] Respect des exigences particulières en matière de liquidités
 
 <sup>1</sup>
 
@@ -673,7 +679,7 @@ La banque respecte les exigences arrêtées dans le présent chapitre lorsque:
 
 <sup>2</sup> La banque doit remplir les exigences relatives à toutes les devises, converties en francs suisses.
 
-## Section 2[^74] Exigences de base
+## Section 2[^89] Exigences de base
 
 ###### Art. 21 Exigences
 
@@ -708,9 +714,9 @@ S’agissant des positions visées à l’al. 1, let. a, les sorties de trésore
 
 Les titres visés à l’annexe 8 peuvent être pris en compte au titre des exigences arrêtées à l’art. 23, à leur valeur actuelle de marché après soustraction de leur décote respective, pour autant qu’ils soient négociables et librement disponibles. Ils peuvent l’être jusqu’à un plafond équivalant à 30 % de la somme des sorties nettes de trésorerie selon l’art. 23, al. 2 et 3.
 
-## Section 2a Exigences supplémentaires spécifiques à l’établissement[^75]
+## Section 2a Exigences supplémentaires spécifiques à l’établissement[^90]
 
-###### Art. 25[^76] Majorations et décotes
+###### Art. 25[^91] Majorations et décotes
 
 <sup>1</sup>
 
@@ -729,7 +735,7 @@ S’agissant des risques de liquidité qui ne sont pas ou pas suffisamment couve
 
 <sup>3</sup> Les décotes ne peuvent pas être supérieures aux majorations. Elles ne sont pas applicables aux risques de liquidité visés à l’al. 1, let. a.
 
-###### Art. 25a[^77] Procédure de fixation des majorations et décotes
+###### Art. 25a[^92] Procédure de fixation des majorations et décotes
 
 <sup>1</sup> Lorsqu’elle fixe les majorations, la FINMA prend en considération les évaluations faites par les banques d’importance systémique des risques de liquidité visés à l’art. 25, al. 1.
 
@@ -739,21 +745,21 @@ S’agissant des risques de liquidité qui ne sont pas ou pas suffisamment couve
 
 ## Section 3 Autres dispositions
 
-###### Art. 26[^78] Non-respect des exigences particulières en matière de liquidités
+###### Art. 26[^93] Non-respect des exigences particulières en matière de liquidités
 
 <sup>1</sup> Un non-respect des exigences particulières en matière de liquidités est admis en cas de circonstances extraordinaires. Les banques avertissent immédiatement la FINMA si le non-respect des exigences se produit ou est à prévoir.
 
 <sup>2</sup> En cas de non-respect des exigences particulières en matière de liquidités, la banque doit indiquer les mesures et le délai prévus pour y répondre de nouveau. La FINMA approuve le délai. Si les exigences particulières en matière de liquidités ne sont pas satisfaites à l’issue du délai, la FINMA peut ordonner les mesures nécessaires.
 
-###### Art. 27[^79]
+###### Art. 27[^94]
 
-###### Art. 28[^80] Obligation de présenter des rapports
+###### Art. 28[^95] Obligation de présenter des rapports
 
 <sup>1</sup> Les banques d’importance systémique doivent présenter mensuellement leur situation en matière de liquidités déterminée conformément au présent chapitre. À cet effet, elles fournissent à la BNS, dans les 15 jours suivant le dernier jour du mois, des informations concernant la situation en matière de liquidités des entités énumérées à l’art. 20.
 
 <sup>2</sup> La FINMA définit la forme des rapports.
 
-###### Art. 28a[^81]
+###### Art. 28a[^96]
 
 ###### Art. 29 Tâches de la société d’audit
 
@@ -767,13 +773,13 @@ La FINMA consulte la BNS aux fins de l’exécution de la présente ordonnance.
 
 # Chapitre 6 Dispositions transitoires et dispositions finales
 
-###### Art. 31[^82]
+###### Art. 31[^97]
 
-###### Art. 31a[^83]
+###### Art. 31a[^98]
 
-###### Art. 31b[^84]
+###### Art. 31b[^99]
 
-###### Art. 31c[^85] Dispositions transitoires relatives à la modification du 3 juin 2022
+###### Art. 31c[^100] Dispositions transitoires relatives à la modification du 3 juin 2022
 
 <sup>1</sup> Les exigences arrêtées dans le chapitre 4 dans la version de la modification du 3 juin 2022 doivent être remplies au plus tard 18 mois après l’entrée en vigueur de la modification du 3 juin 2022. Jusqu’au moment où ces exigences sont remplies, les exigences en matière de liquidités fixées par la FINMA dans le cadre de la surveillance sont déterminantes.
 
@@ -783,7 +789,7 @@ La FINMA consulte la BNS aux fins de l’exécution de la présente ordonnance.
 
 ###### Art. 32 Modification du droit en vigueur
 
-…[^86]
+…[^101]
 
 ###### Art. 33 Entrée en vigueur
 
@@ -794,6 +800,30 @@ La FINMA consulte la BNS aux fins de l’exécution de la présente ordonnance.
 <sup>3</sup> Les dispositions du chap. 4 entrent en vigueur le quinze du mois suivant leur adoption par l’Assemblée fédérale.
 
 Annexe 1
+
+(art. 1*a*, al. 2)
+
+# Normes minimales de Bâle
+
+Disponibles sous www.sif.admin.ch > Politique et stratégie en matière de marchés financiers > Réglementation des marchés financiers > Normes minimales de Bâle
+
+| Chiffre | Titre | Date de référence |
+|---|---|---|
+| 1. | Liquidity Coverage Ratio (LCR) |  |
+| Ch. 10 LCR: | Definitions and application | 31.01.2022 |
+| Ch. 20 LCR: | Calculation | 31.05.2023 |
+| Ch. 30 LCR: | High-quality liquid assets | 31.01.2022 |
+| Ch. 31 LCR: | Alternative liquidity approaches | 31.01.2022 |
+| Ch. 40 LCR: | Cash inflows and outflows | 31.05.2023 |
+| Ch. 90 LCR: | Transition | 31.01.2022 |
+| Ch. 99 LCR: | Application guidance | 31.01.2022 |
+| 2. | Net stable funding ratio (NSF) |  |
+| Ch. 10 NSF: | Definitions and application | 31.01.2022 |
+| Ch. 20 NSF: | Calculation and reporting | 31.01.2022 |
+| Ch. 30 NSF: | Available and required stable finding | 31.01.2022 |
+| Ch. 99 NSF: | Definitions and applications | 31.01.2022 |
+
+Annexe 1a
 
 (art. 15*a*, al. 2, let. c, et 15*b*, al. 2, let. b)
 
@@ -822,7 +852,7 @@ A. Sont réputées établissements financiers les entreprises fournissant un ou 
     - 2.6.6 autres instruments et actifs financiers négociables, y compris les métaux précieux
   - 2.7 Participation à des émissions de titres de toutes natures et fourniture de services en rapport avec ces émissions
   - 2.8 Courtage monétaire
-  - 2.9 Conservation et administration de titres[^87]
+  - 2.9 Conservation et administration de titres
   - 2.10 *Private equity* et véhicules similaires servant à l’acquisition de participations
 
 B. Sont également réputées établissements financiers les structures de holding dont le périmètre de consolidation inclut des prestataires de services visés à la let. A.
@@ -861,9 +891,9 @@ Annexe 2
 | 3.1 Opérations de financement garanties avec la BNS, couvertes par des actifs de la catégorie 2*b* ou des actifs qui ne sont pas des actifs HQLA («actifs non HQLA»), ainsi que swaps de sûretés incluant l’échange d’actifs de la même catégorie et non dénoués | 0 |
 | 3.2 Opérations de financement garanties par des actifs de la catégorie 2b ou des actifs non HQLA, avec comme contrepartie: |  |
 | – soit le propre gouvernement central ou des banques multilatérales de développement |  |
-| – soit des collectivités territoriales nationales subordonnées et d’autres corporations de droit public présentant une pondération de risque de 20 % au plus | 25 |
+| – soit des collectivités territoriales nationales subordonnées et d’autres corporations de droit public présentant une pondération en fonction des risques de 20 % au plus | 25 |
 | 3.3 Swaps de sûretés incluant l’échange d’actifs de la catégorie 2b contre des actifs de la catégorie 2a | [tab]35 |
-| 3.4 Opérations de financement garanties, couvertes par des actifs de la catégorie 2b et qui n’ont pas été conclues avec comme contrepartie le propre gouvernement central, des banques multilatérales de développement ou des corporations de droit public nationales présentant une pondération de risque de 20 % au plus | [tab]50 |
+| 3.4 Opérations de financement garanties, couvertes par des actifs de la catégorie 2b et qui n’ont pas été conclues avec comme contrepartie le propre gouvernement central, des banques multilatérales de développement ou des corporations de droit public nationales présentant une pondération en fonction des risques de 20 % au plus | [tab]50 |
 | 3.5 Swaps de sûretés incluant l’échange d’actifs de la catégorie 2b contre des actifs de la catégorie 1 ou celui d’actifs non HQLA contre des actifs de la catégorie 2b | 50 |
 | 3.6 Swaps de sûretés incluant l’échange d’actifs non HQLA contre des actifs de la catégorie 2a | 85 |
 | 3.7 Toutes les autres opérations de financement garanties par des actifs non HQLA et tous les autres swaps de sûretés incluant l’échange d’actifs non HQLA contre des actifs de la catégorie 1 | 100 |
@@ -955,7 +985,7 @@ Annexe 4
 
 | Catégorie ASF | Coefficient de pondération (en %) |
 |---|---|
-| 1.1 Total des fonds propres de base (fonds propres de base durs et fonds propres de base supplémentaires) et des fonds propres complémentaires pouvant être pris en compte selon les art. 21 à 30 OFR[^88], avant l’application des corrections énumérées aux art. 31 à 40 OFR et sans la part des instruments de fonds propres complémentaires ayant une durée résiduelle inférieure à un an | 100 |
+| 1.1 Total des fonds propres de base (fonds propres de base durs et fonds propres de base supplémentaires) et des fonds propres complémentaires pouvant être pris en compte selon les art. 21 à 30 OFR[^102], avant l’application des corrections énumérées aux art. 31 à 40 OFR et sans la part des instruments de fonds propres complémentaires ayant une durée résiduelle inférieure à un an | 100 |
 | 1.2 Instruments de fonds propres ne figurant pas dans la catégorie ASF 1.1 et ayant une durée résiduelle effective (déterminée conformément aux dispositions de l’art. 17*l*) égale ou supérieure à un an | 100 |
 | 1.3 Engagements, y compris les dépôts à terme et les financements garantis et non *garantis* ayant une durée résiduelle effective égale ou supérieure à un an | 100 |
 | 1.4 Engagements fiscaux latents (*deferred tax liabilities*) susceptibles d’arriver à échéance au plus tôt au bout d’un an | 100 |
@@ -1010,15 +1040,18 @@ Annexe 5
 | 4.3 Tous les dépôts auprès d’établissements financiers, prêts à ces établissements et créances sur les banques centrales ayant une durée résiduelle égale ou supérieure à six mois et inférieure à un an | 50 |  |
 | 4.4 Dépôts opérationnels auprès d’autres établissements financiers se voyant appliquer un coefficient ASF de 50 % selon la catégorie ASF 5.2 | 50 |  |
 | 4.5 Tous les autres actifs ayant une durée résiduelle inférieure à un an, qui ne sont pas grevés ou qui sont grevés pour une durée inférieure à un an | 50 |  |
-| 5.1 Créances hypothécaires non grevées sur objet d’habitation, ayant une durée résiduelle égale ou supérieure à un an et une pon-dération de risque inférieure ou égale à 35 % selon l’approche standard de Bâle II concernant les risques de crédit | 65 |  |
+| 5.1 Créances hypothécaires non grevées sur objet d’habitation, ayant une quotité de financement de 60 % au maximum, une durée résiduelle égale ou supérieure à un an et une pondération en fonction des risques de 35 % au maximum selon l’annexe 3, ch. 3.1 et 3.2, OFR[^103] en relation avec les art. 66*a* et 72*c*, al. 6, OFR | 65 |  |
+| 5.1*a* 85 % des créances hypothécaires non grevées sur objet d’habitation, ayant une quotité de financement supérieure à 60 %, une durée résiduelle égale ou supérieure à un an et une pondération en fonction des risque de 35 % au maximum selon l’annexe 3, ch. 3.1, OFR en relation avec les art. 66*a* et 72*c*, al. 6, OFR | 65 |  |
 | 5.2 Tous les autres dépôts et prêts non grevés: | 65 |  |
 | a. ayant une durée résiduelle égale ou supérieure à un an; |  |  |
-| b. ayant une pondération de risque inférieure ou égale <br>à 35 % selon l’approche standard de Bâle II concernant les risques de crédit; |  |  |
+| b. ayant une pondération en fonction des risque de 35 % au maximum selon les annexes 2 ou 3 de l’OFR; |  |  |
 | c. ne figurant pas dans les catégories RSF 2, 3.4, 4.3 ou 4.4, et |  |  |
 | d. ne constituant pas des dépôts auprès d’établissements financiers ni des prêts à ces établissements. |  |  |
-| 5.3 Actifs grevés pendant une période inférieure à un an qui, s’ils étaient non grevés, relèveraient des catégories RSF 5.1 et 5.2 | 65 |  |
+| 5.3 Actifs grevés pendant une période inférieure à un an qui, s’ils étaient non grevés, relèveraient des catégories RSF 5.1, 5.1*a* et 5.2 | 65 |  |
 | 6.1 Marges initiales d’opérations sur dérivés versées en espèces, en titres ou en d’autres actifs et contributions en espèces ou en d’autres actifs au fonds de défaillance d’une contrepartie centrale, sauf si les marges initiales d’opérations sur dérivés versées en titres ou en d’autres actifs se voient appliquer un coefficient RSF plus élevé. Dans ce cas, c’est le coefficient plus élevé qui s’applique | 85 |  |
-| 6.2 Autres dépôts et prêts non grevés qui ne sont pas en souffrance, ayant une pondération de risque supérieure à 35 % selon l’approche standard de Bâle II concernant les risques de crédit et une durée résiduelle égale ou supérieure à un an, hors dépôts auprès d’établissements financiers et prêts à ces établissements | 85 |  |
+| 6.1*a* Créances hypothécaires non grevées sur objet d’habitation, ayant une durée résiduelle égale ou supérieure à un an et une pondération en fonction des risque supérieure à 35 % selon l’annexe 3, ch. 3.1 et 3.2, OFR en relation avec les art. 66*a* et 72*c*, al. 6, OFR | 85 |  |
+| 6.1*b* 15 % des créances hypothécaires non grevées sur objet d’habitation, ayant une quotité de financement supérieure à 60 %, une durée résiduelle égale ou supérieure à un an et une pondération en fonction des risque de 35 % au maximum selon l’annexe 3, ch. 3.1, OFR en relation avec les art. 66*a* et 72*c*, al. 6, OFR | 85 |  |
+| 6.2 Autres dépôts et prêts non grevés qui ne sont pas en souffrance, ayant une pondération en fonction des risque supérieure à 35 % selon l’annexe 2 ou 3 de l’OFR et une durée résiduelle égale ou supérieure à un an, hors dépôts auprès d’établissements financiers et prêts à ces établissements | 85 |  |
 | 6.3 Titres non grevés ayant une durée résiduelle d’au moins un an, qui ne sont pas en défaut et ne remplissent pas les critères des HQLA, y compris les actions négociées en bourse, pour autant qu’ils ne figurent pas dans la catégorie RSF 4.1 | 85 |  |
 | 6.4 Matières premières négociées physiquement, y compris les métaux précieux | 85 |  |
 | 6.5 Actifs grevés pendant une période inférieure à un an qui, <br>s’ils étaient non grevés, relèveraient des catégories RSF 6.1 à 6.4 |  | 85 |
@@ -1094,10 +1127,10 @@ Annexe 8
 | 1. Titres ayant valeur de créances sur un gouvernement central, une banque centrale, une collectivité territoriale subordonnée, mais autonome sur le plan budgétaire et habilitée à lever des impôts, ou une autre corporation de droit public, la Banque des règlements internationaux, le Fonds monétaire international, la Banque centrale européenne, l’Union européenne ou des banques multilatérales de développement, si ces titres: |  |
 | – ne peuvent pas être pris en compte en tant qu’actifs HQLA en vertu de l’art. 15*d* | 25 |
 | – ne peuvent pas être pris en compte en tant qu’actifs HQLA pour d’autres motifs | 60 |
-| 2. Emprunts d’entreprises, y compris les papiers monétaires, à condition qu’ils aient été émis par des sociétés ne constituant pas, seules ou comme entités liées, un établissement financier au sens de l’annexe 1, si ces instruments: |  |
+| 2. Emprunts d’entreprises, y compris les papiers monétaires, à condition qu’ils aient été émis par des sociétés ne constituant pas, seules ou comme entités liées, un établissement financier au sens de l’annexe 1*a*, si ces instruments: |  |
 | – ne peuvent pas être pris en compte en tant qu’actifs HQLA en vertu de l’art. 15*d* | 25 |
 | – ne peuvent pas être pris en compte en tant qu’actifs HQLA pour d’autres motifs | 60 |
-| 3. Titres de créance couverts qui n’ont pas été émis par la banque elle-même, ni par un autre établissement financier au sens de l’annexe 1 qui lui est lié, si ces titres de créance: |  |
+| 3. Titres de créance couverts qui n’ont pas été émis par la banque elle-même, ni par un autre établissement financier au sens de l’annexe 1*a* qui lui est lié, si ces titres de créance: |  |
 | – ne peuvent pas être pris en compte en tant qu’actifs HQLA en vertu de l’art. 15*d* | 25 |
 | – ne peuvent pas être pris en compte en tant qu’actifs HQLA pour d’autres motifs | 60 |
 | 4. Actions, si elles: |  |
@@ -1109,86 +1142,101 @@ Annexe 8
 [^3]: RS 954.1
 [^4]: Nouvelle teneur selon l’annexe 1 ch. II 11 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
 [^5]: Nouvelle teneur selon l’annexe 1 ch. II 11 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^6]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
-[^7]: Abrogés par le ch. I de l’O du 11 sept. 2020, avec effet au 1er juil. 2021 (RO 2020 3921).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2321).
-[^9]: RS 952.02
-[^10]: Introduit par le ch. III de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4623).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2321).
-[^12]: Abrogé par le ch. I de l’O du 11 sept. 2020, avec effet au 1er juil. 2021 (RO 2020 3921).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015, sauf l’art. 17e, al. 2 et 3, en vigueur depuis le 1er janv. 2017 (RO 2014 2321).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
-[^15]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
-[^17]: Introduite par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
-[^18]: RS 952.02
-[^19]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
-[^20]: RS 952.03
+[^6]: Introduit par l’annexe ch. 3 de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 13).
+[^7]: RS 952.03
+[^8]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
+[^9]: Abrogés par le ch. I de l’O du 11 sept. 2020, avec effet au 1er juil. 2021 (RO 2020 3921).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2321).
+[^11]: RS 952.02
+[^12]: Introduit par le ch. III de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4623).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2321).
+[^14]: Abrogé par le ch. I de l’O du 11 sept. 2020, avec effet au 1er juil. 2021 (RO 2020 3921).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015, sauf l’art. 17e, al. 2 et 3, en vigueur depuis le 1er janv. 2017 (RO 2014 2321).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
+[^19]: Introduite par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
+[^20]: RS 952.02
 [^21]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
-[^22]: Comité de Bâle sur le contrôle bancaire – Bâle II: Convergence internationale de la mesure et des normes de fonds propres. Dispositif révisé. Version compilée; disponible sous: www.bis.org > Monetary & financial stability > Basel Committee on Banking Supervision > Basel III > Related Information Basel II - June 2006 (comprehensive version)
-[^23]: Abrogés par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 7635).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
-[^25]: RS 211.423.4
-[^26]: RS 952.03
-[^27]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
-[^29]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
+[^22]: RS 952.03
+[^23]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
+[^24]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 13).
+[^25]: RS 952.03
+[^26]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 13).
+[^27]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 13).
+[^28]: Nouvelle expression selon l’annexe ch. 3 al. 1 de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 13). Il a été tenu compte de cette mod. dans tout le texte.
+[^29]: Abrogés par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 7635).
 [^30]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
-[^32]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
-[^33]: Nouvelle teneur selon l’annexe 1 ch. II 11 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
-[^35]: RS 952.02
+[^31]: RS 211.423.4
+[^32]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 13).
+[^33]: RS 952.03
+[^34]: RS 952.03
+[^35]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 13).
 [^36]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
-[^37]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
-[^38]: Introduit par le ch. I de l’O du 25 juin 2014 (RO 2014 2321). Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
-[^39]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
-[^40]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
-[^41]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
-[^42]: Comité de Bâle sur le contrôle bancaire (2014), Bâle III: ratio de levier et exigences de publicité; disponible sous www.bis.org > Committees & associations > Basel Committee on Banking Supervision > Publications
-[^43]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
-[^44]: Comité de Bâle sur le contrôle bancaire (2014), Bâle III: ratio de levier et exigences de publicité; disponible sous www.bis.org > Committees & associations > Basel Committee on Banking Supervision > Publications
-[^45]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
-[^46]: RS 952.03
-[^47]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
+[^38]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
+[^41]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
+[^42]: Nouvelle teneur selon l’annexe 1 ch. II 11 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
+[^44]: RS 952.02
+[^45]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
+[^46]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
+[^47]: Introduit par le ch. I de l’O du 25 juin 2014 (RO 2014 2321). Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
 [^48]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
-[^49]: Comité de Bâle sur le contrôle bancaire (2014), Bâle III: ratio de levier et exigences de publicité; disponible sous www.bis.org > Committees & associations > Basel Committee on Banking Supervision > Publications
-[^50]: RS 211.423.4
-[^51]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
-[^52]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
+[^49]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
+[^50]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
+[^51]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 13).
+[^52]: RS 952.03
 [^53]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
-[^54]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
-[^55]: RS 952.02
-[^56]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
+[^54]: RS 952.03
+[^55]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 13).
+[^56]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 13).
 [^57]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
-[^58]: Introduite par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
-[^59]: RS 952.02
-[^60]: RS 952.03
-[^61]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2321).
-[^62]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
-[^63]: RS 952.02
-[^64]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
-[^65]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
-[^66]: Introduite par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
-[^67]: Introduite par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
-[^68]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
-[^69]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
-[^70]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
-[^71]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
-[^72]: RS 952.03
-[^73]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
-[^74]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
-[^75]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
-[^76]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
-[^77]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
-[^78]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
-[^79]: Abrogé par le ch. I de l’O du 3 juin 2022, avec effet au 1er juil. 2022 (RO 2022 359).
-[^80]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
-[^81]: Introduit par le ch. I de l’O du 22 nov. 2017 (RO 2017 7635). Abrogé par le ch. I de l’O du 3 juin 2022, avec effet au 1er juil. 2022 (RO 2022 359).
-[^82]: Abrogé par le ch. I de l’O du 3 juin 2022, avec effet au 1er juil. 2022 (RO 2022 359).
-[^83]: Introduit par le ch. I de l’O du 25 juin 2014 (RO 2014 2321). Abrogé par le ch. I de l’O du 3 juin 2022, avec effet au 1er juil. 2022 (RO 2022 359).
-[^84]: Introduit par le ch. I de l’O du 11 sept. 2020 (RO 2020 3921). Abrogé par l’annexe ch. 3 de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 804).
-[^85]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
-[^86]: La mod. peut être consultée au RO 2012 7251.
-[^87]: Nouvelle expression selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635). Il a été tenu compte de cette mod. dans tout le texte.
-[^88]: RS 952.03
+[^58]: RS 952.03
+[^59]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
+[^60]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
+[^61]: RS 952.03
+[^62]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 13).
+[^63]: RS 211.423.4
+[^64]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 13).
+[^65]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
+[^66]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
+[^67]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
+[^68]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
+[^69]: RS 952.02
+[^70]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
+[^71]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
+[^72]: Introduite par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
+[^73]: RS 952.02
+[^74]: RS 952.03
+[^75]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2321).
+[^76]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
+[^77]: RS 952.02
+[^78]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^79]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^80]: Introduite par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
+[^81]: Introduite par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
+[^82]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
+[^83]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
+[^84]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
+[^85]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^86]: RS 952.03
+[^87]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 13).
+[^88]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
+[^89]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
+[^90]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
+[^91]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
+[^92]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
+[^93]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
+[^94]: Abrogé par le ch. I de l’O du 3 juin 2022, avec effet au 1er juil. 2022 (RO 2022 359).
+[^95]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
+[^96]: Introduit par le ch. I de l’O du 22 nov. 2017 (RO 2017 7635). Abrogé par le ch. I de l’O du 3 juin 2022, avec effet au 1er juil. 2022 (RO 2022 359).
+[^97]: Abrogé par le ch. I de l’O du 3 juin 2022, avec effet au 1er juil. 2022 (RO 2022 359).
+[^98]: Introduit par le ch. I de l’O du 25 juin 2014 (RO 2014 2321). Abrogé par le ch. I de l’O du 3 juin 2022, avec effet au 1er juil. 2022 (RO 2022 359).
+[^99]: Introduit par le ch. I de l’O du 11 sept. 2020 (RO 2020 3921). Abrogé par l’annexe ch. 3 de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 804).
+[^100]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
+[^101]: La mod. peut être consultée au RO 2012 7251.
+[^102]: RS 952.03
+[^103]: RS 952.03
