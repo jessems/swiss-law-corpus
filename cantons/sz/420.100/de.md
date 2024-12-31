@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "420.100"
 title: "Kantonales Energiegesetz"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/219107/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/255163/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17498"
 format: "pdf-layout"
 ---
@@ -207,17 +207,19 @@ Werden zur Förderung der Energieeffizienz bei neuen und bestehenden Bauten baul
 
 <sup>2</sup> Der Kanton fördert die Aus- und Weiterbildung in Energiefragen im Sinne der Zielsetzungen dieses Gesetzes.
 
-###### § 14[^26] Förderprogramm
+###### § 14[^26] Massnahmen
 
 <sup>1</sup> Der Kanton fördert im Rahmen der verfügbaren Mittel die effiziente, sparsame, wirtschaftliche und umweltverträgliche Energieversorgung und -nutzung.
 
 <sup>2</sup> Er fördert insbesondere folgende Massnahmen:
 
 - a) effiziente Energienutzung;
-- b) Nutzung von erneuerbaren Energien und Abwärme;
+- b) Untersuchung, Nutzung und Speicherung von erneuerbaren Energien und Abwärme;
 - c) Aus- und Weiterbildung sowie Information und Beratung im Energiebereich.
 
-<sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
+<sup>3</sup> Der Kanton kann Untersuchungen zum Potenzial und zur Speicherung erneuerbarer Energien vornehmen.
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten.
 
 ###### § 15[^27] Finanzierung
 
@@ -226,6 +228,10 @@ Werden zur Förderung der Energieeffizienz bei neuen und bestehenden Bauten baul
 <sup>2</sup> Der Kanton stellt für die Förderung des Gebäudeprogramms jährlich 2.5 Mio. Franken zur Verfügung.
 
 <sup>3</sup> Der Beitrag nach Abs. 2 ist auf vier Jahre befristet. Der Kantonsrat kann eine Verlängerung für jeweils vier weitere Jahre beschliessen.
+
+<sup>4</sup> Der Kanton gewährt Beiträge an die Prospektion für Tiefengeothermieprojekte von maximal 30% der anrechenbaren Kosten, sofern der Bund seinerseits Investitionsbeiträge spricht. Übersteigen die Beiträge von Bund und Kanton zusammen 90% der anrechenbaren Kosten, so werden die Kantonsbeiträge entsprechend gekürzt.
+
+<sup>5</sup> Der Kanton gewährt keine Beiträge an die hydraulische Stimulation von Gesteinsschichten.
 
 # VI. Verfahrens- und Strafbestimmungen[^28]
 
@@ -291,7 +297,7 @@ Widerhandlungen gegen dieses Gesetz oder seine Ausführungsbestimmungen werden n
 
 <sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^35]
 
-[^1]: GS 22-77 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 25. Juni 2020 (Gegenvorschlag zur Initiative «Geld zurück in den Kanton Schwyz», GS 26-17) und vom 24. Juni 2021 (GS 26-51).
+[^1]: GS 22-77 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 25. Juni 2020 (Gegenvorschlag zur Initiative «Geld zurück in den Kanton Schwyz», GS 26-17), vom 24. Juni 2021 (GS 26-51) und vom 11. September 2024 (GS 27-46).
 [^2]: Angenommen in der Volksabstimmung vom 29. November 2009 mit 31 104 Ja gegen 14 789 Nein (Abl 2009 2725). Änderungen vom 25. Juni 2020 in der Volksabstimmung vom 29. November 2020 angenommen mit 28 637 Ja gegen 17 410 Nein (Abl 2020 2996).
 [^3]: Abs. 2 in der Fassung vom 24. Juni 2021.
 [^4]: Neu eingefügt am 24. Juni 2021.
@@ -316,8 +322,8 @@ Widerhandlungen gegen dieses Gesetz oder seine Ausführungsbestimmungen werden n
 [^23]: Überschrift aufgehoben am und Abs. 1 in der Fassung vom 24. Juni 2021.
 [^24]: Haupttitel in der Fassung vom 24. Juni 2021.
 [^25]: Abs. 1 in der Fassung vom 24. Juni 2021.
-[^26]: Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 24. Juni 2021.
-[^27]: Abs. 1 in der Fassung vom, Abs. 2 und 3 neu eingefügt am 25. Juni 2020, Abs. 2 in der Fassung vom 24. Juni 2021.
+[^26]: Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 24. Juni 2021; Abs. 2 Bst. b und Abs. 3 in der Fassung vom, Abs. 4 neu eingefügt am 11. September 2024, bisheriger Abs. 3 wird zu Abs. 4.
+[^27]: Abs. 1 in der Fassung vom, Abs. 2 und 3 neu eingefügt am 25. Juni 2020; Abs. 2 in der Fassung vom 24. Juni 2021; Abs. 4 und 5 neu eingefügt am 11. September 2024.
 [^28]: Haupttitel in der Fassung vom 24. Juni 2021.
 [^29]: SRSZ 234.110.
 [^30]: SRSZ 400.100.
@@ -325,4 +331,4 @@ Widerhandlungen gegen dieses Gesetz oder seine Ausführungsbestimmungen werden n
 [^32]: SRSZ 420.110; GS 18-363.
 [^33]: SRSZ 400.100; GS 17-685.
 [^34]: Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
-[^35]: Am 1. April 2010 in Kraft getreten (Abl 2010 450); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. Juni 2020 am 1. Januar 2021 (Abl 2021 2) und vom 24. Juni 2021 am 1. Mai 2022 (Abl 2022 690) in Kraft getreten.
+[^35]: Am 1. April 2010 in Kraft getreten (Abl 2010 450); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. Juni 2020 am 1. Januar 2021 (Abl 2021 2), vom 24. Juni 2021 am 1. Mai 2022 (Abl 2022 690) und vom 11. September 2024 am 1. Januar 2025 (Abl 2024 3110) in Kraft getreten.
