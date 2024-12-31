@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "854.351.2"
 title: "Ausführungsbestimmungen über die Fischerei im Linthkanal"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/185241/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249366/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14205"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 854.351.2
 
 Ausführungsbestimmungen über die Fischerei im Linthkanal
-vom 14. Juni 2010 (Stand 1. Januar 2018)
+vom 14. Juni 2010 (Stand 1. Januar 2025)
 
 Die Fischereikommission für den Zürichsee, Linthkanal und Walensee,
 gestützt auf die Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und
@@ -103,9 +103,8 @@ Fanggeräte und Hilfsmittel
 
 Für die Fischerei sind folgende Fanggeräte und Hilfsmittel erlaubt:
 a) eine Angelrute;
-b) höchstens zwei Köder;
-c) natürliche und künstliche Köder mit maximal zwei Anbissstellen pro Köder
-(ein Einfach- oder ein Mehrfachhaken gilt als eine Anbissstelle);
+b)* höchstens ein Köder, der am Ende der Montage befestigt sein muss;
+c)* natürliche und künstliche Köder mit höchstens zwei Anbissstellen (ein Einfach- oder ein Mehrfachhaken gilt als eine Anbissstelle);
 d) tote Köderfische, Köderfisch-Imitationen (Löffel, Spinner, Wobler, Gummifische und in ihrer Wirkung vergleichbare Köder) sind nur in der Zeit vom 1.
 Februar bis zum 30. September erlaubt;
 e) Feumer (Kescher) zum Anlanden gefangener Fische;
@@ -135,7 +134,7 @@ nur Fische verwendet werden, die aus dem Linthkanal, Zürichsee oder Walensee
 stammen.
 1
 
-Das Verwenden von Köderfischreuse oder Köderfischflasche sowie einem Senknetz mit einer maximalen Netzfläche von 1 m2 ist nur Inhabern von Jahrespaten ten erlaubt.
+Das Verwenden von Köderfischreuse oder Köderfischflasche sowie einem Senknetz mit einer maximalen Netzfläche von 1 m2 ist nur Inhabern von Jahrespatenten erlaubt.
 2
 
 3
@@ -178,8 +177,8 @@ b) während der übrigen Zeit von 06.00 Uhr bis 20.00 Uhr.
 
 Fangzahlbeschränkung
 
-Fischerinnen und Fischer dürfen an einem Tag höchstens 4 Forellen oder Äschen
-sowie höchstens 6 Felchen fangen.
+Fischereiberechtigte dürfen an einem Tag höchstens eine Forelle und eine Äsche
+sowie höchstens 6 Felchen entnehmen.*
 1
 
 Fischerinnen und Fischer dürfen in einem Kalenderjahr höchstens 100 Edelfische
@@ -309,44 +308,76 @@ nGS 29–95 (sGS 854.351.2).
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+§ 5, Abs. 1, b)
+§ 5, Abs. 1, c)
 § 8, Abs. 1, b)
 § 9, Abs. 1, b)
+§ 11, Abs. 1
+Anhang –
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
 46–65
+2024-056
+2024-056
 2017-068
 2017-068
+2024-056
+2024-056
 
 Erlassdatum
 14.06.2010
+13.06.2024
+13.06.2024
 16.06.2017
 16.06.2017
+13.06.2024
+13.06.2024
 
 Vollzugsbeginn
 01.01.2011
+01.01.2025
+01.01.2025
 01.01.2018
 01.01.2018
+01.01.2025
+01.01.2025
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
 46–65
 2017-068
 2017-068
+2024-056
+2024-056
+2024-056
+2024-056
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 14.06.2010
 16.06.2017
 16.06.2017
+13.06.2024
+13.06.2024
+13.06.2024
+13.06.2024
 
 6
 
@@ -354,8 +385,31 @@ Vollzugsbeginn
 01.01.2011
 01.01.2018
 01.01.2018
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Bestimmung
 Erlass
 § 8, Abs. 1, b)
 § 9, Abs. 1, b)
+§ 5, Abs. 1, b)
+§ 5, Abs. 1, c)
+§ 11, Abs. 1
+Anhang –
+
+854.351.2
+Anhang1
+Ganzjährige Schongebiete im Linthkanal 2
+Die Fischereiausübung vom Ufer aus oder im Wasser stehend ist an folgenden
+Linthkanalabschnitten verboten:
+a)	Linksufrig von der Strassenbrücke Schwärzistrasse Weesen bis zur Mündung
+des Rautibaches;
+b)	Linksufrig vom Beginn der neuen Fluss-Aufweitung beim Hänggelgiessen bis
+zur Kantonsgrenze Glarus/St.Gallen (ca. 200 m flussabwärts der Wildtier-Unterführung);
+c)	Rechtsufrig vom Beginn der neuen Flussaufweitung beim Hänggelgiessen bis
+auf die Höhe des oberen Endes der gegenüberliegenden Wildtierunterführung.
+
+1	Eingefügt durch II. Nachtrag.
+2	§ 12 dieses Erlasses.
