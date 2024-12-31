@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.106"
 title: "Arrêté fixant les modalités de subventionnement ou la participation de l’Etat à des dépenses scolaires (scolarité obligatoire)"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238518/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250203/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10234"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ participation de l’Etat à des dépenses scolaires (scolarité
 obligatoire)1)
 
 Etat au
-1er mars 2024
+1er janvier 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19842), révisée les 20 et 21 juin
@@ -56,11 +56,10 @@ cotisations suivantes (année de référence 2023): assurance vieillesse et
 survivants (AVS), assurance-invalidité (AI), allocations pour perte de gain
 (APG), frais d’administration calculés sur le montant des cotisations
 AVS/AI/APG, assurance chômage (AC), allocations familiales (AF), fonds pour
-la formation et le perfectionnement professionnel (FFPP), fonds pour les
-structures d'accueil extrafamilial (LAE), fonds d'encouragement à la formation
-professionnelle initiale en mode dual (LFFD), assurance accidents
-professionnels et assurance accidents non professionnels sur la base du taux
-de cotisation de l’Etat pour ses collaboratrices et collaborateurs.
+l’apprentissage et le perfectionnement professionnel (FAPP), fonds pour les
+structures d'accueil extrafamilial (LAE), assurance accidents professionnels et
+assurance accidents non professionnels sur la base du taux de cotisation de
+l’Etat pour ses collaboratrices et collaborateurs.
 2
 
 La prise en compte des charges relatives à la Caisse de pension de la fonction
@@ -74,7 +73,8 @@ FO 2000 No 99
 3) RSN 417.10
 4) RSN 419.10
 5) Teneur selon A du 15 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
-6) Teneur selon A du 15 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
+6) Teneur selon A du 15 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023 et R
+du 4 novembre 2024 (RSN 414.111.0; FO 2024 N° 45) avec effet au 1er janvier 2025
 
 1
 
