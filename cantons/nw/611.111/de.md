@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.111"
 title: "Regierungsratsbeschluss über das Inkrafttreten der Planungs- und Baugesetzgebung"
 lang: "de"
-version: "2024-06-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/611.111/versions/1293/show_as_json"
+version: "2025-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/611.111/versions/1339/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13627"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Regierungsratsbeschluss<br>über das Inkrafttreten der Planungs- und Baugesetzgebung
 
-vom 12.12.2023 (Stand 01.06.2024)
+vom 12.12.2023 (Stand 01.01.2025)
 
 Der Regierungsrat von Nidwalden,
 
@@ -39,9 +39,9 @@ beschliesst:
 | Ennetmoos | 1. Juni 2024 \* |
 | Hergiswil | 1. Januar 2024 |
 | Oberdorf | noch nicht in Kraft |
-| Stans | noch nicht in Kraft |
+| Stans | 1. Januar 2025 \* |
 | Stansstad | 1. Januar 2024 |
-| Wolfenschiessen | noch nicht in Kraft |
+| Wolfenschiessen | 1. Januar 2025 \* |
 
 <sup>2</sup> Die Bestimmungen des BauG[^7] und der BauV[^8] treten im gleichen Zeitpunkt gemeindeweise ausser Kraft.
 
@@ -53,6 +53,8 @@ beschliesst:
 |---|---|---|---|---|
 | 12.12.2023 | 01.01.2024 | Erlass | Erstfassung | 2023-050 |
 | 02.07.2024 | 01.06.2024 | Ziff. 2 Abs. 1, Tabelle, "Ennetmoos" / "Inkrafttreten" | geändert | 2024-020 |
+| 12.11.2024 | 01.01.2025 | Ziff. 2 Abs. 1, Tabelle, "Stans" / "Inkrafttreten" | geändert | 2024-036 |
+| 07.01.2025 | 01.01.2025 | Ziff. 2 Abs. 1, Tabelle, "Wolfenschiessen" / "Inkrafttreten" | geändert | 2025-003 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -60,6 +62,8 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | 12.12.2023 | 01.01.2024 | Erstfassung | 2023-050 |
 | Ziff. 2 Abs. 1, Tabelle, "Ennetmoos" / "Inkrafttreten" | 02.07.2024 | 01.06.2024 | geändert | 2024-020 |
+| Ziff. 2 Abs. 1, Tabelle, "Stans" / "Inkrafttreten" | 12.11.2024 | 01.01.2025 | geändert | 2024-036 |
+| Ziff. 2 Abs. 1, Tabelle, "Wolfenschiessen" / "Inkrafttreten" | 07.01.2025 | 01.01.2025 | geändert | 2025-003 |
 
 [^1]: NG 611.1
 [^2]: NG 611.1
