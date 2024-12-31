@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/608"
 title: "Verordnung des EJPD vom 10. September 2012 über die Mengenangabe im Offenverkauf und auf Fertigpackungen (MeAV-EJPD)"
 short: "MeAV-EJPD"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/608/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2012-608-20200101-de-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/608/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2012-608-20250101-de-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EJPD<br>über die Mengenangabe im Offenverkauf und <br>auf Fertig
 
 (MeAV-EJPD)
 
-vom 10. September 2012 (Stand am 1. Januar 2020)
+vom 10. September 2012 (Stand am 1. Januar 2025)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 
@@ -30,8 +30,8 @@ verordnet:
 
 In folgenden Fällen ist statt der Nettomenge folgende Menge massgebend:
 
-- a. bei Waren, die im Offenverkauf von der Konsumentin oder vom Konsumenten selbst abgewogen werden (Art. 5 Abs. 1 MeAV): das Nettogewicht zusammen mit dem Gewicht eines Schutzsacks oder einer anderen Verpackung, sofern dieses Gewicht nicht mehr als 2 g beträgt;
-- a<sup>bis</sup>.[^3] bei Lebensmitteln, die im Offenverkauf angeboten werden und produktionsbedingt Bestandteile wie Wurstklammern oder Spiesse umfassen, die nicht essbar sind und vor dem Abwägen nicht ohne Beeinträchtigung der Lebensmittel entfernt werden können: das Nettogewicht zusammen mit dem Gewicht dieser Bestandteile;
+- a.[^3] …
+- a<sup>bis</sup>.[^4] bei Lebensmitteln, die im Offenverkauf angeboten werden und produktionsbedingt Bestandteile wie Wurstklammern oder Spiesse umfassen, die nicht essbar sind und vor dem Abwägen nicht ohne Beeinträchtigung der Lebensmittel entfernt werden können: das Nettogewicht zusammen mit dem Gewicht dieser Bestandteile;
 - b. bei Süsswaren wie Bonbons oder Pralinen, die im Offenverkauf in Folie umhüllt angeboten werden: das Nettogewicht zusammen mit dem Gewicht der Folie;
 - c.
   bei Vacherin Mont-d’or: das Bruttogewicht, sofern:
@@ -40,7 +40,7 @@ In folgenden Fällen ist statt der Nettomenge folgende Menge massgebend:
   - 3. die Angabe «brutto» in vollem Wortlaut und deutlich lesbar bei der Gewichtsangabe steht;
 - d. bei Käse, der von einem Holzreifen umfasst angeboten wird: das Nettogewicht zusammen mit dem Gewicht des Holzreifens;
 - e. bei Fertigpackungen mit Holzspänen und Holzgranulaten: das Handelsgewicht nach Anhang 1;
-- f.[^4] bei Fertigpackungen von Flüssigkeiten mit festen Zutaten wie Kräutern, Gewürzen, Früchten und Fruchtstücken: das Volumen von Flüssigkeit und Zutaten zusammen.
+- f.[^5] bei Fertigpackungen von Flüssigkeiten mit festen Zutaten wie Kräutern, Gewürzen, Früchten und Fruchtstücken: das Volumen von Flüssigkeit und Zutaten zusammen.
 
 <sup>2</sup> Abweichend von Artikel 3 Absatz 2 MeAV ist bei tiefgekühlten und gefrorenen Waren wie Speiseeis, deren Menge nach Volumen bestimmt wird, bei der Bestimmung der Menge eine Temperatur von weniger als 0 °C massgebend.
 
@@ -50,8 +50,8 @@ Folgende Waren dürfen im Offenverkauf nach Stückzahl angeboten werden:
 
 - a. Bäckerei- und Konditoreiprodukte bis zu einem Gewicht von 150 g;
 - b. Konditoreiprodukte von mehr als 150 g, wenn der Stückverkauf handelsüblich ist;
-- c.[^5] Pralinen und Schokolade-Konfiseriewaren nach Anhang 6 Ziffern 13 und 16 der Verordnung des EDI vom 16. Dezember 2016[^6] über Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz bis zu einem Gewicht von 50 g pro Stück;
-- d.[^7] Würste bis zu einem Gewicht von 200 g;
+- c.[^6] Pralinen und Schokolade-Konfiseriewaren nach Anhang 6 Ziffern 13 und 16 der Verordnung des EDI vom 16. Dezember 2016[^7] über Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz bis zu einem Gewicht von 50 g pro Stück;
+- d.[^8] Würste bis zu einem Gewicht von 200 g;
 - e. Käsespezialitäten, die in kleinen Laiben hergestellt werden, wie Tommes, Formaggini und Ziegenkäse, bis zu einem Gewicht von 150 g;
 - f. Früchte und Gemüse nach Anhang 2;
 - g. andere Waren als Lebensmittel, bei denen als Nennfüllmenge von Fertigpackungen nach Artikel 10 Absatz 3 MeAV die Stückzahl angegeben werden darf.
@@ -82,15 +82,15 @@ Als Nennfüllmenge darf die Stückzahl insbesondere bei folgenden anderen Waren 
 - d. Portionenpackungen von Zündwürfeln und Grillanzündern;
 - e. Kauknochen für Hunde;
 - f. Reinigertabs und Portionenbeutel von Reinigern, insbesondere für Waschmaschinen und Geschirrspüler;
-- g.[^8] kosmetische Produkte in Kleinpackungen, wie Seifen bis 50 g und Portionen von Shampoo und von Cremen.
+- g.[^9] kosmetische Produkte in Kleinpackungen, wie Seifen bis 50 g und Portionen von Shampoo und von Cremen.
 
 <sup>2</sup>
 
-Als Nennfüllmenge darf die Stückzahl bei folgenden Lebensmitteln nach Artikel 4 des Lebensmittelgesetzes vom 20. Juni 2014[^9] und Tabakerzeugnissen nach Artikel 2 Buchstabe d der Tabakverordnung vom 27. Oktober 2004[^10] angebracht werden:[^11]
+Als Nennfüllmenge darf die Stückzahl bei folgenden Lebensmitteln nach Artikel 4 des Lebensmittelgesetzes vom 20. Juni 2014[^10] und Tabakerzeugnissen nach Artikel 2 Buchstabe d der Tabakverordnung vom 27. Oktober 2004[^11] angebracht werden:[^12]
 
-- a.[^12] Früchten und Gemüsen nach Anhang 2, sofern die Fertigpackung höchstens drei Stück enthält;
-- a<sup>bis</sup>.[^13] Zuckerwaren wie Kaugummi, Kaubonbons und Schaumzuckerwaren, sofern die Nennfüllmenge höchstens 50 g beträgt;
-- a<sup>ter</sup>.[^14] Gewürzen, bei denen es vor allem auf die Stückzahl ankommt, wie Vanilleschoten, Zimtstangen und Muskatnüssen;
+- a.[^13] Früchten und Gemüsen nach Anhang 2, sofern die Fertigpackung höchstens drei Stück enthält;
+- a<sup>bis</sup>.[^14] Zuckerwaren wie Kaugummi, Kaubonbons und Schaumzuckerwaren, sofern die Nennfüllmenge höchstens 50 g beträgt;
+- a<sup>ter</sup>.[^15] Gewürzen, bei denen es vor allem auf die Stückzahl ankommt, wie Vanilleschoten, Zimtstangen und Muskatnüssen;
 - b. Süssstofftabletten;
 - c. Nahrungsergänzungsmittel wie Mineralstofftabletten und Vitamintabletten;
 - d. Zigaretten.
@@ -107,11 +107,11 @@ Das Verfahren zur Bestimmung des Nettogewichts tiefgekühlter Waren richtet sich
 
 Der Schwund zwischen dem massgebenden Zeitpunkt nach Artikel 24 Absatz 1 MeAV und dem Zeitpunkt der behördlichen Kontrolle nach Artikel 35 MeAV wird nach Anhang 5 berechnet.
 
-###### Art. 9[^15]
+###### Art. 9[^16]
 
 ###### Art. 10 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 12. Juni 1998[^16] über die technischen Vorschriften betreffend die Mengenangaben auf industriellen Fertigpackungen wird aufgehoben.
+Die Verordnung vom 12. Juni 1998[^17] über die technischen Vorschriften betreffend die Mengenangaben auf industriellen Fertigpackungen wird aufgehoben.
 
 ###### Art. 11 Inkrafttreten
 
@@ -132,7 +132,7 @@ Anhang 1
 
 Das Handelsgewicht von Fertigpackungen von Holzgranulaten (Pellets), die als Brennstoff verwendet werden, entspricht:
 
-- – dem Trockengewicht der Füllmenge zuzüglich eines Feuchtigkeitszuschlags von höchstens 10 Prozent, wenn auf der Fertigpackung die Norm ÖNORM M 7135[^17] angegeben ist;
+- – dem Trockengewicht der Füllmenge zuzüglich eines Feuchtigkeitszuschlags von höchstens 10 Prozent, wenn auf der Fertigpackung die Norm ÖNORM M 7135[^18] angegeben ist;
 - – dem Trockengewicht der Füllmenge zuzüglich eines Feuchtigkeitszuschlags von höchstens 12 Prozent, wenn auf der Fertigpackung die Norm nicht angegeben ist.
 
 Anhang 2
@@ -141,73 +141,65 @@ Anhang 2
 
 # Stückverkauf von Früchten und Gemüsen
 
-## 1 In jedem Fall zum Stückverkauf zugelassene Früchte und Gemüse
+## 1 In jedem Fall zum Stückverkauf zugelassene Früchte und <br> Gemüse
 
 Folgende Früchte und Gemüse dürfen in jedem Fall nach Stückzahl verkauft werden:
 
-Exoten
+Exoten Ananas
 
-- [tab] Ananas
-- [tab] Avocado
-- [tab] Banane
-- [tab] Birne Nashi
-- [tab] Carambole
-- [tab] Cherimoya
-- [tab] Granadilla
-- [tab] Granatapfel
-- [tab] Kaki
-- [tab] Kaktusfeige (Stacheln)
-- [tab] Kiwi
-- [tab] Kiwi-Gold
-- [tab] Kokosnuss
-- [tab] Litschi
-- [tab] Mango
-- [tab] Papaya
-- [tab] Persimon
-- [tab] Pitahaya
-- [tab] Sharon
-- [tab] Tamarillo
+- Avocado
+- Banane
+- Birne Nashi
+- Carambole
+- Cherimoya
+- Granadilla
+- Granatapfel
+- Kaki
+- Kaktusfeige (Stacheln)
+- Kiwi
+- Kiwi-Gold
+- Kokosnuss
+- Litschi
+- Mango
+- Papaya
+- Persimon
+- Pitahaya
+- Sharon
+- Tamarillo
 
-Zitrusfrüchte
+Zitrusfrüchte Grapefruit
 
-- [tab] Grapefruit
-- [tab] Limette
-- [tab] Pomelo
-- [tab] Sweetie
-- [tab] Zitrone
+- Limette
+- Pomelo
+- Sweetie
+- Zitrone
 
-Kräuter
+Kräuter Kräuter im Bund
 
-- [tab] Kräuter im Bund
-- [tab] Kräuter im Topf
+- Kräuter im Topf
 
-Gemüse
+Gemüse Blütengemüse wie Artischocken, <br>Blumenkohl und Broccoli
 
-- [tab] Blütengemüse wie Artischocken, Blumenkohl und Broccoli
-- [tab] Karotten im Bund
-- [tab] Gurke
-- [tab] Knoblauch
-- [tab] Kohlrabi
-- [tab] Paprika (Peperoni)
-- [tab] Portugiesischer Caldo Verde
-- [tab] Portugiesischer Grelos
-- [tab] Radieschen im Bund oder einzeln
-- [tab] Schwarze, weisse, rosa und weitere Rettiche
-- [tab] Salatköpfe wie Batavia, Eichblatt, Eisberg, Endivien, Kopfsalat, Lattich, Lollo
-- [tab] Zuckermais
-- [tab] Frischzwiebeln im Bund (3 Stück)
-- [tab] Gemüsezwiebel
-- [tab] Zwiebelzopf
+- Karotten im Bund
+- Gurke
+- Knoblauch
+- Kohlrabi
+- Paprika (Peperoni)
+- Portugiesischer Caldo Verde
+- Portugiesischer Grelos
+- Radieschen im Bund oder einzeln
+- Schwarze, weisse, rosa und weitere Rettiche
+- Salatköpfe wie Batavia, Eichblatt, Eisberg, Endivien, <br> Kopfsalat, Lattich, Lollo
+- Zuckermais
+- Frischzwiebeln im Bund (3 Stück)
+- Gemüsezwiebel
+- Zwiebelzopf
 
-Kürbis
+Kürbis Kürbis in verschiedenen Formen
 
-- [tab] Kürbis in verschiedenen Formen
+Melonen Melone, einschliesslich Wassermelone
 
-Melonen
-
-- [tab] Melone, einschliesslich Wassermelone
-
-## 2 Für den sofortigen Verzehr zum Stückverkauf zugelassene Früchte und Gemüse
+## 2 Für den sofortigen Verzehr zum Stückverkauf zugelassene <br> Früchte und Gemüse
 
 Zusätzlich zu den in Ziffer 1 aufgeführten Früchten und Gemüsen dürfen Früchte und Gemüse, die zum sofortigen Verzehr bestimmt sind, nach Stückzahl verkauft werden.
 
@@ -219,7 +211,7 @@ Anhang 3
 
 ## 1 Apparatur
 
-- 1.1 Für die Bestimmung des Abtropfgewichts sind Analysensiebe nach der Empfehlung der Organisation Internationale de Métrologie Légale (OIML-Empfehlung) R 87 (Ausgabe 2016)[^18] mit einer Maschenweite von 2,5 mm und einer Drahtdicke von 1,0 mm zu verwenden.
+- 1.1 Für die Bestimmung des Abtropfgewichts sind Analysensiebe nach der Empfehlung der Organisation Internationale de Métrologie Légale (OIML-Empfehlung) R 87 (Ausgabe 2016)[^19] mit einer Maschenweite von 2,5 mm und einer Drahtdicke von 1,0 mm zu verwenden.
 - 1.2
   Der Durchmesser des Analysensiebs beträgt:
   - – 20 cm für Fertigpackungen mit einem Behältnisvolumen bis 850 ml;
@@ -243,7 +235,7 @@ Anhang 4
 
 ## 1 Apparatur
 
-Für die Bestimmung des Nettogewichts sind Analysensiebe nach der Empfehlung der Organisation Internationale de Métrologie Légale (OIML-Empfehlung) R 87 (Ausgabe 2016)[^19] mit einer Maschenweite von 2,5 mm und einer Drahtdicke von 1,0 mm zu verwenden.
+Für die Bestimmung des Nettogewichts sind Analysensiebe nach der Empfehlung der Organisation Internationale de Métrologie Légale (OIML-Empfehlung) R 87 (Ausgabe 2016)<sup>[^20]</sup> mit einer Maschenweite von 2,5 mm und einer Drahtdicke von 1,0 mm zu verwenden.
 
 ## 2 Vorgehen
 
@@ -282,11 +274,11 @@ Anhang 5
 
 [Bild]
 
-- G<sub>A</sub>: theoretisches Nettogewicht auf den massgebenden Zeitpunkt zurückgerechnet
-- G<sub>G</sub>: Gewicht der einzelnen Fertigpackung nach n Tagen nach dem massgebenden Zeitpunkt
-- n: Verstrichene Zeit in Tagen seit dem massgebenden Zeitpunkt
-- r: relative Gewichtsabnahme pro Tag, Anteil in Promille ausgedrückt
-
+-
+  - G<sub>A</sub>: theoretisches Nettogewicht auf den massgebenden Zeitpunkt zurückgerechnet
+  - G<sub>G</sub>: Gewicht der einzelnen Fertigpackung nach n Tagen nach dem massgebenden Zeitpunkt
+  - n: Verstrichene Zeit in Tagen seit dem massgebenden Zeitpunkt
+  - r: relative Gewichtsabnahme pro Tag, Anteil in Promille ausgedrückt
 - 2 Die relative Gewichtsabnahme (r) pro Tag ist nach Möglichkeit experimentell zu ermitteln oder kann der folgenden Tabelle entnommen werden:
 - *Schwund von Waren in Abhängigkeit vom Zeitablauf; Angaben in Promille des theoretischen Nettogewichts im massgebenden Zeitpunkt*
 
@@ -322,20 +314,21 @@ Anhang 6
 
 [^1]: Der Verweis Anhang 3 Ziff. 631 wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2020 entfernt.
 [^2]: SR 941.204
-[^3]: Eingefügt durch Ziff. I der V des EJPD vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4545).
-[^4]: Fassung gemäss Ziff. I der V des EJPD vom 11. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4273).
+[^3]: Aufgehoben durch Ziff. I der V des EJPD vom 11. Nov. 2019, mit Wirkung seit 1. Jan. 2025 (AS 2019 4273).
+[^4]: Eingefügt durch Ziff. I der V des EJPD vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4545).
 [^5]: Fassung gemäss Ziff. I der V des EJPD vom 11. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4273).
-[^6]: SR 817.022.17
-[^7]: Fassung gemäss Ziff. I der V des EJPD vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4545).
-[^8]: Fassung gemäss Ziff. I der V des EJPD vom 11. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4273).
-[^9]: SR 817.0
-[^10]: SR 817.06
-[^11]: Fassung gemäss Ziff. I der V des EJPD vom 11. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4273).
-[^12]: Eingefügt durch Ziff. I der V des EJPD vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4545).
-[^13]: Ursprünglich Bst. a.
-[^14]: Eingefügt durch Ziff. I der V des EJPD vom 11. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4273).
-[^15]: Aufgehoben durch Ziff. I der V des EJPD vom 11. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4273).
-[^16]: [AS 1998 1672, 2003 1762]
-[^17]: ÖNORM M 7135:2000 11 01. Die Norm ist erhältlich bei Austrian Standards (www.as-search.at) in Deutsch (Presslinge aus naturbelassenem Holz oder naturbelassener Rinde – Pellets und Briketts – Anforderungen und Prüfbestimmungen) und Englisch (Compressed wood or compressed bark in natural state – Pellets and briquettes – Requirements and test specifications) oder kann eingesehen werden beim Eidgenössischen Institut für Metrologie (METAS), 3003 Bern-Wabern.
-[^18]: Die Empfehlungen sind auf Französisch einsehbar unter www.oiml.org/fr/publications/recommandations. Auskünfte über OIML-Empfehlungen können beim Eidgenössischen Institut für Metrologie (METAS), 3003 Bern-Wabern angefordert werden.
+[^6]: Fassung gemäss Ziff. I der V des EJPD vom 11. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4273).
+[^7]: SR 817.022.17
+[^8]: Fassung gemäss Ziff. I der V des EJPD vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4545).
+[^9]: Fassung gemäss Ziff. I der V des EJPD vom 11. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4273).
+[^10]: SR 817.0
+[^11]: SR 817.06
+[^12]: Fassung gemäss Ziff. I der V des EJPD vom 11. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4273).
+[^13]: Eingefügt durch Ziff. I der V des EJPD vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4545).
+[^14]: Ursprünglich Bst. a.
+[^15]: Eingefügt durch Ziff. I der V des EJPD vom 11. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4273).
+[^16]: Aufgehoben durch Ziff. I der V des EJPD vom 11. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4273).
+[^17]: [AS 1998 1672, 2003 1762]
+[^18]: ÖNORM M 7135:2000 11 01. Die Norm ist erhältlich bei Austrian Standards (www.as-search.at) in Deutsch (Presslinge aus naturbelassenem Holz oder naturbelassener Rinde – Pellets und Briketts – Anforderungen und Prüfbestimmungen) und Englisch (Compressed wood or compressed bark in natural state – Pellets and briquettes – Requirements and test specifications) oder kann eingesehen werden beim Eidgenössischen Institut für Metrologie (METAS), 3003 Bern-Wabern.
 [^19]: Die Empfehlungen sind auf Französisch einsehbar unter www.oiml.org/fr/publications/recommandations. Auskünfte über OIML-Empfehlungen können beim Eidgenössischen Institut für Metrologie (METAS), 3003 Bern-Wabern angefordert werden.
+[^20]: Die Empfehlungen sind auf Französisch einsehbar unter www.oiml.org/fr/publications/recommandations. Auskünfte über OIML-Empfehlungen können beim Eidgenössischen Institut für Metrologie (METAS), 3003 Bern-Wabern angefordert werden.
