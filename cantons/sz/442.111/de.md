@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "442.111"
 title: "Strassenverordnung"
 lang: "de"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/245265/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/255165/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16686"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ Geltungsbereich
 und Gemeinden, regelt die delegierten Kompetenzen und präzisiert den Vollzug
 des Strassengesetzes.
 2 Für Strassen, die in einem Nutzungsplan als Groberschliessungsstrassen festgelegt sind, gilt das Planungs- und Baugesetz.3
-§24
+§ 24
 
 Fachstelle
 
@@ -38,8 +38,7 @@ II. Verbindungsstrassen
 
 Konkretisierung der Kriterien
 
-1 Strassen im Sinne von § 6 des Strassengesetzes können als Verbindungs­stras­sen
-
+1 Strassen im Sinne von § 6 des Strassengesetzes können als Verbindungsstrassen
 bezeichnet werden, wenn sie
 a) Ortschaften mit einander verbinden,
 b) eine Fahrbahnbreite von mindestens 5.0 Metern auf mindestens 50 Prozent
@@ -50,6 +49,7 @@ während fünf verschiedenen Tageszeiten zwischen 06.00 und 19.00 Uhr
 haben.
 2 Für Strassen zu Ortschaften, die nicht durch eine Hauptstrasse erschlossen sind,
 gilt Absatz 1 Buchstaben b und c nicht.
+
 §4
 
 Netz der Verbindungsstrassen
@@ -57,7 +57,7 @@ Netz der Verbindungsstrassen
 1 Als Verbindungsstrassen gelten die Strassenzüge im Anhang. Die Länge wird
 
 durch die Anfangs- und Endpunkte der Strecke rechtsverbindlich bestimmt.
-SRSZ 1.2.2025
+SRSZ 1.2.2025
 
 1
 
@@ -76,12 +76,13 @@ Kontrolle der Verbindungsstrassen
 bindungsstrassen. Sie erstellt einen Kontrollplan, der eine periodische Überprüfung des gesamten Netzes der Verbindungsstrassen ermöglicht.
 2 Die Kontrollen sind im Beisein von Vertretern des Strassenträgers durchzuführen. Das Ergebnis wird in einem Protokoll festgehalten.
 3 Werden bei der Kontrolle bedeutende Mängel festgestellt, fordert die Fachstelle
-den Strassenträger auf, diese innert einer gesetzten Frist zu beseitigen. Sie verbindet die Aufforderung mit der Androhung, dass die Pauschalbeiträge gekürzt werden.
+den Strassenträger auf, diese innert einer gesetzten Frist zu beseitigen. Sie verbindet die Aufforderung mit der Androhung, dass die Pauschalbeiträge gekürzt
+werden.
 III. 5
-§66
-§77
-§88
-§99
+§ 66
+§ 77
+§ 88
+§ 99
 IV. Planungshoheit
 § 10 10
 
@@ -160,18 +161,17 @@ Verhältnis zum Projektgenehmigungsverfahren
 
 gültigen Genehmigung des Projektes definitiv abgeschlossen werden.
 2 Vorverträge zur Sicherung der Rechte sind zulässig.
-
-SRSZ 1.2.2025
-
-3
-
-442.111
 § 17
 
 Grundsatz der Preisbestimmung
 
 Die Entschädigung für den Erwerb von dinglichen Rechten richtet sich nach den
 Grundsätzen des Expropriationsgesetzes.14
+SRSZ 1.2.2025
+
+3
+
+442.111
 VII. Verkehrsanordnungen
 § 18
 
@@ -218,9 +218,6 @@ des Strassenträgers eröffnet.
 Überbau und Unterbau
 
 Die Erstellung einer Baute über oder unter einer Strasse bedarf nebst der Bewilligung des Strassenträgers einer sachenrechtlichen Regelung.
-4
-
-442.111
 § 23
 
 Wiederaufbau
@@ -228,7 +225,11 @@ Wiederaufbau
 1 Der Wiederaufbau auf bestehende, innerhalb der Strassenabstände oder beson-
 
 derer Strassenbaulinien liegende Fundamente bedarf einer Bewilligung des Strassenträgers.
+4
+
+442.111
 2 Die Bewilligung wird erteilt, wenn:
+
 a) die Voraussetzungen nach § 72 des Planungs- und Baugesetzes erfüllt sind
 und
 b) keine überwiegenden Interessen der Verkehrssicherheit entgegenstehen.
@@ -272,14 +273,13 @@ Zugänge eine zusätzliche oder andersartige Belastung erwarten lassen.
 2 Eine rechtsgültig erteilte Einfahrtsbewilligung ist zu überprüfen, wenn die erwartete Belastung nach Absatz 1 Buchstabe b erheblich ist.
 3 Private Zugänge sind befahrbare Flächen entlang von Strassen, die nicht der
 Öffentlichkeit dienen und nicht als Fahrbahn ausgestaltet sind.
-SRSZ 1.2.2025
+4 Die Bewilligung wird im Projektgenehmigungsverfahren nach dem Strassengesetz oder im Baubewilligungsverfahren nach dem Planungs- und Baugesetz erteilt.
+
+SRSZ 1.2.2025
 
 5
 
 442.111
-4 Die Bewilligung wird im Projektgenehmigungsverfahren nach dem Strassenge-
-
-setz oder im Baubewilligungsverfahren nach dem Planungs- und Baugesetz erteilt.
 IX. Kosten
 § 26
 
@@ -303,7 +303,7 @@ ins Eigentum der Standortgemeinde über. Der Zeitpunkt ist vertraglich zu regeln
 
 Vorteilsabgabe nach § 58 des Strassengesetzes
 
-1 Die Vorteilsabgabe beträgt beim Unterschreiten des Abstandes zu Hauptstras­sen
+1 Die Vorteilsabgabe beträgt beim Unterschreiten des Abstandes zu Hauptstrassen
 
 5 Prozent.
 2 Die Vorteilsabgabe beträgt bei Zufahrten und privaten Zugängen zu Hauptstras­
@@ -325,13 +325,12 @@ Lärmschutzmassnahmen der Bezirke und Gemeinden
 
 tragsgesuch die erforderlichen Angaben und Unterlagen für die an ihren Strassen
 geplanten Lärmschutzmassnahmen ein, die in die Programmvereinbarungen aufgenommen werden sollen.
+2 Das Tiefbauamt leitet die Bundesbeiträge, die im Rahmen der Programmvereinbarungen für Lärmschutzmassnahmen von Bezirken und Gemeinden ausgerichtet
+werden, an diese weiter.
+
 6
 
 442.111
-2 Das Tiefbauamt leitet die Bundesbeiträge, die im Rahmen der Programmverein-
-
-barungen für Lärmschutzmassnahmen von Bezirken und Gemeinden ausgerichtet
-werden, an diese weiter.
 § 28b 23
 
 Aufgaben des Tiefbauamtes
@@ -342,8 +341,7 @@ der Programmvereinbarungen.
 2 Es ist verantwortlich für das Controlling beim Vollzug des Lärmschutzes an Be-
 
 zirks- und Gemeindestrassen, soweit die auszuführenden Massnahmen Bestandteil der Programmvereinbarungen sind.
-
-X. Übergangs- und Schlussbestimmungen24
+X. Übergangs- und Schlussbestimmungen 24
 § 28c 25
 
 Übergangsbestimmung zur Änderung vom 5. März 2024
@@ -355,12 +353,12 @@ Das kantonale Radroutenkonzept gemäss § 7 in der Fassung vom 18. Januar
 Aufhebung
 
 Mit Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss über den
-Vollzug der Strassengesetzgebung vom 26. Mai 1965 26 aufgehoben.
+Vollzug der Strassengesetzgebung vom 26. Mai 196526 aufgehoben.
 § 30
 
 Änderung bisherigen Rechts
 
-Der Anhang zur Vollzugsverordnung zur Verordnung über die Umweltverträglichkeitsprüfung 27 wird wie folgt geändert:
+Der Anhang zur Vollzugsverordnung zur Verordnung über die Umweltverträglichkeitsprüfung27 wird wie folgt geändert:
 Nr.
 
 Anlagetyp
@@ -396,7 +394,8 @@ verfahren
 
 Regierungsrat
 (§ 18 StraG)
-Gemeinde-/Bezirksrat (§ 21 StraG)
+Gemeinde-/Bezirksrat
+(§ 21 StraG)
 
 Inkrafttreten
 
@@ -405,7 +404,7 @@ Inkrafttreten
 
 lung aufgenommen.
 
-SRSZ 1.2.2025
+SRSZ 1.2.2025
 
 7
 
@@ -432,10 +431,8 @@ Kreisel Feld, Seewen
 
 Hauptstrasse Nr. 371
 (Schutt, Goldau)
-Einmündung
-Bisisthalerstrasse (Stützli)
-Katastergrenze
-Gemeindestrasse Morschach
+Einmündung Bisisthalerstrasse (Stützli)
+Katastergrenze Gemeindestrasse Morschach
 
 Hauptstrasse Nr. 387
 (Hinterthal)
@@ -492,12 +489,19 @@ Eisenbahnstrasse
 Birchlistrasse
 Etzelstrasse
 Alte Etzelstrasse
-Staumauer-/
-Rabenneststrasse
+Staumauer-/Rabenneststrasse
 Staumauer-/Sulzelstrasse
 Seestrasse
 Eggerstrasse
 Studenstrasse
+
+Bezirk Küssnacht
+Bahnhof-/Haltikerstrasse
+Verbindung Vollanschluss
+Baer
+Eichlistrasse
+
+8
 
 SOB-Übergang
 Biberbrugg
@@ -508,6 +512,7 @@ Hauptstrasse Nr. 386.1
 Gemeindegrenze Alpthal
 
 3396
+4765
 
 Hauptstrasse Nr. 386.1
 (Bahnhof Einsiedeln)
@@ -531,52 +536,35 @@ Etzelstrasse
 
 Hauptstrasse Nr. 386
 (Horgenberg)
+Staumauer (exklusiv)
 Viaduktstrasse (Willerzell)
+Kirche Willerzell
 Hauptstrasse Nr. 386
 (Steinbachviadukt)
+Verkehrsknoten Langrüti
 Kirche Egg
-Gemeindegrenze Unteriberg
+Hauptstrasse Nr. 386 (Höhbort) Gemeindegrenze Unteriberg
 
 2774
-
-Staumauer (exklusiv)
-Kirche Willerzell
-Verkehrsknoten Langrüti
-Hauptstrasse Nr. 386
-(Höhbort)
-
-4765
-
 3369
 3332
 1574
 2094
-24856
-
-Bezirk Küssnacht
-Bahnhof-/Haltikerstrasse
-Verbindung Vollanschluss
-Baer
-Eichlistrasse
-
-Gemeinde Schwyz 32
-8
+24 856
 
 Hauptstrasse Nr. 2
-Verkehrskreisel
-Bahnhofstrasse
-Hauptstrasse Nr. 2 (Post)
-
 Kantonsgrenze SZ/LU
-Einmündung Gsteigstrasse
+Verkehrskreisel Bahnhofstrasse Einmündung Gsteigstrasse
 
 3044
 83
 
-Dorfplatz Immensee
+Hauptstrasse Nr. 2 (Post)
 
 545
 3672
+
+Dorfplatz Immensee
 
 442.111
 Anfangspunkt:
@@ -586,17 +574,11 @@ Endpunkt:
 Länge
 in m1:
 
-Gemeinde Muotathal 33
-Bisisthalerstrasse
-
 Stützli
 
 Gasthaus Schönenboden
 
 6118
-
-Gemeinde Steinen
-Rossbergstrasse
 
 Dorfplatz
 
@@ -619,15 +601,18 @@ Bezirksgrenze Einsiedeln
 Hauptstrasse Nr. 386
 
 Sihlbrücke Studen (inklusive)
-85
 Weglosen
+
+85
 4449
 4534
 
 Gemeinde Morschach
 Morschacherstrasse
 
-Katastergrenze Bezirksstrasse Post Morschach
+Katastergrenze Bezirksstrasse
+
+Post Morschach
 
 331
 
@@ -649,21 +634,18 @@ Schulhaus Illgau
 
 3426
 
+Gemeinde Riemenstalden
+Riemenstaldenstrasse
+Kantonsgrenze UR/SZ
+
 Kirche Riemenstalden
 
 5147
 
-Gemeinde Sattel
-Steinerstrasse
-
-Gemeinde Riemenstalden
-Riemenstaldenstrasse
-Kantonsgrenze UR/SZ
 Gemeinde Wangen
 Seestrasse
 
-Hauptstrasse Nr. 390 (Knoten Kollegium Nuolen
-Wangen)
+Kollegium Nuolen
 
 2160
 
@@ -678,91 +660,91 @@ Benknerstrasse
 
 1084
 
-Gemeinde Wollerau
+Gemeinde Wollerau 36
 Bächerstrasse
-Roosstrasse
-
-Hauptstrasse Nr. 3 (Bäch)
-A3-Zubringer
-
-1430
-421
-
-Kantonsgrenze SZ/ZH
-Roosstrasse
-Gemeindegrenze Freienbach
-
-1756
-222
-152
-
 Samstagernstrasse
-Verenastrasse
 Wilenstrasse
 
+Hauptstrasse Nr. 3 (Bäch)
+Kantonsgrenze SZ/ZH
+Gemeindegrenze Freienbach
+
+1430
+1756
+152
+
+Gemeinde Schwyz 32
+Gemeinde Muotathal 33
+Bisisthalerstrasse
+Gemeinde Steinen
+Rossbergstrasse
+Gemeinde Sattel
+Steinerstrasse
+
+Hauptstrasse Nr. 390
+(Knoten Wangen)
+
 Hauptstrasse Nr. 389
-Hauptstrasse Nr. 389
-(Dorfplatz)
 Hauptstrasse Nr. 389 (Fürti)
-A3-Zubringer
 Hauptstrasse Nr. 389
 (Weingarten)
 
-3981
-Gemeinde Freienbach
-Wilenstrasse
+3338
 
-Gemeinde Feusisberg
-Brandstrasse
-
-SRSZ 1.2.2025
-
-Hauptstrasse Nr. 3
-(Freienbach)
-
-Gemeindegrenze Wollerau
-
-Hauptstrasse Nr. 8
-Kirche Feusisberg
-(Verkehrskreisel Chrüzstrasse)
-
-2823
-
-1735
+SRSZ 1.2.2025
 
 9
 
 442.111
 Anfangspunkt:
+Gemeinde Freienbach
+Wilenstrasse
+Gemeinde Feusisberg
+Brandstrasse
 
 Endpunkt:
 
 Länge
 in m1:
 
-Oberallmeindkorporation Schwyz 36
-Genossame Muotathal 37
-Elektrizitätswerk des Bezirkes Schwyz 38
-Etzelwerk AG, Altendorf 39
-Strassenkonsortium Studen-Ochsenboden
-Studenstrasse
+Hauptstrasse Nr. 3 (Freienbach) Gemeindegrenze Wollerau
+
+2823
+
+Hauptstrasse Nr. 8
+(Verkehrskreisel Chrüzstrasse)
+
+Kirche Feusisberg
+
+1735
+
 Sihlbrücke (exklusiv)
-Schweizerische Südostbahn, Wädenswil
+
+Dorfeingang Studen
+
+253
+
+Oberallmeindkorporation
+Schwyz 37
+Genossame Muotathal 38
+Elektrizitätswerk des
+Bezirkes Schwyz 39
+Etzelwerk AG, Altendorf 40
+Strassenkonsortium
+Studen-Ochsenboden
+Studenstrasse
+Schweizerische
+Südostbahn, Wädenswil
 SOB-Übergang Radschuh
 in Steinen
 (Rossbergstrasse)
 SOB-Übergang Schutt in
 Goldau (Steinerstrasse)
-SOB-Übergang
-Waldschloss in
-Biberbrugg
+SOB-Übergang Waldschloss
+in Biberbrugg
 (Bennauerstrasse)
 SOB-Übergang in Wilen
 (Wilenstrasse)
-
-Dorfeingang Studen
-
-253
 
 30
 
@@ -772,65 +754,66 @@ Dorfeingang Studen
 25
 81
 
-Total Länge 40
-
-89 653
-
-1 GS 19-482 mit Änderungen vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 29. November 2005 (GS 21-43), vom 24. Oktober 2006 (GS 21-90),
-vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159a), vom 18. Juni 2008 (VVzPBG, GS 2219e), vom 16. Dezember 2008 (GS 22-53), vom 17. Dezember 2013 (RRB Anpassung an neue
-Kantonsverfassung, GS 23-97), vom 22. März 2022 (PolV, GS 26-72b), vom 23. Mai 2023 (GS
-27-7), vom 29. August 2023 (GS 27-15) und vom 5. März 2024 (GS 27-29).
-2 SRSZ 442.110.
-3 SRSZ 400.100.
-4 Fassung vom 7. Januar 2002.
-5 Haupttitel aufgehoben am 5. März 2024.
-6 Aufgehoben am 5. März 2024.
-7 Aufgehoben am 5. März 2024.
-8 Aufgehoben am 5. März 2024.
-9 Aufgehoben am 5. März 2024.
-10 Abs. 1 bis 3 in der Fassung vom 5. März 2024.
-11 Abs. 1 in der Fassung vom 5. März 2024.
-12 Abs. 3 in der Fassung vom 18. Juni 2008; Abs. 2 in der Fassung vom 5. März 2024.
-13 Abs. 2 Bst. a in der Fassung vom 5. März 2024.
-14 SRSZ 470.100.
-15 SR 742.01.
-16 Abs. 2 in der Fassung vom, Abs. 3 und 4 aufgehoben am 22. März 2022.
-17 Neu eingefügt am 22. März 2022.
-18 SR 741.01.
-19 SR 741.21.
-20 Bezugsadresse: Schweizer Licht Gesellschaft, Postgasse 17, 3008 Bern.
+Total Länge 41
 
 10
 
+89 010
+
 442.111
-21 Neu eingefügt am 11. Dezember 2007.
-22 Neu eingefügt am 11. Dezember 2007.
-23 Neu eingefügt am 11. Dezember 2007.
-24 Haupttitel in der Fassung vom 5. März 2024.
-25 Neu eingefügt am 5. März 2024.
-26 GS 15-110.
-27 SRSZ 711.114.
-28 Änderungen vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54); vom 29. November 2005
+﻿1 GS 19-482 mit Änderungen vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 29. November 2005 (GS 21-43), vom 24. Oktober 2006 (GS 21-90),
+vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159a), vom 18. Juni 2008 (VVzPBG, GS 2219e), vom 16. Dezember 2008 (GS 22-53), vom 17. Dezember 2013 (RRB Anpassung an neue
+Kantonsverfassung, GS 23-97), vom 22. März 2022 (PolV, GS 26-72b), vom 23. Mai 2023 (GS
+27-7), vom 29. August 2023 (GS 27-15), vom 5. März 2024 (GS 27-29) und vom 10. Dezember
+2024 (GS 27-55).
+﻿2 SRSZ 442.110.
+﻿3 SRSZ 400.100.
+﻿4 Fassung vom 7. Januar 2002.
+﻿5 Haupttitel aufgehoben am 5. März 2024.
+﻿6 Aufgehoben am 5. März 2024.
+﻿7 Aufgehoben am 5. März 2024.
+﻿8 Aufgehoben am 5. März 2024.
+﻿9 Aufgehoben am 5. März 2024.
+﻿10 Abs. 1 bis 3 in der Fassung vom 5. März 2024.
+﻿11 Abs. 1 in der Fassung vom 5. März 2024.
+﻿12 Abs. 3 in der Fassung vom 18. Juni 2008; Abs. 2 in der Fassung vom 5. März 2024.
+﻿13 Abs. 2 Bst. a in der Fassung vom 5. März 2024.
+﻿14 SRSZ 470.100.
+﻿15 SR 742.01.
+﻿16 Abs. 2 in der Fassung vom, Abs. 3 und 4 aufgehoben am 22. März 2022.
+﻿17 Neu eingefügt am 22. März 2022.
+﻿18 SR 741.01.
+﻿19 SR 741.21.
+﻿20 Bezugsadresse: Schweizer Licht Gesellschaft, Postgasse 17, 3008 Bern.
+﻿21 Neu eingefügt am 11. Dezember 2007.
+﻿22 Neu eingefügt am 11. Dezember 2007.
+﻿23 Neu eingefügt am 11. Dezember 2007.
+﻿24 Haupttitel in der Fassung vom 5. März 2024.
+﻿25 Neu eingefügt am 5. März 2024.
+﻿26 GS 15-110.
+﻿27 SRSZ 711.114.
+﻿28 Änderungen vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54); vom 29. November 2005
 am 29. November 2005 (Abl 2005 1971); vom 24. Oktober 2006 am 1. Januar 2007 (Abl 2006
 1902), vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402), vom 18. Juni 2008 am
 1. Juli 2008 (Abl 2008 1323), vom 16. Dezember 2008 am 1. Januar 2009 (Abl 2009 3), vom
 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 22. März 2022 am 1. April 2022
 (Abl 2022 851), vom 23. Mai 2023 am 1. Januar 2024 (Abl 2023 1187), vom 29. August 2023
-am 1. Januar 2024 (Abl 2023 1986) und vom 5. März 2024 am 1. April 2024 (Abl 2024 680) in
-Kraft getreten.
-29 Fassung vom 29. August 2023.
-30 Fassung vom 23. Mai 2023.
-31 Fassung vom 16. Dezember 2008.
-32 Aufgehoben am 29. August 2023.
-33 Fassung vom 29. November 2005.
-34 Fassung vom 24. Oktober 2006.
-35 Neu eingefügt am 23. Mai 2023.
-36 Aufgehoben am 29. November 2005.
-37 Aufgehoben am 29. November 2005.
-38 Aufgehoben am 29. November 2005.
-39 Aufgehoben am 24. Oktober 2006.
-40 Fassung vom 29. August 2023.
+am 1. Januar 2024 (Abl 2023 1986), vom 5. März 2024 am 1. April 2024 (Abl 2024 680) und
+vom 10. Dezember 2024 am 1. Januar 2025 (Abl 2024 3115) in Kraft getreten.
+﻿29 Fassung vom 29. August 2023.
+﻿30 Fassung vom 23. Mai 2023.
+﻿31 Fassung vom 16. Dezember 2008.
+﻿32 Aufgehoben am 29. August 2023.
+﻿33 Fassung vom 29. November 2005.
+﻿34 Fassung vom 24. Oktober 2006.
+﻿35 Neu eingefügt am 23. Mai 2023.
+﻿36 Fassung vom 10. Dezember 2024.
+﻿37 Aufgehoben am 29. November 2005.
+﻿38 Aufgehoben am 29. November 2005.
+﻿39 Aufgehoben am 29. November 2005.
+﻿40 Aufgehoben am 24. Oktober 2006.
+﻿41 Fassung vom 29. August 2023.
 
-SRSZ 1.2.2025
+SRSZ 1.2.2025
 
 11
