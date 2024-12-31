@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/633/8"
 title: "Weisung über die Entsorgungsbeiträge für Nutztierhalter"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/8/versions/2409/show_as_json"
+version: "2025-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/8/versions/2552/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7648"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Weisung über die Entsorgungsbeiträge für Nutztierhalter
 
 (Entsorgungsbeitragsweisung)
 
-Vom 24.04.2014 (Stand 01.01.2023)
+Vom 24.04.2014 (Stand 01.01.2025)
 
 Der Kantonstierarzt,
 
@@ -27,8 +27,8 @@ bestimmt:
 
 <sup>1</sup> Der Tierhalter oder die Tierhalterin respektive der Alpbewirtschafter oder die Alpbewirtschafterin (nachfolgend: Tierhalter) haben pro Tier an die Entsorgungskosten gemäss Artikel 12 der Verordnung zum Tierschutz- und Tierseuchengesetz zu entrichten:
 
-- a. Pferd, Maulesel, Maultier
-- b. Pony, Kleinpferd, Esel
+- a. \* Equiden
+- b. \* …
 - c. \* Rindvieh
 - d. Schwein (ohne Saugferkel)
 - e. \* Schaf oder Ziege
@@ -51,12 +51,16 @@ SBE 2014 12
 | 24.04.2014 | 01.01.2014 | Erlass | Erstfassung | SBE 2014 12 |
 | 24.01.2023 | 01.01.2023 | Art. 1 Abs. 1, c. | geändert | SBE 2023 07 |
 | 24.01.2023 | 01.01.2023 | Art. 1 Abs. 1, e. | geändert | SBE 2023 07 |
+| 25.03.2025 | 01.01.2025 | Art. 1 Abs. 1, a. | geändert | SBE 2025 7 |
+| 25.03.2025 | 01.01.2025 | Art. 1 Abs. 1, b. | aufgehoben | SBE 2025 7 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.04.2014 | 01.01.2014 | Erstfassung | SBE 2014 12 |
+| Art. 1 Abs. 1, a. | 25.03.2025 | 01.01.2025 | geändert | SBE 2025 7 |
+| Art. 1 Abs. 1, b. | 25.03.2025 | 01.01.2025 | aufgehoben | SBE 2025 7 |
 | Art. 1 Abs. 1, c. | 24.01.2023 | 01.01.2023 | geändert | SBE 2023 07 |
 | Art. 1 Abs. 1, e. | 24.01.2023 | 01.01.2023 | geändert | SBE 2023 07 |
 
