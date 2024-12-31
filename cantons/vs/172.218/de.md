@@ -1,340 +1,240 @@
 ---
 jurisdiction: "VS"
 number: "172.218"
-title: "Reglement betreffend Kosten und Entschädigung im Bereich landwirtschaftlicher Gutsbetriebe"
+title: "Reglement zur Festlegung der Entschädigungen und Honorare im Bereich Landwirtschaft"
 lang: "de"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/244780/de"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.218/versions/3410/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19363"
-format: "pdf"
+format: "lexwork"
 ---
 
 172.218
 
-Reglement
-betreffend Kosten und Entschädigung im
-Bereich landwirtschaftlicher Gutsbetriebe
-vom 25.05.2011 (Stand 01.05.2011)
+Reglement<br>zur Festlegung der Entschädigungen und Honorare im Bereich Landwirtschaft \*
+
+(REHBL)
+
+vom 25.05.2011 (Stand 01.01.2025)
 
 Der Staatsrat des Kantons Wallis
-eingesehen das Reglement über das Dienstverhältnis der Hilfsangestellten
-und der Angestellten mit unbefristetem Dienstverhältnis vom 17. Dezember
-1997;
-eingesehen die Verordnung über das Anstellungsverhältnis und die Besoldung der Lehrer an den Berufsschulen vom 21. August 1991;
-eingesehen die Entscheide des Staatsrats über die Entschädigung von Prüfungsexperten an der Walliser Landwirtschaftsschule vom 14. November
-1990 und 6. Oktober 2010;
-eingesehen den Gesamtarbeitsvertrag für die Landwirtschaft des Kantons
-Wallis vom 15. Dezember 2004;
-eingesehen das Gesetz über die Landwirtschaft und die Entwicklung des
-ländlichen Raumes vom 8. Februar 2007;
-eingesehen den Massnahmenkatalog über die Walliser Agrarpolitik, genehmigt vom Staatsrat am 13. Juni 2007 und die dazugehörigen Weisungen des
-Departements;
-auf Antrag des Departements für Volkswirtschaft, Energie und Raumentwicklung,
-beschliesst:
-Art. 1
 
-Zweck
+eingesehen das Gesetz über die Landwirtschaft und die Entwicklung des ländlichen Raumes vom 8. Februar 2007 (kLwG);
 
-Das vorliegende Reglement legt die Entlöhnung und Entschädigungen fest,
-die an die Arbeitnehmer durch die Verwaltung, die den Gutsbetrieb unter
-sich haben, ausbezahlt werden.
-1
+eingesehen das Gesetz über das Personal des Staates Wallis vom 19. November 2010 (kGPers);
 
-Die Höhe der Auszahlung wird von der Buchhaltung der Dienststelle für
-Landwirtschaft ausgerechnet und ausbezahlt.
-2
+eingesehen die Verordnung über das Personal des Staates Wallis vom 22. Juni 2011 (kVPers);
 
-* Änderungstabellen am Schluss des Erlasses
+eingesehen die Verordnung über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule vom 20. Juni 2012 (VBOS);
 
-1
+eingesehen den Staatsratsentscheid über die Entschädigung von Prüfungsexperten an der Walliser Landwirtschaftsschule vom 13. März 2023;
 
-172.218
-Art. 2
+eingesehen den Massnahmenkatalog der Walliser Landwirtschaftspolitik, verabschiedet vom Staatsrat am 18. Juni 2014, und die zugehörigen Departementsrichtlinien;
 
-Lohnansatz für den Ausbildungsunterricht
+auf Antrag des für die Volkswirtschaft zuständigen Departements, \*
 
-Einzelne Praxis-Kurse und Vorträge werden mit 80 Franken brutto pro
-Stunde verrechnet.
-1
+verordnet:
 
-Einzelne Kurse, die von den jeweiligen Spezialisten durchgeführt werden,
-basieren auf einen Leistungsvereinbarung (Unterschrift mit Leistungsvertrag). Sie werden Fall für Fall, gemäss den üblichen Preisen für ähnliche
-Leistungen, entlöhnt.
-2
+###### Art. 1 Zweck
 
-Die Prüfungsexperten der kantonalen Landwirtschaftschule sind Lohnempfänger gemäss den Beschlüssen des Staatsrats.
-3
+<sup>1</sup> Das vorliegende Reglement legt die Entschädigungen und Honorare fest, die von den mit dem Bereich Landwirtschaft betrauten Organe an die Anspruchsberechtigten gezahlt werden. \*
 
-Vorbehalten bleibt die Bezahlung gemäss der Verordnung über das Anstellungsverhältnis und die Besoldung der Lehrer an den Berufsschulen.
-4
+<sup>2</sup> Die Höhe der Auszahlung wird von der Buchhaltung der Dienststelle für Landwirtschaft ausgerechnet und ausbezahlt.
 
-Art. 3
+###### Art. 2 Ausbildungsunterricht \*
 
-Lohnansatz von externem Personal für die Aufsicht im Internat
+<sup>1</sup> Einzelne Praxis-Kurse und Vorträge werden mit 80 Franken brutto pro Stunde entschädigt. \*
 
-Die Aufseher, die das Internat der Landwirtschaftsschule beaufsichtigen,
-normalerweise zwischen 21 Uhr und 7 Uhr, haben das Anrecht auf 150
-Franken brutto pro Nacht.
-1
+<sup>2</sup> Einzelne Kurse, die von den jeweiligen Spezialisten durchgeführt werden, basieren auf einer Leistungsvereinbarung (Unterschrift mit Leistungsvertrag). Sie werden Fall für Fall, gemäss den üblichen Preisen für ähnliche Leistungen entschädigt. \*
 
-2
+<sup>3</sup> Die Prüfungsexperten der Walliser Landwirtschaftsschule werden gemäss einschlägiger Staatsratsentscheide entschädigt. \*
 
-Die internen Aufseher haben kein Anrecht auf Entschädigung.
+<sup>4</sup> Vorbehalten bleibt die Bezahlung gemäss der Verordnung über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule. \*
 
-Art. 4
+###### Art. 3 Aufsicht im Internat durch externes Personal \*
 
-Bestimmungen für landwirtschaftliche Saisonarbeiter des Gutsbetriebs
+<sup>1</sup> Die Aufsichtspersonen der Internate der Walliser Landwirtschaftsschule haben das Anrecht auf eine Entschädigung von 150 Franken brutto pro Nacht, die normalerweise um 21 Uhr beginnt und um 7 Uhr endet. \*
 
-Gemäss Anstellungsverhältnis sind Hilfspersonal auf den landwirtschaftlichen Gutsbetrieben im Stundenlohn entlöhnt, wie es das Reglement über
-das Dienstverhältnis der Hilfsangestellten und der Angestellten mit unbefristetem Dienstverhältnis vorschreibt, mit Ausnahme der nachfolgenden Bestimmungen.
-1
+<sup>1<sup>bis</sup></sup> Die Aufsicht in den Internaten am Abend (während dem Studium und dem Abendessen) wird mit 20 Franken brutto pro Stunde entschädigt. \*
 
-2
+<sup>2</sup> Interne Aufsichtspersonen haben kein Anrecht auf Entschädigung. \*
 
-Die wöchentliche Arbeitszeit beträgt 45 Stunden.
+###### Art. 3a \* Betreuung an Sporttagen
 
-Das Anstellungsverhältnis basiert sich auf den Anhang des Gesamtarbeitsvertrags für die Landwirtschaft des Kantons Wallis.
-3
+<sup>1</sup> Die externen Betreuungspersonen an Sporttagen, die von der Walliser Landwirtschaftsschule durchgeführt werden, haben Anrecht auf eine Entschädigung von 150 Franken brutto pro Tag.
 
-Der Ferienanspruch ist in Artikel 14 des Gesamtarbeitsverstrags für die
-Landwirtschaft des Kantons Wallis geregelt.
-4
+<sup>2</sup> Interne Betreuungspersonen haben kein Anrecht auf Entschädigung.
 
-Was die Krankenkasse bzgl. Krankenpflege, Medikamente und Hospitaliserung einerseits und das Taggeld andererseits betreffen, ist in den Bestimmungen des Gesamtarbeitsvertrages der Walliser Landwirtschaft geregelt.
-5
+###### Art. 4 \* …
 
-Die Kosten für eine Einreiseerlaubnis oder provisorische Einreiseerlaubnis
-(kantonal oder kommunal) gehen zu Lasten des Arbeitgebers. Was hingegen die Aufenthaltsbewilligung betrifft, geht zu Lasten des Arbeitnehmers.
-6
+###### Art. 5 Pflanzenschutzkontrollen \*
 
-2
+<sup>1</sup> Die Kontrollen des Gesundheitszustands der Kulturen im Rahmen der Schädlingsprävention werden wie folgt entschädigt: \*
 
-172.218
-Art. 5
+- a) Stunde: Fr. 30;
+- b) halber Tag: Fr. 120;
+- c) ganzer Tag: Fr. 240;
+- d) Mittagessen: Fr. 26;
+- e) Reisespesen: 70 Rappen pro Kilometer.
 
-Lohnansatz für Pflanzenschutzkontrolleure
+###### Art. 6 Raupenspritzgerätekontrollen \*
 
-Die Kontrollen bezüglich Pflanzenschutzes von Kulturen, um Quarantänemassnahmen zu verhindern, werden wie folgt entschädigt:
-1
+<sup>1</sup> Die Kontrollen der Raupenspritzgeräte, wie in der Weisung zum Schutz der Kulturen vorgesehen, werden wie folgt entschädigt: \*
 
-a)
-b)
-c)
-d)
-e)
+- a) Stunde: Fr. 30;
+- b) halber Tag: Fr. 120;
+- c) ganzer Tag: Fr. 240;
+- d) Mittagessen: Fr. 26;
+- e) Reisespesen: 70 Rappen pro Kilometer.
 
-Stunde: Fr. 30;
-halber Tag: Fr. 120;
-ganzer Tag: Fr. 240;
-Mittagessen: Fr. 26;
-Reisespesen: 70 Rappen pro Kilometer.
+###### Art. 7 Insektenfallenkontrollen \*
 
-Art. 6
+<sup>1</sup> Die Arbeit bei der Fallenkontrolle besteht insbesondere darin, die gefangenen Insekten zu zählen und die Fallen wieder in Stand zu stellen. Der Zweck dieser Fallen besteht darin, die Verbreitung der Parasiten im Wein- und Obstbau zu überwachen. \*
 
-Lohnansatz für die Kontrolleure von Raupenspritzgeräten
+<sup>2</sup> Entschädigt wird wie folgt: \*
 
-Die Kontrollen der Raupenspritzgeräte im Weinbau, wie im Kapitel 7 der
-kantonalen Weisung zur Politik über den vorbeugenden, ökologischen und
-nachhaltigen Schutz der Kulturen beschrieben, werden wie folgt entschädigt:
-1
+- a) Stunde: Fr. 30;
+- b) halber Tag: Fr. 120;
+- c) ganzer Tag: Fr. 240;
+- d) Mittagessen: Fr. 26;
+- e) Reisespesen: 70 Rappen pro Kilometer.
 
-a)
-b)
-c)
-d)
-e)
+###### Art. 8 Ernteschätzungen \*
 
-Stunde: Fr. 30;
-halber Tag: Fr. 120;
-ganzer Tag: Fr. 240;
-Mittagessen: Fr. 26;
-Reisespesen: 70 Rappen pro Kilometer.
+<sup>1</sup> Die Betroffenen haben die Aufgabe, in den Kulturen die von den Mitarbeitenden des Amtes für Obst- und Gemüsebau vorgegebenen Elemente zu protokollieren. \*
 
-Art. 7
+<sup>2</sup> Sie werden wie folgt entschädigt: \*
 
-Lohnansatz für die Kontrolle von Insektenfallen
+- a) Stunde: Fr. 30;
+- b) halber Tag: Fr. 120;
+- c) ganzer Tag: Fr. 240;
+- d) Mittagessen: Fr. 26;
+- e) Reisespesen: 70 Rappen pro Kilometer.
 
-Die Arbeit der Fallenkontrolleure besteht insbesondere darin, die gefangenen Insekten zu zählen und die Fallen wieder in Stand zu stellen. Der Zweck
-dieser Fallen besteht darin, die Verbreitung der Parasiten im Wein- und
-Obstbau zu überwachen.
-1
+###### Art. 9 Technische und beratende Gruppen \*
 
-2
+<sup>1</sup> Hierbei handelt es sich um Gruppen, die von der Dienststelle für Landwirtschaft zusammenstellt wurden, um Dossiers zu bearbeiten, welche die Konsultation von Fachleuten aus der Landwirtschaft erfordern. \*
 
-Entschädigt wird wie folgt:
+<sup>2</sup> Deren Mitglieder werden wie folgt entschädigt:
 
-a)
-b)
-c)
-d)
-e)
-
-Stunde: Fr. 30;
-halber Tag: Fr. 120;
-ganzer Tag: Fr. 240;
-Mittagessen: Fr. 26;
-Reisespesen: 70 Rappen pro Kilometer.
-
-3
-
-172.218
-Art. 8
-
-Lohnansatz für Ernteschätzungen
-
-Die Personen, die für die Ernteschätzungen bestimmt wurden, haben die
-Aufgabe, die vom Amt für Obst- und Gemüsebau vorgesehenen Kulturen
-bzgl. Ernte einzuschätzen.
-1
-
-2
-
-Sie werden wie folgt entschädigt:
-
-a)
-b)
-c)
-d)
-e)
-
-Stunde: Fr. 30;
-halber Tag: Fr. 120;
-ganzer Tag: Fr. 240;
-Mittagessen: Fr. 26;
-Reisespesen: 70 Rappen pro Kilometer.
-
-Art. 9
-
-Lohnansatz für technische und beratende Gruppen
-
-Hierbei handelt es sich um Gruppen, die von der Dienststelle für Landwirtschaft zusammenstellt wurden, um ein Dossier zu behandeln und das die
-Anwesenheit von Fachleuten aus der Branche erfordert.
-1
-
-2
-
-Deren Mitglieder werden wie folgt entschädigt:
-
-a)
-b)
-c)
-d)
-e)
-
-Stunde: Fr. 30;
-halber Tag: Fr. 120;
-ganzer Tag: Fr. 240;
-Mittagessen: Fr. 26;
-Reisespesen: 70 Rappen pro Kilometer.
-
-Mitarbeiter und Mitglieder der Verwaltungsräte von Branchenorganisationen in der Landwirtschaft werden nicht entschädigt, sofern die Sitzungen
-während den Arbeitszeiten stattfinden.
-3
-
-Art. 10
-
-Lohnansatz für die Reifekontrolle im Rebbau
-
-Die Arbeitszeit wird nach Anzahl Proben berechnet. Das heisst zehn Franken pro Probenahme zu 100 Beeren.
-1
-
-Der Ernteverlust wird mit einem Pauschalbeitrag von sieben Franken pro
-Probenahme vergütet.
-2
-
-Art. 11
-
-Lohnansatz für das Personal der Dienststelle
-
-Bei Empfängen oder anderen Manifestationen der Dienststelle für Landwirtschaft, wird das Personal mit 25 Franken brutto pro Stunde entschädigt.
-1
-
-4
-
-172.218
-Art. 12
-
-Lohnansatz für Einzelmandate
-
-Einzelne Aufgaben, die nicht zu den oben erwähnten Kategorien passen,
-werden anhand des Entscheids des Dienstchefs gemäss Artikel 3 Absatz 2
-des Reglements über das Dienstverhältnis der Hilfsangestellten und der
-Angestellten mit unbefristetem Dienstverhältnis vergütet.
-1
-
-Art. 13
-
-Stundenberechnung
-
-Die Entlöhnung und Entschädigung berechnen sich auf Stundenbasis, aber
-höchstens bis zum halben beziehungsweise ganzen Tag.
-1
-
-Die Mittagessen werden nicht miteinbezogen, wenn es sich um einen ganzen Tag handelt.
-2
-
-Reisespesen vom Wohnort zum Arbeitsplatz werden nicht entschädigt, einzig Fahrten während der Arbeitszeit.
-3
-
-Art. 14
-
-Vorbehalt
-
-Im vorliegenden Reglement sind die Arbeit kantonaler Kommissionen nicht
-enthalten, sowie die Arbeit, die sich aus der Realisierung des vom Staatsrat
-beschlossenen Massnahmenkatalogs der kantonalen Landwirtschaftspolitik
-ergeben.
-1
-
-Art. 15
-
-Schlussbestimmungen
-
-Das vorliegende Reglement ersetzt das Reglement über das Dienstverhältnis und die Besoldung der Hilfsangestellten im Stundenlohn der landwirtschaftlichen Gutsbetriebe vom 9. Mai 2007.
-1
-
-Dieses Reglement wird im Amtsblatt publiziert und tritt am 1. Mai 2011 in
-Kraft.
-2
-
-5
-
-172.218
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-25.05.2011
-
-6
-
-Inkrafttreten
-01.05.2011
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 29/2011
-
-172.218
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-25.05.2011
-
-Inkrafttreten
-01.05.2011
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 29/2011
-
-7
+- a) Stunde: Fr. 30;
+- b) halber Tag: Fr. 120;
+- c) ganzer Tag: Fr. 240;
+- d) Mittagessen: Fr. 26;
+- e) Reisespesen: 70 Rappen pro Kilometer.
+
+<sup>3</sup> Funktionäre und Mitarbeitende von Berufsorganisationen aus der Landwirtschaft werden nicht entschädigt, wenn diese Sitzungen während ihrer Arbeitszeit stattfinden. \*
+
+###### Art. 10 Reifekontrolle im Rebbau \*
+
+<sup>1</sup> Die Arbeitszeit wird mit 10 Franken brutto pro Entnahme (100 Beeren) entschädigt. \*
+
+<sup>2</sup> Die Kostenerstattung (Ernteausfall) beträgt pauschal 7 Franken pro Entnahme. \*
+
+###### Art. 11 Personal der Dienststelle \*
+
+<sup>1</sup> Bei Empfängen oder anderen Veranstaltungen, die von der Dienststelle für Landwirtschaft organisiert werden, wird das Personal mit 25 Franken brutto pro Stunde entschädigt. \*
+
+###### Art. 12 Andere Einzelmandate \*
+
+<sup>1</sup> Einzelne Aufgaben, die nicht unter die in den vorstehenden Bestimmungen genannten Kategorien fallen, werden gemäss Entscheid des Chefs der Dienststelle für Landwirtschaft entschädigt. \*
+
+###### Art. 13 Stundenberechnung
+
+<sup>1</sup> Die Entlöhnung und Entschädigung berechnen sich auf Stundenbasis, aber höchstens bis zum halben beziehungsweise ganzen Tag.
+
+<sup>2</sup> Die Mittagessen werden nicht miteinbezogen, wenn es sich um einen ganzen Tag handelt.
+
+<sup>3</sup> Reisespesen vom Wohnort zum Arbeitsplatz werden nicht entschädigt, einzig Fahrten während der Arbeitszeit.
+
+###### Art. 14 Vorbehalt
+
+<sup>1</sup> Im vorliegenden Reglement sind die Arbeit kantonaler Kommissionen nicht enthalten, sowie die Arbeit, die sich aus der Realisierung des vom Staatsrat beschlossenen Massnahmenkatalogs der kantonalen Landwirtschaftspolitik ergeben.
+
+###### Art. 15 Schlussbestimmungen
+
+<sup>1</sup> Das vorliegende Reglement ersetzt das Reglement über das Dienstverhältnis und die Besoldung der Hilfsangestellten im Stundenlohn der landwirtschaftlichen Gutsbetriebe vom 9. Mai 2007.
+
+<sup>2</sup> Dieses Reglement wird im Amtsblatt publiziert und tritt am 1. Mai 2011 in Kraft.
+
+CSW BO/Abl. 29/2011
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 25.05.2011 | 01.05.2011 | Erlass | Erstfassung | BO/Abl. 29/2011 |
+| 27.11.2024 | 01.01.2025 | Erlasstitel | geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Ingress | geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 1 Abs. 1 | geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 2 | Titel geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 2 Abs. 1 | geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 2 Abs. 2 | geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 2 Abs. 3 | geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 2 Abs. 4 | geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 3 | Titel geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 3 Abs. 1 | geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 3 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 3 Abs. 2 | geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 3a | eingefügt | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 4 | aufgehoben | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 5 | Titel geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 5 Abs. 1 | geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 6 | Titel geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 6 Abs. 1 | geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 7 | Titel geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 7 Abs. 1 | geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 7 Abs. 2 | geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 8 | Titel geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 8 Abs. 1 | geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 8 Abs. 2 | geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 9 | Titel geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 9 Abs. 1 | geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 9 Abs. 3 | geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 10 | Titel geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 10 Abs. 1 | geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 10 Abs. 2 | geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 11 | Titel geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 11 Abs. 1 | geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 12 | Titel geändert | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 12 Abs. 1 | geändert | RO/AGS 2024-135 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 25.05.2011 | 01.05.2011 | Erstfassung | BO/Abl. 29/2011 |
+| Erlasstitel | 27.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-135 |
+| Ingress | 27.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-135 |
+| Art. 1 Abs. 1 | 27.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-135 |
+| Art. 2 | 27.11.2024 | 01.01.2025 | Titel geändert | RO/AGS 2024-135 |
+| Art. 2 Abs. 1 | 27.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-135 |
+| Art. 2 Abs. 2 | 27.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-135 |
+| Art. 2 Abs. 3 | 27.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-135 |
+| Art. 2 Abs. 4 | 27.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-135 |
+| Art. 3 | 27.11.2024 | 01.01.2025 | Titel geändert | RO/AGS 2024-135 |
+| Art. 3 Abs. 1 | 27.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-135 |
+| Art. 3 Abs. 1<sup>bis</sup> | 27.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-135 |
+| Art. 3 Abs. 2 | 27.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-135 |
+| Art. 3a | 27.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-135 |
+| Art. 4 | 27.11.2024 | 01.01.2025 | aufgehoben | RO/AGS 2024-135 |
+| Art. 5 | 27.11.2024 | 01.01.2025 | Titel geändert | RO/AGS 2024-135 |
+| Art. 5 Abs. 1 | 27.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-135 |
+| Art. 6 | 27.11.2024 | 01.01.2025 | Titel geändert | RO/AGS 2024-135 |
+| Art. 6 Abs. 1 | 27.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-135 |
+| Art. 7 | 27.11.2024 | 01.01.2025 | Titel geändert | RO/AGS 2024-135 |
+| Art. 7 Abs. 1 | 27.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-135 |
+| Art. 7 Abs. 2 | 27.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-135 |
+| Art. 8 | 27.11.2024 | 01.01.2025 | Titel geändert | RO/AGS 2024-135 |
+| Art. 8 Abs. 1 | 27.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-135 |
+| Art. 8 Abs. 2 | 27.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-135 |
+| Art. 9 | 27.11.2024 | 01.01.2025 | Titel geändert | RO/AGS 2024-135 |
+| Art. 9 Abs. 1 | 27.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-135 |
+| Art. 9 Abs. 3 | 27.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-135 |
+| Art. 10 | 27.11.2024 | 01.01.2025 | Titel geändert | RO/AGS 2024-135 |
+| Art. 10 Abs. 1 | 27.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-135 |
+| Art. 10 Abs. 2 | 27.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-135 |
+| Art. 11 | 27.11.2024 | 01.01.2025 | Titel geändert | RO/AGS 2024-135 |
+| Art. 11 Abs. 1 | 27.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-135 |
+| Art. 12 | 27.11.2024 | 01.01.2025 | Titel geändert | RO/AGS 2024-135 |
+| Art. 12 Abs. 1 | 27.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-135 |
