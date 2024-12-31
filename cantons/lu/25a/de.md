@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "25a"
 title: "Verordnung zum Registergesetz"
 lang: "de"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/247259/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249245/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11757"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 25a
 Verordnung
 zum Registergesetz
 (Registerverordnung)
-vom 27. November 2009 (Stand 1. April 2024)
+vom 27. November 2009 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes
@@ -214,6 +214,8 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
@@ -243,11 +245,13 @@ Beschlussdatum
 10.02.2023
 28.11.2023
 28.11.2023
+19.11.2024
 11.11.2014
 11.12.2018
 10.12.2019
 30.11.2021
 28.11.2023
+19.11.2024
 11.11.2014
 11.12.2018
 10.12.2019
@@ -272,11 +276,13 @@ Inkrafttreten
 01.03.2023
 01.01.2024
 01.04.2024
+01.01.2025
 01.01.2015
 01.01.2019
 01.01.2020
 01.01.2022
 01.01.2024
+01.01.2025
 01.01.2015
 01.01.2019
 01.01.2020
@@ -303,7 +309,9 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -330,11 +338,13 @@ G 2021-086
 G 2023-021
 G 2023-092
 G 2023-092
+G 2024-084
 G 2014 374
 G 2018-101
 G 2019-074
 G 2021-086
 G 2023-092
+G 2024-084
 G 2014 374
 G 2018-101
 G 2019-074
@@ -373,6 +383,8 @@ Beschlussdatum
 28.11.2023
 28.11.2023
 28.11.2023
+19.11.2024
+19.11.2024
 
 Inkrafttreten
 01.01.2010
@@ -399,9 +411,11 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.03.2023
+01.01.2024
 01.04.2024
 01.01.2024
-01.01.2024
+01.01.2025
+01.01.2025
 
 Element
 Erlass
@@ -431,6 +445,8 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 2
+Anhang 1
+Anhang 2
 
 Änderung
 Erstfassung
@@ -453,6 +469,8 @@ Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -489,9 +507,11 @@ G 2023-021
 G 2023-092
 G 2023-092
 G 2023-092
+G 2024-084
+G 2024-084
 
 Anhang 1
-(Stand 01.04.2024)
+(Stand 01.01.2025)
 
 Zugriffsberechtigungen kantonale Einwohnerplattform
 (§ 9 Registergesetz; § 4 Registerverordnung)
@@ -816,6 +836,7 @@ X
 –
 
 –
+–
 
 Bei Zuzug: Datum und Herkunftsgemeinde/-staat
 
@@ -830,8 +851,6 @@ X
 X
 
 X
-
-–
 
 Bei Wegzug: Datum und Zielgemeinde/-staat
 
@@ -1057,26 +1076,17 @@ Konfessionswechsel
 
 A1-3 Zugriffsberechtigung Stellen
 Stellen
-Lustat Statistik Luzern
-
-Zentrale Statistikstelle und registerführende Stelle
-
-Gemeinden
 
 Merkmalsgruppe
 
 Identifikatoren
-AHVN EGID
-
-EWID
+AHVN EGID EWID
 
 Ereignisgruppen
 
 Raum
 
-Historie
-
-Export
+Historie Export
 
 Abo
 
@@ -1116,8 +1126,6 @@ X
 
 X
 
-X
-
 Einwohnerkontrolle
 
 M1
@@ -1131,6 +1139,8 @@ X
 A bis G
 
 GD
+
+X
 
 X
 
@@ -1165,7 +1175,7 @@ Betreibungsämter
 M2
 
 X
-–
+X
 
 X
 X
@@ -1198,9 +1208,6 @@ X
 
 X
 
-A, B, C,
-D, E, G
-
 GD
 
 X
@@ -1208,6 +1215,34 @@ X
 X
 
 X
+
+Zivilstandsämter
+
+M1
+
+X
+
+X
+
+X
+
+A, B, C,
+D, E, G
+A, D
+
+KT
+
+X
+
+–
+
+–
+
+Lustat Statistik Luzern
+
+Zentrale Statistikstelle und registerführende Stelle
+
+Gemeinden
 
 Departemente/Dienststellen (DS)/Abteilungen/öffentlich-rechtliche Anstalten
 Bau-, Umwelt- und Wirtschaftsdepartement
@@ -1248,6 +1283,22 @@ KT
 X
 
 –
+
+–
+
+M5
+
+X
+
+–
+
+–
+
+KT
+
+X
+
+X
 
 –
 
@@ -1313,6 +1364,7 @@ X
 
 –
 
+E
 A, B, D,
 E, F
 A, B, D,
@@ -1533,21 +1585,25 @@ DS Soziales und Gesellschaft: Finanzen und Services
 
 M4
 
-X
-
-–
-
-–
-
-KT
-
-X
-
 –
 
 –
 
 DS Soziales und Gesellschaft: Rechtsdienst
+
+Bildungs- und Kulturdepartement
+Departementssekretariat: Fachstelle Hochschulbildung
+DS Volksschulbildung
+
+Finanzdepartement
+
+Gesundheits- und Sozialdepartement
+
+X
+
+–
+
+–
 
 M2
 
@@ -1787,8 +1843,6 @@ X
 
 –
 
-Luzerner Polizei
-
 M2
 
 X
@@ -1804,6 +1858,15 @@ KT
 X
 
 X
+
+X
+
+Justiz- und Sicherheitsdepartement
+Departementssekretariat: Anlaufstelle
+Bedrohungsmanagement
+Luzerner Polizei
+
+KT
 
 X
 
@@ -1847,20 +1910,9 @@ X
 
 –
 
-Bildungs- und Kulturdepartement
-DS Volksschulbildung
-
-Finanzdepartement
-
-Gesundheits- und Sozialdepartement
-
-Justiz- und Sicherheitsdepartement
-Departementssekretariat: Anlaufstelle
-Bedrohungsmanagement
-
 Strassenverkehrsamt
 
-M5
+M2
 
 X
 
@@ -1941,44 +1993,31 @@ X
 DS Handelsregister und Staatsarchiv: Handelsregister
 
 M5
+M2
 
 –
+X
 
 –
+X
 
+–
 –
 
 B
-
-KT
-
-X
-
-–
-
-–
-
-Staatsanwaltschaft
-
-M2
-
-X
-
-X
-
-–
-
 A, B, E
 
 KT
+KT
 
 X
-
 X
 
+–
 X
 
-Gebäudeversicherung Luzern
+–
+X
 
 M7
 
@@ -2028,7 +2067,7 @@ X
 
 –
 
-B, E
+B, C, E, F
 
 KT
 
@@ -2052,7 +2091,7 @@ A, B, E
 
 KT
 
-–
+X
 
 X
 
@@ -2062,7 +2101,7 @@ Konkursämter
 
 M2
 
-–
+X
 
 –
 
@@ -2098,6 +2137,8 @@ KT
 
 –
 
+Staatsanwaltschaft
+Gebäudeversicherung Luzern
 Gerichte
 
 – = keine Berechtigung
@@ -2115,7 +2156,7 @@ X = Berechtigung
 (9) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement
 
 Anhang 2
-(Stand 01.01.2024)
+(Stand 01.01.2025)
 
 Zugriffsberechtigungen kantonales Gebäude- und Wohnungsregister
 (§ 10 Registergesetz, § 4 Registerverordnung)
@@ -3028,7 +3069,7 @@ KT
 
 DS Militär, Zivilschutz und Justizvollzug: Zivilschutz
 
-M2
+M4
 
 X
 
@@ -3063,7 +3104,7 @@ X
 X
 
 Bildungs- und Kulturdepartement
-DS Kultur 1: Denkmalpflege
+DS Hochschulbildung und Kultur: Denkmalpflege
 Finanzdepartement
 DS Steuern
 Gesundheits- und Sozialdepartement
@@ -3155,10 +3196,6 @@ X = Berechtigung
 (6) Historie: Berechtigung, bisherige Verläufe eines Gebäudes oder einer Wohnung auf den Merkmalen zu verfolgen, für die Zugriffsberechtigung besteht
 (7) Export: Berechtigung zum elektronischen Export von Daten (das Ausdrucken von Listen ist für alle Stellen möglich)
 (8) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement
-
-1
-Gemäss Änderung vom 15. November 2022, in Kraft seit dem 1. November 2023 (G 2022 254), wurde die Bezeichnung
-«Dienststelle Hochschulbildung und Kultur» durch «Dienststelle Kultur» ersetzt.
 
 Anhang 3
 (Stand 01.01.2022)
