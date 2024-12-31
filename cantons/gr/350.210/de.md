@@ -3,214 +3,141 @@ jurisdiction: "GR"
 number: "350.210"
 title: "Verordnung über die Gerichtsgebühren in Strafverfahren"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/245136/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263302/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9828"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-350.210
+Verordnung über die Gerichtsgebühren in Strafverfahren (VGS)
 
-Verordnung über die Gerichtsgebühren in Strafverfahren
-(VGS)
-Vom 14. Dezember 2010 (Stand 1. Januar 2017)
+Vom 2. Januar 2025 (Stand 1. Januar 2025)
 
-Gestützt auf Art. 51a Abs. 3 der Kantonsverfassung1) sowie Art. 37 Abs. 4 lit. b des
-Einführungsgesetzes zur Schweizerischen Strafprozessordnung2)
-vom Kantonsgericht erlassen am 14. Dezember 2010
+Gestützt auf Art. 51a Abs. 3 der Kantonsverfassung[^1] sowie Art. 37 Abs. 4 lit. b des Einführungsgesetzes zur Schweizerischen Strafprozessordnung[^2]
 
-1. Zwangsmassnahmengericht
-Art. 1
-Verfahren vor dem Zwangsmassnahmengericht
-1
-In Verfahren vor dem Zwangsmassnahmengericht beträgt die Gerichtsgebühr 200
-bis 2000 Franken.
+vom Obergericht erlassen am 2. Januar 2025
 
-2. Verfahren vor Regionalgericht *
-Art. 2
-Erstinstanzliches Hauptverfahren
-1
-Für erstinstanzliche Hauptverfahren3) wird eine Gerichtsgebühr von 1000 bis
-20 000 Franken erhoben. *
-Art. 3
+# 1. Verfahrenskosten
 
-Entscheide über Strafbefehle und im selbständigen Einziehungsverfahren
-1
-Für Entscheide über Strafbefehle im Sinne von Artikel 356 Absatz 2 StPO4) wird
-eine Gebühr von 300 bis 5000 Franken erhoben. *
-2
-Der gleiche Gebührenrahmen gilt für Entscheide des Gerichts im selbständigen
-Einziehungsverfahren gemäss Artikel 377 Absatz 4 StPO.
-1)
-2)
-3)
-4)
+###### Art. 1 Allgemeines
 
-BR 110.100
-BR 350.100
-Art. 328 ff. StPO, SR 312.0
-SR 312.0
+<sup>1</sup> Die Beanspruchung des Gerichts wird durch eine Pauschale gemäss dieser Verordnung abgegolten.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Nicht Bestandteil der Pauschale sind die Kosten für die amtliche Verteidigung und die unentgeltliche Rechtsverbeiständung, für Übersetzungen, für die Beweisführung sowie für die Mitwirkung anderer Behörden.
 
-1
+<sup>3</sup> Die Kostenpflicht für Übersetzungen zwischen mehreren Amtssprachen eines Gerichts richtet sich nach den Bestimmungen des Sprachengesetzes des Kantons Graubünden[^3].
 
-350.210
-Art. 4
-Abgekürztes Verfahren
-1
-Im abgekürzten Verfahren5) beträgt die Gerichtsgebühr 1000 bis 5000 Franken.
-Art. 5
+<sup>4</sup> Die Pauschalen gemäss dieser Verordnung gelten für den Erwachsenenstrafprozess. In Jugendstrafsachen ist der für den Erwachsenenstrafprozess geltende Gebührenrahmen um die Hälfte zu reduzieren.
 
-Selbständige nachträgliche Entscheide, Ablehnung der Neubeurteilung
-1
-Für selbständige nachträgliche Entscheide6) erhebt das Gericht eine Gebühr von
-500 bis 2000 Franken.
-2
-Der gleiche Gebührenrahmen gilt für Entscheide, welche ein Gesuch um neue Beurteilung7) ablehnen.
-Art. 6
-Verzicht auf schriftliche Begründung
-1
-Verzichten die Parteien auf ein schriftlich begründetes Urteil 8) wird die Gerichtsgebühr bis höchstens zur Hälfte ermässigt.
+<sup>5</sup> Vorbehalten bleiben besondere Kostenregelungen des Bundesrechts oder der kantonalen Gesetzgebung.
 
-3. Rechtsmittelverfahren
-Art. 7
-Berufungsverfahren
-1
-Im Berufungsverfahren beträgt die Gerichtsgebühr 1500 bis 20 000 Franken.
-Art. 8
-Beschwerdeverfahren
-1
-Für Entscheide im Beschwerdeverfahren wird eine Gerichtsgebühr von 1000 bis
-5000 Franken erhoben.
-Art. 9
-Revisionsverfahren
-1
-Wird ein Revisionsgesuch im Vorprüfungsverfahren 9) erledigt, beträgt die Gerichtsgebühr 500 bis 2000 Franken.
-2
-Für Revisionsentscheide gemäss Artikel 413 StPO erhebt das Berufungsgericht eine Gebühr von 1000 bis 5000 Franken.
-3
-Fällt das Berufungsgericht selbst einen neuen Entscheid gilt dafür der Gebührenrahmen für jenes Verfahren, in welchem der neue Entscheid gefällt wird.
+<sup>6</sup> Für Aufwendungen nach Abschluss des Verfahrens gilt Artikel 12 der Verordnung über die Kosten in Verwaltungsverfahren[^4].
 
-5)
-6)
-7)
-8)
-9)
+# 2. Verfahren vor Zwangsmassnahmengericht
 
-2
+###### Art. 2 Verfahren vor dem Zwangsmassnahmengericht
 
-Art. 358 ff. StPO, SR 312.0
-Art. 363 ff. StPO, SR 312.0
-Art. 368 ff. StPO, SR 312.0
-Vgl. Art. 82 StPO, SR 312.0
-Art. 412 Abs. 1 und 2 StPO, SR 312.0
+<sup>1</sup> In Verfahren vor dem Zwangsmassnahmengericht beträgt die Gerichtsgebühr 200 bis 2000 Franken.
 
-350.210
-Art. 10
-Rückzug, Erledigung in klaren Fällen
-1
-Bei Rückzug eines Rechtsmittels oder Erledigung desselben im Verfahren gemäss
-Artikel 18 Absatz 3 GOG10) kann die Gerichtsgebühr nach Ermessen des Gerichts
-herabgesetzt werden.
+<sup>2</sup> In besonders aufwendigen Verfahren kann die Gerichtsgebühr bis auf 10 000 Franken erhöht werden.
 
-4. Jugendstrafverfahren
-Art. 11
-Strafverfahren gegen Jugendliche
-1
-In Strafverfahren gemäss der Schweizerischen Jugendstrafprozessordnung 11) ist der
-für den Erwachsenenstrafprozess geltende Gebührenrahmen um die Hälfte zu reduzieren.
+# 3. Verfahren vor Regionalgericht
 
-5. Gemeinsame Bestimmungen
-Art. 12
-Zwischenentscheide
-1
-Erlässt oder überprüft das Gericht einen Zwischenentscheid, wird eine entsprechend geringere Gerichtsgebühr erhoben, welche sich nach dem Aufwand für die
-Beurteilung bemisst.
-Art. 13
-Besonders aufwändige Verfahren
-1
-Bei Verfahren, die einen besonders grossen Aufwand verursachen, erhöht sich der
-Gebührenrahmen bis 100 000 Franken.
+###### Art. 3 Erstinstanzliches Verfahren
 
-6. Schlussbestimmung
-Art. 14
-Inkrafttreten
-1
-Diese Verordnung tritt auf den 1. Januar 2011 in Kraft.
+<sup>1</sup> Entscheidet das Regionalgericht materiell über die Anklage, beträgt die Gerichtsgebühr:
 
-10)
-11)
+- a) vor den Einzelgerichten 200 bis 10 000 Franken;
+- b) vor den Kollegialgerichten 500 bis 20 000 Franken.
 
-BR 173.000
-SR 312.1
+<sup>2</sup> In besonders aufwendigen Verfahren kann die Gerichtsgebühr gemäss Absatz 1 Litera a bis auf 50 000 Franken, diejenige gemäss Absatz 1 Litera b bis auf 100 000 Franken erhöht werden.
 
-3
+<sup>3</sup> Wird das Verfahren ohne materielle Prüfung der Anklage erledigt, kann die Gerichtsgebühr bis auf die Hälfte der Ansätze ermässigt werden.
 
-350.210
+<sup>4</sup> Wird über eine Zivilklage erst anschliessend an die Beurteilung von Schuld und Strafpunkt entschieden (Art. 126 Abs. 4 StPO[^5]), bemisst sich die Gerichtsgebühr nach Absatz 1.
+
+###### Art. 4 Besondere Verfahren
+
+<sup>1</sup> Die Gerichtsgebühr beträgt 200 bis 5000 Franken:
+
+- a) im abgekürzten Verfahren (Art. 358 bis Art. 362 StPO[^6]);
+- b) bei selbständigen nachträglichen Entscheiden (Art. 363 bis Art. 365 StPO);
+- c) bei der Anordnung einer Friedensbürgschaft in einem selbständigen Verfahren (Art. 372 bis Art. 373 StPO);
+- d) in selbständigen Einziehungsverfahren (Art. 376 bis Art. 378 StPO).
+
+###### Art. 5 Verzicht auf schriftliche Begründung
+
+<sup>1</sup> Muss ein Entscheid nicht schriftlich begründet werden, reduziert sich die Gerichtsgebühr um höchstens die Hälfte.
+
+# 4. Verfahren vor Obergericht
+
+###### Art. 6 Berufungsverfahren
+
+<sup>1</sup> Im Berufungsverfahren beträgt die Gerichtsgebühr 1500 bis 20 000 Franken.
+
+<sup>2</sup> In besonders aufwendigen Verfahren kann die Gerichtsgebühr bis auf 100 000 Franken erhöht werden.
+
+<sup>3</sup> Ergeht der Entscheid des Berufungsgerichts in einzelrichterlicher Kompetenz, kann die Gerichtsgebühr herabgesetzt werden.
+
+###### Art. 7 Beschwerdeverfahren
+
+<sup>1</sup> Im Beschwerdeverfahren beträgt die Gerichtsgebühr 1000 bis 5000 Franken.
+
+<sup>2</sup> In besonders aufwendigen Verfahren kann die Gerichtsgebühr bis auf 25 000 Franken erhöht werden.
+
+<sup>3</sup> Ergeht der Entscheid der Beschwerdeinstanz in einzelrichterlicher Kompetenz, kann die Gerichtsgebühr herabgesetzt werden.
+
+###### Art. 8 Revisionsverfahren
+
+<sup>1</sup> Wird ein Revisionsgesuch im Vorprüfungsverfahren (Art. 412 Abs. 1 und Abs. 2 StPO[^7]) erledigt, beträgt die Gerichtsgebühr 500 bis 2000 Franken.
+
+<sup>2</sup> Für Revisionsentscheide gemäss Artikel 413 der Strafprozessordnung wird eine Gerichtsgebühr von 1000 bis 5000 Franken erhoben.
+
+<sup>3</sup> Fällt das Gericht selbst einen neuen Entscheid, gilt dafür der Gebührenrahmen für jenes Verfahren, in welchem der neue Entscheid gefällt wird.
+
+# 5. Gemeinsame Bestimmungen
+
+###### Art. 9 Verfahren betreffend unentgeltliche Rechtspflege
+
+<sup>1</sup> Für den Entscheid über ein Gesuch um unentgeltliche Rechtspflege werden nur Kosten erhoben, wenn das Verfahren bös- oder mutwillig angestrengt worden ist.
+
+<sup>2</sup> In diesem Fall beträgt die Gerichtsgebühr 200 bis 2000 Franken.
+
+###### Art. 10 Vorweggenommene Kostenentscheide
+
+<sup>1</sup> Soweit diese Verordnung keine andere Bestimmung enthält, wird für Entscheide mit vorweggenommener Festlegung der Kosten (Art. 421 Abs. 2 StPO[^8]) eine Gerichtsgebühr von 200 bis 5000 Franken erhoben.
+
+###### Art. 11 Verfahren mit besonders geringem Aufwand
+
+<sup>1</sup> In Verfahren mit besonders geringem Aufwand kann das Gericht eine reduzierte Gerichtsgebühr erheben oder auf die Erhebung einer Gerichtsgebühr verzichten.
+
+###### Art. 12 Erläuterung und Berichtigung
+
+<sup>1</sup> Für die Behandlung unbegründeter Erläuterungs- und Berichtigungsgesuche beträgt die Gerichtsgebühr 200 bis 2000 Franken.
+
+###### Art. 13 Erlass von Verfahrenskosten
+
+<sup>1</sup> Entscheidet das Gericht über ein Gesuch um Erlass von Verfahrenskosten, so werden nur Kosten erhoben, wenn das Verfahren bös- oder mutwillig angestrengt worden ist.
+
+<sup>2</sup> In diesem Fall beträgt die Gerichtsgebühr 200 bis 2000 Franken.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-14.12.2010
-01.12.2016
-01.12.2016
-01.12.2016
 
-4
-
-Inkrafttreten
-01.01.2011
-01.01.2017
-01.01.2017
-01.01.2017
-
-Element
-Erlass
-Titel 2.
-Art. 2 Abs. 1
-Art. 3 Abs. 1
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-
-AGS Fundstelle
-2016-033
-2016-033
-2016-033
-
-350.210
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 02.01.2025 | 01.01.2025 | Erlass | Erstfassung | 2025-002 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Titel 2.
-Art. 2 Abs. 1
-Art. 3 Abs. 1
 
-Beschluss
-14.12.2010
-01.12.2016
-01.12.2016
-01.12.2016
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 02.01.2025 | 01.01.2025 | Erstfassung | 2025-002 |
 
-Inkrafttreten
-01.01.2011
-01.01.2017
-01.01.2017
-01.01.2017
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-
-AGS Fundstelle
-2016-033
-2016-033
-2016-033
-
-5
+[^1]: BR 110.100
+[^2]: BR 350.100
+[^3]: BR 492.100
+[^4]: BR 370.120
+[^5]: SR 312.0
+[^6]: SR 312.0
+[^7]: SR 312.0
+[^8]: SR 312.0

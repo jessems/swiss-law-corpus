@@ -3,211 +3,141 @@ jurisdiction: "GR"
 number: "350.210"
 title: "Verordnung über die Gerichtsgebühren in Strafverfahren"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/245136/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263302/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9828"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-350.210
+Ordinanza concernente le tasse di giustizia in procedimenti penali (OTGPP)
 
-Ordinanza sugli emolumenti in cause penali (OECP)
-del 14 dicembre 2010 (stato 1 gennaio 2017)
+del 2 gennaio 2025 (stato 1 gennaio 2025)
 
-emanata dal Tribunale cantonale il 14 dicembre 2010
-visto l'art. 51a cpv. 3 della Costituzione cantonale1) nonché l'art. 37 cpv. 4 lett. b della legge d'applicazione del Codice di diritto processuale penale svizzero2)
+emanata dal Tribunale d'appello il 2 gennaio 2025
 
-1. Giudice dei provvedimenti coercitivi
-Art. 1
-Procedure dinanzi al giudice dei provvedimenti coercitivi
-1
-In procedure dinanzi al giudice dei provvedimenti coercitivi l'emolumento è compreso tra i 200 e i 2000 franchi.
+visti l'art. 51a cpv. 3 della Costituzione cantonale[^1] nonché l'art. 37 cpv. 4 lett. b della legge d'applicazione del Codice di diritto processuale penale svizzero[^2]
 
-2. Procedura dinanzi al tribunale regionale *
-Art. 2
-Procedura dibattimentale di primo grado
-1
-Per procedure dibattimentali di primo grado3) viene riscosso un emolumento compreso tra i 1000 e i 20 000 franchi. *
-Art. 3
+# 1. Spese procedurali
 
-Decisioni in merito a decreti d'accusa e nella procedura indipendente
-di confisca
-1
-Per decisioni in merito a decreti d'accusa ai sensi dell'articolo 356 capoverso 2
-CPP4) viene riscosso un emolumento compreso tra i 300 e i 5000 franchi. *
-2
-Gli stessi limiti dell'emolumento valgono per decisioni del tribunale nella procedura indipendente di confisca conformemente all'articolo 377 capoverso 4 CPP.
+###### Art. 1 In generale
 
-1)
-2)
-3)
-4)
+<sup>1</sup> Il ricorso ai servizi del tribunale viene indennizzato tramite una forfetaria in conformità alla presente ordinanza.
 
-CSC 110.100
-CSC 350.100
-Art. 328 segg. CPP, RS 312.0
-RS 312.0
+<sup>2</sup> Non sono parte della forfetaria le spese per la difesa d'ufficio e il gratuito patrocinio, per la traduzione e l'interpretariato, per l'assunzione di prove nonché per la partecipazione di altre autorità.
 
-* Tabelle con le modifiche in fondo all'atto normativo
+<sup>3</sup> L'obbligo di pagare le spese per traduzioni tra diverse lingue ufficiali di un tribunale si conforma alle disposizioni della legge sulle lingue del Cantone dei Grigioni[^3].
 
-1
+<sup>4</sup> Le forfetarie previste dalla presente ordinanza valgono per la procedura penale applicabile agli adulti. Nelle cause penali a carico di minorenni, i limiti della tassa validi per la procedura penale applicabile agli adulti vanno ridotti della metà.
 
-350.210
-Art. 4
-Procedura abbreviata
-1
-Nella procedura abbreviata5) l'emolumento è compreso tra i 1000 e i 5000 franchi.
-Art. 5
-Decisioni indipendenti successive, rifiuto di un nuovo giudizio
-1
-Per decisioni indipendenti successive6) il tribunale riscuote un emolumento compreso tra i 500 e i 2000 franchi.
-2
-Gli stessi limiti dell'emolumento valgono per decisioni che respingono un'istanza di
-nuovo giudizio7).
-Art. 6
-Rinuncia a una motivazione scritta
-1
-Se le parti rinunciano a una sentenza motivata per iscritto 8), l'emolumento viene ridotto di al massimo la metà.
+<sup>5</sup> Sono fatte salve regolamentazioni particolari delle spese previste dal diritto federale o dalla legislazione cantonale.
 
-3. Procedura di ricorso
-Art. 7
-Procedura d'appello
-1
-Nella procedura d'appello l'emolumento è compreso tra i 1500 e i 20 000 franchi.
-Art. 8
-Procedura di reclamo
-1
-Per decisioni in procedure di reclamo viene riscosso un emolumento compreso tra i
-1000 e i 5000 franchi.
-Art. 9
-Procedura di revisione
-1
-In caso di evasione di un'istanza di revisione nella procedura d'esame preliminare 9),
-l'emolumento è compreso tra i 500 e i 2000 franchi.
-2
-Per decisioni di revisione conformemente all'articolo 413 CPP il tribunale d'appello
-riscuote un emolumento compreso tra i 1000 e i 5000 franchi.
-3
-Se il tribunale d'appello emana esso stesso una nuova decisione, fanno stato i limiti
-dell'emolumento per la procedura in cui viene presa la nuova decisione.
-Art. 10
-Ritiro, evasione in casi non controversi
-1
-In caso di ritiro di un rimedio giuridico o di evasione dello stesso nella procedura
-conformemente all'articolo 18 capoverso 3 LOG10), l'emolumento può essere ridotto
-a discrezione del tribunale.
-5)
+<sup>6</sup> Per spese dopo la conclusione del procedimento vale l'articolo 12 dell'ordinanza sulle spese nelle procedure amministrative[^4].
 
-art. 358 segg. CPP, RS 312.0
-art. 363 segg. CPP, RS 312.0
-7)
-art. 368 segg. CPP, RS 312.0
-8)
-cfr. art. 82 CPP, RS 312.0
-9)
-art. 412 cpv. 1 e 2 CPP, RS 312.0
-10)
-CSC 173.000
-6)
+# 2. Procedura dinanzi al giudice dei provvedimenti coercitivi
 
-2
+###### Art. 2 Procedura dinanzi al giudice dei provvedimenti coercitivi
 
-350.210
-4. Procedimento penale minorile
-Art. 11
-Procedimento penale contro minori
-1
-Nei procedimenti penali conformemente alla legge federale di diritto processuale
-penale minorile11), i limiti dell'emolumento validi per il procedimento penale per gli
-adulti vanno ridotti della metà.
+<sup>1</sup> In procedimenti dinanzi al giudice dei provvedimenti coercitivi la tassa è compresa tra 200 e 2000 franchi.
 
-5. Disposizioni comuni
-Art. 12
-Decisioni incidentali
-1
-Se il tribunale emana o verifica una decisione incidentale, viene riscosso un emolumento proporzionalmente inferiore che va commisurato all'onere per il giudizio.
-Art. 13
-Procedure particolarmente onerose
-1
-In procedure che causano spese particolarmente elevate il limite degli emolumenti
-sale fino a 100 000 franchi.
+<sup>2</sup> In procedimenti particolarmente onerosi la tassa di giustizia può essere aumentata fino a 10 000 franchi.
 
-6. Disposizione finale
-Art. 14
-Entrata in vigore
-1
-La presente ordinanza entra in vigore il 1° gennaio 2011.
+# 3. Procedure dinanzi al tribunale regionale
 
-11)
+###### Art. 3 Procedura di prima istanza
 
-RS 312.1
+<sup>1</sup> Se il tribunale regionale decide nel merito dell'accusa, la tassa di giustizia ammonta:
 
-3
+- a) dinanzi al giudice unico a 200 fino a 10 000 franchi;
+- b) dinanzi ai tribunali collegiali a 500 fino a 20 000 franchi.
 
-350.210
+<sup>2</sup> In procedimenti particolarmente onerosi, la tassa di giustizia conformemente al capoverso 1 lettera a può essere aumentata fino a 50 000 franchi, quella conformemente al capoverso 1 lettera b fino a 100 000 franchi.
+
+<sup>3</sup> Se il procedimento viene evaso senza esame materiale dell'accusa, la tassa di giustizia può essere ridotta fino alla metà delle aliquote.
+
+<sup>4</sup> Se in merito a una causa civile si decide soltanto in seguito al giudizio sulla colpevolezza e sugli aspetti penali (art. 126 cpv. 4 CPP[^5]), la tassa di giustizia si calcola secondo il capoverso 1.
+
+###### Art. 4 Procedure speciali
+
+<sup>1</sup> La tassa di giustizia è compresa tra 200 e 5000 franchi:
+
+- a) nella procedura abbreviata (art. 358 – art. 362 CPP[^6]);
+- b) in caso di decisioni giudiziarie indipendenti successive (art. 363 – art. 365 CPP);
+- c) in caso venga ordinata una cauzione preventiva in una procedura indipendente (art. 372 – art. 373 CPP);
+- d) in caso di procedura indipendente di confisca (art. 376 – art. 378 CPP).
+
+###### Art. 5 Rinuncia a una motivazione scritta
+
+<sup>1</sup> Se una decisione non deve essere motivata per iscritto, la tassa di giustizia si riduce al massimo della metà.
+
+# 4. Procedure dinanzi al Tribunale d'appello
+
+###### Art. 6 Procedura d'appello
+
+<sup>1</sup> Nella procedura d'appello la tassa di giustizia è compresa tra 1500 e 20 000 franchi.
+
+<sup>2</sup> In procedimenti particolarmente onerosi la tassa di giustizia può essere aumentata fino a 100 000 franchi.
+
+<sup>3</sup> Se la decisione del tribunale d'appello viene presa con competenza di giudice unico, la tassa di giustizia può essere ridotta.
+
+###### Art. 7 Procedura di reclamo
+
+<sup>1</sup> Nella procedura di reclamo la tassa di giustizia è compresa tra 1000 e 5000 franchi.
+
+<sup>2</sup> In procedimenti particolarmente onerosi la tassa di giustizia può essere aumentata fino a 25 000 franchi.
+
+<sup>3</sup> Se la decisione della giurisdizione di reclamo viene presa con competenza di giudice unico, la tassa di giustizia può essere ridotta.
+
+###### Art. 8 Procedura di revisione
+
+<sup>1</sup> Se una domanda di revisione viene evasa nella procedura di esame preliminare (art. 412 cpv. 1 e cpv. 2 CPP[^7]), la tassa di giustizia è compresa tra 500 e 2000 franchi.
+
+<sup>2</sup> Per decisioni di revisione conformemente all'articolo 413 del Codice di procedura penale viene riscossa una tassa di giustizia compresa tra 1000 e 5000 franchi.
+
+<sup>3</sup> Se il tribunale emana esso stesso una nuova decisione, fanno stato i limiti delle tasse applicabili a quel procedimento nel quale viene presa la nuova decisione.
+
+# 5. Disposizioni comuni
+
+###### Art. 9 Procedura concernente il gratuito patrocinio
+
+<sup>1</sup> Per la decisione concernente una domanda di gratuito patrocinio vengono riscosse spese soltanto se il procedimento è stato intentato in malafede o in modo temerario.
+
+<sup>2</sup> In questo caso la tassa di giustizia è compresa tra 200 e 2000 franchi.
+
+###### Art. 10 Decisioni anticipate sulle spese
+
+<sup>1</sup> Nella misura in cui la presente ordinanza non contenga alcuna altra disposizione, per decisioni in cui le spese sono determinate previamente (art. 421 cpv. 2 CPP[^8]) viene riscossa una tassa di giustizia compresa tra 200 e 5000 franchi.
+
+###### Art. 11 Procedura con onere particolarmente esiguo
+
+<sup>1</sup> In procedimenti che provocano un onere particolarmente esiguo il tribunale può riscuotere una tassa ridotta o rinunciare alla riscossione di una tassa di giustizia.
+
+###### Art. 12 Interpretazione e rettifica
+
+<sup>1</sup> Per la trattazione di domande d'interpretazione e di rettifica infondate la tassa di giustizia è compresa tra 200 e 2000 franchi.
+
+###### Art. 13 Condono delle spese procedurali
+
+<sup>1</sup> Se il tribunale decide in merito a una domanda di condono delle spese procedurali vengono riscosse spese soltanto se il procedimento è stato intentato in malafede o in modo temerario.
+
+<sup>2</sup> In questo caso la tassa di giustizia è compresa tra 200 e 2000 franchi.
 
 Tabella modifiche - Secondo decisione
-Decisione
-14.12.2010
-01.12.2016
-01.12.2016
-01.12.2016
 
-4
-
-Entrata in vigore
-01.01.2011
-01.01.2017
-01.01.2017
-01.01.2017
-
-Elemento
-atto normativo
-Titolo 2.
-Art. 2 cpv. 1
-Art. 3 cpv. 1
-
-Cambiamento
-prima versione
-modifica
-modifica
-modifica
-
-Rimando AGS
-2016-033
-2016-033
-2016-033
-
-350.210
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 02.01.2025 | 01.01.2025 | atto normativo | prima versione | 2025-002 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
-Titolo 2.
-Art. 2 cpv. 1
-Art. 3 cpv. 1
 
-Decisione
-14.12.2010
-01.12.2016
-01.12.2016
-01.12.2016
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 02.01.2025 | 01.01.2025 | prima versione | 2025-002 |
 
-Entrata in vigore
-01.01.2011
-01.01.2017
-01.01.2017
-01.01.2017
-
-Cambiamento
-prima versione
-modifica
-modifica
-modifica
-
-Rimando AGS
-2016-033
-2016-033
-2016-033
-
-5
+[^1]: CSC 110.100
+[^2]: CSC 350.100
+[^3]: CSC 492.100
+[^4]: CSC 370.120
+[^5]: RS 312.0
+[^6]: RS 312.0
+[^7]: RS 312.0
+[^8]: RS 312.0

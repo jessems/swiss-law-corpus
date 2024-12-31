@@ -3,220 +3,141 @@ jurisdiction: "GR"
 number: "350.210"
 title: "Verordnung über die Gerichtsgebühren in Strafverfahren"
 lang: "rm"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/245136/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263302/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9828"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-350.210
+Ordinaziun davart las taxas da dretgira en proceduras penalas (OTDPP)
 
-Ordinaziun davart las taxas da dretgira en proceduras
-penalas (OTDPP)
-dals 14-12-2010 (versiun dals 01-01-2017)
+dals 02-01-2025 (versiun dals 01-01-2025)
 
-sa basond sin l'art. 51a al. 3 da la constituziun chantunala 1) sco er sin l'art. 37 al. 4 lit.
-b da la lescha introductiva tar il cudesch da procedura penala svizzer2)
-relaschada da la dretgira chantunala ils 14 da december 2010
+Sa basond sin l'art. 51a al. 3 da la Constituziun chantunala[^1] sco er sin l'art. 37 al. 4 lit. b da la Lescha introductiva tar il Cudesch da procedura penala svizzer[^2]
 
-1. Dretgira da mesiras repressivas
-Art. 1
-Proceduras davant la dretgira da mesiras repressivas
-1
-En proceduras davant la dretgira da mesiras repressivas importa la taxa da dretgira
-200 fin 2000 francs.
+relaschada da la Dretgira superiura ils 2 da schaner 2025
 
-2. Proceduras davant la dretgira regiunala *
-Art. 2
-Proceduras principalas da l'emprima instanza
-1
-Per proceduras principalas da l'emprima instanza3) vegn incassada ina taxa da
-dretgira da 1000 fin 20 000 francs. *
-Art. 3
+# 1. Custs da procedura
 
-Decisiuns davart mandats penals ed en la procedura da confiscaziun
-independenta
-1
-Per decisiuns davart mandats penals en il senn da l'artitgel 356 alinea 2 CPP4) vegn
-incassada ina taxa da 300 fin 5000 francs. *
-2
-Il medem rom da taxas vala per decisiuns da la dretgira en proceduras da
-confiscaziun independentas tenor l'artitgel 377 alinea 4 CPP.
-1)
-2)
-3)
-4)
+###### Art. 1 Chaussas generalas
 
-DG 110.100
-DG 350.100
-art. 328 ss. CPP, CS 312.0
-CS 312.0
+<sup>1</sup> Il diever da la dretgira vegn indemnisà cun ina pauschala tenor questa ordinaziun.
 
-* tabellas da las modificaziuns a la fin dal relasch
+<sup>2</sup> Betg cuntegnids en la pauschala n'èn ils custs per la defensiun uffiziala e per l'assistenza giuridica gratuita, per translaziuns, per l'administraziun da las cumprovas e per la cooperaziun d'autras autoritads.
 
-1
+<sup>3</sup> L'obligaziun da surpigliar ils custs per translaziuns tranter pliras linguas uffizialas d'ina dretgira sa drizza tenor las disposiziuns da la Lescha da linguas dal chantun Grischun[^3].
 
-350.210
-Art. 4
-Proceduras scursanidas
-1
-En proceduras scursanidas5) importa la taxa da dretgira 1000 fin 5000 francs.
-Art. 5
-Decisiuns posteriuras independentas, refusa d'in nov giudicament
-1
-Per decisiuns posteriuras independentas6) incassescha la dretgira ina taxa da 500 fin
-2000 francs.
-2
-Il medem rom da taxas vala per decisiuns che refusan la dumonda d'in nov
-giudicament7).
-Art. 6
-Renunzia ad ina motivaziun en scrit
-1
-Sche las partidas renunzian ad ina sentenzia motivada en scrit 8) vegn la taxa da
-dretgira reducida per maximalmain la mesadad.
+<sup>4</sup> Las pauschalas tenor questa ordinaziun valan per la procedura penala da persunas creschidas. En chaussas penalas da giuvenils sto il rom da taxas che vala per la procedura penala da persunas creschidas vegnir reducì per la mesadad.
 
-3. Proceduras da meds legals
-Art. 7
-Proceduras d'appellaziun
-1
-En proceduras d'appellaziun importa la taxa da dretgira 1500 fin 20 000 francs.
-Art. 8
-Proceduras da recurs
-1
-Per decisiuns en proceduras da recurs vegn incassada ina taxa da dretgira da 1000
-fin 5000 francs.
-Art. 9
-Proceduras da revisiun
-1
-Sch'ina dumonda da revisiun vegn liquidada en la procedura d'examinaziun
-preliminara9), importa la taxa da dretgira 500 fin 2000 francs.
-2
-Per decisiuns da revisiun tenor l'artitgel 413 CPP 10) incassescha la dretgira
-d'appellaziun ina taxa da 1000 fin 5000 francs.
-3
-Sche la dretgira d'appellaziun prenda sezza ina nova decisiun, vala per tala il rom
-da taxas per quella procedura, en la quala la nova decisiun vegn prendida.
-Art. 10
-Retratga, liquidaziun en cas clers
-1
-Sch'in med legal vegn retratg u liquidà en la procedura tenor l'artitgel 18 alinea 3
-LOG11), po la taxa da dretgira vegnir reducida tenor l'appreziar da la dretgira.
-5)
+<sup>5</sup> Resalvadas restan regulaziuns spezialas dals custs tenor il dretg federal u tenor la legislaziun chantunala.
 
-art. 358 ss. CPP, CS 312.0
-art. 363 ss. CPP, CS 312.0
-7)
-art. 368 ss. CPP, CS 312.0
-8)
-cf. art. 82 CPP, CS 312.0
-9)
-art. 412 al. 1 e 2 CPP, CS 312.0
-10)
-CS 312.0
-11)
-DG 173.000
-6)
+<sup>6</sup> Per custs che resultan suenter la terminaziun da la procedura vala l'artitgel 12 da l'Ordinaziun davart ils custs en proceduras administrativas[^4].
 
-2
+# 2. Proceduras davant la Dretgira da mesiras repressivas
 
-350.210
-4. Proceduras penalas per giuvenils
-Art. 11
-Proceduras penalas cunter giuvenils
-1
-En proceduras penalas tenor la procedura penala per giuvenils 12) sto il rom da taxas
-che vala per la procedura penala per persunas creschidas vegnir reducì per la
-mesadad.
+###### Art. 2 Proceduras davant la Dretgira da mesiras repressivas
 
-5. Disposiziuns cuminaivlas
-Art. 12
-Decisiuns intermediaras
-1
-Sche la dretgira relascha u examinescha decisiuns intermediaras, vegn incassada
-ina taxa da dretgira ch'è correspundentamain pli pitschna e che vegn calculada tenor
-ils custs impundids per il giudicament.
-Art. 13
-Proceduras cun custs spezialmain gronds
-1
-En proceduras che chaschunan custs spezialmain gronds s'augmenta il rom da taxas
-fin a 100 000 francs.
+<sup>1</sup> En proceduras davant la Dretgira da mesiras repressivas importa la taxa da dretgira 200 fin 2000 francs.
 
-6. Disposiziun finala
-Art. 14
-Entrada en vigur
-1
-Questa ordinaziun entra en vigur il 1. da schaner 2011.
+<sup>2</sup> En proceduras che chaschunan fitg blera lavur po la taxa da dretgira vegnir auzada fin a 10 000 francs.
 
-12)
+# 3. Proceduras davant la dretgira regiunala
 
-CS 312.1
+###### Art. 3 Procedura d'emprima instanza
 
-3
+<sup>1</sup> Sche la dretgira regiunala decida materialmain davart il plant, importa la taxa da dretgira:
 
-350.210
+- a) 200 fin 10 000 francs davant las dretgiras singulas;
+- b) 500 fin 20 000 francs davant las dretgiras colleghialas.
+
+<sup>2</sup> En proceduras che chaschunan fitg blera lavur po la taxa da dretgira tenor l'alinea 1 litera a vegnir auzada fin a 50 000 francs, la taxa tenor l'alinea 1 litera b fin a 100 000 francs.
+
+<sup>3</sup> Sche la procedura vegn liquidada senza controllar materialmain il plant, po la taxa da dretgira vegnir reducida per maximalmain la mesadad da las tariffas.
+
+<sup>4</sup> Sch'i vegn decidì davart il plant civil pir suenter il giudicament da la culpaivladad e da l'aspect penal (art. 126 al. 4 CPP[^5]), vegn la taxa da dretgira calculada tenor l'alinea 1.
+
+###### Art. 4 Proceduras spezialas
+
+<sup>1</sup> La taxa da dretgira importa 200 fin 5000 francs:
+
+- a) en ina procedura scursanida (art. 358 fin art. 362 CPP[^6]);
+- b) en cas da decisiuns posteriuras independentas (art. 363 fin art. 365 CPP);
+- c) en cas d'ina ordinaziun d'ina cauziun preventiva en ina procedura independenta (art. 372 fin art. 373 CPP);
+- d) en cas da proceduras da confiscaziun independentas (art. 376 fin art. 378 CPP).
+
+###### Art. 5 Renunzia ad ina motivaziun en scrit
+
+<sup>1</sup> Sch'ina decisiun na sto betg vegnir motivada en scrit, sa reducescha la taxa da dretgira per maximalmain la mesadad.
+
+# 4. Proceduras davant la Dretgira superiura
+
+###### Art. 6 Procedura d'appellaziun
+
+<sup>1</sup> En ina procedura d'appellaziun importa la taxa da dretgira 1500 fin 20 000 francs.
+
+<sup>2</sup> En proceduras che chaschunan fitg blera lavur po la taxa da dretgira vegnir auzada fin a 100 000 francs.
+
+<sup>3</sup> Sche la dretgira d'appellaziun decida en cumpetenza da derschadra singula u da derschader singul, po la taxa da dretgira vegnir reducida.
+
+###### Art. 7 Procedura da recurs
+
+<sup>1</sup> En ina procedura da recurs importa la taxa da dretgira 1000 fin 5000 francs.
+
+<sup>2</sup> En proceduras che chaschunan fitg blera lavur po la taxa da dretgira vegnir auzada fin a 25 000 francs.
+
+<sup>3</sup> Sche l'instanza da recurs decida en cumpetenza da derschadra singula u da derschader singul, po la taxa da dretgira vegnir reducida.
+
+###### Art. 8 Procedura da revisiun
+
+<sup>1</sup> Sch'ina dumonda da revisiun vegn liquidada en ina procedura d'examinaziun preliminara (art. 412 al. 1 ed al. 2 CPP[^7]), importa la taxa da dretgira 500 fin 2000 francs.
+
+<sup>2</sup> Per decisiuns da revisiun tenor l'artitgel 413 dal Cudesch da procedura penala vegn incassada ina taxa da dretgira da 1000 fin 5000 francs.
+
+<sup>3</sup> Sche la dretgira prenda sezza ina nova decisiun, vala per tala il rom da taxas da quella procedura, en la quala la nova decisiun vegn prendida.
+
+# 5. Disposiziuns cuminaivlas
+
+###### Art. 9 Procedura pertutgant la giurisdicziun gratuita
+
+<sup>1</sup> Per decider davart ina dumonda pertutgant la giurisdicziun gratuita vegnan custs incassads mo, sche la procedura è vegnida instradada en mala fai u da levsenn.
+
+<sup>2</sup> En quest cas importa la taxa da dretgira 200 fin 2000 francs.
+
+###### Art. 10 Decisiuns anticipadas davart ils custs
+
+<sup>1</sup> Uschenavant che questa ordinaziun na cuntegna naginas autras disposiziuns, vegn incassada ina taxa da dretgira da 200 fin 5000 francs per decisiuns cun ina fixaziun anticipada dals custs (art. 421 al. 2 CPP[^8]).
+
+###### Art. 11 Proceduras che chaschunan fitg pauca lavur
+
+<sup>1</sup> En proceduras che chaschunan fitg pauca lavur po la dretgira incassar ina taxa da dretgira reducida u desister d'incassar ina taxa da dretgira.
+
+###### Art. 12 Explicaziun e rectificaziun
+
+<sup>1</sup> La taxa da dretgira per tractar dumondas d'explicaziun e da rectificaziun betg motivadas importa 200 fin 2000 francs.
+
+###### Art. 13 Relasch da custs da procedura
+
+<sup>1</sup> Sche la dretgira decida davart ina dumonda pertutgant il relasch da custs da procedura, vegnan custs incassads mo, sche la procedura è vegnida instradada en mala fai u da levsenn.
+
+<sup>2</sup> En quest cas importa la taxa da dretgira 200 fin 2000 francs.
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-14-12-2010
-01-12-2016
-01-12-2016
-01-12-2016
 
-4
-
-Entrada en vigur
-01-01-2011
-01-01-2017
-01-01-2017
-01-01-2017
-
-Element
-relasch
-Titel 2.
-Art. 2 al. 1
-Art. 3 al. 1
-
-Modificaziun
-emprima versiun
-midada
-midada
-midada
-
-Publicaziun en la CUL
-2016-033
-2016-033
-2016-033
-
-350.210
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 02-01-2025 | 01-01-2025 | relasch | emprima versiun | 2025-002 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-Titel 2.
-Art. 2 al. 1
-Art. 3 al. 1
 
-Conclus
-14-12-2010
-01-12-2016
-01-12-2016
-01-12-2016
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 02-01-2025 | 01-01-2025 | emprima versiun | 2025-002 |
 
-Entrada en vigur
-01-01-2011
-01-01-2017
-01-01-2017
-01-01-2017
-
-Modificaziun
-emprima versiun
-midada
-midada
-midada
-
-Publicaziun en la CUL
-2016-033
-2016-033
-2016-033
-
-5
+[^1]: DG 110.100
+[^2]: DG 350.100
+[^3]: DG 492.100
+[^4]: DG 370.120
+[^5]: CS 312.0
+[^6]: CS 312.0
+[^7]: CS 312.0
+[^8]: CS 312.0
