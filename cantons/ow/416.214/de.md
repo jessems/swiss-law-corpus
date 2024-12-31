@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "416.214"
 title: "Ausführungsbestimmungen über die Aufnahme in Berufsmaturitätsschulen"
 lang: "de"
-version: "2024-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/416.214/versions/1838/show_as_json"
+version: "2025-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/416.214/versions/1890/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34472"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Aufnahme in Berufsmaturitätsschulen
 
-vom 05.12.2023 (Stand 01.01.2024)
+vom 05.12.2023 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -55,7 +55,7 @@ beschliesst:
 
 <sup>4</sup> Der Prüfungsstoff richtet sich nach dem Inhalt des Lehrplans der öffentlichen Orientierungsschule bis zur Aufnahmeprüfung. Die Prüfung umfasst die Fächer Mathematik, Deutsch, Französisch und Englisch.
 
-<sup>5</sup> Die Aufnahmeprüfung ist bestanden, wenn der Notendurchschnitt der beiden Bereiche Mathematik und Sprachen (Deutsch, Französisch, Englisch) mindestens 4.0 beträgt.
+<sup>5</sup> Die Aufnahmeprüfung ist bestanden, wenn der Notendurchschnitt der beiden Bereiche Mathematik und Sprachen (Deutsch, Französisch, Englisch) mindestens 4.0 beträgt. In der Ausrichtung „Technik, Architektur, Life Sciences“ muss zusätzlich die Note in Mathematik mindestens 4.0 betragen. \*
 
 ###### Art. 7 Entscheid
 
@@ -73,6 +73,10 @@ Ursprüngliche Fundstelle: OGS 2023, 40
 
 Ursprüngliches Inkrafttreten: 1. Januar 2024
 
+geändert durch:
+
+- den Nachtrag vom 23. September 2024, in Kraft seit 1. Januar 2024 (OGS 2024, 22)
+
 OGS 2023, 40
 
 # Änderungstabelle - Nach Beschluss
@@ -80,12 +84,14 @@ OGS 2023, 40
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 05.12.2023 | 01.01.2024 | Erlass | Erstfassung | OGS 2023, 40 |
+| 23.09.2024 | 01.01.2025 | Art. 6 Abs. 5 | geändert | OGS 2024, 22 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.12.2023 | 01.01.2024 | Erstfassung | OGS 2023, 40 |
+| Art. 6 Abs. 5 | 23.09.2024 | 01.01.2025 | geändert | OGS 2024, 22 |
 
 [^1]: SR 412.10
 [^2]: SR 412.103.1
