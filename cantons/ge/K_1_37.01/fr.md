@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 37.01"
 title: "Règlement d'exécution de la convention intercantonale relative aux institutions sociales"
 lang: "fr"
-version: "2021-06-30"
-source: "https://www.lexfind.ch/tolv/247159/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249943/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31780"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 1 37.01: Règlement d'exécution de la convention intercantonale relative
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 30 juin 2021
+Dernières modifications au 1er janvier 2025
 
 Règlement d'exécution de la
 convention intercantonale
@@ -45,8 +45,8 @@ Organisation interne
 1 En tant qu'office de liaison, l’office de l’action, de l’insertion et de l’intégration sociales (6) exerce les
 compétences prévues par l'article 11 de la convention.
 2 Certaines tâches relevant des domaines A et D au sens de l'article 2, alinéa 1, de la convention, sont toutefois
-déléguées au service d'autorisation et de surveillance des lieux de placement de l'office de l'enfance et de la
-jeunesse(3) du département de l'instruction publique, de la formation et de la jeunesse(5).
+déléguées au service d'autorisation et de surveillance des lieux de placement de l'office cantonal de l'enfance
+et de la jeunesse du département de l'instruction publique, de la formation et de la jeunesse.(9)
 3 L’office de l’action, de l’insertion et de l’intégration sociales (6) et le service d'autorisation et de surveillance des
 lieux de placement(3) définissent à cette fin leurs modalités de collaboration.
 Art. 3
@@ -86,7 +86,7 @@ Art. 5
 Représentation
 1 Les relations de l'Etat de Genève avec la conférence de la convention et avec la conférence suisse des
 directeurs des affaires sociales sont du ressort du département de la cohésion sociale (5).
-2 Le service d'autorisation et de surveillance des lieux de placement (3) et l’office de l’action, de l’insertion et de
+2 Le service d'autorisation et de surveillance des lieux de placement(3) et l’office de l’action, de l’insertion et de
 l’intégration sociales(6) participent conjointement à la conférence régionale des offices de liaison.
 
 Chapitre II
@@ -98,7 +98,7 @@ Procédure
 1 Les institutions qui souhaitent être soumises à la convention adressent leur demande à l'autorité cantonale
 compétente, soit :
 a) au département de la cohésion sociale(5) pour les domaines B et C;
-b) au département de l’instruction publique, de la formation et de la jeunesse(5) pour les domaines A et D.
+b) au département de l’instruction publique, de la formation et de la jeunesse (5) pour les domaines A et D.
 2 En l'absence d'une demande, les 2 départements peuvent, en leur qualité d'autorité de surveillance des
 institutions du domaine concerné ou selon la planification de leurs besoins, décider de soumettre une institution
 à la convention.
@@ -116,8 +116,8 @@ Art. 8
 Conditions spécifiques au domaine A – institutions résidentielles pour enfants et
 adolescents
 1 Les institutions pour mineurs placés sur indication des services officiels compétents doivent être au bénéfice
-d'une autorisation délivrée par l'office de l’enfance et de la jeunesse (3) en vertu de la loi sur l'accueil et le
-placement d'enfants hors du foyer familial, du 27 janvier 1989.
+d'une autorisation délivrée par l'office cantonal de l’enfance et de la jeunesse en vertu de la loi sur l'accueil et
+le placement d'enfants hors du foyer familial, du 27 janvier 1989.(9)
 2 Elles doivent, en outre, se conformer aux conditions de reconnaissance et de surveillance ainsi qu'aux critères
 de qualité et de financement fixés par la loi sur l’enfance et la jeunesse, du 1 er mars 2018, et par le règlement
 d'application de la loi sur l’enfance et la jeunesse, du 9 juin 2021.(7)
@@ -136,15 +136,15 @@ par analogie avec les institutions du domaine B, soumises aux dispositions des c
 IX de la loi sur l’intégration des personnes handicapées, du 16 mai 2003.
 2 Les institutions du domaine C appliquent en outre le système qualité « QuaThéDA » (Qualité Thérapie Drogue
 Alcool) de l'Office fédéral de la santé publique.
-Art. 11(8)
+Art. 11(9)
 
 Conditions spécifiques au domaine D – institutions de formation scolaire spéciale en
 externat
 Source SILGENEVE PUBLIC, 2
 
 rsGE K 1 37.01: Règlement d'exécution de la convention intercantonale relative aux institutions ...
-Les institutions fournissant des prestations de formation scolaire en externat sont autorisées par l'office de
-l’enfance et de la jeunesse en vertu du règlement sur la pédagogie spécialisée, du 23 juin 2021.
+Les institutions fournissant des prestations de formation scolaire en externat sont autorisées par l'office cantonal
+de l’enfance et de la jeunesse en vertu du règlement sur la pédagogie spécialisée, du 23 juin 2021.
 Art. 12
 Contrôle et sanction
 1 Le département de la cohésion sociale (5) et le département de l’instruction publique, de la formation et de la
@@ -157,7 +157,7 @@ de la conférence suisse des directeurs des affaires sociales.
 soumises à la convention.
 Art. 13
 Liste des institutions soumises à la convention
-1 Le service d'autorisation et de surveillance des lieux de placement(3) et l’office de l’action, de l’insertion et de
+1 Le service d'autorisation et de surveillance des lieux de placement (3) et l’office de l’action, de l’insertion et de
 l’intégration sociales(6) tiennent à jour, chacun dans son domaine de compétence, la liste des institutions
 soumises à la convention.
 2 Conformément à l'article 32 de la convention, la liste des institutions est classée en fonction des domaines (A,
@@ -247,6 +247,7 @@ de placement » : 2/2, 2/3, 3/3, 4/3, 4/4,
 2/1, 2/3, 5/2, 13/1)
 7. n.t. : 8/2
 8. n.t. : 11
+9. n.t. : 2/2, 8/1, 11
 
 15.05.2014
 
@@ -262,8 +263,10 @@ de placement » : 2/2, 2/3, 3/3, 4/3, 4/4,
 
 09.06.2021
 23.06.2021
+18.12.2024
 
 16.06.2021
 30.06.2021
+01.01.2025
 
 Source SILGENEVE PUBLIC, 4
