@@ -4,8 +4,8 @@ sr: "0.741.319.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/26"
 title: "Notenaustausch vom 3. November 2003 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die Schadendeckung bei Strassenverkehrsunfällen"
 lang: "de"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/26/20191001/de/xml/fedlex-data-admin-ch-eli-cc-2004-26-20191001-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/26/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2004-26-20250101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ zwischen der Schweizerischen Eidgenossenschaft <br>und dem Fürstentum Liechtens
 
 In Kraft getreten am 3. November 2003
 
-(Stand am 1. Oktober 2019)
+(Stand am 1. Januar 2025)
 
 Originaltext
 
@@ -42,15 +42,25 @@ Aufgrund des Bestrebens der Schweiz und des Fürstentums Liechtenstein, für die
 
 <sup>2</sup> Die im Fürstentum Liechtenstein zum Betrieb der Motorfahrzeug-Haftpflichtversicherung zugelassenen Versicherungsunternehmen treten dem NVB und dem NGF als gleichberechtigte Mitglieder bei.
 
-<sup>3</sup> Das NVB und der NGF führen für liechtensteinische Fälle keine eigene Rechnung.
+<sup>3</sup> Das NVB und der NGF führen für liechtensteinische und schweizerische Fälle keine getrennten Rechnungen. Davon ausgenommen sind jene Beträge, welche zur Äufnung von Rückstellungen zur Deckung von Insolvenzen oder Liquidationen von Versicherungsunternehmen, die zum Betrieb der Motorfahrzeug-Haftpflichtversicherung zugelassen sind, herangezogen werden. Diese werden nach dem Verteilschlüssel gemäss Absatz 5 dem Fürstentum Liechtenstein, beziehungsweise der Schweiz zugerechnet.[^2]
 
-<sup>4</sup> Soweit Personen mit Wohnsitz im Fürstentum Liechtenstein ein direktes Forderungsrecht gegenüber dem NVB und dem NGF haben, sind für Klagen dieser Personen gegen das NVB oder den NGF neben dem Gericht am Unfallort auch die Gerichte am liechtensteinischen Wohnsitz der klagenden Partei sowie am Sitz oder am Ort einer Zweigniederlassung des NVB oder des NGF zuständig.
+<sup>4</sup> Reichen die vom NGF nach geltendem Beitragserhebungsmechanismus erhobenen und für das Fürstentum Liechtenstein zurückgestellten Mittel nicht aus, um die gegen den NGF im Rahmen von Artikel 72 des liechtensteinischen Strassenverkehrsgesetzes vom 30. Juni 1978 (SVG; LR *741.01*/LGBl. 1978 Nr. 18) erhobenen Ansprüche zu finanzieren, kommt das Fürstentum Liechtenstein zeitnah und bedarfsgerecht für den Fehlbetrag auf. Dies gilt ausschliesslich für Ansprüche gegenüber dem NGF, die aus einer Insolvenz oder einer Liquidation eines im Fürstentum Liechtenstein zum Betrieb der Motorfahrzeug-Haftpflichtversicherung zugelassenen Versicherungsunternehmens entstehen. Die Einzelheiten werden in einer Vereinbarung zwischen der Regierung des Fürstentums Liechtenstein und dem NGF geregelt. Der Abschluss dieser Vereinbarung durch den NGF muss von dessen Aufsichtsbehörden in der Schweiz genehmigt werden.[^3]
 
-<sup>5</sup> Änderungen der Statuten des NVB und des NGF bedürfen der Genehmigung des schweizerischen Bundesamtes für Strassen und der Regierung des Fürstentums Liechtenstein.
+<sup>5</sup> Zur Äufnung von Rückstellungen für allfällige Insolvenzen oder Liquidationen von im Fürstentum Liechtenstein zum Betrieb der Motorfahrzeug-Haftpflichtversicherung zugelassenen Versicherungsunternehmen kommt ein Verteilschlüssel zur Anwendung, der dem Verhältnis der zugelassenen Motorfahrzeuge in beiden Staaten entspricht. Die Einzelheiten werden in einer Vereinbarung zwischen der Regierung des Fürstentums Liechtenstein und dem NGF geregelt. Der Abschluss dieser Vereinbarung durch den NGF muss von dessen Aufsichtsbehörden in der Schweiz genehmigt werden.[^4]
 
-<sup>6</sup> Streitigkeiten zwischen dem NVB und dem NGF oder zwischen diesen und ihren Mitgliedern entscheiden die nach schweizerischem Recht dafür zuständigen Behörden. Sind im Fürstentum Liechtenstein zugelassene Versicherungsunternehmen mit Sitz in einem Vertragsstaat des Europäischen Wirtschaftsraumes (EWR) betroffen, so hört die verfügende schweizerische Behörde vorgängig die liechtensteinische Finanzmarktaufsicht an.[^2]
+<sup>6</sup>
 
-<sup>7</sup> Vom NVB und vom NGF abgeschlossene Abkommen mit anderen Institutionen, die im Bereich der Deckung der Haftung von Schäden, die durch ausländische, unbekannte oder nichtversicherte Fahrzeuge verursacht worden sind, oder im Bereich des Verkehrsopferschutzes tätig sind, gelten auch für das Fürstentum Liechtenstein. Die Ermächtigung an das NVB und den NGF zum Abschluss solcher Abkommen schliesst die Ermächtigung seitens des Fürstentums Liechtenstein ein.
+Soweit Personen mit Wohnsitz im Fürstentum Liechtenstein ein direktes Forderungsrecht gegenüber dem NVB und dem NGF haben, sind für Klagen dieser Personen gegen das NVB oder den NGF zuständig:
+
+- a. das Gericht am Unfallort;
+- b. die Gerichte am liechtensteinischen Wohnsitz der klagenden Partei;
+- c. die Gerichte am Sitz oder am Ort einer Zweigniederlassung des NVB beziehungsweise des NGF.[^5]
+
+<sup>7</sup> Änderungen der Statuten des NVB und des NGF bedürfen der Genehmigung des schweizerischen Bundesamtes für Strassen und der Regierung des Fürstentums Liechtenstein.[^6]
+
+<sup>8</sup> Streitigkeiten zwischen dem NVB und dem NGF oder zwischen diesen und ihren Mitgliedern entscheiden die nach schweizerischem Recht dafür zuständigen Behörden. Sind im Fürstentum Liechtenstein zugelassene Versicherungsunternehmen mit Sitz in einem Vertragsstaat des Europäischen Wirtschaftsraumes betroffen, so hört die zuständige schweizerische Behörde vorgängig die liechtensteinische Finanzmarktaufsicht an.[^7]
+
+<sup>9</sup> Vom NVB und vom NGF abgeschlossene Abkommen mit anderen Institutionen, die im Bereich der Deckung der Haftung von Schäden, die durch ausländische, unbekannte oder nichtversicherte Fahrzeuge verursacht worden sind, oder im Bereich des Verkehrsopferschutzes tätig sind, gelten auch für das Fürstentum Liechtenstein. Die Ermächtigung an das NVB und den NGF zum Abschluss solcher Abkommen schliesst die Ermächtigung seitens des Fürstentums Liechtenstein ein. Davon ausgenommen sind Abkommen, welche in den Anwendungsbereich von Artikel 72 des liechtensteinischen Strassenverkehrsgesetzes vom 30. Juni 1978 (SVG; LR *741.01*/LGBl. 1978 Nr. 18) fallen. Der Abschluss solcher Abkommen untersteht der Genehmigung durch die Regierung des Fürstentums Liechtenstein.[^8]
 
 ###### Art. 2 Aufgaben des NVB und des NGF
 
@@ -60,13 +70,13 @@ Aufgrund des Bestrebens der Schweiz und des Fürstentums Liechtenstein, für die
 
 ###### Art. 3 Beiträge
 
-<sup>1</sup> Liechtensteinische Motorfahrzeughalter bezahlen die gleichen Beiträge an das NVB und den NGF wie schweizerische. Die vom NVB und vom NGF errechneten Beiträge bedürfen der Genehmigung des schweizerischen Bundesamtes für Privatversicherungen[^3] und der Regierung des Fürstentums Liechtenstein. Die Erhebung der Beiträge der liechtensteinischen Motorfahrzeughalter erfolgt in gleicher Weise wie in der Schweiz über deren Motorfahrzeug-Haftpflichtversicherungsunternehmen.
+<sup>1</sup> Liechtensteinische Motorfahrzeughalter bezahlen die gleichen Beiträge an das NVB und den NGF wie schweizerische. Die vom NVB und vom NGF errechneten Beiträge bedürfen der Genehmigung des schweizerischen Bundesamtes für Privatversicherungen[^9] und der Regierung des Fürstentums Liechtenstein. Die Erhebung der Beiträge der liechtensteinischen Motorfahrzeughalter erfolgt in gleicher Weise wie in der Schweiz über deren Motorfahrzeug-Haftpflichtversicherungsunternehmen.
 
 <sup>2</sup> Das NVB und der NGF können der Regierung des Fürstentums Liechtenstein beantragen, dass die Motorfahrzeughalter des Fürstentums Liechtenstein einen zusätzlichen Beitrag leisten für den Aufwand, der dem NVB und dem NGF nur nach liechtensteinischem Recht oder aufgrund von nur für das Fürstentum Liechtenstein geltenden Vereinbarungen mit Dritten erwächst. Ein allfälliger zusätzlicher Beitrag wird zusammen mit den Motorfahrzeugsteuern durch die zuständigen Behörden erhoben.
 
 ###### Art. 4 Eidgenössische Fahrzeugkontrolle
 
-<sup>1</sup> Das Amt für Strassenverkehr[^4] des Fürstentums Liechtenstein meldet der Eidgenössischen Fahrzeugkontrolle die in Liechtenstein zugelassenen Motorfahrzeuge und ihre Anhänger sowie deren Halter und Versicherungsunternehmen nach Massgabe der für die kantonalen Zulassungsbehörden der Schweiz geltenden Bestimmungen.
+<sup>1</sup> Das Amt für Strassenverkehr[^10] des Fürstentums Liechtenstein meldet der Eidgenössischen Fahrzeugkontrolle die in Liechtenstein zugelassenen Motorfahrzeuge und ihre Anhänger sowie deren Halter und Versicherungsunternehmen nach Massgabe der für die kantonalen Zulassungsbehörden der Schweiz geltenden Bestimmungen.
 
 <sup>2</sup> Die Eidgenössische Fahrzeugkontrolle gibt davon nach Massgabe der Bestimmungen des schweizerischen Rechts dem NVB und dem NGF die zur Erfüllung ihrer Aufgaben erforderlichen Daten bekannt oder ermöglicht ein elektronisches Abfragen derselben.
 
@@ -80,7 +90,7 @@ Die Grenzkontrolle betreffend Versicherungsschutz der einfahrenden ausländische
 
 ###### Art. 7 Schlussbestimmungen
 
-<sup>1</sup> Die mit Notenaustausch vom 30. Dezember 1981[^5] zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die Schadendeckung bei Verkehrsunfällen abgeschlossene Vereinbarung wird aufgehoben.
+<sup>1</sup> Die mit Notenaustausch vom 30. Dezember 1981[^11] zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die Schadendeckung bei Verkehrsunfällen abgeschlossene Vereinbarung wird aufgehoben.
 
 <sup>2</sup> Die Vereinbarung kann von jeder Vertragspartei jederzeit unter Wahrung einer Frist von zwölf Monaten zum Ende eines Kalenderjahres gekündigt werden.
 
@@ -95,7 +105,13 @@ Die Botschaft beehrt sich, dem Eidgenössischen Departement für auswärtige Ang
 Gerne ergreift die Botschaft auch diesen Anlass, um das Eidgenössische Departement für auswärtige Angelegenheiten ihrer ausgezeichneten Hochachtung zu versichern.
 
 [^1]: [AS 1982 95]
-[^2]: Fassung gemäss Notenaustausch vom 22. Dez. 2004/14. Jan. 2005 (AS 2005 1161).
-[^3]: Heute: Eidgenössische Finanzmarktaufsicht.
-[^4]: Ausdruck gemäss Mitteilung der Regierung des Fürstentums Liechtenstein (Umbenennung der «Motorfahrzeugkontrolle» in «Amt für Strassenverkehr») vom 13. Dez. 2019, in Kraft seit 1. Okt. 2019 (AS 2020 143).
-[^5]: [AS 1982 95]
+[^2]: Fassung gemäss Notenaustausch vom 3. Sept. / 17. Dez. 2024, in Kraft seit 1. Jan. 2025 (AS 2025 7).
+[^3]: Fassung gemäss Notenaustausch vom 3. Sept. / 17. Dez. 2024, in Kraft seit 1. Jan. 2025 (AS 2025 7).
+[^4]: Fassung gemäss Notenaustausch vom 3. Sept. / 17. Dez. 2024, in Kraft seit 1. Jan. 2025 (AS 2025 7).
+[^5]: Fassung gemäss Notenaustausch vom 3. Sept. / 17. Dez. 2024, in Kraft seit 1. Jan. 2025 (AS 2025 7).
+[^6]: Fassung gemäss Notenaustausch vom 3. Sept. / 17. Dez. 2024, in Kraft seit 1. Jan. 2025 (AS 2025 7).
+[^7]: Eingefügt durch Notenaustausch vom 3. Sept. / 17. Dez. 2024, in Kraft seit 1. Jan. 2025 (AS 2025 7).
+[^8]: Eingefügt durch Notenaustausch vom 3. Sept. / 17. Dez. 2024, in Kraft seit 1. Jan. 2025 (AS 2025 7).
+[^9]: Heute: Eidgenössische Finanzmarktaufsicht.
+[^10]: Ausdruck gemäss Mitteilung der Regierung des Fürstentums Liechtenstein (Umbenennung der «Motorfahrzeugkontrolle» in «Amt für Strassenverkehr») vom 13. Dez. 2019, in Kraft seit 1. Okt. 2019 (AS 2020 143).
+[^11]: [AS 1982 95]
