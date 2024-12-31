@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "853.11"
 title: "Verordnung über die Behindertenhilfe"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/248814/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/252834/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3415"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Behindertenhilfe (BHV)
-Vom 6. Dezember 2016 (Stand 1. Januar 2024)
+Vom 6. Dezember 2016 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf das Gesetz vom 29. September 20161) über die Behindertenhilfe
 (BHG),
@@ -705,8 +705,7 @@ Festlegung der Normkosten für ambulante nicht personale
 Leistungen
 1
 Für ambulante, nicht personale Leistungen im institutionellen Bereich legt der
-Regierungsrat Normkosten pro Fachleistungsstunde alle 4 Jahre, erstmals auf
-den 1. Januar 2025, fest. *
+Regierungsrat Normkosten pro Fachleistungsstunde und deren Obergrenze alle 4 Jahre, erstmals auf den 1. Januar 2025, fest. *
 2
 Der Teuerungsausgleich wird analog zu § 23 Abs. 2bis gewährt. *
 3.2 Festlegung der Kosten des Sonderbedarfs, des Zusatzbedarfs und
@@ -1015,6 +1014,17 @@ den §§ 21 und 24 dieser Verordnung.
 Erreicht eine Institution gemäss IFEG in allen Leistungsbereichen Normkosten vor dem 1. Januar 2023, verbleibt auch ein positiver Saldo als zweckgebundenes Fremdkapital bis zu diesem Datum bei der Institution. Entnahmen
 richten sich grundsätzlich nach Abs. 1. In Ausnahmefällen können Entnahmen
 zur Deckung von Verlusten bewilligt werden.
+§ 49 *
+
+Übergangsbestimmungen zu § 20 Abs. 4 und § 23 Abs. 2bis in
+der Version vom 28. November 2023 (GS 2023.081)
+1
+Der Regierungsrat gewährt für die einzelnen Leistungsarten in Abweichung
+von § 20 Abs. 4 und § 23 Abs. 2bis in den Jahren 2026, 2027 und 2028 grundsätzlich keinen Teuerungsausgleich.
+2
+Der Regierungsrat kann in Abweichung zu Abs. 1 den Teuerungsausgleich
+ganz oder teilweise gewähren, wenn es die finanzpolitischen Rahmenbedingungen zulassen. Dabei berücksichtigt er auch das Verhältnis der Normkosten
+zu den Ist-Kosten in den Leistungen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1024,8 +1034,8 @@ GS 2016.072
 
 21
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1422,7 +1432,7 @@ GS 2016.072
 853.11
 
 22
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1522,6 +1532,26 @@ Inhalt geändert
 
 GS 2023.081
 
+12.11.2024
+
+01.01.2025
+
+§ 28 Abs. 1
+
+geändert
+
+GS 2024.053
+
+12.11.2024
+
+01.01.2025
+
+§ 49
+
+eingefügt
+
+GS 2024.053
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.072
@@ -1530,10 +1560,10 @@ GS 2016.072
 
 23
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1861,6 +1891,16 @@ geändert
 
 GS 2023.081
 
+§ 28 Abs. 1
+
+12.11.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.053
+
 § 28 Abs. 2
 
 28.11.2023
@@ -1911,6 +1951,23 @@ geändert
 
 GS 2018.078
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+853.11
+
+24
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 42 Abs. 3
 
 20.10.2020
@@ -1921,23 +1978,6 @@ eingefügt
 
 GS 2020.080
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.072
-
-853.11
-
-24
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 47 Abs. 2
 
 04.12.2018
@@ -1947,6 +1987,16 @@ Publiziert mit
 eingefügt
 
 GS 2018.078
+
+§ 49
+
+12.11.2024
+
+01.01.2025
+
+eingefügt
+
+GS 2024.053
 
 Anhang 1
 
