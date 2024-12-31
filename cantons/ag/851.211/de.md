@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.211"
 title: "Sozialhilfe- und Präventionsverordnung"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/239912/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/248999/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/49"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 851.211
 
 Sozialhilfe- und Präventionsverordnung (SPV)
-Vom 28. August 2002 (Stand 1. Juli 2024)
+Vom 28. August 2002 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 10, 11 Abs. 2, 17 Abs. 2, 18 Abs. 1bis und 4, 19b Abs. 1, 19c Abs. 2,
@@ -43,7 +43,6 @@ SAR 851.200
 SAR 153.100
 
 * Änderungstabellen am Schluss des Erlasses
-2002 S. 276
 
 1
 
@@ -51,7 +50,7 @@ SAR 153.100
 4 Werden die erforderlichen Unterlagen und Auskünfte nicht innert einer gesetzten
 
 Frist beigebracht, kann die zuständige Behörde unter Mitteilung an die pflichtige Person die für den Vollzug erforderlichen Auskünfte und Unterlagen direkt einholen.
-§ 23 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1) bleibt vorbehalten. *
+§ 23 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 3) bleibt vorbehalten. *
 § 2
 Unrechtmässiger Bezug (§ 3 SPG)
 1 Unrechtmässig bezogene Leistungen sind ab deren Auszahlung zu einem Zinssatz
@@ -75,7 +74,7 @@ eine Unterstützungseinheit gemäss § 32 Abs. 3 bilden. Vorbehalten bleiben die
 2 Als andere Hilfeleistungen im Sinne von § 5 Abs. 1 SPG gelten Ansprüche aus familienrechtlicher Unterhalts- und Verwandtenunterstützungspflicht, Ansprüche aus
 Sozial- und anderen Versicherungen, Stipendien sowie Zuwendungen Dritter.
 
-1)
+3)
 
 2
 
@@ -175,7 +174,7 @@ andere Leistungen mit wirtschaftlichem Wert, die ansonsten über den Grundbedarf
 decken sind.
 3 Als Vermögen gelten insbesondere alle Geldmittel, Guthaben, Forderungen, Wertpapiere, Wertgegenstände, Grundeigentum, Liegenschaften und allgemein andere
 Vermögenswerte beziehungsweise Güter, auf die ein Eigentumsanspruch besteht, sowie realisierbare Versicherungs- und Vorsorgeansprüche. Leistungen aus Genugtuung und Integritätsentschädigung gelten nur soweit als Vermögen, als sie die in
-Art. 11 Abs. 1 lit. c des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006 1) enthaltenen
+Art. 11 Abs. 1 lit. c des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006 4) enthaltenen
 Vermögensfreigrenzen überschreiten. *
 4 Der Vermögensfreibetrag pro Person beträgt Fr. 1'500.–, maximal aber Fr. 4'500.–
 pro Unterstützungseinheit gemäss § 32 Abs. 3. *
@@ -186,7 +185,7 @@ Beziehung
 1 Einer unterstützten Person, die in einer stabilen, eheähnlichen Beziehung lebt, werden die finanziellen Mittel der Partnerin oder des Partners ganz oder teilweise angerechnet, sofern nicht glaubhaft gemacht werden kann, dass die Beziehung keinen eheähnlichen Charakter aufweist. Beim Umfang der anzurechnenden finanziellen Mittel
 ist den konkreten Umständen, insbesondere bestehenden Verpflichtungen, angemessen Rechnung zu tragen.
 
-1)
+4)
 
 SR 831.30
 
@@ -224,14 +223,14 @@ Folgen der Missachtung (§ 13b SPG) *
 § 15a * Nicht-Übernahme überhöhter gebundener Ausgaben (§ 13a SPG);
 Obligatorische Krankenpflegeversicherung
 1 Die Richtprämie gemäss § 4 Abs. 1 der Verordnung zum Gesetz zum Bundesgesetz
-über die Krankenversicherung (V KVGG) vom 16. März 2016 1) gilt als Richtwert für
+über die Krankenversicherung (V KVGG) vom 16. März 2016 5) gilt als Richtwert für
 die obligatorische Krankenpflegeversicherung.
 2 Bei Nichtbefolgung der Auflage und Weisung kann die Sozialhilfebehörde dem Versicherer die Prämie für die obligatorische Krankenpflegeversicherung direkt vergüten.
 Der den Richtwert übersteigende Betrag kann mit laufenden Leistungen verrechnet
 werden.
 3 In begründeten Fällen kann vom Richtwert abgewichen werden.
 
-1)
+5)
 
 6
 
@@ -303,8 +302,8 @@ eingeräumt.
 § 17e * Asylsuchende, Schutzbedürftige ohne Aufenthaltsbewilligung und vorläufig Aufgenommene (§ 17 SPG); Bemessung
 1 Für den tatsächlichen Anwesenheitstag in der Unterkunft beträgt der Ansatz für die
 Verpflegung:
-a) * für Erwachsene sowie Jugendliche ab vollendetem 16. Altersjahr Fr. 8.50
-b) * für Kinder bis zum vollendeten 16. Altersjahr Fr. 8.–
+a) * für Erwachsene sowie Jugendliche ab vollendetem 16. Altersjahr Fr. 9.–
+b) * für Kinder bis zum vollendeten 16. Altersjahr Fr. 8.50
 c) * …
 2 Erwachsene, Jugendliche und Kinder ab vollendetem 6. Altersjahr erhalten darüber
 hinaus ein Taschengeld von Fr. 1.– pro tatsächlichem Anwesenheitstag.
@@ -312,8 +311,8 @@ hinaus ein Taschengeld von Fr. 1.– pro tatsächlichem Anwesenheitstag.
 von Fr. 60.– pro Quartal und Person ausgerichtet.
 4 Verpflegungsgeld und Taschengeld werden für die Zukunft und in der Regel wöchentlich ausgerichtet. Rückwirkende Zahlungen sind ausgeschlossen.
 5 Liegen Kürzungsgründe gemäss Art. 83 des Asylgesetzes (AsylG) vom 26. Juni
-1998 1) vor, darf Erwachsenen neben dem Entzug des Taschengeldes das Verpflegungsgeld soweit gekürzt werden, dass mindestens Fr. 7.50 ausbezahlt werden.
-6 Unterkunftskosten, Krankheitskosten gemäss dem Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994 2) und weitere Aufwändungen werden direkt
+1998 6) vor, darf Erwachsenen neben dem Entzug des Taschengeldes das Verpflegungsgeld soweit gekürzt werden, dass mindestens Fr. 8.– ausbezahlt werden. *
+6 Unterkunftskosten, Krankheitskosten gemäss dem Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994 7) und weitere Aufwändungen werden direkt
 abgerechnet.
 7 Eigene Mittel, insbesondere Einkünfte aus Erwerbstätigkeit, sind gemäss den Bundesvorschriften anzurechnen.
 § 17f * Sonderbestimmungen
@@ -331,8 +330,8 @@ für die vom Kanton angebotenen Deutschkurse,
 3.
 zur Arbeitssuche und bei Erwerbstätigkeit für den Arbeitsweg.
 
-1)
-2)
+6)
+7)
 
 SR 142.31
 SR 832.10
@@ -356,7 +355,7 @@ a)
 vom zuständigen Organ beschlossene Heimunterbringungen, soweit sie nicht
 durch andere Kostenträger übernommen werden,
 b) * Elternbeiträge gemäss § 54 der Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsverordnung, BeV)
-vom 8. November 2006 1).
+vom 8. November 2006 8).
 5 Der Kanton übernimmt für Personen in kantonalen Unterkünften
 a) * die Gemeindebeiträge gemäss § 53 BeV,
 b)
@@ -376,7 +375,7 @@ für die Kosten der Unterbringung Fr. 9.–,
 d)
 für die Betreuungskosten Fr. 5.–.
 
-1)
+8)
 
 10
 
@@ -424,6 +423,9 @@ bestehen.
 11
 
 851.211
+2 Wird Verpflegung nicht als Sachleistung gewährt, beträgt der Tagesansatz für die
+
+Verpflegung für jeden tatsächlichen Anwesenheitstag in der Unterkunft Fr. 8.–. *
 § 19b * Voraussetzungen und Umfang
 1 Voraussetzungen für die Ausrichtung der Natural- und Sachleistungen gemäss § 19a
 sind das Vorliegen eines ausdrücklichen Gesuchs sowie die Identifizierung der gesuchstellenden Person durch amtliche Dokumente oder allenfalls mit Hilfe der Daktyloskopie. Hievon kann nur abgesehen werden, wenn eine Person nicht handlungsfähig ist und sich in einer lebensbedrohlichen Situation befindet.
@@ -433,7 +435,7 @@ sind das Vorliegen eines ausdrücklichen Gesuchs sowie die Identifizierung der g
 2 Wird das Gesuch bei einer unzuständigen kantonalen oder kommunalen Stelle eingereicht, so verweist diese die gesuchstellende Person an den Kantonalen Sozialdienst. Für nicht durch den Kantonalen Sozialdienst ausgerichtete Nothilfe leistet der
 Kanton keine Abgeltung.
 3 Stellt sich heraus, dass eine Person gemäss § 27 Abs. 3 des Asylgesetzes (AsylG)
-vom 26. Juni 1998 1) einem andern Kanton zugewiesen ist oder für den Vollzug der
+vom 26. Juni 1998 9) einem andern Kanton zugewiesen ist oder für den Vollzug der
 Wegweisung ein anderer Kanton für zuständig erklärt worden ist, verweist der Kantonale Sozialdienst die gesuchstellende Person an die Sozialbehörden des betreffenden Kantons.
 § 19d * Zuständigkeit
 1 Der Kantonale Sozialdienst veranlasst die Ausrichtung der Natural- und Sachleistungen gemäss § 19a.
@@ -443,25 +445,24 @@ im Kanton aufhalten, angemessen Rechnung. Von diesem Grundsatz kann abgewichen w
 berechtigte Zweifel an der Altersangabe bestehen.
 3 Der Kantonale Sozialdienst sorgt insbesondere für die Gewährung der medizinischen Notversorgung und veranlasst die Zuweisung in die geeignete medizinische
 Einrichtung. Er prüft den Abschluss einer Krankenversicherung.
-§ 19e * Zusammenarbeit, Datenerhebung
-1 Der Kantonale Sozialdienst, das Amt für Migration und Integration Kanton Aargau
-(MIKA) und die Kantonspolizei arbeiten eng zusammen und informieren einander
-gegenseitig rechtzeitig über die für den Vollzug der Wegweisung und der Gewährung
-der Nothilfe notwendigen Sachverhalte. *
 
-1)
+9)
 
 12
 
 SR 142.31
 
 851.211
-2 Der Kantonale Sozialdienst, das MIKA und die Polizei sind befugt, die für die Er-
-
-hebungen des Bundesamtes für Migration notwendigen Daten zu erheben und dorthin
+§ 19e * Zusammenarbeit, Datenerhebung
+1 Der Kantonale Sozialdienst, das Amt für Migration und Integration Kanton Aargau
+(MIKA) und die Kantonspolizei arbeiten eng zusammen und informieren einander
+gegenseitig rechtzeitig über die für den Vollzug der Wegweisung und der Gewährung
+der Nothilfe notwendigen Sachverhalte. *
+2 Der Kantonale Sozialdienst, das MIKA und die Polizei sind befugt, die für die Erhebungen des Bundesamtes für Migration notwendigen Daten zu erheben und dorthin
 weiterzuleiten. Sie können gestützt auf die Daten Auswertungen zum Zweck der Planung und Prüfung ihrer Tätigkeiten vornehmen. *
 § 19f * Observation; Anordnung (§ 19c SPG)
-1 Die Anordnung einer Observation erfolgt schriftlich.
+1
+Die Anordnung einer Observation erfolgt schriftlich.
 2 Sie hält die im betroffenen Einzelfall vorliegenden konkreten Anhaltspunkte gemäss
 § 19c Abs. 1 lit. a SPG fest und führt aus, ob die Voraussetzung gemäss § 19c Abs. 1
 lit. b SPG im konkreten Einzelfall erfüllt ist.
@@ -472,36 +473,34 @@ die persönlichen und fachlichen Anforderungen gemäss Absatz 2 und 3 erfüllt,
 oder
 b)
 über die Bewilligung des Bundesamts für Sozialversicherungen (BSV) gemäss
-Art. 7a ff. der Verordnung über den Allgemeinen Teil des Sozialversicherungsrechts (ATSV) vom 11. September 2002 1) zur Durchführung von Observationen verfügt und Absatz 4 erfüllt.
+Art. 7a ff. der Verordnung über den Allgemeinen Teil des Sozialversicherungsrechts (ATSV) vom 11. September 2002 10) zur Durchführung von Observationen verfügt und Absatz 4 erfüllt.
 2 Die persönlichen Anforderungen sind erfüllt, wenn
 a)
 im Privatauszug der durchführenden Person gemäss Art. 41 des Bundesgesetzes
 über das Strafregister-Informationssystem VOSTRA (Strafregistergesetz,
-StReG) vom 17. Juni 2016 2) kein Delikt aufgeführt ist, das einen Bezug zur
+StReG) vom 17. Juni 2016 11) kein Delikt aufgeführt ist, das einen Bezug zur
 Tätigkeit (Durchführung der Observation) erkennen lässt; die durchführende
 Person weist dies mit Vorlage des Privatauszugs nach, und
-b)
-gegen die durchführende Person keine hängigen Strafverfahren und keine hängigen oder in den letzten zehn Jahren abgeschlossenen Zivilverfahren wegen
-einer Persönlichkeitsverletzung gemäss den Art. 28–28b des schweizerischen
-Zivilgesetzbuchs vom 10. Dezember 1907 3) vorliegen, die einen Bezug zur Tätigkeit (Durchführung der Observation) erkennen lassen und die Gewähr für
-eine einwandfreie Ausübung dieser Tätigkeit und den guten Ruf beeinträchtigen können; die durchführende Person legt eine entsprechende schriftliche Erklärung vor, und
-c)
-gegen die durchführende Person keine Verlustscheine bestehen; die durchführende Person weist dies mit Registerauszügen des Betreibungs- und Konkursamts aller Wohnorte der letzten zehn Jahre nach.
 
-1)
-2)
-3)
+10)
+11)
 
 SR 830.11
 SR 330
-SR 210
 
 13
 
 851.211
-3 Die fachlichen Anforderungen sind mit Vorlage des entsprechenden Nachweises er-
+b)
 
-füllt, wenn die durchführende Person in Kenntnis über die Observationsbestimmungen des kantonalen Sozialhilferechts ist und
+gegen die durchführende Person keine hängigen Strafverfahren und keine hängigen oder in den letzten zehn Jahren abgeschlossenen Zivilverfahren wegen
+einer Persönlichkeitsverletzung gemäss den Art. 28–28b des schweizerischen
+Zivilgesetzbuchs vom 10. Dezember 1907 12) vorliegen, die einen Bezug zur
+Tätigkeit (Durchführung der Observation) erkennen lassen und die Gewähr für
+eine einwandfreie Ausübung dieser Tätigkeit und den guten Ruf beeinträchtigen können; die durchführende Person legt eine entsprechende schriftliche Erklärung vor, und
+c)
+gegen die durchführende Person keine Verlustscheine bestehen; die durchführende Person weist dies mit Registerauszügen des Betreibungs- und Konkursamts aller Wohnorte der letzten zehn Jahre nach.
+3 Die fachlichen Anforderungen sind mit Vorlage des entsprechenden Nachweises erfüllt, wenn die durchführende Person in Kenntnis über die Observationsbestimmungen des kantonalen Sozialhilferechts ist und
 a)
 eine polizeiliche Ausbildung oder eine andere gleichwertige Observationsausoder -weiterbildung erfolgreich absolviert hat und dabei auch die für die rechtskonforme Durchführung der Observation erforderlichen Rechtskenntnisse erworben hat, und
 b)
@@ -523,6 +522,14 @@ einsehbaren Räume,
 b)
 unmittelbar zu einem Haus gehörende umfriedete Plätze, Höfe und Gärten, die
 üblicherweise Blicken von aussen entzogen sind.
+
+12)
+
+14
+
+SR 210
+
+851.211
 § 19i * Mittel der Observation (§ 19c SPG)
 1 Für Bildaufzeichnungen dürfen keine Instrumente eingesetzt werden, die das natürliche menschliche Wahrnehmungsvermögen wesentlich erweitern, namentlich keine
 Nachtsichtgeräte.
@@ -530,10 +537,6 @@ Nachtsichtgeräte.
 3 Tonaufzeichnungen des nicht öffentlich gesprochenen Wortes dürfen nicht verwertet werden; sind diese Aufzeichnungen in Bildaufzeichnungen enthalten, sind die
 Bildaufzeichnungen ohne die Tonaufzeichnungen dennoch verwertbar.
 4 Der Einsatz von Fluggeräten wie zum Beispiel Drohnen ist nicht erlaubt.
-
-14
-
-851.211
 § 19j * Verlängerung der Observationsdauer (§ 19c SPG)
 1 Soll die Observationsdauer verlängert werden, reicht die Gemeinde beim Kantonalen Sozialdienst ein Gesuch ein mit Antrag auf Genehmigung der Verlängerung samt
 a)
@@ -551,7 +554,8 @@ f)
 Angabe der Anzahl Verlängerungstage und
 g)
 Begründung, weshalb die Observation zu verlängern ist.
-2 Das vollständige Gesuch hat spätestens fünf Arbeitstage vor Ablauf der 30-tägigen
+2
+Das vollständige Gesuch hat spätestens fünf Arbeitstage vor Ablauf der 30-tägigen
 Observationsdauer beim Kantonalen Sozialdienst einzutreffen. Auf verspätet oder unvollständig eingereichte Gesuche wird nicht eingetreten.
 3 Der Kantonale Sozialdienst genehmigt die Verlängerung, wenn die bereits erfolgte
 und die künftige Observation die Zulässigkeitsvoraussetzungen erfüllen und die Begründung gemäss Absatz 1 lit. g die Verlängerung rechtfertigt.
@@ -564,28 +568,25 @@ von 30 Tagen nach Abschluss der durchgeführten Observation.
 zu löschen oder zu anonymisieren.
 2 Das Observationsmaterial ist innerhalb von 100 Tagen nach Rechtskraft des Entscheids (§ 19c Abs. 6 SPG) beziehungsweise nach Versand der schriftlichen Mitteilung (§ 19c Abs. 7 SPG) zu löschen, soweit es nicht weiterhin für ein Verwaltungs-,
 Straf- oder Zivilverfahren benötigt wird.
+15
+
+851.211
 § 19m * Berichterstattung (§ 19e SPG)
 1 Die schriftliche Berichterstattung erfolgt jährlich und ist jeweils elektronisch bis
 zum 31. März des Folgejahres einzureichen. Der Kantonale Sozialdienst stellt den
 Gemeinden ein entsprechendes Formular zur Verfügung.
-2
-Sie enthält folgende Angaben:
+2 Sie enthält folgende Angaben:
 a)
 Anzahl der angeordneten Observationen,
 b)
 Anzahl der durchgeführten Observationen,
 c)
 Grund, eingesetzte Mittel, Dauer und allfällige Verlängerung jeder durchgeführten Observation sowie die dabei gemachten Feststellungen und die getroffenen Konsequenzen für die Sozialhilfeleistungen,
-
-15
-
-851.211
 d)
-e)
-f)
-
 für jede durchgeführte Observation Name der Dritten, sofern diese von der Gemeinde für die Durchführung beauftragt wurden,
+e)
 erhobene Rechtsmittel gegen die Observation, Stand und, sofern bereits bekannt, Ausgang des Verfahrens und
+f)
 für jede durchgeführte Observation die Kosten der Observation sowie die Einsparungen bei den Sozialhilfeleistungen, welche die Gemeinde aufgrund der
 Observation erzielt hat.
 
@@ -600,18 +601,18 @@ Fr. 15'000.– für eine Unterstützungseinheit gemäss § 32 Abs. 3 ist zu gew�
 Leistungen aus Genugtuung und Integritätsentschädigungen ist eine Rückerstattung
 nur soweit zulässig, als die in Art. 11 Abs. 1 lit. c ELG enthaltenen Vermögensfreigrenzen überschritten werden. *
 2bis Ausgelöstes Guthaben der gebundenen Altersvorsorge darf nicht zur Rückerstattung herangezogen werden. *
-3 Für die Rückerstattung aus Einkommen gelten folgende Ausnahmen und Präzisierungen: *
-a) * Als monatliche Rückerstattung aus Einkommen ist höchstens die Hälfte der ermittelten Differenz zwischen dem aktuellen Einkommen und dem anrechenbaren Bedarf einzufordern. Der anrechenbare Bedarf berechnet sich auf der Basis
-des doppelten Grundbedarfs für den Lebensunterhalt, der effektiven Wohnkosten und der medizinischen Grundversorgung. Er wird erweitert um die Auslagen für Steuern, Versicherungen, Unterhaltsbeiträge, Krankheitskosten,
-Schuldzinsen und Schuldentilgung sowie weitere begründete Auslagen nach effektivem Aufwand.
-b) * Die Rückzahlungen aus Einkommen sind auf eine zumutbare Dauer zu begrenzen.
 
 16
 
 851.211
-4 Zu den rückerstattungspflichtigen Leistungen und Personen gelten folgende Aus-
+3 Für die Rückerstattung aus Einkommen gelten folgende Ausnahmen und Präzisie-
 
-nahmen und Präzisierungen: *
+rungen: *
+a) * Als monatliche Rückerstattung aus Einkommen ist höchstens die Hälfte der ermittelten Differenz zwischen dem aktuellen Einkommen und dem anrechenbaren Bedarf einzufordern. Der anrechenbare Bedarf berechnet sich auf der Basis
+des doppelten Grundbedarfs für den Lebensunterhalt, der effektiven Wohnkosten und der medizinischen Grundversorgung. Er wird erweitert um die Auslagen für Steuern, Versicherungen, Unterhaltsbeiträge, Krankheitskosten,
+Schuldzinsen und Schuldentilgung sowie weitere begründete Auslagen nach effektivem Aufwand.
+b) * Die Rückzahlungen aus Einkommen sind auf eine zumutbare Dauer zu begrenzen.
+4 Zu den rückerstattungspflichtigen Leistungen und Personen gelten folgende Ausnahmen und Präzisierungen: *
 a) * Die zugunsten von Minderjährigen und Volljährigen in Erstausbildung bis zum
 vollendeten 25. Altersjahr ausgerichteten Leistungen unterliegen nicht der
 Rückerstattungspflicht.
@@ -623,24 +624,22 @@ c) * Leistungen zur Deckung der Prämien für die obligatorische Krankenversiche
 4. Massnahmen der sozialen Prävention
 4.1. Massnahmen zur wirtschaftlichen Verselbstständigung
 § 20a * Einkommensfreibetrag
-1
-Auf Einkommen von unterstützten Personen aus dem ersten Arbeitsmarkt wird ein
+1 Auf Einkommen von unterstützten Personen aus dem ersten Arbeitsmarkt wird ein
 Einkommensfreibetrag gewährt.
 2 Der Einkommensfreibetrag wird nach Massgabe des Arbeitspensums gewährt. Bei
 einer Vollzeitbeschäftigung beträgt er Fr. 400.– pro Monat.
 3 Auszubildende haben Anspruch auf die Hälfte des Einkommensfreibetrags.
+
+17
+
+851.211
 § 20b * Integrationszulage
 1 Unterstützte Personen, die sich besonders um ihre soziale und/oder berufliche Integration bemühen, haben Anspruch auf eine Integrationszulage.
 2 Als Integrationsbemühungen gelten bei Nachweis durch die unterstützte Person namentlich das Absolvieren einer Ausbildung oder eines Praktikums, die Teilnahme an
 Arbeits- und Beschäftigungsprogrammen, regelmässige Einsätze in der Freiwilligenarbeit sowie eine über das übliche Mass hinausgehende Nachbarschaftshilfe.
 3 Die Integrationszulage wird nach Massgabe des Arbeitspensums gewährt. Bei einer
 Vollzeitbeschäftigung beträgt sie Fr. 200.– pro Monat.
-
-17
-
-851.211
-§ 20c * Obergrenze der kumulierten Integrationszulagen und
-Einkommensfreibeträge
+§ 20c * Obergrenze der kumulierten Integrationszulagen und Einkommensfreibeträge
 1 Die Obergrenze der kumulierten Integrationszulagen und Einkommensfreibeträge
 beträgt Fr. 550.– pro Unterstützungseinheit und Monat. Sind Personen gemäss § 20a
 Abs. 3 Teil der Unterstützungseinheit, beträgt die Obergrenze Fr. 650.– pro Unterstützungseinheit und Monat. *
@@ -659,26 +658,27 @@ Anspruchsberechtigung; Einkünfte und Grenzbeträge (§ 27 SPG)
 1ter Es wird ein Einkommensfreibetrag nach Massgabe des Arbeitspensums gewährt.
 Bei einer Vollzeitbeschäftigung beträgt dieser für den zur Hauptsache betreuenden
 Elternteil Fr. 150.– pro Monat und für den anderen Elternteil Fr. 300.– pro Monat. *
-2
-Für die Berechnung des Grenzbetrags für die Halbjahreseinkünfte gilt die Hälfte der
+2 Für die Berechnung des Grenzbetrags für die Halbjahreseinkünfte gilt die Hälfte der
 jeweils gültigen Ansätze gemäss Art. 10 Abs. 1 ELG. Für Kinder gilt jedoch durchwegs die Hälfte des Ansatzes des Ergänzungsleistungsgesetzes für den Lebensbedarf
 ab dem dritten Kind. Junge Erwachsene zwischen dem 19. und dem 25. Altersjahr
 werden in der Bemessung berücksichtigt, wenn eine Unterstützung durch die Eltern
 gemäss § 9 Abs. 3 lit. a des Gesetzes zum Bundesgesetz über die Krankenversicherung
-(KVGG) vom 15. Dezember 2015 1) anzunehmen ist. *
-2bis Die anerkannten Ausgaben gemäss Art. 10 Abs. 3 lit. a, d und f ELG sind als Zuschlag bei der Berechnung des Grenzbetrags für die Halbjahreseinkünfte zu berücksichtigen. *
-2ter Die zu erwartenden Einkommenssteuern sind als Zuschlag bei der Berechnung des
-Grenzbetrags für die Halbjahreseinkünfte zu berücksichtigen. *
-3 Der Grenzbetrag für das Vermögen ist überschritten, wenn steuerbares Vermögen
-vorhanden ist.
+(KVGG) vom 15. Dezember 2015 13) anzunehmen ist. *
 
-1)
+13)
 
 18
 
 SAR 837.200
 
 851.211
+2bis Die anerkannten Ausgaben gemäss Art. 10 Abs. 3 lit. a, d und f ELG sind als Zu-
+
+schlag bei der Berechnung des Grenzbetrags für die Halbjahreseinkünfte zu berücksichtigen. *
+2ter Die zu erwartenden Einkommenssteuern sind als Zuschlag bei der Berechnung des
+Grenzbetrags für die Halbjahreseinkünfte zu berücksichtigen. *
+3 Der Grenzbetrag für das Vermögen ist überschritten, wenn steuerbares Vermögen
+vorhanden ist.
 § 23
 Verfahren (§ 28 SPG)
 1 Dem Gesuch um Elternschaftsbeihilfe sind insbesondere beizulegen:
@@ -711,6 +711,9 @@ keine IV-Bestätigung vorliegt.
 Information (§ 29 SPG)
 1 Der Kantonale Sozialdienst stellt den Gemeinden das für die generelle und individuelle Information zweckdienliche Informationsmaterial zur Verfügung.
 
+19
+
+851.211
 4.3. Inkassohilfe
 § 25a * Notwendige Fachkenntnisse (§ 31 SPG)
 1 Fachkenntnisse gemäss § 31 Abs. 2bis und 2ter lit. a SPG liegen namentlich vor, wenn
@@ -721,10 +724,6 @@ b)
 seit mindestens zwei Jahren mit einem Pensum von mindestens 50 Stellenprozent im Bereich Inkassohilfe tätig ist, oder
 c)
 über eine gleichwertige Qualifikation verfügt.
-
-19
-
-851.211
 § 26
 
 Erforderliche Mittel für Kostenbeteiligung und Kostentragung
@@ -744,25 +743,15 @@ Jahr. Ist der Bearbeitungsaufwand im Einzelfall nur geringfügig, kann die Koste
 4.4. Bevorschussung von Unterhaltsbeiträgen für Kinder
 § 27
 Anspruchsberechtigung; Grenzbeträge (§ 33 SPG) *
-1 Die Grenzbeträge gemäss Absatz 1bis beruhen auf dem Landesindex der Konsumentenpreise des Bundesamtes für Statistik (Basis Dezember 2015 = 100,0 Punkte).
-Massgebend für eine Änderung der Grenzbeträge ist der September-Index. Die Änderung erfolgt per 1. Januar des Folgejahrs, wenn zwischen dem September-Index des
-laufenden Jahres und dem für die letzte Grenzbetragsänderung massgebenden September-Index ein Unterschied von mindestens 1 % besteht. Das Departement Gesundheit und Soziales teilt den Gemeinden jeweils die massgebenden Grenzbeträge
-mit. 1) *
+1 Die Grenzbeträge gemäss Absatz 1bis beruhen auf dem Landesindex der Konsumentenpreise des Bundesamtes für Statistik (Basis Dezember 2015 = 100,0 Punkte). Massgebend für eine Änderung der Grenzbeträge ist der September-Index. Die Änderung
+erfolgt per 1. Januar des Folgejahrs, wenn zwischen dem September-Index des laufenden Jahres und dem für die letzte Grenzbetragsänderung massgebenden September-Index ein Unterschied von mindestens 1 % besteht. Das Departement Gesundheit
+und Soziales teilt den Gemeinden jeweils die massgebenden Grenzbeträge mit. 14) *
 a) * …
 b) * …
 c) * …
 d) * …
-1bis Bei der Berechnung der Grenzbeträge ist von folgenden Referenzbeträgen auszugehen (Indexstand September 2018 von 101,9 Punkten; Basis Dezember 2015 = 100,0
-Punkte): *
-a)
-Beim nicht unterhaltsbeitragspflichtigen, alleinstehenden Elternteil:
-1.
-Reinvermögen: Fr. 34'500.– zuzüglich Fr. 6'900.– für jedes unterhaltsberechtigte Kind,
-2.
-Voraussichtliche Jahreseinkünfte: Fr. 38'300.– zuzüglich Fr. 10'100.– für
-jedes unterhaltsberechtigte Kind.
 
-1)
+14)
 
 20
 
@@ -772,12 +761,18 @@ https://www.ag.ch/alimentenbevorschussung/anspruchsvoraussetzungen.
 unter
 
 851.211
+1bis Bei der Berechnung der Grenzbeträge ist von folgenden Referenzbeträgen auszu-
+
+gehen (Indexstand September 2018 von 101,9 Punkten; Basis Dezember 2015 =
+100,0 Punkte): *
+a)
+Beim nicht unterhaltsbeitragspflichtigen, alleinstehenden Elternteil:
+1.
+Reinvermögen: Fr. 34'500.– zuzüglich Fr. 6'900.– für jedes unterhaltsberechtigte Kind,
+2.
+Voraussichtliche Jahreseinkünfte: Fr. 38'300.– zuzüglich Fr. 10'100.– für
+jedes unterhaltsberechtigte Kind.
 b)
-
-c)
-
-d)
-
 Beim nicht unterhaltsbeitragspflichtigen, verheirateten oder in einer stabilen
 eheähnlichen Beziehung gemäss § 12 Abs. 2 lebenden Elternteil und seinem
 Eheteil beziehungsweise seiner Partnerin oder seinem Partner:
@@ -790,23 +785,23 @@ Voraussichtliche Jahreseinkünfte: Fr. 53'500.– zuzüglich Fr. 10'100.– für
 jedes unterhaltsberechtigte Kind, Fr. 10'100.– für jedes Kind des Eheteils
 beziehungsweise der Partnerin oder des Partners, wenn es unter deren
 oder dessen Obhut steht, oder bei geleisteten Unterhaltszahlungen.
+c)
 Beim nicht unterhaltsbeitragspflichtigen, in Wohn- und Wirtschaftsgemeinschaft lebenden Elternteil:
 1.
 Reinvermögen: Fr. 34'500.– zuzüglich Fr. 6'900.– für jedes unterhaltsberechtigte Kind,
 2.
 Voraussichtliche Jahreseinkünfte: Fr. 30'300.– zuzüglich Fr. 10'100.– für
 jedes unterhaltsberechtigte Kind.
+d)
 Beim minderjährigen Kind, wenn es nicht im Haushalt des obhutsberechtigten
 Elternteils wohnt, sowie beim volljährigen Kind, wenn es nicht bei einem Elternteil wohnt:
 1.
 Reinvermögen: Fr. 13'800.–,
 2.
 Voraussichtliche Jahreseinkünfte: Fr. 15'100.–.
-
 2…*
 3…*
 4 Zu den Jahreseinkünften gehört das Erwerbseinkommen unter Berücksichtigung der
-
 folgenden Beträge: *
 a) * zuzüglich Familienzulagen,
 b) * zuzüglich Leistungen von privaten und öffentlich-rechtlichen Versicherungen
@@ -814,14 +809,16 @@ des Elternteils, seines Eheteils beziehungsweise seiner Partnerin oder seinem
 Partner gemäss § 12 Abs. 2 und des Kindes,
 c) * zuzüglich Vermögenserträge,
 d) * zuzüglich erhältliche familienrechtliche Unterhaltsbeiträge ohne die Kinderunterhaltsbeiträge, um deren Bevorschussung nachgesucht wird,
+e) * abzüglich Berufsauslagen,
 
 21
 
 851.211
-e) * abzüglich Berufsauslagen,
-f) * abzüglich Ausgaben für die ausgewiesene und notwendige familienergänzende
+f) *
+
+abzüglich Ausgaben für die ausgewiesene und notwendige familienergänzende
 Kinderbetreuung unter Anrechnung der Unterstützungsbeiträge gemäss dem
-Gesetz über die familienergänzende Kinderbetreuung (Kinderbetreuungsgesetz, KiBeG) vom 12. Januar 2016 1),
+Gesetz über die familienergänzende Kinderbetreuung (Kinderbetreuungsgesetz, KiBeG) vom 12. Januar 2016 15),
 g) * abzüglich Einkommensfreibetrag nach Massgabe des Arbeitspensums. Bei einer Vollzeitbeschäftigung beträgt dieser Fr. 300.– pro Monat,
 h) * abzüglich geleisteter Sozialversicherungsbeiträge sowie Prämien der obligatorischen Krankenpflegeversicherung des Elternteils, seines Eheteils beziehungsweise seiner Partnerin oder seinem Partner gemäss § 12 Abs. 2 und des Kindes.
 4bis Nicht zu berücksichtigen sind öffentliche Sozialhilfeleistungen, andere Leistungen
@@ -853,7 +850,8 @@ Unterlagen über die Einkommens- und Vermögensverhältnisse;
 e)
 die Adresse des unterhaltsbeitragspflichtigen Elternteils, sofern diese bekannt
 ist.
-1)
+
+15)
 
 22
 
@@ -994,8 +992,8 @@ e)
 Streitigkeiten zwischen Kanton und Gemeinde im Bereich des Kostenersatzes;
 f)
 Zuweisungen gemäss § 5 Abs. 4 dieser Verordnung.
-g) * Streitigkeiten zwischen Kanton und Gemeinde im Vollzugsbereich der §§ 17a–
-17i.
+g) * Streitigkeiten zwischen Kanton und Gemeinde im Vollzugsbereich der
+§§ 17a–17i.
 2…*
 3…*
 § 39a * Beschwerdeinstanz
@@ -1047,6 +1045,7 @@ PFIRTER
 851.211
 Änderungstabelle - Nach Beschluss
 Beschluss
+28.08.2002
 26.05.2004
 26.05.2004
 26.05.2004
@@ -1110,11 +1109,11 @@ Beschluss
 25.05.2011
 25.05.2011
 25.05.2011
-25.05.2011
 
 28
 
 Inkrafttreten
+01.01.2003
 01.07.2004
 01.07.2004
 01.07.2004
@@ -1172,7 +1171,6 @@ Inkrafttreten
 01.01.2009
 01.08.2011
 01.08.2011
-01.07.2011
 01.07.2011
 01.07.2011
 01.07.2011
@@ -1181,6 +1179,7 @@ Inkrafttreten
 01.07.2011
 
 Element
+Erlass
 § 21 Abs. 3
 § 21 Abs. 4
 § 21b
@@ -1244,9 +1243,9 @@ Ingress
 § 31a
 § 36 Abs. 2, lit. b)
 § 37
-§ 38
 
 Änderung
+Erstfassung
 aufgehoben
 aufgehoben
 eingefügt
@@ -1308,11 +1307,11 @@ geändert
 geändert
 eingefügt
 eingefügt
-aufgehoben
 aufgehoben
 aufgehoben
 
 AGS Fundstelle
+2002 S. 276
 2004 S. 79
 2004 S. 79
 2004 S. 79
@@ -1376,10 +1375,10 @@ AGS Fundstelle
 2011/3-36
 2011/3-36
 2011/3-36
-2011/3-36
 
 851.211
 Beschluss
+25.05.2011
 16.11.2011
 16.11.2011
 30.05.2012
@@ -1442,6 +1441,7 @@ Beschluss
 23.11.2016
 
 Inkrafttreten
+01.07.2011
 01.01.2012
 01.01.2012
 01.01.2013
@@ -1504,6 +1504,7 @@ Inkrafttreten
 01.01.2017
 
 Element
+§ 38
 § 18c Abs. 4
 § 31a Abs. 1, lit. c)
 § 20 Abs. 4
@@ -1570,9 +1571,7 @@ Anhang 1
 21.06.2017
 21.06.2017
 21.06.2017
-21.06.2017
 
-31.12.2017
 31.12.2017
 31.12.2017
 31.12.2017
@@ -1584,9 +1583,9 @@ Anhang 1
 § 20 Abs. 2
 § 32
 § 32 Abs. 1
-§ 32 Abs. 2
 
 Änderung
+aufgehoben
 geändert
 eingefügt
 geändert
@@ -1652,9 +1651,9 @@ geändert
 geändert
 Titel geändert
 geändert
-geändert
 
 AGS Fundstelle
+2011/3-36
 2011/6-28
 2011/6-28
 2012/6-07
@@ -1715,7 +1714,6 @@ AGS Fundstelle
 2016/7-25
 2016/7-50
 2016/7-50
-2017/9-08
 2017/9-08
 2017/9-08
 2017/9-08
@@ -1726,6 +1724,7 @@ AGS Fundstelle
 
 851.211
 Beschluss
+21.06.2017
 21.06.2017
 21.06.2017
 21.06.2017
@@ -1792,11 +1791,11 @@ Beschluss
 18.05.2022
 18.05.2022
 18.05.2022
-18.05.2022
 
 30
 
 Inkrafttreten
+31.12.2017
 31.12.2017
 31.12.2017
 31.12.2017
@@ -1863,9 +1862,9 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
-01.01.2023
 
 Element
+§ 32 Abs. 2
 § 32 Abs. 3
 § 33
 § 33 Abs. 1
@@ -1932,9 +1931,9 @@ Element
 § 27 Abs. 4, lit. c)
 § 27 Abs. 4, lit. d)
 § 27 Abs. 4, lit. e)
-§ 27 Abs. 4, lit. f)
 
 Änderung
+geändert
 eingefügt
 Titel geändert
 geändert
@@ -1996,7 +1995,6 @@ aufgehoben
 eingefügt
 aufgehoben
 geändert
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2004,6 +2002,7 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2017/9-08
 2017/9-08
 2017/9-08
 2017/9-08
@@ -2070,10 +2069,10 @@ AGS Fundstelle
 2022/12-10
 2022/12-10
 2022/12-10
-2022/12-10
 
 851.211
 Beschluss
+18.05.2022
 18.05.2022
 18.05.2022
 18.05.2022
@@ -2107,6 +2106,7 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2023
 01.07.2022
 01.01.2023
 01.01.2023
@@ -2130,6 +2130,7 @@ Inkrafttreten
 01.01.2023
 
 Element
+§ 27 Abs. 4, lit. f)
 § 27 Abs. 4, lit. g)
 § 27 Abs. 4, lit. h)
 § 27 Abs. 4bis
@@ -2198,6 +2199,10 @@ Anhang 1
 13.03.2024
 13.03.2024
 27.03.2024
+16.10.2024
+16.10.2024
+16.10.2024
+16.10.2024
 
 01.01.2024
 01.01.2024
@@ -2231,6 +2236,10 @@ Anhang 1
 01.07.2024
 01.07.2024
 01.05.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Ingress
 § 19f
@@ -2264,11 +2273,16 @@ Ingress
 § 42
 § 43
 § 17b Abs. 1
+§ 17e Abs. 1, lit. a)
+§ 17e Abs. 1, lit. b)
+§ 17e Abs. 5
+§ 19a Abs. 2
 
 Änderung
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -2326,8 +2340,13 @@ eingefügt
 aufgehoben
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
+2022/12-10
 2022/12-10
 2022/12-10
 2022/12-10
@@ -2388,12 +2407,17 @@ AGS Fundstelle
 2024/04-03
 2024/04-03
 2024/03-12
+2024/10-11
+2024/10-11
+2024/10-11
+2024/10-11
 
 31
 
 851.211
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Ingress
 Ingress
 Ingress
@@ -2452,16 +2476,16 @@ Ingress
 § 17e
 § 17e Abs. 1, lit. a)
 § 17e Abs. 1, lit. a)
+§ 17e Abs. 1, lit. a)
 § 17e Abs. 1, lit. b)
 § 17e Abs. 1, lit. b)
 § 17e Abs. 1, lit. b)
-§ 17e Abs. 1, lit. c)
-§ 17f
-§ 17f Abs. 2, lit. c)
+§ 17e Abs. 1, lit. b)
 
 32
 
 Beschluss
+28.08.2002
 07.05.2008
 25.05.2011
 04.11.2015
@@ -2520,14 +2544,14 @@ Beschluss
 04.11.2015
 08.11.2017
 24.01.2024
+16.10.2024
 08.11.2017
 16.02.2022
 24.01.2024
-16.02.2022
-04.11.2015
-08.11.2017
+16.10.2024
 
 Inkrafttreten
+01.01.2003
 01.07.2008
 01.07.2011
 01.01.2016
@@ -2586,14 +2610,14 @@ Inkrafttreten
 01.01.2016
 01.01.2018
 01.03.2024
+01.01.2025
 01.01.2018
 01.05.2022
 01.03.2024
-01.05.2022
-01.01.2016
-01.01.2018
+01.01.2025
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -2655,11 +2679,11 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-eingefügt
+geändert
 geändert
 
 AGS Fundstelle
+2002 S. 276
 2008 S. 137
 2011/3-36
 2015/6-23
@@ -2718,15 +2742,18 @@ AGS Fundstelle
 2015/6-23
 2017/9-26
 2024/01-12
+2024/10-11
 2017/9-26
 2022/10-07
 2024/01-12
-2022/10-07
-2015/6-23
-2017/9-26
+2024/10-11
 
 851.211
 Element
+§ 17e Abs. 1, lit. c)
+§ 17e Abs. 5
+§ 17f
+§ 17f Abs. 2, lit. c)
 § 17f Abs. 2, lit. c)
 § 17f Abs. 2, lit. c), 1.
 § 17f Abs. 2, lit. c), 1.
@@ -2757,6 +2784,7 @@ Element
 § 18c Abs. 4
 § 19 Abs. 1
 § 19a
+§ 19a Abs. 2
 § 19b
 § 19b Abs. 2
 § 19c
@@ -2789,13 +2817,12 @@ Element
 § 20 Abs. 4, lit. c)
 § 20 Abs. 5
 § 20a
-§ 20b
-§ 20c
-§ 20c Abs. 1
-§ 21
-§ 21
 
 Beschluss
+16.02.2022
+16.10.2024
+04.11.2015
+08.11.2017
 12.05.2021
 08.11.2017
 12.05.2021
@@ -2826,6 +2853,7 @@ Beschluss
 16.11.2011
 07.05.2008
 07.05.2008
+16.10.2024
 04.08.2004
 07.05.2008
 04.08.2004
@@ -2858,13 +2886,12 @@ Beschluss
 22.06.2022
 22.06.2022
 19.10.2016
-19.10.2016
-19.10.2016
-12.05.2021
-22.11.2006
-19.10.2016
 
 Inkrafttreten
+01.05.2022
+01.01.2025
+01.01.2016
+01.01.2018
 01.07.2021
 01.01.2018
 01.07.2021
@@ -2895,6 +2922,7 @@ Inkrafttreten
 01.01.2012
 01.07.2008
 01.07.2008
+01.01.2025
 01.09.2004
 01.07.2008
 01.09.2004
@@ -2927,13 +2955,12 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2017
-01.01.2017
-01.01.2017
-01.07.2021
-01.01.2007
-01.01.2017
 
 Änderung
+aufgehoben
+geändert
+eingefügt
+geändert
 geändert
 eingefügt
 geändert
@@ -2964,6 +2991,7 @@ aufgehoben
 geändert
 aufgehoben
 totalrevidiert
+eingefügt
 eingefügt
 aufgehoben
 eingefügt
@@ -2996,13 +3024,12 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-geändert
-Titel geändert
-aufgehoben
 
 AGS Fundstelle
+2022/10-07
+2024/10-11
+2015/6-23
+2017/9-26
 2021/07-09
 2017/9-26
 2021/07-09
@@ -3033,6 +3060,7 @@ AGS Fundstelle
 2011/6-28
 2008 S. 137
 2008 S. 137
+2024/10-11
 2004 S. 104
 2008 S. 137
 2004 S. 105
@@ -3065,16 +3093,16 @@ AGS Fundstelle
 2022/13-01
 2022/13-01
 2016/7-25
-2016/7-25
-2016/7-25
-2021/07-09
-2006 S. 306
-2016/7-25
 
 33
 
 851.211
 Element
+§ 20b
+§ 20c
+§ 20c Abs. 1
+§ 21
+§ 21
 § 21 Abs. 1
 § 21 Abs. 1bis
 § 21 Abs. 1ter
@@ -3137,15 +3165,15 @@ Element
 § 27 Abs. 6
 § 29 Abs. 1, lit. b)
 § 29 Abs. 2
-§ 29 Abs. 4
-§ 30 Abs. 2
-§ 30a
-§ 30a Abs. 3
-§ 30a Abs. 4
 
 34
 
 Beschluss
+19.10.2016
+19.10.2016
+12.05.2021
+22.11.2006
+19.10.2016
 22.11.2006
 22.11.2006
 22.11.2006
@@ -3208,13 +3236,13 @@ Beschluss
 18.05.2022
 18.10.2023
 30.05.2012
-30.05.2012
-22.06.2022
-25.05.2011
-18.10.2017
-18.10.2017
 
 Inkrafttreten
+01.01.2017
+01.01.2017
+01.07.2021
+01.01.2007
+01.01.2017
 01.01.2007
 01.01.2007
 01.01.2007
@@ -3277,13 +3305,13 @@ Inkrafttreten
 01.01.2023
 01.01.2024
 01.01.2013
-01.01.2013
-01.01.2023
-01.07.2011
-01.01.2018
-01.01.2018
 
 Änderung
+eingefügt
+eingefügt
+geändert
+Titel geändert
+aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -3346,13 +3374,13 @@ geändert
 geändert
 aufgehoben
 geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-aufgehoben
 
 AGS Fundstelle
+2016/7-25
+2016/7-25
+2021/07-09
+2006 S. 306
+2016/7-25
 2006 S. 306
 2006 S. 306
 2006 S. 306
@@ -3415,14 +3443,14 @@ AGS Fundstelle
 2022/12-10
 2023/10-14
 2012/6-07
-2012/6-07
-2022/13-01
-2011/3-36
-2017/9-19
-2017/9-19
 
 851.211
 Element
+§ 29 Abs. 4
+§ 30 Abs. 2
+§ 30a
+§ 30a Abs. 3
+§ 30a Abs. 4
 § 30a Abs. 6
 § 30a Abs. 7
 § 31a
@@ -3482,6 +3510,11 @@ Element
 Anhang 1
 
 Beschluss
+30.05.2012
+22.06.2022
+25.05.2011
+18.10.2017
+18.10.2017
 22.06.2022
 18.10.2017
 25.05.2011
@@ -3541,6 +3574,11 @@ Beschluss
 23.11.2016
 
 Inkrafttreten
+01.01.2013
+01.01.2023
+01.07.2011
+01.01.2018
+01.01.2018
 01.01.2023
 01.01.2018
 01.07.2011
@@ -3612,6 +3650,11 @@ Anhang 1
 01.05.2023
 
 Änderung
+geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
@@ -3673,6 +3716,11 @@ Name und Inhalt geändert
 Name und Inhalt geändert
 
 AGS Fundstelle
+2012/6-07
+2022/13-01
+2011/3-36
+2017/9-19
+2017/9-19
 2022/13-01
 2017/9-19
 2011/3-36
@@ -3734,6 +3782,10 @@ AGS Fundstelle
 2023/04-06
 
 35
+
+851.211
+
+36
 
 A.
 A.1.
