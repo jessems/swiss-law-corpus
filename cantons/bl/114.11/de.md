@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "114.11"
 title: "Verordnung zum Integrationsgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/114.11/versions/3175/show_as_json"
+version: "2025-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/114.11/versions/4117/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3756"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Integrationsgesetz
 
 (Integrationsverordnung)
 
-Vom 18.12.2007 (Stand 01.01.2022)
+Vom 18.12.2007 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -56,7 +56,7 @@ beschliesst:
 
 <sup>1</sup> Die Verpflichtung zur Absolvierung eines Sprach- oder Integrationskurses hat die Befähigung zur Teilnahme am wirtschaftlichen, sozialen und kulturellen Leben (Art. 4 Absatz 2 AuG) und die Herstellung der Chancengleichheit (§ 1 Absatz 3 zweiter Satz IntegrG) zum Ziel.
 
-<sup>2</sup> Das Amt für Migration und Bürgerrecht kann Integrationsvereinbarungen abschliessen mit Ausländerinnen und Ausländern: \*
+<sup>2</sup> Das Amt für Migration, Integration und Bürgerrecht kann Integrationsvereinbarungen abschliessen mit Ausländerinnen und Ausländern: \*
 
 - a. die in den Kanton zuziehen und die aufgrund mangelnder Sprachkenntnisse nicht in der Lage sind, selbständig in den Angelegenheiten des täglichen Lebens zu handeln, oder
 - b. deren Aufenthaltsbewilligung zu erneuern oder zu verlängern ist und bei denen erhebliche Defizite der Integration im Sinne von § 1 dieser Verordnung vorliegen, insbesondere wenn sie nicht in der Lage sind, selbständig in den Angelegenheiten des täglichen Lebens zu handeln.
@@ -90,7 +90,7 @@ beschliesst:
 
 ###### § 10 \* Ansprechstelle für Integrationsfragen (§ 5 Absatz 3 IntegrG[^12])
 
-<sup>1</sup> Ansprechstelle im Sinne von § 5 Absatz 3 Integrationsgesetz ist die Fachstelle für Integrationsfragen der Sicherheitsdirektion.
+<sup>1</sup> Ansprechstelle im Sinne von § 5 Abs. 3 Integrationsgesetz ist die Fachabteilung Integration des Amts für Migration, Integration und Bürgerrecht der Sicherheitsdirektion. \*
 
 ###### § 11 Inkrafttreten
 
@@ -113,6 +113,8 @@ GS 36.0491
 | 05.06.2018 | 01.01.2019 | § 6 Abs. 2 | geändert | GS 2018.040 |
 | 14.12.2021 | 01.01.2022 | § 7 Abs. 1 | geändert | GS 2021.118 |
 | 14.12.2021 | 01.01.2022 | § 7 Abs. 3 | geändert | GS 2021.118 |
+| 17.12.2024 | 01.01.2025 | § 6 Abs. 2 | geändert | GS 2024.076 |
+| 17.12.2024 | 01.01.2025 | § 10 Abs. 1 | geändert | GS 2024.076 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -123,12 +125,14 @@ GS 36.0491
 | § 3 Abs. 2 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
 | § 5 | 15.01.2013 | 01.03.2013 | totalrevidiert | wg. GS 38.12 |
 | § 6 Abs. 2 | 05.06.2018 | 01.01.2019 | geändert | GS 2018.040 |
+| § 6 Abs. 2 | 17.12.2024 | 01.01.2025 | geändert | GS 2024.076 |
 | § 7 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 7 Abs. 2 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
 | § 7 Abs. 3 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 8 | 15.01.2013 | 01.03.2013 | totalrevidiert | wg. GS 38.12 |
 | § 9 Abs. 1 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
 | § 10 | 15.01.2013 | 01.03.2013 | totalrevidiert | wg. GS 38.12 |
+| § 10 Abs. 1 | 17.12.2024 | 01.01.2025 | geändert | GS 2024.076 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: Bundesgesetz über die Ausländerinnen und Ausländer (Ausländergesetz, SR 142.20)
