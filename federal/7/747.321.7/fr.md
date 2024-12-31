@@ -4,8 +4,8 @@ sr: "747.321.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/327_331_331"
 title: "Ordonnance du 15 mars 1971 sur les yachts suisses naviguant en mer (Ordonnance sur les yachts)"
 lang: "fr"
-version: "2021-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/327_331_331/20210315/fr/xml/fedlex-data-admin-ch-eli-cc-1971-327_331_331-20210315-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/327_331_331/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1971-327_331_331-20250101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Ordonnance<br>sur les yachts suisses naviguant en mer
 
-(Ordonnance sur les yachts)**[^1]**
+(Ordonnance sur les yachts)[^1]
 
-du 15 mars 1971 (Etat le 15 mars 2021)
+du 15 mars 1971 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -53,10 +53,10 @@ arrête:
 
 Les indications suivantes sont portées sur le feuillet:
 
-- a. les nom, prénom, date de naissance, lieu d’origine et domicile du propriétaire et, s’il s’agit d’associations, le nom et le siège de l’association;
+- a.[^5] les nom, prénom, date de naissance et domicile du propriétaire ou, s’il s’agit d’une personne morale, la raison sociale ou le nom ainsi que le siège de la personne morale;
 - b. le nom du yacht;
 - c. l’époque et le lieu de construction du yacht, ainsi que le nom du constructeur;
-- d.[^5] la longueur, la largeur, le tirant d’eau ou le creux sur quille et le déplacement du yacht;
+- d.[^6] la longueur, la largeur, le tirant d’eau ou le creux sur quille et le déplacement du yacht;
 - e. le genre du yacht et le matériel de construction;
 - f. pour les yachts à voiles, la surface vélique au près et le nombre de mâts, pour les yachts à propulsion mécanique, le nombre, la nature et la puissance des moteurs;
 - g. pour les yachts munis d’installations de radiotéléphonie, l’indicatif d’appel.
@@ -65,7 +65,7 @@ Les indications suivantes sont portées sur le feuillet:
 
 ###### Art. 4 Effets de l’immatriculation
 
-<sup>1</sup> Les yachts immatriculés sont soumis aux dispositions des art. 1, 4, 7, 14, al. 2 et 3, 15 et 16 de la loi sur la navigation maritime, ainsi qu’aux autres dispositions de cette loi et de son ordonnance d’exécution du 20 novembre 1956[^6] déclarées applicables par la présente ordonnance; quant à l’application de ces dispositions, ils sont placés sur le même pied que les navires suisses.
+<sup>1</sup> Les yachts immatriculés sont soumis aux dispositions des art. 1, 4, 7, 14, al. 2 et 3, 15 et 16 de la loi fédérale sur la navigation maritime sous pavillon suisse, ainsi qu’aux autres dispositions de cette loi et de l’ordonnance du 20 novembre 1956 sur la navigation maritime[^7] déclarées applicables par la présente ordonnance; quant à l’application de ces dispositions, ils sont placés sur le même pied que les navires suisses.[^8]
 
 <sup>2</sup> L’immatriculation d’un yacht dans le registre suisse des yachts ne touche que sa nationalité et n’exerce aucun effet sur la propriété et les droits réels sur le yacht.
 
@@ -78,32 +78,37 @@ Les indications suivantes sont portées sur le feuillet:
 Seuls peuvent être immatriculés dans le registre suisse des yachts, des bateaux de sport et de plaisance:
 
 - a. propres à être utilisés en mer compte tenu de leurs dimensions, de la nature de leur construction et de leur équipement;
-- b. pour lesquels sont remplies les conditions posées par la présente ordonnance en ce qui concerne la nationalité du propriétaire, l’assurance-responsabilité civile, la dénomination et la procédure;
+- b.[^9] pour lesquels sont remplies les conditions posées par la présente ordonnance en ce qui concerne la propriété, l’assurance-responsabilité civile, la dénomination et la procédure;
 - c. qui ne sont immatriculés dans aucun registre public de l’étranger.
 
-<sup>2</sup> …[^7]
+<sup>2</sup> …[^10]
 
-<sup>3</sup> à <sup>5</sup> …[^8]
+<sup>3 à <sup>5</sup></sup> …[^11]
 
-###### Art. 6 Nationalité
+###### Art. 6[^12] Propriété
 
-<sup>1</sup> Les propriétaires d’un yacht suisse doivent être citoyens suisses ou être une association suisse ayant pour but d’encourager les sports nautiques et la navigation de plaisance. Lorsque le propriétaire a la double nationalité, il ne peut pas faire immatriculer son yacht s’il réside dans l’État dont il est également ressortissant.
+<sup>1</sup> Le propriétaire d’un yacht suisse doit être une personne physique possédant la nationalité suisse ou ayant son domicile en Suisse, ou une personne morale dont le siège est en Suisse.
 
-<sup>2</sup> Une association est considérée comme suisse au sens de la présente ordonnance lorsqu’elle a été créée en vertu des art. 60 et 61 du code civil suisse[^9], qu’elle a été inscrite au registre suisse du commerce, que les deux tiers au moins de ses membres sont des citoyens suisses ayant leur domicile en Suisse, que tous les membres du comité ou d’autres organes de l’association sont des citoyens suisses ayant leur domicile en Suisse, et qu’il n’y a aucun risque que des membres étrangers exercent une influence déterminante sur l’association.
+<sup>2</sup> Les personnes morales doivent de surcroît avoir leur administration effective en Suisse et être inscrites au registre du commerce.
 
 <sup>3</sup> L’Office suisse de la navigation maritime peut exiger que le propriétaire donne des indications sur la manière dont il a financé l’achat du yacht et dont il assure le financement de son exploitation.
-
-<sup>4</sup> Le propriétaire doit déclarer par écrit qu’il ne dissimule ni ne tait aucun fait relatif à une influence étrangère sur le yacht.
 
 ###### Art. 7 Navigabilité
 
 <sup>1</sup> Le yacht doit être en mesure de tenir la mer, être construit et équipé de manière adéquate. L’Office suisse de la navigation maritime peut exiger la présentation d’un certificat de navigabilité établi par une autorité ou un organisme reconnu. Après avoir entendu les milieux intéressés, il établit des directives sur l’équipement des yachts, dont les exigences doivent, pour le moins, correspondre à celles qui sont prescrites pour les bateaux de sport et de plaisance naviguant sur les eaux intérieures suisses.
 
-<sup>2</sup> Les prescriptions du droit des télécommunications s’appliquent à la mise en place et à l’exploitation d’installations de télécommunication.[^10]
+<sup>2</sup> Les prescriptions du droit des télécommunications s’appliquent à la mise en place et à l’exploitation d’installations de télécommunication.[^13]
 
 ###### Art. 8 Assurance-responsabilité civile
 
-<sup>1</sup> Le propriétaire d’un yacht suisse doit conclure et maintenir auprès d’une société d’assurance autorisée par le Conseil fédéral à exercer son activité en Suisse, une assurance-responsabilité civile pour son yacht, qui couvre sa responsabilité pour la conduite et l’exploitation de ce yacht.
+<sup>1</sup> Le propriétaire d’un yacht suisse doit conclure et maintenir auprès d’une société d’assurance admise par l’Autorité fédérale de surveillance des marchés financiers à opérer en Suisse, une assurance-responsabilité civile pour son yacht, qui couvre sa responsabilité pour la conduite et l’exploitation de ce yacht.[^14]
+
+<sup>1bis</sup>
+
+Il peut demander que la couverture d’assurance conclue auprès d’une compagnie d’assurance ayant son siège à l’étranger soit exceptionnellement reconnue comme équivalente par l’Office suisse de la navigation maritime, à condition que:
+
+- a. les compagnies d’assurance admises par l’Autorité fédérale de surveillance des marchés financiers à opérer en Suisse n’offrent pas la protection requise;
+- b. le yacht dispose déjà d’une couverture d’assurance suffisante dans l’un des pays riverains d’eaux frontalières (lac de Constance, lac Majeur, lac Léman).[^15]
 
 <sup>2</sup> L’assurance doit couvrir la responsabilité civile du propriétaire et du conducteur du bateau ainsi que des personnes pour lesquelles le propriétaire est responsable.
 
@@ -119,7 +124,7 @@ Il est possible d’exclure de l’assurance:
 L’assurance doit couvrir les droits à indemnisation des personnes lésées au moins jusqu’à concurrence des montants suivants:
 
 - a. s’il y a une limitation légale de la responsabilité, au moins jusqu’à concurrence de la limite fixée;
-- b.[^11] dans les autres cas, à raison de 5 millions de francs par événement, pour l’ensemble des dommages corporels et matériels.
+- b.[^16] dans les autres cas, à raison de 5 millions de francs par événement, pour l’ensemble des dommages corporels et matériels.
 
 ###### Art. 9 Dénomination du yacht
 
@@ -140,13 +145,13 @@ L’assurance doit couvrir les droits à indemnisation des personnes lésées au
 À l’appui de la demande, il y a lieu de joindre:
 
 - a. pour les personnes physiques, l’acte d’origine ou le passeport du propriétaire;
-- b. pour les associations, les statuts, l’extrait du registre du commerce, la liste des membres avec indication de leur nationalité et de leur domicile, la composition des organes de l’association avec indication du lieu d’origine et du domicile des personnes constituant ces organes;
+- b.[^17] pour les personnes morales, l’extrait du registre du commerce;
 - c. le titre de propriété;
 - d. une attestation prouvant que le yacht, s’il était immatriculé dans un registre public à l’étranger, a été radié de ce registre, ou que la radiation interviendra au moment de l’enregistrement en Suisse;
 - e. une déclaration écrite du propriétaire établissant qu’il n’a pas requis et ne se propose pas de requérir l’enregistrement du yacht dans un registre public à l’étranger;
 - f. une déclaration écrite du propriétaire précisant qu’il a équipé le yacht selon l’art. 7 de la présente ordonnance, et que cet équipement sera maintenu en parfait état;
 - g. une attestation de la société d’assurance établissant que l’assurance-responsabilité civile requise a été conclue;
-- h. une déclaration selon l’art. 6, al. 4, de la présente ordonnance.
+- h.[^18] …
 
 ## Certificat de pavillon
 
@@ -160,15 +165,15 @@ L’assurance doit couvrir les droits à indemnisation des personnes lésées au
 
 ###### Art. 12 Durée de la validité
 
-<sup>1</sup> Le certificat de pavillon est valable trois ans.
+<sup>1</sup> Le certificat de pavillon est valable cinq ans.[^19]
 
 <sup>2</sup> Aussi longtemps que les conditions dont dépend l’immatriculation d’un yacht dans le registre suisse des yachts sont remplies, le certificat de pavillon peut être, selon le cas, prorogé, modifié ou remplacé. Les dispositions des al. 2, 3 (1<sup>re</sup> phrase) et 4 de l’art. 43 de la loi sur la navigation maritime s’appliquent par analogie.
 
 <sup>3</sup> Le certificat de pavillon perd sa validité avec la radiation du yacht dans le registre suisse des yachts; il doit être immédiatement restitué à l’Office suisse de la navigation maritime ou au consulat de Suisse le plus proche. L’art. 147 de la loi sur la navigation maritime est applicable.
 
-## Attestation de pavillon[^12]
+## Attestation de pavillon[^20]
 
-###### Art. 12a[^13]
+###### Art. 12a[^21]
 
 <sup>1</sup> L’attestation suisse de pavillon atteste qu’un bateau qui n’est pas en état de tenir la mer a le droit et l’obligation de naviguer sous pavillon suisse.
 
@@ -180,7 +185,7 @@ L’Office suisse de la navigation maritime délivre, à la demande du propriét
 - b. le bateau ne remplit pas les conditions dont dépend l’immatriculation dans le registre suisse des yachts, et
 - c.
   le bateau:
-  - 1. est immatriculé dans un registre en Suisse selon les prescriptions de la loi fédérale du 3 octobre 1975 sur la navigation intérieure[^14], et est au bénéfice d’un permis de navigation valable, ou
+  - 1. est immatriculé dans un registre en Suisse selon les prescriptions de la loi fédérale du 3 octobre 1975 sur la navigation intérieure[^22], et est au bénéfice d’un permis de navigation valable, ou
   - 2. est stationné en permanence à l’étranger et est au bénéfice d’un certificat de sécurité approprié.
 
 <sup>3</sup> Les prescriptions relatives aux yachts s’appliquent par analogie aux bateaux qui sont au bénéfice d’une attestation de pavillon.
@@ -189,7 +194,7 @@ L’Office suisse de la navigation maritime délivre, à la demande du propriét
 
 ###### Art. 13 Dans les cas particuliers
 
-<sup>1</sup> Le yacht est radié du registre suisse des yachts à la demande du propriétaire. Celui-ci doit demander immédiatement la radiation et restituer le certificat de pavillon lorsqu’il aliène le yacht ou est privé durablement de son pouvoir de disposition ou lorsque le yacht n'est durablement plus en mesure de tenir la mer.[^15]
+<sup>1</sup> Le yacht est radié du registre suisse des yachts à la demande du propriétaire. Celui-ci doit demander immédiatement la radiation et restituer le certificat de pavillon lorsqu’il aliène le yacht ou est privé durablement de son pouvoir de disposition ou lorsque le yacht n’est durablement plus en mesure de tenir la mer.[^23]
 
 <sup>2</sup>
 
@@ -204,11 +209,11 @@ L’Office suisse de la navigation maritime ordonne la radiation d’un yacht da
 La radiation peut en outre être ordonnée lorsque:
 
 - a. la modification d’un fait devant être obligatoirement annoncé n’a pas été communiquée;
-- b. le propriétaire ou le conducteur du bateau a violé de manière répétée ou gravement les prescriptions de la présente ordonnance ou des dispositions déclarées applicables de la loi sur la navigation maritime ou de son ordonnance d’exécution[^16], ou lorsqu’un acte contraire aux intérêts généraux de la Confédération a été commis.
+- b. le propriétaire ou le conducteur du bateau a violé de manière répétée ou gravement les prescriptions de la présente ordonnance ou des dispositions déclarées applicables de la loi sur la navigation maritime ou de son ordonnance d’exécution[^24], ou lorsqu’un acte contraire aux intérêts généraux de la Confédération a été commis.
 
 ###### Art. 14 En raison de mesures extraordinaires
 
-Les art. 6, al. 1, let. *a*, et 145, al. 2, de la loi sur la navigation maritime sont applicables aux yachts suisses. Outre les mesures prises en vertu de l’art. 6, al. 2, le Conseil fédéral peut fermer le registre suisse des yachts et ordonner la radiation des yachts qui y sont immatriculés.
+Les art. 6, al. 1[^25], et 145, al. 2, de la loi sur la navigation maritime sont applicables aux yachts suisses. Outre les mesures prises en vertu de l’art. 6, al. 2, le Conseil fédéral peut fermer le registre suisse des yachts et ordonner la radiation des yachts qui y sont immatriculés.
 
 # Navigation de yachts suisses en mer
 
@@ -218,9 +223,9 @@ Les art. 6, al. 1, let. *a*, et 145, al. 2, de la loi sur la navigation maritime
 
 <sup>1</sup> Le propriétaire d’un yacht suisse est simultanément armateur de son yacht au sens de la loi sur la navigation maritime; lorsque les dispositions de la loi applicables aux yachts visent les armateurs, elles s’appliquent également au propriétaire du yacht.
 
-<sup>2</sup> Le propriétaire d’un yacht suisse répond des dommages occasionnés à des tiers par l’exploitation du bateau selon les dispositions des art. 48, 49 et 121 de la loi sur la navigation maritime, ainsi que des art. 41 et suivants du code des obligations[^17]; toutefois, le montant maximum jusqu’à concurrence duquel il en répond se calcule dans chaque cas compte tenu d’un tonnage d’au moins 300 tonneaux de jauge brute du yacht. Les art. 45 à 62 et 70 à 72 de l’ordonnance d’exécution du 20 novembre 1956 de la loi sur la navigation maritime[^18] s’appliquent à la procédure touchant la limitation de la responsabilité.[^19]
+<sup>2</sup> Le propriétaire d’un yacht suisse répond des dommages occasionnés à des tiers par l’exploitation du bateau selon les dispositions des art. 48, 49 et 121 de la loi sur la navigation maritime, ainsi que des art. 41 et suivants du code des obligations[^26]; toutefois, le montant maximum jusqu’à concurrence duquel il en répond se calcule dans chaque cas compte tenu d’un tonnage d’au moins 300 tonneaux de jauge brute du yacht. Les art. 45 à 62 et 70 à 72 de l’ordonnance d’exécution du 20 novembre 1956 de la loi sur la navigation maritime[^27] s’appliquent à la procédure touchant la limitation de la responsabilité.[^28]
 
-###### Art. 16 Exploitation et. conduite du bateau
+###### Art. 16 Exploitation et conduite du bateau
 
 <sup>1</sup> Le propriétaire d’un yacht suisse doit le conduire lui-même ou en confier la conduite à un conducteur. Une association doit en particulier désigner un conducteur responsable. Un étranger ne peut être désigné comme conducteur que dans la mesure où sa nomination n’équivaut pas à éluder les prescriptions sur la nationalité.
 
@@ -228,13 +233,15 @@ Les art. 6, al. 1, let. *a*, et 145, al. 2, de la loi sur la navigation maritime
 
 <sup>3</sup> Les dispositions de conventions internationales, les règles et les usages de la navigation maritime ratifiés par la Suisse ou déclarés applicables s’appliquent à la conduite et à l’exploitation d’un yacht suisse lorsqu’ils visent également de tels bateaux.
 
+<sup>4</sup> Les art. 9 à 11*c* de l’ordonnance du 20 novembre 1956 sur la navigation maritime[^29] s’appliquent par analogie à la conduite et à l’exploitation des yachts suisses; quant à l’application de ces dispositions, les yachts suisses sont placés sur le même pied que les navires suisses.[^30]
+
 ###### Art. 17 Transport contre rémunération
 
 Le transport professionnel de personnes ou de marchandises est interdit sur des yachts suisses.
 
-###### Art. 18 Exploitation par des tiers[^20]
+###### Art. 18 Exploitation par des tiers[^31]
 
-<sup>1</sup> Un yacht suisse peut exceptionnellement être confié à des tiers lorsque cela n’équivaut pas à éluder les prescriptions touchant la nationalité du propriétaire. La cession à titre professionnel est interdite.[^21]
+<sup>1</sup> Un yacht suisse peut exceptionnellement être confié à des tiers lorsque cela n’équivaut pas à éluder les prescriptions touchant la nationalité du propriétaire. La cession à titre professionnel est interdite.[^32]
 
 <sup>2</sup> Le propriétaire reste responsable de l’exploitation du yacht. Il répond des dommages occasionnés par cette exploitation selon les dispositions de la loi sur la navigation maritime et de la présente ordonnance.
 
@@ -244,17 +251,17 @@ Le transport professionnel de personnes ou de marchandises est interdit sur des 
 
 <sup>1</sup> Tout conducteur d’un yacht suisse doit, pour le conduire, être au bénéfice d’un certificat de capacité.
 
-<sup>2</sup> L’examen doit avoir lieu devant une association nautique ou une école de navigation maritime reconnue par l’Office suisse de la navigation maritime comme organe d’examen.[^22]
+<sup>2</sup> L’examen doit avoir lieu devant une association nautique ou une école de navigation maritime reconnue par l’Office suisse de la navigation maritime comme organe d’examen.[^33]
 
-<sup>3</sup> L’Office suisse de la navigation maritime établit les règles relatives à l’examen des conducteurs de bateau et à la reconnaissance des organes d’examen.[^23]
+<sup>3</sup> L’Office suisse de la navigation maritime établit les règles relatives à l’examen des conducteurs de bateau et à la reconnaissance des organes d’examen.[^34]
 
-<sup>4</sup> L’organe d'examen établit le certificat de capacité après que les épreuves ont été subies avec succès. Il ne doit faire aucune distinction entre membres et non-membres.[^24]
+<sup>4</sup> L’organe d’examen établit le certificat de capacité après que les épreuves ont été subies avec succès. Il ne doit faire aucune distinction entre membres et non-membres.[^35]
 
 ## Droits et obligations du conducteur de bateau
 
 ###### Art. 20 Dispositions applicables
 
-<sup>1</sup> Les dispositions des art. 51, al. 1 et 2, 52, 53, 54, al. 1, 55, al. 1 et 3, 58, 71, 119, al. 1, 124*a* et 151*a* de la loi fédérale sur la navigation maritime sous pavillon suisse s’appliquent par analogie au conducteur d’un yacht suisse.[^25]
+<sup>1</sup> Les dispositions des art. 51, al. 1 et 2, 52, 53, 54, al. 1, 55, al. 1 et 3, 58, 71, 119, al. 1, 124*a* et 151*a* de la loi fédérale sur la navigation maritime sous pavillon suisse s’appliquent par analogie au conducteur d’un yacht suisse.[^36]
 
 <sup>2</sup> L’Office suisse de la navigation maritime détermine, compte tenu de la nature, de la grandeur et du type de construction d’un yacht, les papiers qui doivent être conservés à bord en sus du certificat de pavillon, et que le conducteur du bateau doit veiller à tenir à jour.
 
@@ -262,19 +269,13 @@ Le transport professionnel de personnes ou de marchandises est interdit sur des 
 
 ###### Art. 21
 
-<sup>1</sup> Lorsque le propriétaire d’un yacht suisse engage, pour le conduire, un chef de bord, des officiers ou des marins avec lesquels s’établissent des rapports de service, les dispositions des art. 82 à 86 et 162 de la loi sur la navigation maritime, ainsi que les art. 16, 33, 34, 41, al. 1, 42, al. 2, et 43 de l’ordonnance y relative[^26] s’appliquent par analogie. Pour le reste, les dispositions du code des obligations[^27] concernant le contrat de travail sont applicables.
+<sup>1</sup> Lorsque le propriétaire d’un yacht suisse engage, pour le conduire, un chef de bord, des officiers ou des marins avec lesquels s’établissent des rapports de service, les dispositions des art. 82 à 86 et 162 de la loi sur la navigation maritime, ainsi que les art. 16, 33, 34, 41, al. 1, 42, al. 2, et 43 de l’ordonnance y relative[^37] s’appliquent par analogie. Pour le reste, les dispositions du code des obligations[^38] concernant le contrat de travail sont applicables.
 
-<sup>2</sup> Toutes les dispositions de la loi sur la navigation maritime et de l’ordonnance y relative[^28] qui concernent les conditions de travail s’appliquent aux yachts ayant 300 tonneaux de jaugeage brut ou plus.
+<sup>2</sup> Toutes les dispositions de la loi sur la navigation maritime et de l’ordonnance y relative[^39] qui concernent les conditions de travail s’appliquent aux yachts ayant 300 tonneaux de jaugeage brut ou plus.
 
-## …
+###### Art. 22 et 23[^40]
 
-###### Art. 22[^29]
-
-## …
-
-###### Art. 23[^30]
-
-## Dispositions finales
+# Dispositions finales
 
 ###### Art. 24
 
@@ -286,29 +287,39 @@ Le transport professionnel de personnes ou de marchandises est interdit sur des 
 [^2]: RS 747.30
 [^3]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2567).
 [^4]: Nouvelle teneur selon le ch. II 75 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^5]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 1976, en vigueur depuis le 15 oct. 1976 (RO 1976 1893).
-[^6]: RS 747.301
-[^7]: Abrogé par le ch. I de l’O du 20 mai 2009, avec effet au 1er juillet 2009 (RO 2009 2567).
-[^8]: Introduits par le ch. I de l’O du 19 oct. 1983 (RO 1983 1385). Abrogés par le ch. I de l’O du 20 mai 2009, avec effet au 1er juillet 2009 (RO 2009 2567).
-[^9]: RS 210
-[^10]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2567).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2567).
-[^12]: Introduit par le ch. I de l’O du 20 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2567).
-[^13]: Introduit par le ch. I de l’O du 20 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2567).
-[^14]: RS 747.201
-[^15]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2567).
-[^16]: RS 747.301
-[^17]: RS 220
-[^18]: RS 747.301
-[^19]: RO 1972 904
+[^5]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 567).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 1976, en vigueur depuis le 15 oct. 1976 (RO 1976 1893).
+[^7]: RS 747.301
+[^8]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 567).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 567).
+[^10]: Abrogé par le ch. I de l’O du 20 mai 2009, avec effet au 1er juillet 2009 (RO 2009 2567).
+[^11]: Introduits par le ch. I de l’O du 19 oct. 1983 (RO 1983 1385). Abrogés par le ch. I de l’O du 20 mai 2009, avec effet au 1er juillet 2009 (RO 2009 2567).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 567).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2567).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 567).
+[^15]: Introduit par le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 567).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2567).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 567).
+[^18]: Depuis l’entrée en vigueur le 1er janv. 2025 de la mod. du 9 oct. 2024, cette let. est sans objet (voir RO 2024 567).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 567).
 [^20]: Introduit par le ch. I de l’O du 20 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2567).
-[^21]: 2e phrase introduite par le ch. I de l’O du 12 mai 1993, en vigueur depuis le 1er juillet 1993 (RO 1993 1892).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2567).
+[^21]: Introduit par le ch. I de l’O du 20 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2567).
+[^22]: RS 747.201
 [^23]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2567).
-[^24]: Introduit par le ch. I de l’O du 20 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2567).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 15 mars 2021 (RO 2021 69).
-[^26]: RS 747.301
-[^27]: RS 220
-[^28]: RS 747.301
-[^29]: Abrogé par le ch. I de l’O du 20 mai 2009, avec effet au 1er juillet 2009 (RO 2009 2567).
-[^30]: Abrogé par le ch. I de l’O du 20 mai 2009, avec effet au 1er juillet 2009 (RO 2009 2567).
+[^24]: RS 747.301
+[^25]: Le renvoi a été adapté au 1er juin 2017 en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^26]: RS 220
+[^27]: RS 747.301
+[^28]: RO 1972 904
+[^29]: RS 747.301
+[^30]: Introduit par le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 567).
+[^31]: Introduit par le ch. I de l’O du 20 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2567).
+[^32]: 2e phrase introduite par le ch. I de l’O du 12 mai 1993, en vigueur depuis le 1er juillet 1993 (RO 1993 1892).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2567).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2567).
+[^35]: Introduit par le ch. I de l’O du 20 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2567).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 15 mars 2021 (RO 2021 69).
+[^37]: RS 747.301
+[^38]: RS 220
+[^39]: RS 747.301
+[^40]: Abrogés par le ch. I de l’O du 20 mai 2009, avec effet au 1er juillet 2009 (RO 2009 2567).
