@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "121.31"
 title: "Verordnung zum kantonalen Bürgerrechtsgesetz"
 lang: "de"
-version: "2009-09-27"
-source: "https://bgs.zg.ch/api/de/texts_of_law/121.31/versions/700/show_as_json"
+version: "2025-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/121.31/versions/2663/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20184"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum kantonalen Bürgerrechtsgesetz \*
 
 (kant. BüV)
 
-Vom 25. November 1992 (Stand 27. September 2009)
+Vom 25. November 1992 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -66,6 +66,14 @@ beschliesst:
 
 <sup>3</sup> Sind die nach Abs. 1 Ziffern 2 und 3 verlangten Ausweise nicht oder nur sehr schwer erhältlich, so kann die Direktion des Innern von deren Vorlegung befreien.
 
+###### § 6a \* Zweifel über genügende Sprachkenntnisse
+
+<sup>1</sup> Zweifel gemäss § 5 Abs. 5 des Gesetzes [^3] liegen insbesondere dann vor, wenn die Direktion des Innern oder der Bürgerrat im Rahmen der persönlichen Gespräche feststellt, dass die Bewerberin bzw. der Bewerber nicht über genügende Sprachkenntnisse verfügt.
+
+<sup>2</sup> Liegen Zweifel nach Abs. 1 vor, ist ein neuer Sprachnachweis im Sinne von § 5 Abs. 6 Bst. d des Gesetzes zu absolvieren. Der Zivilstands- und Bürgerrechtsdienst führt eine Liste der anerkannten Stellen nach § 5 Abs. 5 des Gesetzes.
+
+<sup>3</sup> Die Kosten des Sprachnachweises im Sinne von § 5 Abs. 6 Bst. d des Gesetzes sind von der Bewerberin oder dem Bewerber zu tragen.
+
 ###### § 7 \* Behandlung und Weiterleitung
 
 <sup>1</sup> Für die Behandlung der Bürgerrechtsgesuche von Ausländerinnen oder Ausländern seitens des Bürgerrates und für deren Weiterleitung an die Direktion des Innern gelten sinngemäss die Bestimmungen des § 4.
@@ -84,24 +92,16 @@ beschliesst:
 
 <sup>1</sup> Die Erteilung des Gemeinde- und des Kantonsbürgerrechts an Bürgerinnen oder Bürger anderer Kantone und an Ausländerinnen oder Ausländer ist von der Direktion des Innern den Eingebürgerten und folgenden Stellen mitzuteilen:
 
-- a) dem Sonderzivilstandsamt des Kantons Zug (Art. 41 Bst. a ZStV[^3]);
+- a) dem Sonderzivilstandsamt des Kantons Zug (Art. 41 Bst. a ZStV[^4]);
 - b) dem Bürgerrat der Einbürgerungsgemeinde;
 - c) dem Bürgerrat bzw. Gemeinderat des bisherigen schweizerischen Heimatortes resp. der bisherigen schweizerischen Heimatorte;
 - d) \* dem Amt für Migration und dem Bundesamt für Migration, sofern die Gesuchstellerin oder der Gesuchsteller Ausländerin oder Ausländer war.
 
 ## 1.5. Heimatausweise
 
-###### § 10a \* Heimatausweis: Zweck, Ausstellung und Gültigkeit
+###### § 10a \* …
 
-<sup>1</sup> Mit dem Heimatausweis bestätigt die Einwohnerkontrolle den Aufenthalt im Sinne einer Aufenthaltsgemeinde gemäss Art. 3 lit. c des Registerharmonisierungsgesetzes[^4].
-
-<sup>2</sup> Heimatausweise werden auf Grund der hinterlegten Heimatscheine ausgestellt.
-
-<sup>3</sup> Heimatausweise gelten nur in der Schweiz und während höchstens eines Jahres. In Ausnahmefällen, insbesondere für Heimaufenthalte und zu Studienzwecken, kann der Heimatausweis auch für eine längere Zeit ausgestellt werden.
-
-###### § 10b \* Kontrolle
-
-<sup>1</sup> Die Kontrolle über abgegebene Heimatausweise ist Aufgabe der Schriftenkontrolle, welche von der Einwohnerkontrolle geführt wird.
+###### § 10b \* …
 
 # 2. Verlust des Bürgerrechts durch Verzicht
 
@@ -140,11 +140,7 @@ beschliesst:
 
 <sup>1</sup> Die Bürgergemeinden haben die bestehenden gemeindlichen Einbürgerungsreglemente bis längstens innerhalb eines Jahres nach Inkrafttreten des Gesetzes an dieses sowie an die Vollziehungsverordnung anzupassen.
 
-###### § 16 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt sofort in Kraft.
-
-<sup>2</sup> Auf den Zeitpunkt des Inkrafttretens wird die Vollziehungsverordnung zum Gesetz betreffend Erwerb und Verlust des Gemeinde- und des Kantonsbürgerrechts vom 3. Juni 1966[^8] aufgehoben.
+###### § 16 \* …
 
 GS 24, 139
 
@@ -171,6 +167,10 @@ GS 24, 139
 | 26.01.2010 | 27.09.2009 | § 12 | totalrevidiert | GS 30, 415 |
 | 26.01.2010 | 27.09.2009 | § 13 | totalrevidiert | GS 30, 415 |
 | 26.01.2010 | 27.09.2009 | § 14 | totalrevidiert | GS 30, 415 |
+| 17.12.2024 | 01.01.2025 | § 6a | eingefügt | GS 2024/082 |
+| 17.12.2024 | 01.01.2025 | § 10a | aufgehoben | GS 2024/082 |
+| 17.12.2024 | 01.01.2025 | § 10b | aufgehoben | GS 2024/082 |
+| 17.12.2024 | 01.01.2025 | § 16 | aufgehoben | GS 2024/082 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -185,22 +185,25 @@ GS 24, 139
 | § 4 | 26.01.2010 | 27.09.2009 | totalrevidiert | GS 30, 415 |
 | § 5 | 26.01.2010 | 27.09.2009 | totalrevidiert | GS 30, 415 |
 | § 6 | 26.01.2010 | 27.09.2009 | totalrevidiert | GS 30, 415 |
+| § 6a | 17.12.2024 | 01.01.2025 | eingefügt | GS 2024/082 |
 | § 7 | 26.01.2010 | 27.09.2009 | totalrevidiert | GS 30, 415 |
 | § 8 | 26.01.2010 | 27.09.2009 | totalrevidiert | GS 30, 415 |
 | § 9 | 26.01.2010 | 27.09.2009 | aufgehoben | GS 30, 415 |
 | § 10 | 26.01.2010 | 27.09.2009 | totalrevidiert | GS 30, 415 |
 | § 10 Abs. 1, d) | 26.01.2010 | 27.09.2009 | geändert | GS 30, 415 |
 | § 10a | 26.01.2010 | 27.09.2009 | totalrevidiert | GS 30, 415 |
+| § 10a | 17.12.2024 | 01.01.2025 | aufgehoben | GS 2024/082 |
 | § 10b | 26.01.2010 | 27.09.2009 | totalrevidiert | GS 30, 415 |
+| § 10b | 17.12.2024 | 01.01.2025 | aufgehoben | GS 2024/082 |
 | § 12 | 26.01.2010 | 27.09.2009 | totalrevidiert | GS 30, 415 |
 | § 13 | 26.01.2010 | 27.09.2009 | totalrevidiert | GS 30, 415 |
 | § 14 | 26.01.2010 | 27.09.2009 | totalrevidiert | GS 30, 415 |
+| § 16 | 17.12.2024 | 01.01.2025 | aufgehoben | GS 2024/082 |
 
 [^1]: BGS 121.3
 [^2]: SR 211.112.2
-[^3]: SR 211.112.2
-[^4]: SR 431.02
+[^3]: BGS 121.3
+[^4]: SR 211.112.2
 [^5]: SR 211.112.2
 [^6]: SR 211.112.2
 [^7]: SR 211.112.2
-[^8]: GS 19, 155
