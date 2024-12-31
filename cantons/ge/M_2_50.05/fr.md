@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 50.05"
 title: "Règlement sur la vigne et les vins de Genève"
 lang: "fr"
-version: "2020-06-24"
-source: "https://www.lexfind.ch/tolv/247024/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249952/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31820"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 24 juin 2020
+Dernières modifications au 1er janvier 2025
 
 Règlement sur la vigne et les vins
 de Genève
@@ -283,7 +283,7 @@ des vendanges.
 2 L'arrêté de mise à ban est publié dans la Feuille d'avis officielle et fait l'objet d'affichage dans les communes.
 3 Des panneaux d'information sont placés par les communes sur les principaux accès aux vignes.
 4 Durant la période de mise à ban, l'accès aux vignes est interdit sans autorisation écrite de l'exploitant.
-5 La surveillance est assurée par les agents de l’office cantonal(8); le concours des agents de la police municipale,
+5 La surveillance est assurée par les agents de l’office cantonal (8); le concours des agents de la police municipale,
 ainsi que celui des gardes auxiliaires des communes, peut également être requis. (5)
 
 Titre III
@@ -365,15 +365,21 @@ l'étiquette principale, soit en toutes lettres, soit sous la forme agrégée «
 géographique de l'appellation doit être mentionné à proximité immédiate de l'une ou l'autre de ces indications.
 Art. 32(7) Cépages autorisés
 Seuls sont admis en AOC les cépages figurant en annexe du présent règlement.
-Art. 33
-Cépages à l'essai
-1 L'introduction de toute nouvelle variété de cépage en AOC doit faire l'objet d'une requête auprès de l’office
-cantonal(8), qui conclut à cet effet une convention d'essai avec l'exploitant.
-2 La durée de l'essai est en principe de 15 ans. (10)
-3 Pendant la durée de l'essai, la nouvelle variété de cépage peut prétendre exclusivement à l'AOC Genève.
-4 En fonction de l'aptitude de la nouvelle variété à produire des vins de qualité, le requérant peut solliciter auprès
-de l’office cantonal(8) l'introduction de cette nouvelle variété dans la liste cantonale des cépages autorisés en
-AOC.
+Art. 33(11) Admission temporaire d'un cépage en AOC Genève
+Demande d'admission temporaire
+1 Tout exploitant peut demander à l'office cantonal l'admission temporaire en AOC Genève d'un cépage planté
+sur le territoire du canton ne figurant pas dans la liste des cépages autorisés prévue à l'article 32, pour autant :
+a) que le cépage soit enregistré dans le registre des vignes;
+b) qu'un minimum de 1 000 m² de surface soit planté pour l'ensemble du canton.
+Admission temporaire
+2 En cas de préavis favorable de l'Interprofession, l'office cantonal introduit le cépage visé à l’alinéa 1 dans la
+liste des cépages admis temporairement en AOC Genève.
+3 L'admission temporaire en AOC Genève est accordée pour une période de 15 ans au maximum.
+4 A l'échéance de la période prévue à l'alinéa 3, le cépage perd son admission temporaire en AOC Genève.
+Après un délai de 10 ans, une nouvelle demande d'admission temporaire en AOC Genève peut être sollicitée
+selon la procédure prévue à l'alinéa 1.
+5 Une liste des cépages admis temporairement en AOC Genève, mentionnant la date d'échéance pour chacun
+de ces cépages, est publiée annuellement par l'office cantonal.
 Art. 34
 Méthodes de culture autorisées
 1 La densité de plantation doit s'élever à 4 000 pieds/hectare au minimum ou le système de conduite doit
@@ -393,17 +399,16 @@ Section 2(7)
 Procédés de vinification des AOC
 
 Art. 36A(7) Principe
+Source SILGENEVE PUBLIC, 6
+
+rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
 Les procédés de vinification doivent correspondre aux pratiques et traitements œnologiques admis par le droit
 fédéral, sous réserve des limites prévues par le présent règlement.
 Art. 36B(7) Coupage
 1 Les vins AOC ne peuvent être coupés qu'avec des vins suisses de même classe et de même couleur.
 2 Le coupage des vins AOC Premier cru n'est autorisé qu'avec des vins genevois de même classe et de même
 couleur.
-Source SILGENEVE PUBLIC, 6
-
-rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
 3 Demeurent en outre réservées les prescriptions prévues par le droit fédéral.
-
 Art. 36C(7) Assemblage
 Les vins AOC ne peuvent être assemblés qu'avec des vins de même classe.
 Art. 36D(7) Enrichissement
@@ -444,13 +449,19 @@ Commission de dégustation des AOC
 3 Elle tient un procès-verbal de ses séances, qui est transmis, dans les 15 jours, au service de la consommation
 et des affaires vétérinaires et à l’office cantonal(8).
 4 Elle peut procéder à une analyse chimique des vins pour étayer les conclusions issues de la dégustation.
+5 Sur demande de l'office cantonal, elle donne son avis sur les aptitudes organoleptiques d'un cépage, en vue
+de son introduction dans la liste des cépages autorisés.(11)
 Art. 39
 Echantillons
 1 La commission AOC sélectionne et déguste annuellement au minimum 80 vins.
 2 L'encaveur dont les vins ont été sélectionnés ou, en cas de vente en vrac, le détenteur des vins est tenu de
 les présenter à la dégustation. En cas de refus, les vins ne peuvent pas être commercialisés en AOC.
 3 3 bouteilles de 700 ou 750 ml par vin sélectionné doivent être fournies.
+Source SILGENEVE PUBLIC, 7
+
+rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
 4 La commission AOC assure la conservation des vins dans des conditions adéquates pendant 1 année après
+
 la première dégustation.
 Art. 40
 Demande spontanée de l'encaveur
@@ -460,9 +471,6 @@ Mode de dégustation
 1 Les vins sont dégustés à l'aveugle, par 5 personnes au minimum, avec, pour seules indications, le ou les
 cépages, le millésime et s'ils sont non filtrés.(10)
 2 Les critères suivants sont appréciés, selon la grille de l'Office international de la vigne et du vin (OIV) :
-Source SILGENEVE PUBLIC, 7
-
-rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
 a) visuels : limpidité, aspect;
 b) olfactifs : franchise, intensité, qualité;
 c) gustatifs : franchise, intensité, persistance, qualité;
@@ -509,8 +517,11 @@ supérieure de 9° Oechslé par rapport au minimum autorisé pour l'appellation 
 concerné.
 Art. 47A(7) Réserve
 L'indication « réserve » est admise uniquement si le vin est mis dans le commerce après une période de
-vieillissement d'au moins 18 mois pour les vins rouges et 12 mois pour les vins blancs à partir du 1 er octobre de
+vieillissement d'au moins 18 mois pour les vins rouges et 12 mois pour les vins blancs à partir du 1er octobre de
 l'année de récolte.
+Source SILGENEVE PUBLIC, 8
+
+rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
 Art. 48(10) Sélection de grains nobles
 L'indication « sélection de grains nobles » est autorisée pour les vins élaborés avec des raisins atteints par la
 pourriture noble et dont la teneur minimale naturelle en sucre atteint au minimum 110, 2° Oechslé (26° Brix).
@@ -519,11 +530,7 @@ L'indication « vendange tardive » n'est autorisée que pour les vins issus de 
 après la date usuelle des vendanges et dont la teneur naturelle en sucre doit être d'au minimum 14° Oechslé
 supérieurs à la moyenne cantonale des vins AOC du cépage considéré.
 Art. 50
-
 Vin doux naturel
-Source SILGENEVE PUBLIC, 8
-
-rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
 L'indication « vin doux naturel » n'est autorisée que pour les vins répondant aux exigences en matière de
 rendement et de teneur naturelle en sucre fixés aux articles 54 et 55.
 
@@ -589,6 +596,9 @@ b) autres cépages
 
 1,0 kg/m2
 0,9 kg/m2
+Source SILGENEVE PUBLIC, 9
+
+rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
 
 Art. 56
 Elaboration et conditionnement
@@ -601,9 +611,7 @@ destinés uniquement à la mise en bouteilles de 7,5 décilitres, ainsi que ses 
 Chapitre IV
 
 AOC Genève
-Source SILGENEVE PUBLIC, 9
 
-rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
 Art. 57(2) Aire géographique
 L'aire géographique de l'AOC Genève comprend :
 a) la totalité du territoire du canton de Genève;
@@ -651,32 +659,37 @@ minimales en sucre sont les suivantes :
 a) Chasselas
 15,2°
 61,9°
-b) riesling-sylvaner
-16,0°
-65,4°
-c) Gamay
-17,0°
-69,7°
-d) dornfelder, dunkelfelder, galotta
-17,2°
-70,6°
-e) autres cépages blancs
-17,6°
-72,3°
-f) autres cépages rouges
-18,2°
-75,0°
-2° vins mousseux
-a) cépages blancs
-15,2°
-61,9°
-b) cépages rouges
-17,0°
-69,7°
-Art. 61(10) Normes de limitation de la production
 Source SILGENEVE PUBLIC, 10
 
 rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
+b) riesling-sylvaner
+c) Gamay
+d) dornfelder, dunkelfelder, galotta
+e) autres cépages blancs
+f) autres cépages rouges
+2° vins mousseux
+a) cépages blancs
+b) cépages rouges
+
+16,0°
+17,0°
+17,2°
+17,6°
+18,2°
+
+65,4°
+69,7°
+70,6°
+72,3°
+75,0°
+
+15,2°
+17,0°
+
+61,9°
+69,7°
+
+Art. 61(10) Normes de limitation de la production
 Le rendement autorisé est limité à :
 1° vins tranquilles
 a) chasselas et riesling-sylvaner
@@ -732,6 +745,10 @@ Art. 66(10) Fiche de cave
 L'office cantonal établit une fiche de cave pour chaque encaveur. En plus des mentions requises par
 l'ordonnance fédérale, cette fiche peut comprendre des informations telles que la quantité de raisin récoltée par
 appellation, les données relatives aux lots de vendanges ou le propriétaire de la récolte.
+Source SILGENEVE PUBLIC, 11
+
+rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
+
 Art. 67(10) Comptabilité de cave
 1 Chaque encaveur est tenu de tenir une comptabilité de cave, selon les modalités fixées par l'ordonnance
 fédérale. Les documents doivent être conservés pendant 10 ans.
@@ -746,9 +763,6 @@ Acquits
 Art. 68(10) Acquits
 L'office cantonal établit, sur la base des indications figurant dans le registre des vignes, les acquits de chaque
 exploitant, dès le 1er août, l'acquit comprenant au minimum les informations fixées par l'ordonnance fédérale.
-Source SILGENEVE PUBLIC, 11
-
-rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
 Art. 69(10) Division des acquits
 1 La division des acquits doit être réalisée par l'exploitant, s'il entend, pour un même certificat, livrer du raisin
 auprès de plusieurs encaveurs.
@@ -800,6 +814,9 @@ Art. 73(10) Surveillance de l'autocontrôle
 encourus, peut notamment porter sur les points suivants :
 a) l'organisation et l'exécution de l'autocontrôle ainsi que la formalisation des procédures appliquées;
 b) la disponibilité des acquits relatifs aux lots de vendange;
+Source SILGENEVE PUBLIC, 12
+
+rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
 c) le respect des normes de production et des indications géographiques et l'exactitude du classement des
 lots de vendange;
 d) la séparation adéquate des lots de vendange et leur vinification dans des cuves séparées;
@@ -812,12 +829,7 @@ bulletin de contrôle.
 2 Aux fins de surveillance, les autorités compétentes ont libre accès à tous les locaux des encaveurs et à
 l'ensemble de leurs documents.
 3 Les constatations sont consignées dans une liste de contrôle qui fait office de rapport d'inspection.
-
-Source SILGENEVE PUBLIC, 12
-
-rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
 4 En cas de manquements, l'office cantonal prend les mesures qui s'imposent, telles que le déclassement des
-
 lots de vendange.
 5 L'office cantonal peut déléguer tout ou partie de la surveillance de l'autocontrôle, après consultation de
 l'Interprofession.
@@ -850,7 +862,7 @@ Analyses de vin
 1 Le laboratoire d'œnologie de l’office cantonal(8) procède soit à un programme d'analyses organoleptiques et
 chimiques complet, qui donne droit à des conseils relatifs à la vinification dès la vendange et jusqu'à la mise en
 bouteille, soit à un programme d'analyses partiel qui donne droit uniquement à des analyses chimiques. Des
-analyses complémentaires peuvent également être demandées. (7)
+analyses complémentaires peuvent également être demandées.(7)
 2 Le type de programme est défini par le requérant au début de la campagne.
 3 La campagne débute le 1 er septembre et s'achève le 31 août.
 4 Il appartient à toute personne intéressée de transmettre des échantillons à l’office cantonal(8) et de lui signaler
@@ -866,6 +878,9 @@ a) pH et acidité totale;
 b) anhydride sulfureux libre;
 c) chromatographie;
 d) glucose et fructose;
+Source SILGENEVE PUBLIC, 13
+
+rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
 e) microscopie;
 f) test casse;
 g) acidité volatile;
@@ -878,12 +893,7 @@ Programme partiel d'analyses de vin
 1 Le programme partiel d'analyses de vin comprend certaines analyses chimiques de base. Sont exclus de ce
 programme l'analyse organoleptique, le suivi et les conseils œnologiques.
 2 Ce programme est réservé aux encavages dont l'apport s'élève au minimum à 400 échantillons par campagne.
-Source SILGENEVE PUBLIC, 13
-
-rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
-3 Le
-
-choix des paramètres est décidé par l’office cantonal(8) en fonction du stade de la vinification. Les
+3 Le choix des paramètres est décidé par l’office cantonal(8) en fonction du stade de la vinification. Les
 paramètres de base sont les suivants :
 a) pH et acidité totale;
 b) glucose et fructose;
@@ -934,7 +944,12 @@ Stocks de vins
 1 Les encaveurs établissent annuellement, au 31 décembre, un inventaire des stocks de vins genevois.
 2 Tous les encaveurs domiciliés sur le territoire du canton ou en dehors de ce dernier sont soumis à cette
 déclaration obligatoire, dès qu'ils disposent de vins issus de vendanges genevoises.
+
+Source SILGENEVE PUBLIC, 14
+
+rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
 3 L'état des stocks doit être enregistré et validé dans l'application informatique du contrôle de la vendange, au
+
 plus tard le dernier jour du mois qui suit la date de référence de l'inventaire.(10)
 4 Les données individuelles recueillies sont confidentielles et ne peuvent en aucun cas être transmises à des
 tiers.
@@ -950,11 +965,7 @@ Art. 88
 Intérêts moratoires
 1 Les montants de la contribution au fonds viti-vinicole peuvent porter intérêt au taux de 5% à l'expiration d'un
 délai de 30 jours à compter de la notification du bordereau.
-Source SILGENEVE PUBLIC, 14
-
-rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
 2 L'intérêt se calcule sur tous les montants impayés, pour quelque raison que ce soit, dans la mesure où ils sont
-
 finalement dus.
 Art. 89
 Emoluments
@@ -975,7 +986,7 @@ Art. 91
 Requête
 1 Les encaveurs souhaitant bénéficier de ce système sont tenus d'adresser une requête à l’office cantonal (8),
 laquelle doit parvenir à ce dernier au plus tard le 30 novembre de l'année civile, sous peine d'irrecevabilité.
-2 Ils doivent fournir, sur demande de l’office cantonal (8), toutes indications utiles sur leur situation financière,
+2 Ils doivent fournir, sur demande de l’office cantonal(8), toutes indications utiles sur leur situation financière,
 notamment par la présentation d'une comptabilité d'exploitation, d'éléments fiscaux et d'une attestation des
 offices cantonaux des poursuites et des faillites(9).
 3 L’office cantonal(8) est habilité à procéder à toute vérification utile, en particulier auprès de l'administration
@@ -1003,7 +1014,11 @@ Garantie de l'Etat
 bancaire à un encaveur dont les vins sont bloqués.
 2 La garantie ne peut excéder un montant total de 10 millions de francs et, pour chaque encaveur, au maximum
 le 60% de la valeur du vin bloqué.
-3 La garantie est dégressive et s'éteint automatiquement dans le délai fixé par convention. (10)
+Source SILGENEVE PUBLIC, 15
+
+rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
+3 La garantie est dégressive et s'éteint automatiquement dans le délai fixé par convention.(10)
+
 Art. 94
 Gage en faveur de l'Etat
 1 L'Etat possède un droit de gage préférentiel sur la totalité du vin bloqué.
@@ -1014,9 +1029,6 @@ de la cave. L’Etat peut par ailleurs prendre en tout temps, aux frais de l’e
 4 En cas de nécessité, l'Etat est expressément autorisé à réaliser de gré à gré les gages créés en sa faveur.
 Art. 95(10) Accès aux vins
 L'office cantonal a en tout temps libre accès aux vins bloqués ainsi qu'à la comptabilité de cave.
-Source SILGENEVE PUBLIC, 15
-
-rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
 Art. 96
 Vente des vins bloqués
 1 Toute vente de vin bloqué ne peut être réalisée qu'avec l'accord préalable de l'Etat.
@@ -1049,12 +1061,12 @@ b) programme partiel
 c) analyses et prestations complémentaires :
 1° anhydride sulfureux total; polyphénols totaux,
 intensité colorante et anthocyanes; essais de
-12,50 fr.
 collage
+12,50 fr.
 2° recherche de l'origine des troubles; mise en
 culture, comptage des germes totaux; tests de
-15 fr.
 stabilité
+15 fr.
 Art. 100 Analyses spécifiques
 L'émolument perçu pour les travaux liés aux analyses spécifiques de raisins, de moûts et de jus de fruits est
 fixé forfaitairement à 10 francs par échantillon déposé à l’office cantonal(8).
@@ -1062,17 +1074,20 @@ Art. 101(7)
 Art. 102 Expertises viticoles
 1 Les expertises viticoles font l'objet d'un émolument en fonction du barème suivant :
 a) si la valeur de l'expertise est inférieure ou égale
-à 1 000 fr.
 140 fr.
+à 1 000 fr.
 b) si la valeur de l'expertise est supérieure à 1 000 fr.
-270 fr.
 mais inférieure ou égale à 5 000 fr.
+270 fr.
 c) si la valeur de l'expertise est supérieure à 5 000 fr.
 400 fr.
 mais inférieure ou égale à 10 000 fr.
+Source SILGENEVE PUBLIC, 16
+
+rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
 d) si la valeur de l'expertise est supérieure à
-10 000 fr.
 670 fr.
+10 000 fr.
 2 Les frais extraordinaires occasionnés par une expertise particulièrement complexe peuvent être facturés en
 sus, au prix coûtant.
 Art. 103 Analyse et examen organoleptique des AOC
@@ -1084,15 +1099,10 @@ b) demande spontanée de l'encaveur
 150 fr.
 Art. 104 Requête en autorisation de plantation de nouvelles vignes
 L’office cantonal(8) perçoit les émoluments suivants, fixés en fonction de la surface de plantation requise :
-Source SILGENEVE PUBLIC, 16
-
-rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
 a) jusqu'à 10 000 m2
-b) supérieure à 10 000 m2
-
 150 fr.
+b) supérieure à 10 000 m2
 300 fr.
-
 Art. 105 Extrait du registre des vignes
 1 La délivrance d'un extrait du registre des vignes donne lieu à la perception d'un émolument de base de
 40 francs, lorsque celle-ci ne s'inscrit pas dans le cadre du processus du contrôle de la vendange.
@@ -1143,6 +1153,9 @@ Le règlement d'application de la loi sur la viticulture, du 25 juillet 2001, ai
 genevois, du 28 juin 2000, sont abrogés.
 Art. 110 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+Source SILGENEVE PUBLIC, 17
+
+rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
 Art. 111 Dispositions transitoires
 1 Les cépages à l'essai au sens de l'article 33 sont admis en AOC Premier cru jusqu'au millésime 2011.
 2 Les vins des millésimes 2009 et 2010 issus des aires géographiques de production communales et régionales
@@ -1152,16 +1165,13 @@ a) les exigences applicables aux vins AOC Genève soient respectées;
 b) la totalité de la production provienne de l'aire géographique considérée.
 3 Les vignes sises sur territoire français qui ne figurent pas dans la zone de production définie à l'article 57A,
 lettre b, peuvent prétendre à l'AOC Genève jusqu'au millésime 2013 inclus, sous réserve qu'elles aient bénéficié
-antérieurement et légalement d'une appellation d'origine suisse et respectent les exigences y relatives. (2)
+antérieurement et légalement d'une appellation d'origine suisse et respectent les exigences y relatives.(2)
 Modification du 24 juillet 2013
 4 Jusqu'au 31 décembre 2014, le rendement autorisé des vins mousseux de cépages blancs au sens de l'article
 61, chiffre 2, lettre a, est limité à 104 hl/hectare.(4)
-Source SILGENEVE PUBLIC, 17
-
-rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
 Modifications du 12 octobre 2016
-vins issus des raisins de la vendange 2015 ou antérieures peuvent être élaborés, étiquetés et
-commercialisés selon l'ancien droit jusqu'à épuisement des stocks. (7)
+5 Les vins issus des raisins de la vendange 2015 ou antérieures peuvent être élaborés, étiquetés et
+commercialisés selon l'ancien droit jusqu'à épuisement des stocks.(7)
 6 Les entreprises dont le nom de domaine est formé avec le terme « château » disposent d'un délai de 2 ans à
 compter de l'entrée en vigueur des modifications du 12 octobre 2016 pour se conformer à l'article 29, alinéa 4,
 et adapter leurs étiquettes.(7)
@@ -1172,7 +1182,10 @@ b) deuxième année : 85%.(7)
 Modification du 17 juin 2020
 8 Pour le millésime 2020, la surveillance de l'autocontrôle de la vendange au sens de l'article 73 demeure de la
 compétence du service de la consommation et des affaires vétérinaires.(10)
-5 Les
+Modification du 18 décembre 2024
+9 Les cépages faisant l'objet de conventions d'essai de nouvelle variété de cépage en AOC conclues selon
+l'ancien droit et en cours de validité au moment de l'entrée en vigueur de la modification du 18 décembre 2024
+sont d'office admis temporairement en AOC Genève pour une durée de 15 ans.(11)
 
 ANNEXE(10)
 Liste des cépages européens blancs autorisés en AOC
@@ -1201,6 +1214,9 @@ Liste des cépages européens blancs autorisés en AOC
 23° scheurebe;
 24° sémillon;
 25° sylvaner;
+Source SILGENEVE PUBLIC, 18
+
+rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
 26° viognier.
 Liste des cépages européens rouges autorisés en AOC
 1° ancellotta;
@@ -1218,9 +1234,6 @@ Liste des cépages européens rouges autorisés en AOC
 13° garanoir;
 14° grenache;
 15° malbec;
-Source SILGENEVE PUBLIC, 18
-
-rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
 16° mara;
 17° marselan;
 18° merlot;
@@ -1262,23 +1275,6 @@ a. : 35, 44, 81/b (d. : 81/c-g >> 81/b-f),
 84, 101
 8. n.t. : rectification selon 7C/1, B 2 05 (3/1,
 4/3, 5/1b, 5/4, 6/3, 7/1a, 10/2 phr. 1, 10/4,
-13/1, 13/4, 14/1, 14/2, 20/2, 22, 23/2,
-23/3, 23/4, 24/5, 33/1, 33/2, 33/4, 38/3,
-45/2, 51, 52/1, 57/c, 59/2, 68/1 phr. 1,
-68/3, 69/1, 75/3, 76/1, 77, 78/1, 78/4,
-79/2 phr. 1, 80/3 phr. 1, 87/3, 87/6, 91/1,
-91/2, 91/3, 92/1b, 92/2, 93/3, 95, 96/3,
-97/1, 98, 99 phr. 1, 100, 103 phr. 1, 104
-phr. 1, 107)
-9. n.t. : rectification selon 7C/1, B 2 05
-(91/2)
-10. n. : 5/2, 8/k, 8/l, 61A/2, 61A/3, 72/h, 92A,
-111/8;
-n.t. : cons., 3, 5/1b, 8/b, 8/c, 8/i, 10/1,
-10/2, 10/3, 33/2, 36/2, 41/1, 47, 48, 49,
-54, 55, 60, 61, 62, 64, 66, 67, chap. II du
-titre IV, 68, 69, 70, 71, 72/a, 72/c, 72/d,
-72/e, 73, 75, 76, 87/3, 90/2, 94/2, 95,
 
 Date
 d'adoption
@@ -1313,6 +1309,29 @@ vigueur
 18.02.2019
 
 18.02.2019
+Source SILGENEVE PUBLIC, 19
+
+rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
+13/1, 13/4, 14/1, 14/2, 20/2, 22, 23/2,
+23/3, 23/4, 24/5, 33/1, 33/2, 33/4, 38/3,
+45/2, 51, 52/1, 57/c, 59/2, 68/1 phr. 1,
+68/3, 69/1, 75/3, 76/1, 77, 78/1, 78/4,
+79/2 phr. 1, 80/3 phr. 1, 87/3, 87/6, 91/1,
+91/2, 91/3, 92/1b, 92/2, 93/3, 95, 96/3,
+97/1, 98, 99 phr. 1, 100, 103 phr. 1, 104
+phr. 1, 107)
+9. n.t. : rectification selon 7C/1, B 2 05
+(91/2)
+10. n. : 5/2, 8/k, 8/l, 61A/2, 61A/3, 72/h, 92A,
+111/8;
+n.t. : cons., 3, 5/1b, 8/b, 8/c, 8/i, 10/1,
+10/2, 10/3, 33/2, 36/2, 41/1, 47, 48, 49,
+54, 55, 60, 61, 62, 64, 66, 67, chap. II du
+titre IV, 68, 69, 70, 71, 72/a, 72/c, 72/d,
+72/e, 73, 75, 76, 87/3, 90/2, 94/2, 95,
+96/3, 108, annexe;
+a. : 23/4, 74, 93/3 (d. : 93/4 >> 93/3)
+11. n. : 38/5, 111/9; n.t. : 33
 
 14.05.2019
 
@@ -1322,10 +1341,8 @@ vigueur
 
 24.06.2020
 
-Source SILGENEVE PUBLIC, 19
+18.12.2024
 
-rsGE M 2 50.05: Règlement sur la vigne et les vins de Genève (RVV)
-96/3, 108, annexe;
-a. : 23/4, 74, 93/3 (d. : 93/4 >> 93/3)
+01.01.2025
 
 Source SILGENEVE PUBLIC, 20
