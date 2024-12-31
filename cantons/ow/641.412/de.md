@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.412"
 title: "Ausführungsbestimmungen über den steuerlichen Abzug von Berufskosten bei unselbstständiger Erwerbstätigkeit"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/227758/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249319/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13019"
 format: "pdf"
 ---
@@ -13,40 +13,40 @@ format: "pdf"
 Ausführungsbestimmungen
 über den steuerlichen Abzug von Berufskosten
 bei unselbstständiger Erwerbstätigkeit
-vom 3. Januar 1995 (Stand 1. Januar 2022)
+vom 3. Januar 1995 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 12 der Vollziehungsverordnung zum Steuergesetz (VV
-zum StG) vom 18. November 19941),
+gestützt auf Artikel 12 der Vollziehungsverordnung zum Steuergesetz
+vom 18. November 19941), *
 beschliesst:
 Art. 1
 
 Grundsatz
 
-Als steuerlich abziehbare Berufskosten bei unselbstständiger Erwerbstätigkeit gelten Aufwendungen, die für die Erzielung des Einkommens erforderlich sind und in einem direkten ursächlichen Zusammenhang dazu stehen.
 1
+
+Als steuerlich abziehbare Berufskosten bei unselbstständiger Erwerbstätigkeit gelten Aufwendungen, die für die Erzielung des Einkommens erforderlich sind und in einem direkten ursächlichen Zusammenhang dazu stehen.
+2
 
 Nicht abziehbar sind die vom Arbeitgeber bzw. der Arbeitgeberin oder
 einer Drittperson übernommenen Aufwendungen, der durch die berufliche
 Stellung der Steuerpflichtigen bedingte Privataufwand (sogenannte Standesauslagen) und die Aufwendungen für den Unterhalt der Steuerpflichtigen und deren Familie (Art. 36 Bst. a StG).
-2
-
 Art. 2
 
 Ehegatte und Ehegattin
 
+1
+
 Die Abzüge für Berufskosten stehen jedem unselbstständig erwerbenden Ehegatten und jeder unselbstständig erwerbenden Ehegattin zu. Bei
 Mitarbeit im Beruf, Geschäft oder Gewerbe des Ehegatten oder der Ehegattin sind sie zulässig, wenn ein Arbeitsverhältnis besteht und hierüber
 mit den Sozialversicherungen abgerechnet wird.
-1
-
 Art. 3
 
 Fahrkosten
 
-Als notwendige Kosten für Fahrten zwischen Wohn- und Arbeitsstätte
-können bei Benützung der öffentlichen Verkehrsmittel die tatsächlich entstehenden Auslagen abgezogen werden.
 1
 
+Als notwendige Kosten für Fahrten zwischen Wohn- und Arbeitsstätte
+können bei Benützung der öffentlichen Verkehrsmittel die tatsächlich entstehenden Auslagen abgezogen werden.
 1)
 
 GDB 641.41
@@ -54,40 +54,42 @@ GDB 641.41
 OGS 1995, 57
 
 641.412
-Bei Benützung privater Fahrzeuge sind als notwendige Kosten die Auslagen abziehbar, die bei Benützung der öffentlichen Verkehrsmittel anfallen würden.
 2
+
+Bei Benützung privater Fahrzeuge sind als notwendige Kosten die Auslagen abziehbar, die bei Benützung der öffentlichen Verkehrsmittel anfallen würden.
+3
 
 Steht kein öffentliches Verkehrsmittel zur Verfügung oder ist dessen Benützung aus sachlichen Gründen nicht zumutbar, so können die Kosten
 des privaten Fahrzeugs gemäss den Pauschalen im Anhang abgezogen
 werden. Der Nachweis höherer berufsnotwendiger Kosten bleibt vorbehalten (Art. 9 dieser Ausführungsbestimmungen).
-3
+4
 
 Für die Hin- und Rückfahrt über Mittag ist der Fahrkostenabzug auf die
 Höhe des vollen Abzugs für auswärtige Verpflegung (Art. 4 Abs. 1 dieser
 Ausführungsbestimmungen) beschränkt. *
-4
-
-Der Fahrkostenabzug ist auf Fr. 10 000.– beschränkt. Bei der Fahrkostenbeschränkung werden sämtliche entstandenen Fahrkosten berücksichtigt (öffentliche Verkehrsmittel, Fahrrad, Motorfahrrad, Motorrad, Privatauto inkl. der Fahrkosten bei Wochenaufenthalt). *
 5
 
+Der Fahrkostenabzug ist auf Fr. 10 000.– beschränkt. Bei der Fahrkostenbeschränkung werden sämtliche entstandenen Fahrkosten berücksichtigt (öffentliche Verkehrsmittel, Fahrrad, Motorfahrrad, Motorrad, Privatauto inkl. der Fahrkosten bei Wochenaufenthalt). *
 Art. 3a *
 
 Fahrkosten bei der unentgeltlichen privaten Nutzung von
 Geschäftsfahrzeugen
+
+1
 
 Nutzt die steuerpflichtige Person ein Geschäftsfahrzeug unentgeltlich für
 Fahrten zwischen Wohn- und Arbeitsstätte sowie für weitere private
 Zwecke, so kann anstelle der Abrechnung über die tatsächlichen Kosten
 der privaten Nutzung und des Fahrkostenabzugs nach Artikel 3 eine
 pauschale Fahrkostenberechnung vorgenommen werden.
-1
-
-Bei der pauschalen Fahrkostenberechnung gelten 0,9 Prozent des Kaufpreises des Fahrzeugs als monatliches Einkommen aus dieser Nutzung.
 2
 
+Bei der pauschalen Fahrkostenberechnung gelten 0,9 Prozent des Kaufpreises des Fahrzeugs als monatliches Einkommen aus dieser Nutzung.
 Art. 4
 
 Mehrkosten für Verpflegung
+
+1
 
 Mehrkosten für Verpflegung können gemäss den Pauschalen im Anhang
 abgezogen werden, wobei der Nachweis höherer Kosten ausgeschlossen
@@ -98,49 +100,47 @@ Wohn- und Arbeitsstätte oder wegen kurzer Essenspause eine
 Hauptmahlzeit nicht zu Hause einnehmen kann; oder
 b.
 bei durchgehender Schicht- oder Nachtarbeit.
-1
+2
 
 Nur der halbe Abzug ist zulässig, wenn die Verpflegung vom Arbeitgeber
 oder der Arbeitgeberin verbilligt wird (Beiträge in bar, Abgabe von Gutscheinen usw.) oder wenn sie in einer Kantine, einem Personalrestaurant
 oder einer Gaststätte des Arbeitgebers oder der Arbeitgeberin eingenommen werden kann.
 2
 
-2
-
 641.412
+3
+
 Kein Abzug ist mangels Mehrkosten zulässig, wenn der Arbeitgeber
 oder die Arbeitgeberin bei der Bewertung von Naturalbezügen die von
 den Steuerbehörden festgelegten Ansätze unterschreitet oder wenn sich
 der oder die Steuerpflichtige zu Preisen verpflegen kann, die unter diesen
 Bewertungsansätzen liegen.
-3
+4
 
 Der Schichtarbeit ist die gestaffelte (unregelmässige) Arbeitszeit gleichgestellt, sofern beide Hauptmahlzeiten nicht zur üblichen Zeit zu Hause
 eingenommen werden können.
-4
+5
 
 Die Anzahl Tage mit Schicht- oder Nachtarbeit ist vom Arbeitgeber oder
 der Arbeitgeberin im Lohnausweis anzugeben.
-5
+6
 
 Der Pauschalabzug nach Absatz 1 oder 2 kann nicht gleichzeitig mit jenem nach Art. 7 Abs. 2 dieser Ausführungsbestimmungen beansprucht
 werden.
-6
-
 Art. 5
 
 Übrige Berufskosten
 
-Als übrige Berufskosten können die für die Berufsausübung erforderlichen Auslagen für Berufswerkzeuge (samt EDV-Hard- und -Software),
-Fachliteratur, privates Arbeitszimmer, Berufskleider, besondern Schuhund Kleiderverschleiss, Schwerarbeit usw. als Pauschale gemäss Anhang
-abgezogen werden. Vorbehalten bleiben der Nachweis höherer Kosten
-(Art. 9 dieser Ausführungsbestimmungen) sowie der Abzug der Weiterbildungs- und Umschulungskosten (Art. 6 dieser Ausführungsbestimmungen).
 1
+
+Als übrige Berufskosten können die für die Berufsausübung erforderlichen Auslagen für Berufswerkzeuge (samt EDV-Hard- und -Software),
+Fachliteratur, privates Arbeitszimmer, Berufskleider, besonderen Schuhund Kleiderverschleiss, Schwerarbeit usw. als Pauschale gemäss Anhang
+abgezogen werden. Vorbehalten bleibt der Nachweis höherer Kosten
+(Art. 9 dieser Ausführungsbestimmungen). *
+2
 
 Der Pauschalabzug ist angemessen zu kürzen, wenn die unselbstständige Erwerbstätigkeit bloss während eines Teils des Jahres
 oder als Teilzeitarbeit ausgeübt wird.
-2
-
 Art. 6 *
 
 …
@@ -149,48 +149,49 @@ Art. 7
 
 Auswärtiger Wochenaufenthalt
 
+1
+
 Steuerpflichtige, die an den Arbeitstagen am Arbeitsort bleiben und dort
 übernachten müssen (sogenannter Wochenaufenthalt), jedoch regelmässig für die Freitage an den steuerlichen Wohnsitz zurückkehren, können
 die Mehrkosten für den auswärtigen Aufenthalt abziehen.
-1
+2
 
 Für den Abzug der notwendigen Mehrkosten der auswärtigen Verpflegung werden Pauschalansätze im Anhang festgelegt. Der Nachweis höherer Kosten ist ausgeschlossen.
-2
 
 3
 
 641.412
-Als notwendige Mehrkosten der Unterkunft sind die ortsüblichen Auslagen für ein Zimmer abziehbar. Für Unterkunftskosten bei auswärtigem
-Wochenaufenthalt ist ein Pauschalabzug gemäss Anhang zulässig. Vorbehalten bleibt der Nachweis höherer Kosten.
 3
 
-Als notwendige Fahrkosten sind abziehbar die Kosten der regelmässigen Heimkehr an den steuerlichen Wohnsitz sowie die Fahrkosten zwischen auswärtiger Unterkunft und Arbeitsstätte gemäss Art. 3 dieser Ausführungsbestimmungen.
+Als notwendige Mehrkosten der Unterkunft sind die ortsüblichen Auslagen für ein Zimmer abziehbar. Für Unterkunftskosten bei auswärtigem
+Wochenaufenthalt ist ein Pauschalabzug gemäss Anhang zulässig. Vorbehalten bleibt der Nachweis höherer Kosten.
 4
 
+Als notwendige Fahrkosten sind abziehbar die Kosten der regelmässigen Heimkehr an den steuerlichen Wohnsitz sowie die Fahrkosten zwischen auswärtiger Unterkunft und Arbeitsstätte gemäss Art. 3 dieser Ausführungsbestimmungen.
 Art. 8
 
 Gelegentlicher Nebenerwerb
 
-Für die mit gelegentlicher Nebenerwerbstätigkeit verbundenen Berufskosten ist ein Pauschalabzug gemäss Anhang zulässig. Der Nachweis
-höherer Kosten bleibt vorbehalten (Art. 9 dieser Ausführungsbestimmungen).
 1
 
+Für die mit gelegentlicher Nebenerwerbstätigkeit verbundenen Berufskosten ist ein Pauschalabzug gemäss Anhang zulässig. Der Nachweis
+höherer Kosten bleibt vorbehalten (Art. 9 dieser Ausführungsbestimmungen).
 Art. 9
 
 Nachweis höherer Kosten bei Pauschalansätzen
 
+1
+
 Werden anstelle einer Pauschale gemäss Art. 3 Abs. 3, Art. 5 Abs. 1
 und Art. 8 dieser Ausführungsbestimmungen höhere Kosten geltend gemacht, so sind die gesamten tatsächlichen Auslagen und deren berufliche
 Notwendigkeit nachzuweisen.
-1
-
 Art. 10
+1
 
 Inkrafttreten
 
 Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar
 1995 in Kraft.
-1
 
 4
 
@@ -222,7 +223,10 @@ Geändert durch:
 - Nachtrag vom 29. Oktober 2019, in Kraft seit 1. Januar 2020 (OGS
 2019, 52),
 - Nachtrag vom 30. November 2021, in Kraft seit 1. Januar 2022 (OGS
-2021, 47)
+2021, 47),
+- Mantelerlass über die Anpassung von Ausführungsbestimmungen im
+Steuerbereich vom 26. November 2024, in Kraft seit 1. Januar 2025
+(OGS 2024, 38)
 
 5
 
@@ -276,10 +280,16 @@ OGS 2019, 52
 OGS 2019, 52
 
 30.11.2021
+26.11.2024
+26.11.2024
 
 01.01.2022
+01.01.2025
+01.01.2025
 
 Art. 3a
+Ingress
+Art. 5 Abs. 1
 
 Erstfassung
 geändert
@@ -290,10 +300,14 @@ Inhalt geändert
 eingefügt
 Name und Inhalt geändert
 eingefügt
+geändert
+geändert
 
 6
 
 OGS 2021, 47
+OGS 2024, 38
+OGS 2024, 38
 
 641.412
 
@@ -309,9 +323,11 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Ingress
 Art. 3 Abs. 4
 Art. 3 Abs. 5
 Art. 3a
+Art. 5 Abs. 1
 Art. 6
 Anhang 1
 Anhang 1
@@ -319,9 +335,11 @@ Anhang 1
 Anhang 1
 
 03.01.1995
+26.11.2024
 10.12.1996
 29.10.2019
 30.11.2021
+26.11.2024
 01.12.2015
 01.12.2015
 18.10.2016
@@ -329,9 +347,11 @@ Anhang 1
 29.10.2019
 
 01.01.1995
+01.01.2025
 01.01.1997
 01.01.2020
 01.01.2022
+01.01.2025
 01.01.2016
 01.01.2016
 01.01.2017
@@ -340,8 +360,10 @@ Anhang 1
 
 Erstfassung
 geändert
+geändert
 eingefügt
 eingefügt
+geändert
 aufgehoben
 Inhalt geändert
 Inhalt geändert
@@ -349,9 +371,11 @@ Inhalt geändert
 Name und Inhalt geändert
 
 OGS 1995, 57
+OGS 2024, 38
 OGS 1997, 46
 OGS 2019, 52
 OGS 2021, 47
+OGS 2024, 38
 OGS 2015, 66
 OGS 2015, 66
 OGS 2016, 57
