@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/688_688_688"
 title: "Ordonnance du 29 novembre 1995 sur le remboursement aux étrangers des cotisations versées à l'assurance-vieillesse et survivants (OR-AVS)"
 short: "OR-AVS"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/688_688_688/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-688_688_688-20240101-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/688_688_688/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-688_688_688-20250101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le remboursement aux étrangers des cotisations versées à l�
 
 (OR–AVS)
 
-du 29 novembre 1995 (État le 1<sup>er</sup> janvier 2024)
+du 29 novembre 1995 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -58,17 +58,17 @@ Le droit au remboursement en cas de décès appartient à la veuve ou au veuf. S
 
 Les cotisations remboursées ainsi que les périodes de cotisations correspondantes n’ouvrent plus aucun droit envers l’AVS et l’AI. Elles ne peuvent être versées à nouveau.
 
-###### Art. 7 Extinction et prescription
+###### Art. 7[^11] Extinction
 
-Le droit au remboursement s’éteint par le décès de la personne ayant droit à la prestation. Il se prescrit par cinq ans dès l’accomplissement de l’événement assuré.
+Le droit au remboursement s’éteint par le décès de la personne ayant droit à la prestation.
 
-###### Art. 8[^11] Procédure et compétence
+###### Art. 8[^12] Procédure et compétence
 
-<sup>1</sup> La demande de remboursement est en principe déposée auprès de la Caisse suisse de compensation.
+<sup>1</sup> La demande de remboursement est déposée auprès de la Caisse suisse de compensation.[^13]
 
-<sup>2</sup> Avant le départ de Suisse, elle peut toutefois être déposée auprès de la caisse de compensation compétente pour la perception des cotisations.
+<sup>2</sup> …[^14]
 
-<sup>3</sup> Les art. 122, 123 et 125 du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)[^12] sont applicables par analogie à la détermination et au versement des cotisations remboursables.
+<sup>3</sup> Les art. 122, 123 et 125 du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)[^15] sont applicables par analogie à la détermination et au versement des cotisations remboursables.
 
 <sup>4</sup> Les cotisations remboursables sont versées seulement lorsque tous les revenus de l’activité lucrative de la personne concernée ont été inscrits au compte individuel (art. 138 et 139 RAVS).
 
@@ -76,7 +76,7 @@ Le droit au remboursement s’éteint par le décès de la personne ayant droit 
 
 ###### Art. 9 Abrogation du droit en vigueur
 
-L’ordonnance du 14 mars 1952[^13] sur le remboursement aux étrangers des cotisations versées à l’assurance-vieillesse et survivants est abrogée.
+L’ordonnance du 14 mars 1952[^16] sur le remboursement aux étrangers des cotisations versées à l’assurance-vieillesse et survivants est abrogée.
 
 ###### Art. 10 Entrée en vigueur
 
@@ -84,7 +84,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1997.
 
 [^1]: RS 830.1
 [^2]: RS 831.10
-[^3]: Nouvelle teneur selon le ch. I de l'O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3717).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3717).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3344).
 [^5]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3717).
 [^6]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3344).
@@ -92,6 +92,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1997.
 [^8]: Introduit par le ch. I de l’O du 16 sept. 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2764).
 [^9]: Abrogé par le ch. I de l’O du 20 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3344).
 [^10]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3344).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3344).
-[^12]: RS 831.101
-[^13]: [RO 1952 285; 1957 415; 1972 2560 ch. IV; 1978 420 ch. II 5; 1996 208 art. 2 let. o]
+[^11]: Nouvelle teneur selon le ch. I de l’O du 28 août 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 465).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3344).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 28 août 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 465).
+[^14]: Abrogé par le ch. I de l’O du 28 août 2024, avec effet au 1er janv. 2025 (RO 2024 465).
+[^15]: RS 831.101
+[^16]: [RO 1952 285; 1957 415; 1972 2560 ch. IV; 1978 420 ch. II 5; 1996 208 art. 2 let. o]

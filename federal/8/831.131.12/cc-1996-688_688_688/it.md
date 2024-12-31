@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/688_688_688"
 title: "Ordinanza del 29 novembre 1995 sul rimborso dei contributi pagati da stranieri all'assicurazione per la vecchiaia e i superstiti (OR-AVS)"
 short: "OR-AVS"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/688_688_688/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1996-688_688_688-20240101-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/688_688_688/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1996-688_688_688-20250101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul rimborso dei contributi pagati da stranieri <br>all’assicuraz
 
 (OR-AVS)[^1]
 
-del 29 novembre 1995 (Stato 1° gennaio 2024)
+del 29 novembre 1995 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -58,17 +58,17 @@ In caso di decesso il diritto al rimborso spetta alla vedova o al vedovo. Qualor
 
 I contributi rimborsati e i corrispondenti periodi di contribuzione non danno più alcun diritto nei confronti dell’AVS e dell’AI. I contributi non possono essere nuovamente versati.
 
-###### Art. 7 Estinzione e prescrizione
+###### Art. 7[^12] Estinzione
 
-Il diritto al rimborso si estingue con la morte dell’avente diritto. Si prescrive in cinque anni dal giorno in cui si è verificato l’evento assicurato.
+Il diritto al rimborso si estingue con la morte dell’avente diritto.
 
-###### Art. 8[^12] Competenza e procedura
+###### Art. 8[^13] Competenza e procedura
 
-<sup>1</sup> La domanda di rimborso è di regola presentata presso la Cassa svizzera di compensazione.
+<sup>1</sup> La domanda di rimborso è presentata presso la Cassa svizzera di compensazione.[^14]
 
-<sup>2</sup> Prima di lasciare la Svizzera, il rimborso può tuttavia essere chiesto presso la cassa di compensazione competente per la riscossione dei contributi.
+<sup>2</sup> *...*[^15]
 
-<sup>3</sup> Gli articoli 122, 123 e 125 dell’ordinanza del 31 ottobre 1947[^13] sull’assicurazione per la vecchiaia e per i superstiti (OAVS) si applicano per analogia alla determinazione e al versamento dei contributi rimborsabili.
+<sup>3</sup> Gli articoli 122, 123 e 125 dell’ordinanza del 31 ottobre 1947[^16] sull’assicurazione per la vecchiaia e per i superstiti (OAVS) si applicano per analogia alla determinazione e al versamento dei contributi rimborsabili.
 
 <sup>4</sup> I contributi rimborsabili sono versati soltanto se tutti i redditi dell’attività lucrativa del richiedente sono registrati nel conto individuale (art. 138 e 139 OAVS).
 
@@ -76,7 +76,7 @@ Il diritto al rimborso si estingue con la morte dell’avente diritto. Si prescr
 
 ###### Art. 9 Diritto previgente: abrogazione
 
-L’ordinanza del 14 marzo 1952[^14] sul rimborso dei contributi pagati da stranieri all’assicurazione per la vecchiaia e i superstiti è abrogata.
+L’ordinanza del 14 marzo 1952[^17] sul rimborso dei contributi pagati da stranieri all’assicurazione per la vecchiaia e i superstiti è abrogata.
 
 ###### Art. 10 Entrata in vigore
 
@@ -85,14 +85,17 @@ La presente ordinanza entra in vigore il 1° gennaio 1997.
 [^1]: RU 1996 1532
 [^2]: RS 830.1
 [^3]: RS 831.10
-[^4]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3717).
-[^5]: Nuovo testo giusta il n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3344).
-[^6]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3717).
-[^7]: Nuovo testo giusta il n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3344).
+[^4]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3717).
+[^5]: Nuovo testo giusta la cifra I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3344).
+[^6]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3717).
+[^7]: Nuovo testo giusta la cifra I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3344).
 [^8]: Nuovo testo giusta l’all. n. 3 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^9]: Introdotto dal n. I dell’O del 16 set. 1996, in vigore dal 1° gen. 1997 (RU 1996 2764).
 [^10]: Abrogato dal n. I dell’O del 20 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3344).
-[^11]: Nuovo testo giusta il n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3344).
-[^12]: Nuovo testo giusta il n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3344).
-[^13]: RS 831.101
-[^14]: [RU 1952 289, 1957 431, 1972 2338 n. IV, 1978 420 n. II 5, 1996 208 art. 2 lett. p.]
+[^11]: Nuovo testo giusta la cifra I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3344).
+[^12]: Nuovo testo giusta la cifra I dell’O del 28 ago. 2024, in vigore dal 1° gen. 2025 (RU 2024 465).
+[^13]: Nuovo testo giusta la cifra I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3344).
+[^14]: Nuovo testo giusta la cifra I dell’O del 28 ago. 2024, in vigore dal 1° gen. 2025 (RU 2024 465).
+[^15]: Abrogato dal n. I dell’O del 28 ago. 2024, con effetto dal 1° gen. 2025 (RU 2024 465).
+[^16]: RS 831.101
+[^17]: [RU 1952 289; 1957 431; 1972 2338 cifra IV; 1978 420 cifra II n. 5; 1996 208 art. 2 lett. p.]

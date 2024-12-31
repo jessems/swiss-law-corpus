@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/688_688_688"
 title: "Verordnung vom 29. November 1995 über die Rückvergütung der von Ausländern an die Alters- und Hinterlassenenversicherung bezahlten Beiträge (RV-AHV)"
 short: "RV-AHV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/688_688_688/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1996-688_688_688-20240101-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/688_688_688/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1996-688_688_688-20250101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Rückvergütung der von Ausländern<br>an die Alters- un
 
 (RV-AHV)[^1]
 
-vom 29. November 1995 (Stand am 1. Januar 2024)
+vom 29. November 1995 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -58,17 +58,17 @@ Der Anspruch auf die Rückvergütung im Todesfall steht der Witwe oder dem <br>W
 
 Aus rückvergüteten Beiträgen und den entsprechenden Beitragszeiten können gegenüber der AHV und der IV keine Rechte abgeleitet werden. Die Wiedereinzahlung der Beiträge ist ausgeschlossen.
 
-###### Art. 7 Untergang und Verjährung
+###### Art. 7[^13] Erlöschen
 
-Der Anspruch auf Rückvergütung geht unter mit dem Tod des Berechtigten. Er <br>verjährt mit dem Ablauf von fünf Jahren seit dem Versicherungsfall.
+Der Anspruch auf Rückvergütung erlischt mit dem Tod des Berechtigten.
 
-###### Art. 8[^13] Zuständigkeit und Verfahren
+###### Art. 8[^14] Zuständigkeit und Verfahren
 
-<sup>1</sup> Der Antrag auf Rückvergütung ist in der Regel bei der Schweizerischen Ausgleichskasse einzureichen.
+<sup>1</sup> Der Antrag auf Rückvergütung ist bei der Schweizerischen Ausgleichskasse einzureichen.[^15]
 
-<sup>2</sup> Vor der Ausreise aus der Schweiz kann die Rückvergütung bei der für den Beitragsbezug zuständigen Ausgleichskasse beantragt werden.
+<sup>2</sup> …[^16]
 
-<sup>3</sup> Für die Festsetzung und Auszahlung der rückvergütbaren Beiträge gelten die <br>Artikel 122, 123 und 125 der Verordnung vom 31. Oktober 1947[^14] über die Alters- und Hinterlassenenversicherung (AHVV) sinngemäss.
+<sup>3</sup> Für die Festsetzung und Auszahlung der rückvergütbaren Beiträge gelten die <br>Artikel 122, 123 und 125 der Verordnung vom 31. Oktober 1947[^17] über die Alters- und Hinterlassenenversicherung (AHVV) sinngemäss.
 
 <sup>4</sup> Die Auszahlung erfolgt erst, wenn sämtliche Erwerbseinkommen der gesuchstellenden Person in das individuelle Konto eingetragen sind (Art. 138 und 139 AHVV).
 
@@ -76,7 +76,7 @@ Der Anspruch auf Rückvergütung geht unter mit dem Tod des Berechtigten. Er <br
 
 ###### Art. 9 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 14. März 1952[^15] über die Rückvergütung der von Ausländern an die Alters- und Hinterlassenenversicherung bezahlten Beiträge wird aufgehoben.
+Die Verordnung vom 14. März 1952[^18] über die Rückvergütung der von Ausländern an die Alters- und Hinterlassenenversicherung bezahlten Beiträge wird aufgehoben.
 
 ###### Art. 10 Inkrafttreten
 
@@ -94,6 +94,9 @@ Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 [^10]: Eingefügt durch Ziff. I der V vom 16. Sept. 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2764).
 [^11]: Aufgehoben durch Ziff. I der V vom 20. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3344).
 [^12]: Fassung gemäss Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3344).
-[^13]: Fassung gemäss Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3344).
-[^14]: SR 831.101
-[^15]: [AS 1952 281; 1957 414; 1972 2524 Ziff. IV; 1978 420 Ziff. II 5; 1996 208 Art. 2 Bst. o]
+[^13]: Fassung gemäss Ziff. I der V vom 28. Aug. 2024, in Kraft seit 1. Jan. 2025 (AS 2024465).
+[^14]: Fassung gemäss Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3344).
+[^15]: Fassung gemäss Ziff. I der V vom 28. Aug. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 465).
+[^16]: Aufgehoben durch Ziff. I der V vom 28. Aug. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 465).
+[^17]: SR 831.101
+[^18]: [AS 1952 281; 1957 414; 1972 2524 Ziff. IV; 1978 420 Ziff. II 5; 1996 208 Art. 2 Bst. o]
