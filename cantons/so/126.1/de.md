@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2019-06-01"
-source: "https://www.lexfind.ch/tolv/237818/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15992"
 format: "pdf"
 ---
 
 126.1
 Gesetz über das Staatspersonal
-Vom 27. September 1992 (Stand 1. Juni 2019)
+Vom 27. September 1992 (Stand 1. Januar 2025)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 86 und 98 der Kantonsverfassung vom 8. Juni 1986
@@ -228,7 +228,7 @@ Personen den Ratssekretär oder die Ratssekretärin.
 Der Regierungsrat beziehungsweise das zuständige Organ nach § 2 bis ist
 Anstellungsbehörde.*
 3
-Der Regierungsrat kann Anstellungen an die Departemente, an das Personalamt oder an die Solothurner Spitäler AG delegieren.*
+Der Regierungsrat kann Anstellungen an die Departemente, an das Personalamt sowie an die Solothurner Spitäler AG und an die Solothurnische Gebäudeversicherung delegieren.*
 4
 Die Gerichtsverwaltungskommission ist Anstellungsbehörde nach Massgabe des Gesetzes über die Gerichtsorganisation. Sie kann Anstellungen an
 das kantonale Personalamt delegieren.*
@@ -281,14 +281,15 @@ die Chefin der Finanzkontrolle;
 b)
 die Vorsteher oder die Vorsteherinnen des Oberamtes, die Amtsgerichtspräsidenten oder die Amtsgerichtspräsidentinnen und die Amtschreiber oder die Amtschreiberinnen des gleichen Bezirkes oder der
 gleichen Amtei und ihre Stellvertreter oder ihre Stellvertreterinnen;
-c)
-die Mitglieder des Obergerichtes und den Obergerichtsschreiber
-oder die Obergerichtsschreiberin sowie
+
 5
 
 126.1
-d)
+c)
 
+die Mitglieder des Obergerichtes und den Obergerichtsschreiber
+oder die Obergerichtsschreiberin sowie
+d)
 die Gerichtsschreiber oder die Gerichtsschreiberinnen und die Amtsgerichtspräsidenten oder die Amtsgerichtspräsidentinnen der gleichen Amtei.
 4
 Für Ehegatten, eingetragene Partner und eingetragene Partnerinnen sowie bei faktischer Lebensgemeinschaft gelten die Ausschlussbestimmungen
@@ -333,14 +334,13 @@ a)
 die Ratsleitung des Kantonsrates für
 1.
 den Ratssekretär oder die Ratssekretärin,
-2.
-den Chef oder die Chefin Finanzkontrolle,
-
 6
 
 126.1
+2.
 3.
 
+den Chef oder die Chefin Finanzkontrolle,
 die Beauftragte oder den Beauftragten für Information und
 Datenschutz;
 b)
@@ -396,7 +396,6 @@ Das Kündigungsverfahren richtet sich nach dem Verwaltungsrechtspflegegesetz.
 7
 Die Kündigung zivilrechtlicher Anstellungsverhältnisse richtet sich nach
 dem Obligationenrecht.
-
 7
 
 126.1
@@ -550,7 +549,7 @@ dies rechtfertigen.
 3
 Das gleiche gilt für gerichtliche Aufforderungen zur Herausgabe von Verwaltungsakten.
 4
-Der Regierungsrat kann die Ermächtigung an die zuständigen Departemente und an die Solothurner Spitäler AG delegieren.*
+Der Regierungsrat kann die Ermächtigung an die zuständigen Departemente sowie an die Solothurner Spitäler AG und an die Solothurnische Gebäudeversicherung delegieren.*
 4bis
 Die Ermächtigung von Angestellten der Pensionskasse Kanton Solothurn
 obliegt dem zuständigen Organ nach § 2bis.*
@@ -1523,6 +1522,8 @@ Inkrafttreten
 09.05.2017
 09.05.2017
 19.12.2018
+20.03.2024
+20.03.2024
 
 01.10.2017
 01.10.2017
@@ -1538,6 +1539,8 @@ Inkrafttreten
 01.10.2017
 01.10.2017
 01.06.2019
+01.01.2025
+01.01.2025
 
 22
 
@@ -1616,6 +1619,10 @@ eingefügt
 eingefügt
 § 50quater Abs. 3 eingefügt
 § 28 Abs. 4, a) geändert
+§ 19 Abs. 3
+geändert
+§ 39 Abs. 4
+geändert
 
 GS Fundstelle
 GS 2016, 3
@@ -1654,6 +1661,8 @@ GS 2017, 19
 GS 2017, 19
 GS 2017, 19
 GS 2018, 36
+GS 2024, 8
+GS 2024, 8
 
 126.1
 * Änderungstabelle - Nach Artikel
@@ -1679,6 +1688,7 @@ Element
 § 18bis Abs. 3
 § 19
 § 19 Abs. 2
+§ 19 Abs. 3
 § 19 Abs. 3
 § 19 Abs. 4
 § 20
@@ -1706,6 +1716,7 @@ Beschluss
 08.11.2000
 09.05.2017
 31.01.2007
+20.03.2024
 23.06.2004
 08.11.2000
 
@@ -1732,6 +1743,7 @@ Inkrafttreten
 01.08.2001
 01.10.2017
 25.05.2007
+01.01.2025
 01.08.2005
 01.08.2001
 
@@ -1783,7 +1795,6 @@ Titel 2.2.
 § 27bis
 § 27ter
 § 28
-§ 28 Abs. 4, a)
 
 22.03.2011
 09.05.2017
@@ -1797,7 +1808,6 @@ Titel 2.2.
 08.11.2000
 08.11.2000
 08.11.2000
-19.12.2018
 
 01.09.2011
 01.07.2018
@@ -1811,7 +1821,6 @@ Titel 2.2.
 01.08.2001
 01.08.2001
 01.08.2001
-01.06.2019
 
 Änderung
 geändert
@@ -1836,6 +1845,7 @@ aufgehoben
 totalrevidiert
 geändert
 geändert
+geändert
 eingefügt
 Sachüberschrift
 geändert
@@ -1863,12 +1873,12 @@ eingefügt
 eingefügt
 eingefügt
 totalrevidiert
-geändert
 
 GS Fundstelle
 GS 2017, 19
 GS 2012, 5
 GS 2017, 19
+GS 2024, 8
 GS 9, 2011
 GS 9, 2011
 GS 2017, 18
@@ -1878,12 +1888,13 @@ GS 9, 2011
 GS 2017, 18
 GS 2017, 18
 GS 2017, 18
-GS 2018, 36
+-
 
 23
 
 126.1
 Element
+§ 28 Abs. 4, a)
 § 28 Abs. 4,
 abis)
 § 28 Abs. 4,
@@ -1905,6 +1916,7 @@ Titel 2.3.1.
 § 37
 § 38 Abs. 4
 § 39 Abs. 4
+§ 39 Abs. 4
 § 39 Abs. 4bis
 § 42
 § 43
@@ -1925,15 +1937,19 @@ Titel 2.3.1.
 § 46
 
 Beschluss
+19.12.2018
 23.06.2004
 
 Inkrafttreten
+01.06.2019
 01.08.2005
 
 Änderung
+geändert
 eingefügt
 
 GS Fundstelle
+GS 2018, 36
 -
 
 09.05.2017
@@ -1961,6 +1977,7 @@ GS 2017, 19
 08.11.2000
 21.02.2001
 31.01.2007
+20.03.2024
 09.05.2017
 08.11.2000
 31.01.2007
@@ -1997,6 +2014,7 @@ GS 2017, 19
 01.08.2001
 01.01.2005
 25.05.2007
+01.01.2025
 01.10.2017
 01.08.2001
 25.05.2007
@@ -2022,6 +2040,7 @@ GS 2017, 19
 GS 2017, 18
 GS 2017, 18
 GS 2017, 19
+GS 2024, 8
 GS 2017, 19
 GS 2014, 12
 GS 2017, 19
@@ -2050,8 +2069,6 @@ GS 2017, 19
 § 47 Abs. 2
 § 47 Abs. 2
 § 47 Abs. 3
-§ 47 Abs. 3
-§ 47 Abs. 3
 
 08.11.2000
 27.01.2016
@@ -2059,8 +2076,6 @@ GS 2017, 19
 27.01.2016
 09.05.2017
 23.06.2004
-03.07.2013
-27.01.2016
 
 01.08.2001
 01.06.2016
@@ -2068,8 +2083,6 @@ GS 2017, 19
 01.06.2016
 01.07.2018
 01.01.2005
-01.01.2014
-01.06.2016
 
 totalrevidiert
 totalrevidiert
@@ -2088,6 +2101,7 @@ eingefügt
 totalrevidiert
 eingefügt
 geändert
+geändert
 eingefügt
 totalrevidiert
 totalrevidiert
@@ -2111,8 +2125,6 @@ geändert
 geändert
 aufgehoben
 Sachüberschrift
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -2129,11 +2141,12 @@ GS 2016, 3
 GS 2016, 3
 GS 2016, 3
 GS 2017, 18
-GS 2013, 29
-GS 2016, 3
+-
 
 126.1
 Element
+§ 47 Abs. 3
+§ 47 Abs. 3
 § 47 Abs. 3
 § 47 Abs. 4
 § 47 Abs. 4
@@ -2174,6 +2187,8 @@ Titel 2.3.3.
 § 57
 
 Beschluss
+03.07.2013
+27.01.2016
 09.05.2017
 23.06.2004
 27.01.2016
@@ -2214,6 +2229,8 @@ Beschluss
 08.11.2000
 
 Inkrafttreten
+01.01.2014
+01.06.2016
 01.10.2017
 01.01.2005
 01.06.2016
@@ -2256,6 +2273,8 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2294,6 +2313,8 @@ aufgehoben
 aufgehoben
 
 GS Fundstelle
+GS 2013, 29
+GS 2016, 3
 GS 2017, 19
 GS 2016, 3
 GS 2016, 3
