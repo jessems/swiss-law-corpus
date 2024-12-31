@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.06"
 title: "Contrat-type de travail avec salaires minimaux impératifs pour le secteur de l'assistance au sol aux compagnies aériennes"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234550/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249916/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33930"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 50.06: Contrat-type de travail avec salaires minimaux impératifs pour 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 1er janvier 2025
 
 Contrat-type de travail avec
 salaires minimaux impératifs
@@ -94,24 +94,24 @@ fr.x12 fr.x13
 
 fr./h.
 
-4 466,96 4 123,35
+4 495,56 4 149,75
 
-24,99
+25,15
 
-37,04
+37,28
 
-34,19
+34,42
 
 0,21
 
 Agent d'escale
-« enregistrement » 4 542,04 4 192,65
+« enregistrement » 4 572,43 4 220,70
 
-25,41
+25,58
 
-39,16
+39,41
 
-36,14
+36,38
 
 0,22
 
@@ -119,52 +119,52 @@ Agent d'escale
 « enregistrement
 gate »
 
-4 770,84 4 403,85
+4 803,01 4 433,55
 
-26,69
+26,87
 
-41,27
+41,55
 
-38,10
+38,35
 
 0,23
 
 Agent d'escale
 « litigesbagages »
 
-4 702,91 4 341,15
+4 733,30 4 369,20
 
-26,31
+26,48
 
-42,33
+42,61
 
-39,07
+39,33
 
 0,24
 
 Agent d'escale
 « ticketing »
 
-4 944,23 4 563,90
+4 976,40 4 593,60
 
-27,66
+27,84
 
-42,33
+42,61
 
-39,07
+39,33
 
 0,24
 
 Agent d'escale
 « salons »
 
-4 542,04 4 192,65
+4 572,43 4 220,70
 
-25,41
+25,58
 
-39,16
+39,41
 
-36,14
+36,38
 
 0,22
 
@@ -173,51 +173,51 @@ Agent d'escale
 mobilité réduite
 (PMR) »
 
-4 527,74 4 179,45
+4 558,13 4 207,50
 
-25,33
+25,50
 
-47,62
+47,94
 
-43,96
+44,25
 
 0,27
 
 Agent d'escale
 « ambulancier »
 
-4 729,73 4 365,90
+4 760,11 4 393,95
 
-26,46
+26,63
 
-47,62
+47,94
 
-43,96
+44,25
 
 0,27
 
 Coordinateur
 « PMR »
 
-4 729,73 4 365,90
+4 760,11 4 393,95
 
-26,46
+26,63
 
-47,62
+47,94
 
-43,96
+44,25
 
 0,27
 
 Bagagiste
 
-4 347,20 4 012,80
+4 375,80 4 039,20
 
-24,32
+24,48
 
-35,98
+36,22
 
-33,21
+33,43
 
 0,20
 
@@ -225,65 +225,65 @@ Superviseur
 « check-in/gate »
 et/ou « litigesbagages »
 
-5 403,61 4 987,95
+5 439,36 5 020,95
 
-30,23
+30,43
 
-47,62
+47,94
 
-43,96
+44,25
 
 0,27
 
 Superviseur
 « ticketing »
 
-5 575,21 5 146,35
+5 612,75 5 181,00
 
-31,19
+31,40
 
-47,62
+47,94
 
-43,96
+44,25
 
 0,27
 
 Superviseur
 « litigesbagages »
 
-5 333,90 4 923,60
+5 369,65 4 956,60
 
-29,84
+30,04
 
-47,62
+47,94
 
-43,96
+44,25
 
 0,27
 
 Superviseur
 « salons »
 
-5 333,90 4 923,60
+5 369,65 4 956,60
 
-29,84
+30,04
 
-47,62
+47,94
 
-43,96
+44,25
 
 0,27
 
 Superviseur
 « PMR »
 
-5 158,73 4 761,90
+5 192,69 4 793,25
 
-28,86
+29,05
 
-47,62
+47,94
 
-43,96
+44,25
 
 0,27
 
@@ -602,7 +602,7 @@ Superviseur
 
 43,96
 
-0,27(2)
+0,27(3)
 
 fr.x12
 
@@ -851,6 +851,7 @@ Modifications :
 n.t. : 4/1, 4/6, 12/1 phr. 1, 12/1b, 12/3,
 12/4
 2. n.t. : 4/1, 4/6
+3. n.t. : 4/1
 
 Date
 d'adoption
@@ -867,7 +868,9 @@ vigueur
 01.01.2023
 
 14.11.2023
+18.11.2024
 
 01.01.2024
+01.01.2025
 
 Source SILGENEVE PUBLIC, 7
