@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "413.5.17"
 title: "Verordnung über den Taxpunktwert des Tarifs der Leistungen des Schulzahnpflegedienstes"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/413.5.17/versions/5183/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/413.5.17/versions/8045/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5640"
 format: "lexwork"
 ---
@@ -13,17 +13,13 @@ format: "lexwork"
 
 Ordonnance fixant la valeur du point du tarif des prestations du Service dentaire scolaire
 
-du 19.12.2017 (version entrée en vigueur le 01.01.2018)
+(OPoint)
+
+du 02.09.2024 (version entrée en vigueur le 01.01.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
 Vu l'article 11 al. 4 et 6 de la loi du 19 décembre 2014 sur la médecine dentaire scolaire (LMDS);
-
-Considérant:
-
-Le tarif dentaire contient plus de 500 prestations individuelles. Les positions tarifaires qui composent le catalogue des prestations ont été actualisées et adaptées à la réalité économique du cabinet dentaire d'aujourd'hui. Un certain nombre de points a été attribué à chacune de ces prestations. Le prix d'une prestation individuelle est donc égal au produit de la multiplication du nombre de points correspondant à cette prestation par la valeur du point.
-
-Avec le tarif réactualisé, le point passe à 1 franc. Selon la LMDS, l'ensemble des coûts liés à l'exécution des contrôles et des soins doit être couvert. Aussi la valeur du point doit-elle être fixée à 1 franc pour la pédodontie et à 1 franc pour l'orthodontie.
 
 Sur la proposition de la Direction de la santé et des affaires sociales,
 
@@ -31,28 +27,20 @@ Arrête:
 
 ###### Art. 1
 
-<sup>1</sup> La valeur du point du tarif des prestations du Service dentaire scolaire est fixée à 1 franc pour la pédodontie.
+<sup>1</sup> La valeur du point du tarif des prestations du Service dentaire scolaire est fixée à 1 fr. 08 pour la pédodontie.
 
-<sup>2</sup> La valeur du point du tarif des prestations du Service dentaire scolaire reste fixée à 1 franc pour l'orthodontie.
+<sup>2</sup> La valeur du point du tarif des prestations du Service dentaire scolaire est fixée à 1 fr.10 pour l'orthodontie.
 
-###### Art. 2
-
-<sup>1</sup> L'ordonnance du 9 juillet 2015 fixant la valeur du point du tarif des prestations du Service dentaire scolaire (RSF 413.5.17) est abrogée.
-
-###### Art. 3
-
-<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
-
-2017_123
+2024_058
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 19.12.2017 | Acte | acte de base | 01.01.2018 | 2017_123 |
+| 02.09.2024 | Acte | acte de base | 01.01.2025 | 2024_058 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 19.12.2017 | 01.01.2018 | 2017_123 |
+| Acte | acte de base | 02.09.2024 | 01.01.2025 | 2024_058 |
