@@ -3,23 +3,25 @@ jurisdiction: "VS"
 number: "818.400"
 title: "Verordnung über die Todesfeststellung und den Umgang mit Leichen"
 lang: "fr"
-version: "2014-09-05"
-source: "https://lex.vs.ch/api/fr/texts_of_law/818.400/versions/2101/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/818.400/versions/3462/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19209"
 format: "lexwork"
 ---
 
 818.400
 
-Ordonnance<br>sur la constatation des décès et les interventions sur les cadavres humains
+Ordonnance<br>sur la constatation des décès et les interventions sur les cadavres humains \*
 
-du 27.08.2014 (état 05.09.2014)
+(OCD)
+
+du 27.08.2014 (état 01.01.2025)
 
 Le Conseil d'Etat du canton du Valais
 
-vu les articles 52, 58, 59, 129, 133 à 137 de la loi sur la santé du 14 février 2008;
+vu les articles 103, 108, 109, 133, 154 à 159 de la loi sur la santé du 12 mars 2020 (LS);
 
-sur la proposition du Département de la santé, des affaires sociales et de la culture,
+sur la proposition du département en charge de la santé, \*
 
 ordonne:
 
@@ -33,9 +35,11 @@ ordonne:
 
 ###### Art. 2 b) Mort extraordinaire
 
-<sup>1</sup> Si l'examen du cadavre ne permet pas de conclure clairement à une mort naturelle, c'est-à-dire en cas de mort suspecte (mort d’origine indéterminée ou mort violente), le médecin doit immédiatement annoncer le décès à la police et aux autres autorités compétentes conformément à l’article 253 du code de procédure pénale.
+<sup>1</sup> Si l'examen du cadavre ne permet pas de conclure clairement à une mort naturelle, c'est-à-dire en cas de mort suspecte ou violente (mort non naturelle) ou de mort d'origine indéterminée (circonstances du décès inconnues), le médecin doit immédiatement annoncer le décès à la police et aux autres autorités compétentes conformément à l’article 253 du code de procédure pénale. \*
 
 <sup>2</sup> Il doit alors suivre les instructions des autorités pénales et se conformer pour le surplus aux directives du médecin cantonal.
+
+<sup>3</sup> En cas de doute sur la mort violente de la personne, la Centrale d'urgence 144 doit être contactée sans délai et c'est elle qui détermine si une intervention d'urgence doit être engagée. \*
 
 # 2 Inhumation
 
@@ -53,7 +57,7 @@ ordonne:
 
 <sup>1</sup> L'inhumation ne peut avoir lieu que 36 heures à 120 heures au plus tard après le décès.
 
-<sup>2</sup> Le médecin cantonal ou, sur délégation, le médecin de district ou le médecin légiste délégué par le département (ci-après: le médecin légiste) peut autoriser des dérogations si les circonstances le justifient. Il peut assortir l'autorisation à des conditions particulières.
+<sup>2</sup> D'entente avec le médecin cantonal, le Service de Médecine Légale peut autoriser des dérogations si les circonstances le justifient. Il peut assortir l'autorisation à des conditions particulières. \*
 
 ###### Art. 6 Lieux d'inhumation
 
@@ -164,9 +168,19 @@ RCV BO/Abl. 36/2014
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 27.08.2014 | 05.09.2014 | Acte législatif | première version | BO/Abl. 36/2014 |
+| 15.01.2025 | 01.01.2025 | Titre de l'acte législatif | modifié | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Préambule | modifié | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Art. 2 al. 1 | modifié | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Art. 2 al. 3 | introduit | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Art. 5 al. 2 | modifié | RO/AGS 2025-006 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 27.08.2014 | 05.09.2014 | première version | BO/Abl. 36/2014 |
+| Titre de l'acte législatif | 15.01.2025 | 01.01.2025 | modifié | RO/AGS 2025-006 |
+| Préambule | 15.01.2025 | 01.01.2025 | modifié | RO/AGS 2025-006 |
+| Art. 2 al. 1 | 15.01.2025 | 01.01.2025 | modifié | RO/AGS 2025-006 |
+| Art. 2 al. 3 | 15.01.2025 | 01.01.2025 | introduit | RO/AGS 2025-006 |
+| Art. 5 al. 2 | 15.01.2025 | 01.01.2025 | modifié | RO/AGS 2025-006 |
