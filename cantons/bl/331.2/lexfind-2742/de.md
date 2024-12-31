@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.2"
 title: "Dekret über den Steuerfuss"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233319/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/252776/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2742"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 über den Steuerfuss (Steuerfussdekret BL)
-Vom 16. Dezember 2021 (Stand 1. Januar 2024)
+Vom 16. Dezember 2021 (Stand 1. Januar 2025)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 19bis Abs. 1 des Gesetzes vom 7. Februar 19741) über die Staatsund Gemeindesteuern (Steuergesetz),
 beschliesst:
@@ -100,6 +100,11 @@ Steuerfuss 2024
 1
 Der kantonale Einkommenssteuerfuss für das Steuerjahr 2024 beträgt 100 %
 der normalen Staatssteuer vom Einkommen der natürlichen Personen.
+§ 17 *
+Steuerfuss 2025
+1
+Der kantonale Einkommenssteuerfuss für das Steuerjahr 2025 beträgt 100 %
+der normalen Staatssteuer vom Einkommen der natürlichen Personen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -109,8 +114,8 @@ GS 2022.001
 
 3
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -169,6 +174,26 @@ Anhang 1
 Inhalt geändert
 
 GS 2023.100
+
+12.12.2024
+
+01.01.2025
+
+§ 17
+
+eingefügt
+
+GS 2024.081
+
+12.12.2024
+
+01.01.2025
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2024.081
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -178,10 +203,10 @@ GS 2022.001
 
 4
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -219,6 +244,16 @@ eingefügt
 
 GS 2023.100
 
+§ 17
+
+12.12.2024
+
+01.01.2025
+
+eingefügt
+
+GS 2024.081
+
 Anhang 1
 
 15.12.2022
@@ -238,6 +273,16 @@ Anhang 1
 Inhalt geändert
 
 GS 2023.100
+
+Anhang 1
+
+12.12.2024
+
+01.01.2025
+
+Inhalt geändert
+
+GS 2024.081
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -259,7 +304,7 @@ GS-Nr.
 
 Erlassdatum
 
-16.12.2021 (2021/503, Aufgaben- und Finanzplan 2022-2025)
+16.12.2021 (2021/503, Aufgaben- und Finanzplan AFP 2022-2025)
 
 In Kraft seit
 
@@ -280,6 +325,12 @@ GS-Nr.
 
 In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
 
+12.12.2024
+
+2024.081
+
+01.01.2025 2024/461, AFP 2025–2028
+
 14.12.2023
 
 2023.100
@@ -290,7 +341,7 @@ In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
 
 2022.116
 
-01.01.2023 2022/475, Aufgaben- und Finanzplan 20232026
+01.01.2023 2022/475, AFP 2023-2026
 
 Vorgängerversionen
 17.12.2020
@@ -340,7 +391,6 @@ Vorgängerversionen
 ---
 
 01.01.2014 2013/250, Jahresplanung 2014
-
 1/2
 
 Vademecum SGS 331.2
