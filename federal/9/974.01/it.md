@@ -4,8 +4,8 @@ sr: "974.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/25_25_25"
 title: "Ordinanza del 12 dicembre 1977 su la cooperazione allo sviluppo e l'aiuto umanitario internazionali"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20220101-it-xml-5.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>su la cooperazione allo sviluppo<br>e l’aiuto umanitario internazionali
 
-del 12 dicembre 1977 (Stato 1° gennaio 2022)
+del 12 dicembre 1977 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -73,7 +73,7 @@ La DSC[^7] e la SECO, come anche l’Amministrazione federale delle finanze, ela
 
 ###### Art. 5 Concorso all’elaborazione della politica internazionale di sviluppo
 
-1 Il DFAE e il DEFR elaborano in comune la posizione del nostro Paese, al momento in cui, in conferenze internazionali e nel quadro d’organizzazioni e di enti internazionali, sono trattati simultaneamente problemi generali o più forme della cooperazione allo sviluppo. Se necessario, altri dipartimenti partecipano a questo lavoro preparatorio. La coordinazione incombe all’ufficio federale competente per la conferenza, l’organizzazione o l’ente.
+<sup>1</sup> Il DFAE e il DEFR elaborano in comune la posizione del nostro Paese, al momento in cui, in conferenze internazionali e nel quadro d’organizzazioni e di enti internazionali, sono trattati simultaneamente problemi generali o più forme della cooperazione allo sviluppo. Se necessario, altri dipartimenti partecipano a questo lavoro preparatorio. La coordinazione incombe all’ufficio federale competente per la conferenza, l’organizzazione o l’ente.
 
 <sup>2</sup> Questo ufficio federale rappresenta la Svizzera alla conferenza, oppure nell’organizzazione o nell’ente; alle trattative partecipano, se necessario, altri uffici o servizi federali.
 
@@ -250,50 +250,21 @@ La Commissione consultiva:
 
 ###### Art. 30[^29]
 
-# Sezione 8a:[^30] Società per il sostegno alla Confederazione nella cooperazione economica nei Paesi in sviluppo e in transizione
+# Sezione 8a: ...
 
-###### Art. 30a Scopo e compiti
-
-<sup>1</sup> Per promuovere l’impiego di mezzi dell’economia privata, in particolare gli investimenti nei Paesi in sviluppo, la Confederazione costituisce una società avente forma giuridica di società anonima di diritto privato.
-
-<sup>2</sup> La Confederazione detiene almeno due terzi dei diritti di voto e del capitale della società.
-
-###### Art. 30b Esercizio dei diritti di azionista
-
-<sup>1</sup> Il Consiglio federale esercita i suoi diritti di azionista.
-
-<sup>2</sup> Il DEFR prepara gli affari inerenti alla politica della Confederazione in veste di proprietario e li coordina con i servizi specializzati della Confederazione.
-
-###### Art. 30c Obiettivi strategici
-
-<sup>1</sup> Il Consiglio federale definisce gli obiettivi strategici della società di volta in volta per quattro anni. A tal fine si basa sui principi riconosciuti in materia di cooperazione allo sviluppo nonché sui principi di sussidiarietà e sostenibilità.
-
-<sup>2</sup> Il consiglio di amministrazione della società presenta ogni anno al Consiglio federale un rapporto sul raggiungimento degli obiettivi, per la verifica del quale mette a disposizione le informazioni necessarie.[^31]
-
-###### Art. 30d Finanziamento
-
-La società si finanzia con le proprie attività.
+###### Art. 30a a 30d[^30]
 
 # Sezione 9: Disposizioni finali
 
 ###### Art. 31 Abrogazione
 
-È segnatamente abrogata l’ordinanza del 13 settembre 1972[^32] concernente la cooperazione tecnica con i Paesi in via di sviluppo.
+È segnatamente abrogata l’ordinanza del 13 settembre 1972[^31] concernente la cooperazione tecnica con i Paesi in via di sviluppo.
 
 ###### Art. 32 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1978.
 
-# Disposizioni transitorie della modifica del 5 marzo 2010[^33]
-
-<sup>1</sup> Il DEFR:
-
-- a. prepara le basi contrattuali necessarie per la partecipazione della Confederazione alla società e presenta una proposta al Consiglio federale; provvede affinché gli obblighi della società (art. 30*c* cpv. 2) siano stabiliti contrattualmente;
-- b. prepara il trasferimento del portafoglio dalla SECO alla società e presenta una proposta al Consiglio federale;
-- c. sottopone al Consiglio federale gli altri affari inerenti alla politica della Confederazione in veste di proprietario (nomina e mandati dei rappresentanti della Confederazione nel consiglio di amministrazione e dell’ufficio di revisione esterno);
-- d. prende eventuali altri provvedimenti necessari all’attuazione delle lettere a e b.
-
-<sup>2</sup> La lettera b si applica d’intesa con l’Amministrazione federale delle finanze.
+# Disposizioni transitorie della modifica del 5 marzo 2010[^32]
 
 Allegato 1
 
@@ -320,35 +291,34 @@ Allegato 2
 | fino a 10 milioni <br>di franchi | DSC |
 
 [^1]: RS 974.0
-[^2]: Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 873).
+[^2]: Nuovo testo giusta la cifra I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 873).
 [^3]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
 [^4]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 [^5]: Nuovo testo giusta l’all. n. 8 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
-[^6]: Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
-[^7]: Nuova denominazione giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 873). Di detta mod. è tenuto conto in tutto il presente testo.
+[^6]: Nuovo testo giusta la cifra I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
+[^7]: Nuova denominazione giusta la cifra I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 873). Di detta mod. è tenuto conto in tutto il presente testo.
 [^8]: Nuovo testo giusta l’all. n. 8 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
-[^9]: Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
-[^10]: Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
-[^11]: Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
-[^12]: [RU 1972 243, 1973 2056, RU 1983 1055 art. 14. RU 1989 72 art. 6 cpv. 1]. Ora: secondo l’O del 21 dic. 1988 per l’applicazione della Conv. concernente l’aiuto alimentare dell’Acc. internazionale sul grano del 1986 (RS 916.111.311.2).
+[^9]: Nuovo testo giusta la cifra I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
+[^10]: Nuovo testo giusta la cifra I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
+[^11]: Nuovo testo giusta la cifra I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
+[^12]: [RU 1972 243; 1973 2056; RU 1983 1055 art. 14. RU 1989 72 art. 6 cpv. 1]. Ora: secondo l’O del 21 dic. 1988 per l’applicazione della Conv. concernente l’aiuto alimentare dell’Acc. internazionale sul grano del 1986 (RS 916.111.311.2).
 [^13]: Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici (non pubblicato). Di detta mod. è tenuto conto in tutto il presente testo.
-[^14]: Nuovo testo giusta il n. I 13 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
-[^15]: Nuovo testo giusta il n. I 13 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
-[^16]: Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
-[^17]: Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
-[^18]: Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
-[^19]: Nuovo testo giusta il n. I dell’O del 27 mag. 2015, in vigore dal 15 giu. 2015 (RU 2015 1683).
-[^20]: [RU 1975 2373, 1976 504, 1988 1206, 1993 2525. RU 1996 518 art. 71. let. b]. Vedi ora l’O dell’11 dic. 1995 sugli acquisti pubblici (RS 172.056.11).
-[^21]: Nuova denominazione giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 873). Di detta mod. è tenuto conto in tutto il presente testo.
+[^14]: Nuovo testo giusta la cifra I n. 13 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
+[^15]: Nuovo testo giusta la cifra I n. 13 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
+[^16]: Nuovo testo giusta la cifra I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
+[^17]: Nuovo testo giusta la cifra I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
+[^18]: Nuovo testo giusta la cifra I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
+[^19]: Nuovo testo giusta la cifra I dell’O del 27 mag. 2015, in vigore dal 15 giu. 2015 (RU 2015 1683).
+[^20]: [RU 1975 2373; 1976 504; 1988 1206; 1993 2525. RU 1996 518 art. 71. let. b]. Vedi ora l’O dell’11 dic. 1995 sugli acquisti pubblici (RS 172.056.11).
+[^21]: Nuova denominazione giusta la cifra I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 873). Di detta mod. è tenuto conto in tutto il presente testo.
 [^22]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
-[^23]: Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 873).
+[^23]: Nuovo testo giusta la cifra I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 873).
 [^24]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
-[^25]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4723).
-[^26]: Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 873).
-[^27]: Abrogato dal n. II 14 dell’O del 12 set. 2007 (riordinamento delle commissioni extraparlamentari), con effetto dal 1° gen. 2008 (RU 2007 4525).
-[^28]: Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
-[^29]: Abrogato dal n. II 111 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione giudiziaria federale), con effetto dal 1° gen. 2007 (RU 2006 4705).
-[^30]: Introdotta dal n. II dell’O del 5 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 933).
-[^31]: Vedi anche la disp. fin. della mod. del 5 mar. 2010 qui appresso.
-[^32]: [RU 1972 2257]
-[^33]: RU 2010 933
+[^25]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4723).
+[^26]: Nuovo testo giusta la cifra I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 873).
+[^27]: Abrogato dalla cifra II n. 14 dell’O del 12 set. 2007 (riordinamento delle commissioni extraparlamentari), con effetto dal 1° gen. 2008 (RU 2007 4525).
+[^28]: Nuovo testo giusta la cifra I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
+[^29]: Abrogato dalla cifra II n. 111 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione giudiziaria federale), con effetto dal 1° gen. 2007 (RU 2006 4705).
+[^30]: Introdotti dalla cifra II dell’O del 5 mar. 2010 (RU 2010 933). Abrogati dalla cifra I dell’O del 27 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 737).
+[^31]: [RU 1972 2257]
+[^32]: RU 2010 93. Privo di oggetto a seguito della mod. del 27 nov. 2024 (RU 2024 737)
