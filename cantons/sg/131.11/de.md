@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "131.11"
 title: "Geschäftsreglement des Kantonsrates"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/238111/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249330/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15413"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 131.11
 
 Geschäftsreglement des Kantonsrates*
-vom 24. Oktober 1979 (Stand 1. Juli 2023)
+vom 24. Oktober 1979 (Stand 1. Januar 2025)
 
 Der Grosse Rat des Kantons St.Gallen
 hat den Bericht des Büros und der Fraktionspräsidenten 1 vom 21. April 19772 und
@@ -84,7 +84,7 @@ h) übrige Beschlüsse, insbesondere über:
 2. Stellungnahme zu Berichten der Regierung, der selbständigen Anstalten
 und der obersten kantonalen Gerichte sowie zu Plänen der Staatstätigkeit,
 3. Aufträge, wie Motionen und Postulate;
-i) Entscheide, insbesondere über Einsprachen von Mitgliedern des Kantonsrates, über Gesuche und Petitionen sowie in Disziplinar-, Straf- und Verantwortlichkeitssachen;
+i)* Entscheide, insbesondere über Einsprachen von Mitgliedern des Kantonsrates, über Ersuchen sowie in Disziplinar-, Straf- und Verantwortlichkeitssachen;
 k) Entgegennahme von Antworten, insbesondere auf Interpellationen und Einfache Anfragen.
 1
 
@@ -314,24 +314,29 @@ e)* …
 1
 
 Sie berät insbesondere vor:*
-die Gültigkeit der Wahl der Mitglieder des Kantonsrates;
-die Geschäftsberichte der kantonalen Gerichte;
-die Wahlvorschläge der Fraktionen für die kantonalen Gerichte;
-Berichte und Anträge aus Administrativuntersuchungen, Disziplinarfällen sowie Straf- und Verantwortlichkeitsklagen betreffend oberste kantonale Behörden;
-e) an den Kantonsrat gerichtete Petitionen.
+a) die Gültigkeit der Wahl der Mitglieder des Kantonsrates;
+b) die Geschäftsberichte der kantonalen Gerichte;
+c) die Wahlvorschläge der Fraktionen für die kantonalen Gerichte;
+d)* Berichte und Anträge aus Administrativuntersuchungen, Disziplinarfälle sowie Verantwortlichkeitsklagen betreffend oberste kantonale Behörden;
+e)* …
 1bis
 
-a)
-b)
-c)
-d)
-
-Sie behandelt an den Kantonsrat gerichtete Eingaben, soweit sie diese nicht einer anderen ständigen Kommission überweist.*
+Sie behandelt folgende Ersuchen:*
+a)* an den Kantonsrat gerichtete Eingaben, soweit sie diese nicht einer anderen
+ständigen Kommission überweist;
 1ter
 
 6
 
 131.11
+b)* an den Kantonsrat gerichtete Petitionen;
+c)* Ermächtigung zur Eröffnung eines Strafverfahrens nach Art. 23 Abs. 2 des
+Einführungsgesetzes zur Schweizerischen Straf- und Jugendprozessordnung
+vom 3. August 201010;
+d)* Bewilligung einer Nebenbeschäftigung der hauptamtlichen Richterinnen und
+Richter sowie Mitteilungen der teilamtlichen Richterinnen und Richter des
+Kantonsgerichtes, des Verwaltungsgerichtes und des Versicherungsgerichtes
+nach Art. 40 Abs. 3 des Gerichtsgesetzes vom 2. April 198711.
 2
 
 …*
@@ -373,6 +378,15 @@ c)* die Bearbeitung der gutgeheissenen parlamentarischen Vorstösse und die Erf�
 
 …*
 
+10
+11
+
+sGS 962.1.
+sGS 941.1.
+
+7
+
+131.11
 Sie berät insbesondere vor:*
 a)* den Geschäftsbericht der Regierung;
 b)* die Jahres- und Geschäftsberichte der selbständigen öffentlich-rechtlichen
@@ -386,9 +400,6 @@ e)* Berichte und Anträge der Regierung über Fristverlängerungen zur Behandlun
 
 …*
 
-7
-
-131.11
 Art. 16*
 
 Finanzkommission
@@ -435,10 +446,15 @@ Die Redaktionskommission prüft auf Sprache, Gesetzestechnik und Übereinstimmun
 a) Vorlagen, die dem Referendum zu unterstellen sind;
 b) Gesetze und Finanzbeschlüsse, die der Kantonsrat aus Gründen zeitlicher
 Dringlichkeit sofort in Vollzug setzt;
-c) Vorlagen, die ihr der Kantonsrat zur Prüfung überweist.
 1
 
+8
+
+131.11
+c)
 2
+
+Vorlagen, die ihr der Kantonsrat zur Prüfung überweist.
 
 Sie setzt sich aus einem Mitglied je Fraktion zusammen.*
 
@@ -453,9 +469,6 @@ der Kommissionstätigkeit. Die Präsidentin oder der Präsident des Kantonsrates
 lädt sie bei Bedarf zu einer Aussprache ein.*
 1
 
-8
-
-131.11
 Das Präsidium kann die Präsidentinnen und Präsidenten der ständigen Kommissionen zur Besprechung gemeinsamer Fragen zusammenrufen.*
 2
 
@@ -502,6 +515,9 @@ Diese Beschränkungen gelten nicht für die Redaktionskommission.
 
 …*
 
+9
+
+131.11
 b) nichtständige Kommissionen
 Art. 21*
 
@@ -520,9 +536,6 @@ Ist die Behandlung einer Vorlage dringlich, beschliesst das Präsidium über die
 Kommissionsbestellung.*
 2
 
-9
-
-131.11
 Art. 21bis*
 
 Besondere Kommissionen
@@ -540,7 +553,7 @@ Art. 21ter*
 b) unaufschiebbarer Regelungsbedarf
 
 Das Präsidium kann bei unaufschiebbarem Regelungsbedarf im Sinn von
-Art. 75 der Kantonsverfassung vom 10. Juni 200110 eine besondere Kommission
+Art. 75 der Kantonsverfassung vom 10. Juni 200112 eine besondere Kommission
 bestellen.
 1
 
@@ -563,28 +576,26 @@ Fraktionen, Präsidium und Rat achten bei Vorbereitung und Durchführung der
 Wahl der Kommissionen darauf, dass die Kommissionstätigkeit nicht durch Befangenheit von Mitgliedern beeinträchtigt wird.
 1
 
+12
+
+10
+
+sGS 111.1.
+
+131.11
 Art. 23
 
 Befugnisse
 
 Die Kommission kann im Rahmen ihres Auftrags:
-a) die das Geschäft betreffenden Akten einsehen; in Akten, die unter das Amtsgeheimnis11 fallen, nimmt die Kommission durch eine Abordnung Einblick;
+a) die das Geschäft betreffenden Akten einsehen; in Akten, die unter das Amtsgeheimnis13 fallen, nimmt die Kommission durch eine Abordnung Einblick;
 b)* Mitarbeitende des Staates und seiner Anstalten über Sachverhalte befragen;
 c) Besichtigungen durchführen;
 d) sachverständige Dritte befragen und Gutachten einholen;
 e)* Interessenvertreterinnen und Interessenvertreter anhören.
 1
 
-10
-11
-
-10
-
-sGS 111.1.
-Art. 68 f. StVG, sGS 140.1; Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
-
-131.11
-Handelt es sich um ein Strafverfahren, ein Disziplinarverfahren oder eine Verantwortlichkeitsklage,12 kann die Kommission Auskunftspersonen einvernehmen.*
+Handelt es sich um ein Strafverfahren, ein Disziplinarverfahren oder eine Verantwortlichkeitsklage,14 kann die Kommission Auskunftspersonen einvernehmen.*
 2
 
 Ergeben sich in derselben Sache aus Vorladungen Kosten von mehr als Fr. 3000.–
@@ -628,6 +639,16 @@ Art. 23quater* Bestellung und Erneuerung
 
 Der Kantonsrat wählt die Vertretungen zu Beginn der Amtsdauer.
 
+13
+14
+
+Art. 68 f. StVG, sGS 140.1; Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
+Siehe auch Art. 12 Abs. 2 Bst. a DG, sGS 161.3; Art. 23 Abs. 2 EG-StPO; Art. 10 Abs. 2 VG,
+sGS 161.1.
+
+11
+
+131.11
 Er legt auf Antrag des Präsidiums Grösse und Zusammensetzung der Vertretungen fest. Dabei berücksichtigt er Ziel und Zweck der Gremien.*
 2
 
@@ -644,14 +665,6 @@ Begriff
 Als Fraktion gilt eine Gruppe von mindestens sieben Mitgliedern des Kantonsrates.
 1
 
-12
-
-Siehe auch Art. 12 Abs. 2 Bst. a DG, sGS 161.3; Art. 23 Abs. 2 EG-StPO; Art. 10 Abs. 2 VG,
-sGS 161.1.
-
-11
-
-131.11
 2
 
 Ein Mitglied kann nur einer Fraktion angehören.
@@ -691,6 +704,9 @@ Die Fraktionssekretariate unterstützen die Mitglieder der Fraktion in der Amtst
 
 Sie haben Anspruch auf Unterlagen und Auskünfte wie die Ratsmitglieder.
 
+12
+
+131.11
 5. Mitglieder
 Art. 28*
 
@@ -712,9 +728,6 @@ Der Pflichteid wird zu Beginn der Amtsdauer dem gesamten Kantonsrat unter
 dem Geläute aller Glocken der Kathedrale und der St.Laurenzen-Kirche vom Ratsmitglied, das die erste Sitzung des Kantonsrates nach einer Gesamterneuerung eröffnet, abgenommen.
 3
 
-12
-
-131.11
 Mitglieder, die bei dieser Eidesleistung abwesend sind oder durch eine Ersatzwahl in den Kantonsrat eintreten, holen den Pflichteid vor versammeltem Rat
 nach.
 4
@@ -747,6 +760,9 @@ Würdiges Verhalten
 Die Mitglieder sollen sich bei den Verhandlungen der Würde des Rates entsprechend verhalten und dies auch durch angemessene Kleidung zum Ausdruck bringen.
 1
 
+13
+
+131.11
 Art. 31bis*
 
 Interessenbindung
@@ -771,9 +787,6 @@ Bevor sich das Mitglied zu Geschäften äussert, die seine Interessen unmittelba
 berühren oder jene Dritter, zu denen es eine wesentliche persönliche oder rechtliche Beziehung hat, gibt es seine Interessenbindung bekannt.
 3
 
-13
-
-131.11
 Art. 31ter*
 
 b) Register
@@ -806,6 +819,9 @@ b) zu Vorlagen und zum Verfahren Anträge zu stellen;
 c) Motionen, Postulate, Interpellationen und Einfache Anfragen einzureichen.
 1
 
+14
+
+131.11
 Art. 34
 
 Anspruch auf Unterlagen und Auskünfte
@@ -826,24 +842,17 @@ Art. 36*
 Verantwortlichkeit
 
 Die Mitglieder sind für die Ansichten, die sie im Kantonsrat und in seinen Kommissionen äussern, nur dem Kantonsrat selbst verantwortlich. Die Immunität der
-Mitglieder richtet sich nach der Kantonsverfassung.13*
+Mitglieder richtet sich nach der Kantonsverfassung.15*
 1
 
 Die Präsidentin oder der Präsident mahnt mündlich oder schriftlich Mitglieder
 zur Ordnung, die:*
 a) Vorschriften des Reglementes missachten;
-2
-
-13
-
-14
-
-Art. 61 KV.
-
-131.11
 b)* durch ihre Äusserungen oder ihr Verhalten die Würde des Rates, einzelner
 Mitglieder, anderer Behörden oder von Mitbürgerinnen und Mitbürgern verletzen;
 c) aus ihrem Amt für sich oder für andere einen privaten Vorteil zu erlangen suchen.
+2
+
 Die Präsidentin oder der Präsident kann einem Mitglied im Wiederholungsfall
 oder bei schwerem Verstoss eine Rüge erteilen oder das Wort entziehen. Bei besonders schwerer Verfehlung kann sie oder er es aus dem Sitzungssaal weisen.
 Über Einsprachen entscheidet der Kantonsrat.*
@@ -865,6 +874,13 @@ Die Vorsteherin oder der Vorsteher des zuständigen Departementes vertritt die
 Regierung in den Sitzungen der vorberatenden Kommission.*
 2
 
+15
+
+Art. 61 KV.
+
+15
+
+131.11
 Art. 38*
 
 b) Eidesleistung
@@ -880,9 +896,6 @@ die Schwurformel nachzusprechen: «Was mir vorgelesen wurde, schwöre ich zu
 tun und zu halten, so wahr mir Gott helfe.»
 2
 
-15
-
-131.11
 Die Handgelübde-Formel lautet: «Ihr werdet geloben: die Verfassung und Gesetze getreulich zu halten, die Pflichten Eures Amtes mit aller Gewissenhaftigkeit,
 ohne Ansehen der Person, zu erfüllen, dafür weder Geld noch Gabe, sei es mittelbar oder unmittelbar, anzunehmen und die öffentliche Wohlfahrt nach Kräften zu
 fördern, redlich, treu und ohne Falsch, so wie Ihr es vor Eurem Gewissen verantworten möget.» Nach Vorlesen der Handgelübde-Formel reichen Mitglieder der
@@ -928,6 +941,9 @@ an Mitarbeitende der Staatsverwaltung wenden, teilen es aber dem zuständigen
 Departement mit.*
 2
 
+16
+
+131.11
 7. Parlamentsdienste
 Art. 43*
 1
@@ -944,9 +960,6 @@ Kantonsrates teil und hat das Recht, sich in Angelegenheiten der Staatskanzlei a
 der Diskussion zu beteiligen.*
 2
 
-16
-
-131.11
 Sie oder er hat im Präsidium beratende Stimme, soweit der Geschäftskreis der
 Staatskanzlei oder die Zusammenarbeit zwischen Regierung und Kantonsrat
 betroffen sind.*
@@ -978,7 +991,7 @@ abis)* steht der Präsidentin oder dem Präsidenten in der Amtsführung zur Seit
 b)* sorgt für die Protokollführung im Kantonsrat und im Präsidium;
 c)* führt die Geschäfte des Präsidiums und nimmt an den Sitzungen mit beratender Stimme teil;
 d)* führt die Verfahren nach dem Öffentlichkeitsgesetz vom 18. November
-201414, die den Kantonsrat und seine Organe betreffen. Die Generalsekretärin
+201416, die den Kantonsrat und seine Organe betreffen. Die Generalsekretärin
 oder der Generalsekretär des Kantonsrates informiert das Präsidium regelmässig über die Entscheide über Informations- und Einsichtsgesuche.
 2
 
@@ -986,6 +999,13 @@ oder der Generalsekretär des Kantonsrates informiert das Präsidium regelmässi
 
 Das Präsidium regelt die Stellvertretung.
 
+16
+
+sGS 140.2.
+
+17
+
+131.11
 Art. 45ter*
 
 Ratsdienst
@@ -999,15 +1019,6 @@ e) Projekte durchführt oder begleitet sowie Vorlagen und Geschäfte im Geschäf
 f) Dokumente und Daten in elektronischer Form verfügbar macht und die elektronische Kommunikation zwischen den Organen und den Mitgliedern des
 Kantonsrates fördert;
 g) Abklärungen vornimmt und über das Ergebnis berichtet;
-1
-
-14
-
-sGS 140.2.
-
-17
-
-131.11
 h) Verfahrens-, Rechts- und Sachauskünfte unmittelbar erteilt oder Anfragen an
 das zuständige Departement weiterleitet;
 i) das Register über die Angaben der Ratsmitglieder führt;
@@ -1015,6 +1026,8 @@ j) neue Mitglieder des Kantonsrates in die Amtstätigkeit einführt;
 k) den Weibeldienst sicherstellt;
 l) die Öffentlichkeit über Angelegenheiten von Kantonsrat und Präsidium informiert;
 m) den Besuch der Kantonsratsverhandlungen durch geführte Gruppen organisiert.
+1
+
 Art. 46*
 
 …
@@ -1043,6 +1056,9 @@ Finanzkontrolle
 
 Die kantonale Finanzkontrolle besorgt das Sekretariat der Finanzkommission.
 
+18
+
+131.11
 Sie unterstützt die Finanzkommission. Insbesondere stellt sie ihre Revisionsberichte zur Verfügung und führt Revisionsaufträge aus.
 2
 
@@ -1054,15 +1070,12 @@ Anderen Kommissionen vermittelt sie Unterlagen und Auskünfte auf Verlangen.
 Art. 48*
 1
 
+(1.8.)
+
 Kantonsratssaal
 
 Der Kantonsrat tagt im Kantonsratssaal.
 
-18
-
-(1.8.)
-
-131.11
 Art. 49*
 
 Arbeitsräume
@@ -1105,6 +1118,9 @@ Eine Mitarbeiterin oder ein Mitarbeiter des parlamentarischen Kommissionsdienste
 ausgenommen die Finanzkommission.*
 1
 
+19
+
+131.11
 Die Kommissionspräsidentin oder der Kommissionspräsident bezeichnet als Geschäftsführerin oder Geschäftsführer einer nichtständigen Kommission:*
 a)* im Einvernehmen mit der Generalsekretärin oder dem Generalsekretär des
 Kantonsrates eine Mitarbeiterin oder einen Mitarbeiter des parlamentarischen
@@ -1117,9 +1133,6 @@ Die Geschäftsführerin oder der Geschäftsführer führt unter Aufsicht der Kom
 oder ihm für weitere Dienstleistungen zur Verfügung und übermittelt den Parlamentsdiensten die erforderlichen Angaben und Mitteilungen.*
 3
 
-19
-
-131.11
 Art. 52
 
 Weitere Teilnehmerinnen und Teilnehmer
@@ -1161,6 +1174,9 @@ Kann ein Kommissionsmitglied an einer Sitzung nicht teilnehmen, entschuldigt
 es sich rechtzeitig bei der Kommissionspräsidentin oder beim Kommissionspräsidenten.*
 2
 
+20
+
+131.11
 Kann ein Kommissionsmitglied im Wesentlichen nicht an den Verhandlungen
 teilnehmen, reicht es der Fraktionspräsidentin oder dem Fraktionspräsidenten seinen Rücktritt ein. Diese oder dieser macht der Präsidentin oder dem Präsidenten
 einen Vorschlag für die Ersatzwahl.*
@@ -1184,9 +1200,6 @@ Liste den Parlamentsdiensten übertragen. Sie oder er kann bei längeren Sitzung
 die Anwesenheit der Mitglieder ein zweites Mal feststellen lassen.*
 2
 
-20
-
-131.11
 3
 
 Wer sich innert einer Stunde nicht einträgt, gilt als abwesend.
@@ -1227,6 +1240,9 @@ Die Kommission führt eine allgemeine Diskussion über die Vorlage anstelle eine
 Eintretensdiskussion. Anschliessend führt sie die Spezialdiskussion.
 2
 
+21
+
+131.11
 Die Präsidentin oder der Präsident stimmt mit und gibt bei Stimmengleichheit
 den Stichentscheid.*
 3
@@ -1243,17 +1259,10 @@ Vertraulichkeit
 Die Kommissionsberatungen dienen der freien Meinungsbildung.
 
 Nicht bekannt gegeben werden dürfen:*
-a) dem Amtsgeheimnis15 unterstehende Gegenstände der Kommissionsberatungen;
+a) dem Amtsgeheimnis17 unterstehende Gegenstände der Kommissionsberatungen;
 b)* die Urheberinnen und Urheber einzelner Meinungsäusserungen.
 2
 
-15
-
-Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
-
-21
-
-131.11
 3. Anträge und Berichte an den Kantonsrat*
 Art. 60*
 
@@ -1294,6 +1303,13 @@ sie beantragt, auf eine Vorlage nicht einzutreten oder diese in den Grundzügen 
 ändern.
 2
 
+17
+
+22
+
+Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
+
+131.11
 Die Rechtspflegekommission, die Staatswirtschaftliche Kommission und die Finanzkommission erstatten dem Kantonsrat über das Ergebnis ihrer Prüfung in der
 Regel schriftlich Bericht.*
 3
@@ -1312,9 +1328,6 @@ Die Kommission kann eine andere Berichterstatterin oder einen anderen Berichters
 Der mündliche Bericht beschränkt sich auf eine knappe Darlegung der Kommissionsarbeit, auf Meinungsverschiedenheiten gegenüber der Regierung oder innerhalb der Kommission, auf abweichende und ergänzende Gesichtspunkte der Kommission sowie auf die Änderung von Voraussetzungen der Beschlussfassung.
 3
 
-22
-
-131.11
 Art. 64*
 
 Medienorientierung
@@ -1357,6 +1370,9 @@ Protokollersatz*
 Die Anträge der Redaktionskommission treten an die Stelle eines Sitzungsprotokolls.*
 1
 
+23
+
+131.11
 Art. 66bis*
 
 Ausfertigung
@@ -1377,13 +1393,10 @@ Zustellung und Einsichtnahme*
 Die Kommissionsprotokolle sind unter Vorbehalt von Abs. 3 und 4 dieser Bestimmung vertraulich. Sie sind Teil der Gesetzesmaterialien und werden zugestellt:*
 a)* den Mitgliedern der Kommission;
 b)* dem für die Vorlage zuständigen Departement;
-1
-
-23
-
-131.11
 c)* den Fraktionspräsidentinnen und Fraktionspräsidenten;
 d)* …
+1
+
 Die Protokolle der ständigen Kommissionen werden ausserdem den Präsidentinnen und Präsidenten sowie den Geschäftsführerinnen und Geschäftsführern der
 anderen ständigen Kommissionen zugestellt.*
 a)* …
@@ -1414,6 +1427,9 @@ Der Kantonsrat versammelt sich viermal jährlich zu ordentlichen Sessionen, im
 letzten Jahr der Amtsdauer zusätzlich zu einer Aufräumsession.*
 1
 
+24
+
+131.11
 1bis
 
 a)
@@ -1439,9 +1455,6 @@ b) ausserordentliche
 
 Der Kantonsrat kann ausserordentliche Sessionen beschliessen.
 
-24
-
-131.11
 Ausserdem versammelt er sich, wenn das Präsidium oder die Regierung es anordnet oder wenn es der Kantonsrat auf Antrag aus seiner Mitte beschliesst.
 2
 
@@ -1485,6 +1498,9 @@ Die erste Sitzung der Session beginnt am Montag um 14.00 Uhr und dauert bis
 um 10.00 Uhr, um die Rechtspflegekommission zu bestellen.*
 1
 
+25
+
+131.11
 An den folgenden Tagen beginnen die Sitzungen um 08.30 Uhr und dauern bis
 17.00 Uhr, ausgenommen vom Präsidium verkürzte Sitzungen. Die Sitzungen können durch Pausen unterbrochen werden.*
 2
@@ -1507,9 +1523,6 @@ Die Tagesordnung des ersten Sitzungstages einer Session wird dem Geschäftsverze
 Die Tagesordnung der weiteren Sitzungstage wird am Vortag im Ratssaal ausgeteilt.
 2
 
-25
-
-131.11
 3
 
 Die Präsidentin oder der Präsident bestimmt die Tagesordnung.*
@@ -1552,6 +1565,9 @@ Der Kantonsrat kann nur beraten, wenn die Mehrheit seiner Mitglieder anwesend is
 Vermutet die Präsidentin oder der Präsident, die Zahl der Anwesenden sei geringer, lässt sie oder er die Anwesenheit der Ratsmitglieder feststellen.*
 2
 
+26
+
+131.11
 b) Öffentlichkeit
 Art. 77*
 1
@@ -1576,9 +1592,6 @@ Für geführte Gruppen kann Platz reserviert werden. Die Parlamentsdienste vermi
 Besucherinnen und Besucher, die Beifall oder Missbilligung äussern oder sonstwie die Ordnung stören, werden weggewiesen.*
 3
 
-26
-
-131.11
 Art. 79*
 
 Medien
@@ -1624,6 +1637,9 @@ nach fruchtloser Mahnung räumen und schliessen.*
 
 Die Sitzung wird unterbrochen, bis die Anordnung vollzogen ist.
 
+27
+
+131.11
 2. Beratungen
 a) allgemeine Regeln
 Art. 82*
@@ -1641,9 +1657,6 @@ Vorstösse, die den gleichen Gegenstand betreffen, können miteinander beraten
 werden.
 2
 
-27
-
-131.11
 Ausser den im Geschäftsverzeichnis aufgeführten Geschäften sind nur Mitteilungen der Präsidentin oder des Präsidenten und ausnahmsweise, wenn das Präsidium es gestattet, Erklärungen der Regierung und der Fraktionen, persönliche Erklärungen von Ratsmitgliedern, die sich auf höchstens drei Minuten beschränken,
 und Richtigstellungen zulässig.*
 3
@@ -1676,6 +1689,9 @@ Anträge von Ratsmitgliedern werden während der Session in elektronischer
 Form zur Verfügung gestellt, wenn sie rechtzeitig den Parlamentsdiensten übermittelt werden. Andernfalls sind sie der Präsidentin oder dem Präsidenten schriftlich einzureichen, der sie dem Rat mündlich bekannt gibt. Den Parlamentsdiensten oder der Präsidentin oder dem Präsidenten schriftlich eingereichte Anträge bedürfen der Bestätigung der Antragstellerin oder des Antragstellers bei der Beratung.*
 2
 
+28
+
+131.11
 Art. 85
 
 b) Ordnungsanträge*
@@ -1690,9 +1706,6 @@ Ist ein Ordnungsantrag gestellt, so wird die Beratung über den Hauptgegenstand
 unterbrochen und erst nach Erledigung des Ordnungsantrags wieder aufgenommen.
 2
 
-28
-
-131.11
 Art. 85bis*
 
 c) Zulassung
@@ -1733,6 +1746,9 @@ Weicht eine Rednerin oder ein Redner von dem zur Beratung stehenden Gegenstand a
 sprechen.*
 2
 
+29
+
+131.11
 Das Präsidium kann in geeigneten Fällen ausnahmsweise die für eine Vorlage zur
 Verfügung stehende Redezeit beschränken. Es teilt den Fraktionen und den keiner
 Fraktion angehörenden Mitgliedern zusammen einen Anteil an der gesamten Redezeit zu.
@@ -1747,9 +1763,6 @@ die bereits in der Redeliste eingetragenen Mitglieder, die Vertreterin oder der 
 vorberatenden Kommission das Wort.*
 1
 
-29
-
-131.11
 Art. 89*
 
 d) Schluss der Diskussion
@@ -1794,6 +1807,9 @@ Das Präsidium und die ständigen Kommissionen können im Rahmen ihres Auftrags 
 dazu in einem Bericht Stellung zu nehmen.*
 2
 
+30
+
+131.11
 Art. 92
 
 Vorberatende Kommission
@@ -1812,9 +1828,6 @@ Eintreten
 
 Die Beratung einer Vorlage wird mit dem Eintreten eröffnet.
 
-30
-
-131.11
 Wird das Eintreten auf die Vorlage bestritten, wird eine Eintretensdiskussion geführt. Darin können Anträge auf Nichteintreten, auf Verschieben des Eintretensbeschlusses sowie auf Rückweisung der Vorlage an die vorberatende Kommission
 oder an die Regierung gestellt werden. Zuerst wird über Eintreten, dann allenfalls
 über Rückweisung abgestimmt.*
@@ -1855,10 +1868,13 @@ b) die Erfüllung des Auftrags mit einem ausserordentlichen Aufwand verbunden
 wäre, der bei der Erteilung des Auftrags nicht voraussehbar war;
 c) die Erfüllung des Auftrags unverhältnismässig hohe Kosten zur Folge hätte,
 die bei der Erteilung des Auftrags nicht voraussehbar waren;
-d) sich die Verhältnisse seit der Erteilung des Auftrags grundlegend verändert
-haben und daher auf die Erfüllung des Auftrags verzichtet werden kann.
 2
 
+31
+
+131.11
+d) sich die Verhältnisse seit der Erteilung des Auftrags grundlegend verändert
+haben und daher auf die Erfüllung des Auftrags verzichtet werden kann.
 Art. 96
 
 Rückkommensanträge
@@ -1870,9 +1886,6 @@ Rückkommensanträge gestellt werden.*
 Die Antragstellerin oder der Antragsteller kann darlegen, wie sie oder er die Vorlage im Fall des Rückkommens geändert sehen will.*
 2
 
-31
-
-131.11
 Art. 97
 
 Erledigung
@@ -1888,7 +1901,7 @@ Zweimalige Beratung
 a) Voraussetzungen
 
 Erlasse, die dem Referendum zu unterstellen sind, werden in zwei Lesungen beraten. Dies gilt auch, wenn ein Erlass nach Art. 68 der Kantonsverfassung vom
-10. Juni 200116 dringlich in Vollzug gesetzt wird.*
+10. Juni 200118 dringlich in Vollzug gesetzt wird.*
 1
 
 Die zweite Lesung findet frühestens vier Wochen nach der ersten statt. Der Rat
@@ -1913,6 +1926,13 @@ Anregungen zur Prüfung auf die zweite Lesung entgegennehmen.*
 Nach der ersten Lesung geht die Vorlage zur weiteren Prüfung an die vorberatende Kommission.
 4
 
+18
+
+32
+
+sGS 111.1.
+
+131.11
 Art. 100
 
 c) zweite Lesung
@@ -1933,13 +1953,6 @@ spruchreif erscheinen, so sind sie entweder abzulehnen oder unter Aussetzen der
 zweiten Lesung zum Gegenstand einer ersten Lesung zu machen.
 3
 
-16
-
-32
-
-sGS 111.1.
-
-131.11
 Art. 101*
 
 d) Anträge der Redaktionskommission
@@ -1980,6 +1993,9 @@ Die Gesamtabstimmung wird nach Erledigung von Rückkommensanträgen
 durchgeführt.
 2
 
+33
+
+131.11
 Art. 104*
 
 b) Aufgaben- und Finanzplan, Budget, Staatsrechnung*
@@ -2000,9 +2016,6 @@ Bedarf ein Erlass lediglich der Genehmigung des Kantonsrates, so ist der Genehmi
 Es können Anträge auf Genehmigung unter Vorbehalt der Aufhebung oder Änderung einzelner Bestimmungen gestellt werden.
 2
 
-33
-
-131.11
 Art. 106*
 
 d) Berichte
@@ -2043,6 +2056,9 @@ und Einfachen Anfragen sind lediglich in jenen Fällen zulässig, in denen alle 
 Der Wortlaut samt Liste der Unterzeichnenden wird spätestens am Ende der Session zur Verfügung gestellt.*
 3
 
+34
+
+131.11
 Art. 108*
 
 b) Dringlichkeit
@@ -2064,9 +2080,6 @@ b)* ein Postulat zurückziehen oder unter Anpassung des Wortlauts in eine Interp
 c) eine Interpellation zurückziehen oder in eine Einfache Anfrage umwandeln.
 1
 
-34
-
-131.11
 Motionen, Postulate oder Interpellationen, die zurückgezogen oder umgewandelt
 werden oder deren Erstunterzeichnende aus dem Rat ausgeschieden sind, können
 am nächsten Sitzungstag von einer oder einem Mitunterzeichnenden übernommen werden.*
@@ -2092,14 +2105,16 @@ Motion und Postulat
 a) Motion
 
 Mit der Motion erhält die Regierung den Auftrag, innerhalb von drei Jahren den
-Entwurf einer Verfassungsrevision, eines Gesetzes oder eines Kantonsratsbeschlusses vorzulegen. Der Auftrag kann Richtlinien über den Inhalt des Entwurfs
-umfassen.*
+Entwurf einer Verfassungsrevision, eines Gesetzes oder eines Kantonsratsbeschlusses vorzulegen. In begründeten Ausnahmefällen kann der Kantonsrat beschliessen, dass der Auftrag innerhalb eines Jahres erfüllt werden muss. Der Auftrag kann Richtlinien über den Inhalt des Entwurfs umfassen.*
 1
 
 2
 
 Die Motion kann mit einer kurzen schriftlichen Begründung versehen werden.
 
+35
+
+131.11
 Art. 112*
 
 b) Postulat
@@ -2127,9 +2142,6 @@ d) Stellungnahme der Regierung
 Die Regierung nimmt zu den eingereichten Motionen und Postulaten in der Regel auf die nächste Session durch schriftlichen Antrag Stellung.*
 1
 
-35
-
-131.11
 Art. 115*
 
 e) Eintreten
@@ -2159,10 +2171,14 @@ Wird Eintreten auf die Motion oder auf das Postulat beschlossen, so folgt die
 Spezialdiskussion.
 1
 
-Es können Anträge auf Änderung gestellt werden. Hierauf entscheidet der Rat
-über die Gutheissung der Motion oder des Postulats.
+Es können Anträge auf Änderung des Wortlauts der Motion oder des Postulats
+und auf Erfüllung des Auftrags der Motion innerhalb eines Jahres gestellt werden.
+Im Anschluss entscheidet der Rat über die Gutheissung der Motion oder des Postulats.*
 2
 
+36
+
+131.11
 Art. 117*
 
 …
@@ -2172,7 +2188,8 @@ Art. 118*
 h) Weiterbehandlung
 
 Die Regierung erstattet dem Kantonsrat jährlich Bericht über die gutgeheissenen
-Motionen und Postulate. Sie kann darin einen begründeten Antrag auf Verlängerung der Frist von drei Jahren für die Bearbeitung von einzelnen gutgeheissenen Motionen und Postulaten stellen.*
+Motionen und Postulate. Sie kann darin einen begründeten Antrag auf Verlängerung der Frist für die Bearbeitung von einzelnen gutgeheissenen Motionen und
+Postulaten stellen.*
 1
 
 Die Regierung kann dem Kantonsrat beantragen, eine gutgeheissene Motion
@@ -2188,20 +2205,13 @@ haben und daher auf die Erfüllung des Auftrags verzichtet werden kann.
 Die Regierung kann dem Kantonsrat beantragen, ein gutgeheissenes Postulat
 abzuschreiben, wenn:*
 1. die Regierung dem Kantonsrat Bericht erstattet hat;
+2. die Erfüllung des Auftrags mit einem ausserordentlichen Aufwand verbunden
+wäre, der bei der Gutheissung des Postulats nicht voraussehbar war;
+3. sich die Verhältnisse seit der Gutheissung des Postulats grundlegend verändert haben und daher auf die Erfüllung des Auftrags verzichtet werden kann.
 3
 
-36
-
-131.11
-2.
-3.
-
-die Erfüllung des Auftrags mit einem ausserordentlichen Aufwand verbunden
-wäre, der bei der Gutheissung des Postulats nicht voraussehbar war;
-sich die Verhältnisse seit der Gutheissung des Postulats grundlegend verändert haben und daher auf die Erfüllung des Auftrags verzichtet werden kann.
-
 Art. 118bis* i) unaufschiebbarer Regelungsbedarf
-Bei unaufschiebbarem Regelungsbedarf im Sinn von Art. 75 der Kantonsverfassung vom 10. Juni 200117 kann der Kantonsrat die Regierung mit einer Motion beauftragen, dem Kantonsrat ohne Verzug eine Vorlage zu unterbreiten, so dass die
+Bei unaufschiebbarem Regelungsbedarf im Sinn von Art. 75 der Kantonsverfassung vom 10. Juni 200119 kann der Kantonsrat die Regierung mit einer Motion beauftragen, dem Kantonsrat ohne Verzug eine Vorlage zu unterbreiten, so dass die
 Vorlage an der nächsten Session des Kantonsrates behandelt werden kann. Eine
 spätere Unterbreitung bedarf der Zustimmung des Präsidiums.
 1
@@ -2223,13 +2233,20 @@ Die Präsidentin oder der Präsident weist weitschweifige Interpellationen zur
 Kürzung an die Erstunterzeichnenden zurück.*
 3
 
+19
+
+sGS 111.1.
+
+37
+
+131.11
 Art. 120*
 
 b) Antwort
 
 1
 
-Die Regierung antwortet schriftlich.*
+Die Regierung antwortet in der Regel auf die nächste Session schriftlich.*
 
 2
 
@@ -2263,15 +2280,8 @@ Die Einfache Anfrage enthält Fragen über einen Gegenstand der Staatstätigkeit
 Sie wird nur von der Fragestellerin oder vom Fragesteller unterzeichnet.*
 1
 
-17
-
-sGS 111.1.
-
-37
-
-131.11
-Die Regierung antwortet schriftlich. Die Antwort soll knapp sein und wird dem
-Kantonsrat elektronisch zur Verfügung gestellt.*
+Die Regierung antwortet in der Regel innerhalb von drei Monaten schriftlich. Die
+Antwort soll knapp sein und wird dem Kantonsrat elektronisch zur Verfügung gestellt.*
 2
 
 Art. 124
@@ -2299,6 +2309,9 @@ Das Standesbegehren bedarf der Begründung, insbesondere der Zielsetzungen
 des Erlasses, der mit der Standesinitiative erwirkt werden will.*
 3
 
+38
+
+131.11
 Art. 124ter* Einreichung der Standesinitiative
 Hat der Kantonsrat das Standesbegehren gutgeheissen, reicht das Präsidium die
 Standesinitiative der Bundesversammlung ein.
@@ -2317,7 +2330,7 @@ Art. 126*
 
 …
 
-e) Eingaben
+e) Ersuchen zuhanden des Kantonsrates*
 Art. 127*
 
 (3.2.4.)
@@ -2326,36 +2339,49 @@ Art. 127*
 
 Überweisung
 
-An den Kantonsrat gerichtete Eingaben werden der Rechtspflegekommission
-überwiesen. Diese kann sie einer anderen ständigen Kommission überweisen.
+An den Kantonsrat gerichtete Ersuchen werden der Rechtspflegekommission
+überwiesen. Diese kann sie einer anderen ständigen Kommission überweisen.*
 1
 
 Das Präsidium kann die Regierung einladen, dem Kantonsrat einen Bericht zu
 unterbreiten.
 2
 
-38
-
-131.11
 Art. 127bis* Rückweisung
-Die Kommissionspräsidentin oder der Kommissionspräsident weist weitschweifige oder Sitte und Anstand verletzende Eingaben zur Behebung der Mängel zurück.*
+Die Kommissionspräsidentin oder der Kommissionspräsident weist unklare,
+weitschweifige oder Sitte und Anstand verletzende Ersuchen zur Behebung der
+Mängel zurück.*
 1
 
 Sie oder er kann die Nichtbehandlung für den Fall androhen, dass die Mängel
 nicht innert gesetzter Frist behoben werden.*
 2
 
-Art. 127ter* Nichteintreten
-Die ständige Kommission kann Eingaben, die offensichtlich unhaltbar sind oder
-ausserhalb der Zuständigkeit des Kantonsrates liegen, durch Nichteintreten erledigen, wenn der Beschluss ohne Gegenstimme zustande kommt. Andernfalls entscheidet der Kantonsrat.
+Art. 127ter* Behandlung*
+Die ständige Kommission kann, wenn der Beschluss ohne Gegenstimme zustande kommt:*
+a)* Ersuchen nach Art. 14 Abs. 1ter dieses Reglements gutheissen, abweisen oder
+zur Kenntnis nehmen;
+b)* Ersuchen, die offensichtlich unhaltbar sind oder ausserhalb der Zuständigkeit
+des Kantonsrates liegen, durch Nichteintreten erledigen.
 1
 
+2
+
+Andernfalls entscheidet der Kantonsrat.*
+
+3
+
+Die Beschlüsse der ständigen Kommission und des Kantonsrates sind endgültig.*
+
+39
+
+131.11
 Art. 128*
 
 Berichterstattung
 
-Die ständige Kommission erstattet dem Kantonsrat über die ihr überwiesenen
-Eingaben mündlich Bericht, soweit sie diese nicht von sich aus erledigen konnte.
+Die ständige Kommission erstattet dem Kantonsrat über jene Ersuchen, die sie
+nicht von sich aus erledigen konnte, mündlich Bericht.*
 1
 
 In besonderen Fällen unterbreitet sie dem Kantonsrat schriftlich Bericht und Antrag.
@@ -2392,9 +2418,6 @@ und dann über den Antrag der Regierung oder der Kommission abgestimmt.*
 
 Abweichungen sind zulässig, soweit sie einer klaren Willensbildung dienen.
 
-39
-
-131.11
 Art. 131
 1
 
@@ -2412,7 +2435,14 @@ In der Abstimmung entscheidet die einfache Mehrheit der stimmenden Mitglieder.*
 Es sind jedoch erforderlich:
 a) die Mehrheit (61) der Mitglieder des Kantonsrates:
 1. für den Antrag auf Gesamtrevision der Kantonsverfassung;
-2. in den Schlussabstimmungen über eine Teilrevision der Kantonsverfassung sowie über Gesetze und Beschlüsse, die zulasten des Staates oder der
+2
+
+40
+
+131.11
+2.
+
+in den Schlussabstimmungen über eine Teilrevision der Kantonsverfassung sowie über Gesetze und Beschlüsse, die zulasten des Staates oder der
 Gemeinden eine einmalige neue Ausgabe von mehr als Fr. 3 000 000.–
 oder eine während mindestens zehn Jahren wiederkehrende neue Jahresausgabe von mehr als Fr. 300 000.– zur Folge haben;
 3. für dringliche Gesetze und Kantonsratsbeschlüsse;
@@ -2422,8 +2452,6 @@ aus der Mitte des Kantonsrates;
 c) ein Sechstel (20) der Mitglieder des Kantonsrates, um:
 1. …
 2. eine Abstimmung durch Namensaufruf zu beschliessen.
-2
-
 Art. 133
 
 Stimme der Präsidentin oder des Präsidenten*
@@ -2448,16 +2476,9 @@ Abgestimmt wird mit der elektronischen Abstimmungsanlage.
 
 Das Präsidium kann Richtlinien erlassen.
 
-Vorbehalten bleiben die Bestimmungen über die Abstimmung ohne elektronische Abstimmungsanlage.18
+Vorbehalten bleiben die Bestimmungen über die Abstimmung ohne elektronische Abstimmungsanlage.20
 3
 
-18
-
-40
-
-Siehe Art. 133quinquies ff. dieses Erlasses.
-
-131.11
 Art. 133ter* Bekanntgabe des Ergebnisses
 a) Anzeige
 Abstimmungsergebnis und Abstimmungsverhalten werden auf Bildschirmen
@@ -2472,6 +2493,13 @@ Art. 133quater* b) Namensliste
 Abstimmungsergebnis und Abstimmungsverhalten werden in Form einer Namensliste festgehalten.*
 1
 
+20
+
+Siehe Art. 133quinquies ff. dieses Erlasses.
+
+41
+
+131.11
 2
 
 Die Namensliste wird in elektronischer Form veröffentlicht.*
@@ -2512,9 +2540,6 @@ Stimmenanteile;
 c)* …
 1
 
-41
-
-131.11
 Art. 136*
 
 c) Namensaufruf
@@ -2536,6 +2561,9 @@ bleibt die Zuständigkeit des Präsidiums.*
 Die Wahlvorschläge werden den Ratsmitgliedern spätestens zu Beginn der Sitzung elektronisch zur Verfügung gestellt.*
 2
 
+42
+
+131.11
 Art. 138*
 
 Eröffnung
@@ -2569,9 +2597,6 @@ Die Stimmenzählerinnen und Stimmenzähler sowie die ständigen und die vorberat
 Stimmenzählerinnen und Stimmenzähler sowie Kommissionen werden gesamthaft gewählt, wenn der Rat nicht Einzelwahl beschliesst.*
 2
 
-42
-
-131.11
 Art. 141
 
 Geheime Wahl
@@ -2591,6 +2616,9 @@ Stimmenzählern. Wurden mehr Stimmzettel eingesammelt als ausgeteilt, ist der
 Wahlgang nichtig.*
 3
 
+43
+
+131.11
 Art. 142
 
 b) Bekanntgabe des Ergebnisses
@@ -2632,9 +2660,6 @@ demselben Stimmzettel aufgeführt werden, bezieht sich die Ungültigkeit nur auf
 die betroffene Wahl.*
 3bis
 
-43
-
-131.11
 Erreichen mehr Personen, als zu wählen sind, das absolute Mehr, so fällt die Kandidatin oder der Kandidat mit der geringsten Stimmenzahl aus der Wahl. Bei
 Stimmengleichheit zieht die Präsidentin oder der Präsident das Los.*
 4
@@ -2651,10 +2676,17 @@ Art. 144*
 
 Kurzprotokoll
 
-Die Parlamentsdienste veröffentlichen nach Sessionsschluss im Amtsblatt19 ein
+Die Parlamentsdienste veröffentlichen nach Sessionsschluss im Amtsblatt21 ein
 Kurzprotokoll über die Verhandlungen des Kantonsrates.*
 1
 
+21
+
+44
+
+Art. 7 GGA, sGS 0.1.
+
+131.11
 Für Beschlüsse, die nicht in der Gesetzessammlung veröffentlicht werden, ist das
 Kurzprotokoll massgebend.
 2
@@ -2690,13 +2722,6 @@ Die Parlamentsdienste erstellen das Protokoll in elektronischer Form ohne Verzug
 Über geschlossene Sitzungen nach Art. 80 dieses Reglementes wird eine Kurzfassung ohne Namensnennung erstellt.
 2
 
-19
-
-44
-
-Art. 7 GGA, sGS 0.1.
-
-131.11
 Gedruckte Auszüge des Protokolls werden von den Parlamentsdiensten auf Verlangen zugestellt.*
 3
 
@@ -2715,6 +2740,10 @@ Einsprachen können innert vierzehn Tagen, nachdem das Protokoll zur Verfügung 
 Die Berichtigung wird ohne Verzug im Protokoll vorgenommen.
 
 Art. 147bis* …
+
+45
+
+131.11
 Art. 148*
 
 d) Beilagen
@@ -2754,9 +2783,6 @@ Bei unterjährigem Eintritt in den Rat oder unterjährigem Austritt aus dem Rat
 wird die Grundentschädigung anteilmässig ausgerichtet.
 2
 
-45
-
-131.11
 Art. 150*
 
 Sitzungen
@@ -2765,8 +2791,8 @@ Die Mitglieder des Kantonsrates erhalten für jede Sitzung des Kantonsrates, des
 Präsidiums und der Kommissionen, an der sie teilnehmen, ein Taggeld.*
 1
 
-Wer am gleichen Tag an wenigstens zwei Sitzungen von jeweils zwei Stunden
-Dauer oder mehr teilnimmt, erhält ein erhöhtes Taggeld.*
+Wer am gleichen Tag an zwei oder mehr Sitzungen von insgesamt wenigstens
+vier Stunden Dauer teilnimmt, erhält ein erhöhtes Taggeld.*
 2
 
 3
@@ -2780,6 +2806,9 @@ anstelle des Entfernungszuschlags eine Fahrtentschädigung in Höhe der Fahrtkos
 und zurück ausgerichtet.*
 4
 
+46
+
+131.11
 Art. 150bis* …
 Art. 151*
 
@@ -2788,10 +2817,14 @@ Besondere Aufträge und Anlässe*
 Mitglieder des Kantonsrates, die im Auftrag des Präsidiums oder einer Kommission Besichtigungen, Befragungen und Besprechungen durchführen, erhalten Taggeld und Entfernungszuschlag oder Fahrtentschädigung wie für Sitzungen.*
 1
 
-Mitglieder des Präsidiums, die keine Funktionsentschädigung erhalten, erhalten
-Taggeld und Entfernungszuschlag oder Fahrtentschädigung, wenn sie den
-Kantonsrat an einem Anlass vertreten.*
+Mitglieder des Kantonsrates, die keine Funktionsentschädigung erhalten, erhalten Taggeld und Entfernungszuschlag oder Fahrtentschädigung, wenn sie den
+Kantonsrat im Auftrag des Präsidiums an einem Anlass vertreten.*
 2
+
+Mitglieder des Präsidiums erhalten für die Teilnahme an funktionsbezogenen
+Weiterbildungen eine Entschädigung nach den Bestimmungen von Art. 150 und
+Art. 153 Abs. 2 dieses Reglements.*
+3
 
 Art. 152*
 
@@ -2817,9 +2850,6 @@ gemeinsam bestellten Unterkunft. In diesem Fall wird der Entfernungszuschlag
 oder die Fahrtentschädigung nur einmal ausgerichtet.*
 2
 
-46
-
-131.11
 Art. 154*
 
 Härtefälle
@@ -2833,11 +2863,15 @@ Die Ausrichtung der zusätzlichen Entschädigung ordnet die Präsidentin oder de
 Präsident der Fraktion an, der das Mitglied angehört.*
 2
 
+47
+
+131.11
 Art. 154bis* Mitglieder der Vertretungen
 Die Mitglieder des Kantonsrates werden für ihre Tätigkeit in Vertretungen entschädigt.
 1
 
-Die Entschädigung richtet sich nach den Bestimmungen von Art. 150 dieses Reglementes.*
+Die Entschädigung richtet sich nach den Bestimmungen von Art. 150 und 153
+dieses Reglements.*
 2
 
 2. Präsidentinnen und Präsidenten sowie Berichterstatterinnen und
@@ -2873,9 +2907,6 @@ Ausserordentliche Entschädigung
 Das Präsidium kann Präsidentinnen und Präsidenten sowie Berichterstatterinnen und Berichterstattern von Kommissionen eine ausserordentliche Entschädigung zusprechen, wenn sie durch ihre Aufgabe ungewöhnlich beansprucht werden.*
 1
 
-47
-
-131.11
 3. Fraktionen
 a) Fraktionssitzungen
 Art. 158*
@@ -2891,6 +2922,9 @@ a) ausserhalb der Sitzungstage des Kantonsrates;
 b) an einem Sitzungstag des Kantonsrates.
 1
 
+48
+
+131.11
 Sie werden für eine Fort- und Weiterbildung der Fraktion von einem Tag sowie
 eine zusätzliche Fraktionssitzung je Jahr entschädigt.*
 2
@@ -2925,9 +2959,6 @@ wenn die vorbereitende Sitzung wenigstens zwei Stunden dauert.*
 Für die Fort- und Weiterbildung der Fraktion erhalten die teilnehmenden Mitglieder des Kantonsrates Taggeld und Entfernungszuschlag oder Fahrtentschädigung wie für die Sitzungen des Kantonsrates.*
 3
 
-48
-
-131.11
 Für die ausserhalb der Sitzungstage des Kantonsrates stattfindende vorbereitende
 Fraktionsvorstandssitzung erhalten die teilnehmenden Mitglieder des Kantonsrates Taggeld und Entfernungszuschlag oder Fahrtentschädigung wie für die Sitzungen des Kantonsrates, sofern nicht am gleichen Tag eine Fraktionssitzung stattfindet.*
 4
@@ -2937,12 +2968,20 @@ Art. 159
 
 (4.3.2.)
 
-Fraktionsvergütung20
+Fraktionsvergütung22
 
 Die Fraktion erhält vom Staat eine jährliche Vergütung für die Vorbereitung der
 Ratsgeschäfte.
 1
 
+22
+
+Siehe Ziff. 2 des KRB über die Entschädigung der Mitglieder und der Fraktionen des
+Kantonsrates, sGS 131.12.
+
+49
+
+131.11
 Die Vergütung erstreckt sich auf den Personal- und Sachaufwand des Sekretariats
 sowie auf die Beschaffung von Unterlagen für die Fraktionstätigkeit.
 2
@@ -2962,13 +3001,21 @@ Art. 161*
 
 …
 
+4. Berufliche Vorsorge*
+
+(4.4.)
+
+Art. 161bis* Grundsatz
+Der Kanton richtet den Mitgliedern des Kantonsrates einen jährlichen Vorsorgebeitrag aus.
+1
+
 V. Schlussbestimmungen
 Art. 162
 1
 
 Aufhebung bisherigen Rechts
 
-Das Reglement des Grossen Rates vom 5. Mai 195321 wird aufgehoben.
+Das Reglement des Grossen Rates vom 5. Mai 195323 wird aufgehoben.
 
 Art. 163
 1
@@ -2987,14 +3034,11 @@ Für die vor Vollzugsbeginn dieses Erlasses gutgeheissenen Motionen und Postulat
 Erlasses zu laufen.
 1
 
-20
-21
+23
 
-Siehe Ziff. 2 des KRB über die Entschädigung der Mitglieder und der Fraktionen des
-Kantonsrates, sGS 131.12.
+50
+
 nGS 11–11 (sGS 131.11).
-
-49
 
 131.11
 
@@ -3008,6 +3052,7 @@ Art. 2
 Art. 2, Abs. 1, a)
 Art. 2, Abs. 1, f)
 Art. 2, Abs. 1, g)
+Art. 2, Abs. 1, i)
 Art. 3
 Art. 3, Abs. 1
 Art. 3, Abs. 2
@@ -3037,9 +3082,6 @@ Art. 7, Abs. 1, g)
 Art. 7, Abs. 1, g)
 Art. 7, Abs. 1, g)
 Art. 7, Abs. 1, gbis)
-Art. 7, Abs. 1, gbis)
-
-50
 
 Änderungstyp
 Grunderlass
@@ -3053,6 +3095,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3079,7 +3122,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 
 nGS-Fundstelle
 14–85
@@ -3090,6 +3132,7 @@ nGS-Fundstelle
 2019-064
 2015-002
 2016-054
+2024-059
 37–76
 2023-039
 2023-039
@@ -3112,6 +3155,7 @@ Erlassdatum
 18.09.2019
 26.11.2014
 26.04.2016
+04.12.2024
 25.09.2002
 14.06.2023
 14.06.2023
@@ -3134,6 +3178,7 @@ keine Angabe
 18.09.2019
 26.11.2014
 01.06.2016
+01.01.2025
 keine Angabe
 01.07.2023
 01.07.2023
@@ -3177,7 +3222,6 @@ keine Angabe
 2016-054
 2020-040
 2020-040
-2023-038
 
 14.06.2023
 22.09.2010
@@ -3191,7 +3235,6 @@ keine Angabe
 26.04.2016
 20.05.2020
 20.05.2020
-14.06.2023
 
 01.07.2023
 keine Angabe
@@ -3205,10 +3248,12 @@ keine Angabe
 01.06.2016
 01.06.2020
 01.06.2020
-01.07.2023
+
+51
 
 131.11
 Bestimmung
+Art. 7, Abs. 1, gbis)
 Art. 7, Abs. 1, h)
 Art. 7, Abs. 1, h)
 Art. 7, Abs. 2
@@ -3248,9 +3293,11 @@ Art. 14, Abs. 1, d)
 Art. 14, Abs. 1, d)
 Art. 14, Abs. 1, e)
 Art. 14, Abs. 1bis
-Art. 14, Abs. 1ter
+
+52
 
 Änderungstyp
+geändert
 eingefügt
 geändert
 geändert
@@ -3289,10 +3336,10 @@ aufgehoben
 geändert
 aufgehoben
 aufgehoben
-eingefügt
 eingefügt
 
 nGS-Fundstelle
+2023-038
 2016-036
 2023-039
 2023-038
@@ -3304,6 +3351,7 @@ nGS-Fundstelle
 2023-039
 
 Erlassdatum
+14.06.2023
 03.06.2015
 14.06.2023
 14.06.2023
@@ -3315,6 +3363,7 @@ Erlassdatum
 14.06.2023
 
 Vollzugsbeginn
+01.07.2023
 01.06.2016
 01.07.2023
 01.07.2023
@@ -3328,8 +3377,8 @@ keine Angabe
 2023-039
 2023-039
 2020-040
-2023-038
 2023-039
+2023-038
 2023-039
 2023-039
 
@@ -3392,7 +3441,6 @@ keine Angabe
 2019-064
 2019-064
 2019-064
-2019-064
 
 14.06.2023
 14.06.2023
@@ -3407,7 +3455,6 @@ keine Angabe
 18.09.2019
 18.09.2019
 26.11.2014
-18.09.2019
 18.09.2019
 18.09.2019
 18.09.2019
@@ -3428,12 +3475,17 @@ keine Angabe
 18.09.2019
 18.09.2019
 18.09.2019
-18.09.2019
-
-51
 
 131.11
 Bestimmung
+Art. 14, Abs. 1bis, d)
+Art. 14, Abs. 1bis, e)
+Art. 14, Abs. 1ter
+Art. 14, Abs. 1ter
+Art. 14, Abs. 1ter, a)
+Art. 14, Abs. 1ter, b)
+Art. 14, Abs. 1ter, c)
+Art. 14, Abs. 1ter, d)
 Art. 14, Abs. 2
 Art. 14bis
 Art. 14bis, Abs. 1
@@ -3469,18 +3521,16 @@ Art. 16, Abs. 3
 Art. 16, Abs. 3, a)
 Art. 16, Abs. 3, b)
 Art. 16, Abs. 3, c)
-Art. 16, Abs. 3, d)
-Art. 16, Abs. 4
-Art. 16bis
-Art. 16bis
-Art. 16ter
-Art. 16ter
-Art. 16quater
-Art. 16quater
-
-52
 
 Änderungstyp
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -3516,16 +3566,16 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
 
 nGS-Fundstelle
+2024-059
+2024-059
+2019-064
+2024-059
+2024-059
+2024-059
+2024-059
+2024-059
 2019-064
 37–76
 2019-064
@@ -3561,16 +3611,16 @@ nGS-Fundstelle
 2019-064
 2019-064
 2019-064
-2019-064
-2019-064
-37–76
-2016-054
-43–82
-2016-054
-43–82
-2016-054
 
 Erlassdatum
+04.12.2024
+04.12.2024
+18.09.2019
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
 18.09.2019
 25.09.2002
 18.09.2019
@@ -3606,16 +3656,16 @@ Erlassdatum
 18.09.2019
 18.09.2019
 18.09.2019
-18.09.2019
-18.09.2019
-25.09.2002
-26.04.2016
-16.04.2008
-26.04.2016
-16.04.2008
-26.04.2016
 
 Vollzugsbeginn
+01.01.2025
+01.01.2025
+18.09.2019
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 18.09.2019
 keine Angabe
 18.09.2019
@@ -3651,17 +3701,19 @@ keine Angabe
 18.09.2019
 18.09.2019
 18.09.2019
-18.09.2019
-18.09.2019
-keine Angabe
-01.06.2016
-keine Angabe
-01.06.2016
-keine Angabe
-01.06.2016
+
+53
 
 131.11
 Bestimmung
+Art. 16, Abs. 3, d)
+Art. 16, Abs. 4
+Art. 16bis
+Art. 16bis
+Art. 16ter
+Art. 16ter
+Art. 16quater
+Art. 16quater
 Art. 17
 Art. 18
 Art. 18, Abs. 2
@@ -3695,16 +3747,18 @@ Art. 23bis
 Art. 23bis
 Art. 23bis, Abs. 1
 Art. 23bis, Abs. 1
-Art. 23bis, Abs. 2
-Gliederungstitel 1.3bis.
-Art. 23ter
-Art. 23quater
-Art. 23quater, Abs. 2
-Art. 24
-Art. 25
-Art. 25, Abs. 3
+
+54
 
 Änderungstyp
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
 aufgehoben
 geändert
 eingefügt
@@ -3736,18 +3790,18 @@ geändert
 geändert
 geändert
 Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 
 nGS-Fundstelle
+2019-064
+2019-064
+37–76
+2016-054
+43–82
+2016-054
+43–82
+2016-054
 30–2
 45–83
 2016-054
@@ -3766,6 +3820,14 @@ nGS-Fundstelle
 2019-064
 
 Erlassdatum
+18.09.2019
+18.09.2019
+25.09.2002
+26.04.2016
+16.04.2008
+26.04.2016
+16.04.2008
+26.04.2016
 01.12.1994
 22.09.2010
 26.04.2016
@@ -3784,6 +3846,14 @@ Erlassdatum
 18.09.2019
 
 Vollzugsbeginn
+18.09.2019
+18.09.2019
+keine Angabe
+01.06.2016
+keine Angabe
+01.06.2016
+keine Angabe
+01.06.2016
 keine Angabe
 keine Angabe
 01.06.2016
@@ -3852,43 +3922,25 @@ keine Angabe
 keine Angabe
 01.07.2023
 
+2023-039
 2023-038
-2023-039
-2023-039
-39–98
-43–82
-43–82
-2016-054
-37–76
-39–98
-2023-039
 
 14.06.2023
-14.06.2023
-14.06.2023
-21.09.2004
-16.04.2008
-16.04.2008
-26.04.2016
-25.09.2002
-21.09.2004
 14.06.2023
 
 01.07.2023
 01.07.2023
-01.07.2023
-keine Angabe
-keine Angabe
-keine Angabe
-01.06.2016
-keine Angabe
-keine Angabe
-01.07.2023
-
-53
 
 131.11
 Bestimmung
+Art. 23bis, Abs. 2
+Gliederungstitel 1.3bis.
+Art. 23ter
+Art. 23quater
+Art. 23quater, Abs. 2
+Art. 24
+Art. 25
+Art. 25, Abs. 3
 Art. 26
 Art. 28
 Art. 29, Abs. 2
@@ -3923,18 +3975,16 @@ Art. 43
 Art. 43
 Art. 43, Abs. 1
 Art. 43, Abs. 2
-Art. 43, Abs. 2
-Art. 43, Abs. 2
-Art. 43, Abs. 3
-Art. 43, Abs. 3
-Art. 44
-Art. 44, Abs. 1
-Art. 45
-Art. 45
-
-54
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3969,16 +4019,16 @@ geändert
 Artikeltitel geändert
 aufgehoben
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 
 nGS-Fundstelle
+2023-039
+39–98
+43–82
+43–82
+2016-054
+37–76
+39–98
+2023-039
 37–76
 37–76
 2023-039
@@ -4009,6 +4059,14 @@ nGS-Fundstelle
 2019-064
 
 Erlassdatum
+14.06.2023
+21.09.2004
+16.04.2008
+16.04.2008
+26.04.2016
+25.09.2002
+21.09.2004
+14.06.2023
 25.09.2002
 25.09.2002
 14.06.2023
@@ -4039,6 +4097,14 @@ Erlassdatum
 18.09.2019
 
 Vollzugsbeginn
+01.07.2023
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2016
+keine Angabe
+keine Angabe
+01.07.2023
 keine Angabe
 keine Angabe
 01.07.2023
@@ -4085,39 +4151,25 @@ keine Angabe
 
 2016-036
 2016-036
-2020-040
-2023-039
-2020-040
-2023-039
-37–76
-2023-039
-45–83
-2016-036
 
 03.06.2015
-03.06.2015
-20.05.2020
-14.06.2023
-20.05.2020
-14.06.2023
-25.09.2002
-14.06.2023
-22.09.2010
 03.06.2015
 
 01.06.2016
 01.06.2016
-01.06.2020
-01.07.2023
-01.06.2020
-01.07.2023
-keine Angabe
-01.07.2023
-keine Angabe
-01.06.2016
+
+55
 
 131.11
 Bestimmung
+Art. 43, Abs. 2
+Art. 43, Abs. 2
+Art. 43, Abs. 3
+Art. 43, Abs. 3
+Art. 44
+Art. 44, Abs. 1
+Art. 45
+Art. 45
 Art. 45bis
 Art. 45bis
 Art. 45bis, Abs. 1
@@ -4151,16 +4203,18 @@ Art. 51
 Art. 51
 Art. 51, Abs. 1
 Art. 51, Abs. 1
-Art. 51, Abs. 2
-Art. 51, Abs. 2
-Art. 51, Abs. 2
-Art. 51, Abs. 2, a)
-Art. 51, Abs. 2, a)
-Art. 51, Abs. 2, a)
-Art. 51, Abs. 2, b)
-Art. 51, Abs. 2, b)
+
+56
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
 Artikeltitel geändert
 geändert
@@ -4194,28 +4248,46 @@ Artikeltitel geändert
 Artikeltitel geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
 
 nGS-Fundstelle
+2020-040
+2023-039
+2020-040
+2023-039
+37–76
+2023-039
+45–83
+2016-036
 2016-036
 2023-038
 
-Erlassdatum Vollzugsbeginn
-03.06.2015
-01.06.2016
+Erlassdatum
+20.05.2020
 14.06.2023
+20.05.2020
+14.06.2023
+25.09.2002
+14.06.2023
+22.09.2010
+03.06.2015
+03.06.2015
+14.06.2023
+
+Vollzugsbeginn
+01.06.2020
+01.07.2023
+01.06.2020
+01.07.2023
+keine Angabe
+01.07.2023
+keine Angabe
+01.06.2016
+01.06.2016
 01.07.2023
 
 2020-040
-2023-039
 2023-038
+2023-039
 2023-038
 2020-040
 2020-040
@@ -4308,41 +4380,23 @@ keine Angabe
 
 2016-036
 2019-064
-2016-036
-2019-064
-2023-039
-2016-036
-2019-064
-2023-038
-2016-036
-2019-064
 
-03.06.2015
-18.09.2019
-03.06.2015
-18.09.2019
-14.06.2023
-03.06.2015
-18.09.2019
-14.06.2023
 03.06.2015
 18.09.2019
 
 01.06.2016
 18.09.2019
-01.06.2016
-18.09.2019
-01.07.2023
-01.06.2016
-18.09.2019
-01.07.2023
-01.06.2016
-18.09.2019
-
-55
 
 131.11
 Bestimmung
+Art. 51, Abs. 2
+Art. 51, Abs. 2
+Art. 51, Abs. 2
+Art. 51, Abs. 2, a)
+Art. 51, Abs. 2, a)
+Art. 51, Abs. 2, a)
+Art. 51, Abs. 2, b)
+Art. 51, Abs. 2, b)
 Art. 51, Abs. 3
 Art. 51, Abs. 3
 Art. 51, Abs. 3
@@ -4376,18 +4430,16 @@ Art. 55bis, Abs. 2
 Art. 57, Abs. 1
 Art. 57, Abs. 1
 Art. 58
-Art. 58, Abs. 3
-Art. 59, Abs. 2
-Art. 59, Abs. 2
-Art. 59, Abs. 2, b)
-Gliederungstitel 2.3.
-Art. 60
-Art. 61
-Art. 61, Abs. 1
-
-56
 
 Änderungstyp
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -4421,16 +4473,16 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
+2016-036
+2019-064
+2023-039
+2016-036
+2019-064
+2023-038
+2016-036
+2019-064
 2016-036
 2019-064
 2023-039
@@ -4440,9 +4492,25 @@ Erlassdatum
 03.06.2015
 18.09.2019
 14.06.2023
+03.06.2015
+18.09.2019
+14.06.2023
+03.06.2015
+18.09.2019
+03.06.2015
+18.09.2019
+14.06.2023
 14.06.2023
 
 Vollzugsbeginn
+01.06.2016
+18.09.2019
+01.07.2023
+01.06.2016
+18.09.2019
+01.07.2023
+01.06.2016
+18.09.2019
 01.06.2016
 18.09.2019
 01.07.2023
@@ -4511,14 +4579,6 @@ keine Angabe
 2019-064
 2023-039
 45–83
-2023-039
-22–1
-22–1
-2023-039
-37–76
-37–76
-37–76
-2016-036
 
 26.11.2014
 26.11.2014
@@ -4535,14 +4595,6 @@ keine Angabe
 18.09.2019
 14.06.2023
 22.09.2010
-14.06.2023
-27.11.1986
-27.11.1986
-14.06.2023
-25.09.2002
-25.09.2002
-25.09.2002
-03.06.2015
 
 26.11.2014
 26.11.2014
@@ -4559,17 +4611,19 @@ keine Angabe
 18.09.2019
 01.07.2023
 keine Angabe
-01.07.2023
-keine Angabe
-keine Angabe
-01.07.2023
-keine Angabe
-keine Angabe
-keine Angabe
-01.06.2016
+
+57
 
 131.11
 Bestimmung
+Art. 58, Abs. 3
+Art. 59, Abs. 2
+Art. 59, Abs. 2
+Art. 59, Abs. 2, b)
+Gliederungstitel 2.3.
+Art. 60
+Art. 61
+Art. 61, Abs. 1
 Art. 61, Abs. 1
 Art. 61, Abs. 1
 Art. 61, Abs. 1
@@ -4603,14 +4657,8 @@ Art. 67
 Art. 67
 Art. 67, Abs. 1
 Art. 67, Abs. 1, a)
-Art. 67, Abs. 1, b)
-Art. 67, Abs. 1, c)
-Art. 67, Abs. 1, d)
-Art. 67, Abs. 2
-Art. 67, Abs. 2
-Art. 67, Abs. 2, a)
-Art. 67, Abs. 2, a)
-Art. 67, Abs. 2, b)
+
+58
 
 Änderungstyp
 geändert
@@ -4625,6 +4673,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 Artikeltitel geändert
 geändert
@@ -4646,19 +4702,19 @@ geändert
 Artikeltitel geändert
 geändert
 geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
 
 nGS-Fundstelle
-2019-064
 2023-039
+22–1
+22–1
+2023-039
+37–76
+37–76
+37–76
+2016-036
+2019-064
 2023-038
+2023-039
 43–82
 2016-054
 43–82
@@ -4672,6 +4728,14 @@ nGS-Fundstelle
 2015-002
 
 Erlassdatum
+14.06.2023
+27.11.1986
+27.11.1986
+14.06.2023
+25.09.2002
+25.09.2002
+25.09.2002
+03.06.2015
 18.09.2019
 14.06.2023
 14.06.2023
@@ -4688,6 +4752,14 @@ Erlassdatum
 26.11.2014
 
 Vollzugsbeginn
+01.07.2023
+keine Angabe
+keine Angabe
+01.07.2023
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2016
 18.09.2019
 01.07.2023
 01.07.2023
@@ -4762,41 +4834,23 @@ keine Angabe
 
 2023-038
 2019-064
-2019-064
-2019-064
-2023-038
-2016-036
-2019-064
-2016-036
-2019-064
-2016-036
 
 14.06.2023
 18.09.2019
-18.09.2019
-18.09.2019
-14.06.2023
-03.06.2015
-18.09.2019
-03.06.2015
-18.09.2019
-03.06.2015
 
 01.07.2023
 18.09.2019
-18.09.2019
-18.09.2019
-01.07.2023
-01.06.2016
-18.09.2019
-01.06.2016
-18.09.2019
-01.06.2016
-
-57
 
 131.11
 Bestimmung
+Art. 67, Abs. 1, b)
+Art. 67, Abs. 1, c)
+Art. 67, Abs. 1, d)
+Art. 67, Abs. 2
+Art. 67, Abs. 2
+Art. 67, Abs. 2, a)
+Art. 67, Abs. 2, a)
+Art. 67, Abs. 2, b)
 Art. 67, Abs. 2, b)
 Art. 67, Abs. 3
 Art. 67, Abs. 3
@@ -4832,18 +4886,16 @@ Art. 78, Abs. 3
 Art. 79
 Art. 79, Abs. 1
 Art. 79, Abs. 2
-Art. 79, Abs. 3
-Art. 80
-Art. 80, Abs. 2
-Art. 81, Abs. 1
-Art. 82
-Art. 82, Abs. 3
-Art. 82, Abs. 3
-Art. 83
-
-58
 
 Änderungstyp
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -4879,16 +4931,16 @@ geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
+2019-064
+2019-064
+2023-038
+2016-036
+2019-064
+2016-036
+2019-064
+2016-036
 2019-064
 2016-036
 2023-038
@@ -4921,6 +4973,14 @@ nGS-Fundstelle
 
 Erlassdatum
 18.09.2019
+18.09.2019
+14.06.2023
+03.06.2015
+18.09.2019
+03.06.2015
+18.09.2019
+03.06.2015
+18.09.2019
 03.06.2015
 14.06.2023
 14.06.2023
@@ -4951,6 +5011,14 @@ Erlassdatum
 14.06.2023
 
 Vollzugsbeginn
+18.09.2019
+18.09.2019
+01.07.2023
+01.06.2016
+18.09.2019
+01.06.2016
+18.09.2019
+01.06.2016
 18.09.2019
 01.06.2016
 01.07.2023
@@ -4987,14 +5055,6 @@ keine Angabe
 37–76
 2023-039
 2016-036
-2023-039
-37–76
-2023-039
-2023-039
-37–76
-2015-002
-2023-039
-41–35
 
 14.06.2023
 03.06.2015
@@ -5002,14 +5062,6 @@ keine Angabe
 25.09.2002
 14.06.2023
 03.06.2015
-14.06.2023
-25.09.2002
-14.06.2023
-14.06.2023
-25.09.2002
-26.11.2014
-14.06.2023
-04.04.2006
 
 01.07.2023
 01.06.2016
@@ -5017,17 +5069,19 @@ keine Angabe
 keine Angabe
 01.07.2023
 01.06.2016
-01.07.2023
-keine Angabe
-01.07.2023
-01.07.2023
-keine Angabe
-26.11.2014
-01.07.2023
-keine Angabe
+
+59
 
 131.11
 Bestimmung
+Art. 79, Abs. 3
+Art. 80
+Art. 80, Abs. 2
+Art. 81, Abs. 1
+Art. 82
+Art. 82, Abs. 3
+Art. 82, Abs. 3
+Art. 83
 Art. 83
 Art. 83, Abs. 2, a)
 Art. 83, Abs. 2, b)
@@ -5060,16 +5114,18 @@ Art. 90, Abs. 1
 Art. 91
 Art. 91, Abs. 1
 Art. 91, Abs. 2
-Art. 93
-Art. 93, Abs. 2
-Art. 93, Abs. 4
-Art. 94
-Art. 95, Abs. 1
-Art. 95, Abs. 1
-Art. 95, Abs. 2
-Art. 96, Abs. 1
+
+60
 
 Änderungstyp
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 Artikeltitel geändert
 geändert
 geändert
@@ -5101,21 +5157,39 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 geändert
 
 nGS-Fundstelle
+2023-039
+37–76
+2023-039
+2023-039
+37–76
+2015-002
+2023-039
+41–35
 2015-002
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
+14.06.2023
+25.09.2002
+14.06.2023
+14.06.2023
+25.09.2002
 26.11.2014
+14.06.2023
+04.04.2006
+26.11.2014
+
+Vollzugsbeginn
+01.07.2023
+keine Angabe
+01.07.2023
+01.07.2023
+keine Angabe
+26.11.2014
+01.07.2023
+keine Angabe
 26.11.2014
 
 2023-038
@@ -5202,14 +5276,6 @@ keine Angabe
 37–76
 2019-064
 2019-064
-37–76
-2015-002
-2023-039
-41–65
-34–1
-2019-064
-2023-038
-2023-039
 
 03.12.1998
 14.06.2023
@@ -5220,14 +5286,6 @@ keine Angabe
 25.09.2002
 18.09.2019
 18.09.2019
-25.09.2002
-26.11.2014
-14.06.2023
-26.09.2006
-03.12.1998
-18.09.2019
-14.06.2023
-14.06.2023
 
 keine Angabe
 01.07.2023
@@ -5238,19 +5296,17 @@ keine Angabe
 keine Angabe
 18.09.2019
 18.09.2019
-keine Angabe
-26.11.2014
-01.07.2023
-keine Angabe
-keine Angabe
-18.09.2019
-01.07.2023
-01.07.2023
-
-59
 
 131.11
 Bestimmung
+Art. 93
+Art. 93, Abs. 2
+Art. 93, Abs. 4
+Art. 94
+Art. 95, Abs. 1
+Art. 95, Abs. 1
+Art. 95, Abs. 2
+Art. 96, Abs. 1
 Art. 96, Abs. 2
 Art. 97, Abs. 1
 Art. 98
@@ -5281,23 +5337,21 @@ Art. 109, Abs. 3
 Art. 110, Abs. 1
 Art. 111
 Art. 111, Abs. 1
+Art. 111, Abs. 1
 Art. 112
 Art. 112, Abs. 1
 Art. 113, Abs. 2
 Art. 113, Abs. 2
-Art. 114
-Art. 114
-Art. 114, Abs. 1
-Art. 115
-Art. 115, Abs. 1
-Art. 115, Abs. 1
-Art. 115, Abs. 2
-Art. 115, Abs. 2
-Art. 115, Abs. 3
-
-60
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -5333,16 +5387,16 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
+37–76
+2015-002
+2023-039
+41–65
+34–1
+2019-064
+2023-038
+2023-039
 2023-039
 2019-064
 43–82
@@ -5357,6 +5411,14 @@ nGS-Fundstelle
 2016-054
 
 Erlassdatum
+25.09.2002
+26.11.2014
+14.06.2023
+26.09.2006
+03.12.1998
+18.09.2019
+14.06.2023
+14.06.2023
 14.06.2023
 18.09.2019
 16.04.2008
@@ -5371,6 +5433,14 @@ Erlassdatum
 26.04.2016
 
 Vollzugsbeginn
+keine Angabe
+26.11.2014
+01.07.2023
+keine Angabe
+keine Angabe
+18.09.2019
+01.07.2023
+01.07.2023
 01.07.2023
 18.09.2019
 keine Angabe
@@ -5402,19 +5472,11 @@ keine Angabe
 34–1
 37–76
 2016-054
+2024-057
 37–76
 2016-054
 30–2
 2023-039
-22–1
-34–1
-34–1
-41–65
-2019-064
-2023-039
-2019-064
-2023-039
-2019-064
 
 26.04.2016
 25.09.2002
@@ -5434,19 +5496,11 @@ keine Angabe
 03.12.1998
 25.09.2002
 26.04.2016
+04.12.2024
 25.09.2002
 26.04.2016
 01.12.1994
 14.06.2023
-27.11.1986
-03.12.1998
-03.12.1998
-26.09.2006
-18.09.2019
-14.06.2023
-18.09.2019
-14.06.2023
-18.09.2019
 
 01.06.2016
 keine Angabe
@@ -5466,25 +5520,30 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.06.2016
+01.01.2025
 keine Angabe
 01.06.2016
 keine Angabe
 01.07.2023
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-18.09.2019
-01.07.2023
-18.09.2019
-01.07.2023
-18.09.2019
+
+61
 
 131.11
 Bestimmung
+Art. 114
+Art. 114
+Art. 114, Abs. 1
+Art. 115
+Art. 115, Abs. 1
+Art. 115, Abs. 1
+Art. 115, Abs. 2
+Art. 115, Abs. 2
 Art. 115, Abs. 3
+Art. 115, Abs. 3
+Art. 116, Abs. 2
 Art. 117
 Art. 118
+Art. 118, Abs. 1
 Art. 118, Abs. 1
 Art. 118, Abs. 1
 Art. 118, Abs. 2
@@ -5497,6 +5556,7 @@ Art. 120
 Art. 120
 Art. 120, Abs. 1
 Art. 120, Abs. 1
+Art. 120, Abs. 1
 Art. 120, Abs. 2
 Art. 120, Abs. 3
 Art. 121
@@ -5507,28 +5567,29 @@ Art. 123
 Art. 123, Abs. 1
 Art. 123, Abs. 1
 Art. 123, Abs. 2
+Art. 123, Abs. 2
 Art. 124, Abs. 1
 Art. 124bis
 Art. 124bis, Abs. 3
 Art. 124ter
 Art. 124ter, Abs. 2
-Art. 125
-Art. 126
-Art. 127
-Art. 127bis
-Art. 127bis, Abs. 1
-Art. 127bis, Abs. 2
-Art. 127ter
-Art. 128
-Gliederungstitel 3.3.1.
-Art. 129, Abs. 1
-Art. 130, Abs. 2
-Art. 132
-Art. 132, Abs. 1
+
+62
 
 Änderungstyp
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -5542,10 +5603,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -5557,26 +5620,24 @@ geändert
 eingefügt
 geändert
 eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
+22–1
+34–1
+34–1
+41–65
+2019-064
 2023-039
+2019-064
+2023-039
+2019-064
+2023-039
+2024-057
 30–2
 45–83
 2016-054
 2023-038
+2024-057
 2023-038
 2023-038
 2023-038
@@ -5587,6 +5648,7 @@ nGS-Fundstelle
 26–30
 34–1
 2023-038
+2024-057
 2023-038
 30–2
 26–30
@@ -5597,31 +5659,30 @@ nGS-Fundstelle
 2023-038
 2023-039
 2023-038
+2024-057
 34–1
 45–83
 2015-002
 45–83
 2015-002
-26–30
-26–30
-37–76
-37–76
-2023-039
-2023-039
-37–76
-37–76
-37–1
-2023-039
-34–1
-43–82
-2019-064
 
 Erlassdatum
+27.11.1986
+03.12.1998
+03.12.1998
+26.09.2006
+18.09.2019
 14.06.2023
+18.09.2019
+14.06.2023
+18.09.2019
+14.06.2023
+04.12.2024
 01.12.1994
 22.09.2010
 26.04.2016
 14.06.2023
+04.12.2024
 14.06.2023
 14.06.2023
 14.06.2023
@@ -5632,6 +5693,7 @@ Erlassdatum
 20.02.1991
 03.12.1998
 14.06.2023
+04.12.2024
 14.06.2023
 01.12.1994
 20.02.1991
@@ -5642,31 +5704,30 @@ Erlassdatum
 14.06.2023
 14.06.2023
 14.06.2023
+04.12.2024
 03.12.1998
 22.09.2010
 26.11.2014
 22.09.2010
 26.11.2014
-20.02.1991
-20.02.1991
-25.09.2002
-25.09.2002
-14.06.2023
-14.06.2023
-25.09.2002
-25.09.2002
-29.11.2001
-14.06.2023
-03.12.1998
-16.04.2008
-18.09.2019
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+18.09.2019
 01.07.2023
+18.09.2019
+01.07.2023
+18.09.2019
+01.07.2023
+01.01.2025
 keine Angabe
 keine Angabe
 01.06.2016
 01.07.2023
+01.01.2025
 01.07.2023
 01.07.2023
 01.07.2023
@@ -5677,6 +5738,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.07.2023
+01.01.2025
 01.07.2023
 keine Angabe
 keine Angabe
@@ -5687,29 +5749,38 @@ keine Angabe
 01.07.2023
 01.07.2023
 01.07.2023
+01.01.2025
 keine Angabe
 keine Angabe
 26.11.2014
 keine Angabe
 26.11.2014
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.07.2023
-01.07.2023
-keine Angabe
-keine Angabe
-keine Angabe
-01.07.2023
-keine Angabe
-keine Angabe
-18.09.2019
-
-61
 
 131.11
 Bestimmung
+Art. 125
+Art. 126
+Gliederungstitel 3.2.5.
+Art. 127
+Art. 127, Abs. 1
+Art. 127bis
+Art. 127bis, Abs. 1
+Art. 127bis, Abs. 1
+Art. 127bis, Abs. 2
+Art. 127ter
+Art. 127ter
+Art. 127ter, Abs. 1
+Art. 127ter, Abs. 1, a)
+Art. 127ter, Abs. 1, b)
+Art. 127ter, Abs. 2
+Art. 127ter, Abs. 3
+Art. 128
+Art. 128, Abs. 1
+Gliederungstitel 3.3.1.
+Art. 129, Abs. 1
+Art. 130, Abs. 2
+Art. 132
+Art. 132, Abs. 1
 Art. 133
 Art. 133, Abs. 1
 Art. 133, Abs. 2
@@ -5729,6 +5800,193 @@ Art. 135, Abs. 1, a)
 Art. 135, Abs. 1, abis)
 Art. 135, Abs. 1, b)
 Art. 135, Abs. 1, c)
+
+Änderungstyp
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+
+nGS-Fundstelle
+26–30
+26–30
+2024-059
+37–76
+2024-059
+37–76
+2023-039
+2024-059
+2023-039
+37–76
+2024-059
+
+Erlassdatum
+20.02.1991
+20.02.1991
+04.12.2024
+25.09.2002
+04.12.2024
+25.09.2002
+14.06.2023
+04.12.2024
+14.06.2023
+25.09.2002
+04.12.2024
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+01.01.2025
+keine Angabe
+01.01.2025
+keine Angabe
+01.07.2023
+01.01.2025
+01.07.2023
+keine Angabe
+01.01.2025
+
+2024-059
+2024-059
+2024-059
+2024-059
+2024-059
+37–76
+2024-059
+37–1
+2023-039
+34–1
+43–82
+2019-064
+2023-039
+
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+25.09.2002
+04.12.2024
+29.11.2001
+14.06.2023
+03.12.1998
+16.04.2008
+18.09.2019
+14.06.2023
+
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+keine Angabe
+01.01.2025
+keine Angabe
+01.07.2023
+keine Angabe
+keine Angabe
+18.09.2019
+01.07.2023
+
+2023-039
+2023-039
+37–1
+37–1
+37–1
+2023-039
+41–35
+2023-038
+2023-038
+37–1
+37–1
+2023-039
+2023-039
+22–1
+2023-039
+22–1
+30–2
+30–2
+
+14.06.2023
+14.06.2023
+29.11.2001
+29.11.2001
+29.11.2001
+14.06.2023
+04.04.2006
+14.06.2023
+14.06.2023
+29.11.2001
+29.11.2001
+14.06.2023
+14.06.2023
+27.11.1986
+14.06.2023
+27.11.1986
+01.12.1994
+01.12.1994
+
+01.07.2023
+01.07.2023
+keine Angabe
+keine Angabe
+keine Angabe
+01.07.2023
+keine Angabe
+01.07.2023
+01.07.2023
+keine Angabe
+keine Angabe
+01.07.2023
+01.07.2023
+keine Angabe
+01.07.2023
+keine Angabe
+keine Angabe
+keine Angabe
+
+63
+
+131.11
+Bestimmung
 Art. 136
 Art. 137
 Art. 137, Abs. 1
@@ -5753,79 +6011,72 @@ Art. 142, Abs. 1, f)
 Art. 142, Abs. 2
 Art. 143, Abs. 3
 Art. 143, Abs. 3bis
+Art. 143, Abs. 4
+Art. 143bis
+Gliederungstitel 3.5.
+Art. 144
+Art. 144, Abs. 1
+Art. 145
+Art. 145, Abs. 1, b)
+Art. 146
+Art. 146, Abs. 1
+Art. 146, Abs. 3
+Art. 147
+Art. 147, Abs. 2
+Art. 147bis
+Art. 148
+Art. 149
+Art. 149, Abs. 1
+Art. 149bis
+Art. 149bis
 
-62
+64
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 Artikeltitel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 
 nGS-Fundstelle
-2023-039
-
-Erlassdatum Vollzugsbeginn
-14.06.2023
-01.07.2023
-
-2023-039
-2023-039
-37–1
-37–1
-37–1
-2023-039
-41–35
-2023-038
-2023-038
-37–1
-37–1
-2023-039
-2023-039
-22–1
-2023-039
-22–1
-30–2
-30–2
 37–1
 43–82
 2016-054
@@ -5843,32 +6094,33 @@ Erlassdatum Vollzugsbeginn
 2023-039
 2023-039
 2019-064
+2023-039
 2023-038
 2023-039
 2023-039
 2023-039
+2021-092
+2021-092
 2023-039
-2021-092
-2021-092
+37–76
+37–1
+37–76
+2016-036
+41–65
+2023-039
+41–35
+2016-036
+2016-036
+41–65
+2016-036
+41–35
+37–76
+41–35
+2015-002
+37–76
+2015-002
 
-14.06.2023
-14.06.2023
-29.11.2001
-29.11.2001
-29.11.2001
-14.06.2023
-04.04.2006
-14.06.2023
-14.06.2023
-29.11.2001
-29.11.2001
-14.06.2023
-14.06.2023
-27.11.1986
-14.06.2023
-27.11.1986
-01.12.1994
-01.12.1994
+Erlassdatum
 29.11.2001
 16.04.2008
 26.04.2016
@@ -5893,158 +6145,6 @@ Erlassdatum Vollzugsbeginn
 14.06.2023
 01.12.2021
 01.12.2021
-
-01.07.2023
-01.07.2023
-keine Angabe
-keine Angabe
-keine Angabe
-01.07.2023
-keine Angabe
-01.07.2023
-01.07.2023
-keine Angabe
-keine Angabe
-01.07.2023
-01.07.2023
-keine Angabe
-01.07.2023
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.06.2016
-01.07.2023
-keine Angabe
-01.07.2023
-01.07.2023
-18.09.2019
-01.07.2023
-keine Angabe
-01.07.2023
-01.07.2023
-keine Angabe
-18.09.2019
-01.07.2023
-01.07.2023
-18.09.2019
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.06.2022
-01.06.2022
-
-131.11
-Bestimmung
-Art. 143, Abs. 4
-Art. 143bis
-Gliederungstitel 3.5.
-Art. 144
-Art. 144, Abs. 1
-Art. 145
-Art. 145, Abs. 1, b)
-Art. 146
-Art. 146, Abs. 1
-Art. 146, Abs. 3
-Art. 147
-Art. 147, Abs. 2
-Art. 147bis
-Art. 148
-Art. 149
-Art. 149, Abs. 1
-Art. 149bis
-Art. 149bis
-Art. 149bis
-Art. 149bis, Abs. 1
-Art. 149bis, Abs. 1
-Gliederungstitel 4.1.
-Art. 149ter
-Art. 150
-Art. 150, Abs. 1
-Art. 150, Abs. 2
-Art. 150, Abs. 3
-Art. 150, Abs. 4
-Art. 150bis
-Art. 150bis
-Art. 151
-Art. 151
-Art. 151, Abs. 1
-Art. 151, Abs. 2
-Art. 151, Abs. 2
-Art. 152
-Art. 152, Abs. 2
-Art. 152, Abs. 2
-Art. 152, Abs. 2
-Art. 152, Abs. 2
-Art. 153, Abs. 1
-
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-2023-039
-37–76
-37–1
-37–76
-2016-036
-41–65
-2023-039
-41–35
-2016-036
-2016-036
-41–65
-2016-036
-41–35
-37–76
-41–35
-2015-002
-37–76
-2015-002
-
-Erlassdatum
 14.06.2023
 25.09.2002
 29.11.2001
@@ -6065,6 +6165,30 @@ Erlassdatum
 26.11.2014
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+01.06.2016
+01.07.2023
+keine Angabe
+01.07.2023
+01.07.2023
+18.09.2019
+01.07.2023
+keine Angabe
+01.07.2023
+01.07.2023
+keine Angabe
+18.09.2019
+01.07.2023
+01.07.2023
+18.09.2019
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.06.2022
+01.06.2022
 01.07.2023
 keine Angabe
 keine Angabe
@@ -6084,10 +6208,100 @@ keine Angabe
 keine Angabe
 26.11.2014
 
+131.11
+Bestimmung
+Art. 149bis
+Art. 149bis, Abs. 1
+Art. 149bis, Abs. 1
+Gliederungstitel 4.1.
+Art. 149ter
+Art. 150
+Art. 150, Abs. 1
+Art. 150, Abs. 2
+Art. 150, Abs. 2
+Art. 150, Abs. 3
+Art. 150, Abs. 4
+Art. 150bis
+Art. 150bis
+Art. 151
+Art. 151
+Art. 151, Abs. 1
+Art. 151, Abs. 2
+Art. 151, Abs. 2
+Art. 151, Abs. 2
+Art. 151, Abs. 3
+Art. 152
+Art. 152, Abs. 2
+Art. 152, Abs. 2
+Art. 152, Abs. 2
+Art. 152, Abs. 2
+Art. 153, Abs. 1
+Art. 153, Abs. 2
+Art. 154
+Art. 154, Abs. 2
+Art. 154bis
+Art. 154bis, Abs. 2
+Art. 154bis, Abs. 2
+Gliederungstitel 4.2.
+Art. 155
+Art. 155, Abs. 1
+Art. 156
+Art. 156, Abs. 1
+Art. 156, Abs. 1
+Art. 156, Abs. 1
+Art. 156, Abs. 2
+Art. 156, Abs. 2
+Art. 156, Abs. 3
+
+Änderungstyp
+Artikeltitel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
 2023-038
 
+Erlassdatum Vollzugsbeginn
 14.06.2023
-
 01.07.2023
 
 2015-002
@@ -6097,6 +6311,7 @@ keine Angabe
 37–76
 2020-038
 2020-038
+2024-058
 2020-038
 2020-038
 41–65
@@ -6111,6 +6326,7 @@ keine Angabe
 25.09.2002
 19.02.2020
 19.02.2020
+04.12.2024
 19.02.2020
 19.02.2020
 26.09.2006
@@ -6125,6 +6341,7 @@ keine Angabe
 keine Angabe
 01.06.2020
 01.06.2020
+01.01.2025
 01.06.2020
 01.06.2020
 keine Angabe
@@ -6135,52 +6352,91 @@ keine Angabe
 2020-038
 2020-038
 2023-038
+2024-058
+2024-058
 37–76
 2016-036
 2019-064
 2020-038
 2023-039
 2020-038
+2020-038
+37–76
+2023-039
+39–98
+2020-038
+2024-058
+2023-039
+37–76
+2023-039
+41–65
+2020-038
+2023-038
+2023-039
+2023-038
+2023-039
+2023-038
 
 19.02.2020
 19.02.2020
 14.06.2023
+04.12.2024
+04.12.2024
 25.09.2002
 03.06.2015
 18.09.2019
 19.02.2020
 14.06.2023
 19.02.2020
+19.02.2020
+25.09.2002
+14.06.2023
+21.09.2004
+19.02.2020
+04.12.2024
+14.06.2023
+25.09.2002
+14.06.2023
+26.09.2006
+19.02.2020
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
 
 01.06.2020
 01.06.2020
 01.07.2023
+01.01.2025
+01.01.2025
 keine Angabe
 01.06.2016
 18.09.2019
 01.06.2020
 01.07.2023
 01.06.2020
+01.06.2020
+keine Angabe
+01.07.2023
+keine Angabe
+01.06.2020
+01.01.2025
+01.07.2023
+keine Angabe
+01.07.2023
+keine Angabe
+01.06.2020
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
 
-63
+65
 
 131.11
 Bestimmung
-Art. 153, Abs. 2
-Art. 154
-Art. 154, Abs. 2
-Art. 154bis
-Art. 154bis, Abs. 2
-Gliederungstitel 4.2.
-Art. 155
-Art. 155, Abs. 1
-Art. 156
-Art. 156, Abs. 1
-Art. 156, Abs. 1
-Art. 156, Abs. 1
-Art. 156, Abs. 2
-Art. 156, Abs. 2
-Art. 156, Abs. 3
 Art. 157, Abs. 1
 Art. 158
 Art. 158, Abs. 2
@@ -6196,24 +6452,11 @@ Art. 158ter, Abs. 3
 Art. 158ter, Abs. 4
 Art. 160
 Art. 161
+Gliederungstitel 4.4.
+Art. 161bis
 Art. 164
 
 Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -6230,23 +6473,10 @@ eingefügt
 geändert
 aufgehoben
 eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
-2020-038
-37–76
-2023-039
-39–98
-2020-038
-2023-039
-37–76
-2023-039
-41–65
-2020-038
-2023-038
-2023-039
-2023-039
-2023-038
-2023-038
 2023-039
 41–65
 2022-063
@@ -6254,21 +6484,6 @@ nGS-Fundstelle
 2023-039
 
 Erlassdatum
-19.02.2020
-25.09.2002
-14.06.2023
-21.09.2004
-19.02.2020
-14.06.2023
-25.09.2002
-14.06.2023
-26.09.2006
-19.02.2020
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
 14.06.2023
 26.09.2006
 30.11.2022
@@ -6276,21 +6491,6 @@ Erlassdatum
 14.06.2023
 
 Vollzugsbeginn
-01.06.2020
-keine Angabe
-01.07.2023
-keine Angabe
-01.06.2020
-01.07.2023
-keine Angabe
-01.07.2023
-keine Angabe
-01.06.2020
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
 01.07.2023
 keine Angabe
 30.11.2022
@@ -6307,6 +6507,8 @@ keine Angabe
 2020-038
 37–76
 22–1
+2024-058
+2024-058
 2016-054
 
 14.06.2023
@@ -6319,6 +6521,8 @@ keine Angabe
 19.02.2020
 26.09.2002
 27.11.1986
+04.12.2024
+04.12.2024
 26.04.2016
 
 01.07.2023
@@ -6331,6 +6535,8 @@ keine Angabe
 01.06.2020
 keine Angabe
 keine Angabe
+01.01.2025
+01.01.2025
 01.06.2016
 
 Änderungstyp
@@ -6340,6 +6546,19 @@ Artikeltitel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 
 nGS-Fundstelle
 14–85
@@ -6365,7 +6584,33 @@ Art. 55
 27.11.1986
 27.11.1986
 27.11.1986
+27.11.1986
+27.11.1986
+27.11.1986
+27.11.1986
+20.02.1991
+20.02.1991
+20.02.1991
+20.02.1991
+20.02.1991
+20.02.1991
+20.02.1991
+20.02.1991
+20.02.1991
 
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -6373,28 +6618,41 @@ keine Angabe
 Art. 59, Abs. 2
 Art. 59, Abs. 2
 Art. 64, Abs. 1
+Art. 114
+Art. 135, Abs. 1
+Art. 135, Abs. 1, abis)
+Art. 161
+Art. 64, Abs. 2
+Art. 109, Abs. 1, a)
+Art. 109, Abs. 1, b)
+Art. 119, Abs. 1
+Art. 120
+Art. 120
+Art. 121
+Art. 121
+Art. 125
 
-64
+66
 
 22–1
 22–1
 22–1
+22–1
+22–1
+22–1
+22–1
+26–30
+26–30
+26–30
+26–30
+26–30
+26–30
+26–30
+26–30
+26–30
 
 131.11
 Erlassdatum
-27.11.1986
-27.11.1986
-27.11.1986
-27.11.1986
-20.02.1991
-20.02.1991
-20.02.1991
-20.02.1991
-20.02.1991
-20.02.1991
-20.02.1991
-20.02.1991
-20.02.1991
 20.02.1991
 01.12.1994
 01.12.1994
@@ -6425,6 +6683,19 @@ Erlassdatum
 03.12.1998
 03.12.1998
 03.12.1998
+03.12.1998
+29.11.2001
+29.11.2001
+29.11.2001
+29.11.2001
+29.11.2001
+29.11.2001
+29.11.2001
+29.11.2001
+29.11.2001
+25.09.2002
+25.09.2002
+25.09.2002
 
 Vollzugsbeginn
 keine Angabe
@@ -6472,19 +6743,6 @@ keine Angabe
 keine Angabe
 
 Bestimmung
-Art. 114
-Art. 135, Abs. 1
-Art. 135, Abs. 1, abis)
-Art. 161
-Art. 64, Abs. 2
-Art. 109, Abs. 1, a)
-Art. 109, Abs. 1, b)
-Art. 119, Abs. 1
-Art. 120
-Art. 120
-Art. 121
-Art. 121
-Art. 125
 Art. 126
 Art. 13
 Art. 17
@@ -6515,193 +6773,6 @@ Art. 114, Abs. 1
 Art. 120, Abs. 1
 Art. 124, Abs. 1
 Art. 130, Abs. 2
-
-Änderungstyp
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-22–1
-22–1
-22–1
-22–1
-26–30
-26–30
-26–30
-26–30
-26–30
-26–30
-26–30
-26–30
-26–30
-26–30
-30–2
-30–2
-30–2
-30–2
-30–2
-30–2
-30–2
-30–2
-30–2
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-
-65
-
-131.11
-Erlassdatum
-03.12.1998
-29.11.2001
-29.11.2001
-29.11.2001
-29.11.2001
-29.11.2001
-29.11.2001
-29.11.2001
-29.11.2001
-29.11.2001
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-
-66
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
 Art. 141, Abs. 1
 Art. 75
 Gliederungstitel 3.3.1.
@@ -6715,56 +6786,18 @@ Gliederungstitel 3.5.
 Gliederungstitel 1.1.
 Art. 1
 Art. 3
-Art. 4
-Art. 8
-Art. 10
-Art. 11
-Art. 14bis
-Art. 14ter
-Art. 16bis
-Art. 21
-Art. 23bis
-Art. 24
-Art. 26
-Art. 28
-Art. 31ter
-Art. 32
-Art. 35
-Art. 36
-Art. 37
-Art. 38
-Art. 39
-Art. 40
-Art. 41
-Art. 42
-Art. 43
-Art. 44
-Art. 48
-Art. 49
-Gliederungstitel 2.3.
-Art. 60
-Art. 61
-Gliederungstitel 3.
 
 Änderungstyp
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
-eingefügt
+aufgehoben
 geändert
-eingefügt
-eingefügt
+aufgehoben
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+aufgehoben
 aufgehoben
 geändert
 geändert
@@ -6787,11 +6820,49 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
 
 nGS-Fundstelle
+26–30
+30–2
+30–2
+30–2
+30–2
+30–2
+30–2
+30–2
+30–2
+30–2
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
 34–1
 37–1
 37–1
@@ -6805,310 +6876,54 @@ nGS-Fundstelle
 37–76
 37–76
 37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-
-131.11
-Erlassdatum
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-26.09.2002
-21.09.2004
-21.09.2004
-21.09.2004
-21.09.2004
-21.09.2004
-04.04.2006
-04.04.2006
-04.04.2006
-04.04.2006
-04.04.2006
-04.04.2006
-04.04.2006
-04.04.2006
-26.09.2006
-26.09.2006
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
-Art. 72
-Art. 76
-Art. 77
-Art. 79
-Art. 80
-Art. 82
-Art. 91
-Art. 93
-Art. 101
-Art. 105
-Art. 111
-Art. 112
-Art. 123
-Art. 127
-Art. 127bis
-Art. 127ter
-Art. 128
-Art. 143bis
-Art. 144
-Art. 148
-Art. 149bis
-Gliederungstitel 4.1.
-Art. 150
-Art. 151
-Art. 152
-Art. 154
-Art. 155
-Art. 160
-Gliederungstitel 1.3bis.
-Art. 25
-Art. 71
-Art. 73
-Art. 154bis
-Art. 5
-Art. 83
-Art. 84
-Art. 107
-Art. 133quater
-Art. 146
-Art. 147bis
-Art. 149
-Art. 89
-Art. 94
-
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-39–98
-39–98
-39–98
-39–98
-39–98
-41–35
-41–35
-41–35
-41–35
-41–35
-41–35
-41–35
-41–35
-41–65
-41–65
 
 67
 
 131.11
 Erlassdatum
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
 
 68
 
@@ -7158,6 +6973,262 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 4
+Art. 8
+Art. 10
+Art. 11
+Art. 14bis
+Art. 14ter
+Art. 16bis
+Art. 21
+Art. 23bis
+Art. 24
+Art. 26
+Art. 28
+Art. 31ter
+Art. 32
+Art. 35
+Art. 36
+Art. 37
+Art. 38
+Art. 39
+Art. 40
+Art. 41
+Art. 42
+Art. 43
+Art. 44
+Art. 48
+Art. 49
+Gliederungstitel 2.3.
+Art. 60
+Art. 61
+Gliederungstitel 3.
+Art. 72
+Art. 76
+Art. 77
+Art. 79
+Art. 80
+Art. 82
+Art. 91
+Art. 93
+Art. 101
+Art. 105
+Art. 111
+Art. 112
+Art. 123
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+
+131.11
+Erlassdatum
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+26.09.2002
+21.09.2004
+21.09.2004
+21.09.2004
+21.09.2004
+21.09.2004
+04.04.2006
+04.04.2006
+04.04.2006
+04.04.2006
+04.04.2006
+04.04.2006
+04.04.2006
+04.04.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+16.04.2008
+16.04.2008
+16.04.2008
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Bestimmung
+Art. 127
+Art. 127bis
+Art. 127ter
+Art. 128
+Art. 143bis
+Art. 144
+Art. 148
+Art. 149bis
+Gliederungstitel 4.1.
+Art. 150
+Art. 151
+Art. 152
+Art. 154
+Art. 155
+Art. 160
+Gliederungstitel 1.3bis.
+Art. 25
+Art. 71
+Art. 73
+Art. 154bis
+Art. 5
+Art. 83
+Art. 84
+Art. 107
+Art. 133quater
+Art. 146
+Art. 147bis
+Art. 149
+Art. 89
+Art. 94
 Art. 108
 Art. 115
 Art. 122
@@ -7171,6 +7242,187 @@ Art. 158ter
 Erlasstitel
 Art. 12
 Art. 16
+
+Änderungstyp
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+39–98
+39–98
+39–98
+39–98
+39–98
+41–35
+41–35
+41–35
+41–35
+41–35
+41–35
+41–35
+41–35
+41–65
+41–65
+41–65
+41–65
+41–65
+41–65
+41–65
+41–65
+41–65
+41–65
+41–65
+41–65
+43–82
+43–82
+43–82
+
+69
+
+131.11
+Erlassdatum
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+14.02.2011
+14.02.2011
+28.09.2011
+26.11.2014
+26.11.2014
+26.11.2014
+26.11.2014
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2012
+26.11.2014
+26.11.2014
+26.11.2014
+26.11.2014
+
+Bestimmung
 Art. 16ter
 Art. 16quater
 Art. 19
@@ -7201,125 +7453,6 @@ Art. 58
 Art. 66
 Art. 70
 Art. 87
-
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-41–65
-41–65
-41–65
-41–65
-41–65
-41–65
-41–65
-41–65
-41–65
-41–65
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-45–83
-45–83
-45–83
-45–83
-45–83
-45–83
-45–83
-45–83
-45–83
-45–83
-
-131.11
-Erlassdatum
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-14.02.2011
-14.02.2011
-28.09.2011
-26.11.2014
-26.11.2014
-26.11.2014
-26.11.2014
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.06.2012
-26.11.2014
-26.11.2014
-26.11.2014
-26.11.2014
-
-Bestimmung
 Art. 118
 Art. 124bis
 Art. 124ter
@@ -7334,18 +7467,117 @@ Art. 55
 
 26.11.2014
 26.11.2014
-26.11.2014
-26.11.2014
-26.11.2014
 
-26.11.2014
-26.11.2014
-26.11.2014
 26.11.2014
 26.11.2014
 
 Art. 55, Abs. 1
 Art. 55, Abs. 2
+
+70
+
+Änderungstyp
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+geändert
+
+nGS-Fundstelle
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+45–83
+45–83
+45–83
+45–83
+45–83
+45–83
+45–83
+45–83
+45–83
+45–83
+45–83
+45–83
+45–83
+45–83
+46–50
+46–50
+46–99
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+
+131.11
+Erlassdatum
+26.11.2014
+26.11.2014
+26.11.2014
+
+Vollzugsbeginn
+26.11.2014
+26.11.2014
+26.11.2014
+
+Bestimmung
 Art. 55, Abs. 3
 Art. 55, Abs. 4
 Art. 65
@@ -7414,7 +7646,9 @@ Art. 85
 26.11.2014
 26.11.2014
 26.11.2014
+26.11.2014
 
+26.11.2014
 26.11.2014
 26.11.2014
 26.11.2014
@@ -7430,169 +7664,23 @@ Art. 93, Abs. 2
 Art. 124bis, Abs. 3
 Art. 124ter, Abs. 2
 Art. 149, Abs. 1
-
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-Artikeltitel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-Artikeltitel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-Artikeltitel geändert
-geändert
-eingefügt
-geändert
-Artikeltitel geändert
-Artikeltitel geändert
-geändert
-Artikeltitel geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-
-nGS-Fundstelle
-45–83
-45–83
-45–83
-45–83
-46–50
-46–50
-46–99
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-
-69
-
-131.11
-Erlassdatum Vollzugsbeginn Bestimmung
-26.11.2014
-26.11.2014
 Art. 149bis
-26.11.2014
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-
-70
 
 26.11.2014
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+
+26.11.2014
 01.06.2016
 01.06.2016
 01.06.2016
@@ -7619,6 +7707,181 @@ Art. 45
 Art. 45bis
 Art. 45ter
 Art. 46
+
+Änderungstyp
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
+geändert
+Artikeltitel geändert
+Artikeltitel geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+
+nGS-Fundstelle
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+
+71
+
+131.11
+Erlassdatum
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+
+Vollzugsbeginn
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+
+Bestimmung
 Art. 46bis, Abs. 1
 Art. 46bis, Abs. 1, bbis)
 Art. 46bis, Abs. 1, e)
@@ -7648,129 +7911,6 @@ Art. 7, Abs. 1, g)
 Art. 7, Abs. 4
 Art. 12, Abs. 1, dbis)
 Art. 15, Abs. 1, abis)
-
-Änderungstyp
-Artikeltitel geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-
-nGS-Fundstelle
-2015-002
-2015-002
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-
-131.11
-Erlassdatum
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-
-Vollzugsbeginn
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-
-Bestimmung
 Art. 15, Abs. 4, 1.
 Art. 16, Abs. 1, b)
 Art. 16, Abs. 3
@@ -7786,68 +7926,195 @@ Art. 68, Abs. 1
 Art. 104
 
 26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
 
 01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
 
 Art. 104, Abs. 1
+
+72
+
+Änderungstyp
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+Artikeltitel geändert
+geändert
+
+nGS-Fundstelle
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+
+131.11
+Erlassdatum
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+
+Vollzugsbeginn
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+
+Bestimmung
 Art. 111, Abs. 1
 Art. 112, Abs. 1
 Art. 118, Abs. 1
@@ -7877,139 +8144,6 @@ Art. 15, Abs. 1, c)
 Art. 15, Abs. 2
 Art. 15, Abs. 3
 Art. 15, Abs. 3, a)
-
-Änderungstyp
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-eingefügt
-
-nGS-Fundstelle
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-
-71
-
-131.11
-Erlassdatum
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-
-Vollzugsbeginn
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-
-Bestimmung
 Art. 15, Abs. 3, b)
 Art. 15, Abs. 3, c)
 Art. 15, Abs. 3, d)
@@ -8024,6 +8158,111 @@ Art. 16, Abs. 3
 Art. 16, Abs. 3, a)
 Art. 16, Abs. 3, b)
 Art. 16, Abs. 3, c)
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+
+73
+
+131.11
+Erlassdatum
+18.09.2019
+18.09.2019
+18.09.2019
+
+Vollzugsbeginn
+18.09.2019
+18.09.2019
+18.09.2019
+
+Bestimmung
 Art. 16, Abs. 3, d)
 Art. 16, Abs. 4
 Art. 21
@@ -8082,7 +8321,13 @@ Art. 51
 18.09.2019
 18.09.2019
 18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
 
+18.09.2019
+18.09.2019
+18.09.2019
 18.09.2019
 18.09.2019
 18.09.2019
@@ -8108,25 +8353,47 @@ Art. 55, Abs. 3
 Art. 55bis, Abs. 1
 Art. 57, Abs. 1
 Art. 61, Abs. 1
+Art. 66bis, Abs. 1
+Art. 66bis, Abs. 2
+Art. 67
 
-72
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+
+Art. 67, Abs. 1, a)
+Art. 67, Abs. 1, b)
+Art. 67, Abs. 1, c)
+Art. 67, Abs. 2
+Art. 67, Abs. 2, a)
+Art. 67, Abs. 2, b)
+Art. 75, Abs. 2
+Art. 83, Abs. 2, b)
+Art. 84, Abs. 2
+Art. 91, Abs. 1
+
+74
 
 Änderungstyp
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 aufgehoben
 Artikeltitel geändert
 geändert
@@ -8149,6 +8416,19 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -8195,96 +8475,53 @@ nGS-Fundstelle
 2019-064
 2019-064
 2019-064
-2019-064
 
 131.11
 Erlassdatum
 18.09.2019
 18.09.2019
 18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+19.02.2020
+19.02.2020
+19.02.2020
+19.02.2020
+19.02.2020
+19.02.2020
+19.02.2020
 
 Vollzugsbeginn
 18.09.2019
 18.09.2019
 18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 
 Bestimmung
-Art. 66bis, Abs. 1
-Art. 66bis, Abs. 2
-Art. 67
-
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-19.02.2020
-19.02.2020
-19.02.2020
-19.02.2020
-19.02.2020
-19.02.2020
-19.02.2020
-
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-
-Art. 67, Abs. 1, a)
-Art. 67, Abs. 1, b)
-Art. 67, Abs. 1, c)
-Art. 67, Abs. 2
-Art. 67, Abs. 2, a)
-Art. 67, Abs. 2, b)
-Art. 75, Abs. 2
-Art. 83, Abs. 2, b)
-Art. 84, Abs. 2
-Art. 91, Abs. 1
 Art. 91, Abs. 2
 Art. 95, Abs. 1
 Art. 97, Abs. 1
@@ -8315,6 +8552,20 @@ Art. 151
 19.02.2020
 19.02.2020
 19.02.2020
+19.02.2020
+19.02.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+01.12.2021
+01.12.2021
 
 01.06.2020
 01.06.2020
@@ -8325,6 +8576,20 @@ Art. 151
 01.06.2020
 01.06.2020
 01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.01.2022
+01.06.2022
 
 Art. 151, Abs. 1
 Art. 151, Abs. 2
@@ -8335,23 +8600,24 @@ Art. 154bis, Abs. 2
 Art. 156, Abs. 1
 Art. 158ter, Abs. 1
 Art. 158ter, Abs. 2
+Art. 158ter, Abs. 3
+Art. 158ter, Abs. 4
+Art. 7, Abs. 1, g)
+Art. 7, Abs. 1, gbis)
+Art. 8, Abs. 3
+Art. 43, Abs. 2
+Art. 43, Abs. 3
+Art. 45bis, Abs. 1
+Art. 45bis, Abs. 2, a)
+Art. 45bis, Abs. 2, abis)
+Art. 45bis, Abs. 2, b)
+Art. 45bis, Abs. 2, c)
+Art. 49bis
+Art. 143, Abs. 3
 
 Änderungstyp
 geändert
 geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
@@ -8378,6 +8644,20 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
 geändert
 
 nGS-Fundstelle
@@ -8394,19 +8674,6 @@ nGS-Fundstelle
 2019-064
 2019-064
 2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
 2020-038
 2020-038
 2020-038
@@ -8423,25 +8690,25 @@ nGS-Fundstelle
 2020-038
 2020-038
 2020-038
+2020-038
+2020-038
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
+2021-091
+2021-092
 
-73
+75
 
 131.11
 Erlassdatum
-19.02.2020
-19.02.2020
-20.05.2020
-20.05.2020
-20.05.2020
-20.05.2020
-20.05.2020
-20.05.2020
-20.05.2020
-20.05.2020
-20.05.2020
-20.05.2020
-01.12.2021
-01.12.2021
 01.12.2021
 30.11.2022
 30.11.2022
@@ -8461,20 +8728,6 @@ Erlassdatum
 14.06.2023
 
 Vollzugsbeginn
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.01.2022
-01.06.2022
 01.06.2022
 30.11.2022
 30.11.2022
@@ -8494,20 +8747,6 @@ Vollzugsbeginn
 01.07.2023
 
 Bestimmung
-Art. 158ter, Abs. 3
-Art. 158ter, Abs. 4
-Art. 7, Abs. 1, g)
-Art. 7, Abs. 1, gbis)
-Art. 8, Abs. 3
-Art. 43, Abs. 2
-Art. 43, Abs. 3
-Art. 45bis, Abs. 1
-Art. 45bis, Abs. 2, a)
-Art. 45bis, Abs. 2, abis)
-Art. 45bis, Abs. 2, b)
-Art. 45bis, Abs. 2, c)
-Art. 49bis
-Art. 143, Abs. 3
 Art. 143, Abs. 3bis
 Art. 68, Abs. 1
 Art. 68, Abs. 1bis
@@ -8550,7 +8789,15 @@ Art. 6
 14.06.2023
 14.06.2023
 14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
 
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
 01.07.2023
 01.07.2023
 01.07.2023
@@ -8564,111 +8811,6 @@ Art. 7, Abs. 1, cbis)
 Art. 7, Abs. 1, cbis)
 Art. 7, Abs. 1, gbis)
 Art. 7, Abs. 1, h)
-
-74
-
-Änderungstyp
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-2020-038
-2020-038
-2020-040
-2020-040
-2020-040
-2020-040
-2020-040
-2020-040
-2020-040
-2020-040
-2020-040
-2020-040
-2021-091
-2021-092
-2021-092
-2022-063
-2022-063
-2022-063
-2022-063
-2022-063
-2022-063
-2022-063
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-038
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-038
-2023-038
-2023-039
-
-131.11
-Erlassdatum
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-
-Vollzugsbeginn
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-
-Bestimmung
 Art. 7, Abs. 2
 Art. 7, Abs. 2bis
 Art. 7, Abs. 3
@@ -8704,14 +8846,104 @@ Art. 9
 Art. 9, Abs. 1
 Art. 10
 
+76
+
+Änderungstyp
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+Artikeltitel geändert
+
+nGS-Fundstelle
+2021-092
+2022-063
+2022-063
+2022-063
+2022-063
+2022-063
+2022-063
+2022-063
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-038
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-038
+2023-038
+2023-039
+2023-038
+2023-038
+2023-039
+2023-039
+2023-039
+2023-039
+2023-038
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+
+131.11
+Erlassdatum
 14.06.2023
 14.06.2023
 14.06.2023
 
+Vollzugsbeginn
 01.07.2023
 01.07.2023
 01.07.2023
 
+Bestimmung
 Art. 10, Abs. 1
 Art. 10, Abs. 2
 Art. 11
@@ -8780,7 +9012,19 @@ Art. 23bis
 14.06.2023
 14.06.2023
 14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
 
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
 01.07.2023
 01.07.2023
 01.07.2023
@@ -8796,109 +9040,6 @@ Art. 25, Abs. 3
 Art. 29, Abs. 2
 Art. 31bis, Abs. 1, a)
 Art. 32, Abs. 1, b)
-
-Änderungstyp
-geändert
-eingefügt
-geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-Artikeltitel geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-eingefügt
-geändert
-geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-2023-038
-2023-038
-2023-039
-2023-039
-2023-039
-2023-039
-2023-038
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-038
-2023-039
-2023-038
-2023-039
-2023-039
-2023-039
-2023-039
-2023-038
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-
-75
-
-131.11
-Erlassdatum
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-
-Vollzugsbeginn
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-
-Bestimmung
 Art. 36, Abs. 2
 Art. 36, Abs. 2, b)
 Art. 36, Abs. 3
@@ -8924,19 +9065,7 @@ Art. 45bis
 14.06.2023
 14.06.2023
 14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
 
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
 01.07.2023
 01.07.2023
 01.07.2023
@@ -8944,6 +9073,111 @@ Art. 45bis
 Art. 45bis, Abs. 1
 Art. 45bis, Abs. 1
 Art. 45bis, Abs. 2
+
+Änderungstyp
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-038
+2023-039
+2023-038
+2023-039
+2023-039
+2023-039
+2023-038
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-038
+2023-038
+2023-039
+2023-038
+
+77
+
+131.11
+Erlassdatum
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+
+Vollzugsbeginn
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+
+Bestimmung
 Art. 45bis, Abs. 2, abis)
 Art. 45bis, Abs. 2, c)
 Art. 45bis, Abs. 2, d)
@@ -8983,7 +9217,27 @@ Art. 52
 14.06.2023
 14.06.2023
 14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
 
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
 01.07.2023
 01.07.2023
 01.07.2023
@@ -9019,23 +9273,35 @@ Art. 63, Abs. 1
 Art. 63, Abs. 2
 Art. 66bis, Abs. 1
 Art. 67, Abs. 1
+Art. 67, Abs. 1, d)
+Art. 67, Abs. 3
+Art. 67, Abs. 4
+Art. 73, Abs. 3
+Art. 74, Abs. 1
+Art. 75, Abs. 1
+Art. 75, Abs. 1
+Art. 75, Abs. 4
+Art. 76, Abs. 2
+Art. 78
 
-76
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+
+Art. 78, Abs. 1
+Art. 78, Abs. 3
+Art. 79, Abs. 1
+Art. 79, Abs. 3
+
+78
 
 Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
@@ -9063,22 +9329,23 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-038
-2023-038
-2023-039
-2023-038
-2023-039
 2023-038
 2023-038
 2023-039
@@ -9099,15 +9366,33 @@ nGS-Fundstelle
 2023-039
 2023-039
 2023-039
+2023-039
+2023-038
+2023-039
+2023-039
+2023-039
+2023-038
+2023-038
+2023-038
+2023-038
+2023-039
+2023-039
 2023-038
 2023-039
 2023-039
 2023-039
-2023-039
 2023-038
+2023-038
+2023-038
+2023-039
+2023-039
 
 131.11
 Erlassdatum
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
 14.06.2023
 14.06.2023
 14.06.2023
@@ -9130,61 +9415,12 @@ Vollzugsbeginn
 01.07.2023
 01.07.2023
 01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
 
 Bestimmung
-Art. 67, Abs. 1, d)
-Art. 67, Abs. 3
-Art. 67, Abs. 4
-Art. 73, Abs. 3
-Art. 74, Abs. 1
-Art. 75, Abs. 1
-Art. 75, Abs. 1
-Art. 75, Abs. 4
-Art. 76, Abs. 2
-Art. 78
-
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-
-Art. 78, Abs. 1
-Art. 78, Abs. 3
-Art. 79, Abs. 1
-Art. 79, Abs. 3
 Art. 80, Abs. 2
 Art. 81, Abs. 1
 Art. 82, Abs. 3
@@ -9214,7 +9450,37 @@ Art. 88
 14.06.2023
 14.06.2023
 14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
 
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
 01.07.2023
 01.07.2023
 01.07.2023
@@ -9244,22 +9510,23 @@ Art. 102, Abs. 2
 Art. 106, Abs. 1
 Art. 106, Abs. 3
 Art. 107, Abs. 2bis
+Art. 107, Abs. 3
+Art. 109, Abs. 1
+Art. 109, Abs. 2
+Art. 109, Abs. 3
+Art. 113, Abs. 2
+Art. 115, Abs. 1
+Art. 115, Abs. 2
+Art. 115, Abs. 3
+Art. 118, Abs. 1
+Art. 118, Abs. 2
+Art. 118, Abs. 3
+Art. 118bis
+Art. 119, Abs. 3
+Art. 120, Abs. 1
+Art. 120, Abs. 2
 
 Änderungstyp
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -9288,22 +9555,23 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
 
 nGS-Fundstelle
-2023-038
-2023-038
-2023-038
-2023-039
-2023-039
-2023-038
-2023-039
-2023-039
-2023-039
-2023-038
-2023-038
-2023-038
-2023-039
-2023-039
 2023-039
 2023-039
 2023-039
@@ -9332,26 +9600,26 @@ nGS-Fundstelle
 2023-038
 2023-039
 2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-038
+2023-038
+2023-038
+2023-038
+2023-039
+2023-038
+2023-038
 
-77
+79
 
 131.11
 Erlassdatum
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
 14.06.2023
 14.06.2023
 14.06.2023
@@ -9370,38 +9638,8 @@ Vollzugsbeginn
 01.07.2023
 01.07.2023
 01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
 
 Bestimmung
-Art. 107, Abs. 3
-Art. 109, Abs. 1
-Art. 109, Abs. 2
-Art. 109, Abs. 3
-Art. 113, Abs. 2
-Art. 115, Abs. 1
-Art. 115, Abs. 2
-Art. 115, Abs. 3
-Art. 118, Abs. 1
-Art. 118, Abs. 2
-Art. 118, Abs. 3
-Art. 118bis
-Art. 119, Abs. 3
-Art. 120, Abs. 1
-Art. 120, Abs. 2
 Art. 122, Abs. 1
 Art. 123, Abs. 1
 Art. 123, Abs. 1
@@ -9431,7 +9669,15 @@ Art. 133
 14.06.2023
 14.06.2023
 14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
 
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
 01.07.2023
 01.07.2023
 01.07.2023
@@ -9473,113 +9719,6 @@ Art. 141, Abs. 3
 Art. 141, Abs. 3
 Art. 142, Abs. 1
 Art. 142, Abs. 1, f)
-
-78
-
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-038
-2023-038
-2023-038
-2023-038
-2023-039
-2023-038
-2023-038
-2023-039
-2023-038
-2023-039
-2023-038
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-038
-2023-038
-2023-039
-2023-039
-2023-039
-2023-038
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-039
-2023-038
-2023-039
-2023-039
-2023-039
-
-131.11
-Erlassdatum
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-
-Vollzugsbeginn
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-
-Bestimmung
 Art. 142, Abs. 2
 Art. 143, Abs. 4
 Art. 145, Abs. 1, b)
@@ -9595,13 +9734,7 @@ Art. 149bis
 14.06.2023
 14.06.2023
 14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
 
-01.07.2023
-01.07.2023
-01.07.2023
 01.07.2023
 01.07.2023
 01.07.2023
@@ -9623,6 +9756,109 @@ Art. 156, Abs. 1
 Art. 156, Abs. 1
 Art. 156, Abs. 2
 Art. 156, Abs. 2
+
+80
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+2023-039
+2023-038
+2023-039
+2023-038
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-038
+2023-038
+2023-039
+2023-039
+2023-039
+2023-038
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-038
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-038
+2023-038
+2023-038
+2023-039
+2023-039
+2023-039
+2023-039
+2023-039
+2023-038
+2023-039
+2023-038
+
+131.11
+Erlassdatum
+14.06.2023
+14.06.2023
+14.06.2023
+
+Vollzugsbeginn
+01.07.2023
+01.07.2023
+01.07.2023
+
+Bestimmung
 Art. 156, Abs. 3
 Art. 157, Abs. 1
 Art. 158bis
@@ -9630,25 +9866,121 @@ Art. 158bis
 14.06.2023
 14.06.2023
 14.06.2023
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
 
 01.07.2023
 01.07.2023
 01.07.2023
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Art. 158bis, Abs. 1
 Art. 158bis, Abs. 2
 Art. 158bis, Abs. 3
+Art. 2, Abs. 1, i)
+Art. 14, Abs. 1bis, d)
+Art. 14, Abs. 1bis, e)
+Art. 14, Abs. 1ter
+Art. 14, Abs. 1ter, a)
+Art. 14, Abs. 1ter, b)
+Art. 14, Abs. 1ter, c)
+Art. 14, Abs. 1ter, d)
+Art. 111, Abs. 1
+Art. 116, Abs. 2
+Art. 118, Abs. 1
+Art. 120, Abs. 1
+Art. 123, Abs. 2
+Gliederungstitel 3.2.5.
+Art. 127, Abs. 1
+Art. 127bis, Abs. 1
+Art. 127ter
+
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+04.12.2024
+
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+
+Art. 127ter, Abs. 1
+Art. 127ter, Abs. 1, a)
+Art. 127ter, Abs. 1, b)
+Art. 127ter, Abs. 2
+Art. 127ter, Abs. 3
+Art. 128, Abs. 1
+Art. 150, Abs. 2
+Art. 151, Abs. 2
+Art. 151, Abs. 3
+Art. 154bis, Abs. 2
+Gliederungstitel 4.4.
+Art. 161bis
 
 Änderungstyp
 geändert
 geändert
-geändert
 Artikeltitel geändert
 geändert
 geändert
 geändert
 geändert
 geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -9658,29 +9990,53 @@ geändert
 geändert
 Artikeltitel geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 nGS-Fundstelle
-2023-039
-2023-039
-2023-039
-2023-038
-2023-038
-2023-038
-2023-039
-2023-039
-2023-039
-2023-039
-2023-038
-2023-039
-2023-038
-2023-039
 2023-038
 2023-039
 2023-039
 2023-039
 2023-038
 2023-038
+2024-059
+2024-059
+2024-059
+2024-059
+2024-059
+2024-059
+2024-059
+2024-059
+2024-057
+2024-057
+2024-057
+2024-057
+2024-057
+2024-059
+2024-059
+2024-059
+2024-059
+2024-059
+2024-059
+2024-059
+2024-059
+2024-059
+2024-059
+2024-058
+2024-058
+2024-058
+2024-058
+2024-058
+2024-058
 
-79
+81
