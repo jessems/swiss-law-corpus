@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "651.111"
-title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2024"
+title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2025"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234663/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250055/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9577"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Arrêté
 fixant les paramètres applicables en matière de péréquation
-financière pour l'année 2024
-du 7 novembre 2023
+financière pour l'année 2025
+du 3 décembre 2024
 Le Gouvernement de la République et Canton du Jura,
 vu la loi du 20 octobre 2004 concernant la péréquation financière 1),
 vu l'ordonnance du 23 mai 2006 concernant la péréquation financière2),
@@ -48,7 +48,7 @@ d) Indice des ressources
 
 :
 
-CHF 2'866.46/habitant
+CHF 3'070.09/habitant
 (arrondi)
 Selon liste par commune en
 annexe3)
@@ -328,8 +328,8 @@ e) Répartition
 pour le district
 de Porrentruy
 
-CHF 972'448
-CHF 420'567
+CHF 984'794
+CHF 422'111
 
 District de Porrentruy
  Communes de la couronne
@@ -379,18 +379,18 @@ financier conditionnel sont fixés dans le tableau annexé3).
 
 Abrogation
 
-Art. 7 L'arrêté du Gouvernement du 29 novembre 2022 fixant les paramètres
-applicables en matière de péréquation financière pour l'année 2023 est abrogé.
+Art. 7 L'arrêté du Gouvernement du 7 novembre 2023 fixant les paramètres
+applicables en matière de péréquation financière pour l'année 2024 est abrogé.
 
 Entrée en
 vigueur
 
-Art. 8 Le présent arrêté entre en vigueur le 1er janvier 2024.
-Delémont, le 7 novembre 2023
+Art. 8 Le présent arrêté entre en vigueur le 1er janvier 2025.
+Delémont, le 3 décembre 2024
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le président : Jacques Gerber
+La présidente : Rosalie Beuret Siess
 Le chancelier : Jean-Baptiste Maître
 
 1)
@@ -400,6 +400,6 @@ Le chancelier : Jean-Baptiste Maître
 RSJU 651
 RSJU 651.11
 Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais elle se
-trouve dans le Journal officiel 2023, n° 42, p. 914-915
+trouve dans le Journal officiel 2024, n° 45, p. 982-983
 
 4
