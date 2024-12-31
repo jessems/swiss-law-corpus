@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.19"
 title: "Contrat-type de travail avec salaires minimaux impératifs des monteurs de stands"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234557/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249922/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31370"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 50.19: Contrat-type de travail avec salaires minimaux impératifs des m
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 1er janvier 2025
 
 Contrat-type de travail avec
 salaires minimaux impératifs des
@@ -45,7 +45,7 @@ saisonnières réalisés dans le canton de Genève.
 vidéo, de câblage informatique, d’éclairage, d’éléments de décor et les coordinatrices et coordinateurs de
 travaux (par exemple les logisticiens) entrent également dans le champ d’application du présent CTT.(4)
 2 Le présent contrat-type ne s’applique pas aux travailleurs soumis à une convention collective de travail
-étendue, sous réserve de la convention collective de la branche du travail temporaire.(4)
+étendue, sous réserve de la convention collective de la branche du travail temporaire. (4)
 
 Chapitre II
 
@@ -61,15 +61,15 @@ fr./h.
 Personnel qualifié au bénéfice d'une formation certifiante
 achevée ou avec 4 ans d'expérience professionnelle
 
-29,44
+29,63
 
 Personnel sans qualification ou avec une expérience
 professionnelle inférieure à 4 ans
 
-24,32(6)
+24,48(7)
 
 2 Les salaires minimaux prévus à l’alinéa 1 ont un caractère impératif au sens de l'article 360a CO.
-3 Le caractère impératif des salaires est valable jusqu'au 31 décembre 2026. (6)
+3 Le caractère impératif des salaires est valable jusqu'au 31 décembre 2026.(6)
 
 Chapitre III
 
@@ -115,6 +115,7 @@ Modifications :
 4. n.t. : 1/1bis, 1/2, 2/1
 5. n.t. : 2/1, 2/3
 6. n.t. : 2/1, 2/3
+7. n.t. : 2/1
 
 Date
 d'adoption
@@ -132,6 +133,7 @@ vigueur
 17.12.2021
 15.12.2022
 14.11.2023
+18.11.2024
 
 01.04.2016
 01.04.2019
@@ -139,5 +141,6 @@ vigueur
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 
 Source SILGENEVE PUBLIC, 2
