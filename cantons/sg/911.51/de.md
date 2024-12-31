@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "911.51"
 title: "Gesetz über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/911.51/versions/3334/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/911.51/versions/3709/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14071"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge
 
 (GIVU)
 
-vom 28.06.1979 (Stand 01.01.2022)
+vom 28.06.1979 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -56,7 +56,7 @@ als Gesetz:[^4]
 - b) bietet den Fachstellen Weiterbildungen in Fragen der Inkassohilfe an;
 - c) berät die Fachstellen in Einzelfällen.
 
-<sup>2</sup> Die Umsetzung der Inkassohilfe orientiert sich an den Richtlinien der von der Regierung beauftragten Organisation. Die Regierung erklärt diese Richtlinien für allgemeinverbindlich, wenn sie von der Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten anerkannt sind und:
+<sup>2</sup> Die Umsetzung der Inkassohilfe orientiert sich an den Richtlinien der von der Regierung beauftragten Organisation. Die Regierung erklärt diese Richtlinien für allgemeinverbindlich, wenn sie vom Verband St.Galler Gemeindepräsidien anerkannt sind und:\*
 
 - a) wenigstens zwei Drittel der Räte der politischen Gemeinden dies beantragen oder
 - b) die Räte von politischen Gemeinden, die zusammen wenigstens zwei Drittel der Wohnbevölkerung des Kantons umfassen, dies beantragen oder
@@ -195,6 +195,7 @@ nGS 34–118
 | Art. 1<sup>bis</sup> | eingefügt | 2022-012 | 25.01.2022 | 01.01.2022 |
 | Art. 1<sup>ter</sup> | eingefügt | 2022-012 | 25.01.2022 | 01.01.2022 |
 | Art. 1<sup>quater</sup> | eingefügt | 2022-012 | 25.01.2022 | 01.01.2022 |
+| Art. 1<sup>quater</sup>, Abs. 2 | geändert | 2024-051 | 24.11.2024 | 01.01.2025 |
 | Art. 2 | geändert | 26–25 | 10.01.1991 | *keine Angabe* |
 | Art. 2, Abs. 1, a) | geändert | 33–104 | 27.09.1998 | *keine Angabe* |
 | Art. 2, Abs. 1, a) | geändert | 2019-024 | 29.01.2019 | 01.04.2019 |
@@ -254,6 +255,7 @@ nGS 34–118
 | 25.01.2022 | 01.01.2022 | Art. 6, Abs. 1 | geändert | 2022-012 |
 | 25.01.2022 | 01.01.2022 | Art. 7, Abs. 1 | geändert | 2022-012 |
 | 25.01.2022 | 01.01.2022 | Art. 7, Abs. 2 | geändert | 2022-012 |
+| 24.11.2024 | 01.01.2025 | Art. 1<sup>quater</sup>, Abs. 2 | geändert | 2024-051 |
 
 [^1]: ABl 1978, 1135.
 [^2]: Fassung gemäss Änderung des Schweizerischen Zivilgesetzbuches vom 26. Juni 1998, in Kraft ab 1. Januar 2000 (AS 1999, 1118 ff.).
