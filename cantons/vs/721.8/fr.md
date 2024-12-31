@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.8"
 title: "Gesetz über die Nutzbarmachung der Wasserkräfte"
 lang: "fr"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/721.8/versions/3378/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/721.8/versions/3436/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'utilisation des forces hydrauliques
 
 (LcFH)
 
-du 28.03.1990 (état 01.01.2023)
+du 28.03.1990 (état 01.01.2025)
 
 Le Grand Conseil du canton du Valais
 
@@ -597,7 +597,7 @@ ordonne:
 
 <sup>2</sup> La répartition au sens de l’alinéa 1 s’effectue comme suit:
 
-- a) un tiers pour un fonds de solidarité géré par le service et affecté au financement de la politique cantonale en matière d'énergie et d'eau, en particulier pour le soutien financier de l'efficience énergétique et des énergies renouvelables, ainsi que pour la gestion optimale de la ressource multifonctionnelle eau;
+- a) \* un tiers pour le ménage financier de l'Etat;
 - b) un tiers pour les communes concédantes en fonction de leur part à la puissance hydraulique du canton;
 - c) un tiers à l'ensemble des communes valaisannes en fonction de leur part au nombre d'habitants du canton.
 
@@ -722,7 +722,7 @@ Ces montants peuvent être augmentés de façon appropriée, si les opérations 
 
 <sup>1</sup> … \*
 
-<sup>1<sup>bis</sup></sup> Le dix pour cent de toutes les redevances et de l'impôt spécial sur les forces hydrauliques perçus par l'Etat est versé à un fonds spécial, rémunéré selon les conditions usuelles et géré par le département compétent. \*
+<sup>1<sup>bis</sup></sup> … \*
 
 <sup>2</sup> Ce fonds est affecté à l’achat ou au rachat d’aménagements hydroélectriques ou à l’acquisition de droits de participation dans des sociétés exploitant de tels aménagements. \*
 
@@ -748,7 +748,7 @@ Ces montants peuvent être augmentés de façon appropriée, si les opérations 
 
 <sup>2</sup> … \*
 
-<sup>2<sup>bis</sup></sup> Le quinze pour cent de l'impôt spécial brut revenant au canton est versé chaque année dans un fonds de financement destiné à l'augmentation du capital social des Forces motrices valaisannes (FMV). Ce fonds est à disposition du canton et des communes qui pourront l'utiliser proportionnellement à leurs droits dans la société organisée selon la présente loi. \*
+<sup>2<sup>bis</sup></sup> Ce fonds est à disposition du canton et des communes qui pourront l'utiliser proportionnellement à leurs droits dans la société organisée selon la présente loi. \*
 
 <sup>3</sup> Ce fonds de financement est exempté de tous impôts et est géré par le département compétent.
 
@@ -1077,6 +1077,9 @@ RCV RO/AGS 1990 f 11, 172 | d 11, 180
 | 13.03.2024 | 01.01.2023 | Art. 65 al. 4 | introduit | RO/AGS 2024-043 |
 | 13.03.2024 | 01.01.2023 | Art. 65 al. 5 | introduit | RO/AGS 2024-043 |
 | 13.03.2024 | 01.01.2023 | Art. 72 al. 1 | modifié | RO/AGS 2024-043 |
+| 14.11.2024 | 01.01.2025 | Art. 59g al. 2, a) | modifié | RO/AGS 2024-147 |
+| 14.11.2024 | 01.01.2025 | Art. 70 al. 1<sup>bis</sup> | abrogé | RO/AGS 2024-147 |
+| 14.11.2024 | 01.01.2025 | Art. 71 al. 2<sup>bis</sup> | modifié | RO/AGS 2024-147 |
 
 # Tableau des modifications par disposition
 
@@ -1136,6 +1139,7 @@ RCV RO/AGS 1990 f 11, 172 | d 11, 180
 | Art. 59e | 10.11.2016 | 15.03.2017 | introduit | BO/Abl. 49/2016, 12/2017 |
 | Art. 59f | 10.11.2016 | 15.03.2017 | introduit | BO/Abl. 49/2016, 12/2017 |
 | Art. 59g | 10.11.2016 | 15.03.2017 | introduit | BO/Abl. 49/2016, 12/2017 |
+| Art. 59g al. 2, a) | 14.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-147 |
 | Art. 60 | 10.11.2016 | 15.03.2017 | révisé totalement | BO/Abl. 49/2016, 12/2017 |
 | Art. 61 al. 2 | 10.11.2016 | 15.03.2017 | modifié | BO/Abl. 49/2016, 12/2017 |
 | Art. 61 al. 3 | 10.11.2016 | 15.03.2017 | modifié | BO/Abl. 49/2016, 12/2017 |
@@ -1145,11 +1149,13 @@ RCV RO/AGS 1990 f 11, 172 | d 11, 180
 | Art. 70 | 10.11.2016 | 15.03.2017 | révisé totalement | BO/Abl. 49/2016, 12/2017 |
 | Art. 70 al. 1 | 12.03.2014 | 01.01.2015 | abrogé | BO/Abl. 15/2014 |
 | Art. 70 al. 1<sup>bis</sup> | 10.11.2016 | 01.01.2018 | introduit | BO/Abl. 49/2016, 34/2017 |
+| Art. 70 al. 1<sup>bis</sup> | 14.11.2024 | 01.01.2025 | abrogé | RO/AGS 2024-147 |
 | Art. 70 al. 2 | 15.12.2004 | 01.06.2005 | modifié | BO/Abl. 2/2005 |
 | Art. 70 al. 3 | 15.12.2004 | 01.06.2005 | modifié | BO/Abl. 2/2005 |
 | Art. 70a | 10.11.2016 | 15.03.2017 | introduit | BO/Abl. 49/2016, 12/2017 |
 | Art. 71 al. 2 | 12.03.2014 | 01.01.2015 | abrogé | BO/Abl. 15/2014 |
 | Art. 71 al. 2<sup>bis</sup> | 10.11.2016 | 01.01.2018 | introduit | BO/Abl. 49/2016, 34/2017 |
+| Art. 71 al. 2<sup>bis</sup> | 14.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-147 |
 | Art. 71 al. 4 | 15.12.2004 | 01.06.2005 | modifié | BO/Abl. 2/2005 |
 | Art. 72 al. 1 | 13.03.2024 | 01.01.2023 | modifié | RO/AGS 2024-043 |
 | Art. 87 | 15.12.2004 | 01.06.2005 | abrogé | BO/Abl. 2/2005 |
