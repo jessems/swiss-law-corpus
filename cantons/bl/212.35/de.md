@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "212.35"
 title: "Normalarbeitsvertrag für die wohngemeinschaftliche Betreuung"
 lang: "de"
-version: "2020-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/212.35/versions/2587/show_as_json"
+version: "2025-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/212.35/versions/4120/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32302"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Normalarbeitsvertrag für die wohngemeinschaftliche Betreuung
 
 (NAV wohngemeinschaftliche Betreuung)
 
-Vom 18.02.2020 (Stand 01.03.2020)
+Vom 18.02.2020 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -333,7 +333,7 @@ beschliesst:
 
 <sup>1</sup> Arbeitgeberschaft und Betreuungspersonal haben die Vorschriften über die Einwohnerkontrolle (Schriftenabgabe), die Beitragspflicht an AHV, IV und BVG sowie die Erwerbsersatzordnung (EO) zu beachten.
 
-<sup>2</sup> Bei der Anstellung ausländischen Betreuungspersonals hat sich die Arbeitgeberschaft vor Vertragsabschluss beim Amt für Migration und Bürgerrecht und beim KIGA Baselland über die erforderlichen Bewilligungen und Auflagen zu erkundigen.
+<sup>2</sup> Bei der Anstellung ausländischen Betreuungspersonals hat sich die Arbeitgeberschaft vor Vertragsabschluss beim Amt für Migration, Integration und Bürgerrecht und beim KIGA Baselland über die erforderlichen Bewilligungen und Auflagen zu erkundigen. \*
 
 ###### § 43 Bestehende Arbeitsverhältnisse
 
@@ -346,12 +346,14 @@ GS 2020.016
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 18.02.2020 | 01.03.2020 | Erlass | Erstfassung | GS 2020.016 |
+| 17.12.2024 | 01.01.2025 | § 42 Abs. 2 | geändert | GS 2024.076 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 18.02.2020 | 01.03.2020 | Erstfassung | GS 2020.016 |
+| § 42 Abs. 2 | 17.12.2024 | 01.01.2025 | geändert | GS 2024.076 |
 
 [^1]: SR 220
 [^2]: SGS 212
