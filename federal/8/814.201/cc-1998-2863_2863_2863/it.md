@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Ordinanza del 28 ottobre 1998 sulla protezione delle acque (OPAc)"
 short: "OPAc"
 lang: "it"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20230201/it/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20230201-it-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20250101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione delle acque
 
 (OPAc)
 
-del 28 ottobre 1998 (Stato 1° febbraio 2023)
+del 28 ottobre 1998 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -1191,7 +1191,7 @@ Gli impianti e gli elementi d’impianto costruiti conformemente alle prescrizio
 - b. 20 metri, per i corsi d’acqua con un fondo dell’alveo di larghezza superiore ai 12 metri;
 - c. 20 metri, per le acque stagnanti con una superficie superiore a 0,5 ettari.
 
-<sup>3</sup> Invece dei criteri di cui all’articolo 54*b* capoverso 1 lettere a e b, l’ammontare delle indennità per le rivitalizzazioni realizzate prima del 31 dicembre 2024 può essere stabilito in funzione dell’entità delle misure.[^116]
+<sup>3</sup> Invece dei criteri di cui all’articolo 54*b* capoverso 1 lettere a e b, l’ammontare delle indennità per le rivitalizzazioni di acque realizzate prima del 31 dicembre 2028 può essere stabilito in funzione dell’entità delle misure.[^116]
 
 <sup>4</sup> L’articolo 54*b* capoverso 5 non si applica alle rivitalizzazioni realizzate prima del 31 dicembre 2015.
 
@@ -2059,7 +2059,7 @@ Sono abrogati:
 [^113]: RS 616.1
 [^114]: RU 2006 4291
 [^115]: RU 2011 1955
-[^116]: Nuovo testo giusta il n. I 1 dell’O del 17 apr. 2019 che adegua ordinanze in materia ambientale all’ulteriore sviluppo degli accordi programmatici del periodo programmatico 2020–2024, in vigore dal 1° gen. 2020 (RU 2019 1487).
+[^116]: Nuovo testo giusta il n. I 1 dell’O del 31 mag. 2024 che adegua ordinanze in materia ambientale all’ulteriore sviluppo degli accordi programmatici del periodo programmatico 2025–2028, in vigore dal 1° gen. 2025 (RU 2024 252).
 [^117]: RU 2011 2407
 [^118]: RU 2015 4791
 [^119]: RU 2023 3

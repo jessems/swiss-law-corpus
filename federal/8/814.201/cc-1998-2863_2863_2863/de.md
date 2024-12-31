@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Gewässerschutzverordnung vom 28. Oktober 1998 (GSchV)"
 short: "GSchV"
 lang: "de"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20230201/de/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20230201-de-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20250101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Gewässerschutzverordnung
 
 (GSchV)
 
-vom 28. Oktober 1998 (Stand am 1. Februar 2023)
+vom 28. Oktober 1998 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -1033,6 +1033,8 @@ Abgeltungen können einzeln gewährt werden, wenn die Massnahmen:
 
 ###### Art. 56 Ausbildung von Fachpersonal und Aufklärung der Bevölkerung
 
+<sup>1</sup>
+
 Die Finanzhilfen für die Ausbildung von Fachpersonal (Art. 64 Abs. 2 GSchG) betragen:
 
 - a. bis zu 25 Prozent der Kosten;
@@ -1189,7 +1191,7 @@ Anlagen und Anlageteile, die vor Inkrafttreten dieser Änderung vorschriftsgemä
 - b. 20 m bei Fliessgewässern mit einer bestehenden Gerinnesohle von mehr als 12 m Breite;
 - c. 20 m bei stehenden Gewässern mit einer Wasserfläche von mehr als 0,5 ha.
 
-<sup>3</sup> Anstelle der Kriterien nach Artikel 54*b* Absatz 1 Buchstaben a und b kann sich die Höhe der Abgeltungen an Revitalisierungen, die vor dem 31. Dezember 2024 durchgeführt werden, nach dem Umfang der Massnahmen richten.[^112]
+<sup>3</sup> Anstelle der Kriterien nach Artikel 54*b* Absatz 1 Buchstaben a und b kann sich die Höhe der Abgeltungen an Revitalisierungen von Gewässern, die vor dem 31. Dezember 2028 durchgeführt werden, nach dem Umfang der Massnahmen richten.[^112]
 
 <sup>4</sup> Artikel 54*b* Absatz 5 gilt nicht für Revitalisierungen, die vor dem 31. Dezember 2015 durchgeführt werden.
 
@@ -1426,21 +1428,21 @@ Anhang 3.1
 
 ## 2 Allgemeine Anforderungen
 
-| Nr. | Parameter | Anforderungen |  |  |
-|---|---|---|---|---|
-| 1 | Gesamte ungelöste Stoffe | Für Abwasser aus Anlagen mit weniger als 10 000 EW gilt:– Abflusskonzentration: 20 mg/l Für Abwasser aus Anlagen ab 10 000 EW gilt:– Abflusskonzentration: 15 mg/l | [tab] | [tab] |
-| 2 | Chemischer Sauerstoffbedarf *(CSB)* | Für Abwasser aus Anlagen mit weniger als 10 000 EW gilt: – Abflusskonzentration: 60 mg/l O<sub>2</sub> und – Reinigungseffekt, bezogen auf Rohabwasser: 80 % Für Abwasser aus Anlagen ab 10 000 EW gilt: – Abflusskonzentration: 45 mg/l O<sub>2</sub> und – Reinigungseffekt, bezogen auf Rohabwasser: 85 % | [tab] | [tab] |
-| 3 | Gelöster organischer <br>Kohlenstoff *(DOC)* | Für Abwasser aus Anlagen ab 2000 EW gilt:– Abflusskonzentration: 10 mg/l und – Reinigungseffekt: 85 %, ausgedrückt in |  |  |
-|  |  | <br>100 • (1 – | mg DOC im gereinigten Abwasser mg Totaler organischer Kohlenstoff im <br> Rohabwasser | ) |
-|  |  | Ist der Wert nicht eingehalten, bewertet die Behörde die <br>Stoffe, ermittelt deren Herkunft und legt gegebenenfalls die nach den Anhängen 3.2 und 3.3 erforderlichen Massnahmen fest. |  |  |
-| 4 | Durchsichtigkeit <br>*(nach Snellen)* | 30 cm |  |  |
-| 5 | Ammonium <br>*(Summe von**<br>NH**<sub>4</sub>**<sup>+</sup>**- N und NH**<sub>3</sub>**- N)* | Können die Ammoniumkonzentrationen im Abwasser nachteilige Auswirkungen auf die Wasserqualität eines Fliessgewässers haben, gilt für eine Abwassertemperatur von mehr als 10 °C:– Abflusskonzentration: 2 mg/l N und – Wirkungsgrad der Behandlung: 90 %, ausgedrückt in |  |  |
-|  |  | <br>100 • (1 – | mg Ammonium - N im gereinigten Abwasser mg Kjeldahl - N im Rohabwasser | ) |
-|  |  | In diesen Fällen ist die Nitrifikation ganzjährig durchzuführen.<br>*Hinweis:* Der Kjeldahl-Stickstoff ist die Summe von <br>Ammonium-Stickstoff, Ammoniak-Stickstoff und <br>organischem Stickstoff. |  |  |
-| 6 | Nitrit *(NO**<sub>2</sub>*<sup>–</sup> *- N)* | 0,3 mg/l N (Richtwert) |  |  |
-| 7 | Adsorbierbare <br>organische Halogenverbindungen *(AOX)* | 0,08 mg/l X. <br>Ist der Wert nicht eingehalten, bewertet die Behörde die <br>Stoffe, ermittelt deren Herkunft und legt gegebenenfalls die nach den Anhängen 3.2 und 3.3 erforderlichen Massnahmen fest. |  |  |
-| 8 | Organische Stoffe, die bereits in tiefen Konzentrationen Gewässer verunreinigen können *(organische Spurenstoffe)* | Der Reinigungseffekt, bezogen auf Rohabwasser und gemessen anhand von ausgewählten Substanzen, muss 80 % betragen für Abwasser aus:– Anlagen ab 80 000 angeschlossenen Einwohnern;– Anlagen ab 24 000 angeschlossenen Einwohnern im Einzugsgebiet von Seen; der Kanton kann Ausnahmen bewilligen, wenn der Nutzen einer Reinigung für die Umwelt und für die Trinkwasserversorgung klein ist;– Anlagen ab 8000 angeschlossenen Einwohnern, die in ein Fliessgewässer mit einem Anteil von mehr als 10 % bezüglich organische Spurenstoffe ungereinigtem Abwasser einleiten; der Kanton bezeichnet die Anlagen, die Massnahmen treffen müssen, im Rahmen einer Planung im Einzugsgebiet; – anderen Anlagen ab 8000 angeschlossenen Einwohnern, wenn eine Reinigung aufgrund besonderer hydrogeologischer Verhältnisse erforderlich ist;–[^117] … Das Departement legt in einer Verordnung fest, anhand welcher Substanzen der Reinigungseffekt gemessen und wie er berechnet wird. |  |  |
-| 9 | Biochemischer Sauerstoffbedarf *(BSB**<sub>5</sub>**, mit**<br>Nitrifikationshemmung)* | Für Abwasser aus Anlagen mit weniger als 10 000 EW, bei denen die BSB<sub>5</sub>- Konzentrationen im Abwasser nachteilige Auswirkungen auf die Wasserqualität eines Fliessgewässers haben, gilt:– Abflusskonzentration: 20 mg/l O<sub>2</sub> und – Reinigungseffekt, bezogen auf Rohabwasser: 90 % Für Abwasser aus Anlagen ab 10 000 EW, bei denen die BSB<sub>5</sub>- Konzentrationen im Abwasser nachteilige Auswirkungen auf die Wasserqualität eines Fliessgewässers haben, gilt:– Abflusskonzentration: 15 mg/l O<sub>2</sub> und – Reinigungseffekt, bezogen auf Rohabwasser: 90 % | [tab] | [tab] |
+| Nr. | Parameter | Anforderungen |
+|---|---|---|
+| 1 | Gesamte ungelöste Stoffe | Für Abwasser aus Anlagen mit weniger als 10 000 EW gilt:– Abflusskonzentration: 20 mg/l Für Abwasser aus Anlagen ab 10 000 EW gilt:– Abflusskonzentration: 15 mg/l |
+| 2 | Chemischer Sauerstoffbedarf *(CSB)* | Für Abwasser aus Anlagen mit weniger als 10 000 EW gilt: – Abflusskonzentration: 60 mg/l O<sub>2</sub> und – Reinigungseffekt, bezogen auf Rohabwasser: 80 % Für Abwasser aus Anlagen ab 10 000 EW gilt: – Abflusskonzentration: 45 mg/l O<sub>2</sub> und – Reinigungseffekt, bezogen auf Rohabwasser: 85 % |
+| 3 | Gelöster organischer <br>Kohlenstoff *(DOC)* | Für Abwasser aus Anlagen ab 2000 EW gilt:– Abflusskonzentration: 10 mg/l und – Reinigungseffekt: 85 %, ausgedrückt in |
+|  |  | [Bild] |
+|  |  | Ist der Wert nicht eingehalten, bewertet die Behörde die <br>Stoffe, ermittelt deren Herkunft und legt gegebenenfalls die nach den Anhängen 3.2 und 3.3 erforderlichen Massnahmen fest. |
+| 4 | Durchsichtigkeit <br>*(nach Snellen)* | 30 cm |
+| 5 | Ammonium <br>*(Summe von**<br>NH**<sub>4</sub>**<sup>+</sup>**- N und NH**<sub>3</sub>**- N)* | Können die Ammoniumkonzentrationen im Abwasser nachteilige Auswirkungen auf die Wasserqualität eines Fliessgewässers haben, gilt für eine Abwassertemperatur von mehr als 10 °C:– Abflusskonzentration: 2 mg/l N und – Wirkungsgrad der Behandlung: 90 %, ausgedrückt in |
+|  |  | [Bild] |
+|  |  | In diesen Fällen ist die Nitrifikation ganzjährig durchzuführen.<br>*Hinweis:* Der Kjeldahl-Stickstoff ist die Summe von <br>Ammonium-Stickstoff, Ammoniak-Stickstoff und <br>organischem Stickstoff. |
+| 6 | Nitrit *(NO**<sub>2</sub>*<sup>–</sup> *- N)* | 0,3 mg/l N (Richtwert) |
+| 7 | Adsorbierbare <br>organische Halogenverbindungen *(AOX)* | 0,08 mg/l X. <br>Ist der Wert nicht eingehalten, bewertet die Behörde die <br>Stoffe, ermittelt deren Herkunft und legt gegebenenfalls die nach den Anhängen 3.2 und 3.3 erforderlichen Massnahmen fest. |
+| 8 | Organische Stoffe, die bereits in tiefen Konzentrationen Gewässer verunreinigen können *(organische Spurenstoffe)* | Der Reinigungseffekt, bezogen auf Rohabwasser und gemessen anhand von ausgewählten Substanzen, muss 80 % betragen für Abwasser aus:– Anlagen ab 80 000 angeschlossenen Einwohnern;– Anlagen ab 24 000 angeschlossenen Einwohnern im Einzugsgebiet von Seen; der Kanton kann Ausnahmen bewilligen, wenn der Nutzen einer Reinigung für die Umwelt und für die Trinkwasserversorgung klein ist;– Anlagen ab 8000 angeschlossenen Einwohnern, die in ein Fliessgewässer mit einem Anteil von mehr als 10 % bezüglich organische Spurenstoffe ungereinigtem Abwasser einleiten; der Kanton bezeichnet die Anlagen, die Massnahmen treffen müssen, im Rahmen einer Planung im Einzugsgebiet; – anderen Anlagen ab 8000 angeschlossenen Einwohnern, wenn eine Reinigung aufgrund besonderer hydrogeologischer Verhältnisse erforderlich ist;–[^117] … Das Departement legt in einer Verordnung fest, anhand welcher Substanzen der Reinigungseffekt gemessen und wie er berechnet wird. |
+| 9 | Biochemischer Sauerstoffbedarf *(BSB**<sub>5</sub>**, mit**<br>Nitrifikationshemmung)* | Für Abwasser aus Anlagen mit weniger als 10 000 EW, bei denen die BSB<sub>5</sub>- Konzentrationen im Abwasser nachteilige Auswirkungen auf die Wasserqualität eines Fliessgewässers haben, gilt:– Abflusskonzentration: 20 mg/l O<sub>2</sub> und – Reinigungseffekt, bezogen auf Rohabwasser: 90 % Für Abwasser aus Anlagen ab 10 000 EW, bei denen die BSB<sub>5</sub>- Konzentrationen im Abwasser nachteilige Auswirkungen auf die Wasserqualität eines Fliessgewässers haben, gilt:– Abflusskonzentration: 15 mg/l O<sub>2</sub> und – Reinigungseffekt, bezogen auf Rohabwasser: 90 % |
 
 ## 3 Zusätzliche Anforderungen für die Einleitung <br>in empfindliche Gewässer
 
@@ -2066,7 +2068,7 @@ Es werden aufgehoben:
 [^109]: SR 616.1
 [^110]: AS 2006 4291
 [^111]: AS 2011 1955
-[^112]: Fassung gemäss Ziff. I 1 der V vom 17. April 2019 über Anpassungen des Verordnungsrechts an die Weiterentwicklung der Programmvereinbarungen im Umweltbereich für die Programmperiode 2020–2024, in Kraft seit 1. Jan. 2020 (AS 2019 1487).
+[^112]: Fassung gemäss Ziff. I 1 der V vom 31. Mai 2024 über Anpassungen des Verordnungsrechts an die Weiterentwicklung der Programmvereinbarungen im Umweltbereich für die Programmperiode 2025–2028, in Kraft seit 1. Jan. 2025 (AS 2024 252).
 [^113]: AS 2011 2407
 [^114]: AS 2015 4791
 [^115]: AS 2023 3

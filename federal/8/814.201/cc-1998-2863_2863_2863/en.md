@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Waters Protection Ordinance of 28 October 1998 (WPO)"
 short: "WPO"
 lang: "en"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20230201/en/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20230201-en-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20250101/en/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20250101-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Waters Protection Ordinance
 
 (WPO)
 
-of 28 October 1998 (Status as of 1 February 2023)
+of 28 October 1998 (Status as of 1 January 2025)
 
 The Swiss Federal Council,
 
@@ -611,7 +611,6 @@ The width of the space provided for waters calculated in accordance with paragra
 Provided protection against flooding is guaranteed, the width of the space provided for waters may be adapted:
 
 - a. to the structural conditions in densely built-up areas;
-
 - b.
   to the topographic conditions on stretches of waters:
   - 1. in which the waters largely fill the valley floor, and
@@ -1194,7 +1193,7 @@ Installations and parts of installation that were constructed in accordance with
 - b. 20 m in the case of watercourses with an existing channel bed of more than 12 m width;
 - c. 20 m in the case of standing waters with a surface area of more than 0.5 ha.
 
-<sup>3</sup> Instead of the criteria under Article 54*b* paragraph 1 letters a and b, the level of the compensatory payments for rehabilitation operations carried out before 31 December 2024 may be determined by the extent of the measures.[^112]
+<sup>3</sup> Instead of the criteria under Article 54*b* paragraph 1 letters a and b, the level of the compensatory payments for rehabilitation operations carried out on watercourses before 31 December 2028 may be determined by the extent of the measures.[^112]
 
 <sup>4</sup> Article 54*b* paragraph 5 does not apply to rehabilitation operations carried out before 31 December 2015.
 
@@ -2014,7 +2013,7 @@ The following are repealed:
 [^56]: Inserted by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2585).
 [^57]: Inserted by No I of the O of 4 Nov. 2015 (AS 2015 4791). Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2585).
 [^58]: SR 700.1
-[^59]: Amended by No I 4 of the O of 28 Jan. 2015 on Amendments to Ordinance Law on the Environment, in particular in relation to the programme agreements for the programme period 2016-2019, in force since 1 Jan. 2016 (AS 2015 427).
+[^59]: Amended by No I 4 of the O of 28 Jan. 2015 on Amendments to Secondary Legislation on the Environment, in particular in relation to the programme agreements for the programme period 2016-2019, in force since 1 Jan. 2016 (AS 2015 427).
 [^60]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
 [^61]: SR 730.01
 [^62]: Second sentence amended by Annex 7 No II 2 of the Energy Ordinance of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6889).
@@ -2067,7 +2066,7 @@ The following are repealed:
 [^109]: SR 616.1
 [^110]: AS 2006 4291
 [^111]: AS 2011 1955
-[^112]: Amended by No I 1 of the O of 17 April 2019 on Amendments to Ordinance Law on the Environment, in particular in relation to the programme agreements for the programme period 2020-2024, in force since 1 Jan. 2020 (AS 2019 1487).
+[^112]: Amended by No I 1 of the O of 31 May 2024 on Amendments to Secondary Legislation on the Environment, in particular in relation to the programme agreements for the programme period 2025–2028, in force since 1 Jan. 2025 (AS 2024 252).
 [^113]: AS 2011 2407
 [^114]: AS 2015 4791
 [^115]: AS 2023 3
