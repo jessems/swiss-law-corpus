@@ -4,8 +4,8 @@ sr: "830.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/821"
 title: "Ordonnance du 22 novembre 2017 sur la phase initiale d'exploitation de l'établissement «compenswiss (Fonds de compensation AVS/AI/APG)»"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/821/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-821-20180101-fr-xml-7.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/821/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-821-20250101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>sur la phase initiale d’exploitation de l’établissement «compenswiss (Fonds de compensation AVS/AI/APG)»
 
-du 22 novembre 2017 (État le 1<sup>er</sup> janvier 2018)
+du 22 novembre 2017 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -29,12 +29,15 @@ L’établissement «compenswiss (Fonds de compensation AVS/AI/APG)» a son siè
 
 Les organes de l’établissement sont habilités à arrêter les mesures qui s’imposent en vue de la phase initiale de son exploitation. Ils peuvent notamment conclure des contrats avec des tiers.
 
-###### Art. 3 Dispositions relatives à la présentation des comptes
+###### Art. 3[^2]
 
-La pratique publiée dans les annexes aux bilans et aux comptes d’exploitation de l’AVS, de l’AI et du régime des APG dans les comptes annuels s’applique pour la présentation des comptes.
+###### Art. 4 Entrée en vigueur et durée de validité[^3]
 
-###### Art. 4 Entrée en vigueur
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 
-La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
+<sup>2</sup> L’art. 3 a effet jusqu’au 31 décembre 2024.[^4]
 
 [^1]: RS 830.2
+[^2]: En vigueur jusqu’au 31 déc. 2024 (art. 4, al. 2)
+[^3]: Nouvelle teneur selon l’art. 12 de l’O du 29 juin 2022 sur la présentation des comptes de compenswiss, en vigueur depuis le 1er janv. 2025 (RO 2022 424).
+[^4]: Introduit par l’art. 12 de l’O du 29 juin 2022 sur la présentation des comptes de compenswiss, en vigueur depuis le 1er janv. 2025 (RO 2022 424).

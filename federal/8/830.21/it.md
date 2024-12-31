@@ -4,20 +4,20 @@ sr: "830.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/821"
 title: "Ordinanza del 22 novembre 2017 sull'avvio dell'attività dell'istituto «compenswiss (Fondi di compensazione AVS/AI/IPG)»"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/821/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2017-821-20180101-it-xml-7.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/821/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2017-821-20250101-it-xml-6.xml"
 format: "akn"
 ---
 
 830.21
 
-Ordinanza<br>sull’avvio dell’attività dell’istituto «compenswiss (Fondi di compensazione AVS/AI/IPG)»
+Ordinanza<br>sull’avvio dell’attività dell’istituto «compenswiss <br>(Fondi di compensazione AVS/AI/IPG)»
 
-del 22 novembre 2017 (Stato 1° gennaio 2018)
+del 22 novembre 2017 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 13 capoverso 3 e 19 capoverso 2 della legge del 16 giugno 2017[^1] sui fondi di compensazione,
+visti gli articoli 13 capoverso 3 e 19 capoverso 2 della legge del 16 giugno 2017[^1] <br>sui fondi di compensazione,
 
 ordina:
 
@@ -29,12 +29,15 @@ L’istituto «compenswiss (Fondi di compensazione AVS/AI/IPG)» ha sede a Ginev
 
 Gli organi dell’istituto hanno la competenza di prendere i provvedimenti necessari per l’avvio dell’attività del medesimo. A tal fine possono in particolare concludere contratti con terzi.
 
-###### Art. 3 Norme di presentazione dei conti
+###### Art. 3[^2]
 
-In materia di presentazione dei conti si applica la prassi indicata nei conti annuali, negli allegati ai conti d’esercizio e ai bilanci dell’AVS, dell’AI e delle IPG.
+###### Art. 4 Entrata in vigore e durata di validità[^3]
 
-###### Art. 4 Entrata in vigore
+<sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 2018.
 
-La presente ordinanza entra in vigore il 1° gennaio 2018.
+<sup>2</sup> L’articolo 3 ha effetto sino al 31 dicembre 2024.[^4]
 
 [^1]: RS 830.2
+[^2]: In vigore sino al 31 dic. 2024 (art. 4 cpv. 2).
+[^3]: Nuovo testo giusta l’art. 12 dell’O del 22 giu. 2022 sulla presentazione dei conti di compenswiss, in vigore dal 1° gen. 2025 (RU 2022 424).
+[^4]: Introdotto dall’art. 12 dell’O del 22 giu. 2022 sulla presentazione dei conti di compenswiss, in vigore dal 1° gen. 2025 (RU 2022 424).
