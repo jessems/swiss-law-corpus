@@ -4,8 +4,8 @@ sr: "0.946.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/19"
 title: "Regionales Übereinkommen vom 15. Juni 2011 über Pan-Europa-Mittelmeer-Präferenzursprungsregeln (mit Anlagen)"
 lang: "de"
-version: "2020-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20200511/de/xml/fedlex-data-admin-ch-eli-cc-2012-19-20200511-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2012-19-20250101-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Schweizerische Annahmeurkunde hinterlegt am 28. November 2011
 
 In Kraft getreten für die Schweiz am 1. Januar 2012
 
-(Stand am 11. Mai 2020)
+(Stand am 1. Januar 2025)
 
 Die Europäische Union, Island, das Fürstentum Liechtenstein, das Königreich Norwegen, die Schweizerische Eidgenossenschaft,
 
@@ -67,7 +67,7 @@ sind wie folgt übereingekommen:
 
 # Teil I Allgemeine Bestimmungen
 
-###### Art. 1
+###### Art. 1[^1]
 
 <sup>1.</sup> Dieses Übereinkommen legt Bestimmungen für den Ursprung von Erzeugnissen fest, die im Rahmen der jeweils zwischen den Vertragsparteien geschlossenen Abkommen gehandelt werden.
 
@@ -75,25 +75,39 @@ sind wie folgt übereingekommen:
 
 Anlage I enthält die allgemeinen Regeln für die Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder «Ursprungserzeugnisse» und die Methoden der Zusammenarbeit der Verwaltungen.
 
-Anlage II enthält besondere Bestimmungen, die zwischen einzelnen Vertragsparteien anwendbar sind und Ausnahmen zu den in Anlage I festgelegten Bestimmungen enthalten.
+Anlage II enthält vor dem 1. Januar 2019 vereinbarte besondere Bestimmungen, die zwischen einzelnen Vertragsparteien anwendbar sind und Ausnahmen zu den in Anlage I festgelegten Bestimmungen enthalten.
+
+Zwischen bestimmten Vertragsparteien anwendbare besondere Bestimmungen, die eine Ausnahme zu den in Anlage I festgelegten Bestimmungen enthalten und vor dem 1. Januar 2019 vereinbart, aber nicht in Anlage II aufgenommen wurden, bleiben gültig.
 
 <sup>3.</sup>
+
+Für nach dem 1. Januar 2019 vereinbarte Ausnahmeregelungen gilt Folgendes:
+
+- a) Die Vertragsparteien können in ihrem bilateralen Handel besondere Bestimmungen anwenden, die eine Ausnahme zu den Bestimmungen in Anlage I des Übereinkommens darstellen, sofern diese besonderen Bestimmungen mit Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens 1994 (GATT)[^2] in Einklang stehen.
+- b) Die Vertragsparteien übermitteln dem Vorsitzenden des Gemischten Ausschusses eine Fassung des einschlägigen zwischen den Vertragsparteien abgeschlossenen Abkommens in englischer oder französischer Sprache, das die Bestimmungen nach Buchstabe a enthält, sowie ein Begleitschreiben in englischer oder französischer Sprache, in dem die Bestimmungen des vorliegenden Übereinkommens aufgeführt sind, von denen jenes einschlägige Abkommen abweicht.
+- c) Die besonderen Bestimmungen gemäss Buchstabe a treten nicht vor Ablauf des Kalendermonats in Kraft, der auf den Monat folgt, in dem die Vertragsparteien dem Vorsitzenden des Gemischten Ausschusses die Informationen nach Buchstabe b übermittelt haben.
+- d) Der Vorsitzende des Gemischten Ausschusses leitet die in Buchstabe b genannten Informationen an alle anderen Vertragsparteien weiter und unterrichtet die Vertragsparteien gemäss Buchstabe b hierüber.
+
+<sup>4.</sup>
 
 Vertragsparteien dieses Übereinkommens sind:
 
 - – die Europäische Union;
 - – die in der Präambel genannten EFTA-Staaten;
-- – das Königreich Dänemark für die Färöer-Inseln;
+- – das Königreich Dänemark für die Färöer;
 - – die in der Präambel genannten Teilnehmer des Barcelona-Prozesses;
-- – die in der Präambel genannten Teilnehmer des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union.
+- – die in der Präambel genannten Teilnehmer des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union, mit Ausnahme der Republik Kroatien infolge ihres Beitritts zur Europäischen Union;
+- – die Republik Moldau;
+- – Georgien;
+- – die Ukraine.
 
-Für die Europäische Union gilt dieses Übereinkommen für die Gebiete, auf die der Vertrag über die Europäische Union gemäss Artikel 52 des genannten Vertrags und Artikel 355 des Vertrags über die Arbeitsweise der Europäischen Union Anwendung findet.
+<sup>5.</sup> Ein Dritter, der gemäss Artikel 5 Vertragspartei geworden ist, wird automatisch in die Liste gemäss Absatz 4 dieses Artikels hinzugefügt.
 
 ###### Art. 2
 
 Im Sinne dieses Übereinkommens bezeichnet der Ausdruck:
 
-- 1) «Vertragspartei» die in Artikel 1 Absatz 3 genannten Parteien;
+- 1)[^3] «Vertragspartei» die in Artikel 1 Absatz 4 genannten Vertragsparteien;
 - 2) «Drittland» jedes Nachbarland oder -gebiet, das keine Vertragspartei ist;
 - 3) «jeweiliges Abkommen» ein Freihandelsabkommen zwischen zwei oder mehreren Vertragsparteien, das auf dieses Übereinkommen verweist.
 
@@ -126,7 +140,7 @@ Insbesondere legt der Gemischte Ausschuss den Vertragsparteien Empfehlungen vor 
 
 Der Gemischte Ausschuss beschliesst:
 
-- a) Änderungen dieses Übereinkommens einschliesslich Änderungen der Anlagen;
+- a)[^4] Änderungen des vorliegenden Übereinkommens;
 - b) Einladungen an Drittländer, diesem Übereinkommen gemäss Artikel 5 beizutreten;
 - c) Übergangsmassnahmen im Falle des Beitritts neuer Vertragsparteien.
 
@@ -156,7 +170,7 @@ Diese Beschlüsse werden von den Vertragsparteien nach ihren eigenen Rechtsvorsc
 
 Eine Bescheinigung über den Empfang dieser Rechtsakte wird entweder der Beitrittsurkunde oder einem gesonderten Instrument, das dem Verwahrer innerhalb von sechs Monaten nach der Mitteilung vorzulegen ist, beigefügt. Wird die Bescheinigung nicht innerhalb dieser Frist vorgelegt, so gilt der Beitritt als nicht erfolgt.
 
-<sup>9.</sup> Ab dem in Absatz 4 genannten Zeitpunkt kann das betreffende Drittland im Gemischten Ausschuss, in den Unterausschüssen und in den Arbeitsgruppen als Beobachter vertreten sein.
+9.[^5] Ab dem Datum des in Absatz 4 genannten Beschlusses des Gemischten Ausschusses kann das betreffende Drittland im Gemischten Ausschuss, in den Unterausschüssen und in den Arbeitsgruppen als Beobachter vertreten sein.
 
 # Teil IV Verschiedenes und Schlussbestimmungen
 
@@ -237,698 +251,755 @@ Titel II Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder «Ursprung
 
 Art. 2 Allgemeine Vorschriften
 
-Art. 3 Ursprungskumulierung
+Art. 3 Vollständig gewonnene oder hergestellte Erzeugnisse
 
-Art. 4 Vollständig gewonnene oder hergestellte Erzeugnisse
+Art. 4 Ausreichende Be- oder Verarbeitungen
 
-Art. 5 In ausreichendem Masse be- oder verarbeitete Erzeugnisse
+Art. 5 Toleranzregel
 
 Art. 6 Nicht ausreichende Be- oder Verarbeitungen
 
-Art. 7 Massgebende Einheit
+Art. 7 Ursprungskumulierung
 
-Art. 8 Zubehör, Ersatzteile und Werkzeuge
+Art. 8 Voraussetzungen für die Anwendung der Ursprungskumulierung
 
-Art. 9 Warenzusammenstellungen
+Art. 9 Massgebende Einheit
 
-Art. 10 Neutrale Elemente
+Art. 10 Warenzusammenstellungen
+
+Art. 11 Neutrale Elemente
+
+Art. 12 Buchmässige Trennung
 
 Titel III Territoriale Auflagen
 
-Art. 11 Territorialitätsprinzip
+Art. 13 Territorialitätsprinzip
 
-Art. 12 Unmittelbare Beförderung
+Art. 14 Nichtveränderung
 
-Art. 13 Ausstellungen
+Art. 15 Ausstellungen
 
-Titel IV Zollrückvergütung und Zollbefreiung
+Titel IV Rückvergütung oder Befreiung
 
-Art. 14 Verbot der Zollrückvergütung und der Zollbefreiung
+Art. 16 Zollrückvergütung oder Zollbefreiung
 
 Titel V Nachweis der Ursprungseigenschaft
 
-Art. 15 Allgemeine Vorschriften
+Art. 17 Allgemeine Vorschriften
 
-Art. 16 Verfahren für die Ausstellung der Warenverkehrsbescheinigung EUR.1 oder EUR‑MED
+Art. 18 Voraussetzungen für die Ausfertigung einer Ursprungserklärung
 
-Art. 17 Nachträglich ausgestellte Warenverkehrsbescheinigung EUR.1 oder EUR‑MED
+Art. 19 Ermächtigter Ausführer
 
-Art. 18 Ausstellung eines Duplikats der Warenverkehrsbescheinigung EUR.1 oder EUR‑MED
+Art. 20 Verfahren für die Ausstellung der Warenverkehrsbescheinigung EUR.1
 
-Art. 19 Ausstellung der Warenverkehrsbescheinigung EUR.1 oder EUR‑MED auf der Grundlage eines vorher ausgestellten oder ausgefertigten Ursprungsnachweises
+Art. 21 Nachträglich ausgestellte Warenverkehrsbescheinigung EUR.1
 
-Art. 20 Buchmässige Trennung
-
-Art. 21 Voraussetzungen für die Ausfertigung der Ursprungserklärung oder der Ursprungserklärung EUR‑MED
-
-Art. 22 Ermächtigter Ausführer
+Art. 22 Ausstellung eines Duplikats der Warenverkehrsbescheinigung EUR.1
 
 Art. 23 Geltungsdauer der Ursprungsnachweise
 
-Art. 24 Vorlage der Ursprungsnachweise
+Art. 24 Freizonen
 
-Art. 25 Einfuhr in Teilsendungen
+Art. 25 Einfuhranforderungen
 
-Art. 26 Ausnahmen vom Ursprungsnachweis
+Art. 26 Einfuhr in Teilsendungen
 
-Art. 27 Belege
+Art. 27 Ausnahme vom Ursprungsnachweis
 
-Art. 28 Aufbewahrung der Ursprungsnachweise und Belege
+Art. 28 Abweichungen und Formfehler
 
-Art. 29 Abweichungen und Formfehler
+Art. 29 Lieferantenerklärungen
 
 Art. 30 In Euro ausgedrückte Beträge
 
-Titel VI Methoden der Zusammenarbeit der Verwaltungen
+Titel VI Grundsätze der Zusammenarbeit und Nachweise
 
-Art. 31 Zusammenarbeit der Verwaltungen
+Art. 31 Nachweise, Aufbewahrung von Ursprungsnachweisen und Belegen
 
-Art. 32 Prüfung der Ursprungsnachweise
+Art. 32 Streitbeilegung
 
-Art. 33 Streitbeilegung
+Titel VII Zusammenarbeit der Verwaltungen
 
-Art. 34 Sanktionen
+Art. 33 Notifizierung und Zusammenarbeit
 
-Art. 35 Freizonen
+Art. 34 Prüfung der Ursprungsnachweise
+
+Art. 35 Prüfung der Lieferantenerklärungen
+
+Art. 36 Sanktionen
+
+Titel VIII Anwendung der Anlage I
+
+Art. 37 Europäischer Wirtschaftsraum
+
+Art. 38 Liechtenstein
+
+Art. 39 Republik San Marino
+
+Art. 40 Fürstentum Andorra
+
+Art. 41 Ceuta und Melilla
+
+Art. 42 Übergangsbestimmungen
 
 Liste der Anhänge
 
-Anhang I: Einleitende Bemerkungen zur Liste in Anhang II
+Anhang I Einleitende Bemerkungen zur Liste in Anhang II
 
-Anhang II: Liste der Be- oder Verarbeitungen, die an Vormaterialien ohne Ursprungseigenschaft vorgenommen werden müssen, um der Ware die Ursprungseigenschaft zu verleihen
+Anhang II Liste der Be- oder Verarbeitungen, die an Vormaterialien ohne Ursprungseigenschaft vorgenommen werden müssen, um der Ware die Ursprungseigenschaft zu verleihen
 
-Anhang IIIa: Muster der Warenverkehrsbescheinigung EUR.1 und des Antrags auf Ausstellung einer Warenverkehrsbescheinigung EUR.1
+Anhang III Wortlaut der Ursprungserklärung
 
-Anhang IIIb: Muster der Warenverkehrsbescheinigung EUR‑MED und des Antrags auf Ausstellung einer Warenverkehrsbescheinigung EUR‑MED
+Anhang IV Muster der Warenverkehrsbescheinigung EUR.1 und des Antrags auf Ausstellung einer Warenverkehrsbescheinigung EUR.1
 
-Anhang IVa: Wortlaut der Ursprungserklärung
+Anhang V Sonderbedingungen für Erzeugnisse mit Ursprung in Ceuta und Melilla
 
-Anhang IVb: Wortlaut der Ursprungserklärung EUR‑MED
+Anhang VI Lieferantenerklärung
 
-Anhang V: Verzeichnis der Vertragsparteien, die keine Bestimmungen über die teilweise Rückvergütung nach Artikel 14 Absatz 7 dieser Anlage anwenden
+Anhang VII Langzeit-Lieferantenerklärung
 
-## Titel I Allgemeine Bestimmungen
+Anhang VIII Liste der Vertragsparteien, die von der Möglichkeit der Ausdehnung der Anwendung von Artikel 7 Absatz 3 auf die Einfuhr von Erzeugnissen der Kapitel 50 bis 63 des Harmonisierten Systems Gebrauch gemacht haben
+
+# Titel I: Allgemeine Bestimmungen
 
 ###### Art. 1 Begriffsbestimmungen
 
-Für die Zwecke dieses Übereinkommens bezeichnet der Ausdruck:
+Für die Zwecke dieses Übereinkommens gelten folgende Begriffsbestimmungen:
 
-- a) «Herstellen» jede Be- oder Verarbeitung einschliesslich Zusammenbau oder spezifische Behandlungen;
-- b) «Vormaterial» jegliche Zutaten, Rohstoffe, Komponenten oder Teile usw., die beim Herstellen eines Erzeugnisses verwendet werden;
-- c) «Erzeugnis» eine hergestellte Ware, auch wenn sie zur späteren Verwendung in einem anderen Herstellungsvorgang bestimmt ist;
-- d) «Waren» sowohl Vormaterialien als auch Erzeugnisse;
-- e) «Zollwert» den Wert, der gemäss dem Übereinkommen zur Durchführung des Artikels VII des Allgemeinen Zoll- und Handelsabkommens von 1994[^1] festgelegt wird;
-- f) «Ab-Werk-Preis» den Preis der Ware ab Werk, der dem Hersteller in der Vertragspartei gezahlt wird, in deren Unternehmen die letzte Be- oder Verarbeitung durchgeführt worden ist, sofern dieser Preis den Wert aller verwendeten Vormaterialien umfasst, abzüglich aller inländischen Abgaben, die erstattet werden oder erstattet werden können, wenn das hergestellte Erzeugnis ausgeführt wird;
-- g) «Wert der Vormaterialien» den Zollwert der verwendeten Vormaterialien ohne Ursprungseigenschaft zum Zeitpunkt der Einfuhr oder, wenn der Zollwert nicht bekannt ist oder nicht festgestellt werden kann, den ersten feststellbaren Preis, der in der ausführenden Vertragspartei für die Vormaterialien gezahlt wird;
-- h) «Wert der Vormaterialien mit Ursprungseigenschaft» den Wert dieser Vormaterialien nach Buchstabe g, der sinngemäss anzuwenden ist;
-- i) «Wertzuwachs» den Ab-Werk-Preis abzüglich des Zollwerts aller verwendeten Vormaterialien, die die Ursprungseigenschaft der anderen Vertragsparteien, mit denen die Kumulierung zulässig ist, besitzen oder, wenn der Zollwert nicht bekannt ist und nicht festgestellt werden kann, den ersten feststellbaren Preis, der in der ausführenden Vertragspartei für die Vormaterialien gezahlt wird;
-- j) «Kapitel» und «Position» die Kapitel und Positionen (vierstellige Codes) der Nomenklatur des Harmonisierten Systems zur Bezeichnung und Codierung der Waren (in diesem Übereinkommen «Harmonisiertes System»[^2] oder «HS» genannt);
-- k) «Einreihen» das Einreihen von Erzeugnissen oder Vormaterialien in eine bestimmte Position;
-- l) «Sendung» Erzeugnisse, die entweder gleichzeitig von einem Ausführer an einen Empfänger oder mit einem einzigen Frachtpapier oder – bei Fehlen eines solchen Papiers – mit einer einzigen Rechnung vom Ausführer an den Empfänger versandt werden;
-- m) «Gebiete» die Gebiete einschliesslich der Küstenmeere;
-- n) «Zollbehörden der Vertragspartei» der Europäischen Union alle Zollbehörden der Mitgliedstaaten der Europäischen Union.
+- a) «Kapitel», «Positionen» und «Unterpositionen» sind die Kapitel, Positionen und Unterpositionen (vier- oder sechsstellige Codes) der Nomenklatur des Harmonisierten Systems zur Bezeichnung und Codierung der Waren (im Folgenden «Harmonisiertes System»), mit den Änderungen gemäss der Empfehlung des Rates für die Zusammenarbeit auf dem Gebiet des Zollwesens vom 26. Juni 2004;
+- b) «Einreihen» ist die Einreihung von Waren in eine bestimmte Position oder Unterposition des Harmonisierten Systems;
+- c)
+  «Sendung» sind Erzeugnisse, die entweder:
+  - i) gleichzeitig von einem Ausführer an einen Empfänger versandt werden, oder
+  - ii) mit einem einzigen Frachtpapier oder – bei Fehlen eines solchen Papiers – mit einer einzigen Rechnung vom Ausführer an den Empfänger versandt werden;
+- d) «Zollbehörden der Vertragspartei» der Europäischen Union sind alle Zollbehörden der Mitgliedstaaten der Europäischen Union;
+- e) «Zollwert» ist der Wert, der nach dem Übereinkommen zur Durchführung des Artikels VII des Allgemeinen Zoll- und Handelsabkommens von 1994 (WTO-Übereinkommen über den Zollwert)[^6] festgelegt wird;
+- f) «Ab-Werk-Preis» ist der Preis des Erzeugnisses ab Werk, der dem Hersteller in der Vertragspartei gezahlt wird, in dessen Unternehmen die letzte Be- oder Verarbeitung durchgeführt worden ist, sofern dieser Preis den Wert aller verwendeten Vormaterialien und alle anderen Kosten für seine Herstellung umfasst, abzüglich aller inländischen Abgaben, die erstattet werden oder erstattet werden können, wenn das hergestellte Erzeugnis ausgeführt wird. Wurde die letzte Be- oder Verarbeitung als Unterauftrag an einen Hersteller vergeben, so bezieht sich der Begriff «Hersteller» auf das Unternehmen, das den Subunternehmer beauftragt hat.
+- Umfasst der tatsächlich entrichtete Preis nicht alle Kosten, die tatsächlich in der Vertragspartei bei der Herstellung des Erzeugnisses angefallen sind, so bezeichnet der Begriff «Ab-Werk-Preis» die Summe aller dort tatsächlich angefallenen Kosten abzüglich aller inländischen Abgaben, die erstattet werden oder erstattet werden können, wenn das hergestellte Erzeugnis ausgeführt wird;
+- g) «austauschbare Vormaterialien» oder «austauschbare Erzeugnisse» sind Vormaterialien oder Erzeugnisse der gleichen Art, der gleichen Handelsqualität und mit den gleichen technischen und materiellen Eigenschaften, die nicht voneinander unterschieden werden können;
+- h) «Waren» sind sowohl Vormaterialien als auch Erzeugnisse;
+- i) «Herstellen» ist jede Be- oder Verarbeitung einschliesslich Zusammenbau;
+- j) «Vormaterial» sind jegliche Zutaten, Rohstoffe, Komponenten oder Teile usw., die beim Herstellen des Erzeugnisses verwendet werden;
+- k) «Höchstanteil der Vormaterialien ohne Ursprungseigenschaft» ist der zulässige Höchstanteil an Vormaterialien ohne Ursprungseigenschaft, der zugelassen ist, damit eine Herstellung als für die Erlangung der Ursprungseigenschaft ausreichende Be- oder Verarbeitung gilt. Er kann als Vomhundertsatz des Ab-Werk-Preises des Erzeugnisses oder als Vomhundertteil des Nettogewichts dieser verwendeten Vormaterialien aus einer bezeichneten Gruppe von Kapiteln, einem bezeichneten Kapitel, einer bezeichneten Position oder einer bezeichneten Unterposition ausgedrückt werden;
+- l) «Erzeugnis» ist die hergestellte Ware, auch wenn sie zur späteren Verwendung in einem anderen Herstellungsvorgang bestimmt ist;
+- m) «Gebiet» umfasst das Landgebiet, die Binnengewässer und das Küstenmeer einer Vertragspartei;
+- n) «Wertzuwachs» ist der Ab-Werk-Preis des Erzeugnisses abzüglich des Zollwerts aller verwendeten Vormaterialien, die die Ursprungseigenschaft der anderen Vertragsparteien, mit denen die Kumulierung zulässig ist, besitzen, oder, wenn der Zollwert nicht bekannt ist und nicht festgestellt werden kann, der erste feststellbare Preis, der in der ausführenden Vertragspartei für die Vormaterialien gezahlt wird;
+- o) «Wert der Vormaterialien» ist der Zollwert der verwendeten Vormaterialien ohne Ursprungseigenschaft zum Zeitpunkt der Einfuhr oder, wenn der Zollwert nicht bekannt ist oder nicht festgestellt werden kann, der erste feststellbare Preis, der in der ausführenden Vertragspartei für die Vormaterialien gezahlt wird. Muss der Wert der verwendeten Vormaterialien mit Ursprungseigenschaft bestimmt werden, so gilt dieser Buchstabe entsprechend.
 
-## Titel II Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder «Ursprungserzeugnisse»
+# Titel II: Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder «Ursprungserzeugnisse»
 
 ###### Art. 2 Allgemeine Vorschriften
 
-<sup>1.</sup>
-
 Für die Zwecke der Durchführung des jeweiligen Abkommens gelten die folgenden Erzeugnisse als Ursprungserzeugnisse einer Vertragspartei, wenn sie in eine andere Vertragspartei ausgeführt werden:
 
-- a) Erzeugnisse, die im Sinne des Artikels 4 in der Vertragspartei vollständig gewonnen oder hergestellt worden sind;
-- b) Erzeugnisse, die in der Vertragspartei unter Verwendung von Vormaterialien gewonnen oder hergestellt worden sind, die dort nicht vollständig gewonnen oder hergestellt worden sind, vorausgesetzt, dass diese Vormaterialien in der Vertragspartei im Sinne des Artikels 5 in ausreichendem Masse be- oder verarbeitet worden sind;
-- c) Erzeugnisse mit Ursprung im Europäischen Wirtschaftsraum (EWR) im Sinne des Protokolls Nr. 4 zum Abkommen über den Europäischen Wirtschaftsraum[^3]. Solche Erzeugnisse gelten als Erzeugnisse mit Ursprung in der Europäischen Union, in Island, Liechtenstein[^4] oder Norwegen (den «EWR-Staaten»), wenn sie aus der Europäischen Union, Island, Liechtenstein oder Norwegen in eine Vertragspartei, die nicht dem EWR angehört, ausgeführt werden.
+- a) Erzeugnisse, die im Sinne des Artikels 3 in der Vertragspartei vollständig gewonnen oder hergestellt worden sind;
+- b) Erzeugnisse, die in der Vertragspartei unter Verwendung von Vormaterialien hergestellt worden sind, die dort nicht vollständig gewonnen oder hergestellt worden sind, vorausgesetzt, dass diese Vormaterialien in der Vertragspartei im Sinne des Artikels 4 in ausreichendem Masse be- oder verarbeitet worden sind.
 
-<sup>2.</sup> Absatz 1 Buchstabe c gilt nur, wenn zwischen der einführenden Vertragspartei und den EWR‑Staaten Freihandelsabkommen anwendbar sind.
-
-###### Art. 3 Ursprungskumulierung
-
-<sup>1.</sup> Unbeschadet des Artikels 2 Absatz 1 gelten als Ursprungserzeugnisse der ausführenden Vertragspartei Erzeugnisse, die in eine andere Vertragspartei ausgeführt werden und dort unter Verwendung von Vormaterialien mit Ursprung in der Schweiz (einschliesslich Liechtensteins)[^5], Island, Norwegen, der Türkei oder in der Europäischen Union gewonnen oder hergestellt worden sind, sofern die in der ausführenden Vertragspartei vorgenommene Be- oder Verarbeitung über die in Artikel 6 genannte Behandlung hinausgeht. Diese Vormaterialien brauchen nicht in ausreichendem Masse be- oder verarbeitet worden zu sein.
-
-<sup>2.</sup> Unbeschadet des Artikels 2 Absatz 1 gelten als Ursprungserzeugnisse der ausführenden Vertragspartei Erzeugnisse, die in eine andere Vertragspartei ausgeführt werden und dort unter Verwendung von Vormaterialien mit Ursprung auf den Färöer-Inseln, in einem der Teilnehmer des Barcelona-Prozesses ausgenommen die Türkei und allen anderen als den in Absatz 1 dieses Artikels genannten Vertragsparteien gewonnen oder hergestellt worden sind, sofern die in der ausführenden Vertragspartei vorgenommene Be- oder Verarbeitung über die in Artikel 6 genannte Behandlung hinausgeht. Diese Vormaterialien brauchen nicht in ausreichendem Masse be- oder verarbeitet worden zu sein.
-
-<sup>3.</sup> Geht die in der ausführenden Vertragspartei vorgenommene Be- oder Verarbeitung nicht über die in Artikel 6 genannte Behandlung hinaus, so gilt das hergestellte Erzeugnis nur dann als Ursprungserzeugnis der ausführenden Vertragspartei, wenn der dort erzielte Wertzuwachs den Wert der verwendeten Vormaterialien mit Ursprung in einer der in den Absätzen 1 und 2 genannten anderen Vertragsparteien übersteigt. Anderenfalls gilt das hergestellte Erzeugnis als Ursprungserzeugnis der Vertragspartei, auf die der höchste Wert der bei der Herstellung in der ausführenden Vertragspartei verwendeten Vormaterialien entfällt.
-
-<sup>4.</sup> Ursprungserzeugnisse der in den Absätzen 1 und 2 genannten Vertragsparteien, die in der ausführenden Vertragspartei keiner Be- oder Verarbeitung unterzogen worden sind, behalten ihre Ursprungseigenschaft, wenn sie in eine der anderen Vertragsparteien ausgeführt werden.
-
-<sup>5.</sup>
-
-Die Kumulierung nach diesem Artikel ist nur unter der Voraussetzung zulässig, dass:
-
-- a) zwischen den am Erwerb der Ursprungseigenschaft beteiligten Vertragsparteien und der Bestimmungsvertragspartei ein Präferenzhandelsabkommen im Einklang mit Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens[^6] anwendbar ist,
-- b) die Vormaterialien und Erzeugnisse die Ursprungseigenschaft aufgrund von Ursprungsregeln erworben haben, die mit den Regeln dieses Übereinkommens identisch sind, und
-- c) Bekanntmachungen über die Erfüllung der Voraussetzungen, die für die Anwendung der Kumulierung erforderlich sind, im *Amtsblatt der Europä**i**schen Union* (Reihe C) und im Gebiet der Vertragsparteien, mit denen die jeweiligen Abkommen geschlossen wurden, nach deren eigenen Verfahren veröffentlicht worden sind.
-
-Die Kumulierung nach diesem Artikel ist ab dem Tag zulässig, der in der Bekanntmachung im Amtsblatt der Europäischen Union (Reihe C) angegeben ist.
-
-Die Vertragsparteien teilen den anderen Vertragsparteien, mit denen die jeweiligen Abkommen geschlossen wurden, über die Europäische Kommission die Einzelheiten der Abkommen mit, die mit den in den Absätzen 1 und 2 genannten anderen Vertragsparteien angewendet werden, einschliesslich des Tages ihres Inkrafttretens.
-
-###### Art. 4 Vollständig gewonnene oder hergestellte Erzeugnisse
+###### Art. 3 Vollständig gewonnene oder hergestellte Erzeugnisse
 
 <sup>1.</sup>
 
 Bei der Ausfuhr in eine andere Vertragspartei gelten als in einer Vertragspartei vollständig gewonnen oder hergestellt:
 
-- a) dort aus dem Boden oder dem Meeresgrund gewonnene mineralische Erzeugnisse;
-- b) dort geerntete pflanzliche Erzeugnisse;
+- a) dort aus dem Boden oder dem Meeresgrund gewonnene mineralische Erzeugnisse und natürliche Wässer;
+- b) dort angebaute oder geerntete Pflanzen, einschliesslich Wasserpflanzen, und pflanzliche Erzeugnisse;
 - c) dort geborene oder ausgeschlüpfte und dort aufgezogene lebende Tiere;
 - d) Erzeugnisse von dort aufgezogenen lebenden Tieren;
-- e) dort erzielte Jagdbeute und Fischfänge;
-- f) Erzeugnisse der Seefischerei und andere von eigenen Schiffen ausserhalb der Küstenmeere der ausführenden Vertragspartei aus dem Meer gewonnene Erzeugnisse;
-- g) Erzeugnisse, die an Bord eigener Fabrikschiffe ausschliesslich aus den unter Buchstabe f genannten Erzeugnissen hergestellt werden;
-- h) dort gesammelte Altwaren, die nur zur Gewinnung von Rohstoffen verwendet werden können, einschliesslich gebrauchter Reifen, die nur zur Runderneuerung oder als Abfall verwendet werden können;
-- i) bei einer dort ausgeübten Produktionstätigkeit anfallende Abfälle und Altstoffe;
-- j) aus dem Meeresboden oder Meeresuntergrund ausserhalb der eigenen Hoheitsgewässer gewonnene Erzeugnisse, sofern diese Vertragspartei zum Zweck der Nutzbarmachung Ausschliesslichkeitsrechte über diesen Teil des Meeresbodens oder Meeresuntergrund ausübt;
-- k) Waren, die dort ausschliesslich aus unter den Buchstaben a–j aufgeführten Erzeugnissen hergestellt werden.
+- e) Erzeugnisse von geschlachteten Tieren, die dort geboren und aufgezogen wurden;
+- f) dort erzielte Jagdbeute und Fischfänge;
+- g) Aquakulturerzeugnisse, sofern die Fische, Krebstiere, Weichtiere und anderen wirbellosen Wassertiere dort aus Eiern geschlüpft sind oder dort die Larven oder Jungfische aufgezogen wurden;
+- h) Erzeugnisse der Seefischerei und andere von eigenen Schiffen ausserhalb der Küstenmeere aus dem Meer gewonnene Erzeugnisse;
+- i) Erzeugnisse, die an Bord eigener Fabrikschiffe ausschliesslich aus unter Buchstabe h genannten Erzeugnissen hergestellt werden;
+- j) dort gesammelte Altwaren, die nur zur Gewinnung von Rohstoffen verwendet werden können;
+- k) bei einer dort ausgeübten Produktionstätigkeit anfallende Abfälle und Altstoffe;
+- l) aus dem Meeresboden oder Meeresuntergrund ausserhalb der eigenen Küstenmeere gewonnene Erzeugnisse, sofern die Vertragspartei zum Zwecke der Nutzbarmachung Ausschliesslichkeitsrechte über diesen Teil des Meeresbodens oder Meeresuntergrunds ausübt;
+- m) dort ausschliesslich aus in den Buchstaben a bis l aufgeführten Erzeugnissen hergestellte Waren.
 
 <sup>2.</sup>
 
-Die Begriffe «eigene Schiffe» und «eigene Fabrikschiffe» in Absatz 1 Buchstabe f bzw. g sind nur auf Schiffe und Fabrikschiffe anwendbar:
+Die Begriffe «eigene Schiffe» und «eigene Fabrikschiffe» in Absatz 1 Buchstaben h und i sind nur anwendbar auf Schiffe und Fabrikschiffe, die alle nachstehend genannten Voraussetzungen erfüllen:
 
-- a) die in der ausführenden Vertragspartei ins Schiffsregister eingetragen oder dort angemeldet sind;
-- b) die unter der Flagge der ausführenden Vertragspartei fahren;
-- c) die mindestens zur Hälfte Eigentum von Staatsangehörigen der ausführenden Vertragspartei oder einer Gesellschaft sind, die ihren Hauptsitz in der ausführenden Vertragspartei hat, bei der der oder die Geschäftsführer, der Vorsitzende des Vorstands oder Aufsichtsrats und die Mehrheit der Mitglieder dieser Organe Staatsangehörige der ausführenden Vertragspartei sind und bei der – im Fall von Personengesellschaften oder Gesellschaften mit beschränkter Haftung – ausserdem das Geschäftskapital mindestens zur Hälfte der ausführenden Vertragspartei oder öffentlich-rechtlichen Körperschaften oder Staatsangehörigen der genannten Vertragspartei gehört;
-- d) deren Kapitän und Offiziere Staatsangehörige der ausführenden Vertragspartei sind, und
-- e) deren Besatzung zu mindestens 75 Prozent aus Staatsangehörigen der ausführenden Vertragspartei besteht.
+- a) Sie sind in der ausführenden oder der einführenden Vertragspartei ins Schiffsregister eingetragen;
+- b) sie führen die Flagge der ausführenden oder der einführenden Vertragspartei;
+- c)
+  sie erfüllen eine der folgenden Bedingungen:
+  - i) Sie sind mindestens zur Hälfte Eigentum von Staatsangehörigen der ausführenden oder der einführenden Vertragspartei, oder
+  - ii)
+    sie sind Eigentum von Gesellschaften, die:
+    - – ihren Hauptsitz und ihre Hauptniederlassung in der ausführenden oder der einführenden Vertragspartei haben, und
+    - – mindestens zur Hälfte Eigentum der ausführenden oder der einführenden Vertragspartei oder öffentlicher Einrichtungen oder von Staatsangehörigen dieser Vertragsparteien sind.
 
-<sup>3.</sup> Ist die ausführende Vertragspartei die Europäische Union, so ist damit für die Zwecke von Absatz 2 Buchstaben a und b ein Mitgliedstaat der Europäischen Union gemeint.
+<sup>3.</sup> Ist die ausführende oder die einführende Vertragspartei die Europäische Union, so sind für die Zwecke von Absatz 2 die Mitgliedstaaten der Europäischen Union gemeint.
 
-###### Art. 5 In ausreichendem Masse be- oder verarbeitete Erzeugnisse
+<sup>4.</sup> Für die Zwecke von Absatz 2 gelten die EFTA-Staaten als eine einzige anwendende Vertragspartei.
 
-<sup>1.</sup> Für die Zwecke des Artikels 2 gelten Erzeugnisse, die nicht vollständig gewonnen oder hergestellt worden sind, als in ausreichendem Masse be- oder verarbeitet, wenn die Bedingungen der Liste in Anhang II erfüllt sind.
+###### Art. 4 Ausreichende Be- oder Verarbeitungen
 
-In den genannten Bedingungen sind die Be- oder Verarbeitungen festgelegt, die an den bei der Herstellung der Erzeugnisse verwendeten Vormaterialien ohne Ursprungseigenschaft vorgenommen werden müssen; sie gelten nur für solche Vormaterialien. Wird demnach ein Erzeugnis, das durch Erfüllung der in der Liste genannten Bedingungen die Ursprungseigenschaft erworben hat, bei der Herstellung eines anderen Erzeugnisses verwendet, sind die für das andere Erzeugnis geltenden Bedingungen, in dem es verwendet wird, nicht anwendbar; die gegebenenfalls bei der Herstellung des ersten Erzeugnisses verwendeten Vormaterialien ohne Ursprungseigenschaft bleiben demnach unberücksichtigt.
+<sup>1.</sup> Unbeschadet des Absatzes 3 dieses Artikels und des Artikels 6 gelten Erzeugnisse, die in einer Vertragspartei nicht vollständig gewonnen oder hergestellt worden sind, als in ausreichendem Masse be- oder verarbeitet, wenn die Anforderungen der Liste in Anhang II für die betreffenden Waren erfüllt sind.
 
-<sup>2.</sup>
+<sup>2.</sup> Wird ein Erzeugnis, das die Ursprungseigenschaft in einer Vertragspartei gemäss Absatz 1 erworben hat, bei der Herstellung eines anderen Erzeugnisses als Vormaterial verwendet, so werden bei seiner Herstellung gegebenenfalls verwendete Vormaterialien ohne Ursprungseigenschaft nicht berücksichtigt.
 
-Vormaterialien ohne Ursprungseigenschaft, die nach den in der Liste in Anhang II genannten Bedingungen nicht bei der Herstellung eines Erzeugnisses verwendet werden sollten, können ungeachtet des Absatzes 1 dennoch verwendet werden, wenn:
+<sup>3.</sup> Bei jedem Erzeugnis wird geprüft, ob die Anforderungen von Absatz 1 erfüllt sind.
 
-- a) ihr Gesamtwert 10 Prozent des Ab-Werk-Preises des Erzeugnisses nicht überschreitet;
-- b) die in der Liste aufgeführten Vomhundertsätze für den höchsten zulässigen Wert von Vormaterialien ohne Ursprungseigenschaft durch die Anwendung dieses Absatzes nicht überschritten werden.
+Setzt jedoch die betreffende Regel die Einhaltung eines Höchstanteils an Vormaterialien ohne Ursprungseigenschaft voraus, so können die Zollbehörden der Vertragsparteien den Ausführern die Bewilligung erteilen, den Ab-Werk-Preis des Erzeugnisses und den Wert der Vormaterialien ohne Ursprungseigenschaft gemäss Absatz 4 ausgehend von Durchschnittswerten zu berechnen, um die Kosten- und Wechselkursschwankungen zu berücksichtigen.
 
-Dieser Absatz gilt nicht für Erzeugnisse der Kapitel 50–63 des Harmonisierten Systems.
+<sup>4.</sup> In dem in Absatz 3 Unterabsatz 2 genannten Fall werden ein durchschnittlicher Ab-Werk-Preis des Erzeugnisses und ein Durchschnittswert der verwendeten Vormaterialien ohne Ursprungseigenschaft jeweils ausgehend von der Summe der Ab-Werk-Preise für sämtliche Verkäufe dieser Erzeugnisse und der Summe des Wertes aller bei der Herstellung dieser Erzeugnisse verwendeten Vormaterialien ohne Ursprungseigenschaft errechnet, wobei vom vorherigen Rechnungsjahr entsprechend der Festlegung durch die ausführende Vertragspartei ausgegangen wird, bzw. – wenn keine Zahlen für das gesamte Rechnungsjahr vorliegen – von einem kürzeren Zeitraum, der jedoch mindestens drei Monate betragen sollte.
 
-<sup>3.</sup> Die Absätze 1 und 2 gelten vorbehaltlich des Artikels 6.
+<sup>5.</sup> Ausführer, die sich für die Berechnung von Durchschnittswerten entschieden haben, wenden diese Methode in dem Jahr, das auf das Bezugsjahr bzw. gegebenenfalls auf den kürzeren Bezugszeitraum folgt, durchgehend an. Sie können die Anwendung dieser Methode beenden, wenn in einem bestimmten Rechnungsjahr oder einem kürzeren Zeitraum von mindestens drei Monaten die Kosten- oder Wechselkursschwankungen, die die Anwendung der Methode gerechtfertigt haben, nicht mehr festgestellt werden.
+
+<sup>6.</sup> Zum Zwecke der Einhaltung des Höchstanteils an Vormaterialien ohne Ursprungseigenschaft gelten die in Absatz 4 genannten Durchschnittswerte als Ab-Werk-Preis bzw. als Wert der Vormaterialien ohne Ursprungseigenschaft.
+
+###### Art. 5 Toleranzregel
+
+<sup>1.</sup>
+
+Abweichend von Artikel 4 und vorbehaltlich der Absätze 2 und 3 des vorliegenden Artikels können Vormaterialien ohne Ursprungseigenschaft, die aufgrund der Auflagen gemäss der Liste in Anhang II bei der Herstellung eines bestimmten Erzeugnisses nicht verwendet werden dürfen, trotzdem verwendet werden, sofern:
+
+- a) ihr festgestelltes Nettogewicht 15 v. H. des Nettogewichts des Erzeugnisses bei Erzeugnissen der Kapitel 2 und 4 bis 24, ausgenommen verarbeitete Fischereierzeugnisse des Kapitels 16, nicht überschreitet bzw.
+- b) ihr festgestellter Gesamtwert 15 v. H. des Ab-Werk-Preises des Erzeugnisses bei nicht unter Buchstabe a fallenden Erzeugnissen nicht überschreitet.
+
+Dieser Absatz gilt nicht für Erzeugnisse der Kapitel 50 bis 63 des Harmonisierten Systems, für die die Toleranzen in den Bemerkungen 6 und 7 in Anhang I gelten.
+
+<sup>2.</sup> Nach Absatz 1 ist es nicht zulässig, die Höchstanteile an Vormaterialien ohne Ursprungseigenschaft gemäss den in der Liste in Anhang II niedergelegten Regeln zu überschreiten.
+
+<sup>3.</sup> Die Absätze 1 und 2 dieses Artikels gelten nicht für Erzeugnisse, die in einer Vertragspartei im Sinne von Artikel 3 vollständig gewonnen oder hergestellt worden sind. Unbeschadet des Artikels 6 und des Artikels 9 Absatz 1 gilt die in den Absätzen 1 und 2 des vorliegenden Artikels festgelegte Toleranz dennoch für Erzeugnisse, bei denen gemäss der Regel in der Liste in Anhang II die bei der Herstellung des Erzeugnisses verwendeten Vormaterialien vollständig gewonnen oder hergestellt sind.
 
 ###### Art. 6 Nicht ausreichende Be- oder Verarbeitungen
 
 <sup>1.</sup>
 
-Unbeschadet des Absatzes 2 gelten folgende Be- oder Verarbeitungen ohne Rücksicht darauf, ob die Voraussetzungen des Artikels 5 erfüllt sind, als nicht ausreichend, um die Ursprungseigenschaft zu verleihen:
+Unbeschadet des Absatzes 2 gelten folgende Be- oder Verarbeitungen unabhängig davon, ob die Bedingungen des Artikels 4 erfüllt sind, als nicht ausreichend, um die Ursprungseigenschaft zu verleihen:
 
-- a) Behandlungen, die dazu bestimmt sind, die Erzeugnisse während des Transports oder der Lagerung in einem guten Zustand zu erhalten;
+- a) Behandlungen, die dazu bestimmt sind, die Erzeugnisse während des Transports und der Lagerung in gutem Zustand zu erhalten;
 - b) Teilen oder Zusammenstellen von Packstücken;
-- c) Waschen, Reinigen, Entfernen von Staub, Oxid, Öl, Farbe oder anderen Beschichtungen;
+- c) Waschen, Reinigen; Entfernen von Staub, Oxid, Öl, Farbe oder anderen Beschichtungen;
 - d) Bügeln von Textilien;
 - e) einfaches Anstreichen oder Polieren;
-- f) Schälen, teilweises oder vollständiges Bleichen, Polieren oder Glasieren von Getreide und Reis;
-- g) Behandlungen zum Färben von Zucker oder zum Formen von Würfelzucker;
+- f) Schälen und teilweises oder vollständiges Mahlen von Reis; Polieren und Glasieren von Getreide und Reis;
+- g) Färben oder Aromatisieren von Zucker oder Formen von Würfelzucker; teilweises oder vollständiges Mahlen von Kristallzucker;
 - h) Enthülsen, Entsteinen oder Schälen von Früchten, Nüssen und Gemüse;
 - i) Schärfen, einfaches Schleifen oder einfaches Zerteilen;
-- j) Sieben, Aussondern, Sortieren, Einordnen, Einstufen, Abgleichen (einschliesslich des Zusammenstellens von Sortimenten);
-- k) einfaches Abfüllen in Flaschen, Dosen, Fläschchen, Säcke, Kästen, Schachteln, Befestigen auf Karten oder Brettchen sowie alle anderen einfachen Verpackungsvorgänge;
-- l) Anbringen oder Aufdrucken von Marken, Etiketten, Logos oder anderen gleichartigen Unterscheidungszeichen auf den Erzeugnissen selbst oder auf ihren Verpackungen;
+- j) Sieben, Aussondern, Einordnen, Sortieren (einschliesslich des Zusammenstellens von Sortimenten);
+- k) einfaches Abfüllen in Flaschen, Dosen, Fläschchen, Säcke, Etuis, Schachteln, Befestigen auf Karten oder Brettchen sowie alle anderen einfachen Verpackungsvorgänge;
+- l) Anbringen oder Aufdrucken von Marken, Etiketten, Logos oder anderen gleichartigen Unterscheidungszeichen auf den Erzeugnissen selbst oder auf ihren Umschliessungen;
 - m) einfaches Mischen von Erzeugnissen, auch verschiedener Arten;
 - n) Mischen von Zucker mit anderen Vormaterialien;
-- o) einfaches Zusammenfügen von Teilen eines Erzeugnisses zu einem vollständigen Erzeugnis oder Zerlegen von Erzeugnissen in Einzelteile;
-- p) Zusammentreffen von zwei oder mehr der unter den Buchstaben a–n genannten Behandlungen;
-- q) Schlachten von Tieren.
+- o) einfaches Hinzufügen von Wasser oder Verdünnen, Trocknen oder Denaturierung von Erzeugnissen;
+- p) einfaches Zusammenfügen[^7] von Teilen eines Erzeugnisses zu einem vollständigen Erzeugnis oder Zerlegen von Erzeugnissen in Einzelteile;
+- q) Schlachten von Tieren;
+- r) Zusammentreffen von zwei oder mehr der unter den Buchstaben a bis q genannten Behandlungen.
 
-<sup>2.</sup> Bei der Beurteilung, ob die an einem Erzeugnis vorgenommenen Be- oder Verarbeitungen als nicht ausreichend im Sinne des Absatzes 1 gelten, sind alle in der ausführenden Vertragspartei an diesem Erzeugnis vorgenommenen Be- oder Verarbeitungen in Betracht zu ziehen.
+<sup>2.</sup> Bei der Beurteilung, ob die an einem Erzeugnis vorgenommenen Be- oder Verarbeitungen als nicht ausreichend im Sinne des Absatzes 1 gelten, sind alle in der ausführenden Vertragspartei an einem bestimmten Erzeugnis vorgenommenen Behandlungen zu berücksichtigen.
 
-###### Art. 7 Massgebende Einheit
+###### Art. 7 Ursprungskumulierung
 
-<sup>1.</sup> Massgebende Einheit für die Anwendung der Bestimmungen dieses Übereinkommens ist das einzelne Erzeugnis, das für die Einreihung in die Nomenklatur des Harmonisierten Systems als massgebende Einheit zugrunde gelegt wird.
+<sup>1.</sup> Unbeschadet des Artikels 2 gelten bei der Ausfuhr in eine andere Vertragspartei solche Erzeugnisse als Ursprungserzeugnisse der ausführenden Vertragspartei, die dort unter Verwendung von Vormaterialien mit Ursprung in einer anderen Vertragspartei hergestellt worden sind, sofern die in der ausführenden Vertragspartei vorgenommene Be- oder Verarbeitung über die in Artikel 6 genannte Behandlung hinausgeht. Diese Vormaterialien brauchen nicht in ausreichendem Masse be- oder verarbeitet worden zu sein.
+
+<sup>2.</sup> Geht eine in der ausführenden Vertragspartei vorgenommene Be- oder Verarbeitung nicht über die in Artikel 6 genannten Behandlungen hinaus, so gilt das unter Verwendung von Vormaterialien mit Ursprung in einer anderen Vertragspartei hergestellte Erzeugnis nur dann als Ursprungserzeugnis der ausführenden Vertragspartei, wenn der dort erzielte Wertzuwachs den Wert der verwendeten Vormaterialien mit Ursprung in mehr als einer anderen Vertragspartei übersteigt. Anderenfalls gilt das hergestellte Erzeugnis als Ursprungserzeugnis der Vertragspartei, auf die der höchste Wert der bei der Herstellung in der ausführenden Vertragspartei verwendeten Vormaterialien entfällt.
+
+<sup>3.</sup> Unbeschadet des Artikels 2 und unter Ausschluss der in die Kapitel 50 bis 63 des Harmonisierten Systems fallenden Erzeugnisse gelten in einer Vertragspartei – ausgenommen die ausführende Vertragspartei – vorgenommene Be- oder Verarbeitungen als in der ausführenden Vertragspartei vorgenommen, wenn die hergestellten Erzeugnisse anschliessend einer Be- oder Verarbeitung in dieser ausführenden Vertragspartei unterzogen werden.
+
+<sup>4.</sup> Unbeschadet des Artikels 2 gelten bei Erzeugnissen der Kapitel 50 bis 63 des Harmonisierten Systems – und nur für die Zwecke des bilateralen Handels zwischen zwei Vertragsparteien – in der einführenden Vertragspartei vorgenommene Be- oder Verarbeitungen als in der ausführenden Vertragspartei vorgenommen, wenn die Erzeugnisse anschliessend einer Be- oder Verarbeitung in dieser ausführenden Vertragspartei unterzogen werden.
+
+Für die Zwecke dieses Absatzes gelten die Teilnehmer des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union und die Republik Moldau als eine Vertragspartei.
+
+<sup>5.</sup> Die Vertragsparteien können von der Möglichkeit einer einseitigen Ausdehnung der Anwendung von Absatz 3 dieses Artikels auf die Einfuhr von Erzeugnissen der Kapitel 50 bis 63 Gebrauch machen. Die Vertragspartei, die sich für eine Ausdehnung der Anwendung von Absatz 3 dieses Artikels entscheidet, macht dem Gemischten Ausschuss von dieser Entscheidung ebenso wie über alle entsprechenden Änderungen Mitteilung. Anhang VIII enthält eine Liste der Vertragsparteien, die die Anwendung von Absatz 3 dieses Artikels über die Einfuhr von Erzeugnissen gemäss Kapitel 50 bis 63 des Harmonisierten Systems ausgedehnt haben. Die Liste der Vertragsparteien wird umgehend aktualisiert, sobald eine Vertragspartei die Ausdehnung nicht mehr anwendet. Jede Vertragspartei veröffentlicht nach ihren jeweiligen internen Verfahren eine Bekanntmachung mit der Liste der in Anhang VIII aufgeführten Vertragsparteien.
+
+<sup>6.</sup> Für die Zwecke der Kumulierung gemäss den Absätzen 3 bis 5 des vorliegenden Artikels gelten die Ursprungserzeugnisse nur dann als Erzeugnisse mit Ursprung in der ausführenden Vertragspartei, wenn die dort vorgenommene Be- oder Verarbeitung über die in Artikel 6 genannte Behandlung hinausgeht.
+
+<sup>7.</sup> Ursprungserzeugnisse einer der in Absatz 1 genannten Vertragsparteien, die in der ausführenden Vertragspartei keiner Be- oder Verarbeitung unterzogen worden sind, behalten ihre Ursprungseigenschaft, wenn sie in eine der anderen Vertragsparteien ausgeführt werden.
+
+###### Art. 8 Ursprungskumulierung – Voraussetzungen für ihre Anwendung
+
+<sup>1.</sup>
+
+Die Kumulierung gemäss Artikel 7 ist nur unter der Voraussetzung zulässig, dass:
+
+- a) zwischen den am Erwerb der Ursprungseigenschaft beteiligten Vertragsparteien und der Bestimmungsvertragspartei ein Präferenzhandelsabkommen nach Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens 1994 (GATT)[^8] Anwendung findet; und
+- b) die Waren die Ursprungseigenschaft aufgrund von Ursprungsregeln erworben haben, die mit den Regeln dieses Übereinkommens identisch sind.
+
+1*a*. Die Kumulierung gemäss Artikel 7 kann auf Waren der Kapitel 1, 3, 16 (für verarbeitete Fischereierzeugnisse) und 25 bis 97 des Harmonisierten Systems angewandt werden, die aufgrund der Anwendung der Ursprungsregeln nach Artikel 42 Absatz 1 und der einschlägigen Bestimmungen von Anlage II sowie aufgrund der Anwendung der Ursprungsregeln der dem Übereinkommen vorausgehenden Protokolle über die Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder «Ursprungserzeugnisse» und über die Methoden der Zusammenarbeit der Verwaltungen die Ursprungseigenschaft erworben haben, vorausgesetzt, dass Vormaterialien und Erzeugnisse ihren Ursprung in den Vertragsparteien haben, für die die Kumulierung gemäss der «Mitteilung der Kommission über die Anwendung des Regionalen Übereinkommens über Pan-Europa-Mittelmeer-Präferenzursprungsregeln bzw. der Ursprungsprotokolle zur diagonalen Kumulierung zwischen den Vertragsparteien dieses Übereinkommens» in der zuletzt im *Amtsblatt der Europäischen Union* veröffentlichten Fassung möglich ist.
+
+Dieser Absatz gilt für den in Artikel 31 Absatz 1 genannten Zeitraum für Waren, die Gegenstand der in Artikel 42 Absätze 4 und 5 genannten Ursprungsnachweise sind.
+
+<sup>2.</sup> Bekanntmachungen über die Erfüllung der Voraussetzungen für die Anwendung der Kumulierung werden im Amtsblatt der Europäischen Union (Reihe C) und im Gebiet der Vertragsparteien, mit denen die jeweiligen Abkommen geschlossen wurden, nach deren eigenen Verfahren veröffentlicht.
+
+Die in Artikel 7 vorgesehene Kumulierung gilt ab dem in diesen Veröffentlichungen angegebenen Datum.
+
+Die Vertragsparteien teilen den anderen Vertragsparteien, mit denen die jeweiligen Abkommen geschlossen wurden, über die Europäische Kommission die Einzelheiten der Abkommen mit den anderen Vertragsparteien mit, einschliesslich des Tages ihres Inkrafttretens.
+
+<sup>3.</sup> Wenn Erzeugnisse die Ursprungseigenschaft in der ausführenden Vertragspartei in Anwendung der Ursprungskumulierung gemäss Artikel 7 erworben haben, sollte der Ursprungsnachweis folgenden Vermerk in Englisch enthalten: «CUMULATION APPLIED WITH (name of the country/countries in English)».
+
+Wird die Warenverkehrsbescheinigung EUR.1 als Ursprungsnachweis verwendet, so ist diese Angabe in Feld 7 zu machen.
+
+<sup>4.</sup> Die Vertragsparteien können bei in ihr Gebiet eingeführten Erzeugnissen, die die Ursprungseigenschaft in der ausführenden Vertragspartei in Anwendung der Ursprungskumulierung gemäss Artikel 7 erworben haben, entscheiden, von der Verpflichtung zur Aufnahme der in Absatz 3 dieses Artikels genannten Erklärung in den Ursprungsnachweis abzusehen.
+
+Die Vertragsparteien machen dem Gemischten Ausschuss Mitteilung von ihrer Entscheidung, von dieser Möglichkeit Gebrauch zu machen. Bekanntmachungen über die aktualisierte Liste der Vertragsparteien, die von dieser Möglichkeit Gebrauch gemacht haben, werden von den Vertragsparteien nach ihren eigenen Verfahren veröffentlicht.
+
+###### Art. 9 Massgebende Einheit
+
+<sup>1.</sup> Massgebende Einheit für die Anwendung dieses Übereinkommens ist die für die Einreihung in die Position des Harmonisierten Systems zugrunde zu legende Einheit jedes Erzeugnisses.
 
 Daraus ergibt sich, dass:
 
-- a) ein Erzeugnis, das aus einer Gruppe oder Zusammenstellung von Waren besteht und nach dem Harmonisierten System in eine einzige Position eingereiht wird, als Ganzes die massgebende Einheit darstellt;
-- b) bei einer Sendung, die aus mehreren gleichen Erzeugnissen, die in dieselbe Position des Harmonisierten Systems eingereiht werden, besteht, jedes Erzeugnis bei der Anwendung der Bestimmungen dieses Übereinkommens für sich betrachtet werden muss.
+- a) ein Erzeugnis, das aus einer Gruppe oder Zusammenstellung von Erzeugnissen besteht und nach dem Harmonisierten System in eine einzige Position eingereiht wird, als Ganzes die massgebende Einheit darstellt;
+- b) bei einer Sendung, die aus mehreren gleichen Erzeugnissen, die in dieselbe Position eingereiht werden, besteht, jedes Erzeugnis bei der Anwendung dieses Übereinkommens für sich betrachtet werden muss.
 
-<sup>2.</sup> Werden Verpackungen nach der Allgemeinen Vorschrift 5 des Harmonisierten Systems gemeinsam mit dem darin enthaltenen Erzeugnis eingereiht, so werden sie auch für die Bestimmung des Ursprungs gemeinsam mit dem Erzeugnis behandelt.
+<sup>2.</sup> Werden Verpackungen nach der Allgemeinen Vorschrift 5 zum Harmonisierten System wie das darin enthaltene Erzeugnis eingereiht, so werden sie auch für die Bestimmung des Ursprungs wie das Erzeugnis behandelt.
 
-###### Art. 8 Zubehör, Ersatzteile und Werkzeuge
+<sup>3.</sup> Zubehör, Ersatzteile und Werkzeuge, die mit Geräten, Maschinen, Apparaten oder Fahrzeugen versandt werden, werden mit diesen zusammen als Einheit angesehen, wenn sie als Bestandteil der Normalausrüstung in deren Ab-Werk-Preis enthalten sind.
 
-Zubehör, Ersatzteile und Werkzeuge, die mit Geräten, Maschinen, Apparaten oder Fahrzeugen versandt werden, werden mit diesen zusammen als Einheit angesehen, wenn sie Bestandteil der Normalausrüstung und in deren Preis enthalten sind oder nicht gesondert in Rechnung gestellt werden.
+###### Art. 10 Warenzusammenstellungen
 
-###### Art. 9 Warenzusammenstellungen
+Warenzusammenstellungen im Sinne der Allgemeinen Vorschrift 3 zum Harmonisierten System gelten als Ursprungserzeugnisse, wenn alle Bestandteile Ursprungserzeugnisse sind.
 
-Warenzusammenstellungen im Sinne der Allgemeinen Vorschrift 3 des Harmonisierten Systems gelten als Ursprungserzeugnisse, wenn alle Bestandteile Ursprungserzeugnisse sind. Jedoch gilt eine Warenzusammenstellung, die aus Bestandteilen mit Ursprungseigenschaft und Bestandteilen ohne Ursprungseigenschaft besteht, in ihrer Gesamtheit als Ursprungserzeugnis, sofern der Wert der Bestandteile ohne Ursprungseigenschaft 15 Prozent des Ab-Werk-Preises der Warenzusammenstellung nicht überschreitet.
+Jedoch gilt eine Warenzusammenstellung, die aus Bestandteilen mit Ursprungseigenschaft und Bestandteilen ohne Ursprungseigenschaft besteht, in ihrer Gesamtheit als Ursprungserzeugnis, sofern der Wert der Bestandteile ohne Ursprungseigenschaft 15 v. H. des Ab-Werk-Preises der Warenzusammenstellung nicht überschreitet.
 
-###### Art. 10 Neutrale Elemente
+###### Art. 11 Neutrale Elemente
 
-Bei der Feststellung, ob ein Erzeugnis ein Ursprungserzeugnis ist, braucht der Ursprung folgender gegebenenfalls bei seiner Herstellung verwendeter Erzeugnisse nicht berücksichtigt zu werden:
+Bei der Feststellung, ob ein Erzeugnis ein Ursprungserzeugnis ist, wird der Ursprung folgender gegebenenfalls bei seiner Herstellung verwendeter Erzeugnisse nicht berücksichtigt:
 
 - a) Energie und Brennstoffe;
 - b) Anlagen und Ausrüstung;
 - c) Maschinen und Werkzeuge;
-- d) Waren, die weder in die endgültige Zusammensetzung des Erzeugnisses eingehen noch darin eingehen sollen.
+- d) Erzeugnisse, die nicht in die endgültige Zusammensetzung des Erzeugnisses eingehen oder nicht eingehen sollen.
 
-## Titel III Territoriale Voraussetzungen
+###### Art. 12 Buchmässige Trennung
 
-###### Art. 11 Territorialitätsprinzip
+<sup>1.</sup> Werden bei der Be- oder Verarbeitung eines Erzeugnisses austauschbare Vormaterialien mit oder ohne Ursprungseigenschaft verwendet, so können die Wirtschaftsbeteiligten die Verwaltung der Vormaterialien mithilfe der Methode der buchmässigen Trennung ohne getrennte Lagerung sicherstellen.
 
-<sup>1.</sup> Vorbehaltlich des Artikels 2 Absatz 1 Buchstabe c, des Artikels 3 und des Absatzes 3 dieses Artikels müssen die in Titel II genannten Bedingungen für den Erwerb der Ursprungseigenschaft ohne Unterbrechung in der ausführenden Vertragspartei erfüllt werden.
+<sup>2.</sup> Die Wirtschaftsbeteiligten können die Verwaltung von austauschbaren Vormaterialien mit oder ohne Ursprungseigenschaft der Position 1701 mithilfe der Methode der buchmässigen Trennung ohne getrennte Lagerung sicherstellen.
+
+<sup>3.</sup> Die Vertragsparteien können vorschreiben, dass die Anwendung der buchmässigen Trennung der vorherigen Bewilligung durch die Zollbehörden bedarf. Die Zollbehörden können die Bewilligung von allen ihnen zweckdienlich erscheinenden Voraussetzungen abhängig machen, und sie überwachen die Verwendung der Bewilligung. Die Zollbehörden können diese Bewilligung widerrufen, wenn der Begünstigte von der Bewilligung in unzulässiger Weise Gebrauch macht oder die übrigen Voraussetzungen dieser Anlage nicht erfüllt.
+
+Bei der Anwendung der buchmässigen Trennung wird sichergestellt, dass zu keinem Zeitpunkt mehr Erzeugnisse als «mit Ursprung in der ausführenden Vertragspartei» gelten können, als dies bei Anwendung einer Methode der räumlichen Trennung der Lagerbestände der Fall gewesen wäre.
+
+Die Methode ist anzuwenden und ihre Anwendung ist nach den in der ausführenden Vertragspartei allgemein anerkannten Buchführungsgrundsätzen aufzuzeichnen.
+
+<sup>4.</sup> Der Begünstigte der Methode nach den Absätzen 1 und 2 fertigt für die Menge der Erzeugnisse, die als Ursprungserzeugnisse der ausführenden Vertragspartei angesehen werden können, Ursprungsnachweise aus bzw. beantragt diese. Auf Verlangen der Zollbehörden hat der Begünstigte eine Erklärung über die Verwaltung dieser Mengen vorzulegen.
+
+# Titel III: Territoriale Auflagen
+
+###### Art. 13 Territorialitätsprinzip
+
+<sup>1.</sup> Die in Titel II genannten Bedingungen müssen ohne Unterbrechung in der betreffenden Vertragspartei erfüllt werden.
 
 <sup>2.</sup>
 
-Ursprungswaren, die aus einer Vertragspartei in ein anderes Land ausgeführt und anschliessend wieder eingeführt werden, gelten, ausser nach den in Artikel 3 vorgesehenen Bestimmungen, als Erzeugnisse ohne Ursprungseigenschaft, es sei denn, den Zollbehörden kann glaubhaft dargelegt werden, dass:
+Ursprungserzeugnisse, die aus einer Vertragspartei in ein anderes Land ausgeführt und anschliessend wieder eingeführt werden, gelten bei ihrer Wiedereinfuhr als Erzeugnisse ohne Ursprungseigenschaft, es sei denn, den zuständigen Behörden wird glaubhaft dargelegt, dass:
 
-- a) die wieder eingeführten Waren dieselben wie die ausgeführten Waren sind; und
-- b) diese Waren während ihres Verbleibs in dem betreffenden Land oder während des Transports keine Behandlung erfahren haben, die über das zur Erhaltung eines guten Zustands erforderliche Mass hinausgeht.
+- a) die wieder eingeführten Erzeugnisse dieselben wie die ausgeführten sind; und
+- b) sie während ihres Verbleibs in dem betreffenden Land oder während der Ausfuhr keine Behandlung erfahren haben, die über das zur Erhaltung ihres Zustands erforderliche Mass hinausgeht.
 
 <sup>3.</sup>
 
-Der Erwerb der Ursprungseigenschaft nach den in Titel II niedergelegten Bedingungen wird durch eine Be- oder Verarbeitung, die ausserhalb der ausführenden Vertragspartei an aus der letztgenannten Vertragspartei ausgeführten und anschliessend wieder eingeführten Vormaterialien vorgenommen wird, nicht berührt, sofern:
+Der Erwerb der Ursprungseigenschaft nach den in Titel II niedergelegten Bedingungen wird durch eine Be- oder Verarbeitung, die ausserhalb der ausführenden Vertragspartei an aus dieser Vertragspartei ausgeführten und anschliessend wieder eingeführten Vormaterialien vorgenommen wird, nicht berührt, sofern:
 
 - a) die genannten Vormaterialien vollständig in der ausführenden Vertragspartei gewonnen oder hergestellt oder vor ihrer Ausfuhr einer Be- oder Verarbeitung unterzogen worden sind, die über die Be- oder Verarbeitungen im Sinne des Artikels 6 hinausgeht; und
 - b)
-  den Zollbehörden glaubhaft dargelegt werden kann:
-  - i) dass die wieder eingeführten Waren durch Be- oder Verarbeitung der ausgeführten Vormaterialien gewonnen oder hergestellt worden sind, und
-  - ii) dass der bei Anwendung der Bestimmungen dieses Artikels ausserhalb der ausführenden Vertragspartei insgesamt erzielte Wertzuwachs 10 Prozent des Ab-Werk-Preises des Enderzeugnisses, für das die Ursprungseigenschaft beansprucht wird, nicht überschreitet.
+  den Zollbehörden glaubhaft dargelegt werden kann, dass:
+  - i) die wiedereingeführten Erzeugnisse durch Be- oder Verarbeitung der ausgeführten Vormaterialien hergestellt worden sind, und
+  - ii) der nach diesem Artikel ausserhalb der ausführenden Vertragspartei insgesamt erzielte Wertzuwachs 10 v. H. des Ab-Werk-Preises des Erzeugnisses, für das die Ursprungseigenschaft beansprucht wird, nicht überschreitet.
 
-<sup>4.</sup> Für die Zwecke des Absatzes 3 finden die in Titel II genannten Bedingungen für den Erwerb der Ursprungseigenschaft auf die Be- oder Verarbeitung ausserhalb der ausführenden Vertragspartei keine Anwendung. Findet jedoch nach der Liste in Anhang II für die Bestimmung der Ursprungseigenschaft des Enderzeugnisses eine Regel Anwendung, die einen höchsten zulässigen Wert für alle verwendeten Vormaterialien ohne Ursprungseigenschaft vorsieht, so dürfen der Gesamtwert der im Gebiet der ausführenden Vertragspartei verwendeten Vormaterialien ohne Ursprungseigenschaft und der nach diesem Artikel ausserhalb dieser Vertragspartei insgesamt erzielte Wertzuwachs zusammengenommen den angegebenen Vomhundertsatz nicht überschreiten.
+<sup>4.</sup> Für die Zwecke von Absatz 3 dieses Artikels finden die in Titel II genannten Bedingungen für den Erwerb der Ursprungseigenschaft auf die Be- oder Verarbeitung ausserhalb der ausführenden Vertragspartei keine Anwendung. Findet jedoch nach der Liste in Anhang II für die Bestimmung des Ursprungs des Erzeugnisses eine Regel Anwendung, die einen höchsten zulässigen Wert für alle verwendeten Vormaterialien ohne Ursprungseigenschaft vorsieht, so dürfen der Gesamtwert der im Gebiet der ausführenden Vertragspartei verwendeten Vormaterialien ohne Ursprungseigenschaft und der nach diesem Artikel ausserhalb dieser Vertragspartei insgesamt erzielte Wertzuwachs zusammengenommen den angegebenen Vomhundertsatz nicht überschreiten.
 
-<sup>5.</sup> Für die Zwecke der Anwendung der Bestimmungen der Absätze 3 und 4 bedeutet der Begriff «insgesamt erzielter Wertzuwachs» alle ausserhalb der ausführenden Vertragspartei entstandenen Kosten einschliesslich des Wertes der dort verwendeten Vormaterialien.
+<sup>5.</sup> Für die Zwecke der Anwendung der Absätze 3 und 4 dieses Artikels bezeichnet der Begriff «insgesamt erzielter Wertzuwachs» alle ausserhalb der ausführenden Vertragspartei entstandenen Kosten einschliesslich des Wertes der dort verwendeten Vormaterialien.
 
-<sup>6.</sup> Die Bestimmungen der Absätze 3 und 4 gelten nicht für Erzeugnisse, die die Bedingungen der Liste in Anhang II nicht erfüllen oder nur durch Anwendung der allgemeinen Toleranz nach Artikel 5 Absatz 2 als in ausreichendem Masse be- oder verarbeitet angesehen werden können.
+<sup>6.</sup> Die Absätze 3 und 4 des vorliegenden Artikels gelten nicht für Erzeugnisse, die die Bedingungen der Liste in Anhang II nicht erfüllen oder nur durch Anwendung der allgemeinen Toleranz nach Artikel 5 als in ausreichendem Masse be- oder verarbeitet angesehen werden können.
 
-<sup>7.</sup> Die Bestimmungen der Absätze 3 und 4 gelten nicht für Erzeugnisse der Kapitel 50–63 des Harmonisierten Systems.
+<sup>7.</sup> Die unter diesen Artikel fallende Be- oder Verarbeitung ausserhalb der ausführenden Vertragspartei wird im Rahmen der passiven Veredelung oder eines ähnlichen Verfahrens vorgenommen.
 
-<sup>8.</sup> Die unter dies Bestimmungen dieses Artikels fallende Be- oder Verarbeitung ausserhalb der ausführenden Vertragspartei wird im Rahmen der passiven Veredelung oder eines ähnlichen Verfahrens vorgenommen.
+###### Art. 14 Nichtveränderung
 
-###### Art. 12 Unmittelbare Beförderung
+<sup>1.</sup> Die Präferenzbehandlung nach dem betreffenden Abkommen gilt nur für Erzeugnisse, die die Anforderungen nach diesem Übereinkommen erfüllen und für die Einfuhr in eine Vertragspartei angemeldet wurden, sofern es sich dabei um dieselben Erzeugnisse handelt, die auch aus der ausführenden Vertragspartei ausgeführt wurden. Vor der Überführung in den freien Verkehr dürfen sie nicht verändert, in irgendeiner Weise umgewandelt oder Be- oder Verarbeitungen unterzogen worden sein, die über das zur Erhaltung ihres Zustands erforderliche Mass hinausgehen; ausgenommen davon sind das Anbringen oder Beifügen von Marken, Etiketten, Siegeln oder sonstiger Dokumentation, um die Einhaltung spezifischer inländischer Anforderungen der einführenden Vertragspartei zu gewährleisten, was unter zollamtlicher Überwachung in dem Durchfuhrdrittland bzw. den Durchfuhrdrittländern oder dem Drittland bzw. den Drittländern geschieht, in dem bzw. denen die Aufteilung vorgenommen wird.
 
-<sup>1.</sup> Die im Rahmen des jeweiligen Abkommens vorgesehene Präferenzbehandlung gilt nur für die den Voraussetzungen dieses Übereinkommens entsprechenden Erzeugnisse, die unmittelbar zwischen den Vertragsparteien oder im Durchgangsverkehr durch die Gebiete der in Artikel 3 genannten Vertragsparteien, mit denen die Kumulierung zulässig ist, befördert werden. Jedoch können Erzeugnisse, die eine einzige Sendung bilden, durch andere Gebiete befördert werden, gegebenenfalls auch mit einer Umladung oder vorübergehenden Einlagerung in diesen Gebieten, sofern sie unter der zollamtlichen Überwachung der Zollbehörden des Durchfuhr- oder Einlagerungslandes bleiben und dort nur ent- und wieder verladen werden oder eine auf die Erhaltung eines guten Zustands gerichtete Behandlung erfahren.
+<sup>2.</sup> Erzeugnisse oder Sendungen können gelagert werden, solange sie in dem Durchfuhrdrittland bzw. den Durchfuhrdrittländern unter zollamtlicher Überwachung verbleiben.
 
-Ursprungserzeugnisse können in Rohrleitungen durch andere Gebiete als die der ausführenden oder einführenden Vertragsparteien befördert werden.
+<sup>3.</sup> Unbeschadet des Titels V dieser Anlage können Sendungen aufgeteilt werden, solange sie in dem Drittland bzw. den Drittländern, in dem bzw. denen die Aufteilung erfolgt, unter zollamtlicher Überwachung verbleiben.
 
-<sup>2.</sup>
+<sup>4.</sup>
 
-Der Nachweis, dass die in Absatz 1 genannten Voraussetzungen erfüllt sind, wird dadurch erbracht, dass den Zollbehörden der einführenden Vertragspartei eines der folgenden Papiere vorgelegt wird:
+Bestehen Zweifel, kann die einführende Vertragspartei den Einführer oder seinen Vertreter auffordern, jederzeit alle zweckdienlichen Unterlagen vorzulegen, um die Erfüllung dieses Artikels nachzuweisen, was durch jede Art von Unterlage und insbesondere folgende geschehen kann:
 
-- a) ein durchgehendes Frachtpapier, mit dem die Beförderung von der ausführenden Vertragspartei durch das Durchfuhrland erfolgt ist; oder
-- b)
-  eine von den Zollbehörden des Durchfuhrlandes ausgestellte Bescheinigung mit den folgenden Angaben:
-  - i) genaue Beschreibung der Erzeugnisse,
-  - ii) Datum des Ent- und Wiederverladens der Erzeugnisse oder gegebenenfalls der Ein- und Ausschiffung unter Angabe der benutzten Schiffe oder sonstigen Beförderungsmittel, und
-  - iii) Bestätigung der Bedingungen unter denen die Erzeugnisse im Durchfuhrland verblieben sind, oder
-- c) falls diese Papiere nicht vorgelegt werden können, alle sonstigen beweiskräftigen Unterlagen.
+- a) vertraglich festgelegte Frachtpapiere wie Konnossemente;
+- b) faktische oder konkrete Nachweise anhand der Kennung oder Nummerierung von Packstücken;
+- c) eine von den Zollbehörden des Durchfuhrlands bzw. der Durchfuhrländer oder des Landes bzw. der Länder, in dem bzw. denen die Sendung aufgeteilt wurde, ausgestellte Bescheinigung über die Nichtbehandlung oder alle sonstigen Nachweise, die belegen, dass die Waren im Durchfuhrland bzw. in den Durchfuhrländern oder in dem Land bzw. den Ländern, in dem bzw. denen die Sendung aufgeteilt wurde, unter zollamtlicher Überwachung verblieben; oder
+- d) Nachweise im Zusammenhang mit den Waren selbst.
 
-###### Art. 13 Ausstellungen
+###### Art. 15 Ausstellungen
 
 <sup>1.</sup>
 
-Werden Ursprungserzeugnisse zu einer Ausstellung in ein Land versandt, bei dem es sich nicht um eines der in Artikel 3 genannten anderen Länder, mit denen die Kumulierung zulässig ist, handelt, und nach der Ausstellung zur Einfuhr in eine Vertragspartei verkauft, so erhalten sie bei der Einfuhr die Begünstigungen des jeweiligen Abkommens, sofern den Zollbehörden des Einfuhrlandes glaubhaft dargelegt wird, dass:
+Werden Ursprungserzeugnisse zu einer Ausstellung in ein Land versandt, mit dem keine Kumulierung nach Artikel 7 und 8 zulässig ist, und nach der Ausstellung zur Einfuhr in eine Vertragspartei verkauft, so erhalten sie bei der Einfuhr die Begünstigungen des jeweiligen Abkommens, sofern den Zollbehörden des Einfuhrlandes glaubhaft dargelegt wird, dass:
 
 - a) ein Ausführer diese Erzeugnisse aus einer Vertragspartei in das Ausstellungsland versandt und dort ausgestellt hat;
-- b) dieser Ausführer die Erzeugnisse einem Empfänger in einer anderen Vertragspartei verkauft oder anderweitig überlassen hat;
-- c) die Erzeugnisse während oder unmittelbar nach der Ausstellung in dem Zustand, in dem sie zur Ausstellung versandt worden waren, versandt worden sind, und
-- d) die Erzeugnisse ab dem Zeitpunkt, zu dem sie zu der Ausstellung versandt wurden, nicht zu anderen Zwecken als zur Vorführung auf der Ausstellung verwendet worden sind.
+- b) dieser Ausführer die Erzeugnisse einem Empfänger in einer anderen Vertragspartei verkauft oder überlassen hat;
+- c) die Erzeugnisse während oder unmittelbar nach der Ausstellung in dem Zustand, in dem sie zur Ausstellung versandt worden waren, versandt worden sind; und
+- d) die Erzeugnisse ab dem Zeitpunkt, zu dem sie zur Ausstellung versandt wurden, nicht zu anderen Zwecken als zur Vorführung auf der Ausstellung verwendet worden sind.
 
-<sup>2.</sup> Nach Massgabe der Bestimmungen des Titels V wird ein Ursprungsnachweis ausgestellt oder ausgefertigt und den Zollbehörden der einführenden Vertragspartei unter den üblichen Voraussetzungen vorgelegt. Darin sind Bezeichnung und Anschrift der Ausstellung anzugeben. Falls erforderlich, kann ein zusätzlicher Nachweis über die Umstände verlangt werden, unter denen die Erzeugnisse ausgestellt worden sind.
+<sup>2.</sup> Nach Massgabe des Titels V dieser Anlage wird ein Ursprungsnachweis ausgestellt oder ausgefertigt und den Zollbehörden der einführenden Vertragspartei unter den üblichen Voraussetzungen vorgelegt. Darin sind Bezeichnung und Anschrift der Ausstellung anzugeben. Falls erforderlich, kann ein zusätzlicher Nachweis über die Umstände verlangt werden, unter denen die Erzeugnisse ausgestellt worden sind.
 
 <sup>3.</sup> Absatz 1 gilt für Handels-, Industrie-, Landwirtschafts- und Handwerksmessen oder ‑ausstellungen und ähnliche öffentliche Veranstaltungen, bei denen die Erzeugnisse unter zollamtlicher Überwachung bleiben; ausgenommen sind Veranstaltungen zu privaten Zwecken für den Verkauf ausländischer Erzeugnisse in Läden oder Geschäftslokalen.
 
-## Titel IV Zollrückvergütung und Zollbefreiung
+# Titel IV: Rückvergütung oder Befreiung
 
-###### Art. 14 Verbot der Zollrückvergütung und der Zollbefreiung
+###### Art. 16 Zollrückvergütung oder Zollbefreiung
 
-<sup>1.</sup> Vormaterialien ohne Ursprungseigenschaft, die in einer Vertragspartei bei der Herstellung von Ursprungserzeugnissen verwendet worden sind, für die nach Massgabe des Titels V ein Ursprungsnachweis ausgestellt oder ausgefertigt wird, sind in der ausführenden Vertragspartei nicht Gegenstand einer wie auch immer gearteten Zollrückvergütung oder Zollbefreiung.
+<sup>1.</sup> Vormaterialien ohne Ursprungseigenschaft, die bei der Herstellung von Erzeugnissen mit Ursprung in einer Vertragspartei nach den Kapiteln 50 bis 63 des Harmonisierten Systems verwendet worden sind, für die nach Massgabe des Titels V dieser Anlage ein Ursprungsnachweis ausgestellt oder ausgefertigt wird, dürfen in der ausführenden Vertragspartei nicht Gegenstand einer wie auch immer gearteten Zollrückvergütung oder Zollbefreiung sein.
 
-<sup>2.</sup> Das Verbot nach Absatz 1 betrifft in der ausführenden Vertragspartei geltende Regelungen, nach denen Zölle oder Abgaben gleicher Wirkung auf bei der Herstellung von Ursprungserzeugnissen verwendete Vormaterialien vollständig oder teilweise erstattet, erlassen oder nicht erhoben werden, sofern die Erstattung, der Erlass oder die Nichterhebung ausdrücklich oder faktisch gewährt wird, wenn die aus den betreffenden Vormaterialien hergestellten Erzeugnisse ausgeführt werden, nicht dagegen, wenn diese Erzeugnisse zum freien Verkehr im Inland verbleiben.
+<sup>2.</sup> Das Verbot nach Absatz 1 betrifft in der ausführenden Vertragspartei geltende Regelungen, nach denen Zölle oder Abgaben gleicher Wirkung auf bei der Herstellung von Ursprungserzeugnissen verwendete Vormaterialien vollständig oder teilweise erstattet, erlassen oder nicht erhoben werden, sofern die Erstattung, der Erlass oder die Nichterhebung ausdrücklich oder faktisch gewährt wird, wenn die aus den betreffenden Vormaterialien hergestellten Erzeugnisse ausgeführt werden, nicht dagegen, wenn diese Erzeugnisse im Inland in den zollrechtlich freien Verkehr übergehen.
 
-<sup>3.</sup> Der Ausführer von Erzeugnissen mit Ursprungsnachweis hat auf Verlangen der Zollbehörden jederzeit alle zweckdienlichen Unterlagen vorzulegen, um nachzuweisen, dass er für die bei der Herstellung der betreffenden Erzeugnisse verwendeten Vormaterialien ohne Ursprungseigenschaft keine Zollrückvergütung erhalten hat und dass sämtliche auf solche Vormaterialien anwendbaren Zölle und Abgaben gleicher Wirkung tatsächlich entrichtet worden sind.
+<sup>3.</sup> Der Ausführer von Erzeugnissen mit Ursprungsnachweis hat auf Verlangen der Zollbehörden jederzeit alle zweckdienlichen Unterlagen vorzulegen, um nachzuweisen, dass für die bei der Herstellung dieser Erzeugnisse verwendeten Vormaterialien ohne Ursprungseigenschaft keine Zollrückvergütung gewährt worden ist und sämtliche für solche Vormaterialien geltenden Zölle und Abgaben gleicher Wirkung tatsächlich entrichtet worden sind.
 
-<sup>4.</sup> Die Bestimmungen der Absätze 1, 2 und 3 dieses Artikels gelten auch für Verpackungen im Sinne des Artikels 7 Absatz 2, für Zubehör, Ersatzteile und Werkzeuge im Sinne des Artikels 8 sowie für Warenzusammenstellungen im Sinne des Artikels 9, wenn es sich dabei um Erzeugnisse ohne Ursprungseigenschaft handelt.
+<sup>4.</sup> Das Verbot nach Absatz 1 gilt nicht für den Handel zwischen den Vertragsparteien mit Erzeugnissen, die die Ursprungseigenschaft durch Anwendung der Ursprungskumulierung nach Artikel 7 Absatz 4 oder 5 erworben haben.
 
-<sup>5.</sup> Die Absätze 1–4 gelten nur für Vormaterialien, die unter das jeweilige Abkommen fallen.
+<sup>5.</sup> Das Verbot nach Absatz 1 gilt nicht im bilateralen Handel zwischen der Schweiz (einschliesslich Liechtenstein), Island, Norwegen, der Türkei oder der Europäischen Union einerseits und einem Teilnehmer des Barcelona-Prozesses, ausgenommen die Türkei und Israel, andererseits, wenn die Erzeugnisse ohne Anwendung der Kumulierung mit Vormaterialien mit Ursprung in einer der anderen Vertragsparteien als Ursprungserzeugnisse der ausführenden oder einführenden Vertragspartei gelten.
 
-- 6. a) Das Verbot nach Absatz 1 dieses Artikels gilt nicht im bilateralen Handel zwischen einer der in Artikel 3 Absatz 1 genannten Vertragsparteien und einer der in Artikel 3 Absatz 2 genannten Vertragsparteien, ausgenommen Israel, die Färöer-Inseln und die Teilnehmer des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union, wenn die Erzeugnisse ohne Anwendung der Kumulierung mit Vormaterialien mit Ursprung in einer der in Artikel 3 genannten anderen Vertragsparteien als Ursprungserzeugnisse der ausführenden oder einführenden Vertragspartei gelten.
-- b) Das Verbot nach Absatz 1 dieses Artikels gilt nicht im bilateralen Handel zwischen Ägypten, Jordanien, Marokko und Tunesien, wenn die Erzeugnisse ohne Anwendung der Kumulierung mit Vormaterialien mit Ursprung in einer der in Artikel 3 genannten anderen Vertragsparteien als Ursprungserzeugnisse eines dieser Länder gelten.
+<sup>6.</sup> Das Verbot nach Absatz 1 gilt nicht im bilateralen Handel zwischen Vertragsparteien, die Mitgliedstaaten des Abkommens über die Einrichtung einer Freihandelszone unter den arabischen Mittelmeerländern (Agadir-Abkommen) sind, wenn die Erzeugnisse ohne Anwendung der Kumulierung mit Vormaterialien mit Ursprung in einer der anderen Vertragsparteien als Ursprungserzeugnisse eines dieser Länder gelten.
 
-<sup>7.</sup>
+# Titel V: Nachweis der Ursprungseigenschaft
 
-Ungeachtet des Absatzes 1 kann die ausführende Vertragspartei, ausser für Erzeugnisse, die unter Kapitel 1–24 des Harmonisierten Systems fallen, Regelungen über eine Rückvergütung oder Befreiung von Zöllen oder Abgaben gleicher Wirkung auf bei der Herstellung von Ursprungserzeugnissen verwendete Vormaterialien ohne Ursprungseigenschaft unter folgenden Voraussetzungen anwenden:
-
-- a) auf Erzeugnisse der Kapitel 25–49 und 64–97 des Harmonisierten Systems wird ein Zoll zu einem Satz von 4 Prozent oder einem gegebenenfalls in der ausführenden Vertragspartei geltenden niedrigeren Satz erhoben;
-- b) auf Erzeugnisse der Kapitel 50–63 des Harmonisierten Systems wird ein Zoll zu einem Satz von 8 Prozent oder einem gegebenenfalls in der ausführenden Vertragspartei geltenden niedrigeren Satz erhoben.
-
-Die Bestimmungen dieses Absatzes gelten nicht für die in Anhang V genannten Vertragsparteien.
-
-<sup>8.</sup> Absatz 7 gilt bis zum 31. Dezember 2012 und kann im gegenseitigen Einvernehmen überprüft werden.
-
-## Titel V Nachweis der Ursprungseigenschaft
-
-###### Art. 15 Allgemeine Voraussetzungen
+###### Art. 17 Allgemeine Vorschriften
 
 <sup>1.</sup>
 
-Ursprungserzeugnisse einer der Vertragsparteien können bei der Einfuhr in eine andere Vertragspartei die Bestimmungen der jeweiligen Abkommen nutzen, sofern einer der folgenden Ursprungsnachweise erbracht wird:
+Ursprungserzeugnisse einer der Vertragsparteien erhalten bei der Einfuhr in eine andere Vertragspartei die Begünstigungen der jeweiligen Abkommen, sofern einer der folgenden Ursprungsnachweise erbracht wird:
 
-- a) eine Warenverkehrsbescheinigung EUR.1 nach dem Muster in Anhang III*a*;
-- b) eine Warenverkehrsbescheinigung EUR‑MED nach dem Muster in Anhang III*b*;
-- c) in den in Artikel 21 Absatz 1 genannten Fällen eine vom Ausführer auf einer Rechnung, einem Lieferschein oder einem anderen Handelspapier, in dem die Erzeugnisse hinreichend genau bezeichnet sind, dass ihre Identifizierung möglich ist, abgegebene Erklärung (nachstehend «Ursprungserklärung» bzw. «Ursprungserklärung EUR‑MED» genannt). Der Wortlaut der Ursprungserklärungen ist in den Anhängen IV*a* und IV*b* angegeben.
+- a) eine Warenverkehrsbescheinigung EUR.1 nach dem Muster in Anhang IV dieser Anlage;
+- b) in den in Artikel 18 Absatz 1 genannten Fällen eine vom Ausführer abgegebene Erklärung auf einer Rechnung, einem Lieferschein oder einem anderen Handelspapier, in dem die Erzeugnisse so genau bezeichnet sind, dass die Feststellung der Nämlichkeit möglich ist (im Folgenden «Ursprungserklärung»); der Wortlaut der Ursprungserklärung findet sich in Anhang III dieser Anlage.
 
-<sup>2.</sup> Ungeachtet des Absatzes 1 können Ursprungserzeugnisse im Sinne dieses Übereinkommens in den in Artikel 26 genannten Fällen die Bestimmungen der jeweiligen Abkommen nutzen, ohne dass einer der in Absatz 1 dieses Artikels genannten Ursprungsnachweise vorgelegt werden muss.
+<sup>2.</sup> Ungeachtet des Absatzes 1 dieses Artikels erhalten Ursprungserzeugnisse im Sinne dieses Übereinkommens in den in Artikel 27 genannten Fällen die Begünstigungen der jeweiligen Abkommen, ohne dass einer der in Absatz 1 genannten Ursprungsnachweise vorgelegt werden muss.
 
-###### Art. 16 Verfahren für die Ausstellung der Warenverkehrsbescheinigung EUR.1 oder EUR‑MED
+<sup>3.</sup> Unbeschadet des Absatzes 1 können zwei oder mehr Vertragsparteien vereinbaren, dass die in Absatz 1 genannten Ursprungsnachweise für den Präferenzverkehr zwischen diesen Vertragsparteien durch Erklärungen zum Ursprung ersetzt werden, die von einem gemäss den einschlägigen Rechtsvorschriften dieser Vertragsparteien in einer elektronischen Datenbank registrierten Ausführer ausgestellt werden.
 
-<sup>1.</sup> Die Warenverkehrsbescheinigung EUR.1 oder EUR‑MED wird von den Zollbehörden der ausführenden Vertragspartei auf schriftlichen Antrag des Ausführers oder seines bevollmächtigten Vertreters, der unter der Verantwortung des Ausführers handelt, ausgestellt.
+Die Nutzung einer von in einer elektronischen Datenbank registrierten Ausführern ausgefertigten Erklärung zum Ursprung, die von zwei oder mehr Vertragsparteien vereinbart wurde, steht der Anwendung der diagonalen Kumulierung mit anderen Vertragsparteien nicht entgegen.
 
-<sup>2.</sup> Der Ausführer oder sein bevollmächtigter Vertreter füllt zu diesem Zweck die Formblätter für die Warenverkehrsbescheinigung EUR.1 oder EUR‑MED und den Antrag nach dem Muster in Anhang III*a* bzw. III*b* aus. Diese Formblätter sind in einer der Sprachen, in denen das jeweilige Abkommen abgefasst ist und im Einklang mit den nationalen Rechtsvorschriften des Ausfuhrlandes auszufüllen. Werden die Formblätter handschriftlich ausgefüllt, so muss dies mit Tinte in Druckschrift erfolgen. Die Warenbezeichnung ist in dem dafür vorgesehenen Feld ohne Zeilenzwischenraum einzutragen. Ist das Feld nicht vollständig ausgefüllt, so ist unter der letzten Zeile der Warenbezeichnung ein waagerechter Strich zu ziehen und der nicht ausgefüllte Teil des Feldes durchzustreichen.
+<sup>4.</sup> Für die Zwecke des Absatzes 1 können zwei oder mehr Vertragsparteien die Einrichtung eines Systems vereinbaren, wonach die in Absatz 1 aufgeführten Ursprungsnachweise elektronisch ausgestellt und/oder elektronisch übermittelt werden können.
 
-<sup>3.</sup> Der Ausführer, der die Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder EUR‑MED beantragt, hat auf Verlangen der Zollbehörden der ausführenden Vertragspartei, in der die Warenverkehrsbescheinigung EUR.1 oder EUR‑MED ausgestellt wird, jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Ursprungseigenschaft der betreffenden Erzeugnisse sowie der Erfüllung der übrigen Voraussetzungen dieses Übereinkommens vorzulegen.
+Bis zur Einrichtung eines solchen System sollten die Vertragsparteien elektronisch ausgestellte Warenverkehrsbescheinigungen annehmen, die bei der Einfuhr vorgelegt werden, sofern:
 
-<sup>4.</sup>
+- a) die elektronisch ausgestellten Warenverkehrsbescheinigungen auf dem Muster in Anhang IV beruhen;
+- b) die Zollbehörden der ausführenden Vertragspartei ein sicheres internetgestütztes Online-System zur Prüfung der Echtheit elektronisch ausgestellter Warenverkehrsbescheinigungen bereitstellen;
+- c) die elektronisch ausgestellten Warenverkehrsbescheinigungen eine einmalige Seriennummer und gegebenenfalls Sicherheitsmerkmale aufweisen, anhand deren sie identifiziert werden können; und
+- d) das Datum, ab dem eine Vertragspartei mit der elektronischen Ausstellung von Warenverkehrsbescheinigungen beginnt, in einer Bekanntmachung im *Amtsblatt der Europäischen Union* (Reihe C) und nach den jeweiligen Verfahren der Vertragsparteien festgelegt wird.
 
-Unbeschadet des Absatzes 5 wird von den Zollbehörden der ausführenden Vertragspartei in den folgenden Fällen eine Warenverkehrsbescheinigung EUR.1 ausgestellt:
+Eine Vertragspartei kann beschliessen, die Annahme elektronisch ausgestellter Warenverkehrsbescheinigungen auszusetzen, wenn die oben genannten Bedingungen nicht erfüllt sind, und unterrichtet die anderen Vertragsparteien in diesem Fall hierüber vorab über das Sekretariat des Gemischten Ausschusses. In Fall einer Aussetzung ist in der Bekanntmachung gemäss Buchstabe d das Datum des Beginns der Aussetzung anzugeben.
 
-- a)
-  wenn die Erzeugnisse aus einer der in Artikel 3 Absatz 1 genannten Vertragsparteien in eine der in Artikel 3 Absatz 1 genannten anderen Vertragsparteien ausgeführt werden, und:
-  - i) wenn die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit Vormaterialien mit Ursprung in einer der in Artikel 3 Absatz 2 genannten Vertragsparteien als Ursprungserzeugnisse der ausführenden oder der einführenden Vertragspartei oder einer der anderen in Artikel 3 Absatz 1 genannten Vertragsparteien, mit denen die Kumulierung zulässig ist, angesehen werden können und die übrigen Voraussetzungen dieses Übereinkommens erfüllen, oder
-  - ii) wenn die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit Vormaterialien mit Ursprung in einer der in Artikel 3 genannten Vertragsparteien als Ursprungserzeugnisse einer der in Artikel 3 Absatz 2 genannten Vertragsparteien, mit denen die Kumulierung zulässig ist, angesehen werden können und die übrigen Voraussetzungen dieses Übereinkommens erfüllen, sofern im Ursprungsland eine Warenverkehrsbescheinigung EUR‑MED oder eine Ursprungserklärung EUR‑MED ausgestellt worden ist;
-- b)
-  wenn die Erzeugnisse aus einer der in Artikel 3 Absatz 1 genannten Vertragsparteien in eine der in Artikel 3 Absatz 2 genannten Vertragsparteien oder aus einer der in Artikel 3 Absatz 2 genannten Vertragsparteien in eine der in Artikel 3 Absatz 1 genannten Vertragsparteien ausgeführt werden und:
-  - i) die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit Vormaterialien mit Ursprung in einer der anderen Vertragsparteien als Ursprungserzeugnisse der ausführenden oder der einführenden Vertragspartei angesehen werden können und die übrigen Voraussetzungen dieses Übereinkommens erfüllen, oder
-  - ii) die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit Vormaterialien mit Ursprung in einer der in Artikel 3 genannten Vertragsparteien als Ursprungserzeugnisse einer der anderen in Artikel 3 genannten Vertragsparteien, mit denen die Kumulierung zulässig ist, angesehen werden können und die übrigen Voraussetzungen dieses Übereinkommens erfüllen, sofern im Ursprungsland eine Warenverkehrsbescheinigung EUR‑MED oder eine Ursprungserklärung EUR‑MED ausgestellt worden ist;
-- c)
-  wenn die Erzeugnisse aus einer der in Artikel 3 Absatz 2 genannten Vertragsparteien in eine der in Artikel 3 Absatz 2 genannten Vertragsparteien ausgeführt werden und:
-  - i) die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit Vormaterialien mit Ursprung in einer der anderen Vertragsparteien als Ursprungserzeugnisse der ausführenden oder der einführenden Vertragspartei angesehen werden können und die übrigen Voraussetzungen dieses Übereinkommens erfüllen, oder
-  - ii) die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit Vormaterialien mit Ursprung in einer der in Artikel 3 genannten Vertragsparteien als Ursprungserzeugnisse einer der anderen in Artikel 3 genannten Vertragsparteien, mit denen die Kumulierung zulässig ist, angesehen werden können und die übrigen Voraussetzungen dieses Übereinkommens erfüllen, sofern im Ursprungsland eine Warenverkehrsbescheinigung EUR‑MED oder eine Ursprungserklärung EUR‑MED ausgestellt worden ist.
+<sup>5.</sup> Gilt Artikel 8 Absatz 4, so ergreift der in einer Vertragspartei niedergelassene Ausführer, der einen Ursprungsnachweis auf der Grundlage eines anderen Ursprungsnachweises ausfertigt oder beantragt, für den eine Befreiung von der sonst nach Artikel 8 Absatz 3 geltenden Verpflichtung zur Aufnahme der Erklärung gilt, für die Zwecke des Artikels 7 alle erforderlichen Schritte, um sicherzustellen, dass die Voraussetzungen für die Anwendung der Kumulierung erfüllt sind, und er ist bereit, den Zollbehörden alle einschlägigen Unterlagen vorzulegen.
 
-<sup>5.</sup>
-
-In den folgenden Fällen wird eine Warenverkehrsbescheinigung EUR‑MED von den Zollbehörden der ausführenden Vertragspartei ausgestellt, wenn die betreffenden Erzeugnisse als Ursprungserzeugnisse der ausführenden oder der einführenden Vertragspartei oder einer der anderen in Artikel 3 genannten Vertragsparteien, mit denen die Kumulierung zulässig ist, angesehen werden können und die übrigen Voraussetzungen dieses Übereinkommens erfüllen:
-
-- a)
-  wenn die Erzeugnisse aus einer der in Artikel 3 Absatz 1 genannten Vertragsparteien in eine der anderen in Artikel 3 Absatz 1 genannten Vertragsparteien ausgeführt werden und:
-  - i) die Kumulierung mit Vormaterialien mit Ursprung in einer oder mehreren der in Artikel 3 Absatz 2 genannten Vertragsparteien angewandt wurde, sofern im Ursprungsland eine Warenverkehrsbescheinigung EUR‑MED oder eine Ursprungserklärung EUR‑MED ausgestellt worden ist, oder
-  - ii) die Erzeugnisse in der einführenden Vertragspartei als Vormaterialien im Rahmen der Kumulierung bei der Herstellung von Erzeugnissen für die Ausfuhr aus der einführenden Vertragspartei in eine der in Artikel 3 Absatz 2 genannten Vertragsparteien verwendet werden können, oder
-  - iii) die Erzeugnisse aus der einführenden Vertragspartei in eine der in Artikel 3 Absatz 2 genannten Vertragsparteien wieder ausgeführt werden können;
-- b)
-  wenn die Erzeugnisse aus einer der in Artikel 3 Absatz 1 genannten Vertragsparteien in eine der in Artikel 3 Absatz 2 genannten Vertragsparteien oder aus einer der in Artikel 3 Absatz 2 genannten Vertragsparteien in eine der in Artikel 3 Absatz 1 genannten Vertragsparteien ausgeführt werden und:
-  - i) die Kumulierung mit Vormaterialien mit Ursprung in einer oder mehreren der in Artikel 3 genannten Vertragsparteien angewandt wurde, sofern im Ursprungsland eine Warenverkehrsbescheinigung EUR‑MED oder eine Ursprungserklärung EUR‑MED ausgestellt worden ist, oder
-  - ii) die Erzeugnisse in der einführenden Vertragspartei als Vormaterialien im Rahmen der Kumulierung bei der Herstellung von Erzeugnissen für die Ausfuhr aus der einführenden Vertragspartei in eine der anderen in Artikel 3 genannten Vertragsparteien verwendet werden können, oder
-  - iii) die Erzeugnisse aus der einführenden Vertragspartei in eine der in Artikel 3 genannten Vertragsparteien wieder ausgeführt werden können;
-- c)
-  wenn die Erzeugnisse aus einer der in Artikel 3 Absatz 2 genannten Vertragsparteien in eine der in Artikel 3 Absatz 2 genannten Vertragsparteien ausgeführt werden und:
-  - i) die Kumulierung mit Vormaterialien mit Ursprung in einer oder mehreren der anderen in Artikel 3 genannten Vertragsparteien angewandt wurde, sofern im Ursprungsland eine Warenverkehrsbescheinigung EUR‑MED oder eine Ursprungserklärung EUR‑MED ausgestellt worden ist, oder
-  - ii) die Erzeugnisse in der einführenden Vertragspartei als Vormaterialien im Rahmen der Kumulierung bei der Herstellung von Erzeugnissen für die Ausfuhr aus der einführenden Vertragspartei in eine der anderen in Artikel 3 genannten Vertragsparteien verwendet werden können oder
-  - iii) die Erzeugnisse aus der einführenden Vertragspartei in eine der in Artikel 3 genannten Vertragsparteien wieder ausgeführt werden können.
-
-<sup>6.</sup>
-
-In Feld 7 der Warenverkehrsbescheinigung EUR‑MED ist einer der folgenden Vermerke in englischer Sprache einzutragen:
-
-- a) wenn die Ursprungseigenschaft durch Anwendung der Kumulierung mit Vormaterialien mit Ursprung in einer oder mehreren Vertragsparteien erworben wurde:
-- «CUMULATION APPLIED WITH ...» (Name des Landes/der Länder);
-- b) wenn die Ursprungseigenschaft ohne Anwendung der Kumulierung mit Vormaterialien mit Ursprung in einer oder mehreren Vertragsparteien erworben wurde:
-- «NO CUMULATION APPLIED».
-
-<sup>7.</sup> Die Zollbehörden, die die Warenverkehrsbescheinigung EUR.1 oder EUR‑MED ausstellen, treffen die erforderlichen Massnahmen, um die Ursprungseigenschaft der Erzeugnisse und die Erfüllung der übrigen Voraussetzungen dieses Übereinkommens zu überprüfen. Sie sind befugt, zu diesem Zweck die Vorlage von Beweismitteln zu verlangen und jede Art von Überprüfung der Buchführung des Ausführers oder jede sonstige von ihnen für zweckdienlich erachtete Kontrolle durchzuführen. Sie achten auch darauf, dass die in Absatz 2 genannten Formblätter ordnungsgemäss ausgefüllt sind. Sie prüfen insbesondere, ob das Feld mit der Warenbezeichnung so ausgefüllt ist, dass jede Möglichkeit eines missbräuchlichen Zusatzes ausgeschlossen ist.
-
-<sup>8.</sup> In Feld 11 der Warenverkehrsbescheinigung EUR.1 oder EUR‑MED ist das Ausstellungsdatum anzugeben.
-
-<sup>9.</sup> Die Warenverkehrsbescheinigung EUR.1 oder EUR‑MED wird von den Zollbehörden ausgestellt und zur Verfügung des Ausführers gehalten, sobald die Ausfuhr tatsächlich erfolgt oder gewährleistet ist.
-
-###### Art. 17 Nachträglich ausgestellte Warenverkehrsbescheinigung EUR.1 oder EUR‑MED
+###### Art. 18 Voraussetzungen für die Ausfertigung einer Ursprungserklärung
 
 <sup>1.</sup>
 
-Ungeachtet des Artikels 16 Absatz 9 kann die Warenverkehrsbescheinigung EUR.1 oder EUR‑MED ausnahmsweise nach der Ausfuhr der Erzeugnisse, auf die sie sich bezieht, ausgestellt werden, wenn:
+Eine in Artikel 17 Absatz 1 Buchstabe b genannte Ursprungserklärung kann ausgefertigt werden:
 
-- a) sie aufgrund eines Irrtums, eines unverschuldeten Versehens oder besonderer Umstände zum Zeitpunkt der Ausfuhr nicht ausgestellt worden ist; oder
-- b) den Zollbehörden glaubhaft dargelegt wird, dass eine Warenverkehrsbescheinigung EUR.1 oder EUR‑MED ausgestellt, aber bei der Einfuhr aus formalen Gründen nicht angenommen worden ist.
+- a) von einem ermächtigten Ausführer im Sinne des Artikels 19; oder
+- b) von jedem Ausführer für Sendungen mit einem oder mehreren Packstücken, die Ursprungserzeugnisse enthalten, deren Wert 6000 EUR je Sendung nicht überschreitet.
 
-<sup>2.</sup> Ungeachtet des Artikels 16 Absatz 9 kann die Warenverkehrsbescheinigung EUR‑MED nach der Ausfuhr der Erzeugnisse, auf die sie sich bezieht und für die bei der Ausfuhr eine Warenverkehrsbescheinigung EUR.1 ausgestellt worden ist, ausgestellt werden, sofern den Zollbehörden glaubhaft dargelegt wird, dass die Voraussetzungen des Artikels 16 Absatz 5 erfüllt sind.
+<sup>2.</sup> Eine Ursprungserklärung kann ausgefertigt werden, falls die Erzeugnisse als Ursprungserzeugnisse einer Vertragspartei angesehen werden können und die übrigen Voraussetzungen dieses Übereinkommens erfüllen.
 
-<sup>3.</sup> Für die Zwecke der Absätze 1 und 2 gibt der Ausführer in seinem Antrag Ort und Datum der Ausfuhr der Erzeugnisse, auf die sich die Warenverkehrsbescheinigung EUR.1 oder EUR‑MED bezieht, sowie die Gründe für den Antrag an.
+<sup>3.</sup> Auf Verlangen der Zollbehörden der ausführenden Vertragspartei hat der Ausführer, der eine Ursprungserklärung ausfertigt, jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Ursprungseigenschaft der betreffenden Erzeugnisse sowie der Erfüllung der übrigen Voraussetzungen dieses Übereinkommens vorzulegen.
 
-<sup>4.</sup> Die Zollbehörden dürfen eine Warenverkehrsbescheinigung EUR.1 oder EUR‑MED erst nachträglich ausstellen, nachdem sie geprüft haben, ob die Angaben im Antrag des Ausführers mit den Angaben in den entsprechenden Unterlagen übereinstimmen.
+<sup>4.</sup> Eine Ursprungserklärung ist vom Ausführer maschinenschriftlich oder mechanografisch auf der Rechnung, dem Lieferschein oder einem anderen Handelspapier mit dem Wortlaut und in einer der Sprachfassungen des Anhangs III dieser Anlage nach Massgabe des nationalen Rechts der ausführenden Vertragspartei auszufertigen. Wird die Erklärung handschriftlich erstellt, so muss das mit Tinte in Druckschrift erfolgen.
 
-<sup>5.</sup> Die nachträglich ausgestellte Warenverkehrsbescheinigung EUR.1 oder EUR‑MED wird mit folgendem Vermerk in englischer Sprache versehen:
+<sup>5.</sup> Die Ursprungserklärung ist vom Ausführer eigenhändig zu unterzeichnen. Ein ermächtigter Ausführer im Sinne des Artikels 19 braucht jedoch solche Erklärungen nicht zu unterzeichnen, wenn er sich gegenüber den Zollbehörden des Ausfuhrlandes schriftlich verpflichtet, die volle Verantwortung für jede Ursprungserklärung zu übernehmen, die ihn so identifiziert, als ob er sie eigenhändig unterzeichnet hätte.
 
-«ISSUED RETROSPECTIVELY».
+<sup>6.</sup> Die Ursprungserklärung kann vom Ausführer bei der Ausfuhr der Erzeugnisse oder nach deren Ausfuhr (im Folgenden «nachträgliche Ursprungserklärung») ausgefertigt werden, vorausgesetzt, dass sie in die einführende Vertragspartei innerhalb von zwei Jahren nach der Einfuhr der betreffenden Erzeugnisse vorgelegt wird.
 
-Die nach Absatz 2 nachträglich ausgestellte Warenverkehrsbescheinigung EUR‑MED wird mit folgendem Vermerk in englischer Sprache versehen:
+Wird eine Sendung gemäss Artikel 14 Absatz 3 aufgeteilt und dieselbe Zweijahresfrist eingehalten, so wird die nachträgliche Ursprungserklärung von dem ermächtigten Ausführer der ausführenden Vertragspartei des Erzeugnisses ausgefertigt.
 
-«ISSUED RETROSPECTIVELY (Original EUR.1 No ... [Datum und Ort der Ausstellung])».
+###### Art. 19 Ermächtigter Ausführer
 
-<sup>6.</sup> Der in Absatz 5 genannte Vermerk ist in Feld 7 der Warenverkehrsbescheinigung EUR.1 oder EUR‑MED einzutragen.
+<sup>1.</sup> Die Zollbehörden der ausführenden Vertragspartei können einen in dieser Vertragspartei niedergelassenen Ausführer (im Folgenden «ermächtigte Ausführer»), vorbehaltlich nationaler Anforderungen dazu ermächtigen, ohne Rücksicht auf den Wert dieser Erzeugnisse Ursprungserklärungen auszufertigen.
 
-###### Art. 18 Ausstellung eines Duplikats der Warenverkehrsbescheinigung EUR.1 oder EUR‑MED
+<sup>2.</sup> Ein Ausführer, der eine solche Bewilligung beantragt, bietet jede von den Zollbehörden für erforderlich gehaltene Gewähr für die Kontrolle der Ursprungseigenschaft der Erzeugnisse und der Erfüllung der übrigen Voraussetzungen dieses Übereinkommens.
 
-<sup>1.</sup> Bei Diebstahl, Verlust oder Vernichtung einer Warenverkehrsbescheinigung EUR.1 oder EUR‑MED kann der Ausführer bei den Zollbehörden, die die Bescheinigung ausgestellt haben, ein Duplikat beantragen, das anhand der in ihrem Besitz befindlichen Ausfuhrpapiere ausgefertigt wird.
+<sup>3.</sup> Die Zollbehörden erteilen dem ermächtigten Ausführer eine Bewilligungsnummer, die in der Ursprungserklärung anzugeben ist.
 
-<sup>2.</sup> Dieses Duplikat wird mit folgendem Vermerk in englischer Sprache versehen:
+<sup>4.</sup> Die Zollbehörden überprüfen den ordnungsgemässen Gebrauch einer Bewilligung. Sie können die Bewilligung widerrufen, wenn der ermächtigte Ausführer in unzulässiger Weise von ihr Gebrauch macht, und widerrufen sie in jedem Fall, wenn der ermächtigte Ausführer die in Absatz 2 genannte Gewähr nicht mehr bietet.
 
-«DUPLICATE».
+###### Art. 20 Verfahren für die Ausstellung der Warenverkehrsbescheinigung EUR.1
 
-<sup>3.</sup> Der in Absatz 2 genannte Vermerk ist in Feld 7 des Duplikats der Warenverkehrsbescheinigung EUR.1 oder EUR‑MED einzutragen.
+<sup>1.</sup> Die Warenverkehrsbescheinigung EUR.1 wird von den Zollbehörden der ausführenden Vertragspartei auf schriftlichen Antrag ausgestellt, der vom Ausführer oder unter der Verantwortung des Ausführers von seinem bevollmächtigten Vertreter gestellt worden ist.
 
-<sup>4.</sup> Das Duplikat trägt das Datum des Originals der Warenverkehrsbescheinigung EUR.1 oder EUR‑MED und gilt mit Wirkung von jenem Tag.
+<sup>2.</sup> Der Ausführer oder sein bevollmächtigter Vertreter füllt zu diesem Zweck die Formblätter für die Warenverkehrsbescheinigung EUR.1 und den Antrag nach dem Muster in Anhang IV dieser Anlage aus. Diese Formblätter sind nach dem nationalen Recht der ausführenden Vertragspartei in einer der Sprachen auszufüllen, in denen dieses Übereinkommen abgefasst ist. Werden die Formblätter handschriftlich ausgefüllt, so erfolgt dies mit Tinte in Druckschrift. Die Warenbezeichnung ist in dem dafür vorgesehenen Feld ohne Zeilenzwischenraum einzutragen. Ist das Feld nicht vollständig ausgefüllt, so sind unter der letzten Zeile der Warenbezeichnung ein waagerechter Strich zu ziehen und der nicht ausgefüllte Teil des Feldes durchzustreichen.
 
-###### Art. 19 Ausstellung der Warenverkehrsbescheinigung EUR.1 oder EUR‑MED auf der Grundlage eines vorher ausgestellten oder ausgefertigten Ursprungsnachweises
+<sup>3.</sup> Der Ausführer, der die Ausstellung der Warenverkehrsbescheinigung EUR.1 beantragt, hat auf Verlangen der Zollbehörden der ausführenden Vertragspartei, in der die Warenverkehrsbescheinigung EUR.1 ausgestellt wird, jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Ursprungseigenschaft der betreffenden Erzeugnisse sowie der Erfüllung der übrigen Voraussetzungen dieses Übereinkommens vorzulegen.
 
-Werden Ursprungserzeugnisse in einer Vertragspartei der Überwachung einer Zollstelle unterstellt, so kann der ursprüngliche Ursprungsnachweis für die Zwecke des Versands sämtlicher oder eines Teils dieser Erzeugnisse zu anderen Zollstellen in derselben Vertragspartei durch eine oder mehrere Warenverkehrsbescheinigungen EUR.1 oder EUR‑MED ersetzt werden. Diese Warenverkehrsbescheinigungen EUR.1 oder EUR‑MED werden von der Zollstelle ausgestellt, unter deren Überwachung sich die Erzeugnisse befinden.
+<sup>4.</sup> Eine Warenverkehrsbescheinigung EUR.1 wird von den Zollbehörden der ausführenden Vertragspartei ausgestellt, wenn die betreffenden Erzeugnisse als Ursprungserzeugnisse angesehen werden können und die übrigen Anforderungen dieses Übereinkommens erfüllen.
 
-###### Art. 20 Buchmässige Trennung
+<sup>5.</sup> Die Zollbehörden, welche die Warenverkehrsbescheinigung EUR.1 ausstellen, treffen die erforderlichen Massnahmen, um die Ursprungseigenschaft der Erzeugnisse und die Erfüllung der übrigen Voraussetzungen des Übereinkommens zu überprüfen. Sie sind berechtigt, zu diesem Zweck die Vorlage von Beweismitteln zu verlangen und jede Art von Überprüfung der Buchführung des Ausführers oder jede sonstige von ihnen für zweckdienlich erachtete Kontrolle durchzuführen. Sie achten auch darauf, dass die in Absatz 2 genannten Formblätter ordnungsgemäss ausgefüllt sind. Sie prüfen insbesondere, ob das Feld mit der Warenbezeichnung so ausgefüllt ist, dass jede Möglichkeit eines missbräuchlichen Zusatzes ausgeschlossen ist.
 
-<sup>1.</sup> Ist die getrennte Lagerung von Vormaterialien mit Ursprungseigenschaft und Vormaterialien ohne Ursprungseigenschaft, die gleichartig und untereinander austauschbar sind, mit erheblichen Kosten oder tatsächlichen Schwierigkeiten verbunden, so können die Zollbehörden dem Beteiligten auf schriftlichen Antrag die Bewilligung erteilen, diese Lagerbestände nach der so genannten «Methode der buchmässigen Trennung» (im Folgenden «Methode» genannt) zu verwalten.
+<sup>6.</sup> In Feld 11 der Warenverkehrsbescheinigung EUR.1 ist das Datum der Ausstellung der Warenverkehrsbescheinigung EUR.1 anzugeben.
 
-<sup>2.</sup> Die Methode gewährleistet, dass in einem bestimmten Bezugszeitraum die Zahl der gewonnenen oder hergestellten Erzeugnisse, die als Ursprungserzeugnisse angesehen werden könnten, der Zahl der Erzeugnisse entspricht, die bei räumlicher Trennung der Lagerbestände hätte gewonnen oder hergestellt werden können.
+<sup>7.</sup> Die Warenverkehrsbescheinigung EUR.1 wird von den Zollbehörden ausgestellt und zur Verfügung des Ausführers gehalten, sobald die Ausfuhr tatsächlich erfolgt oder sichergestellt ist.
 
-<sup>3.</sup> Die Zollbehörden können die in Absatz 1 genannte Bewilligung von allen ihnen zweckdienlich erscheinenden Voraussetzungen abhängig machen.
-
-<sup>4.</sup> Die Anwendung der Methode und die Aufzeichnung ihrer Anwendung richten sich nach den allgemein anerkannten Buchführungsgrundsätzen, die in dem Land gelten, in dem das Erzeugnis hergestellt wird.
-
-<sup>5.</sup> Der Begünstigte der Methode kann für die Menge der Erzeugnisse, die als Ursprungserzeugnisse angesehen werden können, Ursprungsnachweise ausfertigen bzw. beantragen. Auf Verlangen der Zollbehörden hat der Begünstigte eine Erklärung über die Verwaltung dieser Mengen vorzulegen.
-
-<sup>6.</sup> Die Zollbehörden überwachen die Verwendung der Bewilligung und können diese jederzeit widerrufen, wenn der Begünstigte von der Bewilligung in unzulässiger Weise Gebrauch macht oder die übrigen Voraussetzungen dieses Übereinkommens nicht erfüllt.
-
-###### Art. 21 Voraussetzungen für die Ausfertigung einer Ursprungserklärung oder einer Ursprungserklärung EUR‑MED
+###### Art. 21 Nachträglich ausgestellte Warenverkehrsbescheinigung EUR.1
 
 <sup>1.</sup>
 
-Die in Artikel 15 Absatz 1 Buchstabe c genannte Ursprungserklärung oder die Ursprungserklärung EUR‑MED kann ausgefertigt werden:
+Ungeachtet des Artikels 20 Absatz 7 kann die Warenverkehrsbescheinigung EUR.1 nach der Ausfuhr der Erzeugnisse, auf die sie sich bezieht, ausgestellt werden, wenn:
 
-- a) von einem ermächtigten Ausführer im Sinne des Artikels 22; oder
-- b) von jedem Ausführer für Sendungen von einem oder mehreren Packstücken, die Ursprungserzeugnisse enthalten, deren Wert 6000 EUR je Sendung nicht überschreitet.
+- a) sie infolge eines Irrtums, eines unverschuldeten Versehens oder besonderer Umstände bei der Ausfuhr nicht ausgestellt worden ist;
+- b) den Zollbehörden glaubhaft dargelegt wird, dass eine Warenverkehrsbescheinigung EUR.1 ausgestellt, aber bei der Einfuhr aus formalen Gründen nicht angenommen worden ist;
+- c) die endgültige Bestimmung der betreffenden Erzeugnisse zum Zeitpunkt ihrer Ausfuhr unbekannt war und erst während ihrer Beförderung oder Lagerung und möglicherweise nach einer Aufteilung einer Sendung nach Artikel 14 Absatz 3 festgelegt wurde; oder
+- d) eine Warenverkehrsbescheinigung EUR.1 auf der Grundlage von Artikel 8 Absatz 4 ausgestellt wurde und die Anwendung von Artikel 8 Absatz 3 bei der Einfuhr in eine andere Vertragspartei vorgeschrieben ist.
 
-<sup>2.</sup>
+<sup>2.</sup> In Fällen nach Absatz 1 hat der Ausführer in seinem Antrag Ort und Datum der Ausfuhr der Erzeugnisse, auf die sich die Warenverkehrsbescheinigung EUR.1 bezieht, sowie die Gründe für den Antrag anzugeben.
 
-Unbeschadet des Absatzes 3 kann eine Ursprungserklärung in den folgenden Fällen ausgefertigt werden:
+<sup>3.</sup> Die Zollbehörden dürfen eine Warenverkehrsbescheinigung EUR.1 nachträglich innerhalb von zwei Jahren ab dem Datum der Ausfuhr und nur dann ausstellen, wenn sie geprüft haben, ob die Angaben im Antrag des Ausführers mit den entsprechenden Unterlagen übereinstimmen.
 
-- a)
-  wenn die Erzeugnisse aus einer der in Artikel 3 Absatz 1 genannten Vertragsparteien in eine der anderen in Artikel 3 Absatz 1 genannten Vertragsparteien ausgeführt werden und:
-  - i) die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit Vormaterialien mit Ursprung in einer der in Artikel 3 Absatz 2 genannten Vertragsparteien als Ursprungserzeugnisse der ausführenden oder der einführenden Vertragspartei oder einer der anderen in Artikel 3 Absatz 1 genannten Vertragsparteien, mit denen die Kumulierung zulässig ist, angesehen werden können und die übrigen Voraussetzungen dieses Übereinkommens erfüllen, oder
-  - ii) die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit Vormaterialien mit Ursprung in einer der in Artikel 3 genannten Vertragsparteien als Ursprungserzeugnisse einer der in Artikel 3 Absatz 2 genannten Vertragsparteien, mit denen die Kumulierung zulässig ist, angesehen werden können und die übrigen Voraussetzungen dieses Übereinkommens erfüllen, sofern im Ursprungsland eine Warenverkehrsbescheinigung EUR‑MED oder eine Ursprungserklärung EUR‑MED ausgestellt worden ist;
-- b)
-  wenn die Erzeugnisse aus einer der in Artikel 3 Absatz 1 genannten Vertragsparteien in eine der in Artikel 3 Absatz 2 genannten Vertragsparteien oder aus einer der in Artikel 3 Absatz 2 genannten Vertragsparteien in eine der in Artikel 3 Absatz 1 genannten Vertragsparteien ausgeführt werden und:
-  - i) die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit Vormaterialien mit Ursprung in einer der anderen Vertragsparteien als Ursprungserzeugnisse der ausführenden oder der einführenden Vertragspartei angesehen werden können und die übrigen Voraussetzungen dieses Übereinkommens erfüllen, oder
-  - ii) die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit Vormaterialien mit Ursprung in einer der in Artikel 3 genannten Vertragsparteien als Ursprungserzeugnisse einer der anderen in Artikel 3 genannten Vertragsparteien, mit denen die Kumulierung zulässig ist, angesehen werden können und die übrigen Voraussetzungen dieses Übereinkommens erfüllen, sofern im Ursprungsland eine Warenverkehrsbescheinigung EUR‑MED oder eine Ursprungserklärung EUR‑MED ausgestellt worden ist;
-- c)
-  wenn die Erzeugnisse aus einer der in Artikel 3 Absatz 2 genannten Vertragsparteien in eine der in Artikel 3 Absatz 2 genannten Vertragsparteien ausgeführt werden und:
-  - i) die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit Vormaterialien mit Ursprung in einer der anderen Vertragsparteien als Ursprungserzeugnisse der ausführenden oder der einführenden Vertragspartei angesehen werden können und die übrigen Voraussetzungen dieses Übereinkommens erfüllen, oder
-  - ii) die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit Vormaterialien mit Ursprung in einer der in Artikel 3 genannten Vertragsparteien als Ursprungserzeugnisse einer der anderen in Artikel 3 genannten Vertragsparteien, mit denen die Kumulierung zulässig ist, angesehen werden können und die übrigen Voraussetzungen dieses Übereinkommens erfüllen, sofern im Ursprungsland eine Warenverkehrsbescheinigung EUR‑MED oder eine Ursprungserklärung EUR‑MED ausgestellt worden ist.
+<sup>4.</sup> Die nachträglich ausgestellte Warenverkehrsbescheinigung EUR.1 ist mit folgendem Vermerk in englischer Sprache zu versehen: «ISSUED RETROSPECTIVELY».
 
-<sup>3.</sup>
+<sup>5.</sup> Der in Absatz 4 genannte Vermerk ist in Feld 7 der Warenverkehrsbescheinigung EUR.1 einzutragen.
 
-In den folgenden Fällen kann eine Ursprungserklärung EUR‑MED ausgefertigt werden, wenn die betreffenden Erzeugnisse als Ursprungserzeugnisse der ausführenden oder der einführenden Vertragspartei oder einer der anderen in Artikel 3 genannten Vertragsparteien, mit denen die Kumulierung zulässig ist, angesehen werden können und die übrigen Voraussetzungen dieses Übereinkommens erfüllen:
+###### Art. 22 Ausstellung eines Duplikats der Warenverkehrsbescheinigung EUR.1
 
-- a)
-  wenn die Erzeugnisse aus einer der in Artikel 3 Absatz 1 genannten Vertragsparteien in eine der in Artikel 3 Absatz 1 genannten anderen Vertragsparteien ausgeführt werden und:
-  - i) die Kumulierung mit Vormaterialien mit Ursprung in einer oder mehreren der in Artikel 3 Absatz 2 genannten Vertragsparteien angewendet wurde, sofern im Ursprungsland eine Warenverkehrsbescheinigung EUR‑MED oder eine Ursprungserklärung EUR‑MED ausgestellt worden ist, oder
-  - ii) die Erzeugnisse in der einführenden Vertragspartei als Vormaterialien im Rahmen der Kumulierung bei der Herstellung von Erzeugnissen für die Ausfuhr aus der einführenden Vertragspartei in eine der in Artikel 3 Absatz 2 genannten Vertragsparteien verwendet werden können, oder
-  - iii) die Erzeugnisse aus der einführenden Vertragspartei in eine der in Artikel 3 Absatz 2 genannten Vertragsparteien wieder ausgeführt werden können;
-- b)
-  wenn die Erzeugnisse aus einer der in Artikel 3 Absatz 1 genannten Vertragsparteien in eine der in Artikel 3 Absatz 2 genannten Vertragsparteien oder aus einer der in Artikel 3 Absatz 2 genannten Vertragsparteien in eine der in Artikel 3 Absatz 1 genannten Vertragsparteien ausgeführt werden und:
-  - i) die Kumulierung mit Vormaterialien mit Ursprung in einer oder mehreren der anderen in Artikel 3 genannten Vertragsparteien angewendet wurde, sofern im Ursprungsland eine Warenverkehrsbescheinigung EUR‑MED oder eine Ursprungserklärung EUR‑MED ausgestellt worden ist, oder
-  - ii) die Erzeugnisse in der einführenden Vertragspartei als Vormaterialien im Rahmen der Kumulierung bei der Herstellung von Erzeugnissen für die Ausfuhr aus der einführenden Vertragspartei in eine der anderen in Artikel 3 genannten Vertragsparteien verwendet werden können, oder
-  - iii) die Erzeugnisse aus der einführenden Vertragspartei in eine der in Artikel 3 genannten Vertragsparteien wieder ausgeführt werden können;
-- c)
-  wenn die Erzeugnisse aus einer der in Artikel 3 Absatz 2 genannten Vertragsparteien in eine der in Artikel 3 Absatz 2 genannten Vertragsparteien ausgeführt werden und:
-  - i) die Kumulierung mit Vormaterialien mit Ursprung in einer oder mehreren der anderen in Artikel 3 genannten Vertragsparteien angewandt wurde, sofern im Ursprungsland eine Warenverkehrsbescheinigung EUR‑MED oder eine Ursprungserklärung EUR‑MED ausgestellt worden ist, oder
-  - ii) die Erzeugnisse in der einführenden Vertragspartei als Vormaterialien im Rahmen der Kumulierung bei der Herstellung von Erzeugnissen für die Ausfuhr aus der einführenden Vertragspartei in eine der anderen in Artikel 3 genannten Vertragsparteien verwendet werden können, oder
-  - (iii) die Erzeugnisse aus der einführenden Vertragspartei in eine der in Artikel 3 genannten Vertragsparteien wieder ausgeführt werden können.
+<sup>1.</sup> Bei Diebstahl, Verlust oder Vernichtung einer Warenverkehrsbescheinigung EUR.1 kann der Ausführer bei den Zollbehörden, die die Bescheinigung ausgestellt haben, ein Duplikat beantragen, das anhand der in ihrem Besitz befindlichen Ausfuhrpapiere ausgefertigt wird.
 
-<sup>4.</sup>
+<sup>2.</sup> Das nach Absatz 1 ausgestellte Duplikat ist mit folgendem Vermerk in englischer Sprache zu versehen: «DUPLICATE».
 
-Die Ursprungserklärung EUR‑MED ist mit einem der folgenden Vermerke in englischer Sprache zu versehen:
+<sup>3.</sup> Der in Absatz 2 genannte Vermerk ist in Feld 7 des Duplikats der Warenverkehrsbescheinigung EUR.1 einzutragen.
 
-- a) wenn die Ursprungseigenschaft durch Anwendung der Kumulierung mit Vormaterialien mit Ursprung in einer oder mehreren Vertragsparteien erworben wurde:
-- «CUMULATION APPLIED WITH ... (Name des Landes/der Länder)»;
-- b) wenn die Ursprungseigenschaft ohne Anwendung der Kumulierung mit Vormaterialien mit Ursprung in einer oder mehreren Vertragsparteien erworben wurde:
-- «NO CUMULATION APPLIED».
-
-<sup>5.</sup> Der Ausführer, der eine Ursprungserklärung oder eine Ursprungserklärung EUR‑MED ausfertigt, hat auf Verlangen der Zollbehörden der ausführenden Vertragspartei jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Ursprungseigenschaft der betreffenden Erzeugnisse sowie der Erfüllung der übrigen Voraussetzungen dieses Übereinkommens vorzulegen.
-
-<sup>6.</sup> Die Ursprungserklärung oder die Ursprungserklärung EUR‑MED ist vom Ausführer maschinenschriftlich, durch Stempelung oder Aufdrucken der Erklärung auf der Rechnung, dem Lieferschein oder einem anderen Handelspapier mit dem Wortlaut und in einer der Sprachfassungen des Anhangs IV*a* bzw. IV*b* sowie nach Massgabe der nationalen Rechtsvorschriften des Ausfuhrlandes auszufertigen. Wird die Erklärung handschriftlich erstellt, so muss dies mit Tinte in Druckschrift erfolgen.
-
-<sup>7.</sup> Die Ursprungserklärungen und die Ursprungserklärungen EUR‑MED sind vom Ausführer eigenhändig zu unterzeichnen. Ein ermächtigter Ausführer im Sinne des Artikels 22 braucht jedoch solche Erklärungen nicht zu unterzeichnen, wenn er sich gegenüber den Zollbehörden des Ausfuhrlandes schriftlich verpflichtet, die volle Verantwortung für jede Ursprungserklärung zu übernehmen, die ihn so identifiziert, als ob er sie handschriftlich unterzeichnet hätte.
-
-<sup>8.</sup> Die Ursprungserklärung oder die Ursprungserklärung EUR‑MED kann vom Ausführer bei der Ausfuhr der betroffenen Erzeugnisse oder nach deren Ausfuhr ausgefertigt werden, vorausgesetzt, dass sie im Einfuhrland spätestens zwei Jahre nach der Einfuhr der betroffenen Erzeugnisse vorgelegt wird.
-
-###### Art. 22 Ermächtigter Ausführer
-
-<sup>1.</sup> Die Zollbehörden der ausführenden Vertragspartei können einen Ausführer (nachstehend «ermächtigter Ausführer» genannt), der häufig im Einklang mit den Bestimmungen dieses Übereinkommens Erzeugnisse ausführt, dazu ermächtigen, ungeachtet des Wertes dieser Erzeugnisse Ursprungserklärungen oder Ursprungserklärungen EUR‑MED auszufertigen. Ein Ausführer, der eine solche Ermächtigung beantragt, muss jede von den Zollbehörden für erforderlich gehaltene Gewähr für die Kontrolle der Ursprungseigenschaft der Erzeugnisse und der Erfüllung der übrigen Voraussetzungen dieses Übereinkommens bieten.
-
-<sup>2.</sup> Die Zollbehörden können die Bewilligung des Status eines ermächtigten Ausführers von allen ihnen angemessen erscheinenden Bedingungen abhängig machen.
-
-<sup>3.</sup> Die Zollbehörden erteilen dem ermächtigten Ausführer eine Zollermächtigungsnummer, die in der Ursprungserklärung oder in der Ursprungserklärung EUR‑MED anzugeben ist.
-
-<sup>4.</sup> Die Zollbehörden überwachen die Verwendung der Ermächtigung durch den ermächtigten Ausführer.
-
-<sup>5.</sup> Die Zollbehörden können die Ermächtigung jederzeit widerrufen. Sie widerrufen sie, wenn der ermächtigte Ausführer die in Absatz 1 genannte Gewähr nicht mehr bietet, die in Absatz 2 genannten Bedingungen nicht mehr erfüllt oder von der Ermächtigung in unzulässiger Weise Gebrauch macht.
+<sup>4.</sup> Das Duplikat trägt das Ausstellungsdatum der Original-Warenverkehrsbescheinigung EUR.1 und gilt mit Wirkung von diesem Tag.
 
 ###### Art. 23 Geltungsdauer der Ursprungsnachweise
 
-<sup>1.</sup> Die Ursprungsnachweise bleiben vier Monate nach dem Datum der Ausstellung in der ausführenden Vertragspartei gültig und sind innerhalb dieser Frist den Zollbehörden der einführenden Vertragspartei vorzulegen.
+<sup>1.</sup> Die Ursprungsnachweise bleiben zehn Monate nach dem Datum der Ausstellung oder Ausfertigung in der ausführenden Vertragspartei gültig und sind innerhalb dieser Frist den Zollbehörden der einführenden Vertragspartei vorzulegen.
 
-<sup>2.</sup> Ursprungsnachweise, die den Zollbehörden des Einfuhrlandes nach Ablauf der in Absatz 1 genannten Vorlagefrist vorgelegt werden, können zur Gewährung der Präferenzbehandlung angenommen werden, wenn die Vorlagefrist aufgrund aussergewöhnlicher Umstände nicht eingehalten werden konnte.
+<sup>2.</sup> Ursprungsnachweise, die den Zollbehörden der einführenden Vertragspartei nach Ablauf der in Absatz 1 genannten Geltungsdauer vorgelegt werden, können zur Gewährung der Präferenzbehandlung angenommen werden, wenn diese Vorlagefrist aufgrund aussergewöhnlicher Umstände nicht eingehalten werden konnte.
 
-<sup>3.</sup> In anderen Fällen verspäteter Vorlage können die Zollbehörden der einführenden Vertragspartei die Ursprungsnachweise annehmen, wenn ihnen die Erzeugnisse vor Ablauf der Vorlagefrist vorgelegt worden sind.
+<sup>3.</sup> In allen anderen Fällen verspäteter Vorlage können die Zollbehörden der einführenden Vertragspartei die Ursprungsnachweise annehmen, wenn ihnen die Erzeugnisse vor Ablauf der Vorlagefrist gestellt worden sind.
 
-###### Art. 24 Vorlage der Ursprungsnachweise
+###### Art. 24 Freizonen
 
-Die Ursprungsnachweise sind den Zollbehörden der einführenden Vertragspartei nach den dort geltenden Verfahrensvorschriften vorzulegen. Diese Behörden können eine Übersetzung des Ursprungsnachweises verlangen; sie können ausserdem verlangen, dass die Einfuhrerklärung durch eine Erklärung des Einführers ergänzt wird, aus der hervorgeht, dass die Erzeugnisse die Voraussetzungen für die Anwendung des jeweiligen Abkommens erfüllen.
+<sup>1.</sup> Die Vertragsparteien treffen alle erforderlichen Massnahmen, um zu verhindern, dass Erzeugnisse mit Ursprungsnachweis, die während ihrer Beförderung zeitweilig in einer Freizone in ihrem Gebiet verbleiben, dort ausgetauscht oder anderen als den üblichen auf die Erhaltung ihres Zustands gerichteten Behandlungen unterzogen werden.
 
-###### Art. 25 Einfuhr in Teilsendungen
+<sup>2.</sup> Abweichend von Absatz 1 kann in Fällen, in denen Ursprungserzeugnisse einer Vertragspartei mit Ursprungsnachweis in eine Freizone eingeführt und dort einer Behandlung oder Bearbeitung unterzogen werden, ein neuer Ursprungsnachweis ausgestellt oder ausgefertigt werden, wenn die Behandlung oder Bearbeitung diesem Übereinkommen entspricht.
 
-Werden auf Antrag des Einführers und unter den von den Zollbehörden der einführenden Vertragspartei festgelegten Bedingungen zerlegte oder noch nicht zusammengesetzte Erzeugnisse im Sinne der Allgemeinen Vorschrift 2a zum Harmonisierten System, die unter die Abschnitte XVI und XVII oder die Positionen 7308 und 9406 des Harmonisierten Systems fallen, in Teilsendungen eingeführt, so ist den Zollbehörden bei der Einfuhr der ersten Teilsendung ein einziger Ursprungsnachweis für diese Erzeugnisse vorzulegen.
+###### Art. 25 Einfuhranforderungen
 
-###### Art. 26 Ausnahmen vom Ursprungsnachweis
+Die Ursprungsnachweise sind den Zollbehörden der einführenden Vertragspartei nach den dort geltenden Verfahrensvorschriften vorzulegen.
 
-<sup>1.</sup> Erzeugnisse, die in Kleinsendungen von Privatpersonen an Privatpersonen versandt werden oder die sich im persönlichen Gepäck von Reisenden befinden, werden ohne Vorlage eines Ursprungsnachweises als Ursprungserzeugnisse angesehen, sofern es sich um Einfuhren nichtkommerzieller Art handelt und erklärt wird, dass die Voraussetzungen dieses Übereinkommens erfüllt sind, sofern an der Richtigkeit dieser Erklärung kein Zweifel besteht. Bei Postversand kann diese Erklärung auf der Zollinhaltserklärung CN22/CN23 oder einem dieser Erklärung beigefügten Blatt abgegeben werden.
+###### Art. 26 Einfuhr in Teilsendungen
 
-<sup>2.</sup> Als Einfuhren nichtkommerzieller Art gelten solche, die gelegentlich erfolgen und ausschliesslich aus Erzeugnissen bestehen, die zum persönlichen Ge- oder Verbrauch der Empfänger oder Reisenden oder deren Familien bestimmt sind; sofern es aufgrund der Beschaffenheit und der Menge der Erzeugnisse offensichtlich ist, dass ihre Einfuhr nicht aus kommerziellen Gründen erfolgt.
+Werden auf Antrag des Einführers und vorbehaltlich der von den Zollbehörden der einführenden Vertragspartei festgelegten Voraussetzungen zerlegte oder noch nicht zusammengesetzte Erzeugnisse der Abschnitte XVI und XVII oder der Positionen 7308 und 9406 im Sinne der Allgemeinen Vorschrift 2a zur Auslegung des Harmonisierten Systems in Teilsendungen eingeführt, so ist den Zollbehörden bei der Einfuhr der ersten Teilsendung ein einziger Ursprungsnachweis vorzulegen.
 
-<sup>3.</sup> Ausserdem darf der Gesamtwert der Erzeugnisse bei Kleinsendungen 500 EUR und bei den im persönlichen Gepäck von Reisenden enthaltenen Waren 1200 EUR nicht überschreiten.
+###### Art. 27 Ausnahmen vom Ursprungsnachweis
 
-###### Art. 27 Belege
+<sup>1.</sup> Erzeugnisse, die in Kleinsendungen von Privatpersonen an Privatpersonen versandt werden oder sich im persönlichen Gepäck von Reisenden befinden, werden ohne Vorlage eines förmlichen Ursprungsnachweises als Ursprungserzeugnisse angesehen, sofern es sich um Einfuhren nichtkommerzieller Art handelt und erklärt wird, dass die Voraussetzungen dieses Übereinkommens erfüllt sind, wobei an der Richtigkeit dieser Erklärung kein Zweifel bestehen darf.
 
-Die in Artikel 16 Absatz 3 und Artikel 21 Absatz 5 genannten Unterlagen zum Nachweis dafür, dass Erzeugnisse, für die eine Warenverkehrsbescheinigung EUR.1 oder EUR‑MED oder eine Ursprungserklärung oder eine Ursprungserklärung EUR‑MED vorliegt, tatsächlich als Ursprungserzeugnisse einer Vertragspartei angesehen werden können und die übrigen Voraussetzungen dieses Übereinkommens erfüllen, können unter anderem folgende Unterlagen sein:
+<sup>2.</sup>
 
-- 1) der unmittelbare Nachweis der vom Ausführer oder Lieferanten angewandten Verfahren zur Gewinnung oder Herstellung der betreffenden Waren, z.B. aufgrund seiner geprüften Bücher oder seiner internen Buchführung;
-- 2) Belege über die Ursprungseigenschaft der bei der Herstellung verwendeten Vormaterialien, sofern diese Belege in der jeweiligen Vertragspartei ausgestellt oder ausgefertigt worden sind, wo sie nach Massgabe der nationalen Rechtsvorschriften verwendet werden;
-- 3) Belege über die in der jeweiligen Vertragspartei an den betreffenden Vormaterialien vorgenommenen Be- oder Verarbeitungen, sofern diese Belege in der jeweiligen Vertragspartei ausgestellt oder ausgefertigt worden sind, wo sie nach Massgabe der nationalen Rechtsvorschriften verwendet werden;
-- 4) Warenverkehrsbescheinigungen EUR.1 oder EUR‑MED oder Ursprungserklärungen oder Ursprungserklärungen EUR‑MED zum Nachweis der Ursprungseigenschaft der verwendeten Vormaterialien, sofern diese Belege nach Massgabe dieses Übereinkommens in den Vertragsparteien ausgestellt oder ausgefertigt worden sind;
-- 5) geeignete Belege über die nach Artikel 11 ausserhalb der jeweiligen Vertragspartei vorgenommenen Be- oder Verarbeitungen zum Nachweis dafür, dass die Voraussetzungen des genannten Artikels erfüllt sind.
+Einfuhren gelten nicht als Einfuhren kommerzieller Art, wenn folgende Bedingungen erfüllt sind:
 
-###### Art. 28 Aufbewahrung der Ursprungsnachweise und Belege
+- a) Die Einfuhren erfolgen gelegentlich;
+- b) die Einfuhren bestehen ausschliesslich aus Erzeugnissen, die zum persönlichen Ge- oder Verbrauch der Empfänger oder Reisenden oder zum Ge- oder Verbrauch in deren Haushalt bestimmt sind;
+- c) die Erzeugnisse geben weder durch ihre Beschaffenheit noch durch ihre Menge zu der Vermutung Anlass, dass ihre Einfuhr aus kommerziellen Gründen erfolgt.
 
-<sup>1.</sup> Ein Ausführer, der die Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder EUR‑MED beantragt, hat die in Artikel 16 Absatz 3 genannten Unterlagen mindestens drei Jahre lang aufzubewahren.
+<sup>3.</sup> Der Gesamtwert dieser Erzeugnisse darf bei Kleinsendungen 500 EUR und bei den im persönlichen Gepäck von Reisenden enthaltenen Erzeugnissen 1200 EUR nicht überschreiten.
 
-<sup>2.</sup> Ein Ausführer, der eine Ursprungserklärung oder eine Ursprungserklärung EUR‑MED ausfertigt, hat eine Kopie dieser Erklärung sowie die in Artikel 21 Absatz 5 genannten Unterlagen mindestens drei Jahre lang aufzubewahren.
+###### Art. 28 Abweichungen und Formfehler
 
-<sup>3.</sup> Die Zollbehörden der ausführenden Vertragspartei, die eine Warenverkehrsbescheinigung EUR.1 oder EUR‑MED ausstellen, haben das in Artikel 16 Absatz 2 genannte Antragsformblatt mindestens drei Jahre lang aufzubewahren.
+<sup>1.</sup> Bei geringfügigen Abweichungen zwischen den Angaben in den Ursprungsnachweisen und den Angaben in den Unterlagen, die der Zollstelle zur Erfüllung der Einfuhrförmlichkeiten für die Erzeugnisse vorgelegt werden, ist der Ursprungsnachweis nicht allein dadurch ungültig, sofern einwandfrei nachgewiesen wird, dass sich dieses Papier auf die gestellten Erzeugnisse bezieht.
 
-<sup>4.</sup> Die Zollbehörden der einführenden Vertragspartei haben die ihnen vorgelegten Warenverkehrsbescheinigungen EUR.1 und EUR‑MED und Ursprungserklärungen und Ursprungserklärungen EUR‑MED mindestens drei Jahre lang aufzubewahren.
+<sup>2.</sup> Eindeutige Formfehler wie Tippfehler in einem Ursprungsnachweis dürfen nicht zur Ablehnung der in Absatz 1 genannten Unterlagen führen, wenn diese Fehler keinen Zweifel an der Richtigkeit der Angaben in diesen Unterlagen entstehen lassen.
 
-###### Art. 29 Abweichungen und Formfehler
+###### Art. 29 Lieferantenerklärungen
 
-<sup>1.</sup> Werden geringfügige Abweichungen zwischen den Angaben in dem Ursprungsnachweis und den Angaben in den Unterlagen, die der Zollstelle zur Erfüllung der Einfuhrförmlichkeiten für die Erzeugnisse vorgelegt werden festgestellt, ist der Ursprungsnachweis nicht allein dadurch null und nichtig, sofern einwandfrei nachgewiesen wird, dass sich das Papier tatsächlich auf die gestellten Erzeugnisse bezieht.
+<sup>1.</sup> Wird in einer Vertragspartei eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung für Ursprungserzeugnisse ausgestellt bzw. ausgefertigt, bei deren Herstellung Waren aus anderen Vertragsparteien im Einklang mit Artikel 7 Absatz 3 oder 4 verwendet worden sind, die in diesen Vertragsparteien be- oder verarbeitet wurden, ohne die Präferenzursprungseigenschaft zu erwerben, so wird die für diese Waren nach Massgabe dieses Artikels abgegebene Lieferantenerklärung berücksichtigt.
 
-<sup>2.</sup> Eindeutige Formfehler wie Tippfehler in einem Ursprungsnachweis führen nicht zur Ablehnung dieses Nachweises, wenn diese Fehler keinen Zweifel an der Richtigkeit der Angaben in dem Papier entstehen lassen.
+<sup>2.</sup> Die Lieferantenerklärung nach Absatz 1 dient als Nachweis für die in einer Vertragspartei an den betreffenden Waren vorgenommene Be- oder Verarbeitung im Hinblick auf die Entscheidung, ob die Erzeugnisse, bei deren Herstellung diese Waren verwendet worden sind, als Ursprungserzeugnisse der ausführenden Vertragspartei gelten können und die übrigen Voraussetzungen dieses Übereinkommens erfüllt sind.
+
+<sup>3.</sup> Abgesehen von den in Absatz 4 genannten Fällen wird vom Lieferanten für jede Warensendung eine gesonderte Lieferantenerklärung in der im Anhang VI vorgeschriebenen Form auf einem Blatt Papier ausgefertigt, das der Rechnung, dem Lieferschein oder einem anderen Handelspapier beigefügt wird, in dem die betreffenden Waren so genau bezeichnet sind, dass die Feststellung der Nämlichkeit möglich ist.
+
+<sup>4.</sup> Ein Lieferant, der regelmässig einen Kunden mit Waren beliefert, die in einer Vertragspartei über einen bestimmten Zeitraum hinweg in der gleichen Weise be- oder verarbeitet werden sollen, kann eine einmalige Lieferantenerklärung (im Folgenden «Langzeit‑Lieferantenerklärung») abgeben, die für alle weiteren Sendungen der betreffenden Waren gilt. Die Langzeit-Lieferantenerklärung gilt in der Regel bis zu zwei Jahren nach dem Datum ihrer Ausfertigung. Die Zollbehörden der Vertragspartei, in der die Erklärung ausgefertigt wird, legen fest, unter welchen Voraussetzungen eine längere Geltungsdauer zulässig ist. Die Langzeit‑Lieferantenerklärung wird vom Lieferanten in der in Anhang VII vorgeschriebenen Form ausgefertigt; die betreffenden Waren müssen darin so genau bezeichnet sein, dass die Feststellung der Nämlichkeit möglich ist. Sie wird dem betreffenden Kunden vor der ersten Lieferung der Waren, auf die sich die Erklärung bezieht, oder zusammen mit dieser Lieferung vorgelegt. Der Lieferant unterrichtet seinen Kunden unverzüglich, wenn die Langzeit‑Lieferantenerklärung für die betreffenden Waren nicht mehr gilt.
+
+<sup>5.</sup> Die Lieferantenerklärung nach den Absätzen 3 und 4 ist maschinenschriftlich oder gedruckt in einer der Sprachen, in denen das Übereinkommen abgefasst ist, nach dem nationalen Recht der Vertragspartei, in der die Erklärung ausgefertigt wird, zu erstellen und vom Lieferanten eigenhändig zu unterzeichnen. Die Erklärung kann auch handschriftlich ausgefertigt werden; in diesem Fall ist sie mit Tinte in Druckschrift zu erstellen.
+
+<sup>6.</sup> Der die Erklärung ausfertigende Lieferant hat auf Verlangen der Zollbehörden der Vertragspartei, in der die Erklärung ausgefertigt wird, jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Richtigkeit der in der Erklärung gemachten Angaben vorzulegen.
 
 ###### Art. 30 In Euro ausgedrückte Beträge
 
-<sup>1.</sup> Für die Zwecke der Anwendung der Bestimmungen des Artikels 21 Absatz 1 Buchstabe b und des Artikels 26 Absatz 3 werden in den Fällen, in denen die Erzeugnisse in einer anderen Währung als Euro in Rechnung gestellt werden, die Beträge in den Landeswährungen der Vertragsparteien, die den in Euro ausgedrückten Beträgen entsprechen, von den betreffenden Ländern jährlich festgelegt.
+<sup>1.</sup> Für die Zwecke der Anwendung des Artikels 18 Absatz 1 Buchstabe b und des Artikels 27 Absatz 3 werden in den Fällen, in denen die Erzeugnisse in einer anderen Währung als Euro in Rechnung gestellt werden, die Beträge in den Landeswährungen der Vertragsparteien, die den in Euro ausgedrückten Beträgen entsprechen, von den betreffenden Vertragsparteien jährlich festgelegt.
 
-<sup>2.</sup> Eine Sendung kann die Bestimmungen des Artikels 21 Absatz 1 Buchstabe b und des Artikels 26 Absatz 3 in Bezug auf die Währung nutzen, in der die Rechnung ausgestellt ist und in Höhe des von dem betreffenden Land festgelegte Betrags.
+<sup>2.</sup> Für die Begünstigungen des Artikels 18 Absatz 1 Buchstabe b und des Artikels 27 Absatz 3 ist der von der betreffenden Vertragsparteifestgelegte Betrag in der Währung massgebend, in der die Rechnung ausgestellt ist.
 
-<sup>3.</sup> Die in der jeweiligen Landeswährung zu verwendenden Beträge entsprechen in dieser Landeswährung den in Euro ausgedrückten Beträgen am ersten Arbeitstag des Monats Oktober. Die Beträge werden der Europäischen Kommission bis zum 15. Oktober mitgeteilt; sie gelten ab 1. Januar des folgenden Jahres. Die Europäische Kommission teilt die einschlägigen Beträge allen betreffenden Ländern mit.
+<sup>3.</sup> Für die Umrechnung der in Euro ausgedrückten Beträge in die Landeswährungen gilt der Euro-Kurs der jeweiligen Landeswährung am ersten Arbeitstag des Monats Oktober. Die Beträge sind der Europäischen Kommission bis zum 15. Oktober mitzuteilen; sie gelten ab dem 1. Januar des Folgejahres. Die Europäische Kommission teilt die Beträge den betreffenden Vertragsparteien mit.
 
-<sup>4.</sup> Ein Land kann den Betrag, der sich aus der Umrechnung eines in Euro ausgedrückten Betrages in seine Landeswährung ergibt, nach oben oder nach unten abrunden. Der abgerundete Betrag darf um höchstens 5 Prozent vom Ergebnis der Umrechnung abweichen. Ein Land kann den Betrag in seiner Landeswährung, der dem in Euro ausgedrückten Betrag entspricht, unverändert beibehalten, sofern sich durch die Umrechnung dieses Betrags zum Zeitpunkt der in Absatz 3 vorgesehenen jährlichen Anpassung der Gegenwert in Landeswährung vor dem Abrunden um weniger als 15 Prozent erhöht. Der Gegenwert in Landeswährung kann unverändert beibehalten werden, sofern die Umrechnung zu einer Verringerung dieses Gegenwerts führen würde.
+<sup>4.</sup> Eine Vertragspartei kann den Betrag, der sich aus der Umrechnung eines in Euro ausgedrückten Betrags in seine Landeswährung ergibt, nach oben oder nach unten runden. Der abgerundete Betrag darf um höchstens 5 v. H. vom Ergebnis der Umrechnung abweichen. Eine Vertragspartei kann den Betrag in seiner Landeswährung, der dem in Euro ausgedrückten Betrag entspricht, unverändert beibehalten, sofern sich durch die Umrechnung dieses Betrags zum Zeitpunkt der in Absatz 3 vorgesehenen jährlichen Anpassung der Gegenwert in Landeswährung vor dem Abrunden um weniger als 15 v. H. erhöht. Der Gegenwert in Landeswährung kann unverändert beibehalten werden, sofern die Umrechnung zu einer Verringerung dieses Gegenwerts führen würde.
 
 <sup>5.</sup> Die in Euro ausgedrückten Beträge werden auf Antrag einer Vertragspartei vom Gemischten Ausschuss überprüft. Bei dieser Überprüfung prüft der Gemischte Ausschuss, ob es erstrebenswert ist, die Auswirkungen dieser Beschränkungen in realen Werten zu erhalten. Zu diesem Zweck kann er beschliessen, die in Euro ausgedrückten Beträge zu ändern.
 
-## Titel VI Methoden der Zusammenarbeit der Verwaltungen
+# Titel VI: Grundsätze der Zusammenarbeit und Nachweise
 
-###### Art. 31 Zusammenarbeit der Verwaltungen
+###### Art. 31 Nachweise, Aufbewahrung von Ursprungsnachweisen und Belegen
 
-<sup>1.</sup> Die Zollbehörden der Vertragsparteien übermitteln einander über die Europäische Kommission die Musterabdrücke der Stempel, die ihre Zollstellen bei der Ausstellung der Warenverkehrsbescheinigungen EUR.1 und EUR‑MED verwenden, und teilen einander die Anschriften der Zollbehörden mit, die für die Prüfung dieser Bescheinigungen, der Ursprungserklärungen und der Ursprungserklärungen EUR‑MED zuständig sind.
+<sup>1.</sup> Ein Ausführer, der eine Ursprungserklärung ausfertigt oder eine Warenverkehrsbescheinigung EUR.1 beantragt, hat eine Kopie in Papierform oder eine elektronische Fassung dieser Ursprungsnachweise sowie aller Unterlagen zum Nachweis der Ursprungseigenschaft des Erzeugnisses mindestens drei Jahre lang ab dem Datum der Ausstellung oder der Ausfertigung der Ursprungserklärung aufzubewahren.
 
-<sup>2.</sup> Um die ordnungsgemässe Anwendung dieses Übereinkommens zu gewährleisten, unterstützen die Vertragsparteien einander über ihre Zollverwaltungen bei der Prüfung der Echtheit der Warenverkehrsbescheinigungen EUR.1 und EUR‑MED, der Ursprungserklärungen und der Ursprungserklärungen EUR‑MED sowie der Richtigkeit der Angaben in diesen Nachweisen.
+<sup>2.</sup> Ein Lieferant, der eine Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und aller Rechnungen, Lieferscheine oder anderen Handelspapiere, denen diese Erklärung beigefügt ist, sowie die in Artikel 29 Absatz 6 genannten Unterlagen mindestens drei Jahre lang aufzubewahren.
 
-###### Art. 32 Prüfung der Ursprungsnachweise
+Ein Lieferant, der eine Langzeit-Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und aller Rechnungen, Lieferscheine oder anderen Handelspapiere, die sich auf die im Rahmen der betreffenden Erklärung an einen Kunden gelieferten Waren beziehen, sowie die in Artikel 29 Absatz 6 genannten Unterlagen mindestens drei Jahre lang aufzubewahren. Diese Frist beginnt mit dem Tag, an dem die Geltungsdauer der Langzeit-Lieferantenerklärung endet.
+
+<sup>3.</sup>
+
+Für die Zwecke von Absatz 1 umfassen die «Unterlagen zum Nachweis der Ursprungseigenschaft» unter anderem:
+
+- a) den unmittelbaren Nachweis der vom Ausführer oder Lieferanten angewandten Verfahren zur Herstellung des Erzeugnisses, z. B. aufgrund seiner geprüften Bücher oder seiner internen Buchführung;
+- b) Belege über die Ursprungseigenschaft der bei der Herstellung verwendeten Vormaterialien, die in der Vertragspartei nach Massgabe der nationalen Rechtsvorschriften ausgestellt oder ausgefertigt worden sind;
+- c) Belege über die Be- oder Verarbeitung von Vormaterialien in der betreffenden Vertragspartei, die in der Vertragspartei nach Massgabe der nationalen Rechtsvorschriften ausgestellt oder ausgefertigt worden sind;
+- d) Ursprungserklärungen oder Warenverkehrsbescheinigungen EUR.1 zum Nachweis der Ursprungseigenschaft der verwendeten Vormaterialien, die in der Vertragspartei nach Massgabe der nationalen Rechtsvorschriften ausgestellt oder ausgefertigt worden sind;
+- e) geeignete Belege über die nach Artikel 13 und 14 ausserhalb der Vertragsparteien vorgenommenen Be- oder Verarbeitungen zum Nachweis dafür, dass die Voraussetzungen nach diesen Artikeln erfüllt sind.
+
+<sup>4.</sup> Die Zollbehörden der ausführenden Vertragspartei, die Warenverkehrsbescheinigungen EUR.1 ausstellen, haben das in Artikel 20 Absatz 2 genannte Antragsformblatt mindestens drei Jahre lang aufzubewahren.
+
+<sup>5.</sup> Die Zollbehörden der einführenden Vertragspartei haben die ihnen vorgelegten Ursprungserklärungen und Warenverkehrsbescheinigungen EUR.1 mindestens drei Jahre lang aufzubewahren.
+
+<sup>6.</sup> Die Lieferantenerklärung zum Nachweis der in einer Vertragspartei an den verwendeten Vormaterialien vorgenommenen Be- oder Verarbeitungen wird, sofern sie in dieser Vertragspartei ausgefertigt worden ist, einer der in Artikel 18 Absatz 3, Artikel 20 Absatz 3 und Artikel 29 Absatz 6 genannten Unterlagen zum Nachweis dafür gleichgestellt, dass Erzeugnisse, für die eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung vorliegt, tatsächlich als Ursprungserzeugnisse dieser Vertragspartei angesehen werden können und sie die übrigen Voraussetzungen in dieser Anlage erfüllen.
+
+###### Art. 32 Streitbeilegung
+
+Streitigkeiten im Zusammenhang mit den Prüfungsverfahren nach Artikel 34 und 35, die zwischen den Zollbehörden, die um eine Prüfung ersucht haben, und den für diese Prüfung zuständigen Zollbehörden entstehen, sind der in dem jeweiligen Abkommen eingerichteten bilateralen Stelle vorzulegen. Streitigkeiten, die nicht im Zusammenhang mit dem Prüfungsverfahren der Artikel 34 und 35, sondern mit der Auslegung dieses Übereinkommens entstehen, sind dem Gemischten Ausschuss vorzulegen.
+
+Streitigkeiten zwischen dem Einführer und den Zollbehörden der einführenden Vertragspartei sind stets nach dem Recht dieser Vertragspartei beizulegen.
+
+# Titel VII: Zusammenarbeit der Verwaltungen
+
+###### Art. 33 Notifizierung und Zusammenarbeit
+
+<sup>1.</sup> Die Zollbehörden der Vertragsparteien übermitteln einander die Musterabdrücke der Stempel, die ihre Zollstellen bei der Ausstellung der Warenverkehrsbescheinigungen EUR.1 verwenden, sowie die Muster für ermächtigten Ausführern erteilte Bewilligungsnummern und teilen einander die Anschriften der Zollbehörden mit, die für die Prüfung dieser Bescheinigungen und der Ursprungserklärungen zuständig sind.
+
+<sup>2.</sup> Um die ordnungsgemässe Anwendung dieses Übereinkommens zu gewährleisten, unterstützen die Vertragsparteien einander über ihre Zollverwaltungen bei der Prüfung der Echtheit der Warenverkehrsbescheinigungen EUR.1, der Ursprungserklärungen und der Lieferantenerklärungen sowie der Richtigkeit der Angaben in diesen Nachweisen.
+
+###### Art. 34 Prüfung der Ursprungsnachweise
 
 <sup>1.</sup> Eine nachträgliche Prüfung der Ursprungsnachweise erfolgt stichprobenweise oder immer dann, wenn die Zollbehörden der einführenden Vertragspartei begründete Zweifel an der Echtheit der Papiere, der Ursprungseigenschaft der betreffenden Erzeugnisse oder der Erfüllung der übrigen Voraussetzungen dieses Übereinkommens haben.
 
-<sup>2.</sup> Für die Zwecke der Durchführung des Absatzes 1 senden die Zollbehörden der einführenden Vertragspartei die Warenverkehrsbescheinigung EUR.1 oder EUR‑MED und die Rechnung, wenn sie vorgelegt worden ist, die Ursprungserklärung oder die Ursprungserklärung EUR‑MED oder eine Kopie dieser Papiere an die Zollbehörden der ausführenden Vertragspartei zurück, gegebenenfalls unter Angabe der Gründe für das Ersuchen um Prüfung. Zur Begründung des Ersuchens um nachträgliche Prüfung übermitteln sie alle Unterlagen und teilen alle ihnen bekannten Umstände mit, die auf die Unrichtigkeit der Angaben in dem Ursprungsnachweis schliessen lassen.
+<sup>2.</sup> Im Fall eines Ersuchens um nachträgliche Prüfung senden die Zollbehörden der einführenden Vertragspartei die Warenverkehrsbescheinigung EUR.1 und die Rechnung, wenn sie vorgelegt worden ist, die Ursprungserklärung oder eine Kopie dieser Papiere an die Zollbehörden der ausführenden Vertragspartei zurück, gegebenenfalls unter Angabe der Gründe für das Ersuchen um nachträgliche Prüfung. Zur Begründung des Ersuchens um nachträgliche Prüfung übermitteln sie alle Unterlagen und teilen alle bekannten Umstände mit, die auf die Unrichtigkeit der Angaben in dem Ursprungsnachweis schliessen lassen.
 
-<sup>3.</sup> Die Prüfung wird von den Zollbehörden der ausführenden Vertragspartei durchgeführt. Sie sind befugt, zu diesem Zweck die Vorlage jeglicher Beweismittel zu verlangen und jede Art von Überprüfung der Buchführung des Ausführers oder jede sonstige von ihnen für zweckdienlich erachtete Kontrolle durchzuführen.
+<sup>3.</sup> Die Prüfung wird von den Zollbehörden der ausführenden Vertragspartei durchgeführt. Sie sind berechtigt, zu diesem Zweck die Vorlage von Beweismitteln zu verlangen und jede Art von Überprüfung der Buchführung des Ausführers oder jede sonstige von ihnen für zweckdienlich erachtete Kontrolle durchzuführen.
 
 <sup>4.</sup> Beschliessen die Zollbehörden der einführenden Vertragspartei, bis zum Eingang des Ergebnisses der Nachprüfung die Präferenzbehandlung für die betreffenden Erzeugnisse nicht zu gewähren, so bieten sie dem Einführer an, die Erzeugnisse vorbehaltlich der für notwendig erachteten Sicherungsmassnahmen freizugeben.
 
-<sup>5.</sup> Das Ergebnis der Prüfung ist den Zollbehörden, die um die Prüfung ersucht haben, so bald wie möglich mitzuteilen. Anhand dieses Ergebnisses muss sich eindeutig feststellen lassen, ob die Papiere echt sind und ob die Erzeugnisse als Ursprungserzeugnisse einer der Vertragsparteien angesehen werden können und die übrigen Voraussetzungen dieses Übereinkommens erfüllt sind.
+<sup>5.</sup> Das Ergebnis dieser Prüfung ist den Zollbehörden, die um die Prüfung ersucht haben, so bald wie möglich mitzuteilen. Anhand dieser Ergebnisse muss sich eindeutig feststellen lassen, ob die Papiere echt sind und ob die Erzeugnisse als Ursprungserzeugnisse einer der Vertragsparteien angesehen werden können und die übrigen Voraussetzungen dieses Übereinkommens erfüllt sind.
 
-<sup>6.</sup> Ist im Falle begründeter Zweifel zehn Monate nach dem Datum des Ersuchens um nachträgliche Prüfung noch keine Antwort eingegangen oder enthält die Antwort keine ausreichenden Angaben, um über die Echtheit des betreffenden Papiers oder den tatsächlichen Ursprung der Erzeugnisse entscheiden zu können, so lehnen die ersuchenden Zollbehörden die Berechtigung zur Präferenzbehandlung ab, es sei denn, dass aussergewöhnliche Umstände vorliegen.
+<sup>6.</sup> Ist bei begründeten Zweifeln nach Ablauf von zehn Monaten nach dem Datum des Ersuchens um nachträgliche Prüfung noch keine Antwort erfolgt oder enthält die Antwort keine ausreichenden Angaben, um über die Echtheit des betreffenden Papiers oder den tatsächlichen Ursprung der Erzeugnisse entscheiden zu können, so lehnen die ersuchenden Zollbehörden die Gewährung der Präferenzbehandlung ab, es sei denn, dass aussergewöhnliche Umstände vorliegen.
 
-###### Art. 33 Streitbeilegung
+###### Art. 35 Prüfung der Lieferantenerklärungen
 
-Streitigkeiten im Zusammenhang mit den Prüfungsverfahren des Artikels 32, die zwischen den Zollbehörden, die um eine Prüfung ersucht haben, und den für diese Prüfung zuständigen Zollbehörden entstehen, sind der in dem jeweiligen Abkommen eingerichteten bilateralen Stelle vorzulegen. Streitigkeiten, die nicht im Zusammenhang mit dem Prüfungsverfahren des Artikels 32, sondern mit der Auslegung dieses Übereinkommens entstehen, sind dem Gemischten Ausschuss vorzulegen.
+<sup>1.</sup> Eine nachträgliche Prüfung der Lieferantenerklärung bzw. der Langzeit‑Lieferantenerklärung kann stichprobenweise oder immer dann erfolgen, wenn die Zollbehörden einer Vertragspartei, in der die Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt worden ist, begründete Zweifel an der Echtheit des Papiers oder der Richtigkeit der Angaben in diesem Papier haben.
 
-Streitigkeiten zwischen dem Einführer und den Zollbehörden der einführenden Vertragspartei sind stets nach dem Recht des Einfuhrlandes beizulegen.
+<sup>2.</sup> Für die Zwecke der Durchführung des Absatzes 1 senden die Zollbehörden der in Absatz 1 genannten Vertragspartei die Lieferantenerklärung bzw. die Langzeit-Lieferantenerklärung und die Rechnungen, Lieferscheine oder anderen Handelspapiere, die sich auf die im Rahmen einer solchen Erklärung gelieferten Waren beziehen, an die Zollbehörden der Vertragspartei zurück, in der die Erklärung ausgefertigt wurde, gegebenenfalls unter Angabe der sachlichen oder formalen Gründe, die ein Ersuchen um Prüfung rechtfertigen.
 
-###### Art. 34 Sanktionen
+Zur Begründung des Ersuchens um nachträgliche Prüfung übermitteln sie alle Unterlagen und teilen alle ihnen bekannten Umstände mit, die auf die Unrichtigkeit der in der Lieferantenerklärung bzw. Langzeit‑Lieferantenerklärung gemachten Angaben schliessen lassen.
 
-Sanktionen werden gegen jede Person angewandt, die ein Schriftstück mit sachlich falschen Angaben anfertigt oder anfertigen lässt, um die Präferenzbehandlung für ein Erzeugnis zu erlangen.
+<sup>3.</sup> Die Prüfung wird von den Zollbehörden der Vertragspartei durchgeführt, in der die Lieferantenerklärung bzw. die Langzeit‑Lieferantenerklärung ausgefertigt wurde. Diese sind berechtigt, zu diesem Zweck die Vorlage von Beweismitteln zu verlangen und jede Art von Überprüfung der Buchführung des Lieferanten oder sonstige von ihnen für zweckdienlich erachtete Kontrollen durchzuführen.
 
-###### Art. 35 Freizonen
+<sup>4.</sup> Das Ergebnis dieser Prüfung ist den Zollbehörden, die um die Prüfung ersucht haben, so bald wie möglich mitzuteilen. Anhand dieses Ergebnisses muss sich eindeutig feststellen lassen, ob die Angaben in der Lieferantenerklärung oder Langzeit‑Lieferantenerklärung richtig sind; ferner muss es den Zollbehörden möglich sein festzustellen, ob und inwieweit eine solche Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt werden konnte.
 
-<sup>1.</sup> Die Vertragsparteien treffen alle erforderlichen Massnahmen, um sicherzustellen, dass Erzeugnisse mit Ursprungsnachweis, die während ihrer Beförderung zeitweilig in einer Freizone in ihrem Gebiet verbleiben, dort nicht ausgetauscht oder anderen als den üblichen auf die Erhaltung eines guten Zustands gerichteten Behandlungen unterzogen werden.
+###### Art. 36 Sanktionen
 
-<sup>2.</sup> Abweichend von Absatz 1 stellen die zuständigen Behörden in Fällen, in denen Ursprungserzeugnisse einer Vertragspartei mit Ursprungsnachweis in eine Freizone eingeführt und dort einer Behandlung oder Bearbeitung unterzogen werden, auf Antrag des Ausführers eine neue Warenverkehrsbescheinigung EUR.1 oder EUR‑MED aus, wenn die Behandlung oder Bearbeitung im Einklang mit diesem Übereinkommen ist.
+Jede Vertragspartei sieht die Auferlegung straf-, zivil- oder verwaltungsrechtlicher Sanktionen bei Verstössen gegen ihre Rechtsvorschriften vor, die mit diesem Übereinkommen in Zusammenhang stehen.
+
+# Titel VIII: Anwendung der Anlage I
+
+###### Art. 37 Europäischer Wirtschaftsraum
+
+Erzeugnisse mit Ursprung im Europäischen Wirtschaftsraum (EWR) im Sinne des Protokolls Nr. 4 zum Abkommen über den Europäischen Wirtschaftsraum gelten als Erzeugnisse mit Ursprung in der Europäischen Union, in Island, Liechtenstein oder Norwegen (im Folgenden «EWR-Staaten»), wenn sie aus der Europäischen Union, Island, Liechtenstein oder Norwegen in eine Vertragspartei, die nicht dem EWR angehört, ausgeführt werden, sofern zwischen der einführenden Vertragspartei und den EWR-Staaten Freihandelsabkommen Anwendung finden.
+
+###### Art. 38 Liechtenstein
+
+Unbeschadet des Artikels 2 gilt – wegen der Zollunion zwischen der Schweiz und Liechtenstein – ein Erzeugnis mit Ursprung in Liechtenstein als Erzeugnis mit Ursprung in der Schweiz.
+
+###### Art. 39 Republik San Marino
+
+Unbeschadet des Artikels 2 gilt – wegen der Zollunion zwischen der Europäischen Union und der Republik San Marino – ein Erzeugnis mit Ursprung in der Republik San Marino als Erzeugnis mit Ursprung in der Europäischen Union.
+
+###### Art. 40 Fürstentum Andorra
+
+Unbeschadet des Artikels 2 gilt – wegen der Zollunion zwischen der Europäischen Union und dem Fürstentum Andorra – ein Erzeugnis mit Ursprung im Fürstentum Andorra, das in die Kapitel 25 bis 97 des Harmonisierten Systems einzureihen ist, als Erzeugnis mit Ursprung in der Europäischen Union.
+
+###### Art. 41 Ceuta und Melilla
+
+<sup>1.</sup> Für die Zwecke dieses Übereinkommens schliesst der Begriff «Europäische Union» Ceuta und Melilla nicht ein.
+
+<sup>2.</sup> Erzeugnisse mit Ursprung in einer anderen Vertragspartei als der Europäischen Union erhalten bei der Einfuhr nach Ceuta und Melilla in jeder Hinsicht die gleiche Zollbehandlung wie diejenige, die nach Massgabe des Protokolls Nr. 2 zur Akte über die Bedingungen des Beitritts des Königreichs Spanien und der Portugiesischen Republik und die Anpassung der Verträge[^9] für Erzeugnisse mit Ursprung im Zollgebiet der Europäischen Union gewährt wird. Die Vertragsparteien mit Ausnahme der Europäischen Union gewähren bei der Einfuhr von unter dieses Abkommen fallenden Erzeugnissen mit Ursprung in Ceuta und Melilla die gleiche Zollbehandlung wie diejenige, die für aus der Europäischen Union eingeführte Erzeugnisse mit Ursprung in der Union gewährt wird.
+
+<sup>3.</sup> Für die Zwecke des Absatzes 2 des vorliegenden Artikels betreffend Ursprungserzeugnisse Ceutas und Melillas gilt dieses Übereinkommen sinngemäss und vorbehaltlich der besonderen Bestimmungen des Anhangs V.
+
+###### Art. 42 Übergangsbestimmungen
+
+<sup>(1)</sup> Anlage I des Übereinkommens in der im ABl. L 54/4 vom 26. Februar 2013 veröffentlichten Fassung gilt bis zum 31. Dezember 2025 zwischen den Vertragsparteien des Übereinkommens parallel zu der vorliegenden Anlage.
+
+<sup>(2)</sup> Ursprungsnachweise, die vor dem 1. Januar 2025 im Einklang mit den Regeln für die optionale Anwendung des Übereinkommens bis zum Abschluss und Inkrafttreten der Änderung des Übereinkommens (im Folgenden «Übergangsregeln für den Ursprung») ausgestellt oder ausgefertigt wurden und nach diesem Zeitpunkt, aber innerhalb ihrer Geltungsdauer vorgelegt werden, werden für die Gewährung einer Präferenzbehandlung bei der Einfuhr von Erzeugnissen angenommen, die sich am 1. Januar 2025 entweder im Versandverfahren befinden oder in ein besonderes Verfahren unter zollamtlicher Überwachung übergeführt wurden. Diese Erzeugnisse dürfen für die Kumulierung gemäss Artikel 7 verwendet werden.
+
+<sup>(3)</sup> Bei einer verspäteten Vorlage von Ursprungsnachweisen, die vor dem 1. Januar 2025 im Einklang mit den Übergangsregeln für den Ursprung ausgestellt oder ausgefertigt wurden, gelten Artikel 23 Absätze 2 und 3 für die in Absatz 2 dieses Artikels genannten Erzeugnisse.
+
+<sup>(4)</sup> Ursprungsnachweise, die vor dem Tag des Inkrafttretens der Änderung der bilateralen Protokolle zwischen den Vertragsparteien durch Aufnahme eines Verweises auf das Übereinkommen in der zuletzt geänderten Fassung im Einklang mit Anlage I des Übereinkommens in der im ABl. L 54/4 vom 26. Februar 2013 veröffentlichten Fassung ausgestellt oder ausgefertigt oder im Einklang mit den Ursprungsregeln in den dem Übereinkommen vorausgehenden Protokollen ausgestellt wurden und nach dem genannten Zeitpunkt vorgelegt werden, werden innerhalb ihrer Geltungsdauer für die Gewährung einer Präferenzbehandlung bei der Einfuhr von Erzeugnissen angenommen, die sich zu diesem Zeitpunkt im Versandverfahren befinden oder in ein besonderes Verfahren unter zollamtlicher Überwachung übergeführt wurden. Bei einer verspäteten Vorlage dieser Nachweise gelten Artikel 23 Absätze 2 und 3.
+
+<sup>(5)</sup> Ursprungsnachweise, die vor dem 1. Januar 2026 im Einklang mit Absatz 1 oder im Einklang mit den in den dem Übereinkommen vorausgehenden Protokollen enthaltenen Ursprungsregeln ausgestellt oder ausgefertigt wurden und innerhalb ihrer Geltungsdauer nach diesem Zeitpunkt vorgelegt werden, werden für die Gewährung einer Präferenzbehandlung bei der Einfuhr von Erzeugnissen angenommen, die sich am 1. Januar 2026 entweder im Versandverfahren befinden oder in ein besonderes Verfahren unter zollamtlicher Überwachung übergeführt wurden. Bei einer verspäteten Vorlage dieser Nachweise gelten Artikel 23 Absätze 2 und 3.
+
+<sup>(6)</sup> Für die Zwecke der Prüfung gelten Artikel 33 Absatz 2, Artikel 34 und gegebenenfalls Artikel 35 auch für Ursprungsnachweise, die im Einklang mit den Übergangsregeln für den Ursprung ausgestellt oder ausgefertigt wurden, und für Ursprungsnachweise, die im Einklang mit den vor dem 1. Januar 2025 anwendbaren dem Übereinkommen vorausgehenden Protokollen ausgestellt oder ausgefertigt wurden.
+
+<sup>(7)</sup> Für die Zwecke der Prüfung gelten Artikel 33 Absatz 2 und Artikel 34 auch, wenn das Ersuchen um Prüfung nach dem 1. Januar 2026 oder nach dem Tag des Inkrafttretens der Änderung der bilateralen Protokolle zwischen den Vertragsparteien zur Aufnahme eines Verweises auf das Übereinkommen in der zuletzt geänderten Fassung für Ursprungsnachweise gestellt wird, die im Einklang mit Anlage I zum Übereinkommen in der im ABl. L 54/4 vom 26. Februar 2013 veröffentlichten Fassung und den dem Übereinkommen vorausgehenden Protokollen ausgestellt oder ausgefertigt wurden.
+
+<sup>(8)</sup> Die Vertragsparteien unterrichten einander alle vier Monate über die Europäische Kommission über den Stand der Aktualisierung ihrer bilateralen Protokolle bezüglich der Aufnahme des Verweises auf das Übereinkommen in seiner zuletzt geänderten Fassung sowie über die Massnahmen, die sie getroffen haben, um sicherzustellen, dass die Regeln des Übereinkommens, geändert durch den Beschluss Nr. 1/2023 des Gemischten Ausschusses wirksam ab dem 1. Januar 2026 angewandt werden.
+
+<sup>(9)</sup> Die im Einklang mit dieser Anlage ausgestellten Warenverkehrsbescheinigungen EUR.1 enthalten in Feld 7 die Erklärung in englischer Sprache «REVISED RULES». Diese Erklärung wird auch am Ende der im Einklang mit dieser Anlage ausgefertigten Ursprungserklärung angefügt. Die Erklärung ist den Ursprungsnachweisen bis zum 31. Dezember 2025 hinzuzufügen.
 
 Anhang I
 
 # Einleitende Bemerkungen zur Liste in Anhang II
 
-## Bemerkung 1
+Bemerkung 1 – Allgemeine Einleitung
 
-In der Liste sind für alle Erzeugnisse die Bedingungen festgelegt, die zu erfüllen sind, damit diese Erzeugnisse als in ausreichendem Masse be- oder verarbeitet im Sinne des Artikels 5 dieser Anlage gelten.
+In der Liste sind für alle Erzeugnisse die Bedingungen festgelegt, die zu erfüllen sind, damit diese Erzeugnisse als in ausreichendem Masse be- oder verarbeitet im Sinne von Artikel 4 des Titels II der Anlage I angesehen werden können. Je nach Erzeugnis gibt es vier verschiedene Arten von Regeln:
 
-## Bemerkung 2
+- a) durch die Be- oder Verarbeitung wird ein Höchstanteil an Vormaterialien ohne Ursprungseigenschaft nicht überschritten;
+- b) infolge der Be- oder Verarbeitung ist das betreffende Erzeugnis in eine andere vierstellige Position oder sechsstellige Unterposition des Harmonisierten Systems einzureihen als die vierstellige Position oder sechsstellige Unterposition des Harmonisierten Systems der verwendeten Vormaterialien;
+- c) es findet ein bestimmter Be- oder Verarbeitungsvorgang statt;
+- d) die Be- oder Verarbeitung erfolgt mit vollständig gewonnenen oder hergestellten Vormaterialien.
 
-- 2.1 Die ersten beiden Spalten in dieser Liste beschreiben die gewonnenen oder hergestellten Erzeugnisse. In der ersten Spalte steht die Position oder das Kapitel nach dem Harmonisierten System, in der zweiten Spalte die Warenbezeichnung, die im Harmonisierten System für diese Position oder dieses Kapitel verwendet wird. Für jede Eintragung in den ersten beiden Spalten ist in Spalte 3 oder 4 eine Regel vorgesehen. Steht vor der Eintragung in der ersten Spalte ein «ex», so bedeutet dies, dass die Regel in Spalte 3 oder 4 nur für jenen Teil der Position oder des Kapitels gilt, der in Spalte 2 genannt ist.
-- 2.2 In Spalte 1 sind in bestimmten Fällen mehrere Positionen zusammengefasst oder Kapitel angeführt; dementsprechend ist die zugehörige Warenbezeichnung in Spalte 2 in allgemeiner Form enthalten. Die daneben stehende Regel in Spalte 3 oder 4 bezieht sich dann auf alle Waren, die nach dem Harmonisierten System in die Positionen des Kapitels oder in jede der Positionen einzureihen sind, die in Spalte 1 zusammengefasst sind.
-- 2.3 Wenn in der Liste verschiedene Regeln angeführt sind, die auf verschiedene Erzeugnisse einer Position anzuwenden sind, enthält jede Eintragung die Bezeichnung jenes Teils der Position, auf die sich die daneben stehende Regel in Spalte 3 oder 4 bezieht.
-- 2.4 Sind zu einer Eintragung in den ersten beiden Spalten Regeln sowohl in Spalte 3 als auch in Spalte 4 angeführt, so kann der Ausführer zwischen der Regel in Spalte 3 und der Regel in Spalte 4 wählen. Ist in Spalte 4 keine Ursprungsregel angeführt, so ist die Regel in Spalte 3 anzuwenden.
+Bemerkung 2 – Aufbau der Liste
 
-## Bemerkung 3
+- 2.1. Die ersten beiden Spalten in der Liste beschreiben die hergestellten Erzeugnisse. In Spalte 1 steht die Position oder das Kapitel nach dem Harmonisierten System, in Spalte 2 die Warenbezeichnung, die im Harmonisierten System für diese Position oder dieses Kapital verwendet wird. Für jede Eintragung in den ersten beiden Spalten ist in Spalte 3 eine Regel vorgesehen. Steht vor der Eintragung in Spalte 1 ein «ex», so bedeutet dies, dass die Regel in Spalte 3 nur für jenen Teil der Position oder des Kapitels gilt, der in Spalte 2 genannt ist.
+- 2.2. In Spalte 1 sind in bestimmten Fällen mehrere Positionen zusammengefasst oder Kapitel angeführt; dementsprechend ist die zugehörige Warenbezeichnung in Spalte 2 in allgemeiner Form enthalten. Die entsprechende Regel in Spalte 3 bezieht sich dann auf alle Erzeugnisse, die nach dem Harmonisierten System in die Positionen des Kapitels oder in jede der Positionen einzureihen sind, die in Spalte 1 zusammengefasst sind.
+- 2.3. Sind in dieser Liste verschiedene Regeln angeführt, die auf verschiedene Erzeugnisse einer Position anzuwenden sind, so enthält jede Eintragung die Bezeichnung jenes Teils der Position, auf die sich die entsprechende Regel in Spalte 3 bezieht.
+- 2.4. Sind in Spalte 3 zwei alternative, durch «oder» getrennte Regeln angeführt, so kann der Ausführer zwischen diesen wählen.
 
-- 3.1 Die Vorschriften des Artikels 5 dieser Anlage für Erzeugnisse, die die Ursprungseigenschaft erworben haben und zur Herstellung anderer Erzeugnisse verwendet werden, gelten ohne Rücksicht darauf, ob die Ursprungseigenschaft in dem Unternehmen erworben wurde, in dem diese Erzeugnisse verwendet werden, oder in einem anderen Unternehmen in einer der Vertragsparteien.
-- *Beispiel:*
-- Ein Motor der Position 8407, für den die Regel vorsieht, dass der Wert der verwendbaren Vormaterialien ohne Ursprungseigenschaft 40 Prozent des Ab‑Werk-Preises nicht übersteigen darf, wird aus «vorgeschmiedetem, legiertem Stahl» der Position ex 7224 hergestellt.
-- Wenn dieser vorgeschmiedete Stahl in der Europäischen Union aus einem Ingot ohne Ursprungseigenschaft geschmiedet wurde, hat er bereits die Ursprungseigenschaft durch die Regel der Position ex 7224 dieser Liste erworben. Bei der Berechnung der Wertanteile für den Motor kann der geschmiedete Stahl daher als Ursprungserzeugnis angerechnet werden, ohne Rücksicht darauf, ob er in demselben Unternehmen oder in einem anderen Unternehmen in der Europäischen Union hergestellt wurde. Der Wert des Ingots ohne Ursprungseigenschaft wird daher nicht zu den bei der Herstellung des Motors verwendeten Vormaterialien gerechnet.
-- 3.2 Die Regel in dieser Liste legt das Mindestausmass der erforderlichen Be- oder Verarbeitungen fest, und ein darüber hinausgehender Herstellungsvorgang verleiht gleichfalls die Ursprungseigenschaft; umgekehrt verleiht ein weniger weit gehender Herstellungsvorgang nicht die Ursprungseigenschaft. Wenn daher eine Regel vorsieht, dass Vormaterial ohne Ursprungseigenschaft einer bestimmten Verarbeitungsstufe verwendet werden kann, ist die Verwendung von Vormaterial dieser Art auf einer niedrigeren Verarbeitungsstufe zulässig, nicht aber die Verwendung von solchem Vormaterial auf einer höheren Verarbeitungsstufe.
-- 3.3 Besagt eine Regel, dass «Vormaterialien jeder Position» verwendet werden können, so können unbeschadet der Bemerkung 3.2 Vormaterialien jeder Position (auch Vormaterialien derselben Bezeichnung und Position wie die hergestellte Ware) verwendet werden, sofern die besonderen Beschränkungen beachtet werden, die die Regel gegebenenfalls enthält.
-- Jedoch bedeutet der Ausdruck «Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien der Position ...» oder «Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien derselben Position wie der hergestellten Ware», dass Vormaterialien jeder Position verwendet werden können, mit Ausnahme derjenigen mit derselben Warenbeschreibung wie die, die sich aus Spalte 2 ergibt.
-- 3.4 Sieht eine Regel in der Liste vor, dass ein Erzeugnis aus mehr als einem Vormaterial hergestellt werden kann, so bedeutet dies, dass eines oder mehrere dieser Vormaterialien verwendet werden können; es müssen aber nicht alle verwendet werden.
-- *Beispiel:*
-- Die Regel für Gewebe der Positionen 5208 bis 5212 sieht vor, dass natürliche Fasern verwendet werden können, dass aber chemische Vormaterialien – neben anderen – ebenfalls verwendet werden können. Das bedeutet nicht, dass beide verwendet werden müssen; man kann sowohl die einen als auch die anderen oder beide verwenden.
-- 3.5 Sieht eine Regel in der Liste vor, dass ein Erzeugnis aus einem bestimmten Vormaterial hergestellt werden muss, so schliesst diese Bedingung die Verwendung anderer Vormaterialien nicht aus, die ihrer Natur nach nicht unter diese Regel fallen können (bezüglich Textilien siehe auch Bemerkung 6.2).
-- *Beispiel:*
-- Die Regel für zubereitete Lebensmittel der Position 1904 schliesst die Verwendung von Getreide und seinen Folgeprodukten ausdrücklich aus, verhindert aber nicht die Verwendung von Salzen, Chemikalien und anderen Zusätzen, die nicht aus Getreide hergestellt werden.
-- Dies gilt jedoch nicht für Erzeugnisse, die zwar nicht aus einem bestimmten in der Liste aufgeführten Vormaterial hergestellt werden können, wohl aber aus einem gleichartigen Vormaterial auf einer niedrigeren Verarbeitungsstufe.
-- *Beispiel:*
-- Bei einem aus Vliesstoff hergestellten Kleidungsstück des ex-Kapitels 62 ist nur die Verwendung von Garnen ohne Ursprungseigenschaft zulässig; obwohl Vliesstoffe normalerweise nicht aus Garnen hergestellt werden können, darf man jedoch nicht von Vliesstoffen ausgehen. In solchen Fällen müsste das zulässige Vormaterial normalerweise eine Stufe vor dem Garn liegen, d.h. auf der Stufe der Fasern.
-- 3.6 Sind in einer Regel in der Liste als Höchstwert für die zulässigen Vormaterialien ohne Ursprungseigenschaft zwei Vomhundertsätze vorgesehen, so dürfen diese nicht zusammengezählt werden. Der Gesamtwert aller Vormaterialien ohne Ursprungseigenschaft darf den höchsten der vorgesehenen Vomhundertsätze niemals überschreiten. Darüber hinaus dürfen die einzelnen Vomhundertsätze bezüglich der jeweiligen Vormaterialien, für die sie vorgesehen sind, nicht überschritten werden.
+Bemerkung 3 – Beispiele zur richtigen Anwendung der Regeln
 
-## Bemerkung 4
+- 3.1. Die Bestimmungen des Artikels 4 des Titels II der Anlage I betreffend Erzeugnisse, welche die Ursprungseigenschaft erworben haben und bei der Herstellung anderer Erzeugnisse verwendet werden, gelten ohne Rücksicht darauf, ob diese Ursprungseigenschaft in dem Unternehmen erworben wurde, in dem diese Erzeugnisse verwendet werden, oder in einem anderen Unternehmen in einer Vertragspartei.
+- 3.2. Gemäss Artikel 6 des Titels II der Anlage I muss die vorgenommene Be- oder Verarbeitung über die in diesem Artikel aufgelisteten Vorgänge hinausgehen. Andernfalls kann keine Präferenzzollbehandlung gewährt werden, auch wenn die in nachstehender Liste genannten Bedingungen erfüllt sind.
+- Vorbehaltlich Artikel 6 des Titels II der Anlage I legen die Regeln in der Liste das Mindestausmass der erforderlichen Be- oder Verarbeitungen fest, ein darüber hinausgehender Bearbeitungsvorgang verleiht gleichfalls die Ursprungseigenschaft; umgekehrt verleiht ein weniger weit gehender Herstellungsvorgang nicht die Ursprungseigenschaft.
+- Wenn daher eine Regel vorsieht, dass Vormaterial ohne Ursprungseigenschaft einer bestimmten Verarbeitungsstufe verwendet werden kann, ist auch die Verwendung von Vormaterial dieser Art auf einer niedrigeren Verarbeitungsstufe zulässig, nicht aber die Verwendung von solchem Vormaterial auf einer höheren Verarbeitungsstufe.
+- Wenn eine Regel vorsieht, dass Vormaterial ohne Ursprungseigenschaft einer bestimmten Verarbeitungsstufe nicht verwendet werden kann, ist die Verwendung von Vormaterial dieser Art auf einer niedrigeren Verarbeitungsstufe zulässig, nicht aber die Verwendung von solchem Vormaterial auf einer höheren Verarbeitungsstufe.
+- Beispiel: Sieht die Listenregel für Kapitel 19 vor, dass «Vormaterialien ohne Ursprungseigenschaft der Positionen 1101 bis 1108 20 v. H. des Gewichts nicht überschreiten darf», so ist die Verwendung (also die Einfuhr) von Getreide des Kapitels 10 (Vormaterialien auf einer niedrigeren Verarbeitungsstufe) uneingeschränkt zulässig.
+- 3.3. Wenn eine Regel das «Herstellen aus Vormaterialien jeder Position» erlaubt, können unbeschadet der Bemerkung 3.2 Vormaterialien jeder Position (auch Vormaterialien der Position der hergestellten Ware mit derselben Warenbezeichnung) verwendet werden, wenn die besonderen Beschränkungen beachtet werden, die die Regel gegebenenfalls enthält.
+- Jedoch bedeutet der Ausdruck «Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien der Position …» oder «Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien derselben Position wie der hergestellten Ware», dass Vormaterialien jeder Position verwendet werden können, mit Ausnahme derjenigen, die dieselbe Warenbezeichnung haben wie die, die sich aus Spalte 2 ergibt.
+- 3.4. Wenn eine Regel in der Liste vorsieht, dass ein Erzeugnis aus mehr als einem Vormaterial hergestellt werden kann, bedeutet dies, dass eines oder mehrere dieser Vormaterialien verwendet werden können. Es müssen aber nicht alle verwendet werden.
+- 3.5. Wenn eine Regel in der Liste vorsieht, dass ein Erzeugnis aus einem bestimmten Vormaterial hergestellt werden muss, so schliesst diese Bedingung die Verwendung anderer Vormaterialien nicht aus, die ihrer Natur nach nicht unter diese Regel fallen können.
+- 3.6. Sind in einer Regel in dieser Liste als Höchstwert für die zulässigen Vormaterialien ohne Ursprungseigenschaft zwei Vomhundertsätze vorgesehen, so dürfen diese nicht zusammengezählt werden. Der Gesamtwert aller Vormaterialien ohne Ursprungseigenschaft darf den höheren der vorgesehenen Vomhundertsätze niemals überschreiten. Darüber hinaus dürfen die einzelnen Vomhundertsätze bezüglich der jeweiligen Vormaterialien, für die sie vorgesehen sind, nicht überschritten werden.
 
-- 4.1 Der in der Liste verwendete Begriff «natürliche Fasern» bezieht sich auf alle Fasern, die nicht künstlich oder synthetisch sind. Er ist auf die Verarbeitungsstufen vor dem Spinnen beschränkt und schliesst auch Abfälle ein; soweit nichts Gegenteiliges bestimmt ist, umfasst er daher auch Fasern, die gekrempelt, gekämmt oder auf andere Weise bearbeitet, aber noch nicht gesponnen sind.
-- 4.2. Der Begriff «natürliche Fasern» umfasst Rosshaar der Position 0511, Seide der Positionen 5002 und 5003, Wolle, feine und grobe Tierhaare der Positionen 5101 bis 5105, Baumwolle der Positionen 5201 bis 5203 und andere pflanzliche Spinnstoffe der Positionen 5301 bis 5305.
-- 4.3 Die Begriffe «Spinnmasse», «chemische Materialien» und «Materialien für die Papierherstellung» stehen in der Liste als Beispiel für alle nicht in die Kapitel 50 bis 63 einzureihenden Vormaterialien, die für die Herstellung künstlicher oder synthetischer Fasern oder Garne oder solcher aus Papier verwendet werden können.
-- 4.4 Der in dieser Liste verwendete Begriff «synthetische oder künstliche Spinnfasern» bezieht sich auf synthetische oder künstliche Spinnfasern oder auf Abfälle der Positionen 5501 bis 5507.
+Bemerkung 4 – Allgemeine Bestimmungen für bestimmte landwirtschaftliche Erzeugnisse
 
-## Bemerkung 5
+- 4.1. Agrarerzeugnisse der Kapitel 6, 7, 8, 9, 10 und 12 sowie der Position 2401, die im Gebiet einer Vertragspartei angebaut oder geerntet werden, gelten auch dann als Erzeugnisse mit Ursprung in dieser Vertragspartei, wenn sie aus Saatgut, Bulben, Zwiebeln, Knollen, Wurzelstöcken, Stecklingen, Pfröpflingen, Sprossen, Knospen oder anderen lebenden Teilen von Pflanzen erzeugt werden, die eingeführt wurden.
+- 4.2. In Fällen, in denen für den Gehalt an Zucker ohne Ursprungseigenschaft in einem Erzeugnis eine Höchstgrenze gilt, wird zu deren Berechnung das Gewicht der Zucker der Positionen 1701 (Saccharose) und 1702 (z. B. Fructose, Glucose, Lactose, Maltose, Isoglucose oder Invertzuckercreme) berücksichtigt, die bei der Herstellung des Enderzeugnisses und beim Herstellen der in dem Enderzeugnis verarbeiteten Erzeugnisse ohne Ursprungseigenschaft verwendet worden sind.
 
-- 5.1 Wird bei einem Erzeugnis in der Liste auf diese Bemerkung verwiesen, so werden die in Spalte 3 der Liste vorgesehenen Bedingungen auf alle bei der Herstellung dieses Erzeugnisses verwendeten textilen Grundmaterialien nicht angewandt, die zusammengenommen 10 Prozent oder weniger des Gesamtgewichts aller verwendeten textilen Grundmaterialien ausmachen (siehe auch die Bemerkungen 5.3 und 5.4).
-- 5.2 Die in der Bemerkung 5.1 genannte Toleranz kann jedoch nur auf Mischerzeugnisse angewandt werden, die aus zwei oder mehr textilen Grundmaterialien hergestellt sind.
+Bemerkung 5 – In Bezug auf bestimmte Spinnstofferzeugnisse verwendete Begriffe
+
+- 5.1. Der in der Liste verwendete Begriff «natürliche Fasern» bezieht sich auf alle Fasern, die nicht künstlich oder synthetisch sind. Er ist auf die Verarbeitungsstufen vor dem Spinnen beschränkt und schliesst auch Abfälle ein. Sofern nichts anderes bestimmt ist, umfasst er daher auch Fasern, die gekrempelt, gekämmt oder auf andere Weise bearbeitet, aber noch nicht gesponnen sind.
+- 5.2. Der Begriff «natürliche Fasern» umfasst Rosshaar der Position 0511, Seide der Positionen 5002 und 5003, Wolle, feine und grobe Tierhaare der Positionen 5101 bis 5105, Baumwolle der Positionen 5201 bis 5203 und andere pflanzliche Spinnstoffe der Positionen 5301 bis 5305.
+- 5.3. Die Begriffe «Spinnmasse», «chemische Materialien» und «Materialien für die Papierherstellung» stehen in dieser Liste als Beispiel für alle nicht in die Kapitel 50 bis 63 einzureihenden Vormaterialien, die für die Herstellung künstlicher oder synthetischer Fasern oder Garne oder solcher aus Papier verwendet werden können.
+- 5.4. Der in dieser Liste verwendete Begriff «synthetische oder künstliche Spinnfasern» bezieht sich auf Kabel aus synthetischen oder künstlichen Filamenten, synthetische oder künstliche Spinnfasern oder Abfälle der Positionen 5501 bis 5507.
+- 5.5. «Bedrucken» (in Kombination mit Weben, Wirken/Stricken, Tuften oder Beflocken) ist definiert als ein Verfahren, wodurch der Spinnstoff mithilfe von Sieb-, Walz-, Digital- oder Sublimationsdrucktechniken eine dauerhafte objektiv bewertbare Funktion, wie Farbe, Design oder technische Leistung, erhält.
+- 5.6. «Bedrucken» (als eigenständige Behandlung) ist definiert als ein Verfahren, bei dem der Spinnstoff eine dauerhafte objektiv bewertbare Funktion, wie Farbe, Design oder technische Leistung, erhält, und zwar mithilfe von Sieb-, Walz-, Digital- oder Sublimationsdrucktechniken und mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen, Merzerisieren, Thermofixieren, Aufhellen, Kalandrieren, krumpfecht Ausrüsten, Fixieren, Dekatieren, Tränken oder Ausbessern und Noppen), sofern der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet.
+
+Bemerkung 6 – Toleranzen für Erzeugnisse, die aus verschiedenen textilen Vormaterialien hergestellt sind
+
+- 6.1. Wird bei einem Erzeugnis in der Liste auf diese Bemerkung verwiesen, so werden die in Spalte 3 der Liste vorgesehenen Bedingungen auf keines der bei der Herstellung dieses Erzeugnisses verwendeten textilen Grundmaterialien angewendet, die zusammengenommen 15 v. H. oder weniger des Gesamtgewichts aller verwendeten textilen Grundmaterialien ausmachen (siehe auch die Bemerkungen 6.3 und 6.4).
+- 6.2. Diese Toleranz nach Bemerkung 6.1 kann jedoch nur auf Mischerzeugnisse angewandt werden, die aus zwei oder mehr textilen Grundmaterialien hergestellt sind.
 -
   Textile Grundmaterialien sind:
   - – Seide;
@@ -937,14 +1008,23 @@ In der Liste sind für alle Erzeugnisse die Bedingungen festgelegt, die zu erfü
   - – feine Tierhaare;
   - – Rosshaar;
   - – Baumwolle;
-  - – Vormaterialien für die Papierherstellung und Papier;
+  - – Materialien für die Papierherstellung und Papier;
   - – Flachs;
   - – Hanf;
   - – Jute und andere textile Bastfasern;
   - – Sisal und andere textile Agavefasern;
   - – Kokos, Abaca, Ramie und andere pflanzliche Spinnstoffe;
-  - – synthetische Filamente;
-  - – künstliche Filamente;
+  - – synthetische Spinnfasern aus Polypropylen;
+  - – synthetische Spinnfasern aus Polyester;
+  - – synthetische Spinnfasern aus Polyamid;
+  - – synthetische Spinnfasern aus Polyacrylnitril;
+  - – synthetische Spinnfasern aus Polyimid;
+  - – synthetische Spinnfasern aus Polytetrafluorethylen;
+  - – synthetische Spinnfasern aus Poly(phenylensulfid);
+  - – synthetische Spinnfasern aus Poly(vinylchlorid);
+  - – andere synthetische Spinnfasern;
+  - – künstliche Spinnfasern aus Viskose;
+  - – andere künstliche Spinnfasern;
   - – elektrische Leitfilamente;
   - – synthetische Spinnfasern aus Polypropylen;
   - – synthetische Spinnfasern aus Polyester;
@@ -958,773 +1038,356 @@ In der Liste sind für alle Erzeugnisse die Bedingungen festgelegt, die zu erfü
   - – künstliche Spinnfasern aus Viskose;
   - – andere künstliche Spinnfasern;
   - – Polyurethangarne mit Zwischenstücken aus elastischen Polyethersegmenten, auch umsponnen;
-  - – Polyurethangarne mit Zwischenstücken aus elastischen Polyestersegmenten, auch umsponnen;
   - – Erzeugnisse der Position 5605 (Metallgarne), bestehend aus einer Seele aus Aluminiumfolie oder aus Kunststofffolie, auch mit Aluminiumpulver überzogen, mit einer Dicke von nicht mehr als 5 mm, die durch Kleben mit durchsichtigem oder farbigem Klebstoff zwischen zwei Lagen Kunststofffolie eingefügt ist;
-  - – andere Erzeugnisse der Position 5605.
-- *Beispiel:*
-- Ein Garn der Position 5205, das aus Baumwollfasern der Position 5203 und aus synthetischen Spinnfasern der Position 5506 hergestellt ist, ist ein Mischgarn. Daher können synthetische Spinnfasern ohne Ursprungseigenschaft, die die Ursprungsregeln nicht erfüllen (die das Herstellen aus chemischen Vormaterialien oder Spinnmasse voraussetzen), bis zu 10 Prozent des Gewichts des Garns verwendet werden.
-- *Beispiel:*
-- Ein Kammgarngewebe aus Wolle der Position 5112, das aus Kammgarn aus Wolle der Position 5107 und aus Garn aus synthetischen Spinnfasern der Position 5509 hergestellt ist, ist ein Mischgewebe. Daher kann synthetisches Garn, das die Ursprungsregeln nicht erfüllt (die das Herstellen aus chemischen Vormaterialien oder Spinnmasse voraussetzen), oder Kammgarn aus Wolle, das den Ursprungsregeln nicht entspricht (die das Herstellen aus Naturfasern, weder gekrempelt noch gekämmt oder anderweit für das Spinnen vorbereitet, voraussetzen), oder eine Mischung aus diesen beiden Garnarten bis zu 10 Prozent des Gewichts des Gewebes verwendet werden.
-- *Beispiel:*
-- Ein getuftetes Spinnstofferzeugnis der Position 5802, das aus Baumwollgarn der Position 5205 und aus Baumwollgewebe der Position 5210 hergestellt ist, ist nur dann ein Mischerzeugnis, wenn das Baumwollgewebe selbst ein Mischgewebe aus Garnen ist, die in zwei verschiedene Positionen einzureihen sind, oder wenn die verwendeten Baumwollgarne selbst Mischerzeugnisse sind.
-- *Beispiel:*
-- Wenn das betreffende getuftete Spinnstofferzeugnis aus Baumwollgarn der Position 5205 und aus synthetischem Gewebe der Position 5407 hergestellt worden ist, sind die verwendeten Garne zwei verschiedene textile Grundmaterialien, und das getuftete Spinnstofferzeugnis ist folglich ein Mischerzeugnis.
-- 5.3 Diese Toleranz erhöht sich auf 20 Prozent für «Erzeugnisse aus Polyurethangarnen mit Zwischenstücken aus elastischen Polyethersegmenten, auch umsponnen».
-- 5.4 Diese Toleranz erhöht sich auf 30 Prozent für Erzeugnisse «bestehend aus einer Seele aus Aluminiumfolie oder aus Kunststofffolie, auch mit Aluminiumpulver überzogen, mit einer Dicke von nicht mehr als 5 mm, die durch Kleben mit durchsichtigem oder farbigem Klebstoff zwischen zwei Lagen Kunststofffolie eingefügt ist».
+  - – andere Erzeugnisse der Position 5605;
+  - – Glasfasern;
+  - – Metallfasern;
+  - – Mineralfasern.
+- 6.3. Diese Toleranz erhöht sich auf 20 v. H. für Erzeugnisse aus «Polyurethangarnen mit Zwischenstücken aus elastischen Polyethersegmenten, auch umsponnen».
+- 6.4. Diese Toleranz erhöht sich auf 30 v. H. für Erzeugnisse aus Streifen von nicht mehr als 5 mm, bestehend aus einer Seele aus Aluminiumfolie oder aus Kunststofffolie, auch mit Aluminiumpulver überzogen, die durch Kleben mit durchsichtigem oder farbigem Klebstoff zwischen zwei Lagen Kunststofffolie eingefügt ist.
 
-## Bemerkung 6
+Bemerkung 7 – Andere Toleranzen für bestimmte Spinnstofferzeugnisse
 
-- 6.1 Wird in der Liste auf diese Bemerkung verwiesen, so können textile Vormaterialien (ausgenommen Futter und Einlagestoffe), die nicht die Regel erfüllen, die in Spalte 3 der Liste für die betreffenden Konfektionswaren vorgesehen ist, dennoch verwendet werden, vorausgesetzt, dass sie zu einer anderen Position gehören als das hergestellte Erzeugnis und ihr Wert 8 Prozent des Ab-Werk-Preises des hergestellten Erzeugnisses nicht überschreitet.
-- 6.2 Unbeschadet der Bemerkung 6.3 können Vormaterialien, die nicht in die Kapitel 50 bis 63 eingereiht sind, ohne Rücksicht darauf, ob sie Spinnstoffe enthalten oder nicht, unbeschränkt verwendet werden.
-- *Beispiel:*
-- Wenn eine Regel in der Liste vorsieht, dass für ein bestimmtes Textilerzeugnis (wie etwa lange Hosen) Garn verwendet werden muss, schliesst dies nicht die Verwendung von Metallgegenständen wie etwa Knöpfen aus, weil die Knöpfe nicht in die Kapitel 50 bis 63 eingereiht sind. Aus demselben Grund ist auch die Verwendung von Reissverschlüssen nicht ausgeschlossen, obwohl diese in der Regel Spinnstoffe enthalten.
-- 6.3 Der Wert der nicht in die Kapitel 50 bis 63 eingereihten Vormaterialien muss aber bei der Berechnung des Wertes der verwendeten Vormaterialien ohne Ursprungseigenschaft berücksichtigt werden, wenn eine Prozentregel gilt.
+- 7.1. Wird bei einem Erzeugnis in der Liste auf diese Bemerkung verwiesen, so können textile Vormaterialien, ausgenommen Futter und Einlagestoffe, die nicht die Regel erfüllen, die in Spalte 3 der Liste für die betreffenden Konfektionswaren vorgesehen ist, dennoch verwendet werden, vorausgesetzt, dass sie zu einer anderen Position gehören als das hergestellte Erzeugnis und ihr Wert 15 v. H. des Ab-Werk-Preises des hergestellten Erzeugnisses nicht überschreitet.
+- 7.2. Unbeschadet der Bemerkung 7.3 können Vormaterialien, die nicht zu den Kapiteln 50 bis 63 gehören, ohne Rücksicht darauf, ob sie Spinnstoffe enthalten oder nicht, unbeschränkt verwendet werden.
+- 7.3. Der Wert der nicht zu den Kapiteln 50 bis 63 gehörenden Vormaterialien ohne Ursprungseigenschaft muss bei der Berechnung des Wertes der verwendeten Vormaterialien ohne Ursprungseigenschaft berücksichtigt werden, wenn eine Prozentregel gilt.
 
-## Bemerkung 7
+Bemerkung 8 – Definition begünstigter Verfahren und einfacher Verfahren für bestimmte Erzeugnisse des Kapitels 27
 
-- 7.1
-  Als «begünstigte Verfahren» im Sinne der Positionen ex 2707, 2713 bis 2715, ex 2901, ex 2902 und ex 3403 gelten:
+- 8.1.
+  Als «begünstigte Verfahren» im Sinne der Positionen ex 2707 und 2713 gelten:
   - a) die Vakuumdestillation;
   - b) die Redestillation zur weitgehenden Zerlegung;
   - c) das Kracken;
   - d) das Reformieren;
-  - e) die Raffination mit Selektiv-Lösungsmitteln;
-  - f) ein Vorgang, der alle folgenden Behandlungen umfasst: Behandlung mit konzentrierter Schwefelsäure, Oleum oder Schwefelsäureanhydrid, anschliessende Neutralisation mit Alkalien sowie Bleichen und Reinigen mit von Natur aus aktiven Erden, Bleicherde oder Aktivkohle oder Bauxit;
+  - e) die Raffination mit Selektiv-Lösemitteln;
+  - f) das Verfahren, das sämtliche der folgenden Schritte umfasst: die Behandlung mit konzentrierter Schwefelsäure, Oleum oder Schwefelsäureanhydrid, die Neutralisation mit Alkalien, das Bleichen und Reinigen mit von Natur aktiven Erden, mit Bleicherde, Aktivkohle oder Bauxit;
   - g) die Polymerisation;
   - h) die Alkylierung;
   - i) die Isomerisation.
-- 7.2
+- 8.2.
   Als «begünstigte Verfahren» im Sinne der Positionen 2710, 2711 und 2712 gelten:
   - a) die Vakuumdestillation;
   - b) die Redestillation zur weitgehenden Zerlegung;
   - c) das Kracken;
   - d) das Reformieren;
-  - e) die Extraktion mit Selektiv-Lösungsmitteln;
-  - f) ein Vorgang, der alle folgenden Behandlungen umfasst: Behandlung mit konzentrierter Schwefelsäure, Oleum oder Schwefelsäureanhydrid, anschliessende Neutralisation mit Alkalien sowie Bleichen und Reinigen mit von Natur aus aktiven Erden, Bleicherde oder Aktivkohle oder Bauxit;
+  - e) die Raffination mit Selektiv-Lösemitteln;
+  - f) das Verfahren, das sämtliche der folgenden Schritte umfasst: die Behandlung mit konzentrierter Schwefelsäure, Oleum oder Schwefelsäureanhydrid, die Neutralisation mit Alkalien, das Bleichen und Reinigen mit von Natur aktiven Erden, mit Bleicherde, Aktivkohle oder Bauxit;
   - g) die Polymerisation;
   - h) die Alkylierung;
   - i) die Isomerisation;
-  - j) nur für Schweröle der Position ex 2710: das Entschwefeln unter Verwendung von Wasserstoff, wenn dabei der Schwefelgehalt der Erzeugnisse um mindestens 85 Prozent vermindert wird (Methode ASTM D 1266-59 T);
+  - j) nur für Schweröle der Position ex 2710: das Entschwefeln unter Verwendung von Wasserstoff, wenn dabei der Schwefelgehalt der verarbeiteten Erzeugnisse um mindestens 85 v. H. vermindert wird (Methode ASTM D 1266‑59 T);
   - k) nur für Erzeugnisse der Position 2710: das Entparaffinieren, ausgenommen einfaches Filtern;
-  - l) nur für Schweröle der Position ex 2710: die Behandlung mit Wasserstoff bei einem Druck von über 20 bar und einer Temperatur von über 250 °C mit Hilfe eines Katalysators zu anderen Zwecken als zum Entschwefeln, wenn dabei der Wasserstoff aktiv an einer chemischen Reaktion beteiligt ist. Die Nachbehandlung von Schmierölen der Position ex 2710 mit Wasserstoff (zum Beispiel Hydrofinishing oder Entfärben) zur Verbesserung insbesondere der Farbe oder der Stabilität gilt jedoch nicht als begünstigtes Verfahren;
-  - m) nur für Heizöl der Position ex 2710: die atmosphärische Destillation, wenn bei der Destillation der Erzeugnisse nach der Methode ASTM D 86 bis 300 °C einschliesslich der Destillationsverluste weniger als 30 RHT übergehen;
+  - l) nur für Schweröle der Position ex 2710: die Behandlung mit Wasserstoff bei einem Druck über 20 bar und einer Temperatur über 250 °C mit Hilfe eines Katalysators zu anderen Zwecken als zum Entschwefeln, wenn dabei der Wasserstoff aktiv an einer chemischen Reaktion beteiligt ist. Die Nachbehandlung von Schmierölen der Position ex 2710 mit Wasserstoff (zum Beispiel Hydrofinishing oder Entfärbung) zur Verbesserung insbesondere der Farbe oder der Stabilität gilt jedoch nicht als begünstigtes Verfahren;
+  - m) nur für Heizöl der Position ex 2710: die atmosphärische Destillation, wenn bei der Destillation der Erzeugnisse nach der Methode ASTM D 86 bei 300 °C einschliesslich der Destillationsverluste weniger als 30 RHT übergehen;
   - n) nur für Schweröle, andere als Gasöl und Heizöl der Position ex 2710: die Bearbeitung durch elektrische Hochfrequenz-Entladung;
-  - o) nur für Erzeugnisse in Rohform der Position ex 2712 (andere als Vaselin, Ozokerit, Montanwachs, Torfwachs und Paraffin mit einem Gehalt an Öl von weniger als 0,75 GHT): das Entölen durch fraktionierte Kristallisation.
-- 7.3 Im Sinne der Positionen ex 2707, 2713 bis 2715, ex 2901, ex 2902 und ex 3403 verleihen einfache Behandlungen wie Reinigen, Klären, Entsalzen, Abscheiden des Wassers, Filtern, Färben, Markieren, Erzielen eines bestimmten Schwefelgehaltes durch Mischen von Erzeugnissen mit unterschiedlichem Schwefelgehalt, alle Kombinationen dieser Behandlungen oder ähnliche Behandlungen, nicht die Ursprungseigenschaft.
-- [tab]
+  - o) nur für Produkte in Rohform der Position ex 2712 (andere als Vaselin, Ozokerit, Montanwachs oder Torfwachs, Paraffin mit einem Gehalt an Öl von weniger als 0,75 GHT): die Entölung durch fraktionierte Kristallisation.
+- 8.3. Im Sinne der Positionen ex 2707 und 2713 verleihen einfache Behandlungen wie Reinigen, Klären, Entsalzen, Abscheiden des Wassers, Filtern, Färben, Markieren, die Erzielung eines bestimmten Schwefelgehalts durch Mischen von Erzeugnissen mit unterschiedlichem Schwefelgehalt, alle Kombinationen dieser Behandlungen oder ähnliche Behandlungen nicht die Ursprungseigenschaft.
+
+Bemerkung 9 – Definition begünstigter Verfahren und einfacher Verfahren für bestimmte Erzeugnisse
+
+- 9.1. Erzeugnisse des Kapitels 30, die in einer Vertragspartei unter Verwendung von Zellkulturen hergestellt werden, gelten als Erzeugnisse mit Ursprung in dieser Vertragspartei. Der Begriff «Zellkultur» ist definiert als die Kultivierung menschlicher, tierischer und pflanzlicher Zellen unter kontrollierten Bedingungen (z. B. genau festgelegte Temperatur, Nährmedium, Gasgemisch, pH‑Wert) ausserhalb eines lebenden Organismus.
+- 9.2. Erzeugnisse der Kapitel 29 (ausgenommen 2905.43-2905.44), 30, 32, 33 (ausgenommen 3302.10, 3301) 34, 35 (ausgenommen 35.01, 3502.11–3502.19, 3502.20, 35.05), 36, 37, 38 (ausgenommen 3809.10, 38.23, 3824.60, 38.26) und 39 (ausgenommen 39.16–39.26), die in einer Vertragspartei durch Fermentierung hergestellt werden, gelten als Erzeugnisse mit Ursprung in dieser Vertragspartei. «Fermentierung» ist ein biotechnologischer Prozess, bei dem menschliche, tierische und pflanzliche Zellen, Bakterien, Hefen, Pilze oder Enzyme zur Herstellung von Erzeugnissen der Kapitel 29 bis 39 verwendet werden.
+- 9.3. Die folgenden Verarbeitungsvorgänge werden gemäss Artikel 4 Absatz 1 als ausreichend erachtet bei Erzeugnissen der Kapitel 28, 29 (ausgenommen 2905.43–2905.44), 30, 32, 33 (ausgenommen 3302.10, 3301) 34, 35 (ausgenommen 35.01, 3502.11–3502.19, 3502.20, 35.05), 36, 37, 38 (ausgenommen 3809.10, 38.23, 3824.60, 38.26) und 39 (ausgenommen 39.16–39.26).
+- – Chemische Reaktion: Eine «chemische Reaktion» ist ein Prozess (einschliesslich eines biochemischen Prozesses), bei dem durch Auflösung intramolekularer Bindungen und Bildung neuer intramolekularer Bindungen oder durch Änderung der räumlichen Anordnung von Atomen in einem Molekül ein Molekül mit einer neuen Struktur entsteht. Eine chemische Reaktion kann durch eine Änderung der «CAS-Nummer» ausgedrückt werden.
+- – Die folgenden Prozesse sollten nicht für Ursprungszwecke berücksichtigt werden: a) Auflösen in Wasser oder anderen Lösungsmitteln; b) Entzug von Lösungsmitteln einschliesslich des Lösungsmittels Wasser; oder c) Zugabe oder Entzug von Wasser durch Kristallisierung. Eine chemische Reaktion gemäss der obigen Definition ist als ursprungsverleihend anzusehen.
+- – Mischungen und Gemische: Das absichtliche und bezogen auf die Anteile kontrollierte Mischen oder Vermengen (einschliesslich Verteilen) von Vormaterialien, ausser der Zugabe von Verdünnungsmitteln, zur Einhaltung vorher festgelegter Spezifikationen, das zur Herstellung einer Ware führt, deren physikalische oder chemische Eigenschaften für die Zwecke oder die Verwendung der Ware relevant sind und sich von denen der eingesetzten Vormaterialien unterscheiden, ist als ursprungsverleihend anzusehen.
+- –
+  Reinigung: Reinigung ist als ursprungverleihend anzusehen, wenn die im Gebiet der Vertragsparteien vorgenommene Reinigung dazu führt, dass eines der folgenden Kriterien erfüllt ist:
+  - a) Die Reinigung einer Ware führt zur Beseitigung von mindestens 80 v. H. der enthaltenen Verunreinigungen; oder
+  - b)
+    die Verringerung oder Beseitigung von Verunreinigungen führt zu einer Ware mit geeigneter Qualität für einen oder mehrere der folgenden Verwendungszwecke:
+    - i) Stoffe in pharmazeutischer, medizinischer, kosmetischer, Veterinär- oder Lebensmittelqualität,
+    - ii) chemische Erzeugnisse und Reagenzien zur Verwendung im Analyse-, Diagnose- oder Laborbereich,
+    - iii) Elemente und Bauteile zur Verwendung in der Mikroelektronik,
+    - iv) optische Spezialzwecke,
+    - v) Verwendung in der Biotechnik (z. B. in der Zellkulturtechnik, in der Gentechnik oder als Katalysatoren),
+    - vi) Träger zur Verwendung in Trennverfahren, oder
+    - vii) nukleare Verwendungszwecke.
+- – Änderung der Partikelgrösse: Die absichtliche und kontrollierte Änderung der Partikelgrösse einer Ware auf andere Weise als durch einfaches Zerkleinern oder Zermahlen, die zu einer Ware führt, deren spezifische Partikelgrösse, Partikelgrössenverteilung oder Oberfläche für die Verwendungszwecke der entstehenden Ware relevant sind und deren physikalische oder chemische Eigenschaften sich von denen der eingesetzten Vormaterialien unterscheiden, ist als ursprungverleihend anzusehen.
+- – Standardvormaterialien: Standardvormaterialien (einschliesslich Standardlösungsmitteln) sind vom Hersteller zertifizierte Präparate für Analyse-, Kalibrierungs- und Referenzzwecke mit präzisen Reinheitsgraden oder Anteilen. Die Herstellung von Standardvormaterialien ist als ursprungsverleihend anzusehen.
+- – Isomerentrennung: Das Isolieren oder Abtrennen einzelner Isomere aus einem Isomerengemisch ist als ursprungsverleihend anzusehen.
 
 Anhang II
 
-# Liste der Be- oder Verarbeitungen, die an Vormaterialien ohne Ursprungseigenschaft vorgenommen werden müssen, um den hergestellten Erzeugnissen die Ursprungseigenschaft zu verleihen
+# Liste der be- oder Verarbeitungen, die an Vormaterialien ohne Ursprungseigenschaft vorgenommen werden müssen, um der Ware die Ursprungseigenschaft zu verleihen
 
-| HS-Position | Beschreibung des Erzeugnisses | Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen |  |
-|---|---|---|---|
-| (1) | (2) | (3) oder | (4) |
-| Kapitel 1 | Lebende Tiere | Alle Tiere des Kapitels 1 müssen vollständig gewonnen oder hergestellt sein |  |
-| Kapitel 2 | Fleisch und geniessbare Schlachtnebenerzeugnisse | Herstellen, bei dem alle verwendeten Vormaterialien der Kapitel 1 und 2 vollständig gewonnen oder hergestellt sind |  |
-| Kapitel 3 | Fische und Krebstiere, Weichtiere und andere wirbellose Wassertiere | Herstellen, bei dem alle verwendeten Vormaterialien des Kapitels 3 vollständig gewonnen oder hergestellt sind |  |
-| ex Kapitel 4 | Milch und Milcherzeugnisse; Vogeleier; natürlicher Honig; geniessbare Waren tierischen Ursprungs, anderweit weder genannt noch inbegriffen; ausgenommen: | Herstellen, bei dem alle verwendeten Vormaterialien des Kapitels 4 vollständig gewonnen oder hergestellt sind |  |
-| 0403 | Buttermilch, saure Milch und saurer Rahm, Joghurt, Kefir und andere fermentierte oder gesäuerte Milch (einschliesslich Rahm), auch eingedickt oder aromatisiert, auch mit Zusatz von Zucker, anderen Süssmitteln, Früchten, Nüssen oder Kakao | Herstellen, bei dem – alle verwendeten Vormaterialien des Kapitels 4 vollständig gewonnen oder hergestellt sind und– alle verwendeten Fruchtsäfte (ausgenommen Ananas-, Limonen-, Limetten- und Pampelmusensäfte) der Position 2009 Ursprungswaren sind und– der Wert aller verwendeten Vormaterialien des Kapitels 17 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex Kapitel 5 | Andere Waren tierischen Ursprungs, anderweit weder genannt noch inbegriffen, ausgenommen: | Herstellen, bei dem alle verwendeten Vormaterialien des Kapitels 5 vollständig gewonnen oder hergestellt sind |  |
-| ex 0502 | Borsten von Hausschweinen oder Wildschweinen, zubereitet | Reinigen, Desinfizieren, Sortieren und Gleichrichten von Borsten |  |
-| Kapitel 6 | Lebende Pflanzen und Waren des Blumenhandels | Herstellen, bei dem – alle verwendeten Vormaterialien des Kapitels 6 vollständig gewonnen oder hergestellt sind und– der Wert aller verwendeten Vormaterialien 50 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| Kapitel 7 | Geniessbare Gemüse, Pflanzen, bestimmte Wurzeln und Knollen | Herstellen, bei dem alle verwendeten Vormaterialien des Kapitels 7 vollständig gewonnen oder hergestellt sind |  |
-| Kapitel 8 | Geniessbare Früchte und Nüsse; Schalen von Zitrusfrüchten oder von Melonen | Herstellen, bei dem – alle verwendeten Früchte vollständig gewonnen oder hergestellt sind und– der Wert aller verwendeten Vormaterialien des Kapitels 17 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex Kapitel 9 | Kaffee, Tee, Mate und Gewürze; ausgenommen: | Herstellen, bei dem alle verwendeten Vormaterialien des Kapitels 9 vollständig gewonnen oder hergestellt sind |  |
-| 0901 | Kaffee, auch geröstet oder entkoffeiniert; Kaffeeschalen und Kaffeehäutchen; Kaffeemittel mit beliebigem Kaffeegehalt | Herstellen aus Vormaterialien jeder Position |  |
-| 0902 | Tee, auch aromatisiert | Herstellen aus Vormaterialien jeder Position |  |
-| ex 0910 | Gewürzmischungen | Herstellen aus Vormaterialien jeder Position |  |
-| Kapitel 10 | Getreide | Herstellen, bei dem alle verwendeten Vormaterialien des Kapitels 10 vollständig gewonnen oder hergestellt sind |  |
-| ex Kapitel 11 | Müllereierzeugnisse; Malz; Stärke; Inulin; Kleber von Weizen; ausgenommen: | Herstellen, bei dem alle verwendeten Getreide, Gemüse, Wurzeln und Knollen der Position 0714 oder Früchte vollständig gewonnen oder hergestellt sind |  |
-| ex 1106 | Mehl, Griess und Pulver von getrockneten ausgelösten Hülsenfrüchten der Position 0713 | Trocknen und Mahlen von Hülsenfrüchten der Position 0708 |  |
-| Kapitel 12 | Ölsamen und ölhaltige Früchte; verschiedene Samen und Früchte; Pflanzen zum Gewerbe- oder Heilgebrauch; Stroh und Futter | Herstellen, bei dem alle verwendeten Vormaterialien des Kapitels 12 vollständig gewonnen oder hergestellt sind |  |
-| 1301 | Schellack; natürliche Gummen, Harze, Gummiharze und Oleoresine (z.B. Balsame) | Her§stellen, bei dem der Wert aller verwendeten Vormaterialien der Position 1301 50 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 1302 | Pflanzensäfte und Pflanzenauszüge; Pektinstoffe, Pektinate und Pektate; Agar-Agar und andere Schleime und Verdickungsstoffe von Pflanzen, auch modifiziert: |  |  |
-|  | – Schleime und Verdickungsstoffe von Pflanzen, modifiziert | Herstellen aus nicht modifizierten Schleimen und Verdickungsstoffen |  |
-|  | – andere | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| Kapitel 14 | Flechtstoffe und andere Waren pflanzlichen Ursprungs, anderweit weder genannt noch inbegriffen | Herstellen, bei dem alle verwendeten Vormaterialien des Kapitels 14 vollständig gewonnen oder hergestellt sind |  |
-| ex Kapitel 15 | Tierische und pflanzliche Fette und Öle; Erzeugnisse ihrer Spaltung; geniessbare verarbeitete Fette; Wachse tierischen und pflanzlichen Ursprungs, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| 1501 | Schweinefett (einschliesslich Schweineschmalz) und Geflügelfett, ausgenommen solches der Position 0209 oder 1503: |  |  |
-|  | – Knochenfett und Abfallfett | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 0203, 0206 oder 0207 oder aus Knochen der Position 0506 |  |
-|  | – anderes | Herstellen aus Fleisch oder geniessbaren Schlachtnebenerzeugnissen von Schweinen der Position 0203 oder 0206 oder aus Fleisch oder geniessbaren Schlachtnebenerzeugnissen von Hausgeflügel der Position 0207 |  |
-| 1502 | Fett von Rindern, Schafen oder Ziegen, ausgenommen solches der Position 1503: |  |  |
-|  | – Knochenfett und Abfallfett | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 0201, 0202, 0204 oder 0206 oder aus Knochen der Position 0506 |  |
-|  | – anderes | Herstellen, bei dem alle verwendeten Vormaterialien des Kapitels 2 vollständig gewonnen oder hergestellt sind |  |
-| 1504 | Fette und Öle sowie deren Fraktionen, von Fischen oder Meeressäugetieren, auch raffiniert, jedoch nicht chemisch modifiziert: |  |  |
-|  | – feste Fraktionen | Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien der Position 1504 |  |
-|  | – andere | Herstellen, bei dem alle verwendeten Vormaterialien der Kapitel 2 und 3 vollständig gewonnen oder hergestellt sind |  |
-| ex 1505 | Lanolin, raffiniert | Herstellen aus Wollfett der Position 1505 |  |
-| 1506 | Andere tierische Fette und Öle sowie deren Fraktionen, auch raffiniert, jedoch nicht chemisch modifiziert: |  |  |
-|  | – feste Fraktionen | Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien der Position 1506 |  |
-|  | – andere | Herstellen, bei dem alle verwendeten Vormaterialien des Kapitels 2 vollständig gewonnen oder hergestellt sind |  |
-| 1507 bis 1515 | Pflanzliche Öle und ihre Fraktionen: |  |  |
-|  | – Sojaöl, Erdnussöl, Palmöl, Kokosöl (Kopraöl), Palmkernöl und Babassuöl, Tungöl (Holzöl), Oiticicaöl, Myrtenwachs, Japanwachs, Fraktionen von Jojobaöl und Öle zu technischen oder industriellen Zwecken, ausgenommen zum Herstellen von Lebensmitteln | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-|  | – feste Fraktionen, ausgenommen von Jojobaöl | Herstellen aus anderen Vormaterialien der Positionen 1507 bis 1515 |  |
-|  | – andere | Herstellen, bei dem alle verwendeten pflanzlichen Vormaterialien vollständig gewonnen oder hergestellt sind |  |
-| 1516 | Tierische und pflanzliche Fette und Öle sowie deren Fraktionen, ganz oder teilweise hydriert, umgeestert, wiederverestert, oder elaidiniert, auch raffiniert, jedoch nicht weiterverarbeitet | Herstellen, bei dem – alle verwendeten Vormaterialien des Kapitels 2 vollständig gewonnen oder hergestellt sind und– alle verwendeten pflanzlichen Vormaterialien vollständig gewonnen oder hergestellt sind. Jedoch dürfen Vormaterialien der Positionen 1507, 1508, 1511 und 1513 verwendet werden. |  |
-| 1517 | Margarine; geniessbare Mischungen und Zubereitungen von tierischen oder pflanzlichen Fetten und Ölen sowie von Fraktionen verschiedener Fette und Öle dieses Kapitels, ausgenommen geniessbare Fette und Öle sowie deren Fraktionen der Position 1516 | Herstellen, bei dem – alle verwendeten Vormaterialien der Kapitel 2 und 4 vollständig gewonnen oder hergestellt sein müssen und– alle verwendeten pflanzlichen Vormaterialien vollständig gewonnen oder hergestellt sind. Jedoch dürfen Vormaterialien der Positionen 1507, 1508, 1511 und 1513 verwendet werden. |  |
-| Kapitel 16 | Zubereitungen von Fleisch, Fischen oder von Krebstieren, Weichtieren und anderen wirbellosen Wassertieren | Herstellen – aus Tieren des Kapitels 1 und/oder– bei dem alle verwendeten Vormaterialien des Kapitels 3 vollständig gewonnen oder hergestellt sind |  |
-| ex Kapitel 17 | Zucker und Zuckerwaren, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex 1701 | Rohr- und Rübenzucker und chemisch reine Saccharose, fest, mit Zusatz von Aroma- oder Farbstoffen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien des Kapitels 17 30 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 1702 | Andere Zucker, einschliesslich chemisch reine Lactose, Maltose, Glucose und Fructose, fest; Zuckersirupe, ohne Zusatz von Aroma- oder Farbstoffen; Invertzuckercreme, auch mit natürlichem Honig vermischt; Zucker und Melassen, karamellisiert: |  |  |
-|  | – chemische reine Maltose und Fructose | Herstellen aus Vormaterialien jeder Position, einschliesslich anderer Vormaterialien der Position 1702 |  |
-|  | – andere Zucker, fest, mit Zusatz von Aroma- oder Farbstoffen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien des Kapitels 17 30 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – andere | Herstellen, bei dem alle verwendeten Vormaterialien Ursprungswaren sind |  |
-| ex 1703 | Melassen aus der Gewinnung oder Raffination von Zucker, mit Zusatz von Aroma- oder Farbstoffen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien des Kapitels 17 30 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 1704 | Zuckerwaren ohne Kakaogehalt (einschliesslich weisser Schokolade) | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien des Kapitels 17 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| Kapitel 18 | Kakao und Zubereitungen aus Kakao | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und |  |
-|  |  | – bei dem der Wert aller verwendeten Vormaterialien des Kapitels 17 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 1901 | Malzextrakt; Lebensmittelzubereitungen aus Mehl, Grütze, Griess, Stärke oder Malzextrakt, ohne Gehalt an Kakao oder mit einem Gehalt an Kakao, berechnet als vollständig entfetteter Kakao, von weniger als 40 GHT, anderweit weder genannt noch inbegriffen; Lebensmittelzubereitungen aus Waren der Positionen 0401 bis 0404, ohne Gehalt an Kakao oder mit einem Gehalt an Kakao, berechnet als vollständig entfetteter Kakao, von weniger als 5 GHT, anderweit weder genannt noch inbegriffen: |  |  |
-|  | – Malzextrakt | Herstellen aus Getreide des Kapitels 10 |  |
-|  | – andere | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien des Kapitels 17 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 1902 | Teigwaren, auch gekocht oder gefüllt (mit Fleisch oder anderen Stoffen) oder in anderer Weise zubereitet, z.B. Spaghetti, Makkaroni, Nudeln, Lasagne, Gnocchi, Ravioli, Cannelloni; Couscous, auch zubereitet: |  |  |
-|  | – 20 GHT oder weniger Fleisch, Schlachtnebenerzeugnisse, Fische, Krebstiere oder Weichtiere enthaltend | Herstellen, bei dem alles verwendete Getreide und seine Folgeprodukte (ausgenommen Hartweizen und seine Folgeprodukte) vollständig gewonnen oder hergestellt sind |  |
-|  | – mehr als 20 GHT Fleisch, Schlachtnebenerzeugnisse, Fische, Krebstiere oder Weichtiere enthaltend | Herstellen, bei dem – alles verwendete Getreide und seine Folgeprodukte (ausgenommen Hartweizen und seine Folgeprodukte) vollständig gewonnen oder hergestellt sind und– alle verwendeten Vormaterialien der Kapitel 2 und 3 vollständig gewonnen oder hergestellt sind |  |
-| 1903 | Tapiokasago und Sago aus anderen Stärken, in Form von Flocken, Graupen, Perlen, Krümeln und dergleichen | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Kartoffelstärke der Position 1108 |  |
-| 1904 | Lebensmittel, durch Aufblähen oder Rösten von Getreide oder Getreideerzeugnissen hergestellt (z.B. Cornflakes); Getreide (ausgenommen Mais) in Form von Körnern oder Flocken oder anders bearbeiteten Körnern, ausgenommen Mehl, Grütze und Griess, vorgekocht oder in anderer Weise zubereitet, anderweit weder genannt noch inbegriffen | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 1806,– bei dem alle verwendeten Getreide und Mehl (ausgenommen Hartweizen und Mais der Sorte «Zea Indurata» sowie ihre Folgeprodukte) vollständig gewonnen oder hergestellt sind und– bei dem der Wert aller verwendeten Vormaterialien des Kapitels 17 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 1905 | Backwaren, auch kakaohaltig; Hostien, leere Oblatenkapseln der für Arzneiwaren verwendeten Art, Siegeloblaten, getrocknete Teigblätter aus Mehl oder Stärke und ähnliche Waren | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien des Kapitels 11 |  |
-| ex Kapitel 20 | Zubereitungen von Gemüse, Früchten, Nüssen oder anderen Pflanzenteilen, ausgenommen: | Herstellen, bei dem alle verwendeten Früchte, Nüsse und Gemüse vollständig gewonnen oder hergestellt sind |  |
-| ex 2001 | Yamswurzeln, Süsskartoffeln und ähnliche geniessbare Pflanzenteile, mit einem Stärkegehalt von 5 GHT oder mehr, mit Essig oder Essigsäure zubereitet oder haltbar gemacht | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex 2004 und ex 2005 | Kartoffeln, in Form von Mehl, Griess oder Flocken, anders als mit Essig oder Essigsäure zubereitet oder haltbar gemacht | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| 2006 | Gemüse, Früchte, Nüsse, Fruchtschalen und andere Pflanzenteile, mit Zucker haltbar gemacht (durchtränkt und abgetropft, glasiert oder kandiert) | Herstellen, bei dem der Wert aller verwendeten Vormaterialien des Kapitels 17 30 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 2007 | Konfitüren, Fruchtgelees, Marmeladen, Fruchtmuse und Fruchtpasten durch Kochen hergestellt, auch mit Zusatz von Zucker oder anderen Süssmitteln | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien des Kapitels 17 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 2008 | – Schalenfrüchte, ohne Zusatz von Zucker oder Alkohol | Herstellen, bei dem der Wert aller verwendeten Schalenfrüchte und Ölsamen mit Ursprungseigenschaft der Positionen 0801, 0802 und 1202 bis 1207 60 v.H. des Ab-Werk-Preises der hergestellten Ware überschreitet |  |
-|  | – Erdnussbutter; Mischungen auf der Grundlage von Getreide; Palmherzen; Mais | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-|  | – andere, ausgenommen Früchte (einschliesslich Schalenfrüchte), in anderer Weise als in Wasser oder Dampf gekocht, ohne Zusatz von Zucker, gefroren | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und |  |
-|  | [tab] | – bei dem der Wert aller verwendeten Vormaterialien des Kapitels 17 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 2009 | Fruchtsäfte (einschliesslich Traubenmost) und Gemüsesäfte, nicht gegoren, ohne Zusatz von Alkohol, auch mit Zusatz von Zucker oder anderen Süssmitteln | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien des Kapitels 17 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex Kapitel 21 | Verschiedene Lebensmittelzubereitungen, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| 2101 | Auszüge, Essenzen und Konzentrate aus Kaffee, Tee oder Mate und Zubereitungen auf der Grundlage dieser Waren oder auf der Grundlage von Kaffee, Tee oder Mate; geröstete Zichorien und andere geröstete Kaffeemittel sowie Auszüge, Essenzen und Konzentrate hieraus | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem alle verwendeten Zichorien vollständig gewonnen oder hergestellt sind |  |
-| 2103 | Zubereitungen zum Herstellen von Würzsossen und zubereitete Würzsossen; zusammengesetzte Würzmittel; Senfmehl, auch zubereitet, und Senf: |  |  |
-|  | – Zubereitungen zum Herstellen von Würzsossen und zubereitete Würzsossen; zusammengesetzte Würzmittel | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch kann Senfmehl, auch zubereitet, oder Senf verwendet werden. |  |
-|  | – Senfmehl, auch zubereitet, und Senf | Herstellen aus Vormaterialien jeder Position |  |
-| ex 2104 | Zubereitungen zum Herstellen von Suppen oder Brühen; Suppen und Brühen | Herstellen aus Vormaterialien jeder Position, ausgenommen aus zubereiteten oder haltbar gemachten Gemüsen der Positionen 2002 bis 2005 |  |
-| 2106 | Lebensmittelzubereitungen, anderweit weder genannt noch inbegriffen | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien des Kapitels 17 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex Kapitel 22 | Getränke, alkoholhaltige Flüssigkeiten und Essig, ausgenommen: | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem alle verwendeten Weintrauben und ihre Folgeprodukte vollständig gewonnen oder hergestellt sein müssen |  |
-| 2202 | Wasser, einschliesslich Mineralwasser und kohlensäurehaltiges Wasser, mit Zusatz von Zucker, anderen Süssmitteln oder Aromastoffen, und andere nichtalkoholhaltige Getränke, ausgenommen Frucht- und Gemüsesäfte der Position 2009 | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware,– bei dem der Wert aller verwendeten Vormaterialien des Kapitels 17 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– bei dem alle verwendeten Fruchtsäfte (ausgenommen Ananas-, Limonen-, Limetten- und Pampelmusensäfte) Ursprungswaren sind |  |
-| 2207 | Ethylalkohol mit einem Alkoholgehalt von 80 % vol oder mehr, unvergällt; Ethylalkohol und Branntwein mit beliebigem Alkoholgehalt, vergällt | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 2207 oder 2208 und– bei dem alle verwendeten Weintrauben und ihre Folgeprodukte vollständig gewonnen oder hergestellt sind oder bei dem, wenn alle anderen verwendeten Vormaterialien Ursprungswaren sind, Arrak bis zu einem Anteil von 5 % vol verwendet werden darf |  |
-| 2208 | Ethylalkohol mit einem Alkoholgehalt von weniger als 80 % vol, unvergällt; Branntwein, Likör und andere alkoholhaltige Getränke | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 2207 oder 2208 und– bei dem alle verwendeten Weintrauben und ihre Folgeprodukte vollständig gewonnen oder hergestellt sind oder bei dem, wenn alle anderen verwendeten Vormaterialien Ursprungswaren sind, Arrak bis zu einem Anteil von 5 % vol verwendet werden darf |  |
-| ex Kapitel 23 | Rückstände und Abfälle der Lebensmittelindustrie; zubereitetes Futter; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex 2301 | Mehl von Walen; Mehl und Pellets von Fischen oder von Krebstieren, von Weichtieren oder anderen wirbellosen Wassertieren, ungeniessbar | Herstellen, bei dem alle verwendeten Vormaterialien der Kapitel 2 und 3 vollständig gewonnen oder hergestellt sind |  |
-| ex 2303 | Rückstände aus der Maisstärkegewinnung (ausgenommen eingedicktes Maisquellwasser) mit einem auf die Trockenmasse bezogenen Proteingehalt von mehr als 40 GHT | Herstellen, bei dem aller verwendete Mais vollständig gewonnen oder hergestellt ist |  |
-| ex 2306 | Olivenölkuchen und andere feste Rückstände aus der Gewinnung von Olivenöl, mit einem Gehalt an Olivenöl von mehr als 3 GHT | Herstellen, bei dem alle verwendeten Oliven vollständig gewonnen oder hergestellt sind |  |
-| 2309 | Zubereitungen von der zur Fütterung verwendeten Art | Herstellen, bei dem – alles verwendete Getreide, aller verwendete Zucker, alle verwendeten Melassen, alles verwendete Fleisch und alle verwendete Milch Ursprungswaren sind und– alle verwendeten Vormaterialien des Kapitels 3 vollständig gewonnen oder hergestellt sind |  |
-| ex Kapitel 24 | Tabak und verarbeitete Tabakersatzstoffe; ausgenommen: | Herstellen, bei dem alle verwendeten Vormaterialien des Kapitels 24 vollständig gewonnen oder hergestellt sind |  |
-| 2402 | Zigarren (einschliesslich Stumpen), Zigarillos und Zigaretten, aus Tabak oder Tabakersatzstoffen | Herstellen, bei dem mindestens 70 GHT des verwendeten unverarbeiteten Tabaks oder der verwendeten Tabakabfälle der Position 2401 Ursprungswaren sind |  |
-| ex 2403 | Rauchtabak | Herstellen, bei dem mindestens 70 GHT des verwendeten unverarbeiteten Tabaks oder der verwendeten Tabakabfälle der Position 2401 Ursprungswaren sind |  |
-| ex Kapitel 25 | Salz; Schwefel; Steine und Erden; Gips, Kalk und Zement; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex 2504 | Natürlicher, kristalliner Grafit, mit Kohlenstoff angereichert, gereinigt und gemahlen | Anreicherung des Kohlenstoffgehalts, Reinigen und Mahlen von kristallinem Rohgrafit |  |
-| ex 2515 | Marmor, durch Sägen oder auf andere Weise lediglich zerteilt, in Blöcken oder in quadratischen oder rechteckigen Platten, mit einer Dicke von 25 cm oder weniger | Zerteilen von Marmor, auch bereits zerteiltem, mit einer Dicke von mehr als 25 cm, durch Sägen oder auf andere Weise |  |
-| ex 2516 | Granit, Porphyr, Basalt, Sandstein und andere Werksteine, durch Sägen oder auf andere Weise lediglich zerteilt, in Blöcken oder in quadratischen oder rechteckigen Platten, mit einer Dicke von 25 cm oder weniger | Zerteilen von Steinen, auch bereits zerteilten, mit einer Dicke von mehr als 25 cm, durch Sägen oder auf andere Weise |  |
-| ex 2518 | Dolomit, gebrannt | Brennen von nicht gebranntem Dolomit |  |
-| ex 2519 | Natürliches Magnesiumcarbonat (Magnesit), gebrochen, in luftdicht verschlossenen Behältnissen; Magnesiumoxid, auch chemisch rein, ausgenommen geschmolzene Magnesia und totgebrannte (gesinterte) Magnesia | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch darf natürliches Magnesiumcarbonat (Magnesit) verwendet werden. |  |
-| ex 2520 | Gips, zu zahnärztlichen Zwecken besonders zubereitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 2524 | Asbestfasern | Herstellen aus Asbestkonzentrat |  |
-| ex 2525 | Glimmerpulver | Mahlen von Glimmer und Glimmerabfall |  |
-| ex 2530 | Farberden, gebrannt oder gemahlen | Brennen oder Mahlen von Farberden |  |
-| Kapitel 26 | Erze sowie Schlacken und Aschen | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex Kapitel 27 | Mineralische Brennstoffe, Mineralöle und Erzeugnisse ihrer Destillation; bituminöse Stoffe; Mineralwachse; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex 2707 | Öle, in denen die aromatischen Bestandteile in Bezug auf das Gewicht gegenüber den nicht aromatischen Bestandteilen überwiegen und die den Mineralölen und anderen Erzeugnissen der Destillation des Hochtemperatur-Steinkohlenteers, bei deren Destillation bis 250 °C mindestens 65 RHT übergehen (einschliesslich der Benzin-Benzol-Gemische) ähnlich sind, zur Verwendung als Kraft- oder Heizstoffe | Raffination und/oder ein oder mehrere begünstigte(s) Verfahren<sup>(1)</sup><br>oder<br>andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als die hergestellte Ware einzureihen sind. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 2709 | Öl aus bituminösen Mineralien, roh | Schwelung bituminöser Mineralien |  |
-| 2710 | Erdöl und Öl aus bituminösen Mineralien, ausgenommen rohe Öle; Zubereitungen mit einem Gehalt an Erdöl oder Öl aus bituminösen Mineralien von 70 GHT oder mehr, in denen diese Öle den Charakter der Waren bestimmen, anderweit weder genannt noch inbegriffen; Ölabfälle | Raffination und/oder ein oder mehrere begünstigte(s) Verfahren<sup>(2)</sup><br>oder<br>andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als die hergestellte Ware einzureihen sind. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 2711 | Erdgas und andere gasförmige Kohlenwasserstoffe | Raffination und/oder ein oder mehrere begünstigte(s) Verfahren<sup>(2)</sup><br>oder<br>andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als die hergestellte Ware einzureihen sind. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 2712 | Vaselin; Paraffin, mikrokristallines Erdölwachs, paraffinische Rückstände («slack wax»), Ozokerit, Montanwachs, Torfwachs, andere Mineralwachse und ähnliche durch Synthese oder andere Verfahren gewonnene Erzeugnisse, auch gefärbt | Raffination und/oder ein oder mehrere begünstigte(s) Verfahren<sup>(2)</sup><br>oder<br>andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als die hergestellte Ware einzureihen sind. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 2713 | Petrolkoks, Bitumen aus Erdöl und andere Rückstände aus Erdöl oder Öl aus bituminösen Mineralien | Raffination und/oder ein oder mehrere begünstigte(s) Verfahren<sup>(1)</sup><br>oder<br>andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als die hergestellte Ware einzureihen sind. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 2714 | Naturbitumen und Naturasphalt; bituminöse oder ölhaltige Schiefer und Sande; Asphaltite und Asphaltgestein | Raffination und/oder ein oder mehrere begünstigte(s) Verfahren<sup>(1)</sup><br>oder<br>andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als die hergestellte Ware einzureihen sind. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 2715 | Bituminöse Mischungen auf der Grundlage von Naturasphalt oder Naturbitumen, Bitumen aus Erdöl, Mineralteer oder Mineralteerpech (z.B. Asphaltmastix, Verschnittbitumen) | Raffination und/oder ein oder mehrere begünstigte(s) Verfahren<sup>(1)</sup><br>oder<br>andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als die hergestellte Ware einzureihen sind. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex Kapitel 28 | Anorganische chemische Erzeugnisse; anorganische oder organische Verbindungen von Edelmetallen, von Seltenerdmetallen, von radioaktiven Elementen oder von Isotopen; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 2805 | «Mischmetall» | Herstellen durch elektrolytische oder thermische Behandlung, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 2811 | Schwefeltrioxid | Herstellen aus Schwefeldioxid | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 2833 | Aluminiumsulfate | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 2840 | Natriumperborat | Herstellen aus Dinatriumtetraboratpentahydrat | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 2852 | – Quecksilberverbindungen von inneren Ethern und ihren Halogen-, Sulfo-, Nitro- oder Nitrosoderivaten | Herstellen aus Vormaterialien jeder Position. Jedoch darf der Wert aller verwendeten Vormaterialien der Position 2909 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreiten | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | – Quecksilberverbindungen von Nucleinsäuren und ihren Salzen, auch chemisch nicht einheitlich; andere heterocyclische Verbindungen | Herstellen aus Vormaterialien jeder Position. Jedoch darf der Wert aller verwendeten Vormaterialien der Positionen 2852, 2932, 2933 und 2934 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreiten | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex Kapitel 29 | Organische chemische Erzeugnisse; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 2901 | Acyclische Kohlenwasserstoffe, zur Verwendung als Kraft- oder Heizstoffe | Raffination und/oder ein oder mehrere begünstigte(s) Verfahren<sup>(1)</sup><br>oder<br>andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als die hergestellte Ware einzureihen sind. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 2902 | Cyclane und Cyclene (ausgenommen Azulene), Benzol, Toluol, Xylole, zur Verwendung als Kraft- oder Heizstoffe | Raffination und/oder ein oder mehrere begünstigte(s) Verfahren<sup>(1)</sup><br>oder<br>andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als die hergestellte Ware einzureihen sind. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 2905 | Metallalkoholate von Alkoholen dieser Position oder von Ethanol | Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien der Position 2905. Jedoch dürfen Metallalkoholate dieser Position verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 2915 | Gesättigte acyclische einbasische Carbonsäuren und ihre Anhydride, Halogenide, Peroxide und Peroxysäuren; ihre Halogen-, Sulfo‑, Nitro- oder Nitrosoderivate | Herstellen aus Vormaterialien jeder Position. Jedoch darf der Wert aller verwendeten Vormaterialien der Positionen 2915 und 2916 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreiten | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 2932 | – Innere Ether und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate | Herstellen aus Vormaterialien jeder Position. Jedoch darf der Wert aller verwendeten Vormaterialien der Position 2909 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreiten | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | – Cyclische Acetale und innere Halbacetale und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate | Herstellen aus Vormaterialien jeder Position | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 2933 | Heterocyclische Verbindungen, nur mit Stickstoff als Heteroatom(e) | Herstellen aus Vormaterialien jeder Position. Jedoch darf der Wert aller verwendeten Vormaterialien der Positionen 2932 und 2933 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreiten | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 2934 | Nucleinsäuren und ihre Salze, auch chemisch nicht einheitlich; andere heterocyclische Verbindungen | Herstellen aus Vormaterialien jeder Position. Jedoch darf der Wert aller verwendeten Vormaterialien der Positionen 2932, 2933 und 2934 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreiten | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 2939 | Mohnstrohkonzentrate mit einem Gehalt an Alkaloiden von 50 GHT oder mehr | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex Kapitel 30 | Pharmazeutische Erzeugnisse, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 3002 | Menschliches Blut; tierisches Blut, zu therapeutischen, prophylaktischen oder diagnostischen Zwecken zubereitet; Antisera und andere Blutfraktionen sowie modifizierte immunologische Erzeugnisse, auch in einem biotechnologischen Verfahren hergestellt; Vaccine, Toxine, Kulturen von Mikroorganismen (ausgenommen Hefen) und ähnliche Erzeugnisse: |  |  |
-|  | – Waren, bestehend aus zwei oder mehr Bestandteilen, die zu therapeutischen oder prophylaktischen Zwecken gemischt worden sind, oder ungemischte Waren zu diesen Zwecken, dosiert oder in Aufmachungen für den Einzelverkauf | Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien der Position 3002. Jedoch dürfen Vormaterialien dieser Beschreibung verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – andere: |  |  |
-|  | – menschliches Blut | Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien der Position 3002. Jedoch dürfen Vormaterialien dieser Beschreibung verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – tierisches Blut, zu therapeutischen oder prophylaktischen Zwecken zubereitet | Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien der Position 3002. Jedoch dürfen Vormaterialien dieser Beschreibung verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – Blutfraktionen, andere als Antisera, Hämoglobin Blutglobuline und Serumglobine | Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien der Position 3002. Jedoch dürfen Vormaterialien dieser Beschreibung verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – Hämoglobin, Blutglobuline und Serumglobuline | Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien der Position 3002. Jedoch dürfen Vormaterialien dieser Beschreibung verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – andere | Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien der Position 3002. Jedoch dürfen Vormaterialien dieser Beschreibung verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 3003 und 3004 | Arzneiwaren (ausgenommen Erzeugnisse der Position 3002, 3005 oder 3006): |  |  |
-|  | – hergestellt aus Amikacin der Position 2941 | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Vormaterialien der Position 3003 und 3004 verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – andere | Herstellen:– aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Vormaterialien der Position 3003 oder 3004 verwendet werden, wenn ihr Gesamtwert 20 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet, und– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 3006 | – Pharmazeutische Abfälle im Sinne der Anmerkung 4 k) zu Kapitel 30 | Es ist an dem in der anfänglichen Einreihung festgelegten Ursprung der hergestellten Ware festzuhalten |  |
-|  | – sterile Adhäsionsbarrieren zu chirurgischen oder zahnärztlichen Zwecken, auch resorbierbar: |  |  |
-|  | – Fertigerzeugnisse aus Kunststoffen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien des Kapitels 39 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet<sup>(5)</sup> | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | – Fertigerzeugnisse aus Geweben | Herstellen aus<sup>(7)</sup> – natürlichen Fasern,– Spinnfasern: weder gekrempelt noch gekämmt noch anders für die Spinnerei bearbeitet[tab]oder– chemischen Vormaterialien oder Spinnmasse |  |
-|  | – Vorrichtungen erkennbar zur Verwendung für Stomata | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex Kapitel 31 | Düngemittel; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 3105 | mineralische oder chemische Düngemittel, zwei oder drei der düngenden Stoffe Stickstoff, Phosphor und Kalium enthaltend; andere Düngemittel; Erzeugnisse dieses Kapitels in Tabletten oder ähnlichen Formen oder in Packungen mit einem Rohgewicht von 10 kg oder weniger, ausgenommen:– Natriumnitrat– Calciumcyanamid– Kaliumsulfat– Kaliummagnesiumsulfat | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet, und– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex Kapitel 32 | Gerb- und Farbstoffauszüge; Tannine und ihre Derivate; Farbstoffe, Pigmente und andere Farbmittel; Anstrichfarben und Lacke; Kitte; Tinten; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 3201 | Tannine und ihre Salze, Ether, Ester und andere Derivate | Herstellen aus Gerbstoffauszügen pflanzlichen Ursprungs | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 3205 | Farblacke; Zubereitungen im Sinne der Anmerkung 3 zu diesem Kapitel auf der Grundlage von Farblacken<sup>(3)</sup> | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Positionen 3203, 3204 und 3205. Jedoch dürfen Vormaterialien der Position 3205 verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex Kapitel 33 | Ätherische Öle und Resinoide; zubereitete Riech-, Körperpflege- oder Schönheitsmittel; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 3301 | Ätherische Öle (auch terpenfrei gemacht), einschliesslich «konkrete» oder «absolute» Öle; Resinoide; extrahierte Oleoresine; Konzentrate ätherischer Öle in Fetten, nichtflüchtigen Ölen, Wachsen oder ähnlichen Stoffen, durch Enfleurage oder Mazeration gewonnen; terpenhaltige Nebenerzeugnisse aus ätherischen Ölen; destillierte aromatische Wässer und wässrige Lösungen ätherischer Öle | Herstellen aus Materialien jeder Position, einschliesslich aus Vormaterialien einer anderen Warengruppe<sup>(4)</sup> dieser Position. Jedoch dürfen Vormaterialien derselben Warengruppe wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex Kapitel 34 | Seifen, organische grenzflächenaktive Stoffe, zubereitete Waschmittel, zubereitete Schmiermittel, künstliche Wachse, zubereitete Wachse, Schuhcreme, Scheuerpulver und dergleichen, Kerzen und ähnliche Erzeugnisse, Modelliermassen, «Dentalwachs» und Zubereitungen für zahnärztliche Zwecke auf der Grundlage von Gips, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 3403 | Zubereitete Schmiermittel, weniger als 70 GHT an Erdöl oder Öl aus bituminösen Mineralien enthaltend | Raffination und/oder ein oder mehrere begünstigte(s) Verfahren<sup>(1)</sup><br>oder<br>andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als die hergestellte Ware einzureihen sind. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 3404 | Künstliche Wachse und zubereitete Wachse: |  |  |
-|  | – auf der Grundlage von Paraffin, von Erdölwachsen oder von Wachsen aus bituminösen Mineralien oder von paraffinischen Rückständen | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – andere | Herstellen aus Vormaterialien jeder Position, ausgenommen aus:– hydrierten Ölen, die den Charakter von Wachsen haben, der Position 1516,– Fettsäuren von chemisch nicht eindeutig bestimmter Konstitution und technischen Fettalkoholen, die den Charakter von Wachsen haben, der Position 3823 und– Vormaterialien der Position 3404. Jedoch dürfen diese Vormaterialien verwendet werden, wenn ihr Gesamtwert 20 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex Kapitel 35 | Eiweissstoffe; modifizierte Stärke; Klebstoffe; Enzyme; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 3505 | Dextrine und andere modifizierte Stärken (z.B. Quellstärke oder veresterte Stärke); Leime auf der Grundlage von Stärken, Dextrinen oder anderen modifizierten Stärken: |  |  |
-|  | – veretherte Stärken und Ester | Herstellen aus Vormaterialien jeder Position, einschliesslich anderer Vormaterialien der Position 3505 | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | – andere | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 1108 | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 3507 | Zubereitete Enzyme, anderweit weder genannt noch inbegriffen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| Kapitel 36 | Pulver und Sprengstoffe; pyrotechnische Artikel; Zündhölzer; Zündmetall-Legierungen; leicht entzündliche Stoffe | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex Kapitel 37 | Erzeugnisse zu fotografischen oder kinematografischen Zwecken, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 3701 | fotografische Platten und Planfilme, sensibilisiert, nicht belichtet, aus Stoffen aller Art (ausgenommen Papier, Pappe oder Spinnstoffe); fotografische Sofortbild-Planfilme, sensibilisiert, nicht belichtet, auch in Kassetten: |  |  |
-|  | – Sofortbild-Planfilme für Farbaufnahmen, in Kassetten | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 3701 oder 3702. Jedoch dürfen Vormaterialien der Position 3702 verwendet werden, wenn ihr Gesamtwert 30 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | – andere | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 3701 oder 3702. Jedoch dürfen Vormaterialien der Position 3701 und 3702 verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 3702 | Fotografische Filme in Rollen, sensibilisiert, nicht belichtet, aus Stoffen aller Art (ausgenommen Papier, Pappe oder Spinnstoffe); fotografische Sofortbild-Rollfilme, sensibilisiert, nicht belichtet | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 3701 oder 3702 | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 3704 | Fotografische Platten, Filme, Papiere, Pappen und Spinnstoffwaren, belichtet, jedoch nicht entwickelt | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Positionen 3701 bis 3704 | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex Kapitel 38 | Verschiedene Erzeugnisse der chemischen Industrie; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 3801 | – kolloider Grafit in öliger Suspension; halbkolloider Grafit; kohlenstoffhaltige Pasten für Elektroden | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – Grafit in Form von Pasten, aus einer Mischung von mehr als 30 GHT Grafit mit Mineralölen bestehend | Herstellen, bei dem der Wert aller verwendeten Vormaterialien der Position 3403 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 3803 | Tallöl, raffiniert | Raffinieren von rohem Tallöl | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 3805 | Sulfatterpentinöl, gereinigt | Reinigen durch Destillieren oder Raffinieren von rohem Sulfatterpentinöl | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 3806 | Harzester | Raffinieren von Harzsäuren | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 3807 | Schwarzpech, auch lediglich Pech genannt | Destillieren von Holzteer | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 3808 | Insektizide, Rodentizide, Fungizide, Herbizide, Keimhemmungsmittel und Pflanzenwuchsregulatoren, Desinfektionsmittel und ähnliche Erzeugnisse, in Formen oder Aufmachungen für den Einzelverkauf oder als Zubereitungen oder Waren (z.B. Schwefelbänder, Schwefelfäden, Schwefelkerzen und Fliegenfänger) | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 3809 | Appretur- oder Endausrüstungsmittel, Beschleuniger zum Färben oder Fixieren von Farbstoffen und andere Erzeugnisse und Zubereitungen (z.B. zubereitete Schlichtemittel und Zubereitungen zum Beizen), von der in der Textilindustrie, Papierindustrie, Lederindustrie oder ähnlichen Industrien verwendeten Art, anderweit weder genannt noch inbegriffen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 3810 | Zubereitungen zum Abbeizen von Metallen; Flussmittel und andere Hilfsmittel zum Schweissen oder Löten von Metallen; Pasten und Pulver zum Schweissen oder Löten, aus Metall und anderen Stoffen; Zubereitungen von der als Überzugs- oder Füllmasse für Schweisselektroden oder Schweissstäbe verwendeten Art | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 3811 | Zubereitete Antiklopfmittel, Antioxidantien, Antigums, Viskositätsverbesserer, Antikorrosivadditive und andere zubereitete Additive für Mineralöle (einschliesslich Kraftstoffe) oder für andere, zu denselben Zwecken wie Mineralöle verwendete Flüssigkeiten: |  |  |
-|  | – Zubereitete Additive für Schmieröle, Erdöl oder Öl aus bituminösen Mineralien enthaltend | Herstellen, bei dem der Wert aller verwendeten Vormaterialien der Position 3811 50 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – andere | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 3812 | Zubereitete Vulkanisationsbeschleuniger; zusammengesetzte Weichmacher für Kautschuk oder Kunststoffe, anderweit weder genannt noch inbegriffen; zubereitete Antioxidationsmittel und andere zusammengesetzte Stabilisatoren für Kautschuk oder Kunststoffe | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 3813 | Gemische und Ladungen für Feuerlöschgeräte; Feuerlöschgranaten und Feuerlöschbomben | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 3814 | Zusammengesetzte organische Lösungs- und Verdünnungsmittel, anderweit weder genannt noch inbegriffen; Zubereitungen zum Entfernen von Farben oder Lacken | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 3818 | Chemische Elemente, zur Verwendung in der Elektronik dotiert, in Scheiben, Plättchen oder ähnlichen Formen; chemische Verbindungen, zur Verwendung in der Elektronik dotiert | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 3819 | Flüssigkeiten für hydraulische Bremsen und andere zubereitete Flüssigkeiten für hydraulische Kraftübertragung, kein Erdöl oder Öl aus bituminösen Mineralien enthaltend oder mit einem Gehalt an Erdöl oder Öl aus bituminösen Mineralien von weniger als 70 GHT | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 3820 | Zubereitete Gefrierschutzmittel und zubereitete Flüssigkeiten zum Enteisen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 3821 | Zubereitete Nährsubstrate zum Züchten und Erhalten von Mikroorganismen (einschliesslich Viren und dergleichen) oder pflanzlichen, menschlichen oder tierischen Zellen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 3822 | Diagnostik- oder Laborreagenzien auf einem Träger und zubereitete Diagnostik- oder Laborreagenzien, auch auf einem Träger, ausgenommen Waren der Position 3002 oder 3006; zertifizierte Referenzmaterialien | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 3823 | Technische einbasische Fettsäuren; saure Öle aus der Raffination; technische Fettalkohole: |  |  |
-|  | – technische einbasische Fettsäuren; saure Öle aus der Raffination | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-|  | – Technische Fettalkohole | Herstellen aus Vormaterialien jeder Position, einschliesslich anderer Vormaterialien der Position 3823 |  |
-| 3824 | Zubereitete Bindemittel für Giessereiformen oder -kerne; chemische Erzeugnisse und Zubereitungen der chemischen Industrie oder verwandter Industrien (einschliesslich Mischungen von Naturprodukten), anderweit weder genannt noch inbegriffen: |  |  |
-|  | – folgende Waren dieser Position:– zubereitete Bindemittel für Giessereiformen oder Giessereikerne auf der Grundlage von natürlichen Harzprodukten– Naphthensäuren, ihre wasserunlöslichen Salze und ihre Ester– Sorbit, ausgenommen Sorbit der Position 2905– Petroleumsulfonate, ausgenommen solche des Ammoniums, der Alkalimetalle oder der Ethanolamine; thiophenhaltige Sulfosäuren von Öl aus bituminösen Mineralien und ihre Salze– Ionenaustauscher– Absorbentien zum Vervollständigen des Vakuums in elektrischen Röhren (Getter)– alkalische Eisenoxide (Gasreinigungsmasse)– Ammoniakwasser und ausgebrauchte Gasreinigungsmassen– Sulfonaphthensäuren und ihre wasserunlöslichen Salze und ihre Ester– Fuselöle und Dippelöle– Mischungen von Salzen mit verschiedenen Anionen– Kopierpasten auf der Grundlage von Gelatine, auch auf Unterlagen aus Papier oder Textilien | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | – andere | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 3901 bis 3915 | Kunststoffe in Primärformen; Abfälle, Schnitzel und Bruch; ausgenommen Waren der Positionen ex 3907 und 3912, für die die folgenden Regeln festgelegt sind: |  |  |
-|  | – Additionshomopolymerisationserzeugnisse mit einem Anteil eines Monomers am Gesamtgehalt des Polymers von mehr als 99 GHT | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– innerhalb der oben stehenden Begrenzung der Wert aller verwendeten Vormaterialien des Kapitels 39 20 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet<sup>(5)</sup> | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | – andere | Herstellen, bei dem der Wert aller verwendeten Vormaterialien des Kapitels 39 20 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet<sup>(5)</sup> | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 3907 | – Copolymere, aus Polycarbonat- und Acrylnitril-Butadien-Styrol-Copolymeren (ABS) | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet<sup>(5)</sup> |  |
-|  | – Polyester | Herstellen, bei dem der Wert aller verwendeten Vormaterialien des Kapitels 39 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und/oder Herstellen aus Tetrabrompolycarbonat (Bisphenol A) |  |
-| 3912 | Cellulose und ihre chemischen Derivate, anderweit weder genannt noch inbegriffen, in Primärformen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien derselben Position wie die hergestellte Ware 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 3916 bis 3921 | Halb- und Fertigerzeugnisse aus Kunststoffen; ausgenommen Waren der Positionen ex 3916, ex 3917, ex 3920 und ex 3921, für die die folgenden Regeln festgelegt sind: |  |  |
-|  | – Flacherzeugnisse, weiter bearbeitet als nur mit Oberflächenbearbeitung oder anders als nur quadratisch oder rechteckig zugeschnitten; andere Erzeugnisse, weiter bearbeitet als nur mit Oberflächenbearbeitung | Herstellen, bei dem der Wert aller verwendeten Vormaterialien des Kapitels 39 50 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | – andere |  |  |
-|  | – Additionshomopolymerisationserzeugnisse mit einem Anteil eines Monomers am Gesamtgehalt des Polymers von mehr als 99 GHT | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– innerhalb der oben stehenden Begrenzung der Wert aller verwendeten Vormaterialien des Kapitels 39 20 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet<sup>(5)</sup> | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | – andere | Herstellen, bei dem der Wert aller verwendeten Vormaterialien des Kapitels 39 20 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet<sup>(5)</sup> | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 3916 und ex 3917 | Profile, Rohre und Schläuche | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– innerhalb der oben stehenden Begrenzung der Wert aller verwendeten Vormaterialien derselben Position wie die hergestellte Ware 20 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 3920 | – Folien und Filme aus Ionomeren | Herstellen aus einem Salz eines thermoplastischen Kunststoffs, der ein Mischpolymer aus Ethylen und Metacrylsäure, teilweise neutralisiert durch metallische Ionen, hauptsächlich Zink und Natrium, ist | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | – Folien aus regenerierter Cellulose, aus Polyamid oder Polyethylen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien derselben Position wie die hergestellte Ware 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 3921 | Folien aus Kunststoffen, metallisiert | Herstellen aus hochtransparenten Polyesterfolien mit einer Dicke von weniger als 23 Mikron<sup>(6)</sup> | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 3922 bis 3926 | Fertigerzeugnisse aus Kunststoffen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex Kapitel 40 | Kautschuk und Waren daraus, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex 4001 | Geschichtete Platten aus Kautschuk für Sohlenkrepp | Aufeinanderschichten von Platten aus Naturkautschuk |  |
-| 4005 | Kautschukmischungen, nicht vulkanisiert, in Primärformen oder in Platten, Blättern oder Streifen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien, ausgenommen Naturkautschuk, 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 4012 | Luftreifen aus Kautschuk, runderneuert oder gebraucht; Vollreifen oder Hohlkammerreifen, Überreifen und Felgenbänder, aus Kautschuk: |  |  |
-|  | – Luftreifen, Vollreifen oder Hohlkammerreifen, runderneuert, aus Kautschuk | Runderneuern von gebrauchten Reifen |  |
-|  | – andere | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 4011 oder 4012 |  |
-| ex 4017 | Waren aus Hartkautschuk | Herstellen aus Hartkautschuk |  |
-| ex Kapitel 41 | Häute, Felle (andere als Pelzfelle) und Leder, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex 4102 | rohe Felle von Schafen oder Lämmern, enthaart | Enthaaren von Schaffellen oder Lammfellen |  |
-| 4104 bis 4106 | Gegerbte, auch getrocknete Häute und Felle, enthaart, auch gespalten, aber nicht zugerichtet | Nachgerben von vorgegerbtem Leder<br>oder<br>Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| 4107, 4112 und 4113 | Nach dem Gerben oder Trocknen zugerichtetes Leder, einschliesslich Pergament- oder Rohhautleder, enthaart, auch gespalten, ausgenommen Leder der Position 4114 | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Positionen 4104 bis 4113 |  |
-| ex 4114 | Lackleder und folien-kaschierte Lackleder; metallisierte Leder | Herstellen aus Leder der Positionen 4104 bis 4106, 4107, 4112 oder 4113 wenn sein Wert 50 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| Kapitel 42 | Lederwaren; Sattlerwaren; Reiseartikel, Handtaschen und ähnliche Behältnisse; Waren aus Därmen (ausser Messinahaar) | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex Kapitel 43 | Pelzfelle und künstliches Pelzwerk; Waren daraus; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex 4302 | Pelzfelle, gegerbt oder zugerichtet, zusammengesetzt: |  |  |
-|  | – in Platten, Kreuzen oder ähnlichen Formen | Bleichen oder Färben mit Zuschneiden und Zusammensetzen von nicht zusammengesetzten gegerbten oder zugerichteten Pelzfellen |  |
-|  | – andere | Herstellen aus nicht zusammengesetzten gegerbten oder zugerichteten Pelzfellen |  |
-| 4303 | Bekleidung, Bekleidungszubehör und andere Waren, aus Pelzfellen | Herstellen aus nicht zusammengesetzten gegerbten oder zugerichteten Pelzfellen der Position 4302 |  |
-| ex Kapitel 44 | Holz und Holzwaren; Holzkohle; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex 4403 | Rohholz, zwei- oder vierseitig grob zugerichtet | Herstellen aus Rohholz, auch entrindet oder vom Splint befreit |  |
-| ex 4407 | Holz, in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, mit einer Dicke von mehr als 6 mm, gehobelt, geschliffen oder an den Enden verbunden | Hobeln, Schleifen oder an den Enden Verbinden |  |
-| ex 4408 | Furnierblätter (einschliesslich der durch Messern von Lagenholz gewonnenen Blätter) und Blätter für Sperrholz, mit einer Dicke von 6 mm oder weniger, an den Kanten verbunden, und anderes Holz, in der Längsrichtung gesägt, gemessert oder geschält, mit einer Dicke von 6 mm oder weniger, gehobelt, geschliffen oder an den Enden verbunden | An den Kanten Verbinden, Hobeln, Schleifen oder an den Enden Verbinden |  |
-| ex 4409 | Holz, entlang einer oder mehrerer Kanten, Enden oder Flächen profiliert, auch gehobelt, geschliffen oder an den Enden verbunden: |  |  |
-|  | – geschliffen oder an den Enden verbunden | Schleifen oder an den Enden Verbinden |  |
-|  | – gefrieste oder profilierte Leisten und Friese | Friesen oder Profilieren |  |
-| ex 4410 bis ex 4413 | Gefrieste oder profilierte Holzleisten und Holzfriese für Möbel, Rahmen, Innenausstattungen, elektrische Leitungen oder für ähnliche Zwecke | Friesen oder Profilieren |  |
-| ex 4415 | Kisten, Kistchen, Verschläge, Trommeln und ähnliche Verpackungsmittel, aus Holz | Herstellen aus noch nicht auf die erforderlichen Masse zugeschnittenen Brettern |  |
-| ex 4416 | Fässer, Tröge, Bottiche, Eimer und andere Böttcherwaren und Teile davon, aus Holz | Herstellen aus Fassstäben, auch auf beiden Hauptflächen gesägt, aber nicht weiter bearbeitet |  |
-| ex 4418 | – Bautischler- und Zimmermannsarbeiten, aus Holz: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Verbundplatten mit Hohlraum-Mittellagen und Schindeln («shingles» und «shakes») verwendet werden. |  |
-|  | – gefrieste oder profilierte Leisten und Friese | Friesen oder Profilieren |  |
-| ex 4421 | Holz für Zündhölzer, vorgerichtet; Holznägel für Schuhe | Herstellen aus Holz jeder Position, ausgenommen aus Holzdraht der Position 4409 |  |
-| ex Kapitel 45 | Kork und Korkwaren, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| 4503 | Waren aus Naturkork | Herstellen aus Kork der Position 4501 |  |
-| Kapitel 46 | Flechtwaren und Korbmacherwaren | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| Kapitel 47 | Halbstoffe aus Holz oder anderen cellulosehaltigen Faserstoffen; Papier oder Pappe (Abfälle und Ausschuss) zur Wiedergewinnung | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex Kapitel 48 | Papier und Pappe; Waren aus Papierhalbstoff, Papier oder Pappe; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex 4811 | Papier und Pappe, nur liniert oder kariert | Herstellen aus Vormaterialien für die Papierherstellung des Kapitels 47 |  |
-| 4816 | Kohlepapier, präpariertes Durchschreibepapier und anderes Vervielfältigungs- und Umdruckpapier (ausgenommen Waren der Position 4809), vollständige Dauerschablonen und Offsetplatten aus Papier, auch in Kartons | Herstellen aus Vormaterialien für die Papierherstellung des Kapitels 47 |  |
-| 4817 | Briefumschläge, Kartenbriefe, Postkarten (ohne Bilder) und Korrespondenzkarten, aus Papier oder Pappe; Zusammenstellungen solcher Schreibwaren aus Papier, in Schachteln, Taschen und ähnlichen Behältnissen, aus Papier oder Pappe | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 4818 | Toilettenpapier | Herstellen aus Vormaterialien für die Papierherstellung des Kapitels 47 |  |
-| ex 4819 | Schachteln, Kartons, Säcke, Beutel, Tüten und andere Verpackungsmittel, aus Papier, Pappe, Zellstoffwatte oder Vliesen aus Zellstofffasern | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 4820 | Briefpapierblöcke | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 4823 | Andere Papiere, Pappen, Zellstoffwatte und Vliese aus Zellstofffasern, zugeschnitten | Herstellen aus Vormaterialien für die Papierherstellung des Kapitels 47 |  |
-| ex Kapitel 49 | Bücher, Zeitungen, Bilddrucke und andere Erzeugnisse des grafischen Gewerbes; hand- oder maschinengeschriebene Schriftstücke und Pläne; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| 4909 | Bedruckte oder illustrierte Postkarten; Glückwunschkarten und bedruckte Karten mit persönlichen Mitteilungen, auch illustriert, auch mit Umschlägen oder Verzierungen aller Art | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 4909 oder 4911 |  |
-| 4910 | Kalender aller Art, bedruckt, einschliesslich Blöcke von Abreisskalendern: |  |  |
-|  | – Dauerkalender oder Kalender, deren auswechselbarer Block auf einer Unterlage angebracht ist, die nicht aus Papier oder Pappe besteht | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – andere | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 4909 oder 4911 |  |
-| ex Kapitel 50 | Seide; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex 5003 | Abfälle von Seide (einschliesslich nicht abhaspelbare Kokons, Garnabfälle und Reissspinnstoff), gekrempelt oder gekämmt | Krempeln oder Kämmen von Abfällen von Seide |  |
-| 5004 bis ex 5006 | Seidengarne, Schappeseidengarne oder Bouretteseidengarne | Herstellen aus<sup>(7)</sup> – Grège oder Abfällen von Seide, gekrempelt oder gekämmt oder anders für die Spinnerei bearbeitet, |  |
-|  |  | – anderen natürlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet,– chemischen Vormaterialien oder Spinnmasse oder– Vormaterialien für die Papierherstellung |  |
-| 5007 | Gewebe aus Seide, Schappeseide oder Bouretteseide: |  |  |
-|  | – in Verbindung mit Kautschukfäden | Herstellen aus einfachen Garnen<sup>(7)</sup> |  |
-|  | – andere | Herstellen aus<sup>(7)</sup> – Kokosgarnen,– natürlichen Fasern,– synthetischen oder künstlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet,– chemischen Vormaterialien oder Spinnmasse oder– Papier oder Bedrucken mit mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen, Merzerisieren, Thermofixieren, Aufhellen, Kalandrieren, krumpfecht Ausrüsten, Fixieren, Dekatieren, Imprägnieren, Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex Kapitel 51 | Wolle, feine und grobe Tierhaare; Garne und Gewebe aus Rosshaar; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| 5106 bis 5110 | Garne aus Wolle, feinen oder groben Tierhaaren oder Rosshaar | Herstellen aus<sup>(7)</sup> – Grège oder Abfällen von Seide, gekrempelt oder gekämmt oder anders für die Spinnerei bearbeitet,– natürlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet,– chemischen Vormaterialien oder Spinnmasse oder– Vormaterialien für die Papierherstellung |  |
-| 5111 bis 5113 | Gewebe aus Wolle, feinen oder groben Tierhaaren oder Rosshaar: |  |  |
-|  | – in Verbindung mit Kautschukfäden | Herstellen aus einfachen Garnen<sup>(7)</sup> |  |
-|  | – andere | Herstellen aus<sup>(7)</sup> – Kokosgarnen,– natürlichen Fasern,– synthetischen oder künstlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet,– chemischen Vormaterialien oder Spinnmasse oder– Papier oder Bedrucken mit mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen, Merzerisieren, Thermofixieren, Aufhellen, Kalandrieren, krumpfecht Ausrüsten, Fixieren, Dekatieren, Imprägnieren, Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex Kapitel 52 | Baumwolle; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| 5204 bis 5207 | Nähgarne und andere Garne aus Baumwolle | Herstellen aus<sup>(7)</sup> – Grège oder Abfällen von Seide, gekrempelt oder gekämmt oder anders für die Spinnerei bearbeitet,– natürlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet,– chemischen Vormaterialien oder Spinnmasse oder– Vormaterialien für die Papierherstellung |  |
-| 5208 bis 5212 | Gewebe aus Baumwolle: |  |  |
-|  | – in Verbindung mit Kautschukfäden | Herstellen aus einfachen Garnen<sup>(7)</sup> |  |
-|  | – andere | Herstellen aus<sup>(7)</sup> – Kokosgarnen,– natürlichen Fasern,– synthetischen oder künstlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet,– chemischen Vormaterialien oder Spinnmasse oder– Papier oder Bedrucken mit mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen, Merzerisieren, Thermofixieren, Aufhellen, Kalandrieren, krumpfecht Ausrüsten, Fixieren, Dekatieren, Imprägnieren, Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex Kapitel 53 | Andere pflanzliche Spinnstoffe; Papiergarne und Gewebe aus Papiergarnen; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| 5306 bis 5308 | Garne aus anderen pflanzlichen Spinnstoffen; Papiergarne | Herstellen aus<sup>(7)</sup> – Grège oder Abfällen von Seide, gekrempelt oder gekämmt oder anders für die Spinnerei bearbeitet, |  |
-|  |  | – natürlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet,– chemischen Vormaterialien oder Spinnmasse oder– Vormaterialien für die Papierherstellung |  |
-| 5309 bis 5311 | Gewebe aus anderen pflanzlichen Spinnstoffen; Gewebe aus Papiergarnen: |  |  |
-|  | – in Verbindung mit Kautschukfäden | Herstellen aus einfachen Garnen<sup>(7)</sup> |  |
-|  | – andere | Herstellen aus<sup>(7)</sup> – Kokosgarnen,– Jutegarnen,– natürlichen Fasern,– synthetischen oder künstlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet,– chemischen Vormaterialien oder Spinnmasse oder– Papier oder Bedrucken mit mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen, Merzerisieren, Thermofixieren, Aufhellen, Kalandrieren, krumpfecht Ausrüsten, Fixieren, Dekatieren, Imprägnieren, Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 5401 bis 5406 | Garne, Monofile und Nähgarne aus synthetischen oder künstlichen Filamenten | Herstellen aus<sup>(7)</sup> – Grège oder Abfällen von Seide, gekrempelt oder gekämmt oder anders für die Spinnerei bearbeitet,– natürlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet,– chemischen Vormaterialien oder Spinnmasse oder– Vormaterialien für die Papierherstellung |  |
-| 5407 und 5408 | Gewebe aus Garnen aus synthetischen oder künstlichen Filamenten: |  |  |
-|  | – in Verbindung mit Kautschukfäden | Herstellen aus einfachen Garnen<sup>(7)</sup> |  |
-|  | – andere | Herstellen aus<sup>(7)</sup> – Kokosgarnen,– natürlichen Fasern,– synthetischen oder künstlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet,– chemischen Vormaterialien oder Spinnmasse oder– Papier oder Bedrucken mit mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen, Merzerisieren, Thermofixieren, Aufhellen, Kalandrieren, krumpfecht Ausrüsten, Fixieren, Dekatieren, Imprägnieren, Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 5501 bis 5507 | Synthetische oder künstliche Spinnfasern | Herstellen aus chemischen Vormaterialien oder aus Spinnmasse |  |
-| 5508 bis 5511 | Garne und Nähgarne aus synthetischen oder künstlichen Spinnfasern | Herstellen aus<sup>(7)</sup> – Grège oder Abfällen von Seide, gekrempelt oder gekämmt oder anders für die Spinnerei bearbeitet,– natürlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet, |  |
-|  |  | – chemischen Vormaterialien oder Spinnmasse oder– Vormaterialien für die Papierherstellung |  |
-| 5512 bis 5516 | Gewebe aus synthetischen oder künstlichen Spinnfasern: |  |  |
-|  | – in Verbindung mit Kautschukfäden | Herstellen aus einfachen Garnen<sup>(7)</sup> |  |
-|  | – andere | Herstellen aus<sup>(7)</sup> – Kokosgarnen,– natürlichen Fasern,– synthetischen oder künstlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet,– chemischen Vormaterialien oder Spinnmasse oder– Papier oder Bedrucken mit mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen, Merzerisieren, Thermofixieren, Aufhellen, Kalandrieren, krumpfecht Ausrüsten, Fixieren, Dekatieren, Imprägnieren, Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex Kapitel 56 | Watte, Filze und Vliesstoffe; Spezialgarne; Bindfäden, Seile und Taue; Seilerwaren; ausgenommen: | Herstellen aus<sup>(7)</sup> – Kokosgarnen,– natürlichen Fasern,– chemischen Vormaterialien oder Spinnmasse oder– Vormaterialien für die Papierherstellung |  |
-| 5602 | Filze, auch getränkt, bestrichen, überzogen oder mit Lagen versehen: |  |  |
-|  | – Nadelfilze | Herstellen aus<sup>(7)</sup> – natürlichen Fasern oder– chemischen Vormaterialien oder Spinnmasse |  |
-|  | [tab] | Jedoch dürfen – Monofile aus Polypropylen der Position 5402,– Spinnfasern aus Polypropylen der Position 5503 oder 5506 oder– Spinnkabel aus Filamenten aus Polypropylen der Position 5501, bei denen jeweils eine Faser oder ein Filament einen Titer von weniger als 9 dtex aufweist, verwendet werden, wenn ihr Gesamtwert 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – andere | Herstellen aus<sup>(7)</sup> – natürlichen Fasern,– Spinnfasern aus Kasein oder– chemischen Vormaterialien oder Spinnmasse |  |
-| 5604 | Fäden und Schnüre aus Kautschuk mit einem Überzug aus Spinnstoffen; Streifen und dergleichen der Position 5404 oder 5405, Garne aus Spinnstoffen, mit Kautschuk oder Kunststoff getränkt, bestrichen, überzogen oder umhüllt: |  |  |
-|  | – Kautschukfäden und -kordeln, mit einem Überzug aus Spinnstoffen | Herstellen aus Kautschukfäden und -kordeln, nicht mit einem Überzug aus Spinnstoffen |  |
-|  | – andere | Herstellen aus<sup>(7)</sup> – natürlichen Fasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet,– chemischen Vormaterialien oder Spinnmasse oder– Vormaterialien für die Papierherstellung |  |
-| 5605 | Metallgarne und metallisierte Garne, auch umsponnen, bestehend aus Streifen und dergleichen der Position 5404 oder 5405 oder aus Garnen aus Spinnstoffen, in Verbindung mit Metall in Form von Fäden, Streifen oder Pulver oder mit Metall überzogen | Herstellen aus<sup>(7)</sup> – natürlichen Fasern,– synthetischen oder künstlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet,– chemischen Vormaterialien oder Spinnmasse oder– Vormaterialien für die Papierherstellung |  |
-| 5606 | Gimpen, umsponnene Streifen und dergleichen der Position 5404 oder 5405 (ausgenommen Waren der Position 5605 und umsponnene Garne aus Rosshaar); Chenillegarne; «Maschengarne» | Herstellen aus<sup>(7)</sup> – natürlichen Fasern,– synthetischen oder künstlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet,– chemischen Vormaterialien oder Spinnmasse oder– Vormaterialien für die Papierherstellung |  |
-| Kapitel 57 | Teppiche und andere Fussbodenbeläge, aus Spinnstoffen: |  |  |
-|  | – aus Nadelfilz | Herstellen aus<sup>(7)</sup> – natürlichen Fasern oder– chemischen Vormaterialien oder Spinnmasse |  |
-|  | [tab] | Jedoch dürfen – Monofile aus Polypropylen der Position 5402,– Spinnfasern aus Polypropylen der Position 5503 oder 5506 oder– Spinnkabel aus Filamenten aus Polypropylen der Position 5501, |  |
-|  | [tab] | bei denen jeweils eine Faser oder ein Filament einen Titer von weniger als 9 dtex aufweist, verwendet werden, wenn ihr Gesamtwert 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet Jutegewebe kann als Teppichgrund verwendet werden |  |
-|  | – aus anderem Filz | Herstellen aus<sup>(7)</sup> – natürlichen Fasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet oder– chemischen Vormaterialien oder Spinnmasse |  |
-|  | – andere | Herstellen aus<sup>(7)</sup> – Kokos- oder Jutegarnen,– Garnen aus synthetischen oder künstlichen Filamenten,– natürlichen Fasern oder– synthetischen oder künstlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet, Jutegewebe kann als Teppichgrund verwendet werden |  |
-| ex Kapitel 58 | Spezialgewebe; getuftete Spinnstofferzeugnisse; Spitzen; Tapisserien; Posamentierwaren; Stickereien; ausgenommen: |  |  |
-|  | – in Verbindung mit Kautschukfäden | Herstellen aus einfachen Garnen<sup>(7)</sup> |  |
-|  | – andere | Herstellen aus<sup>(7)</sup> – natürlichen Fasern,– synthetischen oder künstlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet, oder– chemischen Vormaterialien oder Spinnmasse |  |
-|  |  | oder Bedrucken mit mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen, Merzerisieren, Thermofixieren, Aufhellen, Kalandrieren, krumpfecht Ausrüsten, Fixieren, Dekatieren, Imprägnieren, Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 5805 | Tapisserien, handgewebt (Gobelins, Flandrische Gobelins, Aubusson, Beauvais und Ähnliche), und Tapisserien als Nadelarbeit (z.B. Petit Point, Kreuzstich), auch konfektioniert | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| 5810 | Stickereien als Meterware, Streifen oder als Motive | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 5901 | Gewebe, mit Leim oder stärkehaltigen Stoffen bestrichen, von der zum Einbinden von Büchern, zum Herstellen von Futteralen, Kartonagen oder zu ähnlichen Zwecken verwendeten Art; Pausleinwand; präparierte Malleinwand; Bougram und ähnliche Erzeugnisse für die Hutmacherei | Herstellen aus Garnen |  |
-| 5902 | Reifencordgewebe aus hochfesten Garnen aus Nylon oder anderen Polyamiden, Polyestern oder Viskose: |  |  |
-|  | – mit einem Anteil an textilen Vormaterialien von nicht mehr als 90 GHT | Herstellen aus Garnen |  |
-|  | – andere | Herstellen aus chemischen Vormaterialien oder aus Spinnmasse |  |
-| 5903 | Gewebe, mit Kunststoff getränkt, bestrichen, überzogen oder mit Lagen aus Kunststoff versehen, andere als solche der Position 5902 | Herstellen aus Garnen<br>oder<br>Bedrucken mit mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen, Merzerisieren, Thermofixieren, Aufhellen, Kalandrieren, krumpfecht Ausrüsten, Fixieren, Dekatieren, Imprägnieren, Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 5904 | Linoleum, auch zugeschnitten; Bodenbeläge, bestehend aus einer Spinnstoffunterlage mit einer Deckschicht oder einem Überzug, auch zugeschnitten | Herstellen aus Garnen<sup>(7)</sup> |  |
-| 5905 | Wandverkleidungen aus Spinnstoffen: |  |  |
-|  | – mit Kunststoff getränkt, bestrichen, überzogen oder mit Lagen aus Kautschuk, Kunststoff oder anderem Material versehen | Herstellen aus Garnen |  |
-|  | – andere | Herstellen aus<sup>(7)</sup> – Kokosgarnen,– natürlichen Fasern,– synthetischen oder künstlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet, oder– chemischen Vormaterialien oder Spinnmasse |  |
-|  | [tab] | oder Bedrucken mit mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen, Merzerisieren, Thermofixieren, Aufhellen, Kalandrieren, krumpfecht Ausrüsten, Fixieren, Dekatieren, Imprägnieren, Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 5906 | Kautschutierte Gewebe, andere als solche der Position 5902: |  |  |
-|  | – Gewirke und Gestricke | Herstellen aus<sup>(7)</sup> – natürlichen Fasern,– synthetischen oder künstlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet, oder– chemischen Vormaterialien oder Spinnmasse |  |
-|  | – andere Gewebe aus synthetischem Filamentgarn, mit einem Anteil an textilen Materialien von mehr als 90 GHT | Herstellen aus chemischen Vormaterialien |  |
-|  | – andere | Herstellen aus Garnen |  |
-| 5907 | Andere Gewebe, getränkt, bestrichen oder überzogen; bemalte Gewebe für Theaterdekorationen, Atelierhintergründe oder dergleichen | Herstellen aus Garnen<br>oder<br>Bedrucken mit mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen, Merzerisieren, Thermofixieren, Aufhellen, Kalandrieren, krumpfecht Ausrüsten, Fixieren, Dekatieren, Imprägnieren, Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 5908 | Dochte, gewebt, geflochten, gewirkt oder gestrickt, aus Spinnstoffen, für Lampen, Kocher, Feuerzeuge, Kerzen oder dergleichen; Glühstrümpfe und schlauchförmige Gewirke oder Gestricke für Glühstrümpfe, auch getränkt: |  |  |
-|  | – Glühstrümpfe, getränkt | Herstellen aus schlauchförmigen Gewirken für Glühstrümpfe |  |
-|  | – andere | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| 5909 bis 5911 | Waren des technischen Bedarfs aus Spinnstoffen: |  |  |
-|  | – Polierscheiben und -ringe, andere als aus Filz der Position 5911 | Herstellen aus Garnen, Abfällen von Geweben oder Lumpen der Position 6310 |  |
-|  | – Gewebe, auch verfilzt, von der auf Papiermaschinen oder zu anderen technischen Zwecken verwendeten Art, auch getränkt oder bestrichen, schlauchförmig oder endlos, mit einfacher oder mehrfacher Kette und/oder einfachem oder mehrfachem Schuss oder flach gewebt, mit mehrfacher Kette und/oder mehrfachem Schuss der Position 5911 | Herstellen aus<sup>(7)</sup> – Kokosgarnen,– folgenden Vormaterialien:– Garne aus Polytetrafluorethylen<sup>(8)</sup>,– Garne aus Polyamid, gezwirnt und bestrichen, getränkt oder überzogen mit Phenolharz,– Garne aus aromatischem Polyamid, hergestellt durch Polykondensation von Metaphenylendiamin und Isophthalsäure,– Monofile aus Polytetrafluorethylen<sup>(8)</sup>,– Garne aus synthetischen Spinnfasern aus Poly(*p*-Phenylenterephthalamid),– Garne aus Glasfasern, bestrichen mit Phenoplast und umsponnen mit Acrylfasern<sup>(8)</sup>,– Monofile aus Copolyester, aus einem Polyester, einem Terephthalsäureharz, 1,4-Cyclohexandiethanol und Isophthalsäure bestehend,– natürlichen Fasern,– synthetischen oder künstlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet, oder– chemischen Vormaterialien oder Spinnmasse |  |
-|  | – andere | Herstellen aus<sup>(7)</sup> – Kokosgarnen,– natürlichen Fasern,– synthetischen oder künstlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet, oder– chemischen Vormaterialien oder Spinnmasse |  |
-| Kapitel 60 | Gewirke und Gestricke | Herstellen aus<sup>(7)</sup> – natürlichen Fasern,– synthetischen oder künstlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet, oder– chemischen Vormaterialien oder Spinnmasse |  |
-| Kapitel 61 | Bekleidung und Bekleidungszubehör, aus Gewirken oder Gestricken: |  |  |
-|  | – hergestellt durch Zusammennähen oder sonstiges Zusammenfügen von zwei oder mehr zugeschnittenen oder abgepassten gewirkten oder gestrickten Teilen | Herstellen aus Garnen<sup>(7) (9)</sup> |  |
-|  | – andere | Herstellen aus<sup>(7)</sup> – natürlichen Fasern,– synthetischen oder künstlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet, oder– chemischen Vormaterialien oder Spinnmasse |  |
-| ex Kapitel 62 | Bekleidung und Bekleidungszubehör, ausgenommen aus Gewirken oder Gestricken, ausgenommen: | Herstellen aus Garnen<sup>(7) (9)</sup> |  |
-| ex 6202, ex 6204, ex 6206, ex 6209 und ex 6211 | Bekleidung für Frauen, Mädchen oder Kleinkinder, bestickt; anderes konfektioniertes Bekleidungszubehör für Kleinkinder, bestickt | Herstellen aus Garnen<sup>(9)</sup> oder<br>Herstellen aus nicht bestickten Geweben, wenn der Wert der verwendeten nicht bestickten Gewebe 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet<sup>(9)</sup> |  |
-| ex 6210 und ex 6216 | Feuerschutzausrüstung aus Geweben, mit einer Folie aus aluminisiertem Polyester überzogen | Herstellen aus Garnen<sup>(9)</sup><br>oder<br>Herstellen aus nicht überzogenen Geweben, wenn der Wert der verwendeten nicht überzogenen Gewebe 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet<sup>(9)</sup> |  |
-| 6213 und 6214 | Taschentücher, Ziertaschentücher, Schals, Umschlagtücher, Halstücher, Kragenschoner, Kopftücher, Schleier und ähnliche Waren: |  |  |
-|  | – bestickt | Herstellen aus rohen, einfachen Garnen<sup>(7) (9)</sup><br>oder<br>Herstellen aus nicht bestickten Geweben, wenn der Wert der verwendeten nicht bestickten Gewebe 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet<sup>(9)</sup> |  |
-|  | – andere | Herstellen aus rohen, einfachen Garnen<sup>(7) (9)</sup><br>oder<br>Bedrucken mit mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen, Merzerisieren, Thermofixieren, Aufhellen, Kalandrieren, krumpfecht Ausrüsten, Fixieren, Dekatieren, Imprägnieren, Ausbessern und Noppen), wenn der Wert alles verwendeten unbedruckten Gewebes der Positionen 6213 und 6214 47,5 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 6217 | Anderes konfektioniertes Bekleidungszubehör; Teile von Bekleidung oder von Bekleidungszubehör, ausgenommen solche der Position 6212: |  |  |
-|  | – bestickt | Herstellen aus Garnen<sup>(9)</sup><br>oder<br>Herstellen aus nicht bestickten Geweben, wenn der Wert der verwendeten nicht bestickten Gewebe 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet<sup>(9)</sup> |  |
-|  | – Feuerschutzausrüstung aus Geweben, mit einer Folie aus aluminisiertem Polyester überzogen | Herstellen aus Garnen<sup>(9)</sup><br>oder<br>Herstellen aus nicht überzogenen Geweben, wenn der Wert der verwendeten nicht überzogenen Gewebe 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet<sup>(9)</sup> |  |
-|  | – Einlagen für Kragen und Manschetten, zugeschnitten | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – andere | Herstellen aus Garnen<sup>(9)</sup> |  |
-| ex Kapitel 63 | Andere konfektionierte Spinnstoffwaren; Warenzusammenstellungen; Altwaren und Lumpen; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| 6301 bis 6304 | Decken, Bettwäsche usw.; Gardinen usw.; andere Waren zur Innenausstattung: |  |  |
-|  | – aus Filz oder Vliesstoffen | Herstellen aus<sup>(7)</sup> – natürlichen Fasern oder– chemischen Vormaterialien oder Spinnmasse |  |
-|  | – andere |  |  |
-|  | – bestickt | Herstellen aus rohen, einfachen Garnen<sup>(9) (10)</sup><br>oder<br>Herstellen aus nicht bestickten Geweben (andere als gewirkte oder gestrickte), wenn der Wert der verwendeten nicht bestickten Gewebe 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – andere | Herstellen aus rohen, einfachen Garnen<sup>(9) (10)</sup> |  |
-| 6305 | Säcke und Beutel zu Verpackungszwecken | Herstellen aus<sup>(7)</sup> – natürlichen Fasern,– synthetischen oder künstlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet, oder– chemischen Vormaterialien oder Spinnmasse |  |
-| 6306 | Planen und Markisen; Zelte; Segel für Wasserfahrzeuge, für Surfbretter und für Landfahrzeuge; Campingausrüstungen: |  |  |
-|  | – aus Vliesstoffen | Herstellen aus<sup>(7) (9)</sup> – natürlichen Fasern oder– chemischen Vormaterialien oder Spinnmasse |  |
-|  | – andere | Herstellen aus rohen, einfachen Garnen<sup>(7) (9)</sup> |  |
-| 6307 | Andere konfektionierte Waren, einschliesslich Schnittmuster zum Herstellen von Bekleidung | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 6308 | Warenzusammenstellungen, aus Geweben und Garn, auch mit Zubehör, für die Herstellung von Teppichen, Tapisserien, bestickten Tischdecken oder Servietten oder ähnlichen Spinnstoffwaren, in Aufmachungen für den Einzelverkauf | Jede Ware in der Warenzusammenstellung muss die Regel erfüllen, die anzuwenden wäre, wenn sie nicht in der Warenzusammenstellung enthalten wäre. Jedoch dürfen Waren ohne Ursprungseigenschaft verwendet werden, wenn ihr Gesamtwert 15 v.H. des Ab-Werk-Preises der Warenzusammenstellung nicht überschreitet |  |
-| ex Kapitel 64 | Schuhe, Gamaschen und ähnliche Waren; Teile davon, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Zusammensetzungen aus Schuhoberteilen, die mit einer Brandsohle oder anderen Bodenteilen verbunden sind, der Position 6406 |  |
-| 6406 | Schuhteile (einschliesslich Schuhoberteile, auch an Sohlen befestigt, nicht jedoch an Laufsohlen); Einlegesohlen, Fersenstücke und ähnliche herausnehmbare Waren; Gamaschen und ähnliche Waren sowie Teile davon | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex Kapitel 65 | Kopfbedeckungen und Teile davon, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| 6505 | Hüte und andere Kopfbedeckungen, gewirkt oder gestrickt oder aus einem oder mehreren Stücken (ausgenommen Streifen) von Spitzen, Filz oder anderen Spinnstofferzeugnissen hergestellt, auch ausgestattet; Haarnetze aus Stoffen aller Art, auch ausgestattet | Herstellen aus Garnen oder Spinnfasern<sup>(9)</sup> |  |
-| ex Kapitel 66 | Regenschirme, Sonnenschirme, Gehstöcke, Sitzstöcke, Peitschen, Reitpeitschen und Teile davon, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| 6601 | Regenschirme und Sonnenschirme (einschliesslich Stockschirme, Gartenschirme und ähnliche Waren) | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| Kapitel 67 | Zugerichtete Federn und Daunen und Waren aus Federn oder Daunen; künstliche Blumen; Waren aus Menschenhaaren | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex Kapitel 68 | Waren aus Steinen, Gips, Zement, Asbest, Glimmer oder ähnlichen Stoffen, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex 6803 | Waren aus Tonschiefer oder aus Pressschiefer | Herstellen aus bearbeitetem Schiefer |  |
-| ex 6812 | Waren aus Asbest oder aus Mischungen auf der Grundlage von Asbest oder auf der Grundlage von Asbest und Magnesiumcarbonat | Herstellen aus Vormaterialien jeder Position |  |
-| ex 6814 | Waren aus Glimmer, einschliesslich agglomerierter oder rekonstituierter Glimmer, auf Unterlagen aus Papier, Pappe oder aus anderen Stoffen | Herstellen aus bearbeitetem Glimmer (einschliesslich agglomeriertem oder rekonstituiertem Glimmer) |  |
-| Kapitel 69 | Keramische Waren | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex Kapitel 70 | Glas und Glaswaren, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex 7003, ex 7004 und ex 7005 | Glas mit absorbierender Schicht | Herstellen aus Vormaterialien der Position 7001 |  |
-| 7006 | Glas der Position 7003, 7004 oder 7005, gebogen, mit bearbeiteten Kanten, graviert, gelocht, emailliert oder anders bearbeitet, jedoch weder gerahmt noch in Verbindung mit anderen Stoffen: |  |  |
-|  | – Glasplatten (Substrate) von einer dielektrischen Metallschicht überzogen, nach den Normen des SEMII Halbleiter<sup>(11)</sup> | Herstellen aus Glasplatten (Substraten) der Position 7006 |  |
-|  | – andere | Herstellen aus Vormaterialien der Position 7001 |  |
-| 7007 | Vorgespanntes Einschichten- Sicherheitsglas und Mehrschichten-Sicherheitsglas (Verbundglas) | Herstellen aus Vormaterialien der Position 7001 |  |
-| 7008 | Mehrschichtige Isolierverglasungen | Herstellen aus Vormaterialien der Position 7001 |  |
-| 7009 | Spiegel aus Glas, auch gerahmt, einschliesslich Rückspiegel | Herstellen aus Vormaterialien der Position 7001 |  |
-| 7010 | Flaschen, Glasballons, Korbflaschen, Flakons, Krüge, Töpfe, Röhrchen, Ampullen und andere Behältnisse aus Glas, zu Transport- oder Verpackungszwecken; Konservengläser; Stopfen, Deckel und andere Verschlüsse, aus Glas | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware<br>oder<br>Schleifen von Glaswaren, wenn der Gesamtwert der verwendeten nicht geschliffenen Glaswaren 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 7013 | Glaswaren zur Verwendung bei Tisch, in der Küche, bei der Toilette, im Büro, zur Innenausstattung oder zu ähnlichen Zwecken (ausgenommen Waren der Position 7010 oder 7018) | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware oder Schleifen von Glaswaren, wenn der Gesamtwert der verwendeten nicht geschliffenen Glaswaren 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet oder mit der Hand ausgeführtes Verzieren (ausgenommen Siebdruck) von mundgeblasenen Glaswaren, wenn der Gesamtwert der verwendeten mundgeblasenen Glaswaren 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 7019 | Waren aus Glasfasern (ausgenommen Garne) | Herstellen aus – ungefärbten Glasstapelfasern, Glasseidensträngen (Rovings) oder Garnen, geschnittenem Textilglas oder– Glaswolle |  |
-| ex Kapitel 71 | Echte Perlen oder Zuchtperlen, Edelsteine oder Schmucksteine, Edelmetalle, Edelmetallplattierungen und Waren daraus; Fantasieschmuck; Münzen; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex 7101 | Echte Perlen oder Zuchtperlen, einheitlich zusammengestellt, zur Erleichterung der Versendung vorübergehend aufgereiht | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 7102, ex 7103 und ex 7104 | Edelsteine und Schmucksteine (natürliche, synthetische oder rekonstituierte), bearbeitet | Herstellen aus nicht bearbeiteten Edelsteinen oder Schmucksteinen |  |
-| 7106, 7108 und 7110 | Edelmetalle: |  |  |
-|  | – in Rohform | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 7106, 7108 oder 7110 oder elektrolytisches, thermisches oder chemisches Trennen von Edelmetallen der Position 7106, 7108 oder 7110 oder Legieren von Edelmetallen der Position 7106, 7108 oder 7110 untereinander oder mit unedlen Metallen |  |
-|  | – als Halbzeug oder Pulver | Herstellen aus Edelmetallen in Rohform |  |
-| ex 7107, ex 7109 und ex 7111 | Metalle, mit Edelmetallen plattiert, als Halbzeug | Herstellen aus mit Edelmetallen plattierten Metallen, in Rohform |  |
-| 7116 | Waren aus echten Perlen oder Zuchtperlen, aus Edelsteinen oder Schmucksteinen (natürlichen, synthetischen oder rekonstituierten) | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 7117 | Fantasieschmuck | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware<br>oder Herstellen aus Teilen aus unedlen Metallen, nicht vergoldet, versilbert oder platiniert, wenn der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex Kapitel 72 | Eisen und Stahl; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| 7207 | Halbzeug aus Eisen oder nicht legiertem Stahl | Herstellen aus Vormaterialien der Position 7201, 7202, 7203, 7204 oder 7205 |  |
-| 7208 bis 7216 | Flachgewalzte Erzeugnisse, Walzdraht, Stabstahl und Profile aus Eisen oder nicht legiertem Stahl | Herstellen aus Eisen oder nicht legiertem Stahl in Rohblöcken (Ingots) oder anderen Rohformen der Position 7206 |  |
-| 7217 | Draht aus Eisen oder nicht legiertem Stahl | Herstellen aus Halbzeug aus Eisen oder nicht legiertem Stahl der Position 7207 |  |
-| ex 7218, 7219 bis 7222 | Halbzeug, flachgewalzte Erzeugnisse, Walzdraht, Stabstahl und Profile aus nicht rostendem Stahl | Herstellen aus nicht rostendem Stahl in Rohblöcken (Ingots) oder anderen Rohformen der Position 7218 |  |
-| 7223 | Draht aus nicht rostendem Stahl | Herstellen aus Halbzeug aus nicht rostendem Stahl der Position 7218 |  |
-| ex 7224, 7225 bis 7228 | Halbzeug, flachgewalzte Erzeugnisse, Walzdraht und Stabstahl, warmgewalzt, in Ringen regellos aufgehaspelt; Profile, aus anderem legierten Stahl; Hohlbohrerstäbe aus legiertem oder nicht legiertem Stahl | Herstellen aus Stahl in Rohblöcken (Ingots) oder anderen Rohformen der Position 7206, 7218 oder 7224 |  |
-| 7229 | Draht aus anderem legierten Stahl | Herstellen aus Halbzeug aus anderem legierten Stahl der Position 7224 |  |
-| ex Kapitel 73 | Waren aus Eisen oder Stahl, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex 7301 | Spundwanderzeugnisse | Herstellen aus Vormaterialien der Position 7206 |  |
-| 7302 | Oberbaumaterial für Bahnen, aus Eisen oder Stahl, wie Schienen, Leitschienen und Zahnstangen, Weichenzungen, Herzstücke, Zungenverbindungsstangen und anderes Material für Kreuzungen oder Weichen, Bahnschwellen, Laschen, Schienenstühle, Winkel, Unterlagsplatten, Klemmplatten, Spurplatten und Spurstangen, und anderes für das Verlegen, Zusammenfügen oder Befestigen von Schienen besonders hergerichtetes Material | Herstellen aus Vormaterialien der Position 7206 |  |
-| 7304, 7305 und 7306 | Rohre und Hohlprofile, aus Eisen (ausgenommen Gusseisen) oder Stahl | Herstellen aus Vormaterialien der Position 7206, 7207, 7218 oder 7224 |  |
-| ex 7307 | Rohrformstücke, Rohrverschlussstücke und Rohrverbindungsstücke aus nicht rostendem Stahl (ISO Nr. X5CrNiMo 1712), aus mehreren Teilen bestehend | Drehen, Bohren, Aufreiben, Gewindeschneiden, Entgraten und Sandstrahlen von Schmiederohlingen, deren Wert 35 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 7308 | Konstruktionen und Konstruktionsteile (z.B. Brücken und Brückenelemente, Schleusentore, Türme, Gittermaste, Gerüste, Dächer, Dachstühle, Tore, Türen, Fenster und deren Rahmen und Verkleidungen, Tor- und Türschwellen, Tür- und Fensterläden, Geländer, Pfeiler, Säulen), aus Eisen oder Stahl, ausgenommen vorgefertigte Gebäude der Position 9406; zu Konstruktionszwecken vorgearbeitete Bleche, Stäbe, Profile, Rohre und dergleichen, aus Eisen oder Stahl | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen durch Schweissen hergestellte Profile der Position 7301 nicht verwendet werden |  |
-| ex 7315 | Gleitschutzketten | Herstellen, bei dem der Wert aller verwendeten Vormaterialien der Position 7315 50 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex Kapitel 74 | Kupfer und Waren daraus, ausgenommen: | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 7401 | Kupfermatten; Zementkupfer (gefälltes Kupfer) | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| 7402 | Nicht raffiniertes Kupfer; Kupferanoden zum elektrolytischen Raffinieren | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| 7403 | Raffiniertes Kupfer und Kupferlegierungen, in Rohform: |  |  |
-|  | – raffiniertes Kupfer | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-|  | – Kupferlegierungen und raffiniertes Kupfer, das andere Elemente enthält | Herstellen aus raffiniertem Kupfer, in Rohform, oder aus Abfällen und Schrott, aus Kupfer |  |
-| 7404 | Abfälle und Schrott, aus Kupfer | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| 7405 | Kupfervorlegierungen | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex Kapitel 75 | Nickel und Waren daraus, ausgenommen: | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 7501 bis 7503 | Nickelmatte, Nickeloxidsinter und andere Zwischenerzeugnisse der Nickelmetallurgie; Nickel in Rohform; Abfälle und Schrott, aus Nickel | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex Kapitel 76 | Aluminium und Waren daraus, ausgenommen: | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 7601 | Aluminium in Rohform | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet oder Herstellen durch thermische oder elektrolytische Behandlung von nichtlegiertem Aluminium oder Abfällen und Schrott aus Aluminium |  |
-| 7602 | Abfälle und Schrott, aus Aluminium | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex 7616 | Andere Waren aus Aluminium, ausgenommen Gewebe, Gitter, Geflechte und ähnliche Vormaterialien (einschliesslich Endlosbänder), aus Aluminiumdraht, und Streckbleche aus Aluminium | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Gewebe, Gitter, Geflechte und ähnliche Vormaterialien (einschliesslich Endlosbänder) aus Aluminiumdraht oder Streckbleche aus Aluminium verwendet werden und– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| Kapitel 77 | Reserviert für eine eventuelle künftige Verwendung im Harmonisierten System |  |  |
-| ex Kapitel 78 | Blei und Waren daraus, ausgenommen: | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 7801 | Blei in Rohform: |  |  |
-|  | – raffiniertes Blei | Herstellen aus Barrenblei oder Werkblei |  |
-|  | – anderes | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Abfälle und Schrott der Position 7802 nicht verwendet werden |  |
-| 7802 | Abfälle und Schrott, aus Blei | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex Kapitel 79 | Zink und Waren daraus, ausgenommen: | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 7901 | Zink in Rohform | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Abfälle und Schrott der Position 7902 nicht verwendet werden |  |
-| 7902 | Abfälle und Schrott, aus Zink | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex Kapitel 80 | Zinn und Waren daraus, ausgenommen: | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8001 | Zinn in Rohform | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Abfälle und Schrott der Position 8002 nicht verwendet werden |  |
-| 8002 und 8007 | Abfälle und Schrott, aus Zinn; andere Waren aus Zinn | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| Kapitel 81 | Andere unedle Metalle; Cermets; Waren daraus: |  |  |
-|  | – andere unedle Metalle, bearbeitet; Waren daraus | Herstellen, bei dem der Wert aller verwendeten Vormaterialien derselben Position wie die hergestellte Ware 50 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – andere | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex Kapitel 82 | Werkzeuge, Schneidwaren und Essbestecke, aus unedlen Metallen; Teile davon, aus unedlen Metallen; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| 8206 | Zusammenstellungen von Werkzeugen aus zwei oder mehr der Positionen 8202 bis 8205, in Aufmachungen für den Einzelverkauf | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Positionen 8202 bis 8205. Jedoch darf die Warenzusammenstellung auch Waren der Positionen 8202 bis 8205 enthalten, wenn ihr Gesamtwert 15 v.H. des Ab-Werk-Preises der Warenzusammenstellung nicht überschreitet |  |
-| 8207 | Auswechselbare Werkzeuge zur Verwendung in mechanischen oder nichtmechanischen Handwerkzeugen oder in Werkzeugmaschinen (z.B. zum Pressen, Prägen, Tiefziehen, Gesenkschmieden, Stanzen, Lochen, zum Herstellen von Innen- und Aussengewinden, Bohren, Reiben, Räumen, Fräsen, Drehen, Schrauben), einschliesslich Ziehwerkzeuge und Pressmatrizen zum Ziehen oder Strang- und Fliesspressen von Metallen, und Erd-, Gesteins- oder Tiefbohrwerkzeuge | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8208 | Messer und Schneidklingen, für Maschinen oder mechanische Geräte | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 8211 | Messer mit schneidender Klinge (ausgenommen Messer der Position 8208), auch gezahnt (einschliesslich Klappmesser für den Gartenbau) | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Klingen und Griffe aus unedlen Metallen verwendet werden |  |
-| 8214 | Andere Schneidwaren (z.B. Haarschneide- und ‑scherapparate, Spaltmesser, Hackmesser, Wiegemesser für Metzger/Fleischhauer oder für den Küchengebrauch, Papiermesser); Instrumente und Zusammenstellungen, für die Hand- oder Fusspflege (einschliesslich Nagelfeilen) | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Griffe aus unedlen Metallen verwendet werden. |  |
-| 8215 | Löffel, Gabeln, Schöpflöffel, Schaumlöffel, Tortenheber, Fischmesser, Buttermesser, Zuckerzangen und ähnliche Waren | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Griffe aus unedlen Metallen verwendet werden |  |
-| ex Kapitel 83 | Verschiedene Waren aus unedlen Metallen, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex 8302 | Beschläge und ähnliche Waren, für Gebäude; automatische Türschliesser | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen andere Vormaterialien der Position 8302 verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 8306 | Statuetten und andere Ziergegenstände, aus unedlen Metallen | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen andere Vormaterialien der Position 8306 verwendet werden, wenn ihr Gesamtwert 30 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex Kapitel 84 | Kernreaktoren, Kessel, Maschinen, Apparate und mechanische Geräte; Teile davon; ausgenommen: | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 8401 | Brennstoffelemente für Kernreaktoren | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8402 | Dampfkessel (Dampferzeuger), ausgenommen Zentralheizungskessel, die sowohl heisses Wasser als auch Niederdruckdampf erzeugen können; Kessel zum Erzeugen von überhitztem Wasser | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8403 und ex 8404 | Zentralheizungskessel, ausgenommen solche der Position 8402; Hilfsapparate für Zentralheizungskessel | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 8403 oder 8404 | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8406 | Dampfturbinen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8407 | Hub- und Rotationskolbenverbrennungsmotoren mit Fremdzündung | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8408 | Kolbenverbrennungsmotoren mit Selbstzündung (Diesel- oder Halbdieselmotoren) | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8409 | Teile, erkennbar ausschliesslich oder hauptsächlich für Motoren der Position 8407 oder 8408 bestimmt | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8411 | Turbo-Strahltriebwerke, Turbo-Propellertriebwerke und andere Gasturbinen | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8412 | Andere Motoren und Kraftmaschinen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 8413 | Rotierende Verdrängerpumpen | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 8414 | Ventilatoren für industrielle Zwecke | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8415 | Klimageräte, bestehend aus einem motorbetriebenen Ventilator und Vorrichtungen zum Ändern der Temperatur und des Feuchtigkeitsgehalts der Luft, einschliesslich solcher, bei denen der Luftfeuchtigkeitsgrad nicht unabhängig von der Lufttemperatur reguliert wird | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8418 | Kühl- und Gefrierschränke, Gefrier- und Tiefkühltruhen und andere Einrichtungen, Maschinen, Apparate und Geräte zur Kälteerzeugung, mit elektrischer oder anderer Ausrüstung; Wärmepumpen, ausgenommen Klimageräte der Position 8415 | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware,– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– bei dem der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 8419 | Maschinen für die Holz-, Papierhalbstoff-, Papier- und Pappindustrie | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– innerhalb der oben stehenden Begrenzung der Wert aller verwendeten Vormaterialien derselben Position wie die hergestellte Ware 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8420 | Kalander und Walzwerke (ausgenommen Metallwalzwerke und Glaswalzmaschinen) sowie Walzen für diese Maschinen | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– innerhalb der oben stehenden Begrenzung der Wert aller verwendeten Vormaterialien derselben Position wie die hergestellte Ware 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8423 | Waagen (einschliesslich Zähl- und Kontrollwaagen), ausgenommen Waagen mit einer Empfindlichkeit von 50 mg oder feiner; Gewichte für Waagen aller Art | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8425 bis 8428 | Maschinen, Apparate und Geräte zum Heben, Beladen, Entladen oder Fördern | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– innerhalb der oben stehenden Begrenzung, der Wert aller verwendeten Vormaterialien der Position 8431 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8429 | Selbstfahrende Planiermaschinen (Bulldozer und Angledozer), Erd- oder Strassenhobel (Grader), Schürfwagen (Scraper), Löffelbagger, Bagger, Schürf- und andere Schaufellader, Strassenwalzen und andere Bodenverdichter: |  |  |
-|  | – Strassenwalzen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – andere | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– innerhalb der oben stehenden Begrenzung, der Wert aller verwendeten Vormaterialien der Position 8431 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8430 | Andere Maschinen, Apparate und Geräte zur Erdbewegung, zum Planieren, Einebnen, Ausheben, Verdichten, Auslösen oder Bohren des Bodens, von Mineralien oder Erzen; Rammen und Pfahlzieher; Schneepflug und Schneefräsen | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– innerhalb der oben stehenden Begrenzung, der Wert aller verwendeten Vormaterialien der Position 8431 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 8431 | Teile, erkennbar ausschliesslich oder hauptsächlich für Strassenwalzen bestimmt | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8439 | Maschinen und Apparate zum Herstellen von Halbstoff aus cellulosehaltigen Faserstoffen oder zum Herstellen oder Fertigstellen von Papier oder Pappe | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– innerhalb der oben stehenden Begrenzung, der Wert aller verwendeten Vormaterialien derselben Position wie die hergestellte Ware 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8441 | Andere Maschinen und Apparate zum Be- oder Verarbeiten von Papierhalbstoff, Papier oder Pappe, einschliesslich Schneidemaschinen aller Art | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– innerhalb der oben stehenden Begrenzung, der Wert aller verwendeten Vormaterialien derselben Position wie die hergestellte Ware 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 8443 | Drucker, für Büromaschinen und ‑apparate (z.B. automatische Datenverarbeitungsmaschinen, Textverarbeitungsmaschinen usw.) | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8444 bis 8447 | Maschinen für die Textilindustrie aus diesen Positionen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 8448 | Hilfsmaschinen und -apparate für Maschinen der Position 8444 oder 8445 | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8452 | Nähmaschinen, andere als Fadenheftmaschinen der Position 8440; Möbel, Sockel und Deckel, ihrer Beschaffenheit nach besonders für Nähmaschinen bestimmt; Nähmaschinennadeln: |  |  |
-|  | – Steppstichnähmaschinen, deren Kopf ohne Motor 16 kg oder weniger oder mit Motor 17 kg oder weniger wiegt | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 v.H. des Ab-Werk-Preises der Ware nicht überschreitet |  |
-|  | [tab] | – der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft, die zum Zusammenbau des Kopfes (ohne Motor) verwendet werden, den Wert aller verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet und– der Mechanismus für die Oberfadenführung, der Greifer mit Antriebsmechanismus und die Steuerorgane für den Zick-Zack-Stich Ursprungswaren sind |  |
-|  | – andere | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8456 bis 8466 | Werkzeugmaschinen und Maschinen, Teile und Zubehör, der Positionen 8456 bis 8466 | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8469 bis 8472 | Büromaschinen und -apparate (Schreibmaschinen, Rechenmaschinen, automatische Datenverarbeitungsmaschinen, Vervielfältigungsmaschinen, Büroheftmaschinen) | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8480 | Giesserei-Formkästen; Grundplatten für Formen; Giessereimodelle; Formen für Metalle (andere als solche zum Giessen von Ingots, Masseln oder dergleichen), Metallcarbide, Glas, mineralische Stoffe, Kautschuk oder Kunststoffe | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8482 | Wälzlager (Kugellager, Rollenlager und Nadellager) | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8484 | Metalloplastische Dichtungen; Sätze oder Zusammenstellungen von Dichtungen verschiedener stofflicher Beschaffenheit, in Beuteln, Kartons oder ähnlichen Umschliessungen; mechanische Dichtungen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 8486 | – Werkzeugmaschinen zum Abtragen von Stoffen aller Art durch Laser-, Licht- oder anderen Photonenstrahl, Ultraschall, Elektroerosion, elektrochemische Verfahren oder Elektronen-, Ionen- oder Plasmastrahl; Teile und Zubehör– Werkzeugmaschinen (einschliesslich Pressen) zum Biegen, Abkanten oder Richten von Metallen; Teile und Zubehör– Werkzeugmaschinen zum Bearbeiten von Steinen, keramischen Waren, Beton, Asbestzement oder ähnlichen mineralischen Stoffen oder zum Kaltbearbeiten von Glas; Teile und Zubehör– Anreissinstrumente als Pattern-Generatoren zum Herstellen von Masken und Reticles aus mit Fotolack beschichteten Substraten; Teile und Zubehör | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – Formen zum Spritzgiessen oder Formpressen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – sonstige Maschinen zum Heben, Fördern, Laden und Entladen | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | [tab] | – innerhalb der oben stehenden Begrenzung, der Wert aller verwendeten Vormaterialien der Position 8431 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8487 | Teile von Maschinen, Apparaten oder Geräten, in Kapitel 84 anderweit weder genannt noch inbegriffen, ausgenommen Teile mit elektrischer Isolierung, elektrischen Anschlussstücken, Wicklungen, Kontakten oder anderen charakteristischen Merkmalen elektrotechnischer Waren | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex Kapitel 85 | Elektrische Maschinen, Apparate, Geräte und andere elektrotechnische Waren, Teile davon; Tonaufnahme- oder Tonwiedergabegeräte, Bild- und Tonaufzeichnungs- oder -wiedergabegeräte, für das Fernsehen, Teile und Zubehör für diese Geräte; ausgenommen: | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8501 | Elektromotoren und elektrische Generatoren, ausgenommen Stromerzeugungsaggregate | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– innerhalb der oben stehenden Begrenzung, der Wert aller verwendeten Vormaterialien der Position 8503 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8502 | Stromerzeugungsaggregate und elektrische rotierende Umformer | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  |  | – innerhalb der oben stehenden Begrenzung, der Wert aller verwendeten Vormaterialien der Position 8501 oder 8503 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 8504 | Stromversorgungseinheiten für automatische Datenverarbeitungsmaschinen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 8517 | andere Sende- oder Empfangsgeräte für Töne, Bilder oder andere Daten, einschliesslich Apparate für die Kommunikation in einem drahtlosen Netzwerk (wie ein lokales Netzwerk oder ein Weitverkehrsnetzwerk), ausgenommen solche der Positionen 8443, 8525, 8527 oder 8528 | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 8518 | Mikrofone und Haltevorrichtungen dafür; Lautsprecher, auch in Gehäusen; elektrische Tonfrequenzverstärker; elektrische Tonverstärkereinrichtungen | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8519 | Tonaufnahmegeräte und Tonwiedergabegeräte | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8521 | Videogeräte zur Bild- und Tonaufzeichnung oder -wiedergabe, auch mit eingebautem Videotuner | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8522 | Teile und Zubehör, erkennbar ausschliesslich oder hauptsächlich für Geräte der Positionen 8519 bis 8521 bestimmt | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8523 | Platten, Bänder, nicht flüchtige Halbleiterspeichervorrichtungen, «intelligente Karten (smart cards)» und andere Tonträger oder ähnliche Aufzeichnungsträger, mit oder ohne Aufzeichnung, einschliesslich der zur Plattenherstellung dienenden Matrizen und Galvanos, ausgenommen Waren des Kapitels 37; |  |  |
-|  | – Platten, Bänder, nicht flüchtige Halbleiterspeichervorrichtungen, und andere Tonträger oder ähnliche Aufzeichnungsträger, ohne Aufzeichnung, ausgenommen Waren des Kapitels 37 | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – Platten, Bänder, nicht flüchtige Halbleiterspeichervorrichtungen, und andere Tonträger oder ähnliche Aufzeichnungsträger, mit Aufzeichnung, ausgenommen Waren des Kapitels 37 | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– innerhalb der oben stehenden Begrenzung, der Wert aller verwendeten Vormaterialien der Position 8523 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | – Matrizen und Galvanos, für die Schallplattenherstellung, ausgenommen Waren des Kapitels 37 | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– innerhalb der oben stehenden Begrenzung, der Wert aller verwendeten Vormaterialien der Position 8523 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | – «proximity cards» und «smart cards» mit mindestens zwei elektronischen integrierten Schaltungen | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | – «smart cards» mit einer elektronischen integrierten Schaltung | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– innerhalb der oben stehenden Begrenzung, der Wert aller verwendeten Vormaterialien der Position 8541 oder 8542 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | [tab] | oder Verfahren der Diffusion, bei dem durch selektives Aufbringen eines geeigneten Dotierungsstoffes auf ein Halbleitersubstrat integrierte Schaltungen gebildet werden, auch wenn der Zusammenbau und/oder das Testen in einem in Artikel 3 nicht genannten Land stattfinden |  |
-| 8525 | Sendegeräte für den Rundfunk oder das Fernsehen, auch mit eingebautem Empfangsgerät oder Tonaufnahme- oder Tonwiedergabegerät; Fernsehkameras, digitale Fotoapparate und Videokameraaufnahmegeräte | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8526 | Funkmessgeräte (Radargeräte), Funknavigationsgeräte und Funkfernsteuergeräte | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8527 | Rundfunkempfangsgeräte, auch in einem gemeinsamen Gehäuse mit einem Tonaufnahme- oder Tonwiedergabegerät oder einer Uhr kombiniert | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8528 | Monitore und Projektoren, ohne eingebautes Fernsehempfangsgerät; Fernsehempfangsgeräte, auch mit eingebautem Rundfunkempfangsgerät oder Ton- oder Bildaufzeichnungs- oder –wiedergabegerät: |  |  |
-|  | – Monitore und Projektoren, ohne eingebautes Fernsehempfangsgerät; von der ausschliesslich oder hauptsächlich in einem automatischen Datenverarbeitungssystem der Position 8471 verwendeten Art | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – sonstige Monitore und Projektoren, ohne eingebautes Fernsehempfangsgerät. Fernsehempfangsgeräte, auch mit eingebautem Rundfunkempfangsgerät oder Ton- oder Bildaufzeichnungs- oder -wiedergabegerät | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8529 | Teile, erkennbar ausschliesslich oder hauptsächlich für Geräte der Positionen 8525 bis 8528 bestimmt: |  |  |
-|  | – erkennbar ausschliesslich oder hauptsächlich für Videogeräte zur Bild- und Tonaufzeichnung oder -wiedergabe bestimmt | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – erkennbar ausschliesslich oder hauptsächlich für Monitore und Projektoren bestimmt, ohne eingebautes Fernsehempfangsgerät; von der ausschliesslich oder hauptsächlich in einem automatischen Datenverarbeitungssystem der Position 8471 verwendeten Art | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | – andere | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | [tab] | – der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet |  |
-| 8535 | Elektrische Geräte zum Schliessen, Unterbrechen, Schützen oder Verbinden von elektrischen Stromkreisen für eine Spannung von mehr als 1 000 V | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– innerhalb der oben stehenden Begrenzung, der Wert aller verwendeten Vormaterialien der Position 8538 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8536 | Elektrische Geräte zum Schliessen, Unterbrechen, Schützen oder Verbinden von elektrischen Stromkreisen für eine Spannung von 1 000 V oder weniger; Verbinder für optische Fasern, Bündel aus optischen Fasern oder optische Kabel: |  |  |
-|  | – Elektrische Geräte zum Schliessen, Unterbrechen, Schützen oder Verbinden von elektrischen Stromkreisen für eine Spannung von 1 000 V oder weniger | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– innerhalb der oben stehenden Begrenzung, der Wert aller verwendeten Vormaterialien der Position 8538 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | – Verbinder für optische Fasern, Bündel aus optischen Fasern oder optische Kabel |  |  |
-|  | – aus Kunststoff | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – aus keramischen Stoffen | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-|  | – aus Kupfer | Herstellen:– aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8537 | Tafeln, Felder, Konsolen, Pulte, Schränke und andere Träger, mit zwei oder mehreren Geräten der Position 8535 oder 8536 ausgerüstet, zum elektrischen Schalten oder Steuern oder für die Stromverteilung, einschliesslich solcher mit eingebauten Instrumenten oder Geräten des Kapitels 90, sowie numerische Steuerungen, ausgenommen Vermittlungseinrichtungen der Position 8517 | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– innerhalb der oben stehenden Begrenzung, der Wert aller verwendeten Vormaterialien der Position 8538 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 8541 | Dioden, Transistoren und ähnliche Halbleiterbauelemente, ausgenommen noch nicht in Mikroplättchen zerschnittene Scheiben (Wafers) | Herstellen:– aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 8542 | Elektronische integrierte Schaltungen |  |  |
-|  | – monolithische integrierte Schaltungen | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | [tab] | – innerhalb der oben stehenden Begrenzung, der Wert aller verwendeten Vormaterialien der Positionen 8541 und 8542 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | [tab] | oder Verfahren der Diffusion, bei dem durch selektives Aufbringen eines geeigneten Dotierungsstoffes auf ein Halbleitersubstrat integrierte Schaltungen gebildet werden, auch wenn der Zusammenbau und/oder das Testen in einem in Artikel 3 nicht genannten Land stattfinden |  |
-|  | – Multichips als Teile von Maschinen, Apparaten und Geräten, in diesem Kapitel anderweit weder genannt noch inbegriffen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – andere | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– innerhalb der oben stehenden Begrenzung, der Wert aller verwendeten Vormaterialien der Position 8541 oder 8542 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8544 | Isolierte (auch lackisolierte oder eloxierte) Drähte, Kabel (einschliesslich Koaxialkabel) und andere isolierte elektrische Leiter, auch mit Anschlussstücken; Kabel aus optischen, einzeln umhüllten Fasern, auch elektrische Leiter enthaltend oder mit Anschlussstücken versehen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8545 | Kohleelektroden, Kohlebürsten, Lampenkohlen, Batterie- und Elementekohlen und andere Waren für elektrotechnische Zwecke aus Grafit oder anderem Kohlenstoff, auch in Verbindung mit Metall | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8546 | Elektrische Isolatoren aus Stoffen aller Art | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8547 | Isolierteile, ganz aus Isolierstoffen oder nur mit in die Masse eingepressten einfachen Metallteilen zum Befestigen (z.B. mit eingepressten Hülsen mit Innengewinde), für elektrische Maschinen, Apparate, Geräte oder Installationen, ausgenommen Isolatoren der Position 8546; Isolierrohre und Verbindungsstücke dazu, aus unedlen Metallen, mit Innenisolierung | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8548 | Abfälle und Schrott von elektrischen Primärelementen, Primärbatterien und Akkumulatoren; ausgebrauchte elektrische Primärelemente, Primärbatterien und Akkumulatoren; elektrische Teile von Maschinen, Apparaten und Geräten, in Kapitel 85 anderweit weder genannt noch inbegriffen |  |  |
-|  | – zusammengesetzte elektronische Mikroschaltungen (Mikrobausteine) | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– innerhalb der oben stehenden Begrenzung, der Wert aller verwendeten Vormaterialien der Positionen 8541 und 8542 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | – andere | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex Kapitel 86 | Schienenfahrzeuge und ortsfestes Gleismaterial, Teile davon; Schienenfahrzeuge und ortsfestes Gleismaterial, Teile davon; mechanische (auch elektromechanische) Signalgeräte für Verkehrswege; ausgenommen: | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8608 | Ortsfestes Gleismaterial; mechanische (auch elektromechanische) Signal-, Sicherungs-, Überwachungs- oder Steuergeräte für Schienenwege oder dergleichen, Strassen, Binnenwasserstrassen, Parkplätze oder Parkhäuser, Hafenanlagen oder Flughäfen; Teile davon | Herstellen:– aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex Kapitel 87 | Zugmaschinen, Kraftwagen, Krafträder, Fahrräder und andere nicht schienengebundene Landfahrzeuge, Teile davon und Zubehör; ausgenommen: | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 8709 | Kraftkarren ohne Hebevorrichtung, von der in Fabriken, Lagerhäusern, Hafenanlagen oder auf Flugplätzen zum Kurzstreckentransport von Waren verwendeten Art; Zugkraftkarren, von der auf Bahnhöfen verwendeten Art; Teile davon | Herstellen:– aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8710 | Panzerkampfwagen und andere selbstfahrende gepanzerte Kampffahrzeuge, auch mit Waffen; Teile davon | Herstellen:– aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8711 | Krafträder (einschliesslich Mopeds) und Fahrräder mit Hilfsmotor, auch mit Beiwagen; Beiwagen: |  |  |
-|  | – mit Hubkolbenverbrennungsmotor mit einem Hubraum von: |  |  |
-|  | – 50 cm<sup>3</sup> oder weniger | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 20 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | – mehr als 50 cm<sup>3</sup> | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | – andere | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 8712 | Fahrräder, ohne Kugellager | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 8714 | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8715 | Kinderwagen und Teile davon | Herstellen:– aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8716 | Anhänger, einschliesslich Sattelanhänger, für Fahrzeuge aller Art; andere nicht selbstfahrende Fahrzeuge; Teile davon | Herstellen:– aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex Kapitel 88 | Luftfahrzeuge und Raumfahrzeuge, Teile davon, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 8804 | Rotierende Fallschirme | Herstellen aus Vormaterialien jeder Position, einschliesslich anderer Vormaterialien der Position 8804 | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 8805 | Startvorrichtungen für Luftfahrzeuge; Abbremsvorrichtungen für Schiffsdecks und ähnliche Landehilfen für Luftfahrzeuge; Bodengeräte zur Flugausbildung; Teile davon | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| Kapitel 89 | Wasserfahrzeuge und schwimmende Vorrichtungen | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Rümpfe der Position 8906 nicht verwendet werden | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex Kapitel 90 | Optische, fotografische oder kinematographische Instrumente, Apparate und Geräte; Mess-, Prüf- oder Präzisionsinstrumente, -apparate und ‑geräte; medizinische und chirurgische Instrumente, Apparate und Geräte; Teile und Zubehör für diese Instrumente, Apparate und Geräte; ausgenommen: | Herstellen:– aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 9001 | Optische Fasern und Bündel aus optischen Fasern; Kabel aus optischen Fasern, ausgenommen solche der Position 8544; polarisierende Stoffe in Form von Folien oder Platten; Linsen (einschliesslich Kontaktlinsen), Prismen, Spiegel und andere optische Elemente, aus Stoffen aller Art, nicht gefasst (ausgenommen solche aus optisch nicht bearbeitetem Glas) | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 9002 | Linsen, Prismen, Spiegel und andere optische Elemente, aus Stoffen aller Art, für Instrumente, Apparate und Geräte, gefasst (ausgenommen solche aus optisch nicht bearbeitetem Glas) | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 9004 | Brillen (Korrektionsbrillen, Schutzbrillen und andere Brillen) und ähnliche Waren | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 9005 | Ferngläser, Fernrohre, optische Teleskope und Montierungen dafür | Herstellen:– aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware,– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– bei dem der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 9006 | Fotoapparate; Blitzlichtgeräte und ‑vorrichtungen für fotografische Zwecke sowie Fotoblitzlampen, ausgenommen Fotoblitzlampen mit elektrischer Zündung | Herstellen:– aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware,– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– bei dem der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 9007 | Filmkameras und Filmvorführapparate, auch mit eingebauten Tonaufnahme- oder Tonwiedergabegeräten | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware,– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– bei dem der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 9011 | Optische Mikroskope, einschliesslich solcher für Mikrofotografie, Mikrokinematografie oder Mikroprojektion | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware,– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– bei dem der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 9014 | Andere Navigationsinstrumente, -apparate und ‑geräte | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 9015 | Instrumente, Apparate und Geräte für die Geodäsie, Topografie, Fotogrammetrie, Hydrografie, Ozeanografie, Hydrologie, Meteorologie oder Geophysik, ausgenommen Kompasse; Entfernungsmesser | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 9016 | Waagen mit einer Empfindlichkeit von 50 cg oder feiner, auch mit Gewichten | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 9017 | Zeichen-, Anreiss- oder Recheninstrumente und ‑geräte (z.B. Zeichenmaschinen, Pantografen, Winkelmesser, Reisszeuge, Rechenschieber und Rechenscheiben); Längenmessinstrumente und ‑geräte, für den Handgebrauch (z.B. Massstäbe und Massbänder, Mikrometer, Schieblehren und andere Lehren), in Kapitel 90 anderweit weder genannt noch inbegriffen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 9018 | Medizinische, chirurgische, zahnärztliche oder tierärztliche Instrumente, Apparate und Geräte, einschliesslich Szintigrafen und andere elektromedizinische Apparate und Geräte, sowie Apparate und Geräte zum Prüfen der Sehschärfe: |  |  |
-|  | – zahnärztliche Behandlungsstühle mit zahnärztlichen Vorrichtungen oder Speifontänen | Herstellen aus Vormaterialien jeder Position, einschliesslich anderer Vormaterialien der Position 9018 | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  | – andere | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 9019 | Apparate und Geräte für Mechanotherapie; Massageapparate und -geräte; Apparate und Geräte für Psychotechnik; Apparate und Geräte für Ozontherapie, Sauerstofftherapie oder Aerosoltherapie, Beatmungsapparate zum Wiederbeleben und andere Apparate und Geräte für Atmungstherapie | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 9020 | Andere Atmungsapparate und -geräte und Gasmasken, ausgenommen Schutzmasken ohne mechanische Teile und ohne auswechselbares Filterelement | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 9024 | Maschinen, Apparate und Geräte zum Prüfen der Härte, Zugfestigkeit, Druckfestigkeit, Elastizität oder anderer mechanischer Eigenschaften von Materialien (z.B. von Metallen, Holz, Spinnstoffen, Papier oder Kunststoffen) | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 9025 | Dichtemesser (Aräometer, Senkwaagen) und ähnliche schwimmende Instrumente, Thermometer, Pyrometer, Barometer, Hygrometer und Psychrometer, auch mit Registriervorrichtung, auch miteinander kombiniert | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 9026 | Instrumente, Apparate und Geräte zum Messen oder Überwachen von Durchfluss, Füllhöhe, Druck oder anderen veränderlichen Grössen von Flüssigkeiten oder Gasen (z.B. Durchflussmesser, Flüssigkeitsstand- oder Gasstandanzeiger, Manometer, Wärmemengenzähler), ausgenommen Instrumente, Apparate und Geräte der Position 9014, 9015, 9028 oder 9032 | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 9027 | Instrumente, Apparate und Geräte für physikalische oder chemische Untersuchungen (z.B. Polarimeter, Refraktometer, Spektrometer und Untersuchungsgeräte für Gase oder Rauch); Instrumente, Apparate und Geräte zum Bestimmen der Viskosität, Porosität, Dilatation, Oberflächenspannung oder dergleichen oder für kalorimetrische, akustische oder fotometrische Messungen (einschliesslich Belichtungsmesser); Mikrotome | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 9028 | Gaszähler, Flüssigkeitszähler oder Elektrizitätszähler, einschliesslich Eichzähler dafür: |  |  |
-|  | – Teile und Zubehör | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – andere | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 9029 | Andere Zähler (z.B. Tourenzähler, Produktionszähler, Taxameter, Kilometerzähler oder Schrittzähler); Tachometer und andere Geschwindigkeitsmesser, ausgenommen solche der Position 9014 oder 9015; Stroboskope | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 9030 | Oszilloskope, Spektralanalysatoren und andere Instrumente, Apparate und Geräte zum Messen oder Prüfen elektrischer Grössen; ausgenommen solche der Position 9028; Instrumente, Apparate und Geräte zum Messen oder zum Nachweis von Alpha-, Beta-, Gamma-, Röntgenstrahlen, kosmischen oder anderen ionisierenden Strahlen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 9031 | Instrumente, Apparate, Geräte und Maschinen zum Messen oder Prüfen, in Kapitel 90 anderweit weder genannt noch inbegriffen; Profilprojektoren | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 9032 | Instrumente, Apparate und Geräte zum automatischen Regeln oder Kontrollieren | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 9033 | Teile und Zubehör (in Kapitel 90 anderweit weder genannt noch inbegriffen) für Maschinen, Apparate, Geräte, Instrumente oder andere Waren des Kapitels 90 | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex Kapitel 91 | Uhrmacherwaren, ausgenommen: | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 9105 | Andere Uhren | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 9109 | Andere Uhrwerke (ausgenommen Kleinuhr-Werke), vollständig und zusammengesetzt | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und– der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 9110 | Nicht oder nur teilweise zusammengesetzte, vollständige Uhrwerke (Schablonen); unvollständige, zusammengesetzte Uhrwerke; Uhrrohwerke | Herstellen, bei dem – der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet und | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-|  |  | – innerhalb der oben stehenden Begrenzung, der Wert aller verwendeten Vormaterialien der Position 9114 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 9111 | Gehäuse für Uhren der Position 9101 oder 9102, Teile davon | Herstellen:– aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 9112 | Gehäuse für andere Uhrmacherwaren, Teile davon | Herstellen:– aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 9113 | Uhrarmbänder und Teile davon: |  |  |
-|  | – aus unedlen Metallen, auch vergoldet oder versilbert oder aus Edelmetallplattierungen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-|  | – andere | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| Kapitel 92 | Musikinstrumente; Teile und Zubehör für diese Instrumente | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| Kapitel 93 | Waffen und Munition; Teile davon und Zubehör | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex Kapitel 94 | Möbel; Bettausstattungen, Matratzen, Bettroste, Kissen und ähnliche gepolsterte Möbelwaren; Lampen und Beleuchtungskörper, anderweit weder genannt noch inbegriffen; Reklameleuchten, Leuchtschilder, beleuchtete Namensschilder und dergleichen; vorgefertigte Gebäude; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| ex 9401 und ex 9403 | Möbel aus unedlen Metallen, mit nicht gepolsterten Baumwollgeweben mit einem Quadratmetergewicht von 300 g oder weniger | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware oder Herstellen aus gebrauchsfertig konfektionierten Baumwollgeweben der Position 9401 oder 9403, wenn – der Wert des Gewebes 25 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet– und alle anderen verwendeten Vormaterialien Ursprungswaren und in eine andere Position als die Position 9401 oder 9403 einzureihen sind | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |
-| 9405 | Beleuchtungskörper (einschliesslich Scheinwerfer) und Teile davon, anderweit weder genannt noch inbegriffen; Reklameleuchten, Leuchtschilder, beleuchtete Namensschilder und dergleichen, mit fest angebrachter Lichtquelle, und Teile davon, anderweit weder genannt noch inbegriffen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 9406 | Vorgefertigte Gebäude | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex Kapitel 95 | Spielzeug, Spiele, Unterhaltungsartikel und Sportgeräte; Teile davon und Zubehör; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex 9503 | Anderes Spielzeug; massstabgetreu verkleinerte Modelle und ähnliche Modelle zur Unterhaltung, auch mit Antrieb; Puzzles aller Art | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 9506 | Golfschläger und Teile davon | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch dürfen Rohformen zum Herstellen von Golfschlägern verwendet werden |  |
-| ex Kapitel 96 | Verschiedene Waren, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| ex 9601 und ex 9602 | Waren aus tierischen, pflanzlichen und mineralischen Schnitzstoffen | Herstellen aus bearbeiteten Schnitzstoffen derselben Position wie die hergestellte Ware |  |
-| ex 9603 | Besen, Bürsten und Pinsel (ausgenommen Reisigbesen und dergleichen sowie Bürsten und Pinsel aus Marder- oder Eichhörnchenhaar), von Hand zu führende mechanische Fussbodenkehrer ohne Motor; Pinselköpfe; Kissen und Roller zum Anstreichen; Mopps und Staubwedel | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 9605 | Reisezusammenstellungen zur Körperpflege, zum Nähen, zum Reinigen von Schuhen oder Bekleidung | Jede Ware in der Warenzusammenstellung muss die Regel erfüllen, die anzuwenden wäre, wenn sie nicht in der Warenzusammenstellung enthalten wäre. Jedoch dürfen Waren ohne Ursprungseigenschaft mitverwendet werden, wenn ihr Gesamtwert 15 v.H. des Ab-Werk-Preises der Warenzusammenstellung nicht überschreitet |  |
-| 9606 | Knöpfe, Druckknöpfe und Schnappverschlüsse; Knopfformen und andere Teile; Knopfrohlinge | Herstellen:– aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| 9608 | Kugelschreiber; Schreiber und Markierstifte, mit Filzspitze oder anderer poröser Spitze; Füllfederhalter und andere Füllhalter; Durchschreibstifte; Füllbleistifte; Federhalter, Bleistifthalter und ähnliche Waren; Teile davon (einschliesslich Kappen und Klipse), ausgenommen Waren der Position 9609 | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware. Jedoch können Schreibfedern oder Schreibfederspitzen derselben Position verwendet werden |  |
-| 9612 | Bänder für Schreibmaschinen und ähnliche Bänder, mit Tinte oder anders für Abdrucke präpariert, auch auf Spulen oder in Kassetten; Stempelkissen, auch getränkt, auch mit Schachteln | Herstellen:– aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 9613 | Feuerzeuge mit piezoelektrischer Zündung | Herstellen, bei dem der Wert aller verwendeten Vormaterialien der Position 9613 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet |  |
-| ex 9614 | Tabakpfeifen, einschliesslich Pfeifenköpfe | Herstellen aus Pfeifenrohformen |  |
-| Kapitel 97 | Kunstgegenstände, Sammlungsstücke und Antiquitäten | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware |  |
-| <sup>(1)</sup>Für die besonderen Voraussetzungen bezüglich der begünstigten Verfahren siehe die Bemerkungen 7.1 und 7.3. |  |  |  |
-| <sup>(2)</sup>Für die besonderen Voraussetzungen bezüglich der begünstigten Verfahren siehe die Bemerkung 7.2. |  |  |  |
-| <sup>(3)</sup>Anmerkung 3 zu Kapitel 32 besagt, dass es sich bei diesen Zubereitungen um solche handelt, wie sie zum Färben beliebiger Stoffe oder zum Herstellen von Farbzubereitungen verwendet werden, vorausgesetzt, sie sind nicht in eine andere Position des Kapitels 32 eingereiht. |  |  |  |
-| <sup>(4)</sup>Als Warengruppe gilt jeder Teil der Position, der von den übrigen Waren durch einen Strichpunkt getrennt ist. |  |  |  |
-| <sup>(5)</sup>Bei Waren, die einerseits sowohl aus Vormaterialien der Positionen 3901 bis 3906 als auch aus Vormaterialien der Positionen 3907 bis 3911 andererseits zusammengesetzt sind, gilt diese Beschränkung nur für jene Gruppe von Vormaterialien, die in der Ware gewichtsmässig überwiegt. |  |  |  |
-| <sup>(6)</sup>Folgende Folien gelten als hochtransparent: Folien, deren optische Trübung – gemessen nach ASTM-D 1003-16 mit dem Gardner-Nephelometer (d.h. Haze-Faktor) – weniger als 2 % beträgt. |  |  |  |
-| <sup>(7)</sup>Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5. |  |  |  |
-| <sup>(8)</sup>Die Verwendung dieses Vormaterials ist auf die Herstellung von Geweben von der auf Papiermaschinen verwendeten Art beschränkt. |  |  |  |
-| <sup>(9)</sup>Siehe Bemerkung 6. |  |  |  |
-| <sup>(10)</sup>Für Waren aus Gewirken und Gestricken, weder gummielastisch noch kautschutiert, durch Zusammennähen oder sonstiges Zusammenfügen der gewirkten (zugeschnittenen oder abgepassten) Teile hergestellt, siehe Bemerkung 6. |  |  |  |
-| <sup>(11)</sup>SEMI – Semiconductor Equipment and Materials Institute Incorporated. |  |  |  |
+| Position | Warenbezeichnung | Be- oder Verarbeitungen von Vormaterialien ohne Ursprungseigenschaft, die Ursprung verleihen |
+|---|---|---|
+| (1) | (2) | (3) |
+| Kapitel 1 | Lebende Tiere | Alle Tiere des Kapitels 1 müssen vollständig gewonnen oder hergestellt sein |
+| Kapitel 2 | Fleisch und geniessbare Schlachtnebenerzeugnisse | Herstellen, bei dem alles Fleisch und alle geniessbaren Schlachtnebenerzeugnisse in den Erzeugnissen dieses Kapitels vollständig gewonnen oder hergestellt sind |
+| Kapitel 3 | Fische und Krebstiere, Weichtiere und andere wirbellose Wassertiere | Herstellen, bei dem alle verwendeten Vormaterialien des Kapitels 3 vollständig gewonnen oder hergestellt sind |
+| Kapitel 4 | Milch und Milcherzeugnisse; Vogeleier; natürlicher Honig; geniessbare Waren tierischen Ursprungs, anderweit weder genannt noch inbegriffen | Herstellen, bei dem alle verwendeten Vormaterialien des Kapitels 4 vollständig gewonnen oder hergestellt sind |
+| ex Kapitel 5 | Andere Waren tierischen Ursprungs, anderweit weder genannt noch inbegriffen, ausgenommen: | Herstellen aus Vormaterialien jeder Position |
+| ex 0511 91 | Ungeniessbare Fischrogen und Fischmilch | Aller Rogen und alle Fischmilch sind vollständig gewonnen oder hergestellt |
+| Kapitel 6 | Lebende Pflanzen und Waren des Blumenhandels; Bulben, Zwiebeln, Knollen, Wurzelknollen und Wurzelstöcke; Schnittblumen und Pflanzenteile zu Binde- oder Zierzwecken | Herstellen, bei dem alle verwendeten Vormaterialien des Kapitels 6 vollständig gewonnen oder hergestellt sind |
+| Kapitel 7 | Gemüse, Pflanzen, Wurzeln und Knollen, die zu Ernährungszwecken verwendet werden | Herstellen, bei dem alle verwendeten Vormaterialien des Kapitels 7 vollständig gewonnen oder hergestellt sind |
+| Kapitel 8 | Geniessbare Früchte und Nüsse; Schalen von Zitrusfrüchten oder von Melonen | Herstellen, bei dem alle Früchte, Nüsse und Schalen von Zitrusfrüchten oder von Melonen des Kapitels 8 vollständig gewonnen oder hergestellt sind |
+| Kapitel 9 | Kaffee, Tee, Mate und Gewürze | Herstellen aus Vormaterialien jeder Position |
+| Kapitel 10 | Getreide | Herstellen, bei dem alle verwendeten Vormaterialien des Kapitels 10 vollständig gewonnen oder hergestellt sind |
+| Kapitel 11 | Müllereierzeugnisse; Malz; Stärke; Inulin; Kleber von Weizen | Herstellen, bei dem alle verwendeten Vormaterialien der Kapitel 8, 10 und 11, der Positionen 0701, 0714, 2302 und 2303 sowie der Unterposition 0710 10 vollständig gewonnen oder hergestellt sind |
+| Kapitel 12 | Ölsamen und ölhaltige Früchte; verschiedene Samen und Früchte; Pflanzen zum Gewerbe- oder Heilgebrauch; Stroh und Futter | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| ex Kapitel 13 | Schellack; Gummen, Harze und andere Pflanzensäfte und Pflanzenauszüge, ausgenommen: | Herstellen aus Vormaterialien jeder Position |
+| ex 1302 | Pektinstoffe, Pektinate und Pektate | Herstellen aus Vormaterialien jeder Position, bei dem das Gewicht des verwendeten Zuckers 40 v. H. des Gewichts des Enderzeugnisses nicht überschreitet |
+| Kapitel 14 | Flechtstoffe und andere Waren pflanzlichen Ursprungs, anderweit weder genannt noch inbegriffen | Herstellen aus Vormaterialien jeder Position |
+| ex Kapitel 15 | Tierische und pflanzliche Fette und Öle; Erzeugnisse ihrer Spaltung; geniessbare verarbeitete Fette; Wachse tierischen und pflanzlichen Ursprungs, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| 1504 bis 1506 | Fette und Öle sowie deren Fraktionen, von Fischen oder Meeressäugetieren; Wollfett und daraus stammende Fettstoffe, einschliesslich Lanolin; andere tierische Fette und Öle sowie deren Fraktionen, auch raffiniert, jedoch nicht chemisch modifiziert | Herstellen aus Vormaterialien jeder Position |
+| 1508 | Erdnussöl und seine Fraktionen, auch raffiniert, jedoch nicht chemisch modifiziert | Herstellen aus Vormaterialien jeder Unterposition, ausgenommen aus Vormaterialien derselben Unterposition wie das Erzeugnis |
+| 1509 und 1510 | Olivenöl und seine Fraktionen | Herstellen, bei dem alle verwendeten pflanzlichen Vormaterialien vollständig gewonnen oder hergestellt sind |
+| 1511 | Palmöl und seine Fraktionen, auch raffiniert, jedoch nicht chemisch modifiziert | Herstellen aus Vormaterialien jeder Unterposition, ausgenommen aus Vormaterialien derselben Unterposition wie das Erzeugnis |
+| ex 1512 | Sonnenblumenöl und seine Fraktionen |  |
+|  | – zu technischen oder industriellen Zwecken, ausgenommen zum Herstellen von Lebensmitteln | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+|  | – andere | Herstellen, bei dem alle verwendeten pflanzlichen Vormaterialien vollständig gewonnen oder hergestellt sind |
+| 1515 | Andere pflanzliche Fette und fette Öle (einschliesslich Jojobaöl) sowie deren Fraktionen, auch raffiniert, jedoch nicht chemisch modifiziert | Herstellen aus Vormaterialien jeder Unterposition, ausgenommen aus Vormaterialien derselben Unterposition wie das Erzeugnis |
+| ex 1516 | Fette und Öle sowie deren Fraktionen, von Fischen | Herstellen aus Vormaterialien jeder Position |
+| 1520 | Glycerin, roh; Glycerinwasser und Glycerinunterlaugen | Herstellen aus Vormaterialien jeder Position |
+| Kapitel 16 | Zubereitungen von Fleisch, Fischen oder von Krebstieren, Weichtieren und anderen wirbellosen Wassertieren | Herstellen, bei dem alle verwendeten Vormaterialien der Kapitel 2, 3 und 16 vollständig gewonnen oder hergestellt sind |
+| ex Kapitel 17 | Zucker und Zuckerwaren, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| 1702 | Andere Zucker, einschliesslich chemisch reine Lactose, Maltose, Glucose und Fructose, fest; Zuckersirupe, ohne Zusatz von Aroma- oder Farbstoffen; Invertzuckercreme, auch mit natürlichem Honig vermischt; Zucker und Melassen, karamellisiert: |  |
+|  | – chemische reine Maltose und Fructose | Herstellen aus Vormaterialien jeder Position, einschliesslich anderer Vormaterialien der Position 1702 |
+|  | – andere | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, bei dem das Gewicht der verwendeten Vormaterialien der Positionen 1101 bis 1108, 1701 und 1703 30 v. H. des Gewichts des Enderzeugnisses nicht überschreitet |
+| 1704 | Zuckerwaren ohne Kakaogehalt (einschliesslich weisser Schokolade) | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, bei dem – das Gewicht des verwendeten Zuckers 40 v. H. des Gewichts des Enderzeugnisses nicht überschreitet oder – der Wert des verwendeten Zuckers 30 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| ex Kapitel 18 | Kakao und Zubereitungen aus Kakao, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, bei dem das Gewicht des verwendeten Zuckers 40 v. H. des Gewichts des Enderzeugnisses nicht überschreitet |
+| ex 1806 | Schokolade und andere kakaohaltige Lebensmittelzubereitungen, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, bei dem – das Gewicht des verwendeten Zuckers 40 v. H. des Gewichts des Enderzeugnisses nicht überschreitet oder – der Wert des verwendeten Zuckers 30 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 1806 10 | Kakaopulver mit Zusatz von Zucker oder anderen Süssmitteln | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, bei dem das Gewicht des verwendeten Zuckers 40 v. H. des Gewichts des Enderzeugnisses nicht überschreitet |
+| 1901 | Malzextrakt; Lebensmittelzubereitungen aus Mehl, Grütze, Griess, Stärke oder Malzextrakt, ohne Gehalt an Kakao oder mit einem Gehalt an Kakao, berechnet als vollständig entfetteter Kakao, von weniger als 40 GHT, anderweit weder genannt noch inbegriffen; Lebensmittelzubereitungen aus Waren der Positionen 0401 bis 0404, ohne Gehalt an Kakao oder mit einem Gehalt an Kakao, berechnet als vollständig entfetteter Kakao, von weniger als 5 GHT, anderweit weder genannt noch inbegriffen: |  |
+|  | – Malzextrakt | Herstellen aus Getreide des Kapitels 10 |
+|  | – andere | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, bei dem das Einzelgewicht des verwendeten Zuckers und der verwendeten Vormaterialien des Kapitels 4 40 v. H. des Gewichts des Enderzeugnisses nicht überschreitet |
+| 1902 | Teigwaren, auch gekocht oder gefüllt (mit Fleisch oder anderen Stoffen) oder in anderer Weise zubereitet, z. B. Spaghetti, Makkaroni, Nudeln, Lasagne, Gnocchi, Ravioli, Cannelloni; Couscous, auch zubereitet | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, bei dem – das Gewicht der verwendeten Vormaterialien der Positionen 1006 und 1101 bis 1108 20 v. H. des Gewichts des Enderzeugnisses nicht überschreitet und– das Gewicht der verwendeten Vormaterialien der Kapitel 2, 3 und 16 20 v. H. des Gewichts des Enderzeugnisses nicht überschreitet |
+| 1903 | Tapiokasago und Sago aus anderen Stärken, in Form von Flocken, Graupen, Perlen, Krümeln und dergleichen | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Kartoffelstärke der Position 1108 |
+| 1904 | Lebensmittel, durch Aufblähen oder Rösten von Getreide oder Getreideerzeugnissen hergestellt (z. B. Cornflakes); Getreide (ausgenommen Mais) in Form von Körnern oder Flocken oder anders bearbeiteten Körnern, ausgenommen Mehl, Grobgriess und Feingriess, vorgekocht oder in anderer Weise zubereitet, anderweit weder genannt noch inbegriffen | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, bei dem – das Gewicht der verwendeten Vormaterialien der Positionen 1006 und 1101 bis 1108 20 v. H. des Gewichts des Enderzeugnisses nicht überschreitet und– das Gewicht des verwendeten Zuckers 40 v. H. des Gewichts des Enderzeugnisses nicht überschreitet |
+| 1905 | Backwaren, auch kakaohaltig; Hostien, leere Oblatenkapseln von der für Arzneiwaren verwendeten Art, Siegeloblaten, getrocknete Teigblätter aus Mehl oder Stärke und ähnliche Waren | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, bei dem das Gewicht der verwendeten Vormaterialien der Positionen 1006 und 1101 bis 1108 20 v. H. des Gewichts des Enderzeugnisses nicht überschreitet |
+| ex Kapitel 20 | Zubereitungen von Gemüse, Früchten, Nüssen oder anderen Pflanzenteilen, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| 2002 und 2003 | Tomaten, Pilze und Trüffeln, anders als mit Essig oder Essigsäure zubereitet oder haltbar gemacht | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, bei dem alle verwendeten Vormaterialien des Kapitels 7 vollständig gewonnen oder hergestellt sind |
+| 2006 | Gemüse, Früchte, Nüsse, Fruchtschalen und andere Pflanzenteile, mit Zucker haltbar gemacht (durchtränkt und abgetropft, glasiert oder kandiert) | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, bei dem das Gewicht des verwendeten Zuckers 40 v. H. des Gewichts des Enderzeugnisses nicht überschreitet |
+| 2007 | Konfitüren, Fruchtgelees, Marmeladen, Fruchtmuse und Fruchtpasten, durch Kochen hergestellt, auch mit Zusatz von Zucker oder anderen Süssmitteln | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, bei dem das Gewicht des verwendeten Zuckers 40 v. H. des Gewichts des Enderzeugnisses nicht überschreitet |
+| ex 2008 | Andere Erzeugnisse als – Schalenfrüchte, ohne Zusatz von Zucker oder Alkohol– Erdnussbutter; Mischungen auf der Grundlage von Getreide; Palmherzen; Mais– Früchte, in anderer Weise als in Wasser oder Dampf gegart, ohne Zusatz von Zucker; gefroren | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, bei dem das Gewicht des verwendeten Zuckers 40 v. H. des Gewichts des Enderzeugnisses nicht überschreitet |
+| 2009 | Fruchtsäfte (einschliesslich Traubenmost) und Gemüsesäfte, nicht gegoren, ohne Zusatz von Alkohol, auch mit Zusatz von Zucker oder anderen Süssmitteln | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, bei dem das Gewicht des verwendeten Zuckers 40 v. H. des Gewichts des Enderzeugnisses nicht überschreitet |
+| ex Kapitel 21 | Verschiedene Lebensmittelzubereitungen, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| 2103 | – Zubereitungen zum Herstellen von Würzsossen und zubereitete Würzsossen; zusammengesetzte Würzmittel | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis. Jedoch darf Senfmehl, auch zubereitet, oder Senf verwendet werden. |
+|  | – Senfmehl, auch zubereitet, und Senf | Herstellen aus Vormaterialien jeder Position |
+| 2105 | Speiseeis, auch kakaohaltig | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, bei dem – das Einzelgewicht des verwendeten Zuckers und der verwendeten Vormaterialien des Kapitels 4 40 v. H. des Gewichts des Enderzeugnisses nicht überschreitet und – das Gesamtgewicht des verwendeten Zuckers und der verwendeten Vormaterialien des Kapitels 4 60 v. H. des Gewichts des Enderzeugnisses nicht überschreitet |
+| 2106 | Lebensmittelzubereitungen, anderweit weder genannt noch inbegriffen | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, bei dem das Gewicht des verwendeten Zuckers 40 v. H. des Gewichts des Enderzeugnisses nicht überschreitet |
+| ex Kapitel 22 | Getränke, alkoholhaltige Flüssigkeiten und Essig, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, bei dem alle verwendeten Vormaterialien der Unterpositionen 0806 10, 2009 61 und 2009 69 vollständig gewonnen oder hergestellt sind |
+| 2202 | Wasser, einschliesslich Mineralwasser und kohlensäurehaltiges Wasser, mit Zusatz von Zucker, anderen Süssmitteln oder Aromastoffen, und andere nicht alkoholhaltige Getränke, ausgenommen Frucht- und Gemüsesäfte der Position 2009 | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| 2207 und 2208 | Ethylalkohol mit einem Alkoholgehalt von mehr oder weniger als 80 % vol, unvergällt; Branntwein, Likör und andere alkoholhaltige Getränke | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 2207 oder 2208, bei dem alle verwendeten Vormaterialien der Unterpositionen 0806 10, 2009 61 und 2009 69 vollständig gewonnen oder hergestellt sind |
+| ex Kapitel 23 | Rückstände und Abfälle der Lebensmittelindustrie; zubereitetes Futter, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| 2309 | Zubereitungen von der zur Fütterung verwendeten Art | Herstellen, bei dem – alle verwendeten Vormaterialien der Kapitel 2 und 3 vollständig gewonnen oder hergestellt sind,– das Gewicht der verwendeten Vormaterialien der Kapitel 10 und 11 und der Positionen 2302 und 2303 20 v. H. des Gewichts des Enderzeugnisses nicht überschreitet,– das Einzelgewicht des verwendeten Zuckers und der verwendeten Vormaterialien des Kapitels 4 40 v. H. des Gewichts des Enderzeugnisses nicht überschreitet und– das Gesamtgewicht des verwendeten Zuckers und der verwendeten Vormaterialien des Kapitels 4 50 v. H. des Gewichts des Enderzeugnisses nicht überschreitet |
+| ex Kapitel 24 | Tabak und verarbeitete Tabakersatzstoffe, ausgenommen: | Herstellen aus Vormaterialien jeder Position, bei dem das Gewicht der verwendeten Vormaterialien der Position 2401 30 v. H. des Gesamtgewichts der verwendeten Vormaterialien des Kapitels 24 nicht überschreitet |
+| 2401 | Tabak, unverarbeitet; Tabakabfälle | Herstellen, bei dem alle verwendeten Vormaterialien der Position 2401 vollständig gewonnen oder hergestellt sind |
+| ex 2402 | Zigaretten, aus Tabak oder Tabakersatzstoffen | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis und aus Rauchtabak der Unterposition 2403 19, bei dem mindestens 10 GHT aller verwendeten Vormaterialien der Position 2401 vollständig gewonnen oder hergestellt sind |
+| ex 2403 | Erzeugnisse zum Inhalieren durch Erhitzen oder durch andere Verfahren, ohne Verbrennung | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, bei dem mindestens 10 GHT aller verwendeten Vormaterialien der Position 2401 vollständig gewonnen oder hergestellt sind |
+| ex Kapitel 25 | Salz; Schwefel; Steine und Erden; Gips, Kalk und Zement, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 70 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| ex 2519 | Natürliches Magnesiumcarbonat (Magnesit), gebrochen, in luftdicht verschlossenen Behältnissen, und Magnesiumoxid, auch chemisch rein, ausgenommen geschmolzene Magnesia und totgebrannte (gesinterte) Magnesia | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis. Jedoch darf natürliches Magnesiumcarbonat (Magnesit) verwendet werden |
+| Kapitel 26 | Erze sowie Schlacken und Aschen | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| ex Kapitel 27 | Mineralische Brennstoffe, Mineralöle und Erzeugnisse ihrer Destillation; bituminöse Stoffe; Mineralwachse, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| ex 2707 | Öle, in denen die aromatischen Bestandteile in Bezug auf das Gewicht gegenüber den nicht aromatischen Bestandteilen überwiegen und die ähnlich sind den Mineralölen und anderen Erzeugnissen der Destillation des Hochtemperatur-Steinkohlenteers, bei deren Destillation bis 250 °C mindestens 65 RHT übergehen (einschliesslich der Benzin-Benzol-Gemische), zur Verwendung als Kraft- oder Heizstoffe | Raffination und/oder ein oder mehrere begünstigte Verfahren<sup>(1)</sup> oder andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als das Erzeugnis einzureihen sind. Jedoch dürfen Vormaterialien derselben Position wie das Erzeugnis verwendet werden, wenn ihr Gesamtwert 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 2710 | Erdöl und Öl aus bituminösen Mineralien, ausgenommen rohe Öle; Zubereitungen mit einem Gehalt an Erdöl oder Öl aus bituminösen Mineralien von 70 GHT oder mehr, in denen diese Öle den Charakter der Waren bestimmen, anderweit weder genannt noch inbegriffen; Ölabfälle | Raffination und/oder ein oder mehrere begünstigte Verfahren<sup>(1)</sup> oder andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als das Erzeugnis einzureihen sind. Jedoch dürfen Vormaterialien derselben Position wie das Erzeugnis verwendet werden, wenn ihr Gesamtwert 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 2711 | Erdgas und andere gasförmige Kohlenwasserstoffe | Raffination und/oder ein oder mehrere begünstigte Verfahren<sup>(1)</sup> oder andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als das Erzeugnis einzureihen sind. Jedoch dürfen Vormaterialien derselben Position wie das Erzeugnis verwendet werden, wenn ihr Gesamtwert 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 2712 | Vaselin; Paraffin, mikrokristallines Erdölwachs, paraffinische Rückstände («slack wax»), Ozokerit, Montanwachs, Torfwachs, andere Mineralwachse und ähnliche durch Synthese oder andere Verfahren gewonnene Erzeugnisse, auch gefärbt | Raffination und/oder ein oder mehrere begünstigte Verfahren<sup>(1)</sup> oder andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als das Erzeugnis einzureihen sind. Jedoch dürfen Vormaterialien derselben Position wie das Erzeugnis verwendet werden, wenn ihr Gesamtwert 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 2713 | Petrolkoks, Bitumen aus Erdöl und andere Rückstände aus Erdöl oder Öl aus bituminösen Mineralien | Raffination und/oder ein oder mehrere begünstigte Verfahren<sup>(1)</sup> oder andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als das Erzeugnis einzureihen sind. Jedoch dürfen Vormaterialien derselben Position wie das Erzeugnis verwendet werden, wenn ihr Gesamtwert 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 28 | Anorganische chemische Erzeugnisse; anorganische oder organische Verbindungen von Edelmetallen, von Seltenerdmetallen, von radioaktiven Elementen oder von Isotopen | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis. Jedoch dürfen Vormaterialien derselben Position wie das Erzeugnis verwendet werden, wenn ihr Gesamtwert 20 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| ex Kapitel 29 | Organische chemische Erzeugnisse, ausgenommen: | Begünstigte(s) Verfahren<sup>(4)</sup> oder Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis. Jedoch dürfen Vormaterialien derselben Position wie das Erzeugnis verwendet werden, wenn ihr Gesamtwert 20 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| ex 2901 | Acyclische Kohlenwasserstoffe, zur Verwendung als Kraft- oder Heizstoffe | Begünstigte(s) Verfahren<sup>(4)</sup> oder Raffination und/oder ein oder mehrere begünstigte Verfahren<sup>(1)</sup> oder Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis. Jedoch dürfen Vormaterialien derselben Position wie das Erzeugnis verwendet werden, wenn ihr Gesamtwert 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| ex 2902 | Cyclane und Cyclene (ausgenommen Azulene), Benzol, Toluol, Xylole, zur Verwendung als Kraft- oder Heizstoffe | Begünstigte(s) Verfahren<sup>(4)</sup> oder Raffination und/oder ein oder mehrere begünstigte Verfahren<sup>(1)</sup> oder Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis. Jedoch dürfen Vormaterialien derselben Position wie das Erzeugnis verwendet werden, wenn ihr Gesamtwert 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| ex 2905 | Metallalkoholate von Alkoholen dieser Position oder von Ethanol | Begünstigte(s) Verfahren<sup>(4)</sup> oder Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien der Position 2905. Jedoch dürfen Metallalkoholate dieser Position verwendet werden, wenn ihr Gesamtwert 20 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 30 | Pharmazeutische Erzeugnisse | Begünstigte(s) Verfahren<sup>(4)</sup> oder Herstellen aus Vormaterialien jeder Position |
+| Kapitel 31 | Düngemittel | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis. Jedoch dürfen Vormaterialien derselben Position wie das Erzeugnis verwendet werden, wenn ihr Gesamtwert 20 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 32 | Gerb- und Farbstoffauszüge; Tannine und ihre Derivate; Farbstoffe, Pigmente und andere Farbmittel; Anstrichfarben und Lacke; Kitte; Tinten | Begünstigte(s) Verfahren<sup>(4)</sup> oder Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis. Jedoch dürfen Vormaterialien derselben Position wie das Erzeugnis verwendet werden, wenn ihr Gesamtwert 20 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 33 | Ätherische Öle und Resinoide; zubereitete Riech-, Körperpflege- oder Schönheitsmittel | Begünstigte(s) Verfahren<sup>(4)</sup> oder Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis. Jedoch dürfen Vormaterialien derselben Position wie das Erzeugnis verwendet werden, wenn ihr Gesamtwert 20 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 34 | Seifen, organische grenzflächenaktive Stoffe, zubereitete Waschmittel, zubereitete Schmiermittel, künstliche Wachse, zubereitete Wachse, Schuhcreme, Scheuerpulver und dergleichen, Kerzen und ähnliche Erzeugnisse, Modelliermassen, «Dentalwachs» und Zubereitungen für zahnärztliche Zwecke auf der Grundlage von Gips | Begünstigte(s) Verfahren<sup>(4)</sup> oder Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis. Jedoch dürfen Vormaterialien derselben Position wie das Erzeugnis verwendet werden, wenn ihr Gesamtwert 20 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 35 | Eiweissstoffe; modifizierte Stärke; Klebstoffe; Enzyme | Begünstigte(s) Verfahren<sup>(4)</sup> oder Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis. Jedoch dürfen Vormaterialien derselben Position wie das Erzeugnis verwendet werden, wenn ihr Gesamtwert 20 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 36 | Pulver und Sprengstoffe; pyrotechnische Artikel; Zündhölzer; Zündmetall-Legierungen; leicht entzündliche Stoffe | Begünstigte(s) Verfahren<sup>(4)</sup> oder Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis. Jedoch dürfen Vormaterialien derselben Position wie das Erzeugnis verwendet werden, wenn ihr Gesamtwert 20 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 37 | Erzeugnisse zu fotografischen oder kinematografischen Zwecken | Begünstigte(s) Verfahren<sup>(4)</sup> oder Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis. Jedoch dürfen Vormaterialien derselben Position wie das Erzeugnis verwendet werden, wenn ihr Gesamtwert 20 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| ex Kapitel 38 | Verschiedene Erzeugnisse der chemischen Industrie, ausgenommen: | Begünstigte(s) Verfahren<sup>(4)</sup> oder Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis. Jedoch dürfen Vormaterialien derselben Position wie das Erzeugnis verwendet werden, wenn ihr Gesamtwert 20 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| ex 3811 | Zubereitete Antiklopfmittel, Antioxidantien, Antigums, Viskositätsverbesserer, Antikorrosivadditive und andere zubereitete Additive für Mineralöle (einschliesslich Kraftstoffe) oder für andere, zu denselben Zwecken wie Mineralöle verwendete Flüssigkeiten: |  |
+|  | – zubereitete Additive für Schmieröle, Erdöl oder Öl aus bituminösen Mineralien enthaltend | Begünstigte(s) Verfahren<sup>(4)</sup> oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien der Position 3811 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| ex 3824 99 und ex 3826 00 | Biodiesel | Herstellen, bei dem Biodiesel durch Umesterung und/oder Veresterung oder Wasserstoffbehandlung gewonnen wird |
+| Kapitel 39 | Kunststoffe und Waren daraus | Begünstigte(s) Verfahren<sup>(4)</sup> oder Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis. Jedoch dürfen Vormaterialien derselben Unterposition wie das Erzeugnis verwendet werden, wenn ihr Gesamtwert 20 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| ex Kapitel 40 | Kautschuk und Waren daraus, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| ex 4012 | Luftreifen, Vollreifen oder Hohlkammerreifen, runderneuert, aus Kautschuk | Runderneuern von gebrauchten Reifen |
+| ex Kapitel 41 | Häute, Felle (andere als Pelzfelle) und Leder, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| 4104 bis 4106 | Gegerbte, auch getrocknete Häute und Felle, enthaart, auch gespalten, aber nicht zugerichtet | Nachgerben von vorgegerbtem Leder oder Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| Kapitel 42 | Lederwaren; Sattlerwaren; Reiseartikel, Handtaschen und ähnliche Behältnisse; Waren aus Därmen | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| ex Kapitel 43 | Pelzfelle und künstliches Pelzwerk; Waren daraus, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| ex 4302 | Pelzfelle, gegerbt oder zugerichtet, zusammengesetzt: |  |
+|  | – in Platten, Kreuzen oder ähnlichen Formen | Bleichen oder Färben mit Zuschneiden und Zusammensetzen von nicht zusammengesetzten gegerbten oder zugerichteten Pelzfellen |
+|  | – andere | Herstellen aus nicht zusammengesetzten gegerbten oder zugerichteten Pelzfellen |
+| 4303 | Bekleidung, Bekleidungszubehör und andere Waren, aus Pelzfellen | Herstellen aus nicht zusammengesetzten gegerbten oder zugerichteten Pelzfellen der Position 4302 |
+| ex Kapitel 44 | Holz und Holzwaren; Holzkohle, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| ex 4407 | Holz, in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, mit einer Dicke von mehr als 6 mm, gehobelt, geschliffen oder an den Enden verbunden | Hobeln, Schleifen oder an den Enden verbinden |
+| ex 4408 | Furnierblätter (einschliesslich der durch Messern von Lagenholz gewonnenen Blätter) und Blätter für Sperrholz, mit einer Dicke von 6 mm oder weniger, an den Kanten verbunden, und anderes Holz, in der Längsrichtung gesägt, gemessert oder geschält, mit einer Dicke von 6 mm oder weniger, gehobelt, geschliffen oder an den Enden verbunden | An den Kanten verbinden, Hobeln, Schleifen oder an den Enden verbinden |
+| ex 4410 bis ex 4413 | Gefrieste oder profilierte Holzleisten und Holzfriese für Möbel, Rahmen, Innenausstattungen, elektrische Leitungen oder für ähnliche Zwecke | Friesen oder Profilieren |
+| ex 4415 | Kisten, Kistchen, Verschläge, Trommeln und ähnliche Verpackungsmittel, aus Holz | Herstellen aus noch nicht auf die erforderlichen Masse zugeschnittenen Brettern |
+| ex 4418 | – Bautischler- und Zimmermannsarbeiten, aus Holz | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis. Jedoch dürfen Verbundplatten mit Hohlraum-Mittellagen und Schindeln («shingles» und «shakes») verwendet werden. |
+|  | – gefrieste oder profilierte Leisten und Friese | Friesen oder Profilieren |
+| ex 4421 | Holz für Zündhölzer, vorgerichtet; Holznägel für Schuhe | Herstellen aus Holz jeder Position, ausgenommen aus Holzdraht der Position 4409 |
+| Kapitel 45 | Kork und Korkwaren | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 46 | Flechtwaren; Korbmacherwaren | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 47 | Halbstoffe aus Holz oder anderen cellulosehaltigen Faserstoffen; Papier oder Pappe (Abfälle und Ausschuss) zur Wiedergewinnung | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 48 | Papier und Pappe; Waren aus Papierhalbstoff, Papier oder Pappe | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 49 | Bücher, Zeitungen, Bilddrucke und andere Erzeugnisse des grafischen Gewerbes; hand- oder maschinengeschriebene Schriftstücke und Pläne | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| ex Kapitel 50 | Seide, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| ex 5003 | Abfälle von Seide (einschliesslich nicht abhaspelbare Kokons, Garnabfälle und Reissspinnstoff), gekrempelt oder gekämmt | Krempeln oder Kämmen von Abfällen von Seide |
+| 5004 bis ex 5006 | Seidengarne, Schappeseidengarne oder Bouretteseidengarne | <sup>(2)</sup> Spinnen von natürlichen Fasern oder Extrudieren von Garnen aus synthetischen oder künstlichen Filamenten, mit Spinnen oder Extrudieren von Garnen aus synthetischen oder künstlichen Filamenten, mit Zwirnen oder Zwirnen mit einem anderen mechanischen Vorgang |
+| 5007 | Gewebe aus Seide, Schappeseide oder Bourretteseide | <sup>(2)</sup> Spinnen von natürlichen und/oder synthetischen oder künstlichen Spinnfasern, mit Weben oder Extrudieren von Garnen aus synthetischen oder künstlichen Filamenten, mit Weben oder Zwirnen oder ein anderer mechanischer Vorgang, mit Weben oder Weben mit Färben oder Färben von Garnen, mit Weben oder Weben mit Bedrucken oder Bedrucken (als eigenständige Behandlung) |
+| ex Kapitel 51 | Wolle, feine und grobe Tierhaare; Garne und Gewebe aus Rosshaar, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| 5106 bis 5110 | Garne aus Wolle, feinen oder groben Tierhaaren oder Rosshaar | <sup>(2)</sup> Spinnen von natürlichen Fasern oder Extrudieren von Chemiefasern, mit Spinnen oder Zwirnen mit einem anderen mechanischen Vorgang |
+| 5111 bis 5113 | Gewebe aus Wolle, feinen oder groben Tierhaaren oder Rosshaar | <sup>(2)</sup> Spinnen von natürlichen und/oder synthetischen oder künstlichen Spinnfasern, mit Weben oder Extrudieren von Garnen aus synthetischen oder künstlichen Filamenten, mit Weben oder Weben mit Färben oder Färben von Garnen, mit Weben oder Weben mit Bedrucken oder Bedrucken (als eigenständige Behandlung) |
+| ex Kapitel 52 | Baumwolle, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| 5204 bis 5207 | Nähgarne und andere Garne aus Baumwolle | <sup>(2)</sup> Spinnen von natürlichen Fasern oder Extrudieren von Chemiefasern, mit Spinnen oder Zwirnen mit einem anderen mechanischen Vorgang |
+| 5208 bis 5212 | Gewebe aus Baumwolle | <sup>(2)</sup> Spinnen von natürlichen und/oder synthetischen oder künstlichen Spinnfasern, mit Weben oder Extrudieren von Garnen aus synthetischen oder künstlichen Filamenten, mit Weben oder Zwirnen oder ein anderer mechanischer Vorgang, mit Weben oder Weben mit Färben oder Bestreichen oder mit Lagen Versehen oder Färben von Garnen, mit Weben oder Weben mit Bedrucken oder Bedrucken (als eigenständige Behandlung) |
+| ex Kapitel 53 | Andere pflanzliche Spinnstoffe; Papiergarne und Gewebe aus Papiergarnen, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| 5306 bis 5308 | Garne aus anderen pflanzlichen Spinnstoffen; Papiergarne | <sup>(2)</sup> Spinnen von natürlichen Fasern oder Extrudieren von Chemiefasern, mit Spinnen oder Zwirnen mit einem anderen mechanischen Vorgang |
+| 5309 bis 5311 | Gewebe aus anderen pflanzlichen Spinnstoffen; Gewebe aus Papiergarnen: | <sup>(2)</sup> Spinnen von natürlichen und/oder synthetischen oder künstlichen Spinnfasern, mit Weben oder Extrudieren von Garnen aus synthetischen oder künstlichen Filamenten, mit Weben oder Weben mit Färben oder Bestreichen oder mit Lagen Versehen oder Färben von Garnen, mit Weben oder Weben mit Bedrucken oder Bedrucken (als eigenständige Behandlung) |
+| 5401 bis 5406 | Garne, Monofile und Nähgarne aus synthetischen oder künstlichen Filamenten | <sup>(2)</sup> Spinnen von natürlichen Fasern oder Extrudieren von Chemiefasern, mit Spinnen oder Zwirnen mit einem anderen mechanischen Vorgang |
+| 5407 und 5408 | Gewebe aus Garnen aus synthetischen oder künstlichen Filamenten | <sup>(2)</sup> Spinnen von natürlichen und/oder synthetischen oder künstlichen Spinnfasern, mit Weben oder Extrudieren von Garnen aus synthetischen oder künstlichen Filamenten, mit Weben oder Zwirnen oder ein anderer mechanischer Vorgang, mit Weben oder Färben von Garnen, mit Weben oder Weben mit Färben oder Bestreichen oder mit Lagen Versehen oder Weben mit Bedrucken oder Bedrucken (als eigenständige Behandlung) |
+| 5501 bis 5507 | Synthetische oder künstliche Spinnfasern | Extrudieren von Chemiefasern |
+| 5508 bis 5511 | Garne und Nähgarne aus synthetischen oder künstlichen Spinnfasern | <sup>(2)</sup> Spinnen von natürlichen Fasern oder Extrudieren von Chemiefasern, mit Spinnen oder Zwirnen mit einem anderen mechanischen Vorgang |
+| 5512 bis 5516 | Gewebe aus synthetischen oder künstlichen Spinnfasern: | <sup>(2)</sup> Spinnen von natürlichen und/oder synthetischen oder künstlichen Spinnfasern, mit Weben oder Extrudieren von Garnen aus synthetischen oder künstlichen Filamenten, mit Weben oder Zwirnen oder ein anderer mechanischer Vorgang, mit Weben oder Weben mit Färben oder Bestreichen oder mit Lagen Versehen oder Färben von Garnen, mit Weben oder Weben mit Bedrucken oder Bedrucken (als eigenständige Behandlung) |
+| ex Kapitel 56 | Watte, Filze und Vliesstoffe; Spezialgarne; Bindfäden, Seile und Taue; Seilerwaren, ausgenommen: | <sup>(2)</sup> Spinnen von natürlichen Fasern oder Extrudieren von Chemiefasern, mit Spinnen |
+| 5601 | Watte aus Spinnstoffen und Waren daraus; Spinnfasern mit einer Breite von 5 mm oder weniger (Scherstaub), Knoten und Noppen, aus Spinnstoffen | Spinnen von natürlichen Fasern oder Extrudieren von Chemiefasern, mit Spinnen oder Beflocken mit Färben oder Bedrucken oder Bestreichen, Beflocken, mit Lagen Versehen oder Metall Aufdampfen, mit mindestens zwei weiteren wichtigen Vor- oder Nachbehandlungen (wie Kalandrieren oder krumpfecht Ausrüsten, Thermofixieren, Fixieren), sofern der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 5602 | Filze, auch getränkt, bestrichen, überzogen oder mit Lagen versehen: |  |
+|  | – Nadelfilze | <sup>(2)</sup> Extrudieren von Chemiefasern, mit Gewebebildung Jedoch dürfen – Monofile aus Polypropylen der Position 5402,– Spinnfasern aus Polypropylen der Position 5503 oder 5506 oder – Spinnkabel aus Filamenten aus Polypropylen der Position 5501, bei denen jeweils eine Faser oder ein Filament einen Titer von weniger als 9 dtex aufweist, verwendet werden, wenn ihr Gesamtwert 40 v. H. des Ab‑Werk-Preises des Erzeugnisses nicht überschreitet oder Bei Filz aus natürlichen Fasern ausschliesslich Bilden vliesartiger Gewebe |
+|  | – andere | <sup>(2)</sup> Extrudieren von Chemiefasern, mit Gewebebildung oder Bei anderen Filzen aus natürlichen Fasern ausschliesslich Bilden vliesartiger Gewebe |
+| 5603 | Vliesstoffe, auch getränkt, bestrichen, überzogen oder mit Lagen versehen |  |
+| 5603 11 bis 5603 14 | Vliesstoffe, auch getränkt, bestrichen, überzogen oder mit Lagen versehen, aus synthetischen oder künstlichen Filamenten | Herstellen aus – gerichteten oder zufällig angeordneten Filamenten oder – Substanzen oder Polymeren natürlichen, synthetischen oder künstlichen Ursprungs, in beiden Fällen mit Verarbeiten zu nicht gewebten Erzeugnissen |
+| 5603 91 bis 5603 94 | Vliesstoffe, auch getränkt, bestrichen, überzogen oder mit Lagen versehen, nicht aus synthetischen oder künstlichen Filamenten | Herstellen aus – gerichteten oder zufällig angeordneten Spinnfasern und/oder – Schnittfasern natürlichen, synthetischen oder künstlichen Ursprungs, in beiden Fällen mit Verarbeiten zu nicht gewebten Erzeugnissen |
+| 5604 | Fäden und Kordeln aus Kautschuk, mit einem Überzug aus Spinnstoffen; Streifen und dergleichen der Position 5404 oder 5405, Garne aus Spinnstoffen, mit Kautschuk oder Kunststoff getränkt, bestrichen, überzogen oder umhüllt: |  |
+|  | – Kautschukfäden und -kordeln, mit einem Überzug aus Spinnstoffen | Herstellen aus Kautschukfäden und -kordeln, nicht mit einem Überzug aus Spinnstoffen |
+|  | – andere | <sup>(2)</sup> Spinnen von natürlichen Fasern oder Extrudieren von Chemiefasern, mit Spinnen oder Zwirnen mit einem anderen mechanischen Vorgang |
+| 5605 | Metallgarne und metallisierte Garne, auch umsponnen, bestehend aus Streifen und dergleichen der Position 5404 oder 5405 oder aus Garnen aus Spinnstoffen, in Verbindung mit Metall in Form von Fäden, Streifen oder Pulver oder mit Metall überzogen | <sup>(2)</sup> Spinnen von natürlichen und/oder synthetischen oder künstlichen Spinnfasern oder Extrudieren von Chemiefasern, mit Spinnen oder Zwirnen mit einem anderen mechanischen Vorgang |
+| 5606 | Gimpen, umsponnene Streifen und dergleichen der Position 5404 oder 5405 (ausgenommen Waren der Position 5605 und umsponnene Garne aus Rosshaar); Chenillegarne; «Maschengarne» | <sup>(2)</sup> Extrudieren von Chemiefasern, mit Spinnen oder Zwirnen mit Gimpen oder Spinnen von natürlichen und/oder synthetischen oder künstlichen Spinnfasern oder Beflocken mit Färben |
+| Kapitel 57 | Teppiche und andere Fussbodenbeläge, aus Spinnstoffen: | <sup>(2)</sup> Spinnen von natürlichen und/oder synthetischen oder künstlichen Spinnfasern, mit Weben oder Tuften oder Extrudieren von Garnen aus synthetischen oder künstlichen Filamenten, mit Weben oder Tuften oder Herstellen aus Kokos-, Sisal- oder Jutegarnen oder klassischem Ringgarn aus Viskose oder Tuften mit Färben oder mit Bedrucken oder Tuften oder Weben synthetischer oder künstlicher Filamenten mit Bestreichen oder mit Lagen Versehen des Erzeugnisses oder Beflocken mit Färben oder mit Bedrucken oder Extrudieren von Chemiefasern mit Techniken zur Vliesbildung, einschliesslich Nadeln Jutegewebe kann als Teppichgrund verwendet werden |
+| ex Kapitel 58 | Spezialgewebe; getuftete Spinnstofferzeugnisse; Spitzen; Tapisserien; Posamentierwaren; Stickereien, ausgenommen: | <sup>(2)</sup> Spinnen von natürlichen und/oder synthetischen oder künstlichen Spinnfasern, mit Weben oder Tuften oder Extrudieren von Garnen aus synthetischen oder künstlichen Filamenten, mit Weben oder Tuften oder Weben mit Färben oder Beflocken oder Bestreichen oder mit Lagen Versehen oder Metall Aufdampfen oder Tuften mit Färben oder mit Bedrucken oder Beflocken mit Färben oder mit Bedrucken oder Färben von Garnen, mit Weben oder Weben mit Bedrucken oder Bedrucken (als eigenständige Behandlung) |
+| 5805 | Tapisserien, handgewebt (Gobelins, Flandrische Gobelins, Aubusson, Beauvais und ähnliche), und Tapisserien als Nadelarbeit (z. B. Petit Point, Kreuzstich), auch konfektioniert | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| 5810 | Stickereien als Meterware, Streifen oder als Motive | Besticken, bei dem der Wert aller verwendeten Vormaterialien jeder Position, ausgenommen des Werts derselben Position wie das Erzeugnis, 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 5901 | Gewebe, mit Leim oder stärkehaltigen Stoffen bestrichen, von der zum Einbinden von Büchern, zum Herstellen von Futteralen, Kartonagen oder zu ähnlichen Zwecken verwendeten Art; Pausleinwand; präparierte Malleinwand; Bougram und ähnliche Erzeugnisse für die Hutmacherei | Weben mit Färben oder Beflocken oder Bestreichen oder mit Lagen Versehen oder Metall Aufdampfen oder Beflocken mit Färben oder mit Bedrucken |
+| 5902 | Reifencordgewebe aus hochfesten Garnen aus Nylon oder anderen Polyamiden, Polyestern oder Viskose: |  |
+|  | – mit einem Anteil an textilen Vormaterialien von nicht mehr als 90 GHT | Weben |
+|  | – andere | Extrudieren von Chemiefasern, mit Weben |
+| 5903 | Gewebe, mit Kunststoff getränkt, bestrichen, überzogen oder mit Lagen aus Kunststoff versehen, andere als solche der Position 5902 | Weben mit Tränken oder Bestreichen oder Überziehen oder mit Lagen Versehen oder Metall Aufdampfen oder Weben mit Bedrucken oder Bedrucken (als eigenständige Behandlung) |
+| 5904 | Linoleum, auch zugeschnitten; Bodenbeläge, bestehend aus einer Spinnstoffunterlage mit einer Deckschicht oder einem Überzug, auch zugeschnitten | <sup>(2)</sup> Weben mit Färben oder Bestreichen oder mit Lagen Versehen oder Metall Aufdampfen Jutegewebe kann als Teppichgrund verwendet werden |
+| 5905 | Wandverkleidungen aus Spinnstoffen:– mit Kunststoff getränkt, bestrichen, überzogen oder mit Lagen aus Kautschuk, Kunststoff oder anderem Material versehen | Weben, Stricken oder Bilden vliesartiger Gewebe mit Tränken oder Bestreichen oder Überziehen oder mit Lagen Versehen oder Metall Aufdampfen |
+|  | – andere | <sup>(2)</sup> Spinnen von natürlichen und/oder synthetischen oder künstlichen Spinnfasern, mit Weben oder Extrudieren von Garnen aus synthetischen oder künstlichen Filamenten, mit Weben oder Weben, Stricken oder Bilden vliesartiger Gewebe mit Färben oder Bestreichen oder mit Lagen Versehen oder Weben mit Bedrucken oder Bedrucken (als eigenständige Behandlung) |
+| 5906 | Kautschutierte Gewebe, andere als solche der Position 5902:– Gewirke und Gestricke | <br><sup>(2)</sup> Spinnen von natürlichen und/oder synthetischen oder künstlichen Spinnfasern, mit Wirken/Stricken oder Extrudieren von Garnen aus synthetischen oder künstlichen Filamenten, mit Wirken/Stricken oder Wirken oder Stricken, mit Kautschutieren oder Kautschutieren, mit mindestens zwei weiteren wichtigen Vor- oder Nachbehandlungen (wie Kalandrieren oder krumpfecht Ausrüsten, Thermofixieren, Fixieren), sofern der Wert aller verwendeten Vormaterialien 50 v. H. des Ab‑Werk-Preises des Erzeugnisses nicht überschreitet |
+|  | – andere Gewebe aus synthetischem Filamentgarn, mit einem Anteil an textilen Vormaterialien von mehr als 90 GHT | Extrudieren von Chemiefasern, mit Weben |
+|  | – andere | Weben, Stricken oder Verfahren zur Vliesbildung, mit Färben oder Bestreichen/Kautschutieren oder Färben von Garnen mit Weben, Stricken oder Verfahren zur Vliesbildung oder Kautschutieren, mit mindestens zwei weiteren wichtigen Vor- oder Nachbehandlungen (wie Kalandrieren oder krumpfecht Ausrüsten, Thermofixieren, Fixieren), sofern der Wert aller verwendeten Vormaterialien 50 v. H. des Ab‑Werk-Preises des Erzeugnisses nicht überschreitet |
+| 5907 | Andere Gewebe, getränkt, bestrichen oder überzogen; bemalte Gewebe für Theaterdekorationen, Atelierhintergründe oder dergleichen | Weben, Stricken oder Bilden vliesartiger Gewebe mit Färben oder Bedrucken oder Bestreichen oder Tränken oder Überziehen oder Beflocken mit Färben oder mit Bedrucken oder Bedrucken (als eigenständige Behandlung) |
+| 5908 | Dochte, gewebt, geflochten, gewirkt oder gestrickt, aus Spinnstoffen, für Lampen, Kocher, Feuerzeuge, Kerzen oder dergleichen; Glühstrümpfe und schlauchförmige Gewirke oder Gestricke für Glühstrümpfe, auch getränkt: |  |
+|  | – Glühstrümpfe, getränkt | Herstellen aus schlauchförmigen Gewirken für Glühstrümpfe |
+|  | – andere | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| 5909 bis 5911 | Waren des technischen Bedarfs aus Spinnstoffen: | <sup>(2)</sup> Spinnen von natürlichen und/oder synthetischen oder künstlichen Spinnfasern, mit Weben oder Extrudieren von Chemiefasern, mit Weben oder Weben mit Färben oder Bestreichen oder mit Lagen Versehen oder Bestreichen, Beflocken, mit Lagen Versehen oder Metall Aufdampfen, mit mindestens zwei weiteren wichtigen Vor- oder Nachbehandlungen (wie Kalandrieren oder krumpfecht Ausrüsten, Thermofixieren, Fixieren), sofern der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 60 | Gewirke und Gestricke | <sup>(2)</sup> Spinnen von natürlichen und/oder synthetischen oder künstlichen Spinnfasern, mit Wirken/Stricken oder Extrudieren von Garnen aus synthetischen oder künstlichen Filamenten, mit Wirken/Stricken oder Wirken/Stricken mit Färben oder Beflocken oder Bestreichen oder mit Lagen Versehen oder Bedrucken oder Beflocken mit Färben oder mit Bedrucken oder Färben von Garnen, mit Wirken/Stricken oder Zwirnen oder Texturieren mit Wirken/Stricken, wenn der Wert der verwendeten nicht gezwirnten/nicht texturierten Garne 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 61 | Bekleidung und Bekleidungszubehör, aus Gewirken oder Gestricken: |  |
+|  | – hergestellt durch Zusammennähen oder sonstiges Zusammenfügen von zwei oder mehr zugeschnittenen oder abgepassten gewirkten oder gestrickten Teilen | <sup>(2)(3)</sup> Wirken oder Stricken mit Konfektionieren (einschliesslich Zuschneiden) |
+|  | – andere | <sup>(2)</sup> Spinnen von natürlichen und/oder synthetischen oder künstlichen Spinnfasern, mit Wirken oder Stricken oder Extrudieren von Garnen aus synthetischen oder künstlichen Filamenten, mit Wirken oder Stricken oder Stricken und Konfektionieren in einem Arbeitsgang |
+| ex Kapitel 62 | Bekleidung und Bekleidungszubehör, ausgenommen aus Gewirken oder Gestricken, ausgenommen: | <sup>(2)(3)</sup> Weben mit Konfektionieren (einschliesslich Zuschneiden) oder Konfektionieren (einschliesslich Zuschneiden) nach Bedrucken (als eigenständige Behandlung) |
+| ex 6202, <br>ex 6204,<br>ex 6206, <br>ex 6209 <br>und ex 6211 | Bekleidung für Frauen, Mädchen oder Kleinkinder, bestickt; anderes konfektioniertes Bekleidungszubehör für Kleinkinder, bestickt | <sup>(3)</sup> Weben mit Konfektionieren (einschliesslich Zuschneiden) oder Herstellen aus nicht bestickten Geweben, wenn der Wert der verwendeten nicht bestickten Gewebe 40 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| ex 6210 <br>und ex 6216 | Feuerschutzausrüstung aus Geweben, mit einer Folie aus aluminisiertem Polyester überzogen | <sup>(2)(3)</sup> Weben mit Konfektionieren (einschliesslich Zuschneiden) oder Bestreichen oder mit Lagen versehen, wenn der Wert der verwendeten nicht bestrichenen oder mit Lagen versehenen Gewebe 40 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet, mit Konfektionieren (einschliesslich Zuschneiden) |
+| ex 6212 | Büstenhalter, Hüftgürtel, Korsette, Hosenträger, Strumpfhalter, Strumpfbänder und ähnliche Waren, Teile davon, auch aus Gewirken oder Gestricken, hergestellt durch Zusammennähen oder sonstiges Zusammenfügen von zwei oder mehr zugeschnittenen oder abgepassten gewirkten oder gestrickten Teilen | <sup>(2)(3)</sup> Stricken mit Konfektionieren (einschliesslich Zuschneiden) oder Konfektionieren (einschliesslich Zuschneiden) nach Bedrucken (als eigenständige Behandlung) |
+| 6213 und 6214 | Taschentücher, Ziertaschentücher, Schals, Umschlagtücher, Halstücher, Kragenschoner, Kopftücher, Schleier und ähnliche Waren: |  |
+|  | – bestickt | <sup>(2)(3)</sup> Weben mit Konfektionieren (einschliesslich Zuschneiden) oder Herstellen aus nicht bestickten Geweben, wenn der Wert der verwendeten nicht bestickten Gewebe 40 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet oder Konfektionieren (einschliesslich Zuschneiden) nach Bedrucken (als eigenständige Behandlung) |
+|  | – andere | <sup>(2)(3)</sup> Weben mit Konfektionieren (einschliesslich Zuschneiden) oder Konfektionieren nach Bedrucken (als eigenständige Behandlung) |
+| 6217 | Anderes konfektioniertes Bekleidungszubehör; Teile von Bekleidung oder von Bekleidungszubehör, ausgenommen solche der Position 6212: |  |
+|  | – bestickt | <sup>(3)</sup> Weben mit Konfektionieren (einschliesslich Zuschneiden) oder Herstellen aus nicht bestickten Geweben, wenn der Wert der verwendeten nicht bestickten Gewebe 40 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet oder Konfektionieren nach Bedrucken (als eigenständige Behandlung) |
+|  | – Feuerschutzausrüstung aus Geweben, mit einer Folie aus aluminisiertem Polyester überzogen | <sup>(3)</sup> Weben mit Konfektionieren (einschliesslich Zuschneiden) oder Bestreichen oder mit Lagen versehen, wenn der Wert der verwendeten nicht bestrichenen oder mit Lagen versehenen Gewebe 40 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet, mit Konfektionieren (einschliesslich Zuschneiden) |
+|  | – Einlagen für Kragen und Manschetten, zugeschnitten | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, und – bei dem der Wert aller verwendeten Vormaterialien 40 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+|  | – andere | <sup>(3)</sup> Weben mit Konfektionieren (einschliesslich Zuschneiden) |
+| ex Kapitel 63 | Andere konfektionierte Spinnstoffwaren; Warenzusammenstellungen; Altwaren und Lumpen, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| 6301 bis 6304 | Decken, Bettwäsche usw.; Gardinen usw.; andere Waren zur Innenausstattung: |  |
+|  | – aus Filz oder Vliesstoffen | <sup>(2)</sup> Bilden vliesartiger Gewebe mit Konfektionieren (einschliesslich Zuschneiden) |
+|  | – andere |  |
+|  | – bestickt | <sup>(2)(3)</sup> Weben oder Wirken/Stricken mit Konfektionieren (einschliesslich Zuschneiden) oder Herstellen aus nicht bestickten Geweben (andere als gewirkte oder gestrickte), wenn der Wert der verwendeten nicht bestickten Gewebe 40 v. H. des Ab‑Werk-Preises des Erzeugnisses nicht überschreitet |
+|  | – andere | <sup>(2)(3)</sup> Weben oder Wirken/Stricken mit Konfektionieren (einschliesslich Zuschneiden) |
+| 6305 | Säcke und Beutel zu Verpackungszwecken | <sup>(2)</sup> Extrudieren von Chemiefasern oder Spinnen von natürlichen und/oder synthetischen oder künstlichen Fasern mit Weben oder Stricken und Konfektionieren (einschliesslich Zuschneiden) |
+| 6306 | Planen und Markisen; Zelte; Segel für Wasserfahrzeuge, für Surfbretter und für Landfahrzeuge; Campingausrüstungen: |  |
+|  | – aus Vliesstoffen | <sup>(2)(3)</sup> Bilden vliesartiger Gewebe mit Konfektionieren (einschliesslich Zuschneiden) |
+|  | – andere | <sup>(2)(3)</sup> Weben mit Konfektionieren (einschliesslich Zuschneiden) |
+| 6307 | Andere konfektionierte Waren, einschliesslich Schnittmuster zum Herstellen von Bekleidung | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 6308 | Warenzusammenstellungen, aus Geweben und Garn, auch mit Zubehör, für die Herstellung von Teppichen, Tapisserien, bestickten Tischdecken oder Servietten oder ähnlichen Spinnstoffwaren, in Aufmachungen für den Einzelverkauf | Jede Ware in der Warenzusammenstellung muss die Regel erfüllen, die anzuwenden wäre, wenn sie nicht in der Warenzusammenstellung enthalten wäre. Jedoch dürfen Waren ohne Ursprungseigenschaft verwendet werden, wenn ihr Gesamtwert 15 v. H. des Ab-Werk-Preises der Warenzusammenstellung nicht überschreitet |
+| ex Kapitel 64 | Schuhe, Gamaschen und ähnliche Waren; Teile davon, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Zusammensetzungen aus Schuhoberteilen, die mit einer Brandsohle oder anderen Bodenteilen verbunden sind, der Position 6406 |
+| 6406 | Schuhteile (einschliesslich Schuhoberteile, auch an Sohlen befestigt, nicht jedoch an Laufsohlen); Einlegesohlen, Fersenstücke und ähnliche herausnehmbare Waren; Gamaschen und ähnliche Waren sowie Teile davon | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| Kapitel 65 | Kopfbedeckungen und Teile davon | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| Kapitel 66 | Regenschirme, Sonnenschirme, Gehstöcke, Sitzstöcke, Peitschen, Reitpeitschen und Teile davon | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 67 | Zugerichtete Federn und Daunen und Waren aus Federn oder Daunen; künstliche Blumen; Waren aus Menschenhaaren | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 68 | Waren aus Steinen, Gips, Zement, Asbest, Glimmer oder ähnlichen Stoffen | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 70 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 69 | Keramische Waren | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| ex Kapitel 70 | Glas und Glaswaren | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 7010 | Flaschen, Glasballons, Korbflaschen, Flakons, Krüge, Töpfe, Röhrchen, Ampullen und andere Behältnisse aus Glas, zu Transport- oder Verpackungszwecken; Konservengläser; Stopfen, Deckel und andere Verschlüsse aus Glas | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Schleifen von Glaswaren, wenn der Gesamtwert der verwendeten nicht geschliffenen Glaswaren 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 7013 | Glaswaren zur Verwendung bei Tisch, in der Küche, bei der Toilette, im Büro, zur Innenausstattung oder zu ähnlichen Zwecken (ausgenommen Waren der Position 7010 oder 7018) | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| ex Kapitel 71 | Echte Perlen oder Zuchtperlen, Edelsteine oder Schmucksteine, Edelmetalle, Edelmetallplattierungen und Waren daraus; Fantasieschmuck; Münzen, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 70 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| ex 7102, ex 7103 und ex 7104 | Edelsteine und Schmucksteine (natürliche, synthetische oder rekonstituierte), bearbeitet | Herstellen aus Vormaterialien jeder Unterposition, ausgenommen aus Vormaterialien derselben Unterposition wie das Erzeugnis |
+| 7106, 7108 und 7110 | Edelmetalle: |  |
+|  | – in Rohform | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 7106, 7108 und 7110, oder elektrolytisches, thermisches oder chemisches Trennen von Edelmetallen der Position 7106, 7108 oder 7110 oder Legieren von Edelmetallen der Position 7106, 7108 oder 7110 untereinander oder mit unedlen Metallen oder Reinigen |
+|  | – als Halbzeug oder Pulver | Herstellen aus Edelmetallen in Rohform |
+| ex 7107, ex 7109 und ex 7111 | Metalle, mit Edelmetallen plattiert, als Halbzeug | Herstellen aus mit Edelmetallen plattierten Metallen, in Rohform |
+| ex Kapitel 72 | Eisen und Stahl, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| 7207 | Halbzeug aus Eisen oder nichtlegiertem Stahl | Herstellen aus Vormaterialien der Position 7201, 7202, 7203, 7204 oder 7205 |
+| 7208 bis 7212 | Flachgewalzte Erzeugnisse aus Eisen oder nichtlegiertem Stahl | Herstellen aus Halbzeug der Position 7207 |
+| 7213 bis 7216 | Flachgewalzte Erzeugnisse, Walzdraht, Stabstahl und Profile aus Eisen oder nichtlegiertem Stahl | Herstellen aus Rohblöcken (Ingots) oder anderen Rohformen der Position 7206 |
+| 7217 | Draht aus Eisen oder nichtlegiertem Stahl | Herstellen aus Halbzeug der Position 7207 |
+| 7218 91 und 7218 99 | Halbzeug | Herstellen aus Vormaterialien der Position 7201, 7202, 7203, 7204 oder 7205 |
+| 7219 bis 7222 | Flachgewalzte Erzeugnisse, Walzdraht, Stabstahl und Profile aus nicht rostendem Stahl | Herstellen aus Rohblöcken (Ingots) oder anderen Rohformen der Position 7218 |
+| 7223 | Draht aus nicht rostendem Stahl | Herstellen aus Halbzeug der Position 7218 |
+| 7224 90 | Halbzeug | Herstellen aus Vormaterialien der Position 7201, 7202, 7203, 7204 oder 7205 |
+| 7225 bis 7228 | Flachgewalzte Erzeugnisse, Walzdraht und Stabstahl, warmgewalzt, in Ringen regellos aufgehaspelt; Profile, aus anderem legierten Stahl; Hohlbohrerstäbe aus legiertem oder nichtlegiertem Stahl | Herstellen aus Stahl in Rohblöcken (Ingots) oder anderen Rohformen der Position 7206, 7218 oder 7224 |
+| 7229 | Draht aus anderem legiertem Stahl | Herstellen aus Halbzeug der Position 7224 |
+| ex Kapitel 73 | Waren aus Eisen oder Stahl, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| ex 7301 | Spundwanderzeugnisse | Herstellen aus Vormaterialien der Position 7207 |
+| 7302 | Oberbaumaterial für Bahnen, aus Eisen oder Stahl, wie Schienen, Leitschienen und Zahnstangen, Weichenzungen, Herzstücke, Zungenverbindungsstangen und anderes Material für Kreuzungen oder Weichen, Bahnschwellen, Laschen, Schienenstühle, Winkel, Unterlagsplatten, Klemmplatten, Spurplatten und Spurstangen, und anderes für das Verlegen, Zusammenfügen oder Befestigen von Schienen besonders hergerichtetes Material | Herstellen aus Vormaterialien der Position 7206 |
+| 7304, 7305 und 7306 | Rohre und Hohlprofile, aus Eisen oder Stahl | Herstellen aus Vormaterialien der Positionen 7206 bis 7212 und 7218 oder 7224 |
+| ex 7307 | Rohrformstücke, Rohrverschlussstücke und Rohrverbindungsstücke aus nicht rostendem Stahl (ISO Nr. X5CrNiMo 1712), aus mehreren Teilen bestehend | Drehen, Bohren, Aufreiben, Gewindeschneiden, Entgraten und Sandstrahlen von Schmiederohlingen, deren Gesamtwert 35 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 7308 | Konstruktionen und Konstruktionsteile (z. B. Brücken und Brückenelemente, Schleusentore, Türme, Gittermaste, Pfeiler, Säulen, Gerüste, Dächer, Dachstühle, Tore, Türen, Fenster, und deren Rahmen und Verkleidungen, Tor- und Türschwellen, Tür- und Fensterläden, Geländer), aus Eisen oder Stahl, ausgenommen vorgefertigte Gebäude der Position 9406; zu Konstruktionszwecken vorgearbeitete Bleche, Stäbe, Profile, Rohre und dergleichen, aus Eisen oder Stahl | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis. Jedoch dürfen durch Schweissen hergestellte Profile der Position 7301 nicht verwendet werden |
+| ex 7315 | Gleitschutzketten | Herstellen, bei dem der Wert aller verwendeten Vormaterialien der Position 7315 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| ex Kapitel 74 | Kupfer und Waren daraus, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| 7403 | Raffiniertes Kupfer und Kupferlegierungen, in Rohform | Herstellen aus Vormaterialien jeder Position |
+| 7408 | Draht aus Kupfer | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, und – bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 75 | Nickel und Waren daraus | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| ex Kapitel 76 | Aluminium und Waren daraus, ausgenommen: | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, und – bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 7601 | Aluminium in Rohform | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, und – bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet oder Herstellen durch thermische oder elektrolytische Behandlung von nichtlegiertem Aluminium oder Abfällen und Schrott, aus Aluminium |
+| 7602 | Abfälle und Schrott, aus Aluminium | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| ex 7616 | Andere Waren aus Aluminium, ausgenommen Gewebe, Gitter und Geflechte aus Aluminiumdraht, und Streckbleche aus Aluminium | Herstellen – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis. Jedoch dürfen Gewebe, Gitter und Geflechte aus Aluminiumdraht oder Streckbleche aus Aluminium verwendet werden, und – bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 78 | Blei und Waren daraus | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| Kapitel 79 | Zink und Waren daraus | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| Kapitel 80 | Zinn und Waren daraus | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| Kapitel 81 | Andere unedle Metalle; Cermets; Waren daraus | Herstellen aus Vormaterialien jeder Position |
+| ex Kapitel 82 | Werkzeuge, Schneidwaren und Essbestecke, aus unedlen Metallen; Teile davon, aus unedlen Metallen, ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 8206 | Zusammenstellungen von Werkzeugen aus zwei oder mehr der Positionen 8202 bis 8205, in Aufmachungen für den Einzelverkauf | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Positionen 8202 bis 8205. Jedoch darf die Warenzusammenstellung auch Waren der Positionen 8202 bis 8205 enthalten, wenn ihr Gesamtwert 15 v. H. des Ab-Werk-Preises der Warenzusammenstellung nicht überschreitet |
+| Kapitel 83 | Verschiedene Waren aus unedlen Metallen | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| ex Kapitel 84 | Kernreaktoren, Kessel, Maschinen, Apparate und mechanische Geräte; Teile davon; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 8407 | Hub- und Rotationskolbenverbrennungsmotoren mit Fremdzündung | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 8408 | Kolbenverbrennungsmotoren mit Selbstzündung (Diesel- oder Halbdieselmotoren) | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 8425 bis 8430 | Flaschenzüge; Zugwinden und Spille; Hubwinden; Derrickkrane; Kabelkrane, Laufkrane, Verladebrücken und andere Krane; fahrbare Hubportale, Portalhubkraftkarren und Krankraftkarren; Gabelstapler; andere mit Hebevorrichtung ausgerüstete Karren zum Fördern und für das Hantieren Andere Maschinen, Apparate und Geräte zum Heben, Beladen, Entladen oder Fördern (z. B. Aufzüge, Rolltreppen, Stetigförderer und Seilschwebebahnen) Selbstfahrende Planiermaschinen (Bulldozer und Angledozer), Erd‑ oder Strassenhobel (Grader), Schürfwagen (Scraper), Bagger, Schürf- und andere Schaufellader, Strassenwalzen und andere Bodenverdichter Andere Maschinen, Apparate und Geräte zur Erdbewegung, zum Planieren, Verdichten oder Bohren des Bodens oder zum Abbauen von Erzen oder anderen Mineralien; Rammen und Pfahlzieher; Schneeräumer | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis und aus Position 8431 oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 8444 bis 8447 | Maschinen zum Düsenspinnen, Verstrecken, Texturieren oder Schneiden von synthetischen oder künstlichen Spinnstoffen: Maschinen zum Vorbereiten oder Aufbereiten von Spinnstoffen; Maschinen zum Spinnen, Dublieren oder Zwirnen von Spinnstoffen und andere Maschinen und Apparate zum Herstellen von Spinnstoffgarnen; Maschinen zum Spulen (einschliesslich Schussspulmaschinen), Wickeln oder Haspeln von Spinnstoffen sowie Maschinen zum Vorbereiten von Spinnstoffgarnen zur Verwendung auf Maschinen der Position 8446 oder 8447 Webmaschinen: Wirk-, Strick-, Nähwirk-, Gimpen-, Tüll-, Spitzen-, Stick-, Posamentier-, Flecht-, Netzknüpf- und Tuftingmaschinen | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis und aus Position 8448 oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 8456 bis 8465 | Werkzeugmaschinen zum Abtragen von Stoffen aller Art Bearbeitungszentren, Mehrwegemaschinen und Transfermaschinen, zum Bearbeiten von Metallen Drehmaschinen zur spanabhebenden Metallbearbeitung Werkzeugmaschinen | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis und aus Position 8466 oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 8470 bis 8472 | Rechenmaschinen und Geräte im Taschenformat, zum Aufzeichnen, Wiedergeben und Anzeigen von Daten, mit Rechenfunktionen; Abrechnungsmaschinen, Frankiermaschinen, Fahrkarten- oder Eintrittskarten-Ausgabemaschinen u. ä. Maschinen, mit Rechenwerk; Registrierkassen Automatische Datenverarbeitungsmaschinen und ihre Einheiten; Leser, magnetische oder optische, Maschinen zum Aufzeichnen von Daten auf Datenträger in codierter Form und Maschinen zum Verarbeiten solcher Daten Andere Büromaschinen | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis und aus Position 8473 oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| ex Kapitel 85 | Elektrische Maschinen, Apparate, Geräte und andere elektrotechnische Waren, Teile davon; Tonaufnahme- oder Tonwiedergabegeräte, Bild- und Tonaufzeichnungs- oder -wiedergabegeräte, für das Fernsehen, Teile und Zubehör für diese Geräte; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 8501 bis 8502 | Elektromotoren und elektrische Generatoren Stromerzeugungsaggregate und elektrische rotierende Umformer | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis und aus Position 8503 oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 8519, 8521 | Tonaufnahmegeräte; Tonwiedergabegeräte; Tonaufnahme- und ‑wiedergabegeräte Videogeräte zur Bild- und Tonaufzeichnung oder -wiedergabe, auch mit eingebautem Videotuner | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis und aus Position 8522 oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 8525 bis 8528 | Sendegeräte für den Rundfunk oder das Fernsehen, Fernsehkameras, Digitalkameras und Videokameraaufnahmegeräte Funkmessgeräte (Radargeräte), Funknavigationsgeräte und Funkfernsteuergeräte Rundfunkempfangsgeräte Monitore und Projektoren, ohne eingebautes Fernsehempfangsgerät Fernsehempfangsgeräte oder Bildaufzeichnungs- oder -wiedergabegeräte | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis und aus Position 8529 oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 8535 bis 8537 | Elektrische Geräte zum Schliessen, Unterbrechen, Schützen oder Verbinden von elektrischen Stromkreisen; Verbinder für optische Fasern, Bündel aus optischen Fasern oder optische Kabel; Tafeln, Felder, Konsolen, Pulte, Schränke und andere Träger, zum elektrischen Schalten oder Steuern oder für die Stromverteilung | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis und aus Position 8538 oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 8542 31 bis 8542 39 | Monolithisch integrierte Schaltungen | Diffusion, bei der durch selektives Aufbringen eines geeigneten Dotierungsstoffes auf ein Halbleitersubstrat integrierte Schaltungen gebildet werden, auch wenn der Zusammenbau und/oder das Testen in einem Land stattfinden, das keine Vertragspartei ist, oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 8544 bis 8548 | Isolierte Drähte, Kabel und andere isolierte elektrische Leiter, Kabel aus optischen Fasern Kohleelektroden, Kohlebürsten, Lampenkohlen, Batterie- und Elementekohlen und andere Waren für elektrotechnische Zwecke, aus Grafit oder anderem Kohlenstoff Elektrische Isolatoren aus Stoffen aller Art Isolierteile für elektrische Maschinen, Apparate oder Geräte, Isolierrohre und Verbindungsstücke dazu, aus unedlen Metallen, mit Innenisolierung Abfälle und Schrott von elektrischen Primärelementen, Primärbatterien und Akkumulatoren; ausgebrauchte elektrische Primärelemente, Primärbatterien und Akkumulatoren; elektrische Teile von Maschinen, Apparaten und Geräten, in diesem Kapitel anderweit weder genannt noch inbegriffen | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 86 | Schienenfahrzeuge und ortsfestes Gleismaterial, Teile davon; ortsfestes Gleismaterial für Schienenwege und Teile davon; mechanische (auch elektromechanische) Signalgeräte für Verkehrswege | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| ex Kapitel 87 | Zugmaschinen, Kraftwagen, Krafträder, Fahrräder und andere nicht schienengebundene Landfahrzeuge, Teile davon und Zubehör, ausgenommen: | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 45 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 8708 | Teile und Zubehör für Fahrzeuge der Positionen 8701 bis 8705 | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 8711 | Krafträder (einschliesslich Mopeds) und Fahrräder mit Hilfsmotor, auch mit Beiwagen; Beiwagen | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 88 | Luftfahrzeuge und Raumfahrzeuge, Teile davon | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 89 | Wasserfahrzeuge und schwimmende Vorrichtungen | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis; jedoch dürfen Rümpfe der Position 8906 nicht verwendet werden oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| ex Kapitel 90 | Mess-, Prüf- oder Präzisionsinstrumente, -apparate und -geräte; medizinische und chirurgische Instrumente, Apparate und Geräte; Teile und Zubehör für diese Instrumente, Apparate und Geräte; ausgenommen: | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| 9001 50 | Brillengläser aus anderen Stoffen als Glas | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, wobei eines der folgenden Verfahren durchgeführt wird:– Oberflächenbearbeiten der halbfertigen Linse zu einem fertigen Brillenglas mit optischer Korrektur zum Einbau in ein Brillengestell– Beschichten einer Linse mittels geeigneter Verfahren zur Verbesserung des Sehvermögens und zum Schutz des Brillenträgers oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 91 | Uhrmacherwaren | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 40 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 92 | Musikinstrumente; Teile und Zubehör für diese Instrumente | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 93 | Waffen und Munition; Teile davon und Zubehör | Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 94 | Möbel; medizinisch-chirurgische Möbel; Bettausstattungen und ähnliche Waren; Beleuchtungskörper, anderweit weder genannt noch inbegriffen; Reklameleuchten, Leuchtschilder, beleuchtete Namensschilder und dergleichen; vorgefertigte Gebäude | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 95 | Spielzeug, Spiele, Unterhaltungsartikel und Sportgeräte; Teile davon und Zubehör | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 96 | Verschiedene Waren | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis, oder Herstellen, bei dem der Wert aller verwendeten Vormaterialien 50 v. H. des Ab-Werk-Preises des Erzeugnisses nicht überschreitet |
+| Kapitel 97 | Kunstgegenstände, Sammlungsstücke und Antiquitäten | Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie das Erzeugnis |
+| <sup>(1)</sup> Für die besonderen Voraussetzungen bezüglich des/der «begünstigten Verfahren(s)» siehe die Bemerkungen 8.1 bis 8.3.<sup>(2)</sup> Wegen der besonderen Vorschriften für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 6.<sup>(3)</sup> Siehe Bemerkung 7.<sup>(4)</sup> Siehe Bemerkung 9. |  |  |
 
-Anhang IIIa
-
-# Muster der Warenverkehrsbescheinigung EUR.1 und des Antrags auf Ausstellung einer Warenverkehrsbescheinigung EUR.1
-
-## Druckanweisungen
-
-1. Das Formblatt hat das Format 210 × 297 mm, wobei die Länge höchstens 5 mm weniger und 8 mm mehr betragen darf. Es wird weisses, holzfreies, geleimtes Schreibpapier mit einem Quadratmetergewicht von mindestens 25 g verwendet. Dieses ist mit einem grünen, guillochierten Überdruck zu versehen, auf dem jede mechanisch oder chemisch vorgenommene Fälschung sichtbar wird.
-
-2. Die zuständigen Behörden der Vertragsparteien können sich den Druck der Formblätter vorbehalten oder ihn Druckereien überlassen, die sie hierzu ermächtigt haben. In diesem Fall wird auf jedem Formblatt auf diese Ermächtigung hingewiesen. Jedes Formblatt enthält den Namen und die Anschrift oder das Kennzeichen der Druckerei. Es trägt ferner zur Kennzeichnung eine Seriennummer, die auch eingedruckt sein kann.
-
-[Bild]
-
-[Bild]
-
-[Bild]
-
-## Erklärung des Ausführers/Exporteurs
-
-Der Unterzeichner, Ausführer/Exporteur der auf der Vorderseite beschriebenen Waren,
-
-*erklärt,* dass diese Waren die Voraussetzungen erfüllen, um die beigefügte Bescheinigung zu erlangen;
-
-*beschreibt*den Sachverhalt, aufgrund dessen diese Waren die vorgenannten Voraussetzungen erfüllen, wie folgt:
-
-LEGT folgende Nachweise VOR<sup>(1)</sup>
-
-*verpflichtet sich,* auf Verlangen der zuständigen Behörden alle zusätzlichen Nachweise zu erbringen, die diese Behörden für die Ausstellung der beigefügten Bescheinigung möglicherweise verlangen, und gegebenenfalls jede Kontrolle seiner Buchführung und der Herstellungsbedingungen für die obengenannten Waren durch die genannten Behörden zu dulden;
-
-*beantragt*die Ausstellung der beigefügten Bescheinigung für diese Waren.
-
-(Ort und Datum)
-
-(Unterschrift)
-
-| <sup>(1)</sup> Dazu gehören beispielsweise: Einfuhrpapiere, Warenverkehrsbescheinigungen, Rechnungen, Erklärungen des Herstellers usw. über die bei der Herstellung verwendeten Erzeugnisse oder die in unverändertem Zustand wieder ausgeführten Waren. |
-|---|
-
-Anhang IIIb
-
-# Muster der Warenverkehrsbescheinigung EUR‑MED und des Antrags auf Ausstellung einer Warenverkehrsbescheinigung EUR‑MED
-
-## Druckanweisungen
-
-1. Jede Bescheinigung hat das Format 210 × 297 mm, wobei die Länge höchstens 5 mm weniger und 8 mm mehr betragen darf. Es wird weisses, holzfreies, geleimtes Schreibpapier mit einem Quadratmetergewicht von mindestens 25 g verwendet. Dieses ist mit einem grünen, guillochierten Überdruck zu versehen, auf dem jede mechanisch oder chemisch vorgenommene Fälschung sichtbar wird.
-
-2. Die zuständigen Behörden der Vertragsparteien können sich den Druck der Formblätter vorbehalten oder ihn Druckereien überlassen, die sie hierzu ermächtigt haben. In diesem Fall wird auf jedem Formblatt auf diese Ermächtigung hingewiesen. Jedes Formblatt enthält den Namen und die Anschrift oder das Kennzeichen der Druckerei. Es trägt ferner zur Kennzeichnung eine Seriennummer, die auch eingedruckt sein kann.
-
-[Bild]
-
-[Bild]
-
-[Bild]
-
-## Erklärung des Ausführers/Exporteurs
-
-Der Unterzeichner, Ausführer der auf der Vorderseite beschriebenen Waren,
-
-*erklärt,* dass diese Waren die Voraussetzungen erfüllen, um die beigefügte Bescheinigung zu erlangen;
-
-*beschreibt*den Sachverhalt, aufgrund dessen diese Waren die vorgenannten Voraussetzungen erfüllen, wie folgt:
-
-*legt*folgende Nachweise VOR<sup>(1)</sup>:
-
-*verpflichtet sich,* auf Verlangen der zuständigen Behörden alle zusätzlichen Nachweise zu erbringen, die diese Behörden für die Ausstellung der beigefügten Bescheinigung möglicherweise verlangen, und gegebenenfalls jede Kontrolle seiner Buchführung und der Herstellungsbedingungen für die obengenannten Waren durch die genannten Behörden zu dulden;
-
-*beantragt*die Ausstellung der beigefügten Bescheinigung für diese Waren.
-
-(Ort und Datum)
-
-(Unterschrift)
-
-| <sup>(1)</sup> Dazu gehören beispielsweise: Einfuhrpapiere, Warenverkehrsbescheinigungen, Rechnungen, Erklärungen des Herstellers usw. über die bei der Herstellung verwendeten Erzeugnisse oder die in unverändertem Zustand wieder ausgeführten Waren. |
-|---|
-
-Anhang IVa
+Anhang III
 
 # Wortlaut der Ursprungserklärung
 
@@ -1732,1278 +1395,315 @@ Die Ursprungserklärung, deren Wortlaut nachstehend wiedergegeben ist, ist gemä
 
 Albanische Fassung
 
-Eksportuesi i produkteve të mbuluara nga ky dokument (autorizim doganor Nr. ......<sup>(1)</sup>) deklaron që përveç rasteve kur tregohet qartësisht ndryshe, këto produkte janë me origjine preferenciale ......<sup>(2)</sup>.
-
-Bosnische Fassung
-
-Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlaštenje br ......<sup>(1)</sup>) izjavljuje da su, osim ako je to – drugačije izričito navedeno, ovi proizvodi ......<sup>(2)</sup> preferencijalnog porijekla.
-
-Bulgarische Fassung
-
-Износителят на продуктите, обхванати от този документ (митническо разрешение № ......<sup>(1)</sup>) декларира, че освен където ясно е отбелязано друго, тези продукти са с ...... преференциален произход<sup>(2)</sup>.
-
-Spanische Fassung
-
-El exportador de los productos incluidos en el presente documento (autorización aduanera n<sup>o</sup> ......<sup>(1)</sup>) declara que, salvo indicación en sentido contrario, estos productos gozan de un origen preferencial ......<sup>(2)</sup>.
-
-Kroatische Fassung
-
-Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlaštenje br. ......<sup>(1)</sup>) izjavljuje da su, osim ako je to drugačije izričito navedeno, ovi proizvodi ......<sup>(2)</sup> preferencijalnog podrijetla.
-
-Tschechische Fassung
-
-Vývozce výrobků uvedených v tomto dokumentu (číslo povolení ......<sup>(1)</sup>) prohlašuje, že kromě zřetelně označených, mají tyto výrobky preferenční původ v ......<sup>(2)</sup>.
-
-Dänische Fassung
-
-Eksportøren af varer, der er omfattet af nærværende dokument, (toldmyndighedernes tilladelse nr. ......<sup>(1)</sup>), erklærer, at varerne, medmindre andet tydeligt er angivet, har præferenceoprindelse i ......<sup>(2)</sup>.
-
-Deutsche Fassung
-
-Der Ausführer (Ermächtigter Ausführer; Bewilligungs-Nr. ......<sup>(1)</sup>) der Waren, auf die sich dieses Handelspapier bezieht, erklärt, dass diese Waren, soweit nicht anders angegeben, präferenzbegünstigte ......<sup>(2)</sup> Ursprungswaren sind.
-
-Estnische Fassung
-
-Käesoleva dokumendiga hõlmatud toodete eksportija (tolliameti kinnitus nr. ......<sup>(1)</sup>) deklareerib, et need tooted on ......<sup>(2)</sup> sooduspäritoluga, välja arvatud juhul kui on selgelt näidatud teisiti.
-
-Griechische Fassung
-
-Ο εξαγωγέας των προϊόντων που καλύπτονται από το παρόν έγγραφο (άδεια τελωνείου υπ΄αριθ. ......<sup>(1)</sup>) δηλώνει ότι, εκτός εάν δηλώνεται σαφώς άλλως, τα προϊόντα αυτά είναι προτιμησιακής καταγωγής ......<sup>(2)</sup>.
-
-Englische Fassung
-
-The exporter of the products covered by this document (customs authorization No ......<sup>(1)</sup>) declares that, except where otherwise clearly indicated, these products are of ......<sup>(2)</sup> preferential origin.
-
-Französische Fassung
-
-L’exportateur des produits couverts par le présent document (autorisation douanière n<sup>o</sup> ......<sup>(1)</sup>) déclare que, sauf indication claire du contraire, ces produits ont l’origine préférentielle ......<sup>(2)</sup>.
-
-Italienische Fassung
-
-L’esportatore delle merci contemplate nel presente documento (autorizzazione doganale n. ......<sup>(1)</sup>) dichiara che, salvo indicazione contraria, le merci sono di origine preferenziale ......<sup>(2)</sup>.
-
-Lettische Fassung
-
-Eksportētājs produktiem, kuri ietverti šajā dokumentā (muitas pilnvara Nr. ......<sup>(1)</sup>), deklarē, ka, izņemot tur, kur ir citādi skaidri noteikts, šiem produktiem ir priekšrocību izcelsme no ......<sup>(2)</sup>.
-
-Litauische Fassung
-
-Šiame dokumente išvardintų prekių eksportuotojas (muitinės liudijimo Nr. ......<sup>(1)</sup>) deklaruoja, kad, jeigu kitaip nenurodyta, tai yra ......<sup>(2)</sup> preferencinės kilmės prekės.
-
-Ungarische Fassung
-
-A jelen okmányban szereplő áruk exportőre (vámfelhatalmazási szám: ......<sup>(1)</sup>) kijelentem, hogy eltérő egyértelmű jelzés hiányában az áruk kedvezményes ......<sup>(2)</sup> származásúak.
-
-Fassung der ehemaligen jugoslawischen Republik Mazedonien
-
-Извозникот на производите што ги покрива овоj документ (царинскo одобрение бр. ......<sup>(1)</sup>) изjавува дека, освен ако тоа не е jасно поинаку назначено, овие производи се со ......<sup>(2)</sup> преференциjaлно потекло.
-
-Maltesische Fassung
-
-L-esportatur tal-prodotti koperti b’dan id-dokument (awtorizzazzjoni tad-dwana nru. ......<sup>(1)</sup>) jiddikjara li, ħlief fejn indikat b’mod ċar li mhux hekk, dawn il-prodotti huma ta’ oriġini preferenzjali ......<sup>(2)</sup>.
-
-Montenegrinische Fassung
-
-Извозник производа обухваћених овом исправом (царинско овлашћење бр. ......<sup>(1)</sup>) изјављује да су, осим ако је тo другачије изричито наведено, ови производи ......<sup>(2)</sup> преференцијалног пориjекла.
-
-Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlašćenje br ......<sup>(1)</sup>) izjavljuje da su, osim ako je to drugačije izričito navedeno, ovi proizvodi ......<sup>(2)</sup> preferencijalnog porijekla.
-
-Niederländische Fassung
-
-De exporteur van de goederen waarop dit document van toepassing is (douanevergunning nr. ......<sup>(1)</sup>), verklaart dat, behoudens uitdrukkelijke andersluidende vermelding, deze goederen van preferentiële ...... oorsprong zijn<sup>(2)</sup>.
-
-Polnische Fassung
-
-Eksporter produktów objętych tym dokumentem (upoważnienie władz celnych nr ......<sup>(1)</sup>) deklaruje, że z wyjątkiem gdzie jest to wyraźnie określone, produkty te mają ......<sup>(2)</sup> preferencyjne pochodzenie.
-
-Portugiesische Fassung
-
-O abaixo assinado, exportador dos produtos cobertos pelo presente documento (autorização aduaneira n<sup>o</sup> ......<sup>(1)</sup>), declara que, salvo expressamente indicado em contrário, estes produtos são de origem preferencial ......<sup>(2)</sup>.
-
-Rumänische Fassung
-
-Exportatorul produselor ce fac obiectul acestui document (autorizaţia vamală nr. ......<sup>(1)</sup>) declară că, exceptând cazul în care în mod expres este indicat altfel, aceste produse sunt de origine preferenţială ......<sup>(2)</sup>.
-
-Serbische Fassung
-
-Извозник производа обухваћених овом исправом (царинско овлашћење бр. ......<sup>(1)</sup>) изјављује да су, осим ако је тo другачије изричито наведено, ови производи ......<sup>(2)</sup> преференцијалног порекла.
-
-Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlašćenje br ......<sup>(1)</sup>) izjavljuje da su, osim ako je to drugačije izričito navedeno, ovi proizvodi ......<sup>(2)</sup> preferencijalnog porekla.
-
-Slowenische Fassung
-
-Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št ......<sup>(1)</sup>) izjavlja, da, razen če ni drugače jasno navedeno, ima to blago preferencialno ......<sup>(2)</sup> poreklo.
-
-Slowakische Fassung
-
-Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia ......<sup>(1)</sup>) vyhlasuje, že okrem zreteľne označených, majú tieto výrobky preferenčný pôvod v ......<sup>(2)</sup>.
-
-Finnische Fassung
-
-Tässä asiakirjassa mainittujen tuotteiden viejä (tullin lupa n:o ......<sup>(1)</sup>) ilmoittaa, että nämä tuotteet ovat, ellei toisin ole selvästi merkitty, etuuskohteluun oikeutettuja ...... alkuperätuotteita<sup>(2)</sup>.
-
-Schwedische Fassung
-
-Exportören av de varor som omfattas av detta dokument (tullmyndighetens tillstånd nr. ......<sup>(1)</sup>) försäkrar att dessa varor, om inte annat tydligt markerats, har förmånsberättigande ...... ursprung<sup>(2)</sup>.
+Eksportuesi i produkteve të mbuluara nga ky dokument (autorizim doganor Nr. <sup>(1)</sup>) deklaron që përveç rasteve kur tregohet qartësisht ndryshe, këto produkte janë me origjine preferenciale <sup>(2)</sup>.
 
 Arabische Fassung
 
 [Bild]
 
-Hebräische Fassung
-
-[Bild]
-
-Färöische Fassung
-
-Ùtflytarin av vørunum, sum hetta skjal fevnir um (tollvaldsins loyvi nr. ......<sup>(1)</sup>) váttar, at um ikki nakað annað er tilskilað, eru hesar vørur upprunavørur ......<sup>(2)</sup>.
-
-Isländische Fassung
-
-Útflytjandi framleiðsluvara sem skjal þetta tekur til (leyfi tollyfirvalda nr ......<sup>(1)</sup>), lýsir því yfir að vörurnar séu, ef annars er ekki greinilega getið, af ...... fríðindauppruna<sup>(2)</sup>.
-
-Norwegische Fassung
-
-Eksportøren av produktene omfattet av dette dokument (tollmyndighetenes autorisasjons nr ......<sup>(1)</sup>) erklærer at disse produktene, unntatt hvor annet er tydelig angitt, har ...... preferanseopprinnelse<sup>(2)</sup>.
-
-TürkischeFassung
-
-İşbu belge (gümrük onay No: ......<sup>(1)</sup>) kapsamındaki maddelerin ihracatçısı aksi açıkça belirtilmedikçe, bu maddelerin ...... tercihli menşeli<sup>(2)</sup> maddeler olduğunu beyan eder.
-
-<sup>(3)</sup>
-
-(Ort und Datum)
-
-<sup>(4)</sup>
-
-(Unterschrift des Ausführers und Name des Unterzeichners der Erklärung in Druckschrift)
-
-| <sup>(1)</sup> Wird die Ursprungserklärung durch einen ermächtigten Ausführer ausgefertigt, so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen. Wird die Ursprungserklärung nicht durch einen ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen oder der Raum kann leer gelassen werden. |
-|---|
-| <sup>(2)</sup> Der Ursprung der Waren ist anzugeben. Betrifft die Ursprungserklärung ganz oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung «CM» an. |
-| <sup>(3)</sup> Diese Angaben können entfallen, wenn sie in dem Papier selbst enthalten sind. |
-| <sup>(4)</sup> In Fällen, in denen der Ausführer nicht unterzeichnen muss, entfällt auch der Name des Unterzeichners. |
-
-Anhang IVb
-
-# Wortlaut der Ursprungserklärung EUR‑MED
-
-Die Ursprungserklärung EUR‑MED, deren Wortlaut nachstehend wiedergegeben ist, ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
-
-Albanische Fassung
-
-Eksportuesi i produkteve të mbuluara nga ky dokument (autorizim doganor Nr. ......<sup>(1)</sup>) deklaron që përveç rasteve kur tregohet qartësisht ndryshe, këto produkte janë me origjine preferenciale ......<sup>(2)</sup>.
-
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
-
 Bosnische Fassung
 
-Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlaštenje br ......<sup>(1)</sup>) izjavljuje da su, osim ako je to drugačije drukčije izričito navedeno, ovi proizvodi ......<sup>(2)</sup> preferencijalnog porijekla.
-
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
+Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlaštenje br <sup>(1)</sup>) izjavljuje da su, osim ako je to drugačije izričito navedeno, ovi proizvodi <sup>(2)</sup>.preferencijalnog porijekla.
 
 Bulgarische Fassung
 
-Износителят на продуктите, обхванати от този документ (митническо разрешение № ......<sup>(1)</sup>) декларира, че освен където ясно е отбелязано друго, тези продукти са с ...... преференциален произход<sup>(2)</sup>.
-
-- – cumulation applied with ........ (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
-
-Spanische Fassung
-
-El exportador de los productos incluidos en el presente documento (autorización aduanera n<sup>o</sup> ......<sup>(1)</sup>) declara que, salvo indicación en sentido contrario, estos productos gozan de un origen preferencial ......<sup>(2)</sup>.
-
-- – cumulation applied with ........ (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
+Износителят на продуктите, обхванати от този документ (митническо разрешение № <sup>(1)</sup>) декларира, че освен където ясно е отбелязано друго, тези продукти са с преференциален произход<sup>(2)</sup>.
 
 Kroatische Fassung
 
-Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlaštenje br. ......<sup>(1)</sup>) izjavljuje da su, osim ako je to drugačije izričito navedeno, ovi proizvodi ......<sup>(2)</sup> preferencijalnog podrijetla.
-
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
+Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlaštenje br<sup>(1)</sup>) izjavljuje da su, osim ako je drukčije izričito navedeno, ovi proizvodi <sup>(2)</sup>.preferencijalnog podrijetla.
 
 Tschechische Fassung
 
-Vývozce výrobků uvedených v tomto dokumentu (číslo povolení ......<sup>(1)</sup>) prohlašuje, že kromě zřetelně označených mají tyto výrobky preferenční původ v ......<sup>(2)</sup>.
-
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
+Vývozce výrobků uvedených v tomto dokumentu (číslo povolení <sup>(1)</sup>) prohlašuje, že kromě zřetelně označených mají tyto výrobky preferenční původ v <sup>(2)</sup>.
 
 Dänische Fassung
 
-Eksportøren af varer, der er omfattet af nærværende dokument, (toldmyndighedernes tilladelse nr. ......<sup>(1)</sup>), erklærer, at varerne, medmindre andet tydeligt er angivet, har præferenceoprindelse i ......<sup>(2)</sup>.
-
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
-
-Deutsche Fassung
-
-Der Ausführer (Ermächtigter Ausführer; Bewilligungs-Nr. ......<sup>(1)</sup>) der Waren, auf die sich dieses Handelspapier bezieht, erklärt, dass diese Waren, soweit nicht anders angegeben, präferenzbegünstigte ......<sup>(2)</sup> Ursprungswaren sind.
-
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
-
-Estnische Fassung
-
-Käesoleva dokumendiga hõlmatud toodete eksportija (tolliameti kinnitus nr. ......<sup>(1)</sup>) deklareerib, et need tooted on ......<sup>(2)</sup> sooduspäritoluga, välja arvatud juhul kui on selgelt näidatud teisiti.
-
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
-
-Griechische Fassung
-
-Ο εξαγωγέας των προϊόντων που καλύπτονται από το παρόν έγγραφο (άδεια τελωνείου υπ΄αριθ. ......<sup>(1)</sup>) δηλώνει ότι, εκτός εάν δηλώνεται σαφώς άλλως, τα προϊόντα αυτά είναι προτιμησιακής καταγωγής ......<sup>(2)</sup>.
-
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
-
-Englische Fassung
-
-The exporter of the products covered by this document (customs authorization No ......<sup>(1)</sup>) declares that, except where otherwise clearly indicated, these products are of ......<sup>(2)</sup> preferential origin.
-
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
-
-Französische Fassung
-
-L’exportateur des produits couverts par le présent document (autorisation douanière n<sup>o</sup> ......<sup>(1)</sup>) déclare que, sauf indication claire du contraire, ces produits ont l’origine préférentielle ......<sup>(2)</sup>.
-
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
-
-Italienische Fassung
-
-L’esportatore delle merci contemplate nel presente documento (autorizzazione doganale n. ......<sup>(1)</sup>) dichiara che, salvo indicazione contraria, le merci sono di origine preferenziale ......<sup>(2)</sup>.
-
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
-
-Lettische Fassung
-
-Eksportētājs produktiem, kuri ietverti šajā dokumentā (muitas pilnvara Nr. ......<sup>(1)</sup>), deklarē, ka, izņemot tur, kur ir citādi skaidri noteikts, šiem produktiem ir priekšrocību izcelsme no ......<sup>(2)</sup>.
-
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
-
-Litauische Fassung
-
-Šiame dokumente išvardintų prekių eksportuotojas (muitinės liudijimo Nr. ......<sup>(1)</sup>) deklaruoja, kad, jeigu kitaip nenurodyta, tai yra ......<sup>(2)</sup> preferencinės kilmės prekės.
-
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
-
-Ungarische Fassung
-
-A jelen okmányban szereplő áruk exportőre (vámfelhatalmazási szám: ......<sup>(1)</sup>) kijelentem, hogy eltérő egyértelmű jelzés hiányában az áruk kedvezményes ......<sup>(2)</sup> származásúak.
-
-- – cumulation applied with ... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
-
-Fassung der ehemaligen jugoslawischen Republik Mazedonien
-
-Извозникот на производите што ги покрива овоj документ (царинскo одобрение бр. ......<sup>(1)</sup>) изjавува дека, освен ако тоа не е jасно поинаку назначено, овие производи се со ......<sup>(2)</sup> преференциjaлно потекло.
-
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
-
-Maltesische Fassung
-
-L-esportatur tal-prodotti koperti b’dan id-dokument (awtorizzazzjoni tad-dwana nru. ......<sup>(1)</sup>) jiddikjara li, ħlief fejn indikat b’mod ċar li mhux hekk, dawn il-prodotti huma ta’ oriġini preferenzjali ......<sup>(2)</sup>.
-
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
-
-Montenegrinische Fassung
-
-Извозник производа обухваћених овом исправом (царинско овлашћење бр. ......<sup>(1)</sup>) изјављује да су, осим ако је тo другачије изричито наведено, ови производи ......<sup>(2)</sup> преференцијалног пориjекла.
-
-Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlašćenje br ......<sup>(1)</sup>) izjavljuje da su, osim ako je to drugačije izričito navedeno, ovi proizvodi ......<sup>(2)</sup> preferencijalnog porijekla.
-
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
+Eksportøren af varer, der er omfattet af nærværende dokument, (toldmyndighedernes tilladelse nr. <sup>(1)</sup>) erklærer, at varerne, medmindre andet tydeligt er angivet, har præferenceoprindelse i <sup>(2)</sup>.
 
 Niederländische Fassung
 
-De exporteur van de goederen waarop dit document van toepassing is (douanevergunning nr. ......<sup>(1)</sup>), verklaart dat, behoudens uitdrukkelijke andersluidende vermelding, deze goederen van preferentiële ...... oorsprong zijn<sup>(2)</sup>.
+De exporteur van de goederen waarop dit document van toepassing is (douanevergunning nr. <sup>(1)</sup>), verklaart dat, behoudens uitdrukkelijke andersluidende vermelding, deze goederen van preferentiële oorsprong zijn<sup>(2)</sup>.
 
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
+Englische Fassung
 
-Polnische Fassung
+The exporter of the products covered by this document (customs authorisation No <sup>(1)</sup>) declares that, except where otherwise clearly indicated, these products are of <sup>(2)</sup> preferential origin.
 
-Eksporter produktów objętych tym dokumentem (upoważnienie władz celnych nr ......<sup>(1)</sup>) deklaruje, że z wyjątkiem gdzie jest to wyraźnie określone, produkty te mają ......<sup>(2)</sup> preferencyjne pochodzenie.
+Estnische Fassung
 
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
+Käesoleva dokumendiga hõlmatud toodete eksportija (tolli luba nr. <sup>(1)</sup>) deklareerib, et need tooted on <sup>(2)</sup> sooduspäritoluga, välja arvatud juhul kui on selgelt näidatud teisiti.
 
-Portugiesische Fassung
+Färöische Fassung
 
-O abaixo assinado, exportador dos produtos cobertos pelo presente documento (autorização aduaneira n°. ......<sup>(1)</sup>), declara que, salvo expressamente indicado em contrário, estes produtos são de origem preferencial ......<sup>(2)</sup>.
-
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
-
-Rumänische Fassung
-
-Exportatorul produselor ce fac obiectul acestui document (autorizaţia vamală nr. ......<sup>(1)</sup>) declară că, exceptând cazul în care în mod expres este indicat altfel, aceste produse sunt de origine preferenţială ......<sup>(2)</sup>.
-
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
-
-Serbische Fassung
-
-Извозник производа обухваћених овом исправом (царинско овлашћење бр. ......<sup>(1)</sup>) изјављује да су, осим ако је тo другачије изричито наведено, ови производи ......<sup>(2)</sup> преференцијалног порекла.
-
-Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlašćenje br ......<sup>(1)</sup>) izjavljuje da su, osim ako je to drugačije izričito navedeno, ovi proizvodi ......<sup>(2)</sup> preferencijalnog porekla.
-
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
-
-Slowenische Fassung
-
-Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št ......<sup>(1)</sup>) izjavlja, da, razen če ni drugače jasno navedeno, ima to blago preferencialno ......<sup>(2)</sup> poreklo.
-
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
-
-Slowakische Fassung
-
-Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia ......<sup>(1)</sup>) vyhlasuje, že okrem zreteľne označených, majú tieto výrobky preferenčný pôvod v ......<sup>(2)</sup>.
-
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
+Ùtflytarin av vørunum, sum hetta skjal fevnir um (tollvaldsins loyvi nr. <sup>(1)</sup>) váttar, at um ikki nakað annað er tilskilað, eru hesar vørur upprunavørur <sup>(2)</sup>.
 
 Finnische Fassung
 
-Tässä asiakirjassa mainittujen tuotteiden viejä (tullin lupa n:o ......<sup>(1)</sup>) ilmoittaa, että nämä tuotteet ovat, ellei toisin ole selvästi merkitty, etuuskohteluun oikeutettuja ...... alkuperätuotteita<sup>(2)</sup>.
+Tässä asiakirjassa mainittujen tuotteiden viejä (tullin lupa n:o <sup>(1)</sup>) ilmoittaa, että nämä tuotteet ovat, ellei toisin ole selvästi merkitty, etuuskohteluun oikeutettuja alkuperätuotteita<sup>(2)</sup>.
 
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
+Französische Fassung
 
-Schwedische Fassung
+L’exportateur des produits couverts par le présent document (autorisation douanière n<sup>o</sup> <sup>(1)</sup>) déclare que, sauf indication claire du contraire, ces produits ont l’origine préférentielle <sup>(2)</sup>.
 
-Exportören av de varor som omfattas av detta dokument (tullmyndighetens tillstånd nr. ......<sup>(1)</sup>) försäkrar att dessa varor, om inte annat tydligt markerats, har förmånsberättigande ... ursprung<sup>(2)</sup>.
+Deutsche Fassung
 
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
+Der Ausführer (Bewilligungs-Nr. <sup>(1)</sup>) der Waren, auf die sich dieses Handelspapier bezieht, erklärt, dass diese Waren, soweit nicht anders angegeben, präferenzbegünstigte <sup>(2)</sup> Ursprungswaren sind.
 
-Arabische Fassung
+Georgische Fassung
 
 [Bild]
 
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
+Griechische Fassung
+
+Ο εξαγωγέας των προϊόντων που καλύπτονται από το παρόν έγγραφο (άδεια τελωνείου υπ’ αριθ. <sup>(1)</sup>) δηλώνει ότι, εκτός εάν δηλώνεται σαφώς άλλως, τα προϊόντα αυτά είναι προτιμησιακής καταγωγής <sup>(2)</sup>.
 
 Hebräische Fassung
 
 [Bild]
 
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
+Ungarische Fassung
 
-Färöische Fassung
-
-Ùtflytarin av vørunum, sum hetta skjal fevnir um (tollvaldsins loyvi nr. ......<sup>(1)</sup>) váttar, at um ikki nakað annað er tilskilað, eru hesar vørur upprunavørur ......<sup>(2)</sup>.
-
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
+A jelen okmányban szereplő áruk exportőre (vámfelhatalmazási szám: <sup>(1)</sup>) kijelentem, hogy eltérő egyértelmű jelzés hiányában az áruk kedvezményes <sup>(2)</sup> származásúak.
 
 Isländische Fassung
 
-Útflytjandi framleiðsluvara sem skjal þetta tekur til (leyfi tollyfirvalda nr ......<sup>(1)</sup>), lýsir því yfir að vörurnar séu, ef annars er ekki greinilega getið, af ...... fríðindauppruna<sup>(2)</sup>.
+Útflytjandi framleiðsluvara sem skjal þetta tekur til (leyfi tollyfirvalda nr <sup>(1)</sup>), lýsir því yfir að vörurnar séu, ef annars er ekki greinilega getið, af fríðindauppruna<sup>(2)</sup>.
 
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
+Italienische Fassung
+
+L’esportatore delle merci contemplate nel presente documento (autorizzazione doganale n. <sup>(1)</sup>) dichiara che, salvo indicazione contraria, le merci sono di origine preferenziale <sup>(2)</sup>.
+
+Lettische Fassung
+
+Eksportētājs produktiem, kuri ietverti šajā dokumentā (muitas pilnvara Nr. <sup>(1)</sup>), deklarē, ka, izņemot tur, kur ir citādi skaidri noteikts, šiem produktiem ir priekšrocību izcelsme no <sup>(2)</sup>.
+
+Litauische Fassung
+
+Šiame dokumente nurodytų produktų eksportuotojas (muitinės leidimo Nr. <sup>(1)</sup>) deklaruoja, kad, jeigu aiškiai nenurodyta kitaip, šie produktai turi <sup>(2)</sup> lengvatinės kilmės statusą.
+
+Maltesische Fassung
+
+L-esportatur tal-prodotti koperti b’dan id-dokument (awtorizzazzjoni tad-dwana nru. <sup>(1)</sup>) jiddikjara li, ħlief fejn indikat b’mod ċar li mhux hekk, dawn il-prodotti huma ta’ oriġini preferenzjali <sup>(2)</sup>.
+
+Montenegrinische Fassung
+
+Извозник производа обухваћених овом исправом (царинско овлашћење бр. <sup>(1)</sup>) изјављује да су, осим ако је тo другачије изричито наведено, ови производи <sup>(2)</sup> преференцијалног поријекла.
+
+Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlašćenje br <sup>(1)</sup>) izjavljuje da su, osim ako je to drugačije izričito navedeno, ovi proizvodi <sup>(2)</sup> preferencijalnog porijekla.
 
 Norwegische Fassung
 
-Eksportøren av produktene omfattet av dette dokument (tollmyndighetenes autorisasjons nr ......<sup>(1)</sup>) erklærer at disse produktene, unntatt hvor annet er tydelig angitt, har ...... preferanseopprinnelse<sup>(2)</sup>.
+Eksportøren av produktene omfattet av dette dokument (tollmyndighetenes autorisasjons nr <sup>(1)</sup>) erklærer at disse produktene, unntatt hvor annet er tydelig angitt, har preferanseopprinnelse<sup>(2)</sup>.
 
-- – cumulation applied with ...... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
+Polnische Fassung
 
-TürkischeFassung
+Eksporter produktów objętych tym dokumentem (upoważnienie władz celnych nr <sup>(1)</sup>) deklaruje, że z wyjątkiem gdzie jest to wyraźnie określone, produkty te mają <sup>(2)</sup> preferencyjne pochodzenie.
 
-İşbu belge (gümrük onay No: ......<sup>(1)</sup>) kapsamındaki maddelerin ihracatçısı aksi açıkça belirtilmedikçe, bu maddelerin ...... tercihli menşeli<sup>(2)</sup> maddeler olduğunu beyan eder.
+Portugiesische Fassung
 
-- – cumulation applied with ... (Name des Landes/der Länder)
-- – no cumulation applied<sup>(3)</sup>
+O exportador dos produtos cobertos pelo presente documento (autorização aduaneira n<sup>o</sup><sup>(1)</sup>), declara que, salvo expressamente indicado em contrário, estes produtos são de origem preferencial <sup>(2)</sup>.
 
-<sup>(4)</sup>
+Rumänische Fassung
 
-(Ort und Datum)
+Exportatorul produselor ce fac obiectul acestui document (autorizația vamală nr. <sup>(1)</sup>) declară că, exceptând cazul în care în mod expres este indicat altfel, aceste produse sunt de origine preferențială <sup>(2)</sup>.
 
-<sup>(5</sup><sup>)</sup>
+Serbische Fassungen
 
-(Unterschrift des Ausführers und Name des Unterzeichners der Erklärung in Druckschrift)
+Извозник производа обухваћених овом исправом (царинско овлашћење бр. <sup>(1)</sup>) изјављује да су, осим ако је тo другачије изричито наведено, ови производи <sup>(2)</sup> преференцијалног порекла.
 
-| <sup>(1)</sup> Wird die Ursprungserklärung durch einen ermächtigten Ausführer ausgefertigt, so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen. Wird die Ursprungserklärung nicht durch einen ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen oder der Raum kann leer gelassen werden. |
-|---|
-| <sup>(2)</sup> Der Ursprung der Waren ist anzugeben. Betrifft die Ursprungserklärung ganz oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung «CM» an. |
-| <sup>(3)</sup> Ausfüllen und Nichtzutreffendes streichen. |
-| <sup>(4)</sup> Diese Angaben können entfallen, wenn sie in dem Papier selbst enthalten sind. |
-| <sup>(5)</sup> In Fällen, in denen der Ausführer nicht unterzeichnen muss, entfällt auch der Name des Unterzeichners. |
+Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlašćenje br <sup>(1)</sup>) izjavljuje da su, osim ako je to drugačije izričito navedeno, ovi proizvodi <sup>(2)</sup> preferencijalnog porekla.
 
-Anhang V
+Slowakische Fassung
 
-# Liste der Vertragsparteien, die keine Bestimmungen über eine teilweise Rückvergütung gemäss Artikel 14 Absatz 7 dieser Anlage anwenden
+Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia <sup>(1)</sup>) vyhlasuje, že okrem zreteľne označených, majú tieto výrobky preferenčný pôvod v <sup>(2)</sup>.
 
-- 1. Die Europäische Union
-- 2. Die EFTA-Staaten
-- 3. Die Republik Türkei
-- 4. Der Staat Israel
-- 5. Die Färöer-Inseln
-- 6. Die Teilnehmer des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union
+Slowenische Fassung
 
-Anlage II
+Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št <sup>(1)</sup>), izjavlja, da, razen če ni drugače jasno navedeno, ima to blago preferencialno <sup>(2)</sup> poreklo.
 
-# Besondere Bestimmungen mit Ausnahmen zu den in Anlage I festgelegten Bestimmungen
+Spanische Fassung
 
-## Inhaltsverzeichnis
+El exportador de los productos incluidos en el presente documento (autorización aduanera n o <sup>(1)</sup>) declara que, salvo indicación en sentido contrario, estos productos gozan de un origen preferencial <sup>(2)</sup>.
 
-Artikel 1
+Schwedische Fassung
 
-Artikel 2
+Exportören av de varor som omfattas av detta dokument (tullmyndighetens tillstånd nr. <sup>(1)</sup>) försäkrar att dessa varor, om inte annat tydligt markerats, har förmånsberättigande ursprung<sup>(2)</sup>.
 
-Anhang I Handel zwischen der Europäischen Union und den Ländern, die am Stabilisierungs- und Assoziierungsprozess der Europäischen Union teilnehmen
+Türkische Fassung
 
-Anhang II Handel zwischen der Europäischen Union und der Demokratischen Volksrepublik Algerien
+Bu belge kapsamındaki ürünlerin ihracatçısı, (gümrük yetki no <sup>(1)</sup>), aksi açıkça belirtilmedikçe, bu ürünlerin <sup>(2)</sup> tercihli menşeli olduğunu beyan eder.
 
-Anhang III Handel zwischen der Europäischen Union und dem Königreich Marokko
+Ukrainische Fassung
 
-Anhang IV Handel zwischen der Europäischen Union und der Tunesischen Republik
+Експортер продукцiї, на яку поширюється цей документ (митний дозвiл № <sup>(1)</sup>), заявляє, що за винятком випадкiв, де цеявно зазначено, цi товари є товарами преференцiйного походження <sup>(2)</sup>.
 
-Anhang V Ceuta und Melilla
+Mazedonische Fassung
 
-Anhang VI Gemeinsame Erklärung betreffend das Fürstentum Andorra
+Извозникот на производите што ги покрива овоj документ (царинскo одобрение бр. <sup>(1)</sup>) изјавува дека, освен ако тоа не е јасно поинаку назначено, овие производи се со <sup>(2)</sup> преференцијално потекло.
 
-Anhang VII Gemeinsame Erklärung betreffend die Republik San Marino
+(Ort und Datum)<sup>(3)</sup>
 
-Anhang VIII Handel zwischen der Republik Türkei und den Ländern, die am Stabilisierungs- und Assoziierungsprozess der Europäischen Union teilnehmen
+(Unterschrift des Ausführers und Name des Unterzeichneten in Druckschrift)<sup>(4)</sup>
 
-Anhang IX Handel zwischen der Republik Türkei und dem Königreich Marokko
-
-Anhang X Handel zwischen der Republik Türkei und der Tunesischen Republik
-
-Anhang XI Handel zwischen den EFTA-Staaten und der Tunesischen Republik
-
-Anhang XII Handel im Rahmen des Freihandelsabkommens unter den Arabischen Mittelmeerländern (Agadir-Abkommen)
-
-Anhang A Lieferantenerklärung für Waren, die in der Europäischen Union, in Algerien, Marokko oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
-
-Anhang B Langzeit-Lieferantenerklärung für Waren, die in der Europäischen Union, in Algerien, Marokko oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
-
-Anhang C Lieferantenerklärung für Waren, die in Algerien, Marokko, Tunesien oder in der Türkei, be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
-
-Anhang D Langzeit-Lieferantenerklärung für Waren, die in Algerien, Marokko, Tunesien oder in der Türkei be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
-
-Anhang E Lieferantenerklärung für Waren, die in einem EFTA-Staat oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
-
-Anhang F Langzeit-Lieferantenerklärung für Waren, die in einem EFTA-Staat oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
-
-###### Art. 1
-
-Die Vertragsparteien können in ihrem bilateralen Handel besondere Bestimmungen anwenden, die von den in Anlage I des Übereinkommens festgelegten Bestimmungen abweichen.
-
-Diese besonderen Bestimmungen sind in den Anhängen dieser Anlage festgelegt.
-
-###### Art. 2
-
-Waren mit Ursprung in Ceuta und Melilla, Andorra und San Marino gelten als Ursprungserzeugnisse im diagonalen Handel gemäss Artikel 3 der Anlage I, sofern im Ursprungsland eine Warenverkehrsbescheinigung EUR‑MED oder eine Ursprungserklärung EUR‑MED ausgestellt worden ist.
-
-Anhang I
-
-# Handel zwischen der Europäischen Union und den Teilnehmern des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union
-
-###### Art. 1
-
-Die nachstehend aufgeführten Erzeugnisse sind von der Kumulierung gemäss Artikel 3 der Anlage I ausgeschlossen, wenn:
-
-- a)
-  das Land der Endbestimmung die Europäische Union ist und:
-  - i) die Vormaterialien, die bei der Herstellung dieser Erzeugnisse verwendet werden, Ursprungserzeugnisse eines der Teilnehmer des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union sind, oder
-  - ii) diese Erzeugnisse ihren Ursprung aufgrund von Be- oder Verarbeitungen in einem der Teilnehmer des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union erworben haben; oder
-- b)
-  das Land der Endbestimmung einer der Teilnehmer des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union ist und:
-  - i) die bei der Herstellung dieser Erzeugnisse verwendeten Vormaterialien Ursprungserzeugnisse der Europäischen Union sind, oder
-  - ii) diese Erzeugnisse ihre Ursprungseigenschaft aufgrund von Be- oder Verarbeitungen in der Europäischen Union erworben haben.
-
-| KN-Code | Beschreibung |
-|---|---|
-| 1704 90 99 | Andere Zuckerwaren ohne Kakaogehalt |
-| 1806 10 30 1806 10 90 | Schokolade und andere kakaohaltige Lebensmittelzubereitungen – Kakaopulver mit Zusatz von Zucker oder anderen Süssmitteln:– – mit einem Gehalt an Saccharose (einschliesslich Invertzucker alss Saccharose berechnet) oder Isoglucose (als Saccharose berechnet) von 65 GHT oder mehr, jedoch weniger als 80 GHT– – mit einem Gehalt an Saccharose (einschliesslich Invertzucker als Saccharose berechnet) oder Isoglucose (als Saccharose berechnet) von 80 GHT oder mehr |
-| 1806 20 95 | – andere kakaohaltige Lebensmittelzubereitungen in Blöcken, Stangen oder Riegeln mit einem Gewicht von mehr als 2 kg oder flüssig, pastenförmig, als Pulver, Granulat oder in ähnlicher Form, in Behältnissen oder unmittelbaren Umschliessungen mit einem Inhalt von mehr als 2 kg:– – andere– – – andere |
-| 1901 90 99 | Malzextrakt; Lebensmittelzubereitungen aus Mehl, Grütze, Griess, Stärke oder Malzextrakt, ohne Gehalt an Kakao oder mit einem Gehalt an Kakao, berechnet als vollständig entfetteter Kakao, von weniger als 40 GHT, anderweitig weder genannt noch inbegriffen; Lebensmittelzubereitungen aus Waren der Positionen 0401 bis 0404, ohne Gehalt an Kakao oder mit einem Gehalt an Kakao, berechnet als vollständig entfetteter Kakao, von weniger als 5 GHT, anderweit weder genannt noch inbegriffen:– andere– – andere (als Malzextrakt):– – – andere |
-| 2101 12 98 | Andere Zubereitungen auf der Grundlage von Kaffee |
-| 2101 20 98 | Andere Zubereitungen auf der Grundlage von Tee oder Mate |
-| 2106 90 59 | Lebensmittelzubereitungen, anderweitig weder genannt noch inbegriffen – andere– – andere |
-| 2106 90 98 | Lebensmittelzubereitungen, anderweitig weder genannt noch inbegriffen:– andere (als Eiweisskonzentrate und texturierte Eiweissstoffe):– – andere– – – andere |
-| 3302 10 29 | Mischungen von Riechstoffen und Mischungen (einschliesslich alkoholische Lösungen) auf der Grundlage eines oder mehrerer dieser Stoffe, von der als Rohstoffe für die Industrie verwendeten Art; andere Zubereitungen auf der Grundlage von Riechstoffen von der zum Herstellen von Getränken verwendeten Art:– von der in der Lebensmittel- oder Getränkeindustrie verwendeten Art:– – von der in der Getränkeindustrie verwendeten Art:– – – Zubereitungen, die alle charakteristischen Aromastoffe eines Getränks enthalten: – – – – mit einem vorhandenen Alkoholgehalt von mehr als 0,5 % vol – – – – andere: – – – – – kein Milchfett und keine Saccharose, Isoglucose, Glucose oder Stärke enthaltend, oder weniger als 1,5 GHT Milchfett, 5 GHT Saccharose oder Isoglucose, 5 GHT Glucose oder Stärke enthaltend – – – – – andere |
-
-Anhang II
-
-# Handel zwischen der Europäischen Union und der Demokratischen Volksrepublik Algerien
-
-###### Art. 1
-
-Erzeugnisse, die die Ursprungseigenschaft durch Anwendung der Vorschriften dieses Anhangs erworben haben, sind von der Kumulierung gemäss Artikel 3 der Anlage I ausgenommen.
-
-###### Art. 2 Kumulierung in der Europäischen Union
-
-Für die Zwecke der Durchführung des Artikels 2 Absatz 1 Buchstabe b der Anlage I gilt die in Algerien, Marokko oder Tunesien vorgenommene Be- oder Verarbeitung als in der Europäischen Union vorgenommen, sofern die gewonnenen oder hergestellten Erzeugnisse anschliessend in der Europäischen Union be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach dieser Bestimmung in zwei oder mehr der betreffenden Länder gewonnen oder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse der Europäischen Union, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
-
-###### Art. 3 Kumulierung in Algerien
-
-Für die Zwecke der Durchführung des Artikels 2 Absatz 1 Buchstabe b der Anlage I gilt die in der Europäischen Union, Marokko oder Tunesien vorgenommene Be- oder Verarbeitung als in Algerien vorgenommen, sofern die gewonnenen oder hergestellten Erzeugnisse anschliessend in Algerien be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach dieser Bestimmung in zwei oder mehr der betreffenden Länder gewonnen oder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse Algeriens, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
-
-###### Art. 4 Nachweis der Ursprungseigenschaft
-
-<sup>1.</sup> Unbeschadet des Artikels 16 Absätze 4 und 5 der Anlage I wird eine Warenverkehrsbescheinigung EUR.1 von den Zollbehörden eines Mitgliedstaats der Europäischen Union oder Algeriens ausgestellt, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse der Europäischen Union oder Algeriens angesehen werden können und die übrigen Voraussetzungen gemäss Anlage I dieses Übereinkommens erfüllen.
-
-<sup>2.</sup> Unbeschadet des Artikels 21 Absätze 2 und 3 der Anlage I kann eine Ursprungserklärung ausgefertigt werden, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse der Europäischen Union oder Algeriens angesehen werden können und die übrigen Voraussetzungen der Anlage I dieses Übereinkommens erfüllen.
-
-###### Art. 5 Lieferantenerklärungen
-
-<sup>1.</sup> Wird in der Europäischen Union oder Algerien eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung für Ursprungserzeugnisse ausgestellt bzw. ausgefertigt, bei deren Herstellung Waren aus Algerien, Marokko, Tunesien oder der Europäischen Union verwendet worden sind, die in diesen Ländern be- oder verarbeitet wurden, ohne die Präferenzursprungseigenschaft zu erwerben, so wird die für diese Waren nach Massgabe dieses Artikels abgegebene Lieferantenerklärung berücksichtigt.
-
-<sup>2.</sup> Die Lieferantenerklärung nach Absatz 1 dient als Nachweis für die in Algerien, Marokko, Tunesien oder der Europäischen Union an den betreffenden Waren vorgenommene Be- oder Verarbeitung im Hinblick auf die Entscheidung, ob die Erzeugnisse, bei deren Herstellung diese Waren verwendet worden sind, als Ursprungserzeugnisse der Europäischen Union oder Algeriens gelten können und die übrigen Voraussetzungen der Anlage I erfüllen.
-
-<sup>3.</sup> Abgesehen von den Fällen des Absatzes 4 wird vom Lieferanten für jede Warensendung eine gesonderte Lieferantenerklärung in der in Anhang A vorgeschriebenen Form auf einem Blatt Papier ausgefertigt, das der Rechnung, dem Lieferschein oder einem anderen Handelspapier beigefügt wird, in dem die betreffenden Waren so genau bezeichnet sind, dass die Feststellung der Nämlichkeit möglich ist.
-
-<sup>4.</sup> Ein Lieferant, der regelmässig einen Kunden mit Waren beliefert, die in Algerien, Marokko, Tunesien oder der Europäischen Union erwartungsgemäss über einen längeren Zeitraum hinweg in der gleichen Weise be- oder verarbeitet werden sollen, kann eine einmalige Lieferantenerklärung (nachstehend «Langzeit-Lieferantenerklärung» genannt) abgeben, die für alle weiteren Sendungen der betreffenden Waren gilt.
-
-Die Langzeit-Lieferantenerklärung gilt in der Regel bis zu ein Jahr nach dem Datum der Ausfertigung der Erklärung. Die Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, legen fest, unter welchen Voraussetzungen eine längere Geltungsdauer zulässig ist.
-
-Die Langzeit-Lieferantenerklärung wird vom Lieferanten in der in Anhang B vorgeschriebenen Form ausgefertigt; die betreffenden Waren müssen darin so genau bezeichnet sein, dass die Feststellung der Nämlichkeit möglich ist. Sie wird dem betreffenden Kunden vor der ersten Lieferung der Waren, auf die sich die Erklärung bezieht, oder zusammen mit dieser Lieferung zur Verfügung gestellt.
-
-Der Lieferant unterrichtet seinen Kunden unverzüglich, wenn die Langzeit-Lieferantenerklärung für die betreffenden Waren nicht mehr gilt.
-
-<sup>5.</sup> Die Lieferantenerklärungen nach den Absätzen 3 und 4 sind maschinenschriftlich oder gedruckt in einer der Sprachen, in denen das Abkommen abgefasst ist, nach den nationalen Rechtsvorschriften des Landes, in dem die Erklärung ausgefertigt wird, zu erstellen und vom Lieferanten eigenhändig zu unterzeichnen. Die Erklärung kann auch handschriftlich ausgefertigt werden; in diesem Fall ist sie mit Tinte in Druckschrift zu erstellen.
-
-<sup>6.</sup> Der die Erklärung ausfertigende Lieferant hat auf Verlangen der Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Richtigkeit der Angaben in der Erklärung vorzulegen.
-
-###### Art. 6 Belege
-
-Die Lieferantenerklärung zum Nachweis der in der Europäischen Union, in Algerien, Marokko oder Tunesien an den verwendeten Vormaterialien vorgenommenen Be- oder Verarbeitungen, wird, sofern sie in einem dieser Länder ausgefertigt worden ist, einer der in Artikel 16 Absatz 3 und in Artikel 21 Absatz 5 der Anlage I und in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen zum Nachweis dafür gleichgestellt, dass Erzeugnisse, für die eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung vorliegt, tatsächlich als Ursprungserzeugnisse der Europäischen Union oder Algeriens angesehen werden können und sie die übrigen Voraussetzungen gemäss Anlage I erfüllen.
-
-###### Art. 7 Aufbewahrung der Lieferantenerklärungen
-
-Ein Lieferant, der eine Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und der Rechnungen, Lieferscheine und anderen Handelspapiere, denen die Erklärung beigefügt ist, sowie die in Artikel 5 Absatz 6 genannten Unterlagen mindestens drei Jahre lang aufzubewahren.
-
-Ein Lieferant, der eine Langzeit-Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und der Rechnungen, Lieferscheine und anderen Handelspapiere, die sich auf die im Rahmen dieser Erklärung an den betreffenden Kunden gelieferten Waren beziehen, sowie die in Artikel 5 Absatz 6 genannten Unterlagen mindestens drei Jahre lang aufzubewahren. Diese Frist beginnt mit dem Tag, an dem die Geltungsdauer der Langzeit-Lieferantenerklärung endet.
-
-###### Art. 8 Zusammenarbeit der Verwaltungen
-
-Um die ordnungsgemässe Anwendung dieses Anhangs zu gewährleisten, unterstützen die Europäische Union und Algerien einander über ihre Zollverwaltungen bei der Prüfung der Echtheit der Warenverkehrsbescheinigungen EUR.1, der Ursprungserklärungen sowie der Richtigkeit der in diesen Nachweisen gemachten Angaben.
-
-###### Art. 9 Prüfung der Lieferantenerklärungen
-
-<sup>1.</sup> Eine nachträgliche Prüfung der Lieferantenerklärung bzw. der Langzeit-Lieferantenerklärung kann stichprobenweise oder immer dann erfolgen, wenn die Zollbehörden des Landes, in dem die Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt worden ist, begründete Zweifel an der Echtheit des Papiers oder der Richtigkeit der in dem Papier gemachten Angaben haben.
-
-<sup>2.</sup> Für die Zwecke der Durchführung der Bestimmungen des Absatzes 1 senden die Zollbehörden des in Absatz 1 genannten Landes die Lieferantenerklärung oder die Langzeit-Lieferantenerklärung und die Rechnungen, Lieferscheine oder anderen Handelspapiere, die sich auf die im Rahmen einer solchen Erklärung gelieferten Waren beziehen, an die Zollbehörden des Landes zurück, in dem die Erklärung ausgefertigt wurde, gegebenenfalls unter Angabe der sachlichen oder formalen Gründe, die ein Ersuchen um Prüfung rechtfertigen.
-
-Zur Begründung des Ersuchens um nachträgliche Prüfung übermitteln sie alle Unterlagen und teilen alle ihnen bekannten Umstände mit, die auf die Unrichtigkeit der in der Lieferantenerklärung bzw. Langzeit-Lieferantenerklärung gemachten Angaben schliessen lassen.
-
-<sup>3.</sup> Die Prüfung wird von den Zollbehörden des Landes durchgeführt, in dem die Lieferantenerklärung oder die Langzeit-Lieferantenerklärung ausgefertigt wurde. Sie sind befugt, zu diesem Zweck die Vorlage von Beweismitteln zu verlangen und jede Art von Überprüfung der Buchführung des Lieferanten oder sonstige von ihnen für zweckdienlich erachtete Kontrolle durchzuführen.
-
-<sup>4.</sup> Das Ergebnis dieser Prüfung ist den Zollbehörden, die um die Prüfung ersucht haben, so bald wie möglich mitzuteilen. Anhand dieses Ergebnisses muss sich eindeutig feststellen lassen, ob die Angaben in der Lieferantenerklärung oder der Langzeit-Lieferantenerklärung richtig sind; ferner muss es den Zollbehörden möglich sein festzustellen, ob und inwieweit eine solche Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt werden konnte.
-
-###### Art. 10 Sanktionen
-
-Sanktionen werden gegen jede Person angewandt, die ein Schriftstück mit sachlich falschen Angaben anfertigt oder anfertigen lässt, um die Präferenzbehandlung für ein Erzeugnis zu erlangen.
-
-###### Art. 11 Freizonen
-
-<sup>1.</sup> Die Europäische Union und Algerien treffen alle erforderlichen Massnahmen, um sicherzustellen, dass Erzeugnisse mit Ursprungsnachweis, die während ihrer Beförderung zeitweilig in einer Freizone in ihrem Gebiet verbleiben, dort nicht ausgetauscht oder anderen als den üblichen auf die Erhaltung eines guten Zustands gerichteten Behandlungen unterzogen werden.
-
-<sup>2.</sup> Abweichend von Absatz 1 stellen die zuständigen Behörden in Fällen, in denen Ursprungserzeugnisse der Europäischen Union oder Algeriens mit Ursprungsnachweis in eine Freizone eingeführt und dort einer Behandlung oder Bearbeitung unterzogen werden, auf Antrag des Ausführers eine neue Warenverkehrsbescheinigung EUR.1 aus, wenn die Behandlung oder Bearbeitung den Bestimmungen dieses Übereinkommens entspricht.
-
-Anhang III
-
-# Handel zwischen der Europäischen Union und dem Königreich Marokko
-
-###### Art. 1
-
-Erzeugnisse, die die Ursprungseigenschaft durch Anwendung der Vorschriften dieses Anhangs erworben haben, sind von der Kumulierung gemäss Artikel 3 der Anlage I ausgenommen.
-
-###### Art. 2 Kumulierung in der Europäischen Union
-
-Für die Zwecke der Durchführung der Bestimmungen des Artikels 2 Absatz 1 Buchstabe b der Anlage I gilt die in Algerien, Marokko oder Tunesien vorgenommene Be- oder Verarbeitung als in der Europäischen Union vorgenommen, sofern die gewonnenen oder hergestellten Erzeugnisse anschliessend in der Europäischen Union be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach dieser Bestimmung in zwei oder mehr der betreffenden Länder gewonnen oder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse der Europäischen Union, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
-
-###### Art. 3 Kumulierung in Marokko
-
-Für die Zwecke der Durchführung des Artikels 2 Absatz 1 Buchstabe b der Anlage I gilt die in der Europäischen Union, in Algerien oder Tunesien vorgenommene Be- oder Verarbeitung als in Marokko vorgenommen, sofern die gewonnenen oder hergestellten Erzeugnisse anschliessend in Marokko be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach dieser Bestimmung in zwei oder mehr der betreffenden Länder gewonnen oder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse Marokkos, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
-
-###### Art. 4 Nachweis der Ursprungseigenschaft
-
-<sup>1.</sup> Unbeschadet des Artikels 16 Absätze 4 und 5 der Anlage I wird eine Warenverkehrsbescheinigung EUR.1 von den Zollbehörden eines Mitgliedstaats der Europäischen Union oder Marokkos ausgestellt, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse der Europäischen Union oder Marokkos angesehen werden können und die übrigen Voraussetzungen der Anlage I erfüllen.
-
-<sup>2.</sup> Unbeschadet des Artikels 21 Absätze 2 und 3 der Anlage I kann eine Ursprungserklärung ausgefertigt werden, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse der Europäischen Union oder Marokkos angesehen werden können und die übrigen Voraussetzungen gemäss Anlage I erfüllen.
-
-###### Art. 5 Lieferantenerklärungen
-
-<sup>1.</sup> Wird in der Europäischen Union oder Marokko eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung für Ursprungserzeugnisse ausgestellt bzw. ausgefertigt, bei deren Herstellung Waren aus Algerien, Marokko, Tunesien oder der Europäischen Union verwendet worden sind, die in diesen Ländern be- oder verarbeitet wurden, ohne die Präferenzursprungseigenschaft zu erwerben, so wird die für diese Waren nach Massgabe dieses Artikels abgegebene Lieferantenerklärung berücksichtigt.
-
-<sup>2.</sup> Die Lieferantenerklärung nach Absatz 1 dient als Nachweis für die in Algerien, Marokko, Tunesien oder der Europäischen Union an den betreffenden Waren vorgenommene Be- oder Verarbeitung im Hinblick auf die Entscheidung, ob die Erzeugnisse, bei deren Herstellung diese Waren verwendet worden sind, als Ursprungserzeugnisse der Europäischen Union oder Marokko gelten können und die übrigen Voraussetzungen der Anlage I erfüllen.
-
-<sup>3.</sup> Abgesehen von den Fällen des Absatzes 4 wird vom Lieferanten für jede Warensendung eine gesonderte Lieferantenerklärung in der in Anhang A vorgeschriebenen Form auf einem Blatt Papier ausgefertigt, das der Rechnung, dem Lieferschein oder einem anderen Handelspapier beigefügt wird, in dem die betreffenden Waren so genau bezeichnet sind, dass die Feststellung der Nämlichkeit möglich ist.
-
-<sup>4.</sup> Ein Lieferant, der regelmässig einen Kunden mit Waren beliefert, die in Algerien, Marokko, Tunesien oder der Europäischen Union über einen längeren Zeitraum hinweg erwartungsgemäss in der gleichen Weise be- oder verarbeitet werden sollen, kann eine einmalige Lieferantenerklärung (im Folgenden «Langzeit-Lieferantenerklärung» genannt) abgeben, die für alle weiteren Sendungen der betreffenden Waren gilt.
-
-Die Langzeit-Lieferantenerklärung gilt in der Regel bis zu einem Jahr nach dem Datum der Ausfertigung der Erklärung. Die Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, legen fest, unter welchen Voraussetzungen eine längere Geltungsdauer zulässig ist.
-
-Die Langzeit-Lieferantenerklärung wird vom Lieferanten in der in Anhang B vorgeschriebenen Form ausgefertigt; die betreffenden Waren müssen darin so genau bezeichnet sein, dass die Feststellung der Nämlichkeit möglich ist. Sie wird dem betreffenden Kunden vor der ersten Lieferung der Waren, auf die sich die Erklärung bezieht, oder zusammen mit dieser Lieferung zur Verfügung gestellt.
-
-Der Lieferant unterrichtet seinen Kunden unverzüglich, wenn die Langzeit-Lieferantenerklärung für die betreffenden Waren nicht mehr gilt.
-
-<sup>5.</sup> Die Lieferantenerklärungen nach den Absätzen 3 und 4 sind maschinenschriftlich oder gedruckt in einer der Sprachen, in denen das Abkommen abgefasst ist, nach den nationalen Rechtsvorschriften des Landes, in dem die Erklärung ausgefertigt wird, zu erstellen und vom Lieferanten eigenhändig zu unterzeichnen. Die Erklärung kann auch handschriftlich ausgefertigt werden; in diesem Fall ist sie mit Tinte in Druckschrift zu erstellen.
-
-<sup>6.</sup> Der die Erklärung ausfertigende Lieferant hat auf Verlangen der Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Richtigkeit der in der Erklärung gemachten Angaben vorzulegen.
-
-###### Art. 6 Belege
-
-Die Lieferantenerklärungen zum Nachweis der in der Europäischen Union, in Algerien, Marokko oder Tunesien an den verwendeten Vormaterialien vorgenommenen Be- oder Verarbeitungen, wird, sofern sie in einem dieser Länder ausgefertigt worden ist, einer der in Artikel 16 Absatz 3 und in Artikel 21 Absatz 5 von Anlage I und in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen zum Nachweis dafür gleichgestellt, dass Erzeugnisse, für die eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung vorliegt, tatsächlich als Ursprungserzeugnisse der Europäischen Union oder Marokkos angesehen werden können und sie die übrigen Voraussetzungen gemäss Anlage I erfüllen.
-
-###### Art. 7 Aufbewahrung der Lieferantenerklärungen
-
-Ein Lieferant, der eine Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und der Rechnungen, Lieferscheine oder der anderen Handelspapiere, dem die Erklärung beigefügt ist, sowie die in Artikel 5 Absatz 6 genannten Unterlagen mindestens drei Jahre lang aufzubewahren.
-
-Ein Lieferant, der eine Langzeit-Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und der Rechnungen, Lieferscheine und anderen Handelspapiere, die sich auf die im Rahmen dieser Erklärung an den betreffenden Kunden gelieferten Waren beziehen, sowie die in Artikel 5 Absatz 6 genannten Unterlagen mindestens drei Jahre lang aufzubewahren. Diese Frist beginnt mit dem Tag, an dem die Geltungsdauer der Langzeit-Lieferantenerklärung endet.
-
-###### Art. 8 Zusammenarbeit der Verwaltungen
-
-Um die ordnungsgemässe Anwendung dieses Anhangs zu gewährleisten, unterstützen die Europäische Union und Marokko einander über ihre Zollverwaltungen bei der Prüfung der Echtheit der Warenverkehrsbescheinigungen EUR.1, der Ursprungserklärungen sowie der Richtigkeit der in diesen Nachweisen gemachten Angaben.
-
-###### Art. 9 Prüfung der Lieferantenerklärungen
-
-<sup>1.</sup> Eine nachträgliche Prüfung der Lieferantenerklärung bzw. der Langzeit-Lieferantenerklärung kann stichprobenweise oder immer dann erfolgen, wenn die Zollbehörden des Landes, in dem diese Erklärungen bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt worden ist, begründete Zweifel an der Echtheit des Papiers oder der Richtigkeit der in dem Papier gemachten Angaben haben.
-
-<sup>2.</sup> Für die Zwecke der Durchführung der Bestimmungen des Absatzes 1 senden die Zollbehörden des in Absatz 1 genannten Landes die Lieferantenerklärung oder die Langzeit-Lieferantenerklärung und die Rechnungen, die Lieferscheine oder die anderen Handelspapiere, die sich auf die im Rahmen einer solchen Erklärung gelieferten Waren beziehen, an die Zollbehörden des Landes zurück, in dem die Erklärung ausgefertigt wurde, gegebenenfalls unter Angabe der sachlichen oder formalen Gründe, die ein Ersuchen um Prüfung rechtfertigen.
-
-Zur Begründung des Ersuchens um nachträgliche Prüfung übermitteln sie alle Unterlagen und teilen alle ihnen bekannten Umstände mit, die auf die Unrichtigkeit der in der Lieferantenerklärung bzw. Langzeit-Lieferantenerklärung gemachten Angaben schliessen lassen.
-
-<sup>3.</sup> Die Prüfung wird von den Zollbehörden des Landes durchgeführt, in dem die Lieferantenerklärung oder die Langzeit-Lieferantenerklärung ausgefertigt wurde. Sie sind befugt, zu diesem Zweck die Vorlage von Beweismitteln zu verlangen und jede Art von Überprüfung der Buchführung des Lieferanten oder sonstige von ihnen für zweckdienlich erachtete Kontrolle durchzuführen.
-
-<sup>4.</sup> Das Ergebnis dieser Prüfung ist den Zollbehörden, die um die Prüfung ersucht haben, so bald wie möglich mitzuteilen. Anhand dieses Ergebnisses muss sich eindeutig feststellen lassen, ob die in der Lieferantenerklärung oder der Langzeit-Lieferantenerklärung gemachten Angaben richtig sind; ferner muss es den Zollbehörden möglich sein festzustellen, ob und inwieweit eine solche Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt werden konnte.
-
-###### Art. 10 Sanktionen
-
-Sanktionen werden gegen jede Person angewandt, die ein Schriftstück mit sachlich falschen Angaben anfertigt oder anfertigen lässt, um die Präferenzbehandlung für ein Erzeugnis zu erlangen.
-
-###### Art. 11 Freizonen
-
-<sup>1.</sup> Die Europäische Union und Marokko treffen alle erforderlichen Massnahmen, um sicherzustellen, dass Erzeugnisse mit Ursprungsnachweis, die während ihrer Beförderung zeitweilig in einer Freizone in ihrem Gebiet verbleiben, dort nicht ausgetauscht oder anderen als den üblichen auf die Erhaltung eines guten Zustands gerichteten Behandlungen unterzogen werden.
-
-<sup>2.</sup> Abweichend von Absatz 1 stellen die zuständigen Behörden in Fällen, in denen Ursprungserzeugnisse der Europäischen Union oder Marokko mit Ursprungsnachweis in eine Freizone eingeführt und dort einer Behandlung oder Bearbeitung unterzogen werden, auf Antrag des Ausführers eine neue Warenverkehrsbescheinigung EUR.1 aus, wenn die Behandlung oder Bearbeitung den Bestimmungen dieses Übereinkommens entspricht.
+- <sup>(1)</sup> Wird die Ursprungserklärung von einem ermächtigten Ausführer ausgefertigt, so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen. Wird die Ursprungserklärung nicht von einem ermächtigten Ausführer ausgefertigt, so werden die Wörter in Klammern weggelassen bzw. wird der Raum leer gelassen.
+- <sup>(2)</sup> Der Ursprung der Erzeugnisse ist anzugeben. Betrifft die Ursprungserklärung ganz oder teilweise Erzeugnisse mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem Papier, auf dem die Erklärung ausgefertigt wird, deutlich sichtbar die Kurzbezeichnung «CM» an.
+- <sup>(3)</sup> Diese Angaben können entfallen, wenn sie in dem Papier selbst enthalten sind.
+- <sup>(4)</sup> In Fällen, in denen der Ausführer nicht unterzeichnen muss, entfällt auch der Name des Unterzeichners.
 
 Anhang IV
 
-# Handel zwischen der Europäischen Union und der Tunesischen Republik
+# Muster der Warenverkehrsbescheinigung EUR.1 und des Antrags auf Ausstellung einer Warenverkehrsbescheinigung EUR.1
 
-###### Art. 1
+Druckanweisungen
 
-Erzeugnisse, die die Ursprungseigenschaft durch Anwendung der Vorschriften dieses Anhangs erworben haben, sind von der Kumulierung gemäss Artikel 3 der Anlage I ausgenommen.
+1. Jede Bescheinigung hat das Format 210 × 297 mm, wobei die Länge höchstens 5 mm weniger und 8 mm mehr betragen darf. Es ist weisses, holzfreies, geleimtes Schreibpapier mit einem Quadratmetergewicht von mindestens 25 g zu verwenden. Dieses ist mit einem grünen, guillochierten Überdruck zu versehen, auf dem jede mechanisch oder chemisch vorgenommene Verfälschung sichtbar wird.
 
-###### Art. 2 Kumulierung in der Europäischen Union
+2. Die zuständigen Behörden der Vertragsparteien können sich den Druck der Bescheinigungen vorbehalten oder ihn Druckereien überlassen, die sie hierzu ermächtigt haben. In diesem Fall muss in jeder Bescheinigung auf diese Ermächtigung hingewiesen werden. Jede Bescheinigung muss den Namen und die Anschrift oder das Kennzeichen der Druckerei enthalten. Sie trägt ferner zur Kennzeichnung eine Seriennummer, die auch aufgedruckt sein kann.
 
-Für die Zwecke der Durchführung des Artikels 2 Absatz 1 Buchstabe b der Anlage I gilt die in Algerien, Marokko oder Tunesien vorgenommene Be- oder Verarbeitung als in der Europäischen Union vorgenommen, sofern die gewonnenen oder hergestellten Erzeugnisse anschliessend in der Europäischen Union be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach dieser Bestimmung in zwei oder mehr der betreffenden Länder gewonnen oder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse der Europäischen Union, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
+Warenverkehrsbescheinigung
 
-###### Art. 3 Kumulierung in Tunesien
+| **1.** **Ausführer/Exporteur** (Name, vollständige Anschrift, Staat) | **EUR.1 Nr. A 000.000** |  |
+|---|---|---|
+|  | Vor dem Ausfüllen Anmerkungen auf der Rückseite beachten |  |
+|  | **2.** **Bescheinigung für den Präferenzverkehr zwischen** **und** (Angabe der betreffenden Staaten, Staatengruppen oder Gebiete) |  |
+| **3.** **Empfänger** (Name, vollständige Anschrift, Staat) (Ausfüllung freigestellt) |  |  |
+|  | **4.****Staat, Staatengruppe****oder Gebiet,****als dessen bzw.****deren****Ursprungserzeugnisse****die Waren****gelten** | **5.****Bestimmungsstaat,****<br>****‑staatengruppe oder****‑gebiet** |
+| **6.****Angaben über die Beförderung** (Ausfüllung freigestellt) | **7.****Bemerkungen** |  |
+| **8.****Laufende Nummer; Zeichen und Nummern;****Anzahl****und Art der Frachtstücke**<sup>(1)</sup>**;****Warenbezeichnung** | **9.****Rohmasse (kg) oder andere****Masseinheit****(l, m****<sup>3</sup>****usw.)** | **10****.****Rechnungen**(Ausfüllung freigestellt) |
+| <sup>(1)</sup> Bei unverpackten Waren ist die Anzahl der Gegenstände bzw. «lose geschüttet» anzugeben. |  |  |
+| **11.****Sichtvermerk der Zollbehörde** *Die Richtigkeit der Erklärung wird bescheinigt.* Ausfuhrpapier<sup>(2)</sup> Art/Muster Nr. vom Zollbehörde Ausstellender/s Staat/Gebiet Stempel Ort und Datum (Unterschrift) | **12.****Erklärung des Ausführers/Exporteurs** Der Unterzeichner erklärt, dass die vorgenannten Waren die Voraussetzungen erfüllen, um diese Bescheinigung zu erlangen. Ort und Datum (Unterschrift) |  |
+| **13.** **ERSUCHEN UM NACHPRÜFUNG,** **zu übersenden an:** | **14.****ERGEBNIS DER NACHPRÜFUNG** |  |
+|  | Die Nachprüfung hat ergeben, dass diese Bescheinigung<sup>(3)</sup> [F0A8] von der auf ihr angegeben Zollbehörde ausgestellt worden ist und dass die darin enthaltenen Angaben zutreffen. [F0A8] nicht den Erfordernissen für ihre Echtheit und für die Richtigkeit der darin enthaltenen Angaben entspricht (siehe beigefügte Bemerkungen). (Ort und Datum) Stempel (Unterschrift) |  |
+| Es wird um Überprüfung dieser Bescheinigung auf ihre Echtheit und Richtigkeit ersucht. (Ort und Datum) Stempel (Unterschrift) |  |  |
+| <sup>(2)</sup> Nur ausfüllen, wenn nach den Rechtsvorschriften des Ausfuhrstaats oder -gebiets erforderlich.<sup>(3)</sup> Zutreffendes Feld ankreuzen. |  |  |
 
-Für die Zwecke des Artikels 2 Absatz 1 Buchstabe b der Anlage I gilt die in der Europäischen Union, in Algerien oder Marokko vorgenommene Be- oder Verarbeitung als in Tunesien vorgenommen, sofern die gewonnenen oder hergestellten Erzeugnisse anschliessend in Tunesien be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach dieser Bestimmung in zwei oder mehr der betreffenden Länder gewonnen oder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse Tunesiens, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
+Anmerkungen
 
-###### Art. 4 Nachweis der Ursprungseigenschaft
+1. Die Warenverkehrsbescheinigung darf weder Radierungen noch Übermalungen aufweisen. Etwaige Änderungen sind so vorzunehmen, dass die irrtümlichen Eintragungen gestrichen und gegebenenfalls die beabsichtigten Eintragungen hinzugefügt werden. Jede so vorgenommene Änderung muss von demjenigen, der die Bescheinigung ausgefüllt hat, gebilligt und von den Zollbehörden des ausstellenden Staats oder Gebiets bestätigt werden.
 
-<sup>1.</sup> Unbeschadet des Artikels 16 Absätze 4 und 5 der von Anlage I wird eine Warenverkehrsbescheinigung EUR.1 von den Zollbehörden eines Mitgliedstaats der Europäischen Union oder Tunesiens ausgestellt, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse der Europäischen Union oder Tunesiens angesehen werden können und die übrigen Voraussetzungen gemäss Anlage I erfüllen.
+2. Zwischen den in der Warenverkehrsbescheinigung angeführten Warenposten dürfen keine Zwischenräume bestehen, jedem Warenposten muss eine laufende Nummer vorangehen. Unmittelbar unter dem letzten Warenposten ist ein waagrechter Schlussstrich zu ziehen. Leerfelder sind durch Streichungen unbrauchbar zu machen.
 
-<sup>2.</sup> Unbeschadet des Artikels 21 Absätze 2 und 3 der Anlage I kann eine Ursprungserklärung ausgefertigt werden, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse der Europäischen Union oder Tunesiens angesehen werden können und die übrigen Voraussetzungen gemäss Anlage I erfüllen.
+3. Die Waren sind nach dem Handelsbrauch so genau zu bezeichnen, dass die Feststellung der Nämlichkeit möglich ist.
 
-###### Art. 5 Lieferantenerklärungen
+Antrag auf Ausstellung einer Warenverkehrsbescheinigung
 
-<sup>1.</sup> Wird in der Europäischen Union oder Tunesien eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung für Ursprungserzeugnisse ausgestellt bzw. ausgefertigt, bei deren Herstellung Waren aus Algerien, Marokko, Tunesien oder der Europäischen Union verwendet worden sind, die in diesen Ländern be- oder verarbeitet wurden, ohne die Präferenzursprungseigenschaft zu erwerben, so wird die für diese Waren nach Massgabe dieses Artikels abgegebene Lieferantenerklärung berücksichtigt.
+| **1.****Ausführer/Exporteur**(Name, vollständige Anschrift, Staat) | **EUR.1 Nr. A 000.000** |  |
+|---|---|---|
+|  | Vor dem Ausfüllen Anmerkungen auf der Rückseite beachten |  |
+|  | **2.****Antrag auf Ausstellung einer Bescheinigung****für den Präferenzverkehr****zwischen** **und** (Angabe der betreffenden Staaten, Staatengruppen oder Gebiete) |  |
+| **3.****Empfänger**(Name, vollständige Anschrift, Staat) (Ausfüllung freigestellt) |  |  |
+|  | **4.****Staat, Staatengruppe****oder Gebiet,****als dessen bzw.****deren****Ursprungserzeugnisse****die Waren gelten** | **5.****Bestimmungsstaat,****<br>****‑staatengruppe oder****‑gebiet** |
+| **6.****Angaben über die Beförderung**(Ausfüllung freigestellt) | **7.****Bemerkungen** |  |
+| **8.****Laufende Nummer; Zeichen und Nummern;****Anzahl und Art****der Packstücke**<sup>(1)</sup>**, Warenbezeichnung** | **9.****Rohmasse (kg) oder andere****Masseinheit****(l, m****<sup>3</sup>****, usw.)** | **10.****Rechnungen**(Ausfüllung freigestellt) |
+| <sup>(1)</sup> Bei unverpackten Waren ist die Anzahl der Gegenstände bzw. «lose geschüttet» anzugeben. |  |  |
 
-<sup>2.</sup> Die Lieferantenerklärung nach Absatz 1 dient als Nachweis für die in Algerien, Marokko, Tunesien oder der Europäischen Union an den betreffenden Waren vorgenommene Be- oder Verarbeitung im Hinblick auf die Entscheidung, ob die Erzeugnisse, bei deren Herstellung diese Waren verwendet worden sind, als Ursprungserzeugnisse der Europäischen Union oder Tunesiens gelten können und die übrigen Voraussetzungen der Anlage I dieses Übereinkommens erfüllen.
+Erklärung des Ausführers/Exporteurs
 
-<sup>3.</sup> Abgesehen von den Fällen des Absatzes 4 wird vom Lieferanten für jede Warensendung eine gesonderte Lieferantenerklärung in der in Anhang A vorgeschriebenen Form auf einem Blatt Papier ausgefertigt, das der Rechnung, dem Lieferschein oder einem anderen Handelspapier beigefügt wird, in dem die betreffenden Waren so genau bezeichnet sind, dass die Feststellung der Nämlichkeit möglich ist.
+Der Unterzeichner, Ausführer/Exporteur der auf der Vorderseite beschriebenen Waren,
 
-<sup>4.</sup> Ein Lieferant, der regelmässig einen Kunden mit Waren beliefert, die in Algerien, Marokko, Tunesien oder der Europäischen Union erwartungsgemäss über einen längeren Zeitraum hinweg in der gleichen Weise be- oder verarbeitet werden sollen, kann eine einmalige Lieferantenerklärung (im Folgenden «Langzeit-Lieferantenerklärung» genannt) abgeben, die für alle weiteren Sendungen der betreffenden Waren gilt.
+*erklärt,* dass diese Waren die Voraussetzungen erfüllen, um die beigefügte Bescheinigung zu erlangen;
 
-Die Langzeit-Lieferantenerklärung gilt in der Regel bis zu einem Jahr nach dem Datum der Ausfertigung der Erklärung. Die Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, legen fest, unter welchen Voraussetzungen eine längere Geltungsdauer zulässig ist.
+*beschreibt* den Sachverhalt, aufgrund dessen diese Waren die vorgenannten Voraussetzungen erfüllen, wie folgt:
 
-Die Langzeit-Lieferantenerklärung wird vom Lieferanten in der in Anhang B vorgeschriebenen Form ausgefertigt; die betreffenden Waren müssen darin so genau bezeichnet sein, dass die Feststellung der Nämlichkeit möglich ist. Sie wird dem betreffenden Kunden vor der ersten Lieferung der Waren, auf die sich die Erklärung bezieht, oder zusammen mit dieser Lieferung zur Verfügung gestellt.
+*legt* die folgenden Nachweise vor <sup>(1)</sup>:
 
-Der Lieferant unterrichtet seinen Kunden unverzüglich, wenn die Langzeit-Lieferantenerklärung für die betreffenden Waren nicht mehr gilt.
+*verpflichtet sich,* auf Verlangen der zuständigen Behörden alle zusätzlichen Nachweise zu erbringen, die für die Ausstellung der beigefügten Bescheinigung erforderlich sind, und gegebenenfalls jede Kontrolle seiner Buchführung und der Herstellungsbedingungen für die oben bezeichneten Waren durch die genannten Behörden zu dulden;
 
-<sup>5.</sup> Die Lieferantenerklärungen nach den Absätzen 3 und 4 sind maschinenschriftlich oder gedruckt in einer der Sprachen, in denen das Abkommen abgefasst ist, nach den nationalen Rechtsvorschriften des Landes, in dem die Erklärung ausgefertigt wird, zu erstellen und vom Lieferanten eigenhändig zu unterzeichnen. Die Erklärung kann auch handschriftlich ausgefertigt werden; in diesem Fall ist sie mit Tinte in Druckschrift zu erstellen.
+*beantragt* die Ausstellung der beigefügten Bescheinigung für diese Waren.
 
-<sup>6.</sup> Der die Erklärung ausfertigende Lieferant hat auf Verlangen der Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Richtigkeit der in der Erklärung gemachten Angaben vorzulegen.
+(Ort und Datum)
 
-###### Art. 6 Belege
+(Unterschrift)
 
-Die Lieferantenerklärungen zum Nachweis der in der Europäischen Union, in Algerien, Marokko oder Tunesien an den verwendeten Vormaterialien vorgenommenen Be- oder Verarbeitungen, wird, sofern sie in einem dieser Länder ausgefertigt worden ist, einer der in Artikel 16 Absatz 3 und in Artikel 21 Absatz 5 der Anlage I und in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen zum Nachweis dafür gleichgestellt, dass Erzeugnisse, für die eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung vorliegt, tatsächlich als Ursprungserzeugnisse der Europäischen Union oder Tunesiens angesehen werden können und sie die übrigen Voraussetzungen gemäss Anlage I erfüllen.
-
-###### Art. 7 Prüfung der Lieferantenerklärungen
-
-Ein Lieferant, der eine Lieferantenerklärung ausfertigt, hat Abschriften dieser Erklärung und der Rechnungen, Lieferscheine oder anderen Handelspapiere, denen diese Erklärung beiliegt, sowie die in Artikel 5 Absatz 6 genannten Unterlagen mindestens drei Jahre lang aufzubewahren.
-
-Ein Lieferant, der eine Langzeit-Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und der Rechnungen, Lieferscheine und anderen Handelspapiere, die sich auf die im Rahmen einer solchen Erklärung an einen betreffenden Kunden gelieferten Waren beziehen, sowie die in Artikel 5 Absatz 6 genannten Unterlagen mindestens drei Jahre lang aufzubewahren. Diese Frist beginnt mit dem Tag, an dem die Geltungsdauer der Langzeit-Lieferantenerklärung endet.
-
-###### Art. 8 Zusammenarbeit der Verwaltungen
-
-Um die ordnungsgemässe Anwendung dieses Anhangs zu gewährleisten, unterstützen die Europäische Union und Tunesien einander über ihre Zollverwaltungen bei der Prüfung der Echtheit der Warenverkehrsbescheinigungen EUR.1, der Ursprungserklärungen und der Lieferantenerklärungen sowie der Richtigkeit der in diesen Nachweisen gemachten Angaben.
-
-###### Art. 9 Prüfung der Lieferantenerklärung
-
-<sup>1.</sup> Eine nachträgliche Prüfung der Lieferantenerklärung bzw. der Langzeit-Lieferantenerklärung kann stichprobenweise oder immer dann erfolgen, wenn die Zollbehörden des Landes, in dem die Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt worden ist, begründete Zweifel an der Echtheit des Papiers oder der Richtigkeit der in dem Papier gemachten Angaben haben.
-
-<sup>2.</sup> Für die Zwecke der Durchführung der Bestimmungen des Absatzes 1 senden die Zollbehörden des in Absatz 1 genannten Landes die Lieferantenerklärung bzw. die Langzeit-Lieferantenerklärung und die Rechnungen, Lieferscheine oder anderen Handelspapiere, die sich auf die im Rahmen einer solchen Erklärung gelieferten Waren beziehen, an die Zollbehörden des Landes zurück, in dem die Erklärung ausgefertigt wurde, gegebenenfalls unter Angabe der sachlichen oder formalen Gründe, die ein Ersuchen um Prüfung rechtfertigen.
-
-Zur Begründung des Ersuchens um nachträgliche Prüfung übermitteln sie alle Unterlagen und teilen alle ihnen bekannten Umstände mit, die auf die Unrichtigkeit der in der Lieferantenerklärung bzw. Langzeit-Lieferantenerklärung gemachten Angaben schliessen lassen.
-
-<sup>3.</sup> Die Prüfung wird von den Zollbehörden des Landes durchgeführt, in dem die Lieferantenerklärung bzw. die Langzeit-Lieferantenerklärung ausgefertigt wurde. Sie sind befugt, zu diesem Zweck die Vorlage von Beweismitteln zu verlangen und jede Art von Überprüfung der Buchführung des Lieferanten oder sonstige von ihnen für zweckdienlich erachtete Kontrolle durchzuführen.
-
-<sup>4.</sup> Das Ergebnis dieser Prüfung ist den Zollbehörden, die um die Prüfung ersucht haben, so bald wie möglich mitzuteilen. Anhand dieses Ergebnisses muss sich eindeutig feststellen lassen, ob die in der Lieferantenerklärung bzw. der Langzeit-Lieferantenerklärung gemachten Angaben richtig sind; ferner muss es den Zollbehörden möglich sein festzustellen, ob und inwieweit eine solche Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt werden konnte.
-
-###### Art. 10 Sanktionen
-
-Sanktionen werden gegen denjenigen angewandt, der ein Schriftstück mit sachlich falschen Angaben anfertigt oder anfertigen lässt, um die Präferenzbehandlung für ein Erzeugnis zu erlangen.
-
-###### Art. 11 Freizonen
-
-<sup>1.</sup> Die Europäische Union und Tunesien treffen alle erforderlichen Massnahmen, um sicherzustellen, dass Erzeugnisse mit Ursprungsnachweis, die während ihrer Beförderung zeitweilig in einer Freizone in ihrem Gebiet verbleiben, dort nicht ausgetauscht oder anderen als den üblichen auf die Erhaltung eines guten Zustands gerichteten Behandlungen unterzogen werden.
-
-<sup>2.</sup> Abweichend von Absatz 1 stellen die zuständigen Behörden in Fällen, in denen Ursprungserzeugnisse der Europäischen Union oder Tunesiens mit Ursprungsnachweis in eine Freizone eingeführt und dort einer Behandlung oder Bearbeitung unterzogen werden, auf Antrag des Ausführers eine neue Warenverkehrsbescheinigung EUR.1 aus, wenn die Behandlung oder Bearbeitung den Bestimmungen dieses Übereinkommens entspricht.
+- <sup>(1)</sup> Zum Beispiel: Einfuhrpapiere, Warenverkehrsbescheinigungen, Rechnungen, Erklärungen des Herstellers usw. über die bei der Herstellung verwendeten Erzeugnisse oder die in unverändertem Zustand wieder ausgeführten Waren.
 
 Anhang V
 
-# Ceuta und Melilla
+# Sonderbedingungen für Erzeugnisse mit Ursprung in Ceuta und Melilla
 
-###### Art. 1 Anwendung dieses Übereinkommens
+## Einziger Artikel
 
-<sup>1.</sup> Der Begriff «Europäische Union» umfasst nicht Ceuta und Melilla.
+1. Vorausgesetzt, dass sie der Nichtveränderungsregel nach Artikel 14 der Anlage I entsprechen, gelten als:
 
-<sup>2.</sup> Erzeugnisse mit Ursprung in einer anderen Vertragspartei als der Europäischen Union erhalten bei der Einfuhr nach Ceuta und Melilla in jeder Hinsicht die gleiche Zollbehandlung wie diejenige, die nach Massgabe des Protokolls Nr. 2 zur Akte über den Beitritt des Königreichs Spanien und der Portugiesischen Republik zu den Europäischen Gemeinschaften für Erzeugnisse mit Ursprung im Zollgebiet der Europäischen Union gewährt wird. Die Vertragsparteien mit Ausnahme der Europäischen Union gewähren bei der Einfuhr von unter das jeweilige Abkommen fallenden Erzeugnissen mit Ursprung in Ceuta und Melilla die gleiche Zollbehandlung wie diejenige, die für aus der Europäischen Union eingeführte Erzeugnisse mit Ursprung in der Union gewährt wird.
-
-<sup>3.</sup> Für die Zwecke der Anwendung des Absatzes 2 für Ursprungserzeugnisse Ceutas und Melillas gilt dieses Übereinkommen sinngemäss vorbehaltlich der besonderen Bestimmungen des Artikels 2.
-
-###### Art. 2 Besondere Bedingungen
-
-<sup>1.</sup>
-
-Vorausgesetzt, dass sie nach Artikel 12 der Anlage I unmittelbar befördert worden sind, gelten:
-
-- 1)
-  als Ursprungserzeugnisse Ceutas und Melillas:
+- 1.
+  Ursprungserzeugnisse Ceutas und Melillas:
   - a) Erzeugnisse, die in Ceuta und Melilla vollständig gewonnen oder hergestellt worden sind;
   - b)
-    Erzeugnisse, die in Ceuta und Melilla unter Verwendung von anderen als den unter Buchstabe a genannten Erzeugnissen gewonnen oder hergestellt worden sind, vorausgesetzt, dass:
-    - i) diese Erzeugnisse im Sinne des Artikels 5 der Anlage I in ausreichendem Masse be- oder verarbeitet worden sind, oder
-    - ii) diese Erzeugnisse Ursprungserzeugnisse Ceutas und Melillas oder der Europäischen Union sind, sofern sie Be- oder Verarbeitungen unterzogen worden sind, die über die in Artikel 6 der Anlage I genannte Behandlung hinausgehen.
-- 2)
-  als Ursprungserzeugnisse einer anderen ausführenden Vertragspartei als der Europäischen Union:
+    Erzeugnisse, die in Ceuta und Melilla unter Verwendung anderer als der in Ceuta und Melilla vollständig gewonnenen oder hergestellten Erzeugnisse hergestellt worden sind, vorausgesetzt, dass:
+    - i) diese Erzeugnisse im Sinne des Artikels 4 der Anlage I in ausreichendem Masse be- oder verarbeitet worden sind, oder
+    - ii) dass diese Erzeugnisse Ursprungserzeugnisse Ceutas und Melillas oder der Europäischen Union sind, sofern sie Be- oder Verarbeitungen unterzogen worden sind, die über die in Artikel 6 der Anlage I genannte Behandlung hinausgehen.
+- 2.
+  Ursprungserzeugnisse einer anderen ausführenden Vertragspartei als der Europäischen Union:
   - a) Erzeugnisse, die in der ausführenden Vertragspartei vollständig gewonnen oder hergestellt wurden;
-  - b)
-    Erzeugnisse, die in der ausführenden Vertragspartei unter Verwendung von anderen als den unter Buchstabe a genannten Erzeugnissen gewonnen oder hergestellt worden sind, vorausgesetzt, dass:
-    - i) diese Erzeugnisse im Sinne des Artikels 5 der Anlage I in ausreichendem Masse be- oder verarbeitet worden sind, oder
-    - ii) diese Erzeugnisse Ursprungserzeugnisse Ceutas und Melillas oder der Europäischen Union sind, sofern sie Be- oder Verarbeitungen unterzogen worden sind, die über die in Artikel 6 der Anlage I genannte Behandlung hinausgehen.
+  - b) Erzeugnisse, die in der ausführenden Vertragspartei unter Verwendung von anderen als in der ausführenden Vertragspartei vollständig gewonnenen oder hergestellten Erzeugnissen hergestellt worden sind, vorausgesetzt, dass
+    - i) diese Erzeugnisse im Sinne des Artikels 4 der Anlage I in ausreichendem Masse be- oder verarbeitet worden sind, oder
+    - ii) diese Erzeugnisse Ursprungserzeugnisse Ceutas und Melillas oder der Europäischen Union sind, und sie Be- oder Verarbeitungen unterzogen worden sind, die über die in Artikel 6 der Anlage I genannte Behandlung hinausgehen.
 
-<sup>2.</sup> Ceuta und Melilla gelten als ein Gebiet.
+2. Ceuta und Melilla gelten als ein Gebiet.
 
-<sup>3.</sup> Der Ausführer oder sein bevollmächtigter Vertreter setzt zu diesem Zweck den Namen der ausführenden oder einführenden Vertragspartei und «Ceuta und Melilla» in Feld 2 der Warenverkehrsbescheinigungen EUR.1 oder EUR‑MED oder in die Ursprungserklärungen oder die Ursprungserklärungen EUR‑MED ein. Ausserdem werden diese Angaben bei Ursprungserzeugnissen aus Ceuta und Melilla in Feld 4 der Warenverkehrsbescheinigungen EUR.1 oder EUR‑MED oder in die Ursprungserklärungen oder die Ursprungserklärungen EUR‑MED eingesetzt.
+3. Der Ausführer oder sein bevollmächtigter Vertreter setzt zu diesem Zweck den Namen der ausführenden oder einführenden Vertragspartei und «Ceuta und Melilla» in Feld 2 der Warenverkehrsbescheinigungen EUR.1 oder in die Ursprungserklärungen ein. Bei Ursprungserzeugnissen Ceutas und Melillas ist ferner die Ursprungseigenschaft in Feld 4 der Warenverkehrsbescheinigung EUR.1 oder in die Ursprungserklärung einzutragen.
 
-<sup>4.</sup> Die spanischen Zollbehörden gewährleisten die Anwendung dieses Übereinkommens in Ceuta und Melilla.
+4. Die spanischen Zollbehörden gewährleisten die Anwendung dieses Übereinkommens in Ceuta und Melilla.
 
 Anhang VI
 
-# Gemeinsame Erklärung zu dem Fürstentum Andorra
+# Lieferantenerklärung
 
-1. Erzeugnisse der Kapitel 25 bis 97 des Harmonisierten Systems mit Ursprung im Fürstentum Andorra werden von anderen Vertragsparteien als der Europäischen Union als Ursprungserzeugnisse der Europäischen Union im Sinne dieses Übereinkommens anerkannt.
+Die Lieferantenerklärung mit nachstehendem Wortlaut ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
 
-2. Das Übereinkommen gilt sinngemäss für die Bestimmung der Ursprungseigenschaft der vorgenannten Erzeugnisse.
+Lieferantenerklärung
+
+für Waren, die in Vertragsparteien des Regionalen Übereinkommens über Pan-Europa-Mittelmeer-Präferenzursprungsregeln be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben.
+
+Ich, der Unterzeichner, Lieferant der in dem beigefügten Papier aufgeführten Waren, erkläre, dass:
+
+1. die nachstehenden Vormaterialen, die ihren Ursprung nicht in [betreffende Vertragspartei(en) angeben] haben, zur Herstellung der nachstehenden Waren in den [betreffende Vertragspartei(en) angeben] verwendet worden sind:
+
+| Bezeichnung <br>der gelieferten <br>Waren<sup>(1)</sup> | Bezeichnung der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft | HS-Position der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft<sup>(2)</sup> | Wert der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft<sup>(2)(3)</sup> |
+|---|---|---|---|
+| Gesamtwert |  |  |  |
+
+2. alle anderen in [betreffende Vertragspartei(en) angeben] zur Herstellung dieser Waren verwendeten Vormaterialien Ursprungserzeugnisse von [betreffende Vertragspartei(en) angeben] sind;
+
+3. die folgenden Waren ausserhalb von [betreffende Vertragspartei(en) angeben] in Übereinstimmung mit Artikel 13 der Anlage I zu diesem Übereinkommen be- oder verarbeitet worden sind und dort insgesamt den folgenden Wertzuwachs erzielt haben:
+
+| Bezeichnung der gelieferten Waren | Ausserhalb von [betreffende Vertragspartei(en) angeben] <br>insgesamt erzielter Wertzuwachs<sup>(4)</sup> |
+|---|---|
+|  | (Ort und Datum) |
+|  | (Anschrift und Unterschrift des Lieferanten sowie Name des Unterzeichners der Erklärung in Druckschrift) |
+
+- <sup>(1)</sup> Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die Erklärung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig voneinander zu unterscheiden.
+- *Beispiel*
+- Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert der bei der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten Angaben sind für jedes Modell getrennt aufzuführen, damit der Hersteller der Waschmaschinen die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann.
+- <sup>(2)</sup> Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.
+- *Beispiele*
+- Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Weben mit Konfektionieren (einschliesslich Zuschneiden) zulässig ist. Verwendet ein Hersteller solcher Bekleidung in einer Vertragspartei aus der Europäischen Union eingeführtes Gewebe, das dort durch Weben von Garn ohne Ursprungseigenschaft hergestellt worden ist, so reicht es aus, wenn der Lieferant der Europäischen Union in seiner Erklärung das verwendete Garn ohne Ursprungseigenschaft beschreibt; es ist nicht erforderlich, die HS-Position und den Wert dieses Garns anzugeben. Ein Hersteller von Draht aus Eisen der HS-Position 7217, der zur Herstellung Eisenstäbe ohne Ursprungseigenschaft verwendet hat, sollte in der zweiten Spalte «Stäbe aus Eisen» angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf einen bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der Stäbe ohne Ursprungseigenschaft angegeben werden.
+- <sup>(3)</sup> «Wert der Vormaterialien» ist der Zollwert der verwendeten Vormaterialien ohne Ursprungseigenschaft zum Zeitpunkt der Einfuhr oder, wenn der Zollwert nicht bekannt ist oder nicht festgestellt werden kann, der erste feststellbare Preis, der in [den Namen der betreffenden Vertragspartei(en) angeben] für die Vormaterialien gezahlt wird. Der genaue Wert jedes Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten Spalte aufgeführten Ware anzugeben.
+- <sup>(4)</sup> «Wertzuwachs insgesamt» bedeutet alle ausserhalb von [betreffende Vertragspartei(en) angeben] angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien. Der genaue insgesamt ausserhalb von [betreffende Vertragspartei(en) angeben] erzielte Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben.
 
 Anhang VII
 
-# Gemeinsame Erklärung zu der Republik San Marino
+# Langzeit-Lieferantenerklärung
 
-1. Erzeugnisse mit Ursprung in der Republik San Marino werden von anderen Vertragsparteien als der Europäischen Union als Ursprungserzeugnisse der Europäischen Union im Sinne dieses Übereinkommens anerkannt.
+Die Langzeit-Lieferantenerklärung mit nachstehendem Wortlaut ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
 
-2. Das Übereinkommen gilt sinngemäss für die Bestimmung der Ursprungseigenschaft der vorgenannten Erzeugnisse.
+Langzeit-Lieferantenerklärung
 
-Anhang VIII
+für Waren, die in Vertragsparteien des Regionalen Übereinkommens über Pan-Europa-Mittelmeer-Präferenzursprungsregeln be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben.
 
-# Handel zwischen der Republik Türkeiund den Teilnehmern des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union
+Der Unterzeichnete, Lieferant der in dem beigefügten Papier bezeichneten Waren, die regelmässig an <sup>(1)</sup> geliefert werden, erklärt, dass:
 
-###### Art. 1
+1. die nachstehenden Vormaterialen, die ihren Ursprung nicht in [betreffende Vertragspartei(en) angeben] haben, zur Herstellung der nachstehenden Waren in den [betreffende Vertragspartei(en) angeben] verwendet worden sind:
 
-Die nachstehend aufgeführten Erzeugnisse sind von der Kumulierung gemäss Artikel 3 der Anlage I ausgeschlossen, wenn:
-
-- a)
-  das Land der Endbestimmung die Türkei ist und:
-  - i) die bei der Herstellung dieser Erzeugnisse verwendeten Vormaterialien Ursprungserzeugnisse eines der Teilnehmer des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union ist, oder
-  - ii) diese Erzeugnisse ihre Ursprungseigenschaft aufgrund von Be- oder Verarbeitungen in einem der Teilnehmer des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union erworben haben; oder
-- b)
-  das Land der Endbestimmung eines der Teilnehmer des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union ist, und:
-  - i) die bei der Herstellung dieser Erzeugnisse verwendeten Vormaterialien Ursprungserzeugnisse der Republik Türkei sind, oder
-  - ii) diese Erzeugnisse ihre Ursprungseigenschaft aufgrund von Be- oder Verarbeitungen in der Republik Türkei erworben haben.
-
-| KN-Code | Beschreibung |
-|---|---|
-| 1704 90 99 | Andere Zuckerwaren ohne Kakaogehalt |
-| 1806 10 30 1806 10 90 | Schokolade und andere kakaohaltige Lebensmittelzubereitungen [tab]– Kakaopulver mit Zusatz von Zucker oder anderen Süssmitteln:– – mit einem Gehalt an Saccharose (einschliesslich Invertzucker als Saccharose berechnet) oder Isoglucose (als Saccharose berechnet) von 65 GHT oder mehr, jedoch weniger als 80 GHT– – mit einem Gehalt an Saccharose (einschliesslich Invertzucker als Saccharose berechnet) oder Isoglucose (als Saccharose berechnet) von 80 GHT oder mehr |
-| 1806 20 95 | – andere kakaohaltige Lebensmittelzubereitungen in Blöcken, Stangen oder Riegeln mit einem Gewicht von mehr als 2 kg oder flüssig, pastenförmig, als Pulver, Granulat oder in ähnlicher Form, in Behältnissen oder unmittelbaren Umschliessungen mit einem Inhalt von mehr als 2 kg:– – andere– – – andere |
-| 1901 90 99 | Malzextrakt; Lebensmittelzubereitungen aus Mehl, Grütze, Griess, Stärke oder Malzextrakt, ohne Gehalt an Kakao oder mit einem Gehalt an Kakao, berechnet als vollständig entfetteter Kakao, von weniger als 40 GHT, anderweitig weder genannt noch inbegriffen; Lebensmittelzubereitungen aus Waren der Positionen 0401 bis 0404, ohne Gehalt an Kakao oder mit einem Gehalt an Kakao, berechnet als vollständig entfetteter Kakao, von weniger als 5 GHT, anderweitig weder genannt noch inbegriffen:– andere– – andere (als Malzextrakt):– – – andere |
-| 2101 12 98 | Andere Zubereitungen auf der Grundlage von Kaffee |
-| 2101 20 98 | Andere Zubereitungen auf der Grundlage von Tee oder Mate |
-| 2106 90 59<sup>(1)</sup> | Lebensmittelzubereitungen, anderweitig weder genannt noch inbegriffen – andere– – andere |
-| 2106 90 98 | Lebensmittelzubereitungen, anderweitig weder genannt noch inbegriffen:– andere (als Eiweisskonzentrate und texturierte Eiweissstoffe):– – andere– – – andere |
-| 3302 10 29 | Mischungen von Riechstoffen und Mischungen (einschliesslich alkoholische Lösungen) auf der Grundlage eines oder mehrerer dieser Stoffe, von der als Rohstoffe für die Industrie verwendeten Art; andere Zubereitungen auf der Grundlage von Riechstoffen von der zum Herstellen von Getränken verwendeten Art:– von der in der Lebensmittel- oder Getränkeindustrie verwendeten Art:– – von der in der Getränkeindustrie verwendeten Art:– – – Zubereitungen, die alle charakteristischen Aromastoffe eines Getränks enthalten: – – – – mit einem vorhandenen Alkoholgehalt von mehr als 0,5 % vol – – – – andere: – – – – – kein Milchfett und keine Saccharose, Isoglucose, Stärke oder Glucose enthaltend, oder weniger als 1,5 GHT Milchfett, 5 GHT Saccharose oder Isoglucose, 5 GHT Glucose oder Stärke enthaltend – – – – – andere |
-| <sup>(1)</sup> Dieses Erzeugnis ist nicht von der Kumulierung gemäss Artikel 1 im Präferenzverkehr zwischen der Republik Türkei und der ehemaligen jugoslawischen Republik Mazedonien ausgenommen. |  |
-
-Anhang IX
-
-# Handel zwischen der Republik Türkei und dem Königreich Marokko
-
-###### Art. 1
-
-Erzeugnisse, die die Ursprungseigenschaft durch Anwendung der Bestimmungen dieses Anhangs erworben haben, sind von der Kumulierung gemäss Artikel 3 der Anlage I ausgenommen.
-
-###### Art. 2 Kumulierung in der Türkei
-
-Für die Zwecke der Durchführung des Artikels 2 Absatz 1 Buchstabe b der Anlage I gilt die in Algerien, Marokko oder Tunesien vorgenommene Be- oder Verarbeitung als in der Türkei vorgenommen, sofern die gewonnenen oder hergestellten Erzeugnisse anschliessend in der Türkei be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach dieser Bestimmung in zwei oder mehr der betreffenden Länder gewonnen oder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse der Türkei, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
-
-###### Art. 3 Kumulierung in Marokko
-
-Für die Zwecke der Durchführung des Artikels 2 Absatz 1 Buchstabe b der Anlage I gilt die in Algerien, Tunesien oder in der Türkei, vorgenommene Be- oder Verarbeitung als in Marokko vorgenommen, sofern die gewonnenen oder hergestellten Erzeugnisse anschliessend in Marokko be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach dieser Bestimmung in zwei oder mehr der betreffenden Länder gewonnen oder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse Marokkos, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
-
-###### Art. 4 Nachweis der Ursprungseigenschaft
-
-<sup>1.</sup> Unbeschadet des Artikels 16 Absätze 4 und 5 der Anlage I wird eine Warenverkehrsbescheinigung EUR.1 von den Zollbehörden der Türkei oder Marokkos ausgestellt, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse der Türkei oder Marokkos angesehen werden können und die übrigen Voraussetzungen der Anlage I erfüllen.
-
-<sup>2.</sup> Unbeschadet des Artikels 21 Absätze 2 und 3 der Anlage I kann eine Ursprungserklärung ausgefertigt werden, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse der Türkei oder Marokkos angesehen werden können und die übrigen Voraussetzungen der Anlage I erfüllen.
-
-###### Art. 5 Lieferantenerklärungen
-
-<sup>1.</sup> Wird in der Türkei oder Marokko eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung für Ursprungserzeugnisse ausgestellt bzw. ausgefertigt, bei deren Herstellung Waren aus Algerien, Marokko, Tunesien oder der Türkei verwendet worden sind, die in diesen Ländern be- oder verarbeitet wurden, ohne die Präferenzursprungseigenschaft zu erwerben, so wird die für diese Waren nach Massgabe dieses Artikels abgegebene Lieferantenerklärung berücksichtigt.
-
-<sup>2.</sup> Die Lieferantenerklärung nach Absatz 1 dient als Nachweis für die in Algerien, Marokko, Tunesien oder der Türkei an den betreffenden Waren vorgenommene Be- oder Verarbeitung im Hinblick auf die Entscheidung, ob die Erzeugnisse, bei deren Herstellung diese Waren verwendet worden sind, als Ursprungserzeugnisse der Türkei oder Marokko gelten können und die übrigen Voraussetzungen der Anlage I erfüllen.
-
-<sup>3.</sup> Abgesehen von den Fällen des Absatzes 4 wird vom Lieferanten für jede Warensendung eine gesonderte Lieferantenerklärung in der in Anhang C vorgeschriebenen Form auf einem Blatt Papier ausgefertigt, das der Rechnung, dem Lieferschein oder einem anderen Handelspapier beigefügt wird, in dem die betreffenden Waren so genau bezeichnet sind, dass die Feststellung der Nämlichkeit möglich ist.
-
-<sup>4.</sup> Ein Lieferant, der regelmässig einen Kunden mit Waren beliefert, die in Algerien, Marokko, Tunesien oder der Türkei erwartungsgemäss über einen längeren Zeitraum hinweg in der gleichen Weise be- oder verarbeitet werden sollen, kann eine einmalige Lieferantenerklärung (nachstehend «Langzeit-Lieferantenerklärung» genannt) abgeben, die für alle weiteren Sendungen der betreffenden Waren gilt.
-
-Die Langzeit-Lieferantenerklärung gilt in der Regel bis zu einem Jahr nach dem Datum der Ausfertigung der Erklärung. Die Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, legen fest, unter welchen Voraussetzungen eine längere Geltungsdauer zulässig ist.
-
-Die Langzeit-Lieferantenerklärung wird vom Lieferanten in der in Anhang D vorgeschriebenen Form ausgefertigt; die betreffenden Waren müssen darin so genau bezeichnet sein, dass die Feststellung der Nämlichkeit möglich ist. Sie wird dem betreffenden Kunden vor der ersten Lieferung der Waren, auf die sich die Erklärung bezieht, oder zusammen mit dieser Lieferung zur Verfügung gestellt.
-
-Der Lieferant unterrichtet seinen Kunden unverzüglich, wenn die Langzeit-Lieferantenerklärung für die betreffenden Waren nicht mehr gilt.
-
-<sup>5.</sup> Die Lieferantenerklärungen nach den Absätzen 3 und 4 sind maschinenschriftlich oder gedruckt in einer der Sprachen, in denen das Abkommen abgefasst ist, nach den nationalen Rechtsvorschriften des Landes, in dem die Erklärung ausgefertigt wird, zu erstellen und vom Lieferanten eigenhändig zu unterzeichnen. Die Erklärung kann auch handschriftlich ausgefertigt werden; in diesem Fall ist sie mit Tinte in Druckschrift zu erstellen.
-
-<sup>6.</sup> Der die Erklärung ausfertigende Lieferant hat auf Verlangen der Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Richtigkeit der in der Erklärung gemachten Angaben vorzulegen.
-
-###### Art. 6 Belege
-
-Die Lieferantenerklärungen zum Nachweis der in Algerien, Marokko, Tunesien oder in der Türkei an den verwendeten Vormaterialien vorgenommenen Be- oder Verarbeitungen, wird, sofern sie in einem dieser Länder ausgefertigt wurde, einer der in Artikel 16 Absatz 3 und in Artikel 21 Absatz 5 von Anlage I und in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen zum Nachweis dafür gleichgestellt, dass Erzeugnisse, für die eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung vorliegt, tatsächlich als Ursprungserzeugnisse der Türkei oder Marokkos angesehen werden können und sie die übrigen Voraussetzungen gemäss Anlage I dieses Übereinkommens erfüllen.
-
-###### Art. 7 Aufbewahrung der Lieferantenerklärungen
-
-Ein Lieferant, der eine Lieferantenerklärung ausfertigt, hat Abschriften dieser Erklärung und der Rechnungen, Lieferscheine oder anderen Handelspapiere, denen diese Erklärung beiliegt, sowie die in Artikel 5 Absatz 6 genannten Unterlagen mindestens drei Jahre lang aufzubewahren.
-
-Ein Lieferant, der eine Langzeit-Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und der Rechnungen, Lieferscheine und anderen Handelspapiere, die sich auf die im Rahmen der Erklärung an den betreffenden Kunden gelieferten Waren beziehen, sowie die in Artikel 5 Absatz 6 genannten Unterlagen mindestens drei Jahre lang aufzubewahren. Diese Frist beginnt mit dem Tag, an dem die Geltungsdauer der Langzeit-Lieferantenerklärung endet.
-
-###### Art. 8 Zusammenarbeit der Verwaltungen
-
-Um die ordnungsgemässe Anwendung dieses Anhangs zu gewährleisten, unterstützen die Türkei und Marokko einander über ihre Zollverwaltungen bei der Prüfung der Echtheit der Warenverkehrsbescheinigungen EUR.1, der Ursprungserklärungen und der Lieferantenerklärungen sowie der Richtigkeit der in diesen Nachweisen gemachten Angaben.
-
-###### Art. 9 Prüfung der Lieferantenerklärungen
-
-<sup>1.</sup> Eine nachträgliche Prüfung der Lieferantenerklärung bzw. der Langzeit-Lieferantenerklärung kann stichprobenweise oder immer dann erfolgen, wenn die Zollbehörden des Landes, in dem die Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt worden ist, begründete Zweifel an der Echtheit des Papiers oder der Richtigkeit der in dem Papier gemachten Angaben haben.
-
-<sup>2.</sup> Für die Zwecke der Durchführung der Bestimmungen des Absatzes 1 senden die Zollbehörden des in Absatz 1 genannten Landes die Lieferantenerklärung bzw. die Langzeit-Lieferantenerklärung und die Rechnungen, Lieferscheine oder anderen Handelspapiere, die sich auf die im Rahmen einer solchen Erklärung gelieferten Waren beziehen , an die Zollbehörden des Landes zurück, in dem die Erklärung ausgefertigt wurde, gegebenenfalls unter Angabe der sachlichen oder formalen Gründe, die ein Ersuchen um Prüfung rechtfertigen.
-
-Zur Begründung des Ersuchens um nachträgliche Prüfung übermitteln sie alle Unterlagen und teilen alle ihnen bekannten Umstände mit, die auf die Unrichtigkeit der in der Lieferantenerklärung bzw. der Langzeit-Lieferantenerklärung gemachten Angaben schliessen lassen.
-
-<sup>3.</sup> Die Prüfung wird von den Zollbehörden des Landes durchgeführt, in dem die Lieferantenerklärung bzw. die Langzeit-Lieferantenerklärung ausgefertigt wurde. Sie sind befugt, zu diesem Zweck die Vorlage von Beweismitteln zu verlangen und jede Art von Überprüfung der Buchführung des Lieferanten oder sonstige von ihnen für zweckdienlich erachtete Kontrolle durchzuführen.
-
-<sup>4.</sup> Das Ergebnis dieser Prüfung ist den Zollbehörden, die um die Prüfung ersucht haben, so bald wie möglich mitzuteilen. Anhand dieses Ergebnisses muss sich eindeutig feststellen lassen, ob die in der Lieferantenerklärung bzw. der Langzeit-Lieferantenerklärung gemachten Angaben richtig sind; ferner muss es den Zollbehörden möglich sein festzustellen, ob und inwieweit eine solche Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt werden konnte.
-
-###### Art. 10 Sanktionen
-
-Sanktionen werden gegen denjenigen angewandt, der ein Schriftstück mit sachlich falschen Angaben anfertigt oder anfertigen lässt, um die Präferenzbehandlung für ein Erzeugnis zu erlangen.
-
-###### Art. 11 Freizonen
-
-<sup>1.</sup> Die Türkei und Marokko treffen alle erforderlichen Massnahmen, um sicherzustellen, dass Erzeugnisse mit Ursprungsnachweis, die während ihrer Beförderung zeitweilig in einer Freizone in ihrem Gebiet verbleiben, dort nicht ausgetauscht oder anderen als den üblichen auf die Erhaltung eines guten Zustands gerichteten Behandlungen unterzogen werden.
-
-<sup>2.</sup> Abweichend von Absatz 1 stellen die zuständigen Behörden in Fällen, in denen Ursprungserzeugnisse der Türkei oder Marokkos mit Ursprungsnachweis in eine Freizone eingeführt und dort einer Behandlung oder Bearbeitung unterzogen werden, auf Antrag des Ausführers eine neue Warenverkehrsbescheinigung EUR.1 aus, wenn die Behandlung oder Bearbeitung den Bestimmungen dieses Übereinkommens entspricht.
-
-Anhang X
-
-# Handel zwischen der Republik Türkei und der Tunesischen Republik
-
-###### Art. 1
-
-Erzeugnisse, die die Ursprungseigenschaft durch Anwendung der Vorschriften dieses Anhangs erworben haben, sind von der Kumulierung gemäss Artikel 3 der Anlage I ausgenommen.
-
-###### Art. 2 Kumulierung in der Türkei
-
-Für die Zwecke der Durchführung des Artikels 2 Absatz 1 Buchstabe b der Anlage I gilt die in Algerien, Marokko oder Tunesien vorgenommene Be- oder Verarbeitung als in der Türkei vorgenommen, sofern die gewonnenen oder hergestellten Erzeugnisse anschliessend in der Türkei be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach dieser Bestimmung in zwei oder mehr der betreffenden Länder gewonnen oder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse der Türkei, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
-
-###### Art. 3 Kumulierung in Tunesien
-
-Für die Zwecke des Artikels 2 Absatz 1 Buchstabe b der Anlage I gilt die in Algerien, Marokko oder in der Türkei, vorgenommene Be- oder Verarbeitung als in Tunesien vorgenommen, sofern die gewonnenen oder hergestellten Erzeugnisse anschliessend in Tunesien be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach dieser Bestimmung in zwei oder mehr der betreffenden Länder gewonnen oder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse Tunesiens, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
-
-###### Art. 4 Nachweis der Ursprungseigenschaft
-
-<sup>1.</sup> Unbeschadet des Artikels 16 Absätze 4 und 5 der Anlage I wird eine Warenverkehrsbescheinigung EUR.1 von den Zollbehörden der Türkei oder Tunesiens ausgestellt, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse der Türkei oder Tunesiens angesehen werden können und die übrigen Voraussetzungen der Anlage I erfüllen.
-
-<sup>2.</sup> Unbeschadet des Artikels 21 Absätze 2 und 3 der Anlage I kann eine Ursprungserklärung ausgefertigt werden, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse der Türkei oder Tunesiens angesehen werden können und die übrigen Voraussetzungen der Anlage I erfüllen.
-
-###### Art. 5 Lieferantenerklärungen
-
-<sup>1.</sup> Wird in der Türkei oder Tunesien eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung für Ursprungserzeugnisse ausgestellt bzw. ausgefertigt, bei deren Herstellung Waren aus Algerien, Marokko, Tunesien oder der Türkei verwendet worden sind, die in diesen Ländern be- oder verarbeitet wurden, ohne die Präferenzursprungseigenschaft zu erwerben, so wird die für diese Waren nach Massgabe dieses Artikels abgegebene Lieferantenerklärung berücksichtigt.
-
-<sup>2.</sup> Die Lieferantenerklärung nach Absatz 1 dient als Nachweis für die in Algerien, Marokko, Tunesien oder der Türkei an den betreffenden Waren vorgenommene Be- oder Verarbeitung im Hinblick auf die Entscheidung, ob die Erzeugnisse, bei deren Herstellung diese Waren verwendet worden sind, als Ursprungserzeugnisse der Türkei oder Tunesiens gelten können und die übrigen Voraussetzungen der Anlage I dieses Übereinkommens erfüllen.
-
-<sup>3.</sup> Abgesehen von den Fällen des Absatzes 4 wird vom Lieferanten für jede Warensendung eine gesonderte Lieferantenerklärung in der in Anhang C vorgeschriebenen Form auf einem Blatt Papier ausgefertigt, das der Rechnung, dem Lieferschein oder einem anderen Handelspapier beigefügt wird, in dem die betreffenden Waren so genau bezeichnet sind, dass die Feststellung der Nämlichkeit möglich ist.
-
-<sup>4.</sup> Ein Lieferant, der regelmässig einen Kunden mit Waren beliefert, die in Algerien, Marokko, Tunesien oder in der Türkei erwartungsgemäss über einen längeren Zeitraum hinweg in der gleichen Weise be- oder verarbeitet werden sollen, kann eine einmalige Lieferantenerklärung (im Folgenden «Langzeit-Lieferantenerklärung» genannt) abgeben, die für alle weiteren Sendungen der betreffenden Waren gilt.
-
-Die Langzeit-Lieferantenerklärung gilt in der Regel bis zu einem Jahr nach dem Datum der Ausfertigung der Erklärung. Die Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, legen fest, unter welchen Voraussetzungen eine längere Geltungsdauer zulässig ist.
-
-Die Langzeit-Lieferantenerklärung wird vom Lieferanten in der in Anhang D vorgeschriebenen Form ausgefertigt; die betreffenden Waren müssen darin so genau bezeichnet sein, dass die Feststellung der Nämlichkeit möglich ist. Sie wird dem betreffenden Kunden vor der ersten Lieferung der Waren, auf die sich die Erklärung bezieht, oder zusammen mit dieser Lieferung zur Verfügung gestellt.
-
-Der Lieferant unterrichtet seinen Kunden unverzüglich, wenn die Langzeit-Lieferantenerklärung für die betreffenden Waren nicht mehr gilt.
-
-<sup>5.</sup> Die Lieferantenerklärungen nach den Absätzen 3 und 4 sind maschinenschriftlich oder gedruckt in einer der Sprachen, in denen das Abkommen abgefasst ist, nach den nationalen Rechtsvorschriften des Landes, in dem die Erklärung ausgefertigt wird, zu erstellen und vom Lieferanten eigenhändig zu unterzeichnen. Die Erklärung kann auch handschriftlich ausgefertigt werden; in diesem Fall ist sie mit Tinte in Druckschrift zu erstellen.
-
-<sup>6.</sup> Der die Erklärung ausfertigende Lieferant hat auf Verlangen der Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Richtigkeit der in der Erklärung gemachten Angaben vorzulegen.
-
-###### Art. 6 Belege
-
-Die Lieferantenerklärungen zum Nachweis der in Algerien, Marokko, Tunesien oder in der Türkei an den verwendeten Vormaterialien vorgenommenen Be- oder Verarbeitungen, wird, sofern sie in einem dieser Länder ausgefertigt wurde, einer der in Artikel 16 Absatz 3 und in Artikel 21 Absatz 5 von Anlage I und in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen zum Nachweis dafür gleichgestellt, dass Erzeugnisse, für die eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung vorliegt, tatsächlich als Ursprungserzeugnisse der Türkei oder Tunesiens angesehen werden können und sie die übrigen Voraussetzungen gemäss Anlage I dieses Übereinkommens erfüllen.
-
-###### Art. 7 Aufbewahrung der Lieferantenerklärungen
-
-Ein Lieferant, der eine Lieferantenerklärung ausfertigt, hat Abschriften dieser Erklärung und der Rechnungen, Lieferscheine oder anderen Handelspapiere, denen diese Erklärung beiliegt, sowie die in Artikel 5 Absatz 6 genannten Unterlagen mindestens drei Jahre lang aufzubewahren.
-
-Ein Lieferant, der eine Langzeit-Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und der Rechnungen, Lieferscheine und anderen Handelspapiere, die sich auf die im Rahmen der Erklärung an den betreffenden Kunden gelieferten Waren beziehen, sowie die in Artikel 5 Absatz 6 genannten Unterlagen mindestens drei Jahre lang aufzubewahren. Diese Frist beginnt mit dem Tag, an dem die Geltungsdauer der Langzeit-Lieferantenerklärung endet.
-
-###### Art. 8 Zusammenarbeit der Verwaltungen
-
-Um die ordnungsgemässe Anwendung dieses Anhangs zu gewährleisten, unterstützen die Türkei und Tunesien einander über ihre Zollverwaltungen bei der Prüfung der Echtheit der Warenverkehrsbescheinigungen EUR.1, der Ursprungserklärungen und der Lieferantenerklärungen sowie der Richtigkeit der in diesen Nachweisen gemachten Angaben.
-
-###### Art. 9 Prüfung der Lieferantenerklärungen
-
-<sup>1.</sup> Eine nachträgliche Prüfung der Lieferantenerklärung bzw. der Langzeit-Lieferantenerklärung kann stichprobenweise oder immer dann erfolgen, wenn die Zollbehörden des Landes, in dem die Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt worden ist, begründete Zweifel an der Echtheit des Papiers oder der Richtigkeit der in dem Papier gemachten Angaben haben.
-
-<sup>2.</sup> Für die Zwecke der Durchführung der Bestimmungen des Absatzes 1 senden die Zollbehörden des in Absatz 1 genannten Landes die Lieferantenerklärung bzw. die Langzeit-Lieferantenerklärung und die Rechnungen, Lieferscheine oder anderen Handelspapiere, die sich auf die im Rahmen der Erklärung gelieferten Waren beziehen, an die Zollbehörden des Landes zurück, in dem die Erklärung ausgefertigt wurde, gegebenenfalls unter Angabe der sachlichen oder formalen Gründe, die ein Ersuchen um Prüfung rechtfertigen.
-
-Zur Begründung des Ersuchens um nachträgliche Prüfung übermitteln sie alle Unterlagen und teilen alle ihnen bekannten Umstände mit, die auf die Unrichtigkeit der in der Lieferantenerklärung bzw. Langzeit-Lieferantenerklärung gemachten Angaben schliessen lassen.
-
-<sup>3.</sup> Die Prüfung wird von den Zollbehörden des Landes durchgeführt, in dem die Lieferantenerklärung bzw. die Langzeit-Lieferantenerklärung ausgefertigt wurde. Sie sind befugt, zu diesem Zweck die Vorlage von Beweismitteln zu verlangen und jede Art von Überprüfung der Buchführung des Lieferanten oder sonstige von ihnen für zweckdienlich erachtete Kontrolle durchzuführen.
-
-<sup>4.</sup> Das Ergebnis dieser Prüfung ist den Zollbehörden, die um die Prüfung ersucht haben, so bald wie möglich mitzuteilen. Anhand dieses Ergebnisses muss sich eindeutig feststellen lassen, ob die Angaben der Lieferantenerklärung richtig sind; ferner muss es den Zollbehörden möglich sein festzustellen, ob und inwieweit eine solche Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt werden konnte.
-
-###### Art. 10 Sanktionen
-
-Sanktionen werden gegen denjenigen angewandt, der ein Schriftstück mit sachlich falschen Angaben anfertigt oder anfertigen lässt, um die Präferenzbehandlung für ein Erzeugnis zu erlangen.
-
-###### Art. 11 Freizonen
-
-<sup>1.</sup> Die Türkei und Tunesien treffen alle erforderlichen Massnahmen, um sicherzustellen, dass Erzeugnisse mit Ursprungsnachweis, die während ihrer Beförderung zeitweilig in einer Freizone in ihrem Gebiet verbleiben, dort nicht ausgetauscht oder anderen als den üblichen auf die Erhaltung eines guten Zustands gerichteten Behandlungen unterzogen werden.
-
-<sup>2.</sup> Abweichend von Absatz 1 stellen die zuständigen Behörden in Fällen, in denen Ursprungserzeugnisse der Türkei oder Tunesiens mit Ursprungsnachweis in eine Freizone eingeführt und dort einer Behandlung oder Bearbeitung unterzogen werden, auf Antrag des Ausführers eine neue Warenverkehrsbescheinigung EUR.1 aus, wenn die Behandlung oder Bearbeitung den Bestimmungen dieses Übereinkommens entspricht.
-
-Anhang XI
-
-# Handel zwischen den EFTA-Staaten und der Tunesischen Republik
-
-###### Art. 1
-
-Erzeugnisse, die die Ursprungseigenschaft durch Anwendung der Vorschriften dieses Anhangs erworben haben, sind von der Kumulierung gemäss Artikel 3 der Anlage I ausgenommen.
-
-###### Art. 2 Kumulierung in einem EFTA-Staat
-
-Für die Zwecke der Durchführung des Artikels 2 Absatz 1 Buchstabe b der Anlage I gilt die in Tunesien vorgenommene Be- oder Verarbeitung als in einem EFTA-Staat vorgenommen, sofern die gewonnenen oder hergestellten Erzeugnisse anschliessend in einem EFTA-Staat be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach dieser Bestimmung in zwei oder mehr der betreffenden Länder gewonnen oder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse eines EFTA-Staates, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
-
-###### Art. 3 Kumulierung in Tunesien
-
-Für die Zwecke der Durchführung des Artikels 2 Absatz 1 Buchstabe b der Anlage I gilt die in einem EFTA-Staat vorgenommene Be- oder Verarbeitung als in Tunesien vorgenommen, sofern die gewonnenen oder hergestellten Erzeugnisse anschliessend in Tunesien be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach dieser Bestimmung in zwei oder mehr der betreffenden Länder gewonnen oder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse Tunesiens, wenn die Be- oder Verarbeitung über die in Artikel 6 Anlage I genannte Behandlung hinausgeht.
-
-###### Art. 4 Nachweis der Ursprungseigenschaft
-
-<sup>1.</sup> Unbeschadet des Artikels 16 Absätze 4 und 5 der Anlage I wird eine Warenverkehrsbescheinigung EUR.1 von den Zollbehörden eines EFTA-Staates oder Tunesiens ausgestellt, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse eines EFTA-Staates oder Tunesiens angesehen werden können und die übrigen Voraussetzungen der Anlage I erfüllen.
-
-<sup>2.</sup> Unbeschadet des Artikels 21 Absätze 2 und 3 der Anlage I kann eine Ursprungserklärung ausgefertigt werden, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse eines EFTA-Staates oder Tunesiens angesehen werden können und die übrigen Voraussetzungen der Anlage I erfüllen.
-
-###### Art. 5 Lieferantenerklärungen
-
-<sup>1.</sup> Wird in einem EFTA-Staat oder Tunesien eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung für Ursprungserzeugnisse ausgestellt bzw. ausgefertigt, bei deren Herstellung Waren aus Tunesien oder den EFTA-Staaten verwendet worden sind, die in diesen Ländern be- oder verarbeitet wurden, ohne die Präferenzursprungseigenschaft zu erwerben, so wird die für diese Waren nach Massgabe dieses Artikels abgegebene Lieferantenerklärung berücksichtigt.
-
-<sup>2.</sup> Die Lieferantenerklärung nach Absatz 1 dient als Nachweis für die in Tunesien oder den EFTA-Staaten an den betreffenden Waren vorgenommene Be- oder Verarbeitung im Hinblick auf die Entscheidung, ob die Erzeugnisse, bei deren Herstellung diese Waren verwendet worden sind, als Ursprungserzeugnisse der EFTA-Staaten oder Tunesiens gelten können und die übrigen Voraussetzungen der Anlage I erfüllen.
-
-<sup>3.</sup> Abgesehen von den Fällen des Absatzes 4 wird vom Lieferanten für jede Warensendung eine gesonderte Lieferantenerklärung in der in Anhang E vorgeschriebenen Form auf einem Blatt Papier ausgefertigt, das der Rechnung, dem Lieferschein oder einem anderen Handelspapier beigefügt wird, in dem die betreffenden Waren so genau bezeichnet sind, dass die Feststellung der Nämlichkeit möglich ist.
-
-<sup>4.</sup> Ein Lieferant, der regelmässig einen Kunden mit Waren beliefert, die in Tunesien oder den EFTA-Staaten erwartungsgemäss über einen längeren Zeitraum hinweg in der gleichen Weise be- oder verarbeitet werden sollen, kann eine einmalige Lieferantenerklärung (im Folgenden «Langzeit-Lieferantenerklärung» genannt) abgeben, die für alle weiteren Sendungen der betreffenden Waren gilt.
-
-Die Langzeit-Lieferantenerklärung gilt in der Regel bis zu einem Jahr nach dem Datum der Ausfertigung der Erklärung. Die Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, legen fest, unter welchen Voraussetzungen eine längere Geltungsdauer zulässig ist.
-
-Die Langzeit-Lieferantenerklärung wird vom Lieferanten in der in Anhang F vorgeschriebenen Form ausgefertigt; die betreffenden Waren müssen darin so genau bezeichnet sein, dass die Feststellung der Nämlichkeit möglich ist. Sie wird dem betreffenden Kunden vor der ersten Lieferung der Waren, auf die sich die Erklärung bezieht, oder zusammen mit dieser Lieferung zur Verfügung gestellt.
-
-Der Lieferant unterrichtet seinen Kunden unverzüglich, wenn die Langzeit-Lieferantenerklärung für die betreffenden Waren nicht mehr gilt.
-
-<sup>5.</sup> Die Lieferantenerklärungen nach den Absätzen 3 und 4 sind maschinenschriftlich oder gedruckt in einer der Sprachen, in denen das Abkommen abgefasst ist, nach den nationalen Rechtsvorschriften des Landes, in dem die Erklärung ausgefertigt wird, zu erstellen und vom Lieferanten eigenhändig zu unterzeichnen. Die Erklärung kann auch handschriftlich ausgefertigt werden; in diesem Fall ist sie mit Tinte in Druckschrift zu erstellen.
-
-<sup>6.</sup> Der die Erklärung ausfertigende Lieferant hat auf Verlangen der Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Richtigkeit der in der Erklärung gemachten Angaben vorzulegen.
-
-###### Art. 6 Belege
-
-Die Lieferantenerklärungen zum Nachweis der in den EFTA-Staaten oder Tunesien an den verwendeten Vormaterialien vorgenommenen Be- oder Verarbeitungen, wird, sofern sie in einem dieser Länder ausgefertigt wurde, einer der in Artikel 16 Absatz 3 und in Artikel 21 Absatz 5 der Anlage I und in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen zum Nachweis dafür gleichgestellt, dass Erzeugnisse, für die eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung vorliegt, tatsächlich als Ursprungserzeugnisse eines EFTA-Staates oder Tunesiens angesehen werden können und die übrigen Voraussetzungen gemäss Anlage I erfüllen.
-
-###### Art. 7 Aufbewahrung der Lieferantenerklärungen
-
-Ein Lieferant, der eine Lieferantenerklärung ausfertigt, hat Abschriften dieser Erklärung und der Rechnungen, Lieferscheine oder anderen Handelspapiere, denen diese Erklärung beiliegt, sowie die in Artikel 5 Absatz 6 genannten Unterlagen mindestens drei Jahre lang aufzubewahren.
-
-Ein Lieferant, der eine Langzeit-Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und der Rechnungen, Lieferscheine und anderen Handelspapiere, die sich auf die im Rahmen der betreffenden Erklärung an einen Kunden gelieferten Waren beziehen, sowie die in Artikel 5 Absatz 6 genannten Unterlagen mindestens drei Jahre lang aufzubewahren. Diese Frist beginnt mit dem Tag, an dem die Geltungsdauer der Langzeit-Lieferantenerklärung endet.
-
-###### Art. 8 Zusammenarbeit der Verwaltungen
-
-Um die ordnungsgemässe Anwendung dieses Anhangs zu gewährleisten, unterstützen die EFTA-Staaten und Tunesien einander über ihre Zollverwaltungen bei der Prüfung der Echtheit der Warenverkehrsbescheinigungen EUR.1, der Ursprungserklärungen und der Lieferantenerklärungen sowie der Richtigkeit der in diesen Nachweisen gemachten Angaben.
-
-###### Art. 9 Prüfung der Lieferantenerklärungen
-
-<sup>1.</sup> Eine nachträgliche Prüfung der Lieferantenerklärung bzw. der Langzeit-Lieferantenerklärung kann stichprobenweise oder immer dann erfolgen, wenn die Zollbehörden des Landes, in dem die Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt worden ist, begründete Zweifel an der Echtheit des Papiers oder der Richtigkeit der in dem Papier gemachten Angaben haben.
-
-<sup>2.</sup> Für die Zwecke der Durchführung des Absatzes 1 senden die Zollbehörden des in Absatz 1 genannten Landes die Lieferantenerklärung bzw. die Langzeit-Lieferantenerklärung und die Rechnungen, Lieferscheine oder anderen Handelspapiere, die sich auf die im Rahmen einer solchen Erklärung gelieferten Waren beziehen, an die Zollbehörden des Landes zurück, in dem die Erklärung ausgefertigt wurde, gegebenenfalls unter Angabe der sachlichen oder formalen Gründe, die ein Ersuchen um Prüfung rechtfertigen.
-
-Zur Begründung des Ersuchens um nachträgliche Prüfung übermitteln sie alle Unterlagen und teilen alle ihnen bekannten Umstände mit, die auf die Unrichtigkeit der in der Lieferantenerklärung bzw. Langzeit-Lieferantenerklärung gemachten Angaben schliessen lassen.
-
-<sup>3.</sup> Die Prüfung wird von den Zollbehörden des Landes durchgeführt, in dem die Lieferantenerklärung bzw. die Langzeit-Lieferantenerklärung ausgefertigt wurde. Sie sind befugt, zu diesem Zweck die Vorlage von Beweismitteln zu verlangen und jede Art von Überprüfung der Buchführung des Lieferanten oder sonstige von ihnen für zweckdienlich erachtete Kontrolle durchzuführen.
-
-<sup>4.</sup> Das Ergebnis dieser Prüfung ist den Zollbehörden, die um die Prüfung ersucht haben, so bald wie möglich mitzuteilen. Anhand dieses Ergebnisses muss sich eindeutig feststellen lassen, ob die in der Lieferantenerklärung bzw. Langzeit-Lieferantenerklärung gemachten Angaben richtig sind; ferner muss es den Zollbehörden möglich sein festzustellen, ob und inwieweit eine solche Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt werden konnte.
-
-###### Art. 10 Sanktionen
-
-Sanktionen werden gegen denjenigen angewandt, der ein Schriftstück mit sachlich falschen Angaben anfertigt oder anfertigen lässt, um die Präferenzbehandlung für ein Erzeugnis zu erlangen.
-
-###### Art. 11 Freizonen
-
-<sup>1.</sup> Die EFTA-Staaten und Tunesien treffen alle erforderlichen Massnahmen, um sicherzustellen, dass Erzeugnisse mit Ursprungsnachweis, die während ihrer Beförderung zeitweilig in einer Freizone in ihrem Gebiet verbleiben, dort nicht ausgetauscht oder anderen als den üblichen auf die Erhaltung eines guten Zustands gerichteten Behandlungen unterzogen werden.
-
-<sup>2.</sup> Abweichend von Absatz 1 stellen die zuständigen Behörden in Fällen, in denen Ursprungserzeugnisse eines EFTA-Staates oder Tunesiens mit Ursprungsnachweis in eine Freizone eingeführt und dort einer Behandlung oder Bearbeitung unterzogen werden, auf Antrag des Ausführers eine neue Warenverkehrsbescheinigung EUR.1 aus, wenn die Behandlung oder Bearbeitung den Bestimmungen dieses Übereinkommens entspricht.
-
-Anhang XII
-
-# Handel im Rahmen des Freihandelsabkommens unter den Arabischen Mittelmeerländern (Agadir-Abkommen)
-
-Erzeugnisse, die in den Partnerstaaten des Freihandelsabkommens unter den Arabischen Mittelmeerländern (Agadir-Abkommen) unter Verwendung von Vormaterialien der Kapitel 1 bis 24 des Harmonisierten Systems gewonnen oder hergestellt worden sind, werden aus der diagonalen Kumulierung mit den anderen Vertragsparteien ausgenommen, wenn der Handel mit diesen Vormaterialien nicht im Rahmen der Freihandelsabkommen zwischen dem Land der Endbestimmung und dem Ursprungsland der für die Herstellung dieser Erzeugnisse verwendeten Vormaterialien erleichtert wurde.
-
-Anhang A
-
-# Lieferantenerklärung für Waren, die in der Europäischen Union, in Algerien, Marokko oder Tunesien be‑ oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
-
-Die Lieferantenerklärung, deren Wortlaut nachstehend wiedergegeben ist, ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
-
-**Lieferantenerklärung**
-
-für Waren, die in der Europäischen Union, in Algerien, Marokko oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
-
-Ich, der Unterzeichner, Lieferant der in dem beigefügten Papier erfassten Waren, erkläre, dass:
-
-- 1. die nachstehenden Vormaterialen, die ihren Ursprung nicht in der Europäischen Union, Algerien, Marokko oder Tunesien haben, zur Herstellung der nachstehenden Waren in der Europäischen Union, Algerien, Marokko oder Tunesien verwendet worden sind:
-
-| Bezeichnung der<br>gelieferten Waren<sup>(1)</sup> | Beschreibung der verwendeten Vormaterialien ohne Ursprungseigenschaft | Position der verwendeten Vormaterialien ohne Ursprungseigenschaft<sup>(2)</sup> | Wert der verwendeten Vormaterialien ohne Ursprungseigenschaft<sup>(2) (3)</sup> |
+| Bezeichnung <br>der gelieferten <br>Waren<sup>(2)</sup> | Bezeichnung der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft | HS-Position der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft<sup>(3)</sup> | Wert der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft<sup>(3)(4)</sup> |
 |---|---|---|---|
-|  |  | Gesamt |  |
+| Gesamtwert |  |  |  |
 
-- 2 alle anderen in der Europäischen Union, Algerien, Marokko oder Tunesien zur Herstellung dieser Waren verwendeten Vormaterialien Ursprungserzeugnisse der Europäischen Union, Algeriens, Marokkos oder Tunesiens sind;
-- 3. die folgenden Waren ausserhalb der Europäischen Union, Algeriens, Marokkos oder Tunesiens in Übereinstimmung mit Artikel 11 der Anlage I zu dem Regionalen Übereinkommen über Pan-Europa-Mittelmeer-Präferenzursprungsregeln be- oder verarbeitet worden sind und dort insgesamt den folgenden Wertzuwachs erzielt haben:
+2. alle anderen in [betreffende Vertragspartei(en) angeben] zur Herstellung dieser Waren verwendeten Vormaterialien Ursprungserzeugnisse von [betreffende Vertragspartei(en) angeben] sind;
 
-| Bezeichnung der gelieferten Waren | Insgesamt ausserhalb der Europäischen Union,<br>Algeriens, Marokkos oder Tunesiens erzielter <br>Wertzuwachs<sup>(4)</sup> |
-|---|---|
-|  | (Ort, Datum) |
-|  | (Anschrift und Unterschrift des Lieferanten und Name des Unterzeichners der Erklärung in Druckschrift) |
+3. die folgenden Waren ausserhalb von [betreffende Vertragspartei(en) angeben] in Übereinstimmung mit Artikel 13 der Anlage I zu diesem Übereinkommen be- oder verarbeitet worden sind und dort insgesamt den folgenden Wertzuwachs erzielt haben:
 
-| <sup>(1)</sup> Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die Erklärung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig voneinander zu unterscheiden.*Beispiel:*Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert der bei der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten Angaben sind für jedes Modell getrennt aufzuführen, damit der Hersteller der Waschmaschine die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann. |
-|---|
-| <sup>(2)</sup> Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.*Beispiele:*Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Garne ohne Ursprungseigenschaft verwendet werden können. Verwendet ein Hersteller solcher Bekleidung in Algerien aus der Europäischen Union eingeführtes Gewebe, das dort durch Weben von Garn ohne Ursprungseigenschaft gewonnen oder hergestellt worden ist, so reicht es aus, wenn der Lieferant der Europäischen Union in seiner Erklärung das verwendete Vormaterial ohne Ursprungseigenschaft als Garn beschreibt; es ist nicht erforderlich, die HS-Position und den Wert dieses Garnes anzugeben.Ein Hersteller von Draht aus Eisen der HS-Position 7217, der zur Herstellung Eisenstäbe ohne Ursprungseigenschaft verwendet hat, sollte in der zweiten Spalte «Stäbe aus Eisen> angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf einen bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der Stäbe ohne Ursprungseigenschaft angegeben werden. |
-| <sup>(3)</sup> Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder nicht festgestellt werden kann, der erste feststellbare Preis, der in der Europäischen Union, in Algerien, Marokko oder Tunesien für diese Vormaterialien gezahlt worden ist. Der genaue Wert jedes verwendeten Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten Spalte aufgeführten Ware anzugeben. |
-| <sup>(4)</sup> «Wertzuwachs insgesamt» bedeutet alle ausserhalb der Europäischen Union, Algeriens, Marokkos oder Tunesiens angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien. Der genaue ausserhalb der Europäischen Union, Algeriens, Marokkos oder Tunesiens insgesamt erzielte Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben. |
-
-Anhang B
-
-# Langzeit-Lieferantenerklärung für Waren, die in der Europäischen Union, in Algerien, Marokko oder Tunesien be‑ oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
-
-Die Langzeit-Lieferantenerklärung, deren Wortlaut nachstehend wiedergegeben ist, ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
-
-**Langzeit-Lieferantenerklärung**
-
-für Waren, die in der Europäischen Union, in Algerien, Marokko oder Tunesien <br>be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
-
-Ich, der Unterzeichner, Lieferant der in dem beigefügten Papier erfassten Waren, die regelmässig an ......<sup>(1)</sup> geliefert werden, erkläre, dass:
-
-- 1. die nachstehenden Vormaterialen, die ihren Ursprung nicht in der Europäischen Union, Algerien, Marokko oder Tunesien haben, zur Herstellung der nachstehenden Waren in der Europäischen Union, Algerien, Marokko oder Tunesien verwendet worden sind:
-
-| Bezeichnung der<br>gelieferten Waren<sup>(2)</sup> | Beschreibung der verwendeten Vormaterialien ohne Ursprungseigenschaft | Position der verwendeten Vormaterialien ohne Ursprungseigenschaft<sup>(3)</sup> | Wert der verwendeten Vormaterialien ohne Ursprungseigenschaft<sup>(3) (4)</sup> |
-|---|---|---|---|
-|  |  | Gesamt |  |
-
-- 2. alle anderen in der Europäischen Union, Algerien, Marokko oder Tunesien zur Herstellung dieser Waren verwendeten Vormaterialien Ursprungserzeugnisse der Europäischen Union, Algeriens, Marokkos oder Tunesiens sind;
-- 3. die folgenden Waren ausserhalb der Europäischen Union, Algeriens, Marokkos oder Tunesiens in Übereinstimmung mit Artikel 11 der Anlage I zu dem Regionalen Übereinkommen über Pan-Europa-Mittelmeer-Präferenzursprungsregeln be- oder verarbeitet worden sind und dort insgesamt den folgenden Wertzuwachs erzielt haben:
-
-| Bezeichnung der gelieferten Waren | Insgesamt ausserhalb der Europäischen Union, <br>Algeriens, Marokkos oder Tunesiens erzielter <br>Wertzuwachs<sup>(5)</sup> |
-|---|---|
-
-Diese Erklärung gilt für alle weiteren Sendungen dieser Waren
-
-vom <sup>(6)</sup>
-
-Ich verpflichte mich, ......<sup>(1)</sup> unverzüglich zu unterrichten, wenn diese Erklärung nicht mehr gültig ist.
-
-(Ort, Datum)
-
-(Anschrift und Unterschrift des Lieferanten und Name des Unterzeichners der Erklärung in Druckschrift)
-
-| <sup>(1)</sup> Name und Anschrift des Empfängers der Waren. |
-|---|
-| <sup>(2)</sup> Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die Erklärung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig voneinander zu unterscheiden.*Beispiel:*Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert der bei der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten Angaben sind für jedes Modell getrennt aufzuführen, damit der Hersteller der Waschmaschine die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann. |
-| <sup>(3)</sup> Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.*Beispiele:*Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Garne ohne Ursprungseigenschaft verwendet werden können. Verwendet ein Hersteller solcher Bekleidung in Algerien aus der Europäischen Union eingeführtes Gewebe, das dort durch Weben von Garn ohne Ursprungseigenschaft gewonnen oder hergestellt worden ist, so reicht es aus, wenn der Lieferant der Europäischen Union in seiner Erklärung das verwendete Vormaterial ohne Ursprungseigenschaft als Garn beschreibt; es ist nicht erforderlich, die HS-Position und den Wert dieses Garnes anzugeben.Ein Hersteller von Draht aus Eisen der HS-Position 7217, der zur Herstellung Eisenstäbe ohne Ursprungseigenschaft verwendet hat, sollte in der zweiten Spalte «Stäbe aus Eisen» angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf einen bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der Stäbe ohne Ursprungseigenschaft angegeben werden. |
-| <sup>(4)</sup> Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder nicht festgestellt werden kann, der erste feststellbare Preis, der in der Europäischen Union, in Algerien, Marokko oder Tunesien für diese Vormaterialien gezahlt worden ist. Der genaue Wert jedes verwendeten Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten Spalte aufgeführten Ware anzugeben. |
-| <sup>(5)</sup> «Wertzuwachs insgesamt» bedeutet alle ausserhalb der Europäischen Union, Algeriens, Marokkos oder Tunesiens angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien. Der genaue ausserhalb der Europäischen Union, Algeriens, Marokkos oder Tunesiens insgesamt erzielte Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben. |
-| <sup>(6)</sup> Daten einsetzen. Die Geltungsdauer der Lieferantenerklärung sollte vorbehaltlich der Voraussetzungen, die von den Zollbehörden des Landes festgelegt werden, in dem die Erklärung ausgefertigt wird, normalerweise 12 Monate nicht überschreiten. |
-
-Anhang C
-
-# Lieferantenerklärung für Waren, die in Algerien, Marokko, Tunesien oder in der Türkei be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
-
-Die Lieferantenerklärung, deren Wortlaut nachstehend wiedergegeben ist, ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
-
-**Lieferantenerklärung**
-
-für Waren, die in Algerien, Marokko, Tunesien oder in der Türkei be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
-
-Ich, der Unterzeichner, Lieferant der in dem beigefügten Papier erfassten Waren, erkläre, dass:
-
-- 1. die nachstehenden Vormaterialen, die ihren Ursprungs nicht in Algerien, Marokko, Tunesien oder in der Türkei haben, zur Herstellung der nachstehenden Waren in Algerien, Marokko, Tunesien oder in der Türkei verwendet worden sind:
-
-| Bezeichnung der<br>gelieferten Waren<sup>(1)</sup> | Beschreibung der verwendeten Vormaterialien ohne Ursprungseigenschaft | Position der verwendeten Vormaterialien ohne Ursprungseigenschaft<sup>(2)</sup> | Wert der verwendeten Vormaterialien ohne Ursprungseigenschaft<sup>(2) (3)</sup> |
-|---|---|---|---|
-|  |  | Gesamt |  |
-
-- 2. alle anderen in Algerien, Marokko, Tunesien oder in der Türkei zur Herstellung dieser Waren verwendeten Vormaterialien Ursprungserzeugnisse Algeriens, Marokkos, Tunesiens oder der Türkei sind;
-- 3. die folgenden Waren ausserhalb Algeriens, Marokkos, Tunesiens oder der Türkei in Übereinstimmung mit Artikel 11 der Anlage I zu dem Regionalen Übereinkommen über Pan-Europa-Mittelmeer-Präferenzursprungsregeln be- oder verarbeitet worden sind und dort insgesamt den folgenden Wertzuwachs erzielt haben:
-
-| Bezeichnung der gelieferten Waren | Insgesamt ausserhalb Algeriens, Marokkos, Tunesiens oder der Türkei erzielter Wertzuwachs<sup>(4)</sup> |
-|---|---|
-|  | (Ort, Datum) |
-|  | (Anschrift und Unterschrift des Lieferanten und Name des Unterzeichners der Erklärung in Druckschrift) |
-
-| <sup>(1)</sup> Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die Erklärung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig voneinander zu unterscheiden.*Beispiel:*Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert der bei der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten Angaben sind für jedes Modell getrennt aufzuführen, damit der Hersteller der Waschmaschine die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann. |
-|---|
-| <sup>(2)</sup> Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.*Beispiele:*Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Garne ohne Ursprungseigenschaft verwendet werden können. Verwendet ein Hersteller solcher Bekleidung in Tunesien aus der Türkeieingeführtes Gewebe , das dort durch Weben von Garn ohne Ursprungseigenschaft gewonnen oder hergestellt worden ist, so reicht es aus, wenn der Lieferant der Türkei in seiner Erklärung das verwendete Vormaterial ohne Ursprungseigenschaft als Garn beschreibt; es ist nicht erforderlich, die HS-Position und den Wert dieses Garnes anzugeben.Ein Hersteller von Draht aus Eisen der HS-Position 7217, der zur Herstellung Eisenstäbe ohne Ursprungseigenschaft verwendet hat, sollte in der zweiten Spalte «Stäbe aus Eisen» angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf einen bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der Stäbe ohne Ursprungseigenschaft angegeben werden. |
-| <sup>(3)</sup> Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder nicht festgestellt werden kann, der erste feststellbare Preis, der in Algerien, Marokko, Tunesien oder in der Türkei für diese Vormaterialien gezahlt worden ist. Der genaue Wert jedes verwendeten Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten Spalte aufgeführten Ware anzugeben. |
-| <sup>(4)</sup> «Wertzuwachs insgesamt» bedeutet alle ausserhalb Algeriens, Marokkos, Tunesiens oder der Türkei angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien. Der genaue ausserhalb Algeriens, Marokkos, Tunesiens oder der Türkei insgesamt erzielte Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben. |
-
-Anhang D
-
-# Langzeit-Lieferantenerklärung für Waren, die in Algerien, Marokko, Tunesien oder in der Türkei be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
-
-Die Langzeit-Lieferantenerklärung, deren Wortlaut nachstehend wiedergegeben ist, ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
-
-**Langzeit-Lieferantenerklärung**
-
-für Waren, die in Algerien, Marokko, Tunesien oder in der Türkei be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
-
-Ich, der Unterzeichner, Lieferant der in dem beigefügten Papier erfassten Waren, die regelmässig an ......<sup>(1)</sup> geliefert werden, erkläre, dass:
-
-- 1. die nachstehenden Vormaterialen, die ihren Ursprung nicht in Algerien, Marokko, Tunesien oder in der Türkei haben, zur Herstellung der nachstehenden Waren in der Türkei, Algerien, Marokko oder Tunesien verwendet worden sind:
-
-| Bezeichnung der<br>gelieferten Waren<sup>(2)</sup> | Beschreibung der verwendeten Vormaterialien ohne Ursprungseigenschaft | Position der verwendeten Vormaterialien ohne Ursprungseigenschaft<sup>(3)</sup> | Wert der verwendeten Vormaterialien ohne Ursprungseigenschaft<sup>(3) (4)</sup> |
-|---|---|---|---|
-|  |  | Gesamt |  |
-
-- 2. alle anderen in Algerien, Marokko, Tunesien oder in der Türkei zur Herstellung dieser Waren verwendeten Vormaterialien Ursprungserzeugnisse Algeriens, Marokkos, Tunesiens oder der Türkei sind;
-- 3. die folgenden Waren ausserhalb Algeriens, Marokkos, Tunesiens oder der Türkei in Übereinstimmung mit Artikel 11 der Anlage I zu dem Regionalen Übereinkommen über Pan-Europa-Mittelmeer-Präferenzursprungsregeln be- oder verarbeitet worden sind und dort insgesamt den folgenden Wertzuwachs erzielt haben:
-
-| Bezeichnung der gelieferten Waren | Insgesamt ausserhalb Algeriens, Marokkos, Tunesiens oder der Türkei erzielter Wertzuwachs<sup>(5)</sup> |
-|---|---|
-
-Diese Erklärung gilt für alle weiteren Sendungen dieser Waren
-
-vom ............................................................................<sup>(6)</sup>
-
-Ich verpflichte mich, ......<sup>(1)</sup> unverzüglich zu unterrichten, wenn diese Erklärung nicht mehr gültig ist.
-
-(Ort, Datum)
-
-(Anschrift und Unterschrift des Lieferanten und Name des Unterzeichners der Erklärung in Druckschrift)
-
-| <sup>(1)</sup> Name und Anschrift des Empfängers der Waren. |
-|---|
-| <sup>(2)</sup> Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die Erklärung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig voneinander zu unterscheiden.*Beispiel:*Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert der bei der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten Angaben sind für jedes Modell getrennt aufzuführen, damit der Hersteller der Waschmaschine die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann. |
-| <sup>(3)</sup> Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.*Beispiele:*Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Garne ohne Ursprungseigenschaft verwendet werden können. Verwendet ein Hersteller solcher Bekleidung in Tunesien aus der Türkei eingeführte Gewebe, das dort durch Weben von Garn ohne Ursprungseigenschaft gewonnen oder hergestellt worden ist, so reicht es aus, wenn der Lieferant der Türkei in seiner Erklärung das verwendete Vormaterial ohne Ursprungseigenschaft als Garn beschreibt; es ist nicht erforderlich, die HS-Position und den Wert dieses Garnes anzugeben.Ein Hersteller von Draht aus Eisen der HS-Position 7217, der zur Herstellung Eisenstäbe ohne Ursprungseigenschaft verwendet hat, sollte in der zweiten Spalte «Stäbe aus Eisen» angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf einen bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der Stäbe ohne Ursprungseigenschaft angegeben werden. |
-| <sup>(4)</sup> Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder nicht festgestellt werden kann, der erste feststellbare Preis, der in Algerien, Marokko, Tunesien oder in der Türkei für diese Vormaterialien gezahlt worden ist. Der genaue Wert jedes verwendeten Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten Spalte aufgeführten Ware anzugeben. |
-| <sup>(5)</sup> «Wertzuwachs insgesamt» bedeutet alle ausserhalb Algeriens, Marokkos, Tunesiens oder der Türkei angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien. Der genaue ausserhalb Algeriens, Marokkos, Tunesiens oder der Türkei insgesamt erzielte Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben. |
-| <sup>(6)</sup> Daten einsetzen. Die Geltungsdauer der Lieferantenerklärung sollte vorbehaltlich der Voraussetzungen, die von den Zollbehörden des Landes festgelegt werden, in dem die Erklärung ausgefertigt wird, normalerweise 12 Monate nicht überschreiten. |
-
-Anhang E
-
-# Lieferantenerklärung für Waren, die in einem EFTA-Staat oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
-
-Die Lieferantenerklärung, deren Wortlaut nachstehend wiedergegeben ist, ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
-
-**Lieferantenerklärung**
-
-Lieferantenerklärung für Waren, die in einem EFTA-Staat oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
-
-Ich, der Unterzeichner, Lieferant der in dem beigefügten Papier erfassten Waren, erkläre, dass:
-
-- 1. die nachstehenden Vormaterialen, die ihren Ursprung nicht in einem EFTA-Staat oder Tunesien haben, zur Herstellung der nachstehenden Waren in einem EFTA-Staat oder Tunesien verwendet worden sind:
-
-| Bezeichnung der<br>gelieferten Waren<sup>(1)</sup> | Beschreibung der verwendeten Vormaterialien ohne Ursprungseigenschaft | Position der verwendeten Vormaterialien ohne Ursprungseigenschaft<sup>(2)</sup> | Wert der verwendeten Vormaterialien ohne Ursprungseigenschaft<sup>(2) (3)</sup> |
-|---|---|---|---|
-|  |  | Gesamt |  |
-
-- 2. alle anderen in einem EFTA-Staat oder Tunesien zur Herstellung dieser Waren verwendeten Vormaterialien Ursprungserzeugnisse eines EFTA-Staats oder Tunesiens sind;
-- 3. die folgenden Waren ausserhalb der EFTA-Staaten oder Tunesiens in Übereinstimmung mit Artikel 11 der Anlage I zu dem Regionalen Übereinkommen über Pan-Europa-Mittelmeer-Präferenzursprungsregeln be- oder verarbeitet worden sind und dort insgesamt den folgenden Wertzuwachs erzielt haben:
-
-| Bezeichnung der gelieferten Waren | Insgesamt ausserhalb Algeriens, Marokkos, Tunesiens oder der Türkei erzielter Wertzuwachs<sup>(4)</sup> |
-|---|---|
-|  | (Ort, Datum) |
-|  | (Anschrift und Unterschrift des Lieferanten und Name des Unterzeichners der Erklärung in Druckschrift) |
-
-| <sup>(1)</sup> Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die Erklärung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig voneinander zu unterscheiden.*Beispiel:*Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert der bei der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten Angaben sind für jedes Modell getrennt aufzuführen, damit der Hersteller der Waschmaschine die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann. |
-|---|
-| <sup>(2)</sup> Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.*Beispiele:*Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Garne ohne Ursprungseigenschaft verwendet werden können. Verwendet ein Hersteller solcher Bekleidung in Tunesien aus einem EFTA-Staat eingeführtes Gewebe, das dort durch Weben von Garn ohne Ursprungseigenschaft gewonnen oder hergestellt worden ist, so reicht es aus, wenn der Lieferant des EFTA-Staates in seiner Erklärung das verwendete Vormaterial ohne Ursprungseigenschaft als Garn beschreibt; es ist nicht erforderlich, die HS-Position und den Wert dieses Garnes anzugeben.Ein Hersteller von Draht aus Eisen der HS-Position 7217, der zur Herstellung Eisenstäbe ohne Ursprungseigenschaft verwendet hat, sollte in der zweiten Spalte «Stäbe aus Eisen» angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf einen bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der Stäbe ohne Ursprungseigenschaft angegeben werden. |
-| <sup>(3)</sup> Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder nicht festgestellt werden kann, der erste feststellbare Preis, der in einem EFTA-Staat oder Tunesien für diese Vormaterialien gezahlt worden ist. Der genaue Wert jedes verwendeten Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten Spalte aufgeführten Ware anzugeben. |
-| <sup>(4)</sup> «Wertzuwachs insgesamt» bedeutet alle ausserhalb eines EFTA-Staats oder Tunesiens angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien. Der genaue ausserhalb eines EFTA-Staats oder Tunesiens insgesamt erzielte Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben. |
-
-Anhang F
-
-# Langzeit-Lieferantenerklärung für Waren, die in einem EFTA‑Staat oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
-
-Die Langzeit-Lieferantenerklärung, deren Wortlaut nachstehend wiedergegeben ist, ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
-
-**Langzeit-Lieferantenerklärung**
-
-für Waren, die in einem EFTA-Staat oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
-
-Ich, der Unterzeichner, Lieferant der in dem beigefügten Papier erfassten Waren, die regelmässig an ......<sup>(1)</sup> geliefert werden, erkläre, dass:
-
-- 1. die nachstehenden Vormaterialen, die ihren Ursprung nicht in einem EFTA-Staat oder Tunesien haben, zur Herstellung der nachstehenden Waren in einem EFTA-Staat oder Tunesien verwendet worden sind:
-
-| Bezeichnung der<br>gelieferten Waren<sup>(2)</sup> | Beschreibung der verwendeten Vormaterialien ohne Ursprungseigenschaft | HS-Position der verwendeten Vormaterialien ohne Ursprungseigenschaft<sup>(3)</sup> | Wert der verwendeten Vormaterialien ohne Ursprungseigenschaft<sup>(3) (4)</sup> |
-|---|---|---|---|
-|  |  | Gesamt |  |
-
-- 2. alle anderen in einem EFTA-Staat oder Tunesien zur Herstellung dieser Waren verwendeten Vormaterialien Ursprungserzeugnisse eines EFTA-Staats oder Tunesiens sind;
-- 3. die folgenden Waren ausserhalb eines EFTA-Staats oder Tunesiens in Übereinstimmung mit Artikel 11 der Anlage I zu dem Regionalen Übereinkommen über Pan-Europa-Mittelmeer-Präferenzursprungsregeln be- oder verarbeitet worden sind und dort insgesamt den folgenden Wertzuwachs erzielt haben:
-
-| Bezeichnung der gelieferten Waren | Ausserhalb eines EFTA-Staats oder Tunesiens <br>erzielter Wertzuwachs insgesamt<sup>(5)</sup> |
+| Bezeichnung der gelieferten Waren | Ausserhalb von [betreffende Vertragspartei(en) angeben] insgesamt erzielter Wertzuwachs<sup>(5)</sup> |
 |---|---|
 
 Diese Erklärung gilt für alle weiteren Sendungen dieser Waren
@@ -3012,23 +1712,1027 @@ vom
 
 bis zum <sup>(6)</sup>
 
-Ich verpflichte mich, ......<sup>(1)</sup> unverzüglich zu unterrichten, wenn diese Erklärung nicht mehr gültig ist.
+Ich verpflichte mich, <sup>(1)</sup> unverzüglich zu unterrichten, wenn diese Erklärung nicht mehr gültig ist.
 
-(Ort, Datum)
-
-(Anschrift und Unterschrift des Lieferanten und Name des Unterzeichners der Erklärung in Druckschrift)
-
-| <sup>(1)</sup> Name und Anschrift des Empfängers der Waren. |
+| (Ort und Datum) |
 |---|
-| <sup>(2)</sup> Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die Erklärung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig voneinander zu unterscheiden.*Beispiel:*Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert der bei der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten Angaben sind für jedes Modell getrennt aufzuführen, damit der Hersteller der Waschmaschine die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann. |
-| <sup>(3)</sup> Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.*Beispiele:*Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Garne ohne Ursprungseigenschaft verwendet werden können. Verwendet ein Hersteller solcher Bekleidung in Tunesien aus einem EFTA-Staat eingeführtes Gewebe, das dort durch Weben von Garn ohne Ursprungseigenschaft gewonnen oder hergestellt worden ist, so reicht es aus, wenn der Lieferant des EFTA-Staats in seiner Erklärung das verwendete Vormaterial ohne Ursprungseigenschaft als Garn beschreibt; es ist nicht erforderlich, die HS-Position und den Wert dieses Garnes anzugeben.Ein Hersteller von Draht aus Eisen der HS-Position 7217, der zur Herstellung Eisenstäbe ohne Ursprungseigenschaft verwendet hat, sollte in der zweiten Spalte «Stäbe aus Eisen» angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf einen bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der Stäbe ohne Ursprungseigenschaft angegeben werden. |
-| <sup>(4)</sup> Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder nicht festgestellt werden kann, der erste feststellbare Preis, der in einem EFTA-Staat oder Tunesien für diese Vormaterialien gezahlt worden ist. Der genaue Wert jedes verwendeten Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten Spalte aufgeführten Ware anzugeben. |
-| <sup>(5)</sup> «Wertzuwachs insgesamt» bedeutet alle ausserhalb eines EFTA-Staats oder Tunesiens angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien. Der genaue ausserhalb eines EFTA-Staats oder Tunesiens insgesamt erzielte Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben. |
-| <sup>(6)</sup> Daten einsetzen. Die Geltungsdauer der Langzeit-Lieferantenerklärung sollte vorbehaltlich der Voraussetzungen, die von den Zollbehörden des Landes festgelegt werden, in dem die Erklärung ausgefertigt wird, normalerweise 12 Monate nicht überschreiten. |
+| (Anschrift und Unterschrift des Lieferanten sowie Name des Unterzeichners der Erklärung in Druckschrift) |
 
-[^1]: SR 0.632.231.3
-[^2]: SR 0.632.11
-[^3]: BBl 1992 IV 553
-[^4]: Aufgrund der Zollunion zwischen Liechtenstein und der Schweiz gelten Produkte mit Ursprung in Liechtenstein als Produkte mit Ursprung in der Schweiz.
-[^5]: Das Fürstentum Liechtenstein bildet mit der Schweiz eine Zollunion und ist Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum.
-[^6]: SR 0.632.21
+- <sup>(1)</sup> Name und Anschrift des Empfängers der Waren
+- <sup>(2)</sup> Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die Erklärung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig voneinander zu unterscheiden.
+- *Beispiel*
+- Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert der bei der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten Angaben sind für jedes Modell getrennt aufzuführen, damit der Hersteller der Waschmaschinen die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann.
+- <sup>(3)</sup> Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.
+- *Beispiele*
+- Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Weben mit Konfektionieren (einschliesslich Zuschneiden) zulässig ist. Verwendet ein Hersteller solcher Bekleidung in einer Vertragspartei aus der Europäischen Union eingeführtes Gewebe, das dort durch Weben von Garn ohne Ursprungseigenschaft hergestellt worden ist, so reicht es aus, wenn der Lieferant der Europäischen Union in seiner Erklärung das verwendete Garn ohne Ursprungseigenschaft beschreibt; es ist nicht erforderlich, die HS-Position und den Wert dieses Garns anzugeben. Ein Hersteller von Draht aus Eisen der HS-Position 7217, der zur Herstellung Eisenstäbe ohne Ursprungseigenschaft verwendet hat, sollte in der zweiten Spalte «Stäbe aus Eisen» angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf einen bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der Stäbe ohne Ursprungseigenschaft angegeben werden.
+- <sup>(4)</sup> «Wert der Vormaterialien» ist der Zollwert der verwendeten Vormaterialien ohne Ursprungseigenschaft zum Zeitpunkt der Einfuhr oder, wenn der Zollwert nicht bekannt ist oder nicht festgestellt werden kann, der erste feststellbare Preis, der in [den Namen der betreffenden Vertragspartei(en) angeben] für die Vormaterialien gezahlt wird. Der genaue Wert jedes Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten Spalte aufgeführten Ware anzugeben.
+- <sup>(5)</sup> «Wertzuwachs insgesamt» bedeutet alle ausserhalb von [betreffende Vertragspartei(en) angeben] angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien. Der genaue insgesamt ausserhalb von [betreffende Vertragspartei(en) angeben] erzielte Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben.
+- <sup>(6)</sup> Daten einsetzen. Die Geltungsdauer der Langzeit-Lieferantenerklärung sollte vorbehaltlich der Voraussetzungen, die von den Zollbehörden des Landes festgelegt werden, in dem die Erklärung ausgefertigt wird, normalerweise 24 Monate nicht überschreiten.
+
+Anhang VIII
+
+# Liste der Vertragsparteien, die von der Möglichkeit der Ausdehnung der Anwendung von Artikel 7 Absatz 3 auf die Einfuhr von Erzeugnissen der Kapitel 50 bis 63 des harmonisierten Systems Gebrauch gemacht haben
+
+Die von dieser Möglichkeit Gebrauch machenden Vertragsparteien sind nachstehend aufgeführt:
+
+[...]
+
+Anlage II
+
+# Besondere Bestimmungen mit Ausnahmen zu den in Anlage I festgelegten Bestimmungen
+
+## Inhaltsverzeichnis
+
+### Einziger Artikel
+
+Anhang I Handel zwischen der Europäischen Union und den Teilnehmern des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union
+
+Anhang II Handel zwischen der Europäischen Union und der Demokratischen Volksrepublik Algerien
+
+Anhang III Handel zwischen der Europäischen Union und dem Königreich Marokko
+
+Anhang IV Handel zwischen der Europäischen Union und der Tunesischen Republik
+
+Anhang V Handel zwischen der Republik Türkei und den Teilnehmern des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union
+
+Anhang VI Handel zwischen der Republik Türkei und dem Königreich Marokko
+
+Anhang VII Handel zwischen der Republik Türkei und der Tunesischen Republik
+
+Anhang VIII Handel zwischen den EFTA-Staaten und der Tunesischen Republik
+
+Anhang IX Handel im Rahmen des Abkommens über die Einrichtung einer Freihandelszone unter den arabischen Mittelmeerländern (Agadir-Abkommen)
+
+Anhang X Handel im Rahmen des Mitteleuropäischen Freihandelsabkommens (CEFTA), an dem die Republik Moldau und die Teilnehmer des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union beteiligt sind
+
+Anhang A Lieferantenerklärung für Waren, die in der Europäischen Union, in Algerien, Marokko oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
+
+Anhang B Langzeit-Lieferantenerklärung für Waren, die in der Europäischen Union, in Algerien, Marokko oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
+
+Anhang C Lieferantenerklärung für Waren, die in der Türkei, Algerien, Marokko oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
+
+Anhang D Langzeit-Lieferantenerklärung für Waren, die in der Türkei, Algerien, Marokko oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
+
+Anhang E Lieferantenerklärung für Waren, die in einem EFTA-Staat oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
+
+Anhang F Langzeit-Lieferantenerklärung für Waren, die in einem EFTA-Staat oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
+
+Anhang G Lieferantenerklärung für Waren, die in den CEFTA-Parteien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
+
+Anhang H Langzeit-Lieferantenerklärung für Waren, die in den CEFTA-Parteien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
+
+### Einziger Artikel
+
+Diese Anlage enthält vor dem 1. Januar 2019 vereinbarte besondere Bestimmungen, die zwischen einzelnen Vertragsparteien anwendbar sind und Ausnahmen zu den in Anlage I festgelegten Bestimmungen enthalten.
+
+Anhang I
+
+# Handel zwischen der Europäischen Union und den Teilnehmern des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union
+
+###### Art. 1
+
+Die nachstehend aufgeführten Erzeugnisse sind von der Kumulierung gemäss Artikel 7 der Anlage I ausgeschlossen, wenn:
+
+- a)
+  das Land der Endbestimmung die Europäische Union ist, und:
+  - i) die bei der Herstellung dieser Erzeugnisse verwendeten Vormaterialien Ursprungserzeugnisse eines der Teilnehmer des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union sind, oder
+  - ii) diese Erzeugnisse ihre Ursprungseigenschaft aufgrund von Be- oder Verarbeitungen in einem der Teilnehmer des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union erworben haben;
+
+oder
+
+- b)
+  das Land der Endbestimmung eines der Teilnehmer des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union ist, und:
+  - i) die bei der Herstellung dieser Erzeugnisse verwendeten Vormaterialien Ursprungserzeugnisse der Europäischen Union sind, oder
+  - ii) diese Erzeugnisse ihre Ursprungseigenschaft aufgrund von Be- oder Verarbeitungen in der Europäischen Union erworben haben.
+
+| KN-Code | Warenbezeichnung |
+|---|---|
+| 1704 90 99 | Andere Zuckerwaren ohne Kakaogehalt |
+| 1806 10 30<br>1806 10 90 | Schokolade und andere kakaohaltige Lebensmittelzubereitungen – Kakaopulver mit Zusatz von Zucker oder anderen Süssmitteln:– – mit einem Gehalt an Saccharose (einschliesslich Invertzucker als Saccharose berechnet) oder Isoglucose (als Saccharose berechnet) von 65 GHT oder mehr, jedoch weniger als 80 GHT– – mit einem Gehalt an Saccharose (einschliesslich Invertzucker als Saccharose berechnet) oder Isoglucose (als Saccharose berechnet) von 80 GHT oder mehr |
+| 1806 20 95 | – Andere kakaohaltige Lebensmittelzubereitungen in Blöcken, Stangen oder Riegeln mit einem Gewicht von mehr als 2 kg oder flüssig, pastenförmig, als Pulver, Granulat oder in ähnlicher Form, in Behältnissen oder unmittelbaren Umschliessungen mit einem Inhalt von mehr als 2 kg– – andere– – – andere |
+| 1901 90 99 | Lebensmittelzubereitungen aus Mehl, Grütze, Griess, Stärke oder Malzextrakt, ohne Gehalt an Kakao oder mit einem Gehalt an Kakao, berechnet als vollständig entfetteter Kakao, von weniger als 40 GHT, anderweit weder genannt noch inbegriffen; Lebensmittelzubereitungen aus Waren der Positionen 0401 bis 0404, ohne Gehalt an Kakao oder mit einem Gehalt an Kakao, berechnet als vollständig entfetteter Kakao, von weniger als 5 GHT, anderweit weder genannt noch inbegriffen:– andere– – andere (als Malzextrakt):– – – andere |
+| 2101 12 98 | Andere Zubereitungen auf der Grundlage von Kaffee |
+| 2101 20 98 | Andere Zubereitungen auf der Grundlage von Tee oder Mate |
+| 2106 90 59 | Lebensmittelzubereitungen, anderweit weder genannt noch inbegriffen – andere– – andere |
+| 2106 90 98 | Lebensmittelzubereitungen, anderweit weder genannt noch inbegriffen:– andere (als Eiweisskonzentrate und texturierte Eiweissstoffe):– – andere– – – andere |
+| 3302 10 29 | Mischungen von Riechstoffen und Mischungen (einschliesslich alkoholische Lösungen) auf der Grundlage eines oder mehrerer dieser Stoffe, von der als Rohstoffe für die Industrie verwendeten Art; andere Zubereitungen auf der Grundlage von Riechstoffen von der zum Herstellen von Getränken verwendeten Art:– von der in der Lebensmittel- oder Getränkeindustrie verwendeten Art:– – von der in der Getränkeindustrie verwendeten Art:– – – Zubereitungen, die alle charakteristischen Aromastoffe eines Getränks enthalten:– – – – mit einem vorhandenen Alkoholgehalt von mehr als 0,5 % vol– – – – andere:– – – – – kein Milchfett und keine Saccharose, Isoglucose, Stärke oder Glucose enthaltend, oder weniger als 1,5 GHT Milchfett, 5 GHT Saccharose oder Isoglucose, 5 GHT Glucose oder Stärke enthaltend– – – – – andere |
+
+Anhang II
+
+# Handel zwischen der Europäischen Union und der Demokratischen Volksrepublik Algerien
+
+###### Art. 1
+
+Erzeugnisse, die die Ursprungseigenschaft durch Anwendung der Bestimmungen dieses Anhangs erworben haben, sind von der Kumulierung gemäss Artikel 7 der Anlage I ausgenommen.
+
+###### Art. 2 Kumulierung in der Europäischen Union
+
+Für die Zwecke des Artikels 2 Buchstabe b der Anlage I gilt die in Marokko, Algerien oder Tunesien vorgenommene Be- oder Verarbeitung als in der Europäischen Union vorgenommen, sofern die hergestellten Erzeugnisse anschliessend in der Europäischen Union be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach Artikel 2 Buchstabe b der Anlage I in zwei oder mehr der betreffenden Länder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse der Europäischen Union, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
+
+###### Art. 3 Kumulierung in Algerien
+
+Für die Zwecke des Artikels 2 Buchstabe b der Anlage I gilt die in der Europäischen Union, Marokko oder Tunesien vorgenommene Be- oder Verarbeitung als in Algerien vorgenommen, sofern die hergestellten Erzeugnisse anschliessend in Algerien be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach Artikel 2 Buchstabe b der Anlage I in zwei oder mehr der betreffenden Länder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse Algeriens, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
+
+###### Art. 4 Ursprungsnachweise
+
+<sup>1.</sup> Unbeschadet des Artikels 20 Absätze 4 und 5 der Anlage I wird eine Warenverkehrsbescheinigung EUR.1 von den Zollbehörden eines Mitgliedstaats der Europäischen Union oder Algeriens ausgestellt, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse der Europäischen Union oder Algeriens angesehen werden können und die übrigen Voraussetzungen gemäss Anlage I dieses Übereinkommens erfüllt sind.
+
+<sup>2.</sup> Unbeschadet des Artikels 18 Absätze 2 und 3 der Anlage I kann eine Ursprungserklärung ausgefertigt werden, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse der Europäischen Union oder Algeriens angesehen werden können und die übrigen Voraussetzungen der Anlage I dieses Übereinkommens erfüllt sind.
+
+###### Art. 5 Lieferantenerklärung
+
+<sup>1.</sup> Wird in der Europäischen Union oder Algerien eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung für Ursprungserzeugnisse ausgestellt bzw. ausgefertigt, bei deren Herstellung Waren aus Algerien, Marokko, Tunesien oder der Europäischen Union verwendet worden sind, die in diesen Ländern be- oder verarbeitet wurden, ohne die Präferenzursprungseigenschaft zu erwerben, so wird die für diese Waren nach Massgabe dieses Artikels abgegebene Lieferantenerklärung berücksichtigt.
+
+<sup>2.</sup> Die Lieferantenerklärung nach Absatz 1 dient als Nachweis für die in Algerien, Marokko, Tunesien oder der Europäischen Union an den betreffenden Waren vorgenommene Be- oder Verarbeitung im Hinblick auf die Entscheidung, ob die Erzeugnisse, bei deren Herstellung diese Waren verwendet worden sind, als Ursprungserzeugnisse der Europäischen Union oder Algeriens gelten können und die übrigen Voraussetzungen dieses Übereinkommens erfüllt sind.
+
+<sup>3.</sup> Abgesehen von den in Absatz 4 genannten Fällen wird vom Lieferanten für jede Warensendung eine gesonderte Lieferantenerklärung in der in Anhang A vorgeschriebenen Form auf einem Blatt Papier ausgefertigt, das der Rechnung, dem Lieferschein oder einem anderen Handelspapier beigefügt wird, in dem die betreffenden Waren so genau bezeichnet sind, dass die Feststellung der Nämlichkeit möglich ist.
+
+<sup>4.</sup> Ein Lieferant, der regelmässig einen Kunden mit Waren beliefert, die in Algerien, Marokko, Tunesien oder der Europäischen Union über einen längeren Zeitraum hinweg in der gleichen Weise be- oder verarbeitet werden sollen, kann eine einmalige Lieferantenerklärung (im Folgenden «Langzeit-Lieferantenerklärung») abgeben, die für alle weiteren Sendungen der betreffenden Waren gilt.
+
+Die Langzeit-Lieferantenerklärung gilt in der Regel bis zu ein Jahr nach dem Datum der Ausfertigung der Erklärung. Die Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, legen fest, unter welchen Voraussetzungen eine längere Geltungsdauer zulässig ist.
+
+Die Langzeit-Lieferantenerklärung wird vom Lieferanten in der in Anhang B vorgeschriebenen Form ausgefertigt; die betreffenden Waren müssen darin so genau bezeichnet sein, dass die Feststellung der Nämlichkeit möglich ist. Sie wird dem Kunden vor der ersten Lieferung der Waren, auf die sich die Erklärung bezieht, oder zusammen mit dieser Lieferung zur Verfügung gestellt.
+
+Der Lieferant unterrichtet seinen Kunden unverzüglich, wenn die Langzeit-Lieferantenerklärung für die betreffenden Waren nicht mehr gilt.
+
+<sup>5.</sup> Die Lieferantenerklärung nach den Absätzen 3 und 4 ist maschinenschriftlich oder gedruckt in einer der Sprachen, in denen das Abkommen abgefasst ist, nach dem nationalen Recht des Landes, in dem die Erklärung ausgefertigt wird, zu erstellen und vom Lieferanten eigenhändig zu unterzeichnen. Die Erklärung kann auch handschriftlich ausgefertigt werden; in diesem Fall ist sie mit Tinte in Druckschrift zu erstellen.
+
+<sup>6.</sup> Der die Erklärung ausfertigende Lieferant legt auf Verlangen der Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Richtigkeit der Angaben in der Erklärung vor.
+
+###### Art. 6 Nachweise
+
+Die Lieferantenerklärung zum Nachweis der in der Europäischen Union, Tunesien, Marokko oder Algerien an den verwendeten Vormaterialien vorgenommenen Be- oder Verarbeitungen, wird, sofern sie in einem dieser Länder ausgefertigt worden ist, einer der in Artikel 20 Absatz 3 und in Artikel 18 Absatz 3 der Anlage I und in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen zum Nachweis dafür gleichgestellt, dass Erzeugnisse, für die eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung vorliegt, tatsächlich als Ursprungserzeugnisse der Europäischen Union oder Algeriens angesehen werden können und die übrigen Voraussetzungen gemäss Anlage I dieses Übereinkommens erfüllt sind.
+
+###### Art. 7 Prüfung der Lieferantenerklärung
+
+Ein Lieferant, der eine Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und der Rechnung, der Lieferscheine oder anderer Handelspapiere, denen diese Erklärung beiliegt, sowie die in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen mindestens drei Jahre lang aufzubewahren.
+
+Ein Lieferant, der eine Langzeit-Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und der Rechnungen, Lieferscheine und anderen Handelspapiere, die sich auf die im Rahmen der betreffenden Erklärung an einen Kunden gelieferten Waren beziehen, sowie die in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen mindestens drei Jahre lang aufzubewahren. Diese Frist beginnt mit dem Tag, an dem die Geltungsdauer der Langzeit-Lieferantenerklärung endet.
+
+###### Art. 8 Zusammenarbeit der Verwaltungen
+
+Um die ordnungsgemässe Anwendung dieses Anhangs zu gewährleisten, unterstützen die Europäische Union und Algerien einander über ihre Zollverwaltungen bei der Prüfung der Echtheit der Warenverkehrsbescheinigungen EUR.1, der Ursprungserklärungen sowie der Richtigkeit der Angaben in diesen Nachweisen.
+
+###### Art. 9 Prüfung der Lieferantenerklärungen
+
+<sup>1.</sup> Eine nachträgliche Prüfung der Lieferantenerklärung bzw. der Langzeit-Lieferantenerklärung kann stichprobenweise oder immer dann erfolgen, wenn die Zollbehörden des Landes, in dem die Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt worden ist, begründete Zweifel an der Echtheit des Papiers oder der Richtigkeit der Angaben in dem Papier haben.
+
+<sup>2.</sup> Für die Zwecke des Absatzes 1 senden die Zollbehörden des in Absatz 1 genannten Landes die Lieferantenerklärung und die Rechnungen, die Lieferscheine oder die anderen Handelspapiere, denen die Erklärung beigefügt ist, an die Zollbehörden des Landes zurück, in dem die Erklärung ausgefertigt wurde, gegebenenfalls unter Angabe der sachlichen oder formalen Gründe, die ein Ersuchen um Prüfung rechtfertigen.
+
+Zur Begründung des Ersuchens um nachträgliche Prüfung übermitteln sie alle Unterlagen und teilen alle ihnen bekannten Umstände mit, die auf die Unrichtigkeit der Angaben in der Erklärung schliessen lassen.
+
+<sup>3.</sup> Die Prüfung wird von den Zollbehörden des Landes durchgeführt, in dem die Lieferantenerklärung ausgefertigt wurde. Diese sind berechtigt, zu diesem Zweck die Vorlage von Beweismitteln zu verlangen und jede Art von Überprüfung der Buchführung des Lieferanten oder sonstige von ihnen für zweckdienlich erachtete Kontrollen durchzuführen.
+
+<sup>4.</sup> Das Ergebnis dieser Prüfung ist den Zollbehörden, die um die Prüfung ersucht haben, so bald wie möglich mitzuteilen. Anhand dieses Ergebnisses muss sich eindeutig feststellen lassen, ob die Angaben in der Lieferantenerklärung richtig sind; ferner muss es den Zollbehörden möglich sein festzustellen, ob und inwieweit die Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt werden konnte.
+
+###### Art. 10 Sanktionen
+
+Sanktionen werden gegen denjenigen angewandt, der ein Schriftstück mit sachlich falschen Angaben anfertigt oder anfertigen lässt, um die Präferenzbehandlung für ein Erzeugnis zu erlangen.
+
+###### Art. 11 Freizonen
+
+<sup>1.</sup> Die Europäische Union und Algerien treffen alle erforderlichen Massnahmen, um zu verhindern, dass Erzeugnisse mit Ursprungsnachweis, die während ihrer Beförderung zeitweilig in einer Freizone in ihrem Gebiet verbleiben, dort ausgetauscht oder anderen als den üblichen auf die Erhaltung ihres Zustands gerichteten Behandlungen unterzogen werden.
+
+<sup>2.</sup> Abweichend von Absatz 1 stellen die zuständigen Behörden in Fällen, in denen Ursprungserzeugnisse der Europäischen Union oder Algerien mit Ursprungsnachweis in eine Freizone eingeführt und dort einer Behandlung oder Bearbeitung unterzogen werden, auf Antrag des Ausführers eine neue Warenverkehrsbescheinigung EUR.1 aus, wenn die Behandlung oder Bearbeitung diesem Übereinkommen entspricht.
+
+Anhang III
+
+# Handel zwischen der Europäischen Union und dem Königreich Marokko
+
+###### Art. 1
+
+Erzeugnisse, die die Ursprungseigenschaft durch Anwendung der Bestimmungen dieses Anhangs erworben haben, sind von der Kumulierung gemäss Artikel 7 der Anlage I ausgenommen.
+
+###### Art. 2 Kumulierung in der Europäischen Union
+
+Für die Zwecke des Artikels 2 Buchstabe b der Anlage I gilt die in Marokko, Algerien oder Tunesien vorgenommene Be- oder Verarbeitung als in der Europäischen Union vorgenommen, sofern die hergestellten Erzeugnisse anschliessend in der Europäischen Union be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach Artikel 2 Buchstabe b der Anlage I in zwei oder mehr der betreffenden Länder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse der Europäischen Union, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
+
+###### Art. 3 Kumulierung in Marokko
+
+Für die Zwecke des Artikels 2 Buchstabe b der Anlage I gilt die in der Europäischen Union, Algerien oder Tunesien vorgenommene Be- oder Verarbeitung als in Marokko vorgenommen, sofern die hergestellten Erzeugnisse anschliessend in Marokko be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach Artikel 2 Buchstabe b der Anlage I in zwei oder mehr der betreffenden Länder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse Marokkos, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
+
+###### Art. 4 Ursprungsnachweise
+
+<sup>1.</sup> Unbeschadet des Artikels 20 Absätze 4 und 5 der Anlage I wird eine Warenverkehrsbescheinigung EUR.1 von den Zollbehörden eines Mitgliedstaats der Europäischen Union oder Marokkos ausgestellt, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 als Ursprungserzeugnisse der Europäischen Union oder Marokkos angesehen werden können und die übrigen Voraussetzungen gemäss Anlage I dieses Übereinkommens erfüllt sind.
+
+<sup>2.</sup> Unbeschadet des Artikels 21 Absätze 2 und 3 der Anlage I kann eine Ursprungserklärung ausgefertigt werden, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse der Europäischen Union oder Marokkos angesehen werden können und die übrigen Voraussetzungen gemäss Anlage I dieses Übereinkommens erfüllt sind.
+
+###### Art. 5 Lieferantenerklärung
+
+<sup>1.</sup> Wird in der Europäischen Union oder Marokko eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung für Ursprungserzeugnisse ausgestellt bzw. ausgefertigt, bei deren Herstellung Waren aus Algerien, Marokko, Tunesien oder der Europäischen Union verwendet worden sind, die in diesen Ländern be- oder verarbeitet wurden, ohne die Präferenzursprungseigenschaft zu erwerben, so wird die für diese Waren nach Massgabe dieses Artikels abgegebene Lieferantenerklärung berücksichtigt.
+
+<sup>2.</sup> Die Lieferantenerklärung nach Absatz 1 dient als Nachweis für die in Algerien, Marokko, Tunesien oder der Europäischen Union an den betreffenden Waren vorgenommene Be- oder Verarbeitung im Hinblick auf die Entscheidung, ob die Erzeugnisse, bei deren Herstellung diese Waren verwendet worden sind, als Ursprungserzeugnisse der Europäischen Union oder Marokko gelten können und die übrigen Voraussetzungen der Anlage I dieses Übereinkommens erfüllt sind.
+
+<sup>3.</sup> Abgesehen von den in Absatz 4 genannten Fällen wird vom Lieferanten für jede Warensendung eine gesonderte Lieferantenerklärung in der in Anhang A vorgeschriebenen Form auf einem Blatt Papier ausgefertigt, das der Rechnung, dem Lieferschein oder einem anderen Handelspapier beigefügt wird, in dem die betreffenden Waren so genau bezeichnet sind, dass die Feststellung der Nämlichkeit möglich ist.
+
+<sup>4.</sup> Ein Lieferant, der regelmässig einen Kunden mit Waren beliefert, die in Algerien, Marokko, Tunesien oder der Europäischen Union über einen längeren Zeitraum hinweg in der gleichen Weise be- oder verarbeitet werden sollen, kann eine einmalige Lieferantenerklärung (im Folgenden «Langzeit-Lieferantenerklärung») abgeben, die für alle weiteren Sendungen der betreffenden Waren gilt.
+
+Die Langzeit-Lieferantenerklärung gilt in der Regel bis zu ein Jahr nach dem Datum der Ausfertigung der Erklärung. Die Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, legen fest, unter welchen Voraussetzungen eine längere Geltungsdauer zulässig ist.
+
+Die Langzeit-Lieferantenerklärung wird vom Lieferanten in der in Anhang B vorgeschriebenen Form ausgefertigt; die betreffenden Waren müssen darin so genau bezeichnet sein, dass die Feststellung der Nämlichkeit möglich ist. Sie wird dem Kunden vor der ersten Lieferung der Waren, auf die sich die Erklärung bezieht, oder zusammen mit dieser Lieferung zur Verfügung gestellt.
+
+Der Lieferant unterrichtet seinen Kunden unverzüglich, wenn die Langzeit-Lieferantenerklärung für die betreffenden Waren nicht mehr gilt.
+
+<sup>5.</sup> Die Lieferantenerklärung nach den Absätzen 3 und 4 ist maschinenschriftlich oder gedruckt in einer der Sprachen, in denen das Abkommen abgefasst ist, nach dem nationalen Recht des Landes, in dem die Erklärung ausgefertigt wird, zu erstellen und vom Lieferanten eigenhändig zu unterzeichnen. Die Erklärung kann auch handschriftlich ausgefertigt werden; in diesem Fall ist sie mit Tinte in Druckschrift zu erstellen.
+
+<sup>6.</sup> Der die Erklärung ausfertigende Lieferant legt auf Verlangen der Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Richtigkeit der Angaben in der Erklärung vor.
+
+###### Art. 6 Nachweise
+
+Die Lieferantenerklärung zum Nachweis der in der Europäischen Union, Tunesien, Marokko oder Algerien an den verwendeten Vormaterialien vorgenommenen Be- oder Verarbeitungen, wird, sofern sie in einem dieser Länder ausgefertigt worden ist, einer der in Artikel 20 Absatz 3 und in Artikel 18 Absatz 3 der Anlage I und in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen zum Nachweis dafür gleichgestellt, dass Erzeugnisse, für die eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung vorliegt, tatsächlich als Ursprungserzeugnisse der Europäischen Union oder Marokkos angesehen werden können und die übrigen Voraussetzungen gemäss Anlage I dieses Übereinkommens erfüllt sind.
+
+###### Art. 7 Prüfung der Lieferantenerklärung
+
+Ein Lieferant, der eine Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und der Rechnung, der Lieferscheine oder anderer Handelspapiere, denen diese Erklärung beiliegt, sowie die in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen mindestens drei Jahre lang aufzubewahren.
+
+Ein Lieferant, der eine Langzeit-Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und der Rechnungen, Lieferscheine und anderen Handelspapiere, die sich auf die im Rahmen der betreffenden Erklärung an einen Kunden gelieferten Waren beziehen, sowie die in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen mindestens drei Jahre lang aufzubewahren. Diese Frist beginnt mit dem Tag, an dem die Geltungsdauer der Langzeit-Lieferantenerklärung endet.
+
+###### Art. 8 Zusammenarbeit der Verwaltungen
+
+Um die ordnungsgemässe Anwendung dieses Anhangs zu gewährleisten, unterstützen die Europäische Union und Marokko einander über ihre Zollverwaltungen bei der Prüfung der Echtheit der Warenverkehrsbescheinigungen EUR.1, der Ursprungserklärungen sowie der Richtigkeit der Angaben in diesen Nachweisen.
+
+###### Art. 9 Prüfung der Lieferantenerklärungen
+
+<sup>1.</sup> Eine nachträgliche Prüfung der Lieferantenerklärung bzw. der Langzeit-Lieferantenerklärung kann stichprobenweise oder immer dann erfolgen, wenn die Zollbehörden des Landes, in dem die Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt worden ist, begründete Zweifel an der Echtheit des Papiers oder der Richtigkeit der Angaben in dem Papier haben.
+
+<sup>2.</sup> Für die Zwecke des Absatzes 1 senden die Zollbehörden des in Absatz 1 genannten Landes die Lieferantenerklärung und die Rechnungen, die Lieferscheine oder die anderen Handelspapiere, denen die Erklärung beigefügt ist, an die Zollbehörden des Landes zurück, in dem die Erklärung ausgefertigt wurde, gegebenenfalls unter Angabe der sachlichen oder formalen Gründe, die ein Ersuchen um Prüfung rechtfertigen.
+
+Zur Begründung des Ersuchens um nachträgliche Prüfung übermitteln sie alle Unterlagen und teilen alle ihnen bekannten Umstände mit, die auf die Unrichtigkeit der Angaben in der Erklärung schliessen lassen.
+
+<sup>3.</sup> Die Prüfung wird von den Zollbehörden des Landes durchgeführt, in dem die Lieferantenerklärung ausgefertigt wurde. Diese sind berechtigt, zu diesem Zweck die Vorlage von Beweismitteln zu verlangen und jede Art von Überprüfung der Buchführung des Lieferanten oder sonstige von ihnen für zweckdienlich erachtete Kontrollen durchzuführen.
+
+<sup>4.</sup> Das Ergebnis dieser Prüfung ist den Zollbehörden, die um die Prüfung ersucht haben, so bald wie möglich mitzuteilen. Anhand dieses Ergebnisses muss sich eindeutig feststellen lassen, ob die Angaben in der Lieferantenerklärung richtig sind; ferner muss es den Zollbehörden möglich sein festzustellen, ob und inwieweit die Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt werden konnte.
+
+###### Art. 10 Sanktionen
+
+Sanktionen werden gegen denjenigen angewandt, der ein Schriftstück mit sachlich falschen Angaben anfertigt oder anfertigen lässt, um die Präferenzbehandlung für ein Erzeugnis zu erlangen.
+
+###### Art. 11 Freizonen
+
+<sup>1.</sup> Die Europäische Union und Marokko treffen alle erforderlichen Massnahmen, um zu verhindern, dass Erzeugnisse mit Ursprungsnachweis, die während ihrer Beförderung zeitweilig in einer Freizone in ihrem Gebiet verbleiben, dort ausgetauscht oder anderen als den üblichen auf die Erhaltung ihres Zustands gerichteten Behandlungen unterzogen werden.
+
+<sup>2.</sup> Abweichend von Absatz 1 stellen die zuständigen Behörden in Fällen, in denen Ursprungserzeugnisse der Europäischen Union oder Marokko mit Ursprungsnachweis in eine Freizone eingeführt und dort einer Behandlung oder Bearbeitung unterzogen werden, auf Antrag des Ausführers eine neue Warenverkehrsbescheinigung EUR.1 aus, wenn die Behandlung oder Bearbeitung diesem Übereinkommen entspricht.
+
+Anhang IV
+
+# Handel zwischen der Europäischen Union und der Tunesischen Republik
+
+###### Art. 1
+
+Erzeugnisse, die die Ursprungseigenschaft durch Anwendung der Bestimmungen dieses Anhangs erworben haben, sind von der Kumulierung gemäss Artikel 7 der Anlage I ausgenommen.
+
+###### Art. 2 Kumulierung in der Europäischen Union
+
+Für die Zwecke des Artikels 2 Buchstabe b der Anlage I gilt die in Marokko, Algerien oder Tunesien vorgenommene Be- oder Verarbeitung als in der Europäischen Union vorgenommen, sofern die hergestellten Erzeugnisse anschliessend in der Europäischen Union be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach Artikel 2 Buchstabe b der Anlage I in zwei oder mehr der betreffenden Länder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse der Europäischen Union, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
+
+###### Art. 3 Kumulierung in Tunesien
+
+Für die Zwecke des Artikels 2 Buchstabe b der Anlage I gilt die in der Europäischen Union, Marokko oder Algerien vorgenommene Be- oder Verarbeitung als in Tunesien vorgenommen, sofern die hergestellten Erzeugnisse anschliessend in Tunesien be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach Artikel 2 Buchstabe b der Anlage I in zwei oder mehr der betreffenden Länder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse Tunesiens, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
+
+###### Art. 4 Ursprungsnachweise
+
+<sup>1.</sup> Unbeschadet des Artikels 20 Absätze 4 und 5 der von Anlage I wird eine Warenverkehrsbescheinigung EUR.1 von den Zollbehörden eines Mitgliedstaats der Europäischen Union oder Tunesiens ausgestellt, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse der Europäischen Union oder Tunesiens angesehen werden können und die übrigen Voraussetzungen gemäss Anlage I dieses Übereinkommens erfüllt sind.
+
+<sup>2.</sup> Unbeschadet des Artikels 18 Absätze 2 und 3 der Anlage I kann eine Ursprungserklärung ausgefertigt werden, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse der Europäischen Union oder Tunesiens angesehen werden können und die übrigen Voraussetzungen gemäss Anlage I dieses Übereinkommens erfüllt sind.
+
+###### Art. 5 Lieferantenerklärung
+
+<sup>1.</sup> Wird in der Europäischen Union oder Tunesien eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung für Ursprungserzeugnisse ausgestellt bzw. ausgefertigt, bei deren Herstellung Waren aus Algerien, Marokko, Tunesien oder der Europäischen Union verwendet worden sind, die in diesen Ländern be- oder verarbeitet wurden, ohne die Präferenzursprungseigenschaft zu erwerben, so wird die für diese Waren nach Massgabe dieses Artikels abgegebene Lieferantenerklärung berücksichtigt.
+
+<sup>2.</sup> Die Lieferantenerklärung nach Absatz 1 dient als Nachweis für die in Algerien, Marokko, Tunesien oder der Europäischen Union an den betreffenden Waren vorgenommene Be- oder Verarbeitung im Hinblick auf die Entscheidung, ob die Erzeugnisse, bei deren Herstellung diese Waren verwendet worden sind, als Ursprungserzeugnisse der Europäischen Union oder Tunesiens gelten können und die übrigen Voraussetzungen der Anlage I dieses Übereinkommens erfüllt sind.
+
+<sup>3.</sup> Abgesehen von den in Absatz 4 genannten Fällen wird vom Lieferanten für jede Warensendung eine gesonderte Lieferantenerklärung in der in Anhang A vorgeschriebenen Form auf einem Blatt Papier ausgefertigt, das der Rechnung, dem Lieferschein oder einem anderen Handelspapier beigefügt wird, in dem die betreffenden Waren so genau bezeichnet sind, dass die Feststellung der Nämlichkeit möglich ist.
+
+<sup>4.</sup> Ein Lieferant, der regelmässig einen Kunden mit Waren beliefert, die in Algerien, Marokko, Tunesien oder der Europäischen Union über einen längeren Zeitraum hinweg in der gleichen Weise be- oder verarbeitet werden sollen, kann eine einmalige Lieferantenerklärung (im Folgenden «Langzeit-Lieferantenerklärung») abgeben, die für alle weiteren Sendungen der betreffenden Waren gilt.
+
+Die Langzeit-Lieferantenerklärung gilt in der Regel bis zu ein Jahr nach dem Datum der Ausfertigung der Erklärung. Die Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, legen fest, unter welchen Voraussetzungen eine längere Geltungsdauer zulässig ist.
+
+Die Langzeit-Lieferantenerklärung wird vom Lieferanten in der in Anhang B vorgeschriebenen Form ausgefertigt; die betreffenden Waren müssen darin so genau bezeichnet sein, dass die Feststellung der Nämlichkeit möglich ist. Sie wird dem Kunden vor der ersten Lieferung der Waren, auf die sich die Erklärung bezieht, oder zusammen mit dieser Lieferung zur Verfügung gestellt.
+
+Der Lieferant unterrichtet seinen Kunden unverzüglich, wenn die Langzeit-Lieferantenerklärung für die betreffenden Waren nicht mehr gilt.
+
+<sup>5.</sup> Die Lieferantenerklärung nach den Absätzen 3 und 4 ist maschinenschriftlich oder gedruckt in einer der Sprachen, in denen das Abkommen abgefasst ist, nach dem nationalen Recht des Landes, in dem die Erklärung ausgefertigt wird, zu erstellen und vom Lieferanten eigenhändig zu unterzeichnen. Die Erklärung kann auch handschriftlich ausgefertigt werden; in diesem Fall ist sie mit Tinte in Druckschrift zu erstellen.
+
+<sup>6.</sup> Der die Erklärung ausfertigende Lieferant legt auf Verlangen der Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Richtigkeit der Angaben in der Erklärung vor.
+
+###### Art. 6 Nachweise
+
+Die Lieferantenerklärung zum Nachweis der in der Europäischen Union, Tunesien, Marokko oder Algerien an den verwendeten Vormaterialien vorgenommenen Be- oder Verarbeitungen, wird, sofern sie in einem dieser Länder ausgefertigt worden ist, einer der in Artikel 20 Absatz 3 und in Artikel 18 Absatz 3 der Anlage I und in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen zum Nachweis dafür gleichgestellt, dass Erzeugnisse, für die eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung vorliegt, tatsächlich als Ursprungserzeugnisse der Europäischen Union oder Tunesiens angesehen werden können und die übrigen Voraussetzungen gemäss Anlage I dieses Übereinkommens erfüllt sind.
+
+###### Art. 7 Prüfung der Lieferantenerklärung
+
+Ein Lieferant, der eine Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und der Rechnung, der Lieferscheine oder anderer Handelspapiere, denen diese Erklärung beiliegt, sowie die in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen mindestens drei Jahre lang aufzubewahren.
+
+Ein Lieferant, der eine Langzeit-Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und der Rechnungen, Lieferscheine und anderen Handelspapiere, die sich auf die im Rahmen der betreffenden Erklärung an einen Kunden gelieferten Waren beziehen, sowie die in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen mindestens drei Jahre lang aufzubewahren. Diese Frist beginnt mit dem Tag, an dem die Geltungsdauer der Langzeit-Lieferantenerklärung endet.
+
+###### Art. 8 Zusammenarbeit der Verwaltungen
+
+Um die ordnungsgemässe Anwendung dieses Anhangs zu gewährleisten, unterstützen die Europäische Union und Tunesien einander über ihre Zollverwaltungen bei der Prüfung der Echtheit der Warenverkehrsbescheinigungen EUR.1, der Ursprungserklärungen und der Lieferantenerklärungen sowie der Richtigkeit der Angaben in diesen Nachweisen.
+
+###### Art. 9 Prüfung der Lieferantenerklärungen
+
+<sup>1.</sup> Eine nachträgliche Prüfung der Lieferantenerklärung bzw. der Langzeit-Lieferantenerklärung kann stichprobenweise oder immer dann erfolgen, wenn die Zollbehörden des Landes, in dem die Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt worden ist, begründete Zweifel an der Echtheit des Papiers oder der Richtigkeit der Angaben in dem Papier haben.
+
+<sup>2.</sup> Für die Zwecke des Absatzes 1 senden die Zollbehörden des in Absatz 1 genannten Landes die Lieferantenerklärung und die Rechnungen, die Lieferscheine oder die anderen Handelspapiere, denen die Erklärung beigefügt ist, an die Zollbehörden des Landes zurück, in dem die Erklärung ausgefertigt wurde, gegebenenfalls unter Angabe der sachlichen oder formalen Gründe, die ein Ersuchen um Prüfung rechtfertigen.
+
+Zur Begründung des Ersuchens um nachträgliche Prüfung übermitteln sie alle Unterlagen und teilen alle ihnen bekannten Umstände mit, die auf die Unrichtigkeit der Angaben in der Erklärung schliessen lassen.
+
+<sup>3.</sup> Die Prüfung wird von den Zollbehörden des Landes durchgeführt, in dem die Lieferantenerklärung ausgefertigt wurde. Diese sind berechtigt, zu diesem Zweck die Vorlage von Beweismitteln zu verlangen und jede Art von Überprüfung der Buchführung des Lieferanten oder sonstige von ihnen für zweckdienlich erachtete Kontrollen durchzuführen.
+
+<sup>4.</sup> Das Ergebnis dieser Prüfung ist den Zollbehörden, die um die Prüfung ersucht haben, so bald wie möglich mitzuteilen. Anhand dieses Ergebnisses muss sich eindeutig feststellen lassen, ob die Angaben in der Lieferantenerklärung richtig sind; ferner muss es den Zollbehörden möglich sein festzustellen, ob und inwieweit die Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt werden konnte.
+
+###### Art. 10 Sanktionen
+
+Sanktionen werden gegen denjenigen angewandt, der ein Schriftstück mit sachlich falschen Angaben anfertigt oder anfertigen lässt, um die Präferenzbehandlung für ein Erzeugnis zu erlangen.
+
+###### Art. 11 Freizonen
+
+<sup>1.</sup> Die Europäische Union und Tunesien treffen alle erforderlichen Massnahmen, um zu verhindern, dass Erzeugnisse mit Ursprungsnachweis, die während ihrer Beförderung zeitweilig in einer Freizone in ihrem Gebiet verbleiben, dort ausgetauscht oder anderen als den üblichen auf die Erhaltung ihres Zustands gerichteten Behandlungen unterzogen werden.
+
+<sup>2.</sup> Abweichend von Absatz 1 stellen die zuständigen Behörden in Fällen, in denen Ursprungserzeugnisse der Europäischen Union oder Tunesiens mit Ursprungsnachweis in eine Freizone eingeführt und dort einer Behandlung oder Bearbeitung unterzogen werden, auf Antrag des Ausführers eine neue Warenverkehrsbescheinigung EUR.1 aus, wenn die Behandlung oder Bearbeitung diesem Übereinkommen entspricht.
+
+Anhang V
+
+# Handel zwischen der Republik Türkei und den Teilnehmern des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union
+
+###### Art. 1
+
+Die nachstehend aufgeführten Erzeugnisse sind von der Kumulierung gemäss Artikel 7 der Anlage I ausgeschlossen, wenn:
+
+- a)
+  das Land der Endbestimmung die Türkei ist, und:
+  - i) die bei der Herstellung dieser Erzeugnisse verwendeten Vormaterialien Ursprungserzeugnisse eines der Teilnehmer des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union sind, oder
+  - ii) diese Erzeugnisse ihre Ursprungseigenschaft aufgrund von Be- oder Verarbeitungen in einem der Teilnehmer des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union erworben haben;
+
+oder
+
+- b)
+  das Land der Endbestimmung eines der Teilnehmer des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union ist, und:
+  - i) die bei der Herstellung dieser Erzeugnisse verwendeten Vormaterialien Ursprungserzeugnisse der Republik Türkei sind, oder
+  - ii) diese Erzeugnisse ihre Ursprungseigenschaft aufgrund von Be- oder Verarbeitungen in der Republik Türkei erworben haben.
+
+| <br><br>KN-Code | Warenbezeichnung |
+|---|---|
+| 1704 90 99 | Andere Zuckerwaren ohne Kakaogehalt |
+| 1806 10 30<br>1806 10 90 | Schokolade und andere kakaohaltige Lebensmittelzubereitungen – Kakaopulver mit Zusatz von Zucker oder anderen Süssmitteln:– – mit einem Gehalt an Saccharose (einschliesslich Invertzucker als Saccharose berechnet) oder Isoglucose (als Saccharose berechnet) von 65 GHT oder mehr, jedoch weniger als 80 GHT– – mit einem Gehalt an Saccharose (einschliesslich Invertzucker als Saccharose berechnet) oder Isoglucose (als Saccharose berechnet) von 80 GHT oder mehr |
+| 1806 20 95 | – Andere kakaohaltige Lebensmittelzubereitungen in Blöcken, Stangen oder Riegeln mit einem Gewicht von mehr als 2 kg oder flüssig, pastenförmig, als Pulver, Granulat oder in ähnlicher Form, in Behältnissen oder unmittelbaren Umschliessungen mit einem Inhalt von mehr als 2 kg – – andere– – – andere |
+| 1901 90 99 | Lebensmittelzubereitungen aus Mehl, Grütze, Griess, Stärke oder Malzextrakt, ohne Gehalt an Kakao oder mit einem Gehalt an Kakao, berechnet als vollständig entfetteter Kakao, von weniger als 40 GHT, anderweit weder genannt noch inbegriffen; Lebensmittelzubereitungen aus Waren der Positionen 0401 bis 0404, ohne Gehalt an Kakao oder mit einem Gehalt an Kakao, berechnet als vollständig entfetteter Kakao, von weniger als 5 GHT, anderweit weder genannt noch inbegriffen:– andere– – andere (als Malzextrakt):– – – andere |
+| 2101 12 98 | Andere Zubereitungen auf der Grundlage von Kaffee |
+| 2101 20 98 | Andere Zubereitungen auf der Grundlage von Tee oder Mate |
+| 2106 90 59 | Lebensmittelzubereitungen, anderweit weder genannt noch inbegriffen – andere– – andere |
+| 2106 90 98 | Lebensmittelzubereitungen, anderweit weder genannt noch inbegriffen:– andere (als Eiweisskonzentrate und texturierte Eiweissstoffe):– – andere– – – andere |
+| 3302 10 29 | Mischungen von Riechstoffen und Mischungen (einschliesslich alkoholische Lösungen) auf der Grundlage eines oder mehrerer dieser Stoffe, von der als Rohstoffe für die Industrie verwendeten Art; andere Zubereitungen auf der Grundlage von Riechstoffen von der zum Herstellen von Getränken verwendeten Art:– von der in der Lebensmittel- oder Getränkeindustrie verwendeten Art:– – von der in der Getränkeindustrie verwendeten Art:– – – Zubereitungen, die alle charakteristischen Aromastoffe eines Getränks enthalten:– – – – mit einem vorhandenen Alkoholgehalt von mehr als 0,5 % vol– – – – andere:– – – – – kein Milchfett und keine Saccharose, Isoglucose, Stärke oder Glucose enthaltend, oder weniger als 1,5 GHT Milchfett, 5 GHT Saccharose oder Isoglucose, 5 GHT Glucose oder Stärke enthaltend– – – – – andere |
+
+Anhang VI
+
+# Handel zwischen der Republik Türkei und dem Königreich Marokko
+
+###### Art. 1
+
+Erzeugnisse, die die Ursprungseigenschaft durch Anwendung der Bestimmungen dieses Anhangs erworben haben, sind von der Kumulierung gemäss Artikel 7 der Anlage I ausgenommen.
+
+###### Art. 2 Kumulierung in der Türkei
+
+Für die Zwecke des Artikels 2 Buchstabe b der Anlage I gilt die in Marokko, Algerien oder Tunesien vorgenommene Be- oder Verarbeitung als in der Türkei vorgenommen, sofern die hergestellten Erzeugnisse anschliessend in der Türkei be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach Artikel 2 Buchstabe b der Anlage I in zwei oder mehr der betreffenden Länder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse der Türkei, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
+
+###### Art. 3 Kumulierung in Marokko
+
+Für die Zwecke des Artikels 2 Buchstabe b der Anlage I gilt die in der Türkei, Algerien oder Tunesien vorgenommene Be- oder Verarbeitung als in Marokko vorgenommen, sofern die hergestellten Erzeugnisse anschliessend in Marokko be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach Artikel 2 Buchstabe b der Anlage I in zwei oder mehr der betreffenden Länder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse Marokkos, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
+
+###### Art. 4 Ursprungsnachweise
+
+<sup>1.</sup> Unbeschadet des Artikels 20 Absätze 4 und 5 der Anlage I wird eine Warenverkehrsbescheinigung EUR.1 von den Zollbehörden der Türkei oder Marokkos ausgestellt, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse der Türkei oder Marokkos angesehen werden können und die übrigen Voraussetzungen gemäss Anlage I dieses Übereinkommens erfüllt sind.
+
+<sup>2.</sup> Unbeschadet des Artikels 18 Absätze 2 und 3 der Anlage I kann eine Ursprungserklärung ausgefertigt werden, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse der Türkei oder Marokkos angesehen werden können und die übrigen Voraussetzungen gemäss Anlage I dieses Übereinkommens erfüllt sind.
+
+###### Art. 5 Lieferantenerklärung
+
+<sup>1.</sup> Wird in der Türkei oder Marokko eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung für Ursprungserzeugnisse ausgestellt bzw. ausgefertigt, bei deren Herstellung Waren aus Algerien, Marokko, Tunesien oder der Türkei verwendet worden sind, die in diesen Ländern be- oder verarbeitet wurden, ohne die Präferenzursprungseigenschaft zu erwerben, so wird die für diese Waren nach Massgabe dieses Artikels abgegebene Lieferantenerklärung berücksichtigt.
+
+<sup>2.</sup> Die Lieferantenerklärung nach Absatz 1 dient als Nachweis für die in Algerien, Marokko, Tunesien oder der Türkei an den betreffenden Waren vorgenommene Be- oder Verarbeitung im Hinblick auf die Entscheidung, ob die Erzeugnisse, bei deren Herstellung diese Waren verwendet worden sind, als Ursprungserzeugnisse der Türkei oder Marokkos gelten können und die übrigen Voraussetzungen der Anlage I dieses Übereinkommens erfüllt sind.
+
+<sup>3.</sup> Abgesehen von den in Absatz 4 genannten Fällen wird vom Lieferanten für jede Warensendung eine gesonderte Lieferantenerklärung in der in Anhang C vorgeschriebenen Form auf einem Blatt Papier ausgefertigt, das der Rechnung, dem Lieferschein oder einem anderen Handelspapier beigefügt wird, in dem die betreffenden Waren so genau bezeichnet sind, dass die Feststellung der Nämlichkeit möglich ist.
+
+<sup>4.</sup> Ein Lieferant, der regelmässig einen Kunden mit Waren beliefert, die in Algerien, Marokko, Tunesien oder der Türkei über einen längeren Zeitraum hinweg in der gleichen Weise be- oder verarbeitet werden sollen, kann eine einmalige Lieferantenerklärung (im Folgenden «Langzeit-Lieferantenerklärung») abgeben, die für alle weiteren Sendungen der betreffenden Waren gilt.
+
+Die Langzeit-Lieferantenerklärung gilt in der Regel bis zu ein Jahr nach dem Datum der Ausfertigung der Erklärung. Die Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, legen fest, unter welchen Voraussetzungen eine längere Geltungsdauer zulässig ist.
+
+Die Langzeit-Lieferantenerklärung wird vom Lieferanten in der in Anhang D vorgeschriebenen Form ausgefertigt; die betreffenden Waren müssen darin so genau bezeichnet sein, dass die Feststellung der Nämlichkeit möglich ist. Sie wird dem Kunden vor der ersten Lieferung der Waren, auf die sich die Erklärung bezieht, oder zusammen mit dieser Lieferung zur Verfügung gestellt.
+
+Der Lieferant unterrichtet seinen Kunden unverzüglich, wenn die Langzeit-Lieferantenerklärung für die betreffenden Waren nicht mehr gilt.
+
+<sup>5.</sup> Die Lieferantenerklärung nach den Absätzen 3 und 4 ist maschinenschriftlich oder gedruckt in einer der Sprachen, in denen das Abkommen abgefasst ist, nach dem nationalen Recht des Landes, in dem die Erklärung ausgefertigt wird, zu erstellen und vom Lieferanten eigenhändig zu unterzeichnen. Die Erklärung kann auch handschriftlich ausgefertigt werden; in diesem Fall ist sie mit Tinte in Druckschrift zu erstellen.
+
+<sup>6.</sup> Der die Erklärung ausfertigende Lieferant legt auf Verlangen der Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Richtigkeit der Angaben in der Erklärung vor.
+
+###### Art. 6 Nachweise
+
+Die Lieferantenerklärung zum Nachweis der in der Türkei, Tunesien, Marokko oder Algerien an den verwendeten Vormaterialien vorgenommenen Be- oder Verarbeitungen, wird, sofern sie in einem dieser Länder ausgefertigt wurde, einer der in Artikel 20 Absatz 3 und in Artikel 18 Absatz 3 von Anlage I und in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen zum Nachweis dafür gleichgestellt, dass Erzeugnisse, für die eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung vorliegt, tatsächlich als Ursprungserzeugnisse der Türkei oder Marokkos angesehen werden können und die übrigen Voraussetzungen gemäss Anlage I dieses Übereinkommens erfüllt sind.
+
+###### Art. 7 Prüfung der Lieferantenerklärung
+
+Ein Lieferant, der eine Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und der Rechnung, der Lieferscheine oder anderer Handelspapiere, denen diese Erklärung beiliegt, sowie die in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen mindestens drei Jahre lang aufzubewahren.
+
+Ein Lieferant, der eine Langzeit-Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und der Rechnungen, Lieferscheine und anderen Handelspapiere, die sich auf die im Rahmen der betreffenden Erklärung an einen Kunden gelieferten Waren beziehen, sowie die in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen mindestens drei Jahre lang aufzubewahren. Diese Frist beginnt mit dem Tag, an dem die Geltungsdauer der Langzeit-Lieferantenerklärung endet.
+
+###### Art. 8 Zusammenarbeit der Verwaltungen
+
+Um die ordnungsgemässe Anwendung dieses Anhangs zu gewährleisten, unterstützen die Türkei und Marokko einander über ihre Zollverwaltungen bei der Prüfung der Echtheit der Warenverkehrsbescheinigungen EUR.1, der Ursprungserklärungen und der Lieferantenerklärungen sowie der Richtigkeit der Angaben in diesen Nachweisen.
+
+###### Art. 9 Prüfung der Lieferantenerklärungen
+
+<sup>1.</sup> Eine nachträgliche Prüfung der Lieferantenerklärung bzw. der Langzeit-Lieferantenerklärung kann stichprobenweise oder immer dann erfolgen, wenn die Zollbehörden des Landes, in dem die Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt worden ist, begründete Zweifel an der Echtheit des Papiers oder der Richtigkeit der Angaben in dem Papier haben.
+
+<sup>2.</sup> Für die Zwecke des Absatzes 1 senden die Zollbehörden des in Absatz 1 genannten Landes die Lieferantenerklärung und die Rechnungen, die Lieferscheine oder die anderen Handelspapiere, denen die Erklärung beigefügt ist, an die Zollbehörden des Landes zurück, in dem die Erklärung ausgefertigt wurde, gegebenenfalls unter Angabe der sachlichen oder formalen Gründe, die ein Ersuchen um Prüfung rechtfertigen.
+
+Zur Begründung des Ersuchens um nachträgliche Prüfung übermitteln sie alle Unterlagen und teilen alle ihnen bekannten Umstände mit, die auf die Unrichtigkeit der Angaben in der Erklärung schliessen lassen.
+
+<sup>3.</sup> Die Prüfung wird von den Zollbehörden des Landes durchgeführt, in dem die Lieferantenerklärung ausgefertigt wurde. Diese sind berechtigt, zu diesem Zweck die Vorlage von Beweismitteln zu verlangen und jede Art von Überprüfung der Buchführung des Lieferanten oder sonstige von ihnen für zweckdienlich erachtete Kontrollen durchzuführen.
+
+<sup>4.</sup> Das Ergebnis dieser Prüfung ist den Zollbehörden, die um die Prüfung ersucht haben, so bald wie möglich mitzuteilen. Anhand dieses Ergebnisses muss sich eindeutig feststellen lassen, ob die Angaben in der Lieferantenerklärung richtig sind; ferner muss es den Zollbehörden möglich sein festzustellen, ob und inwieweit die Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt werden konnte.
+
+###### Art. 10 Sanktionen
+
+Sanktionen werden gegen denjenigen angewandt, der ein Schriftstück mit sachlich falschen Angaben anfertigt oder anfertigen lässt, um die Präferenzbehandlung für ein Erzeugnis zu erlangen.
+
+###### Art. 11 Freizonen
+
+<sup>1.</sup> Die Türkei und Marokko treffen alle erforderlichen Massnahmen, um zu verhindern, dass Erzeugnisse mit Ursprungsnachweis, die während ihrer Beförderung zeitweilig in einer Freizone in ihrem Gebiet verbleiben, dort ausgetauscht oder anderen als den üblichen auf die Erhaltung ihres Zustands gerichteten Behandlungen unterzogen werden.
+
+<sup>2.</sup> Abweichend von Absatz 1 stellen die zuständigen Behörden in Fällen, in denen Ursprungserzeugnisse der Türkei oder Marokkos mit Ursprungsnachweis in eine Freizone eingeführt und dort einer Behandlung oder Bearbeitung unterzogen werden, auf Antrag des Ausführers eine neue Warenverkehrsbescheinigung EUR.1 aus, wenn die Behandlung oder Bearbeitung diesem Übereinkommen entspricht.
+
+Anhang VII
+
+# Handel zwischen der Republik Türkei und der Tunesischen Republik
+
+###### Art. 1
+
+Erzeugnisse, die die Ursprungseigenschaft durch Anwendung der Bestimmungen dieses Anhangs erworben haben, sind von der Kumulierung gemäss Artikel 7 der Anlage I ausgenommen.
+
+###### Art. 2 Kumulierung in der Türkei
+
+Für die Zwecke des Artikels 2 Buchstabe b der Anlage I gilt die in Marokko, Algerien oder Tunesien vorgenommene Be- oder Verarbeitung als in der Türkei vorgenommen, sofern die hergestellten Erzeugnisse anschliessend in der Türkei be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach Artikel 2 Buchstabe b der Anlage I in zwei oder mehr der betreffenden Länder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse der Türkei, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
+
+###### Art. 3 Kumulierung in Tunesien
+
+Für die Zwecke des Artikels 2 Buchstabe b der Anlage I gilt die in der Türkei, Marokko oder Algerien vorgenommene Be- oder Verarbeitung als in Tunesien vorgenommen, sofern die hergestellten Erzeugnisse anschliessend in Tunesien be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach Artikel 2 Buchstabe b der Anlage I in zwei oder mehr der betreffenden Länder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse Tunesiens, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
+
+###### Art. 4 Ursprungsnachweise
+
+<sup>1.</sup> Unbeschadet des Artikels 20 Absätze 4 und 5 der Anlage I wird eine Warenverkehrsbescheinigung EUR.1 von den Zollbehörden der Türkei oder Tunesiens ausgestellt, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse der Türkei oder Tunesiens angesehen werden können und die übrigen Voraussetzungen gemäss Anlage I dieses Übereinkommens erfüllt sind.
+
+<sup>2.</sup> Unbeschadet des Artikels 18 Absätze 2 und 3 der Anlage I kann eine Ursprungserklärung ausgefertigt werden, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse der Türkei oder Tunesiens angesehen werden können und die übrigen Voraussetzungen gemäss Anlage I dieses Übereinkommens erfüllt sind.
+
+###### Art. 5 Lieferantenerklärung
+
+<sup>1.</sup> Wird in der Türkei oder Tunesien eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung für Ursprungserzeugnisse ausgestellt bzw. ausgefertigt, bei deren Herstellung Waren aus Algerien, Marokko, Tunesien oder der Türkei verwendet worden sind, die in diesen Ländern be- oder verarbeitet wurden, ohne die Präferenzursprungseigenschaft zu erwerben, so wird die für diese Waren nach Massgabe dieses Artikels abgegebene Lieferantenerklärung berücksichtigt.
+
+<sup>2.</sup> Die Lieferantenerklärung nach Absatz 1 dient als Nachweis für die in Algerien, Marokko, Tunesien oder der Türkei an den betreffenden Waren vorgenommene Be- oder Verarbeitung im Hinblick auf die Entscheidung, ob die Erzeugnisse, bei deren Herstellung diese Waren verwendet worden sind, als Ursprungserzeugnisse der Türkei oder Tunesiens gelten können und die übrigen Voraussetzungen der Anlage I dieses Übereinkommens erfüllt sind.
+
+<sup>3.</sup> Abgesehen von den in Absatz 4 genannten Fällen wird vom Lieferanten für jede Warensendung eine gesonderte Lieferantenerklärung in der in Anhang C vorgeschriebenen Form auf einem Blatt Papier ausgefertigt, das der Rechnung, dem Lieferschein oder einem anderen Handelspapier beigefügt wird, in dem die betreffenden Waren so genau bezeichnet sind, dass die Feststellung der Nämlichkeit möglich ist.
+
+<sup>4.</sup> Ein Lieferant, der regelmässig einen Kunden mit Waren beliefert, die in Algerien, Marokko, Tunesien oder der Türkei über einen längeren Zeitraum hinweg in der gleichen Weise be- oder verarbeitet werden sollen, kann eine einmalige Lieferantenerklärung (im Folgenden «Langzeit-Lieferantenerklärung») abgeben, die für alle weiteren Sendungen der betreffenden Waren gilt.
+
+Die Langzeit-Lieferantenerklärung gilt in der Regel bis zu ein Jahr nach dem Datum der Ausfertigung der Erklärung. Die Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, legen fest, unter welchen Voraussetzungen eine längere Geltungsdauer zulässig ist.
+
+Die Langzeit-Lieferantenerklärung wird vom Lieferanten in der in Anhang D vorgeschriebenen Form ausgefertigt; die betreffenden Waren müssen darin so genau bezeichnet sein, dass die Feststellung der Nämlichkeit möglich ist. Sie wird dem Kunden vor der ersten Lieferung der Waren, auf die sich die Erklärung bezieht, oder zusammen mit dieser Lieferung zur Verfügung gestellt.
+
+Der Lieferant unterrichtet seinen Kunden unverzüglich, wenn die Langzeit-Lieferantenerklärung für die betreffenden Waren nicht mehr gilt.
+
+<sup>5.</sup> Die Lieferantenerklärung nach den Absätzen 3 und 4 ist maschinenschriftlich oder gedruckt in einer der Sprachen, in denen das Abkommen abgefasst ist, nach den nationalen Rechtsvorschriften des Landes, in dem die Erklärung ausgefertigt wird, zu erstellen und vom Lieferanten eigenhändig zu unterzeichnen. Die Erklärung kann auch handschriftlich ausgefertigt werden; in diesem Fall ist sie mit Tinte in Druckschrift zu erstellen.
+
+<sup>6.</sup> Der die Erklärung ausfertigende Lieferant legt auf Verlangen der Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Richtigkeit der Angaben in der Erklärung vor.
+
+###### Art. 6 Nachweise
+
+Die Lieferantenerklärung zum Nachweis der in der Türkei, Tunesien, Marokko oder Algerien an den verwendeten Vormaterialien vorgenommenen Be- oder Verarbeitungen, wird, sofern sie in einem dieser Länder ausgefertigt wurde, einer der in Artikel 20 Absatz 3 und in Artikel 18 Absatz 3 von Anlage I und in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen zum Nachweis dafür gleichgestellt, dass Erzeugnisse, für die eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung vorliegt, tatsächlich als Ursprungserzeugnisse der Türkei oder Tunesiens angesehen werden können und die übrigen Voraussetzungen gemäss Anlage I dieses Übereinkommens erfüllt sind.
+
+###### Art. 7 Prüfung der Lieferantenerklärung
+
+Ein Lieferant, der eine Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und der Rechnung, der Lieferscheine oder anderer Handelspapiere, denen diese Erklärung beiliegt, sowie die in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen mindestens drei Jahre lang aufzubewahren.
+
+Ein Lieferant, der eine Langzeit-Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und der Rechnungen, Lieferscheine und anderen Handelspapiere, die sich auf die im Rahmen der betreffenden Erklärung an einen Kunden gelieferten Waren beziehen, sowie die in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen mindestens drei Jahre lang aufzubewahren. Diese Frist beginnt mit dem Tag, an dem die Geltungsdauer der Langzeit-Lieferantenerklärung endet.
+
+###### Art. 8 Zusammenarbeit der Verwaltungen
+
+Um die ordnungsgemässe Anwendung dieses Anhangs zu gewährleisten, unterstützen die Türkei und Tunesien einander über ihre Zollverwaltungen bei der Prüfung der Echtheit der Warenverkehrsbescheinigungen EUR.1, der Ursprungserklärungen und der Lieferantenerklärungen sowie der Richtigkeit der Angaben in diesen Nachweisen.
+
+###### Art. 9 Prüfung der Lieferantenerklärungen
+
+<sup>1.</sup> Eine nachträgliche Prüfung der Lieferantenerklärung bzw. der Langzeit-Lieferantenerklärung kann stichprobenweise oder immer dann erfolgen, wenn die Zollbehörden des Landes, in dem die Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt worden ist, begründete Zweifel an der Echtheit des Papiers oder der Richtigkeit der Angaben in dem Papier haben.
+
+<sup>2.</sup> Für die Zwecke des Absatzes 1 senden die Zollbehörden des in Absatz 1 genannten Landes die Lieferantenerklärung und die Rechnungen, die Lieferscheine oder die anderen Handelspapiere, denen die Erklärung beigefügt ist, an die Zollbehörden des Landes zurück, in dem die Erklärung ausgefertigt wurde, gegebenenfalls unter Angabe der sachlichen oder formalen Gründe, die ein Ersuchen um Prüfung rechtfertigen.
+
+Zur Begründung des Ersuchens um nachträgliche Prüfung übermitteln sie alle Unterlagen und teilen alle ihnen bekannten Umstände mit, die auf die Unrichtigkeit der Angaben in der Erklärung schliessen lassen.
+
+<sup>3.</sup> Die Prüfung wird von den Zollbehörden des Landes durchgeführt, in dem die Lieferantenerklärung ausgefertigt wurde. Diese sind berechtigt, zu diesem Zweck die Vorlage von Beweismitteln zu verlangen und jede Art von Überprüfung der Buchführung des Lieferanten oder sonstige von ihnen für zweckdienlich erachtete Kontrollen durchzuführen.
+
+<sup>4.</sup> Das Ergebnis dieser Prüfung ist den Zollbehörden, die um die Prüfung ersucht haben, so bald wie möglich mitzuteilen. Anhand dieses Ergebnisses muss sich eindeutig feststellen lassen, ob die Angaben in der Lieferantenerklärung richtig sind; ferner muss es den Zollbehörden möglich sein festzustellen, ob und inwieweit die Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt werden konnte.
+
+###### Art. 10 Sanktionen
+
+Sanktionen werden gegen denjenigen angewandt, der ein Schriftstück mit sachlich falschen Angaben anfertigt oder anfertigen lässt, um die Präferenzbehandlung für ein Erzeugnis zu erlangen.
+
+###### Art. 11 Freizonen
+
+<sup>1.</sup> Die Türkei und Tunesien treffen alle erforderlichen Massnahmen, um zu verhindern, dass Erzeugnisse mit Ursprungsnachweis, die während ihrer Beförderung zeitweilig in einer Freizone in ihrem Gebiet verbleiben, dort ausgetauscht oder anderen als den üblichen auf die Erhaltung ihres Zustands gerichteten Behandlungen unterzogen werden.
+
+<sup>2.</sup> Abweichend von Absatz 1 stellen die zuständigen Behörden in Fällen, in denen Ursprungserzeugnisse der Türkei oder Tunesiens mit Ursprungsnachweis in eine Freizone eingeführt und dort einer Behandlung oder Bearbeitung unterzogen werden, auf Antrag des Ausführers eine neue Warenverkehrsbescheinigung EUR.1 aus, wenn die Behandlung oder Bearbeitung diesem Übereinkommen entspricht.
+
+Anhang VIII
+
+# Handel zwischen den EFTA-Staaten und der Tunesischen Republik
+
+###### Art. 1
+
+Erzeugnisse, die die Ursprungseigenschaft durch Anwendung der Vorschriften dieses Anhangs erworben haben, sind von der Kumulierung gemäss Artikel 7 der Anlage I ausgenommen.
+
+###### Art. 2 Kumulierung in einem EFTA-Staat
+
+Für die Zwecke des Artikels 2 Buchstabe b der Anlage I gilt die in Tunesien vorgenommene Be- oder Verarbeitung als in einem EFTA-Staat vorgenommen, sofern die hergestellten Erzeugnisse anschliessend in einem EFTA-Staat be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach Artikel 2 Buchstabe b der Anlage I in zwei oder mehr der betreffenden Vertragsparteien hergestellt, so gelten sie nur dann als Ursprungserzeugnisse eines EFTA-Staates, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
+
+###### Art. 3 Kumulierung in Tunesien
+
+Für die Zwecke des Artikels 2 Buchstabe b der Anlage I gilt die in einem EFTA-Staat vorgenommene Be- oder Verarbeitung als in Tunesien vorgenommen, sofern die hergestellten Erzeugnisse anschliessend in Tunesien be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach Artikel 2 Buchstabe b der Anlage I in zwei oder mehr der betreffenden Vertragsparteien hergestellt, so gelten sie nur dann als Ursprungserzeugnisse Tunesiens, wenn die Be- oder Verarbeitung über die in Artikel 6 Anlage I genannte Behandlung hinausgeht.
+
+###### Art. 4 Ursprungsnachweise
+
+<sup>1.</sup> Unbeschadet des Artikels 20 Absätze 4 und 5 der Anlage I wird eine Warenverkehrsbescheinigung EUR.1 von den Zollbehörden eines EFTA-Staates oder Tunesiens ausgestellt, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse eines EFTA-Staates oder Tunesiens angesehen werden können und die übrigen Voraussetzungen gemäss Anlage I erfüllt sind.
+
+<sup>2.</sup> Unbeschadet des Artikels 18 Absätze 2 und 3 der Anlage I kann eine Ursprungserklärung ausgefertigt werden, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse eines EFTA-Staates oder Tunesiens angesehen werden können und die übrigen Voraussetzungen gemäss Anlage I erfüllt sind.
+
+###### Art. 5 Lieferantenerklärung
+
+<sup>1.</sup> Wird in einem EFTA-Staat oder Tunesien eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung für Ursprungserzeugnisse ausgestellt bzw. ausgefertigt, bei deren Herstellung Waren aus Tunesien oder den EFTA-Staaten verwendet worden sind, die in diesen Ländern be- oder verarbeitet wurden, ohne die Präferenzursprungseigenschaft zu erwerben, so wird die für diese Waren nach Massgabe dieses Artikels abgegebene Lieferantenerklärung berücksichtigt.
+
+<sup>2.</sup> Die Lieferantenerklärung nach Absatz 1 dient als Nachweis für die in Tunesien oder den EFTA-Staaten an den betreffenden Waren vorgenommene Be- oder Verarbeitung im Hinblick auf die Entscheidung, ob die Erzeugnisse, bei deren Herstellung diese Waren verwendet worden sind, als Ursprungserzeugnisse der EFTA-Staaten oder Tunesiens gelten können und die übrigen Voraussetzungen gemäss Anlage I erfüllt sind.
+
+<sup>3.</sup> Abgesehen von den in Absatz 4 genannten Fällen wird vom Lieferanten für jede Warensendung eine gesonderte Lieferantenerklärung in der in Anhang E vorgeschriebenen Form auf einem Blatt Papier ausgefertigt, das der Rechnung, dem Lieferschein oder einem anderen Handelspapier beigefügt wird, in dem die betreffenden Waren so genau bezeichnet sind, dass die Feststellung der Nämlichkeit möglich ist.
+
+<sup>4.</sup> Ein Lieferant, der regelmässig einen Kunden mit Waren beliefert, die in Tunesien oder den EFTA-Staaten über einen längeren Zeitraum hinweg in der gleichen Weise be- oder verarbeitet werden sollen, kann eine einmalige Lieferantenerklärung (im Folgenden «Langzeit-Lieferantenerklärung») abgeben, die für alle weiteren Sendungen der betreffenden Waren gilt.
+
+Die Langzeit-Lieferantenerklärung gilt in der Regel bis zu ein Jahr nach dem Datum der Ausfertigung der Erklärung. Die Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, legen fest, unter welchen Voraussetzungen eine längere Geltungsdauer zulässig ist.
+
+Die Langzeit-Lieferantenerklärung wird vom Lieferanten in der in Anhang F vorgeschriebenen Form ausgefertigt; die betreffenden Waren müssen darin so genau bezeichnet sein, dass die Feststellung der Nämlichkeit möglich ist. Sie wird dem Kunden vor der ersten Lieferung der Waren, auf die sich die Erklärung bezieht, oder zusammen mit dieser Lieferung zur Verfügung gestellt.
+
+Der Lieferant unterrichtet seinen Kunden unverzüglich, wenn die Langzeit-Lieferantenerklärung für die betreffenden Waren nicht mehr gilt.
+
+<sup>5.</sup> Die Lieferantenerklärung nach den Absätzen 3 und 4 ist maschinenschriftlich oder gedruckt in einer der Sprachen, in denen das Abkommen abgefasst ist, nach dem nationalen Recht des Landes, in dem die Erklärung ausgefertigt wird, zu erstellen und vom Lieferanten eigenhändig zu unterzeichnen. Die Erklärung kann auch handschriftlich ausgefertigt werden; in diesem Fall ist sie mit Tinte in Druckschrift zu erstellen.
+
+<sup>6.</sup> Der die Erklärung ausfertigende Lieferant legt auf Verlangen der Zollbehörden des Landes, in dem die Erklärung ausgefertigt wird, jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Richtigkeit der Angaben in der Erklärung vor.
+
+###### Art. 6 Nachweise
+
+Die Lieferantenerklärung zum Nachweis der in den EFTA-Staaten oder Tunesien an den verwendeten Vormaterialien vorgenommenen Be- oder Verarbeitungen, wird, sofern sie in einem dieser Länder ausgefertigt wurde, einer der in Artikel 20 Absatz 3 und in Artikel 18 Absatz 3 der Anlage I und in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen zum Nachweis dafür gleichgestellt, dass Erzeugnisse, für die eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung vorliegt, tatsächlich als Ursprungserzeugnisse eines EFTA-Staates oder Tunesiens angesehen werden können und die übrigen Voraussetzungen gemäss Anlage I erfüllt sind.
+
+###### Art. 7 Prüfung der Lieferantenerklärung
+
+Ein Lieferant, der eine Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und der Rechnung, der Lieferscheine oder anderer Handelspapiere, denen diese Erklärung beiliegt, sowie die in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen mindestens drei Jahre lang aufzubewahren.
+
+Ein Lieferant, der eine Langzeit-Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und der Rechnungen, Lieferscheine und anderen Handelspapiere, die sich auf die im Rahmen der betreffenden Erklärung an einen Kunden gelieferten Waren beziehen, sowie die in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen mindestens drei Jahre lang aufzubewahren. Diese Frist beginnt mit dem Tag, an dem die Geltungsdauer der Langzeit-Lieferantenerklärung endet.
+
+###### Art. 8 Zusammenarbeit der Verwaltungen
+
+Um die ordnungsgemässe Anwendung dieses Anhangs zu gewährleisten, unterstützen die EFTA-Staaten und Tunesien einander über ihre Zollverwaltungen bei der Prüfung der Echtheit der Warenverkehrsbescheinigungen EUR.1, der Ursprungserklärungen und der Lieferantenerklärungen sowie der Richtigkeit der Angaben in diesen Nachweisen.
+
+###### Art. 9 Prüfung der Lieferantenerklärungen
+
+<sup>1.</sup> Eine nachträgliche Prüfung der Lieferantenerklärung bzw. der Langzeit-Lieferantenerklärung kann stichprobenweise oder immer dann erfolgen, wenn die Zollbehörden des Landes, in dem die Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt worden ist, begründete Zweifel an der Echtheit des Papiers oder der Richtigkeit der Angaben in dem Papier haben.
+
+<sup>2.</sup> Für die Zwecke des Absatzes 1 senden die Zollbehörden des in Absatz 1 genannten Landes die Lieferantenerklärung und die Rechnungen, die Lieferscheine oder die anderen Handelspapiere, denen die Erklärung beigefügt ist, an die Zollbehörden des Landes zurück, in dem die Erklärung ausgefertigt wurde, gegebenenfalls unter Angabe der sachlichen oder formalen Gründe, die ein Ersuchen um Prüfung rechtfertigen.
+
+Zur Begründung des Ersuchens um nachträgliche Prüfung übermitteln sie alle Unterlagen und teilen alle ihnen bekannten Umstände mit, die auf die Unrichtigkeit der Angaben in der Erklärung schliessen lassen.
+
+<sup>3.</sup> Die Prüfung wird von den Zollbehörden des Landes durchgeführt, in dem die Lieferantenerklärung ausgefertigt wurde. Diese sind berechtigt, zu diesem Zweck die Vorlage von Beweismitteln zu verlangen und jede Art von Überprüfung der Buchführung des Lieferanten oder sonstige von ihnen für zweckdienlich erachtete Kontrollen durchzuführen.
+
+<sup>4.</sup> Das Ergebnis dieser Prüfung ist den Zollbehörden, die um die Prüfung ersucht haben, so bald wie möglich mitzuteilen. Anhand dieses Ergebnisses muss sich eindeutig feststellen lassen, ob die Angaben in der Lieferantenerklärung richtig sind; ferner muss es den Zollbehörden möglich sein festzustellen, ob und inwieweit die Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt werden konnte.
+
+###### Art. 10 Sanktionen
+
+Sanktionen werden gegen denjenigen angewandt, der ein Schriftstück mit sachlich falschen Angaben anfertigt oder anfertigen lässt, um die Präferenzbehandlung für ein Erzeugnis zu erlangen.
+
+###### Art. 11 Freizonen
+
+<sup>1.</sup> Die EFTA-Staaten und Tunesien treffen alle erforderlichen Massnahmen, um zu verhindern, dass Erzeugnisse mit Ursprungsnachweis, die während ihrer Beförderung zeitweilig in einer Freizone in ihrem Gebiet verbleiben, dort ausgetauscht oder anderen als den üblichen auf die Erhaltung ihres Zustands gerichteten Behandlungen unterzogen werden.
+
+<sup>2.</sup> Abweichend von Absatz 1 stellen die zuständigen Behörden in Fällen, in denen Ursprungserzeugnisse eines EFTA-Staates oder Tunesiens mit Ursprungsnachweis in eine Freizone eingeführt und dort einer Behandlung oder Bearbeitung unterzogen werden, auf Antrag des Ausführers eine neue Warenverkehrsbescheinigung EUR.1 aus, wenn die Behandlung oder Bearbeitung diesem Übereinkommen entspricht.
+
+Anhang IX
+
+# Handel im Rahmen des Abkommens über die Einrichtung einer Freihandelszone unter den arabischen Mittelmeerländern (Agadir-Abkommen)
+
+Erzeugnisse, die in den Partnerstaaten des Abkommens über die Einrichtung einer Freihandelszone unter den arabischen Mittelmeerländern (Agadir-Abkommen) unter Verwendung von Vormaterialien der Kapitel 1 bis 24 des Harmonisierten Systems hergestellt worden sind, werden aus der diagonalen Kumulierung mit den anderen Vertragsparteien ausgenommen, wenn der Handel mit diesen Vormaterialien nicht im Rahmen der Freihandelsabkommen zwischen dem Land der Endbestimmung und dem Ursprungsland der für die Herstellung dieser Erzeugnisse verwendeten Vormaterialien erleichtert wurde.
+
+Anhang X
+
+# Handel im Rahmen des Mitteleuropäischen Freihandelsabkommens (CEFTA), an dem die Republik Moldau und die Teilnehmer des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union beteiligt sind
+
+###### Art. 1 Ausschlüsse von der Ursprungskumulierung
+
+Erzeugnisse, die in Anwendung der Bestimmungen dieses Anhangs die Ursprungseigenschaft erworben haben, sind von der Kumulierung nach Artikel 7 der Anlage I ausgeschlossen.
+
+###### Art. 2 Ursprungskumulierung
+
+Für die Zwecke des Artikels 2 Buchstabe b der Anlage I gilt die in der Republik Moldau oder den Teilnehmern des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union (im Folgenden die «CEFTA-Parteien») vorgenommene Be- oder Verarbeitung als in einer anderen CEFTA-Partei vorgenommen, sofern die gewonnenen oder hergestellten Erzeugnisse anschliessend in der betreffenden CEFTA-Partei be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach Artikel 2 Buchstabe b der Anlage I in zwei oder mehr der betreffenden Parteien gewonnen oder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse der betreffenden CEFTA-Partei, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
+
+###### Art. 3 Ursprungsnachweise
+
+<sup>1.</sup> Unbeschadet des Artikels 20 Absätze 4 und 5 der Anlage I wird eine Warenverkehrsbescheinigung EUR.1 von den Zollbehörden einer CEFTA-Partei ausgestellt, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 dieses Anhangs als Ursprungserzeugnisse einer CEFTA-Partei angesehen werden können und die übrigen Voraussetzungen der Anlage I erfüllen.
+
+<sup>2.</sup> Unbeschadet des Artikels 18 Absätze 2 und 3 der Anlage I kann eine Ursprungserklärung ausgefertigt werden, wenn die betreffenden Erzeugnisse mit Anwendung der Kumulierung gemäss Artikel 2 dieses Anhangs als Ursprungserzeugnisse einer CEFTA-Partei angesehen werden können und die übrigen Voraussetzungen der Anlage I erfüllen.
+
+###### Art. 4 Lieferantenerklärungen
+
+<sup>1.</sup> Wird in einer CEFTA-Partei eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung für Ursprungserzeugnisse ausgestellt bzw. ausgefertigt, bei deren Herstellung Waren aus anderen CEFTA-Parteien verwendet worden sind, die in diesen Parteien be- oder verarbeitet wurden, ohne die Präferenzursprungseigenschaft zu erwerben, so wird die für diese Waren nach Massgabe dieses Artikels abgegebene Lieferantenerklärung berücksichtigt.
+
+<sup>2.</sup> Die Lieferantenerklärung nach Absatz 1 dient als Nachweis für die in den CEFTA-Parteien an den betreffenden Waren vorgenommene Be- oder Verarbeitung im Hinblick auf die Entscheidung, ob die Erzeugnisse, bei deren Herstellung diese Waren verwendet worden sind, als Ursprungserzeugnisse der CEFTA-Parteien gelten können und die übrigen Voraussetzungen der Anlage I erfüllen.
+
+<sup>3.</sup> Abgesehen von den in Absatz 4 genannten Fällen wird vom Lieferanten für jede Warensendung eine gesonderte Lieferantenerklärung in der in Anhang G vorgeschriebenen Form auf einem Blatt Papier ausgefertigt, das der Rechnung, dem Lieferschein oder einem anderen Handelspapier beigefügt wird, in dem die betreffenden Waren so genau bezeichnet sind, dass die Feststellung der Nämlichkeit möglich ist.
+
+<sup>4.</sup> Ein Lieferant, der regelmässig einen Kunden mit Waren beliefert, die in den CEFTA-Parteien über einen längeren Zeitraum hinweg in der gleichen Weise be- oder verarbeitet werden sollen, kann eine einmalige Lieferantenerklärung (im Folgenden «Langzeit-Lieferantenerklärung») abgeben, die für alle weiteren Sendungen der betreffenden Waren gilt.
+
+Die Langzeit-Lieferantenerklärung gilt in der Regel bis zu ein Jahr nach dem Datum der Ausfertigung der Erklärung. Die Zollbehörden der CEFTA-Partei, in der die Erklärung ausgefertigt wird, legen fest, unter welchen Voraussetzungen eine längere Geltungsdauer zulässig ist.
+
+Die Langzeit-Lieferantenerklärung wird vom Lieferanten in der in Anhang H vorgeschriebenen Form ausgefertigt; die betreffenden Waren müssen darin so genau bezeichnet sein, dass die Feststellung der Nämlichkeit möglich ist. Sie wird dem betreffenden Kunden vor der ersten Lieferung der Waren, auf die sich die Erklärung bezieht, oder zusammen mit dieser Lieferung vorgelegt.
+
+Der Lieferant unterrichtet seinen Kunden unverzüglich, wenn die Langzeit-Lieferantenerklärung für die betreffenden Waren nicht mehr gilt.
+
+<sup>5.</sup> Die Lieferantenerklärungen nach den Absätzen 3 und 4 sind maschinenschriftlich oder gedruckt in englischer Sprache nach dem nationalen Recht der CEFTA-Partei, in der die Erklärung ausgefertigt wird, zu erstellen und vom Lieferanten eigenhändig zu unterzeichnen. Die Erklärung kann auch handschriftlich ausgefertigt werden; in diesem Fall ist sie mit Tinte in Druckschrift zu erstellen.
+
+<sup>6.</sup> Der die Erklärung ausfertigende Lieferant hat auf Verlangen der Zollbehörden der CEFTA-Partei, in der die Erklärung ausgefertigt wird, jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Richtigkeit der in der Erklärung gemachten Angaben vorzulegen.
+
+###### Art. 5 Nachweise
+
+Die Lieferantenerklärung zum Nachweis der in den CEFTA-Parteien an den verwendeten Vormaterialien vorgenommenen Be- oder Verarbeitungen wird, sofern sie in einer dieser Parteien ausgefertigt worden ist, einer der in Artikel 20 Absatz 3 und in Artikel 18 Absatz 5 der Anlage I und in Artikel 4 Absatz 6 dieses Anhangs genannten Unterlagen zum Nachweis dafür gleichgestellt, dass Erzeugnisse, für die eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung vorliegt, tatsächlich als Ursprungserzeugnisse einer CEFTA-Partei angesehen werden können und sie die übrigen Voraussetzungen der Anlage I erfüllen.
+
+###### Art. 6 Aufbewahrung der Lieferantenerklärungen
+
+Ein Lieferant, der eine Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und der Rechnungen, Lieferscheine und anderen Handelspapiere, denen die Erklärung beigefügt ist, sowie die in Artikel 4 Absatz 6 dieses Anhangs genannten Unterlagen mindestens drei Jahre lang aufzubewahren.
+
+Ein Lieferant, der eine Langzeit-Lieferantenerklärung ausfertigt, hat Kopien der Erklärung und der Rechnungen, Lieferscheine und anderen Handelspapiere, die sich auf die im Rahmen der betreffenden Erklärung an einen Kunden gelieferten Waren beziehen, sowie die in Artikel 4 Absatz 6 dieses Anhangs genannten Unterlagen mindestens drei Jahre lang aufzubewahren. Diese Frist beginnt mit dem Tag, an dem die Geltungsdauer der Langzeit-Lieferantenerklärung endet.
+
+###### Art. 7 Zusammenarbeit der Verwaltungen
+
+Unbeschadet der Artikel 33 und 34 der Anlage I unterstützen die CEFTA-Parteien einander über die zuständigen Zollbehörden bei der Prüfung der Echtheit der Warenverkehrsbescheinigungen EUR.1, der Ursprungserklärungen und der Lieferantenerklärungen sowie der Richtigkeit der in diesen Unterlagen gemachten Angaben, um die ordnungsgemässe Anwendung dieses Anhangs zu gewährleisten.
+
+###### Art. 8 Prüfung der Lieferantenerklärung
+
+<sup>1.</sup> Eine nachträgliche Prüfung der Lieferantenerklärung bzw. der Langzeit-Lieferantenerklärung kann stichprobenweise oder immer dann erfolgen, wenn die Zollbehörden der CEFTA-Partei, in der diese Erklärung bei der Verwendung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt worden ist, begründete Zweifel an der Echtheit des Papiers oder der Richtigkeit der darin gemachten Angaben haben.
+
+<sup>2.</sup> Für die Zwecke der Durchführung des Absatzes 1 senden die Zollbehörden der in Absatz 1 genannten CEFTA-Partei die Lieferantenerklärung bzw. die Langzeit-Lieferantenerklärung und die Rechnungen, Lieferscheine oder anderen Handelspapiere, die sich auf die im Rahmen einer solchen Erklärung gelieferten Waren beziehen, an die Zollbehörden der CEFTA-Partei zurück, in der die Erklärung ausgefertigt wurde, gegebenenfalls unter Angabe der sachlichen oder formalen Gründe, die ein Ersuchen um Prüfung rechtfertigen.
+
+Zur Begründung des Ersuchens um nachträgliche Prüfung übermitteln sie alle Unterlagen und teilen alle ihnen bekannten Umstände mit, die auf die Unrichtigkeit der in der Lieferantenerklärung bzw. Langzeit-Lieferantenerklärung gemachten Angaben schliessen lassen.
+
+<sup>3.</sup> Die Prüfung wird von den Zollbehörden der CEFTA-Partei durchgeführt, in der die Lieferantenerklärung bzw. die Langzeit-Lieferantenerklärung ausgefertigt wurde. Diese sind berechtigt, zu diesem Zweck die Vorlage von Beweismitteln zu verlangen und jede Art von Überprüfung der Buchführung des Lieferanten oder sonstige von ihnen für zweckdienlich erachtete Kontrollen durchzuführen.
+
+<sup>4.</sup> Das Ergebnis dieser Prüfung ist den Zollbehörden, die um die Prüfung ersucht haben, so bald wie möglich mitzuteilen. Anhand dieses Ergebnisses muss sich eindeutig feststellen lassen, ob die Angaben in der Lieferantenerklärung oder Langzeit-Lieferantenerklärung richtig sind; ferner muss es den Zollbehörden möglich sein festzustellen, ob und inwieweit eine solche Erklärung bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt werden konnte.
+
+###### Art. 9 Sanktionen
+
+Sanktionen werden gegen denjenigen angewandt, der ein Schriftstück mit sachlich falschen Angaben anfertigt oder anfertigen lässt, um die Präferenzbehandlung für ein Erzeugnis zu erlangen.
+
+###### Art. 10 Verbot der Zollrückvergütung und der Zollbefreiung
+
+Das Verbot nach Artikel 16 Absatz 1 der Anlage I gilt nicht im bilateralen Handel zwischen den CEFTA-Parteien.
+
+Anhang A
+
+# Lieferantenerklärung für Waren, die in der Europäischen Union, in Algerien, Marokko oder Tunesien be‑ oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
+
+Die Lieferantenerklärung mit nachstehendem Wortlaut ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
+
+Lieferantenerklärung
+
+für Waren, die in der Europäischen Union, in Algerien, Marokko oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben.
+
+Ich, der Unterzeichner, Lieferant der in dem beigefügten Papier aufgeführten Waren, erkläre, dass:
+
+1. Die nachstehenden Vormaterialen, die nicht ihren Ursprung in der Europäischen Union, Algerien, Marokko oder Tunesien haben, zur Herstellung dieser Waren in der Europäischen Union, Algerien, Marokko oder Tunesien verwendet worden sind:
+
+| Bezeichnung <br>der gelieferten <br>Waren<sup>(1)</sup> | Bezeichnung der verwendeten Vormaterialien ohne <br>Ursprungseigenschaft | HS-Position der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft<sup>(2)</sup> | Wert der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft<sup>(2)(3)</sup> |
+|---|---|---|---|
+| Insgesamt |  |  |  |
+
+2. Alle anderen in der Europäischen Union, Algerien, Marokko oder Tunesien zur Herstellung dieser Waren verwendeten Vormaterialien Ursprungserzeugnisse der Europäischen Union, Algeriens, Marokkos oder Tunesiens sind;
+
+3. Die folgenden Waren ausserhalb der Europäischen Union, Algeriens, Marokkos oder Tunesiens in Übereinstimmung mit Artikel 13 der Anlage I zu diesem Übereinkommen be- oder verarbeitet worden sind und dort insgesamt den folgenden Wertzuwachs erzielt haben:
+
+| Bezeichnung der gelieferten Waren | Ausserhalb der Europäischen Union, Algeriens, Marokkos <br>oder Tunesiens insgesamt erzielter Wertzuwachs<sup>(4)</sup> |
+|---|---|
+|  | (Ort und Datum) |
+|  | (Anschrift und Unterschrift des Lieferanten sowie Name des Unterzeichners der Erklärung in Druckschrift) |
+
+- <sup>(1)</sup> Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die Erklärung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig voneinander zu unterscheiden.
+- *Beispiel*
+- Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert der bei der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten Angaben sind für jedes Modell getrennt aufzuführen, damit der Hersteller der Waschmaschinen die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann.
+- <sup>(2)</sup> Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.
+- *Beispiele*
+- Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Weben mit Konfektionieren (einschliesslich Zuschneiden) zulässig ist. Verwendet ein Hersteller solcher Bekleidung in Algerien aus der Europäischen Union eingeführtes Gewebe, das dort durch Weben von Garn ohne Ursprungseigenschaft hergestellt worden ist, so reicht es aus, wenn der Lieferant der Europäischen Union in seiner Erklärung das verwendete Garn ohne Ursprungseigenschaft beschreibt; es ist nicht erforderlich, die HS-Position und den Wert dieses Garnes anzugeben.<br> Ein Hersteller von Draht aus Eisen der HS-Position 7217, der zur Herstellung Eisenstäbe ohne Ursprungseigenschaft verwendet hat, sollte in der zweiten Spalte «Stäbe aus Eisen» angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf einen bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der Stäbe ohne Ursprungseigenschaft angegeben werden.
+- <sup>(3)</sup> Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder nicht festgestellt werden kann, der erste feststellbare Preis, der in der Europäischen Union, in Algerien, Marokko oder Tunesien für diese Vormaterialien gezahlt worden ist. Der genaue Wert jedes Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten Spalte aufgeführten Ware anzugeben.
+- <sup>(4)</sup> «Wertzuwachs insgesamt» bedeutet alle ausserhalb der Europäischen Union, Algeriens, Marokkos oder Tunesiens angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien. Der genaue ausserhalb der Europäischen Union, Algeriens, Marokkos oder Tunesiens insgesamt erzielte Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben.
+
+Anhang B
+
+# Langzeit-Lieferantenerklärung für Waren, die in der Europäischen Union, in Algerien, Marokko oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
+
+Die Langzeit-Lieferantenerklärung mit nachstehendem Wortlaut ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
+
+Langzeit-Lieferantenerklärung
+
+für Waren, die in der Europäischen Union, in Algerien, Marokko oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben.
+
+Ich, der Unterzeichner, Lieferant der in dem beigefügten Papier erfassten Waren, die regelmässig an <sup>(1)</sup> geliefert werden, erkläre, dass:
+
+1. Die nachstehenden Vormaterialen, die nicht ihren Ursprung in der Europäischen Union, Algerien, Marokko oder Tunesien haben, zur Herstellung dieser Waren in der Europäischen Union, Algerien, Marokko oder Tunesien verwendet worden sind:
+
+| Bezeichnung <br>der gelieferten <br>Waren<sup>(2)</sup> | Bezeichnung der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft | HS-Position der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft<sup>(3)</sup> | Wert der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft<sup>(3)(4)</sup> |
+|---|---|---|---|
+| Insgesamt |  |  |  |
+
+2. Alle anderen in der Europäischen Union, Algerien, Marokko oder Tunesien zur Herstellung dieser Waren verwendeten Vormaterialien Ursprungserzeugnisse der Europäischen Union, Algeriens, Marokkos oder Tunesiens sind;
+
+3. Die folgenden Waren ausserhalb der Europäischen Union, Algeriens, Marokkos oder Tunesiens in Übereinstimmung mit Artikel 13 der Anlage I zu diesem Übereinkommen be- oder verarbeitet worden sind und dort insgesamt den folgenden Wertzuwachs erzielt haben:
+
+| Bezeichnung der gelieferten Waren | Ausserhalb der Europäischen Union, Algeriens, Marokkos <br>oder Tunesiens insgesamt erzielter Wertzuwachs<sup>(5)</sup> |
+|---|---|
+
+Diese Erklärung gilt für alle weiteren Sendungen dieser Waren
+
+vom
+
+bis zum <sup>(6)</sup>
+
+Ich verpflichte mich, <sup>(1)</sup> unverzüglich zu unterrichten, wenn diese Erklärung nicht mehr gültig ist.
+
+| (Ort und Datum) |
+|---|
+| (Anschrift und Unterschrift des Lieferanten; sowie Name des Unterzeichners der Erklärung in Druckschrift) |
+
+- <sup>(1)</sup> Name und Anschrift des Empfängers der Waren
+- <sup>(2)</sup> Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die Erklärung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig voneinander zu unterscheiden.
+- *Beispiel*
+- Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert der bei der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten Angaben sind für jedes Modell getrennt aufzuführen, damit der Hersteller der Waschmaschinen die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann.
+- <sup>(3)</sup> Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.
+- *Beispiele*
+- Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Weben mit Konfektionieren (einschliesslich Zuschneiden) zulässig ist. Verwendet ein Hersteller solcher Bekleidung in Algerien aus der Europäischen Union eingeführtes Gewebe, das dort durch Weben von Garn ohne Ursprungseigenschaft hergestellt worden ist, so reicht es aus, wenn der Lieferant der Europäischen Union in seiner Erklärung das verwendete Garn ohne Ursprungseigenschaft beschreibt; es ist nicht erforderlich, die HS-Position und den Wert dieses Garnes anzugeben.<br> Ein Hersteller von Draht aus Eisen der HS-Position 7217, der zur Herstellung Eisenstäbe ohne Ursprungseigenschaft verwendet hat, sollte in der zweiten Spalte «Stäbe aus Eisen» angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf einen bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der Stäbe ohne Ursprungseigenschaft angegeben werden.
+- <sup>(4)</sup> Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder nicht festgestellt werden kann, der erste feststellbare Preis, der in der Europäischen Union, in Algerien, Marokko oder Tunesien für diese Vormaterialien gezahlt worden ist. Der genaue Wert jedes Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten Spalte aufgeführten Ware anzugeben.
+- <sup>(5)</sup> «Wertzuwachs insgesamt» bedeutet alle ausserhalb der Europäischen Union, Algeriens, Marokkos oder Tunesiens angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien. Der genaue ausserhalb der Europäischen Union, Algeriens, Marokkos oder Tunesiens insgesamt erzielte Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben.
+- <sup>(6)</sup> Daten einsetzen. Die Geltungsdauer der Langzeit-Lieferantenerklärung sollte vorbehaltlich der Voraussetzungen, die von den Zollbehörden des Landes festgelegt werden, in dem die Erklärung ausgefertigt wird, normalerweise 12 Monate nicht überschreiten.
+
+Anhang C
+
+# Lieferantenerklärung für Waren, die in der Türkei, Algerien, Marokko oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
+
+Die Lieferantenerklärung mit nachstehendem Wortlaut ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
+
+Lieferantenerklärung
+
+für Waren, die in der Türkei, Algerien, Marokko oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben.
+
+Ich, der Unterzeichner, Lieferant der in dem beigefügten Papier aufgeführten Waren, erkläre, dass:
+
+1. Die nachstehenden Vormaterialen, die nicht ihren Ursprung in der Türkei, Algerien, Marokko oder Tunesien haben, zur Herstellung dieser Waren in der Türkei, Algerien, Marokko oder Tunesien verwendet worden sind:
+
+| Bezeichnung <br>der gelieferten <br>Waren<sup>(1)</sup> | Bezeichnung der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft | HS-Position der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft<sup>(2)</sup> | Wert der verwendeten Vormaterialien ohne <br>Ursprungseigenschaft<sup>(2)(3)</sup> |
+|---|---|---|---|
+| Insgesamt |  |  |  |
+
+2. Alle anderen in der Türkei, Algerien, Marokko oder Tunesien zur Herstellung dieser Waren verwendeten Vormaterialien Ursprungserzeugnisse der Türkei, Algeriens, Marokkos oder Tunesiens sind;
+
+3. Die folgenden Waren ausserhalb der Türkei, Algeriens, Marokkos oder Tunesiens in Übereinstimmung mit Artikel 13 der Anlage I zu diesem Übereinkommen be- oder verarbeitet worden sind und dort insgesamt den folgenden Wertzuwachs erzielt haben:
+
+| Bezeichnung der gelieferten Waren | Ausserhalb der Türkei, Algeriens, Marokkos <br>oder Tunesiens insgesamt erzielter Wertzuwachs<sup>(4)</sup> |
+|---|---|
+|  | (Ort und Datum) |
+|  | (Anschrift und Unterschrift des Lieferanten sowie Name des Unterzeichners der Erklärung in Druckschrift) |
+
+- <sup>(1)</sup> Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die Erklärung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig voneinander zu unterscheiden.
+- *Beispiel*
+- Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert der bei der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten Angaben sind für jedes Modell getrennt aufzuführen, damit der Hersteller der Waschmaschinen die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann.
+- <sup>(2)</sup> Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.
+- *Beispiele*
+- Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Weben mit Konfektionieren (einschliesslich Zuschneiden) zulässig ist. Verwendet ein Hersteller solcher Bekleidung in Tunesien aus der Türkei Gewebe, das dort durch Weben von Garn ohne Ursprungseigenschaft hergestellt worden ist, so reicht es aus, wenn der Lieferant der Türkei in seiner Erklärung das verwendete Garn ohne Ursprungseigenschaft beschreibt; es ist nicht erforderlich, die HS-Position und den Wert dieses Garnes anzugeben. Ein Hersteller von Draht aus Eisen der HS-Position 7217, der zur Herstellung Eisenstäbe ohne Ursprungseigenschaft verwendet hat, sollte in der zweiten Spalte «Stäbe aus Eisen» angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf einen bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der Stäbe ohne Ursprungseigenschaft angegeben werden.
+- <sup>(3)</sup> Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder nicht festgestellt werden kann, der erste feststellbare Preis, der in der Türkei, in Algerien, Marokko oder Tunesien für diese Vormaterialien gezahlt worden ist. Der genaue Wert jedes Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten Spalte aufgeführten Ware anzugeben.
+- <sup>(4)</sup> «Wertzuwachs insgesamt» bedeutet alle ausserhalb der Türkei, Algeriens, Marokkos oder Tunesiens angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien. Der genaue ausserhalb der Türkei, Algeriens, Marokkos oder Tunesiens insgesamt erzielte Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben.
+
+Anhang D
+
+# Langzeit-Lieferantenerklärung für Waren, die in der Türkei, Algerien, Marokko oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
+
+Die Langzeit-Lieferantenerklärung mit nachstehendem Wortlaut ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
+
+Langzeit-Lieferantenerklärung
+
+für Waren, die in der Türkei, Algerien, Marokko oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben.
+
+Ich, der Unterzeichner, Lieferant der in dem beigefügten Papier erfassten Waren, die regelmässig an <sup>(1)</sup> geliefert werden, erkläre, dass:
+
+1. Die nachstehenden Vormaterialen, die nicht ihren Ursprung in der Türkei, Algerien, Marokko oder Tunesien haben, zur Herstellung dieser Waren in der Türkei, Algerien, Marokko oder Tunesien verwendet worden sind:
+
+| Bezeichnung <br>der gelieferten <br>Waren<sup>(2)</sup> | Bezeichnung der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft | HS-Position der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft<sup>(3)</sup> | Wert der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft<sup>(3)(4)</sup> |
+|---|---|---|---|
+| Insgesamt |  |  |  |
+
+2. Alle anderen in der Türkei, Algerien, Marokko oder Tunesien zur Herstellung dieser Waren verwendeten Vormaterialien Ursprungserzeugnisse der Türkei, Algeriens, Marokkos oder Tunesiens sind;
+
+3. Die folgenden Waren ausserhalb der Türkei, Algeriens, Marokkos oder Tunesiens in Übereinstimmung mit Artikel 13 der Anlage I zu diesem Übereinkommen be- oder verarbeitet worden sind und dort insgesamt den folgenden Wertzuwachs erzielt haben:
+
+| Bezeichnung der gelieferten Waren | Ausserhalb der Türkei, Algeriens, Marokkos <br>oder Tunesiens insgesamt erzielter Wertzuwachs<sup>(5)</sup> |
+|---|---|
+
+Diese Erklärung gilt für alle weiteren Sendungen dieser Waren
+
+vom
+
+bis zum <sup>(6)</sup>
+
+Ich verpflichte mich, <sup>(1)</sup> unverzüglich zu unterrichten, wenn diese Erklärung nicht mehr gültig ist.
+
+| (Ort und Datum) |
+|---|
+| (Anschrift und Unterschrift des Lieferanten; sowie Name des Unterzeichners der Erklärung in Druckschrift) |
+
+- <sup>(1)</sup> Name und Anschrift des Empfängers der Waren
+- <sup>(2)</sup> Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die Erklärung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig voneinander zu unterscheiden.
+- *Beispiel*
+- Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert der bei der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten Angaben sind für jedes Modell getrennt aufzuführen, damit der Hersteller der Waschmaschinen die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann.
+- <sup>(3)</sup> Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.
+- *Beispiele*
+- Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Weben mit Konfektionieren (einschliesslich Zuschneiden) zulässig ist. Verwendet ein Hersteller solcher Bekleidung in Tunesien aus der Türkei Gewebe, das dort durch Weben von Garn ohne Ursprungseigenschaft hergestellt worden ist, so reicht es aus, wenn der Lieferant der Türkei in seiner Erklärung das verwendete Garn ohne Ursprungseigenschaft beschreibt; es ist nicht erforderlich, die HS-Position und den Wert dieses Garnes anzugeben. Ein Hersteller von Draht aus Eisen der HS-Position 7217, der zur Herstellung Eisenstäbe ohne Ursprungseigenschaft verwendet hat, sollte in der zweiten Spalte «Stäbe aus Eisen» angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf einen bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der Stäbe ohne Ursprungseigenschaft angegeben werden.
+- <sup>(4)</sup> Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder nicht festgestellt werden kann, der erste feststellbare Preis, der in der Türkei, in Algerien, Marokko oder Tunesien für diese Vormaterialien gezahlt worden ist. Der genaue Wert jedes Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten Spalte aufgeführten Ware anzugeben.
+- <sup>(5)</sup> «Wertzuwachs insgesamt» bedeutet alle ausserhalb der Türkei, Algeriens, Marokkos oder Tunesiens angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien. Der genaue ausserhalb der Türkei, Algeriens, Marokkos oder Tunesiens insgesamt erzielte Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben.
+- <sup>(6)</sup> Daten einsetzen. Die Geltungsdauer der Langzeit-Lieferantenerklärung sollte vorbehaltlich der Voraussetzungen, die von den Zollbehörden des Landes festgelegt werden, in dem die Erklärung ausgefertigt wird, normalerweise 12 Monate nicht überschreiten.
+
+Anhang E
+
+# Lieferantenerklärung für Waren, die in einem EFTA-Staat oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
+
+Die Lieferantenerklärung mit nachstehendem Wortlaut ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
+
+Lieferantenerklärung
+
+Für Waren, die in einem EFTA-Staat oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben.
+
+Ich, der Unterzeichner, Lieferant der in dem beigefügten Papier aufgeführten Waren, erkläre, dass:
+
+1. Die nachstehenden Vormaterialen, die nicht ihren Ursprungs in einem EFTA-Staat oder Tunesien haben, zur Herstellung dieser Waren in einem EFTA-Staat oder Tunesien verwendet worden sind:
+
+| Bezeichnung <br>der gelieferten <br>Waren<sup>(1)</sup> | Bezeichnung der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft | HS-Position der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft<sup>(2)</sup> | Wert der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft<sup>(2)(3)</sup> |
+|---|---|---|---|
+| Insgesamt |  |  |  |
+
+2. Alle anderen in einem EFTA-Staat oder Tunesien zur Herstellung dieser Waren verwendeten Vormaterialien Ursprungserzeugnisse eines EFTA-Staats oder Tunesiens sind;
+
+3. Die folgenden Waren ausserhalb eines EFTA-Staats oder Tunesiens in Übereinstimmung mit Artikel 13 der Anlage I zu diesem Übereinkommen be- oder verarbeitet worden sind und dort insgesamt den folgenden Wertzuwachs erzielt haben:
+
+| Bezeichnung der gelieferten Waren | Ausserhalb eines EFTA-Staats oder Tunesiens <br>insgesamt erzielter Wertzuwachs<sup>(4)</sup> |
+|---|---|
+|  | (Ort und Datum) |
+|  | Anschrift und Unterschrift des Lieferanten sowie Name des Unterzeichners der Erklärung in Druckschrift) |
+
+- <sup>(1)</sup> Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die Erklärung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig voneinander zu unterscheiden.
+- *Beispiel*
+- Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert der bei der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten Angaben sind für jedes Modell getrennt aufzuführen, damit der Hersteller der Waschmaschinen die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann.
+- <sup>(2)</sup> Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.
+- *Beispiele*
+- Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Weben mit Konfektionieren (einschliesslich Zuschneiden) zulässig ist. Verwendet ein Hersteller solcher Bekleidung in Tunesien aus einem EFTA-Staat eingeführtes Gewebe, das dort durch Weben von Garn ohne Ursprungseigenschaft hergestellt worden ist, so reicht es aus, wenn der Lieferant des EFTA-Staats in seiner Erklärung das verwendete Garn ohne Ursprungseigenschaft beschreibt; es ist nicht erforderlich, die HS-Position und den Wert dieses Garnes anzugeben. Ein Hersteller von Draht aus Eisen der HS-Position 7217, der zur Herstellung Eisenstäbe ohne Ursprungseigenschaft verwendet hat, sollte in der zweiten Spalte «Stäbe aus Eisen» angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf einen bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der Stäbe ohne Ursprungseigenschaft angegeben werden.
+- <sup>(3)</sup> Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder nicht festgestellt werden kann, der erste feststellbare Preis, der in einem EFTA-Staat oder Tunesien für diese Vormaterialien gezahlt worden ist. Der genaue Wert jedes Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten Spalte aufgeführten Ware anzugeben.
+- <sup>(4)</sup> «Wertzuwachs insgesamt» bedeutet alle ausserhalb der Türkei, Algeriens, Marokkos oder Tunesiens angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien. Der genaue ausserhalb eines EFTA-Staats oder Tunesiens insgesamt erzielte Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben.
+
+Anhang F
+
+# Langzeit-Lieferantenerklärung für Waren, die in einem EFTA‑Staat oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
+
+Die Langzeit-Lieferantenerklärung mit nachstehendem Wortlaut ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
+
+Langzeit-Lieferantenerklärung
+
+Für Waren, die in einem EFTA-Staat oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben.
+
+Ich, der Unterzeichner, Lieferant der in dem beigefügten Papier erfassten Waren, die regelmässig an <sup>(1)</sup> geliefert werden, erkläre, dass:
+
+1. Die nachstehenden Vormaterialen, die nicht ihren Ursprung in einem EFTA-Staat oder Tunesien haben, zur Herstellung dieser Waren in einem EFTA-Staat oder Tunesien verwendet worden sind:
+
+| Bezeichnung <br>der gelieferten <br>Ware(n)<sup>(2)</sup> | Bezeichnung der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft | HS-Position verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft<sup>(3)</sup> | Wert der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft<sup>(3)(4)</sup> |
+|---|---|---|---|
+| Insgesamt |  |  |  |
+
+2. Alle anderen in einem EFTA-Staat oder Tunesien zur Herstellung dieser Waren verwendeten Vormaterialien Ursprungserzeugnisse eines EFTA-Staats oder Tunesiens sind;
+
+3. Die folgenden Waren ausserhalb eines EFTA-Staats oder Tunesiens in Übereinstimmung mit Artikel 13 der Anlage I zu diesem Übereinkommen be- oder verarbeitet worden sind und dort insgesamt den folgenden Wertzuwachs erzielt haben:
+
+| Bezeichnung der gelieferten Waren | Ausserhalb eines EFTA-Staats oder Tunesiens insgesamt <br>erzielter Wertzuwachs<sup>(5)</sup> |
+|---|---|
+
+Diese Erklärung gilt für alle weiteren Sendungen dieser Waren
+
+vom
+
+bis zum <sup>(6)</sup>
+
+Ich verpflichte mich, <sup>(1)</sup> unverzüglich zu unterrichten, wenn diese Erklärung nicht mehr gültig ist.
+
+| (Ort und Datum) |
+|---|
+| (Anschrift und Unterschrift des Lieferanten; sowie Name des Unterzeichners der Erklärung in Druckschrift) |
+
+- <sup>(1)</sup> Name und Anschrift des Empfängers der Waren
+- <sup>(2)</sup> Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die Erklärung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig voneinander zu unterscheiden.
+- *Beispiel*
+- Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert der bei der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten Angaben sind für jedes Modell getrennt aufzuführen, damit der Hersteller der Waschmaschinen die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann.
+- <sup>(3)</sup> Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.
+- *Beispiele*
+- Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Weben mit Konfektionieren (einschliesslich Zuschneiden) zulässig ist. Verwendet ein Hersteller solcher Bekleidung in Tunesien aus einem EFTA-Staat eingeführtes Gewebe, das dort durch Weben von Garn ohne Ursprungseigenschaft hergestellt worden ist, so reicht es aus, wenn der Lieferant des EFTA-Staats in seiner Erklärung das verwendete Garn ohne Ursprungseigenschaft beschreibt; es ist nicht erforderlich, die HS-Position und den Wert dieses Garnes anzugeben. Ein Hersteller von Draht aus Eisen der HS-Position 7217, der zur Herstellung Eisenstäbe ohne Ursprungseigenschaft verwendet hat, sollte in der zweiten Spalte «Stäbe aus Eisen» angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf einen bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der Stäbe ohne Ursprungseigenschaft angegeben werden.
+- <sup>(4)</sup> Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder nicht festgestellt werden kann, der erste feststellbare Preis, der in einem EFTA-Staat oder Tunesien für diese Vormaterialien gezahlt worden ist. Der genaue Wert jedes Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten Spalte aufgeführten Ware anzugeben.
+- <sup>(5)</sup> «Wertzuwachs insgesamt» bedeutet alle ausserhalb der Türkei, Algeriens, Marokkos oder Tunesiens angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien. Der genaue ausserhalb eines EFTA-Staats oder Tunesiens insgesamt erzielte Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben.
+- <sup>(6)</sup> Daten einsetzen. Die Geltungsdauer der Langzeit-Lieferantenerklärung sollte vorbehaltlich der Voraussetzungen, die von den Zollbehörden des Landes festgelegt werden, in dem die Erklärung ausgefertigt wird, normalerweise 12 Monate nicht überschreiten.
+
+Anhang G
+
+# Lieferantenerklärung für Waren, die in den CEFTA‑Parteien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
+
+Die Lieferantenerklärung mit nachstehendem Wortlaut ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
+
+Lieferantenerklärung
+
+für Waren, die in den CEFTA-Parteien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben.
+
+Ich, der Unterzeichner, Lieferant der in dem beigefügten Papier aufgeführten Waren, erkläre, dass:
+
+1. Die nachstehenden Vormaterialen, die ihren Ursprung nicht in den CEFTA-Parteien haben, zur Herstellung der nachstehenden Waren in den CEFTA-Parteien verwendet worden sind:
+
+| Bezeichnung <br>der gelieferten <br>Waren<sup>(1)</sup> | Bezeichnung der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft | Position der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft<sup>(2)</sup> | Wert der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft<sup>(3)</sup> |
+|---|---|---|---|
+| Gesamtwert |  |  |  |
+
+2. Alle anderen in den CEFTA-Parteien zur Herstellung dieser Waren verwendeten Vormaterialien Ursprungserzeugnisse der CEFTA-Parteien sind;
+
+3. Die folgenden Waren ausserhalb der CEFTA-Parteien in Übereinstimmung mit Artikel 13 der Anlage I zu dem Regionalen Übereinkommen über Pan-Europa-Mittelmeer-Präferenzursprungsregeln be- oder verarbeitet worden sind und dort insgesamt den folgenden Wertzuwachs erzielt haben:
+
+| Bezeichnung der gelieferten Waren | Ausserhalb der CEFTA-Vertragsparteien<br>insgesamt erzielter Wertzuwachs<sup>(4)</sup> |
+|---|---|
+|  | (Ort und Datum) |
+|  | (Anschrift und Unterschrift des Lieferanten sowie Name des Unterzeichners der Erklärung in Druckschrift) |
+
+- <sup>(1)</sup> Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die Erklärung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig voneinander zu unterscheiden.
+- <sup>(2)</sup> Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.
+- <sup>(3)</sup> Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder nicht festgestellt werden kann, der erste feststellbare Preis, der in einer der CEFTA-Parteien für diese Vormaterialien gezahlt worden ist. Der genaue Wert jedes Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten Spalte aufgeführten Ware anzugeben.
+- <sup>(4)</sup> «Wertzuwachs insgesamt» bedeutet alle ausserhalb der CEFTA-Parteien angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien. Der genaue insgesamt ausserhalb der CEFTA-Parteien erzielte Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben.
+
+Anhang H
+
+# Langzeit-Lieferantenerklärung für Waren, die in den CEFTA‑Parteien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
+
+Die Langzeit-Lieferantenerklärung mit nachstehendem Wortlaut ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
+
+Langzeit-Lieferantenerklärung
+
+für Waren, die in den CEFTA-Parteien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben.
+
+Ich, der Unterzeichner, Lieferant der in dem beigefügten Papier aufgeführten Waren, die regelmässig an <sup>(1)</sup> geliefert werden, erkläre, dass:
+
+1. Die nachstehenden Vormaterialen, die ihren Ursprung nicht in den CEFTA-Parteien haben, zur Herstellung der nachstehenden Waren in den CEFTA-Parteien verwendet worden sind:
+
+| Bezeichnung <br>der gelieferten <br>Waren<sup>(2)</sup> | Bezeichnung der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft | Position der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft<sup>(3)</sup> | Wert der verwendeten <br>Vormaterialien ohne <br>Ursprungseigenschaft<sup>(4)</sup> |
+|---|---|---|---|
+| Gesamtwert |  |  |  |
+
+2. Alle anderen in den CEFTA-Parteien zur Herstellung dieser Waren verwendeten Vormaterialien Ursprungserzeugnisse der CEFTA-Parteien sind;
+
+3. Die folgenden Waren ausserhalb der CEFTA-Parteien in Übereinstimmung mit Artikel 13 der Anlage I zu dem Regionalen Übereinkommen über Pan-Europa-Mittelmeer-Präferenzursprungsregeln be- oder verarbeitet worden sind und dort insgesamt den folgenden Wertzuwachs erzielt haben:
+
+| Bezeichnung der gelieferten Waren | Insgesamt ausserhalb der CEFTA-Parteien <br>erzielter Wertzuwachs<sup>(5)</sup> |
+|---|---|
+
+Diese Erklärung gilt für alle weiteren Sendungen dieser Waren
+
+vom
+
+bis zum <sup>(6)</sup>
+
+Ich verpflichte mich, <sup>(1)</sup> unverzüglich zu unterrichten, wenn diese Erklärung nicht mehr gültig ist.
+
+| (Ort und Datum) |
+|---|
+| (Anschrift und Unterschrift des Lieferanten; sowie Name des Unterzeichners der Erklärung in Druckschrift) |
+
+- <sup>(1)</sup> Name und Anschrift des Empfängers der Waren.
+- <sup>(2)</sup> Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die Erklärung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig voneinander zu unterscheiden.
+- *Beispiel*
+- Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert der bei der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten Angaben sind für jedes Modell getrennt aufzuführen, damit der Hersteller der Waschmaschinen die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann.
+- <sup>(3)</sup> Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.
+- *Beispiele*
+- Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Weben mit Konfektionieren (einschliesslich Zuschneiden) zulässig ist. Verwendet ein Hersteller solcher Bekleidung in Serbien aus Montenegro eingeführtes Gewebe, das dort durch Weben von Garn ohne Ursprungseigenschaft hergestellt worden ist, so reicht es aus, wenn der Lieferant in Montenegro in seiner Erklärung das verwendete Garn ohne Ursprungseigenschaft beschreibt; es ist nicht erforderlich, die HS-Position und den Wert dieses Garnes anzugeben. Ein Hersteller von Draht aus Eisen der HS-Position 7217, der zur Herstellung Eisenstäbe ohne Ursprungseigenschaft verwendet hat, sollte in der zweiten Spalte «Stäbe aus Eisen» angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf einen bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der Stäbe ohne Ursprungseigenschaft angegeben werden.
+- <sup>(4)</sup> Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder nicht festgestellt werden kann, der erste feststellbare Preis, der in einer der CEFTA-Parteien für diese Vormaterialien gezahlt worden ist. Der genaue Wert jedes Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten Spalte aufgeführten Ware anzugeben.
+- <sup>(5)</sup> «Wertzuwachs insgesamt» bedeutet alle ausserhalb der CEFTA-Parteien angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien. Der genaue insgesamt ausserhalb der CEFTA-Parteien erzielte Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben.
+- <sup>(6)</sup> Daten einsetzen. Die Geltungsdauer der Langzeit-Lieferantenerklärung sollte vorbehaltlich der Voraussetzungen, die von den Zollbehörden des Landes festgelegt werden, in dem die Erklärung ausgefertigt wird, normalerweise 12 Monate nicht überschreiten.
+
+[^1]: Fassung gemäss Anhang Ziff. 1 des Beschlusses Nr. 1/2023 des Gemischten Ausschusses vom 7. Dez. 2023, in Kraft seit 1. Januar 2025 (AS 2024 283).
+[^2]: SR 0.632.20 Anhang 1A.1
+[^3]: Fassung gemäss Anhang Ziff. 2 des Beschlusses Nr. 1/2023 des Gemischten Ausschusses vom 7. Dez. 2023, in Kraft seit 1. Januar 2025 (AS 2024 283).
+[^4]: Fassung gemäss Anhang Ziff. 3 des Beschlusses Nr. 1/2023 des Gemischten Ausschusses vom 7. Dez. 2023, in Kraft seit 1. Januar 2025 (AS 2024 283).
+[^5]: Fassung gemäss Anhang Ziff. 4 des Beschlusses Nr. 1/2023 des Gemischten Ausschusses vom 7. Dez. 2023, in Kraft seit 1. Januar 2025 (AS 2024 283).
+[^6]: SR 0.632.20 Anhang 1A.9
+[^7]: Die Vertragsparteien erstellen Erläuterungen, die eine Bestimmung des Begriffs «einfaches Zusammenfügen» umfassen.
+[^8]: SR 0.632.20 Anhang 1A.1
+[^9]: ABl. L 302 vom 15. November 1985, S. 23.
