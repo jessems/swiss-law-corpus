@@ -3,572 +3,267 @@ jurisdiction: "GR"
 number: "217.200"
 title: "Verordnung über die Gebühren der Grundbuchämter"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/242148/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263076/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9234"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-217.200
-
 Ordinaziun davart las taxas dals uffizis dal register funsil
-dals 05-12-2000 (versiun dals 01-01-2018)
 
-sa basond sin l'art. 954 dal cudesch civil svizzer1) e sin l'art. 140 da la lescha
-introductiva tar il cudesch civil svizzer2)
+dals 05-12-2000 (versiun dals 01-01-2025)
+
+sa basond sin l'art. 954 dal cudesch civil svizzer[^1] e sin l'art. 140 da la lescha introductiva tar il cudesch civil svizzer[^2]
+
 relaschada da la regenza ils 5 da december 2000
 
-1. Disposiziuns generalas
-Art. 1
-Champ d'applicaziun
-1
-Ils uffizis dal register funsil incasseschan taxas per l'inscripziun en il register funsil
-sco er per ulteriuras prestaziuns da servetsch ed expensas.
-2
-Las taxas per ils acts uffizials da l'administratura u da l'administratur dal register
-funsil sco persuna da notariat sa drizzan tenor l'ordinaziun davart las taxas da
-notariat3).
-Art. 2
-Circuls da register funsil
-1
-Mintga circul da register funsil è obligà da manar ina contabilitad.
-2
-Las taxas tutgan als circuls da register funsil. Sch'in act giuridic concerna plirs
-circuls da register funsil, vegn la taxa calculada separadamain tenor la cunvegna
-tranter las administraturas ed ils administraturs dal register funsil.
-3
-Ils circuls da register funsil pon pajar in salari fix a las administraturas ed als
-administraturs dal register funsil u las ed als surlaschar las taxas sco indemnisaziun
-per lur acts uffizials (sistem da sportlas).
-4
-Sche las taxas per constituir, per far la documentaziun publica e per inscriver ina
-fatschenta dal register funsil surpassan totalmain l'import da 1000 francs, sto
-l'administratura u l'administratur dal register funsil che lavura tenor il sistem da
-sportlas restituir l'import supplementar al circul da register funsil.
+# 1. Disposiziuns generalas
 
-1)
-2)
-3)
+###### Art. 1 Champ d'applicaziun
 
-CS 210
-DG 210.100
-DG 210.370
+<sup>1</sup> Ils uffizis dal register funsil incasseschan taxas per l'inscripziun en il register funsil sco er per ulteriuras prestaziuns da servetsch ed expensas.
 
-* tabellas da las modificaziuns a la fin dal relasch
+<sup>2</sup> Las taxas per ils acts uffizials da l'administratura u da l'administratur dal register funsil sco persuna da notariat sa drizzan tenor l'ordinaziun davart las taxas da notariat[^3].
 
-1
+###### Art. 2 Circuls da register funsil
 
-217.200
-Art. 3
-Garanzia
-1
-Per che sias taxas e sias expensas sajan garantidas, po l'administratura u
-l'administratur dal register funsil pretender pajaments anticipads.
-Art. 4
-Renviament a l'urden da taxas, disposiziun
-1
-En ils quints da taxas sto vegnir renvià a las disposiziuns da questa ordinaziun che
-vegnan applitgadas.
-2
-L'administratura u l'administratur dal register funsil po emetter ses quints da taxas
-en furma da disposiziuns contestablas.
-Art. 5
-Exemziun da taxas, reducziun, relasch
-1
-Rapports ad uffizis superiurs ston vegnir fatgs senza metter a quint taxas.
-2
-A persunas basegnusas sco er ad instituziuns d'utilitad publica u da beneficenza u
-per motivs da giustia pon las taxas vegnir reducidas u relaschadas dal tuttafatg.
-Art. 6
-Obligaziun da pajar
-1
-Sche las partidas n'han betg fatg in'autra cunvegna, ston ellas pajar las taxas en
-moda solidara.
-2
-Las taxas per inscripziuns che vegnan ordinadas dad uffizis ston vegnir incassadas
-da la proprietaria u dal proprietari.
-Art. 7
-Recurs
-1
-Recurs cunter disposiziuns da quints concernent taxas dal register funsil ston
-vegnir drizzads entaifer 30 dis al departament d'economia publica e fatgs socials.
-2
-Cunter la decisiun dal departament po vegnir fatg recurs entaifer 30 dis tar la
-dretgira administrativa.
+<sup>1</sup> Mintga circul da register funsil è obligà da manar ina contabilitad.
 
-2. Basa da calculaziun
-Art. 8
-Plirs acts giuridics
-1
-Sch'in contract cuntegna plirs acts giuridics che pretendan differentas inscripziuns,
-prenotaziuns, remartgas ed extincziuns, ston quests acts vegnir tractads sco
-differentas fatschentas dal register funsil.
-Art. 9
-Calculaziun tenor la summa contractuala
-1
-Uschenavant ch'i na vegnan fixadas naginas divergenzas qua sutvart, ston las taxas
-vegnir calculadas tenor las summas contractualas.
+<sup>2</sup> Las taxas tutgan als circuls da register funsil. Sch'in act giuridic concerna plirs circuls da register funsil, vegn la taxa calculada separadamain tenor la cunvegna tranter las administraturas ed ils administraturs dal register funsil.
 
-2
+<sup>3</sup> Ils circuls da register funsil pon pajar in salari fix a las administraturas ed als administraturs dal register funsil u las ed als surlaschar las taxas sco indemnisaziun per lur acts uffizials (sistem da sportlas).
 
-217.200
-2
+<sup>4</sup> Sche las taxas per constituir, per far la documentaziun publica e per inscriver ina fatschenta dal register funsil surpassan totalmain l'import da 1000 francs, sto l'administratura u l'administratur dal register funsil che lavura tenor il sistem da sportlas restituir l'import supplementar al circul da register funsil.
 
-Sch'i na vegnan fixadas naginas summas contractualas, sto la valur – che sto vegnir
-fixada per incassar las taxas – vegnir eruida en enclegientscha cun las partidas. Sch'i
-na dat naginas cunvegnas, ston las partidas appurtar sin lur custs ina valitaziun
-actuala ed uffiziala da la valur commerziala, tenor la quala la taxa sto vegnir
-incassada. *
-3
-Sch'in bain immobigliar vegn transferì per la valur da rendita sin basa d'in dretg
-fixà en la legislaziun federala, sto la taxa vegnir incassada tenor questa valur.
-Art. 10
-Calculaziun tenor il temp impundì
-1
-Sch'ina tariffa da taxas manca en questa ordinaziun, vegnan las taxas per las
-prestaziuns effectivamain furnidas incassadas da l'incumbensadra u da
-l'incumbensader tenor il temp impundì (art. 18 lit. d) e tenor l'impurtanza da la
-fatschenta. La taxa minimala importa 30 francs.
+###### Art. 3 Garanzia
 
-3. Tariffas da taxas
-Art. 11
+<sup>1</sup> Per che sias taxas e sias expensas sajan garantidas, po l'administratura u l'administratur dal register funsil pretender pajaments anticipads.
 
-Constituziun
-1. en general
-1
-Per constituir documents che na ston betg vegnir legalisads ston – uschenavant ch'i
-n'èn fixadas naginas tariffas spezialas qua sutvart e cun resalva da l'alinea 2 – vegnir
-incassadas las medemas taxas sco per exequir confurm al register funsil ils dretgs
-che vegnan fundads da tal. En quests cas importa la taxa minimala 100 francs.
-2
-Sch'i n'èn fixadas naginas tariffas spezialas qua sutvart e sche las taxas
-d'inscripziun correspundentas vegnan calculadas tenor il dumber da las
-cudeschaziuns che ston vegnir fatgas, sto la taxa per constituir ils documents
-necessaris en scrit vegnir incassada tenor l'artitgel 10.
-3
-Sch'ina fatschenta ch'è vegnida preparada a fin na vegn betg suttascritta, sto vegnir
-messa a quint a l'incumbensadra u a l'incumbensader la taxa ch'è previsa per elavurar
-il document.
-Art. 12
+###### Art. 4 Renviament a l'urden da taxas, disposiziun
 
-2. en detagl
+<sup>1</sup> En ils quints da taxas sto vegnir renvià a las disposiziuns da questa ordinaziun che vegnan applitgadas.
+
+<sup>2</sup> L'administratura u l'administratur dal register funsil po emetter ses quints da taxas en furma da disposiziuns contestablas.
+
+###### Art. 5 Exemziun da taxas, reducziun, relasch
+
+<sup>1</sup> Rapports ad uffizis superiurs ston vegnir fatgs senza metter a quint taxas.
+
+<sup>2</sup> A persunas basegnusas sco er ad instituziuns d'utilitad publica u da beneficenza u per motivs da giustia pon las taxas vegnir reducidas u relaschadas dal tuttafatg.
+
+###### Art. 6 Obligaziun da pajar
+
+<sup>1</sup> Sche las partidas n'han betg fatg in'autra cunvegna, ston ellas pajar las taxas en moda solidara.
+
+<sup>2</sup> Las taxas per inscripziuns che vegnan ordinadas dad uffizis ston vegnir incassadas da la proprietaria u dal proprietari.
+
+###### Art. 7 Recurs
+
+<sup>1</sup> Recurs cunter disposiziuns da quints concernent taxas dal register funsil ston vegnir drizzads entaifer 30 dis al departament d'economia publica e fatgs socials.
+
+<sup>2</sup> Cunter la decisiun dal departament poi vegnir fatg recurs tar la Dretgira superiura entaifer 30 dis. \*
+
+# 2. Basa da calculaziun
+
+###### Art. 8 Plirs acts giuridics
+
+<sup>1</sup> Sch'in contract cuntegna plirs acts giuridics che pretendan differentas inscripziuns, prenotaziuns, remartgas ed extincziuns, ston quests acts vegnir tractads sco differentas fatschentas dal register funsil.
+
+###### Art. 9 Calculaziun tenor la summa contractuala
+
+<sup>1</sup> Uschenavant ch'i na vegnan fixadas naginas divergenzas qua sutvart, ston las taxas vegnir calculadas tenor las summas contractualas.
+
+<sup>2</sup> Sch'i na vegnan fixadas naginas summas contractualas, sto la valur – che sto vegnir fixada per incassar las taxas – vegnir eruida en enclegientscha cun las partidas. Sch'i na dat naginas cunvegnas, ston las partidas appurtar sin lur custs ina valitaziun actuala ed uffiziala da la valur commerziala, tenor la quala la taxa sto vegnir incassada. \*
+
+<sup>3</sup> Sch'in bain immobigliar vegn transferì per la valur da rendita sin basa d'in dretg fixà en la legislaziun federala, sto la taxa vegnir incassada tenor questa valur.
+
+###### Art. 10 Calculaziun tenor il temp impundì
+
+<sup>1</sup> Sch'ina tariffa da taxas manca en questa ordinaziun, vegnan las taxas per las prestaziuns effectivamain furnidas incassadas da l'incumbensadra u da l'incumbensader tenor il temp impundì (art. 18 lit. d) e tenor l'impurtanza da la fatschenta. La taxa minimala importa 30 francs.
+
+# 3. Tariffas da taxas
+
+###### Art. 11 Constituziun 1. en general
+
+<sup>1</sup> Per constituir documents che na ston betg vegnir legalisads ston – uschenavant ch'i n'èn fixadas naginas tariffas spezialas qua sutvart e cun resalva da l'alinea 2 – vegnir incassadas las medemas taxas sco per exequir confurm al register funsil ils dretgs che vegnan fundads da tal. En quests cas importa la taxa minimala 100 francs.
+
+<sup>2</sup> Sch'i n'èn fixadas naginas tariffas spezialas qua sutvart e sche las taxas d'inscripziun correspundentas vegnan calculadas tenor il dumber da las cudeschaziuns che ston vegnir fatgas, sto la taxa per constituir ils documents necessaris en scrit vegnir incassada tenor l'artitgel 10.
+
+<sup>3</sup> Sch'ina fatschenta ch'è vegnida preparada a fin na vegn betg suttascritta, sto vegnir messa a quint a l'incumbensadra u a l'incumbensader la taxa ch'è previsa per elavurar il document.
+
+###### Art. 12 2. en detagl
 
 1
 
-a)
+- a) Reglament davart la proprietad en condomini e davart l'urden d'utilisaziun en cas da cumproprietad sco er ils supplements respectivs, quai cun resguardar la dimensiun e l'impurtanza:
+  - 1. minimalmain fr. 100.–
+  - 2. maximalmain fr. 1000.–
+- b) Descripziun dal pegn tar in dretg da pegn funsil (da la summa da pegn): 0,5‰
+  - 1. minimalmain fr. 100.–
+  - 2. maximalmain fr. 7500.–
+- c) Brev ipotecara (emissiun dal titel): 1‰
+  - 1. minimalmain fr. 100.–
+  - 2. maximalmain fr. 1000.–
+- d) Dretgs da precumpra senza limita da pretsch: 1‰
+  - 1. minimalmain fr. 100.–
+  - 2. maximalmain fr. 15 000.–
+  - 3. constituziun en il senn da l'artitgel 712c CCS[^4]: fr. 100.–
 
-b)
-c)
-
-Reglament davart la proprietad en condomini e davart l'urden d'utilisaziun en
-cas da cumproprietad sco er ils supplements respectivs, quai cun resguardar la
-dimensiun e l'impurtanza:
-1.
-minimalmain fr. 100.–
-2.
-maximalmain fr. 1000.–
-Descripziun dal pegn tar in dretg da pegn funsil (da la summa da pegn): 0,5‰
-1.
-minimalmain fr. 100.–
-2.
-maximalmain fr. 7500.–
-Brev ipotecara (emissiun dal titel): 1‰
-1.
-minimalmain fr. 100.–
-3
-
-217.200
-
-d)
-
-2.
-maximalmain fr. 1000.–
-Dretgs da precumpra senza limita da pretsch: 1‰
-1.
-minimalmain fr. 100.–
-2.
-maximalmain fr. 15 000.–
-3.
-constituziun en il senn da l'artitgel 712c CCS4): fr. 100.–
-
-Art. 13
-
-Inscripziun
+###### Art. 13 Inscripziun
 
 1
 
-a)
+- a) Transferiment da la proprietad (uschenavant ch'i na vegnan fixadas naginas divergenzas qua sutvart): 1‰
+  - 1. minimalmain fr. 50.–
+  - 2. maximalmain fr. 15 000.–
+  - 3. en cas d'in barat: 1‰ da la valur da mo in dals dus objects da barat; en cas da differentas valurs da tals: mo la valur da l'object da barat cun la stimaziun pli auta
+- b) Successiun d'ierta (da la valur dal bain immobigliar): 0,5‰
+  - 1. minimalmain fr. 50.–
+  - 2. maximalmain fr. 7500.–
+  - 3. sutsuccessiun d'ierta (segunda successiun d'ierta): fr. 10.– per mintga fegl (minimalmain fr. 50.–)
+- c) Midada da la relaziun da possess communabel (da la valur dal bain immobigliar): 0,5‰
+  - 1. minimalmain fr. 50.–
+  - 2. maximalmain fr. 7500.–
+- d) \* Partiziun d'ierta, contract da lètg, partiziun reala da bains immobigliars ch'èn en cumproprietad u en proprietad communabla da pliras persunas, transfurmaziun da cumproprietad en proprietad communabla e viceversa (da la valur dal bain immobigliar): 1‰
+  - 1. minimalmain fr. 50.–
+  - 2. maximalmain fr. 15 000.–
 
-Transferiment da la proprietad (uschenavant ch'i na vegnan fixadas naginas
-divergenzas qua sutvart): 1‰
-1.
-minimalmain fr. 50.–
-2.
-maximalmain fr. 15 000.–
-3.
-en cas d'in barat: 1‰ da la valur da mo in dals dus objects da barat; en
-cas da differentas valurs da tals: mo la valur da l'object da barat cun la
-stimaziun pli auta
-b)
-Successiun d'ierta (da la valur dal bain immobigliar): 0,5‰
-1.
-minimalmain fr. 50.–
-2.
-maximalmain fr. 7500.–
-3.
-sutsuccessiun d'ierta (segunda successiun d'ierta): fr. 10.– per mintga
-fegl (minimalmain fr. 50.–)
-c)
-Midada da la relaziun da possess communabel (da la valur dal bain
-immobigliar): 0,5‰
-1.
-minimalmain fr. 50.–
-2.
-maximalmain fr. 7500.–
-d) * Partiziun d'ierta, contract da lètg, partiziun reala da bains immobigliars ch'èn
-en cumproprietad u en proprietad communabla da pliras persunas,
-transfurmaziun da cumproprietad en proprietad communabla e viceversa (da
-la valur dal bain immobigliar): 1‰
-1.
-minimalmain fr. 50.–
-2.
-maximalmain fr. 15 000.–
-dbis) * Midada da l'inscripziun da la proprietad sin basa da causals tenor la lescha da
-fusiun5): fusiun, partiziun, transferiment da facultad, per bain immobigliar:
-1.
-fin 5 bains immobigliars: mintgamai fr. 250.–
-2.
-mintga ulteriur bain immobigliar: fr. 100.–
-3.
-minimalmain fr. 500.–
-4.
-maximalmain fr. 3000.–
-dbis)' *Transfurmaziun: fr. 50.– per mintga bain immobigliar
-1.
-minimalmain fr. 100.–
-2.
-maximalmain fr. 2000.–
-e)
-Entrada ed extrada da commembras e da commembers d'ina societad u d'ina
-cuminanza en proprietad communabla (da la valur da la midada da maun): 1‰
-1.
-minimalmain fr. 50.–
-4)
-5)
+d<sup>bis</sup>) \* Midada da l'inscripziun da la proprietad sin basa da causals tenor la lescha da fusiun[^5]: fusiun, partiziun, transferiment da facultad, per bain immobigliar:
 
-4
+- 1. fin 5 bains immobigliars: mintgamai fr. 250.–
+- 2. mintga ulteriur bain immobigliar: fr. 100.–
+- 3. minimalmain fr. 500.–
+- 4. maximalmain fr. 3000.–
 
-CS 210
-CS 221.301
+d<sup>bis</sup>)' \* Transfurmaziun: fr. 50.– per mintga bain immobigliar
 
-217.200
+- 1. minimalmain fr. 100.–
+- 2. maximalmain fr. 2000.–
+- e) Entrada ed extrada da commembras e da commembers d'ina societad u d'ina cuminanza en proprietad communabla (da la valur da la midada da maun): 1‰
+  - 1. minimalmain fr. 50.–
+  - 2. maximalmain fr. 15 000.–
+- f) Cunvegna amicabla, decisiun d'expropriaziun ed acquist tras giudida: 1‰
+  - 1. minimalmain fr. 50.–
+  - 2. maximalmain fr. 15 000.–
+- g) Parcellaziun, fusiun da parcellas, midadas da cunfins, plan da quartier e regruppament dal terren, quai cun resguardar la dimensiun e l'impurtanza:
+  - 1. minimalmain fr. 50.–
+  - 2. maximalmain fr. 5000.–
+- h) Constituziun da proprietad en condomini vi d'immobiglias e vi da dretgs da construcziun independents e permanents (da la valur totala: custs da construcziun e valur dal terren en cas da construcziuns novas, valur commerziala uffiziala plus eventuals custs da construcziun en cas da construcziuns existentas): 1‰
+  - 1. minimalmain fr. 50.–
+  - 2. maximalmain fr. 15 000.–
+- i) Agiunta tar la constituziun da proprietad en condomini, quai cun resguardar la dimensiun e l'impurtanza da l'agiunta:
+  - 1. minimalmain fr. 50.–
+  - 2. maximalmain fr. 5000.–
+- j) Dretg da pegn funsil (da la summa da pegn): 1‰
+  - 1. minimalmain fr. 50.–
+  - 2. maximalmain fr. 15 000.–
+- k) Transfurmaziun d'ina ipoteca en ina brev ipotecara e viceversa, transfurmaziun d'ina ipoteca maximala en ina ipoteca da chapital e viceversa sco er renovaziun dal dretg da pegn:
+  - 1. fr. 50.– per l'emprim fegl
+  - 2. fr. 10.– per mintga ulteriur fegl
+- l) Relasch dal pegn, decleranza supplementara, post da pegn vacant, prioritad resalvada, midada dal tschains maximal, midada da rang: fr. 10.– per mintga fegl
+  - 1. minimalmain fr. 20.–
+  - 2. augment dal pegn, midada dal pegn: fr. 20.– per mintga fegl
+- m) Servituts e grevezzas funsilas: dretg da construcziun, dretg d'abitar, giudida u grevezza funsila (da la valur da l'explotaziun annuala multiplitgada cun ventg): 1‰
+  - 1. minimalmain fr. 50.–
+  - 2. maximalmain fr. 15 000.–
 
-f)
-g)
+m)'Servituts e grevezzas funsilas: ulteriuras servituts: 1‰
 
-h)
+- 1. minimalmain fr. 50.–
+- 2. maximalmain fr. 15 000.–
+- n) Midada da num:
+  - 1. fr. 10.– per mintga fegl
+  - 2. minimalmain fr. 20.–
 
-i)
-
-j)
-k)
-
-l)
-
-m)
-
-m)'
-n)
-
-2.
-maximalmain fr. 15 000.–
-Cunvegna amicabla, decisiun d'expropriaziun ed acquist tras giudida: 1‰
-1.
-minimalmain fr. 50.–
-2.
-maximalmain fr. 15 000.–
-Parcellaziun, fusiun da parcellas, midadas da cunfins, plan da quartier e
-regruppament dal terren, quai cun resguardar la dimensiun e l'impurtanza:
-1.
-minimalmain fr. 50.–
-2.
-maximalmain fr. 5000.–
-Constituziun da proprietad en condomini vi d'immobiglias e vi da dretgs da
-construcziun independents e permanents (da la valur totala: custs da
-construcziun e valur dal terren en cas da construcziuns novas, valur
-commerziala uffiziala plus eventuals custs da construcziun en cas da
-construcziuns existentas): 1‰
-1.
-minimalmain fr. 50.–
-2.
-maximalmain fr. 15 000.–
-Agiunta tar la constituziun da proprietad en condomini, quai cun resguardar la
-dimensiun e l'impurtanza da l'agiunta:
-1.
-minimalmain fr. 50.–
-2.
-maximalmain fr. 5000.–
-Dretg da pegn funsil (da la summa da pegn): 1‰
-1.
-minimalmain fr. 50.–
-2.
-maximalmain fr. 15 000.–
-Transfurmaziun d'ina ipoteca en ina brev ipotecara e viceversa,
-transfurmaziun d'ina ipoteca maximala en ina ipoteca da chapital e viceversa
-sco er renovaziun dal dretg da pegn:
-1.
-fr. 50.– per l'emprim fegl
-2.
-fr. 10.– per mintga ulteriur fegl
-Relasch dal pegn, decleranza supplementara, post da pegn vacant, prioritad
-resalvada, midada dal tschains maximal, midada da rang: fr. 10.– per mintga
-fegl
-1.
-minimalmain fr. 20.–
-2.
-augment dal pegn, midada dal pegn: fr. 20.– per mintga fegl
-Servituts e grevezzas funsilas: dretg da construcziun, dretg d'abitar, giudida u
-grevezza funsila (da la valur da l'explotaziun annuala multiplitgada cun
-ventg): 1‰
-1.
-minimalmain fr. 50.–
-2.
-maximalmain fr. 15 000.–
-Servituts e grevezzas funsilas: ulteriuras servituts: 1‰
-1.
-minimalmain fr. 50.–
-2.
-maximalmain fr. 15 000.–
-Midada da num:
-1.
-fr. 10.– per mintga fegl
-2.
-minimalmain fr. 20.–
-
-5
-
-217.200
-Art. 14
-
-Prenotaziuns ed annotaziuns
+###### Art. 14 Prenotaziuns ed annotaziuns
 
 1
 
-a)
-b)
+- a) Dretgs da precumpra, da cumpra e da recumpra, per mintga prenotaziun:
+  - 1. fr. 50.– per l'emprim fegl
+  - 2. fr. 10.– per mintga ulteriur fegl
+- b) Autras prenotaziuns sco er remartgas:
+  - 1. fr. 10.– per mintga fegl
+  - 2. minimalmain fr. 20.–
 
-Dretgs da precumpra, da cumpra e da recumpra, per mintga prenotaziun:
-1.
-fr. 50.– per l'emprim fegl
-2.
-fr. 10.– per mintga ulteriur fegl
-Autras prenotaziuns sco er remartgas:
-1.
-fr. 10.– per mintga fegl
-2.
-minimalmain fr. 20.–
-
-Art. 15
-
-Extincziun
+###### Art. 15 Extincziun
 
 1
 
-a)
-b)
+- a) Fr. 10.– per mintga fegl
+- b) minimalmain fr. 20.–
 
-Fr. 10.– per mintga fegl
-minimalmain fr. 20.–
+###### Art. 16 Schurnal
 
-Art. 16
-Schurnal
-1
-Fr. 10.– per mintga numer d'ordinaziun
-Art. 17
-Midada da creditura u da creditur
-1
-Midada da creditura u da creditur (per mintga dretg da pegn):
-a)
-fr. 10.– per mintga fegl
-b)
-minimalmain fr. 20.–
-Art. 18
+<sup>1</sup> Fr. 10.– per mintga numer d'ordinaziun
 
-Autras prestaziuns
+###### Art. 17 Midada da creditura u da creditur
+
+<sup>1</sup> Midada da creditura u da creditur (per mintga dretg da pegn):
+
+- a) fr. 10.– per mintga fegl
+- b) minimalmain fr. 20.–
+
+###### Art. 18 Autras prestaziuns
 
 1
 
-a) * Extract dal portal d'infurmaziun electronic (taxa dal register funsil senza custs
-da transacziun externs):
-1.
-extract da basa: fr. 2.–
-2.
-extract extendì: fr. 5.–
-3.
-extract legalisà electronicamain: fr. 50.–
-4.
-extract dal register funsil sin palpiri: fr. 25.– per mintga pagina
-(minimalmain fr. 50.–)
-a)' * Extract en furma d'ina fotocopia dal fegl dal register principal sin palpiri:
-1.
-emprima pagina: fr. 25.–
-2.
-mintga ulteriura pagina: fr. 5.–
-3.
-minimalmain fr. 50.–
-b)
-Annunziar la midada da maun:
-1.
-emprima annunzia: fr. 30.–
-2.
-mintga ulteriura annunzia: fr. 15.–
-c)
-Actualisar brevs ipotecaras (incl. nova emissiun):
-1.
-minimalmain fr. 20.–
-2.
-maximalmain fr. 100.–
+- a) \* Extract dal portal d'infurmaziun electronic (taxa dal register funsil senza custs da transacziun externs):
+  - 1. extract da basa: fr. 2.–
+  - 2. extract extendì: fr. 5.–
+  - 3. extract legalisà electronicamain: fr. 50.–
+  - 4. extract dal register funsil sin palpiri: fr. 25.– per mintga pagina (minimalmain fr. 50.–)
 
-6
+a)' \* Extract en furma d'ina fotocopia dal fegl dal register principal sin palpiri:
 
-217.200
-d)
+- 1. emprima pagina: fr. 25.–
+- 2. mintga ulteriura pagina: fr. 5.–
+- 3. minimalmain fr. 50.–
+- b) Annunziar la midada da maun:
+  - 1. emprima annunzia: fr. 30.–
+  - 2. mintga ulteriura annunzia: fr. 15.–
+- c) Actualisar brevs ipotecaras (incl. nova emissiun):
+  - 1. minimalmain fr. 20.–
+  - 2. maximalmain fr. 100.–
+- d) Refusar da far in'annunzia al register funsil, temp impundì per examinar sbozs prendids en consegna sco er temp impundì per dar infurmaziuns, far retschertgas e lavurs che n'èn betg enumeradas en questa tariffa: per mintga ura tenor la tariffa chantunala da cumpensaziun fixada per la 20avla classa da salari
+- e) Portos, custs da telefon e da biro sco er spesas da viadi (las spesas da viadi vegnan calculadas tenor las tariffas chantunalas d'indemnisaziun): vegn calculà separadamain
+- f) Correspundenza: tenor la tariffa per ura (art. 18 lit. d)
 
-e)
-f)
+# 4. Disposiziun finala
 
-Refusar da far in'annunzia al register funsil, temp impundì per examinar sbozs
-prendids en consegna sco er temp impundì per dar infurmaziuns, far
-retschertgas e lavurs che n'èn betg enumeradas en questa tariffa: per mintga
-ura tenor la tariffa chantunala da cumpensaziun fixada per la 20avla classa da
-salari
-Portos, custs da telefon e da biro sco er spesas da viadi (las spesas da viadi
-vegnan calculadas tenor las tariffas chantunalas d'indemnisaziun): vegn
-calculà separadamain
-Correspundenza: tenor la tariffa per ura (art. 18 lit. d)
+###### Art. 19 Entrada en vigur, aboliziun dal dretg vertent
 
-4. Disposiziun finala
-Art. 19
-Entrada en vigur, aboliziun dal dretg vertent
-1
-Questa ordinaziun entra en vigur il 1. da schaner 2001 e remplazza l'ordinaziun da
-la regenza davart las taxas dals 28 da matg 19846).
-
-6)
-
-CUL 1984, 1282
-
-7
-
-217.200
+<sup>1</sup> Questa ordinaziun entra en vigur il 1. da schaner 2001 e remplazza l'ordinaziun da la regenza davart las taxas dals 28 da matg 1984[^6].
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-05-12-2000
-20-10-2014
-20-10-2014
-20-10-2014
-20-10-2014
-20-10-2014
-20-10-2014
-20-10-2014
-20-10-2014
-26-09-2017
 
-8
-
-Entrada en vigur
-01-01-2001
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2018
-
-Element
-relasch
-Art. 13 al. 1, d)
-Art. 13 al. 1, d)
-Art. 13 al. 1, dbis)
-Art. 13 al. 1, dbis)
-Art. 13 al. 1, dbis)'
-Art. 13 al. 1, dbis)'
-Art. 18 al. 1, a)
-Art. 18 al. 1, a)'
-Art. 9 al. 2
-
-Modificaziun
-emprima versiun
-midada
-midada
-integraziun
-integraziun
-integraziun
-integraziun
-midada
-integraziun
-midada
-
-Publicaziun en la CUL
-2017-035
-
-217.200
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 05-12-2000 | 01-01-2001 | relasch | emprima versiun | - |
+| 20-10-2014 | 01-01-2015 | Art. 13 al. 1, d) | midada | - |
+| 20-10-2014 | 01-01-2015 | Art. 13 al. 1, d<sup>bis</sup>) | integraziun | - |
+| 20-10-2014 | 01-01-2015 | Art. 13 al. 1, d<sup>bis</sup>)' | integraziun | - |
+| 20-10-2014 | 01-01-2015 | Art. 18 al. 1, a) | midada | - |
+| 20-10-2014 | 01-01-2015 | Art. 18 al. 1, a)' | integraziun | - |
+| 26-09-2017 | 01-01-2018 | Art. 9 al. 2 | midada | 2017-035 |
+| 04-04-2023 | 01-01-2025 | Art. 7 al. 2 | midada | 2023-009 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-Art. 9 al. 2
-Art. 13 al. 1, d)
-Art. 13 al. 1, d)
-Art. 13 al. 1, dbis)
-Art. 13 al. 1, dbis)
-Art. 13 al. 1, dbis)'
-Art. 13 al. 1, dbis)'
-Art. 18 al. 1, a)
-Art. 18 al. 1, a)'
 
-Conclus
-05-12-2000
-26-09-2017
-20-10-2014
-20-10-2014
-20-10-2014
-20-10-2014
-20-10-2014
-20-10-2014
-20-10-2014
-20-10-2014
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 05-12-2000 | 01-01-2001 | emprima versiun | - |
+| Art. 7 al. 2 | 04-04-2023 | 01-01-2025 | midada | 2023-009 |
+| Art. 9 al. 2 | 26-09-2017 | 01-01-2018 | midada | 2017-035 |
+| Art. 13 al. 1, d) | 20-10-2014 | 01-01-2015 | midada | - |
+| Art. 13 al. 1, d<sup>bis</sup>) | 20-10-2014 | 01-01-2015 | integraziun | - |
+| Art. 13 al. 1, d<sup>bis</sup>)' | 20-10-2014 | 01-01-2015 | integraziun | - |
+| Art. 18 al. 1, a) | 20-10-2014 | 01-01-2015 | midada | - |
+| Art. 18 al. 1, a)' | 20-10-2014 | 01-01-2015 | integraziun | - |
 
-Entrada en vigur
-01-01-2001
-01-01-2018
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-
-Modificaziun
-emprima versiun
-midada
-midada
-midada
-integraziun
-integraziun
-integraziun
-integraziun
-midada
-integraziun
-
-Publicaziun en la CUL
-2017-035
--
-
-9
+[^1]: CS 210
+[^2]: DG 210.100
+[^3]: DG 210.370
+[^4]: CS 210
+[^5]: CS 221.301
+[^6]: CUL 1984, 1282
