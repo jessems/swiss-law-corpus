@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/274"
 title: "Ordinanza del DFF dell' 11 aprile 2018 sull'imposta alla fonte nel quadro dell'imposta federale diretta (Ordinanza sull'imposta alla fonte, OIFo)"
 short: "OIFo"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/274/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2018-274-20240101-it-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/274/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2018-274-20250101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFF<br>sull’imposta alla fonte nel quadro dell’imposta federal
 
 (Ordinanza sull’imposta alla fonte, OIFo)
 
-dell’11 aprile 2018 (Stato 1° gennaio 2024)
+dell’11 aprile 2018 (Stato 1° gennaio 2025)
 
 Il Dipartimento federale delle finanze (DFF),
 
@@ -87,6 +87,18 @@ Tuttavia il contribuente è assoggettato all’imposta alla fonte in Svizzera se
 
 <sup>3</sup> I lavoratori devono comunicare al datore di lavoro ogni modifica di un fatto determinante per la riscossione dell’imposta alla fonte. Il datore di lavoro comunica le modifiche all’autorità fiscale competente entro le scadenze di cui ai capoversi 1 e 2.
 
+###### Art. 5a[^14] Attestazione in caso di fine del rapporto di lavoro nel corso dell’anno per i lavoratori domiciliati in Francia
+
+In caso di fine del rapporto di lavoro nel corso dell’anno di un lavoratore domiciliato in Francia, il datore di lavoro rilascia al lavoratore, su richiesta di quest’ultimo, un’attestazione secondo l’articolo 127 capoverso 3 LIFD. L’attestazione deve contenere le seguenti indicazioni:
+
+- a. il cognome, il nome e l’indirizzo del datore di lavoro al momento della fine del rapporto di lavoro;
+- b. il periodo dell’assoggettamento limitato durante il rapporto di lavoro nell’anno civile;
+- c. il tasso di occupazione medio, espresso in per cento, per il periodo di cui alla lettera b;
+- d. il numero di giorni di lavoro svolti sotto forma di impieghi temporanei nello Stato di residenza per il periodo di cui alla lettera b;
+- e. il numero di giorni di lavoro svolti sotto forma di impieghi temporanei in Stati terzi per il periodo di cui alla lettera b;
+- f. il numero di giorni di telelavoro o la quota di telelavoro espressa in per cento nello Stato di residenza per il periodo di cui alla lettera b, senza tenere conto degli impieghi temporanei di cui alle lettere d ed e;
+- g. il numero di pernottamenti in Svizzera per i lavoratori soggetti all’accordo dell’11 aprile 1983[^15] tra il Consiglio federale svizzero e il governo della Repubblica francese concernente l’imposizione delle rimunerazioni dei frontalieri.
+
 ###### Art. 6 Provvigione di riscossione
 
 <sup>1</sup> I Cantoni stabiliscono l’aliquota e le modalità della provvigione di riscossione. Possono graduare la provvigione a seconda della natura e dell’ammontare dei proventi imponibili e a seconda della procedura di conteggio scelta dal debitore della prestazione imponibile.
@@ -154,7 +166,7 @@ Una persona precedentemente assoggettata all’imposta alla fonte è tassata sec
 
 <sup>2</sup> Nell’ambito della procedura di tassazione l’autorità fiscale verifica se la persona assoggettata all’imposta alla fonte nell’anno fiscale soddisfa le condizioni della quasi residenza. A tal fine, determina secondo gli articoli 16–18 e 20–23 LIFD dapprima i proventi lordi mondiali e in seguito la quota dei proventi lordi imponibili in Svizzera.
 
-<sup>3</sup> Per i lavoratori frontalieri secondo l’articolo 2 lettera b dell’Accordo sui frontalieri CH‑I non può essere effettuata una tassazione ordinaria ulteriore in caso di quasi residenza.[^14]
+<sup>3</sup> Per i lavoratori frontalieri secondo l’articolo 2 lettera b dell’Accordo sui frontalieri CH‑I non può essere effettuata una tassazione ordinaria ulteriore in caso di quasi residenza.[^16]
 
 ###### Art. 15 Tassazione ordinaria ulteriore d’ufficio
 
@@ -162,7 +174,7 @@ Una persona precedentemente assoggettata all’imposta alla fonte è tassata sec
 
 <sup>2</sup> Per l’avvio di una procedura di tassazione ordinaria ulteriore d’ufficio si applica l’articolo 120 LIFD sulla prescrizione del diritto di tassare.
 
-<sup>3</sup> Per i lavoratori frontalieri secondo l’articolo 2 lettera b dell’Accordo sui frontalieri CH-I non può essere effettuata una tassazione ordinaria ulteriore d’ufficio.[^15]
+<sup>3</sup> Per i lavoratori frontalieri secondo l’articolo 2 lettera b dell’Accordo sui frontalieri CH-I non può essere effettuata una tassazione ordinaria ulteriore d’ufficio.[^17]
 
 ###### Art. 16 Artisti, sportivi e conferenzieri
 
@@ -217,7 +229,7 @@ L’imposta è riscossa sulla base del salario lordo dichiarato dal datore di la
 
 ###### Art. 23 Versamento dell’imposta alla fonte da parte del datore di lavoro
 
-<sup>1</sup> Le disposizioni dell’ordinanza del 31 ottobre 1947[^16] sull’assicurazione per la vecchiaia e per i superstiti relative alla procedura di conteggio semplificata si applicano per analogia al conteggio e al versamento dell’imposta alla fonte alla competente cassa di compensazione AVS.
+<sup>1</sup> Le disposizioni dell’ordinanza del 31 ottobre 1947[^18] sull’assicurazione per la vecchiaia e per i superstiti relative alla procedura di conteggio semplificata si applicano per analogia al conteggio e al versamento dell’imposta alla fonte alla competente cassa di compensazione AVS.
 
 <sup>2</sup> Se l’imposta non è versata nonostante diffida della cassa di compensazione AVS, quest’ultima ne informa l’autorità fiscale del Cantone in cui ha sede o domicilio il datore di lavoro. L’autorità fiscale riscuote l’imposta conformemente alle prescrizioni della legislazione fiscale.
 
@@ -229,11 +241,11 @@ Dopo aver dedotto la provvigione cui ha diritto, la cassa di compensazione AVS v
 
 ###### Art. 25 Abrogazione di un altro atto normativo
 
-L’ordinanza del 19 ottobre 1993[^17] sull’imposta alla fonte è abrogata.
+L’ordinanza del 19 ottobre 1993[^19] sull’imposta alla fonte è abrogata.
 
 ###### Art. 26 Modifica di un altro atto normativo
 
-...[^18]
+...[^20]
 
 ###### Art. 27 Entrata in vigore
 
@@ -250,25 +262,25 @@ Allegato
 
 |  | franchi |
 |---|---|
-| fino a 18 000 franchi di proventi lordi annui e per <br>ogni 100 franchi in più | 0.00<br> 0.80; |
-| fino a 36 000 franchi di proventi lordi annui e per <br>ogni 100 franchi in più | 144.00<br> 2.35 in più; |
-| fino a 60 000 franchi di proventi lordi annui e per <br>ogni 100 franchi in più | 708.00<br> 4.25 in più; |
-| fino a 90 000 franchi di proventi lordi annui e per <br>ogni 100 franchi in più | 1 983.00<br> 7.45 in più; |
-| fino a 120 000 franchi di proventi lordi annui e per <br>ogni 100 franchi in più | 4 218.00<br> 10.30 in più; |
-| fino a 180 000 franchi di proventi lordi annui e per <br>ogni 100 franchi in più | 10 398.00<br> 13.05 in più; |
-| fino a 780 000 franchi di proventi lordi annui e per <br>ogni 100 franchi in più | 88 698.00<br> 11.50 in più. |
+| fino a 18 000 franchi di proventi lordi annui e per<br>ogni 100 franchi in più | 0.00<br> 0.80; |
+| fino a 36 000 franchi di proventi lordi annui e per<br>ogni 100 franchi in più | 144.00<br> 2.35 in più; |
+| fino a 60 000 franchi di proventi lordi annui e per<br>ogni 100 franchi in più | 708.00<br> 4.20 in più; |
+| fino a 90 000 franchi di proventi lordi annui e per<br>ogni 100 franchi in più | 1 968.00<br> 7.35 in più; |
+| fino a 120 000 franchi di proventi lordi annui e per<br>ogni 100 franchi in più | 4 173.00<br> 10.20 in più; |
+| fino a 180 000 franchi di proventi lordi annui e per<br>ogni 100 franchi in più | 10 293.00<br> 12.85 in più; |
+| fino a 780 000 franchi di proventi lordi annui e per<br>ogni 100 franchi in più | 87 393.00<br> 11.50 in più. |
 
 - 3. a. Per le persone sole l’imposta alla fonte riscossa sull’ammontare lordo delle prestazioni in capitale secondo l’articolo 19 capoverso 1 è fissata come segue:
 
-| – per un importo fino a | 25 000 franchi | 0,00 % |
+| – per un importo fino a | [tab]25 000 franchi | 0,00 % |
 |---|---|---|
-| – per un importo superiore a 25 000 e fino a | 50 000 franchi | 0,35 % |
-| – per un importo superiore a 50 000 e fino a | 75 000 franchi | 0,55 % |
-| – per un importo superiore a 75 000 e fino a | 100 000 franchi | 1,30 % |
-| – per un importo superiore a 100 000 e fino a | 125 000 franchi | 1,60 % |
-| – per un importo superiore a 125 000 e fino a | 150 000 franchi | 1,95 % |
-| – per un importo superiore a 150 000 e fino a | 750 000 franchi | 2,60 % |
-| – per un importo superiore a | 750 000 franchi | 2,30 % |
+| – per un importo superiore a 25 000 e fino a | [tab]50 000 franchi | 0,35 % |
+| – per un importo superiore a 50 000 e fino a | [tab]75 000 franchi | 0,55 % |
+| – per un importo superiore a 75 000 e fino a | [tab]100 000 franchi | 1,25 % |
+| – per un importo superiore a 100 000 e fino a | [tab]125 000 franchi | 1,60 % |
+| – per un importo superiore a 125 000 e fino a | [tab]150 000 franchi | 1,95 % |
+| – per un importo superiore a 150 000 e fino a | [tab]750 000 franchi | 2,60 % |
+| – per un importo superiore a | [tab]750 000 franchi | 2,30 % |
 
 - b. Per le persone coniugate l’imposta alla fonte riscossa sull’ammontare lordo delle prestazioni in capitale secondo l’articolo 19 capoverso 1 è fissata come segue:
 
@@ -276,8 +288,8 @@ Allegato
 |---|---|---|
 | – per un importo superiore a 25 000 e fino a | 50 000 franchi | 0,15 % |
 | – per un importo superiore a 50 000 e fino a | 75 000 franchi | 0,50 % |
-| – per un importo superiore a 75 000 e fino a | 100 000 franchi | 0,85 % |
-| – per un importo superiore a 100 000 e fino a | 125 000 franchi | 1,20 % |
+| – per un importo superiore a 75 000 e fino a | 100 000 franchi | 0,80 % |
+| – per un importo superiore a 100 000 e fino a | 125 000 franchi | 1,15 % |
 | – per un importo superiore a 125 000 e fino a | 150 000 franchi | 1,75 % |
 | – per un importo superiore a 150 000 e fino a | 900 000 franchi | 2,60 % |
 | – per un importo superiore a | 900 000 franchi | 2,30 % |
@@ -293,18 +305,20 @@ Allegato
 [^1]: RS 642.11
 [^2]: RS 642.118
 [^3]: RS 831.10
-[^4]: Abrogata dal n. I dell’O del DFF del 31 ott. 2022, con effetto dal 1° gen. 2024 (RU 2023 398).
+[^4]: Abrogata dalla cifra I dell’O del DFF del 31 ott. 2022, con effetto dal 1° gen. 2024 (RU 2023 398).
 [^5]: RS 0.672.913.62
-[^6]: Introdotta dal n. I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
+[^6]: Introdotta dalla cifra I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
 [^7]: RS 0.642.045.43; FF 2021 1919
-[^8]: Introdotta dal n. I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
-[^9]: Introdotta dal n. I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
-[^10]: Introdotta dal n. I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
-[^11]: Introdotta dal n. I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
-[^12]: Introdotto dal n. I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
+[^8]: Introdotta dalla cifra I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
+[^9]: Introdotta dalla cifra I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
+[^10]: Introdotta dalla cifra I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
+[^11]: Introdotta dalla cifra I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
+[^12]: Introdotto dalla cifra I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
 [^13]: RS 823.11
-[^14]: Introdotto dal n. I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
-[^15]: Introdotto dal n. I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
-[^16]: RS 831.101
-[^17]: [RU 1993 3324; 1994 394, 1788; 2001 1055; 2007 373 all. n. 1; 2010 4481; 2011 4329; 2013 783]
-[^18]: La mod. può essere consultata alla RU 2018 1829.
+[^14]: Introdotto dalla cifra I dell’O del DFF del 16 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 586).
+[^15]: FF 1983 II 515
+[^16]: Introdotto dalla cifra I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
+[^17]: Introdotto dalla cifra I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
+[^18]: RS 831.101
+[^19]: [RU 1993 3324; 1994 394, 1788; 2001 1055; 2007 373 all. n. 1; 2010 4481; 2011 4329; 2013 783]
+[^20]: La mod. può essere consultata alla RU 2018 1829.
