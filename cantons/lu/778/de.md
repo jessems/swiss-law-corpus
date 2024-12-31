@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "778"
 title: "Verordnung über den Gebührenbezug des Strassenverkehrsamtes"
 lang: "de"
-version: "2019-04-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/778/versions/3400/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/778/versions/4318/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11221"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Gebührenbezug des Strassenverkehrsamtes
 
-vom 30.10.2001 (Stand 01.04.2019)
+vom 30.10.2001 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -101,7 +101,7 @@ beschliesst:
 
 <sup>1</sup> Die Gebühr beträgt für die Kontrolle \*
 
-- a. des Prüfberichts (Form. 13.20 A) aus Selbstabnahme durch Garagen
+- a. \* der Zulassungsunterlagen
 - b. des Abnahmeprotokolls von Unternehmen des Bootsbaugewerbes
 - c. der Bestätigung über die Mängelbehebung
 - d. der Dokumente direkt importierter Fahrzeuge oder der Bescheinigungen für die Fahrzeugzulassung
@@ -129,7 +129,7 @@ beschliesst:
 - a. Gruppenprüfungen:
   -  Basistheorie pro Person
   -  Zusatztheorie pro Person
-  -  schriftliche Prüfung zum Erwerb des Fähigkeitsausweises für den Personen- und Gütertransport pro Person
+  -  Prüfungen zum Erwerb des Fähigkeitsausweises für den Personen- und Gütertransport pro Person und Prüfung
 - b. Einzelprüfung
 
 ###### § 15 Terminverschiebung
@@ -154,9 +154,10 @@ beschliesst:
 - b. \* die Bearbeitung eines Gesuches für den Führerausweis der Kategorie D, der Spezialkategorien G und M, für die Eintragung der Codes Nr. 121 und 122 im Führerausweis sowie für den Schiffsführerausweis
 - c. das Ausstellen eines Schiffsführerausweises oder eines internationalen Führerausweises
 - d. den Ersatz eines Lernfahr- oder Schiffsführerausweises infolge Verlusts (Duplikat) oder Änderungen irgendwelcher Art
-- e. \* das erstmalige Ausstellen eines Führerausweises im Kreditkartenformat (FAK)
-- f. \* den Ersatz eines Führerausweises im Kreditkartenformat (FAK) infolge Verlusts oder Änderungen irgendwelcher Art
+- e. \* das erstmalige Ausstellen eines Führerausweises
+- f. \* den Ersatz eines Führerausweises infolge Verlusts oder Änderungen irgendwelcher Art
 - g. \* die Umschreibung eines ausländischen Führerausweises
+- h. \* das Ausstellen und den Ersatz eines Führer- oder Lernfahrausweises in elektronischer Form zu einem bestehenden physischen Ausweis
 
 <sup>2</sup> … \*
 
@@ -201,7 +202,8 @@ beschliesst:
 
 - a. Namensänderungen natürlicher Personen,
 - b. Namensänderungen von Einzelunternehmen sowie von Kollektiv- und Kommanditgesellschaften ohne Änderung der Rechtsform,
-- c. Firmenänderungen von Einzelunternehmen sowie von juristischen Personen ohne Änderung der Rechtsform.
+- c. \* Firmenänderungen von Einzelunternehmen sowie von juristischen Personen ohne Änderung der Rechtsform,
+- d. \* Erbgang auf den überlebenden Ehegatten oder die überlebende Ehegattin beziehungsweise auf den überlebenden eingetragenen Partner oder die überlebende eingetragene Partnerin.
 
 <sup>4</sup> Für die Zuteilung einer bestimmten Kontrollschildnummer mit weissem Grund und schwarzer Schrift für Motorwagen, Motorräder, Klein- und dreirädrige Motorfahrzeuge gemäss dem Wunsch des Halters oder der Halterin verlangt das Strassenverkehrsamt eine Zusatzgebühr, welche sich an der Nachfrage orientiert. \*
 
@@ -232,11 +234,11 @@ beschliesst:
   -  ab 51 Haltern oder Fahrzeugen
 - h. Auskünfte an Versicherer (pro Fahrzeug)
 - i. das Ausstellen der internationalen Versicherungskarte
-- j. den Eignungstest nach dreimaligem Prüfungsversagen
+- j. \* den Eignungstest nach dreimaligem Prüfungsversagen
 - k. das Ausstellen der CE-Schiffsprüfungsprotokolle
 - l. das Ausstellen von ADR/SDR-Zulassungsbescheinigungen
 - m. die Verlängerung von ADR/SDR-Zulassungsbescheinigungen
-- n. \* das Aufgebot zur periodischen Kontrolluntersuchung für Personen über 70 Jahre und Inhaberinnen und Inhaber von Ausweisen berufsmässiger Kategorien (medizinische Gruppen 1 und 2)
+- n. \* das Aufgebot zur periodischen Kontrolluntersuchung für Personen über 75 Jahre und Inhaberinnen und Inhaber von Ausweisen berufsmässiger Kategorien (medizinische Gruppen 1 und 2)
 - o. \* das Ausstellen oder die Verlängerung einer Ärzteparkkarte
 
 <sup>2</sup> … \*
@@ -355,10 +357,12 @@ G 2001 369
 | § 9 Abs. 1, a. | 21.02.2003 | 01.04.2003 | geändert | G 2003 27 |
 | § 9 Abs. 1, f. | 02.12.2005 | 01.01.2006 | eingefügt | G 2005 481 |
 | § 10 Abs. 1 | 07.12.2004 | 01.01.2005 | geändert | G 2004 583 |
+| § 10 Abs. 1, a. | 10.12.2024 | 01.01.2025 | geändert | G 2024-097 |
 | § 12 Abs. 3 | 30.05.2017 | 01.07.2017 | eingefügt | G 2017-061 |
 | § 14 | 21.02.2003 | 01.04.2003 | geändert | G 2003 27 |
 | § 14 Abs. 1 | 02.12.2005 | 01.01.2006 | geändert | G 2005 481 |
 | § 14 Abs. 1, a., 3. | 15.12.2009 | 01.01.2010 | geändert | G 2009 464 |
+| § 14 Abs. 1, a., 3. | 10.12.2024 | 01.01.2025 | geändert | G 2024-097 |
 | § 15 Abs. 1 | 30.05.2017 | 01.07.2017 | geändert | G 2017-061 |
 | § 15 Abs. 2 | 30.05.2017 | 01.07.2017 | eingefügt | G 2017-061 |
 | § 16 | 15.12.2009 | 01.01.2010 | geändert | G 2009 464 |
@@ -369,8 +373,11 @@ G 2001 369
 | § 17 Abs. 1, a. | 26.11.2013 | 01.01.2014 | geändert | G 2013 618 |
 | § 17 Abs. 1, b. | 26.11.2013 | 01.01.2014 | geändert | G 2013 618 |
 | § 17 Abs. 1, e. | 26.11.2013 | 01.01.2014 | geändert | G 2013 618 |
+| § 17 Abs. 1, e. | 10.12.2024 | 01.01.2025 | geändert | G 2024-097 |
 | § 17 Abs. 1, f. | 26.11.2013 | 01.01.2014 | geändert | G 2013 618 |
+| § 17 Abs. 1, f. | 10.12.2024 | 01.01.2025 | geändert | G 2024-097 |
 | § 17 Abs. 1, g. | 30.05.2017 | 01.07.2017 | geändert | G 2017-061 |
+| § 17 Abs. 1, h. | 10.12.2024 | 01.01.2025 | eingefügt | G 2024-097 |
 | § 17 Abs. 2 | 30.05.2017 | 01.07.2017 | aufgehoben | G 2017-061 |
 | § 18 | 21.02.2003 | 01.04.2003 | geändert | G 2003 27 |
 | § 18 Abs. 1 | 15.12.2009 | 01.01.2010 | geändert | G 2009 464 |
@@ -383,16 +390,23 @@ G 2001 369
 | § 19 Abs. 1, b. | 09.12.2015 | 01.02.2016 | geändert | G 2015 365 |
 | § 19 Abs. 1, d. | 18.11.2014 | 01.01.2015 | aufgehoben | G 2014 389 |
 | § 19 Abs. 2, b. | 18.11.2014 | 01.01.2015 | geändert | G 2014 389 |
+| § 19 Abs. 2, b. | 10.12.2024 | 01.01.2025 | geändert | G 2024-097 |
 | § 19 Abs. 2, c. | 18.11.2014 | 01.01.2015 | geändert | G 2014 389 |
+| § 19 Abs. 2, c. | 10.12.2024 | 01.01.2025 | geändert | G 2024-097 |
 | § 19 Abs. 2, d. | 18.11.2014 | 01.01.2015 | geändert | G 2014 389 |
+| § 19 Abs. 2, d. | 10.12.2024 | 01.01.2025 | geändert | G 2024-097 |
 | § 19 Abs. 2, e. | 18.11.2014 | 01.01.2015 | geändert | G 2014 389 |
+| § 19 Abs. 2, e. | 10.12.2024 | 01.01.2025 | geändert | G 2024-097 |
 | § 19 Abs. 2, f. | 18.11.2014 | 01.01.2015 | geändert | G 2014 389 |
+| § 19 Abs. 2, f. | 10.12.2024 | 01.01.2025 | geändert | G 2024-097 |
 | § 19 Abs. 3 | 18.11.2014 | 01.01.2015 | geändert | G 2014 389 |
 | § 19 Abs. 3 | 12.12.2017 | 01.01.2018 | geändert | G 2017-115 |
 | § 19 Abs. 3 | 19.03.2019 | 01.04.2019 | geändert | G 2019-011 |
 | § 19 Abs. 3, a. | 19.03.2019 | 01.04.2019 | eingefügt | G 2019-011 |
 | § 19 Abs. 3, b. | 19.03.2019 | 01.04.2019 | eingefügt | G 2019-011 |
 | § 19 Abs. 3<sup>bis</sup> | 19.03.2019 | 01.04.2019 | eingefügt | G 2019-011 |
+| § 19 Abs. 3<sup>bis</sup>, c. | 10.12.2024 | 01.01.2025 | geändert | G 2024-097 |
+| § 19 Abs. 3<sup>bis</sup>, d. | 10.12.2024 | 01.01.2025 | eingefügt | G 2024-097 |
 | § 19 Abs. 4 | 02.12.2005 | 01.01.2006 | geändert | G 2005 481 |
 | § 20 | 07.12.2004 | 01.01.2005 | geändert | G 2004 583 |
 | § 21 | 07.12.2004 | 01.01.2005 | geändert | G 2004 583 |
@@ -403,8 +417,10 @@ G 2001 369
 | § 21 Abs. 1, g., 2. | 19.03.2019 | 01.04.2019 | geändert | G 2019-011 |
 | § 21 Abs. 1, g., 3. | 19.03.2019 | 01.04.2019 | eingefügt | G 2019-011 |
 | § 21 Abs. 1, g., 4. | 19.03.2019 | 01.04.2019 | eingefügt | G 2019-011 |
+| § 21 Abs. 1, j. | 10.12.2024 | 01.01.2025 | geändert | G 2024-097 |
 | § 21 Abs. 1, n. | 06.12.2011 | 01.01.2012 | eingefügt | G 2011 393 |
 | § 21 Abs. 1, n. | 30.05.2017 | 01.07.2017 | geändert | G 2017-061 |
+| § 21 Abs. 1, n. | 10.12.2024 | 01.01.2025 | geändert | G 2024-097 |
 | § 21 Abs. 1, o. | 06.12.2011 | 01.01.2012 | eingefügt | G 2011 393 |
 | § 21 Abs. 2 | 02.12.2005 | 01.01.2006 | aufgehoben | G 2005 481 |
 | § 22 | 28.11.2006 | 01.01.2007 | geändert | G 2006 356 |
@@ -421,6 +437,7 @@ G 2001 369
 | § 25 Abs. 1, c. | 18.02.2011 | 01.03.2011 | aufgehoben | G 2011 87 |
 | § 26 Abs. 1 | 21.02.2003 | 01.04.2003 | geändert | G 2003 27 |
 | § 26 Abs. 1, h. | 07.12.2004 | 01.01.2005 | geändert | G 2004 583 |
+| § 26 Abs. 1, h. | 10.12.2024 | 01.01.2025 | geändert | G 2024-097 |
 | § 26 Abs. 1, i. | 07.12.2004 | 01.01.2005 | geändert | G 2004 583 |
 | § 26 Abs. 1, j. | 07.12.2004 | 01.01.2005 | eingefügt | G 2004 583 |
 | § 26 Abs. 1, l. | 15.12.2009 | 01.01.2010 | aufgehoben | G 2009 464 |
@@ -528,6 +545,21 @@ G 2001 369
 | 19.03.2019 | 01.04.2019 | § 23 Abs. 1, b. | aufgehoben | G 2019-011 |
 | 19.03.2019 | 01.04.2019 | § 23 Abs. 3 | eingefügt | G 2019-011 |
 | 19.03.2019 | 01.04.2019 | § 23 Abs. 4 | eingefügt | G 2019-011 |
+| 10.12.2024 | 01.01.2025 | § 10 Abs. 1, a. | geändert | G 2024-097 |
+| 10.12.2024 | 01.01.2025 | § 14 Abs. 1, a., 3. | geändert | G 2024-097 |
+| 10.12.2024 | 01.01.2025 | § 17 Abs. 1, e. | geändert | G 2024-097 |
+| 10.12.2024 | 01.01.2025 | § 17 Abs. 1, f. | geändert | G 2024-097 |
+| 10.12.2024 | 01.01.2025 | § 17 Abs. 1, h. | eingefügt | G 2024-097 |
+| 10.12.2024 | 01.01.2025 | § 19 Abs. 2, b. | geändert | G 2024-097 |
+| 10.12.2024 | 01.01.2025 | § 19 Abs. 2, c. | geändert | G 2024-097 |
+| 10.12.2024 | 01.01.2025 | § 19 Abs. 2, d. | geändert | G 2024-097 |
+| 10.12.2024 | 01.01.2025 | § 19 Abs. 2, e. | geändert | G 2024-097 |
+| 10.12.2024 | 01.01.2025 | § 19 Abs. 2, f. | geändert | G 2024-097 |
+| 10.12.2024 | 01.01.2025 | § 19 Abs. 3<sup>bis</sup>, c. | geändert | G 2024-097 |
+| 10.12.2024 | 01.01.2025 | § 19 Abs. 3<sup>bis</sup>, d. | eingefügt | G 2024-097 |
+| 10.12.2024 | 01.01.2025 | § 21 Abs. 1, j. | geändert | G 2024-097 |
+| 10.12.2024 | 01.01.2025 | § 21 Abs. 1, n. | geändert | G 2024-097 |
+| 10.12.2024 | 01.01.2025 | § 26 Abs. 1, h. | geändert | G 2024-097 |
 
 [^1]: SRL Nr. 776
 [^2]: SR 747.201
