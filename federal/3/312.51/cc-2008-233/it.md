@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/233"
 title: "Ordinanza del 27 febbraio 2008 concernente l'aiuto alle vittime di reati (OAVI)"
 short: "OAVI"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/233/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2008-233-20200101-it-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/233/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2008-233-20250101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente l’aiuto alle vittime di reati
 
 (OAVI)
 
-del 27 febbraio 2008 (Stato 1° gennaio 2020)
+del 27 febbraio 2008 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -72,7 +72,7 @@ Se non esiste un accordo tra due Cantoni, il Cantone che ha versato le prestazio
 
 <sup>2</sup>
 
-Il contributo forfettario ammonta a 1069 franchi.[^5] Il Dipartimento federale di giustizia e polizia (DFGP) fissa il contributo ogni cinque anni civili.[^6] Sono determinanti:
+Il contributo forfettario ammonta a 1267 franchi.[^5] Il Dipartimento federale di giustizia e polizia (DFGP) fissa il contributo ogni cinque anni civili.[^6] Sono determinanti:
 
 - a. il numero dei casi trattati dai consultori secondo l’ultima statistica sull’aiuto alle vittime; e
 - b. gli oneri dei Cantoni, per l’anno precedente, per le spese d’esercizio dei consultori e le spese per l’aiuto immediato e l’aiuto a più lungo termine.
@@ -145,8 +145,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2009.
 [^2]: RS 831.30
 [^3]: RS 831.30
 [^4]: RS 831.30
-[^5]: Nuovo testo giusta il n. I dell’O del DFGP del 14 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4109).
-[^6]: Nuovo testo del secondo per. giusta il n. I dell’O del 27 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2775).
+[^5]: Nuovo testo giusta la cifra I dell’O del DFGP del 10 set. 2024, in vigore dal 1° gen. 2025 (RU 2024 537).
+[^6]: Nuovo testo del secondo per. giusta la cifra I dell’O del 27 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2775).
 [^7]: RS 831.30
 [^8]: RS 0.312.5
 [^9]: [RU 1992 2479, 1997 2824]

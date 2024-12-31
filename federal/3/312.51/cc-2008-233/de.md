@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/233"
 title: "Verordnung vom 27. Februar 2008 über die Hilfe an Opfer von Straftaten (Opferhilfeverordnung, OHV)"
 short: "OHV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/233/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2008-233-20200101-de-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/233/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2008-233-20250101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Hilfe an Opfer von Straftaten
 
 (Opferhilfeverordnung, OHV)
 
-vom 27. Februar 2008 (Stand am 1. Januar 2020)
+vom 27. Februar 2008 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -72,7 +72,7 @@ Besteht zwischen zwei Kantonen keine Regelung, so kann der leistungserbringende 
 
 <sup>2</sup>
 
-Der Pauschalbeitrag beträgt 1069 Franken.[^5] Das Eidgenössische Justiz- und Polizeidepartement (EJPD) legt den Beitrag alle fünf Kalenderjahre neu fest.[^6] Massgebend sind dabei:
+Der Pauschalbeitrag beträgt 1267 Franken.[^5] Das Eidgenössische Justiz- und Polizeidepartement (EJPD) legt den Beitrag alle fünf Kalenderjahre neu fest.[^6] Massgebend sind dabei:
 
 - a. die Zahl der Beratungsfälle gemäss der letzten Opferhilfestatistik; und
 - b. der letztjährige Aufwand aller Kantone für die Betriebskosten der Beratungsstellen und für die Kosten der Soforthilfe und der längerfristigen Hilfe.
@@ -145,7 +145,7 @@ Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 [^2]: SR 831.30
 [^3]: SR 831.30
 [^4]: SR 831.30
-[^5]: Fassung gemäss Ziff. I der V des EJPD vom 14. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4109).
+[^5]: Fassung gemäss Ziff. I der V des EJPD vom 10. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 537).
 [^6]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 27. Aug. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2775).
 [^7]: SR 831.30
 [^8]: SR 0.312.5
