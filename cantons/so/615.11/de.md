@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/240040/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251385/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "pdf"
 ---
 
 615.11
 Gebührentarif (GT)
-Vom 8. März 2016 (Stand 1. Juli 2024)
+Vom 8. März 2016 (Stand 1. Januar 2025)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 131 Absatz 1 Buchstabe a der Verfassung des Kantons
@@ -162,23 +162,28 @@ vom 11. April 1889, SchKG3)).
 § 13
 Haftung
 1
-Für Gebühren und Auslagenersatz haften alle an einem Geschäft beteiligten Parteien solidarisch, ausgenommen gegnerische Prozessparteien.
+Für Gebühren und Auslagenersatz haften alle an einem Geschäft beteiligten Parteien solidarisch, ausgenommen gegnerische Prozessparteien. Vorbehalten bleiben die Vorschriften der Schweizerischen Zivilprozessordnung
+(ZPO) vom 19. Dezember 20084).*
+
+1)
+2)
+3)
+4)
+
+SR 312.0.
+SR 272.
+SR 281.1.
+SR 272.
+
+3
+
+615.11
 § 14
 Zahlungserleichterungen
 1
 Ist die Zahlung einer Gebühr oder des Auslagenersatzes innert der vorgeschriebenen Frist für den Gebührenpflichtigen mit einer erheblichen Härte
 verbunden, kann die Behörde oder Amtsstelle, welche die Forderung festgesetzt hat, Zahlungserleichterungen gewähren.
-1)
-2)
-3)
-
-SR 312.0.
-SR 272.
-SR 281.1.
-
-3
-
-615.11
+2
 Für Zahlungserleichterungen bei Gerichtskosten und Verfahrenskosten
 der Strafverfolgungsbehörden ist die Zentrale Gerichtskasse zuständig.
 3
@@ -191,8 +196,6 @@ marktgängige Wertschriften, Kapitallebensversicherungen mit Rückkaufswert, Ban
 5
 Gewährte Zahlungserleichterungen werden widerrufen, wenn ihre Voraussetzungen wegfallen oder wenn Bedingungen, an die sie geknüpf sind,
 nicht erfüllt werden.
-2
-
 § 15
 Erlass
 1
@@ -537,9 +540,9 @@ Volksschule
 1
 Folgende Gebühr ist geschuldet für die
 a)
-Genehmigung von Vereinbarungen nach dem Volksschulgesetz vom 14. September 19691)
+Genehmigung von Vereinbarungen nach dem Volksschulgesetz (VSG) vom 26. Januar 20221)
 b)
-Genehmigung des Organisationsstatus von Zweckverbänden nach dem Volksschulgesetz vom 14. September 19692)
+Genehmigung des Organisationsstatus von Zweckverbänden nach dem Volksschulgesetz (VSG) vom 26. Januar 20222)
 c)
 Wiedererteilung der Unterrichtsberechtigung
 
@@ -649,34 +652,10 @@ Energiefachstelle
 1
 Die Gebühr für eine Verfügung nach der Energiegesetzgebung des Bundes und des Kantons beträgt 250-1'500 Franken.
 2.2.6. Gebäudeversicherung
-§ 37
-Gebäudeversicherung
-1
-Für folgende Dienstleistungen der Gebäudeversicherung ist eine Gebühr
-geschuldet:
-a)
-Beschwerdeentscheid der Verwaltungskommission der
-Solothurnischen Gebäudeversicherung (SGV)
-50-2'000
-b)
-Verkehrswertschätzung von Grundstücken durch eine
-Schätzungskommission der SGV
-300-3'000
-c)*
+§ 37*
+
 …
-d)* …
-e)
-Bewilligung zur berufsmässigen Ausführung von Gebäudeblitzschutzvorrichtungen
-100
-f)
-Auskünfte über Versicherungswerte
-50-300
-2
-Die Gebühren nach Absatz 1 gehen an die SGV.
 
-10
-
-615.11
 2.2.7. Gemeinden
 § 38
 Gemeinden
@@ -699,8 +678,11 @@ Entzug der Selbstverwaltung
 2.2.8. Gesundheit
 § 39*
 
+10
+
 …
 
+615.11
 § 40
 
 Berufsausübungsbewilligungen und weitere Bewilligungen im Zusammenhang mit der Berufsausübung*
@@ -747,9 +729,6 @@ e)*
 f)*
 die Lagerung von Blut und Blutprodukten
 100-1'000
-11
-
-615.11
 g)* Spitäler
 2'000-10'000
 h)* …
@@ -779,7 +758,9 @@ mit Patientendokumentationen bei Berufsaufgabe oder im Todesfall betragen 50-500
 § 42*
 
 …
+11
 
+615.11
 § 43
 Kontrollen
 1
@@ -808,23 +789,17 @@ a)
 die Bewilligung einer kürzeren Pachtdauer für landwirtschaftliche Liegenschaften
 b)
 die Bewilligung der Fortsetzung der Pacht
-12
-
-50-300
-50-300
-
-615.11
 c)
-d)
-
 die Bewilligung der parzellenweisen Verpachtung
+d)
 die Genehmigung des Pachtzinses für ein landwirtschaftliches Gewerbe
+e)
 einen Einspracheentscheid nach Artikel 43 und 44 des
 Bundesgesetzes über die landwirtschaftliche Pacht
 (LPG) vom 4. Oktober 19851)
 
-e)
-
+50-300
+50-300
 50-300
 50-600
 100-2'000
@@ -845,6 +820,14 @@ Produktionslenkung und Einkommenssicherung
 1
 Die Gebühren für die Anerkennungen und Beitragsermittlung betragen
 50-500 Franken.
+
+1)
+
+12
+
+SR 221.213.2.
+
+615.11
 § 50
 Bewilligung zur Löschung von Anmerkungen
 1
@@ -891,21 +874,10 @@ Ausstellung einer Bestätigung
 f)*
 …
 g)* …
-
-1)
-2)
-
-SR 221.213.2.
-BGS 923.12.
-
-13
-
-615.11
+2
 Für Verrichtungen in dringenden Fällen oder ausserhalb der Büroöffnungszeiten wird ein Zuschlag von 50 Prozent zur ordentlichen Gebühr erhoben.
 3
 Für Annullationen und Ersatzgesuche für Tänzer, Künstler sowie für Musiker wird ein Zuschlag von 50 Franken erhoben.
-2
-
 2.2.12. Öffentliche Sicherheit
 § 53
 Motorsportliche Veranstaltungen
@@ -923,11 +895,17 @@ Bewilligung von nautischen Veranstaltungen und von
 Versuchsfahrten
 c)
 Saisonbewilligung zur Inverkehrsetzung eines ausserkantonalen Schiffes auf der Aare
+2)
 
 40-150
 20-100
 50
 
+BGS 923.12.
+
+13
+
+615.11
 § 55
 Sprengstoffverordnung
 1
@@ -960,17 +938,7 @@ eine einmalige Bearbeitungs- und Aufschaltgebühr
 b)
 Nutzungsgebühr, pro Jahr
 300
-1)
-2)
-
-14
-
-BGS 512.251.
-BGS 511.11.
-
-615.11
 c)
-
 Änderung des Alarmdispositivs wegen Umzug oder
 Umbau
 300-1'000
@@ -1003,21 +971,34 @@ Die Gebühren betragen für
 a)
 den Einsatz/die Vermietung technischer Hilfsmittel
 (ohne Schifffahrtspolizei)
+
 30-500
+
+1)
+2)
+
+14
+
+BGS 512.251.
+BGS 511.11.
+
+615.11
 b)
+c)
+d)
+e)*
+
 den Einsatz technischer Hilfsmittel der Schifffahrtspolizei
 100-1'000
-c)
 Verbrauchsmaterial
 Selbstkosten
-d)
 Videoauswertungen, Untersuchungen von Ausweisen,
 Mikrospuren und Glühlampen, kriminaltechnische
 Gutachten, Sargversiegelungen
 50-1'000
-e)*
 die Vernichtung von Daten
 200-1'000
+
 § 62
 Lagern und Einstellen
 1
@@ -1054,10 +1035,7 @@ Verfügungen, Vorladungen und Vorführungen*
 1
 Die Gebühren für die Zustellung von Verwaltungsverfügungen betragen
 100 Franken.
-
-15
-
-615.11
+2
 Die Zustellung der ersten Vorladung ist gebührenfrei. Die Gebühr für die
 Zustellung der zweiten Vorladung an dieselbe Person und in derselben Sache beträgt 50 Franken, ausser die vorgeladene Person konnte der ersten
 Vorladung aus hinreichenden Gründen nicht nachkommen.*
@@ -1068,8 +1046,6 @@ der Gebühr nach § 66 Absatz 1 und
 b)
 den Personalkosten gemäss Weisung des Regierungsrates über den
 Vollzug des Gebührentarifs.
-2
-
 § 65
 Motorfahrräder und Kleinmotorräder*
 1
@@ -1078,6 +1054,14 @@ Die Gebühren für die technische Kontrolle eines Motorfahrrades betragen 120 Fr
 Die Gebühren für Geschwindigkeitskontrollen von Kleinmotorrädern
 nach Artikel 14 Buchstabe b Ziffer 1 der Verordnung über die technischen
 Anforderungen an Strassenfahrzeuge (VTS) vom 19. Juni 19951), beispielsweise mittels Prüfrolle, betragen 50 Franken.*
+
+1)
+
+SR 741.41.
+
+15
+
+615.11
 § 66
 Einsatz staatlicher Motorfahrzeuge
 1
@@ -1119,27 +1103,21 @@ Ausnahmebewilligung für die Durchfahrt bei Verbotssignalen
 Besondere polizeiliche Leistungen
 1
 Besondere polizeiliche Leistungen des Kantons sind grundsätzlich kostenpflichtig. Der Einsatz von Sachmitteln wird nach den Ansätzen gemäss Gebührentarif verrechnet.
-
-1)
-
-16
-
-SR 741.41.
-
-615.11
+2
 Kostenersatz wird insbesondere verlangt vom Veranstalter von Anlässen,
 die einen aufwendigen, ausserordentlichen Polizeieinsatz erforderlich machen. Kostenersatz kann auch verlangt werden vom Verursacher ausserordentlicher Aufwendungen, die bei einem anderen Polizeieinsatz entstehen, namentlich wenn er vorsätzlich oder grobfahrlässig verursacht worden ist oder wenn er in überwiegend privatem oder kommerziellem Interesse erfolgt ist.
 3
 Das Departement kann auf den Kostenersatz ganz oder teilweise verzichten bei Veranstaltungen, die teilweise im öffentlichen Interesse liegen
 oder einem ideellen Zweck dienen, sowie bei Anlässen, die keinen oder
 nur einen geringen Gewinn abwerfen.
-2
-
 § 69bis* Polizeiliche Leistungen bei Veranstaltungen mit Gewaltausübung
 1
 Bei Veranstaltungen, bei denen Gewalt an Personen oder Sachen verübt
 wurde, können dem Veranstalter und der an der Gewaltausübung beteiligten Person zusätzlich zum Kostenersatz nach § 69 die Kosten des Polizeieinsatzes ab Beginn der Gewaltausübung in Rechnung gestellt werden.
-2
+
+16
+
+615.11
 Der Veranstalter wird nur kostenpflichtig, wenn er nicht über die erforderliche Bewilligung verfügt oder wenn er Bewilligungsauflagen vorsätzlich oder grobfahrlässig nicht eingehalten hat. Der von ihm zu tragende
 Kostenanteil richtet sich nach Massgabe seiner Einhaltung der Bewilligungsauflagen. Die Kosten nach Absatz 1 dürfen höchstens zu 40 Prozent
 dem Veranstalter auferlegt werden. Seine Kostenpflicht beträgt höchstens
@@ -1150,6 +1128,8 @@ sich nach Massgabe ihrer individuellen Verantwortung für den Polizeieinsatz nac
 Gewaltausübung. Die Kosten nach Absatz 1 dürfen ihr höchstens zu
 60 Prozent auferlegt werden. Für die maximale Kostenpflicht gilt Absatz 2
 letzter Satz sinngemäss.
+2
+
 § 70
 Häusliche Gewalt
 1
@@ -1169,35 +1149,39 @@ Die Gebühren für Verfügungen über Rayonverbote, Meldeauflagen und
 Polizeigewahrsam (Konkordat über Massnahmen gegen Gewalt anlässlich
 von Sportveranstaltungen vom 15. November 20073)) betragen 100-500
 Franken.*
-
-1)
-2)
-3)
-
-BGS 511.11.
-BGS 125.12.
-BGS 511.14.
-
-17
-
-615.11
-Wird zum Vollzug einer Massnahme nach den Artikeln 23l-23o des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)
-vom 21. März 19971) eine Mobilfunklokalisierung angeordnet, kann der
-terroristische Gefährder zu teilweisem oder vollem Kostenersatz verpflichtet werden.*
 2
-
+Wird zum Vollzug einer Massnahme nach den Artikeln 23l-23o des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)
+vom 21. März 19974) eine Mobilfunklokalisierung angeordnet, kann der
+terroristische Gefährder zu teilweisem oder vollem Kostenersatz verpflichtet werden.*
 § 73
 Zu viel bezahlte Ordnungsbussen
 1
-Die Gebühr für die Rückzahlung von zu viel bezahlten Beträgen, die zusammen mit der geschuldeten Ordnungsbusse nach der Ordnungsbussenverordnung vom 4. Mai 19962) geleistet wurden, beträgt 20 Franken.
+Die Gebühr für die Rückzahlung von zu viel bezahlten Beträgen, die zusammen mit der geschuldeten Ordnungsbusse nach der Ordnungsbussenverordnung vom 4. Mai 19965) geleistet wurden, beträgt 20 Franken.
 2
 Rückzahlungen von Beträgen, die die geschuldete Ordnungsbusse um weniger als 21 Franken übersteigen, werden nicht vorgenommen.
 3
 Die Gebühr für die Rückzahlung wird mit dem zu viel geleisteten Betrag
 verrechnet.
-4
+
+1)
+2)
+3)
+4)
+5)
+
+BGS 511.11.
+BGS 125.12.
+BGS 511.14.
+SR 120.
+SR 741.031.
+
+17
+
+615.11
 Wurde die Ordnungsbusse aufgrund eines Fehlers der Polizei des Kantons
 Solothurn überzahlt, erfolgt die Rückerstattung des zu viel bezahlten Betrages vollumfänglich und gebührenfrei.
+4
+
 § 73bis* Kostenersatz für Leistungen beigezogener Dritter
 1
 Ist für die Aufgabenerfüllung der Polizei der Beizug einer Drittperson
@@ -1225,18 +1209,7 @@ Die Gebühren für die Genehmigung von Nutzungsplänen und Baulandumlegungen bet
 Verordnung über den Natur- und Heimatschutz
 1
 Die Gebühren für eine Ausnahmebewilligung nach der Verordnung über
-den Natur- und Heimatschutz vom 14. November 1980 3) betragen 1001'000 Franken.
-1)
-2)
-3)
-
-18
-
-SR 120.
-SR 741.031.
-BGS 435.141.
-
-615.11
+den Natur- und Heimatschutz vom 14. November 1980 1) betragen 1001'000 Franken.
 § 79
 Unterschreitung des gesetzlichen Waldabstandes
 1
@@ -1251,6 +1224,13 @@ Die Gebühren für Verfügungen über die Befreiung von der obligatorischen Kran
 Formulare für Mietzinserhöhungen
 1
 Die Gebühren für die Genehmigung der Formulare für Mietzinserhöhungen und Kündigungen betragen 50-200 Franken.
+1)
+
+18
+
+BGS 435.141.
+
+615.11
 § 82
 Sterilisationsgesetz
 1
@@ -1286,19 +1266,36 @@ a)
 Anordnung, Aufhebung und Abänderung von Beistandschaften und Vormundschaften zum Schutze von
 Nettovermögen ab 50'000 Franken
 200-2'000
+b)
+Anordnung zur Aufnahme eines öffentlichen Inventars nach Artikel 405 Absatz 3 ZGB2)
+100-1'000
+c)
+Erteilung von Zustimmungen nach Artikel 416 Absatz
+1 Ziffer 3 bis 9 ZGB3). Von der Gebühr kann abgesehen
+werden, wenn die betroffene Person keinen finanziellen Vorteil aus dem Geschäft zieht.
+200-2'000
+d)
+Prüfung und Genehmigung der Rechnung bei Beistandschaften, Vormundschaften und anderen Vermögensverwaltungen sowie -kontrollen
+500-5'000
+e)
+Vormundschaften und Beistandschaften im Zusammenhang mit Adoptionen einschliesslich die Ernennung von Mandatsträgerinnen und Mandatsträgern
+100-1'000
+f)
+Zustimmung zur Adoption gemäss Artikel 265 ZGB4)
+100-1'000
 1)
+2)
+3)
+4)
 
 SR 211.111.1.
+SR 210.
+SR 210.
+SR 210.
 
 19
 
 615.11
-b)
-c)
-
-d)
-e)
-f)
 g)
 
 h)
@@ -1306,30 +1303,16 @@ i)
 j)
 k)
 
-Anordnung zur Aufnahme eines öffentlichen Inventars nach Artikel 405 Absatz 3 ZGB1)
-Erteilung von Zustimmungen nach Artikel 416 Absatz
-1 Ziffer 3 bis 9 ZGB2). Von der Gebühr kann abgesehen
-werden, wenn die betroffene Person keinen finanziellen Vorteil aus dem Geschäft zieht.
-Prüfung und Genehmigung der Rechnung bei Beistandschaften, Vormundschaften und anderen Vermögensverwaltungen sowie -kontrollen
-Vormundschaften und Beistandschaften im Zusammenhang mit Adoptionen einschliesslich die Ernennung von Mandatsträgerinnen und Mandatsträgern
-Zustimmung zur Adoption gemäss Artikel 265 ZGB3)
 Verfahren zur Regelung, Ausgestaltung und Umsetzung des persönlichen Verkehrs, einschliesslich der
 Anordnung, Änderung und Aufhebung von Schutzmassnahmen
 Genehmigung einer Abfindungsvereinbarung nach
-Artikel 288 ZGB4)
+Artikel 288 ZGB1)
 Verfahren zur Regelung der elterlichen Sorge, einschliesslich der Ausgestaltung und Umsetzung der Obhutsausübung
 Entgegennahme der Erklärung für die gemeinsame elterliche Sorge
 Schriftliche Auskünfte über das Bestehen oder nicht
 Bestehen einer Massnahme und über die Regelung
 der elterlichen Sorge gegenüber Privatpersonen und
 privaten Unternehmen
-
-100-1'000
-
-200-2'000
-500-5'000
-100-1'000
-100-1'000
 
 200-5'000
 200-2'000
@@ -1355,20 +1338,7 @@ Aufgaben
 2
 Die ausgewiesenen und notwendigen Auslagen sind zusätzlich in Rechnung zu stellen. Als Reiseauslage ist in der Regel der Preis eines Bahnbilletts 2. Klasse zu entschädigen. Wird das Auto benützt, kann die für das
 Staatspersonal geltende Kilometerentschädigung ausgerichtet werden.
-
-1)
-2)
-3)
-4)
-
-20
-
-SR 210.
-SR 210.
-SR 210.
-SR 210.
-
-615.11
+3
 Für die Entschädigung für Mandatsträgerinnen und Mandatsträger, die
 Angestellte einer Sozialregion sind, gilt ein Stundenansatz von 100 Franken. Auslagen, die im Rahmen der Amtsführung anfallen, sind mit dem
 Stundenansatz abgedeckt und dürfen nicht extra in Rechnung gestellt werden. Gleiches gilt für private Mandatsträger und Mandatsträgerinnen, die
@@ -1377,8 +1347,6 @@ Stundenansatz abgedeckt und dürfen nicht extra in Rechnung gestellt werden. Gle
 Wer als Anwalt oder Anwältin, als Treuhänder oder Treuhänderin mit
 Fach- oder gleichwertigem Ausweis ein von der Kindes- und Erwachsenenschutzbehörde angeordnetes Mandat wahrnimmt, kann ein Honorar nach
 dem anwendbaren Berufstarif nur für diejenigen Verrichtungen beanspruchen, für die berufsspezifische Kenntnisse notwendig sind. Ansonsten erfolgt die Entschädigung nach Massgabe der Absätze 1 und 2.
-3
-
 2.2.15. Staatskanzlei
 § 89
 Gebühren des Staatsarchives
@@ -1386,22 +1354,33 @@ Gebühren des Staatsarchives
 Die Gebühren betragen für
 a)
 Archivalische und genealogische Nachforschungen
+
+1)
+
+20
+
+SR 210.
+
+50-5'000
+
+615.11
 b)
+c)
+
+d)
+e)
+
 Abschriften, Übersetzungen, Transkriptionen sowie
 deren Bescheinigungen oder Beglaubigungen
-c)
 Rückvergrösserung ab Mikrofilmlesegerät
 1.
 Format A4
 2.
 Format A3
-d)
 Reproduktion von Archivgut
-e)
 Ausleihe von Archivgut zu Ausstellungszwecken (pro
 Stück)
 
-50-5'000
 50-5'000
 1.50
 2
@@ -1438,6 +1417,14 @@ das Ablegen von Prüfungen als
 Rechtsanwalt
 2.
 Notar
+3.
+Gerichtsschreiber
+e)
+die Wiederholung einer
+1.
+schriftlichen Prüfung
+2.
+mündlichen Prüfung
 
 20
 20
@@ -1448,19 +1435,6 @@ Notar
 100
 800
 500
-21
-
-615.11
-e)
-
-3.
-Gerichtsschreiber
-die Wiederholung einer
-1.
-schriftlichen Prüfung
-2.
-mündlichen Prüfung
-
 300
 100
 200
@@ -1479,14 +1453,27 @@ a)*
 Ermächtigung zur Ausübung des Notariats:
 1.*
 wenn keine besonderen Abklärungen erforderlich sind
-250
 2.*
 wenn besondere Abklärungen erforderlich sind
-250-10'000
 b)
 Befreiung eines Notars von der Schweigepflicht
+
+1)
+
+250
+250-10'000
 100-2'000
+
+BGS 127.10.
+
+21
+
+615.11
 c)*
+
+d)*
+e)*
+
 Löschung der Ermächtigung zur Ausübung des Notariats:
 1.*
 auf eigenes Gesuch
@@ -1494,12 +1481,11 @@ auf eigenes Gesuch
 2.*
 nicht auf eigenes Gesuch
 350-10'000
-d)
 Entgegennahme der Notariatsakten zur Aufbewahrung
-100-2'000
-e)*
+100-5'000
 Eintragung und Löschung eines Notars im Schweizerischen Register der Urkundspersonen
 200
+
 § 95
 Begnadigung
 1
@@ -1524,18 +1510,8 @@ den Regierungsrat
 Medizinische Staatshaftung
 1
 Die Gebühren für Verfügungen über die medizinische Staatshaftung nach
-§§ 19bis ff. des Spitalgesetzes (SpiG) vom 12. Mai 2004 2) betragen 100-5'000
+§§ 19bis ff. des Spitalgesetzes (SpiG) vom 12. Mai 2004 1) betragen 100-5'000
 Franken.
-
-1)
-2)
-
-22
-
-BGS 127.10.
-BGS 817.11.
-
-615.11
 2.2.16. Steuerwesen
 § 98
 Einspracheverfahren
@@ -1564,26 +1540,35 @@ bis 100'000
 b)
 100'001-500'000
 400
+1)
+
+22
+
+BGS 817.11.
+
+615.11
 c)
 500'001-1'000'000
-600
 d)
 1'000'001-5'000'000
-1'000
 e)
 5'000'001-10'000'000
-1'400
 f)
 10'000'001-20'000'000
-2'000
 g)
 20'000'001-50'000'000
-2'800
 h)
 über 50'000'000
-3'800
 2
 Als Bruttovermögen gilt die Bilanzsumme.
+
+600
+1'000
+1'400
+2'000
+2'800
+3'800
+
 § 99ter* Gebühren für Prüfungen, Verfügungen und Dienstleistungen
 1
 Die Stiftungsaufsicht erhebt für Prüfungen, Verfügungen und weitere
@@ -1619,9 +1604,6 @@ Erlass weiterer Verfügungen
 2
 Bei der zweiten und jeder weiteren Mahnung gemäss Absatz 1 Buchstabe
 h in gleicher Angelegenheit wird eine Mahngebühr von je 100 Franken erhoben.
-23
-
-615.11
 2.2.17. Kantonsstrassen
 § 100 Bewilligungen
 1
@@ -1646,7 +1628,11 @@ e)
 Langfristige Belegung ohne kommerzielle Nutzung
 (insbesondere Kreisel-Innenflächen, Areal neben Verkehrsflächen etc.) unter Berücksichtigung des Realwertes der beanspruchten Fläche, pro Jahr
 100-10'000
+23
+
+615.11
 f)
+
 Abgeltung Durchleitungsrecht, pro Laufmeter, je nach
 Charakter der Strasse
 1-10
@@ -1674,23 +1660,10 @@ Für folgende Tätigkeiten nach dem Gesetz über Wasser, Boden und Abfall (GWBA)
 a)
 Erteilung, Änderung oder Entzug einer Bewilligung
 100-15'000
-
-1)
-2)
-
-24
-
-BGS 711.61.
-BGS 712.15.
-
-615.11
 b)
-
 Abnahme und Kontrolle von Anlagen, die nach dem
 GWBA3) bewilligt wurden
-
 300-3'000
-
 § 103 Materialentnahmestellen
 1
 Die Gebühren betragen für die
@@ -1714,6 +1687,18 @@ bis 500'000
 c)
 zusätzlich pro kW
 20
+
+1)
+2)
+3)
+
+24
+
+BGS 711.61.
+BGS 712.15.
+BGS 712.15.
+
+615.11
 § 105
 
 Nutzung öffentlicher Oberflächengewässer und von öffentlichem
@@ -1774,13 +1759,6 @@ industrielle und gewerbliche Zwecke
 1.
 Wasserrechtszins, pro Minutenliter
 4
-3)
-
-BGS 712.15.
-
-25
-
-615.11
 2.
 Wasserverbrauchszins, pro m³
 -.02
@@ -1819,7 +1797,11 @@ Wasserrechtszins, pro Minutenliter
 2.
 Mindestgebühr
 400
+25
+
+615.11
 j)
+
 Betrieb von Wärmepumpenanlagen durch Oberflächenwasser
 1.
 pro MJ/h
@@ -1894,51 +1876,49 @@ pro Laufmeter
 2.
 Mindestgebühr
 110
-26
-
-615.11
 d)
-e)
-
-f)
-
-g)
-
 Gewässerüberquerende Leitungen. Masten
 1.
 pro Mast je nach Grösse und Beeinträchtigung
 des Wasserunterhaltsdienstes
+70-700
+e)
 Überbrückungen und Eindeckungen
 1.
 je nach Art der Nutzung und Ort des Objektes,
 pro m² Nutzfläche
+10-85
 2.
 Mindestgebühr
+100
+f)
 Entnahme von Sand, Kies und anderem Material
 1.
 je nach Wert des gewonnen Materials, pro m³
+3-30
 2.
 Mindestgebühr
+150
+g)
 Einbauten in Grundwasser
 1.
 Bewilligung
+300-3'000
 2.
 Konzession, pro m³ umbauten Raum, bis zum
 mittleren Grundwasserspiegel
+-.10-1
 3.
 Konzession, pro m³ umbauten Raum, unterhalb
 des mittleren Grundwasserspiegels
+1-10
+26
+
+615.11
 4.
+
 Mindestgebühr
 
-70-700
-10-85
-100
-3-30
-150
-300-3'000
--.10-1
-1-10
 200
 
 § 106 Umweltschutzgesetzgebung
@@ -1977,23 +1957,12 @@ c)
 Ausbildung und Beratung der Feuerungskontrolleure
 und Feuerungskontrolleurinnen, pro Kontrolle
 5
-
-1)
-2)
-3)
-
-SR 814.011.
-SR 814.012.
-SR 814.318.142.1.
-
-27
-
-615.11
+5
 Für Tätigkeiten nach der eidgenössischen Lärmschutz-Verordnung (LSV)
-vom 15. Dezember 19861) und der eidgenössischen Verordnung über den
+vom 15. Dezember 19864) und der eidgenössischen Verordnung über den
 Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden
 Schalleinwirkungen und Laserstrahlen (Schall- und Laserverordnung, SLV)
-vom 28. Februar 20072) sind folgende Gebühren geschuldet:
+vom 28. Februar 20075) sind folgende Gebühren geschuldet:
 a)
 Erlass einer Verfügung
 100-2'000
@@ -2002,9 +1971,9 @@ Bewilligung, Kontrolle, Messungen
 100-10'000
 6
 Für Tätigkeiten nach der eidgenössischen Technischen Verordnung über
-Abfälle (TVA) vom 10. Dezember 19903), der eidgenössischen Verordnung
-über den Verkehr mit Abfällen (VeVA) vom 22. Juni 20054) und den die Abfallwirtschaft betreffenden Bestimmungen des kantonalen Gesetzes über
-Wasser, Boden und Abfall (GWBA) vom 4. März 2009 5) sind folgende Gebühren geschuldet:
+Abfälle (TVA) vom 10. Dezember 19906), der eidgenössischen Verordnung
+über den Verkehr mit Abfällen (VeVA) vom 22. Juni 20057) und den die Abfallwirtschaft betreffenden Bestimmungen des kantonalen Gesetzes über
+Wasser, Boden und Abfall (GWBA) vom 4. März 2009 8) sind folgende Gebühren geschuldet:
 a)
 Betriebs- und andere Bewilligungen
 100-20'000
@@ -2018,10 +1987,30 @@ d)
 Kontrolle und Erfassen von Listen und Berichten pro
 Seite resp. Bericht
 20-500
-7
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+
+SR 814.011.
+SR 814.012.
+SR 814.318.142.1.
+SR 814.41.
+SR 814.49.
+SR 814.600.
+SR 814.610.
+BGS 712.15.
+
+27
+
+615.11
 Für Tätigkeiten nach dem eidgenössischen Strahlenschutzgesetz (StSG)
-vom 22. März 19916) und der eidgenössischen Strahlenschutzverordnung
-(StSV) vom 22. Juni 19947) sind folgende Gebühren geschuldet:
+vom 22. März 19911) und der eidgenössischen Strahlenschutzverordnung
+(StSV) vom 22. Juni 19942) sind folgende Gebühren geschuldet:
 a)
 Durchführen von Messungen
 100-2'000
@@ -2031,9 +2020,9 @@ Kontrolle und Erlass einer Verfügung
 8
 Für Tätigkeiten nach der eidgenössischen Verordnung über die Sanierung
 von belasteten Standorten (Altlasten-Verordnung, AltlV) vom 26. August
-19988) und den die Abfallwirtschaft betreffenden Bestimmungen des
+19983) und den die Abfallwirtschaft betreffenden Bestimmungen des
 kantonalen Gesetzes über Wasser, Boden und Abfall (GWBA) vom 4. März
-20099) sind folgende Gebühren geschuldet:
+20094) sind folgende Gebühren geschuldet:
 a)
 Genehmigung von Pflichtenheften für technische Untersuchungen
 200-10'000
@@ -2051,38 +2040,12 @@ Erteilung von Auskünften
 200-10'000
 9
 Die Gebühren für Tätigkeiten nach der Verordnung über Belastungen des
-Bodens (VBBo) vom 1. Juli 199810) betragen 200-30'000 Franken.
-5
-
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-10)
-
-28
-
-SR 814.41.
-SR 814.49.
-SR 814.600.
-SR 814.610.
-BGS 712.15.
-SR 814.50.
-SR 814.501.
-SR 814.680.
-BGS 712.15.
-SR 814.12.
-
-615.11
+Bodens (VBBo) vom 1. Juli 19985) betragen 200-30'000 Franken.
+10
 Für Tätigkeiten nach der eidgenössischen Verordnung über den Umgang
 mit Organismen in geschlossenen Systemen (Einschliessungsverordnung,
-ESV) vom 9. Mai 20121) in geschlossenen Systemen und der eidgenössischen
-Verordnung über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV) vom 10. September 2008 2) sind folgende Gebühren
+ESV) vom 9. Mai 20126) in geschlossenen Systemen und der eidgenössischen
+Verordnung über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV) vom 10. September 2008 7) sind folgende Gebühren
 geschuldet:
 a)
 Kontrolle und Erlass einer Verfügung
@@ -2092,7 +2055,7 @@ Erhebung und Untersuchung von Proben
 300-10'000
 11
 Für Tätigkeiten nach der eidgenössischen Verordnung über den Schutz
-vor nichtionisierender Strahlung (NISV) vom 23. Dezember 19993) sind folgende Gebühren geschuldet:
+vor nichtionisierender Strahlung (NISV) vom 23. Dezember 19998) sind folgende Gebühren geschuldet:
 a)
 Überprüfung der Berechnungsgrundlagen
 200-2'000
@@ -2106,7 +2069,7 @@ Verfassen spezieller Berichte
 d)
 Ausnahmebewilligungen
 200-2'000
-10
+7
 
 § 107 Überwachung von Deponien
 1
@@ -2120,9 +2083,31 @@ von Inertstoffdeponien, pro m³ Deponiematerial (fest)
 2
 Die Gebühren für den Unterhaltsdienst für Abfalldeponien betragen pro
 m³ Deponiematerial (fest) 5 Franken.
-3
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+
+28
+
+SR 814.50.
+SR 814.501.
+SR 814.680.
+BGS 712.15.
+SR 814.12.
+SR 814.912.
+SR 814.911.
+SR 814.710.
+
+615.11
 Die Gebühren nach Absatz 2 werden für die langfristige Überwachung
 der Abfalldeponien verwendet.
+3
+
 § 108 Gewässerschutzgesetzgebung
 1
 Für Tätigkeiten nach der eidgenössischen und kantonalen Gewässerschutzgesetzgebung sind folgende Gebühren geschuldet:
@@ -2162,29 +2147,15 @@ folgende Gebühren geschuldet:
 a)
 Erhebung, Untersuchung und Beurteilung von Proben
 100-10'000
-1)
-2)
-3)
-
-SR 814.912.
-SR 814.911.
-SR 814.710.
-
-29
-
-615.11
 b)
-c)
-d)
-
 Kontrollen
+100-5'000
+c)
 Erlass einer Verfügung
+100-5'000
+d)
 Überprüfung von Sicherheitsdatenblättern
-
-100-5'000
-100-5'000
 100-2'000
-
 § 110 Pflanzenschutzmittelverordnung
 1
 Für Tätigkeiten nach der eidgenössischen Verordnung über das Inverkehrbringen von Pflanzenschutzmitteln (Pflanzenschutzmittelverordnung,
@@ -2217,10 +2188,20 @@ Erlass einer Verfügung
 d)
 Überprüfung von Sicherheitsdatenblättern
 100-2'000
+
+1)
+2)
+
+SR 916.161.
+SR 916.171.
+
+29
+
+615.11
 § 112 Gefahrengutbeauftragtenverordnung
 1
 Für Tätigkeiten nach der eidgenössischen Verordnung über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und
-Gewässern (Gefahrgutbeauftragtenverordnung, GGBV) vom 15. Juni 20013)
+Gewässern (Gefahrgutbeauftragtenverordnung, GGBV) vom 15. Juni 20011)
 sind folgende Gebühren geschuldet:
 a)
 Kontrollen
@@ -2241,32 +2222,19 @@ Die Gebühren für die Bewilligungen zur Beförderung von Personen betragen 100-
 Die Gebühren betragen für
 a)
 Bewilligungen nach der Tierschutzgesetzgebung
-1)
-2)
-3)
-
-30
-
-SR 916.161.
-SR 916.171.
-SR 741.622.
-
-100-5'000
-
-615.11
 b)
-c)
-
 das Anordnen von Verwaltungsmassnahmen
+c)
 Kontrollen, Zertifikate, usw.
 
+100-5'000
 100-5'000
 100-2'000
 
 § 115 Hundehaltung
 1
 Die Gebühren für folgende Tätigkeiten nach dem Gesetz über das Halten
-von Hunden (Hundegesetz) vom 7. November 20061) betragen:
+von Hunden (Hundegesetz) vom 7. November 20062) betragen:
 a)
 Haltebewilligung für Hunde bestimmter Rassen (§ 4)
 200-3‘000
@@ -2287,15 +2255,26 @@ die Detailhandelsbewilligung
 b)
 Kontrollen in Praxen und Betrieben (mit Berichterstattung) nach Artikel 30 Absatz 1 Buchstaben a und b
 der eidgenössischen Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18.
-August 20042)
+August 20043)
 c)
 übrige Verwaltungsmassnahmen
+
+1)
+2)
+3)
+
+30
+
+SR 741.622.
+BGS 614.71.
+SR 812.212.27.
 
 200
 
 200-2'000
 200-5'000
 
+615.11
 § 117 Viehhandel
 1
 Die Grundgebühr für die Erteilung oder Erneuerung eines Patentes für
@@ -2317,7 +2296,7 @@ c)
 Kontrollen, Zertifikate, usw.
 d)
 Bewilligungen nach der Verordnung über die Entsorgung von tierischen Nebenprodukten (VTNP) vom 25.
-Mai 20113)
+Mai 20111)
 
 100-800
 100-2'500
@@ -2342,17 +2321,6 @@ Schaf
 d)
 Ziege
 8
-1)
-2)
-3)
-
-BGS 614.71.
-SR 812.212.27.
-SR 916.441.22.
-
-31
-
-615.11
 e)
 Schwein
 5
@@ -2385,6 +2353,14 @@ werden die zuviel verrechneten Gebühren zurückerstattet.
 Der bei Absatz 2 Buchstabe a aufgrund von Notschlachtungen und
 Schlachtungen vor 06.00 Uhr anfallende Mehraufwand wird zusätzlich
 nach Aufwand in Rechnung gestellt.
+
+1)
+
+SR 916.441.22.
+
+31
+
+615.11
 2.2.21. Wald, Jagd und Fischerei
 2.2.21.1. Wald
 § 119 Bewilligungen im Waldbereich
@@ -2441,20 +2417,14 @@ b)
 gegen Rodungsbewilligungen
 c)
 bei Waldfeststellungen im Nutzungsplanverfahren
-
-100-2'000
-100-2'000
-100-2'000
-
-32
-
-615.11
 d)
-e)
-
 bei Waldfeststellungen im Einzelfall
+e)
 gegen die Anordnung von Fahrverboten im Wald
 
+100-2'000
+100-2'000
+100-2'000
 100-2'000
 100-2'000
 
@@ -2469,10 +2439,13 @@ die Wiederholung der praktischen oder der theoretischen Jagdprüfung
 c)
 Duplikate für Prüfungsausweise
 
+32
+
 600
 200
 50
 
+615.11
 § 123 Jagdpass
 1
 Die Gebühren für das Ausstellen eines Jagdpasses betragen für den*
@@ -2519,6 +2492,21 @@ a)
 Bewilligung zum Einfangen und Halten jagdbarer Tiere
 b)
 Bewilligung zum Einfangen, Handel, Halten, Aussetzen, zur Ein-, Durch- und Ausfuhr und Präparation geschützter Tiere
+c)
+Bewilligung für die Ausübung der Falknerei
+d)
+Bewilligung für sportliche Veranstaltungen und gesellschaftliche Anlässe in eidgenössischen Bann- und
+Schutzgebieten
+e)
+Bewilligung zum Abschuss jagdbarer oder geschützter
+Wildtiere
+§ 125 Weitere Gebühren im Jagdbereich
+1
+Die Gebühren betragen für
+a)
+Ausstellen oder Ändern des Jagdpachtvertrages
+b)
+Mitberichte im Bereich Wildschutz und Lebensraumerhaltung
 
 100
 200
@@ -2536,36 +2524,22 @@ Bewilligung zum Einfangen, Handel, Halten, Aussetzen, zur Ein-, Durch- und Ausfu
 
 50-200
 50-1'000
-33
-
-615.11
-c)
-d)
-e)
-
-Bewilligung für die Ausübung der Falknerei
-Bewilligung für sportliche Veranstaltungen und gesellschaftliche Anlässe in eidgenössischen Bann- und
-Schutzgebieten
-Bewilligung zum Abschuss jagdbarer oder geschützter
-Wildtiere
-
-§ 125 Weitere Gebühren im Jagdbereich
-1
-Die Gebühren betragen für
-a)
-Ausstellen oder Ändern des Jagdpachtvertrages
-b)
-Mitberichte im Bereich Wildschutz und Lebensraumerhaltung
-c)
-Verfügung des Departementes betreffend Wildschaden
-d)* Bergung und Entsorgung von Fallwild und das Ausfüllen der Unfallprotokolle bei Wildunfällen im Strassenverkehr
-
 50
 100-2'000
 50-200
 
 50-1'000
 50-5'000
+
+33
+
+615.11
+c)
+d)*
+
+Verfügung des Departementes betreffend Wildschaden
+Bergung und Entsorgung von Fallwild und das Ausfüllen der Unfallprotokolle bei Wildunfällen im Strassenverkehr
+
 100-2'000
 200
 
@@ -2619,19 +2593,13 @@ a)
 Prüfungsgebühren für die Fischerei- und die Elektrofischfangprüfung
 b)
 Auslagen für Prüfungsunterlagen und Prüfungsausweise
-
-34
+c)
+das Ausstellen, Ändern und Aufheben des Pachtvertrages für Fischereigewässer
+d)
+Bewilligungen für technische Eingriffe in Gewässer
 
 50-300
 20-200
-
-615.11
-c)
-d)
-
-das Ausstellen, Ändern und Aufheben des Pachtvertrages für Fischereigewässer
-Bewilligungen für technische Eingriffe in Gewässer
-
 50-1'000
 50-15'000
 
@@ -2639,6 +2607,10 @@ Bewilligungen für technische Eingriffe in Gewässer
 § 128 Andere Verfügungen
 1
 Die Gebühren für andere wald-, jagd- und fischereirechtliche Verfügungen betragen 50-1'000 Franken.
+
+34
+
+615.11
 § 129 Auslagen
 1
 Die Gebühren für Auslagen für forst-, jagd- und fischereitechnische Massnahmen, die durch Dritte verursacht oder in Auftrag gegeben werden, betragen 50-15'000 Franken.
@@ -2688,18 +2660,10 @@ Duplikate einer Bewilligung
 1
 Die Gebühren für Schiedsverfahren vor der kantonalen Einigungsstelle
 betragen 200-1'500 Franken.
-
-1)
-
-SR 822.11.
-
-35
-
-615.11
 § 134 Konsumkredit
 1
 Die Gebühren für Verfügungen nach dem Bundesgesetz über den
-Konsumkredit (KKG) vom 23. März 20011) betragen 500-5'000 Franken.
+Konsumkredit (KKG) vom 23. März 20012) betragen 500-5'000 Franken.
 § 135 Plangenehmigungen und Betriebsbewilligungen
 1
 Die Gebühren betragen für die
@@ -2709,16 +2673,27 @@ Grösse des umbauten Raumes
 b)
 Betriebsbewilligung für industrielle Betriebe, je nach
 Grösse des umbauten Raumes
-c)
-Betriebsbewilligung für technische Anlagen
-d)
-Bewilligung zur Einrichtung einer chemischen Kleiderreinigungsanlage
-e)
-Anordnung von Massnahmen zur Verhütung von
-Berufsunfällen
+1)
+2)
 
 100-2'000
 100-1'000
+
+SR 822.11.
+SR 221.214.1.
+
+35
+
+615.11
+c)
+d)
+e)
+
+Betriebsbewilligung für technische Anlagen
+Bewilligung zur Einrichtung einer chemischen Kleiderreinigungsanlage
+Anordnung von Massnahmen zur Verhütung von
+Berufsunfällen
+
 100-500
 100-500
 300-1'000
@@ -2730,7 +2705,7 @@ Die Gebühren für Meldebestätigungen für entsandte Arbeitnehmer betragen 25 F
 1
 Die zusätzlich zu den eidgenössischen Eichgebühren erhobenen Auslagenentschädigungen im Messwesen betragen:
 a)
-Wartezeit, soweit diese von der gebührenpflichtigen Person zu verantworten ist, nach dem Stundenansatz gemäss Eichgebührenverordnung (EichGebV) vom 23. November 20052)
+Wartezeit, soweit diese von der gebührenpflichtigen Person zu verantworten ist, nach dem Stundenansatz gemäss Eichgebührenverordnung (EichGebV) vom 23. November 20051)
 b)
 Transport der nötigen Mess- und Hilfsmittel
 1)
@@ -2751,17 +2726,29 @@ Mess- und Hilfsmittel, die gemietet werden müssen:
 Eichlastenzug pro Stunde
 450-600
 2)
-Gasjustierung von Abgasprüfgeräten nach dem Stundenansatz gemäss Eichgebührenverordnung (EichGebV) vom 23. November 20053)
+Gasjustierung von Abgasprüfgeräten nach dem Stundenansatz gemäss Eichgebührenverordnung (EichGebV) vom 23. November 20052)
 3)
 weitere Mess- und Hilfsmittel nach dem Stundenansatz gemäss Eichgebührenverordnung (EichGebV) vom 23. November
-20054)
+20053)
 d)
 Justier- und Einstellungsarbeiten nach dem Stundenansatz gemäss
-Eichgebührenverordnung (EichGebV) vom 23. November 20055)
+Eichgebührenverordnung (EichGebV) vom 23. November 20054)
 e)
 Einsatz von beigezogenen Dritten pro Stunde
 93
-
+§ 137 Ausnahmebewilligung
+1
+Die Gebühren für Ausnahmebewilligungen von den Öffnungszeiten für
+Geschäfte nach dem Wirtschafts- und Arbeitsgesetz (WAG) vom 8. März
+20155) betragen 50-200 Franken.
+§ 138 Kleinspiele*
+1
+Die Gebühren für die Bewilligung von Kleinspielen betragen:*
+a)*
+Für Kleinlotterien wie Lottos und Tombolas
+b)* Für lokale Sportwetten
+c)*
+Für kleine Pokerturniere pro Veranstaltungsort
 1)
 2)
 3)
@@ -2770,35 +2757,24 @@ Einsatz von beigezogenen Dritten pro Stunde
 
 36
 
-SR 221.214.1.
 SR 941.298.1.
 SR 941.298.1.
 SR 941.298.1.
 SR 941.298.1.
+BGS 940.11.
+
+30-600
+30-600
+30-600
 
 615.11
-§ 137 Ausnahmebewilligung
-1
-Die Gebühren für Ausnahmebewilligungen von den Öffnungszeiten für
-Geschäfte nach dem Wirtschafts- und Arbeitsgesetz (WAG) vom 8. März
-20151) betragen 50-200 Franken.
-§ 138 Kleinspiele*
-1
-Die Gebühren für die Bewilligung von Kleinspielen betragen:*
-a)*
-Für Kleinlotterien wie Lottos und Tombolas
-30-600
-b)* Für lokale Sportwetten
-30-600
-c)*
-Für kleine Pokerturniere pro Veranstaltungsort
-30-600
-2
 Für die aufsichtsrechtliche Tätigkeit im Bereich der Kleinspiele können
 ebenfalls Gebühren nach den Ansätzen gemäss Absatz 1 erhoben werden.*
+2
+
 § 139 Ausnahmebewilligung
 1
-Die Gebühren für Ausnahmebewilligungen nach dem Gesetz über die öffentlichen Ruhetage (Ruhetagsgesetz, RTG) vom 18. Mai 2014 2) betragen
+Die Gebühren für Ausnahmebewilligungen nach dem Gesetz über die öffentlichen Ruhetage (Ruhetagsgesetz, RTG) vom 18. Mai 2014 1) betragen
 50-1'000 Franken.
 § 140
 
@@ -2819,7 +2795,7 @@ Aufhebung einer Bewilligung oder Freigabe der Kaution
 250-500
 § 140bis*Submissionsrechtliche Sanktionen gegenüber Anbietern und Subunternehmern
 1
-Die Gebühren für Verfügungen nach Artikel 45 der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöB) vom 15. November 20193) betragen 100-10'000 Franken.
+Die Gebühren für Verfügungen nach Artikel 45 der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöB) vom 15. November 20192) betragen 100-10'000 Franken.
 
 3. Gebühren der Gerichte
 3.1. Allgemeine Bestimmungen
@@ -2828,17 +2804,6 @@ Die Gebühren für Verfügungen nach Artikel 45 der Interkantonalen Vereinbarung
 Ist eine Gebühr oder eine Entschädigung vom zuständigen Richter nicht
 festgesetzt worden, so hat sie der Gerichtsschreiber nachträglich festsetzen
 zu lassen oder, sofern dies nicht mehr möglich ist, selber festzusetzen.
-1)
-2)
-3)
-
-BGS 940.11.
-BGS 512.41.
-BGS 721.532.
-
-37
-
-615.11
 § 142 Kostenverzeichnis
 1
 Für jedes Verfahren ist ein Kostenverzeichnis anzulegen. Darin sind alle
@@ -2852,7 +2817,15 @@ Beträge unter 10 Franken werden nicht in Rechnung gestellt.
 3
 Für Kopien von anonymisierten Urteilen kann zusätzlich zu Absatz 1 ein
 Pauschalbetrag von 20-100 Franken in Rechnung gestellt werden.
+1)
+2)
 
+BGS 512.41.
+BGS 721.532.
+
+37
+
+615.11
 3.1bis. Gerichtsverwaltungssachen*
 § 143bis*Gerichtsverwaltungskommission
 1
@@ -2894,9 +2867,6 @@ Kann der Streitwert nicht beziffert werden, beträgt die Entscheidgebühr
 Endet das Verfahren ohne Sachurteil oder ist keine schriftliche Urteilsbegründung erforderlich, so kann die Gebühr reduziert werden bis auf das
 Mass, das dem Aufwand entspricht, der bei Verfahrensbeendigung aufgelaufen ist. Die in Absatz 1 genannten Minimalgebühren dürfen in der Regel nicht unterschritten werden.
 
-38
-
-615.11
 3.3. Strafsachen
 § 146 Staatsgebühren
 1
@@ -2924,16 +2894,22 @@ Entscheide in Haftsachen
 Andere ihm von der Gesetzgebung übertragene
 Entscheide
 50-5'000
+
+38
+
+615.11
 e)
+
 Jugendrechtspflege
 1.
 Jugendanwaltschaft: Strafbefehle, Verfügungen, Entscheide, Berichte, Vollzug von Massnahmen
-50-3'000
 2.
 Jugendgerichtspräsident
-50-2'000
 3.
 Jugendgericht
+
+50-3'000
+50-2'000
 50-5'000
 
 3.4. Verwaltungsgerichtssachen*
@@ -2975,15 +2951,7 @@ Zuschläge
 Staatssteuerrekurse betreffend Einkommen und
 Ertrag
 1 Prozent des strittigen Einkommens/Ertrages
-1)
-
-BGS 125.12.
-
-39
-
-615.11
 2.
-
 Staatsteuerrekurse betreffend Vermögen und
 Kapital
 2 Promille des strittigen Vermögens/Kapitals
@@ -3002,14 +2970,25 @@ bei gleichzeitiger Beurteilung der Staatssteuerveranlagung
 6.
 Militärpflichtersatz, Verrechnungssteuer sowie
 Nebensteuern und Gebühren nach § 56 Absatz
-1 Buchstabe b GO1)
+1 Buchstabe b GO2)
 5 Prozent des Abgabebetrages
 7.
 Beschwerden gegen die Katasterschätzung 2 Promille des strittigen Schätzungsbetrages
-2
-In besonderen Fällen, wie bei Steuerhoheitsstreitigkeiten, Zwischenveranlagungen, Anwendung von § 58 Absatz 3 StG2), Steueraufschub, Verfahrens- und Bezugsfragen, kann auf den Zuschlag verzichtet werden.
+
+1)
+2)
+
+BGS 125.12.
+BGS 125.12.
+
+39
+
+615.11
+In besonderen Fällen, wie bei Steuerhoheitsstreitigkeiten, Zwischenveranlagungen, Anwendung von § 58 Absatz 3 StG1), Steueraufschub, Verfahrens- und Bezugsfragen, kann auf den Zuschlag verzichtet werden.
 3
 Die Gerichtsgebühr beträgt maximal 15'000 Franken.
+2
+
 § 151 Schiedsgericht in der Kranken- und Unfallversicherung
 1
 Die Gebühren für Vermittlungsvorschläge oder Schiedssprüche des
@@ -3025,43 +3004,29 @@ Pauschalgebühren als Schlichtungsbehörde in Zivilsachen:
 1.
 Bei Erledigung der Streitsache durch Klageanerkennung, Vergleich oder Klagerückzug oder bei
 Ausstellung einer Klagebewilligung
-2.
-Für einen Urteilsvorschlag oder Entscheid
+50-100
+2.*
+Für einen Entscheidvorschlag oder Entscheid
+50-200
 b)
 Gebühren in Strafsachen: Für den Erlass eines Strafbefehls oder einer Einstellungsverfügung
+50
 c)
 Gebühren für andere Tätigkeiten:
 1.
 Durchführung einer Steigerung von anderen
 Gegenständen als Grundstücken, Vieh und Handelsware und Mitwirkung beim Verkauf von
 Waren, pro Stunde
+40
 2.
 Anzeige an den Verkäufer oder eine Partei
-nach Artikel 204 Absatz 3, 427 und 445 OR3)
-1)
-2)
-3)
-
-40
-
-BGS 125.12.
-BGS 614.11.
-SR 220.
-
-50-100
-50-200
-50
-
-40
+nach Artikel 204 Absatz 3, 427 und 445 OR2)
 20
-
-615.11
+2
 Neben den Gebühren nach Absatz 1 können sie den Ersatz der Auslagen
 für die Zustellung von Strafbefehlen und Einstellungsverfügungen verlangen.
 3
 Die Gebühren fliessen in die Gemeindekasse.
-2
-
 § 153 Kostenvorschuss
 1
 Die Friedensrichter sind berechtigt, von der Klagepartei für die Friedensrichterkosten einen Kostenvorschuss zu verlangen.
@@ -3072,6 +3037,15 @@ Einwohnergemeinden.
 2
 Diese bestimmen die zuständige Vollzugsbehörde.
 
+1)
+2)
+
+40
+
+BGS 614.11.
+SR 220.
+
+615.11
 3.6. Zeugen, Sachverständige, Liquidatoren, Übersetzer,
 Parteien
 § 155 Zeugengeld
@@ -3098,9 +3072,6 @@ Tag nicht übersteigen.
 Als Reiseauslage ist in der Regel der Preis eines Bahnbilletts 2. Klasse zu
 entschädigen. Wird das Auto benützt, kann die für das Staatspersonal geltende Kilometerentschädigung ausgerichtet werden.
 
-41
-
-615.11
 3.7. Verteidiger- und Parteientschädigungen im
 Strafverfahren
 § 158 Entschädigung, Vergütung und Reiseauslagen
@@ -3121,8 +3092,12 @@ Der Stundenansatz für die Bestimmung der Entschädigung der amtlichen
 Verteidiger und unentgeltlichen Rechtsbeistände sowie für die Ausfallhaftung des Staates beträgt 180 Franken zuzüglich Mehrwertsteuer.
 4
 Die Stundenansätze beruhen auf dem Teuerungsstand vom 30. September 2006. Sie werden jeweils der Teuerung angepasst, wenn diese im Vergleich zur aktuellen Festsetzung 5 Prozent beträgt. Die Gerichtsverwaltungskommission legt die neuen Stundenansätze durch Weisung fest.
-5
+41
+
+615.11
 Die Vergütung für Fotokopien beträgt 50 Rappen pro Stück. Für die Reiseauslagen gilt § 157 Absatz 3.
+5
+
 § 159 Entschädigung Anwalt erster Stunde
 1
 Die Tätigkeiten des Anwalts der ersten Stunde werden durch den Kanton
@@ -3141,13 +3116,7 @@ welcher für eine sorgfältige und pflichtgemässe Vertretung erforderlich ist.
 Er gibt den Parteien vor dem Entscheid Gelegenheit zur Einreichung einer
 Honorarnote. Wird keine detaillierte Honorarnote eingereicht, schätzt er
 den Aufwand nach pflichtgemässem Ermessen.
-1)
-
-42
-
-SR 312.0.
-
-615.11
+2
 Der Stundenansatz für die Bestimmung der Kosten der berufsmässigen
 Vertretung beträgt 230-330 Franken zuzüglich Mehrwertsteuer, soweit sie
 durch Anwälte wahrgenommen wird. § 3 ist analog anwendbar.
@@ -3158,7 +3127,6 @@ Der Stundenansatz für die Bestimmung der Entschädigung der unentgeltlichen Rec
 Die Stundenansätze beruhen auf dem Teuerungsstand vom 30. September 2006. Sie werden jeweils der Teuerung angepasst, wenn diese im Vergleich zur aktuellen Festsetzung 5 Prozent beträgt. Die Gerichtsverwaltungskommission legt die neuen Stundenansätze durch Weisung fest.
 5
 Die Vergütung für Fotokopien beträgt 50 Rappen pro Stück. Für die Reiseauslagen gilt § 157 Absatz 3.
-2
 
 3.9. Parteientschädigungen und Entschädigungen der
 unentgeltlichen Rechtsbeistände in
@@ -3167,6 +3135,13 @@ Verwaltungsgerichtsverfahren
 1
 Im Verwaltungsgerichtsverfahren ist § 160 sinngemäss anwendbar.
 
+1)
+
+42
+
+SR 312.0.
+
+615.11
 3.10. Aufsichtsbehörde für Schuldbetreibung und
 Konkurs
 § 162 Böswillige oder mutwillige Beschwerdeführung
@@ -3780,12 +3755,20 @@ Inkrafttreten
 07.11.2023
 07.11.2023
 07.11.2023
+20.03.2024
+25.06.2024
+25.06.2024
+25.06.2024
 
 01.07.2024
 01.07.2024
 01.07.2024
 01.07.2024
 01.07.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 46
 
@@ -3864,6 +3847,13 @@ geändert
 § 138 Abs. 1, c) eingefügt
 § 138 Abs. 2
 eingefügt
+§ 37
+aufgehoben
+§ 13 Abs. 1
+geändert
+§ 94 Abs. 1, d) geändert
+§ 152bis Abs. 1, geändert
+a), 2.
 
 GS 2021, 39
 GS 2022, 36
@@ -3887,30 +3877,38 @@ GS 2023, 50
 GS 2023, 50
 GS 2023, 50
 GS 2023, 50
+GS 2024, 9
+GS 2024, 20
+GS 2024, 20
+GS 2024, 20
 
 615.11
 * Änderungstabelle - Nach Artikel
 Element
 Ingress
 § 9 Abs. 1bis
+§ 13 Abs. 1
 § 15 Abs. 2
 § 29
 
 Beschluss
 07.05.2019
 07.05.2019
+25.06.2024
 07.11.2023
 07.05.2019
 
 Inkrafttreten
 01.10.2019
 01.10.2019
+01.01.2025
 01.07.2024
 01.10.2019
 
 GS Fundstelle
 GS 2019, 15
 GS 2019, 15
+GS 2024, 20
 GS 2023, 50
 GS 2019, 15
 
@@ -3921,6 +3919,7 @@ GS 2019, 15
 Änderung
 geändert
 eingefügt
+geändert
 aufgehoben
 Sachüberschrift
 geändert
@@ -3947,6 +3946,7 @@ eingefügt
 § 31 Abs. 1, a),
 2.
 § 32bis
+§ 37
 § 37 Abs. 1, c)
 § 37 Abs. 1, d)
 § 39
@@ -3964,18 +3964,21 @@ eingefügt
 GS 2020, 50
 
 07.05.2019
+20.03.2024
 10.05.2017
 10.05.2017
 17.05.2017
 19.12.2018
 
 01.10.2019
+01.01.2025
 01.01.2018
 01.01.2018
 01.10.2017
 01.09.2019
 
 GS 2019, 15
+GS 2024, 9
 GS 2017, 23
 GS 2017, 23
 GS 2017, 27
@@ -4024,7 +4027,6 @@ abis)
 ater)
 § 41 Abs. 3
 § 42
-§ 44
 
 19.12.2018
 19.12.2018
@@ -4057,6 +4059,7 @@ ater)
 01.09.2019
 
 eingefügt
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -4095,27 +4098,15 @@ GS 2018, 35
 
 19.12.2018
 17.05.2017
-19.12.2018
 
 01.09.2019
 01.10.2017
-01.09.2019
-
-GS 2018, 35
-GS 2017, 27
-GS 2018, 35
-
-§ 44 Abs. 1
-
-19.12.2018
-
-01.09.2019
 
 eingefügt
 aufgehoben
-Sachüberschrift
-geändert
-geändert
+
+GS 2018, 35
+GS 2017, 27
 
 GS 2019, 15
 GS 2019, 15
@@ -4143,14 +4134,21 @@ GS 2018, 35
 GS 2018, 35
 GS 2018, 35
 GS 2018, 35
-GS 2018, 35
-
 GS 2018, 35
 
 47
 
 615.11
 Element
+§ 44
+
+Beschluss
+19.12.2018
+
+Inkrafttreten
+01.09.2019
+
+§ 44 Abs. 1
 § 52 Abs. 1, a)
 § 52 Abs. 1, c)
 § 52 Abs. 1, d)
@@ -4160,7 +4158,7 @@ Element
 § 62 Abs. 1, a)
 § 64
 
-Beschluss
+19.12.2018
 07.05.2019
 07.05.2019
 07.05.2019
@@ -4170,7 +4168,7 @@ Beschluss
 07.05.2019
 06.05.2020
 
-Inkrafttreten
+01.09.2019
 01.10.2019
 01.10.2019
 01.10.2019
@@ -4228,6 +4226,7 @@ Inkrafttreten
 1.
 § 94 Abs. 1, c),
 2.
+§ 94 Abs. 1, d)
 § 94 Abs. 1, e)
 Titel 2.2.16.bis
 § 99bis
@@ -4242,10 +4241,6 @@ Titel 2.2.16.bis
 § 123 Abs. 1, c)
 § 123 Abs. 1, d)
 § 123 Abs. 1, d)
-§ 123 Abs. 1,
-d), 1.
-§ 123 Abs. 1,
-d), 2.
 
 07.05.2019
 07.11.2023
@@ -4258,14 +4253,7 @@ d), 2.
 48
 
 GS Fundstelle
-GS 2019, 15
-GS 2019, 15
-GS 2019, 15
-GS 2019, 15
-GS 2019, 15
-GS 2023, 49
-GS 2019, 15
-GS 2020, 22
+GS 2018, 35
 
 01.10.2019
 01.04.2024
@@ -4276,6 +4264,9 @@ GS 2020, 22
 01.08.2021
 
 Änderung
+Sachüberschrift
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -4332,6 +4323,7 @@ eingefügt
 
 GS 2020, 50
 
+25.06.2024
 05.11.2019
 20.12.2017
 20.12.2017
@@ -4346,8 +4338,8 @@ GS 2020, 50
 07.09.2022
 09.11.2016
 07.09.2022
-09.11.2016
 
+01.01.2025
 01.03.2020
 01.01.2018
 01.01.2018
@@ -4362,9 +4354,9 @@ GS 2020, 50
 01.01.2024
 01.01.2018
 01.01.2024
-01.01.2018
 
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -4378,8 +4370,8 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 
+GS 2024, 20
 GS 2019, 46
 GS 2017, 63
 GS 2017, 63
@@ -4394,16 +4386,16 @@ GS 2016, 39
 GS 2022, 36
 GS 2016, 39
 GS 2022, 36
-GS 2016, 39
 
-09.11.2016
-
-01.01.2018
-
-aufgehoben
-
-GS 2016, 39
-
+GS 2018, 35
+GS 2019, 15
+GS 2019, 15
+GS 2019, 15
+GS 2019, 15
+GS 2019, 15
+GS 2023, 49
+GS 2019, 15
+GS 2020, 22
 GS 2020, 22
 GS 2020, 22
 GS 2023, 49
@@ -4422,6 +4414,10 @@ GS 2020, 50
 
 615.11
 Element
+§ 123 Abs. 1,
+d), 1.
+§ 123 Abs. 1,
+d), 2.
 § 123 Abs. 1,
 d), 3.
 § 123 Abs. 1, e)
@@ -4454,6 +4450,22 @@ Inkrafttreten
 aufgehoben
 
 GS Fundstelle
+GS 2016, 39
+
+09.11.2016
+
+01.01.2018
+
+aufgehoben
+
+GS 2016, 39
+
+09.11.2016
+
+01.01.2018
+
+aufgehoben
+
 GS 2016, 39
 
 09.11.2016
@@ -4535,6 +4547,8 @@ Titel 3.1bis.
 Titel 3.4.
 § 152
 § 152bis
+§ 152bis Abs. 1,
+a), 2.
 § 159 Abs. 1
 
 07.11.2023
@@ -4548,7 +4562,7 @@ Titel 3.4.
 05.07.2017
 05.11.2019
 05.11.2019
-05.07.2017
+25.06.2024
 
 01.07.2024
 01.07.2024
@@ -4561,7 +4575,7 @@ Titel 3.4.
 01.01.2018
 01.03.2020
 01.03.2020
-01.01.2018
+01.01.2025
 
 eingefügt
 geändert
@@ -4588,6 +4602,14 @@ aufgehoben
 eingefügt
 geändert
 
+05.07.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 37
+
 GS 2023, 50
 GS 2023, 50
 GS 2023, 50
@@ -4599,6 +4621,6 @@ GS 2017, 37
 GS 2017, 37
 GS 2019, 46
 GS 2019, 46
-GS 2017, 37
+GS 2024, 20
 
 49
