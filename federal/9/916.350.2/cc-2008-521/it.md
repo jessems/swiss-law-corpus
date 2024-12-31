@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/521"
 title: "Ordinanza del 25 giugno 2008 concernente i supplementi e la registrazione dei dati nel settore lattiero (Ordinanza sul sostegno del prezzo del latte, OSL)"
 short: "OSL"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2008-521-20240101-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2008-521-20250101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente i supplementi e la registrazione dei dati<br>nel settor
 
 (Ordinanza sul sostegno del prezzo del latte, OSL)
 
-del 25 giugno 2008 (Stato 1° gennaio 2024)
+del 25 giugno 2008 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -96,9 +96,7 @@ Per il latte che viene trasformato in formaggio proveniente da vacche, pecore e 
 
 <sup>2</sup> Le domande delle aziende d’estivazione devono essere presentate al servizio d’amministrazione almeno una volta all’anno.
 
-<sup>3</sup> Le domande di versamento del supplemento di cui all’articolo 2*a* devono essere inoltrate dal produttore. Esse devono essere presentate al servizio d’amministrazione secondo l’articolo 12.[^19]
-
-<sup>4</sup> I produttori possono autorizzare i valorizzatori a inoltrare la domanda di cui all’articolo 3 capoverso 3.[^20]
+<sup>3</sup> e <sup>4</sup> ...[^19]
 
 <sup>5</sup>
 
@@ -106,25 +104,25 @@ Devono comunicare al servizio d’amministrazione:
 
 - a. il rilascio di un’autorizzazione;
 - b. il numero d’identificazione delle persone incaricate contenuto nella banca dati sul latte;
-- c. la revoca di un’autorizzazione.[^21]
+- c. la revoca di un’autorizzazione.[^20]
 
-###### Art. 4[^22] Periodo dei supplementi
+###### Art. 4[^21] Periodo dei supplementi
 
 I supplementi sono versati per il periodo dal 1° novembre dell’anno precedente al 31 ottobre dell’anno in corso.
 
-###### Art. 4a[^23] Domande presentate tardivamente
+###### Art. 4a[^22] Domande presentate tardivamente
 
 <sup>1</sup> Non è versato alcun supplemento per domande presentate dopo il 15 dicembre dell’anno in corso.
 
-<sup>2</sup> ... [^24]
+<sup>2</sup> ... [^23]
 
-###### Art. 5[^25] Versamento dei supplementi
+###### Art. 5[^24] Versamento dei supplementi
 
 <sup>1</sup> L’UFAG decide sulle domande.
 
 <sup>2</sup> L’UFAG versa i supplementi.
 
-###### Art. 6[^26] Obbligo di pagamento e di tenere la contabilità
+###### Art. 6[^25] Obbligo di pagamento e di tenere la contabilità
 
 Il valorizzatore è tenuto in virtù degli articoli 1*c* e 2:
 
@@ -133,13 +131,13 @@ Il valorizzatore è tenuto in virtù degli articoli 1*c* e 2:
 
 # Sezione 3: Registrazione, notifica e conservazione dei dati concernenti il latte
 
-###### Art. 7[^27]
+###### Art. 7[^26]
 
 ###### Art. 8 Registrazione e notifica dei dati relativi alla produzione
 
-<sup>1</sup> Il valorizzatore deve registrare giornalmente le quantità di latte vaccino, di pecora e di capra fornitegli dai produttori, facendo la distinzione tra quanto è fornito dall’azienda e quanto è fornito dall’azienda d’estivazione.[^28]
+<sup>1</sup> Il valorizzatore deve registrare giornalmente le quantità di latte vaccino, di pecora e di capra fornitegli dai produttori, facendo la distinzione tra quanto è fornito dall’azienda e quanto è fornito dall’azienda d’estivazione.[^27]
 
-<sup>2</sup> Deve notificare al servizio d’amministrazione entro il 10° giorno del mese successivo la quantità mensile fornita da ogni produttore, separatamente per ogni azienda e azienda d’estivazione. La notifica deve essere conforme alle prescrizioni del servizio d’amministrazione.[^29]
+<sup>2</sup> Deve notificare al servizio d’amministrazione entro il 10° giorno del mese successivo la quantità mensile fornita da ogni produttore, separatamente per ogni azienda e azienda d’estivazione. La notifica deve essere conforme alle prescrizioni del servizio d’amministrazione.[^28]
 
 <sup>3</sup> I dati relativi alla produzione forniti dalle aziende d’estivazione devono essere notificati al servizio d’amministrazione al termine del periodo di estivazione, ma al più tardi il 15 dicembre.
 
@@ -147,7 +145,7 @@ Il valorizzatore è tenuto in virtù degli articoli 1*c* e 2:
 
 <sup>1</sup>
 
-Il valorizzatore deve svolgere quotidianamente un controllo di valorizzazione e presentarlo, su richiesta, agli organi di ispezione dell’UFAG. Da tale controllo devono risultare chiaramente le quantità di materie prime del latte vaccino, di pecora e di capra:[^30]
+Il valorizzatore deve svolgere quotidianamente un controllo di valorizzazione e presentarlo, su richiesta, agli organi di ispezione dell’UFAG. Da tale controllo devono risultare chiaramente le quantità di materie prime del latte vaccino, di pecora e di capra:[^29]
 
 - a. acquistate;
 - b. vendute senza essere state trasformate;
@@ -161,32 +159,27 @@ Per la quantità di materie prime trasformate nell’azienda occorre indicare:
 - b. il genere di prodotti fabbricati;
 - c. la quantità di prodotti fabbricati.
 
-<sup>3</sup>
+<sup>3</sup> Il valorizzatore deve notificare al servizio d’amministrazione mensilmente, entro il 10° giorno del mese successivo, in quale modo ha valorizzato le materie prime. Le notifiche devono essere conformi alle prescrizioni del servizio d’amministrazione.[^30]
 
-Il valorizzatore deve notificare al servizio d’amministrazione:
-
-- a. mensilmente entro il 10° giorno del mese successivo: in quale modo ha valorizzato le materie prime, separatamente per ogni azienda e azienda d’estivazione;
-- b. ... .[^31]
-
-<sup>3bis</sup> Le notifiche di cui al capoverso 3 devono essere conformi alle prescrizioni del servizio d’amministrazione.[^32]
+<sup>3bis</sup> ...[^31]
 
 <sup>4</sup> I dati relativi alla valorizzazione forniti dalle aziende d’estivazione devono essere notificati al servizio d’amministrazione al termine del periodo di estivazione, ma al più tardi il 15 dicembre.
 
 ###### Art. 10 Registrazione e notifica della commercializzazione diretta
 
-<sup>1</sup> Il commerciante diretto deve registrare giornalmente in chilogrammi la quantità di latte vaccino, di pecora e di capra che impiega per la commercializzazione diretta e notificare al servizio d’amministrazione entro il 10° giorno del mese successivo la quantità mensile e la relativa valorizzazione.[^33]
+<sup>1</sup> Il commerciante diretto deve registrare giornalmente in chilogrammi la quantità di latte vaccino, di pecora e di capra che impiega per la commercializzazione diretta e notificare al servizio d’amministrazione entro il 10° giorno del mese successivo la quantità mensile e la relativa valorizzazione.[^32]
 
-<sup>2</sup> Può notificare la quantità di latte e la relativa valorizzazione semestralmente, entro il 10 maggio ed entro il 10 novembre, se ha commercializzato meno di 600 kg di latte al mese.[^34]
+<sup>2</sup> Può notificare la quantità di latte e la relativa valorizzazione annualmente, entro il 10 novembre, se ha commercializzato meno di 2000 kg di latte al mese.[^33]
 
-<sup>3</sup> Le aziende di estivazione che praticano la commercializzazione diretta devono notificare i dati relativi alla valorizzazione menzionati all’articolo 9 e il latte venduto direttamente come latte intero.[^35]
+<sup>3</sup> Le aziende di estivazione che praticano la commercializzazione diretta devono notificare i dati relativi alla valorizzazione menzionati all’articolo 9 e il latte venduto direttamente come latte intero.[^34]
 
-###### Art. 11[^36] Conservazione dei dati
+###### Art. 11[^35] Conservazione dei dati
 
 I valorizzatori, i venditori diretti e i produttori devono conservare per almeno cinque anni le registrazioni, i rapporti e i giustificativi inerenti alla quantità di latte vaccino, di pecora e di capra trasformato in formaggio e alla quantità di latte commerciale vaccino che sono necessari all’ispezione.
 
 # Sezione 4: Servizio d’amministrazione
 
-###### Art. 12 Compiti del servizio d’amministrazione[^37]
+###### Art. 12 Compiti del servizio d’amministrazione[^36]
 
 <sup>1</sup> L’UFAG designa un servizio esterno (servizio d’amministrazione) incaricato della gestione dei supplementi e della notifica dei dati concernenti il latte. Il servizio d’amministrazione è indipendente dal profilo giuridico, organizzativo e finanziario nei confronti delle singole organizzazioni e imprese dell’industria lattiera.
 
@@ -199,8 +192,8 @@ Il servizio d’amministrazione ha, in particolare, i compiti seguenti:
 - c. allestimento, per ogni periodo di domanda e all’attenzione di ciascun richiedente, di un conteggio dettagliato concernente i supplementi da versare;
 - d. gestione di una banca dati concernente i supplementi;
 - e. rilevazione di ulteriori dati concernenti la produzione e la valorizzazione;
-- f.[^38] messa a disposizione dell’UFAG dei dati concernenti la produzione e la valorizzazione;
-- g.[^39] adozione delle misure amministrative di cui all’articolo 169 capoverso 1 lettera a oppure h LAgr nei casi in cui le persone sottoposte all’obbligo di notifica secondo gli articoli 8-10 non notificano i dati nonostante diffida.
+- f.[^37] messa a disposizione dell’UFAG dei dati concernenti la produzione e la valorizzazione;
+- g.[^38] adozione delle misure amministrative di cui all’articolo 169 capoverso 1 lettera a oppure h LAgr nei casi in cui le persone sottoposte all’obbligo di notifica secondo gli articoli 8-10 non notificano i dati nonostante diffida.
 
 <sup>3</sup> Il servizio d’amministrazione sottostà alla sorveglianza dell’UFAG.
 
@@ -208,7 +201,7 @@ Il servizio d’amministrazione ha, in particolare, i compiti seguenti:
 
 <sup>1</sup> L’UFAG stabilisce i compiti del servizio d’amministrazione in un accordo di prestazione. L’entità, la procedura, le condizioni e la retribuzione delle prestazioni richieste devono essere disciplinate in tale accordo.
 
-<sup>2</sup> L’accordo di prestazione è assegnato ai sensi della legge federale del 16 dicembre 1994<sup>[^40]</sup> sugli acquisti pubblici.
+<sup>2</sup> L’accordo di prestazione è assegnato ai sensi della legge federale del 16 dicembre 1994<sup>[^39]</sup> sugli acquisti pubblici.
 
 # Sezione 5: Disposizioni finali
 
@@ -216,16 +209,16 @@ Il servizio d’amministrazione ha, in particolare, i compiti seguenti:
 
 <sup>1</sup> L’UFAG esegue la presente ordinanza sempre che il servizio d’amministrazione non se sia stato incaricato.
 
-<sup>2</sup> L’UFAG esegue ispezioni a campione, apre un’inchiesta se vi è sospetto di infrazione e adotta le misure amministrative del caso.[^41]
+<sup>2</sup> L’UFAG esegue ispezioni a campione, apre un’inchiesta se vi è sospetto di infrazione e adotta le misure amministrative del caso.[^40]
 
-<sup>3</sup> ...[^42]
+<sup>3</sup> ...[^41]
 
 ###### Art. 15 Diritto previgente: abrogazione
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. ordinanza del 7 dicembre 1998<sup>[^43]</sup> concernente i supplementi e gli aiuti nel settore lattiero;
-- 2. ordinanza del DFE del 7 dicembre 1998[^44] concernente l’importo degli aiuti per i latticini e le prescrizioni relative all’importazione di latte intero in polvere.
+- 1. ordinanza del 7 dicembre 1998<sup>[^42]</sup> concernente i supplementi e gli aiuti nel settore lattiero;
+- 2. ordinanza del DFE del 7 dicembre 1998[^43] concernente l’importo degli aiuti per i latticini e le prescrizioni relative all’importazione di latte intero in polvere.
 
 ###### Art. 16 Entrata in vigore
 
@@ -259,46 +252,45 @@ Allegato
 | >39 | 1.000 |
 
 [^1]: RS 910.1
-[^2]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
-[^3]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
-[^4]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
-[^5]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
-[^6]: Abrogato dal n. I dell’O del 1° nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 705).
-[^7]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 705).
+[^2]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
+[^3]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
+[^4]: Introdotto dalla cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
+[^5]: Introdotto dalla cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
+[^6]: Abrogato dalla cifra I dell’O del 1° nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 705).
+[^7]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 705).
 [^8]: RS 817.02
-[^9]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 705).
+[^9]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 705).
 [^10]: RS 817.02
-[^11]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
-[^12]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3993).
-[^13]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
+[^11]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
+[^12]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3993).
+[^13]: Introdotto dalla cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
 [^14]: RS 817.02
 [^15]: RS 916.020
 [^16]: RS 916.351.0
-[^17]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 705).
-[^18]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
-[^19]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
-[^20]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
-[^21]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
-[^22]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3993).
-[^23]: Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3993).
-[^24]: Abrogato dal n. I dell’O del 21 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3955).
-[^25]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3993).
-[^26]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
-[^27]: Abrogato dal n. I dell’O del 29 ott. 2014, con effetto dal 1° gen. 2015 (RU 2014 4049).
-[^28]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 705).
-[^29]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 705).
-[^30]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 705).
-[^31]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024, la lett. b dal 1° gen. 2025 (RU 2023 705).
-[^32]: Introdotto dal n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 705).
-[^33]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 705).
-[^34]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
-[^35]: Introdotto dal n. I dell’O del 6 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2603).
-[^36]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 705).
-[^37]: Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3993).
-[^38]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 4049).
-[^39]: Introdotta dal n. I dell’O del 6 mag. 2009 (RU 2009 2603). Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 4049).
-[^40]: RS 172.056.1
-[^41]: Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2603).
-[^42]: Introdotto dal n. I dell’O del 25 mag. 2011 (RU 2011 2411). Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3993).
-[^43]: [RU 1999 1226, 2000 406, 2001 842, 2002 213 3050, 2003 5491, 2005 2545, 2006 893, 2007 1469 all. 4 n. 57]
-[^44]: [RU 1999 1220, 2002 1100, 2003 5495, 2004 4979, 2007 6433]
+[^17]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 705).
+[^18]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
+[^19]: Introdotti dalla cifra I dell’O del 21 set. 2018 (RU 2018 3955). Abrogati dalla cifra I dell’O del 6 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 683).
+[^20]: Introdotto dalla cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
+[^21]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3993).
+[^22]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3993).
+[^23]: Abrogato dalla cifra I dell’O del 21 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3955).
+[^24]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3993).
+[^25]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
+[^26]: Abrogato dalla cifra I dell’O del 29 ott. 2014, con effetto dal 1° gen. 2015 (RU 2014 4049).
+[^27]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 705).
+[^28]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 705).
+[^29]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 705).
+[^30]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 683).
+[^31]: Introdotto dalla cifra I dell’O del 1° nov. 2023 (RU 2023 705). Abrogati dalla cifra I dell’O del 6 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 683).
+[^32]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 705).
+[^33]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 683).
+[^34]: Introdotto dalla cifra I dell’O del 6 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2603).
+[^35]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 705).
+[^36]: Introdotta dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3993).
+[^37]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 4049).
+[^38]: Introdotta dalla cifra I dell’O del 6 mag. 2009 (RU 2009 2603). Nuovo testo giusta la cifra I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 4049).
+[^39]: [RU 1996 508; 1997 2465 all. n. 3; 2006 2197 all. n. 11; 2007 5635 art. 25 n. 1; 2011 5659 all. n. 1, 6515 art. 26 n. 1; 2012 3655 cifra I n. 2; 2015 773; 2017 7563 all. cifra II n. 1; 2019 4101 art. 1. RU 2020 641 all. 7 cifra I. Vedi ora la LF del 21 giu. 2019 sugli appalti pubblici (RS 172.056.1).
+[^40]: Nuovo testo giusta la cifra I dell’O del 6 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2603).
+[^41]: Introdotto dalla cifra I dell’O del 25 mag. 2011 (RU 2011 2411). Abrogato dalla cifra I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3993).
+[^42]: [RU 1999 1226; 2000 406; 2001 842; 2002 213, 3050; 2003 5491; 2005 2545; 2006 893; 2007 1469 all. 4 n. 57]
+[^43]: [RU 1999 1220; 2002 1100; 2003 5495; 2004 4979; 2007 6433]
