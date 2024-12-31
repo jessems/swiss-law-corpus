@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "813.501"
 title: "Verordnung zum Altersbetreuungs- und Pflegegesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/813.501/versions/1789/show_as_json"
+version: "2025-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/813.501/versions/1937/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14256"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Altersbetreuungs- und Pflegegesetz
 
 (AbPV)
 
-Vom 10.02.2009 (Stand 01.01.2024)
+Vom 10.02.2009 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -319,24 +319,26 @@ verordnet:
 
 ###### § 29a \* Stationäre Heimpflege
 
-<sup>1</sup> Pflegeleistungen in Heimen sind mit dem Pflegebedarfserhebungssystem BESA zu erfassen (LK Version 2020). Mit Zustimmung des Gesundheitsamtes können in begründeten Ausnahmefällen auch andere branchenübliche Systeme genutzt werden. \*
+<sup>1</sup> Pflegeleistungen in Heimen sind mit dem Pflegebedarfserhebungssystem BESA (LK Version 2020) oder mit interRAI (CH-Index 2016 LTCF) zu erfassen. Mit Zustimmung des Gesundheitsamtes können in begründeten Ausnahmefällen auch andere branchenübliche Systeme genutzt werden. \*
 
-<sup>2</sup> Für Heime mit kommunalen Leistungsaufträgen werden die Finanzierungs-Richtwerte im Sinne von Art. 10b Abs. 4 des Gesetzes wie folgt festgesetzt (Beträge pro Pflegetag): \*
+<sup>2</sup> Für Heime mit kommunalen Leistungsaufträgen werden die Finanzierungsrichtwerte im Sinne von Art. 10b Abs. 4 des Gesetzes wie folgt festgesetzt (Beträge in Fr. pro Pflegetag; Basis Fr. 84.00 Vollkosten je Pflegestunde): \*
 
 | Pflegestufe | Pflegebedarf Minuten | Abrechenbare Pflegekosten (Vollkosten pro Stunde) | Beiträge Versicherer | Patientenbeteiligung | Beitrag Gemeinden |
 |---|---|---|---|---|---|
-| 1 | 1–20 | Fr. 13.70 | Fr. 9.60 | Fr. 4.10 | Fr. 0.00 |
-| 2 | 21–40 | Fr. 41.00 | Fr. 19.20 | Fr. 21.80 | Fr. 0.00 |
-| 3 | 41–60 | Fr. 68.30 | Fr. 28.80 | Fr. 23.00 | Fr. 16.50 |
-| 4 | 61–80 | Fr. 95.70 | Fr. 38.40 | Fr. 23.00 | Fr. 34.30 |
-| 5 | 81–100 | Fr. 123.00 | Fr. 48.00 | Fr. 23.00 | Fr. 52.00 |
-| 6 | 101–120 | Fr. 150.30 | Fr. 57.60 | Fr. 23.00 | Fr. 69.70 |
-| 7 | 121–140 | Fr. 177.70 | Fr. 67.20 | Fr. 23.00 | Fr. 87.50 |
-| 8 | 141–160 | Fr. 205.00 | Fr. 76.80 | Fr. 23.00 | Fr. 105.20 |
-| 9 | 161–180 | Fr. 232.30 | Fr. 86.40 | Fr. 23.00 | Fr. 122.90 |
-| 10 | 181–200 | Fr. 259.70 | Fr. 96.00 | Fr. 23.00 | Fr. 140.70 |
-| 11 | 201–220 | Fr. 287.00 | Fr. 105.60 | Fr. 23.00 | Fr. 158.40 |
-| 12 | über 220 | Fr. 314.30 | Fr. 115.20 | Fr. 23.00 | Fr. 176.10 |
+| 1 | 1–20 | Fr. 14.70 \* | Fr. 9.60 | Fr. 5.10 \* | Fr. 0.00 |
+| 2 | 21–40 | Fr. 42.70 \* | Fr. 19.20 | Fr. 23.00 \* | Fr. 0.50 \* |
+| 3 | 41–60 | Fr. 70.70 \* | Fr. 28.80 | Fr. 23.00 | Fr. 18.90 \* |
+| 4 | 61–80 | Fr. 98.70 \* | Fr. 38.40 | Fr. 23.00 | Fr. 37.30 \* |
+| 5 | 81–100 | Fr. 126.70 \* | Fr. 48.00 | Fr. 23.00 | Fr. 55.70 \* |
+| 6 | 101–120 | Fr. 154.70 \* | Fr. 57.60 | Fr. 23.00 | Fr. 74.10 \* |
+| 7 | 121–140 | Fr. 182.70 \* | Fr. 67.20 | Fr. 23.00 | Fr. 92.50 \* |
+| 8 | 141–160 | Fr. 210.70 \* | Fr. 76.80 | Fr. 23.00 | Fr. 110.90 \* |
+| 9 | 161–180 | Fr. 238.70 \* | Fr. 86.40 | Fr. 23.00 | Fr. 129.30 \* |
+| 10 | 181–200 | Fr. 266.70 \* | Fr. 96.00 | Fr. 23.00 | Fr. 147.70 \* |
+| 11 | 201–220 | Fr. 294.70 \* | Fr. 105.60 | Fr. 23.00 | Fr. 166.10 \* |
+| 12 | über 220 | Fr. 322.70 \* | Fr. 115.20 | Fr. 23.00 | Fr. 184.50 \* |
+
+<sup>2<sup>bis</sup></sup> Die Sätze in Abs. 2 gelten auch für das Wohnheim Sonnmatt AG. Für das Wohnheim Frohberg GmbH gelten abweichend von Abs. 2 Sätze auf Basis von Fr. 62.00 Vollkosten je Pflegestunde. \*
 
 <sup>3</sup> Bei Heimen, deren Pflegekosten mit den Ansätzen gemäss Abs. 2 nicht finanziert werden können, ist die Finanzierungslücke mit Zusatzbeiträgen der auftraggebenden Gemeinden zu schliessen. Die Vertrags- bzw. Trägergemeinden regeln die Einzelheiten.
 
@@ -349,6 +351,14 @@ verordnet:
 <sup>1</sup> Die Gemeindebeiträge zur Restfinanzierung ambulanter Pflegeleistungen gemäss Art. 7 Abs. 2 KLV durch zugelassene Anbieter ohne öffentlichen Leistungsauftrag werden auf deren begründeten Antrag hin durch separaten Beschluss des Regierungsrates festgelegt.
 
 <sup>2</sup> Die Abrechnungen der Leistungserbringer sind den von den Wohngemeinden der Klientinnen bzw. Klienten bezeichneten Stellen einzureichen. Neben den Forderungen an die Gemeinden sind die gegenüber den Versicherern und den Klientinnen bzw. Klienten gemäss KVG verrechneten Beiträge differenziert auszuweisen.
+
+<sup>3</sup> Für die Restfinanzierung ambulanter Pflegeleistungen, die durch Anbieter ohne Leistungsauftrag der Gemeinden erbracht werden, gilt - soweit kein Spezialtarif festgelegt wurde - der Satz von Fr. 24.00 pro Pflegestunde (Fr. 2.00 je 5-Minuten-Einheit). \*
+
+<sup>4</sup> Für die Restfinanzierung ambulanter Pflegeleistungen gemäss Art. 7 Abs. 2 lit. c KLV (Massnahmen der Grundpflege), die durch pflegende Angehörige bzw. pflegende Bezugspersonen erbracht werden, gelten Pflegerestkosten in der Höhe von Fr. 18.00 pro Pflegestunde (Fr. 1.50 je 5-Minuten-Einheit). \*
+
+<sup>5</sup> Für die Restfinanzierung der Spitalexternen Onkologiepflege (SEOP) der Krebsliga Schaffhausen und der psychiatrischen Spitex ALPHA-Pflege gelten Pflegerestkosten in der Höhe von Fr. 54.00 pro Pflegestunde (Fr. 4.50 je 5-Minuten-Einheit). \*
+
+<sup>6</sup> Für die Stiftung Joël Kinderspitex und Stiftung Kifa Schweiz werden Vollkosten in der Höhe von Fr. 128.00 pro Pflegestunde anerkannt. Weitere Kinderspitex-Organisationen können diese Kosten per Kooperationsvertrag i.S.v. § 19 Abs. 1 dieser Verordnung über die Spitex-Organisationen mit Leistungsvertrag der Gemeinden vereinbaren und abwickeln. Zur Berechnung der Pflegerestkosten sind von den Pflegevollkosten die Beiträge der Krankenversicherer und Klientinnen und Klienten abzuziehen. \*
 
 ###### § 29c \* Patientenbeiträge an die Pflegekosten
 
@@ -424,13 +434,7 @@ verordnet:
 
 <sup>3</sup> Der Kanton bzw. die Gemeinden finanzieren die Restkosten im Rahmen ihrer Zuständigkeiten.
 
-###### § 38a \* Pflege zu Hause durch Anbieter ohne Leistungsauftrag
-
-<sup>1</sup> Für die Restfinanzierung der Spitalexternen Onkologiepflege (SEOP) der Krebsliga Schaffhausen und der psychiatrischen Spitex ALPHA-Pflege gelten Pflegerestkosten in der Höhe von Fr. 54.00 je KLV-Stunde (Fr. 4.50 je 5-Minuten-Einheit). \*
-
-<sup>2</sup> Für die Restfinanzierung ambulanter Pflegeleistungen, die durch Anbieter ohne Leistungsauftrag der Gemeinden erbracht werden (§ 29b dieser Verordnung), gilt der Satz von Fr. 19.20 je KLV-Stunde (Fr. 1.60 je 5-Minuten-Einheit). \*
-
-<sup>3</sup> Der Patientenselbstbehalt kann der Wohnsitzgemeinde in Rechnung gestellt werden (Fr. 15.35 pro Tag gemäss Art. 25a Abs. 5 KVG) bei Leistungsanbietern ohne Leistungsauftrag der Gemeinden, welche die Tarife in Art. 7a Abs. 1 KLV anwenden (d.h. gilt nicht bei Tarif IV/UV/MV) und aufgrund von Art. 10a Abs. 2 AbPV keine Patientenbeteiligung erhalten (Kinder <18 Jahre). Der Abrechnung ist eine Kopie der Rechnung an die Krankenversicherer beizulegen. \*
+###### § 38a \* …
 
 ###### § 39 \*
 
@@ -482,6 +486,39 @@ Abl. 2009, S. 217
 | 04.07.2023 | 01.07.2023 | § 38a Abs. 3 | eingefügt | Abl. 2023, S. 1196 |
 | 28.11.2023 | 01.01.2024 | § 29a Abs. 2 | geändert | Abl. 2023, S. 2066 |
 | 28.11.2023 | 01.01.2024 | § 38a Abs. 1 | geändert | Abl. 2023, S. 2066 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 1 | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2 | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "1" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "1" / "Patientenbeteiligung" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "2" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "2" / "Patientenbeteiligung" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "2" / "Beitrag Gemeinden" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "3" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "3" / "Beitrag Gemeinden" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "4" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "4" / "Beitrag Gemeinden" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "5" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "5" / "Beitrag Gemeinden" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "6" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "6" / "Beitrag Gemeinden" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "7" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "7" / "Beitrag Gemeinden" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "8" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "8" / "Beitrag Gemeinden" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "9" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "9" / "Beitrag Gemeinden" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "10" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "10" / "Beitrag Gemeinden" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "11" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "11" / "Beitrag Gemeinden" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "12" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "12" / "Beitrag Gemeinden" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2<sup>bis</sup> | eingefügt | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29b Abs. 3 | eingefügt | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29b Abs. 4 | eingefügt | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29b Abs. 5 | eingefügt | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29b Abs. 6 | eingefügt | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 38a | aufgehoben | 2024-13 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -499,9 +536,41 @@ Abl. 2009, S. 217
 | § 29 | 15.08.2017 | 01.01.2018 | totalrevidiert | Abl. 2017, S. 1419 |
 | § 29a | 15.11.2011 | 01.01.2012 | eingefügt | Abl. 2011, S. 1553 |
 | § 29a Abs. 1 | 15.12.2020 | 01.01.2021 | geändert | Abl. 2020, S. 2256 |
+| § 29a Abs. 1 | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
 | § 29a Abs. 2 | 24.11.2015 | 01.01.2016 | geändert | Abl. 2015, S. 1650 |
 | § 29a Abs. 2 | 28.11.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2066 |
+| § 29a Abs. 2 | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "1" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "1" / "Patientenbeteiligung" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "2" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "2" / "Patientenbeteiligung" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "2" / "Beitrag Gemeinden" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "3" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "3" / "Beitrag Gemeinden" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "4" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "4" / "Beitrag Gemeinden" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "5" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "5" / "Beitrag Gemeinden" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "6" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "6" / "Beitrag Gemeinden" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "7" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "7" / "Beitrag Gemeinden" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "8" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "8" / "Beitrag Gemeinden" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "9" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "9" / "Beitrag Gemeinden" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "10" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "10" / "Beitrag Gemeinden" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "11" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "11" / "Beitrag Gemeinden" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "12" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "12" / "Beitrag Gemeinden" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2<sup>bis</sup> | 17.12.2024 | 01.01.2025 | eingefügt | 2024-13 |
 | § 29b | 15.11.2011 | 01.01.2012 | eingefügt | Abl. 2011, S. 1553 |
+| § 29b Abs. 3 | 17.12.2024 | 01.01.2025 | eingefügt | 2024-13 |
+| § 29b Abs. 4 | 17.12.2024 | 01.01.2025 | eingefügt | 2024-13 |
+| § 29b Abs. 5 | 17.12.2024 | 01.01.2025 | eingefügt | 2024-13 |
+| § 29b Abs. 6 | 17.12.2024 | 01.01.2025 | eingefügt | 2024-13 |
 | § 29c | 15.11.2011 | 01.01.2012 | eingefügt | Abl. 2011, S. 1553 |
 | § 30 | 15.11.2011 | 01.01.2012 | totalrevidiert | Abl. 2011, S. 1553 |
 | § 32 | 15.12.2020 | 01.01.2021 | totalrevidiert | Abl. 2020, S. 2256 |
@@ -509,6 +578,7 @@ Abl. 2009, S. 217
 | § 38 | 15.11.2011 | 01.01.2012 | totalrevidiert | Abl. 2011, S. 1553 |
 | § 38a | 15.11.2011 | 01.01.2012 | eingefügt | Abl. 2011, S. 1553 |
 | § 38a | 03.12.2019 | 01.01.2020 | totalrevidiert | Abl. 2019, S. 2051 |
+| § 38a | 17.12.2024 | 01.01.2025 | aufgehoben | 2024-13 |
 | § 38a Abs. 1 | 28.11.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2066 |
 | § 38a Abs. 2 | 04.07.2023 | 01.07.2023 | geändert | Abl. 2023, S. 1196 |
 | § 38a Abs. 3 | 04.07.2023 | 01.07.2023 | eingefügt | Abl. 2023, S. 1196 |
