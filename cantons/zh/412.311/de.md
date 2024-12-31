@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.311"
 title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://zh.odat.ch/cc/412.311-124.html"
+version: "2025-01-01"
+source: "https://zh.odat.ch/cc/412.311-128.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -653,54 +653,52 @@ Auf Rückstufungen, die vor Inkrafttreten der Änderung eingeleitet wurden, blei
 
 |  | Stufe | Kategorie III<br>in Franken | Kategorie IV<br>in Franken | Kategorie V<br>in Franken |
 |---|---|---|---|---|
-| 2. Lohnmaximum | 27 | 157 113 | 168 049 | 179 919 |
-|  | 26 | 155 561 | 166 392 | 178 144 |
-|  | 25 | 154 010 | 164 735 | 176 367 |
-|  | 24 | 152 460 | 163 077 | 174 592 |
-| 1. Lohnmaximum | 23 | 150 909 | 161 420 | 172 818 |
-|  | 22 | 149 358 | 159 758 | 171 044 |
-|  | 21 | 147 811 | 158 101 | 169 268 |
-|  | 20 | 146 258 | 156 443 | 167 492 |
-|  | 19 | 144 706 | 154 783 | 165 716 |
-|  | 18 | 143 158 | 153 124 | 163 940 |
-|  | 17 | 141 605 | 151 466 | 162 165 |
-|  | 16 | 140 057 | 149 809 | 160 388 |
-|  | 15 | 138 503 | 148 150 | 158 613 |
-|  | 14 | 136 957 | 146 492 | 156 839 |
-|  | 13 | 135 405 | 144 835 | 155 063 |
-|  | 12 | 133 855 | 143 176 | 153 286 |
-|  | 11 | 132 305 | 141 517 | 151 510 |
-|  | 10 | 128 686 | 137 648 | 147 369 |
-|  | 9 | 125 068 | 133 777 | 143 223 |
-|  | 8 | 121 449 | 129 907 | 139 083 |
-|  | 7 | 118 689 | 126 039 | 134 941 |
-|  | 6 | 115 072 | 122 169 | 130 796 |
-|  | 5 | 111 453 | 119 156 | 126 654 |
-|  | 4 | 107 837 | 115 286 | 122 512 |
-|  | 3 | 104 219 | 111 419 | 119 223 |
-| Anlaufstufen | 2 | 101 458 | 107 547 | 115 082 |
-|  | 1 | 97 839 | 103 676 | 110 938 |
+| 2. Lohnmaximum | 27 | 158 841 | 169 898 | 181 898 |
+|  | 26 | 157 272 | 168 222 | 180 104 |
+|  | 25 | 155 704 | 166 547 | 178 307 |
+|  | 24 | 154 137 | 164 871 | 176 513 |
+| 1. Lohnmaximum | 23 | 152 569 | 163 196 | 174 719 |
+|  | 22 | 151 001 | 161 515 | 172 925 |
+|  | 21 | 149 437 | 159 840 | 171 130 |
+|  | 20 | 147 867 | 158 164 | 169 334 |
+|  | 19 | 146 298 | 156 486 | 167 539 |
+|  | 18 | 144 733 | 154 808 | 165 743 |
+|  | 17 | 143 163 | 153 132 | 163 949 |
+|  | 16 | 141 598 | 151 457 | 162 152 |
+|  | 15 | 140 027 | 149 780 | 160 358 |
+|  | 14 | 138 464 | 148 103 | 158 564 |
+|  | 13 | 136 894 | 146 428 | 156 769 |
+|  | 12 | 135 327 | 144 751 | 154 972 |
+|  | 11 | 133 760 | 143 074 | 153 177 |
+|  | 10 | 130 102 | 139 162 | 148 990 |
+|  | 9 | 126 444 | 135 249 | 144 798 |
+|  | 8 | 122 785 | 131 336 | 140 613 |
+|  | 7 | 119 995 | 127 425 | 136 425 |
+|  | 6 | 116 338 | 123 513 | 132 235 |
+|  | 5 | 112 679 | 120 467 | 128 047 |
+|  | 4 | 109 023 | 116 554 | 123 860 |
+|  | 3 | 105 365 | 112 645 | 120 534 |
+| Anlaufstufen | 2 | 102 574 | 108 730 | 116 348 |
+|  | 1 | 98 915 | 104 816 | 112 158 |
 
-## B.[^48]
-
-## C. Vikariate, Lektionenansatz[^49]
+## C. Vikariate, Lektionenansatz[^48]
 
 <sup>1</sup> Vikarinnen und Vikare mit Lehrdiplom erhalten bei einem Ferienanspruch ab Beginn des Schuljahres, in dem sie das 21. Altersjahr vollenden, folgenden Lohn:[^6][^47]
 
-| Anstellung | Lohn pro Unterrichtslektion in Franken |
-|---|---|
-| a. Lehrperson an Regelklassen auf der Kindergartenstufe | 98.80 |
-| b. Förderlehrperson auf der Kindergartenstufe ohne Lehrdiplom in Schulischer Heilpädagogik | 96.52 |
-| c. Förderlehrperson auf der Kindergartenstufe mit Lehrdiplom in Schulischer Heilpädagogik | 102.28 |
-| d. . . .<sup>[^24]</sup> |  |
-| e. Lehrperson und Fachlehrperson an Regelklassen der Primarstufe | 96.52 |
-| f. Lehrperson und Fachlehrperson an Aufnahmeklassen der Primarstufe | 96.52 |
-| g. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogik sowie Fachlehrperson an Einschulungs- und Kleinklassen der Primarstufe | 96.52 |
-| h. Förderlehrperson und Lehrperson an Ein- schulungs- und Kleinklassen der Primarstufe mit Lehrdiplom in Schulischer Heilpädagogik | 102.28 |
-| i. Lehrperson und Fachlehrperson an Regelklassen der Sekundarstufe | 102.28 |
-| j. Lehrperson und Fachlehrperson an Aufnahmeklassen der Sekundarstufe | 102.28 |
-| k. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogik sowie Fachlehrperson an Kleinklassen der Sekundarstufe | 102.28 |
-| l. Förderlehrperson und Lehrperson an Kleinklassen der Sekundarstufe mit Lehrdiplom in Schulischer Heilpädagogik | 109.44 |
+| Anstellung |  | Lohn pro Unterrichtslektion in Franken |
+|---|---|---|
+| a. Lehrperson an Regelklassen auf der Kindergartenstufe |  | 99.88 |
+| b. Förderlehrperson auf der Kindergartenstufe ohne Lehrdiplom in Schulischer Heilpädagogik |  | 97.58 |
+| c. Förderlehrperson auf der Kindergartenstufe mit Lehrdiplom in Schulischer Heilpädagogik |  | 103.40 |
+| d. . . .<sup>[^24]</sup> |  |  |
+| e. Lehrperson und Fachlehrperson an Regelklassen der Primarstufe |  | 97.58 |
+| f. Lehrperson und Fachlehrperson an Aufnahmeklassen der Primarstufe |  | 97.58 |
+| g. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogik sowie Fachlehrperson an Einschulungs- und Kleinklassen der Primarstufe |  | 97.58 |
+| h. Förderlehrperson und Lehrperson an Ein- schulungs- und Kleinklassen der Primarstufe mit Lehrdiplom in Schulischer Heilpädagogik |  | 103.40 |
+| i. Lehrperson und Fachlehrperson an Regelklassen der Sekundarstufe |  | 103.40 |
+| j. | Lehrperson und Fachlehrperson an Aufnahmeklassen der Sekundarstufe | 103.40 |
+| k. | Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogik sowie Fachlehrperson an Kleinklassen der Sekundarstufe | 103.40 |
+| l. | Förderlehrperson und Lehrperson an Kleinklassen der Sekundarstufe mit Lehrdiplom in Schulischer Heilpädagogik | 110.64 |
 
 <sup>2</sup> Vikarinnen und Vikare ohne Lehrdiplom für die Volksschule erhalten den Lektionenansatz gemäss Abs. 1[^26]
 
@@ -758,15 +756,15 @@ Auf Rückstufungen, die vor Inkrafttreten der Änderung eingeleitet wurden, blei
 [^44]: Vom Kantonsrat genehmigt am 25. September 2000.
 [^45]: Fassung gemäss RRB vom 30. Mai 2001 (OS 56, 585). In Kraft seit 16. August 2001.
 [^46]: Fassung gemäss RRB vom 26. Oktober 2016 (OS 71, 454; ABl 2016-11-04). In Kraft seit 1. Dezember 2016.
-[^47]: Fassung gemäss RRB vom 27. September 2023 (OS 79, 6; ABl 2023-10-02). In Kraft seit 1. Januar 2024.
-[^48]: Aufgehoben durch RRB vom 26. Juni 2013 (OS 69, 244; ABl 2013-07-05). In Kraft seit 1. August 2014.
-[^49]: Fassung gemäss RRB vom 2. November 2011 (OS 67, 11; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
-[^50]: LS 414.41.
-[^51]: Fassung gemäss RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft seit 1. Januar 2008.
-[^52]: Eingefügt durch RRB vom 11. Juli 2007 (OS 62, 313; ABl 2007, 1407). In Kraft seit 16. August 2008.
-[^53]: Eingefügt gemäss RRB vom 13. August 2008 (OS 63, 479; ABl 2008, 1417). In Kraft seit 16. August 2008.
-[^54]: Fassung gemäss RRB vom 20. August 2008 (OS 63, 485; ABl 2008, 1441). In Kraft seit 16. August 2009.
-[^55]: Fassung gemäss RRB vom 5. Mai 2010 (OS 65, 879; ABl 2010, 985). In Kraft seit 1. Januar 2011.
+[^47]: Fassung gemäss RRB vom 25. September 2024 (OS 80, 6; ABl 2024-10-04). In Kraft seit 1. Januar 2025.
+[^48]: Fassung gemäss RRB vom 2. November 2011 (OS 67, 11; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
+[^49]: LS 414.41.
+[^50]: Fassung gemäss RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft seit 1. Januar 2008.
+[^51]: Eingefügt durch RRB vom 11. Juli 2007 (OS 62, 313; ABl 2007, 1407). In Kraft seit 16. August 2008.
+[^52]: Eingefügt gemäss RRB vom 13. August 2008 (OS 63, 479; ABl 2008, 1417). In Kraft seit 16. August 2008.
+[^53]: Fassung gemäss RRB vom 20. August 2008 (OS 63, 485; ABl 2008, 1441). In Kraft seit 16. August 2009.
+[^54]: Fassung gemäss RRB vom 5. Mai 2010 (OS 65, 879; ABl 2010, 985). In Kraft seit 1. Januar 2011.
+[^55]: Aufgehoben durch RRB vom 26. Juni 2013 (OS 69, 244; ABl 2013-07-05). In Kraft seit 1. August 2014.
 [^56]: Fassung gemäss RRB vom 9. Juli 2014 (OS 69, 386; ABl 2014-08-22). In Kraft seit 1. August 2015.
 [^57]: Eingefügt durch RRB vom 25. Mai 2016 (OS 71, 232; ABl 2016-06-03). In Kraft seit 1. Juli 2016.
 [^58]: Fassung gemäss RRB vom 24. Oktober 2018 (OS 74, 6; ABl 2018-10-26). In Kraft seit 1. Januar 2019.
@@ -775,3 +773,4 @@ Auf Rückstufungen, die vor Inkrafttreten der Änderung eingeleitet wurden, blei
 [^61]: Fassung gemäss RRB vom 27. Oktober 2021 (OS 77, 6; ABl 2021-11-05). In Kraft seit 1. Januar 2022.
 [^62]: Fassung gemäss RRB vom 31. August 2022 (OS 77, 466; ABl 2022-09-09). In Kraft seit 1. Juli 2022.
 [^63]: Fassung gemäss RRB vom 21. September 2022 (OS 78, 21; ABl 2022-09-30). In Kraft seit 1. Januar 2023.
+[^64]: Fassung gemäss RRB vom 27. September 2023 (OS 79, 6; ABl 2023-10-02). In Kraft seit 1. Januar 2024.
