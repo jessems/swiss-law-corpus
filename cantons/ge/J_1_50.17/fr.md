@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.17"
 title: "Contrat-type de travail avec salaires minimaux impératifs pour le secteur du commerce de détail"
 lang: "fr"
-version: "2024-11-01"
-source: "https://www.lexfind.ch/tolv/247365/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249920/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31920"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 50.17: Contrat-type de travail avec salaires minimaux impératifs pour 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er novembre 2024
+Dernières modifications au 1er janvier 2025
 
 Contrat-type de travail avec
 salaires minimaux impératifs
@@ -50,13 +50,13 @@ Genève, à l'exclusion des commerces suivants :
 – la réparation de téléphones portables,
 – l'accordage de pianos,
 – les services « minute », y compris d'impression sur des articles en textile,
-– l'entretien et la réparation d'appareils ménagers non électriques. (1)
+– l'entretien et la réparation d'appareils ménagers non électriques.(1)
 Employés
 2 Le présent contrat-type de travail s'applique :
 – au personnel de vente fixe à plein temps;
 – au personnel de vente fixe à temps partiel;
 – au personnel de vente au bénéfice d'un contrat de durée déterminée;
-– au personnel de vente dont les services ont été loués; (2)
+– au personnel de vente dont les services ont été loués;(2)
 – aux apprentis.
 On entend par personnel de vente les employés qui exercent leur activité principale de vente ou de préparation
 sur la surface de vente, y compris les zones de stock.
@@ -93,11 +93,11 @@ d'un CFC ou d'un titre
 équivalent (durée de
 formation équivalente)
 
-4 528,16
+4 557,28
 
-4 179,84
+4 206,72
 
-24,88
+25,04
 
 Personnel qualifié porteur
 d'une AFP, d'un titre
@@ -106,22 +106,22 @@ formation équivalente) ou
 avec 4 ans d'expérience
 professionnelle
 
-4 477,20
+4 506,32
 
-4 132,80
+4 159,68
 
-24,60
+24,76
 
 Personnel sans qualification
 ou avec une expérience
 professionnelle inférieure à
 4 ans
 
-4 426,24
+4 455,36
 
-4 085,76
+4 112,64
 
-24,32
+24,48
 
 Apprenti 1re année CFC/AFP
 
@@ -139,7 +139,7 @@ Apprenti 3e année CFC
 
 1 282,45
 
-1 183,80(5)
+1 183,80(7)
 
 2 Les salaires minimaux mensualisés sont calculés pour une durée hebdomadaire de travail de 42 heures; ils
 
@@ -210,6 +210,7 @@ salaires, entrée en vigueur le 1er janvier
 4. n.t. : 2/1, 2/2
 5. n.t. : 2/1, 2/3
 6. n. : 2A
+7. n.t. : 2/1
 
 Date
 d'adoption
@@ -232,11 +233,13 @@ vigueur
 15.12.2022
 14.11.2023
 11.10.2024
+18.11.2024
 
 01.01.2021
 01.01.2022
 01.01.2023
 01.01.2024
 01.11.2024
+01.01.2025
 
 Source SILGENEVE PUBLIC, 3
