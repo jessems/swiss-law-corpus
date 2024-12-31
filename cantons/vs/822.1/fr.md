@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "822.1"
 title: "Kantonales Arbeitsgesetz"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/822.1/versions/2907/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/822.1/versions/3363/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19148"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>cantonale sur le travail
 
 (LcTr)
 
-du 12.05.2016 (état 01.01.2021)
+du 12.05.2016 (état 01.01.2025)
 
 Le Grand Conseil du canton du Valais
 
@@ -405,7 +405,7 @@ ordonne:[^1]
 
 <sup>2</sup> L'activité de l'Autorité de conciliation est régie par les articles 197 et suivants du CPC.
 
-<sup>3</sup> L'Autorité de conciliation rend des décisions sur sa compétence (art. 59 CPC) et statue sur les demandes d'assistance judiciaire et sur les moyens de preuve, dans les affaires où elle est compétente pour rendre ou proposer un jugement (art. 210 et 212 CPC).
+<sup>3</sup> L'Autorité de conciliation rend des décisions sur sa compétence (art. 59 CPC) et statue sur les demandes d'assistance judiciaire et sur les moyens de preuve, dans les affaires où elle est compétente pour rendre ou proposer une décision (art. 210 et 212 CPC). \*
 
 ### 5.1.1 Commission cantonale de conciliation pour les litiges relevant de la loi sur l'égalité
 
@@ -722,6 +722,7 @@ RCV BO/Abl. 23/2016, 39/2016
 | 12.12.2019 | 01.01.2021 | Art. 46 | titre modifié | RO/AGS 2020-074, 2020-075 |
 | 12.12.2019 | 01.01.2021 | Art. 46 al. 1 | modifié | RO/AGS 2020-074, 2020-075 |
 | 12.03.2020 | 01.01.2021 | Art. 27 al. 4 | introduit | RO/AGS 2020-133 |
+| 16.11.2023 | 01.01.2025 | Art. 35 al. 3 | modifié | RO/AGS 2024-095 |
 
 # Tableau des modifications par disposition
 
@@ -729,6 +730,7 @@ RCV BO/Abl. 23/2016, 39/2016
 |---|---|---|---|---|
 | Acte législatif | 12.05.2016 | 01.10.2016 | première version | BO/Abl. 23/2016, 39/2016 |
 | Art. 27 al. 4 | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-133 |
+| Art. 35 al. 3 | 16.11.2023 | 01.01.2025 | modifié | RO/AGS 2024-095 |
 | Art. 46 | 12.12.2019 | 01.01.2021 | titre modifié | RO/AGS 2020-074, 2020-075 |
 | Art. 46 al. 1 | 12.12.2019 | 01.01.2021 | modifié | RO/AGS 2020-074, 2020-075 |
 
