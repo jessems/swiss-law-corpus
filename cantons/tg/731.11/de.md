@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "731.11"
 title: "Energienutzungsverordnung"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/237348/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250339/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17788"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 731.11
 
 Energienutzungsverordnung * (ENV)
-vom 9. November 2010 (Stand 1. Juli 2023)
+vom 9. November 2010 (Stand 1. Januar 2025)
 
 1. Allgemeine Bemerkungen
 § 1
@@ -29,8 +29,8 @@ Amt für Energie *
 § 3
 Politische Gemeinden
 1 Der Vollzug von § 7 bis § 13 des Gesetzes über die Energienutzung (ENG) 1) und
-von § 12 bis § 45 dieser Verordnung mit Ausnahme von § 17, § 21 Abs. 3 und § 22
-obliegt den Politischen Gemeinden. *
+von § 12 bis § 45 dieser Verordnung mit Ausnahme von § 4a bis § 4d, § 21 Abs. 3
+und § 22 obliegt den Politischen Gemeinden. *
 § 4
 Begriffe
 1 In dieser Verordnung bedeuten:
@@ -116,8 +116,8 @@ Umbauten U-Werte von 0.15 W/m²K für opake Bauteile gegen Aussenklima und
 0.80 W/m²K für Fenster sowie 0.20 W/m²K für opake Bauteile gegen unbeheizt einzuhalten.
 § 4b *
 Haustechnische Anlagen
-1 Bei Neubauten und tiefgreifenden Umbau- und Sanierungsmassnahmen sind Gebäude mit Personenbelegungen, in denen pro Person eine Fläche von 20 m² oder weniger zur Verfügung steht, mit einer mechanischen Lüftungsanlage mit Wärmerückgewinnung und einem WRG-Wirkungsgrad von mindestens 70 % sowie nach dem
-Stand der Technik auszurüsten.
+1 Bei Neubauten und tiefgreifenden Umbau- und Sanierungsmassnahmen sind Gebäude mit Personenbelegungen, in denen bei Vollbelegung eine Personenfläche
+(nach SIA AP=AE/P) von 20 m² oder weniger zur Verfügung steht, mit einer mechanischen Lüftungsanlage mit Wärmerückgewinnung und einem WRG-Wirkungsgrad von mindestens 70 % sowie nach dem Stand der Technik auszurüsten. *
 2 Bei einem Heizungsersatz, unabhängig von tiefgreifenden Umbau- und Sanierungsmassnahmen, gilt die Vorbildfunktion bezüglich der Förderung der Nutzung
 erneuerbarer und umweltverträglich produzierter Energien als wahrgenommen,
 wenn die neue Anlage nicht mehr mit fossilen Brennstoffen betrieben wird.
@@ -169,7 +169,7 @@ voraus, dass sich die Beitragsempfänger mindestens zur Hälfte an den ausgewies
 3 Für Vorhaben des Kantons werden keine Förderbeiträge ausgerichtet.
 § 8
 Beiträge
-1 Im Rahmen des bewilligten Budgetkredites für Fördermassnahmen im Energienutzungsbereich kann das Amt für Energie pro Einzelfall über einen Beitrag von maximal Fr. 50'000 verfügen. Über höhere Beiträge bestimmt das Departement. *
+1 Im Rahmen des bewilligten Budgetkredites für Fördermassnahmen im Energienutzungsbereich kann das Amt für Energie pro Einzelfall über einen Beitrag von maximal Fr. 150'000 verfügen. Über höhere Beiträge bestimmt das Departement. *
 2 Die Beitragsauszahlung erfolgt in der Regel in Form von Investitionsbeiträgen, in
 besonderen Fällen in Form von Risikogarantien.
 
@@ -309,12 +309,7 @@ auf den Grenz- und Zielwerten der SIA-Norm 387/4, Ausgabe 2017.
 
 ENV
 
-2. *
-
-Kühlen, Be- und Entfeuchten: bei Neubauten ist die benötigte Energie im
-gewichteten Energiebedarf gemäss § 24a zu berücksichtigen. Bei Umbauten
-und Umnutzungen ist entweder der elektrische Leistungsbedarf von 12 W/m²
-für Medienförderung, Aufbereitung, Kühlung, Be- und Entfeuchtung einzuhalten, oder die Anlagen sind gemäss der Vollzugshilfe EN-110 der Energiefachstellenkonferenz auszuführen.
+2. * …
 1bis Alternativ zu Abs. 1 ist eine zu § 42e (§ 8 Abs. 1bis ENG) zusätzliche Elektrizitätserzeugungsanlage mit mindestens 10 W pro m² Energiebezugsfläche zu installieren. Die Obergrenze von 30 kW entfällt. *
 2–3 … *
 § 19
@@ -340,14 +335,7 @@ die energetische Optimierung ihres Energieverbrauchs mit einer Zielvereinbarung
 oder einer Energieverbrauchsanalyse nachweisen. *
 2 Die Überprüfung dieses Nachweises obliegt dem Amt für Energie. Dieses kann den
 Vollzug Dritten übertragen. *
-
-8
-
-731.11
-
-ENV
-
-Unternehmen und Institutionen, die sich individuell oder in einer Gruppe im Rahmen von Vereinbarungen gemäss Abs. 1 zur Reduktion des CO -Ausstosses oder zur
+3 Unternehmen und Institutionen, die sich individuell oder in einer Gruppe im Rahmen von Vereinbarungen gemäss Abs. 1 zur Reduktion des CO -Ausstosses oder zur
 effizienten Energienutzung verpflichten, sind für die Dauer dieser Vereinbarungen
 von der Einhaltung folgender Bestimmungen entbunden: *
 1.
@@ -358,15 +346,22 @@ beheizte Freiluftbäder (§ 12 ENG und § 19)
 Heizungen im Freien (§ 12a ENG)
 4.
 Elektrizitätserzeugungsanlagen (§ 13 ENG und § 21)
-5. * Anforderungen an Neubauten (§ 8 ENG sowie § 24a bis § 27, § 42e und
+2
+
+8
+
+ENV
+
+731.11
+
+5. *
+
+Anforderungen an Neubauten (§ 8 ENG sowie § 24a bis § 27, § 42e und
 § 42f)
 6.
 haustechnische Anlagen (§ 10 ENG und § 31 bis § 42)
 4 Zielvereinbarungen können aufgehoben werden, wenn vereinbarte Ziele nicht erreicht werden.
 5 Als wirtschaftlich zumutbar gelten Massnahmen mit einer Paybackzeit von maximal vier Jahren für Prozesse und acht Jahren bei der Gebäudeinfrastruktur. *
-3
-
-2
 
 3.2. Wärmeschutz und Energiebedarf *
 § 23
@@ -385,6 +380,10 @@ Sommerlicher Wärmeschutz
 1 Der sommerliche Wärmeschutz von Gebäuden ist nachzuweisen.
 2 Bei Räumen sind die Anforderungen an den g-Wert des Sonnenschutzes gemäss
 Vollzugshilfe EN-102 der Energiefachstellenkonferenz einzuhalten. *
+3 Bei gekühlten Räumen oder Räumen, bei denen eine Kühlung notwendig oder erwünscht ist, sind zusätzlich die Anforderungen an die Steuerung und die Windfestigkeit des Sonnenschutzes gemäss Vollzugshilfe EN-102 der Energiefachstellenkonferenz einzuhalten. *
+§ 24a * Grenzwerte und Anforderungen bei Neubauten
+1 Der gewichtete Energiebedarf pro Jahr für Heizung, Warmwasser, Lüftung und
+Klimatisierung in Neubauten darf die Grenzwerte gemäss Anhang 2a nicht überschreiten.
 
 9
 
@@ -392,16 +391,12 @@ Vollzugshilfe EN-102 der Energiefachstellenkonferenz einzuhalten. *
 
 ENV
 
-Bei gekühlten Räumen oder Räumen, bei denen eine Kühlung notwendig oder erwünscht ist, sind zusätzlich die Anforderungen an die Steuerung und die Windfestigkeit des Sonnenschutzes gemäss Vollzugshilfe EN-102 der Energiefachstellenkonferenz einzuhalten. *
-3
-
-§ 24a * Grenzwerte und Anforderungen bei Neubauten
-1 Der gewichtete Energiebedarf pro Jahr für Heizung, Warmwasser, Lüftung und
-Klimatisierung in Neubauten darf die Grenzwerte gemäss Anhang 2a nicht überschreiten.
-2 Bei Vorhaben der Gebäudekategorien VI (Restaurants), XI (Sportbauten) und XII
+Bei Vorhaben der Gebäudekategorien VI (Restaurants), XI (Sportbauten) und XII
 (Hallenbäder) sind mindestens 20 % der Energie für die Warmwassererwärmung mit
 erneuerbaren Energien zu decken.
 3 Bei Vorhaben der Gebäudekategorie XII (Hallenbäder) ist die Nutzung der Abwärme aus Fortluft, Bade- und Duschwasser zu optimieren.
+2
+
 § 25
 Berechnung des Energiebedarfs für Neubauten *
 1 Die Berechnung des gewichteten Energiebedarfs für Heizung, Warmwasser, Lüftung und Klimatisierung richtet sich nach der Vollzugshilfe EN-101 der Energiefachstellenkonferenz. *
@@ -419,13 +414,6 @@ ENG als erbracht, wenn eine der in Anhang 2b genannten Standardlösungen fachger
 IV (Schulen), IX (Industrie) und X (Lager) gelten die Anforderungen für Neubauten
 und Erweiterungen von bestehenden Bauten gemäss § 8 ENG als erfüllt, wenn alle
 in Anhang 1 genannten Vorgaben fachgerecht umgesetzt werden. *
-
-10
-
-ENV
-
-731.11
-
 § 27
 Befreiung für Neubauten
 1 Neubauten und Erweiterungen von bestehenden Bauten sind von den Anforderungen gemäss § 8 Abs. 1 und Abs. 1bis ENG befreit, wenn die neu geschaffene Energiebezugsfläche: *
@@ -434,6 +422,13 @@ weniger als 50 m² beträgt oder
 2.
 maximal 20 % der gesamten bisherigen Energiebezugsfläche des bestehenden
 Gebäudeteils und nicht mehr als 1'000 m² beträgt
+
+10
+
+ENV
+
+731.11
+
 § 28
 Befreiungen und Erleichterungen
 1 Von den Anforderungen an den winterlichen Wärmeschutz sind Umnutzungen befreit, wenn damit keine Erhöhung oder Absenkung der Raumlufttemperatur verbunden ist und somit keine höhere Temperaturdifferenz bei der thermischen Gebäudehülle entsteht.
@@ -462,6 +457,12 @@ nicht überschreiten.
 2 Für die entsprechende Berechnung ist von der Auslegungstemperatur des Kühlraums einerseits und den folgenden Umgebungstemperaturen andererseits auszugehen:
 1.
 beheizte Räume: Auslegungstemperatur für die Beheizung
+2.
+Aussenklima: 20 °C
+3.
+Erdreich oder unbeheizte Räume: 10 °C
+3 Für Kühl- und Tiefkühlräume mit weniger als 30 m³ Nutzvolumen sind die Anforderungen auch erfüllt, wenn die umschliessenden Bauteile einen mittleren U-Wert
+von maximal 0,15 W/m²K einhalten.
 
 11
 
@@ -469,12 +470,6 @@ beheizte Räume: Auslegungstemperatur für die Beheizung
 
 ENV
 
-2.
-Aussenklima: 20 °C
-3.
-Erdreich oder unbeheizte Räume: 10 °C
-3 Für Kühl- und Tiefkühlräume mit weniger als 30 m³ Nutzvolumen sind die Anforderungen auch erfüllt, wenn die umschliessenden Bauteile einen mittleren U-Wert
-von maximal 0,15 W/m²K einhalten.
 § 30
 Gewächshäuser und Traglufthallen
 1 Für gewerbliche und landwirtschaftliche Gewächshäuser, in denen für die Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene Wachstumsbedingungen aufrecht erhalten werden müssen, gelten die Anforderungen gemäss Empfehlung EN-131 «Beheizte Gewächshäuser» der Energiefachstellenkonferenz. *
@@ -493,19 +488,11 @@ Wassererwärmer und Wärmespeicher
 2 Wassererwärmer sind für eine Betriebstemperatur von maximal 60 °C auszulegen.
 Ausgenommen sind Wassererwärmer, deren Temperatur aus betrieblichen oder aus
 hygienischen Gründen höher sein muss.
-3 Der Neueinbau einer direkt-elektrischen Erwärmung des Brauchwarmwassers ist in
-Wohnbauten nur erlaubt, wenn das Brauchwarmwasser
+3 Der Neueinbau oder Ersatz einer direkt-elektrischen Erwärmung des Brauchwarmwassers ist in Wohnbauten nur erlaubt, wenn das Brauchwarmwasser *
 1.
 während der Heizperiode mit dem Wärmeerzeuger für die Raumbeheizung erwärmt beziehungsweise vorgewärmt wird oder
 2.
 primär mittels erneuerbarer Energie oder nicht anders nutzbarer Abwärme erwärmt wird.
-
-12
-
-731.11
-
-ENV
-
 § 33
 Ortsfeste elektrische Widerstandsheizungen
 1 Ortsfeste elektrische Widerstandsheizungen sind als Notheizungen zulässig, wenn
@@ -514,8 +501,17 @@ sie
 bei Wärmepumpen unter der Auslegetemperatur eingesetzt werden oder
 2.
 bei handbeschickten Holzheizungen maximal 50 % des Leistungsbedarfs decken.
-2 Sie dürfen nicht als Zusatzheizung eingesetzt werden. Eine Heizung gilt als Zusatzheizung, wenn die Hauptheizung nicht den ganzen Leistungsbedarf decken kann.
+
+12
+
+731.11
+
+ENV
+
+Sie dürfen nicht als Zusatzheizung eingesetzt werden. Eine Heizung gilt als Zusatzheizung, wenn die Hauptheizung nicht den ganzen Leistungsbedarf decken kann.
 3 Sie sind zulässig in Gebäuden, die nach dem Minergie-A oder P-Baustandard zertifiziert sind. *
+2
+
 § 34
 Vorlauftemperaturen für Wärmeabgabe
 1 Die Vorlauftemperaturen für neue oder ersetzte Wärmeabgabesysteme dürfen bei
@@ -546,17 +542,15 @@ Verteilleitungen der Heizung in unbeheizten Räumen und im Freien
 Steuerung und Regelung
 1 In beheizten Räumen sind Einrichtungen zu installieren, die es ermöglichen, die
 Raumlufttemperatur einzeln einzustellen und selbsttätig zu regeln.
+2 Ausgenommen sind Räume, die überwiegend mittels träger Flächenheizungen mit
+einer Vorlauftemperatur von höchstens 30 °C beheizt werden.
+3 Beim Ersatz des Wärmeerzeugers sind sämtliche beheizten Räume diesen Anforderungen anzupassen.
 
 13
 
 731.11
 
 ENV
-
-Ausgenommen sind Räume, die überwiegend mittels träger Flächenheizungen mit
-einer Vorlauftemperatur von höchstens 30 °C beheizt werden.
-3 Beim Ersatz des Wärmeerzeugers sind sämtliche beheizten Räume diesen Anforderungen anzupassen.
-2
 
 § 38
 Abwärmenutzung
@@ -595,6 +589,15 @@ bis 10'000 m³/h
 5.
 über 10'000 m³/h
 7 m/s
+2 Grössere Luftgeschwindigkeiten sind zulässig:
+1.
+wenn mit einer fachgerechten Energieverbrauchsrechnung nachgewiesen
+wird, dass kein erhöhter Energieverbrauch auftritt
+2.
+bei weniger als 1'000 Jahresbetriebsstunden
+3.
+wenn sie wegen einzelner räumlicher Hindernisse nicht vermeidbar sind
+
 1)
 
 14
@@ -604,16 +607,6 @@ SR 730.02
 ENV
 
 731.11
-
-Grössere Luftgeschwindigkeiten sind zulässig:
-1.
-wenn mit einer fachgerechten Energieverbrauchsrechnung nachgewiesen
-wird, dass kein erhöhter Energieverbrauch auftritt
-2.
-bei weniger als 1'000 Jahresbetriebsstunden
-3.
-wenn sie wegen einzelner räumlicher Hindernisse nicht vermeidbar sind
-2
 
 § 42
 Kühlung, Befeuchtung, Entfeuchtung
@@ -625,10 +618,10 @@ Wasseraufbereitung 12 W/m² nicht überschreitet oder
 sowie die Planung und der Betrieb einer allfälligen Befeuchtung gemäss
 Vollzugshilfe EN-110 der Energiefachstellenkonferenz erfolgt.
 § 42a * Erneuerbare Energie beim Heizungsersatz
-1 Die Anforderung bezüglich erneuerbare Energie beim Heizungsersatz ist erfüllt,
-wenn
-1.
-die fachgerechte Umsetzung einer Standardlösung gemäss Anhang 3a
+1 Die Anforderung bezüglich erneuerbarer Energie beim Heizungsersatz ist erfüllt,
+wenn *
+1. * die fachgerechte Umsetzung einer Haupt-Standardlösung (SL1 bis SL6) oder
+zweier Kombinations-Standardlösungen (SL7 bis SL15) gemäss Anhang 3a
 gewährleistet ist,
 2.
 die Zertifizierung des Gebäudes nach Minergie ausgewiesen ist,
@@ -650,6 +643,9 @@ sind zusammen mit dem Kaufbeleg vor Baubeginn der Anlage der Bewilligungsbehörd
 4 Die erneuerbaren flüssigen oder gasförmigen Brennstoffe sind mit mindestens
 75 % schweizerischer Biomasse zu produzieren.
 5 Die Frist für die Umsetzung einer Standardlösung beträgt maximal drei Jahre.
+6 Zur Anwendung der Haupt-Standardlösung 6 und der Kombinations-Standardlösung 15 ist eine Bezugsvereinbarung für leitungsgebundene erneuerbare gasförmige
+Brennstoffe mit dem Energieversorger über den jeweils geforderten Schweizer Biogasanteil zum Zeitpunkt der Inbetriebnahme des Heizungsersatzes zu vereinbaren
+und vorzulegen. *
 
 15
 
@@ -743,6 +739,8 @@ das Gesuch bis zum 30. Juni 2024 eingereicht wird, werden nach dem Recht in der
 Fassung vom 1. Juli 2020 beurteilt. *
 3 Bei bewilligungspflichtigen Neubauten mit Eigenstromerzeugung, für die das Gesuch bis zum 31. Dezember 2023 eingereicht wird, muss die installierte Elektrizitätserzeugungsanlage die Anforderung gemäss § 42e Abs. 1 in der Fassung vom 1. Juli
 2020 erfüllen. *
+4 Beim Heizungsersatz werden Vorhaben, für die das Gesuch inklusive Formular
+EN-120 Energienachweis «Erneuerbare Wärme beim Wärmeerzeugungsersatz» spätestens am 31. Dezember 2024 bei der Gemeinde eingereicht worden ist und bei denen die neue Heizung bis zum 30. Juni 2025 in Betrieb genommen wird, nach bisherigem Recht beurteilt. *
 § 47–48 * …
 
 18
@@ -762,12 +760,15 @@ Erlasstitel
 § 2 Abs. 2
 § 2 Abs. 3
 § 3 Abs. 1
+§ 3 Abs. 1
 § 4 Abs. 2
 Titel 1a.
 § 4a
 § 4b
+§ 4b Abs. 1
 § 4c
 § 4d
+§ 8 Abs. 1
 § 8 Abs. 1
 § 8 Abs. 3
 § 9 Abs. 1
@@ -794,9 +795,6 @@ Titel 1a.
 § 16 Abs. 2, 10.
 § 16 Abs. 2, 11.
 § 17
-§ 17 Abs. 1
-§ 17 Abs. 1bis
-§ 17 Abs. 1ter
 
 Beschluss
 09.11.2010
@@ -808,13 +806,16 @@ Beschluss
 20.06.2023
 20.06.2023
 14.04.2020
+10.12.2024
 14.04.2020
 20.06.2023
 20.06.2023
 20.06.2023
+10.12.2024
 20.06.2023
 20.06.2023
 20.06.2023
+10.12.2024
 20.06.2023
 20.06.2023
 20.06.2023
@@ -827,22 +828,19 @@ Beschluss
 14.04.2020
 14.04.2020
 14.04.2020
-14.04.2020
-20.06.2023
-14.04.2020
-20.06.2023
-14.04.2020
-20.06.2023
 14.04.2020
 20.06.2023
 14.04.2020
 20.06.2023
 14.04.2020
+20.06.2023
+14.04.2020
+20.06.2023
 14.04.2020
 20.06.2023
 14.04.2020
 14.04.2020
-14.04.2020
+20.06.2023
 
 Inkrafttreten
 06.02.2011
@@ -854,13 +852,16 @@ Inkrafttreten
 01.07.2023
 01.07.2023
 01.07.2020
+01.01.2025
 01.07.2020
 01.07.2023
 01.07.2023
 01.07.2023
+01.01.2025
 01.07.2023
 01.07.2023
 01.07.2023
+01.01.2025
 01.07.2023
 01.07.2023
 01.07.2023
@@ -873,22 +874,19 @@ Inkrafttreten
 01.07.2020
 01.07.2020
 01.07.2020
-01.07.2020
-01.07.2023
-01.07.2020
-01.07.2023
-01.07.2020
-01.07.2023
 01.07.2020
 01.07.2023
 01.07.2020
 01.07.2023
 01.07.2020
+01.07.2023
+01.07.2020
+01.07.2023
 01.07.2020
 01.07.2023
 01.07.2020
 01.07.2020
-01.07.2020
+01.07.2023
 
 Änderung
 Erstfassung
@@ -901,11 +899,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -932,9 +933,6 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
-geändert
-eingefügt
-eingefügt
 
 Amtsblatt
 ABl. 12/2010
@@ -946,13 +944,16 @@ ABl. 12/2010
 25/2023
 25/2023
 16/2020
+50/2024
 16/2020
 25/2023
 25/2023
 25/2023
+50/2024
 25/2023
 25/2023
 25/2023
+50/2024
 25/2023
 25/2023
 25/2023
@@ -965,30 +966,31 @@ ABl. 12/2010
 16/2020
 16/2020
 16/2020
-16/2020
-25/2023
-16/2020
-25/2023
-16/2020
-25/2023
 16/2020
 25/2023
 16/2020
 25/2023
 16/2020
+25/2023
+16/2020
+25/2023
 16/2020
 25/2023
 16/2020
 16/2020
-16/2020
+25/2023
 
 19
 
 731.11
 Element
+§ 17 Abs. 1
+§ 17 Abs. 1bis
+§ 17 Abs. 1ter
 § 17 Abs. 2
 § 18 Abs. 1
 § 18 Abs. 1, 1.
+§ 18 Abs. 1, 2.
 § 18 Abs. 1, 2.
 § 18 Abs. 1bis
 § 18 Abs. 2
@@ -1023,15 +1025,11 @@ Titel 3.2.
 § 30 Abs. 1
 § 30 Abs. 2
 § 32 Abs. 1
+§ 32 Abs. 3
 § 33 Abs. 3
 § 34 Abs. 3
 § 35 Abs. 1
 § 35 Abs. 1, 1a.
-§ 35 Abs. 1, 2.
-§ 35 Abs. 1, 3.
-§ 35 Abs. 1, 4.
-§ 35 Abs. 3
-§ 36
 
 20
 
@@ -1045,26 +1043,7 @@ Beschluss
 14.04.2020
 14.04.2020
 14.04.2020
-14.04.2020
-14.04.2020
-20.06.2023
-20.06.2023
-14.04.2020
-14.04.2020
-20.06.2023
-14.04.2020
-14.04.2020
-14.04.2020
-14.04.2020
-14.04.2020
-14.04.2020
-14.04.2020
-14.04.2020
-14.04.2020
-14.04.2020
-14.04.2020
-14.04.2020
-14.04.2020
+10.12.2024
 14.04.2020
 14.04.2020
 14.04.2020
@@ -1074,12 +1053,31 @@ Beschluss
 20.06.2023
 14.04.2020
 14.04.2020
+20.06.2023
 14.04.2020
 14.04.2020
 14.04.2020
 14.04.2020
 14.04.2020
 14.04.2020
+14.04.2020
+14.04.2020
+14.04.2020
+14.04.2020
+14.04.2020
+14.04.2020
+14.04.2020
+14.04.2020
+14.04.2020
+14.04.2020
+14.04.2020
+14.04.2020
+20.06.2023
+20.06.2023
+14.04.2020
+14.04.2020
+14.04.2020
+10.12.2024
 14.04.2020
 14.04.2020
 14.04.2020
@@ -1093,26 +1091,7 @@ Inkrafttreten
 01.07.2020
 01.07.2020
 01.07.2020
-01.07.2020
-01.07.2020
-01.07.2023
-01.07.2023
-01.07.2020
-01.07.2020
-01.07.2023
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2020
+01.01.2025
 01.07.2020
 01.07.2020
 01.07.2020
@@ -1122,12 +1101,31 @@ Inkrafttreten
 01.07.2023
 01.07.2020
 01.07.2020
+01.07.2023
 01.07.2020
 01.07.2020
 01.07.2020
 01.07.2020
 01.07.2020
 01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2023
+01.07.2023
+01.07.2020
+01.07.2020
+01.07.2020
+01.01.2025
 01.07.2020
 01.07.2020
 01.07.2020
@@ -1135,9 +1133,13 @@ Inkrafttreten
 
 Änderung
 geändert
+eingefügt
+eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
+aufgehoben
 eingefügt
 aufgehoben
 aufgehoben
@@ -1172,14 +1174,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 Amtsblatt
 16/2020
@@ -1189,26 +1187,7 @@ Amtsblatt
 16/2020
 16/2020
 16/2020
-16/2020
-16/2020
-25/2023
-25/2023
-16/2020
-16/2020
-25/2023
-16/2020
-16/2020
-16/2020
-16/2020
-16/2020
-16/2020
-16/2020
-16/2020
-16/2020
-16/2020
-16/2020
-16/2020
-16/2020
+50/2024
 16/2020
 16/2020
 16/2020
@@ -1218,12 +1197,31 @@ Amtsblatt
 25/2023
 16/2020
 16/2020
+25/2023
 16/2020
 16/2020
 16/2020
 16/2020
 16/2020
 16/2020
+16/2020
+16/2020
+16/2020
+16/2020
+16/2020
+16/2020
+16/2020
+16/2020
+16/2020
+16/2020
+16/2020
+16/2020
+25/2023
+25/2023
+16/2020
+16/2020
+16/2020
+50/2024
 16/2020
 16/2020
 16/2020
@@ -1234,6 +1232,11 @@ Amtsblatt
 ENV
 
 Element
+§ 35 Abs. 1, 2.
+§ 35 Abs. 1, 3.
+§ 35 Abs. 1, 4.
+§ 35 Abs. 3
+§ 36
 § 38 Abs. 1
 § 39 Abs. 1
 § 40 Abs. 1
@@ -1242,6 +1245,9 @@ Element
 § 42 Abs. 1, 1.
 § 42 Abs. 1, 2.
 § 42a
+§ 42a Abs. 1
+§ 42a Abs. 1, 1.
+§ 42a Abs. 6
 § 42b
 § 42c
 § 42d
@@ -1262,6 +1268,7 @@ Titel 3.3a
 § 46 Abs. 1
 § 46 Abs. 2
 § 46 Abs. 3
+§ 46 Abs. 4
 § 47
 § 48
 Anhang 1
@@ -1280,6 +1287,14 @@ Beschluss
 14.04.2020
 14.04.2020
 14.04.2020
+10.12.2024
+10.12.2024
+10.12.2024
+14.04.2020
+14.04.2020
+14.04.2020
+14.04.2020
+14.04.2020
 20.06.2023
 14.04.2020
 20.06.2023
@@ -1295,6 +1310,7 @@ Beschluss
 14.04.2020
 20.06.2023
 20.06.2023
+10.12.2024
 20.06.2023
 20.06.2023
 14.04.2020
@@ -1313,6 +1329,14 @@ Inkrafttreten
 01.07.2020
 01.07.2020
 01.07.2020
+01.01.2025
+01.01.2025
+01.01.2025
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
 01.07.2023
 01.07.2020
 01.07.2023
@@ -1328,53 +1352,35 @@ Inkrafttreten
 01.07.2020
 01.07.2023
 01.07.2023
+01.01.2025
 01.07.2023
 01.07.2023
 01.07.2020
 
 Anhang 1
+Anhang 1
 Anhang 1b
 Anhang 1c
 Anhang 2
-Anhang 2a
-Anhang 2b
-Anhang 2b
-Anhang 3
-Anhang 3a
-Anhang 4
-Anhang 5
-Anhang 6
-Anhang 7
 
 20.06.2023
+10.12.2024
 14.04.2020
 14.04.2020
 14.04.2020
-14.04.2020
-14.04.2020
-20.06.2023
-14.04.2020
-14.04.2020
-14.04.2020
-14.04.2020
-14.04.2020
-20.06.2023
 
 01.07.2023
+01.01.2025
 01.07.2020
 01.07.2020
 01.07.2020
-01.07.2020
-01.07.2020
-01.07.2023
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2023
 
 Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -1382,6 +1388,9 @@ aufgehoben
 geändert
 eingefügt
 eingefügt
+eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1403,23 +1412,16 @@ geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 Name und Inhalt
 geändert
 Inhalt geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
 Inhalt geändert
-Inhalt geändert
-eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
-eingefügt
 
 Amtsblatt
 16/2020
@@ -1435,25 +1437,9 @@ Amtsblatt
 16/2020
 16/2020
 16/2020
-25/2023
-16/2020
-25/2023
-25/2023
-25/2023
-16/2020
-16/2020
-16/2020
-16/2020
-16/2020
-16/2020
-16/2020
-16/2020
-25/2023
-25/2023
-25/2023
-25/2023
-16/2020
-25/2023
+50/2024
+50/2024
+50/2024
 16/2020
 16/2020
 16/2020
@@ -1461,13 +1447,95 @@ Amtsblatt
 16/2020
 25/2023
 16/2020
+25/2023
+25/2023
+25/2023
+16/2020
+16/2020
+16/2020
+16/2020
 16/2020
 16/2020
 16/2020
 16/2020
 25/2023
+25/2023
+50/2024
+25/2023
+25/2023
+16/2020
+25/2023
+50/2024
+16/2020
+16/2020
+16/2020
 
 21
+
+731.11
+Element
+Anhang 2a
+Anhang 2b
+Anhang 2b
+Anhang 3
+Anhang 3a
+Anhang 3a
+Anhang 4
+Anhang 5
+Anhang 6
+Anhang 7
+
+22
+
+ENV
+
+Beschluss
+14.04.2020
+14.04.2020
+20.06.2023
+14.04.2020
+14.04.2020
+10.12.2024
+14.04.2020
+14.04.2020
+14.04.2020
+20.06.2023
+
+Inkrafttreten
+01.07.2020
+01.07.2020
+01.07.2023
+01.07.2020
+01.07.2020
+01.01.2025
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2023
+
+Änderung
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+
+Amtsblatt
+16/2020
+16/2020
+25/2023
+16/2020
+16/2020
+50/2024
+16/2020
+16/2020
+16/2020
+25/2023
 
 731.11
 
@@ -1475,20 +1543,21 @@ ENV
 
 Anhang 1
 Vereinfachtes Anforderungsprofil TG-Light für die Gebäudekategorien Wohnen EFH und MFH, Verwaltung, Schulen, Industrie, Lager
-Anforderungen Gebäudehülle
+Anforderungen Gebäudehülle:
 
 Bauteil
 opake Bauteile
 Dach, Decke, Wand, Boden
 Fenster, Fenstertüren
-•
-•
-•
+–
+–
+–
 
 Grenzwerte Uli in W/(m2K)
-Bauteil gegen Aussen- Bauteil gegen unbeheizklima oder weniger als te Räume oder mehr als
-2 m im Erdreich
-2 m im Erdreich
+Bauteil gegen unbeBauteil gegen Aussenheizte Räume oder
+klima oder weniger als
+mehr als 2 m im Erd2 m im Erdreich
+reich
 0,15
 
 0,25
@@ -1502,18 +1571,18 @@ Dämmperimeter geschlossen und alle beheizten Räume innerhalb Dämmperimeter
 Aussenliegende Beschattung
 
 Anforderungen Haustechnik:
-• keine fossilen oder direktelektrischen Wärmeerzeuger für Heizung und Warmwasser
-• Maximale Vorlauftemperatur 35 °C, Auslegung bei 24 °C Innenraumtemperatur
-• Eigenstromproduktion mit 30 W/m2 Energiebezugsfläche
-• Lüftung mit Zu- und Abluft mit Wärmerückgewinnung nach dem Stand der
-Technik oder zusätzlich 10 W/m2 Energiebezugsfläche (insgesamt 40 W/m2)
+– keine fossilen oder direktelektrischen Wärmeerzeuger für Heizung und Warmwasser
+– maximale Vorlauftemperatur 35 °C, Auslegung bei 24 °C Innenraumtemperatur
+– Eigenstromproduktion mit 30 W/m2 Energiebezugsfläche
+– Lüftung mit Zu- und Abluft mit Wärmerückgewinnung nach dem Stand der Technik oder zusätzlich 10 W/m2 Energiebezugsfläche (insgesamt 40 W/m2)
+– Anforderung Fernwärme: erneuerbarer Anteil mindestens 75 %
 Befreiung von den Anforderungen:
-• an Neubauten (§ 24a bis § 27)
-• an die Wärmebrücke
-• an die Wärmedämmung der Wärmeverteilung (§ 35)
-• an die Steuerung und Regelung (§ 37)
-• an die Wärmedämmung von lüftungstechnischen Anlagen (§ 40)
-• an die Luftgeschwindigkeiten (§ 41)
+– an Neubauten (§ 24a bis § 27)
+– an die Wärmebrücke
+– an die Wärmedämmung der Wärmeverteilung (§ 35)
+– an die Steuerung und Regelung (§ 37)
+– an die Wärmedämmung von lüftungstechnischen Anlagen (§ 40)
+– an die Luftgeschwindigkeiten (§ 41)
 
 1
 
@@ -1864,9 +1933,9 @@ ab 1993
 ENV
 
 Anhang 3a
-Standardlösungen erneuerbare Energie beim Wärmeerzeugerersatz
-
+Haupt-Standardlösungen erneuerbare Energie beim Wärmeerzeugerersatz (SL1 bis SL6)
 SL1
+
 SL2
 
 SL3
@@ -1877,58 +1946,76 @@ SL5
 
 SL6
 
-SL7
-
-SL8
-SL9
-
-SL10
-
-Thermische Sonnenkollektoren für die Wassererwärmung
-Solaranlage: mindestens 2 % der Energiebezugsfläche
+Wärmedämmung von Fassade und / oder Dach
+U-Wert neue Fassade / Dach / Estrichboden ≤ 0.20 W/m2K, sanierte
+Fläche mindestens 0.75 m2 pro m2 Energiebezugsfläche
 Holzfeuerung als Hauptwärmeerzeugung
 Holzfeuerung als Hauptwärmeerzeuger und ein Anteil an erneuerbarer
 Energie für Warmwasser
 Wärmepumpe mit Erdsonde, Wasser oder Aussenluft
 Elektrisch angetriebene Wärmepumpe für Heizung und Warmwasser
 ganzjährig
-Mit Erdgas angetriebene Wärmepumpe
-für Heizung und Wasser ganzjährig, entweder monovalent oder bivalent
-mit mindestens 50 % des Leistungsbedarfs und einem Wirkungsgrad
-von mindestens 120 %
+Warmwasserwärmepumpe mit Solarstromanlage
+Wärmepumpenboiler und Solarstromanlage mit mindestens 15 Wp/m2
+Energiebezugsfläche
 Fernwärmeanschluss
 Anschluss an ein Netz mit Wärme aus KVA, ARA oder erneuerbaren
 Energien
-Wärmekraftkopplung
-elektrischer Wirkungsgrad mindestens 25 % und für mindestens 60 %
-des Wärmebedarfs für Heizung und Warmwasser
+Bezugsvereinbarung für leitungsgebundene gasförmige Brennstoffe
+(CH) mit dem EVU
+Erneuerbarer Anteil mindestens 15 %; dieser wird mit dem vorgegebenen nationalen Gewichtungsfaktor der Konferenz Kantonaler Energiedirektoren berechnet (aktuell 0.5, d.h. mindestens 30 % Schweizer
+Biogas ab 1. Januar 2025)
+
+Kombinations-Standardlösungen (SL7 bis SL15) – zwei Lösungen
+sind umzusetzen
+SL7
+
+SL8
+
+SL9
+
 Warmwasserwärmepumpe mit Solarstromanlage
-Wärmepumpenboiler und Solarstromanlage mit mindestens 5 Wp pro
-m2 Energiebezugsfläche
-Ersatz der Fenster entlang der thermischen Gebäudehülle
-U-Wert Glas neue Fenster ≤ 0.7 W/m2K
+Wärmepumpenboiler und Solarstromanlage mit mindestens 4 Wp/m2
+Energiebezugsfläche
+Ersatz der Fenster entlang der thermischen Gebäudehülle für mindestens
+90 % der Fensterfläche
+U-Wert Glas neue Fenster ≤ 0.70 W/m2K
 Wärmedämmung von Fassade und / oder Dach
 U-Wert Fassade / Dach / Estrichboden ≤ 0.20 W/m2K, sanierte Fläche
-mindestens 0.5 m2 pro m2 Energiebezugsfläche
-Grundlast-Wärmeerzeuger erneuerbar mit bivalent betriebenen fossilem
-Spitzenkessel
-Mit erneuerbaren Energien automatisch betriebener GrundlastWärmeerzeuger (Holzschnitzel, Pellets, Erdwärme, Grundwasser oder
-Aussenluft) mit einer Wärmeleistung von mindestens 25 % der im Auslegungsfall notwendigen Wärmeleistung ergänzt mit fossilem Brenn-
+mindestens 0.40 m2 pro m2 Energiebezugsfläche
 
 1
 
 731.11
+SL10
 
 SL11
+
+SL12
+SL13
+
+SL14
+
+SL15
 
 2
 
 ENV
 
-stoff bivalent betriebener Spitzenlast-Wärmeerzeuger für Heizung und
-Warmwasser ganzjährig
+Grundlast-Wärmeerzeuger erneuerbar mit bivalent betriebenem fossilem Spitzenkessel
+Mit erneuerbaren Energien automatisch betriebener Grundlast-Wärmeerzeuger (Holzschnitzel, Pellets, Erdwärme, Grundwasser oder Aussenluft) mit einer Wärmeleistung von mindestens 20 % der im Auslegungsfall notwendigen Wärmeleistung ergänzt mit fossilem Brennstoff bivalent betriebener Spitzenlast-Wärmeerzeuger für Heizung und Warmwasser ganzjährig
 Kontrollierte Wohnungslüftung
-Neu-Einbau einer kontrollierten Wohnungslüftung mit Wärmerückgewinnung und einem WRG-Wirkungsgrad von mindestens 70 %
+Neu-Einbau einer kontrollierten Wohnungslüftung mit Wärmerückgewinnung und einem WRG-Wirkungsgrad von mindestens 70 % für mindestens 90 % der Energiebezugsfläche
+Thermische Sonnenkollektoren für die Wassererwärmung
+Solaranlage: mindestens 1.5 % der Energiebezugsfläche
+Mit Erdgas angetriebene Wärmepumpe
+Für Heizung und Wasser ganzjährig, entweder monovalent oder bivalent mit mindestens 40 % des Leistungsbedarfs und einem Wirkungsgrad von mindestens 120 %
+Wärmekraftkopplung
+Elektrischer Wirkungsgrad mindestens 25 % und für mindestens 50 %
+des Wärmebedarfs für Heizung und Warmwasser
+Bezugsvereinbarung für leitungsgebundene gasförmige Brennstoffe
+(CH) mit dem EVU
+Erneuerbarer Anteil mindestens 7.5 %; dieser wird mit dem vorgegebenen nationalen Gewichtungsfaktor der Konferenz Kantonaler Energiedirektoren berechnet (aktuell 0.5, d.h. mindestens 15 % Schweizer Biogas ab 1. Januar 2025)
 
 ENV
 
