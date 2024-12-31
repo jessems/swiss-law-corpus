@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "836.100"
 title: "Gesetz über Familien- und Sozialzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/836.100/versions/1703/show_as_json"
+version: "2025-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/836.100/versions/1917/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14259"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Familien- und Sozialzulagen
 
 (FSG)
 
-Vom 22.09.2008 (Stand 01.01.2013)
+Vom 22.09.2008 (Stand 01.01.2025)
 
 Der Kantonsrat Schaffhausen,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### Art. 1 Grundsatz
 
-<sup>1</sup> Der Anspruch auf Familien- und Sozialzulagen im Kanton Schaffhausen richtet sich nach dem Bundesgesetz über die Familienzulagen (FamZG) und den nachfolgenden Bestimmungen.
+<sup>1</sup> Der Anspruch auf Familien- und Sozialzulagen im Kanton Schaffhausen richtet sich nach dem Bundesgesetz über die Familienzulagen (FamZG), dem Bundesgesetz über die Familienzulagen in der Landwirtschaft (FLG) und den nachfolgenden Bestimmungen. \*
 
 ###### Art. 2 Durchführungsstellen
 
@@ -135,11 +135,19 @@ beschliesst:
 
 <sup>2</sup> Der Kantonsrat kann höhere Ansätze beschliessen.
 
+###### Art. 11a \* Höhe der Familienzulagen in der Landwirtschaft
+
+<sup>1</sup> Der Kanton zahlt den Bezügern von Kinder- und Ausbildungszulagen gemäss Bundesgesetz über die Familienzulagen in der Landwirtschaft eine Differenzzulage, soweit die einzelne Zulage die gemäss Art. 11 festgelegte Höhe der Familienzulage nicht erreicht.
+
+<sup>2</sup> Die Durchführung wird der kantonalen Familienausgleichskasse übertragen, welche für diese Aufgabe entschädigt wird.
+
+<sup>3</sup> Die Kosten gemäss Art. 11a Abs. 1 und 2 sowie gemäss Art. 18 Abs. 4 Bundesgesetz über die Familienzulagen in der Landwirtschaft werden durch den Kanton finanziert.
+
 ###### Art. 12 Verrechnung
 
 <sup>1</sup> Die Durchführungsstellen können nach diesem Gesetz oder nach Bundesrecht geschuldete Sozialversicherungsbeiträge, für deren Bezug sie verantwortlich sind, mit Leistungen aus diesem Gesetz verrechnen.
 
-# 2 Familienzulagen für Arbeitnehmende
+# 2 Familienzulagen für Arbeitnehmende nicht landwirtschaftlicher Berufe \*
 
 ###### Art. 13 Finanzierung
 
@@ -209,7 +217,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat regelt die Einzelheiten.
 
-# 4 Familienzulagen für Selbständigerwerbende
+# 4 Familienzulagen für Selbständigerwerbende nicht landwirtschaftlicher Berufe \*
 
 ###### Art. 23 Höhe der Familienzulagen
 
@@ -283,7 +291,7 @@ beschliesst:
 
 ###### Art. 34 Ergänzendes Recht
 
-<sup>1</sup> Die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^4] und des AHVG finden Anwendung, soweit das Familienzulagengesetz, die Familienzulagenverordnung (FamZV)[^5], dieses Gesetz und die kantonalen Vollzugsvorschriften keine Regelung enthalten. Dies gilt insbesondere für die:
+<sup>1</sup> Die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^4]. und des AHVG finden Anwendung, soweit das Familienzulagengesetz die Familienzulagenverordnung (FamZV)[^5]., das Bundesgesetz über die Familienzulagen in der Landwirtschaft (FLG)[^6]., dieses Gesetz und die kantonalen Vollzugsvorschriften keine Regelung enthalten. Dies gilt insbesondere für die: \*
 
 - a) Festsetzung und den Bezug der Beiträge
 - b) Rückerstattung
@@ -313,7 +321,7 @@ beschliesst:
 
 <sup>1</sup> Das Gesetz über Familien- und Sozialzulagen (FSG) vom 21. Juni 1999 wird aufgehoben.
 
-###### Art. 39 Änderung bisherigen Rechts[^6]
+###### Art. 39 Änderung bisherigen Rechts[^7]
 
 ###### Art. 40 Inkrafttreten
 
@@ -321,7 +329,7 @@ beschliesst:
 
 <sup>2</sup> Es untersteht dem Referendum.
 
-<sup>3</sup> Es ist im Amtsblatt zu veröffentlichen[^7] und in die kantonale Gesetzessammlung aufzunehmen.
+<sup>3</sup> Es ist im Amtsblatt zu veröffentlichen[^8] und in die kantonale Gesetzessammlung aufzunehmen.
 
 Abl. 2008, S. 1857
 
@@ -335,22 +343,33 @@ Abl. 2008, S. 1857
 | 20.08.2012 | 01.01.2013 | Art. 26 Abs. 1 | geändert | Abl. 2012, S. 1192, 2013, S. 29 |
 | 20.08.2012 | 01.01.2013 | Art. 26 Abs. 2 | aufgehoben | Abl. 2012, S. 1192, 2013, S. 29 |
 | 20.08.2012 | 01.01.2013 | Art. 26 Abs. 3 | aufgehoben | Abl. 2012, S. 1192, 2013, S. 29 |
+| 22.10.2024 | 01.01.2025 | Art. 1 Abs. 1 | geändert | Abl. 05.07.2024, S. 13, Abl. 25.10.2024, S. 13 |
+| 22.10.2024 | 01.01.2025 | Art. 11a | eingefügt | Abl. 05.07.2024, S. 13, Abl. 25.10.2024, S. 13 |
+| 22.10.2024 | 01.01.2025 | Titel 2 | geändert | Abl. 05.07.2024, S. 13, Abl. 25.10.2024, S. 13 |
+| 22.10.2024 | 01.01.2025 | Titel 4 | geändert | Abl. 05.07.2024, S. 13, Abl. 25.10.2024, S. 13 |
+| 22.10.2024 | 01.01.2025 | Art. 34 Abs. 1 | geändert | Abl. 05.07.2024, S. 13, Abl. 25.10.2024, S. 13 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.09.2008 | 01.01.2009 | Erstfassung | Abl. 2008, S. 1857 |
+| Art. 1 Abs. 1 | 22.10.2024 | 01.01.2025 | geändert | Abl. 05.07.2024, S. 13, Abl. 25.10.2024, S. 13 |
+| Art. 11a | 22.10.2024 | 01.01.2025 | eingefügt | Abl. 05.07.2024, S. 13, Abl. 25.10.2024, S. 13 |
+| Titel 2 | 22.10.2024 | 01.01.2025 | geändert | Abl. 05.07.2024, S. 13, Abl. 25.10.2024, S. 13 |
+| Titel 4 | 22.10.2024 | 01.01.2025 | geändert | Abl. 05.07.2024, S. 13, Abl. 25.10.2024, S. 13 |
 | Art. 24 | 20.08.2012 | 01.01.2013 | aufgehoben | Abl. 2012, S. 1192, 2013, S. 29 |
 | Art. 25 | 20.08.2012 | 01.01.2013 | aufgehoben | Abl. 2012, S. 1192, 2013, S. 29 |
 | Art. 26 Abs. 1 | 20.08.2012 | 01.01.2013 | geändert | Abl. 2012, S. 1192, 2013, S. 29 |
 | Art. 26 Abs. 2 | 20.08.2012 | 01.01.2013 | aufgehoben | Abl. 2012, S. 1192, 2013, S. 29 |
 | Art. 26 Abs. 3 | 20.08.2012 | 01.01.2013 | aufgehoben | Abl. 2012, S. 1192, 2013, S. 29 |
+| Art. 34 Abs. 1 | 22.10.2024 | 01.01.2025 | geändert | Abl. 05.07.2024, S. 13, Abl. 25.10.2024, S. 13 |
 
 [^1]: SR 836.1.
 [^2]: SR 831.10.
 [^3]: SR 210.
 [^4]: SR 830.1.
 [^5]: SR 836.21.
-[^6]: Gegenstandslos.
-[^7]: Amtsblatt 2008, S. 1857.
+[^6]: SR 836.1.
+[^7]: Gegenstandslos.
+[^8]: Amtsblatt 2008, S. 1857.
