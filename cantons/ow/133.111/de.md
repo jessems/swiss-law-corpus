@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.111"
 title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
 lang: "de"
-version: "2023-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/133.111/versions/1750/show_as_json"
+version: "2025-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/133.111/versions/1926/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Aufgaben und Gliederung der Departemente
 
-vom 04.06.2002 (Stand 01.01.2023)
+vom 04.06.2002 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -67,13 +67,14 @@ beschliesst:
 
 - a. \* Departementssekretariat:
   -  …
-  -  E-Government;
+  -  E-Government,
+  -  IKS-Fachstelle;
 - b. Personalamt:
   -  Personalwesen u.a. mit: Personaladministration und -rekrutierung, Personalrecht, Personalinformation, Personalentwicklung, Lehrlinge, Personenversicherungen, berufliche Vorsorge,
   -  Verwaltungsorganisation mit: Führungsstruktur und -instrumente, Organisationsentwicklung;
 - c. Finanzverwaltung:
   -  Finanz- und Rechnungswesen (eingeschlossen Finanzplanung),
-  -  IKS-Fachstelle,
+  -  …
   -  Lohnbuchhaltung,
   -  Finanzausgleich,
   -  Staatshaftung, Verantwortlichkeit, Sach- und Haftpflichtversicherungen,
@@ -139,7 +140,8 @@ beschliesst:
   -  Kranken- und Unfallversicherung (ohne Prämienverbilligung in der Krankenversicherung),
   -  Schwangerschaftsberatung,
   -  Lebensmittel und Gebrauchsgegenstände, soweit diese Aufgaben nicht dem Laboratorium der Urkantone übertragen sind,
-  -  Tierschutz, Tierseuchenbekämpfung, Tierarzneimittel, Schlachtung, Fleischhygiene, Hundehaltung und Berufe der Tierheilkunde, soweit diese Aufgaben nicht dem Laboratorium der Urkantone übertragen sind;
+  -  Tierschutz, Tierseuchenbekämpfung, Tierarzneimittel, Schlachtung, Fleischhygiene, Hundehaltung und Berufe der Tierheilkunde, soweit diese Aufgaben nicht dem Laboratorium der Urkantone übertragen sind,
+  -  Schulgesundheitsdienst;
 - f. Sozialamt:
   -  Sozialhilfe mit: Koordination privater und öffentlicher sozialer Tätigkeiten, Aufsicht über die öffentliche Sozialhilfe, Beiträge aus dem Alkoholzehntel,
   -  Beratung Betagter, Behinderter und psychisch Kranker,
@@ -241,7 +243,7 @@ beschliesst:
   -  Sonderpädagogische Massnahmen,
   -  Lehrerinnen- und Lehrerberatung,
   -  Kantonsschule, Mittelschulen,
-  -  Schulgesundheitsdienst;
+  -  …
 - c. \* Amt für Berufsbildung:
   -  Lehraufsicht,
   -  Brückenangebote,
@@ -345,7 +347,9 @@ geändert durch:
 - AB zum Einführungsgesetz zum Geldspielgesetz vom 22. Dezember 2020, in Kraft seit 1.1.2021 (OGS 2021, 2),
 - AB über das Interne Kontrollsystem IKS vom 21. September 2021, in Kraft seit 1. Oktober 2021 (OGS 2021, 31),
 - Nachtrag vom 21. Juni 2022, in Kraft seit 1. Juli 2022 (OGS 2022, 20),
-- Nachtrag vom 8. November 2022, in Kraft seit 1. Januar 2023 (OGS 2022, 25)
+- Nachtrag vom 8. November 2022, in Kraft seit 1. Januar 2023 (OGS 2022, 25),
+- Nachtrag vom 15. Oktober 2024, in Kraft seit 1. Januar 2025 (OGS 2024, 24),
+- Nachtrag zu den AB über das Interne Kontrollsystem IKS vom 17. Dezember 2024, in Kraft seit 1. Januar 2025 (OGS 2024, 44)
 
 OGS 2002, 33
 
@@ -580,6 +584,12 @@ OGS 2002, 33
 | 08.11.2022 | 01.01.2023 | Art. 6 Abs. 1, d. | geändert | OGS 2022, 25 |
 | 08.11.2022 | 01.01.2023 | Art. 6 Abs. 1, d., 7. | geändert | OGS 2022, 25 |
 | 08.11.2022 | 01.01.2023 | Art. 6 Abs. 1, e. | eingefügt | OGS 2022, 25 |
+| 15.10.2024 | 01.01.2025 | Art. 3 Abs. 1, e1., 13. | geändert | OGS 2024, 24 |
+| 15.10.2024 | 01.01.2025 | Art. 3 Abs. 1, e1., 14. | eingefügt | OGS 2024, 24 |
+| 15.10.2024 | 01.01.2025 | Art. 5 Abs. 1, b., 9. | aufgehoben | OGS 2024, 24 |
+| 17.12.2024 | 01.01.2025 | Art. 2 Abs. 1, a., 2. | geändert | OGS 2024, 44 |
+| 17.12.2024 | 01.01.2025 | Art. 2 Abs. 1, a., 3. | eingefügt | OGS 2024, 44 |
+| 17.12.2024 | 01.01.2025 | Art. 2 Abs. 1, c., 1a. | aufgehoben | OGS 2024, 44 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -609,8 +619,11 @@ OGS 2002, 33
 | Art. 2 Abs. 1, a. | 21.09.2004 | 01.07.2004 | geändert | OGS 2004, 57 |
 | Art. 2 Abs. 1, a., 1. | 14.12.2010 | 01.01.2011 | aufgehoben | OGS 2010, 96 |
 | Art. 2 Abs. 1, a., 2. | 10.06.2008 | 01.07.2008 | eingefügt | OGS 2008, 49 |
+| Art. 2 Abs. 1, a., 2. | 17.12.2024 | 01.01.2025 | geändert | OGS 2024, 44 |
+| Art. 2 Abs. 1, a., 3. | 17.12.2024 | 01.01.2025 | eingefügt | OGS 2024, 44 |
 | Art. 2 Abs. 1, b., 1. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
 | Art. 2 Abs. 1, c., 1a. | 21.09.2021 | 01.10.2021 | eingefügt | OGS 2021, 31 |
+| Art. 2 Abs. 1, c., 1a. | 17.12.2024 | 01.01.2025 | aufgehoben | OGS 2024, 44 |
 | Art. 2 Abs. 1, c., 5. | 14.12.2010 | 01.01.2011 | aufgehoben | OGS 2010, 96 |
 | Art. 2 Abs. 1, c., 6. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 2 Abs. 1, c., 7. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
@@ -663,6 +676,8 @@ OGS 2002, 33
 | Art. 3 Abs. 1, e. | 21.09.2004 | 01.01.2005 | geändert | OGs 2004, 57 |
 | Art. 3 Abs. 1, e. | 10.06.2008 | 01.07.2008 | aufgehoben | OGS 2008, 49 |
 | Art. 3 Abs. 1, e1. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
+| Art. 3 Abs. 1, e1., 13. | 15.10.2024 | 01.01.2025 | geändert | OGS 2024, 24 |
+| Art. 3 Abs. 1, e1., 14. | 15.10.2024 | 01.01.2025 | eingefügt | OGS 2024, 24 |
 | Art. 3 Abs. 1, f., 1. | 26.06.2012 | 01.01.2013 | geändert | OGS 2012, 48 |
 | Art. 3 Abs. 1, f., 2. | 21.09.2004 | 01.01.2005 | geändert | OGS 2004, 57 |
 | Art. 3 Abs. 1, f., 2. | 14.12.2010 | 01.01.2011 | geändert | OGS 2010, 96 |
@@ -749,6 +764,7 @@ OGS 2002, 33
 | Art. 5 Abs. 1, b., 6. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 5 Abs. 1, b., 8. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 5 Abs. 1, b., 9. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
+| Art. 5 Abs. 1, b., 9. | 15.10.2024 | 01.01.2025 | aufgehoben | OGS 2024, 24 |
 | Art. 5 Abs. 1, c. | 09.02.2010 | 01.07.2010 | geändert | OGS 2010, 5 |
 | Art. 5 Abs. 1, c., 1a. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
 | Art. 5 Abs. 1, c., 2. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
