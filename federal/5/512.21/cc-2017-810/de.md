@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/810"
 title: "Verordnung vom 22. November 2017 über die Militärdienstpflicht (VMDP)"
 short: "VMDP"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2017-810-20240101-de-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2017-810-20250101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Militärdienstpflicht
 
 (VMDP)
 
-vom 22. November 2017 (Stand am 1. Januar 2024)
+vom 22. November 2017 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -1562,7 +1562,7 @@ Es kann anordnen:
 - a. die Verkürzung oder die Verlängerung von Ausbildungsdiensten bei Ereignissen höherer Gewalt;
 - b. gleich lange oder kürzere Dienste bei besonderen Ausbildungsbedürfnissen im Einzelfall.
 
-<sup>3</sup> Die Gruppe Verteidigung kann, im Einvernehmen mit dem VBS, selbstständig Staatsverträge zur Umsetzung bestehender Rahmenabkommen im Bereich der militärischen Ausbildungszusammenarbeit nach Artikel 48*a* MG abschliessen.
+<sup>3</sup> Die Gruppe Verteidigung kann zur Umsetzung bestehender Rahmenabkommen im Bereich der militärischen Ausbildungszusammenarbeit nach Artikel 48*a* MG im Einvernehmen mit dem Staatssekretariat für Sicherheitspolitik (SEPOS) selbstständig Staatsverträge von beschränkter Tragweite im Sinne von Artikel 7*a* Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^126] abschliessen.[^127]
 
 ## 2. Abschnitt: Aufhebung und Änderung anderer Erlasse
 
@@ -1578,27 +1578,27 @@ Die Aufhebung und die Änderung anderer Erlasse werden in Anhang 7 geregelt.
 
 <sup>2</sup> Nach dem 1. Januar 2018 können auf Gesuch des oder der Angehörigen der Armee und des zuständigen Kommandos Subalternoffiziere und Hauptleute sowie Fachoffiziere und Fachoffizierinnen, die in eine für Subalternoffiziere oder Hauptleute vorgesehene Offiziersfunktion eingeteilt sind, bis längstens am 31. Dezember 2022 zur Verlängerung der Militärdienstpflicht zugelassen werden, wenn die Voraussetzungen für die Verlängerung der Militärdienstpflicht nach Artikel 21 Absatz 1 vorliegen.
 
-###### Art. 109 Ausbildungsdienstpflicht bei Beförderung oder Funktionsübernahme vor dem 1. Januar 2018 (Art. 42 MG)[^126]
+###### Art. 109 Ausbildungsdienstpflicht bei Beförderung oder Funktionsübernahme vor dem 1. Januar 2018 (Art. 42 MG)[^128]
 
 <sup>1</sup>
 
-Die Zahl der insgesamt zu leistenden anrechenbaren Tage Ausbildungsdienst für die folgenden Angehörigen der Armee, die vor dem 1. Januar 2018 zu ihrem aktuellen Grad befördert wurden, beträgt für:[^127]
+Die Zahl der insgesamt zu leistenden anrechenbaren Tage Ausbildungsdienst für die folgenden Angehörigen der Armee, die vor dem 1. Januar 2018 zu ihrem aktuellen Grad befördert wurden, beträgt für:[^129]
 
 - a. Obergefreite: 245 Tage;
-- a<sup>bis</sup>.[^128] Obergefreite als Grenadier, Grenadierin: 280 Tage;
+- a<sup>bis</sup>.[^130] Obergefreite als Grenadier, Grenadierin: 280 Tage;
 - b. Korporale: 260 Tage;
 - c. Wachtmeister: 400 Tage;
-- d.[^129] Wachtmeister als Grenadier oder Grenadierin: 425 Tage;
-- d<sup>bis</sup>.[^130] Wachtmeister als Fallschirmaufklärer oder Fallschirmaufklärerin: 865 Tage;
+- d.[^131] Wachtmeister als Grenadier oder Grenadierin: 425 Tage;
+- d<sup>bis</sup>.[^132] Wachtmeister als Fallschirmaufklärer oder Fallschirmaufklärerin: 865 Tage;
 - e. Oberwachtmeister: 430 Tage;
-- e<sup>bis</sup>.[^131] Oberwachtmeister als Fallschirmaufklärer oder Fallschirmaufklärerin: 865 Tage;
+- e<sup>bis</sup>.[^133] Oberwachtmeister als Fallschirmaufklärer oder Fallschirmaufklärerin: 865 Tage;
 - f. Feldweibel: 450 Tage;
 - g. Hauptfeldweibel oder Fouriere: 500 Tage;
 - h. Adjutantunteroffiziere: 620 Tage;
 - i. Stabsadjutanten: 630 Tage;
 - j. Haupt- oder Chefadjutanten: 730 Tage;
 - k. Subalternoffiziere: 600 Tage;
-- k<sup>bis</sup>.[^132] Subalternoffizier als Fallschirmaufklärer oder Fallschirmaufklärerin: 1105 Tage.
+- k<sup>bis</sup>.[^134] Subalternoffizier als Fallschirmaufklärer oder Fallschirmaufklärerin: 1105 Tage.
 
 <sup>2</sup>
 
@@ -1606,7 +1606,7 @@ Die Zahl der insgesamt zu leistenden anrechenbaren Tage Ausbildungsdienst für d
 
 - a. Militärärzte, Militärärztinnen und Apotheker, Apothekerinnen: 456 Tage;
 - b. Zahnärzte und Zahnärztinnen: 538 Tage;
-- c.[^133] Veterinärärzte, Veterinärärztinnen und Lebensmittelinspektoren, Lebensmittelinspektorinnen: 536 Tage.[^134]
+- c.[^135] Veterinärärzte, Veterinärärztinnen und Lebensmittelinspektoren, Lebensmittelinspektorinnen: 536 Tage.[^136]
 
 <sup>2bis</sup>
 
@@ -1614,11 +1614,11 @@ Die Zahl der insgesamt zu leistenden anrechenbaren Tage Ausbildungsdienst für d
 
 - a. Hauptleute als Militärpilot, Militärpilotin, Bordoperateur, Bordoperateurin, Drohnenoperateur oder Drohnenoperateurin: 1311 Tage;
 - b. Major als Militärpilot, Militärpilotin, Bordoperateur, Bordoperateurin, Drohnenoperateur oder Drohnenoperateurin: 1368 Tage;
-- c. Oberstleutnant als Militärpilot, Militärpilotin, Bordoperateur, Bordoperateurin, Drohnenoperateur oder Drohnenoperateurin: 1380 Tage.[^135]
+- c. Oberstleutnant als Militärpilot, Militärpilotin, Bordoperateur, Bordoperateurin, Drohnenoperateur oder Drohnenoperateurin: 1380 Tage.[^137]
 
-<sup>3</sup> Hauptleute und Stabsoffiziere, die vor dem 1. Januar 2018 zu ihrem aktuellen Grad befördert oder in ihre aktuelle Funktion eingeteilt wurden und für die keine Weiterausbildung vorgesehen ist, leisten Ausbildungsdienste während vier bis acht Jahren.[^136]
+<sup>3</sup> Hauptleute und Stabsoffiziere, die vor dem 1. Januar 2018 zu ihrem aktuellen Grad befördert oder in ihre aktuelle Funktion eingeteilt wurden und für die keine Weiterausbildung vorgesehen ist, leisten Ausbildungsdienste während vier bis acht Jahren.[^138]
 
-###### Art. 109a[^137] Ausbildungsdienstpflicht für aus Bestandesgründen nicht in die aktive Armee eingeteilte Angehörige der Armee (Art. 60 MG)
+###### Art. 109a[^139] Ausbildungsdienstpflicht für aus Bestandesgründen nicht in die aktive Armee eingeteilte Angehörige der Armee (Art. 60 MG)
 
 Angehörigen der Armee, die vor dem 31. Dezember 2017 ihre Ausbildungsdienstpflicht noch nicht erfüllt hatten und aus Bestandesgründen nicht in der aktiven Armee eingeteilt waren, werden pro Kalenderjahr dieser Nichteinteilung 19 Tage an die Ausbildungsdienstpflicht angerechnet, abzüglich im entsprechenden Jahr effektiv geleisteter oder aus persönlichen Gründen verschobener Tage Ausbildungsdienst.
 
@@ -1642,7 +1642,7 @@ Für durchdienende Unteroffiziere, höhere Unteroffiziere und Subalternoffiziere
 - b. für Feldweibel, Hauptfeldweibel und Fourier: 500 Tage;
 - c. für Subalternoffiziere: 600 Tage.
 
-<sup>3</sup> Durchdienende nach den Absätzen 1 und 2 werden nicht mehr zu Ausbildungsdiensten aufgeboten und ihre Ausbildungsdienstpflicht gilt im Sinne von Artikel 54*a* MG als erfüllt, wenn sie von den insgesamt zu leistenden anrechenbaren Tagen Ausbildungsdienst höchstens noch den Anteil nach Artikel 63 Absatz 2<sup>bis</sup> leisten müssten.[^138]
+<sup>3</sup> Durchdienende nach den Absätzen 1 und 2 werden nicht mehr zu Ausbildungsdiensten aufgeboten und ihre Ausbildungsdienstpflicht gilt im Sinne von Artikel 54*a* MG als erfüllt, wenn sie von den insgesamt zu leistenden anrechenbaren Tagen Ausbildungsdienst höchstens noch den Anteil nach Artikel 63 Absatz 2<sup>bis</sup> leisten müssten.[^140]
 
 ###### Art. 112 Unteroffiziersschule in der ersten Januarwoche 2018
 
@@ -1840,7 +1840,7 @@ Anhang 3
 | 7.2 | Oberstlt i Gst | Oberst i Gst | X |  |  |  |  | 42 | Generalstabslehrgang IV** und V** |  |  |
 | Höhere Stabsoffiziere (Brigadier, Divisionär, Korpskommandant) | Genehmigung durch Chef/Chefin VBS | Ernennung durch Bundesrat |  |  |  |  |  |  |  |  |  |
 
-| Legende:1 Die Bedingungen für die Vorschlagserteilung gelten nicht für das Militärische Personal* Beförderung während des Ausbildungsdienstes, administrativ auf den ersten Tag nach bestandenem Ausbildungsdienst** Beförderung durch Quartalsbeförderung per 01.01./01.04./01.07./01.10. mit Einteilung in die Funktion[tab]ADF Ausbildungsdienste der FormationenADF DD Ausbildungsdienste der Formationen für Durchdienende (restliche Diensttage ohne Unterbruch)Adj Uof Adjutantunteroffizier | CdA Chef/in der ArmeeChefadj ChefadjutantDD DurchdienendeEinh Kdt Einheitskommandant/in, unter dem/der die Angehörigen der Armee Dienst leistenEinh Kdt GAD Einheitskommandant/in GrundausbildungFour FourierFw FeldweibelGfr GefreiterHöh Uof Höherer UnteroffizierHptadj HauptadjutantHptfw HauptfeldweibelHptm Hauptmann | i Gst im GeneralstabKdt KAD Kommandant/in KaderausbildungsdienstLt LeutnantMaj MajorOberstlt OberstleutnantOblt OberleutnantObwm OberwachtmeisterRekr RekrutSdt SoldatStabsadj StabsadjutantUof UnteroffizierWm WachtmeisterWK Wiederholungskurse |
+| Legende:1 Die Bedingungen für die Vorschlagserteilung gelten nicht für das Militärische Personal* Beförderung während des Ausbildungsdienstes, administrativ auf den ersten Tag nach bestandenem Ausbildungsdienst** Beförderung durch Quartalsbeförderung per 01.01./01.04./01.07./01.10. mit Einteilung in die FunktionADF Ausbildungsdienste der FormationenADF DD Ausbildungsdienste der Formationen für Durchdienende (restliche Diensttage ohne Unterbruch)Adj Uof Adjutantunteroffizier | CdA Chef/in der ArmeeChefadj ChefadjutantDD DurchdienendeEinh Kdt Einheitskommandant/in, unter dem/der die Angehörigen der Armee Dienst leistenEinh Kdt GAD Einheitskommandant/in GrundausbildungFour FourierFw FeldweibelGfr GefreiterHöh Uof Höherer UnteroffizierHptadj HauptadjutantHptfw HauptfeldweibelHptm Hauptmann | i Gst im GeneralstabKdt KAD Kommandant/in KaderausbildungsdienstLt LeutnantMaj MajorOberstlt OberstleutnantOblt OberleutnantObwm OberwachtmeisterRekr RekrutSdt SoldatStabsadj StabsadjutantUof UnteroffizierWm WachtmeisterWK Wiederholungskurse |
 |---|---|---|
 
 Anhang 4
@@ -1972,7 +1972,7 @@ Anhang 4
 | 4.0 | Lt | 33 |  |  | anstelle Kadervorkurs und Praktischer Dienst in Rekrutenschule (131 Tage) |  |
 | 5.0 | Hptm |  | 12–16 | 33 | anstelle Technischer Lehrgang (5–26 Tage) sowie Kadervorkurs und Praktischer Dienst in Rekrutenschule (131 Tage) |  |
 
-| Legende:X Berufliche Ausbildungslehrgänge im Rahmen des Anstellungsverhältnisses ohne Anrechenbarkeit an die Ausbildungsdienstpflicht.* Der Grad eines Berufsunteroffiziers/einer Berufsunteroffizierin darf in der Milizfunktion höchstens um einen Grad höher sein als sein/ihr Grad in der beruflichen Funktion. [tab]Adj Uof AdjutantunteroffizierBACI Battle Area ClearanceBEMS Berechtigung für den Einsatz von Munition mit SprengwirkungBO Berufsoffizier/inBU Berufsunteroffizier/inChefadj ChefadjutantCMD Conventional Munitions DisposalEOD Explosive Ordnance DisposalFour FourierFw FeldweibelGAL BUSA Grundausbildungslehrgang Berufsunteroffiziersschule der ArmeeGfr GefreiterHMA Humanitarian Mine ActionHptadj HauptadjutantHptfw HauptfeldweibelHptm Hauptmann | IEDD Improvised Explosive Device Disposali Gst im GeneralstabKAMIBES KampfmittelbeseitigungKAMIR Kampfmittelbeseitigung und MinenräumungLt LeutnantMaj MajorMP MilitärpolizeiOberstlt OberstleutnantObgfr ObergefreiterOblt OberleutnantObwm OberwachtmeisterRekr RekrutSdt SoldatStabsadj StabsadjutantWAL WeiterausbildungslehrgangWm Wachtmeister |
+| Legende:X Berufliche Ausbildungslehrgänge im Rahmen des Anstellungsverhältnisses ohne Anrechenbarkeit an die Ausbildungsdienstpflicht.* Der Grad eines Berufsunteroffiziers/einer Berufsunteroffizierin darf in der Milizfunktion höchstens um einen Grad höher sein als sein/ihr Grad in der beruflichen Funktion. Adj Uof AdjutantunteroffizierBACI Battle Area ClearanceBEMS Berechtigung für den Einsatz von Munition mit SprengwirkungBO Berufsoffizier/inBU Berufsunteroffizier/inChefadj ChefadjutantCMD Conventional Munitions DisposalEOD Explosive Ordnance DisposalFour FourierFw FeldweibelGAL BUSA Grundausbildungslehrgang Berufsunteroffiziersschule der ArmeeGfr GefreiterHMA Humanitarian Mine ActionHptadj HauptadjutantHptfw HauptfeldweibelHptm Hauptmann | IEDD Improvised Explosive Device Disposali Gst im GeneralstabKAMIBES KampfmittelbeseitigungKAMIR Kampfmittelbeseitigung und MinenräumungLt LeutnantMaj MajorMP MilitärpolizeiOberstlt OberstleutnantObgfr ObergefreiterOblt OberleutnantObwm OberwachtmeisterRekr RekrutSdt SoldatStabsadj StabsadjutantWAL WeiterausbildungslehrgangWm Wachtmeister |
 |---|---|
 
 Anhang 5
@@ -2050,18 +2050,18 @@ I
 
 Die nachstehenden Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 10. April 2002[^139] über die Rekrutierung;
-- 2. Verordnung des VBS vom 16. April 2002[^140] über die Rekrutierung;
-- 3. Verordnung vom 24. September 2004[^141] über die Militärdienstpflicht der Auslandschweizer und Auslandschweizerinnen sowie der Doppelbürger und Doppelbürgerinnen;
-- 4. Verordnung vom 10. Dezember 2004[^142] über das militärische Kontrollwesen;
-- 5. Verordnung vom 19. November 2003[^143] über die Militärdienstpflicht;
-- 6. Verordnung des VBS vom 5. September 2013[^144] über die freiwilligen Dienstleistungen.
+- 1. Verordnung vom 10. April 2002[^141] über die Rekrutierung;
+- 2. Verordnung des VBS vom 16. April 2002[^142] über die Rekrutierung;
+- 3. Verordnung vom 24. September 2004[^143] über die Militärdienstpflicht der Auslandschweizer und Auslandschweizerinnen sowie der Doppelbürger und Doppelbürgerinnen;
+- 4. Verordnung vom 10. Dezember 2004[^144] über das militärische Kontrollwesen;
+- 5. Verordnung vom 19. November 2003[^145] über die Militärdienstpflicht;
+- 6. Verordnung des VBS vom 5. September 2013[^146] über die freiwilligen Dienstleistungen.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^145]
+…[^147]
 
 [^1]: SR 510.10
 [^2]: SR 520.1
@@ -2188,23 +2188,25 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^123]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 820).
 [^124]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 820).
 [^125]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 820).
-[^126]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^127]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^128]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^129]: Fassung gemäss Anhang 2 Ziff. 2 der Militärflugdienstverordnung vom 18. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 213).
-[^130]: Eingefügt durch Anhang 2 Ziff. 2 der Militärflugdienstverordnung vom 18. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 213).
-[^131]: Eingefügt durch Anhang 2 Ziff. 2 der Militärflugdienstverordnung vom 18. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 213).
+[^126]: SR 172.010
+[^127]: Fassung gemäss Art. 17 Ziff. 1 der V vom 13. Nov. 2024 über die internationale militärische Kooperation, in Kraft seit 1. Jan. 2025 (AS 2024 685).
+[^128]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^129]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^130]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^131]: Fassung gemäss Anhang 2 Ziff. 2 der Militärflugdienstverordnung vom 18. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 213).
 [^132]: Eingefügt durch Anhang 2 Ziff. 2 der Militärflugdienstverordnung vom 18. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 213).
-[^133]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 820).
-[^134]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^135]: Eingefügt durch Anhang 2 Ziff. 2 der Militärflugdienstverordnung vom 18. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 213).
+[^133]: Eingefügt durch Anhang 2 Ziff. 2 der Militärflugdienstverordnung vom 18. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 213).
+[^134]: Eingefügt durch Anhang 2 Ziff. 2 der Militärflugdienstverordnung vom 18. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 213).
+[^135]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 820).
 [^136]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^137]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^138]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^139]: [AS 2002 723; 2003 4599 Art. 9 Ziff. 1, 5179 Art. 24; 2004 4357 Art. 7, 4955 Anhang 3, 5299 Art. 44; 2005 5099 Ziff. III 2; 2006 4705 Ziff. II 35; 2007 389 Ziff. II; 2009 6667 Anhang 36 Ziff. 3; 2010 5971 Ziff. I 6; 2011 5227 Ziff. I 4.5; 2017 487 Ziff. I 2]
-[^140]: [AS 2002 892; 2010 6099 Ziff. I 2]
-[^141]: [AS 2004 4357;2009 4291 Beilage Ziff. 3; 2010 5971 Ziff. I 8]
-[^142]: [AS 2004 5299; 2007 6751 Beilage 2 Ziff. 2; 2008 4943 Ziff. I 15; 2009 4291 Beilage Ziff. 4, 6667 Anhang 36 Ziff. 5; 2010 5971 Ziff. I 9]
-[^143]: [AS 2003 4609; 2004 5319; 2005 5099; 2007 6751; 2008 5747 Anhang Ziff. 9; 2009 5887; 2010 5971 Ziff. I 10; 2011 6183; 2012 3415, 6493 Anhang 2 Ziff. 2; 2013 2735, 2761 Ziff. II, 3037; 2014 2849; 2017 487 Ziff. I 3]
-[^144]: [AS 2013 3023]
-[^145]: Die Änderungen können unter AS 2017 7405 konsultiert werden.
+[^137]: Eingefügt durch Anhang 2 Ziff. 2 der Militärflugdienstverordnung vom 18. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 213).
+[^138]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^139]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^140]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^141]: [AS 2002 723; 2003 4599 Art. 9 Ziff. 1, 5179 Art. 24; 2004 4357 Art. 7, 4955 Anhang 3, 5299 Art. 44; 2005 5099 Ziff. III 2; 2006 4705 Ziff. II 35; 2007 389 Ziff. II; 2009 6667 Anhang 36 Ziff. 3; 2010 5971 Ziff. I 6; 2011 5227 Ziff. I 4.5; 2017 487 Ziff. I 2]
+[^142]: [AS 2002 892; 2010 6099 Ziff. I 2]
+[^143]: [AS 2004 4357;2009 4291 Beilage Ziff. 3; 2010 5971 Ziff. I 8]
+[^144]: [AS 2004 5299; 2007 6751 Beilage 2 Ziff. 2; 2008 4943 Ziff. I 15; 2009 4291 Beilage Ziff. 4, 6667 Anhang 36 Ziff. 5; 2010 5971 Ziff. I 9]
+[^145]: [AS 2003 4609; 2004 5319; 2005 5099; 2007 6751; 2008 5747 Anhang Ziff. 9; 2009 5887; 2010 5971 Ziff. I 10; 2011 6183; 2012 3415, 6493 Anhang 2 Ziff. 2; 2013 2735, 2761 Ziff. II, 3037; 2014 2849; 2017 487 Ziff. I 3]
+[^146]: [AS 2013 3023]
+[^147]: Die Änderungen können unter AS 2017 7405 konsultiert werden.
