@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086"
 title: "Ordonnance du 27 juin 1990 relative à la désignation des organisations habilitées à recourir dans les domaines de la protection de l'environnement ainsi que de la protection de la nature et du paysage (ODO)"
 short: "ODO"
 lang: "fr"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20190601/fr/xml/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20190601-fr-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ Ordonnance
 
 relative à la désignation des organisations habilitées à recourir<br>dans les domaines de la protection de l’environnement<br>ainsi que de la protection de la nature et du paysage
 
-(ODO)**[^1]**
+(ODO)[^1]
 
-du 27 juin 1990 (Etat le 1<sup>er</sup> juin 2019)
+du 27 juin 1990 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -91,7 +91,7 @@ Annexe
 | 5. Ligue suisse du patrimoine national (LSP) | x | x |
 | 6. Pro Natura | x | x |
 | 7. Club alpin suisse (CAS) | x | x |
-| 8. … |  |  |
+| 8. Paysage Libre Suisse | x | x |
 | 9. Helvetia Nostra | x | x |
 | 10. Association Suisse pour la protection de santé et de technique de l’environnement (ASTE) | x |  |
 | 11. Société suisse de pédologie (SSP) | x | x |
@@ -115,8 +115,8 @@ Annexe
 | 29. Médecins en faveur de l’environnement | x |  |
 | 30. Initiative des Alpes | x | x |
 | 31. Mountain Wilderness | x | x |
-| <sup>a</sup>Les organisations signalées par x sont habilitées à recourir conformément aux art. 55, 55*f* LPE et 28 LGG. |  |  |
-| <sup>b</sup>Les organisations signalées par x sont habilitées à recourir conformément à l’art. 12 LPN. |  |  |
+| <sup>a</sup> Les organisations signalées par x sont habilitées à recourir conformément aux art. 55, 55*f* LPE et 28 LGG. |  |  |
+| <sup>b</sup> Les organisations signalées par x sont habilitées à recourir conformément à l’art. 12 LPN. |  |  |
 
 [^1]: Nouvelle teneur du titre selon le ch. I de l’O du 15 juin 1998, en vigueur depuis le 1er juil. 1998 (RO 1998 1570).
 [^2]: RS 814.01
