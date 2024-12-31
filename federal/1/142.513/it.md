@@ -4,8 +4,8 @@ sr: "142.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/303"
 title: "Ordinanza del 12 aprile 2006 concernente il sistema d'informazione centrale sulla migrazione (Ordinanza SIMIC)"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2006-303-20240101-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2006-303-20250101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente il sistema d’informazione centrale <br>sulla migrazio
 
 (Ordinanza SIMIC)
 
-del 12 aprile 2006 (Stato 1° gennaio 2024)
+del 12 aprile 2006 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -46,7 +46,7 @@ Nella presente ordinanza s’intende per:
   - 3. l’accordo del 21 giugno 1999[^8] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone,
   - 4. l’accordo del 21 giugno 2001[^9] di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio (AELS),
   - 5.[^10] gli Accordi di associazione alla normativa di Schengen e di Dublino; tali accordi sono menzionati nell’allegato 4,
-  - [tab] 6.[^11] l’accordo del 25 febbraio 2019[^12] tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e d’Irlanda del Nord sui diritti dei cittadini in seguito al recesso del Regno Unito dall’Unione europea e dall’Accordo sulla libera circolazione delle persone,
+  - 6.[^11] l’accordo del 25 febbraio 2019[^12] tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e d’Irlanda del Nord sui diritti dei cittadini in seguito al recesso del Regno Unito dall’Unione europea e dall’Accordo sulla libera circolazione delle persone,
   - 7.[^13] gli articoli 66*a* e 66*a*<sup>bis</sup> del Codice penale svizzero (CP)[^14] e gli articoli 49*a* e 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927[^15] (CPM);
 - b.
   dati del settore dell’asilo: i dati personali trattati nell’ambito dei compiti previsti dagli atti normativi seguenti:
@@ -141,11 +141,7 @@ Le autorità menzionate qui sotto notificano i dati seguenti:[^40]
 
 <sup>2</sup> La SEM può ricevere notificazioni concernenti stranieri che hanno lasciato la Svizzera o la cui dimora è ignota e che non adempiono i loro obblighi di diritto pubblico o alimentari.
 
-###### Art. 6a[^44] Dati relativi alla procedura di notificazione ai fini dell’esercizio di un’attività lucrativa di breve durata
-
-<sup>1</sup> Se la notifica secondo l’articolo 6 della legge dell’8 ottobre 1999[^45] sui lavoratori distaccati o l’articolo 9 capoverso 1<sup>bis</sup> dell’ordinanza del 22 maggio 2002[^46] sull’introduzione della libera circolazione delle persone è effettuata on line, i relativi dati personali sono registrati in una memoria intermedia sui server del Dipartimento federale di giustizia e polizia (DFGP) e in seguito trasferiti nel SIMIC.
-
-<sup>2</sup> I dati registrati nella memoria intermedia che non sono stati aggiornati da due anni sono distrutti automaticamente.
+###### Art. 6a[^44]
 
 ###### Art. 7 Procedura di notificazione e registrazione dei dati (art. 7 cpv. 1 LSISA)
 
@@ -153,15 +149,15 @@ Le autorità menzionate qui sotto notificano i dati seguenti:[^40]
 
 I dati personali possono essere notificati:
 
-- a.[^47] on line per il tramite dell’applicazione web;
-- b.[^48] elettronicamente per il tramite delle interfacce corrispondenti;
+- a.[^45] on line per il tramite dell’applicazione web;
+- b.[^46] elettronicamente per il tramite delle interfacce corrispondenti;
 - c. sotto forma cartacea, su moduli di notificazione.
 
 <sup>2</sup> La SEM determina a quali condizioni i dati personali possono essere notificati per via informatica e indica i controlli da eseguire prima della loro notificazione on line (prova di plausibilità).
 
-<sup>3</sup> Esso registra immediatamente i dati notificati nel SIMIC.[^49]
+<sup>3</sup> Esso registra immediatamente i dati notificati nel SIMIC.[^47]
 
-###### Art. 8[^50] Dati relativi a ricorsi (art. 8 LSISA)
+###### Art. 8[^48] Dati relativi a ricorsi (art. 8 LSISA)
 
 Il Tribunale amministrativo federale annuncia periodicamente in forma elettronica alla SEM i dati concernenti il deposito e l’evasione dei ricorsi.
 
@@ -172,52 +168,53 @@ Il Tribunale amministrativo federale annuncia periodicamente in forma elettronic
 La SEM può permettere alle autorità seguenti di accedere con procedura di richiamo ai dati del settore degli stranieri:
 
 - a. le autorità cantonali e comunali competenti in materia di stranieri, le autorità cantonali e comunali di polizia e quelle cantonali e comunali preposte al mercato del lavoro e alla cittadinanza per l’adempimento dei loro compiti in materia di stranieri, nonché le autorità cantonali e comunali di polizia per l’identificazione delle persone;
-- a<sup>bis</sup>.[^51] le autorità incaricate dell’esecuzione dell’espulsione di cui all’articolo 66*a* o 66*a*<sup>bis</sup> CP[^52] o all’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^53]: per registrare le espulsioni, nella parte nazionale del Sistema d’informazione Schengen, quali segnalazioni ai fini del rimpatrio o ai fini della non ammissione e del divieto di soggiorno;
+- a<sup>bis</sup>.[^49] le autorità incaricate dell’esecuzione dell’espulsione di cui all’articolo 66*a* o 66*a*<sup>bis</sup> CP[^50] o all’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^51]: per registrare le espulsioni, nella parte nazionale del Sistema d’informazione Schengen, quali segnalazioni ai fini del rimpatrio o ai fini della non ammissione e del divieto di soggiorno;
 - b.
   i seguenti servizi dell’Ufficio federale di polizia (fedpol):
-  - 1.[^54] la divisione Diritto e misure: esclusivamente per la pronuncia di misure di respingimento per la salvaguardia della sicurezza interna ed esterna della Svizzera conformemente alla legge federale del 21 marzo 1997[^55] sulle misure per la salvaguardia della sicurezza interna (LMSI) nonché per l’esame di misure di allontanamento e di respingimento conformemente alla LStrI[^56],
-  - 2.[^57] il servizio incaricato della gestione del RIPOL: esclusivamente per l’identificazione delle persone nell’ambito del controllo delle segnalazioni RIPOL ai sensi dell’ordinanza RIPOL 26 ottobre 2016[^58],
-  - 3.[^59] i servizi competenti in materia di corrispondenza Interpol, la Divisione Centrale operativa e l’ufficio SIRENE: esclusivamente per l’identificazione delle persone nell’ambito dello scambio intercantonale e internazionale delle informazioni di polizia, segnatamente nell’ambito della cooperazione con l’Ufficio europeo di polizia (Europol) nonché per l’esame delle misure di respingimento a tutela della sicurezza interna e esterna della Svizzera,
-  - 4.[^60]
+  - 1.[^52] la divisione Diritto e misure: esclusivamente per la pronuncia di misure di respingimento per la salvaguardia della sicurezza interna ed esterna della Svizzera conformemente alla legge federale del 21 marzo 1997[^53] sulle misure per la salvaguardia della sicurezza interna (LMSI) nonché per l’esame di misure di allontanamento e di respingimento conformemente alla LStrI[^54],
+  - 2.[^55] il servizio incaricato della gestione del RIPOL: esclusivamente per l’identificazione delle persone nell’ambito del controllo delle segnalazioni RIPOL ai sensi dell’ordinanza RIPOL 26 ottobre 2016[^56],
+  - 3.[^57] i servizi competenti in materia di corrispondenza Interpol, la Divisione Centrale operativa e l’ufficio SIRENE: esclusivamente per l’identificazione delle persone nell’ambito dello scambio intercantonale e internazionale delle informazioni di polizia, segnatamente nell’ambito della cooperazione con l’Ufficio europeo di polizia (Europol) nonché per l’esame delle misure di respingimento a tutela della sicurezza interna e esterna della Svizzera,
+  - 4.[^58]
     i servizi competenti della Polizia giudiziaria federale: esclusivamente:
     - – per l’identificazione delle persone in relazione con l’assistenza amministrativa, in occasione di inchieste della polizia di sicurezza e della polizia giudiziaria, nonché nell’ambito dello scambio intercantonale e internazionale delle informazioni di polizia,
     - – per l’esame dell’idoneità di una persona per un programma di protezione dei testimoni e lo svolgimento di analisi dei rischi,
   - 5. il servizio competente in materia di documenti e di ricerche di persone scomparse: esclusivamente per le ricerche concernenti la dimora delle persone,
-  - 6.[^61] il servizio incaricato della gestione dell’AFIS: esclusivamente per l’identificazione di persone ai sensi dell’articolo 102 capoverso 1 LStrI[^62],
-  - 7. il servizio competente presso la SEM di comunicazione in materia di riciclaggio di denaro: esclusivamente per l’identificazione delle persone e l’accertamento del loro statuto di dimora effettuati nell’ambito dei suoi compiti legali nella lotta contro il riciclaggio di denaro, la criminalità organizzata e il finanziamento del terrorismo di cui all’articolo 23 della legge federale del 10 ottobre 1997[^63] sul riciclaggio di denaro,
-  - 8.[^64] il servizio competente per l’adempimento dei compiti secondo la legge federale del 25 settembre 2020[^65] sui precursori di sostanze esplodenti (LPre): esclusivamente per l’identificazione delle persone nell’ambito del trattamento delle domande di autorizzazione di acquisto e di autorizzazione eccezionale, della verifica di tali autorizzazioni e del trattamento di segnalazioni di eventi sospetti;
-  - c.[^66] i seguenti servizi dell’Ufficio federale di giustizia:
-  - 1. la Divisione Assistenza giudiziaria internazionale: in relazione con procedimenti di assistenza giudiziaria internazionale ai sensi della legge federale del 20 marzo 1981[^67] sull’assistenza internazionale in materia penale,
-  - 2. l’Ambito direzionale Diritto privato: in relazione con procedure ai sensi della legge federale del 21 dicembre 2007[^68] sul rapimento internazionale dei minori e sulle Convenzioni dell’Aia sulla protezione dei minori e degli adulti (LF-RMA);
-- d.[^69] il Tribunale amministrativo federale: per l’istruzione dei ricorsi conformemente alla LStrI;
-- e.[^70] i posti di frontiera delle autorità cantonali di polizia e il Corpo delle guardie di confine: per l’esecuzione dei controlli delle persone, il rilascio di visti in via eccezionale e la segnalazione della partenza delle persone tenute a lasciare lo spazio Schengen;
+  - 6.[^59] il servizio incaricato della gestione dell’AFIS: esclusivamente per l’identificazione di persone ai sensi dell’articolo 102 capoverso 1 LStrI[^60],
+  - 7. il servizio competente presso la SEM di comunicazione in materia di riciclaggio di denaro: esclusivamente per l’identificazione delle persone e l’accertamento del loro statuto di dimora effettuati nell’ambito dei suoi compiti legali nella lotta contro il riciclaggio di denaro, la criminalità organizzata e il finanziamento del terrorismo di cui all’articolo 23 della legge federale del 10 ottobre 1997[^61] sul riciclaggio di denaro,
+  - 8.[^62] il servizio competente per l’adempimento dei compiti secondo la legge federale del 25 settembre 2020[^63] sui precursori di sostanze esplodenti (LPre): esclusivamente per l’identificazione delle persone nell’ambito del trattamento delle domande di autorizzazione di acquisto e di autorizzazione eccezionale, della verifica di tali autorizzazioni e del trattamento di segnalazioni di eventi sospetti;
+- c.[^64]
+  i seguenti servizi dell’Ufficio federale di giustizia:
+  - 1. la Divisione Assistenza giudiziaria internazionale: in relazione con procedimenti di assistenza giudiziaria internazionale ai sensi della legge federale del 20 marzo 1981[^65] sull’assistenza internazionale in materia penale,
+  - 2. l’Ambito direzionale Diritto privato: in relazione con procedure ai sensi della legge federale del 21 dicembre 2007[^66] sul rapimento internazionale dei minori e sulle Convenzioni dell’Aia sulla protezione dei minori e degli adulti (LF-RMA);
+- d.[^67] il Tribunale amministrativo federale: per l’istruzione dei ricorsi conformemente alla LStrI;
+- e.[^68] i posti di frontiera delle autorità cantonali di polizia e il Corpo delle guardie di confine: per l’esecuzione dei controlli delle persone, il rilascio di visti in via eccezionale e la segnalazione della partenza delle persone tenute a lasciare lo spazio Schengen;
 - f. le rappresentanze e le missioni svizzere all’estero: per l’esame delle richieste di visto e per l’adempimento dei compiti nell’ambito della legislazione svizzera in materia di cittadinanza;
-- g.[^71] il Segretariato di Stato, la Direzione politica e la Direzione consolare del DFAE: per l’esame e la decisione relativi alle richieste di visto nella sfera di competenze del Dipartimento;
-- h. la Centrale di compensazione: per il chiarimento delle domande di prestazioni nonché per l’assegnazione e la verifica del numero AVS[^72];
+- g.[^69] il Segretariato di Stato, la Direzione politica e la Direzione consolare del DFAE: per l’esame e la decisione relativi alle richieste di visto nella sfera di competenze del Dipartimento;
+- h. la Centrale di compensazione: per il chiarimento delle domande di prestazioni nonché per l’assegnazione e la verifica del numero AVS[^70];
 - i. le autorità fiscali cantonali: per l’adempimento dei loro compiti in materia di riscossione dell’imposta alla fonte;
-- j. le Commissioni tripartite previste quali organi di controllo nell’articolo 7 capoverso 1 lettera b della legge dell’8 ottobre 1999[^73] sui lavoratori distaccati in Svizzera: per lo svolgimento dei loro compiti giusta l’articolo 11 dell’ordinanza del 21 maggio 2003[^74] sui lavoratori distaccati in Svizzera;
-- k.[^75] gli uffici dello stato civile, le autorità cantonali di vigilanza sullo stato civile e l’Ufficio federale dello stato civile: per l’identificazione delle persone in relazione con fatti di stato civile, per la preparazione della celebrazione del matrimonio o della registrazione dell’unione domestica, nonché per evitare l’elusione del diritto in materia di stranieri secondo gli articoli 97*a* capoverso 1 del Codice civile[^76] e 6 capoverso 2 della legge del 18 giugno 2004[^77] sull’unione domestica registrata;
-- l. gli uffici cantonali di coordinamento nel settore dell’asilo e dei rifugiati: esclusivamente per garantire l’aiuto sociale giusta la LAsi[^78];
-- m.[^79] i servizi competenti per i registri di cui all’articolo 2 capoverso 2 della legge del 23 giugno 2006[^80] sull’armonizzazione dei registri nell’ambito dell’armonizzazione dei registri e dell’aggiornamento del numero AVS;
-- n.[^81]
+- j. le Commissioni tripartite previste quali organi di controllo nell’articolo 7 capoverso 1 lettera b della legge dell’8 ottobre 1999[^71] sui lavoratori distaccati in Svizzera: per lo svolgimento dei loro compiti giusta l’articolo 11 dell’ordinanza del 21 maggio 2003[^72] sui lavoratori distaccati in Svizzera;
+- k.[^73] gli uffici dello stato civile, le autorità cantonali di vigilanza sullo stato civile e l’Ufficio federale dello stato civile: per l’identificazione delle persone in relazione con fatti di stato civile, per la preparazione della celebrazione del matrimonio o della registrazione dell’unione domestica, nonché per evitare l’elusione del diritto in materia di stranieri secondo gli articoli 97*a* capoverso 1 del Codice civile[^74] e 6 capoverso 2 della legge del 18 giugno 2004[^75] sull’unione domestica registrata;
+- l. gli uffici cantonali di coordinamento nel settore dell’asilo e dei rifugiati: esclusivamente per garantire l’aiuto sociale giusta la LAsi[^76];
+- m.[^77] i servizi competenti per i registri di cui all’articolo 2 capoverso 2 della legge del 23 giugno 2006[^78] sull’armonizzazione dei registri nell’ambito dell’armonizzazione dei registri e dell’aggiornamento del numero AVS;
+- n.[^79]
   il Servizio delle attività informative della Confederazione (SIC):
-  - 1. per l’identificazione delle persone allo scopo di individuare tempestivamente e sventare minacce per la sicurezza interna o esterna ai sensi del l’articolo 6 capoverso 1 lettera a della legge federale del 25 settembre 2015[^82] sulle attività informative (LAIn),
-  - 2. per l’adempimento dei suoi compiti di verifica della minaccia per la sicurezza interna o esterna ai sensi della LCit[^83], della LStrI e della LAsi,
+  - 1. per l’identificazione delle persone allo scopo di individuare tempestivamente e sventare minacce per la sicurezza interna o esterna ai sensi del l’articolo 6 capoverso 1 lettera a della legge federale del 25 settembre 2015[^80] sulle attività informative (LAIn),
+  - 2. per l’adempimento dei suoi compiti di verifica della minaccia per la sicurezza interna o esterna ai sensi della LCit[^81], della LStrI e della LAsi,
   - 3. per l’esame di misure di allontanamento e di respingimento ai sensi della LStrI;
-- o.[^84] l’Amministrazione federale delle contribuzioni, per l’adempimento dei suoi compiti:
+- o.[^82] l’Amministrazione federale delle contribuzioni, per l’adempimento dei suoi compiti:
 - 1. nell’ambito della riscossione dell’imposta sul valore aggiunto sulle prestazioni che i contribuenti effettuano a titolo oneroso sul territorio svizzero (imposta sulle prestazioni eseguite sul territorio svizzero) e sull’acquisto di prestazioni di imprese con sede all’estero da parte di beneficiari che si trovano sul territorio svizzero (imposta sull’acquisto) e nell’ambito dell’applicazione dell’imposta preventiva,
 - 2. nell’ambito dell’esecuzione di procedimenti penali e di procedimenti di assistenza amministrativa e giudiziaria;
-- p.[^85]
-  l’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^86], per l’adempimento dei suoi compiti:
+- p.[^83]
+  l’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^84], per l’adempimento dei suoi compiti:
   - 1. nell’ambito della riscossione dell’imposta sul valore aggiunto sull’importazione di beni (imposta sull’importazione),
   - 2. nell’ambito dell’antifrode doganale per l’identificazione delle persone;
-- q.[^87] ...
-- r.[^88]
+- q.[^85] ...
+- r.[^86]
   l’Ufficio federale delle assicurazioni sociali: per l’adempimento dei suoi compiti:
-  - 1. in veste di autorità competente in materia di assistenza amministrativa conformemente all’articolo 76 paragrafo 2 del regolamento (CE) n. 883/2004<sup>[^89]</sup>;
+  - 1. in veste di autorità competente in materia di assistenza amministrativa conformemente all’articolo 76 paragrafo 2 del regolamento (CE) n. 883/2004<sup>[^87]</sup>;
   - 2. in veste di organismo di collegamento per l’attuazione dell’assistenza amministrativa in materia di prestazioni familiari conformemente agli articoli 67–69 del regolamento (CE) n. 883/2004;
-- s.[^90] le autorità cantonali di esecuzione delle pene: per la gestione dei casi e per l’esecuzione di sentenze e oneri ai sensi del CP[^91];
-- t.[^92] il Ministero pubblico della Confederazione: per la ricerca di indirizzi nell’ambito dell’esecuzione di sentenze.
+- s.[^88] le autorità cantonali di esecuzione delle pene: per la gestione dei casi e per l’esecuzione di sentenze e oneri ai sensi del CP[^89];
+- t.[^90] il Ministero pubblico della Confederazione: per la ricerca di indirizzi nell’ambito dell’esecuzione di sentenze.
 
 ###### Art. 10 Dati del settore dell’asilo (art. 9 cpv. 2 LSISA)
 
@@ -226,41 +223,39 @@ La SEM può permettere alle autorità seguenti di accedere con procedura di rich
 - a. le autorità cantonali e comunali competenti in materia di stranieri, le autorità cantonali e comunali di polizia, gli uffici di coordinamento nel settore dell’asilo e dei rifugiati e le autorità cantonali e comunali preposte al mercato del lavoro per l’adempimento dei loro compiti nel settore dell’asilo, nonché le autorità cantonali e comunali di polizia per l’identificazione delle persone;
 - b.
   i seguenti servizi di fedpol:
-  - 1.[^93] il Servizio giuridico: esclusivamente per la pronuncia di misure di respingimento per la salvaguardia della sicurezza interna ed esterna della Svizzera conformemente alla LMSI,
-  - 2.[^94] il servizio incaricato della gestione del RIPOL: esclusivamente per l’identificazione delle persone nell’ambito del controllo delle segnalazioni RIPOL ai sensi dell’ordinanza RIPOL del 26 ottobre 2016[^95],
-  - 3.[^96] i servizi competenti in materia di corrispondenza Interpol, la Divisione Centrale operativa e l’ufficio SIRENE: esclusivamente per l’identificazione delle persone in relazione con compiti nel settore dello scambio intercantonale e internazionale delle informazioni di polizia, segnatamente nell’ambito della cooperazione con Europol,
-  - 4.[^97]
+  - 1.[^91] il Servizio giuridico: esclusivamente per la pronuncia di misure di respingimento per la salvaguardia della sicurezza interna ed esterna della Svizzera conformemente alla LMSI,
+  - 2.[^92] il servizio incaricato della gestione del RIPOL: esclusivamente per l’identificazione delle persone nell’ambito del controllo delle segnalazioni RIPOL ai sensi dell’ordinanza RIPOL del 26 ottobre 2016[^93],
+  - 3.[^94] i servizi competenti in materia di corrispondenza Interpol, la Divisione Centrale operativa e l’ufficio SIRENE: esclusivamente per l’identificazione delle persone in relazione con compiti nel settore dello scambio intercantonale e internazionale delle informazioni di polizia, segnatamente nell’ambito della cooperazione con Europol,
+  - 4.[^95]
     i servizi competenti della Polizia giudiziaria federale: esclusivamente:
     - – per l’identificazione delle persone in relazione con l’assistenza amministrativa, in occasione di inchieste della polizia di sicurezza e della polizia giudiziaria, nonché nell’ambito dello scambio intercantonale e internazionale delle informazioni di polizia,
     - – per l’esame dell’idoneità di una persona per un programma di protezione dei testimoni e lo svolgimento di analisi dei rischi,
   - 5. il servizio competente in materia di documenti e di ricerche di persone scomparse: esclusivamente per le ricerche concernenti la dimora delle persone,
-  - 6. il servizio incaricato della gestione dell’AFIS: esclusivamente per l’identificazione di persone ai sensi dell’articolo 99 LAsi[^98],
-  - 7. il servizio competente presso l’Ufficio di comunicazione in materia di riciclaggio di denaro: esclusivamente per l’identificazione delle persone e l’accertamento del loro statuto di dimora effettuati nell’ambito dei suoi compiti legali nella lotta contro il riciclaggio di denaro, la criminalità organizzata e il finanziamento del terrorismo di cui all’articolo 23 della legge federale del 10 ottobre 1997[^99] sul riciclaggio di denaro,
-  - 8.[^100] il servizio competente per l’adempimento dei compiti secondo la LPre[^101]: esclusivamente per l’identificazione delle persone nell’ambito del trattamento delle domande di autorizzazione di acquisto e di autorizzazione eccezionale, della verifica di tali autorizzazioni e del trattamento di segnalazioni di eventi sospetti;
-  - c.[^102] i seguenti servizi dell’Ufficio federale di giustizia:
-  - 1. la Divisione Assistenza giudiziaria internazionale: in relazione con procedimenti di assistenza giudiziaria internazionale ai sensi della legge federale del 20 marzo 1981[^103] sull’assistenza internazionale in materia penale,
-  - 2. l’Ambito direzionale Diritto privato: in relazione con procedure ai sensi della LF-RMA[^104];
-- d.[^105] il Tribunale amministrativo federale: per l’istruzione dei ricorsi conformemente alla LAsi;
+  - 6. il servizio incaricato della gestione dell’AFIS: esclusivamente per l’identificazione di persone ai sensi dell’articolo 99 LAsi[^96],
+  - 7. il servizio competente presso l’Ufficio di comunicazione in materia di riciclaggio di denaro: esclusivamente per l’identificazione delle persone e l’accertamento del loro statuto di dimora effettuati nell’ambito dei suoi compiti legali nella lotta contro il riciclaggio di denaro, la criminalità organizzata e il finanziamento del terrorismo di cui all’articolo 23 della legge federale del 10 ottobre 1997[^97] sul riciclaggio di denaro,
+  - 8.[^98] il servizio competente per l’adempimento dei compiti secondo la LPre[^99]: esclusivamente per l’identificazione delle persone nell’ambito del trattamento delle domande di autorizzazione di acquisto e di autorizzazione eccezionale, della verifica di tali autorizzazioni e del trattamento di segnalazioni di eventi sospetti;
+- c.[^100]
+- d.[^101] il Tribunale amministrativo federale: per l’istruzione dei ricorsi conformemente alla LAsi;
 - e. i posti di frontiera delle autorità cantonali di polizia e il Corpo delle guardie di confine: per l’esecuzione dei controlli delle persone e il rilascio di visti in via eccezionale;
 - f. il Controllo federale delle finanze: per la vigilanza finanziaria;
 - g. la Centrale di compensazione: per il chiarimento delle domande di prestazioni nonché per l’assegnazione e la verifica del numero AVS;
 - h. le autorità fiscali cantonali: per i loro compiti in materia di riscossione dell’imposta alla fonte;
-- i.[^106] gli uffici dello stato civile, le autorità cantonali di vigilanza sullo stato civile e l’Ufficio federale dello stato civile per l’identificazione delle persone in relazione con fatti di stato civile, per la preparazione della celebrazione del matrimonio o della registrazione dell’unione domestica, nonché per evitare l’elusione del diritto in materia di stranieri secondo gli articoli 97*a* capoverso 1 del Codice civile[^107] e 6 capoverso 2 della legge federale del 18 giugno 2004[^108] sull’unione domestica registrata;
-- j.[^109] i servizi competenti per i registri di cui all’articolo 2 capoverso 2 della legge del 23 giugno 2006[^110] sull’armonizzazione dei registri nell’ambito dell’armonizzazione dei registri e dell’aggiornamento del numero AVS;
-- k.[^111] il SIC: esclusivamente per l’identificazione delle persone allo scopo di individuare tempestivamente e sventare minacce per la sicurezza interna o esterna secondo l’articolo 6 capoverso 1 lettera a LAIn[^112], nonché per adempiere i suoi compiti di verifica della minaccia per la sicurezza interna o esterna ai sensi della LCit[^113], della LStrI[^114] e della LAsi;
-- l.[^115]
+- i.[^102] gli uffici dello stato civile, le autorità cantonali di vigilanza sullo stato civile e l’Ufficio federale dello stato civile per l’identificazione delle persone in relazione con fatti di stato civile, per la preparazione della celebrazione del matrimonio o della registrazione dell’unione domestica, nonché per evitare l’elusione del diritto in materia di stranieri secondo gli articoli 97*a* capoverso 1 del Codice civile[^103] e 6 capoverso 2 della legge federale del 18 giugno 2004[^104] sull’unione domestica registrata;
+- j.[^105] i servizi competenti per i registri di cui all’articolo 2 capoverso 2 della legge del 23 giugno 2006[^106] sull’armonizzazione dei registri nell’ambito dell’armonizzazione dei registri e dell’aggiornamento del numero AVS;
+- k.[^107] il SIC: esclusivamente per l’identificazione delle persone allo scopo di individuare tempestivamente e sventare minacce per la sicurezza interna o esterna secondo l’articolo 6 capoverso 1 lettera a LAIn[^108], nonché per adempiere i suoi compiti di verifica della minaccia per la sicurezza interna o esterna ai sensi della LCit[^109], della LStrI[^110] e della LAsi;
+- l.[^111]
   l’Amministrazione federale delle contribuzioni, per l’adempimento dei suoi compiti:
   - 1. nell’ambito della riscossione dell’imposta sul valore aggiunto sulle prestazioni che i contribuenti effettuano a titolo oneroso sul territorio svizzero (imposta sulle prestazioni eseguite sul territorio svizzero) e sull’acquisto di prestazioni di imprese con sede all’estero da parte di beneficiari che si trovano sul territorio svizzero (imposta sull’acquisto) e nell’ambito dell’applicazione dell’imposta preventiva,
   - 2. nell’ambito dell’esecuzione di procedimenti penali e di procedimenti di assistenza amministrativa e giudiziaria;
-- m.[^116]
+- m.[^112]
   l’UDSC, per l’adempimento dei suoi compiti:
   - 1. nell’ambito della riscossione dell’imposta sul valore aggiunto sull’importazione di beni (imposta sull’importazione),
   - 2. nell’ambito dell’antifrode doganale per l’identificazione delle persone;
-- n.[^117] ...
-- o.[^118] le rappresentanze svizzere all’estero e le missioni: per la verifica dell’esistenza di una procedura d’asilo concernente un richiedente;
-- p.[^119] la Segreteria di Stato, la Direzione politica e la Direzione consolare del DFAE: per la verifica dell’esistenza di una procedura d’asilo concernente un richiedente;
-- q.[^120] le autorità cantonali di esecuzione delle pene: per la gestione dei casi e per l’esecuzione di sentenze e oneri ai sensi del CP[^121];
-- r.[^122] il Ministero pubblico della Confederazione: per la ricerca di indirizzi nell’ambito dell’esecuzione di sentenze
+- n.[^113] ...
+- o.[^114] le rappresentanze svizzere all’estero e le missioni: per la verifica dell’esistenza di una procedura d’asilo concernente un richiedente;
+- p.[^115] la Segreteria di Stato, la Direzione politica e la Direzione consolare del DFAE: per la verifica dell’esistenza di una procedura d’asilo concernente un richiedente;
+- q.[^116] le autorità cantonali di esecuzione delle pene: per la gestione dei casi e per l’esecuzione di sentenze e oneri ai sensi del CP[^117];
+- r.[^118] il Ministero pubblico della Confederazione: per la ricerca di indirizzi nell’ambito dell’esecuzione di sentenze
 
 ###### Art. 11 Concessione dell’accesso a terzi incaricati (art. 11 LSISA)
 
@@ -293,14 +288,14 @@ La SEM può, in un caso specifico o periodicamente, comunicare alle seguenti aut
 
 - a. le autorità di cui agli articoli 9 e 10;
 - b. i terzi incaricati giusta l’articolo 11 LSISA;
-- c. l’Organizzazione svizzera d’aiuto ai rifugiati, per la coordinazione dei compiti affidati dalla LAsi[^123] alle istituzioni di soccorso autorizzate;
+- c. l’Organizzazione svizzera d’aiuto ai rifugiati, per la coordinazione dei compiti affidati dalla LAsi[^119] alle istituzioni di soccorso autorizzate;
 - d. la Cassa di compensazione svizzera e le casse di compensazione cantonali, per l’adempimento dei loro compiti in materia di finanziamento e l’eventuale rimborso dei contributi minimi dell’AVS per richiedenti l’asilo senza attività lucrativa.
 
 <sup>2</sup> Alle autorità e ai servizi di cui al capoverso 1 lettere c e d possono essere comunicati soltanto i dati personali di cui all’allegato 2.
 
-<sup>3</sup> Gli invii dei dati nell’ambito dell’ordinanza del 30 giugno 1993[^124] sull’esecuzione di rilevazioni statistiche federali e dell’ordinanza del 21 novembre 2007[^125] sull’armonizzazione dei registri avvengono attraverso Sedex o mediante un supporto elettronico di dati.[^126]
+<sup>3</sup> Gli invii dei dati nell’ambito dell’ordinanza del 30 giugno 1993[^120] sull’esecuzione di rilevazioni statistiche federali e dell’ordinanza del 21 novembre 2007[^121] sull’armonizzazione dei registri avvengono attraverso Sedex o mediante un supporto elettronico di dati.[^122]
 
-<sup>4</sup> I dati di cui all’articolo 5 capoverso 2 lettera a sono comunicati progressivamente al registro IDI dell’Ufficio federale di statistica sotto forma di record elettronici.[^127]
+<sup>4</sup> I dati di cui all’articolo 5 capoverso 2 lettera a sono comunicati progressivamente al registro IDI dell’Ufficio federale di statistica sotto forma di record elettronici.[^123]
 
 ###### Art. 14 Per scopi di pianificazione, scientifici e statistici
 
@@ -312,7 +307,7 @@ La SEM può comunicare dati personali resi anonimi:
 - b. alle università svizzere e ai loro istituti, per scopi scientifici;
 - c. a organizzazioni private, per scopi pianificatori e scientifici.
 
-<sup>2</sup> ...[^128]
+<sup>2</sup> ...[^124]
 
 ###### Art. 15 Ad autorità estere e a privati (art. 14 e 15 LSISA)
 
@@ -320,7 +315,7 @@ La SEM può comunicare dati personali resi anonimi:
 
 <sup>2</sup> La SEM può comunicare all’autorità estera, alla persona o all’organizzazione privata esclusivamente l’indirizzo e inoltre, per quanto concerne le persone del settore degli stranieri, il tipo di autorizzazione di soggiorno dell’interessato, se l’autorità, la persona o l’organizzazione richiedente rende verosimile che la persona interessata rifiuta di fornire l’informazione allo scopo di impedire l’esecuzione di pretese legali o la tutela di altri interessi degni di protezione. Se possibile e ragionevolmente esigibile, la SEM offre previamente alla persona interessata l’opportunità di pronunciarsi.
 
-###### Art. 15a[^129]
+###### Art. 15a[^125]
 
 # Sezione 6: Protezione dei dati e sicurezza informatica
 
@@ -330,18 +325,18 @@ La SEM può comunicare dati personali resi anonimi:
 
 <sup>2</sup> La SEM stabilisce in un apposito regolamento segnatamente le misure organizzative e tecniche da adottare allo scopo di evitare il trattamento non autorizzato dei dati e disciplina la messa a repertorio automatica del trattamento e della consultazione dei dati.
 
-###### Art. 17 Sicurezza dei dati e delle informazioni[^130] (art. 5 cpv. 1 LSISA)
+###### Art. 17 Sicurezza dei dati e delle informazioni[^126] (art. 5 cpv. 1 LSISA)
 
 <sup>1</sup>
 
 La sicurezza dei dati è retta:
 
-- a.[^131] dall’ordinanza del 31 agosto 2022[^132] sulla protezione dei dati (OPDa);
-- b.[^133] dall’ordinanza dell’8 novembre 2023[^134]<sup></sup>sulla sicurezza delle informazioni.[^135]
+- a.[^127] dall’ordinanza del 31 agosto 2022[^128] sulla protezione dei dati (OPDa);
+- b.[^129] dall’ordinanza dell’8 novembre 2023[^130]<sup></sup>sulla sicurezza delle informazioni.[^131]
 
-<sup>2</sup> La SEM, le autorità di cui agli articoli 9 e 10, l’Ufficio federale di statistica, l’Organizzazione svizzera d’aiuto ai rifugiati, i terzi incaricati della tenuta dei conti di garanzia secondo la LAsi[^136], la Cassa di compensazione svizzera e le casse di compensazione cantonali adottano, ciascuno nel proprio ambito specifico, le misure d’organizzazione e d’ordine tecnico atte a salvaguardare la sicurezza dei dati personali.
+<sup>2</sup> La SEM, le autorità di cui agli articoli 9 e 10, l’Ufficio federale di statistica, l’Organizzazione svizzera d’aiuto ai rifugiati, i terzi incaricati della tenuta dei conti di garanzia secondo la LAsi[^132], la Cassa di compensazione svizzera e le casse di compensazione cantonali adottano, ciascuno nel proprio ambito specifico, le misure d’organizzazione e d’ordine tecnico atte a salvaguardare la sicurezza dei dati personali.
 
-###### Art. 18 Archiviazione, distruzione[^137] e limitazione dell’accesso (art. 17 lett. c e d LSISA)
+###### Art. 18 Archiviazione, distruzione[^133] e limitazione dell’accesso (art. 17 lett. c e d LSISA)
 
 <sup>1</sup> I dati non più necessari sono proposti per archiviazione all’Archivio federale. I dati che l’Archivio federale giudica non degni di archiviazione sono distrutti.
 
@@ -357,18 +352,18 @@ La SEM distrugge i dati personali non degni di archiviazione contenuti nel SIMIC
 - b. se il soggiorno dell’affiliando o del figlio adottivo non è stato regolato, i dati della decisione d’entrata degli affiliandi e dei figli adottivi sono distrutti dopo 26 mesi;
 - c. in caso di decesso, i dati sono distrutti cinque anni dopo la morte;
 - d. in caso di fine del soggiorno in Svizzera, i dati sono distrutti 15 anni dopo la fine del soggiorno;
-- e.[^138] i dati concernenti l’impiego ai sensi degli articoli 19 capoverso 4 lettera b e 34 dell’ordinanza del 24 ottobre 2007[^139] sull’ammissione, sul soggiorno e sull’attività lucrativa sono distrutti dopo dieci anni;
-- f.[^140] le dichiarazioni di garanzia sono distrutte dopo cinque anni;
-- g.[^141] i dati biometrici destinati alla carta di soggiorno sono distrutti in occasione di ogni registrazione di nuovi dati biometrici o, al più tardi, cinque anni dopo la loro registrazione;
-- h.[^142] i dati relativi ai documenti di viaggio svizzeri per stranieri sono distrutti 20 anni dopo la prima registrazione.
+- e.[^134] i dati concernenti l’impiego ai sensi degli articoli 19 capoverso 4 lettera b e 34 dell’ordinanza del 24 ottobre 2007[^135] sull’ammissione, sul soggiorno e sull’attività lucrativa sono distrutti dopo dieci anni;
+- f.[^136] le dichiarazioni di garanzia sono distrutte dopo cinque anni;
+- g.[^137] i dati biometrici destinati alla carta di soggiorno sono distrutti in occasione di ogni registrazione di nuovi dati biometrici o, al più tardi, cinque anni dopo la loro registrazione;
+- h.[^138] i dati relativi ai documenti di viaggio svizzeri per stranieri sono distrutti 20 anni dopo la prima registrazione.
 
 <sup>5</sup> Se in uno dei casi di cui al capoverso 4 lettera d è stata emessa una misura di allontanamento o di respingimento, i dati personali sono distrutti al più presto cinque anni dopo lo scadere della misura.
 
 ###### Art. 19 Diritti degli interessati (art. 6 LSISA)
 
-<sup>1</sup> I diritti degli interessati, segnatamente il diritto d’accesso, il diritto di essere informati in merito alla raccolta dei dati personali e il diritto alla rettifica e alla distruzione dei dati, sono retti dalle disposizioni della legge federale del 25 settembre 2020[^143] sulla protezione dei dati (LPD) e della legge federale del 20 dicembre 1968[^144] sulla procedura amministrativa, nonché dagli articoli 111*e*–111*g* LStrI[^145].[^146]
+<sup>1</sup> I diritti degli interessati, segnatamente il diritto d’accesso, il diritto di essere informati in merito alla raccolta dei dati personali e il diritto alla rettifica e alla distruzione dei dati, sono retti dalle disposizioni della legge federale del 25 settembre 2020[^139] sulla protezione dei dati (LPD) e della legge federale del 20 dicembre 1968[^140] sulla procedura amministrativa, nonché dagli articoli 111*e*–111*g* LStrI[^141].[^142]
 
-<sup>2</sup> L’interessato che intende far valere i propri diritti deve presentare alla SEM una domanda nella forma prevista dall’articolo 16 OPDa[^147].[^148]
+<sup>2</sup> L’interessato che intende far valere i propri diritti deve presentare alla SEM una domanda nella forma prevista dall’articolo 16 OPDa[^143].[^144]
 
 <sup>3</sup> I dati inesatti sono rettificati d’ufficio.
 
@@ -378,7 +373,7 @@ La SEM distrugge i dati personali non degni di archiviazione contenuti nel SIMIC
 
 <sup>1</sup> La SEM allestisce statistiche periodiche sulla base dei dati contenuti nel SIMIC, nella misura in cui sia necessario per adempiere i suoi compiti legali e in collaborazione con l’Ufficio federale di statistica. Tali statistiche non devono consentire di risalire alle persone interessate.
 
-<sup>2</sup> La SEM trasmette alle autorità della Confederazione, dei Cantoni e dei Comuni le statistiche necessarie per l’adempimento dei loro compiti secondo la LStrI[^149], la LAsi[^150], la LCit[^151], l’Accordo sulla libera circolazione delle persone[^152] e la Convenzione AELS[^153], nonché gli Accordi di associazione alla normativa di Schengen[^154] e di Dublino[^155].[^156]
+<sup>2</sup> La SEM trasmette alle autorità della Confederazione, dei Cantoni e dei Comuni le statistiche necessarie per l’adempimento dei loro compiti secondo la LStrI[^145], la LAsi[^146], la LCit[^147], l’Accordo sulla libera circolazione delle persone[^148] e la Convenzione AELS[^149], nonché gli Accordi di associazione alla normativa di Schengen[^150] e di Dublino[^151].[^152]
 
 <sup>3</sup> Pubblica le statistiche più importanti.
 
@@ -386,10 +381,10 @@ La SEM distrugge i dati personali non degni di archiviazione contenuti nel SIMIC
 
 <sup>5</sup>
 
-Collabora alla stesura della statistica federale sullo stato annuale della popolazione, di quelle sulla migrazione e sull’attività lucrativa. La SEM fornisce all’Ufficio federale di statistica per l’adempimento dei suoi compiti conformemente all’ordinanza del 30 giugno 1993[^157] sulle rilevazioni statistiche:
+Collabora alla stesura della statistica federale sullo stato annuale della popolazione, di quelle sulla migrazione e sull’attività lucrativa. La SEM fornisce all’Ufficio federale di statistica per l’adempimento dei suoi compiti conformemente all’ordinanza del 30 giugno 1993[^153] sulle rilevazioni statistiche:
 
 - a. a scadenze regolari, dati singoli su effettivi e movimento degli stranieri registrati nel SIMIC;
-- b. i dati relativi ai richiedenti l’asilo, alle persone ammesse provvisoriamente e ai rifugiati, necessari per la stesura della statistica dell’aiuto sociale.[^158]
+- b. i dati relativi ai richiedenti l’asilo, alle persone ammesse provvisoriamente e ai rifugiati, necessari per la stesura della statistica dell’aiuto sociale.[^154]
 
 <sup>6</sup> Può autorizzare i servizi con diritto d’accesso al SIMIC ad allestire statistiche in base ai loro propri dati.
 
@@ -403,7 +398,7 @@ Collabora alla stesura della statistica federale sullo stato annuale della popol
 
 ###### Art. 22
 
-<sup>1</sup> Per le domande d’informazione di cui all’articolo 15 capoverso 2 le persone e le organizzazioni private devono alla SEM un emolumento di 40 franchi.[^159]
+<sup>1</sup> Per le domande d’informazione di cui all’articolo 15 capoverso 2 le persone e le organizzazioni private devono alla SEM un emolumento di 40 franchi.[^155]
 
 <sup>2</sup>
 
@@ -414,23 +409,23 @@ Deve alla SEM un emolumento a copertura delle spese:
 
 <sup>3</sup> Se la registrazione di dati inesatti è stata provocata da un comportamento della persona interessata in violazione dei propri doveri, possono esserle addebitati i costi per la rettifica.
 
-<sup>4</sup> Per il rimanente sono applicabili le disposizioni generali dell’ordinanza del 24 ottobre 2007[^160] sugli emolumenti LStrI.[^161]
+<sup>4</sup> Per il rimanente sono applicabili le disposizioni generali dell’ordinanza del 24 ottobre 2007[^156] sugli emolumenti LStrI.[^157]
 
 # Sezione 9: Disposizioni finali
 
 ###### Art. 23 Diritto previgente: abrogazione
 
-L’ordinanza del 23 novembre 1994[^162] sul Registro centrale degli stranieri è abrogata.
+L’ordinanza del 23 novembre 1994[^158] sul Registro centrale degli stranieri è abrogata.
 
 ###### Art. 24 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato 3.
 
-###### Art. 25[^163]
+###### Art. 25[^159]
 
-###### Art. 25a[^164] Disposizioni transitorie concernenti la modifica del 21 novembre 2007
+###### Art. 25a[^160] Disposizioni transitorie concernenti la modifica del 21 novembre 2007
 
-<sup>1</sup> La modifica del 21 novembre 2007 entra in vigore contemporaneamente agli articoli 6 lettera a e 13 capoverso 1, nonché ai numeri 1–3 dell’allegato della legge del 23 giugno 2006[^165] sull’armonizzazione dei registri.
+<sup>1</sup> La modifica del 21 novembre 2007 entra in vigore contemporaneamente agli articoli 6 lettera a e 13 capoverso 1, nonché ai numeri 1–3 dell’allegato della legge del 23 giugno 2006[^161] sull’armonizzazione dei registri.
 
 <sup>2</sup>
 
@@ -439,7 +434,7 @@ Il numero AVS delle persone già iscritte in SIMIC al momento della prima attrib
 - a. persone del settore degli stranieri titolari di un permesso di soggiorno valido di almeno quattro mesi;
 - b. persone del settore dell’asilo la cui procedura di entrata in Svizzera non è ancora completata.
 
-<sup>3</sup> La procedura della prima comunicazione completa del numero AVS a SIMIC è disciplinata dagli articoli 133<sup>bis</sup> e 134<sup>quater</sup> dell’ordinanza del 31 ottobre 1947[^166] sull’assicurazione per la vecchiaia e per i superstiti.
+<sup>3</sup> La procedura della prima comunicazione completa del numero AVS a SIMIC è disciplinata dagli articoli 133<sup>bis</sup> e 134<sup>quater</sup> dell’ordinanza del 31 ottobre 1947[^162] sull’assicurazione per la vecchiaia e per i superstiti.
 
 ###### Art. 26 Entrata in vigore
 
@@ -463,51 +458,9 @@ Allegato 1
 
 ## Legenda
 
-Livello d’accesso
+Livello d’accessoA Consultazione in reteB TrattamentoW Comunicazione via piattaforma informatica nel singolo casoVuoto Nessun accesso
 
-- A Consultazione in rete
-- B Trattamento
-- W Comunicazione via piattaforma TIC nel singolo caso
-- Vuoto Nessun accesso
-
-Unità organizzative
-
-- ACEP Autorità cantonale di esecuzione delle pene
-- AEG Autorità incaricata dell’esecuzione dell’espulsione giudiziaria
-- AFC Amministrazione federale delle contribuzioni
-- AFCt Autorità fiscali cantonali
-- ASC Autorità cantonali e comunali dello stato civile
-- CdA Autorità cantonali e comunali del controllo degli abitanti
-- CDF Controllo federale delle finanze
-- Cit. Autorità cantonali preposte alla cittadinanza
-- COM Commissioni tripartite secondo l’articolo 7 capoverso 1 lettera b della legge dell’8 ottobre 1999[^167] sui lavoratori distaccati
-- CP Comandi cantonali e comunali di polizia
-- DFAE Dipartimento federale degli affari esteri, Segreteria di Stato, Direzione politica e Direzione consolare
-- fedpol Ufficio federale di polizia
-- – I Divisione Diritto e misure
-- – II Polizia giudiziaria federale (PGF)
-- – III Ufficio centrale nazionale INTERPOL, Divisione Centrale operativa, ufficio SIRENE, Divisione Documenti d’identità e uffici centrali, Divisione Identificazione biometrica, Ufficio di comunicazione in materia di riciclaggio di denaro (MROS)
-- – IV Settore Ricerche RIPOL
-- MIGRA Autorità cantonali, regionali e comunali in materia di stranieri, autorità in materia di stranieri del Principato del Liechtenstein
-- MPC Ministero pubblico della Confederazione: servizio Esecuzione delle sentenze
-- OCF Organi federali e cantonali di controllo alla frontiera
-- RSE Rappresentanze e missioni svizzere all’estero
-- SCAR Servizi di coordinamento asilo e rifugiati
-- SEM Segreteria di Stato della migrazione
-- – I Pianificazione e risorse / Fornitore di prestazioni informatiche
-- – II Collaboratore specialista in materia di stranieri (eccettuato il settore della cittadinanza)
-- – III Servizio dei fascicoli (registrazione)
-- – IV Collaboratore specialista in materia di asilo
-- – V Collaboratore specialista in materia di cittadinanza
-- SIC Dipartimento federale della difesa, della protezione della popolazione e dello sport, Servizio delle attività informative della Confederazione
-- TAF Tribunale amministrativo federale
-- – I sesta corte
-- – II quarta e quinta corte
-- UCC Ufficio centrale di compensazione
-- UCL Uffici cantonali e comunali del lavoro
-- UDSC Ufficio federale della dogana e della sicurezza dei confini
-- UFAS Ufficio federale delle assicurazioni sociali
-- UFG Ufficio federale di giustizia, ambito direzionale Assistenza giudiziaria internazionale e ambito direzionale Diritto privato
+Unità organizzativeACEP Autorità cantonale di esecuzione delle peneAEG Autorità incaricata dell’esecuzione dell’espulsione giudiziariaAFC Amministrazione federale delle contribuzioniAFCt Autorità fiscali cantonaliASC Autorità cantonali e comunali dello stato civileCdA Autorità cantonali e comunali del controllo degli abitantiCDF Controllo federale delle finanzeCit. Autorità cantonali preposte alla cittadinanzaCOM Commissioni tripartite secondo l’articolo 7 capoverso 1 lettera b della legge dell’8 ottobre 1999[^163] sui lavoratori distaccatiCP Comandi cantonali e comunali di poliziaDFAE Dipartimento federale degli affari esteri, Segreteria di Stato, Direzione politica e Direzione consolarefedpol Ufficio federale di polizia– I Divisione Diritto e misure– II Polizia giudiziaria federale (PGF)– III Ufficio centrale nazionale INTERPOL, Divisione Centrale operativa, ufficio SIRENE, Divisione Documenti d’identità e uffici centrali, Divisione Identificazione biometrica, Ufficio di comunicazione in materia di riciclaggio di denaro (MROS)– IV Settore Ricerche RIPOLMIGRA Autorità cantonali, regionali e comunali in materia di stranieri, autorità in materia di stranieri del Principato del LiechtensteinMPC Ministero pubblico della Confederazione: servizio Esecuzione delle sentenzeOCF Organi federali e cantonali di controllo alla frontieraRSE Rappresentanze e missioni svizzere all’esteroSCAR Servizi di coordinamento asilo e rifugiatiSEM Segreteria di Stato della migrazione– I Pianificazione e risorse / Fornitore di prestazioni informatiche– II Collaboratore specialista in materia di stranieri (eccettuato il settore della cittadinanza)– III Servizio dei fascicoli (registrazione)– IV Collaboratore specialista in materia di asilo– V Collaboratore specialista in materia di cittadinanzaSIC Dipartimento federale della difesa, della protezione della popolazione e dello sport, Servizio delle attività informative della ConfederazioneTAF Tribunale amministrativo federale– I sesta corte– II quarta e quinta corteUCC Ufficio centrale di compensazioneUCL Uffici cantonali e comunali del lavoroUDSC Ufficio federale della dogana e della sicurezza dei confiniUFAS Ufficio federale delle assicurazioni socialiUFG Ufficio federale di giustizia, ambito direzionale Assistenza giudiziaria internazionale e ambito direzionale Diritto privato
 
 ## Catalogo dei dati SIMIC
 
@@ -530,11 +483,11 @@ Unità organizzative
 | Impronte digitali | B | B |  | B |  | B |  | A | A |  | A |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Firma | B | B |  | B |  | B |  | A | A |  | A |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 2. Numero personale |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| ID personale SIMIC (n. eDossier) | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A |  | A |  |  |
+| ID personale SIMIC (n. del fascicolo elettronico) | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A |  | A |  |  |
 | Numero personale settore degli stranieri | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | W | A | A |  | A |  |  |
 | Numero personale settore dell’asilo | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | W | A | A |  |  |  |  |
 | Numero d’assicurato AVS | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A | A | W | A | A | A | A |  |  |
-| II. eDossier |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| II. Fascicolo elettronico (eDossier) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1. Gestione dei fascicoli |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Detentore del fascicolo | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Trattato da collaboratore specialista | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -544,7 +497,7 @@ Unità organizzative
 | Data di annullamento | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Classe d’archiviazione | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 2. Informazioni in merito al documento |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Categorie (LStrI[^168], LAsi[^169], LCit[^170]) | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Categorie (LStrI[^164], LAsi[^165], LCit[^166]) | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Designazione del documento | B | B | B | B | B | B | B | A | A |  |  |  | A | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Data del documento | B | B | B | B | B | B | B | A | A |  |  |  | A | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Collaboratore specialista competente | B | B | B | B | B | B | B | A | A |  |  |  | A | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -689,8 +642,8 @@ Unità organizzative
 | Unità del contingente | A | A |  |  |  | A | A |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
 | Data della registrazione | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
 | Data della domanda | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  | A |  |
-| Articolo <br>(richiesto/autorizzato) | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
-| Numero di mesi <br>(massimo/minimo) | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
+| Articolo (richiesto/autorizzato) | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
+| Numero di mesi (massimo/minimo) | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
 | Stato del trattamento | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
 | Condizioni | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
 | Motivazione | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
@@ -702,15 +655,20 @@ Unità organizzative
 | Paese di lavoro | B | B | A | A | A | B | B | A |  |  | A | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |  |  |  |
 | Attività lucrativa accessoria | B | B | A | B | A | B | B |  |  |  | A | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |  | A |  |
 | Numero ore di lavoro settimanali | B | B | A | A | A | B | B | A |  |  | A | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |  |  |  |
-| Luogo e indirizzo di distacco | B | A |  |  |  | B | B | A |  |  | A | A |  |  |  |  |  |  |  |  |  | A |  |  | A | A |  | A | A | A |  | A |  |
-| Stato della procedura di notificazione secondo l’Accordo sulla libera circolazione | B | A |  |  |  | B | B | A | A |  | A | A | A | A | A |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |  |  |  |
+| Luogo di assunzione (indirizzo, coordinate geografiche o descrizione) | B | B | A | B | A | B | B | B | A |  | A | A | A | A | A | A | A |  |  | A | A | A | A |  | A | A |  | A | A | A |  | A |  |
+| Stato della procedura di notificazione secondo l’Accordo sulla libera circolazione delle persone | B | A |  |  |  | B | B | A | A |  | A | A | A | A | A |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |  |  |  |
 | Giorni di servizio prestati | B | A |  |  |  | B | B | A |  |  | A | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A | A |  |  |  |
-| Decisione negativa concernente l’attività lucrativa indipendente secondo OLCP[^171] | B | A |  |  |  | B | B |  |  |  | A | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |  |  |  |
+| Decisione negativa concernente l’attività lucrativa indipendente secondo OLCP[^167] | B | A |  |  |  | B | B |  |  |  | A | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |  |  |  |
 | Salario | B | B |  |  |  | B | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A |  |  |  | A |  |
 | i. Dati delle aziende |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Numero dell’azienda SIMIC | A | A | A | A | A | A | A |  |  |  |  |  |  |  |  | A | A |  |  | A |  | A |  |  | A | A |  | A | A |  |  |  |  |
-| Nome della ditta | B | B | A | B | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  | A | A | A |  |  | A | A |  | A | A | A |  |  |  |
+| Nome dell’azienda | B | B | A | B | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  | A | A | A |  |  | A | A |  | A | A | A |  |  |  |
 | Indirizzi | B | B | A | B | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  | A | A | A |  |  | A | A |  | A | A | A |  |  |  |
+| Numero di telefono e indirizzo di posta elettronica | B | B | A | B | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  | A | A | A |  |  | A | A |  | A | A | A |  |  |  |
+| Persona responsabile (numero di telefono, indirizzo di posta elettronica) | B | B | A | B | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  | A | A | A |  |  | A | A |  | A | A | A |  |  |  |
+| Persona di contatto in Svizzera (azienda, indirizzo, numero di telefono, indirizzo di posta elettronica) | B | B | A | B | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  | A | A | A |  |  | A | A |  | A | A | A |  |  |  |
+| Numero IDI | B | B | A | B | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  | A | A | A |  |  | A | A |  | A | A | A |  |  |  |
+| Identificatore EasyGov | B | B | A | B | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  | A | A | A |  |  | A | A |  | A | A | A |  |  |  |
 | Agglomerazione | B | B | A | B | A | B | B |  |  |  | A | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |  |  |  |
 | Gruppo economico | B | B | A | B | A | B | B |  |  |  | A | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |  |  |  |
 | Comune di lavoro | B | B | A | B | A | B | B |  |  |  | A | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |  |  |  |
@@ -718,7 +676,7 @@ Unità organizzative
 | Paese (codice) | B | B | A | B | A | B | B |  |  |  | A | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |  |  |  |
 | Numero collettivo delle aziende | B | B | A | B | A | B | B |  |  |  | A | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |  |  |  |
 | Effettivo massimo ballerine per impresa | B | B | B |  |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Impresa | B | A |  |  |  | B | B |  |  |  | A | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A | A |  |  |  |
+| Datore di lavoro in Svizzera, datore di lavoro all’estero o prestatore di servizi indipendente all’estero | B | A |  |  |  | B | B |  |  |  | A | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A | A |  |  |  |
 | j. Dati generali sulla cittadinanza |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Numero e categoria del fascicolo | B | A | B | A | B | A |  |  |  |  |  |  |  | A | A | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
 | Tipo e numero della pratica | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
@@ -767,7 +725,7 @@ Unità organizzative
 | Decisione (tipo) | B | B | A | B | A | B |  | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |  |  |
 | Data della decisione | B | B | A | B | A | B |  | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |  |  |
 | Rinuncia alla pronuncia di un’espulsione giudiziaria obbligatoria | A | A | A | A | A | A |  | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
-| Motivazione <br>(decisione di rimpatrio) | B | B | A | B | A | B |  | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |  |  |
+| Motivazione (decisione di rimpatrio) | B | B | A | B | A | B |  | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |  |  |
 | Divieto d’entrata successivo (sì/no) | B | B | A | B | A | B |  | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
 | Minaccia per la sicurezza e l’ordine pubblici (sì/no) | B | B | A | B | A | B |  | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
 | Fattispecie penali | A | A | A | A | A | A |  | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
@@ -775,7 +733,7 @@ Unità organizzative
 | Data di notificazione / entrata in vigore | B | B | A | A | A | B |  | B | A | A | A | A | A | A |  | A |  |  |  |  |  |  | A |  |  |  |  | A | A |  | B |  |  |
 | Valevole dal e fino al / durata | B | B | A | A | A | B |  | B | A | A | A | A | A | A | A | A |  | A | A |  | A |  | A |  |  |  |  | A | A |  | B |  |  |
 | Abrogazione | B | B | A | B | A | B |  | B | A | A | A | A | A | A |  | A |  | A | A |  |  |  | A |  |  |  |  | A | A |  | B |  |  |
-| Motivazione <br>(divieto d’entrata) | B | B | A | A | A | B |  | B | A | A | A |  | A | A | A | A |  | A | A |  |  |  |  |  |  |  |  | A | A |  | B |  |  |
+| Motivazione (divieto d’entrata) | B | B | A | A | A | B |  | B | A | A | A |  | A | A | A | A |  | A | A |  |  |  |  |  |  |  |  | A | A |  | B |  |  |
 | Ramo economico | B | B | A | A | A | B |  | B |  |  | A | A | A | A |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
 | Data della domanda | B | B | A | A | A | B |  | B |  |  | A | A | A |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
 | Termine di partenza | B | B | A | B | A | B | A | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  |  |  |  | A | A |  | B |  |  |
@@ -841,13 +799,13 @@ Unità organizzative
 | Formazione | B | B | B | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Attività lucrativa svolta finora | B | B | B | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | b. Documenti di viaggio o d’identità |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Classificazione <br>(originale, copia, ecc.) | B | B | B | B | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |
+| Classificazione (originale, copia, ecc.) | B | B | B | B | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |
 | Tipo di documento di legittimazione | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A | A |  |  |  | A |  |  | A | A |  |  |  |  |
 | Autorità di rilascio, luogo e Paese | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A | A |  |  |  | A |  |  | A | A |  |  |  |  |
 | Data di rilascio e durata di validità | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A | A |  |  |  | A |  |  | A | A |  |  |  |  |
 | Numero | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A | A |  |  |  | A |  |  | A | A |  |  |  |  |
 | c. Procedura |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| In generale: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| In generale |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Caso medico | B | A | B | B |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Tipo di pratica | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  |  |  |  |  |  |  |
 | Tipo di trattamento | B | A | B | B | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  |  |  |  |  |  |  |
@@ -862,10 +820,10 @@ Unità organizzative
 | Codice d’osservazione | B | A | B | A | A | A |  | A |  |  | A |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Data di deposito e di evasione del ricorso | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A |  | A | A | A | A |  | A | A | A | A |  |  |  |  |  | A |  |
 | Collaboratore specialista competente | A | A | B | B | A | A | A | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  | A | A | A |  |  |  |  |  |  |  |  |
-| Rilevamento delle impronte digitali: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Rilevamento delle impronte digitali |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Numero di controllo del processo (NCP) | B | A | B | A | A | A |  | A | A |  | A | A | B | A | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |
 | Luogo, data e ora del rilevamento | B | A | B | A | A | A |  | A | A |  | A | A | B | A | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |
-| Attribuzione e ripartizione: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Attribuzione e ripartizione |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Data di disbrigo della decisione d’attribuzione | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  | A |  |
 | Motivo della mutazione | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |  |  |
 | Cantone interessato dalla ripartizione | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |  |  |
@@ -873,20 +831,20 @@ Unità organizzative
 | Determinante sì/no | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |  |  |
 | Riga per commento | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |  |  |
 | Collaboratore specialista | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |  |  |
-| Documento di legittimazione settore dell’asilo: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Documento di legittimazione settore dell’asilo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Categoria | B | A | B | A | A | B |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A | A |  | A | A |  |  | A |  |
 | Valevole fino | B | A | B | A | A | B |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A | A |  | A | A |  |  | A |  |
 | Data dell’allestimento | B | A | B | A | A | B |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A | A |  | A | A |  |  | A |  |
 | Attività lucrativa | B | A | A | A | A | B | A |  |  |  | A | A | A | A |  | A | A |  |  | A |  |  |  | A | A | A |  | A | A |  |  | A |  |
 | Cognome e indirizzo del datore di lavoro | B | A | A | A | A | B | A | A | A |  | A | A | A | A |  | A |  |  |  | A |  |  |  | A | A | A |  | A | A |  |  |  |  |
 | Collaboratore specialista | B | A | B | A | A | B |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  | A | A |  |  |  |  |
-| Contributo speciale: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Contributo speciale |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Obbligo contributo speciale | B | A | A | A | A | A | A | A | A |  |  |  |  |  | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |  |  |
 | Obbligo massimo | B | A | A | A | A | A | A | A | A |  |  |  |  |  | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |  |  |
 | Saldo | B | A | A | A | A | A | A | A | A |  |  |  |  |  | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |  |  |
 | Cronologia | B | A | A | A | A | A | A | A | A |  |  |  |  |  | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |  |  |
 | d. Dati relativi agli accertamenti della provenienza in base alla lingua (dati LINGUA) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Mandato: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Mandato |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Data di ricezione (mandato) | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Paese d’origine indicato dal richiedente | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Regione d’origine indicata dal richiedente | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -902,14 +860,14 @@ Unità organizzative
 | Paese | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Luoghi o regione di soggiorno | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Data dell’inizio e della fine del soggiorno | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Analisi e perizie: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Analisi e perizie |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Registrazioni sonore | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Esperto | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Colloquio fatto da | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Linguista responsabile | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Tipo di perizia | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Lingua della perizia | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Risultato: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Risultato |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Campi analizzati | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Categorie | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Paese | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -962,7 +920,7 @@ Allegato 3
 
 # Modifica del diritto vigente
 
-...[^172]
+...[^168]
 
 Allegato 4
 
@@ -974,43 +932,43 @@ Allegato 4
 
 Gli accordi d’associazione a Schengen comprendono gli accordi seguenti:
 
-- a. Accordo del 26 ottobre 2004[^173] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
-- b. Accordo del 26 ottobre 2004[^174] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
-- c. Convenzione del 22 settembre 2011[^175] tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
-- d. Accordo del 17 dicembre 2004[^176] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- e. Accordo del 28 aprile 2005[^177] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-- f. Protocollo del 28 febbraio 2008[^178] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
+- a. Accordo del 26 ottobre 2004[^169] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
+- b. Accordo del 26 ottobre 2004[^170] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. Convenzione del 22 settembre 2011[^171] tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
+- d. Accordo del 17 dicembre 2004[^172] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- e. Accordo del 28 aprile 2005[^173] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- f. Protocollo del 28 febbraio 2008[^174] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
 
 ## 2. Accordi d’associazione a Dublino
 
 Gli accordi d’associazione a Dublino comprendono gli accordi seguenti:
 
-- a. Accordo del 26 ottobre 2004[^179] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera;
-- b. Accordo del 17 dicembre 2004[^180] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- c. Protocollo del 28 febbraio 2008[^181] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
-- d. Protocollo del 28 febbraio 2008[^182] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera.
+- a. Accordo del 26 ottobre 2004[^175] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera;
+- b. Accordo del 17 dicembre 2004[^176] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- c. Protocollo del 28 febbraio 2008[^177] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
+- d. Protocollo del 28 febbraio 2008[^178] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera.
 
 [^1]: RS 142.51
-[^2]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 647).
-[^3]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5615).
+[^2]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 647).
+[^3]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5615).
 [^4]: RS 142.20
 [^5]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
-[^6]: Nuovo testo giusta l’all. n. II 3 dell’O del 17 giu. 2016 sulla cittadinanza, in vigore dal 1° gen. 2018 (RU 2016 2577).
+[^6]: Nuovo testo giusta l’all. cifra II n. 3 dell’O del 17 giu. 2016 sulla cittadinanza, in vigore dal 1° gen. 2018 (RU 2016 2577).
 [^7]: RS 141.0
 [^8]: RS 0.142.112.681
 [^9]: RS 0.632.31
-[^10]: Introdotto dal n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^11]: Introdotta dal n. III 3 dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
+[^10]: Introdotto dalla cifra I n. 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^11]: Introdotta dalla cifra III n. 3 dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
 [^12]: RS 0.142.113.672
-[^13]: Introdotto dal n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 647).
+[^13]: Introdotto dalla cifra I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 647).
 [^14]: RS 311.0
 [^15]: RS 321.0
 [^16]: RS 142.31
 [^17]: RS 0.142.30
 [^18]: RS 0.142.40
-[^19]: Introdotto dal n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^19]: Introdotto dalla cifra I n. 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
 [^20]: Abrogata dall’all. 4 dell’O del 18 dic. 2013 sul sistema centrale d’informazione visti e sul sistema nazionale d’informazione visti, con effetto dal 20 gen. 2014 (RU 2014 3).
-[^21]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° mar. 2022 (RU 2022 73).
+[^21]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° mar. 2022 (RU 2022 73).
 [^22]: Nuovo testo giusta l’all. n. 1 dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 552).
 [^23]: RS 142.512
 [^24]: RS 361.0
@@ -1018,157 +976,153 @@ Gli accordi d’associazione a Dublino comprendono gli accordi seguenti:
 [^26]: RS 366.1
 [^27]: Introdotta dall’all. n. 1 dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 552).
 [^28]: RS 330
-[^29]: Nuovo testo giusta il n. I dell’O del 10 mag. 2023, in vigore dal 15 giu. 2023 (RU 2023 247).
-[^30]: Introdotto dal n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2177).
+[^29]: Nuovo testo giusta la cifra I dell’O del 10 mag. 2023, in vigore dal 15 giu. 2023 (RU 2023 247).
+[^30]: Introdotto dalla cifra I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2177).
 [^31]: Introdotta dall’all. n. 1 dell’O del 21 nov. 2007 sull’armonizzazione dei registri (RU 2007 6719). Nuovo testo giusta l’all. n. II 3 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
-[^32]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 933).
-[^33]: Introdotto dal n. I dell’O del 24 ott. 2007 (RU 2007 5615). Abrogato dal n. I dell’O del 1° mag. 2019, con effetto dal 1° giu. 2019 (RU 2019 1453).
-[^34]: Nuovo testo giusta il n. I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1453).
-[^35]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 647).
+[^32]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 933).
+[^33]: Introdotto dalla cifra I dell’O del 24 ott. 2007 (RU 2007 5615). Abrogato dalla cifra I dell’O del 1° mag. 2019, con effetto dal 1° giu. 2019 (RU 2019 1453).
+[^34]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1453).
+[^35]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 647).
 [^36]: RS 823.20
-[^37]: Introdotta dal n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 647).
-[^38]: Introdotta dal n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 647).
-[^39]: Nuovo testo giusta il n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^40]: Nuovo testo giusta il n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^41]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2177).
+[^37]: Introdotta dalla cifra I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 647).
+[^38]: Introdotta dalla cifra I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 647).
+[^39]: Nuovo testo giusta la cifra I n. 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^40]: Nuovo testo giusta la cifra I n. 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^41]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2177).
 [^42]: RS 142.20
 [^43]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
-[^44]: Introdotto dal n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 933).
-[^45]: RS 823.20
-[^46]: RS 142.203
-[^47]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° mar. 2022 (RU 2022 73).
-[^48]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° mar. 2022 (RU 2022 73).
-[^49]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
-[^50]: Nuovo testo giusta il n. II 7 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^51]: Introdotta dal n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 647).
-[^52]: RS 311.0
-[^53]: RS 321.0
-[^54]: Nuovo testo giusta il n. I 4 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
-[^55]: RS 120
-[^56]: RS 142.20
-[^57]: Nuovo testo giusta il n. I dell’O del 10 mag. 2023, in vigore dal 15 giu. 2023 (RU 2023 247).
-[^58]: RS 361.0
-[^59]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 647).
-[^60]: Nuovo testo giusta l’all. n. 3 dell’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
-[^61]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5615).
-[^62]: RS 142.20
-[^63]: RS 955.0
-[^64]: Introdotto dall’all. 2 n. 1 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
-[^65]: RS 941.42
-[^66]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
-[^67]: RS 351.1
-[^68]: RS 211.222.32
-[^69]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5615).
-[^70]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 647).
-[^71]: Nuovo testo giusta l’all. 4 dell’O del 18 dic. 2013 sul sistema centrale d’informazione visti e sul sistema nazionale d’informazione visti, con effetto dal 20 gen. 2014 (RU 2014 3).
-[^72]: Nuova espr. giusta l’all. n. II 3 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. è tenuto conto in tutto il presente testo.
-[^73]: RS 823.20
-[^74]: RS 823.201
-[^75]: Nuovo testo giusta l’all. n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^76]: RS 210
-[^77]: RS 211.231
-[^78]: RS 142.31
-[^79]: Introdotta dall’all. n. 1 dell’O del 21 nov. 2007 sull’armonizzazione dei registri, in vigore dal 1° gen. 2008 (RU 2007 6719).
-[^80]: RS 431.02
-[^81]: Introdotta dall’all. n. 9 dell’O del 12 dic. 2008 (RU 2008 6305). Nuovo testo giusta il n. I 4 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
-[^82]: RS 121
-[^83]: RS 141.0
-[^84]: Introdotta dal n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
-[^85]: Introdotta dal n. I dell’O del 16 nov. 2011 (RU 2011 5197). Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4569).
-[^86]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
-[^87]: Introdotta dal n. I dell’O del 16 nov. 2011 (RU 2011 5197). Abrogata dal n. I dell’O del 21 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4569).
-[^88]: Introdotta dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3047).
-[^89]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio del 29 aprile 2004 relativo al coordinamento dei sistemi di sicurezza sociale, GU L 166 del 30.4.2004, pag. 1; modificato da ultimo dal Regolamento (UE) n. 1372/2013, GU L 346 del 20.12.2013, pag. 27.
-[^90]: Introdotta dal n. I dell’O del 10 mag. 2023, in vigore dal 15 giu. 2023 (RU 2023 247).
-[^91]: RS 311.0
-[^92]: Introdotta dal n. I dell’O del 10 mag. 2023, in vigore dal 15 giu. 2023 (RU 2023 247).
-[^93]: Nuovo testo giusta l’all. n. 9 dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305).
-[^94]: Nuovo testo giusta il n. I dell’O del 10 mag. 2023, in vigore dal 15 giu. 2023 (RU 2023 247).
-[^95]: RS 361.0
-[^96]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 647).
-[^97]: Nuovo testo giusta l’all. n. 3 dell’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
-[^98]: RS 142.31
-[^99]: RS 955.0
-[^100]: Introdotto dall’all. 2 n. 1 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
-[^101]: RS 941.42
-[^102]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
-[^103]: RS 351.1
-[^104]: RS 211.222.32
-[^105]: Nuovo testo giusta il n. II 7 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^106]: Nuovo testo giusta l’all. n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^107]: RS 210
-[^108]: RS 211.231
-[^109]: Introdotta dall’all. n. 1 dell’O del 21 nov. 2007 sull’armonizzazione dei registri, in vigore dal 1° gen. 2008 (RU 2007 6719).
-[^110]: RS 431.02
-[^111]: Introdotta dall’all. n. 9 dell’O del 12 dic. 2008 (RU 2008 6305 Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 933).
-[^112]: RS 121
-[^113]: RS 141.0
-[^114]: RS 142.20
-[^115]: Introdotta dal n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
-[^116]: Introdotta dal n. I dell’O del 16 nov. 2011 (RU 2011 5197). Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4569).
-[^117]: Introdotta dal n. I dell’O del 16 nov. 2011 (RU 2011 5197). Abrogata dal n. I dell’O del 21 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4569).
-[^118]: Introdotta dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3047).
-[^119]: Introdotta dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3047).
-[^120]: Introdotta dal n. I dell’O del 10 mag. 2023, in vigore dal 15 giu. 2023 (RU 2023 247).
-[^121]: RS 311.0
-[^122]: Introdotta dal n. I dell’O del 10 mag. 2023, in vigore dal 15 giu. 2023 (RU 2023 247).
-[^123]: RS 142.31
-[^124]: RS 431.012.1
-[^125]: RS 431.021
-[^126]: Introdotto dall’all. n. 1 dell’O del 21 nov. 2007 sull’armonizzazione dei registri, in vigore dal 1° gen. 2008 (RU 2007 6719).
-[^127]: Introdotto dall’all. n. 1 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-[^128]: Abrogato dall’all. 2 n. II 8 dell’O del 31 ago. 2022 sulla protezione dei dati, con effetto dal 1° set. 2023 (RU 2022 568).
-[^129]: Introdotto dall’all. n. 2 dell’O del 17 dic. 2010 (RU 2011 99). Abrogato dal n. I dell’O del 19 feb. 2020, con effetto dal 1° apr. 2020 (RU 2020 933).
-[^130]: Nuovo testo giusta l’all. 2 n. II 6 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
-[^131]: Nuovo testo giusta l’all. 2 n. II 8 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^132]: RS 235.11
-[^133]: Nuovo testo giusta l’all. 2 n. II 6 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
-[^134]: RS 128.1
-[^135]: Nuovo testo giusta l’all. n. 5 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^136]: RS 142.31
-[^137]: Nuova espressione giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 933). Di detta mod. è stato tenuto conto in tutto il presente testo.
-[^138]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5615).
-[^139]: RS 142.201
-[^140]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5615).
-[^141]: Introdotta dall’all. n. 2 dell’O del 17 dic. 2010, in vigore dal 24 gen. 2011 (RU 2011 99).
-[^142]: Introdotta dall’all. n. 1 dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 552).
-[^143]: RS 235.1
-[^144]: RS 172.021
+[^44]: Introdotto dalla cifra I n. 1 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Abrogato dalla cifra I dell’O del 27 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 716).
+[^45]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° mar. 2022 (RU 2022 73).
+[^46]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° mar. 2022 (RU 2022 73).
+[^47]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
+[^48]: Nuovo testo giusta la cifra II n. 7 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^49]: Introdotta dalla cifra I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 647).
+[^50]: RS 311.0
+[^51]: RS 321.0
+[^52]: Nuovo testo giusta la cifra I n. 4 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^53]: RS 120
+[^54]: RS 142.20
+[^55]: Nuovo testo giusta la cifra I dell’O del 10 mag. 2023, in vigore dal 15 giu. 2023 (RU 2023 247).
+[^56]: RS 361.0
+[^57]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 647).
+[^58]: Nuovo testo giusta l’all. n. 3 dell’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
+[^59]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5615).
+[^60]: RS 142.20
+[^61]: RS 955.0
+[^62]: Introdotto dall’all. 2 n. 1 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
+[^63]: RS 941.42
+[^64]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
+[^65]: RS 351.1
+[^66]: RS 211.222.32
+[^67]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5615).
+[^68]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 647).
+[^69]: Nuovo testo giusta l’all. 4 dell’O del 18 dic. 2013 sul sistema centrale d’informazione visti e sul sistema nazionale d’informazione visti, con effetto dal 20 gen. 2014 (RU 2014 3).
+[^70]: Nuova espr. giusta l’all. n. II 3 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. è tenuto conto in tutto il presente testo.
+[^71]: RS 823.20
+[^72]: RS 823.201
+[^73]: Nuovo testo giusta l’all. cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^74]: RS 210
+[^75]: RS 211.231
+[^76]: RS 142.31
+[^77]: Introdotta dall’all. n. 1 dell’O del 21 nov. 2007 sull’armonizzazione dei registri, in vigore dal 1° gen. 2008 (RU 2007 6719).
+[^78]: RS 431.02
+[^79]: Introdotta dall’all. n. 9 dell’O del 12 dic. 2008 (RU 2008 6305). Nuovo testo giusta la cifra I n. 4 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^80]: RS 121
+[^81]: RS 141.0
+[^82]: Introdotta dalla cifra I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
+[^83]: Introdotta dalla cifra I dell’O del 16 nov. 2011 (RU 2011 5197). Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4569).
+[^84]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^85]: Introdotta dalla cifra I dell’O del 16 nov. 2011 (RU 2011 5197). Abrogata dalla cifra I dell’O del 21 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4569).
+[^86]: Introdotta dalla cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3047).
+[^87]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio del 29 aprile 2004 relativo al coordinamento dei sistemi di sicurezza sociale, GU L 166 del 30.4.2004, pag. 1; modificato da ultimo dal Regolamento (UE) n. 1372/2013, GU L 346 del 20.12.2013, pag. 27.
+[^88]: Introdotta dalla cifra I dell’O del 10 mag. 2023, in vigore dal 15 giu. 2023 (RU 2023 247).
+[^89]: RS 311.0
+[^90]: Introdotta dalla cifra I dell’O del 10 mag. 2023, in vigore dal 15 giu. 2023 (RU 2023 247).
+[^91]: Nuovo testo giusta l’all. n. 9 dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305).
+[^92]: Nuovo testo giusta la cifra I dell’O del 10 mag. 2023, in vigore dal 15 giu. 2023 (RU 2023 247).
+[^93]: RS 361.0
+[^94]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 647).
+[^95]: Nuovo testo giusta l’all. n. 3 dell’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
+[^96]: RS 142.31
+[^97]: RS 955.0
+[^98]: Introdotto dall’all. 2 n. 1 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
+[^99]: RS 941.42
+[^100]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
+[^101]: Nuovo testo giusta la cifra II n. 7 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^102]: Nuovo testo giusta l’all. cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^103]: RS 210
+[^104]: RS 211.231
+[^105]: Introdotta dall’all. n. 1 dell’O del 21 nov. 2007 sull’armonizzazione dei registri, in vigore dal 1° gen. 2008 (RU 2007 6719).
+[^106]: RS 431.02
+[^107]: Introdotta dall’all. n. 9 dell’O del 12 dic. 2008 (RU 2008 6305 Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 933).
+[^108]: RS 121
+[^109]: RS 141.0
+[^110]: RS 142.20
+[^111]: Introdotta dalla cifra I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
+[^112]: Introdotta dalla cifra I dell’O del 16 nov. 2011 (RU 2011 5197). Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4569).
+[^113]: Introdotta dalla cifra I dell’O del 16 nov. 2011 (RU 2011 5197). Abrogata dalla cifra I dell’O del 21 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4569).
+[^114]: Introdotta dalla cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3047).
+[^115]: Introdotta dalla cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3047).
+[^116]: Introdotta dalla cifra I dell’O del 10 mag. 2023, in vigore dal 15 giu. 2023 (RU 2023 247).
+[^117]: RS 311.0
+[^118]: Introdotta dalla cifra I dell’O del 10 mag. 2023, in vigore dal 15 giu. 2023 (RU 2023 247).
+[^119]: RS 142.31
+[^120]: RS 431.012.1
+[^121]: RS 431.021
+[^122]: Introdotto dall’all. n. 1 dell’O del 21 nov. 2007 sull’armonizzazione dei registri, in vigore dal 1° gen. 2008 (RU 2007 6719).
+[^123]: Introdotto dall’all. n. 1 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+[^124]: Abrogato dall’all. 2 cifra II n. 8 dell’O del 31 ago. 2022 sulla protezione dei dati, con effetto dal 1° set. 2023 (RU 2022 568).
+[^125]: Introdotto dall’all. n. 2 dell’O del 17 dic. 2010 (RU 2011 99). Abrogato dalla cifra I dell’O del 19 feb. 2020, con effetto dal 1° apr. 2020 (RU 2020 933).
+[^126]: Nuovo testo giusta l’all. 2 cifra II n. 6 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^127]: Nuovo testo giusta l’all. 2 cifra II n. 8 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^128]: RS 235.11
+[^129]: Nuovo testo giusta l’all. 2 cifra II n. 6 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^130]: RS 128.1
+[^131]: Nuovo testo giusta l’all. n. 5 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^132]: RS 142.31
+[^133]: Nuova espressione giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 933). Di detta mod. è stato tenuto conto in tutto il presente testo.
+[^134]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5615).
+[^135]: RS 142.201
+[^136]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5615).
+[^137]: Introdotta dall’all. n. 2 dell’O del 17 dic. 2010, in vigore dal 24 gen. 2011 (RU 2011 99).
+[^138]: Introdotta dall’all. n. 1 dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 552).
+[^139]: RS 235.1
+[^140]: RS 172.021
+[^141]: RS 142.20
+[^142]: Nuovo testo giusta l’all. 2 cifra II n. 8 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^143]: RS 235.11
+[^144]: Nuovo testo giusta l’all. 2 cifra II n. 8 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^145]: RS 142.20
-[^146]: Nuovo testo giusta l’all. 2 n. II 8 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^147]: RS 235.11
-[^148]: Nuovo testo giusta l’all. 2 n. II 8 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^149]: RS 142.20
-[^150]: RS 142.31
-[^151]: RS 141.0
-[^152]: RS 0.142.112.681
-[^153]: RS 0.632.31
-[^154]: Tali Acc. sono menzionati nell’all. 4 n. 1.
-[^155]: Tali Acc. sono menzionati nell’all. 4 n. 2.
-[^156]: Nuovo testo giusta il n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^157]: RS 431.012.1
-[^158]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
-[^159]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
-[^160]: RS 142.209
-[^161]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5615).
-[^162]: [RU 1994 2859; 1996 194;1999 1240;2001 3184;2002 1741 art. 35 n. 3;2003 1380 art. 18 n. 1; 2004 1569 n. II 3, 4813 all. n. 4;2005 1321]
-[^163]: Abrogato dal n. I dell’O del 2 feb. 2022, con effetto dal 1° mar. 2022 (RU 2022 73).
-[^164]: Introdotto dall’all. n. 1 dell’O del 21 nov. 2007 sull’armonizzazione dei registri, in vigore dal 1° gen. 2008 (RU 2007 6719).
-[^165]: RS 431.02
-[^166]: RS 831.101
-[^167]: RS 823.20
-[^168]: RS 142.20
-[^169]: RS 142.31
-[^170]: RS 141.0
-[^171]: O del 22 mag. 2002 sull’introduzione della libera circolazione (RS 142.203).
-[^172]: Le mod. possono essere consultate alla RU 2006 1945.
-[^173]: RS 0.362.31
-[^174]: RS 0.362.1
-[^175]: RS 0.362.11
-[^176]: RS 0.362.32
-[^177]: RS 0.362.33
-[^178]: RS 0.362.311
-[^179]: RS 0.142.392.68
-[^180]: RS 0.363.32
-[^181]: RS 0.142.393.141
-[^182]: RS 0.142.395.141
+[^146]: RS 142.31
+[^147]: RS 141.0
+[^148]: RS 0.142.112.681
+[^149]: RS 0.632.31
+[^150]: Tali Acc. sono menzionati nell’all. 4 n. 1.
+[^151]: Tali Acc. sono menzionati nell’all. 4 n. 2.
+[^152]: Nuovo testo giusta la cifra I n. 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^153]: RS 431.012.1
+[^154]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
+[^155]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
+[^156]: RS 142.209
+[^157]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5615).
+[^158]: [RU 1994 2859; 1996 194;1999 1240;2001 3184;2002 1741 art. 35 n. 3;2003 1380 art. 18 n. 1; 2004 1569 cifra II n. 3, 4813 all. n. 4;2005 1321]
+[^159]: Abrogato dalla cifra I dell’O del 2 feb. 2022, con effetto dal 1° mar. 2022 (RU 2022 73).
+[^160]: Introdotto dall’all. n. 1 dell’O del 21 nov. 2007 sull’armonizzazione dei registri, in vigore dal 1° gen. 2008 (RU 2007 6719).
+[^161]: RS 431.02
+[^162]: RS 831.101
+[^163]: RS 823.20
+[^164]: RS 142.20
+[^165]: RS 142.31
+[^166]: RS 141.0
+[^167]: O del 22 mag. 2002 sull’introduzione della libera circolazione (RS 142.203).
+[^168]: Le mod. possono essere consultate alla RU 2006 1945.
+[^169]: RS 0.362.31
+[^170]: RS 0.362.1
+[^171]: RS 0.362.11
+[^172]: RS 0.362.32
+[^173]: RS 0.362.33
+[^174]: RS 0.362.311
+[^175]: RS 0.142.392.68
+[^176]: RS 0.363.32
+[^177]: RS 0.142.393.141
+[^178]: RS 0.142.395.141
