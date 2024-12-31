@@ -1,531 +1,350 @@
 ---
 jurisdiction: "UR"
 number: "40.3152"
-title: "REGLEMENT über den Jagdlehrgang und die Jägerprüfung"
+title: "Reglement über den Jagdlehrgang und die Jägerprüfung"
 lang: "de"
-version: "2019-06-15"
-source: "https://www.lexfind.ch/tolv/247865/de"
+version: "2025-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/40.3152/versions/750/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17639"
-format: "pdf"
+format: "lexwork"
 ---
 
 40.3152
-REGLEMENT
-über den Jagdlehrgang und die Jägerprüfung
-(vom 26. Juni 19951 ; Stand am 15. Juni 2019 )
 
-Der Regierungsrat des Kantons Uri ,
-gestützt auf Artikel 4 Absatz 3 der Jagdverordnung vom
-14. Dezember 19882,
+Reglement<br>über den Jagdlehrgang und die Jägerprüfung
+
+Vom 26.06.1995 (Stand 01.01.2025)
+
+Der Regierungsrat des Kantons Uri,
+
+gestützt auf Artikel 4 Absatz 3 der Jagdverordnung vom 14. Dezember 1988 (RB 40.3111),
+
 beschliesst:
-1. Kapitel:
 
-ALLGEMEINE BESTIMMUNGEN
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Jagdberechtigung
 
-Jagdberechtigung
+<sup>1</sup> Den Jagdfähigkeitsausweis erhält, wer den Jagdlehrgang erfüllt und die Jägerprüfung mit Erfolg bestanden hat. \*
 
-1 Den Jagdfähigkeitsausweis erhält, wer den Jagdlehrgang erfüllt und die
+<sup>2</sup> Bisherige Jagdfähigkeitsausweise werden anerkannt.
 
-Jägerprüfung mit Erfolg bestanden hat.3
+<sup>3</sup> Ausserkantonale Jagdfähigkeitsausweise können gemäss Artikel 25 dieses Reglementes anerkannt werden.
 
-2 Bisherige Jagdfähigkeitsausweise werden anerkannt.
-3 Ausserkantonale Jagdfähigkeitsausweise können gemäss Artikel 25
+###### Artikel 2 \* Zweck des Jagdlehrgangs und der Jägerprüfung
 
-dieses Reglementes anerkannt werden.
-Artikel 2
+<sup>1</sup> Durch den Jagdlehrgang und die Jägerprüfung ist festzustellen, ob die Jagdanwärterin oder der Jagdanwärter über die erforderlichen schiess- und sicherheitstechnischen sowie wild- und jagdkundlichen Grundkenntnisse zur Ausübung einer nachhaltigen und weidgerechten Jagd verfügt.
 
-Zweck des Jagdlehrgangs und der Jägerprüfung
+###### Artikel 3 \* Zulassung
 
-Durch den Jagdlehrgang und die Jägerprüfung ist festzustellen, ob der
-Jagdanwärter über die erforderlichen wildkundlichen Kenntnisse, jagdlichen
-Fähigkeiten und weidmännischen Eigenschaften verfügt.
-Artikel 34
+<sup>1</sup> Zum Jagdlehrgang wird zugelassen, wer die Voraussetzungen von Artikel 2 Buchstaben a und f Jagdverordnung erfüllt und nicht nach Artikel 3 Absatz 1 Buchstaben a, b und d Jagdverordnung von der Jagdberechtigung ausgeschlossen ist. \*
 
-Zulassung
+<sup>2</sup> Zum Jagdlehrgang ist zugelassen, wer im betreffenden Jahr das 18. Altersjahr vollendet.
 
-1 Zum Jagdlehrgang wird zugelassen, wer die Voraussetzungen von
+<sup>3</sup> Zur Jägerprüfung ist zugelassen, wer den Jagdlehrgang und die damit verbundenen Auflagen erfüllt hat.
 
-Artikel 2 Jagdverordnung erfüllt und nicht nach Artikel 3 Jagdverordnung
-von der Jagdberechtigung ausgeschlossen ist.
+###### Artikel 4 Ausschreibung
 
-AB vom 7. Juli 1995
-RB 40.3111
-3
-Fassung gemäss RRB vom 4. Juni 2019, in Kraft gesetzt auf den 15. Juni 2019 (AB vom
-14. Juni 2019).
-4
-Fassung gemäss RRB vom 20. März 2007, in Kraft gesetzt auf den 1. Mai 2007 (AB vom
-30. März 2007).
-1
-2
+<sup>1</sup> Der Anmeldetermin für den Jagdlehrgang und die Jägerprüfung wird jeweils im Amtsblatt ausgeschrieben.
 
-1
+# 2 Jagdlehrgang
 
-40.3152
-2 Zum Jagdlehrgang ist zugelassen, wer im betreffenden Jahr das
+###### Artikel 5 Anmeldung und Gebühren
 
-18. Altersjahr vollendet.
+<sup>1</sup> Die Anmeldung zum Jagdlehrgang ist schriftlich bei der Standeskanzlei Uri einzureichen. Gleichzeitig ist eine schriftliche Bestätigung zu erbringen, dass keine Ausschlussgründe von der Jagdberechtigung gemäss Artikel 3 Jagdverordnung vorliegen. Verspätete Anmeldungen werden nicht berücksichtigt.
 
-3 Zur Jägerprüfung ist zugelassen, wer den Jagdlehrgang und die damit
+<sup>2</sup> Mit der Anmeldung ist eine Gebühr von 900 Franken für den Jagdlehrgang zu entrichten. \*
 
-verbundenen Auflagen erfüllt hat.
-Artikel 4
+###### Artikel 6 \* Dauer und Pflichtleistungen
 
-Ausschreibung
+<sup>1</sup> Der Jagdlehrgang dauert vom 1. Januar bis 30. April des folgenden Jahres.
 
-Der Anmeldetermin für den Jagdlehrgang und die Jägerprüfung wird jeweils
-im Amtsblatt ausgeschrieben.
-2. Kapitel:
+<sup>2</sup> Der Jagdlehrgang umfasst folgendes Ausbildungsprogramm:
 
-JAGDLEHRGANG
+- a) Teilnahme an den von der Prüfungskommission festgelegten Instruktionskursen sowie an natur- und wildkundlichen Exkursionen
+- b) Teilnahme an mindestens vier Veranstaltungen mit einem Schiessprogramm auf den stehenden Gäms- oder Rehbock und auf den laufenden Hasen (Übungsschiessen) mit im Kanton Uri für die Jagd zugelassenen Waffen und Munition
+- c) Begleitung der Wildhutorgane während mindestens drei Tagen ausserhalb der Jagdzeit zur Erlernung der Wildbeobachtung und Wildzählung, des Fährten- und Spurenlesens, des Ansprechens von Wild, der Beurteilung von Lebensräumen und des Kennenlernens von Wild- und Lebensraumschutzmassnahmen usw.
+- d) Teilnahme während mindestens drei Tagen an aktiver Hege und an Massnahmen zur Verhütung von Wildschäden
 
-Artikel 5
+<sup>3</sup> Für die Pflichtleistungen des Jagdlehrgangs wird vor dem Anmeldetermin ein Jahresprogramm mit verbindlichen Zeiten und Daten erstellt. Die Jagdanwärterin oder der Jagdanwärter hat sich bei der Anmeldung anhand des aufgelegten Programms zu vergewissern, ob diese Vorgaben des Ausbildungsprogramms zeitlich erfüllt werden können.
 
-Anmeldung und Gebühren
+###### Artikel 7 \* Führen von Jagdwaffen
 
-1 Die Anmeldung zum Jagdlehrgang ist schriftlich bei der Standeskanzlei Uri
+<sup>1</sup> Der Jagdanwärter ist grundsätzlich nicht berechtigt, Jagdwaffen zu führen. Ausgenommen sind Übungsschiessen sowie jagdliche Übungs- und Prüfungsparcours.
 
-einzureichen. Gleichzeitig ist eine schriftliche Bestätigung zu erbringen,
-dass keine Ausschlussgründe von der Jagdberechtigung gemäss Artikel 3
-Jagdverordnung vorliegen. Verspätete Anmeldungen werden nicht berücksichtigt.
-2 Mit der Anmeldung ist eine Gebühr von 500 Franken zu entrichten. 5
+###### Artikel 8 Leistungsausweis
 
-Artikel 6
+<sup>1</sup> Die Pflichtleistungen müssen vom zuständigen Experten (Leiter der entsprechenden Ausbildungseinheit) im Leistungsheft unterschriftlich bestätigt werden. \*
 
-Dauer und Pflichtleistungen
+<sup>2</sup> Das Leistungsheft wird von der Jagdverwaltung abgegeben. Die Jagdanwärterin oder der Jagdanwärter hat das Heft an den Instruktionskursen, Exkursionen, Übungsschiessen, Wildhüterbegleitungen, Arbeitstagen und Prüfungen mit sich zu führen. \*
 
-1 Der Jagdlehrgang dauert vom 1. März bis 30. April des folgenden Jahres. 6
-2 Der Jagdlehrgang umfasst folgendes Ausbildungsprogramm:
+###### Artikel 9 \* Ergänzungsleistungen und Geltungsdauer
 
-a) Teilnahme an den von der Prüfungskommission festgelegten Instruktionskursen sowie an natur- und wildkundlichen Exkursionen;
-b) Teilnahme an mindestens drei Veranstaltungen mit einem Schiessprogramm auf den stehenden Gäms- oder Rehbock und auf den laufenden
-Hasen (Übungsschiessen) mit im Kanton Uri für die Jagd zugelassenen
-Waffen und Munition;7;
-c) Begleitung der Wildhüter während mindestens drei Tagen ausserhalb
-der Jagdzeit zur Erlernung der Wildbeobachtung und Wildzählung, des
-Fährten- und Spurenlesens, des Ansprechens von Wild, der Beurteilung
+<sup>1</sup> Hat die Jagdanwärterin oder der Jagdanwärter im Jagdlehrgang nicht alle Pflichtleistungen erfüllt, kann sie oder er die fehlenden Leistungen höchstens im nächstfolgenden Jagdlehrgang nachholen.
 
-Fassung gemäss RRB vom 4. Juni 2019, in Kraft gesetzt auf den 15. Juni 2019 (AB vom
-14. Juni 2019).
-6
-Fassung gemäss RRB vom 4. Juni 2019, in Kraft gesetzt auf den 15. Juni 2019 (AB vom
-14. Juni 2019).
-7
-Fassung gemäss RRB vom 20. März 2007, in Kraft gesetzt auf den 1. Mai 2007 (AB vom
-30. März 2007).
-5
+<sup>2</sup> Der erfüllte Jagdlehrgang wird während höchstens vier Jahren anerkannt.
 
-2
+###### Artikel 10 \* Instruktionsunterlagen
 
-40.3152
-von Lebensräumen und des Kennenlernens von Wild- und Lebensraumschutzmassnahmen usw.;8;
-d) Teilnahme an mindestens drei Tagen aktiver Hege und an Massnahmen
-zur Verhütung von Wildschäden.9.
-3 Für die Pflichtleistungen des Jagdlehrgangs wird vor dem Anmeldetermin
+<sup>1</sup> Die Jägerprüfungskommission gibt der Jagdanwärterin oder dem Jagdanwärter gegen eine Gebühr ein offizielles Lehrmittel, weitere Fachliteratur sowie die einschlägigen Rechtserlasse ab.
 
-ein Jahresprogramm mit verbindlichen Zeiten und Daten erstellt. Der Jagdanwärter hat sich bei der Anmeldung anhand des aufgelegten Programms
-zu vergewissern, ob er diese Vorgaben erfüllen kann.
-Artikel 710
+# 3 Jägerprüfung
 
-Führen von Jagdwaffen
+###### Artikel 11 \* Aufbau der Prüfung
 
-Der Jagdanwärter ist grundsätzlich nicht berechtigt, Jagdwaffen zu führen.
-Ausgenommen sind Übungsschiessen sowie jagdliche Übungs- und
-Prüfungsparcours.
-Artikel 8
+<sup>1</sup> Die Jägerprüfung setzt sich zusammen aus:
 
-Leistungsausweis
+- a) einer Eintrittsprüfung bezüglich Sicherheit in der Waffenhandhabung und im Jagdbetrieb
+- b) einem Prüfungsschiessen während des Jagdlehrgangs
+- c) einer jagdlichen Parcoursprüfung
+- d) einer schriftlichen Prüfung nach Abschluss des Jagdlehrgangs
 
-1 Die Pflichtleistungen müssen vom zuständigen Experten (Leiter der
+###### Artikel 12 \* Aufgebot und Prüfungsgebühr
 
-entsprechenden Ausbildungseinheit) im Leistungsheft unterschriftlich bestätigt werden.11
-2 Das Leistungsheft wird von der Jagdverwaltung abgegeben. Der Jagdan-
+<sup>1</sup> Zur Eintrittsprüfung bezüglich Sicherheit in der Waffenhandhabung und im Jagdbetrieb wird aufgeboten, wer die entsprechenden Pflichtleistungen «Sicherheit Waffenhandhabung» absolviert und dem Amt für Finanzen eine Prüfungsgebühr von 100 Franken einbezahlt hat.
 
-wärter hat das Heft an den Instruktionskursen, Exkursionen, Übungsschiessen, Wildhüterbegleitungen und Arbeitstagen auf sich zu tragen.
-Artikel 9
+<sup>2</sup> Zum Prüfungsschiessen wird aufgeboten, wer die pflichtgemässen Übungsschiessen absolviert und dem Amt für Finanzen eine Prüfungsgebühr von 100 Franken einbezahlt hat.
 
-Ergänzungsleistung und Geltungsdauer
+<sup>3</sup> Zur jagdlichen Parcoursprüfung und zur schriftlichen Prüfung wird aufgeboten, wer alle Pflichtleistungen des Jagdlehrgangs erfüllt, das Leistungsheft dem Amt für Forst und Jagd eingereicht und dem Amt für Finanzen eine Prüfungsgebühr von 100 Franken einbezahlt hat.
 
-1 Hat der Jagdanwärter im Jagdlehrgang nicht alle Pflichtleistungen erfüllt,
+<sup>4</sup> Die Prüfungsgebühr ist auch für die Wiederholung eines Prüfungsteils zu entrichten.
 
-kann er die fehlenden Leistungen höchstens im nächstfolgenden Jagdlehrgang nachholen.
-2 Der erfüllte Jagdlehrgang wird während höchstens fünf Jahren anerkannt.
+###### Artikel 13 Prüfungsstoff
 
-Fassung gemäss RRB vom 4. Juni 2019, in Kraft gesetzt auf den 15. Juni 2019 (AB vom
-14. Juni 2019).
-9
-Fassung gemäss RRB vom 20. März 2007, in Kraft gesetzt auf den 1. Mai 2007 (AB vom
-30. März 2007).
-10
-Fassung gemäss RRB vom 20. März 2007, in Kraft gesetzt auf den 1. Mai 2007 (AB
-vom 30. März 2007).
-11
-Fassung gemäss RRB vom 20. März 2007, in Kraft gesetzt auf den 1. Mai 2007 (AB
-vom 30. März 2007).
-8
+<sup>1</sup> Die Jägerprüfung erstreckt sich auf folgende Sachgebiete:
 
-3
-
-40.3152
-Artikel 10
-
-Instruktionsunterlagen
-
-1 Die Jägerprüfungskommission gibt dem Jagdanwärter gegen eine Gebühr
-
-ein offizielles Lehrmittel und weitere Fachliteratur ab. 12
-
-2 Die einschlägigen Gesetze und Verordnungen werden dem Jagdanwärter
-
-bei der Anmeldung von der Standeskanzlei Uri kostenlos ausgehändigt.
-3. Kapitel:
-
-JÄGERPRÜFUNG
-
-Artikel 11
-
-Aufbau der Prüfung
-
-Die Jägerprüfung setzt sich zusammen aus:
-a) einem Prüfungsschiessen während des Jagdlehrganges;13;
-b) einer jagdlichen Parcoursprüfung und14;
-c) einer schriftlichen Prüfung nach Abschluss des Jagdlehrganges.
-Artikel 1215
-
-Aufgebot und Prüfungsgebühr
-
-1 Zum Prüfungsschiessen wird aufgeboten, wer die pflichtgemässen
-
-Übungsschiessen absolviert und dem Amt für Finanzen eine Prüfungsgebühr von 100 Franken einbezahlt hat.
-2 Zur jagdlichen Parcoursprüfung und zur schriftlichen Prüfung wird aufge-
-
-boten, wer alle Pflichtleistungen des Jagdlehrgangs erfüllt, das Leistungsheft dem Amt für Forst und Jagd eingereicht und dem Amt für Finanzen eine
-Prüfungsgebühr von 100 Franken einbezahlt hat.
-3 Die Prüfungsgebühr ist auch für die Wiederholung eines Prüfungsteils zu
-
-entrichten.
-Artikel 13
-
-Prüfungsstoff
-
-Die Jägerprüfung erstreckt sich auf folgende Sachgebiete:
-1. Jagdrecht: eidgenössische und kantonale Gesetzgebung,
-
-Fassung gemäss RRB vom 4. Juni 2019, in Kraft gesetzt auf den 15. Juni 2019 (AB vom
-14. Juni 2019).
-13
-Fassung gemäss RRB vom 20. März 2007, in Kraft gesetzt auf den 1. Mai 2007 (AB
-vom 30. März 2007).
-14
-Fassung gemäss RRB vom 4. Juni 2019, in Kraft gesetzt auf den 15. Juni 2019 (AB vom
-14. Juni 2019).
-15
-Fassung gemäss RRB vom 4. Juni 2019, in Kraft gesetzt auf den 15. Juni 2019 (AB vom
-14. Juni 2019).
-12
-
-4
-
-40.3152
-2. Wild- und Vogelkunde: jagdbares und geschütztes Wild, Erkennungsmerkmale, Alterbestimmung, Lebensweise, Lebensraum, Krankheiten
-und Fährtenkunde,
-3. Jagdkunde: Jagdarten, weidmännisches Verhalten, Verhalten vor und
-nach dem Schuss, Nachsuche, Hundehaltung und Hundeführung, Wildverwertung, Wildbrethygiene,16
-4. Waffenkunde: Waffengesetz, Waffen und deren Handhabung, Jagdoptik,
-Munition (Wirkung und Ballistik), Schiesskunde, Sicherheitsvorschriften,17
-5. Wildschutz und Hege: Wildschaden, Verhütungsmassnahmen und Biotophegemassnahmen.18
-Artikel 14
-
-Prüfungsschiessen
-
-1 Beim Prüfungsschiessen ist folgendes Programm zu erfüllen:
-
-A. Büchse19
-Scheibe:
-Distanz:
-Waffe:
-Stellung:
-Probe:
-Stich:
-Zeit:
-Minimale
-Anforderung:
-B. Flinte20
-Scheibe:
-Distanz:
-Waffe:
-Munition:
-
-Stehender Gäms- oder Rehbock, Zehner-Einteilung
-max. 150 Meter
-Gesetzlich zugelassene Jagdwaffe;
-Kaliber: Minimum 7 mm
-Liegend aufgelegt
-(Auflage gemäss Anordnung Jägerprüfungskommission)
-5 Schüsse
-6 Schüsse, einzeln gezeigt
-max. 60 Sek. pro Schuss
-54 Punkte
-Laufender Hase
-max. 35 Meter
-Gesetzlich zugelassene Jagdwaffe
-Schrot 3.5 mm
-
-Fassung gemäss RRB vom 4. Juni 2019, in Kraft gesetzt auf den 15. Juni 2019 (AB vom
-14. Juni 2019).
-17
-Fassung gemäss RRB vom 4. Juni 2019, in Kraft gesetzt auf den 15. Juni 2019 (AB vom
-14. Juni 2019).
-18
-Fassung gemäss RRB vom 20. März 2007, in Kraft gesetzt auf den 1. Mai 2007 (AB
-vom 30. März 2007).
-19
-Fassung gemäss RRB vom 4. Juni 2019, in Kraft gesetzt auf den 15. Juni 2019 (AB vom
-14. Juni 2019).
-20
-Fassung gemäss RRB vom 4. Juni 2019, in Kraft gesetzt auf den 15. Juni 2019 (AB vom
-14. Juni 2019).
-16
-
-5
-
-40.3152
-Stellung:
-Probe:
-Stich:
-Minimale
-Anforderung:
-
-Stehend
-6 Schüsse
-10 Schüsse, einzeln gezeigt, Doppelieren nicht erlaubt
-
-8 Treffer; beim Dreiklappenhasen entsprechen vordere
-und/oder mittlere Klappe einem Treffer
-Nicht abgegebene Schüsse gelten als Nuller.
-2 Beim Prüfungsschiessen gelten folgende Schiessvorschriften:
-a) Die Waffe ist vom Prüfungsexperten auf ihre Zulassung zu prüfen.
-Resultate, die mit unerlaubten Waffen erzielt werden, sind ungültig und
-können nicht wiederholt werden.
-b) Der Schütze darf mit dem 1. Schuss des Stiches erst beginnen, wenn
-der Warner die Scheibe freigegeben hat.
-c) Angefangene Passen, ausgenommen im Übungskehr, dürfen nicht
-unterbrochen werden.
-d) Der Warner hat dem Schützen jeden Treffer oder Nuller zu melden.
-e) Jeder durch den Schützen ausgelöste Schuss ist gültig.
-f) Schüsse auf falsche Scheiben werden als Nuller gewertet.
-g) Der laufende Hase ist einzeln abzurufen und muss abwechslungsweise
-von rechts und links beschossen werden. Abgerufene Hasen, die nicht
-beschossen werden, gelten als Nuller.21
-h) ...22
-i) Hilfsmittel wie Schiessjacken, Polsterungen, Schlaufriemen, Schiessbrillen, Schiessmützen, Schiessbänder oder spezielle Schiesshandschuhe sind nicht gestattet.23
-j) Die Waffenhandhabung und Sicherheit wird während den Schiessen
-bewertet, was bei fahrlässigem Verhalten zum Prüfungsausschluss
-führen kann. Entsprechende Resultate in den Übungsschiessen
-vorausgesetzt, kann die Jägerprüfungskommission die korrekte Waffenhandhabung und Sicherheit mit je einem Zusatzpunkt (Büchse und
-Flinte) bewerten.24
-3 Beide Schiessprogramme können gleichentags höchstens einmal wieder-
-
-holt werden.
-
-4 Die Munition geht zu Lasten des Schützen.
-
-Fassung gemäss RRB vom 20. März 2007, in Kraft gesetzt auf den 1. Mai 2007 (AB
-vom 30. März 2007).
-22
-Aufgehoben durch RRB vom 4. Juni 2019, in Kraft gesetzt auf den 15. Juni 2019 (AB
-vom 14. Juni 2019).
-23
-Eingefügt durch RRB vom 4. Juni 2019, in Kraft gesetzt auf den 15. Juni 2019 (AB vom
-14. Juni 2019).
-24
-Eingefügt durch RRB vom 4. Juni 2019, in Kraft gesetzt auf den 15. Juni 2019 (AB vom
-14. Juni 2019).
-21
-
-6
-
-40.3152
-Artikel 1525
-
-Jagdliche Parcoursprüfung
-
-1 Als Hilfsmittel beim Distanzenschätzen ist gestattet: Zielfernrohr und Jagd-
-
-waffen mit Zielfernrohr ohne Distanzmesser.
-
-2 Auf der jagdlichen Parcoursprüfung werden folgende Themen geprüft:
-
-a) richtiges jagdliches Verhalten, Jagdbetrieb;
-b) Beurteilung von Trophäen, Fährten, Spuren, Losungen und Baumarten,
-Erkennungsmerkmale Wildtiere, Altersbestimmung Wildtiere und Vögel;
-c) Schätzen von mindestens zwei Distanzen bis 250 m (Toleranz 30
-Prozent Abweichung).
-3 Die Prüfung des jagdlichen Parcours gilt als bestanden, wenn von den
-
-zwölf Problemstellungen neun richtig gelöst werden.
-Artikel 16
-
-Schriftliche Prüfung
-
-1 Für jedes in Artikel 13 aufgeführte Sachgebiet werden je zwölf schriftliche
-
-Fragen gestellt. Jede richtige Antwort wird mit einem Punkt bewertet.
-
-2 Die schriftliche Prüfung gilt als bestanden, wenn mindestens 48 Punkte
-
-total und in jedem der fünf Sachgebiete mindestens 7 Punkte erreicht
-werden.26
-Artikel 17
-
-Bestätigung des Prüfungsergebnisses
+- a) Jagdrecht: eidgenössische und kantonale Gesetzgebung
+- b) Wild- und Vogelkunde: jagdbares und geschütztes Wild, Erkennungsmerkmale, Alterbestimmung, Lebensweise, Lebensraum, Krankheiten und Fährtenkunde
+- c) \* Jagdkunde: Jagdarten, weidmännisches Verhalten, Verhalten vor und nach dem Schuss, Nachsuche, Hundehaltung und Hundeführung, Wildverwertung, Wildbrethygiene
+- d) \* Waffenkunde: Waffengesetz, Waffen und deren Handhabung, Jagdoptik, Munition (Wirkung und Ballistik), Schiesskunde, Sicherheitsvorschriften
+- e) \* Wildschutz und Hege: Wildschaden, Verhütungsmassnahmen und Biotophegemassnahmen
 
-Das Standblatt des Prüfungsschiessens und die Fragebogen des jagdlichen
-Parcours und der schriftlichen Prüfung sind vom betreffenden Experten und
-vom Jagdanwärter zu unterzeichnen. Damit bestätigen Experte und Jagdanwärter die korrekte Abnahme und das Ergebnis der Jägerprüfung.
-Artikel 18
+###### Artikel 13a \* Eintrittsprüfung
 
-Wiederholung der Prüfung
+<sup>1</sup> Zum Schiessprogramm des Jagdlehrgangs gemäss Artikel 6 Absatz 2 Buchstabe b wird zugelassen, wer eine Eintrittsprüfung bezüglich Sicherheit in der Waffenhandhabung und im Jagdbetrieb gemäss Artikel 11 Buchstabe a bestanden hat.
 
-1 Jeder Teil der Jägerprüfung kann frühestens im folgenden Jahr wiederholt
+<sup>2</sup> In der Eintrittsprüfung bezüglich Sicherheit in der Waffenhandhabung und im Jagdbetrieb müssen Jagdanwärterinnen und Jagdanwärter folgendes nachweisen:
 
-werden.
+- a) Kenntnisse über Jagdwaffen
+- b) Sichere und fehlerfreie praktische Handhabung von Jagdwaffen
+- c) Kenntnisse bezüglich Einhaltung von Sicherheitsmassnahmen im Jagdbetrieb
+- d) Notwendige Kenntnisse für die Schussabgabe im Gelände
 
-2 Jeder erfüllte Teil der Jägerprüfung gilt auch während höchstens fünf
+<sup>3</sup> Die Leistungen der Jagdanwärterinnen und Jagdanwärter werden mit «bestanden» oder «nicht bestanden» bewertet.
 
-Jahren und muss nicht mehr wiederholt werden.27
+###### Artikel 14 \* Prüfungsschiessen
 
-Fassung gemäss RRB vom 4. Juni 2019, in Kraft gesetzt auf den 15. Juni 2019 (AB vom
-14. Juni 2019).
-26
-Fassung gemäss RRB vom 4. Juni 2019, in Kraft gesetzt auf den 15. Juni 2019 (AB vom
-14. Juni 2019).
-27
-Fassung gemäss RRB vom 20. März 2007, in Kraft gesetzt auf den 1. Mai 2007 (AB
-vom 30. März 2007).
-25
+<sup>1</sup> Beim Prüfungsschiessen ist folgendes Programm zu erfüllen:
 
-7
+- a) Büchse
+  -  Scheibe: Stehender Gäms- oder Rehbock, Zehner-Einteilung
+  -  Distanz: max. 150 m
+  -  Waffe: Gesetzlich zugelassene Jagdwaffe; Kaliber: Minimum 7 mm
+  -  Stellung: Frei wählbar (Auflage gemäss Anordnung Jägerprüfungskommission)
+  -  Probe: 5 Schüsse
+  -  Stich: 6 Schüsse, einzeln gezeigt
+  -  Zeit: max. 60 Sek. pro Schuss
+  -  Minimale Anforderung: 54 Punkte
+  -  Nicht abgegebene Schüsse gelten als Nuller
+- b) Flinte
+  -  Scheibe: Laufender Hase
+  -  Distanz: max. 35 m
+  -  Waffe: Gesetzlich zugelassene Jagdwaffe
+  -  Munition: Schrot 3.5 mm
+  -  Stellung: Stehend
+  -  Probe: 6 Schüsse
+  -  Stich: 10 Schüsse, einzeln gezeigt, Doppelieren nicht erlaubt
+  -  Minimale Anforderung: 8 Treffer; beim Dreiklappenhasen entsprechen vordere und/oder mittlere Klappe einem Treffer
+  -  Nicht abgegebene Schüsse gelten als Nuller
 
-40.3152
-3 ...28
+<sup>2</sup> Beim Prüfungsschiessen gelten folgende Schiessvorschriften:
 
-Artikel 19
+- a) Die Waffe ist vom Prüfungsexperten auf ihre Zulassung zu prüfen. Resultate, die mit unerlaubten Waffen erzielt werden, sind ungültig und können nicht wiederholt werden
+- b) Die Schützin oder der Schütze darf mit dem 1. Schuss des Stiches erst beginnen, wenn der Warner die Scheibe freigegeben hat
+- c) Angefangene Passen, ausgenommen im Übungskehr, dürfen nicht unterbrochen werden
+- d) Jeder durch die Schützin oder den Schützen ausgelöste Schuss ist gültig
+- e) Schüsse auf falsche Scheiben werden als Nuller gewertet
+- f) Der laufende Hase ist einzeln abzurufen und muss abwechslungsweise von rechts und links beschossen werden. Abgerufene Hasen, die nicht beschossen werden, gelten als Nuller
+- g) Hilfsmittel wie Schiessjacken, Polsterungen Hinterschaft, Schiessriemen, Schiessbrillen, Schiessmützen, Schiessbänder oder spezielle Schiesshandschuhe sind nicht gestattet
+- h) Die Waffenhandhabung und Sicherheit werden während dem Schiessen bewertet, was bei fahrlässigem Verhalten zum Prüfungsausschluss führen kann
 
-Ausschlussgründe
+<sup>3</sup> Beide Schiessprogramme können gleichentags höchstens einmal wiederholt werden.
 
-Jagdanwärter, die sich bei der Prüfung ungebührlich verhalten oder unerlaubte Hilfsmittel benützen oder auf dem Schiessplatz die Sicherheitsvorschriften verletzen, sind unverzüglich von der Jägerprüfung auszuschliessen.
-4. Kapitel:
+<sup>4</sup> Die Munition geht zu Lasten des Schützen.
 
-ORGANISATION
+###### Artikel 15 \* Jagdliche Parcoursprüfung
 
-Artikel 20
+<sup>1</sup> Als Hilfsmittel beim Distanzenschätzen ist gestattet: Zielfernrohr und Jagdwaffen mit Zielfernrohr ohne Distanzmesser.
 
-Prüfungskommission
+<sup>2</sup> Auf der jagdlichen Parcoursprüfung werden folgende Themen geprüft:
 
-1 Für den Vollzug dieses Reglements bestellt der Regierungsrat auf die
+- a) richtiges jagdliches Verhalten, Jagdbetrieb
+- b) Beurteilung von Trophäen, Fährten, Spuren, Losungen und Baumarten, Erkennungsmerkmale Wildtiere, Altersbestimmung Wildtiere und Vögel
+- c) Schätzen von mindestens zwei Distanzen bis 250 m (Toleranz 30 Prozent Abweichung)
 
-verfassungsmässige Amtszeit eine Prüfungskommission von sieben Mitgliedern und einem Ersatzmitglied.29
-2 Der Vorsitzende wird vom Regierungsrat bezeichnet. Der Kommission
+<sup>3</sup> Die Prüfung des jagdlichen Parcours gilt als bestanden, wenn von den zwölf Problemstellungen neun richtig gelöst werden.
 
-sollen angehören: der Jagdverwalter, vier Jäger und zwei Wildhüter.
+###### Artikel 16 Schriftliche Prüfung
 
-3 Der Ausstand der Mitglieder bei der Prüfung richtet sich nach dem kanto-
+<sup>1</sup> Für jedes in Artikel 13 aufgeführte Sachgebiet werden je zwölf schriftliche Fragen gestellt. Jede richtige Antwort wird mit einem Punkt bewertet.
 
-nalen Ausstandsgesetz30.
-Artikel 21
+<sup>2</sup> Die schriftliche Prüfung gilt als bestanden, wenn mindestens 48 Punkte total und in jedem der fünf Sachgebiete mindestens 7 Punkte erreicht werden. \*
 
-Aufgaben der Jägerprüfungskommission
+<sup>3</sup> Jagdanwärterinnen und Jagdanwärter können um mündliche Prüfungsdurchführung ersuchen. Das Gesuch ist schriftlich und begründet der Jägerprüfungskommission einzureichen. \*
 
-Die Prüfungskommission hat insbesondere folgende Aufgaben:
-a) den Jagdlehrgang zu organisieren und das Jahresprogramm festzulegen;
-b) den Prüfungsexperten die Prüfungsfächer zuzuteilen;
-c) die Prüfungstage, die Prüfungsorte und -lokalitäten zu bestimmen;
-d) die Kandidaten zur Prüfung aufzubieten;
-e) den Prüfungsplan festzulegen;
-f) den Prüfungsstoff für die schriftliche Prüfung und die jagdliche Parcoursprüfung festzulegen;31;
-g) das Anschauungsmaterial zu beschaffen;
-h) die Prüfung abzunehmen;
-Aufgehoben durch RRB vom 20. März 2007, in Kraft gesetzt auf den 1. Mai 2007 (AB
-vom 30. März 2007).
-29
-Fassung gemäss RRB vom 4. Juni 2019, in Kraft gesetzt auf den 15. Juni 2019 (AB vom
-14. Juni 2019).
-30
-RB 2.2321
-31
-Fassung gemäss RRB vom 4. Juni 2019, in Kraft gesetzt auf den 15. Juni 2019 (AB vom
-14. Juni 2019).
-28
+###### Artikel 17 Bestätigung des Prüfungsergebnisses
 
-8
+<sup>1</sup> Das Standblatt des Prüfungsschiessens und die Fragebogen des jagdlichen Parcours und der schriftlichen Prüfung sind vom betreffenden Experten und vom Jagdanwärter zu unterzeichnen. Damit bestätigen Experte und Jagdanwärter die korrekte Abnahme und das Ergebnis der Jägerprüfung.
 
-40.3152
-i) die Prüfungsergebnisse zu bewerten.
-Artikel 2232
+###### Artikel 18 Wiederholung der Prüfung
 
-Entschädigung
+<sup>1</sup> Jeder Teil der Jägerprüfung kann frühestens im folgenden Jahr wiederholt werden.
 
-Die Mitglieder der Prüfungskommission werden nach der Nebenamtsverordung33 entschädigt.
-5. Kapitel:
+<sup>2</sup> Jeder erfüllte Teil der Jägerprüfung gilt während vier Jahren und muss nicht mehr wiederholt werden. \*
 
-JAGDFÄHIGKEITSAUSWEIS
+###### Artikel 19 \* Ausschluss
 
-Artikel 23
+<sup>1</sup> Im Falle von unredlichem oder ungebührlichem Verhalten während des Jagdlehrgangs oder den Prüfungen kann die Jägerprüfungskommission die fehlbare Person vom Jagdlehrgang oder einer Prüfung ausschliessen.
 
-Prüfungsentscheid und Beschwerde
+<sup>2</sup> Zu den Ausschlussgründen gehören insbesondere:
 
-1 Der Prüfungsentscheid mit Rechtsmittelbelehrung wird dem Jagdanwärter
+- a) Verstösse gegen die Jagd-, Tierschutz- und Waffengesetzgebung
+- b) Gefährdung von Drittpersonen
+- c) Das Betrügen oder die Verwendung unerlaubter Hilfsmittel während einer Prüfung
+- d) Das Konsumieren oder unter Einfluss stehen von Alkohol oder Drogen während des Jagdlehrgangs oder einer Prüfung
 
-von der Jagdverwaltung schriftlich bekanntgegeben.
+<sup>3</sup> Die Prüfung gilt nach einem Ausschluss als nicht bestanden.
 
-2 Gegen den Prüfungsentscheid kann innert zehn Tagen seit der Eröffnung
+<sup>4</sup> Es besteht kein Anspruch auf Rückerstattung bereits einbezahlter Kurs- und Prüfungsgebühren.
 
-beim Regierungsrat schriftlich Beschwerde erhoben werden.
-Artikel 24
+<sup>5</sup> Im Falle einer erneuten Anmeldung für den Jagdlehrgang müssen sämtliche Kursteile, Hegestunden und Teilprüfungen wiederholt werden. Die Kurs- und Prüfungsgebühren sind erneut zu entrichten.
 
-Jagdfähigkeitsausweis
+# 4 Organisation
 
-Wer die Jägerprüfung bestanden hat, erhält bei der Standeskanzlei Uri
-gegen eine Ausfertigungsgebühr den Jagdfähigkeitsausweis. Der Jagdfähigkeitsausweis ist mit einer Passfoto zu versehen.
-Artikel 2534
+###### Artikel 20 \* Prüfungskommission
 
-Anerkennung ausserkantonaler Fähigkeitsausweise
+<sup>1</sup> Für den Vollzug dieses Reglements bestellt der Regierungsrat auf die verfassungsmässige Amtszeit eine Prüfungskommission von acht Mitgliedern.
 
-Die Jagdfähigkeitsausweise werden anerkannt, sofern diese Gegenrecht
-gewähren.
-6. Kapitel:
+<sup>2</sup> Der Kommission sollen angehören: Die Jagdverwalterin oder der Jagdverwalter, zwei Wildhutorgane, fünf Mitglieder aus der Jägerschaft oder Fachpersonen. Der Regierungsrat bestimmt den Vorsitz.
 
-SCHLUSSBESTIMMUNGEN
+<sup>3</sup> Der Ausstand der Mitglieder für die Prüfung richtet sich nach dem Ausstandsgesetz (RB 2.2321).
 
-Artikel 26
+###### Artikel 21 Aufgaben der Jägerprüfungskommission
 
-Aufhebung bisherigen Rechts
+<sup>1</sup> Die Prüfungskommission hat insbesondere folgende Aufgaben:
 
-Das Reglement vom 9. Juli 1979 über den Jagdlehrgang und die Jägerprüfung35 wird aufgehoben.
-Artikel 27
+- a) den Jagdlehrgang zu organisieren und das Jahresprogramm festzulegen
+- b) den Prüfungsexperten die Prüfungsfächer zuzuteilen
+- c) die Prüfungstage, die Prüfungsorte und ‑lokalitäten zu bestimmen
+- d) \* die Kandidatinnen oder Kandidaten zur Prüfung aufzubieten
+- e) den Prüfungsplan festzulegen
+- f) \* den Prüfungsstoff für die Eintrittsprüfung, das Prüfungsschiessen, die schriftliche Prüfung und die jagdliche Parcoursprüfung festzulegen
+- g) das Anschauungsmaterial zu beschaffen
+- h) die Prüfung abzunehmen
+- i) die Prüfungsergebnisse zu bewerten
 
-Inkrafttreten
+###### Artikel 22 \* Entschädigung
 
-Dieses Reglement tritt am 1. Januar 1996 in Kraft.
-Fassung gemäss LRB vom 15. Dezember 1999, in Kraft gesetzt auf den 1. Januar 2001
-(AB vom 24. Dezember 1999).
-33
-RB 2.2251
-34
-Fassung gemäss RRB vom 22. Oktober 2002, in Kraft gesetzt auf den 1. Januar 2003
-(AB vom 1. November 2002).
-35
-RB 40.3152
-32
+<sup>1</sup> Die Mitglieder der Prüfungskommission werden nach der Nebenamtsverordung (RB 2.2251) entschädigt.
 
-9
+# 5 Jagdfähigkeitsausweis
 
-40.3152
-Im Namen des Regierungsrates
-Der Landammann: Alberik Ziegler
-Der Kanzleidirektor: Dr. Peter Huber
+###### Artikel 23 \* Prüfungsentscheid
 
-10
+<sup>1</sup> Der Prüfungsentscheid mit Rechtsmittelbelehrung wird der Jagdanwärterin oder dem Jagdanwärter aufgrund der Bewertung der Jägerprüfungskommission von der Jagdverwaltung (Abteilung Jagd) schriftlich bekanntgegeben.
+
+###### Artikel 24 Jagdfähigkeitsausweis
+
+<sup>1</sup> Wer die Jägerprüfung bestanden hat, erhält bei der Standeskanzlei Uri gegen eine Ausfertigungsgebühr den Jagdfähigkeitsausweis. Der Jagdfähigkeitsausweis ist mit einer Passfoto zu versehen.
+
+###### Artikel 25 \* Anerkennung ausserkantonaler Fähigkeitsausweise
+
+<sup>1</sup> Die Jagdfähigkeitsausweise werden anerkannt, sofern diese Gegenrecht gewähren.
+
+# 6 Schlussbestimmungen
+
+###### Artikel 26 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Reglement vom 9. Juli 1979 über den Jagdlehrgang und die Jägerprüfung wird aufgehoben.
+
+###### Artikel 26a \* Übergangsbestimmung
+
+<sup>1</sup> Für Jagdanwärterinnen und Jagdanwärter, die im Jahr 2024 den Jagdlehrgang begonnen haben, gilt mit Ausnahme von Artikel 18 Absatz 2 das alte Recht.
+
+###### Artikel 27 Inkrafttreten
+
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 1996 in Kraft.
+
+AB 07.07.1995
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 26.06.1995 | 01.01.1996 | Erlass | Erstfassung | AB 07.07.1995 |
+| 15.12.1999 | 01.01.2001 | Artikel 22 | totalrevidiert | AB 24.12.1999 |
+| 22.10.2002 | 01.01.2003 | Artikel 25 | totalrevidiert | AB 01.11.2002 |
+| 20.03.2007 | 01.05.2007 | Artikel 3 | totalrevidiert | AB 30.03.2007 |
+| 20.03.2007 | 01.05.2007 | Artikel 7 | totalrevidiert | AB 30.03.2007 |
+| 20.03.2007 | 01.05.2007 | Artikel 8 Abs. 1 | geändert | AB 30.03.2007 |
+| 20.03.2007 | 01.05.2007 | Artikel 13 Abs. 1, e) | geändert | AB 30.03.2007 |
+| 04.06.2019 | 15.06.2019 | Artikel 1 Abs. 1 | geändert | AB 14.06.2019 |
+| 04.06.2019 | 15.06.2019 | Artikel 13 Abs. 1, c) | geändert | AB 14.06.2019 |
+| 04.06.2019 | 15.06.2019 | Artikel 13 Abs. 1, d) | geändert | AB 14.06.2019 |
+| 04.06.2019 | 15.06.2019 | Artikel 15 | totalrevidiert | AB 14.06.2019 |
+| 04.06.2019 | 15.06.2019 | Artikel 16 Abs. 2 | geändert | AB 14.06.2019 |
+| 29.10.2024 | 01.01.2025 | Artikel 2 | totalrevidiert | AB 08.11.2024 |
+| 29.10.2024 | 01.01.2025 | Artikel 3 Abs. 1 | geändert | AB 08.11.2024 |
+| 29.10.2024 | 01.01.2025 | Artikel 5 Abs. 2 | geändert | AB 08.11.2024 |
+| 29.10.2024 | 01.01.2025 | Artikel 6 | totalrevidiert | AB 08.11.2024 |
+| 29.10.2024 | 01.01.2025 | Artikel 8 Abs. 2 | geändert | AB 08.11.2024 |
+| 29.10.2024 | 01.01.2025 | Artikel 9 | totalrevidiert | AB 08.11.2024 |
+| 29.10.2024 | 01.01.2025 | Artikel 10 | totalrevidiert | AB 08.11.2024 |
+| 29.10.2024 | 01.01.2025 | Artikel 11 | totalrevidiert | AB 08.11.2024 |
+| 29.10.2024 | 01.01.2025 | Artikel 12 | totalrevidiert | AB 08.11.2024 |
+| 29.10.2024 | 01.01.2025 | Artikel 13a | eingefügt | AB 08.11.2024 |
+| 29.10.2024 | 01.01.2025 | Artikel 14 | totalrevidiert | AB 08.11.2024 |
+| 29.10.2024 | 01.01.2025 | Artikel 16 Abs. 3 | eingefügt | AB 08.11.2024 |
+| 29.10.2024 | 01.01.2025 | Artikel 18 Abs. 2 | geändert | AB 08.11.2024 |
+| 29.10.2024 | 01.01.2025 | Artikel 19 | totalrevidiert | AB 08.11.2024 |
+| 29.10.2024 | 01.01.2025 | Artikel 20 | totalrevidiert | AB 08.11.2024 |
+| 29.10.2024 | 01.01.2025 | Artikel 21 Abs. 1, d) | geändert | AB 08.11.2024 |
+| 29.10.2024 | 01.01.2025 | Artikel 21 Abs. 1, f) | geändert | AB 08.11.2024 |
+| 29.10.2024 | 01.01.2025 | Artikel 23 | totalrevidiert | AB 08.11.2024 |
+| 29.10.2024 | 01.01.2025 | Artikel 26a | eingefügt | AB 08.11.2024 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.06.1995 | 01.01.1996 | Erstfassung | AB 07.07.1995 |
+| Artikel 1 Abs. 1 | 04.06.2019 | 15.06.2019 | geändert | AB 14.06.2019 |
+| Artikel 2 | 29.10.2024 | 01.01.2025 | totalrevidiert | AB 08.11.2024 |
+| Artikel 3 | 20.03.2007 | 01.05.2007 | totalrevidiert | AB 30.03.2007 |
+| Artikel 3 Abs. 1 | 29.10.2024 | 01.01.2025 | geändert | AB 08.11.2024 |
+| Artikel 5 Abs. 2 | 29.10.2024 | 01.01.2025 | geändert | AB 08.11.2024 |
+| Artikel 6 | 29.10.2024 | 01.01.2025 | totalrevidiert | AB 08.11.2024 |
+| Artikel 7 | 20.03.2007 | 01.05.2007 | totalrevidiert | AB 30.03.2007 |
+| Artikel 8 Abs. 1 | 20.03.2007 | 01.05.2007 | geändert | AB 30.03.2007 |
+| Artikel 8 Abs. 2 | 29.10.2024 | 01.01.2025 | geändert | AB 08.11.2024 |
+| Artikel 9 | 29.10.2024 | 01.01.2025 | totalrevidiert | AB 08.11.2024 |
+| Artikel 10 | 29.10.2024 | 01.01.2025 | totalrevidiert | AB 08.11.2024 |
+| Artikel 11 | 29.10.2024 | 01.01.2025 | totalrevidiert | AB 08.11.2024 |
+| Artikel 12 | 29.10.2024 | 01.01.2025 | totalrevidiert | AB 08.11.2024 |
+| Artikel 13 Abs. 1, c) | 04.06.2019 | 15.06.2019 | geändert | AB 14.06.2019 |
+| Artikel 13 Abs. 1, d) | 04.06.2019 | 15.06.2019 | geändert | AB 14.06.2019 |
+| Artikel 13 Abs. 1, e) | 20.03.2007 | 01.05.2007 | geändert | AB 30.03.2007 |
+| Artikel 13a | 29.10.2024 | 01.01.2025 | eingefügt | AB 08.11.2024 |
+| Artikel 14 | 29.10.2024 | 01.01.2025 | totalrevidiert | AB 08.11.2024 |
+| Artikel 15 | 04.06.2019 | 15.06.2019 | totalrevidiert | AB 14.06.2019 |
+| Artikel 16 Abs. 2 | 04.06.2019 | 15.06.2019 | geändert | AB 14.06.2019 |
+| Artikel 16 Abs. 3 | 29.10.2024 | 01.01.2025 | eingefügt | AB 08.11.2024 |
+| Artikel 18 Abs. 2 | 29.10.2024 | 01.01.2025 | geändert | AB 08.11.2024 |
+| Artikel 19 | 29.10.2024 | 01.01.2025 | totalrevidiert | AB 08.11.2024 |
+| Artikel 20 | 29.10.2024 | 01.01.2025 | totalrevidiert | AB 08.11.2024 |
+| Artikel 21 Abs. 1, d) | 29.10.2024 | 01.01.2025 | geändert | AB 08.11.2024 |
+| Artikel 21 Abs. 1, f) | 29.10.2024 | 01.01.2025 | geändert | AB 08.11.2024 |
+| Artikel 22 | 15.12.1999 | 01.01.2001 | totalrevidiert | AB 24.12.1999 |
+| Artikel 23 | 29.10.2024 | 01.01.2025 | totalrevidiert | AB 08.11.2024 |
+| Artikel 25 | 22.10.2002 | 01.01.2003 | totalrevidiert | AB 01.11.2002 |
+| Artikel 26a | 29.10.2024 | 01.01.2025 | eingefügt | AB 08.11.2024 |
