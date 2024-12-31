@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "832.11.2"
 title: "ARRÊTÉ fixant les montants destinés à couvrir la part du coût, non prise en charge par l'assurance-maladie (financement résiduel), des soins effectués par des infirmiers et infirmières exerçant de façon professionnellement indépendante et par des organisations de soins à domicile privées"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/247925/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/259430/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24358"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2024 (Actuelle)
-Document généré le : 28.11.2024
+Entrée en vigueur dès le 01.01.2025 (Actuelle)
+Document généré le : 09.03.2026
 
 ARRÊTÉ
 832.11.2
@@ -152,7 +152,7 @@ Entrée en vigueur
 
 en vigueur avec effet au 1er janvier 2012.
 
-Annexes 2, 3, 4, 5
+Annexes 2, 3, 4, 5, 6
 1. Annexe I
 2. Annexe II
 3. Annexe III
@@ -162,34 +162,118 @@ Annexes 2, 3, 4, 5
 2
 4
 5
+6
 
 Modifié par le arrêté du 16.08.2017 entré en vigueur le 01.08.2017
 Modifié par le arrêté du 20.01.2021 entré en vigueur le 01.01.2021
 Modifié par le arrêté du 11.12.2019 entré en vigueur le 01.01.2020
 Modifié par le arrêté du 17.04.2024 entré en vigueur le 01.01.2024
 Modifié par le arrêté du 03.07.2024 entré en vigueur le 01.01.2024
+Modifié par le arrêté du 03.12.2025 entré en vigueur le 01.01.2025
 
 3
 
 Annexe I
 
-Annexe I – Montants, par heure, couvrant dès le 1er janvier 2024 le financement résiduel pour les soins délivrés par
+Annexe I – Montants, par heure, couvrant dès le 1er janvier 2025 le financement résiduel pour les soins délivrés par
 des infirmiers et infirmières exerçant de façon professionnellement indépendante et autorisé-e-s à pratiquer dans le
 Canton de Vaud
 
+Prestations "SPITEX" par des infirmiers et infirmières exerçant pour leur propre compte (art. 7 al. 1 a OPAS)
+
+Type OPAS
+
+Evaluation et conseil (art. 7 al. 2 let. a, art 7 al.
+2bis OPAS)
+Examens et traitements (art. 7 al. 2 let. b OPAS)
+Soins de base (art. 7 al. 2 let. c OPAS)
+
+Coût total des soins
+(CHF)
+
+Part assurance
+obligatoire des
+soins (AOS) selon
+art. 7a al. 1 let. a
+(CHF)
+
+Part Etat selon art.
+25a al. 5 LAMal
+(CHF)
+
+117.08
+
+76.90
+
+40.18
+
+96.36
+76.20
+
+63.00
+52.60
+
+33.36
+23.60
+
+*Prestations SPITEX (avec déplacements entre chaque client) par des infirmiers et des infirmières qui se déplacent au
+domicile de clients.
+
+Prestations "SPITIN" par des infirmiers et infirmières exerçant pour leur propre compte (art. 7 al. 1 a OPAS)
+
+Type OPAS
+
+Evaluation et conseil (art. 7 al. 2 let. a, art 7 al.
+2bis OPAS)
+Examens et traitements (art. 7 al. 2 let. b OPAS)
+Soins de base (art. 7 al. 2 let. c OPAS)
+
+Coût total des soins
+(CHF)
+
+Part assurance
+obligatoire des
+soins (AOS) selon
+art. 7a al. 1 let. a
+(CHF)
+
+Part Etat selon art.
+25a al. 5 LAMal
+(CHF)
+
+87.74
+
+76.90
+
+10.84
+
+75.67
+61.58
+
+63.00
+52.60
+
+12.67
+8.98
+
+**Prestations SPITIN (sans déplacement entre chaque client) par des infirmiers et des infirmières qui réalisent leurs
+prestations sur un même site, notamment dans des locaux utilisés à des fins professionnelles ou dans un cabinet médical. Si
+la planification implique que toutes les prestations ne se succèdent pas sur un même site, le prestataire peut revendiquer,
+preuves à l’appui, s’agissant des clients pour lesquels un déplacement est effectué, un financement pour des prestations
+SPITEX fournies par des infirmiers et infirmières.
+
 Annexe II
 
-Annexe II – Montants, par heure, couvrant dès le 1er janvier 2024 le financement résiduel pour les soins délivrés par
+Annexe II – Montants, par heure, couvrant dès le 1er janvier 2025 le financement résiduel pour les soins délivrés par
 des organisations de soins à domicile privées autorisées à exercer dans le Canton de Vaud
 
 Prestations "SPITEX" fournies par des Organisations de soins à domicile de Type I (*)
 
 Type OPAS
 
-Evaluation et conseil (art. 7 al. 2 let. a, art 7
-al. 2bis OPAS)
-Examens et traitements (art. 7 al. 2 let. b
-OPAS)
+Evaluation et conseil (art. 7 al. 2 let. a, art 7 al.
+2bis OPAS)
+Examens et traitements (art. 7 al. 2 let. b OPAS)
 Soins de base (art. 7 al. 2 let. c OPAS)
 
 Coût total des soins
@@ -205,37 +289,26 @@ Part Etat selon art.
 25a al. 5 LAMal
 (CHF)
 
-127.38
+128.51
 
 76.90
 
-50.48
+51.61
 
-103.99
+104.91
+81.87
 
 63.00
-
-40.99
-
-81.17
-
 52.60
 
-28.57
+41.91
+29.27
 
-*Prestations SPITEX (avec déplacements entre chaque client) par des Osàd de type I qui déploient leurs activités dans une
-ou plusieurs régions et dont le personnel se déplace au domicile de clients.
+*Prestations SPITEX (avec déplacements entre chaque client) par des organisations d’aide et de soins à domicile (OSAD)
+de type I qui déploient leurs activités dans une ou plusieurs régions et dont le personnel se déplace au domicile de clients.
 
 Prestations "SPITIN" fournies par des Organisations de soins à domicile de Type I (**)
 
-Type OPAS
-
-Evaluation et conseil (art. 7 al. 2 let. a, art 7
-al. 2bis OPAS)
-Examens et traitements (art. 7 al. 2 let. b
-OPAS)
-Soins de base (art. 7 al. 2 let. c OPAS)
-
 Coût total des soins
 (CHF)
 
@@ -249,40 +322,50 @@ Part Etat selon art.
 25a al. 5 LAMal
 (CHF)
 
-96.85
+Evaluation et conseil (art. 7 al. 2 let. a, art 7 al.
+2bis OPAS)
+
+97.77
 
 76.90
 
-19.95
+20.87
 
-82.45
+Examens et traitements (art. 7 al. 2 let. b OPAS)
+
+83.21
 
 63.00
 
-19.45
+20.21
 
-65.94
+Soins de base (art. 7 al. 2 let. c OPAS)
+
+66.54
 
 52.60
 
-13.34
+13.94
 
-**Prestations SPITIN (sans déplacement entre chaque client) par des Osàd de type I qui déploient leurs activités dans une
-ou plusieurs régions et dont le personnel se déplace au domicile de clients situés dans un groupement de logements sur un
-même site1. Si la planification implique que toutes les prestations ne se succèdent pas dans un groupement de logements
-sur un même site, l’Osàd peut revendiquer, preuves à l’appui, s’agissant des clients pour lesquels un déplacement est
-effectué, un financement pour des prestations SPITEX fournies par des Osàd de type I.
+Type OPAS
+
+**Prestations SPITIN (sans déplacement entre chaque client) par des OSAD de type I qui déploient leurs activités dans une
+ou plusieurs régions et dont le personnel réalise ses prestations dans les locaux de l’OSAD ou se déplace au domicile de
+clients situés dans un groupement de logements sur un même site1. Si la planification implique que toutes les prestations ne
+se succèdent pas dans un groupement de logements sur un même site ou dans les locaux de l’OSAD, l’OSAD peut
+revendiquer, preuves à l’appui, s’agissant des clients pour lesquels un déplacement est effectué, un financement pour des
+prestations SPITEX fournies par des OSAD de type I.
 1Par groupement de logements sur un même site, l’on entend notamment un Home non médicalisé (HNM), un site de
+
 logements LADA ou de logements protégés non conventionnés.
 
 Prestations "SPITIN" fournies par des Organisations de soins à domicile de Type II (***)
 
 Type OPAS
 
-Evaluation et conseil (art. 7 al. 2 let. a, art 7
-al. 2bis OPAS)
-Examens et traitements (art. 7 al. 2 let. b
-OPAS)
+Evaluation et conseil (art. 7 al. 2 let. a, art 7 al.
+2bis OPAS)
+Examens et traitements (art. 7 al. 2 let. b OPAS)
 Soins de base (art. 7 al. 2 let. c OPAS)
 
 Coût total des soins
@@ -298,37 +381,33 @@ Part Etat selon art.
 25a al. 5 LAMal
 (CHF)
 
-86.92
+87.74
 
 76.90
 
-10.02
+10.84
 
-73.99
+74.68
+59.71
 
 63.00
-
-10.99
-
-59.18
-
 52.60
 
-6.58
+11.68
+7.11
 
-*** Prestations SPITIN (sans déplacement entre chaque client) par des Osàd de type II qui dépendent juridiquement et
+*** Prestations SPITIN (sans déplacement entre chaque client) par des OSAD de type II qui dépendent juridiquement et
 structurellement d’une institution de soins au bénéfice d’une autorisation d’exploiter en tant qu’EMS, hôpital ou EPSM et qui
 déploient également des activités dans des appartements regroupés, ou dans un foyer de jour ou de nuit, situés à proximité
-de son site stationnaire.
+de son site stationnaire, ou dans les locaux de l’OSAD.
 
 Prestations "SPITEX" fournies par des Organisations de soins à domicile extracantonales de Type I (****)
 
 Type OPAS
 
-Evaluation et conseil (art. 7 al. 2 let. a, art 7
-al. 2bis OPAS)
-Examens et traitements (art. 7 al. 2 let. b
-OPAS)
+Evaluation et conseil (art. 7 al. 2 let. a, art 7 al.
+2bis OPAS)
+Examens et traitements (art. 7 al. 2 let. b OPAS)
 Soins de base (art. 7 al. 2 let. c OPAS)
 
 Coût total des soins
@@ -344,32 +423,29 @@ Part Etat selon art.
 25a al. 5 LAMal
 (CHF)
 
-115.36
+116.38
 
 76.90
 
-38.46
+39.48
 
-94.09
+94.92
+74.04
 
 63.00
-
-31.09
-
-73.41
-
 52.60
 
-20.81
+31.92
+21.44
 
-**** Prestations SPITEX (avec déplacements entre chaque client) par des Osàd de type I extracantonales autorisées à
-exercer dans le Canton de Vaud au sens de l’art. 4 al. 1 let. c. ROSAD, d’une part, de même que les Osàd de type I
-extracantonales que le Canton de Vaud autorise à exercer conformément à la loi fédérale sur le marché intérieur (LMI) et qui
-ne remplissent pas du fait de leur siège hors du Canton de Vaud toutes les conditions d’exploitation figurant dans le ROSAD,
-notamment dans la CCTSan, d’autre part. Par contre, les Osàd de type I extracantonales autorisées à exercer dans le
+**** Prestations SPITEX (avec déplacements entre chaque client) par des OSAD de type I extracantonales autorisées à
+exercer dans le Canton de Vaud au sens de l’art. 4 al. 1 let. c. ROSAD, d’une part, de même que les OSAD de type I
+extracantonales que le Canton de Vaud autorise à exercer conformément à la loi fédérale sur le marché intérieur (LMI),
+d’autre part, qui ne remplissent pas du fait de leur siège hors du Canton de Vaud toutes les conditions d’exploitation figurant
+dans le ROSAD, notamment dans la CCTSan. Par contre, les OSAD de type I extracantonales autorisées à exercer dans le
 Canton de Vaud et qui remplissent également, malgré leur siège hors du Canton de Vaud, toutes les conditions
 d’exploitation figurant dans le ROSAD, notamment dans la CCTSan, peuvent revendiquer, preuves à l’appui, un financement
-pour des prestations SPITEX fournies par des Osàd de type I.
+pour des prestations SPITEX fournies par des OSAD de type I.
 
 Annexe III
 
