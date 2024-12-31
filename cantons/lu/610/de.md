@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "610"
 title: "Gesetz über den Finanzausgleich"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/51994/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253959/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9812"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ Nr. 610
 Gesetz
 über den Finanzausgleich
 (FAG)
-vom 5. März 2002 (Stand 1. Januar 2020)
+vom 5. März 2002 (Stand 1. Januar 2025)
 
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 25. September 2001 1,
+nach Einsicht in die Botschaft des Regierungsrates vom 25. September 20011,
 beschliesst:
 
 1 Zweck und Gegenstand
@@ -106,8 +106,8 @@ der Gemeindeanteil an der Erbschafts- und Schenkungssteuer ohne Nachkommenserbsc
 g.
 der Gemeindeanteil an der Motorfahrzeugsteuer,
 h. * die Konzessionsgebühren,
-i.
-die positiven Nettovermögenserträge.
+i. * die positiven Nettovermögenserträge,
+j. * der Gemeindeanteil am Ertrag der Mindestbesteuerung grosser Unternehmensgruppen.
 3
 Der mittlere Steuerfuss ist das mit der absoluten Steuerkraft der Gemeinden gewogene
 arithmetische Mittel der Steuerfüsse der Gemeinden, abzüglich allfälliger Steuerrabatte.
@@ -240,14 +240,15 @@ a.
 einen Ausgleich für höhere Bildungslasten,
 b.
 einen Ausgleich für höhere Lasten aus der Bevölkerungszusammensetzung,
+c.
+einen Ausgleich für höhere Lasten aus der Infrastruktur.
 
 Nr. 610
 
 5
 
-c.
-einen Ausgleich für höhere Lasten aus der Infrastruktur.
 3
+
 Der soziodemografische Lastenausgleich bemisst sich insbesondere anhand der Faktoren
 a.
 Anteil der Schülerinnen und Schüler in der obligatorischen Schulpflicht an der
@@ -345,12 +346,10 @@ beteiligten Gemeinden ausgeglichen sowie fusionsbedingte Mehrkosten mitfinanzier
 werden. Insbesondere dienen die Beiträge der Angleichung der Steuerfüsse der beteiligten Gemeinden.
 1
 
-§ 13b *
-
-Form und Auszahlung
-Der Kanton entrichtet die Beiträge an Gemeindefusionen in der Form von Pro-KopfBeiträgen. Der Regierungsrat kann für die fusionierte Gemeinde darüber hinaus im Rahmen der verfügbaren Mittel einen Zusatzbeitrag sprechen.
+§ 13b * Form und Auszahlung
 1
 
+Der Kanton entrichtet die Beiträge an Gemeindefusionen in der Form von Pro-KopfBeiträgen. Der Regierungsrat kann für die fusionierte Gemeinde darüber hinaus im Rahmen der verfügbaren Mittel einen Zusatzbeitrag sprechen.
 2
 
 Die Beiträge können einmalig oder verteilt über maximal vier Jahre ausbezahlt werden.
@@ -396,9 +395,9 @@ Bei aufeinanderfolgenden Zusammenschlüssen wird die Wohnbevölkerung, für die 
 einem früheren Zusammenschluss bereits Pro-Kopf-Beiträge ausgerichtet wurden, bei
 der Berechnung des neuen Pro-Kopf-Beitrags nicht berücksichtigt.
 
-§ 13d *
+§ 13d * Zusatzbeitrag
+1
 
-Zusatzbeitrag
 Bei der Bemessung des Zusatzbeitrags sind insbesondere folgende Kriterien angemessen zu berücksichtigen:
 a.
 Gesamtinteresse des Kantons und der übrigen Gemeinden des Kantons,
@@ -413,8 +412,6 @@ direkte Folgekosten der Fusion.
 2
 Der Zusatzbeitrag beträgt höchstens die Hälfte des massgebenden Pro-Kopf-Beitrags.
 Ein Rechtsanspruch besteht nicht.
-1
-
 3
 
 Der Regierungsrat kann den Zusatzbeitrag angemessen erhöhen, wenn dessen Begrenzung gemäss Absatz 2 eine Fusion unverhältnismässig erschwert, weil sich eine der beteiligten Gemeinden in einer finanziellen Notlage gemäss § 13 Absatz 2 dieses Gesetzes
@@ -623,7 +620,7 @@ Heimfinanzierungsgesetz vom 16. September 198616.
 
 Übergangsbestimmung der Änderung vom 28. Januar 2019
 Die Berechnung des Ressourcenpotenzials gemäss den Kontenrahmen nach § 47 des
-Gesetzes über den Finanzhaushalt der Gemeinden (FHGG) vom 20. Juni 2016 17 erfolgt
+Gesetzes über den Finanzhaushalt der Gemeinden (FHGG) vom 20. Juni 201617 erfolgt
 für die Testgemeinden gemäss § 71 FHGG ab dem Rechnungsjahr 2018, für die übrigen
 Gemeinden ab dem Rechnungsjahr 2019.
 1
@@ -634,12 +631,11 @@ Der nächste Bericht über die Wirkungen und die Zielerreichung des Finanzausgle
 gemäss § 1 Absatz 2 ist zusammen mit dem Wirkungsbericht zur Aufgaben- und Finanzreform 18 zu erstellen. Der Regierungsrat unterbreitet ihn dem Kantonsrat spätestens im
 Jahr 2024.
 
-§ 20b *
+§ 20b * Aussetzung Vorgabe zur Finanzierung des Lastenausgleichs
+1
 
-Aussetzung Vorgabe zur Finanzierung des Lastenausgleichs
 Das Verbot, die Mittel des Lastenausgleichs gegenüber dem Vorjahr real zu senken,
 wird für das Bezugsjahr 2020 ausgesetzt.
-1
 
 § 20c *
 
@@ -761,7 +757,7 @@ Das Gesetz unterliegt der Volksabstimmung.18
 
 2
 
-Der Regierungsrat bestimmt das Inkrafttreten. 19
+Der Regierungsrat bestimmt das Inkrafttreten.19
 
 18
 
@@ -788,6 +784,8 @@ Erlass
 §4
 § 4 Abs. 2, c.
 § 4 Abs. 2, h.
+§ 4 Abs. 2, i.
+§ 4 Abs. 2, j.
 § 4 Abs. 5
 § 4 Abs. 6
 § 5 Abs. 1
@@ -837,8 +835,6 @@ Titel 7
 § 21
 § 22
 § 23
-§ 23a
-§ 24
 
 Beschlussdatum
 05.03.2002
@@ -850,6 +846,8 @@ Beschlussdatum
 07.11.2011
 28.01.2019
 28.01.2019
+18.03.2024
+18.03.2024
 28.01.2019
 28.01.2019
 07.11.2011
@@ -896,8 +894,6 @@ Beschlussdatum
 28.01.2019
 18.02.2019
 18.02.2019
-07.11.2011
-07.11.2011
 07.11.2011
 07.11.2011
 07.11.2011
@@ -912,6 +908,8 @@ Inkrafttreten
 01.01.2013
 01.01.2020
 01.01.2020
+01.01.2025
+01.01.2025
 01.01.2020
 01.01.2020
 01.01.2013
@@ -958,8 +956,6 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2013
-01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -974,6 +970,8 @@ aufgehoben
 geändert
 aufgehoben
 geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1023,8 +1021,6 @@ eingefügt
 aufgehoben
 aufgehoben
 geändert
-aufgehoben
-aufgehoben
 
 Fundstelle G
 K 2002 549 | G 2002 257
@@ -1036,6 +1032,8 @@ G 2012 13
 G 2012 13
 G 2019-012
 G 2019-012
+G 2024-074
+G 2024-074
 G 2019-012
 G 2019-012
 G 2012 13
@@ -1082,14 +1080,14 @@ G 2012 307
 G 2019-012
 G 2019-017
 G 2019-017
-G 2012 13
-G 2012 13
 G 2012 13
 G 2012 13
 G 2012 13
 
 Nr. 610
 Element
+§ 23a
+§ 24
 § 25
 § 26
 
@@ -1097,16 +1095,24 @@ Element
 Beschlussdatum
 07.11.2011
 07.11.2011
+07.11.2011
+07.11.2011
 
 Inkrafttreten
+01.01.2013
+01.01.2013
 01.01.2013
 01.01.2013
 
 Änderung
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
 
 Fundstelle G
+G 2012 13
+G 2012 13
 G 2012 13
 G 2012 13
 
@@ -1429,20 +1435,30 @@ Nr. 610
 Beschlussdatum
 18.02.2019
 18.02.2019
+18.03.2024
+18.03.2024
 
 17
 Inkrafttreten
 01.01.2020
 01.01.2020
+01.01.2025
+01.01.2025
 
 Element
 § 20b
 § 20c
+§ 4 Abs. 2, i.
+§ 4 Abs. 2, j.
 
 Änderung
 eingefügt
+eingefügt
+geändert
 eingefügt
 
 Fundstelle G
 G 2019-017
 G 2019-017
+G 2024-074
+G 2024-074
