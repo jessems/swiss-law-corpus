@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/733"
 title: "Ordonnance du 23 octobre 2013 sur les systèmes d'information dans le domaine de l'agriculture (OSIAgr)"
 short: "OSIAgr"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/733/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-733-20240101-fr-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/733/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-733-20250101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les systèmes d’information dans le domaine de l’agricultu
 
 (OSIAgr)
 
-du 23 octobre 2013 (État le 1<sup>er</sup> janvier 2024)
+du 23 octobre 2013 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -133,14 +133,18 @@ Le système d’information pour les données de contrôle (Acontrol) contient l
 
 ###### Art. 8 Délais de saisie des données
 
-- [tab] <sup>1</sup> Les cantons saisissent les données dans les délais suivants:
+<sup>1</sup>
+
+Les cantons saisissent les données dans les délais suivants:
+
 - a.
   données visées à l’art. 6, let. d, dans les domaines de la sécurité des aliments, de la santé des animaux et de la protection des animaux:
   - 1. en cas de manquements importants ou graves: dans un délai de cinq jours ouvrables après le contrôle,
   - 2. s’il n’y a pas de manquement, ou seulement des manquements mineurs: dans un délai d’un mois après le contrôle;
 - b. données visées à l’art. 6, let. d, dans les domaines de l’environnement, des paiements directs et autres contributions: dans un délai d’un mois après le contrôle;
 - c.[^18] données visées à l’art. 6, let. e: dans un délai d’un mois à compter du moment où les indications sont disponibles.
-- [tab] <sup>2</sup> Ils complètent toutes les données d’une année civile visées à l’art. 6, let. d et e, au plus tard le 31 janvier de l’année suivante.[^19]
+
+<sup>2</sup> Ils complètent toutes les données d’une année civile visées à l’art. 6, let. d et e, au plus tard le 31 janvier de l’année suivante.[^19]
 
 ###### Art. 9[^20] Lien avec d’autres systèmes d’information
 
@@ -190,12 +194,12 @@ Le système d’information géographique (SIG) comprend les géodonnées suivan
 
 Le système central d’information sur la gestion des éléments fertilisants et des éléments nutritifs (SI GEFEN) contient les données suivantes:
 
-- a. données sur les engrais, y compris les engrais de ferme et les engrais de recyclage, sur les matières premières d’origine agricole et non agricole acquises par les exploitations prenant en charge et remettant des engrais de ferme et des engrais de recyclage et sur les aliments pour animaux, y compris le fourrage de base, et sur leur utilisation, ainsi que les données sur les entreprises et les personnes qui remettent et prennent en charge de tels produits;
-- b. données sur les entreprises et les personnes qui remettent, transfèrent ou reprennent des engrais contenant de l’azote ou du phosphore au sens de l’art. 24*b*, al. 1, de l’ordonnance du 10 janvier 2001 sur les engrais[^26] ou des aliments concentrés pour animaux au sens de l’art. 47*a*, al. 1 et 2, de l’ordonnance du 26 octobre 2011 sur les aliments pour animaux[^27], ou qui sont chargées de l’épandage des produits;
+- a.[^26] données relatives aux engrais, y compris les engrais de ferme et les engrais de recyclage, aux intrants d’origine agricole ou non agricole dans les entreprises qui remettent ou prennent en charge des engrais de ferme ou des engrais de recyclage, aux aliments pour animaux, y compris les fourrages de base, et à l’utilisation qui en est faite, ainsi que données relatives aux entreprises et aux personnes qui remettent ces produits, les prennent en charge ou en importent;
+- b.[^27] données relatives aux entreprises et aux personnes qui remettent, transfèrent, reprennent, épandent sur mandat ou importent les engrais contenant de l’azote ou du phosphore visés à l’art. 29, al. 1 et 1<sup>bis</sup>, de l’ordonnance du 1<sup>er</sup> novembre 2023 sur les engrais[^28] ou les aliments concentrés visés à l’art. 47*a*, al. 1, 2 et 2<sup>bis</sup>, de l’ordonnance du 26 octobre 2011 sur les aliments pour animaux[^29];
 - c. données selon l’annexe 1, ch. 1.1 et 1.2, sur l’exploitant et sur l’exploitation ou, si le produit visé à la let. b est remis à une autre personne, sur l’utilisateur;
-- d. données sur les quantités de produits selon la let. b remises, transférées, reprises ou épandues sur mandat, avec indication pour chacun d’entre eux des quantités d’éléments fertilisants ou d’éléments nutritifs;
-- e. données sur les réserves, à la fin de l’année civile, de chaque produit visé à la let. b chez les personnes visées à la let. c, avec les quantités d’éléments fertilisants ou d’éléments nutritifs concernés;
-- f. données sur la convention passée entre le canton et l’exploitant concernant l’utilisation d’aliments pour animaux à teneur réduite en éléments nutritifs selon l’art. 82*c* de l’ordonnance du 23 octobre 2013 sur les paiements directs (OPD)[^28].
+- d.[^30] données relatives aux quantités de produits visés à la let. a, remises, transférées, reprises, épandues sur mandat ou importées, avec indication pour chacun d’entre eux des quantités d’éléments fertilisants ou d’éléments nutritifs;
+- e.[^31] données relatives aux réserves de chaque produit visé à la let. a chez les personnes visées à la let. c, avec indication pour chacun d’entre eux des quantités d’éléments fertilisants ou d’éléments nutritifs;
+- f. données sur la convention passée entre le canton et l’exploitant concernant l’utilisation d’aliments pour animaux à teneur réduite en éléments nutritifs selon l’art. 82*c* de l’ordonnance du 23 octobre 2013 sur les paiements directs (OPD)[^32].
 
 <sup>2</sup> Les catégories de données pertinentes sont fixées à l’annexe 3*a*.
 
@@ -208,7 +212,9 @@ Le système central d’information sur la gestion des éléments fertilisants e
 Les entreprises et les personnes visées à l’art. 14, al. 1, let. b, saisissent:
 
 - a. la remise et le transfert de produits selon l’art. 14, al. 1, let. b, à une entreprise, à un utilisateur ou à un exploitant ainsi que la reprise de tels produits par une entreprise ou un exploitant;
-- b. les données visées à l’art. 14, al. 1, let. d, relatives à chaque produit pour chaque remise, transfert ou reprise.
+- b.[^33] les données visées à l’art. 14, al. 1, let. d, relatives à chaque produit pour chaque remise, transfert, reprise ou importation.
+
+<sup>2bis</sup> Les entreprises et les personnes qui chargent une autre entreprise ou une autre personne d’épandre les éléments fertilisants ou les éléments nutritifs visés à l’art. 14, al. 1, let. b, saisissent les données de l’utilisateur mandaté.[^34]
 
 <sup>3</sup> Les entreprises et les personnes qui remettent des engrais de ferme et des engrais de recyclage saisissent chaque prise en charge de matières premières d’origine agricole; dans le cas des matières premières d’origine non agricole, il suffit d’indiquer la quantité annuelle totale.
 
@@ -230,11 +236,11 @@ Pour la saisie des données visées aux al. 2 à 4, les possibilités suivantes 
 
 <sup>9</sup> L’autorité cantonale compétente peut saisir, corriger ou compléter les données visées à l’art. 14, al. 1, let. c, d et e, relatives à une année civile jusqu’à la fin du mois de mars de l’année suivante.
 
-###### Art. 16 Couplage avec d’autres systèmes d’information
+###### Art. 16[^35] Lien avec d’autres systèmes d’information
 
-Les données visées à l’art. 14, al. 1, let. c et f, peuvent être obtenues à partir du SIPA.
+Les données visées à l’art. 14, al. 1, peuvent être échangées entre le SI GEFEN, le SIPA, les systèmes cantonaux d’information sur l’agriculture et le Registre des entreprises et des établissements visé dans l’ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements[^36]. Tout échange de données avec d’autres systèmes d’information nécessite l’accord des personnes concernées.
 
-# Section 5a[^29] Système central d’information sur l’utilisation de produits phytosanitaires
+# Section 5a[^37] Système central d’information sur l’utilisation de produits phytosanitaires
 
 ###### Art. 16a Données
 
@@ -242,11 +248,13 @@ Les données visées à l’art. 14, al. 1, let. c et f, peuvent être obtenues 
 
 Le système central d’information sur l’utilisation de produits phytosanitaires (SI PPh) contient les données suivantes:
 
-- a. données sur les entreprises et les personnes qui mettent en circulation des produits phytosanitaires ou des semences traitées avec des produits phytosanitaires selon l’art. 62, al. 1, de l’ordonnance du 12 mai 2010 sur les produits phytosanitaires (OPPh)[^30];
+- a. données sur les entreprises et les personnes qui mettent en circulation des produits phytosanitaires ou des semences traitées avec des produits phytosanitaires selon l’art. 62, al. 1, de l’ordonnance du 12 mai 2010 sur les produits phytosanitaires (OPPh)[^38];
 - b. données selon l’annexe 1, ch. 1.1 et 1.2, sur l’exploitant et sur l’exploitation ou, si le produit est utilisé par une autre personne, sur l’utilisateur;
 - c. données sur les entreprises qui utilisent des produits phytosanitaires ou qui sont chargées de les épandre;
 - d. données sur les produits phytosanitaires mis en circulation ou sur les semences traitées avec des produits phytosanitaires selon l’art. 62, al. 1, OPPh;
-- e. données sur chaque utilisation professionnelle de produits phytosanitaires conformément à l’art. 62, al. 1<sup>bis</sup>, OPPh, c’est-à-dire sur chaque cas concret de traitement (application).
+- e. données sur chaque utilisation professionnelle de produits phytosanitaires conformément à l’art. 62, al. 1<sup>bis</sup>, OPPh, c’est-à-dire sur chaque cas concret de traitement (application);
+- f.[^39] données sur les quantités de produits remises, transférées, reprises, épandues sur mandat ou importées, avec indication pour chacun d’entre eux des substances actives;
+- g.[^40] données sur les réserves de chaque produit visé à la let. d chez les personnes visées à la let. b, avec indication pour chacun d’entre eux des substances actives.
 
 <sup>2</sup> Les catégories de données pertinentes sont fixées à l’annexe 3*b*.
 
@@ -261,7 +269,7 @@ Les entreprises et les personnes visées à l’art. 16*a*, al. 1, let. a, saisi
 - a. la remise de produits phytosanitaires ou de semences traitées avec des produits phytosanitaires à une entreprise, à un exploitant ou à un autre utilisateur;
 - b. les données sur les produits phytosanitaires remis ou sur les semences traitées avec des produits phytosanitaires visées à l’art. 16*a*, al. 1, let. d.
 
-<sup>3</sup> Les entreprises et les personnes qui chargent une autre personne d’épandre des produits phytosanitaires selon l’art. 16*a*, al. 1, let. c, saisissent les données sur l’utilisateur mandaté dans le SI PPh.
+<sup>3</sup> Les entreprises et les personnes qui chargent une autre entreprise ou une autre personne d’épandre des produits phytosanitaires selon l’art. 16*a*, al. 1, let. c, saisissent les données sur l’utilisateur mandaté.[^41]
 
 <sup>4</sup> Les entreprises, les exploitants et les autres utilisateurs selon l’art. 16*a*, al. 1, let. b et c, saisissent les données sur les produits phytosanitaires selon l’art. 16*a*, al. 1, let. e, qu’ils ont utilisés à titre professionnel.
 
@@ -279,9 +287,11 @@ Pour la saisie des données visées aux al. 2 à 4, les possibilités suivantes 
 
 <sup>8</sup> La saisie des données visées aux al. 2 à 4 et la correction des données selon l’al. 7 pour une année civile doivent être achevées au plus tard le 31 janvier de l’année suivante.
 
-###### Art. 16c Couplage avec d’autres systèmes d’information
+<sup>9</sup> L’autorité cantonale compétente peut saisir, corriger ou compléter les données visées à l’art. 16*a*, al. 1, let. b, f, et g, relatives à une année civile jusqu’à la fin du mois de mars de l’année suivante.[^42]
 
-Les données visées à l’art. 16*a*, al. 1, let. b, peuvent être obtenues à partir du SIPA.
+###### Art. 16c[^43] Lien avec d’autres systèmes d’information
+
+Les données visées à l’art. 16*a*, al. 1, let. b, peuvent être échangées entre le SI GEFEN, le SIPA et le Registre des entreprises et des établissements visé dans l’ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements[^44]. Tout échange de données avec d’autres systèmes d’information nécessite l’accord des personnes concernées.
 
 # Section 6 Autres systèmes d’information
 
@@ -307,26 +317,26 @@ Le système eMAPIS comprend les données suivantes:
 
 Pour la vérification des données visées à l’art. 17, al. 2, let. a et b, les données peuvent être obtenues à partir de SIPA.
 
-###### Art. 20[^31] Portail Internet Agate
+###### Art. 20[^45] Portail Internet Agate
 
 L’OFAG exploite le portail Internet Agate. Celui-ci met à la disposition de ses utilisateurs un accès centralisé à des systèmes d’information de droit public pour la gestion des données agricoles, les affaires vétérinaires et aux fins de garantir la sécurité des aliments (systèmes participants).
 
-###### Art. 20a[^32] Système de gestion des identités du portail Internet Agate
+###### Art. 20a[^46] Système de gestion des identités du portail Internet Agate
 
-<sup>1</sup> Le système de gestion des identités (système IAM[^33]) du portail Internet Agate prend en charge l’authentification et l’autorisation brute de personnes, machines et systèmes pour le portail Internet Agate et ses systèmes participants.
+<sup>1</sup> Le système de gestion des identités (système IAM[^47]) du portail Internet Agate prend en charge l’authentification et l’autorisation brute de personnes, machines et systèmes pour le portail Internet Agate et ses systèmes participants.
 
 <sup>2</sup>
 
 Il gère les données des personnes suivantes:
 
-- a. exploitants selon l’ordonnance du 7 décembre 1998 sur la terminologie agricole[^34];
-- b. détenteurs d’animaux selon l’ordonnance du 27 juin 1995 sur les épizooties[^35];
+- a. exploitants selon l’ordonnance du 7 décembre 1998 sur la terminologie agricole[^48];
+- b. détenteurs d’animaux selon l’ordonnance du 27 juin 1995 sur les épizooties[^49];
 - c. propriétaires d’équidés selon l’ordonnance sur les épizooties;
 - d. personnes qui, outre celles qui sont visées aux let. a à c, sont soumises aux obligations d’annoncer dans le domaine de la gestion des données agricoles et de la sécurité des aliments;
 - e. collaborateurs de l’administration publique ainsi que personnes, entreprises ou organisations agissant en vertu d’un mandat de droit public;
 - f. autres personnes, notamment des conseillers, qui sont autorisées à accéder à certains domaines sur mandat des personnes visées aux let. a à c.
 
-<sup>3</sup> Le traitement des données est régi par l’ordonnance du 19 octobre 2016 sur les systèmes de gestion des données d’identification et les services d’annuaires de la Confédération[^36] et se limite aux attributs des utilisateurs figurant à l’annexe 4.
+<sup>3</sup> Le traitement des données est régi par l’ordonnance du 19 octobre 2016 sur les systèmes de gestion des données d’identification et les services d’annuaires de la Confédération[^50] et se limite aux attributs des utilisateurs figurant à l’annexe 4.
 
 <sup>4</sup>
 
@@ -334,15 +344,16 @@ L’OFAG peut, sur demande, autoriser le gestionnaire d’un système d’inform
 
 - a. être destiné aux personnes visées à l’al. 2, et
 - b. fournir un soutien substantiel aux utilisateurs dans le cadre de la gestion ou l’administration de leur exploitation ou de leur unité d’élevage.
-- [tab] <sup>5</sup> Des nouveaux utilisateurs sont enregistrés dans l’IAM pour des systèmes d’information externes si cela est nécessaire pour leur exploitation technique.
 
-###### Art. 21[^37] Acquisition des données pour le système IAM du portail Internet Agate
+<sup>5</sup> Des nouveaux utilisateurs sont enregistrés dans l’IAM pour des systèmes d’information externes si cela est nécessaire pour leur exploitation technique.
+
+###### Art. 21[^51] Acquisition des données pour le système IAM du portail Internet Agate
 
 <sup>1</sup> Le système IAM obtient les données de personnes visées à l’art. 20*a*, al. 2, let. a et b, à partir du SIPA.
 
 <sup>2</sup> L’OFAG relève les données d’autres personnes. Ces données peuvent être saisies de manière autonome par les personnes concernées ou peuvent être fournies à l’OFAG par les responsables d’un système participant.
 
-###### Art. 22[^38] Transmission de données figurant dans le système IAM du portail Internet Agate
+###### Art. 22[^52] Transmission de données figurant dans le système IAM du portail Internet Agate
 
 <sup>1</sup> L’OFAG peut transmettre des données personnelles figurant dans le système IAM du portail Internet Agate aux autorités cantonales compétentes si cela permet de soutenir l’exécution.
 
@@ -350,7 +361,7 @@ L’OFAG peut, sur demande, autoriser le gestionnaire d’un système d’inform
 
 <sup>3</sup> Il peut transmettre des données personnelles figurant dans le système IAM à un système d’information externe au sens de l’art. 20*a*, al. 4, à condition que la personne concernée ait donné son accord.
 
-###### Art. 22a[^39]
+###### Art. 22a[^53]
 
 ###### Art. 23 Système de soutien à la décision
 
@@ -391,32 +402,32 @@ En accord avec les offices fédéraux concernés, l’OFAG émet des instruction
 
 <sup>1</sup> La Confédération développe, en collaboration avec les cantons, les systèmes d’informations mentionnés à l’art. 1 et en assume la responsabilité métier.
 
-<sup>2</sup> Le fournisseur de prestations informatiques du Département fédéral de l’économie, de la formation et de la recherche, l’Office fédéral de l’informatique et de la télécommunication et l’Office fédéral de topographie soutiennent l’OFAG et l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) pour ce qui est des exigences techniques liées au développement des systèmes. Ils mettent à disposition l’infrastructure nécessaire et sont responsables de la sécurité de l’exploitation des systèmes d’information et du service de calcul des contributions (SCC) visé à l’art. 114 OPD[^40].[^41]
+<sup>2</sup> Le fournisseur de prestations informatiques du Département fédéral de l’économie, de la formation et de la recherche, l’Office fédéral de l’informatique et de la télécommunication et l’Office fédéral de topographie soutiennent l’OFAG et l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) pour ce qui est des exigences techniques liées au développement des systèmes. Ils mettent à disposition l’infrastructure nécessaire et sont responsables de la sécurité de l’exploitation des systèmes d’information et du service de calcul des contributions (SCC) visé à l’art. 114 OPD[^54].[^55]
 
 ###### Art. 27 Publication des données
 
 <sup>1</sup> L’OFAG peut rendre accessible ou transmettre des données anonymisées au public.
 
-<sup>2</sup> L’OFAG peut transmettre les données visées aux art. 2, 6, let. a à d, 10, 14 et 16*a* de la présente ordonnance à des hautes écoles en Suisse et à leurs stations de recherche à des fins d’étude et de recherche ainsi que de suivi et d’évaluation au sens de l’art. 185, al. 1<sup>bis</sup> et 1<sup>ter</sup>, LAgr. La transmission de données à des tiers est possible si ces derniers travaillent sur mandat de la Confédération ou de plusieurs cantons.[^42]
+<sup>2</sup> L’OFAG peut transmettre les données visées aux art. 2, 6, let. a à d, 10, 14 et 16*a* de la présente ordonnance à des hautes écoles en Suisse et à leurs stations de recherche à des fins d’étude et de recherche ainsi que de suivi et d’évaluation au sens de l’art. 185, al. 1<sup>bis</sup> et 1<sup>ter</sup>, LAgr. La transmission de données à des tiers est possible si ces derniers travaillent sur mandat de la Confédération ou de plusieurs cantons.[^56]
 
-<sup>3</sup> …[^43]
+<sup>3</sup> …[^57]
 
-<sup>4</sup> …[^44]
+<sup>4</sup> …[^58]
 
 <sup>5</sup> L’OFAG et l’OSAV peuvent, avec l’accord des exploitants, mettre à disposition les données sur les exploitations, les données sur les structures visées à l’annexe 1, les données des contrôles visées aux annexes 2.1, 2.2 et 2.4 et les géodonnées visées à l’annexe 3, pour des contrôles relevant du droit privé.
 
-<sup>6</sup> Les autorités qui, dans le cadre de leurs tâches légales, traitent des données provenant des systèmes d’information dans le domaine de l’agriculture visées à l’art. 1, al. 1, let. a à d, peuvent rendre accessibles ou transmettre des données qui ne sont pas sensibles si cela est prévu dans le droit fédéral ou dans un accord international.[^45]
+<sup>6</sup> Les autorités qui, dans le cadre de leurs tâches légales, traitent des données provenant des systèmes d’information dans le domaine de l’agriculture visées à l’art. 1, al. 1, let. a à d, peuvent rendre accessibles ou transmettre des données qui ne sont pas sensibles si cela est prévu dans le droit fédéral ou dans un accord international.[^59]
 
-<sup>7</sup> En ce qui concerne la diffusion des données de contrôle visées à l’art. 6, let. d, appartenant aux domaines de la sécurité des aliments, de la santé des animaux et de la protection des animaux, pour lesquels l’OSAV est compétent, les dispositions de la section 3 de l’O-SICAL[^46] s’appliquent.[^47]
+<sup>7</sup> En ce qui concerne la diffusion des données de contrôle visées à l’art. 6, let. d, appartenant aux domaines de la sécurité des aliments, de la santé des animaux et de la protection des animaux, pour lesquels l’OSAV est compétent, les dispositions de la section 3 de l’O-SICAL[^60] s’appliquent.[^61]
 
-<sup>8</sup> L’OFAG peut rendre accessible de manière appropriée l’adresse de l’exploitant, les numéros d’identification et la région à laquelle appartient l’exploitation aux services chargés de l’exécution de l’ordonnance du 25 mai 2011 sur les dénominations «montagne» et «alpage»[^48], notamment aux organes de certification visés dans l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^49].[^50]
+<sup>8</sup> L’OFAG peut rendre accessible de manière appropriée l’adresse de l’exploitant, les numéros d’identification et la région à laquelle appartient l’exploitation aux services chargés de l’exécution de l’ordonnance du 25 mai 2011 sur les dénominations «montagne» et «alpage»[^62], notamment aux organes de certification visés dans l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^63].[^64]
 
 <sup>9</sup>
 
-Il peut, sur demande, rendre accessibles en ligne aux tiers mentionnés ci-dessous les données visées aux art. 2, 6 (à l’exception des données visées à l’art. 6, let. e), 14 et 16*a*, à condition que la personne concernée ait donné son accord:[^51]
+Il peut, sur demande, rendre accessibles en ligne aux tiers mentionnés ci-dessous les données visées aux art. 2, 6 (à l’exception des données visées à l’art. 6, let. e), 14 et 16*a*, à condition que la personne concernée ait donné son accord:[^65]
 
 - a. les personnes, organisations ou entreprises qui soutiennent les exploitants ou détenteurs d’animaux pour ce qui est de la création de valeur ajoutée pour leurs produits;
-- b. les exploitants d’autres systèmes d’information non accessibles par l’intermédiaire du portail Agate qui fournissent aux exploitants et détenteurs d’animaux un accès électronique aux données qui les concernent et qui les soutiennent ainsi dans le cadre de leur exploitation ou de leur élevage.[^52]
+- b. les exploitants d’autres systèmes d’information non accessibles par l’intermédiaire du portail Agate qui fournissent aux exploitants et détenteurs d’animaux un accès électronique aux données qui les concernent et qui les soutiennent ainsi dans le cadre de leur exploitation ou de leur élevage.[^66]
 
 ###### Art. 28 Conservation et destruction des données
 
@@ -439,17 +450,17 @@ Elles peuvent être conservées au plus:
 
 ###### Art. 29 Abrogation d’un autre acte
 
-L’ordonnance du 7 décembre 1998 sur les données agricoles[^53] est abrogée.
+L’ordonnance du 7 décembre 1998 sur les données agricoles[^67] est abrogée.
 
 ###### Art. 30 Modification d’autres actes
 
-…[^54]
+…[^68]
 
 ###### Art. 31 Dispositions transitoires
 
 <sup>1</sup> Pour l’année 2014, le délai de livraison des données visées à l’art. 4, let. b, ch. 1, est fixé au 30 septembre 2014.
 
-<sup>2</sup> Les données visées aux art. 11, al. 2 et 3, doivent être acquises à partir de la date de la mise en œuvre des modèles de géodonnées dans chaque canton conformément à l’ordonnance du 21 mai 2008 sur la géoinformation (OGéo)[^55], mais au plus tard le 1<sup>er</sup> juin 2017.
+<sup>2</sup> Les données visées aux art. 11, al. 2 et 3, doivent être acquises à partir de la date de la mise en œuvre des modèles de géodonnées dans chaque canton conformément à l’ordonnance du 21 mai 2008 sur la géoinformation (OGéo)[^69], mais au plus tard le 1<sup>er</sup> juin 2017.
 
 ###### Art. 32 Entrée en vigueur
 
@@ -497,7 +508,7 @@ Annexe 1
 
 ## 2.2 Informations sur les animaux
 
-- 2.2.1 Animaux gardés par catégorie d’animaux (selon les classes d’âge ou de poids), y compris abeilles et animaux aquatiques (effectif moyen et effectifs le jour de référence conformément à l’art. 108 OPD[^56])
+- 2.2.1 Animaux gardés par catégorie d’animaux (selon les classes d’âge ou de poids), y compris abeilles et animaux aquatiques (effectif moyen et effectifs le jour de référence conformément à l’art. 108 OPD[^70])
 - 2.2.2 Type de garde/mode de production
 - 2.2.3 Nombre et catégories d’animaux estivés, durée de l’estivage
 
@@ -531,7 +542,7 @@ Annexe 2
 
 # Données de contrôle
 
-## 1 Données de base des contrôles relevant du champ d’application de l’OCCEA[^57] et des ordonnances visées à l’art. 2, al. 4, de l’ordonnance du 16 décembre 2016 sur le plan de contrôle national de la chaîne alimentaire et des objets usuels (OPCN)[^58]
+## 1 Données de base des contrôles dans le champ d’application de l’OCCEA[^71] et dans les domaines de contrôle visés à l’art. 10 de l’ordonnance du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels (OPCNP)[^72]
 
 - 1.1 Identification de l’unité d’exploitation contrôlée
 - 1.2 Contenu du contrôle (une ou plusieurs rubriques de contrôle)
@@ -541,15 +552,16 @@ Annexe 2
 - 1.6 Type de contrôle (annoncé ou non annoncé)
 - 1.7 Statut du contrôle (statut de la saisie des résultats et des mesures)
 
-## 2 Résultats des contrôles relevant du champ d’application de l’OCCEA et des ordonnances visées à l’art. 2, al. 4, OPCN
+## 2 Résultats des contrôles dans le champ d’application de l’OCCEA et dans les domaines de contrôle visés à l’art. 10 OPCNP
 
 - 2.1 Manquements constatés avec description et informations complémentaires (ampleur, récidive et degré de gravité)
 - 2.2 Éléments non contrôlés et non pertinents d’une rubrique de contrôle
 
-## 3 Informations sur les mesures administratives et les procédures pénales relevant du champ d’application de l’OCCEA et sur la production primaire végétale relevant de l’ordonnance du 23 novembre 2005 sur la production primaire[^59]
+## 3 Informations sur les mesures administratives et les procédures pénales relevant du champ d’application de l’OCCEA et sur la production primaire végétale relevant de l’ordonnance du 23 novembre 2005 sur la production primaire[^73]
 
 - 3.1 Mesures administratives générales
 - 3.2 Réductions des contributions en CHF ou en points et demandes de remboursement des contributions en CHF
+- 3.3 Procédure pénale engagée
 
 Annexe 3
 
@@ -557,9 +569,9 @@ Annexe 3
 
 # Géodonnées
 
-## 1 Géodonnées sur les limites de zones agricoles et sur les terrains en pente selon l’annexe 1 de l’OGéo[^60] et les modèles de géodonnées minimaux
+## 1 Géodonnées sur les limites de zones agricoles et sur les terrains en pente selon l’annexe 1 de l’OGéo[^74] et les modèles de géodonnées minimaux
 
-- 1.1 Limites de zones agricoles en vertu de l’ordonnance du 7 décembre 1998 sur les zones agricoles[^61] (149.1)
+- 1.1 Limites de zones agricoles en vertu de l’ordonnance du 7 décembre 1998 sur les zones agricoles[^75] (149.1)
 - 1.2 Terrains en pente (152.1)
 - 1.3 Surfaces viticoles en pente (152.2)
 
@@ -615,14 +627,15 @@ Annexe 3a
 - 4.3 Matières premières d’origine agricole
 - 4.4 Matières premières d’origine non agricole
 
-## 5 Données sur la remise, le transfert, la reprise, la prise en charge et l’utilisation de produits contenant des éléments fertilisants ou des éléments nutritifs, ainsi que leurs réserves
+## 5 Données sur la remise, le transfert, la reprise, la prise en charge, l’utilisation et l’importation de produits contenant des éléments fertilisants ou des éléments nutritifs ainsi que leurs réserves
 
 - 5.1 Remettant et utilisateur
 - 5.2 Désignation du produit
-- 5.3 Date de la remise, du transfert, de la reprise, de la prise en charge, del’application
-- 5.4 Données sur les quantités remises, transférées, reprises ou prises en charge
+- 5.3 Date de la remise, du transfert, de la reprise, de la prise en charge, de l’épandage et de l’importation
+- 5.4 Quantités remises, transférées, reprises, prises en charge ou importées
 - 5.5 Données sur les quantités d’éléments fertilisants ou d’éléments nutritifs
-- 5.6 Réserves à la fin de l’année civile
+- 5.6 Réserves de produits contenant des éléments fertilisants ou des éléments nutritifs
+- 5.7 Entreprises et personnes qui importent des produits contenant des éléments fertilisants ou des éléments nutritifs
 
 Annexe 3b
 
@@ -674,6 +687,7 @@ Annexe 3b
 - 4.3 Date de la mise en circulation
 - 4.4 Quantité mise en circulation
 - 4.5 Utilisateur (entreprise ou personne)
+- 4.6 Réserves de produits phytosanitaires et de semences traitées
 
 ## 5 Données sur l’utilisation de produits phytosanitaires
 
@@ -723,7 +737,7 @@ Annexe 4
 [^7]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
 [^8]: Abrogée par l’annexe 2 ch. II 10 de l’O du 15 sept. 2017 sur l’alcool, avec effet au 1er janv. 2018 (RO 2017 5161).
 [^9]: Introduite par le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2024 (RO 2022 265).
-[^10]: Introduit par l’art. 20 ch. 4 de l’O du 31 oct. 2018 concernant le système d'information sur les antibiotiques en médecine vétérinaire (RO 2018 4353). Nouvelle teneur selon l’annexe 4 ch. II 11 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
+[^10]: Introduit par l’art. 20 ch. 4 de l’O du 31 oct. 2018 concernant le système d’information sur les antibiotiques en médecine vétérinaire (RO 2018 4353). Nouvelle teneur selon l’annexe 4 ch. II 11 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
 [^11]: RS 812.214.4
 [^12]: RS 916.408
 [^13]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6157).
@@ -739,39 +753,53 @@ Annexe 4
 [^23]: RS 916.408
 [^24]: Introduit par l’annexe 4 ch. II 11 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2024 (RO 2022 265).
-[^26]: RS 916.171
-[^27]: RS 916.307
-[^28]: RS 910.13
-[^29]: Introduite par le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2024 (RO 2022 265).
-[^30]: RS 916.161
-[^31]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4279).
-[^32]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4279).
-[^33]: IAM = Identity and Access Management
-[^34]: RS 910.91
-[^35]: RS 916.401
-[^36]: RS 172.010.59
-[^37]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4279).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4279).
-[^39]: Introduit par le ch. I de l’O du 18 oct. 2017 (RO 2017 6157). Abrogé par le ch. I de l’O du 31 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 4279).
-[^40]: RS 910.13
-[^41]: Nouvelle teneur selon le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2024 (RO 2022 265).
-[^42]: Nouvelle teneur selon le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2024 (RO 2022 265).
-[^43]: Abrogé par le ch. I de l’O du 11 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5759).
-[^44]: Abrogé par le ch. I de l’O du 31 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 4279).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4581).
-[^46]: RS 916.408
-[^47]: Nouvelle teneur selon l’annexe 4 ch. II 11 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
-[^48]: RS 910.19
-[^49]: RS 946.512
-[^50]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6157).
-[^51]: Nouvelle teneur selon le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2024 (RO 2022 265).
-[^52]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6157).
-[^53]: [RO 1999 540, 2000 1492, 2001 3554, 2003 3687 annexe ch. II 5 4963, 2006 897, 2007 141 art. 12 6443, 2008 3857, 2010 2551 5885, 2011 5297 annexe 2 ch. 9 5453 annexe 2 ch. II 5, 2012 6859 annexe ch. 3]
-[^54]: Les mod. peuvent être consultées au RO 2013 4009.
-[^55]: RS 510.620
-[^56]: RS 910.13
-[^57]: RS 910.15
-[^58]: RS 817.032
-[^59]: RS 916.020
-[^60]: RS 510.620
-[^61]: RS 912.1
+[^26]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 655).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 655).
+[^28]: RS 916.171
+[^29]: RS 916.307
+[^30]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 655).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 655).
+[^32]: RS 910.13
+[^33]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 655).
+[^34]: Introduit par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 655).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 655).
+[^36]: RS 431.903
+[^37]: Introduite par le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2024 (RO 2022 265).
+[^38]: RS 916.161
+[^39]: Introduite par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 655).
+[^40]: Introduite par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 655).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 655).
+[^42]: Introduit par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 655).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 655).
+[^44]: RS 431.903
+[^45]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4279).
+[^46]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4279).
+[^47]: IAM = Identity and Access Management
+[^48]: RS 910.91
+[^49]: RS 916.401
+[^50]: RS 172.010.59
+[^51]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4279).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4279).
+[^53]: Introduit par le ch. I de l’O du 18 oct. 2017 (RO 2017 6157). Abrogé par le ch. I de l’O du 31 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 4279).
+[^54]: RS 910.13
+[^55]: Nouvelle teneur selon le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2024 (RO 2022 265).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2024 (RO 2022 265).
+[^57]: Abrogé par le ch. I de l’O du 11 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5759).
+[^58]: Abrogé par le ch. I de l’O du 31 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 4279).
+[^59]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4581).
+[^60]: RS 916.408
+[^61]: Nouvelle teneur selon l’annexe 4 ch. II 11 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
+[^62]: RS 910.19
+[^63]: RS 946.512
+[^64]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6157).
+[^65]: Nouvelle teneur selon le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2024 (RO 2022 265).
+[^66]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6157).
+[^67]: [RO 1999 540, 2000 1492, 2001 3554, 2003 3687 annexe ch. II 5 4963, 2006 897, 2007 141 art. 12 6443, 2008 3857, 2010 2551 5885, 2011 5297 annexe 2 ch. 9 5453 annexe 2 ch. II 5, 2012 6859 annexe ch. 3]
+[^68]: Les mod. peuvent être consultées au RO 2013 4009.
+[^69]: RS 510.620
+[^70]: RS 910.13
+[^71]: RS 910.15
+[^72]: RS 817.032
+[^73]: RS 916.020
+[^74]: RS 510.620
+[^75]: RS 912.1
