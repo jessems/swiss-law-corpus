@@ -3,17 +3,17 @@ jurisdiction: "SZ"
 number: "154.100"
 title: "Gesetz über den Finanzausgleich"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206681/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263553/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16875"
 format: "pdf-layout"
 ---
 
 # Gesetz über den Finanzausgleich[^1]
 
-(Vom 7. Februar 2001)[^2]
+(Vom 25. Oktober 2023)
 
-Der Kantonsrat des Kantons Schwyz
+Der Kantonsrat des Kantons Schwyz,
 
 nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
@@ -21,242 +21,273 @@ beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1 1. Gegenstand
+###### § 1 Gegenstand
 
 Dieses Gesetz regelt den Finanzausgleich zwischen Kanton, Bezirken und Gemeinden.
 
-###### § 2 2. Ziele
+###### § 2 Ziele
 
-Der Finanzausgleich fördert:
+Der Finanzausgleich:
 
-- a) die bedarfsgerechte Versorgung der Bevölkerung mit öffentlichen Gütern und Dienstleistungen;
-- b) die wirksame und wirtschaftliche Aufgabenerfüllung;
-- c) die Autonomie, Eigenverantwortung und Zusammenarbeit von Bezirken und Gemeinden;
-- d) den vorrangigen Abbau übermässiger Unterschiede der Steuerbelastung von Bezirken und Gemeinden.
+- a) stärkt die Autonomie, Eigenverantwortung und Zusammenarbeit von Bezirken und Gemeinden;
+- b) unterstützt die bedarfsgerechte Versorgung der Bevölkerung mit öffentlichen Gütern und Dienstleistungen;
+- c) fördert die wirksame und wirtschaftliche Aufgabenerfüllung;
+- d) mindert übermässige Unterschiede in der Steuerbelastung von Bezirken und Gemeinden;
+- e) stellt die angemessene Abgeltung übermässiger Lasten der Gemeinden aufgrund ihrer geografisch-topografischen und soziodemografischen Faktoren sicher;
+- f) wird transparent publiziert.
 
-###### § 3 3. Instrumente
+###### § 3 Instrumente
 
-<sup>1</sup> Die Ziele werden mit dem indirekten, horizontalen und direkten Finanzausgleich verfolgt.
+<sup>1</sup> Der Finanzausgleich umfasst:
+
+- a) den Ressourcenausgleich;
+- b) den Lastenausgleich, bestehend aus dem geografisch-topografischen und dem soziodemografischen Lastenausgleich;
 
 <sup>2</sup> Die Instrumente werden aufeinander abgestimmt und gezielt eingesetzt.
 
-# II. Indirekter Finanzausgleich
+# II. Ressourcenausgleich
 
-###### § 4 1. Begriff
+###### § 4 Horizontaler und vertikaler Finanzausgleich
 
-Der Kanton richtet den Bezirken und Gemeinden zweckgebundene Beiträge nach Massgabe der Spezialgesetzgebung aus.
+<sup>1</sup> Der Ressourcenausgleich mildert die Unterschiede in der steuerlichen Leistungsfähigkeit unter den Bezirken und Gemeinden proportional.
 
-###### § 5 2. Zweck
+<sup>2</sup> Ein Bezirk oder eine Gemeinde ist im Rahmen des horizontalen Finanzausgleichs:
 
-Die Kantonsbeiträge dienen der Lenkung und dem Vollzug der Spezialgesetzgebung in Bezirken und Gemeinden und tragen zu einer bedarfsgerechten Versorgung der Bevölkerung mit öffentlichen Gütern und Dienstleistungen bei.
+- a) ausgleichspflichtig, wenn das Ressourcenpotenzial pro Einwohner über dem kantonalen Durchschnitt (100 Ressourcenindexpunkte) liegt;
+- b) ausgleichsberechtigt, wenn das Ressourcenpotenzial pro Einwohner unter dem kantonalen Durchschnitt (100 Ressourcenindexpunkte) liegt.
 
-###### § 6 3. Form und Höhe
+<sup>3</sup> Der Kanton leistet im Rahmen des vertikalen Finanzausgleichs zusätzliche Beiträge an die Bezirke und Gemeinden, deren massgebende Steuerkraft unter der Ausgleichsobergrenze von 75 bis 85 Prozent liegt.
 
-<sup>1</sup> Form und Höhe der Kantonsbeiträge schaffen Anreize für eine wirksame, wirtschaftliche und regionale Aufgabenerfüllung.
+###### § 5 Ressourcenpotenzial und Ressourcenindex
 
-<sup>2</sup> Die Kantonsbeiträge werden nicht nach der Steuerkraft oder dem Steuerfuss der Bezirke und Gemeinden abgestuft.
+<sup>1</sup> Zur Feststellung der Unterschiede in der finanziellen Leistungsfähikeit der Bezirke und Gemeinden wird ein Ressourcenpotenzial in den Bemessungsjahren nach § 14 Abs. 2 berechnet.
 
-# III. Horizontaler Finanzausgleich
+<sup>2</sup> Grundlage der Berechnung des Ressourcenpotenzials ist die massgebende Steuerkraft. Diese entspricht der relativen Steuerkraft, multipliziert mit dem massgebenden Steuerfuss.
 
-###### § 7 1. Begriffe – a) Elemente
+<sup>3</sup> Die relative Steuerkraft stellt den Ertrag der einfachen Steuer aus den Steuererträgen eines Bezirks oder einer Gemeinde pro Einwohner dar. Der massgebende Steuerfuss entspricht dem Verhältnis zwischen den gesamten Steuereinnahmen und der Steuerkraft aller Bezirke oder Gemeinden.
 
-Unter den Bezirken und Gemeinden wird voneinander getrennt ein Steuerkraftausgleich vorgenommen sowie ein Teil des Ertrages der Grundstückgewinnsteuer verteilt.
+<sup>4</sup> Der Ressourcenindex bildet das Ressourcenpotenzial jedes Bezirks oder jeder Gemeinde im Verhältnis zum kantonalen Durchschnitt ab.
 
-###### § 8 b) Steuerkraft
+###### § 6 Umfang
 
-<sup>1</sup> Die absolute Steuerkraft der Bezirke und Gemeinden entspricht dem Steuerertrag der einfachen Steuer der natürlichen und juristischen Personen, einschliesslich der Kapitalabfindungen, der besonderen Kapitalleistungen, der Lotteriegewinne und der Quellensteuern, abzüglich der Steuerminderungen.
+<sup>1</sup> Der Ressourcenausgleich reduziert die Differenz zwischen dem Ressourcenpotenzial pro Einwohner eines Bezirks oder einer Gemeinde und dem kantonalen Durchschnitt.
 
-<sup>2</sup> Die relative Steuerkraft wird ermittelt, indem die absolute Steuerkraft durch die Zahl der Einwohner der Bezirke und Gemeinden geteilt wird.
+<sup>2</sup> Die ausgleichspflichtigen Bezirke und Gemeinden leisten Beiträge an den Abbau der Disparitäten im Umfang von 35 Prozent der massgebenden Steuerkraft, die über 100 Indexpunkten liegt.
 
-###### § 9 2. Zweck
+<sup>3</sup> Der Kanton leistet an die ausgleichsberechtigten Bezirke und Gemeinden nach Massgabe von § 4 Abs. 3 einen zusätzlichen Beitrag von 70 bis 80 Prozent der Differenz zur Ausgleichsobergrenze.
 
-Mit dem horizontalen Finanzausgleich wird die unterschiedliche relative Steuerkraft der Bezirke und Gemeinden einander angenähert.
+###### § 7 Finanzierung und Dotation
 
-###### § 10 3. Steuerkraftausgleich – a) Bezirke
+<sup>1</sup> Der Kanton und die ausgleichspflichtigen Bezirke und Gemeinden finanzieren den Ressourcenausgleich.
 
-<sup>1</sup> Übersteigt die relative Steuerkraft einzelner Bezirke den gewichteten Mittelwert aller Bezirke um einen bestimmten Prozentsatz, werden 20 Prozent des Steuerkraftüberhangs abgeschöpft und auf Bezirke mit einer tiefen relativen Steuerkraft umverteilt, indem deren relative Steuerkraft auf einen einheitlichen Prozentsatz des Durchschnittswerts angehoben wird.
+<sup>2</sup> Der Regierungsrat legt die Ausgleichsobergrenze im Rahmen der Bandbreite nach § 4 Abs. 3 und die Ausstattungsquote im Rahmen der Bandbreite nach § 6 Abs. 3 jährlich fest.
 
-<sup>2</sup> Der als Abschöpfungsgrenze massgebliche Prozentsatz und die Berechnungsart werden vom Regierungsrat geregelt.
+# III. Lastenausgleich
 
-###### § 11 b) Gemeinden
+###### § 8 Grundsatz und Ausgleichsgefässe
 
-<sup>1</sup> Übersteigt die relative Steuerkraft einzelner Gemeinden den gewichteten Mittelwert aller Gemeinden, werden mindestens 10 und höchstens 50 Prozent des Steuerkraftüberhangs abgeschöpft und auf Gemeinden mit einer tiefen relativen Steuerkraft umverteilt, indem deren relative Steuerkraft auf einen einheitlichen Prozentsatz des Durchschnittswerts angehoben wird.
+<sup>1</sup> Der Kanton gewährt den Gemeinden, die durch geografisch-topografische oder soziodemografische Verhältnisse übermässig belastet sind, einen finanziellen Ausgleich.
 
-<sup>2</sup> Der Abschöpfungssatz steigt von 10 bis 50 Prozent linear an.
+<sup>2</sup> Der geografisch-topografische Lastenausgleich vermindert Zusatzkosten, die einer Gemeinde durch spezielle geografisch-topografische Verhältnisse entstehen.
 
-<sup>3</sup> Die als untere und obere Abschöpfungsgrenzen massgeblichen Prozentsätze sowie die Berechnungsart werden vom Regierungsrat geregelt.
+<sup>3</sup> Der soziodemografische Lastenausgleich vermindert Zusatzkosten, die einer Gemeinde durch spezielle soziodemografische Verhältnisse entstehen.
 
-###### § 12[^3] 4. Verteilung der Grundstückgewinnsteuer
+###### § 9 Indikatoren
 
-<sup>1</sup> Ein Viertel des Ertrages der Grundstückgewinnsteuer wird vom Kanton zu einem Drittel den Bezirken und zu zwei Dritteln den Gemeinden abgetreten.
+<sup>1</sup> Der geografisch-topografische und der soziodemografische Lastenausgleich werden auf der Grundlage indexierter Indikatoren bemessen.
 
-<sup>2</sup> Die getrennten Bezirks- und Gemeindeanteile werden nach der relativen Steuerkraft auf die einzelnen Bezirke und Gemeinden verteilt.
+<sup>2</sup> Die in den Indizes verwendeten Indikatoren sind:
 
-<sup>3</sup> Der Anteil der Bezirke und Gemeinden wird zusammen mit dem Steuerkraftausgleich nach §§ 10 und 11 dazu verwendet, um die tiefe relative Steuerkraft einzelner Bezirke und Gemeinden anzuheben.
+- a) die Höhe der Siedlungsfläche;
+- b) die Bevölkerungsdichte;
+- c) die Verkehrsfläche;
+- d) die Einwohnerzahl;
+- e) der Bildungsbedarf (Jugendquote);
+- f) die Bevölkerungszusammensetzung (Altersquote);
+- g) der Bedarf an Sozialhilfe (Sozialhilfequote).
 
-###### § 13 5. Verfahren
+<sup>3</sup> Der Regierungsrat legt die Datengrundlagen zur Bemessung der einzelnen Indikatoren fest.
 
-<sup>1</sup> Die Beiträge der Bezirke und Gemeinden zu Gunsten des Steuerkraftausgleichs und die Bezirks- und Gemeindeanteile am Ertrag der Grundstückgewinnsteuer, die für den Steuerkraftausgleich zur Verfügung stehen, werden in getrennte Spezialfinanzierungen des Kantons für die Bezirke und die Gemeinden eingelegt.
+###### § 10 Finanzierung und Dotation
 
-<sup>2</sup> Der Regierungsrat ermittelt auf der Grundlage der Vorjahreswerte die jährlichen Einlagen der Bezirke und Gemeinden in die Spezialfinanzierungen und das zuständige Departement bezieht die Beiträge der Bezirke und Gemeinden zu Gunsten des Steuerkraftausgleichs.
+<sup>1</sup> Der Kanton leistet pro Jahr Beiträge von mindestens 10 bis höchstens 20 Mio. Franken im geografisch-topografischen Lastenausgleich.
 
-<sup>3</sup> Der Regierungsrat sichert den Bezirken und Gemeinden auf der Grundlage der Vorjahreswerte die Auszahlungen aus den Spezialfinanzierungen zum Voraus für das kommende Rechnungsjahr zu. Das zuständige Departement nimmt die Auszahlungen vor.
+<sup>2</sup> Der Kanton leistet pro Jahr Beiträge von mindestens 5 bis höchstens 15 Mio. Franken im soziodemografischen Lastenausgleich.
 
-# IV. Direkter Finanzausgleich
+<sup>3</sup> Der Regierungsrat legt die Dotation der Ausgleichsgefässe jährlich fest.
 
-###### § 14[^4] 1. Begriffe – a) Normaufwandausgleich
+# IV. Strukturerhalt
 
-<sup>1</sup> Der Kanton richtet jenen Gemeinden jährlich einen Beitrag zweckungebunden als Normaufwandausgleich aus, deren Normaufwand den Normertrag in der Erfolgsrechnung übersteigt und welcher der Differenz zwischen Normaufwand und Normertrag entspricht.
+###### § 11 Strukturbeiträge
 
-<sup>2</sup> Den Gemeinden sind Bezirke gleichgestellt, soweit sie die Aufgaben einer Gemeinde erfüllen.
+<sup>1</sup> Voraussetzungen für Strukturbeiträge an Gemeinden sind:
 
-###### § 15[^5] b) Normaufwand
+- a) unterdurchschnittliche Bevölkerungszahl;
+- b) unzumutbare Belastung durch Aufgabenerfüllung.
 
-<sup>1</sup> Der Normaufwand wird nach Normaufwandgruppen der Erfolgsrechnung und geeigneten Verursacherkriterien ermittelt und entspricht in der Regel den gewichteten Durchschnittswerten aller Gemeinden.
+<sup>2</sup> Der Kanton leistet pro Jahr Strukturbeiträge von höchstens 5 Mio. Franken.
 
-<sup>2</sup> Um für die einzelnen Gemeinden den Anspruch auf einen Beitrag als Normaufwandausgleich festzustellen, wird die Summe des Normaufwandes aus allen Normaufwandgruppen gebildet.
+<sup>3</sup> Der Regierungsrat legt die Strukturbeiträge jährlich unter Beachtung der Einwohnerzahl, der Finanzdaten sowie der Beiträge aus dem Ressourcen- und Lastenausgleich fest. Er regelt das Verfahren und kann Auflagen für die Strukturbeiträge beschliessen.
 
-<sup>3</sup> Der Normaufwand entspricht nach Abzug der direkten Erträge dem Nettoaufwand für die einzelnen Normaufwandgruppen. Gemeindeaufgaben, die nach der Gesetzgebung eigenwirtschaftlich zu finanzieren sind, werden nicht berücksichtigt.
+###### § 12 Infrastrukturprojekte
 
-###### § 16 c) Strukturzuschläge
+<sup>1</sup> Der Kanton kann Gemeinden mit unterdurchschnittlicher Bevölkerungszahl Beiträge an die Erstellung oder Erneuerung von Infrastrukturen leisten, welche für eine bedarfsgerechte Versorgung der Bevölkerung notwendig sind und andernfalls zu einer unzumutbaren Belastung führen würden.
 
-<sup>1</sup> Gemeinden mit weit unterdurchschnittlicher Einwohnerzahl werden angemessene Strukturzuschläge zum Normaufwand angerechnet und können Einlagen in Spezialfinanzierungen abgegolten werden, soweit sonst die marktüblichen Abgaben und Gebühren deutlich überschritten werden müssten.
+<sup>2</sup> Der Kantonsrat beschliesst auf Antrag des Regierungsrates über Beiträge an Infrastrukturprojekte. Es besteht kein Anrecht auf die Ausrichtung von Beiträgen, der Kantonsrat kann zusätzliche Auflagen beschliessen.
 
-<sup>2</sup> Der Regierungsrat regelt die Strukturzuschläge und bewilligt die Einlagen in Spezialfinanzierungen.
+<sup>3</sup> Der Regierungsrat regelt weitere Voraussetzungen und das Verfahren.
 
-###### § 17[^6] d) Normertrag
+# V. Verfahren
 
-<sup>1</sup> Der Normertrag der einzelnen Gemeinden umfasst die Kantonsbeiträge, Beiträge zu Gunsten oder aus dem Steuerkraftausgleich, den Anteil am Ertrag der Grundstückgewinnsteuer, ausserordentliche Erträge sowie den Normertrag der Steuern der Erfolgsrechnung.
+###### § 13 Finanzdaten und Finanzstatistik
 
-<sup>2</sup> Der Normertrag der Steuern berechnet sich aus dem Steuerertrag des jeweiligen Rechnungsjahres und einem einheitlichen Normsteuerfuss.
+<sup>1</sup> Das Finanzdepartement erstellt eine Finanzstatistik.
 
-<sup>3</sup> Der Regierungsrat setzt den Normsteuerfuss fest. Er berücksichtigt dabei das Steuerfussmittel aller Gemeinden.
+<sup>2</sup> Die Erhebung, Aufbereitung und Publikation der Finanzdaten erfolgt grundsätzlich in elektronischer Form.
 
-###### § 18 2. Zweck
+<sup>3</sup> Die Bezirke und Gemeinden sind verpflichtet, dem Finanzdepartement die für die Finanzstatistik notwendigen Daten und Unterlagen zur Verfügung zu stellen.
 
-Mit dem direkten Finanzausgleich werden die bezugsberechtigten Gemeinden mit zusätzlichen Eigenmitteln ausgestattet, über die sie eigenverantwortlich verfügen können.
+###### § 14 Bemessungsgrundlagen
 
-###### § 19 3. Verfahren
+<sup>1</sup> Die Finanzausgleichsleistungen werden auf der Grundlage der Daten nach § 9 sowie der Daten der Finanzstatistik ermittelt.
 
-<sup>1</sup> Der Regierungsrat sichert den bezugsberechtigten Gemeinden die Beiträge zum Voraus für das kommende Rechnungsjahr zu.
+<sup>2</sup> Der Ressourcenausgleich bemisst sich nach den Daten des vierten bis zweiten Jahres vor dem Ausgleichsjahr. Der Lastenausgleich bemisst sich nach den Daten des fünften bis dritten Jahres vor dem Ausgleichsjahr.
 
-<sup>2</sup> Das zuständige Departement erstellt jährlich eine Gemeindefinanzstatistik und nimmt die Auszahlungen vor.
+<sup>3</sup> Das Ausgleichsjahr ist jenes Jahr, in welchem die Finanzausgleichsleistungen bezahlt und verbucht werden.
 
-# V. Übergangs- und Schlussbestimmungen
+###### § 15 Auskunfts- und Mitwirkungspflicht
 
-###### § 20 1. Änderung bisherigen Rechts
+Die Bezirke und Gemeinden sind verpflichtet, den zuständigen kantonalen Stellen die für den Vollzug dieses Gesetzes notwendigen Auskünfte zu erteilen und die erforderlichen Daten zur Verfügung zu stellen.
 
-Die nachstehenden Erlasse werden wie folgt geändert:
+# VI. Zuständigkeiten und Aufsicht
 
-- a) Gesetz über Beiträge an Werkstätten und Wohnheime für Behinderte vom 27. März 1980:[^7]
+###### § 16 Vollzug
 
-§ 4 wird aufgehoben.
+<sup>1</sup> Das vom Regierungsrat bestimmte Departement ist für den Vollzug dieses Gesetzes zuständig, soweit dieses Gesetz nichts anderes bestimmt.
 
-- b) Gesetz über die Sozialhilfe vom 18. Mai 1983:[^8]
+<sup>2</sup> Es nimmt seine Aufgaben namentlich wahr, indem es:
 
-§ 29 Abs. 3[^3] Der Kantonsbeitrag beträgt 20%.
+- a) die Finanzstatistik und die notwendigen Berechnungen erstellt;
+- b) den Bezirken und Gemeinden auf Verlangen ein Einsichtsrecht in die sie betreffenden und für den Vollzug dieses Gesetzes wesentlichen Daten und Unterlagen gewährt;
+- c) zur Überprüfung der erhobenen Finanzdaten und Bemessungsgrundlagen Kontrollen durchführt;
+- d) für die Rückforderung und Umverteilung ungerechtfertigter Finanzausgleichleistungen besorgt ist.
 
-- c) Gesetz betreffend die Einführung des Bundesgesetzes über die Familienzulagen für landwirtschaftliche Arbeitnehmer und Bergbauern vom 8. April 1953:[^9]
+<sup>3</sup> Finanzausgleichsleistungen, die aufgrund unrichtiger Bemessungsgrundlagen oder Berechnungen festgesetzt und ausgerichtet worden sind, können bis zu fünf Jahre nach deren Festsetzung durch den Regierungsrat berichtigt werden.
 
-§ 3 Die Beitragsleistung an den Bund für die Familienzulagen trägt der Kanton.
+###### § 17 Wirksamkeitsbericht
 
-- d) Allgemeine Landwirtschaftsverordnung vom 27. April 1977:[^10]
+<sup>1</sup> Der Regierungsrat legt dem Kantonsrat vier Jahre nach dem Inkrafttreten und anschliessend alle sechs Jahre einen Bericht über den Vollzug und die Wirkung dieses Gesetzes vor.
 
-§ 14 Abs. 2 wird aufgehoben.
+<sup>2</sup> Im Wirksamkeitsbericht wird festgestellt, ob und inwiefern die Ziele des Finanzausgleichs in der vergangenen Periode erreicht worden sind.
 
-- e) Kantonale Vollzugsverordnung zum Bundesgesetz über die Bekämpfung von Tierseuchen vom 28. November 1991:[^11]
+<sup>3</sup> Er enthält allfällige Massnahmen für die kommende Periode.
 
-§ 22 Buchstaben b und c (Als zweckgebundene Einnahmen werden in die Spezialfinanzierung eingelegt:)
+# VII. Übergangs- und Schlussbestimmungen
 
-- b) ein jährlicher Beitrag des Kantons von Fr. 6.-- je Einwohner;
+###### § 18 Aufhebung und Anpassung bisherigen Rechts
 
-Buchstabe c wird aufgehoben.
+<sup>1</sup> Mit Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-Buchstaben d-f werden zu Buchstaben c-e.
+- a) Gesetz über den Finanzausgleich vom 7. Februar 2001[^2]
+- b) Gesetz über Beiträge an Schulanlagen vom 26. November 1986[^3]
 
-- f) Verordnung über die Besoldung der Lehrkräfte an den Volksschulen vom 20. November 1968:[^12]
+<sup>2</sup> Die nachstehenden Erlasse werden wie folgt geändert:
 
-§ 9 Abs. 2 und 3[^2] Die Schulträger erhalten an die Besoldung der Lehrkräfte, die in der Volksschule Unterricht erteilen, einen Beitrag von 20 Prozent.
+- a) Steuergesetz vom 9. Februar 2000[^4]
 
-Abs. 3 wird aufgehoben.
+§ 199 Abs. 1 bis 3 Abs. 1 wird aufgehoben.
 
-Abs. 4-6 werden zu Abs. 3-5.
+Bisherige Abs. 2 und 3 werden zu Abs. 1 und 2.
 
-- g) Verordnung über Beiträge an Schulanlagen vom 26. November 1986:[^13]
+- b) Einführungsgesetz zum Bundesgesetz über die Krankenversicherung vom 19. September 2007 (EGzKVG)[^5]
 
-§ 3 Abs. 2[^2] Gemeinden mit Anspruch auf Strukturzuschläge im Finanzausgleich erhalten einen Zuschlag von 30 Prozent zum ordentlichen Beitrag.
+§ 13 Abs. 2 Abs. 2 wird aufgehoben.
 
-§ 13 Abs. 2 Übergangsbestimmung zur Teilrevision 2000[^2] Gemeinden, die vor dem Inkrafttreten des Gesetzes über den Finanzausgleich vom 7. Februar 2001 Leistungen nach §§ 6 oder 7 des Gesetzes über den Finanzausgleich vom 14. Mai 1986 bezogen haben, erhalten einen Zuschlag von 60 Prozent zum ordentlichen Beitrag nach § 3 Abs. 1, wenn sie die neu gebaute Schulanlage vor dem 1. September 2002 bezogen und in Betrieb genommen haben und wenn sie dem zuständigen Departement die Bauabrechnung vor dem 1. August 2003 einreichen.
+- c) Gesetz über soziale Einrichtungen vom 28. März 2007 (SEG)[^6]
 
-- h) Verordnung über die Berufsbildung und Berufsberatung vom 19. Mai 1983:[^14]
+§ 19 Wird aufgehoben.
 
-§ 11 Abs. 2[^2] Je ein Mitglied ist als Arbeitgeber- und Arbeitnehmervertreter aus einem Lehrbetrieb zu wählen.
+§ 20 Wird aufgehoben.
 
-§ 28 Abs. 1
+§ 25a (neu) c) Teilrevision 2023
 
-<sup>1</sup> Den nach Abzug der Bundesbeiträge, der Beiträge Dritter und des Schulgeldes ungedeckten Betriebsaufwand der kantonalen Berufsschulen und der nach § 18 beauftragten Schulen trägt der Kanton.
+<sup>1</sup> Gesuche für Baubeiträge für soziale Einrichtungen, die zum Zeitpunkt des Inkrafttretens der Änderung vom 25. Oktober 2023[^7] hängig sind, werden nach bisherigem Recht behandelt.
 
-§ 29 Der Kanton leistet die Beiträge an Schulen im Sinne der §§ 25 Abs. 2 und 26 Abs. 1.
+<sup>2</sup> Gesuche gelten als hängig, wenn eine Beitragszusicherung für den Kantonsbeitrag vorliegt.
 
-Abs. 2 wird aufgehoben.
+- d) Feuerschutzgesetz vom 12. Dezember 2012 (FSG)[^8]
 
-- i) Verordnung über Stipendien und Studiendarlehen vom 12. September 1975:[^15]
+§ 3 Abs. 2
 
-§ 12 Der Kantonsrat bewilligt die Voranschlagskredite, die jährlich für Stipendien sowie Verzinsung und Erlass von Studiendarlehen zur Verfügung stehen.
+<sup>2</sup> Die Gemeinden setzen im Bereich des vorbeugenden Brandschutzes einen eigenen oder gemeinsamen Brandschutzexperten ein. Subsidiär kann der Kanton dessen Aufgaben dauerhaft übernehmen, wenn die Gemeinde den wirksamen Vollzug nicht mehr gewährleisten kann.
 
-- k) Verordnung über die Bibliotheken vom 20. Oktober 1983:[^16]
+§ 6 Abs. Abs. 2 Bst. d und 3
 
-§ 5 wird aufgehoben.
+<sup>2</sup> (Es ist insbesondere zuständig für:)
 
-§ 7 Abs. 1 und 3
+- d) die Kontrolle, Aufsicht und Koordination über die Führung, Einsatzfähigkeit, Ausbildung und Ausrüstung der Feuerwehren und Brandschutzorgane.
 
-<sup>1</sup> Der Erziehungsrat erlässt Richtlinien über die Führung der übrigen Bibliotheken. Abs. 3 wird aufgehoben.
+<sup>3</sup> Es regelt mit der Gemeinde die Übernahme der Aufgaben des Brandschutzexperten.
 
-- l) Verordnung über die Schadenwehr vom 27. Januar 1994:[^17]
+§ 15 Abs. 3
 
-§ 31 Abs. 3[^3] Für die Beiträge werden Pauschalsätze festgesetzt. Sie betragen 25 Prozent und können bis auf 50 Prozent erhöht werden, wenn ein Objekt oder eine Beschaffung einem regionalen Nutzen dient.
+<sup>3</sup> Der Kanton ist auf Antrag der Gemeinde für die Beschaffung der Einsatzausrüstung der Angehörigen der Feuerwehr besorgt. Der Regierungsrat bestimmt die Gegenstände der Einsatzausrüstung.
 
-- m) Steuergesetz vom 9. Februar 2000:[^18]
+§ 44 Abs. 1 Bst. b
 
-§ 199 Abs. 1
+<sup>1</sup> (Der Kanton richtet den Gemeinden und Betrieben mit einer Betriebsfeuerwehr Beiträge aus an:) Bst. a unverändert
 
-<sup>1</sup> Der Ertrag der Grundstückgewinnsteuer wird zur Hälfte nach Massgabe des Gesetzes über den Finanzausgleich auf die Bezirke und Gemeinden verteilt.
+- b) die persönlichen Ausrüstungen, Kommunikationsmittel, Lösch- und Rettungsmaterial sowie von Fahrzeugen für die Feuerwehr, soweit sie nicht vom Kanton beschafft werden.
+- e) Volksschulgesetz vom 19. Oktober 2005 (VSG)[^9]
 
-###### § 21 2. Aufhebung bisherigen Rechts
+§ 23 Abs. 2
 
-Mit Inkrafttreten dieses Gesetzes wird das Gesetz über den Finanzausgleich vom 14. Mai 1986[^19] aufgehoben.
+<sup>2</sup> Sie orientieren sich dabei an den Empfehlungen des Erziehungsrates bezüglich Raumprogramm und Ausstattung.
 
-###### § 22[^20] 3. Übergangsbestimmung
+§ 67 Abs. 3
 
-Abweichend von § 13 kann der Regierungsrat in den Rechnungsjahren 2016– 2018 einen Teil des Ertrages aus der Abschöpfung des Steuerkraftüberhanges der Gemeinden nach § 11 für die Finanzierung des Normaufwandausgleichs nach § 14 verwenden.
+<sup>3</sup> Der Pauschalbeitrag pro Schulkind beträgt 50 Prozent des ermittelten gewichteten Durchschnittswertes aller Gemeinden. Für die Bezirke gilt die Regelung zur Berechnung des Pauschalbeitrages sinngemäss. Der Regierungsrat setzt den Pauschalbeitrag jährlich fest.
 
-###### § 23[^21] 4. Referendum, Publikation, Inkrafttreten
+| § 77 | Teilrevision 2023 |
+|---|---|
+
+<sup>1</sup> Gesuche für Baubeiträge für Schulanlagen und Einrichtungen, die zum Zeitpunkt des Inkrafttretens der Änderung vom 25. Oktober 2023[^10] hängig sind, werden nach bisherigem Recht behandelt.
+
+<sup>2</sup> Gesuche gelten als hängig, wenn eine Beitragszusicherung für den Kantonsbeitrag vorliegt.
+
+- f) Gesetz über die Förderung des öffentlichen Verkehrs vom 26. November 1987 (GöV)[^11]
+
+§ 11 Bst. e (Der Regierungsrat ist zuständig für:)
+
+- e) die Verteilung der Beitragstreffnisse auf die Gemeinden nach § 9, die nach dem Verkehrsangebot zu erfolgen hat und für die Belastung der Bezirke mit ihrem Anteil der Gemeindetreffnisse.
+
+###### § 19 Übergangsbestimmungen – a) Nachkalkulationen
+
+Die Verrechnung der Saldi aus den Nachkalkulationen beim Ressourcenausgleich der Bezirke und Gemeinden erfolgt proportional über fünf Jahre mit der zweiten Ausgleichszahlung.
+
+###### § 20 b) Spezialfinanzierung Grundstückgewinnsteuer
+
+<sup>1</sup> Die Saldi der Spezialfinanzierungen zur Grundstückgewinnsteuer für die Bezirke und Gemeinden werden mit der zweiten Ausgleichszahlung verrechnet.
+
+<sup>2</sup> Die Verrechnung erfolgt proportional über fünf Jahre auf der Grundlage der durchschnittlichen Steuerkraft der Jahre sieben bis zwei vor der zweiten Ausgleichszahlung.
+
+###### § 21 Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Es tritt nach Annahme durch das Volk am 1. Januar 2002 in Kraft.[^22] Der Regierungsrat wird mit dem Vollzug beauftragt.
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^12]
 
-[^1]: GS 20-37 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (Steuergesetz, GS 24-8b), vom 18. November 2015 (GS 24-56) und vom 30. Mai 2018 (FHG-BG, GS 25-42b).
-[^2]: Angenommen in der Volksabstimmung vom 10. Juni 2001 mit 31619 Ja gegen 9651 Nein (Abl 2001 970). Die Änderung vom 21. Mai 2014 wurde in der Volksabstimmung vom 28. September 2014 mit 26 921 Ja gegen 18 531 Nein angenommen (Abl 2014 2228).
-[^3]: Fassung vom 21. Mai 2014.
-[^4]: Abs. 1 in der Fassung vom 30. Mai 2018.
-[^5]: Abs. 1 in der Fassung vom 30. Mai 2018.
-[^6]: Abs. 1 in der Fassung vom 30. Mai 2018.
-[^7]: SRSZ 362.400.
-[^8]: SRSZ 380.100.
-[^9]: SRSZ 370.200.
-[^10]: SRSZ 312.110.
-[^11]: SRSZ 312.420.
-[^12]: SRSZ 612.110.
-[^13]: SRSZ 611.310.
-[^14]: SRSZ 622.110.
-[^15]: SRSZ 661.110.
-[^16]: SRSZ 672.110.
-[^17]: SRSZ 530.110.
-[^18]: SRSZ 172.200
-[^19]: GS 17-593.
-[^20]: Fassung vom 18. November 2015.
-[^21]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
-[^22]: Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. Januar 2015 (Abl 2015 563) und vom 30. Mai 2018 am 1. Januar 2021 (Abl 2021 164) in Kraft getreten.
+[^1]: GS 27-19.
+[^2]: GS 20-37.
+[^3]: GS 17-617.
+[^4]: SRSZ 172.200.
+[^5]: SRSZ 361.100.
+[^6]: SRSZ 380.300.
+[^7]: GS 27-19.
+[^8]: SRSZ 530.110.
+[^9]: SRSZ 611.210.
+[^10]: GS 27-19.
+[^11]: SRSZ 781.100.
+[^12]: 1. Januar 2025 (Abl 2024 1044).
