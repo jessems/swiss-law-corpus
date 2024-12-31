@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/697"
 title: "Verordnung vom 14. Oktober 2015 über die Konzessionierung, Planung und Finanzierung der Bahninfrastruktur (KPFV)"
 short: "KPFV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2015-697-20210101-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2015-697-20250101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über die Konzessionierung, Planung und Finanzierung<br>der Bahnin
 
 (KPFV)
 
-vom 14. Oktober 2015 (Stand am 1. Januar 2021)
+vom 14. Oktober 2015 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 1 Absatz 3, 6, 8, 9*b*, 57 Absatz 3 und 97 des Eisenbahngesetzes vom 20. Dezember 1957[^1] (EBG),[^2]
+gestützt auf die Artikel 1 Absatz 3, 6, 8, 9*b*, 57 Absatz 3 und 97 des Eisenbahngesetzes vom 20. Dezember 1957[^1] (EBG) und <br>Artikel 35 Absatz 3 des Personenbeförderungsgesetzes vom 20. März 2009[^2] (PBG),[^3]
 
 verordnet:
 
@@ -35,23 +35,34 @@ Diese Verordnung regelt:
 - c. die Planung des Substanzerhalts der Infrastruktur;
 - d. die Planung des Ausbaus der Infrastruktur;
 - e. die Finanzierung von Betrieb, Substanzerhalt und Ausbau der Infrastruktur;
+- e<sup>bis</sup>.[^4] die Rechnungslegung;
 - f. die Finanzierung der Investitionen in Seilbahnen;
 - g. die Gewährung von Finanzhilfen bei grossen Schäden durch Naturereignisse;
-- h.[^3] die Finanzierung von Forschung.
+- h.[^5] die Finanzierung von Forschung.
 
-###### Art. 2 Trennung von Verkehr und Infrastruktur: Umfang der Trennung
+###### Art. 2 Trennung der Sparte Infrastruktur von den übrigen Sparten: Umfang der Trennung[^6]
 
 <sup>1</sup> Die Anlagen der Infrastruktur und die dazugehörende Finanzierung sind in der Bilanz der Infrastrukturbetreiberin von den anderen Bereichen getrennt auszuweisen.
 
 <sup>2</sup> Das Bundesamt für Verkehr (BAV) kann die Infrastrukturbetreiberin verpflichten, die Investitionsmittel der Infrastruktur von den übrigen flüssigen Mitteln zu trennen.
 
-###### Art. 3 Trennung von Verkehr und Infrastruktur: Spartenrechnung
+<sup>3</sup> Die Sparte Infrastruktur und die übrigen Sparten des Unternehmens sind in der Anlagen- und Abschreibungsrechnung sowie in der Investitionsrechnung vollständig voneinander zu trennen oder mit Hilfe von Zwischensummen so zu gliedern, dass die Trennung ersichtlich ist.[^7]
+
+<sup>4</sup> In der Bilanz oder im Anhang der Jahresrechnung sind die Anschaffungs- und Buchwerte der Sparte Infrastruktur separat auszuweisen.[^8]
+
+<sup>5</sup> In der Erfolgsrechnung oder im Anhang der Jahresrechnung sind die Abschreibungen der Sparte Infrastruktur separat auszuweisen. Unternehmen, die keine Betriebskosten- und Leistungsrechnung führen, gliedern die Erfolgsrechnung so, dass die Trennung nach Absatz 3 ersichtlich ist.[^9]
+
+<sup>6</sup> Die Anlagen- und Abschreibungsrechnung ist mindestens nach den Anlagegattungen und Hauptanlagetypen zu gliedern.[^10]
+
+###### Art. 3 Trennung der Sparte Infrastruktur von den übrigen Sparten: Spartenrechnung[^11]
 
 <sup>1</sup> Das BAV kann die Infrastrukturbetreiberin verpflichten, die Sparte Infrastruktur nach Strecken und Knoten zu gliedern.
 
 <sup>2</sup> Entgelte für Leistungen ausserhalb des Netzzugangs, die mit Personal und Anlagen der Infrastruktur erbracht werden, gelten als Nebenerlöse. Sie müssen mindestens die Grenzkosten decken. Ebenfalls als Nebenerlöse der Infrastruktur gelten die Entgelte für die Benützung von Bauten, Anlagen, insbesondere Landflächen, und Einrichtungen im Sinne der Artikel 34 und 35 EBG.
 
 <sup>3</sup> Lassen sich die Anforderungen nach den Absätzen 1 und 2 nicht anders darstellen, so muss die Infrastrukturbetreiberin eine Betriebskosten- und Leistungsrechnung führen. Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) regelt die Einzelheiten der Rechnungsführung.
+
+<sup>3bis</sup> Führt ein Unternehmen in der Betriebskosten- und Leistungsrechnung eine Sparte Infrastruktur, so gilt Artikel 66 Absatz 3 EBG als erfüllt.[^12]
 
 <sup>4</sup> Das BAV kann ausländische Infrastrukturbetreiberinnen von der Pflicht zur Führung der Spartenrechnung befreien, wenn sich die ungedeckten Kosten der betreffenden Strecken auf andere Weise nachweisen lassen.
 
@@ -68,14 +79,20 @@ Investitionen in den Substanzerhalt dienen:
 - a. der planmässigen Erneuerung der Infrastruktur;
 - b. der Einhaltung der massgebenden Vorschriften und Standards;
 - c. der Sicherung der bestehenden Leistungsfähigkeit, Fahrplanstabilität und Unterhaltseffizienz;
-- d. der Bewältigung der Nachfrageentwicklung ohne zusätzliche Zugskilometer im Personenverkehr und im Gütertransport[^4];
+- d.[^13]
+  der Bewältigung der Nachfrageentwicklung:
+  - 1. im Personenverkehr ohne zusätzliche Zugskilometer,
+  - 2. im Gütertransport ohne zusätzliche Trassen;
 - e. der Anpassung der Stromversorgung, der Informationssysteme und der Kommunikationseinrichtungen an die Erfordernisse des Verkehrs.
 
 <sup>2</sup>
 
 Investitionen in den Ausbau dienen:
 
-- a. der Erhöhung der Kapazität für zusätzliche Zugskilometer im Personenverkehr und im Gütertransport;
+- a.[^14]
+  der Erhöhung der Kapazität:
+  - 1. im Personenverkehr für zusätzliche Zugskilometer,
+  - 2. im Gütertransport für zusätzliche Trassen;
 - b. der Verkürzung der Fahrzeit.
 
 <sup>3</sup> Führen Massnahmen für den Personenfluss in einem Bahnhof nach Anhang zu Investitionen von mehr als 10 Millionen Franken, so gelten sie als Ausbau.
@@ -99,7 +116,7 @@ Der Steuerungsprozess umfasst insbesondere:
 
 <sup>1</sup> Die Leistungsvereinbarungen, die Netzzustandsberichte sowie die Investitionspläne der Infrastrukturbetreiberinnen und Erstellergesellschaften sind öffentlich.
 
-<sup>2</sup> Das BAV macht diese Unterlagen in geeigneter Form zugänglich. Es koordiniert sich mit der Trassenvergabestelle hinsichtlich der Veröffentlichung der Investitionspläne der Infrastrukturbetreiberinnen.[^5]
+<sup>2</sup> Das BAV macht diese Unterlagen in geeigneter Form zugänglich. Es koordiniert sich mit der Trassenvergabestelle hinsichtlich der Veröffentlichung der Investitionspläne der Infrastrukturbetreiberinnen.[^15]
 
 <sup>3</sup> Es kann die Dokumente und Unterlagen nach den Artikeln 27 und 31 veröffentlichen.
 
@@ -130,7 +147,7 @@ Die Gesuche um Erteilung oder Ausdehnung der Konzession müssen enthalten:
   - 2. ein Längenprofil im Massstab 1:25 000 mit Stationen und Kilometrierung,
   - 3. Angaben über die Spurweite, die Spurzahl, die Steigungsverhältnisse, den Minimalradius, die Traktionsart und das Stromsystem;
 - c. Angaben über das Verhältnis des Projekts zu den Sachplänen und Konzepten des Bundes, den kantonalen Richtplänen und den kommunalen Nutzungs- und Richtplänen sowie gegebenenfalls zu den regionalen Entwicklungskonzepten;
-- d. einen Bericht über die Auswirkungen der Anlage auf die Umwelt nach den Artikeln 7–11 der Verordnung vom 19. Oktober 1988[^6] über die Umweltverträglichkeitsprüfung (1. Stufe);
+- d. einen Bericht über die Auswirkungen der Anlage auf die Umwelt nach den Artikeln 7–11 der Verordnung vom 19. Oktober 1988[^16] über die Umweltverträglichkeitsprüfung (1. Stufe);
 - e.
   eine Wirtschaftlichkeitsrechnung mit:
   - 1. Investitionsplan,
@@ -200,9 +217,9 @@ Massgeblich sind insbesondere:
 
 - a. die Kosten und Erlöse der Infrastruktur;
 - b. die Kosten und Erlöse des Verkehrs;
-- c. die Kriterien nach Artikel 31*a* Absatz 3 des Personenbeförderungsgesetzes vom 20. März 2009[^7]**(**PBG);
+- c. die Kriterien nach Artikel 31*a* Absatz 3 des Personenbeförderungsgesetzes vom 20. März 2009[^17](PBG);
 - d. die Auslastung der Linien während den Hauptverkehrszeiten;
-- e. die Auswirkungen auf die Qualität der Erschliessung im Personenverkehr und im Gütertransport.
+- e. die Auswirkungen auf die Qualität der Erschliessung im Personenverkehr und im Gütertransport[^18].
 
 # 4. Abschnitt: Planung des Ausbaus
 
@@ -222,7 +239,7 @@ Massgeblich sind insbesondere:
 
 <sup>4</sup> Das BAV koordiniert die Angebotskonzepte, passt diese soweit notwendig an und beauftragt die Eisenbahnunternehmen, die dazu erforderlichen Massnahmen für die Infrastruktur und das Rollmaterial zu entwickeln. Es bewertet die einzelnen Massnahmen, priorisiert sie und teilt sie in Dringlichkeitsstufen ein.
 
-<sup>5</sup> Es erarbeitet aus ausgewählten Massnahmen der ersten Dringlichkeitsstufe ein Angebotskonzept für den Personenverkehr und den Gütertransport. Die dafür erforderlichen Infrastrukturmassnahmen bilden den jeweiligen Ausbauschritt.[^8]
+<sup>5</sup> Es erarbeitet aus ausgewählten Massnahmen der ersten Dringlichkeitsstufe ein Angebotskonzept für den Personenverkehr und den Gütertransport. Die dafür erforderlichen Infrastrukturmassnahmen bilden den jeweiligen Ausbauschritt.[^19]
 
 ###### Art. 17 Änderung von Massnahmen
 
@@ -232,18 +249,18 @@ Bereits beschlossene, aber noch nicht ausgeführte Massnahmen können mit einem 
 
 Der Bericht zum nächsten geplanten Ausbauschritt enthält insbesondere:
 
-- a.[^9] das Angebotskonzept nach Artikel 16 Absatz 5, einschliesslich einer grafischen Darstellung der geplanten Nutzung des Eisenbahnnetzes in den Stunden mit der grössten Trassenzahl im Tages- und Wochenverlauf und der massgebenden Zusatzinformationen pro Strecke;
+- a.[^20] das Angebotskonzept nach Artikel 16 Absatz 5, einschliesslich einer grafischen Darstellung der geplanten Nutzung des Eisenbahnnetzes in den Stunden mit der grössten Trassenzahl im Tages- und Wochenverlauf und der massgebenden Zusatzinformationen pro Strecke;
 - b. Angaben zu den verkehrlichen Rahmenbedingungen, insbesondere Bevölkerungsszenarien, Verkehrsprognosen, Eignungs- und Bewertungskriterien;
 - c. Angaben zur Entwicklung des Fern- und des Regionalverkehrs und des Güter Gütertransports;
 - d. eine Liste der Massnahmen für den Ausbau der Infrastruktur mit Angaben zu Kosten und Nutzen.
 
-# 4a. Abschnitt: Netznutzungskonzept[^10]
+# 4a. Abschnitt: Netznutzungskonzept[^21]
 
-###### Art. 19[^11] Grundlage
+###### Art. 19[^22] Grundlage
 
 Das Netznutzungskonzept nach Artikel 9*b* EBG stützt sich auf die beschlossenen Ausbauschritte.
 
-###### Art. 19a[^12] Inhalt
+###### Art. 19a[^23] Inhalt
 
 <sup>1</sup> Das Netznutzungskonzept legt für einen Ausbauschritt die geplante Trassennutzung pro Modellstunde fest.
 
@@ -262,15 +279,15 @@ Es unterscheidet die Trassennutzung durch folgende Verkehrsarten:
 
 <sup>5</sup> Es kann zusätzlich streckenspezifische Angaben enthalten, die für die Nutzung einer Trasse von Bedeutung sind.
 
-###### Art. 19b[^13] Verbindlichkeit
+###### Art. 19b[^24] Verbindlichkeit
 
 Das Netznutzungskonzept ist für die Infrastrukturbetreiberinnen und die Behörden verbindlich.
 
-###### Art. 19c[^14] Anpassungen von beschränkter Tragweite
+###### Art. 19c[^25] Anpassungen von beschränkter Tragweite
 
 Das BAV kann Anpassungen von beschränkter Tragweite am Netznutzungskonzept vornehmen.
 
-###### Art. 19d[^15] Publikation
+###### Art. 19d[^26] Publikation
 
 Das BAV publiziert das Netznutzungskonzept elektronisch.
 
@@ -293,7 +310,7 @@ Ebenfalls Gegenstand der Finanzierung können sein:
 
 <sup>2</sup> Die Finanzierung des Ausbaus wird durch Umsetzungsvereinbarungen nach Artikel 48*f*EBG geregelt. Diese sind bis zum Abschluss der jeweiligen Projekte gültig.
 
-<sup>3</sup> Die Mittel werden dem Bahninfrastrukturfonds nach dem Bahninfrastrukturfondsgesetz vom 21. Juni 2013[^16] entnommen. Bereits begonnene Projekte haben Vorrang vor neuen Projekten.
+<sup>3</sup> Die Mittel werden dem Bahninfrastrukturfonds nach dem Bahninfrastrukturfondsgesetz vom 21. Juni 2013[^27] entnommen. Bereits begonnene Projekte haben Vorrang vor neuen Projekten.
 
 ###### Art. 22 Strecken für die Feinerschliessung
 
@@ -301,8 +318,8 @@ Ebenfalls Gegenstand der Finanzierung können sein:
 
 Als Strecken für die Feinerschliessung, die nach Artikel 49 EBG keine Bundesleistungen erhalten, gelten Strecken:
 
-- a. mit mehrheitlichen Angeboten nach Artikel 3 oder 7 Absatz 7 der Verordnung vom 11. November 2009[^17] über die Abgeltung des regionalen Personenverkehrs;
-- b. mit mehrheitlichen Haltestellen, die nicht weiter als 1,5 km voneinander entfernt sind und keine zusätzlichen Ortschaften erschliessen.
+- a.[^28] die mehrheitlich Angeboten nach Artikel 5 Absatz 4 der Verordnung vom 4. November 2009[^29] über die Personenbeförderung oder Artikel 8 Absatz 7 der Verordnung vom 16. Oktober 2024[^30] über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr (ARPV) dienen; oder
+- b.[^31] deren Haltestellen mehrheitlich nicht mehr als 1,5 km voneinander entfernt sind und keine zusätzlichen Ortschaften ans Schienennetz anschliessen.
 
 <sup>2</sup> Ob es sich um eine Strecke für die Feinerschliessung handelt, wird bei der Erteilung der Konzession oder auf Gesuch eines Kantons vor Abschluss der Leistungsvereinbarung geprüft.
 
@@ -310,11 +327,11 @@ Als Strecken für die Feinerschliessung, die nach Artikel 49 EBG keine Bundeslei
 
 <sup>1</sup> Der Schlüssel zur Berechnung der kantonalen Beteiligungen an der Einlage nach Artikel 57 Absatz 1 EBG gewichtet die gemeinsam von Bund und Kantonen im regionalen Personenverkehr bestellten Personen- und Zugskilometer je zur Hälfte.
 
-<sup>2</sup> Das BAV berechnet jährlich die Beteiligungen für das nachfolgende Beitragsjahr anhand der Plandaten der für das Vorjahr abgeschlossenen Angebotsvereinbarungen nach Artikel 31*a* PBG[^18]. Dabei berücksichtigt es die Angebote auf Strecken und Streckenabschnitten, für die Infrastrukturbeiträge aus dem Bahninfrastrukturfonds ausgerichtet werden. Es teilt den Kantonen das Ergebnis der Berechnung für das nachfolgende Beitragsjahr jeweils Ende Februar mit.
+<sup>2</sup> Das BAV berechnet jährlich die Beteiligungen für das nachfolgende Beitragsjahr anhand der Plandaten der für das Vorjahr abgeschlossenen Angebotsvereinbarungen nach Artikel 31*a* PBG[^32]. Dabei berücksichtigt es die Angebote auf Strecken und Streckenabschnitten, für die Infrastrukturbeiträge aus dem Bahninfrastrukturfonds ausgerichtet werden. Es teilt den Kantonen das Ergebnis der Berechnung für das nachfolgende Beitragsjahr jeweils Ende Februar mit.
 
 <sup>3</sup> Die Einlage wird dem Kanton quartalsweise seinem Kontokorrent bei der Schweizerischen Nationalbank belastet.
 
-###### Art. 24 Investitionsplan und Mitwirkung[^19]
+###### Art. 24 Investitionsplan und Mitwirkung[^33]
 
 <sup>1</sup> Die Infrastrukturbetreiberin legt dem BAV jährlich den aktualisierten und mit den Eisenbahnverkehrsunternehmen abgestimmten Investitionsplan vor. Dieser enthält die Informationen für mindestens die fünf folgenden Jahre.
 
@@ -322,25 +339,25 @@ Als Strecken für die Feinerschliessung, die nach Artikel 49 EBG keine Bundeslei
 
 <sup>3</sup> Die Projektkosten sind für die normierten Anlagegattungen auszuweisen. Das BAV kann Vereinfachungen zulassen.
 
-<sup>4</sup> Die Infrastrukturbetreiberin erteilt Unternehmen, die ihr Mitwirkungsrecht nach Artikel 37*a* EBG ausüben wollen, die notwendigen Auskünfte über Projekte, die im Investitionsplan figurieren. Sie erläutert ihnen auf Anfrage, weshalb bestimmte Investitionen nicht in den Investitionsplan aufgenommen wurden.[^20]
+<sup>4</sup> Die Infrastrukturbetreiberin erteilt Unternehmen, die ihr Mitwirkungsrecht nach Artikel 37*a* EBG ausüben wollen, die notwendigen Auskünfte über Projekte, die im Investitionsplan figurieren. Sie erläutert ihnen auf Anfrage, weshalb bestimmte Investitionen nicht in den Investitionsplan aufgenommen wurden. Rückmeldungen der Infrastrukturbetreiberin auf Anfragen sind schriftlich allen betroffenen Eisenbahnverkehrsunternehmen und Anschliessern zuzustellen.[^34]
 
-<sup>5</sup> Die Unternehmen können ihre von der Infrastrukturbetreiberin nicht berücksichtigten Anliegen dem BAV zum Entscheid unterbreiten. Das BAV entscheidet endgültig.[^21]
+<sup>5</sup> Die Unternehmen können ihre von der Infrastrukturbetreiberin nicht berücksichtigten Anliegen dem BAV zum Entscheid unterbreiten. Das BAV entscheidet endgültig.[^35]
 
-<sup>6</sup> Bei Streitigkeiten betreffend Verletzungen des Mitwirkungsrechts ist die inhaltliche Prüfung der Investitionsvorhaben ausgeschlossen. Die Kommission für den Eisenbahnverkehr (RailCom) entscheidet endgültig.[^22]
+<sup>6</sup> Bei Streitigkeiten betreffend Verletzungen des Mitwirkungsrechts ist die inhaltliche Prüfung der Investitionsvorhaben ausgeschlossen. Die Kommission für den Eisenbahnverkehr (RailCom) entscheidet endgültig.[^36]
 
 ###### Art. 25 Formen der Finanzierung
 
 <sup>1</sup> Zum Ende jedes Jahres wird der Teil der Investitionsmittel nach den Artikeln 51*b*und 58*a* EBG, der den effektiven Abschreibungen einschliesslich Direktabschreibungen entspricht, als Abgeltung verbucht. Die restlichen Mittel werden per 31. Dezember in zinslose, bedingt rückzahlbare Darlehen umgewandelt.
 
-<sup>2</sup> In den nach Artikel 51*b* Absatz 2 EBG und Artikel 29 des Subventionsgesetzes vom 5. Oktober 1990[^23] vorgesehenen Fällen fordert das BAV die Rückzahlung der Darlehen.
+<sup>2</sup> In den nach Artikel 51*b* Absatz 2 EBG und Artikel 29 des Subventionsgesetzes vom 5. Oktober 1990[^37] vorgesehenen Fällen fordert das BAV die Rückzahlung der Darlehen.
 
 <sup>3</sup> Das BAV entscheidet über den Verzicht auf die Rückzahlung von Darlehen oder deren Umwandlung in Eigenkapital nach Artikel 51*b* Absatz 3 EBG. Bei Beträgen über 10 Millionen Franken handelt es im Einvernehmen mit der Eidgenössischen Finanzverwaltung (EFV).
 
 ###### Art. 26 Vereinbarungen über die Zusammenarbeit zwischen Transportunternehmen
 
-<sup>1</sup> Die Transportunternehmen berücksichtigen bei Vereinbarungen über die Vergütung für die Benützung von Bauten, Anlagen und Einrichtungen (Art. 34 Abs. 2 und 35 EBG), insbesondere von Landflächen und Verkaufsstellen, die Interessen der Besteller von Verkehrsangeboten nach Artikel 28 PBG[^24].
+<sup>1</sup> Die Transportunternehmen berücksichtigen bei Vereinbarungen über die Vergütung für die Benützung von Bauten, Anlagen und Einrichtungen (Art. 34 Abs. 2 und 35 EBG), insbesondere von Landflächen und Verkaufsstellen, die Interessen der Besteller von Verkehrsangeboten nach Artikel 28 PBG[^38].
 
-<sup>2</sup> Sie vereinbaren insbesondere Vergütungen, die neben der Anlastung der pagatorischen Kosten eine kalkulatorische Verzinsung vorsehen. Diese darf in der Regel nicht mehr als fünf Franken pro Quadratmeter und Jahr betragen.
+<sup>2</sup> Sie vereinbaren Vergütungen, welche die vollen Kosten nach Artikel 64 EBG decken. Die Vergütungen dürfen keine kalkulatorische Verzinsung enthalten.[^39]
 
 # 6. Abschnitt: Finanzierung des Betriebs und des Substanzerhalts
 
@@ -354,13 +371,15 @@ Der Offerte sind insbesondere folgende Unterlagen beizulegen:
 
 - a. eine qualitative und quantitative Umschreibung des Leistungsangebots unter Berücksichtigung der übergeordneten Infrastrukturplanung;
 - b. die Mittelfristplanung und der Investitionsplan;
-- c. die vorgeschlagenen Zielwerte für die Indikatoren zur Leistungsmessung;
+- c.[^40] die vorgeschlagenen Zielwerte für die Kennzahlen zur Leistungsmessung;
 - d. gegebenenfalls Begründungen für Abweichungen gegenüber bisherigen Planungen und der letzten Jahresrechnung;
-- e. der jährliche Netzzustandsbericht;
-- f. eine Aufstellung der geplanten Kosten;
+- e.[^41] …
+- f.[^42] eine Aufstellung der geplanten Erlöse und Kosten;
 - g. eine Bestätigung, dass die finanziellen und funktionalen Vorgaben eingehalten werden.
 
 <sup>3</sup> Die Unterlagen sind in elektronischer, maschinenlesbarer Form einzureichen.
+
+<sup>4</sup> Das BAV regelt den Detaillierungsgrad der Unterlagen. Es kann im Einzelfall eine weitergehende Gliederung verlangen oder Erleichterungen gewähren.[^43]
 
 ###### Art. 28 Inhalt der Leistungsvereinbarung
 
@@ -370,7 +389,7 @@ Die Leistungsvereinbarung nach Artikel 51 EBG enthält:
 - b. die Zielvorgaben;
 - c. die Umschreibung der zu erbringenden Leistungen, insbesondere der zu tätigenden Investitionen und deren Finanzierung;
 - d. die Zusicherung der Jahresbetreffnisse der Betriebsabgeltungen und Investitionsbeiträge des Bundes;
-- e. die Indikatoren und die entsprechenden Zielwerte zur Messung der Zielerreichung;
+- e.[^44] die Kennzahlen und die entsprechenden Zielwerte zur Messung der Zielerreichung;
 - f. die Vorgaben für die Berichterstattung (Art. 31).
 
 ###### Art. 29 Änderung der Leistungsvereinbarung
@@ -389,7 +408,7 @@ Kantone oder Dritte können mit einem Eisenbahnunternehmen vereinbaren, eine Mas
 
 <sup>1</sup> Das BAV kann die Dokumente und Daten der Infrastrukturbetreiberinnen zur Sparte Infrastruktur einsehen.
 
-<sup>2</sup> Die Infrastrukturbetreiberinnen legen dem BAV periodisch einen Bericht über die Erreichung der Ziele, den Netzzustand, die Belastung und Auslastung der Infrastruktur sowie den Stand der Investitionen und des Einbezugs der Eisenbahnverkehrsunternehmen vor. Das BAV regelt die Einzelheiten der Berichterstattung.
+<sup>2</sup> Die Infrastrukturbetreiberinnen legen dem BAV periodisch einen Bericht über die Erreichung der Ziele, den Netzzustand, die Belastung und Auslastung der Infrastruktur sowie den Stand der Investitionen und des Einbezugs der Eisenbahnverkehrsunternehmen vor. Das BAV regelt die Einzelheiten der Berichterstattung. Es kann im Einzelfall eine weitergehende Gliederung verlangen oder Erleichterungen gewähren.[^45]
 
 <sup>3</sup> Das BAV kann die Berichte veröffentlichen.
 
@@ -473,19 +492,46 @@ Vereinbarungen über die Vorfinanzierung beschlossener Massnahmen müssen folgen
 
 <sup>3</sup> Es erstellt jährlich einen Bericht über den Stand des Ausbaus.
 
-# 7a. Abschnitt:[^25] Vertrag über Systemaufgaben
+# 7a. Abschnitt:[^46] Vertrag über Systemaufgaben
 
 ###### Art. 37a
 
 Der Vertrag über Systemaufgaben nach Artikel 37 EBG ist unbefristet. Er kann mit einer Frist von zwölf Monaten auf das Ende eines Kalenderjahres gekündigt werden.
 
+# 7b. Abschnitt:[^47] Rechnungslegung
+
+###### Art. 37b Veränderte Nutzungsdauer
+
+<sup>1</sup> Der Sparte Infrastruktur dürfen Abschreibungen nur bis zum Buchwert Null belastet werden.
+
+<sup>2</sup> Wird die Nutzungsdauer einer Anlage neu beurteilt, so ist der Restbuchwert über die neu festgelegte verbleibende Nutzungsdauer abzuschreiben.
+
+<sup>3</sup> Erträge und Aufwendungen, einschliesslich Restbuchwerte, aus Anlagenabgängen (Veräusserungserfolge) sind in der Sparte zu verbuchen, die die Kosten der Anlage getragen hat.
+
+<sup>4</sup> Im direkten Zusammenhang mit einer geplanten Erneuerung oder Erweiterung oder einem geplanten Ersatz vorhersehbare Veräusserungserträge der Sparte Infrastruktur sind im Investitionsplan separat aufzuführen.
+
+###### Art. 37c Gliederung der Erlöse und Kosten
+
+<sup>1</sup> Das BAV gibt die Gliederung der Erlöse und Kosten für die Betriebskosten- und Leistungsrechnung sowie für die Offerte vor.
+
+<sup>2</sup>
+
+In der Sparte Infrastruktur sind die Abgeltungen und allfällige der Infrastruktur gutgeschriebene Gewinne aus Nebengeschäften mindestens wie folgt separat auszuweisen:
+
+- a. Abgeltungen nach Artikel 51*b* EBG;
+- b. der Infrastruktur gutgeschriebene Gewinne aus Nebengeschäften.
+
+###### Art. 37d Reine Infrastrukturbetreiberinnen
+
+Für reine Infrastrukturbetreiberinnen gelten die Bestimmungen zur Rechnungslegung nach den Artikeln 2, 32 Absätze 1 und 5, 35, 59, 60 Absätze 3, 5 und 6, 61–63, 64 Absätze 2–3 und 66 ARPV[^48].
+
 # 8. Abschnitt: Investitionen in Seilbahnen
 
 ###### Art. 38
 
-<sup>1</sup> Für Investitionen in Seilbahnen, die von Bund und Kantonen Abgeltungen nach den Artikeln 28–31*c* PBG[^26] erhalten, können Finanzierungsvereinbarungen abgeschlossen werden. Diese sind bis zum Abschluss des Projekts gültig.
+<sup>1</sup> Für Investitionen in Seilbahnen, die von Bund und Kantonen Abgeltungen nach den Artikeln 28–31*c* PBG[^49] erhalten, können Finanzierungsvereinbarungen abgeschlossen werden. Diese sind bis zum Abschluss des Projekts gültig.
 
-<sup>2</sup> Als Investitionen in die Infrastruktur der Seilbahnen im Sinne von Artikel 18*a* Buchstabe b des Seilbahngesetzes vom 23. Juni 2006[^27] gelten 50 Prozent der Gesamtinvestition. Die Investitionsbeiträge werden à fonds perdu gewährt.
+<sup>2</sup> Als Investitionen in die Infrastruktur der Seilbahnunternehmen im Sinne von Artikel 16 Absatz 3 des Seilbahngesetzes vom 23. Juni 2006[^50] gelten 50 Prozent der Gesamtinvestition. Die Investitionsbeiträge werden à fonds perdu gewährt.[^51]
 
 # 9. Abschnitt: Schäden durch Naturereignisse
 
@@ -505,21 +551,21 @@ Die Beiträge, die der Bund aufgrund anderer Erlasse leistet, und die Leistungen
 
 <sup>3</sup> Es wacht über die bestimmungsgemässe Verwendung des Bundesbeitrags und prüft und genehmigt die Abrechnungen. Es kann in dringenden Fällen Vorschüsse gewähren.
 
-# 10. Abschnitt: Forschung[^28]
+# 10. Abschnitt: Forschung[^52]
 
 ###### Art. 42
 
-<sup>1</sup> Über Gesuche um Finanzierung von Forschung entscheidet das BAV. Es berücksichtigt dabei den Nutzen für den Werterhalt und den effizienten und sicheren Betrieb der Bahninfrastruktur sowie die Abgrenzung zu anderen Förderinstrumenten.[^29]
+<sup>1</sup> Über Gesuche um Finanzierung von Forschung entscheidet das BAV. Es berücksichtigt dabei den Nutzen für den Werterhalt und den effizienten und sicheren Betrieb der Bahninfrastruktur sowie die Abgrenzung zu anderen Förderinstrumenten.[^53]
 
 <sup>2</sup> Die Planungs- und Projektierungsarbeiten nach den Artikeln 48*a–*48*e* EBG gelten nicht als Forschung.
 
-<sup>3</sup> Die allgemeinen Fördergrundsätze nach Artikel 9 des Bundesgesetzes vom 14. Dezember 2012[^30] über die Förderung der Forschung und der Innovation sind anwendbar.
+<sup>3</sup> Die allgemeinen Fördergrundsätze nach Artikel 9 des Bundesgesetzes vom 14. Dezember 2012[^54] über die Förderung der Forschung und der Innovation sind anwendbar.
 
 # 11. Abschnitt: Schlussbestimmungen
 
 ###### Art. 43 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 4. November 2009[^31] über die Konzessionierung und Finanzierung der Eisenbahninfrastruktur wird aufgehoben.
+Die Verordnung vom 4. November 2009[^55] über die Konzessionierung und Finanzierung der Eisenbahninfrastruktur wird aufgehoben.
 
 ###### Art. 44 Übergangsbestimmungen
 
@@ -577,33 +623,57 @@ Anhang
 | Stettbach |  |
 
 [^1]: SR 742.101
-[^2]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
-[^3]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
-[^4]: Ausdruck gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^5]: Zweiter Satz eingefügt durch Ziff. I 3 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^6]: SR 814.011
-[^7]: SR 745.1
-[^8]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
-[^9]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
-[^10]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
-[^11]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
-[^12]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
-[^13]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
-[^14]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
-[^15]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
-[^16]: SR 742.140
-[^17]: SR 745.16
-[^18]: SR 745.1
-[^19]: Fassung gemäss Ziff. I 3 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^20]: Eingefügt durch Ziff. I 3 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^21]: Eingefügt durch Ziff. I 3 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^22]: Eingefügt durch Ziff. I 3 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^23]: SR 616.1
-[^24]: SR 745.1
-[^25]: Eingefügt durch Ziff. I 3 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
-[^26]: SR 745.1
-[^27]: SR 743.01
-[^28]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
-[^29]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
-[^30]: SR 420.1
-[^31]: [AS 2009 5981, 2013 1649]
+[^2]: SR 745.1
+[^3]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^4]: Eingefügt durch Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^5]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
+[^6]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^7]: Eingefügt durch Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^8]: Eingefügt durch Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^9]: Eingefügt durch Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^10]: Eingefügt durch Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^11]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^12]: Eingefügt durch Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^13]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^14]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^15]: Zweiter Satz eingefügt durch Ziff. I 3 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^16]: SR 814.011
+[^17]: SR 745.1
+[^18]: Ausdruck gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^19]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
+[^20]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
+[^21]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
+[^22]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
+[^23]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
+[^24]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
+[^25]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
+[^26]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
+[^27]: SR 742.140
+[^28]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^29]: SR 745.11
+[^30]: SR 745.16
+[^31]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^32]: SR 745.1
+[^33]: Fassung gemäss Ziff. I 3 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^34]: Eingefügt durch Ziff. I 3 der OBI-Verordnung vom 13. Mai 2020 (AS 2020 1915). Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^35]: Eingefügt durch Ziff. I 3 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^36]: Eingefügt durch Ziff. I 3 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^37]: SR 616.1
+[^38]: SR 745.1
+[^39]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^40]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^41]: Aufgehoben durch Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, mit Wirkung seit 1. Jan. 2025 (AS 2024 609).
+[^42]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^43]: Eingefügt durch Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^44]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^45]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^46]: Eingefügt durch Ziff. I 3 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
+[^47]: Eingefügt durch Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^48]: SR 745.16
+[^49]: SR 745.1
+[^50]: SR 743.01
+[^51]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^52]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
+[^53]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
+[^54]: SR 420.1
+[^55]: [AS 2009 5981, 2013 1649]

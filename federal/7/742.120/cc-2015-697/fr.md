@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/697"
 title: "Ordonnance du 14 octobre 2015 sur les concessions, la planification et le financement de l'infrastructure ferroviaire (OCPF)"
 short: "OCPF"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-697-20210101-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-697-20250101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance <br>sur les concessions, la planification et le financement de l’in
 
 (OCPF)
 
-du 14 octobre 2015 (Etat le 1<sup>er</sup> janvier 2021)
+du 14 octobre 2015 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
-vu les art. 1, al. 3, 6, 8, 9*b*, 57, al. 3, et 97 de la loi fédérale du 20 décembre 1957 sur les chemins de fer (LCdF)[^1],[^2]
+vu les art. 1, al. 3, 6, 8, 9*b*, 57, al. 3, et 97 de la loi fédérale du 20 décembre 1957 sur les chemins de fer (LCdF)[^1], <br>vu l’art. 35, al. 3, de la loi du 20 mars 2009 sur le transport de voyageurs (LTV)[^2],[^3]
 
 arrête:
 
@@ -35,23 +35,34 @@ La présente ordonnance régit:
 - c. la planification du maintien de la qualité des infrastructures;
 - d. la planification de l’aménagement de l’infrastructure;
 - e. le financement de l’exploitation, du maintien de la qualité et de l’aménagement de l’infrastructure;
+- e<sup>bis</sup>.[^4] la présentation des comptes;
 - f. le financement des investissements dans les installations de transport à câbles;
 - g. l’allocation d’aides financières en cas de dégâts considérables dus aux phénomènes naturels;
-- h.[^3] le financement de la recherche.
+- h.[^5] le financement de la recherche.
 
-###### Art. 2 Séparation du transport et de l’infrastructure: portée
+###### Art. 2 Séparation du secteur Infrastructure des autres secteurs: portée[^6]
 
 <sup>1</sup> Les installations de l’infrastructure et le financement y relatif sont présentés séparément des autres secteurs dans le bilan des gestionnaires d’infrastructure.
 
 <sup>2</sup> L’Office fédéral des transports (OFT) peut obliger les gestionnaires d’infrastructure à séparer les fonds d’investissement destinés à l’infrastructure des autres liquidités.
 
-###### Art. 3 Séparation du transport et de l’infrastructure: comptes par secteurs
+<sup>3</sup> Le secteur Infrastructure et les autres secteurs de l’entreprise sont complètement séparés dans le compte des immobilisations et des amortissements, ainsi que dans le compte des investissements, ou structurés à l’aide de totaux intermédiaires de sorte que la séparation soit visible.[^7]
 
-<sup>1</sup> L’OFT peut obliger les gestionnaires d’infrastructure à subdiviser leur secteur d’infrastructure en tronçons et en nœuds.
+<sup>4</sup> Les valeurs d’acquisition et les valeurs comptables du secteur Infrastructure sont présentées séparément dans le bilan ou dans l’annexe des comptes annuels.[^8]
+
+<sup>5</sup> Les amortissements du secteur Infrastructure sont présentés séparément dans le compte de résultat ou dans l’annexe des comptes annuels. Les entreprises qui ne tiennent pas de comptabilité analytique structurent leur compte de résultat de sorte que la séparation visée à l’al. 3 soit visible.[^9]
+
+<sup>6</sup> Le compte des immobilisations et des amortissements doit être au moins structuré par catégorie d’installation et type d’installation principale.[^10]
+
+###### Art. 3 Séparation du secteur Infrastructure des autres secteurs: comptes par secteurs[^11]
+
+<sup>1</sup> L’OFT peut obliger les gestionnaires d’infrastructure à subdiviser le secteur Infrastructure en tronçons et en nœuds.[^12]
 
 <sup>2</sup> Les compensations accordées au titre des prestations autres que l’accès au réseau et qui sont fournies avec le personnel et les installations de l’infrastructure sont considérées comme des produits annexes. Elles doivent au moins couvrir les coûts marginaux. Sont également considérées comme des produits annexes de l’infrastructure les compensations accordées au titre de l’utilisation d’ouvrages, d’installations, en particulier de biens-fonds, et d’aménagements au sens des art. 34 et 35 LCdF.
 
 <sup>3</sup> Si les exigences requises aux al. 1 et 2 ne peuvent être satisfaites autrement, les gestionnaires d’infrastructure doivent tenir un compte des coûts d’exploitation et un compte des prestations. Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) règle les modalités de la tenue des comptes.
+
+<sup>3bis</sup> <sup></sup>Lorsque la comptabilité analytique d’une entreprise comporte un secteur Infrastructure, les exigences de l’art. 66, al. 3, LCdF sont considérées comme remplies.[^13]
 
 <sup>4</sup> L’OFT peut exempter des gestionnaires d’infrastructure étrangers de l’obligation de tenir des comptes par secteurs si les coûts non couverts des tronçons concernés sont attestés par un autre moyen.
 
@@ -68,14 +79,20 @@ Les investissements dans le maintien de la qualité des infrastructures servent:
 - a. au renouvellement ordinaire;
 - b. au respect de prescriptions légales et de standards déterminants;
 - c. à la conservation de la capacité du réseau, à la stabilité de l’horaire et aux solutions efficientes pour le maintien de la qualité des infrastructures;
-- d. à la maîtrise de l’évolution de la demande sans trains-kilomètres supplémentaires en transport de voyageurs ou de marchandises;
+- d.[^14]
+  à la maîtrise de l’évolution de la demande:
+  - 1. sans trains-kilomètres supplémentaires en transport de voyageurs,
+  - 2. sans sillons supplémentaires en transport de marchandises;
 - e. à l’adaptation de l’alimentation électrique, des systèmes d’information et des dispositifs de communication aux exigences du trafic.
 
 <sup>2</sup>
 
 Les investissements dans l’aménagement servent:
 
-- a. à l’augmentation de la capacité en vue de trains-kilomètres supplémentaires en transport de voyageurs ou de marchandises;
+- a.[^15]
+  à l’augmentation de la capacité:
+  - 1. en vue de trains-kilomètres supplémentaires en transport de voyageurs,
+  - 2. en vue de sillons supplémentaires en transport de marchandises;
 - b. à la réduction du temps de parcours.
 
 <sup>3</sup> Si les mesures destinées au flux des personnes dans les gares énumérées à l’annexe entraînent des investissements de plus de dix millions de francs, elles sont considérées comme un aménagement.
@@ -99,7 +116,7 @@ Le processus de pilotage comprend notamment:
 
 <sup>1</sup> Les conventions de prestations, les rapports sur l’état du réseau et les plans d’investissement des gestionnaires d’infrastructure et des sociétés de construction sont publics.
 
-<sup>2</sup> L’OFT les rend accessibles de manière appropriée. Il se concerte avec le service d’attribution des sillons en ce qui concerne la publication des plans d’investissement des gestionnaires d’infrastructure.[^4]
+<sup>2</sup> L’OFT les rend accessibles de manière appropriée. Il se concerte avec le service d’attribution des sillons en ce qui concerne la publication des plans d’investissement des gestionnaires d’infrastructure.[^16]
 
 <sup>3</sup> Il peut publier les dossiers et documents visés aux art. 27 et 31.
 
@@ -130,7 +147,7 @@ Les demandes d’octroi ou d’extension de la concession doivent comprendre:
   - 2. un profil en long à l’échelle 1:25 000 avec indication des stations et du kilométrage,
   - 3. des données sur l’écartement des voies et leur nombre, les déclivités, le rayon minimal, le genre de traction et le système de courant;
 - c. des indications sur les liens du projet avec les plans sectoriels et les conceptions de la Confédération, les plans directeurs cantonaux ainsi que les plans d’affectation et les plans directeurs communaux, mais aussi, le cas échéant, avec les projets de développement régionaux;
-- d. un rapport sur les répercussions de l’installation sur l’environnement au sens des art. 7 à 11 de l’ordonnance du 19 octobre 1988 relative à l’étude de l’impact sur l’environnement[^5] (1<sup>er</sup> niveau);
+- d. un rapport sur les répercussions de l’installation sur l’environnement au sens des art. 7 à 11 de l’ordonnance du 19 octobre 1988 relative à l’étude de l’impact sur l’environnement[^17] (1<sup>er</sup> niveau);
 - e.
   un calcul de rentabilité assorti:
   - 1. d’un plan d’investissement,
@@ -200,7 +217,7 @@ Sont notamment déterminants:
 
 - a. les coûts et les recettes de l’infrastructure;
 - b. les coûts et les recettes du transport;
-- c. les critères visés à l’art. 31*a*, al. 3, de la loi du 20 mars 2009 sur le transport de voyageurs (LTV)[^6];
+- c. les critères visés à l’art. 31*a*, al. 3, de la loi du 20 mars 2009 sur le transport de voyageurs (LTV)[^18];
 - d. le taux d’utilisation des lignes aux heures de pointe;
 - e. les effets sur la qualité de la desserte en transport de voyageurs et de marchandises.
 
@@ -222,7 +239,7 @@ Sont notamment déterminants:
 
 <sup>4</sup> L’OFT coordonne les projets d’offre, les adapte si nécessaire et charge les entreprises ferroviaires de développer les mesures requises sur l’infrastructure et sur le matériel roulant. Il évalue chacune des mesures, les priorise et les classe par degrés d’urgence.
 
-<sup>5</sup> Il élabore un projet d’offre pour le transport de voyageurs et de marchandises à partir de mesures sélectionnées dans le premier degré d’urgence. Les mesures infrastructurelles nécessaires à cet effet forment une étape d’aménagement.[^7]
+<sup>5</sup> Il élabore un projet d’offre pour le transport de voyageurs et de marchandises à partir de mesures sélectionnées dans le premier degré d’urgence. Les mesures infrastructurelles nécessaires à cet effet forment une étape d’aménagement.[^19]
 
 ###### Art. 17 Modification de mesures
 
@@ -232,18 +249,18 @@ Les mesures déjà décidées, mais non encore exécutées, sont modifiables lor
 
 Le rapport sur la prochaine étape d’aménagement contient notamment:
 
-- a.[^8] le projet d’offre visé à l’art. 16, al. 5, y compris une présentation graphique du plan d’utilisation du réseau ferroviaire aux heures où le nombre de sillons est le plus élevé de la journée et de la semaine, avec un complément d’informations déterminantes par tronçon;
+- a.[^20] le projet d’offre visé à l’art. 16, al. 5, y compris une présentation graphique du plan d’utilisation du réseau ferroviaire aux heures où le nombre de sillons est le plus élevé de la journée et de la semaine, avec un complément d’informations déterminantes par tronçon;
 - b. des indications sur les conditions-cadre de la mobilité, notamment les scénarios d’évolution démographique, les prévisions du trafic et les critères de qualification et d’évaluation;
 - c. des indications sur l’évolution des trafics grandes lignes, régional et marchandises;
 - d. une liste des mesures d’aménagement de l’infrastructure indiquant leurs coûts et leur utilité.
 
-# Section 4a Stratégie d’utilisation du réseau[^9]
+# Section 4a Stratégie d’utilisation du réseau[^21]
 
-###### Art. 19[^10] Base
+###### Art. 19[^22] Base
 
 La stratégie d’utilisation du réseau visée à l’art. 9*b* LCdF se fonde sur les étapes d’aménagement décidées.
 
-###### Art. 19a[^11] Contenu
+###### Art. 19a[^23] Contenu
 
 <sup>1</sup> La stratégie d’utilisation du réseau définit, pour une étape d’aménagement, l’utilisation des sillons planifiée par heure-type.
 
@@ -262,15 +279,15 @@ Elle indique l’utilisation des sillons par les types de transport suivants:
 
 <sup>5</sup> Elle peut contenir des indications spécifiques aux différents tronçons et importantes pour l’utilisation d’un sillon.
 
-###### Art. 19b[^12] Force obligatoire
+###### Art. 19b[^24] Force obligatoire
 
 La stratégie d’utilisation du réseau a force obligatoire pour les gestionnaires de l’infrastructure et les autorités concernées.
 
-###### Art. 19c[^13] Adaptations de portée mineure
+###### Art. 19c[^25] Adaptations de portée mineure
 
 L’OFT peut apporter des adaptations de portée mineure à la stratégie d’utilisation du réseau.
 
-###### Art. 19d[^14] Publication
+###### Art. 19d[^26] Publication
 
 L’OFT publie la stratégie d’utilisation du réseau sous forme électronique.
 
@@ -293,7 +310,7 @@ Peuvent également faire l’objet du financement:
 
 <sup>2</sup> Le financement de l’aménagement est régi par des conventions de mise en œuvre telles que visées à l’art. 48*f* LCdF. Ces conventions sont valables jusqu’à l’achèvement des projets.
 
-<sup>3</sup> Les ressources sont prélevées sur le fonds d’infrastructure ferroviaire conformément à la loi du 21 juin 2013 sur le fonds d’infrastructure ferroviaire[^15]. Les projets déjà commencés ont priorité sur les nouveaux projets.
+<sup>3</sup> Les ressources sont prélevées sur le fonds d’infrastructure ferroviaire conformément à la loi du 21 juin 2013 sur le fonds d’infrastructure ferroviaire[^27]. Les projets déjà commencés ont priorité sur les nouveaux projets.
 
 ###### Art. 22 Tronçons de desserte capillaire
 
@@ -301,8 +318,8 @@ Peuvent également faire l’objet du financement:
 
 Sont considérés comme tronçons de desserte capillaire exclus des prestations fédérales conformément à l’art. 49 LCdF les tronçons:
 
-- a. qui font majoritairement l’objet d’offres conformément aux art. 3 ou 7, al. 7, de l’ordonnance du 11 novembre 2009 sur l’indemnisation du trafic régional de voyageurs[^16];
-- b. dont la plupart des arrêts ne sont pas plus éloignés les uns des autres de plus de 1,5 km et ne desservent pas d’autres localités.
+- a.[^28] qui font majoritairement l’objet d’offres conformément aux art. 5, al. 4, de l’ordonnance du 4 novembre 2009 sur le transport de voyageurs[^29] ou 8, al. 7, de l’ordonnance du 16 octobre 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs (OITRV)[^30];
+- b.[^31] dont la plupart des arrêts ne sont pas éloignés de plus de 1,5 km les uns des autres et ne raccordent pas d’autres localités au réseau ferroviaire.
 
 <sup>2</sup> Les tronçons de desserte capillaire sont déterminés lors de l’octroi de la concession ou sur demande d’un canton avant la conclusion de la convention de prestations.
 
@@ -310,11 +327,11 @@ Sont considérés comme tronçons de desserte capillaire exclus des prestations 
 
 <sup>1</sup> La clé de calcul des participations cantonales aux mises de fond visées à l’art. 57, al. 1, LCdF pondère à égalité les voyageurs-kilomètres et les trains-kilomètres commandés conjointement par la Confédération et les cantons en transport régional des voyageurs.
 
-<sup>2</sup> L’OFT calcule annuellement les participations pour l’année de contribution suivante en se fondant sur les données planifiées des conventions de prestations conformément à l’art. 31*a* LTV[^17] qui ont été signées pour l’année précédente. Ce faisant, il tient compte des offres de prestations sur les tronçons et les sections bénéficiant de contributions d’infrastructure issues du fonds d’infrastructure ferroviaire. Il communique le résultat du calcul pour l’année de contribution suivante aux cantons à la fin février.
+<sup>2</sup> L’OFT calcule annuellement les participations pour l’année de contribution suivante en se fondant sur les données planifiées des conventions de prestations conformément à l’art. 31*a* LTV[^32] qui ont été signées pour l’année précédente. Ce faisant, il tient compte des offres de prestations sur les tronçons et les sections bénéficiant de contributions d’infrastructure issues du fonds d’infrastructure ferroviaire. Il communique le résultat du calcul pour l’année de contribution suivante aux cantons à la fin février.
 
 <sup>3</sup> Une fois par trimestre, la mise de fond est portée au débit du compte courant du canton concerné auprès de la Banque nationale suisse.
 
-###### Art. 24 Plan d’investissement et participation[^18]
+###### Art. 24 Plan d’investissement et participation[^33]
 
 <sup>1</sup> Les gestionnaires d’infrastructure présentent à l’OFT une fois par an leur plan d’investissement mis à jour et concerté avec les entreprises de transport ferroviaire. Ce plan contient des informations au moins pour les cinq années suivantes.
 
@@ -322,25 +339,25 @@ Sont considérés comme tronçons de desserte capillaire exclus des prestations 
 
 <sup>3</sup> Les coûts du projet doivent être attestés pour chaque groupe d’installations normé. L’OFT peut accorder des allégements.
 
-<sup>4</sup> Le gestionnaire d’infrastructure fournit aux entreprises qui souhaitent exercer leur droit de participation en vertu de l’art. 37*a* LCdF les renseignements nécessaires sur les projets qui figurent dans le plan d’investissement. Sur demande, il leur explique pourquoi certains investissements n’ont pas été intégrés au plan d’investissement.[^19]
+<sup>4</sup> Le gestionnaire d’infrastructure fournit aux entreprises qui souhaitent exercer leur droit de participation en vertu de l’art. 37*a* LCdF les renseignements nécessaires sur les projets qui figurent dans le plan d’investissement. Sur demande, il leur explique pourquoi certains investissements n’ont pas été intégrés au plan d’investissement. Les réponses du gestionnaire d’infrastructure aux demandes sont fournies par écrit à tous les raccordés et à toutes les entreprises de transport ferroviaires concernés.[^34]
 
-<sup>5</sup> Les entreprises peuvent soumettre leurs revendications non prises en compte à l’OFT pour décision. L’OFT statue définitivement.[^20]
+<sup>5</sup> Les entreprises peuvent soumettre leurs revendications non prises en compte à l’OFT pour décision. L’OFT statue définitivement.[^35]
 
-<sup>6</sup> En cas de litige concernant le non-respect du droit de participation, l’examen du contenu des projets d’investissement est exclu. La Commission des chemins de fer (RailCom) statue définitivement.[^21]
+<sup>6</sup> En cas de litige concernant le non-respect du droit de participation, l’examen du contenu des projets d’investissement est exclu. La Commission des chemins de fer (RailCom) statue définitivement.[^36]
 
 ###### Art. 25 Formes de financement
 
 <sup>1</sup> A la fin de chaque année, la partie des fonds d’investissements visés aux art. 51*b* et 58*a* LCdF et qui correspond aux amortissements effectifs, y compris les amortissements directs, est comptabilisée au titre de l’indemnité. Les fonds résiduels sont convertis au 31 décembre en prêts sans intérêt, conditionnellement remboursables.
 
-<sup>2</sup> L’OFT exige le remboursement des prêts dans les cas prévus par l’art. 51*b*, al. 2, LCdF et par l’art. 29 de la loi du 5 octobre 1990 sur les subventions[^22].
+<sup>2</sup> L’OFT exige le remboursement des prêts dans les cas prévus par l’art. 51*b*, al. 2, LCdF et par l’art. 29 de la loi du 5 octobre 1990 sur les subventions[^37].
 
 <sup>3</sup> L’OFT décide s’il veut renoncer à des remboursements de prêts ou à leur conversion en capital propre dans les conditions visées à l’art. 51*b*, al. 3, LCdF. Lorsque les montants dépassent dix millions de francs, il agit après accord avec l’Administration fédérale des finances.
 
 ###### Art. 26 Conventions de collaboration entre entreprises de transport
 
-<sup>1</sup> Dans les conventions sur les rémunérations versées au titre de l’utilisation d’ouvrages, d’installations – en particulier de biens-fonds et de points de vente –, et d’équipements (art. 34, al. 2, et 35 LCdF), les entreprises de transport prennent en considération les intérêts des commanditaires des prestations de transport visées à l’art. 28 LTV[^23].
+<sup>1</sup> Dans les conventions sur les rémunérations versées au titre de l’utilisation d’ouvrages, d’installations – en particulier de biens-fonds et de points de vente –, et d’équipements (art. 34, al. 2, et 35 LCdF), les entreprises de transport prennent en considération les intérêts des commanditaires des prestations de transport visées à l’art. 28 LTV[^38].
 
-<sup>2</sup> Elles conviennent en particulier de compensations qui, en plus de l’imputation des coûts financiers, prévoient un intérêt calculé. Ce dernier ne s’élève généralement pas à plus de cinq francs par mètre carré et par an.
+<sup>2</sup> Elles conviennent de compensations qui couvrent intégralement les coûts visés à l’art. 64 LCdF et qui ne peuvent pas contenir d’intérêt calculé.[^39]
 
 # Section 6 Financement de l’exploitation et du maintien de la qualité des infrastructures
 
@@ -354,13 +371,15 @@ L’offre comprend notamment les documents suivants:
 
 - a. une description qualitative et quantitative de l’offre de prestations prenant en compte les impératifs généraux de la planification de l’infrastructure;
 - b. la planification à moyen terme et le plan d’investissement;
-- c. les valeurs-cibles proposées des indicateurs de mesure des prestations;
+- c.[^40] les valeurs-cibles proposées pour les chiffres-clés servant à mesurer les prestations;
 - d. le cas échéant, des justifications pour les écarts par rapport aux planifications antérieures et aux derniers comptes annuels;
-- e. le rapport annuel sur l’état du réseau de l’année précédente;
-- f. un récapitulatif des coûts planifiés;
+- e.[^41] …
+- f.[^42] un récapitulatif des recettes et coûts planifiés;
 - g. une confirmation du respect des prescriptions financières et fonctionnelles.
 
 <sup>3</sup> Les documents doivent être remis sous forme électronique, interprétable par ordinateur.
+
+<sup>4</sup> L’OFT règle le degré de détails des documents. Dans des cas particuliers, l’OFT peut demander une structure plus détaillée ou accorder des allègements.[^43]
 
 ###### Art. 28 Teneur de la convention sur les prestations
 
@@ -370,7 +389,7 @@ La convention sur les prestations visée à l’art. 51 LCdF contient:
 - b. les objectifs prescrits;
 - c. la description des prestations à fournir, notamment des investissements à effectuer et de leur financement;
 - d. l’allocation des parts annuelles des indemnités d’exploitation et des contributions d’investissement de la Confédération;
-- e. les indicateurs et leurs valeurs-cibles servant à mesurer la réalisation des objectifs;
+- e.[^44] les chiffres-clés et leurs valeurs-cibles servant à mesurer la réalisation des objectifs;
 - f. les prescriptions relatives à l’établissement de rapports (art. 31).
 
 ###### Art. 29 Modification de la convention sur les prestations
@@ -389,7 +408,7 @@ Les cantons ou des tiers peuvent convenir avec une entreprise ferroviaire d’an
 
 <sup>1</sup> L’OFT a le droit de consulter les documents et les données des gestionnaires d’infrastructure concernant le secteur Infrastructure.
 
-<sup>2</sup> Les gestionnaires d’infrastructure remettent périodiquement à l’OFT un rapport sur les objectifs atteints, sur l’état du réseau, sur la sollicitation et le taux d’utilisation de l’infrastructure, ainsi que sur l’avancement des investissements et sur la collaboration des entreprises de transport ferroviaire. L’OFT règle les détails de l’établissement des rapports.
+<sup>2</sup> Les gestionnaires d’infrastructure remettent périodiquement à l’OFT un rapport sur les objectifs atteints, sur l’état du réseau, sur la sollicitation et le taux d’utilisation de l’infrastructure, ainsi que sur l’avancement des investissements et sur la collaboration des entreprises de transport ferroviaire. L’OFT règle les détails de l’établissement des rapports. Il peut, au cas par cas, demander une structure plus détaillée ou accorder des allègements.[^45]
 
 <sup>3</sup> L’OFT peut publier les rapports.
 
@@ -473,19 +492,46 @@ Les conventions sur le financement préalable de mesures décidées doivent resp
 
 <sup>3</sup> Il dresse annuellement un rapport sur l’avancement de l’aménagement.
 
-# Section 7a[^24] Contrat concernant les tâches systémiques
+# Section 7a[^46] Contrat concernant les tâches systémiques
 
 ###### Art. 37a
 
 Le contrat concernant les tâches systémiques visées à l’art. 37 LCdF a une durée indéterminée. Il peut être résilié pour la fin d’une année civile moyennant un délai de douze mois.
 
+# Section 7b[^47] Présentation des comptes
+
+###### Art. 37b Modification de la durée d’utilisation
+
+<sup>1</sup> Les amortissements ne peuvent être imputés au secteur Infrastructure que jusqu’à concurrence d’une valeur comptable nulle.
+
+<sup>2</sup> Si la durée d’utilisation d’une installation est réévaluée, la valeur comptable résiduelle est amortie en fonction de la durée d’utilisation restante ainsi calculée.
+
+<sup>3</sup> Les produits, les charges et les valeurs comptables résiduelles résultant de la liquidation d’installations (résultats d’aliénations) sont comptabilisés dans le secteur qui a supporté les coûts de ces installations.
+
+<sup>4</sup> Les produits d’aliénations prévisibles du secteur Infrastructure et se rapportant directement à une rénovation, à une extension ou à un remplacement planifié sont mentionnés séparément dans le plan d’investissement.
+
+###### Art. 37c Structuration des recettes et des coûts
+
+<sup>1</sup> L’OFT prescrit la structuration des recettes et des coûts pour la comptabilité analytique ainsi que pour l’offre.
+
+<sup>2</sup>
+
+Dans le secteur Infrastructure, les indemnités et les éventuels bénéfices d’activités annexes imputés à l’infrastructure sont présentés séparément au moins selon la structure suivante:
+
+- a. indemnités selon l’art. 51*b* LCdF;
+- b. bénéfices des activités annexes imputés à l’infrastructure.
+
+###### Art. 37d Simples gestionnaires d’infrastructure
+
+Les simples gestionnaires d’infrastructure sont régis par les dispositions relatives à la présentation des comptes des art. 2, 32, al. 1 et 5, 35, 59, 60, al. 3, 5 et 6, 61 à 63, 64, al. 2 à 3, et 66 OITRV[^48].
+
 # Section 8 Investissements dans les installations de transport à câbles
 
 ###### Art. 38
 
-<sup>1</sup> Les investissements dans les installations de transport à câbles indemnisées par la Confédération et les cantons conformément aux art. 28 à 31*c* LTV[^25] peuvent faire l’objet de conventions de financement. Ces conventions sont valables jusqu’à l’achèvement du projet.
+<sup>1</sup> Les investissements dans les installations de transport à câbles indemnisées par la Confédération et les cantons conformément aux art. 28 à 31*c* LTV[^49] peuvent faire l’objet de conventions de financement. Ces conventions sont valables jusqu’à l’achèvement du projet.
 
-<sup>2</sup> Sont considérés comme investissements dans l’infrastructure des installations de transport à câbles au sens de l’art. 18*a*, let. b, de la loi du 23 juin 2006 sur les installations à câbles[^26] 50 % d’un investissement global. Les contributions d’investissement sont versées à fonds perdus.
+<sup>2</sup> Sont considérés comme investissements dans l’infrastructure des entreprises de transport à câbles au sens de l’art. 16, al. 3, de la loi du 23 juin 2006 sur les installations à câbles (LICa)[^50] 50 % d’un investissement global. Les contributions d’investissement sont versées à fonds perdu.[^51]
 
 # Section 9 Dégâts dus aux phénomènes naturels
 
@@ -505,21 +551,21 @@ Les contributions allouées par la Confédération en vertu d’autres actes lé
 
 <sup>3</sup> Il veille à ce que la contribution fédérale soit utilisée conformément aux prescriptions; par ailleurs, il examine et approuve les décomptes. En cas d’urgence, il peut accorder des avances.
 
-# Section 10 Recherche[^27]
+# Section 10 Recherche[^52]
 
 ###### Art. 42
 
-<sup>1</sup> L’OFT statue sur les demandes de financement de la recherche. Ce faisant, il tient compte de leur utilité pour la conservation de la valeur et pour l’efficience et la sécurité de l’infrastructure ferroviaire ainsi que de la délimitation par rapport à d’autres instruments d’encouragement.[^28]
+<sup>1</sup> L’OFT statue sur les demandes de financement de la recherche. Ce faisant, il tient compte de leur utilité pour la conservation de la valeur et pour l’efficience et la sécurité de l’infrastructure ferroviaire ainsi que de la délimitation par rapport à d’autres instruments d’encouragement.[^53]
 
 <sup>2</sup> Les travaux de planification visés aux art. 48*a*à 48*e* LCdF ne sont pas considérés comme des travaux de recherche.
 
-<sup>3</sup> Les principes généraux d’encouragement énoncés à l’art. 9 de la loi fédérale du 14 décembre 2012 sur l’encouragement de la recherche et de l’innovation[^29] sont applicables.
+<sup>3</sup> Les principes généraux d’encouragement énoncés à l’art. 9 de la loi fédérale du 14 décembre 2012 sur l’encouragement de la recherche et de l’innovation[^54] sont applicables.
 
 # Section 11 Dispositions finales
 
 ###### Art. 43 Abrogation d’un autre acte
 
-L’ordonnance du 4 novembre 2009 sur les concessions et le financement de l’infrastructure ferroviaire[^30] est abrogée.
+L’ordonnance du 4 novembre 2009 sur les concessions et le financement de l’infrastructure ferroviaire[^55] est abrogée.
 
 ###### Art. 44 Dispositions transitoires
 
@@ -577,32 +623,57 @@ Annexe
 | Stettbach |  |
 
 [^1]: RS 742.101
-[^2]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
-[^3]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
-[^4]: Phrase introduite par le ch. I 3 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
-[^5]: RS 814.011
-[^6]: RS 745.1
-[^7]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
-[^9]: Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
-[^11]: Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
-[^12]: Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
-[^13]: Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
-[^14]: Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
-[^15]: RS 742.140
-[^16]: RS 745.16
-[^17]: RS 745.1
-[^18]: Nouvelle teneur selon le ch. I 3 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
-[^19]: Introduit par le ch. I 3 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
-[^20]: Introduit par le ch. I 3 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
-[^21]: Introduit par le ch. I 3 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
-[^22]: RS 616.1
-[^23]: RS 745.1
-[^24]: Introduite par le ch. I 3 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1915).
-[^25]: RS 745.1
-[^26]: RS 743.01
-[^27]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
-[^29]: RS 420.1
-[^30]: [RO 2009 5981, 2013 1649]
+[^2]: RS 745.1
+[^3]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^4]: Introduite par l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
+[^6]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^7]: Introduit par l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^8]: Introduit par l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^9]: Introduit par l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^10]: Introduit par l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^11]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^12]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^13]: Introduit par l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^14]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^15]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^16]: Phrase introduite par le ch. I 3 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
+[^17]: RS 814.011
+[^18]: RS 745.1
+[^19]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
+[^21]: Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
+[^23]: Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
+[^24]: Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
+[^25]: Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
+[^26]: Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
+[^27]: RS 742.140
+[^28]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^29]: RS 745.11
+[^30]: RS 745.16
+[^31]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^32]: RS 745.1
+[^33]: Nouvelle teneur selon le ch. I 3 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
+[^34]: Introduit par le ch. I 3 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire (RO 2020 1915). Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^35]: Introduit par le ch. I 3 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
+[^36]: Introduit par le ch. I 3 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
+[^37]: RS 616.1
+[^38]: RS 745.1
+[^39]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^40]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^41]: Abrogée par l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, avec effet au 1er janv. 2025 (RO 2024 609).
+[^42]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^43]: Introduit par l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^44]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^45]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^46]: Introduite par le ch. I 3 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1915).
+[^47]: Introduite par l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^48]: RS 745.16
+[^49]: RS 745.1
+[^50]: RS 743.01
+[^51]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4159).
+[^54]: RS 420.1
+[^55]: [RO 2009 5981, 2013 1649]
