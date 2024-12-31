@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.111"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2024-10-01"
-source: "https://www.lexfind.ch/tolv/245903/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249353/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14324"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 zum Einführungsgesetz zur Bundesgesetzgebung über die
 Krankenversicherung
-vom 12. Dezember 1995 (Stand 1. Oktober 2024)
+vom 12. Dezember 1995 (Stand 1. Januar 2025)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
@@ -41,9 +41,9 @@ a) die Überwachung der Einhaltung der Versicherungspflicht;3
 b) die Überwachung des Vollzugs der Prämienverbilligung4, die Abrechnung des
 Bundesbeitrags für die Prämienverbilligung und der Prämienverbilligung mit
 der Sozialversicherungsanstalt;
-c)* die Führung der Spitalliste;5
+c)* …
 d)* die Zulassung und die Beaufsichtigung von Leistungserbringern im Bereich
-der ambulanten Krankenpflege.6
+der ambulanten Krankenpflege.5
 2
 
 1
@@ -51,7 +51,6 @@ der ambulanten Krankenpflege.6
 3
 4
 5
-6
 
 sGS 331.11.
 nGS 31–8; nGS 34–28; nGS 37–28; nGS 40–43; nGS 42–68. Im Amtsblatt veröffentlicht am
@@ -59,33 +58,26 @@ nGS 31–8; nGS 34–28; nGS 37–28; nGS 40–43; nGS 42–68. Im Amtsblatt ver
 Art. 6 Abs. 1 des BG über die Krankenversicherung vom 18. März 1994, SR 832.10.
 Art. 65 Abs. 1 und Art. 66 des BG über die Krankenversicherung vom 18. März 1994,
 SR 832.10.
-Art. 39 Abs. 1 Bst. e des BG über die Krankenversicherung vom 18. März 1994, 832.10.
 Art. 36 und Art. 38 des BG über die Krankenversicherung vom 18. März 1994, 832.10.
 
 nGS 31–8
 
 331.111
 Art. 2*
-1
 
-b) Departement des Innern
-
-Das Departement des Innern führt die Liste der Pflegeheime.7
+…
 
 Art. 2a*
 
-c) Verwaltungsrekurskommission
-
-Verfügungen nach Art. 1 Abs. 2 Bst. d dieses Erlasses können mit Rekurs bei der
-Verwaltungsrekurskommission angefochten werden.
-1
+…
 
 Art. 3
-1
 
 Ausstand
 
-Der Leistungserbringer meldet seinen Ausstand8 dem Gesundheitsdepartement.
+1
+
+Der Leistungserbringer meldet seinen Ausstand6 dem Gesundheitsdepartement.
 
 Das Gesundheitsdepartement veröffentlicht den Ausstand eines Leistungserbringers im kantonalen Amtsblatt.
 2
@@ -123,23 +115,23 @@ Das Einwohneramt meldet der Kontrollstelle innert acht Tagen neu zugezogene
 Personen und Neugeborene.
 1
 
-7
-8
-
-2
-
-Art. 39 Abs. 3 des BG über die Krankenversicherung vom 18. März 1994, SR 832.10.
-Art. 44 Abs. 2 des BG über die Krankenversicherung vom 18. März 1994, SR 832.10.
-
-331.111
 Art. 5bis*
 
 2. der kantonalen Stelle
 
-Die zuständige kantonale Stelle9 meldet der Kontrollstelle die Grenzgänger mit
+Die zuständige kantonale Stelle7 meldet der Kontrollstelle die Grenzgänger mit
 zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union.*
 1
 
+6
+7
+
+2
+
+Art. 44 Abs. 2 des BG über die Krankenversicherung vom 18. März 1994, SR 832.10.
+Amt für Wirtschaft.
+
+331.111
 Art. 6*
 
 c) Registrierung
@@ -154,19 +146,19 @@ Art. 7
 
 Ausnahme von der Versicherungspflicht
 
-Wer eine Ausnahme von der Versicherungspflicht10 beansprucht, reicht das Gesuch der Kontrollstelle ein.
+Wer eine Ausnahme von der Versicherungspflicht8 beansprucht, reicht das Gesuch der Kontrollstelle ein.
 1
 
 Art. 8
 
 Freiwillige Versicherung
 
-Wer sich freiwillig der Versicherung unterstellt11, reicht das Gesuch der Kontrollstelle seines Wohnortes ein.
+Wer sich freiwillig der Versicherung unterstellt9, reicht das Gesuch der Kontrollstelle seines Wohnortes ein.
 1
 
 2
 
-Grenzgänger reichen das Gesuch12 der Kontrollstelle am Arbeitsort ein.
+Grenzgänger reichen das Gesuch10 der Kontrollstelle am Arbeitsort ein.
 
 2. Prämienverbilligung
 Art. 9*
@@ -188,12 +180,17 @@ des Jahres, für das die Prämienverbilligung beansprucht wird.*
 
 …*
 
+Massgebend für die Anspruchsberechtigung auf Prämienverbilligung für Personen, die nach dem 1. Januar aus dem Ausland in den Kanton ziehen, sind die persönlichen und familiären Verhältnisse zum Zeitpunkt der Antragstellung.*
+3
+
+4
+
+…*
+
+8
 9
 10
-11
-12
 
-Amt für Wirtschaft.
 Art. 3 Abs. 2 des BG über die Krankenversicherung vom 18. März 1994, SR 832.10; Art. 2 der
 eidgV über die Krankenversicherung vom 27. Juni 1995, SR 832.102.
 Art. 6 der eidgV über die Krankenversicherung vom 27. Juni 1995, SR 832.102.
@@ -202,13 +199,6 @@ Art. 3 der eidgV über die Krankenversicherung vom 27. Juni 1995, SR 832.102.
 3
 
 331.111
-Massgebend für die Anspruchsberechtigung auf Prämienverbilligung für Personen, die nach dem 1. Januar aus dem Ausland in den Kanton ziehen, sind die persönlichen und familiären Verhältnisse zum Zeitpunkt der Antragstellung.*
-3
-
-4
-
-…*
-
 Art. 9a*
 
 b) Grenzgänger
@@ -252,11 +242,8 @@ mit den Steuerbehörden die voraussichtlich anspruchsberechtigten Personen.*
 
 2
 
-4
-
 Ausgenommen sind Personen nach Art. 22 Abs. 2 dieser Verordnung.
 
-331.111
 Art. 12*
 
 Massgebendes Einkommen
@@ -265,11 +252,18 @@ a) Grundlagen
 aa) Grundsatz*
 
 Grundlage für die Berechnung des massgebenden Einkommens bildet das nach
-kantonalem Steuerrecht13 ermittelte Reineinkommen der Steuerperiode des vorletzten Jahres vor dem Bezugsjahr für:*
+kantonalem Steuerrecht11 ermittelte Reineinkommen der Steuerperiode des vorletzten Jahres vor dem Bezugsjahr für:*
 a) noch nicht definitiv veranlagte Personen gemäss Steuerdeklaration;
 b) definitiv veranlagte Personen gemäss Veranlagung.
 1
 
+11
+
+4
+
+Art. 13, Art. 18 Abs. 1 und Art. 30 bis 46 StG, sGS 811.1.
+
+331.111
 Das massgebende Einkommen entspricht dem Reineinkommen:
 1.* zuzüglich 20 Prozent des steuerbaren Vermögens;
 2. zuzüglich die Beiträge an die Gebundene Selbstvorsorge Säule 3a;
@@ -277,40 +271,23 @@ Das massgebende Einkommen entspricht dem Reineinkommen:
 4. zuzüglich den Liegenschaftsaufwand, soweit dieser den Pauschalabzug von
 20 Prozent der Mieteinnahmen übersteigt;
 5. zuzüglich den Vorjahresverlusten nach Art. 42 des Steuergesetzes vom
-9. April 1998;14
-5bis. zuzüglich 75 Prozent des im vereinfachten Verfahren nach Art. 3 des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni
-200515 abgerechneten Bruttolohns;
-5ter* zuzüglich die freiwilligen Zuwendungen und Parteispenden nach Art. 46
-Abs. 1 Bst. c des Steuergesetzes vom 9. April 199816;
+9. April 1998;12
+bis
+5 . zuzüglich 75 Prozent des im vereinfachten Verfahren nach Art. 3 des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni
+200513 abgerechneten Bruttolohns;
+ter
+5 * zuzüglich die freiwilligen Zuwendungen und Parteispenden nach Art. 46
+Abs. 1 Bst. c des Steuergesetzes vom 9. April 199814;
 5quater.* …
-5quinquies.* zuzüglich den Abzug von 30 Prozent auf den Mietwert des selbstbewohnten Eigenheims nach Art. 34 Abs. 3 des Steuergesetzes vom 9. April 199817;
+5quinquies.* zuzüglich den Abzug von 30 Prozent auf den Mietwert des selbstbewohnten Eigenheims nach Art. 34 Abs. 3 des Steuergesetzes vom 9. April 199815;
 5sexies.* zuzüglich den Abzug von 30 Prozent auf den Erträgen von qualifizierten
-Beteiligungen des Geschäftsvermögens nach Art. 31bis Abs. 1 des Steuergesetzes vom 9. April 199818;
+Beteiligungen des Geschäftsvermögens nach Art. 31bis Abs. 1 des Steuergesetzes vom 9. April 199816;
 5septies.* zuzüglich den Abzug von 30 Prozent auf den Erträgen von qualifizierten
 Beteiligungen des Privatvermögens nach Art. 33 Abs. 1bis des Steuergesetzes
-vom 9. April 199819;
+vom 9. April 199817;
 6. abzüglich den Kinderabzug nach Art. 14 dieses Erlasses.
 2
 
-13
-14
-15
-16
-17
-18
-19
-
-Art. 13, Art. 18 Abs. 1 und Art. 30 bis 46 StG, sGS 811.1.
-sGS 811.1.
-SR 822.41.
-sGS 811.1.
-sGS 811.1.
-sGS 811.1.
-sGS 811.1.
-
-5
-
-331.111
 Personen mit einem steuerbaren Vermögen von über Fr. 100 000.– haben keinen
 Anspruch auf Prämienverbilligung. Für Personen, die einen Kinderabzug nach
 Art. 14 dieses Erlasses geltend machen können, erhöht sich die Vermögensobergrenze wie folgt, höchstens jedoch bis zum Betrag von Fr. 150 000.–:*
@@ -325,6 +302,23 @@ b)* Fr. 40 000.– für jede junge erwachsene Person bis zum vollendeten 25. Alt
 Ist die Veranlagung rechtskräftig, führt die Sozialversicherungsanstalt die Neuberechnung der Prämienverbilligung durch.*
 5
 
+12
+13
+14
+15
+16
+17
+
+sGS 811.1.
+SR 822.41.
+sGS 811.1.
+sGS 811.1.
+sGS 811.1.
+sGS 811.1.
+
+5
+
+331.111
 Art. 12a*
 
 bb) Zuzug*
@@ -369,19 +363,23 @@ Ist die Veranlagung rechtskräftig, führt die Sozialversicherungsanstalt die Ne
 durch.*
 3
 
-6
-
-331.111
 Art. 12bis*
 
 2. quellenbesteuerte Personen*
 
 Als massgebendes Einkommen gilt das der Quellensteuer zugrunde liegende definitive Brutto-Einkommen des vorletzten Jahres zuzüglich des im vereinfachten
 Verfahren nach Art. 3 des Bundesgesetzes über Massnahmen zur Bekämpfung der
-Schwarzarbeit vom 17. Juni 200520 abgerechneten Bruttolohns des vorletzten
+Schwarzarbeit vom 17. Juni 200518 abgerechneten Bruttolohns des vorletzten
 Jahres.*
 1
 
+18
+
+6
+
+SR 822.41.
+
+331.111
 Es werden sachgemäss angewendet:*
 a)* Art. 12a dieses Erlasses beim Zuzug einer Person aus dem Ausland oder einem anderen Kanton;
 b)* Art. 12b dieses Erlasses, wenn eine Person ihren Zivilstand im Jahr vor dem
@@ -398,7 +396,7 @@ Die Steuerbehörde stellt die für die Berechnung der Anspruchsberechtigung notw
 
 Das für Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der
 Europäischen Union ermittelte Einkommen wird in die Kaufkraft des Wohnlandes umgerechnet. Massgebend ist der Index nach Art. 1 der Verordnung des Eidgenössischen Departementes des Innern über die Preisniveauindizes und die
-Durchschnittsprämien für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen21.*
+Durchschnittsprämien für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen19.*
 5
 
 Bei einer nachträglichen Veränderung des massgebenden Einkommens nach
@@ -411,26 +409,26 @@ das massgebende Einkommen nach Art. 12 Abs. 2 und 3 dieses Erlasses bestimmt.*
 
 Art. 12ter*
 
-20
-21
-
 …*
 
-SR 822.41.
-SR 832.112.51.
-
-7
-
-331.111
 Art. 12quater* 4. Abweichung des massgebenden Einkommens von der wirtschaftlichen Leistungsfähigkeit
 Auf die wirtschaftliche Leistungsfähigkeit anstelle des ermittelten Einkommens
 wird nach Art. 11 Abs. 3 des Einführungsgesetzes zur Bundesgesetzgebung über
-die Krankenversicherung vom 9. November 199522 abgestellt, wenn sich die Einkommensgrundlagen dauerhaft verändert haben.
+die Krankenversicherung vom 9. November 199520 abgestellt, wenn sich die Einkommensgrundlagen dauerhaft verändert haben.
 1
 
 Die Abweichung muss im Bezugsjahr wenigstens einen Viertel des massgebenden Einkommens des vorletzten Jahres betragen.
 2
 
+19
+20
+
+SR 832.112.51.
+sGS 331.11.
+
+7
+
+331.111
 Art. 13
 
 b) Neugeborene
@@ -447,8 +445,8 @@ Art. 14*
 c) Kinderabzug
 
 Für jedes in der Schweiz wohnhafte Kind, für das eine Familienzulage nach dem
-Bundesgesetz über die Familienzulagen vom 24. März 200623 oder nach dem
-Bundesgesetz über Familienzulagen in der Landwirtschaft vom 20. Juni 195224 bezogen wird, vermindert sich das massgebende Einkommen um Fr. 4000.–.*
+Bundesgesetz über die Familienzulagen vom 24. März 200621 oder nach dem
+Bundesgesetz über Familienzulagen in der Landwirtschaft vom 20. Juni 195222 bezogen wird, vermindert sich das massgebende Einkommen um Fr. 4000.–.*
 1
 
 2
@@ -470,19 +468,8 @@ Schweiz oder in einem Mitgliedstaat der Europäischen Union Familienzulagen bezo
 
 Art. 15*
 
-22
-23
-24
-
-8
-
 …
 
-sGS 331.11.
-SR 836.2.
-SR 836.1.
-
-331.111
 Art. 16*
 
 …
@@ -499,10 +486,19 @@ g) Bezüger von Sozialhilfeleistungen
 
 …*
 
-Art. 14 a des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 199525 wird auch angewendet auf:*
-a) Ortsgemeinden, wenn diese nach Art. 6 des Sozialhilfegesetzes vom 27. September 199826 persönliche Sozialhilfe leisten;
+21
+22
+
+8
+
+SR 836.2.
+SR 836.1.
+
+331.111
+Art. 14 a des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 199523 wird auch angewendet auf:*
+a) Ortsgemeinden, wenn diese nach Art. 6 des Sozialhilfegesetzes vom 27. September 199824 persönliche Sozialhilfe leisten;
 b) Einrichtungen, wenn diese nach Art. 80 ff. des Asylgesetzes vom 26. Juni
-199827 Sozialhilfe leisten.
+199825 Sozialhilfe leisten.
 2
 
 Art. 18*
@@ -521,30 +517,15 @@ a) die Referenzprämien;
 b) die Belastungsgrenze;
 c) die Obergrenze des Einkommens zur Verbilligung der Referenzprämien nach
 Art. 65 Abs. 1bis des Bundesgesetzes über die Krankenversicherung vom
-18. März 1994;28
+18. März 1994;26
 d) den Selbstbehalt für die Krankenpflege-Grundversicherung.
 1
 
 Die Verbilligung der Referenzprämien nach Art. 65 Abs. 1bis des Bundesgesetzes
-über die Krankenversicherung vom 18. März 199429 beträgt 80 Prozent für Kinder
+über die Krankenversicherung vom 18. März 199427 beträgt 80 Prozent für Kinder
 und 50 Prozent für junge Erwachsene in Ausbildung. Vorbehalten bleibt eine weiter gehende Verbilligung nach Art. 65 Abs. 1 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994.*
 2
 
-25
-26
-27
-28
-29
-
-sGS 331.11.
-sGS 381.1.
-SR 142.31.
-SR 832.10.
-SR 832.10.
-
-9
-
-331.111
 Art. 20
 
 Mindestbetrag der Prämienverbilligung
@@ -561,6 +542,21 @@ Erhalten mehrere Personen eines Haushalts Prämienverbilligung, entspricht der
 Anteil einer Person dem Prozentsatz der Verbilligung der Referenzprämien.
 1
 
+23
+24
+25
+26
+27
+
+sGS 331.11.
+sGS 381.1.
+SR 142.31.
+SR 832.10.
+SR 832.10.
+
+9
+
+331.111
 2
 
 …*
@@ -579,7 +575,7 @@ Wohnsitz oder eine fremdenpolizeiliche Bewilligung zum Jahresaufenthalt (Ausweis
 1
 
 Kein vorausgefülltes Anmeldeformular erhalten versicherungspflichtige Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen
-Union, erwerbstätige vorläufig aufgenommene Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N), erwerbstätige Schutzbedürftige (Ausweis S), Kurzaufenthalter (Ausweis L) mit einer bewilligten ununterbrochenen Aufenthaltsdauer von wenigstens 365 Tagen und Personen, die nach Art. 177 des Steuergesetzes vom 9. April 199830 nach Ermessen veranlagt werden sowie Personen mit Einkommen und Vermögen Null.*
+Union, erwerbstätige vorläufig aufgenommene Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N), erwerbstätige Schutzbedürftige (Ausweis S), Kurzaufenthalter (Ausweis L) mit einer bewilligten ununterbrochenen Aufenthaltsdauer von wenigstens 365 Tagen und Personen, die nach Art. 177 des Steuergesetzes vom 9. April 199828 nach Ermessen veranlagt werden sowie Personen mit Einkommen und Vermögen Null.*
 2
 
 Personen, die kein vorausgefülltes Anmeldeformular erhalten haben, können ein
@@ -604,13 +600,6 @@ Personen nach Art. 9 Abs. 3 und Art. 9a Abs. 2 dieses Erlasses reichen das Anmel
 
 …*
 
-30
-
-10
-
-sGS 811.1.
-
-331.111
 Art. 24*
 
 …
@@ -623,6 +612,13 @@ Die von der politischen Gemeinde, der Ortsgemeinde oder von Einrichtungen
 nach Art. 17bis Abs. 2 Bst. b dieser Verordnung bezahlten Prämien der obligatorischen Krankenpflegeversicherung und Verzugszinsen werden an die Prämienverbilligung vollständig angerechnet.
 1
 
+28
+
+10
+
+sGS 811.1.
+
+331.111
 Der Anspruch wird bis 15. Dezember des Jahres der Auszahlung bei der Sozialversicherungsanstalt geltend gemacht.
 2
 
@@ -680,9 +676,6 @@ Vergütungs- und Verzugszinsen
 Auf Leistungen nach dieser Verordnung sind weder Vergütungs- noch Verzugszinsen geschuldet.
 1
 
-11
-
-331.111
 Art. 31*
 
 Rückerstattung und Erlass*
@@ -694,6 +687,9 @@ Versicherer beim Versicherten geltend gemacht. Die Geltendmachung von Rückersta
 Die Rückerstattung kann mit Prämienverbilligungsansprüchen verrechnet werden.
 2
 
+11
+
+331.111
 3
 
 Der Kanton erlässt den Versicherern keine Rückerstattungsforderungen.*
@@ -711,7 +707,7 @@ Art. 32bis*
 Meldungen der Sozialversicherungsanstalt an die Versicherer
 
 Die Sozialversicherungsanstalt meldet den Versicherern die Daten nach Art. 106
-b Abs. 2 der Verordnung über die Krankenversicherung vom 27. Juni 199531 ab
+b Abs. 2 der Verordnung über die Krankenversicherung vom 27. Juni 199529 ab
 dem Zeitpunkt, an dem der Anspruch auf Prämienverbilligung verfügt wurde, laufend.
 1
 
@@ -723,7 +719,7 @@ Die Versicherer melden der Sozialversicherungsanstalt:
 a) ob sie die Meldungen nach Art. 32bis dieses Erlasses den versicherten Personen zuordnen können innert 10 Tagen;
 b) wesentliche Änderungen im Verhältnis zu den versicherten Personen nach
 Art. 106 c Abs. 2 der Verordnung über die Krankenversicherung vom 27. Juni
-199532 innert 10 Tagen;
+199530 innert 10 Tagen;
 c)* den gesamten Versichertenbestand im Kanton bis 15. Dezember jeden Jahres;
 d)* auf deren Anfrage hin innert 10 Tagen, ob für eine bestimmte Person für
 einen bestimmten Zeitraum ein Versicherungsverhältnis besteht.
@@ -737,15 +733,6 @@ Die Sozialversicherungsanstalt kontrolliert die Abrechnungen der Versicherer,
 nimmt allfällige Ergänzungen vor und unterbreitet die Abrechnungen dem Gesundheitsdepartement.
 1
 
-31
-32
-
-12
-
-SR 830.1.
-SR 832.102.
-
-331.111
 Die Versicherer sind verpflichtet, auf Verlangen über die Verwendung der Prämienverbilligung Auskunft zu geben und der Sozialversicherungsanstalt sowie
 dem Gesundheitsdepartement Einsicht in die Akten und die Rechnungen zu
 gewähren.
@@ -753,15 +740,24 @@ gewähren.
 
 Art. 34*
 
+29
+30
+
+12
+
 …
 
+SR 830.1.
+SR 832.102.
+
+331.111
 Art. 35*
 
 Verwaltungskostenbeitrag Kanton
 b) Geltendmachung*
 
 Die Sozialversicherungsanstalt rechnet den Verwaltungskostenbeitrag nach
-Art. 3 Abs. 3 des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 199533 bis 31. Januar des Jahres nach der Auszahlung der Prämienverbilligung mit dem Gesundheitsdepartement ab.
+Art. 3 Abs. 3 des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 199531 bis 31. Januar des Jahres nach der Auszahlung der Prämienverbilligung mit dem Gesundheitsdepartement ab.
 1
 
 Art. 36*
@@ -795,19 +791,13 @@ Prämienverbilligung und erstattet dem Gesundheitsdepartement Bericht.
 …
 
 3. Unerhebbare Prämien und Kostenbeteiligungen
-Art. 38bis*
-
-33
 
 (2.3.)
 
+Art. 38bis*
+
 …
 
-sGS 331.111.
-
-13
-
-331.111
 Art. 38ter*
 
 Bewirtschaftung der Verlustscheine der Krankenversicherer durch die
@@ -824,15 +814,22 @@ Die politische Gemeinde verrechnet den Anteil des Kantons mit ihrer Forderung
 nach Art. 24bis dieser Verordnung.
 3
 
+31
+
+sGS 331.111.
+
+13
+
+331.111
 Art. 38quater* Vergütung der ausstehenden Forderungen
 Der Anteil der politischen Gemeinden an der Forderung nach Art. 8h Abs. 3
-Bst. b des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 199534 wird nach der neuesten definitiven Statistik der
+Bst. b des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 199532 wird nach der neuesten definitiven Statistik der
 ständigen Wohnbevölkerung per 31. Dezember berechnet.
 1
 
 Art. 38quinquies* Verwaltungskostenbeitrag politische Gemeinden
 Für den Verwaltungskostenbeitrag nach Art. 3 Abs. 4 des Einführungsgesetzes
-zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 199535
+zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 199533
 leistet die politische Gemeinde der Sozialversicherungsanstalt jeweils bis 31. Januar eine Akontozahlung in der Höhe der voraussichtlichen Verwaltungskosten
 gemäss Voranschlag der Sozialversicherungsanstalt.
 1
@@ -848,9 +845,24 @@ der neuesten definitiven Statistik der ständigen Wohnbevölkerung per 31. Dezem
 Art. 38sexies* Übernahme der ausstehenden Forderungen
 Die politischen Gemeinden teilen der Sozialversicherungsanstalt in der von ihr
 vorgegebenen Form jeweils bis zum 31. Oktober mit, wenn sie zusätzlich 5 Prozent
-der Forderungen übernehmen möchten, die im Folgejahr Gegenstand einer Meldung nach Art. 64a Abs. 3 und 3bis des Bundesgesetzes über die Krankenversicherung vom 18. März 199436 sein werden. Die Mitteilung gilt für ein Kalenderjahr.
+der Forderungen übernehmen möchten, die im Folgejahr Gegenstand einer Meldung nach Art. 64a Abs. 3 und 3bis des Bundesgesetzes über die Krankenversicherung vom 18. März 199434 sein werden. Die Mitteilung gilt für ein Kalenderjahr.
 1
 
+Die Sozialversicherungsanstalt übernimmt die zusätzlichen 5 Prozent der Forderungen, wenn dies von allen politischen Gemeinden verlangt wird. Sie informiert
+die politischen Gemeinden über die Übernahme.
+2
+
+III. Schlussbestimmungen
+Art. 39
+
+35
+
+Art. 40
+
+36
+
+32
+33
 34
 35
 36
@@ -860,31 +872,20 @@ der Forderungen übernehmen möchten, die im Folgejahr Gegenstand einer Meldung 
 sGS 331.11.
 sGS 331.11.
 SR 832.10.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+(3.)
 
 331.111
-Die Sozialversicherungsanstalt übernimmt die zusätzlichen 5 Prozent der Forderungen, wenn dies von allen politischen Gemeinden verlangt wird. Sie informiert
-die politischen Gemeinden über die Übernahme.
-2
-
-III. Schlussbestimmungen
-Art. 39
-
-37
-
-Art. 40
-
-38
-
 Art. 41
 
 Aufhebung bisherigen Rechts
 
-(3.)
-
 Aufgehoben werden:
 a) die Vollzugsverordnung zur Gesetzgebung über die Krankenversicherung
-vom 3. Januar 1967;39
-b) Art. 16 Abs. 2 der Verordnung über die Vergütungen ärztlicher und verwandter Leistungen an Unterstützte vom 21. November 1967.40
+vom 3. Januar 1967;37
+b) Art. 16 Abs. 2 der Verordnung über die Vergütungen ärztlicher und verwandter Leistungen an Unterstützte vom 21. November 1967.38
 1
 
 Art. 42
@@ -915,19 +916,6 @@ Abgestellt wird auf die rechtskräftige Veranlagung, die am 31. Dezember 1994
 Gültigkeit hatte. Fehlt eine rechtskräftige definitive Veranlagung, kann auf die vorläufige Rechnungstellung abgestellt werden.
 2
 
-37
-38
-39
-40
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 27–12 (sGS 331.111).
-nGS 13–43 (sGS 381.15).
-
-15
-
-331.111
 Art. 44
 1
 
@@ -946,6 +934,15 @@ b) Fr. 950.– für eine in Ausbildung stehende Person bis zum vollendeten 25. A
 c) Fr. 450.– für ein Kind.
 1
 
+37
+38
+
+nGS 27–12 (sGS 331.111).
+nGS 13–43 (sGS 381.15).
+
+15
+
+331.111
 Art. 46
 
 e) Selbstbehalt
@@ -991,8 +988,11 @@ Bestimmung
 Erlass
 Art. 1
 Art. 1, Abs. 2, c)
+Art. 1, Abs. 2, c)
 Art. 1, Abs. 2, d)
 Art. 2
+Art. 2
+Art. 2a
 Art. 2a
 Art. 4
 Art. 4, Abs. 2
@@ -1022,17 +1022,17 @@ Art. 12
 Art. 12, Abs. 1
 Art. 12, Abs. 2, 1.
 Art. 12, Abs. 2, 5ter
-Art. 12, Abs. 2, 5quater.
-Art. 12, Abs. 2, 5quater.
-Art. 12, Abs. 2, 5quinquies.
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+aufgehoben
 eingefügt
 geändert
+aufgehoben
 eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -1060,18 +1060,18 @@ geändert
 Artikeltitel geändert
 geändert
 geändert
-eingefügt
-eingefügt
-aufgehoben
 eingefügt
 
 nGS-Fundstelle
 31–8
 43–10
 2022-005
+2024-068
 2022-005
 43–10
+2024-068
 2022-005
+2024-068
 43–10
 2014-014
 37–8
@@ -1085,9 +1085,12 @@ Erlassdatum
 12.12.1995
 11.12.2007
 18.01.2022
+10.12.2024
 18.01.2022
 11.12.2007
+10.12.2024
 18.01.2022
+10.12.2024
 11.12.2007
 02.07.2013
 04.12.2001
@@ -1101,9 +1104,12 @@ Vollzugsbeginn
 01.01.1996
 keine Angabe
 20.01.2022
+01.01.2025
 20.01.2022
 keine Angabe
+01.01.2025
 20.01.2022
+01.01.2025
 keine Angabe
 01.01.2014
 keine Angabe
@@ -1173,28 +1179,22 @@ keine Angabe
 2014-014
 2014-027
 2014-014
-2014-015
-2017-062
-2014-015
 
 02.07.2013
 10.12.2013
 02.07.2013
-01.10.2013
-20.06.2017
-01.10.2013
 
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2018
 01.01.2014
 
 17
 
 331.111
 Bestimmung
+Art. 12, Abs. 2, 5quater.
+Art. 12, Abs. 2, 5quater.
+Art. 12, Abs. 2, 5quinquies.
 Art. 12, Abs. 2, 5sexies.
 Art. 12, Abs. 2, 5septies.
 Art. 12, Abs. 3
@@ -1233,14 +1233,14 @@ Art. 12quater
 Art. 13, Abs. 2
 Art. 14
 Art. 14
-Art. 14, Abs. 1
-Art. 14, Abs. 1
-Art. 14, Abs. 1
 
 18
 
 Änderungstyp
 eingefügt
+aufgehoben
+eingefügt
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -1275,14 +1275,14 @@ Artikeltitel geändert
 aufgehoben
 geändert
 eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 
 nGS-Fundstelle
+2014-015
+2017-062
+2014-015
 2021-015
 2021-015
 2022-014
@@ -1294,6 +1294,9 @@ nGS-Fundstelle
 2014-014
 
 Erlassdatum
+01.10.2013
+20.06.2017
+01.10.2013
 26.01.2021
 26.01.2021
 25.01.2022
@@ -1305,6 +1308,9 @@ Erlassdatum
 02.07.2013
 
 Vollzugsbeginn
+01.01.2014
+01.01.2018
+01.01.2014
 01.01.2022
 01.01.2022
 01.01.2023
@@ -1396,9 +1402,6 @@ keine Angabe
 2015-083
 45–10
 48-12
-2014-014
-2014-015
-2014-027
 
 11.08.2015
 02.07.2013
@@ -1406,9 +1409,6 @@ keine Angabe
 11.08.2015
 08.12.2009
 04.12.2012
-02.07.2013
-01.10.2013
-10.12.2013
 
 01.01.2016
 01.01.2014
@@ -1416,12 +1416,12 @@ keine Angabe
 01.01.2017
 keine Angabe
 01.01.2013
-01.01.2014
-01.01.2014
-01.01.2014
 
 331.111
 Bestimmung
+Art. 14, Abs. 1
+Art. 14, Abs. 1
+Art. 14, Abs. 1
 Art. 14, Abs. 1
 Art. 14, Abs. 2
 Art. 14, Abs. 2bis
@@ -1462,11 +1462,11 @@ Art. 23, Abs. 2
 Art. 23, Abs. 2
 Art. 23, Abs. 3
 Art. 23, Abs. 3
-Art. 24
-Art. 24bis
-Art. 25, Abs. 1
 
 Änderungstyp
+geändert
+geändert
+geändert
 geändert
 aufgehoben
 eingefügt
@@ -1507,11 +1507,11 @@ geändert
 geändert
 geändert
 aufgehoben
-aufgehoben
-geändert
-geändert
 
 nGS-Fundstelle
+2014-014
+2014-015
+2014-027
 2019-007
 2014-014
 2015-033
@@ -1538,6 +1538,9 @@ nGS-Fundstelle
 2015-033
 
 Erlassdatum
+02.07.2013
+01.10.2013
+10.12.2013
 11.12.2018
 02.07.2013
 16.12.2014
@@ -1564,6 +1567,9 @@ Erlassdatum
 16.12.2014
 
 Vollzugsbeginn
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2019
 01.01.2014
 01.01.2015
@@ -1605,9 +1611,6 @@ keine Angabe
 2015-033
 2014-014
 2015-033
-37-8
-47-9
-2014-014
 
 02.07.2013
 16.12.2014
@@ -1625,9 +1628,6 @@ keine Angabe
 16.12.2014
 02.07.2013
 16.12.2014
-04.12.2001
-13.12.2011
-02.07.2013
 
 01.01.2014
 01.01.2015
@@ -1645,14 +1645,14 @@ keine Angabe
 01.01.2015
 01.01.2014
 01.01.2015
-keine Angabe
-keine Angabe
-01.01.2014
 
 19
 
 331.111
 Bestimmung
+Art. 24
+Art. 24bis
+Art. 25, Abs. 1
 Art. 26
 Art. 27
 Art. 27, Abs. 1
@@ -1689,7 +1689,12 @@ Art. 38quater
 Art. 38quinquies
 Art. 38sexies
 
+20
+
 Änderungstyp
+aufgehoben
+geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -1727,6 +1732,9 @@ eingefügt
 eingefügt
 
 nGS-Fundstelle
+37-8
+47-9
+2014-014
 2014-014
 37-8
 2014-014
@@ -1743,6 +1751,9 @@ nGS-Fundstelle
 2014-014
 
 Erlassdatum
+04.12.2001
+13.12.2011
+02.07.2013
 02.07.2013
 04.12.2001
 02.07.2013
@@ -1759,6 +1770,9 @@ Erlassdatum
 02.07.2013
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+01.01.2014
 01.01.2014
 keine Angabe
 01.01.2014
@@ -1843,27 +1857,11 @@ keine Angabe
 01.01.2023
 01.10.2024
 
-Änderungstyp
-Grunderlass
-geändert
-
-nGS-Fundstelle
-31–8
-37–8
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-12.12.1995
-01.01.1996
-Erlass
-04.12.2001
-keine Angabe
-Art. 5
-
-20
-
 331.111
+* Änderungstabelle - Nach Erlassdatum
 Erlassdatum
+12.12.1995
+04.12.2001
 04.12.2001
 04.12.2001
 04.12.2001
@@ -1904,11 +1902,10 @@ Erlassdatum
 03.07.2012
 03.07.2012
 04.12.2012
-02.07.2013
-02.07.2013
-02.07.2013
 
 Vollzugsbeginn
+01.01.1996
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1949,11 +1946,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.01.2013
-01.01.2014
-01.01.2014
-01.01.2014
 
 Bestimmung
+Erlass
+Art. 5
 Art. 5bis
 Art. 6
 Art. 12ter
@@ -1994,11 +1990,10 @@ Art. 38ter
 Art. 34
 Art. 35
 Art. 14
-Art. 4, Abs. 2
-Art. 5bis, Abs. 1
-Art. 9
 
 Änderungstyp
+Grunderlass
+geändert
 eingefügt
 geändert
 eingefügt
@@ -2039,11 +2034,10 @@ geändert
 aufgehoben
 geändert
 geändert
-geändert
-geändert
-Artikeltitel geändert
 
 nGS-Fundstelle
+31–8
+37–8
 37–8
 37–8
 37-8
@@ -2084,9 +2078,6 @@ nGS-Fundstelle
 47-91
 47-91
 48-12
-2014-014
-2014-014
-2014-014
 
 21
 
@@ -2095,17 +2086,29 @@ Erlassdatum
 02.07.2013
 02.07.2013
 02.07.2013
-02.07.2013
-02.07.2013
 
 Vollzugsbeginn
 01.01.2014
 01.01.2014
 01.01.2014
+
+Bestimmung
+Art. 4, Abs. 2
+Art. 5bis, Abs. 1
+Art. 9
+
+02.07.2013
+02.07.2013
+02.07.2013
+02.07.2013
+02.07.2013
+
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2014
 01.01.2014
 
-Bestimmung
 Art. 9, Abs. 2
 Art. 9, Abs. 3
 Art. 9, Abs. 4
@@ -2176,15 +2179,7 @@ Art. 12ter
 02.07.2013
 02.07.2013
 02.07.2013
-02.07.2013
-02.07.2013
-02.07.2013
-02.07.2013
 
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
@@ -2224,14 +2219,13 @@ Art. 23, Abs. 2
 Art. 23, Abs. 3
 Art. 25, Abs. 1
 Art. 26
-Art. 27, Abs. 1
-Art. 27, Abs. 1bis
-Art. 27, Abs. 2
-Art. 29
 
 22
 
 Änderungstyp
+geändert
+geändert
+Artikeltitel geändert
 aufgehoben
 geändert
 aufgehoben
@@ -2268,10 +2262,6 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
 aufgehoben
 
 nGS-Fundstelle
@@ -2315,16 +2305,32 @@ nGS-Fundstelle
 2014-014
 2014-014
 2014-014
-2014-014
 
 331.111
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 02.07.2013
+02.07.2013
+02.07.2013
+02.07.2013
+02.07.2013
+02.07.2013
+
+Vollzugsbeginn
 01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Bestimmung
+Art. 27, Abs. 1
+Art. 27, Abs. 1bis
+Art. 27, Abs. 2
+Art. 29
 Art. 30
-02.07.2013
-01.01.2014
 Art. 31
+
 02.07.2013
 02.07.2013
 02.07.2013
@@ -2434,25 +2440,17 @@ Art. 12
 Art. 12bis
 
 11.08.2015
-11.08.2015
-11.08.2015
-11.08.2015
-06.09.2016
 
 01.01.2016
-01.01.2016
-01.01.2017
-01.01.2016
-01.01.2017
 
 Art. 12bis, Abs. 5
-Art. 12ter
-Art. 13, Abs. 2
-Art. 22, Abs. 2
-Art. 12c, Abs. 1
 
 Änderungstyp
 aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
 Artikeltitel geändert
 geändert
 geändert
@@ -2488,10 +2486,6 @@ eingefügt
 Artikeltitel geändert
 Artikeltitel geändert
 eingefügt
-aufgehoben
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
 2014-014
@@ -2502,6 +2496,10 @@ nGS-Fundstelle
 2014-014
 2014-014
 2014-014
+2014-014
+2014-014
+2014-014
+2014-014
 2014-015
 2014-015
 2014-015
@@ -2530,15 +2528,15 @@ nGS-Fundstelle
 2015-083
 2015-083
 2015-083
-2015-083
-2015-083
-2015-083
-2016-092
 
 23
 
 331.111
 Erlassdatum
+11.08.2015
+11.08.2015
+11.08.2015
+06.09.2016
 06.09.2016
 06.09.2016
 06.09.2016
@@ -2569,6 +2567,10 @@ Erlassdatum
 24.01.2023
 
 Vollzugsbeginn
+01.01.2016
+01.01.2017
+01.01.2016
+01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -2599,6 +2601,10 @@ Vollzugsbeginn
 01.01.2023
 
 Bestimmung
+Art. 12ter
+Art. 13, Abs. 2
+Art. 22, Abs. 2
+Art. 12c, Abs. 1
 Art. 12c, Abs. 2
 Art. 12c, Abs. 3
 Art. 12bis, Abs. 6
@@ -2630,16 +2636,29 @@ Art. 35
 
 24.01.2023
 10.09.2024
+10.12.2024
+10.12.2024
+10.12.2024
 
 01.01.2023
 01.10.2024
+01.01.2025
+01.01.2025
+01.01.2025
 
 Art. 38quinquies
 Art. 38sexies
+Art. 1, Abs. 2, c)
+Art. 2
+Art. 2a
 
 24
 
 Änderungstyp
+aufgehoben
+geändert
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -2670,8 +2689,15 @@ geändert
 Artikeltitel geändert
 eingefügt
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
 
 nGS-Fundstelle
+2015-083
+2015-083
+2015-083
+2016-092
 2016-092
 2016-092
 2016-092
@@ -2702,3 +2728,6 @@ nGS-Fundstelle
 2023-015
 2023-015
 2024-034
+2024-068
+2024-068
+2024-068
