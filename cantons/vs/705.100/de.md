@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.100"
 title: "Bauverordnung"
 lang: "de"
-version: "2023-02-01"
-source: "https://www.lexfind.ch/tolv/244360/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249505/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19110"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Bauverordnung
 (BauV)
-vom 22.03.2017 (Stand 01.02.2023)
+vom 22.03.2017 (Stand 01.01.2025)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 2 der Kantonsverfassung;
@@ -517,10 +517,13 @@ Meldung beizulegen sind. Die Unterlagen haben die Informationen zu enthalten, de
 
 Art. 20
 
-Erneuerung und Ersatz einer Verbrennungsanlage
+Erneuerung und Ersatz von Feuerungsanlagen *
 
-Die Erneuerung und der Ersatz eines Öl-, Gaskessels oder einer Holzheizung, ohne Änderung des Standorts des Kamins, sind vor Baubeginn der für
-Baubewilligungen zuständigen Behörde zu melden. Die Meldung hat spätestens 30 Tage vor Baubeginn nach Wahl des Meldepflichtigen im Papierformat oder im digitalen Format über die Plattform zu erfolgen. *
+Die Erneuerung eines Holzkessels durch einen neuen, mit Pellets beschickten Kessel mit einer Leistung von weniger als 70 kW und der Ersatz
+von Öl- oder Gaskesseln durch Holzkessel mit einer Leistung von weniger
+als 70 kW, die mit Pellets befeuert werden, ohne dass der Standort des Kamins geändert wird, müssen vor Baubeginn der für Baubewilligungen zuständigen Behörde gemeldet werden. Die Meldung muss nach Wahl des
+Meldepflichtigen innerhalb von 30 Tagen vor Baubeginn in Papierform oder
+in digitaler Form auf der Plattform erfolgen. *
 1
 
 Das für das Bauwesen zuständige Departement legt in einer Richtlinie fest,
@@ -528,6 +531,14 @@ welche Pläne und weitere Unterlagen in welcher Anzahl Exemplaren der
 Meldung beizulegen sind. Die Unterlagen haben die Informationen zu enthalten, deren es bedarf um zu prüfen, ob die Bedingungen der Spezialgesetzgebung eingehalten sind.
 2
 
+Die Erneuerung oder der Ersatz einer Feuerungsanlage, gleich welcher
+Art, durch eine mit fossiler Energie betriebene Feuerungsanlage ist immer
+baubewilligungspflichtig. *
+3
+
+11
+
+705.100
 3.1.2 Kantonale Organe
 Art. 21
 
@@ -547,9 +558,7 @@ Präsidium und die beiden anderen die Funktion des Vize-Präsidenten
 drei Vertretern der kantonalen Dienststellen, die mit der Raumplanung,
 dem Hochbau und den Rechtsfragen des zuständigen Departements
 vertraut sind, diese können sich vertreten lassen.
-11
 
-705.100
 Die KBK ist ein unabhängiges Organ und ist administrativ dem für das Bauwesen zuständigen Departement angegliedert. Ihre Mitglieder werden vom
 Staatsrat für die Dauer einer Verwaltungsperiode ernannt. Ihr Mandat kann
 erneuert werden. Der Staatsrat setzt die Entschädigung der Mitglieder fest.
@@ -576,21 +585,25 @@ und Verfahrensregeln herauszugeben.
 Art. 22
 1
 
-Kantonales Bausekretariat
-
 Das KBS hat namentlich folgende Aufgaben:
 
 a)
 
-b)
+12
 
-c)
-d)
+Kantonales Bausekretariat
 
 es holt die Vormeinungen und Entscheide der zuständigen kantonalen
 Organe ein und teilt den Gemeinden innert 30 Tagen ab Erhalt eines
 vollständigen Dossiers die Stellungnahmen der angehörten Organe
 mit;
+
+705.100
+b)
+
+c)
+d)
+
 es hat in Fällen der Bewilligungszuständigkeit des Bundes die Stellungnahmen der Gemeinden und der kantonalen Dienststellen einzuholen und an die zuständige Behörde weiterzuleiten;
 es bereitet die Bauakten vor, die eine kantonale Baubewilligung erfordern und führt das Sekretariat der KBK;
 es erfüllt die ihm zugewiesenen Aufgaben der Baupolizei.
@@ -599,9 +612,6 @@ Die Gemeinden und die kantonalen Fachstellen können Mithilfe und Beratung von d
 Dienststelle und vom KBS anfordern.
 2
 
-12
-
-705.100
 3.2 Gesuch um Auskunft und Gesuch um Vorentscheid
 Art. 23
 
@@ -631,6 +641,9 @@ nicht auf die Benutzung der Plattform verzichtet hat, wird die Wahl des digitale
 
 …*
 
+13
+
+705.100
 Bei der Einreichung des Baugesuchs muss das auf der Plattform zur Verfügung gestellte offizielle Formular ausgefüllt und anschliessend vom Planverfasser, vom Grundeigentümer und vom Gesuchsteller oder seinem Vertreter
 validiert werden. *
 3
@@ -651,16 +664,9 @@ beizulegen: *
 
 a) * der Situationsplan;
 b) * die projektspezifischen Pläne und Unterlagen;
-
-13
-
-705.100
-c) *
-
-5
-
-ein gültiger Grundbuch- oder Katasterauszug, sofern erforderlich mit
+c) * ein gültiger Grundbuch- oder Katasterauszug, sofern erforderlich mit
 Angabe der Dienstbarkeiten und öffentlichrechtlichen Eigentumsbeschränkungen.
+5
 
 …*
 
@@ -684,6 +690,8 @@ c)
 
 d)
 
+14
+
 der Situationsplan;
 die projektspezifischen Pläne und Unterlagen;
 ein gültiger Grundbuch- oder Katasterauszug, sofern erforderlich mit
@@ -691,6 +699,7 @@ Angabe der Dienstbarkeiten und öffentlichrechtlichen Eigentumsbeschränkungen;
 ein topographischer Kartenabschnitt im Massstab 1:25'000, auf dem
 der Projektstandort mit einem roten Kreuz eingezeichnet ist.
 
+705.100
 Art. 24b * Baugesuch - Format - Gemeinsame Bestimmungen *
 Die Bestimmungen des vorliegenden Artikels gelten sowohl für auf der
 Plattform als auch für im Papierformat eingereichte Gesuche. *
@@ -704,9 +713,6 @@ Bewilligungen beizulegen.
 Bei unbedeutenden Bauvorhaben kann die zuständige Baubewilligungsbehörde von den formalen Vorschriften für das Baugesuch abweichen.
 3
 
-14
-
-705.100
 Art. 25
 
 Baugesuch - Planverfasser
@@ -749,6 +755,9 @@ oder die Erweiterung eines Gebäudes sowie die Erstellung eines Anbaus;
 der Umbau eines Gebäudes mit Änderung oder Verschiebung von Öffnungen;
 grosse Umgebungsarbeiten, Zufahrten und Garagen.
 
+15
+
+705.100
 Art. 26
 1
 
@@ -761,16 +770,6 @@ a)
 b)
 
 c)
-
-Name und Adresse des Grundeigentümers oder der Grundeigentümer,
-des Gesuchstellers oder seines Vertreters sowie gegebenenfalls des
-Projektverfassers;
-die Bauparzelle mit der genauen Lage, ihrer überbaubaren Fläche, ihren Koordinaten, der Nutzungszone und gegebenenfalls der Gefahrenzone;
-die genaue Zweckbestimmung des Bauvorhabens;
-
-15
-
-705.100
 d)
 
 e)
@@ -788,6 +787,11 @@ k)
 l)
 m)
 
+Name und Adresse des Grundeigentümers oder der Grundeigentümer,
+des Gesuchstellers oder seines Vertreters sowie gegebenenfalls des
+Projektverfassers;
+die Bauparzelle mit der genauen Lage, ihrer überbaubaren Fläche, ihren Koordinaten, der Nutzungszone und gegebenenfalls der Gefahrenzone;
+die genaue Zweckbestimmung des Bauvorhabens;
 die Hauptdimensionen der Bauten und Anlagen, ihre Konstruktionsart,
 die Baumaterialien sowie die Art und Farbe der Fassaden und der Bedachung sowie die Art der Energieversorgung;
 für die der Öffentlichkeit zugänglichen Bauten die bautechnischen
@@ -814,6 +818,9 @@ aufgeführtes oder gemäss der Nutzungsplanung besonders schutzwürdiges
 Objekt, ist dies im Baugesuch anzugeben.
 2
 
+16
+
+705.100
 Art. 27
 
 Situationsplan - Format *
@@ -826,9 +833,6 @@ das Papierformat verwendet wird und mit einer qualifizierten elektronischen
 Signatur wenn das digitale Format verwendet wird. *
 1
 
-16
-
-705.100
 Trägt der Projektverfasser im Situationsplan die verlangten Angaben selber
 ein, so hat er diese durch die Verwendung einer besonderen Farbe deutlich
 von den vom patentierten, im eidgenössischen Register eingetragenen Geometer oder vom Registerhalter bescheinigten Eintragungen zu unterscheiden.
@@ -856,12 +860,6 @@ f)
 g)
 h)
 
-i)
-
-j)
-
-k)
-
 Grenzen und Nummern der Bauparzelle und der Nachbarparzellen, die
 Namen ihrer Eigentümer, die auf diesen Parzellen bereits realisierten
 Bauten und Anlagen, die Koordinaten, die Fläche des Baugrundstückes und die anwendbaren Nutzungsziffern;
@@ -875,6 +873,20 @@ die in Kraft stehenden oder anerkannten Waldgrenzen;
 die Gewässer, die Kanäle und die Hochspannungsleitungen;
 die bestehenden Bauten schraffiert oder in grauer Farbe, die
 projektierten Bauten und die Umbauten in roter Farbe sowie den Abbruch von Gebäuden oder Teilen derselben in gelber Farbe;
+
+17
+
+705.100
+i)
+
+j)
+
+k)
+
+l)
+
+m)
+
 die Abstände von den öffentlichen Strassen, den Grenzen benachbarter Grundstücke und Gebäude, den Waldgrenzen, den Gewässern und
 den Hochspannungsleitungen;
 ein durch den beauftragten Geometer zu bestimmenden, ausserhalb
@@ -883,13 +895,6 @@ zur Festlegung der Höhenkoten;
 die Baulanderschliessung, insbesondere die Zufahrt oder der Fussgängerzugang, die Trinkwasser-, Abwasserleitungen und Leitungen für
 nicht verschmutztes Abwasser sowie die Versorgung mit Energie und
 das Vorhandensein eines Fernwärmenetzes oder eines Gasnetzes;
-17
-
-705.100
-l)
-
-m)
-
 den Standort der Brennstoff- und Energieanlagen, insbesondere alle
 Anlagen zur Wärmeproduktion (Wärmepumpen, Wärmetauscher, Gasoder Ölfeuerung, usw.);
 die auf der Bauparzelle und den Nachbarparzellen vorhandenen
@@ -916,6 +921,8 @@ c)
 
 d)
 
+18
+
 die Grundrisse sämtlicher Geschosse mit Angabe der Hauptdimensionen, der Zweckbestimmung der Räume, der Lüftungs-, Energie- und
 Rauchabzugsanlagen, der hauptsächlichen Materialien sowie der übrigen Anlagen;
 die Schnitte mit der Angabe der Koten, die Angabe des massgebenden Terrains und des gestalteten Bodens, die Angabe des im Situationsplan eingetragenen Fixpunktes betreffend die Höhe. Die Lage der
@@ -926,6 +933,7 @@ nach Beendigung der Bauarbeiten;
 die Umgebungsgestaltung mit Angabe der Erdverschiebungen, der Böschungen, der Stützmauern, der festen Einfriedungen, der Plätze und
 Zufahrten (mit einem Längenprofil), sowie die Hecken und Pflanzungen in der Nähe von Strassen.
 
+705.100
 Bei Umbauten müssen in den Plänen die bestehenden Gebäudeteile in
 grauer Farbe, die abzubrechenden Gebäudeteile in gelber Farbe und die
 neu projektierten Gebäudeteile in roter Farbe angegeben werden. Den Plänen ist ein Fotodossier beizulegen.
@@ -935,9 +943,6 @@ Bei geschlossener Bauweise ist der Anfang der Nachbargebäude über eine
 hinreichende Länge hinweg im Grundriss und in den Fassaden auf den Bauplänen anzugeben. Den Plänen ist ein Fotodossier beizulegen.
 3
 
-18
-
-705.100
 Art. 30
 1
 
@@ -970,6 +975,9 @@ bei Abbruch oder Umbau eines vor 1991 errichteten Gebäudes: eine
 Asbestdiagnose für den von den Bauarbeiten betroffenen Gebäudeteil
 sowie gegebenenfalls ein je nach Menge, Fundort und Form des Asbests beizulegendes Sanierungsprojekt; das für das Bauwesen zuständige Departement kann Richtlinien zur Erstellung von Asbestdiagnosen herausgeben.
 
+19
+
+705.100
 Die besonderen Unterlagen können noch bis zu 60 Tage nach der öffentlichen Auflage beigebracht werden, vorausgesetzt, der Gesuchsteller macht
 mit dem Baugesuch darauf aufmerksam und es handelt sich nicht um Unterlagen, welche für die Prüfung des Bauvorhabens durch betroffene Dritte
 unbedingt notwendig sind. Bei den Dienststellen, welche von den besonderen Unterlagen betroffen sind, wird die Vernehmlassung in jedem Fall sistiert. Werden die besonderen Unterlagen nicht fristgerecht eingereicht, kann
@@ -981,9 +989,6 @@ Naturgefahren ausgesetzt sind, kann die zuständige Baubehörde weitere
 Unterlagen oder Informationen verlangen, insbesondere zusätzliche Exemplare der Unterlagen, Angaben über das Bauprogramm, die Sicherheitsvorkehrungen und die Garantien, Fotomontagen, Modelle, topographische Aufnahmen sowie alle anderen im kantonalen Richtplan verlangten Angaben.
 3
 
-19
-
-705.100
 Erfordert das Bauvorhaben die Ausarbeitung einer Umweltverträglichkeitsprüfung, prüft die zuständige Behörde vor der öffentlichen Auflage, ob die
 Voruntersuchung gemäss Umweltschutzrecht durchgeführt worden ist.
 4
@@ -1005,6 +1010,9 @@ Die zuständige Behörde kann zur Verbesserung und Vervollständigung eine Frist
 ist wie ein Bauentscheid zu eröffnen.
 2
 
+20
+
+705.100
 Art. 32
 
 Offenkundige materielle Mängel
@@ -1033,9 +1041,6 @@ das Verfahren gewählten Format eingesehen werden können und auch für
 den Sicherheitsbeauftragten einsehbar sein, damit dieser das Vorhaben prüfen kann. *
 1bis
 
-20
-
-705.100
 Spätestens 30 Tage nach Beendigung der öffentlichen Auflage hat der
 Gemeinderat das Dossier mit seiner Vormeinung sowie den übrigen auszufüllenden Formularen, wie die Formulare, die durch den Sicherheitsbeauftragen zu validieren sind, auf der Plattform einzugeben. *
 2
@@ -1061,6 +1066,9 @@ nach Ablauf der Einsprachefrist zu entfernen, es sei denn, die zuständige
 Behörde verfüge etwas anderes.
 2
 
+21
+
+705.100
 Ist ein Bauvorhaben zum Zeitpunkt seiner öffentlichen Auflage nicht vorschriftsgemäss profiliert oder weichen die erstellten Profile wesentlich von
 den Bauplänen ab, so ist die öffentliche Auflage nach Behebung des Mangels unter Ansetzung einer neuerlichen Einsprachefrist zu wiederholen.
 3
@@ -1080,9 +1088,6 @@ Art. 36 *
 
 …
 
-21
-
-705.100
 Art. 37
 
 Baubewilligung oder Bauabschlag
@@ -1116,6 +1121,13 @@ Rechtsmittelbelehrung.
 Die Begründung enthält:
 
 a)
+
+22
+
+die Gründe für die Bedingungen, Auflagen und öffentlich-rechtlichen
+Eigentumsbeschränkungen der Baubewilligung;
+
+705.100
 b)
 c)
 3
@@ -1131,10 +1143,9 @@ f)
 g)
 h)
 i)
-22
+j)
+4
 
-die Gründe für die Bedingungen, Auflagen und öffentlich-rechtlichen
-Eigentumsbeschränkungen der Baubewilligung;
 die Gründe für den Bauabschlag;
 die Stellungnahme zu den Einsprachen.
 die Erteilung oder Verweigerung der nachgesuchten Ausnahmebewilligungen;
@@ -1146,12 +1157,8 @@ den Vorbehalt der Rechte Dritter und des Beschwerderechts;
 den Hinweis auf eine allfällige Rechtsverwahrung;
 den Entscheid über die Einsprachen;
 die Gültigkeitsdauer der Baubewilligung;
-
-705.100
-j)
-4
-
 die Kosten und Gebühren für den Entscheid.
+
 Die Rechtsmittelbelehrung enthält:
 
 a)
@@ -1180,6 +1187,9 @@ der Beteiligte dieser Form der Kommunikation ausdrücklich zugestimmt hat.
 Seine ausdrückliche Zustimmung gibt der Beteiligte, indem er an der angegebenen Stelle auf der Plattform ein Häkchen setzt. *
 1
 
+23
+
+705.100
 Die Entscheide werden mit einer qualifizierten elektronischen Signatur gemäss der Bundesgesetzgebung über die elektronische Signatur versehen. *
 2
 
@@ -1202,9 +1212,6 @@ Der Staatsrat legt die übrigen Modalitäten für die Zustellung der Entscheide
 im ReC fest. *
 5
 
-23
-
-705.100
 Art. 39a * Eröffnung - Papierformat *
 Der Entscheid des Gemeinderats einer Gemeinde, welche auf die Benutzung der Plattform verzichtet hat, wird dem Gesuchsteller oder seinem Vertreter sowie den Einsprechern schriftlich eröffnet. Dasselbe gilt, wenn der
 Beteiligte auf die Benutzung der Plattform verzichtet hat. *
@@ -1225,6 +1232,9 @@ Sachliche und persönliche Geltung der Baubewilligung
 Die Baubewilligung berechtigt zur Ausführung des bewilligten Bauvorhabens.
 1
 
+24
+
+705.100
 Die Baubewilligung gilt für den Gesuchsteller und den Eigentümer des
 Baugrundstückes. Die Inhaber einer Baubewilligung, deren Erteilung von besonderen Bedingungen oder vom Vorliegen von Spezialbewilligungen abhängig ist, können von dieser nur Gebrauch machen, wenn sie diese Bedingungen ebenfalls erfüllen und im Besitz der nötigen Spezialbewilligungen
 sind.
@@ -1253,9 +1263,6 @@ der Bauarbeiten am Eingang der Baustelle an einem gut sichtbaren Ort eine
 Bescheinigung der Baubewilligung anzuschlagen.
 1
 
-24
-
-705.100
 Diese Bescheinigung enthält die Dossiernummer, den Namen des Inhabers der Baubewilligung, die Parzellennummer oder die Ortsbezeichnung,
 den Gegenstand der Bewilligung, das Datum ihrer Ausstellung und die Gültigkeitsdauer. Ihr Inhalt ist identisch mit der ersten Seite der Baubewilligung.
 2
@@ -1279,12 +1286,15 @@ Einsprachen vorliegen:
 innert der Frist von 10 Tagen nach Eröffnung der Baubewilligung,
 sofern die aufschiebende Wirkung nicht von Amtes wegen angeordnet oder kein Gesuch um Gewährung der aufschiebenden
 Wirkung gestellt wurde,
+25
+
+705.100
 2.
-im Falle der Anordnung der aufschiebenden Wirkung, nach
-rechtskräftiger Aufhebung der von Amtes wegen oder auf Gesuch hin angeordneten aufschiebenden Wirkung.
 
 Art. 43
 
+im Falle der Anordnung der aufschiebenden Wirkung, nach
+rechtskräftiger Aufhebung der von Amtes wegen oder auf Gesuch hin angeordneten aufschiebenden Wirkung.
 Vorzeitiger Baubeginn
 
 Liegen gegen das Bauvorhaben keine Einsprachen vor und sind keine öffentlichen Interessen betroffen, so kann die zuständige Behörde nach Ablauf
@@ -1306,9 +1316,6 @@ oder gegebenenfalls den Abbruch der begonnenen Bauten und Anlagen mit
 Wiederherstellung des rechtmässigen Zustandes zu verlangen.
 2
 
-25
-
-705.100
 Die Bestimmungen des Gesetzes, welche die Ersatzvornahme, das Eingreifen ohne weiteres Verfahren und die Sicherung der Kosten betrifft, sind
 anwendbar.
 3
@@ -1332,6 +1339,9 @@ mehr mit dem ursprünglichen vergleichbar und bedarf damit eines neuen
 Baugesuches.
 2
 
+26
+
+705.100
 Die Baubewilligungsbehörde kann nach Anhörung der Beteiligten und der
 von der Projektänderung berührten Dritten das Verfahren ohne erneute öffentliche Auflage fortsetzen, beziehungsweise die Änderung des ursprünglich bewilligten Projektes gestatten, sofern weder öffentliche noch wesentliche nachbarliche Interessen davon berührt sind. Das Beschwerderecht
 bleibt vorbehalten.
@@ -1351,9 +1361,6 @@ Erteilung der Zusatzbewilligung setzt voraus, dass das bewilligte Bauvorhaben in
 nachbarlichen Interessen davon berührt werden.
 6
 
-26
-
-705.100
 4 Die Baupolizei
 Art. 46
 
@@ -1369,8 +1376,6 @@ b)
 
 c)
 
-d)
-
 die Einhaltung der in der Baubewilligung enthaltenen Bedingungen
 und Auflagen, die vor Baubeginn erfüllt sein müssen;
 bei Hochbauten und bei Tiefbauarbeiten nach dem Aushub der Baugrube:
@@ -1381,9 +1386,15 @@ das Vorhandensein eines Fixpunkts zur Festlegung der Höhenkoten;
 während den Bauarbeiten, die Einhaltung:
 1.
 der Koten und Höhenlagen,
+27
+
+705.100
 2.
-der genehmigten Pläne,
 3.
+
+d)
+
+der genehmigten Pläne,
 der Sicherheitsvorschriften und der hygienischen Bedingungen,
 insbesondere betreffend die Arbeiterunterkünfte,
 4.
@@ -1404,9 +1415,6 @@ oder nicht mehr bewohnten oder nicht mehr genutzten Bauten und Anlagen
 ausgehen.
 3
 
-27
-
-705.100
 Art. 47
 
 Wohn- und Nutzungsbewilligung
@@ -1437,10 +1445,15 @@ Frist zur Erfüllung ihrer Aufgaben.
 Er hat namentlich die folgenden Befugnisse:
 
 a)
+
+28
+
+er entscheidet im Zweifelsfall, ob ein Bauvorhaben einer Baubewilligung bedarf;
+
+705.100
 b)
 c)
 
-er entscheidet im Zweifelsfall, ob ein Bauvorhaben einer Baubewilligung bedarf;
 er erlässt nötigenfalls Baueinstellungsverfügungen und sorgt für deren
 Einhaltung;
 er kann die Mitarbeit der Kantonspolizei verlangen.
@@ -1454,9 +1467,6 @@ Departement bezeichneten Dienststelle und gegebenenfalls anderer betroffener Die
 Ausnahmebewilligungspflicht, des Baubewilligungsverfahrens und der baupolizeilichen Vorschriften.
 1
 
-28
-
-705.100
 T1 Übergangsbestimmung
 Art. T1-1
 Die vorliegende Verordnung ist ab ihrem Inkrafttreten anwendbar, unter
@@ -1476,6 +1486,9 @@ Die Modalitäten des bisherigen Artikels 36 für die Übermittlung von Dossiers 
 länger als 3 Jahre dauern.
 2
 
+29
+
+705.100
 T3 Übergangsbestimmung der Änderung vom 16. September
 2022 *
 Art. T3-1 *
@@ -1486,9 +1499,6 @@ Die in dieser Verordnung erwähnten Verfahren werden bis zum 31. Dezember 2024 a
 seine Zugänglichkeit für die Öffentlichkeit werden vom für das Bauwesen zuständigen Departement im Amtsblatt bekannt gegeben.
 2
 
-29
-
-705.100
 Während eines Zeitraums von einem Jahr ab Inkrafttreten des Gesetzes
 können die in Artikel 27 dieser Verordnung erwähnten Situationspläne, falls
 der Geometer noch nicht über eine qualifizierte elektronische Signatur verfügt, digitalisiert und vom Gesuchsteller auf der Plattform hinterlegt werden,
@@ -1538,6 +1548,14 @@ Geschossflächenziffer (GFZ) (Entwurf Art. 18 BauG und 13 ff. BauV)
 
 0.87
 
+30
+
+705.100
+Ausnützungsziffer (Art. 13 BauG
+und 5 ff. BauV)
+
+Geschossflächenziffer (GFZ) (Entwurf Art. 18 BauG und 13 ff. BauV)
+
 0.70
 
 0.93
@@ -1554,7 +1572,7 @@ Geschossflächenziffer (GFZ) (Entwurf Art. 18 BauG und 13 ff. BauV)
 
 1.13
 
-30
+31
 
 705.100
 
@@ -1666,6 +1684,8 @@ Art. 36 Abs. 4
 
 Art. 39
 
+32
+
 Änderung
 Erstfassung
 geändert
@@ -1743,8 +1763,6 @@ RO/AGS 2021-182, 2021-183,
 2021-184
 Titel geändert RO/AGS 2021-182, 2021-183,
 2021-184
-
-31
 
 705.100
 Beschluss Inkrafttreten Element
@@ -1831,6 +1849,9 @@ eingefügt
 16.09.2022
 16.09.2022
 16.09.2022
+20.03.2024
+20.03.2024
+20.03.2024
 
 Art. 2a
 Art. 19 Abs. 5
@@ -1867,6 +1888,9 @@ Art. 39a Abs. 2
 Art. 44 Abs. 4
 Titel T3
 Art. T3-1
+Art. 20
+Art. 20 Abs. 1
+Art. 20 Abs. 3
 
 eingefügt
 geändert
@@ -1903,9 +1927,10 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+Titel geändert
+geändert
+eingefügt
 
-32
-
 01.02.2023
 01.02.2023
 01.02.2023
@@ -1941,6 +1966,9 @@ eingefügt
 01.02.2023
 01.02.2023
 01.02.2023
+01.01.2025
+01.01.2025
+01.01.2025
 
 Quelle Publikation
 RO/AGS 2021-182, 2021-183,
@@ -1994,6 +2022,11 @@ RO/AGS 2023-013
 RO/AGS 2023-013
 RO/AGS 2023-013
 RO/AGS 2023-013
+RO/AGS 2024-089
+RO/AGS 2024-089
+RO/AGS 2024-089
+
+33
 
 705.100
 
@@ -2011,14 +2044,38 @@ geändert
 Art. 2a
 Art. 12 Abs. 1
 Art. 19 Abs. 5
+Art. 20
 Art. 20 Abs. 1
+Art. 20 Abs. 1
+Art. 20 Abs. 3
 Art. 23 Abs. 3
 
 16.09.2022
 28.02.2018
 16.09.2022
+20.03.2024
 16.09.2022
+20.03.2024
+20.03.2024
 28.02.2018
+
+01.02.2023
+01.06.2018
+01.02.2023
+01.01.2025
+01.02.2023
+01.01.2025
+01.01.2025
+01.01.2022
+
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 Art. 24
 
@@ -2125,35 +2182,14 @@ eingefügt
 
 Art. 24b
 Art. 24b Abs. 1
-Art. 27
-Art. 27 Abs. 1
 
-16.09.2022
-16.09.2022
-16.09.2022
-16.09.2022
-
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
+16.09.2022 01.02.2023
+16.09.2022 01.02.2023
 
 Titel geändert
 geändert
-Titel geändert
-geändert
 
-01.02.2023
-01.06.2018
-01.02.2023
-01.02.2023
-01.01.2022
-
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
+34
 
 Quelle Publikation
 BO/Abl. 31/2017
@@ -2162,33 +2198,10 @@ RO/AGS 2021-182, 2021-183,
 RO/AGS 2023-013
 BO/Abl. 22/2018
 RO/AGS 2023-013
+RO/AGS 2024-089
 RO/AGS 2023-013
-RO/AGS 2021-182, 2021-183,
-2021-184
-RO/AGS 2021-182, 2021-183,
-2021-184
-RO/AGS 2023-013
-RO/AGS 2021-182, 2021-183,
-2021-184
-RO/AGS 2023-013
-RO/AGS 2021-182, 2021-183,
-2021-184
-RO/AGS 2023-013
-RO/AGS 2021-182, 2021-183,
-2021-184
-RO/AGS 2023-013
-RO/AGS 2021-182, 2021-183,
-2021-184
-RO/AGS 2021-182, 2021-183,
-2021-184
-RO/AGS 2021-182, 2021-183,
-2021-184
-RO/AGS 2021-182, 2021-183,
-2021-184
-RO/AGS 2021-182, 2021-183,
-2021-184
-RO/AGS 2021-182, 2021-183,
-2021-184
+RO/AGS 2024-089
+RO/AGS 2024-089
 RO/AGS 2021-182, 2021-183,
 2021-184
 RO/AGS 2021-182, 2021-183,
@@ -2197,8 +2210,28 @@ RO/AGS 2023-013
 RO/AGS 2021-182, 2021-183,
 2021-184
 RO/AGS 2023-013
+RO/AGS 2021-182, 2021-183,
+2021-184
 RO/AGS 2023-013
+RO/AGS 2021-182, 2021-183,
+2021-184
 RO/AGS 2023-013
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
 RO/AGS 2023-013
 RO/AGS 2021-182, 2021-183,
 2021-184
@@ -2206,16 +2239,21 @@ RO/AGS 2023-013
 RO/AGS 2023-013
 RO/AGS 2023-013
 RO/AGS 2023-013
-
-33
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2023-013
+RO/AGS 2023-013
 
 705.100
 Element
+Art. 27
+Art. 27 Abs. 1
 Art. 32 Abs. 1
 
-Beschluss Inkrafttreten Änderung
-28.02.2018 01.01.2022
-geändert
+Beschluss
+16.09.2022
+16.09.2022
+28.02.2018
 
 Art. 33 Abs. 1
 
@@ -2248,6 +2286,11 @@ Art. 36 Abs. 3
 Art. 36 Abs. 4
 Art. 37 Abs. 1
 Art. 39
+
+Inkrafttreten
+01.02.2023
+01.02.2023
+01.01.2022
 
 28.02.2018 01.01.2022
 bis
@@ -2317,8 +2360,6 @@ Art. T3-1
 16.09.2022 01.02.2023
 16.09.2022 01.02.2023
 
-34
-
 01.02.2023
 01.02.2023
 01.02.2023
@@ -2326,7 +2367,14 @@ Art. T3-1
 01.02.2023
 01.01.2022
 
+Änderung
+Titel geändert
+geändert
+geändert
+
 Quelle Publikation
+RO/AGS 2023-013
+RO/AGS 2023-013
 RO/AGS 2021-182, 2021-183,
 2021-184
 geändert
@@ -2409,3 +2457,5 @@ eingefügt
 RO/AGS 2023-013
 eingefügt
 RO/AGS 2023-013
+
+35

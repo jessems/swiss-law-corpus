@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.100"
 title: "Bauverordnung"
 lang: "fr"
-version: "2023-02-01"
-source: "https://www.lexfind.ch/tolv/244360/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249505/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19110"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les constructions
 (OC)
-du 22.03.2017 (état 01.02.2023)
+du 22.03.2017 (état 01.01.2025)
 
 Le Conseil d'Etat du canton du Valais
 vu l’article 57 alinéa 2 de la Constitution cantonale;
@@ -523,13 +523,15 @@ charge des constructions (ci-après: département). Les documents comprennent le
 
 Art. 20
 
-Renouvellement et remplacement des installations de combustion
+Renouvellement et remplacement des installations de combustion *
 
-Le renouvellement et le remplacement des chaudières à mazout, à gaz et
-à bois, sans changement d’emplacement de la cheminée, doit être annoncé
-avant le début des travaux à l’autorité délivrant les autorisations de
-construire. L’annonce doit être faite au format papier ou au format numérique sur la plateforme, au choix de celui qui est tenu d’annoncer, dans un
-délai de 30 jours avant le début des travaux. *
+Le renouvellement d’une chaudière à bois par une nouvelle chaudière
+d’une puissance inférieure à 70 kW et alimentées aux pellets et le remplacement de chaudières à mazout ou à gaz par des chaudières à bois d’une
+puissance inférieure à 70 kW et alimentées aux pellets sans changement
+d’emplacement de la cheminée, doivent être annoncés avant le début des
+travaux à l’autorité délivrant les autorisations de construire. L’annonce doit
+être faite au format papier ou au format numérique sur la plateforme, au
+choix de celui qui est tenu d’annoncer, dans un délai de 30 jours avant le début des travaux. *
 1
 
 Les plans et autres documents à joindre à l’annonce ainsi que le nombre
@@ -538,6 +540,14 @@ documents comprennent les éléments d’information utiles et nécessaires
 pour vérifier le respect des conditions de la législation spéciale.
 2
 
+Le renouvellement ou le remplacement d’une installation de combustion,
+quel que soit son type, par une installation de combustion à énergie fossile
+est toujours soumise à autorisation de construire. *
+3
+
+11
+
+705.100
 3.1.2 Organes cantonaux
 Art. 21
 
@@ -549,14 +559,10 @@ de six membres:
 
 a)
 
-trois membres externes choisis dans les trois régions constitutionnelles, dont un exerce la fonction de président et les deux autres la
-fonction de vice-président;
-
-11
-
-705.100
 b)
 
+trois membres externes choisis dans les trois régions constitutionnelles, dont un exerce la fonction de président et les deux autres la
+fonction de vice-président;
 trois représentants des services cantonaux en charge de l’aménagement du territoire, des bâtiments et des questions juridiques du département, ceux-ci pouvant se faire remplacer.
 
 La CCC est un organe indépendant et est rattachée administrativement au
@@ -582,20 +588,24 @@ La CCC peut également émettre des directives visant à clarifier l’applicati
 Art. 22
 1
 
-Secrétariat cantonal des constructions
-
 Le SeCC a notamment les tâches suivantes:
 
 a)
 
+12
+
+Secrétariat cantonal des constructions
+
+il requiert les préavis et décisions des organes cantonaux compétents
+et communique aux communes, dans les 30 jours dès réception d’un
+dossier complet, le résultat des prises de position des organes consultés;
+
+705.100
 b)
 
 c)
 d)
 
-il requiert les préavis et décisions des organes cantonaux compétents
-et communique aux communes, dans les 30 jours dès réception d’un
-dossier complet, le résultat des prises de position des organes consultés;
 il collecte les prises de position des communes et des organes cantonaux pour les projets relevant de la compétence de la Confédération et
 les transmet à l’autorité compétente;
 il prépare les dossiers soumis à une autorisation de construire cantonale et assure le secrétariat de la CCC;
@@ -604,9 +614,6 @@ il remplit les tâches de la police des constructions qui lui ont été attribu�
 Les communes et les organes cantonaux peuvent faire appel à la collaboration et au conseil du service désigné par le département et du SeCC.
 2
 
-12
-
-705.100
 3.2 Demande de renseignements et demande de décision préalable
 Art. 23
 
@@ -642,6 +649,9 @@ construire déposée sur la plateforme. *
 
 …*
 
+13
+
+705.100
 Lors du dépôt de la demande d’autorisation de construire sur la plateforme,
 le formulaire officiel mis à disposition sur la plateforme doit être rempli et ensuite validé par l’auteur des plans, le propriétaire du fonds et le requérant ou
 son mandataire. *
@@ -661,9 +671,6 @@ Les documents suivants sont joints à la demande déposée sur la plateforme: *
 4
 
 a) * le plan de situation;
-13
-
-705.100
 b) * les plans et les documents spéciaux du projet;
 c) * un extrait valable du Registre foncier ou du cadastre avec mention des
 servitudes et des restrictions de droit public si nécessaire.
@@ -689,12 +696,15 @@ b)
 c)
 d)
 
+14
+
 le plan de situation;
 les plans et les documents spéciaux du projet;
 un extrait valable du Registre foncier ou du cadastre avec mention des
 servitudes et des restrictions de droit public si nécessaire;
 un extrait de la carte topographique au 1:25'000 comportant l’emplacement du projet désigné par une croix rouge.
 
+705.100
 Art. 24b * Demande - Format - Dispositions communes *
 Les dispositions du présent article sont applicables aux demandes déposées sur la plateforme ainsi qu’aux demandes déposées au format papier. *
 1
@@ -707,9 +717,6 @@ Pour les projets de peu d’importance, l’autorité compétente en matière
 d’autorisation de construire peut déroger aux règles de forme de la demande.
 3
 
-14
-
-705.100
 Art. 25
 
 Demande - Auteur de plans
@@ -754,7 +761,9 @@ bâtiment;
 la transformation d’un bâtiment avec la modification ou le déplacement
 des ouvertures;
 les aménagements extérieurs importants, les accès ainsi que les garages.
+15
 
+705.100
 Art. 26
 1
 
@@ -767,16 +776,6 @@ a)
 b)
 
 c)
-
-les noms et adresses du propriétaire ou des propriétaires du fonds, du
-requérant ou de son mandataire et, le cas échéant, de l’auteur des
-plans;
-l’emplacement exact de la parcelle, sa surface constructible, ses coordonnées, l’affectation de la zone et, le cas échéant, la zone de dangers;
-l’affectation précise de la construction projetée;
-
-15
-
-705.100
 d)
 
 e)
@@ -792,6 +791,11 @@ l)
 
 m)
 
+les noms et adresses du propriétaire ou des propriétaires du fonds, du
+requérant ou de son mandataire et, le cas échéant, de l’auteur des
+plans;
+l’emplacement exact de la parcelle, sa surface constructible, ses coordonnées, l’affectation de la zone et, le cas échéant, la zone de dangers;
+l’affectation précise de la construction projetée;
 les dimensions principales des constructions et installations, le mode
 de construction, les matériaux, le genre et la couleur des façades et de
 la toiture ainsi que le mode d’alimentation énergétique;
@@ -818,6 +822,9 @@ un objet particulièrement digne de protection compris dans un inventaire, un
 classement ou dans le plan d’affectation de zones.
 2
 
+16
+
+705.100
 Art. 27
 
 Plan de situation - Format *
@@ -829,9 +836,6 @@ sur ces documents une signature manuscrite lorsque le format papier est
 applicable et une signature électronique qualifiée lorsque le format numérique est applicable. *
 1
 
-16
-
-705.100
 Si l’auteur du projet fait figurer lui-même sur le plan de situation les indications requises, il utilise des couleurs permettant de les distinguer des inscriptions attestées par le géomètre breveté inscrit au registre fédéral ou le teneur de cadastre.
 2
 
@@ -858,10 +862,6 @@ i)
 
 j)
 
-k)
-
-l)
-
 Plan de situation - Contenu
 
 les limites et les numéros de la parcelle à bâtir et des parcelles voisines, le nom de leurs propriétaires, les constructions et installations
@@ -881,16 +881,20 @@ les distances par rapport aux voies publiques, aux fonds et aux bâtiments voisi
 un point de repère de nivellement coté, contrôlable sur le terrain, sis
 en dehors des aménagements prévus pour la construction et fixé par
 le géomètre mandaté;
+17
+
+705.100
+k)
+
+l)
+
+m)
+
 les équipements du terrain, en particulier l’accès routier ou piétonnier,
 les conduites d’eau potable, d’eaux usées et des eaux claires ainsi
 que l’alimentation énergétique et la présence d’un réseau de gaz ou
 de chaleur à distance;
 l’emplacement des installations de stockage de carburant ou de production d’énergie, en particulier les installations de production de chaleur (pompe à chaleur, échangeur, chaudière à gaz ou à mazout, etc.);
-17
-
-705.100
-m)
-
 les objets reconnus dignes de protection existants sur la parcelle à bâtir et sur les parcelles voisines.
 
 Art. 29
@@ -933,21 +937,18 @@ Lors de constructions contiguës, l’amorce des bâtiments voisins doit être
 indiquée sur une longueur suffisante en plan et en façades, ainsi qu’un dos sier photographique joint.
 3
 
+18
+
+705.100
 Art. 30
 1
+
+Documents spéciaux
 
 Doivent être joints à la demande:
 
 a)
 
-18
-
-Documents spéciaux
-
-pour les lieux d’extraction des matériaux et les décharges: les surfaces, la profondeur des excavations et la hauteur des remblais, les
-profils en long et en travers, la nature du matériel exploité ou entreposé, les plans de reboisement ou de remise en état;
-
-705.100
 b)
 
 c)
@@ -956,6 +957,8 @@ d)
 
 e)
 
+pour les lieux d’extraction des matériaux et les décharges: les surfaces, la profondeur des excavations et la hauteur des remblais, les
+profils en long et en travers, la nature du matériel exploité ou entreposé, les plans de reboisement ou de remise en état;
 pour les constructions industrielles, commerciales et hôtelières: les
 pièces et renseignements exigés par les autorités fédérales et cantonales compétentes;
 pour les constructions et transformations de halles de travail industrielles ou commerciales, ou de bâtiments d’une hauteur égale ou supérieure à deux niveaux sur rez: le report sur les plans des éléments
@@ -983,6 +986,9 @@ des indications concernant le programme des travaux, les mesures de sécurité e
 cantonal.
 3
 
+19
+
+705.100
 Lorsque le projet nécessite l’élaboration d’une étude d’impact, l’autorité
 compétente vérifie avant la mise à l’enquête publique que l’enquête préliminaire selon le droit de l’environnement a été effectuée.
 4
@@ -992,9 +998,6 @@ plans de ces derniers doivent être approuvés par l’autorité compétente ava
 le début des travaux.
 5
 
-19
-
-705.100
 3.3.2 Publication et mise à l’enquête publique
 Art. 31
 
@@ -1036,6 +1039,9 @@ procédure par les personnes intéressées et par le chargé de sécurité afin
 que ce dernier puisse examiner le projet. *
 1bis
 
+20
+
+705.100
 Au plus tard 30 jours après la fin de la mise à l’enquête, le conseil municipal dépose sur la plateforme son préavis ainsi que les autres documents à
 remplir, tels que les formulaires à valider par le chargé de sécurité. *
 2
@@ -1043,9 +1049,6 @@ remplir, tels que les formulaires à valider par le chargé de sécurité. *
 Si le format papier est applicable, le SeCC imprime les préavis pour les intégrer au dossier papier. *
 3
 
-20
-
-705.100
 3.3.3 Opposition
 Art. 34
 
@@ -1082,6 +1085,9 @@ Art. 36 *
 
 …
 
+21
+
+705.100
 Art. 37
 
 Octroi ou refus
@@ -1090,9 +1096,6 @@ En veillant à respecter le principe de coordination et après examen des
 éventuels préavis des services cantonaux, l’autorité compétente délivre l’autorisation de construire, le cas échéant, avec les autorisations spéciales.
 1
 
-21
-
-705.100
 Les autres autorisations nécessaires sont notifiées aux intéressés par
 l’autorité de la procédure décisive en même temps que la décision relative à
 l'autorisation de construire dans la mesure où aucune disposition de la législation spéciale ne s'y oppose, ce conformément au format choisi lors de l’engagement de la procédure. Les autorisations spéciales cantonales font partie intégrante de la décision d’autorisation de construire rendues par la
@@ -1131,8 +1134,12 @@ g)
 h)
 i)
 j)
-4
+22
 
+la justification des conditions, charges et restrictions de droit public
+contenues dans l’autorisation de construire;
+la justification du refus de l’autorisation de construire;
+la prise de position sur les oppositions.
 l’octroi ou le refus de l’autorisation dérogatoire requise;
 l’octroi ou le refus de l’autorisation de construire;
 les conditions et charges liées à l’autorisation de construire, ainsi que
@@ -1146,24 +1153,17 @@ le sort des oppositions;
 la durée de validité de l’autorisation de construire;
 les frais de décision et les émoluments.
 
+705.100
+4
+
 L’indication des voies de recours comprend:
 
 a)
-
-22
-
-la justification des conditions, charges et restrictions de droit public
-contenues dans l’autorisation de construire;
-la justification du refus de l’autorisation de construire;
-la prise de position sur les oppositions.
-
-le délai, la forme et l’instance de recours en matière de construction;
-
-705.100
 b)
 
 c)
 
+le délai, la forme et l’instance de recours en matière de construction;
 la mention que le bénéficiaire ne peut faire usage de l’autorisation de
 construire en cas d’octroi de l’effet suspensif:
 1.
@@ -1206,15 +1206,15 @@ Le Conseil d’Etat fixe les autres modalités de notification des décisions
 dans le ReC. *
 5
 
+23
+
+705.100
 Art. 39a * Notification - Format papier *
 La décision du conseil municipal d’une commune ayant renoncé à l’utilisation de la plateforme est notifiée par écrit au requérant ou à son mandataire
 et aux opposants. Il en va de même dans le cas où l’administré a renoncé à
 l’utilisation de la plateforme. *
 1
 
-23
-
-705.100
 L’autorisation de construire notifiée au requérant ou à son mandataire est
 accompagnée d’un exemplaire du formulaire de demande d’autorisation de
 construire ainsi que des plans approuvés par le conseil municipal, du formulaire eConstruction et des éventuelle autorisations spéciales. *
@@ -1263,15 +1263,15 @@ Le bénéficiaire d’une autorisation de construire doit afficher dès le débu
 pour la durée des travaux l’attestation de l’autorisation de construire à l’entrée du chantier, à un endroit bien visible, pour autant que l’autorité compétente l’ait exigé.
 1
 
+24
+
+705.100
 Cette attestation comporte le numéro du dossier, le nom du bénéficiaire, le
 numéro de parcelle ou l’indication du lieu, l’objet de l’autorisation, la date de
 sa délivrance et la durée de validité. Son contenu est identique à celui de la
 première page de l’autorisation de construire.
 2
 
-24
-
-705.100
 3.3.6 Début des travaux, achèvement des travaux et modifications du
 projet
 Art. 42
@@ -1321,6 +1321,9 @@ démolition des constructions et installations commencées avec remise en
 état des lieux dans un état conforme au droit.
 2
 
+25
+
+705.100
 Les dispositions de la loi concernant l’exécution par substitution, l’intervention sans procédure préalable et la garantie des frais y relatifs sont applicables.
 3
 
@@ -1328,9 +1331,6 @@ Le format applicable à la procédure de demande d’autorisation de
 construire autorisée s’applique dans les cas énoncés aux alinéas précédents. *
 4
 
-25
-
-705.100
 Art. 45
 
 Modifications du projet sans mise à l’enquête publique
@@ -1844,6 +1844,9 @@ introduit
 16.09.2022
 16.09.2022
 16.09.2022
+20.03.2024
+20.03.2024
+20.03.2024
 
 Art. 2a
 Art. 19 al. 5
@@ -1880,6 +1883,9 @@ Art. 39a al. 2
 Art. 44 al. 4
 Titre T3
 Art. T3-1
+Art. 20
+Art. 20 al. 1
+Art. 20 al. 3
 
 introduit
 modifié
@@ -1915,6 +1921,9 @@ introduit
 modifié
 introduit
 introduit
+introduit
+titre modifié
+modifié
 introduit
 
 32
@@ -1954,6 +1963,9 @@ introduit
 01.02.2023
 01.02.2023
 01.02.2023
+01.01.2025
+01.01.2025
+01.01.2025
 
 Source publication
 RO/AGS 2021-182, 2021183, 2021-184
@@ -1999,6 +2011,9 @@ RO/AGS 2023-013
 RO/AGS 2023-013
 RO/AGS 2023-013
 RO/AGS 2023-013
+RO/AGS 2024-089
+RO/AGS 2024-089
+RO/AGS 2024-089
 
 705.100
 
@@ -2009,7 +2024,10 @@ Préambule
 Art. 2a
 Art. 12 al. 1
 Art. 19 al. 5
+Art. 20
 Art. 20 al. 1
+Art. 20 al. 1
+Art. 20 al. 3
 Art. 23 al. 3
 Art. 24
 Art. 24
@@ -2036,8 +2054,6 @@ Art. 24a al. 3
 Art. 24b
 Art. 24b
 Art. 24b al. 1
-Art. 27
-Art. 27 al. 1
 
 Adoption
 Entrée en vigueur Modification
@@ -2056,9 +2072,18 @@ BO/Abl. 22/2018
 16.09.2022 01.02.2023
 modifié
 RO/AGS 2023-013
+20.03.2024 01.01.2025
+titre modifié
+RO/AGS 2024-089
 16.09.2022 01.02.2023
 modifié
 RO/AGS 2023-013
+20.03.2024 01.01.2025
+modifié
+RO/AGS 2024-089
+20.03.2024 01.01.2025
+introduit
+RO/AGS 2024-089
 28.02.2018 01.01.2022
 introduit
 RO/AGS 2021-182, 2021183, 2021-184
@@ -2131,12 +2156,6 @@ RO/AGS 2023-013
 28.02.2018 01.01.2022
 introduit
 RO/AGS 2021-182, 2021183, 2021-184
-16.09.2022 01.02.2023
-titre modifié
-RO/AGS 2023-013
-16.09.2022 01.02.2023
-modifié
-RO/AGS 2023-013
 16.09.2022 01.02.2023
 titre modifié
 RO/AGS 2023-013
@@ -2148,12 +2167,14 @@ RO/AGS 2023-013
 
 705.100
 Elément
+Art. 27
+Art. 27 al. 1
 Art. 32 al. 1
 
 Adoption
-Entrée en vigueur Modification
-28.02.2018 01.01.2022
-modifié
+16.09.2022
+16.09.2022
+28.02.2018
 
 Art. 33 al. 1
 
@@ -2308,6 +2329,11 @@ Art. 39
 
 bis
 
+Entrée en vigueur
+01.02.2023
+01.02.2023
+01.01.2022
+
 01.02.2023
 01.02.2023
 01.02.2023
@@ -2315,7 +2341,14 @@ bis
 01.02.2023
 01.01.2022
 
+Modification
+titre modifié
+modifié
+modifié
+
 Source publication
+RO/AGS 2023-013
+RO/AGS 2023-013
 RO/AGS 2021-182, 2021183, 2021-184
 RO/AGS 2021-182, 2021183, 2021-184
 RO/AGS 2023-013
