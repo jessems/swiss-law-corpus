@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.18"
 title: "Beschluss des Kantonsrates über die Festsetzung der Entschädigung für die Mitglieder des Regierungsrates"
 lang: "de"
-version: "2024-01-01"
-source: "https://zh.odat.ch/cc/172.18-124.html"
+version: "2025-01-01"
+source: "https://zh.odat.ch/cc/172.18-128.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22457"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -24,8 +24,8 @@ I. a. Der Jahreslohn der Mitglieder des Regierungsrates beträgt 125% des höchs
 
 [^4]. Der Lohnanspruch beginnt mit dem Amtsantritt und endet mit dem Ausscheiden aus dem Amt. Vorbehalten bleiben die Bestimmungen des Personalrechts über den Lohnnachgenuss im Todesfall.
 
-- b. [^5] Die Regierungspräsidentin oder der Regierungspräsident erhält eine Zulage von Fr. 25 134, die Vizepräsidentin oder der Vizepräsident eine solche von Fr. 12 567.
-- c. [^5] Für besondere mit dem Amt verbundene Auslagen wird den Mitgliedern des Regierungsrates eine feste jährliche Entschädigung von Fr. 12 936 ausgerichtet.
+- b. [^5] Die Regierungspräsidentin oder der Regierungspräsident erhält eine Zulage von Fr. 25 410, die Vizepräsidentin oder der Vizepräsident eine solche von Fr. 12 705.
+- c. [^5] Für besondere mit dem Amt verbundene Auslagen wird den Mitgliedern des Regierungsrates eine feste jährliche Entschädigung von Fr. 13 078 ausgerichtet.
 - d. Die Zulagen gemäss Ziff. I lit. b und die Spesenvergütungen gemäss Ziff. I lit. c werden im gleichen Masse der Teuerung angepasst wie die Löhne des Staatspersonals.
 - II. Entschädigungen, namentlich Honorare, Sitzungsgelder und Pauschalspesen, die den Mitgliedern des Regierungsrates in ihrer Eigenschaft als Vertreterinnen und Vertreter des Kantons in Organisationen des öffentlichen und privaten Rechts zukommen, fallen in die Staatskasse.
 - III. Auf die Mitglieder des Regierungsrates sinngemäss anwendbar sind insbesondere die personalrechtlichen Bestimmungen über
@@ -39,4 +39,4 @@ I. a. Der Jahreslohn der Mitglieder des Regierungsrates beträgt 125% des höchs
 [^2]: LS 172.1.
 [^3]: ABl 2015-09-18.
 [^4]: LS 177.111.
-[^5]: Fassung gemäss RRB vom 27. September 2023 (OS 79, 1; ABl 2023-10-02). In Kraft seit 1. Januar 2024.
+[^5]: Fassung gemäss RRB vom 25. September 2024 (OS 80, 1; ABl 2024-10-04). In Kraft seit 1. Januar 2025.
