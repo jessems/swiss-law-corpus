@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05.10"
 title: "Règlement fixant le tarif des frais en matière civile"
 lang: "fr"
-version: "2015-09-23"
-source: "https://www.lexfind.ch/tolv/235895/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249901/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31872"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 1 05.10: Règlement fixant le tarif des frais en matière civile (RTFMC)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 23 septembre 2015
+Dernières modifications au 1er janvier 2025
 
 Règlement fixant le tarif des frais
 en matière civile
@@ -564,12 +564,16 @@ Art. 81
 Certificats, attestations
 La délivrance d'une attestation du caractère exécutoire, d'une copie certifiée conforme, d'un certificat ou d'une
 autre attestation donne lieu à un émolument de 30 francs à 300 francs.
-Art. 82
-Copies, photocopies
-1 Les copies non certifiées conformes, les photocopies d'actes ou l'impression d'actes transmis par voie
-électronique peuvent donner lieu à un émolument.
-2 L'émolument est de 2 francs par page ou fraction de page, mais au minimum de 20 francs. Au-delà de 50
-pages, l'émolument est de 1 franc par page.
+Art. 82(5) Copies
+1 La délivrance de copies non certifiées conformes ou d’actes (papier ou numérique) ou l'impression d'actes
+transmis par voie électronique peuvent donner lieu à un émolument.
+2 L’émolument est de 1 franc par page jusqu’au format A3 inclus, quels que soient le support et le mode de
+transmission utilisés.
+3 L’émolument est de 5 à 250 francs par page pour le format supérieur au format A3, quels que soient le support
+et le mode de transmission utilisés.
+4 En cas de remise de données sur un support électronique, s’ajoute le coût de ce dernier.
+5 En cas de délivrance simultanée d’un support électronique de contenu identique à plusieurs parties,
+l’émolument est réparti entre elles. Si la délivrance n’est pas simultanée, l’émolument est réduit de 50%.
 Art. 83
 Insertions
 La préparation d'une insertion dans la Feuille d'avis officielle ou dans la Feuille officielle suisse du commerce
@@ -589,52 +593,56 @@ Affaires pécuniaires
 1 Pour les affaires pécuniaires, le défraiement prend pour base le tarif ci-dessous. Sans préjudice de l'article
 23(3) de la loi d’application du code civil, il peut s'en écarter de plus ou moins 10% pour tenir compte des éléments
 rappelés à l'article 84.
-Valeur litigieuse
-Défraiement
-– jusqu'à 5 000 fr.
-25% de la valeur litigieuse mais au
-moins 100 fr.
-– au-delà de 5 000 fr. et
-1 250 fr. plus 23% de la valeur
-jusqu'à 10 000 fr.
-litigieuse dépassant 5 000 fr.
 Source SILGENEVE PUBLIC, 8
 
 rsGE E 1 05.10: Règlement fixant le tarif des frais en matière civile (RTFMC)
-– au-delà de 10 000 fr. et
+Valeur litigieuse
+– jusqu'à 5 000 fr.
+
+Défraiement
+25% de la valeur litigieuse mais au
+moins 100 fr.
+1 250 fr. plus 23% de la valeur
+litigieuse dépassant 5 000 fr.
 2 400 fr. plus 15% de la valeur
-jusqu'à 20 000 fr.
 litigieuse dépassant 10 000 fr.
-– au-delà de 20 000 fr. et
 3 900 fr. plus 11% de la valeur
-jusqu'à 40 000 fr.
 litigieuse dépassant 20 000 fr.
-– au-delà de 40 000 fr. et
 6 100 fr. plus 9% de la valeur
-jusqu'à 80 000 fr.
 litigieuse dépassant 40 000 fr.
-– au-delà de 80 000 fr. et
 9 700 fr. plus 6% de la valeur
-jusqu'à 160 000 fr.
 litigieuse dépassant 80 000 fr.
-– au-delà de 160 000 fr. et
 14 500 fr. plus 3,5% de la valeur
-jusqu'à 300 000 fr.
 litigieuse dépassant 160 000 fr.
-– au-delà de 300 000 fr. et
 19 400 fr. plus 2% de la valeur
-jusqu'à 600 000 fr.
 litigieuse dépassant 300 000 fr.
-– au-delà de 600 000 fr. et
 25 400 fr. plus 1,5% de la valeur
-jusqu'à 1 million de fr.
 litigieuse dépassant 600 000 fr.
-– au-delà de 1 million de fr. 31 400 fr. plus 1% de la valeur
-et jusqu'à 4 millions de fr. litigieuse dépassant 1 million de fr.
-– au-delà de 4 millions de
+31 400 fr. plus 1% de la valeur
+litigieuse dépassant 1 million de fr.
 61 400 fr. plus 0,75% de la valeur
-fr. et jusqu'à 10 millions
 litigieuse dépassant 4 millions de fr.(4)
+
+– au-delà de 5 000 fr. et
+jusqu'à 10 000 fr.
+– au-delà de 10 000 fr. et
+jusqu'à 20 000 fr.
+– au-delà de 20 000 fr. et
+jusqu'à 40 000 fr.
+– au-delà de 40 000 fr. et
+jusqu'à 80 000 fr.
+– au-delà de 80 000 fr. et
+jusqu'à 160 000 fr.
+– au-delà de 160 000 fr. et
+jusqu'à 300 000 fr.
+– au-delà de 300 000 fr. et
+jusqu'à 600 000 fr.
+– au-delà de 600 000 fr. et
+jusqu'à 1 million de fr.
+– au-delà de 1 million de fr.
+et jusqu'à 4 millions de fr.
+– au-delà de 4 millions de
+fr. et jusqu'à 10 millions
 de fr.
 – au-delà de 10 millions
 106 400 fr. plus 0,5% de la valeur
@@ -674,14 +682,15 @@ Art. 92
 Disposition transitoire
 1 Les procédures en cours à l'entrée en vigueur du présent règlement restent soumises au règlement fixant le
 tarif des greffes en matière civile, du 9 avril 1997, jusqu'à la clôture de l'instance.
+Source SILGENEVE PUBLIC, 9
+
+rsGE E 1 05.10: Règlement fixant le tarif des frais en matière civile (RTFMC)
 2 Toutefois, les voies de recours et d'exécution régies par le code de procédure civile, du 19 décembre 2008,
+
 sont soumises au présent règlement.
 Art. 93
 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er janvier 2011.
-Source SILGENEVE PUBLIC, 9
-
-rsGE E 1 05.10: Règlement fixant le tarif des frais en matière civile (RTFMC)
 
 RSG
 
@@ -702,6 +711,7 @@ chap. III du titre I de la 2e partie, 45, 46
 3. n.t. : rectification selon 7C/1, B 2 05
 (2°cons., 85/1)
 4. n.t. : 85/1
+5. n.t. : 82
 
 Date
 d'adoption
@@ -726,7 +736,9 @@ vigueur
 09.09.2013
 
 16.09.2015
+30.10.2024
 
 23.09.2015
+01.01.2025
 
 Source SILGENEVE PUBLIC, 10
