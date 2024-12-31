@@ -3,161 +3,94 @@ jurisdiction: "BE"
 number: "152.141"
 title: "Verordnung über den Auslagenersatz für die Mitglieder des Regierungsrates"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/242239/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253364/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22827"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Verordnung über den Auslagenersatz für die Mitglieder des Regierungsrates (ARV)
 
-152.141
-
-Verordnung
-über den Auslagenersatz für die Mitglieder des Regierungsrates (ARV)
-vom 21.10.2020 (Stand 01.01.2021)
+vom 21.10.2020 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 4 Absatz 2 des Gesetzes vom 27. März 2002 über die finanziellen Leistungen an die Mitglieder des Regierungsrates1),
+
+gestützt auf Artikel 4 Absatz 2 des Gesetzes vom 27. März 2002 über die finanziellen Leistungen an die Mitglieder des Regierungsrates[^1],
+
 auf Antrag der Staatskanzlei,
+
 beschliesst:
-Art. 1
-Gegenstand
-1
-Diese Verordnung regelt den Ersatz der Auslagen, die den Mitgliedern des
-Regierungsrates aufgrund ihres Amtes entstehen.
-2
 
-a
-b
-c
+###### Art. 1 Gegenstand
 
-Nicht Gegenstand dieser Verordnung sind:
-Aufwendungen, die dem Kanton aus Anlässen des Regierungskollegiums
-erwachsen,
-Aufwendungen, die den einzelnen Mitgliedern des Regierungsrates aufgrund einer vom Regierungsrat beschlossenen Delegation anfallen,
-die Präsidialzulage gemäss Artikel 3 des Gesetzes über die finanziellen
-Leistungen an die Mitglieder des Regierungsrates.
+<sup>1</sup> Diese Verordnung regelt den Ersatz der Auslagen, die den Mitgliedern des Regierungsrates aufgrund ihres Amtes entstehen.
 
-Art. 2
-Auslagenersatz
-1
-Die Auslagen werden ersetzt
-a
-b
+<sup>2</sup> Nicht Gegenstand dieser Verordnung sind:
 
-als persönliche Aufwandentschädigung gemäss Artikel 2 des Gesetzes
-über die finanziellen Leistungen an die Mitglieder des Regierungsrates
-(Pauschalentschädigung),
-als Entschädigung im Einzelfall (Einzelfallentschädigung).
+- a Aufwendungen, die dem Kanton aus Anlässen des Regierungskollegiums erwachsen,
+- b Aufwendungen, die den einzelnen Mitgliedern des Regierungsrates aufgrund einer vom Regierungsrat beschlossenen Delegation anfallen,
+- c die Präsidialzulage gemäss Artikel 3 des Gesetzes über die finanziellen Leistungen an die Mitglieder des Regierungsrates.
 
-Art. 3
-Pauschalentschädigung
-1
-Mit der Pauschalentschädigung werden insbesondere folgende Auslagen ersetzt:
-a
-b
-1)
+###### Art. 2 Auslagenersatz
 
-Kosten für die Benützung des privaten Fahrzeugs für dienstliche Zwecke,
-Kosten für die Benützung der privaten Infrastruktur für dienstliche Zwecke,
+<sup>1</sup> Die Auslagen werden ersetzt
 
-BSG 153.31
-* Änderungstabellen am Schluss des Erlasses
-20-105
+- a als persönliche Aufwandentschädigung gemäss Artikel 2 des Gesetzes über die finanziellen Leistungen an die Mitglieder des Regierungsrates (Pauschalentschädigung),
+- b als Entschädigung im Einzelfall (Einzelfallentschädigung).
 
-152.141
-c
-d
+###### Art. 3 Pauschalentschädigung
 
-2
+<sup>1</sup> Mit der Pauschalentschädigung werden insbesondere folgende Auslagen ersetzt:
 
-Bekleidungskosten,
-sonstige Kleinauslagen wie Kosten für Schliessfächer, Trinkgelder oder
-Kleinspenden.
+- a Kosten für die Benützung des privaten Fahrzeugs für dienstliche Zwecke,
+- b Kosten für die Benützung der privaten Infrastruktur für dienstliche Zwecke,
+- c Bekleidungskosten,
+- d \* Kleinauslagen bis zum Betrag von 50 Franken pro Auslage.
 
-Art. 4
-Einzelfallentschädigung
-1
-Mit der Einzelfallentschädigung werden folgende Auslagen ersetzt:
-a
-b
-c
-d
+###### Art. 4 Einzelfallentschädigung
 
-Verpflegungskosten,
-Unterkunftskosten,
-Fahrkosten,
-Kosten für Auslandreisen.
+<sup>1</sup> Mit der Einzelfallentschädigung werden folgende Auslagen ersetzt:
 
-Art. 5
-Weitere Leistungen
-1
-Den Mitgliedern des Regierungsrates stehen die folgenden weiteren Leistungen zur Verfügung:
-a
-b
-c
+- a Verpflegungskosten,
+- b Unterkunftskosten,
+- c Fahrkosten,
+- d Kosten für Auslandreisen.
 
-wahlweise ein Generalabonnement 1. Klasse der SBB oder ein am Arbeitsort reservierter Parkplatz,
-die Benutzung des kantonalen Automobildiensts für Dienstfahrten,
-die Benutzung der für die dienstlichen Bedürfnisse notwendigen Informations- und Kommunikationsmittel.
+<sup>2</sup> Auslagen bis 50 Franken gelten als Kleinauslagen gemäss Artikel 3 Absatz 1 Buchstabe d und werden nicht ersetzt. \*
 
-Art. 6
-Aufhebung eines Erlasses
-1
-Die Verordnung vom 7. August 2002 über den Auslagenersatz und den Anspruch auf die Benützung der kantonalen Infrastruktur für die Mitglieder des
-Regierungsrates2) wird aufgehoben.
-Art. 7
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2021 in Kraft.
+###### Art. 5 Weitere Leistungen
 
-Bern, 21. Oktober 2020
+<sup>1</sup> Den Mitgliedern des Regierungsrates stehen die folgenden weiteren Leistungen zur Verfügung:
 
-2)
+- a wahlweise ein Generalabonnement 1. Klasse der SBB oder ein am Arbeitsort reservierter Parkplatz,
+- b die Benutzung des kantonalen Automobildiensts für Dienstfahrten,
+- c die Benutzung der für die dienstlichen Bedürfnisse notwendigen Informations- und Kommunikationsmittel.
 
-BSG 152.141
+###### Art. 6 Aufhebung eines Erlasses
 
-Im Namen des Regierungsrates
-Der Präsident: Schnegg
-Der Staatsschreiber: Auer
+<sup>1</sup> Die Verordnung vom 7. August 2002 über den Auslagenersatz und den Anspruch auf die Benützung der kantonalen Infrastruktur für die Mitglieder des Regierungsrates[^2] wird aufgehoben.
 
-3
+###### Art. 7 Inkrafttreten
 
-152.141
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2021 in Kraft.
+
+Bern, 21. Oktober 2020 Im Namen des Regierungsrates Der Präsident: Schnegg Der Staatsschreiber: Auer
 
 Änderungstabelle - nach Beschluss
-Beschluss
-21.10.2020
 
-Inkrafttreten
-01.01.2021
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-20-105
-
-152.141
-
-4
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 21.10.2020 | 01.01.2021 | Erlass | Erstfassung | 20-105 |
+| 21.08.2024 | 01.01.2025 | Art. 3 Abs. 1, d | geändert | 24-040 |
+| 21.08.2024 | 01.01.2025 | Art. 4 Abs. 2 | eingefügt | 24-040 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-21.10.2020
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.10.2020 | 01.01.2021 | Erstfassung | 20-105 |
+| Art. 3 Abs. 1, d | 21.08.2024 | 01.01.2025 | geändert | 24-040 |
+| Art. 4 Abs. 2 | 21.08.2024 | 01.01.2025 | eingefügt | 24-040 |
 
-Inkrafttreten
-01.01.2021
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-20-105
+[^1]: BSG 153.31
+[^2]: BSG 152.141

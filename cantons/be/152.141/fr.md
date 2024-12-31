@@ -3,164 +3,94 @@ jurisdiction: "BE"
 number: "152.141"
 title: "Verordnung über den Auslagenersatz für die Mitglieder des Regierungsrates"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/242239/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253364/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22827"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance sur les indemnités de frais des membres du gouvernement (OIG)
 
-152.141
-
-Ordonnance
-sur les indemnités de frais des membres du gouvernement (OIG)
-du 21.10.2020 (état au 01.01.2021)
+du 21.10.2020 (état au 01.01.2025)
 
 Le Conseil-exécutif du canton de Berne,
-vu l’article 4, alinéa 2 de la loi cantonale du 27 mars 2002 sur les prestations financières accordées aux membres du gouvernement1),
+
+vu l’article 4, alinéa 2 de la loi cantonale du 27 mars 2002 sur les prestations financières accordées aux membres du gouvernement[^1],
+
 sur proposition de la Chancellerie d’Etat,
+
 arrête:
-Art. 1
-Objet
-1
-La présente ordonnance règle l’indemnisation des frais encourus par les
-membres du gouvernement du fait de leur fonction.
-2
 
-a
-b
-c
+###### Art. 1 Objet
 
-Ne font pas l’objet de la présente ordonnance
-les frais encourus par le canton du fait de manifestations du collège gouvernemental,
-les frais encourus par les membres du gouvernement du fait d’une délégation mise sur pied par le Conseil-exécutif,
-l’allocation de présidence prévue à l’article 3 de la loi sur les prestations financières accordées aux membres du gouvernement.
+<sup>1</sup> La présente ordonnance règle l’indemnisation des frais encourus par les membres du gouvernement du fait de leur fonction.
 
-Art. 2
-Indemnités de frais
-1
-Les frais sont indemnisés
-a
-b
+<sup>2</sup> Ne font pas l’objet de la présente ordonnance
 
-sous forme d’indemnité personnelle de fonction prévue à l’article 2 de la
-loi sur les prestations financières accordées aux membres du gouvernement (indemnité forfaitaire),
-sous forme d’indemnité au cas par cas (indemnité individuelle).
+- a les frais encourus par le canton du fait de manifestations du collège gouvernemental,
+- b les frais encourus par les membres du gouvernement du fait d’une délégation mise sur pied par le Conseil-exécutif,
+- c l’allocation de présidence prévue à l’article 3 de la loi sur les prestations financières accordées aux membres du gouvernement.
 
-Art. 3
-Indemnité forfaitaire
-1
-L’indemnité forfaitaire couvre en particulier les frais suivants:
-a
-b
-c
-1)
+###### Art. 2 Indemnités de frais
 
-frais d’utilisation du véhicule privé à des fins de service,
-frais d’utilisation de l’infrastructure privée à des fins de service,
-frais d’habillement,
+<sup>1</sup> Les frais sont indemnisés
 
-RSB 153.31
-* Tableaux des modifications à la fin du document
-20-105
+- a sous forme d’indemnité personnelle de fonction prévue à l’article 2 de la loi sur les prestations financières accordées aux membres du gouvernement (indemnité forfaitaire),
+- b sous forme d’indemnité au cas par cas (indemnité individuelle).
 
-152.141
-d
+###### Art. 3 Indemnité forfaitaire
 
-2
+<sup>1</sup> L’indemnité forfaitaire couvre en particulier les frais suivants:
 
-autres menus frais tels que casiers à consigne, pourboires ou petits dons.
+- a frais d’utilisation du véhicule privé à des fins de service,
+- b frais d’utilisation de l’infrastructure privée à des fins de service,
+- c frais d’habillement,
+- d \* menus frais jusqu'à concurrence de 50 francs par dépense engagée.
 
-Art. 4
-Indemnité individuelle
-1
-L’indemnité individuelle couvre les frais suivants:
-a
-b
-c
-d
+###### Art. 4 Indemnité individuelle
 
-frais de restauration,
-frais d’hébergement,
-frais de déplacement,
-frais liés aux voyages à l’étranger.
+<sup>1</sup> L’indemnité individuelle couvre les frais suivants:
 
-Art. 5
-Autres prestations
-1
-Les membres du gouvernement bénéficient des autres prestations suivantes:
-a
-b
-c
+- a frais de restauration,
+- b frais d’hébergement,
+- c frais de déplacement,
+- d frais liés aux voyages à l’étranger.
 
-un abonnement général des CFF en première classe ou une place de stationnement réservée au lieu de travail, selon leur choix,
-l’utilisation des véhicules du parc automobile cantonal pour leurs déplacements de service,
-l’utilisation des moyens d’information et de communication dont ils ont besoin dans l’exercice de leur fonction.
+<sup>2</sup> Les frais jusqu'à concurrence de 50 francs sont considérés comme menus frais au sens de l'article 3, alinéa 1, lettre d et ne sont pas remboursés. \*
 
-Art. 6
-Abrogation d’un acte législatif
-1
-L’ordonnance du 7 août 2002 régissant les indemnités de frais des membres
-du gouvernement et le droit d’utiliser les infrastructures cantonales 2) est abrogée.
-Art. 7
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er janvier 2021.
+###### Art. 5 Autres prestations
 
-Berne, le 21 octobre 2020
+<sup>1</sup> Les membres du gouvernement bénéficient des autres prestations suivantes:
 
-2)
+- a un abonnement général des CFF en première classe ou une place de stationnement réservée au lieu de travail, selon leur choix,
+- b l’utilisation des véhicules du parc automobile cantonal pour leurs déplacements de service,
+- c l’utilisation des moyens d’information et de communication dont ils ont besoin dans l’exercice de leur fonction.
 
-RSB 152.141
+###### Art. 6 Abrogation d’un acte législatif
 
-Au nom du Conseil-exécutif,
-le président: Schnegg
-le chancelier: Auer
+<sup>1</sup> L’ordonnance du 7 août 2002 régissant les indemnités de frais des membres du gouvernement et le droit d’utiliser les infrastructures cantonales[^2] est abrogée.
 
-3
+###### Art. 7 Entrée en vigueur
 
-152.141
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2021.
+
+Berne, le 21 octobre 2020 Au nom du Conseil-exécutif, le président: Schnegg le chancelier: Auer
 
 Tableau des modifications par date de décision
-Décision
-21.10.2020
 
-Entrée en vigueur
-01.01.2021
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-20-105
-
-152.141
-
-4
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 21.10.2020 | 01.01.2021 | Texte législatif | première version | 20-105 |
+| 21.08.2024 | 01.01.2025 | Art. 3 al. 1, d | modifié | 24-040 |
+| 21.08.2024 | 01.01.2025 | Art. 4 al. 2 | introduit | 24-040 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 21.10.2020 | 01.01.2021 | première version | 20-105 |
+| Art. 3 al. 1, d | 21.08.2024 | 01.01.2025 | modifié | 24-040 |
+| Art. 4 al. 2 | 21.08.2024 | 01.01.2025 | introduit | 24-040 |
 
-Texte législatif
-
-21.10.2020
-
-Entrée en vigueur
-01.01.2021
-
-Modification
-
-Référence ROB
-
-première version
-
-20-105
+[^1]: RSB 153.31
+[^2]: RSB 152.141
