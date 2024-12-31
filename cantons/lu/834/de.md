@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "834"
 title: "Vollzugsverordnung zur eidgenössischen Chemikaliengesetzgebung"
 lang: "de"
-version: "2022-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/834/versions/3875/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/834/versions/4324/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11105"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zur eidgenössischen Chemikaliengesetzgebung
 
-vom 28.04.2009 (Stand 01.01.2022)
+vom 28.04.2009 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -39,7 +39,7 @@ beschliesst:
 
 ###### § 3 Informationsaustausch
 
-<sup>1</sup> Die für den Vollzug der Chemikaliengesetzgebung zuständigen kantonalen Behörden stellen sich die zur Erfüllung ihrer Aufgaben erforderlichen Daten gegenseitig zur Verfügung. Sie können zu diesem Zweck automatisierte Abrufverfahren einrichten. Soweit es sich um vertrauliche Daten im Zusammenhang mit der Zusammensetzung von Zubereitungen handelt, gilt Artikel 87 Absatz 4 der Verordnung über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung) vom 18. Mai 2005[^4] sinngemäss.
+<sup>1</sup> Die für den Vollzug der Chemikaliengesetzgebung zuständigen kantonalen Behörden stellen sich die zur Erfüllung ihrer Aufgaben erforderlichen Daten gegenseitig zur Verfügung. Sie können zu diesem Zweck automatisierte Abrufverfahren einrichten. Soweit es sich um vertrauliche Daten im Zusammenhang mit der Zusammensetzung von Zubereitungen handelt, gilt Artikel 75 Absatz 5 der Verordnung über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV) vom 5. Juni 2015[^4] sinngemäss. \*
 
 # 2 Schutzmassnahmen
 
@@ -61,9 +61,16 @@ beschliesst:
 
 ###### § 6
 
-<sup>1</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz kann für Tätigkeiten aus dem Vollzug der Chemikaliengesetzgebung Gebühren erheben.
+<sup>1</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz erhebt für Kontrollen, die zu Beanstandungen führen, Gebühren. \*
 
-<sup>2</sup> Die Höhe der Gebühren richtet sich nach dem Gebührentarif und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^5].
+<sup>2</sup> Aufwände bei Kontrollen, die zu Beanstandungen führen, werden mit einem Stundenansatz von 40 bis 85 Aufwandpunkten verrechnet. Der Wert eines Aufwandpunktes beträgt Fr. 2.30. \*
+
+<sup>3</sup> Daneben können insbesondere folgende Gebühren anfallen: \*
+
+- a. Wegpauschale bei Probenerhebungen und Kontrollen
+- b. erster beanstandeter Sachverhalt bei Kontrollen
+- c. jeder weitere beanstandete Sachverhalt
+- d. Administration (pro Stunde)
 
 # 3a Rechtsschutz \*
 
@@ -71,13 +78,13 @@ beschliesst:
 
 <sup>1</sup> Gegen Verfügungen der Dienststelle Lebensmittelkontrolle und Verbraucherschutz kann innert 10 Tagen schriftlich und begründet Einsprache erhoben werden.
 
-<sup>2</sup> Im Übrigen gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^6], soweit das eidgenössische Recht nichts anderes vorsieht.
+<sup>2</sup> Im Übrigen gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^5], soweit das eidgenössische Recht nichts anderes vorsieht.
 
 # 4 Schlussbestimmungen
 
 ###### § 7 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Vollziehungsverordnung zum Bundesgesetz über den Verkehr mit Giften vom 18. Juni 1973[^7] wird aufgehoben.
+<sup>1</sup> Die Vollziehungsverordnung zum Bundesgesetz über den Verkehr mit Giften vom 18. Juni 1973[^6] wird aufgehoben.
 
 ###### § 8 Inkrafttreten
 
@@ -93,6 +100,10 @@ G 2009 125
 | § 2 | 20.11.2018 | 01.01.2019 | Titel geändert | G 2018-079 |
 | § 2 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-079 |
 | § 2 Abs. 2 | 20.11.2018 | 01.01.2019 | geändert | G 2018-079 |
+| § 3 Abs. 1 | 10.12.2024 | 01.01.2025 | geändert | G 2024-102 |
+| § 6 Abs. 1 | 10.12.2024 | 01.01.2025 | geändert | G 2024-102 |
+| § 6 Abs. 2 | 10.12.2024 | 01.01.2025 | geändert | G 2024-102 |
+| § 6 Abs. 3 | 10.12.2024 | 01.01.2025 | eingefügt | G 2024-102 |
 | Titel 3a | 30.11.2021 | 01.01.2022 | eingefügt | G 2021-085 |
 | § 6a | 30.11.2021 | 01.01.2022 | eingefügt | G 2021-085 |
 
@@ -106,11 +117,14 @@ G 2009 125
 | 20.11.2018 | 01.01.2019 | § 2 Abs. 2 | geändert | G 2018-079 |
 | 30.11.2021 | 01.01.2022 | Titel 3a | eingefügt | G 2021-085 |
 | 30.11.2021 | 01.01.2022 | § 6a | eingefügt | G 2021-085 |
+| 10.12.2024 | 01.01.2025 | § 3 Abs. 1 | geändert | G 2024-102 |
+| 10.12.2024 | 01.01.2025 | § 6 Abs. 1 | geändert | G 2024-102 |
+| 10.12.2024 | 01.01.2025 | § 6 Abs. 2 | geändert | G 2024-102 |
+| 10.12.2024 | 01.01.2025 | § 6 Abs. 3 | eingefügt | G 2024-102 |
 
 [^1]: SR 813.1
 [^2]: SRL Nr. 20
 [^3]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in den §§ 1, 2 sowie 4–6 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
 [^4]: SR 813.11
-[^5]: SRL Nr. 681
-[^6]: SRL Nr. 40
-[^7]: V XVIII 675 (SRL Nr. 834)
+[^5]: SRL Nr. 40
+[^6]: V XVIII 675 (SRL Nr. 834)
