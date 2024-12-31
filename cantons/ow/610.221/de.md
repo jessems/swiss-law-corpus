@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "610.221"
 title: "Ausführungsbestimmungen über das Interne Kontrollsystem IKS"
 lang: "de"
-version: "2021-10-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/610.221/versions/1531/show_as_json"
+version: "2025-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/610.221/versions/1925/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33609"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über das Interne Kontrollsystem IKS
 
-vom 21.09.2021 (Stand 01.10.2021)
+vom 21.09.2021 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -63,7 +63,7 @@ beschliesst:
 
 <sup>2</sup> Das Finanzdepartement ist für die fachliche Führung (IKS-Fachstelle) verantwortlich und stellt die notwendigen Instrumente zur Verfügung.
 
-<sup>3</sup> Im Finanzdepartement wird die IKS-Fachstelle der Finanzverwaltung zugeordnet. Sie nimmt die fachlichen und verwaltungseinheitsübergreifenden Aufgaben war und stellt ein risikoorientiertes IKS sicher, in dem sie auf Basis der finanziellen Planung, der Buchführung und der finanziellen Berichterstattung die Schnittstellen zu anderen kantonalen Verwaltungseinheiten definiert.
+<sup>3</sup> Im Finanzdepartement wird die IKS-Fachstelle dem Departementssekretariat zugeordnet. Sie nimmt die fachlichen und verwaltungseinheitsübergreifenden Aufgaben wahr und stellt ein risikoorientiertes IKS sicher, in dem sie auf Basis der finanziellen Planung, der Buchführung und der finanziellen Berichterstattung die Schnittstellen zu anderen kantonalen Verwaltungseinheiten definiert. \*
 
 ###### Art. 6 Aufgaben der kantonalen Verwaltungseinheiten
 
@@ -114,6 +114,16 @@ beschliesst:
 
 <sup>2</sup> Die weiteren kantonalen Verwaltungseinheiten wenden das IKS ab 1. Januar 2023 an. Die erstmalige Berichterstattung zum IKS erfolgt im Rahmen der Berichterstattung zur Staatsrechnung 2023.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2021, 31
+
+Ursprüngliches Inkrafttreten: 1. Oktober 2021
+
+Geändert durch:
+
+- Nachtrag vom 17. Dezember 2024, in Kraft seit 1. Januar 2025 (OGS 2024, 44)
+
 OGS 2021, 31
 
 # Änderungstabelle - Nach Beschluss
@@ -121,12 +131,14 @@ OGS 2021, 31
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 21.09.2021 | 01.10.2021 | Erlass | Erstfassung | OGS 2021, 31 |
+| 17.12.2024 | 01.01.2025 | Art. 5 Abs. 3 | geändert | OGS 2024, 44 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.09.2021 | 01.10.2021 | Erstfassung | OGS 2021, 31 |
+| Art. 5 Abs. 3 | 17.12.2024 | 01.01.2025 | geändert | OGS 2024, 44 |
 
 [^1]: GDB 610.1
 [^2]: GDB 101.0
