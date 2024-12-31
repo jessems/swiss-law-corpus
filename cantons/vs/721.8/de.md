@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.8"
 title: "Gesetz über die Nutzbarmachung der Wasserkräfte"
 lang: "de"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/721.8/versions/3378/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/721.8/versions/3436/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Nutzbarmachung der Wasserkräfte
 
 (kWRG)
 
-vom 28.03.1990 (Stand 01.01.2023)
+vom 28.03.1990 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -597,7 +597,7 @@ beschliesst:
 
 <sup>2</sup> Für die Aufteilung der Mittel nach Absatz 1 gilt:
 
-- a) ein Drittel steht einem von der Dienststelle verwalteten Solidaritätsfonds zur Finanzierung der kantonalen Energie- und Wasserpolitik zur Verfügung, insbesondere für die finanzielle Unterstützung der Energieeffizienz und erneuerbarer Energien sowie für einen optimalen Umgang mit der multifunktionalen Ressource Wasser;
+- a) \* ein Drittel für den Finanzhaushalt des Staates;
 - b) ein Drittel steht den Konzessionsgemeinden gemäss ihrem Anteil an der im Kanton vorhandenen Leistung aus Wasserkraft zur Verfügung;
 - c) ein Drittel kommt allen Gemeinden gemäss ihrem Anteil an der Gesamtbevölkerung des Kantons zu.
 
@@ -722,7 +722,7 @@ Diese Beträge können entsprechend erhöht werden, wenn die verlangten Prüfung
 
 <sup>1</sup> … \*
 
-<sup>1<sup>bis</sup></sup> Zehn Prozent der vom Kanton erhobenen Wasserzinsen und der besonderen Wasserkraftsteuer werden nach den üblichen Bedingungenin einen verzinslichen Spezialfonds angelegt, der vom zuständigen Departement verwaltet wird. \*
+<sup>1<sup>bis</sup></sup> … \*
 
 <sup>2</sup> Dieser Fonds wird zum Kauf oder Rückkauf von Wasserkraftanlagen oder zum Erwerb von Beteiligungsrechten an Gesellschaften, die solche Anlagen betreiben, verwendet. \*
 
@@ -748,7 +748,7 @@ Diese Beträge können entsprechend erhöht werden, wenn die verlangten Prüfung
 
 <sup>2</sup> … \*
 
-<sup>2<sup>bis</sup></sup> Fünfzehn Prozent der gesamten vom Kanton beziehbaren besonderen Wasserkraftsteuer werden jedes Jahr in einem Finanzierungsfonds angelegt, der zur Erhöhung des Aktienkapitals der Walliser Elektrizitätsgesellschaft (WEG) dient. Dieser Fonds wird dem Kanton und den Gemeinden zur Verfügung gestellt, welche ihn im Verhältnis zu ihren Rechten an der nach diesem Gesetz organisierten Gesellschaft benützen. \*
+<sup>2<sup>bis</sup></sup> Dieser Fonds wird dem Kanton und den Gemeinden zur Verfügung gestellt, die ihn im Verhältnis zu ihren Rechten an der nach diesem Gesetz organisierten Gesellschaft nutzen. \*
 
 <sup>3</sup> Dieser Fonds ist von allen Steuern befreit und wird vom zuständigen Departement verwaltet.
 
@@ -1077,6 +1077,9 @@ CSW RO/AGS 1990 f 11, 172 | d 11, 180
 | 13.03.2024 | 01.01.2023 | Art. 65 Abs. 4 | eingefügt | RO/AGS 2024-043 |
 | 13.03.2024 | 01.01.2023 | Art. 65 Abs. 5 | eingefügt | RO/AGS 2024-043 |
 | 13.03.2024 | 01.01.2023 | Art. 72 Abs. 1 | geändert | RO/AGS 2024-043 |
+| 14.11.2024 | 01.01.2025 | Art. 59g Abs. 2, a) | geändert | RO/AGS 2024-147 |
+| 14.11.2024 | 01.01.2025 | Art. 70 Abs. 1<sup>bis</sup> | aufgehoben | RO/AGS 2024-147 |
+| 14.11.2024 | 01.01.2025 | Art. 71 Abs. 2<sup>bis</sup> | geändert | RO/AGS 2024-147 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1136,6 +1139,7 @@ CSW RO/AGS 1990 f 11, 172 | d 11, 180
 | Art. 59e | 10.11.2016 | 15.03.2017 | eingefügt | BO/Abl. 49/2016, 12/2017 |
 | Art. 59f | 10.11.2016 | 15.03.2017 | eingefügt | BO/Abl. 49/2016, 12/2017 |
 | Art. 59g | 10.11.2016 | 15.03.2017 | eingefügt | BO/Abl. 49/2016, 12/2017 |
+| Art. 59g Abs. 2, a) | 14.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-147 |
 | Art. 60 | 10.11.2016 | 15.03.2017 | totalrevidiert | BO/Abl. 49/2016, 12/2017 |
 | Art. 61 Abs. 2 | 10.11.2016 | 15.03.2017 | geändert | BO/Abl. 49/2016, 12/2017 |
 | Art. 61 Abs. 3 | 10.11.2016 | 15.03.2017 | geändert | BO/Abl. 49/2016, 12/2017 |
@@ -1145,11 +1149,13 @@ CSW RO/AGS 1990 f 11, 172 | d 11, 180
 | Art. 70 | 10.11.2016 | 15.03.2017 | totalrevidiert | BO/Abl. 49/2016, 12/2017 |
 | Art. 70 Abs. 1 | 12.03.2014 | 01.01.2015 | aufgehoben | BO/Abl. 15/2014 |
 | Art. 70 Abs. 1<sup>bis</sup> | 10.11.2016 | 01.01.2018 | eingefügt | BO/Abl. 49/2016, 34/2017 |
+| Art. 70 Abs. 1<sup>bis</sup> | 14.11.2024 | 01.01.2025 | aufgehoben | RO/AGS 2024-147 |
 | Art. 70 Abs. 2 | 15.12.2004 | 01.06.2005 | geändert | BO/Abl. 2/2005 |
 | Art. 70 Abs. 3 | 15.12.2004 | 01.06.2005 | geändert | BO/Abl. 2/2005 |
 | Art. 70a | 10.11.2016 | 15.03.2017 | eingefügt | BO/Abl. 49/2016, 12/2017 |
 | Art. 71 Abs. 2 | 12.03.2014 | 01.01.2015 | aufgehoben | BO/Abl. 15/2014 |
 | Art. 71 Abs. 2<sup>bis</sup> | 10.11.2016 | 01.01.2018 | eingefügt | BO/Abl. 49/2016, 34/2017 |
+| Art. 71 Abs. 2<sup>bis</sup> | 14.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-147 |
 | Art. 71 Abs. 4 | 15.12.2004 | 01.06.2005 | geändert | BO/Abl. 2/2005 |
 | Art. 72 Abs. 1 | 13.03.2024 | 01.01.2023 | geändert | RO/AGS 2024-043 |
 | Art. 87 | 15.12.2004 | 01.06.2005 | aufgehoben | BO/Abl. 2/2005 |
