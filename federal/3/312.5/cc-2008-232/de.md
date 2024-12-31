@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/232"
 title: "Bundesgesetz vom 23. März 2007 über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG)"
 short: "OHG"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/232/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2008-232-20240101-de-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/232/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2008-232-20250101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz *<br>*über die Hilfe an Opfer von Straftaten
 
 (Opferhilfegesetz, OHG)
 
-vom 23. März 2007 (Stand am 1. Januar 2024)
+vom 23. März 2007 (Stand am 1. Januar 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -205,7 +205,7 @@ Die Entschädigung deckt den Schaden:
 - a. ganz, wenn im Sinne von Artikel 6 Absätze 1 und 2 die anrechenbaren Einnahmen der anspruchsberechtigten Person den massgebenden Betrag für den allgemeinen Lebensbedarf nicht übersteigen;
 - b. anteilsmässig, wenn im Sinne von Artikel 6 Absätze 1 und 2 die anrechenbaren Einnahmen der anspruchsberechtigten Person zwischen dem einfachen und dem vierfachen massgebenden Betrag für den allgemeinen Lebensbedarf liegen.[^15]
 
-<sup>3</sup> Die Entschädigung beträgt höchstens 120 000 Franken; keine Entschädigung wird ausgerichtet, wenn sie weniger als 500 Franken betragen würde.
+<sup>3</sup> Die Entschädigung beträgt höchstens 130 000 Franken; keine Entschädigung wird ausgerichtet, wenn sie weniger als 500 Franken betragen würde.[^16]
 
 <sup>4</sup> Die Entschädigung kann in mehreren Teilzahlungen ausgerichtet werden.
 
@@ -220,7 +220,7 @@ Die zuständige kantonale Behörde gewährt einen Vorschuss, wenn:
 
 ###### Art. 22 Anspruch
 
-<sup>1</sup> Das Opfer und seine Angehörigen haben Anspruch auf eine Genugtuung, wenn die Schwere der Beeinträchtigung es rechtfertigt; die Artikel 47 und 49 des Obligationenrechts[^16] sind sinngemäss anwendbar.
+<sup>1</sup> Das Opfer und seine Angehörigen haben Anspruch auf eine Genugtuung, wenn die Schwere der Beeinträchtigung es rechtfertigt; die Artikel 47 und 49 des Obligationenrechts[^17] sind sinngemäss anwendbar.
 
 <sup>2</sup> Der Anspruch auf Genugtuung ist nicht vererblich.
 
@@ -232,8 +232,8 @@ Die zuständige kantonale Behörde gewährt einen Vorschuss, wenn:
 
 Sie beträgt höchstens:
 
-- a. 70 000 Franken für das Opfer;
-- b. 35 000 Franken für Angehörige.
+- a. 76 000 Franken für das Opfer;
+- b. 38 000 Franken für Angehörige.[^18]
 
 <sup>3</sup> Genugtuungsleistungen Dritter werden abgezogen.
 
@@ -251,7 +251,7 @@ Wer Anspruch auf eine Entschädigung oder Genugtuung geltend machen oder einen V
 
 Das Opfer kann bis zum vollendeten 25. Lebensjahr ein Gesuch stellen:
 
-- a. bei Straftaten nach Artikel 97 Absatz 2 des Strafgesetzbuches[^17] und Artikel 55 Absatz 2 des Militärstrafgesetzes vom 13. Juni 1927[^18];
+- a. bei Straftaten nach Artikel 97 Absatz 2 des Strafgesetzbuches[^19] und Artikel 55 Absatz 2 des Militärstrafgesetzes vom 13. Juni 1927[^20];
 - b. bei versuchtem Mord an einem Kind unter 16 Jahren.
 
 <sup>3</sup> Haben das Opfer oder seine Angehörigen in einem Strafverfahren vor Ablauf der Fristen nach Absatz 1 oder 2 Zivilansprüche geltend gemacht, so können sie innert einem Jahr ab endgültigem Entscheid über die Zivilansprüche oder die Einstellung des Strafverfahrens ein Gesuch um Entschädigung und Genugtuung stellen.
@@ -318,7 +318,7 @@ Der Bundesrat sorgt dafür, dass Zweckmässigkeit, Wirksamkeit und Wirtschaftlic
 
 # 6. Kapitel: …
 
-###### Art. 34–44[^19]
+###### Art. 34–44[^21]
 
 # 7. Kapitel: Schlussbestimmungen
 
@@ -328,11 +328,11 @@ Der Bundesrat sorgt dafür, dass Zweckmässigkeit, Wirksamkeit und Wirtschaftlic
 
 <sup>2</sup> Er erlässt Vorschriften für die Berechnung der kantonalen Pauschalbeiträge nach Artikel 18 Absatz 2 und über die dazu nötigen statistischen Erhebungen.
 
-<sup>3</sup> Er kann Vorschriften zur Ausgestaltung der Kostenbeiträge für längerfristige Hilfe Dritter, der Entschädigung und der Genugtuung erlassen und insbesondere Pauschalen oder Tarife für die Genugtuung festsetzen. Er kann dabei von der Regelung im ELG[^20] abweichen, um der besonderen Situation des Opfers und seiner Angehörigen Rechnung zu tragen.
+<sup>3</sup> Er kann Vorschriften zur Ausgestaltung der Kostenbeiträge für längerfristige Hilfe Dritter, der Entschädigung und der Genugtuung erlassen und insbesondere Pauschalen oder Tarife für die Genugtuung festsetzen. Er kann dabei von der Regelung im ELG[^22] abweichen, um der besonderen Situation des Opfers und seiner Angehörigen Rechnung zu tragen.
 
 ###### Art. 46 Aufhebung bisherigen Rechts
 
-Das Opferhilfegesetz vom 4. Oktober 1991[^21] wird aufgehoben.
+Das Opferhilfegesetz vom 4. Oktober 1991[^23] wird aufgehoben.
 
 ###### Art. 47 Änderung bisherigen Rechts
 
@@ -345,9 +345,9 @@ Das bisherige Recht gilt für:
 - a. Ansprüche auf Entschädigung oder Genugtuung für Straftaten, die vor Inkrafttreten dieses Gesetzes verübt worden sind; für Ansprüche aus Straftaten, die weniger als zwei Jahre vor dem Inkrafttreten dieses Gesetzes verübt worden sind, gelten die Fristen nach Artikel 25;
 - b. hängige Gesuche um Kostenbeiträge, die vor dem Inkrafttreten dieses Gesetzes eingereicht wurden.
 
-###### Art. 49 Koordination des vorliegenden Gesetzes (neues OHG) mit dem Bundesgesetz vom 6. Oktober 2006[^22] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (neues ELG)
+###### Art. 49 Koordination des vorliegenden Gesetzes (neues OHG) mit dem Bundesgesetz vom 6. Oktober 2006[^24] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (neues ELG)
 
-Unabhängig davon, ob das neue ELG oder das neue OHG zuerst in Kraft tritt, lauten die nachstehenden Bestimmungen des neuen OHG mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten wie folgt:[^23]
+Unabhängig davon, ob das neue ELG oder das neue OHG zuerst in Kraft tritt, lauten die nachstehenden Bestimmungen des neuen OHG mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten wie folgt:[^25]
 
 …
 
@@ -357,7 +357,7 @@ Unabhängig davon, ob das neue ELG oder das neue OHG zuerst in Kraft tritt, laut
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2009[^24]
+Datum des Inkrafttretens: 1. Januar 2009[^26]
 
 Anhang
 
@@ -367,7 +367,7 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^25]
+…[^27]
 
 [^1]: SR 101
 [^2]: BBl 2005 7165
@@ -384,13 +384,15 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^13]: Siehe Art. 49 (Koordination mit dem ELG)
 [^14]: SR 220
 [^15]: Siehe Art. 49 (Koordination mit dem ELG)
-[^16]: SR 220
-[^17]: SR 311.0
-[^18]: SR 321.0
-[^19]: Aufgehoben durch Anhang 1 Ziff. II 10 der Strafprozessordnung vom 5. Okt. 2007, mit Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^20]: SR 831.30
-[^21]: [AS 1992 2465, 1997 2952 Ziff. III, 2002 2997, 2005 5685 Anhang Ziff. 20]
+[^16]: Fassung gemäss Ziff. I der V vom 10. April 2024 über die Anpassung der Entschädigungs- und Genugtuungsbeträge des Opferhilfegesetzes an die Teuerung, in Kraft seit 1. Jan. 2025 (AS 2024 163).
+[^17]: SR 220
+[^18]: Fassung gemäss Ziff. I der V vom 10. April 2024 über die Anpassung der Entschädigungs- und Genugtuungsbeträge des Opferhilfegesetzes an die Teuerung, in Kraft seit 1. Jan. 2025 (AS 2024 163).
+[^19]: SR 311.0
+[^20]: SR 321.0
+[^21]: Aufgehoben durch Anhang 1 Ziff. II 10 der Strafprozessordnung vom 5. Okt. 2007, mit Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 [^22]: SR 831.30
-[^23]: Das ELG trat am 1. Jan. 2008 in Kraft.
-[^24]: BRB vom 27. Febr. 2008
-[^25]: Die Änderungen können unter AS 2008 1607 konsultiert werden.
+[^23]: [AS 1992 2465; 1997 2952 Ziff. III; 2002 2997; 2005 5685 Anhang Ziff. 20]
+[^24]: SR 831.30
+[^25]: Das ELG trat am 1. Jan. 2008 in Kraft.
+[^26]: BRB vom 27. Febr. 2008
+[^27]: Die Änderungen können unter AS 2008 1607 konsultiert werden.

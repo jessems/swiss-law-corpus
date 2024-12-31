@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/232"
 title: "Lescha federala dals 23 da mars 2007 davart l'agid a victimas da delicts (Lescha davart l'agid a victimas, LAVi)"
 short: "LAVi"
 lang: "rm"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/232/20240101/rm/xml/fedlex-data-admin-ch-eli-cc-2008-232-20240101-rm-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/232/20250101/rm/xml/fedlex-data-admin-ch-eli-cc-2008-232-20250101-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala*<br>*davart l’agid a victimas da delicts
 
 (Lescha davart l’agid a victimas, LAVi)
 
-dals 23 da mars 2007 (versiun dal 1. da schaner 2024)
+dals 23 da mars 2007 (versiun dal 1. da schaner 2025)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -207,7 +207,7 @@ L’indemnisaziun cuvra il donn:
 - a. dal tuttafatg, sche – en il senn da l’artitgel 6 alineas 1 e 2 – las entradas imputablas da la persuna che ha il dretg sin prestaziuns na surpassan betg l’import decisiv per ils bains generals necessaris per viver;
 - b. proporziunalmain, sche – en il senn da l’artitgel 6 alineas 1 e 2 – las entradas imputablas da la persuna che ha il dretg sin prestaziuns sa chattan tranter ina e quatter giadas l’import decisiv per ils bains generals necessaris per viver.[^15]
 
-<sup>3</sup> L’indemnisaziun importa maximalmain 120 000 francs; sch’ella fiss main che 500 francs, na vegn pajada nagina indemnisaziun.
+<sup>3</sup> L’indemnisaziun importa maximalmain 130 000 francs; sch’ella importass main che 500 francs, na vegn pajada nagina indemnisaziun.[^16]
 
 <sup>4</sup> L’indemnisaziun po vegnir pajada en pliras ratas.
 
@@ -222,7 +222,7 @@ L’autoritad chantunala cumpetenta conceda in pajament anticipà, sche:
 
 ###### Art. 22 Dretg d’ina prestaziun da satisfacziun morala
 
-<sup>1</sup> La victima e ses confamigliars han il dretg da survegnir ina prestaziun da satisfacziun morala, sche la grevezza da la pregiudicaziun giustifitgescha quai; ils artitgels 47 e 49 dal Dretg d’obligaziuns[^16] èn applitgabels tenor il senn.
+<sup>1</sup> La victima e ses confamigliars han il dretg da survegnir ina prestaziun da satisfacziun morala, sche la grevezza da la pregiudicaziun giustifitgescha quai; ils artitgels 47 e 49 dal Dretg d’obligaziuns[^17] èn applitgabels tenor il senn.
 
 <sup>2</sup> Il dretg da survegnir ina prestaziun da satisfacziun morala n’è betg transmissibel tras ierta.
 
@@ -234,8 +234,8 @@ L’autoritad chantunala cumpetenta conceda in pajament anticipà, sche:
 
 Ella importa maximalmain:
 
-- a. 70 000 francs per la victima;
-- b. 35 000 francs per ils confamigliars.
+- a. 76 000 francs per la victima;
+- b. 38 000 francs per ils confamigliars.[^18]
 
 <sup>3</sup> Las prestaziuns da satisfacziun morala furnidas da terzs vegnan deducidas.
 
@@ -253,7 +253,7 @@ Tgi che vul far valair il dretg da survegnir ina indemnisaziun u ina prestaziun 
 
 La victima po inoltrar ina dumonda fin ch’ella ha cumplenì il 25. onn da vita:
 
-- a. en cas da delicts tenor l’artitgel 97 alinea 2 dal Cudesch penal[^17] e tenor l’artitgel 55 alinea 2 da la Lescha penala militara dals 13 da zercladur 1927[^18];
+- a. en cas da delicts tenor l’artitgel 97 alinea 2 dal Cudesch penal[^19] e tenor l’artitgel 55 alinea 2 da la Lescha penala militara dals 13 da zercladur 1927[^20];
 - b. en cas da mazzament empruvà vi d’in uffant sut 16 onns.
 
 <sup>3</sup> Sche la victima u ses confamigliars han fatg valair pretensiuns civilas en ina procedura penala avant la scadenza dals termins tenor ils alineas 1 u 2, pon els inoltrar ina dumonda da survegnir ina indemnisaziun u ina prestaziun da satisfacziun morala entaifer 1 onn suenter la decisiun definitiva davart las pretensiuns civilas u suenter la sistida da la procedura penala.
@@ -320,7 +320,7 @@ Il Cussegl federal procura ch’i vegnian evaluadas periodicamain la commensurab
 
 # 6. chapitel ...
 
-###### Art. 34–44[^19]
+###### Art. 34–44[^21]
 
 # 7. chapitel Disposiziuns finalas
 
@@ -330,11 +330,11 @@ Il Cussegl federal procura ch’i vegnian evaluadas periodicamain la commensurab
 
 <sup>2</sup> El decretescha prescripziuns per calcular las contribuziuns pauschalas chantunalas tenor l’artitgel 18 alinea 2 e per far las retschertgas statisticas necessarias per quai.
 
-<sup>3</sup> El po decretar prescripziuns per concepir las contribuziuns als custs per l’agid a pli lunga vista furnì da terzs, l’indemnisaziun e la prestaziun da satisfacziun morala, e po particularmain fixar las pauschalas u las tariffas per la prestaziun da satisfacziun morala. Per quest intent po el divergiar da la regulaziun da la LPS[^20] per tegnair quint da la situaziun speziala da la victima e da ses confamigliars.
+<sup>3</sup> El po decretar prescripziuns per concepir las contribuziuns als custs per l’agid a pli lunga vista furnì da terzs, l’indemnisaziun e la prestaziun da satisfacziun morala, e po particularmain fixar las pauschalas u las tariffas per la prestaziun da satisfacziun morala. Per quest intent po el divergiar da la regulaziun da la LPS[^22] per tegnair quint da la situaziun speziala da la victima e da ses confamigliars.
 
 ###### Art. 46 Aboliziun dal dretg vertent
 
-La Lescha davart l’agid a victimas dals 4 d’october 1991[^21] vegn abolida.
+La Lescha davart l’agid a victimas dals 4 d’october 1991[^23] vegn abolida.
 
 ###### Art. 47 Midada dal dretg vertent
 
@@ -347,9 +347,9 @@ Il dretg vertent vala per:
 - a. ils dretgs d’indemnisaziun u da prestaziun da satisfacziun morala per delicts ch’èn vegnids commess avant l’entrada en vigur da questa lescha; per ils dretgs d’indemnisaziun per delicts ch’èn vegnids commess main che 2 onns avant l’entrada en vigur da questa lescha valan ils termins tenor l’artitgel 25;
 - b. las dumondas da survegnir contribuziuns als custs, ch’èn vegnidas inoltradas avant l’entrada en vigur da questa lescha.
 
-###### Art. 49 Coordinaziun da questa lescha (nova LAVi) cun la Lescha federala dals 6 d’october 2006[^22] davart las prestaziuns supplementaras tar l’assicuranza per vegls, survivents ed invaliditad (nova LPS)
+###### Art. 49 Coordinaziun da questa lescha (nova LAVi) cun la Lescha federala dals 6 d’october 2006[^24] davart las prestaziuns supplementaras tar l’assicuranza per vegls, survivents ed invaliditad (nova LPS)
 
-Independentamain dal fatg, sche la nova LPS u la nova LAVi entra en vigur sco emprima, han las disposiziuns qua sutvart da la nova LAVi – il mument da l’entrada en vigur da l’ultima da las duas leschas u il mument da lur entrada en vigur a medem temp – il suandant text:[^23]
+Independentamain dal fatg, sche la nova LPS u la nova LAVi entra en vigur sco emprima, han las disposiziuns qua sutvart da la nova LAVi – il mument da l’entrada en vigur da l’ultima da las duas leschas u il mument da lur entrada en vigur a medem temp – il suandant text:[^25]
 
 ...
 
@@ -359,7 +359,7 @@ Independentamain dal fatg, sche la nova LPS u la nova LAVi entra en vigur sco em
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da schaner 2009[^24]
+Data da l’entrada en vigur: 1. da schaner 2009[^26]
 
 Agiunta
 
@@ -369,7 +369,7 @@ Agiunta
 
 Ils decrets qua sutvart vegnan midads sco suonda:
 
-...[^25]
+...[^27]
 
 [^1]: SR 101
 [^2]: BBl 2005 7165
@@ -386,13 +386,15 @@ Ils decrets qua sutvart vegnan midads sco suonda:
 [^13]: Guardar l’art. 49 (coordinaziun cun la LPS).
 [^14]: SR 220
 [^15]: Guardar art. 49 (coordinaziun cun la LPS).
-[^16]: SR 220
-[^17]: SR 311.0
-[^18]: SR 321.0
-[^19]: Abolì tras la cifra II 10 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, cun effect dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^20]: SR 831.30
-[^21]: [AS 1992 2465, 1997 2952 cifra III, 2002 2997, 2005 5685 agiunta cifra 20]
+[^16]: Versiun tenor la cifra I da l’O dals 10 d’avr. 2024 davart l’adattaziun dals imports d’indemnisaziun e da satisfacziun da la Lescha davart l’agid a victimas a la chareschia, en vigur dapi il 1. da schan. 2025 (AS 2024 163).
+[^17]: SR 220
+[^18]: Versiun tenor la cifra I da l’O dals 10 d’avr. 2024 davart l’adattaziun dals imports d’indemnisaziun e da satisfacziun da la Lescha davart l’agid a victimas a la chareschia, en vigur dapi il 1. da schan. 2025 (AS 2024 163).
+[^19]: SR 311.0
+[^20]: SR 321.0
+[^21]: Abolì tras la cifra II 10 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, cun effect dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
 [^22]: SR 831.30
-[^23]: La LPS è entrada en vigur il 1. da schan. 2008.
-[^24]: COCF dals 27 da favr. 2008.
-[^25]: Las midadas pon vegnir consultadas en la AS 2008 1607.
+[^23]: [AS 1992 2465; 1997 2952 cifra III; 2002 2997; 2005 5685 agiunta cifra 20]
+[^24]: SR 831.30
+[^25]: La LPS è entrada en vigur il 1. da schan. 2008.
+[^26]: COCF dals 27 da favr. 2008.
+[^27]: Las midadas pon vegnir consultadas en la AS 2008 1607.
