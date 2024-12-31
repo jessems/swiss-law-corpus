@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "710.51"
 title: "Verordnung über den öffentlichen Verkehr"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/238301/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249360/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17257"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über den öffentlichen Verkehr
-vom 8. Dezember 2015 (Stand 1. Januar 2024)
+vom 8. Dezember 2015 (Stand 1. Januar 2025)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -393,6 +393,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 2
 Anhang 2
@@ -419,6 +420,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -459,6 +461,7 @@ nGS-Fundstelle
 2021-086
 2022-066
 2023-085
+2024-043
 2018-071
 2022-066
 2023-085
@@ -492,6 +495,7 @@ Erlassdatum
 16.11.2021
 06.12.2022
 12.12.2023
+19.11.2024
 21.08.2018
 06.12.2022
 12.12.2023
@@ -525,6 +529,7 @@ Vollzugsbeginn
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 01.01.2019
 01.01.2023
 01.01.2024
@@ -532,36 +537,25 @@ Vollzugsbeginn
 01.01.2021
 01.01.2023
 
-Änderungstyp
-Grunderlass
-Inhalt geändert
-Inhalt geändert
-
-nGS-Fundstelle
-2016-016
-2017-009
-2017-009
-
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
 08.12.2015
-15.11.2016
-15.11.2016
-
-Vollzugsbeginn
 01.01.2016
-01.01.2017
-01.01.2017
-
-Bestimmung
 Erlass
+15.11.2016
+01.01.2017
 Anhang 1
-Anhang 3
+
+Änderungstyp nGS-Fundstelle
+Grunderlass
+2016-016
+Inhalt geändert 2017-009
 
 7
 
 710.51
 Erlassdatum
+15.11.2016
 21.08.2018
 21.08.2018
 21.08.2018
@@ -588,6 +582,7 @@ Erlassdatum
 06.12.2022
 
 Vollzugsbeginn
+01.01.2017
 01.01.2019
 01.01.2019
 01.01.2019
@@ -614,6 +609,7 @@ Vollzugsbeginn
 01.01.2023
 
 Bestimmung
+Anhang 3
 Art. 5, Abs. 2
 Art. 8, Abs. 2
 Art. 9, Abs. 1
@@ -643,20 +639,24 @@ Anhang 3
 12.12.2023
 12.12.2023
 12.12.2023
+19.11.2024
 
 01.01.2024
 01.01.2024
 01.01.2024
 01.01.2024
+01.01.2025
 
 Art. 14, Abs. 3, e), 2.
 Art. 14, Abs. 3, f)
 Anhang 1
 Anhang 2
+Anhang 1
 
 8
 
 Änderungstyp
+Inhalt geändert
 eingefügt
 geändert
 geändert
@@ -685,8 +685,10 @@ geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2017-009
 2018-071
 2018-071
 2018-071
@@ -715,6 +717,7 @@ nGS-Fundstelle
 2023-085
 2023-085
 2023-085
+2024-043
 
 710.51
 Anhang 1
@@ -783,8 +786,8 @@ Rapperswil–Rüti ZH–Wald ZH–Goldingen–Atzmännig
 Ziegelbrücke–Bilten–Reichenburg
 Uznach–Sieben–Wangen–Lachen SZ–Pfäffikon SZ
 …
-St.Gallen–Obersteinach (Nachtangebot)
-St.Gallen–Abtwil/St.Josefen (Nachtangebot)
+…
+…
 
 1
 2
@@ -795,8 +798,8 @@ St.Gallen–Abtwil/St.Josefen (Nachtangebot)
 Eingefügt durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
 Geändert durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
 Aufgehoben durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
-Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
-Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
+Aufgehoben durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
+Aufgehoben durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
 
 710.51
 Linie Nr.
@@ -837,16 +840,16 @@ Wattwil–Hemberg–St.Peterzell–Brunnadern (Abendangebot)
 St.Gallen–Wittenbach–Arbon
 80.201
 St.Gallen–Arbon (Schnellkurse)
-80.202
-St.Gallen–Wittenbach–Arbon (Nachtangebot)
+…
+80.2028
 80.205
 Häggenschwil-Winden–Lömmenschwil–Wittenbach
 Arbon–Berg–Wittenbach
-80.2078
+80.2079
 St.Gallen–Mörschwil–Tübach–Obersteinach–Steinach–Arbon
-80.2109
+80.21010
 St.Gallen–Mörschwil–Tübach–Horn–Steinach–Arbon
-80.21110
+80.21111
 80.222
 Heiden–Rheineck
 80.223
@@ -860,14 +863,13 @@ Heiden–Heerbrugg
 80.227
 Heiden–Altstätten
 …
-80.24011
+80.24012
 …
-80.24112
+80.24113
 80.242
 Rheineck–Rorschach–Goldach–Untereggen–St.Gallen
-Rorschach–Rorschacherberg–Rorschach Stadt–Goldach–
-80.25413	
-St.Gallen Kantonsschule
+Goldach–St.Gallen Kantonsschule
+80.25414	
 80.300
 Altstätten–Buchs
 80.301
@@ -880,15 +882,17 @@ Heerbrugg–Marbach–Altstätten
 11
 12
 13
+14
 
 Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
 Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
+Aufgehoben durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
 Eingefügt durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
 Geändert durch IV. Nachtrag vom 20. Oktober 2020, nGS 2020-079.
 Geändert durch IV. Nachtrag vom 20. Oktober 2020, nGS 2020-079.
 Aufgehoben durch VI. Nachtrag vom 6. Dezember 2022, nGS 2022-066.
 Aufgehoben durch VI. Nachtrag vom 6. Dezember 2022, nGS 2022-066.
-Eingefügt durch VI. Nachtrag vom 6. Dezember 2022, nGS 2022-066.
+Geändert durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
 
 710.51
 Linie Nr.
@@ -897,33 +901,41 @@ Linie/Strecke
 
 80.302
 Heerbrugg–Berneck
-80.303
-Heerbrugg–Diepoldsau–Hohenems
-80.304
-Heerbrugg–St.Margrethen–Rheineck
-Rheineck–Altenrhein
-80.30514
+…
+80.30315
+St.Margrethen–Au–Heerbrugg–Altstätten
+80.30416
+St.Margrethen–Rheineck–Altenrhein
+80.30517
+Altstätten–Heerbrugg–Diepoldsau–Hohenems
+80.32118
+Altstätten–Balgach–Widnau–Diepoldsau–Hohenems
+80.32219
+Heerbrugg–Widnau–Diepoldsau–Hohenems Emspark
+80.32320
 80.331
 Altstätten–Eichberg
 80.332
 Altstätten–Kriessern–Oberriet–Kobelwald
 80.333
 Altstätten–Landmark–St.Anton
+Altstätten Stadt–Oberriet–Rüthi
+80.33521
 80.351
 Heerbrugg–Widnau–Lustenau–Dornbirn
-80.352/35315 Heerbrugg–Widnau–Heerbrugg
+80.352/35322 Heerbrugg–Widnau–Heerbrugg
 80.400
 Buchs–Sevelen–Sargans
 80.401
 Grabs–Buchs–Räfis
-80.410
-Buchs–Grabs–Gams
+…
+80.41023
 80.411
 Sennwald–Gams–Bendern
 80.412
 Grabs–Grabserberg–Voralp
 …
-80.41316	
+80.41324	
 80.420
 Trübbach–Oberschan–Gonzen Palfris–Weite
 80.429/430
@@ -945,52 +957,92 @@ Walenstadt–Walenstadtberg
 80.444
 Walenstadt–Unterterzen–Murg
 Unterterzen–Quarten–Oberterzen
-80.44517
+80.44525
 80.451
 Bad Ragaz–Vättis–Gigerwald
-80.452
-Bad Ragaz–Valens
-80.453
-Bad Ragaz–Altes Bad Pfäfers
-80.454
-Pfäfers–St.Margrethenberg
-80.456
-Bad Ragaz Bidems–Bahnhof–Pizolbahn
 …
-80.621 18
-80.622
-Rapperswil–Eschenbach–Wattwil
-80.623
-Rapperswil–Uznach–Ricken–Rapperswil (Nachtangebot)
-80.628
-Gommiswald–Gebertingen–Ricken
-Uznach–Eschenbach–Goldingen–Atzmännig
-80.63019
-14
+80.45226
 15
 16
 17
 18
 19
+20
+21
+22
+23
+24
+25
+26
 
-Geändert durch VI. Nachtrag vom 6. Dezember 2022, nGS 2022-066.
+Aufgehoben durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
+Geändert durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
+Geändert durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
+Eingefügt durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
+Eingefügt durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
+Eingefügt durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
+Eingefügt durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
 Eingefügt durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
+Aufgehoben durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
 Aufgehoben durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
 Eingefügt durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
-Aufgehoben durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
-Geändert durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
+Aufgehoben durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
 
 710.51
 Linie Nr.
 
 Linie/Strecke
 
-80.63120
+80.453
+80.454
+80.456
+80.45727
+80.621 28
+80.622
+80.623
+80.628
+80.63029
+80.63130
+80.632
+80.633
+80.635
+80.63631
+80.650
+80.72232
+80.724
+80.725
+80.726
+80.727
+80.728
+80.729
+80.730
+80.732
+80.733
+80.734
+80.735
+80.73733
+80.73834
+80.740
+80.741
+80.750
+80.751
+80.761
+80.765
 
+Bad Ragaz–Altes Bad Pfäfers
+Pfäfers–St.Margrethenberg
+Bad Ragaz Bidems–Bahnhof–Pizolbahn
+Bad Ragaz Bahnhof–Pizolbahn (Schnellkurse)
+…
+Rapperswil–Eschenbach–Wattwil
+Rapperswil–Uznach–Ricken–Rapperswil (Nachtangebot)
+Gommiswald–Gebertingen–Ricken
+Uznach–Eschenbach–Goldingen–Atzmännig
 Uznach–Neuhaus–Eschenbach–Rüti ZH
 Uznach–Gommiswald–Ricken
 Uznach–Ernetschwil–Gommiswald–Rieden
 Benken–Kaltbrunn–Schänis–Ziegelbrücke
+Uznach–Kaltbrunn
 Ziegelbrücke–Weesen–Amden
 Wil–Hosenruck–Weinfelden
 Wil–Züberwangen–Zuzwil–Niederbüren
@@ -1004,86 +1056,125 @@ Wil–Kirchberg–Gähwil
 Wil–Littenheid
 Wil–Sirnach–Dussnang–Fischingen
 Wil–Sirnach–Eschlikon–Balterswil–Bichelsee
-Wil–Oberbüren–Uzwil (Nachtangebot)
-Wil–Jonschwil–Uzwil (Nachtangebot)
+…
+…
 Uzwil–Oberbüren–Niederbüren–Bischofszell
 Uzwil Gaswerk–Bahnhof–Oberuzwil–Bichwil–Flawil
 Flawil Bahnhof–Flawa
 Degersheim–Flawil Bahnhof–Burgau
 Bazenheid–Kirchberg–Dietschwil
 Bütschwil–Mosnang–Libingen
-Bütschwil–Mosnang–Mühlrüti–Hulftegg–Steg ZH
-Ganterschwil–Lütisburg–Rindal–Flawil
-Bütschwil–Ganterschwil–Lütisburg
-Lichtensteig–Wattwil–Ebnat-Kappel
-Wil–Wattwil–Nesslau-Neu St.Johann (Nachtangebot)
-Dietfurt–Oberhelfenschwil–Brunnadern–Neckertal
-Krinau–Lichtensteig–Dietfurt
-Wattwil–Hemberg
-Wattwil–Nesslau–Alt St.Johann–Wildhaus–Buchs
-Schwägalp–Ennetbühl–Nesslau
-Amriswil–Muolen
-Bad Ragaz–Fläsch–Maienfeld–Jenins–Landquart
-Chur–Bad Ragaz–Sargans–Buchs–Gams (Nachtangebot)
 
-80.632
-80.633
-80.635
-80.650
-80.72221
-80.724
-80.725
-80.726
-80.727
-80.728
-80.729
-80.730
-80.732
-80.733
-80.734
-80.735
-80.737
-80.738
-80.740
-80.741
-80.750
-80.751
-80.761
-80.765
-80.76622
-80.767
-80.768
-80.770
-80.770N23
-80.771
-80.772
-80.780
-80.790
-80.792
-80.942
-90.022
-90.03024
-20
-21
-22
-23
-24
+27
+28
+29
+30
+31
+32
+33
+34
 
+Eingefügt durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
+Aufgehoben durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
 Geändert durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
+Geändert durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
+Eingefügt durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
 Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
-Geändert durch VI. Nachtrag vom 6. Dezember 2022, nGS 2022-066.
-Eingefügt durch V. Nachtrag vom 16. November 2021, nGS 2021-086.
-Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
+Aufgehoben durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
+Aufgehoben durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
 
 710.51
+Linie Nr.
+
+Linie/Strecke
+
+80.76635
+
+Bütschwil–Mosnang–Mühlrüti–Hulftegg–Steg ZH
+80.767
+Ganterschwil–Lütisburg–Rindal–Flawil
+80.768
+Bütschwil–Ganterschwil–Lütisburg
+80.770
+Lichtensteig–Wattwil–Ebnat-Kappel
+…
+80.770N36
+80.771
+Dietfurt–Oberhelfenschwil–Brunnadern–Neckertal
+80.772
+Krinau–Lichtensteig–Dietfurt
+80.780
+Wattwil–Hemberg
+Wattwil–Nesslau–Alt St.Johann–Wildhaus
+80.79037
+80.792
+Schwägalp–Ennetbühl–Nesslau
+80.79738
+Wildhaus–Buchs
+80.942
+Amriswil–Muolen
+80.N2339
+Gossau–Urnäsch (Nachtangebot)
+80.N31/N3240	Sennwald–Oberriet–Altstätten–Heerbrugg–Diepoldsau–
+Hohenems (Nachtangebot)
+80.N5041	Gossau–Andwil–Arnegg–Waldkirch–Bischofszell–Zihlschlacht–
+Sulgen (Nachtangebot)
+80.N7242
+Wil–Jonschwil–Uzwil–Niederuzwil–Wil (Nachtangebot)
+80.N74143
+Uzwil–Flawil–Niederwil (Nachtangebot)
+80.N77044
+Lichtensteig–Wattwil–Nesslau–Neu St.Johann (Nachtangebot)
+80.N9045	Wil–Rickenbach–Bazenheid–Lütisburg–Ganterschwil–Bütschwil–
+Lichtensteig (Nachtangebot)
+88.01246
+Gams–Buchs–Schaan
+88.02447
+Buchs–Sevelen–Vaduz
+90.022
+Bad Ragaz–Fläsch–Maienfeld–Jenins–Landquart
+Chur–Bad Ragaz–Sargans–Buchs–Gams (Nachtangebot)
+90.03048
+
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+
+Geändert durch VI. Nachtrag vom 6. Dezember 2022, nGS 2022-066.
+Aufgehoben durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
+Geändert durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
+Eingefügt durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
+Eingefügt durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
+Eingefügt durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
+Eingefügt durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
+Eingefügt durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
+Eingefügt durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
+Eingefügt durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
+Eingefügt durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
+Eingefügt durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
+Eingefügt durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
+Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
+
+710.51
 C. Schiffsverkehr
 Linie Nr.
 
 Linie/Strecke
 
-3901
+390149
 
-Quinten–Murg
+Unterterzen–Quinten–Murg
 
 D. Luftseilbahnen
 Linie Nr.
@@ -1104,7 +1195,7 @@ Linie/Strecke
 St.Gallen Winkeln–Bahnhof–Stephanshorn
 80.002
 St.Gallen Wolfganghof–Bahnhof–Neudorf–Guggeien
-80.00325	Abtwil St.Josefen–Säntispark–St.Gallen Bahnhof–Olma Messen–
+80.00350	Abtwil St.Josefen–Säntispark–St.Gallen Bahnhof–Olma Messen–
 Heiligkreuzstrasse–Wittenbach
 80.004	Abtwil Säntispark–St.Gallen Bahnhof–Heiligkreuzstrasse–
 Wittenbach
@@ -1123,31 +1214,31 @@ St.Gallen Oberhofstetten–Bahnhof–Rosenberg–Bahnhof
 80.011
 St.Gallen Bahnhof–Abacus-Platz
 Abtwil Sonnenberg–St.Gallen Spisegg–Bahnhof
-80.01226
+80.01251
 Wil
 Linie Nr.
 
 Linie/Strecke
 
-80.70027
-80.70128
-80.70229
-80.70330
-80.704
+80.70052
+80.70153
+80.70254
+80.70355
 
 On-Demand-Angebot SALÜ
 Wil Bahnhof–Neulanden–Spital
 Wilen bei Wil–Wil Bahnhof–Rossrüti
 Wil Reuttistrasse–Bahnhof–Neugruben
-Wil Bahnhof–Wilerwald
 
-25
-26
-27
-28
-29
-30
+49
+50
+51
+52
+53
+54
+55
 
+Geändert durch VIII. Nachtrag vom 19. November 2024, nGS 2024-043.
 Geändert durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
 Geändert durch IV. Nachtrag vom 20. Oktober 2020, nGS 2020-079.
 Eingefügt durch VI. Nachtrag vom 6. Dezember 2022, nGS 2022-066.
@@ -1155,15 +1246,17 @@ Geändert durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
 Geändert durch IV. Nachtrag vom 20. Oktober 2020, nGS 2020-079.
 Geändert durch IV. Nachtrag vom 20. Oktober 2020, nGS 2020-079.
 
-710.51
+710.51
 Linie Nr.
 
 Linie/Strecke
 
+80.704
 80.705
 80.706
-80.73131
+80.73156
 
+Wil Bahnhof–Wilerwald
 Wil Bahnhof–Bildfeld–Bronschhofen Himmelrich
 Wil Bahnhof–Bronschhofen–Braunau
 Wil Bahnhof–Rickenbach–Kirchberg Fetzhof
@@ -1175,38 +1268,39 @@ Linie/Strecke
 
 70.991
 Rapperswil Bahnhof Süd–Südquartier–Jona Bahnhof
-70.99232	Rapperswil Glärnischstrasse–Kreuzliplatz–Oberseeplatz–
+70.99257	Rapperswil Glärnischstrasse–Kreuzliplatz–Oberseeplatz–
 Jona Geberit–Feldlistrasse–Bahnhof
-70.99333	Rapperswil Bahnhof–Kreuzliplatz–Jona Altersheim Meienberg–
+70.99358	Rapperswil Bahnhof–Kreuzliplatz–Jona Altersheim Meienberg–
 Neuhof–Rankstrasse–Tägernau
 70.994
 Rapperswil Bahnhof–Kempraten–Jona Wohnheim Balm–Bahnhof
 Jona Bahnhof–Hummelberg–Buechstrasse Ost
-70.99534
-70.99635	Rapperswil Bahnhof Süd–Oberseeplatz–Jona Geberit–Feldlistrasse–
+70.99559
+70.99660	Rapperswil Bahnhof Süd–Oberseeplatz–Jona Geberit–Feldlistrasse–
 Bahnhof
 Rorschach / Goldach / Rorschacherberg
 Linie Nr.
 
 Linie/Strecke
 
-80.25136	Goldach Bahnhof–Klosterstrasse–Rorschach Stadt Bahnhof–
+80.25161	Goldach Bahnhof–Klosterstrasse–Rorschach Stadt Bahnhof–
+
 Hauptbahnhof Süd–Rorschacherberg–Altenrhein
-80.25237	Goldach Bahnhof–Rorschacherberg Sonnenhof/MZH–Rorschach
+80.25262	Goldach Bahnhof–Rorschacherberg Sonnenhof/MZH–Rorschach
 Stadt Bahnhof–Tübach Tennishalle
-80.25338	Goldach Bahnhof–Kronenplatz–Rietli
-80.25439	Rorschach Hauptbahnhof Süd–Rorschacherberg Seehalde–
+80.25363	Goldach Bahnhof–Kronenplatz–Rietli
+80.25464	Rorschach Hauptbahnhof Süd–Rorschacherberg Seehalde–
 Rosenegg–Rorschach Stadt Bahnhof–Goldach Bahnhof
 
-31
-32
-33
-34
-35
-36
-37
-38
-39
+56
+57
+58
+59
+60
+61
+62
+63
+64
 
 Eingefügt durch V. Nachtrag vom 16. November 2021, nGS 2021-086.
 Geändert durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
