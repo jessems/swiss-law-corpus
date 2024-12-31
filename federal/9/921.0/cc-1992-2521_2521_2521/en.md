@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2521_2521_2521"
 title: "Federal Act of 4 October 1991 on Forest (Forest Act, ForA)"
 short: "ForA"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2521_2521_2521/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1992-2521_2521_2521-20220101-en-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2521_2521_2521/20250101/en/xml/fedlex-data-admin-ch-eli-cc-1992-2521_2521_2521-20250101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act on Forest
 
 (Forest Act, ForA)
 
-of 4 October 1991 (Status as of 1 January 2022)
+of 4 October 1991 (Status as of 1 January 2025)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -35,7 +35,7 @@ decrees:
 This Act is intended to:
 
 - a. conserve the forest in its area and spatial distribution;
-- b. protect the forest as a near-natural community;
+- b. protect the forest as a close-to-nature community;
 - c. ensure that the forest can fulfil its functions, in particular its protective, social and economic functions (forest functions);
 - d. promote and maintain the forestry sector.
 
@@ -89,7 +89,19 @@ In exceptional cases a deforestation permit may be granted if the applicant prov
 
 <sup>5</sup> A time limit shall be set for deforestation permits.
 
-###### Art. 6[^5] Responsibility
+###### Art. 5a[^5] Wind energy facilities
+
+<sup>1</sup>
+
+Wind energy facilities and their access routes in the forest are considered permanently installed if they are in the national interest and provided the access routes are adequate for the construction and operation of the plants. Proof of site permanency must be provided if the wind energy facility is to be erected in one of the following areas:
+
+- a. at a site listed in an inventory in accordance with Article 5 of the Federal Act of 1 July 1966[^6] on the Protection of Nature and Cultural Heritage (NCHA);
+- b. in a forest reserve in accordance with Article 20 paragraph 4;
+- c. in a federal game reserve in accordance with Article 11 of the Hunting Act of 20 June 1986[^7].
+
+<sup>2</sup> In the case of wind energy facilities not located at a site that falls under Article 5 NCHA, interests shall be weighed in application of Article 3 NCHA.
+
+###### Art. 6[^8] Responsibility
 
 <sup>1</sup>
 
@@ -100,12 +112,12 @@ Exceptional permits are granted by:
 
 <sup>2</sup>
 
-Before the cantonal authority decides on a derogation, it shall hear the Federal Office for the Environment[^6] (Federal Office), if:
+Before the cantonal authority decides on a derogation, it shall hear the Federal Office for the Environment[^9] (Federal Office), if:
 
-- a. the area to be deforested exceeds 5000 m<sup>2</sup>; if several deforestation applications are made for one and the same project, the total area is decisive;
+- a. the area to be deforested exceeds 5000m<sup>2</sup>; if several deforestation applications are made for one and the same project, the total area is decisive;
 - b. the forest to be deforested is located in several cantons.
 
-###### Art. 7[^7] Compensation for deforestation
+###### Art. 7[^10] Compensation for deforestation
 
 <sup>1</sup> For all deforestation, compensation in kind must be provided in the same region and with species that are predominantly suited to the location.
 
@@ -122,15 +134,15 @@ Compensation for deforestation may be dispensed with in the case of deforestatio
 
 - a. of areas that have grown in the last 30 years in order to reclaim arable land;
 - b. to guarantee flood protection and to rehabilitate waters;
-- c. for the preservation and improvement of biotopes in accordance with Articles 18*a* and 18*b* paragraph 1 of the Federal Act of 1 July 1966[^8] on the Protection of Nature and Cultural Heritage.
+- c. for the preservation and improvement of biotopes in accordance with Articles 18*a* and 18*b* paragraph 1 of the Federal Act of 1 July 1966[^11] on the Protection of Nature and Cultural Heritage.
 
 <sup>4</sup> If arable land that has been reclaimed in accordance with paragraph 3 letter is given a different use within 30 years, the compensation for deforestation must be provided retrospectively.
 
-###### Art. 8[^9]
+###### Art. 8[^12]
 
 ###### Art. 9 Compensation
 
-The cantons shall ensure that considerable benefits arising from deforestation permits that are not covered by Article 5 of the Federal Act on Spatial Planning of 22 June 1979[^10] are adequately compensated for.
+The cantons shall ensure that considerable benefits arising from deforestation permits that are not covered by Article 5 of the Federal Act on Spatial Planning of 22 June 1979[^13] are adequately compensated for.
 
 ###### Art. 10 Declaration as forest
 
@@ -138,18 +150,18 @@ The cantons shall ensure that considerable benefits arising from deforestation p
 
 <sup>2</sup>
 
-When enacting and revising land-use plans in accordance with the Federal Act of 22 June 1979[^11] on Spatial Planning declaration as forest must be ordered in locations:
+When enacting and revising land-use plans in accordance with the Federal Act of 22 June 1979[^14] on Spatial Planning declaration as forest must be ordered in locations:
 
 - a. in which development zones border the forest or will border it in the future;
-- b. outside development zones where the canton wants to prevent an increase in forest.[^12]
+- b. outside development zones where the canton wants to prevent an increase in forest.[^15]
 
-<sup>3</sup> If a request for declaration as forest is made in association with an application for deforestation, responsibility is governed by Article 6. The competent federal authority decides at the request of the competent cantonal authority.[^13]
+<sup>3</sup> If a request for declaration as forest is made in association with an application for deforestation, responsibility is governed by Article 6. The competent federal authority decides at the request of the competent cantonal authority.[^16]
 
 ## Section 2 Forest and Spatial Planning
 
 ###### Art. 11 Deforestation and planning permission
 
-<sup>1</sup> The deforestation permit does not exempt its holder from the obligation to obtain planning permission as stipulated in the Spatial Planning Act of 22 June 1979[^14].
+<sup>1</sup> The deforestation permit does not exempt its holder from the obligation to obtain planning permission as stipulated in the Spatial Planning Act of 22 June 1979[^17].
 
 <sup>2</sup> Should a construction project require both a deforestation permit and an exceptional permit to build outside the building zone, the latter may only be granted in agreement with the competent authority as stated in Article 6 of this Act.
 
@@ -157,13 +169,13 @@ When enacting and revising land-use plans in accordance with the Federal Act of 
 
 The allocation of forest to a zone requires a deforestation permit.
 
-###### Art. 13 Demarcation of forest and land-use zones[^15]
+###### Art. 13 Demarcation of forest and land-use zones[^18]
 
-<sup>1</sup> Forest boundaries declared as such under Article 10 paragraph 2 shall be entered in the land-use plans.[^16]
+<sup>1</sup> Forest boundaries declared as such under Article 10 paragraph 2 shall be entered in the land-use plans.[^19]
 
 <sup>2</sup> New wooded areas outside these boundaries are not considered forest.
 
-<sup>3</sup> Forest boundaries may be reviewed in the forest declaration procedure under Article 10 if the land-use plans are revised and the actual circumstances have changed substantially.[^17]
+<sup>3</sup> Forest boundaries may be reviewed in the forest declaration procedure under Article 10 if the land-use plans are revised and the actual circumstances have changed substantially.[^20]
 
 ## Section 3 Pedestrian and Vehicular Access to the Forest
 
@@ -192,7 +204,7 @@ Where necessary for the conservation of the forest or other public interests, su
 
 <sup>1</sup> Uses that do not constitute deforestation as defined in Article 4, but which endanger or interfere with the functions or management of the forest are unlawful. Rights of use in such cases shall be revoked, if necessary by compulsory purchase. The cantons shall enact the necessary provisions.
 
-<sup>2</sup> The competent authorities may authorise such uses for important reasons subject to certain conditions and requirements.[^18]
+<sup>2</sup> The competent authorities may authorise such uses for important reasons subject to certain conditions and requirements.[^21]
 
 ###### Art. 17 Distance from forest edge
 
@@ -200,7 +212,7 @@ Where necessary for the conservation of the forest or other public interests, su
 
 <sup>2</sup> The cantons shall specify a suitable minimum distance for buildings and installations from the forest edge. They shall take the location and expected stand height into consideration in the specification of this distance.
 
-<sup>3</sup> The competent authorities may authorise constructions at less than the minimum distance if important reasons are given and subject to certain conditions and requirements.[^19]
+<sup>3</sup> The competent authorities may authorise constructions at less than the minimum distance if important reasons are given and subject to certain conditions and requirements.[^22]
 
 ###### Art. 18 Environmentally hazardous substances
 
@@ -210,7 +222,7 @@ The use of environmentally hazardous substances in the forest is prohibited. Exe
 
 ###### Art. 19
 
-Where necessary for the protection of human life and significant material assets, the cantons shall secure avalanche, landslide, erosion and rockfall areas and carry out torrent control works in forests.[^20] The measures used should be as natural as possible.
+Where necessary for the protection of human life and significant material assets, the cantons shall secure avalanche, landslide, erosion and rockfall areas and carry out torrent control works in forests.[^23] The measures used should be as natural as possible.
 
 # Chapter 4 Maintenance and Use of the Forest
 
@@ -220,7 +232,7 @@ Where necessary for the protection of human life and significant material assets
 
 <sup>1</sup> The forest shall be managed in such a way that it can fulfil its functions without interruption or restriction (sustainability).
 
-<sup>2</sup> The cantons shall enact planning and management regulations; in doing this, they shall take into account the requirements of wood supply, near-natural silviculture and the protection of nature and cultural heritage.
+<sup>2</sup> The cantons shall enact planning and management regulations; in doing this, they shall take into account the requirements of wood supply, close-to-nature silviculture and the protection of nature and cultural heritage.
 
 <sup>3</sup> Should the state of the forest and forest conservation allow it, the maintenance and use of the forest may be dispensed with entirely or in part for ecological and landscape reasons.
 
@@ -232,7 +244,7 @@ Where necessary for the protection of human life and significant material assets
 
 Any person who wishes to fell trees requires a permit issued by the forestry service. The cantons may provide for exemptions.
 
-###### Art. 21a[^21] Worker safety
+###### Art. 21a[^24] Worker safety
 
 In order to ensure worker safety, contractors engaging in wood harvesting in the forest must demonstrate that the workers employed have completed a federally recognised course on the dangers of forestry work.
 
@@ -258,11 +270,11 @@ In order to ensure worker safety, contractors engaging in wood harvesting in the
 
 <sup>1</sup> The alienation of forest in the ownership of communes and corporations and the division of forests requires the authorisation of the canton. This may only be granted if the functions of the forest are not impaired as a result.
 
-<sup>2</sup> If the alienation or division also requires authorisation in accordance with the Federal Act of 4 October 1991[^22] on Rural Land Rights, the cantons shall ensure that the authorisation processes procedures are combined and concluded by joint decision.
+<sup>2</sup> If the alienation or division also requires authorisation in accordance with the Federal Act of 4 October 1991[^25] on Rural Land Rights, the cantons shall ensure that the authorisation processes procedures are combined and concluded by joint decision.
 
 ## Section 2 Prevention and Remediation of Forest Damage
 
-###### Art. 26[^23] Federal measures
+###### Art. 26[^26] Federal measures
 
 <sup>1</sup> The Federal Council shall enact regulations on measures for the prevention and remediation of damage that arises as a result of natural disaster or harmful organisms and that could pose a threat to the function of the forest;
 
@@ -274,11 +286,11 @@ In order to ensure worker safety, contractors engaging in wood harvesting in the
 
 ###### Art. 27 Cantonal measures
 
-<sup>1</sup> Subject to Article 26, the cantons shall take any measures necessary to prevent the causes and consequences of damage that could compromise the functions of the forest. In particular, they monitor their area for harmful organisms.[^24]
+<sup>1</sup> Subject to Article 26, the cantons shall take any measures necessary to prevent the causes and consequences of damage that could compromise the functions of the forest. In particular, they monitor their area for harmful organisms.[^27]
 
 <sup>2</sup> They shall regulate wild animal populations in such a way that forest conservation, in particular natural regeneration with tree species suited to the location, is guaranteed without protective measures. Where this is not possible, they undertake measures to prevent damage caused by wild animals.
 
-###### Art. 27a[^25] Prevention of harmful organisms
+###### Art. 27a[^28] Prevention of harmful organisms
 
 <sup>1</sup> Persons handling plants must observe the principles of plant protection.
 
@@ -296,7 +308,7 @@ The Confederation, in cooperation with the cantons concerned, shall establish st
 
 In the event of forest disasters, the Federal Assembly may undertake measures, by means of a general federal decree not subject to a referendum, that specifically serve the preservation of the forestry and timber sector.
 
-###### Art. 28a[^26] Action against climate change
+###### Art. 28a[^29] Action against climate change
 
 The Confederation and cantons shall take measures to provide sustainable support to the forest in its functions, even under changed climatic conditions.
 
@@ -306,13 +318,13 @@ The Confederation and cantons shall take measures to provide sustainable support
 
 ###### Art. 29 Duties of the Confederation in matters of education and training
 
-<sup>1</sup> The Confederation shall coordinate and promote forestry education and training.[^27]
+<sup>1</sup> The Confederation shall coordinate and promote forestry education and training.[^30]
 
-<sup>2</sup> In conjunction with the cantons, it shall provide theoretical and practical training and continuing education in forestry at tertiary level.[^28]
+<sup>2</sup> In conjunction with the cantons, it shall provide theoretical and practical training and continuing education in forestry at tertiary level.[^31]
 
-<sup>3</sup> …[^29]
+<sup>3</sup> …[^32]
 
-<sup>4</sup> The legislation on vocational and professional education and training applies to the training of forestry personnel. The Federal Council shall specify the forestry education and training areas, in which the Federal Department of the Environment, Transport, Energy and Communications implements this legislation.[^30]
+<sup>4</sup> The legislation on vocational and professional education and training applies to the training of forestry personnel. The Federal Council shall specify the forestry education and training areas, in which the Federal Department of the Environment, Transport, Energy and Communications implements this legislation.[^33]
 
 ###### Art. 30 Duties of the cantons in the areas of training and advice
 
@@ -347,7 +359,7 @@ The Confederation may commission or provide financial assistance for the followi
 
 The Confederation and cantons shall ensure that the authorities and public are informed about the significance and state of the forest and about the forestry and timber sector.
 
-## Section 1a[^31] Timber Production
+## Section 1a[^34] Timber Production
 
 ###### Art. 34a Marketing and use of timber
 
@@ -357,11 +369,11 @@ The Confederation shall promote the marketing and use of sustainably produced ti
 
 <sup>1</sup> The Confederation shall encourage the use of sustainably produced timber where appropriate in the planning, construction and operation of its own buildings and installations.
 
-<sup>2</sup> When purchasing wood products, it shall take account of factors such as sustainable and near natural forest management and the aim of reducing greenhouse gas emissions.
+<sup>2</sup> When purchasing wood products, it shall take account of factors such as sustainable and close-to-nature forest management and the aim of reducing greenhouse gas emissions.
 
 ## Section 2 Financing
 
-###### Art. 35[^32] Principles
+###### Art. 35[^35] Principles
 
 <sup>1</sup>
 
@@ -379,17 +391,17 @@ Subsidies paid in accordance with this Act is granted within the scope of the au
 
 <sup>1</sup>
 
-The Confederation grants to the cantons on the basis of programme agreements global compensatory payments for measures that protect human life and significant material assets against natural events, in particular for:[^33]
+The Confederation grants to the cantons on the basis of programme agreements global compensatory payments for measures that protect human life and significant material assets against natural events, in particular for:[^36]
 
-- a.[^34] the erection, maintenance and replacement of protective structures and installations;
+- a.[^37] the erection, maintenance and replacement of protective structures and installations;
 - b. the creation of forest with special protective function and the corresponding young forest maintenance;
 - c. the compilation of hazard registers and hazard maps, the establishment and operation of monitoring stations and the development of early-warning services to secure settlements and transport routes.
 
-<sup>2</sup> By way of exception, it may provide financial assistance by means of a ruling for projects that require an individual assessment by the Confederation.[^35]
+<sup>2</sup> By way of exception, it may provide financial assistance by means of a ruling for projects that require an individual assessment by the Confederation.[^38]
 
-<sup>3</sup> The amount of financial assistance provided is determined by the risk posed by natural events and the cost and effectiveness of the measures.[^36]
+<sup>3</sup> The amount of financial assistance provided is determined by the risk posed by natural events and the cost and effectiveness of the measures.[^39]
 
-###### Art. 37[^37] Protective forest
+###### Art. 37[^40] Protective forest
 
 <sup>1</sup>
 
@@ -398,11 +410,11 @@ The Confederation grants to the cantons on the basis of programme agreements glo
 - a. the maintenance of the protective forest, including the prevention and remediation of forest damage that endanger the protective forest;
 - b. the guaranteeing of the infrastructure for the maintenance of the protective forest insofar as it takes the forest as a natural community into account.
 
-<sup>1bis</sup> By way of exception, it may provide financial assistance by means of a ruling for projects that originate as the result of an extraordinary natural event.[^38]
+<sup>1bis</sup> By way of exception, it may provide financial assistance by means of a ruling for projects that originate as the result of an extraordinary natural event.[^41]
 
 <sup>2</sup> The amount of financial assistance is determined by the protective forest area to be maintained, the risk to be hindered and the impact of the measures.
 
-###### Art. 37a[^39] Measures against forest damage outside the protective forest
+###### Art. 37a[^42] Measures against forest damage outside the protective forest
 
 <sup>1</sup> The Confederation shall grant the cantons on the basis of programme agreements global financial assistance for measures to prevent and mitigate forest damage outside the protective forest which is caused by natural events or harmful organisms.
 
@@ -410,58 +422,58 @@ The Confederation grants to the cantons on the basis of programme agreements glo
 
 <sup>3</sup> The amount of financial assistance is determined by the risk to be hindered and the impact of the measures.
 
-###### Art. 37b[^40] Reimbursement of costs
+###### Art. 37b[^43] Reimbursement of costs
 
 <sup>1</sup> Those required to take measures against harmful organisms in accordance with Article 27*a* paragraph 3 may be suitably reimbursed for any costs of prevention, control and re-establishment that are not borne under Article 48*a*.
 
 <sup>2</sup> The amount to be reimbursed is set by the competent authority in a procedure that is as simple as possible and free of charge to the person who has incurred costs.
 
-###### Art. 38[^41] Biological diversity of the forest
+###### Art. 38[^44] Biological diversity of the forest
 
 <sup>1</sup>
 
-The Confederation shall provide financial assistance for measures that contribute to the conservation and improvement of biological diversity in the forest, in particular for:[^42]
+The Confederation shall provide financial assistance for measures that contribute to the conservation and improvement of biological diversity in the forest, in particular for:[^45]
 
 - a. the protection and maintenance of forest reserves and other ecologically valuable forest habitats;
-- b.[^43] the fostering of biodiversity and genetic diversity of the forest;
+- b.[^46] the fostering of biodiversity and genetic diversity of the forest;
 - c. the connectivity of forest habitats;
 - d. the conservation of traditional forms of forest management;
-- e.[^44] …
+- e.[^47] …
 
-<sup>2</sup> …[^45]
+<sup>2</sup> …[^48]
 
 <sup>3</sup> The level of the financial assistance is based on the significance of the measures in relation to biological diversity and the effectiveness of the measures.
 
-###### Art. 38a[^46] Forest management[^47]
+###### Art. 38a[^49] Forest management[^50]
 
 <sup>1</sup>
 
-The Confederation provides financial assistance for measures that improve the profitability of sustainable forest management, in particular for:[^48]
+The Confederation provides financial assistance for measures that improve the profitability of sustainable forest management, in particular for:[^51]
 
-- a. interoperational planning bases;
+- a. inter-operational planning bases;
 - b. measures to improve the management conditions of the forestry operations;
 - c. temporary joint measures by the forestry and timber sector for advertising and marketing promotion in the case of exceptional wood supply;
 - d. the storage of wood in the case of exceptional wood supply;
-- e.[^49] promoting the training of forestry workers and the practical training of forestry experts at university level;
-- f.[^50] measures that support the forest in being able to fulfil its functions even under changed climatic conditions, in particular for the management of young forest and propagation of plant material;
-- g.[^51] adaptation or reconstitution of public infrastructure facilities, insofar as these are necessary as part of an overall forest management concept and take account of the forest as a near-natural habitat, and overdevelopment is avoided.
+- e.[^52] promoting the training of forestry workers and the practical training of forestry experts at university level;
+- f.[^53] measures that support the forest in being able to fulfil its functions even under changed climatic conditions, in particular for the management of young forest and propagation of plant material;
+- g.[^54] adaptation or reconstitution of public infrastructure facilities, insofar as these are necessary as part of an overall forest management concept and take account of the forest as a close-to-nature habitat, and overdevelopment is avoided.
 
 <sup>2</sup>
 
 It provides financial assistance:
 
-- a.[^52] for measures under paragraph 1 letters a, b and d–g: as global subsidies on the basis of programme agreements concluded with the cantons;
+- a.[^55] for measures under paragraph 1 letters a, b and d–g: as global subsidies on the basis of programme agreements concluded with the cantons;
 - b. for measures under paragraph 1 letter e: by a ruling of the Federal Office.
 
 <sup>3</sup> The level of the financial assistance is based on the effectiveness of the measures.
 
 ###### Art. 39 Education and training
 
-<sup>1</sup> The Confederation provides subsidies for the education and training of forestry personnel according to Articles 52–59 of the Vocational and Professional Education and Training Act of 13 December 2002[^53].[^54]
+<sup>1</sup> The Confederation provides subsidies for the education and training of forestry personnel according to Articles 52–59 of the Vocational and Professional Education and Training Act of 13 December 2002[^56].[^57]
 
-<sup>2</sup> In derogation from paragraph 1 it assumes up to 50 percent of the occupation-specific costs, in particular for the on-site practical training of forestry personnel and creation of teaching material for forestry personnel.[^55]
+<sup>2</sup> In derogation from paragraph 1 it assumes up to 50 percent of the occupation-specific costs, in particular for the on-site practical training of forestry personnel and creation of teaching material for forestry personnel.[^58]
 
-<sup>3</sup> …[^56]
+<sup>3</sup> …[^59]
 
 ###### Art. 40 Investment credits
 
@@ -470,7 +482,7 @@ It provides financial assistance:
 The Confederation may grant interest-free or low-interest repayable credits:
 
 - a. as building loans;
-- b.[^57] for the financing of the residual costs of measures eligible for subsidy under Articles 36, 37 and 38*a* paragraph 1 letter b;
+- b.[^60] for the financing of the residual costs of measures eligible for subsidy under Articles 36, 37 and 38*a* paragraph 1 letter b;
 - c. for the acquisition of forestry vehicles, machines and equipment and for the creation of forestry installations.
 
 <sup>2</sup> The loans are limited in term.
@@ -479,19 +491,21 @@ The Confederation may grant interest-free or low-interest repayable credits:
 
 <sup>4</sup> Repayments shall be used to fund new investment credits.
 
-###### Art. 41[^58] Provision of subsidies
+###### Art. 41[^61] Provision of subsidies
 
-<sup>1</sup> The Federal Assembly shall approve by simple federal degree a temporary four-year guarantee credit[^59] for the provision of subsidies and credits.
+<sup>1</sup> The Federal Assembly shall approve by simple federal degree a temporary four-year guarantee credit[^62] for the provision of subsidies and credits.
 
 <sup>2</sup> Subsidies for the response to extraordinary natural events are limited in time according to the duration of the corresponding measures.
 
-## Section 3[^60] Further Measures
+## Section 3[^63] Further Measures
 
 ###### Art. 41a
 
 <sup>1</sup> The Federal Council may issue regulations on the voluntary declaration of origin of forest products and their processed products in order to promote quality and sales.
 
-<sup>2</sup> The registration and protection of labels and the procedures are governed by the Federal Act of 29 April 1998[^61] on Agriculture.
+<sup>2</sup> Registration, protection of labels, procedures and legal protection are governed by the Agriculture Act of 29 April 1998[^64].[^65]
+
+<sup>3</sup> The Federal Council may transfer responsibility for the above to third parties.[^66]
 
 # Chapter 6 Criminal Provisions
 
@@ -499,7 +513,7 @@ The Confederation may grant interest-free or low-interest repayable credits:
 
 <sup>1</sup>
 
-Any person who wilfully:[^62]
+Any person who wilfully:[^67]
 
 - a. clears forest without authorisation;
 - b. obtains a payment for himself or others, to which he is not entitled by providing untrue or incomplete information;
@@ -513,7 +527,7 @@ shall be liable to a custodial sentence not exceeding one year or to a monetary 
 
 <sup>1</sup>
 
-Any person who wilfully and without authorisation[^63]:
+Any person who wilfully and without authorisation[^68]:
 
 - a. misuses forestry buildings and installations;
 - b. restricts the accessibility of the forest;
@@ -521,8 +535,8 @@ Any person who wilfully and without authorisation[^63]:
 - d. drives in the forest or on forest roads with motor vehicles;
 - e. fells trees in the forest;
 - f. hinders investigations or provides untrue or incomplete information or refuses to provide information in breach of the obligation to provide information;
-- g. fails to comply within or outside of the forest with the regulations on measures for the prevention and remediation of forest damage and measures against diseases and pests that may threaten the forest internally; Article 233 of the Criminal Code[^64] is reserved;
-- h. fails to comply with the regulations on the origin, use, trade in and safeguarding of forest reproductive material. If an offence is at the same time an offence against the customs legislation, it is prosecuted and judged under the Customs Act of 1 October 1925[^65];
+- g. fails to comply within or outside of the forest with the regulations on measures for the prevention and remediation of forest damage and measures against diseases and pests that may threaten the forest internally; Article 233 of the Criminal Code[^69] is reserved;
+- h. fails to comply with the regulations on the origin, use, trade in and safeguarding of forest reproductive material. If an offence is at the same time an offence against the customs legislation, it is prosecuted and judged under the Customs Act of 1 October 1925[^70];
 
 shall be liable to a monetary penalty not exceeding 20,000 Swiss francs.
 
@@ -534,7 +548,7 @@ shall be liable to a monetary penalty not exceeding 20,000 Swiss francs.
 
 ###### Art. 44 Misdemeanours and contraventions in businesses
 
-If the offence or contravention is committed in the course of business of a legal entity, a partnership or a sole proprietorship or in the course of business of a public law corporation or institution, Articles 6 and 7 of the Federal Act of 22 March 1974[^66] on Administrative Criminal Law apply.
+If the offence or contravention is committed in the course of business of a legal entity, a partnership or a sole proprietorship or in the course of business of a public law corporation or institution, Articles 6 and 7 of the Federal Act of 22 March 1974[^71] on Administrative Criminal Law apply.
 
 ###### Art. 45 Prosecution
 
@@ -546,41 +560,41 @@ The cantons are responsible for prosecution.
 
 ###### Art. 46 Appeals
 
-<sup>1</sup> Appeal proceedings are governed by the general provisions on the administration of federal justice.[^67]
+<sup>1</sup> Appeal proceedings are governed by the general provisions on the administration of federal justice.[^72]
 
-<sup>1bis</sup> and <sup>1ter</sup> ... [^68]
+<sup>1bis</sup> and <sup>1ter</sup> …[^73]
 
-<sup>2</sup> The Federal Office[^69] has the right of appeal under federal and cantonal law against rulings by the cantonal authorities made on the basis of this Act and its implementing provisions.
+<sup>2</sup> The Federal Office[^74] has the right of appeal under federal and cantonal law against rulings by the cantonal authorities made on the basis of this Act and its implementing provisions.
 
-<sup>3</sup> The right of appeal of the cantons, communes and organisations concerned with the protection of nature and cultural heritage is based on Articles 12–12*g* of the Federal Act of 1 July 1966[^70] on the Protection of Nature and Cultural Heritage.[^71] It is also accorded against rulings made on the basis of Articles 5, 7, 8, 10, 12 and 13 of this Act.
+<sup>3</sup> The right of appeal of the cantons, communes and organisations concerned with the protection of nature and cultural heritage is based on Articles 12–12*g* of the Federal Act of 1 July 1966[^75] on the Protection of Nature and Cultural Heritage.[^76] It is also accorded against rulings made on the basis of Articles 5, 7, 8, 10, 12 and 13 of this Act.
 
-<sup>4</sup> The Federal Council may provide for appeal proceedings against first instance rulings in the implementing legislation.[^72]
+<sup>4</sup> The Federal Council may provide for appeal proceedings against first instance rulings in the implementing legislation.[^77]
 
 ###### Art. 47 Effectiveness of authorisations and orders
 
-Authorisations and orders in terms of this Act only become effective when they come into force. This is subject to Article 12*e* of the Federal Act of 1 July 1966[^73] on the Protection of Nature and Cultural Heritage.[^74]
+Authorisations and orders in terms of this Act only become effective when they come into force. This is subject to Article 12*e* of the Federal Act of 1 July 1966[^78] on the Protection of Nature and Cultural Heritage.[^79]
 
 ###### Art. 48 Compulsory purchase
 
 <sup>1</sup> If required by forest conservation measures or the erection of structures and installations for protection against natural hazards, the cantons may acquire the necessary landed property and any associated easements through compulsory purchase.
 
-<sup>2</sup> The cantons may declare the Compulsory Purchase Act of 20 June 1930[^75] to be applicable in their implementing provisions whereby the cantonal government shall rule on any objections that remain in dispute. If the object of the compulsory purchase extends over the territory of more than one canton, the Compulsory Purchase Act applies.
+<sup>2</sup> The cantons may declare the Compulsory Purchase Act of 20 June 1930[^80] to be applicable in their implementing provisions whereby the cantonal government shall rule on any objections that remain in dispute. If the object of the compulsory purchase extends over the territory of more than one canton, the Compulsory Purchase Act applies.
 
-###### Art. 48a[^76] Costs borne by originator
+###### Art. 48a[^81] Costs borne by originator
 
 The costs of measures that the authorities introduce or order to prevent immediate threat or detriment to the forest and to ascertain and mitigate such threat or detriment shall be transferred to the culpable originator.
 
 ## Section 2 Enforcement
 
-###### Art. 49[^77] Confederation
+###### Art. 49[^82] Confederation
 
 <sup>1</sup> The Confederation supervises the enforcement of this Act and implements the duties directly assigned to it by this Act.
 
-<sup>1bis</sup> It coordinates its enforcement measures with those of the cantons.[^78]
+<sup>1bis</sup> It coordinates its enforcement measures with those of the cantons.[^83]
 
-<sup>2</sup> Before a federal authority issues a ruling on the basis of the Forest Act based on another Federal Act or an international agreement, it shall consult the cantons concerned. The Federal Office and the other federal agencies concerned cooperate in accordance with Articles 62*a* and 62*b* of the Government and Administration Organisation Act of 21 March 1997[^79] in relation to enforcement.
+<sup>2</sup> Before a federal authority issues a ruling on the basis of the Forest Act based on another Federal Act or an international agreement, it shall consult the cantons concerned. The Federal Office and the other federal agencies concerned cooperate in accordance with Articles 62*a* and 62*b* of the Government and Administration Organisation Act of 21 March 1997[^84] in relation to enforcement.
 
-<sup>3</sup> The Federal Council enacts the implementing provisions. It may delegate the issuing of provisions of a primarily technical or administrative nature to the Federal Department of the Environment, Transport, Energy and Communication or its agencies and to subordinated federal offices.[^80]
+<sup>3</sup> The Federal Council enacts the implementing provisions. It may delegate the issuing of provisions of a primarily technical or administrative nature to the Federal Department of the Environment, Transport, Energy and Communication or its agencies and to subordinated federal offices.[^85]
 
 ###### Art. 50 Cantons
 
@@ -588,7 +602,7 @@ The costs of measures that the authorities introduce or order to prevent immedia
 
 <sup>2</sup> The cantonal authorities shall undertake immediately the measures necessary to redress unlawful situations. They are authorised to collect security deposits and impose substitutive execution.
 
-###### Art. 50a[^81] Delegation of enforcement tasks
+###### Art. 50a[^86] Delegation of enforcement tasks
 
 The enforcement authorities may commission and remunerate public or private agencies to conduct controls and other enforcement measures.
 
@@ -596,7 +610,7 @@ The enforcement authorities may commission and remunerate public or private agen
 
 <sup>1</sup> The cantons ensure the appropriate organisation of the forestry service.
 
-<sup>2</sup> They divide their territory into forest districts and forest areas. These are managed by forestry experts with tertiary-level education and practical experience.[^82]
+<sup>2</sup> They divide their territory into forest districts and forest areas. These are managed by forestry experts with tertiary-level education and practical experience.[^87]
 
 ###### Art. 52 Reservation of the right to grant authorisation
 
@@ -614,14 +628,14 @@ The cantonal implementing provisions on Articles 16 paragraph 1, 17 paragraph 2 
 
 The following are repealed:
 
-- a. the Federal Act of 11 October 1902[^83] on the Supervision of the Forest Police by the Confederation;
-- b. the Federal Act of 21 March 1969[^84] on Investment Credits for the Forestry Sector in the Mountain Region;
-- c. the Federal Decree of 21 December 1956[^85] on the Contribution of the Confederation to the Rehabilitation of Forests Infested with Chestnut Blight;
-- d. the Federal Decree of 23 June 1988[^86] on Extraordinary Measures for the Conservation of the Forest.
+- a. the Federal Act of 11 October 1902[^88] on the Supervision of the Forest Police by the Confederation;
+- b. the Federal Act of 21 March 1969[^89] on Investment Credits for the Forestry Sector in the Mountain Region;
+- c. the Federal Decree of 21 December 1956[^90] on the Contribution of the Confederation to the Rehabilitation of Forests Infested with Chestnut Blight;
+- d. the Federal Decree of 23 June 1988[^91] on Extraordinary Measures for the Conservation of the Forest.
 
 ###### Art. 55 Amendment of current legislation
 
-...[^87]
+…[^92]
 
 ###### Art. 56 Transitional provisions
 
@@ -629,7 +643,7 @@ The following are repealed:
 
 <sup>2</sup> Unlimited deforestation authorisations lapse two years after the commencement of this Act. In individual cases, the competent authority may prolong the deadline on application if the conditions for deforestation are fulfilled. The application must be made before the expiry date. The adaptation of rulings to the new law is reserved.
 
-<sup>3</sup> Contractors harvesting wood in the forest are exempt up to five years after the commencement of this Act from the duty imposed by Article 21*a*, whereby they must demonstrate that the workers employed have completed a federally recognised course raising awareness of the dangers of forestry work.[^88]
+<sup>3</sup> Contractors harvesting wood in the forest are exempt up to five years after the commencement of this Act from the duty imposed by Article 21*a*, whereby they must demonstrate that the workers employed have completed a federally recognised course raising awareness of the dangers of forestry work.[^93]
 
 ###### Art. 57 Referendum and commencement
 
@@ -637,96 +651,99 @@ The following are repealed:
 
 <sup>2</sup> The Federal Council determines the commencement date.
 
-Commencement date:[^89] 1 January 1993
-
-Art. 40 and 54 let. b: 1 January 1994
+Commencement date:[^94] 1 January 1993
 
 [^1]: SR 101
 [^2]: Amended by Annex No 8 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^3]: BBl 1988 III 173
 [^4]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^5]: Amended by No I 17 of the Federal Act of 18 June 1999 on the Coordination and Simplification of Decision-Making Procedures, in force since 1 Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^6]: The designation of the administrative entity was amended according to Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937).
-[^7]: Amended by No I of the FA of 16 March 2012, in force since 1 July 2013 (AS 2013 1981; BBl 2011 4397, 4425).
-[^8]: SR 451
-[^9]: Repealed by No I of the FA of 16 March 2012, with effect from 1 July 2013 (AS 2013 1981; BBl 2011 4397, 4425).
-[^10]: SR 700
-[^11]: SR 700
-[^12]: Amended by No I of the FA of 16 March 2012, in force since 1 July 2013 (AS 2013 1981; BBl 2011 4397, 4425).
-[^13]: Second sentence inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^5]: Inserted by No IV of the FA of 29 Sept. 2023 on a Secure Electricity Supply from Renewable Energy, in force since 1 Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^6]: SR 451
+[^7]: SR 922.0
+[^8]: Amended by No I 17 of the Federal Act of 18 June 1999 on the Coordination and Simplification of Decision-Making Procedures, in force since 1 Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^9]: The designation of the administrative entity was amended according to Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937).
+[^10]: Amended by No I of the FA of 16 March 2012, in force since 1 July 2013 (AS 2013 1981; BBl 2011 4397, 4425).
+[^11]: SR 451
+[^12]: Repealed by No I of the FA of 16 March 2012, with effect from 1 July 2013 (AS 2013 1981; BBl 2011 4397, 4425).
+[^13]: SR 700
 [^14]: SR 700
 [^15]: Amended by No I of the FA of 16 March 2012, in force since 1 July 2013 (AS 2013 1981; BBl 2011 4397, 4425).
-[^16]: Amended by No I of the FA of 16 March 2012, in force since 1 July 2013 (AS 2013 1981; BBl 2011 4397, 4425).
-[^17]: Amended by No I of the FA of 16 March 2012, in force since 1 July 2013 (AS 2013 1981; BBl 2011 4397, 4425).
-[^18]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^19]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^20]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^21]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^22]: SR 211.412.11
+[^16]: Second sentence inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^17]: SR 700
+[^18]: Amended by No I of the FA of 16 March 2012, in force since 1 July 2013 (AS 2013 1981; BBl 2011 4397, 4425).
+[^19]: Amended by No I of the FA of 16 March 2012, in force since 1 July 2013 (AS 2013 1981; BBl 2011 4397, 4425).
+[^20]: Amended by No I of the FA of 16 March 2012, in force since 1 July 2013 (AS 2013 1981; BBl 2011 4397, 4425).
+[^21]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^22]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
 [^23]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^24]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^25]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^26]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^24]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^25]: SR 211.412.11
+[^26]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
 [^27]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^28]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^29]: Repealed by No I of the FA of 18 March 2016, with effect from 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^30]: Amended by Annex No II 6 of the Vocational and Professional Education and Training Act of 13 Dec. 2002, in force since 1 Jan. 2004 (AS 2003 4557; BBl 2000 5686).
-[^31]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^32]: Amended by No II 30 of the Federal Act of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^33]: Amended by No II 30 of the Federal Act of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^34]: Amended by No II 30 of the Federal Act of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^35]: Inserted by No II 30 of the Federal Act of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^36]: Inserted by No II 30 of the Federal Act of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^28]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^29]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^30]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^31]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^32]: Repealed by No I of the FA of 18 March 2016, with effect from 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^33]: Amended by Annex No II 6 of the Vocational and Professional Education and Training Act of 13 Dec. 2002, in force since 1 Jan. 2004 (AS 2003 4557; BBl 2000 5686).
+[^34]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^35]: Amended by No II 30 of the Federal Act of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^36]: Amended by No II 30 of the Federal Act of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 [^37]: Amended by No II 30 of the Federal Act of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^38]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^39]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^40]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^41]: Amended by No II 30 of the Federal Act of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^42]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^43]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^44]: Repealed by No I of the FA of 18 March 2016, with effect from 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^45]: Repealed by No I of the FA of 18 March 2016, with effect from 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^46]: Inserted by No II 30 of the Federal Act of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^47]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^48]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^49]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^50]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^51]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^52]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^53]: SR 412.10
-[^54]: Amended by Annex No II 6 of the Vocational and Professional Education and Training Act of 13 December 2002, in force since 1 Jan. 2004 (AS 2003 4557; BBl 2000 5686).
-[^55]: Amended by Annex No II 6 of the Vocational and Professional Education and Training Act of 13 December 2002, in force since 1 Jan. 2004 (AS 2003 4557; BBl 2000 5686).
-[^56]: Repealed by No I of the FA of 18 March 2016, with effect from 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^57]: Amended by No II 30 of the Federal Act of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^58]: Amended by No II 30 of the Federal Act of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^59]: Term in accordance with Annex No 9 of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 662; BBl 2020 349). This amendment has been made in the provisions specified in the AS.
-[^60]: Inserted by Annex No 8 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^61]: SR 910.1
-[^62]: Amended by Art. 333 of the Criminal Code (SR 311.0) in its Version according to the Federal Act of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^63]: Amended by Art. 333 of the Criminal Code (SR 311.0) in its Version according to the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^64]: SR 311.0
-[^65]: [BS 6 465; AS 1956 587; 1959 1343 Art. 11 No III; 1973 644; 1974 1857 Annex No 7; 1980 1793 No I 1; 1992 1670 No III; 1994 1634 No I 3; 1995 1816; 1996 3371 Annex 2 No 2; 1997 2465 Annex No 13; 2000 1300 Art. 92, 1891 No VI 6; 2002 248 No I 1 Art. 41; 2004 4763 Annex No II 1; 2006 2197 Annex No 50. AS 2007 1411 Art. 131 para. 1]. See now: the Customs Act of 18 March 2005 (SR 631.0).
-[^66]: SR 313.0
-[^67]: Amended by No 127 of the Administrative Procedure Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^68]: Inserted by Annex No 9 of the Gene Technology Act of 21 March 2003 (AS 2003 4803; BBl 2000 2391). Repealed by Annex No 127 of the Administrative Procedure Act of 17 June 2005, with effect from 1. Jan. 2007 (AS 2002 2197 1069; BBl 2001 4202).
-[^69]: Term in accordiance with No I 17 of the Federal Act of 18 June 1999 on the Coordination and Simplification of Decision-making Procedures, in force since 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^70]: SR 451
-[^71]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^72]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^73]: SR 451
-[^74]: Second sentence inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^75]: SR 711
-[^76]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^77]: Amended by No I 17 of the Federal Act of 18 June 1999 on the Coordination and Simplification of Decision-Making Procedures, in force since 1 Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^78]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^79]: SR 172.010
-[^80]: Second sentence inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^38]: Inserted by No II 30 of the Federal Act of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^39]: Inserted by No II 30 of the Federal Act of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^40]: Amended by No II 30 of the Federal Act of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^41]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^42]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^43]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^44]: Amended by No II 30 of the Federal Act of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^45]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^46]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^47]: Repealed by No I of the FA of 18 March 2016, with effect from 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^48]: Repealed by No I of the FA of 18 March 2016, with effect from 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^49]: Inserted by No II 30 of the Federal Act of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^50]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^51]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^52]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^53]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^54]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^55]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^56]: SR 412.10
+[^57]: Amended by Annex No II 6 of the Vocational and Professional Education and Training Act of 13 December 2002, in force since 1 Jan. 2004 (AS 2003 4557; BBl 2000 5686).
+[^58]: Amended by Annex No II 6 of the Vocational and Professional Education and Training Act of 13 December 2002, in force since 1 Jan. 2004 (AS 2003 4557; BBl 2000 5686).
+[^59]: Repealed by No I of the FA of 18 March 2016, with effect from 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^60]: Amended by No II 30 of the Federal Act of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^61]: Amended by No II 30 of the Federal Act of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^62]: Term in accordance with Annex No 9 of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 662; BBl 2020 349). This amendment has been made in the provisions specified in the AS.
+[^63]: Inserted by Annex No 8 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^64]: SR 910.1
+[^65]: Amended by Annex No 2 of the FA of 16 June 2023, in force since 1 Jan. 2025 (AS 2024 623; BBl 2020 3955).
+[^66]: Inserted by Annex No 2 of the FA of 16 June 2023, in force since 1 Jan. 2025 (AS 2024 623; BBl 2020 3955).
+[^67]: Amended by Art. 333 of the Criminal Code (SR 311.0) in its Version according to the Federal Act of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^68]: Amended by Art. 333 of the Criminal Code (SR 311.0) in its Version according to the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^69]: SR 311.0
+[^70]: [BS 6 465; AS 1956 587; 1959 1343 Art. 11 No III; 1973 644; 1974 1857 Annex No 7; 1980 1793 No I 1; 1992 1670 No III; 1994 1634 No I 3; 1995 1816; 1996 3371 Annex 2 No 2; 1997 2465 Annex No 13; 2000 1300 Art. 92, 1891 No VI 6; 2002 248 No I 1 Art. 41; 2004 4763 Annex No II 1; 2006 2197 Annex No 50. AS 2007 1411 Art. 131 para. 1]. See now: the Customs Act of 18 March 2005 (SR 631.0).
+[^71]: SR 313.0
+[^72]: Amended by No 127 of the Administrative Procedure Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^73]: Inserted by Annex No 9 of the Gene Technology Act of 21 March 2003 (AS 2003 4803; BBl 2000 2391). Repealed by Annex No 127 of the Administrative Procedure Act of 17 June 2005, with effect from 1. Jan. 2007 (AS 2002 2197 1069; BBl 2001 4202).
+[^74]: Term in accordiance with No I 17 of the Federal Act of 18 June 1999 on the Coordination and Simplification of Decision-making Procedures, in force since 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^75]: SR 451
+[^76]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^77]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^78]: SR 451
+[^79]: Second sentence inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^80]: SR 711
 [^81]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^82]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^83]: [BS 9 521; AS 1954 559 No I 5, 1956 1215, 1965 321 Art. 60, 1969 500, 1971 1190, 1977 2249 No I 11.11, 1985 660No I 23, 1988 1696 Art. 7]
-[^84]: [AS 1970 761]
-[^85]: [AS 1957 317, 1977 2249No I 11.12]
-[^86]: [AS 1988 1696]
-[^87]: The amendments may be consulted under AS 1992 2521.
-[^88]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^89]: FCD of 30 Nov. 1992.
+[^82]: Amended by No I 17 of the Federal Act of 18 June 1999 on the Coordination and Simplification of Decision-Making Procedures, in force since 1 Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^83]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^84]: SR 172.010
+[^85]: Second sentence inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^86]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^87]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^88]: [BS 9 521; AS 1954 559 No I 5, 1956 1215, 1965 321 Art. 60, 1969 500, 1971 1190, 1977 2249 No I 11.11, 1985 660No I 23, 1988 1696 Art. 7]
+[^89]: [AS 1970 761]
+[^90]: [AS 1957 317; 1977 2249No I 11.12]
+[^91]: [AS 1988 1696]
+[^92]: The amendments may be consulted under AS 1992 2521.
+[^93]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^94]: FCD of 30 Nov. 1992.

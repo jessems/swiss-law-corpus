@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2521_2521_2521"
 title: "Loi fédérale du 4 octobre 1991 sur les forêts (Loi sur les forêts, LFo)"
 short: "LFo"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2521_2521_2521/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1992-2521_2521_2521-20220101-fr-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2521_2521_2521/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1992-2521_2521_2521-20250101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les forêts[^1]*
 
 (Loi sur les forêts, LFo)
 
-du 4 octobre 1991 (Etat le 1<sup>er</sup> janvier 2022)
+du 4 octobre 1991 (État le 1<sup>er</sup> janvier 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -89,7 +89,19 @@ Une autorisation peut être accordée à titre exceptionnel au requérant qui d�
 
 <sup>5</sup> Les dérogations à l’interdiction de défricher doivent être limitées dans le temps.
 
-###### Art. 6[^6] Compétence
+###### Art. 5a[^6] Installations éoliennes
+
+<sup>1</sup>
+
+En forêt, les installations éoliennes et leurs chemins de desserte sont considérés comme des constructions dont l’implantation est imposée par leur destination s’ils relèvent d’un intérêt national et si les infrastructures routières nécessaires à la construction et l’exploitation sont déjà présentes. La preuve que l’implantation de l’installation est imposée par sa destination doit être apportée lorsque la construction est prévue dans l’une des zones suivantes:
+
+- a. un objet inscrit dans un inventaire visé à l’art. 5 de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage (LPN)[^7];
+- b. une réserve forestière visée à l’art. 20, al. 4;
+- c. un district franc fédéral visé à l’art. 11 de la loi du 20 juin 1986 sur la chasse[^8].
+
+<sup>2</sup> Pour les installations éoliennes situées en dehors d’objets visés à l’art. 5 LPN, la pesée des intérêts se fonde sur l’art. 3 LPN.
+
+###### Art. 6[^9] Compétence
 
 <sup>1</sup>
 
@@ -100,12 +112,12 @@ Les dérogations sont accordées:
 
 <sup>2</sup>
 
-Avant que l’autorité cantonale n’accorde une dérogation, elle consulte l’Office fédéral de l’environnement[^7] (office):
+Avant que l’autorité cantonale n’accorde une dérogation, elle consulte l’Office fédéral de l’environnement[^10] (office):
 
 - a. lorsque la surface excède 5000 m<sup>2</sup>; si plusieurs demandes de défrichement sont présentées pour le même ouvrage, le total des surfaces à défricher est déterminant;
 - b. lorsque la surface à défricher est située sur le territoire de plusieurs cantons.
 
-###### Art. 7[^8] Compensation du défrichement
+###### Art. 7[^11] Compensation du défrichement
 
 <sup>1</sup> Tout défrichement doit être compensé en nature dans la même région, avec des essences adaptées à la station.
 
@@ -121,16 +133,16 @@ Au lieu de fournir une compensation en nature, il est possible de prendre des me
 Il est possible de renoncer à la compensation du défrichement:
 
 - a. pour récupérer des terres agricoles sur des surfaces conquises par la forêt au cours des 30 dernières années;
-- b.[^9] pour assurer la protection contre les crues et la revitalisation des eaux;
-- c. pour préserver et valoriser des biotopes selon les art. 18*a* et 18*b*, al. 1, de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^10].
+- b.[^12] pour assurer la protection contre les crues et la revitalisation des eaux;
+- c. pour préserver et valoriser des biotopes selon les art. 18*a* et 18*b*, al. 1, de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^13].
 
 <sup>4</sup> Si des terres agricoles récupérées au sens de l’al. 3, let. a, sont affectées dans les 30 ans qui suivent à une autre utilisation, la compensation du défrichement doit être effectuée ultérieurement.
 
-###### Art. 8[^11]
+###### Art. 8[^14]
 
 ###### Art. 9 Compensation
 
-Les cantons veillent à ce que les avantages considérables résultant de l’octroi d’autorisations de défrichement, qui ne sont pas traités selon l’art. 5 de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire[^12] soient équitablement compensés.
+Les cantons veillent à ce que les avantages considérables résultant de l’octroi d’autorisations de défrichement, qui ne sont pas traités selon l’art. 5 de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire[^15] soient équitablement compensés.
 
 ###### Art. 10 Constatation de la nature forestière
 
@@ -138,18 +150,18 @@ Les cantons veillent à ce que les avantages considérables résultant de l’oc
 
 <sup>2</sup>
 
-Lors de l’édiction et de la révision des plans d’affectation au sens de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire<sup>[^13]</sup>, une constatation de la nature forestière doit être ordonnée:
+Lors de l’édiction et de la révision des plans d’affectation au sens de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire<sup>[^16]</sup>, une constatation de la nature forestière doit être ordonnée:
 
 - a. là où des zones à bâtir confinent ou confineront à la forêt;
-- b. là où, en dehors des zones à bâtir, le canton veut empêcher une croissance de la surface forestière.[^14]
+- b. là où, en dehors des zones à bâtir, le canton veut empêcher une croissance de la surface forestière.[^17]
 
-<sup>3</sup> Lorsqu’une telle demande est liée à une demande de défrichement, la compétence est réglée à l’art. 6. L’autorité fédérale compétente décide sur demande de l’autorité cantonale compétente.[^15]
+<sup>3</sup> Lorsqu’une telle demande est liée à une demande de défrichement, la compétence est réglée à l’art. 6. L’autorité fédérale compétente décide sur demande de l’autorité cantonale compétente.[^18]
 
 ## Section 2 Forêts et aménagement du territoire
 
 ###### Art. 11 Défrichement et autorisation de construire
 
-<sup>1</sup> L’autorisation de défricher ne dispense pas son titulaire de demander l’autorisation de construire prévue par la loi fédérale du 22 juin 1979 sur l’aménagement du territoire[^16].
+<sup>1</sup> L’autorisation de défricher ne dispense pas son titulaire de demander l’autorisation de construire prévue par la loi fédérale du 22 juin 1979 sur l’aménagement du territoire[^19].
 
 <sup>2</sup> Lorsqu’un projet de construction exige aussi bien une autorisation de défrichement qu’une autorisation exceptionnelle de construire en dehors de la zone à bâtir, cette dernière ne peut être octroyée que d’entente avec l’autorité compétente selon l’art. 6.
 
@@ -157,13 +169,13 @@ Lors de l’édiction et de la révision des plans d’affectation au sens de la
 
 L’insertion de forêts dans une zone d’affectation est subordonnée à une autorisation de défricher.
 
-###### Art. 13 Délimitation des forêts par rapport aux zones d’affectation[^17]
+###### Art. 13 Délimitation des forêts par rapport aux zones d’affectation[^20]
 
-<sup>1</sup> Les limites des bien-fonds dont la nature forestière a été constatée conformément à l’art. 10, al. 2, sont fixées dans les plans d’affectation.[^18]
+<sup>1</sup> Les limites des bien-fonds dont la nature forestière a été constatée conformément à l’art. 10, al. 2, sont fixées dans les plans d’affectation.[^21]
 
 <sup>2</sup> Les nouveaux peuplements à l’extérieur de ces limites de forêts ne sont pas considérés comme forêt.
 
-<sup>3</sup> Les limites de forêts peuvent être réexaminées dans le cadre d’une procédure en constatation de la nature forestière conformément à l’art. 10 lorsque les plans d’affectation sont révisés et que les conditions effectives se sont sensiblement modifiées.[^19]
+<sup>3</sup> Les limites de forêts peuvent être réexaminées dans le cadre d’une procédure en constatation de la nature forestière conformément à l’art. 10 lorsque les plans d’affectation sont révisés et que les conditions effectives se sont sensiblement modifiées.[^22]
 
 ## Section 3 Accès aux forêts et circulation en forêt
 
@@ -192,7 +204,7 @@ Si la conservation des forêts ou un autre intérêt public l’exigent, par exe
 
 <sup>1</sup> Les exploitations qui ne constituent pas un défrichement au sens de l’art. 4, mais qui compromettent ou perturbent les fonctions ou la gestion de la forêt sont interdites. Les droits sur de telles exploitations doivent être rachetés, si nécessaire par voie d’expropriation. Les cantons édictent les dispositions nécessaires.
 
-<sup>2</sup> Si des raisons importantes le justifient, les autorités compétentes peuvent autoriser de telles exploitations en imposant des conditions et des charges.[^20]
+<sup>2</sup> Si des raisons importantes le justifient, les autorités compétentes peuvent autoriser de telles exploitations en imposant des conditions et des charges.[^23]
 
 ###### Art. 17 Distance par rapport à la forêt
 
@@ -200,7 +212,7 @@ Si la conservation des forêts ou un autre intérêt public l’exigent, par exe
 
 <sup>2</sup> Les cantons fixent la distance minimale appropriée qui doit séparer les constructions et les installations de la lisière de la forêt. Cette distance est déterminée compte tenu de la situation et de la hauteur prévisible du peuplement.
 
-<sup>3</sup> Si des raisons importantes le justifient, les autorités compétentes peuvent autoriser une distance plus courte en imposant des conditions et des charges.[^21]
+<sup>3</sup> Si des raisons importantes le justifient, les autorités compétentes peuvent autoriser une distance plus courte en imposant des conditions et des charges.[^24]
 
 ###### Art. 18 Substances dangereuses pour l’environnement
 
@@ -210,7 +222,7 @@ L’utilisation en forêt de substances dangereuses pour l’environnement est i
 
 ###### Art. 19
 
-Là où la protection de la population ou des biens d’une valeur notable l’exige, les cantons doivent assurer la sécurité des zones d’avalanches, de glissements de terrain, d’érosion et de chutes de pierres et veiller à l’endiguement forestier des torrents.[^22] Des méthodes aussi respectueuses que possible de la nature doivent être utilisées.
+Là où la protection de la population ou des biens d’une valeur notable l’exige, les cantons doivent assurer la sécurité des zones d’avalanches, de glissements de terrain, d’érosion et de chutes de pierres et veiller à l’endiguement forestier des torrents.[^25] Des méthodes aussi respectueuses que possible de la nature doivent être utilisées.
 
 # Chapitre 4 Entretien et exploitation des forêts
 
@@ -232,7 +244,7 @@ Là où la protection de la population ou des biens d’une valeur notable l’e
 
 Tout abattage d’arbres en forêt est soumis à l’autorisation du service forestier. Les cantons peuvent prévoir des exceptions.
 
-###### Art. 21a[^23] Sécurité au travail
+###### Art. 21a[^26] Sécurité au travail
 
 Aux fins de garantir la sécurité au travail, les mandataires doivent justifier que les personnes qui exécutent les travaux de récolte du bois en forêt ont suivi un cours de sensibilisation aux dangers des travaux forestiers reconnu par la Confédération.
 
@@ -258,11 +270,11 @@ Aux fins de garantir la sécurité au travail, les mandataires doivent justifier
 
 <sup>1</sup> La vente de forêts appartenant à des communes ou à d’autres collectivités publiques ainsi que le partage de forêts sont soumis à une autorisation cantonale. Celle-ci peut être accordée uniquement à la condition que l’opération ne porte pas atteinte aux fonctions de la forêt en cause.
 
-<sup>2</sup> Lorsque la vente ou le partage sont aussi soumis à autorisation en vertu de la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^24], les cantons veillent à ce que les procédures d’autorisation soient réunies et aboutissent à une seule décision.
+<sup>2</sup> Lorsque la vente ou le partage sont aussi soumis à autorisation en vertu de la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^27], les cantons veillent à ce que les procédures d’autorisation soient réunies et aboutissent à une seule décision.
 
 ## Section 2 Prévention et réparation des dégâts aux forêts
 
-###### Art. 26[^25] Mesures de la Confédération
+###### Art. 26[^28] Mesures de la Confédération
 
 <sup>1</sup> Le Conseil fédéral édicte des prescriptions sur les mesures visant à prévenir et à réparer les dégâts qui sont causés par des événements naturels ou des organismes nuisibles et qui peuvent mettre gravement en danger les fonctions de la forêt.
 
@@ -274,11 +286,11 @@ Aux fins de garantir la sécurité au travail, les mandataires doivent justifier
 
 ###### Art. 27 Mesures des cantons
 
-<sup>1</sup> Sous réserve de l’art. 26, les cantons prennent des mesures destinées à prévenir et à réparer les dégâts qui peuvent compromettre gravement la conservation des forêts et leurs fonctions. Ils surveillent en particulier les organismes nuisibles sur leur territoire.[^26]
+<sup>1</sup> Sous réserve de l’art. 26, les cantons prennent des mesures destinées à prévenir et à réparer les dégâts qui peuvent compromettre gravement la conservation des forêts et leurs fonctions. Ils surveillent en particulier les organismes nuisibles sur leur territoire.[^29]
 
 <sup>2</sup> Ils édictent des prescriptions visant à prévenir une prolifération nuisible du gibier; ces prescriptions doivent permettre de garantir la conservation des forêts, en particulier leur régénération naturelle par des essences adaptées à la station, sans qu’il soit nécessaire de prendre des mesures pour protéger les arbres. Lorsque cela n’est pas possible, les cantons prennent des mesures pour éviter les dommages causés par le gibier.
 
-###### Art. 27a[^27] Mesures à prendre face aux organismes nuisibles
+###### Art. 27a[^30] Mesures à prendre face aux organismes nuisibles
 
 <sup>1</sup> Toute personne qui utilise du matériel végétal doit respecter les principes régissant la protection des végétaux.
 
@@ -296,23 +308,23 @@ La Confédération fixe, en collaboration avec les cantons concernés, des strat
 
 En cas de catastrophe forestière, l’Assemblée fédérale peut prendre des mesures par arrêté fédéral de portée générale non sujet au référendum, en particulier pour sauvegarder l’économie forestière et l’industrie du bois.
 
-###### Art. 28a[^28] Mesures à prendre face aux changements climatiques
+###### Art. 28a[^31] Mesures à prendre face aux changements climatiques
 
 La Confédération et les cantons prennent les mesures qui permettent à la forêt de remplir ses fonctions durablement, même dans un contexte de changements climatiques.
 
 # Chapitre 5 Mesures d’encouragement
 
-## Section 1 Formation, vulgarisation, recherche, collecte de données[^29]
+## Section 1 Formation, vulgarisation, recherche, collecte de données[^32]
 
-###### Art. 29 Tâches de la Confédération dans le domaine de la formation[^30]
+###### Art. 29 Tâches de la Confédération dans le domaine de la formation[^33]
 
-<sup>1</sup> La Confédération coordonne et encourage la formation dans le domaine forestier.[^31]
+<sup>1</sup> La Confédération coordonne et encourage la formation dans le domaine forestier.[^34]
 
-<sup>2</sup> Elle veille, en collaboration avec les cantons, à la formation initiale et continue, aussi bien théorique que pratique, dans le domaine forestier au niveau des hautes écoles.[^32]
+<sup>2</sup> Elle veille, en collaboration avec les cantons, à la formation initiale et continue, aussi bien théorique que pratique, dans le domaine forestier au niveau des hautes écoles.[^35]
 
-<sup>3</sup> …[^33]
+<sup>3</sup> …[^36]
 
-<sup>4</sup> La formation professionnelle du personnel forestier est régie par la législation fédérale en matière de formation professionnelle. Le Conseil fédéral détermine les domaines de la formation du personnel forestier pour lesquels l’exécution de cette législation incombe au Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC).[^34]
+<sup>4</sup> La formation professionnelle du personnel forestier est régie par la législation fédérale en matière de formation professionnelle. Le Conseil fédéral détermine les domaines de la formation du personnel forestier pour lesquels l’exécution de cette législation incombe au Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC).[^37]
 
 ###### Art. 30 Tâches des cantons dans les domaines de la formation professionnelle et de la vulgarisation
 
@@ -347,7 +359,7 @@ La Confédération peut confier à des tiers ou soutenir par des aides financiè
 
 La Confédération et les cantons veillent à ce que les autorités et la population soient informées sur le rôle et sur l’état des forêts ainsi que sur l’économie forestière et l’industrie du bois.
 
-## Section 1a[^35] Promotion du bois
+## Section 1a[^38] Promotion du bois
 
 ###### Art. 34a Vente et valorisation du bois
 
@@ -361,7 +373,7 @@ La Confédération encourage la vente et la valorisation du bois produit selon l
 
 ## Section 2 Financement
 
-###### Art. 35[^36] Principes
+###### Art. 35[^39] Principes
 
 <sup>1</sup>
 
@@ -379,17 +391,17 @@ Les subventions d’encouragement au sens de la présente loi sont allouées dan
 
 <sup>1</sup>
 
-La Confédération alloue aux cantons, sur la base de conventions-programmes, des indemnités globales pour les mesures destinées à protéger la population et les biens d’une valeur notable contre les catastrophes naturelles, notamment:[^37]
+La Confédération alloue aux cantons, sur la base de conventions-programmes, des indemnités globales pour les mesures destinées à protéger la population et les biens d’une valeur notable contre les catastrophes naturelles, notamment:[^40]
 
-- a.[^38] la construction, la remise en état et le remplacement d’ouvrages et d’installations de protection;
+- a.[^41] la construction, la remise en état et le remplacement d’ouvrages et d’installations de protection;
 - b. la création et le traitement de jeunes peuplements ayant une fonction protectrice particulière;
 - c. l’établissement de cadastres et de cartes des dangers, l’aménagement et l’exploitation de stations de mesures ainsi que la mise sur pied de services d’alerte, pour assurer la sécurité des agglomérations et des voies de communication.
 
-<sup>2</sup> Exceptionnellement, elle peut allouer par voie de décision des indemnités pour des projets impliquant une évaluation individuelle de sa part.[^39]
+<sup>2</sup> Exceptionnellement, elle peut allouer par voie de décision des indemnités pour des projets impliquant une évaluation individuelle de sa part.[^42]
 
-<sup>3</sup> Le montant des indemnités dépend de la mise en danger par des catastrophes naturelles, ainsi que du coût et de l’efficacité des mesures.[^40]
+<sup>3</sup> Le montant des indemnités dépend de la mise en danger par des catastrophes naturelles, ainsi que du coût et de l’efficacité des mesures.[^43]
 
-###### Art. 37[^41] Forêts protectrices
+###### Art. 37[^44] Forêts protectrices
 
 <sup>1</sup>
 
@@ -398,11 +410,11 @@ La Confédération alloue aux cantons, sur la base de conventions-programmes, de
 - a. l’entretien des forêts protectrices, y compris la prévention et la réparation des dégâts qui les menacent;
 - b. la garantie des infrastructures servant à l’entretien des forêts protectrices, pour autant qu’elles respectent la forêt en tant que biocénose naturelle.
 
-<sup>1bis</sup> Exceptionnellement, elle peut, par voie de décision, allouer des indemnités pour des projets qui ont été lancés à la suite d'événements naturels extraordinaires.[^42]
+<sup>1bis</sup> Exceptionnellement, elle peut, par voie de décision, allouer des indemnités pour des projets qui ont été lancés à la suite d’événements naturels extraordinaires.[^45]
 
 <sup>2</sup> Le montant des indemnités dépend de l’aire des forêts protectrices à entretenir, du danger à prévenir et de l’efficacité des mesures.
 
-###### Art. 37a[^43] Mesures contre les dégâts aux forêts hors forêts protectrices
+###### Art. 37a[^46] Mesures contre les dégâts aux forêts hors forêts protectrices
 
 <sup>1</sup> La Confédération alloue aux cantons, sur la base de conventions-programmes, des indemnités globales pour les mesures de prévention et de réparation des dégâts aux forêts hors forêts protectrices causés par des événements naturels ou par des organismes nuisibles.
 
@@ -410,58 +422,58 @@ La Confédération alloue aux cantons, sur la base de conventions-programmes, de
 
 <sup>3</sup> Le montant des indemnités dépend des dangers à prévenir et de l’efficacité des mesures.
 
-###### Art. 37b[^44] Indemnisation des frais
+###### Art. 37b[^47] Indemnisation des frais
 
 <sup>1</sup> Les destinataires des mesures de lutte contre les organismes nuisibles visées à l’art. 27*a*, al. 3, peuvent recevoir une indemnisation équitable des frais de prévention, de lutte et de remise en état qui ne sont pas pris en charge conformément à l’art. 48*a*.
 
 <sup>2</sup> L’indemnisation est fixée de manière définitive par l’autorité compétente selon une procédure aussi simple que possible et sans frais pour les personnes lésées.
 
-###### Art. 38[^45] Diversité biologique de la forêt
+###### Art. 38[^48] Diversité biologique de la forêt
 
 <sup>1</sup>
 
-La Confédération alloue aux cantons, sur la base de conventions-programmes, des aides financières globales pour les mesures destinées au maintien et à l’amélioration de la diversité biologique de la forêt, notamment pour:[^46]
+La Confédération alloue aux cantons, sur la base de conventions-programmes, des aides financières globales pour les mesures destinées au maintien et à l’amélioration de la diversité biologique de la forêt, notamment pour:[^49]
 
 - a. la protection et l’entretien des réserves forestières et d’autres espaces forestiers précieux sur le plan écologique;
-- b.[^47] les mesures d’encouragement de la diversité des espèces et de la diversité génétique en forêt;
+- b.[^50] les mesures d’encouragement de la diversité des espèces et de la diversité génétique en forêt;
 - c. la connexion des espaces forestiers;
 - d. le maintien des modes traditionnels de gestion forestière;
-- e.[^48] …
+- e.[^51] …
 
-<sup>2</sup> …[^49]
+<sup>2</sup> …[^52]
 
 <sup>3</sup> Le montant des aides financières dépend de l’importance des mesures pour la diversité biologique et de l’efficacité des mesures.
 
-###### Art. 38a[^50] Gestion des forêts
+###### Art. 38a[^53] Gestion des forêts
 
 <sup>1</sup>
 
-La Confédération alloue des aides financières pour des mesures qui améliorent la rentabilité de la gestion des forêts selon les principes du développement durable, notamment pour:[^51]
+La Confédération alloue des aides financières pour des mesures qui améliorent la rentabilité de la gestion des forêts selon les principes du développement durable, notamment pour:[^54]
 
 - a. les bases de planification concernant plusieurs entreprises;
 - b. les mesures d’amélioration des conditions de gestion des exploitations forestières;
 - c. les mesures temporaires de publicité et de promotion des ventes prises en commun par l’économie forestière et l’industrie du bois en cas de surproduction exceptionnelle;
 - d. l’entreposage de bois en cas de surproduction exceptionnelle;
-- e.[^52] l’encouragement de la formation des ouvriers forestiers et la formation pratique des spécialistes forestiers des hautes écoles;
-- f.[^53] les mesures qui aident la forêt à remplir ses fonctions même dans un contexte de changements climatiques, notamment pour les soins aux jeunes peuplements et la production de plants et de semences d’essences forestières;
-- g.[^54] l’adaptation ou la remise en état d’équipements de desserte pour autant qu’ils soient indispensables à la gestion de la forêt dans le cadre de concepts généraux, qu’ils respectent la forêt en tant que milieu naturel et que tout suréquipement en matière de desserte soit évité.
+- e.[^55] l’encouragement de la formation des ouvriers forestiers et la formation pratique des spécialistes forestiers des hautes écoles;
+- f.[^56] les mesures qui aident la forêt à remplir ses fonctions même dans un contexte de changements climatiques, notamment pour les soins aux jeunes peuplements et la production de plants et de semences d’essences forestières;
+- g.[^57] l’adaptation ou la remise en état d’équipements de desserte pour autant qu’ils soient indispensables à la gestion de la forêt dans le cadre de concepts généraux, qu’ils respectent la forêt en tant que milieu naturel et que tout suréquipement en matière de desserte soit évité.
 
 <sup>2</sup>
 
 Les aides financières sont allouées:
 
-- a.[^55] pour les mesures visées à l’al. 1, let. a, b et d à g: sous la forme de contributions globales sur la base de conventions-programmes conclues avec les cantons;
+- a.[^58] pour les mesures visées à l’al. 1, let. a, b et d à g: sous la forme de contributions globales sur la base de conventions-programmes conclues avec les cantons;
 - b. pour les mesures visées à l’al.1, let. c: par décision de l’office.
 
 <sup>3</sup> Le montant des aides financières dépend de l’efficacité des mesures.
 
 ###### Art. 39 Formation professionnelle
 
-<sup>1</sup> La Confédération encourage la formation du personnel forestier en allouant des contributions en vertu des art. 52 à 59 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^56].[^57]
+<sup>1</sup> La Confédération encourage la formation du personnel forestier en allouant des contributions en vertu des art. 52 à 59 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^59].[^60]
 
-<sup>2</sup> En dérogation à l’al. 1, elle alloue des aides financières jusqu’à concurrence de 50 % des autres dépenses spécifiques de la formation, notamment des fonds affectés à la formation pratique du personnel forestier sur le terrain et à l’élaboration du matériel pédagogique destiné au personnel forestier.[^58]
+<sup>2</sup> En dérogation à l’al. 1, elle alloue des aides financières jusqu’à concurrence de 50 % des autres dépenses spécifiques de la formation, notamment des fonds affectés à la formation pratique du personnel forestier sur le terrain et à l’élaboration du matériel pédagogique destiné au personnel forestier.[^61]
 
-<sup>3</sup> …[^59]
+<sup>3</sup> …[^62]
 
 ###### Art. 40 Crédits d’investissement
 
@@ -470,7 +482,7 @@ Les aides financières sont allouées:
 La Confédération peut consentir des prêts remboursables, sans intérêt ou à intérêt réduit:
 
 - a. pour des crédits de construction;
-- b.[^60] pour le financement du solde des frais occasionnés par exécution de mesures subventionnables en vertu des art. 36, 37 et 38*a*, al. 1, let. b;
+- b.[^63] pour le financement du solde des frais occasionnés par exécution de mesures subventionnables en vertu des art. 36, 37 et 38*a*, al. 1, let. b;
 - c. pour l’acquisition de véhicules, de machines et d’outillage forestiers ainsi que pour la construction d’installations destinées à l’exploitation forestière.
 
 <sup>2</sup> Les prêts sont de durée limitée.
@@ -479,19 +491,21 @@ La Confédération peut consentir des prêts remboursables, sans intérêt ou à
 
 <sup>4</sup> Les sommes provenant de remboursements seront affectées à de nouveaux investissements.
 
-###### Art. 41[^61] Mise à disposition des subventions
+###### Art. 41[^64] Mise à disposition des subventions
 
-<sup>1</sup> L’Assemblée fédérale vote tous les quatre ans, par voie d’arrêté fédéral simple, un crédit d’engagement[^62] pour l’octroi des subventions et des prêts.
+<sup>1</sup> L’Assemblée fédérale vote tous les quatre ans, par voie d’arrêté fédéral simple, un crédit d’engagement[^65] pour l’octroi des subventions et des prêts.
 
 <sup>2</sup> Si les subventions relèvent de l’aide en cas d’événements naturels exceptionnels, la durée de validité est calculée à partir du moment où les mesures correspondantes sont prises.
 
-## Section 3[^63] Autres mesures
+## Section 3[^66] Autres mesures
 
 ###### Art. 41a
 
 <sup>1</sup> Le Conseil fédéral peut édicter des prescriptions sur la désignation facultative indiquant l’origine des produits sylvicoles et des produits sylvicoles transformés, pour en promouvoir la qualité et l’écoulement.
 
-<sup>2</sup> La procédure d’enregistrement et la protection des appellations sont régies par la loi du 29 avril 1998 sur l’agriculture[^64].
+<sup>2</sup> L’enregistrement, la protection des appellations, les procédures et les voies de droit sont régies par la loi du 29 avril 1998 sur l’agriculture[^67].[^68]
+
+<sup>3</sup> Le Conseil fédéral peut déléguer le contrôle à des tiers.[^69]
 
 # Chapitre 6 Dispositions pénales
 
@@ -505,7 +519,7 @@ La personne qui intentionnellement:
 - b. obtient, pour lui-même ou pour un tiers, une prestation à laquelle il n’a pas droit en fournissant des indications fausses ou incomplètes ou de toute autre manière;
 - c. omet ou empêche l’exécution d’un reboisement prescrit,
 
-est punie d’une peine privative de liberté d'un an au plus ou d’une peine pécuniaire.[^65]
+est punie d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.[^70]
 
 <sup>2</sup> Si le délinquant agit par négligence, il est passible d’une amende de 40 000 francs au plus.
 
@@ -521,10 +535,10 @@ La personne qui intentionnellement et sans autorisation:
 - d. circule en forêt ou sur des routes forestières avec des véhicules à moteur;
 - e. abat des arbres en forêt;
 - f. entrave l’établissement des faits ou contrevient à l’obligation d’informer en donnant des indications fausses ou incomplètes, ou refuse de donner des renseignements;
-- g. ne respecte pas, à l’intérieur ou à l’extérieur de la forêt, les prescriptions sur les mesures de prévention et de réparation des dégâts aux forêts ainsi que les mesures contre les maladies et les parasites, qui peuvent constituer une menace pour les forêts; l’art. 233 du code pénal suisse[^66] est réservé;
-- h. ne respecte pas les prescriptions sur la provenance, l’utilisation, le commerce et la sauvegarde des plants et semences d’essences forestières. Lorsqu’une telle infraction constitue en même temps une infraction à la législation douanière, elle sera poursuivie et jugée conformément à la loi fédérale du 1<sup>er</sup> octobre 1925 sur les douanes[^67]
+- g. ne respecte pas, à l’intérieur ou à l’extérieur de la forêt, les prescriptions sur les mesures de prévention et de réparation des dégâts aux forêts ainsi que les mesures contre les maladies et les parasites, qui peuvent constituer une menace pour les forêts; l’art. 233 du code pénal suisse[^71] est réservé;
+- h. ne respecte pas les prescriptions sur la provenance, l’utilisation, le commerce et la sauvegarde des plants et semences d’essences forestières. Lorsqu’une telle infraction constitue en même temps une infraction à la législation douanière, elle sera poursuivie et jugée conformément à la loi fédérale du 1<sup>er</sup> octobre 1925 sur les douanes[^72]
 
-est passible d’une amende de 20 000 francs au plus.[^68]
+est passible d’une amende de 20 000 francs au plus.[^73]
 
 <sup>2</sup> La tentative et la complicité sont punissables.
 
@@ -534,7 +548,7 @@ est passible d’une amende de 20 000 francs au plus.[^68]
 
 ###### Art. 44 Contraventions et délits commis par des entreprises commerciales
 
-Si une contravention ou un délit est commis dans le cadre de la gestion d’une personne morale, d’une société de personnes, d’une entreprise individuelle ou dans le cadre de la gestion d’une collectivité ou d’un établissement de droit public, les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^69] sont applicables.
+Si une contravention ou un délit est commis dans le cadre de la gestion d’une personne morale, d’une société de personnes, d’une entreprise individuelle ou dans le cadre de la gestion d’une collectivité ou d’un établissement de droit public, les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^74] sont applicables.
 
 ###### Art. 45 Poursuite pénale
 
@@ -546,41 +560,41 @@ La poursuite pénale est du ressort des cantons.
 
 ###### Art. 46 Voies de recours
 
-<sup>1</sup> La procédure de recours est régie par les dispositions générales de la procédure fédérale.[^70]
+<sup>1</sup> La procédure de recours est régie par les dispositions générales de la procédure fédérale.[^75]
 
-<sup>1bis</sup> et <sup>1ter</sup> …[^71]
+<sup>1bis</sup> et <sup>1ter</sup> …[^76]
 
-<sup>2</sup> L’office[^72] a qualité pour exercer les recours prévus par le droit fédéral ou par le droit cantonal pour contester les décisions prises par des autorités cantonales en ce qui concerne l’application de la présente loi et de ses dispositions d’exécution.
+<sup>2</sup> L’office[^77] a qualité pour exercer les recours prévus par le droit fédéral ou par le droit cantonal pour contester les décisions prises par des autorités cantonales en ce qui concerne l’application de la présente loi et de ses dispositions d’exécution.
 
-<sup>3</sup> Le droit de recours des cantons, des communes et des associations pour la protection de la nature et du paysage est régi par les art. 12 à 12*g* de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^73].[^74] Il porte aussi sur les décisions prises en vertu des art. 5, 7, 8, 10, 12 et 13 de la présente loi.
+<sup>3</sup> Le droit de recours des cantons, des communes et des associations pour la protection de la nature et du paysage est régi par les art. 12 à 12*g* de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^78].[^79] Il porte aussi sur les décisions prises en vertu des art. 5, 7, 8, 10, 12 et 13 de la présente loi.
 
-<sup>4</sup> Le Conseil fédéral peut prévoir une procédure d’opposition aux décisions de première instance dans ses dispositions d'exécution.[^75]
+<sup>4</sup> Le Conseil fédéral peut prévoir une procédure d’opposition aux décisions de première instance dans ses dispositions d’exécution.[^80]
 
 ###### Art. 47 Validité des autorisations et autres décisions
 
-Les autorisations délivrées et les autres décisions prises sur la base de la présente loi ne prennent effet que lorsqu’elles sont entrées en force. L’art. 12*e* de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^76] est réservé.[^77]
+Les autorisations délivrées et les autres décisions prises sur la base de la présente loi ne prennent effet que lorsqu’elles sont entrées en force. L’art. 12*e* de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^81] est réservé.[^82]
 
 ###### Art. 48 Expropriation
 
 <sup>1</sup> Lorsque les cantons ont besoin d’un bien-fonds pour assurer la conservation de forêts ou pour construire des ouvrages ou installations de protection contre les catastrophes naturelles, ils peuvent obtenir ce bien-fonds et, le cas échéant, les servitudes nécessaires par voie d’expropriation.
 
-<sup>2</sup> Dans leurs dispositions d’exécution, les cantons peuvent déclarer applicable la loi fédérale du 20 juin 1930 sur l’expropriation[^78]; les recours en suspens restent cependant du ressort du gouvernement cantonal. La loi fédérale sur l’expropriation est applicable dans tous les cas où l’objet de l’expropriation s’étend sur le territoire de plusieurs cantons.
+<sup>2</sup> Dans leurs dispositions d’exécution, les cantons peuvent déclarer applicable la loi fédérale du 20 juin 1930 sur l’expropriation[^83]; les recours en suspens restent cependant du ressort du gouvernement cantonal. La loi fédérale sur l’expropriation est applicable dans tous les cas où l’objet de l’expropriation s’étend sur le territoire de plusieurs cantons.
 
-###### Art. 48a[^79] Prise en charge des frais par le responsable
+###### Art. 48a[^84] Prise en charge des frais par le responsable
 
 Les frais des mesures prises ou ordonnées par les autorités pour défendre la forêt contre une atteinte ou un danger imminents, et pour en faire le constat et procéder aux réparations, sont à la charge de celui qui en est la cause par son comportement fautif.
 
 ## Section 2 Exécution
 
-###### Art. 49[^80] Confédération
+###### Art. 49[^85] Confédération
 
 <sup>1</sup> La Confédération veille à l’exécution de la présente loi et accomplit les tâches qui lui sont directement attribuées par celle-ci.
 
-<sup>1bis</sup> Elle coordonne ses mesures d’exécution avec celles des cantons.[^81]
+<sup>1bis</sup> Elle coordonne ses mesures d’exécution avec celles des cantons.[^86]
 
-<sup>2</sup> Avant de rendre une décision en application de la présente loi, sur la base d’une autre loi fédérale ou d’un traité international, l’autorité fédérale consulte les cantons concernés. L’office et les autres services fédéraux concernés collaborent à l’exécution conformément aux art. 62*a* et 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^82].
+<sup>2</sup> Avant de rendre une décision en application de la présente loi, sur la base d’une autre loi fédérale ou d’un traité international, l’autorité fédérale consulte les cantons concernés. L’office et les autres services fédéraux concernés collaborent à l’exécution conformément aux art. 62*a* et 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^87].
 
-<sup>3</sup> Le Conseil fédéral édicte les dispositions d’exécution. Il peut déléguer l’édiction de prescriptions de nature principalement technique ou administrative au DETEC ou à ses services ainsi qu’aux offices fédéraux subordonnés.[^83]
+<sup>3</sup> Le Conseil fédéral édicte les dispositions d’exécution. Il peut déléguer l’édiction de prescriptions de nature principalement technique ou administrative au DETEC ou à ses services ainsi qu’aux offices fédéraux subordonnés.[^88]
 
 ###### Art. 50 Cantons
 
@@ -588,7 +602,7 @@ Les frais des mesures prises ou ordonnées par les autorités pour défendre la 
 
 <sup>2</sup> En présence d’une situation contraire au droit, les autorités cantonales compétentes prennent immédiatement les mesures nécessaires à la restauration de l’état légal. Elles sont habilitées à percevoir des cautions et à ordonner l’exécution d’office.
 
-###### Art. 50a[^84] Externalisation de tâches d’exécution
+###### Art. 50a[^89] Externalisation de tâches d’exécution
 
 Les autorités d’exécution peuvent charger des collectivités de droit public ou des particuliers de procéder contre rémunération à des contrôles ou à d’autres mesures d’exécution.
 
@@ -596,7 +610,7 @@ Les autorités d’exécution peuvent charger des collectivités de droit public
 
 <sup>1</sup> Les cantons veillent à ce que le service forestier soit organisé de façon judicieuse.
 
-<sup>2</sup> Ils divisent leur territoire en arrondissements forestiers et en triages forestiers. Les arrondissements forestiers et les triages forestiers sont dirigés par des spécialistes forestiers au bénéfice d’une formation supérieure et d’une expérience pratique.[^85]
+<sup>2</sup> Ils divisent leur territoire en arrondissements forestiers et en triages forestiers. Les arrondissements forestiers et les triages forestiers sont dirigés par des spécialistes forestiers au bénéfice d’une formation supérieure et d’une expérience pratique.[^90]
 
 ###### Art. 52 Approbation des dispositions d’exécution cantonales
 
@@ -614,14 +628,14 @@ Pour être valables, les dispositions d’exécution cantonales relatives aux ar
 
 Sont abrogés:
 
-- a. la loi fédérale du 11 octobre 1902 concernant la haute surveillance de la Confédération sur la police des forêts[^86];
-- b. la loi fédérale du 21 mars 1969 concernant des crédits d’investissement pour l’économie forestière en montagne[^87];
-- c. l’arrêté fédéral du 21 décembre 1956 concernant la participation de la Confédération à la reconstitution des forêts atteintes par le chancre de l’écorce du châtaignier[^88];
-- d. l’arrêté fédéral du 23 juin 1988 sur des mesures extraordinaires pour la conservation de la forêt[^89].
+- a. la loi fédérale du 11 octobre 1902 concernant la haute surveillance de la Confédération sur la police des forêts[^91];
+- b. la loi fédérale du 21 mars 1969 concernant des crédits d’investissement pour l’économie forestière en montagne[^92];
+- c. l’arrêté fédéral du 21 décembre 1956 concernant la participation de la Confédération à la reconstitution des forêts atteintes par le chancre de l’écorce du châtaignier[^93];
+- d. l’arrêté fédéral du 23 juin 1988 sur des mesures extraordinaires pour la conservation de la forêt[^94].
 
 ###### Art. 55 Modification du droit en vigueur
 
-…[^90]
+…[^95]
 
 ###### Art. 56 Dispositions transitoires
 
@@ -629,7 +643,7 @@ Sont abrogés:
 
 <sup>2</sup> Les autorisations de défrichement de durée indéterminée sont frappées de péremption deux ans après l’entrée en vigueur de la présente loi. Le cas échéant, un délai supplémentaire peut être fixé par les autorités compétentes en matière d’autorisation, pour autant que les conditions préalables à un défrichement soient remplies. La demande doit être présentée avant l’échéance du délai de péremption. L’adaptation des décisions au nouveau droit est réservée.
 
-<sup>3</sup> Les mandataires qui exécutent des travaux de récolte de bois en forêt sont exemptés pendant 5 ans à compter de l’entrée en vigueur de la présente loi de l’obligation de justifier que les personnes engagées ont suivi un cours de sensibilisation aux dangers des travaux forestiers reconnu par la Confédération, selon l’article 21*a*.[^91]
+<sup>3</sup> Les mandataires qui exécutent des travaux de récolte de bois en forêt sont exemptés pendant 5 ans à compter de l’entrée en vigueur de la présente loi de l’obligation de justifier que les personnes engagées ont suivi un cours de sensibilisation aux dangers des travaux forestiers reconnu par la Confédération, selon l’article 21*a*.[^96]
 
 ###### Art. 57 Référendum et entrée en vigueur
 
@@ -637,97 +651,102 @@ Sont abrogés:
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur[^92]: 1<sup>er</sup> janvier 1993<br>Art. 40 let. b: 1<sup>e</sup><sup>r</sup> janvier 1994
+Date de l’entrée en vigueur[^97]: 1<sup>er</sup> janvier 1993<br>Art. 40 let. b: 1<sup>er</sup> janvier 1994
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
 [^4]: FF 1988 III 157
 [^5]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^6]: Nouvelle teneur selon le ch. I 17 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^7]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^8]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er juil. 2013 (RO 2013 1981; FF 2011 4085 4115).
-[^9]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^10]: RS 451
-[^11]: Abrogé par le ch. I de la LF du 16 mars 2012, avec effet au 1er juil. 2013 (RO 2013 1981; FF 2011 4085 4115).
-[^12]: RS 700
-[^13]: RS 700
-[^14]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er juil. 2013 (RO 2013 1981; FF 2011 4085 4115).
-[^15]: Phrase introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^6]: Introduit par le ch. IV de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^7]: RS 451
+[^8]: RS 922.0
+[^9]: Nouvelle teneur selon le ch. I 17 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^10]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^11]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er juil. 2013 (RO 2013 1981; FF 2011 4085 4115).
+[^12]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^13]: RS 451
+[^14]: Abrogé par le ch. I de la LF du 16 mars 2012, avec effet au 1er juil. 2013 (RO 2013 1981; FF 2011 4085 4115).
+[^15]: RS 700
 [^16]: RS 700
 [^17]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er juil. 2013 (RO 2013 1981; FF 2011 4085 4115).
-[^18]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er juil. 2013 (RO 2013 1981; FF 2011 4085 4115).
-[^19]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er juil. 2013 (RO 2013 1981; FF 2011 4085 4115).
-[^20]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^21]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^22]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^23]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^24]: RS 211.412.11
+[^18]: Phrase introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^19]: RS 700
+[^20]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er juil. 2013 (RO 2013 1981; FF 2011 4085 4115).
+[^21]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er juil. 2013 (RO 2013 1981; FF 2011 4085 4115).
+[^22]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er juil. 2013 (RO 2013 1981; FF 2011 4085 4115).
+[^23]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^24]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
 [^25]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^26]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^27]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^28]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^26]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^27]: RS 211.412.11
+[^28]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
 [^29]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^30]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^31]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^32]: Nouvelle teneur selon le ch. III de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^33]: Abrogé par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^34]: Nouvelle teneur selon l’annexe ch. II 6 de la LF du 13 déc. 2002 sur la formation professionnelle, en vigueur depuis le 1er janv. 2004 (RO 2003 4557).
-[^35]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^36]: Nouvelle teneur selon le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^37]: Nouvelle teneur selon le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^38]: Nouvelle teneur selon le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^39]: Introduit par le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^40]: Introduit par le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^30]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^31]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^32]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^33]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^34]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^35]: Nouvelle teneur selon le ch. III de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^36]: Abrogé par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^37]: Nouvelle teneur selon l’annexe ch. II 6 de la LF du 13 déc. 2002 sur la formation professionnelle, en vigueur depuis le 1er janv. 2004 (RO 2003 4557).
+[^38]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^39]: Nouvelle teneur selon le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^40]: Nouvelle teneur selon le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 [^41]: Nouvelle teneur selon le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^42]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^43]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^44]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^45]: Nouvelle teneur selon le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^46]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^47]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^48]: Abrogée par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^49]: Abrogé par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^50]: Introduit par le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^51]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^52]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^53]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^54]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^55]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^56]: RS 412.10
-[^57]: Nouvelle teneur selon l’annexe ch. II 6 de la LF du 13 déc. 2002 sur la formation professionnelle, en vigueur depuis le 1er janv. 2004 (RO 2003 4557).
-[^58]: Nouvelle teneur selon l’annexe ch. II 6 de la LF du 13 déc. 2002 sur la formation professionnelle, en vigueur depuis le 1er janv. 2004 (RO 2003 4557).
-[^59]: Abrogé par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^60]: Nouvelle teneur selon le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^61]: Nouvelle teneur selon le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^62]: Nouvelle expression selon l’annexe ch. 9 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
-[^63]: Introduite par l’annexe ch. 8 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^64]: RS 910.1
-[^65]: Nouvelle teneur du par. selon l’art. 333 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-[^66]: RS 311.0
-[^67]: [RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7, 1980 1793 ch. I 1, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2 ch. 2, 1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1 art. 41, 2004 4763 annexe ch. II 1, 2006 2197 annexe ch. 50. RO 2007 1411 art. 131 al. 1]. Voir actuellement la LF du 18 mars 2005 sur les douanes (RS 631.0).
-[^68]: Nouvelle teneur du par. selon l’art. 333 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-[^69]: RS 313.0
-[^70]: Nouvelle teneur selon l’annexe ch. 127 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^71]: Introduits par l’annexe ch. 9 de la LF du 21 mars 2003 sur le génie génétique (RO 2003 4803; FF 2000 2283). Abrogés par l’annexe ch. 127 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^72]: Nouvelle expression selon le ch. I 17 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^73]: RS 451
-[^74]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^75]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^76]: RS 451
-[^77]: Phrase introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^78]: RS 711
-[^79]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^80]: Nouvelle teneur selon le ch. I 17 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^81]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^82]: RS 172.010
-[^83]: Phrase introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^42]: Introduit par le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^43]: Introduit par le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^44]: Nouvelle teneur selon le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^45]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^46]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^47]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^48]: Nouvelle teneur selon le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^49]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^50]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^51]: Abrogée par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^52]: Abrogé par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^53]: Introduit par le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^54]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^55]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^56]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^57]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^58]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^59]: RS 412.10
+[^60]: Nouvelle teneur selon l’annexe ch. II 6 de la LF du 13 déc. 2002 sur la formation professionnelle, en vigueur depuis le 1er janv. 2004 (RO 2003 4557).
+[^61]: Nouvelle teneur selon l’annexe ch. II 6 de la LF du 13 déc. 2002 sur la formation professionnelle, en vigueur depuis le 1er janv. 2004 (RO 2003 4557).
+[^62]: Abrogé par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^63]: Nouvelle teneur selon le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^64]: Nouvelle teneur selon le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^65]: Nouvelle expression selon l’annexe ch. 9 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^66]: Introduite par l’annexe ch. 8 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^67]: RS 910.1
+[^68]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 juin 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 623; FF 2020 3851).
+[^69]: Introduit par l’annexe ch. 2 de la LF du 16 juin 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 623; FF 2020 3851).
+[^70]: Nouvelle teneur du par. selon l’art. 333 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+[^71]: RS 311.0
+[^72]: [RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7, 1980 1793 ch. I 1, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2 ch. 2, 1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1 art. 41, 2004 4763 annexe ch. II 1, 2006 2197 annexe ch. 50. RO 2007 1411 art. 131 al. 1]. Voir actuellement la LF du 18 mars 2005 sur les douanes (RS 631.0).
+[^73]: Nouvelle teneur du par. selon l’art. 333 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+[^74]: RS 313.0
+[^75]: Nouvelle teneur selon l’annexe ch. 127 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^76]: Introduits par l’annexe ch. 9 de la LF du 21 mars 2003 sur le génie génétique (RO 2003 4803; FF 2000 2283). Abrogés par l’annexe ch. 127 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^77]: Nouvelle expression selon le ch. I 17 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^78]: RS 451
+[^79]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^80]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^81]: RS 451
+[^82]: Phrase introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^83]: RS 711
 [^84]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^85]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^86]: [RS 9 511; RO 1954 573 ch. I 5, 1956 1297, 1965 321 art. 60, 1969 509, 1971 1191, 1977 2249 ch. I 11.11, 1985 660 ch. I 23, 1988 1696 art. 7]
-[^87]: [RO 1970 760]
-[^88]: [RO 1957 317, 1977 2249 ch. I 11.12]
-[^89]: [RO 1988 1696]
-[^90]: Les mod. peuvent être consultées au RO 1992 2521.
-[^91]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^92]: ACF du 30 nov. 1992
+[^85]: Nouvelle teneur selon le ch. I 17 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^86]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^87]: RS 172.010
+[^88]: Phrase introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^89]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^90]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^91]: [RS 9 511; RO 1954 573 ch. I 5; 1956 1297; 1965 321 art. 60; 1969 509; 1971 1191; 1977 2249 ch. I 11.11; 1985 660 ch. I 23; 1988 1696 art. 7]
+[^92]: [RO 1970 760]
+[^93]: [RO 1957 317; 1977 2249 ch. I 11.12]
+[^94]: [RO 1988 1696]
+[^95]: Les mod. peuvent être consultées au RO 1992 2521.
+[^96]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
+[^97]: ACF du 30 nov. 1992
