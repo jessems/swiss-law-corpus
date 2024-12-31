@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.3"
 title: "Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken"
 lang: "fr"
-version: "2022-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/935.3/versions/3030/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.3/versions/3439/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19184"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'hébergement, la restauration et le commerce de détail de boissons
 
 (LHR)
 
-du 08.04.2004 (état 01.09.2022)
+du 08.04.2004 (état 01.01.2025)
 
 Le Grand Conseil du canton du Valais
 
@@ -218,7 +218,7 @@ ordonne:
 
 ###### Art. 23 Fonds cantonal pour la formation et la formation continue
 
-<sup>1</sup> Le fonds cantonal pour la formation et la formation continue est un fonds spécial de financement au sens de la loi sur la gestion et le contrôle administratifs et financiers du canton. Il est alimenté selon l'article 22 alinéa 1 de la présente loi, rapporte des intérêts et assume également les frais engendrés par sa gestion. \*
+<sup>1</sup> Le fonds cantonal pour la formation et la formation continue est un fonds spécial de financement au sens de la loi sur la gestion et le contrôle administratifs et financiers du canton. Il est alimenté selon l'article 22 alinéa 1 de la présente loi et assume également les frais engendrés par sa gestion. \*
 
 <sup>2</sup> Les moyens du fonds cantonal sont utilisés, et ceci en respectant la politique cantonale du tourisme, en principe pour le financement des cours de formation et de formation continue effectivement dispensés et pour la valorisation des professions de l'hébergement et de la restauration.
 
@@ -393,6 +393,7 @@ RCV BO/Abl. 19/2004
 | 11.11.2016 | 01.09.2022 | Titre 7 | introduit | RO/AGS 2022-032, 2022-033 |
 | 11.11.2016 | 01.09.2022 | Titre T2 | introduit | RO/AGS 2022-032, 2022-033 |
 | 11.11.2016 | 01.09.2022 | Art. T2-1 | introduit | RO/AGS 2022-032, 2022-033 |
+| 14.11.2024 | 01.01.2025 | Art. 23 al. 1 | modifié | RO/AGS 2024-147 |
 
 # Tableau des modifications par disposition
 
@@ -423,6 +424,7 @@ RCV BO/Abl. 19/2004
 | Art. 17 | 11.11.2016 | 01.09.2022 | abrogé | RO/AGS 2022-032, 2022-033 |
 | Art. 23 al. 1 | 12.03.2014 | 01.01.2015 | modifié | BO/Abl. 15/2014 |
 | Art. 23 al. 1 | 10.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 34/2017 |
+| Art. 23 al. 1 | 14.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-147 |
 | Art. 30 al. 2, b) | 11.11.2016 | 01.09.2022 | modifié | RO/AGS 2022-032, 2022-033 |
 | Art. 30 al. 2, c) | 11.11.2016 | 01.09.2022 | introduit | RO/AGS 2022-032, 2022-033 |
 | Art. 30 al. 2, d) | 11.11.2016 | 01.09.2022 | introduit | RO/AGS 2022-032, 2022-033 |
