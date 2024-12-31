@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "916.4"
 title: "Ausführungsgesetz zum eidgenössischen Tierseuchengesetz"
 lang: "fr"
-version: "2009-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/916.4/versions/2204/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/916.4/versions/3437/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19400"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi<br>d'application de la loi fédérale sur les épizooties
 
-du 13.11.2008 (état 01.01.2009)
+du 13.11.2008 (état 01.01.2025)
 
 Le Grand Conseil du canton du Valais
 
@@ -216,7 +216,7 @@ ordonne:
 - a) les subventions budgétaires de l'Etat;
 - b) les contributions éventuelles des propriétaires d'animaux;
 - c) les revenus des patentes de marchands de bétail;
-- d) les intérêts des capitaux;
+- d) \* …
 - e) les amendes de police des épizooties et de commerce du bétail;
 - f) les dons éventuels.
 
@@ -271,9 +271,11 @@ RCV RO/AGS 2008 f 115, 483 | d 123, 505
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 13.11.2008 | 01.01.2009 | Acte législatif | première version | RO/AGS 2008 f 115, 483 \| d 123, 505 |
+| 14.11.2024 | 01.01.2025 | Art. 27 al. 2, d) | abrogé | RO/AGS 2024-147 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 13.11.2008 | 01.01.2009 | première version | RO/AGS 2008 f 115, 483 \| d 123, 505 |
+| Art. 27 al. 2, d) | 14.11.2024 | 01.01.2025 | abrogé | RO/AGS 2024-147 |
