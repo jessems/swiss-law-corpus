@@ -1,119 +1,71 @@
 ---
 jurisdiction: "GR"
 number: "370.110"
-title: "Verordnung über die Gebühren und Barauslagen des Verwaltungsgerichtes"
+title: "Verordnung über die Gebühren und Barauslagen in öffentlich-rechtlichen Verfahren vor dem Obergericht"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/242163/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263089/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9591"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-370.110
+Ordinaziun davart las taxas e las expensas en daners contants en proceduras da dretg public davant la Dretgira superiura (OTDPS)
 
-Ordinaziun davart las taxas e las expensas en daner blut da
-la dretgira administrativa
-dals 02-11-2006 (versiun dals 01-01-2007)
+dals 02-01-2025 (versiun dals 01-01-2025)
 
-sa basond sin l'art. 75 al. 4 da la lescha davart la giurisdicziun administrativa
-(LGA)1)
-relaschada da la dretgira administrativa dal chantun Grischun ils 2 da november
-2006
-Art. 1
-Champ d'applicaziun
-1
-Questa ordinaziun regla las taxas e las expensas en daner blut en proceduras davant
-la dretgira administrativa.
-Art. 2
-Taxas
-1
-Las taxas per emetter ils exemplars cun las sentenzias importan:
-a)
-16 francs per mintga pagina originala d'in exemplar cun la sentenzia;
-b)
-1 franc per pagina, sch'i vegnan consegnads ulteriurs exemplars necessaris;
-per mintga retschavidra u retschavider vegn dentant quintà mo in exemplar.
-2
-La taxa d'emissiun vegn incassada per mintga pagina A4 cumenzada.
-3
-Las taxas per communicaziuns importan:
-a)
-16 francs tar ina consegna per posta;
-b)
-6 francs tar ina consegna electronica.
-Art. 3
-Expensas en daner blut
-1
-Expensas en daner blut vegnan messas a quint tenor ils custs effectivs.
-2
-Per fixar ils onuraris d'expertas e d'experts sco er ils onuraris per translaziuns ston
-vegnir resguardadas la dimensiun e la difficultad da la lavur.
+Sa basond sin l'art. 51a al. 3 da la Constituziun chantunala[^1] e sin l'art. 75 al. 4 da la Lescha davart la giurisdicziun administrativa[^2]
 
-1)
+relaschada da la Dretgira superiura ils 2 da schaner 2025
 
-DG 370.100
+###### Art. 1 Champ da validitad
 
-* tabellas da las modificaziuns a la fin dal relasch
+<sup>1</sup> Questa ordinaziun regla las taxas per l'emissiun e per la communicaziun da decisiuns sco er l'indemnisaziun da las expensas en daners contants en proceduras da dretg public davant la Dretgira superiura.
 
-1
+<sup>2</sup> Per custs che resultan suenter la terminaziun da la procedura vala l'artitgel 12 da l'Ordinaziun davart ils custs en proceduras administrativas[^3].
 
-370.110
-Art. 4
-Adattaziun dals custs
-1
-Sche las emissiuns respectivamain las communicaziuns èn extraordinariamain
-voluminusas, sche las expensas en daner blut èn ordvart grondas u sch'igl èn avant
-maun autras circumstanzas spezialas, pon ils custs vegnir augmentads u reducids
-adequatamain.
-Art. 5
-Entrada en vigur
-1
-Questa ordinaziun entra en vigur il 1. da schaner 2007 e remplazza l'ordinaziun
-davart las taxas per la dretgira administrativa ch'era vegnida relaschada da la regenza
-ils 25 d'avust 19802).
+###### Art. 2 Taxas
 
-2)
+<sup>1</sup> Las taxas per emetter decisiuns a las persunas ch'èn participadas a las proceduras importan:
 
-2
+- a) 18 francs per pagina originala per emissiuns;
+- b) 1 franc per pagina per la consegna d'ulteriurs exemplars necessaris; per retschavidra u retschavider vegnan dentant emess maximalmain dus exemplars.
 
-CUL 1980, 693 e CUL 1997, 4023
+<sup>2</sup> La taxa d'emissiun vegn incassada per mintga pagina A4 cumenzada.
 
-370.110
+<sup>3</sup> Las taxas per communicaziuns a las persunas ch'èn participadas a las proceduras importan 18 francs en cas d'ina consegna per posta.
+
+###### Art. 3 Expensas en daners contants
+
+<sup>1</sup> Las expensas en daners contants vegnan messas a quint tenor ils custs effectivs.
+
+<sup>2</sup> Per fixar ils onuraris d'expertas e d'experts sco er ils onuraris per translaziuns ston vegnir resguardadas la dimensiun e la difficultad da la lavur.
+
+###### Art. 4 Adattaziun dals custs
+
+<sup>1</sup> Sche las emissiuns u las communicaziuns èn extraordinariamain voluminusas, sche las expensas en daners contants èn ordvart grondas u sch'i èn avant maun autras circumstanzas spezialas, pon ils custs vegnir auzads u reducids adequatamain.
+
+###### Art. 5 Indemnisaziun per dar perditga e per infurmaziuns en scrit
+
+<sup>1</sup> Per lur interrogaziun, inclusiv lur custs per vegnir e per turnar, vegnan las perditgas indemnisadas cun 30 francs per ura.
+
+<sup>2</sup> Sch'ina perditga fa valair ina perdita da gudogn pli gronda, sto ella cumprovar quai. L'indemnisaziun importa maximalmain 500 francs per di.
+
+<sup>3</sup> Las medemas tariffas valan per infurmaziuns en scrit da persunas privatas.
+
+<sup>4</sup> Sin dumonda vegnan pajadas a las perditgas spesas tenor il dretg chantunal da persunal.
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-02-11-2006
 
-Entrada en vigur
-01-01-2007
-
-Element
-relasch
-
-Modificaziun
-emprima versiun
-
-Publicaziun en la CUL
--
-
-3
-
-370.110
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 02-01-2025 | 01-01-2025 | relasch | emprima versiun | 2025-003 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
 
-4
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 02-01-2025 | 01-01-2025 | emprima versiun | 2025-003 |
 
-Conclus
-02-11-2006
-
-Entrada en vigur
-01-01-2007
-
-Modificaziun
-emprima versiun
-
-Publicaziun en la CUL
--
+[^1]: DG 110.100
+[^2]: DG 370.100
+[^3]: DG 370.120
