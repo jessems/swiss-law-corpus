@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "832.115.1"
-title: "Arrêté concernant la réduction des primes dans l'assurance-maladie pour l'année 2024"
+title: "Arrêté concernant la réduction des primes dans l'assurance-maladie pour l'année 2025"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234656/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250048/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8647"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 832.115.1
 
 Arrêté
-concernant la réduction des primes dans l'assurancemaladie pour l'année 2024
-du 10 octobre 2023
+concernant la réduction des primes dans l'assurancemaladie pour l'année 2025
+du 8 octobre 2024
 
 Le Gouvernement de la République et Canton du Jura,
 vu les articles 7 à 9 de l'ordonnance du 25 octobre 2011 concernant la
@@ -21,11 +21,17 @@ réduction des primes dans l'assurance-maladie1),
 arrête :
 
 Article premier 1 Le revenu imposable taxé définitivement pour l'année
-fiscale 2022 sert de base de calcul.
-2 Par revenu imposable au sens du présent article, on entend le revenu
+fiscale 2023 sert de base de calcul.
+La fortune déterminante au sens de l’article 7a de l’ordonnance
+concernant la réduction des primes dans l’assurance-maladie1) correspond
+aux titres et autres placements de capitaux selon avis de taxation (chiffre
+740).
+2
+
+3 Par revenu imposable au sens du présent article, on entend le revenu
 
 déterminant pour le taux, soit le revenu suisse et étranger (revenu mondial).
-3
+4
 
 Le revenu imposable selon avis de taxation (chiffre 690) subit les
 corrections suivantes :
@@ -48,7 +54,10 @@ passifs (chiffres 300, 320 et 320c, moins chiffres 530, 535, 310, 330,
 1
 
 832.115.1
-4 Les déductions suivantes corrigent le revenu imposable :
+i) augmentation du rachat d’années d’assurances du 2e pilier (chiffres 515
+et 515c) ;
+j) augmentation des cotisations au 3e pilier (chiffres 520 et 520c).
+5 Les déductions suivantes corrigent le revenu imposable :
 
 a) par contribuable marié, veuf, divorcé ou séparé,
 sans enfant à charge
@@ -67,11 +76,11 @@ fr. 10 000.-
 
 fr. 4 000.fr. 6 000.-
 
-5
+6 Le revenu imposable est majoré de 5 % de la fortune imposable (chiffre
 
-Le revenu imposable est majoré de 5 % de la fortune imposable
-déterminante pour le taux (fortune mondiale) taxée définitivement.
-6 Le revenu imposable est majoré de la déduction fiscale pour couple marié
+890), cas échéant de la fortune déterminant le taux (chiffre 895, fortune
+mondiale) taxée définitivement.
+7 Le revenu imposable est majoré de la déduction fiscale pour couple marié
 
 (chiffre 680) lors d’une attribution conformément à l’article 22, alinéa 2, de
 l’ordonnance concernant la réduction des primes dans l’assurancemaladie1).
@@ -93,10 +102,10 @@ pour les enfants entre 16 et 18 ans révolus qui ne sont pas en
 formation
  pour les enfants de moins de 18 ans révolus
 
+40 %
 43 %
-44 %
 50 %
-38 %
+37 %
 80 %
 
 2 La réduction maximale s'élève mensuellement aux montants suivants :
@@ -108,7 +117,7 @@ d) pour les enfants entre 16 et 18 ans révolus qui ne sont pas
 en formation
 e) pour les enfants de moins de 18 ans révolus
 
-fr. 225.fr. 160.fr. 180.fr. 45.fr. 94.-
+fr. 225.fr. 160.fr. 185.fr. 45.fr. 97.-
 
 2
 
@@ -119,22 +128,22 @@ réductions de primes, ainsi que les réductions mensuelles et annuelles
 accordées en fonction des différents paliers du revenu déterminant, sont
 fixés dans le tableau joint en annexe2) au présent arrêté.
 Art. 4 1 Une réduction de prime supplémentaire est allouée mensuellement
-aux parents ayant un ou des enfants à charge en 2024 et une activité
+aux parents ayant un ou des enfants à charge en 2025 et une activité
 professionnelle principale (correspondant aux revenus figurant aux chiffres
 100, 100c, 140, 140c, 150, 150c, 160 et 160c de l'avis de taxation), dont le
-revenu déterminant est inférieur à 15 000 francs.
+revenu déterminant est inférieur à 18 000 francs.
 2 Les montants mensuels et annuels par adulte accordés en fonction des
 
 différents paliers du revenu déterminant sont fixés pour les familles
 monoparentales et biparentales conformément au tableau joint en annexe 2)
 au présent arrêté.
-Art. 5 Le présent arrêté entre en vigueur le 1er janvier 2024 et déploie ses
-effets jusqu'au 31 décembre 2024.
-Delémont, le 10 octobre 2023
+Art. 5 Le présent arrêté entre en vigueur le 1er janvier 2025 et déploie ses
+effets jusqu'au 31 décembre 2025.
+Delémont, le 8 octobre 2024
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le président : Jacques Gerber
+La présidente : Rosalie Beuret Siess
 Le chancelier : Jean-Baptiste Maître
 
 1)
@@ -142,7 +151,7 @@ Le chancelier : Jean-Baptiste Maître
 
 RSJU 832.115
 Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais
-elle se trouve dans le Journal officiel 2023, n° 38, p. 844-845.
+elle se trouve dans le Journal officiel 2024, n° 37, p. 806-807
 
 3
 
