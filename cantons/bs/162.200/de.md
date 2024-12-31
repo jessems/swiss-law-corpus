@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.200"
 title: "Verordnung zur Arbeitszeit der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/240272/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249083/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3323"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Arbeitszeitverordnung
 Verordnung zur Arbeitszeit der Mitarbeiterinnen und Mitarbeiter des
 Kantons Basel-Stadt *
 (Arbeitszeitverordnung, AZV)
-Vom 6. Juli 2004 (Stand 1. Januar 2023)
+Vom 6. Juli 2004 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Stadt
 beschliesst:
 
@@ -122,12 +122,11 @@ c)
 Arbeitsende: zwischen 16.00 und 20.00 Uhr
 1
 
-An Nachmittagen vor Feiertagen endet die Gleitzeit um 13.00 Uhr, sofern der Regierungsrat nichts
-anderes beschliesst.
-4
+…*
 Falls der Betrieb es zulässt, können mit Genehmigung des Departements bzw. des Betriebs oder der
 Direktion von der Organisationseinheit andere Blockzeiten eingeführt werden.
 3
+4
 
 § 9
 Der Gleitzeitsaldo kann sowohl in positiver wie auch in negativer Hinsicht achtzig Stunden betragen.
@@ -1005,6 +1004,16 @@ geändert
 
 KB 17.12.2022
 
+19.11.2024
+
+01.01.2025
+
+§ 8 Abs. 3
+
+aufgehoben
+
+KB 23.11.2024
+
 11
 
 162.200
@@ -1062,6 +1071,16 @@ eingefügt
 
 KB 14.01.2017
 
+§ 8 Abs. 3
+
+19.11.2024
+
+01.01.2025
+
+aufgehoben
+
+KB 23.11.2024
+
 § 10 Abs. 1
 
 20.12.2016
@@ -1082,9 +1101,7 @@ totalrevidiert
 
 -
 
-§ 14
-
-bis
+§ 14bis
 
 20.12.2016
 
@@ -1094,7 +1111,9 @@ eingefügt
 
 KB 14.01.2017
 
-§ 14ter
+§ 14
+
+ter
 
 20.12.2016
 
