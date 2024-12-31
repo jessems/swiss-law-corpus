@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/543"
 title: "Ordinanza del 5 luglio 2006 sugli emolumenti dell'Istituto federale di metrologia (Oem-METAS)"
 short: "Oem-METAS"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/543/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2006-543-20130101-it-xml-7.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/543/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2006-543-20250101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli emolumenti dell’Istituto federale di metrologia[^1]
 
 (Oem-METAS)
 
-del 5 luglio 2006 (Stato 1° gennaio 2013)
+del 5 luglio 2006 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -49,10 +49,10 @@ L’assoggettamento vale anche per:
 
 <sup>2</sup> La tariffa oraria è di:
 
-|  |  | franchi |
-|---|---|---|
-| a. per il personale del settore amministrativo | [tab]126.– |  |
-| b. per i collaboratori del settore metrologico | [tab]215.– . [^8] |  |
+|  | franchi |
+|---|---|
+| a. per il personale del settore amministrativo | 132.– |
+| b. per i collaboratori del settore metrologico | 225.– . [^8] |
 
 ###### Art. 4a[^9] Adeguamento al rincaro
 
@@ -93,13 +93,13 @@ L’ordinanza del 6 novembre 2002[^10] sugli emolumenti dell’Ufficio federale 
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
-[^1]: Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013 (RU 2012 7245).
+[^1]: Nuovo testo giusta la cifra I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013 (RU 2012 7245).
 [^2]: RS 941.20
-[^3]: Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013 (RU 2012 7245).
-[^4]: Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013 (RU 2012 7245).
+[^3]: Nuovo testo giusta la cifra I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013 (RU 2012 7245).
+[^4]: Nuovo testo giusta la cifra I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013 (RU 2012 7245).
 [^5]: RS 172.041.1
-[^6]: Nuova espressione giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013 (RU 2012 7245). Di detta modifica è stato tenuto conto in tutto il presente testo.
+[^6]: Nuova espr. giusta la cifra I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013 (RU 2012 7245). Di detta mod. è stato tenuto conto in tutto il presente testo.
 [^7]: RS 172.010.1
-[^8]: Nuovo testo giusta il n. I dell’O dell’11 set. 2009, in vigore dal 1° gen. 2011 (RU 2009 4803).
-[^9]: Introdotto dal n. I dell’O dell’11 set. 2009, in vigore dal 1° gen. 2011 (RU 2009 4803).
-[^10]: [RU 2002 4342; 2006 1089 n.III 5]
+[^8]: Nuovo testo giusta la cifra I dell’O del DFGP del 28 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 759).
+[^9]: Introdotto dalla cifra I dell’O dell’11 set. 2009, in vigore dal 1° gen. 2011 (RU 2009 4803).
+[^10]: [RU 2002 4342; 2006 1089 cifra III n. 5]

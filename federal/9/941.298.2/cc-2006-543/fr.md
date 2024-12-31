@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/543"
 title: "Ordonnance du 5 juillet 2006 sur les émoluments de l'Institut fédéral de métrologie (OEm-METAS)"
 short: "OEm-METAS"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/543/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-543-20130101-fr-xml-7.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/543/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-543-20250101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les émoluments de l’Institut fédéral de métrologie[^1]
 
 (OEm-METAS)
 
-du 5 juillet 2006 (État le 1<sup>er</sup> janvier 2013)
+du 5 juillet 2006 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -51,8 +51,8 @@ Sont également tenus d’acquitter un émolument:
 
 |  | Francs |
 |---|---|
-| a. pour le personnel du secteur administratif | [tab]126.– |
-| b. pour le personnel du secteur métrologie | [tab]215.– [^8] |
+| a. pour le personnel du secteur administratif | 132.– |
+| b. pour le personnel du secteur métrologie | 225.– .[^8] |
 
 ###### Art. 4a[^9] Adaptation au renchérissement
 
@@ -100,6 +100,6 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2007.
 [^5]: RS 172.041.1
 [^6]: RS 172.010.1
 [^7]: Nouvelle expression selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7245). Il a été tenu compte de cette mod. dans tout le texte.
-[^8]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2009, en vigueur depuis le 1er janv. 2011 (RO 2009 4803).
+[^8]: Nouvelle teneur selon le ch. I de l’O du DFJP du 28 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 759).
 [^9]: Introduit par le ch. I de l’O du 11 sept. 2009, en vigueur depuis le 1er janv. 2011 (RO 2009 4803).
 [^10]: [RO 2002 4342; 2006 1089 ch. III 5]
