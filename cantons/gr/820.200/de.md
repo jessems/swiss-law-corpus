@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.200"
 title: "Energiegesetz des Kantons Graubünden"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/245065/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249237/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7911"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 820.200
 
 Energiegesetz des Kantons Graubünden (BEG)
-Vom 20. April 2010 (Stand 1. Januar 2021)
+Vom 20. April 2010 (Stand 1. Januar 2025)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 9 des eidgenössischen Energiegesetzes2) sowie Art. 31 Abs. 1 und
@@ -511,8 +511,8 @@ zu Ende geführt.
 2
 Verfahren, die vier Jahre nach Inkrafttreten dieses Gesetzes noch nicht rechtskräftig abgeschlossen wurden, sind nach neuem Recht zu beurteilen.
 3
-Streitfälle über die Anschlussbedingungen für unabhängige Produzenten nach Artikel 7 des eidgenössischen Energiegesetzes10) in der Fassung vom 26. Juni
-199811) entscheidet das Departement unter Vorbehalt des Weiterzuges ans Verwaltungsgericht.
+Streitfälle über die Anschlussbedingungen für unabhängige Produzenten nach Artikel 7 des eidgenössischen Energiegesetzes10) in der Fassung vom 26. Juni 1998 11)
+entscheidet das Departement unter Vorbehalt des Weiterzuges ans Obergericht. *
 Art. 40
 Referendum, Inkrafttreten
 1
@@ -552,6 +552,7 @@ Beschluss
 12.02.2020
 12.02.2020
 12.02.2020
+14.06.2022
 
 12
 
@@ -572,6 +573,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2025
 
 Element
 Erlass
@@ -590,6 +592,7 @@ Art. 34 Abs. 1, c)
 Art. 34 Abs. 1, d)
 Art. 34 Abs. 2
 Art. 34 Abs. 3
+Art. 39 Abs. 3
 
 Änderung
 Erstfassung
@@ -608,6 +611,7 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+geändert
 
 AGS Fundstelle
 2020-043
@@ -625,6 +629,7 @@ AGS Fundstelle
 2020-043
 2020-043
 2020-043
+2023-008
 
 820.200
 
@@ -646,6 +651,7 @@ Art. 34 Abs. 1, c)
 Art. 34 Abs. 1, d)
 Art. 34 Abs. 2
 Art. 34 Abs. 3
+Art. 39 Abs. 3
 
 Beschluss
 20.04.2010
@@ -664,6 +670,7 @@ Beschluss
 12.02.2020
 12.02.2020
 12.02.2020
+14.06.2022
 
 Inkrafttreten
 01.01.2011
@@ -682,6 +689,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2025
 
 Änderung
 Erstfassung
@@ -700,6 +708,7 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+geändert
 
 AGS Fundstelle
 2020-043
@@ -717,5 +726,6 @@ AGS Fundstelle
 2020-043
 2020-043
 2020-043
+2023-008
 
 13

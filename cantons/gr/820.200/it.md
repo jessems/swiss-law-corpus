@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.200"
 title: "Energiegesetz des Kantons Graubünden"
 lang: "it"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/245065/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249237/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7911"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 820.200
 
 Legge sull'energia del Cantone dei Grigioni (LGE)
-del 20 aprile 2010 (stato 1 gennaio 2021)
+del 20 aprile 2010 (stato 1 gennaio 2025)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visti l'art. 9 della legge federale sull'energia 2), nonché l'art. 31 cpv. 1 e l'art. 82 cpv. 2
@@ -523,7 +523,8 @@ Le procedure non ancora passate in giudicato quattro anni dopo l'entrata in vigo
 della presente legge vanno giudicate secondo il nuovo diritto.
 3
 Le controversie relative alle condizioni di raccordo per produttori indipendenti secondo l'articolo 7 della legge federale sull'energia 10) nella versione del 26 giugno
-199811) sono decise dal Dipartimento, fatta salva l'impugnazione al Tribunale amministrativo.
+199811) sono decise dal Dipartimento, fatta salva l'impugnazione al Tribunale
+d'appello. *
 Art. 40
 Referendum, entrata in vigore
 1
@@ -534,7 +535,7 @@ Il Governo stabilisce la data dell'entrata in vigore della presente legge13).
 10)
 
 RS 730.0
-RU 1999 197
+RU 1999, 197
 12)
 Il termine di referendum è scaduto inutilizzato il 28 luglio 2010
 13)
@@ -563,6 +564,7 @@ Decisione
 12.02.2020
 12.02.2020
 12.02.2020
+14.06.2022
 
 12
 
@@ -583,6 +585,7 @@ Entrata in vigore
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2025
 
 Elemento
 atto normativo
@@ -601,6 +604,7 @@ Art. 34 cpv. 1, c)
 Art. 34 cpv. 1, d)
 Art. 34 cpv. 2
 Art. 34 cpv. 3
+Art. 39 cpv. 3
 
 Cambiamento
 prima versione
@@ -619,6 +623,7 @@ modifica
 abrogazione
 introduzione
 introduzione
+modifica
 
 Rimando AGS
 2020-043
@@ -636,6 +641,7 @@ Rimando AGS
 2020-043
 2020-043
 2020-043
+2023-008
 
 820.200
 
@@ -657,6 +663,7 @@ Art. 34 cpv. 1, c)
 Art. 34 cpv. 1, d)
 Art. 34 cpv. 2
 Art. 34 cpv. 3
+Art. 39 cpv. 3
 
 Decisione
 20.04.2010
@@ -675,6 +682,7 @@ Decisione
 12.02.2020
 12.02.2020
 12.02.2020
+14.06.2022
 
 Entrata in vigore
 01.01.2011
@@ -693,6 +701,7 @@ Entrata in vigore
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2025
 
 Cambiamento
 prima versione
@@ -711,6 +720,7 @@ modifica
 abrogazione
 introduzione
 introduzione
+modifica
 
 Rimando AGS
 2020-043
@@ -728,5 +738,6 @@ Rimando AGS
 2020-043
 2020-043
 2020-043
+2023-008
 
 13
