@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.500"
 title: "Gesetz über den Justizvollzug im Kanton Graubünden"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/245127/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249192/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9811"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni
 (LEG)
-del 27 agosto 2009 (stato 1 gennaio 2022)
+del 27 agosto 2009 (stato 1 gennaio 2025)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visto l'art. 31 della Costituzione cantonale2); visto il messaggio del Governo del
@@ -942,10 +942,10 @@ L'interessato e la Procura pubblica possono impugnare le decisioni dell'Ufficio 
 3
 L'Ufficio e il Dipartimento comunicano alla Procura pubblica le loro decisioni. *
 Art. 48
-Ricorso al Tribunale cantonale dei Grigioni *
+Ricorso al Tribunale d'appello *
 1
 Gli interessati e la Procura pubblica possono presentare ricorso di diritto penale
-contro le decisioni del Dipartimento dinanzi al Tribunale cantonale entro 30 giorni
+contro le decisioni del Dipartimento dinanzi al Tribunale d'appello entro 30 giorni
 dalla comunicazione. *
 2
 Per la procedura di ricorso fanno stato le disposizioni del Codice di procedura penale22). *
@@ -1718,6 +1718,8 @@ Decisione
 27.08.2021
 27.08.2021
 27.08.2021
+14.06.2022
+14.06.2022
 
 24
 
@@ -1734,6 +1736,8 @@ Entrata in vigore
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2025
+01.01.2025
 
 Elemento
 Art. 46 cpv. 3
@@ -1748,6 +1752,8 @@ Art. 48 cpv. 2
 Titolo 6a.
 Art. 48a
 Art. 51a
+Art. 48
+Art. 48 cpv. 1
 
 Cambiamento
 modifica
@@ -1762,6 +1768,8 @@ introduzione
 introduzione
 introduzione
 introduzione
+modifica titolo
+modifica
 
 Rimando AGS
 2021-049
@@ -1776,6 +1784,8 @@ Rimando AGS
 2021-049
 2021-049
 2021-049
+2023-008
+2023-008
 
 350.500
 
@@ -2445,6 +2455,8 @@ Art. 47 cpv. 1
 Art. 47 cpv. 2
 Art. 47 cpv. 3
 Art. 48
+Art. 48
+Art. 48 cpv. 1
 Art. 48 cpv. 1
 Art. 48 cpv. 2
 Titolo 6a.
@@ -2459,7 +2471,9 @@ Decisione
 27.08.2021
 27.08.2021
 27.08.2021
+14.06.2022
 27.08.2021
+14.06.2022
 27.08.2021
 27.08.2021
 27.08.2021
@@ -2473,7 +2487,9 @@ Entrata in vigore
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2025
 01.01.2022
+01.01.2025
 01.01.2022
 01.01.2022
 01.01.2022
@@ -2487,6 +2503,8 @@ modifica
 modifica
 modifica
 modifica titolo
+modifica titolo
+modifica
 modifica
 introduzione
 introduzione
@@ -2501,7 +2519,9 @@ Rimando AGS
 2021-049
 2021-049
 2021-049
+2023-008
 2021-049
+2023-008
 2021-049
 2021-049
 2021-049
