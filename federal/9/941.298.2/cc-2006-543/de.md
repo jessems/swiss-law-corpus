@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/543"
 title: "Verordnung vom 5. Juli 2006 über die Gebühren des Eidgenössischen Instituts für Metrologie (GebV-METAS)"
 short: "GebV-METAS"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/543/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2006-543-20130101-de-xml-7.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/543/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2006-543-20250101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Gebühren <br>des Eidgenössischen Instituts für Metro
 
 (GebV-METAS)
 
-vom 5. Juli 2006 (Stand am 1. Januar 2013)
+vom 5. Juli 2006 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -49,9 +49,9 @@ Die Gebührenpflicht gilt auch für:
 
 <sup>2</sup> Der Stundenansatz beträgt:
 
-| a. für Mitarbeitende des Administrativbereichs | [tab]Fr. 126.– |
+| a. für Mitarbeitende des Administrativbereichs | Fr. 132.– |
 |---|---|
-| b. für Mitarbeitende der Metrologiebereiche | [tab]Fr. 215.– [^8] |
+| b. für Mitarbeitende der Metrologiebereiche | Fr. 225.–.[^8] |
 
 ###### Art. 4a[^9] Anpassung an die Teuerung
 
@@ -99,6 +99,6 @@ Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 [^5]: SR 172.041.1
 [^6]: Ausdruck gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7245). Die Anpassung wurde im ganzen Text vorgenommen.
 [^7]: SR 172.010.1
-[^8]: Fassung gemäss Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Jan. 2011 (AS 2009 4803).
+[^8]: Fassung gemäss Ziff. I der V des EJDP vom 28. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 759).
 [^9]: Eingefügt durch Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Jan. 2011 (AS 2009 4803).
 [^10]: [AS 2002 4342; 2006 1089 Ziff. III 5]
