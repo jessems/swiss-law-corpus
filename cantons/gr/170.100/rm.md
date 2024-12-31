@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "rm"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/242117/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249162/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.100
 
 Lescha davart il cussegl grond (LCG)
-dals 08-12-2005 (versiun dals 01-10-2023)
+dals 08-12-2005 (versiun dals 01-01-2025)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin ils art. 27 al. 5, 28 al. 3, 31, 32 al. 3 e 49 al. 2 da la constituziun
@@ -233,9 +233,9 @@ Art. 20
 Cumissiun d'inquisiziun parlamentara
 1
 Sche eveniments da gronda impurtanza en l'administraziun publica u giudiziala
-basegnan in scleriment spezial, po il cussegl grond incaricar – suenter avair consultà
-la regenza respectivamain las autoritads giudizialas supremas – ina cumissiun
-d'inquisiziun parlamentara.
+basegnan in scleriment spezial, po il Cussegl grond incaricar – suenter avair consultà
+la Regenza respectivamain la Dretgira superiura – ina cumissiun d'inquisiziun
+parlamentara. *
 2
 La cumissiun d'inquisiziun parlamentara eruescha ils fatgs e procura per ulteriuras
 basas da giudicament. Ella rapporta al cussegl grond e fa ina proposta.
@@ -306,19 +306,16 @@ En general
 1
 Per giuditgar las fatschentas assegnadas ad ellas han las cumissiuns il dretg da sa
 procurar las infurmaziuns cunvegnentas e da prender invista da las actas uffizialas
-necessarias suenter avair consultà la regenza, las autoritads giudizialas supremas u
-las cumissiuns da surveglianza per las notaras e per ils notars e per las advocatas e
-per ils advocats.
+necessarias suenter avair consultà la Regenza, la Dretgira superiura u la Dretgira da
+giustia. *
+2
+Ils dretgs d'infurmaziun e da controlla ch'existan tenor questa part envers las
+autoritads giudizialas sa refereschan mo a dumondas da l'administraziun
+giudiziala. *
 
 6
 
 170.100
-2
-
-Ils dretgs d'infurmaziun e da controlla ch'existan tenor questa part envers las
-dretgiras ed envers las cumissiuns da surveglianza per las notaras e per ils notars e
-per las advocatas e per ils advocats sa refereschan en mintga cas mo a dumondas da
-la gestiun e da l'administraziun giudiziala.
 Art. 28
 2. ulteriurs dretgs da survegnir infurmaziuns
 1
@@ -370,14 +367,14 @@ collavuraturs.
 Suenter avair orientà ordavant la scheffa u il schef dal departament cumpetent po la
 cumissiun da gestiun er ir directamain tar ils posts da servetsch e tar las interpresas
 publicas dal chantun per infurmaziuns utilas.
-7
-
-170.100
 3
-
 Per fatschentas spezialas po la cumissiun da gestiun pretender da la regenza e da
 las singulas scheffas u dals singuls schefs dals departaments rapports e posiziuns en
 scrit.
+
+7
+
+170.100
 Art. 32
 4. inspecziuns e visitaziuns
 1
@@ -402,12 +399,11 @@ Art. 34
 Cumissiun per giustia e segirezza; dretgs spezials da survegnir
 infurmaziuns
 1
-Da la dretgira chantunala e da la dretgira administrativa sco er da las cumissiuns da
-surveglianza per las notaras e per ils notars e per las advocatas e per ils advocats po
-la cumissiun per giustia e segirezza – en il rom da sia surveglianza concernent la
-gestiun e l'administraziun giudiziala, sche quai è d'impurtanza per ademplir sias
-incumbensas, ed ultra dals dretgs generals da survegnir infurmaziuns ch'èn previs
-per las cumissiuns spezialas – cunzunt: *
+Da la Dretgira superiura sco er da la Dretgira da giustia po la Cumissiun per giustia
+e segirezza – en il rom da sia surveglianza concernent l'administraziun giudiziala,
+sche quai è d'impurtanza per ademplir sias incumbensas, ed ultra dals dretgs
+generals da survegnir infurmaziuns ch'èn previs per las cumissiuns spezialas –
+cunzunt: *
 a)
 pretender rapports en scrit;
 b)
@@ -426,10 +422,6 @@ presidenta cumpetenta u il president cumpetent.
 2
 Las presidentas u ils presidents ston dar a la cumissiun per giustia e segirezza tut ils
 scleriments ch'èn necessaris per ch'ella possia ademplir sia incumbensa.
-
-8
-
-170.100
 Art. 35
 Cumissiun d'inquisiziun parlamentara
 1
@@ -441,9 +433,13 @@ dumandar persunas che dattan infurmaziuns;
 c)
 sa procurar infurmaziuns a bucca ed en scrit d'uffizis, da commembras u da
 commembers d'autoritads e da persunas da l'administraziun;
+8
+
+170.100
 d)
-consultar expertas u experts;
 e)
+
+consultar expertas u experts;
 pretender l'extradiziun da tut las actas uffizialas ch'ella dovra per ademplir sia
 incumbensa;
 f)
@@ -458,11 +454,14 @@ Art. 36
 Liberaziun
 1. en general
 1
-Commembras e commembers da la regenza e persunas da l'administraziun pon
-vegnir liberads tras la regenza dal secret d'uffizi per dar scleriments e pon vegnir
-autorisads d'extrader actas uffizialas ch'èn suttamessas al secret d'uffizi. Tar
-derschadras u tar derschaders e tar persunas da l'administraziun giudiziala èn
-cumpetentas las autoritads giudizialas supremas per quai.
+Commembras e commembers da la Regenza e persunas da l'administraziun pon
+vegnir liberads tras la Regenza dal secret d'uffizi per dar scleriments e pon vegnir
+autorisads d'extrader actas uffizialas ch'èn suttamessas al secret d'uffizi. *
+2
+Commembras e commembers da las autoritads giudizialas e da las ulteriuras
+autoritads che stattan sut la surveglianza da la Dretgira superiura pon vegnir liberads
+tras la Dretgira superiura dal secret d'uffizi per dar infurmaziuns u pon vegnir
+autorisads d'extrader actas uffizialas ch'èn suttamessas al secret d'uffizi. *
 Art. 37
 2. visavi cumissiuns
 1
@@ -479,6 +478,13 @@ Ina liberaziun dal secret d'uffizi croda, sche la cumissiun d'inquisiziun
 parlamentara giavischa scleriments e l'extradiziun da las actas sco er sch'ella fa
 interrogaziuns.
 
+4. Urden general da procedura
+Art. 39
+Convocaziun
+1
+La presidenta u il president dal cussegl grond convochescha il cussegl grond
+mintgamai almain 14 dis avant l'avertura.
+
 4)
 
 DG 320.000
@@ -486,12 +492,6 @@ DG 320.000
 9
 
 170.100
-4. Urden general da procedura
-Art. 39
-Convocaziun
-1
-La presidenta u il president dal cussegl grond convochescha il cussegl grond
-mintgamai almain 14 dis avant l'avertura.
 Art. 40
 Substituziun
 1
@@ -536,12 +536,7 @@ instituziun.
 3
 L'urden da recusaziun per las commembras e per ils commembers dal cussegl
 grond vegn applitgà er per la protocollista u per il protocollist.
-
-10
-
-170.100
 4
-
 Davart dumondas da recusaziun decidan il cussegl grond e las cumissiuns cun
 exclusiun da las persunas pertutgadas.
 Art. 44
@@ -549,6 +544,10 @@ Publicitad
 1
 Il cussegl grond po excepziunalmain concluder da manar las tractativas cun
 exclusiun da la publicitad. Davart quai vegn decidì cun scrutini.
+
+10
+
+170.100
 Art. 44a *
 Surveglianza cun video
 1
@@ -590,10 +589,6 @@ l'effect d'ina directiva.
 2
 Cumissiuns, fracziuns u almain 20 commembras u commembers dal cussegl grond
 pon inoltrar ina incumbensa.
-
-11
-
-170.100
 Art. 48
 Dumonda
 1
@@ -603,6 +598,10 @@ Ura da dumondas
 1
 Durant l'ura da dumondas pon commembras u commembers dal cussegl grond far
 dumondas che pertutgan in sectur spezial e che sa laschan respunder facilmain.
+
+11
+
+170.100
 Art. 50
 Proposta da prender in conclus direct
 1
@@ -641,14 +640,6 @@ Decisiun
 1
 Il cussegl grond decida suenter avair consultà l'expertisa da la cumissiun sin basa
 da las actas.
-
-5)
-
-12
-
-DG 370.100
-
-170.100
 Art. 55
 Custs
 1
@@ -659,13 +650,20 @@ l'indemnisaziun da las spesas a las partidas.
 A talas ed a tals che recurran da levsenn po il cussegl grond ultra da quai imponer
 ina multa fin 500 francs.
 
+5)
+
+12
+
+DG 370.100
+
+170.100
 5.3. RECURS DA SURVEGLIANZA
 Art. 56
 Instrucziun e proposta
 1
-Recurs da surveglianza cunter la regenza drizzads al cussegl grond vegnan
-instruids da la cumissiun da gestiun, tals cunter la dretgira chantunala e la dretgira
-administrativa vegnan instruids da la cumissiun per giustia e segirezza. *
+Recurs da surveglianza cunter la Regenza drizzads al Cussegl grond vegnan
+instruids da la Cumissiun da gestiun, tals cunter la Dretgira superiura e cunter la
+Dretgira da giustia vegnan instruids da la Cumissiun per giustia e segirezza. *
 2
 La cumissiun che instruescha fa tut ils scleriments utils e suttametta al cussegl
 grond in rapport ed ina proposta per la proxima sessiun.
@@ -693,15 +691,6 @@ en scrit e da l'elecziun secreta. Per quellas vala la votaziun averta, premess c
 betg avant maun pli bleras propostas electoralas che mandats che ston vegnir
 occupads.
 
-6)
-7)
-
-DG 370.100
-DG 110.100
-
-13
-
-170.100
 5.5. RESOLUZIUN
 Art. 59
 Premissas e procedura
@@ -713,6 +702,15 @@ conferenza da las presidentas e dals presidents, er per mauns da la regenza.
 Quels ston purtar las suttascripziuns d'almain 25 commembras e commembers dal
 cussegl grond.
 
+6)
+7)
+
+DG 370.100
+DG 110.100
+
+13
+
+170.100
 6. Correspundenza tranter la regenza ed il cussegl grond
 6.1. PLANISAZIUNS POLITICAS E STRATEGICAS
 Art. 60
@@ -747,10 +745,6 @@ perioda da planisaziun. *
 …*
 4
 …*
-
-14
-
-170.100
 Art. 62a *
 3. PIFI
 1
@@ -765,6 +759,10 @@ Il cussegl grond definescha periodicamain l'effect per mintga gruppa da products
 ch'è fixada en il preventiv global.
 2
 Il cussegl grond fixescha uschia il niz intenziunà e controllescha tal.
+
+14
+
+170.100
 Art. 64
 5. conclus ed incumbensas *
 1
@@ -784,6 +782,13 @@ duai vegnir relaschada da la Regenza.
 2
 Sche pussaivel suttametta la Regenza il sboz da l'ordinaziun executiva da la
 Regenza per infurmaziun a la cumissiun cumpetenta.
+Art. 64b *
+Missivas
+1
+La Regenza motivescha ses conclus per regla tras missivas.
+2
+Missivas che pertutgan principalmain fatschentas da l'administraziun giudiziala
+ston vegnir elavuradas en collavuraziun cun la Dretgira superiura.
 
 6.2. RAPPORTS SPEZIALS
 Art. 65
@@ -801,10 +806,6 @@ enconuschientscha.
 Rapports spezials ston vegnir approvads dal cussegl grond, sch'ina lescha u
 in'ordinaziun prevesa quai. Il cussegl grond als po er approvar parzialmain u refusar
 l'approvaziun.
-
-15
-
-170.100
 Art. 66
 Posiziun
 1
@@ -814,6 +815,9 @@ regenza tenor l'artitgel 65 en ina valitaziun generala ed areguard singulas part
 Il cussegl grond prenda enconuschientscha da tals rapports, e quai cun consentir,
 cun refusar, en furma d'ina decleraziun u senza prender posiziun.
 
+15
+
+170.100
 6.3. RELAZIUNS EXTERNAS
 Art. 67
 Infurmaziun
@@ -831,6 +835,48 @@ il champ legislativ.
 Durant las tractativas contractualas accumpognan las cumissiuns la regenza en
 moda consultativa e pon suttametter a quella propostas davart il cuntegn dals
 contracts.
+
+6a. Correspundenza tranter la Dretgira superiura ed il Cussegl
+grond *
+Art. 68a *
+Propostas
+1
+La Dretgira superiura po dumandar il Cussegl grond d'incumbensar la Regenza
+d'elavurar in project constituziunal u in project da lescha che concerna
+l'administraziun giudiziala.
+2
+La Dretgira superiura suttametta talas dumondas a la Regenza per mauns dal
+Cussegl grond.
+3
+La Regenza na dastga betg midar las dumondas da la Dretgira superiura. Ella po
+formular remartgas e dumondas divergentas.
+4
+Dal rest sa drizzan il tractament e la debatta da la dumonda da la Dretgira superiura
+tenor las regulaziuns che valan per tractar incumbensas da las commembras e dals
+commembers dal Cussegl grond.
+Art. 68b *
+Participaziun a las sesidas dal cussegl e da las cumissiuns
+1
+La presidenta u il president da la Dretgira superiura po sa participar a las sesidas
+dal Cussegl grond e da sias cumissiuns che tractan:
+a)
+fatschentas da finanzas che concernan la giustia;
+b)
+il rapport da gestiun da la Dretgira superiura;
+c)
+midadas constituziunalas u midadas da lescha incitadas da la Dretgira
+superiura;
+d)
+projects legislativs che concernan principalmain l'administraziun giudiziala.
+
+16
+
+170.100
+2
+
+La presidenta u il president da la Dretgira superiura ha vusch consultativa e po far
+propostas. Ella u el po sa laschar accumpagnar da persunas da l'administraziun
+giudiziala ubain d'expertas e d'experts externs.
 
 7. Disposiziuns finalas
 Art. 69
@@ -852,15 +898,7 @@ Art. 71
 1
 Sco ultima sessiun da la perioda d'uffizi 2003–2006 cumenza la sessiun da
 zercladur 2006 il glindesdi suenter la segunda dumengia dal mais da zercladur.
-8)
-
-16
-
-DG 170.140
-
-170.100
 2
-
 L'avertura da la sessiun da zercladur 2006 è chaussa da la presidenta elegida u dal
 president elegì dal cussegl grond.
 Art. 72
@@ -881,11 +919,13 @@ sutvart.
 3
 L'artitgel 71 entra en vigur il 1. da zercladur 2006.
 
-9)
-10)
+8)
 
+DG 170.140
 CUL 1972, 141 e CUL 1995, 3426
+10)
 Las midadas dal dretg vertent na vegnan betg inditgadas.
+9)
 
 17
 
@@ -938,6 +978,17 @@ Conclus
 16-02-2021
 16-02-2021
 14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
 
 18
 
@@ -986,7 +1037,18 @@ Entrada en vigur
 01-10-2021
 01-10-2021
 01-10-2021
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
 01-10-2023
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
 
 Element
 relasch
@@ -1033,7 +1095,18 @@ Art. 3
 Art. 4
 Art. 5
 Agiunta 1
+Art. 20 al. 1
+Art. 27 al. 1
+Art. 27 al. 2
+Art. 34 al. 1
+Art. 36 al. 1
+Art. 36 al. 2
+Art. 56 al. 1
 Art. 57 al. 1
+Art. 64b
+Titel 6a.
+Art. 68a
+Art. 68b
 
 Modificaziun
 emprima versiun
@@ -1081,6 +1154,17 @@ aboliziun
 aboliziun
 aboliziun
 midada
+midada
+midada
+midada
+midada
+integraziun
+midada
+midada
+integraziun
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2006, 4571
@@ -1109,6 +1193,17 @@ Publicaziun en la CUL
 2021-032
 2021-032
 2021-032
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
 2023-008
 
 170.100
@@ -1138,12 +1233,19 @@ Art. 10 al. 2
 Art. 10 al. 3
 Art. 12 al. 1
 Art. 18 al. 4
+Art. 20 al. 1
 Art. 24
+Art. 27 al. 1
+Art. 27 al. 2
 Art. 29 al. 4
 Art. 34 al. 1
+Art. 34 al. 1
+Art. 36 al. 1
+Art. 36 al. 2
 Art. 44a
 Art. 45
 Art. 52 al. 1
+Art. 56 al. 1
 Art. 56 al. 1
 Art. 56 al. 3
 Art. 57 al. 1
@@ -1156,6 +1258,10 @@ Art. 63
 Art. 64
 Titel 6.1.a
 Art. 64a
+Art. 64b
+Titel 6a.
+Art. 68a
+Art. 68b
 Art. 72
 Art. 72 al. 2
 Agiunta 1
@@ -1185,13 +1291,20 @@ Conclus
 18-04-2012
 19-04-2016
 18-04-2012
+14-06-2022
 30-08-2007
+14-06-2022
+14-06-2022
 31-08-2006
 20-10-2015
+14-06-2022
+14-06-2022
+14-06-2022
 23-04-2013
 19-10-2006
 31-08-2006
 20-10-2015
+14-06-2022
 31-08-2006
 14-06-2022
 17-10-2006
@@ -1203,6 +1316,10 @@ Conclus
 17-10-2006
 09-12-2020
 09-12-2020
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
 18-04-2012
 18-04-2012
 13-01-2015
@@ -1232,13 +1349,20 @@ Entrada en vigur
 01-08-2012
 01-11-2016
 01-08-2012
+01-01-2025
 01-01-2008
+01-01-2025
+01-01-2025
 01-01-2008
 01-01-2017
+01-01-2025
+01-01-2025
+01-01-2025
 28-08-2013
 01-01-2008
 01-01-2007
 01-01-2017
+01-01-2025
 01-01-2007
 01-10-2023
 01-05-2007
@@ -1250,6 +1374,10 @@ Entrada en vigur
 01-05-2007
 01-04-2021
 01-04-2021
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
 01-08-2012
 01-08-2012
 01-01-2016
@@ -1279,11 +1407,18 @@ midada
 aboliziun
 midada
 midada
+midada
 aboliziun
+midada
+midada
+midada
+midada
 midada
 midada
 integraziun
+integraziun
 aboliziun
+midada
 midada
 midada
 midada
@@ -1295,6 +1430,10 @@ aboliziun
 integraziun
 revisiun totala
 midada dal titel
+integraziun
+integraziun
+integraziun
+integraziun
 integraziun
 integraziun
 midada dal titel
@@ -1320,14 +1459,25 @@ Publicaziun en la CUL
 2015-005
 2021-032
 2016-019
+2023-008
+2023-008
+2023-008
 2006, 4571
 2016-001
+2023-008
+2023-008
+2023-008
 2006, 3309
 2016-001
+2023-008
 2006, 3309
 2023-008
 2021-013
 2021-013
+2023-008
+2023-008
+2023-008
+2023-008
 2015-005
 2021-032
 
