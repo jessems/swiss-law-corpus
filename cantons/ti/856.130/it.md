@@ -1,32 +1,38 @@
 ---
 jurisdiction: "TI"
 number: "856.130"
-title: "Decreto esecutivo concernente la legge sugli assegni di famiglia"
+title: "Decreto esecutivo sugli assegni di famiglia"
 lang: "it"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224593/it"
+version: "2025-01-01"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/828"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23508"
-format: "pdf"
+format: "portal-html"
 ---
 
-856.130
 Decreto esecutivo
-concernente la legge sugli assegni di famiglia
-del 21 dicembre 2022 (stato 1° gennaio 2023)
-IL CONSIGLIO DI STATO
-DELLA REPUBBLICA E CANTONE TICINO
-visto l’art. 49 della legge sugli assegni di famiglia del 18 dicembre 2008,
-decreta:
-Importo massimo annuo dell'assegno integrativo
-Art. 1
-Per gli anni 2023 e 2024 sono applicati i seguenti massimali:
-a) per il primo ed il secondo figlio 9'539 franchi;
-b) per il terzo ed il quarto figlio 6'359 franchi;
-c) per ogni ulteriore figlio 3'180 franchi.
-Entrata in vigore
-1Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi.
-Art. 2
-2Esso entra in vigore il 1° gennaio 2023 e resta in vigore fino al 31 dicembre 2024.
-Pubblicato nel BU 2022, 333.
 
-1
+sugli assegni di famiglia
+
+del 25 settembre 2024 (stato 1° gennaio 2025)
+
+IL CONSIGLIO DI STATO
+
+DELLA REPUBBLICA E CANTONE TICINO
+
+visto l’articolo 49 della legge sugli assegni di famiglia del 18 dicembre 2008 (Laf),
+
+decreta:
+
+###### Art. 1 Importo massimo annuo dell'assegno integrativo
+
+Per gli anni 2025 e 2026 sono applicati i seguenti massimali:
+
+- a) per il primo ed il secondo figlio 9'816 franchi;
+- b) per il terzo ed il quarto figlio 6'543 franchi;
+- c) per ogni ulteriore figlio 3'272 franchi.
+
+###### Art. 2 Entrata in vigore
+
+Il presente decreto esecutivo entra in vigore il 1° gennaio 2025.
+
+Pubblicato nel BU **2024**, 223.
