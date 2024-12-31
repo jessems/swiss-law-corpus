@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/192"
 title: "Ordonnance du 6 mars 2000 concernant une redevance sur le trafic des poids lourds liée aux prestations (Ordonnance relative à une redevance sur le trafic des poids lourds, ORPL)"
 short: "ORPL"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-192-20220101-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-192-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant une redevance sur le trafic des poids lourds liée aux 
 
 (Ordonnance relative à une redevance sur le trafic des poids lourds, ORPL)
 
-du 6 mars 2000 (Etat le 1<sup>er</sup> janvier 2022)
+du 6 mars 2000 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -161,7 +161,7 @@ Les véhicules soumis à la redevance doivent utiliser les bureaux de passage fr
 
 <sup>1</sup> Sont considérés comme parcours initiaux et terminaux du TCNA les parcours que des véhicules routiers chargés d’unités de chargement (conteneurs, caisses mobiles) ou tractant des semi-remorques effectuent entre le lieu de chargement ou de déchargement et une gare de transbordement ou un port rhénan, sans que la marchandise transportée change de contenant lors du passage d’un mode de transport à l’autre.
 
-<sup>2</sup> ...[^26]
+<sup>2</sup> …[^26]
 
 ###### Art. 10[^27] Courses effectuées en TCNA: devoirs et procédure
 
@@ -240,9 +240,9 @@ Pour les combinaisons de deux véhicules étrangers qui sont équipés d’un ap
 
 Pour les véhicules soumis à la redevance liée aux prestations, la redevance, par kilomètre parcouru et par tonne de poids déterminant, se monte à:
 
-- a. 3,10 centimes pour la catégorie de redevance 1;
-- b. 2,69 centimes pour la catégorie de redevance 2;
-- c. 2,28 centimes pour la catégorie de redevance 3.[^39]
+- a. 3,26 centimes pour la catégorie de redevance 1;
+- b. 2,82 centimes pour la catégorie de redevance 2;
+- c. 2,39 centimes pour la catégorie de redevance 3.[^39]
 
 <sup>2</sup> L’annexe 1 est déterminante pour l’attribution aux catégories de redevance. Si l’appartenance d’un véhicule à l’une des catégories de redevance 2 ou 3 ne peut pas être prouvée, c’est la catégorie de redevance 1 qui est applicable.
 
@@ -271,7 +271,7 @@ Le détenteur doit équiper à ses frais les véhicules à moteur suivants immat
 
 <sup>5</sup> L’OFDF peut dispenser d’autres véhicules automobiles de l’obligation de monter l’appareil de saisie.
 
-<sup>6</sup> et <sup>7</sup>...[^49]
+<sup>6</sup> et <sup>7</sup>…[^49]
 
 ###### Art. 15a[^50] Remise gratuite de l’appareil de saisie
 
@@ -291,7 +291,7 @@ Le détenteur doit équiper à ses frais les véhicules à moteur suivants immat
 
 <sup>3</sup> Le détenteur du véhicule doit initialiser ou faire initialiser l’appareil de saisie au moyen d’une carte à puce remise par l’OFDF.
 
-<sup>4</sup> ...[^54]
+<sup>4</sup> …[^54]
 
 <sup>5</sup> Si un véhicule automobile soumis au montage obligatoire de l’appareil de saisie n’est pas équipé d’un tel appareil, l’autorité cantonale d’exécution refuse la mise en circulation du véhicule automobile concerné.
 
@@ -375,7 +375,7 @@ Le conducteur doit collaborer à l’établissement correct du kilométrage. Il 
 
 <sup>3</sup> Lors du retrait du véhicule de la circulation, la période fiscale se termine le jour de l’annulation du permis de circulation.
 
-<sup>4</sup> ...[^63]
+<sup>4</sup> …[^63]
 
 ###### Art. 25[^64] Recouvrement de la redevance
 
@@ -498,7 +498,7 @@ L’OFDF facture périodiquement au prestataire du SET la somme des redevances d
 
 <sup>2</sup> Si une remorque est attelée, dételée ou échangée pendant le séjour en Suisse, ce changement doit être déclaré sur le formulaire d’enregistrement avant la poursuite de la course. La base de calcul est constituée par le poids total le plus élevé atteint par la combinaison de véhicules lors du séjour en Suisse.
 
-<sup>3</sup> ...[^73]
+<sup>3</sup> …[^73]
 
 ###### Art. 29 Recouvrement de la redevance
 
@@ -616,12 +616,17 @@ Outre le détenteur, sont solidairement responsables de la redevance sur le traf
 
 ###### Art. 36a[^84] Demande à l’OFDF
 
-- [tab] <sup>1</sup> La personne solidairement responsable au sens de l’art. 36, al. 1<sup>bis</sup>, qui désire remettre un véhicule tracteur ou une remorque (véhicule) à un tiers pour utilisation peut, dans le cadre de la conclusion du contrat, demander à l’OFDF si le tiers (partie contractante), ou le détenteur du véhicule s’il ne s’agit pas de la même personne, est insolvable ou a été mis en demeure sans effet.[^85]
-- [tab] <sup>2</sup> La demande doit comporter:
+<sup>1</sup> La personne solidairement responsable au sens de l’art. 36, al. 1<sup>bis</sup>, qui désire remettre un véhicule tracteur ou une remorque (véhicule) à un tiers pour utilisation peut, dans le cadre de la conclusion du contrat, demander à l’OFDF si le tiers (partie contractante), ou le détenteur du véhicule s’il ne s’agit pas de la même personne, est insolvable ou a été mis en demeure sans effet.[^85]
+
+<sup>2</sup>
+
+La demande doit comporter:
+
 - a. l’identité et l’adresse de la partie contractante ainsi que, le cas échéant, du détenteur;
 - b. les indications relatives au véhicule, et
 - c. une déclaration écrite de la partie contractante et, le cas échéant, du détenteur autorisant l’OFDF à donner les renseignements demandés.
-- [tab] <sup>3</sup> Si la partie contractante ou, le cas échéant, le détenteur est insolvable ou a été mis en demeure sans effet, l’OFDF, dans sa réponse, attire l’attention du requérant sur le fait que celui-ci, du fait de la conclusion du contrat et pour le véhicule concerné, devient solidairement responsable du paiement des redevances dues à partir de ce moment ainsi que des intérêts et émoluments éventuels.
+
+<sup>3</sup> Si la partie contractante ou, le cas échéant, le détenteur est insolvable ou a été mis en demeure sans effet, l’OFDF, dans sa réponse, attire l’attention du requérant sur le fait que celui-ci, du fait de la conclusion du contrat et pour le véhicule concerné, devient solidairement responsable du paiement des redevances dues à partir de ce moment ainsi que des intérêts et émoluments éventuels.
 
 ###### Art. 36b[^86] Communication ultérieure de l’OFDF
 
@@ -644,7 +649,7 @@ Le produit net correspond au produit après déduction de l’indemnisation selo
 
 <sup>3</sup> Les 76,5 % restants de la part des cantons sont répartis entre tous les cantons selon la clé de répartition de l’art. 40.[^90]
 
-<sup>4</sup> ...[^91]
+<sup>4</sup> …[^91]
 
 ###### Art. 39 Répartition aux cantons comportant des régions de montagne et des régions périphériques
 
@@ -732,7 +737,7 @@ Les moins-values et les frais résultant des contrôles ne donnent pas lieu à u
 
 <sup>1</sup> La Confédération alloue des contributions aux cantons qui effectuent davantage de contrôles des poids lourds en vue d’appliquer la redevance et en particulier de transférer sur le rail le trafic lourd de marchandises à travers les Alpes selon l’art. 1, al. 1, de la loi du 8 octobre 1999 sur le transfert du trafic.
 
-<sup>2</sup> Le calcul et le montant des contributions sont fixés dans des conventions de prestations que le Département fédéral de l'environnement, des transports, de l'énergie et de la communication conclut avec les cantons.
+<sup>2</sup> Le calcul et le montant des contributions sont fixés dans des conventions de prestations que le Département fédéral de l’environnement, des transports, de l’énergie et de la communication conclut avec les cantons.
 
 ###### Art. 47 Accords
 
@@ -800,11 +805,13 @@ La révision de décisions et de décisions sur recours s’opère conformément
 
 <sup>1</sup> En même temps que la demande de remise, il faut présenter aux autorités d’exécution compétentes l’ensemble des justificatifs nécessaires à l’appréciation du cas.
 
-<sup>2</sup> Le traitement des demandes de remise est de la compétence
+<sup>2</sup>
+
+Le traitement des demandes de remise est de la compétence:
 
 - a. des autorités cantonales d’exécution pour les véhicules qu’elles ont imposés;
 - b.[^106] de l’OFDF pour les véhicules suisses et étrangers qu’il a taxés;
-- c.[^107] ...
+- c.[^107] …
 
 <sup>3</sup> Seuls les montants de redevance entrés en force peuvent faire l’objet d’une remise.
 
@@ -849,7 +856,7 @@ Sont abrogées:
 
 ###### Art. 59 Modification du droit en vigueur
 
-...[^110]
+…[^110]
 
 ## Section 5 Dispositions transitoires
 
@@ -869,7 +876,7 @@ Les véhicules de la catégorie de redevance 2 (EURO 3) sont imposés selon le t
 
 ###### Art. 62b[^114] Responsabilité solidaire
 
-- [tab] La responsabilité solidaire du propriétaire, du loueur ou du donneur de leasing définie à l’art. 36, al. 1<sup>bis</sup>, ne s’applique qu’aux contrats conclus après l’entrée en vigueur de la modification du 7 mars 2008 de la présente ordonnance.
+La responsabilité solidaire du propriétaire, du loueur ou du donneur de leasing définie à l’art. 36, al. 1<sup>bis</sup>, ne s’applique qu’aux contrats conclus après l’entrée en vigueur de la modification du 7 mars 2008 de la présente ordonnance.
 
 ## Section 6 Entrée en vigueur
 
@@ -906,12 +913,13 @@ Le service où peuvent être consultés et obtenus les règlements de l’UNECE 
   - – règlement UNECE n<sup>o</sup> 49, amendement 03, valeurs limites fixées à la ligne A ou amendement 04, valeurs limites fixées à la ligne A (y compris les moteurs à gaz)
   - – règlement UNECE n<sup>o</sup> 83, amendement 05, valeurs limites fixées à la ligne A
 - – EURO IV / EURO 4
-- [tab] Les prescriptions sur les gaz d’échappement énumérées ci-après sont déterminantes:
-- – directive 88/77/CEE dans la version de la directive 1999/96/CE, valeurs limites fixées à la ligne B1 ou dans la version de la directive 2001/27/CE, valeurs limites fixées à la ligne B1 (y compris les moteurs à gaz)
-- – directive 70/220/CEE dans la version de la directive 98/69/CE, valeurs limites fixées à la ligne B
-- – directive 2005/55/CE dans la version de la directive 2005/78/CE, valeurs limites fixées à la ligne B1 ou dans la version de la directive 2006/51/CE, valeurs limites fixées à la ligne B1
-- – règlement UNECE n<sup>o</sup> 49, amendement 03, valeurs limites fixées à la ligne B1 ou amendement 04, valeurs limites fixées à la ligne B1 (y compris les moteurs à gaz) ou amendement 05, valeurs limites fixées à la ligne B1
-- – règlement UNECE n<sup>o</sup> 83, amendement 05, valeurs limites fixées à la ligne B
+- [tab]
+  Les prescriptions sur les gaz d’échappement énumérées ci-après sont déterminantes:
+  - – directive 88/77/CEE dans la version de la directive 1999/96/CE, valeurs limites fixées à la ligne B1 ou dans la version de la directive 2001/27/CE, valeurs limites fixées à la ligne B1 (y compris les moteurs à gaz)
+  - – directive 70/220/CEE dans la version de la directive 98/69/CE, valeurs limites fixées à la ligne B
+  - – directive 2005/55/CE dans la version de la directive 2005/78/CE, valeurs limites fixées à la ligne B1 ou dans la version de la directive 2006/51/CE, valeurs limites fixées à la ligne B1
+  - – règlement UNECE n<sup>o</sup> 49, amendement 03, valeurs limites fixées à la ligne B1 ou amendement 04, valeurs limites fixées à la ligne B1 (y compris les moteurs à gaz) ou amendement 05, valeurs limites fixées à la ligne B1
+  - – règlement UNECE n<sup>o</sup> 83, amendement 05, valeurs limites fixées à la ligne B
 - – EURO V / EURO 5
 -
   Les prescriptions sur les gaz d’échappement énumérées ci-après sont déterminantes:
@@ -944,7 +952,7 @@ Le service où peuvent être consultés et obtenus les règlements de l’UNECE 
 - [tab] Les prescriptions sur les gaz d’échappement énumérées ci-après sont déterminantes:
 - – directive 70/220/CEE dans la version de la directive 96/69/CE
   - – directive 88/77/CEE dans la version de la directive 91/542/CEE, valeurs limites fixées à la ligne B ou dans la version de la directive 96/1/CE
-- – règlement UNECE n<sup>o</sup> 83, amendement 04
+  - – règlement UNECE n<sup>o</sup> 83, amendement 04
   - – règlement UNECE n<sup>o</sup> 49, amendement 02, valeurs limites fixées à la ligne B
 - – EURO III / EURO 3
 -
@@ -954,12 +962,13 @@ Le service où peuvent être consultés et obtenus les règlements de l’UNECE 
   - – règlement UNECE n<sup>o</sup> 49, amendement 03, valeurs limites fixées à la ligne A ou amendement 04, valeurs limites fixées à la ligne A
   - – règlement UNECE n<sup>o</sup> 83, amendement 05, valeurs limites fixées à la ligne A
 - – EURO IV / EURO 4
-- [tab] Les prescriptions sur les gaz d’échappement énumérées ci-après sont déterminantes:
-- – directive 70/220/CEE dans la version de la directive 98/69/CE, valeurs limites fixées à la ligne B
-- – directive 88/77/CEE dans la version de la directive 1999/96/CE, valeurs limites fixées à la ligne B1 ou dans la version de la directive 2001/27/CE, valeurs limites fixées à la ligne B1
-- – directive 2005/55/CE dans la version de la directive 2005/78/CE, valeurs limites fixées à la ligne B1 ou dans la version de la directive 2006/51/CE, valeurs limites fixées à la ligne B1
-- – règlement UNECE n<sup>o</sup> 83, amendement 05, valeurs limites fixées à la ligne B
-- – règlement UNECE n<sup>o</sup> 49, amendement 03, valeurs limites fixées à la ligne B1 ou amendement 04, valeurs limites fixées à la ligne B1 ou amendement 05, valeurs limites fixées à la ligne B1
+- [tab]
+  Les prescriptions sur les gaz d’échappement énumérées ci-après sont déterminantes:
+  - – directive 70/220/CEE dans la version de la directive 98/69/CE, valeurs limites fixées à la ligne B
+  - – directive 88/77/CEE dans la version de la directive 1999/96/CE, valeurs limites fixées à la ligne B1 ou dans la version de la directive 2001/27/CE, valeurs limites fixées à la ligne B1
+  - – directive 2005/55/CE dans la version de la directive 2005/78/CE, valeurs limites fixées à la ligne B1 ou dans la version de la directive 2006/51/CE, valeurs limites fixées à la ligne B1
+  - – règlement UNECE n<sup>o</sup> 83, amendement 05, valeurs limites fixées à la ligne B
+  - – règlement UNECE n<sup>o</sup> 49, amendement 03, valeurs limites fixées à la ligne B1 ou amendement 04, valeurs limites fixées à la ligne B1 ou amendement 05, valeurs limites fixées à la ligne B1
 - – EURO V / EURO 5
 -
   Les prescriptions sur les gaz d’échappement énumérées ci-après sont déterminantes:
@@ -984,8 +993,6 @@ Le service où peuvent être consultés et obtenus les règlements de l’UNECE 
   - – règlement UNECE n<sup>o</sup> 49, amendement 06
 
 Annexe 1a
-
-- [tab]
 
 Annexe 2
 
@@ -1166,7 +1173,7 @@ Modèle de calcul pour la part restante (76,5 %)
 [^36]: Introduit par le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016 (RO 2016 513).
 [^37]: Introduit par le ch. I de l’O du 9 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1521).
 [^38]: Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 3423).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 3423).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2023 803).
 [^40]: RS 741.41
 [^41]: RS 741.412
 [^42]: Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 3423).
