@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/543_543_543"
 title: "Verordnung vom 18. April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2)"
 short: "BVV 2"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20240101-de-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20250101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die berufliche Alters-, Hinterlassenen- <br>und Invalidenvo
 
 (BVV 2)
 
-vom 18. April 1984 (Stand am 1. Januar 2024)
+vom 18. April 1984 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -171,7 +171,7 @@ Die Vorsorgeeinrichtung kann in ihrem Reglement vom massgebenden Lohn der AHV ab
 
 ###### Art. 3a[^20] Mindestbetrag des versicherten Lohnes (Art. 8 BVG)
 
-<sup>1</sup> Für Personen, die gemäss Artikel 2 BVG obligatorisch zu versichern sind und die bei einem Arbeitgeber einen massgebenden AHV-Lohn von mehr als 22 050 Franken beziehen, muss ein Betrag in der Höhe von mindestens 3675 Franken versichert werden.[^21]
+<sup>1</sup> Für Personen, die gemäss Artikel 2 BVG obligatorisch zu versichern sind und die bei einem Arbeitgeber einen massgebenden AHV-Lohn von mehr als 22 680 Franken beziehen, muss ein Betrag in der Höhe von mindestens 3780 Franken versichert werden.[^21]
 
 <sup>2</sup> Der versicherte Mindestlohn nach Absatz 1 gilt auch für die obligatorische Versicherung von Personen, bei denen die Grenzbeträge nach Artikel 4 gekürzt werden.
 
@@ -185,10 +185,10 @@ Die Grenzbeträge nach den Artikeln 2, 7, 8 und 46 BVG werden wie folgt erhöht:
 
 | Bisherige Beträge <br>Franken | Neue Beträge <br>Franken |
 |---|---|
-| 21 510 | 22 050 |
-| 25 095 | 25 725 |
-| 86 040 | 88 200 |
-| 3 585 | 3 675 |
+| 22 050 | 22 680 |
+| 25 725 | 26 460 |
+| 88 200 | 90 720 |
+| 3675 | 3780 |
 
 ###### Art. 6[^25] Beginn der Versicherung (Art. 10 Abs. 1 BVG)
 
@@ -255,9 +255,7 @@ Tritt der Versicherte während des Jahres in die Vorsorgeeinrichtung ein, so mus
 Das Altersguthaben wird verzinst:
 
 - a. für den Zeitraum bis 31. Dezember 2002: mindestens mit 4 Prozent;
-
-b.[^36] für den Zeitraum vom 1. Januar 2003 bis zum 31. Dezember 2003: mindestens mit 3,25 Prozent;
-
+- b.[^36] für den Zeitraum vom 1. Januar 2003 bis zum 31. Dezember 2003: mindestens mit 3,25 Prozent;
 - c.[^37] für den Zeitraum vom 1. Januar 2004 bis zum 31. Dezember 2004: mindestens mit 2,25 Prozent;
 - d.[^38] für den Zeitraum vom 1. Januar 2005 bis zum 31. Dezember 2007: mindestens mit 2,5 Prozent;
 - e.[^39] für den Zeitraum vom 1. Januar 2008 bis zum 31. Dezember 2008: mindestens mit 2,75 Prozent;
@@ -678,7 +676,7 @@ Mit der Unabhängigkeit nicht vereinbar ist insbesondere:
 
 ###### Art. 35a[^122] Besondere Aufgaben bei Unterdeckung einer Vorsorgeeinrichtung (Art. 52c Abs. 1 und 2 BVG)[^123]
 
-- [tab] <sup>1</sup> Liegt eine Unterdeckung vor, so klärt die Revisionsstelle spätestens bei ihrer ordentlichen Prüfung ab, ob die Meldung an die Aufsichtsbehörde nach Artikel 44 erfolgt ist. Bei fehlender Meldung erstattet sie der Aufsichtsbehörde unverzüglich Bericht.[^124]
+<sup>1</sup> Liegt eine Unterdeckung vor, so klärt die Revisionsstelle spätestens bei ihrer ordentlichen Prüfung ab, ob die Meldung an die Aufsichtsbehörde nach Artikel 44 erfolgt ist. Bei fehlender Meldung erstattet sie der Aufsichtsbehörde unverzüglich Bericht.[^124]
 
 <sup>2</sup>
 
@@ -775,7 +773,7 @@ Vorsorgeeinrichtungen im System der Vollkapitalisierung sowie Vorsorgeeinrichtun
 
 - a. über die Unterdeckung, insbesondere über deren Ausmass und die Ursachen. Die Meldung an die Aufsichtsbehörde muss spätestens dann erfolgen, wenn die Unterdeckung gemäss Anhang aufgrund der Jahresrechnung ausgewiesen ist;
 - b. über die zur Behebung der Unterdeckung ergriffenen Massnahmen und über den Zeitraum, in welchem die Unterdeckung voraussichtlich behoben werden kann;
-- a. über die Umsetzung des Massnahmenkonzepts und über die Wirksamkeit der Massnahmen. Diese Information muss periodisch erfolgen.
+- c. über die Umsetzung des Massnahmenkonzepts und über die Wirksamkeit der Massnahmen. Diese Information muss periodisch erfolgen.
 
 <sup>3</sup> Bei Unterschreitung des Mindestzinssatzes nach Artikel 65*d* Absatz 4 BVG muss die Vorsorgeeinrichtung zusätzlich darlegen, dass die Massnahmen nach Artikel 65*d* Absatz 3 Buchstaben a und b BVG für die Behebung der Unterdeckung ungenügend sind.
 
@@ -1009,8 +1007,8 @@ Als Anlagen für das Vermögen einer Vorsorgeeinrichtung sind zulässig:
 - c. Immobilien im Allein- oder Miteigentum, einschliesslich Bauten im Baurecht sowie Bauland;
 - d. Beteiligungen an Gesellschaften wie Aktien und Partizipationsscheine, ähnliche Wertschriften wie Genussscheine, sowie Genossenschaftsanteilscheine; Beteiligungen an Gesellschaften und ähnlichen Wertschriften sind zugelassen, wenn sie an einer Börse kotiert sind oder an einem anderen geregelten, dem Publikum offenstehenden Markt gehandelt werden;
 - d<sup>bis</sup>.[^187] Anlagen in Infrastrukturen;
-- [tab]
-  d<sup>ter</sup>.[^188]Anlagen in nicht kotierten Forderungen gegenüber Schuldnern (*Private Debt*) oder in Beteiligungen an nicht kotierten Gesellschaften (*Private Equity*), die:
+- d<sup>ter</sup>.[^188]
+  Anlagen in nicht kotierten Forderungen gegenüber Schuldnern (*Private Debt*) oder in Beteiligungen an nicht kotierten Gesellschaften (*Private Equity*), die:
   - 1. ihren Sitz in der Schweiz haben, und
   - 2. in der Schweiz operativ tätig sind;
 - e.[^189] alternative Anlagen wie solche in Hedge Funds, Private Equity, Insurance Linked Securities und Rohstoffen.
@@ -1083,19 +1081,13 @@ Anlagen in Beteiligungen nach Artikel 53 Absatz 1 Buchstabe d dürfen sich bezog
 
 Für die einzelnen Anlagekategorien gelten bezogen auf das Gesamtvermögen folgende Begrenzungen:
 
-a.[^202] 50 Prozent: für schweizerische Grundpfandtitel auf Immobilien, Bauten im Baurecht sowie Bauland; diese dürfen höchstens zu 80 Prozent des Verkehrswertes belehnt sein; Pfandbriefe werden wie Grundpfandtitel behandelt;
-
-b. 50 Prozent: für Anlagen in Aktien;
-
-c. 30 Prozent: für Anlagen in Immobilien, wovon maximal ein Drittel im Ausland;
-
-d. 15 Prozent: für alternative Anlagen;
-
-e. 30 Prozent: für Fremdwährungen ohne Währungssicherung;
-
-f.[^203] 10 Prozent: für Anlagen in Infrastruktur;
-
-g.[^204] 5 Prozent: für Anlagen nach Artikel 53 Absatz 1 Buchstabe d<sup>ter</sup>.
+- a.[^202] 50 Prozent: für schweizerische Grundpfandtitel auf Immobilien, Bauten im Baurecht sowie Bauland; diese dürfen höchstens zu 80 Prozent des Verkehrswertes belehnt sein; Pfandbriefe werden wie Grundpfandtitel behandelt;
+- b. 50 Prozent: für Anlagen in Aktien;
+- c. 30 Prozent: für Anlagen in Immobilien, wovon maximal ein Drittel im Ausland;
+- d. 15 Prozent: für alternative Anlagen;
+- e. 30 Prozent: für Fremdwährungen ohne Währungssicherung;
+- f.[^203] 10 Prozent: für Anlagen in Infrastruktur;
+- g.[^204] 5 Prozent: für Anlagen nach Artikel 53 Absatz 1 Buchstabe d<sup>ter</sup>.
 
 ###### Art. 56[^205] Kollektive Anlagen (Art. 71 Abs. 1 BVG)
 
@@ -1283,7 +1275,7 @@ Für die nachfolgend aufgeführten Jahrgänge und deren ordentliches Rentenalter
 
 ## 1c. Abschnitt:[^245] Ausführungsbestimmung zu Buchstabe a Buchstaben a–d der Übergangsbestimmungen der Änderung vom 17. Dezember 2021 des AHVG
 
-**Art. 62**d
+###### Art. 62d
 
 Das in Buchstabe a Buchstaben a–d der Übergangsbestimmungen der Änderung vom 17. Dezember 2021[^246] des Bundesgesetzes vom 20. Dezember 1946[^247] über die Alters- und Hinterlassenenversicherung festgelegte Referenzalter gilt auch als BVG-Referenzalter der Frauen.
 
@@ -1413,10 +1405,10 @@ Wobei für Vk gilt: Versicherungstechnisch notwendiges Vorsorgekapital per Bilan
 [^18]: Fassung gemäss Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4279 4653).
 [^19]: SR 823.11
 [^20]: Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4279 4653).
-[^21]: Fassung gemäss Ziff. I der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 609).
+[^21]: Fassung gemäss Ziff. I der V vom 28. Aug. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 469).
 [^22]: Fassung gemäss Anhang Ziff. 3 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
 [^23]: SR 831.20
-[^24]: Fassung gemäss Ziff. I der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 609).
+[^24]: Fassung gemäss Ziff. I der V vom 28. Aug. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 469).
 [^25]: Fassung gemäss Anhang Ziff. 1 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
 [^26]: SR 837.0
 [^27]: Aufgehoben durch Ziff. I der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4279 4653).

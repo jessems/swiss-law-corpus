@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/543_543_543"
 title: "Ordinanza del 18 aprile 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (OPP 2)"
 short: "OPP 2"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20240101-it-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20250101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla previdenza professionale per la vecchiaia,<br>i superstiti e 
 
 (OPP 2)
 
-del 18 aprile 1984 (Stato 1° gennaio 2024)
+del 18 aprile 1984 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -171,7 +171,7 @@ Nel suo regolamento l’istituto di previdenza può derogare al salario determin
 
 ###### Art. 3a[^20] Importo minimo del salario assicurato (art. 8 LPP)
 
-<sup>1</sup> Per le persone che sottostanno all’assicurazione obbligatoria ai sensi dell’articolo 2 LPP e che percepiscono da un datore di lavoro un salario determinante AVS superiore a 22 050 franchi, deve essere assicurato un importo di almeno 3675 franchi.[^21]
+<sup>1</sup> Per le persone che sottostanno all’assicurazione obbligatoria ai sensi dell’articolo 2 LPP e che percepiscono da un datore di lavoro un salario determinante AVS superiore a 22 680 franchi, deve essere assicurato un importo di almeno 3780 franchi.[^21]
 
 <sup>2</sup> Il salario minimo assicurato secondo il capoverso 1 vale anche per l’assicurazione obbligatoria di persone per le quali gli importi limite sono ridotti conformemente all’articolo 4.
 
@@ -185,10 +185,10 @@ Gli importi limite di cui agli articoli 2, 7, 8 e 46 LPP sono aumentati come seg
 
 | Importi precedenti <br>in fr. | Nuovi importi <br>in fr. |
 |---|---|
-| 21 510 | 22 050 |
-| 25 095 | 25 725 |
-| 86 040 | 88 200 |
-| 3 585 | 3675 |
+| 22 050 | 22 680 |
+| 25 725 | 26 460 |
+| 88 200 | 90 720 |
+| 3 675 | 3 780 |
 
 ###### Art. 6[^25] Inizio dell’assicurazione (art. 10 cpv. 1 LPP)
 
@@ -318,7 +318,7 @@ L’istituto di previdenza o di libero passaggio determina la quota dell’avere
 
 <sup>1</sup> In caso di scioglimento dei contratti tra gli istituti di assicurazione e gli istituti di previdenza che soggiacciono alla LFLP, la riserva matematica corrisponde all’importo che l’istituto di assicurazione esigerebbe dall’istituto di previdenza per concludere un nuovo contratto concernente lo stesso effettivo di assicurati e di titolari di rendite nello stesso momento e per le stesse prestazioni. Le spese derivanti dalla conclusione di un nuovo contratto non sono conteggiate. Il tasso d’interesse tecnico corrisponde al massimo al tasso più elevato secondo l’articolo 8 OLP[^57].
 
-<sup>2</sup> Gli istituti di assicurazione operanti nel settore della previdenza professionale regolano il calcolo della riserva matematica conformemente al capoverso 1 e sottopongono il suo disciplinamento all’approvazione dell'Autorità federale di vigilanza dei mercati finanziari[^58].
+<sup>2</sup> Gli istituti di assicurazione operanti nel settore della previdenza professionale regolano il calcolo della riserva matematica conformemente al capoverso 1 e sottopongono il suo disciplinamento all’approvazione dell’Autorità federale di vigilanza dei mercati finanziari[^58].
 
 <sup>3</sup> L’istituto di previdenza che trasferisce beneficiari di rendite a un altro istituto di previdenza comunica a quest’ultimo ogni informazione necessaria al calcolo e al versamento delle prestazioni.
 
@@ -452,7 +452,7 @@ Se l’assicurato ha raggiunto l’età di riferimento, l’istituto di previden
 
 ###### Art. 25[^82] Riduzione delle prestazioni dell’assicurazione contro gli infortuni e dell’assicurazione militare[^83] (art. 34a LPP)
 
-<sup>1</sup> ...[^84]
+<sup>1</sup> …[^84]
 
 <sup>2</sup> L’istituto di previdenza non è tenuto a compensare il rifiuto o la riduzione di prestazioni dell’assicurazione contro gli infortuni o dell’assicurazione militare se queste assicurazioni hanno ridotto o rifiutato prestazioni fondandosi sugli articoli 21 della legge federale del 6 ottobre 2000[^85] sulla parte generale del diritto delle assicurazioni sociali (LPGA), 37 e 39 della LAINF[^86], o 65 e 66 LAM[^87].[^88]
 
@@ -899,7 +899,7 @@ Possono essere incaricate di amministrare il patrimonio soltanto le persone o is
 - i.[^171] i datori di lavoro che amministrano il patrimonio del loro istituto di previdenza;
 - j.[^172] le associazioni di datori di lavoro e le associazioni di salariati che amministrano il patrimonio dell’istituto di previdenza della loro associazione.
 
-<sup>5</sup> <sup>a</sup><sup>7</sup> ...[^173]
+<sup>5</sup> a <sup>7</sup> …[^173]
 
 ###### Art. 48g Verifica dell’integrità e della lealtà dei responsabili (art. 51b cpv. 1 LPP)
 
@@ -920,8 +920,6 @@ Possono essere incaricate di amministrare il patrimonio soltanto le persone o is
 <sup>2</sup> Sono considerate persone vicine in particolare il coniuge, il partner registrato, il partner convivente, i parenti fino al secondo grado e, per le persone giuridiche, gli aventi economicamente diritto.
 
 ###### Art. 48j Affari per conto proprio (art. 53a lett. a LPP)
-
-<sup>1</sup>
 
 Le persone e le istituzioni incaricate di amministrare il patrimonio devono agire nell’interesse dell’istituto. In particolare, non sono autorizzate a:
 
@@ -1381,67 +1379,68 @@ Allegato
 
 [Bild]
 
-- Pp corrisponde a: Tutti gli attivi alla data di chiusura del bilancio a valori di mercato, al netto degli obblighi, del conto terzi e delle riserve di contributi del datore di lavoro per le quali non vi è un accordo di rinuncia all’utilizzazione. È determinante il patrimonio di previdenza effettivo risultante dalla situazione finanziaria reale conformemente all’articolo 47 capoverso 2. La riserva di contributi dei datori di lavoro con rinuncia all’utilizzazione (RCDL con rinuncia all’utilizzazione), le riserve di fluttuazione e le riserve di fluttuazione nella ripartizione devono essere aggiunte al patrimonio di previdenza disponibile.
-- Cp corrisponde a: Capitale di previdenza attuariale necessario nel giorno di chiusura del bilancio (capitali a risparmio e capitali di copertura), compresi i necessari consolidamenti (p. es. in ragione dell’aumento della speranza di vita).
+Pp corrisponde a: Tutti gli attivi alla data di chiusura del bilancio a valori di mercato, al netto degli obblighi, del conto terzi e delle riserve di contributi del datore di lavoro per le quali non vi è un accordo di rinuncia all’utilizzazione. È determinante il patrimonio di previdenza effettivo risultante dalla situazione finanziaria reale conformemente all’articolo 47 capoverso 2. La riserva di contributi dei datori di lavoro con rinuncia all’utilizzazione (RCDL con rinuncia all’utilizzazione), le riserve di fluttuazione e le riserve di fluttuazione nella ripartizione devono essere aggiunte al patrimonio di previdenza disponibile.
+
+Cp corrisponde a: Capitale di previdenza attuariale necessario nel giorno di chiusura del bilancio (capitali a risparmio e capitali di copertura), compresi i necessari consolidamenti (p. es. in ragione dell’aumento della speranza di vita).
 
 <sup>2</sup> Se il grado di copertura così calcolato è inferiore al 100 per cento, vi è copertura insufficiente ai sensi dell’articolo 44 capoverso 1.
 
 [^1]: RS 831.40
 [^2]: RS 831.42
 [^3]: RS 210
-[^4]: Nuovo testo giusta il n. I dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
-[^5]: Introdotto dal n. I dell’O del 10 giu. 2005, in vigore dal 1° gen. 2006 (RU 2005 4279).
-[^6]: Introdotto dal n. I dell’O del 30 ago. 2017, in vigore dal 1° ott. 2017 (RU 2017 5021).
-[^7]: Nuovo testo giusta il n. I dell’O del 30 ago. 2017, in vigore dal 1° ott. 2017 (RU 2017 5021).
+[^4]: Nuovo testo giusta la cifra I dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
+[^5]: Introdotto dalla cifra I dell’O del 10 giu. 2005, in vigore dal 1° gen. 2006 (RU 2005 4279).
+[^6]: Introdotto dalla cifra I dell’O del 30 ago. 2017, in vigore dal 1° ott. 2017 (RU 2017 5021).
+[^7]: Nuovo testo giusta la cifra I dell’O del 30 ago. 2017, in vigore dal 1° ott. 2017 (RU 2017 5021).
 [^8]: Vedi anche la lett. c delle disp. fin della mod. del 10 giu. 2005 alla fine del presente testo.
-[^9]: Nuovo testo del primo e secondo per. giusta il n. I 2 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, in vigore dal 1° ott. 2020 (RU 2020 3755).
+[^9]: Nuovo testo del primo e secondo per. giusta la cifra I n. 2 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, in vigore dal 1° ott. 2020 (RU 2020 3755).
 [^10]: Vedi anche la lett. d delle disp. fin della mod. del 10 giu. 2005 alla fine del presente testo.
 [^11]: Originario Cap. 1.
 [^12]: Originario art. 1.
-[^13]: Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3551).
-[^14]: Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3551).
+[^13]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3551).
+[^14]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3551).
 [^15]: Nuovo testo giusta l’all. n. 2 dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^16]: Nuovo testo giusta il n. I 3 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
-[^17]: Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3551).
-[^18]: Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
+[^16]: Nuovo testo giusta la cifra I n. 3 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
+[^17]: Introdotto dalla cifra I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3551).
+[^18]: Nuovo testo giusta la cifra I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
 [^19]: RS 823.11
-[^20]: Introdotto dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
-[^21]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 609).
+[^20]: Introdotto dalla cifra I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
+[^21]: Nuovo testo giusta la cifra I dell’O del 28 ago. 2024, in vigore dal 1° gen. 2025 (RU 2024 469).
 [^22]: Nuovo testo giusta l’all. n. 3 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^23]: RS 831.20
-[^24]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 609).
+[^24]: Nuovo testo giusta la cifra I dell’O del 28 ago. 2024, in vigore dal 1° gen. 2025 (RU 2024 469).
 [^25]: Nuovo testo giusta l’all. n. 1 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^26]: RS 837.0
-[^27]: Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4279, 4653).
-[^28]: Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
-[^29]: Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
-[^30]: Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^31]: Nuova espr. giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^32]: Introdotto dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
-[^33]: Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^34]: Nuovo testo giusta il n. I dell’O del 9 dic. 1996, in vigore dal 1° lug. 1997 (RU 1996 3452).
-[^35]: Nuovo testo giusta il n. I dell’O del 23 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3904).
-[^36]: Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° gen. 2005 (RU 2004 4249).
-[^37]: Introdotta dal n. I dell’O del 10 set.. 2003 (RU 2003 3523). Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° gen. 2005 (RU 2004 4249).
-[^38]: Introdotta dal n. I dell’O del 1° set. 2004 (RU 2004 4249). Nuovo testo giusta il n. I dell’O del 5 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4441).
-[^39]: Introdotta dal n. I dell’O del 5 set. 2007 (RU 2007 4441). Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5189).
-[^40]: Introdotta dal n. I dell’O del 22 ott. 2008 (RU 2008 5189). Nuovo testo giusta il n. I dell’O del 2 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5035).
-[^41]: Introdotta dal n. I dell’O del 2 nov. 2011 (RU 2011 5035). Nuovo testo giusta il n. I dell’O del 30 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4141).
-[^42]: Introdotta dal n. I dell’O del 30 ott. 2013 (RU 2013 4141). Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4435).
-[^43]: Introdotta dal n. I dell’O del 28 ott. 2015 (RU 2015 4435). Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4179).
-[^44]: Introdotta dal n. I dell’O del 26 ott. 2016 (RU 2016 4179). Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 652).
-[^45]: Introdotta dal n. I dell’O del 1° nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 652).
-[^46]: Introdotti dal n. I dell’O del 23 ott. 2002 (RU 2002 3904). Abrogati dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4279, 4653).
+[^27]: Abrogato dalla cifra I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4279, 4653).
+[^28]: Nuovo testo giusta la cifra I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
+[^29]: Nuovo testo giusta la cifra I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
+[^30]: Nuovo testo giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^31]: Nuova espr. giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^32]: Introdotto dalla cifra I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
+[^33]: Nuovo testo giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^34]: Nuovo testo giusta la cifra I dell’O del 9 dic. 1996, in vigore dal 1° lug. 1997 (RU 1996 3452).
+[^35]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3904).
+[^36]: Nuovo testo giusta la cifra I dell’O del 1° set. 2004, in vigore dal 1° gen. 2005 (RU 2004 4249).
+[^37]: Introdotta dalla cifra I dell’O del 10 set.. 2003 (RU 2003 3523). Nuovo testo giusta la cifra I dell’O del 1° set. 2004, in vigore dal 1° gen. 2005 (RU 2004 4249).
+[^38]: Introdotta dalla cifra I dell’O del 1° set. 2004 (RU 2004 4249). Nuovo testo giusta la cifra I dell’O del 5 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4441).
+[^39]: Introdotta dalla cifra I dell’O del 5 set. 2007 (RU 2007 4441). Nuovo testo giusta la cifra I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5189).
+[^40]: Introdotta dalla cifra I dell’O del 22 ott. 2008 (RU 2008 5189). Nuovo testo giusta la cifra I dell’O del 2 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5035).
+[^41]: Introdotta dalla cifra I dell’O del 2 nov. 2011 (RU 2011 5035). Nuovo testo giusta la cifra I dell’O del 30 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4141).
+[^42]: Introdotta dalla cifra I dell’O del 30 ott. 2013 (RU 2013 4141). Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4435).
+[^43]: Introdotta dalla cifra I dell’O del 28 ott. 2015 (RU 2015 4435). Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4179).
+[^44]: Introdotta dalla cifra I dell’O del 26 ott. 2016 (RU 2016 4179). Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 652).
+[^45]: Introdotta dalla cifra I dell’O del 1° nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 652).
+[^46]: Introdotti dalla cifra I dell’O del 23 ott. 2002 (RU 2002 3904). Abrogati dalla cifra I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4279, 4653).
 [^47]: Vedi anche le disp. fin. della mod. del 18 ago. 2004 alla fine del presente testo.
-[^48]: Nuovo testo giusta il n. I dell’O del 9 dic. 1996, in vigore dal 1° lug. 1997 (RU 1996 3452).
+[^48]: Nuovo testo giusta la cifra I dell’O del 9 dic. 1996, in vigore dal 1° lug. 1997 (RU 1996 3452).
 [^49]: Nuovo testo giusta l’all. n. 7 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^50]: Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
+[^50]: Nuovo testo giusta la cifra I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
 [^51]: Nuovo testo giusta l’all. n. 3 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^52]: Introdotto dal n. I dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
-[^53]: Introdotto dal n. I dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
-[^54]: Nuovo testo giusta il n. I dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
+[^52]: Introdotto dalla cifra I dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
+[^53]: Introdotto dalla cifra I dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
+[^54]: Nuovo testo giusta la cifra I dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
 [^55]: RS 831.425
-[^56]: Introdotta dal n. I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004 (RU 2004 1709).
+[^56]: Introdotta dalla cifra I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004 (RU 2004 1709).
 [^57]: RS 831.425
 [^58]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
 [^59]: Introdotto dall’all. n. 6 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
@@ -1449,12 +1448,12 @@ Allegato
 [^61]: Introdotto dall’all. n. 6 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
 [^62]: Originaria avanti art. 17.
 [^63]: Vedi anche le disp. fin. della mod. del 18 ago. 2004 alla fine del presente testo.
-[^64]: Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
-[^65]: Nuovo testo giusta il n. I dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
-[^66]: Nuovo testo giusta il n. I dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
+[^64]: Nuovo testo giusta la cifra I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
+[^65]: Nuovo testo giusta la cifra I dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
+[^66]: Nuovo testo giusta la cifra I dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
 [^67]: RS 211.231
-[^68]: Introdotto dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
-[^69]: Abrogati dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4279, 4653).
+[^68]: Introdotto dalla cifra I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
+[^69]: Abrogati dalla cifra I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4279, 4653).
 [^70]: Nuovo testo giusta l’all. n. 1 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^71]: Nuovo testo giusta l’all. n. 1 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^72]: Nuovo testo giusta l’all. n. 7 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
@@ -1467,176 +1466,176 @@ Allegato
 [^79]: RS 833.1
 [^80]: Nuovo testo giusta l’all. n. 7 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^81]: Nuovo testo giusta l’all. n. 7 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^82]: Nuovo testo giusta il n. I dell’O del 28 ott. 1992, in vigore dal 1° gen. 1993 (RU 1992 2234).
+[^82]: Nuovo testo giusta la cifra I dell’O del 28 ott. 1992, in vigore dal 1° gen. 1993 (RU 1992 2234).
 [^83]: Nuovo testo giusta l’all. n. 1 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^84]: Abrogato dall’all. n. 1 dell’O del 9 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4393).
 [^85]: RS 830.1
 [^86]: RS 832.20
 [^87]: RS 833.1
-[^88]: Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
-[^89]: Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4279, 4653).
+[^88]: Nuovo testo giusta la cifra I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
+[^89]: Abrogato dalla cifra I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4279, 4653).
 [^90]: Originario art. 27.
-[^91]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3729).
-[^92]: Originario art. 25a. Introdotto dal n. I dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
+[^91]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3729).
+[^92]: Originario art. 25a. Introdotto dalla cifra I dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
 [^93]: Nuovo testo giusta l’all. n. 7 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^94]: Nuovo testo giusta l’all. n. 7 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^95]: Originario art. 25b. Introdotto dal n. I dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
+[^95]: Originario art. 25b. Introdotto dalla cifra I dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
 [^96]: Nuovo testo giusta l’all. n. 7 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^97]: Nuovo testo giusta l’all. n. 7 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^98]: Introdotta dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
+[^98]: Introdotta dalla cifra I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
 [^99]: Nuovo testo giusta l’all. n. 2 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5149).
-[^100]: Nuovo testo giusta il n. I 3 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
-[^101]: Introdotto dal n. II 4 dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^100]: Nuovo testo giusta la cifra I 3 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
+[^101]: Introdotto dalla cifra II 4 dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
 [^102]: RS 830.1
 [^103]: Nuovo testo giusta l’all. n. 2 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5149).
 [^104]: RS 830.1
 [^105]: Nuovo testo giusta l’all. n. 2 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5149).
-[^106]: Introdotta dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
+[^106]: Introdotta dalla cifra I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
 [^107]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giugno 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^108]: Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^109]: Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
-[^110]: Introdotto dal n. I dell’O del 27 ott. 2004 (RU 2004 4643) Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^111]: Nuovo testo giusta il n. I dell’O del 1° apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1667).
-[^112]: Nuovo testo giusta il n. I dell’O del 1° apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1667).
-[^113]: Nuovo testo giusta il n. I dell’O del 1° apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1667).
-[^114]: Introdotta dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
-[^115]: Nuovo testo giusta il n. I dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
-[^116]: Nuovo testo giusta il n. I dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
-[^117]: Nuovo testo giusta il n. I 3 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
-[^118]: Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^119]: Tit. introdotto dal n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^120]: Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^121]: Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^122]: Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
-[^123]: Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^124]: Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^125]: Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^126]: Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^108]: Nuovo testo giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^109]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
+[^110]: Introdotto dalla cifra I dell’O del 27 ott. 2004 (RU 2004 4643) Nuovo testo giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^111]: Nuovo testo giusta la cifra I dell’O del 1° apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1667).
+[^112]: Nuovo testo giusta la cifra I dell’O del 1° apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1667).
+[^113]: Nuovo testo giusta la cifra I dell’O del 1° apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1667).
+[^114]: Introdotta dalla cifra I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
+[^115]: Nuovo testo giusta la cifra I dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
+[^116]: Nuovo testo giusta la cifra I dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
+[^117]: Nuovo testo giusta la cifra I n. 3 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
+[^118]: Nuovo testo giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^119]: Introdotto dalla cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^120]: Nuovo testo giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^121]: Nuovo testo giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^122]: Introdotto dalla cifra I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
+[^123]: Nuovo testo giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^124]: Nuovo testo giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^125]: Nuovo testo giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^126]: Nuovo testo giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
 [^127]: RS 221.302
-[^128]: Originaria Sez. 2. Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^129]: Abrogato dal n. I dell’O del 10 e 22 giu. 2011, con effetto dal 1° gen. 2012 (RU 2011 3435).
-[^130]: Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4279, 4653).
-[^131]: Abrogato dal n. I dell’O del 10 e 22 giu. 2011, con effetto dal 1° gen. 2012 (RU 2011 3435).
-[^132]: Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^133]: Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^134]: Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
-[^135]: Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^136]: Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° gen. 2006 (RU 2005 4279).
-[^137]: Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
-[^138]: Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^139]: Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^140]: Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
-[^141]: Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
-[^142]: Originario art. 44a. Introdotto dal n. I dell’O del 23 ott. 2002 (RU 2002 3904). Abrogato dal n. I dell’O del 10 e 22 giu. 2011, con effetto dal 1° gen. 2012 (RU 2011 3435).
-[^143]: Abrogato dal n. I dell’O del 10 e 22 giu. 2011, con effetto dal 1° ago. 2011 (RU 2011 3435).
-[^144]: Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3435).
-[^145]: Nuovo testo giusta il n. I dell’O del 24 apr. 1996, in vigore dal 1° lug. 1996 (RU 1996 1494).
-[^146]: Nuovo testo giusta il n. I dell’O del 24 apr. 1996, in vigore dal 1° lug. 1996 (RU 1996 1494).
-[^147]: Nuovo testo giusta il n. I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004 (RU 2004 1709).
-[^148]: Nuovo testo giusta il n. I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004 (RU 2004 1709).
+[^128]: Originaria Sez. 2. Nuovo testo giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^129]: Abrogato dalla cifra I dell’O del 10 e 22 giu. 2011, con effetto dal 1° gen. 2012 (RU 2011 3435).
+[^130]: Abrogato dalla cifra I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4279, 4653).
+[^131]: Abrogato dalla cifra I dell’O del 10 e 22 giu. 2011, con effetto dal 1° gen. 2012 (RU 2011 3435).
+[^132]: Nuovo testo giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^133]: Nuovo testo giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^134]: Introdotto dalla cifra I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
+[^135]: Nuovo testo giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^136]: Nuovo testo giusta la cifra I dell’O del 10 giu. 2005, in vigore dal 1° gen. 2006 (RU 2005 4279).
+[^137]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
+[^138]: Nuovo testo giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^139]: Nuovo testo giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^140]: Introdotto dalla cifra I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
+[^141]: Introdotto dalla cifra I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
+[^142]: Originario art. 44a. Introdotto dalla cifra I dell’O del 23 ott. 2002 (RU 2002 3904). Abrogato dalla cifra I dell’O del 10 e 22 giu. 2011, con effetto dal 1° gen. 2012 (RU 2011 3435).
+[^143]: Abrogato dalla cifra I dell’O del 10 e 22 giu. 2011, con effetto dal 1° ago. 2011 (RU 2011 3435).
+[^144]: Nuovo testo giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3435).
+[^145]: Nuovo testo giusta la cifra I dell’O del 24 apr. 1996, in vigore dal 1° lug. 1996 (RU 1996 1494).
+[^146]: Nuovo testo giusta la cifra I dell’O del 24 apr. 1996, in vigore dal 1° lug. 1996 (RU 1996 1494).
+[^147]: Nuovo testo giusta la cifra I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004 (RU 2004 1709).
+[^148]: Nuovo testo giusta la cifra I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004 (RU 2004 1709).
 [^149]: Indirizzo per l’ordinazione: Verlag SKV, Hans Huber-Strasse 4, Casella postale 687, 8027 Zurigo; www.verlagskv.ch
-[^150]: Nuovo testo giusta il n. I dell’O del 13 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4143).
+[^150]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4143).
 [^151]: RS 220
-[^152]: Nuovo testo giusta il n. I 2 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, in vigore dal 1° ott. 2020 (RU 2020 3755).
+[^152]: Nuovo testo giusta la cifra I n. 2 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, in vigore dal 1° ott. 2020 (RU 2020 3755).
 [^153]: Nuovo testo giusta l’all. n. 6 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^154]: Introdotto dal n. I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004 (RU 2004 1709).
-[^155]: Introdotta dal n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^156]: Introdotta dal n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^157]: Introdotta dal n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^158]: Introdotto dal n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^159]: Introdotta dal n. I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004 (RU 2004 1709).
-[^160]: Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3435).
-[^161]: Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^162]: Abrogato dal n. I dell’O del 10 e 22 giu. 2011, con effetto dal 1° gen. 2012 (RU 2011 3435).
-[^163]: Introdotto dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
-[^164]: Introdotta dal n. I dell’O del 18 ago. 2004 (RU 2004 4279, 4653). Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3435). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^165]: Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1349).
+[^154]: Introdotto dalla cifra I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004 (RU 2004 1709).
+[^155]: Introdotta dalla cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^156]: Introdotta dalla cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^157]: Introdotta dalla cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^158]: Introdotto dalla cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^159]: Introdotta dalla cifra I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004 (RU 2004 1709).
+[^160]: Nuovo testo giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3435).
+[^161]: Nuovo testo giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^162]: Abrogato dalla cifra I dell’O del 10 e 22 giu. 2011, con effetto dal 1° gen. 2012 (RU 2011 3435).
+[^163]: Introdotto dalla cifra I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
+[^164]: Introdotta dalla cifra I dell’O del 18 ago. 2004 (RU 2004 4279, 4653). Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3435). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^165]: Nuovo testo giusta la cifra I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1349).
 [^166]: RS 952.0
-[^167]: Nuovo testo giusta l’all. 1 n. II 7 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^167]: Nuovo testo giusta l’all. 1 cifra II n. 7 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
 [^168]: RS 954.1
-[^169]: Nuovo testo giusta l’all. 1 n. II 7 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^169]: Nuovo testo giusta l’all. 1 cifra II n. 7 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
 [^170]: RS 961.01
-[^171]: Introdotta dall’all. 1 n. II 7 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^172]: Introdotta dall’all. 1 n. II 7 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^173]: Abrogati dall’all. 1 n. II 7 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^171]: Introdotta dall’all. 1 cifra II n. 7 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^172]: Introdotta dall’all. 1 cifra II n. 7 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^173]: Abrogati dall’all. 1 cifra II n. 7 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
 [^174]: RS 831.435.1
-[^175]: Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
-[^176]: Nuovo testo giusta il n. I dell’O del 6 giu. 2014, in vigore dal 1° lug. 2014 (RU 2014 1585).
-[^177]: Introdotto dal n. I dell’O del 24 apr. 1996 (RU 1996 1494). Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
-[^178]: Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^179]: Nuovo testo giusta il n. I dell’O del 20 mar. 2000, in vigore dal 1° apr. 2000 (RU 2000 1265).
-[^180]: Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
-[^181]: Nuovo testo giusta il n. I dell’O del 6 giu. 2014, in vigore dal 1° lug. 2014 (RU 2014 1585).
-[^182]: Nuovo testo giusta il n. I dell’O del 30 ago. 2017, in vigore dal 1° ott. 2017 (RU 2017 5021).
-[^183]: Introdotto dal n. I dell’O del 19 set. 2008 (RU 2008 4651). Nuovo testo giusta il n. I dell’O del 6 giu. 2014, in vigore dal 1° lug. 2014 (RU 2014 1585).
-[^184]: Introdotto dal n. I dell’O del 30 ago. 2017, in vigore dal 1° ott. 2017 (RU 2017 5021).
-[^185]: Introdotto dal n. I dell’O del 19 set. 2008 (RU 2008 4651). Nuovo testo giusta il n. I dell’O del 30 ago. 2017, in vigore dal 1° ott. 2017 (RU 2017 5021).
-[^186]: Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
-[^187]: Nuovo testo giusta il n. I dell’O del 6 giu. 2014, in vigore dal 1° lug. 2014 (RU 2014 1585).
-[^188]: Introdotta dal n. I 2 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, in vigore dal 1° ott. 2020 (RU 2020 3755).
-[^189]: Introdotta dal n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 794).
-[^190]: Nuovo testo giusta il n. I 2 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, in vigore dal 1° ott. 2020 (RU 2020 3755).
-[^191]: Per. introdotto dal n. I 2 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale (RU 2020 3755). Nuovo testo del per. giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 794).
-[^192]: Introdotto dal n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 794).
-[^193]: Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 794).
-[^194]: Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 794).
-[^195]: Introdotta dal n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 794).
+[^175]: Nuovo testo giusta la cifra I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
+[^176]: Nuovo testo giusta la cifra I dell’O del 6 giu. 2014, in vigore dal 1° lug. 2014 (RU 2014 1585).
+[^177]: Introdotto dalla cifra I dell’O del 24 apr. 1996 (RU 1996 1494). Nuovo testo giusta la cifra I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
+[^178]: Nuovo testo giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^179]: Nuovo testo giusta la cifra I dell’O del 20 mar. 2000, in vigore dal 1° apr. 2000 (RU 2000 1265).
+[^180]: Nuovo testo giusta la cifra I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
+[^181]: Nuovo testo giusta la cifra I dell’O del 6 giu. 2014, in vigore dal 1° lug. 2014 (RU 2014 1585).
+[^182]: Nuovo testo giusta la cifra I dell’O del 30 ago. 2017, in vigore dal 1° ott. 2017 (RU 2017 5021).
+[^183]: Introdotto dalla cifra I dell’O del 19 set. 2008 (RU 2008 4651). Nuovo testo giusta la cifra I dell’O del 6 giu. 2014, in vigore dal 1° lug. 2014 (RU 2014 1585).
+[^184]: Introdotto dalla cifra I dell’O del 30 ago. 2017, in vigore dal 1° ott. 2017 (RU 2017 5021).
+[^185]: Introdotto dalla cifra I dell’O del 19 set. 2008 (RU 2008 4651). Nuovo testo giusta la cifra I dell’O del 30 ago. 2017, in vigore dal 1° ott. 2017 (RU 2017 5021).
+[^186]: Introdotto dalla cifra I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
+[^187]: Nuovo testo giusta la cifra I dell’O del 6 giu. 2014, in vigore dal 1° lug. 2014 (RU 2014 1585).
+[^188]: Introdotta dalla cifra I n. 2 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, in vigore dal 1° ott. 2020 (RU 2020 3755).
+[^189]: Introdotta dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 794).
+[^190]: Nuovo testo giusta la cifra I n. 2 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, in vigore dal 1° ott. 2020 (RU 2020 3755).
+[^191]: Per. introdotto dalla cifra I n. 2 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale (RU 2020 3755). Nuovo testo del per. giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 794).
+[^192]: Introdotto dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 794).
+[^193]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 794).
+[^194]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 794).
+[^195]: Introdotta dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 794).
 [^196]: RS 951.31
-[^197]: Introdotto dal n. I dell’O del 30 ago. 2017, in vigore dal 1° ott. 2017 (RU 2017 5021). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^198]: Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
-[^199]: Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
-[^200]: Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
-[^201]: Introdotto dal n. I dell’O del 30 ago. 2017, in vigore dal 1° ott. 2017 (RU 2017 5021).
-[^202]: Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
-[^203]: Nuovo testo giusta il n. I dell’O del 6 giu. 2014, in vigore dal 1° lug. 2014 (RU 2014 1585).
-[^204]: Introdotta dal n. I 2 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, in vigore dal 1° ott. 2020 (RU 2020 3755).
-[^205]: Introdotta dal n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 794).
-[^206]: Nuovo testo giusta il n. I dell’O del 20 mar. 2000, in vigore dal 1° apr. 2000 (RU 2000 1265).
-[^207]: Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
-[^208]: Introdotta dal n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
-[^209]: Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
-[^210]: Introdotto dal n. I dell’O del 24 apr. 1996, in vigore dal 1° lug. 1996 (RU 1996 1494).
-[^211]: Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
-[^212]: Nuovo testo giusta il n. I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004 (RU 2004 1709).
-[^213]: Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
-[^214]: Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
-[^215]: Nuovo testo giusta il n. I dell’O del 1° giu. 1993, in vigore dal 1° lug. 1993 (RU 1993 1881).
-[^216]: Nuovo testo giusta il n. I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004 (RU 2004 1709).
-[^217]: Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
+[^197]: Introdotto dalla cifra I dell’O del 30 ago. 2017, in vigore dal 1° ott. 2017 (RU 2017 5021). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^198]: Nuovo testo giusta la cifra I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
+[^199]: Introdotto dalla cifra I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
+[^200]: Introdotto dalla cifra I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
+[^201]: Introdotto dalla cifra I dell’O del 30 ago. 2017, in vigore dal 1° ott. 2017 (RU 2017 5021).
+[^202]: Nuovo testo giusta la cifra I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
+[^203]: Nuovo testo giusta la cifra I dell’O del 6 giu. 2014, in vigore dal 1° lug. 2014 (RU 2014 1585).
+[^204]: Introdotta dalla cifra I n. 2 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, in vigore dal 1° ott. 2020 (RU 2020 3755).
+[^205]: Introdotta dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 794).
+[^206]: Nuovo testo giusta la cifra I dell’O del 20 mar. 2000, in vigore dal 1° apr. 2000 (RU 2000 1265).
+[^207]: Nuovo testo giusta la cifra I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
+[^208]: Introdotta dalla cifra I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
+[^209]: Nuovo testo giusta la cifra I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
+[^210]: Introdotto dalla cifra I dell’O del 24 apr. 1996, in vigore dal 1° lug. 1996 (RU 1996 1494).
+[^211]: Nuovo testo giusta la cifra I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
+[^212]: Nuovo testo giusta la cifra I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004 (RU 2004 1709).
+[^213]: Nuovo testo giusta la cifra I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
+[^214]: Introdotto dalla cifra I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
+[^215]: Nuovo testo giusta la cifra I dell’O del 1° giu. 1993, in vigore dal 1° lug. 1993 (RU 1993 1881).
+[^216]: Nuovo testo giusta la cifra I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004 (RU 2004 1709).
+[^217]: Nuovo testo giusta la cifra I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
 [^218]: RS 952.0
-[^219]: Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
-[^220]: Nuovo testo giusta il n. I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004 (RU 2004 1709).
-[^221]: Introdotto dal n. I dell’O del 1° giu. 1993, in vigore dal 1° lug. 1993 (RU 1993 1881).
-[^222]: Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^223]: Nuovo testo giusta il n. I dell’O del 24 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 975).
+[^219]: Nuovo testo giusta la cifra I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
+[^220]: Nuovo testo giusta la cifra I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004 (RU 2004 1709).
+[^221]: Introdotto dalla cifra I dell’O del 1° giu. 1993, in vigore dal 1° lug. 1993 (RU 1993 1881).
+[^222]: Nuovo testo giusta la cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^223]: Nuovo testo giusta la cifra I dell’O del 24 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 975).
 [^224]: RS 210
-[^225]: Abrogato dal n. I dell’O del 1° apr. 2009, con effetto dal 1° giu. 2009 (RU 2009 1667).
-[^226]: Introdotto dal n. I dell’O del 27 nov. 2000 (RU 2000 3086). Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° gen. 2006 (RU 2005 4279).
+[^225]: Abrogato dalla cifra I dell’O del 1° apr. 2009, con effetto dal 1° giu. 2009 (RU 2009 1667).
+[^226]: Introdotto dalla cifra I dell’O del 27 nov. 2000 (RU 2000 3086). Nuovo testo giusta la cifra I dell’O del 10 giu. 2005, in vigore dal 1° gen. 2006 (RU 2005 4279).
 [^227]: RS 831.461.3
 [^228]: Nuovo testo giusta l’all. n. 7 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^229]: Introdotto dall’all. n. 7 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^230]: Nuovo testo giusta il n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4587).
-[^231]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2909).
+[^230]: Nuovo testo giusta la cifra I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4587).
+[^231]: Introdotto dalla cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2909).
 [^232]: Originario art. 60b (RU 2005 5257).
-[^233]: Introdotto dal n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^233]: Introdotto dalla cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
 [^234]: RS 172.041.0
-[^235]: Introdotto dal n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^235]: Introdotto dalla cifra I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
 [^236]: Originario Cap. 5, avanti l’art. 61.
-[^237]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2909).
-[^238]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2909). Originario art. 60c (RU 2005 5257).
+[^237]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2909).
+[^238]: Introdotto dalla cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2909). Originario art. 60c (RU 2005 5257).
 [^239]: [RU 1988 97]
 [^240]: [RU 1988 382]
-[^241]: Introdotto dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
+[^241]: Introdotto dalla cifra I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
 [^242]: [RU 1988 382]
 [^243]: Le mod. possono essere consultate alla RU 1984 543.
-[^244]: Abrogato dal n. IV 50 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^245]: Introdotta dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
+[^244]: Abrogato dalla cifra IV n. 50 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^245]: Introdotta dalla cifra I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
 [^246]: RS 831.10
-[^247]: Introdotta dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
+[^247]: Introdotta dalla cifra I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
 [^248]: Introdotta dall’all. n. 7 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^249]: RU 2023 92
 [^250]: RS 831.10
-[^251]: RU 2002 3904. Abrogate dal n. IV 50 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^251]: RU 2002 3904. Abrogate dalla cifra IV n. 50 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 [^252]: RU 2004 1709
 [^253]: RU 2004 4279, 4653
 [^254]: RU 2005 4279

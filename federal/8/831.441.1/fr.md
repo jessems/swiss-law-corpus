@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/543_543_543"
 title: "Ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2)"
 short: "OPP 2"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20240101-fr-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20250101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la prévoyance professionnelle vieillesse, survivants et inval
 
 (OPP 2)
 
-du 18 avril 1984 (État le 1<sup>er</sup> janvier 2024)
+du 18 avril 1984 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -171,7 +171,7 @@ L’institution de prévoyance peut, dans son règlement, s’écarter comme il 
 
 ###### Art. 3a[^20] Montant minimal du salaire assuré (art. 8 LPP)
 
-<sup>1</sup> Pour les personnes qui sont assurées obligatoirement selon l’art. 2 LPP et qui perçoivent d’un même employeur un salaire AVS supérieur à 22 050 francs, un montant de 3675 francs au moins doit être assuré.[^21]
+<sup>1</sup> Pour les personnes qui sont assurées obligatoirement selon l’art. 2 LPP et qui perçoivent d’un même employeur un salaire AVS supérieur à 22 680 francs, un montant de 3780 francs au moins doit être assuré.[^21]
 
 <sup>2</sup> Le salaire assuré minimal prévu à l’al. 1 est aussi valable pour l’assurance obligatoire des personnes pour lesquelles les montants-limites ont été réduits conformément à l’art. 4.
 
@@ -185,10 +185,10 @@ Les montants-limites fixés aux art. 2, 7, 8 et 46 LPP sont adaptés comme suit:
 
 | Anciens montants<br>Francs | Nouveaux montants<br>Francs |
 |---|---|
-| 21 510 | 22 050 |
-| 25 095 | 25 725 |
-| 86 040 | 88 200 |
-| 3 585 | 3 675 |
+| 22 050 | 22 680 |
+| 25 725 | 26 460 |
+| 88 200 | 90 720 |
+| 3675 | 3780 |
 
 ###### Art. 6[^25] Début de l’assurance (art. 10, al. 1, LPP)
 
@@ -685,7 +685,8 @@ Dans son rapport annuel, il indique notamment:[^123]
 - a. si les placements concordent avec la capacité de risque de l’institution de prévoyance en découvert et si les art. 49*a*, 50 et 59 sont respectés. Les indications sur les placements auprès de l’employeur doivent être mises en évidence;
 - b. si les mesures destinées à résorber le découvert ont été décidées par l’organe compétent, avec l’avis de l’expert en matière de prévoyance professionnelle, si elles ont été mises en œuvre dans le cadre des dispositions légales et du concept de mesures, et si les obligations d’informer ont été respectées;
 - c. si l’efficacité des mesures destinées à résorber le découvert a été surveillée et si ces mesures ont été adaptées à l’évolution de la situation.
-- [tab] <sup>3</sup> Il signale à l’organe paritaire suprême les manquements constatés au niveau du concept de mesures.
+
+<sup>3</sup> Il signale à l’organe paritaire suprême les manquements constatés au niveau du concept de mesures.
 
 ###### Art. 36[^124] Rapports avec l’autorité de surveillance (art. 52c, 62, al. 1, et 62a LPP)
 
@@ -733,9 +734,11 @@ L’expert doit se conformer aux directives de l’autorité de surveillance dan
 
 ###### Art. 41a[^132] Tâches particulières en cas de découvert d’une institution de prévoyance (art. 52e et 65d LPP)[^133]
 
-- [tab] <sup>1</sup> En cas de découvert, l’expert établit chaque année un rapport actuariel.
-- [tab] <sup>2</sup> Il indique notamment dans ce rapport si les mesures prises par l’organe compétent pour résorber le découvert correspondent aux conditions énoncées à l’art. 65*d* LPP et dans quelle mesure elles ont été efficaces.
-- [tab] <sup>3</sup> Il rédige un rapport à l’attention de l’autorité de surveillance si une institution de prévoyance ne prend pas de mesures ou prend des mesures insuffisantes pour résorber le découvert.
+<sup>1</sup> En cas de découvert, l’expert établit chaque année un rapport actuariel.
+
+<sup>2</sup> Il indique notamment dans ce rapport si les mesures prises par l’organe compétent pour résorber le découvert correspondent aux conditions énoncées à l’art. 65*d* LPP et dans quelle mesure elles ont été efficaces.
+
+<sup>3</sup> Il rédige un rapport à l’attention de l’autorité de surveillance si une institution de prévoyance ne prend pas de mesures ou prend des mesures insuffisantes pour résorber le découvert.
 
 # Chapitre 4 Financement
 
@@ -1376,8 +1379,9 @@ Annexe
 
 [Bild]
 
-- où Fp: est égal à l’ensemble des actifs à la date du bilan et à la valeur du marché, diminués des engagements, des passifs de régularisation et des réserves de cotisations de l’employeur, pour autant qu’aucun accord sur une renonciation à leur utilisation par l’employeur n’ait été conclu, la fortune de prévoyance effective, telle qu’elle ressort de la situation financière réelle au sens de l’art. 47, al. 2, étant déterminante; une réserve de cotisations de l’employeur incluant une déclaration de renonciation à leur utilisation, les réserves de fluctuation de valeur et les réserves de fluctuation dans la répartition ne sont pas déduites de la fortune de prévoyance disponible, et
-- où Cp: est égal au capital de prévoyance actuariel nécessaire à la date du bilan (capital d’épargne et capital de couverture), y compris les renforcements nécessaires (au vu par ex. de l’augmentation de l’espérance de vie).
+où Fp: est égal à l’ensemble des actifs à la date du bilan et à la valeur du marché, diminués des engagements, des passifs de régularisation et des réserves de cotisations de l’employeur, pour autant qu’aucun accord sur une renonciation à leur utilisation par l’employeur n’ait été conclu, la fortune de prévoyance effective, telle qu’elle ressort de la situation financière réelle au sens de l’art. 47, al. 2, étant déterminante; une réserve de cotisations de l’employeur incluant une déclaration de renonciation à leur utilisation, les réserves de fluctuation de valeur et les réserves de fluctuation dans la répartition ne sont pas déduites de la fortune de prévoyance disponible, et
+
+où Cp: est égal au capital de prévoyance actuariel nécessaire à la date du bilan (capital d’épargne et capital de couverture), y compris les renforcements nécessaires (au vu par ex. de l’augmentation de l’espérance de vie).
 
 <sup>2</sup> Si le taux de couverture est inférieur à 100 %, il existe un découvert au sens de l’art. 44, al. 1.
 
@@ -1401,10 +1405,10 @@ Annexe
 [^18]: Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4279 4653).
 [^19]: RS 823.11
 [^20]: Introduit parle ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4279 4653).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 609).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 28 août 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 469).
 [^22]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
 [^23]: RS 831.20
-[^24]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 609).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 28 août 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 469).
 [^25]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
 [^26]: RS 837.0
 [^27]: Abrogé par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005 (RO 2004 4279 4653).
@@ -1558,7 +1562,7 @@ Annexe
 [^175]: Introduit par le ch. I de l’O du 24 avr. 1996 (RO 1996 1494). Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4651).
 [^176]: Nouvelle teneur selon le ch. I de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
 [^177]: Nouvelle teneur selon le ch. I de l’O du 20 mars 2000, en vigueur depuis le 1er avr. 2000 (RO 2000 1265).
-[^178]: Introduit par le ch. I de l’O du 24 avr. 1996 (RO 1996 1494). Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4651).
+[^178]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4651).
 [^179]: Nouvelle teneur selon le ch. I de l’O du 6 juin 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1585).
 [^180]: Nouvelle teneur selon le ch. I de l’O du 30 août 2017, en vigueur depuis le 1er oct. 2017 (RO 2017 5021).
 [^181]: Introduit par le ch. I de l’O du 19 sept. 2008 (RO 2008 4651). Nouvelle teneur selon le ch. I de l’O du 6 juin 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1585).
