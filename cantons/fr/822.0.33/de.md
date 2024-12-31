@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "822.0.33"
-title: "Verordnung über den Kantonsanteil an der Abgeltung von stationären Leistungen für das Jahr 2024"
+title: "Verordnung über den Kantonsanteil an der Abgeltung von stationären Leistungen für das Jahr 2025"
 lang: "de"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.33/versions/7745/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.33/versions/7963/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34122"
 format: "lexwork"
 ---
 
 822.0.33
 
-Verordnung über den Kantonsanteil an der Abgeltung von stationären Leistungen für das Jahr 2024
+Verordnung über den Kantonsanteil an der Abgeltung von stationären Leistungen für das Jahr 2025
 
-vom 28.02.2023 (Fassung in Kraft getreten am 01.01.2024)
+vom 20.02.2024 (Fassung in Kraft getreten am 01.01.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -25,18 +25,18 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Der Kantonsanteil an der Abgeltung von stationären Leistungen für das Jahr 2024 beträgt 55 %.
+<sup>1</sup> Der Kantonsanteil an der Abgeltung von stationären Leistungen für das Jahr 2025 beträgt 55 %.
 
-2023_027
+2024_014
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 28.02.2023 | Erlass | Grunderlass | 01.01.2024 | 2023_027 |
+| 20.02.2024 | Erlass | Grunderlass | 01.01.2025 | 2024_014 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 28.02.2023 | 01.01.2024 | 2023_027 |
+| Erlass | Grunderlass | 20.02.2024 | 01.01.2025 | 2024_014 |
