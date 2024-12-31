@@ -4,8 +4,8 @@ sr: "0.412.151.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/16"
 title: "Accordo del 30 ottobre 2014 tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein sul riconoscimento reciproco di attestati di capacità e certificati di formazione pratica della formazione professionale di base (con all.)"
 lang: "it"
-version: "2024-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20241028/it/xml/fedlex-data-admin-ch-eli-cc-2015-16-20241028-it-xml-1.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2015-16-20250101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo<br>tra il Consiglio federale svizzero e il Governo <br>del Principato de
 
 Concluso il 30 ottobre 2014<br>Entrato in vigore mediante scambio di note il 1° gennaio 2015
 
-(Stato 28 ottobre 2024)
+(Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero
 
@@ -122,13 +122,17 @@ Allegato
 | 47607 | Addetto agli impianti di ventilazione CFP / Addetto agli impianti di ventilazione CP (campo professionale tecnica della costruzione) | Addetta agli impianti di ventilazione CFP / Addetta agli impianti di ventilazione CP (campo professionale tecnica della costruzione) |  |
 | 47608 | Addetto agli impianti sanitari CFP / Addetto agli impianti sanitari CP (campo professionale tecnica della costruzione) | Addetta agli impianti sanitari CFP / Addetta agli impianti sanitari CP (campo professionale tecnica della costruzione) |  |
 | 47609 | Addetto ai lavori di lattoneria CFP / Addetto ai lavori di lattoneria CP (campo professionale tecnica della costruzione) | Addetta ai lavori di lattoneria CFP / Addetta ai lavori di lattoneria CP (campo professionale tecnica della costruzione) |  |
+| 52014 | Addetto al montaggio delle schermature solari CFP (campo professionale dell’involucro edilizio) / Addetto al montaggio delle schermature solari CP (campo professionale dell’involucro edilizio) | Addetta al montaggio delle schermature solari CFP (campo professionale dell’involucro edilizio) / Addetta al montaggio delle schermature solari CP (campo professionale dell’involucro edilizio) |  |
 | 51923 | Addetto al montaggio di avvolgibili CFP (campo professionale dell’involucro edilizio)/ Addetto al montaggio di avvolgibili CP (campo professionale dell’involucro edilizio) | Addetta al montaggio di avvolgibili CFP (campo professionale dell’involucro edilizio)/ Addetta al montaggio di avvolgibili CP (campo professionale dell’involucro edilizio) |  |
 | 21415 | Addetto alimentarista CFP/<br>Addetto alimentarista CP | Addetta alimentarista CFP/<br>Addetta alimentarista CP |  |
 | 47116 | Addetto all’informatica CFP/ Addetto all’informatica CP | Addetta all’informatica CFP/<br>Addetta all’informatica CP |  |
+| 52011 | Addetto alla copertura di tetti CFP (campo professionale dell’involucro edilizio) / Addetto alla copertura di tetti CP (campo professionale dell’involucro edilizio) | Addetta alla copertura di tetti CFP (campo professionale dell’involucro edilizio) / Addetta alla copertura di tetti CP (campo professionale dell’involucro edilizio) |  |
 | 51920 | Addetto alla copertura di tetti CFP (campo professionale dell’involucro edilizio)/ Addetto alla copertura di tetti CP (campo professionale dell’involucro edilizio) | Addetta alla copertura di tetti CFP (campo professionale dell’involucro edilizio)/ Addetta alla copertura di tetti CP (campo professionale dell’involucro edilizio) |  |
 | 51422 | Addetto alla costruzione di <br>binari CFP (campo professionale Costruzione delle vie di traffico)/<br>Addetto alla costruzione di binari CP (campo professionale Costruzione delle vie di traffico) | Addetta alla costruzione di <br>binari CFP (campo professionale Costruzione delle vie di traffico)/<br>Addetta alla costruzione di binari CP (campo professionale Costruzione delle vie di traffico) |  |
 | 51921 | Addetto alla costruzione di facciate CFP (campo professionale dell’involucro edilizio)/ Addetto alla costruzione di facciate CP (campo professionale dell’involucro edilizio) | Addetta alla costruzione di facciate CFP (campo professionale dell’involucro edilizio)/ Addetta alla costruzione di facciate CP (campo professionale dell’involucro edilizio) |  |
+| 52012 | Addetto alla costruzione di facciate CFP (campo professionale dell’involucro edilizio) / Addetto alla costruzione di facciate CP (campo professionale dell’involucro edilizio) | Addetta alla costruzione di facciate CFP (campo professionale dell’involucro edilizio) / Addetta alla costruzione di facciate CP (campo professionale dell’involucro edilizio) |  |
 | 51922 | Addetto alla costruzione di ponteggi CFP (campo professionale dell’involucro edilizio)/ Addetto alla costruzione di ponteggi CP (campo professionale dell’involucro edilizio) | Addetta alla costruzione di ponteggi CFP (campo professionale dell’involucro edilizio)/ Addetta alla costruzione di ponteggi CP (campo professionale dell’involucro edilizio) |  |
+| 52013 | Addetto alla costruzione di ponteggi CFP (campo professionale dell’involucro edilizio) / Addetto alla costruzione di ponteggi CP (campo professionale dell’involucro edilizio) | Addetta alla costruzione di ponteggi CFP (campo professionale dell’involucro edilizio) / Addetta alla costruzione di ponteggi CP (campo professionale dell’involucro edilizio) |  |
 | 51413 | Addetto alla costruzione di sottofondi e pavimenti industriali CFP (campo professionale Costruzione delle vie di traffico)/Addetto alla costruzione di sottofondi e pavimenti industriali CP (campo professionale Costruzione <br>delle vie di traffico) | Addetta alla costruzione di sottofondi e pavimenti industriali CFP (campo professionale Costruzione delle vie di traffico)/Addetta alla costruzione di sottofondi e <br>pavimenti industriali CP (campo professionale Costruzione <br>delle vie di traffico) |  |
 | 51424 | Addetto alla costruzione di sottofondi e pavimenti industriali CFP (campo professionale Costruzione delle vie di traffico)/Addetto alla costruzione di sottofondi e <br>pavimenti industriali CP (campo professionale Costruzione <br>delle vie di traffico) | Addetta alla costruzione di sottofondi e pavimenti industriali CFP (campo professionale Costruzione delle vie di traffico)/Addetta alla costruzione di sottofondi e <br>pavimenti industriali CP (campo professionale Costruzione <br>delle vie di traffico) |  |
 | 51415 | Addetto alla costruzione stradale CFP (campo professionale <br>Costruzione delle vie di traffico)/<br>Addetto alla costruzione stradale CP (campo professionale Costruzione delle vie di traffico) | Addetta alla costruzione stradale CFP (campo professionale <br>Costruzione delle vie di traffico)/<br>Addetta alla costruzione stradale CP (campo professionale Costruzione delle vie di traffico) |  |
@@ -137,6 +141,7 @@ Allegato
 | 80606 | Addetto alla cura di tessili AFC/<br>Addetto alla cura di tessili AC | Addetta alla cura di tessili AFC/<br>Addetta alla cura di tessili AC |  |
 | 30506 | Addetto alla falegnameria CFP/<br>Addetto alla falegnameria CP | Addetta alla falegnameria CFP/<br>Addetta alla falegnameria CP |  |
 | 30206 | Addetto alla lavorazione <br>del legno CFP/Addetto alla <br>lavorazione del legno CP | Addetta alla lavorazione <br>del legno CFP/Addetta alla <br>lavorazione del legno CP |  |
+| 95516 | Addetto alla logistica CFP / Addetto alla logistica CP | Addetta alla logistica CFP / Addetta alla logistica CP |  |
 | 95511 | Addetto alla logistica CFP/ Addetto alla logistica CP | Addetta alla logistica CFP/ Addetta alla logistica CP |  |
 | 95505 | Addetto alla logistica CFP/<br>Addetto alla logistica CP | Addetta alla logistica CFP/<br>Addetta alla logistica CP |  |
 | 47705 | Addetto alla tecnica della costruzione CFP/Addetto alla tecnica della costruzione CP | Addetta alla tecnica della costruzione CFP/Addetta alla tecnica della costruzione CP |  |
@@ -148,12 +153,15 @@ Allegato
 | 15011 | Addetto alle attività agricole CFP/<br>Addetto alle attività agricole CP | Addetta alle attività agricole CFP/<br>Addetta alle attività agricole CP | Vinificazione |
 | 86913 | Addetto alle cure sociosanitarie CFP/Addetto alle cure <br>sociosanitarie CP | Addetta alle cure sociosanitarie CFP/Addetta alle cure <br>sociosanitarie CP |  |
 | 51919 | Addetto alle impermeabilizzazioni CFP (campo professionale dell’involucro edilizio)/ Addetto alle impermeabilizzazioni CP (campo professionale dell’involucro edilizio) | Addetta alle impermeabilizzazioni CFP (campo professionale dell’involucro edilizio)/ Addetta alle impermeabilizzazioni CP (campo professionale dell’involucro edilizio) |  |
+| 52010 | Addetto alle impermeabilizzazioni CFP (campo professionale dell’involucro edilizio) / Addetto alle impermeabilizzazioni CP (campo professionale dell’involucro edilizio) | Addetta alle impermeabilizzazioni CFP (campo professionale dell’involucro edilizio) / Addetta alle impermeabilizzazioni CP (campo professionale dell’involucro edilizio) |  |
 | 51913 | Addetto alle policostruzioni CFP/<br>Addetto alle policostruzioni CP | Addetta alle policostruzioni CFP/<br>Addetta alle policostruzioni CP |  |
 | 78420 | Addetto d’albergo CFP/<br>Addetto d’albergo CP | Addetta d’albergo CFP/<br>Addetta d’albergo CP |  |
 | 79614 | Addetto d’economia <br>domestica CFP/Addetto d’economia domestica CP | Addetta d’economia <br>domestica CFP/Addetta d’economia domestica CP |  |
 | 79616 | Addetto d’economia domestica CFP/ Addetto d’economia domestica CP | Addetta d’economia domestica CFP/ Addetta d’economia domestica CP |  |
 | 56503 | Addetto degli impianti di trasporto a fune CFP/ Addetto degli impianti di trasporto a fune CP | Addetta degli impianti di trasporto a fune CFP/ Addetta degli impianti di trasporto a fune CP |  |
 | 46320 | Addetto del pneumatico CFP/<br>Addetto del pneumatico CP | Addetta del pneumatico CFP/<br>Addetta del pneumatico CP |  |
+| 78405 | Addetto del settore alberghiero-economia domestica CFP / Addetto del settore alberghiero-economia domestica CP | Addetta del settore alberghiero-economia domestica CFP / Addetta del settore alberghiero-economia domestica CP |  |
+| 79025 | Addetto di cucina CFP / Addetto di cucina CP | Addetta di cucina CFP / Addetta di cucina CP |  |
 | 79022 | Addetto di cucina CFP/<br>Addetto di cucina CP | Addetta di cucina CFP/<br>Addetta di cucina CP |  |
 | 21807 | Addetto di macelleria CFP/<br>Addetto di macelleria CP | Addetta di macelleria CFP/<br>Addetta di macelleria CP |  |
 | 79024 | Addetto di ristorazione CFP/ Addetto di ristorazione CP | Addetta di ristorazione CFP/ Addetta di ristorazione CP |  |
@@ -163,6 +171,8 @@ Allegato
 | 19103 | Addetto selvicoltore CFP/<br>Addetto selvicoltore CP | Addetta selvicoltrice CFP/<br>Addetta selvicoltrice CP |  |
 | 51412 | Addetto sondatore CFP (campo professionale Costruzione <br>delle vie di traffico)/Addetto sondatore CP (campo professionale Costruzione delle vie <br>di traffico) | Addetta sondatrice CFP (campo professionale Costruzione <br>delle vie di traffico)/Addetta sondatrice CP (campo professionale Costruzione delle vie <br>di traffico) |  |
 | 51423 | Addetto sondatore CFP (campo professionale Costruzione <br>delle vie di traffico)/Addetto sondatore CP (campo professionale Costruzione delle vie <br>di traffico) | Addetta sondatrice CFP (campo professionale Costruzione <br>delle vie di traffico)/Addetta sondatrice CP (campo professionale Costruzione delle vie <br>di traffico) |  |
+| 80105 | Addetto tecnico di pulizia CFP / Addetto tecnico di pulizia CP | Addetta tecnica di pulizia CFP / Addetta tecnica di pulizia CP |  |
+| 95515 | Agente del trasporto ferroviario AFC (campo professionale «Logistica») / Agente del trasporto ferroviario AC (campo professionale «Logistica») | Agente del trasporto ferroviario AFC (campo professionale «Logistica») / Agente del trasporto ferroviario AC (campo professionale «Logistica») |  |
 | 15005 | Agricoltore AFC (Campo <br>professionale agricoltura)/<br>Agricoltore AC (Campo <br>professionale agricoltura) | Agricoltrice AFC (Campo <br>professionale agricoltura)/<br>Agricoltrice AC (Campo <br>professionale agricoltura) |  |
 | 52003 | Aiuto gessatore CFP/ Aiuto gessatrice CP | Aiuto gessatrice CFP/ Aiuto gessatrice CP |  |
 | 45906 | Aiuto meccanico CFP/<br>Aiuto meccanico CP | Aiuto meccanica CFP/<br>Aiuto meccanica CP |  |
@@ -224,27 +234,38 @@ Allegato
 | 45307 | Carrozziere verniciatore AFC/ Carrozziere verniciatore AC | Carrozziera verniciatrice AFC/ Carrozziera verniciatrice AC |  |
 | 45304 | Carrozziere verniciatore AFC/<br>Carrozziere verniciatore AC | Carrozziera verniciatrice AFC/<br>Carrozziera verniciatrice AC |  |
 | 39506 | Ceramista AFC/Ceramista AC | Ceramista AFC/Ceramista AC |  |
+| 52005 | Copritetto AFC (campo professionale dell’involucro edilizio) / Copritetto AC (campo professionale dell’involucro edilizio) | Copritetto AFC (campo professionale dell’involucro edilizio) / Copritetto AC (campo professionale dell’involucro edilizio) |  |
 | 51915 | Copritetto AFC (campo professionale dell’involucro edilizio)/ Copritetto AC (campo professionale dell’involucro edilizio) | Copritetto AFC (campo professionale dell’involucro edilizio)/ Copritetto AC (campo professionale dell’involucro edilizio) |  |
 | 44727 | Costruttore d’impianti e<br>apparecchi AFC/Costruttore d’impianti e apparecchi AC | Costruttrice d’impianti e <br>apparecchi AFC/Costruttrice d’impianti e apparecchi AC |  |
 | 51407 | Costruttore di binari AFC <br>(campo professionale <br>Costruzione delle vie di traffico)/<br>Costruttore di binari AC <br>(campo professionale <br>Costruzione delle vie di traffico) | Costruttrice di binari AFC <br>(campo professionale <br>Costruzione delle vie di traffico)/<br>Costruttrice di binari AC <br>(campo professionale <br>Costruzione delle vie di traffico) |  |
 | 51416 | Costruttore di binari AFC <br>(campo professionale <br>Costruzione delle vie di traffico)/<br>Costruttore di binari AC <br>(campo professionale <br>Costruzione delle vie di traffico) | Costruttrice di binari AFC <br>(campo professionale <br>Costruzione delle vie di traffico)/<br>Costruttrice di binari AC <br>(campo professionale <br>Costruzione delle vie di traffico) |  |
 | 51916 | Costruttore di facciate AFC (campo professionale dell’involucro edilizio)/ Costruttore di facciate AC (campo professionale dell’involucro edilizio) | Costruttrice di facciate AFC (campo professionale dell’involucro edilizio)/ Costruttrice di facciate AC (campo professionale dell’involucro edilizio) |  |
+| 52006 | Costruttore di facciate AFC (campo professionale dell’involucro edilizio) / Costruttore di facciate AC (campo professionale dell’involucro edilizio) | Costruttrice di facciate AFC (campo professionale dell’involucro edilizio) / Costruttrice di facciate AC (campo professionale dell’involucro edilizio) |  |
 | 47906 | Costruttore di impianti di <br>ventilazione AFC/Costruttore di impianti di ventilazione AC | Costruttrice di impianti di <br>ventilazione AFC/Costruttrice di impianti di ventilazione AC |  |
 | 47908 | Costruttore di impianti di ventilazione AFC/ Costruttore di impianti di ventilazione AC | Costruttrice di impianti di ventilazione AFC/ Costruttrice di impianti di ventilazione AC | Produzione |
 | 47909 | Costruttore di impianti di ventilazione AFC/ Costruttore di impianti di ventilazione AC | Costruttrice di impianti di ventilazione AFC/ Costruttrice di impianti di ventilazione AC | Montaggio |
 | 51917 | Costruttore di ponteggi AFC (campo professionale dell’involucro edilizio)/ Costruttore di ponteggi AC (campo professionale dell’involucro edilizio) | Costruttrice di ponteggi AFC (campo professionale dell’involucro edilizio)/ Costruttrice di ponteggi AC (campo professionale dell’involucro edilizio) |  |
+| 52007 | Costruttore di ponteggi AFC (campo professionale dell’involucro edilizio) / Costruttore di ponteggi AC (campo professionale dell’involucro edilizio) | Costruttrice di ponteggi AFC (campo professionale dell’involucro edilizio) / Costruttrice di ponteggi AC (campo professionale dell’involucro edilizio) |  |
 | 51409 | Costruttore di sottofondi e pavimenti industriali AFC (campo professionale Costruzione delle <br>vie di traffico)/Costruttore di sottofondi e pavimenti industriali AC (campo professionale Costruzione delle vie di traffico) | Costruttrice di sottofondi e pavimenti industriali AFC (campo professionale Costruzione delle <br>vie di traffico)/Costruttrice di sottofondi e pavimenti industriali AC (campo professionale Costruzione delle vie di traffico) |  |
 | 51418 | Costruttore di sottofondi e pavimenti industriali AFC (campo professionale Costruzione delle <br>vie di traffico)/Costruttore di sottofondi e pavimenti industriali AC (campo professionale Costruzione delle vie di traffico) | Costruttrice di sottofondi e pavimenti industriali AFC (campo professionale Costruzione delle <br>vie di traffico)/Costruttrice di sottofondi e pavimenti industriali AC (campo professionale Costruzione delle vie di traffico) |  |
 | 51411 | Costruttore stradale AFC (campo professionale Costruzione delle <br>vie di traffico)/Costruttore <br>stradale AC (campo professionale Costruzione delle vie di traffico) | Costruttrice stradale AFC (campo professionale Costruzione delle <br>vie di traffico)/Costruttrice <br>stradale AC (campo professionale Costruzione delle vie di traffico |  |
 | 51420 | Costruttore stradale AFC (campo professionale Costruzione delle <br>vie di traffico)/Costruttore <br>stradale AC (campo professionale Costruzione delle vie di traffico) | Costruttrice stradale AFC (campo professionale Costruzione delle <br>vie di traffico)/Costruttrice <br>stradale AC (campo professionale Costruzione delle vie di traffico |  |
 | 27121 | Creatore d’abbigliamento AFC/<br>Creatore d’abbigliamento AC | Creatrice d’abbigliamento AFC/<br>Creatrice d’abbigliamento AC |  |
 | 28503 | Cucitore d’interni CFP/<br>Cucitore d’interni CP | Cucitrice d’interni CFP/<br>Cucitrice d’interni CP |  |
+| 79009 | Cuoco AFC / Cuoco AC | Cuoca AFC / Cuoca AC |  |
 | 79007 | Cuoco AFC/Cuoco AC | Cuoca AFC/Cuoca AC |  |
 | 79004 | Cuoco per la dieta AFC/<br>Cuoco per la dieta AC | Cuoca per la dieta AFC/<br>Cuoca per la dieta AC |  |
+| 18123 | Custode di cavalli CFP / Custode di cavalli CP | Custode di cavalli CFP / Custode di cavalli CP |  |
 | 18109 | Custode di cavalli CFP/<br>Custode di cavalli CP | Custode di cavalli CFP/<br>Custode di cavalli CP |  |
 | 18121 | Custode di cavalli CFP/<br>Custode di cavalli CP | Custode di cavalli CFP/<br>Custode di cavalli CP |  |
 | 90503 | Decoratore 3D AFC/<br>Decoratore 3D AC | Decoratrice 3D AFC/<br>Decoratore 3D AC |  |
 | 28502 | Decoratore tessile AFC/<br>Decoratore tessile AC | Decoratrice tessile AFC/<br>Decoratrice tessile AC |  |
+| 64013 | Disegnatore AFC / Disegnatore AC | Disegnatrice AFC / Disegnatrice AC |  |
+| 64014 | Disegnatore AFC / Disegnatore AC | Disegnatrice AFC / Disegnatrice AC | Architettura |
+| 64015 | Disegnatore AFC / Disegnatore AC | Disegnatrice AFC / Disegnatrice AC | Ingegneria civile |
+| 64016 | Disegnatore AFC / Disegnatore AC | Disegnatrice AFC / Disegnatrice AC | Architettura d’interni |
+| 64017 | Disegnatore AFC / Disegnatore AC | Disegnatrice AFC / Disegnatrice AC | Architettura del paesaggio |
+| 64018 | Disegnatore AFC / Disegnatore AC | Disegnatrice AFC / Disegnatrice AC | Pianificazione del territorio |
 | 64008 | Disegnatore AFC/<br>Disegnatore AC | Disegnatrice AFC/<br>Disegnatrice AC | Indirizzo architettura |
 | 64009 | Disegnatore AFC/<br>Disegnatore AC | Disegnatrice AFC/<br>Disegnatrice AC | Indirizzo ingegneria civile |
 | 64010 | Disegnatore AFC/<br>Disegnatore AC | Disegnatrice AFC/<br>Disegnatrice AC | Indirizzo architettura d’interni |
@@ -254,9 +275,12 @@ Allegato
 | 70604 | Droghiere AFC/Droghiere AC | Droghiera AFC/Droghiera AC |  |
 | 47419 | Elettricista di montaggio AFC/ Elettricista di montaggio AC | Elettricista di montaggio AFC/ Elettricista di montaggio AC |  |
 | 47414 | Elettricista di montaggio AFC/<br>Elettricista di montaggio AC | Elettricista di montaggio AFC/<br>Elettricista di montaggio AC |  |
+| 47421 | Elettricista per reti di distribuzione AFC / Elettricista per reti di distribuzione AC | Elettricista per reti di distribuzione AFC / Elettricista per reti di distribuzione AC |  |
 | 47417 | Elettricista per reti di distribuzione AFC/Elettricista per reti <br>di distribuzione AC | Elettricista per reti di distribuzione AFC/Elettricista per reti di distribuzione AC |  |
 | 46505 | Elettronico AFC/Elettronico AC | Elettronica AFC/Elettronica AC |  |
+| 47007 | Elettronico multimediale AFC / Elettronico multimediale AC | Elettronica multimediale AFC / Elettronica multimediale AC |  |
 | 47006 | Elettronico multimediale AFC/<br>Elettronico multimediale AC | Elettronica multimediale AFC/<br>Elettronica multimediale AC |  |
+| 82113 | Estetista AFC / Estetista AC | Estetista AFC / Estetista AC |  |
 | 82112 | Estetista AFC/Estetista AC | Estetista AFC/Estetista AC |  |
 | 44903 | Fabbro di veicoli AFC/<br>Fabbro di veicoli AC | Fabbro di veicoli AFC/<br>Fabbro di veicoli AC |  |
 | 30513 | Falegname AFC/Falegname AC | Falegname AFC/Falegname AC |  |
@@ -264,20 +288,29 @@ Allegato
 | 30515 | Falegname AFC/Falegname AC | Falegname AFC/Falegname AC | Costruzione/<br>finestre |
 | 30516 | Falegname AFC/Falegname AC | Falegname AFC/Falegname AC | Falegname <br>da carri |
 | 30517 | Falegname AFC/Falegname AC | Falegname AFC/Falegname AC | Costruzione <br>di sci |
+| 17206 | Fiorista AFC / Fiorista AC | Fiorista AFC / Fiorista AC |  |
 | 17204 | Fiorista AFC/Fiorista AC | Fiorista AFC/Fiorista AC |  |
+| 17207 | Fiorista CFP / Fiorista CP | Fiorista CFP / Fiorista CP |  |
 | 17205 | Fiorista CFP/Fiorista CP | Fiorista CFP/Fiorista CP |  |
 | 16003 | Frutticoltore AFC (campo professionale agricoltura)/ Frutticoltore AC (campo professionale agricoltura) | Frutticoltrice AFC (campo professionale agricoltura)/ Frutticoltrice AC (campo professionale agricoltura) |  |
+| 51205 | Fumista AFC / Fumista AC | Fumista AFC / Fumista AC |  |
 | 51204 | Fumista AFC/Fumista AC | Fumista AFC/Fumista AC |  |
 | 64104 | Geomatico AFC/Geomatico AC | Geomatica AFC/Geomatica AC |  |
 | 52002 | Gessatore-costruttore a secco AFC/ Gessatore-costruttore a secco AC | Gessatrice-costruttrice a secco AFC/ Gessatrice-costruttrice a secco AC |  |
 | 70507 | Gestore dell’informazione e <br>della documentazione AFC/<br>Gestore dell’informazione <br>e della documentazione AC | Gestrice dell’informazione e <br>della documentazione AFC/<br>Gestrice dell’informazione <br>e della documentazione AC |  |
 | 70508 | Gestore dell’informazione e della documentazione AFC / <br>Gestore dell’informazione e della documentazione AC | Gestrice dell’informazione e della documentazione AFC / <br>Gestrice dell’informazione e della documentazione AC |  |
 | 80607 | Gestore della cura di tessili AFC/ Gestore della cura di tessili AC | Gestrice della cura di tessili AFC/ Gestrice della cura di tessili AC |  |
+| 17019 | Giardiniere AFC / Giardiniere AC | Giardiniera AFC / Giardiniera AC |  |
+| 17020 | Giardiniere AFC / Giardiniere AC | Giardiniera AFC / Giardiniera AC | Produzione di piante |
+| 17021 | Giardiniere AFC / Giardiniere AC | Giardiniera AFC / Giardiniera AC | Paesaggismo |
 | 17000 | Giardiniere AFC/Giardiniere AC | Giardiniera AFC/Giardiniera AC |  |
 | 17012 | Giardiniere AFC/Giardiniere AC | Giardiniera AFC/Giardiniera AC | Paesaggismo |
 | 17013 | Giardiniere AFC/Giardiniere AC | Giardiniera AFC/Giardiniera AC | Vivaismo |
 | 17014 | Giardiniere AFC/Giardiniere AC | Giardiniera AFC/Giardiniera AC | Piante erbacee perenni |
 | 17015 | Giardiniere AFC/Giardiniere AC | Giardiniera AFC/Giardiniera AC | Floricoltura |
+| 17022 | Giardiniere CFP / Giardiniere CP | Giardiniera CFP / Giardiniera CP |  |
+| 17023 | Giardiniere CFP / Giardiniere CP | Giardiniera CFP / Giardiniera CP | Produzione di piante |
+| 17024 | Giardiniere CFP / Giardiniere CP | Giardiniera CFP / Giardiniera CP | Paesaggismo |
 | 17016 | Giardiniere CFP/Giardiniere CP | Giardiniera CFP/Giardiniera CP | Paesaggismo |
 | 17017 | Giardiniere CFP/Giardiniere CP | Giardiniera CFP/Giardiniera CP | Produzione <br>di piante |
 | 90306 | Grafico AFC / Grafico AC | Grafica AFC / Grafica AC |  |
@@ -287,6 +320,7 @@ Allegato
 | 18112 | Guardiano di animali AFC/<br>Guardiano di animali AC | Guardiana di animali AFC/<br>Guardiana di animali AC | Animali da laboratorio |
 | 18113 | Guardiano di animali AFC/<br>Guardiano di animali AC | Guardiana di animali AFC/<br>Guardiana di animali AC | Animali selvatici |
 | 28404 | Imbottitore di mobili AFC/<br>Imbottitore di mobili AC | Imbottitrice di mobili AFC/<br>Imbottitrice di mobili AC |  |
+| 52004 | Impermeabilizzatore AFC (campo professionale dell’involucro edilizio) / Impermeabilizzatore AC (campo professionale dell’involucro edilizio) | Impermeabilizzatrice AFC (campo professionale dell’involucro edilizio) / Impermeabilizzatrice AC (campo professionale dell’involucro edilizio) |  |
 | 51914 | Impermeabilizzatore AFC (campo professionale dell’involucro edilizio)/ Impermeabilizzatore AC (campo professionale dell’involucro edilizio) | Impermeabilizzatrice AFC (campo professionale dell’involucro edilizio)/ Impermeabilizzatrice AC (campo professionale dell’involucro edilizio) |  |
 | 78403 | Impiegato d’albergo AFC/<br>Impiegato d’albergo AC | Impiegata d’albergo AFC/<br>Impiegata d’albergo AC |  |
 | 79613 | Impiegato d’economia <br>domestica AFC/Impiegato d’economia domestica AC | Impiegata d’economia <br>domestica AFC/Impiegata d’economia domestica AC |  |
@@ -350,6 +384,7 @@ Allegato
 | 71397 | Impiegato del commercio al <br>dettaglio AFC/Impiegato del <br>commercio al dettaglio AC | Impiegata del commercio al <br>dettaglio AFC/Impiegata del <br>commercio al dettaglio AC | Gestione delle merci/Rami: Chioschi |
 | 71398 | Impiegato del commercio al <br>dettaglio AFC/Impiegato del <br>commercio al dettaglio AC | Impiegata del commercio al <br>dettaglio AFC/Impiegata del <br>commercio al dettaglio AC | Gestione delle merci/Rami: Posta |
 | 71900– 71922 | Impiegato del commercio al dettaglio AFC & <br>Impiegato del commercio al dettaglio AC | Impiegata del commercio al dettaglio AFC / <br>Impiegata del commercio al dettaglio AC |  |
+| 78404 | Impiegato del settore alberghiero-economia domestica AFC / Impiegato del settore alberghiero-economia domestica AC | Impiegata del settore alberghiero-economia domestica AFC / Impiegata del settore alberghiero-economia domestica AC |  |
 | 68500 | Impiegato di commercio AFC/<br>Impiegato di commercio AC | Impiegata di commercio AFC/<br>Impiegata di commercio AC | Formazione di base |
 | 68501 | Impiegato di commercio AFC/<br>Impiegato di commercio AC | Impiegata di commercio AFC/<br>Impiegata di commercio AC | Formazione di base/Rami: Automobili |
 | 68502 | Impiegato di commercio AFC/<br>Impiegato di commercio AC | Impiegata di commercio AFC/<br>Impiegata di commercio AC | Formazione di base/Rami: Banca |
@@ -417,6 +452,9 @@ Allegato
 | 78705 | Impiegato di ristorazione AFC/ Impiegato di ristorazione AC | Impiegata di ristorazione AFC/ Impiegata di ristorazione AC |  |
 | 78704 | Impiegato di ristorazione<br>AFC/AC | Impiegata di ristorazione AFC/<br>Impiegata di ristorazione AC |  |
 | 79200 | Impiegato in comunicazione alberghiera/ Impiegato in comunicazione alberghiera AFC/ Impiegato in comunicazione alberghiera/ Impiegato in comunicazione alberghiera AC | Impiegata in comunicazione alberghiera/ Impiegato in comunicazione alberghiera AFC/ Impiegata in comunicazione alberghiera/ Impiegato in comunicazione alberghiera AC |  |
+| 95512 | Impiegato in logistica AFC (campo professionale «Logistica») / Impiegato in logistica AC (campo professionale «Logistica») | Impiegata in logistica AFC (campo professionale «Logistica») / Impiegata in logistica AC (campo professionale «Logistica») |  |
+| 95513 | Impiegato in logistica AFC (campo professionale «Logistica») / Impiegato in logistica AC (campo professionale «Logistica») | Impiegata in logistica AFC (campo professionale «Logistica») / Impiegata in logistica AC (campo professionale «Logistica») | Distribuzione |
+| 95514 | Impiegato in logistica AFC (campo professionale «Logistica») / Impiegato in logistica AC (campo professionale «Logistica») | Impiegata in logistica AFC (campo professionale «Logistica») / Impiegata in logistica AC (campo professionale «Logistica») | Magazzino |
 | 95506 | Impiegato in logistica AFC/ Impiegato in logistica AC | Impiegata in logistica AFC/ Impiegata in logistica AC |  |
 | 95507 | Impiegato in logistica AFC/ Impiegato in logistica AC | Impiegata in logistica AFC/ Impiegata in logistica AC | Distribuzione |
 | 95508 | Impiegato in logistica AFC/ Impiegato in logistica AC | Impiegata in logistica AFC/ Impiegata in logistica AC | Magazzino |
@@ -440,11 +478,13 @@ Allegato
 | 88610 | Informatico degli edifici AFC / <br>Informatico degli edifici AC | Informatica degli edifici AFC / <br>Informatica degli edifici AC | Comunicazione e multimedia |
 | 47704 | Installatore di impianti <br>sanitari AFC/Installatore <br>di impianti sanitari AC | Installatrice di impianti <br>sanitari AFC/Installatrice <br>di impianti sanitari AC |  |
 | 47706 | Installatore di impianti sanitari AFC / Installatore di impianti sanitari AC | Installatrice di impianti sanitari AFC / Installatrice di impianti sanitari AC |  |
+| 52009 | Installatore di impianti solari AFC (campo professionale dell’involucro edilizio) / Installatore di impianti solari AC (campo professionale dell’involucro edilizio) | Installatrice di impianti solari AFC (campo professionale dell’involucro edilizio) / Installatrice di impianti solari AC (campo professionale dell’involucro edilizio) |  |
 | 47605 | Installatore di riscaldamenti AFC / Installatore di riscaldamenti AC | Installatrice di riscaldamenti AFC / Installatrice di riscaldamenti AC |  |
 | 47604 | Installatore di riscaldamenti AFC/<br>Installatore di riscaldamenti AC | Installatrice di riscaldamenti AFC/<br>Installatrice di riscaldamenti AC |  |
 | 47806 | Installatore di sistemi di refrigerazione AFC / Installatore di sistemi di refrigerazione AC | Installatrice di sistemi di refrigerazione AFC / Installatrice di sistemi di refrigerazione AC |  |
 | 47418 | Installatore elettricista AFC/ Installatore elettricista AC | Installatrice elettricista AFC Installatrice elettricista AC |  |
 | 47413 | Installatore elettricista AFC/<br>Installatore elettricista AC | Installatrice elettricista AFC/<br>Installatrice elettricista AC |  |
+| 47118 | Interactive media designer AFC / Interactive media designer AC | Interactive media designer AFC / Interactive media designer AC |  |
 | 47117 | Interactive Media Designer AFC/ Interactive Media Designer AC | Interactive Media Designer AFC/ Interactive Media Designer AC |  |
 | 65400 | Laboratorista AFC / Laboratorista AC | Laboratorista AFC / Laboratorista AC |  |
 | 65401 | Laboratorista AFC / Laboratorista AC | Laboratorista AFC / Laboratorista AC | Biologia |
@@ -488,10 +528,12 @@ Allegato
 | 56502 | Meccatronico degli impianti di trasporto a fune AFC/ Meccatronico degli impianti di trasporto a fune AC | Meccatronica degli impianti di trasporto a fune AFC/ Meccatronica degli impianti di trasporto a fune AC |  |
 | 47121 | Mediamatico AFC/ Mediamatico AC | Mediamatica AFC/ Mediamatica AC |  |
 | 88606 | Mediamatico AFC/ Mediamatico AC | Mediamatica AFC/ Mediamatica AC |  |
+| 44508 | Metalcostruttore AFC / Metalcostruttore AC | Metalcostruttrice AFC / Metalcostruttrice AC |  |
 | 44504 | Metalcostruttore AFC/<br>Metalcostruttore AC | Metalcostruttrice AFC/<br>Metalcostruttrice AC | Metalcostruzione |
 | 44505 | Metalcostruttore AFC/<br>Metalcostruttore AC | Metalcostruttrice AFC/<br>Metalcostruttrice AC | Lavori di fucinatura |
 | 44507 | Metalcostruttore AFC/<br>Metalcostruttore AC | Metalcostruttrice AFC/<br>Metalcostruttrice AC | Costruzioni <br>in acciaio |
 | 51918 | Montatore di avvolgibili AFC (campo professionale dell’involucro edilizio)/ Montatore di avvolgibili AC (campo professionale dell’involucro edilizio) | Montatrice di avvolgibili AFC (campo professionale dell’involucro edilizio)/ Montatrice di avvolgibili AC (campo professionale dell’involucro edilizio) |  |
+| 52015 | Montatore di impianti solari CFP (campo professionale dell’involucro edilizio) / Montatore di impianti solari CP (campo professionale dell’involucro edilizio) | Montatrice di impianti solari CFP (campo professionale dell’involucro edilizio) / Montatrice di impianti solari CP (campo professionale dell’involucro edilizio) |  |
 | 46426 | Montatore in automazione AFC/<br>Montatore in automazione AC | Montatrice in automazione AFC/<br>Montatrice in automazione AC |  |
 | 51006 | Muratore AFC/Muratore AC | Muratrice AFC/Muratrice AC |  |
 | 54103 | Odontotecnico AFC/<br>Odontotecnico AC | Odontotecnica AFC/<br>Odontotecnica AC |  |
@@ -534,8 +576,10 @@ Allegato
 | 21104 | Panettiere-pasticciere-confettiere AFC/ Panettiere-pasticciere-confettiere AC | Panettiera-pasticciera-confettiera AFC/ Panettiera-pasticciera-confettiera AC |  |
 | 21105 | Panettiere-pasticciere-confettiere AFC/ Panettiere-pasticciere-confettiere AC | Panettiera-pasticciera-confettiera AFC/ Panettiera-pasticciera-confettiera AC | Panetteria-pasticceria |
 | 21106 | Panettiere-pasticciere-confettiere AFC/ Panettiere-pasticciere-confettiere AC | Panettiera-pasticciera-confettiera AFC/ Panettiera-pasticciera-confettiera AC | Pasticceria-confetteria |
+| 82016 | Parrucchiere AFC / Parrucchiere AC | Parrucchiera AFC / Parrucchiera AC |  |
 | 82012 | Parrucchiere AFC/<br>Parrucchiere AC | Parrucchiera AFC/<br>Parrucchiera AC |  |
 | 82014 | Parrucchiere AFC/<br>Parrucchiere AC | Parrucchiera AFC/<br>Parrucchiera AC |  |
+| 82015 | Parrucchiere CFP / Parrucchiere CP | Parrucchiera CFP / Parrucchiera CP |  |
 | 82013 | Parrucchiere CFP/<br>Parrucchiere CP | Parrucchiera CFP/<br>Parrucchiera CP |  |
 | 64505 | Pianificatore elettricista AFC/ Pianificatore elettricista AC | Pianificatrice elettricista AFC/ Pianificatrice elettricista AFC |  |
 | 64504 | Pianificatore elettricista AFC/<br>Pianificatore elettricista AC | Pianificatrice elettricista AFC/<br>Pianificatrice elettricista AC |  |
@@ -562,6 +606,7 @@ Allegato
 | 51414 | Posatore di pietre CFP (campo professionale Costruzione <br>delle vie di traffico)/Posatore di pietre CP (campo professionale Costruzione delle vie di traffico) | Posatrice di pietre CFP (campo professionale Costruzione <br>delle vie di traffico)/Posatrice di pietre CP (campo professionale Costruzione delle vie di traffico) |  |
 | 51425 | Posatore di pietre CFP (campo professionale Costruzione <br>delle vie di traffico)/Posatore di pietre CP (campo professionale Costruzione delle vie di traffico) | Posatrice di pietre CFP (campo professionale Costruzione <br>delle vie di traffico)/Posatrice di pietre CP (campo professionale Costruzione delle vie di traffico) |  |
 | 39905 | Produttore di elementi prefabbricati AFC/Produttore di <br>elementi prefabbricati AC | Produttrice di elementi prefabbricati AFC/Produttrice di <br>elementi prefabbricati AC |  |
+| 18122 | Professionista del cavallo AFC / Professionista del cavallo AC | Professionista del cavallo AFC / Professionista del cavallo AC |  |
 | 18115 | Professionista del cavallo AFC/<br>Professionista del cavallo AC | Professionista del cavallo AFC/<br>Professionista del cavallo AC | Cura del cavallo |
 | 18116 | Professionista del cavallo AFC/<br>Professionista del cavallo AC | Professionista del cavallo AFC/<br>Professionista del cavallo AC | Monta classica |
 | 18117 | Professionista del cavallo AFC/<br>Professionista del cavallo AC | Professionista del cavallo AFC/<br>Professionista del cavallo AC | Monta western |
@@ -574,6 +619,7 @@ Allegato
 | 18107 | Professionista del cavallo AFC/Professionista del cavallo AC | Professionista del cavallo AFC/<br>Professionista del cavallo AC | Cavalli d’andatura |
 | 18108 | Professionista del cavallo AFC/Professionista del cavallo AC | Professionista del cavallo AFC/<br>Professionista del cavallo AC | Cavalli da corsa |
 | 18114 | Professionista del cavallo AFC/Professionista del cavallo AC | Professionista del cavallo AFC/<br>Professionista del cavallo AC |  |
+| 52008 | Professionista delle schermature solari AFC (campo professionale dell’involucro edilizio) / Professionista delle schermature solari AC (campo professionale dell’involucro edilizio) | Professionista delle schermature solari AFC (campo professionale dell’involucro edilizio) / Professionista delle schermature solari AC (campo professionale dell’involucro edilizio) |  |
 | 64208 | Progettista meccanico AFC/<br>Progettista meccanico AC | Progettista meccanica AFC/<br>Progettista meccanica AC |  |
 | 64618 | Progettista nella tecnica della costruzione impianti sanitari AFC/<br>Progettista nella tecnica della costruzione impianti sanitari AC | Progettista nella tecnica della costruzione impianti sanitari AFC/<br>Progettista nella tecnica della costruzione impianti sanitari AC |  |
 | 64616 | Progettista nella tecnica della costruzione riscaldamento AFC/<br>Progettista nella tecnica della costruzione riscaldamento AC | Progettista nella tecnica della costruzione riscaldamento AFC/<br>Progettista nella tecnica della costruzione riscaldamento AC |  |
@@ -591,7 +637,7 @@ Allegato
 | 30003 | Segantino di produzione per l’industria del legno AFC/ Segantino di produzione per l’industria del legno AC | Segantina di produzione per l’industria del legno AFC/ Segantina di produzione per l’industria del legno AC |  |
 | 51410 | Selciatore AFC (campo professionale Costruzione delle vie <br>di traffico)/Selciatore AC <br>(campo professionale <br>Costruzione delle vie di traffico) | Selciatrice AFC (campo professionale Costruzione delle vie <br>di traffico)/Selciatrice AC <br>(campo professionale <br>Costruzione delle vie di traffico) |  |
 | 51419 | Selciatore AFC (campo professionale Costruzione delle vie <br>di traffico)/Selciatore AC <br>(campo professionale <br>Costruzione delle vie di traffico) | Selciatrice AFC (campo professionale Costruzione delle vie <br>di traffico)/Selciatrice AC <br>(campo professionale <br>Costruzione delle vie di traffico) |  |
-| 19104 | Selvicoltore AFC / <br>Selvicoltore AC | Selvicoltrice AFC / <br>Selvicoltrice AC | 19104 |
+| 19104 | Selvicoltore AFC / <br>Selvicoltore AC | Selvicoltrice AFC / <br>Selvicoltrice AC |  |
 | 19102 | Selvicoltore AFC/<br>Selvicoltore AC | Selvicoltrice AFC/<br>Selvicoltrice AC |  |
 | 51408 | Sondatore AFC (campo professionale Costruzione delle vie di traffico)/Sondatore AC (campo professionale Costruzione <br>delle vie di traffico) | Sondatrice AFC (campo professionale Costruzione delle vie di traffico)/Sondatrice AC (campo professionale Costruzione <br>delle vie di traffico) |  |
 | 51417 | Sondatore AFC (campo professionale Costruzione delle vie di traffico)/Sondatore AC (campo professionale Costruzione <br>delle vie di traffico) | Sondatrice AFC (campo professionale Costruzione delle vie di traffico)/Sondatrice AC (campo professionale Costruzione <br>delle vie di traffico) |  |

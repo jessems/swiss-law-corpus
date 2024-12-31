@@ -4,8 +4,8 @@ sr: "0.412.151.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/16"
 title: "Accord du 30 octobre 2014 entre le Conseil fédéral suisse et le gouvernement de la Principauté du Liechtenstein sur la reconnaissance mutuelle des certificats de capacité et des attestations de la formation professionnelle initiale (avec annexe)"
 lang: "fr"
-version: "2024-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20241028/fr/xml/fedlex-data-admin-ch-eli-cc-2015-16-20241028-fr-xml-1.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-16-20250101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord<br>entre le Conseil fédéral suisse et le gouvernement de la Principaut�
 
 Conclu le 30 octobre 2014<br>Entré en vigueur par échange de notes le 1<sup>er</sup> janvier 2015
 
-(État le 28 octobre 2024)
+(État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse<br>et<br>le gouvernement de la Principauté du Liechtenstein,
 
@@ -120,7 +120,9 @@ Annexe
 | 70507 | Agent en information <br>documentaire CFC/Agent en <br>information documentaire CC | Agente en information <br>documentaire CFC/Agente en <br>information documentaire CC |  |
 | 70508 | Agent en information documentaire CFC/Agent en information documentaire CC | Agente en information documentaire CFC/Agente en information documentaire CC |  |
 | 80103 | Agent de propreté AFP/<br>Agent de propreté AP | Agente de propreté AFP/<br>Agente de propreté AP |  |
+| 80105 | Agent de propreté AFP/<br>Agent de propreté AP | Agente de propreté AFP/<br>Agente de propreté AP |  |
 | 80102 | Agent de propreté CFC/<br>Agent de propreté CC | Agente de propreté CFC/<br>Agente de propreté CC |  |
+| 95515 | Agent de transport ferroviaire CFC (champ professionnel «logistique»)/<br>Agent de transport ferroviaire CC (champ professionnel «logistique») | Agente de transport ferroviaire CFC (champ professionnel «logistique»)/<br>Agente de transport ferroviaire CC (champ professionnel «logistique») |  |
 | 15005 | Agriculteur CFC (Champ <br>professionnel de l’agriculture)/<br>Agriculteur CC (Champ professionnel de l’agriculture) | Agricultrice CFC (Champ <br>professionnel de l’agriculture)/<br>Agricultrice CC (Champ professionnel de l’agriculture) |  |
 | 15008 | Agropraticien AFP/<br>Agropraticien AP | Agropraticienne AFP/<br>Agropraticienne AP |  |
 | 15009 | Agropraticien AFP/<br>Agropraticien AP | Agropraticienne AFP/<br>Agropraticienne AP | Agriculture |
@@ -228,8 +230,10 @@ Annexe
 | 39506 | Céramiste CFC/Céramiste CC | Céramiste CFC/Céramiste CC |  |
 | 30303 | Charpentier CFC/<br>Charpentier CC | Charpentière CFC/<br>Charpentier CC |  |
 | 82013 | Coiffeur AFP/Coiffeur AP | Coiffeuse AFP/Coiffeuse AP |  |
+| 82015 | Coiffeur AFP/Coiffeur AP | Coiffeuse AFP/Coiffeuse AP |  |
 | 82012 | Coiffeur CFC/Coiffeur CC | Coiffeuse CFC/Coiffeuse CC |  |
 | 82014 | Coiffeur CFC/Coiffeur CC | Coiffeuse CFC/Coiffeuse CC |  |
+| 82016 | Coiffeur CFC/Coiffeur CC | Coiffeuse CFC/Coiffeuse CC |  |
 | 73305 | Conducteur de véhicules légers AFP Conducteur de véhicules légers AP | Conductrice de véhicules légers AFP Conductrice de véhicules légers AP |  |
 | 73304 | Conducteur de véhicules <br>lourds CFC/Conducteur de <br>véhicules lourds CC | Conductrice de véhicules <br>lourds CFC/Conductrice de <br>véhicules lourds CC |  |
 | 27122 | Confectionneur AFP/<br>Confectionneur AP | Confectionneuse AFP/<br>Confectionneuse AP |  |
@@ -243,6 +247,7 @@ Annexe
 | 44504 | Constructeur métallique CFC/<br>Constructeur métallique CC | Constructrice métallique CFC/<br>Constructrice métallique CC | Construction métallique |
 | 44505 | Constructeur métallique CFC/<br>Constructeur métallique CC | Constructrice métallique CFC/<br>Constructrice métallique CC | Travaux de forge |
 | 44507 | Constructeur métallique CFC/<br>Constructeur métallique CC | Constructrice métallique CFC/<br>Constructrice métallique CC | Charpente métallique |
+| 44508 | Constructeur métallique CFC/<br>Constructeur métallique CC | Constructrice métallique CFC/<br>Constructrice métallique CC |  |
 | 51411 | Constructeur de routes CFC (champ professionnel Construction de voies de communication)/Constructeur de routes CC (champ professionnel Construction de voies de communication) | Constructrice de routes CFC (champ professionnel Construction de voies de communication)/<br>Constructrice de routes CC (champ professionnel Construction de voies de communication) |  |
 | 51420 | Constructeur de routes CFC (champ professionnel Construction de voies de communication)/Constructeur de routes CC (champ professionnel Construction de voies de communication) | Constructrice de routes CFC (champ professionnel Construction de voies de communication)/<br>Constructrice de routes CC (champ professionnel Construction de voies de communication) |  |
 | 51409 | Constructeur de sols industriels <br>et de chapes CFC (champ professionnel Construction de voies de communication)/Constructeur de sols industriels et de chapes CC (champ professionnel Construction de voies de communication) | Constructrice de sols industriels <br>et de chapes CFC (champ professionnel Construction de voies de communication)/Constructrice de sols industriels et de chapes CC (champ professionnel Construction de voies de communication) |  |
@@ -253,14 +258,22 @@ Annexe
 | 28502 | Courtepointier CFC/<br>Courtepointier CC | Courtepointière CFC/<br>Courtepointière CC |  |
 | 28503 | Couturier d’intérieur AFP/<br>Couturier d’intérieur AP | Couturière d’intérieur AFP/<br>Couturier d’intérieur AP |  |
 | 51915 | Couvreur CFC (champ professionnel Enveloppe des édifices)/ Couvreur CC (champ professionnel Enveloppe des édifices) | Couvreuse CFC (champ professionnel Enveloppe des édifices)/ Couvreuse CC (champ professionnel Enveloppe des édifices) |  |
+| 52005 | Couvreur CFC (champ professionnel Enveloppe des édifices)/<br>Couvreur CC (champ professionnel Enveloppe des édifices) | Couvreuse CFC (champ professionnel Enveloppe des édifices)/<br>Couvreuse CC (champ professionnel Enveloppe des édifices) |  |
 | 27121 | Créateur de vêtements CFC/<br>Créateur de vêtements CC | Créatrice de vêtements CFC/<br>Créatrice de vêtements CC |  |
 | 79007 | Cuisinier CFC/Cuisinier CC | Cuisinière CFC/Cuisinière CC |  |
+| 79009 | Cuisinier CFC/Cuisinier CC | Cuisinière CFC/Cuisinière CC |  |
 | 79004 | Cuisinier en diététique CFC/<br>Cuisinier en diététique CC | Cuisinière en diététique CFC<br>/Cuisinière en diététique CC |  |
 | 64008 | Dessinateur CFC/<br>Dessinateur CC | Dessinatrice CFC/<br>Dessinatrice CC | orientation Architecture |
 | 64009 | Dessinateur CFC/<br>Dessinateur CC | Dessinatrice CFC/<br>Dessinatrice CC | orientation Génie civil |
 | 64010 | Dessinateur CFC/<br>Dessinateur CC | Dessinatrice CFC/<br>Dessinatrice CC | orientation Architecture d’intérieur |
 | 64011 | Dessinateur CFC/<br>Dessinateur CC | Dessinatrice CFC/<br>Dessinatrice CC | orientation Architecture paysagère |
 | 64012 | Dessinateur CFC/<br>Dessinateur CC | Dessinatrice CFC/<br>Dessinatrice CC | orientation Planification <br>du territoire |
+| 64013 | Dessinateur CFC/<br>Dessinateur CC | Dessinatrice CFC/<br>Dessinatrice CC |  |
+| 64014 | Dessinateur CFC/<br>Dessinateur CC | Dessinatrice CFC/<br>Dessinatrice CC | Architecture |
+| 64015 | Dessinateur CFC/<br>Dessinateur CC | Dessinatrice CFC/<br>Dessinatrice CC | Génie civil |
+| 64016 | Dessinateur CFC/<br>Dessinateur CC | Dessinatrice CFC/<br>Dessinatrice CC | Architecture d’intérieur |
+| 64017 | Dessinateur CFC/<br>Dessinateur CC | Dessinatrice CFC/<br>Dessinatrice CC | Architecture paysagère |
+| 64018 | Dessinateur CFC/<br>Dessinateur CC | Dessinatrice CFC/<br>Dessinatrice CC | Planification du territoire |
 | 64208 | Dessinateur-constructeur <br>industriel CFC/Dessinateur-constructeur industriel CC | Dessinatrice-constructrice <br>industrielle CFC/Dessinatrice-constructrice industrielle CC |  |
 | 64404 | Dessinateur-constructeur<br>sur métal CFC/Dessinateur-constructeur sur métal CC | Dessinatrice-constructrice <br>sur métal CFC/Dessinatrice-constructrice sur métal CC |  |
 | 69201 | Développeur de business numérique CFC/Développeur de business numérique CC | Développeuse de business numérique CFC/Développeuse de business numérique CC |  |
@@ -271,11 +284,14 @@ Annexe
 | 30516 | Ébéniste CFC/Menuisier CFC/<br>Ébéniste CC/Menuisier CC | Ébéniste CFC /Menuisière CFC/<br>Ébéniste CC/Menuisière CC | Charronnage |
 | 30517 | Ébéniste CFC/Menuisier CFC/<br>Ébéniste CC/Menuisier CC | Ébéniste CFC/Menuisière CFC/<br>Ébéniste CC/Menuisière CC | Fabrication de ski |
 | 51917 | Échafaudeur CFC (champ professionnel Enveloppe des édifices)/ Échafaudeur CC (champ professionnel Enveloppe des édifices) | Échafaudeuse CFC (champ professionnel Enveloppe des édifices)/ Échafaudeuse CC (champ professionnel Enveloppe des édifices) |  |
+| 52007 | Échafaudeur CFC (champ professionnel Enveloppe des édifices)/<br>Échafaudeur CC (champ professionnel Enveloppe des édifices) | Échafaudeuse CFC (champ professionnel Enveloppe des édifices)/<br>Échafaudeuse CC (champ professionnel Enveloppe des édifices) |  |
 | 47414 | Électricien de montage CFC/<br>Électricien de montage CC | Électricienne de montage CFC/<br>Électricienne de montage CC |  |
 | 47419 | Électricien de montage CFC/ Électricien de montage CC | Électricienne de montage CFC/ Électricienne de montage CC |  |
 | 47417 | Électricien de réseau CFC/<br>Électricien de réseau CC | Électricienne de réseau CFC/<br>Électricienne de réseau CC |  |
+| 47421 | Électricien de réseau CFC/<br>Électricien de réseau CC | Électricienne de réseau CFC/<br>Électricienne de réseau CC |  |
 | 46505 | Électronicien CFC/<br>Électronicien CC | Électronicienne CFC/<br>Électronicienne CC |  |
 | 47006 | Électronicien en <br>multimédia CFC/Électronicien <br>en multimédia CC | Électronicienne en <br>multimédia CFC/Électronicienne en multimédia CC |  |
+| 47007 | Électronicien en multimédia CFC/<br>Électronicien en multimédia CC | Électronicienne en multimédia CFC/<br>Électronicienne en multimédia CC |  |
 | 68104 | Employé de commerce AFP/<br>Employé de commerce AP | Employée de commerce AFP/<br>Employée de commerce AP |  |
 | 68500 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Formation initiale de base |
 | 68501 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Formation initiale de base/<br>branche: Automobile |
@@ -344,7 +360,9 @@ Annexe
 | 80201 | Employé d’exploitation AFP Employé d’exploitation AP | Employée d’exploitation AFP Employée d’exploitation AP |  |
 | 80203 | Employé d’exploitation AFP / Employé d’exploitation AP | Employée d’exploitation AFP / Employée d’exploitation AP |  |
 | 79022 | Employé en cuisine AFP/<br>Employé en cuisine AP | Employée en cuisine AFP/<br>Employée en cuisine AP |  |
+| 79025 | Employé en cuisine AFP/<br>Employé en cuisine AP | Employée en cuisine AFP/<br>Employée en cuisine AP |  |
 | 78420 | Employé en hôtellerie AFP/<br>Employé en hôtellerie AP | Employée en hôtellerie AFP/<br>Employée en hôtellerie AP |  |
+| 78405 | Employé en hôtellerie-intendance AFP/<br>Employé en hôtellerie-intendance AP | Employée en hôtellerie-intendance AFP/<br>Employée en hôtellerie-intendance AP |  |
 | 21604 | Employé en industrie <br>laitière AFP/Employé <br>en industrie laitière AP | Employée en industrie <br>laitière AFP/Employée <br>en industrie laitière AP |  |
 | 21607 | Employé en industrie laitière AFP / Employé en industrie laitière AP | Employée en industrie laitière AFP / Employée en industrie laitière AP |  |
 | 79614 | Employé en intendance AFP/<br>Employé en intendance AP | Employée en intendance AFP/<br>Employée en intendance AP |  |
@@ -354,21 +372,27 @@ Annexe
 | 79023 | Employé en restauration AFP/<br>Employé en restauration AP | Employée en restauration AFP/<br>Employée en restauration AP |  |
 | 79024 | Employé en restauration AFP/ Employé en restauration AP | Employée en restauration AFP/ Employée en restauration AP |  |
 | 82112 | Esthéticien CFC/<br>Esthéticien CC | Esthéticienne CFC/<br>Esthéticienne CC |  |
+| 82113 | Esthéticien CFC/<br>Esthéticien CC | Esthéticienne CFC/<br>Esthéticienne CC |  |
 | 51914 | Étancheur CFC (champ professionnel Enveloppe des édifices)/ Étancheur CC (champ professionnel Enveloppe des édifices) | Étancheuse CFC (champ professionnel Enveloppe des édifices)/ Étancheuse CC (champ professionnel Enveloppe des édifices) |  |
+| 52004 | Étancheur CFC (champ professionnel Enveloppe des édifices)/<br>Étancheur CC (champ professionnel Enveloppe des édifices) | Étancheuse CFC (champ professionnel Enveloppe des édifices)/<br>Étancheuse CC (champ professionnel Enveloppe des édifices) |  |
 | 51916 | Façadier CFC (champ professionnel Enveloppe des édifices)/ Façadier CC (champ professionnel Enveloppe des édifices) | Façadière CFC (champ professionnel Enveloppe des édifices)/ Façadière CC (champ professionnel Enveloppe des édifices) |  |
+| 52006 | Façadier CFC (champ professionnel Enveloppe des édifices)/<br>Façadier CC (champ professionnel Enveloppe des édifices) | Façadière CFC (champ professionnel Enveloppe des édifices)/<br>Façadière CC (champ professionnel Enveloppe des édifices) |  |
 | 35318 | Façonneur de produits imprimés CFC/Façonneur de produits imprimés CC | Façonneuse de produits imprimés CFC/Façonneuse de produits imprimés CC |  |
 | 45404 | Ferblantier CFC/Ferblantier CC | Ferblantière CFC/Ferblantière CC |  |
-| 45405 | Ferblantier CFC / <br>Ferblantier CC | Ferblantière CFC / <br>Ferblantière CC |  |
+| 45405 | Ferblantier CFC/<br>Ferblantier CC | Ferblantière CFC/<br>Ferblantière CC |  |
 | 17205 | Fleuriste AFP/Fleuriste AP | Fleuriste AFP/Fleuriste AP |  |
+| 17207 | Fleuriste AFP/Fleuriste AP | Fleuriste AFP/Fleuriste AP |  |
 | 17204 | Fleuriste CFC/Fleuriste CC | Fleuriste CFC/Fleuriste CC |  |
+| 17206 | Fleuriste CFC/Fleuriste CC | Fleuriste CFC/Fleuriste CC |  |
 | 19102 | Forestier-bûcheron CFC/<br>Forestier-bûcheron CC | Forestière-bûcheronne CFC/<br>Forestière-bûcheronne CC |  |
-| 19104 | Forestier-bûcheron CFC / <br>Forestier-bûcheron CC | Forestière-bûcheronne CFC / Forestière-bûcheronne CC |  |
+| 19104 | Forestier-bûcheron CFC/<br>Forestier-bûcheron CC | Forestière-bûcheronne CFC/<br>Forestière-bûcheronne CC |  |
 | 18110 | Gardien d’animaux CFC/<br>Gardien d’animaux CC | Gardienne d’animaux CFC/<br>Gardienne d’animaux CC |  |
 | 18111 | Gardien d’animaux CFC/<br>Gardien d’animaux CC | Gardienne d’animaux CFC/<br>Gardienne d’animaux CC | Animaux de compagnie |
 | 18112 | Gardien d’animaux CFC/<br>Gardien d’animaux CC | Gardienne d’animaux CFC/<br>Gardienne d’animaux CC | Animaux de laboratoire |
 | 18113 | Gardien d’animaux CFC/<br>Gardien d’animaux CC | Gardienne d’animaux CFC/<br>Gardienne d’animaux CC | Animaux <br>sauvages |
 | 18109 | Gardien de chevaux AFP/<br>Gardien de chevaux AP | Gardienne de chevaux AFP/<br>Gardienne de chevaux AP |  |
 | 18121 | Gardien de chevaux AFP/<br>Gardien de chevaux AP | Gardienne de chevaux AFP/<br>Gardienne de chevaux AP |  |
+| 18123 | Gardien de chevaux AFP/<br>Gardien de chevaux AP | Gardienne de chevaux AFP/<br>Gardienne de chevaux AP |  |
 | 28404 | Garnisseur de meubles CFC/<br>Garnisseur de meubles CC | Garnisseuse de meubles CFC/<br>Garnisseuse de meubles CC |  |
 | 64104 | Géomaticien CFC/<br>Géomaticien CC | Géomaticienne CFC/<br>Géomaticienne CC |  |
 | 71900– 71922 | Gestionnaire du commerce <br>de détail CFC/Gestionnaire du commerce de détail CC | Gestionnaire du commerce <br>de détail CFC/Gestionnaire du commerce de détail CC |  |
@@ -431,17 +455,24 @@ Annexe
 | 71306 | Gestionnaire du commerce <br>de détail CFC/Gestionnaire <br>du commerce de détail CC | Gestionnaire du commerce <br>de détail CFC/Gestionnaire <br>du commerce de détail CC | Gestion des marchandises/<br>Branche: Montres-Bijoux-Pierres précieuses |
 | 71321 | Gestionnaire du commerce d<br>e détail CFC/Gestionnaire <br>du commerce de détail CC | Gestionnaire du commerce <br>de détail CFC/Gestionnaire <br>du commerce de détail CC | Gestion des marchandises/<br>Branche: Magasins spécialisés en biens zoologiques |
 | 80607 | Gestionnaire en entretien des textiles CFC/ Gestionnaire en entretien des textiles CC | Gestionnaire en entretien des textiles CFC/ Gestionnaire en entretien des textiles CC |  |
+| 78404 | Gestionnaire en hôtellerie-intendance CFC/Gestionnaire en hôtellerie-intendance CC | Gestionnaire en hôtellerie-intendance CFC/Gestionnaire en hôtellerie-intendance CC |  |
 | 79613 | Gestionnaire en intendance CFC/<br>Gestionnaire en intendance CC | Gestionnaire en intendance CFC/<br>Gestionnaire en intendance CC |  |
 | 79615 | Gestionnaire en intendance CFC/ Gestionnaire en intendance CC | Gestionnaire en intendance CFC/ Gestionnaire en intendance CC |  |
 | 90305 | Graphiste CFC/Graphiste CC | Graphiste CFC/Graphiste CC |  |
 | 90306 | Graphiste CFC/Graphiste CC | Graphiste CFC/Graphiste CC |  |
 | 17016 | Horticulteur AFP/<br>Horticulteur AP | Horticultrice AFP/<br>Horticultrice AP | Paysagisme |
 | 17017 | Horticulteur AFP/<br>Horticulteur AP | Horticultrice AFP/<br>Horticultrice AP | Production de plantes |
+| 17022 | Horticulteur AFP/<br>Horticulteur AP | Horticultrice AFP/<br>Horticultrice AP |  |
+| 17023 | Horticulteur AFP/<br>Horticulteur AP | Horticultrice AFP/<br>Horticultrice AP | Production de plantes |
+| 17024 | Horticulteur AFP/<br>Horticulteur AP | Horticultrice AFP/<br>Horticultrice AP | Paysagisme |
 | 17012 | Horticulteur CFC/<br>Horticulteur CC | Horticultrice CFC/<br>Horticultrice CC | Paysagisme |
 | 17013 | Horticulteur CFC/<br>Horticulteur CC | Horticultrice CFC/<br>Horticultrice CC | Pépinière |
 | 17014 | Horticulteur CFC/<br>Horticulteur CC | Horticultrice CFC/<br>Horticultrice CC | Plantes vivaces |
 | 17015 | Horticulteur CFC/<br>Horticulteur CC | Horticultrice CFC/<br>Horticultrice CC | Floriculture |
 | 17000 | Horticulteur CFC/<br>Horticulteur CC | Horticultrice CFC/<br>Horticultrice CC |  |
+| 17019 | Horticulteur CFC/<br>Horticulteur CC | Horticultrice CFC/<br>Horticultrice CC |  |
+| 17020 | Horticulteur CFC/<br>Horticulteur CC | Horticultrice CFC/<br>Horticultrice CC | Production de plantes |
+| 17021 | Horticulteur CFC/<br>Horticulteur CC | Horticultrice CFC/<br>Horticultrice CC | Paysagisme |
 | 88607 | Informaticien du bâtiment CFC / Informaticien du bâtiment CC | Informaticienne du bâtiment CFC / Informaticienne du bâtiment CC |  |
 | 88608 | Informaticien du bâtiment CFC / Informaticien du bâtiment CC | Informaticienne du bâtiment CFC / Informaticienne du bâtiment CC | Planification |
 | 88609 | Informaticien du bâtiment CFC / Informaticien du bâtiment CC | Informaticienne du bâtiment CFC / Informaticienne du bâtiment CC | Automatisation du bâtiment |
@@ -464,7 +495,9 @@ Annexe
 | 47418 | Installateur-électricien CFC/ Installateur-électricien CC | Installatrice-électricienne CFC/ Installatrice-électricienne CC |  |
 | 47704 | Installateur sanitaire CFC/<br>Installateur sanitaire CC | Installatrice sanitaire CFC/<br>Installatrice sanitaire CC |  |
 | 47706 | Installateur sanitaire CFC / <br>Installateur sanitaire CC | Installatrice sanitaire CFC / Installatrice sanitaire CC |  |
+| 52009 | Installateur solaire CFC (champ professionnel Enveloppe des édifices)/Installateur solaire CC (champ professionnel Enveloppe des édifices) | Installatrice solaire CFC (champ professionnel Enveloppe des édifices)/Installatrice solaire CC (champ professionnel Enveloppe des édifices) |  |
 | 47117 | Interactive Media Designer CFC/ Interactive Media Designer CC | Interactive Media Designer CFC/ Interactive Media Designer CC |  |
+| 47118 | Interactive media designer CFC/<br>Interactive media designer CC | Interactive media designer CFC/<br>Interactive media designer CC |  |
 | 65324 | Laborantin CFC/Laborantin CC | Laborantine CFC/Laborantine CC | Biologie |
 | 65325 | Laborantin CFC/Laborantin CC | Laborantine CFC/Laborantine CC | Chimie |
 | 65326 | Laborantin CFC/Laborantin CC | Laborantine CFC/Laborantine CC | Textile |
@@ -477,12 +510,16 @@ Annexe
 | 65404 | Laborantin CFC/Laborantin CC | Laborantine CFC/Laborantine CC | Peinture et vernis |
 | 70512 | Libraire CFC/Libraire CC | Libraire CFC/Libraire CC |  |
 | 95505 | Logisticien AFP/<br>Logisticien AP | Logisticienne AFP/<br>Logisticienne AP |  |
+| 95516 | Logisticien AFP/<br>Logisticien AP | Logisticienne AFP/<br>Logisticienne AP |  |
 | 95511 | Logisticien AFP/ Logisticien AP | Logisticienne AFP/ Logisticienne AP |  |
 | 95504 | Logisticien CFC/<br>Logisticien CC | Logisticienne CFC/<br>Logisticienne CC |  |
 | 95506 | Logisticien CFC/ Logisticien CC | Logisticienne CFC/ Logisticienne CC |  |
 | 95507 | Logisticien CFC/ Logisticien CC | Logisticienne CFC/ Logisticienne CC | Distribution |
 | 95508 | Logisticien CFC/ Logisticien CC | Logisticienne CFC/ Logisticienne CC | Stockage |
 | 95509 | Logisticien CFC/ Logisticien CC | Logisticienne CFC/ Logisticienne CC | Transport |
+| 95512 | Logisticien CFC (champ professionnel «logistique»)/<br>Logisticien CC (champ professionnel «logistique») | Logisticienne CFC (champ professionnel «logistique»)/<br>Logisticienne CC (champ professionnel «logistique») |  |
+| 95513 | Logisticien CFC (champ professionnel «logistique»)/<br>Logisticien CC (champ professionnel «logistique») | Logisticienne CFC (champ professionnel «logistique»)/<br>Logisticienne CC (champ professionnel «logistique») | Distribution |
+| 95514 | Logisticien CFC (champ professionnel «logistique»)/<br>Logisticien CC (champ professionnel «logistique») | Logisticienne CFC (champ professionnel «logistique»)/<br>Logisticienne CC (champ professionnel «logistique») | Stockage |
 | 51006 | Maçon CFC/Maçon CC | Maçonne CFC/Maçonne CC |  |
 | 39206 | Marbrier du bâtiment CFC (Champ professionnel travail <br>de la pierre)/Marbrier du <br>bâtiment CC (Champ professionnel travail de la pierre) | Marbrière du bâtiment CFC (Champ professionnel travail <br>de la pierre)/Marbrière du <br>bâtiment CC (Champ professionnel travail de la pierre) |  |
 | 17011 | Maraîcher CFC (Champ professionnel de l’agriculture)/ Maraîcher CC (Champ professionnel de l’agriculture) | Maraîchère CFC (Champ professionnel de l’agriculture)/ Maraîchère CC (Champ professionnel de l’agriculture) |  |
@@ -510,6 +547,7 @@ Annexe
 | 47121 | Médiamaticien CFC/ Médiamaticien CC | Médiamaticienne CFC/ Médiamaticienne CC |  |
 | 88606 | Médiamaticien CFC/ Médiamaticien CC | Médiamaticienne CFC/ Médiamaticienne CC |  |
 | 46426 | Monteur automaticien CFC/<br>Monteur automaticien CC | Monteuse automaticienne CFC/<br>Monteuse automaticienne CC |  |
+| 52015 | Monteur solaire AFP (champ professionnel Enveloppe des édifices)/<br>Monteur solaire AP (champ professionnel Enveloppe des édifices) | Monteuse solaire AFP (champ professionnel Enveloppe des édifices)/<br>Monteuse solaire AP (champ professionnel Enveloppe des édifices) |  |
 | 47806 | Monteuse frigoriste CFC/<br>Monteuse frigoriste CC | Monteuse frigoriste CFC/<br>Monteuse frigoriste CC |  |
 | 80606 | Nettoyeur de textiles CFC/<br>Nettoyeur de textiles CC | Nettoyeuse de textiles CFC/<br>Nettoyeuse de textiles CC |  |
 | 44726 | Opérateur de machines automatisées CFC/Opérateur de <br>machines automatisées CC | Opératrice de machines automatisées CFC/Opératrice de <br>machines automatisées CC |  |
@@ -530,6 +568,7 @@ Annexe
 | 64505 | Planificateur-électricien CFC/ Planificateur-électricien CC | Planificatrice-électricienne CFC/ Planificatrice-électricienne CC |  |
 | 52002 | Plâtrier constructeur à sec CFC Plâtrier constructeur à sec CC | Plâtrière constructrice à sec CFC Plâtrière constructrice à sec CC |  |
 | 51204 | Poêlier-fumiste CFC/<br>Poêlier-fumiste CC | Poêlière-fumiste CFC/<br>Poêlière-fumiste CC |  |
+| 51205 | Poêlier-fumiste CFC/<br>Poêlier-fumiste CC | Poêlière-fumiste CFC/<br>Poêlière-fumiste CC |  |
 | 51908 | Polybâtisseur CFC/<br>Polybâtisseur CC | Polybâtisseuse CFC/<br>Polybâtisseuse CC | Étanchéité |
 | 51909 | Polybâtisseur CFC/<br>Polybâtisseur CC | Polybâtisseuse CFC/<br>Polybâtisseuse CC | Couverture |
 | 51910 | Polybâtisseur CFC/<br>Polybâtisseur CC | Polybâtisseuse CFC/<br>Polybâtisseuse CC | Construction de façades |
@@ -550,14 +589,19 @@ Annexe
 | 51708 | Poseur de sol – parquet CFC/<br>Poseur de sol – parquet CC | Poseuse de sol – parquet CFC/<br>Poseuse de sol – parquet CC | Parquets |
 | 30206 | Praticien sur bois AFP/<br>Praticien sur bois AP | Praticienne sur bois AFP/<br>Praticienne sur bois AP |  |
 | 51920 | Praticien en couverture AFP (champ professionnel Enveloppe des édifices)/ Praticien en couverture AP (champ professionnel Enveloppe des édifices) | Praticien en couverture AFP (champ professionnel Enveloppe des édifices)/ Praticien en couverture AP (champ professionnel Enveloppe des édifices) |  |
+| 52011 | Praticien en couverture AFP (champ professionnel Enveloppe des édifices)/<br>Praticien en couverture AP (champ professionnel Enveloppe des édifices) | Praticienne en couverture AFP (champ professionnel Enveloppe des édifices)/<br>Praticienne en couverture AP (champ professionnel Enveloppe des édifices) |  |
 | 21415 | Praticien en denrées <br>alimentaires AFP/Praticien <br>en denrées alimentaires AP | Praticienne en denrées <br>alimentaires AFP/Praticienne <br>en denrées alimentaires AP |  |
 | 51922 | Praticien en échafaudage AFP (champ professionnel Enveloppe des édifices)/ Praticien en échafaudage AP (champ professionnel Enveloppe des édifices) | Praticienne en échafaudage AFP (champ professionnel Enveloppe des édifices)/ Praticienne en échafaudage AP (champ professionnel Enveloppe des édifices) |  |
+| 52013 | Praticien en échafaudage AFP (champ professionnel Enveloppe des édifices)/<br>Praticien en échafaudage AP (champ professionnel Enveloppe des édifices) | Praticienne en échafaudage AFP (champ professionnel Enveloppe des édifices)/<br>Praticienne en échafaudage AP (champ professionnel Enveloppe des édifices) |  |
 | 51919 | Praticien en étanchéité AFP (champ professionnel Enveloppe des édifices)/ Praticien en étanchéité AP (champ professionnel Enveloppe des édifices) | Praticienne en étanchéité AFP (champ professionnel Enveloppe des édifices)/ Praticienne en étanchéité AP (champ professionnel Enveloppe des édifices) |  |
+| 52010 | Praticien en étanchéité AFP (champ professionnel Enveloppe des édifices)/<br>Praticien en étanchéité AP (champ professionnel Enveloppe des édifices) | Praticienne en étanchéité AFP (champ professionnel Enveloppe des édifices)/<br>Praticienne en étanchéité AP (champ professionnel Enveloppe des édifices) |  |
 | 51921 | Praticien en façades AFP (champ professionnel Enveloppe des édifices)/ Praticien en façades AP (champ professionnel Enveloppe des édifices) | Praticienne en façades AFP (champ professionnel Enveloppe des édifices)/ Praticienne en façades AP (champ professionnel Enveloppe des édifices) |  |
+| 52012 | Praticien en façades AFP (champ professionnel Enveloppe des édifices)/<br>Praticien en façades AP (champ professionnel Enveloppe des édifices) | Praticienne en façades AFP (champ professionnel Enveloppe des édifices)/<br>Praticienne en façades AP (champ professionnel Enveloppe des édifices) |  |
 | 19103 | Praticien forestier AFP/<br>Praticien forestier AP | Praticienne forestière AFP/<br>Praticienne forestier AP |  |
 | 45906 | Praticien en mécanique AFP/<br>Praticien en mécanique AP | Praticienne en mécanique AFP/<br>Praticienne en mécanique AP |  |
 | 46320 | Praticien en pneumatiques AFP/<br>Praticien en pneumatiques AP | Praticienne en pneumatiques AFP/<br>Praticienne en pneumatiques AP |  |
 | 51923 | Praticien en stores AFP (champ professionnel Enveloppe des édifices)/ Praticien en stores AP (champ professionnel Enveloppe des édifices) | Praticienne en stores AFP (champ professionnel Enveloppe des édifices)/ Praticienne en stores AP (champ professionnel Enveloppe des édifices) |  |
+| 52014 | Praticien en stores AFP (champ professionnel Enveloppe des édifices)/<br>Praticien en stores AP (champ professionnel Enveloppe des édifices) | Praticienne en stores AFP (champ professionnel Enveloppe des édifices)/<br>Praticienne en stores AP (champ professionnel Enveloppe des édifices) |  |
 | 18114 | Professionnel du cheval CFC/<br>Professionnel du cheval CC | Professionnelle du cheval CFC/<br>Professionnelle du chevCC |  |
 | 18104 | Professionnel du cheval CFC/<br>Professionnel du cheval CC | Professionnelle du cheval CFC/<br>Professionnelle du cheval CC |  |
 | 18115 | Professionnel du cheval CFC/<br>Professionnel du cheval CC | Professionnelle du cheval CFC/<br>Professionnelle du cheval CC | Soins aux <br>chevaux |
@@ -570,6 +614,7 @@ Annexe
 | 18108 | Professionnel du cheval CFC/<br>Professionnel du cheval CC | Professionnelle du cheval CFC/<br>Professionnelle du cheval CC |  |
 | 18119 | Professionnel du cheval CFC/<br>Professionnel du cheval CC | Professionnelle du cheval CFC/<br>Professionnelle du cheval CC | Chevaux de course |
 | 18120 | Professionnel du cheval CFC/<br>Professionnel du cheval CC | Professionnelle du cheval CFC/<br>Professionnelle du cheval CC | Attelage |
+| 18122 | Professionnel du cheval CFC/<br>Professionnel du cheval CC | Professionnelle du cheval CFC/<br>Professionnelle du cheval CC |  |
 | 64616 | Projeteur en technique<br>du bâtiment chauffage CFC/<br>Projeteur en technique <br>du bâtiment chauffage CC | Projeteuse en technique <br>du bâtiment chauffage CFC/<br>Projeteuse en technique <br>du bâtiment chauffage CC |  |
 | 64617 | Projeteur en technique <br>du bâtiment ventilation CFC/<br>Projeteur en technique <br>du bâtiment ventilation CC | Projeteuse en technique <br>du bâtiment ventilation CFC/<br>Projeteuse en technique <br>du bâtiment ventilation CC |  |
 | 64618 | Projeteur en technique <br>du bâtiment sanitaire CFC/<br>Projeteur en technique <br>du bâtiment sanitaire CC | Projeteuse en technique <br>du bâtiment sanitaire CFC/<br>Projeteuse en technique <br>du bâtiment sanitaire CC |  |
@@ -594,6 +639,7 @@ Annexe
 | 78705 | Spécialiste en restauration CFC/ Spécialiste en restauration CC | Spécialiste en restauration CFC/ Spécialiste en restauration CC |  |
 | 79008 | Spécialiste en restauration de système CFC/Spécialiste en restauration de système CC | Spécialiste en restauration de système CFC/Spécialiste en restauration de système CC |  |
 | 51918 | Storiste CFC (champ professionnel Enveloppe des édifices)/ Storiste CC (champ professionnel Enveloppe des édifices) | Storiste CFC (champ professionnel Enveloppe des édifices)/ Storiste CC (champ professionnel Enveloppe des édifices) |  |
+| 52008 | Storiste CFC (champ professionnel Enveloppe des édifices)/<br>Storiste CC (champ professionnel Enveloppe des édifices) | Storiste CFC (champ professionnel Enveloppe des édifices)/<br>Storiste CC (champ professionnel Enveloppe des édifices) |  |
 | 39204 | Tailleur de pierre CFC <br>(Champ professionnel travail <br>de la pierre)/Tailleur de <br>pierre CC (Champ professionnel travail de la pierre) | Tailleuse de pierre CFC <br>(Champ professionnel travail <br>de la pierre)/Tailleuse de <br>pierre CC (Champ professionnel travail de la pierre) |  |
 | 39207 | Tailleur de pierre CFC / <br>Tailleur de pierre CC | Tailleuse de pierre CFC / <br>Tailleuse de pierre CC |  |
 | 39208 | Tailleur de pierre CFC / <br>Tailleur de pierre CC | Tailleuse de pierre CFC / <br>Tailleuse de pierre CC | Sculpture |
