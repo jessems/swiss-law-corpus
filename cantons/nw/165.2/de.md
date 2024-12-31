@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.2"
 title: "Gesetz über die kantonale Pensionskasse"
 lang: "de"
-version: "2019-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/165.2/versions/829/show_as_json"
+version: "2025-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/165.2/versions/1320/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13155"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die kantonale Pensionskasse
 
 (Pensionskassengesetz, PKG)
 
-vom 25.09.2013 (Stand 01.01.2019)
+vom 25.09.2013 (Stand 01.01.2025)
 
 Der Landrat von Nidwalden,
 
@@ -65,7 +65,7 @@ beschliesst:
 
 <sup>2</sup> Die Pensionskasse regelt die Einzelheiten zu den anrechenbaren Lohnbestandteilen in einem Reglement.
 
-<sup>3</sup> Der Koordinationsbetrag entspricht 30% des massgebenden Jahreslohnes, höchstens aber dem Koordinationsbetrag gemäss BVG[^4].
+<sup>3</sup> Der Koordinationsbetrag entspricht 30% des massgebenden Jahreslohnes, höchstens aber 7/8 der maximalen jährlichen AHV-Altersrente. \*
 
 # 2 Organisation der Pensionskasse
 
@@ -128,7 +128,7 @@ beschliesst:
 
 ###### Art. 13 Revisionsstelle
 
-<sup>1</sup> Die Zulassung und die Aufgaben der Revisionsstelle richten sich nach dem BVG[^5].
+<sup>1</sup> Die Zulassung und die Aufgaben der Revisionsstelle richten sich nach dem BVG[^4].
 
 ###### Art. 14 Landrat
 
@@ -147,24 +147,30 @@ beschliesst:
 | BVG-Alter | Arbeitnehmerin / Arbeitnehmer Sparbeiträge | Arbeitgeberin / Arbeitgeber Sparbeiträge |
 |---|---|---|
 | 17–24 | 0.0% | 0.0% |
-| 25–29 | 5.5% | 6.0% |
-| 30–34 | 6.5% | 7.0% |
-| 35–39 | 7.5% | 8.0% |
-| 40–44 | 8.5% | 9.0% |
-| 45–49 | 10.0% | 10.5% |
-| 50–54 | 11.5% | 12.0% |
-| 55–59 | 12.5% | 13.0% |
-| 60–65 | 12.5% | 13.0% |
+| 25–29 | 6.0% \* | 7.5% \* |
+| 30–34 | 7.0% \* | 9.0% \* |
+| 35–39 | 8.0% \* | 10.5% \* |
+| 40–44 | 9.0% \* | 12.0% \* |
+| 45–49 | 10.0% | 13.5% \* |
+| 50–54 | 11.0% \* | 15.0% \* |
+| 55–59 | 12.0% \* | 16.0% \* |
+| 60–65 | 12.0% \* | 16.0% \* |
 
-<sup>2</sup> Bei der Fortsetzung der Erwerbstätigkeit nach dem ordentlichen Rücktrittsalter gemäss Art. 72a PersG[^6] betragen die Sparbeiträge der aktiven versicherten Personen 8.5% sowie für Arbeitgeberinnen und Arbeitgeber 9%. \*
+<sup>2</sup> Bei der Fortsetzung der Erwerbstätigkeit nach dem ordentlichen Rücktrittsalter gemäss Art. 72a PersG[^5] betragen die Sparbeiträge der aktiven versicherten Personen 9.0% sowie für Arbeitgeberinnen und Arbeitgeber 12.0%. Die versicherte Person kann gegenüber der Pensionskasse schriftlich erklären, dass auf die Erhebung von Sparbeiträgen vollständig zu verzichten ist. \*
 
-<sup>3</sup> Die wiederkehrenden Risikobeiträge der aktiven versicherten Personen sowie der Arbeitgeberinnen und Arbeitgeber betragen je 1% des versicherten Lohnes gemäss Art. 6 Abs. 1 Ziff. 2.
+<sup>3</sup> Die wiederkehrenden Risikobeiträge der aktiven versicherten Personen sowie der Arbeitgeberinnen und Arbeitgeber betragen je 1.25% des versicherten Lohnes gemäss Art. 6 Abs. 1 Ziff. 2. Bei Erreichen des ordentlichen Rücktrittsalters reduzieren sich die Risikobeiträge um je 0.5%. \*
 
 <sup>4</sup> Das BVG-Alter entspricht der Differenz zwischen dem laufenden Kalenderjahr und dem Geburtsjahr der versicherten Person.
 
-###### Art. 17 2. besondere Sparpläne
+###### Art. 16a \* 1a. für versicherte Personen wählbare Sparpläne
 
-<sup>1</sup> Jede Arbeitgeberin und jeder Arbeitgeber kann unter Vorbehalt von Abs. 3 in besonderen Sparplänen zusätzlich Sparbeiträge von jährlich insgesamt höchstens 5% des versicherten Lohnes gemäss Art. 6 Abs. 1 Ziff. 1 vorsehen.
+<sup>1</sup> Die Pensionskasse bietet für die versicherten Personen wählbare Sparpläne an, bei denen die Arbeitnehmerinnen und Arbeitnehmer zusätzliche Sparbeiträge leisten.
+
+<sup>2</sup> Der Verwaltungsrat legt die wählbaren Sparpläne in einem Reglement fest.
+
+###### Art. 17 2. besondere Sparpläne der Arbeitgeberinnen und Arbeitgeber \*
+
+<sup>1</sup> Jede Arbeitgeberin und jeder Arbeitgeber kann in besonderen Sparplänen zusätzlich Sparbeiträge von jährlich insgesamt höchstens 3% des versicherten Lohnes gemäss Art. 6 Abs. 1 Ziff. 1 vorsehen. \*
 
 <sup>2</sup> Diese Sparpläne können auch nur für einzelne Arbeitnehmerkategorien bestimmt sein.
 
@@ -177,6 +183,7 @@ beschliesst:
 <sup>2</sup> Die Risikobeiträge werden verwendet für die Finanzierung:
 
 - 1. des Sterbe-, Invaliditäts- und Langleberisikos;
+- 1a. \* des Ausgleichs von Umwandlungsverlusten;
 - 2. der Beiträge an den Sicherheitsfonds;
 - 3. der Verwaltungs- und übrigen Kosten.
 
@@ -184,14 +191,17 @@ beschliesst:
 
 ###### Art. 19 4. Anpassung
 
-<sup>1</sup> Die Pensionskasse ist ermächtigt, die Prozentsätze der Sparbeiträge gemäss Art. 16 Abs. 1 jeder Alterskategorie um höchstens je 10% des ursprünglichen Prozentsatzes zu erhöhen, wenn die Beiträge mittelfristig nicht ausreichen, zusammen mit der Alters-, Hinterlassenen- und Invalidenversicherung die Fortsetzung der gewohnten Lebenshaltung in angemessener Weise beim Eintreten des Vorsorgefalles zu gewährleisten.
+<sup>1</sup> Die Pensionskasse ist ermächtigt, die Prozentsätze der Sparbeiträge gemäss Art. 16 Abs. 1 jeder Alterskategorie um höchstens: \*
 
-<sup>2</sup> Die Pensionskasse ist ermächtigt, den Prozentsatz für wiederkehrende Risikobeiträge gemäss Art. 16 Abs. 3 um höchstens:
+- 1. \* je 10% zu erhöhen, wenn die Beiträge mittelfristig nicht ausreichen, beim Eintreten des Vorsorgefalls die Fortsetzung der gewohnten Lebenshaltung zusammen mit der Alters-, Hinterlassenen- und Invalidenversicherung in angemessener Weise zu gewährleisten;
+- 2. \* je 10% zu senken, wenn beim Eintreten des Vorsorgefalls die Fortsetzung der gewohnten Lebenshaltung zusammen mit der Alters-, Hinterlassenen- und Invalidenversicherung in angemessener Weise gewährleistet bleibt.
 
-- 1. je 1 Prozentpunkt zu erhöhen, wenn die Beiträge mittelfristig nicht ausreichen, um das Sterbe-, Invaliditäts- und Langleberisiko zu tragen;
-- 2. je im selben Umfang zu senken.
+<sup>2</sup> Die Pensionskasse ist ermächtigt, die wiederkehrenden Risikobeiträge gemäss Art. 16 Abs. 3 im gleichen Umfang für die versicherten Personen sowie die Arbeitgeberinnen und Arbeitgeber und um insgesamt höchstens: \*
 
-<sup>3</sup> Die Anpassung der Beiträge hat für die betroffenen aktiven versicherten Personen sowie die Arbeitgeberinnen und Arbeitgeber je im gleichen Umfang zu erfolgen. Sie ist auf Beginn des Kalenderjahres vorzunehmen.
+- 1. \* zwei Prozentpunkte zu erhöhen, wenn die Beiträge mittelfristig nicht ausreichen, um die Finanzierung gemäss Art. 18 Abs. 2 sicherzustellen;
+- 2. \* zwei Prozentpunkte zu senken, wenn die Finanzierung gemäss Art. 18 Abs. 2 sichergestellt ist.
+
+<sup>3</sup> … \*
 
 ###### Art. 20 Massnahmen bei Unterdeckung
 
@@ -311,7 +321,7 @@ beschliesst:
 
 <sup>1</sup> Die erste Amtsdauer des Verwaltungsrates der Pensionskasse beginnt am 1. Juli 2014.
 
-<sup>2</sup> Die Pensionskassenkommission gemäss Art. 56 des Gesetzes vom 25. Juni 2008 über die kantonale Pensionskasse (Pensionskassengesetz, PKG)[^7] übernimmt bis zum Beginn der Amtsdauer des Verwaltungsrates dessen Aufgaben.
+<sup>2</sup> Die Pensionskassenkommission gemäss Art. 56 des Gesetzes vom 25. Juni 2008 über die kantonale Pensionskasse (Pensionskassengesetz, PKG)[^6] übernimmt bis zum Beginn der Amtsdauer des Verwaltungsrates dessen Aufgaben.
 
 ###### Art. 32 4. Teuerungszulagen
 
@@ -325,21 +335,21 @@ beschliesst:
 
 ###### Art. 34 \* 6. Verwendung der Mittel im Teuerungsfonds
 
-<sup>1</sup> Die Mittel, die nach Inkrafttreten dieses Gesetzes als technische Rückstellungen im Teuerungsfonds gemäss Art. 25 des Gesetzes vom 25. Juni 2008 über die kantonale Pensionskasse (Pensionskassengesetz, PKG)[^8] verblieben sind, dienen zur Abfederung von Leistungseinbussen bei neuen Rentnerinnen und Rentnern, welche aufgrund von Leistungsanpassungen durch die Pensionskasse entstehen.
+<sup>1</sup> Die Mittel, die nach Inkrafttreten dieses Gesetzes als technische Rückstellungen im Teuerungsfonds gemäss Art. 25 des Gesetzes vom 25. Juni 2008 über die kantonale Pensionskasse (Pensionskassengesetz, PKG)[^7] verblieben sind, dienen zur Abfederung von Leistungseinbussen bei neuen Rentnerinnen und Rentnern, welche aufgrund von Leistungsanpassungen durch die Pensionskasse entstehen.
 
 <sup>2</sup> Der Verwaltungsrat entscheidet über die Verwendung der Mittel im Teuerungsfonds.
 
-###### Art. 35 Änderung des Entschädigungsgesetzes[^9]
+###### Art. 35 Änderung des Entschädigungsgesetzes[^8]
 
-<sup>1</sup> Das Gesetz vom 17. Dezember 2008 über die Entschädigung der Behörden (Entschädigungsgesetz)[^10] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 17. Dezember 2008 über die Entschädigung der Behörden (Entschädigungsgesetz)[^9] wird wie folgt geändert: …
 
-###### Art. 36 Änderung des Personalgesetzes[^11]
+###### Art. 36 Änderung des Personalgesetzes[^10]
 
-<sup>1</sup> Das Gesetz vom 3. Juni 1998 über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz, PersG)[^12] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 3. Juni 1998 über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz, PersG)[^11] wird wie folgt geändert: …
 
 ###### Art. 37 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz vom 25. Juni 2008 über die kantonale Pensionskasse (Pensionskassengesetz, PKG)[^13] wird aufgehoben.
+<sup>1</sup> Das Gesetz vom 25. Juni 2008 über die kantonale Pensionskasse (Pensionskassengesetz, PKG)[^12] wird aufgehoben.
 
 ###### Art. 38 Inkrafttreten
 
@@ -356,25 +366,82 @@ A 2013, 1582; A 2014, 9
 | 25.09.2013 | 01.01.2014 | Erlass | Erstfassung | A 2013, 1582; A 2014, 9 |
 | 30.08.2017 | 01.01.2018 | Art. 34 | totalrevidiert | A 2017, 1526, 2075 |
 | 31.01.2018 | 01.01.2019 | Art. 16 Abs. 2 | geändert | A 2018, 231, 822 |
+| 24.04.2024 | 01.01.2025 | Art. 6 Abs. 3 | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 16 Abs. 1, Tabelle, "25–29" / "Arbeitnehmerin / Arbeitnehmer Sparbeiträge" | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 16 Abs. 1, Tabelle, "25–29" / "Arbeitgeberin / Arbeitgeber Sparbeiträge" | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 16 Abs. 1, Tabelle, "30–34" / "Arbeitnehmerin / Arbeitnehmer Sparbeiträge" | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 16 Abs. 1, Tabelle, "30–34" / "Arbeitgeberin / Arbeitgeber Sparbeiträge" | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 16 Abs. 1, Tabelle, "35–39" / "Arbeitnehmerin / Arbeitnehmer Sparbeiträge" | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 16 Abs. 1, Tabelle, "35–39" / "Arbeitgeberin / Arbeitgeber Sparbeiträge" | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 16 Abs. 1, Tabelle, "40–44" / "Arbeitnehmerin / Arbeitnehmer Sparbeiträge" | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 16 Abs. 1, Tabelle, "40–44" / "Arbeitgeberin / Arbeitgeber Sparbeiträge" | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 16 Abs. 1, Tabelle, "45–49" / "Arbeitgeberin / Arbeitgeber Sparbeiträge" | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 16 Abs. 1, Tabelle, "50–54" / "Arbeitnehmerin / Arbeitnehmer Sparbeiträge" | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 16 Abs. 1, Tabelle, "50–54" / "Arbeitgeberin / Arbeitgeber Sparbeiträge" | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 16 Abs. 1, Tabelle, "55–59" / "Arbeitnehmerin / Arbeitnehmer Sparbeiträge" | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 16 Abs. 1, Tabelle, "55–59" / "Arbeitgeberin / Arbeitgeber Sparbeiträge" | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 16 Abs. 1, Tabelle, "60–65" / "Arbeitnehmerin / Arbeitnehmer Sparbeiträge" | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 16 Abs. 1, Tabelle, "60–65" / "Arbeitgeberin / Arbeitgeber Sparbeiträge" | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 16 Abs. 2 | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 16 Abs. 3 | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 16a | eingefügt | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 17 | Titel geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 17 Abs. 1 | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 18 Abs. 2, 1a. | eingefügt | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 19 Abs. 1 | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 19 Abs. 1, 1. | eingefügt | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 19 Abs. 1, 2. | eingefügt | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 19 Abs. 2 | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 19 Abs. 2, 1. | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 19 Abs. 2, 2. | geändert | 2024-039 |
+| 24.04.2024 | 01.01.2025 | Art. 19 Abs. 3 | aufgehoben | 2024-039 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.09.2013 | 01.01.2014 | Erstfassung | A 2013, 1582; A 2014, 9 |
+| Art. 6 Abs. 3 | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
+| Art. 16 Abs. 1, Tabelle, "25–29" / "Arbeitnehmerin / Arbeitnehmer Sparbeiträge" | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
+| Art. 16 Abs. 1, Tabelle, "25–29" / "Arbeitgeberin / Arbeitgeber Sparbeiträge" | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
+| Art. 16 Abs. 1, Tabelle, "30–34" / "Arbeitnehmerin / Arbeitnehmer Sparbeiträge" | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
+| Art. 16 Abs. 1, Tabelle, "30–34" / "Arbeitgeberin / Arbeitgeber Sparbeiträge" | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
+| Art. 16 Abs. 1, Tabelle, "35–39" / "Arbeitnehmerin / Arbeitnehmer Sparbeiträge" | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
+| Art. 16 Abs. 1, Tabelle, "35–39" / "Arbeitgeberin / Arbeitgeber Sparbeiträge" | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
+| Art. 16 Abs. 1, Tabelle, "40–44" / "Arbeitnehmerin / Arbeitnehmer Sparbeiträge" | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
+| Art. 16 Abs. 1, Tabelle, "40–44" / "Arbeitgeberin / Arbeitgeber Sparbeiträge" | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
+| Art. 16 Abs. 1, Tabelle, "45–49" / "Arbeitgeberin / Arbeitgeber Sparbeiträge" | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
+| Art. 16 Abs. 1, Tabelle, "50–54" / "Arbeitnehmerin / Arbeitnehmer Sparbeiträge" | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
+| Art. 16 Abs. 1, Tabelle, "50–54" / "Arbeitgeberin / Arbeitgeber Sparbeiträge" | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
+| Art. 16 Abs. 1, Tabelle, "55–59" / "Arbeitnehmerin / Arbeitnehmer Sparbeiträge" | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
+| Art. 16 Abs. 1, Tabelle, "55–59" / "Arbeitgeberin / Arbeitgeber Sparbeiträge" | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
+| Art. 16 Abs. 1, Tabelle, "60–65" / "Arbeitnehmerin / Arbeitnehmer Sparbeiträge" | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
+| Art. 16 Abs. 1, Tabelle, "60–65" / "Arbeitgeberin / Arbeitgeber Sparbeiträge" | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
 | Art. 16 Abs. 2 | 31.01.2018 | 01.01.2019 | geändert | A 2018, 231, 822 |
+| Art. 16 Abs. 2 | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
+| Art. 16 Abs. 3 | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
+| Art. 16a | 24.04.2024 | 01.01.2025 | eingefügt | 2024-039 |
+| Art. 17 | 24.04.2024 | 01.01.2025 | Titel geändert | 2024-039 |
+| Art. 17 Abs. 1 | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
+| Art. 18 Abs. 2, 1a. | 24.04.2024 | 01.01.2025 | eingefügt | 2024-039 |
+| Art. 19 Abs. 1 | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
+| Art. 19 Abs. 1, 1. | 24.04.2024 | 01.01.2025 | eingefügt | 2024-039 |
+| Art. 19 Abs. 1, 2. | 24.04.2024 | 01.01.2025 | eingefügt | 2024-039 |
+| Art. 19 Abs. 2 | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
+| Art. 19 Abs. 2, 1. | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
+| Art. 19 Abs. 2, 2. | 24.04.2024 | 01.01.2025 | geändert | 2024-039 |
+| Art. 19 Abs. 3 | 24.04.2024 | 01.01.2025 | aufgehoben | 2024-039 |
 | Art. 34 | 30.08.2017 | 01.01.2018 | totalrevidiert | A 2017, 1526, 2075 |
 
 [^1]: SR 831.40
 [^2]: SR 831.40
 [^3]: SR 831.40
 [^4]: SR 831.40
-[^5]: SR 831.40
-[^6]: NG 165.1
+[^5]: NG 165.1
+[^6]: A 2008, 1369, 1651, 1845
 [^7]: A 2008, 1369, 1651, 1845
-[^8]: A 2008, 1369, 1651, 1845
+[^8]: NG 161.3
 [^9]: NG 161.3
-[^10]: NG 161.3
+[^10]: NG 165.1
 [^11]: NG 165.1
-[^12]: NG 165.1
-[^13]: A 2008, 1369, 1651, 1845
+[^12]: A 2008, 1369, 1651, 1845
