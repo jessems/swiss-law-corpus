@@ -1,30 +1,32 @@
 ---
 jurisdiction: "NE"
 number: "821.121.34"
-title: "Arrêté fixant les tarifs de soins de longue durée au sens de l’article 25a LAMal dispensés en établissement médico-social"
+title: "Arrêté fixant au 1er janvier 2025 les tarifs de soins de longue durée au sens de l’article 25a LAMal dispensés en établissement médico-social"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/235057/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251405/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12544"
 format: "pdf"
 ---
 
 821.121.34
-10
+
+20
 janvier
-2024
+2025
 
 Arrêté
-fixant les tarifs de soins de longue durée au sens de
-l’article 25a LAMal dispensés en établissement médicosocial
+fixant au 1er janvier 2025 les tarifs de soins de longue
+durée au sens de l’article 25a LAMal dispensés en
+établissement médico-social
 
 État au
-1er janvier 2024
+1er janvier 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’assurance-maladie (LAMal), du 18 mars 19941) ;
 vu l'ordonnance sur l'assurance-maladie (OAMal), du 27 juin 19952) ;
-vu l'ordonnance du Département fédéral de l'intérieur (DFI) sur les prestations
+vu l’ordonnance du Département fédéral de l'intérieur (DFI) sur les prestations
 dans l'assurance obligatoire des soins en cas de maladie (ordonnance sur les
 prestations de l'assurance des soins, OPAS), du 29 septembre 19953) ;
 vu la loi de santé (LS), du 6 février 19954) ;
@@ -33,10 +35,9 @@ vu la loi sur le financement des établissements médico-sociaux (LFinEMS), du
 vu le règlement sur le financement résiduel des soins en cas de maladie (RFRS),
 du 9 juillet 20186) ;
 vu le règlement sur la reconnaissance des conditions générales de travail des
-établissements médicaux-sociaux (art. 24 LFinEMS) (RRCGT), du 9 juillet
-20187) ;
-sur la proposition du conseiller d’État, chef du Département des finances et de
-la santé,
+établissements médico-sociaux (art. 24 LFinEMS) (RRCGT), du 9 juillet 20187) ;
+sur la proposition du conseiller d’État, chef du Département de la santé, des
+régions et des sports,
 arrête :
 
 Tarifs journaliers
@@ -52,12 +53,12 @@ Matériel LiMA
 Art. 2 1Le matériel relevant de la catégorie A de l’annexe 2 de l'ordonnance du
 Département fédéral de l'intérieur (DFI) sur les prestations de l'assurance
 obligatoire des soins en cas de maladie (ordonnance sur les prestations de
-l'assurance des soins, OPAS), du 29 septembre 1995 (matériel LiMA ; ci-après :
+l'assurance des soins, OPAS), du 29 septembre 1995 (matériel LiMA ; ci- après :
 annexe 2 OPAS) est inclus dans les tarifs fixés dans l’annexe, conformément
 aux dispositions de la loi fédérale sur l’assurance-maladie (LAMal), du 18 mars
 1994.
 
-FO 2024 No 2
+FO 2025 No 4
 1) RS 832.10
 2) RS 832.102
 3) RS 832.112.31
@@ -84,7 +85,7 @@ Abrogation
 
 Art. 3 Le présent arrêté abroge et remplace l’arrêté fixant les tarifs de soins de
 longue durée au sens de l’article 25a LAMal dispensés en établissement
-médico-social, du 23 août 20238).
+médico-social, du 10 janvier 20248).
 
 Entrée en vigueur
 et publication
@@ -93,7 +94,7 @@ Art. 4
 
 1
 
-Le présent arrêté entre en vigueur au 1er janvier 2024.
+Le présent arrêté entre en vigueur au 1er janvier 2025.
 
 2
 
@@ -104,4 +105,435 @@ législation neuchâteloise.
 
 2
 
-FO 2023 N°34
+FO 2024 N° 2
+
+821.121.34
+
+Annexe à l'arrêté du 20 janvier fixant les tarifs au 1er janvier 2025 des soins de longue durée dispensés
+en EMS (art. 25a LAMal)
+
+Degré
+PLAISIR
+
+Minutes de
+soins
+requises
+
+A
+
+1
+
+20]
+
+9.60
+
+Degré
+OPAS
+
+EMS sans
+CGT
+d'association –
+tarif de
+base
+
+EMS
+appliquant
+des CGT
+reconnues
+selon
+RRCGT
+
+EMS
+appliquant
+la CCT
+santé 21
+
+EMS
+hors
+canton
+
+EMS sans
+CGT d'association – tarif
+de base
+
+EMS
+appliquant
+des CGT
+reconnues
+selon
+RRCGT
+
+EMS
+appliquant la
+CCT santé 21
+
+EMS hors
+canton
+
+1.80
+
+0.00
+
+0.00
+
+0.50
+
+0.00
+
+11.40
+
+11.40
+
+11.90
+
+11.40
+
+B
+
+2
+
+]20-40]
+
+19.20
+
+9.00
+
+0.00
+
+0.00
+
+3.70
+
+0.00
+
+28.20
+
+28.20
+
+31.90
+
+28.20
+
+C
+
+3
+
+]40-60]
+
+28.80
+
+16.60
+
+0.00
+
+0.00
+
+6.50
+
+0.00
+
+45.40
+
+45.40
+
+51.90
+
+45.40
+
+D
+
+4
+
+]60-80]
+
+38.40
+
+21.00
+
+0.00
+
+0.00
+
+12.20
+
+0.00
+
+59.40
+
+59.40
+
+71.60
+
+59.40
+
+E
+
+5
+
+]80-100]
+
+48.00
+
+21.60
+
+0.00
+
+6.80
+
+24.40
+
+6.80
+
+69.60
+
+76.40
+
+94.00
+
+76.40
+
+F
+
+6
+
+]100-120]
+
+57.60
+
+22.30
+
+4.70
+
+12.90
+
+34.40
+
+12.90
+
+84.60
+
+92.80
+
+114.30
+
+92.80
+
+G
+
+7
+
+]120-140]
+
+67.20
+
+23.00
+
+9.20
+
+19.60
+
+45.10
+
+19.60
+
+99.40
+
+109.80
+
+135.30
+
+109.80
+
+H
+
+8
+
+]140-160]
+
+76.80
+
+23.00
+
+15.20
+
+27.30
+
+56.70
+
+27.30
+
+115.00
+
+127.10
+
+156.50
+
+127.10
+
+I
+
+9
+
+]160-180]
+
+86.40
+
+23.00
+
+21.20
+
+34.90
+
+68.20
+
+34.90
+
+130.60
+
+144.30
+
+177.60
+
+144.30
+
+J
+
+10
+
+]180-200]
+
+96.00
+
+23.00
+
+27.20
+
+42.60
+
+79.80
+
+42.60
+
+146.20
+
+161.60
+
+198.80
+
+161.60
+
+K
+
+11
+
+]200-220]
+
+105.60
+
+23.00
+
+33.10
+
+50.20
+
+91.30
+
+50.20
+
+161.70
+
+178.80
+
+219.90
+
+178.80
+
+L
+
+12
+
+]220
+
+115.20
+
+23.00
+
+57.90
+
+196.10
+
+12a
+
+]220-240]
+
+39.20
+
+57.90
+
+102.90
+
+177.40
+
+196.10
+
+241.10
+
+12b
+
+]240-260]
+
+56.20
+
+76.50
+
+125.50
+
+194.40
+
+214.70
+
+263.70
+
+12c
+
+]260-280]
+
+73.30
+
+95.20
+
+148.10
+
+211.50
+
+233.40
+
+286.30
+
+12d
+
+]280-300]
+
+90.20
+
+113.90
+
+170.70
+
+228.40
+
+252.10
+
+308.90
+
+12e
+
+]300
+
+0.77
+
+0.85
+
+1.05
+
+3
