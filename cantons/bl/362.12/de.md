@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.12"
 title: "Verordnung über die Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2024-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/362.12/versions/3849/show_as_json"
+version: "2025-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/362.12/versions/4093/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2669"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Prämienverbilligung in der Krankenpflegeversicherung
 
 (Prämienverbilligungsverordnung, PVV)
 
-Vom 12.11.2002 (Stand 01.01.2024)
+Vom 12.11.2002 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -59,9 +59,9 @@ beschliesst:
 
 <sup>1</sup> Die Richtprämie beträgt: \*
 
-- a. \* CHF 340.– im Monat für Erwachsene;
-- b. \* CHF 293.– im Monat für junge Erwachsene;
-- c. \* CHF 151.– im Monat für Kinder.
+- a. \* CHF 364.– im Monat für Erwachsene;
+- b. \* CHF 307.– im Monat für junge Erwachsene;
+- c. \* CHF 157.– im Monat für Kinder.
 
 <sup>1<sup>bis</sup></sup> … \*
 
@@ -383,6 +383,9 @@ GS 34.0694
 | 19.12.2023 | 01.01.2024 | § 5 Abs. 1, Bst. a. | geändert | GS 2023.109 |
 | 19.12.2023 | 01.01.2024 | § 5 Abs. 1, Bst. b. | geändert | GS 2023.109 |
 | 19.12.2023 | 01.01.2024 | § 5 Abs. 1, Bst. c. | geändert | GS 2023.109 |
+| 10.12.2024 | 01.01.2025 | § 5 Abs. 1, Bst. a. | geändert | GS 2024.069 |
+| 10.12.2024 | 01.01.2025 | § 5 Abs. 1, Bst. b. | geändert | GS 2024.069 |
+| 10.12.2024 | 01.01.2025 | § 5 Abs. 1, Bst. c. | geändert | GS 2024.069 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -407,15 +410,18 @@ GS 34.0694
 | § 5 Abs. 1, Bst. a. | 28.08.2018 | 01.01.2019 | geändert | GS 2018.058 |
 | § 5 Abs. 1, Bst. a. | 20.12.2022 | 01.01.2023 | geändert | GS 2022.109 |
 | § 5 Abs. 1, Bst. a. | 19.12.2023 | 01.01.2024 | geändert | GS 2023.109 |
+| § 5 Abs. 1, Bst. a. | 10.12.2024 | 01.01.2025 | geändert | GS 2024.069 |
 | § 5 Abs. 1, Bst. b. | 27.10.2015 | 01.01.2016 | geändert | GS 2015.061 |
 | § 5 Abs. 1, Bst. b. | 28.08.2018 | 01.01.2019 | geändert | GS 2018.058 |
 | § 5 Abs. 1, Bst. b. | 09.04.2019 | 01.01.2020 | geändert | GS 2021.004 |
 | § 5 Abs. 1, Bst. b. | 20.12.2022 | 01.01.2023 | geändert | GS 2022.109 |
 | § 5 Abs. 1, Bst. b. | 19.12.2023 | 01.01.2024 | geändert | GS 2023.109 |
+| § 5 Abs. 1, Bst. b. | 10.12.2024 | 01.01.2025 | geändert | GS 2024.069 |
 | § 5 Abs. 1, Bst. c. | 27.10.2015 | 01.01.2016 | geändert | GS 2015.061 |
 | § 5 Abs. 1, Bst. c. | 28.08.2018 | 01.01.2019 | geändert | GS 2018.058 |
 | § 5 Abs. 1, Bst. c. | 20.12.2022 | 01.01.2023 | geändert | GS 2022.109 |
 | § 5 Abs. 1, Bst. c. | 19.12.2023 | 01.01.2024 | geändert | GS 2023.109 |
+| § 5 Abs. 1, Bst. c. | 10.12.2024 | 01.01.2025 | geändert | GS 2024.069 |
 | § 5 Abs. 1<sup>bis</sup> | 09.04.2019 | 01.01.2020 | eingefügt | GS 2021.004 |
 | § 5 Abs. 1<sup>bis</sup> | 20.12.2022 | 01.01.2023 | aufgehoben | GS 2022.109 |
 | § 5 Abs. 1<sup>ter</sup> | 09.04.2019 | 01.01.2020 | eingefügt | GS 2021.004 |
