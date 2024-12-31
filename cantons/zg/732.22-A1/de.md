@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "732.22-A1"
 title: "Reglement über die Abfallbewirtschaftung des Zeba (Anhang)"
 lang: "de"
-version: "2023-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/732.22-A1/versions/2396/show_as_json"
+version: "2025-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/732.22-A1/versions/2635/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21415"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Abfallbewirtschaftung des Zeba (Anhang) \*
 
-Vom 19. Mai 2005 (Stand 1. Januar 2023)
+Vom 19. Mai 2005 (Stand 1. Januar 2025)
 
 Die Delegiertenversammlung des Zweckverbandes für die Bewirtschaftung der Abfälle,
 
@@ -92,17 +92,21 @@ beschliesst:
 
 <sup>1</sup> Bereitstellungsarten
 
-- a) \* in gebührenpflichtigen Kehrichtsäcken des Zeba
-- b) \* in Containern, Unterflur- und Halbunterfluranlagen mit gebührenpflichtigen Kehrichtsäcken des Zeba
-- c) \* in Containern, Unterflur- und Halbunterfluranlagen mit offiziellen Erkennungs-Chips des Zeba zur gewichtsabhängigen Entsorgung
+- a) \* Hauskehricht:
+  -  in gebührenpflichtigen Kehrichtsäcken des Zeba;
+  -  in Rollcontainern, öffentlichen Unterfluranlagen oder Oberflurcontainern mit gebührenpflichtigen Kehrichtsäcken des Zeba;
+- b) \* Betriebskehricht:
+  -  in öffentlichen Unterfluranlagen oder Oberflurcontainern mit gebührenpflichtigen Kehrichtsäcken des Zeba;
+  -  in Rollcontainern, Unterfluranlagen oder Oberflurcontainern mit offiziellen Erkennungs-Chips des Zeba zur gewichtsabhängigen Entsorgung. Rollcontainer dürfen nur am Vorabend oder am Abholtag selbst am Strassenrand stehen. Oberflurcontainer müssen zur Abholung angemeldet werden;
+  -  Oberflur- oder Unterflur-Presscontainer mit Hakenaufnahme.
+- c) \* …
 - d) \* …
 
-<sup>2</sup> Zulässige Gebinde
+<sup>2</sup> Zulässige Gebinde \*
 
-- a) Verzinkte Container und Kunststoffcontainer mit 4 Rädern und einem Fassungsvermögen von 660, 770 oder 800 Litern. Grüne Container müssen klar als Container für Haus- und Betriebskehricht gekennzeichnet sein. Die Container müssen über eine Feststellbremse verfügen. Ebenfalls zulässig sind Container mit einem Fassungsvermögen von 240 Litern und 2 Rädern. Halbunterflur- und Ganzunterflursysteme mit einer Kinshofer oder Haken Halterung für die Leerung mit mindestens 3000 Liter Fassungsvermögen.
-- b) Presscontainer in Hebesystemen mit mindestens 20 m³ Fassungsvermögen.
-
-Sämtliche Container müssen von den Sammelfahrzeugen in jedem Fall mit den üblichen Kamm- oder Containerschüttungen geleert werden können.
+- a) \* Verzinkte Container und Kunststoffcontainer mit 4 Rädern und einem Fassungsvermögen von 660, 770 oder 800 Litern. Grüne Container müssen klar als Container für Haus- und Betriebskehricht gekennzeichnet sein. Die Container müssen über eine Feststellbremse verfügen. Ebenfalls zulässig sind Container mit einem Fassungsvermögen von 240 Litern und 2 Rädern.
+- b) \* Sämtliche Container müssen von den Sammelfahrzeugen in jedem Fall mit den üblichen Kamm- oder Containerschüttungen geleert werden können.
+- c) \* Unterflur-/Oberflurcontainer müssen mit einer Kinshofer-Halterung ausgerüstet sein.
 
 ###### § 17 Kompostierbare Abfälle
 
@@ -131,7 +135,7 @@ Die Container müssen über eine Feststellbremse verfügen. Andersfarbige oder v
 
 - a) Trockenes Laub darf in biologisch abbaubaren Säcken von 140 Litern mit der typischen weissen Gittermusterung zur Abholung bereitgestellt werden. Das Maximalgewicht beträgt 10 Kilogramm pro Sack.
 
-# 3. Rahmenbedingungen für Unterflur- und Halbunterfluranlagen \*
+# 3. Rahmenbedingungen für Unterfluranlagen und Oberflurcontainer \*
 
 ###### § 18 \* Zufahrt
 
@@ -143,7 +147,7 @@ Die Container müssen über eine Feststellbremse verfügen. Andersfarbige oder v
 
 ###### § 20 \* Bauliche Anforderungen
 
-<sup>1</sup> Unterflur- und Halbunterfluranlagen verfügen über einen Pumpensumpf oder eine Entwässerung via die Schmutzwasserkanalisation. Sie erfüllen die Anforderungen der Normalien für Unterflursammelstellen (UFC).
+<sup>1</sup> Unterfluranlagen verfügen über einen Pumpensumpf oder eine Entwässerung via die Schmutzwasserkanalisation. Sie erfüllen die Anforderungen der Normalien für Unterflursammelstellen (UFC). \*
 
 ###### § 21 \* Signalisation
 
@@ -192,6 +196,20 @@ GS 28, 603
 | 18.05.2022 | 01.01.2023 | § 19 Abs. 1 | geändert | GS 2022/066 |
 | 18.05.2022 | 01.01.2023 | § 22 Abs. 1 | geändert | GS 2022/066 |
 | 18.05.2022 | 01.01.2023 | § 23 Abs. 1 | geändert | GS 2022/066 |
+| 22.08.2024 | 01.01.2025 | § 16 Abs. 1, a) | geändert | GS 2024/062 |
+| 22.08.2024 | 01.01.2025 | § 16 Abs. 1, a), 1. | eingefügt | GS 2024/062 |
+| 22.08.2024 | 01.01.2025 | § 16 Abs. 1, a), 2. | eingefügt | GS 2024/062 |
+| 22.08.2024 | 01.01.2025 | § 16 Abs. 1, b) | geändert | GS 2024/062 |
+| 22.08.2024 | 01.01.2025 | § 16 Abs. 1, b), 1. | eingefügt | GS 2024/062 |
+| 22.08.2024 | 01.01.2025 | § 16 Abs. 1, b), 2. | eingefügt | GS 2024/062 |
+| 22.08.2024 | 01.01.2025 | § 16 Abs. 1, b), 3. | eingefügt | GS 2024/062 |
+| 22.08.2024 | 01.01.2025 | § 16 Abs. 1, c) | aufgehoben | GS 2024/062 |
+| 22.08.2024 | 01.01.2025 | § 16 Abs. 2 | geändert | GS 2024/062 |
+| 22.08.2024 | 01.01.2025 | § 16 Abs. 2, a) | geändert | GS 2024/062 |
+| 22.08.2024 | 01.01.2025 | § 16 Abs. 2, b) | geändert | GS 2024/062 |
+| 22.08.2024 | 01.01.2025 | § 16 Abs. 2, c) | eingefügt | GS 2024/062 |
+| 22.08.2024 | 01.01.2025 | Titel 3. | geändert | GS 2024/062 |
+| 22.08.2024 | 01.01.2025 | § 20 Abs. 1 | geändert | GS 2024/062 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -205,20 +223,34 @@ GS 28, 603
 | § 9 Abs. 1 | 05.11.2018 | 01.01.2019 | geändert | GS 2018/37 |
 | § 14 Abs. 1 | 05.11.2018 | 01.01.2019 | geändert | GS 2018/37 |
 | § 16 Abs. 1, a) | 18.05.2022 | 01.01.2023 | geändert | GS 2022/066 |
+| § 16 Abs. 1, a) | 22.08.2024 | 01.01.2025 | geändert | GS 2024/062 |
+| § 16 Abs. 1, a), 1. | 22.08.2024 | 01.01.2025 | eingefügt | GS 2024/062 |
+| § 16 Abs. 1, a), 2. | 22.08.2024 | 01.01.2025 | eingefügt | GS 2024/062 |
 | § 16 Abs. 1, b) | 01.09.2011 | 01.01.2012 | geändert | GS 31, 501 |
 | § 16 Abs. 1, b) | 18.05.2022 | 01.01.2023 | geändert | GS 2022/066 |
+| § 16 Abs. 1, b) | 22.08.2024 | 01.01.2025 | geändert | GS 2024/062 |
+| § 16 Abs. 1, b), 1. | 22.08.2024 | 01.01.2025 | eingefügt | GS 2024/062 |
+| § 16 Abs. 1, b), 2. | 22.08.2024 | 01.01.2025 | eingefügt | GS 2024/062 |
+| § 16 Abs. 1, b), 3. | 22.08.2024 | 01.01.2025 | eingefügt | GS 2024/062 |
 | § 16 Abs. 1, c) | 01.09.2011 | 01.01.2012 | geändert | GS 31, 501 |
 | § 16 Abs. 1, c) | 18.05.2022 | 01.01.2023 | geändert | GS 2022/066 |
+| § 16 Abs. 1, c) | 22.08.2024 | 01.01.2025 | aufgehoben | GS 2024/062 |
 | § 16 Abs. 1, d) | 05.11.2018 | 01.01.2019 | aufgehoben | GS 2018/37 |
+| § 16 Abs. 2 | 22.08.2024 | 01.01.2025 | geändert | GS 2024/062 |
+| § 16 Abs. 2, a) | 22.08.2024 | 01.01.2025 | geändert | GS 2024/062 |
+| § 16 Abs. 2, b) | 22.08.2024 | 01.01.2025 | geändert | GS 2024/062 |
+| § 16 Abs. 2, c) | 22.08.2024 | 01.01.2025 | eingefügt | GS 2024/062 |
 | § 17 Abs. 1, a) | 18.05.2022 | 01.01.2023 | geändert | GS 2022/066 |
 | § 17 Abs. 3, d) | 05.11.2018 | 01.01.2019 | geändert | GS 2018/37 |
 | Titel 3. | 01.09.2011 | 01.01.2012 | eingefügt | GS 31, 501 |
+| Titel 3. | 22.08.2024 | 01.01.2025 | geändert | GS 2024/062 |
 | § 18 | 01.09.2011 | 01.01.2012 | eingefügt | GS 31, 501 |
 | § 18 Abs. 1 | 05.11.2018 | 01.01.2019 | geändert | GS 2018/37 |
 | § 18 Abs. 1 | 18.05.2022 | 01.01.2023 | geändert | GS 2022/066 |
 | § 19 | 01.09.2011 | 01.01.2012 | eingefügt | GS 31, 501 |
 | § 19 Abs. 1 | 18.05.2022 | 01.01.2023 | geändert | GS 2022/066 |
 | § 20 | 01.09.2011 | 01.01.2012 | eingefügt | GS 31, 501 |
+| § 20 Abs. 1 | 22.08.2024 | 01.01.2025 | geändert | GS 2024/062 |
 | § 21 | 01.09.2011 | 01.01.2012 | eingefügt | GS 31, 501 |
 | § 22 | 01.09.2011 | 01.01.2012 | eingefügt | GS 31, 501 |
 | § 22 Abs. 1 | 18.05.2022 | 01.01.2023 | geändert | GS 2022/066 |
