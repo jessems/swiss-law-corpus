@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.210"
 title: "Energieverordnung des Kantons Graubünden"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/245066/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249238/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7894"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 820.210
 
 Energieverordnung des Kantons Graubünden (BEV)
-Vom 19. Oktober 2020 (Stand 1. Januar 2021)
+Vom 19. Oktober 2020 (Stand 1. Januar 2025)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 19. Oktober 2020
@@ -686,27 +686,30 @@ wärmetechnische Sanierung der Gebäudehülle im Rahmen einer Teil- oder Gesamts
 Förderberechtigt sind die Bauteile der thermischen Gebäudehülle, wobei insbesondere verlangt wird, dass sie die energetischen Anforderungen gemäss Anhang 12 erfüllen. Fenster sind nur förderberechtigt, wenn gleichzeitig die sie umgebende
 Fassaden- oder Dachfläche saniert wird.
 3
-Für Gesamtsanierungen kann der Kanton einen Beitragsbonus gewähren. Eine Gesamtsanierung liegt vor, wenn alle drei Hauptflächen eines Gebäudes (Fassade,
-Fenster, Dach/Estrichboden) gleichzeitig erneuert werden und die Fördervoraussetzungen erfüllen.
+…*
 4
 Als Voraussetzung für die Ausrichtung von Förderbeiträgen kann ein Gebäudeenergieausweis der Kantone mit Beratungspflicht (GEAK Plus) verlangt werden.
 Art. 46
 Wärmepumpen, Holzfeuerungen und thermische Solaranlagen
 1
-Unter die beitragsberechtigte Haustechnik gemäss Artikel 20 und Artikel 22 des
-Gesetzes fallen Anlagen für Raumwärme und Brauchwarmwasser in bestehenden
-Bauten, wie namentlich Wärmepumpen, Holzfeuerungen und thermische Solaranlagen. Für Wärmeverbünde gelten die Vorgaben von Artikel 48.
+Unter die beitragsberechtigte Haustechnik gemäss Artikel 20 des Gesetzes fallen
+Anlagen für Raumwärme und Brauchwarmwasser in bestehenden Bauten, wie namentlich Holzfeuerungen, thermische Solaranlagen, Sole-Wasser-, Wasser-WasserWärmepumpen bis 70 kW Nennleistung und Luft-Wasser-Wärmepumpen unabhängig von der Nennleistung. Für Wärmeverbünde gelten die Vorgaben von Artikel 48. *
 2
-Bei Wärmeerzeugungsanlagen ist nur das Hauptheizsystem beitragsberechtigt. Die
-Wärmemenge muss mindestens zu 75 Prozent mit erneuerbarer Energie erzeugt werden und es muss eine bestehende Ölheizung, Erdgasheizung oder elektrische Widerstandsheizung ersetzt werden.
-3
-Für Erstinstallationen von Wärmeverteilsystemen können Zusatzbeiträge ausgerichtet werden, sofern diese gleichzeitig mit dem Einbau förderberechtigter Wärmeerzeugungsanlagen erfolgen.
+Wärmepumpen und Holzfeuerungen gemäss Absatz 1 sind beitragsberechtigt, sofern eine Öl-, Gas- oder elektrische Widerstandsheizung ersetzt wird. Bei solchen
+Anlagen mit einer Nennleistung bis 100 kW sind 100 Prozent des Gesamtwärmebedarfs für Raumwärme und Brauchwarmwasser mit erneuerbarer Energie zu erzeugen. Bei solchen Anlagen ab 100 kW sind 90 Prozent des Gesamtwärmebedarfs für
+Raumwärme und Brauchwarmwasser mit erneuerbarer Energie zu erzeugen. *
+2bis
+Bei bivalenten Wärmeerzeugungsanlagen gemäss Absatz 1 ist die Kombination
+mit einem erneuerbaren Heizsystem förderberechtigt. *
 
 15
 
 820.210
-4
+3
 
+Der Förderbeitrag wird bei Wärmepumpen und Holzfeuerungen gemäss Absatz 1
+mit maximal 50 W installierte Nennleistung pro m² Energiebezugsfläche (vor Sanierung) bemessen. *
+4
 Für thermische Solaranlagen zur Erzeugung von Brauchwarmwasser sowie zur
 Heizungsunterstützung können Beiträge ausgerichtet werden, sofern es sich um eine
 Erstinstallation einer Anlage mit einer thermischen Kollektor-Nennleistung von
@@ -714,8 +717,7 @@ mindestens 2 kW handelt oder um eine Anlagenerweiterung, bei welcher die zusätz
 5
 Gefördert werden nur Anlagen, welche dem Stand der Technik entsprechen. Als
 Voraussetzung für die Ausrichtung von Förderbeiträgen kann ein Nachweis über die
-Qualitätssicherung verlangt werden. Bei Anlagen mit einer Heizleistung von über
-70 kW kann zusätzlich ein Qualitätsmanagement gefordert werden.
+Qualitätssicherung verlangt werden. *
 Art. 47
 Luft-Wasser-Wärmepumpen
 1
@@ -732,21 +734,26 @@ Beiträge gemäss Artikel 20 und Artikel 22 des Gesetzes können an die Neuerste
 Raumwärme und Brauchwarmwasser in bestehenden Bauten eingesetzt wird.
 2
 Beitragsberechtigt sind Wärmeverbünde, wenn die Wärmeerzeugungsanlage eine
-Heizleistung von mindestens 70 kW erbringt und die Wärmemenge mindestens zu
-75 Prozent mit erneuerbarer Energie erzeugt wird. Erfolgt die Speisung des Wärmeverbundes mittels Abwärme einer Kehrichtverbrennungsanlage, muss die Wärmemenge für die Ausrichtung von Beiträgen mindestens zu 50 Prozent mit erneuerbarer
-Energie erzeugt werden.
+Nennleistung von mindestens 70 kW erbringt. Bei Wärmeerzeugungsanlagen mit einer Nennleistung bis 100 kW sind 100 Prozent des Gesamtwärmebedarfs für Raumwärme und Brauchwarmwasser mit erneuerbarer Energie zu erzeugen. Bei Anlagen
+ab 100 kW sind 90 Prozent des Gesamtwärmebedarfs für Raumwärme und Brauchwarmwasser mit erneuerbarer Energie zu erzeugen. Die Wärmemenge im Wärmenetz muss mindestens zu 75 Prozent mit erneuerbarer Energie erzeugt werden. Erfolgt die Speisung des Wärmeverbunds mittels Abwärme einer Kehrichtverbrennungsanlage, muss die Wärmemenge für die Ausrichtung von Beiträgen mindestens
+zu 50 Prozent mit erneuerbarer Energie erzeugt werden. *
 3
 Massgebend für die Berechnung der Heizleistung gemäss Absatz 2 ist der Wärmebezug bestehender Gebäude, in denen durch den Wärmenetzanschluss bestehende
 Ölheizungen, Erdgasheizungen oder elektrische Widerstandsheizungen ersetzt werden.
+
+16
+
+820.210
 4
-Für Anschlüsse an in Betrieb stehende Wärmeverbünde können Beiträge ausgerichtet werden, wenn damit bestehende Ölheizungen, Erdgasheizungen oder elektrische Widerstandsheizungen ersetzt werden und keine Erweiterung des Wärmeverbunds im Sinne von Absatz 1 vorliegt.
+
+Für Anschlüsse bis 70 kW Nennleistung an in Betrieb stehende Wärmenetze gemäss Absatz 2 können Beiträge ausgerichtet werden, wenn damit bestehende Ölheizungen, Erdgasheizungen oder elektrische Widerstandsheizungen ersetzt werden
+und keine Erweiterung des Wärmeverbunds im Sinne von Absatz 1 vorliegt. Bei bivalenten Anlagen ist die Kombination mit einem erneuerbaren Heizsystem förderberechtigt. *
+4bis
+Der Förderbeitrag wird bei Anschlüssen an ein Wärmenetz mit maximal 50 W installierte Nennleistung pro m² Energiebezugsfläche bemessen. *
 5
 Gefördert werden nur Anlagen, welche dem Stand der Technik entsprechen. Als
 Voraussetzung für die Ausrichtung von Förderbeiträgen kann ein Nachweis über die
 Qualitätssicherung verlangt und zusätzlich ein Qualitätsmanagement gefordert werden.
-16
-
-820.210
 Art. 49
 Komfortlüftungsanlagen
 1
@@ -776,35 +783,35 @@ An aufgeständerte Anlagen auf Steildächern werden keine Beiträge gewährt.
 3
 Bifaciale Photovoltaikanlagen sind von der Anforderung der Ausrichtung gemäss
 Absatz 1 befreit.
+
+17
+
+820.210
 Art. 53
 Beitragsrahmen
 1
 Gemäss Artikel 18 des Gesetzes werden für Neubauten mit Vorbildcharakter Beiträge bis 100 000 Franken ausgerichtet.
 2
-Gemäss Artikel 19 des Gesetzes werden für Massnahmen an der Gebäudehülle
-Beiträge bis 200 000 Franken ausgerichtet (einschliesslich eines allfälligen Gesamtsanierungsbonus).
+Gemäss Artikel 19 des Gesetzes und gemäss Artikel 54a Absatz 1 Litera c der
+Energieverordnung des Bundes6) werden für Massnahmen an der Gebäudehülle Beiträge bis 200 000 Franken ausgerichtet (einschliesslich eines allfälligen Gesamtsanierungsbonus). *
 3
-Gemäss Artikel 20 und Artikel 22 des Gesetzes werden bei Massnahmen an haustechnischen Anlagen folgende Beiträge ausgerichtet:
-a)
-bei Holzheizungen und Wärmepumpen bis 200 000 Franken (einschliesslich
-eines allfälligen Zusatzbeitrags für das Wärmeverteilsystem);
-b)
-bei thermischen Solaranlagen bis 50 000 Franken;
+Gemäss Artikel 20 des Gesetzes und gemäss Artikel 54a Absatz 1 Litera a der
+Energieverordnung des Bundes7) werden für Massnahmen an haustechnischen Anlagen folgende Beiträge ausgerichtet: *
+a) * bei monovalenten Holzheizungen und Wärmepumpen bis 200 000 Franken,
+bei bivalenten Anlagen in der Summe bis 200 000 Franken;
+b) * bei thermischen Solaranlagen bis 100 000 Franken;
 c)
 bei Wärmeverbünden bis 200 000 Franken für das Wärmenetz;
-
-17
-
-820.210
-d)
-
-bei Anschlüssen an einen in Betrieb stehenden Wärmeverbund bis 100 000
-Franken (einschliesslich eines allfälligen Zusatzbeitrags für das Wärmeverteilsystem);
+d) * bei Anschlüssen an einen in Betrieb stehenden Wärmeverbund bis 100 000
+Franken;
 e)
 bei Komfortlüftungsanlagen bis 100 000 Franken.
 4
 Gemäss Artikel 21 des Gesetzes werden an Nutzungsgradverbesserungen Beiträge
 bis 100 000 Franken ausgerichtet.
+4bis
+Gemäss Artikel 54a Absatz 1 Litera b der Energieverordnung des Bundes8) werden an die Erstinstallation von hydraulischen Wärmeverteilsystemen Beiträge bis
+100 000 Franken ausgerichtet. *
 5
 Gemäss Artikel 23a des Gesetzes werden an die Winterstromproduktionsanlagen
 Beiträge bis 200 000 Franken ausgerichtet.
@@ -815,13 +822,26 @@ Erzielt eine vom Kanton finanziell geförderte Massnahme eine Wirkung in Form
 einer CO₂-Einsparung, so beansprucht der Kanton diese CO₂-Wirkung für die Ab rechnung der Globalbeiträge gegenüber dem Bund. Die CO₂-Wirkung kann nicht
 aufgeteilt oder anderen Organisationen abgetreten werden.
 2
-Die von der CO₂-Abgabe gemäss dem Bundesgesetz über die Reduktion der CO ₂Emissionen6) befreiten Unternehmen sind nicht förderberechtigt, sofern es sich um
+Die von der CO₂-Abgabe gemäss dem Bundesgesetz über die Reduktion der CO ₂Emissionen9) befreiten Unternehmen sind nicht förderberechtigt, sofern es sich um
 Förderprogramme handelt, die vom Bund durch Globalbeiträge mitfinanziert werden.
 Art. 55
 Vollzugsrichtlinien
 1
 Das zuständige Departement legt die Einzelheiten der Förderprogramme fest.
 
+6)
+7)
+8)
+9)
+
+18
+
+SR 730.01
+SR 730.01
+SR 730.01
+SR 641.71
+
+820.210
 3.3. INFORMATION, BERATUNG, WEITERBILDUNG
 Art. 56
 Aufgaben des Amts
@@ -837,17 +857,10 @@ Art. 57
 Zuständigkeiten
 1
 Das zuständige Departement entscheidet über die Gewährung von Beiträgen nach
-den Förderbestimmungen des Gesetzes.
-
-6)
-
-18
-
-SR 641.71
-
-820.210
+den Förderbestimmungen des Gesetzes. Ferner entscheidet es über die Gewährung
+von Beiträgen nach der Energieverordnung des Bundes 10), soweit der Vollzug an den
+Kanton delegiert wurde. *
 2
-
 Das zuständige Departement schliesst Zielvereinbarungen mit Grossverbrauchern
 ab und erlässt Anordnungen nach Artikel 14 des Gesetzes, soweit nichts anderes bestimmt ist.
 3
@@ -864,6 +877,14 @@ Das Baugesuch hat die für das Objekt relevanten energetischen Daten zur Ermittl
 zudem die erwartete Veränderung des Energiebedarfs auszuweisen.
 3
 Das zuständige Departement legt die Einzelheiten fest.
+
+10)
+
+SR 730.01
+
+19
+
+820.210
 Art. 59
 
 Kommunale Vollzugsaufgaben
@@ -896,11 +917,7 @@ durchgeführt, ist auch die entsprechende Bauabnahme durch eine für die private
 Kontrolle berechtigte Person an die Gemeinde zu bestätigen.
 2
 Die Gemeinden führen zusammen mit dem Amt Stichprobenkontrollen durch.
-19
-
-820.210
 3
-
 Die Namen und Adressen der zum Vollzug beigezogenen Dritten werden periodisch durch das Amt öffentlich publiziert.
 Art. 62
 Erhebung der Datengrundlagen
@@ -923,18 +940,98 @@ Aufträge des Kantons an Dritte zwecks Übertragung von Vollzugsaufgaben, nament
 Änderungstabelle - Nach Beschluss
 Beschluss
 19.10.2020
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
 
 Inkrafttreten
 01.01.2021
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 Erlass
+Art. 45 Abs. 3
+Art. 46 Abs. 1
+Art. 46 Abs. 2
+Art. 46 Abs. 2bis
+Art. 46 Abs. 3
+Art. 46 Abs. 5
+Art. 48 Abs. 2
+Art. 48 Abs. 4
+Art. 48 Abs. 4bis
+Art. 53 Abs. 2
+Art. 53 Abs. 3
+Art. 53 Abs. 3, a)
+Art. 53 Abs. 3, b)
+Art. 53 Abs. 3, d)
+Art. 53 Abs. 4bis
+Art. 57 Abs. 1
 
 Änderung
 Erstfassung
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 AGS Fundstelle
 2020-044
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
 
 21
 
@@ -943,20 +1040,100 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 45 Abs. 3
+Art. 46 Abs. 1
+Art. 46 Abs. 2
+Art. 46 Abs. 2bis
+Art. 46 Abs. 3
+Art. 46 Abs. 5
+Art. 48 Abs. 2
+Art. 48 Abs. 4
+Art. 48 Abs. 4bis
+Art. 53 Abs. 2
+Art. 53 Abs. 3
+Art. 53 Abs. 3, a)
+Art. 53 Abs. 3, b)
+Art. 53 Abs. 3, d)
+Art. 53 Abs. 4bis
+Art. 57 Abs. 1
 
 22
 
 Beschluss
 19.10.2020
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
 
 Inkrafttreten
 01.01.2021
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Änderung
 Erstfassung
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 AGS Fundstelle
 2020-044
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
 
 820.210-A1
 
