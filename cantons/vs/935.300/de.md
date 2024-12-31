@@ -3,862 +3,386 @@ jurisdiction: "VS"
 number: "935.300"
 title: "Verordnung betreffend das Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken"
 lang: "de"
-version: "2022-09-01"
-source: "https://www.lexfind.ch/tolv/243829/de"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.300/versions/3389/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19137"
-format: "pdf"
+format: "lexwork"
 ---
 
 935.300
 
-Verordnung
-betreffend das Gesetz über die
-Beherbergung, die Bewirtung und den
-Kleinhandel mit alkoholischen Getränken *
+Verordnung<br>betreffend das Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken \*
+
 (VBB)
-vom 03.11.2004 (Stand 01.09.2022)
+
+vom 03.11.2004 (Stand 01.01.2025)
 
 Der Staatsrat des Kantons Wallis
-eingesehen die Artikel 6 Absatz 3, 8 Absatz 2, 17, 20 Absatz 2, 23 Absatz 3,
-25 Absatz 4, 28, 29 Absatz 3 und 34 Absatz 3 des Gesetzes über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken
-vom 8. April 2004;
-auf Antrag des Departements für Volkswirtschaft, Institutionen und Sicherheit,
+
+eingesehen die Artikel 6 Absatz 3, 8 Absatz 2, 20 Absatz 2, 23 Absatz 3, 25 Absatz 4, 28, 29 Absatz 3 und 34 Absatz 3 des Gesetzes über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken vom 8. April 2004 (GBB);
+
+auf Antrag des für die Volkswirtschaft zuständigen Departements, \*
+
 verordnet:
 
-1 Allgemeine Bestimmungen
-Art. 1
-
-Zuständige Behörde
+# 1 Allgemeine Bestimmungen
 
-Zuständig ist das mit der Beherbergung, der Bewirtung und dem Kleinhandel mit alkoholischen Getränken beauftragte Departement, vertreten durch
-die Dienststelle für Industrie, Handel und Arbeit (nachfolgend: Dienststelle).
-1
+###### Art. 1 Zuständige Behörde
 
-Art. 2
-1
+<sup>1</sup> Zuständig ist das mit der Beherbergung, der Bewirtung und dem Kleinhandel mit alkoholischen Getränken beauftragte Departement, vertreten durch die Dienststelle für Industrie, Handel und Arbeit (nachfolgend: Dienststelle).
 
-Begriffe
+###### Art. 2 Begriffe
 
-Im Bereich der Beherbergung und der Bewirtung versteht man unter:
+<sup>1</sup> Im Bereich der Beherbergung und der Bewirtung versteht man unter:
 
-a)
+- a) gewerbsmässigem Angebot: jedes dauernde oder gelegentliche Angebot von Dienstleistungen, welches unabhängig von der gewählten rechtlichen Betriebsform eine Einnahme zur Folge hat. Die ausschliesslich unentgeltliche Degustation gilt nicht als gewerbsmässiges Angebot;
+- b) gelegentlichem Angebot von Speisen und Getränken: jedes zeitlich befristete Angebot, insbesondere anlässlich einer sportlichen, kulturellen oder sozialen Veranstaltung ohne Wiederholungscharakter. Das regelmässige, wöchentliche, monatliche oder saisonale Angebot gilt nicht als gelegentlich;
+- c) Beherbergung: jede Aufnahme von Gästen gegen Bezahlung und Erbringung von hotelmässigen Leistungen mittels Beherbergungsvertrag, unabhängig von Art und Ort der Beherbergung;
+- d) \* hotelmässiger Leistung: direktes Angebot oder Angebot über Dritte mindestens eines regelmässigen Zimmerdienstes oder des Servierens von Frühstück;
+- e) Beherbergung von geringer Bedeutung: eine Beherbergungskapazität von maximal sechs Gästen;
+- f) \* Plätzen für Camping: jedes Angebot von Plätzen, insbesondere für Zelte, Wohnwagen und Mobilhomes. Die von der Gemeinde zur Verfügung gestellten Standplätze sowie die Dauerplätze für Camping gelten nicht als solche;
+- g) \* einer für die Betriebsführung verantwortlichen, natürlichen Person: jede natürliche Person, die handlungsfähig ist, der die zuständige Behörde eine Betriebsbewilligung ausstellen kann und die eine der folgenden Bedingungen erfüllt:
+  -  der Betreiber übt seine Tätigkeit als Selbstständigerwerbender im Sinne des Sozialversicherungsrechts aus,
+  -  der Betreiber übt seine Tätigkeit als juristische Person aus und verfügt innerhalb dieser juristischen Person, insbesondere aufgrund seiner Eintragung im Handelsregister als Verwaltungsrat oder Gesellschafter, über die entscheidende Befugnis,
+  -  der Betreiber übt eine unselbstständige Erwerbstätigkeit als Geschäftsführer einer juristischen Person aus und muss im Betrieb selber anwesend sein.
 
-gewerbsmässigem Angebot: jedes dauernde oder gelegentliche
-Angebot von Dienstleistungen, welches unabhängig von der gewählten
-rechtlichen Betriebsform eine Einnahme zur Folge hat. Die ausschliesslich unentgeltliche Degustation gilt nicht als gewerbsmässiges
-Angebot;
+###### Art. 3 Anstalten mit gesundheitlichem, sozialem, erzieherischem oder religiösem Charakter \*
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Das Angebot der Beherbergung, von Speisen, von alkoholischen oder alkoholfreien Getränken in Anstalten mit gesundheitlichem, sozialem, erzieherischem oder religiösem Charakter untersteht nicht dem Gesetz, sofern der Zugang ausschliesslich ihren Patienten und Bewohnern sowie deren Familien vorbehalten ist. \*
 
-1
+###### Art. 4 Personal-, Betriebs- und Baustellenkantinen
 
-935.300
-b)
+<sup>1</sup> Das Angebot von Speisen und/oder von alkoholischen oder alkoholfreien Getränken in Personal-, Betriebs- und Baustellenkantinen untersteht nicht dem Gesetz, sofern der Zugang ausschliesslich dem Personal und den Angestellten vorbehalten ist.
 
-gelegentlichem Angebot von Speisen und Getränken: jedes zeitlich befristete Angebot, insbesondere anlässlich einer sportlichen, kulturellen
-oder sozialen Veranstaltung ohne Wiederholungscharakter. Das regelmässige, wöchentliche, monatliche oder saisonale Angebot gilt nicht
-als gelegentlich;
-c)
-Beherbergung: jede Aufnahme von Gästen gegen Bezahlung und Erbringung von hotelmässigen Leistungen mittels Beherbergungsvertrag,
-unabhängig von Art und Ort der Beherbergung;
-d) * hotelmässiger Leistung: direktes Angebot oder Angebot über Dritte
-mindestens eines regelmässigen Zimmerdienstes oder des Servierens
-von Frühstück;
-e)
-Beherbergung von geringer Bedeutung: eine Beherbergungskapazität
-von maximal sechs Gästen;
-f) * Plätzen für Camping: jedes Angebot von Plätzen, insbesondere für
-Zelte, Wohnwagen und Mobilhomes. Die von der Gemeinde zur Verfügung gestellten Standplätze sowie die Dauerplätze für Camping gelten
-nicht als solche;
-g) * einer für die Betriebsführung verantwortlichen, natürlichen Person: jede natürliche Person, die handlungsfähig ist, der die zuständige Behörde eine Betriebsbewilligung ausstellen kann und die eine der folgenden Bedingungen erfüllt:
-1.
-der Betreiber übt seine Tätigkeit als Selbstständigerwerbender
-im Sinne des Sozialversicherungsrechts aus,
-2.
-der Betreiber übt seine Tätigkeit als juristische Person aus und
-verfügt innerhalb dieser juristischen Person, insbesondere aufgrund seiner Eintragung im Handelsregister als Verwaltungsrat
-oder Gesellschafter, über die entscheidende Befugnis,
-3.
-der Betreiber übt eine unselbstständige Erwerbstätigkeit als Geschäftsführer einer juristischen Person aus und muss im Betrieb
-selber anwesend sein.
-Art. 3
+###### Art. 5 Räumlichkeiten, die von nicht mehrwertsteuerpflichtigen Sport-, Kultur-, oder Sozialvereinen geführt werden
 
-Anstalten mit gesundheitlichem, sozialem, erzieherischem oder
-religiösem Charakter *
+<sup>1</sup> Das Angebot von Speisen und/oder von alkoholischen oder alkoholfreien Getränken in Räumlichkeiten, die von Sport-, Kultur-, oder Sozialvereinen geführt werden, untersteht nicht dem Gesetz, sofern: \*
 
-Das Angebot der Beherbergung, von Speisen, von alkoholischen oder alkoholfreien Getränken in Anstalten mit gesundheitlichem, sozialem, erzieherischem oder religiösem Charakter untersteht nicht dem Gesetz, sofern der
-Zugang ausschliesslich ihren Patienten und Bewohnern sowie deren Familien vorbehalten ist. *
-1
+- a) das Angebot ausschliesslich im Zusammenhang mit einer durch den Verein organisierten Veranstaltung oder Tätigkeit auf eigene Rechnung und in Übereinstimmung mit dem Vereinszweck erfolgt; und
+- b) der Verein nicht der MwSt. unterliegt.
 
-2
+<sup>2</sup> Die Unterstellungspflicht unter die MwSt. richtet sich nach den Vorschriften des Bundesgesetzes über die Mehrwertsteuer.
 
-935.300
-Art. 4
+<sup>3</sup> Die Gemeinden legen in ihrem Reglement die Öffnungs- und Schliessungszeiten dieser Räumlichkeiten fest.
 
-Personal-, Betriebs- und Baustellenkantinen
+###### Art. 6 Werbung
 
-Das Angebot von Speisen und/oder von alkoholischen oder alkoholfreien
-Getränken in Personal-, Betriebs- und Baustellenkantinen untersteht nicht
-dem Gesetz, sofern der Zugang ausschliesslich dem Personal und den
-Angestellten vorbehalten ist.
-1
+<sup>1</sup> Den Anstalten, Kantinen und Räumlichkeiten gemäss Artikel 3, 4 und 5 ist es untersagt, Werbung für die angebotene Beherbergung, die angebotenen Speisen und Getränke zu machen.
 
-Art. 5
+###### Art. 7 Übermittlung von Daten für statistische Zwecke \*
 
-Räumlichkeiten, die von nicht mehrwertsteuerpflichtigen Sport-,
-Kultur-, oder Sozialvereinen geführt werden
+<sup>1</sup> Die Daten, die für statistische Zwecke im Sinne des Gesetzes übermittelt werden können, sind insbesondere folgende: \*
 
-Das Angebot von Speisen und/oder von alkoholischen oder alkoholfreien
-Getränken in Räumlichkeiten, die von Sport-, Kultur-, oder Sozialvereinen
-geführt werden, untersteht nicht dem Gesetz, sofern: *
-1
+- a) \* Kategorie des gewerbsmässigen Angebots;
+- b) \* erzielter Umsatz;
+- c) \* Daten in Zusammenhang mit der Gästekontrolle.
 
-a)
+# 2 Bestimmungen betreffend die Beherbergung und die Bewirtung
 
-b)
+## 2.1 Erteilung der Betriebsbewilligung
 
-das Angebot ausschliesslich im Zusammenhang mit einer durch den
-Verein organisierten Veranstaltung oder Tätigkeit auf eigene Rechnung und in Übereinstimmung mit dem Vereinszweck erfolgt; und
-der Verein nicht der MwSt. unterliegt.
+###### Art. 8 Inhalt des Gesuchs
 
-Die Unterstellungspflicht unter die MwSt. richtet sich nach den Vorschriften
-des Bundesgesetzes über die Mehrwertsteuer.
-2
+<sup>1</sup> Jedes Betriebsbewilligungsgesuch ist beim Gemeinderat auf dem von der Dienststelle zur Verfügung gestellten Formular einzureichen.
 
-Die Gemeinden legen in ihrem Reglement die Öffnungs- und Schliessungszeiten dieser Räumlichkeiten fest.
-3
+<sup>2</sup> Das Betriebsbewilligungsgesuch beinhaltet:
 
-Art. 6
+- a) das vom Gesuchsteller vollständig ausgefüllte und unterzeichnete offizielle Formular;
+- b) \* einen Strafregisterauszug, ausgestellt innerhalb des der Gesuchseinreichung vorangehenden Monats;
+- c) \* einen Handelsregisterauszug, ausgestellt innerhalb der letzten 3 der Gesuchseinreichung vorangehenden Monate, sofern der Gesuchsteller im Handelsregister eingetragen oder für eine im Handelsregister eintragungspflichtige Gesellschaft tätig ist;
+- d) \* die Prüfungsbescheinigung oder die Bescheinigung der Anerkennung der Ausbildung oder der Berufserfahrung, die vom zuständigen Departement ausgestellt wurde;
+- e) \* einen innerhalb der letzten 3 Monate vor der Gesuchseinreichung ausgestellten Betreibungsregisterauszug des Betreibungs- und Konkursamtes des Wohnsitzes des Gesuchstellers, der belegt, dass der Gesuchsteller für die letzten 5 Jahre keine unbezahlten Verlustscheine aufzuweisen hat. Falls der Wohnsitz des Gesuchstellers ausserhalb des Kantons liegt oder in den letzten 5 Jahren ausserhalb des Kantons lag, so ist dem Gesuch ein Betreibungsregisterauszug des jeweils zuständigen Betreibungs- und Konkursamtes beizulegen;
+- f) \* ein innerhalb der letzten 3 Monate vor der Gesuchseinreichung ausgestelltes Handlungsfähigkeitszeugnis.
 
-Werbung
+###### Art. 9 Form der Betriebsbewilligung
 
-Den Anstalten, Kantinen und Räumlichkeiten gemäss Artikel 3, 4 und 5 ist
-es untersagt, Werbung für die angebotene Beherbergung, die angebotenen
-Speisen und Getränke zu machen.
-1
+<sup>1</sup> Die formelle Betriebsbewilligung beinhaltet:
 
-Art. 7
+- a) die Bezeichnung ihres Inhabers;
+- b) die Bezeichnung des allfälligen Arbeitgebers, für den der Inhaber die Betriebsführung sicherstellt;
+- c) die Bezeichnung und Umschreibung der Räumlichkeiten, der Plätze, des Schildes und der Dienstleistungen, welche der Kundschaft angeboten werden;
+- d) die Festlegung der Öffnungs- und Schliessungszeiten;
+- e) die Festlegung der Auflagen und Bedingungen;
+- f) ihre Dauer, sofern es sich um ein gelegentliches Angebot handelt;
+- g) die Höhe der Gebühr und ihr Schuldner;
+- h) die Angabe des Beschwerderechts und der -frist.
 
-Übermittlung von Daten für statistische Zwecke *
+<sup>2</sup> Eine Kopie des Entscheides ist jeweils zusammen mit dem Gesuchsformular der Dienststelle zuzustellen.
 
-Die Daten, die für statistische Zwecke im Sinne des Gesetzes übermittelt
-werden können, sind insbesondere folgende: *
-1
+## 2.2 Obligatorische Prüfung und Vorbereitungskurse
 
-a) * Kategorie des gewerbsmässigen Angebots;
-b) * erzielter Umsatz;
-c) * Daten in Zusammenhang mit der Gästekontrolle.
+###### Art. 10 Organisation, Inhalt und Dauer der obligatorischen Prüfung
 
-3
+<sup>1</sup> Eine schriftliche obligatorische Prüfung wird regelmässig in beiden Amtssprachen durchgeführt.
 
-935.300
-2 Bestimmungen betreffend die Beherbergung und die
-Bewirtung
-2.1 Erteilung der Betriebsbewilligung
-Art. 8
+<sup>2</sup> Der Staatsrat ernennt nach Anhörung der Kommission für die Aus- und Weiterbildung (nachfolgend: Kommission) die Experten für die obligatorische Prüfung.
 
-Inhalt des Gesuchs
+<sup>3</sup> Die Ziele, der Inhalt und die Dauer der obligatorischen Prüfung werden durch die Kommission bestimmt und dem Staatsrat zur Genehmigung unterbreitet.
 
-Jedes Betriebsbewilligungsgesuch ist beim Gemeinderat auf dem von der
-Dienststelle zur Verfügung gestellten Formular einzureichen.
-1
+<sup>4</sup> Der Staatsrat delegiert die Organisation der obligatorischen Prüfung und der Vorbereitungskurse mittels Leistungsauftrag.
 
-2
+<sup>5</sup> Die Anforderungen, das Controlling sowie die Qualitätssicherung sind im Leistungsauftrag geregelt.
 
-Das Betriebsbewilligungsgesuch beinhaltet:
+###### Art. 11 Bedingungen
 
-a)
+<sup>1</sup> Der Kandidat der obligatorischen Prüfung muss 18 Jahre alt sein.
 
-das vom Gesuchsteller vollständig ausgefüllte und unterzeichnete offizielle Formular;
-b) * einen Strafregisterauszug, ausgestellt innerhalb des der Gesuchseinreichung vorangehenden Monats;
-c) * einen Handelsregisterauszug, ausgestellt innerhalb der letzten 3 der
-Gesuchseinreichung vorangehenden Monate, sofern der Gesuchsteller
-im Handelsregister eingetragen oder für eine im Handelsregister eintragungspflichtige Gesellschaft tätig ist;
-d) * die Prüfungsbescheinigung oder die Bescheinigung der Anerkennung
-der Ausbildung oder der Berufserfahrung, die vom zuständigen Departement ausgestellt wurde;
-e) * einen innerhalb der letzten 3 Monate vor der Gesuchseinreichung ausgestellten Betreibungsregisterauszug des Betreibungs- und Konkursamtes des Wohnsitzes des Gesuchstellers, der belegt, dass der Gesuchsteller für die letzten 5 Jahre keine unbezahlten Verlustscheine
-aufzuweisen hat. Falls der Wohnsitz des Gesuchstellers ausserhalb
-des Kantons liegt oder in den letzten 5 Jahren ausserhalb des Kantons
-lag, so ist dem Gesuch ein Betreibungsregisterauszug des jeweils zuständigen Betreibungs- und Konkursamtes beizulegen;
-f) * ein innerhalb der letzten 3 Monate vor der Gesuchseinreichung ausgestelltes Handlungsfähigkeitszeugnis.
-Art. 9
-1
+<sup>2</sup> Er muss die Gebühr für die Prüfung bezahlt haben, um an dieser Letzteren teilzunehmen.
 
-Die formelle Betriebsbewilligung beinhaltet:
+###### Art. 12 Ausnahmen
 
-a)
-b)
+<sup>1</sup> Von der obligatorischen Prüfung befreit sind:
 
-4
+- a) Personen, welche gelegentlich Speisen und Getränke anbieten;
+- b) Personen, welche eine Beherbergung von geringer Bedeutung anbieten.
 
-Form der Betriebsbewilligung
+<sup>2</sup> Ebenfalls befreit sind Personen mit einer Anerkennungsbestätigung ihrer Berufsausbildung oder -erfahrung. Vorbehalten bleiben die Bestimmungen betreffend die Anerkennung von Berufsausbildungen und -erfahrungen.
 
-die Bezeichnung ihres Inhabers;
-die Bezeichnung des allfälligen Arbeitgebers, für den der Inhaber die
-Betriebsführung sicherstellt;
+###### Art. 13 Noten
 
-935.300
-c)
+<sup>1</sup> Jede im Rahmen der obligatorischen Prüfung durch den Kandidaten erzielte Leistung wird mit einer Note von 1 (schlechteste Note) bis 6 (beste Note) bewertet. Die Noten können in Zehntel aufgeteilt werden.
 
-d)
-e)
-f)
-g)
-h)
+<sup>2</sup> Die Noten von 4 oder mehr stellen ein genügendes, jene unter 4 ein ungenügendes Resultat dar.
 
-die Bezeichnung und Umschreibung der Räumlichkeiten, der Plätze,
-des Schildes und der Dienstleistungen, welche der Kundschaft
-angeboten werden;
-die Festlegung der Öffnungs- und Schliessungszeiten;
-die Festlegung der Auflagen und Bedingungen;
-ihre Dauer, sofern es sich um ein gelegentliches Angebot handelt;
-die Höhe der Gebühr und ihr Schuldner;
-die Angabe des Beschwerderechts und der -frist.
+###### Art. 14 Prüfungsresultat und Wiederholung
 
-Eine Kopie des Entscheides ist jeweils zusammen mit dem Gesuchsformular der Dienststelle zuzustellen.
-2
+<sup>1</sup> Die Prüfung gilt als bestanden, sofern der Kandidat in jedem Modul, welches der obligatorischen Prüfung unterliegt, die Mindestnote 4 erreicht hat.
 
-2.2 Obligatorische Prüfung und Vorbereitungskurse
-Art. 10
+<sup>2</sup> Bei erfolgreichem Bestehen der obligatorischen Prüfung erteilt das zuständige Departement eine Prüfungsbestätigung.
 
-Organisation, Inhalt und Dauer der obligatorischen Prüfung
+<sup>3</sup> Der Kandidat, der nicht bestanden hat, kann die obligatorische Prüfung nur einmal wiederholen. Er muss für jedes Modul, in welchem er nicht die Mindestnote 4 erreicht hat, eine neue Prüfung ablegen.
 
-Eine schriftliche obligatorische Prüfung wird regelmässig in beiden Amtssprachen durchgeführt.
-1
+<sup>4</sup> Das Resultat der obligatorischen Prüfung kann mittels Beschwerde beim Staatsrat innert 30 Tagen nach der Mitteilung des Resultats und gemäss den Formvorschriften des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege angefochten werden.
 
-Der Staatsrat ernennt nach Anhörung der Kommission für die Aus- und
-Weiterbildung (nachfolgend: Kommission) die Experten für die obligatorische
-Prüfung.
-2
+###### Art. 15 Vorbereitungskurse und praktische Übungen
 
-Die Ziele, der Inhalt und die Dauer der obligatorischen Prüfung werden
-durch die Kommission bestimmt und dem Staatsrat zur Genehmigung unterbreitet.
-3
+<sup>1</sup> Es werden Vorbereitungskurse in Form von Modulen durchgeführt.
 
-Der Staatsrat delegiert die Organisation der obligatorischen Prüfung und
-der Vorbereitungskurse mittels Leistungsauftrag.
-4
+<sup>2</sup> Es werden freiwillige praktische Übungen organisiert, um die Vorbereitung hinsichtlich der obligatorischen Prüfung zu erleichtern.
 
-Die Anforderungen, das Controlling sowie die Qualitätssicherung sind im
-Leistungsauftrag geregelt.
-5
+<sup>3</sup> Die Einschreibung für diese Kurse und Übungen erfolgt beim Organisator. Die Einschreibung wird nach Bezahlung der Einschreibegebühr und der Schulkosten verbindlich.
 
-Art. 11
-1
+###### Art. 16 Kosten
 
-Bedingungen
+<sup>1</sup> Der Staatsrat legt nach Anhören der Kommission mittels Beschluss die Einschreibegebühren und die Schulkosten fest.
 
-Der Kandidat der obligatorischen Prüfung muss 18 Jahre alt sein.
+## 2.3 Weiterbildung
 
-Er muss die Gebühr für die Prüfung bezahlt haben, um an dieser Letzteren
-teilzunehmen.
-2
+###### Art. 17 Angebot von punktuellen Weiterbildungskursen
 
-5
+<sup>1</sup> Es werden regelmässig punktuelle Weiterbildungskurse organisiert.
 
-935.300
-Art. 12
-1
+<sup>2</sup> Alle Inhaber einer Betriebsbewilligung, welche der jährlichen Abgabe unterstellt sind, sowie deren Angestellte haben Anspruch auf unentgeltlichen Besuch der angebotenen Kurse, sofern die Mittel des kantonalen Fonds für die Aus- und Weiterbildung (nachfolgend: kantonaler Fonds) ausreichen. Vorbehalten bleibt die Bezahlung einer Einschreibegebühr.
 
-Ausnahmen
+<sup>3</sup> Der Besuch eines punktuellen Weiterbildungskurses wird mindestens mit der Aushändigung einer Teilnahmebestätigung abgeschlossen.
 
-Von der obligatorischen Prüfung befreit sind:
+###### Art. 18 Angebot von fachspezifischen Weiterbildungskursen
 
-a)
-b)
+<sup>1</sup> Es werden regelmässig fachspezifische Weiterbildungskurse organisiert.
 
-Personen, welche gelegentlich Speisen und Getränke anbieten;
-Personen, welche eine Beherbergung von geringer Bedeutung anbieten.
+<sup>2</sup> Alle Inhaber einer Betriebsbewilligung, welche der jährlichen Abgabe unterstellt sind, haben Anspruch auf unentgeltlichen Besuch der angebotenen Kurse, sofern die Mittel des kantonalen Fonds ausreichen. Vorbehalten bleibt die Bezahlung einer Einschreibegebühr.
 
-Ebenfalls befreit sind Personen mit einer Anerkennungsbestätigung ihrer
-Berufsausbildung oder -erfahrung. Vorbehalten bleiben die Bestimmungen
-betreffend die Anerkennung von Berufsausbildungen und -erfahrungen.
-2
+<sup>3</sup> Der Besuch eines fachspezifischen Weiterbildungskurses wird mit einem Fachausweis oder Diplom, mindestens aber mit der Aushändigung einer Teilnahmebestätigung abgeschlossen.
 
-Art. 13
+###### Art. 19 Weiterbildung und Qualitätssicherung
 
-Noten
+<sup>1</sup> Der Organisator muss ein Weiterbildungssystem sicherstellen, welches eine Vertiefung der durch die obligatorische Prüfung angeeigneten Kenntnisse erlaubt und mit der Aushändigung eines Fachausweises oder Diploms abgeschlossen wird.
 
-Jede im Rahmen der obligatorischen Prüfung durch den Kandidaten erzielte Leistung wird mit einer Note von 1 (schlechteste Note) bis 6 (beste Note)
-bewertet. Die Noten können in Zehntel aufgeteilt werden.
-1
+<sup>2</sup> Die Anforderungen, das Controlling sowie die Qualitätssicherung sind im Leistungsauftrag geregelt.
 
-Die Noten von 4 oder mehr stellen ein genügendes, jene unter 4 ein ungenügendes Resultat dar.
-2
+# 3 Kommission und kantonaler Fonds für die Aus- und Weiterbildung
 
-Art. 14
+###### Art. 20 Kommission
 
-Prüfungsresultat und Wiederholung
+<sup>1</sup> Die Kommission setzt sich aus sieben Mitgliedern zusammen, nämlich zwei Vertretern von GastroWallis, zwei Vertretern der Hotellerie Schweiz/Wallis, einem Vertreter des Walliser Campingverbands und zwei Vertretern der kantonalen Verwaltung.
 
-Die Prüfung gilt als bestanden, sofern der Kandidat in jedem Modul, welches der obligatorischen Prüfung unterliegt, die Mindestnote 4 erreicht hat.
-1
+###### Art. 21 Budget des kantonalen Fonds
 
-Bei erfolgreichem Bestehen der obligatorischen Prüfung erteilt das zuständige Departement eine Prüfungsbestätigung.
-2
+<sup>1</sup> Die Kommission erarbeitet den Budgetentwurf des kantonalen Fonds.
 
-Der Kandidat, der nicht bestanden hat, kann die obligatorische Prüfung nur
-einmal wiederholen. Er muss für jedes Modul, in welchem er nicht die Mindestnote 4 erreicht hat, eine neue Prüfung ablegen.
-3
+<sup>2</sup> Das Budget unterscheidet zumindest die Ausgaben betreffend:
 
-Das Resultat der obligatorischen Prüfung kann mittels Beschwerde beim
-Staatsrat innert 30 Tagen nach der Mitteilung des Resultats und gemäss
-den Formvorschriften des Gesetzes über das Verwaltungsverfahren und die
-Verwaltungsrechtspflege angefochten werden.
-4
+- a) die Funktion und Tätigkeiten der Kommission;
+- b) die Aus- und Weiterbildungskurse;
+- c) die geplanten besonderen Massnahmen und spezifischen Aktionen, insbesondere für die Nachwuchsförderung.
 
-Art. 15
-1
+<sup>3</sup> Das Budget wird dem Staatsrat zur Genehmigung unterbreitet.
 
-Vorbereitungskurse und praktische Übungen
+###### Art. 22 Buchführung des kantonalen Fonds
 
-Es werden Vorbereitungskurse in Form von Modulen durchgeführt.
+<sup>1</sup> Die Dienststelle ist für die Buchführung des kantonalen Fonds gemäss den anwendbaren Grundsätzen und Regeln verantwortlich.
 
-Es werden freiwillige praktische Übungen organisiert, um die Vorbereitung
-hinsichtlich der obligatorischen Prüfung zu erleichtern.
-2
+<sup>2</sup> Sie führt die Zahlungsaufträge aus, welchen die Verpflichtungsentscheide und die nützlichen Unterlagen beigelegt werden.
 
-6
+<sup>3</sup> Sie gibt der Kommission regelmässig oder auf Anfrage Bericht über die Buchführung und übermittelt dem zuständigen Departementsvorsteher jährlich die Abrechnungen und den Buchführungsbericht.
 
-935.300
-Die Einschreibung für diese Kurse und Übungen erfolgt beim Organisator.
-Die Einschreibung wird nach Bezahlung der Einschreibegebühr und der
-Schulkosten verbindlich.
-3
+# 4 Kleinhandel mit alkoholischen Getränken
 
-Art. 16
+###### Art. 23 Kleinhandelsbewilligung
 
-Kosten
+<sup>1</sup> Unter Kleinhandel mit alkoholischen Getränken versteht man die Branntweinproduzenten, die Betriebe des Wein- und Spirituosenhandels, die Apotheken und Drogerien, die Geschäfte mit einem Lebensmittelsortiment, welche auch alkoholfreie Getränke umfassen, sowie vergleichbare Geschäfte.
 
-Der Staatsrat legt nach Anhören der Kommission mittels Beschluss die
-Einschreibegebühren und die Schulkosten fest.
-1
+<sup>2</sup> Die Bewilligung für den Kleinhandel mit alkoholischen Getränken berechtigt den Inhaber zum Verkauf über die Gasse und/oder zur Lieferung von gegorenen Getränken und/oder gebrannten Wassern.
 
-2.3 Weiterbildung
-Art. 17
-1
+###### Art. 24 Gesuchseinreichung
 
-Angebot von punktuellen Weiterbildungskursen
+<sup>1</sup> Das Gesuch um Erteilung einer Kleinhandelsbewilligung ist mittels offiziellen Formulars bei der Dienststelle einzureichen.
 
-Es werden regelmässig punktuelle Weiterbildungskurse organisiert.
+###### Art. 25 Ausnahme von der Bewilligungspflicht
 
-Alle Inhaber einer Betriebsbewilligung, welche der jährlichen Abgabe unterstellt sind, sowie deren Angestellte haben Anspruch auf unentgeltlichen Besuch der angebotenen Kurse, sofern die Mittel des kantonalen Fonds für die
-Aus- und Weiterbildung (nachfolgend: kantonaler Fonds) ausreichen. Vorbehalten bleibt die Bezahlung einer Einschreibegebühr.
-2
+<sup>1</sup> Ausgenommen von der Bewilligungspflicht des Kleinhandels sind die Produzenten von gegorenen Getränken, die ausschliesslich das Produkt aus ihrer eigenen Ernte verkaufen. Der Verkauf ist ausschliesslich in den Räumlichkeiten ihres Betriebes zulässig.
 
-Der Besuch eines punktuellen Weiterbildungskurses wird mindestens mit
-der Aushändigung einer Teilnahmebestätigung abgeschlossen.
-3
+###### Art. 26 Verbote
 
-Art. 18
-1
+<sup>1</sup> Es ist verboten:
 
-Angebot von fachspezifischen Weiterbildungskursen
+- a) alkoholische Getränke am Verkaufsort zu geniessen;
+- b) alkoholische Getränke ausserhalb der Öffnungszeiten zu verkaufen;
+- c) alkoholische Getränke anders als in verschlossenen Behältern zu verkaufen;
+- d) Tische und Stühle im Innern des Geschäftes oder in seiner Umgebung zu installieren.
 
-Es werden regelmässig fachspezifische Weiterbildungskurse organisiert.
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen des eidgenössischen Alkoholgesetzes, des Bundesgesetzes über das Gewerbe der Reisenden, der eidgenössischen Lebensmittelverordnung und des kantonalen Gesetzes betreffend die Ladenöffnung.
 
-Alle Inhaber einer Betriebsbewilligung, welche der jährlichen Abgabe unterstellt sind, haben Anspruch auf unentgeltlichen Besuch der angebotenen
-Kurse, sofern die Mittel des kantonalen Fonds ausreichen. Vorbehalten
-bleibt die Bezahlung einer Einschreibegebühr.
-2
+# 5 Erteilungsgebühr und jährliche Abgabe
 
-Der Besuch eines fachspezifischen Weiterbildungskurses wird mit einem
-Fachausweis oder Diplom, mindestens aber mit der Aushändigung einer
-Teilnahmebestätigung abgeschlossen.
-3
+###### Art. 27 Erteilungsgebühr
 
-Art. 19
+<sup>1</sup> Die Erteilungsgebühr der Bewilligung bestimmt sich nach den tatsächlichen Kosten und Auslagen im Zusammenhang mit der Gesuchsprüfung.
 
-Weiterbildung und Qualitätssicherung
+<sup>2</sup> Für das gelegentliche Angebot von Speisen und Getränken erhebt die Gemeinde eine einmalige Gebühr im Verhältnis zur Dauer der Veranstaltung, jedoch mindestens 50 Franken pro Veranstaltung.
 
-Der Organisator muss ein Weiterbildungssystem sicherstellen, welches eine Vertiefung der durch die obligatorische Prüfung angeeigneten Kenntnisse
-erlaubt und mit der Aushändigung eines Fachausweises oder Diploms abgeschlossen wird.
-1
+###### Art. 28 Festsetzung, Zustellung, Verfall und Inkasso der jährlichen Abgabe
 
-7
+<sup>1</sup> Die jährliche Abgabe wird durch die Dienststelle festgelegt und einkassiert.
 
-935.300
-Die Anforderungen, das Controlling sowie die Qualitätssicherung sind im
-Leistungsauftrag geregelt.
-2
+<sup>2</sup> Sie wird für die tatsächliche Dauer der Bewilligung erhoben und dem Bewilligungsinhaber mit Angabe des Beschwerderechts und der -frist zugestellt. Jede Bewilligung ist Gegenstand einer eigenen Veranlagung.
 
-3 Kommission und kantonaler Fonds für die Aus- und
-Weiterbildung
-Art. 20
+<sup>3</sup> Die jährliche Abgabe verfällt am 30. September. Sie ist innert 30 Tagen nach dem Verfall zu bezahlen.
 
-Kommission
+###### Art. 29 Berechnungsart der jährlichen Abgabe
 
-Die Kommission setzt sich aus sieben Mitgliedern zusammen, nämlich
-zwei Vertretern von GastroWallis, zwei Vertretern der Hotellerie Schweiz/
-Wallis, einem Vertreter des Walliser Campingverbands und zwei Vertretern
-der kantonalen Verwaltung.
-1
+<sup>1</sup> Der für die Berechnung der jährlichen Abgabe zu berücksichtigende Umsatz ist jener, welcher im vorangehenden Jahr (abzüglich MwSt. und Kurtaxe) erzielt wurde.
 
-Art. 21
+<sup>2</sup> Der Inhaber der Betriebsbewilligung teilt der Dienststelle den Jahresumsatz bis spätestens am 31. März mit. Dies geschieht grundsätzlich mit Hilfe der von der Dienststelle für dieses Verfahren vorgesehenen Software. \*
 
-Budget des kantonalen Fonds
+<sup>3</sup> Der Inhaber einer Bewilligung für den Kleinhandel mit alkoholischen Getränken teilt der Dienststelle den Jahresumsatz bis spätestens am 31. März mit. Dies geschieht grundsätzlich mit Hilfe der von der Dienststelle für dieses Verfahren vorgesehenen Software. \*
 
-1
+<sup>4</sup> Die Dienststelle kann andere Wege für die Übermittlung des Jahresumsatzes genehmigen, insbesondere den Postweg. \*
 
-Die Kommission erarbeitet den Budgetentwurf des kantonalen Fonds.
+<sup>5</sup> Die Dienststelle leitet die gemeldeten Umsätze zu Informationszwecken an die Gemeinden weiter. \*
 
-2
+###### Art. 30 Neue Bewilligung
 
-Das Budget unterscheidet zumindest die Ausgaben betreffend:
+<sup>1</sup> Der Inhaber einer neuen Bewilligung hat der zuständigen Behörde den während dem Erteilungsjahr erzielten Umsatz bis spätestens am 31. März des folgenden Jahres mitzuteilen.
 
-a)
-b)
-c)
-3
+<sup>2</sup> Dieser Umsatz dient der Berechnung der definitiven jährlichen Abgabe des Erteilungsjahres. Derselbe Umsatz, auf das ganze Jahr berechnet, dient der Festlegung der provisorischen jährlichen Abgabe des Mitteilungsjahres.
 
-die Funktion und Tätigkeiten der Kommission;
-die Aus- und Weiterbildungskurse;
-die geplanten besonderen Massnahmen und spezifischen Aktionen,
-insbesondere für die Nachwuchsförderung.
+<sup>3</sup> Der während dem Mitteilungsjahr erzielte und gemäss Artikel 29 bekannt gegebene Umsatz dient der Anpassung der provisorischen jährlichen Abgabe.
 
-Das Budget wird dem Staatsrat zur Genehmigung unterbreitet.
+###### Art. 31 Auskunftspflicht und Einschätzung von Amtes wegen
 
-Art. 22
+<sup>1</sup> Der Bewilligungsinhaber muss alle nützlichen Auskünfte vollständig und innert der angesetzten Frist mitteilen.
 
-Buchführung des kantonalen Fonds
+<sup>2</sup> Falls die Auskünfte nicht innert der angesetzten Frist mitgeteilt werden, wird dem Bewilligungsinhaber eine letzte Frist gewährt, um die Auskünfte zu erteilen.
 
-Die Dienststelle ist für die Buchführung des kantonalen Fonds gemäss den
-anwendbaren Grundsätzen und Regeln verantwortlich.
-1
+<sup>3</sup> Bei Nichteinhalten dieser Frist wird eine Einschätzung von Amtes wegen vorgenommen. Die Einschätzung erfolgt in Berücksichtigung des im vorangehenden Jahr erzielten Jahresumsatzes, zuzüglich 5 Prozent und der Kosten für den administrativen Aufwand der Behörde.
 
-Sie führt die Zahlungsaufträge aus, welchen die Verpflichtungsentscheide
-und die nützlichen Unterlagen beigelegt werden.
-2
+<sup>4</sup> Die Einschätzung von Amtes wegen kommt einem Urteil im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs gleich.
 
-Sie gibt der Kommission regelmässig oder auf Anfrage Bericht über die
-Buchführung und übermittelt dem zuständigen Departementsvorsteher jährlich die Abrechnungen und den Buchführungsbericht.
-3
+# 6 Verfahrens-, Übergangs- und Schlussbestimmungen
 
-8
+###### Art. 32 Veröffentlichung im Amtsblatt
 
-935.300
-4 Kleinhandel mit alkoholischen Getränken
-Art. 23
+<sup>1</sup> Die in Artikel 30 des Gesetzes vorgesehene Veröffentlichung enthält mindestens:
 
-Kleinhandelsbewilligung
+- a) die Bezeichnung des Gesuchstellers;
+- b) die Bezeichnung des allfälligen Arbeitgebers, für den der Gesuchsteller die Betriebsführung sicherstellt;
+- c) die Bezeichnung und die Umschreibung der Räumlichkeiten und Plätze;
+- d) die Bezeichnung des Schildes;
+- e) die Umschreibung der Leistungen, welche der Kundschaft angeboten werden;
+- f) die nachgesuchten Öffnungs- und Schliessungszeiten.
 
-Unter Kleinhandel mit alkoholischen Getränken versteht man die Branntweinproduzenten, die Betriebe des Wein- und Spirituosenhandels, die Apotheken und Drogerien, die Geschäfte mit einem Lebensmittelsortiment, welche auch alkoholfreie Getränke umfassen, sowie vergleichbare Geschäfte.
-1
+<sup>2</sup> Die Veröffentlichung für den Kleinhandel mit alkoholischen Getränken enthält ausschliesslich die Angaben der Buchstaben a, c, d und e.
 
-Die Bewilligung für den Kleinhandel mit alkoholischen Getränken berechtigt
-den Inhaber zum Verkauf über die Gasse und/oder zur Lieferung von gegorenen Getränken und/oder gebrannten Wassern.
-2
+###### Art. 33 \* …
 
-Art. 24
+###### Art. 34 \* …
 
-Gesuchseinreichung
+###### Art. 35 \* …
 
-Das Gesuch um Erteilung einer Kleinhandelsbewilligung ist mittels offiziellen Formulars bei der Dienststelle einzureichen.
-1
+###### Art. 36 Aufhebung
 
-Art. 25
+<sup>1</sup> Durch die vorliegende Verordnung aufgehoben werden:
 
-Ausnahme von der Bewilligungspflicht
+- a) die Verordnung über das Gastgewerbe und den Handel mit alkoholischen Getränken vom 18. Dezember 1996;
+- b) die Verordnung über die kantonalen Fachausweise als Gastwirt, Hotelier und Betreiber eines Campings vom 9. Mai 2001;
+- c) der Beschluss betreffend die Einschreibegebühr zur Erlangung von kantonalen Fachausweisen als Gastwirt, Hotelier und Betreiber eines Campings vom 9. Mai 2001;
+- d) die Verordnung über den kantonalen Gastgewerbefonds vom 10. Dezember 1997.
 
-Ausgenommen von der Bewilligungspflicht des Kleinhandels sind die Produzenten von gegorenen Getränken, die ausschliesslich das Produkt aus ihrer eigenen Ernte verkaufen. Der Verkauf ist ausschliesslich in den Räumlichkeiten ihres Betriebes zulässig.
-1
+###### Art. 37 Veröffentlichung und Inkrafttreten
 
-Art. 26
-1
+<sup>1</sup> Die vorliegende Verordnung wird im Amtsblatt veröffentlicht, um gleichzeitig wie das Gesetz in Kraft zu treten.
 
-Verbote
+CSW RO/AGS 2004 f 265, 383 | d 276, 291
 
-Es ist verboten:
+# Änderungstabelle - Nach Beschluss
 
-a)
-b)
-c)
-d)
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 03.11.2004 | 01.01.2005 | Erlass | Erstfassung | RO/AGS 2004 f 265, 383 \| d 276, 291 |
+| 22.06.2022 | 01.09.2022 | Erlasstitel | geändert | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 2 Abs. 1, d) | geändert | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 2 Abs. 1, f) | geändert | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 2 Abs. 1, g) | eingefügt | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 3 | Titel geändert | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 3 Abs. 1 | geändert | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 5 Abs. 1 | geändert | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 7 | Titel geändert | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 7 Abs. 1 | geändert | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 7 Abs. 1, a) | eingefügt | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 7 Abs. 1, b) | eingefügt | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 7 Abs. 1, c) | eingefügt | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 8 Abs. 2, b) | geändert | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 8 Abs. 2, c) | geändert | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 8 Abs. 2, d) | geändert | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 8 Abs. 2, e) | eingefügt | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 8 Abs. 2, f) | eingefügt | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 33 | aufgehoben | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 34 | aufgehoben | RO/AGS 2022-045 |
+| 22.06.2022 | 01.09.2022 | Art. 35 | aufgehoben | RO/AGS 2022-045 |
+| 16.10.2024 | 01.01.2025 | Ingress | geändert | RO/AGS 2024-119 |
+| 16.10.2024 | 01.01.2025 | Art. 29 Abs. 2 | geändert | RO/AGS 2024-119 |
+| 16.10.2024 | 01.01.2025 | Art. 29 Abs. 3 | geändert | RO/AGS 2024-119 |
+| 16.10.2024 | 01.01.2025 | Art. 29 Abs. 4 | eingefügt | RO/AGS 2024-119 |
+| 16.10.2024 | 01.01.2025 | Art. 29 Abs. 5 | eingefügt | RO/AGS 2024-119 |
 
-alkoholische Getränke am Verkaufsort zu geniessen;
-alkoholische Getränke ausserhalb der Öffnungszeiten zu verkaufen;
-alkoholische Getränke anders als in verschlossenen Behältern zu verkaufen;
-Tische und Stühle im Innern des Geschäftes oder in seiner Umgebung
-zu installieren.
+# Änderungstabelle - Nach Artikel
 
-Vorbehalten bleiben die Bestimmungen des eidgenössischen Alkoholgesetzes, des Bundesgesetzes über das Gewerbe der Reisenden, der eidgenössischen Lebensmittelverordnung und des kantonalen Gesetzes betreffend die Ladenöffnung.
-2
-
-9
-
-935.300
-5 Erteilungsgebühr und jährliche Abgabe
-Art. 27
-
-Erteilungsgebühr
-
-Die Erteilungsgebühr der Bewilligung bestimmt sich nach den tatsächlichen
-Kosten und Auslagen im Zusammenhang mit der Gesuchsprüfung.
-1
-
-Für das gelegentliche Angebot von Speisen und Getränken erhebt die
-Gemeinde eine einmalige Gebühr im Verhältnis zur Dauer der Veranstaltung, jedoch mindestens 50 Franken pro Veranstaltung.
-2
-
-Art. 28
-1
-
-Festsetzung, Zustellung, Verfall und Inkasso der jährlichen Abgabe
-
-Die jährliche Abgabe wird durch die Dienststelle festgelegt und einkassiert.
-
-Sie wird für die tatsächliche Dauer der Bewilligung erhoben und dem Bewilligungsinhaber mit Angabe des Beschwerderechts und der -frist zugestellt.
-Jede Bewilligung ist Gegenstand einer eigenen Veranlagung.
-2
-
-Die jährliche Abgabe verfällt am 30. September. Sie ist innert 30 Tagen
-nach dem Verfall zu bezahlen.
-3
-
-Art. 29
-
-Berechnungsart der jährlichen Abgabe
-
-Der für die Berechnung der jährlichen Abgabe zu berücksichtigende Umsatz ist jener, welcher im vorangehenden Jahr (abzüglich MwSt. und Kurtaxe) erzielt wurde.
-1
-
-Der Inhaber der Betriebsbewilligung muss der Gemeinde den Jahresumsatz bis spätestens am 31. März mittels offiziellen Formulars mitteilen. Die
-Gemeinden müssen bis spätestens am 31. Mai die ausgefüllten Formulare
-der Dienststelle zustellen.
-2
-
-Der Inhaber der Bewilligung für den Kleinhandel mit alkoholischen Getränken muss der Dienststelle den Jahresumsatz bis spätestens am 31. März
-mittels offiziellen Formulars mitteilen.
-3
-
-Art. 30
-
-Neue Bewilligung
-
-Der Inhaber einer neuen Bewilligung hat der zuständigen Behörde den
-während dem Erteilungsjahr erzielten Umsatz bis spätestens am 31. März
-des folgenden Jahres mitzuteilen.
-1
-
-10
-
-935.300
-Dieser Umsatz dient der Berechnung der definitiven jährlichen Abgabe des
-Erteilungsjahres. Derselbe Umsatz, auf das ganze Jahr berechnet, dient der
-Festlegung der provisorischen jährlichen Abgabe des Mitteilungsjahres.
-2
-
-Der während dem Mitteilungsjahr erzielte und gemäss Artikel 29 bekannt
-gegebene Umsatz dient der Anpassung der provisorischen jährlichen Abgabe.
-3
-
-Art. 31
-
-Auskunftspflicht und Einschätzung von Amtes wegen
-
-Der Bewilligungsinhaber muss alle nützlichen Auskünfte vollständig und innert der angesetzten Frist mitteilen.
-1
-
-Falls die Auskünfte nicht innert der angesetzten Frist mitgeteilt werden,
-wird dem Bewilligungsinhaber eine letzte Frist gewährt, um die Auskünfte zu
-erteilen.
-2
-
-Bei Nichteinhalten dieser Frist wird eine Einschätzung von Amtes wegen
-vorgenommen. Die Einschätzung erfolgt in Berücksichtigung des im vorangehenden Jahr erzielten Jahresumsatzes, zuzüglich 5 Prozent und der
-Kosten für den administrativen Aufwand der Behörde.
-3
-
-Die Einschätzung von Amtes wegen kommt einem Urteil im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs gleich.
-4
-
-6 Verfahrens-, Übergangs- und Schlussbestimmungen
-Art. 32
-
-Veröffentlichung im Amtsblatt
-
-Die in Artikel 30 des Gesetzes vorgesehene Veröffentlichung enthält mindestens:
-1
-
-a)
-b)
-c)
-d)
-e)
-f)
-
-die Bezeichnung des Gesuchstellers;
-die Bezeichnung des allfälligen Arbeitgebers, für den der Gesuchsteller die Betriebsführung sicherstellt;
-die Bezeichnung und die Umschreibung der Räumlichkeiten und Plätze;
-die Bezeichnung des Schildes;
-die Umschreibung der Leistungen, welche der Kundschaft angeboten
-werden;
-die nachgesuchten Öffnungs- und Schliessungszeiten.
-
-11
-
-935.300
-Die Veröffentlichung für den Kleinhandel mit alkoholischen Getränken enthält ausschliesslich die Angaben der Buchstaben a, c, d und e.
-2
-
-Art. 33 *
-
-…
-
-Art. 34 *
-
-…
-
-Art. 35 *
-
-…
-
-Art. 36
-
-Aufhebung
-
-1
-
-Durch die vorliegende Verordnung aufgehoben werden:
-
-a)
-b)
-c)
-
-d)
-
-die Verordnung über das Gastgewerbe und den Handel mit alkoholischen Getränken vom 18. Dezember 1996;
-die Verordnung über die kantonalen Fachausweise als Gastwirt, Hotelier und Betreiber eines Campings vom 9. Mai 2001;
-der Beschluss betreffend die Einschreibegebühr zur Erlangung von
-kantonalen Fachausweisen als Gastwirt, Hotelier und Betreiber eines
-Campings vom 9. Mai 2001;
-die Verordnung über den kantonalen Gastgewerbefonds vom 10. Dezember 1997.
-
-Art. 37
-
-Veröffentlichung und Inkrafttreten
-
-Die vorliegende Verordnung wird im Amtsblatt veröffentlicht, um gleichzeitig wie das Gesetz in Kraft zu treten.
-1
-
-12
-
-935.300
-
-Änderungstabelle - Nach Beschluss
-Beschluss Inkrafttreten Element
-03.11.2004 01.01.2005
-Erlass
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 2004 f 265, 383 | d 276,
-291
-Erlasstitel
-geändert
-RO/AGS 2022-045
-Art. 2 Abs. 1, d) geändert
-RO/AGS 2022-045
-Art. 2 Abs. 1, f) geändert
-RO/AGS 2022-045
-Art. 2 Abs. 1, g) eingefügt
-RO/AGS 2022-045
-Art. 3
-Titel geändert RO/AGS 2022-045
-Art. 3 Abs. 1
-geändert
-RO/AGS 2022-045
-Art. 5 Abs. 1
-geändert
-RO/AGS 2022-045
-Art. 7
-Titel geändert RO/AGS 2022-045
-Art. 7 Abs. 1
-geändert
-RO/AGS 2022-045
-Art. 7 Abs. 1, a) eingefügt
-RO/AGS 2022-045
-Art. 7 Abs. 1, b) eingefügt
-RO/AGS 2022-045
-Art. 7 Abs. 1, c) eingefügt
-RO/AGS 2022-045
-Art. 8 Abs. 2, b) geändert
-RO/AGS 2022-045
-Art. 8 Abs. 2, c) geändert
-RO/AGS 2022-045
-Art. 8 Abs. 2, d) geändert
-RO/AGS 2022-045
-Art. 8 Abs. 2, e) eingefügt
-RO/AGS 2022-045
-Art. 8 Abs. 2, f) eingefügt
-RO/AGS 2022-045
-Art. 33
-aufgehoben
-RO/AGS 2022-045
-Art. 34
-aufgehoben
-RO/AGS 2022-045
-Art. 35
-aufgehoben
-RO/AGS 2022-045
-
-13
-
-935.300
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss Inkrafttreten Änderung
-03.11.2004 01.01.2005
-Erstfassung
-
-Erlasstitel
-Art. 2 Abs. 1, d)
-Art. 2 Abs. 1, f)
-Art. 2 Abs. 1, g)
-Art. 3
-Art. 3 Abs. 1
-Art. 5 Abs. 1
-Art. 7
-Art. 7 Abs. 1
-Art. 7 Abs. 1, a)
-Art. 7 Abs. 1, b)
-Art. 7 Abs. 1, c)
-Art. 8 Abs. 2, b)
-Art. 8 Abs. 2, c)
-Art. 8 Abs. 2, d)
-Art. 8 Abs. 2, e)
-Art. 8 Abs. 2, f)
-Art. 33
-Art. 34
-Art. 35
-
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-
-14
-
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-
-Quelle Publikation
-RO/AGS 2004 f 265, 383 | d 276,
-291
-geändert
-RO/AGS 2022-045
-geändert
-RO/AGS 2022-045
-geändert
-RO/AGS 2022-045
-eingefügt
-RO/AGS 2022-045
-Titel geändert RO/AGS 2022-045
-geändert
-RO/AGS 2022-045
-geändert
-RO/AGS 2022-045
-Titel geändert RO/AGS 2022-045
-geändert
-RO/AGS 2022-045
-eingefügt
-RO/AGS 2022-045
-eingefügt
-RO/AGS 2022-045
-eingefügt
-RO/AGS 2022-045
-geändert
-RO/AGS 2022-045
-geändert
-RO/AGS 2022-045
-geändert
-RO/AGS 2022-045
-eingefügt
-RO/AGS 2022-045
-eingefügt
-RO/AGS 2022-045
-aufgehoben
-RO/AGS 2022-045
-aufgehoben
-RO/AGS 2022-045
-aufgehoben
-RO/AGS 2022-045
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 03.11.2004 | 01.01.2005 | Erstfassung | RO/AGS 2004 f 265, 383 \| d 276, 291 |
+| Erlasstitel | 22.06.2022 | 01.09.2022 | geändert | RO/AGS 2022-045 |
+| Ingress | 16.10.2024 | 01.01.2025 | geändert | RO/AGS 2024-119 |
+| Art. 2 Abs. 1, d) | 22.06.2022 | 01.09.2022 | geändert | RO/AGS 2022-045 |
+| Art. 2 Abs. 1, f) | 22.06.2022 | 01.09.2022 | geändert | RO/AGS 2022-045 |
+| Art. 2 Abs. 1, g) | 22.06.2022 | 01.09.2022 | eingefügt | RO/AGS 2022-045 |
+| Art. 3 | 22.06.2022 | 01.09.2022 | Titel geändert | RO/AGS 2022-045 |
+| Art. 3 Abs. 1 | 22.06.2022 | 01.09.2022 | geändert | RO/AGS 2022-045 |
+| Art. 5 Abs. 1 | 22.06.2022 | 01.09.2022 | geändert | RO/AGS 2022-045 |
+| Art. 7 | 22.06.2022 | 01.09.2022 | Titel geändert | RO/AGS 2022-045 |
+| Art. 7 Abs. 1 | 22.06.2022 | 01.09.2022 | geändert | RO/AGS 2022-045 |
+| Art. 7 Abs. 1, a) | 22.06.2022 | 01.09.2022 | eingefügt | RO/AGS 2022-045 |
+| Art. 7 Abs. 1, b) | 22.06.2022 | 01.09.2022 | eingefügt | RO/AGS 2022-045 |
+| Art. 7 Abs. 1, c) | 22.06.2022 | 01.09.2022 | eingefügt | RO/AGS 2022-045 |
+| Art. 8 Abs. 2, b) | 22.06.2022 | 01.09.2022 | geändert | RO/AGS 2022-045 |
+| Art. 8 Abs. 2, c) | 22.06.2022 | 01.09.2022 | geändert | RO/AGS 2022-045 |
+| Art. 8 Abs. 2, d) | 22.06.2022 | 01.09.2022 | geändert | RO/AGS 2022-045 |
+| Art. 8 Abs. 2, e) | 22.06.2022 | 01.09.2022 | eingefügt | RO/AGS 2022-045 |
+| Art. 8 Abs. 2, f) | 22.06.2022 | 01.09.2022 | eingefügt | RO/AGS 2022-045 |
+| Art. 29 Abs. 2 | 16.10.2024 | 01.01.2025 | geändert | RO/AGS 2024-119 |
+| Art. 29 Abs. 3 | 16.10.2024 | 01.01.2025 | geändert | RO/AGS 2024-119 |
+| Art. 29 Abs. 4 | 16.10.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-119 |
+| Art. 29 Abs. 5 | 16.10.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-119 |
+| Art. 33 | 22.06.2022 | 01.09.2022 | aufgehoben | RO/AGS 2022-045 |
+| Art. 34 | 22.06.2022 | 01.09.2022 | aufgehoben | RO/AGS 2022-045 |
+| Art. 35 | 22.06.2022 | 01.09.2022 | aufgehoben | RO/AGS 2022-045 |
