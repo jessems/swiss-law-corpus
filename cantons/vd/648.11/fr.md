@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "648.11"
 title: "LOI concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/212799/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251370/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20265"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2020 (Actuelle)
-Document généré le : 02.01.2022
+Entrée en vigueur dès le 01.01.2025 (Actuelle)
+Document généré le : 11.03.2025
 
 LOI
 648.11
@@ -448,40 +448,44 @@ consistent en la reprise par le donataire des dettes en relation directe avec l'
 
 Art. 16
 
-Prestations exonérées 1, 7, 25
+Prestations exonérées 1, 7, 25, 27
 
 1 L'impôt sur les donations n'est pas perçu :
 
 a.
 
-sur les prestations à des parents en ligne directe et à des frères et soeurs, nécessaires à l'éducation
-ou à la formation professionnelle du bénéficiaire, ou effectuées en vertu d'un devoir d'assistance;
+sur les prestations à des parents en ligne directe nécessaires à l'éducation ou à la formation
+professionnelle du bénéficiaire, ou effectuées en vertu d'un devoir d'assistance;
 
 b.
 
-sur les prestations à des parents en ligne directe et à des frères et soeurs, effectuées à titre de dot
-ou de paiement de frais d'établissement jusqu'à concurrence de 10'000 francs;
+...
 
 c.
 
-sur les donations inférieures à 10'000 francs par bénéficiaire dans le courant de la même année;
+sur les donations égales ou inférieures à 10'000 francs par bénéficiaire, cumulées dans le courant de
+la même année civile. Au-delà de ce montant, elles sont imposables sur l'intégralité de la prestation
+accordée à titre gratuit;
 
-cbis. sur les donations inférieures à 50'000 francs par enfant dans la ligne directe descendante dans le
-courant de la même année;
-d.
-
-sur les indemnités prévues aux articles 334ss CCS[H] et sur les prestations et libéralités d'un
-employeur à ses employés ensuite d'un rapport de service, lorsqu'elles sont imposables
-comme revenu;
+cbis. sur les donations égales ou inférieures à 300'000 francs par enfant dans la ligne directe
+descendante, cumulées dans le courant de la même année civile. Au-delà de ce montant, elles sont
+imposables sur l'intégralité de la prestation accordée à titre gratuit;
 
 Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
 Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
 17 Modifié par la loi du 02.09.2008 entrée en vigueur le 01.01.2009
 25 Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
+27 Modifié par la loi du 11.12.2024 entrée en vigueur le 01.01.2025
 1
 7
 
 7
+
+d.
+
+sur les indemnités prévues aux articles 334ss CCS[H] et sur les prestations et libéralités d'un
+employeur à ses employés ensuite d'un rapport de service, lorsqu'elles sont imposables
+comme revenu;
 
 e.
 
@@ -535,10 +539,6 @@ définitif calculé sur la base de l'actif net des biens sous gestion, ou par la
 appropriées. Dans le cas où l'Administration cantonale des impôts apprend l'existence d'éléments
 nouveaux ne figurant pas à l'inventaire, l'impôt supplémentaire est dû uniquement par les héritiers ou
 par les bénéficiaires.
-5 Les alinéas 1, 2 et 4 s'appliquent également aux exécuteurs testamentaires ainsi qu'aux mandataires
-
-des héritiers, des bénéficiaires ou des donataires dans la mesure où ils ont un pouvoir de disposition
-sur les biens soumis à l'impôt sur les successions ou les donations.
 
 25
 26
@@ -547,6 +547,11 @@ Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
 
 8
+
+5 Les alinéas 1, 2 et 4 s'appliquent également aux exécuteurs testamentaires ainsi qu'aux mandataires
+
+des héritiers, des bénéficiaires ou des donataires dans la mesure où ils ont un pouvoir de disposition
+sur les biens soumis à l'impôt sur les successions ou les donations.
 
 Art. 19
 1 L'impôt sur les biens grevés d'usufruit, calculé conformément à l'article 32, est dû par le nu-
@@ -612,10 +617,6 @@ b.
 
 en cas de donation, lorsque la libéralité devient effective;
 
-c.
-
-en cas de libéralité soumise à condition suspensive, au moment où la condition se réalise.
-
 Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
 Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
 14 Modifié par la loi du 09.01.2007 entrée en vigueur le 01.01.2007
@@ -624,6 +625,10 @@ Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
 13
 
 9
+
+c.
+
+en cas de libéralité soumise à condition suspensive, au moment où la condition se réalise.
 
 Art. 22
 1 L'estimation du mobilier de ménage, des machines, du matériel et du mobilier d'exploitation est
@@ -667,36 +672,44 @@ Art. 25
 
 Art. 25a
 
-Assurances 1, 12
+Assurances 1, 12, 28
 
 1 Les prestations d'assurance imposables en vertu de l'article 11, alinéa 2, lettre c), sont estimées,
 
-s'agissant des assurances de capitaux privées susceptibles de rachat, au montant de la
-somme acquise par le bénéficiaire et, s'agissant des contrats d'assurance de rentes viagères, à 60% de
-la somme acquise par le bénéficiaire ou à 60% de la valeur capitalisée des rentes obtenues, calculées
-selon le barème prévu à l'article 9.
-2 Les assurances dévolues gratuitement, qui ne sont pas échues au décès du défunt ou lors de leur
+s'agissant des assurances de capitaux privées susceptibles de rachat, au montant de la somme
+acquise par le bénéficiaire.
+
+2 Pour les prestations d'assurance de rentes viagères, l'impôt est calculé sur la somme acquise par le
+
+bénéficiaire ou sur la valeur capitalisée des rentes obtenues, après déduction de la part imposable à
+l'impôt sur le revenu au moment où la succession s'ouvre. La valeur des rentes est capitalisée selon le
+barème prévu à l'article 9.
+3 Les assurances dévolues gratuitement, qui ne sont pas échues au décès du défunt ou lors de leur
 
 donation, sont estimées à leur valeur de rachat.
 
-1
-12
-7
-
 Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
 Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
+7
 Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
+28 Modifié par la loi du 11.12.2024 entrée en vigueur le 01.01.2025
+1
+
+12
 
 10
 
 Art. 26
 
-Prestations périodiques viagères 1
+Prestations périodiques viagères 1, 28
 
 1 Les rentes, pensions et autres prestations périodiques viagères, créées par donation entre vifs ou par
 
 disposition pour cause de mort, sont estimées à leur valeur capitalisée, calculée selon le barème prévu
 à l'article 9.
+2 L'estimation des rentes viagères est faite en déduisant la part imposable à l'impôt sur le revenu au
+
+moment où la succession s'ouvre ou lorsque la libéralité devient effective.
 
 Art. 27
 
@@ -754,27 +767,28 @@ c) en cas de donation 17
 
 valeur, au sens de la présente loi, des biens donnés.
 
-1
-17
-7
-8
-
 Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 02.09.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 11.12.2024 entrée en vigueur le 01.01.2025
+17 Modifié par la loi du 02.09.2008 entrée en vigueur le 01.01.2009
+7
 Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
+8
 Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
+1
+
+28
 
 11
 
 Art. 29a
 
-d) en cas de succession et donation d'entreprises 7
+d) en cas de succession et donation d'entreprises 7, 27
 
-1 Est déduit de la valeur de la libéralité le 50 pour cent de la fortune commerciale nette pour les
+1 Est déduit de la valeur de la libéralité le 50% de la fortune commerciale nette pour les transferts par
 
-transferts par succession et donation, entre descendants en ligne directe, d'entreprises de personnes
+succession et donation, entre descendants en ligne directe, d'entreprises de personnes ou agricoles
 situées dans le canton. L'héritier ou le donataire doit occuper une fonction dirigeante au sein de
-l'entreprise et en détenir au minimum 33%.
+l'entreprise et en détenir individuellement au minimum 25% après la succession ou la donation.
 2 L'abattement de 50% au sens de l'alinéa 1 est également accordé pour les transferts d'une
 
 participation dans une société de capitaux ou une société coopérative, si cette société a une
@@ -785,14 +799,21 @@ droit fiscal.
 
 toutefois que sur la valeur de l'entreprise détenue par la société holding, aux conditions prévues à
 l'alinéa 2.
-4 Il y a participation lorsque les droits de participation représentent au moins 40 pour cent du capital-
+4 Il y a participation au sens de l'alinéa 2 :
 
-actions ou du capital social libéré ou que l'héritier ou le donataire dispose d'au moins 40 pour cent des
-droits de vote dans la société.
+a.
+
+Si les droits de participation transférés représentent au moins 25% du capital-actions ou du capital
+social libéré ou;
+
+b.
+
+Si l'héritier ou le donataire dispose individuellement après la succession ou de la donation d'au
+moins 25% du capital-actions ou d'au moins 25% des droits de vote dans la société.
 
 Art. 29b
 
-Suppression de la réduction 7
+Suppression de la réduction 7, 27
 
 1 La réduction est supprimée si, dans les cinq ans suivant le transfert imposé, les conditions prévues à
 
@@ -801,14 +822,14 @@ l'article 29a, alinéa 1 ne sont plus remplies. Dans ce cas, un impôt compléme
 2 La réduction au sens de l'article 29a, alinéas 2 et 3 est supprimée si la participation est aliénée à titre
 
 onéreux dans les cinq ans suivant le transfert imposé, si elle est cédée à une personne qui ne remplit
-pas les conditions donnant droit à la réduction, si la hauteur de la participation passe en-dessous de 40
-pour cent, si l'héritier ou le donataire cesse d'occuper une fonction dirigeante dans la société de
-capitaux ou la société coopérative, ou qu'il transfère son domicile hors du canton. Dans ce cas, un
-impôt complémentaire est perçu.
+pas les conditions donnant droit à la réduction, si la hauteur de la participation ou des droits de vote
+passe en-dessous de 25% individuellement pour l'héritier et le donataire, si l'héritier ou le donataire
+cesse d'occuper une fonction dirigeante dans la société de capitaux ou la société coopérative, ou qu'il
+transfère son domicile hors du canton. Dans ce cas, un impôt complémentaire est perçu.
 
 Art. 30
 
-Calcul de l'impôt 7, 25
+Calcul de l'impôt 7, 25, 27
 
 1 L'impôt se calcule d'après la valeur nette des biens dévolus à chaque souche héréditaire dans la
 
@@ -819,25 +840,26 @@ première parentèle et à chaque héritier, légataire ou donataire dans les au
 constituant du trust et le bénéficiaire le plus éloigné.
 
 2 Les legs en faveur d'un héritier s'ajoutent à la part de cet héritier pour le calcul de l'impôt.
-3 Lorsque le même donateur a fait deux ou plusieurs donations successives au même donataire, l'impôt
-
-sur les donations postérieures se calcule en tenant compte des donations antérieures, y compris les
-donations exonérées de l'impôt conformément aux dispositions de l'article 16, lettres a et b, pour fixer
-le taux d'imposition.
-
-7
-25
 
 Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
+Modifié par la loi du 11.12.2024 entrée en vigueur le 01.01.2025
+25 Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
+7
+
+27
 
 12
 
+3 Lorsque le même donateur a fait deux ou plusieurs donations successives au même donataire, l'impôt
+
+sur les donations postérieures se calcule en tenant compte des donations antérieures pour fixer le taux
+d'imposition. Il n'est pas tenu compte des donations sur lesquelles l'impôt n'a pas été perçu selon
+l'article 16, alinéa 1.
 4 De même, lorsqu'un donataire devient plus tard héritier ou légataire du donateur, il est tenu compte
 
-des donations antérieures, y compris les donations exonérées de l'impôt en application des
-dispositions de l'article 16, lettres a et b, pour le calcul du taux d'imposition sur la succession ou le legs
-et, le cas échéant, pour le dégrèvement.
+des donations antérieures pour le calcul du taux d'imposition sur la succession ou le legs et, le cas
+échéant, pour le dégrèvement. Il n'est pas tenu compte des donations sur lesquelles l'impôt n'a pas été
+perçu selon l'article 16, alinéa 1.
 5 Il est également tenu compte, pour la détermination du taux d'imposition et du dégrèvement afférents
 
 à la part d'un héritier, des montants déduits de l'actif brut de la succession, en application de l'article
@@ -845,15 +867,16 @@ et, le cas échéant, pour le dégrèvement.
 
 Art. 31
 
-Montant exonéré 1, 7
+Montant exonéré 1, 7, 27
 
-1 Pour le calcul de l'impôt successoral, il est déduit 250'000 francs du montant net de la part revenant à
+1 Pour le calcul de l'impôt successoral, il est déduit 1'000'000 de francs du montant net de la part
 
-chaque souche héréditaire de la première parentèle, lorsque cette part n'atteint pas 251'000 francs.
+revenant à chaque souche héréditaire de la première parentèle, lorsque cette part n'atteint pas
+1'001'000 francs.
 
-2 Si la part atteint 251'000 francs, la déduction est réduite de 1/250e par tranche de mille francs à partir
+2 Si la part atteint 1'001'000 francs, la déduction est réduite de 1/100e par tranche de mille francs à
 
-de 251'000 francs.
+partir de 1'001'000 francs.
 
 3 Il est tenu compte des dégrèvements prévus aux alinéas 1 et 2 dans un barème spécial.
 4 Les parts revenant aux autres héritiers et aux légataires sont exonérées si elles sont inférieures à
@@ -878,6 +901,14 @@ des biens grevés [K] .
 
 sur les transferts immobiliers et l’impôt sur les successions et donations (BLV 648.11.1)
 
+Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
+Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
+27 Modifié par la loi du 11.12.2024 entrée en vigueur le 01.01.2025
+1
+7
+
+13
+
 Art. 33
 
 Substitution fidéicommissaire ordinaire 1, 11
@@ -891,15 +922,6 @@ l'appelé, d'autre part.
 
 à la différence entre l'impôt payé et l'impôt calculé d'après le degré de parenté entre le disposant et le
 grevé. Le taux d'intérêt est fixé par le Conseil d'Etat [N] .
-
-Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
-11 Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
-1
-7
-
-13
-
 [N] Voir règlement du 16.03.2005 concernant la perception des contributions (BLV 642.11.6)
 
 Art. 33a
@@ -951,6 +973,16 @@ Art. 36
 c) réduction pour les étrangers 1
 
 1 L'impôt sur les successions d'étrangers ouvertes dans le canton est réduit de moitié.
+
+Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
+Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
+13 Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
+1
+
+11
+
+14
+
 2 La même réduction est accordée pour les donations faites par des étrangers domiciliés dans le
 
 canton.
@@ -960,16 +992,6 @@ canton.
 d'activité lucrative, et pour la part de la masse successorale qui est entièrement imposable dans le
 canton de Vaud, sans participation étrangère due à l'application d'une convention de double
 imposition.
-
-11
-13
-1
-
-Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
-Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
-Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
-
-14
 
 Titre IV
 
@@ -1019,10 +1041,6 @@ Art. 39
 
 et opérations qui leur sont assimilées [K] .
 
-[K] Voir arrêté du 01.06.2005 d’application de la loi du 27.02.1963 concernant le droit de mutation
-
-sur les transferts immobiliers et l’impôt sur les successions et donations (BLV 648.11.1)
-
 6
 11
 8
@@ -1032,6 +1050,10 @@ Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
 Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
 
 15
+
+[K] Voir arrêté du 01.06.2005 d’application de la loi du 27.02.1963 concernant le droit de mutation
+
+sur les transferts immobiliers et l’impôt sur les successions et donations (BLV 648.11.1)
 
 Chapitre II
 Art. 40
@@ -1085,14 +1107,6 @@ Celui-ci peut toutefois se dessaisir du dossier. L'article 41, alinéa 4 est alo
 
 héritiers et légataires.
 
-7 Lorsque la liquidation par voie de faillite d'une succession répudiée présente un solde en faveur des
-
-ayants-droit, l'Office des faillites en informe l'autorité fiscale. Il diffère la délivrance aux ayants-droit des
-titres et autres valeurs de la succession jusqu'au paiement de l'impôt. Si ce différé ne se justifie pas,
-l'Administration cantonale des impôts en informe par écrit l'Office des faillites. La procédure
-d'inventaire et de taxation se déroule selon l'article 41, alinéa 2bis et 3, et l'article 49, alinéa 2.
-[J] Art. 551ss du Code civil suisse du 10.12.1907 (Code civil suisse, RS 210)
-
 Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
 Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
 11 Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
@@ -1102,6 +1116,14 @@ Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
 8
 
 16
+
+7 Lorsque la liquidation par voie de faillite d'une succession répudiée présente un solde en faveur des
+
+ayants-droit, l'Office des faillites en informe l'autorité fiscale. Il diffère la délivrance aux ayants-droit des
+titres et autres valeurs de la succession jusqu'au paiement de l'impôt. Si ce différé ne se justifie pas,
+l'Administration cantonale des impôts en informe par écrit l'Office des faillites. La procédure
+d'inventaire et de taxation se déroule selon l'article 41, alinéa 2bis et 3, et l'article 49, alinéa 2.
+[J] Art. 551ss du Code civil suisse du 10.12.1907 (Code civil suisse, RS 210)
 
 Art. 41
 
@@ -1147,6 +1169,15 @@ l'inventaire fiscal.
 
 [O] Loi du 29.06.2004 sur le notariat (BLV 178.11)
 
+Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
+Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
+21 Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
+26 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+6
+8
+
+17
+
 Art. 42
 
 Objet de l'inventaire 6, 7, 8
@@ -1160,17 +1191,6 @@ biens revendiqués par des tiers.
 
 investigations et recherches ; il prend toutes mesures utiles pour s'assurer de l'état véritable de la
 succession. Un expert peut être désigné ; l'assistance du juge de paix peut également être requise.
-Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
-Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
-21 Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-26 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
-7
-Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
-6
-8
-
-17
-
 4 L'Administration cantonale des impôts complète l'inventaire si elle apprend l'existence d'éléments
 
 nouveaux qui n'ont pas été annoncés ou dont les héritiers ont nié l'existence ou la valeur lorsque
@@ -1207,6 +1227,19 @@ immeubles situés dans le canton, ou des biens mobiliers dans les cas prévus à
 lettre c doit produire à l'Administration cantonale des impôts les titres et pièces justificatives de sa
 qualité.
 2 Les biens sont inventoriés conformément aux dispositions de la présente loi.
+
+Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
+Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
+8
+Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
+25 Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
+26 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+24 Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
+6
+7
+
+18
+
 3 Si les biens de la succession, imposables dans le canton, sont exclusivement des immeubles, l'héritier
 
 ou le légataire a la faculté, au lieu d'avoir recours à la procédure des alinéas 1 et 2, de demander à un
@@ -1222,16 +1255,6 @@ Défense de disposer des biens successoraux
 
 garde ou l'administration de biens du défunt ne peuvent disposer de ces biens ni s'en dessaisir tant
 qu'ils n'ont pas été inventoriés. L'article 60 est réservé.
-
-Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
-Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
-25 Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
-26 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
-24 Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
-6
-8
-
-18
 
 Art. 46
 
@@ -1271,6 +1294,18 @@ désignation du notaire.
 
 sur les transferts immobiliers et l’impôt sur les successions et donations (BLV 648.11.1)
 
+Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
+Modifié par la loi du 04.07.2000 entrée en vigueur le 01.01.2001
+6
+Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
+8
+Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
+11 Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
+2
+5
+
+19
+
 Chapitre III
 Art. 49
 
@@ -1288,21 +1323,6 @@ l'impôt désignés à l'article 18, ou à leur représentant en même temps que
 sur les successions. L'Administration cantonale des impôts notifie à l'Office des faillites une copie de
 la décision de taxation de l'impôt sur les successions, lorsque la succession, bien que répudiée et
 traitée par voie de faillite, donne lieu à un impôt.
-
-Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
-Modifié par la loi du 04.07.2000 entrée en vigueur le 01.01.2001
-6
-Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
-8
-Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
-11 Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
-18 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-26 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
-2
-5
-
-19
-
 3 A cet effet, elle vérifie les actes, désignations ou déclarations et procède à toutes les investigations
 
 nécessaires.
@@ -1335,6 +1355,15 @@ cantonale le prévoit expressément.
 [Q] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
 [R] Code pénal suisse du 21 décembre 1937, RS 311.0
 
+Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
+Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
+18 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+26 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+2
+8
+
+20
+
 Chapitre IV
 Art. 50
 
@@ -1356,17 +1385,6 @@ Art. 51
 Effet suspensif 2
 
 1 En cas de réclamation, l'impôt est dû sur les éléments admis par le contribuable.
-
-Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
-5
-Modifié par la loi du 04.07.2000 entrée en vigueur le 01.01.2001
-18 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-8
-2
-
-20
-
 2…
 
 Art. 52
@@ -1393,6 +1411,15 @@ administrative [P] est applicable.
 
 [D] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 [P] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+
+Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
+Modifié par la loi du 04.07.2000 entrée en vigueur le 01.01.2001
+18 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+15 Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
+2
+5
+
+21
 
 Chapitre V
 Art. 54
@@ -1421,15 +1448,6 @@ dans la procédure de taxation ou de recours.
 
 tard, pour les cas visés sous lettres a et b, dans les quatre ans dès la communication de la décision
 attaquée et, pour le cas prévu sous lettre c, dans les dix ans dès ladite communication.
-
-Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
-Modifié par la loi du 04.07.2000 entrée en vigueur le 01.01.2001
-15 Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
-18 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-2
-5
-
-21
 
 Art. 55
 
@@ -1468,6 +1486,12 @@ contre la décision initiale.
 
 3 L'article 24, alinéa 2, est réservé.
 
+2
+
+Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
+
+22
+
 Chapitre VI
 Art. 58
 
@@ -1489,16 +1513,6 @@ autoriser un paiement par acomptes. Elle peut alors exiger des sûretés.
 du bordereau et le taux de l'intérêt de retard dû dès l'exigibilité.
 
 [N] Voir règlement du 16.03.2005 concernant la perception des contributions (BLV 642.11.6)
-
-2
-1
-3
-
-Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
-Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 26.02.1997 entrée en vigueur le 26.02.1997
-
-22
 
 Art. 58a
 
@@ -1539,6 +1553,19 @@ les successions et les donations.
 
 contribuables et débiteurs de l'impôt désignés à l'article 18.
 
+Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
+Modifié par la loi du 26.02.1997 entrée en vigueur le 26.02.1997
+8
+Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
+11 Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
+16 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+25 Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
+26 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+1
+3
+
+23
+
 1ter La décision ordonnant la fourniture de sûretés est immédiatement exécutoire, même en cas de
 
 recours. Dans la procédure de poursuite, elle est assimilée à un jugement exécutoire au sens de
@@ -1551,17 +1578,6 @@ jusqu'au moment où ils auront fourni les garanties prévues par le présent art
 3 Les décisions rendues par l'Administration cantonale des impôts en vertu de l'alinéa 1er peuvent faire
 
 l'objet d'un recours au Tribunal cantonal.
-
-Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
-16 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-25 Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
-26 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
-8
-
-11
-
-23
 
 Art. 61
 
@@ -1607,6 +1623,21 @@ successions dû par les ayants-droit lors de la liquidation par voie de faillite
 après que la décision de taxation définitive soit entrée en force.
 2 L'Office des faillites peut également s'acquitter d'un bordereau provisoire.
 
+Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
+Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+5
+Modifié par la loi du 04.07.2000 entrée en vigueur le 01.01.2001
+20 Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
+21 Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
+17 Modifié par la loi du 02.09.2008 entrée en vigueur le 01.01.2009
+22 Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
+26 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+2
+
+16
+
+24
+
 Art. 63
 
 Exécution forcée 2, 11, 22
@@ -1620,22 +1651,6 @@ du 11 avril 1889 sur la poursuite pour dettes et la faillite [U] .
 2 Les autorités fiscales sont dispensées de produire leurs créances dans les inventaires officiels et les
 
 appels aux créanciers.
-
-Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
-Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-5
-Modifié par la loi du 04.07.2000 entrée en vigueur le 01.01.2001
-20 Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
-21 Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-17 Modifié par la loi du 02.09.2008 entrée en vigueur le 01.01.2009
-22 Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
-26 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
-11 Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
-2
-
-16
-
-24
 
 [U] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 
@@ -1690,6 +1705,17 @@ Erreurs de calcul
 
 du bordereau au contribuable.
 
+Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
+Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
+22 Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
+20 Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
+16 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+2
+
+11
+
+25
+
 Art. 67a
 
 Dation en paiement 10
@@ -1701,15 +1727,6 @@ biens culturels d'importance majeure [V] , moyennant l'accord du contribuable et
 [V] Voir loi du 27.09.2005 sur la dation en paiement d'impôt sur les successions et donations (BLV
 
 648.21)
-
-Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
-Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
-16 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-10 Modifié par la loi du 27.09.2005 entrée en vigueur le 01.01.2006
-20
-2
-
-25
 
 Art. 67b
 
@@ -1760,6 +1777,14 @@ prévue à l'article 68, alinéa 2, est prononcée contre la ou les personnes ph
 auraient dû agir comme organes de la personne morale. Celle-ci doit, dans tous les cas, le montant
 soustrait et l'intérêt de retard. Elle répond, en outre, solidairement du paiement de l'amende.
 
+10
+16
+
+Modifié par la loi du 27.09.2005 entrée en vigueur le 01.01.2006
+Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+
+26
+
 Art. 70
 
 Participation et infraction à l'inventaire 8, 12
@@ -1769,14 +1794,6 @@ Participation et infraction à l'inventaire 8, 12
 
 la présente loi est frappé d'une amende pouvant atteindre cinq fois le montant du droit ou de l'impôt
 soustrait.
-
-Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
-12 Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
-16
-8
-
-26
 
 Art. 71
 
@@ -1831,6 +1848,17 @@ successions. Il en est de même des donataires ayant reçu les biens donnés en 
 pour les rappels d'impôts sur les donations.
 2 La responsabilité du légataire est toutefois limitée à son enrichissement.
 
+Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
+Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
+2
+Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
+18 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+8
+
+12
+
+27
+
 Art. 76
 
 Décès du contrevenant
@@ -1838,14 +1866,6 @@ Décès du contrevenant
 1 Au décès du contrevenant, l'obligation de payer le droit ou l'impôt soustrait, les intérêts et l'amende
 
 passe à ses héritiers; cette obligation ne peut excéder le montant de leur part héréditaire.
-
-Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
-18 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-8
-2
-
-27
 
 Chapitre VIII
 Art. 77
@@ -1900,6 +1920,14 @@ Art. 79b
 
 1 L'article 33a ne s'applique pas aux substitutions sur les biens résiduels imposées selon l'article 33.
 
+8
+11
+
+Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
+Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
+
+28
+
 Art. 79c
 
 25
@@ -1907,15 +1935,6 @@ Art. 79c
 1 Les articles 18, 40, 43 et 60 dans leur teneur au 1er janvier 2018 s'appliquent aux successions
 
 ouvertes et aux donations faites dès le 1er janvier 2018.
-
-Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
-25 Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
-8
-
-11
-
-28
 
 Art. 80
 
@@ -1939,568 +1958,441 @@ Exécution
 
 1 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
 
-Annexes 1, 7, 13
-1. pdf-648.11.annexe
+Annexes 1, 7, 13, 27
+1. Barèmes de l'impôt sur les successions et donations
 
+Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
 Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
+7
 Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
 13 Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
+27 Modifié par la loi du 11.12.2024 entrée en vigueur le 01.01.2025
+25
 1
-7
 
 29
 
-pdf-648.11.annexe
+Barèmes de l'impôt sur
+les successions et
+donations
 
-I. BAREME SPECIAL DE L'IMPOT SUR LES SUCCESSIONS
-(art. 31, al. 1 à 3) - valable dès le 1er janvier 2005
-Le montant imposable est arrondi aux mille francs inférieurs.
-Montant
-250’000
-251’000
-252’000
-253’000
-254’000
-255’000
-256’000
-257’000
-258’000
-259’000
-260’000
-261’000
-262’000
-263’000
-264’000
-265’000
-266’000
-267’000
-268’000
-269’000
-270’000
-271’000
-272’000
-273’000
-274’000
-275’000
-276’000
-277’000
-278’000
-279’000
-280’000
-281’000
-282’000
-283’000
-284’000
-285’000
-286’000
-287’000
-288’000
-289’000
-290’000
-
-Taux
-0
-0.009
-0.019
-0.028
-0.037
-0.047
-0.058
-0.070
-0.081
-0.092
-0.103
-0.114
-0.125
-0.138
-0.151
-0.164
-0.176
-0.189
-0.202
-0.215
-0.227
-0.240
-0.252
-0.264
-0.276
-0.289
-0.303
-0.317
-0.331
-0.345
-0.358
-0.372
-0.386
-0.399
-0.413
-0.426
-0.439
-0.452
-0.465
-0.478
-0.491
-
+I. BAREME SPECIAL DE L’IMPOT SUR LES SUCCESSIONS
+(art. 31, al. 1 à 3) – valable dès le 1er janvier 2025
+Le montant imposable est arrondi aux milles francs inférieurs.
 Ligne directe descendante
+
+1'025'000
+
+0.856
+
+1'052'000
+
+1.782
+
+1'079'000
+
+2.707
+
 Montant
-Taux
-291’000
-0.504
-292’000
-0.516
-293’000
-0.529
-294’000
-0.541
-295’000
-0.554
-296’000
-0.566
-297’000
-0.578
-298’000
-0.590
-299’000
-0.602
-300’000
-0.615
-301’000
-0.628
-302’000
-0.642
-303’000
-0.656
-304’000
-0.670
-305’000
-0.683
-306’000
-0.696
-307’000
-0.710
-308’000
-0.723
-309’000
-0.736
-310’000
-0.749
-311’000
-0.762
-312’000
-0.775
-313’000
-0.788
-314’000
-0.801
-315’000
-0.814
-316’000
-0.826
-317’000
-0.839
-318’000
-0.851
-319’000
-0.863
-320’000
-0.876
-321’000
-0.888
-322’000
-0.900
-323’000
-0.912
-324’000
+
+1'026'000
+
+0.891
+
+1'053'000
+
+1.816
+
+1'080'000
+
+2.741
+
 0.925
-325’000
-0.936
-326’000
-0.950
-327’000
-0.964
-328’000
-0.977
-329’000
-0.990
-330’000
-1.004
-331’000
-1.017
+
+1'054'000
+
+1.850
+
+1'081'000
+
+2.775
+
+Taux
+
+1'000'000
+
+0
+
+1'027'000
+
+1'001'000
+
+0.034
+
+1'028'000
+
+0.959
+
+1'055'000
+
+1.884
+
+1'082'000
+
+2.809
+
+1'002'000
+
+0.069
+
+1'029'000
+
+0.994
+
+1'056'000
+
+1.919
+
+1'083'000
+
+2.844
+
+1'003'000
+
+0.103
+
+1'030'000
+
+1.028
+
+1'057'000
+
+1.953
+
+1'084'000
+
+2.878
+
+1'004'000
+
+0.137
+
+1'031'000
+
+1.062
+
+1'058'000
+
+1.987
+
+1'085'000
+
+2.912
+
+1'005'000
+
+0.171
+
+1'032'000
+
+1.096
+
+1'059'000
+
+2.021
+
+1'086'000
+
+2.946
+
+1'006'000
+
+0.206
+
+1'033'000
+
+1.131
+
+1'060'000
+
+2.056
+
+1'087'000
+
+2.981
+
+1'007'000
+
+0.240
+
+1'034'000
+
+1.165
+
+1'061'000
+
+2.090
+
+1'088'000
+
+3.015
+
+1'008'000
+
+0.274
+
+1'035'000
+
+1.199
+
+1'062'000
+
+2.124
+
+1'089'000
+
+3.049
+
+1'009'000
+
+0.308
+
+1'036'000
+
+1.233
+
+1'063'000
+
+2.158
+
+1'090'000
+
+3.083
+
+1'010'000
+
+0.343
+
+1'037'000
+
+1.268
+
+1'064'000
+
+2.193
+
+1'091'000
+
+3.118
+
+1'011'000
+
+0.377
+
+1'038'000
+
+1.302
+
+1'065'000
+
+2.227
+
+1'092'000
+
+3.152
+
+1'012'000
+
+0.411
+
+1'039'000
+
+1.336
+
+1'066'000
+
+2.261
+
+1'093'000
+
+3.186
+
+1'013'000
+
+0.445
+
+1'040'000
+
+1.370
+
+1'067'000
+
+2.295
+
+1'094'000
+
+3.220
+
+1'014'000
+
+0.480
+
+1'041'000
+
+1.405
+
+1'068'000
+
+2.330
+
+1'095'000
+
+3.255
+
+1'015'000
+
+0.514
+
+1'042'000
+
+1.439
+
+1'069'000
+
+2.364
+
+1'096'000
+
+3.289
+
+1'016'000
+
+0.548
+
+1'043'000
+
+1.473
+
+1'070'000
+
+2.398
+
+1'097'000
+
+3.323
+
+1'017'000
+
+0.582
+
+1'044'000
+
+1.507
+
+1'071'000
+
+2.432
+
+1'098'000
+
+3.357
+
+1'018'000
+
+0.617
+
+1'045'000
+
+1.542
+
+1'072'000
+
+2.467
+
+1'099'000
+
+3.392
+
+1'019'000
+
+0.651
+
+1'046'000
+
+1.576
+
+1'073'000
+
+2.501
+
+1'100'000
+
+1'020'000
+
+0.685
+
+1'047'000
+
+1.610
+
+1'074'000
+
+2.535
+
+1'021'000
+
+0.719
+
+1'048'000
+
+1.644
+
+1'075'000
+
+2.570
+
+1'022'000
+
+0.754
+
+1'049'000
+
+1.679
+
+1'076'000
+
+2.604
+
+1'023'000
+
+0.788
+
+1'050'000
+
+1.713
+
+1'077'000
+
+2.638
+
+0.822
+
+1'051'000
+
+1.747
+
+1'078'000
+
+2.672
+
+1'024'000
 
 1
 
-Montant
-332’000
-333’000
-334’000
-335’000
-336’000
-337’000
-338’000
-339’000
-340’000
-341’000
-342’000
-343’000
-344’000
-345’000
-346’000
-347’000
-348’000
-349’000
-350’000
-351’000
-352’000
-353’000
-354’000
-355’000
-356’000
-357’000
-358’000
-359’000
-360’000
-361’000
-362’000
-363’000
-364’000
-365’000
-366’000
-367’000
-368’000
-369’000
-370’000
-371’000
-372’000
-
-Taux
-1.030
-1.043
-1.056
-1.069
-1.082
-1.095
-1.108
-1.121
-1.133
-1.145
-1.158
-1.170
-1.183
-1.195
-1.207
-1.219
-1.231
-1.243
-1.255
-1.268
-1.282
-1.295
-1.309
-1.322
-1.335
-1.348
-1.361
-1.374
-1.387
-1.400
-1.412
-1.425
-1.438
-1.450
-1.462
-1.475
-1.487
-1.499
-1.512
-1.523
-1.536
-
-Montant
-373’000
-374’000
-375’000
-376’000
-377’000
-378’000
-379’000
-380’000
-381’000
-382’000
-383’000
-384’000
-385’000
-386’000
-387’000
-388’000
-389’000
-390’000
-391’000
-392’000
-393’000
-394’000
-395’000
-396’000
-397’000
-398’000
-399’000
-400’000
-401’000
-402’000
-403’000
-404’000
-405’000
-406’000
-407’000
-408’000
-409’000
-410’000
-411’000
-412’000
-413’000
-
-Taux
-1.547
-1.559
-1.572
-1.583
-1.595
-1.607
-1.618
-1.629
-1.641
-1.653
-1.664
-1.675
-1.686
-1.697
-1.709
-1.720
-1.730
-1.741
-1.752
-1.763
-1.774
-1.785
-1.795
-1.806
-1.817
-1.827
-1.838
-1.848
-1.860
-1.871
-1.883
-1.895
-1.906
-1.918
-1.930
-1.941
-1.953
-1.964
-1.975
-1.986
-1.997
-
-Ligne directe descendante
-Montant
-Taux
-414’000
-2.009
-415’000
-2.019
-416’000
-2.031
-417’000
-2.042
-418’000
-2.052
-419’000
-2.063
-420’000
-2.074
-421’000
-2.085
-422’000
-2.095
-423’000
-2.107
-424’000
-2.117
-425’000
-2.128
-426’000
-2.138
-427’000
-2.148
-428’000
-2.159
-429’000
-2.169
-430’000
-2.180
-431’000
-2.190
-432’000
-2.200
-433’000
-2.210
-434’000
-2.220
-435’000
-2.230
-436’000
-2.240
-437’000
-2.250
-438’000
-2.260
-439’000
-2.270
-440’000
-2.280
-441’000
-2.290
-442’000
-2.299
-443’000
-2.309
-444’000
-2.319
-445’000
-2.328
-446’000
-2.337
-447’000
-2.348
-448’000
-2.357
-449’000
-2.366
-450’000
-2.376
-451’000
-2.387
-452’000
-2.397
-453’000
-2.408
-454’000
-2.418
-
-2
-
-Montant
-455’000
-456’000
-457’000
-458’000
-459’000
-460’000
-461’000
-462’000
-463’000
-464’000
-465’000
-466’000
-467’000
-468’000
-469’000
-470’000
-471’000
-472’000
-473’000
-474’000
-475’000
-476’000
-477’000
-478’000
-479’000
-480’000
-481’000
-482’000
-483’000
-484’000
-485’000
-486’000
-487’000
-488’000
-489’000
-490’000
-491’000
-492’000
-493’000
-494’000
-495’000
-
-Taux
-2.429
-2.439
-2.450
-2.460
-2.470
-2.480
-2.491
-2.501
-2.511
-2.521
-2.531
-2.541
-2.551
-2.561
-2.571
-2.581
-2.591
-2.600
-2.610
-2.619
-2.629
-2.639
-2.648
-2.658
-2.668
-2.677
-2.687
-2.696
-2.705
-2.715
-2.724
-2.733
-2.742
-2.751
-2.760
-2.770
-2.779
-2.787
-2.796
-2.805
-2.814
-
-Montant
-496’000
-497’000
-498’000
-499’000
-500’000
-
-Taux
-
-Ligne directe descendante
-Montant
-Taux
-
-Montant
-
-2.823
-2.832
-2.841
-2.850
-
-(au-delà de 499’000 francs, consulter le barème général de l'impôt
-sur les successions et donations)
-
-3
-
-Taux
+(au-delà de 1'099'000 francs,
+consulter le barème général de
+l’impôt sur les successions et
+donations)
 
 II. BARÈME GÉNÉRAL DE L'IMPÔT
 SUR LES SUCCESSIONS ET DONATIONS1,13
@@ -2777,7 +2669,7 @@ Taux en %
 1,956
 1,959
 
-4
+2
 
 Montant
 
@@ -3073,7 +2965,7 @@ Taux en %
 3,389
 2,392
 
-5
+3
 
 a) Ligne directe descendante
 Montant
@@ -3370,7 +3262,7 @@ Taux en %
 2,676
 2,678
 
-6
+4
 
 a) Ligne directe descendante
 Montant
@@ -3667,7 +3559,7 @@ Taux en %
 2,934
 2,936
 
-7
+5
 
 a) Ligne directe descendante
 Montant
@@ -3964,7 +3856,7 @@ Taux en %
 3,131
 3,132
 
-8
+6
 
 a) Ligne directe descendante
 Montant
@@ -4261,7 +4153,7 @@ Taux en %
 3,261
 3,262
 
-9
+7
 
 a) Ligne directe descendante
 Montant
@@ -4558,7 +4450,7 @@ Taux en %
 3,353
 3,354
 
-10
+8
 
 a) Ligne directe descendante
 Montant
@@ -4855,7 +4747,7 @@ Taux en %
 3,422
 3,423
 
-11
+9
 
 a) Ligne directe descendante
 Montant
@@ -5152,7 +5044,7 @@ Taux en %
 3,476
 3,476
 
-12
+10
 
 a) Ligne directe descendante
 Montant
@@ -5318,11 +5210,16 @@ au-dessus
 3,499
 3,499
 
-13
+11
 
 3,500
 
-b) Descendant d'un précédent mariage du conjoint survivant ou du partenaire enregistré survivant,
+II. BARÈME GÉNÉRAL DE L'IMPÔT
+SUR LES SUCCESSIONS ET DONATIONS1,13
+(art. 34)
+Le montant imposable est arrondi aux mille francs inférieurs.
+
+b) Descendant d'un précédent mariage du conjoint ou du partenaire enregistré,
 père et mère, grands-parents, arrière-grands-parents
 Montant
 
@@ -5618,9 +5515,9 @@ Taux en %
 4,388
 4,395
 
-14
+12
 
-b) Descendant d'un précédent mariage du conjoint survivant ou du partenaire enregistré survivant,
+b) Descendant d'un précédent mariage du conjoint ou du partenaire enregistré,
 père et mère, grands-parents, arrière-grands-parents
 Montant
 
@@ -5918,9 +5815,9 @@ Taux en %
 5,320
 5,325
 
-15
+13
 
-b) Descendant d'un précédent mariage du conjoint survivant ou du partenaire enregistré survivant,
+b) Descendant d'un précédent mariage du conjoint ou du partenaire enregistré,
 père et mère, grands-parents, arrière-grands-parents
 Montant
 
@@ -6222,9 +6119,9 @@ Taux en %
 5,965
 5,970
 
-16
+14
 
-b) Descendant d'un précédent mariage du conjoint survivant ou du partenaire enregistré survivant,
+b) Descendant d'un précédent mariage du conjoint ou du partenaire enregistré,
 père et mère, grands-parents, arrière-grands-parents
 Montant
 
@@ -6526,9 +6423,9 @@ Taux en %
 6,527
 6,531
 
-17
+15
 
-b) Descendant d'un précédent mariage du conjoint survivant ou du partenaire enregistré survivant,
+b) Descendant d'un précédent mariage du conjoint ou du partenaire enregistré,
 père et mère, grands-parents, arrière-grands-parents
 Montant
 
@@ -6824,9 +6721,9 @@ Taux en %
 6,934
 6,937
 
-18
+16
 
-b) Descendant d'un précédent mariage du conjoint survivant ou du partenaire enregistré survivant,
+b) Descendant d'un précédent mariage du conjoint ou du partenaire enregistré,
 père et mère, grands-parents, arrière-grands-parents
 Montant
 
@@ -7122,9 +7019,9 @@ Taux en %
 7,206
 7,208
 
-19
+17
 
-b) Descendant d'un précédent mariage du conjoint survivant ou du partenaire enregistré survivant,
+b) Descendant d'un précédent mariage du conjoint ou du partenaire enregistré,
 père et mère, grands-parents, arrière-grands-parents
 Montant
 
@@ -7420,9 +7317,9 @@ Taux en %
 7,401
 7,403
 
-20
+18
 
-b) Descendant d'un précédent mariage du conjoint survivant ou du partenaire enregistré survivant,
+b) Descendant d'un précédent mariage du conjoint ou du partenaire enregistré,
 père et mère, grands-parents, arrière-grands-parents
 Montant
 
@@ -7623,7 +7520,7 @@ au-dessus
 
 7,471
 
-21
+19
 
 7,500
 
@@ -7922,7 +7819,7 @@ Taux en %
 8,777
 8,790
 
-22
+20
 
 c) Frère et sœur, gendre et bru
 Montant
@@ -8219,7 +8116,7 @@ Taux en %
 10,632
 10,641
 
-23
+21
 
 c) Frère et sœur, gendre et bru
 Montant
@@ -8516,7 +8413,7 @@ Taux en %
 11,892
 11,902
 
-24
+22
 
 c) Frère et sœur, gendre et bru
 Montant
@@ -8688,7 +8585,7 @@ au-dessus
 12,492
 12,499
 
-25
+23
 
 12,500
 
@@ -8987,7 +8884,7 @@ Taux en %
 13,166
 13,185
 
-26
+24
 
 d) Oncle, neveu
 Montant
@@ -9284,7 +9181,7 @@ Taux en %
 15,948
 15,961
 
-27
+25
 
 d) Oncle, neveu
 Montant
@@ -9382,7 +9279,7 @@ au-dessus
 16,480
 16,497
 
-28
+26
 
 16,500
 
@@ -9656,7 +9553,7 @@ au-dessus
 18,405
 18,443
 
-29
+27
 
 20,000
 
@@ -9900,6 +9797,6 @@ au-dessus
 24,896
 24,958
 
-30
+28
 
 25,000
