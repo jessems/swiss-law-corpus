@@ -1,81 +1,51 @@
 ---
 jurisdiction: "ZG"
 number: "161.811"
-title: "Kantonsratsbeschluss betreffend Festsetzung der Zahl der Voll- , Teil und Nebenämter im Obergericht für die Amtsperiode 2019–2024"
+title: "Kantonsratsbeschluss betreffend Festsetzung der Zahl der Vollämter und Teilämter (inklusive Beschäftigungsgrade) im Obergericht für die Amtsperiode 2025–2030"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/243077/de"
+version: "2025-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/161.811/versions/2792/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20009"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 161.811
 
-Kantonsratsbeschluss betreffend Festsetzung der Zahl der
-Voll-, Teil- und Nebenämter im Obergericht für die
-Amtsperiode 2019–2024
-Vom 22. Februar 2018 (Stand 1. Januar 2019)
+Kantonsratsbeschluss betreffend Festsetzung der Zahl der Vollämter und Teilämter (inklusive Beschäftigungsgrade) im Obergericht für die Amtsperiode 2025–2030
+
+Vom 30. November 2023 (Stand 1. Januar 2025)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Abs. 1 Bst. l Ziff. 2 der Kantonsverfassung1) und § 14
-Abs. 3 des Gerichtsorganisationsgesetzes2),
+
+gestützt auf
+
+• § 41 Abs. 1 Bst. l Ziff. 2 der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^1],
+
+• § 14 Abs. 1, 3 und 4 des Gesetzes über die Organisation der Zivil- und Strafrechtspflege (Gerichtsorganisationsgesetz, GOG) vom 26. August 2010[^2],
+
 beschliesst:
-§ 1
-1
-Die Zahl der vollamtlichen Mitglieder im Obergericht wird für die Amtsperiode 2019–2024 auf fünf festgesetzt.
-§ 2
-1
-Die Zahl der nebenamtlichen Mitglieder im Obergericht wird für die
-Amtsperiode 2019–2024 auf zwei festgesetzt.
 
-1)
-2)
+###### § 1
 
-BGS 111.1
-BGS 161.1
+<sup>1</sup> Die Zahl der vollamtlichen Mitglieder im Obergericht wird für die Amtsperiode 2025–2030 auf vier festgesetzt.
 
-GS 2018/009
+###### § 2
 
-1
+<sup>1</sup> Die Zahl der teilamtlichen Mitglieder im Obergericht wird für die Amtsperiode 2025–2030 auf drei festgesetzt. Die Beschäftigungsgrade betragen einmal 80 Prozent und zweimal 50 Prozent.
 
-161.811
+GS 2024/005
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-22.02.2018
+# Änderungstabelle - Nach Beschluss
 
-2
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 30.11.2023 | 01.01.2025 | Erlass | Erstfassung | GS 2024/005 |
 
-Inkrafttreten
-01.01.2019
+# Änderungstabelle - Nach Artikel
 
-Element
-Erlass
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.11.2023 | 01.01.2025 | Erstfassung | GS 2024/005 |
 
-Änderung
-Erstfassung
-
-GS Fundstelle
-GS 2018/009
-
-161.811
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-22.02.2018
-
-Inkrafttreten
-01.01.2019
-
-Änderung
-Erstfassung
-
-GS Fundstelle
-GS 2018/009
-
-3
+[^1]: BGS 111.1
+[^2]: BGS 161.1
