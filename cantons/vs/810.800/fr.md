@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "810.800"
 title: "Verordnung über die Organisation des sanitätsdienstlichen Rettungswesens"
 lang: "fr"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/810.800/versions/2270/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/810.800/versions/3401/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18756"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>sur l'organisation des secours sanitaires
 
-du 21.12.2016 (état 01.01.2017)
+du 21.12.2016 (état 01.01.2025)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -217,7 +217,9 @@ ordonne:[^1]
 <sup>2</sup> La répartition entre les communes se base sur:
 
 - a) la population de l'année qui précède de deux ans l'année de subventionnement;
-- b) les séjours dans le canton correspondant à la période touristique qui précède de deux ans l'année de subventionnement.
+- b) \* les séjours dans le canton (nuitées) de l'année qui précède de deux ans l'année de subventionnement. On entend par nuitées, l'offre potentielle résultant de la somme du nombre de résidences secondaires et du nombre de lits hôteliers selon un taux d’occupation défini. L’offre en nuitées d’une commune est calculée comme suit:
+  -  en multipliant le nombre de résidences secondaires par 2 personnes et une occupation moyenne de 30 jours, soit 60 nuitées par résidence secondaire,
+  -  en multipliant par 150 nuitées d’utilisation chaque lit hôtelier.
 
 <sup>3</sup> La part communale des subventions d'exploitation et d'investissement est facturée annuellement par le canton aux communes sur la base du budget arrêté par le département.
 
@@ -311,11 +313,17 @@ RCV BO/Abl. 53/2016, 5/2017
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 21.12.2016 | 01.01.2017 | Acte législatif | première version | BO/Abl. 53/2016, 5/2017 |
+| 20.11.2024 | 01.01.2025 | Art. 18 al. 2, b) | modifié | RO/AGS 2024-129 |
+| 20.11.2024 | 01.01.2025 | Art. 18 al. 2, b), 1. | introduit | RO/AGS 2024-129 |
+| 20.11.2024 | 01.01.2025 | Art. 18 al. 2, b), 2. | introduit | RO/AGS 2024-129 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 21.12.2016 | 01.01.2017 | première version | BO/Abl. 53/2016, 5/2017 |
+| Art. 18 al. 2, b) | 20.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-129 |
+| Art. 18 al. 2, b), 1. | 20.11.2024 | 01.01.2025 | introduit | RO/AGS 2024-129 |
+| Art. 18 al. 2, b), 2. | 20.11.2024 | 01.01.2025 | introduit | RO/AGS 2024-129 |
 
 [^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
