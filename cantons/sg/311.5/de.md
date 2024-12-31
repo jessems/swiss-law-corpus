@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "311.5"
 title: "Verordnung über die Entschädigung der Ärzte für amtliche Verrichtungen"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.5/versions/2956/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.5/versions/3702/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13955"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Entschädigung der Ärzte für amtliche Verrichtungen
 
 (VEnAe)
 
-vom 10.01.1989 (Stand 01.06.2020)
+vom 10.01.1989 (Stand 01.01.2025)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -31,7 +31,7 @@ als Verordnung:[^5]
 
 - a) Amtsärzte;[^6]
 - b) Ärzte mit einer Bewilligung zur selbständigen Berufsausübung;[^7]
-- c) Spitalverbunde und psychiatrische Kliniken.
+- c)\* Spitalverbund und psychiatrische Kliniken.
 
 <sup>2</sup> Die Entschädigung der Schulärzte und des Instituts für Rechtsmedizin am Kantonsspital St.Gallen richtet sich nach besonderen Vorschriften.[^8]
 
@@ -109,6 +109,7 @@ nGS 24–8
 |---|---|---|---|---|
 | Erlass | Grunderlass | 24–8 | 10.01.1989 | 01.03.1989 |
 | Art. 1 | geändert | 41–6 | 06.12.2005 | *keine Angabe* |
+| Art. 1, Abs. 1, c) | geändert | 2024-044 | 19.11.2024 | 01.01.2025 |
 | Art. 2 | geändert | 43–97 | 29.04.2008 | *keine Angabe* |
 | Art. 2 | geändert | 48–47 | 11.12.2012 | 01.01.2013 |
 | Art. 3 | geändert | 43–97 | 29.04.2008 | *keine Angabe* |
@@ -146,6 +147,7 @@ nGS 24–8
 | 12.05.2020 | 01.06.2020 | Art. 8, Abs. 2, c) | geändert | 2020-032 |
 | 12.05.2020 | 01.06.2020 | Art. 8, Abs. 2, d) | eingefügt | 2020-032 |
 | 12.05.2020 | 01.06.2020 | Art. 8, Abs. 3 | geändert | 2020-032 |
+| 19.11.2024 | 01.01.2025 | Art. 1, Abs. 1, c) | geändert | 2024-044 |
 
 [^1]: sGS 311.1.
 [^2]: sGS 951.1.
