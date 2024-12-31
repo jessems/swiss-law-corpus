@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.112"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/247296/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250013/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1811"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Schuldienste (V Schuldienste)
-Vom 3. Mai 2017 (Stand 1. Juli 2024)
+Vom 3. Mai 2017 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 60 Abs. 3, 60a Abs. 4, 5 und 8, 61 Abs. 5 und 6, 61a Abs. 2, 62
@@ -213,9 +213,6 @@ Das BKS unterstützt die Schulsozialarbeiterinnen und -arbeiter sowie die Schult
 -arbeiter, welche die Zusammenarbeit der Schulsozialarbeit mit der öffentlichen
 Schule betreffen, können vom Kanton mit Beiträgen unterstützt werden.
 
-5
-
-405.112
 6. Schulärztlicher Dienst und Vorsorgeuntersuchungen
 6.1 Schulärztlicher Dienst
 § 19
@@ -227,13 +224,20 @@ schulrelevanten Gesundheitsthemen,
 b)
 steht den Schülerinnen und Schülern in besonderen Situationen als Anlaufstelle
 zur Verfügung,
+
+5
+
+405.112
 c)
+
+d)
+
 nimmt auf Anfrage von Schulleitungen und Anstellungsbehörden Stellung zu
 ärztlichen Zeugnissen von Schülerinnen und Schülern beziehungsweise von an
 der Schule beschäftigten Personen,
-d)
 arbeitet mit anderen Ärztinnen und Ärzten, den zuständigen Beratungs- und
 Fachstellen sowie den übrigen Schuldiensten zusammen.
+
 § 20
 Prävention
 1 Die Schulärztin oder der Schularzt
@@ -259,10 +263,6 @@ Verantwortung und Aufsicht.
 Pflichtenheft
 1 Das Departement Gesundheit und Soziales (DGS) legt in Absprache mit dem BKS
 das Pflichtenheft für die Schulärztinnen und -ärzte fest.
-
-6
-
-405.112
 § 24
 Einsetzung
 1 Als Schulärztin oder Schularzt können fachlich selbständig tätige Ärztinnen und
@@ -278,6 +278,9 @@ das BKS bei den kantonalen Schulen.
 § 25
 Entschädigung
 1 Die Schulärztin oder der Schularzt wird mit pauschal Fr. 250.– pro Stunde entschädigt.
+6
+
+405.112
 § 26
 Berichterstattung
 1 Jede Schulärztin und jeder Schularzt erstattet der Behörde beziehungsweise der Trägerschaft gemäss § 24 Abs. 2 zuhanden des DGS Bericht über die Tätigkeit im vergangenen Schuljahr.
@@ -301,11 +304,7 @@ Gesundheitsfachpersonen delegiert werden.
 § 29
 Einschulungsuntersuchung
 1 Die Einschulungsuntersuchung findet bis Ende des ersten Semesters des zweiten Kindergartenjahres statt.
-7
-
-405.112
 2 Sie umfasst insbesondere
-
 a)
 kurze Anamnese,
 b)
@@ -322,6 +321,10 @@ g)
 Überprüfung des Impfstatus und Abgabe von Empfehlungen.
 3 Ist bis Ende des ersten Semesters des zweiten Kindergartenjahres keine Einschulungsuntersuchung bei einer zugelassenen Ärztin oder einem zugelassenen Arzt erfolgt oder nachweislich vereinbart, führt die Schulärztin oder der Schularzt diese im
 zweiten Semester durch.
+
+7
+
+405.112
 § 30
 Austrittsuntersuchung
 1 Die Austrittsuntersuchung findet in der zweiten Klasse oder im ersten Semester der
@@ -341,7 +344,8 @@ f)
 Besprechung von Fragen zu Gesundheit und Prävention,
 g)
 Überprüfung des Impfstatus und Abgabe von Empfehlungen.
-3 Ist bis Ende des ersten Semesters der dritten Klasse keine Austrittsuntersuchung bei
+3
+Ist bis Ende des ersten Semesters der dritten Klasse keine Austrittsuntersuchung bei
 einer zugelassenen Ärztin oder einem zugelassenen Arzt erfolgt, führt die Schulärztin
 oder der Schularzt diese im zweiten Semester durch.
 § 31
@@ -362,12 +366,7 @@ tragen den Selbstbehalt der kassenpflichtigen Einschulungsuntersuchung.
 3 Die Ärztinnen und Ärzte stellen die kassenpflichtigen Einschulungsuntersuchungen
 den Krankenkassen beziehungsweise den Eltern und die Austrittsuntersuchungen den
 Gemeinden in Rechnung.
-
-8
-
-405.112
 4 Die Schulärztin oder der Schularzt legt in Absprache mit der Schule die Termine für
-
 die subsidiären Untersuchungen gemäss den §§ 29 Abs. 3 und 30 Abs. 3 fest.
 
 7. Schulzahnpflege
@@ -376,9 +375,12 @@ Zweck
 1 Die Schulzahnpflege bezweckt die Bekämpfung der Zahnkrankheiten durch vorbeugende Massnahmen und jährliche zahnärztliche Kontrolluntersuchungen.
 § 33
 Kontrolluntersuchungen
-1
-Die Kontrolluntersuchungen dürfen nur von in der Schweiz zur Berufsausübung zugelassenen Zahnärztinnen und -ärzten durchgeführt werden.
+1 Die Kontrolluntersuchungen dürfen nur von in der Schweiz zur Berufsausübung zugelassenen Zahnärztinnen und -ärzten durchgeführt werden.
+8
+
+405.112
 2 Die Eltern erhalten beim Eintritt ihres Kindes in die Volksschule von der Schule
+
 ein Gutscheinheft für die Kontrolluntersuchungen. Für jedes Schuljahr gibt es einen
 Gutschein.
 3 Die Kontrolluntersuchungen werden von der Zahnärztin oder dem Zahnarzt im Gutscheinheft eingetragen.
@@ -386,8 +388,7 @@ Gutschein.
 ein.
 § 34
 Schulzahnprophylaxe
-1
-Die Schulzahnprophylaxe umfasst insbesondere die Instruktion der Zahnpflege und
+1 Die Schulzahnprophylaxe umfasst insbesondere die Instruktion der Zahnpflege und
 Informationen über gesunde Ernährung.
 2 Im Kindergarten sowie in der ersten und zweiten Klasse der Primarschule stehen
 Instruktion und vorbeugende Massnahmen im Vordergrund. Ab der dritten Klasse
@@ -399,11 +400,8 @@ Fachkräfte für Schulzahnprophylaxe
 1 Die Fachkräfte für Schulzahnprophylaxe führen die Schulzahnprophylaxe gemäss
 Pflichtenheft durch, sprechen ihre Einsätze rechtzeitig mit der Schulleitung ab und
 bilden sich regelmässig weiter.
-2 Anstellbar ist, wer die von der Sektion Aargau der Schweizerischen Zahnärzte-Gesellschaft SSO empfohlenen Ausbildungskurse erfolgreich abgeschlossen hat.
-
-9
-
-405.112
+2
+Anstellbar ist, wer die von der Sektion Aargau der Schweizerischen Zahnärzte-Gesellschaft SSO empfohlenen Ausbildungskurse erfolgreich abgeschlossen hat.
 § 36
 Kantonszahnärztin oder Kantonszahnarzt
 1 Die Kantonszahnärztin oder der Kantonszahnarzt
@@ -412,12 +410,15 @@ steht den in der Schulzahnpflege tätigen Personen beratend zur Verfügung,
 b)
 ist verantwortlich für die Erstellung des Pflichtenhefts der Fachkräfte für Schulzahnprophylaxe.
 
+9
+
+405.112
 8. Schlussbestimmung
 § 37
 Inkrafttreten
 1 Die §§ 1–18 und 37 dieser Verordnung treten am 1. Januar 2018 in Kraft, die
 §§ 19–36 am 1. August 2018.
-2 Die Geltungsdauer von § 10 Abs. 1 lit. b bis wird bis 31. Dezember 2024 verlängert. *
+2 Die Geltungsdauer von § 10 Abs. 1 lit. b bis wird bis 31. Dezember 2025 verlängert. *
 
 Aarau, 3. Mai 2017
 
@@ -446,6 +447,7 @@ Beschluss
 13.03.2024
 13.03.2024
 13.03.2024
+11.12.2024
 
 Inkrafttreten
 01.01.2018
@@ -463,6 +465,7 @@ Inkrafttreten
 01.07.2024
 01.07.2024
 01.07.2024
+01.01.2025
 
 Element
 Erlass
@@ -480,6 +483,7 @@ Erlass
 § 11
 § 17 Abs. 1
 § 17 Abs. 2
+§ 37 Abs. 2
 
 Änderung
 Erstfassung
@@ -496,6 +500,7 @@ eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 
 AGS Fundstelle
@@ -514,6 +519,7 @@ AGS Fundstelle
 2024/04-03
 2024/04-03
 2024/04-03
+2024/10-28
 
 11
 
@@ -535,6 +541,7 @@ Erlass
 § 17 Abs. 2
 § 24 Abs. 2, lit. a)
 § 37 Abs. 2
+§ 37 Abs. 2
 
 12
 
@@ -554,6 +561,7 @@ Beschluss
 13.03.2024
 07.04.2021
 07.09.2022
+11.12.2024
 
 Inkrafttreten
 01.01.2018
@@ -571,6 +579,7 @@ Inkrafttreten
 01.07.2024
 01.01.2022
 01.01.2023
+01.01.2025
 
 Änderung
 Erstfassung
@@ -588,6 +597,7 @@ aufgehoben
 geändert
 geändert
 eingefügt
+geändert
 
 AGS Fundstelle
 2017/8-03
@@ -605,3 +615,4 @@ AGS Fundstelle
 2024/04-03
 2021/12-18
 2022/15-07
+2024/10-28
