@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Accord du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route (ADR)"
 short: "ADR"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20230101-fr-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20250101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -22,7 +22,7 @@ Accord <br>relatif au transport international<br>des marchandises dangereuses pa
 
 Conclu à Genève le 30 septembre 1957<br>Approuvé par l’Assemblée fédérale le 4 décembre 1969[^2]<br>Instrument de ratification déposé le 20 juin 1972<br>Entré en vigueur pour la Suisse le 20 juillet 1972<br>Annexes A et B amendées les 29 janvier 1968, 26 octobre 1970 et le 30 décembre 1971
 
-(État le 1<sup>er</sup> janvier 2023)
+(État le 1<sup>er</sup> janvier 2025)
 
 Les Parties contractantes,
 
@@ -248,7 +248,7 @@ Champ d’application le 22 juillet 2022
 | Tunisie | 3 septembre | 2008 A | 3 octobre | 2008 |
 | Turquie | 22 février | 2010 A | 22 mars | 2010 |
 | Ukraine | 1<sup>er</sup> mai | 2000 A | 1<sup>er</sup> juin | 2000 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe |  |  |  |  |
 
 [^1]: Erratum du 23 fév. 2022 (RO 2022 127).
 [^2]: RO 1972 1081
