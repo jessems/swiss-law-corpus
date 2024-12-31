@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/239395/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249890/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi g�
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 1er janvier 2025
 
 Règlement d’application de
 diverses dispositions de la loi
@@ -220,9 +220,9 @@ d’un montant supérieur à 10% du total des impôts personnes physiques qu’e
 exercice connu, et pour autant que le taux de ses centimes additionnels ait été supérieur au taux moyen pondéré
 des centimes de toutes les communes.
 2 Le taux de la part privilégiée est augmenté de 10% si cet excédent a été supérieur à 25% dudit total.
-Art. 11C(260) Taux de la part privilégiée
+Art. 11C(262) Taux de la part privilégiée
 La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre,
-est la suivante pour l'année 2024 :
+est la suivante pour l'année 2025 :
 1.
 2.
 3.
@@ -259,16 +259,16 @@ Collex-Bossy
 20%
 80%
 80%
-76%
-46%
+77%
+55%
 80%
 27%
-71%
-20%
+69%
+38%
 80%
 20%
-76%
-44%
+77%
+39%
 80%
 
 24.
@@ -303,21 +303,21 @@ Puplinge
 Russin
 Satigny
 
-59%
-49%
-38%
-75%
-45%
-75%
-35%
+67%
+53%
+40%
 80%
-74%
-20%
-26%
+49%
+70%
 30%
 80%
-37%
-28%
+80%
+20%
+26%
+33%
+80%
+32%
+29%
 
 Source SILGENEVE PUBLIC, 2
 
@@ -342,12 +342,12 @@ Grand-Saconnex
 
 20%
 20%
-77%
-21%
+75%
+20%
 80%
 28%
 20%
-52%
+59%
 
 39.
 40.
@@ -365,18 +365,18 @@ Vernier
 Versoix
 Veyrier
 
-79%
-75%
-49%
+80%
+77%
+53%
 20%
 80%
 76%
-47%
+52%
 
-Art. 12(260) Péréquation centimes additionnels 2024
-Le nombre de centimes additionnels à percevoir en 2024 au profit du fonds de péréquation financière
-intercommunale est de 43,50. Une part, égale à 20% de l'impôt cantonal sur le bénéfice et le capital des
-personnes morales, leur sert de base d'application.
+Art. 12(262) Péréquation centimes additionnels 2025
+Le nombre de centimes additionnels à percevoir en 2025 au profit du fonds de péréquation financière
+intercommunale est de 44. Une part, égale à 20% de l'impôt cantonal sur le bénéfice et le capital des personnes
+morales, leur sert de base d'application.
 
 Chapitre II
 
@@ -472,7 +472,7 @@ Chapitre III
 Impôt sur les véhicules à moteur et sur leurs remorques
 
 Art. 30(193) Délégation de compétence
-Le département de la santé et des mobilités (259), soit pour lui l’office cantonal des véhicules (247), est compétent
+Le département de la santé et des mobilités (259), soit pour lui l’office cantonal des véhicules(247), est compétent
 pour calculer, notifier et percevoir l’impôt sur les véhicules à moteur et sur leurs remorques.
 Art. 31(193) Coefficient de conversion
 1 Lorsque la puissance effective du véhicule n’est pas connue, le coefficient de conversion suivant est
@@ -489,7 +489,7 @@ de la santé et des mobilités(259).
 2 Les véhicules spécialement aménagés pour le transport professionnel de personnes en situation de handicap
 utilisés pour exercer les activités régies par la loi sur les taxis et les voitures de transport avec chauffeur, du
 28 janvier 2022, sont exonérés de l’impôt sur les véhicules à moteur pour une durée limitée. La durée
-d'exonération doit permettre de compenser le montant afférent à l'adaptation du véhicule. (255)
+d'exonération doit permettre de compenser le montant afférent à l'adaptation du véhicule.(255)
 3 Le détenteur, titulaire d’une carte de forain délivrée dans le canton, bénéficie de 50% d’exonération sur les
 véhicules destinés au transport de choses (au sens des art. 416 et 422, al. 1, de la loi), s’ils sont utilisés
 exclusivement pour l’activité foraine.(255)
@@ -497,16 +497,16 @@ exclusivement pour l’activité foraine.(255)
 détermine chaque année, par voie d’arrêté, les modèles mis au bénéfice d’une exonération s’appliquant depuis
 la date de première mise en circulation du véhicule jusqu’à la fin de l’année en cours ainsi que les 2 années
 suivantes. Le département de la santé et des mobilités(259) est chargé d’établir un récapitulatif annuel des actions
-engagées et de l’intégrer au rapport annuel de gestion de l’Etat de Genève.(255)
+engagées et de l’intégrer au rapport annuel de gestion de l’Etat de Genève. (255)
 5 Sont réputés de faible consommation les véhicules dont le quotient consommation/poids est inférieur à la
 valeur fixée par arrêté du Conseil d’Etat.(255)
-6 Sont réputés peu polluants les véhicules qui respectent la norme ou le label fixé par arrêté du Conseil d’Etat. (255)
+6 Sont réputés peu polluants les véhicules qui respectent la norme ou le label fixé par arrêté du Conseil d’Etat.(255)
 Source SILGENEVE PUBLIC, 4
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
 7 Pour les modèles qui devraient être ajoutés à la liste du Conseil d’Etat, la demande d’exonération doit être
 
-formulée par l’importateur, en fournissant les données nécessaires. (255)
+formulée par l’importateur, en fournissant les données nécessaires.(255)
 8 Sous l’égide du département de la santé et des mobilités (259), il est institué un groupe de travail chargé d’étudier
 la préparation de l’arrêté annuel du Conseil d’Etat. Il est composé comme suit :
 a) 1 représentant de l’office cantonal des véhicules(247);
@@ -1802,6 +1802,7 @@ phr. 1, 40)
 n.t. : chap. I de la 2e partie, 29;
 a. : chap. II de la 2e partie, 12A, 12B,
 12C, 12D, 13, 13A
+262. n.t. : 11C, 12
 
 21.08.2019
 27.11.2019
@@ -1840,5 +1841,9 @@ a. : chap. II de la 2e partie, 12A, 12B,
 
 01.01.2024
 01.01.2024
+
+16.10.2024
+
+01.01.2025
 
 Source SILGENEVE PUBLIC, 15
