@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "762.1"
 title: "Einführungsgesetz zum Gesetz über die Familienzulagen"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/762.1/versions/711/show_as_json"
+version: "2025-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/762.1/versions/1312/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12227"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Gesetz über die Familienzulagen
 
 (Kantonales Familienzulagengesetz, kFamZG)
 
-vom 25.06.2008 (Stand 01.01.2021)
+vom 25.06.2008 (Stand 01.01.2025)
 
 Der Landrat von Nidwalden,
 
@@ -83,9 +83,9 @@ beschliesst:
 
 ###### Art. 8 Höhe der Familienzulagen
 
-<sup>1</sup> Die Kinderzulage beträgt monatlich Fr. 240.–.
+<sup>1</sup> Die Kinderzulage beträgt monatlich Fr. 258.–. \*
 
-<sup>2</sup> Die Ausbildungszulage beträgt monatlich Fr. 290.–. \*
+<sup>2</sup> Die Ausbildungszulage beträgt monatlich Fr. 311.–. \*
 
 <sup>3</sup> Bei einer Anpassung der Mindestansätze gemäss Art. 5 Abs. 3 FamZG[^3] erhöht der Regierungsrat die kantonalen Ansätze im gleichen Verhältnis auf denselben Zeitpunkt.
 
@@ -284,6 +284,8 @@ A 2008, 1411, 1845
 | 26.09.2012 | 01.01.2013 | Art. 25 Abs. 1 | geändert | A 2012, 1472, 1915 |
 | 26.09.2012 | 01.01.2013 | Art. 25 Abs. 2 | geändert | A 2012, 1472, 1915 |
 | 26.06.2019 | 01.01.2021 | Art. 8 Abs. 2 | geändert | A 2019, 1091, A 2020, 2029 |
+| 29.10.2024 | 01.01.2025 | Art. 8 Abs. 1 | geändert | 2024-033 |
+| 29.10.2024 | 01.01.2025 | Art. 8 Abs. 2 | geändert | 2024-033 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -294,7 +296,9 @@ A 2008, 1411, 1845
 | Art. 5 | 26.09.2012 | 01.01.2013 | aufgehoben | A 2012, 1472, 1915 |
 | Art. 6 Abs. 2 | 26.09.2012 | 01.01.2013 | geändert | A 2012, 1472, 1915 |
 | Art. 6 Abs. 3 | 26.09.2012 | 01.01.2013 | geändert | A 2012, 1472, 1915 |
+| Art. 8 Abs. 1 | 29.10.2024 | 01.01.2025 | geändert | 2024-033 |
 | Art. 8 Abs. 2 | 26.06.2019 | 01.01.2021 | geändert | A 2019, 1091, A 2020, 2029 |
+| Art. 8 Abs. 2 | 29.10.2024 | 01.01.2025 | geändert | 2024-033 |
 | Art. 9 Abs. 2 | 26.09.2012 | 01.01.2013 | aufgehoben | A 2012, 1472, 1915 |
 | Art. 10 Abs. 2 | 26.09.2012 | 01.01.2013 | geändert | A 2012, 1472, 1915 |
 | Art. 12 Abs. 1 | 26.09.2012 | 01.01.2013 | geändert | A 2012, 1472, 1915 |
