@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.71"
 title: "Verordnung über die Spezielle Förderung, die Sonderschulung und die heilpädagogische Früherziehung"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/248310/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/252264/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2061"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Spezielle Förderung, die Sonderschulung und die
 heilpädagogische Früherziehung (Verordnung
 Sonderpädagogik, Vo SoPä)
-Vom 22. Juni 2021 (Stand 1. August 2024)
+Vom 22. Juni 2021 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und § 44 Abs. 3 des Bildungsgesetzes vom 6. Juni 20022),
@@ -211,9 +211,6 @@ Schüler, ist eine Pensenreduktion vorzunehmen.
 Die Abteilungsgrösse im Textilen Gestalten, im Nichttextilen Gestalten und im
 Musikalischen Grundkurs in der Primarschule bzw. im Textilen Gestalten, im
 Werken und in Hauswirtschaft in der Sekundarschule beträgt maximal 9 Schülerinnen und Schüler.
-7
-Den Kleinklassen der Sekundarschule stehen für individuelle Betreuungsaufgaben wie Hausaufgabenhilfe und Berufswahlvorbereitung 5 Lektionen pro
-Kleinklasse zur Verfügung.
 
 5) SGS 640.51
 
@@ -224,6 +221,13 @@ GS 2021.058
 5
 
 640.71
+
+Den Kleinklassen der Sekundarschule stehen für individuelle Betreuungsaufgaben wie beispielsweise Hausaufgabenhilfe und Berufswahlvorbereitung bis
+zu 5 Lektionen pro Kleinklasse zur Verfügung. Voraussetzungen für die Inanspruchnahme sind: *
+a. * Es handelt sich um eine Mehrjahrgangsklasse oder eine Kleinklasse der
+3. Sekundarklasse.
+b. * In der Kleinklasse werden mindestens 8 Schülerinnen und Schüler unterrichtet.
+7
 
 § 9
 Logopädie
@@ -262,15 +266,6 @@ Im Übrigen gelten die Bestimmungen für die Kleinklassen gemäss § 8.
 3
 Der Besuch einer Fremdsprachenintegrationsklasse dauert in der Regel
 1 Jahr. Ein Eintritt ist jederzeit möglich.
-§ 12
-Förderangebot Französisch (FaZ)
-1
-Schülerinnen und Schüler, die bei Wohnsitznahme im Kanton aufgrund der
-Vorbildung über ungenügende Französischkenntnisse verfügen, werden im
-Förderangebot Französisch gefördert.
-2
-Die Lektionendotation orientiert sich an den sprachlichen Vorkenntnissen und
-dauert maximal 1 Jahr.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -280,6 +275,15 @@ GS 2021.058
 
 640.71
 
+§ 12
+Förderangebot Französisch (FaZ)
+1
+Schülerinnen und Schüler, die bei Wohnsitznahme im Kanton aufgrund der
+Vorbildung über ungenügende Französischkenntnisse verfügen, werden im
+Förderangebot Französisch gefördert.
+2
+Die Lektionendotation orientiert sich an den sprachlichen Vorkenntnissen und
+dauert maximal 1 Jahr.
 § 13
 Spezielle Förderung an Privatschulen und in Spezialangeboten
 1
@@ -318,7 +322,6 @@ Beschulung an einer dem besonderen Bildungsbedarf entsprechend qualifizierten Pr
 Individuelle Unterstützungsangebote vermitteln keinen Anspruch auf einen
 bestimmten Bildungsabschluss auf der Sekundarstufe II oder die Erhöhung der
 Qualifikationsstufe.
-
 6) SGS 640.51
 
 * Änderungstabellen am Schluss des Erlasses
@@ -1579,8 +1582,8 @@ GS 2021.058
 
 33
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1750,6 +1753,36 @@ geändert
 
 GS 2024.003
 
+19.11.2024
+
+01.01.2025
+
+§ 8 Abs. 7
+
+geändert
+
+GS 2024.054
+
+19.11.2024
+
+01.01.2025
+
+§ 8 Abs. 7, Bst. a.
+
+eingefügt
+
+GS 2024.054
+
+19.11.2024
+
+01.01.2025
+
+§ 8 Abs. 7, Bst. b.
+
+eingefügt
+
+GS 2024.054
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.058
@@ -1758,10 +1791,10 @@ GS 2021.058
 
 34
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1808,6 +1841,36 @@ GS 2023.095
 eingefügt
 
 GS 2023.095
+
+§ 8 Abs. 7
+
+19.11.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.054
+
+§ 8 Abs. 7, Bst. a.
+
+19.11.2024
+
+01.01.2025
+
+eingefügt
+
+GS 2024.054
+
+§ 8 Abs. 7, Bst. b.
+
+19.11.2024
+
+01.01.2025
+
+eingefügt
+
+GS 2024.054
 
 § 13a
 
