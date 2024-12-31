@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.15"
 title: "Verordnung über die Kinder- und Jugendhilfe"
 lang: "de"
-version: "2024-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850.15/versions/3951/show_as_json"
+version: "2025-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850.15/versions/4275/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3431"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Kinder- und Jugendhilfe
 
-Vom 03.12.2013 (Stand 01.01.2024)
+Vom 03.12.2013 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Abs. 2 der Kantonsverfassung vom 17. Mai 1984[^1] sowie § 28a des Gesetzes vom 21. Juni 2001[^2] über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG),
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] sowie § 28a des Gesetzes über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG) vom 21. Juni 2001[^2],
 
 beschliesst:
 
@@ -46,7 +46,7 @@ beschliesst:
 - b. sie überwiegend Minderjährige zur Betreuung aufnehmen;
 - c. sie im Besitze einer Betriebsbewilligung sind;
 - d. sie ihre Betriebsrechungen offenlegen, eine Kostenrechnung führen und einen wirtschaftlichen Betrieb gewährleisten können;
-- e. ihr Platzangebot und ihr Konzept einem ausgewiesenem qualitativen und quantitativen Bedarf des Kantons oder einer Region entsprechen;
+- e. ihr Platzangebot und ihr Konzept einem ausgewiesenen qualitativen und quantitativen Bedarf des Kantons oder einer Region entsprechen;
 - f. sich ihr Bestand und die Qualifikation ihres Personals nach dem Betreuungsbedarf der Kinder und Jugendlichen richten.
 
 ###### § 3 Entscheid
@@ -79,10 +79,10 @@ beschliesst:
 
 ###### § 7 Weitere Anerkennung
 
-<sup>1</sup> Der Kanton kann ausserkantonale Wohnheime für Kinder und Jugendliche, die nicht der Vereinbarung für soziale Einrichtungen unterstellt sind, anerkennen, wenn:
+<sup>1</sup> Der Kanton kann ausserkantonale Wohnheime für Kinder und Jugendliche, die nicht der Vereinbarung für soziale Einrichtungen unterstellt sind, anerkennen, wenn sie:
 
-- a. sie vom Bundesamt für Justiz Betriebsbeiträge erhalten oder wenn
-- b. sie den Nachweis spezifischer-sozialpädagogischer Betreuungsarbeit erbringen.
+- a. vom Bundesamt für Justiz Betriebsbeiträge erhalten oder
+- b. den Nachweis spezifischer sozialpädagogischer Betreuungsarbeit erbringen.
 
 <sup>2</sup> Im Falle von Abs. 1 Bst. b müssen sie im Besitze einer Betriebsbewilligung des Standortkantons sein, ihre Betriebsrechnung offenlegen, eine Kostenrechnung führen, einen Bestand und eine Qualifikation ihres Personals entsprechend dem Betreuungsbedarf der Kinder und Jugendlichen aufweisen sowie einen wirtschaftlichen Betrieb gewährleisten können.
 
@@ -215,7 +215,7 @@ beschliesst:
 
 # 3.1 An Unterbringungen in Wohnheimen \*
 
-###### § 14 Beiträge (§ 28 Abs. 1 Bst. a, § 28 Abs. 2 SHG)
+###### § 14 Beiträge (§ 28 Abs. 1 Bst. a und Abs. 2 SHG)
 
 <sup>1</sup> Der Kanton gewährt Beiträge an die Aufenthalts- und Betreuungskosten sowie an die Nachbetreuungskosten von Kindern und Jugendlichen mit zivilrechtlichem Wohnsitz im Kanton in anerkannten, inländischen oder benachbarten ausländischen Wohnheimen und dezentralen sozialpädagogischen Angeboten anerkannter Heime, sofern die Unterbringung fachlich indiziert oder kindesschutzrechtlich angeordnet ist. \*
 
@@ -241,7 +241,7 @@ beschliesst:
 
 # 3.2 An Unterbringungen in anerkannten Pflegefamilien \*
 
-###### § 17 Beiträge (§ 28 Abs. 1 Bst. b, § 28 Abs. 2 SHG)
+###### § 17 Beiträge (§ 28 Abs. 1 Bst. b und Abs. 2 SHG)
 
 <sup>1</sup> Der Kanton gewährt Beiträge an die Aufenthalts- und Betreuungskosten von Kindern und Jugendlichen mit zivilrechtlichem Wohnsitz im Kanton in anerkannten, inländischen Pflegefamilien, Fachpflegefamilien und Pflegefamilien für Kriseninterventionen, sofern die Unterbringung fachlich indiziert oder kindesschutzrechtlich angeordnet ist.
 
@@ -302,7 +302,7 @@ beschliesst:
 
 ## 3.2a An ambulante erzieherische Hilfen \*
 
-###### § 22a \* Beiträge (§ 28 Abs. 1 Bst. c, § 28 Abs. 2 SHG)
+###### § 22a \* Beiträge (§ 28 Abs. 1 Bst. c und Abs. 2 SHG)
 
 <sup>1</sup> Der Kanton gewährt Beiträge an die Kosten für die ambulanten erzieherischen Hilfen für Kinder und Jugendliche mit zivilrechtlichem Wohnsitz im Kanton, sofern die ambulanten erzieherischen Hilfen fachlich indiziert oder kindesschutzrechtlich angeordnet sind und sie von anerkannten Anbietenden ambulanter erzieherischer Hilfen erbracht werden.
 
@@ -401,7 +401,7 @@ beschliesst:
 
 <sup>3</sup> Die gesamte Kostenbeteiligung darf den Kantonsbeitrag nicht übersteigen.
 
-<sup>4</sup> Bei Unterbringungen von Personen, die der kantonalen Asylverordnung unterstehen, beteiligt sich die Gemeinde mit 2/3 der Pauschale gemäss § 18 Abs. 1 Bst. a oder b der kantonalen Asylverordnung vom 16. Oktober 2007[^10] an der Deckung der Kosten der stationären Unterbringung.
+<sup>4</sup> Bei Unterbringungen von Personen, die der kantonalen Asylverordnung unterstehen, beteiligt sich die Gemeinde mit CHF 750.– an der Deckung der Kosten der stationären Unterbringung. \*
 
 <sup>5</sup> Bei Härtefällen kann das Amt auf Gesuch der Unterhaltspflichtigen, der Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung sowie der jungen Erwachsenen, die gemäss § 28 Abs. 3 des Sozialhilfegesetzes weiterhin Ansprüche auf Beiträge haben, die Kostenbeteiligung angemessen reduzieren. \*
 
@@ -558,7 +558,7 @@ beschliesst:
 
 <sup>2</sup> Bestehende Verfügungen behalten bis zum Ablauf ihrer Befristung grundsätzlich ihre Gültigkeit.
 
-<sup>3</sup> Führen die Bestimmungen der §§ 28–37 zu einer geringeren Kostenbeteiligung der betroffenen Person als gemäss den §§ 28 und 29 der Verordnung vom 5. September 2006[^11] über die Kinder- und Jugendhilfe, kann diese innert 3 Monaten seit Inkrafttreten dieser Verordnung eine Anpassung der Verfügung für den Rest ihrer Dauer beantragen.
+<sup>3</sup> Führen die Bestimmungen der §§ 28–37 zu einer geringeren Kostenbeteiligung der betroffenen Person als gemäss den §§ 28 und 29 der Verordnung vom 5. September 2006[^10] über die Kinder- und Jugendhilfe, kann diese innert 3 Monaten seit Inkrafttreten dieser Verordnung eine Anpassung der Verfügung für den Rest ihrer Dauer beantragen.
 
 ###### § 38a \* Übergangsbestimmung zur Änderung vom 14. September 2021
 
@@ -566,13 +566,13 @@ beschliesst:
 
 ###### § 39 Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 15. Januar 2002[^12] über die Kosten des Straf- und Massnahmenvollzugs sowie von Untersuchungsgefangenen wird wie folgt geändert: ...[^13]
+<sup>1</sup> Die Verordnung vom 15. Januar 2002[^11] über die Kosten des Straf- und Massnahmenvollzugs sowie von Untersuchungsgefangenen wird wie folgt geändert: ...[^12]
 
-<sup>2</sup> Die Verordnung vom 12. März 2013[^14] über die Vergütung von Mandaten an unselbständig Erwerbende wird wie folgt geändert: ...[^15]
+<sup>2</sup> Die Verordnung vom 12. März 2013[^13] über die Vergütung von Mandaten an unselbständig Erwerbende wird wie folgt geändert: ...[^14]
 
 ###### § 40 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 5. September 2006[^16] über die Kinder- und Jugendhilfe wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 5. September 2006[^15] über die Kinder- und Jugendhilfe wird aufgehoben.
 
 ###### § 41 Inkrafttreten
 
@@ -688,6 +688,7 @@ GS 38.0318
 | 19.12.2023 | 01.01.2024 | § 17 Abs. 3, Bst. c. | geändert | GS 2023.108 |
 | 19.12.2023 | 01.01.2024 | § 17 Abs. 6 | geändert | GS 2023.108 |
 | 19.12.2023 | 01.01.2024 | § 31 Abs. 3 | geändert | GS 2023.108 |
+| 17.12.2024 | 01.01.2025 | § 28 Abs. 4 | geändert | GS 2024.072 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -768,6 +769,7 @@ GS 38.0318
 | Titel 4.1 | 14.09.2021 | 01.01.2022 | geändert | GS 2021.078 |
 | § 28 | 30.06.2015 | 01.08.2015 | Titel geändert | GS 2015.043 |
 | § 28 Abs. 1<sup>bis</sup> | 30.06.2015 | 01.08.2015 | eingefügt | GS 2015.043 |
+| § 28 Abs. 4 | 17.12.2024 | 01.01.2025 | geändert | GS 2024.072 |
 | § 28 Abs. 5 | 30.06.2015 | 01.08.2015 | eingefügt | GS 2015.043 |
 | § 29 Abs. 2 | 14.09.2021 | 01.01.2022 | geändert | GS 2021.078 |
 | § 29 Abs. 3 | 14.09.2021 | 01.01.2022 | geändert | GS 2021.078 |
@@ -807,10 +809,9 @@ GS 38.0318
 [^7]: SGS 855.2
 [^8]: SGS 153.18
 [^9]: SR 210
-[^10]: SGS 850.19
-[^11]: SGS 850.15
-[^12]: SGS 261.31
-[^13]: GS 38.330
-[^14]: SGS 153.18
-[^15]: GS 38.331
-[^16]: GS 35.971
+[^10]: SGS 850.15
+[^11]: SGS 261.31
+[^12]: GS 38.330
+[^13]: SGS 153.18
+[^14]: GS 38.331
+[^15]: GS 35.971
