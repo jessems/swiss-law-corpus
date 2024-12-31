@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "724.21"
 title: "Gebührenverordnung zum Wasserwirtschaftsgesetz"
 lang: "de"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/191335/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249576/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21879"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ fügt, hat die für die Festsetzung der Gebühren erforderlichen Unterlagen
 zur Verfügung zu stellen und die notwendigen Messeinrichtungen auf
 seine Kosten zu installieren.
 
-1. 10. 20 - 110
+1. 1. 25 - 127
 
 1
 
@@ -99,7 +99,7 @@ Gebührenverordnung zum Wasserwirtschaftsgesetz (GebV WWG)
 II. Gebühren für die Nutzung von Grund- und Oberflächenwasser
 zu Trink-, Brauch- und Bewässerungszwecken und für Wärme- und
 Kälteanlagen sowie für Grundwasserabsenkungen8
-§ 12.11 Für die Nutzung des Grund- und Oberflächenwassers sind Nutzung zu
+§ 12.15 Für die Nutzung des Grund- und Oberflächenwassers sind Nutzung zu
 Trink- und
 folgende Verleihungs- und Nutzungsgebühren zu entrichten:
 Brauchzwecken
@@ -110,54 +110,54 @@ Nutzung des Grundwassers
 der Entnahmevorrichtung)
 Nutzung des Oberflächenwassers
 
-Einmalige
+einmalige
 Verleihungsgebühr:
 
-Jährliche
+jährliche
 Nutzungsgebühr:
 
-Fr. 4.20
+Fr. 4.45
 pro l/min
 
-Fr. 4.20
+Fr. 4.45
 pro l/min
 
-Fr. 2.30
-Fr. 2.30
+Fr. 2.45
+Fr. 2.45
 pro l/min pro l/min
 Die Gebühren für landwirtschaftliche Bewässerungen werden aufgrund der zugelassenen Nutzungsdauer und gesamthaft ohne Berücksichtigung allfälliger Kehrordnungen berechnet.
 b. Entnahmen von mehr als 1000 l/min:
-Einmalige
+einmalige
 Verleihungsgebühr:
 
-Jährliche
+jährliche
 Nutzungsgebühr:
 Leistungspreis:
 
 Arbeitspreis:
 
 Nutzung des Grundwassers
-– gemäss HöchstleistungsFr. 4.20
-Fr. 2.10
+– gemäss HöchstleistungsFr. 4.45
+Fr. 2.20
 fähigkeit der Entnahmepro l/min pro l/min
 vorrichtung
 – gemäss gemessenem
-Fr. 17.60
+Fr. 18.60
 Wasserbezug des Vorjahres
 pro 1000 m3
 Nutzung des Oberflächenwassers
-– gemäss HöchstleistungsFr. 2.30
-Fr. 1.15
+– gemäss HöchstleistungsFr. 2.45
+Fr. 1.20
 fähigkeit der Entnahmepro l/min pro l/min
 vorrichtung
 – gemäss gemessenem
-Fr. 9.40
+Fr. 9.90
 Wasserbezug des Vorjahres
 pro 1000 m3
 Bestehende Wiesenbewässerungsanlagen sind von der Entrichtung
 von Gebühren befreit, wenn keine Pumpen verwendet werden.
 
-1. 10. 20 - 110
+1. 1. 25 - 127
 
 3
 
@@ -169,14 +169,15 @@ Nutzung für
 Wärme- und
 Kälteanlagen
 
-§ 13. 1 Für Wärmeentnahmen aus dem Gewässer und für Kühlwassereinleitungen bis 800 kW in das Gewässer sind eine Verleihungsgebühr und eine jährliche Nutzungsgebühr von Fr. 5.80 pro kW maximal
-zulässiger Wärmeentnahme bzw. zulässigem Wärmeeintrag zu entrichten.11
-2 Für Kühlwassereinleitungen über 800 kW in das Gewässer wird eine
-Verleihungsgebühr von Fr. 5.80 pro kW maximal zulässigem Wärmeeintrag und eine jährliche Nutzungsgebühr, die sich aus einem Leistungspreis und einem Arbeitspreis zusammensetzt, erhoben. Der Leistungspreis beträgt Fr. 2.90 pro kW maximal zulässigem Wärmeeintrag. Der
-Arbeitspreis beträgt Fr. 1175 pro GWh Wärme, die in den Monaten
-Januar bis März und Oktober bis Dezember des Vorjahres eingetragen
-wurde, bzw. Fr. 290 pro GWh, die in den Monaten April bis September
-des Vorjahres eingetragen wurde.11
+§ 13.15 1 Für Wärmeentnahmen aus dem Gewässer und für Kühlwassereinleitungen bis 800 kW in das Gewässer sind eine Verleihungsgebühr und eine jährliche Nutzungsgebühr von Fr. 6.10 pro kW maximal
+zulässiger Wärmeentnahme bzw. zulässigem Wärmeeintrag zu entrichten.
+2 Für Kühlwassereinleitungen über 800 kW in das Gewässer werden eine Verleihungsgebühr von Fr. 6.10 pro kW maximal zulässigem
+Wärmeeintrag und eine jährliche Nutzungsgebühr, die sich aus einem
+Leistungspreis und einem Arbeitspreis zusammensetzt, erhoben. Der
+Leistungspreis beträgt Fr. 3.05 pro kW maximal zulässigem Wärmeeintrag. Der Arbeitspreis beträgt Fr. 1240.10 pro GWh Wärme, die in
+den Monaten Januar bis März und Oktober bis Dezember des Vorjahres
+eingetragen wurde, bzw. Fr. 306.05 pro GWh, die in den Monaten April
+bis September des Vorjahres eingetragen wurde.
 3 Das AWEL13 kann in Sonderfällen die Gebühren pauschal festsetzen, wobei die vorstehenden Bemessungsregeln Richtwerte sind.
 4 Findet mit der gleichen Anlage sowohl eine Wärmeentnahme als
 auch ein Wärmeeintrag in das Gewässer statt, so wird für die Gebührenerhebung nur der Sachverhalt berücksichtigt, der die höhere Gebühr ergibt.
@@ -184,11 +185,12 @@ auch ein Wärmeeintrag in das Gewässer statt, so wird für die Gebührenerhebun
 Grundwasserabsenkungen
 
 § 14. 1 Für Grundwasserabsenkungen zur Erstellung von Bauten
-und Anlagen sind folgende Gebühren pro Jahr zu entrichten:11
+und Anlagen sind folgende Gebühren pro Jahr zu entrichten:15
 a. Bei Pumpenleistungen bis 1000 l/min:
-Fr. 4.20 pro l/min der Höchstleistungsfähigkeit der installierten Pumpen;
+Fr. 4.45 pro l/min der Höchstleistungsfähigkeit der installierten Pumpen;
 b. Bei Pumpenleistungen von mehr als 1000 l/min:
-Fr. 2.10 pro l/min der Höchstleistungsfähigkeit der installierten Pumpen zuzüglich Fr. 17.60 pro 1000 m3 geförderten Wassers. Fehlen Messeinrichtungen, wird ein Dauerbetrieb mit der vollen Höchstleistungsfähigkeit der Pumpen verrechnet.
+Fr. 2.20 pro l/min der Höchstleistungsfähigkeit der installierten Pumpen zuzüglich Fr. 18.60 pro 1000 m3 geförderten Wassers. Fehlen
+Messeinrichtungen, wird ein Dauerbetrieb mit der vollen Höchstleistungsfähigkeit der Pumpen verrechnet.
 2 Die Gebühren werden pro rata temporis in Rechnung gestellt. Sie
 betragen in jedem einzelnen Fall jedoch mindestens Fr. 300.
 3 Bei Erteilung der Konzession bzw. der Bewilligung ist der voraussichtliche Gebührenbetrag zu entrichten. Abrechnungsdifferenzen, die
@@ -236,7 +238,7 @@ Lageklasse 1, Bauland für Geschäftshäuser sowie für industrielle und
 gewerbliche Bauten, unbebaute Grundstücke, Geschäftshäuser.
 3 Der Zinssatz bestimmt sich nach dem am 1. Januar geltenden Referenzzinssatz für Hypotheken gemäss Art. 12 a der Verordnung über die
 Miete und Pacht von Wohn- und Geschäftsräumen vom 9. Mai 19904.
-1. 10. 20 - 110
+1. 1. 25 - 127
 
 5
 
@@ -255,52 +257,53 @@ Anlagen
 zu privater
 Nutzung
 
-§ 19.11 Für Bootsunterstände, Bootssteganlagen, Pontons, Bootsliegeplätze und ähnliche Anlagen zu privater Nutzung wird eine jährliche Nutzungsgebühr von Fr. 17.60 je beanspruchten Quadratmeter
+§ 19.15 Für Bootsunterstände, Bootssteganlagen, Pontons, Bootsliegeplätze und ähnliche Anlagen zu privater Nutzung wird eine jährliche Nutzungsgebühr von Fr. 18.60 je beanspruchten Quadratmeter
 erhoben.
 
 Anlagen
 im öffentlichen
 Interesse
 
-§ 20.11 1 Für im öffentlichen Interesse liegende Bootsstationierungsanlagen wird eine jährliche Nutzungsgebühr von Fr. 7.00 je beanspruchten Quadratmeter erhoben.
+§ 20.15 1 Für im öffentlichen Interesse liegende Bootsstationierungsanlagen wird eine jährliche Nutzungsgebühr von Fr. 7.40 je beanspruchten Quadratmeter erhoben.
 2 Bei Bootsvermietungsanlagen sowie bei Stationierungsanlagen von
-Sportvereinen kann die jährliche Nutzungsgebühr bis auf Fr. 3.50 je beanspruchten Quadratmeter reduziert werden.
+Sportvereinen kann die jährliche Nutzungsgebühr bis auf Fr. 3.70 je
+beanspruchten Quadratmeter reduziert werden.
 
 Stationierungsbojen
 
-§ 21.11 Für Stationierungsbojen wird eine jährliche Nutzungsgebühr
-von Fr. 175 erhoben.
+§ 21.15 Für Stationierungsbojen wird eine jährliche Nutzungsgebühr
+von Fr. 184.70 erhoben.
 
 Leitungen
 
-§ 22. 1 Für im Gewässergebiet verlegte Leitungen sind folgende
-einmalige Nutzungsgebühren geschuldet:11
+§ 22.15 1 Für im Gewässergebiet verlegte Leitungen sind folgende
+einmalige Nutzungsgebühren geschuldet:
 a. bis zu Lichtweiten von 200 mm
-Fr. 14 je Laufmeter
+Fr. 15 je Laufmeter
 b. bei Lichtweiten von 201 bis 500 mm
-Fr. 18 je Laufmeter
+Fr. 19 je Laufmeter
 c. bei Lichtweiten von 501 bis 800 mm
-Fr. 23 je Laufmeter
+Fr. 24 je Laufmeter
 d. bei Lichtweiten von 801 bis 1200 mm
-Fr. 28 je Laufmeter
+Fr. 30 je Laufmeter
 e. bei Lichtweiten über 1200 mm
-Fr. 42 je Laufmeter
+Fr. 44 je Laufmeter
 2 Für Leitungen, die innerhalb dreier Monate wieder entfernt werden, werden keine Nutzungsgebühren erhoben.
 
 Vorübergehende
 Inanspruchnahmen
 
-§ 23.11 Bei vorübergehender Inanspruchnahme von Gewässergebiet
-zu Sonderzwecken gewerblicher Art wie Errichtung und Betrieb von Verkaufsständen, Schaustellungen, Baustelleninstallationen und dergleichen
-ist eine Benützungsgebühr von Fr. 1.75 je Quadratmeter und Monat zu
-entrichten.
+§ 23.15 Bei vorübergehender Inanspruchnahme von Gewässergebiet
+zu Sonderzwecken gewerblicher Art wie Errichtung und Betrieb von
+Verkaufsständen, Schaustellungen, Baustelleninstallationen und dergleichen ist eine Benützungsgebühr von Fr. 1.85 je Quadratmeter und
+Monat zu entrichten.
 
 V. Entnahme von Material aus öffentlichen Oberflächengewässern
 Ausbeutung
 von Kies, Sand
 und Steinen
 
-§ 24.11 Für die Ausbeutung von Kies, Sand und Steinen aus öffentlichen Gewässern wird je nach lokalen Verhältnissen eine Nutzungsgebühr von Fr. 1 bis Fr. 23 pro m3 erhoben.
+§ 24.15 Für die Ausbeutung von Kies, Sand und Steinen aus öffentlichen Gewässern wird je nach lokalen Verhältnissen eine Nutzungsgebühr von Fr. 1 bis Fr. 24 pro m3 erhoben.
 
 6
 
@@ -339,7 +342,7 @@ LS 631.32.
 6 Fassung gemäss Verfügung vom 20. April 1994 (OS 52, 654). In Kraft seit 1. Januar 1995.
 2
 
-1. 10. 20 - 110
+1. 1. 25 - 127
 
 7
 
@@ -361,6 +364,8 @@ seit 1. Juni 2010.
 Kraft seit 1. November 2011.
 14 Fassung gemäss RRB vom 3. Juni 2020 (OS 75, 451; ABl 2020-06-12). In Kraft
 seit 1. Oktober 2020.
+15 Fassung gemäss Vfg. vom 8. Mai 2024 (OS 79, 293). In Kraft seit 1. Januar
+2025.
 8
 
 8
