@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.3"
 title: "Loi sur le contrôle des finances"
 lang: "fr"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/235020/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/252055/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12006"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur le contrôle des finances (LCCFI)1)
 
 Etat au
-1er août 2023
+1er janvier 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 69 et 77 de la Constitution de la République et Canton de
@@ -71,7 +71,7 @@ au 1er août 2023
 FO 2006 No 79
 2) RSN 101
 3) Teneur selon L du 7 décembre 2021 (FO 2022 N° 37) avec effet au 1 er août 2023
-4) Teneur selon L du 7 décembre 2021 (FO 2022 N° 37) avec effet au 1 er août 2023
+4) Teneur selon L du 7 décembre 2021 (FO 2022 N° 37) avec effet au 1er août 2023
 5) Teneur selon L du 7 décembre 2021 (FO 2022 N° 37) avec effet au 1 er août 2023
 6) Teneur selon L du 7 décembre 2021 (FO 2022 N° 37) avec effet au 1 er août 2023
 
@@ -233,7 +233,7 @@ mandataires si l'exécution de ses tâches requiert des connaissances
 
 10)
 
-Introduit par L du 7 décembre 2021 (FO 2022 N° 37) avec effet au 1er août 2023
+Introduit par L du 7 décembre 2021 (FO 2022 N° 37) avec effet au 1 er août 2023
 Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013,
 L du 20 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1er janvier 2015 et L du 7 décembre
 2021 (FO 2022 N° 37) avec effet au 1er août 2023
@@ -268,8 +268,9 @@ c) les structures dépourvues de la personnalité juridique dépendant de l'Etat
 d) les établissements cantonaux de droit public dotés de la personnalité
 juridique, à l’exception de la Banque cantonale neuchâteloise (BCN), de la
 Caisse de pensions de la fonction publique du canton de Neuchâtel, de la
-Caisse cantonale d'assurance populaire (CCAP) et de l'Etablissement
-cantonal d'assurance et de prévention (ECAP);
+Caisse cantonale d’assurance populaire (CCAP), de l’Établissement cantonal
+d’assurance et de prévention (ECAP) et du Bureau de contrôle des ouvrages
+en métaux précieux (BCMP);
 e) les personnes morales et autres organismes de droit privé dans lesquels l'Etat
 détient une participation majoritaire;
 f) les structures et les personnes privées bénéficiant de subventions
@@ -300,8 +301,9 @@ g) de remplir les mandats de contrôle attribués par la Confédération.
 
 15)
 
-Teneur selon L du 7 décembre 2021 (FO 2022 N° 37) avec effet au 1 er août 2023
-Teneur selon L du 7 décembre 2021 (FO 2022 N° 37) avec effet au 1 er août 2023
+Teneur selon L du 7 décembre 2021 (FO 2022 N° 37) avec effet au 1er août 2023
+Teneur selon L du 7 décembre 2021 (FO 2022 N° 37) avec effet au 1 er août 2023 et L du 3
+septembre 2024 (RSN 941.2 ; FO 2024 N° 37) avec effet au 1er janvier 2025
 17) Teneur selon L du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1 er janvier 2015 et L
 du 7 décembre 2021 (FO 2022 N° 37) avec effet au 1 er août 2023
 16)
@@ -549,7 +551,7 @@ du 7 décembre 2021 (FO 2022 N° 37) avec effet au 1 er août 2023
 28) Introduit par L du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1 er janvier 2015 et
 modifié par L du 7 décembre 2021 (FO 2022 N° 37) avec effet au 1er août 2023
 29) Introduit par L du 7 décembre 2021 (FO 2022 N° 37) avec effet au 1 er août 2023
-30) Introduit par L du 7 décembre 2021 (FO 2022 N° 37) avec effet au 1 er août 2023
+30) Introduit par L du 7 décembre 2021 (FO 2022 N° 37) avec effet au 1er août 2023
 
 7
 
