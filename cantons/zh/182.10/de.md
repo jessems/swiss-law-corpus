@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.10"
 title: "Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2024-01-01"
-source: "https://zh.odat.ch/cc/182.10-123.html"
+version: "2025-01-01"
+source: "https://zh.odat.ch/cc/182.10-129.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23725"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -778,7 +778,7 @@ Erhöht sich aufgrund der Änderung von Art. 21 Abs. 2 die Zahl der auf eine Kir
 | Hombrechtikon<sup>[^28]</sup> | Bubikon (Gemeindeteil Wolfhausen), Grüningen, Hombrechtikon |
 |---|---|
 | Horgen<sup>[^29]</sup><sup>[^30]</sup> | Horgen |
-| Illnau-Effretikon<sup>[^31]</sup> | Brütten, Illnau-Effretikon (ohne Gemeindeteil Kyburg), Lindau |
+| Illnau-Effretikon<sup>[^31]</sup><sup>[^32]</sup> | Brütten, Illnau-Effretikon, Lindau, Weisslingen |
 | Kilchberg | Kilchberg |
 | Kloten | Bassersdorf, Kloten, Nürensdorf |
 | Küsnacht-Erlenbach | Erlenbach, Küsnacht |
@@ -792,12 +792,12 @@ Erhöht sich aufgrund der Änderung von Art. 21 Abs. 2 die Zahl der auf eine Kir
 | Regensdorf | Boppelsen, Buchs, Dällikon, Dänikon, Hüttikon, Otelfingen, Regensdorf |
 | Rheinau | Rheinau |
 | Richterswil | Richterswil |
-| Rickenbach-Seuzach<sup>[^32]</sup> | Altikon, Dägerlen, Dinhard, Ellikon a. d. Th., Elsau, Hettlingen, Rickenbach, Seuzach, Thalheim a. d. Th., Wiesendangen |
+| Rickenbach-Seuzach<sup>[^33]</sup> | Altikon, Dägerlen, Dinhard, Ellikon a. d. Th., Elsau, Hettlingen, Rickenbach, Seuzach, Thalheim a. d. Th., Wiesendangen |
 | Rümlang | Rümlang |
 | Rüti<sup>[^28]</sup> | Bubikon (Gemeindeteil Bubikon), Dürnten, Rüti |
 | Schlieren | Schlieren |
-| St. Petrus Embrachertal<sup>[^33]</sup> | Embrach, Freienstein-Teufen, Lufingen, Oberembrach, Rorbas |
-| St. Pirminius Pfungen<sup>[^34]</sup> | Berg a. I., Buch a. I., Dättlikon, Dorf, Flaach, Henggart, Neftenbach, Pfungen, Volken |
+| St. Petrus Embrachertal<sup>[^34]</sup> | Embrach, Freienstein-Teufen, Lufingen, Oberembrach, Rorbas |
+| St. Pirminius Pfungen<sup>[^35]</sup> | Berg a. I., Buch a. I., Dättlikon, Dorf, Flaach, Henggart, Neftenbach, Pfungen, Volken |
 | Stäfa | Stäfa |
 | Thalwil-Rüschlikon | Rüschlikon, Thalwil |
 | Turbenthal | Turbenthal, Wila, Wildberg |
@@ -805,13 +805,13 @@ Erhöht sich aufgrund der Änderung von Art. 21 Abs. 2 die Zahl der auf eine Kir
 | Urdorf | Urdorf |
 |---|---|
 | Uster | Greifensee, Uster, Volketswil |
-| Wädenswil<sup>[^35]</sup><sup>[^30]</sup> | Wädenswil |
+| Wädenswil<sup>[^36]</sup><sup>[^30]</sup> | Wädenswil |
 | Wald | Wald |
 | Wallisellen | Dietlikon, Wallisellen, Wangen-Brüttisellen |
 | Wetzikon | Gossau, Seegräben, Wetzikon |
 | Winterthur | Winterthur |
-| Zell<sup>[^31]</sup> | Illnau-Effretikon (Gemeindeteil Kyburg), Schlatt, Weisslingen, Zell |
-| Zollikon-Zumikon<sup>[^36]</sup> | Zollikon, Zumikon |
+| Zell<sup>[^31]</sup><sup>[^32]</sup> | Schlatt, Zell |
+| Zollikon-Zumikon<sup>[^37]</sup> | Zollikon, Zumikon |
 | Zürich-Allerheiligen | Zürich (Teile der Quartiere Affoltern, Seebach, Oerlikon und Unterstrass) |
 | Zürich-Bruder Klaus | Zürich (Teile der Quartiere Oberstrass und Unterstrass) |
 | Zürich-Dreikönigen | Zürich (Quartier Enge) |
@@ -869,9 +869,10 @@ Erhöht sich aufgrund der Änderung von Art. 21 Abs. 2 die Zahl der auf eine Kir
 [^29]: Fassung gemäss B vom 27. August 2018 (OS 73, 434; ABl 2018-09-14). In Kraft seit 1. Oktober 2018.
 [^30]: Die Kirchgemeinde Hirzel-Schönenberg-Hütten wurde nach dem Zusammenschluss der Politischen Gemeinden Horgen bzw. Wädenswil auf den 1. Januar 2020 aufgelöst und der entsprechenden Kirchgemeinde zugeordnet (OS 74, 565; ABl 2019-10-11). In Kraft seit 1. Januar 2020.
 [^31]: Fassung gemäss B vom 23. Mai 2016 (OS 71, 455; ABl 2016-06-10). In Kraft seit 26. Oktober 2016.
-[^32]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
-[^33]: Fassung gemäss B vom 5. November 2015 (OS 71, 116). In Kraft seit 1. Juli 2016.
-[^34]: Fassung gemäss B vom 17. Juni 2021 (ABl 2021-07-02). In Kraft seit 2. Juli 2021.
-[^35]: Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
-[^36]: Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober 2012.
-[^37]: Eingefügt durch B vom 4. Dezember 2014 (OS 70, 261). In Kraft seit 1. November 2015.
+[^32]: Fassung gemäss B vom 25. November 2024 (ABl 2024-12-06). In Kraft seit 1. Januar 2025.
+[^33]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+[^34]: Fassung gemäss B vom 5. November 2015 (OS 71, 116). In Kraft seit 1. Juli 2016.
+[^35]: Fassung gemäss B vom 17. Juni 2021 (ABl 2021-07-02). In Kraft seit 2. Juli 2021.
+[^36]: Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
+[^37]: Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober 2012.
+[^38]: Eingefügt durch B vom 4. Dezember 2014 (OS 70, 261). In Kraft seit 1. November 2015.
