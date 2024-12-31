@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "832.115"
 title: "Ordonnance concernant la réduction des primes dans l'assurance-maladie"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234657/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250051/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9130"
 format: "pdf"
 ---
@@ -121,6 +121,25 @@ révolus qui sont à la charge de leurs parents, de 50 % au moins de la
 prime la plus avantageuse, modèles d'assurance traditionnel et du
 médecin de famille confondus, offerte par un assureur sur l'ensemble du
 territoire cantonal.18)
+Limite de fortune
+
+Art. 7a19) 1 Les assurés dont la fortune déterminante est supérieure à
+150 000 francs n'ont pas droit à la réduction des primes découlant de
+l'article 20, alinéa 1, de la loi portant introduction de la loi fédérale sur
+l’assurance-maladie, ni à la réduction supplémentaire découlant de
+l’article 20, alinéa 1bis, de ladite loi.
+2 La fortune des concubins est cumulée pour établir le droit à la réduction
+
+des primes des enfants et adultes de moins de 25 ans en formation qu’ils
+ont en commun.
+3 Le Gouvernement détermine, par voie d'arrêté, les éléments de fortune
+
+de la taxation fiscale à prendre en considération pour le calcul de la limite
+fixée à l'alinéa 1.
+4 La décision de taxation prise en compte pour fixer le revenu déterminant
+
+sert également de base au calcul de la limite de fortune au sens des
+alinéas qui précèdent.
 Revenu
 déterminant
 
@@ -140,15 +159,29 @@ dépenses provenant de successions non partagées et de
 copropriétés, sont éliminés;
 b) la part du rendement immobilier qui excède l'ensemble des intérêts
 passifs est ajoutée;
-c) un montant supplémentaire par contribuable marié, veuf, divorcé ou
+3
+
+832.115
+c)
+
+un montant supplémentaire par contribuable marié, veuf, divorcé ou
 séparé, sans enfant à charge, fixé chaque année est déduit;
-d) la déduction par contribuable avec enfant à charge est majorée d'un
+d)
+la déduction par contribuable avec enfant à charge est majorée d'un
 montant fixé chaque année;
-e) la déduction par enfant à charge est majorée d'un montant fixé
+e)
+la déduction par enfant à charge est majorée d'un montant fixé
 chaque année;
 f)12) un pourcentage allant jusqu'à 5 % de la fortune imposable
-déterminante pour le taux (fortune mondiale) taxée définitivement est
-ajouté; il est arrêté chaque année.
+déterminante pour le taux (fortune mondiale) taxée définitivement
+est ajouté; il est arrêté chaque année;
+19)
+g)
+le rachat d'années d'assurances du 2e pilier est ajouté;
+19)
+h)
+les cotisations versées à des formes reconnues de prévoyance
+individuelle liée (pilier 3a) sont ajoutées.
 3 Pour les
 
 personnes imposées à la source, le revenu imposable taxé
@@ -160,9 +193,6 @@ d'assurance, pour autant que les membres de leur famille résident en
 Suisse au 1er janvier de l'année d'assurance considérée ou qu'ils y
 prennent domicile à la même date. Les requérants vivant seuls en Suisse
 sont considérés comme célibataires.
-3
-
-832.115
 4 Le revenu ainsi corrigé est le revenu déterminant en vue du calcul des
 
 réductions.
@@ -187,6 +217,11 @@ au concubin qui a le revenu imposable le plus élevé.18)
 
 de déterminer si l'alinéa 1 s'applique. Les concubins sont tenus de
 collaborer à cet effet.
+
+4
+
+832.115
+
 Calcul des
 réductions
 a) En général
@@ -219,9 +254,6 @@ réduction de prime, jusqu'à concurrence de la prime de l'assureur qui
 offre, sur l'ensemble du territoire cantonal, la prime la plus
 avantageuse en tiers payant et en modèle d'assurance du médecin
 de famille.
-4
-
-832.115
 
 c) Couverture
 des primes,
@@ -254,6 +286,10 @@ L’organe de contrôle au sens de l’article 64a, alinéa 3, LAMal1) est
 l’organe de révision selon l’article 86 OAMal3).
 4
 
+5
+
+832.115
+
 SECTION 4 : Procédure
 Cercle des
 bénéficiaires
@@ -278,10 +314,6 @@ a) En général
 Art. 14 Tout assuré qui veut bénéficier d'une réduction de ses primes
 doit formuler une demande, à l'exception des bénéficiaires de prestations
 complémentaires à l'AVS/AI qui l'obtiennent d'office.
-
-5
-
-832.115
 
 b) Attestation
 
@@ -314,6 +346,10 @@ l'année d'assurance.
 5 L'attestation des parents est également valable pour les enfants dont ils
 
 assument l'entretien.
+6
+
+832.115
+
 c) Formule de
 demande
 
@@ -343,9 +379,6 @@ financières
 Art. 18 1 Celui qui fournit des aides financières aux assurés démunis
 peut présenter la demande de réduction des primes à la place des
 assurés.
-6
-
-832.115
 2
 
 Sont considérés comme assurés démunis les bénéficiaires d'aide
@@ -379,6 +412,11 @@ condition que la demande soit déposée avant la fin de cette année.
 décès ou du départ à l'étranger; il s'éteint dans tous les cas à la fin de
 l'année s'il n'est pas confirmé par la Caisse de compensation pour l'année
 qui suit.
+
+7
+
+832.115
+
 Demande
 intermédiaire
 
@@ -399,18 +437,16 @@ demande en cours d'année.
 5
 
 Les assurés en provenance d'un autre canton au cours de l'année
-d'assurance ne peuvent bénéficier d'une réduction de leurs primes pour
-l'année considérée à l'exception des bénéficiaires de prestations
-complémentaires à l'AVS/AI et d'aide sociale.
+d'assurance qui ne bénéficient ni de prestations complémentaires à
+l'AVS/AI ni de l'aide sociale ne peuvent bénéficier de la réduction des
+primes pour l'année considérée. Leur droit à la réduction des primes pour
+l'année suivant leur arrivée dans le canton est déterminé sur la base de la
+première décision de taxation définitive rendue par les autorités fiscales
+jurassiennes.20)
 6
 
 Les assurés en provenance d'un autre canton le premier janvier de
 l'année d'assurance, peuvent déposer une demande en cours d'année.
-
-7
-
-832.115
-
 7
 
 Le revenu déterminant des assurés concernés par les alinéas 1, 4
@@ -432,6 +468,10 @@ réductions de primes déterminé pour l’année d’assurance; la différence
 par rapport au décompte final (art. 24) est réglée au cours de l'année
 suivante, en général dans les trois mois.
 2 Il n'est pas versé d'intérêt sur les subsides à payer.
+
+8
+
+832.115
 
 Décompte des
 assureurs
@@ -463,10 +503,6 @@ pénal prévoit un délai de prescription plus long, celui-ci est déterminant.
 dispositions fédérales ou cantonales n'ont pas été respectées, les
 subsides cantonaux peuvent être bloqués ou réduits jusqu'à ce que la
 situation soit régularisée.
-8
-
-832.115
-
 SECTION 6 : Voies de droit
 Recours
 
@@ -486,6 +522,10 @@ transitoire
 aux primes dues dès le 1er janvier 2016 et aux intérêts moratoires y
 relatifs.
 
+9
+
+832.115
+
 Abrogation
 
 Art. 28 L'ordonnance du 21 novembre 1995 concernant la réduction des
@@ -503,24 +543,14 @@ Le président : Philippe Receveur
 Le chancelier : Sigismond Jacquod
 
 1)
-2)
-3)
-4)
-5)
 
 RS 832.10
 RS 831.30
-RS 832.102
-RSJU 832.10
-…
-
-9
-
-832.115
-6)
-
-RSJU 641.11
-RSJU 175.1
+3) RS 832.102
+4) RSJU 832.10
+5) …
+6) RSJU 641.11
+7) RSJU 175.1
 8) Nouvelle teneur selon le ch. I de l'ordonnance du 21 octobre 2014, en vigueur depuis
 le 1er janvier 2015
 9) Nouvelle teneur selon le ch. I de l'ordonnance du 3 novembre 2015, en vigueur
@@ -542,6 +572,10 @@ depuis le 1er janvier 2020
 le 1er janvier 2024
 18) Introduit par le ch. I de l'ordonnance du 10 octobre 2023, en vigueur depuis le
 1er janvier 2024
-7)
+19) Introduit(e) par le ch. I de l'ordonnance du 8 octobre 2024, en vigueur depuis le
+1er janvier 2025
+20) Nouvelle teneur selon le ch. I de l'ordonnance du 8 octobre 2024, en vigueur depuis
+le 1er janvier 2025
+2)
 
 10
