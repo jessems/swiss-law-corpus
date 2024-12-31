@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/242686/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253751/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 portant introduction de la loi fédérale sur les prestations
 complémentaires à l'AVS et à l'AI (Oi LPC)
-du 16.09.2009 (état au 01.01.2024)
+du 16.09.2009 (état au 01.01.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 2, alinéa 2, 10, alinéa 2, 14 et 21 de la loi fédérale du 6 octobre
@@ -25,8 +25,8 @@ sur proposition de la Direction de la justice, des affaires communales et des af
 arrête:
 
 1 Prestation complémentaire annuelle
-Art. 1
-Définition du foyer
+1.1 Personnes vivant dans un foyer ou un hôpital *
+Art. 1 Définition du foyer
 1
 Sont considérées comme des foyers les institutions qui disposent d’une autorisation cantonale d’exploiter en vertu de l’ordonnance du 24 novembre 2021
 sur les programmes d'action sociale (OPASoc)3) ou de l’ordonnance du 23 juin
@@ -51,9 +51,7 @@ RSB 213.319.2
 
 2
 
-Art. 2 *
-
-Frais de séjour imputables maximaux pour les foyers ou les hôpitaux
+Art. 2 * Frais de séjour imputables maximaux pour les foyers ou les hôpitaux
 1. Catégorie de foyers et d’hôpitaux
 1
 Les frais de séjour imputables maximaux pour les foyers et les hôpitaux sont
@@ -98,9 +96,7 @@ RS 832.10
 
 841.311
 
-Art. 3 *
-
-2. Foyers et hôpitaux figurant sur la liste
+Art. 3 * 2. Foyers et hôpitaux figurant sur la liste
 des hôpitaux et établissements médico-sociaux
 du canton de Berne
 1
@@ -109,13 +105,13 @@ place de la liste des hôpitaux et établissements médico-sociaux du canton de
 Berne (art. 2, al. 1, lit. a), les montants journaliers maximaux reconnus au titre
 de dépenses sont les suivants: *
 a * Degré de soins 0:
-CHF 176.95
+CHF 180.55
 b * Degré de soins 1:
-CHF 178.90
+CHF 182.70
 c * Degré de soins 2:
-CHF 192.40
+CHF 196.60
 d * Degrés de soins 3 à 12:
-CHF 199.95
+CHF 203.55
 2
 Les soins requis sont évalués au moyen du système de classification en degrés de soins et de décompte des prestations BESA (Bewohnerinnen-Einstufungs- und Abrechnungssystem) ou de l’instrument RAI (resident assessment
 instrument). *
@@ -138,9 +134,7 @@ doivent être transcrites sur une attestation de tarif reconnue par la Caisse de
 compensation du canton de Berne (CCB). Elles doivent être confirmées sur
 l’attestation de tarif par un membre du corps médical ainsi que par la direction
 du foyer ou de l’hôpital. *
-Art. 3a *
-
-3. Foyers et hôpitaux figurant sur la liste des hôpitaux et établissements médico-sociaux d’un autre canton
+Art. 3a * 3. Foyers et hôpitaux figurant sur la liste des hôpitaux et établissements médico-sociaux d’un autre canton
 1
 Les frais de séjour imputables maximaux pour les personnes occupant en
 permanence ou pour une longue durée une place de la liste des hôpitaux et
@@ -164,8 +158,7 @@ de la liste des hôpitaux et établissements médico-sociaux d’un autre canton
 doivent être transcrites sur une attestation de tarif reconnue par ce dernier.
 Elles doivent être confirmées sur l’attestation de tarif par les personnes que le
 canton en question aura désignées. *
-Art. 4 *
-4. Foyers et hôpitaux au sens de l’article 2, lettre b
+Art. 4 * 4. Foyers et hôpitaux au sens de l’article 2, lettre b
 1
 Les personnes qui, en permanence ou pour une longue durée, occupent une
 place de la liste des hôpitaux et établissements médico-sociaux dans un foyer
@@ -176,14 +169,12 @@ voient accorder un montant maximal journalier de 135 francs. *
 
 Les informations nécessaires au calcul des prestations complémentaires
 doivent être transcrites sur l’attestation de tarif reconnue par la Caisse de compensation du canton de Berne (CCB). Elles doivent être confirmées par la direction du foyer ou de l’hôpital.
-Art. 5 *
-5. Foyers au sens de l’article 2, lettre c *
+Art. 5 * 5. Foyers au sens de l’article 2, lettre c *
 1
 Les personnes séjournant en permanence ou pour une longue durée dans un
 foyer ou un hôpital au sens de l’article 2, lettre c se voient accorder un montant
 maximal journalier de 135 francs.
-Art. 6
-Dépenses personnelles
+Art. 6 Dépenses personnelles
 1
 Pour les personnes qui, en permanence ou pour une longue durée, occupent
 une place de la liste des hôpitaux et établissements médico-sociaux ou séjournent dans un foyer ou un hôpital au sens de l’article 2, alinéa 1, lettre b,
@@ -194,10 +185,61 @@ reconnue au titre de dépenses personnelles. *
 
 841.311
 
+1.2 Prime effective pour l'assurance obligatoire des soins *
+Art. 6a *
+1
+L'Office des assurances sociales (OAS), à la demande de la CCB, s’enquiert
+auprès des assureurs des primes effectives de l’assurance obligatoire des
+soins (art. 16d OPC-AVS/AI) pour procéder au nouveau calcul annuel des prétentions aux prestations complémentaires.
+2
+
+Il communique à la CCB les primes effectives des bénéficiaires des prestations complémentaires indiquées à l’alinéa 1 dans un délai de 14 jours civils à
+compter de la requête de la CCB.
+
+1.3 Restitution des prestations complémentaires légalement perçues *
+Art. 6b *
+1
+Lorsque la personne décédée vivait seule et qu’elle-même ou la personne
+prédécédée avec laquelle elle était mariée ou le couple marié a bénéficié des
+prestations complémentaires dans les dix ans précédant le décès de la
+conjointe survivante ou du conjoint survivant, la préfecture adresse à la CCB
+une copie du procès-verbal de scellés en vue de
+a
+
+l’information préliminaire des héritières et des héritiers concernant une
+éventuelle obligation de restitution,
+b
+l'évaluation du montant de la succession dans les cas où aucun inventaire
+n’est dressé.
+2
+Si la perception de prestations complémentaires est mentionnée dans le procès-verbal de scellés (art. 11c, al. 1 LiLPC), la préfecture met à la disposition
+de la CCB les documents suivants:
+a
+
+une copie de la décision ordonnant l’établissement d’un inventaire public
+ou d’un inventaire fiscal (art. 19, al. 2 de l’ordonnance du 18 octobre 2000
+sur l’établissement d’inventaires6)) ou
+b
+une copie de la lettre qu’elle a envoyée à la commune dans les cas où il y
+a lieu d’ordonner un inventaire successoral (art. 19, al. 3 de l’ordonnance
+sur l’établissement d’inventaires).
+3
+La préfecture adresse à la CCB, à la demande de celle-ci, une copie de l’inventaire (al. 2) sans annexe.
+4
+
+Les alinéas 1 à 3 s’appliquent également aux personnes décédées qui étaient
+liées par un partenariat enregistré.
+6)
+
+RSB 214.431.1
+
+841.311
+
+6
+
 2 Remboursement des frais de maladie et d’invalidité
 2.1 Dispositions générales
-Art. 7
-Rapport aux prestations d’autres assurances
+Art. 7 Rapport aux prestations d’autres assurances
 1
 Un droit au remboursement des frais au sens de l’article 6 LiLPC n’existe que
 dans la mesure où ces frais ne sont pas déjà pris en charge par d’autres assurances.
@@ -205,22 +247,17 @@ dans la mesure où ces frais ne sont pas déjà pris en charge par d’autres as
 
 L’octroi d’une allocation pour impotent de l’AVS, de l’AI, de l’assurance- accidents ou de l’assurance militaire n’est pas assimilé à une prise en charge par
 d’autres assurances.
-Art. 8
-
-Montant des frais de maladie et d’invalidité à rembourser
+Art. 8 Montant des frais de maladie et d’invalidité à rembourser
 1. Principe
 1
 Les frais de maladie et d’invalidité sont remboursés par année civile au maximum à concurrence des montants prévus par l’article 14, alinéas 3 à 5 LPC et
-l’article 19b de l’ordonnance du Conseil fédéral du 15 janvier 1971 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité (OPC
-AVS/AI)6).
-Art. 9
-2. Droit pendant une partie de l’année
+l’article 19b OPC-AVS/AI. *
+Art. 9 2. Droit pendant une partie de l’année
 1
 S’il n’existe un droit à des prestations complémentaires annuelles que pour
 une partie de l’année seulement, le montant maximal total au sens de l’article 8
 peut néanmoins être remboursé.
-Art. 10
-3. Obtention d’une allocation pour impotent
+Art. 10 3. Obtention d’une allocation pour impotent
 1
 En cas d’augmentation du montant remboursable au sens de l’article 14, alinéa 4 LPC ou de l’article 19b OPC AVS/AI, l’allocation pour impotent de l’AI ou
 de l’assurance-accidents et la contribution d’assistance de l’AVS ou de l’AI sont
@@ -232,20 +269,16 @@ Dans la mesure où l’assurance-maladie a pris en compte l’allocation pour im
 l’AVS ou de l’AI pour fixer le montant des frais de soins à domicile qu’elle est
 tenue de rembourser, l’allocation pour impotent n’est pas déduite des frais
 considérés. *
-6)
-
-RS 831.301
-
-841.311
-
-6
-
 3
 
 Dans le cas visé à l’article 14, alinéa 5 LPC, les alinéas1 et 2 sont applicables
 par analogie.
-Art. 11
-Lieu de l’origine des frais
+
+7
+
+841.311
+
+Art. 11 Lieu de l’origine des frais
 1
 Les frais de maladie et d’invalidité qui sont causés en Suisse sont remboursés.
 2
@@ -257,20 +290,16 @@ Les frais causés à l’étranger sont remboursés uniquement
 si les mesures médicales se sont révélées indispensables pendant un séjour hors de Suisse ou
 si les mesures indiquées du point de vue médical ne pouvaient être appliquées qu’à l’étranger.
 
-Art. 12
-Période déterminante pour le remboursement
+Art. 12 Période déterminante pour le remboursement
 1
 Les frais de maladie et d’invalidité sont remboursés pour l’année civile au
 cours de laquelle la facturation a été établie.
-Art. 13
-
-Examen du caractère économique et de l’opportunité des prestations
+Art. 13 Examen du caractère économique et de l’opportunité des prestations
 1
 La CCB peut demander au cas par cas à des services spécialisés de déterminer le caractère économique et l’opportunité de la fourniture des prestations.
 
 2.2 Les différents types de frais
-Art. 14
-Soins dentaires *
+Art. 14 Soins dentaires *
 1
 Seuls sont remboursés les frais des médecins-dentistes qui détiennent une
 autorisation cantonale de pratiquer à titre indépendant délivrée par le canton
@@ -288,13 +317,11 @@ toute vraisemblance, de dépasser 1500 francs, un devis conforme aux positions d
 
 A commander auprès du Service central des tarifs médicaux LAA, case postale 4358, 6002 Lucerne
 
-7
-
 841.311
 
-Art. 15
+8
 
-Aide, soins et tâches d’assistance à domicile
+Art. 15 Aide, soins et tâches d’assistance à domicile
 1. Soins à domicile
 1
 Sont considérées comme des soins toutes les prestations au sens de l’article
@@ -313,8 +340,7 @@ chiffre 1 OPAS, qui sont dispensés par des membres de la famille.
 Les frais, dûment établis, pour les soins de base dispensés par des membres
 de la famille (al. 2, lit. b) sont remboursés au tarif horaire de 25 francs et jusqu’à concurrence de 9600 francs par an, si lesdits membres de la famille ne
 sont pas pris en compte dans le calcul de la prestation complémentaire. *
-Art. 16 *
-2. Aide et tâches d’assistance à domicile
+Art. 16 * 2. Aide et tâches d’assistance à domicile
 1
 Sont considérés comme aide et tâches d’assistance à domicile
 a
@@ -343,11 +369,10 @@ pour les personnes qui courent des risques de chutes, afin d’éviter leur
 admission dans un foyer ou un hôpital.
 RS 832.112.31
 
-841.311
+9
 2
 
-8
-
+841.311
 Ont droit aux prestations prévues à l’alinéa 1 les personnes qui
 
 a
@@ -399,12 +424,11 @@ dans quelle mesure les conditions énumérées à l'alinéa 1 sont remplies. *
 Ancien alinéa 3
 Ancien alinéa 6
 
-9
-
 841.311
 
-Art. 17 *
-3. Aide et tâches d’assistance au ménage
+10
+
+Art. 17 * 3. Aide et tâches d’assistance au ménage
 1
 Les frais, dûment établis, inhérents à l’aide nécessaire ainsi qu’aux tâches
 d’assistance apportées dans la tenue du ménage sont remboursés.
@@ -451,13 +475,11 @@ La personne assurée a droit au remboursement des frais au sens de l'alinéa
 Rectifié par le Conseil-exécutif le 28 octobre 2015 en application de l'article 27 de la loi sur les
 publications officielles; ACE n° 1266.
 
+11
+
 841.311
 
-10
-
-Art. 18
-
-4. Aide, soins et tâches d’assistance à des personnes d’un degré
+Art. 18 4. Aide, soins et tâches d’assistance à des personnes d’un degré
 d’impotence moyen ou grave par du personnel engagé directement
 1
 Les frais pour le personnel engagé directement pour des soins et des tâches
@@ -474,9 +496,7 @@ le type et le volume des prestations, qui, en l’espèce, ne peuvent pas être
 dispensées par un fournisseur de prestations autorisé par l’article 51 OAMal, et le profil exigé de la personne à engager aient été déterminés préalablement par un ou une spécialiste que la CCB désigne.
 2
 Si la personne engagée ne répond pas au profil déterminé, il n’est pas remboursé de frais.
-Art. 19
-
-Aide, soins et tâches d’assistance à des invalides séjournant dans
+Art. 19 Aide, soins et tâches d’assistance à des invalides séjournant dans
 des structures de jour
 1
 Les frais d’aide, de soins et de tâches d’assistance afférents à des invalides
@@ -507,14 +527,11 @@ séjourne dans un foyer avec calcul de la PC au sens de l’article 10, alinéa
 
 RS 832.102
 
-11
-
 841.311
 
-Art. 20
+12
 
-Cures balnéaires et séjours de convalescence prescrits par un
-médecin
+Art. 20 Cures balnéaires et séjours de convalescence prescrits par un médecin
 1
 Les frais afférents à des cures balnéaires prescrites par un médecin à la personne assurée sont remboursés, après déduction d’un montant approprié pour
 les frais d’entretien, si, durant la cure, celle-ci était sous contrôlemédical.
@@ -532,15 +549,13 @@ Les montants maximaux prévus aux articles 3, 4 ou 5 s’appliquent par analogie
 
 Il n’est pas remboursé de frais, en dérogation à l’article 11, alinéa 2, pour les
 cures balnéaires et les séjours de convalescence effectués à l’étranger.
-Art. 21
-Régime alimentaire
+Art. 21 Régime alimentaire
 1
 Les frais supplémentaires, dûment établis, occasionnés par un régime alimentaire médicalement nécessaire et prescrit par un médecin, sont considérés
 comme frais de maladie pour autant que la personne assurée ne vive pas dans
 un foyer ou dans un hôpital. Un montant annuel forfaitaire de 2100 francs est
 remboursé.
-Art. 22
-Transports
+Art. 22 Transports
 1
 Les frais dûment établis sont remboursés dans les cas suivants:
 a
@@ -556,17 +571,15 @@ les transports vers des structures de jour (art. 19).
 Les frais d’utilisation d’un moyen de transport public en deuxième classe sont
 remboursés pour les transports au sens de l’alinéa 1, lettres c et d. Si la maladie ou le handicap de la personne assurée l’oblige à recourir à un autre moyen
 de transport, les frais occasionnés sont remboursés.
-Art. 23
-
-Moyens auxiliaires et appareils de soins
+Art. 23 Moyens auxiliaires et appareils de soins
 1. Principes du remboursement
 1
 Les taxes de remise ou les frais de location des moyens auxiliaires ou des
 appareils de soins au sens de l’annexe 2 sont remboursés.
 
-841.311
+13
 
-12
+841.311
 
 2
 
@@ -581,8 +594,7 @@ que les frais d’achat.
 Les taxes de remise, les frais de location ou d’achat d’appareils de soins au
 sens du chiffre 2 de l’annexe 2 sont remboursés uniquement pour les soins à
 domicile.
-Art. 24
-2. Attestation
+Art. 24 2. Attestation
 1
 Lorsqu’il apparaît douteux qu’un moyen auxiliaire ou un appareil de soins soit
 nécessaire, économique ou adéquat, la personne assurée doit produire une attestation délivrée par un médecin, un service social de l’aide aux invalides ou
@@ -595,47 +607,41 @@ doit être délivrée par un expert reconnu ou une experte reconnue par l’assu
 
 Les frais des examens sont remboursés.
 
-Art. 25
-
-3. Remboursement en cas de remise de moyens auxiliaires par
-l’AVS
+Art. 25 3. Remboursement en cas de remise de moyens auxiliaires par l’AVS
 1
 Les bénéficiaires d’une rente de vieillesse de l’AVS ont droit à un remboursement équivalant au tiers de la contribution fournie par l’AVS en faveur des
 moyens auxiliaires qui figurent dans l’annexe de l’ordonnance du DFI du 28
 août 1978 concernant la remise de moyens auxiliaires par l’assurancevieillesse (OMAV)13).
-Art. 26
-4. Moyens auxiliaires et appareils de soins achetés à l’étranger
+Art. 26 4. Moyens auxiliaires et appareils de soins achetés à l’étranger
 1
 Si un moyen auxiliaire ou un appareil de soins, dont les frais d’achat sont
 remboursés, est acheté à l’étranger, les frais sont remboursés si le prix payé
 est nettement inférieur à celui fixé en Suisse.
-Art. 27
-5. Remise et reprise d’appareils provenant de dépôts de l’AI
+Art. 27 5. Remise et reprise d’appareils provenant de dépôts de l’AI
 1
 Si un moyen auxiliaire ou un appareil de soins remis en prêt est disponible
 dans un dépôt de l’AI, il n’est pas possible de prétendre à l’obtention d’un appareil neuf.
+
 13)
 
 RS 831.135.1
 
-13
-
 841.311
+
+14
 
 2
 
 La reprise, l’entreposage et la réutilisation de moyens auxiliaires et d’appareils de soins remis en prêt sont régis par les prescriptions de l’ordonnance du
 29 novembre 1976 du DFI concernant la remise de moyens auxiliaires par l’assurance-invalidité (OMAI)14).
-Art. 28
-
-6. Frais de réparation, d’adaptation, de renouvellement et dépenses résultant d’un entraînement particulier
+Art. 28 6. Frais de réparation, d’adaptation, de renouvellement et dépenses
+résultant d’un entraînement particulier
 1
 Les dispositions de l’ordonnance concernant la remise de moyens auxiliaires
 par l’assurance-invalidité s’appliquent par analogie au remboursement des frais
 de réparation, d’adaptation et de renouvellement ainsi qu’à celui des dépenses
 résultant d’un entraînement particulier à l’emploi de moyens auxiliaires ou d’appareils de soins.
-Art. 29
-Participation aux coûts au sens de l’article 64 LAMal
+Art. 29 Participation aux coûts au sens de l’article 64 LAMal
 1
 La participation prévue par l’article 64 LAMal aux coûts des prestations remboursées par l’assurance obligatoire des soins en vertu de l’article 24 LAMal
 est remboursée.
@@ -648,8 +654,7 @@ La contribution journalière aux frais de séjour en cas d’hospitalisation pr�
 à l’article 64, alinéa 5 LAMal n’est pas remboursée.
 
 3 Organisation et procédure
-Art. 30
-Compétence et requête
+Art. 30 Compétence et requête
 1
 La Caisse de compensation du canton de Berne (CCB) est compétente pour
 fixer et verser les prestations complémentaires.
@@ -660,8 +665,7 @@ Toute personne requérante doit faire valoir son droit aux prestations compléme
 
 La personne requérante est en droit de se faire représenter si elle ne peut
 faire valoir elle-même ses intérêts.
-Art. 31
-Vérification des données
+Art. 31 Vérification des données
 1
 L’agence AVS vérifie si les données sont complètes et exactes, établit les
 faits, procède en règle générale à une première estimation du droit et transmet
@@ -670,12 +674,11 @@ le dossier accompagné de sa proposition à la CCB.
 
 RS 831.232.51
 
+15
+
 841.311
 
-14
-
-Art. 32
-Décision et paiement
+Art. 32 Décision et paiement
 1
 La CCB examine la proposition de l’agence AVS et notifie sa décision par
 écrit à la personne requérante.
@@ -689,14 +692,14 @@ rembourser directement au fournisseur les frais de maladie et d’invalidité
 facturés qui n’ont pas encore été acquittés.
 3
 …*
-Art. 33
-Compensation
+Art. 33 Compensation
 1
 Le remboursement de réductions de primes versées sur la base de l’ordonnance cantonale du 25 octobre 2000 sur l’assurance-maladie (OCAMal) 15) peut
 être compensé par des prestations complémentaires échues.
 
 3a Remboursement des subventions d'investissement *
-Art. 33a * Remboursement volontaire
+Art. 33a *
+Remboursement volontaire
 1
 Les foyers et les hôpitaux qui figurent sur la liste des hôpitaux et des établissements médico-sociaux peuvent rembourser les subventions d’investissement
 versées entre le 1er janvier 1991 et le 31 décembre 2010 par le canton au sens
@@ -723,9 +726,9 @@ effectués après le 1er février 2011;
 le remboursement doit être effectué jusqu’à la fin 2020 au plus tard.
 RSB 842.111.1
 
-15
-
 841.311
+
+16
 
 4
 
@@ -733,7 +736,8 @@ Le montant de l’intérêt moratoire est fixé pour 2011 en fonction du taux hy
 suivantes, le montant de l’intérêt moratoire est fixé selon le taux hypothécaire
 de référence du mois de mars de l’année précédente, augmenté d’un supplément. En 2012, le supplément s’élève à 0,25 pour cent puis s’accroît pour chacune des années suivantes de 0,25 pour cent. A partir de 2017, le supplément
 n’augmente plus.
-Art. 33b * Caducité de l’obligation de rembourser sous condition
+Art. 33b *
+Caducité de l’obligation de rembourser sous condition
 1
 L’obligation de rembourser imposée lors de l’octroi d’une subvention d’investissement pour les cas où le foyer ou l'hôpital ferait l’objet d’une aliénation totale ou partielle, changerait d’affectation ou verrait son exploitation suspendue
 ou restreinte, devient caduque si
@@ -744,8 +748,7 @@ une convention de remboursement a été conclue (art. 33a) ou si
 la subvention d’investissement a été octroyée avant 1991.
 
 4 Dispositions transitoires et dispositions finales
-Art. 34
-Appartements protégés
+Art. 34 Appartements protégés
 1
 Les appartements protégés rattachés à un foyer sont considérés jusqu’au 31
 décembre 2012 au plus tard comme faisant partie d’un foyer reconnu, si
@@ -768,15 +771,14 @@ Dans le cas de personnes qui ont vécu avant le 1er janvier 2013 dans un apparte
 de prestations complémentaires annuelles et continuent à vivre dans un tel appartement, celui-ci reste considéré, à partir du 1er janvier 2013 également,
 comme rattaché à un foyer reconnu. *
 
-841.311
+17
 
-16
+841.311
 
 3
 
 Le montant de 115 francs est reconnu au maximum comme dépense imputable.16)
-Art. 35
-Modification d’actes législatifs
+Art. 35 Modification d’actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
@@ -787,8 +789,7 @@ avances de contributions d’entretien pour enfants:17)
 Ordonnance du 18 décembre 2002 concernant le système d’information
 sur les données relatives aux immeubles (Ordonnance GRUDIS):18)
 
-Art. 36
-Entrée en vigueur
+Art. 36 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2010.
 
@@ -822,10 +823,10 @@ RSB 213.221
 RSB 215.321.5
 17)
 
-17
+841.311
 Berne, le 16 septembre 2009
 
-841.311
+18
 Au nom du Conseil-exécutif,
 le président: Käser
 le chancelier: Nuspliger
@@ -833,9 +834,9 @@ le chancelier: Nuspliger
 Approuvée par le Département fédéral de l'intérieur le 6 novembre 2009. (ROB
 10–14)
 
-841.311
+19
 
-18
+841.311
 
 Tableau des modifications par date de décision
 Décision
@@ -1056,7 +1057,7 @@ modifié
 15-78
 15-78
 
-19
+841.311
 Décision
 16.09.2015
 19.10.2016
@@ -1103,7 +1104,7 @@ Décision
 28.10.2020
 28.10.2020
 
-841.311
+20
 Entrée en vigueur
 01.01.2016
 01.01.2017
@@ -1291,7 +1292,7 @@ modifié
 20-111
 20-111
 
-841.311
+21
 Décision
 28.10.2020
 28.10.2020
@@ -1319,8 +1320,18 @@ Décision
 25.10.2023
 25.10.2023
 08.11.2023
+28.08.2024
+28.08.2024
+28.08.2024
+28.08.2024
+28.08.2024
+28.08.2024
+16.10.2024
+16.10.2024
+16.10.2024
+16.10.2024
 
-20
+841.311
 Entrée en vigueur
 01.01.2021
 01.01.2021
@@ -1348,6 +1359,16 @@ Entrée en vigueur
 01.01.2024
 01.01.2024
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Elément
 
@@ -1381,6 +1402,16 @@ Art. 3 al. 1, d
 Art. 3 al. 2
 Art. 3 al. 3
 Art. 6 al. 1
+Titre 1.1
+Titre 1.2
+Art. 6a
+Titre 1.3
+Art. 6b
+Art. 8 al. 1
+Art. 3 al. 1, a
+Art. 3 al. 1, b
+Art. 3 al. 1, c
+Art. 3 al. 1, d
 
 modifié
 modifié
@@ -1403,6 +1434,16 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -1435,10 +1476,20 @@ modifié
 23-067
 23-067
 23-072
-
-21
+24-049
+24-049
+24-049
+24-049
+24-049
+24-049
+24-046
+24-046
+24-046
+24-046
 
 841.311
+
+22
 
 Tableau des modifications par disposition
 Elément
@@ -1446,6 +1497,7 @@ Elément
 Décision
 
 Texte législatif
+Titre 1.1
 Art. 1 al. 1
 Art. 2
 Art. 2 al. 1, c
@@ -1464,6 +1516,8 @@ Art. 3 al. 1, a
 Art. 3 al. 1, a
 Art. 3 al. 1, a
 Art. 3 al. 1, a
+Art. 3 al. 1, a
+Art. 3 al. 1, b
 Art. 3 al. 1, b
 Art. 3 al. 1, b
 Art. 3 al. 1, b
@@ -1483,11 +1537,9 @@ Art. 3 al. 1, c
 Art. 3 al. 1, c
 Art. 3 al. 1, c
 Art. 3 al. 1, c
-Art. 3 al. 1, c
-Art. 3 al. 1, d
-Art. 3 al. 1, d
 
 16.09.2009
+28.08.2024
 24.11.2021
 26.10.2011
 17.10.2012
@@ -1506,6 +1558,7 @@ Art. 3 al. 1, d
 17.11.2021
 19.10.2022
 25.10.2023
+16.10.2024
 16.09.2015
 19.10.2016
 13.12.2017
@@ -1516,6 +1569,7 @@ Art. 3 al. 1, d
 17.11.2021
 19.10.2022
 25.10.2023
+16.10.2024
 16.09.2015
 19.10.2016
 13.12.2017
@@ -1525,12 +1579,10 @@ Art. 3 al. 1, d
 09.12.2020
 17.11.2021
 19.10.2022
-25.10.2023
-16.09.2015
-19.10.2016
 
 Entrée en vigueur
 01.01.2010
+01.01.2025
 01.01.2022
 01.01.2012
 01.01.2013
@@ -1549,6 +1601,7 @@ Entrée en vigueur
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 01.01.2016
 01.01.2017
 01.01.2018
@@ -1559,6 +1612,7 @@ Entrée en vigueur
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 01.01.2016
 01.01.2017
 01.01.2018
@@ -1568,16 +1622,13 @@ Entrée en vigueur
 01.01.2021
 01.01.2022
 01.01.2023
-01.01.2024
-01.01.2016
-01.01.2017
 
 Modification
 
 Référence ROB
 
 première version
-modifié
+introduit
 modifié
 modifié
 modifié
@@ -1619,6 +1670,7 @@ modifié
 modifié
 
 09-108
+24-049
 21-122
 11-127
 12-87
@@ -1637,6 +1689,7 @@ modifié
 21-104
 22-087
 23-067
+24-046
 15-78
 16-064
 17-067
@@ -1647,6 +1700,7 @@ modifié
 21-104
 22-087
 23-067
+24-046
 15-78
 16-064
 17-067
@@ -1656,18 +1710,20 @@ modifié
 20-135
 21-104
 22-087
-23-067
-15-78
-16-064
+
+23
 
 841.311
-
-22
 
 Elément
 
 Décision
 
+Art. 3 al. 1, c
+Art. 3 al. 1, c
+Art. 3 al. 1, d
+Art. 3 al. 1, d
+Art. 3 al. 1, d
 Art. 3 al. 1, d
 Art. 3 al. 1, d
 Art. 3 al. 1, d
@@ -1694,6 +1750,11 @@ Art. 5
 Art. 5
 Art. 6 al. 1
 Art. 6 al. 1
+Titre 1.2
+Art. 6a
+Titre 1.3
+Art. 6b
+Art. 8 al. 1
 Art. 10 al. 1
 Art. 10 al. 2
 Art. 14
@@ -1702,17 +1763,11 @@ Art. 15 al. 2
 Art. 15 al. 2, a
 Art. 15 al. 2, a
 Art. 15 al. 2, b
-Art. 15 al. 3
-Art. 16
-Art. 16 al. 2, b
-Art. 16 al. 2, b
-Art. 16 al. 2, b
-Art. 16 al. 3
-Art. 16 al. 3
-Art. 16 al. 3
-Art. 16 al. 4
-Art. 16 al. 5
 
+25.10.2023
+16.10.2024
+16.09.2015
+19.10.2016
 13.12.2017
 14.11.2018
 30.10.2019
@@ -1721,6 +1776,7 @@ Art. 16 al. 5
 17.11.2021
 19.10.2022
 25.10.2023
+16.10.2024
 19.10.2022
 25.10.2023
 17.09.2014
@@ -1739,6 +1795,11 @@ Art. 16 al. 5
 26.10.2011
 08.11.2017
 08.11.2023
+28.08.2024
+28.08.2024
+28.08.2024
+28.08.2024
+28.08.2024
 08.11.2017
 08.11.2017
 04.12.2013
@@ -1747,18 +1808,12 @@ Art. 16 al. 5
 13.12.2017
 24.11.2021
 13.12.2017
-13.12.2017
-17.10.2012
-12.03.2014
-16.09.2015
-19.10.2016
-12.03.2014
-16.09.2015
-19.10.2016
-19.10.2016
-12.03.2014
 
 Entrée en vigueur
+01.01.2024
+01.01.2025
+01.01.2016
+01.01.2017
 01.01.2018
 01.01.2019
 01.01.2020
@@ -1767,6 +1822,7 @@ Entrée en vigueur
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 01.01.2023
 01.01.2024
 01.01.2015
@@ -1785,6 +1841,11 @@ Entrée en vigueur
 01.01.2012
 01.01.2018
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2018
 01.01.2018
 01.01.2014
@@ -1793,16 +1854,6 @@ Entrée en vigueur
 01.04.2018
 01.01.2022
 01.04.2018
-01.04.2018
-01.01.2013
-01.04.2014
-01.01.2016
-01.01.2017
-01.04.2014
-01.01.2016
-01.01.2017
-01.01.2017
-01.04.2014
 
 Modification
 
@@ -1823,6 +1874,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -1834,6 +1890,11 @@ modifié
 titre modifié
 modifié
 modifié
+introduit
+introduit
+introduit
+introduit
+modifié
 modifié
 modifié
 titre modifié
@@ -1842,17 +1903,11 @@ modifié
 introduit
 modifié
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
+23-067
+24-046
+15-78
+16-064
 17-067
 18-084
 19-064
@@ -1861,6 +1916,7 @@ modifié
 21-104
 22-087
 23-067
+24-046
 22-087
 23-067
 14-84
@@ -1879,6 +1935,11 @@ modifié
 11-127
 17-055
 23-072
+24-049
+24-049
+24-049
+24-049
+24-049
 17-055
 17-055
 14-9
@@ -1887,25 +1948,25 @@ modifié
 17-071
 21-122
 17-071
-17-071
-12-87
-14-35
-15-78
-16-064
-14-35
-15-78
-16-064
-16-064
-14-35
-
-23
 
 841.311
+
+24
 
 Elément
 
 Décision
 
+Art. 15 al. 3
+Art. 16
+Art. 16 al. 2, b
+Art. 16 al. 2, b
+Art. 16 al. 2, b
+Art. 16 al. 3
+Art. 16 al. 3
+Art. 16 al. 3
+Art. 16 al. 4
+Art. 16 al. 5
 Art. 16 al. 5
 Art. 16 al. 5
 Art. 16 al. 6
@@ -1933,6 +1994,16 @@ Titre T2
 Art. T2-1
 Annexe 1
 
+13.12.2017
+17.10.2012
+12.03.2014
+16.09.2015
+19.10.2016
+12.03.2014
+16.09.2015
+19.10.2016
+19.10.2016
+12.03.2014
 16.09.2015
 19.10.2016
 12.03.2014
@@ -1961,6 +2032,16 @@ Annexe 1
 17.09.2014
 
 Entrée en vigueur
+01.04.2018
+01.01.2013
+01.04.2014
+01.01.2016
+01.01.2017
+01.04.2014
+01.01.2016
+01.01.2017
+01.01.2017
+01.04.2014
 01.01.2016
 01.01.2017
 01.04.2014
@@ -1995,6 +2076,16 @@ Référence ROB
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -2019,6 +2110,16 @@ introduit
 introduit
 Contenu modifié
 
+17-071
+12-87
+14-35
+15-78
+16-064
+14-35
+15-78
+16-064
+16-064
+14-35
 15-78
 16-064
 14-35
