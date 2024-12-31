@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "270.1"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/270.1/versions/2366/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/270.1/versions/3361/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18627"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Zivilprozessordnung
 
 (EGZPO)
 
-vom 11.02.2009 (Stand 01.01.2018)
+vom 11.02.2009 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -48,7 +48,7 @@ verordnet:
 <sup>1</sup> Der Gemeinderichter ist zuständig um:
 
 - a) einen Schlichtungsversuch zu unternehmen (Art. 201 Abs. 1 ZPO);
-- b) bei vermögensrechtlichen Streitigkeiten mit einem Streitwert bis zu 5'000 Franken einen Urteilsvorschlag zu unterbreiten (Art. 210 Abs. 1 Bst. c ZPO);
+- b) \* bei vermögensrechtlichen Streitigkeiten mit einem Streitwert bis zu 10'000 Franken einen Entscheidvorschlag zu unterbreiten (Art. 210 Abs. 1 Bst. c ZPO);
 - c) bei vermögensrechtlichen Streitigkeiten mit einem Streitwert bis zu 2'000 Franken auf Antrag der klagenden Partei ein Sachurteil zu fällen (Art. 212 ZPO).
 
 <sup>2</sup> Vorbehalten bleibt die Zuständigkeit:
@@ -188,12 +188,14 @@ CSW BO/Abl. 26/2010
 | 15.11.2013 | 01.06.2014 | Titel T1 | eingefügt | BO/Abl. 51/2013, 14/2014 |
 | 15.11.2013 | 01.06.2014 | Art. T1-1 | eingefügt | BO/Abl. 51/2013, 14/2014 |
 | 11.11.2016 | 01.01.2018 | Art. 8a | eingefügt | BO/Abl. 49/2016, 49/2017 |
+| 16.11.2023 | 01.01.2025 | Art. 3 Abs. 1, b) | geändert | RO/AGS 2024-095 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 11.02.2009 | 01.01.2011 | Erstfassung | BO/Abl. 26/2010 |
+| Art. 3 Abs. 1, b) | 16.11.2023 | 01.01.2025 | geändert | RO/AGS 2024-095 |
 | Art. 8a | 11.11.2016 | 01.01.2018 | eingefügt | BO/Abl. 49/2016, 49/2017 |
 | Art. 9a | 15.11.2013 | 01.06.2014 | eingefügt | BO/Abl. 51/2013, 14/2014 |
 | Titel T1 | 15.11.2013 | 01.06.2014 | eingefügt | BO/Abl. 51/2013, 14/2014 |

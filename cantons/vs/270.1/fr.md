@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "270.1"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/270.1/versions/2366/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/270.1/versions/3361/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18627"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application du code de procédure civile suisse
 
 (LACPC)
 
-du 11.02.2009 (état 01.01.2018)
+du 11.02.2009 (état 01.01.2025)
 
 Le Grand Conseil du canton du Valais
 
@@ -48,7 +48,7 @@ ordonne:
 <sup>1</sup> Le juge de commune est compétent pour:
 
 - a) tenter la conciliation (art. 201 al. 1 CPC);
-- b) soumettre une proposition de jugement dans les litiges patrimoniaux dont la valeur litigieuse ne dépasse pas 5'000 francs (art. 210 al. 1 let. c CPC);
+- b) \* soumettre une proposition de décision dans les litiges patrimoniaux dont la valeur litigieuse ne dépasse pas 10'000 francs (art. 210 al. 1 let. c CPC);
 - c) statuer au fond dans les litiges patrimoniaux dont la valeur litigieuse ne dépasse pas 2'000 francs, sur requête du demandeur (art. 212 CPC).
 
 <sup>2</sup> Demeurent réservées les compétences:
@@ -188,12 +188,14 @@ RCV BO/Abl. 26/2010
 | 15.11.2013 | 01.06.2014 | Titre T1 | introduit | BO/Abl. 51/2013, 14/2014 |
 | 15.11.2013 | 01.06.2014 | Art. T1-1 | introduit | BO/Abl. 51/2013, 14/2014 |
 | 11.11.2016 | 01.01.2018 | Art. 8a | introduit | BO/Abl. 49/2016, 49/2017 |
+| 16.11.2023 | 01.01.2025 | Art. 3 al. 1, b) | modifié | RO/AGS 2024-095 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 11.02.2009 | 01.01.2011 | première version | BO/Abl. 26/2010 |
+| Art. 3 al. 1, b) | 16.11.2023 | 01.01.2025 | modifié | RO/AGS 2024-095 |
 | Art. 8a | 11.11.2016 | 01.01.2018 | introduit | BO/Abl. 49/2016, 49/2017 |
 | Art. 9a | 15.11.2013 | 01.06.2014 | introduit | BO/Abl. 51/2013, 14/2014 |
 | Titre T1 | 15.11.2013 | 01.06.2014 | introduit | BO/Abl. 51/2013, 14/2014 |
