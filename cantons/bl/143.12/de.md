@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "143.12"
 title: "Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/248272/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/254643/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3164"
 format: "pdf"
 ---
@@ -15,12 +15,13 @@ format: "pdf"
 
 Dienstordnung
 der Volkswirtschafts- und Gesundheitsdirektion
-Vom 26. Juni 2018 (Stand 1. Juli 2023)
+Vom 26. Juni 2018 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 20 Abs. 4, § 21 Abs. 1 und § 24 Abs. 1 des Gesetzes vom
-28. September 20171) über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL) sowie § 4 Abs. 1 der Verordnung
-vom 19. Dezember 20172) zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft (Regierungs- und Verwaltungsorganisationsverordnung
-Basel-Landschaft, RVOV BL),
+gestützt auf § 20 Abs. 4, § 21 Abs. 1 und § 24 Abs. 1 des Gesetzes über die
+Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft,
+RVOG BL) vom 28. September 20171) sowie § 4 Abs. 1 der Verordnung zum
+Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft (Regierungs- und Verwaltungsorganisationsverordnung Basel-Landschaft, RVOV BL)
+vom 19. Dezember 20172),
 beschliesst:
 
 1 Die Direktion
@@ -37,16 +38,16 @@ Gesundheit.
 § 2
 Gliederung
 1
-Die Gliederung der Direktion in Dienststellen richtet sich nach § 11 der Verordnung vom 19. Dezember 20173) zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft.
+Die Gliederung der Direktion in Dienststellen richtet sich nach § 11 der Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft vom 19. Dezember 20173).
 § 3
 Führung
 1
 Die Direktionsvorsteherin oder der Direktionsvorsteher führt die Direktion in
 der Regel mit Leistungsaufträgen.
 
-1) GS 2017.083, SGS 140
-2) GS 2017.086, SGS 140.11
-3) GS 2017.086, SGS 140.11
+1) SGS 140
+2) SGS 140.11
+3) SGS 140.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -133,7 +134,7 @@ Die Befugnis zur Vergabe von Aufträgen richtet sich nach dem Reglement
 Gesundheitsdirektion4).
 2
 Die Befugnis zur Vergabe von Aufträgen für Beratungsdienstleistungen von
-über CHF 50'000 obliegt der Direktionsvorsteherin oder dem Direktionsvorsteher.
+über CHF 50'000.– obliegt der Direktionsvorsteherin oder dem Direktionsvorsteher.
 3
 Leistungsvereinbarungen und sonstige Verträge sind dem Generalsekretariat
 vor der Unterzeichnung zur rechtlichen Prüfung vorzulegen.
@@ -145,7 +146,7 @@ Antragsbefugnis
 1
 Die Befugnis, dem Regierungsrat Anträge zu unterbreiten, kommt der Direktionsvorsteherin oder dem Direktionsvorsteher zu.
 
-4) GS 2018.015, SGS 143.121
+4) SGS 143.121
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -240,17 +241,15 @@ Aufgaben
 Das AGI vollzieht sämtliche Aufgaben in den Fachbereichen Vermessung und
 Geoinformation, die dem Kanton durch eidgenössisches oder kantonales
 Recht sowie durch Regierungsratsbeschluss übertragen sind.
-2.6 Amt für Wald beider Basel (AfW beider Basel)
+2.6 Amt für Wald und Wild beider Basel (AfWW beider Basel) *
 § 17
 Organisation
 1
-Das AfW beider Basel gliedert sich neben einem allfälligen Stabsdienst in folgende Abteilungen:
-a.
-Fachbereiche;
-b.
-Kreisforstingenieure;
-c.
-Fachstelle Jagd und Fischerei.
+Das AfWW beider Basel gliedert sich neben einem allfälligen Stabsdienst in
+folgende Abteilungen: *
+a. * Fachdienste Wald;
+b. * Kreisdienste;
+c. * Wildtiere, Jagd und Fischerei.
 § 18
 Aufgaben
 1
@@ -293,7 +292,7 @@ sämtliche Aufgaben, die ihm durch eidgenössisches oder kantonales Recht sowie 
 Der Ebenrain ist in Zusammenarbeit mit dem Hochbauamt verantwortlich für
 die Verwaltung des Schlosses Ebenrain und die Pflege des Parks.
 3
-Der Ebenrain ist zuständige Registrierungsstelle gemäss Art. 7 der Tierseuchenverordnung (TSV) vom 27. Juni 19955).
+Der Ebenrain ist die zuständige Registrierungsstelle gemäss Art. 7 der Tierseuchenverordnung (TSV) vom 27. Juni 19955).
 2.8 Amt für Lebensmittelsicherheit und Veterinärwesen (ALV)
 § 21
 Organisation
@@ -348,8 +347,8 @@ GS 2018.048
 
 8
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -379,6 +378,56 @@ geändert
 
 GS 2023.039
 
+17.12.2024
+
+01.01.2025
+
+Titel 2.6
+
+geändert
+
+GS 2024.074
+
+17.12.2024
+
+01.01.2025
+
+§ 17 Abs. 1
+
+geändert
+
+GS 2024.074
+
+17.12.2024
+
+01.01.2025
+
+§ 17 Abs. 1, Bst. a.
+
+geändert
+
+GS 2024.074
+
+17.12.2024
+
+01.01.2025
+
+§ 17 Abs. 1, Bst. b.
+
+geändert
+
+GS 2024.074
+
+17.12.2024
+
+01.01.2025
+
+§ 17 Abs. 1, Bst. c.
+
+geändert
+
+GS 2024.074
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.048
@@ -387,10 +436,10 @@ GS 2018.048
 
 9
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -407,6 +456,56 @@ Erlass
 Erstfassung
 
 GS 2018.048
+
+Titel 2.6
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.074
+
+§ 17 Abs. 1
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.074
+
+§ 17 Abs. 1, Bst. a.
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.074
+
+§ 17 Abs. 1, Bst. b.
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.074
+
+§ 17 Abs. 1, Bst. c.
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.074
 
 § 19 Abs. 1, Bst. b.
 
