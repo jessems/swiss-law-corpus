@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.20"
 title: "Règlement relatif à l’adaptation des traitements au coût de la vie"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234525/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249876/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31527"
 format: "pdf"
 ---
@@ -21,8 +21,8 @@ des traitements au coût de la vie
 
 B 5 15.20
 
-du 20 décembre 2023
-(Entrée en vigueur : 1er janvier 2024)
+du 18 décembre 2024
+(Entrée en vigueur : 1er janvier 2025)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 2 et 14 de la loi concernant le traitement et les diverses prestations alloués aux membres du
@@ -30,7 +30,7 @@ personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers, 
 arrête :
 Art. 1
 Echelle des traitements
-L'échelle des traitements au 1er janvier 2024 est fixée conformément au tableau suivant :
+L'échelle des traitements au 1er janvier 2025 est fixée conformément au tableau suivant :
 Classe
 
 Minimum
@@ -226,7 +226,7 @@ fr.
 
 Art. 2
 Indice de référence
-L’indice de référence est celui de fin octobre 2023, soit 105,4 (base décembre 2020).
+L’indice de référence est celui de fin octobre 2024, soit 105,7 (base décembre 2020).
 Art. 3
 Heures supplémentaires
 Dans le cas où des heures supplémentaires effectuées lors des années précédentes doivent être versées à
@@ -234,10 +234,10 @@ des personnes ne travaillant plus au 1er janvier de l'année en cours, le montan
 précédente.
 Art. 4
 Clause abrogatoire
-Le règlement relatif à l'adaptation des traitements au coût de la vie, du 21 décembre 2022, est abrogé.
+Le règlement relatif à l'adaptation des traitements au coût de la vie, du 20 décembre 2023, est abrogé.
 Art. 5
 Entrée en vigueur
-Le présent règlement entre en vigueur le 1er janvier 2024.
+Le présent règlement entre en vigueur le 1er janvier 2025.
 
 RSG
 
@@ -253,8 +253,8 @@ d'adoption
 Entrée en
 vigueur
 
-20.12.2023
+18.12.2024
 
-01.01.2024
+01.01.2025
 
 Source SILGENEVE PUBLIC, 2
