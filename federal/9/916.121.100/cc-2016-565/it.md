@@ -4,8 +4,8 @@ sr: "916.121.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/565"
 title: "Ordinanza dell'UFAG del 16 settembre 2016 concernente la determinazione di periodi e termini nonché la liberazione di quantitativi parziali dei contingenti doganali per l'importazione di verdura e frutta fresche (Ordinanza sulla liberazione secondo l'OIEVFF)"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/565/20170101/it/xml/fedlex-data-admin-ch-eli-cc-2016-565-20170101-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/565/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2016-565-20250101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza dell’UFAG<br>concernente la determinazione di periodi e termini nonc
 
 (Ordinanza sulla liberazione secondo l’OIEVFF)
 
-del 16 settembre 2016 (Stato 1° gennaio 2017)
+del 16 settembre 2016 (Stato 1° gennaio 2025)
 
 L’Ufficio federale dell’agricoltura (UFAG),
 
@@ -59,65 +59,62 @@ Allegato 1
 
 # Periodi per le importazioni all’aliquota di dazio del contingente senza liberazione di quantitativi parziali dei contingenti doganali
 
-| Voce di tariffa | Periodo per le importazioni<br>all’aliquota di dazio del contingente senza liberazione di<br>quantitativi parziali dei contingenti doganali | Testo complementare |
+| Voce di tariffa | Periodo per le importazioni<br>all’aliquota di dazio del<br>contingente senza liberazione<br>di quantitativi parziali dei<br>contingenti doganali | Sottocategoria a cui si applica il periodo |
 |---|---|---|
-| 0702.0011 | 01.05.–10.06. |  |
-| 0702.0011 | 25.09.–20.10. |  |
-| 0702.0021 | 01.05.–13.06. |  |
-| 0702.0021 | 24.09.–20.10. |  |
-| 0702.0031 | 01.05.–31.05. |  |
-| 0702.0031 | 01.10.–20.10. |  |
-| 0702.0091 | 01.05.–31.05. |  |
-| 0702.0091 | 01.10.–20.10. |  |
+| 0702.0011 | 01.05.–20.05. |  |
+| ex 0702.0021 | 01.05.–31.05. | diversi dai pomodori peretti per sugo |
+| ex 0702.0021 | 07.10.–20.10. | diversi dai pomodori peretti per sugo |
+| 0702.0031 | 01.05.–07.05. |  |
+| 0702.0091 | 01.05.–07.05. |  |
 | 0703.1031 | 01.04.–30.10. |  |
 | 0703.1041 | 30.05.–15.05. |  |
 | 0703.1051 | 30.05.–06.06. |  |
 | ex 0703.1061 | 30.05.–15.05. | cipolle bianche, rotonde (cipolle argentate o perlate) con diametro non eccedente 35 mm |
-| ex 0703.1061 | 02.03.–15.05. | cipolle diverse dalle cipolle argentate o perlate |
-| ex 0703.1061 | 30.05.–31.05. | cipolle diverse dalle cipolle argentate o perlate |
+| ex 0703.1061 | 16.04.–15.05. | cipolle diverse dalle cipolle argentate o perlate |
+| ex 0703.1061 | 30.05.–06.06. | cipolle diverse dalle cipolle argentate o perlate |
 | 0703.1071 | 30.05.–06.06. |  |
-| 0703.9011 | 01.01.–15.02. |  |
-| 0703.9011 | 01.03.–30.04. |  |
-| 0703.9021 | 15.01.–15.02. |  |
+| 0703.9011 | 16.01.–15.02. |  |
+| 0703.9011 | 01.03.–30.06. |  |
+| 0703.9021 | 08.02.–15.02. |  |
 | 0703.9021 | 01.03.–04.03. |  |
 | 0704.1011 | 01.05.–30.11. |  |
 | 0704.1021 | 01.05.–30.11. |  |
+| 0704.1031 | 01.05.–12.05. |  |
+| 0704.1031 | 16.11.–30.11. |  |
 | 0704.1091 | 01.05.–09.05. |  |
 | 0704.1091 | 21.11.–30.11. |  |
 | 0704.2011 | 01.01.–31.01. |  |
 | 0704.2011 | 01.09.–08.09. |  |
-| 0704.9031 | 01.04.–15.03. |  |
-| 0704.9051 | 01.05.–12.05. |  |
-| 0704.9051 | 16.11.–30.11. |  |
-| 0704.9061 | 11.02.–01.03. |  |
+| 0704.9031 | 01.04.–30.04. |  |
+| 0704.9031 | 16.12.-15.03. |  |
 | 0704.9061 | 10.04.–14.04. |  |
-| 0704.9064 | 10.04.–01.03. |  |
+| 0704.9064 | 01.11.–01.03. |  |
 | 0704.9071 | 15.03.–27.03. |  |
 | 0704.9071 | 26.11.–15.12. |  |
-| 0704.9081 | 25.05.–10.05. |  |
+| 0704.9081 | 25.05.–30.09. |  |
+| 0704.9081 | 16.02.-10.05. |  |
 | 0705.1118 | 01.03.–14.04. |  |
 | 0705.1118 | 16.11.–31.12. |  |
-| 0705.1121 | 01.03.–11.03. |  |
-| 0705.1121 | 09.12.–31.12. |  |
+| 0705.1121 | 16.12.–31.12. |  |
 | 0705.1198 | 08.12.–10.12. |  |
-| ex 0705.1911 | 01.03.–17.03. | di peso non eccedente 160 grammi il pezzo (lattuga romana nana) |
+| ex 0705.1911 | 01.03.–14.04. | di peso non eccedente 160 grammi il pezzo (lattuga romana nana) |
 | ex 0705.1911 | 18.11.–20.12. | di peso non eccedente 160 grammi il pezzo (lattuga romana nana) |
 | ex 0705.1911 | 01.03.–17.03. | diversa dalla lattuga romana nana |
 | ex 0705.1911 | 18.11.–20.12. | diversa dalla lattuga romana nana |
 | 0705.1921 | 01.03.–09.03. |  |
-| 0705.1931 | 01.03.–06.03. |  |
-| 0705.1941 | 01.03.–06.03. |  |
+| 0705.1931 | 02.12.-20.12. |  |
+| 0705.1941 | 02.12.-20.12. |  |
 | 0705.1951 | 01.03.–20.12. |  |
-| 0705.2111 | 01.05.–20.05. |  |
+| 0705.2111 | 16.05.–20.05. |  |
 | 0705.2111 | 01.10.–31.10. |  |
 | 0705.2911 | 10.03.–30.04. |  |
 | 0705.2911 | 27.11.–10.12. |  |
 | 0705.2921 | 01.04.–19.04. |  |
 | 0705.2921 | 27.11.–10.12. |  |
 | 0705.2931 | 30.03.–15.03. |  |
+| 0705.2941 | 30.03.-14.05. |  |
 | 0705.2951 | 01.03.–31.05. |  |
 | 0705.2961 | 01.03.–20.12. |  |
-| 0705.2971 | 01.02.–15.02. |  |
 | 0706.1011 | 25.05.–31.05. |  |
 | 0706.1021 | 25.05.–31.05. |  |
 | ex 0706.1031 | 01.02.–15.01. | rape «teltower» |
@@ -128,10 +125,10 @@ Allegato 1
 | ex 0706.9061 | 10.02.–10.01. | rapanelli a candela |
 | ex 0706.9061 | 01.01.–10.01. | diversi dai rapanelli a candela |
 | ex 0706.9061 | 10.02.–02.03. | diversi dai rapanelli a candela |
-| 0707.0011 | 15.04.–11.05. |  |
+| 0707.0011 | 15.04.–20.04. |  |
 | 0707.0011 | 09.10.–20.10. |  |
-| 0707.0021 | 15.04.–11.05. |  |
-| 0707.0021 | 21.09.–20.10. |  |
+| 0707.0021 | 15.04.–20.04. |  |
+| 0707.0021 | 09.10.–20.10. |  |
 | 0707.0031 | 15.04.–20.10. |  |
 | 0707.0041 | 15.04.–20.10. |  |
 | 0708.1011 | 20.05.–15.08. |  |
@@ -145,29 +142,29 @@ Allegato 1
 | 0708.9081 | 01.06.–31.10. |  |
 | 0709.2011 | 01.05.–15.06. |  |
 | ex 0709.3011 | 01.06.–15.10. | melanzane cosiddette «d’oltremare» (arrotondate, della grandezza di circa una ciliegia) |
-| ex 0709.3011 | 01.06.–16.06. | diverse dalle melanzane cosiddette «d’oltremare» |
-| ex 0709.3011 | 26.09.–15.10. | diverse dalle melanzane cosiddette «d’oltremare» |
+| ex 0709.3011 | 09.10.–15.10. | diverse dalle melanzane cosiddette «d’oltremare» |
 | 0709.4011 | 01.05.–19.05. |  |
 | 0709.4011 | 20.12.–31.12. |  |
 | 0709.4021 | 01.05.–19.05. |  |
 | 0709.4021 | 20.12.–31.12. |  |
 | 0709.4091 | 15.01.–31.12. |  |
-| 0709.7011 | 15.02.–13.03. |  |
+| 0709.7011 | 15.02.–06.03. |  |
 | 0709.7011 | 29.11.–15.12. |  |
 | 0709.9120 | 01.06.–31.10. |  |
+| ex 0709.9320 | 20.04.–30.10. | zucchine con fiore |
+| ex 0709.9320 | 20.04.–09.05. | diverse dalle zucchine con fiore |
+| ex 0709.9320 | 04.10.–30.10. | diverse dalle zucchine con fiore |
 | 0709.9918 | 01.10.–10.03. |  |
 | 0709.9921 | 01.05.–09.05. |  |
 | 0709.9921 | 23.11.–15.12. |  |
 | 0709.9931 | 10.03.–29.03. |  |
-| ex 0709.9941 | 15.03.–31.03. | riccio |
+| 0709.9931 | 22.06.-30.06. |  |
+| ex 0709.9941 | 15.03.–14.04. | riccio |
 | ex 0709.9941 | 13.12.–31.12. | riccio |
-| ex 0709.9941 | 15.03.–31.03. | diverso da quello riccio |
+| ex 0709.9941 | 15.03.–14.04. | diverso da quello riccio |
 | ex 0709.9941 | 13.12.–31.12. | diverso da quello riccio |
-| ex 0709.9951 | 20.04.–30.10. | zucchine con fiore |
-| ex 0709.9951 | 20.04.–09.05. | diverse dalle zucchine con fiore |
-| ex 0709.9951 | 04.10.–30.10. | diverse dalle zucchine con fiore |
-| 0709.9961 | 01.03.–16.03. |  |
-| 0709.9961 | 18.11.–15.12. |  |
+| 0709.9961 | 01.03.–06.03. |  |
+| 0709.9961 | 01.12.–15.12. |  |
 | ex 0808.3022 | 01.07.–31.03. | pere nashi |
 | ex 0808.3032 | 01.07.–31.03. | pere nashi |
 | 0808.4022 | 01.07.–31.03. |  |
@@ -186,4 +183,4 @@ Allegato 2
 
 [^1]: RS 916.121.10
 [^2]: RS 916.01
-[^3]: [RU 2000 394, 2001 452, 2004 4393, 2006 3313, 2010 4593, 2011 5403]
+[^3]: [RU 2000 394; 2001 452; 2004 4393; 2006 3313; 2010 4593; 2011 5403]
