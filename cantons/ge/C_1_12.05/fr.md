@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 12.05"
 title: "Règlement sur la pédagogie spécialisée"
 lang: "fr"
-version: "2024-02-27"
-source: "https://www.lexfind.ch/tolv/235888/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249883/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33508"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 12.05: Règlement sur la pédagogie spécialisée (RPSpéc)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 février 2024
+Dernières modifications au 1er janvier 2025
 
 Règlement sur la pédagogie
 spécialisée
@@ -84,9 +84,9 @@ personnel soignant du canton.
 3 Il est évalué et mis à jour tous les 4 ans par le département de l'instruction publique, de la formation et de la
 jeunesse, qui le soumet pour validation au Conseil d'Etat. Le Conseil d'Etat informe le Grand Conseil par un
 rapport divers sur le plan cantonal de pédagogie spécialisée.
-4 L'office de l'enfance et de la jeunesse, l'office médico-pédagogique, les directions générales de l'enseignement
-régulier et le service de la recherche en éducation fournissent les éléments nécessaires et contribuent à
-l'élaboration du plan cantonal de pédagogie spécialisée.
+4 L'office cantonal de l'enfance et de la jeunesse, l'office médico-pédagogique, les directions générales de
+l'enseignement régulier et le service de la recherche en éducation fournissent les éléments nécessaires et
+contribuent à l'élaboration du plan cantonal de pédagogie spécialisée. (4)
 
 Chapitre II
 
@@ -100,15 +100,13 @@ de l'application du présent règlement.
 3 Il veille à la coordination et à la collaboration des offices, directions générales, directions d'établissements
 scolaires, structures et prestataires mentionnés dans le présent règlement.
 Art. 7
-Office de l’enfance et de la jeunesse
-1 L'office de l'enfance et de la jeunesse, soit pour lui la direction de la coordination des prestations déléguées
-et de la surveillance, est l'autorité compétente pour :
+Office cantonal de l'enfance et de la jeunesse(4)
+1 L'office cantonal de l'enfance et de la jeunesse est l'autorité compétente pour :(4)
 a) accréditer et évaluer les prestataires de pédagogie spécialisée soumis à accréditation;
 b) reconnaître les structures d’évaluation des besoins de pédagogie spécialisée au sens de l’article 10;
 c) surveiller les structures à caractère résidentiel publiques de pédagogie spécialisée. (1)
 Service de la pédagogie spécialisée
-2 Le service de la pédagogie spécialisée est rattaché à la direction de la coordination des prestations déléguées
-et de la surveillance.
+2 Le service de la pédagogie spécialisée est rattaché à l'office cantonal de l'enfance et de la jeunesse. (4)
 3 Il est l'autorité compétente chargée de l’octroi des mesures de pédagogie spécialisée et de la désignation des
 prestataires.
 4 Il veille à l'application de la procédure d’évaluation des besoins et met en œuvre la procédure d'octroi telles
@@ -137,11 +135,11 @@ intercantonal sur la collaboration dans le domaine de la pédagogie spécialisé
 Scolarité à domicile d'élèves à besoins éducatifs particuliers ou handicapés
 5 Conformément aux articles 37 et 40 de la loi sur l'instruction publique, du 17 septembre 2015, les élèves à
 besoins éducatifs particuliers ou handicapés peuvent, sur demande de leurs représentants légaux à l'autorité
+scolaire concernée, être scolarisés à domicile, à condition d'avoir fait l'objet au préalable d'une procédure
+d'évaluation standardisée et d'un octroi d'une mesure d'enseignement spécialisé, tels que prévus par les
 Source SILGENEVE PUBLIC, 2
 
 rsGE C 1 12.05: Règlement sur la pédagogie spécialisée (RPSpéc)
-scolaire concernée, être scolarisés à domicile, à condition d'avoir fait l'objet au préalable d'une procédure
-d'évaluation standardisée et d'un octroi d'une mesure d'enseignement spécialisé, tels que prévus par les
 dispositions du présent règlement. La scolarisation à domicile est autorisée si elle garantit une instruction
 conforme au plan d'études romand adaptée aux besoins de l'élève et à ses capacités d'apprentissage.
 6 Le suivi de la scolarité des élèves à besoins éducatifs particuliers ou handicapés au bénéfice d'une mesure
@@ -171,7 +169,7 @@ Conseil et soutien
 de l'enfant ou du jeune concerné, ainsi qu'auprès de son entourage, par des intervenantes ou intervenants
 pourvus d'une formation spécifique appropriée. Cette prestation ne fait pas l'objet d’un octroi par l’autorité
 compétente et est mise en place par le lieu de prise en charge, notamment au titre de mesure transitoire en
-l'attente d'une décision d'octroi de prestation de soutien individuel par l'autorité compétente.
+l'attente d'une décision d'octroi de prestation de soutien individuel par l'autorité compétente .
 3 Les structures d’accueil préscolaire peuvent faire appel à des prestataires publics ou privés pour cette
 prestation.
 Education précoce spécialisée
@@ -192,24 +190,23 @@ thérapeutiques et de soutien.
 Soutien spécialisé en enseignement régulier
 8 Cette prestation de soutien à un enfant ou un jeune en classe régulière comprend notamment le soutien
 pédagogique de l’enseignement spécialisé et le soutien par des interprètes en langue des signes française, par
-des codeurs en langage parlé complété et par des spécialistes du soutien en basse vision .
+des codeurs en langage parlé complété et par des spécialistes du soutien en basse vision.
 Enseignement spécialisé
-9 En vertu de l'article 2, alinéa 2, cette prestation intervient subsidiairement aux mesures visées aux alinéas 4
-à 8 du présent article.
+9 En vertu de l'article 2, alinéa 3, cette prestation intervient subsidiairement aux mesures visées aux alinéas 4
+à 8 du présent article.(4)
 10 Cette prestation comprend l'enseignement et l'éducation adaptés aux besoins de l'enfant ou du jeune
 concerné. A cette fin, si nécessaire, elle comprend également la prestation de conseil et de soutien dans les
 domaines de la logopédie, de la psychomotricité et de la psychologie. Elle est dispensée en structure
 d'enseignement spécialisé, soit en classe intégrée au sein d'un établissement régulier ou en école de pédagogie
 spécialisée.
+11 Sous réserve de l'application de la loi sur l'accueil à journée continue, du 22 mars 2019, la prestation
+d'enseignement spécialisé comprend l'accès aux repas pour l'enfant ou le jeune concerné.
 Source SILGENEVE PUBLIC, 3
 
 rsGE C 1 12.05: Règlement sur la pédagogie spécialisée (RPSpéc)
-11 Sous
-
-réserve de l'application de la loi sur l'accueil à journée continue, du 22 mars 2019, la prestation
-d'enseignement spécialisé comprend l'accès aux repas pour l'enfant ou le jeune concerné.
 Prise en charge à caractère résidentiel
 12 Cette prestation comprend l'hébergement, les repas, l'encadrement et les soins pour un enfant ou un jeune
+
 qui, pour diverses raisons, ne peut vivre dans le cadre familial.
 Transports
 13 Cette prestation vise à garantir l'accès aux autres prestations de pédagogie spécialisée. Elle comprend
@@ -243,8 +240,8 @@ octroi est réglé par voie de directive.
 Art. 13
 Prestataires
 1 Les prestations de pédagogie spécialisées sont dispensées par l'office médico-pédagogique ou par les
-organismes accrédités par la direction de la coordination des prestations déléguées et de la surveillance, à
-l'exception de la prestation visée à l'alinéa 2.
+organismes accrédités par l'office cantonal de l'enfance et de la jeunesse, à l'exception de la prestation visée à
+l'alinéa 2.(4)
 2 La prestation de transport peut être fournie par d'autres prestataires que ceux mentionnés à l'alinéa 1.
 
 Chapitre IV
@@ -265,15 +262,14 @@ Responsable de la procédure d'évaluation des besoins individuels
 1 La ou le responsable chargé de la conduite de la procédure d'évaluation des besoins individuels telle que
 définie dans le présent chapitre (ci-après : responsable d'évaluation) est le professionnel responsable du lieu
 principal de prise en charge de l’enfant ou du jeune. Demeurent réservées les situations visées à l'alinéa 3.
-2 La ou le responsable d’évaluation est reconnu par la direction de la coordination des prestations déléguées et
-de la surveillance si elle ou il bénéficie personnellement des qualifications et compétences cumulatives décrites
-ci-dessous, ou si elle ou il collabore avec d'autres professionnelles ou professionnels disposant desdites
-qualifications et compétences :
+2 La ou le responsable d'évaluation est reconnu par l'office cantonal de l'enfance et de la jeunesse si elle ou il
+bénéficie personnellement des qualifications et compétences cumulatives décrites ci-dessous, ou si elle ou il
+collabore avec d'autres professionnelles ou professionnels disposant desdites qualifications et compétences :(4)
+a) formation de niveau du degré tertiaire A reconnue par le canton, la Confédération ou la Conférence suisse
+des directeurs cantonaux de l’instruction publique;
 Source SILGENEVE PUBLIC, 4
 
 rsGE C 1 12.05: Règlement sur la pédagogie spécialisée (RPSpéc)
-a) formation de niveau du degré tertiaire A reconnue par le canton, la Confédération ou la Conférence suisse
-des directeurs cantonaux de l’instruction publique;
 b) expérience des pratiques d’évaluation ou de diagnostic auprès d'enfants ou de jeunes à besoins éducatifs
 particuliers ou handicapés;
 c) connaissance des fondements et de la structure de la « procédure d'évaluation standardisée pour la
@@ -331,16 +327,15 @@ a) l’enfant ou le jeune n’a pas encore été scolarisé à l'école publique
 ou connaît une aggravation brusque et imprévisible de sa situation en raison d’un accident ou d’une
 maladie;
 b) le bon développement cognitif et social de l’enfant ou du jeune est sévèrement compromis.
-
+3 Pour un cas d'urgence, la ou le responsable d'évaluation constitue le dossier d’évaluation avec les éléments
+dont elle ou il dispose immédiatement, provenant notamment des parents ou d'autres professionnelles ou
+professionnels impliqués, et le transmet au service de la pédagogie spécialisée dans les plus brefs délais.
 Source SILGENEVE PUBLIC, 5
 
 rsGE C 1 12.05: Règlement sur la pédagogie spécialisée (RPSpéc)
-3 Pour un cas d'urgence, la ou le responsable d'évaluation constitue le dossier d’évaluation avec les éléments
-
-dont elle ou il dispose immédiatement, provenant notamment des parents ou d'autres professionnelles ou
-professionnels impliqués, et le transmet au service de la pédagogie spécialisée dans les plus brefs délais.
 Continuité de la prestation
 4 La continuité de la prestation de pédagogie spécialisée est assurée pour un enfant ou un jeune nouvellement
+
 arrivé à Genève et préalablement au bénéfice d'une mesure de pédagogie spécialisée, à condition qu'elle soit
 prévue dans le présent règlement et après évaluation de la situation et décision par les autorités compétentes.
 5 La ou le responsable d'évaluation constitue le dossier d’évaluation avec les éléments qui lui sont transmis par
@@ -393,21 +388,22 @@ travers d'un dossier d'évaluation et de ses annexes. Dans ce cadre, les parents
 entendus par la commission.
 Nomination et composition
 4 La commission est composée de 6 membres, soit :
-a) une représentante ou un représentant de la direction de la coordination des prestations déléguées et de
-la surveillance de l'office de l'enfance et de la jeunesse, qui la préside;
+a) une représentante ou un représentant du service de la pédagogie spécialisée, qui la préside; (4)
 b) une ou un pédagogue de la direction générale de l'enseignement obligatoire;
 c) une ou un pédagogue de la direction générale de l'enseignement secondaire II;
 d) une ou un pédagogue de l'office médico-pédagogique;
 e) une ou un thérapeute de l'office médico-pédagogique;
-Source SILGENEVE PUBLIC, 6
-
-rsGE C 1 12.05: Règlement sur la pédagogie spécialisée (RPSpéc)
 f) une représentante ou un représentant d'une organisation se vouant statutairement à la défense des droits
 des personnes à besoin éducatif particulier ou handicapées.
 5 Les membres sont nommés par le Conseil d’Etat. Il est procédé à la désignation d’une suppléante ou d’un
 suppléant pour chaque membre.
 Fonctionnement
-6 La commission se réunit en séance plénière en principe une fois par semaine, sur convocation de sa
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 12.05: Règlement sur la pédagogie spécialisée (RPSpéc)
+6 La
+
+commission se réunit en séance plénière en principe une fois par semaine, sur convocation de sa
 présidente ou de son président.
 7 Dans le cadre de l’organisation des travaux de la commission, la présidente ou le président prend en compte
 le caractère urgent des situations individuelles qui sont soumises pour analyse à la commission.
@@ -464,15 +460,15 @@ service de la pédagogie spécialisée le projet éducatif individualisé de l'e
 a) le projet de scolarité de l'enfant ou du jeune validé par la ou le responsable du suivi de la scolarité de ce
 dernier;
 b) la position des parents, soit leur participation et leur accord ou leur désaccord sur le contenu.
-Source SILGENEVE PUBLIC, 7
-
-rsGE C 1 12.05: Règlement sur la pédagogie spécialisée (RPSpéc)
 3 Le service de la pédagogie spécialisée fonde sa décision sur la base du dossier d'évaluation existant composé
-
 des éléments visés à l'alinéa 2.
 4 Les articles 21, alinéas 2 à 5, et 22 à 24 sont applicables à la procédure de réévaluation.
 Art. 27
+
 Passage d’une structure de pédagogie spécialisée à une institution pour adultes
+Source SILGENEVE PUBLIC, 7
+
+rsGE C 1 12.05: Règlement sur la pédagogie spécialisée (RPSpéc)
 Lorsque le jeune est accueilli à terme dans une institution pour adultes, une période de transition peut être
 aménagée au cours de laquelle il fréquente déjà l’institution pour adultes, à condition que les mesures de
 pédagogie spécialisée dont il a besoin soient toujours délivrées jusqu'à ses 20 ans.
@@ -503,8 +499,8 @@ Section 1A(1)
 Structures à caractère résidentiel publiques de pédagogie spécialisée
 
 Art. 28A(1) Surveillance
-1 Les structures à caractère résidentiel publiques de pédagogie spécialisée sont surveillées par la direction de
-la coordination des prestations déléguées et de la surveillance.
+1 Les structures à caractère résidentiel publiques de pédagogie spécialisée sont surveillées par le service
+d'autorisation et de surveillance des lieux de placement de l'office cantonal de l'enfance et de la jeunesse.(4)
 2 Cette surveillance a lieu aussi souvent que nécessaire mais au moins une fois tous les 2 ans.
 3 Une directive du département fixe les conditions d'accueil des enfants et les conditions de fonctionnement de
 la structure.
@@ -528,25 +524,24 @@ surplus respecter les dispositions cantonales relatives au déroulement du parco
 vigueur au sein des écoles publiques genevoises.
 3 Les structures à caractère résidentiel subventionnées doivent en outre répondre aux conditions applicables
 aux institutions visées par l'ordonnance fédérale sur le placement d'enfants, du 19 octobre 1977.
-4 La demande d'accréditation est adressée par écrit à la direction de la coordination des prestations déléguées
-et de la surveillance par la responsable ou le responsable de la structure.
-5 La direction de la coordination des prestations déléguées et de la surveillance délivre l'accréditation à la
-responsable ou au responsable de la structure.
+4 La demande d'accréditation est adressée par écrit au service d'autorisation et de surveillance des lieux de
+placement de l'office cantonal de l'enfance et de la jeunesse.(4)
+5 Le service d'autorisation et de surveillance des lieux de placement de l'office cantonal de l'enfance et de la
+jeunesse délivre l'accréditation à la responsable ou au responsable de la structure.(4)
 6 Les détails des conditions et de la procédure d’accréditation sont réglés par voie de directive.
-Art. 30
-Evaluation périodique
-La direction de la coordination des prestations déléguées et de la surveillance s'assure régulièrement que les
-conditions dont dépend l'accréditation des structures d'enseignement spécialisé ou à caractère résidentiel
-subventionnées sont respectées, notamment au moyen de visites périodiques.
-Art. 31
+Art. 30(4) Evaluation périodique
+Le service d'autorisation et de surveillance des lieux de placement de l'office cantonal de l'enfance et de la
+jeunesse s'assure régulièrement que les conditions dont dépend l'accréditation des structures d'enseignement
+spécialisé ou à caractère résidentiel subventionnées sont respectées, notamment au moyen de visites
+périodiques.
+Art. 31(4) Retrait de l'accréditation
+Le service d'autorisation et de surveillance des lieux de placement de l'office cantonal de l'enfance et de la
+jeunesse peut suspendre, retirer ou modifier l'accréditation pour des motifs d'intérêt public, notamment lorsque
+les conditions de sa délivrance ne sont plus réalisées.
 
-Retrait de l'accréditation
 Source SILGENEVE PUBLIC, 8
 
 rsGE C 1 12.05: Règlement sur la pédagogie spécialisée (RPSpéc)
-La direction de la coordination des prestations déléguées et de la surveillance peut suspendre, retirer ou
-modifier l'accréditation pour des motifs d'intérêt public, notamment lorsque les conditions de sa délivrance ne
-sont plus réalisées.
 
 Section 3
 
@@ -562,13 +557,12 @@ l’instruction publique ou d’un master en psychomotricité délivré par la H
 b) être au bénéfice d'une autorisation de pratiquer délivrée par le département chargé de la santé;
 c) avoir une pratique de 2 ans au taux minimal de 50% dans un canton ayant adhéré à la convention scolaire
 romande, du 21 juin 2007.
-2 La demande d'accréditation est adressée à la direction de la coordination des prestations déléguées et de la
-surveillance par la ou le prestataire concerné.
-Art. 33
-Retrait de l'accréditation
-La direction du pôle de coordination des prestations déléguées et de la surveillance peut suspendre, retirer ou
-modifier l'accréditation, notamment lorsque les conditions de sa délivrance ne sont pas réalisées ou que la ou
-le logopédiste ou la ou le thérapeute en psychomotricité a contrevenu de façon grave aux devoirs de sa fonction.
+2 La demande d'accréditation est adressée au service de la pédagogie spécialisée par la ou le prestataire
+concerné.(4)
+Art. 33(4) Retrait de l'accréditation
+Le service de la pédagogie spécialisée peut suspendre, retirer ou modifier l'accréditation, notamment lorsque
+les conditions de sa délivrance ne sont pas réalisées ou que la ou le logopédiste ou la ou le thérapeute en
+psychomotricité a contrevenu de façon grave aux devoirs de sa fonction.
 
 Chapitre VIII
 
@@ -613,13 +607,13 @@ Art. 38
 Collaboration
 1 Les autorités mentionnées aux articles 6 à 10, les prestataires mentionnés aux articles 13 et 15, ainsi que la
 commission visée à l’article 22, collaborent entre eux, se concertent et se coordonnent autant que cela est
-Source SILGENEVE PUBLIC, 9
-
-rsGE C 1 12.05: Règlement sur la pédagogie spécialisée (RPSpéc)
 nécessaire à l’accomplissement de leurs tâches respectives. Ils se transmettent les documents et
 renseignements utiles et nécessaires.
 2 Dans le cadre du passage d’un jeune d’une structure de pédagogie spécialisée dans une institution pour
 adultes au sens de l’article 27 du présent règlement, les prestataires des mesures octroyées et les institutions
+Source SILGENEVE PUBLIC, 9
+
+rsGE C 1 12.05: Règlement sur la pédagogie spécialisée (RPSpéc)
 pour adultes collaborent et échangent les renseignements utiles et nécessaires afin de garantir la continuité de
 la prise en charge du jeune.
 3 Afin de permettre la continuité des prestations en faveur d’un enfant ou d’un jeune à destination ou en
@@ -673,8 +667,8 @@ Education précoce spécialisée
 Les tarifs applicables aux prestations d'éducation précoce spécialisée sont les suivants :
 Education précoce spécialisée en milieu préscolaire :
 – par mois et par enfant (12 fois par an) pour au
-1 932 fr.
 moins 7 séances de 60 minutes
+1 932 fr.
 Education précoce spécialisée en milieu scolaire :
 – par mois et par enfant (10 fois par an) pour au
 2 318 fr.
@@ -682,16 +676,19 @@ moins 9 périodes scolaires de 45 ou 50 minutes
 
 Annexe II
 Logopédie et Psychomotricité
-Source SILGENEVE PUBLIC, 10
-
-rsGE C 1 12.05: Règlement sur la pédagogie spécialisée (RPSpéc)
 Les tarifs applicables aux prestations de logopédie et psychomotricité sont les suivants :
 a) Evaluation initiales comprenant 3 séances
 individuelles
 400 fr.
-b) Réévaluation
+Source SILGENEVE PUBLIC, 10
+
+rsGE C 1 12.05: Règlement sur la pédagogie spécialisée (RPSpéc)
+b)
+c)
+
+Réévaluation
 100 fr.
-c) Séances individuelles selon la durée :
+Séances individuelles selon la durée :
 – 60 minutes
 130 fr.
 – 45 minutes
@@ -715,8 +712,8 @@ enfant
 – séance de 60 minutes, par enfant
 45 fr.
 – séance exceptionnelle de 75 minutes, par
-56,25 fr.
 enfant
+56,25 fr.
 – groupe de 4 enfants :
 – séance de 45 minutes, par enfant
 26,25 fr.
@@ -728,8 +725,8 @@ enfant
 e) Séances de groupe animées par 2 thérapeutes :
 – groupe de 4 enfants :
 – séance de 45 minutes, par enfant et par
-48,75 fr.
 thérapeute
+48,75 fr.
 – séance de 60 minutes, par enfant et par
 65 fr.
 thérapeute
@@ -738,8 +735,8 @@ enfant et par thérapeute
 81,25 fr.
 – groupe de 5 ou 6 enfants :
 – séance de 45 minutes, par enfant et par
-thérapeute
 33,75 fr.
+thérapeute
 – séance de 60 minutes, par enfant et par
 thérapeute
 45 fr.
@@ -762,19 +759,19 @@ complété (LPC) et par des spécialistes du soutien en
 basse vision :
 – séance de 60 minutes
 100 fr.
-Source SILGENEVE PUBLIC, 11
-
-rsGE C 1 12.05: Règlement sur la pédagogie spécialisée (RPSpéc)
 
 Annexe IV
 Transports
+Source SILGENEVE PUBLIC, 11
+
+rsGE C 1 12.05: Règlement sur la pédagogie spécialisée (RPSpéc)
 Les tarifs maximaux applicables aux prestations de transport sont les suivants :
 Trajet de 60 minutes en transport collectif (3 à
-118 fr. HTVA
 8 élèves)
+118 fr. HTVA
 Trajet de 60 minutes en transport semi-collectif
-(2 élèves)
 66,50 fr. HTVA
+(2 élèves)
 Trajet de 60 minutes en transport individuel (1
 élève)
 45 fr. HTVA
@@ -791,6 +788,9 @@ n.t. : chap. VII
 (15/3a)
 3. n.t. : rectification selon 7C/1, B 2 05
 (15/3a)
+4. n.t. : 5/4, 7 (note), 7/1 phr. 1, 7/2, 11/9,
+13/1, 15/2 phr. 1, 22/4a, 28A/1, 29/4,
+29/5, 30, 31, 32/2, 33
 
 Date
 d'adoption
@@ -813,5 +813,9 @@ vigueur
 27.02.2024
 
 27.02.2024
+
+18.12.2024
+
+01.01.2025
 
 Source SILGENEVE PUBLIC, 12
