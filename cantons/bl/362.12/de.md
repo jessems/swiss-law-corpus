@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.12"
 title: "Verordnung über die Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/248473/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/252459/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2669"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Prämienverbilligung in der
 Krankenpflegeversicherung
 (Prämienverbilligungsverordnung, PVV)
-Vom 12. November 2002 (Stand 1. Januar 2024)
+Vom 12. November 2002 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf die §§ 2 Abs. 1, 8a Abs. 2, 9 Abs. 5 Bst. b, 11 Abs. 3, 13 Abs. 2
 sowie 15 Abs. 1 des Einführungsgesetzes vom 25. März 19961) zum Bundesgesetz über die Krankenversicherung (EG KVG), *
@@ -79,9 +79,9 @@ Die Meldungen gemäss Abs. 2 und 3 erfolgen unter Angabe der Sozialversicherungs
 Richtprämie (§ 8a Abs. 2 EG KVG)
 1
 Die Richtprämie beträgt: *
-a. * CHF 340.– im Monat für Erwachsene;
-b. * CHF 293.– im Monat für junge Erwachsene;
-c. * CHF 151.– im Monat für Kinder.
+a. * CHF 364.– im Monat für Erwachsene;
+b. * CHF 307.– im Monat für junge Erwachsene;
+c. * CHF 157.– im Monat für Kinder.
 1bis
 …*
 1ter
@@ -476,8 +476,8 @@ GS 34.0694
 
 10
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -874,7 +874,7 @@ GS 34.0694
 362.12
 
 11
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1301,7 +1301,7 @@ GS 34.0694
 362.12
 
 12
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1511,6 +1511,36 @@ geändert
 
 GS 2023.109
 
+10.12.2024
+
+01.01.2025
+
+§ 5 Abs. 1, Bst. a.
+
+geändert
+
+GS 2024.069
+
+10.12.2024
+
+01.01.2025
+
+§ 5 Abs. 1, Bst. b.
+
+geändert
+
+GS 2024.069
+
+10.12.2024
+
+01.01.2025
+
+§ 5 Abs. 1, Bst. c.
+
+geändert
+
+GS 2024.069
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0694
@@ -1519,10 +1549,10 @@ GS 34.0694
 
 13
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1720,6 +1750,16 @@ geändert
 
 GS 2023.109
 
+§ 5 Abs. 1, Bst. a.
+
+10.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.069
+
 § 5 Abs. 1, Bst. b.
 
 27.10.2015
@@ -1770,6 +1810,16 @@ geändert
 
 GS 2023.109
 
+§ 5 Abs. 1, Bst. b.
+
+10.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.069
+
 § 5 Abs. 1, Bst. c.
 
 27.10.2015
@@ -1809,6 +1859,16 @@ GS 2022.109
 geändert
 
 GS 2023.109
+
+§ 5 Abs. 1, Bst. c.
+
+10.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.069
 
 § 5 Abs. 1bis
 
@@ -1880,6 +1940,23 @@ geändert
 
 GS 2019.061
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0694
+
+362.12
+
+14
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 7 Abs. 1
 
 18.12.2018
@@ -1909,23 +1986,6 @@ GS 2018.083
 eingefügt
 
 GS 2018.083
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0694
-
-362.12
-
-14
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 7 Abs. 1, Bst. c.
 
@@ -2307,6 +2367,23 @@ geändert
 
 GS 2018.083
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0694
+
+362.12
+
+15
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 14c Abs. 2
 
 19.09.2017
@@ -2336,23 +2413,6 @@ GS 2018.083
 totalrevidiert
 
 GS 37.775
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0694
-
-362.12
-
-15
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 15
 
