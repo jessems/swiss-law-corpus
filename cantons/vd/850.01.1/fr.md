@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.01.1"
 title: "RÈGLEMENT d'application de la loi sur l'organisation et le financement de la politique sociale"
 lang: "fr"
-version: "2011-04-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a69d97dc-3a2c-420e-9b5f-43cf6112ec13/html"
+version: "2025-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/850.01.1?id=6a22b787-e2cf-4261-9381-8fe922c1b878"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19853"
 format: "portal-html"
 ---
@@ -146,13 +146,13 @@ la participation cantonale aux coûts du service de l'emploi et des mesures rela
 - les remboursements, quels qu'en soient le motif et la provenance ;
 - ...
 
-# Chapitre III Facturation aux communes[^12]
+# Chapitre III Participation à la cohésion sociale[^12]
 
-###### Art. 9 Compétences (Art. 17 LOF)[^13]
+###### Art. 9 ...[^13]
 
-<sup>1</sup> La facturation aux communes des dépenses liées à la répartition financière est gérée par le Secrétariat général du département.
+<sup>1</sup> ...
 
-<sup>2</sup> Les communes reçoivent au plus tard le 30 septembre les chiffres provisoires concernant la participation communale aux charges cantonales nettes de l'année suivante, sur la base de la version budgétaire la plus récente adoptée par le Conseil d'Etat.
+<sup>2</sup> ...
 
 ###### Art. 10 Modalités (Art. 17 LOF)[^14]
 
@@ -160,17 +160,21 @@ la participation cantonale aux coûts du service de l'emploi et des mesures rela
 
 <sup>2</sup> La contribution globale des communes est déterminée par les dépenses de l'exercice en cours. Le Conseil en est informé.
 
-<sup>3</sup> Les communes versent à l'Etat, en quatre versements trimestriels, les montants pour l'année en cours. Ces versements sont fondés sur le budget voté par le Grand Conseil.
+<sup>3</sup> ...
 
-<sup>4</sup> Le Secrétariat général du département fixe les échéances des versements trimestriels et les communique à temps aux communes.
+<sup>4</sup> ...
 
-<sup>5</sup> Les versements reçus après les échéances sont soumis à un intérêt de retard dont le taux est égal à celui prévu par la loi annuelle d'impôt correspondante. L'intérêt de retard est facturé annuellement avec le décompte final.
+<sup>5</sup> ...
 
-<sup>6</sup> Un calcul de la facture sociale basé sur la réalité des dépenses nettes intervient après le bouclement des comptes et les communes reçoivent alors soit une facture avec le solde à payer soit le remboursement du trop perçu.
+<sup>6</sup> ...
 
-<sup>7</sup> Lors du bouclement des comptes, le service compétent pour la facturation procède aux écritures comptables nécessaires, afin que chaque service puisse inscrire dans ses comptes sa part de recettes relatives à la facture sociale telle que décrite dans le présent règlement.
+<sup>7</sup> Lors du bouclement des comptes, le Secrétariat général du département procède aux écritures comptables nécessaires, afin que chaque service puisse inscrire dans ses comptes sa part de recettes relatives à la participation à la cohésion sociale telle que décrite dans le présent règlement.
 
 # Chapitre IV Dispositions finales
+
+###### Art. 10a Dispositions transitoires[^15]
+
+<sup>1</sup> Les articles 9 et 10 du présent règlement, dans leur teneur au 1er avril 2011, demeurent applicables pour l'exercice comptable 2024.
 
 ###### Art. 11 Entrée en vigueur
 
@@ -188,5 +192,6 @@ la participation cantonale aux coûts du service de l'emploi et des mesures rela
 [^10]: Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (RS 837.0)
 [^11]: Historique: Modif. 2 du 19.01.2011 (Abrogation Al. 1 Tiret 4; entrée en vigueur au 01.01.2011)
 [^12]: Historique: Modif. 3 du 15.01.2025 (Modification ; entrée en vigueur au 01.01.2025)
-[^13]: Historique: Modif. 3 du 15.01.2025 (Abrogation tArt; entrée en vigueur au 01.01.2025; Abrogation Al. 1-2; entrée en vigueur au 01.01.2025; Introduction Art. 10a; entrée en vigueur au 01.01.2025)
-[^14]: Historique: Modif. 3 du 15.01.2025 (Abrogation Al. 3-6; entrée en vigueur au 01.01.2025; Modification Al. 7; entrée en vigueur au 01.01.2025; Introduction Art. 10a; entrée en vigueur au 01.01.2025)
+[^13]: Historique: Modif. 3 du 15.01.2025 (Abrogation tArt; entrée en vigueur au 01.01.2025; Abrogation Al. 1-2; entrée en vigueur au 01.01.2025)
+[^14]: Historique: Modif. 3 du 15.01.2025 (Abrogation Al. 3-6; entrée en vigueur au 01.01.2025; Modification Al. 7; entrée en vigueur au 01.01.2025)
+[^15]: Historique: Modif. 3 du 15.01.2025 (Introduction Art. 10a; entrée en vigueur au 01.01.2025)
