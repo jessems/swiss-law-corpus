@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "621.111"
 title: "Verordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/621.111/versions/3507/show_as_json"
+version: "2025-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/621.111/versions/3704/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Bundesgesetz über die direkte Bundessteuer
 
-Vom 07.12.1994 (Stand 01.07.2024)
+Vom 07.12.1994 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -51,7 +51,7 @@ beschliesst:
 
 ###### § 4 Veranlagung der juristischen Personen
 
-<sup>1</sup> Die juristischen Personen, die Anlagefonds und die ausländischen Personengesamtheiten ohne juristische Persönlichkeit werden vom Kantonalen Steueramt veranlagt.
+<sup>1</sup> Die juristischen Personen, die kollektiven Kapitalanlagen mit direktem Grundbesitz und die ausländischen Personengesamtheiten ohne juristische Persönlichkeit werden vom Kantonalen Steueramt veranlagt. \*
 
 ###### § 5 Einspracheverfahren
 
@@ -107,19 +107,17 @@ beschliesst:
 
 ###### § 15 Fälligkeit
 
-<sup>1</sup> Das Kantonale Steueramt gibt die allgemeinen Fälligkeits- und Zahlungstermine durch Publikation im Amtsblatt und in aargauischen Tageszeitungen bekannt.
+<sup>1</sup> Das Kantonale Steueramt gibt die allgemeinen Fälligkeits- und Zahlungstermine durch Publikation im Amtsblatt und auf der Website des Kantonalen Steueramts bekannt. \*
 
 ###### § 16 Einzahlungsstellen
 
 <sup>1</sup> Kantonale Einzahlungsstellen sind sämtliche Poststellen.
 
-###### § 17 Vertretung in der Eidgenössischen Erlasskommission
-
-<sup>1</sup> Das Kantonale Steueramt bezeichnet den Vertreter oder die Vertreterin des Kantons in der Eidgenössischen Erlasskommission von Fall zu Fall.
+###### § 17 \* …
 
 ###### § 18 Kantonale Erlassbehörde
 
-<sup>1</sup> Für die Behandlung von Erlassgesuchen für Steuern bis zu der vom Eidgenössischen Finanzdepartement festgelegten Höhe ist das Kantonale Steueramt zuständig.
+<sup>1</sup> Für die Behandlung von Erlassgesuchen ist das Kantonale Steueramt zuständig. \*
 
 ###### § 18a \* Beschwerdeverfahren
 
@@ -147,7 +145,7 @@ beschliesst:
 
 <sup>1</sup> Alle Behörden, denen bekannt wird, dass Steuerpflichtige wegziehen oder dass eine Gefährdung der Forderung besteht, haben dies unverzüglich dem Kantonalen Steueramt anzuzeigen.
 
-<sup>2</sup> Die Fremdenpolizeiorgane haben vor Herausgabe der Ausweisschriften an Ausländer und Ausländerinnen festzustellen, ob die Bezahlung der direkten Bundessteuer erfolgt ist. Trifft dies nicht zu, so ist der Fall dem Kantonalen Steueramt zu melden, das für die Entrichtung der Abgabe vor Aushändigung der Schriften zu sorgen hat.
+<sup>2</sup> … \*
 
 # 7. Inventar und Siegelung
 
@@ -210,6 +208,11 @@ Bd. 14 S. 721
 | 13.03.2024 | 01.07.2024 | § 9 Abs. 1 | geändert | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | § 20a | aufgehoben | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | § 26 | aufgehoben | 2024/04-03 |
+| 20.11.2024 | 01.01.2025 | § 4 Abs. 1 | geändert | 2024/10-20 |
+| 20.11.2024 | 01.01.2025 | § 15 Abs. 1 | geändert | 2024/10-20 |
+| 20.11.2024 | 01.01.2025 | § 17 | aufgehoben | 2024/10-20 |
+| 20.11.2024 | 01.01.2025 | § 18 Abs. 1 | geändert | 2024/10-20 |
+| 20.11.2024 | 01.01.2025 | § 22 Abs. 2 | aufgehoben | 2024/10-20 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -220,6 +223,7 @@ Bd. 14 S. 721
 | Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 2 Abs. 1, lit. c) | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 2a | 28.06.2000 | 01.01.2001 | eingefügt | 2000 S.157 |
+| § 4 Abs. 1 | 20.11.2024 | 01.01.2025 | geändert | 2024/10-20 |
 | § 5 Abs. 2 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 6 | 27.06.2012 | 01.01.2013 | Titel geändert | 2012/5-09 |
 | § 6 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
@@ -227,9 +231,13 @@ Bd. 14 S. 721
 | § 7 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 9 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 9 Abs. 1 | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| § 15 Abs. 1 | 20.11.2024 | 01.01.2025 | geändert | 2024/10-20 |
+| § 17 | 20.11.2024 | 01.01.2025 | aufgehoben | 2024/10-20 |
+| § 18 Abs. 1 | 20.11.2024 | 01.01.2025 | geändert | 2024/10-20 |
 | § 18a | 12.11.2008 | 01.01.2009 | eingefügt | 2008 S. 515 |
 | § 20a | 18.11.1998 | 01.01.1999 | eingefügt | 1998 S. 315 |
 | § 20a | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 22 Abs. 2 | 20.11.2024 | 01.01.2025 | aufgehoben | 2024/10-20 |
 | § 25 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 26 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 
