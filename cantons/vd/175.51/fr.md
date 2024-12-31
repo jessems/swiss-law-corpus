@@ -1,465 +1,252 @@
 ---
 jurisdiction: "VD"
 number: "175.51"
-title: "LOI sur les péréquations intercommunales"
+title: "LOI sur la péréquation intercommunale"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/245845/fr"
+version: "2025-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/175.51?id=20d51e33-17a0-42b4-8736-48e5a8461eb3"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18568"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2020 jusqu'au 31.12.2024 (Actuelle)
-Document généré le : 24.09.2024
-
 LOI
-sur les péréquations intercommunales
-(LPIC)
 
-175.51
+sur la péréquation intercommunale
 
-du 15 juin 2010
+(LPIV)
+
+du 4 juin 2024
+
 LE GRAND CONSEIL DU CANTON DE VAUD
-vu l'article 168 de la Constitution du Canton de Vaud du 14 avril 2003 [A]
+
+vu l'article 168, alinéa 2 de la Constitution cantonale[^1]
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
-[A] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
 
-Art. 1
+# Chapitre I Dispositions générales
 
-But de la loi 2
+###### Art. 1 Objet et but
 
-1 La présente loi définit les mécanismes de péréquation directe, ainsi que les mécanismes de
+<sup>1</sup> La présente loi institue une péréquation financière directe entre les communes. Elle règle également l'apport financier de l'Etat au système péréquatif.
 
-péréquation indirecte mis en place par le canton.
+<sup>2</sup> La présente loi a pour but d'atténuer les inégalités de charge fiscale résultant des différences de capacité financière et de besoins structurels entre les communes.
 
-2 Les mécanismes péréquatifs poursuivent les buts suivants :
+###### Art. 2 Définitions
 
-a.
+<sup>1</sup> Au sens de la présente loi, on entend par :
 
-atténuer les inégalités de charge fiscale consécutives aux différences de capacité contributive, tout
-en garantissant l'autonomie des communes en matière de fiscalité ;
+- a. revenu fiscal standardisé : le revenu fiscal calculé sur la base :
+  - 1. des impôts prévus à l'article 1er, lettres a à d de la loi du 5 décembre 1956 sur les impôts communaux[^2] (LICom) qu'une commune pourrait percevoir en appliquant le coefficient d'imposition moyen pondéré de l'ensemble des communes vaudoises. Le revenu des amendes fiscales n'est pas pris en compte dans le calcul.
+  - 2. de l'impôt foncier qu'une commune pourrait percevoir en appliquant un taux d'imposition de 1‰;
+  - 3. de l'impôt à la source;
+  - 4. de l'impôt complémentaire sur les immeubles appartenant aux sociétés et fondations;
+  - 5. des compensations financières prévues à l'article 16 de la présente loi, standardisée au coefficient d'imposition moyen pondéré.
+- b. coefficient d'imposition moyen pondéré : coefficient d'imposition théorique qui, appliqué à l'ensemble des communes, leur permettrait de générer collectivement les recettes fiscales totales qu'elles perçoivent durant un exercice comptable donné en appliquant leurs propres taux;
+- c. surface productive : les surfaces d'habitat et d'infrastructure, les surfaces agricoles et les surfaces boisées selon les critères retenus par l'Office fédéral de la statistique dans le cadre de la statistique suisse de la superficie;
+- d. nombre d'élèves pondéré : nombre d'enfants domiciliés dans une commune et suivant la scolarité obligatoire dans un établissement public. Chaque enfant dont le domicile est situé à plus de 2.5 kilomètres du lieu de scolarisation est compté pour 1.15. Les élèves dont les frais de scolarisation sont pris en charge par l'Etat conformément à l'article 134 de la loi du 7 juin 2011 sur l'enseignement obligatoire[^3] ne sont pas pris en compte;
+- e. personne résidant en altitude : personne domiciliée dans la commune et dont le lieu de résidence principale est sis à une altitude de 730 mètres ou plus.
 
-b.
+###### Art. 3 Interdiction de la péréquation indirecte
 
-ne pas entraver, voire favoriser les fusions de communes vaudoises ;
+<sup>1</sup> Le critère de la capacité contributive ne doit être utilisé ni dans les subventions cantonales aux communes, ni pour la répartition de montants dus par les communes au Canton.
 
-c.
+###### Art. 4 Principes généraux
 
-assurer aux communes les ressources qui leur sont nécessaires pour accomplir les tâches qui leur
-incombent en contribuant à l'équilibre durable de leurs finances ;
+<sup>1</sup> La péréquation intercommunale se compose :
 
-d.
+- a. d'une péréquation des ressources;
+- b. d'une péréquation des besoins structurels;
+- c. d'un système de compensation des charges particulières des villes.
 
-répartir entre les communes certaines charges relevant du canton et des communes ;
+# Chapitre II Péréquation des ressources
 
-e.
+###### Art. 5 Objet
 
-compenser les charges particulières des villes-centres ;
+<sup>1</sup> La péréquation des ressources a pour objet d'atténuer les différences de capacité financière entre les communes.
 
-f.
+###### Art. 6 Communes contributrices et bénéficiaires
 
-répartir entre les communes certaines charges communales engendrant des disparités excessives
-entre les communes ;
+<sup>1</sup> Les communes dont le revenu fiscal standardisé par habitant est supérieur à la moyenne cantonale contribuent à la péréquation pour un montant correspondant à 80% de l'écart à la moyenne.
 
-g.
+<sup>2</sup> Les communes dont le revenu fiscal standardisé par habitant est inférieur à la moyenne cantonale reçoivent de la péréquation un montant correspondant à 80% de l'écart à la moyenne.
 
-compenser en partie les pertes fiscales pour les communes résultant de la troisième réforme de
-l'impostition des entreprises (RIE III).
+###### Art. 7 Dotation minimale
 
-Art. 2
+<sup>1</sup> Les communes dont le revenu fiscal standardisé après péréquation des ressources n'atteint pas 90% de la moyenne cantonale reçoivent un montant complémentaire permettant d'atteindre ce pourcentage.
 
-Détermination du rendement communal du point d'impôt 2
+<sup>2</sup> Les éventuels correctifs des années précédentes ne sont pas pris en compte dans le calcul de la dotation minimale.
 
-1 Les impôts communaux suivants sont pris en considération pour déterminer le rendement communal
+###### Art. 8 Prélèvements conjoncturels
 
-du point d'impôt :
+<sup>1</sup> Les communes qui perçoivent des impôts conjoncturels doivent en verser une partie à raison de :
 
-2
+- a. 50% des revenus liés aux droits de mutation, aux impôts sur les gains immobiliers et aux impôts sur les successions et donations;
+- b. 30% des revenus liés à l'impôt sur les frontaliers.
 
-Modifié par la loi du 13.09.2016 entrée en vigueur le 01.01.2019
+<sup>2</sup> Le produit de ces prélèvements est réparti entre toutes les communes en francs par habitant.
 
-1
+# Chapitre III Péréquation des besoins structurels
 
-a.
+###### Art. 9 Objet
 
-impôt sur le revenu et impôt sur la fortune des personnes physiques, y compris bénéfice et
-prestations en capital ;
+<sup>1</sup> La péréquation des besoins structurels a pour objet de compenser les charges particulières supportées par certaines communes en raison de facteurs objectifs sur lesquels elles n'ont aucune prise.
 
-b.
+###### Art. 10 Besoins spécifiques considérés
 
-impôt spécial affecté à des dépenses déterminées ;
+<sup>1</sup> Les facteurs de la péréquation des besoins structurels sont :
 
-c.
+- a. la surface productive des communes;
+- b. l'altitude et la déclivité de leur territoire;
+- c. le nombre d'élèves pondéré.
 
-impôt sur le bénéfice net et sur le capital des personnes morales, y compris l'impôt minimum ;
+###### Art. 11 Surface productive
 
-d.
+<sup>1</sup> Les communes dont la surface productive par habitant excède 120% de la médiane cantonale perçoivent un montant de CHF 100.- par hectare supplémentaire.
 
-impôt spécial dû par les étrangers.
+###### Art. 12 Altitude et déclivité
 
-2 S'y ajoutent, pour déterminer le rendement au sens de la présente loi, les impôts et montants
+<sup>1</sup> Les communes perçoivent, par personne résidant en altitude, un montant de CHF 550.- multiplié par le pourcentage du territoire de la commune dont la déclivité est égale ou supérieure à 35%.
 
-suivants :
-a.
+###### Art. 13 Nombre d'élèves pondéré
 
-impôt à la source ;
+<sup>1</sup> Les communes dont le nombre d'élèves pondéré par habitant est supérieur à 120% de la moyenne cantonale reçoivent un montant de CHF 4'000.- par élève supplémentaire.
 
-b.
+# Chapitre IV Compensation des charges particulières des villes
 
-impôt personnel ;
+###### Art. 14 Lignes de trafic urbain
 
-c.
+<sup>1</sup> Les communes qui participent à la couverture des déficits d'exploitation des lignes de trafic urbain perçoivent une compensation équivalant à 60% de cette participation.
 
-impôt complémentaire sur les immeubles appartenant à des personnes morales ;
+###### Art. 15 Population
 
-d.
+<sup>1</sup> Les communes perçoivent les montants suivants en fonction de leur population, par tranches et par habitant :
 
-impôt foncier normalisé au taux théorique de 100 ;
+| De/habitant | 0 | 1'001 | 3'001 | 12'001 | 15'001 | 30'001 | 45'001 |
+|---|---|---|---|---|---|---|---|
+| Jusqu'à/habitant | 1'000 | 3'000 | 12'000 | 15'000 | 30'000 | 45'000 | et plus |
+| Montant/CHF | 125 | 350 | 625 | 1'000 | 1'050 | 1'100 | 1'150 |
 
-e.
+# Chapitre V Compensations financières liées à la mise en oeuvre de la RFFA et à l'impôt fédéral complémentaire
 
-le montant attribué à la commune au titre de sa participation à la répartition intercommunale de la
-compensation fédérale des pertes fiscalesdécoulant de la mise en oeuvre de la RIE III.
+###### Art. 16
 
-Art. 2a
+<sup>1</sup> Le canton attribue aux communes une partie de la compensation fédérale consentie pour les pertes fiscales découlant de la mise en oeuvre de la loi fédérale du 28 septembre 2018 relative à la réforme fiscale et au financement de l'AVS (RFFA)[^4].
 
-Compensation financière liée à la mise en œuvre de la RIE III 2, 4
+<sup>2</sup> Cette partie se calcule selon le rapport entre l'impôt cantonal et l'impôt communal moyen sur le bénéfice et le capital.
 
-1 Le canton attribue aux communes une partie de la compensation fédérale consentie pour les pertes
+<sup>3</sup> Le montant correspondant est réparti entre les communes en fonction du rendement de leurs impôts sur le bénéfice et sur le capital des personnes morales.
 
-fiscales découlant de la mise en œuvre de la RIE III.
+<sup>4</sup> Le Conseil d'Etat fixe dans un règlement les modalités du calcul de la compensation financière attribuée aux communes ainsi que du versement du montant dû à chaque commune.
 
-2 Cette partie se calcule selon le rapport entre l'impôt cantonal et l'impôt communal moyen sur le
+<sup>5</sup> Les dispositions du présent article s'appliquent également aux recettes issues de l'impôt fédéral complémentaire prévu par l'article 129a de la Constitution fédérale.
 
-bénéfice et le capital.
+# Chapitre VI Financement
 
-3 Le montant correspondant est réparti entre les communes en fonction des rendements des impôts
+###### Art. 17 par l'Etat
 
-sur les personnes morales.
+<sup>1</sup> L'Etat finance les mesures prévues aux articles 7, 11, 12 et 13 de la présente loi.
 
-4 Le Conseil d'Etat fixe dans un règlement les modalités du calcul de la compensation financière
+<sup>2</sup> Un montant maximal de CHF 55 millions issu du rééquilibrage financier prévu à l'article 17b de la loi du 24 novembre 2003 sur l'organisation et le financement de la politique sociale[^5] (LOF) est affecté au financement de ces mesures.
 
-attribuée aux communes ainsi que du versement du montant dû à chaque commune.
+<sup>3</sup> Le montant maximal prévu à l'alinéa 2 peut être dépassé pour financer la dotation minimale. Dans tous les cas, le montant du rééquilibrage financier prévu à l'article 17b LOF[^5] demeure inchangé.
 
-Art. 3
+<sup>4</sup> Si le montant prévu à l'alinéa 2 ne devait plus suffire à financer les autres mesures, le Conseil d'Etat proposerait un nouveau mode de financement au Grand Conseil, après consultation des associations faîtières des communes.
 
-Impôts conjoncturels
+###### Art. 18 par les communes
 
-1 Les pourcentages des impôts conjoncturels communaux suivants sont pris en compte pour le
+<sup>1</sup> Les communes financent les mesures prévues aux articles 14 et 15 de la présente loi.
 
-financement d'une part des dépenses sociales faisant l'objet d'une répartition financière entre l'Etat et
-les communes au sens de l'article 15 de la loi du 24 novembre 2003 sur l'organisation et le financement
-de la politique sociale (LOF) [B] :
-a.
+<sup>2</sup> La contribution de chaque commune est fixée en francs par habitant.
 
-50% des revenus liés aux droits de mutation, aux impôts sur les gains immobiliers et aux impôts sur
-les successions et donations ;
+# Chapitre VII Organisation et procédure
 
-b.
+###### Art. 19 Données de référence
 
-30% des revenus liés à l'impôt sur les frontaliers.
-[B] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+<sup>1</sup> Les données communales servant de base au calcul de la péréquation des ressources sont celles de l'année considérée.
 
-2
-4
+<sup>2</sup> Après consultation des faîtières des communes, le Conseil d'Etat définit les sources de référence pour les paramètres de la péréquation des besoins structurels et les autres compensations.
 
-Modifié par la loi du 13.09.2016 entrée en vigueur le 01.01.2019
-Modifié par la loi du 18.12.2019 entrée en vigueur le 01.01.2020
+<sup>3</sup> Les montants figurant aux articles 11, 12, 13 et 15 sont indexés chaque année sur la base de l'indice des prix à la consommation au mois de juin de l'année considérée. L'indice des prix de référence est celui de juin 2021.
 
-2
+###### Art. 20 Obligation de collaborer
 
-Art. 4
+<sup>1</sup> Chaque commune est tenue de fournir au département en charge des finances communales[^6] (ci-après le département), dans les délais impartis par ce dernier, les données nécessaires au calcul de la péréquation.
 
-Ecrêtage des communes à forte capacité financière 1, 2
+###### Art. 21 Gestion de la péréquation
 
-1 Pour le financement d'une part de la facture sociale, un prélèvement progressif est effectué sur les
+<sup>1</sup> Le département collecte les données nécessaires au calcul des décomptes péréquatifs pour chaque commune.
 
-communes à forte capacité financière sur la base du point d'impôt communal par habitant.
-2 Ce financement est assuré en fonction de l'écrêtage suivant :
+<sup>2</sup> Il publie chaque année les paramètres actualisés de la péréquation des besoins structurels.
 
-a.
+###### Art. 22 Décomptes prévisionnels et acomptes
 
-20% de ce qui est compris entre 100% et 120% de la moyenne cantonale ;
+<sup>1</sup> Le département adresse chaque année à toutes les communes un décompte prévisionnel pour l'année à venir présentant :
 
-b.
+- a. le montant prévisionnel de la participation à la cohésion sociale à charge de la commune;
+- b. le montant prévisionnel mis à la charge de la commune en vertu de la loi sur l'organisation policière vaudoise[^7];
+- c. les effets financiers prévisionnels pour la commune du système péréquatif prévu par la présente loi, fondés sur les données communales utilisées pour le dernier décompte final disponible.
 
-30% de ce qui est compris entre 120% et 150% de la moyenne cantonale ;
+<sup>2</sup> Le Conseil d'Etat arrête le mode de calcul du montant prévisionnel de la participation à la cohésion sociale.
 
-c.
+<sup>3</sup> Avec le décompte prévisionnel, le département adresse aux communes les acomptes globaux dus pour l'année à venir. Ceux-ci portent sur l'ensemble des montants liés aux trois éléments mentionnés à l'alinéa 1er.
 
-40% de ce qui est compris entre 150% et 200% de la moyenne cantonale ;
+<sup>4</sup> Le Conseil d'Etat fixe la périodicité des acomptes.
 
-d.
+###### Art. 23 Décomptes finaux
 
-50% de ce qui est compris entre 200% et 300% de la moyenne cantonale ;
+<sup>1</sup> Chaque année, le département adresse aux communes un décompte final pour l'année écoulée portant sur les trois éléments mentionnés à l'article 22, alinéa 1er.
 
-e.
+###### Art. 24 Correctifs
 
-60% de ce qui dépasse 300% de la moyenne cantonale.
+<sup>1</sup> Les éventuels correctifs des données de base subséquents au décompte final sont pris en compte dans l'établissement du décompte de l'année suivant la connaissance des nouvelles données.
 
-Art. 5
+###### Art. 25 Intérêts
 
-Valeur du point d'impôt 2
+<sup>1</sup> En cas de non-paiement des acomptes ou du montant facturé suite à l'établissement du décompte final, un intérêt de retard est perçu par le département. Le taux d'intérêt est fixé par le Conseil d'Etat.
 
-1 La valeur du point d'impôt est déterminée comme suit : le rendement communal découlant des
+<sup>2</sup> Le département peut toutefois renoncer à percevoir des intérêts lorsque la commune invoque de justes motifs.
 
-impôts et montants énumérés à l'article 2 est divisé par le taux communal effectif.
+###### Art. 26 Prescription
 
-2 Le point d'impôt sert de base aux calculs des participations des communes à la péréquation directe et
+<sup>1</sup> Les créances découlant de la présente loi se prescrivent par cinq ans dès la date de notification du décompte final.
 
-indirecte.
+###### Art. 27 Frais de gestion
 
-Art. 6
+<sup>1</sup> En contrepartie de la gestion de la péréquation, le département perçoit un émolument de CHF 450'000.- par an.
 
-Péréquation indirecte en points d'impôt 2
+<sup>2</sup> Il est prélevé sur le produit des prélèvements conjoncturels avant sa répartition.
 
-1 Les participations des communes aux charges partagées entre le canton et les communes sont
+# Chapitre VIII Dispositions transitoires et finales
 
-calculées d'après la valeur du point d'impôt prévue à l'article 5.
+###### Art. 28 Evaluation
 
-Art. 7
+<sup>1</sup> Le système péréquatif institué par la présente loi fait l'objet d'une évaluation tous les cinq ans, la première fois en 2031.
 
-Péréquation directe : alimentation 2
+<sup>2</sup> Le Conseil d'Etat désigne un mandataire externe pour procéder à l'évaluation.
 
-1 Il est créé un fonds de péréquation directe horizontale.
-2 Chaque commune verse annuellement au fonds un montant équivalent au rendement communal d'un
+<sup>3</sup> Le rapport d'évaluation est rendu public.
 
-nombre de points d'impôts dépendant des redistributions prévues à l'article 8.
+<sup>4</sup> Sur la base du rapport, le Conseil d'Etat consulte les associations faîtières des communes, puis propose le cas échéant au Grand Conseil des adaptations du système.
 
-Art. 8
+###### Art. 29 Abrogation
 
-Péréquation directe : redistributions
+<sup>1</sup> Sont abrogés par la présente loi :
 
-1 Le montant du fonds de péréquation est redistribué aux communes. Il est affecté, par ordre de
+- a. la loi du 15 juin 2010 sur les péréquations intercommunales;
+- b. le décret du 15 juin 2010 fixant les modalités d'application de la loi sur les péréquations intercommunales.
 
-priorité :
+###### Art. 30 Référendum et entrée en vigueur
 
-1
-2
+<sup>1</sup> La présente loi entre en vigueur le 1er janvier 2025.
 
-a.
+<sup>2</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il la met en vigueur conformément à l'alinéa 1er.
 
-à prendre en charge les montants attribués aux communes par habitant selon leur population,
-définis par décret ;
-
-b.
-
-à prendre en charge la compensation pour les communes à faible capacité financière, d'une part,
-définie par décret, de la différence entre leur capacité financière par habitant et la moyenne
-cantonale. Cette différence est pondérée par l'effort fiscal ;
-
-c.
-
-à prendre en charge la part des dépenses des communes dépassant un plafond déterminé par
-décret, dans des domaines précisés par le même décret ;
-
-Modifié par la loi du 05.11.2013 entrée en vigueur le 01.01.2014
-Modifié par la loi du 13.09.2016 entrée en vigueur le 01.01.2019
-
-3
-
-d.
-
-à limiter l'effort péréquatif total des communes qui ne pourra pas dépasser un plafond, déterminé en
-points d'impôt et défini par décret ;
-
-e.
-
-à limiter la charge fiscale maximale des communes à un plafond défini par décret ;
-
-f.
-
-à limiter l'aide péréquative totale à un maximum de points d'impôt défini par décret.
-
-Art. 9
-
-Population
-
-1 La population légale des communes prise en référence pour les calculs de la péréquation directe
-
-correspond à l'état, au 31 décembre de l'année de l'exercice concerné, du Registre cantonal des
-personnes publié annuellement dans la Feuille des avis officiels.
-
-Art. 10
-
-Gestion
-
-1 Le département en charge des relations avec les communes (ci-après : le département)[C] gère les
-
-mécanismes péréquatifs. Il récolte les données nécessaires auprès des communes et procède au
-calcul des montants dus et à recevoir par les communes, ainsi qu'aux travaux de mise en oeuvre. Il
-collabore avec les autres départements concernés par la gestion des mécanismes péréquatifs.
-2 La gestion des mécanismes de péréquation directe par l'Etat donne lieu à un émolument prélevé sur le
-
-fonds de péréquation directe. Le montant de l'émolument est déterminé par décret.
-[C] Voir l'organigramme de l'Etat de Vaud
-
-Art. 11
-
-Commission paritaire 3
-
-1 Il est institué une commission composée à parts égales de représentants de l'Etat et des communes,
-
-présidée par un représentant des communes.
-
-2 Le Conseil d'Etat nomme les représentants de l'Etat et les représentants des communes si, dans un
-
-délai d'un mois dès l'entrée en vigueur de la présente loi, les associations de communes reconnues par
-le Conseil d'Etat ne l'ont pas fait.
-3 Cette commission est chargée de :
-
-a.
-
-contrôler les calculs en matière de péréquation directe et indirecte ;
-
-b.
-
-préaviser à l'attention du département les décisions qu'il sera amené à prendre en application de la
-présente loi ;
-
-c.
-
-déterminer les dépenses admissibles dans le cadre des plafonnements thématiques ;
-
-d.
-
-soumettre au département les mesures nécessaires au traitement des problèmes d'application des
-péréquations ;
-
-e.
-
-proposer au Conseil d'Etat les mesures permettant de remédier aux cas de rigueur qui lui sont
-soumis.
-
-4 Les préavis de la commission sont soumis au département.
-
-3
-
-Modifié par la loi du 21.11.2017 entrée en vigueur le 01.01.2018
-
-4
-
-Art. 12
-
-Département
-
-1 Le département prend les décisions de mise en œuvre des mécanismes péréquatifs sur la base des
-
-préavis de la commission paritaire.
-
-Art. 13
-
-Périodicité
-
-1 La péréquation est calculée annuellement. Des acomptes sont perçus et versés sur la base de la
-
-situation financière antérieure des communes. Un décompte final des soldes dus ou à recevoir est
-effectué dans les six mois suivant la fin de l'exercice.
-
-Art. 14
-
-Modalités d'application
-
-1 Un décret détermine :
-
-a.
-
-l'attribution des montants par habitant en fonction de la population des communes ;
-
-b.
-
-le taux de compensation attribué à la couche de solidarité, dont le résultat obtenu est pondéré par
-l'effort fiscal ;
-
-c.
-
-la nature des dépenses communales soumises au mécanisme de plafonnement ;
-
-d.
-
-le plafond au-delà duquel le mécanisme de plafonnement prévu à l'article 8, alinéa 1, lettre c) prend
-en charge les dépenses communales et la proportion de cette prise en charge ;
-
-e.
-
-le plafond de l'effort péréquatif total des communes exprimé en points d'impôt communal ;
-
-f.
-
-la charge fiscale maximale des communes, ainsi que les modalités de ce plafonnement ;
-
-g.
-
-l'aide péréquative maximale des communes exprimée en point d'impôt communal.
-
-2 Les modalités techniques d'application sont précisées par voie de règlement.
-
-Art. 15
-
-Années de référence des calculs
-
-1 Le rendement des impôts communaux de l'année 2009 servira de base au calcul de la péréquation
-
-provisoire des communes pour l'exercice 2011, le rendement 2010 au calcul de la péréquation
-provisoire 2012, ainsi de suite jusqu'à l'échéance du décret.
-
-2 La péréquation définitive sera calculée sur la base des résultats et des taux effectifs des exercices
-
-concernés, conformément à l'article 13 de la présente loi.
-
-Art. 16
-
-Evaluation
-
-1 Le Conseil d'Etat procède à l'évaluation des effets de la présente loi au moins une fois tous les 5 ans à
-
-compter de son entrée en vigueur. Cette évaluation fait l'objet d'un rapport soumis au Grand Conseil.
-
-Art. 16a
-
-Dispositions transitoires de la loi du 13.09.2016[D]
-
-1 La présente loi entre en vigueur le 1er janvier 2019, excepté la suppression du recours au point
-
-d'impôt écrêté (modifications des articles 5, 6, 7) qui entre en vigueur au 1er janvier 2017, avec les
-mesures transitoires énoncées à l'alinéa 2.
-5
-
-2 Jusqu'au 31 décembre 2018, l'utilisation de la valeur du point d'impôt écrêté calculée conformément à
-
-l'article 5 LPIC dans sa teneur au 31 décembre 2016 est maintenue dans le cadre de l'application des
-articles 6 et 7 LPIC, avec les adaptations suivantes :
-a.
-
-jusqu'au 31 décembre 2017, la déduction sur le rendement communal calculé conformément à
-l'article 2 LPIC s'effectue à raison de 65% du prélèvement progressif ;
-
-b.
-
-jusqu'au 31 décembre 2018, la déduction sur le rendement communal calculé conformément à
-l'article 2 LPIC s'effectue à raison de 50% du prélèvement progressif.
-[D] Correspond à l'article 2 de la loi modifiante du 13.09.2016
-
-Art. 17
-
-Clause abrogatoire
-
-1 La loi du 28 juin 2005 sur les péréquations intercommunales est abrogée.
-
-Art. 18
-
-Entrée en vigueur
-
-1 La présente loi entre en vigueur le 1er janvier 2011.
-
-Art. 19
-
-Exécution
-
-1 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à
-
-l'article 84, alinéa 1, lettre a) de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté,
-conformément à l'article 18 ci-dessus.
-
-6
+[^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^2]: Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
+[^3]: Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
+[^4]: Loi fédérale du 28.09.2018 relative à la réforme fiscale et au financement de l'AVS (RFFA)
+[^5]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+[^6]: Voir l'organigramme de l'Etat de Vaud
+[^7]: Loi du 13.09.2011 sur l'organisation policière vaudoise (BLV 133.05)
