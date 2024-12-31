@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "801.100"
 title: "Verordnung über die Gesundheitsförderung und die Verhütung von Krankheiten und Unfällen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/244185/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249510/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19421"
 format: "pdf"
 ---
@@ -13,16 +13,17 @@ format: "pdf"
 
 Verordnung
 über die Gesundheitsförderung und die
-Verhütung von Krankheiten und Unfällen
-vom 04.03.2009 (Stand 01.01.2012)
+Verhütung von Krankheiten und Unfällen *
+(VVGF)
+vom 04.03.2009 (Stand 01.01.2025)
 
 Der Staatsrat des Kantons Wallis
-eingesehen die Bestimmungen des Gesundheitsgesetzes vom 14. Februar
-2008, insbesondere die Artikel 93 bis 108;
+eingesehen die Bestimmungen des Gesundheitsgesetzes vom 12. März
+2020 (GG), insbesondere die Artikel 110 bis 139;
 eingesehen die Bestimmungen des Gesetzes über die Krankenanstalten
-und -institutionen vom 12. Oktober 2006, insbesondere die Artikel 1, 3 bis 9,
-43 und 44;
-auf Antrag des Departements für Gesundheit, Sozialwesen und Energie,
+und -institutionen vom 13. März 2014 (GKAI), insbesondere die Artikel 1, 3
+bis 9, 43 und 44;
+auf Antrag des für die Gesundheit zuständigen Departements, *
 verordnet:
 
 1 Allgemeine Bestimmungen
@@ -31,10 +32,8 @@ Art. 1
 Gegenstand
 
 Die vorliegende Verordnung präzisiert und ergänzt die Bestimmungen des
-Gesundheitsgesetzes vom 14. Februar 2008 (nachfolgend: GG) und des
-Gesetzes über die Krankenanstalten und -institutionen vom 12. Oktober
-2006 (nachfolgend: GKAI) hinsichtlich der Gesundheitsförderung und der
-Verhütung von Krankheiten und Unfällen.
+Gesundheitsgesetzes (GG) und des Gesetzes über die Krankenanstalten
+und -institutionen (GKAI) hinsichtlich der Gesundheitsförderung und der Verhütung von Krankheiten und Unfällen. *
 1
 
 2
@@ -420,8 +419,9 @@ Franchisen und Höchstgrenzen. Die restlichen Kosten werden von den
 Gemeinden übernommen. Diesen steht es frei, ihre Beteiligung zu erhöhen. *
 2
 
-Die Subventionen werden für die Behandlungen bezahlt, die von der Geburt an und bis zum Ende der obligatorischen Schulzeit vorgenommen werden. Die Zahlungsmodalitäten und die Subventionsbedingungen werden mit
-einer Vereinbarung zwischen den Gemeinden und der Vereinigung bestimmt. *
+Die Subventionen für konservierende Zahnpflege werden für die Behandlungen bezahlt, die von der Geburt an und bis zum 31. Dezember der 18.
+Lebensjahre des Kindes. Die Subventionen für Zahnkorrekturen werden vom
+Beginn des Behandlung und bis zum Ende der obligatorischen Schulzeit vorgenommen werden. Die Zahlungsmodalitäten und die Subventionsbedingungen werden mit einer Vereinbarung zwischen den Gemeinden und der Vereinigung bestimmt. *
 3
 
 4
@@ -516,6 +516,10 @@ Beschluss
 21.12.2011
 21.12.2011
 21.12.2011
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
 
 Inkrafttreten
 01.07.2009
@@ -528,6 +532,10 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 Erlass
@@ -540,6 +548,10 @@ Art. 18 Abs. 2
 Art. 18 Abs. 3
 Art. 18 Abs. 4
 Art. 19
+Erlasstitel
+Ingress
+Art. 1 Abs. 1
+Art. 18 Abs. 3
 
 Änderung
 Erstfassung
@@ -552,6 +564,10 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 Quelle Publikation
 RO/AGS 2009 f 190, 347 | d 200, 363
@@ -564,6 +580,10 @@ BO/Abl. 52/2011
 BO/Abl. 52/2011
 BO/Abl. 52/2011
 BO/Abl. 52/2011
+RO/AGS 2024-121
+RO/AGS 2024-121
+RO/AGS 2024-121
+RO/AGS 2024-121
 
 11
 
@@ -572,12 +592,16 @@ BO/Abl. 52/2011
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
+Ingress
+Art. 1 Abs. 1
 Art. 7 Abs. 2
 Art. 9 Abs. 1
 Art. 17 Abs. 1
 Art. 17 Abs. 2
 Art. 18 Abs. 1
 Art. 18 Abs. 2
+Art. 18 Abs. 3
 Art. 18 Abs. 3
 Art. 18 Abs. 4
 Art. 19
@@ -586,6 +610,9 @@ Art. 19
 
 Beschluss
 04.03.2009
+06.11.2024
+06.11.2024
+06.11.2024
 21.12.2011
 21.12.2011
 21.12.2011
@@ -593,11 +620,15 @@ Beschluss
 21.12.2011
 21.12.2011
 21.12.2011
+06.11.2024
 21.12.2011
 21.12.2011
 
 Inkrafttreten
 01.07.2009
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2012
 01.01.2012
 01.01.2012
@@ -605,6 +636,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2025
 01.01.2012
 01.01.2012
 
@@ -617,11 +649,18 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 
 Quelle Publikation
 RO/AGS 2009 f 190, 347 | d 200, 363
+RO/AGS 2024-121
+RO/AGS 2024-121
+RO/AGS 2024-121
 BO/Abl. 52/2011
 BO/Abl. 52/2011
 BO/Abl. 52/2011
@@ -629,5 +668,6 @@ BO/Abl. 52/2011
 BO/Abl. 52/2011
 BO/Abl. 52/2011
 BO/Abl. 52/2011
+RO/AGS 2024-121
 BO/Abl. 52/2011
 BO/Abl. 52/2011

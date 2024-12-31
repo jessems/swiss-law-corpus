@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "801.100"
 title: "Verordnung über die Gesundheitsförderung und die Verhütung von Krankheiten und Unfällen"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/244185/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249510/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19421"
 format: "pdf"
 ---
@@ -13,15 +13,16 @@ format: "pdf"
 
 Ordonnance
 sur la promotion de la santé et la prévention
-des maladies et des accidents
-du 04.03.2009 (état 01.01.2012)
+des maladies et des accidents *
+(OPPS)
+du 04.03.2009 (état 01.01.2025)
 
 Le Conseil d'Etat du canton du Valais
-vu les dispositions de la loi sur la santé du 14 février 2008, en particulier les
-articles 93 à 108;
-vu les dispositions de la loi du 12 octobre 2006 sur les établissements et institutions sanitaires, en particulier les articles 1, 3 à 9, 43 et 44;
-sur la proposition du Département de la santé, des affaires sociales et de
-l'énergie,
+vu les dispositions de la loi sur la santé du 12 mars 2020 (LS), en particulier
+les articles 110 à 139;
+vu les dispositions de la loi sur les établissements et institutions sanitaires
+du 13 mars 2014 (LEIS), en particulier les articles 1, 3 à 9, 43 et 44;
+sur la proposition du département en charge de la santé, *
 ordonne:
 
 1 Dispositions générales
@@ -30,9 +31,8 @@ Art. 1
 Objet
 
 La présente ordonnance précise et complète les dispositions de la loi sur la
-santé du 14 février 2008 (ci-après: LS) et de la loi sur les établissements et
-institutions sanitaires du 12 octobre 2006 (ci-après: LEIS), concernant la
-promotion de la santé et la prévention des maladies et des accidents.
+santé (LS) et de la loi sur les établissements et institutions sanitaires (LEIS),
+concernant la promotion de la santé et la prévention des maladies et des accidents. *
 1
 
 2
@@ -46,7 +46,6 @@ d)
 e)
 f)
 g)
-h)
 
 l'éducation à la santé;
 la protection parentale et infantile;
@@ -56,16 +55,17 @@ la santé mentale;
 la prévention du tabagisme, de l'alcoolisme, des toxicomanies et
 autres addictions;
 la prévention des maladies transmissibles et infectieuses;
-la prévention des maladies en progression significative;
 
 * Tableaux des modifications à la fin du document
 
 1
 
 801.100
+h)
 i)
 j)
 
+la prévention des maladies en progression significative;
 la prévention des accidents;
 la médecine et l'hygiène du travail.
 
@@ -112,7 +112,6 @@ a)
 b)
 
 c)
-d)
 
 2
 
@@ -120,12 +119,13 @@ d)
 élaboration d'un concept global de promotion de la santé et de prévention des maladies et des accidents en fixant périodiquement les priorités;
 établissement et mise à jour d'une liste des institutions reconnues
 d'utilité publique;
-coordination des programmes de promotion de la santé et de prévention des maladies et des accidents;
 
 801.100
+d)
 e)
 f)
 
+coordination des programmes de promotion de la santé et de prévention des maladies et des accidents;
 encouragement de la recherche dans ce domaine;
 évaluation des programmes appliqués de promotion de la santé et de
 prévention des maladies et des accidents.
@@ -183,7 +183,6 @@ assument les tâches et les charges imposées par la planification;
 ne poursuivent pas de but lucratif;
 respectent la législation sanitaire;
 respectent la législation sur les subventions;
-
 3
 
 801.100
@@ -427,9 +426,12 @@ plafonds éventuels en sus. Le solde est pris en charge par les communes.
 Celles-ci restent libres d’augmenter leur participation. *
 2
 
-Les subventions sont versées pour les traitements effectués dès la naissance et jusqu’à la fin de la scolarité obligatoire. Les modalités de paiement
-et les conditions de subventionnement sont fixées par convention entre les
-communes et l’Association. *
+Les subventions relatives aux soins conservateurs sont versées pour les
+traitements effectués dès la naissance et jusqu’au 31 décembre des 18 ans
+de l'enfant. Les subventions relatives aux soins orthodontiques sont versées
+dès le début du traitement et jusqu'à la fin de la scolarité obligatoire. Les
+modalités de paiement et les conditions de subventionnement sont fixées
+par convention entre les communes et l’Association. *
 3
 
 4
@@ -514,95 +516,169 @@ mars 1997.
 
 Tableau des modifications par date de décision
 Adoption
+
 Entrée en vigueur Elément
-Modification
-Source publication
+
 04.03.2009 01.07.2009
-Acte législatif première version RO/AGS 2009 f 190, 347 |
-d 200, 363
-21.12.2011 01.01.2012
+21.12.2011
+21.12.2011
+21.12.2011
+21.12.2011
+21.12.2011
+21.12.2011
+21.12.2011
+21.12.2011
+21.12.2011
+06.11.2024
+
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2025
+
+06.11.2024 01.01.2025
+06.11.2024 01.01.2025
+06.11.2024 01.01.2025
+
+10
+
+Modification
+
+Source
+publication
+Acte législatif
+première version RO/AGS 2009 f
+190, 347 | d 200,
+363
 Art. 7 al. 2
 modifié
 BO/Abl. 52/2011
-21.12.2011 01.01.2012
 Art. 9 al. 1
 modifié
 BO/Abl. 52/2011
-21.12.2011 01.01.2012
 Art. 17 al. 1
 modifié
 BO/Abl. 52/2011
-21.12.2011 01.01.2012
 Art. 17 al. 2
 modifié
 BO/Abl. 52/2011
-21.12.2011 01.01.2012
 Art. 18 al. 1
 modifié
 BO/Abl. 52/2011
-21.12.2011 01.01.2012
 Art. 18 al. 2
 modifié
 BO/Abl. 52/2011
-21.12.2011 01.01.2012
 Art. 18 al. 3
 modifié
 BO/Abl. 52/2011
-21.12.2011 01.01.2012
 Art. 18 al. 4
 abrogé
 BO/Abl. 52/2011
-21.12.2011 01.01.2012
 Art. 19
 abrogé
 BO/Abl. 52/2011
-
-10
+Titre de l'acte législatif modifié
+RO/AGS 2024121
+Préambule
+modifié
+RO/AGS 2024121
+Art. 1 al. 1
+modifié
+RO/AGS 2024121
+Art. 18 al. 3
+modifié
+RO/AGS 2024121
 
 801.100
 
 Tableau des modifications par disposition
 Elément
+
 Adoption
+
 Entrée en vigueur Modification
-Source publication
-Acte législatif 04.03.2009 01.07.2009
-première version RO/AGS 2009 f 190, 347 |
-d 200, 363
+
+Acte législatif
+
+04.03.2009 01.07.2009
+
+Titre de l'acte législatif 06.11.2024 01.01.2025
+Préambule
+
+06.11.2024 01.01.2025
+
+Art. 1 al. 1
+
+06.11.2024 01.01.2025
+
 Art. 7 al. 2
-21.12.2011 01.01.2012
-modifié
-BO/Abl. 52/2011
 Art. 9 al. 1
-21.12.2011 01.01.2012
-modifié
-BO/Abl. 52/2011
 Art. 17 al. 1
-21.12.2011 01.01.2012
-modifié
-BO/Abl. 52/2011
 Art. 17 al. 2
-21.12.2011 01.01.2012
-modifié
-BO/Abl. 52/2011
 Art. 18 al. 1
-21.12.2011 01.01.2012
-modifié
-BO/Abl. 52/2011
 Art. 18 al. 2
-21.12.2011 01.01.2012
-modifié
-BO/Abl. 52/2011
 Art. 18 al. 3
+Art. 18 al. 3
+
+21.12.2011
+21.12.2011
+21.12.2011
+21.12.2011
+21.12.2011
+21.12.2011
+21.12.2011
+06.11.2024
+
+Art. 18 al. 4
+Art. 19
+
 21.12.2011 01.01.2012
+21.12.2011 01.01.2012
+
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2025
+
+Source
+publication
+première version RO/AGS 2009 f
+190, 347 | d 200,
+363
+modifié
+RO/AGS 2024121
+modifié
+RO/AGS 2024121
+modifié
+RO/AGS 2024121
 modifié
 BO/Abl. 52/2011
-Art. 18 al. 4
-21.12.2011 01.01.2012
+modifié
+BO/Abl. 52/2011
+modifié
+BO/Abl. 52/2011
+modifié
+BO/Abl. 52/2011
+modifié
+BO/Abl. 52/2011
+modifié
+BO/Abl. 52/2011
+modifié
+BO/Abl. 52/2011
+modifié
+RO/AGS 2024121
 abrogé
 BO/Abl. 52/2011
-Art. 19
-21.12.2011 01.01.2012
 abrogé
 BO/Abl. 52/2011
 
